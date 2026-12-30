@@ -1,5 +1,5 @@
-import { R } from "./parse.js?v=86de8f6d";
-import { unit } from "./story.js?v=86de8f6d";
+import { R } from "./parse.js?v=897a98cf";
+import { unit } from "./story.js?v=897a98cf";
 
 const rad = Math.PI / 180;
 const VS = `#version 300 es
@@ -72,7 +72,7 @@ export class Tiles {
     for (const o of q) {
       const [z, x, y] = o.k.split("/").map(Number);
       if (!this.cfg.base) {
-        this.ask(this.cfg.url.replace("{z}", z).replace("{x}", x).replace("{y}", y)).then((b) => o.done(b?.byteLength ? new Blob([b]) : null), o.fail);
+        this.ask(this.cfg.url.replace("{z}", z).replace("{x}", x).replace("{y}", y)).then((b) => o.done(b?.byteLength ? b : null), o.fail);
         continue;
       }
       const n = z < 7 ? "base" : (x >> (z - 4)) + "-" + (y >> (z - 4));
@@ -113,7 +113,7 @@ export class Tiles {
     await Promise.all(runs.map(async (r) => {
       try {
         const b = await this.ask(url, [r.a, r.b - 1]);
-        for (const o of r.list) o.done(new Blob([b.slice(o.at[0] - r.a, o.at[0] - r.a + o.at[1])]));
+        for (const o of r.list) o.done(b.slice(o.at[0] - r.a, o.at[0] - r.a + o.at[1]));
       } catch (e) {
         for (const o of r.list) o.fail(e);
       }
@@ -287,7 +287,7 @@ export class Globe {
     if (this.want.has(k)) return this.want.get(k);
     const p = this.tiles.get(k).then(async (b) => {
       if (!b) return;
-      const img = await createImageBitmap(b);
+      const img = await createImageBitmap(new Blob([b], { type: "image/webp" }));
       this.tex.set(k, { t: this.upload(img), n: this.tick });
       img.close();
     }).finally(() => this.want.delete(k));

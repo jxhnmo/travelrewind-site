@@ -1,4 +1,4 @@
-import { read, months, moves } from "./parse.js?v=86de8f6d";
+import { read, months, moves } from "./parse.js?v=897a98cf";
 
 let src = null;
 self.onmessage = async ({ data }) => {

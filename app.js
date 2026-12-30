@@ -1,16 +1,16 @@
-import { MAP, MARK, CREDIT } from "./config.js?v=86de8f6d";
-import { Tiles, Globe } from "./globe.js?v=86de8f6d";
-import { build, cityFinder } from "./story.js?v=86de8f6d";
-import { painter } from "./draw.js?v=86de8f6d";
-import { make, codec } from "./export.js?v=86de8f6d";
-import { gcd } from "./parse.js?v=86de8f6d";
-import { count, start } from "./count.js?v=86de8f6d";
+import { MAP, MARK, CREDIT } from "./config.js?v=897a98cf";
+import { Tiles, Globe } from "./globe.js?v=897a98cf";
+import { build, cityFinder } from "./story.js?v=897a98cf";
+import { painter } from "./draw.js?v=897a98cf";
+import { make, codec } from "./export.js?v=897a98cf";
+import { gcd } from "./parse.js?v=897a98cf";
+import { count, start } from "./count.js?v=897a98cf";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=86de8f6d", { type: "module" });
+const worker = new Worker("worker.js?v=897a98cf", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
@@ -27,7 +27,7 @@ const ask = (m) => new Promise((a, b) => {
   worker.postMessage({ ...m, id: seq });
 });
 
-let finder, story, art, globe, source = null, playing = !matchMedia("(prefers-reduced-motion:reduce)").matches, T = 0, last = 0, busy = false, link = "", file = null, halt = false;
+let finder, story, art, globe, source = null, playing = !matchMedia("(prefers-reduced-motion:reduce)").matches, T = 0, last = 0, busy = false, links = [], video = null, redo = 0, halt = false;
 
 const DAY = 864e5;
 function trip(stops, from, to) {
@@ -307,6 +307,12 @@ $("again").onclick = () => {
   show("start");
 };
 
+const asFile = () => new File([video], "travel-rewind.mp4", { type: "video/mp4" });
+const fresh = () => {
+  const u = URL.createObjectURL(asFile());
+  links.push(u);
+  return u;
+};
 $("edit").onsubmit = async (e) => {
   e.preventDefault();
   if (busy || !story) return;
@@ -328,7 +334,13 @@ $("edit").onsubmit = async (e) => {
     const r = await make({
       story, tiles, width: w, height: h, fps, opt,
       stop: () => halt,
-      progress: (k, p) => {
+      progress: (k, p, e) => {
+        if (k === "again") {
+          v0 = drawn = 0;
+          $("workText").textContent = "This device stopped partway, so it's trying again. Keep this page open.";
+          count("video_retried", { ...about, error_type: e?.name || "unknown" });
+          return;
+        }
         if (k === "map") got = p;
         else drawn = p;
         $("bar").value = got * 0.25 + drawn * 0.75;
@@ -344,16 +356,16 @@ $("edit").onsubmit = async (e) => {
       show("edit");
       return;
     }
-    window.lastExport = { ...r, blob: undefined, size: r.blob.size, ms: performance.now() - t0 };
-    if (link) URL.revokeObjectURL(link);
-    link = URL.createObjectURL(r.blob);
-    file = new File([r.blob], "travel-rewind.mp4", { type: "video/mp4" });
-    $("result").src = link;
-    $("save").href = link;
-    const can = navigator.canShare?.({ files: [file] }) && phone;
-    $("share").hidden = !can;
-    $("save").hidden = can;
-    $("doneText").textContent = `${story.total} seconds, ${Math.max(1, Math.round(r.blob.size / 1e6))} MB. Add your music when you post it.`;
+    window.lastExport = { ...r, buffer: undefined, size: r.buffer.byteLength, ms: performance.now() - t0 };
+    links.splice(0).forEach((u) => URL.revokeObjectURL(u));
+    video = r.buffer;
+    redo = 0;
+    $("result").src = $("save").href = fresh();
+    const can = phone && navigator.canShare?.({ files: [asFile()] });
+    $("share").hidden = $("tip").hidden = !can;
+    $("save").className = can ? "plain" : "main";
+    $("save").textContent = can ? "Save to Files instead" : "Download";
+    $("doneText").textContent = `${story.total} seconds, ${Math.max(1, Math.round(r.buffer.byteLength / 1e6))} MB. Add your music when you post it.`;
     show("done");
     count("video_finished", { ...about, took_seconds: Math.round(window.lastExport.ms / 1000) });
     $("result").play().catch(() => {});
@@ -368,8 +380,25 @@ $("edit").onsubmit = async (e) => {
 };
 $("stop").onclick = () => (halt = true);
 $("back").onclick = () => show("edit");
-$("share").onclick = () => navigator.share({ files: [file] }).then(() => count("video_shared")).catch((e) => e.name !== "AbortError" && ($("save").hidden = false));
-$("save").addEventListener("click", () => count("video_saved"));
+$("share").onclick = () => {
+  clear();
+  $("result").pause();
+  navigator.share({ files: [asFile()] }).then(() => count("video_shared"), (e) => {
+    if (e.name === "AbortError" || e.name === "InvalidStateError") return;
+    count("video_share_failed", { error_type: e.name });
+    oops(new Error(`Sharing didn't work (${e.name}). Try again, or tap Save to Files instead. If you opened this page inside Instagram or another app, open it in Safari or Chrome first.`));
+  });
+};
+$("save").addEventListener("click", () => {
+  clear();
+  $("result").pause();
+  $("save").href = fresh();
+  count("video_saved");
+});
+$("result").onerror = () => {
+  if (!video || $("done").hidden || redo++ > 2) return;
+  $("result").src = fresh();
+};
 
 try {
   await document.fonts.load("700 40px Geist").catch(() => {});
