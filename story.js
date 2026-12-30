@@ -1,4 +1,4 @@
-import { gcd, R } from "./parse.js";
+import { gcd, R } from "./parse.js?v=e89d9596";
 
 const rad = Math.PI / 180;
 export const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
@@ -194,6 +194,17 @@ function choose(all, max) {
   return L;
 }
 
+function share(w, floor, total) {
+  const fixed = new Set();
+  for (;;) {
+    let left = total, W = 0;
+    w.forEach((v, i) => (fixed.has(i) ? (left -= floor[i]) : (W += v)));
+    const n = fixed.size;
+    w.forEach((v, i) => !fixed.has(i) && (v / W) * left < floor[i] && fixed.add(i));
+    if (fixed.size === n) return w.map((v, i) => (fixed.has(i) ? floor[i] : (v / W) * left));
+  }
+}
+
 export function build({ mv, title, seconds, vertical, names, from, to, km }) {
   if (!mv.length) throw new Error("No trips found in those dates. Try a wider range.");
   mv.forEach(shape);
@@ -221,33 +232,35 @@ export function build({ mv, title, seconds, vertical, names, from, to, km }) {
     i = Math.max(i, next ? end : end + 1);
     items.push({ k: "hold", list: [], p: s.p, w: 0.3 });
   });
-  const W = items.reduce((a, o) => a + o.w, 0), sc = body / W;
+  const big = (m) => {
+    if ((m.type === "fly" && m.km > 100) || (m.type === "train" && m.km > 60)) return 1;
+    return gcd(m.pts[0], m.pts.at(-1)) > 200 ? 0.55 : 0;
+  };
+  const many = mv.reduce((a, m) => a + big(m), 0), least = Math.min(0.5, (body * 0.6) / Math.max(1, many));
+  const times = share(items.map((o) => o.w), items.map((o) => o.list.reduce((a, m) => a + big(m), 0) * least * 1.15), body);
   let t = intro;
-  for (const o of items) {
+  for (const [n, o] of items.entries()) {
     o.t0 = t;
-    t += o.w * sc;
+    t += times[n];
     o.t1 = t;
     if (!o.list.length) continue;
-    const w = o.list.map((m) => (o.k === "leg" ? 0.02 + Math.pow(m.km, m.type === "fly" ? 0.42 : 0.5) : 0.1 + Math.sqrt(m.km))), S = w.reduce((a, b) => a + b, 0);
+    const w = o.list.map((m) => (o.k === "leg" ? 0.02 + Math.pow(m.km, m.type === "fly" ? 0.42 : 0.5) : 0.1 + Math.sqrt(m.km))), d = share(w, o.list.map((m) => big(m) * least), o.t1 - o.t0);
     let z = o.t0;
     o.list.forEach((m, j) => {
       m.s0 = z;
-      z += (w[j] / S) * (o.t1 - o.t0);
+      z += d[j];
       m.s1 = z;
     });
   }
   const avg = mv.map((m) => m.L / Math.max(m.s1 - m.s0, 1e-6)), J = [0];
   for (let j = 1; j < mv.length; j++) J.push(mv[j].s0 - mv[j - 1].s1 > 0.02 ? 0 : Math.min(Math.sqrt(avg[j - 1] * avg[j]), 2.8 * Math.min(avg[j - 1], avg[j])));
   J.push(0);
-  const TINY = 0.12;
   mv.forEach((m, j) => {
-    const p = J[j] / avg[j], z = J[j + 1] / avg[j], d = m.s1 - m.s0, l = mv[j - 1], n = mv[j + 1];
+    const p = J[j] / avg[j], z = J[j + 1] / avg[j], d = m.s1 - m.s0;
     m.e = (T) => {
       const v = cl((T - m.s0) / (d || 1e-6));
       return cl(p * v * (1 - v) * (1 - v) + v * v * (3 - 2 * v) - z * v * v * (1 - v));
     };
-    const jl = l && m.s0 - l.s1 < 0.02 && l.s1 - l.s0 >= TINY, jn = n && n.s0 - m.s1 < 0.02 && n.s1 - n.s0 >= TINY, q = Math.min(0.14, d * 0.3);
-    m.show = (T) => (d < TINY ? 0 : (jl ? 1 : ss(0, q, T - m.s0)) * (jn ? 1 : ss(0, q, m.s1 - T)));
   });
   let cur = 0;
   const index = (T) => {
@@ -257,6 +270,7 @@ export function build({ mv, title, seconds, vertical, names, from, to, km }) {
     if (cur < 0) cur = 0;
     return c;
   };
+  const { icons, rides } = guide(mv, index, total);
   const labels = [];
   const seen = new Map();
   main.forEach((s) => {
@@ -274,8 +288,86 @@ export function build({ mv, title, seconds, vertical, names, from, to, km }) {
   const cam = camera({ mv, items, intro, total, vertical, index, main });
   const by = {};
   for (const m of mv) by[m.type] = (by[m.type] || 0) + m.km;
-  return { mv, items, labels: labels.filter((l) => l.b - l.a > 0.25), places: [...seen.values()], total, intro, outroAt: t, km: acc, by, index, cam, title, from, to, unit: km, vertical, stops: seen.size };
+  return { mv, items, labels: labels.filter((l) => l.b - l.a > 0.25), places: [...seen.values()], total, intro, outroAt: t, km: acc, by, index, icons, rides, cam, title, from, to, unit: km, vertical, stops: seen.size };
 }
+
+const PULL = { fly: 4, train: 1.6, drive: 1, boat: 1, bike: 0.5, walk: 0.35 };
+
+function guide(mv, index, total) {
+  const rides = [];
+  let run = [];
+  const close = () => {
+    for (;;) {
+      let k = -1;
+      run.forEach((r, i) => r.b - r.a < (r.long ? 0.13 : 0.35) && (k < 0 || r.pull < run[k].pull) && (k = i));
+      if (k < 0 || run.length < 2) break;
+      const l = run[k - 1], n = run[k + 1], to = !n || (l && l.pull >= n.pull) ? k - 1 : k, a = run[to], b = run[to + 1];
+      run.splice(to, 2, { ...(a.pull >= b.pull ? a : b), a: a.a, b: b.b, pull: Math.max(a.pull, b.pull) });
+      for (let i = run.length - 1; i; i--) if (run[i].type === run[i - 1].type) run.splice(i - 1, 2, { ...run[i], long: run[i].long || run[i - 1].long, a: run[i - 1].a, pull: run[i].pull + run[i - 1].pull });
+    }
+    run.forEach((r, i) => rides.push({ type: r.type, a: r.a, b: r.b, first: !i, last: i === run.length - 1 }));
+    run = [];
+  };
+  for (const m of mv) {
+    const c = run.at(-1), pull = (m.s1 - m.s0) * (PULL[m.type] || 0.35);
+    if (c && m.s0 - c.b > 0.5) close();
+    const l = run.at(-1);
+    const long = gcd(m.pts[0], m.pts.at(-1)) > (m.type === "fly" ? 100 : m.type === "train" ? 50 : 200);
+    if (l?.type === m.type) (l.b = m.s1), (l.pull += pull), (l.long ||= long);
+    else {
+      if (l) l.b = m.s0;
+      run.push({ type: m.type, a: m.s0, b: m.s1, pull, long });
+    }
+  }
+  close();
+  const n = Math.ceil(total / DT) + 1, P = [], turn = new Float64Array(n), climb = new Float64Array(n), known = new Uint8Array(n);
+  for (let i = 0; i < n; i++) {
+    const k = index(i * DT);
+    P.push(k < 0 ? mv[0].v[0] : at(mv[k], mv[k].e(i * DT))[1]);
+  }
+  let last = 0, any = false;
+  for (let i = 0; i < n; i++) {
+    const a = P[Math.max(0, i - 3)], b = P[Math.min(n - 1, i + 3)], d = [b[0] - a[0], b[1] - a[1], b[2] - a[2]];
+    if (Math.hypot(...d) > 0.02) {
+      const [e, o, u] = frame(P[i]), x = dot3(d, e), y = dot3(d, o);
+      let t = Math.atan2(y, x);
+      if (any) t += Math.round((last - t) / (2 * Math.PI)) * 2 * Math.PI;
+      last = t;
+      climb[i] = Math.atan2(dot3(d, u), Math.hypot(x, y));
+      if (!any) turn.fill(t, 0, i);
+      any = true;
+      known[i] = 1;
+    } else if (i) climb[i] = climb[i - 1];
+    turn[i] = last;
+  }
+  for (let i = 0; i < n; i++) {
+    if (known[i] || !i) continue;
+    let j = i;
+    while (j < n && !known[j]) j++;
+    if (j < n) for (let k = i; k < j; k++) (turn[k] = mix(turn[i - 1], turn[j], (k - i + 1) / (j - i + 1))), (climb[k] = mix(climb[i - 1], climb[j], (k - i + 1) / (j - i + 1)));
+    i = j;
+  }
+  const G = gauss(turn, 0.055), C = gauss(climb, 0.055);
+  const icons = (T) => {
+    const o = [];
+    for (const r of rides) {
+      const k = (r.first ? ss(r.a - 0.02, r.a + 0.1, T) : ss(r.a - 0.07, r.a + 0.07, T)) * (r.last ? 1 - ss(r.b + 0.12, r.b + 0.3, T) : 1 - ss(r.b - 0.07, r.b + 0.07, T));
+      if (k > 0) o.push([r.type, k]);
+    }
+    return o;
+  };
+  icons.ahead = (T, p, d) => {
+    const z = cl(T / DT, 0, n - 1.001), i = Math.floor(z), t = mix(G[i], G[i + 1], z - i), c = mix(C[i], C[i + 1], z - i), [e, o, u] = frame(p);
+    return p.map((v, k) => v + d * (Math.cos(c) * (Math.cos(t) * e[k] + Math.sin(t) * o[k]) + Math.sin(c) * u[k]));
+  };
+  return { icons, rides };
+}
+
+const dot3 = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+const frame = (p) => {
+  const u = unit(p), e = unit([-u[1], u[0], 0]);
+  return [e, [-u[2] * e[1], u[2] * e[0], u[0] * e[1] - u[1] * e[0]], u];
+};
 
 function camera({ mv, items, intro, total, vertical, index, main }) {
   const n = Math.ceil(total / DT) + 1, X = [0, 1, 2].map(() => new Float64Array(n)), rng = new Float64Array(n), head = new Array(n).fill(null), MIN = vertical ? 190 : 175, end = items.at(-1).t1;
@@ -310,8 +402,8 @@ function camera({ mv, items, intro, total, vertical, index, main }) {
     } else {
       while (it < items.length - 1 && T >= items[it].t1) it++;
       const o = items[it];
-      if (o.k === "leg") {
-        const m = mv[Math.max(0, index(T))], p = at(m, m.e(T))[1];
+      const m = mv[Math.max(0, index(T))], p = at(m, m.e(T))[1], away = o.k === "local" && R * Math.acos(cl(dot3(unit(p), o.c), -1, 1)) > Math.min(300, o.r * 0.4);
+      if (o.k === "leg" || away) {
         head[i] = p;
         c = unit(p);
         r = MIN;

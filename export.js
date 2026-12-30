@@ -1,6 +1,6 @@
-import { Muxer, ArrayBufferTarget } from "./lib/mp4-muxer.mjs";
-import { Globe } from "./globe.js";
-import { painter } from "./draw.js";
+import { Muxer, ArrayBufferTarget } from "./lib/mp4-muxer.mjs?v=e89d9596";
+import { Globe } from "./globe.js?v=e89d9596";
+import { painter } from "./draw.js?v=e89d9596";
 
 const CODECS = ["avc1.640033", "avc1.64002a", "avc1.640028", "avc1.4d0028", "avc1.42002a", "avc1.420028"];
 
@@ -44,7 +44,7 @@ export async function make({ story, tiles, width, height, fps, opt, progress, st
   gc.height = cv.height = height;
   const globe = new Globe(gc, tiles, opt.small ? 260 : 420), art = painter(cv, globe, story, opt), size = 256, N = Math.round(story.total * fps);
   const muxer = new Muxer({ target: new ArrayBufferTarget(), video: { codec: "avc", width, height, frameRate: fps }, fastStart: "in-memory" });
-  let fail = null, out = 0;
+  let fail = null, out = 0, over = false;
   const enc = new VideoEncoder({ output: (c, m) => (out++, muxer.addVideoChunk(c, m)), error: (e) => (fail = e) });
   const drop = () => globe.gl.getExtension("WEBGL_lose_context")?.loseContext();
   try {
@@ -52,7 +52,8 @@ export async function make({ story, tiles, width, height, fps, opt, progress, st
     const views = [];
     for (let i = 0; i < N; i += Math.round(fps / 15)) views.push(art.view((i + 0.5) / fps));
     progress("map", 0);
-    const count = await prefetch(globe, views, size, (p) => progress("map", p), stop);
+    const map = prefetch(globe, views, size, (p) => progress("map", p), () => over || stop());
+    map.catch((e) => (fail ??= e));
     for (let i = 0; i < N; i++) {
       if (stop()) return null;
       if (fail) throw fail;
@@ -68,11 +69,13 @@ export async function make({ story, tiles, width, height, fps, opt, progress, st
         await nap();
       }
     }
+    const count = await map;
     await enc.flush();
     if (fail) throw fail;
     muxer.finalize();
     return { blob: new Blob([muxer.target.buffer], { type: "video/mp4" }), frames: out, tiles: count, bytes: tiles.bytes, calls: tiles.calls };
   } finally {
+    over = true;
     if (enc.state !== "closed") enc.close();
     drop();
     wake?.();

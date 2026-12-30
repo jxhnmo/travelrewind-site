@@ -1,5 +1,5 @@
-import { R } from "./parse.js";
-import { at, cl, mix, ss, vec } from "./story.js";
+import { R } from "./parse.js?v=e89d9596";
+import { at, cl, mix, ss, vec } from "./story.js?v=e89d9596";
 
 const GOLD = "#ffc83d";
 const FONT = "Geist,-apple-system,Segoe UI,sans-serif";
@@ -66,26 +66,9 @@ export function painter(canvas, globe, story, opt) {
     x.fillStyle = fill;
     x.fill();
   };
-  const heading = (m, T) => {
-    let sx = 0, sy = 0, c = 0, mx = 0, my = 0, mt = 0;
-    const q = [], e0 = cl(m.e(T), 0.03, 0.97);
-    for (let k = -8; k <= 8; k++) {
-      const t = k / 8, e = e0 + t * Math.min(0.12, 40 / m.L + 0.03);
-      if (e < 0 || e > 1) continue;
-      const v = pj(at(m, e)[1]);
-      if (!v) continue;
-      const w = Math.exp(-2 * t * t);
-      q.push([t, v, w]);
-      c += w;
-      mt += w * t;
-      mx += w * v[0];
-      my += w * v[1];
-    }
-    for (const [t, v, w] of q) {
-      sx += w * (t - mt / c) * (v[0] - mx / c);
-      sy += w * (t - mt / c) * (v[1] - my / c);
-    }
-    return sx || sy ? Math.atan2(sy, sx) : 0;
+  const heading = (T, p, h, r) => {
+    const q = pj(story.icons.ahead(T, p, r * 0.02));
+    return q ? Math.atan2(q[1] - h[1], q[0] - h[0]) : 0;
   };
   const box = (X, Y, w, h, r, c) => {
     x.beginPath();
@@ -142,12 +125,19 @@ export function painter(canvas, globe, story, opt) {
     x.shadowBlur = 0;
     box(-12, -5, 18, 10, 2, "#2f7fe0");
   });
-  const train = (m, e, h) => {
+  const train = (ci, e, h, ang) => {
     const G = 1.35 * U, step = 4 * G, NB = 34, CL = 34;
     const walk = (dir, n) => {
       const o = [];
-      let a = h, need = step, i = at(m, e)[0] - (dir < 0 ? 1 : 0);
-      for (; i >= 0 && i < m.v.length && o.length < n; i += dir) {
+      let a = h, need = step, c = ci, m = story.mv[c], i = at(m, e)[0] - (dir < 0 ? 1 : 0);
+      for (; o.length < n; i += dir) {
+        if (i < 0 || i >= m.v.length) {
+          const z = story.mv[c + dir];
+          if (!z || Math.abs(dir < 0 ? m.s0 - z.s1 : z.s0 - m.s1) > 0.5 || z.type !== "train") break;
+          c += dir;
+          m = z;
+          i = dir < 0 ? m.v.length - 1 : 0;
+        }
         const b = pj(m.v[i]);
         if (!b) break;
         let d = Math.hypot(b[0] - a[0], b[1] - a[1]);
@@ -162,7 +152,7 @@ export function painter(canvas, globe, story, opt) {
       }
       return o;
     };
-    const B = walk(-1, NB), F = walk(1, 10), len = (B.length * step) / G, ang = heading(m, m.s0 + (m.s1 - m.s0) * cl(e, 0.05, 0.95));
+    const B = walk(-1, NB), F = walk(1, 10), len = (B.length * step) / G;
     const grow = (q, n, s) => {
       const l = q.length > 8 ? [q.at(-1), q.at(-8)] : null, d = l ? Math.atan2(l[0][1] - l[1][1], l[0][0] - l[1][0]) : ang + (s < 0 ? Math.PI : 0);
       let p = q.at(-1) || h;
@@ -240,9 +230,9 @@ export function painter(canvas, globe, story, opt) {
     x.strokeStyle = "rgba(255,212,110,.9)";
     x.lineWidth = 2.4 * U * fat;
     x.stroke();
-    let head = null;
     for (const [m, i, age] of hot) {
-      const e = i === ci ? ce : 1, k = age <= 0 ? 1 : 1 - age / 0.45, h = part(m, e);
+      const e = i === ci ? ce : 1, k = age <= 0 ? 1 : 1 - age / 0.45;
+      part(m, e);
       x.strokeStyle = `rgba(255,170,30,${0.3 * k})`;
       x.lineWidth = 14 * U;
       x.stroke();
@@ -252,7 +242,6 @@ export function painter(canvas, globe, story, opt) {
       x.strokeStyle = GOLD;
       x.lineWidth = (2.4 + 2.6 * k) * U;
       x.stroke();
-      if (i === ci && e < 1 && h) head = [m, e, h];
     }
     for (const p of pins) {
       if (p.t > T) continue;
@@ -268,19 +257,16 @@ export function painter(canvas, globe, story, opt) {
       }
       dot(q, 6 * U * ss(0, 0.2, T - p.t), "#fff");
     }
-    if (head) {
-      const [m, e, h] = head, k = m.show(T);
-      if (k > 0) {
-        x.save();
-        x.globalAlpha = k;
-        const a = m.type === "train" ? 0 : heading(m, T);
-        if (m.type === "fly") plane(h, a);
-        else if (m.type === "drive") car(h, a);
-        else if (m.type === "train") train(m, e, h);
-        else if (m.type === "boat") boat(h, a);
-        else dot(h, 9 * U, GOLD);
-        x.restore();
-      }
+    const p = ci < 0 ? story.mv[0].v[0] : at(cur, ce)[1], h = pj(p), a = h && heading(T, p, h, r);
+    for (const [type, k] of h ? story.icons(T) : []) {
+      x.save();
+      x.globalAlpha = k;
+      if (type === "fly") plane(h, a);
+      else if (type === "drive") car(h, a);
+      else if (type === "train") train(Math.max(0, ci), ce, h, a);
+      else if (type === "boat") boat(h, a);
+      else dot(h, 9 * U, GOLD);
+      x.restore();
     }
     if (end > 0.35) {
       const al = ss(0.35, 1, end), used = [[0, 0, W, 330 * U], [0, H - (V ? 640 : 190) * U, W, H]];

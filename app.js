@@ -1,15 +1,15 @@
-import { MAP, MARK, CREDIT } from "./config.js";
-import { Tiles, Globe } from "./globe.js";
-import { build, cityFinder } from "./story.js";
-import { painter } from "./draw.js";
-import { make, codec } from "./export.js";
-import { gcd } from "./parse.js";
+import { MAP, MARK, CREDIT } from "./config.js?v=e89d9596";
+import { Tiles, Globe } from "./globe.js?v=e89d9596";
+import { build, cityFinder } from "./story.js?v=e89d9596";
+import { painter } from "./draw.js?v=e89d9596";
+import { make, codec } from "./export.js?v=e89d9596";
+import { gcd } from "./parse.js?v=e89d9596";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js", { type: "module" });
+const worker = new Worker("worker.js?v=e89d9596", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
@@ -292,12 +292,14 @@ $("edit").onsubmit = async (e) => {
   try {
     lock = await navigator.wakeLock?.request("screen").catch(() => null);
     const [w, h] = size(), fps = phone ? 30 : 60, t0 = performance.now();
-    let v0 = 0;
+    let v0 = 0, got = 0, drawn = 0;
     const r = await make({
       story, tiles, width: w, height: h, fps, opt,
       stop: () => halt,
       progress: (k, p) => {
-        $("bar").value = k === "map" ? p * 0.25 : 0.25 + p * 0.75;
+        if (k === "map") got = p;
+        else drawn = p;
+        $("bar").value = got * 0.25 + drawn * 0.75;
         if (k === "video") {
           v0 ||= performance.now();
           const s = p > 0.04 ? Math.ceil((((performance.now() - v0) / p) * (1 - p)) / 1000) : 0;
