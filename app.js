@@ -1,15 +1,16 @@
-import { MAP, MARK, CREDIT } from "./config.js?v=e89d9596";
-import { Tiles, Globe } from "./globe.js?v=e89d9596";
-import { build, cityFinder } from "./story.js?v=e89d9596";
-import { painter } from "./draw.js?v=e89d9596";
-import { make, codec } from "./export.js?v=e89d9596";
-import { gcd } from "./parse.js?v=e89d9596";
+import { MAP, MARK, CREDIT } from "./config.js?v=86de8f6d";
+import { Tiles, Globe } from "./globe.js?v=86de8f6d";
+import { build, cityFinder } from "./story.js?v=86de8f6d";
+import { painter } from "./draw.js?v=86de8f6d";
+import { make, codec } from "./export.js?v=86de8f6d";
+import { gcd } from "./parse.js?v=86de8f6d";
+import { count, start } from "./count.js?v=86de8f6d";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=e89d9596", { type: "module" });
+const worker = new Worker("worker.js?v=86de8f6d", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
@@ -63,8 +64,27 @@ function oops(e) {
 }
 const clear = () => ($("error").hidden = true);
 
+let names = null, turn = 0;
+async function places() {
+  for (let n = 0; ; n++) {
+    try {
+      const r = await fetch("cities.json");
+      if (!r.ok) throw new Error(r.status);
+      return cityFinder(await r.json());
+    } catch {
+      if (n === 3) throw new Error("The place names couldn't load. Check your connection and try again.");
+      await new Promise((r) => setTimeout(r, 500 * 2 ** n));
+    }
+  }
+}
+const load = () => (names ??= places().then((f) => (finder = f), (e) => {
+  names = null;
+  throw e;
+}));
+
 async function rebuild() {
-  if (!finder) return;
+  if (!finder) await load();
+  const mine = ++turn;
   const [w, h] = size(), k = 540 / Math.min(w, h), cv = $("view");
   let mv, from, to;
   if (!source) {
@@ -78,6 +98,7 @@ async function rebuild() {
     to = Math.min(+new Date(d.getFullYear(), d.getMonth() + 1, 1), Date.now());
     if (to <= from) throw new Error("The end month is before the start month.");
     ({ mv } = await ask({ from, to, privacy: $("hide").checked }));
+    if (mine !== turn) return;
   }
   const s = build({ mv, title: $("title").value.trim() || `My ${new Date(from).getFullYear()}`, seconds: +pick("len"), vertical: h > w, names: finder, from, to, km: pick("unit") === "km" });
   story = s;
@@ -106,6 +127,7 @@ async function refresh(reset) {
   try {
     clear();
     await rebuild();
+    if (!story) return;
     if (reset) T = 0;
     T = Math.min(T, story.total - 0.01);
     $("make").disabled = false;
@@ -136,6 +158,7 @@ function setPlay(v) {
 }
 $("play").onclick = () => setPlay(!playing);
 $("seek").oninput = (e) => {
+  if (!story) return;
   setPlay(false);
   T = (e.target.value / 1000) * story.total;
 };
@@ -159,6 +182,10 @@ async function open(f) {
     $("from").value = +at(yr[0]);
     $("to").value = +at(yr.at(-1));
     source = { file: true };
+    if (!finder) {
+      $("workTitle").textContent = "Loading place names";
+      $("workText").textContent = "Your internet is slow, so this can take a moment.";
+    }
     $("title").value = `My ${y}`;
     $("dates").hidden = $("hideRow").hidden = false;
     await rebuild();
@@ -166,7 +193,9 @@ async function open(f) {
     setPlay(true);
     $("make").disabled = false;
     show("edit");
+    count("file_added");
   } catch (e) {
+    count("file_failed");
     source = null;
     show("start");
     oops(e);
@@ -265,6 +294,7 @@ $("useCities").onclick = async () => {
   await refresh(true);
   setPlay(true);
   show("edit");
+  count("cities_added", { cities: chosen.length });
 };
 
 $("edit").onchange = () => refresh();
@@ -279,7 +309,7 @@ $("again").onclick = () => {
 
 $("edit").onsubmit = async (e) => {
   e.preventDefault();
-  if (busy) return;
+  if (busy || !story) return;
   clear();
   busy = true;
   halt = false;
@@ -289,6 +319,8 @@ $("edit").onsubmit = async (e) => {
   $("stop").hidden = false;
   show("work");
   let lock = null;
+  const about = { seconds: story.total, shape: pick("shape"), quality: pick("q"), from: source?.cities ? "cities" : "timeline" };
+  count("video_started", about);
   try {
     lock = await navigator.wakeLock?.request("screen").catch(() => null);
     const [w, h] = size(), fps = phone ? 30 : 60, t0 = performance.now();
@@ -308,6 +340,7 @@ $("edit").onsubmit = async (e) => {
       },
     });
     if (!r) {
+      count("video_cancelled", about);
       show("edit");
       return;
     }
@@ -322,8 +355,10 @@ $("edit").onsubmit = async (e) => {
     $("save").hidden = can;
     $("doneText").textContent = `${story.total} seconds, ${Math.max(1, Math.round(r.blob.size / 1e6))} MB. Add your music when you post it.`;
     show("done");
+    count("video_finished", { ...about, took_seconds: Math.round(window.lastExport.ms / 1000) });
     $("result").play().catch(() => {});
   } catch (err) {
+    count("video_failed", { ...about, error_type: err?.name || "unknown" });
     show("edit");
     oops(err);
   } finally {
@@ -333,19 +368,21 @@ $("edit").onsubmit = async (e) => {
 };
 $("stop").onclick = () => (halt = true);
 $("back").onclick = () => show("edit");
-$("share").onclick = () => navigator.share({ files: [file] }).catch((e) => e.name !== "AbortError" && ($("save").hidden = false));
+$("share").onclick = () => navigator.share({ files: [file] }).then(() => count("video_shared")).catch((e) => e.name !== "AbortError" && ($("save").hidden = false));
+$("save").addEventListener("click", () => count("video_saved"));
 
 try {
-  finder = cityFinder(await (await fetch("cities.json")).json());
   await document.fonts.load("700 40px Geist").catch(() => {});
   if (phone) document.querySelector("input[name=q][value='720']").checked = true;
   await rebuild();
-  setPlay(playing);
-  if (!playing) T = story.total - 1.2;
-  show("start");
-  requestAnimationFrame(loop);
+  if (!source && !$("start").hidden) {
+    setPlay(playing);
+    if (!playing) T = story.total - 1.2;
+    show("start");
+  }
   codec(720, 1280, 30).then((c) => c || oops("This browser can play the preview but can't save videos. Use Safari on iOS 16.4 or later, or Chrome."));
 } catch (e) {
-  show("start");
-  oops(e);
+  if (!$("start").hidden) oops(e);
 }
+start();
+requestAnimationFrame(loop);
