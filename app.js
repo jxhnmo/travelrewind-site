@@ -1,17 +1,17 @@
-import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=b7363d01";
-import { Tiles, Globe } from "./globe.js?v=b7363d01";
-import { build, cityFinder } from "./story.js?v=b7363d01";
-import { placeSearch, part } from "./search.js?v=b7363d01";
-import { painter } from "./draw.js?v=b7363d01";
-import { make, codec } from "./export.js?v=b7363d01";
-import { gcd } from "./parse.js?v=b7363d01";
-import { count, start } from "./count.js?v=b7363d01";
+import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=69760737";
+import { Tiles, Globe } from "./globe.js?v=69760737";
+import { build, cityFinder } from "./story.js?v=69760737";
+import { placeSearch, part } from "./search.js?v=69760737";
+import { painter } from "./draw.js?v=69760737";
+import { make, codec } from "./export.js?v=69760737";
+import { gcd } from "./parse.js?v=69760737";
+import { count, start } from "./count.js?v=69760737";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=b7363d01", { type: "module" });
+const worker = new Worker("worker.js?v=69760737", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);

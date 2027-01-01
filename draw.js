@@ -1,5 +1,5 @@
-import { R } from "./parse.js?v=b7363d01";
-import { at, cl, mix, ss, vec } from "./story.js?v=b7363d01";
+import { R } from "./parse.js?v=69760737";
+import { at, cl, mix, ss, vec } from "./story.js?v=69760737";
 
 const GOLD = "#ffc83d";
 const FONT = "Geist,-apple-system,Segoe UI,sans-serif";

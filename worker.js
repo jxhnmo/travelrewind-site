@@ -1,5 +1,5 @@
-import { read, months, moves } from "./parse.js?v=b7363d01";
-import { readPhotos, readPlaces, photoMoves, photoMonths } from "./photos.js?v=b7363d01";
+import { read, months, moves } from "./parse.js?v=69760737";
+import { readPhotos, readPlaces, photoMoves, photoMonths } from "./photos.js?v=69760737";
 
 let src = null, shots = null;
 self.onmessage = async ({ data }) => {

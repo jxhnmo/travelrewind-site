@@ -1,6 +1,6 @@
-import { Muxer, ArrayBufferTarget } from "./lib/mp4-muxer.mjs?v=b7363d01";
-import { Globe } from "./globe.js?v=b7363d01";
-import { painter } from "./draw.js?v=b7363d01";
+import { Muxer, ArrayBufferTarget } from "./lib/mp4-muxer.mjs?v=69760737";
+import { Globe } from "./globe.js?v=69760737";
+import { painter } from "./draw.js?v=69760737";
 
 const CODECS = ["avc1.640033", "avc1.64002a", "avc1.640028", "avc1.4d0028", "avc1.42002a", "avc1.420028"];
 
