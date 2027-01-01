@@ -1,17 +1,17 @@
-import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=a80310ac";
-import { Tiles, Globe } from "./globe.js?v=a80310ac";
-import { build, cityFinder } from "./story.js?v=a80310ac";
-import { placeSearch } from "./search.js?v=a80310ac";
-import { painter } from "./draw.js?v=a80310ac";
-import { make, codec } from "./export.js?v=a80310ac";
-import { gcd } from "./parse.js?v=a80310ac";
-import { count, start } from "./count.js?v=a80310ac";
+import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=22efefe3";
+import { Tiles, Globe } from "./globe.js?v=22efefe3";
+import { build, cityFinder } from "./story.js?v=22efefe3";
+import { placeSearch } from "./search.js?v=22efefe3";
+import { painter } from "./draw.js?v=22efefe3";
+import { make, codec } from "./export.js?v=22efefe3";
+import { gcd } from "./parse.js?v=22efefe3";
+import { count, start } from "./count.js?v=22efefe3";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=a80310ac", { type: "module" });
+const worker = new Worker("worker.js?v=22efefe3", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
@@ -92,7 +92,7 @@ async function rebuild() {
   if (!finder) await load();
   const mine = ++turn;
   const [w, h] = size(), k = 540 / Math.min(w, h), cv = $("view");
-  let mv, from, to, places = false, stops = [], named = finder, area;
+  let mv, from, to, places = false, all = [], named = finder, area;
   if (!source) {
     from = +new Date(YEAR, 0, 1);
     to = +new Date(YEAR + 1, 0, 1);
@@ -103,9 +103,11 @@ async function rebuild() {
     const d = new Date(+$("to").value);
     to = Math.min(+new Date(d.getFullYear(), d.getMonth() + 1, 1), Date.now());
     if (to <= from) throw new Error("The end month is before the start month.");
-    ({ mv, places, stops = [] } = await ask({ from, to, privacy: $("hide").checked, skip: [...gone.values()].flatMap((g) => g.all) }));
+    ({ mv, places, all = [] } = await ask({ from, to, privacy: $("hide").checked, ...picks() }));
     if (mine !== turn) return;
   }
+  drawSpots(all, from, to);
+  if (places) named = { near: (p) => extra.find((q) => q.on && gcd(q.p, p) < 0.01) || finder.near(p) };
   const s = build({ mv, title: $("title").value.trim() || `My ${new Date(from).getFullYear()}`, seconds: +pick("len"), vertical: h > w, names: named, from, to, km: pick("unit") === "km", places, area });
   story = s;
   if (cv.width !== Math.round(w * k) || cv.height !== Math.round(h * k) || !globe) {
@@ -125,39 +127,66 @@ async function rebuild() {
   const longer = +pick("len") < 60;
   $("fits").hidden = story.shown >= story.every;
   $("fits").textContent = `Stops at ${story.shown} of ${story.every} main places. ${longer ? "A longer video shows more." : source?.cities ? "" : "Pick fewer months to see more."}`.trim();
-  drawSpots(places ? story.places : [], stops);
   $("summary").textContent = `${places ? `${spots}${c > 1 ? ` in ${c} countries` : ""}` : `${n(story.km)} ${story.unit ? "km" : "miles"} across ${spots}`}.${source?.note || ""}`;
   window.story = story;
 }
 
-const gone = new Map();
-function drawSpots(list, stops) {
-  const keyed = (q) => `${q.name}, ${q.region}`, rows = [...list.map((q) => [q, false]), ...[...gone.values()].map((q) => [q, true])];
-  $("spots").hidden = !rows.length;
-  $("spotCount").textContent = list.length;
-  $("spotList").replaceChildren(...rows.map(([q, out]) => {
-    const li = document.createElement("li"), d = document.createElement("div"), name = document.createElement("span"), small = document.createElement("small"), b = document.createElement("button");
-    const n = out ? q.photos : stops.reduce((a, v) => a + (q.all.some((p) => gcd(p, v.p) < 0.01) ? v.n : 0), 0);
+const flips = new Map();
+let extra = [];
+const picks = () => {
+  const f = [...flips.values()], pts = (on) => f.filter((x) => x.on === on).flatMap((x) => x.pts);
+  return { skip: pts(false), keep: pts(true), extra: extra.filter((q) => q.on).map(({ p, t }) => ({ p, t })) };
+};
+const dated = (t) => new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+function drawSpots(all, from, to) {
+  const rows = new Map();
+  for (const q of all) {
+    const n = finder.near(q.p) || { name: "Unnamed place", region: q.p.map((v) => v.toFixed(1)).reverse().join(", ") }, key = `${n.name}, ${n.region}`, had = rows.get(key);
+    if (!had) rows.set(key, { key, name: n.name, region: n.region, n: q.n, t: q.t, on: q.on, auto: q.auto, pts: [q.p] });
+    else Object.assign(had, { n: had.n + q.n, on: had.on || q.on, auto: had.auto && q.auto, t: Math.min(had.t, q.t) }).pts.push(q.p);
+  }
+  const mine = extra.filter((q) => q.t >= from && q.t < to).map((q) => ({ key: `added ${q.id}`, name: q.name, region: q.region, t: q.t, on: q.on, own: q }));
+  const list = [...rows.values(), ...mine].sort((a, b) => !!b.auto - !!a.auto || a.t - b.t), held = document.activeElement?.dataset?.key;
+  $("spots").hidden = !list.length;
+  $("spotCount").textContent = `${list.filter((q) => q.on).length} of ${list.length}`;
+  $("when").min = day(from);
+  $("when").max = day(to - 1);
+  $("spotList").replaceChildren(...list.map((q) => {
+    const li = document.createElement("li"), l = document.createElement("label"), name = document.createElement("span"), small = document.createElement("small"), c = document.createElement("input");
     name.textContent = q.name;
-    small.textContent = `${q.region} · ${n} photo${s(n)}`;
+    small.textContent = `${q.region} · ${q.own ? `added for ${dated(q.t)}` : `${q.n} photo${s(q.n)}`}${q.auto && !q.on ? ". Off because it may be someone else's photo or a wrong location." : ""}`;
     name.append(small);
-    b.type = "button";
-    b.textContent = out ? "Put back" : "Remove";
-    b.setAttribute("aria-label", `${b.textContent} ${q.name}`);
-    b.onclick = async () => {
-      out ? gone.delete(keyed(q)) : gone.set(keyed(q), { ...q, photos: n });
+    c.type = "checkbox";
+    c.setAttribute("role", "switch");
+    c.setAttribute("aria-label", q.name);
+    c.setAttribute("aria-description", small.textContent);
+    c.dataset.key = q.key;
+    c.checked = q.on;
+    c.onchange = async (e) => {
+      e.stopPropagation();
+      const set = (on) => {
+        if (q.own) return (q.own.on = on);
+        for (const [k, f] of flips) if (f.pts.some((a) => q.pts.some((b) => gcd(a, b) < 12))) flips.delete(k);
+        flips.set(q.key, { on, pts: q.pts });
+      };
+      const on = c.checked;
+      set(on);
       await refresh();
-      if (out || !$("make").disabled) return;
-      gone.delete(keyed(q));
+      if (on || !$("make").disabled) return;
+      set(true);
       await refresh();
       oops(new Error("A video needs at least two places that aren't next to each other."));
     };
-    li.className = out ? "out" : "";
-    d.append(name, b);
-    li.append(d);
+    l.append(name, c);
+    li.append(l);
     return li;
   }));
+  if (held) [...$("spotList").querySelectorAll("input")].find((c) => c.dataset.key === held)?.focus({ preventScroll: true });
 }
+const day = (t) => {
+  const d = new Date(t), two = (v) => String(v).padStart(2, "0");
+  return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`;
+};
 
 let queued = false;
 async function refresh(reset) {
@@ -217,7 +246,7 @@ async function open(f) {
   if (!f) return;
   const pasted = typeof f === "string", photos = pasted || Array.isArray(f);
   clear();
-  gone.clear();
+  forget();
   $("workTitle").textContent = photos ? "Reading your photos" : "Reading your Timeline";
   $("workText").textContent = photos ? "Looking for where and when each one was taken." : "Big files can take a few seconds.";
   $("bar").removeAttribute("value");
@@ -324,7 +353,6 @@ for (const n of ["dragover", "dragleave", "drop"])
   });
 
 const chosen = [];
-let hits = [], sel = 0;
 function drawStops() {
   $("stops").replaceChildren(...chosen.map((c, i) => {
     const li = document.createElement("li"), d = document.createElement("div"), s = document.createElement("span"), x = document.createElement("button");
@@ -353,40 +381,107 @@ function drawStops() {
   $("useCities").disabled = chosen.length < 2;
   $("city").placeholder = chosen.length ? "Where next?" : "Start with home";
 }
-function drawHits() {
-  $("hits").replaceChildren(...hits.map((h, i) => {
-    const li = document.createElement("li"), s = document.createElement("small");
-    li.role = "option";
-    li.setAttribute("aria-selected", i === sel);
-    s.textContent = " " + h.region;
-    li.append(h.name, s);
-    li.onpointerdown = (e) => {
+function combo(input, box, none, take) {
+  let hits = [], sel = 0;
+  const draw = () => {
+    box.replaceChildren(...hits.map((h, i) => {
+      const li = document.createElement("li"), s = document.createElement("small");
+      li.role = "option";
+      li.setAttribute("aria-selected", i === sel);
+      s.textContent = " " + h.region;
+      li.append(h.name, s);
+      li.onpointerdown = (e) => {
+        e.preventDefault();
+        pick(i);
+      };
+      return li;
+    }));
+    input.setAttribute("aria-expanded", hits.length > 0);
+  };
+  const shut = () => {
+    hits = [];
+    draw();
+  };
+  const pick = (i) => {
+    const h = hits[i];
+    if (!h || take(h) === false) return;
+    shut();
+    none.hidden = true;
+  };
+  const look = () => {
+    const q = input.value.trim();
+    hits = (q && search?.search(q)) || [];
+    sel = 0;
+    draw();
+    none.hidden = hits.length > 0 || q.length < 3;
+    none.textContent = towns === "ready" ? "No match. Check the spelling or try a bigger place nearby." : towns === "failed" ? "No match. Smaller towns couldn't load, so check your connection and type again." : "Loading smaller towns...";
+  };
+  input.oninput = () => {
+    if (towns === "failed") moreTowns();
+    look();
+  };
+  input.onblur = shut;
+  input.onkeydown = (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
       e.preventDefault();
-      take(i);
-    };
-    return li;
-  }));
-  $("city").setAttribute("aria-expanded", hits.length > 0);
+      sel = Math.max(0, Math.min(hits.length - 1, sel + (e.key === "ArrowDown" ? 1 : -1)));
+      draw();
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      pick(sel);
+    } else if (e.key === "Escape") shut();
+  };
+  return { input, look, clear: () => ((input.value = ""), (none.hidden = true), shut()) };
 }
-function take(i) {
-  if (!hits[i]) return;
-  const h = hits[i];
-  if (chosen.length && gcd(chosen.at(-1).p, h.p) < 1) return;
+const city = combo($("city"), $("hits"), $("nohit"), (h) => {
+  if (chosen.length && gcd(chosen.at(-1).p, h.p) < 1) return false;
   chosen.push({ ...h });
   $("city").value = "";
-  hits = [];
-  drawHits();
-  $("nohit").hidden = true;
   drawStops();
-}
-function look() {
-  const q = $("city").value.trim();
-  hits = (q && search?.search(q)) || [];
-  sel = 0;
-  drawHits();
-  $("nohit").hidden = hits.length > 0 || q.length < 3;
-  $("nohit").textContent = towns === "ready" ? "No match. Check the spelling or try a bigger place nearby." : towns === "failed" ? "No match. Smaller towns couldn't load, so check your connection and type again." : "Loading smaller towns...";
-}
+});
+let found = null, made = 0;
+const spot = combo($("spot"), $("spotHits"), $("spotNone"), (h) => {
+  found = h;
+  $("spot").value = h.name;
+  canAdd();
+});
+const canAdd = () => {
+  const w = $("when"), say = (v) => new Date(v + "T12:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }), out = w.value && !w.validity.valid;
+  $("addSpot").disabled = !found || !w.value || !!out;
+  $("whenNote").hidden = !out;
+  $("whenNote").textContent = out ? `Pick a date from ${say(w.min)} to ${say(w.max)}.` : "";
+};
+const forget = () => {
+  flips.clear();
+  extra = [];
+  found = null;
+  spot.clear();
+  $("when").value = "";
+  canAdd();
+  $("spots").open = $("addOne").open = false;
+};
+$("spots").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" || e.target.tagName !== "INPUT") return;
+  e.preventDefault();
+  if (e.target === $("when")) $("addSpot").click();
+});
+$("spot").addEventListener("input", () => {
+  found = null;
+  canAdd();
+});
+$("when").oninput = canAdd;
+for (const n of ["spot", "when"]) $(n).addEventListener("change", (e) => e.stopPropagation());
+$("addSpot").onclick = async () => {
+  const [y, m, d] = $("when").value.split("-");
+  extra.push({ ...found, id: ++made, on: true, t: Math.min(+new Date(y, m - 1, d, 12), Date.now() - 1) });
+  found = null;
+  spot.clear();
+  $("when").value = "";
+  canAdd();
+  $("addOne").open = false;
+  await refresh();
+};
+$("addOne").addEventListener("toggle", () => $("addOne").open && moreTowns());
 async function moreTowns() {
   if (towns && towns !== "failed") return;
   towns = "loading";
@@ -399,30 +494,9 @@ async function moreTowns() {
   } catch {
     towns = "failed";
   }
-  if (document.activeElement === $("city")) look();
+  for (const c of [city, spot]) if (document.activeElement === c.input) c.look();
 }
 $("typed").addEventListener("toggle", () => $("typed").open && moreTowns());
-$("city").oninput = () => {
-  if (towns === "failed") moreTowns();
-  look();
-};
-$("city").onblur = () => {
-  hits = [];
-  drawHits();
-};
-$("city").onkeydown = (e) => {
-  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
-    e.preventDefault();
-    sel = Math.max(0, Math.min(hits.length - 1, sel + (e.key === "ArrowDown" ? 1 : -1)));
-    drawHits();
-  } else if (e.key === "Enter") {
-    e.preventDefault();
-    take(sel);
-  } else if (e.key === "Escape") {
-    hits = [];
-    drawHits();
-  }
-};
 $("useCities").onclick = async () => {
   source = { cities: chosen.map((c) => ({ ...c })) };
   $("title").value = `My ${YEAR}`;
@@ -437,7 +511,7 @@ $("edit").onchange = () => refresh();
 $("title").oninput = () => refresh();
 $("again").onclick = () => {
   source = null;
-  gone.clear();
+  forget();
   clear();
   $("title").value = "";
   refresh(true);

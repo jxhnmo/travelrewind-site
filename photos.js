@@ -1,4 +1,4 @@
-import { gcd } from "./parse.js?v=a80310ac";
+import { gcd } from "./parse.js?v=22efefe3";
 
 const text = (v, a, n) => {
   let s = "";
@@ -167,10 +167,11 @@ function visits(list) {
     if (c?.area === q.area) {
       c.b = q.t;
       c.n += q.n || 1;
+      for (const i of q.items || [q]) c.items.push(i);
       c.end = q.end || q.p;
       c.lo = q.lo ?? q.t;
       c.rough ||= q.rough;
-    } else o.push({ area: q.area, a: q.a ?? q.t, b: q.b ?? q.t, t: q.b ?? q.t, n: q.n || 1, p: q.p, end: q.end || q.p, hi: q.hi ?? q.t, lo: q.lo ?? q.t, rough: q.rough });
+    } else o.push({ area: q.area, a: q.a ?? q.t, b: q.b ?? q.t, t: q.b ?? q.t, n: q.n || 1, items: q.items ? [...q.items] : [q], p: q.p, end: q.end || q.p, hi: q.hi ?? q.t, lo: q.lo ?? q.t, rough: q.rough });
     o.at(-1).t = o.at(-1).b;
   }
   return o;
@@ -205,17 +206,31 @@ const blur = (p) => {
   return [Math.max(-180, Math.min(180, Math.round(p[0] / w) * w)), lat];
 };
 
-export function photoMoves(list, from, to, privacy, skip = []) {
-  const mine = list.filter((x) => x.t >= from && x.t < to);
-  areas(mine);
-  const at = (v) => (privacy ? blur(v.area.p) : v.area.p), mv = [];
-  const stops = steady(visits(mine.filter((q) => !skip.some((p) => gcd(p, q.area.p) < 12))), mine.length >= 500);
+export function photoMoves(list, from, to, privacy, { skip = [], keep = [], extra = [] } = {}) {
+  const mine = list.filter((x) => x.t >= from && x.t < to), mv = [], found = new Map();
+  areas(list);
+  const at = (a) => (privacy && !a.own ? blur(a.p) : a.p), near = (l, a) => l.some((p) => gcd(p, a.p) < 12);
+  const sure = new Set(steady(visits(mine), mine.length >= 500).flatMap((v) => v.items));
+  for (const q of mine) {
+    const a = q.area;
+    if (!found.has(a)) found.set(a, { p: at(a), n: 0, auto: true, on: false, t: q.t, off: near(skip, a), keep: near(keep, a) });
+    const f = found.get(a);
+    f.n++;
+    if (sure.has(q)) f.auto = false;
+  }
+  const use = mine.filter((q) => {
+    const f = found.get(q.area), on = !f.off && (sure.has(q) || (f.auto && f.keep));
+    if (on) f.on = true;
+    return on;
+  });
+  for (const { p, t } of extra) if (t >= from && t < to) use.push({ p, t, area: { p, own: true }, lo: t - 12 * HOUR, hi: t + 12 * HOUR });
+  const stops = visits(use.sort((a, b) => a.t - b.t));
   for (let i = 1; i < stops.length; i++) {
     const a = stops[i - 1], b = stops[i], D = gcd(a.area.p, b.area.p), gap = Math.max(b.hi - a.lo, 6e4);
     const type = D > 3000 || (D > 1000 && (D * HOUR) / gap > 250) ? "fly" : "move";
-    mv.push({ a: Math.max(a.b, b.a - (type === "fly" ? D / 800 + 1 : D / 80) * HOUR), b: b.a, type, km: D, pts: [at(a), at(b)] });
+    mv.push({ a: Math.max(a.b, b.a - (type === "fly" ? D / 800 + 1 : D / 80) * HOUR), b: b.a, type, km: D, pts: [at(a.area), at(b.area)] });
   }
-  return { mv, places: true, stops: stops.map((v) => ({ p: at(v), n: v.n })) };
+  return { mv, places: true, all: [...found.values()].map(({ p, n, auto, on, t }) => ({ p, n, auto, on, t })) };
 }
 
 export function photoMonths(list) {

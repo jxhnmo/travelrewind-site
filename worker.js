@@ -1,5 +1,5 @@
-import { read, months, moves } from "./parse.js?v=a80310ac";
-import { readPhotos, readPlaces, photoMoves, photoMonths } from "./photos.js?v=a80310ac";
+import { read, months, moves } from "./parse.js?v=22efefe3";
+import { readPhotos, readPlaces, photoMoves, photoMonths } from "./photos.js?v=22efefe3";
 
 let src = null, shots = null;
 self.onmessage = async ({ data }) => {
@@ -24,7 +24,7 @@ self.onmessage = async ({ data }) => {
       });
       if (r.list.length) (shots = r.list), (src = null);
       self.postMessage({ id: data.id, months: photoMonths(r.list), all: r.all, used: r.list.length, undated: r.undated, rough: r.list.filter((q) => q.rough).length });
-    } else if (shots) self.postMessage({ id: data.id, ...photoMoves(shots, data.from, data.to, data.privacy, data.skip) });
+    } else if (shots) self.postMessage({ id: data.id, ...photoMoves(shots, data.from, data.to, data.privacy, data) });
     else self.postMessage({ id: data.id, ...moves(src, data.from, data.to, data.privacy) });
   } catch (e) {
     self.postMessage({ id: data.id, error: e.message });
