@@ -1,4 +1,4 @@
-import { gcd, R } from "./parse.js?v=88e8c82f";
+import { gcd, R } from "./parse.js?v=a80310ac";
 
 const rad = Math.PI / 180;
 export const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
@@ -43,17 +43,6 @@ export function cityFinder(db) {
           }
         }
       return best ? { name: best[0], region: region(best), country: regions.of(best[2]) || best[2] } : null;
-    },
-    search(q) {
-      const n = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-      q = n(q.trim());
-      if (q.length < 2) return [];
-      const o = [];
-      for (const c of db.c) {
-        if (n(c[0]).startsWith(q)) o.push({ name: c[0], region: region(c), p: [c[4], c[3]] });
-        if (o.length === 6) break;
-      }
-      return o;
     },
   };
 }
@@ -148,11 +137,11 @@ export function at(m, e) {
 const AREA = 45;
 const HOUR = 36e5;
 
-function stays(mv, from, to) {
+function stays(mv, from, to, area = AREA) {
   const o = [{ p: mv[0].pts[0], a: Math.min(from, mv[0].a), b: mv[0].a, first: 0 }];
   mv.forEach((m, i) => {
     const q = m.pts.at(-1), c = o.at(-1), next = mv[i + 1]?.a ?? Math.max(to, m.b);
-    if (gcd(c.p, q) <= AREA) {
+    if (gcd(c.p, q) <= area) {
       c.b = next;
       return;
     }
@@ -161,11 +150,11 @@ function stays(mv, from, to) {
   return o;
 }
 
-function choose(all, max, every) {
+function choose(all, max, every, area = AREA, most = max) {
   const S = all.map((s, i) => ({ ...s, i }));
   const key = [];
   for (const s of S) {
-    let k = key.find((z) => gcd(z.p, s.p) <= AREA);
+    let k = key.find((z) => gcd(z.p, s.p) <= area);
     if (!k) key.push((k = { p: s.p, n: 0, w: 0, id: key.length }));
     s.area = k;
     k.n++;
@@ -177,12 +166,15 @@ function choose(all, max, every) {
   };
   tidy();
   while (L.length > max) {
-    const seen = new Set();
+    const seen = new Set(), times = new Map();
+    for (const s of L) times.set(s.area, (times.get(s.area) || 0) + 1);
+    const again = L.some((s, i) => i && i < L.length - 1 && times.get(s.area) > 1);
+    if (!again && L.length <= most) break;
     let low = 1e9, at = -1;
     L.forEach((s, i) => {
       const fresh = !seen.has(s.area);
       seen.add(s.area);
-      if (!i || i === L.length - 1) return;
+      if (!i || i === L.length - 1 || (again && times.get(s.area) === 1)) return;
       const d = Math.max(gcd(s.p, L[i - 1].p), gcd(s.p, L[i + 1].p));
       const w = Math.log(1 + d / 25) * (fresh ? 1 : every ? 0.15 : 0.4) * (0.55 + 0.45 * Math.min(1, (s.b - s.a) / (30 * HOUR)));
       if (w < low) (low = w), (at = i);
@@ -194,8 +186,8 @@ function choose(all, max, every) {
   return L;
 }
 
-function direct(mv, from, to, max) {
-  const all = stays(mv, from, to), main = choose(all, max, true), out = [], seen = [{ p: mv[0].pts[0], leg: -1, f: 1 }];
+function direct(mv, from, to, max, most) {
+  const all = stays(mv, from, to), main = choose(all, max, true, AREA, most), out = [], seen = [{ p: mv[0].pts[0], leg: -1, f: 1 }];
   for (let n = 1; n < main.length; n++) {
     const a = main[n - 1], b = main[n], list = mv.slice(a.first, b.first), D = gcd(a.p, b.p), long = list.reduce((o, m) => (m.km > o.km ? m : o));
     list.forEach((m, i) => seen.push({ p: m.pts.at(-1), leg: n - 1, f: (i + 1) / list.length }));
@@ -216,11 +208,12 @@ function share(w, floor, total) {
   }
 }
 
-export function build({ mv, title, seconds, vertical, names, from, to, km, places }) {
+export function build({ mv, title, seconds, vertical, names, from, to, km, places, area = AREA }) {
   if (!mv.length) throw new Error("No trips found in those dates. Try a wider range.");
-  const total = seconds, intro = Math.min(2.2, total * 0.1), outro = Math.min(5, Math.max(3.4, total * 0.15)), body = total - intro - outro, max = Math.max(2, Math.floor(body / 1.15));
   let visited = null;
-  if (places) ({ mv, seen: visited } = direct(mv, from, to, max));
+  const every = new Set(choose(stays(mv, from, to, area), Infinity, places, area).map((s) => s.area)).size;
+  const total = seconds, full = every * 1.15 > total * 0.7, intro = Math.min(2.2, total * (full ? 0.08 : 0.1)), outro = Math.min(5, Math.max(full ? 2.8 : 3.4, total * 0.15)), body = total - intro - outro, max = Math.max(2, Math.floor(body / 1.15)), most = Math.max(max, Math.floor(body / 0.25));
+  if (places) ({ mv, seen: visited } = direct(mv, from, to, max, most));
   if (!mv.length) throw new Error("Those places are too close together. Try a wider range.");
   mv.forEach(shape);
   let acc = 0;
@@ -228,7 +221,7 @@ export function build({ mv, title, seconds, vertical, names, from, to, km, place
     m.k0 = acc;
     acc += m.km;
   }
-  const main = choose(stays(mv, from, to), max, places);
+  const main = choose(stays(mv, from, to, area), max, places, area, most);
   const items = [];
   const local = (list, p) => list.length && items.push({ k: "local", list, p, w: Math.min(1.1, 0.16 + 0.085 * Math.sqrt(list.length)) });
   let i = 0;
@@ -240,8 +233,8 @@ export function build({ mv, title, seconds, vertical, names, from, to, km, place
       i = s.leg + 1;
     } else if (s.leg == null) items.push({ k: "hold", list: [], p: s.p, stay: s, w: 0.45 });
     let end = next ? next.leg : mv.length - 1;
-    while (next && end > i && gcd(mv[end].pts[0], s.p) > AREA) end--;
-    if (next && gcd(mv[end].pts[0], s.p) > AREA) end = i;
+    while (next && end > i && gcd(mv[end].pts[0], s.p) > area) end--;
+    if (next && gcd(mv[end].pts[0], s.p) > area) end = i;
     local(mv.slice(i, next ? end : end + 1), s.p);
     i = Math.max(i, next ? end : end + 1);
     items.push({ k: "hold", list: [], p: s.p, w: 0.3 });
@@ -251,7 +244,7 @@ export function build({ mv, title, seconds, vertical, names, from, to, km, place
     return gcd(m.pts[0], m.pts.at(-1)) > 200 ? 0.55 : 0;
   };
   const many = mv.reduce((a, m) => a + big(m), 0), least = Math.min(0.5, (body * 0.6) / Math.max(1, many));
-  const times = share(items.map((o) => o.w), items.map((o) => o.list.reduce((a, m) => a + big(m), 0) * least * 1.15), body);
+  const quick = body / main.length < 0.9, times = share(items.map((o) => (quick ? (o.k === "leg" ? Math.sqrt(o.w) : o.w * 0.5) : o.w)), items.map((o) => o.list.reduce((a, m) => a + big(m), 0) * least * 1.15), body);
   let t = intro;
   for (const [n, o] of items.entries()) {
     o.t0 = t;
@@ -291,9 +284,10 @@ export function build({ mv, title, seconds, vertical, names, from, to, km, place
     const n = names.near(s.p);
     if (!n) return;
     const o = items.find((x) => x.stay === s), nx = items.slice(items.indexOf(o) + 1).find((x) => x.k === "leg");
-    const a = o.k === "leg" ? Math.max(o.t0 + 0.1, o.t1 - Math.min(0.9, (o.t1 - o.t0) * 0.45)) : o.t0, b = nx ? nx.t0 + (nx.t1 - nx.t0) * 0.22 : t;
+    const a = o.k === "leg" ? Math.max(o.t0 + (quick ? 0.03 : 0.1), o.t1 - Math.min(0.9, (o.t1 - o.t0) * (quick ? 0.6 : 0.45))) : o.t0, b = nx ? nx.t0 + Math.min((nx.t1 - nx.t0) * (quick ? 0.4 : 0.22), quick ? 0.3 : 9) : t;
     labels.push({ ...n, a, b, p: s.p });
-    if (!seen.has(n.name)) seen.set(n.name, { ...n, p: s.p, v: vec(s.p), t: o.k === "leg" ? o.t1 : o.t0 });
+    const key = `${n.name}, ${n.region}`;
+    if (!seen.has(key)) seen.set(key, { ...n, p: s.p, v: vec(s.p), t: o.k === "leg" ? o.t1 : o.t0 });
   });
   if (visited) {
     seen.clear();
@@ -306,14 +300,14 @@ export function build({ mv, title, seconds, vertical, names, from, to, km, place
   }
   labels.forEach((l, j) => {
     const n = labels[j + 1];
-    if (n && l.b > n.a - 0.12) l.b = n.a - 0.12;
+    if (n && l.b > n.a - (quick ? 0.02 : 0.12)) l.b = n.a - (quick ? 0.02 : 0.12);
   });
   const cam = camera({ mv, items, intro, total, vertical, index, main });
   const spots = [...seen.values()].sort((a, b) => a.t - b.t), lands = [];
   for (const q of spots) if (!lands.some((l) => l.name === q.country)) lands.push({ name: q.country, t: q.t });
   const by = {};
   for (const m of mv) by[m.type] = (by[m.type] || 0) + m.km;
-  return { mv, items, labels: labels.filter((l) => l.b - l.a > 0.25), places: spots, lands, counts: !!places, total, intro, outroAt: t, km: acc, by, index, icons, rides, cam, title, from, to, unit: km, vertical, stops: seen.size };
+  return { mv, items, labels: labels.filter((l) => l.b - l.a > (quick ? 0.12 : 0.25)), places: spots, lands, counts: !!places, total, intro, outroAt: t, km: acc, by, index, icons, rides, cam, title, from, to, unit: km, vertical, stops: seen.size, every, shown: new Set(main.map((s) => s.area)).size };
 }
 
 const PULL = { fly: 4, train: 1.6, drive: 1, boat: 1, bike: 0.5, walk: 0.35 };

@@ -1,16 +1,17 @@
-import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=88e8c82f";
-import { Tiles, Globe } from "./globe.js?v=88e8c82f";
-import { build, cityFinder } from "./story.js?v=88e8c82f";
-import { painter } from "./draw.js?v=88e8c82f";
-import { make, codec } from "./export.js?v=88e8c82f";
-import { gcd } from "./parse.js?v=88e8c82f";
-import { count, start } from "./count.js?v=88e8c82f";
+import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=a80310ac";
+import { Tiles, Globe } from "./globe.js?v=a80310ac";
+import { build, cityFinder } from "./story.js?v=a80310ac";
+import { placeSearch } from "./search.js?v=a80310ac";
+import { painter } from "./draw.js?v=a80310ac";
+import { make, codec } from "./export.js?v=a80310ac";
+import { gcd } from "./parse.js?v=a80310ac";
+import { count, start } from "./count.js?v=a80310ac";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=88e8c82f", { type: "module" });
+const worker = new Worker("worker.js?v=a80310ac", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
@@ -54,9 +55,11 @@ const size = () => {
 
 function show(id) {
   for (const k of ["start", "edit", "work", "done"]) $(k).hidden = k !== id;
+  document.body.dataset.step = id;
   $("result").hidden = id !== "done";
   $("view").hidden = id === "done";
   $("play").hidden = $("seek").hidden = id === "done" || id === "work";
+  if (id === "start") $("seek").hidden = true;
   $("tag").hidden = !!source || id === "done";
 }
 function oops(e) {
@@ -65,13 +68,15 @@ function oops(e) {
 }
 const clear = () => ($("error").hidden = true);
 
-let names = null, turn = 0;
+let names = null, turn = 0, search = null, towns = null;
 async function places() {
   for (let n = 0; ; n++) {
     try {
       const r = await fetch("cities.json");
       if (!r.ok) throw new Error(r.status);
-      return cityFinder(await r.json());
+      const db = await r.json();
+      search = placeSearch(db);
+      return cityFinder(db);
     } catch {
       if (n === 3) throw new Error("The place names couldn't load. Check your connection and try again.");
       await new Promise((r) => setTimeout(r, 500 * 2 ** n));
@@ -87,12 +92,12 @@ async function rebuild() {
   if (!finder) await load();
   const mine = ++turn;
   const [w, h] = size(), k = 540 / Math.min(w, h), cv = $("view");
-  let mv, from, to, places = false, stops = [];
+  let mv, from, to, places = false, stops = [], named = finder, area;
   if (!source) {
     from = +new Date(YEAR, 0, 1);
     to = +new Date(YEAR + 1, 0, 1);
     mv = trip(EXAMPLE, from, to);
-  } else if (source.cities) ({ mv, from, to } = { mv: trip(source.cities, +new Date(YEAR, 0, 1), +new Date(YEAR + 1, 0, 1)), from: +new Date(YEAR, 0, 1), to: +new Date(YEAR + 1, 0, 1) });
+  } else if (source.cities) ({ mv, from, to } = { mv: trip(source.cities, +new Date(YEAR, 0, 1), +new Date(YEAR + 1, 0, 1)), from: +new Date(YEAR, 0, 1), to: +new Date(YEAR + 1, 0, 1) }, area = 0.5, named = { near: (p) => source.cities.find((c) => gcd(c.p, p) < 0.5) });
   else {
     from = +$("from").value;
     const d = new Date(+$("to").value);
@@ -101,7 +106,7 @@ async function rebuild() {
     ({ mv, places, stops = [] } = await ask({ from, to, privacy: $("hide").checked, skip: [...gone.values()].flatMap((g) => g.all) }));
     if (mine !== turn) return;
   }
-  const s = build({ mv, title: $("title").value.trim() || `My ${new Date(from).getFullYear()}`, seconds: +pick("len"), vertical: h > w, names: finder, from, to, km: pick("unit") === "km", places });
+  const s = build({ mv, title: $("title").value.trim() || `My ${new Date(from).getFullYear()}`, seconds: +pick("len"), vertical: h > w, names: named, from, to, km: pick("unit") === "km", places, area });
   story = s;
   if (cv.width !== Math.round(w * k) || cv.height !== Math.round(h * k) || !globe) {
     cv.width = Math.round(w * k);
@@ -117,6 +122,9 @@ async function rebuild() {
   const n = (v) => Math.round(story.unit ? v : v * 0.621371).toLocaleString("en-US");
   const c = story.lands.length, spots = `${story.stops} ${story.stops === 1 ? "place" : "places"}`;
   $("unitRow").hidden = !!places;
+  const longer = +pick("len") < 60;
+  $("fits").hidden = story.shown >= story.every;
+  $("fits").textContent = `Stops at ${story.shown} of ${story.every} main places. ${longer ? "A longer video shows more." : source?.cities ? "" : "Pick fewer months to see more."}`.trim();
   drawSpots(places ? story.places : [], stops);
   $("summary").textContent = `${places ? `${spots}${c > 1 ? ` in ${c} countries` : ""}` : `${n(story.km)} ${story.unit ? "km" : "miles"} across ${spots}`}.${source?.note || ""}`;
   window.story = story;
@@ -264,15 +272,18 @@ async function open(f) {
 }
 $("file").onchange = (e) => open(e.target.files[0]);
 $("photos").onchange = (e) => e.target.files.length && open([...e.target.files]);
-$("usePhotos").onclick = () => {
-  const on = $("photoHelp").hidden;
-  $("photoHelp").hidden = !on;
-  $("usePhotos").setAttribute("aria-expanded", on);
+const ways = [...document.querySelectorAll(".way")], way = (id) => {
+  for (const w of ways) w.open = w.id === id;
+  $(id).scrollIntoView({ block: "nearest" });
 };
+for (const w of ways) w.addEventListener("toggle", () => w.open && ways.forEach((o) => o !== w && (o.open = false)));
+$("toPhotos").onclick = () => way("byPhotos");
+const device = apple ? "apple" : /Android/.test(navigator.userAgent) ? "android" : "computer";
+for (const e of document.querySelectorAll("[data-for]")) e.hidden = device !== "computer" && e.dataset.for !== device;
 $(apple ? "photoOther" : "photoApple").hidden = true;
 const shortcuts = apple || /Mac/.test(navigator.platform);
-$("fromShortcut").hidden = !shortcuts;
 $("viaShortcut").hidden = !shortcuts || !SHORTCUT;
+$("byHand").open = $("viaShortcut").hidden;
 if (SHORTCUT) $("getShortcut").href = SHORTCUT;
 $("getShortcut").onclick = () => count("shortcut_opened");
 $("paste").onclick = async () => {
@@ -286,18 +297,26 @@ $("paste").onclick = async () => {
   await open(text || " ");
   if (source) navigator.clipboard.writeText("").catch(() => {});
 };
+const ready = (on) => {
+  $("fromShortcut").hidden = $("other").hidden = !on;
+  $("ways").hidden = on;
+  if (on) $("fromShortcut").scrollIntoView({ block: "center" });
+};
+$("ran").onclick = () => ready(true);
+$("other").onclick = () => {
+  clear();
+  ready(false);
+};
 const arrive = () => {
   if (location.hash !== "#places" || $("start").hidden) return;
-  $("fromShortcut").hidden = false;
-  $("usePhotos").before($("fromShortcut"));
-  $("fromShortcut").scrollIntoView({ block: "center" });
+  ready(true);
 };
 addEventListener("hashchange", arrive);
 arrive();
 for (const n of ["dragover", "dragleave", "drop"])
   addEventListener(n, (e) => {
     e.preventDefault();
-    $("drop").classList.toggle("over", n === "dragover");
+    $("ways").classList.toggle("over", n === "dragover");
     if (n === "drop" && !$("start").hidden) {
       const list = [...e.dataTransfer.files], pics = list.filter((f) => /^image\//.test(f.type) || /\.hei[cf]$/i.test(f.name));
       open(pics.length ? pics : list[0]);
@@ -357,12 +376,35 @@ function take(i) {
   $("city").value = "";
   hits = [];
   drawHits();
+  $("nohit").hidden = true;
   drawStops();
 }
-$("city").oninput = (e) => {
-  hits = finder?.search(e.target.value) || [];
+function look() {
+  const q = $("city").value.trim();
+  hits = (q && search?.search(q)) || [];
   sel = 0;
   drawHits();
+  $("nohit").hidden = hits.length > 0 || q.length < 3;
+  $("nohit").textContent = towns === "ready" ? "No match. Check the spelling or try a bigger place nearby." : towns === "failed" ? "No match. Smaller towns couldn't load, so check your connection and type again." : "Loading smaller towns...";
+}
+async function moreTowns() {
+  if (towns && towns !== "failed") return;
+  towns = "loading";
+  try {
+    await load();
+    const r = await fetch("towns.txt");
+    if (!r.ok) throw new Error(r.status);
+    search.more(await r.text());
+    towns = "ready";
+  } catch {
+    towns = "failed";
+  }
+  if (document.activeElement === $("city")) look();
+}
+$("typed").addEventListener("toggle", () => $("typed").open && moreTowns());
+$("city").oninput = () => {
+  if (towns === "failed") moreTowns();
+  look();
 };
 $("city").onblur = () => {
   hits = [];

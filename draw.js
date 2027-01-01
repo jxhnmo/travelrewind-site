@@ -1,5 +1,5 @@
-import { R } from "./parse.js?v=88e8c82f";
-import { at, cl, mix, ss, vec } from "./story.js?v=88e8c82f";
+import { R } from "./parse.js?v=a80310ac";
+import { at, cl, mix, ss, vec } from "./story.js?v=a80310ac";
 
 const GOLD = "#ffc83d";
 const FONT = "Geist,-apple-system,Segoe UI,sans-serif";
@@ -323,9 +323,9 @@ export function painter(canvas, globe, story, opt) {
       x.globalAlpha = 1;
       for (const l of story.labels) {
         if (T < l.a || T > l.b) continue;
-        const al = ss(l.a, l.a + 0.22, T) * (1 - ss(l.b - 0.18, l.b, T));
+        const d = l.b - l.a, al = ss(l.a, l.a + Math.min(0.22, d * 0.25), T) * (1 - ss(l.b - Math.min(0.18, d * 0.2), l.b, T));
         x.globalAlpha = al;
-        const dy = (1 - ss(l.a, l.a + 0.35, T)) * 18 * U;
+        const dy = (1 - ss(l.a, l.a + Math.min(0.35, d * 0.4), T)) * 18 * U;
         text(l.name, PAD - 3 * U, base - 34 * U + dy, V ? 92 : 84, 700, "#fff", "left", W - PAD * 2);
         text(l.region, PAD, base + 16 * U + dy, 33, 500, "rgba(255,255,255,.88)", "left", W - PAD * 2);
       }
