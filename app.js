@@ -1,19 +1,20 @@
-import { MAP, MARK, CREDIT } from "./config.js?v=897a98cf";
-import { Tiles, Globe } from "./globe.js?v=897a98cf";
-import { build, cityFinder } from "./story.js?v=897a98cf";
-import { painter } from "./draw.js?v=897a98cf";
-import { make, codec } from "./export.js?v=897a98cf";
-import { gcd } from "./parse.js?v=897a98cf";
-import { count, start } from "./count.js?v=897a98cf";
+import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=88e8c82f";
+import { Tiles, Globe } from "./globe.js?v=88e8c82f";
+import { build, cityFinder } from "./story.js?v=88e8c82f";
+import { painter } from "./draw.js?v=88e8c82f";
+import { make, codec } from "./export.js?v=88e8c82f";
+import { gcd } from "./parse.js?v=88e8c82f";
+import { count, start } from "./count.js?v=88e8c82f";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=897a98cf", { type: "module" });
+const worker = new Worker("worker.js?v=88e8c82f", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
+  if (data.part != null) return c?.[2]?.(data.part);
   calls.delete(data.id);
   data.error ? c?.[1](new Error(data.error)) : c?.[0](data);
 };
@@ -22,8 +23,8 @@ worker.onerror = () => {
   calls.clear();
 };
 let seq = 0;
-const ask = (m) => new Promise((a, b) => {
-  calls.set(++seq, [a, b]);
+const ask = (m, tell) => new Promise((a, b) => {
+  calls.set(++seq, [a, b, tell]);
   worker.postMessage({ ...m, id: seq });
 });
 
@@ -86,7 +87,7 @@ async function rebuild() {
   if (!finder) await load();
   const mine = ++turn;
   const [w, h] = size(), k = 540 / Math.min(w, h), cv = $("view");
-  let mv, from, to;
+  let mv, from, to, places = false, stops = [];
   if (!source) {
     from = +new Date(YEAR, 0, 1);
     to = +new Date(YEAR + 1, 0, 1);
@@ -97,10 +98,10 @@ async function rebuild() {
     const d = new Date(+$("to").value);
     to = Math.min(+new Date(d.getFullYear(), d.getMonth() + 1, 1), Date.now());
     if (to <= from) throw new Error("The end month is before the start month.");
-    ({ mv } = await ask({ from, to, privacy: $("hide").checked }));
+    ({ mv, places, stops = [] } = await ask({ from, to, privacy: $("hide").checked, skip: [...gone.values()].flatMap((g) => g.all) }));
     if (mine !== turn) return;
   }
-  const s = build({ mv, title: $("title").value.trim() || `My ${new Date(from).getFullYear()}`, seconds: +pick("len"), vertical: h > w, names: finder, from, to, km: pick("unit") === "km" });
+  const s = build({ mv, title: $("title").value.trim() || `My ${new Date(from).getFullYear()}`, seconds: +pick("len"), vertical: h > w, names: finder, from, to, km: pick("unit") === "km", places });
   story = s;
   if (cv.width !== Math.round(w * k) || cv.height !== Math.round(h * k) || !globe) {
     cv.width = Math.round(w * k);
@@ -114,8 +115,40 @@ async function rebuild() {
   }
   art = painter(cv, globe, story, opt);
   const n = (v) => Math.round(story.unit ? v : v * 0.621371).toLocaleString("en-US");
-  $("summary").textContent = `${n(story.km)} ${story.unit ? "km" : "miles"} across ${story.stops} ${story.stops === 1 ? "place" : "places"}.`;
+  const c = story.lands.length, spots = `${story.stops} ${story.stops === 1 ? "place" : "places"}`;
+  $("unitRow").hidden = !!places;
+  drawSpots(places ? story.places : [], stops);
+  $("summary").textContent = `${places ? `${spots}${c > 1 ? ` in ${c} countries` : ""}` : `${n(story.km)} ${story.unit ? "km" : "miles"} across ${spots}`}.${source?.note || ""}`;
   window.story = story;
+}
+
+const gone = new Map();
+function drawSpots(list, stops) {
+  const keyed = (q) => `${q.name}, ${q.region}`, rows = [...list.map((q) => [q, false]), ...[...gone.values()].map((q) => [q, true])];
+  $("spots").hidden = !rows.length;
+  $("spotCount").textContent = list.length;
+  $("spotList").replaceChildren(...rows.map(([q, out]) => {
+    const li = document.createElement("li"), d = document.createElement("div"), name = document.createElement("span"), small = document.createElement("small"), b = document.createElement("button");
+    const n = out ? q.photos : stops.reduce((a, v) => a + (q.all.some((p) => gcd(p, v.p) < 0.01) ? v.n : 0), 0);
+    name.textContent = q.name;
+    small.textContent = `${q.region} · ${n} photo${s(n)}`;
+    name.append(small);
+    b.type = "button";
+    b.textContent = out ? "Put back" : "Remove";
+    b.setAttribute("aria-label", `${b.textContent} ${q.name}`);
+    b.onclick = async () => {
+      out ? gone.delete(keyed(q)) : gone.set(keyed(q), { ...q, photos: n });
+      await refresh();
+      if (out || !$("make").disabled) return;
+      gone.delete(keyed(q));
+      await refresh();
+      oops(new Error("A video needs at least two places that aren't next to each other."));
+    };
+    li.className = out ? "out" : "";
+    d.append(name, b);
+    li.append(d);
+    return li;
+  }));
 }
 
 let queued = false;
@@ -163,16 +196,30 @@ $("seek").oninput = (e) => {
   T = (e.target.value / 1000) * story.total;
 };
 
+const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform));
+const s = (n) => (n === 1 ? "" : "s");
+function missing(r) {
+  if (r.undated) return "Those photos have a location but no date, so they can't be put in order.";
+  const none = r.all === 1 ? "That photo came without a location." : `None of those ${r.all} photos came with a location.`;
+  return apple ? `${none} Choose them again, and tap Options in the photo picker and turn on Location first. Screenshots and photos saved from chats don't have one.`
+    : `${none} Use the original photos. Screenshots and photos saved from chats don't have one, and some Android phones remove it, so try a computer.`;
+}
+
 async function open(f) {
   if (!f) return;
+  const pasted = typeof f === "string", photos = pasted || Array.isArray(f);
   clear();
-  $("workTitle").textContent = "Reading your Timeline";
-  $("workText").textContent = "Big files can take a few seconds.";
+  gone.clear();
+  $("workTitle").textContent = photos ? "Reading your photos" : "Reading your Timeline";
+  $("workText").textContent = photos ? "Looking for where and when each one was taken." : "Big files can take a few seconds.";
   $("bar").removeAttribute("value");
   $("stop").hidden = true;
   show("work");
   try {
-    const { months } = await ask({ file: f }), keys = Object.keys(months).map(Number).sort((a, b) => a - b);
+    const got = await ask(pasted ? { places: f } : photos ? { photos: f } : { file: f }, (part) => ($("bar").value = part)), { months } = got;
+    if (photos && !got.used) throw new Error(pasted ? "That doesn't have any places in it. Run the shortcut again, then paste." : missing(got));
+    $("bar").removeAttribute("value");
+    const keys = Object.keys(months).map(Number).sort((a, b) => a - b);
     const F = new Intl.DateTimeFormat("en", { month: "short", year: "numeric" }), at = (k) => new Date(Math.floor(k / 12), k % 12, 1), year = {};
     for (const k of keys) year[Math.floor(k / 12)] = (year[Math.floor(k / 12)] || 0) + months[k];
     const y = year[YEAR] ? YEAR : Math.floor(keys.at(-1) / 12), all = [];
@@ -181,33 +228,80 @@ async function open(f) {
     const yr = all.filter((k) => Math.floor(k / 12) === y);
     $("from").value = +at(yr[0]);
     $("to").value = +at(yr.at(-1));
-    source = { file: true };
+    const left = got.all - got.used;
+    source = photos ? { photos: true, note: ` From ${got.used} photo${s(got.used)}${left ? `, ${left} had no location or date` : ""}.${got.rough > got.used / 2 ? " Dates are approximate." : ""}` } : { file: true };
+    $("hideText").firstChild.data = photos ? "Hide exact spots" : "Hide my exact home";
+    $("hideNote").textContent = photos ? "Moves every place by up to about a kilometre." : "Moves home by about a kilometre and removes routes close to it.";
     if (!finder) {
       $("workTitle").textContent = "Loading place names";
       $("workText").textContent = "Your internet is slow, so this can take a moment.";
     }
     $("title").value = `My ${y}`;
     $("dates").hidden = $("hideRow").hidden = false;
-    await rebuild();
+    try {
+      await rebuild();
+    } catch (e) {
+      if (!photos) throw e;
+      $("from").value = +at(keys[0]);
+      $("to").value = +at(keys.at(-1));
+      await rebuild().catch(() => {
+        throw new Error("Those photos are all from one place. Pick photos from at least two places.");
+      });
+    }
     T = 0;
     setPlay(true);
     $("make").disabled = false;
     show("edit");
-    count("file_added");
+    count(pasted ? "places_added" : photos ? "photos_added" : "file_added");
   } catch (e) {
-    count("file_failed");
+    count(pasted ? "places_failed" : photos ? "photos_failed" : "file_failed");
     source = null;
     show("start");
     oops(e);
+    $("error").scrollIntoView({ block: "center" });
   }
-  $("file").value = "";
+  $("file").value = $("photos").value = "";
 }
 $("file").onchange = (e) => open(e.target.files[0]);
+$("photos").onchange = (e) => e.target.files.length && open([...e.target.files]);
+$("usePhotos").onclick = () => {
+  const on = $("photoHelp").hidden;
+  $("photoHelp").hidden = !on;
+  $("usePhotos").setAttribute("aria-expanded", on);
+};
+$(apple ? "photoOther" : "photoApple").hidden = true;
+const shortcuts = apple || /Mac/.test(navigator.platform);
+$("fromShortcut").hidden = !shortcuts;
+$("viaShortcut").hidden = !shortcuts || !SHORTCUT;
+if (SHORTCUT) $("getShortcut").href = SHORTCUT;
+$("getShortcut").onclick = () => count("shortcut_opened");
+$("paste").onclick = async () => {
+  clear();
+  let text = "";
+  try {
+    text = await navigator.clipboard.readText();
+  } catch {
+    return oops(new Error("The paste didn't go through. Tap Paste my places again, then tap the Paste bubble."));
+  }
+  await open(text || " ");
+  if (source) navigator.clipboard.writeText("").catch(() => {});
+};
+const arrive = () => {
+  if (location.hash !== "#places" || $("start").hidden) return;
+  $("fromShortcut").hidden = false;
+  $("usePhotos").before($("fromShortcut"));
+  $("fromShortcut").scrollIntoView({ block: "center" });
+};
+addEventListener("hashchange", arrive);
+arrive();
 for (const n of ["dragover", "dragleave", "drop"])
   addEventListener(n, (e) => {
     e.preventDefault();
     $("drop").classList.toggle("over", n === "dragover");
-    if (n === "drop" && !$("start").hidden) open(e.dataTransfer.files[0]);
+    if (n === "drop" && !$("start").hidden) {
+      const list = [...e.dataTransfer.files], pics = list.filter((f) => /^image\//.test(f.type) || /\.hei[cf]$/i.test(f.name));
+      open(pics.length ? pics : list[0]);
+    }
   });
 
 const chosen = [];
@@ -301,6 +395,7 @@ $("edit").onchange = () => refresh();
 $("title").oninput = () => refresh();
 $("again").onclick = () => {
   source = null;
+  gone.clear();
   clear();
   $("title").value = "";
   refresh(true);
@@ -325,7 +420,7 @@ $("edit").onsubmit = async (e) => {
   $("stop").hidden = false;
   show("work");
   let lock = null;
-  const about = { seconds: story.total, shape: pick("shape"), quality: pick("q"), from: source?.cities ? "cities" : "timeline" };
+  const about = { seconds: story.total, shape: pick("shape"), quality: pick("q"), from: source?.cities ? "cities" : source?.photos ? "photos" : "timeline" };
   count("video_started", about);
   try {
     lock = await navigator.wakeLock?.request("screen").catch(() => null);

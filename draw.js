@@ -1,5 +1,5 @@
-import { R } from "./parse.js?v=897a98cf";
-import { at, cl, mix, ss, vec } from "./story.js?v=897a98cf";
+import { R } from "./parse.js?v=88e8c82f";
+import { at, cl, mix, ss, vec } from "./story.js?v=88e8c82f";
 
 const GOLD = "#ffc83d";
 const FONT = "Geist,-apple-system,Segoe UI,sans-serif";
@@ -11,7 +11,10 @@ const ARROW = { plane: [[20, 0], [15, -3], [6, -3], [-5, -18], [-10, -18], [-4, 
 export function painter(canvas, globe, story, opt) {
   const x = canvas.getContext("2d", { alpha: false }), W = canvas.width, H = canvas.height, V = H > W, U = Math.min(W, H) / 1080, PAD = (V ? 68 : 84) * U;
   const dist = (km) => Math.round(story.unit ? km : km * MI).toLocaleString("en-US"), un = story.unit ? "km" : "mi";
-  const pins = story.places;
+  const pins = story.places, tally = (list, one, many, T = Infinity) => {
+    const n = list.reduce((a, q) => a + (q.t <= T), 0);
+    return [n, n === 1 ? one : many];
+  };
   let view = null;
   const pj = (p) => globe.project(view, p);
 
@@ -257,6 +260,20 @@ export function painter(canvas, globe, story, opt) {
       }
       dot(q, 6 * U * ss(0, 0.2, T - p.t), "#fff");
     }
+    if (story.counts && !end) {
+      const used = [[0, 0, W, 330 * U], [0, H - (V ? 660 : 290) * U, W, H]];
+      for (const p of [...pins].reverse()) {
+        const age = T - p.t, q = age > 0 && age < 1.6 && !story.labels.some((l) => l.name === p.name && l.region === p.region) && pj(p.v);
+        if (!q) continue;
+        x.font = `600 ${30 * U}px ${FONT}`;
+        const w = x.measureText(p.name).width, left = q[0] + w + 40 * U > W, X = left ? q[0] - w - 18 * U : q[0] + 18 * U, b = [X, q[1] - 18 * U, X + w, q[1] + 18 * U];
+        if (b[0] < 10 || used.some((c) => b[0] < c[2] && b[2] > c[0] && b[1] < c[3] && b[3] > c[1])) continue;
+        used.push(b);
+        x.globalAlpha = ss(0, 0.2, age) * (1 - ss(1.2, 1.6, age));
+        text(p.name, X, q[1] + 10 * U, 30, 600, "#fff");
+      }
+      x.globalAlpha = 1;
+    }
     const p = ci < 0 ? story.mv[0].v[0] : at(cur, ce)[1], h = pj(p), a = h && heading(T, p, h, r);
     for (const [type, k] of h ? story.icons(T) : []) {
       x.save();
@@ -286,10 +303,11 @@ export function painter(canvas, globe, story, opt) {
     if (live > 0 && end < 1) {
       x.globalAlpha = live * (1 - end);
       const km = ci < 0 ? 0 : cur.k0 + cur.km * ce, y = (V ? 210 : 96) * U;
-      text("Total distance", PAD, y, 32, 600, GOLD);
-      text(dist(km), PAD - 3 * U, y + 86 * U, 92, 700, "#fff");
-      const w = x.measureText(dist(km)).width;
-      text(un, PAD + w + 12 * U, y + 86 * U, 42, 600, "rgba(255,255,255,.88)");
+      const [n, word] = tally(pins, "place", "places", T), big = story.counts ? String(n) : dist(km), [c, land] = tally(story.lands, "country", "countries", T);
+      text(story.counts ? "Been to" : "Total distance", PAD, y, 32, 600, GOLD);
+      text(big, PAD - 3 * U, y + 86 * U, 92, 700, "#fff");
+      const w = x.measureText(big).width;
+      text(story.counts ? `${word}${c > 1 ? ` in ${c} ${land}` : ""}` : un, PAD + w + 12 * U, y + 86 * U, 42, 600, "rgba(255,255,255,.88)");
       const day = ci < 0 ? story.from : mix(cur.a, cur.b, ce), f = cl((day - story.from) / span), X1 = W - PAD * (V ? 1.9 : 1), L = X1 - PAD;
       x.fillStyle = "rgba(255,255,255,.28)";
       x.fillRect(PAD, bar, L, 2.5 * U);
@@ -323,9 +341,9 @@ export function painter(canvas, globe, story, opt) {
     if (fin > 0) {
       x.globalAlpha = fin;
       text(story.title, W / 2, (V ? 240 : 100) * U, 60, 700, "#fff", "center", W - PAD * 2);
-      const y = H - (V ? 540 : 118) * U, n = mix(0, story.km, 1 - Math.pow(1 - cl((T - story.outroAt - 0.7) / 1.1), 3));
-      text(`${dist(n)} ${un}`, W / 2, y, V ? 118 : 96, 700, GOLD, "center", W - PAD * 2);
-      const row = Object.entries(story.by).sort((a, b) => b[1] - a[1]).filter((q) => q[1] >= 1).slice(0, 4).map(([k, v]) => `${NAMES[k]} ${dist(v)} ${un}`);
+      const y = H - (V ? 540 : 118) * U, up = 1 - Math.pow(1 - cl((T - story.outroAt - 0.7) / 1.1), 3), [n, word] = tally(pins, "place", "places"), [c, land] = tally(story.lands, "country", "countries");
+      text(story.counts ? `${Math.round(n * up)} ${word}` : `${dist(story.km * up)} ${un}`, W / 2, y, V ? 118 : 96, 700, GOLD, "center", W - PAD * 2);
+      const row = story.counts ? (c > 1 ? [`${c} ${land}`] : []) : Object.entries(story.by).sort((a, b) => b[1] - a[1]).filter((q) => q[1] >= 1).slice(0, 4).map(([k, v]) => `${NAMES[k]} ${dist(v)} ${un}`);
       if (V) [row.slice(0, 2), row.slice(2)].forEach((q, i) => q.length && text(q.join("   ·   "), W / 2, y + (58 + i * 44) * U, 29, 500, "rgba(255,255,255,.92)", "center", W - PAD * 2));
       else text(row.join("    ·    "), W / 2, y + 52 * U, 28, 500, "rgba(255,255,255,.92)", "center", W - PAD * 2);
       x.globalAlpha = 1;
