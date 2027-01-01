@@ -1,0 +1,730 @@
+#AF;Panjshir
+’Unābah;35.233;69.377;0
+#AL;Lezhë County
+Ungrej;41.875;19.795;0
+#AR;Chaco
+Colonias Unidas;-26.698;-59.630;41
+#AR;La Rioja
+Villa Unión;-29.317;-68.227;0
+#AR;San Luis
+Unión;-35.154;-65.946;23
+#AR;Santiago del Estero
+Villa Unión;-29.414;-62.790;0
+#AT;Burgenland
+Unterwart;47.264;16.229;8
+Unterfrauenhaid;47.571;16.499;6
+Unterschützen;47.319;16.204;5
+Unterkohlstätten;47.376;16.325;2
+#AT;Carinthia
+Untere Fellach;46.625;13.827;35
+Untertweng;46.790;13.736;7
+#AT;Lower Austria
+Unterwaltersdorf;47.961;16.430;35
+Unterwagram;48.212;15.650;23
+Untersiebenbrunn;48.257;16.745;18
+Unterradlberg;48.253;15.678;9
+Unteraigen;48.332;16.129;8
+Unterolberndorf;48.433;16.483;8
+Unternalb;48.741;15.958;7
+Unteramt;47.998;15.039;7
+Unterretzbach;48.767;16.000;6
+Unterstinkenbrunn;48.668;16.346;6
+Unterbergern;48.367;15.550;5
+#AT;Salzburg
+Unterdorf;47.845;13.228;11
+Unternberg;47.113;13.743;10
+Unken;47.650;12.729;6
+Untertauern;47.304;13.507;3
+#AT;Styria
+Unterpremstätten;46.965;15.404;26
+Ungerdorf;47.083;15.667;10
+Unterrohr;47.250;16.050;8
+Untergroßau;47.102;15.811;8
+Unzmarkt;47.200;14.450;7
+Unterlamm;46.977;16.064;6
+Unterweissenbach;46.950;15.850;6
+Unterbuch;47.227;15.990;6
+Unterneuberg;47.317;15.850;6
+Unterfriesach;47.167;15.333;5
+Unterfladnitz;47.183;15.667;3
+Unterbergla;46.807;15.315;3
+Unterauersbach;46.866;15.770;2
+#AT;Tyrol
+Unterlangkampfen;47.550;12.100;20
+Untermieming;47.295;10.980;7
+Unterperfuss;47.267;11.250;2
+Untertilliach;46.703;12.678;2
+#AT;Upper Austria
+Untereisenfeld;48.168;14.041;11
+Unterweitersdorf;48.367;14.468;10
+Unterweissenbach;48.435;14.782;9
+Unterach (Attersee);47.805;13.487;9
+Unterpuchenau;48.328;14.235;8
+Untergrünburg;47.972;14.265;8
+Unterwald;48.017;14.467;8
+Unterfreundorf;48.260;13.941;6
+Unterhart;48.196;14.076;6
+Untersee;47.617;13.650;5
+Ungenach;48.048;13.615;2
+Unterjosefstal;48.292;14.575;0
+#AU;New South Wales
+Unanderra;-34.453;150.847;54
+Charles Sturt University;-35.061;147.354;10
+Ungarie;-33.642;146.975;5
+#AU;Queensland
+Underwood;-27.609;153.111;63
+#AU;South Australia
+Unley;-34.950;138.600;39
+Underdale;-34.918;138.547;23
+Unley Park;-34.964;138.608;14
+#BO;Potosí Department
+Uncía;-18.467;-66.567;89
+#BR;Mato Grosso
+União do Sul;-11.533;-54.353;39
+#BR;Minas Gerais
+Nova União;-19.688;-43.583;59
+São Pedro da União;-21.127;-46.615;49
+União de Minas;-19.529;-50.334;38
+#BR;Paraná
+Uniflor;-23.087;-52.157;21
+#BR;Rio Grande do Sul
+Unistalda;-29.047;-55.150;20
+União da Serra;-28.795;-52.037;12
+União da Serra;-28.753;-52.016;0
+#BR;Rondônia
+Nova União;-10.904;-62.561;62
+#BR;Santa Catarina
+União do Oeste;-26.761;-52.855;28
+#BR;São Paulo
+União Paulista;-20.888;-49.898;16
+#BZ;Cayo District
+Unitedville;17.210;-88.934;12
+#CA;Alberta
+University Heights;51.071;-114.136;30
+#CA;British Columbia
+University Endowment Lands;49.264;-123.239;169
+Univercity;49.278;-122.905;50
+Union Bay;49.584;-124.886;12
+#CA;Newfoundland and Labrador
+Memorial University of Newfoundland;47.574;-52.734;17
+#CA;Nova Scotia
+Mount Uniacke;44.900;-63.832;35
+#CA;Ontario
+York University Heights;43.766;-79.489;276
+University of Toronto;43.663;-79.401;76
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde;45.200;-78.417;72
+University Downs;43.485;-80.495;40
+#CA;Saskatchewan
+University Heights;52.144;-106.579;520
+Unity;52.450;-109.168;25
+University Heights Urban Centre;52.151;-106.575;19
+#CH;Aargau
+Untersiggenthal;47.502;8.256;63
+Unterkulm;47.310;8.114;31
+Unterlunkhofen;47.321;8.381;13
+#CH;Bern
+Unterseen;46.685;7.847;52
+#CH;Grisons
+Untervaz;46.928;9.534;23
+#CH;Saint Gallen
+Unterwasser;47.197;9.309;7
+#CH;Schwyz
+Unteriberg;47.063;8.805;23
+#CH;Uri
+Unterschächen;46.863;8.769;8
+#CH;Zug
+Unterägeri;47.136;8.585;80
+#CH;Zurich
+Zürich (Kreis 6) / Unterstrass;47.395;8.537;200
+Zürich (Kreis 2) / Unter-Leimbach;47.334;8.514;28
+Unterengstringen;47.414;8.448;27
+Wetzikon / Unter-Wetzikon;47.316;8.794;25
+Illnau / Unter-Illnau;47.408;8.726;20
+Affoltern / Unterdorf;47.283;8.454;20
+Wädenswil / Untermosen-Fuhr;47.228;8.663;20
+Au / Unter-Dorf;47.247;8.633;12
+Dietikon / Unterdorf;47.406;8.407;7
+Erlenbach / links des Dorfbachs unterhalb Bahnlinie;47.301;8.595;7
+Unterstammheim;47.639;8.791;7
+Erlenbach / rechts des Dorfbachs unterhalb Bahnlinie;47.305;8.590;6
+#CO;Chocó
+Unguía;8.044;-77.091;122
+#CO;Cundinamarca
+Une;4.403;-74.025;32
+#CO;Sucre Department
+La Unión;8.850;-75.279;44
+#CZ;Central Bohemia
+Unhošť;50.085;14.130;53
+Únětice;50.150;14.354;5
+#CZ;Olomouc Region
+Uničov;49.771;17.121;111
+#CZ;Plzeň Region
+Úněšov;49.883;13.149;5
+#CZ;South Moravian
+Únanov;48.901;16.064;11
+Unkovice;49.019;16.604;7
+#DE;Baden-Wurttemberg
+Unterkrozingen;47.919;7.690;159
+Eningen unter Achalm;48.487;9.259;107
+Unterhausen;48.430;9.255;90
+Untergruppenbach;49.089;9.275;76
+Dettingen unter Teck;48.617;9.450;56
+Unterschneidheim;48.933;10.367;47
+Unterensingen;48.655;9.358;46
+Unterjettingen;48.562;8.784;41
+Untereisesheim;49.211;9.202;39
+Untermünkheim;49.153;9.734;30
+Zell unter Aichelberg;48.649;9.571;30
+Unterkirnach;48.079;8.366;29
+Unlingen;48.167;9.522;25
+Unterreichenbach;48.825;8.709;23
+Untergriesheim;49.267;9.223;13
+Unterschefflenz;49.393;9.270;11
+Untermarchtal;48.239;9.610;9
+Unterstadion;48.203;9.688;8
+Weilen unter den Rinnen;48.190;8.765;6
+Unterwachingen;48.203;9.644;2
+Zimmern unter der Burg;48.221;8.719;0
+Unterwaldhausen;47.900;9.467;0
+#DE;Bavaria
+Unterföhring;48.193;11.643;105
+Untermeitingen;48.161;10.807;64
+Untergriesbach;48.574;13.667;63
+Hofheim in Unterfranken;50.137;10.523;52
+Untersiemau;50.194;10.974;42
+Unterwössen;47.733;12.467;35
+Unterneukirchen;48.167;12.617;30
+Unterthingau;47.772;10.504;27
+Unterpleichfeld;49.869;10.044;27
+Unterdietfurt;48.383;12.667;22
+Untersteinach;50.133;11.517;20
+Untermerzbach;50.128;10.856;18
+Unterreit;48.117;12.333;17
+Untrasried;47.833;10.383;15
+Unterammergau;47.617;11.027;14
+Unteregg;47.967;10.467;14
+Unterdießen;47.983;10.833;13
+Unterleinleiter;49.823;11.189;13
+Thundorf in Unterfranken;50.201;10.319;12
+Ungerhausen;48.006;10.267;11
+Unsleben;50.379;10.253;10
+Unterroth;48.196;10.171;10
+Unterschwaningen;49.080;10.622;9
+#DE;Hesse
+Unter-Abtsteinach;49.527;8.787;24
+#DE;Lower Saxony
+Unterlüß;52.835;10.297;42
+Undeloh;53.197;9.976;9
+#DE;Rheinland-Pfalz
+Unkel;50.597;7.219;49
+Undenheim;49.838;8.219;25
+Unnau;50.649;7.908;19
+Rhodt unter Rietburg;49.270;8.108;11
+Untershausen;50.401;7.844;5
+Unzenberg;49.970;7.439;4
+Unkenbach;49.717;7.750;2
+Unterjeckenbach;49.667;7.483;1
+#DE;Saxony-Anhalt
+Unseburg;51.933;11.513;13
+#DE;Schleswig-Holstein
+Hellschen-Heringsand-Unterschaar;54.200;8.850;2
+#DE;State of Berlin
+Unter den Linden;52.518;13.387;19
+#DE;Thuringia
+Untermhaus;50.885;12.065;49
+Unterbreizbach;50.817;9.983;41
+Unterwellenborn;50.650;11.433;30
+Untermaßfeld;50.533;10.417;13
+Unterweißbach;50.614;11.167;9
+Unterwirbach;50.666;11.292;8
+Wolfsburg-Unkeroda;50.933;10.267;8
+Unterschönau;50.717;10.583;6
+Unterellen;50.967;10.160;6
+Unterweid;50.610;10.061;5
+Unterkatz;50.619;10.257;4
+Unterbodnitz;50.817;11.650;2
+#DK;Zealand
+Undløse;55.605;11.588;11
+#EC;Azuay
+La Unión;-2.850;-78.783;16
+#EC;Chimborazo Province
+Villa La Unión;-1.702;-78.773;0
+#EC;Esmeraldas
+La Unión;0.810;-79.866;0
+#EC;Los Ríos
+La Unión;-1.708;-79.394;0
+#ES;Aragon
+Uncastillo;42.360;-1.128;9
+Undués de Lerda;42.566;-1.169;1
+#ES;Castille and León
+Uña de Quintana;42.087;-6.145;2
+#ES;Castille-La Mancha
+Uña;40.224;-1.978;1
+#ES;Madrid
+Universidad;40.426;-3.707;328
+Ciudad Universitaria;40.456;-3.738;164
+#ES;Navarre
+Unzué;42.653;-1.626;1
+#FM;Chuuk
+Unanu;8.750;150.341;0
+#FR;Auvergne-Rhône-Alpes
+Unieux;45.404;4.271;85
+#FR;Centre-Val de Loire
+Unverre;48.198;1.092;10
+#FR;Grand Est
+Sarre-Union;48.938;7.094;36
+Ungersheim;47.878;7.308;17
+#FR;New Aquitaine
+Espès-Undurein;43.267;-0.883;5
+#GB;England
+Wotton-under-Edge;51.632;-2.345;56
+Barton under Needwood;52.763;-1.724;38
+Shipton under Wychwood;51.860;-1.598;29
+Uny Lelant;50.183;-5.440;11
+Ashton under Hill;52.041;-2.005;8
+Weston under Penyard;51.908;-2.537;7
+Grendon Underwood;51.883;-1.017;6
+Ascott under Wychwood;51.867;-1.565;6
+Weston Underwood;52.146;-0.739;0
+Kirby Underdale;54.017;-0.771;0
+Hope under Dinmore;52.183;-2.717;0
+#GB;Wales
+Undy;51.575;-2.815;59
+#GT;Huehuetenango
+Unión;15.922;-91.776;0
+#GT;Quetzaltenango
+San Francisco la Unión;14.924;-91.542;12
+#GT;Suchitepeque
+Santo Tomás La Unión;14.632;-91.411;71
+#GT;Zacapa
+La Unión;14.967;-89.290;37
+#HN;Atlántida Department
+La Unión;15.717;-87.000;24
+#HN;Lempira Department
+La Unión;14.814;-88.408;31
+#HN;Santa Bárbara Department
+La Unión;15.133;-88.550;8
+#HR;Šibenik-Knin
+Unešić;43.741;16.190;3
+#ID;East Java
+Undaan;-8.196;112.678;0
+#ID;East Nusa Tenggara
+Unukume;-10.502;121.978;0
+#ID;Jakarta
+Pulau Untung Jawa;-5.978;106.707;17
+#ID;Southeast Sulawesi
+Unaaha;-3.854;122.042;0
+#ID;West Java
+Unden;-7.455;108.210;0
+#IN;Andhra Pradesh
+Ungutūru;16.822;81.424;143
+#IN;Bihar
+Unwa Birit;26.785;84.815;8
+#IN;Haryana
+Ūncha Sawāna;29.621;76.999;89
+#IN;Rajasthan
+Uniāra;25.915;76.026;126
+Uniāra;26.153;75.215;114
+#IN;Tamil Nadu
+Unjalūr;11.128;77.870;25
+#IN;Telangana
+Osmania University;17.413;78.526;68
+#IN;Uttar Pradesh
+Santokhpur Unwan;26.949;79.114;39
+#IT;Lombardy
+San Genesio ed Uniti;45.234;9.180;30
+Sesto ed Uniti;45.176;9.914;28
+Grandola ed Uniti;46.025;9.213;14
+Pozzaglio ed Uniti;45.200;10.051;12
+#KH;Ratanakiri
+Un;13.675;107.337;6
+#KP;Rason
+Ungsang-nodongjagu;42.358;130.462;84
+Ungsang;42.351;130.488;0
+#LK;Southern Province
+Unawatuna;6.021;80.250;20
+#MN;Khövsgöl Province
+Undur Sume;50.473;100.928;0
+#MV;Raa Atoll
+Un’goofaaru;5.668;73.030;16
+#MX;Chiapas
+Unión Juárez;15.063;-92.081;26
+Unión Buena Vista;16.486;-92.818;18
+Unión Roja;15.047;-92.217;18
+Unión Buenavista;15.794;-92.545;16
+Unión Juárez;16.128;-91.933;10
+Unión Juárez;17.281;-92.400;10
+La Unión;15.056;-92.511;9
+Unión Hidalgo (El Chorro);17.361;-92.602;9
+Unión Miramar;14.945;-92.352;9
+Cantón Santa Cruz la Unión;15.185;-92.595;8
+Unión y Progreso;16.478;-93.322;8
+Unión Agrarista;16.476;-93.679;8
+Unión Jamaica;15.338;-92.526;8
+Unión Juárez;17.387;-92.629;7
+Unión Zaragoza;17.081;-92.847;7
+Unión Progreso;15.586;-92.229;6
+La Nueva Unión;16.087;-90.773;5
+Ribera la Unión (Castaño);16.601;-92.994;5
+#MX;Coahuila
+Villa Unión;28.222;-100.726;54
+Villa Union;28.217;-100.717;51
+Uno;27.904;-101.166;6
+#MX;Durango
+Villa Unión;23.975;-104.045;108
+Esfuerzos Unidos;24.821;-104.990;11
+#MX;Guanajuato
+San Diego de la Unión;21.468;-100.873;71
+Ranchos Unidos;20.342;-101.209;6
+#MX;Guerrero
+La Unión;17.983;-101.806;32
+La Unión;16.821;-99.125;9
+Santiago de la Unión;17.248;-100.340;7
+#MX;Hidalgo
+Unidad Minera 11 de Julio;20.105;-98.723;57
+Unidades Habitacionales;20.064;-98.421;33
+Unidad Habitacional Antonio Osorio de León (Bojay);20.044;-99.245;21
+Unidad Habitacional CTM;20.100;-98.721;9
+Unidad Habitacional Dina-Sidena Chacón;20.084;-98.739;9
+Unidad Obrera Habitacional CTM;19.924;-99.320;9
+#MX;Jalisco
+Unión de Tula;19.956;-104.268;90
+Unión de San Antonio;21.127;-102.006;76
+La Unión del Cuatro;20.530;-103.370;38
+Unión de Guadalupe;19.910;-103.451;9
+#MX;Michoacán
+Angamacutiro de la Unión;20.151;-101.710;50
+Santiago Undameo;19.595;-101.285;15
+Fraccionamiento Colinas Universidad;20.018;-102.737;12
+Unión de Progreso (Lomas de Irapeo);19.677;-101.047;9
+Unión de Tabiqueros del Río Grande de Morelia;19.679;-101.246;7
+#MX;Morelos
+Unidad Habitacional José María Morelos y Pavón;18.820;-99.262;106
+Unidad Habitacional José María Morelos y Pavón;18.620;-99.219;37
+Unidad Habitacional Rinconada Acolapa;18.897;-99.131;32
+Fraccionamiento Universo;18.962;-99.186;19
+Unidad Habitacional 10 de Abril;18.754;-98.916;15
+Unidad Habitacional Mariano Matamoros;18.747;-98.852;11
+La Unión;18.896;-99.250;8
+Colonia Unidad Deportiva;18.954;-99.187;8
+#MX;México
+Unidad Acaquilpan;19.367;-98.939;48
+Unidad San Miguel Jagüeyes;19.824;-99.289;29
+Unidad Habitacional Santa Teresa;19.216;-99.552;26
+La Unidad Huitzizilapan;19.425;-99.395;11
+Unidad Familiar Confederación de Trabajadores Campesinos;19.777;-99.079;6
+La Unión Berros;19.394;-100.024;6
+#MX;Nayarit
+Unión de Corrientes;21.976;-105.431;12
+#MX;Nuevo León
+Unión Agropecuarios Lázaro Cárdenas del Norte;25.832;-100.384;10
+#MX;Oaxaca
+Unión Hidalgo;16.472;-94.830;137
+Villa Tejúpam de la Unión;17.663;-97.471;10
+Unión Zapata;16.917;-96.413;6
+#MX;Puebla
+El Fuerte de la Unión;19.431;-97.561;24
+La Unión;20.262;-97.871;16
+La Unión Ejido Mexcaltepec;19.608;-97.711;13
+Unidad Grajales INFONAVIT;19.241;-97.811;11
+La Unión;19.912;-97.474;6
+#MX;Querétaro
+La Nueva Unidad;20.649;-99.864;7
+#MX;Quintana Roo
+La Union;17.899;-88.881;11
+#MX;Sinaloa
+Villa Unión;23.190;-106.219;134
+Pueblos Unidos;24.293;-107.151;23
+#MX;Sonora
+La Unión;26.820;-109.608;48
+#MX;Tabasco
+La Unión;17.848;-92.496;14
+La Unión 1ra. Sección (Amatillo);18.435;-93.314;7
+La Unión;18.412;-92.882;7
+#MX;Tamaulipas
+Unidos Avanzamos;22.434;-97.972;10
+Segunda Unidad Xicoténcatl;23.015;-98.874;9
+#MX;Tlaxcala
+Unión Ejidal Tierra y Libertad;19.657;-98.338;22
+Unidad Habitacional II;19.324;-98.281;6
+#MX;Veracruz
+Unión y Progreso;18.873;-97.119;82
+La Unión;20.892;-97.665;13
+San José de Abajo [Unidad Habitacional];18.920;-96.964;12
+Villa Unión;18.854;-96.981;12
+La Unión Paso Largo;20.143;-96.999;10
+La Unión;18.105;-95.466;8
+La Candelaria [Unidad Habitacional];18.044;-94.399;8
+Salvador Esquer Apodaca [Unidad Habitacional];18.957;-96.720;6
+Unidad Antorchista;19.138;-96.236;6
+#MX;Yucatán
+Libre Unión;20.707;-88.809;17
+#MX;Zacatecas
+Colonia Unión Obrera;21.655;-102.992;6
+#NG;Kano State
+Ungogo;12.092;8.495;0
+#NZ;Auckland
+Unsworth Heights;-36.754;174.721;66
+#PA;Colón
+El Valle de La Unión;9.238;-79.660;11
+#PA;Embera
+Unión Chocó;8.084;-77.535;95
+#PA;Panamá
+Villa Unida;9.192;-79.624;149
+Unión de Azuero;9.158;-79.168;10
+Unión Santeña;8.835;-78.649;4
+#PE;Arequipa
+Uñón;-15.728;-72.433;3
+Bella Unión;-15.450;-74.658;0
+#PE;Huánuco Department
+La Unión;-9.827;-76.802;48
+#PE;Junin
+Unión Capiri;-11.092;-74.702;8
+#PE;San Martín Department
+Dos Unidos;-7.179;-76.513;6
+Tres Unidos;-6.807;-76.229;0
+#PH;Autonomous Region in Muslim Mindanao
+Ungus-Ungus;5.051;119.840;23
+#PH;Calabarzon
+Pamayanang University of Philippines Employment Housing Cooperative Subdivision;14.346;120.976;72
+Unisan;13.841;121.975;48
+#PH;Caraga
+La Union;9.086;125.536;48
+Unidad;8.536;126.229;33
+Union;9.757;126.110;24
+#PH;Central Visayas
+Bien Unido;10.137;124.378;53
+Union;10.669;124.325;46
+Union;10.047;124.515;23
+#PH;Davao Region
+La Union;6.704;126.088;52
+#PH;Ilocos
+Unzad;15.919;120.539;36
+#PH;Northern Mindanao
+Unidos;8.594;123.668;21
+#PH;Western Visayas
+Ungca;10.750;122.550;56
+Union;11.761;121.896;23
+Unidos;11.907;122.001;21
+#PK;Sindh
+Karachi University Employees Co-operative Housing Society;24.963;67.119;410
+#PL;Kujawsko-Pomorskie
+Unisław;53.212;18.386;35
+#PL;West Pomerania
+Unieście;54.272;16.098;10
+#PL;Łódź Voivodeship
+Uniejów;51.974;18.793;29
+#PT;Coimbra
+Unhais-o-Velho;40.131;-7.810;6
+#PT;Lisbon
+Cidade Universitária;38.752;-9.159;370
+Unhos;38.820;-9.120;107
+#PY;San Pedro Department
+Unión;-24.808;-56.521;17
+#QA;Baladiyat ad Dawhah
+Al ‘Unayzah;25.338;51.510;398
+#RO;Alba County
+Unirea;46.404;23.813;39
+#RO;Arges
+Ungheni;44.500;24.967;37
+Albeștii Ungureni;45.225;24.673;23
+Oeștii Ungureni;45.253;24.649;10
+Căpățânenii Ungureni;45.333;24.633;5
+#RO;Bacău County
+Ungureni;46.517;26.950;37
+Ungureni;46.523;27.112;8
+#RO;Bistrița-Năsăud County
+Unirea;47.161;24.531;15
+#RO;Botoșani County
+Ungureni-Jianu;47.883;26.783;69
+Unţeni;47.800;26.783;30
+Ungureni;47.882;26.799;24
+#RO;Brașov County
+Ungra;45.983;25.267;20
+#RO;Brăila County
+Unirea;45.110;27.787;26
+#RO;Buzău County
+Unguriu;45.279;26.632;23
+#RO;Cluj County
+Unguraş;47.117;24.050;30
+#RO;Călărași County
+Unirea;44.267;27.633;30
+#RO;Dolj
+Unirea;44.150;23.183;42
+#RO;Dâmbovița County
+Ungureni;44.578;25.500;20
+Ungureni;44.871;25.392;12
+Drăgăești Ungureni;44.946;25.310;11
+Ungureni;44.785;25.900;9
+#RO;Galați County
+Ungureni;45.913;27.470;13
+#RO;Iași County
+Ungheni;47.200;27.783;7
+#RO;Maramureş
+Ungureni;47.546;23.952;16
+#RO;Mureș County
+Ungheni;46.483;24.467;64
+#RO;Neamț County
+Ungheni;47.265;26.459;6
+#RO;Prahova
+Măneciu-Ungureni;45.317;25.983;24
+Ungureni;44.937;25.811;10
+Ungureni;45.035;26.386;9
+#RO;Satu Mare County
+Unimăt;47.505;22.745;6
+#RO;Suceava
+Uncești;47.528;26.323;7
+#RO;Vaslui County
+Unțești;46.397;27.732;8
+#RO;Vrancea
+Unirea;45.740;27.107;15
+#RU;Dagestan
+Untsukul’;42.711;46.787;59
+#RU;Kirov Oblast
+Uni;57.755;51.489;48
+#RU;Leningradskaya Oblast'
+Untolovo;60.012;30.209;500
+#RU;Ulyanovsk
+Undory;54.608;48.393;34
+#SE;Halland
+Unnaryd;56.950;13.517;8
+#SE;Jämtland
+Undersåker;63.317;13.248;6
+#SI;Municipality of Cerknica
+Unec;45.816;14.294;5
+#SK;Trnava Region
+Unín;48.725;17.215;11
+#US;Alabama
+Union Springs;32.144;-85.715;39
+Underwood-Petersville;34.877;-87.697;32
+Uniontown;32.450;-87.514;24
+#US;Alaska
+Unalaska;53.874;-166.534;45
+Unalakleet;63.873;-160.788;7
+#US;California
+Universal City;34.139;-118.353;1050
+University Park;33.662;-117.810;79
+University Town Center;33.652;-117.834;65
+University Research Park;33.643;-117.856;10
+#US;Connecticut
+Uncasville;41.435;-72.110;15
+Union;41.991;-72.157;8
+#US;District of Columbia
+Union Market;38.909;-76.998;122
+#US;Florida
+Union Park;28.568;-81.286;98
+#US;Georgia
+Unadilla;32.262;-83.737;37
+Unionville;31.435;-83.510;18
+Union Point;33.616;-83.075;17
+#US;Illinois
+University Park;41.443;-87.684;71
+Union;42.233;-88.542;6
+#US;Indiana
+Union City;40.202;-84.809;34
+#US;Iowa
+West Union;42.963;-91.808;24
+University Heights;41.655;-91.557;11
+Underwood;41.387;-95.677;9
+#US;Kentucky
+Union;38.946;-84.680;58
+Uniontown;37.775;-87.931;10
+#US;Louisiana
+Union;30.087;-90.905;9
+#US;Maine
+Union;44.211;-69.274;23
+#US;Maryland
+University Park;38.970;-76.942;27
+Morgan State University;39.346;-76.582;16
+Union Square;39.287;-76.642;10
+Union Bridge;39.569;-77.177;10
+University Of Maryland;39.290;-76.625;6
+#US;Massachusetts
+Union Square;42.380;-71.097;145
+Tufts University;42.407;-71.119;69
+#US;Michigan
+Union City;42.067;-85.136;16
+#US;Mississippi
+University;34.366;-89.525;42
+Union;32.572;-89.121;20
+#US;Missouri
+Union;38.450;-91.008;110
+Unionville;40.477;-93.003;18
+#US;New Hampshire
+Unity;43.294;-72.260;16
+#US;New Jersey
+Union Beach;40.447;-74.178;56
+#US;New Mexico
+University Park;32.283;-106.753;42
+La Union;31.951;-106.662;11
+#US;New York
+University Heights;40.860;-73.909;279
+Unionport;40.827;-73.850;239
+University Gardens;40.777;-73.723;42
+Union Springs;42.840;-76.693;12
+Unadilla;42.325;-75.312;11
+Unionville;41.302;-74.562;6
+#US;North Carolina
+Unionville;35.087;-80.509;65
+#US;North Dakota
+Underwood;47.456;-101.137;8
+#US;Ohio
+University Heights;41.498;-81.537;132
+Union;39.898;-84.306;65
+Uniontown;40.975;-81.408;33
+West Union;38.795;-83.545;32
+West Unity;41.586;-84.435;16
+Union City;40.199;-84.804;16
+#US;Oklahoma
+Union City;35.392;-97.941;19
+#US;Oregon
+Union;45.208;-117.865;21
+#US;Pennsylvania
+University City;39.951;-75.195;176
+Uniontown;39.900;-79.716;100
+Union City;41.900;-79.845;32
+East Uniontown;39.900;-79.698;24
+Mount Union;40.385;-77.882;24
+South Uniontown;39.893;-79.747;14
+Unionville;40.941;-79.962;10
+#US;South Carolina
+Union;34.715;-81.624;80
+#US;South Dakota
+New Underwood;44.093;-102.836;7
+#US;Tennessee
+Union City;36.424;-89.057;106
+Unicoi;36.195;-82.350;36
+New Union;35.533;-86.081;14
+Unionville;35.622;-86.593;14
+#US;Texas
+University of Texas;30.286;-97.739;531
+University Park;32.850;-96.800;248
+West University Place;29.718;-95.434;157
+#US;Virginia
+University Center;39.057;-77.444;36
+Union Hall;37.019;-79.686;11
+#US;Washington
+University Place;47.236;-122.550;328
+Union Gap;46.557;-120.475;60
+Union;47.355;-123.101;6
+#US;West Virginia
+West Union;39.296;-80.777;8
+Union;37.592;-80.544;6
+#US;Wisconsin
+Union Grove;42.688;-88.051;49
+#UY;Artigas
+Bella Unión;-30.260;-57.599;122
+#VE;Barinas
+La Unión;8.216;-67.767;0
+#ZA;KwaZulu-Natal
+Underberg;-29.791;29.494;32
+#ZA;Western Cape
+Uniondale;-33.659;23.123;54
+
+ung gjam;Yingtan;CN
+ung am;Yingtan;CN
+un chiu chhi;Wenzhou;CN
+ung ciu;Wenzhou;CN
+ung kung;Huanggang;CN
+un long;Yuen Long;HK
+unguja;Zanzibar;TZ

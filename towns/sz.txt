@@ -1,0 +1,201 @@
+#HU;Baranya
+Szigetvár;46.049;17.806;113
+Szentlőrinc;46.040;17.987;71
+Szászvár;46.277;18.376;27
+#HU;Bekes County
+Szeghalom;47.033;21.167;100
+Szabadkígyós;46.617;21.100;30
+#HU;Borsod-Abaúj-Zemplén
+Szerencs;48.160;21.210;100
+Szikszó;48.200;20.933;60
+Szirmabesenyő;48.150;20.800;47
+Szendrő;48.400;20.733;43
+Szirma;48.067;20.833;42
+Szentistván;47.767;20.667;26
+Szuhakálló;48.283;20.652;9
+#HU;Budapest
+Csepel-Szabótelep;47.435;19.076;75
+Szemeretelep;47.439;19.213;75
+Szent Imre-kertváros;47.430;19.207;70
+Századosnegyed;47.493;19.107;38
+Szent Lőrinc-lakótelep;47.434;19.172;35
+#HU;Bács-Kiskun
+Szabadszállás;46.876;19.223;66
+Szalkszentmárton;46.976;19.012;30
+Szank;46.557;19.661;25
+Szentkirály;46.919;19.918;20
+Szeremle;46.144;18.881;14
+Szakmár;46.555;19.075;12
+#HU;Csongrád
+Szegvár;46.587;20.224;44
+Szatymaz;46.343;20.040;42
+Székkutas;46.500;20.533;26
+#HU;Fejér
+Szabadbattyán;47.119;18.368;45
+Szárliget;47.516;18.495;23
+#HU;Győr-Moson-Sopron
+Szany;47.464;17.304;23
+#HU;Heves County
+Szihalom;47.767;20.483;20
+Szilvásvárad;48.100;20.400;14
+#HU;Jász-Nagykun-Szolnok
+Szajol;47.183;20.300;40
+Szelevény;46.803;20.203;11
+#HU;Komárom-Esztergom
+Szomód;47.685;18.341;20
+#HU;Nógrád
+Szécsény;48.081;19.520;51
+Szurdokpüspöki;47.859;19.692;18
+Szendehely;47.856;19.104;16
+Szügy;48.035;19.325;14
+Szirák;47.831;19.531;11
+Szátok;47.956;19.231;6
+Szanda;47.927;19.441;5
+#HU;Pest County
+Szada;47.633;19.317;67
+Sződliget;47.733;19.147;50
+Szentmártonkáta;47.454;19.701;49
+Széchenyitelep;47.586;19.008;48
+Sződ;47.724;19.170;35
+Szigetmonostor;47.687;19.106;30
+Szigetcsép;47.265;18.970;28
+Szigetszentmárton;47.229;18.960;27
+Szob;47.819;18.870;24
+Szigetújfalu;47.234;18.927;22
+Szokolya;47.868;19.007;20
+Szentlőrinckáta;47.519;19.753;19
+Szigetbecse;47.131;18.948;14
+#HU;Somogy County
+Szabás;46.289;17.448;6
+#HU;Szabolcs-Szatmár-Bereg
+Szakoly;47.767;21.917;29
+Szamosszeg;48.046;22.366;21
+#HU;Tolna County
+Szentgálpuszta;46.375;18.626;28
+Szedres;46.476;18.683;25
+Szakcs;46.539;18.110;10
+Szálka;46.275;18.638;6
+#HU;Vas County
+Szentgotthárd;46.953;16.274;89
+#HU;Veszprém
+Szentkirályszabadja;47.058;17.971;20
+Szigliget;46.801;17.435;8
+#IL;Northern District
+Kfar Szold;33.195;35.658;8
+#PL;Greater Poland
+Szamocin;53.028;17.127;43
+Szydłowo;53.162;16.612;8
+Szczytniki;51.689;18.331;7
+Szymanowo;51.605;16.893;7
+#PL;Kujawsko-Pomorskie
+Szubin;53.010;17.740;92
+Szpetal Górny;52.681;19.100;19
+#PL;Lesser Poland
+Szczawnica;49.424;20.485;60
+Szczucin;50.310;21.074;42
+Szynwałd;49.968;21.123;31
+Szerzyny;49.809;21.247;22
+Szaflary;49.427;20.027;22
+Szczurowa;50.119;20.636;17
+Szarów;49.995;20.270;13
+Borek Szlachecki;49.965;19.776;10
+Nowa Wieś Szlachecka;50.027;19.697;10
+Szczepanów;50.005;20.654;9
+Szczyglice;50.092;19.828;6
+Szlembark;49.475;20.212;6
+Szczyrzyc;49.783;20.190;6
+Szczytniki;49.974;20.230;6
+#PL;Lower Silesia
+Szklarska Poręba;50.826;15.523;70
+Szczawno-Zdrój;50.804;16.257;56
+Szczytna;50.413;16.447;52
+Zacisze-Zalesie-Szczytniki;51.114;17.074;41
+Szczepanów;51.198;16.611;17
+Szczodre;51.195;17.183;7
+Szczytniki;51.113;17.080;6
+#PL;Lublin
+Szczebrzeszyn;50.695;22.980;53
+Szastarka;50.855;22.320;10
+#PL;Lubusz
+Szprotawa;51.566;15.537;128
+Szczaniec;52.269;15.682;15
+Szlichtyngowa;51.712;16.244;14
+#PL;Mazovia
+Szydłowiec;51.228;20.861;121
+Szreńsk;53.013;20.120;12
+Szczutowo;52.940;19.574;6
+Szydłowo;53.081;20.451;6
+Szelków;52.835;21.218;3
+#PL;Podlasie
+Szerszenie;52.398;22.956;140
+Szczuczyn;53.563;22.285;36
+Szepietowo;52.870;22.544;23
+Szumowo;52.919;22.084;11
+Sztabin;53.682;23.098;9
+Szudziałowo;53.299;23.655;6
+#PL;Pomerania
+Sztum;53.921;19.031;98
+Sztutowo;54.327;19.179;30
+Szemud;54.487;18.223;16
+Szlachta;53.768;18.114;12
+#PL;Silesia
+Szczyrk;49.717;19.032;59
+Szczekociny;50.627;19.825;38
+Szczerbice;50.094;18.449;21
+Rokitno Szlacheckie;50.432;19.433;11
+#PL;Subcarpathia
+Hadle Szklarskie;49.911;22.299;7
+#PL;Łódź Voivodeship
+Szczerców;51.333;19.110;33
+Szadek;51.692;18.975;20
+Szczawin;51.900;19.488;6
+Łęki Szlacheckie;51.188;19.798;4
+#PL;Świętokrzyskie
+Szydłów;50.591;21.007;11
+
+szardza;Sharjah;AE
+szamba;Samba;AO
+szarajevo;Sarajevo;BA
+szilhet;Sylhet;BD
+szofia;Sofia;BG
+szeming hsien;Xiamen;CN
+szeshuihsien;Sishui;CN
+szemao;Pu'er;CN
+szanghaj;Shanghai;CN
+szinan;Jinan;CN
+szucsou;Suzhou;CN
+szeping;Siping;CN
+szuez;Suez;EG
+szrinagar;Srinagar;IN
+szalem;Salem;IN
+sziraz;Shiraz;IR
+szari;Sari;IR
+szapporo;Sapporo;JP
+szoeul;Seoul;KR
+szoul;Seoul;KR
+szymkent;Shymkent;KZ
+szkopje;Skopje;MK
+szib;Seeb;OM
+szukkur;Sukkur;PK
+szczetno;Szczecin;PL
+sztetin;Szczecin;PL
+sz z yn;Szczecin;PL
+szabadfalu;Timişoara;RO
+sziktivkar;Syktyvkar;RU
+sztyerlitamak;Sterlitamak;RU
+szmolenszk;Smolensk;RU
+szachty;Shakhty;RU
+szaratov;Saratov;RU
+szaranszk;Saransk;RU
+szentpetervar;Saint Petersburg;RU
+szamara;Samara;RU
+szurgut;Surgut;RU
+sztokholm;Stockholm;SE
+szusza;Sousse;TN
+szfaksz;Sfax;TN
+szumi;Sumy;UA
+szimferopol;Simferopol;UA
+szevasztopol;Sevastopol;UA
+sztaniszlaviv;Ivano-Frankivsk;UA
+sztanyiszlav;Ivano-Frankivsk;UA
+sztanyiszlo;Ivano-Frankivsk;UA

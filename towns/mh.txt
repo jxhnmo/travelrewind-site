@@ -1,0 +1,33 @@
+#IE;Munster
+Trá Mhór;52.162;-7.152;104
+Baile an Mhuilinn;52.150;-9.717;8
+#IN;Maharashtra
+Mhasla;18.133;73.112;97
+Mhāsāl;20.750;78.636;89
+#LB;Mount Lebanon
+Bhamdoûn el Mhatta;33.809;35.660;50
+#MA;Drâa-Tafilalet
+Mhamid;29.820;-5.720;100
+#NL;Gelderland
+De Mheen;52.220;5.991;32
+#NL;Limburg
+Mheer;50.780;5.792;9
+#SZ;Lubombo Region
+Mhlume;-26.026;31.814;87
+#SZ;Manzini Region
+Mhlambanyatsi;-26.452;31.052;29
+#TN;Kairouan
+Menzel M’heri;35.420;9.849;39
+#ZA;Limpopo
+Ka-Mhinga;-22.758;30.900;126
+#ZA;Mpumalanga
+Mhlambanyatsi;-25.662;31.516;92
+#ZW;Mashonaland West
+Mhangura;-16.894;30.168;65
+Mhangura Mine;-16.892;30.159;29
+
+mhafzt alfywm;Al Fayyum;EG
+mhaisura;Mysuru;IN
+mhrbyn;Khomeynī Shahr;IR
+mhmdyh;Mohammedia;MA
+mhzqlh;Makhachkala;RU

@@ -1,0 +1,19 @@
+#DK;North Denmark
+Fjerritslev;57.088;9.266;33
+#NO;Akershus
+Fjellfoten;60.090;11.472;10
+Fjellstrand;59.794;10.607;8
+Fjerdingby;59.926;11.065;0
+#SE;Halland
+Fjärås kyrkby;57.459;12.175;24
+#SE;Skåne
+Fjälkinge;56.044;14.276;18
+#SE;Uppsala
+Fjärdhundra;59.776;16.921;9
+#SE;Västra Götaland
+Fjällbacka;58.600;11.283;8
+Fjällbacka;59.050;12.567;8
+#SE;Örebro
+Fjugesta;59.174;14.872;22
+
+fjayawada;Vijayawada;IN

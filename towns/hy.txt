@@ -1,0 +1,117 @@
+#AL;Fier County
+Hysgjokaj;40.972;19.790;0
+#AU;Queensland
+Hyde Park;-19.277;146.797;14
+#AU;South Australia
+Hyde Park;-34.955;138.601;16
+#BE;Wallonia
+Hyon;50.438;3.960;41
+#BY;Grodnenskaya
+Hyeranyony;54.116;25.577;15
+#CA;Alberta
+Hythe;55.327;-119.558;9
+#CI;Bas-Sassandra District
+Hyrré;4.649;-7.400;8
+#CZ;Central Bohemia
+Hýskov;49.991;14.051;20
+#FI;Kainuu
+Hyrynsalmi;64.667;28.533;20
+#FI;Pirkanmaa
+Hyhky;61.506;23.691;37
+#FR;Grand Est
+Hymont;48.267;6.141;6
+#FR;Normandy
+Saint-Hymer;49.253;0.174;7
+#GB;England
+Hythe;51.072;1.084;146
+Hyde Park;51.516;-0.173;103
+Hyde Heath;51.693;-0.654;10
+#KR;Daegu
+Hyeonpung;35.696;128.446;0
+#NO;Vestland
+Hylkje;60.510;5.354;23
+Hyllestad;61.171;5.296;0
+#PL;Subcarpathia
+Hyżne;49.918;22.181;39
+#SE;Halland
+Hyltebruk;56.999;13.240;40
+#SE;Skåne
+Hyllinge;56.100;12.850;23
+#SE;Västra Götaland
+Hyssna;57.557;12.538;7
+#SK;Žilina Region
+Hybe;49.044;19.829;15
+#UA;Odesa
+Hyderym;47.825;29.566;9
+#UA;Poltava
+Hyriavi Iskivtsi;50.426;33.310;10
+#UA;Zaporizhzhia
+Hyunivka;47.055;36.354;6
+#US;California
+Hydesville;40.548;-124.097;12
+#US;Florida
+Hypoluxo;26.566;-80.053;27
+#US;Illinois
+Hyde Park;41.794;-87.594;269
+#US;Indiana
+Hymera;39.186;-87.302;8
+#US;Kentucky
+Hyden;37.161;-83.373;4
+#US;Massachusetts
+Hyannis;41.653;-70.283;141
+#US;Montana
+Hysham;46.293;-107.234;3
+#US;Nebraska
+Hyannis;42.001;-101.762;2
+#US;New York
+North New Hyde Park;40.743;-73.693;149
+New Hyde Park;40.735;-73.688;98
+Hyde Park;41.785;-73.933;19
+#US;Oklahoma
+Hydro;35.550;-98.578;10
+#US;Pennsylvania
+Hyde Park;40.377;-75.925;25
+Hyde;41.003;-78.463;14
+Hyndman;39.823;-78.718;9
+Hydetown;41.653;-79.727;5
+#US;Utah
+Hyrum;41.634;-111.852;80
+Hyde Park;41.799;-111.819;44
+#US;Vermont
+Hyde Park;44.594;-72.617;5
+
+hyaliphyaksa;Halifax;CA
+hywan;Heyuan;CN
+hyanjha o;Hangzhou;CN
+hyghangh;Hegang;CN
+hyzhw;Hezhou;CN
+hyambarg;Hamburg;DE
+hyhwn;Gijón;ES
+hylsynky;Helsinki;FI
+hyfa;Haifa;IL
+hyph;Haifa;IL
+hydr abad;Hyderabad;IN
+hydrabad;Hyderabad;IN
+hy khlda;Ḩayy Khildā;JO
+hyrwshyma;Hiroshima;JP
+hyrwsymh;Hiroshima;JP
+hyratswka;Hiratsuka;JP
+hyrakata awsaka;Hirakata;JP
+hymgy;Himeji;JP
+hymyjy;Himeji;JP
+hyghashywsaka awsaka;Higashiosaka;JP
+hyjw;Haeju;KP
+hyrmwsylw;Hermosillo;MX
+hydr abad;Hyderabad;PK
+hydrabad;Hyderabad;PK
+hymqy;Khimki;RU
+hyusni mansur;Adıyaman;TR
+hyalya flwryda;Hialeah;US
+hyalyh;Hialeah;US
+hyuston;Houston;US
+hyuseuteon;Houston;US
+hyustan;Houston;US
+hyusuton;Houston;US
+hywstn;Houston;US
+hywstwn;Houston;US
+hyanaya;Hanoi;VN

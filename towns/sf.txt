@@ -1,0 +1,30 @@
+#GR;Central Macedonia
+Sfendámi;40.413;22.547;7
+Sfikiá;40.386;22.209;6
+#GR;Crete
+Sfakáki;35.381;24.583;8
+Chóra Sfakíon;35.202;24.137;2
+#IT;Sicily
+Sferracavallo;38.200;13.283;78
+Sfaranda;38.058;14.831;13
+#IT;The Marches
+Sforzacosta;43.257;13.423;21
+#IT;Trentino-Alto Adige
+Sfruz;46.340;11.124;3
+#IT;Umbria
+Sferracavallo;42.726;12.096;20
+#RO;Caraș-Severin County
+Sfânta Elena;44.678;21.714;7
+#RO;Dolj
+Sfârcea;44.486;23.547;11
+#RO;Ialomița County
+Sfântu Gheorghe;44.650;26.833;22
+#RO;Teleorman County
+Sfinţeşti;44.183;25.100;14
+#RO;Tulcea County
+Sfântu Gheorghe;44.896;29.593;10
+
+sfaks;Sfax;TN
+sfaqes;Sfax;TN
+sfvks;Sfax;TN
+sfaqs;Sfax;TN

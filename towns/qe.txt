@@ -1,0 +1,51 @@
+#AL;Berat County
+Qendër Skrapar;40.508;20.234;25
+Roshnik Qender;40.733;20.039;25
+Qereshnik;40.763;20.010;11
+#AL;Elbasan County
+Librazhd-Qendër;41.197;20.336;127
+#AL;Gjirokastër County
+Qestorat;40.117;20.200;0
+#AL;Shkodër County
+Qerret;42.053;19.837;0
+Qelëz;42.090;19.895;0
+#GL;Qeqertalik
+Qeqertarsuaq;69.247;-53.537;8
+#GL;Sermersooq
+Qeqertarsuaq;62.117;-49.783;10
+#IL;Northern District
+Bet Qeshet;32.719;35.395;7
+#IQ;Sulaymaniyah
+Qeredagh;35.307;45.391;0
+#IR;Chaharmahal and Bakhtiari
+Emām Qeys;31.750;51.305;28
+#IR;East Azerbaijan
+Qeshlāq Ākhūnd;37.359;46.020;46
+Qeshlāq-e Chelqā’ī;37.320;46.101;34
+Qey‘araq;38.064;47.229;22
+‘Alīābād-e Qeshlāq;37.232;46.069;11
+Qeshlāq;37.773;45.871;7
+#IR;Fars
+Qeshlāq;30.563;53.023;11
+#IR;Khuzestan
+Takht-e Qeyşar;32.059;48.868;13
+#IR;Qazvin Province
+Qeshlāq-e Charkhlū;35.801;49.801;14
+Qeshlāq-e Mūrānlū;35.925;50.072;6
+#IR;Razavi Khorasan
+Qezel Kand;36.759;58.930;9
+#IR;Tehran
+Qeshlāq-e Jītū;35.448;51.607;79
+Qeshlāq-e Pā’īn;35.397;51.579;62
+Qeshlāq-e Malārd;35.642;50.978;51
+Qebchāq;35.658;50.916;21
+Qeyşarābād;35.518;51.313;5
+#PS;West Bank
+Qedumim;32.212;35.157;46
+Qedar;31.754;35.311;16
+#SY;Aleppo
+Qenterê;36.563;36.728;0
+
+qeshqer;Kashgar;CN
+qena;Qina;EG
+qerbelaja;Karbala;IQ

@@ -1,0 +1,127 @@
+#ES;Galicia
+A Pobra do Caramiñal;42.603;-8.938;94
+A Rúa;42.400;-7.103;50
+A Ramallosa;42.112;-8.817;48
+A Baña;42.962;-8.758;35
+A Zapateira;43.307;-8.419;24
+A Pobra do Brollon;42.556;-7.391;24
+A Veiga;42.250;-7.026;0
+A Guarda;41.901;-8.874;0
+#MM;Yangon
+A Dun;16.712;95.852;29
+#NO;Trøndelag
+Å i Åfjord;63.961;10.225;11
+#PT;Leiria
+A dos Francos;39.323;-9.047;17
+#PT;Lisbon
+A dos Cunhados;39.152;-9.297;66
+#VN;Da Nang City
+A Tiêng;15.906;107.491;26
+A Ting;15.986;107.827;22
+A Xan;15.808;107.316;18
+A Vương;15.965;107.549;18
+A Rooi;15.875;107.628;11
+A Nông;15.971;107.472;7
+#VN;Thừa Thiên Huế Province
+A Lưới;16.272;107.234;50
+A Ngo;16.258;107.244;24
+A Roàng Hai;16.112;107.397;20
+
+a pu that pi;Abu Dhabi;AE
+a bu zha bi;Abu Dhabi;AE
+a wei ya nei da;Avellaneda;AR
+a de lai de;Adelaide;AU
+a paz;La Paz;BO
+a na ning de wa;Ananindeua;BR
+a lei ge li gang;Porto Alegre;BR
+a la sa tu ba;Araçatuba;BR
+a la ka ru;Aracaju;BR
+a na bo li si;Anápolis;BR
+a pa lei xi da di ge ya ni ya;Aparecida de Goiânia;BR
+a bi rang;Abidjan;CI
+a bi ren;Abidjan;CI
+a li ka;Arica;CL
+a lie ka;Arica;CL
+a t u shih;Artux;CN
+a tu shen;Artux;CN
+a k o su;Aqsu;CN
+a ke su;Aqsu;CN
+a muong;Xiamen;CN
+a pa ha na erh ch i;Xilin Hot;CN
+a pa ha na erh tso i ch i;Xilin Hot;CN
+a pa ha na erh yu i ch i;Xilin Hot;CN
+a pa k a pei tzu fu;Xilin Hot;CN
+a ba ha na er qi;Xilin Hot;CN
+a shih niu lu;Liaozhong;CN
+a ssu niu;Liaozhong;CN
+a habana;Havana;CU
+a er tuo na qu;Altona;DE
+a ugsaburga;Augsburg;DE
+a chen;Aachen;DE
+a er ji er;Algiers;DZ
+a si wang;Aswān;EG
+a esandria degito;Alexandria;EG
+a si ma la;Asmara;ER
+a li kham thit;Alicante;ES
+a li kan te;Alicante;ES
+a cruna;A Coruña;ES
+a koruna;A Coruña;ES
+a korun ja;A Coruña;ES
+a di si a bei ba;Addis Ababa;ET
+a ke la;Accra;GH
+a ena;Athens;GR
+a shen du de;Ashdod;IL
+a orangabada;Aurangabad;IN
+a urangabada;Aurangabad;IN
+a la;Arrah;IN
+a na en ta pu er;Anantapur;IN
+a nen de;Anand;IN
+a mu li ze;Amritsar;IN
+a er wa er;Alwar;IN
+a ke la;Akola;IN
+a jie mei er;Ajmer;IN
+a ijala;Aizawl;IN
+a ijola;Aizawl;IN
+a izola;Aizawl;IN
+a mei da ba de;Ahmedabad;IN
+a wa;Ahmedabad;IN
+a ge la;Agra;IN
+a jia er ta la;Agartala;IN
+a ba si gang;Bandar Abbas;IR
+a wa shi;Ahvaz;IR
+a ba dan;Abadan;IR
+a te lao;Atyrau;KZ
+a ke tuo bi;Aktobe;KZ
+a si ta na;Astana;KZ
+a maty;Almaty;KZ
+a la mu tu;Almaty;KZ
+a jia di er;Agadir;MA
+a ka pu er ke;Acapulco de Juárez;MX
+a ku ni ya;Ciudad Acuña;MX
+a bo da ka;Ciudad Apodaca;MX
+a gua si ka lian te si;Aguascalientes;MX
+a ku lei;Akure;NG
+a bu gu;Abuja;NG
+a bu jia;Abuja;NG
+a bei ao ku ta;Abeokuta;NG
+a ba;Aba;NG
+a haia;The Hague;NL
+a indahovana;Eindhoven;NL
+a mu si te dan;Amsterdam;NL
+a lei ji pa;Arequipa;PE
+a si te la han;Astrakhan;RU
+a mu er he pan gong qing cheng;Komsomolsk-on-Amur;RU
+a meca;Makkah;SA
+a lei po;Aleppo;SY
+a shen ha ba de;Ashgabat;TM
+a la ni ya;Alanya;TR
+a ke sa lai;Aksaray;TR
+a fei yong ka la xi sa er;Afyonkarahisar;TR
+a de ya man;Adıyaman;TR
+a da na;Adana;TR
+a da pa zha lei;Adapazarı;TR
+a lu sha;Arusha;TZ
+a ling dun;Arlington;US
+a ling dun xian;Arlington;US
+a na hai mu;Anaheim;US
+a bu kui ji;Albuquerque;US

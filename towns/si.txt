@@ -1,0 +1,3022 @@
+#AD;La Massana
+Sispony;42.534;1.516;8
+#AE;Dubai
+Dubai Silicon Oasis;25.120;55.387;900
+#AF;Kapisa
+Sidqābād;35.023;69.351;74
+#AF;Parwan
+Siyāhgird;35.006;68.856;0
+#AI;North Side
+North Side;18.229;-63.044;0
+#AL;Berat County
+Sinjë;40.647;19.869;34
+#AL;Dibër County
+Gjorica e Sipërme;41.534;20.450;0
+#AL;Elbasan County
+Rrasa e Sipërme;40.968;19.821;0
+#AL;Shkodër County
+Kopliku i Siperm;42.228;19.467;13
+#AL;Tirana
+Sinaballaj;41.069;19.699;0
+#AM;Ararat
+Sisavan;39.908;44.667;23
+Sis;40.058;44.389;12
+Sipanik;40.082;44.358;6
+#AM;Syunik
+Sisian;39.522;46.027;132
+#AR;Buenos Aires
+Sierra de la Ventana;-38.138;-61.795;18
+#AR;Catamarca
+Siján;-28.261;-66.224;12
+Antofagasta de la Sierra;-26.060;-67.406;12
+#AR;Cordoba
+San Marcos Sierra;-30.783;-64.641;34
+#AR;Misiones
+Concepción de la Sierra;-27.982;-55.521;69
+#AR;Rio Negro
+Sierra Grande;-41.605;-65.357;70
+Sierra Colorada;-40.586;-67.757;17
+#AR;Salta
+Alto de la Sierra;-22.742;-62.498;23
+#AR;Santiago del Estero
+El Simbolar;-27.972;-64.895;0
+#AR;Tucuman
+Simoca;-27.263;-65.358;79
+#AT;Burgenland
+Siegendorf im Burgenland;47.781;16.542;30
+Sieggraben;47.651;16.380;12
+Sigless;47.775;16.395;12
+#AT;Carinthia
+Sittersdorf;46.544;14.606;2
+#AT;Lower Austria
+Sieghartskirchen;48.255;16.012;21
+Groß-Siegharts;48.792;15.404;18
+Sierndorf;48.430;16.167;15
+Siegersdorf;47.900;16.350;7
+Siegenfeld;48.037;16.176;7
+Sigmundsherberg;48.683;15.750;7
+Sittendorf;48.076;16.163;7
+Sitzendorf an der Schmida;48.598;15.943;7
+Siebenhaus;47.935;16.229;6
+Sankt Margarethen an der Sierning;48.159;15.491;6
+Groß Sierning;48.193;15.458;6
+#AT;Salzburg
+Siezenheim;47.815;12.990;32
+#AT;Styria
+Sinabelkirchen;47.102;15.828;10
+Siegersdorf bei Herberstein;47.214;15.784;3
+#AT;Tyrol
+Silz;47.267;10.933;26
+Sistrans;47.233;11.450;23
+Sillian;46.753;12.421;16
+#AT;Upper Austria
+Sierning;48.043;14.309;43
+Sipbachzell;48.097;14.111;10
+Sigharting;48.397;13.598;6
+Siedlung;48.084;13.562;6
+#AT;Vienna
+Simmering;48.183;16.433;1014
+#AT;Vorarlberg
+Silbertal;47.094;9.983;8
+Sibratsgfäll;47.427;10.038;5
+#AU;New South Wales
+Singleton;-32.567;151.166;51
+Singleton Heights;-32.542;151.161;46
+Silverwater;-33.833;151.047;41
+Silverdale;-33.915;150.610;36
+Stokers Siding;-28.409;153.414;7
+#AU;Northern Territory
+East Side;-23.692;133.893;29
+#AU;Queensland
+Sippy Downs;-26.718;153.055;102
+Sinnamon Park;-27.544;152.949;63
+Silkstone;-27.621;152.788;34
+#AU;Victoria
+Silvan;-37.817;145.417;13
+Simpson;-38.502;143.250;5
+#AU;Western Australia
+Singleton;-32.444;115.757;36
+Sinagra;-31.743;115.806;26
+Silver Sands;-32.509;115.736;14
+Sinclair;-33.863;121.872;8
+#AZ;Oğuz
+Şirvanlı;41.019;47.502;8
+#BA;Federation of B&H
+Široki Brijeg;43.383;17.594;94
+Simin Han;44.528;18.742;23
+Šički Brod;44.523;18.595;13
+#BA;Srpska
+Šipovo;44.282;17.086;107
+#BB;Christ Church
+Six Cross Roads;13.118;-59.477;10
+#BD;Chittagong
+Singārbīl;23.907;91.217;129
+#BD;Dhaka Division
+Singair;23.788;90.165;60
+#BE;Flanders
+Sint-Gillis-bij-Dendermonde;51.019;4.111;130
+Sint-Michiels;51.188;3.211;123
+Sint-Lievens-Houtem;50.920;3.862;91
+Sint-Stevens-Woluwe;50.868;4.452;90
+Sint-Martens-Lennik;50.812;4.170;88
+Sint-Job-in-'t-Goor;51.299;4.573;85
+Sint-Martens-Latem;51.015;3.638;83
+Sint-Amands;51.056;4.210;77
+Sint-Lenaarts;51.349;4.680;67
+Sint-Laureins;51.242;3.524;67
+Sint-Katherina-Lombeek;50.873;4.154;66
+Sint-Maria-Lierde;50.819;3.844;64
+Sint-Denijs-Westrem;51.021;3.672;64
+Sinaai;51.158;4.041;63
+Sint-Kwintens-Lennik;50.804;4.155;59
+Sijsele;51.208;3.317;53
+Sint-Antonius;51.267;4.639;50
+Sint-Lambrechts-Herk;50.899;5.308;47
+Sint-Pauwels;51.194;4.096;46
+Sint-Pieters-Voeren;50.739;5.822;42
+Sint-Eloois-Winkel;50.876;3.181;41
+Sint-Eloois-Vijve;50.909;3.415;40
+Sint-Huibrechts-Lille;51.223;5.494;34
+Sint-Joris-Winge;50.904;4.875;29
+Sint-Martens-Bodegem;50.862;4.213;27
+Sint-Maria-Oudenhove;50.834;3.796;25
+Sint-Denijs;50.752;3.366;25
+Sint-Joris;50.871;5.272;24
+Sint-Baafs-Vijve;50.907;3.391;24
+Sint-Lievens-Esse;50.857;3.888;20
+Sint-Joris-Weert;50.802;4.653;19
+Sint-Joris;51.127;3.365;19
+Sint-Martens-Lierde;50.804;3.825;19
+Sint-Ulriks-Kapelle;50.879;4.219;19
+Sint-Agatha-Rode;50.786;4.631;16
+Sint-Maria-Horebeke;50.839;3.688;15
+Sint-Pieters-Kapelle;50.708;3.990;14
+Sint-Martens;50.839;4.924;14
+Sint-Pieters-Rode;50.932;4.822;11
+Sint-Jan-in-Eremo;51.272;3.581;11
+Sint-Martens-Leerne;51.016;3.581;11
+Sint-Jan;50.865;2.905;10
+Sint-Goriks-Oudenhove;50.853;3.786;9
+Sint-Huibrechts-Hern;50.830;5.449;9
+Sint-Denijs-Boekel;50.865;3.712;9
+Niel-bij-Sint-Truiden;50.740;5.142;8
+Sint-Martens-Voeren;50.748;5.813;8
+Sint-Blasius-Boekel;50.852;3.722;8
+Sint-Margriete-Houtem;50.829;4.958;7
+Sint-Margriete;51.282;3.546;7
+Sint-Maria-Latem;50.890;3.706;7
+Kerkom-bij-Sint-Truiden;50.774;5.178;6
+Sint-Antelinks;50.850;3.926;6
+Sint-Kornelis-Horebeke;50.834;3.698;5
+#BE;Wallonia
+Silly;50.649;3.924;79
+Sirault;50.505;3.789;37
+Houtain-Saint-Siméon;50.740;5.612;20
+Sivry;50.166;4.184;16
+Sibret;49.971;5.635;14
+Silenrieux;50.226;4.417;9
+Sinsin;50.275;5.255;6
+Villers-Saint-Siméon;50.711;5.539;6
+#BF;Boucle du Mouhoun
+Sièn;12.693;-2.899;7
+#BF;Cascades Region
+Sindou;10.667;-5.167;71
+#BF;Centre-Ouest
+Siglé;12.556;-1.888;0
+#BG;Blagoevgrad
+Simitli;41.883;23.117;67
+#BG;Haskovo
+Simeonovgrad;42.033;25.833;74
+#BG;Silistra
+Sitovo;44.027;27.020;11
+#BN;
+Kampong Sinaut;4.815;114.748;9
+#BN;Brunei-Muara District
+Sinarubai;4.838;114.875;23
+#BR;Amazonas
+Silves;-2.839;-58.209;92
+#BR;Bahia
+Sítio do Mato;-13.085;-43.465;134
+Sítio do Quinto;-10.366;-38.203;97
+Cardeal da Silva;-11.942;-37.949;84
+Contendas do Sincorá;-13.763;-41.041;43
+#BR;Goiás
+Simolândia;-14.474;-46.483;57
+Sítio dAbadia;-14.805;-46.253;29
+#BR;Minas Gerais
+Silvianópolis;-22.029;-45.835;62
+Dom Silvério;-20.160;-42.968;52
+Simão Pereira;-21.964;-43.312;29
+Silveirânia;-21.159;-43.215;23
+#BR;Paraná
+Campina do Simão;-25.108;-51.808;39
+#BR;Piauí
+Simões;-7.599;-40.818;146
+Simplício Mendes;-7.854;-41.910;127
+Sigefredo Pacheco;-4.914;-41.732;95
+Lagoa do Sítio;-6.513;-41.584;45
+#BR;Rio Grande do Norte
+Sítio Novo;-6.104;-35.911;47
+#BR;Rio Grande do Sul
+Sinimbu;-29.539;-52.522;86
+Silveira Martins;-29.642;-53.586;20
+#BR;Santa Catarina
+Siderópolis;-28.598;-49.424;137
+#BR;Sergipe
+Siriri;-10.604;-37.113;78
+#BR;São Paulo
+São Simão;-21.479;-47.551;134
+Silveiras;-22.664;-44.853;62
+#BR;Tocantins
+Sítio Novo do Tocantins;-5.600;-47.641;113
+Silvanópolis;-11.147;-48.169;53
+#BW;North-East
+Tati Siding;-21.273;27.490;124
+Siviya;-20.859;27.676;13
+#BZ;Stann Creek
+Silk Grass;16.883;-88.333;26
+#BZ;Toledo District
+Silver Creek;16.280;-88.890;7
+#CA;Alberta
+Signal Hill;51.024;-114.174;130
+Silver Springs;51.104;-114.192;86
+Silver Berry;53.458;-113.382;81
+Silverado;50.885;-114.072;80
+Sifton Park;53.594;-113.408;23
+#CA;British Columbia
+Sidney;48.650;-123.403;123
+Sicamous;50.833;-118.986;18
+Six Mile;48.458;-123.461;10
+Sion;49.017;-118.492;7
+#CA;Manitoba
+Silver Heights;49.881;-97.251;54
+Sir John Franklin;49.870;-97.200;26
+#CA;New Brunswick
+Silver Falls;45.300;-66.017;35
+Silverwood;45.965;-66.764;10
+Saint-Simon;47.737;-64.841;7
+#CA;Newfoundland and Labrador
+Signal Hill;47.572;-52.687;16
+#CA;Northwest Territories
+Fort Simpson;61.863;-121.352;11
+#CA;Ontario
+Mount Olive-Silverstone-Jamestown;43.747;-79.587;330
+Simcoe;42.833;-80.300;139
+Silver Heights;43.440;-80.315;82
+Sioux Lookout;50.099;-91.922;58
+Sioux Lookout;50.067;-91.984;29
+Elginburg/Silvers Corners/Shannons Corners;44.320;-76.511;25
+#CA;Quebec
+Sainte-Foy–Sillery–Cap-Rouge;46.758;-71.349;1113
+Saint-Simon;45.734;-72.873;14
+Saint-Siméon;47.844;-69.878;13
+Lac-Simon;46.157;-74.741;12
+Saint-Siméon;48.071;-65.568;12
+Saint-Simon-les-Mines;46.212;-70.681;6
+#CA;Saskatchewan
+Silverwood Heights;52.180;-106.620;107
+Silverspring;52.156;-106.592;52
+#CH;Aargau
+Sins;47.193;8.394;36
+Sisseln;47.553;7.992;17
+Siglistorf;47.545;8.380;6
+#CH;Basel-Landschaft
+Sissach;47.464;7.809;59
+#CH;Bern
+Sigriswil;46.717;7.713;43
+Signau;46.919;7.724;28
+Erlenbach im Simmental;46.660;7.554;17
+Siselen;47.032;7.189;6
+#CH;Fribourg
+Siviriez;46.659;6.878;9
+#CH;Grisons
+Silvaplana;46.458;9.795;10
+Sils im Domleschg;46.700;9.454;8
+Sils-Segl Maria;46.429;9.764;7
+#CH;Schwyz
+Siebnen;47.174;8.898;71
+#CH;Thurgau
+Sirnach;47.462;8.998;65
+#CH;Uri
+Silenen;46.789;8.673;22
+#CH;Zurich
+Zürich (Kreis 3) / Sihlfeld;47.374;8.512;210
+Adliswil / Sihlhof;47.322;8.522;6
+Adliswil / Sihlau;47.303;8.527;5
+#CI;Bas-Sassandra District
+Siahé;4.879;-7.485;21
+Siampaho;4.976;-6.122;11
+#CI;Comoé District
+Siakakro;6.912;-3.245;76
+Sinikosson;6.891;-3.208;17
+#CI;Denguélé District
+Sirana;9.422;-7.842;16
+Siréba;9.196;-6.952;14
+Sirédéni;9.150;-6.917;14
+Sienso-Koroni;9.306;-7.103;7
+#CI;Goh-Djiboua
+Siégouékou;6.343;-5.898;23
+Siata;5.749;-5.038;17
+#CI;Lacs District
+Sika Kouménakro;7.318;-3.995;10
+Siaou;7.575;-4.033;9
+Siarédougou;7.716;-4.301;6
+#CI;Lagunes District
+Sikensi;5.668;-4.574;95
+Singrobo;6.093;-4.921;36
+Siékro;5.678;-4.880;23
+Sindéressou;5.980;-4.878;9
+#CI;Montagnes
+Sipilou;7.864;-8.101;74
+Sibabli;6.937;-7.164;47
+Siéblo Oula;5.667;-7.383;35
+Singouiné;7.161;-7.882;28
+Siébly;7.295;-7.224;28
+Sioba;7.397;-8.149;18
+Singouin;7.484;-7.474;7
+#CI;Sassandra-Marahoue
+Siétinfla;6.828;-5.730;104
+Bébouo-sibouo;6.820;-6.238;53
+Sibraguhé;6.822;-6.656;10
+Sinfla;6.844;-5.716;8
+#CI;Savanes District
+Sinématiali;9.584;-5.385;132
+Sirasso;9.274;-6.099;115
+Sindala;9.098;-4.753;45
+Sikolo;9.442;-4.715;44
+Siempurgo;9.520;-6.194;43
+Sissédougou;9.153;-6.439;42
+Sissaggué;10.447;-6.217;32
+Singo;10.197;-6.312;30
+Sibirikaha;9.361;-5.427;13
+Sienré;9.815;-6.058;11
+Sibirinakaha;9.002;-6.092;10
+Sionfan;9.788;-6.210;10
+Sisseplé;9.228;-6.450;9
+Sisyan;9.382;-5.715;9
+#CI;Vallée du Bandama District
+Sinkaha;8.731;-5.423;26
+Sindéré-Sokoro;8.730;-4.762;13
+Sitiolo;8.470;-4.748;12
+Sirikokaha;8.443;-5.152;10
+Sindé;8.442;-4.607;8
+Siaboukro;7.600;-4.933;7
+Ando-Simbo;7.275;-5.348;5
+#CI;Woroba
+Sifié;7.981;-6.927;41
+Sirihio;8.397;-6.046;33
+Silakoro;8.361;-6.579;22
+Siakaso;7.991;-6.751;9
+Silakoro-Sokourala;8.901;-7.612;7
+Sidougou;8.195;-7.776;7
+Sinigoro;7.992;-6.995;6
+Sinkoro;8.275;-7.893;6
+#CI;Zanzan District
+Siyalédouo;9.038;-3.005;42
+Siriki-Bango;8.355;-3.719;28
+Sinyéale;7.373;-3.066;27
+Siénandi;7.872;-3.565;15
+Siraodi;8.885;-3.065;13
+Siaga;7.942;-2.951;10
+Siengui-Sogo;7.921;-3.205;10
+Sipa;8.068;-2.935;10
+Sipridouo;9.421;-2.901;8
+Sinbilimi;8.119;-2.964;7
+#CL;Antofagasta
+Sierra Gorda;-22.891;-69.320;11
+#CN;Anhui
+Sihe;30.700;119.258;0
+Sicheng;33.489;117.857;0
+Sixi;30.019;118.056;0
+#CN;Beijing
+Sijiqing;39.951;116.265;0
+Sihai;40.525;116.405;0
+#CN;Chongqing
+Simianshan;28.656;106.407;49
+#CN;Fujian
+Siqiao;27.165;119.215;0
+Sidu;25.655;116.199;0
+Sidu;23.784;117.274;0
+Sibao;25.895;116.706;0
+#CN;Gansu
+Sitai;33.486;105.610;58
+Sibaozi;35.839;102.770;0
+Sigou;34.366;104.079;0
+Siheyuan;36.852;107.396;0
+#CN;Guangdong
+Sixingyong;22.685;113.781;10
+Siqian;24.668;114.087;0
+Siqian;22.495;112.854;0
+Simapu;23.262;116.362;0
+Silun;22.709;111.320;0
+Sijiu;22.209;112.858;0
+Sihe;22.474;111.585;0
+Silao;22.930;112.226;0
+Sishui;21.858;110.962;0
+Sishui;24.754;116.026;0
+Sidu;24.215;115.251;0
+#CN;Guangxi
+Si’en;24.842;108.272;0
+#CN;Guizhou
+Siyang;27.212;108.745;0
+Siqu;28.673;108.338;0
+#CN;Hainan
+Sigeng;19.228;108.674;0
+#CN;Heilongjiang
+Sihaidian;47.474;127.506;0
+Sifangtai;46.921;126.982;0
+Sifangtai;46.594;131.330;0
+Sijiazi;50.178;127.512;0
+Sihe;47.308;124.875;0
+Siliwu;46.570;123.261;0
+Simajia;46.770;130.617;0
+#CN;Henan
+Silidian;33.466;112.916;0
+Sikeshu;33.286;112.349;0
+Sikeshu;33.666;112.585;0
+Sipo;33.281;113.517;0
+#CN;Hubei
+Siwang;30.028;115.552;0
+Siping;31.987;111.132;0
+Sigu;31.418;114.403;0
+Sijiachang;30.086;111.621;0
+Sizhuang;29.324;113.949;0
+Sihe;30.726;113.316;0
+Silipeng;30.945;113.611;0
+#CN;Hunan
+Simenqian;27.487;110.886;56
+Silihe;28.412;111.823;0
+Sijihong;29.106;112.571;0
+Sifangxi;29.660;110.169;0
+Sigangtou;29.177;110.675;0
+Sixingang;29.360;111.636;0
+Siduping;28.930;110.430;0
+Siping;28.690;111.298;0
+Simaqiao;25.416;111.761;0
+Sicong;26.814;113.544;0
+#CN;Jiangsu
+Situ;32.004;119.500;0
+Sixiang;32.413;119.885;0
+Sizao;32.850;120.463;0
+Sijia;32.014;121.276;0
+Sidui;34.417;119.467;0
+Si’an;32.136;120.941;0
+Situ;32.889;119.638;0
+#CN;Jiangxi
+Sixi;28.314;115.082;0
+Sishi Lijie;29.114;116.758;0
+Siquanpu;28.167;114.601;0
+Sipu;28.435;117.709;0
+Sili;28.400;117.167;0
+Sikou;29.354;117.812;0
+Sidu;29.152;114.590;0
+Sizhou;29.046;117.710;0
+Siguqiao;28.747;118.262;0
+Sishiba;28.230;118.028;0
+#CN;Jilin
+Sipeng;41.862;125.572;0
+Sidaogou;41.745;127.052;0
+#CN;Liaoning
+Simenzi;40.733;123.817;0
+Si’erbao;40.797;120.738;0
+#CN;Qinghai
+Sizhai;36.743;101.027;0
+Sitai;36.368;101.930;0
+#CN;Shaanxi
+Sigou;34.938;108.932;0
+#CN;Shandong
+Sikou;37.317;120.635;0
+#CN;Shanghai
+Sijing;31.114;121.268;0
+#CN;Tianjin
+Sino-Singapore Tianjin Eco-city;39.153;117.784;1000
+Sigaozhuang;39.468;117.250;12
+#CN;Xinjiang
+Sishilichengzi;41.962;86.477;87
+Sikeshu;44.373;84.226;0
+Ayxin Siri;43.760;80.745;0
+Sidaohezi;44.689;85.705;0
+Youludu Sibage;41.552;82.392;0
+#CN;Yunnan
+Sijie;24.167;102.705;0
+Sijia;24.165;103.196;0
+#CN;Zhejiang
+Siqian;27.668;119.785;0
+Simingshan;29.736;121.110;0
+Simen;30.162;121.039;0
+Si’an;30.898;119.654;0
+Sizhoutou;29.373;121.767;0
+Sidu;28.216;120.954;0
+Sishan;27.699;119.060;0
+Sijiqing;30.249;120.185;0
+#CO;Boyacá
+Siachoque;5.512;-73.244;14
+#CO;Cauca Department
+La Sierra;2.178;-76.763;99
+Silvia;2.616;-76.383;75
+#CO;Chocó
+Sipí;4.653;-76.643;3
+#CO;Cundinamarca
+Simijaca;5.503;-73.852;48
+Guayabal de Síquima;4.877;-74.467;11
+#CO;Norte de Santander Department
+Silos;7.205;-72.756;13
+#CO;Putumayo Department
+Sibundoy;1.203;-76.923;95
+#CO;Santander Department
+Simacota;6.443;-73.337;22
+#CR;Limón Province
+Sixaola;9.504;-82.612;18
+#CV;Brava
+Nova Sintra;14.871;-24.696;22
+#CV;Praia
+Simão Ribeiro;14.936;-23.528;13
+#CV;Santa Cruz
+Chã da Silva;15.115;-23.552;12
+#CW;
+Sint Michiel Liber;12.150;-68.983;51
+#CY;Nicosia
+Siá;34.955;33.390;6
+#CZ;Central Bohemia
+Sibřina;50.057;14.669;11
+#CZ;Moravian-Silesian Region
+Šilheřovice;49.926;18.270;16
+Široká Niva;50.065;17.481;6
+#CZ;South Moravian
+Šitbořice;49.014;16.780;21
+Sivice;49.204;16.783;11
+Silůvky;49.106;16.468;7
+#DE;Baden-Wurttemberg
+Sinzheim;48.767;8.167;111
+Sigmaringendorf;48.066;9.262;38
+Simmozheim;48.751;8.811;27
+Simmersfeld;48.617;8.517;22
+Sipplingen;47.797;9.097;21
+Sickenhausen;48.533;9.181;20
+Siegelsbach;49.270;9.090;17
+#DE;Bavaria
+Simbach am Inn;48.265;13.023;100
+Höhenkirchen-Siegertsbrunn;48.019;11.719;95
+Siegsdorf;47.823;12.643;82
+Sinzing;49.000;12.033;67
+Weiler-Simmerberg;47.583;9.914;65
+Simbach;48.566;12.739;37
+Siegenburg;48.754;11.848;34
+Simmelsdorf;49.598;11.339;34
+Sigmarszell;47.589;9.762;26
+Sielenbach;48.400;11.167;14
+Aura im Sinngrund;50.178;9.575;11
+Sindelsdorf;47.725;11.333;10
+Simmershofen;49.533;10.133;10
+#DE;Hesse
+Sinn;50.650;8.333;66
+Simmershausen;51.370;9.517;24
+Siegbach;50.739;8.418;0
+#DE;Lower Saxony
+Siegfriedviertel;52.289;10.533;75
+Sickte;52.218;10.642;58
+Sittensen;53.276;9.504;55
+Sibbesse;52.050;9.900;28
+Sillenstede;53.574;7.985;22
+Siedenburg;52.693;8.940;13
+Sievern;53.649;8.602;10
+#DE;Mecklenburg-Vorpommern
+Siggelkow;53.387;11.938;11
+Siedenbollentin;53.733;13.381;7
+Sietow;53.446;12.558;7
+#DE;North Rhine-Westphalia
+Sinnersdorf;51.024;6.818;57
+Simmerath;50.600;6.300;52
+Siersdorf;50.898;6.227;28
+Siedlinghausen;51.250;8.473;19
+Silbach;51.229;8.483;9
+#DE;Rheinland-Pfalz
+Simmern;49.982;7.524;80
+Hamm (Sieg);50.765;7.678;34
+Siershahn;50.486;7.780;29
+Simmertal;49.810;7.523;20
+Singhofen;50.274;7.833;19
+Simmern;50.389;7.674;15
+Siefersheim;49.800;7.950;13
+Sippersfeld;49.550;7.933;12
+Siebeldingen;49.209;8.051;11
+Silz;49.150;7.950;8
+Sien;49.695;7.504;6
+Sinspelt;49.973;6.318;5
+Siesbach;49.733;7.233;4
+Sienhachenbach;49.700;7.483;2
+Siebenbach;50.383;7.033;2
+Sitters;49.717;7.783;1
+Sierscheid;50.457;6.917;1
+#DE;Saxony-Anhalt
+Siersleben;51.604;11.543;16
+Sietzsch;51.490;12.178;7
+Siebigerode;51.565;11.428;6
+Siptenfelde;51.644;11.051;6
+Siestedt;52.318;11.092;6
+#DE;Schleswig-Holstein
+Silberstedt;54.518;9.373;22
+Siek;53.636;10.297;20
+Sieverstedt;54.641;9.469;17
+Sierksdorf;54.066;10.770;15
+Sievershütten;53.842;10.112;12
+Simonsberg;54.434;8.977;9
+Siebenbäumen;53.749;10.527;6
+Sierksrade;53.737;10.599;3
+Sirksfelde;53.665;10.510;3
+Siebeneichen;53.511;10.618;2
+Silzen;54.028;9.635;2
+#DE;State of Berlin
+Siemensstadt;52.541;13.263;127
+#DE;Thuringia
+Sitzendorf;50.632;11.172;11
+Sulzer Siedlung;51.027;11.041;10
+Silberhausen;51.311;10.340;7
+Silbitz;50.950;12.000;6
+Sickerode;51.250;10.117;2
+Siemerode;51.423;10.121;0
+#DK;North Denmark
+Sindal;57.471;10.203;30
+#DZ;Aïn Témouchent
+Sidi Ben Adda;35.306;-1.181;117
+#DZ;Tlemcen
+Sidi Senoussi سيدي سنوسي;34.997;-1.094;75
+#EC;Azuay
+Sinincay;-2.851;-79.015;0
+Sigsig;-3.051;-78.796;0
+#EC;Bolívar
+Simiatug;-1.292;-78.961;0
+San Simón;-1.641;-78.990;0
+#EC;Chimborazo Province
+Sibambe;-2.226;-78.891;0
+#EC;Cotopaxi
+Sigchos;-0.705;-78.889;0
+#EC;El Oro
+Sinsao;-3.664;-79.583;0
+#EC;Guayas
+Simón Bolívar;-2.185;-80.359;0
+Simón Bolívar;-2.002;-79.485;0
+#EC;Morona-Santiago Province
+Sinaí;-2.095;-78.053;0
+#EC;Sucumbíos
+Siete de Julio;-0.186;-76.782;0
+#EE;Ida-Virumaa
+Sillamäe;59.397;27.763;125
+#EE;Jõgevamaa
+Siimusti;58.730;26.339;8
+#EE;Pärnumaa
+Sindi;58.401;24.668;39
+#EG;Aswan
+Abu Simbel;22.346;31.616;50
+#ES;Andalusia
+Medina Sidonia;36.457;-5.927;117
+Sierra de Yeguas;37.124;-4.868;33
+Güéjar-Sierra;37.160;-3.439;28
+Segura de la Sierra;38.298;-2.652;18
+San Silvestre de Guzmán;37.388;-7.349;6
+Sierro;37.322;-2.398;5
+Siles;38.390;-2.582;0
+Linares de la Sierra;37.880;-6.623;0
+Higuera de la Sierra;37.833;-6.450;0
+Cazalla de la Sierra;37.933;-5.750;0
+#ES;Aragon
+Almonacid de la Sierra;41.398;-1.324;9
+Villarroya de la Sierra;41.463;-1.784;6
+Villanueva de Sigena;41.716;-0.009;5
+Siétamo;42.124;-0.281;5
+Sierra de Luna;42.048;-0.910;3
+Torralba de los Sisones;40.891;-1.459;2
+Sigüés;42.630;-1.012;2
+Camarena de la Sierra;40.150;-1.033;2
+Singra;40.655;-1.312;1
+Sisamón;41.171;-2.004;1
+Villanueva del Rebollar de la Sierra;40.891;-1.008;1
+Veguillas de la Sierra;40.150;-1.400;0
+#ES;Asturias
+Pola de Siero;43.392;-5.663;126
+#ES;Balearic Islands
+Sineu;39.643;3.010;31
+#ES;Canary Islands
+Los Silos;28.366;-16.816;48
+#ES;Castille and León
+Simancas;41.591;-4.828;46
+Quintanar de la Sierra;41.983;-3.038;18
+Duruelo de la Sierra;41.954;-2.931;14
+Palacios de la Sierra;41.964;-3.128;9
+Canicosa de la Sierra;41.937;-3.041;6
+Siete Iglesias de Trabancos;41.352;-5.185;5
+Regumiel de la Sierra;41.956;-2.988;5
+San Esteban de la Sierra;40.507;-5.906;4
+Herguijuela de la Sierra;40.445;-6.074;3
+Escurial de la Sierra;40.617;-5.955;3
+Santo Domingo de Silos;41.964;-3.417;3
+Frades de la Sierra;40.657;-5.782;3
+Santibáñez de la Sierra;40.495;-5.916;2
+Villalcázar de Sirga;42.317;-4.543;2
+Sinlabajos;41.077;-4.832;2
+Villafranca de la Sierra;40.498;-5.230;2
+Bonilla de la Sierra;40.531;-5.265;2
+Monterrubio de la Sierra;40.756;-5.693;2
+Pineda de la Sierra;42.216;-3.297;1
+Encina de San Silvestre;41.014;-6.093;1
+Vadillo de la Sierra;40.606;-5.125;1
+Aldeanueva de la Sierra;40.616;-6.100;1
+Fresneda de la Sierra Tirón;42.315;-3.136;1
+Membribe de la Sierra;40.691;-5.806;1
+Cereceda de la Sierra;40.566;-6.091;1
+Arévalo de la Sierra;41.947;-2.400;1
+Monforte de la Sierra;40.483;-6.057;1
+Sigeres;40.799;-4.934;1
+Riocavado de la Sierra;42.152;-3.198;1
+Palazuelos de la Sierra;42.212;-3.460;1
+Ausejo de la Sierra;41.895;-2.374;1
+Cabezón de la Sierra;41.934;-3.242;1
+Monasterio de la Sierra;42.052;-3.193;0
+Villamiel de la Sierra;42.191;-3.418;0
+Cascajares de la Sierra;42.062;-3.399;0
+Castilfrío de la Sierra;41.919;-2.305;0
+Carrascosa de la Sierra;41.895;-2.280;0
+#ES;Castille-La Mancha
+Sigüenza;41.069;-2.643;48
+Elche de la Sierra;38.451;-2.048;39
+Sisante;39.408;-2.202;18
+Villalba de la Sierra;40.234;-2.089;7
+Valdepeñas de la Sierra;40.906;-3.384;2
+Poveda de la Sierra;40.643;-2.029;2
+Valdemoro-Sierra;40.100;-1.767;2
+Arcos de la Sierra;40.347;-2.113;1
+Valdemorillo de la Sierra;40.033;-1.783;1
+Sienes;41.201;-2.653;1
+Campillos-Sierra;40.100;-1.700;1
+Fresneda de la Sierra;40.391;-2.142;1
+Rueda de la Sierra;40.918;-1.854;1
+Castillejo-Sierra;40.375;-2.140;0
+Paredes de Sigüenza;41.243;-2.734;0
+#ES;Catalonia
+Sils;41.808;2.745;39
+Siurana;42.209;2.994;2
+Sidamon;41.633;0.833;0
+#ES;Extremadura
+Fregenal de la Sierra;38.169;-6.654;49
+Siruela;38.977;-5.050;22
+Sierra de Fuentes;39.440;-6.272;20
+La Roca de la Sierra;39.110;-6.689;15
+Bodonal de la Sierra;38.148;-6.559;11
+Villanueva de la Sierra;40.202;-6.406;6
+Santa Cruz de la Sierra;39.336;-5.846;3
+Conquista de la Sierra;39.351;-5.735;2
+#ES;Galicia
+Silleda;42.696;-8.247;90
+#ES;La Rioja
+Canales de la Sierra;42.142;-3.025;1
+#ES;Madrid
+Simancas;40.435;-3.625;288
+Miraflores de la Sierra;40.816;-3.762;70
+Guadalix de la Sierra;40.785;-3.693;68
+Becerril de la Sierra;40.717;-3.989;63
+Cabanillas de la Sierra;40.820;-3.624;6
+Montejo de la Sierra;41.060;-3.530;0
+Horcajuelo de la Sierra;41.060;-3.546;0
+Horcajo de la Sierra;41.067;-3.585;0
+#ES;Valencia
+Simat de la Valldigna;39.033;-0.317;33
+Sinarcas;39.733;-1.233;12
+Siete Aguas;39.467;-0.917;12
+Sierra-Engarcerán;40.269;-0.019;11
+#ET;Amhara
+Debre Sīna;9.848;39.760;94
+#FI;Lapland
+Simo;65.667;25.050;28
+#FI;North Ostrobothnia
+Sievi;63.900;24.500;47
+Siikajoki;64.815;24.759;13
+Siikajoki;64.664;25.099;0
+#FI;Satakunta
+Siikainen;61.877;21.819;12
+#FI;South Karelia
+Simpele;61.433;29.367;0
+#FI;Uusimaa
+Siltamäki;60.278;24.983;82
+Simonkylä;60.310;25.030;82
+Siuntio;60.139;24.227;63
+#FR;Auvergne-Rhône-Alpes
+Sainte-Sigolène;45.243;4.233;57
+Saint-Pourçain-sur-Sioule;46.307;3.289;55
+La Balme-de-Sillingy;45.969;6.042;42
+Sillingy;45.948;6.044;32
+Saint-Siméon-de-Bressieux;45.339;5.266;28
+Sillans;45.343;5.389;15
+Simandres;45.620;4.873;13
+Saint-Jean-de-Sixt;45.923;6.412;11
+Saint-Simon;44.963;2.490;10
+Simandre-sur-Suran;46.227;5.418;7
+Saint-Sixt;46.052;6.328;7
+Saint-Sigismond;46.075;6.613;6
+Sinard;44.945;5.658;6
+Saint-Sixte;45.775;3.981;6
+Ferrières-sur-Sichon;46.025;3.649;6
+Siccieu;45.735;5.318;5
+Siran;44.955;2.128;5
+#FR;Bourgogne-Franche-Comté
+Simandre;46.624;4.988;13
+Simard;46.720;5.181;9
+Sirod;46.733;5.984;6
+#FR;Brittany
+Sixt-sur-Aff;47.776;-2.080;21
+Sizun;48.406;-4.078;20
+Sibiril;48.665;-4.064;12
+Beuzec-Cap-Sizun;48.076;-4.512;11
+Cléden-Cap-Sizun;48.048;-4.647;10
+#FR;Centre-Val de Loire
+Fontaine-Simon;48.504;1.019;9
+Sigloy;47.834;2.226;6
+#FR;Corsica
+Sisco;42.800;9.433;11
+Marine de Sisco;42.810;9.490;8
+#FR;Grand Est
+Marange-Silvange;49.208;6.104;57
+Sierentz;47.658;7.454;26
+Sierck-les-Bains;49.439;6.358;19
+Sillery;49.198;4.132;17
+Signy-le-Petit;49.903;4.280;13
+Sigolsheim;48.135;7.300;10
+Silly-sur-Nied;49.120;6.359;8
+Siersthal;49.043;7.349;7
+Siltzheim;49.064;7.093;6
+#FR;Hauts-de-France
+Sissonne;49.571;3.894;26
+Sinceny;49.596;3.247;21
+Silly-le-Long;49.107;2.792;12
+Saint-Simon;49.746;3.178;7
+Simencourt;50.258;2.643;6
+Sissy;49.802;3.427;5
+#FR;New Aquitaine
+Sireuil;45.616;0.009;12
+Siorac-en-Périgord;44.821;0.987;9
+Sigogne;45.737;-0.159;9
+Les Eyzies-de-Tayac-Sireuil;44.936;1.013;9
+Sigoulès;44.759;0.410;9
+Mouterre-Silly;46.975;0.045;7
+Saint-Simon-de-Bordes;45.395;-0.454;7
+Siros;43.343;-0.481;6
+Sillars;46.420;0.769;6
+Saint-Silvain-Bas-le-Roc;46.331;2.229;5
+#FR;Normandy
+Le Thuit-Signol;49.265;0.939;19
+Quettreville-sur-Sienne;48.968;-1.468;13
+Sierville;49.590;1.035;9
+Gruchet-Saint-Siméon;49.819;0.894;7
+Tourville-sur-Sienne;49.046;-1.548;7
+Sigy-en-Bray;49.546;1.489;6
+Heugueville-sur-Sienne;49.042;-1.523;5
+Sideville;49.590;-1.682;5
+#FR;Occitanie
+Sigean;43.028;2.978;43
+Ria-Sirach;42.617;2.400;12
+Saint-Siffret;44.017;4.466;9
+Simorre;43.450;0.734;7
+Siran;43.314;2.661;6
+#FR;Pays de la Loire
+Sillé-le-Guillaume;48.183;-0.129;27
+Sion-les-Mines;47.735;-1.592;15
+Sillé-le-Philippe;48.108;0.352;9
+Sigournais;46.706;-0.987;9
+Saint-Rémy-de-Sillé;48.187;-0.093;8
+#FR;Provence-Alpes-Côte d'Azur
+Sisteron;44.190;5.946;76
+Simiane-Collongue;43.431;5.435;55
+La Roquette-sur-Siagne;43.599;6.957;46
+Saint-Cézaire-sur-Siagne;43.650;6.792;34
+Auribeau-sur-Siagne;43.601;6.910;27
+Signes;43.291;5.863;22
+Sigoyer;44.478;5.976;6
+Simiane-la-Rotonde;43.981;5.563;6
+Sillans-la-Cascade;43.568;6.180;5
+#FR;Île-de-France
+Sivry-Courtry;48.528;2.755;10
+Saint-Siméon;48.799;3.203;8
+Signy-Signets;48.928;3.067;6
+#GB;England
+Seven Sisters;51.578;-0.079;160
+Sidmouth;50.691;-3.240;126
+Sidcup;51.426;0.104;104
+Silsden;53.914;-1.938;79
+Sileby;52.733;-1.108;73
+Silver End;51.847;0.624;39
+Sible Hedingham;51.978;0.593;37
+Silloth;54.869;-3.384;29
+Silverstone;52.092;-1.026;19
+Silsoe;52.009;-0.425;18
+Silkstone;53.548;-1.564;18
+Silverton;50.817;-3.483;15
+Sibsey;53.039;0.016;15
+Silverdale;54.167;-2.817;13
+Sissinghurst;51.109;0.560;11
+Sixpenny Handley;50.950;-2.000;9
+Silchester;51.354;-1.101;8
+Simister;53.549;-2.255;6
+Sidlow;51.205;-0.204;6
+Siston;51.474;-2.450;5
+Simpson;52.017;-0.700;0
+Siddington;53.233;-2.233;0
+#GB;Northern Ireland
+Sion Mills;54.788;-7.473;22
+#GB;Wales
+Six Bells;51.723;-3.127;48
+Seven Sisters;51.767;-3.717;21
+#GE;Kakheti
+Sighnaghi;41.619;45.922;14
+#GE;Mtskheta-Mtianeti
+Sioni;42.607;44.585;8
+#GF;Guyane
+Sinnamary;5.377;-52.957;32
+#GL;Qeqqata
+Sisimiut;66.939;-53.673;52
+#GM;Central River
+Sinchu Balla;13.600;-15.033;80
+#GM;Lower River
+Si Kunda;13.433;-15.567;13
+Sibito;13.383;-15.733;7
+#GM;Western
+Sinchu Sorry;13.388;-16.686;77
+Sifoe;13.184;-16.698;60
+Sintet;13.233;-15.817;10
+#GN;Kankan Region
+Siguirini;11.829;-10.045;21
+#GR;Central Macedonia
+Síndos;40.670;22.805;93
+Sidirókastro;41.235;23.389;52
+Símantra;40.346;23.310;24
+Néa Sílata;40.329;23.134;8
+Sitochóri;40.882;23.619;5
+#GR;Crete
+Sitia;35.208;26.105;87
+Sísion;35.308;25.520;10
+#GR;East Macedonia and Thrace
+Sitagroí;41.111;24.028;32
+Símantra;41.138;25.025;8
+#GR;Epirus
+Néa Sinópi;39.083;20.724;6
+#GR;Ionian Islands
+Sinarádes;39.566;19.848;9
+#GR;Peloponnese
+Sikyón;37.982;22.725;12
+#GR;South Aegean
+Síkinos;36.700;25.117;0
+#GR;West Macedonia
+Siátista;40.262;21.544;56
+Sitariá;40.791;21.543;5
+#GT;Escuintla
+Siquinalá;14.307;-90.967;0
+#GT;Quetzaltenango
+San Miguel Sigüilá;14.895;-91.615;76
+San Carlos Sija;14.984;-91.549;68
+Sibilia;14.994;-91.624;12
+#GT;San Marcos
+Sibinal;15.150;-92.049;17
+Sipacapa;15.212;-91.634;7
+#GU;Sinajana
+Sinajana Village;13.463;144.754;29
+#GW;Bissau
+Sintra-Nema;11.862;-15.597;215
+#HK;Sai Kung District
+Siu Chik Sha;22.301;114.275;60
+#HK;Tuen Mun
+Siu Hei;22.374;113.967;122
+#HN;Ocotepeque Department
+Sinuapa;14.443;-89.186;91
+#HN;Olancho Department
+Silca;14.833;-86.533;11
+#HR;Bjelovar-Bilogora
+Sirač;45.523;17.255;12
+#HR;Brod-Posavina
+Sibinj;45.192;17.908;21
+Sikirevci;45.109;18.464;15
+#HR;County of Osijek-Baranja
+Široko Polje;45.405;18.473;8
+#HR;Istria
+Šišan;44.852;13.943;10
+#HR;Koprivnica-Križevci
+Sigetec;46.188;16.936;10
+#HR;Međimurje
+Sivica;46.449;16.503;6
+#HR;Sisak-Moslavina
+Odra Sisačka;45.501;16.341;7
+#HR;Split-Dalmatia
+Sinj;43.704;16.639;108
+Podstrana - Sita;43.504;16.537;21
+Obrovac Sinjski;43.736;16.693;8
+#HR;Varaždin
+Sigetec Ludbreški;46.259;16.639;6
+#HR;Vukovar-Srijem
+Šiškovci;45.199;18.647;7
+#HR;Zagreb County
+Šibice;45.861;15.778;8
+Šiljakovina;45.633;16.017;7
+#HU;Baranya
+Siklós;45.855;18.298;102
+#HU;Heves County
+Sirok;47.933;20.200;16
+#HU;Tolna County
+Simontornya;46.755;18.555;45
+Sióagárd;46.393;18.653;13
+#ID;Aceh
+Sinabang;2.480;96.380;150
+Sibigo;2.838;95.913;0
+Simpang Tiga Redelong;4.722;96.874;0
+Simpang Ulim;5.122;97.562;0
+Sibreh;5.519;95.373;0
+Simpang Teritit;4.697;96.857;0
+#ID;Bali
+Sidemen;-8.484;115.445;0
+Banjar Sidakaria;-8.466;115.448;0
+Banjar Sidayu;-8.103;115.120;0
+#ID;Banten
+Sirnagalih;-6.289;105.997;0
+Sindanglaut;-6.948;106.256;0
+Sindanglaya;-6.776;105.678;0
+Situmulya;-6.787;106.432;0
+Sidamukti;-6.487;105.803;0
+Sindanghayu;-6.268;106.105;0
+Sioah;-6.206;106.111;0
+Sirnagalih;-6.216;106.044;0
+Simpanggarung;-6.710;106.049;0
+Siangin;-6.569;106.341;0
+Sidamulya Satu;-6.385;106.084;0
+Sidamukti;-6.452;106.056;0
+#ID;Central Java
+Sindangheula;-7.088;108.811;0
+Sidasari;-7.577;109.202;0
+Sidaurip;-7.542;108.750;0
+Sidaurip;-7.549;108.838;0
+Sidakaya;-7.575;108.864;0
+Sidomukti;-6.625;111.053;0
+Sidowayah Lor;-6.711;111.349;0
+Sidowayah Kidul;-6.720;111.347;0
+Sidowayah;-6.736;111.503;0
+Sidorejo;-6.768;111.474;0
+Sidomulyo;-6.806;111.460;0
+Sitirejo;-6.911;111.434;0
+Sindangjati;-7.244;108.743;0
+Singonegoro;-6.978;111.524;0
+Sidamulya;-7.488;108.805;0
+Sindanghaji;-7.361;108.856;0
+#ID;Central Sulawesi
+Sigi Biromaru;-0.950;119.918;0
+#ID;East Java
+Sitiarjo;-8.379;112.681;0
+Silo;-8.217;113.854;0
+Sidayu;-6.999;112.564;0
+Sidorejo;-8.074;112.380;0
+Sidomulyo;-8.093;112.449;0
+Sidomulyo;-8.064;112.643;0
+Sidoaji;-8.087;112.633;0
+Sidomakmur;-8.056;113.145;0
+Sidomulyo;-8.036;113.157;0
+Sidorejo;-8.010;113.180;0
+Sidodadi;-8.106;113.219;0
+Sineporejo Krajan;-8.533;114.156;0
+Simpanganduwet;-8.032;112.797;0
+Sidomukti;-8.205;113.828;0
+Singotrunan Krajan;-8.204;114.373;0
+Siderejo;-8.491;114.258;0
+Siraman;-8.143;112.336;0
+Sidomekar;-8.211;113.461;0
+Sidodadi;-8.364;113.656;0
+Sidomulyo;-8.225;113.928;0
+Simo Satu;-8.037;111.903;0
+Siding;-6.799;111.731;0
+Simo;-6.821;111.775;0
+Sidomulyo;-6.878;111.861;0
+Sidonganti;-6.921;111.822;0
+Sidomukti;-6.903;112.058;0
+Sidomukti;-6.908;112.197;0
+Sidokumpul;-6.882;112.453;0
+Siwalan;-6.939;112.434;0
+Sidomulyo;-8.135;111.481;0
+Krajan Sidodadi;-8.370;112.658;0
+Sidomulyo Kulon;-8.351;112.744;0
+Sidomulyo;-8.259;113.271;0
+Sidomulyo;-8.310;113.332;0
+Sidorukun;-8.590;114.119;0
+Silodakon;-8.168;113.502;0
+Siliragung;-8.557;114.112;0
+Krajan Siki;-8.183;111.536;0
+Sidem;-8.097;111.583;0
+Sidomulyo;-8.178;111.809;0
+Singgit;-8.154;111.776;0
+Sidem;-8.080;111.812;0
+Sidodadi;-7.739;113.495;0
+Sidomulyo;-6.993;112.564;0
+Sidomulyo;-6.967;112.551;0
+Sitimerto;-7.768;112.087;0
+#ID;East Nusa Tenggara
+Sikka;-8.749;122.196;0
+Siumate;-9.841;123.693;0
+Siso;-9.872;124.221;0
+Silonang;-8.322;124.721;0
+Sifala;-8.437;124.544;0
+#ID;Gorontalo
+Sidomulyo;0.650;122.615;0
+#ID;Jambi
+Muara Siau;-2.273;102.100;0
+Siulak Deras Mudik;-1.895;101.300;0
+Siulak;-1.947;101.334;0
+#ID;Lampung
+Sidorejo;-5.585;105.524;0
+#ID;North Sulawesi
+Ondong Siau;2.747;125.361;0
+Ulu Siau;2.731;125.408;0
+#ID;North Sumatra
+Sipirok;1.602;99.274;0
+Sipiongot;1.835;99.663;0
+Sipagimbar;1.831;99.372;0
+Sibuhuan;1.054;99.730;0
+Siborong-Borong;2.213;98.973;0
+Siabu;1.016;99.495;0
+Sipintuangin;2.813;98.790;0
+Sipoholon;2.065;98.947;0
+#ID;Riau
+Siak Sri Indrapura;0.793;102.051;0
+Simpang Pasir;2.083;100.592;0
+Simpang Bandung;2.073;100.585;0
+#ID;South Kalimantan
+Simpur;-2.828;115.267;0
+Simpangempat;-3.279;115.029;0
+#ID;South Sulawesi
+Siwa;-3.700;120.416;0
+Sidenreng;-3.928;119.799;0
+#ID;South Sumatra
+Simpang;-4.449;104.192;0
+#ID;West Java
+Singajaya;-7.489;107.912;0
+Sindangjaya;-7.481;108.662;0
+Sindangbarang;-7.452;107.135;0
+Sindanghayu;-7.472;108.636;0
+Simpang;-7.368;107.217;0
+Simpang;-7.342;106.458;0
+Simpang;-7.141;107.003;0
+Sindangsari;-6.993;106.675;0
+Sidoger Lebak;-6.593;106.513;0
+Sindangasih;-7.243;106.458;0
+Simpenan;-7.350;106.514;0
+Sinarharapan;-7.428;106.831;0
+Situwangi;-7.394;106.906;0
+Sinarjaya;-7.305;106.835;0
+Sindangsari;-7.528;107.807;0
+Sinarbakti;-7.276;106.991;0
+Sirnasari;-7.164;106.778;0
+Sindangraja;-7.193;106.834;0
+Sinarjaya;-7.231;106.904;0
+Simpang;-7.474;107.669;0
+Sindangratu;-7.465;107.672;0
+Sindangraja;-7.108;106.934;0
+Sirnasari;-7.321;107.027;0
+Sinarwangi;-7.279;107.106;0
+Singkup;-7.263;107.271;0
+Singkup;-7.347;107.292;0
+Simpang;-7.367;107.776;0
+Sirnagalih;-7.351;107.800;0
+Simpang;-7.640;107.907;0
+Sikluk;-7.126;107.960;0
+Situsari;-7.190;107.972;0
+Sidangpalay;-7.209;107.956;0
+Sindanglaya;-7.199;107.947;0
+Sinarbakti;-7.069;107.911;0
+Situbatu;-7.076;107.957;0
+Sindangkerta;-7.110;107.984;0
+Sindangsari;-7.117;107.945;0
+Sindangkerta;-7.765;108.071;0
+Simpang;-7.623;108.106;0
+Singasari;-7.450;108.018;0
+Sindangkopo;-7.003;108.028;0
+Sinapel;-7.158;108.055;0
+Sindangsari;-7.798;108.235;0
+Singkir;-7.729;108.178;0
+Simpang;-7.280;108.167;0
+Sindanggalih;-7.277;108.173;0
+Sindangpalay;-7.289;108.198;0
+Sindangsari;-7.370;108.161;0
+Siluman;-7.342;108.237;0
+Sindangtamu;-7.143;108.148;0
+Sindangharja;-7.161;108.185;0
+Singabarong;-7.198;108.178;0
+Sirnarasa;-7.234;108.163;0
+Desa Sindanghurip;-7.017;108.242;0
+Sindangbarang;-7.079;108.206;0
+Simpang;-7.419;107.159;0
+Sinagar;-7.577;108.324;0
+Sindangsetra;-7.458;108.353;0
+Singgugu;-7.140;108.355;0
+Sidaraja;-7.028;108.306;0
+Sindang;-7.005;108.335;0
+Sindangsari;-7.094;108.321;0
+Sindangsari;-7.811;108.440;0
+Sindangrasa;-7.393;108.378;0
+Sindangpanji;-7.021;108.381;0
+Sindangjawa;-7.030;108.454;0
+Sindangsari;-7.557;108.534;0
+Sidaharja;-7.447;108.598;0
+Sindangsari;-7.478;108.615;0
+Sindanggalih;-7.362;108.624;0
+Sitularang Landeuh;-7.204;108.513;0
+Sidomulyo;-7.655;108.626;0
+Sindang;-7.001;108.582;0
+Blokdesa Situgede;-7.105;108.557;0
+Sindangrasa;-7.459;108.687;0
+Sinargalih;-7.357;108.638;0
+Sindangsuka;-7.010;108.633;0
+Sindangsari;-7.031;108.625;0
+Sindangjawa;-7.065;108.752;0
+Sirnaresmi;-6.837;106.449;0
+Situ;-7.300;108.040;0
+Sindangasih;-7.275;106.501;0
+Sindangsari;-7.719;108.275;0
+Sindangsari;-7.506;108.698;0
+#ID;West Nusa Tenggara
+Simu;-8.669;117.690;0
+Sila;-8.502;118.620;0
+Sindu;-8.583;116.135;0
+Sintung Timur;-8.610;116.222;0
+Sigih;-8.537;118.850;0
+Sikur;-8.633;116.446;0
+Simpasai;-8.691;118.665;0
+Sigirato;-8.619;119.013;0
+#ID;West Sumatra
+Simpang Empat;0.097;99.823;0
+Muara Sipongi;0.569;100.013;0
+Sikabaluan;-1.120;98.992;0
+Muara Siberut;-1.598;99.211;0
+Singkarak;-0.691;100.603;0
+Lubuk Sikaping;0.144;100.166;0
+Simabur;-0.464;100.528;0
+Sirukam;-0.887;100.760;0
+#IE;Munster
+Sixmilebridge;52.741;-8.774;26
+#IL;Central District
+Kfar Sirkin;32.077;34.925;14
+Sitriyya;31.891;34.843;11
+#IL;Northern District
+Abū Sinān;32.959;35.172;145
+#IN;Andhra Pradesh
+Upper Sileru Project Site Camp;18.058;82.033;46
+#IN;Assam
+Simaluguri;26.919;94.757;83
+Silchar Part-X;24.817;92.814;63
+#IN;Bihar
+Chain Singh Patti;26.150;86.621;80
+Singhesar Asthan;25.982;86.794;53
+Simli Murārpur;25.579;85.240;37
+#IN;Chhattisgarh
+Siltara;21.381;81.664;107
+Sitapur;22.781;83.495;94
+#IN;Goa
+Sinquerim;15.504;73.769;10
+#IN;Gujarat
+Singarva;23.023;72.697;125
+Sidsar;21.719;72.111;118
+Sinor;21.911;73.340;113
+#IN;Haryana
+Sikandarpur;29.415;76.934;89
+#IN;Jammu and Kashmir
+Nihālpur Simba;32.624;74.782;39
+#IN;Jharkhand
+Sirsia;24.212;86.313;72
+Sini;22.793;85.945;64
+Sialgudri;23.761;86.352;54
+Sinduria;24.390;83.604;53
+Sijhua;23.769;86.169;44
+#IN;Karnataka
+Sirālkoppa;14.381;75.250;169
+Siddāpur;14.343;74.894;148
+#IN;Madhya Pradesh
+Sītāmau;24.015;75.353;141
+Simaria;24.795;81.152;140
+Sirmaur;24.836;81.364;119
+Singoli;24.967;75.300;95
+Sirgora;22.206;78.883;74
+Sihāsa;22.703;75.779;50
+#IN;Maharashtra
+Sivni;20.688;77.049;137
+Sindi;20.805;78.888;136
+Sironchā;18.848;79.964;74
+Silewāra;21.291;79.124;73
+Sivar;20.692;77.051;60
+#IN;Manipur
+Sikhong Sekmai;24.638;94.093;74
+#IN;Punjab
+Pratāp Singhwāla;30.928;75.779;108
+Garhi Māhān Singh;31.114;75.879;12
+Sidhu Hari Singh;31.112;75.633;5
+#IN;Rajasthan
+Siāt;25.888;73.738;125
+Singhāna;28.100;75.839;114
+#IN;Sikkim
+Singtam;27.235;88.502;61
+#IN;Tamil Nadu
+Sivagirippatti;10.450;77.530;173
+Sivandipuram;8.707;77.400;143
+Singapperumālkovil;12.759;80.007;136
+Sirāppalli;11.454;78.245;124
+Sirugamani;10.895;78.530;107
+Sikkarayapuram;13.018;80.103;102
+Sirukkāveripākkam;12.853;79.677;80
+Silaimān;9.873;78.191;64
+Sirukalathur;12.982;80.055;61
+#IN;Telangana
+Sirpur;19.480;79.576;101
+Sivunipalli;17.844;79.382;62
+#IN;Uttar Pradesh
+Sidhpura;27.633;78.869;148
+Sirāthu;25.643;81.319;136
+Sirsā;25.263;82.092;126
+Sikandra;26.367;79.630;123
+Sikhera;28.862;77.571;50
+Siswa;26.425;83.729;18
+#IR;Bushehr
+Bandar-e Sīraf;27.666;52.346;70
+#IR;East Azerbaijan
+Sīs;38.200;45.813;61
+Sīnāb;37.929;46.897;8
+#IR;Fars
+Sīmakān;30.421;53.444;4
+#IR;Gilan Province
+Sīāhkalrūd;37.024;50.439;6
+Sībon;36.821;49.739;5
+Sīgāh Rūd;37.155;50.201;5
+#IR;Hamadan Province
+Sīr Āvand;34.795;47.997;9
+#IR;Hormozgan
+Sīrīk;26.514;57.103;51
+Sīyāhū;27.757;56.333;10
+Sīrū’īyeh;28.174;55.981;7
+#IR;Isfahan
+Sīn;32.853;51.656;55
+Sīvar;31.102;51.420;9
+#IR;Kerman
+Sīyah Banū’īyeh;29.344;56.923;21
+#IR;Kohgiluyeh and Boyer-Ahmad
+Sīsakht;30.864;51.456;79
+Sīāh Shīr-e ‘Olyā;30.868;50.072;7
+#IR;Māzandarān
+Sīāh Varz;36.748;50.867;9
+Sīār Kolā;36.593;52.274;8
+Sīāhrūd Sar;36.641;52.321;8
+#IR;Razavi Khorasan
+Sīāsak;36.366;59.669;43
+#IR;Sistan and Baluchestan
+Sīrkān;26.829;62.641;22
+#IR;West Azerbaijan
+Sīah Bāz;38.777;45.142;20
+Sīlvānā;37.422;44.853;16
+Sīser;36.246;45.617;6
+#IS;Northeast
+Siglufjörður;66.152;-18.908;12
+#IT;Abruzzo
+Silvi;42.550;14.118;126
+Silvi Paese;42.563;14.088;8
+Goriano Sicoli;42.080;13.775;6
+Carpineto Sinello;42.010;14.504;5
+#IT;Basilicate
+Nova Siri Scalo;40.132;16.636;49
+Francavilla in Sinni;40.081;16.204;27
+Nova Siri;40.148;16.540;10
+#IT;Calabria
+Terranova da Sibari;39.655;16.340;49
+Spezzano della Sila;39.300;16.339;34
+Siano;38.915;16.602;27
+Sibari;39.747;16.455;20
+Sinopoli;38.263;15.877;20
+Soveria Simeri;38.950;16.679;15
+Camigliatello Silano;39.341;16.441;9
+Simbario;38.612;16.336;9
+Simeri Mare;38.865;16.698;8
+#IT;Campania
+Siano;40.802;14.693;99
+San Paolo Bel Sito;40.914;14.549;34
+Sirignano;40.950;14.629;29
+Altavilla Silentina;40.530;15.132;14
+Sicignano degli Alburni;40.559;15.306;13
+Sieti;40.743;14.903;7
+Silla;40.361;15.587;6
+#IT;Emilia-Romagna
+Sissa;44.959;10.261;18
+Silla;44.183;10.974;9
+#IT;Friuli Venezia Giulia
+Sistiana-Visogliano;45.772;13.638;30
+Silvella;46.087;13.049;6
+#IT;Lazio
+Marco Simone;41.955;12.648;68
+Sipicciano;42.544;12.228;7
+Rocca Sinibalda;42.272;12.925;1
+#IT;Lombardy
+San Siro;45.478;9.126;128
+Sirmione;45.497;10.605;68
+Siziano;45.316;9.204;52
+San Martino Siccomario;45.163;9.141;41
+Sirone;45.773;9.322;21
+Sirtori;45.737;9.331;20
+Travacò Siccomario;45.149;9.160;19
+San Siro;46.066;9.269;17
+Borgo San Siro;45.235;8.913;7
+Silvano Pietra;45.039;8.946;6
+Siviano;45.715;10.080;5
+Villanova del Sillaro;45.238;9.482;5
+Sirta;46.158;9.661;4
+#IT;Piedmont
+Silvano d'Orba;44.686;8.672;15
+Sizzano;45.577;8.436;13
+Sillavengo;45.521;8.441;4
+Sinio;44.600;8.020;1
+#IT;Sardinia
+Siniscola;40.573;9.697;81
+Siliqua;39.301;8.806;36
+Silì;39.918;8.622;22
+Silanus;40.287;8.892;21
+Simaxis;39.930;8.690;21
+Siurgus Donigala;39.600;9.187;20
+Sindia;40.295;8.657;18
+Silius;39.517;9.294;13
+Siligo;40.575;8.728;9
+Siamanna;39.919;8.762;8
+Siddi;39.673;8.888;7
+Siamaggiore;39.950;8.635;7
+Sini;39.754;8.905;5
+Siapiccia;39.928;8.763;4
+Simala;39.721;8.828;4
+Siris;39.712;8.775;2
+#IT;Sicily
+Fiumefreddo Sicilia;37.791;15.209;95
+Sambuca di Sicilia;37.653;13.115;59
+Siculiana;37.335;13.424;45
+Francavilla di Sicilia;37.902;15.138;39
+Nizza di Sicilia;37.991;15.410;36
+Castellana Sicula;37.787;14.039;32
+Furci Siculo;37.962;15.378;30
+Castronovo di Sicilia;37.679;13.603;28
+Ventimiglia di Sicilia;37.924;13.568;20
+Lucca Sicula;37.578;13.306;19
+Castiglione di Sicilia;37.882;15.122;18
+Geraci Siculo;37.859;14.153;18
+Sinagra;38.082;14.850;17
+Gualtieri Sicaminò;38.163;15.317;15
+Villafranca Sicula;37.588;13.290;14
+Sant'Alessio Siculo;37.925;15.350;13
+Novara di Sicilia;38.015;15.131;9
+Casalvecchio Siculo;37.959;15.324;4
+#IT;The Marches
+Sirolo;43.522;13.615;25
+San Silvestro;42.867;13.729;7
+#IT;Trentino-Alto Adige
+Silandro;46.628;10.768;45
+Sinigo;46.635;11.179;27
+Siusi;46.541;11.559;16
+Siror;46.188;11.831;7
+San Sigismondo;46.812;11.803;6
+#IT;Tuscany
+Signa;43.794;11.104;126
+Lastra a Signa;43.770;11.113;115
+Sinalunga;43.215;11.745;66
+Torrita di Siena;43.172;11.784;53
+Sieci;43.788;11.394;34
+San Piero a Sieve;43.963;11.324;30
+Sillano;44.223;10.302;4
+#IT;Umbria
+Sigillo;43.331;12.741;22
+#IT;Veneto
+Casale sul Sile;45.596;12.327;80
+Silea;45.654;12.297;61
+Falzè-Signoressa;45.750;12.107;34
+Sindacale;45.704;12.877;7
+San Martino Sinistrac;45.485;12.417;6
+#JM;St. Elizabeth
+Siloah;18.167;-77.703;27
+#JO;Mafraq
+Samā as Sirḩān;32.469;36.244;0
+#KE;Bungoma County
+Sirisia;0.755;34.504;21
+#KE;Busia County
+Sirisia;0.117;34.000;9
+#KE;Embu County
+Siakago;-0.577;37.640;43
+#KE;Homa Bay County
+Sindo;-0.541;34.169;103
+#KE;Kajiado County
+Simba;-2.158;37.592;25
+#KH;Prey Veng
+Sithor Kandal;11.773;105.383;0
+#KH;Siem Reap
+Siem Reab;11.400;104.864;55
+#KH;Stung Treng
+Siem Pang;14.117;106.388;0
+#KM;Anjouan
+Sima;-12.196;44.277;87
+#KM;Grande Comore
+Singani;-11.848;43.317;23
+Sidjou;-11.671;43.405;6
+#KP;P'yŏngan-bukto
+Sindo;39.806;124.233;118
+#KP;South Hamgyong
+Sinsang-ni;39.650;127.407;150
+#KR;Daejeon
+Sintansin;36.454;127.431;150
+#KR;Gangwon-do
+Sindong;37.817;127.717;0
+#KR;Gyeonggi-do
+Sinseo;38.186;127.108;0
+#KR;Gyeongsangbuk-do
+Singwang;36.129;129.264;0
+#KR;Jeollabuk-do
+Simwon;35.524;126.551;0
+#KR;Jeollanam-do
+Sinan;34.834;126.351;0
+Sijong;34.869;126.607;0
+#KR;North Chungcheong
+Simcheon;36.237;127.722;0
+#KR;Seoul
+Siheungdong;37.452;126.911;1281
+#KY;North Side
+North Side;19.351;-81.209;19
+#LA;Bokeo
+Ban Simuangngam;20.307;100.170;24
+Ban Simuang;20.362;100.092;5
+#LA;Xiagnabouli
+Ban Siphôm;19.563;100.774;125
+#LB;North Lebanon
+Sîr ed Danniyé;34.385;36.031;0
+#LK;Central Province
+Sigiriya;7.949;80.750;10
+#LT;Alytus
+Simnas;54.382;23.646;19
+#LT;Kaunas
+Šilainiai;54.929;23.886;406
+#LT;Klaipėda County
+Silute;55.349;21.483;150
+#LT;Siauliai
+Šiaulėnai;55.678;23.402;8
+#LT;Tauragė County
+Šilalė;55.490;22.187;46
+#LT;Vilnius
+Širvintos;55.044;24.954;73
+#LV;Augšdaugava Municipality
+Silene;55.753;26.785;8
+#LV;Sigulda Municipality
+Sigulda;57.154;24.860;148
+#LY;Nalut
+Sīnāwin;31.026;10.602;41
+#LY;Tripoli
+Sīdī aş Şayd;32.335;13.479;98
+#MA;Beni Mellal-Khenifra
+Sidi Bou Lanouar;32.860;-6.880;139
+Sidi Jaber;32.390;-6.421;51
+Sidi Yahya Ou Saad;32.680;-5.577;0
+Sidi Lamine;32.908;-6.051;0
+Sidi Amar;32.950;-5.832;0
+#MA;Casablanca-Settat
+Sidi Ali Ben Hamdouche;33.287;-8.327;95
+Sidi Bouzid;33.232;-8.551;67
+Sidi Smai’il;32.825;-8.511;61
+#MA;Fes-Meknes
+Sidi ’Addi;33.396;-5.333;46
+Sidi Harazem;34.027;-4.883;0
+#MA;Marrakesh-Safi
+Sidi Lmokhtar;31.577;-9.016;148
+Sidi Zouine;31.669;-8.345;140
+Sidi Rahhal;31.650;-7.473;108
+Sidi Bou Othmane;31.902;-7.942;100
+Sidi Ahmed;32.208;-8.491;78
+Tlet Sidi Bouguedra;32.255;-8.981;21
+Sidi Moussa;32.272;-7.201;0
+Sidi Abdallah;32.535;-7.832;0
+Sidi Abdallah Ghiat;31.523;-7.833;0
+#MA;Rabat-Salé-Kénitra
+Sidi Yahya Zaer;33.830;-6.913;109
+Sidi Allal Tazi;34.523;-6.322;53
+Sidi Redouane;34.687;-5.445;0
+Sidi Bousber;34.563;-5.362;0
+#MA;Souss-Massa
+Sidi Bibi;30.238;-9.529;67
+#MA;Tanger-Tetouan-Al Hoceima
+Douar Sidi Bouafif;35.172;-3.867;37
+Tnine Sidi Lyamani;35.369;-5.972;12
+#MD;Briceni
+Şirăuţi;48.240;26.842;24
+Slobozia-Şirăuţi;48.244;26.875;11
+#MD;Chișinău Municipality
+Sîngera;46.916;28.967;83
+#MD;Sîngerei
+Sîngerei;47.637;28.141;146
+#MK;Rosoman
+Sirkovo;41.505;21.890;8
+#MK;Tetovo
+Šipkovica;42.035;20.916;82
+#MM;Kachin State
+Si In;24.245;97.292;23
+#MM;Sagaing Region
+Sin Thay;26.023;95.663;26
+#MM;Yangon
+Sinpon;16.954;96.199;29
+Sitpin;16.955;96.231;23
+Sit Pin North;16.962;96.234;8
+Sit Ta Pin;16.593;96.539;6
+#MT;Western
+Siġġiewi;35.855;14.436;87
+#MX;Baja California
+Ciudad Coahuila (Kilómetro Cincuenta y Siete);32.196;-115.002;56
+Ejido Sinaloa;32.546;-115.271;25
+#MX;Baja California Sur
+El Silencio;27.468;-113.300;12
+#MX;Campeche
+Sihochac;19.501;-90.584;27
+Silvituc;18.642;-90.271;8
+#MX;Chiapas
+Simojovel de Allende;17.140;-92.714;108
+Siltepec;15.557;-92.322;34
+Pablo L. Sidar;15.830;-92.279;31
+Nuevo Sitalá;17.139;-92.483;21
+Sitalá;17.024;-92.307;17
+El Sibal;16.980;-91.491;15
+Sibaniljá Pocolum;16.876;-92.461;14
+Justo Sierra;16.542;-92.057;14
+Sibacá;16.931;-92.140;14
+Sinaloa;15.893;-92.129;10
+Silvano Gatica;14.960;-92.206;10
+Siberia;16.618;-92.293;10
+Cantón Sinaí;15.200;-92.323;8
+Embarcadero de Jericó (El Siglo);16.201;-92.936;7
+Sinaloa;16.598;-93.627;7
+Sivactel;16.892;-92.512;6
+La Sierra;16.713;-92.543;6
+Monte Sinaí;15.690;-92.367;5
+Honduras de la Sierra;15.589;-92.476;5
+#MX;Chihuahua
+Sisoguichi;27.785;-107.497;11
+Salón de Actos (Ampliación Cuarenta y Siete);28.497;-105.549;7
+#MX;Coahuila
+Sierra Mojada;27.289;-103.701;5
+#MX;Durango
+General Simón Bolívar;24.688;-103.226;13
+Santa Catalina de Siena;24.575;-104.142;7
+#MX;Guanajuato
+Medio Sitio;20.869;-101.356;15
+Silva;20.946;-101.857;10
+Charco de Sierra;20.728;-100.607;7
+Silva;20.895;-101.550;6
+#MX;Guerrero
+Sinahua;18.281;-100.600;13
+Llano Silleta;16.938;-98.612;5
+El Salitre (Sirapitiro);18.594;-100.582;5
+#MX;Hidalgo
+Singuilucan;19.968;-98.519;41
+Unidad Habitacional Dina-Sidena Chacón;20.084;-98.739;9
+Sitlán;21.165;-98.483;6
+El Sitio;20.364;-99.844;6
+#MX;Jalisco
+San Simón;20.989;-104.010;5
+#MX;Michoacán
+Sicuicho;19.662;-102.333;18
+Doctor Miguel Silva (San Guillermo);19.966;-101.174;10
+Doctor Miguel Silva Macías;19.165;-101.727;10
+Silva de Abajo;19.388;-100.344;6
+#MX;México
+San Simón de la Laguna;19.290;-100.084;50
+Sitio Ejido;19.453;-99.901;27
+San Simón el Alto;18.995;-99.504;26
+San Simonito;18.991;-99.540;20
+Sierra de Guadalupe;19.593;-99.159;20
+San José del Sitio;19.603;-99.669;14
+San Simón de Guerrero;19.023;-100.008;10
+San Simón;18.747;-100.175;10
+Silverio Galicia García;19.448;-99.622;9
+La Cruz (San Simón la Cruz);19.729;-99.588;7
+El Sifón;19.177;-100.232;6
+Jalpan (Jalpan San Simón);18.926;-100.164;6
+#MX;Nuevo León
+Simeprodeso (Colectivo Nuevo);25.853;-100.292;32
+#MX;Oaxaca
+Silacayoápam;17.502;-98.142;21
+Sindihui;17.005;-97.351;18
+San Simón Almolongas;16.407;-96.719;13
+San Jerónimo Silacayoapilla;17.811;-97.845;9
+La Sirena;15.971;-96.653;7
+Siniyuvi;16.476;-97.927;6
+San Andrés Sinaxtla;17.469;-97.283;6
+Sitio de Xitlapehua;16.351;-96.533;5
+San Pedro Siniyuvi;16.984;-97.841;5
+#MX;Puebla
+San Simón;18.967;-97.712;50
+San Simón Atzitzintla;19.263;-98.476;34
+Chicometepec (San Simón);19.962;-97.828;9
+San Simón Coatepec;18.915;-97.889;8
+Signoret;19.057;-98.091;5
+#MX;Quintana Roo
+San Silverio;20.360;-88.037;6
+#MX;Sinaloa
+Sinaloa de Leyva;25.822;-108.223;52
+Alfonso G. Calderón (Poblado Siete);26.065;-109.020;35
+Alfredo V. Bonfil (Siete Ejidos);25.643;-108.233;13
+Siqueros;23.341;-106.241;10
+La Sinaloa;24.768;-107.624;10
+Sibajahui;26.149;-108.737;6
+El Sinaloense;24.280;-107.253;6
+#MX;Sonora
+El Siviral;27.101;-109.503;10
+El Siviral (Jigica);27.102;-109.501;10
+Sinahuisa;26.912;-109.438;10
+Siempre Viva;30.746;-112.454;8
+#MX;Tabasco
+Simón Sarlat;18.342;-92.807;30
+Pablo L. Sidar;17.900;-93.029;13
+San Simón;18.237;-93.034;11
+#MX;Tlaxcala
+San Simeón Xipetzingo;19.480;-98.293;29
+San Simón Tlatlahuquitepec;19.398;-98.224;28
+#MX;Veracruz
+Sihuapan;18.437;-95.178;38
+Sierra de Agua;19.604;-97.202;20
+La Sidra;18.934;-97.080;18
+Sierra de Agua;18.750;-97.242;11
+Sinapan;18.535;-95.293;11
+Puerta Siete;20.943;-97.702;6
+Estación Chapapote (Puerta Siete);20.947;-97.723;5
+#MX;Yucatán
+Sinanche;21.226;-89.185;26
+Sisal;21.167;-90.025;18
+Sitilpech;20.941;-88.957;18
+Sitpach;21.028;-89.520;16
+Sierra Papacal;21.124;-89.730;11
+#MX;Zacatecas
+El Sitio;21.963;-101.588;14
+Santa Lucía de la Sierra;22.469;-104.217;8
+Milpillas de la Sierra;23.088;-103.678;6
+Milpillas de la Sierra;23.507;-102.752;6
+#MY;Johor
+Kemajuan Tanah Simpang Waha;1.762;104.074;16
+#MY;Kedah
+Sintok;6.442;100.523;129
+Padang Mat Sirat;6.354;99.734;100
+Kampung Siong;5.789;100.909;94
+Simpang Empat;6.027;100.396;91
+Padang Sira;6.362;100.340;20
+#MY;Negeri Sembilan
+Kampung Sirusa;2.496;101.841;41
+Simpang Pertang;2.943;102.259;19
+Kampung Simpang Durian;3.101;102.222;13
+#MY;Pahang
+Kampung Gedung Siam;3.694;102.963;17
+#MY;Penang
+Simpang Empat;5.282;100.478;91
+#MY;Perak
+Kampung Simpang Pulai;5.711;100.997;81
+Simpang;4.817;100.700;51
+#MY;Perlis
+FELCRA Lubek Sireh;6.650;100.224;15
+#MY;Selangor
+Bandar 16 Sierra;2.971;101.655;120
+Kampong Sijangkang;2.940;101.464;57
+#NC;South Province
+Sixième Kilomètre;-22.246;166.472;29
+#NG;Edo State
+Siluko;6.536;5.160;79
+#NG;Gombe State
+Mallam Sidi;10.468;11.293;0
+#NG;Sokoto
+Silame;13.039;4.846;0
+#NL;Friesland
+Sint Annaparochie;53.276;5.657;50
+Sint Nicolaasga;52.923;5.742;34
+Sint Jacobiparochie;53.273;5.604;16
+Sintjohannesga;52.932;5.856;12
+Siegerswoude;53.100;6.245;8
+#NL;Gelderland
+Silvolde;51.909;6.388;48
+#NL;Groningen
+Siddeburen;53.250;6.868;29
+#NL;Limburg
+Sint Odiliënberg;51.143;6.000;28
+Simpelveld;50.834;5.982;24
+Sint Joost;51.117;5.899;13
+Sibbe;50.844;5.826;10
+Sint Geertruid;50.797;5.765;9
+Sint Gerlach;50.872;5.792;9
+#NL;North Brabant
+Sint Willebrord;51.548;4.589;87
+Sint Anthonis;51.627;5.882;33
+Sint-Michielsgestel;51.642;5.353;26
+Sint Hubert;51.678;5.808;10
+#NL;North Holland
+Sint Pancras;52.660;4.783;59
+Sint Maarten;52.773;4.746;20
+Sijbekarspel;52.708;5.003;9
+Sint Maartensbrug;52.781;4.728;7
+Sint Maartensvlotbrug;52.787;4.708;6
+#NL;Overijssel
+Sint Jansklooster;52.678;6.006;12
+#NL;South Holland
+Sion;52.014;4.325;8
+#NL;Zeeland
+Sint Philipsland;51.617;4.165;21
+Nieuw- en Sint Joosland;51.483;3.657;11
+Sint Laurens;51.528;3.603;10
+#NO;Agder
+Sira;58.421;6.662;6
+#NO;Nordland
+Sigerfjord;68.644;15.512;8
+Silvalen;65.983;12.289;0
+#NO;Telemark
+Siljan;59.288;9.710;9
+#NO;Trøndelag
+Sistranda;63.725;8.833;7
+#NP;Karnali Pradesh
+Simikoṭ;29.971;81.820;6
+#NP;Sudurpashchim Pradesh
+Silgaḍhi̇̄;29.267;80.984;0
+#NZ;Auckland
+Silverdale;-36.619;174.678;24
+#NZ;Wellington Region
+Silverstream;-41.150;175.000;36
+#PA;Bocas del Toro Province
+El Silencio;9.386;-82.534;20
+#PA;Chiriquí Province
+Sioguí Abajo;8.481;-82.663;27
+Sioguí Arriba;8.539;-82.684;11
+#PA;Ngöbe-Buglé Comarca
+Sitio Prado;8.373;-81.580;2
+#PA;Panamá Oeste Province
+Cerro Silvestre;8.940;-79.680;0
+#PE;Amazonas
+Siempre Viva;-5.747;-78.668;6
+#PE;Ancash
+Sihuas;-8.567;-77.617;0
+#PE;Arequipa
+Santa Rita de Siguas;-16.496;-72.087;40
+Sibayo;-15.487;-71.457;5
+Santa Isabel de Sihuas;-16.321;-72.101;0
+#PE;Ayacucho
+Sivia;-12.512;-73.858;0
+#PE;Cajamarca Department
+Siracat;-7.412;-78.583;5
+San Silvestre de Cochán;-6.978;-78.774;0
+#PE;Huánuco Department
+Sillapata;-9.758;-76.774;5
+Singa;-9.387;-76.813;0
+#PE;Junin
+Sicaya;-12.015;-75.280;68
+Sincos;-11.891;-75.387;0
+#PE;La Libertad
+Sitabamba;-8.023;-77.732;9
+Simbal;-7.976;-78.813;8
+La Portada de la Sierra;-7.338;-79.384;7
+Sinsicap;-7.852;-78.756;3
+#PE;Piura
+Singo;-5.285;-79.482;7
+Sinchi Roca;-4.882;-80.435;6
+Sinchao;-5.417;-80.667;0
+#PE;Puno
+Sihuayro;-16.257;-69.379;5
+Sina;-14.497;-69.280;4
+#PE;San Martín Department
+Sisa;-6.611;-76.693;95
+San Jose De Sisa;-6.614;-76.693;65
+Sion;-7.666;-76.787;8
+#PE;Tacna
+Sitajara;-17.376;-70.134;5
+#PG;Gulf Province
+Silo Number 1;-8.037;145.885;12
+#PH;Autonomous Region in Muslim Mindanao
+Siasi;5.546;120.814;126
+Simbahan;6.303;120.584;56
+Simunul;4.898;119.849;47
+Simuay;7.277;124.307;47
+Sionogan;6.005;120.949;27
+#PH;Bicol Region
+Sipocot;13.768;122.976;129
+Sinuknipan;13.889;122.638;25
+Siruma;14.000;123.250;0
+#PH;Cagayan Valley
+Sinamar;16.900;121.567;60
+Siempre Viva;17.229;121.633;39
+Sillawit;16.873;121.759;31
+Simimbaan;17.119;121.581;29
+Simanu Sur;17.485;121.834;26
+Sindon;17.060;122.015;24
+#PH;Calabarzon
+Sico Uno;13.830;121.371;39
+Sinisian;13.916;120.844;37
+Sibulan;14.750;121.933;36
+Silongin;13.300;122.522;29
+Sinala;13.806;120.975;28
+Siniloan;14.422;121.446;0
+#PH;Caraga
+Sibagat;8.822;125.698;49
+Sinubong;8.068;125.931;33
+Sison;9.660;125.529;32
+#PH;Central Luzon
+Sibul;15.169;121.062;82
+Sinilian First;15.693;120.459;50
+Prado Siongco;14.879;120.513;36
+Siclong;15.581;121.224;27
+Bagong-Sikat;15.480;121.307;27
+Sibul;15.800;121.000;24
+Sinait;15.537;120.585;23
+#PH;Central Visayas
+Siquijor;9.214;123.515;103
+Siaton;9.065;123.034;73
+Sillon;11.199;123.767;40
+Silab;9.438;123.179;33
+Sierra Bullones;9.808;124.292;30
+Simala;9.973;123.616;26
+Sikatuna;9.688;123.975;0
+#PH;Cordillera
+Siblong;17.550;120.715;11
+#PH;Davao Region
+Sibulan;6.934;125.462;90
+Sigaboy;6.654;126.073;80
+Simod;7.476;125.341;51
+Sirib;7.133;125.407;50
+Sinayawan;6.713;125.309;49
+Sinawilan;6.754;125.246;40
+New Sibonga;7.561;125.930;23
+#PH;Eastern Visayas
+Silvino Lobos;12.300;124.833;27
+Silanga;11.818;124.843;24
+Silago;10.529;125.162;23
+Siguinon;10.942;124.681;22
+#PH;Ilocos
+Sison;16.174;120.515;93
+Sinait;17.866;120.458;31
+Sigay;17.083;120.600;24
+#PH;Mimaropa
+Bagong Sikat;12.367;121.062;55
+#PH;Northern Mindanao
+Punta Silum;8.382;124.269;36
+Sinonoc;8.310;123.846;26
+Sinacaban;8.286;123.840;24
+Silae;8.159;125.282;22
+#PH;Soccsksargen
+Silway 7;6.177;125.121;79
+Sinolon;6.244;124.814;28
+#PH;Western Visayas
+Sibalom;10.790;122.018;73
+Sigma;11.421;122.666;32
+Sibucao;10.418;122.887;28
+Sibaguan;11.558;122.714;22
+#PH;Zamboanga Peninsula
+Sindangan;8.238;122.997;57
+Siayan;8.267;123.100;49
+Siraway;7.585;122.140;41
+Siari;8.325;122.988;35
+Sibutao;8.592;123.486;34
+Sibuco;7.291;122.066;33
+Sibulao;7.324;122.239;29
+Siay;7.696;122.863;24
+Sinubong;7.028;121.925;22
+#PK;Punjab
+Tibbi Jay Singh;30.877;73.216;96
+Chak Sixty-five A Gugera Distributary;30.819;73.227;94
+Chak Sixty-eight-Four Right;30.752;73.203;56
+#PL;Greater Poland
+Sieraków;52.651;16.080;61
+Siedlec;52.138;16.003;12
+Sieroszewice;51.633;17.972;10
+Siedlisko;52.986;16.386;10
+Siemianice;51.180;18.143;8
+Siedlec;51.794;17.126;6
+#PL;Kujawsko-Pomorskie
+Sicienko;53.204;17.801;8
+#PL;Lesser Poland
+Siepraw;49.914;19.959;42
+Sidzina;49.591;19.711;32
+Siedliska;49.872;20.996;24
+Sidzina;49.987;19.875;20
+Sieniawa;49.539;19.930;19
+Siemiechów;49.854;20.906;19
+Sieradza;50.135;20.929;11
+Sieciechowice;50.244;19.973;10
+Siedlec;49.954;20.319;8
+Siedlce;49.688;20.776;7
+Sieniczno;50.268;19.612;5
+#PL;Lower Silesia
+Siechnice;51.034;17.147;43
+Siekierczyn;51.122;15.194;18
+Sieniawka;50.896;14.844;7
+#PL;Lublin
+Siennica Różana;51.001;23.323;10
+Siedliszcze;51.281;23.637;9
+Siedliszcze;51.195;23.164;8
+Sitno;50.749;23.363;7
+Siemień;51.629;22.772;6
+#PL;Lubusz
+Siedlisko;51.769;15.814;18
+Sieniawa;52.363;15.378;11
+Sieniawa Żarska;51.640;15.060;11
+#PL;Mazovia
+Siennica;52.092;21.619;26
+Sienno;51.088;21.483;8
+Siemiątkowo;52.881;20.029;4
+#PL;Opole Voivodeship
+Sidzina;50.574;17.449;10
+#PL;Podlasie
+Sidra;53.552;23.450;7
+#PL;Pomerania
+Siedlce;54.347;18.617;125
+Sierakowice;54.346;17.893;71
+#PL;Silesia
+Siewierz;50.467;19.230;54
+Sieraków Śląski;50.803;18.575;17
+Simoradz;49.812;18.760;10
+Siedlec Duży;50.630;19.132;9
+Siedlec;50.694;19.365;5
+#PL;Subcarpathia
+Sieniawa;50.178;22.610;22
+Sietesz;49.986;22.347;18
+Siedliska;49.954;21.947;17
+Nowe Sioło;50.232;23.159;13
+Siedleczka;49.961;22.379;12
+Sieniawa;49.565;21.928;11
+#PL;West Pomerania
+Sianów;54.226;16.291;66
+Sitno;53.658;16.665;9
+Siemyśl;54.028;15.534;5
+#PL;Łódź Voivodeship
+Siemkowice;51.202;18.899;11
+#PL;Świętokrzyskie
+Siedlce;50.743;20.493;6
+#PS;West Bank
+Sīlat al Ḩārithīyah;32.508;35.228;96
+Silwād;31.976;35.261;70
+Sīlat az̧ Z̧ahr;32.319;35.184;61
+Sinjil;32.033;35.265;54
+Sīrīs;32.328;35.291;49
+Bayt Sīrā;31.888;35.046;27
+Sikkah;31.492;34.943;8
+Şīr;32.363;35.315;7
+‘Ayn Sīnyā;31.971;35.228;7
+#PT;Aveiro
+Silvalde;40.992;-8.626;72
+#PT;Faro
+Silves;37.189;-8.438;109
+#PT;Leiria
+Sismaria;39.881;-8.865;6
+#PT;Lisbon
+Silveira;39.111;-9.364;69
+#PT;Porto
+Silva Escura;41.258;-8.581;84
+Bairro Silva Braga;41.175;-8.627;55
+#PT;Setúbal
+Sines;37.956;-8.870;128
+#QA;Baladiyat ad Dawhah
+Ath Thumāmah Sittah wa Arba‘ūn;25.234;51.541;223
+#RO;Alba County
+Şibot;45.950;23.333;24
+#RO;Arad County
+Şiria;46.267;21.633;80
+Şicula;46.433;21.750;45
+Şimand;46.433;21.450;41
+Sintea Mare;46.517;21.600;36
+Șiclău;46.491;21.368;12
+Şilindia;46.350;21.917;9
+Şiştarovăţ;46.017;21.733;4
+#RO;Arges
+Valea Siliștii;45.190;24.907;8
+Siliștea;44.739;25.045;6
+#RO;Bacău County
+Tisa-Silvestri;46.653;27.141;9
+Siretu;46.672;26.932;6
+#RO;Bihor County
+Şimian;47.483;22.100;40
+Şinteu;47.150;22.483;13
+Șilindru;47.437;22.047;10
+Șișterea;47.161;22.074;7
+Sitani;46.813;22.302;6
+Sititelec;46.877;21.902;6
+#RO;Bistrița-Năsăud County
+Şieu-Măgheruş;47.083;24.383;38
+Şintereag;47.183;24.300;38
+Şieu;47.017;24.600;31
+Şieuţ;46.983;24.650;28
+Şieu-Odorhei;47.152;24.292;25
+Silivașu de Câmpie;46.783;24.300;9
+Sigmir;47.135;24.428;6
+#RO;Brașov County
+Şinca Veche;45.767;25.167;34
+Șinca Nouă;45.695;25.243;15
+Șimon;45.485;25.357;13
+Șirnea;45.474;25.257;5
+#RO;Brăila County
+Siliştea;45.311;27.829;19
+Silistraru;45.169;27.778;9
+#RO;Buzău County
+Glodeanu-Siliştea;44.833;26.800;46
+Sibiciu de Sus;45.337;26.363;10
+Sibiciu de Jos;45.318;26.377;7
+#RO;Caraș-Severin County
+Sicheviţa;44.735;21.849;26
+#RO;Cluj County
+Sic;46.933;23.883;27
+#RO;Constanța County
+Siliştea;44.400;28.167;14
+Siminoc;44.169;28.353;10
+Șipotele;44.045;27.960;6
+#RO;Covasna County
+Sita Buzăului;45.650;26.067;48
+#RO;Călărași County
+Siliștea;44.366;26.759;8
+#RO;Dolj
+Şimnicu de Sus;44.383;23.800;44
+Siliştea Crucii;44.043;23.475;18
+Șimnicu de Jos;44.360;23.822;10
+Șitoaia;44.422;23.722;7
+#RO;Dâmbovița County
+Siliștea;44.802;25.453;9
+Siliștea;45.191;25.388;8
+#RO;Galați County
+Șivița;45.613;28.058;26
+#RO;Giurgiu County
+Singureni;44.234;25.943;35
+#RO;Gorj County
+Șipotu;44.701;23.524;8
+#RO;Harghita County
+Siculeni;46.417;25.750;68
+Simoneşti;46.333;25.100;37
+#RO;Hunedoara County
+Simeria;45.850;23.017;138
+Sibișel;45.750;23.250;6
+#RO;Ialomița County
+Sineşti;44.567;26.383;26
+#RO;Iași County
+Şipote;47.467;27.217;58
+Sineşti;47.117;27.183;43
+Sireţel;47.400;26.733;40
+Mogoşeşti-Siret;47.133;26.783;40
+#RO;Ilfov
+Siliștea Snagovului;44.739;26.179;23
+Sintești;44.300;26.121;21
+Sitaru;44.669;26.331;9
+Șindrilița;44.514;26.319;9
+#RO;Maramureş
+Șieu;47.725;24.224;26
+Șisești;47.635;23.708;16
+Șindrești;47.607;23.695;6
+#RO;Mehedinți County
+Şimian;44.614;22.707;94
+Şişeşti;44.778;22.839;0
+#RO;Mureș County
+Şincai;46.650;24.383;16
+Șilea Nirajului;46.599;24.923;6
+#RO;Neamț County
+Siliștea;46.778;26.693;24
+Simionești;46.971;26.867;8
+#RO;Olt
+Sinești;44.468;24.666;10
+#RO;Prahova
+Sinaia;45.350;25.550;119
+Şirna;44.800;25.950;53
+Șipotu;45.041;26.017;22
+#RO;Sibiu County
+Ocna Sibiului;45.883;24.050;40
+Miercurea Sibiului;45.883;23.800;40
+Poiana Sibiului;45.800;23.733;27
+#RO;Suceava
+Siret;47.950;26.067;92
+Siminicea;47.700;26.400;31
+Siliștea;47.522;26.479;8
+Siliștea Nouă;47.450;26.636;8
+#RO;Sălaj County
+Giurtelecu Șimleului;47.297;22.796;11
+Șimișna;47.232;23.624;11
+Sighetu Silvaniei;47.350;22.876;6
+Uileacu Șimleului;47.279;22.754;5
+Cehu Silvaniei;47.412;23.175;0
+#RO;Teleorman County
+Siliştea;44.383;25.350;44
+Siliștea Gumești;44.383;25.000;26
+Siliștea;44.000;25.467;6
+#RO;Timiș County
+Silagiu;45.608;21.611;9
+Șipet;45.507;21.401;9
+Sinersig;45.673;21.723;6
+Sintești;45.874;22.247;5
+#RO;Vaslui County
+Simila;46.263;27.701;8
+Siliștea;46.428;27.556;8
+#RO;Vrancea
+Sihlea;45.500;27.117;54
+Șindrilari;45.791;26.879;13
+Șișcani;46.152;27.170;8
+#RO;Vâlcea County
+Sineşti;44.950;23.850;26
+Şirineasa;44.933;24.200;26
+#RS;Central Serbia
+Sinošević;44.615;19.636;12
+Sirogojno;43.689;19.887;6
+#RS;Vojvodina
+Sivac;45.704;19.383;70
+Šimanovci;44.874;20.092;24
+Šid;45.128;19.226;0
+#RU;Altai Krai
+Sibirskiy;53.580;83.767;120
+#RU;Amur Oblast
+Sivaki;52.635;126.750;25
+#RU;Astrakhan Oblast
+Sizyy Bugor;46.213;48.505;16
+#RU;Dagestan
+Siukh;42.600;46.545;34
+#RU;Khabarovsk
+Sinda;48.960;136.307;9
+#RU;Khanty-Mansia
+Singapay;61.155;72.661;28
+#RU;Komi
+Sindor;62.863;51.891;29
+#RU;Krasnodar Krai
+Sirius;43.405;39.960;138
+#RU;Leningradskaya Oblast'
+Siverskiy;59.354;30.078;121
+Sinyavino;59.908;31.071;36
+Sista-Palkino;59.800;28.910;20
+#RU;Magadan Oblast
+Sinegor'ye;62.088;150.522;31
+#RU;Nizhny Novgorod Oblast
+Sitniki;56.455;44.067;13
+#RU;Perm Krai
+Siva;58.381;54.374;47
+#RU;Primorye
+Sibirtsevo;44.202;132.461;69
+Sivakovka;44.478;132.368;15
+#RU;Rostov
+Sinegorskiy;48.014;40.845;67
+Sinyavskoye;47.277;39.278;37
+#RU;Sakha
+Sinsk;61.132;126.839;9
+#RU;Sakhalin Oblast
+Sinegorsk;47.172;142.518;24
+#RU;Saratov Oblast
+Sinodskoye;51.992;46.670;25
+#RU;Sverdlovsk Oblast
+Verkhnyaya Sinyachikha;57.976;61.667;110
+Sinegorskiy;57.894;59.518;9
+Nizhnyaya Sinyachikha;57.949;61.771;6
+#RU;Udmurtiya Republic
+Sigayevo;56.422;53.776;58
+#RU;Ulyanovsk
+Silikatnyy;53.990;48.327;36
+#SE;Dalarna
+Siljansnäs;60.783;14.850;13
+#SE;Halland
+Simlångsdalen;56.722;13.132;6
+#SE;Kalmar
+Silverdalen;57.541;15.751;7
+#SE;Skåne
+Simrishamn;55.557;14.350;68
+Sibbhult;56.267;14.200;14
+#SE;Stockholm
+Sigtuna;59.617;17.724;91
+#SG;
+Singapore;1.290;103.850;56387
+Simei New Town;1.341;103.956;394
+Peng Siang;1.380;103.741;339
+#SI;Municipality of Vrhnika
+Sinja Gorica;45.976;14.318;5
+#SK;Banská Bystrica Region
+Šíd;48.275;19.879;13
+#SK;Košice Region
+Zemplínska Široká;48.693;21.977;10
+#SK;Prešov Region
+Šiba;49.232;21.228;6
+#SK;Trnava Region
+Šintava;48.284;17.758;17
+Siladice;48.358;17.743;6
+#SK;Žilina Region
+Liptovská Sielnica;49.143;19.514;6
+#SL;Eastern Province
+Simbakoro;8.612;-11.008;25
+#SN;Kaolack
+Sibassor;14.186;-16.159;81
+#SN;Matam
+Sintiou Bamambé;15.367;-13.135;138
+#ST;São Tomé Island
+Diogo Simão;0.315;6.694;7
+#SX;
+Simson Bay Village;18.038;-63.119;7
+#SY;Aleppo
+Şirrīn ash Shamālīyah;36.588;38.298;0
+#SY;Hama
+As Si‘in;35.264;37.374;0
+#SY;Idlib
+Sinjār;35.590;37.005;0
+#SY;Rif-dimashq
+Sirghāyā;33.810;36.158;0
+#SY;Tartus
+As Sīsnīyah;34.781;36.143;0
+#SZ;Lubombo Region
+Siteki;-26.453;31.947;62
+#SZ;Manzini Region
+Sidvokodvo;-26.628;31.420;17
+#TH;Bangkok
+Siriraj;13.758;100.485;135
+#TH;Bueng Kan
+Si Wilai;18.182;103.748;0
+#TH;Chai Nat
+Wat Sing;15.260;100.040;0
+#TH;Kamphaeng Phet
+Pang Sila Thong;16.096;99.489;0
+#TH;Kanchanaburi
+Si Sawat;14.599;99.114;0
+#TH;Khon Kaen
+Si Chomphu;16.799;102.185;0
+Non Sila;15.974;102.670;0
+#TH;Nakhon Phanom
+Si Songkhram;17.627;104.251;0
+#TH;Nakhon Ratchasima
+Sikhio;14.892;101.723;0
+Sida;15.550;102.567;0
+#TH;Narathiwat
+Si Sakhon;6.231;101.500;0
+#TH;Nong Bua Lamphu
+Si Bun Rueang;16.967;102.276;128
+#TH;Nong Khai
+Si Chiang Mai;17.956;102.587;141
+#TH;Phatthalung
+Si Banphot;7.721;99.884;0
+#TH;Phetchabun
+Si Thep;15.452;101.067;0
+#TH;Roi Et
+Si Somdet;15.998;103.488;0
+#TH;Si Sa Ket
+Siao;14.796;104.670;0
+Si Rattana;14.793;104.469;0
+Phu Sing;14.547;104.132;0
+Sila Lat;15.472;104.072;0
+#TH;Songkhla
+Singhanakhon;7.239;100.553;0
+#TH;Sukhothai
+Si Samrong;17.164;99.862;0
+Si Nakhon;17.349;99.986;0
+#TH;Suphan Buri
+Si Prachan;14.620;100.145;0
+#TH;Surin
+Si Khoraphum;14.944;103.797;0
+Si Narong;14.767;103.874;0
+Khwao Sinarin;15.002;103.592;0
+#TH;Trang
+Sikao;7.572;99.345;0
+#TH;Ubon Ratchathani
+Si Mueang Mai;15.493;105.276;0
+Sirindhorn;15.201;105.392;0
+#TH;Udon Thani
+Si That;16.974;103.216;0
+#TH;Yala
+Ban I Sing;6.561;101.491;6
+#TN;Ariana Governorate
+Sidi Tabet;36.910;10.042;114
+#TN;Kairouan
+Sidi Amor Bou Hajela;35.397;10.048;78
+#TN;Kef Governorate
+Sakiet Sidi Youssef;36.223;8.355;64
+#TN;Mahdia Governorate
+Sidi Alouane;35.375;10.939;76
+#TN;Monastir Governorate
+Sidi Ameur;35.750;10.700;85
+Sidi Ben Nour;35.533;10.917;45
+#TN;Siliana Governorate
+Sidi Bou Rouis;36.177;9.123;33
+#TN;Sousse Governorate
+Sidi Bou Ali;35.957;10.473;103
+Sidi el Hani;35.671;10.316;28
+#TN;Tunis Governorate
+Sidi Bou Said;36.869;10.342;50
+#TO;Tongatapu
+Sia'atoutai;-21.134;-175.255;6
+#TR;Adana
+Sirkenli;36.728;35.399;5
+#TR;Adıyaman Province
+Sincik;38.036;38.613;55
+#TR;Afyonkarahisar Province
+Sinanpaşa;38.744;30.243;59
+#TR;Ankara
+Sinanlı;39.171;32.619;6
+#TR;Antalya
+Side;36.767;31.389;105
+#TR;Aydın
+Sinirteke;37.851;27.671;10
+Sırma;37.608;28.465;8
+#TR;Ağrı
+Sıtkıye;39.717;43.047;59
+#TR;Balıkesir
+Sındırgı;39.241;28.178;109
+#TR;Canakkale
+Sinekçi;40.271;27.407;3
+#TR;Denizli
+Sığma;37.923;28.965;8
+#TR;Diyarbakır Province
+Sinanköy;37.862;40.993;17
+Sivritepe;38.120;40.184;7
+Sırımkesen;37.743;40.034;6
+#TR;Düzce
+Şimşir;40.773;31.273;8
+Sinirci;40.812;31.158;6
+#TR;Edirne
+Sırpsındığı;41.781;26.479;0
+#TR;Elazığ
+Sivrice;38.442;39.309;55
+#TR;Eskişehir
+Sivrihisar;39.450;31.534;105
+#TR;Gaziantep
+Sinanköy;37.031;37.579;10
+#TR;Gümüşhane Province
+Şiran;40.191;39.117;147
+#TR;Istanbul
+Büyük Sinekli;41.226;28.213;7
+Sinekli;41.228;28.190;0
+#TR;Konya
+Sille;37.927;32.420;0
+#TR;Mardin
+Sivrice;37.277;41.336;15
+#TR;Mersin
+Sıraç;36.757;34.328;7
+#TR;Siirt
+Şirvan;38.063;42.025;55
+#TR;Sivas
+Sincan;39.472;37.871;0
+#TR;Uşak
+Sivaslı;38.499;29.684;74
+#TR;İzmir Province
+Şirintepe;38.494;27.068;84
+Siğacık;38.194;26.786;39
+#TR;Şırnak
+Şivesor;37.298;42.392;9
+#TT;Siparia Regional Corporation
+Siparia;10.145;-61.507;86
+#UA;Crimea
+Simeyiz;44.406;34.007;26
+Sizovka;45.349;33.877;18
+Sinitsyno;45.239;35.247;11
+Simiane;45.463;34.765;7
+#UA;Donetsk
+Siversk;48.865;38.097;109
+Siedove;47.079;38.154;26
+Sil;48.718;38.034;7
+#UA;Kherson
+Nyzhni Sirohozy;46.846;34.375;47
+Siabry;46.113;32.632;7
+#UA;Luhansk
+Simeychyne;48.326;39.534;25
+#UA;Lviv
+Silets;50.297;24.205;36
+Sianky;49.026;22.904;6
+#UA;Odesa
+Sinne;47.922;29.568;7
+#UA;Zakarpattia
+Siltse;48.291;22.991;29
+Siurte;48.502;22.229;19
+Simer;48.733;22.522;19
+Simerky;48.758;22.577;10
+Sil’;48.952;22.520;7
+#UA;Zaporizhzhia
+Sichove;46.680;34.788;9
+#US;Alabama
+Silverhill;30.545;-87.752;8
+New Site;33.037;-85.774;8
+#US;Alaska
+Sitka;57.053;-135.331;89
+#US;Arizona
+Sierra Vista Southeast;31.454;-110.216;148
+Six Shooter Canyon;33.367;-110.775;10
+#US;California
+Silver Lake;34.087;-118.270;329
+Signal Hill;33.804;-118.168;116
+Sierra Madre;34.162;-118.053;112
+Alta Sierra;35.731;-118.554;70
+Alta Sierra;39.142;-121.054;69
+Silver Lakes;34.746;-117.341;56
+#US;Colorado
+Silverthorne;39.632;-106.074;44
+Silt;39.549;-107.656;30
+Silverton;37.812;-107.665;6
+Simla;39.142;-104.084;6
+Silver Cliff;38.135;-105.446;6
+#US;Connecticut
+Simsbury Center;41.881;-72.811;58
+West Simsbury;41.873;-72.858;24
+#US;Florida
+Silver Springs;29.217;-82.058;103
+Siesta Key;27.268;-82.545;66
+Silver Springs Shores;29.104;-82.021;65
+Silver Lake;28.842;-81.798;19
+#US;Georgia
+Saint Simon Mills;31.171;-81.407;139
+Saint Simons Island;31.151;-81.370;130
+#US;Illinois
+Near North Side;41.900;-87.635;857
+Lower West Side;41.854;-87.666;344
+Near South Side;41.857;-87.625;224
+Silvis;41.512;-90.415;75
+Sidney;40.025;-88.073;12
+Sidell;39.910;-87.821;6
+#US;Indiana
+Simonton Lake;41.754;-85.975;47
+Silver Lake;41.072;-85.892;9
+#US;Iowa
+Sioux Center;43.080;-96.176;75
+Sibley;43.399;-95.752;27
+Sigourney;41.333;-92.205;20
+Sidney;40.748;-95.647;10
+Sioux Rapids;42.893;-95.151;8
+#US;Kansas
+Silver Lake;39.104;-95.859;14
+#US;Kentucky
+Simpsonville;38.223;-85.355;27
+Silver Grove;39.035;-84.390;11
+#US;Louisiana
+Simmesport;30.984;-91.800;21
+Sibley;32.539;-93.296;12
+Simsboro;32.535;-92.788;9
+Simpson;31.246;-93.015;6
+Sicily Island;31.847;-91.656;5
+#US;Maine
+Sidney;44.413;-69.729;37
+#US;Maryland
+Silver Hill;38.842;-76.946;60
+Shady Side;38.842;-76.512;58
+#US;Minnesota
+Silver Bay;47.294;-91.257;18
+Silver Lake;44.903;-94.196;8
+#US;Mississippi
+Sidon;33.408;-90.204;5
+#US;Missouri
+Silver Creek;37.041;-94.473;6
+#US;Montana
+Sidney;47.717;-104.156;68
+Helena West Side;46.597;-112.113;16
+The Silos;46.389;-111.586;5
+#US;Nebraska
+South Sioux City;42.474;-96.414;133
+Sidney;41.143;-102.978;69
+#US;Nevada
+Silver Springs;39.415;-119.225;53
+#US;New Jersey
+Little Silver;40.337;-74.047;59
+Singac;40.887;-74.241;36
+Sixmile Run;40.458;-74.512;32
+Silver Ridge;39.963;-74.238;11
+#US;New Mexico
+Silver City;32.770;-108.280;100
+#US;New York
+Upper West Side;40.787;-73.975;2270
+Mount Sinai;40.947;-73.030;121
+Sidney;42.315;-75.392;38
+Silver Creek;42.544;-79.167;25
+Silver Springs;42.661;-78.086;8
+Sinclairville;42.264;-79.259;6
+#US;North Carolina
+Siler City;35.723;-79.462;84
+Silver Lake;34.149;-77.914;56
+Silver City;34.996;-79.226;9
+#US;Ohio
+Silverton;39.193;-84.400;48
+Sixteen Mile Stand;39.273;-84.327;29
+Silver Lake;41.159;-81.454;25
+#US;Oklahoma
+West Siloam Springs;36.176;-94.575;8
+#US;Oregon
+Silverton;45.005;-122.783;98
+Sisters;44.291;-121.549;25
+Siletz;44.722;-123.920;12
+#US;Pennsylvania
+Sierra View;41.012;-75.459;48
+Sinking Spring;40.327;-76.011;41
+Guilford Siding;39.865;-77.612;19
+Simpson;41.592;-75.485;13
+Silverdale;40.348;-75.271;9
+Silkworth;41.272;-76.086;8
+#US;South Carolina
+Six Mile;34.807;-82.821;7
+#US;South Dakota
+North Sioux City;42.527;-96.483;27
+Sisseton;45.665;-97.050;24
+Johnson Siding;44.085;-103.438;7
+#US;Tennessee
+Signal Mountain;35.123;-85.344;85
+#US;Texas
+Sienna Plantation;29.486;-95.508;137
+Silsbee;30.349;-94.178;67
+Sinton;28.037;-97.509;57
+Siesta Acres;28.758;-100.490;19
+Siesta Shores;26.858;-99.254;14
+Simonton;29.679;-95.977;9
+Silverton;34.474;-101.305;7
+Sierra Blanca;31.175;-105.357;6
+#US;Utah
+Silver Summit;40.741;-111.488;36
+#US;Virginia
+Mount Sidney;38.257;-78.959;7
+#US;Washington
+West Side Highway;46.184;-122.917;55
+Sisco Heights;48.115;-122.097;27
+#US;West Virginia
+Sissonville;38.528;-81.631;40
+Sistersville;39.564;-80.996;14
+#US;Wisconsin
+Silver Lake;44.055;-89.226;25
+Silver Lake;42.546;-88.166;24
+Sister Bay;45.187;-87.121;9
+Siren;45.786;-92.381;8
+#VC;Saint George Parish
+Sion Hill;13.152;-61.219;14
+#VE;Barinas
+San Silvestre;8.276;-70.110;0
+#VE;Delta Amacuro
+Sierra Imataca;8.394;-62.454;0
+#VE;Lara
+Siquisique;10.571;-69.702;0
+#VE;Táchira
+San Simón;8.350;-71.851;21
+#VE;Zulia
+Sinamaica;11.087;-71.856;0
+#VN;Lao Cai
+Si Ma Cai;22.695;104.279;57
+#VN;Thừa Thiên Huế Province
+Sịa;16.575;107.511;0
+#VN;Điện Biên Province
+Si Pa Phìn;21.801;102.963;61
+#WS;
+Siutu;-13.721;-172.595;6
+#WS;Palauli
+Sili;-13.756;-172.377;9
+#WS;Tuamasaga
+Siusega;-13.844;-171.814;26
+Si’umu;-14.009;-171.777;12
+#YE;Abyan Governorate
+Sūq Sibāḩ;13.814;45.392;0
+Sirār;13.638;45.314;0
+#YE;Ma’rib
+Sūq Şirwāḩ;15.449;45.019;0
+#YE;Muhafazat Hadramaout
+Şīf;15.314;48.330;0
+#ZA;Mpumalanga
+Sidlamafa;-25.670;31.690;43
+Sizanane;-26.114;29.409;14
+#ZA;Western Cape
+Simon's Town;-34.193;18.436;66
+
+siro mayraqaxaq yerevan;Yerevan;AM
+silva porto;Cuíto;AO
+sidnef;Sydney;AU
+sidnei;Sydney;AU
+sidnej;Sydney;AU
+sidney;Sydney;AU
+sidni;Sydney;AU
+sit ni;Sydney;AU
+sidani;Sydney;AU
+sideuni;Sydney;AU
+silet;Sylhet;BD
+silhatas;Sylhet;BD
+silhatta;Sylhet;BD
+silhet;Sylhet;BD
+silkhet;Sylhet;BD
+silot;Sylhet;BD
+silahata;Sylhet;BD
+silles;Sylhet;BD
+sibganj;Shibganj;BD
+sinople;Plovdiv;BG
+siudad ti quebec;Québec;CA
+singitini;Kisangani;CD
+sieng siang;Yancheng;CN
+siong jiau chhi;Shangrao;CN
+siong ngieu;Shangrao;CN
+siccawei;Xuhui;CN
+siulin;Xiulin;CN
+sin chzhou;Xinzhou;CN
+sin dzhou;Xinzhou;CN
+sin cou;Xinzhou;CN
+sinchow;Xinzhou;CN
+sinhsien;Xinzhou;CN
+sinjeou si;Xinzhou;CN
+sin juj;Xinyu;CN
+sin jue;Xinyu;CN
+sin ju;Xinyu;CN
+sin u chhi;Xinyu;CN
+sin yi su;Xinyu;CN
+sing u;Xinyu;CN
+sinyu hsien;Xinyu;CN
+sin wi si;Xinyu;CN
+sinyang;Xinyang;CN
+sin yang si;Xinyang;CN
+sin sjan;Xinxiang;CN
+singsieng;Xinxiang;CN
+sinsiang hsien;Xinxiang;CN
+sin taj;Xintai;CN
+sintai;Xintai;CN
+sintoihsien;Xintai;CN
+si nen su;Xining;CN
+si ning;Xining;CN
+sihningz;Xining;CN
+siniin;Xining;CN
+sinin;Xining;CN
+siniga;Xining;CN
+sing tchaj;Xingtai;CN
+singtai;Xingtai;CN
+singtaj;Xingtai;CN
+sintaj;Xingtai;CN
+sin i;Xinyi;CN
+sichan;Xichang;CN
+siao kan;Xiaogan;CN
+siaokan;Xiaogan;CN
+sianjangas;Xianyang;CN
+sien jang;Xianyang;CN
+sienjan;Xianyang;CN
+sienyanghsien;Xianyang;CN
+sientaochen;Xiantao;CN
+siangsiang;Xiangxiang;CN
+siong hiong su;Xiangxiang;CN
+siang tchan;Xiangtan;CN
+siangtan;Xiangtan;CN
+siong tang;Xiangtan;CN
+siong tham chhi;Xiangtan;CN
+siong tham su;Xiangtan;CN
+siang jang;Xiangyang;CN
+siangfan;Xiangyang;CN
+siangyang;Xiangyang;CN
+si gan fu;Xi’an;CN
+sian;Xi’an;CN
+siking;Xi’an;CN
+singan;Xi’an;CN
+si xan;Xi’an;CN
+si ana;Xi’an;CN
+siyani;Xi’an;CN
+sia men;Xiamen;CN
+siamen;Xiamen;CN
+siamini;Xiamen;CN
+siong daik;Changde;CN
+siong tek chhi;Changde;CN
+simao;Pu'er;CN
+si mao;Pu'er;CN
+siciyajuang;Shijiazhuang;CN
+sicsiacsuang;Shijiazhuang;CN
+sidziadzuangas;Shijiazhuang;CN
+sidzjadzuana;Shijiazhuang;CN
+sidzjadzuang;Shijiazhuang;CN
+sigjaguango;Shijiazhuang;CN
+sioh ga cong;Shijiazhuang;CN
+sitziazouank;Shijiazhuang;CN
+sijiyajhu anga;Shijiazhuang;CN
+sijiyajhuyam;Shijiazhuang;CN
+sizi azu anga;Shijiazhuang;CN
+simcheon;Shenzhen;CN
+siau heng chhi;Shaoxing;CN
+sieu hing;Shaoxing;CN
+siau koan chhi;Shaoguan;CN
+sieu guang;Shaoguan;CN
+sindao;Qingdao;CN
+sinui;Xingyi;CN
+sin i;Xinyi;CN
+sing du;Chengdu;CN
+siong chiu chhi;Changzhou;CN
+siong ciu;Changzhou;CN
+siau iong chhi;Shaoyang;CN
+sieu iong;Shaoyang;CN
+sin min;Xinmin;CN
+sinmin;Xinmin;CN
+silinghot;Xilin Hot;CN
+si ping;Siping;CN
+siang ah san chhi;Shuangyashan;CN
+sim iong chhi;Shenyang;CN
+sing iong;Shenyang;CN
+sim yang;Shenyang;CN
+sian;Longshan;CN
+sinshan chzhen;Hegang;CN
+sing daik;Chengde;CN
+silinkhot;Xilinhot;CN
+sinnin;Xingning;CN
+sinselechas;Sincelejo;CO
+sinselekho;Sincelejo;CO
+sinaselejo;Sincelejo;CO
+siniselejo;Sincelejo;CO
+sinselleho;Sincelejo;CO
+si tu jia te;Stuttgart;DE
+situtigariti;Stuttgart;DE
+sita jibouti;Djibouti;DJ
+sid bel abbes;Sidi Bel Abbes;DZ
+sidi bel abbas;Sidi Bel Abbes;DZ
+sidi bel abes;Sidi Bel Abbes;DZ
+sidi belabbas;Sidi Bel Abbes;DZ
+sidi bilabbas;Sidi Bel Abbes;DZ
+sidi bu l abbas;Sidi Bel Abbes;DZ
+sidi bal abbes;Sidi Bel Abbes;DZ
+sidy bel abes;Sidi Bel Abbes;DZ
+sidi bela abasa;Sidi Bel Abbes;DZ
+sidi bela abbasa;Sidi Bel Abbes;DZ
+sidi bela abbesa;Sidi Bel Abbes;DZ
+sidibel abeseu;Sidi Bel Abbes;DZ
+sitifis;Sétif;DZ
+siut;Assiut;EG
+sikadari a;Alexandria;EG
+sikandariya;Alexandria;EG
+sibilia;Sevilla;ES
+siviglia;Sevilla;ES
+sivilja;Sevilla;ES
+siudadeulineal;Ciudad Lineal;ES
+si te la si bao;Strasbourg;FR
+si wen dun;Swindon;GB
+si wang xi;Swansea;GB
+site soley;Cité Soleil;HT
+si shui;Surabaya;ID
+sitoebanda;Situbondo;ID
+sitoebondo;Situbondo;ID
+situbando;Situbondo;ID
+singkavang;Singkawang;ID
+sibinonge;Cibinong;ID
+sisir;Batu;ID
+sion;Jerusalem;IL
+si li na jia;Srinagar;IN
+sirinagara;Srinagar;IN
+siry nagar;Srinagar;IN
+sibakasi;Sivakasi;IN
+simeaga;Shivamogga;IN
+simoga;Shivamogga;IN
+sivamogga;Shivamogga;IN
+silguri;Siliguri;IN
+siligun;Siliguri;IN
+sikandarabada;Secunderabad;IN
+sikindrabad;Secunderabad;IN
+simhapuri;Nellore;IN
+sinhapuri;Nellore;IN
+singara uli;Singrauli;IN
+singarauli;Singrauli;IN
+sinra uli;Singrauli;IN
+silemani;Sulaymaniyah;IQ
+siraz;Shiraz;IR
+silajeu;Shiraz;IR
+sinandij;Sanandaj;IR
+sine;Sanandaj;IR
+sinneh;Sanandaj;IR
+sina;Sanandaj;IR
+sinih;Sanandaj;IR
+si ri;Yokkaichi;JP
+siduoka;Shizuoka;JP
+sidzuok;Shizuoka;JP
+sizuoka;Shizuoka;JP
+sijeuoka si;Shizuoka;JP
+sijhu oka;Shizuoka;JP
+simanaseki;Shimonoseki;JP
+simonoseki;Shimonoseki;JP
+sin eui chu;Sinŭiju;KP
+sin gi shu;Sinŭiju;KP
+sineidzu;Sinŭiju;KP
+sinidzsu;Sinŭiju;KP
+sinyichju;Sinŭiju;KP
+sinyjdzhu;Sinŭiju;KP
+sin uiju;Sinŭiju;KP
+sinu iju;Sinŭiju;KP
+siul;Seoul;KR
+si ula;Seoul;KR
+siyola;Seoul;KR
+sinsyu;Chinju;KR
+simkent;Shymkent;KZ
+simakata;Shymkent;KZ
+simakenta;Shymkent;KZ
+sirabe;Antsirabe;MG
+si ke pu li;Skopje;MK
+sikasas;Sikasso;ML
+sikaso;Sikasso;ML
+sijudad nikolas romero;Villa Nicolás Romero;MX
+siudad nikolas romero;Villa Nicolás Romero;MX
+sijudad viktorija;Ciudad Victoria;MX
+siudad viktorija;Ciudad Victoria;MX
+si udada bhiktoriya;Ciudad Victoria;MX
+si udada vikatori a;Ciudad Victoria;MX
+si udada viktoriya;Ciudad Victoria;MX
+siudadeubigtolia;Ciudad Victoria;MX
+siw dad wik to reiy;Ciudad Victoria;MX
+sijudad obregon;Ciudad Obregón;MX
+siudad obregon;Ciudad Obregón;MX
+siudadeuobeulegon;Ciudad Obregón;MX
+sioudad chouares;Ciudad Juárez;MX
+siudad chuaresas;Ciudad Juárez;MX
+siudad khuares;Ciudad Juárez;MX
+si udada hu arejha;Ciudad Juárez;MX
+siudadeuhualeseu;Ciudad Juárez;MX
+siudad akunja;Ciudad Acuña;MX
+sijudad apodaka;Ciudad Apodaca;MX
+sin san su;Johor Bahru;MY
+simojas;Chimoio;MZ
+simoiu;Chimoio;MZ
+sinder;Zinder;NE
+sinde xr;Zinder;NE
+sibeu;Seeb;OM
+siyudad na san fernando;San Fernando;PH
+siyudad na olongapo;Olongapo;PH
+siudad ti lucena;Lucena;PH
+siudad ti lapu lapu;Lapu-Lapu City;PH
+siyudad na heneral santos;General Santos;PH
+siudad ti cabanatuan;Cabanatuan City;PH
+siyudad na cabanatuan;Cabanatuan City;PH
+siyudad na baguio;Baguio;PH
+si ka du;Skardu;PK
+sinijkhoro;Sinjhoro;PK
+sinjihoro;Sinjhoro;PK
+sijalkot;Sialkot;PK
+si alakota;Sialkot;PK
+siyalakota;Sialkot;PK
+sicecini;Szczecin;PL
+sijudad del este;Ciudad del Este;PY
+siudad del este;Ciudad del Este;PY
+si udada dela aisate;Ciudad del Este;PY
+si udada dela este;Ciudad del Este;PY
+siudadeudel eseute;Ciudad del Este;PY
+siw dad del xe s te;Ciudad del Este;PY
+singidunum;Belgrade;RS
+simbir;Ulyanovsk;RU
+sinbirsk;Ulyanovsk;RU
+siktifkar;Syktyvkar;RU
+siktivkar;Syktyvkar;RU
+sigtibkaleu;Syktyvkar;RU
+sikatavakara;Syktyvkar;RU
+sikatibhakara;Syktyvkar;RU
+sikitivikari;Syktyvkar;RU
+siktyavkara;Syktyvkar;RU
+si jie er li ta ma ke;Sterlitamak;RU
+si mo leng si ke;Smolensk;RU
+simolenisiki;Smolensk;RU
+sint petersbork;Saint Petersburg;RU
+sint petersburch;Saint Petersburg;RU
+sint petersburg;Saint Petersburg;RU
+sindscha;Singa;SD
+sindza;Singa;SD
+sinja;Singa;SD
+siga;Singa;SD
+siniga;Singa;SD
+si de ge er mo;Stockholm;SE
+sin ka po;Singapore;SG
+singapour;Singapore;SG
+singapur;Singapore;SG
+sinkapoure;Singapore;SG
+sigapura;Singapore;SG
+sing gapol;Singapore;SG
+singkh por;Singapore;SG
+siayuthia;Bangkok;TH
+si fa ke si;Sfax;TN
+siwas;Sivas;TR
+sibaseu;Sivas;TR
+sibhasa;Sivas;TR
+sikishehiri;Eskişehir;TR
+sijslij;Şişli;TR
+sin chzhu;Hsinchu;TW
+sin chuk su;Hsinchu;TW
+sin cu;Hsinchu;TW
+sin tek chhi;Hsinchu;TW
+sinhcuz;Hsinchu;TW
+sinjhushih;Hsinchu;TW
+sinju si;Hsinchu;TW
+sichzhi;Xizhi;TW
+sidzi;Xizhi;TW
+sijhih;Xizhi;TW
+sip chu khi;Xizhi;TW
+sijeugu;Xizhi;TW
+sinbeisi;New Taipei City;TW
+simferepol;Simferopol;UA
+simferopal;Simferopol;UA
+sinferopol;Simferopol;UA
+simpelopol;Simferopol;UA
+simpheropola;Simferopol;UA
+sivastopol;Sevastopol;UA
+sicheslav;Dnipro;UA
+sichoslav;Dnipro;UA
+sint louis;St. Louis;US
+sinsinati;Cincinnati;US
+sinsinato;Cincinnati;US
+sinsinatti;Cincinnati;US
+sinsinnati;Cincinnati;US
+sinasinati;Cincinnati;US
+sinsinaeti;Cincinnati;US
+sijpress;Cypress;US
+sicagum;Chicago;US
+sikago;Chicago;US
+sikkagea;Chicago;US
+sint pol;Saint Paul;US
+sint paul;Saint Paul;US
+si ke ci dai er;Scottsdale;US
+si tuo ke dun;Stockton;US
+siatl;Seattle;US
+siatul;Seattle;US
+siehtl;Seattle;US
+sietl;Seattle;US
+sijetl;Seattle;US
+siyaatil;Seattle;US
+si aitala;Seattle;US
+siaeteul;Seattle;US
+siyatal;Seattle;US
+si bo kan;Spokane;US
+siudad ocheda;Ciudad Ojeda;VE
+siudad okheda;Ciudad Ojeda;VE
+sijudad gvajana;Ciudad Guayana;VE
+siudad guajana;Ciudad Guayana;VE
+siudad guaiana;Ciudad Guayana;VE
+siudadeugwayana;Ciudad Guayana;VE
+siudad bolivar;Ciudad Bolívar;VE
+si udada balibhara;Ciudad Bolívar;VE
+si udada bolivara;Ciudad Bolívar;VE
+siudadeubollibaleu;Ciudad Bolívar;VE
+siwadadi bolivari;Ciudad Bolívar;VE
+sita del cao;Cape Town;ZA
+sita del cap;Cape Town;ZA

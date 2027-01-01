@@ -1,0 +1,12 @@
+#CZ;Central Bohemia
+Tmaň;49.907;14.034;10
+#MA;Fes-Meknes
+Tmourghout;33.907;-4.027;12
+
+tmwkw;Temuco;CL
+tmprh;Tampere;FI
+tmshwar;Timişoara;RO
+tmbwb;Tambov;RU
+tmbwf;Tambov;RU
+tmpa flwryda;Tampa;US
+tmph;Tampa;US

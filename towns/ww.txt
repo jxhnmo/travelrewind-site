@@ -1,0 +1,23 @@
+
+
+wwlwngwng;Wollongong;AU
+wwlwnqwnq;Wollongong;AU
+wwzhww;Wuzhou;CN
+wwshy;Wuxi;CN
+wwsy;Wuxi;CN
+wwhw;Wuhu;CN
+wwhan;Wuhan;CN
+wwhay;Wuhai;CN
+wwprtal;Wuppertal;DE
+wwprtl;Wuppertal;DE
+wwlbrhmptwn;Wolverhampton;GB
+wwlfrhambtwn;Wolverhampton;GB
+wwynthwq;Windhoek;NA
+wwch;Łódź;PL
+wwdj;Łódź;PL
+wwlwgda;Vologda;RU
+wwlwgdh;Vologda;RU
+wwlgw grad;Volgograd;RU
+wwlgwgrad;Volgograd;RU
+wwlgwgrd;Volgograd;RU
+wwstr;Worcester;US

@@ -1,0 +1,5 @@
+#HR;Koprivnica-Križevci
+Ðelekovec;46.249;16.867;10
+#ME;Herceg Novi
+Ðenovići;42.437;18.602;8
+

@@ -1,0 +1,43 @@
+#BY;Mogilev
+Mscislau;54.019;31.722;100
+#CZ;Central Bohemia
+Mšeno;50.438;14.633;14
+Mšec;50.205;13.898;8
+#CZ;Ústí nad Labem Region
+Mšené-lázně;50.361;14.128;19
+#KE;Kwale County
+Msambweni;-4.462;39.483;150
+#PL;Lesser Poland
+Mszana Dolna;49.674;20.080;75
+Mszana Górna;49.662;20.097;26
+#PL;Mazovia
+Mszczonów;51.974;20.521;63
+#PL;Silesia
+Mszana;49.969;18.528;36
+Mstów;50.830;19.285;17
+#RU;Kaluga Oblast
+Mstikhino;54.559;36.128;25
+#RU;Leningradskaya Oblast'
+Mshinskaya;59.015;29.943;34
+#RU;Vladimir Oblast
+Mstera;56.379;41.920;55
+#TZ;Dodoma
+Msanga;-6.050;36.033;55
+#ZA;Eastern Cape
+Msobomvu;-32.699;26.859;21
+
+msfh;Musaffah;AE
+msyw;Maceió;BR
+mss saga;Mississauga;CA
+mssaga;Mississauga;CA
+msraljdydt;Heliopolis;EG
+mshd;Mashhad;IR
+mshhd;Mashhad;IR
+msynh;Messina;IT
+msrw;Maseru;LS
+msrath;Misratah;LY
+msratt;Misratah;LY
+msqt;Muscat;OM
+mstkhdm mhmd alqyrwany;Katowice;PL
+mshrqy yrwshlm;East Jerusalem;PS
+mskw;Moscow;RU

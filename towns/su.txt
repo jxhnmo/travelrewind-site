@@ -1,0 +1,2629 @@
+#AE;Abu Dhabi
+Suwayḩān;24.462;55.337;54
+#AE;Dubai
+Umm Suqaym;25.155;55.210;165
+Al Sufouh;25.120;55.183;33
+#AF;Farah
+Markaz-e Ḩukūmat-e Sulţān-e Bakwāh;32.241;62.949;0
+#AF;Kabul
+Surkh Bilandī;34.685;69.029;0
+#AF;Nangarhar
+Sulţānpūr-e ‘Ulyā;34.412;70.296;0
+#AG;Saint John Parish
+Sugar Factory;17.088;-61.818;11
+#AL;Dibër County
+Suç;41.577;20.051;0
+#AL;Durrës County
+Sukth;41.381;19.538;134
+#AL;Elbasan County
+Sult;40.885;20.099;0
+#AL;Gjirokastër County
+Sukë;40.375;20.155;0
+#AL;Kukës County
+Surroj;41.992;20.344;0
+#AM;Ararat
+Surenavan;39.794;44.775;27
+#AO;Malanje
+Cambo Suinginge;-8.812;16.786;0
+#AR;Buenos Aires
+Suipacha;-34.769;-59.687;96
+#AR;Cordoba
+Los Surgentes;-32.985;-62.022;28
+#AR;Jujuy
+Susques;-23.399;-66.368;11
+#AR;Santa Fe
+Suardi;-30.534;-61.960;72
+#AR;Santiago del Estero
+Suncho Corral;-27.932;-63.430;61
+Sumampa;-29.382;-63.477;48
+#AT;Carinthia
+Suetschach;46.527;14.156;6
+#AT;Lower Austria
+Sulz im Wienerwald;48.100;16.137;9
+#AT;Salzburg
+Sulzau;47.500;13.167;9
+#AT;Styria
+Kaindorf an der Sulm;46.792;15.539;24
+Sankt Peter im Sulmtal;46.756;15.252;5
+Sulz bei Gleisdorf;47.067;15.733;5
+Sulztal an der Weinstraße;46.676;15.549;1
+Sankt Martin im Sulmtal;46.756;15.297;0
+#AT;Upper Austria
+Summerau;48.552;14.441;7
+Suben;48.412;13.430;7
+Sulzbach;47.698;13.618;7
+#AT;Vorarlberg
+Sulz;47.287;9.652;27
+Sulzberg;47.522;9.914;15
+#AU;New South Wales
+Surry Hills;-33.884;151.213;158
+Sutherland;-34.031;151.055;107
+Summer Hill;-33.891;151.138;73
+Suffolk Park;-28.688;153.610;38
+Sussex Inlet;-35.157;150.585;35
+Sutton;-35.167;149.250;25
+Summerland Point;-33.141;151.566;24
+Garden Suburb;-32.944;151.681;19
+Surfside;-35.695;150.199;13
+Sunshine Bay;-35.745;150.208;12
+#AU;Queensland
+Surfers Paradise;-28.003;153.430;311
+Sunnybank Hills;-27.610;153.054;178
+Sunnybank;-27.580;153.061;86
+Sunrise Beach;-26.416;153.103;34
+Sunshine Beach;-26.406;153.108;26
+Sunset;-20.710;139.508;22
+Sun Valley;-23.875;151.258;12
+Sunshine Acres;-25.358;152.788;9
+Summerholm;-27.617;152.450;6
+Sumner;-27.566;152.933;6
+#AU;South Australia
+Surrey Downs;-34.800;138.712;32
+Summertown;-34.959;138.731;7
+Sutton Town;-37.800;140.783;6
+Norton Summit;-34.923;138.725;5
+#AU;Tasmania
+Summerhill;-41.467;147.128;30
+Sulphur Creek;-41.095;146.023;6
+#AU;Victoria
+Sunbury;-37.577;144.726;389
+Sunshine West;-37.791;144.816;186
+Surrey Hills;-37.817;145.100;137
+Sunshine North;-37.770;144.828;120
+Sunshine;-37.783;144.833;96
+#AU;Western Australia
+Success;-32.143;115.850;99
+Subiaco;-31.948;115.827;97
+Sunset Beach;-28.719;114.623;15
+#AX;Ålands landsbygd
+Sund;60.250;20.117;10
+#AZ;Nakhchivan
+Sumbatan-diza;38.948;45.826;10
+#BA;Federation of B&H
+Šumatac;45.097;15.858;50
+#BA;Srpska
+Suho Polje;44.691;19.110;15
+Šušnjari;44.967;17.983;6
+#BD;Dhaka Division
+Surjya Narayanpur;24.118;90.521;45
+#BE;Wallonia
+Vaux-sur-Sûre;49.911;5.578;46
+Suarlée;50.481;4.779;15
+Sugny;49.815;4.902;6
+#BG;Burgas
+Sungurlare;42.767;26.783;38
+#BG;Varna
+Suvorovo;43.331;27.599;46
+#BG;Veliko Tarnovo
+Suhindol;43.192;25.181;24
+#BN;Belait
+Kampung Sungai Teraban;4.584;114.181;11
+#BN;Brunei-Muara District
+Sungai Hanching;4.968;114.978;61
+Subok;4.893;114.966;27
+Kampung Sungai Kelugos;4.808;114.764;8
+#BO;Santa Cruz Department
+Puerto Suárez;-18.967;-57.801;125
+San Juan del Surutú;-17.483;-63.700;37
+#BR;Federal District
+Sudoeste/Octagonal;-15.802;-47.927;444
+#BR;Maranhão
+Sucupira do Norte;-6.477;-44.192;106
+Sucupira do Riachão;-6.411;-43.546;50
+#BR;Minas Gerais
+Santa Maria do Suaçuí;-18.190;-42.414;128
+São Pedro do Suaçuí;-18.366;-42.602;51
+São Brás do Suaçuí;-20.625;-43.949;40
+#BR;Paraná
+Bom Sucesso;-23.710;-51.764;66
+Nova Esperança do Sudoeste;-25.907;-53.263;56
+Sulina;-25.702;-52.722;34
+Bom Sucesso do Sul;-26.075;-52.834;32
+#BR;Paraíba
+Bom Sucesso;-6.445;-37.929;47
+#BR;Piauí
+Sussuapara;-7.012;-41.384;62
+#BR;Rio de Janeiro
+Sumidouro;-22.050;-42.675;157
+#BR;Santa Catarina
+Sul Brasil;-26.736;-52.965;28
+#BR;São Paulo
+Sud Mennucci;-20.691;-50.924;74
+Bom Sucesso de Itararé;-24.319;-49.144;36
+Suzanápolis;-20.501;-51.025;34
+#BR;Tocantins
+Sucupira;-11.993;-48.971;16
+#BW;Central
+Sua;-20.050;26.200;31
+#BY;Vitebsk
+Surazh;55.409;30.725;10
+#CA;Alberta
+Sundance;50.900;-114.039;96
+Summerside;53.417;-113.461;80
+Sunnyside;51.058;-114.077;40
+Suder Greens;53.525;-113.679;28
+Sundre;51.800;-114.635;27
+Summerlea;53.525;-113.622;21
+Sunalta;51.041;-114.099;19
+#CA;British Columbia
+South Surrey;49.050;-122.792;772
+Sunset;49.221;-123.095;365
+Hastings-Sunrise;49.283;-123.033;346
+Surrey City Centre;49.185;-122.847;335
+Summerland;49.600;-119.669;116
+Surrey Centre;49.117;-122.750;114
+Sunshine Hills;49.117;-122.900;99
+Suncrest;49.217;-123.017;17
+Sun Peaks;50.876;-119.911;14
+Sunnybrae;50.767;-119.269;6
+#CA;New Brunswick
+Sunbury-York South;45.838;-66.610;75
+Sussex;45.723;-65.507;53
+Sunset Acres;45.978;-66.679;22
+Sunny Brae;46.104;-64.777;21
+Manners Sutton;45.689;-67.040;19
+Sussex Corner;45.710;-65.483;15
+Sunshine Gardens;45.962;-66.664;8
+Sunny Corner;46.946;-65.815;8
+#CA;Newfoundland and Labrador
+Summerville;47.566;-52.743;14
+Irishtown-Summerside;48.983;-57.982;13
+Summerford;49.483;-54.781;8
+#CA;Nova Scotia
+Sunset Acres;44.694;-63.487;28
+Hayes Subdivision;45.055;-64.588;11
+#CA;Ontario
+Tam O'Shanter-Sullivan;43.780;-79.295;274
+Humber Summit;43.758;-79.575;124
+Bridle Path-Sunnybrook-York Mills;43.731;-79.379;93
+Sunnyside;44.233;-76.508;57
+Sutton Mills;44.254;-76.579;46
+Sundridge;45.767;-79.400;9
+#CA;Prince Edward Island
+Summerside;46.391;-63.789;148
+#CA;Quebec
+Sutton;45.100;-72.616;39
+Saint-Émile-de-Suffolk;45.933;-74.916;6
+#CA;Saskatchewan
+Sutherland;52.139;-106.604;57
+#CH;Aargau
+Suhr;47.372;8.080;94
+Sulz;47.536;8.096;12
+#CH;Bern
+Sumiswald;47.027;7.745;52
+#CH;Fribourg
+Surpierre;46.746;6.859;0
+#CH;Lucerne
+Sursee;47.171;8.111;100
+#CH;Neuchâtel
+Saint-Sulpice;46.911;6.562;6
+#CH;Solothurn
+Subingen;47.199;7.619;29
+#CH;Thurgau
+Sulgen;47.540;9.186;34
+#CH;Ticino
+Morbio Superiore;45.860;9.023;7
+#CH;Zurich
+Rüti / Dorfzentrum, Südl. Teil;47.254;8.857;36
+Hegnau / Sunnebüel-Eich;47.392;8.679;32
+Sulz;47.540;8.789;12
+Fahrweid (südl. Teil);47.408;8.414;6
+#CI;Goh-Djiboua
+Sur Les;5.711;-5.281;17
+#CI;Lacs District
+Sussu Yakro;7.145;-4.523;13
+Suamékro;7.021;-4.664;10
+#CI;Sassandra-Marahoue
+Suéfla;6.852;-5.715;54
+#CI;Vallée du Bandama District
+Sucaf Ci Village;9.298;-5.293;73
+Sucaf Cité;9.303;-5.320;23
+Suibonou;7.635;-4.984;7
+#CI;Woroba
+Suala;7.878;-6.631;6
+#CI;Yamoussoukro
+Subiakro;6.700;-5.272;37
+#CN;Anhui
+Suncun;30.316;118.413;0
+Suhong;30.579;118.546;0
+Sunbu;30.900;118.883;0
+Sucun;29.981;118.703;0
+#CN;Beijing
+Sunhe;40.044;116.523;0
+Sujiatuo;40.077;116.159;0
+#CN;Chongqing
+Sunjia;30.730;108.014;97
+#CN;Fujian
+Sui’an;24.087;117.609;0
+Suban;25.315;117.275;0
+Su’ao;25.616;119.707;0
+Sukeng;25.435;118.215;0
+#CN;Gansu
+Suochi;33.646;105.514;91
+Suyuan;33.673;105.453;73
+Suonan;35.667;103.398;0
+Suchuan;33.789;105.949;0
+Suzhou;40.164;94.640;0
+#CN;Guangdong
+Sulong;22.717;111.609;0
+Suicheng;21.380;110.251;0
+Suocheng;23.610;117.114;0
+Suqu;23.354;115.350;0
+Suidong;23.085;113.506;0
+#CN;Guizhou
+Supu;26.992;106.342;0
+Suiyang;28.118;107.745;0
+#CN;Hebei
+Suning;38.425;115.835;0
+Sujiazhuang;38.408;114.002;0
+Sunzhuang;38.152;114.137;0
+#CN;Heilongjiang
+Sunwu;49.423;127.329;0
+Sujiadian;46.903;130.781;0
+Suiyang;44.422;130.881;0
+Suizhong;47.327;127.301;0
+Suisheng;46.536;126.777;0
+#CN;Henan
+Sui Xian Chengguanzhen;34.448;115.044;0
+Suiping;33.147;114.004;0
+#CN;Hubei
+Sunqiao;31.087;113.014;0
+Suohe;30.522;113.897;0
+#CN;Hunan
+Suojie;29.880;110.905;0
+Suocheng;25.267;112.144;0
+Suoziqiu;29.543;110.366;0
+#CN;Inner Mongolia
+Suqin Huimin;50.456;119.772;0
+Sugehe;48.167;121.233;0
+Subrag;44.200;118.467;0
+Subonao’er;42.128;101.070;0
+#CN;Jiangsu
+Suchen;32.506;120.014;0
+Sunzhuang;32.438;120.392;0
+#CN;Jiangxi
+Sunfang;27.869;116.182;0
+Sundu;28.140;115.765;0
+Suqiaoxiang;28.586;116.929;0
+Sushan;29.501;116.206;0
+Sujiadang;29.276;115.872;0
+#CN;Jilin
+Sunjia Buzi;42.017;126.585;0
+#CN;Liaoning
+Suzigou;40.401;123.409;0
+Suizhong;40.329;120.337;0
+#CN;Qinghai
+Xiao Surmang;32.350;97.233;0
+Sumdo;35.519;100.933;0
+Suohurima;33.529;100.930;0
+Sulu;32.499;95.286;0
+Sujitan;37.521;101.200;0
+#CN;Shaanxi
+Sunzhen;34.984;109.754;0
+Sucun;34.642;109.850;0
+Sunyuan;34.944;109.025;0
+Sufang;34.896;109.371;0
+Sufang;34.396;108.085;0
+#CN;Shandong
+Sunjiatuan;37.538;122.112;0
+Sujiadian;37.421;120.676;0
+#CN;Sichuan
+Suishan;29.608;103.486;0
+Suhe;32.355;105.169;0
+#CN;Tibet
+Suojin;29.636;89.561;0
+#CN;Xinjiang
+Suptay;43.942;82.127;0
+Sugaiti;38.784;76.200;0
+Jihuluntu Sumu;40.785;110.309;0
+#CN;Yunnan
+Suijiang Xian;28.595;103.966;0
+Suyang;24.917;103.140;0
+#CN;Zhejiang
+Sunduan;30.070;120.697;0
+Sumeng;29.031;119.638;0
+Suoqian;30.114;120.277;0
+Sujiazhuang;30.873;120.070;0
+#CO;Atlántico
+Suan;10.333;-74.880;104
+#CO;Boyacá
+Sutamarchán;5.615;-73.617;14
+Susacón;6.230;-72.690;12
+Sutatenza;5.023;-73.452;8
+#CO;Cauca Department
+Sucre;2.038;-76.924;26
+#CO;Cundinamarca
+Suesca;5.103;-73.798;49
+Subachoque;4.926;-74.173;41
+Supatá;5.061;-74.237;19
+Susa;5.452;-73.814;16
+Sutatausa;5.248;-73.852;13
+#CO;Huila Department
+Suaza;1.976;-75.795;25
+#CO;Santander Department
+Suaita;6.101;-73.440;27
+Sucre;5.918;-73.791;11
+Suratá;7.366;-72.984;8
+#CO;Tolima Department
+Suárez;4.049;-74.832;12
+#CR;Cartago Province
+La Suiza;9.851;-83.617;24
+#CZ;Central Bohemia
+Sulice;49.926;14.557;27
+Suchdol;49.952;15.167;11
+#CZ;Moravian-Silesian Region
+Horní Suchá;49.798;18.482;43
+Suchdol nad Odrou;49.657;17.927;29
+Sudice;50.032;18.068;6
+#CZ;Olomouc Region
+Šumvald;49.831;17.133;16
+Sudkov;49.919;16.945;12
+Supíkovice;50.298;17.255;6
+Suchdol;49.547;16.897;6
+#CZ;Plzeň Region
+Sušice;49.231;13.520;107
+Kout na Šumavě;49.403;13.002;11
+Petrovice u Sušice;49.219;13.442;6
+#CZ;Prague
+Suchdol;50.141;14.384;68
+#CZ;South Bohemian Region
+Suchdol nad Lužnicí;48.890;14.877;37
+Hořice na Šumavě;48.766;14.178;8
+#CZ;South Moravian
+Viničné Šumice;49.214;16.825;14
+Sudoměřice;48.867;17.257;12
+Suchohrdly;48.868;16.095;10
+Šumná;48.922;15.871;6
+Suchohrdly u Miroslavi;48.943;16.363;5
+#CZ;Zlín
+Šumice;49.029;17.722;18
+Suchá Loz;48.970;17.714;11
+Sušice;49.122;17.452;5
+#CZ;Ústí nad Labem Region
+Sulejovice;50.499;14.037;7
+#DE;Baden-Wurttemberg
+Sulz am Neckar;48.362;8.633;128
+Süßen;48.679;9.755;102
+Sulzbach an der Murr;49.003;9.500;55
+Sulzfeld;49.105;8.856;47
+Sulzburg;47.841;7.708;27
+Sülzbach;49.147;9.340;18
+#DE;Bavaria
+Sulzbach am Main;49.911;9.153;71
+Sulzberg;47.660;10.350;46
+Surberg;47.867;12.700;32
+Sulzemoos;48.291;11.264;25
+Sugenheim;49.603;10.436;24
+Sulzheim;49.950;10.333;20
+Sünching;48.879;12.351;19
+Sulzfeld;50.260;10.405;18
+Sulzfeld am Main;49.707;10.132;13
+Sulzdorf;49.650;9.904;13
+Sulzthal;50.132;10.035;9
+#DE;Brandenburg
+Südliche Innenstadt;52.392;13.070;79
+#DE;Hamburg
+Sülldorf;53.579;9.800;94
+#DE;Hesse
+Sulzbach;50.134;8.528;88
+#DE;Lower Saxony
+Südstadt;52.360;9.751;406
+Sulingen;52.683;8.813;128
+Suderburg;52.896;10.451;48
+Surwold;52.978;7.515;44
+Südstadt;52.233;10.558;28
+Suhlendorf;52.927;10.766;27
+Süpplingen;52.228;10.904;19
+Südergellersen;53.211;10.295;16
+Süstedt;52.862;8.922;15
+Sustrum;52.911;7.282;13
+Sudwalde;52.793;8.836;12
+Suddendorf;52.301;7.226;11
+Süpplingenburg;52.251;10.910;7
+#DE;Mecklenburg-Vorpommern
+Bad Sülze;54.111;12.661;19
+Sukow;53.544;11.562;15
+Sülstorf;53.510;11.376;10
+#DE;North Rhine-Westphalia
+Südlohn;51.945;6.867;90
+#DE;Rheinland-Pfalz
+Sulzheim;49.843;8.092;11
+Hohen-Sülzen;49.619;8.226;6
+Sülm;49.917;6.567;5
+Sulzbach;49.833;7.333;3
+Sulzbach;50.303;7.752;2
+Herren-Sulzbach;49.650;7.533;2
+#DE;Saxony-Anhalt
+Bad Suderode;51.733;11.117;18
+Süplingen;52.288;11.325;11
+#DE;Schleswig-Holstein
+Süsel;54.081;10.702;53
+Süderbrarup;54.637;9.775;39
+Sülfeld;53.801;10.231;33
+Süderlügum;54.874;8.911;22
+Süderstapel;54.350;9.219;11
+Süderhastedt;54.049;9.208;9
+Süderau;53.820;9.512;8
+Süderheistedt;54.235;9.147;6
+Süderfahrenstedt;54.586;9.586;5
+Süderdorf;54.217;9.350;4
+Süderhackstedt;54.592;9.288;4
+Süderende;54.726;8.439;2
+Süderhöft;54.383;9.233;0
+Süderdeich;54.201;8.910;0
+#DE;Thuringia
+Bad Sulza;51.089;11.625;30
+Sulzer Siedlung;51.027;11.041;10
+Sülzfeld;50.523;10.360;9
+Suhler Neundorf;50.599;10.690;8
+Sulza;50.867;11.617;3
+Sundhausen;51.167;10.717;0
+#DK;Central Jutland
+Sunds;56.207;9.014;35
+#DK;North Denmark
+Sulsted;57.163;9.957;15
+#DK;Zealand
+Sundby;54.767;11.850;32
+#EC;Canar
+Suscal;-2.437;-79.052;0
+#EC;El Oro
+La Susaya;-3.677;-79.691;0
+#EC;Manabí
+San Pedro de Suma;-0.218;-79.541;0
+#EC;Morona-Santiago Province
+Sucúa;-2.457;-78.171;74
+#EC;Tungurahua Province
+Sucre;-1.264;-78.495;0
+#EE;Tartu
+Suure-Kambja;58.221;26.706;7
+#EE;Viljandimaa
+Suure-Jaani;58.536;25.471;12
+#ES;Andalusia
+Suflí;37.339;-2.388;2
+#ES;Cantabria
+Suances;43.433;-4.043;70
+#ES;Castille and León
+Herreros de Suso;40.804;-5.039;2
+Susinos del Páramo;42.471;-3.926;1
+Suellacabras;41.853;-2.224;0
+#ES;Catalonia
+Súria;41.833;1.750;62
+Santa Susanna;41.633;2.717;30
+Subirats;41.400;1.833;28
+el Pont de Suert;42.408;0.742;22
+Sudanell;41.557;0.567;8
+Susqueda;41.978;2.517;1
+Sunyer;41.523;0.592;0
+#ES;Galicia
+Navia de Suarna;42.967;-7.000;17
+#ES;Madrid
+Palomeras Sureste;40.385;-3.637;432
+#ES;Navarre
+Sunbilla;43.167;-1.667;0
+#ES;Valencia
+Sumacàrcer;39.100;-0.633;13
+#FI;Central Finland
+Suolahti;62.564;25.854;54
+Sumiainen;62.657;26.046;13
+#FI;Kainuu
+Suomussalmi;64.887;28.908;70
+#FI;North Savo
+Suonenjoki;62.617;27.133;66
+#FI;Pirkanmaa
+Suodenniemi;61.558;22.785;13
+#FI;South Savo
+Sulkava;61.787;28.373;23
+Suomenniemi;61.329;27.448;8
+#FI;Southwest Finland
+Suomusjärvi;60.350;23.650;13
+#FI;Uusimaa
+Suutarila;60.280;25.018;197
+Suurmetsä;60.270;25.054;165
+Suomenlinna;60.148;24.986;9
+#FR;Auvergne-Rhône-Alpes
+Sury-le-Comtal;45.537;4.186;50
+Vallon-en-Sully;46.536;2.608;18
+Suze-la-Rousse;44.288;4.842;17
+Saint-Sulpice;45.567;5.845;7
+Simandre-sur-Suran;46.227;5.418;7
+Succieu;45.527;5.338;6
+Sugères;45.602;3.408;5
+Sulignat;46.173;4.960;5
+Chavannes-sur-Suran;46.264;5.428;5
+La Chapelle-de-Surieu;45.392;4.908;5
+#FR;Bourgogne-Franche-Comté
+Sainte-Suzanne;47.500;6.768;14
+Mont-Saint-Sulpice;47.953;3.626;8
+Suilly-la-Tour;47.337;3.064;6
+Sully;47.007;4.473;6
+#FR;Brittany
+Surzur;47.579;-2.630;26
+Sulniac;47.676;-2.572;24
+Saint-Sulpice-la-Forêt;48.218;-1.580;14
+Saint-Suliac;48.571;-1.971;9
+Kermaria-Sulard;48.772;-3.372;8
+La Trinité-Surzur;47.605;-2.594;6
+#FR;Centre-Val de Loire
+Sully-sur-Loire;47.764;2.372;63
+Saint-Sulpice-de-Pommeray;47.600;1.267;20
+Suèvres;47.667;1.462;14
+Neuvy-en-Sullias;47.795;2.244;10
+Sury-en-Vaux;47.368;2.804;7
+Le Subdray;47.012;2.295;7
+Sury-aux-Bois;47.967;2.341;5
+Sury-près-Léré;47.485;2.867;5
+#FR;Grand Est
+Suippes;49.129;4.534;42
+Sundhoffen;48.043;7.413;20
+Surbourg;48.910;7.847;16
+Boult-sur-Suippe;49.371;4.146;14
+Sundhouse;48.251;7.604;12
+Barberey-Saint-Sulpice;48.339;4.032;8
+Isles-sur-Suippe;49.356;4.201;7
+Somme-Suippe;49.116;4.580;7
+#FR;Hauts-de-France
+Saint-Sulpice;49.350;2.123;11
+Suzoy;49.582;2.946;5
+#FR;New Aquitaine
+Surgères;46.108;-0.751;59
+Saint-Sulpice;44.913;-0.396;43
+Saint-Sulpice-de-Royan;45.672;-1.012;25
+Saint-Sulpice-le-Guérétois;46.200;1.829;19
+Saint-Sulpice-de-Faleyrens;44.875;-0.190;18
+Saint-Sulpice-les-Feuilles;46.318;1.368;13
+Saint-Sulpice-de-Cognac;45.760;-0.382;12
+Saint-Sulpice-Laurière;46.053;1.471;9
+Saint-Sulpice-le-Dunois;46.300;1.729;6
+Aïcirits-Camou-Suhast;43.337;-1.024;6
+Surin;46.461;-0.463;5
+#FR;Normandy
+Saint-Sulpice-sur-Risle;48.781;0.657;16
+Surtainville;49.460;-1.813;11
+Surville;49.198;1.104;8
+Hautot-Saint-Sulpice;49.682;0.743;6
+Subles;49.240;-0.751;6
+Sainte-Suzanne-sur-Vire;49.062;-1.059;5
+#FR;Occitanie
+Saint-Sulpice-la-Pointe;43.775;1.685;67
+Sant Andreu de Sureda;42.552;2.971;28
+Sussargues;43.712;4.003;23
+Saint-Sulpice-sur-Lèze;43.329;1.322;18
+Sumène;43.981;3.716;16
+#FR;Pays de la Loire
+Sucé-sur-Erdre;47.333;-1.533;63
+La Suze-sur-Sarthe;47.890;0.025;38
+Sainte-Suzanne;48.098;-0.355;11
+Saint-Sulpice-le-Verdon;46.894;-1.418;7
+Saint-Sulpice-des-Landes;47.576;-1.207;7
+#FR;Île-de-France
+Survilliers;49.097;2.544;39
+Grisy-Suisnes;48.685;2.668;22
+#GB;England
+Sudbury;51.555;-0.324;150
+Sunninghill;51.401;-0.656;116
+Long Sutton;51.220;-0.943;46
+Sutton Bridge;52.770;0.185;39
+Sutton;52.388;0.119;38
+Sutton Courtenay;51.641;-1.277;25
+Kings Sutton;52.023;-1.276;21
+North Sunderland;55.577;-1.664;18
+Sudbrooke;53.267;-0.450;18
+Guilden Sutton;53.208;-2.830;15
+Sundridge;51.278;0.122;14
+Sutterton;52.903;-0.092;14
+Sutton Bonington;52.821;-1.250;12
+Bishop Sutton;51.334;-2.595;12
+Sutton on Trent;53.184;-0.811;12
+Full Sutton;53.989;-0.868;11
+Sutton Benger;51.507;-2.080;10
+Sutton Scotney;51.154;-1.337;9
+Sutton Veny;51.178;-2.150;7
+Sutton upon Derwent;53.913;-0.925;6
+Surlingham;52.607;1.420;5
+Sutton on the Forest;54.075;-1.103;5
+Sutton;52.100;-2.683;0
+Sutton;52.111;-0.214;0
+Sunningdale;51.399;-0.629;0
+Sunk Island;53.652;-0.084;0
+Peover Superior;53.250;-2.350;0
+Summerhouse;54.567;-1.689;0
+#GE;Abkhazia
+Sulevo;43.483;40.094;9
+#GE;Shida Kartli
+Surami;42.024;43.556;75
+#GM;Central River
+Sukuta;13.617;-14.917;14
+Sulolor;13.450;-14.667;8
+#GM;Lower River
+Sutukung;13.467;-15.267;15
+Sukuta;13.533;-15.200;6
+#GM;Upper River
+Sutukoba;13.500;-14.017;27
+Sudowol;13.367;-13.967;15
+Sun Kunda;13.383;-13.850;13
+#GT;Suchitepeque
+San Antonio Suchitepéquez;14.539;-91.414;137
+Santo Domingo Suchitepéquez;14.479;-91.483;63
+#HN;Francisco Morazán Department
+El Suyatal;14.517;-87.217;20
+#HN;Santa Bárbara Department
+Sula;15.248;-88.560;25
+#HN;Yoro Department
+Subirana;15.200;-87.450;14
+#HR;Brod-Posavina
+Šumeće;45.076;17.878;5
+#HR;Istria
+Sveti Petar u Šumi;45.184;13.868;11
+#HR;Krapina-Zagorje
+Hum na Sutli;46.211;15.691;10
+Kraljevec na Sutli;45.991;15.725;3
+#HR;Međimurje
+Mala Subotica;46.376;16.529;18
+#HR;Primorje-Gorski Kotar
+Supetarska Draga;44.797;14.725;9
+#HR;Sisak-Moslavina
+Sunja;45.368;16.567;12
+Nova Subocka;45.372;16.921;6
+#HR;Split-Dalmatia
+Kaštel Sućurac;43.550;16.426;65
+Supetar;43.384;16.551;34
+Sutivan;43.386;16.477;9
+Suhač;43.714;16.641;6
+Sućuraj;43.125;17.186;3
+#HR;Virovitica-Podravina
+Suhopolje;45.800;17.499;22
+#HR;Zadar
+Sukošan;44.050;15.317;30
+Suhovare;44.157;15.408;5
+#HU;Bács-Kiskun
+Sükösd;46.282;18.995;40
+#HU;Komárom-Esztergom
+Süttő;47.759;18.449;20
+Súr;47.369;18.030;13
+#HU;Pest County
+Sülysáp;47.452;19.534;86
+#HU;Veszprém
+Sümeg;46.977;17.282;67
+#ID;Aceh
+Susoh;3.724;96.822;0
+Suak Bakung;3.006;97.365;0
+Sungai Raya;4.761;97.912;0
+Suka Makmue;4.003;96.618;0
+Suek;3.775;96.818;0
+Sungai Iyu;4.405;98.132;0
+Sungi Liput;4.207;98.013;0
+Kuala Baru Sungai;2.408;97.740;0
+#ID;Bali
+Sukasada;-8.139;115.103;78
+Banjar Susut Kaja;-8.437;115.330;0
+Banjar Suter;-8.307;115.395;0
+Subagan;-8.450;115.606;0
+Banjar Subamiabaleagung;-8.514;115.127;0
+Sulahan;-8.421;115.348;0
+Subuk;-8.287;114.976;0
+Sukadana;-8.227;115.541;0
+Suana;-8.728;115.599;0
+Jembrana Subdistrict;-8.315;114.576;0
+#ID;Banten
+Sumurbatu;-6.787;105.850;0
+Sukaraja;-6.536;106.312;0
+Sukajadi;-6.714;105.706;0
+Sudimanik;-6.753;105.728;0
+Sukapura;-6.764;105.721;0
+Sukawaris;-6.804;105.864;0
+Sukamulya;-6.812;105.887;0
+Sukatani;-6.801;105.941;0
+Sumurwaru;-6.577;105.807;0
+Surianeun;-6.447;105.859;0
+Sukamara;-6.381;105.941;0
+Sukamaju;-6.536;106.230;0
+Sumberwaras;-6.595;106.153;0
+Sukacai;-6.349;105.867;0
+Sukacai Tengah;-6.352;105.865;0
+Sukakerta;-6.676;106.053;0
+Sukamaju;-6.705;106.070;0
+Sukaraja;-6.787;106.025;0
+Sukamaju;-6.772;106.051;0
+Sukamaju;-6.530;106.390;0
+Sumandang;-6.507;106.329;0
+Sumurlebu Barat;-6.396;106.106;0
+Sukacai;-6.237;106.111;0
+#ID;Central Java
+Sumber;-6.798;111.257;0
+Sulang Tengah;-6.806;111.381;0
+Sukoharjo;-7.684;110.837;0
+Sudikampir;-7.513;109.027;0
+Sumberrejo;-7.200;111.435;0
+Sumberpitu;-7.185;111.582;0
+Sugihwaras;-7.186;111.544;0
+Suruhan;-7.005;111.516;0
+Sumber;-6.613;111.032;0
+Sumberan;-6.792;111.204;0
+Suwatu;-6.631;111.008;0
+Suwaduk;-6.681;111.060;0
+Sumberejo;-6.712;111.340;0
+Sudo;-6.788;111.324;0
+Sumberejo;-6.914;111.312;0
+Suren;-6.973;111.303;0
+Sumberagung;-6.737;111.478;0
+Krajan Sumurtawang;-6.664;111.566;0
+Sumbersari;-6.646;111.567;0
+Sulo;-6.731;111.573;0
+Sudan;-6.696;111.579;0
+Sumurpule;-6.687;111.582;0
+Sumbergayam;-6.675;111.588;0
+Sumurboto;-6.982;111.450;0
+Suntri;-6.848;111.508;0
+Sukasari;-7.235;108.861;0
+#ID;Central Kalimantan
+Sungaitatas;-2.835;114.489;0
+#ID;Central Papua
+Sugapa;-3.743;137.050;0
+#ID;East Java
+Sumberwudi;-7.000;112.366;0
+Suwaru;-8.212;112.609;0
+Suruhwadang;-8.198;112.105;0
+Suruhan Lor;-8.155;111.789;0
+Sumuragung;-7.220;113.784;0
+Sumberrojokrajan;-8.244;112.623;0
+Sumbermanjing Wetan;-8.281;112.690;0
+Sumbermanjing Kulon;-8.301;112.495;0
+Sumberkalong;-8.085;113.791;0
+Sumberjati;-8.187;113.880;0
+Sumberjambe;-8.070;113.900;0
+Sumberbaru;-8.118;113.389;0
+Sumberanyar;-7.782;114.300;0
+Sukowono;-8.058;113.834;0
+Sudimoro;-8.220;111.375;0
+Sumbersuko;-8.044;112.668;0
+Sukoanyar;-8.098;112.716;0
+Sudimoro;-8.124;112.673;0
+Talang Suko;-8.141;112.687;0
+Sumberingin Kulon;-8.127;111.990;0
+Sumberagung;-8.145;112.107;0
+Sukorejo;-8.157;112.049;0
+Sumberjo;-8.178;112.107;0
+Sumberbendo;-8.230;112.012;0
+Sumberejo;-8.135;112.436;0
+Sukoanyar;-8.139;112.393;0
+Sumbertimo;-8.216;112.404;0
+Sukomulyo;-8.223;112.380;0
+Sukosewu Satu;-8.043;112.296;0
+Sumberagung Satu;-8.046;112.277;0
+Suru;-8.093;112.352;0
+Sumberingin;-8.043;112.465;0
+Suroh;-7.133;111.660;0
+Sudah;-7.120;111.722;0
+Sugihwaras;-7.102;112.444;0
+Sudangan;-7.083;112.496;0
+Sukonolo Krajan;-8.103;112.617;0
+Sukodono;-8.105;113.232;0
+Sukmoilang;-8.263;113.858;0
+Sumberkepoh;-8.519;114.319;0
+Sumberluhur;-8.513;114.282;0
+Sumberasri;-8.546;114.267;0
+Sukorejo;-7.960;114.001;0
+Sumberjati;-8.165;112.146;0
+Sukorejo;-8.172;112.231;0
+Sutojayan;-8.178;112.216;0
+Sumberrejo;-8.180;112.238;0
+Sumberboto Satu;-8.228;112.147;0
+Sukorambi;-8.157;113.665;0
+Krajan Sukorambi;-8.153;113.667;0
+Sumberketangi;-8.187;113.738;0
+Sumberdangdang;-8.184;113.704;0
+Sumbersari Wetan;-8.174;113.718;0
+Suren;-8.166;113.855;0
+Sumberpinang Satu;-8.173;113.818;0
+Sumberkejayan;-8.177;113.834;0
+Sumberagung;-8.241;113.756;0
+Sumberpinang;-8.156;113.767;0
+Sumberagung;-8.217;114.173;0
+Sumberarumkrajan;-8.213;114.156;0
+Taman Suruh Krajan;-8.196;114.299;0
+Sumbergebang;-8.071;113.325;0
+Sumbersewu;-8.402;114.327;0
+Sumberberas;-8.476;114.319;0
+Sumberrejo;-8.187;113.072;0
+Sumberkardi;-8.229;113.103;0
+Sukosari;-8.128;113.329;0
+Sumberkenanga;-8.003;113.891;0
+Sukowono;-8.011;113.916;0
+Sumberarum;-8.249;112.339;0
+Suko Dua;-8.168;113.187;0
+Sumberbendo;-8.187;113.215;0
+Sukolilo;-8.224;113.236;0
+Sukoreno;-8.248;113.400;0
+Sumuran;-8.210;112.554;0
+Sukosarikrajan;-8.161;112.601;0
+Krajan Suco;-8.267;113.750;0
+Sumber Tengah;-8.260;113.725;0
+Sumberejo;-8.342;113.682;0
+Sumbersalak;-8.158;113.883;0
+Sumberbulus Dua;-8.142;113.897;0
+Sumberkemuning;-8.001;113.835;0
+Sumberjeruk;-8.009;113.872;0
+Sumur;-8.030;113.817;0
+Sumbersari Krajan Dua;-8.034;113.781;0
+Suger Lor Krajan Atas;-8.038;113.779;0
+Sumberpakem;-8.048;113.803;0
+Sumberpakem;-8.056;113.871;0
+Krajan Sumberdanti;-8.052;113.863;0
+Sukokerto;-8.055;113.814;0
+Suger Kidul Krajan Timur;-8.054;113.781;0
+Sukojember;-8.059;113.770;0
+Sumbergayam;-8.074;113.831;0
+Sukowiryo;-8.082;113.775;0
+Sumberwaru;-8.082;113.825;0
+Sukosari;-8.084;113.841;0
+Sukorejo;-8.083;113.827;0
+Krajan Sumberanget;-8.113;113.844;0
+Sumberketempah;-8.117;113.827;0
+Sukowidodo Barat;-8.012;111.891;0
+Sumberjo Kulon;-8.108;111.992;0
+Sumuranyar;-7.755;114.062;0
+Suling Kulon;-7.790;114.037;0
+Sukogunungkrajan;-6.940;111.595;0
+Sumuragung;-6.964;111.713;0
+Sumberejo;-6.811;111.870;0
+Sumberarum;-6.877;111.892;0
+Sumber;-6.860;111.983;0
+Sugihan;-6.841;111.951;0
+Suwalan;-6.843;111.981;0
+Sumurgeneng;-6.801;111.961;0
+Sukolilo;-6.896;112.077;0
+Sumurgung;-6.908;112.106;0
+Sugiharjo;-6.901;112.016;0
+Sumberdadi;-8.261;112.064;0
+Sumbersih;-8.325;112.260;0
+Sukorejo;-8.275;112.361;0
+Sumberjo;-6.998;112.167;0
+Sumurgayam;-6.885;112.344;0
+Sumberagung;-6.894;112.295;0
+Sugihan;-6.916;112.327;0
+Sumberkertokrajan;-8.269;112.522;0
+Krajan Sumberbening;-8.333;112.542;0
+Sumurber;-6.949;112.429;0
+Sukodono;-6.959;112.457;0
+Sumampir;-7.000;112.444;0
+Sunduk;-8.188;111.418;0
+Sukorejo;-8.247;111.380;0
+Sumbergesing Wetan;-8.299;112.660;0
+Sumbermanjing Krajan;-8.260;112.686;0
+Sumberarum;-8.267;112.777;0
+Sumbersarikrajan;-8.300;112.841;0
+Sumberwongso;-8.262;113.225;0
+Sumberejo;-8.397;113.592;0
+Sumberan;-8.343;113.606;0
+Sukorejo;-8.223;113.529;0
+Sumberbening;-8.539;114.110;0
+Sukorejo;-8.505;114.114;0
+Sumbermanggis;-8.254;112.838;0
+Sukorejo;-8.133;111.700;0
+Krajan Suko Kidul;-8.060;111.579;0
+Sumberdadi;-8.018;111.715;0
+Sukorejokrajan;-8.041;111.644;0
+Surodakan;-8.049;111.717;0
+Sumbergedong;-8.053;111.708;0
+Sumberkrajan;-8.050;111.688;0
+Suwaru;-8.109;111.745;0
+Suko Wetan;-8.111;111.680;0
+Sukoanyar;-8.170;111.806;0
+Suwaru;-8.176;111.781;0
+Suwaluh;-8.139;111.813;0
+Sumberejo;-8.072;111.802;0
+Sumberbuncis;-8.270;112.882;0
+Sumberaya Barat;-7.043;113.592;0
+Sumberbatas;-7.050;113.558;0
+Sumberbendo;-7.066;113.527;0
+Sumberngerjat;-7.089;113.590;0
+Sumberkindagan;-7.062;113.689;0
+Sumberpandan;-7.109;113.717;0
+Sukarame;-7.217;113.772;0
+Sumurasin;-7.077;113.940;0
+Sumberbakti;-6.896;113.274;0
+Sumbernangka Tengah;-6.853;115.269;0
+Susunan;-7.003;115.675;0
+Sumberan;-8.400;114.268;0
+Sumberpandan;-8.001;113.785;0
+Sukorejo;-6.982;112.500;0
+Sumber Tengah;-7.041;113.535;0
+Suwari Timur;-5.815;112.598;0
+Sungaitinta;-5.845;112.669;0
+Sudimara;-5.833;112.695;0
+#ID;East Kalimantan
+Sungai Nyamuk;4.144;117.911;0
+#ID;East Nusa Tenggara
+Sukutukang;-8.503;122.714;0
+Sukamaju;-8.856;121.193;0
+Sua;-10.621;123.264;0
+Sumlili;-10.301;123.547;0
+Supul;-9.844;124.447;0
+Suanae;-9.564;124.333;0
+Suman;-10.066;124.345;0
+Sunu;-9.820;124.641;0
+Sulengwaseng;-8.507;122.976;0
+#ID;Gorontalo
+Suwawa;0.532;123.147;0
+#ID;Highland Papua
+Sumohai;-4.689;139.355;0
+#ID;Jambi
+Sungai Bengkal;-1.536;102.721;0
+#ID;Lampung
+Surabaya;-4.671;105.726;0
+Sukadana;-5.064;105.549;0
+Gunung Sugih;-4.975;105.214;0
+Sukoharjo Satu;-5.301;104.983;0
+#ID;North Kalimantan
+Sungaiboh;1.639;115.233;0
+#ID;North Maluku
+Susupu;1.151;127.432;0
+Subaim;1.120;128.133;0
+#ID;North Sumatra
+Sukarama;2.647;98.302;0
+Sumbul;2.741;98.397;0
+#ID;Papua
+Sumberbaba;-1.819;136.758;0
+#ID;Riau
+Sungai Salak;-0.438;103.007;0
+Sungai Maja;2.038;100.639;0
+Sungai Segajah;2.072;100.641;0
+#ID;South Kalimantan
+Sungairaya;-2.857;115.247;0
+Sungaikupang;-3.044;115.992;0
+Sungaibali;-3.403;116.404;0
+Sungaiturak;-2.353;115.387;0
+Sungaigampa;-3.085;114.700;0
+Sungaipuntik;-3.169;114.683;0
+Sungaitabuk;-3.247;114.771;0
+Sungairaya;-3.286;115.056;0
+#ID;South Sulawesi
+Sungguminasa;-5.197;119.451;0
+Sukamaju;-2.610;120.466;0
+#ID;South Sumatra
+Surulangun Rawas;-2.623;102.763;0
+Suban Jeriji;-3.746;103.964;0
+Sungsang;-2.363;104.904;0
+Sungairotan;-3.102;104.278;0
+Sungaigerong;-2.982;104.848;0
+#ID;West Java
+Sumedang Utara;-6.850;107.917;1000
+Surade;-7.342;106.562;0
+Sukawening;-7.157;108.007;0
+Sukasari;-7.076;107.895;0
+Sukaraja;-7.452;108.194;0
+Sukanagara;-7.098;107.131;0
+Subang;-7.128;108.528;0
+Sukamulya;-7.359;107.000;0
+Sukarama;-7.374;106.982;0
+Sukajaya;-7.230;106.763;0
+Sukajadi;-7.404;107.537;0
+Sukarame;-7.438;107.532;0
+Sukamaju;-7.172;106.949;0
+Sumurnanjung;-7.236;106.925;0
+Suryabakti;-7.013;106.841;0
+Sukarame;-7.424;107.068;0
+Sukadami;-7.434;107.022;0
+Sukasirna;-7.355;107.037;0
+Sumur;-7.281;107.085;0
+Sukamahi Satu;-7.129;107.033;0
+Sukakarya;-7.236;107.008;0
+Sukasari;-7.192;107.055;0
+Sukaasih;-7.011;107.115;0
+Sukatani;-7.343;107.789;0
+Sukawangsa;-7.259;107.801;0
+Sukamanah;-7.393;107.988;0
+Sukawangi;-7.471;107.937;0
+Sukamukti;-7.373;107.940;0
+Babakan Sukasari;-7.270;107.883;0
+Sundawenang;-7.372;107.998;0
+Sukagalih;-7.146;107.978;0
+Sugihmukti;-7.201;107.960;0
+Sukamanah;-7.203;107.942;0
+Suci Kaler;-7.216;107.923;0
+Suci Kidul;-7.218;107.923;0
+Sukasari;-7.069;107.964;0
+Sukasukur;-7.374;108.075;0
+Sukamulya;-7.359;108.120;0
+Surabaya;-7.026;108.021;0
+Sukaratu;-7.053;108.048;0
+Sukabatu;-7.081;108.066;0
+Sukamulya;-7.096;108.077;0
+Sukamandi;-7.161;108.014;0
+Sukahaji Satu;-7.775;108.185;0
+Sukasenang;-7.510;108.194;0
+Sukasenang;-7.548;108.217;0
+Sukamaju;-7.433;108.193;0
+Sukahurip;-7.447;108.185;0
+Sukarindik;-7.301;108.187;0
+Sukamaju Kidul;-7.283;108.187;0
+Sukahaji;-7.266;108.198;0
+Sukamulya;-7.315;108.193;0
+Sukamulya;-7.279;108.204;0
+Sukahurip;-7.262;108.217;0
+Sukasari;-7.326;108.232;0
+Sudimara;-7.363;108.177;0
+Sukagenah;-7.355;108.209;0
+Sukamaju;-7.371;108.227;0
+Sukasetia;-7.248;108.196;0
+Sukamaju;-7.131;108.178;0
+Sukasenang;-7.129;108.227;0
+Sukapancar;-7.142;108.181;0
+Sukaraja;-7.147;108.214;0
+Sukasari;-7.148;108.215;0
+Sukamenak;-7.169;108.181;0
+Sukasenang;-7.170;108.167;0
+Sukahening;-7.206;108.152;0
+Sukaraja;-7.212;108.177;0
+Sukasenang;-7.219;108.156;0
+Sukasetia;-7.231;108.131;0
+Sukamaju;-7.242;108.221;0
+Sukadana;-7.018;108.223;0
+Sukamenak;-7.810;108.317;0
+Sukamulya;-7.378;108.288;0
+Sukamaju;-7.391;108.324;0
+Desa Sukajadi;-7.309;108.329;0
+Desa Sukamaju;-7.309;108.372;0
+Sukaraharja;-7.168;108.327;0
+Sukamukti;-7.235;108.328;0
+Sukamantri Satu;-7.088;108.281;0
+Sukadana;-7.391;108.404;0
+Sukajaya;-7.452;108.412;0
+Dusun Desa Sukadana;-7.262;108.432;0
+Sukadana;-7.266;108.440;0
+Sukasari;-7.658;108.552;0
+Sukadana;-7.502;108.558;0
+Sumanding;-7.513;108.620;0
+Sukamaju;-7.434;108.518;0
+Sukarame;-7.378;108.537;0
+Sukamaju;-7.467;108.602;0
+Sukamulya;-7.484;108.603;0
+Sukaratu;-7.422;108.610;0
+Sukamukti;-7.409;108.615;0
+Manis Subang;-7.128;108.531;0
+Sukaharja;-7.152;108.477;0
+Sukamanah;-7.659;108.651;0
+Sukaimut;-7.005;108.546;0
+Sukanagara;-7.404;108.656;0
+Sukahurip;-7.352;108.636;0
+Sukagalih;-7.062;108.680;0
+Sukarapih;-7.084;108.718;0
+Sukasari;-7.056;108.751;0
+Sukamaju;-7.005;106.887;0
+Sukamulya;-7.186;107.103;0
+Sukarasa;-7.161;108.000;0
+Sukaraja;-7.163;108.000;0
+Sukasirna;-7.365;108.278;0
+Sukamukti;-7.017;108.363;0
+Sukaharja;-7.324;108.451;0
+Sukaharja;-7.431;108.626;0
+#ID;West Kalimantan
+Sungaikakap;-0.052;109.207;0
+Sungai Pinyuh;0.283;109.079;0
+Sungaiduri;0.566;108.929;0
+Sukadana;-1.250;109.950;0
+Sungai Raya;-0.127;109.404;0
+#ID;West Nusa Tenggara
+Sukamulia;-8.629;116.513;0
+Sukamaju;-8.574;118.972;0
+Sukadana Selatan;-8.628;116.408;0
+Suradi Selatan;-8.653;116.416;0
+Suwangi Utara;-8.693;116.444;0
+Sukarara Utara;-8.710;116.443;0
+Sumur Lima;-8.494;118.299;0
+Sukamaju;-8.974;117.202;0
+#ID;West Sumatra
+Surian;-1.256;100.881;0
+Sungailimau;-0.516;100.062;0
+Sumpur Kudus;-0.442;100.909;0
+Sulitair;-0.613;100.648;0
+Sungaisarik;-0.574;100.225;0
+Sungayang;-0.408;100.597;0
+#IE;Leinster
+Sutton;53.389;-6.111;57
+Summerhill;53.477;-6.736;8
+Suncroft;53.104;-6.861;7
+#IE;Munster
+Carrick-on-Suir;52.349;-7.413;58
+#IL;Northern District
+Kisra - Sume'a;32.973;35.299;88
+Sūlam;32.606;35.334;29
+#IN;Andhra Pradesh
+Survepalle Bit ? II;14.269;79.962;51
+#IN;Assam
+Bamun Sualkuchi;26.168;91.582;76
+#IN;Bihar
+Sukhpur Solhani;26.064;86.544;103
+Supaul;25.825;85.851;64
+#IN;Chhattisgarh
+Sukma;18.327;81.626;139
+Sukma;18.390;81.659;0
+#IN;Gujarat
+Sukhpar;23.216;69.609;133
+#IN;Haryana
+Sunāri Kalān;28.861;76.569;75
+#IN;Himachal Pradesh
+Tīra Sujānpur;31.834;76.505;79
+#IN;Jammu and Kashmir
+Sunderbani;33.048;74.488;69
+Surankōt;33.627;74.275;67
+#IN;Jharkhand
+Sudnā;24.053;84.072;146
+Suranga;23.709;86.461;47
+Sundarpahari;24.756;87.363;9
+#IN;Karnataka
+Sūlibele;13.184;77.801;96
+Sulebhāvi;15.896;74.655;85
+Suntikoppa;12.456;75.830;35
+#IN;Madhya Pradesh
+Suhāgi;23.221;79.957;148
+Suwāsra;24.070;75.652;133
+Suthālia;23.996;77.140;106
+Sultānpur;23.138;77.934;103
+#IN;Maharashtra
+Sultanpur;20.087;76.519;87
+Surgāna;20.560;73.637;66
+#IN;Odisha
+Suvani;19.133;84.715;80
+Sunākhala;20.167;85.332;63
+Subulia;20.896;84.169;51
+#IN;Punjab
+Sufipind;31.277;75.639;94
+Sunār Khurd;31.157;75.703;10
+Surja;31.132;75.740;7
+#IN;Rajasthan
+Sumerganj Mandi;25.730;76.231;36
+1 Arm (Surjanwali);28.747;73.142;8
+#IN;Tamil Nadu
+Suchindram;8.154;77.467;132
+Sūrappattu;13.143;80.192;104
+Sundarapāndiyam;9.613;77.674;85
+Sundarapāndiyanpattanam;9.841;79.098;40
+#IN;Uttarakhand
+Sultānpur;29.755;78.110;85
+#IQ;Dhi Qar
+Sūq ash Shuyūkh;30.891;46.454;0
+#IR;Alborz Province
+Reẕāābād-e Şūfīān;35.851;50.667;8
+#IR;Ardabil Province
+Sūhā;38.258;48.649;20
+#IR;Chaharmahal and Bakhtiari
+Sūreshjān;32.316;50.677;123
+Sūd Jān;32.522;50.399;56
+#IR;East Azerbaijan
+Şūfīān;38.278;45.981;100
+#IR;Gilan Province
+Sūrā Posht;37.800;48.930;15
+#IR;Golestan
+Şūfīān;37.472;55.502;16
+#IR;Hamadan Province
+Sūbāshī;35.164;48.240;14
+#IR;Hormozgan
+Sūzā;26.781;56.063;57
+Sūleqān;27.134;57.065;10
+#IR;Isfahan
+Sūreshjān;32.911;50.197;6
+#IR;Markazi
+Sūrāneh;33.888;49.470;8
+#IR;Māzandarān
+Sūrak;36.595;53.208;92
+#IR;Sistan and Baluchestan
+Sūrān;27.285;61.996;0
+#IR;Tehran
+Sūleqān;35.822;51.265;50
+#IR;West Azerbaijan
+Şūfīān;36.907;45.155;8
+#IR;Zanjan
+Sū Kahrīz;36.207;49.084;26
+#IT;Abruzzo
+Castelvecchio Subequo;42.129;13.729;10
+San Vincenzo Valle Roveto Superiore;41.833;13.524;6
+San Martino sulla Marrucina;42.224;14.216;5
+#IT;Aosta Valley
+Pont Suaz-Ampaillant;45.727;7.319;7
+#IT;Apulia
+Surbo;40.394;18.135;114
+Torre Santa Susanna;40.468;17.739;98
+Supersano;40.017;18.242;42
+Surano;40.028;18.346;16
+Superga;41.058;16.931;8
+Torre Suda;39.956;18.034;7
+#IT;Basilicate
+Castelluccio Superiore;40.010;15.972;7
+#IT;Calabria
+Bovalino Superiore;38.169;16.158;84
+Surdo;39.328;16.201;17
+Soverato Superiore;38.690;16.534;16
+San Vito Sullo Ionio;38.707;16.409;16
+Anoia Superiore;38.431;16.097;11
+Solano Superiore;38.252;15.799;6
+Donnici Superiore;39.248;16.304;6
+Isca sullo Ionio;38.601;16.520;4
+#IT;Campania
+Succivo;40.968;14.256;81
+Montoro Superiore;40.817;14.798;81
+Montesano sulla Marcellana;40.276;15.704;16
+Summonte;40.949;14.745;8
+#IT;Emilia-Romagna
+Concordia sulla Secchia;44.913;10.988;48
+Prignano sulla Secchia;44.438;10.692;36
+Mezzano Superiore;44.932;10.425;7
+#IT;Friuli Venezia Giulia
+Sutrio;46.512;12.993;11
+#IT;Lazio
+Subiaco;41.926;13.089;60
+Supino;41.621;13.235;45
+Sutri;42.246;12.217;42
+Forme di Suio-San Cataldo;41.295;13.857;10
+Spigno Saturnia Superiore;41.314;13.709;2
+#IT;Liguria
+Albisola Superiore;44.339;8.510;96
+Poggi Inferiore Poggi Superiore;43.870;7.984;7
+#IT;Lombardy
+Trezzo sull'Adda;45.605;9.514;118
+Venegono Superiore;45.752;8.897;64
+Sumirago;45.737;8.784;57
+Sulbiate;45.640;9.428;40
+Canneto sull'Oglio;45.152;10.383;40
+Suisio;45.657;9.502;38
+Verderio Superiore;45.668;9.440;25
+Triulzo Superiore;45.427;9.250;17
+Suello;45.817;9.312;17
+San Fedele Superiore;45.967;9.067;16
+Sulzano;45.687;10.100;16
+Zelo Surrigone;45.388;8.985;14
+Sustinente;45.071;11.022;12
+Suardi;45.032;8.741;7
+Ossimo Superiore;45.946;10.231;6
+Gornate Superiore;45.754;8.861;6
+Pino sulla Sponda del Lago Maggiore;46.101;8.739;2
+Ponna Superiore;45.990;9.094;2
+Sueglio;46.086;9.334;2
+Susella;44.913;9.097;0
+#IT;Piedmont
+Susa;45.137;7.058;56
+Sant'Antonino di Susa;45.108;7.273;42
+Occhieppo Superiore;45.564;8.006;24
+Borgone Susa;45.123;7.236;19
+Suno;45.631;8.544;17
+Vauda Canavese Superiore;45.279;7.619;9
+Meana di Susa;45.122;7.065;7
+Superga;45.077;7.770;7
+Alice Superiore;45.461;7.779;4
+Prazzo Superiore;44.483;7.055;1
+#IT;Sardinia
+Su Planu;39.255;9.107;43
+San Giovanni Suergiu;39.110;8.520;32
+Suelli;39.563;9.132;11
+Suni;40.281;8.549;11
+#IT;Sicily
+Faro Superiore;38.268;15.583;26
+Sutera;37.525;13.733;14
+San Filippo Superiore;38.165;15.501;9
+Venetico Superiore;38.193;15.381;3
+#IT;The Marches
+Castelleone di Suasa;43.608;12.978;12
+#IT;Trentino-Alto Adige
+Caldaro sulla Strada del Vino;46.413;11.246;62
+Bleggio Superiore;46.025;10.838;15
+Magrè sulla Strada del Vino;46.288;11.211;10
+Cortaccia sulla Strada del Vino;46.314;11.224;9
+Susà;46.051;11.221;8
+Cortina sulla Strada del Vino;46.269;11.222;6
+#IT;Tuscany
+Santa Croce sull'Arno;43.717;10.772;117
+Subbiano;43.578;11.871;36
+Rignano sull'Arno;43.721;11.452;33
+Suvereto;43.077;10.677;21
+#IT;Veneto
+Susegana;45.856;12.257;34
+Summaga;45.774;12.798;16
+#JO;Balqa
+Aş Şubayḩī;32.148;35.705;0
+#JO;Jerash
+Sūf;32.314;35.837;129
+#JP;Chiba
+Sukayama;35.833;140.667;132
+#JP;Fukui
+Sugahama;35.656;135.973;92
+#JP;Hokkaido
+Suttsu;42.788;140.226;31
+#JP;Ibaraki
+Suginami;36.201;140.284;5884
+#JP;Ishikawa
+Suzu;37.435;137.260;129
+#JP;Kanagawa
+Suga-inadazutsumi;35.635;139.540;58
+#JP;Kochi
+Sugi;33.753;133.662;33
+#JP;Osaka
+Suibun;34.465;135.626;49
+#JP;Tokyo
+Sumida;35.733;139.821;2878
+Sugamo;35.735;139.733;186
+Sumiyoshi;35.689;139.815;51
+#JP;Wakayama
+Susami;33.550;135.500;37
+#JP;Yamagata
+Sukekawa;38.752;139.860;76
+#KE;Makueni County
+Sultan Hamud;-2.020;37.372;87
+#KE;Nakuru County
+Subukia;-0.016;36.209;103
+#KE;Samburu County
+Suguta;0.825;36.689;23
+#KP;North Hamgyong
+Sŭngam-nodongjagu;41.670;129.669;114
+#KP;Yanggang-do
+Sŭngjibaegam;41.243;128.799;118
+#KR;Gyeonggi-do
+Su-dong;37.704;127.326;0
+#KZ;Abai Region
+Suykbulak;49.708;81.049;12
+#LU;Wiltz
+Esch-sur-Sûre;49.911;5.936;3
+#LV;Augšdaugava Municipality
+Subate;56.006;25.908;6
+#LY;Al Jabal al Akhdar
+Sūsah;32.897;21.966;73
+#LY;Al Jufrah
+Sūknah;29.069;15.783;121
+#LY;Banghazi
+Sulţān;31.094;20.223;37
+#MD;Orhei
+Susleni;47.412;28.990;27
+#ME;Bar
+Šušanj;42.116;19.088;25
+Sutomore;42.143;19.047;18
+#ME;Pljevlja
+Šula;43.385;19.073;10
+#MK;Demir Hisar
+Suvodol;41.210;21.222;6
+#MK;Kichevo
+Šutovo;41.548;21.023;8
+#MK;Novo Selo
+Sušica;41.440;22.837;19
+#MN;East Aimak
+Sümiyn Bulag;49.133;114.883;0
+Sümber;47.659;118.510;0
+#MN;Khövsgöl Province
+Undur Sume;50.473;100.928;0
+#MN;Middle Govĭ
+Suugaant;45.533;107.045;0
+#MN;Ömnögovĭ
+Noyon Suma;43.174;102.132;0
+#MN;Övörhangay
+Bayan Uula Sumu;45.167;101.400;0
+#MU;Savanne
+Surinam;-20.510;57.505;106
+#MX;Aguascalientes
+Pino Suárez;22.166;-102.103;6
+#MX;Campeche
+Suc-Tuc;19.712;-90.037;12
+#MX;Chiapas
+Brisas del Suchiate;14.536;-92.224;137
+José María Pino Suárez;16.506;-93.739;21
+El Porvenir de Velasco Suárez;15.458;-92.281;14
+Mariscal Subikuski;17.332;-92.381;10
+Suclumpa;17.411;-92.164;9
+Suluphuitz;17.201;-92.215;8
+Suyalhó;16.880;-92.576;6
+Doctor Manuel Velasco Suárez;16.325;-92.888;6
+Sunuapa;17.492;-93.244;0
+#MX;Colima
+Suchitlán;19.375;-103.710;44
+Cofradía de Suchitlán;19.410;-103.702;17
+#MX;Durango
+Súchil;23.622;-103.922;41
+José María Pino Suárez;23.877;-104.491;20
+José María Pino Suárez (Providencia);24.389;-104.071;6
+#MX;Guanajuato
+Suchitlán;20.533;-101.023;17
+Liebres de Suárez;20.411;-101.998;5
+#MX;Guerrero
+El Súchil;17.227;-100.639;70
+Surcua;18.008;-102.080;9
+#MX;Hidalgo
+El Susto;20.059;-98.495;13
+Pino Suárez;20.247;-99.421;11
+José María Pino Suárez;20.247;-99.421;11
+#MX;Jalisco
+José María Pino Suárez (Nuevo Nahuapa);19.949;-105.328;26
+#MX;Michoacán
+Susupuato de Guerrero;19.215;-100.408;5
+#MX;México
+Sultepec de Pedro Ascencio de Alquisiras;18.859;-99.966;36
+Conjunto Habitacional Ecológico SUTEYM;19.369;-99.779;27
+Los Cedros Suchitepec;19.509;-100.035;8
+Mesa de Suchitímber;19.462;-100.108;5
+Suquitila;18.943;-100.191;5
+#MX;Oaxaca
+Santiago Suchilquitongo;17.248;-96.874;73
+Llano Suchiapa;16.866;-95.054;25
+San Miguel Suchixtepec;16.094;-96.469;18
+#MX;Puebla
+José María Pino Suárez;18.862;-97.735;6
+#MX;Quintana Roo
+Subteniente López;18.495;-88.391;19
+#MX;San Luis Potosí
+La Subida;21.905;-99.099;15
+Suspiro Picacho;22.211;-101.086;15
+#MX;Sinaloa
+Surutato;25.805;-107.561;9
+Los Suárez;25.951;-109.192;7
+#MX;Sonora
+Suaqui Grande;28.394;-109.888;11
+#MX;Tabasco
+General Luis Felipe Domínguez Suárez;17.656;-91.537;10
+José María Pino Suárez;18.304;-92.218;10
+Sur 2da. Sección (La Trinidad);18.170;-93.257;8
+Sur 5ta. Sección;18.186;-93.235;8
+Sur 3ra. Sección (El Zapote);18.186;-93.256;7
+José María Pino Suárez 1ra. Sección;17.748;-93.651;6
+#MX;Tlaxcala
+San Isidro Buen Suceso;19.155;-98.105;88
+San Felipe Sultepec;19.591;-98.615;11
+#MX;Veracruz
+Ixhuatlán del Sureste;18.021;-94.389;101
+Sumidero;18.904;-97.022;40
+Suchilapan del Río;17.386;-94.988;25
+San José Súchil;18.888;-97.237;17
+José María Pino Suárez;20.739;-98.393;9
+El Súchil;17.512;-95.027;7
+El Suspiro;18.466;-96.778;5
+#MX;Yucatán
+Sucilá;21.157;-88.315;38
+Suma de Hidalgo;21.086;-89.148;19
+Sucopó;21.162;-88.047;15
+Sudzal;20.872;-88.989;13
+Subincancab;20.738;-89.582;10
+#MX;Zacatecas
+Susticacán;22.611;-103.099;9
+#MY;Johor
+Bandar Sungai Mati;2.147;102.566;17
+#MY;Kedah
+Sungai Kob;5.430;100.645;58
+Kampong Sungai Batu;5.318;100.700;41
+Kampung Sungai Terap;5.294;100.628;40
+Sungai Baharu;6.164;100.334;15
+Kampong Sungai Kechil Ulu;5.110;100.544;14
+#MY;Kuala Lumpur
+Kampung Sungai Penchala;3.162;101.627;50
+#MY;Melaka
+Kuala Sungai Baru;2.359;102.035;123
+#MY;Pahang
+Sungai Koyan;4.219;101.802;134
+Sungai Lembing;3.918;103.036;50
+Kemajuan Tanah Sungai Pancing Utara;3.838;103.160;22
+Kemajuan Tanah Sungai Pancing Timur;3.818;103.199;20
+Kemajuan Tanah Sungai Pancing Selatan;3.787;103.168;18
+#MY;Penang
+Sungai Bakap;5.222;100.495;40
+Kampung Sungai Udang Besar;5.161;100.427;34
+Kampong Sungai Rusa;5.383;100.217;28
+Sungai Chenaam;5.146;100.409;21
+Kampung Sungai Rusa;5.382;100.217;19
+Kampung Sungai Acheh;5.152;100.425;13
+#MY;Perak
+Sungai Sumun;3.892;100.853;108
+Sungai Durian;4.317;101.050;23
+#MY;Sarawak
+Sundar;4.890;115.208;68
+#MY;Selangor
+Subang Jaya;3.044;101.581;7083
+Bandar Sunway;3.069;101.607;2000
+Sungai Pelek New Village;2.650;101.700;138
+#NG;Jigawa State
+Sule Tankarkar;12.667;9.228;0
+#NG;Kano State
+Sumaila;11.530;8.956;0
+#NG;Kwara State
+Suya;9.469;3.183;79
+#NG;Taraba State
+Sunkani;8.703;11.258;0
+#NL;Friesland
+Surhuisterveen;53.185;6.170;61
+Sumar;53.183;6.000;14
+Surhuizum;53.205;6.180;13
+Suwâld;53.178;5.927;6
+#NO;Buskerud
+Sundvollen;60.063;10.307;7
+#NO;Møre og Romsdal
+Sunndalsøra;62.675;8.563;41
+Surnadal;62.974;8.725;0
+#NP;Gandaki Pradesh
+Sundar Basti;27.883;83.933;9
+#NP;Karnali Pradesh
+Surkhet;28.517;81.779;0
+#NZ;Auckland
+Sunnyvale;-36.888;174.630;67
+Sunnyhills;-36.898;174.880;59
+#NZ;Canterbury
+Sumner;-43.568;172.760;35
+#PA;Guna Yala
+Cartí Sugtupu;9.471;-78.961;10
+#PE;Ancash
+Sucre;-8.962;-77.843;6
+Succha;-9.823;-77.650;4
+#PE;Cajamarca Department
+Santa Cruz De Succhabamba;-6.625;-78.946;47
+Sunchubamba;-7.478;-78.396;8
+Sucre;-6.943;-78.136;0
+#PE;Huancavelica
+Surcubamba;-12.116;-74.630;0
+#PE;Ica
+Subtanjalla;-14.019;-75.758;91
+Sunampe;-13.427;-76.164;0
+#PE;Junin
+Suitucancha;-11.787;-75.937;5
+#PE;Lima region
+Santiago de Surco;-12.136;-77.007;2516
+Supe;-10.797;-77.713;137
+Supe Puerto;-10.801;-77.743;114
+Surco;-11.884;-76.440;10
+Sumbilca;-11.408;-76.820;4
+#PE;Piura
+Nuevo Sullana;-4.921;-80.727;55
+Suyo;-4.514;-80.002;10
+Surpampa;-4.428;-79.929;7
+#PE;Tacna
+Susapaya;-17.354;-70.133;4
+#PH;Autonomous Region in Muslim Mindanao
+Sumisip;6.420;121.971;37
+#PH;Bicol Region
+Sugcad;13.367;123.700;30
+Sugod;12.987;124.081;21
+#PH;Calabarzon
+Subic;13.949;120.940;89
+Pamayanang University of Philippines Employment Housing Cooperative Subdivision;14.346;120.976;72
+#PH;Caraga
+Del Carmen, Surigao del Norte;9.869;125.970;43
+#PH;Central Luzon
+Suklayin;15.757;121.550;57
+Sulucan;14.794;120.926;57
+Sula;15.457;120.396;34
+Subic Bay Freeport Zone;14.789;120.280;0
+#PH;Central Visayas
+Sulangan;11.137;123.723;46
+#PH;Davao Region
+Sulop;6.599;125.344;66
+Suz-on;7.663;125.638;29
+Sugal;5.662;125.462;28
+Surup;6.390;126.146;21
+#PH;Eastern Visayas
+Sulat;11.810;125.454;47
+Sulangan;10.936;125.826;30
+#PH;Ilocos
+Suyo;16.976;120.525;109
+Subusub;16.227;120.495;69
+Sual;16.067;120.094;53
+Sumabnit;16.030;120.583;43
+Suso;17.359;120.461;23
+Sugpon;16.843;120.516;0
+Sudipen;16.906;120.462;0
+#PH;Mimaropa
+Sumagui;12.795;121.474;35
+Suba;10.825;121.007;30
+#PH;Northern Mindanao
+Sumpong;8.163;125.118;74
+Sultan Naga Dimaporo;7.796;123.715;60
+Sumilao;8.287;124.946;53
+Sugbongkogon;8.957;124.791;25
+Sungai;8.451;124.403;21
+#PH;Soccsksargen
+Suyan;6.060;125.385;72
+Sulit;6.236;125.021;50
+#PH;Western Visayas
+Su-ay;10.053;122.842;84
+Sulangan;10.830;122.690;23
+#PH;Zamboanga Peninsula
+Sumalig;7.999;123.663;31
+#PK;Balochistan
+Surab;28.493;66.260;131
+#PK;Punjab
+Kot Sultan;30.774;70.931;100
+#PL;Greater Poland
+Suchy Las;52.473;16.877;44
+Sulmierzyce;51.606;17.531;28
+Sułkowice;51.790;17.041;6
+#PL;Lesser Poland
+Sulęcin;52.444;15.117;101
+Sucha Beskidzka;49.742;19.594;98
+Sułkowice;49.841;19.801;64
+Sułkowice;49.819;19.360;48
+Sułoszowa;50.268;19.733;42
+#PL;Lower Silesia
+Sulików;51.076;15.068;20
+Jeżów Sudecki;50.935;15.743;18
+Sułów;51.500;17.168;14
+#PL;Lublin
+Susiec;50.420;23.196;13
+Sułów;50.907;22.361;11
+Sułów;50.771;22.956;5
+#PL;Mazovia
+Sucha;51.620;20.949;12
+Sułkowice;51.923;21.089;11
+Sulbiny Górne;51.873;21.632;10
+Suchożebry;52.259;22.253;6
+#PL;Podlasie
+Supraśl;53.205;23.339;45
+Suchowola;53.578;23.106;22
+Suraż;52.949;22.957;10
+#PL;Pomerania
+Suchanino;54.355;18.604;96
+Subkowy;54.002;18.769;19
+Sulęczyno;54.233;17.773;15
+Suchy Dąb;54.208;18.767;8
+#PL;Silesia
+Suszec;50.030;18.792;42
+#PL;Warmia-Masuria
+Susz;53.717;19.336;56
+Suchacz;54.286;19.445;7
+#PL;West Pomerania
+Borne Sulinowo;53.577;16.534;43
+Suchań;53.280;15.325;15
+#PL;Łódź Voivodeship
+Sulejów;51.354;19.885;63
+Sulmierzyce;51.185;19.196;14
+#PL;Świętokrzyskie
+Suchedniów;51.048;20.829;92
+#PR;Aguas Buenas
+Sumidero;18.219;-66.129;11
+#PR;Loíza
+Suárez;18.430;-65.853;23
+#PS;Gaza Strip
+Shokat as-Sufi;31.259;34.282;150
+Shūkat aş Şūfī;31.260;34.283;106
+#PS;West Bank
+Şūr Bāhir;31.737;35.233;150
+Bayt Sūrīk;31.824;35.149;37
+Dayr as Sūdān;32.032;35.148;21
+Aş Şūrrah;31.471;34.999;19
+Suseya;31.391;35.114;13
+Surdā;31.937;35.203;10
+#QA;Baladiyat ad Dawhah
+As Sulţah al Jadīdah;25.260;51.514;274
+#RO;Alba County
+Şugag;45.767;23.633;32
+#RO;Arad County
+Susag;46.611;21.916;5
+#RO;Arges
+Suseni;44.717;24.950;35
+Şuici;45.250;24.533;29
+Surdulești;44.392;24.958;12
+Suseni;44.901;25.144;11
+Suslănești;45.239;25.120;5
+#RO;Bacău County
+Sulța;46.469;26.239;7
+#RO;Bihor County
+Şuncuiuş;46.933;22.533;34
+Suplacu de Barcău;47.257;22.532;28
+Șuncuiș;46.674;22.266;9
+Subpiatră;47.025;22.307;6
+Surduc;46.976;22.202;5
+Suiug;47.320;22.432;5
+Suplacu de Tinca;46.706;22.113;5
+Șuștiu;46.500;22.458;5
+#RO;Bistrița-Năsăud County
+Susenii Bârgăului;47.223;24.707;15
+Suplai;47.437;24.260;9
+#RO;Botoșani County
+Suharău;48.133;26.417;54
+Sulița;47.650;26.917;14
+Șupitca;47.609;26.784;11
+#RO;Brăila County
+Şuţeşti;45.217;27.433;47
+Surdila-Găiseanca;45.067;27.333;27
+Surdila-Greci;45.067;27.267;16
+#RO;Buzău County
+Sudiți;45.269;26.872;15
+Sudiți;45.023;26.810;6
+#RO;Caraș-Severin County
+Surducu Mare;45.267;21.588;5
+Șușca;44.784;21.531;5
+#RO;Cluj County
+Suatu;46.767;23.967;19
+Suceagu;46.784;23.465;12
+#RO;Covasna County
+Surcea;45.882;26.083;6
+#RO;Călărași County
+Sultana;44.261;26.854;11
+#RO;Dâmbovița County
+Gura Şuţii;44.750;25.517;54
+Suseni Socetu;44.756;25.798;11
+Șuța Seacă;44.830;25.409;9
+Suduleni;45.051;25.282;8
+#RO;Galați County
+Suceveni;46.012;28.018;22
+Suhurlui;45.729;27.827;15
+#RO;Giurgiu County
+Suseni;44.451;25.696;6
+#RO;Harghita County
+Suseni;46.667;25.550;51
+Subcetate;46.850;25.450;21
+Sub Cetate;46.445;25.389;7
+#RO;Hunedoara County
+Subcetate;45.603;22.999;6
+#RO;Ialomița County
+Sudiţi;44.583;27.600;23
+#RO;Iași County
+Suhuleț;46.904;27.258;14
+#RO;Maramureş
+Suciu de Sus;47.433;24.033;61
+Ocna Şugatag;47.783;23.933;41
+Suciu de Jos;47.446;23.983;15
+Șurdești;47.602;23.769;15
+Sat-Șugatag;47.798;23.906;13
+#RO;Mureș County
+Suplac;46.396;24.517;23
+Suseni;46.814;24.732;23
+#RO;Prahova
+Surani;45.200;26.167;18
+Surdești;45.189;25.625;6
+#RO;Satu Mare County
+Supuru de Jos;47.467;22.800;46
+#RO;Sibiu County
+Şura Mare;45.850;24.167;33
+Şura Mică;45.833;24.067;23
+#RO;Suceava
+Suceviţa;47.783;25.717;26
+Izvoarele Sucevei;47.750;25.183;23
+Moldova Suliţa;47.683;25.250;21
+Slobozia Sucevei;47.764;26.047;6
+#RO;Sălaj County
+Surduc;47.250;23.350;39
+Șumal;47.281;22.566;7
+#RO;Teleorman County
+Suhaia;43.733;25.250;47
+#RO;Tulcea County
+Sulina;45.156;29.654;44
+#RO;Vaslui County
+Şuletea;46.289;27.912;25
+#RO;Vrancea
+Suraia;45.683;27.400;78
+#RO;Vâlcea County
+Şuşani;44.583;24.100;39
+Gura Suhașului;45.088;24.299;15
+Sutești;44.669;24.215;8
+#RS;Central Serbia
+Surčin;44.793;20.280;126
+Sumulicë;42.387;21.734;24
+Suvi Do;43.258;21.333;6
+Surdulica;42.691;22.171;0
+#RS;Vojvodina
+Sutjeska;45.383;20.696;21
+Surduk;45.071;20.325;13
+#RU;Altai Krai
+Verkh-Suyetka;53.304;80.048;26
+Sukhaya Chemrovka;52.724;85.394;6
+#RU;Bashkortostan Republic
+Subkhankulovo;54.557;53.812;57
+#RU;Bryansk Oblast
+Surazh;53.017;32.392;120
+Suzëmka;52.318;34.079;94
+Suponevo;53.210;34.307;78
+#RU;Chechnya
+Staraya Sunzha;43.335;45.744;79
+#RU;Dagestan
+Yuzhno-Sukhokumsk;44.660;45.648;107
+Sulak;43.273;47.515;68
+Novyy Sulak;43.210;46.823;55
+#RU;Karelia
+Suoyarvi;62.088;32.373;108
+Sukkozero;63.170;32.344;19
+#RU;Kirov Oblast
+Suna;57.832;50.059;24
+#RU;Kostroma Oblast
+Sudislavl’;57.882;41.707;52
+Susanino;58.150;41.594;40
+#RU;Krasnodar Krai
+Supsekh;44.863;37.366;67
+Sukko;44.799;37.421;17
+#RU;Krasnoyarsk Krai
+Sukhobuzimskoye;56.501;93.273;46
+#RU;Kursk Oblast
+Sudzha;51.191;35.271;69
+#RU;Kuzbass
+Suslovo;56.217;88.117;30
+#RU;Magadan Oblast
+Susuman;62.780;148.154;74
+#RU;Mariy-El Republic
+Suslonger;56.316;48.253;36
+Surok;56.447;48.121;31
+#RU;Nizhny Novgorod Oblast
+Sukhobezvodnoye;57.049;44.889;60
+Surovatikha;55.765;43.898;46
+#RU;North Ossetia–Alania
+Sunzha;43.059;44.823;115
+#RU;Novgorod Oblast
+Konchanskoye-Suvorovskoye;58.656;34.069;6
+#RU;Penza Oblast
+Sursk;53.075;45.685;76
+Sura;53.888;45.742;23
+#RU;Perm Krai
+Suksun;57.145;57.395;83
+#RU;Republic of Tyva
+Sukpak;51.646;94.267;36
+Sug-Aksy;51.404;91.279;31
+Sug-Bazhy;51.656;94.856;8
+#RU;Sakha
+Suntar;62.161;117.655;86
+#RU;Samara Oblast
+Sukhodol;53.901;51.212;143
+Surgut;53.925;51.203;47
+#RU;Stavropol Kray
+Sukhaya Buyvola;45.153;42.996;35
+#RU;Tver Oblast
+Sukhoverkovo;56.626;35.563;7
+#RU;Tyumen Oblast
+Sumkino;58.111;68.324;42
+#RU;Ulyanovsk
+Surskoye;54.480;46.721;73
+#RU;Vladimir Oblast
+Sudogda;55.952;40.874;133
+Suzdal’;56.424;40.450;112
+#RU;Vologda Oblast
+Suda;59.153;37.558;56
+#RU;Yaroslavl Oblast
+Sudoverf’;58.117;38.642;23
+#SA;Al Jawf Region
+Şuwayr;30.117;40.389;85
+#SA;Al-Qassim Region
+‘Uqlat aş Şuqūr;25.829;42.201;97
+#SE;Dalarna
+Sundborn;60.650;15.767;9
+Sunnansjö;60.217;14.950;6
+#SE;Norrbotten
+Södra Sunderbyn;65.660;21.940;32
+#SE;Värmland
+Sunne;59.838;13.143;50
+#SE;Västerbotten
+Sunnansjö;64.090;19.346;6
+#SE;Västernorrland
+Sundsbruk;62.458;17.349;21
+#SE;Västmanland
+Surahammar;59.707;16.222;63
+#SE;Västra Götaland
+Surte;57.825;12.016;60
+Sunningen;58.333;11.833;6
+#SI;Komenda
+Suhadole;46.183;14.550;8
+#SK;Banská Bystrica Region
+Šumiac;48.840;20.130;13
+#SK;Bratislava Region
+Suchohrad;48.400;16.867;7
+#SK;Nitra Region
+Šurany;48.086;18.184;93
+Šurianky;48.422;18.023;6
+#SK;Trenčín Region
+Horná Súča;48.973;17.977;33
+Dolná Súča;48.961;18.032;30
+#SK;Trnava Region
+Suchá nad Parnou;48.411;17.487;23
+#SK;Žilina Region
+Sučany;49.100;18.991;47
+Súľov-Hradná;49.148;18.590;10
+#SL;Southern Province
+Sumbuya;7.648;-11.961;71
+#SV;Cuscatlan
+Suchitoto;13.938;-89.028;57
+#SY;Aleppo
+Şūrān;36.566;37.213;0
+#SY;Deir ez-Zor
+As Sūsah;34.534;40.958;88
+#SY;Hama
+As Suqaylibīyah;35.367;36.394;139
+#SY;Homs
+As Sukhnah;34.885;38.871;0
+#SY;Raqqa
+Sulūk;36.596;39.130;0
+#SY;Suwayda
+Aş Şūrah aş Şaghīrah;33.032;36.574;0
+#TH;Bangkok
+Bang Sue subdistrict;13.806;100.531;794
+Bang Kho Laem subdistrict;13.693;100.502;227
+Bang Rak Subdistrict;13.728;100.514;27
+#TH;Buriram
+Non Suwan;14.580;102.597;0
+#TH;Chiang Rai
+Mae Suai;19.656;99.544;0
+#TH;Khon Kaen
+Sam Sung;16.543;103.080;0
+#TH;Maha Sarakham
+Yang Si Surat;15.684;103.103;0
+#TH;Mukdahan
+Nong Sung;16.483;104.347;0
+#TH;Nakhon Ratchasima
+Sung Noen;14.899;101.821;144
+#TH;Narathiwat
+Sukhirin;5.939;101.771;0
+Su-ngai Padi;6.086;101.880;0
+#TH;Nong Bua Lamphu
+Suwannakhuha;17.563;102.280;0
+#TH;Pathum Thani
+Nong Suea;14.135;100.825;0
+#TH;Phrae
+Sung Men;18.049;100.115;0
+#TH;Ranong province
+Suk Samran;9.345;98.429;0
+#TH;Ratchaburi
+Suan Phueng;13.543;99.340;0
+#TH;Roi Et
+Suwannaphum;15.603;103.802;122
+Mueang Suang;15.822;103.729;0
+#TH;Sa Kaeo
+Khok Sung;13.839;102.622;0
+#TH;Sakon Nakhon
+Khok Si Suphan;17.045;104.276;0
+#TH;Si Sa Ket
+Pho Si Suwan;15.229;104.077;0
+#TH;Ubon Ratchathani
+Lao Suea Kok;15.418;104.924;0
+#TR;Adana
+Suluca;36.978;35.575;46
+Sugözü;36.842;35.860;8
+#TR;Adıyaman Province
+Suvarlı;37.539;37.632;18
+#TR;Afyonkarahisar Province
+Şuhut;38.531;30.546;138
+Sultandağı;38.531;31.228;76
+#TR;Aksaray
+Sultanhanı;38.247;33.550;0
+#TR;Ankara
+Sünlü;40.189;33.038;5
+#TR;Antalya
+Sülek;36.820;31.480;11
+Sülekler;37.133;30.083;11
+Sütleğen;36.444;29.608;9
+#TR;Ardahan
+Sulakyurt;41.162;42.623;9
+#TR;Aydın
+Sultanhisar;37.890;28.154;63
+#TR;Ağrı
+Sütlü Pınar;39.243;42.866;34
+Süphan Dağı;39.212;42.844;21
+Suluca;39.304;42.754;7
+Süleymankümbet;39.397;42.970;6
+Suluçem;39.694;43.815;6
+#TR;Bartın
+Sülek;41.468;32.247;7
+#TR;Bingöl
+Sudugunu;39.047;40.432;12
+#TR;Bitlis
+Yukarı Süphan;38.825;42.857;8
+#TR;Burdur
+Susuz;37.379;30.544;9
+#TR;Bursa Province
+Subaşı;40.268;28.537;5
+#TR;Diyarbakır Province
+Sur;37.914;40.229;0
+#TR;Edirne
+Sultan;41.025;26.452;12
+Süloğlu;41.769;26.910;0
+#TR;Elazığ
+Sursuru;38.662;39.196;282
+#TR;Gaziantep
+Süleymanobası;37.252;37.551;19
+Suboğazı;37.158;37.478;8
+#TR;Hatay
+Sutaşı;36.082;36.006;64
+#TR;Isparta
+Sütçüler;37.497;30.977;34
+Sucullu;38.350;31.155;15
+#TR;Istanbul
+Subaşı;41.227;28.459;15
+Sultanahmet;41.004;28.979;14
+#TR;Iğdır
+Pir Sultan Abdal Mahallesi;39.940;44.055;47
+Suveren;39.805;44.062;34
+#TR;Kahramanmaraş
+Sultanlar;37.353;37.256;6
+Süleymanlı;37.876;36.833;5
+#TR;Kars Province
+Susuz;40.779;43.128;20
+Subatan;40.603;43.433;6
+#TR;Konya
+Sülüklü;38.881;32.343;0
+#TR;Kırıkkale
+Sulakyurt;40.157;33.716;66
+#TR;Malatya
+Sürgü;38.005;37.964;0
+#TR;Manisa
+Süleymanlı;38.984;27.776;37
+#TR;Mardin
+Sürekli;37.196;40.398;21
+Suçatı;37.588;41.768;5
+#TR;Nevşehir Province
+Sulusaray;38.697;34.719;20
+#TR;Osmaniye
+Sumbas;37.451;36.023;0
+#TR;Samsun
+Susuz;41.310;34.965;7
+#TR;Tekirdağ
+Sultanköy;41.021;27.989;27
+Susuzmüsellim;41.099;27.067;0
+#TR;Tokat Province
+Sulusaray;39.994;36.084;40
+#TR;Tunceli
+Sütlüce;39.162;39.544;0
+#TR;Şanlıurfa
+Sugeldi;36.814;39.043;7
+Şuayıpşehri;36.868;39.378;6
+#TR;Şırnak
+Sulak;37.414;41.962;14
+Sulak;37.295;42.134;14
+#UA;Cherkasy
+Subotiv;49.093;32.547;6
+#UA;Chernihiv Oblast
+Sukhopolova;50.632;32.380;0
+#UA;Chernivtsi
+Sukhoverkhiv;48.462;25.754;19
+Sucheveny;48.056;25.840;17
+#UA;Crimea
+Suvorovskoye;45.252;33.372;32
+Suvorove;46.088;33.688;14
+Susanino;45.499;33.699;8
+Suvorovo;44.734;33.628;6
+#UA;Dnipropetrovsk
+Sursko-Lytovske;48.338;34.937;43
+Sursko-Mykhaylivka;48.274;34.727;26
+Sukhanivka;48.533;33.774;8
+#UA;Donetsk
+Sukhanivka;48.818;37.550;13
+#UA;Khmelnytskyi
+Suslivtsi;49.438;27.649;7
+Sudylkiv;50.168;27.129;0
+#UA;Kirovohrad
+Subottsi;48.655;32.520;31
+Sukhyi Tashlyk;48.230;30.684;10
+#UA;Lviv
+Sudova Vyshnia;49.787;23.374;65
+Sukhovolya;49.824;23.838;36
+#UA;Mykolaiv
+Sukhyi Yelanets;47.370;31.987;10
+Sukha Balka;47.508;31.008;8
+Suvore;46.872;32.690;7
+#UA;Odesa
+Sukhyi Lyman;46.392;30.646;13
+Sukholuzhzhia;46.217;30.264;11
+#UA;Poltava
+Suprunivka;49.578;34.440;40
+Kustolovo-Sukhodilka;49.381;34.733;15
+Sudiivka;49.501;34.422;12
+Sukhorabivka;49.487;33.830;10
+Sushky;49.108;33.930;7
+#UA;Vinnytsia
+Sutysky;49.039;28.420;60
+#UA;Volyn
+Sudche;51.735;25.585;11
+#UA;Zakarpattia
+Sukha;48.432;23.301;19
+Suskovo;48.542;22.915;15
+#US;Alabama
+Sumiton;33.756;-87.050;24
+Sulligent;33.902;-88.134;18
+Summerdale;30.488;-87.700;11
+Susan Moore;34.084;-86.428;8
+#US;Alaska
+Sutton-Alpine;61.710;-148.894;14
+Susitna North;62.161;-149.851;13
+#US;Arizona
+Sun Lakes;33.211;-111.875;140
+Summit;32.067;-110.951;54
+Superior;33.294;-111.096;29
+Sun Valley;34.254;-111.261;18
+#US;Arkansas
+Sulphur Springs;34.181;-92.123;11
+Summit;36.252;-92.691;6
+Subiaco;35.293;-93.635;6
+Sulphur Springs;36.483;-94.459;5
+#US;California
+Sun City;33.709;-117.197;196
+Sunland;34.267;-118.302;153
+Sun Village;34.560;-117.957;116
+Sunnyslope;34.012;-117.433;52
+Sunnyside;36.731;-119.695;42
+Sutter;39.160;-121.753;29
+Sutter Creek;38.393;-120.802;25
+Sunnyside-Tahoe City;39.150;-120.161;16
+Summerland;34.421;-119.597;14
+Santa Susana;34.257;-118.669;10
+Sunset Beach;33.716;-118.069;10
+Sunol;37.594;-121.889;9
+Sultana;36.546;-119.340;8
+#US;Colorado
+Superior;39.953;-105.169;130
+Hot Sulphur Springs;40.073;-106.103;7
+#US;Connecticut
+Suffield Depot;41.981;-72.650;13
+#US;Florida
+Sugarmill Woods;28.732;-82.506;83
+Surfside;25.878;-80.126;60
+Suncoast Estates;26.712;-81.869;44
+Sunshine Ranches;26.046;-80.329;19
+#US;Georgia
+Summerville;34.481;-85.348;45
+Sunnyside;31.239;-82.342;13
+Sunset Village;32.898;-84.404;8
+#US;Hawaii
+Sunset Beach-Pūpūkea;21.662;-158.054;52
+#US;Idaho
+Sun Valley;43.697;-114.352;14
+Sugar City;43.873;-111.748;13
+#US;Illinois
+Summit;41.788;-87.810;114
+Sugar Grove;41.761;-88.444;95
+Sullivan;39.599;-88.608;45
+Sumner;38.717;-87.861;32
+Lake Summerset;42.454;-89.390;20
+Sun River Terrace;41.127;-87.736;5
+#US;Indiana
+Sullivan;39.095;-87.406;42
+Sunman;39.237;-85.095;10
+Summitville;40.339;-85.644;10
+#US;Iowa
+Sumner;42.847;-92.092;20
+Sully;41.578;-92.845;8
+Sutherland;42.974;-95.498;6
+#US;Kansas
+Sublette;37.482;-100.844;14
+#US;Kentucky
+Summersville;37.326;-85.544;6
+#US;Louisiana
+Sunset;30.411;-92.068;30
+Port Sulphur;29.480;-89.694;18
+Supreme;29.859;-90.981;11
+#US;Maine
+Surry;44.496;-68.502;14
+Sullivan;44.520;-68.197;12
+Sumner;44.392;-70.438;9
+#US;Maryland
+Summerfield;38.905;-76.868;109
+#US;Massachusetts
+Suffolk Downs Station;42.390;-70.998;150
+Sutton;42.150;-71.763;92
+Sunderland;42.245;-71.772;38
+#US;Michigan
+Suttons Bay;44.977;-85.651;6
+Sunfield;42.762;-84.993;6
+#US;Minnesota
+Le Sueur;44.461;-93.915;40
+Luella Anderson Subdivision;44.931;-93.204;6
+Sunfish Lake;44.871;-93.099;5
+#US;Mississippi
+Sumrall;31.417;-89.542;17
+Summit;31.284;-90.468;17
+Sunflower;33.543;-90.537;11
+#US;Missouri
+Sunset Hills;38.539;-90.407;85
+Sullivan;38.208;-91.160;71
+Holts Summit;38.640;-92.122;36
+Sugar Creek;39.110;-94.445;33
+Gray Summit;38.490;-90.817;27
+#US;Montana
+Sun Prairie;47.537;-111.481;16
+White Sulphur Springs;46.548;-110.902;9
+Superior;47.192;-114.892;8
+#US;Nebraska
+Superior;40.021;-98.070;19
+Sutton;40.606;-97.859;14
+Sutherland;41.157;-101.126;13
+#US;New Hampshire
+Suncook;43.131;-71.453;54
+Sunapee;43.388;-72.088;33
+Sutton;43.334;-71.951;16
+Sullivan;43.013;-72.221;8
+Surry;43.018;-72.321;7
+Sugar Hill;44.215;-71.800;6
+#US;New Jersey
+Succasunna;40.868;-74.640;92
+Sussex;41.210;-74.608;20
+Surf City;39.662;-74.165;12
+#US;New Mexico
+Fort Sumner;34.472;-104.246;9
+#US;New York
+Sunset Park;40.645;-74.012;1260
+Sunnyside;40.740;-73.935;498
+Suffern;41.115;-74.150;110
+Lake Success;40.771;-73.718;30
+Sunset Bay;42.563;-79.133;7
+#US;North Carolina
+Summerfield;36.209;-79.905;109
+Sunset Beach;33.881;-78.512;38
+Surf City;34.427;-77.546;22
+#US;North Dakota
+Surrey;48.236;-101.133;14
+#US;Ohio
+Sunbury;40.243;-82.859;51
+Summerside;39.119;-84.289;51
+Sugarcreek;40.503;-81.641;22
+Sugarcreek Police Dept;40.503;-81.642;22
+#US;Oklahoma
+Sulphur;34.508;-96.968;51
+#US;Oregon
+Sutherlin;43.390;-123.313;79
+Sublimity;44.830;-122.795;29
+Sunriver;43.884;-121.439;14
+#US;Pennsylvania
+Sunbury;40.863;-76.794;97
+Sugarcreek;41.421;-79.881;51
+Clarks Summit;41.489;-75.709;50
+Summit Hill;40.825;-75.871;30
+Sun Valley;40.982;-75.466;24
+Sun Valley;41.011;-75.470;24
+Susquehanna Trails;39.759;-76.368;23
+Susquehanna;41.943;-75.600;18
+Sunrise Lake;41.310;-74.967;14
+Sugar Notch;41.197;-75.928;10
+Blue Ridge Summit;39.724;-77.471;9
+Sugar Grove;41.983;-79.339;6
+Sutersville;40.236;-79.799;6
+Summerville;41.116;-79.187;5
+#US;South Carolina
+Surfside Beach;33.606;-78.973;43
+South Sumter;33.881;-80.345;24
+Sullivans Island;32.763;-79.837;18
+East Sumter;33.925;-80.296;13
+Summerton;33.608;-80.351;10
+#US;South Dakota
+Summerset;44.190;-103.344;22
+#US;Tennessee
+Surgoinsville;36.471;-82.852;18
+Summertown;35.435;-87.313;9
+Sunbright;36.243;-84.670;5
+#US;Texas
+Sunnyvale;32.797;-96.561;60
+Sullivan City;26.278;-98.564;42
+Sunray;36.017;-101.825;19
+Sundown;33.456;-102.489;14
+New Summerfield;31.981;-95.094;11
+Sudan;34.068;-102.524;9
+Sunset Valley;30.226;-97.804;7
+Sunrise Beach Village;30.600;-98.410;7
+Surfside Beach;28.944;-95.289;5
+#US;Utah
+Summit Park;40.746;-111.612;78
+Sunset;41.136;-112.031;52
+Silver Summit;40.741;-111.488;36
+#US;Virginia
+Sugarland Run;39.038;-77.375;118
+Sugar Grove;36.776;-81.412;8
+Sussex;36.915;-77.279;3
+Surry;37.138;-76.835;2
+#US;Washington
+Sumner;47.203;-122.240;97
+Summit;47.162;-122.357;80
+Summit View;47.136;-122.352;72
+Sudden Valley;48.723;-122.347;64
+Sultan;47.863;-121.817;48
+Suquamish;47.731;-122.552;41
+Sunnyslope;47.473;-120.337;33
+Sumas;49.000;-122.265;14
+Summitview;46.597;-120.642;10
+#US;West Virginia
+Summersville;38.281;-80.853;35
+White Sulphur Springs;37.797;-80.298;24
+Sutton;38.665;-80.710;10
+#US;Wisconsin
+Suamico;44.632;-88.039;122
+Sussex;43.134;-88.222;108
+Sullivan;43.013;-88.588;7
+Superior Village;46.657;-92.104;6
+Suring;44.999;-88.372;5
+#US;Wyoming
+Sundance;44.406;-104.376;13
+#UY;Canelones
+Joaquín Suárez;-34.735;-56.035;66
+#UZ;Tashkent Region
+Sŭqoq;41.249;69.797;10
+#VN;Ho Chi Minh City (HCMC)
+Suối Nghệ;10.592;107.216;119
+#VN;Thanh Hóa Province
+Bến Sung;19.631;105.578;0
+#YE;Abyan Governorate
+Sūq Sibāḩ;13.814;45.392;0
+#YE;Al Hudaydah
+As Sukhnah;14.794;43.436;0
+#YE;Al Mahrah Governorate
+Shiḩan as Suflá;17.770;52.489;0
+#YE;Dhamār
+Sūq ar Rubū‘;14.512;44.015;0
+#YE;Laḩij
+As Suwaydā;13.787;45.230;0
+#YE;Ma’rib
+Sūq Şirwāḩ;15.449;45.019;0
+#YE;Muhafazat Hadramaout
+Suḩayl Shibām;15.914;48.639;6
+#YE;Omran
+Şuwayr;16.182;43.610;0
+As Sūdah;15.959;43.781;0
+#YE;Şa‘dah
+Sūq al Khamīs;17.181;43.288;0
+#YE;Ḩajjah
+Sūq Shamar;15.885;43.368;0
+#ZA;KwaZulu-Natal
+Sundumbili;-29.134;31.398;125
+#ZA;North West
+Sun Village;-25.359;27.103;16
+Sun City;-25.340;27.097;16
+#ZA;Western Cape
+Suurbraak;-34.004;20.654;27
+Sunset Beach;-33.854;18.492;20
+
+sube;Sumbe;AO
+sun bei;Sumbe;AO
+sunbe;Sumbe;AO
+sumgait;Sumgayit;AZ
+sumgajyt;Sumgayit;AZ
+sumgay t;Sumgayit;AZ
+sumgjajet;Sumgayit;AZ
+sumgojit;Sumgayit;AZ
+sumqayit;Sumgayit;AZ
+sumqayyt;Sumgayit;AZ
+sumqay t;Sumgayit;AZ
+sumqoyit;Sumgayit;AZ
+sumaga ita;Sumgayit;AZ
+sumugaito;Sumgayit;AZ
+sutoria;Nagar Naluākot;BD
+sutria;Nagar Naluākot;BD
+sutariya;Nagar Naluākot;BD
+suofeje;Sofia;BG
+suo fei ya;Sofia;BG
+sukre;Sucre;BO
+sukri;Sucre;BO
+sukro;Sucre;BO
+su ke lei;Sucre;BO
+su ker;Sucre;BO
+sukare;Sucre;BO
+sukeule;Sucre;BO
+sukure;Sucre;BO
+susano;Suzano;BR
+suzanu;Suzano;BR
+su zha nuo;Suzano;BR
+sujano;Suzano;BR
+su ma lei;Sumaré;BR
+suo luo ka ba;Sorocaba;BR
+suri;Surrey;CA
+surrej;Surrey;CA
+su li;Surrey;CA
+su la sie;Zürich;CH
+suerix;Zürich;CH
+surix;Zürich;CH
+su li shi;Zürich;CH
+su rik;Zürich;CH
+suricc;Zürich;CH
+su chou;Jiuquan;CN
+suchow;Jiuquan;CN
+suchzhou;Jiuquan;CN
+suzhou;Jiuquan;CN
+su zhou;Jiuquan;CN
+su fu;Kashgar;CN
+suchow;Yibin;CN
+suifu;Yibin;CN
+suchow;Tongshan;CN
+sukhuj;Xuhui;CN
+suan chehn;Xuancheng;CN
+suancheng;Xuancheng;CN
+su hsien;Suzhou;CN
+suchow;Suzhou;CN
+suchzhou;Suzhou;CN
+suxian;Suzhou;CN
+su zhou shi;Suzhou;CN
+su ch eng chen;Suqian;CN
+su ch ien;Suqian;CN
+sucjan;Suqian;CN
+sutsien;Suqian;CN
+su qian shi;Suqian;CN
+suej cou;Suizhou;CN
+suejdzou;Suizhou;CN
+sui chiu chhi;Suizhou;CN
+sui ciu;Suizhou;CN
+sui hsien;Suizhou;CN
+suichow;Suizhou;CN
+suixian;Suizhou;CN
+sujchzhou;Suizhou;CN
+sui zhou;Suizhou;CN
+sui ch eng chen;Suicheng;CN
+sui ning ch eng;Suicheng;CN
+sui ning hsien;Suicheng;CN
+suining;Suicheng;CN
+sujchehn;Suicheng;CN
+suej ning;Suining;CN
+sui leng chhi;Suining;CN
+sui nen su;Suining;CN
+sui ning hsien;Suining;CN
+sujnin;Suining;CN
+suynin;Suining;CN
+sui ning;Suining;CN
+sunchiang;Songjiang;CN
+sunczjan;Songjiang;CN
+sung chiang;Songjiang;CN
+sungkiang;Songjiang;CN
+sunkiang;Songjiang;CN
+sunhohsien;Sanhe;CN
+sunwui;Jiangmen;CN
+sui hsi shih;Huaibei;CN
+sui ting;Dazhou;CN
+suting;Dazhou;CN
+suydin;Dazhou;CN
+su chou;Suzhou;CN
+su chu su;Suzhou;CN
+su ciu;Suzhou;CN
+su cou;Suzhou;CN
+suchjou;Suzhou;CN
+suchzhou;Suzhou;CN
+sudzhou;Suzhou;CN
+sudzou;Suzhou;CN
+sugouo;Suzhou;CN
+sutsjou;Suzhou;CN
+su cow;Suzhou;CN
+su zhou;Suzhou;CN
+sujho u;Suzhou;CN
+suzu;Suzhou;CN
+suan khua;Xuanhua;CN
+suanhwa;Xuanhua;CN
+suej chua;Suihua;CN
+suejkhua;Suihua;CN
+sui hoa chhi;Suihua;CN
+sui hua chen;Suihua;CN
+sui hua hsien;Suihua;CN
+sui hwa;Suihua;CN
+sujkhua;Suihua;CN
+sui hua;Suihua;CN
+su peng chhi;Siping;CN
+supin;Siping;CN
+suang ja san;Shuangyashan;CN
+suiyuan;Hohhot;CN
+suhag;Sohag;EG
+suhaj;Sohag;EG
+suwhaj;Sohag;EG
+suo ha jie;Sohag;EG
+suais;Suez;EG
+suec;Suez;EG
+suehc;Suez;EG
+sues;Suez;EG
+sueveys;Suez;EG
+suvajs;Suez;EG
+suveys;Suez;EG
+su yi shi;Suez;EG
+su ejha;Suez;EG
+suejeu;Suez;EG
+suetsi;Suez;EG
+sutorasuburu;Strasbourg;FR
+suindon;Swindon;GB
+suindun;Swindon;GB
+suuindon;Swindon;GB
+suonsi;Swansea;GB
+suonzi;Swansea;GB
+suuaeonji;Swansea;GB
+suuonji;Swansea;GB
+suthtun on defnum;Plymouth;GB
+su tun on defnum;Plymouth;GB
+surakarte;Surakarta;ID
+sulakaleuta;Surakarta;ID
+suo luo;Surakarta;ID
+surakaruta;Surakarta;ID
+surabaia;Surabaya;ID
+surabaja;Surabaya;ID
+surabajo;Surabaya;ID
+sulabaya;Surabaya;ID
+sura ba ya;Surabaya;ID
+su jia wu mei;Sukabumi;ID
+sumaran;Semarang;ID
+sunda kelapa;Jakarta;ID
+sundapura;Jakarta;ID
+sukarnapura;Jayapura;ID
+sukarnopura;Jayapura;ID
+su la te;Surat;IN
+suryanagar;Srinagar;IN
+sueleymaniye;Sulaymaniyah;IQ
+sulaimaniya;Sulaymaniyah;IQ
+sulaimaniyya;Sulaymaniyah;IQ
+sulaymaniyya;Sulaymaniyah;IQ
+suleimania;Sulaymaniyah;IQ
+suleimaniya;Sulaymaniyah;IQ
+sulejmanie;Sulaymaniyah;IQ
+sulejmanija;Sulaymaniyah;IQ
+suleymania;Sulaymaniyah;IQ
+suleymaniye;Sulaymaniyah;IQ
+sultanabad;Arāk;IR
+sultan abad;Arāk;IR
+suo ze;Tokorozawa;JP
+suika;Suita;JP
+sujta;Suita;JP
+suxi ta;Suita;JP
+suku ba;Tsukuba;JP
+sudokch on;Tŏkch’ŏn;KP
+sunchon;Sunch’ŏn;KP
+suigen;Suwon;KR
+suvon;Suwon;KR
+su oyana;Suwon;KR
+suwxn;Suwon;KR
+sunch on;Suncheon;KR
+sunchkhon;Suncheon;KR
+sunchun;Suncheon;KR
+suhuhyon;Paju;KR
+suyuhyon;Paju;KR
+subgoli;Zliten;LY
+sukopie;Skopje;MK
+sungai ujong;Seremban;MY
+surenban;Seremban;MY
+sungai bulokh;Sungai Buloh;MY
+sungai buluh;Sungai Buloh;MY
+sungai patani;Sungai Petani;MY
+sungaj petani;Sungai Petani;MY
+sungei patani;Sungai Petani;MY
+subang;Kampung Baru Subang;MY
+subang dzhaja;Subang Jaya;MY
+subangjaya;Subang Jaya;MY
+sunway;Bandar Sunway;MY
+suo ke tuo;Sokoto;NG
+surco;Santiago de Surco;PE
+sukur;Sukkur;PK
+su ku er;Sukkur;PK
+sukuleu;Sukkur;PK
+suikutifukaru;Syktyvkar;RU
+sukh tuf khar;Syktyvkar;RU
+suteruritamaku;Sterlitamak;RU
+sutavuropori;Stavropol;RU
+suo qi;Sochi;RU
+sumorensuku;Smolensk;RU
+suuri novgorodi;Velikiy Novgorod;RU
+supaskar;Cheboksary;RU
+surqut;Surgut;RU
+su er gu te;Surgut;RU
+suleuguteu;Surgut;RU
+suruguto;Surgut;RU
+sultanakh;Sulţānah;SA
+sudanhavenurbo;Port Sudan;SD
+su dan gang;Port Sudan;SD
+sutokkuhorumu;Stockholm;SE
+suo ya pan ge;Soyapango;SV
+susa;Sousse;TN
+suss;Sousse;TN
+su sai;Sousse;TN
+suseu;Sousse;TN
+susi;Sousse;TN
+susu;Sousse;TN
+sufakkusu;Sfax;TN
+suivuasu;Sivas;TR
+sultanbejlij;Sultanbeyli;TR
+sumbauanga;Sumbawanga;TZ
+sumbavanga;Sumbawanga;TZ
+sumba oyanga;Sumbawanga;TZ
+sumbawang ga;Sumbawanga;TZ
+sunbawanga;Sumbawanga;TZ
+sumad;Sumy;UA
+sumae;Sumy;UA
+sumai;Sumy;UA
+sumi;Sumy;UA
+sumo;Sumy;UA
+su mei;Sumy;UA
+sumui;Sumy;UA
+suume;Sumy;UA
+sukottsuderu;Scottsdale;US
+sutokkuton;Stockton;US
+supoken;Spokane;US
+sun fa su;Huế;VN
+suo wei tuo;Soweto;ZA
+suo lu wei qi;Solwezi;ZM

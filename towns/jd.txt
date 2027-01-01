@@ -1,0 +1,5 @@
+#LB;Mount Lebanon
+Jdaidet el Matn;33.891;35.566;0
+#RO;Timiș County
+Jdioara;45.621;22.107;6
+

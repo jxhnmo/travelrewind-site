@@ -1,0 +1,57 @@
+#BR;Rio Grande do Norte
+Ielmo Marinho;-5.824;-35.553;116
+#BR;São Paulo
+Iepê;-22.661;-51.076;76
+#GR;Central Macedonia
+Ierissós;40.397;23.875;33
+#GR;Crete
+Ierápetra;35.012;25.742;124
+#IT;Abruzzo
+Castel di Ieri;42.114;13.742;3
+#IT;Veneto
+Iesolo;45.533;12.645;79
+#JP;Okinawa
+Ie;26.710;127.809;42
+#LV;Bauska Municipality
+Iecava;56.598;24.208;40
+#RO;Arad County
+Iermata Neagră;46.638;21.499;7
+#RO;Botoșani County
+Iezer;47.983;26.333;5
+#RO;Cluj County
+Valea Ierii;46.650;23.350;10
+Cacova Ierii;46.544;23.475;6
+#RO;Călărași County
+Iezeru;44.286;27.624;11
+#RO;Dâmbovița County
+Iedera de Jos;45.033;25.633;39
+Iedera de Sus;45.042;25.631;13
+#RO;Giurgiu County
+Iepureşti;44.258;25.882;23
+#RO;Gorj County
+Iezureni;45.088;23.323;5
+#RO;Iași County
+Iepureni;47.300;27.435;7
+#RO;Maramureş
+Ieud;47.678;24.234;41
+#RO;Mureș County
+Iernut;46.450;24.250;93
+Iernuțeni;46.764;24.719;14
+#RO;Satu Mare County
+Iegheriște;47.658;23.263;6
+#RO;Timiș County
+Iecea Mare;45.851;20.893;23
+Iecea Mică;45.821;20.923;11
+
+ierevan;Yerevan;AM
+ieng dai;Yantai;CN
+iebous;Jerusalem;IL
+iebus;Jerusalem;IL
+ierosolyma;Jerusalem;IL
+ierousalem;Jerusalem;IL
+ierousalimu;Jerusalem;IL
+ierusalem;Jerusalem;IL
+ierusalim;Jerusalem;IL
+iezdi;Yazd;IR
+ienagoa;Yenagoa;NG
+iedda;Jeddah;SA

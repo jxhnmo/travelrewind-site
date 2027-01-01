@@ -1,0 +1,20 @@
+#MT;Gozo
+Għajnsielem;36.026;14.286;29
+Għarb;36.060;14.209;13
+Għasri;36.058;14.226;6
+#MT;Southern
+Għaxaq;35.849;14.517;49
+#PR;Cayey
+G. L. Garcia;18.127;-66.104;18
+
+g nc;Ganja;AZ
+g nt;Gent;BE
+g rnata;Granada;ES
+g ymh;Jimma;ET
+g qrth;Jakarta;ID
+g janpur;Gyānpur;IN
+g groznyj;Grozny;RU
+g wbyyl;Al Jubayl;SA
+g oteborg;Gothenburg;SE
+g teborg;Gothenburg;SE
+g wbh;Juba;SS

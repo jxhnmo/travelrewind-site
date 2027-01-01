@@ -1,0 +1,99 @@
+#AO;Benguela
+Iambala;-13.366;14.503;0
+#BR;Goiás
+Iaciara;-14.096;-46.632;141
+#BR;Minas Gerais
+Iapu;-19.437;-42.218;120
+#BR;São Paulo
+Iacanga;-21.890;-49.025;104
+Iaras;-22.871;-49.163;80
+Iacri;-21.858;-50.689;61
+#GR;East Macedonia and Thrace
+Íasmos;41.127;25.186;26
+#GR;South Aegean
+Ialysós;36.414;28.155;127
+#IN;Madhya Pradesh
+Iāwar;23.009;76.501;82
+#IT;Campania
+Iannassi-Bosco Perrotta;41.091;14.834;9
+#IT;Friuli Venezia Giulia
+Ialmicco;45.913;13.346;12
+#IT;Lazio
+Madonna delle Grazie Iacp;41.733;13.152;7
+#MD;Cantemir
+Iargara;46.425;28.427;56
+#MD;Ialoveni
+Ialoveni;46.944;28.782;149
+#PG;Southern Highlands Province
+Ialibu;-6.282;143.994;69
+#RO;Alba County
+Avram Iancu;46.383;22.783;18
+#RO;Arad County
+Avram Iancu;46.352;22.454;6
+#RO;Arges
+Valea Iaşului;45.183;24.717;28
+#RO;Bihor County
+Ianoșda;46.838;21.808;11
+Avram Iancu;46.669;21.524;0
+#RO;Botoșani County
+Iacobeni;47.861;26.913;11
+#RO;Brăila County
+Ianca;45.133;27.450;112
+#RO;Caraș-Severin County
+Iablaniţa;44.950;22.314;26
+Iaz;45.465;22.234;7
+#RO;Cluj County
+Iara;46.550;23.517;47
+Iacobeni;46.670;24.029;8
+#RO;Dâmbovița County
+Iazu;44.718;25.831;22
+#RO;Gorj County
+Iași-Gorj;44.993;23.248;9
+#RO;Ialomița County
+Gura Ialomiței;44.716;27.753;14
+Iazu;44.731;27.421;13
+#RO;Iași County
+Iazu Nou;47.483;27.209;12
+#RO;Maramureş
+Iapa;47.925;23.825;16
+Iadăra;47.479;23.399;11
+#RO;Mehedinți County
+Iablanița;44.465;22.989;5
+#RO;Olt
+Iancu Jianu;44.500;24.033;44
+Ianca;43.783;24.183;43
+#RO;Prahova
+Iazu;45.081;26.020;6
+#RO;Sibiu County
+Iacobeni;46.050;24.717;26
+#RO;Suceava
+Iacobeni;47.433;25.317;38
+Iaslovăț;47.759;25.977;33
+Iacobești;47.766;26.085;6
+#RO;Sălaj County
+Iaz;47.119;22.688;7
+#RO;Timiș County
+Ianova;45.839;21.420;8
+#RO;Tulcea County
+Iazurile;45.022;28.943;11
+#RO;Vaslui County
+Iana;46.383;27.550;39
+#VN;Gia Lai
+Ia Pa;13.534;108.455;0
+Ia Kha;13.962;107.845;0
+
+iaunde;Yaoundé;CM
+ian tai chhi;Yantai;CN
+iacarta;Jakarta;ID
+ia lo sak leng;Jerusalem;IL
+ia lo sat leng;Jerusalem;IL
+iarusaileim;Jerusalem;IL
+iaipura;Jaipur;IN
+iakosuka;Yokosuka;JP
+iangoni;Yangon;MM
+iassium;Iaşi;RO
+iaroslavia;Yaroslavl;RU
+iaroslavl;Yaroslavl;RU
+iakoutsk;Yakutsk;RU
+iacsoniapolis;Jacksonville;US
+iacsonvilla;Jacksonville;US

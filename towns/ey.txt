@@ -1,0 +1,92 @@
+#AU;Victoria
+Eynesbury;-37.800;144.575;26
+#BE;Wallonia
+Eynatten;50.692;6.084;38
+#CA;Ontario
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde;45.200;-78.417;72
+#CH;Vaud
+Eysins;46.382;6.207;8
+#DE;Lower Saxony
+Eystrup;52.779;9.213;34
+Eydelstedt;52.692;8.547;19
+Eyendorf;53.204;10.156;12
+#FO;Eysturoy
+Eystur;62.209;-6.752;0
+#FR;Auvergne-Rhône-Alpes
+Eybens;45.148;5.750;102
+Saint-Nazaire-les-Eymes;45.249;5.853;25
+Eyzin-Pinet;45.474;4.998;21
+Saint-Pierre-Eynac;45.047;4.034;9
+Les Ollières-sur-Eyrieux;44.804;4.614;8
+Eymeux;45.077;5.179;6
+Saint-Maurice-sur-Eygues;44.300;5.011;6
+Saint-Fortunat-sur-Eyrieux;44.830;4.676;6
+#FR;New Aquitaine
+Eymet;44.667;0.399;27
+Eymoutiers;45.739;1.742;22
+Eyvigues-et-Eybènes;44.933;1.350;12
+Salignac-Eyvigues;44.975;1.324;11
+Eyjeaux;45.777;1.392;9
+Les Eyzies-de-Tayac-Sireuil;44.936;1.013;9
+Eygurande;45.661;2.452;8
+Eyliac;45.162;0.856;7
+Eyrans;45.189;-0.617;6
+Eysus;43.139;-0.588;6
+Eyzerac;45.389;0.921;5
+Eyrein;45.335;1.944;5
+Eyburie;45.460;1.636;5
+#FR;Occitanie
+Eycheil;42.969;1.163;5
+#FR;Provence-Alpes-Côte d'Azur
+Eyguières;43.695;5.031;65
+Eyragues;43.841;4.842;41
+Eygalières;43.761;4.950;19
+#GB;England
+Eynsham;51.781;-1.375;46
+Eye;52.608;-0.192;29
+Eynsford;51.368;0.211;28
+Eye;52.321;1.146;22
+Eythorne;51.197;1.266;15
+Eyam;53.286;-1.678;10
+Eyton upon the Weald Moors;52.733;-2.517;0
+Eyton;52.250;-2.750;0
+#GB;Scotland
+Eyemouth;55.871;-2.090;36
+#IL;Central District
+Eyal;32.212;34.980;5
+#IN;Kerala
+Eyyāl;10.655;76.117;67
+#IR;East Azerbaijan
+‘Eyn od Dīn;37.784;46.906;24
+Eyvaq;37.866;47.138;12
+#IS;South
+Eyrarbakki;63.863;-21.149;5
+#MV;Baa Atholhu
+Eydhafushi;5.103;73.071;28
+#MX;Veracruz
+El Salto de Eyipantla;18.390;-95.203;40
+Eytepéquez;19.940;-97.235;9
+#NG;Akwa Ibom State
+Eyofin;4.752;8.231;0
+#NZ;Canterbury
+West Eyreton;-43.350;172.383;16
+#TM;Ahal
+Täze eýýam;38.172;58.047;52
+#TR;Adıyaman Province
+Eyerli;37.633;37.733;6
+#TR;Antalya
+Eymir;36.668;29.895;6
+#TR;Ağrı
+Selahaddini Eyyubi;39.233;42.868;32
+#TR;Giresun
+Eynesil;41.064;39.143;131
+#TR;Gümüşhane Province
+Eymür;40.849;38.872;6
+#TR;Mardin
+Eymirli;37.170;40.686;10
+#TR;Yozgat
+Eymir;40.019;35.208;0
+#US;Minnesota
+Eyota;43.988;-92.228;20
+
+eyndhoven;Eindhoven;NL

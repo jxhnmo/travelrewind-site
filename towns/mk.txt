@@ -1,0 +1,20 @@
+#AM;Ararat
+Mkhchyan;40.022;44.492;50
+#NG;Akwa Ibom State
+Mkpat Enin;4.735;7.749;0
+#TZ;Zanzibar North
+Mkokotoni;-5.875;39.255;26
+#ZA;Eastern Cape
+Mkukwini;-31.971;27.434;20
+#ZA;KwaZulu-Natal
+Mkuze;-27.616;32.039;0
+
+mkoa wa bandundu;Bandundu Province;CD
+mknas;Meknes;MA
+mkaw;Macau;MO
+mkzykw;Mexico City;MX
+mkhykaly;Mexicali;MX
+mksykaly;Mexicali;MX
+mkt almkrmt;Makkah;SA
+mkoa wa morogoro;Morogoro;TZ
+mkla;Mukalla;YE

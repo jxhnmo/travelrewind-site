@@ -1,0 +1,40 @@
+#BO;Potosí Department
+Uyuni;-20.460;-66.825;103
+#MN;Hovd
+Üyönch;46.050;92.017;0
+#MN;Ömnögovĭ
+Üydzen;44.082;106.870;0
+#PH;Autonomous Region in Muslim Mindanao
+Uyaan;7.863;124.041;26
+#PH;Cagayan Valley
+Uyugan;20.350;121.938;14
+#PH;Ilocos
+Uyong;16.050;120.121;27
+#RU;Altai
+Verkh-Uymon;50.213;85.739;6
+Verkhniy Uymon;50.213;85.739;6
+#RU;Arkhangelskaya
+Uyemskiy;64.474;40.852;36
+#RU;Chelyabinsk
+Uyskoye;54.377;60.005;77
+#RU;Krasnoyarsk Krai
+Uyar;55.815;94.327;132
+#SA;Riyadh Region
+Al ‘Uyaynah;24.907;46.385;86
+#SY;Hama
+Wādī al ‘Uyūn;35.001;36.187;0
+#TR;Amasya
+Uygur;40.560;36.001;8
+#TR;Denizli
+Uyanık;37.951;28.985;5
+#TR;Şanlıurfa
+Uysallı;36.951;38.382;8
+#UA;Crimea
+Uyutnoye;45.198;33.298;47
+#VN;Cao Bằng Province
+Thị Trấn Quảng Uyên;22.695;106.442;0
+#VN;Lai Châu Province
+Than Uyên;21.959;103.880;55
+
+uy hai;Weihai;CN
+uyun qara;Rishon LeTsiyyon;IL

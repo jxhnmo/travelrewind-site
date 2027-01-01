@@ -1,0 +1,20 @@
+#MT;Eastern
+L-Iklin;35.904;14.454;34
+
+l hasa;Lhasa;CN
+l avana;Havana;CU
+l hospitalet;L'Hospitalet de Llobregat;ES
+l eixample;Eixample;ES
+l b nagar;Lal Bahadur Nagar;IN
+l kuet;Al-Kut;IQ
+l kut;Al-Kut;IQ
+l ahmadi;Al Aḩmadī;KW
+l akhmadi;Al Aḩmadī;KW
+l khums;Al Khums;LY
+l aia;The Hague;NL
+l cuebeyl;Al Jubayl;SA
+l cubeyl;Al Jubayl;SA
+l viv;Lviv;UA
+l vou;Lviv;UA
+l vov;Lviv;UA
+l wif;Lviv;UA

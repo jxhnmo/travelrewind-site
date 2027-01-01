@@ -1,0 +1,3 @@
+#RU;Omsk Oblast
+Vkhodnoy;54.952;73.171;78
+

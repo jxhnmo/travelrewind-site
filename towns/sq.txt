@@ -1,0 +1,62 @@
+#AL;Berat County
+Sqepur;40.784;19.819;6
+#AU;Victoria
+Golden Square;-36.773;144.253;87
+#CA;New Brunswick
+Queen Square;45.956;-66.639;10
+#CA;Ontario
+Mile Square;44.237;-76.622;19
+Rural East-Country Squire;43.521;-80.497;15
+#CA;Quebec
+Saint-Michel-du-Squatec;47.882;-68.719;11
+#CA;Saskatchewan
+Centre Square;50.443;-104.608;36
+#CN;Guangdong
+Sports Square;22.724;113.831;50
+#FR;Brittany
+Squiffiec;48.628;-3.154;6
+#GB;England
+Vincent Square;51.493;-0.132;103
+#IT;Apulia
+Squinzano;40.435;18.041;145
+#IT;Calabria
+Squillace;38.781;16.512;16
+Squillace Lido;38.778;16.570;13
+#US;California
+Vermont Square;34.002;-118.299;476
+Squirrel Mountain Valley;35.623;-118.410;5
+#US;Florida
+Beacon Square;28.209;-82.755;72
+#US;Illinois
+Logan Square;41.923;-87.699;737
+Lincoln Square;41.976;-87.689;408
+Frankfort Square;41.519;-87.803;93
+#US;Indiana
+Country Squire Lakes;39.035;-85.699;36
+#US;Maryland
+Franklin Square;39.290;-76.643;24
+Johnston Square;39.303;-76.606;20
+Union Square;39.287;-76.642;10
+#US;Massachusetts
+Union Square;42.380;-71.097;145
+Kendall Square;42.365;-71.086;99
+West Cambridge/Harvard Square;42.372;-71.119;80
+West Somerville/Davis Square;42.396;-71.123;64
+Watertown Square;42.365;-71.185;53
+#US;New Jersey
+Hamilton Square;40.227;-74.653;128
+#US;New York
+Times Square;40.756;-73.986;177
+New Square;41.140;-74.029;81
+Central Square;43.287;-76.146;18
+#US;North Carolina
+Rich Square;36.274;-77.284;9
+#US;Pennsylvania
+Washington Square;39.950;-75.162;134
+Logan Square;39.956;-75.171;112
+Kennett Square;39.847;-75.712;62
+Milford Square;40.437;-75.399;9
+
+sqwpyh;Skopje;MK
+sqwtsdyyl;Scottsdale;US
+sqrmntw;Sacramento;US

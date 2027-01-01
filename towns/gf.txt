@@ -1,0 +1,7 @@
+#AT;Burgenland
+Gfangen;47.382;16.101;58
+#AT;Lower Austria
+Gföhl;48.517;15.483;24
+#CH;Zurich
+Dübendorf / Gfenn;47.393;8.647;7
+

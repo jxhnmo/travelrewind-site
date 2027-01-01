@@ -1,0 +1,10 @@
+#ER;Debub
+Dbarwa;15.097;38.833;49
+
+dbyy;Dubai;AE
+dbrsn;Debrecen;HU
+dbrtsn;Debrecen;HU
+dbrzn;Debrecen;HU
+dbln;Dublin;IE
+dblyn;Dublin;IE
+dbarabhana;Darbhanga;IN

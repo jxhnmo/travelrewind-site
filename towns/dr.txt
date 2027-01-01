@@ -1,0 +1,776 @@
+#AL;Berat County
+Drenovicë;40.792;19.768;19
+Drizë;40.840;19.948;6
+Drobonik;40.679;19.957;5
+#AL;Fier County
+Drenovë;40.601;19.701;0
+#AL;Korçë County
+Drenovë;40.583;20.792;0
+#AM;Gegharkunik
+Drakhtik;40.565;45.237;9
+#AR;Salta
+Dragones;-23.249;-63.339;23
+#AT;Burgenland
+Drassburg;47.746;16.487;13
+Drassmarkt;47.517;16.400;10
+#AT;Carinthia
+Spittal an der Drau;46.800;13.500;127
+Feistritz an der Drau;46.702;13.665;16
+Dellach im Drautal;46.737;13.078;7
+Draschen;46.769;14.068;0
+Berg im Drautal;46.749;13.135;0
+#AT;Lower Austria
+Droß;48.464;15.576;10
+Drösing;48.539;16.903;9
+Dreistetten;47.856;16.100;7
+Drasenhofen;48.750;16.650;6
+Drosendorf;48.868;15.621;5
+#AT;Styria
+Sankt Nikolai ob Draßling;46.808;15.661;7
+#AU;New South Wales
+Mount Druitt;-33.767;150.817;167
+Drummoyne;-33.852;151.155;117
+#AU;Northern Territory
+Driver;-12.486;130.975;28
+#AU;Queensland
+Drewvale;-27.648;153.055;45
+Drayton;-27.600;151.901;16
+Draper;-27.353;152.907;7
+#AU;Tasmania
+Dromedary;-42.733;147.167;7
+#AU;Victoria
+Drouin;-38.137;145.858;119
+Dromana;-38.334;144.965;57
+Drysdale;-38.172;144.570;41
+Drumcondra;-38.130;144.354;5
+#AU;Western Australia
+Drummond Cove;-28.674;114.613;14
+#BA;Federation of B&H
+Drežnica;43.529;17.281;39
+Drinovci;43.355;17.325;38
+Drvar;44.374;16.381;37
+#BA;Srpska
+Drinić;44.507;16.467;0
+#BE;Flanders
+Drongen;51.051;3.656;130
+Drogenbos;50.787;4.315;48
+Drieslinter;50.846;5.050;16
+Dranouter;50.766;2.784;7
+#BE;Wallonia
+Warnant-Dreye;50.595;5.226;9
+Driesch;50.676;6.111;7
+#BG;Gabrovo
+Dryanovo;42.979;25.479;83
+#BG;Sofia
+Dragoman;42.922;22.931;38
+#BY;Brest
+Drogichin;52.187;25.160;147
+#BY;Minsk
+Druzhny;53.624;27.898;90
+#BY;Mogilev
+Drybin;54.121;31.090;29
+#BY;Vitebsk
+Druja;55.791;27.451;15
+#CA;Alberta
+Drumheller;51.462;-112.710;84
+Drayton Valley;53.217;-114.985;61
+#CA;New Brunswick
+Drummond;47.035;-67.683;7
+#CA;Newfoundland and Labrador
+Massey Drive;48.933;-57.898;16
+#CA;Ontario
+Dryden;49.783;-92.750;82
+#CI;Bas-Sassandra District
+Grand Dréwin;4.914;-6.149;10
+#CI;Comoé District
+Dramanekro;6.711;-3.619;14
+#CI;Goh-Djiboua
+Drayo;6.259;-6.040;63
+#CI;Montagnes
+Dropleu;7.241;-7.996;25
+Drangouiné;7.454;-7.801;24
+Drongouiné;7.201;-8.086;22
+#CI;Sassandra-Marahoue
+Drékuha;6.458;-6.741;33
+Drikouaïfla;7.427;-6.008;12
+#CI;Vallée du Bandama District
+Drembo;7.715;-5.395;10
+#CI;Woroba
+Drissasso;8.003;-6.801;17
+Drodougou;8.279;-8.131;6
+#CZ;Carlsbad Region
+Drmoul;49.939;12.665;8
+#CZ;Central Bohemia
+Dřísy;50.256;14.644;11
+Družec;50.103;14.045;9
+Dřevčice;50.168;14.628;8
+Drozdov;49.863;13.841;7
+Drahlín;49.732;13.969;5
+#CZ;Liberec Region
+Držkov;50.688;15.303;6
+#CZ;Olomouc Region
+Drahanovice;49.579;17.077;18
+Držovice;49.491;17.134;17
+Dřevohostice;49.426;17.592;14
+Drahany;49.433;16.897;5
+#CZ;Plzeň Region
+Druztová;49.797;13.449;6
+#CZ;South Bohemian Region
+Dřiteň;49.143;14.346;14
+Dražice;49.429;14.590;7
+Drhovle;49.334;14.041;5
+#CZ;South Moravian
+Drnovice;49.276;16.951;24
+Drásov;49.332;16.478;21
+Drnholec;48.857;16.486;17
+Drnovice;49.469;16.542;14
+Dražovice;49.195;16.943;10
+Drysice;49.335;17.058;6
+#CZ;Zlín
+Želechovice nad Dřevnicí;49.217;17.745;19
+#CZ;Ústí nad Labem Region
+Droužkovice;50.431;13.429;6
+#DE;Bavaria
+Drachselsried;49.108;13.012;24
+#DE;Brandenburg
+Drewitz;52.362;13.126;73
+Drebkau;51.654;14.223;63
+Dreetz;52.803;12.460;13
+Drachhausen;51.890;14.316;8
+Drahnsdorf;51.917;13.583;7
+Drehnow;51.867;14.367;6
+#DE;Hesse
+Driedorf;50.633;8.183;52
+#DE;Lower Saxony
+Drochtersen;53.710;9.385;124
+Dransfeld;51.499;9.762;44
+Drage;53.414;10.263;36
+Drakenburg;52.687;9.211;17
+Drangstedt;53.614;8.756;15
+Drentwede;52.744;8.565;10
+Drestedt;53.330;9.757;8
+Driftsethe;53.380;8.620;7
+Drebber;52.652;8.419;0
+#DE;Mecklenburg-Vorpommern
+Dranske;54.631;13.230;15
+Dragun;53.708;11.225;9
+Dreschvitz;54.403;13.294;8
+#DE;North Rhine-Westphalia
+Drolshagen;51.024;7.774;123
+Dreierwalde;52.332;7.503;27
+#DE;Rheinland-Pfalz
+Dreis;49.941;6.818;14
+Dreikirchen;50.433;7.950;10
+Dreisen;49.603;8.011;10
+Dreis-Brück;50.266;6.792;9
+Kapellen-Drusweiler;49.102;8.031;9
+Dreisbach;50.617;7.933;6
+Dreifelden;50.591;7.836;3
+Drees;50.350;7.000;2
+#DE;Saxony
+Drebach;50.676;13.016;26
+#DE;Saxony-Anhalt
+Droyßig;51.042;12.026;19
+Drübeck;51.858;10.718;16
+Droßdorf;51.008;12.121;7
+Drosa;51.816;11.906;6
+Dreileben;52.128;11.332;6
+Drohndorf;51.717;11.531;5
+#DE;Schleswig-Holstein
+Drelsdorf;54.605;9.044;13
+Drage;54.356;9.158;6
+Drage;54.004;9.519;3
+Dreggers;53.886;10.348;1
+#DE;Thuringia
+Drackendorf;50.888;11.631;8
+Drognitz;50.588;11.572;7
+Dröbischau;50.630;11.073;5
+Dreitzsch;50.741;11.797;5
+Drogen;50.917;12.317;2
+#DK;Capital Region
+Dragør;55.593;12.672;124
+Dronningmølle;56.095;12.385;15
+#DK;North Denmark
+Dronninglund;57.160;10.293;38
+#DZ;Batna
+Draa Klalouche;35.792;5.977;50
+#DZ;Medea
+Draâ Esmar;36.274;2.717;75
+#EH;
+Oum Dreyga;24.101;-13.296;31
+#ES;Castille-La Mancha
+Driebes;40.245;-3.042;4
+#ES;Catalonia
+Dreta de l'Eixample;41.396;2.167;437
+#FI;Southwest Finland
+Dragsfjärd;60.067;22.483;33
+#FR;Auvergne-Rhône-Alpes
+Livron-sur-Drôme;44.777;4.842;84
+Loriol-sur-Drôme;44.747;4.817;58
+Champ-sur-Drac;45.069;5.732;35
+Drumettaz;45.661;5.922;21
+Druillat;46.059;5.317;10
+Dracé;46.157;4.765;8
+Draillant;46.304;6.459;6
+#FR;Bourgogne-Franche-Comté
+Dracy-le-Fort;46.797;4.762;13
+La Rivière-Drugeon;46.868;6.218;7
+Dracy-Saint-Loup;47.016;4.343;6
+#FR;Brittany
+Le Drennec;48.534;-4.372;16
+#FR;Centre-Val de Loire
+Dry;47.796;1.713;13
+Droue-sur-Drouette;48.601;1.701;12
+Droué;48.040;1.075;11
+Mézières-en-Drouais;48.724;1.424;11
+Vert-en-Drouais;48.760;1.295;11
+Druye;47.309;0.538;8
+Draché;47.055;0.626;7
+Drevant;46.693;2.525;6
+#FR;Grand Est
+Drusenheim;48.762;7.953;50
+Drulingen;48.868;7.190;16
+#FR;Hauts-de-France
+Dreslincourt;49.528;2.927;44
+Drocourt;50.390;2.924;31
+Dreuil-lès-Amiens;49.915;2.229;15
+Drucat;50.145;1.872;9
+Molliens-Dreuil;49.883;2.017;9
+#FR;New Aquitaine
+Gironde-sur-Dropt;44.583;-0.083;11
+#FR;Normandy
+Drucourt;49.116;0.466;7
+Dragey-Ronthon;48.717;-1.500;6
+#FR;Occitanie
+Drémil-Lafage;43.596;1.601;29
+Saint-Drézéry;43.732;3.978;20
+Druelle;44.360;2.505;18
+#FR;Pays de la Loire
+Drain;47.337;-1.208;18
+Drefféac;47.476;-2.058;15
+#FR;Provence-Alpes-Côte d'Azur
+Drap;43.755;7.322;45
+#GB;England
+West Drayton;51.500;-0.467;144
+Driffield;54.006;-0.445;131
+Market Drayton;52.905;-2.490;118
+Drybrook;51.855;-2.517;16
+Draycott;51.256;-2.751;11
+Parson Drove;52.657;0.024;8
+Droxford;50.961;-1.138;7
+Dry Drayton;52.242;0.018;6
+Drayton Parslow;51.949;-0.780;6
+Drighlington;53.756;-1.664;0
+Stanton Drew;51.367;-2.586;0
+#GB;Northern Ireland
+Dromore;54.414;-6.149;65
+Dromore;54.513;-7.459;56
+Draperstown;54.800;-6.767;17
+#GB;Scotland
+Dreghorn;55.608;-4.622;36
+Drongan;55.435;-4.456;32
+Drumnadrochit;57.334;-4.480;11
+Drumoak;57.080;-2.345;9
+Drymen;56.066;-4.453;8
+#GE;Abkhazia
+Dranda;42.872;41.153;32
+#GR;Attica
+Drapetsóna;37.950;23.623;138
+Drosiá;38.120;23.864;78
+#GR;Central Macedonia
+Drymós;40.781;22.959;37
+Dravískos;40.924;23.871;15
+Drosáto;41.166;22.803;6
+Droseró;40.823;22.248;5
+#GR;Epirus
+Drosochóri;39.628;20.972;8
+#GR;Peloponnese
+Drépanon;37.539;22.893;13
+#GR;Thessaly
+Drakótrypa;39.398;21.599;6
+Droseró;39.510;21.742;5
+#HR;Brod-Posavina
+Dragalić;45.244;17.289;5
+#HR;County of Osijek-Baranja
+Drenje;45.381;18.282;5
+Draž;45.842;18.789;4
+#HR;Karlovac
+Draganići;45.600;15.600;25
+#HR;Koprivnica-Križevci
+Drnje;46.207;16.917;8
+#HR;Međimurje
+Novo Selo na Dravi;46.331;16.433;6
+Draškovec;46.347;16.677;5
+#HR;Požega-Slavonia
+Drenovac;45.223;17.754;5
+#HR;Primorje-Gorski Kotar
+Drenova;45.350;14.430;76
+Dražice;45.391;14.470;21
+Dramalj;45.193;14.669;14
+Supetarska Draga;44.797;14.725;9
+Mošćenička Draga;45.238;14.252;5
+#HR;Split-Dalmatia
+Drum;43.417;17.176;6
+#HR;Varaždin
+Družbinec;46.350;16.225;5
+#HR;Vukovar-Srijem
+Drenovci;44.921;18.912;14
+#HR;Zadar
+Drage;43.889;15.541;9
+#HR;Zagreb
+Drežnik Brezovički;45.722;15.895;7
+Donji Dragonožec;45.662;15.947;6
+#HR;Zagreb County
+Drenje Brdovečko;45.873;15.706;6
+#HR;Šibenik-Knin
+Drniš;43.862;16.156;28
+#HU;Nógrád
+Drégelypalánk;48.047;19.052;13
+#ID;Aceh
+Drien Rampak;4.311;95.958;0
+#ID;Central Java
+Dresi Kulon;-6.711;111.269;0
+Drajak;-6.570;111.033;0
+Druju;-6.746;111.130;0
+Dresen;-6.695;111.284;0
+Dresi Wetan;-6.713;111.276;0
+#ID;East Java
+Drajat;-6.883;112.388;0
+Drudikrajan;-6.977;112.063;0
+#IE;Connacht
+Drumshanbo;54.050;-8.033;9
+Dromahair;54.233;-8.300;8
+Dromod;53.857;-7.919;6
+#IE;Leinster
+Kinsealy-Drinan;53.444;-6.203;58
+Drumcondra;53.371;-6.253;45
+Dromiskin;53.925;-6.403;13
+Drumlish;53.817;-7.767;9
+#IE;Munster
+Drommahane;52.105;-8.691;10
+Dromcollogher;52.340;-8.908;5
+Dromcolliher;52.339;-8.907;5
+#IL;Central District
+Bne Dror;32.262;34.899;13
+#IL;Southern District
+Drijat;31.301;35.076;12
+#IN;Jammu and Kashmir
+Drug Mulla;34.485;74.287;129
+#IN;Maharashtra
+Dr.Iqubalnagar;17.891;73.307;6
+#IT;Calabria
+Drosi;38.426;15.957;8
+Drapia;38.666;15.911;2
+#IT;Campania
+Dragoni;41.276;14.304;21
+Dragonea;40.679;14.711;18
+#IT;Lombardy
+Dresano;45.373;9.358;30
+Drezzo;45.815;8.995;10
+Drizzona;45.142;10.350;4
+#IT;Piedmont
+Druento;45.133;7.575;82
+Dronero;44.465;7.362;55
+Drubiaglio-Grangia;45.096;7.419;20
+Druogno;46.134;8.433;6
+#IT;Sicily
+Troina / Draginai;37.784;14.596;91
+#IT;Trentino-Alto Adige
+Dro;45.961;10.912;25
+Drena;45.969;10.945;4
+#KY;
+Driftwood Village;19.353;-81.246;100
+#KZ;Zhetysu Region
+Druzhba;45.253;82.480;29
+#LT;Alytus
+Druskininkai;54.016;23.987;121
+#LV;Cēsis Municipality
+Drabeši;57.243;25.277;23
+#LV;Riga
+Dreiliņi;56.944;24.243;71
+#MA;Fes-Meknes
+Moulay Driss Zerhoun;34.056;-5.521;127
+#MA;Oriental
+Bni Drar;34.860;-1.990;119
+#MD;Briceni
+Drepcăuţi;48.273;26.728;13
+#MK;Grad Skopje
+Dračevo;41.937;21.522;106
+#MK;Kavadarci
+Drenovo;41.419;21.890;9
+#MK;Kichevo
+Drugovo;41.485;20.926;31
+#MK;Novo Selo
+Draževo;41.374;22.921;6
+#MK;Studenichani
+Dračevica;41.882;21.442;6
+#MX;Tabasco
+Huimango 1ra. Sección (El Dren);18.118;-93.153;6
+#NL;Drenthe
+Drouwenermond;52.978;6.906;5
+#NL;Friesland
+De Drait;53.097;6.068;63
+Dronryp;53.200;5.650;34
+Drogeham;53.202;6.112;17
+Drachtstercompagnie;53.135;6.142;12
+Driezum;53.296;6.046;9
+#NL;Gelderland
+Druten;51.888;5.606;63
+Driehuizen;52.209;5.944;46
+Dreumel;51.849;5.433;35
+Driel;51.959;5.814;29
+Drumpt;51.897;5.410;21
+Drempt;52.008;6.175;10
+#NL;North Holland
+Draai;52.663;4.867;50
+Driehoekbuurt;52.381;4.884;27
+Driemond;52.306;5.017;17
+Driehuis;52.447;4.638;12
+#NL;Overijssel
+Klein Driene;52.269;6.816;15
+#NL;South Holland
+Driemanspolder;52.052;4.485;62
+Driebruggen;52.044;4.800;15
+#NL;Zeeland
+Dreischor;51.690;3.983;8
+Driewegen;51.418;3.803;6
+#NO;Akershus
+Drøbak;59.662;10.628;114
+#NZ;Auckland
+Drury;-37.100;174.950;19
+#PK;Khyber Pakhtunkhwa
+Dregun;34.598;73.587;10
+#PL;Greater Poland
+Drawsko;52.854;16.031;16
+#PL;Kujawsko-Pomorskie
+Drzycim;53.505;18.309;12
+Dragasz;53.506;18.739;6
+#PL;Lesser Poland
+Drwinia;50.098;20.442;6
+#PL;Lublin
+Drelów;51.912;22.872;9
+Godziszów Drugi;50.738;22.508;6
+#PL;Lubusz
+Drezdenko;52.838;15.831;105
+#PL;Mazovia
+Drobin;52.738;19.989;29
+#PL;Podlasie
+Drohiczyn;52.400;22.659;21
+#PL;Pomerania
+Drewnica;54.288;18.957;8
+#PL;Silesia
+Drogomyśl;49.870;18.757;21
+Drochlin;50.729;19.639;6
+#PL;Subcarpathia
+Zdziechowice Drugie;50.785;22.110;11
+Drohobyczka;49.858;22.356;10
+Draganowa;49.591;21.622;6
+#PL;West Pomerania
+Drzetowo-Grabowo;53.449;14.579;227
+Drawsko Pomorskie;53.531;15.810;113
+Drawno;53.220;15.759;24
+Drzonowo;54.096;15.436;10
+#PL;Łódź Voivodeship
+Drzewica;51.451;20.477;40
+Drużbice;51.464;19.394;5
+#PL;Świętokrzyskie
+Kostomłoty Drugie;50.927;20.565;15
+Rzepin Drugi;50.980;21.118;10
+#RO;Alba County
+Drașov;45.938;23.743;6
+#RO;Arad County
+Drauț;46.260;21.809;11
+#RO;Arges
+Dragoslavele;45.348;25.169;25
+Drăganu-Olteni;44.933;24.717;20
+Drăghici;45.129;25.045;12
+#RO;Bacău County
+Drăgugești;46.368;26.774;23
+Dragomir;46.414;26.632;20
+Drăgușani;46.298;26.987;10
+#RO;Bihor County
+Drăgăneşti;46.617;22.383;29
+Drăgeşti;46.883;22.133;25
+Drăgoteni;46.733;22.309;5
+#RO;Botoșani County
+Drăguşeni;48.017;26.817;28
+Draxini;47.650;26.817;18
+Dracșani;47.629;26.930;16
+Drislea;47.771;26.973;10
+Dragalina;48.057;26.455;6
+#RO;Brașov County
+Drăguș;45.761;24.779;12
+Drăușeni;46.140;25.309;5
+#RO;Brăila County
+Drogu;45.183;27.232;10
+#RO;Călărași County
+Dragalina;44.433;27.317;86
+Dragoș Vodă;44.433;27.150;23
+Drajna Nouă;44.423;27.380;14
+#RO;Dolj
+Drăgoteşti;44.250;24.100;25
+Drănic;44.055;23.847;13
+#RO;Dâmbovița County
+Dragomireşti;44.917;25.333;82
+Dragodana;44.733;25.350;69
+Dragodănești;45.056;25.236;15
+Drăgăești Ungureni;44.946;25.310;11
+#RO;Galați County
+Drăgăneşti;45.783;27.467;59
+Drăguşeni;45.967;27.750;53
+#RO;Giurgiu County
+Valea Dragului;44.212;26.304;32
+Drăgăneasca;44.529;25.741;6
+#RO;Gorj County
+Drăguţeşti;44.967;23.233;51
+Drăgoteşti;44.800;23.167;27
+Drăgoieni;45.042;23.336;8
+Drăgoiești;45.180;23.508;6
+#RO;Ialomița County
+Dridu;44.700;26.450;51
+Drăgoeşti-Snagov;44.567;26.533;11
+Drăgoești;44.568;26.540;9
+Dridu-Snagov;44.713;26.453;5
+#RO;Iași County
+Drăgușeni;46.901;27.513;9
+#RO;Ilfov
+Dragomireşti-Vale;44.475;25.935;43
+Dragomirești-Deal;44.462;25.945;22
+#RO;Maramureş
+Dragomireşti;47.668;24.291;31
+#RO;Mehedinți County
+Drincea;44.305;22.998;5
+#RO;Neamț County
+Dragomireşti;47.017;26.533;24
+Drăgănești;47.309;26.406;7
+Dreptu;47.127;25.865;7
+#RO;Olt
+Drăgăneşti-Olt;44.167;24.533;121
+Drăghiceni;44.133;24.250;19
+Dranovățu;44.436;24.279;12
+#RO;Prahova
+Drajna de Jos;45.217;26.050;57
+Drăgăneşti;44.817;26.300;52
+Drajna de Sus;45.257;26.074;12
+Drăgăneasa;45.105;25.681;12
+#RO;Satu Mare County
+Drăgușeni;47.905;23.078;12
+#RO;Suceava
+Mitocu Dragomirnei;47.733;26.250;40
+Drăguşeni;47.283;26.483;27
+Drăgoiești;47.550;26.083;16
+#RO;Sălaj County
+Dragu;47.017;23.400;15
+Drighiu;47.163;22.650;6
+#RO;Teleorman County
+Drăgăneşti-Vlaşca;44.101;25.598;47
+Drăcşani;44.217;24.983;36
+Drăgăneşti de Vede;44.133;25.050;22
+Dracea;43.849;25.052;17
+Drăghinești;44.431;25.426;13
+Drăcșenei;44.227;24.985;8
+Drăcești;44.368;25.245;5
+#RO;Vaslui County
+Dragomireşti;46.633;27.350;49
+Băile Drânceni;46.815;28.102;47
+Draxeni;46.873;27.627;9
+Drânceni;46.801;28.133;4
+#RO;Vrancea
+Dragosloveni;46.000;26.667;27
+Dragosloveni;45.562;27.078;9
+#RO;Vâlcea County
+Drăgoeşti;44.817;24.300;24
+Drăganu;44.712;24.002;8
+Drăgioiu;44.891;24.292;7
+#RS;Central Serbia
+Drenovac;44.866;19.709;26
+Draginje;44.533;19.762;19
+#RU;Dagestan
+Druzhba;42.242;48.001;36
+#RU;Karachayevo-Cherkesiya Republic
+Druzhba;44.195;42.017;32
+#RU;Leningradskaya Oblast'
+Druzhnaya Gorka;59.280;30.127;37
+#RU;Moscow Oblast
+Drezna;55.742;38.848;114
+Druzhba;55.886;37.743;41
+#RU;Sverdlovsk Oblast
+Druzhinino;56.789;59.514;29
+#RU;Tatarstan Republic
+Staroye Drozhzhanoye;54.724;47.557;33
+#RU;Voronezh Oblast
+Drakino;51.139;39.402;31
+#RU;Zabaykalskiy (Transbaikal) Kray
+Drovyanaya;51.580;113.045;31
+#SD;Khartoum
+Burri Al Drayssah;15.604;32.567;0
+#SG;
+Margaret Drive;1.297;103.808;242
+Holland Drive;1.310;103.793;120
+#SI;Log–Dragomer
+Dragomer;46.016;14.384;14
+#SI;Municipality of Domžale
+Dragomelj;46.110;14.587;9
+#SI;Municipality of Dravograd
+Dravograd;46.588;15.019;33
+Šentjanž pri Dravogradu;46.561;15.039;5
+#SI;Municipality of Kidričevo
+Lovrenc na Dravskem Polju;46.374;15.779;7
+#SI;Municipality of Miklavž na Dravskem Polju
+Miklavž na Dravskem Polju;46.506;15.697;39
+Dravski Dvor;46.467;15.716;6
+#SI;Municipality of Radlje ob Dravi
+Radlje ob Dravi;46.615;15.225;28
+#SI;Municipality of Renče–Vogrsko
+Volčja Draga;45.907;13.678;7
+#SI;Municipality of Ruše
+Bistrica ob Dravi;46.554;15.549;14
+#SI;Municipality of Selnica ob Dravi
+Selnica ob Dravi;46.552;15.493;13
+#SI;Municipality of Slovenske Konjice
+Draža Vas;46.333;15.483;5
+#SI;Municipality of Središče ob Dravi
+Središče ob Dravi;46.394;16.268;10
+#SI;Municipality of Videm
+Draženci;46.383;15.850;5
+#SI;Municipality of Vrhnika
+Drenov Grič;45.998;14.333;9
+#SK;Košice Region
+Družstevná pri Hornáde;48.792;21.241;29
+#SK;Trenčín Region
+Drietoma;48.894;17.952;22
+Plevník-Drienové;49.167;18.500;16
+#TN;Jendouba Governorate
+Aïne Draham;36.779;8.687;97
+#UA;Cherkasy
+Drabiv;49.959;32.150;64
+Drabove-Bariatynske;49.944;32.291;21
+Drabivtsi;49.780;32.034;7
+#UA;Chernihiv Oblast
+Druzhba;50.802;32.358;8
+#UA;Chernivtsi
+Drachyntsi;48.316;25.701;23
+Dranytsya;48.227;26.533;19
+Novi Drachyntsi;48.297;25.709;6
+#UA;Crimea
+Drofino;45.286;34.616;8
+#UA;Donetsk
+Oleksiyevo-Druzhkivka;48.579;37.609;80
+Drobysheve;49.042;37.730;36
+Druzhkivka;48.620;37.525;36
+Druzhne;48.196;38.281;7
+Dronivka;48.920;38.042;6
+Druzhkivske;48.633;37.590;5
+#UA;Kherson
+Novodmytrivka Druha;46.596;34.319;9
+Havrylivka Druha;46.180;33.469;8
+#UA;Khmelnytskyi
+Druzhne;49.684;26.989;10
+#UA;Kirovohrad
+Znamyanka Druha;48.712;32.597;50
+#UA;Mykolaiv
+Kryve Ozero Druhe;47.930;30.349;28
+Chausove Druhe;48.058;30.705;6
+#UA;Odesa
+Yasenove Druhe;47.899;30.012;19
+Hvozdavka Druha;47.890;30.088;11
+Bobryk Druhyy;47.898;30.153;10
+#UA;Poltava
+Druhyi Zanasyp;49.073;33.437;22
+Drabynivka;49.269;34.604;12
+Dryzhyna Hreblia;49.288;34.143;7
+Lyman Druhyi;49.691;33.981;6
+#UA;Rivne Oblast
+Myrohoshcha Druha;50.423;25.855;0
+#UA;Ternopil
+Druzhba;49.370;25.638;19
+#UA;Zakarpattia
+Drahovo;48.235;23.552;43
+Drotyntsi;48.108;22.987;20
+Drachyno;48.545;22.940;9
+Drahynia;48.462;22.437;6
+#UA;Zaporizhzhia
+Stepanivka Druha;46.765;35.942;8
+#UA;Zhytomyr Oblast
+Druzhba;51.188;27.974;5
+#US;Georgia
+Druid Hills;33.780;-84.336;146
+#US;Idaho
+Driggs;43.723;-111.111;17
+#US;Kentucky
+Dry Ridge;38.682;-84.590;22
+Drakesboro;37.218;-87.049;5
+#US;Maryland
+Chesapeake Ranch Estates-Drum Point;38.350;-76.419;115
+Drum Point;38.327;-76.426;27
+Druid Heights;39.308;-76.637;13
+#US;Michigan
+Dryden;42.946;-83.124;9
+#US;Mississippi
+Drew;33.810;-90.526;18
+#US;Missouri
+Drexel;38.479;-94.609;10
+Airport Drive;37.143;-94.511;8
+#US;New York
+Fort Drum;44.058;-75.762;130
+Dryden;42.491;-76.297;21
+#US;North Carolina
+Drexel;35.758;-81.604;19
+#US;North Dakota
+Drayton;48.571;-97.178;8
+#US;Ohio
+Dry Run;39.104;-84.330;73
+Dry Ridge;39.259;-84.619;28
+Drexel;39.746;-84.287;21
+Dresden;40.121;-82.011;17
+#US;Oklahoma
+Drumright;35.988;-96.601;29
+#US;Oregon
+Drain;43.659;-123.319;12
+#US;Pennsylvania
+Dresher;40.141;-75.167;56
+Dravosburg;40.351;-79.886;18
+Dry Tavern;39.939;-80.012;7
+#US;Tennessee
+Dresden;36.291;-88.708;29
+#US;Texas
+Dripping Springs;30.190;-98.087;25
+Driscoll;27.674;-97.749;8
+#US;Virginia
+Dranesville;39.001;-77.346;119
+Stuarts Draft;38.030;-79.034;92
+Dryden;36.778;-82.942;12
+Drakes Branch;36.993;-78.601;5
+#US;Wisconsin
+Dresser;45.356;-92.634;9
+#XK;Gjakova
+Dranoc;42.516;20.292;20
+#XK;Pec
+Dubova (Driloni);42.712;20.370;10
+#ZA;KwaZulu-Natal
+Drummond;-29.756;30.690;18
+Ocean Drive-In;-29.590;31.147;13
+
+drazdany;Dresden;DE
+drazgany;Dresden;DE
+drehzdehn;Dresden;DE
+dresda;Dresden;DE
+dresde;Dresden;DE
+dresdn;Dresden;DE
+drezda;Dresden;DE
+drezden;Dresden;DE
+drezno;Dresden;DE
+drjezdzany;Dresden;DE
+dresadana;Dresden;DE
+dresadena;Dresden;DE
+drsdn;Dresden;DE
+drysdn;Dresden;DE
+drzdn;Dresden;DE
+drby;Derby;GB
+drgapwr;Durgapur;IN
+drug;Durg;IN
+drbnga;Darbhanga;IN
+drbnqa;Darbhanga;IN
+drontheim;Trondheim;NO
+drmswq;Damascus;SY
+drbn;Durban;ZA

@@ -1,0 +1,16 @@
+#HR;Bjelovar-Bilogora
+Ðulovac;45.666;17.433;8
+#HR;County of Osijek-Baranja
+Ðurđenovac;45.543;18.046;23
+Sveti Ðurađ;45.739;18.246;7
+#HR;Krapina-Zagorje
+Ðurmanec;46.196;15.841;8
+#HR;Varaždin
+Sveti Ðurđ;46.284;16.604;6
+#HR;Zagreb
+Ðurđekovec;45.877;16.117;7
+#RS;Central Serbia
+Ðurići;43.847;19.409;11
+#RS;Vojvodina
+Ðurđevo;45.326;20.065;47
+

@@ -1,0 +1,193 @@
+#AU;Australian Capital Territory
+McKellar;-35.218;149.077;27
+#AU;New South Wales
+McGraths Hill;-33.616;150.834;25
+McMahons Point;-33.845;151.203;23
+McLeans Ridges;-28.800;153.383;5
+#AU;Northern Territory
+McMinns Lagoon;-12.548;131.076;8
+#AU;Queensland
+McDowall;-27.383;152.992;71
+McKinlay;-21.267;141.300;6
+#AU;South Australia
+McLaren Vale;-35.219;138.543;38
+McCracken;-35.536;138.631;19
+McLaren Flat;-35.217;138.583;15
+#AU;Victoria
+McKinnon;-37.911;145.038;69
+McCrae;-38.350;144.928;26
+#AU;Western Australia
+McKail;-34.985;117.830;34
+#CA;Alberta
+McKenzie Towne;50.913;-113.967;175
+McKenzie Lake;50.908;-113.981;133
+Central McDougall;53.554;-113.500;47
+McCauley;53.556;-113.483;35
+McKernan;53.512;-113.520;28
+McLeod;53.608;-113.433;23
+McQueen;53.553;-113.575;17
+Point McKay;51.058;-114.147;13
+McConachie Area;53.635;-113.430;9
+McLennan;55.700;-116.903;7
+#CA;British Columbia
+Marshall-McCallum;49.037;-122.302;101
+McMillan;49.045;-122.267;92
+McKee;49.061;-122.242;48
+Port McNeill;50.590;-127.086;22
+McLennan;49.163;-123.098;15
+McBride;53.300;-120.169;6
+#CA;Manitoba
+Daniel McIntyre;49.898;-97.166;94
+McMillan;49.872;-97.152;36
+#CA;New Brunswick
+McAllister;45.310;-66.020;17
+McEwen;46.145;-64.786;15
+McAdam;45.592;-67.307;13
+#CA;Newfoundland and Labrador
+McIver's;49.071;-58.122;5
+#CA;Northwest Territories
+Fort McPherson;67.439;-134.885;7
+#CA;Ontario
+McGregor;42.150;-82.967;15
+#CA;Quebec
+McMasterville;45.550;-73.266;59
+#CA;Saskatchewan
+Sherwood-McCarthy;50.492;-104.681;57
+McNab;50.450;-104.661;13
+#IN;Himachal Pradesh
+Mcleodganj;32.240;76.325;110
+#NZ;Auckland
+McLaren Park;-36.888;174.610;37
+#PH;Central Visayas
+McKinley;10.084;123.259;22
+#TN;Zaghouan Governorate
+Bir M’cherga;36.518;9.958;83
+#US;Alabama
+McDonald Chapel;33.522;-86.934;7
+McKenzie;31.542;-86.715;5
+#US;Arizona
+McNary;34.074;-109.857;5
+#US;Arkansas
+McGehee;33.629;-91.400;39
+McAlmont;34.808;-92.182;19
+McCrory;35.256;-91.200;16
+McRae;35.113;-91.822;7
+#US;California
+McFarland;35.678;-119.229;140
+McCloud;41.256;-122.139;11
+McClellan Park;38.662;-121.402;7
+#US;Florida
+McGregor;26.561;-81.915;74
+#US;Georgia
+McRae;32.068;-82.901;57
+McCaysville;34.986;-84.371;11
+McIntyre;32.846;-83.191;6
+#US;Hawaii
+McCully - Moiliili;21.295;-157.831;282
+Marine Corps Base Hawaii - MCBH;21.443;-157.750;95
+Lower McCully;21.290;-157.829;29
+#US;Idaho
+McCall;44.911;-116.099;31
+McCammon;42.650;-112.193;8
+#US;Illinois
+McKinley Park;41.832;-87.674;156
+McLeansboro;38.093;-88.536;28
+McCullom Lake;42.368;-88.293;10
+McLean;40.314;-89.170;8
+#US;Indiana
+McCordsville;39.908;-85.923;58
+#US;Iowa
+McGregor;43.018;-91.183;8
+#US;Kansas
+McPherson;38.371;-97.664;131
+McConnell AFB;37.630;-97.259;18
+McLouth;39.196;-95.208;9
+#US;Kentucky
+McKee;37.430;-83.998;8
+McRoberts;37.208;-82.672;8
+#US;Maryland
+McElderry Park;39.297;-76.580;37
+McCoole;39.446;-78.972;5
+#US;Michigan
+McBain;44.194;-85.213;7
+#US;Minnesota
+McIntosh;47.637;-95.886;6
+#US;Mississippi
+McComb;31.244;-90.453;127
+#US;Nebraska
+McCook;40.202;-100.626;76
+#US;Nevada
+McGill;39.405;-114.779;11
+#US;New Jersey
+McGuire AFB;40.040;-74.582;37
+#US;New Mexico
+McIntosh;34.865;-106.052;15
+#US;New York
+McKownville;42.684;-73.848;28
+McGraw;42.596;-76.093;10
+#US;North Carolina
+McLeansville;36.107;-79.659;10
+McAdenville;35.259;-81.075;7
+#US;North Dakota
+McClusky;47.486;-100.443;4
+#US;Ohio
+Fort McKinley;39.798;-84.254;40
+McDonald;41.164;-80.724;32
+McConnelsville;39.649;-81.853;18
+McArthur;39.246;-82.478;17
+McComb;41.108;-83.793;16
+McKinley Heights;41.184;-80.717;11
+McClure;41.371;-83.942;7
+#US;Oklahoma
+McLoud;35.436;-97.091;46
+McCord;36.678;-97.040;14
+McCurtain;35.150;-94.971;5
+#US;Pennsylvania
+McKees Rocks;40.466;-80.066;60
+McMurray;40.278;-80.084;46
+McSherrystown;39.807;-77.011;31
+McGovern;40.229;-80.216;27
+McAdoo;40.901;-75.991;22
+East McKeesport;40.383;-79.806;21
+McDonald;40.371;-80.235;21
+McConnellstown;40.453;-78.082;12
+McConnellsburg;39.933;-77.999;10
+McAlisterville;40.636;-77.275;10
+McClure;40.707;-77.314;9
+McElhattan;41.160;-77.361;6
+#US;South Carolina
+McCormick;33.913;-82.293;26
+McColl;34.669;-79.545;21
+McBee;34.469;-80.256;9
+McClellanville;33.088;-79.461;5
+#US;South Dakota
+McLaughlin;45.814;-100.810;7
+McIntosh;45.921;-101.350;2
+#US;Tennessee
+McMinnville;35.683;-85.770;138
+McKenzie;36.133;-88.519;53
+McEwen;36.108;-87.633;17
+#US;Texas
+McGregor;31.444;-97.409;51
+McQueeney;29.589;-98.042;25
+McLendon-Chisholm;32.842;-96.381;22
+McCamey;31.136;-102.224;21
+McKinney Acres;32.302;-102.529;8
+McLean;35.233;-100.600;8
+McDade;30.284;-97.238;7
+#US;Washington
+Joint Base Lewis McChord;47.108;-122.577;110
+McChord Air Force Base;47.134;-122.492;25
+McCleary;47.053;-123.265;16
+McMillin;47.140;-122.237;15
+McKenna;46.935;-122.557;7
+#US;West Virginia
+McMechen;39.988;-80.731;18
+McConnell;37.826;-81.967;5
+#US;Wisconsin
+McFarland;43.013;-89.290;82
+#ZA;Western Cape
+McGregor;-33.947;19.829;37
+
+mchala;Machala;EC
+mcwilliamstown;Las Vegas;US

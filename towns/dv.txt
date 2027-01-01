@@ -1,0 +1,54 @@
+#AM;Ararat
+Dvin;40.020;44.584;29
+Verin Dvin;40.024;44.592;19
+#BA;Srpska
+Dvorovi;44.808;19.260;17
+#BG;Ruse
+Dve Mogili;43.593;25.875;45
+#CZ;Central Bohemia
+Králův Dvůr;49.950;14.034;107
+Tři Dvory;50.032;15.256;9
+Nové Dvory;49.968;15.328;8
+Dvory;50.212;14.995;5
+#CZ;Moravian-Silesian Region
+Dvorce;49.833;17.548;12
+#CZ;South Bohemian Region
+Dolní Dvořiště;48.656;14.452;12
+Horní Dvořiště;48.604;14.406;5
+#CZ;Ústí nad Labem Region
+Krásný Dvůr;50.254;13.368;8
+#HR;Sisak-Moslavina
+Dvor;45.070;16.378;8
+#IL;Northern District
+Shadmot Dvora;32.698;35.437;7
+#IL;Southern District
+Dvira;31.412;34.825;12
+#RS;Vojvodina
+Banatski Dvor;45.519;20.511;14
+#RU;Arkhangelskaya
+Dvinskoy;62.152;45.118;28
+#RU;Kaluga Oblast
+Dvortsy;54.617;35.997;15
+#RU;Krasnodar Krai
+Dvubratskiy;45.239;39.805;103
+#RU;Kursk Oblast
+Chernichenskiye Dvory;51.507;36.051;30
+#RU;Moscow Oblast
+Bol’shiye Dvory;55.820;38.645;58
+#RU;Sverdlovsk Oblast
+Dvurechensk;56.598;61.095;51
+#RU;Tver Oblast
+Zapadnaya Dvina;56.259;32.075;100
+#SE;Jämtland
+Dvärsätt;63.317;14.467;7
+#SI;Municipality of Duplek
+Dvorjane;46.491;15.763;7
+#SI;Municipality of Miklavž na Dravskem Polju
+Dravski Dvor;46.467;15.716;6
+#SK;Nitra Region
+Dvory nad Žitavou;47.989;18.267;50
+#SK;Trnava Region
+Veľké Dvorníky;48.001;17.656;14
+#UA;Kharkiv
+Dvorichna;49.851;37.685;33
+

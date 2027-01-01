@@ -1,0 +1,11 @@
+#GB;Wales
+Cwmafan;51.617;-3.762;53
+Cwmtillery;51.745;-3.132;47
+Cwmbach;51.706;-3.409;43
+Cwm;51.740;-3.180;27
+Cwmann;52.103;-4.063;9
+Cwm;53.283;-3.400;0
+
+cwngcouh;Zhengzhou;CN
+cwngzduh;Chengdu;CN
+cwlen;Köln;DE

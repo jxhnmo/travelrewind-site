@@ -1,0 +1,2719 @@
+#AD;La Massana
+Arinsal;42.572;1.485;14
+#AE;Abu Dhabi
+Al Araad;23.865;55.523;10
+#AE;Ajman
+Ar Rumaylah;25.403;55.433;860
+#AE;Dubai
+Ar Rāshidīyah;25.225;55.389;384
+Ar Riqqah;25.268;55.313;82
+#AE;Ras Al Khaimah
+Ar Rams;25.877;56.019;130
+#AF;Kandahar
+Arghestān;31.560;66.489;9
+#AF;Kunduz
+Dasht-e Archī;37.133;69.167;83
+#AL;Dibër County
+Arras;41.736;20.324;31
+#AL;Fier County
+Aranitas;40.594;19.807;0
+#AL;Korçë County
+Arrëz;40.501;20.840;6
+#AL;Kukës County
+Arrën;41.913;20.288;0
+#AL;Shkodër County
+Fushë-Arrëz;42.062;20.017;24
+#AL;Vlorë County
+Armen;40.536;19.596;0
+#AM;Aragatsotn
+Aragatsavan;40.321;43.662;66
+Aragats;40.489;44.353;36
+Arteni;40.297;43.767;36
+Aruch;40.287;44.078;13
+Aragatsotn;40.260;44.181;8
+Artashavan;40.389;44.383;7
+Arayi;40.458;44.375;5
+Arevut;40.364;43.810;2
+#AM;Ararat
+Ararat village;39.832;44.705;83
+Verin Artashat;39.999;44.582;40
+Armash;39.767;44.811;27
+Aralez;39.900;44.651;27
+Arbat;40.139;44.403;23
+Argavand;40.153;44.439;20
+Arevshat;40.040;44.542;17
+Arevabuyr;40.036;44.469;14
+Araksavan;40.000;44.467;8
+#AM;Armavir
+Arshaluys;40.169;44.214;43
+Armavir;40.083;44.058;34
+Aratashen;40.128;44.228;30
+Arevik;40.100;44.094;30
+Aragats;40.219;44.233;28
+Argavand;40.061;44.094;26
+Araks;40.055;44.303;21
+Artimet;40.150;44.267;21
+Arevashat;40.140;44.374;20
+Nor Armavir;40.086;43.995;20
+Arazap;40.042;44.147;17
+Nor Artagers;40.070;44.006;17
+Araks;40.097;43.956;16
+Artashar;40.111;44.183;12
+#AM;Gegharkunik
+Artsvanist;40.149;45.509;31
+Artanish;40.497;45.364;6
+#AM;Kotayk
+Arinj;40.234;44.582;76
+Aramus;40.251;44.664;41
+Arzni;40.296;44.596;34
+Argel;40.371;44.596;32
+Arzakan;40.450;44.608;26
+Aragyugh;40.403;44.544;12
+Nor Artamet;40.300;44.558;11
+Artavaz;40.615;44.570;5
+#AM;Lori
+Arevashogh;40.860;44.274;25
+Arjut;40.861;44.376;11
+Arevatsag;40.972;44.609;8
+Arjhovit;40.827;44.337;6
+#AM;Shirak
+Arevshat;40.653;44.044;19
+Arevik;40.742;43.904;16
+Arapi;40.783;43.806;15
+#AM;Syunik
+Artsvanik;39.263;46.474;7
+#AM;Tavush
+Artsvaberd;40.839;45.470;28
+Archis;41.164;44.876;11
+#AM;Vayots Dzor
+Areni;39.722;45.184;20
+Arpi;39.739;45.267;12
+Artabuynk;39.867;45.328;8
+#AM;Yerevan
+Arabkir;40.206;44.504;1193
+#AR;Buenos Aires
+General Arenales;-34.303;-61.307;0
+#AR;Cordoba
+Malvinas Argentinas;-31.382;-64.055;86
+Arias;-33.640;-62.403;69
+Arroyo Cabral;-32.491;-63.400;27
+El Arañado;-31.743;-62.890;14
+Arroyo de Los Patos;-31.756;-65.004;10
+#AR;Entre Rios
+Aranguren;-32.243;-60.161;16
+#AR;La Pampa
+Jacinto Aráuz;-38.085;-63.430;28
+Arata;-35.639;-64.356;12
+#AR;La Rioja
+Arauco;-28.581;-66.793;137
+#AR;Mendoza
+Costa de Araujo;-32.758;-68.401;53
+#AR;Misiones
+Aristóbulo del Valle;-27.096;-54.893;146
+Dos Arroyos;-27.699;-55.252;31
+Arroyo del Medio;-27.697;-55.404;21
+#AR;Rio Negro
+Paraje Arroyón;-38.726;-68.041;8
+#AR;Santa Fe
+Armstrong;-32.785;-61.603;112
+Arroyo Leyes;-31.572;-60.531;43
+Arrufo;-30.233;-61.728;22
+#AR;Santiago del Estero
+Árraga;-28.051;-64.224;0
+#AT;Carinthia
+Arnoldstein;46.546;13.710;21
+Arriach;46.729;13.850;4
+#AT;Lower Austria
+Zell-Arzberg;47.952;14.793;15
+Ardagger Stift;48.150;14.833;10
+Ardagger Markt;48.179;14.825;8
+Arbesbach;48.493;14.953;7
+Artstetten;48.245;15.206;6
+Arbesthal;48.067;16.700;5
+#AT;Styria
+Ardning;47.591;14.364;9
+Arnfels;46.676;15.403;8
+Arzberg;47.250;15.517;5
+#AT;Tyrol
+Arzl;47.283;11.433;114
+Arzl im Pitztal;47.207;10.763;19
+St Anton am Arlberg;47.127;10.264;16
+#AT;Upper Austria
+Arbing;48.229;14.703;8
+Arzberg;47.894;14.483;7
+Arnreit;48.525;13.995;2
+#AT;Vorarlberg
+Wald am Arlberg;47.133;10.033;6
+#AU;Australian Capital Territory
+Aranda;-35.258;149.080;23
+#AU;New South Wales
+Arncliffe;-33.936;151.148;105
+Artarmon;-33.817;151.183;94
+Argenton;-32.935;151.631;14
+Arcadia;-33.617;151.033;14
+Arcadia vale;-33.061;151.584;13
+Arrawarra;-30.061;153.191;7
+Arrawarra Headland;-30.070;153.197;6
+Ardlethan;-34.357;146.902;5
+#AU;Northern Territory
+Araluen;-23.696;133.854;28
+West Arnhem;-12.235;134.060;8
+#AU;Queensland
+Arundel;-27.938;153.363;101
+Arana Hills;-27.398;152.958;67
+Aroona;-26.782;153.117;33
+Armstrong Beach;-21.448;149.288;9
+Araluen;-26.157;152.652;6
+Aratula;-27.983;152.533;5
+Archerfield;-27.567;153.014;5
+#AU;South Australia
+Ardrossan;-34.422;137.919;12
+Arno Bay;-33.900;136.567;5
+#AU;Victoria
+Armadale;-37.855;145.021;94
+Ararat;-37.285;142.927;85
+Armstrong Creek;-38.231;144.374;42
+Ardeer;-37.776;144.801;31
+#AU;Western Australia
+Armadale;-32.146;116.009;134
+Ardross;-32.027;115.835;42
+Lake Argyle;-16.115;128.737;7
+Argyle;-33.546;115.771;5
+#AZ;Beyləqan
+Yuxarı Aran;39.734;47.655;16
+#AZ;Gadabay District
+Arıqıran;40.540;45.614;27
+Arıqdam;40.593;45.799;22
+#AZ;Nakhchivan
+Arafsa;39.294;45.788;9
+#AZ;Yevlax
+Aran;40.625;46.976;67
+#BD;Dhaka Division
+Ārāpāra;23.855;90.250;22
+#BD;Khulna Division
+Arpāra;23.762;89.021;18
+#BE;Flanders
+Arendonk;51.323;5.083;122
+Ardooie;50.976;3.197;92
+#BE;Wallonia
+La Roche-en-Ardenne;50.184;5.575;42
+Arquennes;50.568;4.273;31
+Hermalle-sous-Argenteau;50.712;5.678;26
+Arsimont;50.429;4.639;23
+Archennes;50.753;4.670;16
+Argenteau;50.702;5.684;12
+Arville;50.032;5.317;10
+Arbre;50.610;3.815;8
+Arc-Ainières;50.702;3.554;6
+Arbre;50.366;4.821;6
+Monceau-en-Ardenne;49.905;4.988;5
+#BG;Kardzhali
+Ardino;41.583;25.134;35
+#BO;Cochabamba
+Arani;-17.569;-65.769;39
+#BR;Amapá
+Araxá;0.000;-51.062;95
+#BR;Bahia
+Aracatu;-14.428;-41.462;130
+Araçás;-12.211;-38.203;116
+Arataca;-15.263;-39.414;102
+Aramari;-12.082;-38.499;98
+Aratuípe;-13.079;-39.002;87
+#BR;Ceará
+Aratuba;-4.418;-39.045;112
+Ararendá;-4.753;-40.833;110
+Arneiroz;-6.324;-40.161;74
+#BR;Goiás
+Aragoiânia;-16.912;-49.451;105
+Aruanã;-14.920;-51.083;83
+Araguapaz;-15.091;-50.632;72
+Santa Rita do Araguaia;-17.326;-53.205;59
+Araçu;-16.358;-49.681;38
+Arenópolis;-16.386;-51.560;29
+#BR;Maranhão
+Araguanã;-2.946;-45.661;112
+Governador Archer;-5.022;-44.271;102
+Brejo de Areia;-4.331;-45.585;92
+#BR;Mato Grosso
+Araputanga;-15.471;-58.353;149
+São Félix do Araguaia;-11.617;-50.669;143
+Arenápolis;-14.450;-56.846;107
+Bom Jesus do Araguaia;-12.174;-51.508;77
+Pontal do Araguaia;-15.907;-52.257;73
+Araguaiana;-15.734;-51.831;35
+Araguainha;-16.856;-53.032;10
+#BR;Mato Grosso do Sul
+Aral Moreira;-22.934;-55.635;107
+#BR;Minas Gerais
+Araçuaí;-16.850;-42.070;367
+Areado;-21.359;-46.146;139
+Araújos;-19.948;-45.166;92
+Arceburgo;-21.364;-46.940;92
+Araporã;-18.436;-49.185;85
+Araponga;-20.667;-42.521;80
+Aricanduva;-17.867;-42.557;47
+Arantina;-21.911;-44.256;29
+Argirita;-21.610;-42.836;27
+Arapuá;-19.034;-46.156;26
+Araçaí;-19.199;-44.248;22
+Aracitaba;-21.343;-43.378;20
+#BR;Paraná
+Araruna;-23.932;-52.496;140
+Arapuã;-24.316;-51.787;35
+Ariranha do Ivaí;-24.386;-51.585;23
+#BR;Paraíba
+Arara;-6.828;-35.758;122
+Areial;-7.061;-35.926;71
+Cacimba de Areia;-7.129;-37.157;33
+Areia de Baraúnas;-7.123;-36.941;20
+#BR;Pará
+São João do Araguaia;-5.358;-48.791;141
+Santa Cruz do Arari;-0.663;-49.175;74
+Brejo Grande do Araguaia;-5.699;-48.413;68
+#BR;Piauí
+São João do Arraial;-3.815;-42.452;82
+Dirceu Arcoverde;-9.343;-42.434;71
+Aroazes;-6.119;-41.793;54
+Arraial;-6.655;-42.532;45
+Aroeiras do Itaim;-7.280;-41.564;27
+#BR;Rio Grande do Norte
+Arês;-6.194;-35.160;133
+Assentamento Aracati;-5.312;-35.664;8
+#BR;Rio Grande do Sul
+Arroio dos Ratos;-30.077;-51.729;142
+Arroio do Tigre;-29.333;-53.093;134
+Terra de Areia;-29.585;-50.071;113
+Arroio do Sal;-29.551;-49.889;111
+Arvorezinha;-28.872;-52.175;104
+Araricá;-29.614;-50.925;85
+Aratiba;-27.394;-52.300;65
+Nova Araçá;-28.659;-51.745;50
+Arambaré;-30.915;-51.498;41
+Arroio do Padre;-31.441;-52.424;26
+Três Arroios;-27.498;-52.149;26
+#BR;Rio de Janeiro
+Areal;-22.231;-43.106;122
+#BR;Santa Catarina
+Armazém;-28.262;-49.017;88
+Arabutã;-27.160;-52.142;44
+Arroio Trinta;-26.933;-51.339;36
+Arvoredo;-27.074;-52.456;25
+Armação;-27.750;-48.507;25
+#BR;Sergipe
+Arauá;-11.262;-37.620;99
+#BR;São Paulo
+Artur Alvim;-23.540;-46.486;1049
+Aricanduva;-23.574;-46.516;896
+Arcadas;-22.723;-46.845;116
+Areiópolis;-22.668;-48.665;103
+Santo Antônio do Aracanguá;-20.937;-50.496;84
+Arealva;-22.029;-48.911;83
+Ariranha;-21.188;-48.787;77
+Arandu;-23.134;-49.054;70
+Aramina;-20.090;-47.786;55
+Areias;-22.580;-44.697;36
+Arapeí;-22.674;-44.448;24
+Arco-Íris;-21.773;-50.465;20
+#BR;Tocantins
+Arraias;-12.931;-46.938;105
+Araguaçu;-12.931;-49.826;83
+Santa Fé do Araguaia;-7.156;-48.703;75
+Araguacema;-8.804;-49.556;60
+Arapoema;-7.658;-49.064;56
+Aragominas;-7.160;-48.528;54
+Araguanã;-6.581;-48.644;43
+Chapada de Areia;-10.142;-49.180;16
+#BS;Cat Island
+Arthur’s Town;24.622;-75.672;12
+#BW;Kgatleng
+Artesia;-24.012;26.320;19
+#BZ;Cayo District
+Armenia;17.155;-88.746;24
+El Arenal;17.024;-89.153;9
+#BZ;Toledo District
+New Road Area;16.108;-88.813;5
+#CA;Alberta
+Arbour Lake;51.135;-114.203;103
+Ardrossan;53.550;-113.135;12
+McConachie Area;53.635;-113.430;9
+Argyll;53.503;-113.460;9
+Trumpeter Area;53.591;-113.675;5
+#CA;British Columbia
+Arbutus Ridge;49.250;-123.169;153
+Armstrong;50.450;-119.202;53
+Denman Island Trust Area;49.552;-124.799;12
+Ardmore;48.639;-123.469;10
+#CA;Manitoba
+Arborg;50.907;-97.218;13
+Archwood;49.875;-97.098;8
+#CA;New Brunswick
+Arcadia;45.808;-66.064;37
+Nouvelle-Arcadie;46.698;-65.361;31
+#CA;Newfoundland and Labrador
+Arnold's Cove;47.769;-53.987;9
+#CA;Nova Scotia
+Armdale;44.636;-63.626;165
+#CA;Nunavut
+Arviat;61.109;-94.058;29
+Arctic Bay;73.038;-85.151;8
+#CA;Ontario
+Junction Area;43.668;-79.471;144
+Arnprior;45.433;-76.349;88
+#CA;Quebec
+Arundel;45.968;-74.614;6
+#CA;Saskatchewan
+Arcola East;50.433;-104.536;337
+Argyle Park;50.490;-104.628;61
+Arbor Creek;52.132;-106.572;52
+U of S Lands South Management Area;52.127;-106.620;11
+#CH;Aargau
+Aristau;47.287;8.364;13
+#CH;Basel-Landschaft
+Arlesheim;47.494;7.620;93
+Arisdorf;47.513;7.765;15
+Arboldswil;47.414;7.718;5
+#CH;Bern
+Arch;47.165;7.431;16
+Arni;46.935;7.665;10
+#CH;Fribourg
+Arconciel;46.747;7.122;7
+#CH;Grisons
+Arosa;46.778;9.676;23
+Arvigo;46.302;9.113;1
+#CH;Schwyz
+Arth;47.063;8.523;98
+#CH;Thurgau
+Arbon;47.517;9.433;146
+#CH;Ticino
+Arzo;45.876;8.941;12
+Arogno;45.959;8.984;10
+#CH;Valais
+Ardon;46.210;7.260;23
+Arbaz;46.278;7.385;9
+#CH;Vaud
+Arzier;46.460;6.208;19
+#CI;Comoé District
+Arobo;6.893;-3.858;50
+#CI;Lacs District
+Arikokro;7.152;-4.071;25
+#CI;Lagunes District
+Arraguié;6.013;-4.145;43
+Armébé;5.347;-4.338;17
+Arrikoho;6.068;-4.512;5
+#CI;Vallée du Bandama District
+Arikokaha;8.788;-5.193;16
+#CN;Guangdong
+Qianhai Bay Area;22.536;113.887;142
+#CN;Heilongjiang
+Arele;46.748;90.312;0
+#CN;Qinghai
+Arou;38.063;100.443;28
+#CN;Tibet
+Arza;30.645;93.243;0
+#CN;Xinjiang
+Araltobe;46.521;90.217;0
+Araltobe;43.410;83.765;0
+Arzak;39.676;76.120;0
+#CO;Antioquia
+Arboletes;8.851;-76.427;84
+Argelia;5.731;-75.143;35
+Armenia;6.156;-75.787;20
+#CO;Arauca Department
+Arauquita;7.029;-71.428;100
+#CO;Bolívar
+Arenal;8.459;-73.942;53
+Arroyohondo;10.252;-75.020;36
+#CO;Boyacá
+Arcabuco;5.755;-73.437;16
+#CO;Caldas Department
+Aranzazu;5.271;-75.490;99
+#CO;Cauca Department
+Argelia;2.256;-77.249;43
+#CO;Cundinamarca
+Arbeláez;4.273;-74.415;53
+#CO;Huila Department
+La Argentina;2.198;-75.980;48
+#CO;Meta Department
+San Juan de Arama;3.370;-73.873;26
+#CO;Nariño
+Arboleda;1.498;-77.136;17
+#CO;Norte de Santander Department
+Arboledas;7.642;-72.799;27
+#CO;Santander Department
+Aratoca;6.694;-73.019;21
+#CO;Tolima Department
+Armero-Guyabal;4.967;-74.903;117
+#CO;Valle del Cauca Department
+Argelia;4.727;-76.121;34
+#CU;Granma Province
+Buey Arriba;20.172;-76.756;0
+#CU;Matanzas Province
+Los Arabos;22.730;-80.721;125
+#CU;Villa Clara Province
+Luis Arcos Bergnes;22.504;-79.815;23
+#CY;Nicosia
+Aredioú;35.048;33.196;11
+#CY;Pafos
+Argáka;35.066;32.492;11
+#CZ;South Moravian
+Archlebov;49.044;17.005;9
+#DE;Bavaria
+Arnstein;49.978;9.970;84
+Arnstorf;48.558;12.817;66
+Arzberg;50.058;12.187;61
+Arrach;49.191;12.994;28
+Aresing;48.277;12.605;27
+Arberg;49.144;10.617;22
+Arnschwang;49.277;12.816;21
+Arnbruck;49.130;12.998;20
+Aresing;48.533;11.300;0
+#DE;Hesse
+Arheilgen;49.913;8.657;178
+#DE;Lower Saxony
+Arpke;52.386;10.100;30
+Artlenburg;53.372;10.488;16
+Armstorf;53.597;9.071;6
+Arholzen;51.867;9.567;4
+#DE;North Rhine-Westphalia
+Arsbeck;51.143;6.212;26
+#DE;Rheinland-Pfalz
+Armsheim;49.810;8.057;26
+Arzbach;50.379;7.749;19
+Argenthal;49.967;7.600;16
+Arzfeld;50.090;6.271;13
+Argenschwang;49.883;7.700;4
+Arenrath;49.950;6.733;4
+Arft;50.383;7.083;3
+Aremberg;50.417;6.800;3
+Arbach;50.283;7.050;2
+Arnshöfen;50.541;7.870;2
+#DE;Saxony
+Arzberg;51.529;13.126;23
+Arnsdorf;51.094;13.992;0
+#DE;Saxony-Anhalt
+Luftkurort Arendsee;52.881;11.486;30
+Arneburg;52.676;12.005;18
+Arnstedt;51.689;11.499;6
+#DE;Schleswig-Holstein
+Armstedt;53.971;9.847;4
+Arlewatt;54.539;9.084;3
+Arnis;54.631;9.932;3
+Arkebek;54.160;9.251;3
+Arpsdorf;54.039;9.859;2
+#DE;Thuringia
+Artern;51.364;11.292;65
+Arenshausen;51.376;9.969;10
+#DK;North Denmark
+Arden;56.769;9.862;25
+#DK;South Denmark
+Årslev;55.304;10.464;44
+Årup;55.373;10.041;33
+#DO;Azua Province
+Tábara Arriba;18.570;-70.880;37
+#DO;Duarte Province
+Arenoso;19.187;-69.859;29
+#DO;Espaillat Province
+Veragua Arriba;19.583;-70.333;59
+San Víctor Arriba;19.477;-70.536;56
+Joba Arriba;19.567;-70.267;15
+#DO;La Vega
+Tireo Arriba;18.935;-70.689;38
+Río Verde Arriba;19.316;-70.566;36
+#DO;María Trinidad Sánchez
+Arroyo Salado;19.500;-69.900;20
+#DO;Santiago Province
+Palmar Arriba;19.540;-70.738;37
+#EC;El Oro
+Arcapamba;-3.648;-79.617;0
+#EC;Imbabura
+Pablo Arenas;0.501;-78.192;0
+#EC;Napo
+Archidona;-0.909;-77.808;73
+#EC;Pastaza Province
+Arajuno;-1.233;-77.688;0
+#EE;Harjumaa
+Aruküla;59.367;25.076;21
+Ardu;59.101;25.371;6
+#EE;Järvamaa
+Aravete;59.142;25.761;10
+#ER;Debub
+Āreza;14.927;38.566;48
+#ES;Andalusia
+Villanueva del Arzobispo;38.168;-3.007;87
+Archidona;37.097;-4.389;85
+Aracena;37.894;-6.561;74
+Arjona;37.935;-4.055;56
+Villanueva del Ariscal;37.396;-6.141;55
+Castilblanco de los Arroyos;37.676;-5.989;47
+Arjonilla;37.974;-4.107;39
+Arriate;36.800;-5.141;38
+Aroche;37.942;-6.958;30
+Arroyo del Ojanco;38.321;-2.895;27
+Ardales;36.878;-4.847;26
+Arboleas;37.350;-2.074;26
+Arquillos;38.181;-3.428;20
+Arenas del Rey;36.958;-3.894;20
+Higuera de Arjona;37.971;-3.991;19
+Campillo de Arenas;37.555;-3.636;18
+Arenas;36.816;-4.044;12
+Árchez;36.840;-3.992;4
+Armuña de Almanzora;37.350;-2.412;3
+Arroyomolinos de León;38.017;-6.417;0
+#ES;Aragon
+Albalate del Arzobispo;41.122;-0.511;22
+Brea de Aragón;41.524;-1.603;20
+Ariza;41.314;-2.053;13
+Alhama de Aragón;41.297;-1.894;12
+Ariño;41.030;-0.592;9
+Arándiga;41.509;-1.501;5
+Pozuelo de Aragón;41.764;-1.423;3
+Argente;40.688;-1.162;3
+Monreal de Ariza;41.292;-2.105;2
+Arenys de Lledó / Arens de Lledó;40.992;0.271;2
+Palomar de Arroyos;40.779;-0.751;2
+Aranda de Moncayo;41.577;-1.792;2
+Campillo de Aragón;41.126;-1.844;2
+Aragüés del Puerto;42.706;-0.670;1
+Arcos de las Salinas;39.983;-1.033;1
+Argavieso;42.053;-0.278;1
+Alconchel de Ariza;41.204;-2.122;1
+Torralba de Aragón;41.935;-0.511;1
+Cortes de Aragón;40.974;-0.836;1
+Torre de Arcas;40.751;-0.069;1
+Castejón de las Armas;41.310;-1.811;1
+Embid de Ariza;41.378;-1.974;1
+Arguis;42.315;-0.440;1
+Torre de las Arcas;40.842;-0.718;0
+Pozuel de Ariza;41.350;-2.150;0
+Artieda;42.585;-0.984;0
+Areny de Noguera / Arén;42.258;0.721;0
+#ES;Asturias
+San Juan de la Arena;43.559;-6.074;14
+#ES;Balearic Islands
+Artà;39.693;3.350;63
+Ariany;39.650;3.111;8
+#ES;Basque Country
+Arrigorriaga;43.210;-2.886;124
+Aretxabaleta;43.034;-2.505;63
+Araia;42.893;-2.313;16
+Moreda Araba / Moreda de Álava;42.526;-2.408;3
+Arama;43.063;-2.165;2
+Armiñón;42.723;-2.872;2
+Areatza;43.117;-2.767;0
+#ES;Canary Islands
+Lomo de Arico;28.167;-16.483;72
+Arafo;28.340;-16.422;54
+Cruce de Arinaga;27.877;-15.428;27
+Artenara;28.021;-15.647;16
+#ES;Cantabria
+Arce;43.410;-3.942;29
+Arenas de Iguña;43.183;-4.047;19
+Argoños;43.457;-3.490;14
+Arredondo;43.273;-3.600;6
+Arnuero;43.478;-3.570;0
+#ES;Castille and León
+Arroyo de la Encomienda;41.610;-4.797;117
+Arévalo;41.063;-4.720;77
+Arenas de San Pedro;40.210;-5.087;65
+Arcos de Jalón;41.216;-2.275;19
+Nava de Arévalo;40.978;-4.776;9
+Arganza;42.641;-6.686;9
+San Miguel del Arroyo;41.443;-4.460;8
+Monterrubio de Armuña;41.027;-5.644;7
+Calvarrasa de Arriba;40.907;-5.592;7
+Ardón;42.436;-5.560;6
+Ferreras de Arriba;41.899;-6.195;5
+Arapiles;40.894;-5.645;5
+San Pedro del Arroyo;40.802;-4.871;5
+Figueruela de Arriba;41.869;-6.445;5
+Manzanal de Arriba;41.992;-6.440;4
+Arlanzón;42.323;-3.458;4
+Serradilla del Arroyo;40.521;-6.360;4
+Gallegos de Argañán;40.631;-6.702;4
+Casasola de Arión;41.578;-5.241;4
+Regueras de Arriba;42.294;-5.860;4
+Arauzo de Miel;41.859;-3.388;4
+Arrabalde;42.108;-5.894;4
+Argujillo;41.312;-5.588;3
+Arcenillas;41.456;-5.685;3
+Armenteros;40.593;-5.448;3
+Encinas de Arriba;40.771;-5.557;3
+Arcos de la Polvorosa;41.944;-5.697;3
+Arcones;41.118;-3.724;3
+Melgar de Arriba;42.268;-5.097;3
+Montejo de Arévalo;41.140;-4.664;3
+Armuña;41.077;-4.319;2
+Matilla de Arzón;42.105;-5.642;2
+Parada de Arriba;40.987;-5.793;2
+Quintanilla de Arriba;41.620;-4.218;2
+San Vicente de Arévalo;40.968;-4.802;2
+Peral de Arlanza;42.076;-4.077;2
+Arija;42.993;-3.945;2
+Palacios del Arzobispo;41.167;-5.889;2
+Arandilla;41.738;-3.429;2
+Cerezo de Arriba;41.239;-3.558;2
+Campillo de Aranda;41.610;-3.730;2
+Huerta de Arriba;42.117;-3.082;2
+Arquillinos;41.710;-5.657;2
+Santa Eufemia del Arroyo;41.895;-5.266;1
+Piñel de Arriba;41.699;-4.128;1
+Villanueva de Argaño;42.380;-3.934;1
+Mancera de Arriba;40.791;-5.148;1
+Arancón;41.800;-2.281;1
+Arauzo de Torre;41.798;-3.423;1
+Arcediano;41.094;-5.561;1
+Padilla de Arriba;42.438;-4.191;1
+Arévalo de la Sierra;41.947;-2.400;1
+Población de Arroyo;42.337;-4.874;1
+Argañín;41.439;-6.208;1
+Arauzo de Salce;41.819;-3.412;1
+Bayubas de Arriba;41.557;-2.887;1
+Cilleruelo de Arriba;41.905;-3.661;1
+Pelayos del Arroyo;41.051;-3.941;1
+Peralejos de Arriba;41.004;-6.334;1
+Arahuetes;41.138;-3.857;1
+Berrocalejo de Aragona;40.694;-4.595;0
+Arraya de Oca;42.415;-3.398;0
+Arconada;42.328;-4.496;0
+Arevalillo de Cega;41.162;-3.889;0
+Villaseca de Arciel;41.624;-2.162;0
+Amayuelas de Arriba;42.211;-4.489;0
+Arenillas;41.347;-2.846;0
+Arcos;42.267;-3.755;0
+#ES;Castille-La Mancha
+Argés;39.806;-4.057;72
+Argamasilla de Alba;39.129;-3.092;69
+Argamasilla de Calatrava;38.730;-4.076;54
+Molina de Aragón;40.844;-1.888;35
+Chinchilla de Monte Aragón;38.921;-1.720;34
+El Puente del Arzobispo;39.802;-5.172;15
+Arenas de San Juan;39.219;-3.502;11
+Arcicóllar;40.055;-4.116;7
+Arroba;39.154;-4.544;6
+Canalejas del Arroyo;40.368;-2.494;4
+Aranzueque;40.491;-3.074;4
+Arbancón;40.964;-3.115;2
+Condemios de Arriba;41.216;-3.125;2
+Arguisuelas;39.833;-1.817;2
+Armuña de Tajuña;40.529;-3.028;1
+Yélamos de Arriba;40.640;-2.843;1
+Arcos de la Sierra;40.347;-2.113;1
+Valverde de los Arroyos;41.129;-3.233;1
+Argecilla;40.882;-2.822;1
+Armallones;40.736;-2.303;1
+Arbeteta;40.670;-2.402;1
+Villanueva de Argecilla;40.903;-2.914;0
+Arroyo de las Fraguas;41.102;-3.130;0
+Arrancacepas;40.303;-2.359;0
+Arandilla del Arroyo;40.511;-2.384;0
+#ES;Catalonia
+Argentona;41.553;2.401;116
+Arenys de Munt;41.614;2.540;88
+Artés;41.798;1.954;56
+Artesa de Segre;41.895;1.046;37
+Arbeca;41.542;0.925;21
+Arnes;40.910;0.261;5
+Argelaguer;42.216;2.642;4
+Vilalba dels Arcs;41.117;0.417;0
+Arbúcies;41.817;2.517;0
+Argensola;41.598;1.445;0
+#ES;Extremadura
+Arroyo de la Luz;39.485;-6.584;67
+Arroyo de San Serván;38.854;-6.454;40
+Arroyomolinos de Montánchez;39.186;-6.162;10
+Fuente del Arco;38.150;-5.900;7
+Arroyomolinos de la Vera;40.053;-5.851;6
+#ES;Galicia
+Vilanova de Arousa;42.564;-8.828;107
+Arzúa;42.933;-8.150;66
+Ares;43.430;-8.243;53
+Illa de Arousa;42.564;-8.873;50
+Arbo;42.117;-8.317;40
+Aranga;43.235;-8.017;22
+Arzúa;42.928;-8.164;0
+#ES;La Rioja
+Arnedo;42.228;-2.101;145
+El Villar de Arnedo;42.321;-2.095;6
+Arrúbal;42.435;-2.251;5
+Arnedillo;42.212;-2.236;5
+Arenzana de Abajo;42.386;-2.719;3
+Viniegra de Arriba;42.095;-2.833;0
+Arenzana de Arriba;42.387;-2.695;0
+#ES;Madrid
+Arganzuela;40.400;-3.696;1488
+Moncloa-Aravaca;40.435;-3.732;1165
+Aravaca;40.458;-3.783;274
+Arcos;40.421;-3.618;254
+Argüelles;40.428;-3.718;250
+Arapiles;40.434;-3.708;242
+Daganzo de Arriba;40.543;-3.455;72
+Colmenar del Arroyo;40.419;-4.198;12
+#ES;Navarre
+Echarri-Aranaz;42.908;-2.065;24
+Arguedas;42.178;-1.597;24
+Artajona;42.589;-1.765;16
+Los Arcos;42.571;-2.193;13
+Arróniz;42.588;-2.092;12
+Miranda de Arga;42.483;-1.828;10
+Arbizu;42.915;-2.039;10
+Areso;43.082;-1.952;3
+Aras;42.562;-2.356;2
+Arellano;42.606;-2.047;2
+Arruazu;42.922;-2.002;1
+Artazu;42.692;-1.840;1
+Aranarache;42.780;-2.229;1
+Armañanzas;42.560;-2.285;1
+Aria;42.953;-1.266;1
+Petilla de Aragón;42.450;-1.117;0
+Aribe;42.950;-1.250;0
+Arano;43.200;-1.896;0
+Arantza;43.196;-1.725;0
+#ES;Valencia
+Villar del Arzobispo;39.733;-0.817;36
+Artana;39.891;-0.258;18
+Cortes de Arenoso;40.188;-0.542;4
+Ares del Maestre;40.457;-0.133;2
+Arañuel;40.067;-0.483;2
+Puebla de Arenoso;40.100;-0.583;2
+Argelita;40.050;-0.350;1
+#FI;Paijat-Hame
+Artjärvi;60.745;26.071;14
+#FI;Southwest Finland
+Port Arthur;60.447;22.242;64
+#FI;Uusimaa
+Arabianranta;60.207;24.980;73
+#FO;Streymoy
+Argir;61.996;-6.772;25
+#FR;Auvergne-Rhône-Alpes
+Arpajon-sur-Cère;44.904;2.457;57
+Arbent;46.292;5.679;40
+Arnas;46.024;4.708;33
+Bourg-Argental;45.299;4.568;28
+Craponne-sur-Arzon;45.331;3.848;28
+Arlanc;45.414;3.725;19
+Arâches-la-Frasse;46.043;6.631;19
+Contamine-sur-Arve;46.142;6.332;16
+Artas;45.537;5.164;14
+Archamps;46.132;6.126;14
+Arthaz-Pont-Notre-Dame;46.159;6.266;13
+Arenthon;46.107;6.333;13
+Ars-sur-Formans;45.995;4.820;12
+Praz-sur-Arly;45.837;6.573;12
+Artemare;45.874;5.694;11
+Armoy;46.351;6.517;10
+Arsac-en-Velay;44.991;3.943;10
+Arbusigny;46.093;6.219;8
+Argentine;45.494;6.313;8
+Ardoix;45.187;4.736;8
+Artonne;46.003;3.144;8
+Arbin;45.512;6.071;8
+Arvillard;45.443;6.118;8
+Arfeuilles;46.156;3.728;7
+Arconsat;45.889;3.713;7
+Araules;45.090;4.173;6
+Ardes;45.404;3.126;6
+Les Ardillats;46.179;4.541;5
+#FR;Bourgogne-Franche-Comté
+Arbois;46.903;5.775;40
+Brienon-sur-Armançon;47.990;3.616;34
+Arc-lès-Gray;47.457;5.585;30
+Arc-sur-Tille;47.343;5.187;24
+Arnay-le-Duc;47.132;4.486;20
+Étang-sur-Arroux;46.866;4.190;19
+Toulon-sur-Arroux;46.693;4.139;17
+Arc-et-Senans;47.031;5.770;14
+Arinthod;46.393;5.566;13
+Arcey;47.523;6.662;12
+Arbouans;47.499;6.795;10
+Arleuf;47.044;4.023;8
+Arlay;46.761;5.530;7
+Arçon;46.949;6.378;7
+Rigny-sur-Arroux;46.533;4.028;6
+Arces-Dilo;48.083;3.600;6
+Arquian;47.542;2.988;6
+Vendenesse-sur-Arroux;46.628;4.065;6
+Arceau;47.385;5.190;6
+Armeau;48.046;3.322;6
+Arc-sous-Cicon;47.051;6.380;6
+Saint-Germain-lès-Arlay;46.760;5.560;5
+Aromas;46.293;5.481;5
+#FR;Brittany
+Arradon;47.626;-2.823;52
+Argentré-du-Plessis;48.057;-1.146;40
+Arzon;47.549;-2.896;22
+Saint-Armel;48.012;-1.591;17
+Arzano;47.901;-3.440;14
+Arzal;47.517;-2.377;10
+Argol;48.246;-4.316;8
+Saint-Armel;47.573;-2.711;8
+#FR;Centre-Val de Loire
+Argenton-sur-Creuse;46.590;1.520;53
+Ardentes;46.742;1.834;34
+Argent-sur-Sauldre;47.558;2.444;25
+Artannes-sur-Indre;47.275;0.600;23
+Artenay;48.082;1.881;19
+Arrou;48.098;1.129;18
+Armenonville-les-Gâtineaux;48.544;1.647;12
+Arthon;46.694;1.699;10
+Ardon;47.779;1.874;9
+Areines;47.803;1.095;8
+Lury-sur-Arnon;47.127;2.057;7
+Saint-Arnoult-des-Bois;48.492;1.263;7
+Argy;46.941;1.438;6
+Mareuil-sur-Arnon;46.880;2.160;6
+#FR;Corsica
+Aregno;42.581;8.894;6
+#FR;Grand Est
+Ars-sur-Moselle;49.078;6.074;51
+Arcis-sur-Aube;48.534;4.141;29
+Arches;48.119;6.528;18
+Art-sur-Meurthe;48.657;6.267;17
+Clermont-en-Argonne;49.107;5.070;16
+Jouy-aux-Arches;49.061;6.079;16
+Argancy;49.195;6.202;11
+Archettes;48.123;6.537;10
+Arc-en-Barrois;47.948;5.008;9
+Artolsheim;48.208;7.573;8
+Ars-Laquenexy;49.094;6.270;8
+Varennes-en-Argonne;49.227;5.035;7
+Artzenheim;48.116;7.541;6
+Arnaville;49.011;6.030;6
+Arzviller;48.718;7.165;5
+Givry-en-Argonne;48.950;4.888;5
+#FR;Hauts-de-France
+Arques;50.734;2.302;96
+Vitry-en-Artois;50.327;2.980;47
+Ardres;50.858;1.982;42
+Armbouts-Cappel;50.977;2.354;28
+Arleux;50.280;3.104;26
+Arnèke;50.832;2.409;15
+Aubigny-en-Artois;50.350;2.583;14
+Artres;50.295;3.540;11
+Ham-en-Artois;50.589;2.458;10
+Arsy;49.401;2.690;10
+Pas-en-Artois;50.153;2.490;10
+Arrest;50.131;1.615;8
+Arleux-en-Gohelle;50.363;2.872;7
+Arvillers;49.745;2.646;7
+Landrethun-lès-Ardres;50.825;1.960;6
+Gournay-sur-Aronde;49.492;2.675;6
+Bonningues-lès-Ardres;50.793;2.015;6
+Inchy-en-Artois;50.181;3.053;6
+Argoeuves;49.930;2.228;6
+Armancourt;49.373;2.766;6
+Vis-en-Artois;50.248;2.939;6
+#FR;New Aquitaine
+Arcachon;44.661;-1.173;123
+Artigues-près-Bordeaux;44.859;-0.497;66
+Arès;44.766;-1.134;51
+Artix;43.397;-0.573;34
+Arvert;45.741;-1.128;31
+Argentat;45.093;1.938;31
+Arsac;44.997;-0.689;31
+Arcangues;43.437;-1.521;29
+Arudy;43.106;-0.433;24
+Arveyres;44.884;-0.284;18
+Arthez-de-Béarn;43.465;-0.615;16
+Arbonne;43.432;-1.551;15
+Ars-en-Ré;46.208;-1.516;14
+Artiguelouve;43.318;-0.476;13
+Arnac-Pompadour;45.410;1.370;13
+Arette;43.095;-0.717;12
+Ardin;46.474;-0.558;12
+Arbus;43.333;-0.506;11
+Argenton-les-Vallées;46.985;-0.450;11
+Les Artigues-de-Lussac;44.972;-0.140;11
+Archigny;46.673;0.652;11
+Arnac-la-Poste;46.266;1.373;10
+Arzacq-Arraziguet;43.536;-0.412;10
+Arbanats;44.675;-0.396;9
+Archiac;45.522;-0.302;8
+Arros-de-Nay;43.200;-0.287;8
+Ars;45.643;-0.383;8
+Ardillières;46.059;-0.892;8
+Artigueloutan;43.275;-0.246;8
+Argagnon;43.457;-0.682;8
+Arengosse;44.004;-0.788;7
+Aramits;43.121;-0.727;7
+Arçais;46.297;-0.692;6
+Moutiers-sous-Argenton;46.954;-0.392;6
+Arces;45.554;-0.861;6
+Archingeay;45.931;-0.706;6
+Saint-Armou;43.410;-0.308;6
+Aressy;43.276;-0.324;6
+Arthez-d'Asson;43.089;-0.253;5
+Asasp-Arros;43.117;-0.617;5
+#FR;Normandy
+Argences;49.126;-0.166;34
+Arques-la-Bataille;49.881;1.129;26
+Arnières-sur-Iton;48.997;1.104;16
+Saint-Arnoult;49.527;0.671;13
+Tourville-sur-Arques;49.859;1.102;11
+Saint-Arnoult;49.338;0.090;8
+Bois-Arnault;48.815;0.731;7
+Arromanches-les-Bains;49.338;-0.625;6
+Argouges;48.502;-1.397;6
+#FR;Occitanie
+Argeles;42.547;3.023;100
+Aramon;43.891;4.681;41
+Tarascon-sur-Ariège;42.847;1.606;36
+Argelès-Gazost;43.003;-0.099;35
+Arles;42.457;2.635;30
+Arthès;43.956;2.208;23
+Saint-Laurent-des-Arbres;44.055;4.700;19
+Argeliers;43.312;2.910;13
+Armissan;43.188;3.097;13
+Arzens;43.199;2.210;11
+Sainte-Geneviève-sur-Argence;44.803;2.758;10
+Arvieu;44.191;2.662;9
+Arreau;42.905;0.360;9
+Arpaillargues-et-Aureillac;44.001;4.372;9
+Arcambal;44.457;1.514;8
+Argelliers;43.698;3.673;8
+Villecomtal-sur-Arros;43.400;0.200;8
+Ferrières-sur-Ariège;42.943;1.616;7
+Arrens-Marsous;42.950;-0.217;7
+Serres-sur-Arget;42.969;1.519;7
+Daumazan-sur-Arize;43.144;1.307;7
+Arignac;42.871;1.600;6
+Les Bordes-sur-Arize;43.105;1.370;5
+Artigat;43.136;1.440;5
+Arras-en-Lavedan;42.992;-0.127;5
+Laroque-des-Arcs;44.476;1.468;5
+#FR;Pays de la Loire
+Arnage;47.926;0.187;60
+Arthon-en-Retz;47.117;-1.939;29
+Argentré;48.084;-0.641;25
+Arçonnay;48.397;0.087;22
+Aron;48.297;-0.559;16
+Chazé-sur-Argos;47.617;-0.892;9
+Arquenay;47.986;-0.570;5
+#FR;Provence-Alpes-Côte d'Azur
+Roquebrune-sur-Argens;43.443;6.638;125
+Puget-sur-Argens;43.456;6.685;69
+Les Arcs;43.463;6.479;59
+Les Arnavaux;43.335;5.380;54
+Arenc;43.316;5.367;16
+La Roche-des-Arnauds;44.562;5.955;10
+Montfort-sur-Argens;43.473;6.120;9
+#FR;Île-de-France
+Paris 13e Arrondissement;48.826;2.360;1778
+Paris 11e Arrondissement;48.858;2.380;1443
+Paris 12e Arrondissement;48.835;2.435;1403
+Paris 10e Arrondissement;48.877;2.359;835
+Arnouville;48.983;2.417;128
+Arpajon;48.589;2.247;97
+Saint-Germain-lès-Arpajon;48.597;2.265;87
+Gretz-Armainvilliers;48.741;2.731;78
+Saint-Arnoult-en-Yvelines;48.571;1.940;57
+Armentières-en-Brie;48.978;3.021;13
+Arbonne-la-Forêt;48.414;2.567;10
+Arnouville-lès-Mantes;48.910;1.731;8
+Arronville;49.180;2.114;7
+#GB;England
+Armthorpe;53.535;-1.053;129
+Arlesey;52.007;-0.266;56
+Armitage;52.742;-1.883;46
+Arundel;50.854;-0.554;33
+Henley in Arden;52.290;-1.778;29
+Arnside;54.202;-2.834;23
+Craven Arms;52.443;-2.836;23
+Hampton in Arden;52.425;-1.703;17
+Thorp Arch;53.916;-1.320;15
+Arne;50.693;-2.040;13
+Ardingly;51.049;-0.077;12
+Ardleigh;51.926;0.985;9
+Arlecdon;54.554;-3.470;8
+Arlington;51.759;-1.836;6
+#GB;Northern Ireland
+Armagh;54.350;-6.667;148
+Ardglass;54.263;-5.610;17
+#GB;Scotland
+Armadale;55.883;-3.700;127
+Ardrossan;55.650;-4.807;105
+Isle of Arran;55.581;-5.212;51
+Ardrishaig;56.016;-5.448;13
+Ardersier;57.567;-4.038;11
+#GB;Wales
+Dyffryn Ardudwy;52.777;-4.065;17
+#GE;Abkhazia
+Arak’ichi;42.845;41.253;9
+#GE;Samtskhe-Javakheti
+Didi Arakali;41.305;43.661;6
+#GI;
+Reclamation Areas;36.144;-5.357;137
+Town Area;36.122;-5.349;32
+#GR;Attica
+Argithéa;37.975;23.886;10
+#GR;Central Greece
+Néa Artáki;38.520;23.633;103
+Artemísio;39.010;23.228;34
+Aráchova;38.480;22.584;24
+Árma;38.351;23.486;11
+Arkítsa;38.743;23.033;8
+#GR;Central Macedonia
+Aridaía;40.973;22.056;66
+Arnaía;40.487;23.595;23
+Aravissós;40.844;22.302;15
+Arsénio;40.714;22.159;14
+Árnissa;40.796;21.836;14
+Aréthousa;40.744;23.588;7
+Archángelos;41.082;22.279;5
+#GR;Crete
+Arkalochóri;35.146;25.265;85
+Ano Arhanes;35.233;25.167;39
+Arménoi;35.429;24.158;32
+Arvi;34.992;25.455;7
+#GR;East Macedonia and Thrace
+Arrianá;41.081;25.695;149
+Arísvi;41.070;25.590;11
+Áratos;41.081;25.552;9
+#GR;Epirus
+Archángelos;39.093;20.702;8
+#GR;Ionian Islands
+Argostólion;38.181;20.489;98
+Argási;37.763;20.924;14
+Argyrádes;39.435;19.976;7
+Agios Geórgios Argyrádon;39.427;19.949;5
+#GR;Peloponnese
+Aría;37.620;22.552;35
+Aria;37.574;22.835;21
+Arkhaía Kórinthos;37.910;22.884;19
+Aristoménis;37.086;21.840;17
+Arfará;37.156;22.045;13
+Áris;37.099;22.004;10
+Archaío Limáni;37.931;22.893;10
+Areópoli;36.666;22.381;9
+Arakhnaíon;37.679;22.958;6
+ArchaÍes Kleonés;37.823;22.751;6
+Argolikón;37.620;22.799;6
+#GR;South Aegean
+Archángelos;36.215;28.115;78
+Artemón;36.982;24.724;8
+Ágios Arsénios;37.061;25.391;7
+#GR;Thessaly
+Arméni;39.488;22.698;17
+Artesianó;39.402;21.896;14
+Argyropoúli;39.826;22.307;13
+Argalastí;39.226;23.219;13
+Ardáni;39.632;21.786;6
+#GR;West Greece
+Archaía Olympía;37.648;21.627;112
+Arkoúdi;37.847;21.110;13
+Aroanía;37.885;22.012;13
+Archontochóri;38.701;21.039;12
+Arachovítika;38.325;21.848;7
+Káto Arachovítika;38.329;21.843;6
+#GR;West Macedonia
+Argos Orestiko;40.454;21.259;75
+Armenokhórion;40.803;21.461;10
+Árdassa;40.477;21.634;9
+#GT;Chiquimula
+San José La Arada;14.723;-89.586;24
+#HN;Atlántida Department
+Nueva Armenia;15.796;-86.498;14
+#HN;Colón Department
+Quebrada de Arena;15.767;-85.917;27
+#HN;Copán Department
+Los Arroyos;14.650;-88.883;9
+Nueva Armenia;15.033;-89.100;9
+#HN;Cortés Department
+Armenta;15.500;-88.050;30
+#HN;El Paraíso Department
+Araulí;13.973;-86.545;12
+#HN;Olancho Department
+Arimís;14.783;-86.000;18
+#HN;Santa Bárbara Department
+Arada;14.846;-88.301;29
+#HN;Valle Department
+Aramecina;13.742;-87.710;72
+#HN;Yoro Department
+Arenal;15.350;-86.833;17
+Armenia;15.467;-86.367;15
+#HT;Nord-Ouest
+Arcahaie;19.817;-72.917;41
+#HU;Borsod-Abaúj-Zemplén
+Arló;48.183;20.267;35
+Arnót;48.131;20.858;25
+Ároktő;47.733;20.950;11
+#HU;Csongrád
+Árpádhalom;46.617;20.550;6
+#HU;Hajdú-Bihar
+Ártánd;47.117;21.767;6
+#HU;Pest County
+Árpádföld;47.533;19.197;62
+#HU;Szabolcs-Szatmár-Bereg
+Aranyosapáti;48.206;22.259;21
+#ID;Aceh
+Keudee Aron;4.215;96.179;0
+#ID;Bengkulu
+Argamakmur;-3.423;102.189;0
+#ID;East Java
+Arosbaya;-6.944;112.839;0
+Arjasa;-8.121;113.747;0
+Arjasa;-6.860;115.285;0
+Argomulyo;-8.050;112.705;0
+Ardirejo;-8.124;112.573;0
+Argotirto Krajan;-8.289;112.688;0
+Ares Tengah;-6.891;113.779;0
+Ares Tengah;-6.973;113.919;0
+Ares Tengah;-6.927;114.051;0
+Ares Tengah;-6.964;114.104;0
+Ares Tengah;-6.951;114.006;0
+#ID;East Nusa Tenggara
+Arwea;-8.738;121.487;0
+#ID;Papua
+Armopa;-2.341;139.633;0
+Arso;-2.903;140.766;0
+Arbais;-1.739;138.404;0
+#ID;West Java
+Arjasari;-7.337;108.101;0
+Argasari;-7.325;108.206;0
+#ID;West Sumatra
+Arosuka;-0.952;100.621;0
+#IE;Connacht
+Ardrahan;53.157;-8.806;5
+#IE;Leinster
+Arklow;52.794;-6.150;134
+Artane;53.387;-6.214;53
+Ardee;53.860;-6.541;49
+#IE;Munster
+Ardnacrusha;52.709;-8.614;14
+Ardfinnan;52.312;-7.875;9
+Ardfert;52.323;-9.778;7
+#IE;Ulster
+Ardara;54.764;-8.408;7
+#IL;Central District
+Bet ‘Arif;31.996;34.934;11
+#IL;Northern District
+‘Aramsha;33.087;35.227;17
+#IL;Southern District
+‘Arugot;31.735;34.770;12
+#IN;Andhra Pradesh
+Arempudi;17.270;82.375;51
+#IN;Assam
+Barbari (AMC Area);27.491;94.933;29
+#IN;Bihar
+Arak;25.612;84.222;61
+#IN;Chhattisgarh
+Arjunda;20.946;81.202;49
+#IN;Goa
+São José de Areal;15.255;74.015;102
+Arambol;15.687;73.704;100
+#IN;Gujarat
+Arsodiya;23.249;72.521;59
+#IN;Himachal Pradesh
+Arki;31.152;76.967;33
+Arhāl;31.209;77.700;9
+#IN;Jammu and Kashmir
+Arwani;33.782;75.067;118
+#IN;Jharkhand
+Arā;23.760;85.541;135
+Arsande;23.430;85.351;96
+Aralgoria;23.752;86.364;46
+#IN;Karnataka
+Arshakunti;13.078;77.422;106
+Arkula;12.874;74.943;51
+#IN;Madhya Pradesh
+Vehicle Factory Area Jabalpur;23.227;79.977;81
+Ārya;22.921;76.943;16
+#IN;Maharashtra
+Artist Village;19.032;73.043;60
+Ārak;20.302;77.276;15
+#IN;Odisha
+Arjyapalli Marine;19.317;84.974;80
+#IN;Tamil Nadu
+Arumbāvūr;11.381;78.730;125
+Aravakkurichchi;10.776;77.909;124
+Arachchalūr;11.163;77.701;120
+Arasūr;11.087;77.115;115
+Arimalam;10.255;78.884;89
+Ariyur;12.876;79.103;73
+Arumbanūr;9.994;78.192;61
+Arakandanallūr;11.972;79.223;57
+Aruvankad;11.363;76.758;52
+#IQ;Dhi Qar
+Ar Rifā‘ī;31.721;46.108;0
+#IQ;Kirkuk
+Ar Riyāḑ;35.270;43.911;0
+#IR;Alborz Province
+Ārdaheh;36.020;50.783;7
+Ārān;35.860;50.689;6
+#IR;Ardabil Province
+Ārāllū;38.144;48.424;26
+#IR;Chaharmahal and Bakhtiari
+Ardal;32.000;50.662;101
+#IR;East Azerbaijan
+Ārūq;37.137;46.146;45
+Arbaţān;38.484;45.717;16
+Arzanaq;37.992;47.217;11
+Ardalān;38.019;47.233;6
+#IR;Fars
+Ārdaḵān;30.260;51.985;146
+Ard;27.728;53.627;51
+#IR;Hormozgan
+Armak;26.832;54.450;7
+#IR;Ilam Province
+Arkavaz;33.383;46.598;120
+#IR;Isfahan
+‘Alī ‘Arab;32.859;50.656;12
+#IR;Kerman
+Arjomand;28.912;58.732;7
+#IR;Kermanshah Province
+Ārān;34.411;47.925;7
+#IR;Khuzestan
+Arvand Kenār;29.978;48.518;112
+#IR;Kurdistan Province
+Ārmardeh;35.932;45.796;23
+#IR;Māzandarān
+Araţeh;36.491;52.951;103
+#IR;Qazvin Province
+Ardāq;36.053;49.824;50
+Ārāsanj-e Bālā;35.697;50.090;37
+Ārāsanj-e Pā’īn;35.711;50.079;11
+#IR;Razavi Khorasan
+Arghā;35.236;58.219;26
+‘Abbāsābād-e ‘Arab;36.673;57.486;19
+Kalāteh-ye ‘Arab;36.617;57.620;14
+#IR;Semnan
+Ārādān;35.249;52.494;63
+#IR;Tehran
+Arjomand;35.815;52.512;11
+Ārū;35.670;52.404;8
+#IR;Yazd Province
+Deh-e ‘Arab;31.027;53.040;9
+#IT;Abruzzo
+Arischia;42.418;13.341;10
+Arielli;42.260;14.310;6
+Archi;42.091;14.383;6
+Ari;42.290;14.259;5
+Arsita;42.503;13.785;2
+#IT;Aosta Valley
+Montan-Angelin-Arensod;45.728;7.276;23
+Arnad;45.647;7.717;10
+Arvier;45.702;7.163;7
+Arpuilles;45.754;7.306;5
+#IT;Apulia
+Aradeo;40.129;18.130;96
+Arnesano;40.337;18.091;26
+Aria Sana;40.329;18.166;8
+#IT;Basilicate
+Armento;40.307;16.066;6
+#IT;Calabria
+Ardore Marina;38.167;16.200;36
+San Marco Argentano;39.557;16.125;25
+Arcavacata;39.358;16.208;18
+San Nicola Arcella;39.843;15.786;13
+Arena;38.562;16.211;9
+Arente;39.383;16.263;7
+Arzona-Pizzinni;38.625;16.047;6
+Ardore;38.192;16.167;4
+Argusto;38.681;16.436;4
+#IT;Campania
+Arenella;40.857;14.223;676
+Ariano Irpino-Martiri;41.160;15.106;98
+Arienzo;41.027;14.498;53
+Cancello-Arnone;41.073;14.025;43
+Arola-Preazzano;40.633;14.433;26
+Arpaia;41.037;14.552;19
+Ariano;40.657;15.025;17
+Arenabianca;40.296;15.691;5
+Arpaise;41.030;14.744;5
+Ariola;40.628;15.435;3
+Cancello ed Arnone;41.073;14.027;0
+#IT;Emilia-Romagna
+Argenta;44.614;11.835;71
+Arceto;44.618;10.725;43
+Argelato;44.640;11.344;26
+San Martino in Argine;44.589;11.607;12
+Argine;44.775;10.634;11
+Villaggio Argentina;43.973;12.675;10
+Ariano Ferrarese;44.942;12.115;9
+Neviano degli Arduini;44.583;10.316;2
+#IT;Friuli Venezia Giulia
+Artegna;46.239;13.154;26
+Arta Terme;46.480;13.020;14
+Arzene;46.000;12.850;13
+Arba;46.146;12.790;10
+Bagnaria Arsa;45.884;13.286;7
+#IT;Lazio
+Artena;41.741;12.907;108
+Ara Nova;41.933;12.240;62
+Area Produttiva;41.682;12.507;22
+Arce;41.578;13.586;22
+Arpino;41.647;13.612;15
+Arsoli;42.042;13.016;15
+Armetta;41.813;12.688;12
+Mantiglia di Ardea;41.677;12.615;11
+Arcinazzo Romano;41.880;13.114;11
+Arci-Empolitana;41.948;12.825;10
+Arillette;41.667;13.349;9
+Arlena di Castro;42.466;11.821;9
+Arnara;41.585;13.388;3
+#IT;Liguria
+Arenzano;44.405;8.683;112
+Arcola;44.118;9.912;59
+Arnasco;44.078;8.107;6
+Cosio di Arroscia;44.077;7.832;2
+Diano Arentino;43.950;8.042;2
+Aquila di Arroscia;44.086;8.005;1
+Armo;44.088;7.915;1
+#IT;Lombardy
+Forze Armate;45.462;9.114;249
+Arese;45.550;9.077;191
+Arluno;45.503;8.942;104
+Arcisate;45.856;8.868;76
+Arconate;45.541;8.849;65
+Arosio;45.719;9.208;50
+Arsago Seprio;45.688;8.735;47
+Arcene;45.577;9.615;46
+Ardenno;46.167;9.647;31
+Solbiate Arno;45.720;8.814;30
+Artogne;45.854;10.166;30
+Arzago d'Adda;45.481;9.564;26
+Ardesio;45.936;9.930;23
+Arlate;45.724;9.442;15
+Ardole San Marino;45.156;10.105;11
+Ripalta Arpina;45.302;9.729;10
+Argegno;45.942;9.126;6
+Arena Po;45.094;9.363;6
+#IT;Piedmont
+Arona;45.759;8.557;130
+Arquata Scrivia;44.688;8.887;50
+Perosa Argentina;44.959;7.192;29
+Arizzano;45.957;8.583;20
+Armeno;45.821;8.446;16
+Arborio;45.496;8.388;8
+Are;45.285;7.893;7
+Arignano;45.040;7.902;7
+Arola;45.809;8.358;2
+Aramengo;45.101;8.000;1
+Arguello;44.583;8.111;0
+#IT;Sardinia
+Arzachena;41.076;9.391;62
+Arbus;39.526;8.600;59
+Arzana;39.917;9.528;25
+Arbatax;39.934;9.706;23
+Golfo Aranci;40.983;9.633;20
+Golfo Aranci;41.006;9.615;20
+Arborea;39.773;8.581;19
+Sant'Anna Arresi;39.006;8.642;15
+Aritzo;39.959;9.193;13
+Palmas Arborea;39.877;8.644;11
+Ardauli;40.084;8.912;9
+Pauli Arbarei;39.662;8.922;6
+Ardara;40.621;8.810;6
+Armungia;39.522;9.381;5
+#IT;Sicily
+Aragona;37.399;13.620;88
+Paradiso degli Aranci;37.430;15.086;20
+Archi;38.195;15.274;10
+Arenella;37.003;15.262;7
+#IT;The Marches
+San Tommaso Tre Archi;43.228;13.775;20
+Arcevia;43.502;12.945;14
+Ponte Armellina Zona Residenziale;43.781;12.712;5
+Arquata del Tronto;42.772;13.294;1
+#IT;Trentino-Alto Adige
+Arco;45.918;10.887;121
+Ponte Arche;46.035;10.873;8
+#IT;Tuscany
+Monte Argentario;42.435;11.120;121
+Arcidosso;42.872;11.536;20
+Arbia;43.293;11.410;16
+Arpiola-Pianfurcano;44.323;9.908;8
+#IT;Umbria
+Arrone;42.583;12.767;15
+#IT;Veneto
+Arcella;45.422;11.888;440
+Arbizzano-Santa Maria;45.495;10.938;51
+Arcole;45.361;11.287;37
+Arcade;45.784;12.220;34
+Arsiero;45.804;11.356;27
+Arzergrande;45.273;12.048;25
+Arcugnano-Torri;45.496;11.548;25
+Arino;45.439;12.054;21
+Ariano;44.946;12.124;18
+Arquà Polesine;45.010;11.740;17
+Soccher-Paiane-Casan-Arsie;46.181;12.310;14
+Arre;45.217;11.929;13
+Arlesega;45.461;11.719;10
+Arzerello;45.274;12.025;9
+Arten;46.008;11.829;9
+Arsiè;45.982;11.758;9
+Arquà Petrarca;45.269;11.720;9
+Zona Artigianale Foroni;45.340;10.735;7
+Arzercavalli;45.244;11.939;6
+#JO;Aqaba
+Ar Rīshah;30.224;35.217;0
+#JO;Karak
+Ar Rabbah;31.269;35.738;42
+#JO;Madaba
+Al ‘Arīḑ;31.558;35.657;0
+#JO;Mafraq
+Ar Ruwayshid;32.502;38.204;0
+#JO;Zarqa
+Ar Ruşayfah;32.017;36.033;0
+#JP;Tokyo
+Arakawa;35.738;139.780;2169
+#JP;Yamagata
+Aratokō;38.184;140.093;129
+#KE;Samburu County
+Archers Post;0.640;37.666;46
+#KG;Chuy Region
+Nizhnyaya Ala-Archa;42.922;74.567;108
+#KG;Osh Region
+Aravan;40.516;72.500;0
+#KH;Kampong Cham
+Areaks Tnaot;12.367;105.638;74
+#KH;Kampong Thom
+Phumĭ Arâng Khnay;12.957;105.489;6
+#KW;Al Asimah
+Ar Rābiyah;29.295;47.933;364
+#KW;Hawalli
+Ar Rumaythīyah;29.312;48.074;581
+#KZ;Aqmola
+Arshaly;50.831;72.180;0
+#KZ;Kostanay
+Arkalyk;50.250;66.904;420
+#KZ;North Kazakhstan
+Arykbalyk;52.956;68.202;0
+#LT;Kaunas
+Ariogala;55.262;23.477;37
+#LY;Jabal al Gharbi
+Ar-Raḥaībāt;31.846;11.844;100
+Ar Rujbān;31.950;12.167;64
+#LY;Murzuq District
+Umm al Arānib;26.134;14.737;105
+#MA;Casablanca-Settat
+Arbaa Laaounate;32.743;-8.195;57
+#MA;Oriental
+Kariat Arkmane;35.107;-2.747;59
+#MA;Rabat-Salé-Kénitra
+Ar Rommani;33.528;-6.603;134
+Arbaoua;34.902;-5.949;33
+#MA;Souss-Massa
+Souk El Arba Des Aït Baha;30.070;-9.155;62
+Argana;30.782;-9.120;0
+Arazane;30.503;-8.606;0
+#MH;Arno Atoll
+Arno;7.067;171.554;21
+#MK;Grad Skopje
+Arnakija;41.986;21.287;7
+#MK;Kichevo
+Arangel;41.595;21.023;6
+#MK;Resen
+Arvati;40.944;21.115;5
+#ML;Taoudénit
+Araouane;18.905;-3.526;40
+#MN;Central Aimak
+Argalant;47.942;105.896;20
+Arhust;47.794;107.883;0
+Ar-Asgat;48.262;105.412;0
+#MN;Middle Govĭ
+Argatay;45.767;107.983;0
+#MN;Övörhangay
+Arguut;45.463;102.421;0
+#MR;Nouakchott South
+Arafat;18.046;-15.972;0
+#MU;Pamplemousses
+Arsenal;-20.106;57.535;26
+#MX;Aguascalientes
+Arboledas Paso Blanco [Fraccionamiento];21.964;-102.302;33
+Arellano;21.801;-102.275;14
+Los Arquitos;21.922;-102.386;11
+Jaltiche de Arriba;21.775;-102.788;11
+Centro de Arriba;21.732;-102.499;11
+Soledad de Arriba;22.433;-102.307;8
+Los Arenales;21.963;-102.322;7
+#MX;Baja California
+El Rosario de Arriba;30.060;-115.724;17
+Artículo Ciento Quince;32.081;-116.575;8
+#MX;Baja California Sur
+Villa Alberto Andrés Alvarado Arámburo;27.644;-113.385;69
+#MX;Campeche
+Isla Arena;20.691;-90.453;8
+#MX;Chiapas
+Punta Arena;17.746;-92.059;14
+Arroyo Granizo;17.037;-91.426;13
+Arimatea;17.341;-91.876;13
+Arroyo Grande;17.191;-92.872;12
+El Arenal;15.173;-92.699;12
+Arroyo Palenque;17.392;-92.104;11
+Arvenza Uno;16.780;-92.720;11
+Puerto Arista;15.934;-93.809;9
+El Arenal;15.083;-92.486;9
+Ponciano Arriaga;16.488;-92.626;8
+Artículo 27;16.269;-91.859;8
+Molino los Arcos;16.746;-92.609;8
+La Arena;17.115;-91.522;8
+Arroyo Delicias;16.117;-90.551;6
+Arroyo Jerusalén;17.102;-91.263;6
+Platanar Arriba 1ra. Sección A (La Florida);17.554;-93.297;6
+El Arenal;14.810;-92.188;5
+Río Arriba Salvación;15.147;-92.701;5
+Monte Flor Arriba;15.320;-92.571;5
+#MX;Coahuila
+Arteaga;25.445;-100.847;84
+El Porvenir (El Porvenir de Arriba);25.774;-103.325;17
+San Francisco de Arriba;25.750;-103.157;12
+Sofía de Arriba;25.940;-103.152;6
+#MX;Durango
+Arcinas;25.776;-103.409;16
+Arturo Martínez Adame;25.832;-103.385;13
+El Arenal;24.060;-104.431;10
+Arroyo de Lajas;25.942;-106.298;9
+#MX;Guanajuato
+Arandas;20.725;-101.373;77
+San Juan Pan de Arriba;21.472;-100.919;29
+El Recuerdo de Ancón (Xoconoxtle de Arriba);20.638;-101.127;24
+Delgado de Arriba;20.723;-100.903;20
+Corral de Piedras de Arriba;20.977;-100.594;20
+San Jerónimo de Araceo;20.326;-101.182;20
+Magdalena de Araceo;20.310;-101.181;18
+Hacienda Arriba;21.231;-101.705;16
+San Miguel del Arenal;20.991;-101.486;12
+Orduña de Arriba;20.765;-100.793;12
+Los Arcos;21.049;-101.687;12
+San José de Rancho Nuevo (Los Arrieros);21.596;-101.004;12
+Hoya de Cintora (La Hoya de Arriba);20.364;-101.208;10
+Corralejo de Arriba;20.897;-100.654;10
+Aratzipu;20.401;-101.871;10
+Sauz de Armenta;20.850;-101.755;9
+Tulillo de Arriba;21.068;-100.472;9
+Misión de Arnedo;21.231;-100.252;9
+La Arcina;20.943;-101.613;9
+Pozo de Aróstegui (Las Correas);20.355;-101.142;9
+Arperos;21.104;-101.398;9
+Arroyo Colorado;20.009;-100.623;8
+El Pedregal de Arriba;20.400;-101.706;7
+San José de Araceo;20.378;-101.165;7
+Arboledas de los López Primera Sección;21.046;-101.584;7
+El Cerrito del Arenal;20.971;-100.436;6
+Arreguín de Arriba;20.415;-100.837;6
+Fraccionamiento Arboledas;20.955;-101.279;6
+Arroyo Seco;20.999;-101.812;6
+San Agustín el Alto (La Araña);20.598;-101.375;6
+San Isidro del Arenal;20.905;-101.439;5
+El Arenal de Abajo;20.974;-100.450;5
+Arroyo de la Luna;20.023;-100.593;5
+#MX;Guerrero
+Paso de Arena;18.303;-100.846;23
+Dos Arroyos;17.022;-99.650;18
+Arcelia del Progreso;16.736;-98.645;14
+Aratichanguio;18.480;-101.361;14
+Arenal de Álvarez (Arenal de Paco);17.126;-100.455;13
+El Arenal;16.788;-99.713;10
+Arenal de Gómez (Primer Arenal);17.139;-100.458;10
+Arroyo Grande;18.336;-100.884;8
+Arroyo Grande;18.679;-100.690;8
+Arroyo Cumiapa;16.875;-98.616;8
+Arroyo Prieto;17.073;-98.310;6
+Arroyo Gente;16.730;-98.198;5
+Arroyo de Limón;16.802;-99.256;5
+Arroyo San Pedro;17.037;-98.724;5
+Arenal del Centro (La Máquina);17.134;-100.459;5
+#MX;Hidalgo
+El Arenal;20.224;-98.909;29
+Residencial Arboledas;20.064;-99.302;11
+Arbolado;20.559;-99.328;9
+Árbol Grande;20.213;-99.175;8
+Arambó;20.238;-99.081;8
+La Arena;21.273;-98.949;7
+Arenalito;20.504;-99.178;6
+Los Arcos;20.176;-98.448;6
+#MX;Jalisco
+Las Pintas de Arriba;20.576;-103.324;228
+El Arenal;20.776;-103.694;116
+Lo Arado;19.621;-104.534;36
+San Juan de los Arcos;20.605;-103.719;17
+Chipinque de Arriba;21.432;-101.907;8
+El Coahuayote (El Arco);19.610;-103.356;7
+La Arbolada Plus;20.537;-103.364;6
+#MX;Michoacán
+Arteaga;18.357;-102.291;105
+Ario de Rayón;20.026;-102.347;85
+Arantepacua;19.595;-101.969;27
+Isaac Arriaga (Santa Ana Mancera);20.246;-101.494;22
+Aranza;19.663;-102.024;19
+Araró;19.911;-100.825;14
+El Arroyo Colorado;19.349;-102.056;10
+Arandín;19.401;-102.121;8
+Arroyo Seco;19.203;-100.584;8
+El Arco;20.254;-101.573;8
+Aracurio;19.773;-101.468;7
+Araparícuaro (Aparícuaro);19.328;-102.284;6
+Arúmbaro;19.881;-101.195;6
+Arocutín;19.557;-101.696;6
+San Nicolás Arroyo Hondo;18.535;-100.862;5
+#MX;Morelos
+Los Arcos;18.887;-99.024;54
+Colonia las Arboledas;18.785;-98.940;14
+#MX;México
+San Pedro Arriba;19.484;-99.564;70
+Arenal;19.381;-98.943;67
+Arbolada los Sauces;19.816;-99.044;52
+Arroyo Vista Hermosa;19.338;-99.549;32
+Santa María Aranzazú (Santa María);18.988;-99.651;26
+Ocuilan de Arteaga;18.979;-99.417;20
+El Arco;19.225;-100.132;18
+San Pedro Arriba 3ra. Sección;19.501;-99.557;18
+Los Arana;19.709;-99.502;16
+Colonia Arboledas (San Andrés);19.203;-99.581;12
+Barrio de Arriba de San Juan Xoconusco;19.320;-100.270;12
+La Planada (El Arenal);19.333;-99.677;11
+San Antonio Arroyo Zarco;20.088;-99.734;9
+Tlaltenango Arriba;19.473;-99.595;9
+San Pedro Arriba 4ta. Sección (Cinco Reales);19.487;-99.567;9
+San José del Arenal;18.866;-99.708;8
+Las Arenas (San Agustín);19.991;-99.729;8
+Arenal;19.413;-99.301;6
+#MX;Nayarit
+El Arrayán;22.334;-105.410;9
+El Paranal (Arocha);21.275;-105.081;5
+#MX;Nuevo León
+Doctor Arroyo;23.672;-100.182;103
+Aramberri;24.098;-99.815;25
+Artemio Treviño;25.835;-100.143;18
+#MX;Oaxaca
+Macuilxóchitl de Artigas Carranza;17.016;-96.540;26
+Santo Domingo Armenta;16.332;-98.378;26
+Arroyo Choápam;17.970;-96.157;16
+Arroyo de Enmedio;18.497;-96.547;15
+El Arador;16.541;-97.182;15
+Arroyo Limón;17.900;-95.962;14
+Arroyo de Banco;17.803;-96.348;13
+Cerro Armadillo Grande;17.866;-96.309;13
+Arroyo Chical (Nuevo Arroyo Chicali);18.216;-96.337;12
+Arroyo Zapotillo;18.076;-96.544;12
+San Antonio Arrazola;17.040;-96.790;11
+San Marcos Arteaga;17.720;-97.861;11
+Arroyo Metate;18.006;-95.930;10
+Arroyo Espuma;18.061;-96.549;9
+Rodeo Arroyo Pepesca;17.962;-96.079;8
+Arroyo Grande;18.099;-96.498;8
+Arroyo de Pita;18.393;-96.362;8
+Arroyo Blanco;17.540;-95.862;7
+Arroyo Carrizal;17.448;-95.438;7
+Arroyo Frijol;17.923;-96.186;6
+Arroyo Murciélago;18.146;-96.547;6
+Laguna Arroyo Grande;18.086;-96.422;6
+Santo Tomás de Arriba;16.777;-96.236;6
+Arroyo Peña Amarilla;17.539;-95.260;6
+Arroyo Camalote;18.089;-96.407;6
+Arroyo de Piedra;17.573;-95.848;6
+Esperanza Arroyo la Gloria;17.965;-95.976;5
+Arroyo Tigre;18.132;-96.442;5
+Arroyo Venado (Sección Tercera);18.080;-96.529;5
+#MX;Puebla
+Domingo Arenas;19.140;-98.457;59
+Analco de Ponciano Arriaga (Santa Cruz Analco);19.264;-98.500;25
+Artículo Primero Constitucional;18.974;-98.158;14
+San Antonio Arenillas;18.950;-98.177;5
+#MX;Querétaro
+Arcila;20.411;-100.109;39
+Purísima de Arista;21.312;-99.512;23
+Arroyo Seco;21.548;-99.689;14
+#MX;Quintana Roo
+Puerto Arturo;19.659;-89.067;6
+#MX;San Luis Potosí
+Villa de Arista;22.643;-100.848;76
+Ponciano Arriaga;22.262;-98.590;67
+Villa de Arriaga;21.909;-101.382;54
+Arroyos;22.055;-100.905;14
+Las Armas;21.697;-98.968;10
+Barrio de Arriba;21.332;-98.829;7
+Polocote de Arriba;22.959;-101.131;6
+San José del Arbolito;22.679;-100.844;6
+Armadillo de los Infante;22.245;-100.656;3
+#MX;Sinaloa
+Las Arenitas;24.373;-107.536;18
+Campo la Arrocera;25.845;-108.918;17
+Ejido la Arrocera;24.464;-107.384;10
+Agua de las Arenas;25.861;-108.711;7
+La Arrocera;25.820;-108.861;7
+Argentina Dos;24.717;-107.429;6
+Los Arredondo (Los Arredondo de San Pedro);24.784;-107.591;5
+#MX;Sonora
+Arizpe;30.337;-110.166;17
+Arivechi;28.928;-109.187;7
+#MX;Tabasco
+Quintín Arauz;18.367;-93.214;52
+Arena 1ra. Sección;18.201;-93.367;31
+Arroyo Hondo Abejonal;17.977;-93.410;16
+Arena de Hidalgo;17.457;-91.588;13
+Arena 6ta. Sección (La Bolsa);18.162;-93.395;12
+Acachapan y Colmena 2da. Sección (La Arena);18.047;-92.825;10
+Pejelagartero 1ra. Sección (El Arroyito);18.027;-93.784;5
+Arena 5ta. Sección;18.174;-93.419;5
+#MX;Tamaulipas
+Argüelles;26.190;-98.471;5
+#MX;Tlaxcala
+Domingo Arenas (La Calera);19.517;-98.475;5
+#MX;Veracruz
+Fraccionamiento Arboledas San Ramón;19.094;-96.157;60
+Arroyo del Maíz Uno;20.537;-97.415;33
+Plan de Arroyos;19.893;-97.110;29
+Chuniapan de Arriba;18.348;-95.181;24
+Arroyo Hondo;20.023;-96.875;22
+Arboledas;19.207;-96.214;22
+Texalpan de Arriba;18.429;-95.244;21
+Arenal Santa Ana;17.790;-95.771;16
+El Arenal;20.268;-97.593;14
+Arroyo del Potrero;20.145;-97.066;14
+El Arenal;20.252;-97.515;11
+Arbolillo;18.817;-95.837;11
+Arroyo San Isidro;18.487;-95.413;10
+Arroyo Azul;18.823;-96.684;10
+Lomas de Arena;20.410;-97.161;10
+Arroyo del Arco;20.359;-97.339;10
+Arroyo Blanco;20.215;-97.060;9
+Arnatepec;20.793;-98.408;8
+Fernando López Arias;17.548;-94.290;8
+Fernando López Arias;18.347;-95.939;8
+Arroyo del Soldado (Arroyo del Obispo);18.316;-95.779;8
+Dos Arroyos;19.867;-96.708;8
+Arroyo Colorado (Cruz Verde);17.539;-95.693;8
+Cerro Amarillo de Arriba;18.424;-95.243;8
+Plan de Arroyo;17.246;-94.611;7
+El Arenal;19.426;-96.375;7
+Los Arrecifes;18.534;-94.856;7
+Colonia las Arboledas;20.592;-97.425;7
+Arroyo Zacate;17.727;-95.797;7
+Zanjas de Arena;20.206;-97.017;6
+El Arco;19.933;-97.240;6
+Arroyo Frío;19.965;-96.765;6
+Arroyo Largo;18.414;-95.415;6
+Anclón y Arenal;20.436;-97.117;6
+Ideal de Arriba;18.434;-96.102;6
+#MX;Zacatecas
+La Arquería;22.274;-101.823;10
+Boquilla de Arriba;23.565;-102.893;9
+Jaula de Arriba;22.036;-101.558;6
+#NA;Erongo Region
+Arandis;-22.417;14.974;61
+#NA;Hardap Region
+Aranos;-24.141;19.118;44
+#NA;Karas Region
+Aroab;-26.797;19.653;20
+Ariamsvlei;-28.119;19.836;7
+#NC;South Province
+Artillerie;-22.280;166.439;14
+#NG;Abia State
+Arochukwu;5.389;7.912;108
+#NG;Kwara State
+Omu-Aran;8.134;5.100;145
+Araromi-Opin;8.065;5.256;0
+#NL;Friesland
+Arum;53.130;5.476;10
+#NL;Limburg
+Arcen;51.477;6.181;88
+Arensgenhout;50.888;5.840;5
+#NL;South Holland
+Arkel;51.864;4.994;30
+#NL;Zeeland
+Arnemuiden;51.502;3.675;51
+#NO;Akershus
+Årnes;60.122;11.470;33
+Åros;59.706;10.511;11
+#NO;Trøndelag
+Årnes;63.961;10.226;0
+#NO;Vestfold
+Årøysund;59.183;10.457;21
+#NO;Vestland
+Indre Arna;60.418;5.471;65
+Ytre Arna;60.462;5.433;26
+Årdalstangen;61.236;7.704;14
+Årås;60.777;4.933;6
+#NR;Aiwo District
+Arijejen;-0.525;166.912;24
+#NR;Buada District
+Arenibek;-0.533;166.924;10
+#NR;Ewa District
+Arubo;-0.505;166.932;5
+#NZ;Canterbury
+Aranui;-43.508;172.700;46
+Arthur’s Pass;-42.950;171.567;9
+#NZ;Otago
+Arrowtown;-44.938;168.810;22
+Arthurs Point;-44.983;168.667;13
+#NZ;Waikato Region
+Te Aroha;-37.528;175.710;47
+#NZ;Wellington Region
+Aro Valley;-41.294;174.761;40
+Arakura;-41.228;174.950;32
+#PA;Chiriquí Province
+Puerto Armuelles;8.278;-82.862;117
+Los Algarrobos Arriba;8.520;-82.425;37
+Sioguí Arriba;8.539;-82.684;11
+Paso Canoas Arriba;8.565;-82.822;11
+Bugabita Arriba;8.526;-82.638;11
+Potrerillos Arriba;8.688;-82.492;11
+Guacá Arriba;8.540;-82.494;8
+Dos Ríos Arriba;8.552;-82.398;8
+San Pablo Viejo Arriba;8.483;-82.504;7
+Angostura de Cochea Arriba;8.541;-82.376;6
+Rovira Arriba;8.639;-82.503;4
+Jaramillo Arriba;8.786;-82.423;0
+#PA;Coclé
+Tavidal Arriba;8.674;-80.174;6
+Chiguirí Arriba;8.675;-80.189;5
+Guabas Arriba;8.468;-80.262;5
+#PA;Colón
+Santa Rita Arriba;9.333;-79.792;20
+Arco Iris;9.338;-79.892;0
+#PA;Guna Yala
+Armila;8.663;-77.451;6
+#PA;Herrera Province
+La Arena;7.969;-80.462;72
+La Arena;7.751;-80.592;2
+Pitaloza Arriba;7.642;-80.669;2
+Leones Arriba;7.770;-80.851;1
+Quebrada del Rosario Arriba;7.718;-80.739;0
+#PA;Los Santos Province
+Santa Ana Arriba;7.935;-80.364;10
+Guararé Arriba;7.808;-80.359;4
+Oria Arriba;7.507;-80.206;1
+Cedro Arriba;7.781;-80.531;1
+#PA;Ngöbe-Buglé Comarca
+Camarón Arriba;8.388;-81.996;5
+Paredón Arriba;8.455;-81.194;2
+#PA;Panamá
+Mocambo Arriba;9.078;-79.569;6
+#PA;Panamá Oeste Province
+Nuevo Arraiján;8.926;-79.720;149
+La Arenosa;9.042;-79.950;3
+Nueva Arenosa;8.870;-79.997;3
+Arosemena;8.973;-79.965;1
+Las Ollas Arriba;8.813;-79.901;0
+#PA;Veraguas Province
+Arenas;7.370;-80.859;1
+Leones Arriba;7.754;-81.116;1
+#PE;Amazonas
+Aramango;-5.416;-78.436;0
+#PE;Arequipa
+Arirahua;-15.665;-72.937;7
+#PE;Cuzco Department
+Arin;-13.313;-72.010;7
+#PE;Huancavelica
+Arma;-13.126;-75.542;3
+Huayacundo Arma;-13.534;-75.315;2
+Quito-Arma;-13.529;-75.328;0
+#PE;Huánuco Department
+Arancay;-9.172;-76.749;4
+#PE;Junin
+Aramachay;-11.917;-75.413;7
+#PE;La Libertad
+Aricapampa;-7.806;-77.720;7
+#PE;Lambayeque
+Nueva Arica;-6.873;-79.343;0
+#PE;Lima region
+Arena Baja;-13.149;-76.384;6
+Arahuay;-11.622;-76.669;4
+#PE;Loreto
+Arahuante;-5.311;-75.725;9
+#PE;Piura
+Punta Arena;-4.975;-80.537;9
+La Arena;-5.347;-80.711;0
+Arenal;-4.883;-81.028;0
+#PE;Puno
+Arapa;-15.139;-70.110;9
+#PF;Îles du Vent
+Arue;-17.528;-149.534;95
+#PH;Bicol Region
+Armenia;12.253;123.744;37
+Aroroy;12.511;123.398;35
+#PH;Cagayan Valley
+Aritao;16.298;121.034;80
+#PH;Caraga
+Aras-asan;8.888;126.311;51
+Los Arcos;8.633;125.986;22
+#PH;Central Luzon
+Arenas;15.170;120.686;41
+Arminia;15.436;120.564;35
+#PH;Central Visayas
+Argao;9.879;123.596;61
+#PH;Eastern Visayas
+Arteche;12.264;125.405;50
+#PH;Mimaropa
+Aramawayan;9.342;118.162;36
+Aramayuan;9.170;118.187;35
+Araceli;10.553;119.991;31
+#PH;National Capital Region
+Port Area;14.589;120.967;726
+#PH;Western Visayas
+Aranas Sur;11.563;122.390;45
+Arcangel;11.540;122.346;35
+Aranda;10.236;122.947;31
+Araal;10.419;123.044;26
+#PK;Khyber Pakhtunkhwa
+Arbora;34.462;73.057;87
+#PR;Arroyo
+Arroyo;17.966;-66.061;75
+#PR;Guayanilla
+Magas Arriba;18.017;-66.769;11
+#PR;Humacao
+Candelero Arriba;18.102;-65.837;13
+#PR;San Sebastián
+Hato Arriba;18.356;-67.034;7
+#PR;Toa Baja
+Candelaria Arenas;18.417;-66.217;59
+#PS;West Bank
+‘Arrābah;32.405;35.202;97
+Bet Arye;32.033;35.050;51
+Arţās;31.689;35.187;36
+Ar Rīḩīyah;31.470;35.078;34
+Ar Ramāḑīn;31.380;34.912;32
+Al ‘Araqa;32.471;35.200;21
+‘Arrānah;32.497;35.323;20
+‘Ayn ‘Arīk;31.906;35.143;15
+Shuyūkh al ‘Arrūb;31.617;35.144;15
+‘Arab ar Rashāydah;31.571;35.232;14
+Ar Rāmah;32.359;35.171;10
+‘Arabbūnah;32.511;35.363;8
+‘Arab al Jahālīn;31.759;35.285;7
+‘Arab al Furayjāt;31.356;34.921;6
+Ar Rās;32.251;35.062;5
+#PT;Aveiro
+Aradas;40.621;-8.642;101
+Argoncilhe;41.025;-8.539;87
+Arrifana;40.916;-8.497;69
+Arcos;40.448;-8.442;67
+#PT;Azores
+Arrifes;37.767;-25.700;70
+#PT;Braga
+Arcos;41.522;-8.422;68
+Arões;41.456;-8.214;49
+#PT;Coimbra
+Arganil;40.218;-8.054;116
+Arazede;40.286;-8.650;59
+#PT;Faro
+Armação de Pêra;37.103;-8.357;60
+#PT;Leiria
+Foz do Arelho;39.437;-9.214;13
+Arrimal;39.492;-8.880;5
+#PT;Lisbon
+São Jorge de Arroios;38.729;-9.138;230
+Arruda dos Vinhos;38.984;-9.077;62
+Arranhó;38.954;-9.135;25
+#PT;Madeira
+Arco da Calheta;32.715;-17.150;32
+#PT;Portalegre
+Arronches;39.122;-7.286;32
+#PT;Porto
+Areosa;41.181;-8.588;145
+Arcozelo;41.062;-8.632;144
+Árvore;41.339;-8.718;52
+Argivai;41.377;-8.730;22
+Arcos;41.396;-8.667;8
+#PT;Viana do Castelo
+Areosa;41.718;-8.857;46
+#PT;Viseu
+São João de Areias;40.387;-8.068;19
+Armamar;41.108;-7.691;0
+#PT;Évora
+Arraiolos;38.724;-7.985;0
+#PY;Caaguazú Department
+San José de los Arroyos;-25.533;-56.732;51
+#PY;Central Department
+Areguá;-25.312;-57.385;112
+#PY;Cordillera Department
+Arroyos y Esteros;-25.055;-57.097;25
+#PY;Itapúa
+General Artigas;-26.935;-56.222;41
+#QA;Baladiyat ad Dawhah
+Ath Thumāmah Sab‘ah wa Arba‘ūn;25.239;51.563;223
+Ath Thumāmah Sittah wa Arba‘ūn;25.234;51.541;223
+#QA;Madinat ash Shamal
+Ar Ruways;26.140;51.215;33
+#RO;Alba County
+Baia de Arieş;46.380;23.281;46
+Arieşeni;46.476;22.757;19
+Gura Arieșului;46.430;23.957;5
+#RO;Arad County
+Archiş;46.483;22.050;17
+#RO;Arges
+Argeșelu;44.927;24.871;15
+Arefu;45.333;24.600;13
+Albeştii de Argeş;45.217;24.667;0
+#RO;Bacău County
+Ardeoani;46.533;26.600;25
+Arini;46.350;27.183;13
+Valea Arinilor;46.498;26.509;13
+#RO;Bihor County
+Arpășel;46.739;21.720;9
+#RO;Bistrița-Năsăud County
+Ardan;47.030;24.672;9
+Archiud;46.890;24.439;8
+Arcalia;47.081;24.366;7
+Arșița;47.359;24.835;5
+#RO;Botoșani County
+Arborea;48.051;26.520;8
+#RO;Brașov County
+Arini;45.887;25.566;7
+#RO;Caraș-Severin County
+Armeniş;45.200;22.317;26
+#RO;Constanța County
+Arsa;43.839;28.465;6
+#RO;Covasna County
+Araci;45.812;25.655;14
+Arcuș;45.901;25.777;12
+#RO;Călărași County
+Valea Argovei;44.350;26.783;28
+Arțari;44.567;26.672;6
+#RO;Dolj
+Argetoaia;44.517;23.367;49
+#RO;Gorj County
+Arcani;45.083;23.133;14
+Artanu;44.787;23.222;7
+#RO;Harghita County
+Armășeni;46.354;25.960;7
+#RO;Ialomița County
+Armăşeşti;44.750;26.583;72
+#RO;Iași County
+Aroneanu;47.200;27.600;29
+Arama;47.398;27.114;7
+#RO;Maramureş
+Ardusat;47.650;23.367;25
+Ariniş;47.500;23.233;12
+Arduzel;47.448;23.267;10
+#RO;Mehedinți County
+Baia de Aramă;44.999;22.808;21
+Arginești;44.574;23.415;6
+#RO;Mureș County
+Archita;46.181;25.087;8
+#RO;Neamț County
+Bicazu Ardelean;46.850;25.933;42
+Valea Arini;47.127;26.294;13
+#RO;Olt
+Arvăteasca;43.951;24.386;8
+Arcești Cot;44.458;24.269;8
+Arcești;44.466;24.234;5
+#RO;Prahova
+Ariceştii-Rahtivani;44.950;25.833;88
+Ariceștii Zeletin;45.222;26.180;10
+Arva;44.959;26.161;6
+#RO;Satu Mare County
+Ardud;47.633;22.883;64
+#RO;Sibiu County
+Arpaşu de Jos;45.783;24.617;27
+Arpașu de Sus;45.734;24.619;13
+Armeni;45.966;23.975;8
+#RO;Suceava
+Arbore;47.733;25.933;67
+Arghira;47.454;26.473;12
+Dorna-Arini;47.338;25.407;12
+Argel;47.761;25.470;11
+Argestru;47.382;25.324;7
+#RO;Sălaj County
+Archid;47.345;23.014;5
+#RO;Vaslui County
+Arsura;46.813;28.022;20
+Armășoaia;46.688;27.384;5
+#RO;Vâlcea County
+Armășești;45.018;24.014;7
+#RS;Central Serbia
+Arilje;43.753;20.096;68
+#RS;Vojvodina
+Aradac;45.383;20.301;38
+#RU;Altai
+Artybash;51.793;87.276;12
+#RU;Amur Oblast
+Arkhara;49.424;130.084;104
+#RU;Arkhangelskaya
+Arkhangelo-Shelokhovskaya;61.917;39.100;5
+#RU;Bashkortostan Republic
+Arkhangel’skoye;54.406;56.781;0
+#RU;Bryansk Oblast
+Ardon’;52.735;32.309;28
+#RU;Chelyabinsk
+Argayash;55.488;60.874;101
+#RU;Ivanovo Oblast
+Arkhipovka;56.663;41.254;17
+#RU;Kabardino-Balkariya Republic
+Argudan;43.416;43.911;82
+#RU;Kalmykiya Republic
+Arshan’;46.273;44.220;35
+Artezian;44.946;46.666;21
+#RU;Karachayevo-Cherkesiya Republic
+Nizhniy Arkhyz;43.678;41.460;20
+Arkhyz;43.565;41.278;6
+#RU;Kirov Oblast
+Arbazh;57.679;48.306;39
+Arkul’;57.281;50.044;25
+#RU;Krasnodar Krai
+Arkhipo-Osipovka;44.372;38.530;82
+#RU;Krasnoyarsk Krai
+Artemovsk;54.348;93.436;22
+#RU;Kuzbass
+Artyshta;54.122;86.291;31
+#RU;Magadan Oblast
+Arman’;59.671;150.131;14
+#RU;Mordoviya Republic
+Ardatov;54.845;46.244;86
+#RU;Moscow Oblast
+Arkhangel’skoye;55.855;35.329;36
+Arkhangel’skoye;55.788;37.300;36
+#RU;Nizhny Novgorod Oblast
+Ardatov;55.239;43.096;87
+Ar’ya;57.491;45.967;48
+#RU;North Ossetia–Alania
+Arkhonskaya;43.110;44.513;80
+#RU;Ryazan Oblast
+Ardab’yevo;55.064;41.657;5
+#RU;Sakha
+Artyk;64.181;145.127;6
+#RU;Saratov Oblast
+Arkadak;51.938;43.504;144
+#RU;Sverdlovsk Oblast
+Arti;56.420;58.539;136
+Aramashevo;57.608;61.729;7
+#RU;Tatarstan Republic
+Staroye Arakchino;55.804;48.971;66
+#RU;Tula Oblast
+Arsen’yevo;53.738;36.667;49
+Arkhangel’skoye;53.260;37.696;0
+#RU;Tyumen Oblast
+Aromashevo;56.868;68.645;56
+Armizonskoye;55.949;67.684;47
+#RU;Vladimir Oblast
+Arsaki;56.380;38.475;31
+#RU;Zabaykalskiy (Transbaikal) Kray
+Arbagar;51.944;116.279;7
+#SA;Riyadh Region
+Al Arţāwīyah;26.504;45.348;92
+Ar Rayn;23.543;45.515;27
+#SD;Al Jazirah
+Al Kiremit al ‘Arakiyyīn;14.348;32.944;98
+#SD;Kassala
+Aroma;15.817;36.133;127
+#SD;Northern State
+Argo;19.517;30.417;77
+#SE;Gävleborg
+Arbrå;61.467;16.383;20
+Årsunda;60.516;16.734;10
+#SE;Halland
+Årnäs;57.206;12.213;7
+#SE;Jämtland
+Åre;63.399;13.080;36
+#SE;Kronoberg
+Åryd;56.828;14.979;7
+#SE;Norrbotten
+Arvidsjaur;65.590;19.167;47
+Arjeplog;66.052;17.886;18
+#SE;Skåne
+Arlöv;55.632;13.071;91
+Arkelstorp;56.170;14.291;8
+Arkelstorp;56.200;13.817;8
+Arild;56.275;12.575;7
+#SE;Stockholm
+Årsta;59.298;18.051;168
+Arnö;60.117;18.633;39
+#SE;Södermanland
+Arnö;58.727;17.023;41
+Ärla;59.280;16.679;13
+#SE;Värmland
+Arvika;59.655;12.585;139
+Årjäng;59.392;12.133;33
+#SE;Västmanland
+Arboga;59.394;15.839;108
+#SE;Västra Götaland
+Aröd;57.968;11.785;9
+Ardala;58.361;13.336;7
+#SI;Municipality of Žalec
+Arja Vas;46.259;15.189;5
+#SK;Košice Region
+Arnutovce;48.979;20.495;9
+#SV;La Libertad Department
+Ciudad Arce;13.840;-89.447;101
+#SV;Sonsonate Department
+Armenia;13.744;-89.499;150
+#SY;Al-Hasakah
+‘Arīshah;36.232;40.772;0
+#SY;Aleppo
+Ar Rā‘ī;36.612;37.448;0
+Al ‘Arīmah;36.473;37.721;0
+#SY;Homs
+Ar Riqāmā;34.539;36.919;0
+#SY;Idlib
+Armanāz;36.084;36.503;0
+Arīḩā;35.814;36.610;0
+#SY;Quneitra
+Khān Arnabah;33.184;35.892;0
+#SY;Rif-dimashq
+Ar Ruḩaybah;33.744;36.704;0
+#SY;Suwayda
+‘Arīqah;32.890;36.483;0
+#SY;Tartus
+Ar Rawḑah;35.072;35.914;0
+Arwād;34.856;35.859;0
+#TH;Bangkok
+Arun Amarin;13.767;100.483;199
+Wat Arun;13.741;100.488;141
+#TH;Uthai Thani
+Sawang Arom;15.584;99.861;0
+#TM;Ahal
+Arçman;38.543;57.157;60
+Arapgala;37.346;59.530;41
+Arkadag;38.070;58.068;6
+#TN;Nabeul Governorate
+Bou Arkoub;36.539;10.551;123
+#TN;Siliana Governorate
+Bou Arada;36.353;9.622;132
+El Aroussa;36.383;9.450;29
+#TR;Adana
+Arslanlı;37.317;35.767;7
+#TR;Aksaray
+Armutlu;38.194;33.895;11
+#TR;Antalya
+Arifköy;36.517;30.049;10
+#TR;Artvin
+Ardanuç;41.120;42.069;54
+#TR;Bartın
+Arıt;41.687;32.624;3
+#TR;Batman
+Armutlu;38.259;41.477;7
+#TR;Denizli
+Arıkaya;36.970;29.357;6
+#TR;Diyarbakır Province
+Aralık;37.829;40.680;18
+#TR;Elazığ
+Arıcak;38.563;40.125;52
+#TR;Erzurum
+Aras;39.988;42.306;0
+#TR;Gaziantep
+Araban;37.427;37.689;111
+Arpalı;37.045;36.598;5
+#TR;Hatay
+Ardıçlı;36.730;36.518;39
+#TR;Istanbul
+Arnavutköy;41.068;29.043;36
+Arıköy;41.230;29.004;20
+#TR;Iğdır
+Aralık;39.873;44.519;58
+Aras;39.873;44.528;6
+#TR;Karaman
+Ardıçkaya;36.553;32.750;10
+#TR;Kars Province
+Arpaçay;40.845;43.327;23
+Armutlu;40.086;42.664;8
+Arpalı;40.181;43.520;6
+#TR;Kastamonu
+Araç;41.242;33.328;56
+#TR;Kocaeli
+Arslanbey;40.690;30.031;39
+#TR;Konya
+Argıthanı;38.293;31.715;0
+#TR;Malatya
+Arapgir;39.041;38.495;100
+Arguvan;38.774;38.263;33
+#TR;Mardin
+Arıklı;37.039;40.190;38
+Aran;37.448;40.748;13
+Arpatepe;37.139;40.799;7
+#TR;Mersin
+Arpaçbahşiş;36.646;34.351;73
+Arkum;36.352;34.057;17
+Arıkuyusu;36.438;33.444;5
+Arslanköy;37.019;34.287;0
+#TR;Sakarya
+Arifiye;40.700;30.351;0
+#TR;Samsun
+Arıca;41.142;35.374;6
+#TR;Tokat Province
+Artova;40.116;36.300;62
+#TR;Yalova
+Armutlu;40.519;28.828;0
+#TR;Şanlıurfa
+Arslanlı;36.987;38.101;5
+#TT;Tunapuna/Piarco
+Arouca;10.629;-61.335;121
+#UA;Chernivtsi
+Arshytsya;48.013;25.717;9
+#UA;Crimea
+Arshyntseve;45.301;36.427;345
+Artek;44.554;34.305;23
+Aromatne;45.037;34.399;18
+Aromatne;44.804;33.870;9
+Arkadyevka;45.036;33.915;5
+#UA;Donetsk
+Artemivske;48.703;37.576;15
+Artemivka;47.872;38.638;6
+#UA;Kharkiv
+Artemivka;49.930;37.082;13
+#UA;Kherson
+Arkhanhelske;47.433;33.405;18
+Arkhanhelska Sloboda;46.636;33.705;11
+#UA;Mykolaiv
+Arbuzynka;47.908;31.317;63
+#UA;Odesa
+Artsyz;45.985;29.433;144
+Armashivka;47.249;30.196;7
+#UA;Zakarpattia
+Ardanovo;48.332;22.950;16
+#US;Alabama
+Arab;34.318;-86.496;83
+Argo;33.688;-86.501;41
+Redstone Arsenal;34.684;-86.648;19
+Ariton;31.600;-85.719;7
+#US;Arizona
+Arizona City;32.756;-111.671;105
+Arivaca Junction;31.727;-111.061;11
+Arizona Village;34.853;-114.584;9
+Arivaca;31.575;-111.332;7
+#US;Arkansas
+Arkadelphia;34.121;-93.054;107
+Arkansas City;33.609;-91.207;3
+#US;California
+Lake Arrowhead;34.248;-117.189;124
+Armona;36.316;-119.708;42
+Arnold;38.255;-120.351;38
+Arbuckle;39.017;-122.058;30
+Aromas;36.889;-121.643;26
+San Ardo;36.021;-120.905;5
+#US;Colorado
+Aristocrat Ranchettes;40.109;-104.762;13
+#US;Florida
+Arcadia;27.216;-81.858;79
+Southeast Arcadia;27.186;-81.852;66
+Archer;29.530;-82.519;12
+#US;Georgia
+Arcade;34.078;-83.562;18
+Arlington;31.440;-84.725;14
+Aragon;34.046;-85.056;12
+Arabi;31.832;-83.738;6
+#US;Hawaii
+Wheeler Army Airfield;21.475;-158.034;24
+#US;Idaho
+Arco;43.637;-113.300;9
+Arbon Valley;42.885;-112.594;6
+#US;Illinois
+Arcola;39.685;-88.306;29
+Arthur;39.715;-88.472;23
+Argenta;39.982;-88.823;9
+Aroma Park;41.080;-87.811;7
+#US;Indiana
+Argos;41.238;-86.215;17
+Arcadia;40.176;-86.022;17
+#US;Iowa
+Arnolds Park;43.373;-95.124;12
+Armstrong;43.396;-94.478;9
+#US;Kansas
+Arkansas City;37.062;-97.038;121
+Arma;37.544;-94.700;15
+#US;Kentucky
+Artemus;36.833;-83.842;6
+#US;Louisiana
+Arabi;29.954;-90.005;36
+Arcadia;32.549;-92.920;29
+Lake Arthur;30.081;-92.672;27
+Arnaudville;30.398;-91.932;11
+#US;Maine
+Arundel;43.383;-70.478;36
+Lake Arrowhead;43.664;-70.735;31
+#US;Maryland
+Lake Arbor;38.908;-76.830;98
+Armistead Gardens;39.302;-76.549;38
+Arlington;39.349;-76.683;31
+East Arlington;39.331;-76.668;22
+Arden on the Severn;39.066;-76.579;20
+West Arlington;39.337;-76.695;18
+Arcadia;39.334;-76.568;11
+Locust Point Industrial Area;39.268;-76.592;10
+Canton Industrial Area;39.269;-76.556;9
+#US;Michigan
+Spring Arbor;42.205;-84.553;29
+Argentine;42.791;-83.846;25
+Armada;42.844;-82.884;17
+#US;Minnesota
+Arden Hills;45.050;-93.157;100
+Arnold;46.880;-92.090;30
+Arlington;44.608;-94.081;22
+Argyle;48.333;-96.821;6
+#US;Mississippi
+Arnold Line;31.335;-89.373;17
+#US;Missouri
+Archie;38.482;-94.354;12
+Arcadia;37.588;-90.629;6
+#US;Montana
+King Arthur Park;45.667;-111.123;7
+Arlee;47.162;-114.085;6
+#US;Nebraska
+Arlington;41.453;-96.351;12
+Arapahoe;40.304;-99.900;10
+Arnold;41.422;-100.193;6
+Arthur;41.572;-101.692;1
+#US;New Jersey
+Mount Arlington;40.926;-74.635;53
+#US;New Mexico
+Artesia;32.842;-104.403;120
+Arroyo Seco;36.517;-105.569;18
+Arenas Valley;32.780;-108.192;15
+El Valle de Arroyo Seco;35.963;-106.029;14
+#US;New York
+Arverne;40.591;-73.796;141
+Arrochar;40.598;-74.073;130
+Ardsley;41.011;-73.844;46
+Armonk;41.126;-73.714;43
+Arlington;41.696;-73.897;41
+Arcade;42.534;-78.423;20
+Arkport;42.395;-77.697;8
+#US;North Carolina
+Archdale;35.915;-79.972;116
+Archer Lodge;35.694;-78.376;47
+Arlington;36.227;-80.833;8
+Arapahoe;35.026;-76.825;5
+#US;Ohio
+Archbold;41.521;-84.307;43
+Arcanum;39.990;-84.553;21
+Arlington;40.894;-83.650;15
+Arlington Heights;39.215;-84.456;7
+Arcadia;41.108;-83.517;6
+#US;Oklahoma
+Arkoma;35.355;-94.434;19
+Arapaho;35.578;-98.965;8
+Arnett;36.135;-99.775;5
+#US;Oregon
+Arlington;45.717;-120.201;6
+#US;Pennsylvania
+Ardmore;40.007;-75.285;125
+Archbald;41.495;-75.537;70
+Arlington Heights;40.990;-75.216;63
+Arnold;40.580;-79.767;50
+Pen Argyl;40.869;-75.255;35
+Arendtsville;39.923;-77.299;10
+Lake Arthur Estates;40.961;-80.154;6
+#US;South Carolina
+Arcadia;34.958;-81.991;26
+Arial;34.846;-82.642;25
+Arcadia Lakes;34.054;-80.961;9
+#US;South Dakota
+Arlington;44.364;-97.133;9
+Armour;43.319;-98.347;7
+#US;Tennessee
+Arlington;35.296;-89.661;116
+Ardmore;34.992;-86.847;12
+#US;Texas
+Aransas Pass;27.909;-97.150;85
+Port Aransas;27.834;-97.061;40
+Argyle;33.121;-97.183;39
+Archer City;33.596;-98.626;18
+Arcola;29.496;-95.466;17
+Arroyo Colorado Estates Colonia;26.189;-97.608;10
+Arp;32.225;-95.058;10
+#US;Vermont
+Arlington;43.075;-73.154;12
+#US;Virginia
+Arrington;37.684;-78.901;7
+#US;Washington
+Artondale;47.300;-122.621;127
+Arlington Heights;48.202;-122.062;23
+#US;Wisconsin
+Arcadia;44.253;-91.502;30
+Argyle;42.701;-89.867;8
+Arena;43.166;-89.913;8
+Arlington;43.338;-89.380;8
+#US;Wyoming
+Arapahoe;42.962;-108.490;17
+#VE;Anzoátegui
+Aragüita;9.913;-65.192;45
+#VE;Barinas
+Arismendi;8.480;-68.370;0
+Arauquita;8.708;-69.657;0
+#VE;Falcón
+Boca de Aroa;10.682;-68.298;100
+#VE;Monagas
+Aragua;9.970;-63.487;0
+#VE;Mérida
+Santa Elena de Arenales;8.821;-71.466;0
+Aricagua;8.224;-71.137;0
+Arapuey;9.259;-70.952;0
+#VE;Sucre
+Aricagua;10.239;-63.898;93
+Arenas;10.279;-63.937;63
+#YE;Al Jawf
+Ar Rawḑ;16.061;44.810;0
+#YE;Al Mahwit Governorate
+Ar Rujum;15.458;43.632;0
+#YE;Amanat Alasimah
+Ar Rawḑah;15.433;44.224;0
+#YE;Ibb Governorate
+Ar Ramādī;13.956;43.785;0
+Ar Riḑā’ī;14.017;44.394;0
+Ar Raḑmah;14.220;44.587;0
+#YE;Muhafazat Hadramaout
+Ar Raydah;15.035;50.479;0
+#YE;Shabwah
+Ar Rawḑah;14.467;47.276;0
+#YE;Ta‘izz
+Ar Rawnah;13.756;43.803;0
+Ar Rubū‘;13.780;43.869;0
+#ZA;Free State
+Arlington;-28.029;27.853;47
+#ZA;Gauteng
+Western Areas;-26.350;27.700;23
+#ZA;Mpumalanga
+Arthur’s Seat;-24.651;31.022;16
+#ZA;Western Cape
+Arniston;-34.667;20.231;15
+
+arrecife;Recife;BR
+arapiraka;Arapiraca;BR
+arasatuba;Araçatuba;BR
+arakazhu;Aracaju;BR
+arakazu;Aracaju;BR
+arasazhu;Aracaju;BR
+arakaju;Aracaju;BR
+arakajw;Aracaju;BR
+areka;Arica;CL
+arika;Arica;CL
+aryka;Arica;CL
+artush;Artux;CN
+arwmchy;Ürümqi;CN
+armenija;Armenia;CO
+armeniya;Armenia;CO
+arminia;Armenia;CO
+aramini a;Armenia;CO
+armnstan;Armenia;CO
+armynya;Armenia;CO
+arumenia;Armenia;CO
+arrojo narankho;Arroyo Naranjo;CU
+arrondissement de hambourg mitte;Hamburg-Mitte;DE
+arrondissement daltona;Altona;DE
+arfwrt;Erfurt;DE
+arrondissement de hambourg nord;Hamburg-Nord;DE
+archous;Århus;DK
+arhuzo;Århus;DK
+arosar;Århus;DK
+aran;Oran;DZ
+argel;Algiers;DZ
+argier;Algiers;DZ
+arhel;Algiers;DZ
+arjel;Algiers;DZ
+arxel;Algiers;DZ
+aruje;Algiers;DZ
+ar rasid;Rosetta;EG
+arekusandoria;Alexandria;EG
+arsinoe;Al Fayyum;EG
+arikante;Alicante;ES
+arba mench;Arba Minch;ET
+arba mintch;Arba Minch;ET
+arba mynch;Arba Minch;ET
+arbbaa mincce;Arba Minch;ET
+arrondissement de vaugirard;Paris 15 Vaugirard;FR
+argentoratum;Strasbourg;FR
+arkkhuai;Archway;GB
+ariel;Jerusalem;IL
+aryyyl;Jerusalem;IL
+arrakh;Arrah;IN
+araraha;Arrah;IN
+aruwaru;Alwar;IN
+arahabado;Prayagraj;IN
+arbeel;Erbil;IQ
+arbela;Erbil;IQ
+arbil;Erbil;IQ
+arvila;Erbil;IQ
+arbyl;Erbil;IQ
+arubiru xian;Erbil;IQ
+ar ramadi;Ramadi;IQ
+arwmyh;Orūmīyeh;IR
+arwmyt;Orūmīyeh;IR
+ardabel;Ardabīl;IR
+ardebil;Ardabīl;IR
+artawil;Ardabīl;IR
+ardbyl;Ardabīl;IR
+arok;Arāk;IR
+arbela;Irbid;JO
+arbd;Irbid;JO
+ar rusajfa;Russeifa;JO
+ar rusayfa;Russeifa;JO
+ar russayfah;Russeifa;JO
+arakava;Arakawa;JP
+aruahamadi;Al Aḩmadī;KW
+arumatoi;Almaty;KZ
+ar rabat;Rabat;MA
+ar ribat;Rabat;MA
+armwsyw;Hermosillo;MX
+armwsyyw swnwra;Hermosillo;MX
+arosuta;Alor Setar;MY
+arecipa;Arequipa;PE
+arehkipa;Arequipa;PE
+arekip;Arequipa;PE
+arikipa;Arequipa;PE
+ariqipa;Arequipa;PE
+arekkippa;Arequipa;PE
+arekvipa;Arequipa;PE
+arkypa;Arequipa;PE
+arykyba;Arequipa;PE
+arykypa;Arequipa;PE
+arifvala;Arifwala;PK
+ar rajan;Ar Rayyān;QA
+ar rajjan;Ar Rayyān;QA
+ara raiyana;Ar Rayyān;QA
+ara rayyana;Ar Rayyān;QA
+arrayan;Ar Rayyān;QA
+arryan;Ar Rayyān;QA
+arehnburg;Orenburg;RU
+arenpur;Orenburg;RU
+arcangel;Arkhangel’sk;RU
+archangel;Arkhangel’sk;RU
+arhangeljsk;Arkhangel’sk;RU
+arhankeli;Arkhangel’sk;RU
+arkangeli;Arkhangel’sk;RU
+arkhangel s k;Arkhangel’sk;RU
+arkhangelsk;Arkhangel’sk;RU
+arxanqelsk;Arkhangel’sk;RU
+arakhanjalasaka;Arkhangel’sk;RU
+arkahenjelska;Arkhangel’sk;RU
+arkhanglsk;Arkhangel’sk;RU
+arkhanjelaska;Arkhangel’sk;RU
+arkhanjlsk;Arkhangel’sk;RU
+aruhangerisuku;Arkhangel’sk;RU
+arkwtsk;Irkutsk;RU
+ar riyadh;Riyadh;SA
+ar riaad;Riyadh;SA
+ar rijad;Riyadh;SA
+ar riyad;Riyadh;SA
+ar riyod;Riyadh;SA
+arukadarifu;Al Qadarif;SD
+areppo;Aleppo;SY
+ar rakka;Ar Raqqah;SY
+ara rakaha;Ar Raqqah;SY
+ara rakkaha;Ar Raqqah;SY
+ara raqqaha;Ar Raqqah;SY
+ard ar rum;Erzurum;TR
+arzan ar rum;Erzurum;TR
+arzirum;Erzurum;TR
+ard rwm;Erzurum;TR
+ardrwm;Erzurum;TR
+arzrwm;Erzurum;TR
+aran ya;Alanya;TR
+ardu;Ordu;TR
+ardw;Ordu;TR
+arusa;Arusha;TZ
+aruscha;Arusha;TZ
+aruso;Arusha;TZ
+arwsha;Arusha;TZ
+arkopolis;Little Rock;US
+aralyando;Orlando;US
+arlin nkton;Arlington;US
+arlingtn;Arlington;US
+arlingtan;Arlington;US
+arlinqton;Arlington;US
+arinton;Arlington;US
+arlintana;Arlington;US
+arlynghtwn;Arlington;US
+arlyngtwn tgzas;Arlington;US
+arlyngtwn tygzas;Arlington;US
+arx vorthensis;Fort Worth;US
+arabhim;Irving;US
+arinton;Arlington;US
+arx vainensis;Fort Wayne;US
+arissheck;Jersey City;US
+arfayn;Irvine;US
+arwayn;Irvine;US
+arwra klradw;Aurora;US
+arubakaki;Albuquerque;US
+arufudaida;Al Ḩudaydah;YE
+ar chab;Cape Town;ZA
+arare;Harare;ZW

@@ -1,0 +1,126 @@
+#BI;Kirundo
+Bwambarangwe;-2.583;30.333;63
+#CI;Denguélé District
+Bwangé;9.281;-7.045;11
+#GM;Western
+Bwiam;13.235;-16.086;38
+#IE;Munster
+Bweeng;52.045;-8.726;5
+#MM;Yangon
+Saw Bwar Gyi Kone;16.886;96.128;208
+#NG;FCT
+Bwari;9.280;7.380;0
+#UG;Central Region
+Bweyogerere;0.358;32.663;115
+
+bwsadas mysywnys;Posadas;AR
+bwenoze;Buenos Aires;AR
+bwyns ayrs;Buenos Aires;AR
+bwynws ayrs;Buenos Aires;AR
+bwynws ayrys;Buenos Aires;AR
+bwgra;Bogura;BD
+bwbw dywlasw;Bobo-Dioulasso;BF
+bwbwdywlasw;Bobo-Dioulasso;BF
+bwrgas;Burgas;BG
+bwrghas;Burgas;BG
+bwrgs;Burgas;BG
+bwgwmbwrh;Bujumbura;BI
+bwjmbwra;Bujumbura;BI
+bwjwmbra;Bujumbura;BI
+bwjwmbwra;Bujumbura;BI
+bwrtw nwfw;Porto-Novo;BJ
+bwrtw alyghry;Porto Alegre;BR
+bwrtw falyw;Porto Velho;BR
+bwrtw fylyw;Porto Velho;BR
+bwa fysta;Boa Vista;BR
+bwa wysta;Boa Vista;BR
+bwbrwysq;Bobruysk;BY
+bwrnby;Burnaby;CA
+bwnya;Bunia;CD
+bwkafw;Bukavu;CD
+bwkaww;Bukavu;CD
+bwma;Boma;CD
+bwmh;Boma;CD
+bwant nwar;Pointe-Noire;CG
+bwake;Bouaké;CI
+bwakh;Bouaké;CI
+bwaky;Bouaké;CI
+bwyrtw mwnt;Puerto Montt;CL
+bwjwa;Bozhou;CN
+bwzhw;Bozhou;CN
+bwbayan;Popayán;CO
+bwynawntwra;Buenaventura;CO
+bwkaramanga;Bucaramanga;CO
+bwkaramnga;Bucaramanga;CO
+bwkaramyanja;Bucaramanga;CO
+bwghwta;Bogotá;CO
+bwgwta;Bogotá;CO
+bwgwth;Bogotá;CO
+bwjwta;Bogotá;CO
+bwkhm;Bochum;DE
+bwkhwm;Bochum;DE
+bwkwm;Bochum;DE
+bwrtwfyykhw;Portoviejo;EC
+bwrdw;Bordeaux;FR
+bwrtsmwth;Portsmouth;GB
+bwrt aw brans;Port-au-Prince;HT
+bwdabst;Budapest;HU
+bwdabyst;Budapest;HU
+bwdapst;Budapest;HU
+bwdpst;Budapest;HU
+bwda;Buda;HU
+bwntyanak;Pontianak;ID
+bwgwr;Bogor;ID
+bwkwr;Bogor;ID
+bwrnya;Purnia;IN
+bwnh;Pune;IN
+bwry waly;Borivli;IN
+bwmbay;Mumbai;IN
+bwbal;Bhopal;IN
+bwpal;Bhopal;IN
+bwrwjyrd;Borūjerd;IR
+bwlwnya;Bologna;IT
+bwlwnyh;Bologna;IT
+bwsan;Busan;KR
+bwdghwrytsa;Podgorica;ME
+bwybla;Puebla;MX
+bwyrtw falarta;Puerto Vallarta;MX
+bwkyt myrtajam;Bukit Mertajam;MY
+bwkyt myrtajm;Bukit Mertajam;MY
+bwrt harkwrt;Port Harcourt;NG
+bwkhara;Pokhara;NP
+bwshr;Bawshar;OM
+bwkalba;Pucallpa;PE
+bwrt mwrsby;Port Moresby;PG
+bwrtwbrnss;Puerto Princesa;PH
+bwtwan;Butuan;PH
+bwznan;Poznań;PL
+bwrtw;Porto;PT
+bwkharst;Bucharest;RO
+bwqrst;Bucharest;RO
+bwr swdan;Port Sudan;SD
+bwrtswdan;Port Sudan;SD
+bw syralywn;Bo;SL
+bwrama;Borama;SO
+bwrmt;Borama;SO
+bwrsa;Bursa;TR
+bwrsh;Bursa;TR
+bwrst;Bursa;TR
+bwltafa;Poltava;UA
+bwltymwr;Baltimore;US
+bwstn;Boston;US
+bwstwn;Boston;US
+bwfalw;Buffalo;US
+bwfylw;Buffalo;US
+bwysy;Boise;US
+bwyz;Boise;US
+bwrtland awryghwn;Portland;US
+bwkhara;Bukhara;UZ
+bwkrh;Bukhara;UZ
+bwyrtw la krwz;Puerto La Cruz;VE
+bwwn ma thwt;Buôn Ma Thuột;VN
+bwwn ma twt;Buôn Ma Thuột;VN
+bwrt alyzabyth;Gqeberha;ZA
+bwlwkwan;Polokwane;ZA
+bwlawayw;Bulawayo;ZW
+bwlawyw;Bulawayo;ZW

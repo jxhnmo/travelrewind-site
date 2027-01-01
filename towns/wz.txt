@@ -1,0 +1,4 @@
+#PL;Pomerania
+Wzgórze Mickiewicza;54.343;18.608;24
+
+wznard;Oxnard;US

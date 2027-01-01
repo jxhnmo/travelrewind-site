@@ -1,0 +1,508 @@
+#AF;Kunar
+Tsowkêy;34.692;70.927;0
+#AF;Paktia
+Tsapêraī;33.830;69.919;0
+Tsamkanī;33.803;69.817;0
+#AM;Aragatsotn
+Tsaghkahovit;40.639;44.223;22
+Tsaghkashen;40.503;44.354;6
+Tsilkar;40.720;44.207;6
+Tsamakasar;40.467;43.761;5
+#AM;Armavir
+Tsaghkunk;40.180;44.272;15
+Tsiatsan;40.186;44.269;14
+Tsaghkalanj;40.200;44.231;14
+#AM;Gegharkunik
+Tsovinar;40.160;45.468;46
+Tsovagyugh;40.633;44.961;44
+Tsovasar;40.138;45.191;29
+Tsakkar;40.174;45.222;29
+Tsovak;40.183;45.633;23
+Tsovazard;40.475;45.050;20
+Tsaghkunk;40.578;44.878;10
+#AM;Kotayk
+Tsaghkadzor;40.532;44.723;11
+#AM;Lori
+Tsaghkaber;40.798;44.101;12
+#AM;Shirak
+Tsoghamarg;40.949;43.857;6
+#AM;Tavush
+Verin Tsaghkavan;40.941;45.331;7
+#AT;Burgenland
+Deutsch Tschantschendorf;47.107;16.287;5
+Tschanigraben;47.006;16.315;1
+#AT;Vorarlberg
+Tschagguns;47.074;9.903;22
+#BG;Burgas
+Tsarevo;42.170;27.845;61
+#BG;Razgrad
+Tsar Kaloyan;43.617;26.250;40
+#BG;Ruse
+Tsenovo;43.536;25.658;22
+#BT;Chukha
+Tsimasham;27.099;89.536;29
+#BW;Central
+Tsetsebjwe;-22.416;28.398;52
+#BW;Kgalagadi
+Tshabong;-26.050;22.450;117
+Tshane;-24.033;21.900;10
+#BW;North-West
+Tsau;-20.165;22.456;14
+#BY;Brest
+Tsyelyakhany;52.517;25.843;36
+#CA;British Columbia
+Tsawwassen;49.017;-123.083;216
+Tsleil-Waututh;49.310;-122.981;14
+#CY;Nicosia
+Tséri;35.073;33.323;55
+#CY;Pafos
+Tsáda;34.839;32.475;10
+Tsada - Tremithousa - Tala (Borders);34.834;32.454;0
+#DE;Bavaria
+Tschirn;50.400;11.450;6
+#DE;Brandenburg
+Tschernitz;51.583;14.617;16
+#DZ;Adrar
+Tsabit;28.350;-0.224;12
+#GA;Nyanga
+Tsogni;-2.804;10.161;137
+#GE;Abkhazia
+Ts’alk’ot’i;43.400;40.052;7
+#GE;Adjara
+Tsikhisdziri;41.767;41.755;15
+#GE;Imereti
+Tsqaltubo;42.329;42.598;71
+#GE;Kakheti
+Tsnori;41.618;45.979;48
+Ts’inandali;41.893;45.571;27
+#GE;Kvemo Kartli
+Tsqnet’i;41.695;44.699;72
+Tsalka;41.598;44.091;39
+#GE;Racha-Lechkhumi and Kvemo Svaneti
+Tsageri;42.645;42.769;10
+#GE;Samegrelo and Zemo Svaneti
+Tsalenjikha;42.609;42.067;29
+#GE;Samtskhe-Javakheti
+Tsaghveri;41.804;43.482;6
+#GE;Tbilisi
+Ts’inubani;41.701;45.012;13
+Ts’avk’isi;41.668;44.743;11
+#GR;Central Macedonia
+Tsákoi;40.955;22.038;10
+#GR;Crete
+Tsikalariá;35.476;24.063;15
+#GR;East Macedonia and Thrace
+Palaió Tsiflíki;40.905;24.351;22
+#GR;Epirus
+Tsiflikópoulo;39.656;20.839;16
+#GR;Ionian Islands
+Tsoukaládhes;38.822;20.655;5
+#GR;Thessaly
+Tsarítsani;39.881;22.228;15
+Tsagkaráda;39.388;23.174;5
+#GR;West Macedonia
+Tsotíli;40.261;21.325;26
+#HK;Eastern District
+Wan Tsui Estate;22.261;114.237;95
+Tsui Wan Estate;22.268;114.240;63
+Lai Tak Tsuen;22.278;114.195;62
+Kai Tsui Court;22.262;114.251;34
+#HK;Islands
+Mui Wo Kau Tsuen;22.269;113.986;55
+#HK;Sai Kung District
+Tai Mong Tsai;22.400;114.302;115
+#HK;Sham Shui Po District
+Lai Tsui Court;22.334;114.155;104
+#HK;Tuen Mun
+So Kwun Wat Tsuen;22.385;114.004;52
+#HK;Wong Tai Sin District
+Tsui Chuk Garden;22.346;114.188;101
+Tsz Hong Estate;22.347;114.203;71
+Tsz Man Estate;22.348;114.203;59
+#HK;Yuen Long
+Tung Tau Tsuen;22.453;114.029;139
+#IL;Central District
+Tsur Itshak;32.240;34.998;60
+Tsur Moshe;32.298;34.912;28
+Tsofit;32.194;34.920;13
+Nir Tsvi;31.953;34.863;13
+Bne Tsiyon;32.220;34.868;12
+Tsafriyya;32.004;34.856;10
+H̱ibbat Tsiyon;32.397;34.913;7
+#IL;Haifa
+Tsrufa;32.648;34.947;13
+Ma‘yan Tsvi;32.569;34.941;7
+#IL;Jerusalem
+Tsur Hadassa;31.719;35.097;47
+Tselafon;31.805;34.932;11
+Mesillat Tsiyyon;31.802;35.011;9
+#IL;Northern District
+Shave Tsiyyon;32.981;35.083;13
+Tsuri’el;33.007;35.314;11
+Tsippori;32.745;35.280;10
+Ramat Tsvi;32.592;35.414;7
+#IN;Jammu and Kashmir
+Tsrār Sharīf;33.863;74.765;115
+#IN;Nagaland
+Tseminyu;25.925;94.216;63
+Tsudikong;26.680;94.644;44
+#IT;Trentino-Alto Adige
+Castelbello-Ciardes - Kastelbell-Tschars;46.628;10.907;23
+#JP;Aomori
+Tsuruta;40.752;140.432;129
+#JP;Hokkaido
+Tsukigata;43.335;141.669;37
+Tsurui;43.250;144.296;26
+#JP;Kumamoto
+Tsunagi;32.236;130.476;46
+#JP;Miyazaki
+Tsunō;32.250;131.567;100
+Tsukabaru;32.517;131.333;15
+#JP;Niigata
+Tsugawa;37.681;139.458;100
+#JP;Osaka
+Tsuruhashi;34.665;135.530;59
+Tsumori;34.647;135.481;19
+#JP;Shimane
+Tsuwano;34.467;131.767;69
+#JP;Tokyo
+Tsukiji;35.665;139.770;83
+Waseda-tsurumakichō;35.707;139.725;56
+#KM;Anjouan
+Tsimbeo;-12.206;44.465;126
+#KM;Grande Comore
+Tsidjé;-11.701;43.271;46
+#LS;
+Tsa Kholo;-29.669;27.152;27
+#MN;Arkhangai Province
+Tsahir;48.080;98.852;0
+#MN;Bayan-Ölgii Province
+Tsagaantüngi;49.050;90.450;0
+#MN;Bulgan
+Tsul-Ulaan;47.833;104.500;0
+#MN;Dzabkhan
+Tsagaanchuluut;47.112;96.671;0
+#MN;East Aimak
+Tsagaanders;48.050;114.367;0
+Tsagaan-Owoo;48.400;113.433;0
+#MN;East Gobi Aymag
+Tsomog;45.917;109.067;0
+Tsagaandörvölj;45.798;109.318;0
+#MN;Govi-Altai Province
+Tseel;45.567;95.867;0
+Tsagaan-Olom;46.713;96.526;0
+#MN;Hovd
+Tsetsegnuur;46.600;93.267;0
+Tsenher;46.917;92.117;0
+#MN;Khövsgöl Province
+Tsengel;49.478;100.889;83
+Tsagaannuur;51.356;99.344;0
+#MN;Middle Govĭ
+Tsant;46.183;106.717;0
+Tsagaan-Ovoo;45.507;105.756;0
+#MN;Uvs Province
+Tsetserleg;49.271;94.858;0
+Tsalgar;49.717;93.267;0
+Tsagaanhayrhan;49.400;94.233;0
+#MN;Ömnögovĭ
+Tsoohor;43.307;104.074;0
+#MN;Övörhangay
+Tsagaan-Ovoo;45.964;101.460;0
+#NA;Karas Region
+Tses;-25.885;18.125;20
+#NA;Omusati Region
+Tsandi;-17.743;14.886;11
+#NA;Oshikoto Region
+Tsintsabis;-18.769;17.963;40
+#NA;Otjozondjupa Region
+Tsumkwe;-19.594;20.502;17
+#NG;Benue State
+Tse-Agberagba;7.077;8.666;0
+#NG;Kano State
+Tsanyawa;12.296;7.987;0
+#NG;Zamfara State
+Tsafe;11.958;6.921;94
+#RU;Altai Krai
+Tselinnoye;53.076;85.659;58
+#RU;Amur Oblast
+Tsiolkovskiy;51.769;128.120;72
+#RU;Chechnya
+Tsentoroy;43.007;46.222;57
+#RU;Chuvash Republic
+Tsivil’sk;55.870;47.479;133
+#RU;Dagestan
+Tsurib;42.238;46.834;19
+Tsoloda;42.638;46.366;5
+Tsunta;42.201;45.937;0
+#RU;Irkutsk Oblast
+Tselinnyye Zemli;54.698;100.629;10
+#RU;Kalmykiya Republic
+Tsagan Aman;47.563;46.720;58
+Bol’shoy Tsaryn;47.850;45.427;0
+#RU;Khabarovsk
+Tsimmermanovka;51.341;139.250;10
+#RU;Komi
+Ust-Tsilma;65.441;52.150;51
+Tsementnozavodskiy;67.628;64.090;21
+#RU;Krasnodar Krai
+Tsibanobalka;44.980;37.344;45
+#RU;Kurgan Oblast
+Tselinnoye;54.504;63.676;57
+#RU;Moscow
+Tsaritsyno;55.625;37.650;1230
+#RU;Moscow Oblast
+Imeni Tsyurupy;55.496;38.651;39
+#RU;Nizhny Novgorod Oblast
+Tsentral’nyy;56.297;42.789;30
+#RU;Rostov
+Tselina;46.534;41.032;111
+#RU;Sverdlovsk Oblast
+Tsementnyy;57.469;60.154;60
+#RU;Tambov Oblast
+Tsentral'noe otdelenie sovkhoza imeni Lenina;52.189;40.850;8
+#RU;Ulyanovsk
+Tsil’na;54.595;48.141;41
+#RU;Zabaykalskiy (Transbaikal) Kray
+Nizhniy Tsasuchey;50.511;115.125;33
+#UA;Cherkasy
+Tsybuliv;49.072;29.845;35
+Tsvitkove;49.155;31.532;12
+#UA;Chernihiv Oblast
+Tsentralne;51.476;30.685;14
+#UA;Chernivtsi
+Tsuren;48.238;26.101;9
+#UA;Crimea
+Tsvetochnoye;45.087;34.385;27
+Tselinnoye;45.906;34.181;9
+#UA;Dnipropetrovsk
+Tsarychanka;48.942;34.486;73
+#UA;Donetsk
+Tsentralno-Miskyi;48.302;38.032;1183
+Tsentralno-Miskyi;48.062;37.972;944
+Tsukuryne;48.084;37.310;17
+#UA;Kharkiv
+Tsyrkuny;50.084;36.387;63
+Tsupivka;50.270;36.182;10
+#UA;Khmelnytskyi
+Tsvitokha;50.247;26.944;7
+#UA;Kirovohrad
+Tsybuleve;48.814;32.492;18
+Tsvitne;48.956;32.499;11
+#UA;Kyiv City
+Tsymbaliv Yar;50.395;30.524;50
+#UA;Kyiv Oblast
+Tsybli;49.994;31.562;35
+#UA;Luhansk
+Tsentralnyi;48.351;38.573;8
+#UA;Mykolaiv
+Tsentralne;46.907;32.470;10
+Tsvitkove;47.633;31.183;8
+Tsaredarivka;47.719;30.843;6
+#UA;Odesa
+Tsebrykove;47.147;30.108;28
+Stara Tsarychanka;46.289;29.867;18
+Nova Tsarychanka;46.256;29.880;8
+#UA;Poltava
+Tsipky;50.454;34.064;7
+#UA;Vinnytsia
+Tsybulivka;48.386;29.118;19
+#UA;Volyn
+Tsyr;51.821;25.286;12
+Tsminy;51.296;25.847;9
+Tsuman;50.831;25.883;0
+#UA;Zakarpattia
+Bila Tserkva;47.950;23.896;30
+#US;Arizona
+Tsaile;36.303;-109.216;12
+#YT;Chirongui
+Tsimkoura;-12.939;45.137;14
+#YT;Dembeni
+Tsararano;-12.835;45.174;48
+#YT;Mamoudzou
+Tsoundzou 1;-12.806;45.202;56
+Tsoundzou 2;-12.818;45.197;26
+#YT;Tsingoni
+Tsingoni;-12.787;45.103;76
+#ZA;Eastern Cape
+Tsolo;-31.308;28.755;69
+Tsomo;-32.037;27.820;25
+#ZA;Limpopo
+Tshandama;-22.746;30.509;58
+Tshituni;-22.904;30.035;20
+#ZA;Mpumalanga
+Tsakani;-24.619;31.051;89
+Tswafeng;-24.770;30.975;17
+
+tsitankon nk;Chattogram;BD
+tshykaba;Tshikapa;CD
+tsuikapa;Tshikapa;CD
+tsuerix;Zürich;CH
+tsurique;Zürich;CH
+tsurix;Zürich;CH
+tsiurikhi;Zürich;CH
+tsyryk;Zürich;CH
+tsin tsuan tsiun;Jiuquan;CN
+tseyasyuyguan;Jiayuguan;CN
+tsun i;Zunyi;CN
+tsunyi;Zunyi;CN
+tsou;Zoucheng;CN
+tsowhsien;Zoucheng;CN
+tszoyan;Ziyang;CN
+tsjoukou;Zhoukou;CN
+tsentsoou;Zhengzhou;CN
+tshnghtshw;Zhengzhou;CN
+tsamkong;Zhanjiang;CN
+tsao chuang;Zaozhuang;CN
+tsaochwang;Zaozhuang;CN
+tssaochwang;Zaozhuang;CN
+tsao yang;Zaoyang;CN
+tsingchow;Qingzhou;CN
+ts ang wu;Wuzhou;CN
+tschhimtschun;Shenzhen;CN
+tsin chiang;Quanzhou;CN
+tsingkianghsien;Quanzhou;CN
+tsinkiang;Quanzhou;CN
+tshwantshw;Quanzhou;CN
+tshnhwanghdaw;Qinhuangdao;CN
+tsin kong su;Jinjiang;CN
+tsingpi hsien;Qingpu;CN
+tsingpu;Qingpu;CN
+tsingkiangpo;Huai'an;CN
+tsinkiangpu;Huai'an;CN
+tsin nktao;Qingdao;CN
+tsingtao;Qingdao;CN
+tsingtau;Qingdao;CN
+tshynghdaw;Qingdao;CN
+tsingyuan;Qingyuan;CN
+tsingyun;Qingyuan;CN
+tsiyuanhsien;Jiyuan;CN
+tschintschou;Jinzhou;CN
+tsi ning hsien;Jining;CN
+tsining;Jining;CN
+tse chou;Jincheng;CN
+tseh chow fu;Jincheng;CN
+tsehchow;Jincheng;CN
+tsincheng;Jincheng;CN
+tsi nan fu;Jinan;CN
+tsinah;Jinan;CN
+tsinan;Jinan;CN
+tsiaotso;Jiaozuo;CN
+tszyaotszochzhen;Jiaozuo;CN
+ts ao chou;Heze;CN
+ts aochow;Heze;CN
+tsaochowfu;Heze;CN
+tsu yung fu;Chuxiong;CN
+tsuyung;Chuxiong;CN
+tshung khin;Chongqing;CN
+tsjoengking;Chongqing;CN
+tshwnghtshyngh;Chongqing;CN
+tsen nkntou;Chengdu;CN
+tshnghdw;Chengdu;CN
+tsan nksa;Changsha;CN
+tshanghsha;Changsha;CN
+ts ang chen;Cangzhou;CN
+ts ang chou;Cangzhou;CN
+ts ang hsien;Cangzhou;CN
+tsan syan;Cangzhou;CN
+tsang;Cangzhou;CN
+tsingyuan;Baoding;CN
+tsitsihar;Qiqihar;CN
+tsining;Jining;CN
+tszinin;Jining;CN
+tschifoeng;Chifeng;CN
+tschifong;Chifeng;CN
+tschongto;Chengde;CN
+tschangtung;Changchun;CN
+tshanghtshwn;Changchun;CN
+tsungming;Chongming;CN
+tsun wan;Tsuen Wan;HK
+tsennai;Chennai;IN
+tshynay;Chennai;IN
+tsantrapour;Chānda;IN
+tshyghasaky;Chigasaki;JP
+tswkwba;Tsukuba;JP
+tshyba;Chiba;JP
+tschin nam p ho;Namp’o;KP
+tschiun tschan;Chongjin;KP
+tshwnghjyn;Chongjin;KP
+tsau liang hai;Busan;KR
+tsch hung;Chungju;KR
+tshnghjw;Chungju;KR
+tsch hun tsch hon;Chuncheon;KR
+tshntshwn;Chuncheon;KR
+tschon dschu;Jeonju;KR
+tsiuentcheou;Jeonju;KR
+tshywnghjw;Cheongju-si;KR
+tshwnan;Cheonan;KR
+tschin dschu;Chinju;KR
+tsche dschu;Jeju City;KR
+tse tsiu;Jeju City;KR
+tsitcheou;Jeju City;KR
+tshanghwwn;Changwon;KR
+tsjimkent;Shymkent;KZ
+tselinograd;Astana;KZ
+tsiouaoua;Chihuahua;MX
+tshywawa;Chihuahua;MX
+tshymwayw;Chimoio;MZ
+tshyklayw;Chiclayo;PE
+tschenstochau;Częstochowa;PL
+tsenstochova;Częstochowa;PL
+tshystwkhwfa;Częstochowa;PL
+tsarevokokshaysk;Yoshkar-Ola;RU
+tsaritsyn;Volgograd;RU
+tschkalow;Orenburg;RU
+tscherepowez;Cherepovets;RU
+tserepovets;Cherepovets;RU
+tsjerepovets;Cherepovets;RU
+tshyrybwfyts;Cherepovets;RU
+tscheboksary;Cheboksary;RU
+tscheboxari;Cheboksary;RU
+tseboksaro;Cheboksary;RU
+tseboksary;Cheboksary;RU
+tsjeboksari;Cheboksary;RU
+tsjeboksary;Cheboksary;RU
+tshybwksary;Cheboksary;RU
+tscheljabinsk;Chelyabinsk;RU
+tseliampinsk;Chelyabinsk;RU
+tseljabinsk;Chelyabinsk;RU
+tsjeljabinsk;Chelyabinsk;RU
+tsyelyabinsk;Chelyabinsk;RU
+tshylyabnsk;Chelyabinsk;RU
+tschita;Chita;RU
+tsita;Chita;RU
+tsjita;Chita;RU
+tshyta;Chita;RU
+tsarigrad;Istanbul;TR
+tsoroum;Çorum;TR
+tshwrlw;Çorlu;TR
+tsuk pet su;Zhubei;TW
+tsiong hua tshi;Changhua;TW
+tschernowitz;Chernivtsi;UA
+tsernivtsi;Chernivtsi;UA
+tsjernivtsi;Chernivtsi;UA
+tschernigow;Chernihiv;UA
+tschernihiw;Chernihiv;UA
+tsernigiv;Chernihiv;UA
+tsernihiv;Chernihiv;UA
+tsjernihiv;Chernihiv;UA
+tshrnyhyf;Chernihiv;UA
+tscherkassy;Cherkasy;UA
+tserkasso;Cherkasy;UA
+tserkasy;Cherkasy;UA
+tsjerkasi;Cherkasy;UA
+tsjerkasy;Cherkasy;UA
+tsharlwt;Charlotte;US
+tsi wahswen to tekahso ken;Philadelphia;US
+tshysabyk;Chesapeake;US
+tsikago;Chicago;US
+tsi kiohsahron ta;Detroit;US
+tsistekeriia kon ke;Buffalo;US
+tsantler;Chandler;US
+tshandlr;Chandler;US
+tsuson;Tucson;US
+tshwla fysta;Chula Vista;US
+tshqnd;Tashkent;UZ
+tsqnt;Tashkent;UZ
+tshwane;Pretoria;ZA
+tsipata;Chipata;ZM
+tshybata;Chipata;ZM

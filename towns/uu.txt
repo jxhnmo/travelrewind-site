@@ -1,0 +1,28 @@
+#EE;Harjumaa
+Kose-Uuemõisa;59.200;25.105;10
+#EE;Lääne
+Uuemõisa;58.939;23.589;11
+#EE;Pärnumaa
+Uulu;58.284;24.587;5
+#FI;Central Finland
+Uurainen;62.500;25.450;37
+#FI;Pirkanmaa
+Uusikylä;61.495;23.829;13
+#FI;South Karelia
+Uus-Lavola;61.043;28.102;25
+Uukuniemi;61.787;30.008;5
+#FI;Southwest Finland
+Uusikaupunki;60.800;21.408;148
+#GL;Avannaata
+Uummannaq;70.674;-52.125;14
+#MN;Arkhangai Province
+Uubulan;48.609;101.934;0
+#MN;Bayan-Ölgii Province
+Uujim;48.900;89.617;0
+#MN;Övörhangay
+Bayan Uula Sumu;45.167;101.400;0
+
+uulongong;Wollongong;AU
+uuxan;Wuhan;CN
+uundzhou;Wenzhou;CN
+uula;Juba;SS

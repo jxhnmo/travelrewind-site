@@ -1,0 +1,7 @@
+#GE;Abkhazia
+Tqvarch'eli;42.840;41.680;50
+#GE;Imereti
+Tqibuli;42.348;42.998;80
+
+tqlwbn;Tacloban;PH
+tqwmh;Tacoma;US

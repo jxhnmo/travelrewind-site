@@ -1,0 +1,4 @@
+#AM;Gegharkunik
+Dprabak;40.688;45.125;5
+
+dpwq;Depok;ID

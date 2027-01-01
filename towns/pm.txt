@@ -1,0 +1,5 @@
+
+
+pmplwnh;Pamplona;ES
+pmpry;Pimpri;IN
+pmba;Pemba;MZ

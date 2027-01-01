@@ -1,0 +1,1194 @@
+#AF;Badakhshan
+Nūsay;38.444;70.804;0
+#AF;Kunar
+Nūrgal;34.613;70.765;0
+#AM;Kotayk
+Nurnus;40.346;44.603;8
+#AM;Yerevan
+Nubarashen;40.091;44.552;112
+#AR;Catamarca
+Colonia Nueva Coneta;-28.579;-65.836;28
+#AR;Corrientes
+Nuestra Señora del Rosario de Caá Catí;-27.752;-57.622;76
+Nueve de Julio;-28.841;-58.830;27
+#AR;Mendoza
+Villa Nueva;-32.897;-68.787;111
+#AR;Misiones
+Nueve de Julio Kilómetro 20;-26.415;-54.496;23
+#AR;Salta
+Nuestra Señora de Talavera;-25.460;-63.779;14
+#AR;San Juan
+Nueve de Julio;-31.669;-68.390;54
+#AR;Santiago del Estero
+Nueva Esperanza;-26.199;-64.238;0
+#AS;Eastern District
+Nu‘uuli;-14.316;-170.697;50
+#AT;Lower Austria
+Nussdorf ob der Traisen;48.353;15.696;5
+#AT;Salzburg
+Nußdorf am Haunsberg;47.959;13.009;11
+#AT;Tyrol
+Nußdorf;46.833;12.800;8
+#AT;Upper Austria
+Nussbach;47.972;14.164;24
+Nussdorf am Attersee;47.883;13.517;5
+#AT;Vorarlberg
+Nüziders;47.167;9.800;50
+#AU;New South Wales
+Nulkaba;-32.810;151.348;7
+Nunderi;-28.322;153.460;7
+Nundle;-31.465;151.126;5
+#AU;Queensland
+Nundah;-27.403;153.062;118
+Nudgee;-27.369;153.085;35
+#AU;South Australia
+Nuriootpa;-34.468;138.998;62
+#AU;Victoria
+Nunawading;-37.820;145.173;124
+Numurkah;-36.088;145.442;44
+#AU;Western Australia
+Nullagine;-21.890;120.111;26
+Nulsen;-33.857;121.875;12
+#BD;Khulna Division
+Tola Nurpur;23.201;89.184;58
+#BE;Flanders
+Nukerke;50.796;3.595;19
+#BN;Tutong
+Pad Nunok;4.717;114.728;8
+#BO;Pando
+Nueva Manoa;-9.718;-65.395;0
+#BO;Santa Cruz Department
+Okinawa Número Uno;-17.233;-62.817;49
+#BR;São Paulo
+Nuporanga;-20.731;-47.752;74
+#CA;Saskatchewan
+Nutana Sector;52.100;-106.637;726
+Nutana;52.119;-106.656;63
+Nutana Park;52.094;-106.630;31
+Nutana Urban Centre;52.102;-106.608;30
+#CH;Solothurn
+Nunningen;47.394;7.620;19
+#CH;Zurich
+Nürensdorf;47.448;8.649;23
+#CI;Sassandra-Marahoue
+Nuanangonfla;7.124;-6.314;26
+#CL;Araucania
+Nueva Toltén;-39.179;-73.164;25
+#CL;Santiago Metropolitan
+Ñuñoa;-33.447;-70.583;2558
+#CN;Heilongjiang
+Nuwen Muren;46.751;123.601;0
+#CN;Hubei
+Nuoxizhi;30.279;109.629;0
+#CN;Inner Mongolia
+Nurigai;39.494;101.080;0
+Nuomin;49.195;123.732;0
+Nuanquan;39.698;111.733;0
+#CN;Liaoning
+Nuanchitang;41.028;120.664;0
+Nuanquan;40.382;122.503;0
+#CN;Ningxia
+Nuanquan;38.817;106.191;46
+#CN;Sichuan
+Nuojiang;31.916;107.243;0
+#CN;Tibet
+Nubma;29.464;89.636;0
+#CN;Xinjiang
+Nur;36.325;81.060;0
+Nu'erbage;37.112;79.921;0
+#CN;Zhejiang
+Nübu;29.263;119.461;0
+#CO;Bolívar
+Talaigua Nuevo;9.303;-74.565;0
+#CO;Boyacá
+Nuevo Colón;5.354;-73.457;9
+#CO;Casanare Department
+Nunchía;5.636;-72.195;13
+#CO;Chocó
+Nuquí;5.713;-77.271;27
+#CO;Córdoba
+Pueblo Nuevo;8.241;-74.958;91
+Pueblo Nuevo;8.501;-75.508;0
+#CO;Meta Department
+Castilla La Nueva;3.827;-73.688;15
+#CU;Mayabeque
+Nueva Paz;22.762;-81.756;0
+#CZ;Central Bohemia
+Nučice;50.018;14.230;24
+Nupaky;49.994;14.602;21
+#DE;Baden-Wurttemberg
+Nußloch;49.324;8.696;108
+Nufringen;48.623;8.890;52
+Nusplingen;48.133;8.892;0
+#DE;Bavaria
+Nüdlingen;50.221;10.123;43
+Nußdorf am Inn;47.742;12.156;26
+Nußdorf;47.906;12.596;25
+#DE;Rheinland-Pfalz
+Nünschweiler;49.224;7.507;8
+Nußbach;49.633;7.700;6
+Nußbaum;49.800;7.617;5
+Nusbaum;49.917;6.350;5
+Nürburg;50.333;6.950;2
+#DE;Saxony
+Nünchritz;51.300;13.386;68
+#DE;Saxony-Anhalt
+Nudersdorf;51.930;12.596;10
+#DE;Schleswig-Holstein
+Nübbel;54.272;9.617;17
+Nützen;53.863;9.921;12
+Nusse;53.657;10.584;10
+Nutteln;53.988;9.387;3
+Nübel;54.563;9.586;0
+#DO;Nacional
+Ciudad Nueva;18.467;-69.893;188
+#EC;Azuay
+Nulti;-2.917;-78.850;46
+#EC;Manabí
+Pueblo Nuevo;-1.209;-80.069;0
+#EC;Morona-Santiago Province
+Nueva Tarqui;-3.459;-78.664;0
+#EC;Orellana Province
+Nuevo Rocafuerte;-0.926;-75.402;7
+#EE;Viljandimaa
+Karksi-Nuia;58.103;25.563;16
+#EG;South Sinai
+Nuwaybi‘a;29.047;34.663;50
+#ES;Andalusia
+Fernán-Núñez;37.670;-4.726;94
+Nueva-Carteya;37.586;-4.468;56
+Huerta Nueva;36.753;-4.418;20
+Nueva Jarilla;36.758;-6.031;15
+Venta Nueva;37.186;-4.037;8
+#ES;Aragon
+Nuez de Ebro;41.590;-0.668;6
+Nueno;42.267;-0.439;5
+Nuévalos;41.212;-1.790;4
+#ES;Castille and León
+Nueva Villa de las Torres;41.268;-5.057;4
+Villagómez la Nueva;42.156;-5.142;1
+#ES;Castille-La Mancha
+Numancia de la Sagra;40.074;-3.851;37
+Casas de Juan Núñez;39.102;-1.558;13
+Nuño Gómez;40.114;-4.620;2
+#ES;Extremadura
+Nuñomoral;40.407;-6.246;15
+#ES;Galicia
+Puente Nuevo;43.349;-7.195;32
+#ES;Madrid
+Pueblo Nuevo;40.426;-3.635;628
+Numancia;40.400;-3.659;487
+Nueva España;40.463;-3.678;245
+Nuevo Baztán;40.367;-3.241;71
+Sevilla La Nueva;40.348;-4.027;64
+#ES;Murcia
+Javalí Nuevo;37.986;-1.217;32
+#ES;Valencia
+Nules;39.854;-0.156;135
+Daya Nueva;38.113;-0.760;15
+#FI;North Karelia
+Nurmes;63.542;29.140;89
+#FI;South Karelia
+Nuijamaa;60.960;28.551;12
+#FI;Southwest Finland
+Nummi;60.458;22.313;70
+#FI;Uusimaa
+Nurmijärven kirkonkylä;60.460;24.806;78
+Vanha-Nuuksio-Nupuri;60.241;24.599;13
+#FM;Pohnpei State
+Nukuoro;3.836;154.971;0
+#FR;Auvergne-Rhône-Alpes
+Saint-Germain-Nuelles;45.852;4.612;13
+Nuelles;45.850;4.623;5
+#FR;Bourgogne-Franche-Comté
+Nuits-Saint-Georges;47.137;4.949;53
+#FR;Brittany
+Corps-Nuds;47.978;-1.587;27
+#FR;New Aquitaine
+Nueil-les-Aubiers;46.933;-0.583;52
+#FR;Pays de la Loire
+Nuaillé;47.095;-0.796;14
+Nueil-sur-Layon;47.118;-0.366;14
+Nuillé-sur-Vicoin;47.985;-0.783;11
+#FR;Île-de-France
+Nucourt;49.159;1.853;8
+#GB;England
+Nutfield;51.245;-0.143;27
+South Nutfield;51.017;-0.133;19
+Nuffield;51.579;-1.035;9
+Nunney;51.207;-2.379;8
+Nunthorpe;54.529;-1.184;0
+#GH;Greater Accra
+Nungua;5.601;-0.077;705
+#GT;Escuintla
+Nueva Concepción;14.200;-91.300;111
+#GT;Huehuetenango
+Nuevo León;15.794;-91.092;100
+#GT;San Marcos
+Nuevo Progreso;14.792;-91.919;81
+#GT;Santa Rosa Department
+Nueva Santa Rosa;14.381;-90.276;101
+Pueblo Nuevo Viñas;14.226;-90.476;42
+#GT;Suchitepeque
+Pueblo Nuevo;14.647;-91.539;31
+#GY;Demerara-Mahaica
+Helena Number One;6.673;-57.925;16
+#HN;Atlántida Department
+Nueva Armenia;15.796;-86.498;14
+#HN;Copán Department
+Pueblo Nuevo;15.000;-88.750;11
+Nueva Armenia;15.033;-89.100;9
+#HN;Cortés Department
+Pueblo Nuevo;15.347;-87.990;36
+Nuevo Chamelecón;15.383;-88.017;21
+Nueva Granada;15.117;-88.100;9
+#HN;Francisco Morazán Department
+Villa Nueva;14.032;-87.141;23
+Pueblo Nuevo;14.383;-87.283;10
+#HN;Ocotepeque Department
+Nueva Ocotepeque;14.434;-89.183;88
+#HN;Santa Bárbara Department
+Nuevo Celilac;14.983;-88.333;81
+Nueva Jalapa;14.917;-88.333;11
+#HN;Yoro Department
+Nueva Esperanza;15.267;-87.600;21
+Nueva Florida;15.467;-87.500;9
+#HR;Vukovar-Srijem
+Nuštar;45.333;18.841;31
+#ID;Bali
+Nusa Dua;-8.800;115.233;25
+#ID;East Nusa Tenggara
+Nunhala;-9.622;124.492;0
+Numba;-8.807;121.526;0
+Nuhawala;-8.375;124.239;0
+Nunpo;-9.485;124.356;0
+Nuasepu;-8.796;121.635;0
+Nuakota;-8.829;121.697;0
+Nuamuri;-8.587;121.861;0
+Nuajena;-8.730;121.747;0
+Nunang;-8.720;120.004;0
+Nuamuzi;-8.857;121.012;0
+Nunukae;-8.801;121.153;0
+Nunhila;-10.168;123.571;0
+Nunbaundelha;-10.172;123.570;0
+Nunbaunsabu;-10.172;123.566;0
+Nunutba;-10.218;123.627;0
+Nunkurus;-10.063;123.827;0
+Nunbaki;-9.848;124.167;0
+Numeto;-9.768;124.276;0
+Nunumeu Timur;-9.863;124.299;0
+Nunsena;-9.519;124.449;0
+Nunsena;-9.528;124.169;0
+Nunmanu;-10.043;124.338;0
+Nunleu;-9.880;124.624;0
+Nunutoko;-9.948;124.633;0
+Nularan;-9.614;124.666;0
+Nurabelen;-8.517;122.826;0
+#ID;West Java
+Nusaherang;-7.009;108.445;0
+#ID;West Nusa Tenggara
+Nungga;-8.483;118.793;0
+Nusajaya;-8.482;118.306;0
+#IL;Northern District
+Bu'ayna-Nujaydat;32.810;35.370;96
+#IN;Assam
+Numāligarh;26.622;93.722;74
+Numaligarh Refinery Township;26.589;93.744;23
+#IN;Bihar
+Nurpur;25.424;86.044;72
+#IN;Goa
+Nuvem;15.317;73.939;93
+#IN;Himachal Pradesh
+Nūrpur;32.301;75.885;98
+#IN;Odisha
+Nuapatna;20.446;85.469;81
+Nūāhatā;20.836;85.234;59
+#IN;Punjab
+Nūrmahal;31.097;75.594;146
+Nūrpur Kalān;31.167;76.483;94
+#IN;Rajasthan
+Nūa;28.044;75.272;60
+#IR;Fars
+Nūrābād;27.409;53.006;12
+Nūrā’ī-ye Now;27.359;53.118;6
+#IR;Isfahan
+Nūshābād;34.080;51.437;118
+#IR;Kermanshah Province
+Nūkān;34.361;47.171;104
+#IR;Khuzestan
+Shahrak-e Shahīd Moḩammad Nūrī;32.006;48.830;43
+#IR;Markazi
+Nūr ‘Alī Beyg;35.053;50.290;18
+#IR;Māzandarān
+Nūrsar;36.687;51.325;8
+#IR;Razavi Khorasan
+Nūq;34.293;58.159;8
+#IR;Sistan and Baluchestan
+Nūkābād;28.540;60.760;53
+#IR;West Azerbaijan
+Nūshīn;37.735;45.051;84
+Ḩasan Nūrān;37.005;45.213;6
+#IT;Abruzzo
+Nucleo Industriale di Bazzano;42.336;13.468;26
+Balsorano Nuovo;41.809;13.561;20
+Torano Nuovo;42.823;13.777;8
+Pescosansonesco Nuovo;42.255;13.885;2
+#IT;Aosta Valley
+Nus;45.740;7.467;18
+#IT;Basilicate
+Marsico Nuovo;40.424;15.735;16
+San Chirico Nuovo;40.678;16.079;15
+#IT;Calabria
+Africo Nuovo;38.051;16.133;32
+Natile Nuovo;38.186;16.085;12
+Laino Castello-Nuovo Centro;39.936;15.977;4
+#IT;Campania
+Bisaccia Nuova;41.010;15.355;18
+Nusco;40.888;15.092;18
+Cafasso-Borgo Nuovo;40.438;15.011;9
+Nuova Conza della Campania;40.859;15.336;7
+#IT;Emilia-Romagna
+Osteria Nuova;44.585;11.237;23
+Santa Maria Nuova;44.200;12.194;22
+Solignano Nuovo;44.527;10.926;16
+#IT;Friuli Venezia Giulia
+Cavasso Nuovo;46.194;12.772;13
+#IT;Lazio
+San Lorenzo Nuovo;42.686;11.907;19
+Osteria Nuova;42.037;12.309;12
+Calcata Nuova;42.220;12.426;6
+Camerata Nuova;42.018;13.110;4
+#IT;Liguria
+Molino Nuovo;43.982;8.130;6
+Chiesa Nuova;44.370;9.312;3
+#IT;Lombardy
+Pontirolo Nuovo;45.569;9.569;44
+Comun Nuovo;45.623;9.662;41
+Nuvolento;45.546;10.388;35
+Nuvolera;45.532;10.369;34
+Ripalta Nuova;45.332;9.692;18
+Case Nuove;45.610;10.394;10
+Cascina Nuova;45.653;9.064;9
+Zinasco Nuovo;45.122;9.001;6
+#IT;Molise
+Mimosa-Poggio Verde-Nuova Comunità;41.539;14.669;13
+Rocchetta Nuova;41.624;14.086;6
+#IT;Piedmont
+San Giuliano Nuovo;44.906;8.761;6
+Nucetto;44.340;8.060;3
+#IT;Sardinia
+Nulvi;40.784;8.744;28
+Nuraminis;39.443;9.014;23
+Nurri;39.711;9.230;21
+Nurachi;39.975;8.540;18
+Nule;40.463;9.191;14
+Nurallao;39.789;9.078;12
+Nuxis;39.155;8.740;12
+Nuraxinieddu;39.938;8.599;12
+Nuragus;39.778;9.037;9
+Nughedu San Nicolò;40.557;9.021;8
+Nuraxi Figus;39.223;8.433;6
+Nughedu Santa Vittoria;40.101;8.952;5
+Nureci;39.823;8.975;3
+#IT;Sicily
+Nuova Gibellina;37.807;12.870;43
+Nunziata;37.759;15.171;16
+Nuovo Centro Urbano Poggioreale;37.764;13.036;15
+Case Nuove Russo;38.141;14.989;10
+Nubia;37.978;12.513;6
+#IT;The Marches
+Santa Maria Nuova;43.492;13.324;35
+Numana;43.511;13.621;13
+#IT;Trentino-Alto Adige
+Cologna-Gavazzo Nuova;45.913;10.841;7
+Fontana Nuova-Bevia;46.412;10.968;2
+Garniga Nuova;46.003;11.087;2
+#IT;Tuscany
+Pozzale-Case Nuove;43.696;10.957;17
+Nugola;43.578;10.441;9
+Case Nuove;43.580;10.966;5
+Osteria Nuova;43.731;11.344;5
+#IT;Umbria
+Case Nuove;43.026;12.641;6
+Ponte Nuovo;43.004;12.428;6
+Canale Nuovo;42.687;12.132;6
+#JP;Hokkaido
+Numata;43.803;141.939;32
+#JP;Iwate
+Numakunai;39.967;141.217;123
+#JP;Tokyo
+Nukui;35.740;139.631;198
+Numabukuro;35.722;139.666;138
+#KE;Makueni County
+Nunguni;-1.793;37.363;23
+#KZ;Karaganda
+Nura;50.262;71.548;70
+#MN;Dzabkhan
+Nuga;48.317;95.117;0
+#MN;East Gobi Aymag
+Nüden;43.583;110.467;0
+#MX;Aguascalientes
+Hacienda Nueva;21.907;-102.359;5
+#MX;Baja California
+Nuevo León;32.410;-115.189;37
+Colonia Nueva Era;30.507;-115.922;33
+Nuevo Uruapan;30.073;-115.708;9
+Nuevo Progreso;32.466;-116.782;8
+Ejido el Choropo (Colonia Colorado Número Uno);32.528;-115.415;7
+#MX;Baja California Sur
+Ley Federal de Aguas Número Uno;25.336;-111.639;5
+#MX;Campeche
+Nunkiní;20.401;-90.149;59
+Nuevo Progreso;18.622;-92.292;49
+Nueva Rosita;18.294;-90.738;7
+Pital Nuevo;18.599;-91.032;7
+Nuevo Progreso Dos;18.620;-90.915;7
+Nueva Chontalpa;18.477;-91.093;6
+Nuevo Conhuás;18.541;-89.923;5
+#MX;Chiapas
+Nueva Palestina;16.817;-91.260;106
+Pueblo Nuevo;17.160;-92.899;100
+Nueva Esperanza;17.247;-92.455;41
+Nueva Palestina;15.805;-92.752;35
+Nuevo México;16.469;-93.438;30
+Nuevo Vicente Guerrero;16.039;-92.976;29
+Nuevo León;16.486;-92.571;28
+Nuevo Sitalá;17.139;-92.483;21
+Nuevo Vicente Guerrero (El Chichonal);16.485;-92.871;21
+Nueva Independencia;15.783;-92.209;20
+Nuevo Limar;17.455;-92.399;20
+Nuevo Milenio Valdivia;15.503;-92.949;18
+Nuevo San Juan Chamula;16.144;-91.444;17
+Nueva Tenochtitlán (Rizo de Oro);16.476;-94.081;16
+Nuevo Juan del Grijalva;17.427;-93.372;16
+Nuevo Amatenango;15.509;-92.110;16
+Nueva Colombia;15.697;-92.721;16
+Nuevo Pumpuapa (Cereso);14.926;-92.365;14
+Nuevo Francisco León;17.030;-91.322;14
+Nuevo Xochimilco;17.454;-93.369;14
+Nuevo Nicapa;17.635;-93.072;13
+Nueva Libertad;15.757;-92.201;13
+Nueva Independencia;15.673;-92.576;13
+Patria Nueva (San José el Contento);16.928;-92.114;13
+Tacuba Nueva;17.090;-92.370;12
+Nueva Libertad (El Colorado);15.899;-92.059;12
+Nuevo Volcán Chichonal;17.773;-93.110;12
+Cantón Rancho Nuevo;15.064;-92.527;11
+Nuevo Naranjo;17.154;-93.433;11
+Nueva Palestina;16.493;-93.634;11
+Nueva América;15.922;-92.306;11
+Nueva Morelia;15.618;-92.145;10
+Nuevo Pacayal;15.661;-92.315;10
+Nuevo Carmen Tonapac;16.697;-92.956;10
+Nueva Libertad;16.090;-92.809;10
+Pueblo Nuevo (San Cayetano);15.853;-93.655;10
+Nuevo Orizaba;16.082;-90.633;10
+Nuevo Huixtán;16.156;-91.413;9
+Nueva Palestina (Nandayacuti);16.663;-92.973;9
+Generación 2000 Nuevo Milenio;15.467;-92.894;9
+Nuevo Poza Rica;16.164;-91.409;9
+Nuevo Resplandor;15.963;-92.301;9
+Nuevo Momón;16.330;-91.743;9
+Nueva Tenochtitlán;15.194;-92.415;9
+Nuevo San Miguel Mitontic (Punta de Piedad);16.800;-92.947;9
+Chivaltic Nuevo;17.418;-92.079;9
+Nueva Victoria;15.020;-92.472;9
+Nueva Galilea;17.318;-91.853;8
+Nuevo Llano Grande;15.822;-91.921;8
+Dorado Nuevo;14.674;-92.211;8
+Nueva Libertad;15.407;-92.706;8
+Nuevo Veracruz;16.086;-90.682;8
+Nueva Providencia;16.379;-91.363;7
+Nuevo Chespal;15.115;-92.211;7
+Nueva Samaria;17.196;-91.612;7
+Nueva Granada;14.983;-92.283;7
+Nueva Sabanilla;16.265;-91.222;7
+Nuevo Paraíso;16.889;-92.071;7
+Nucatilí;16.685;-92.922;7
+Nuevo Chihuahua;16.255;-90.504;7
+Nuevo Villaflores;15.856;-91.978;7
+Nuevo México;15.687;-92.102;7
+Miguel Hidalgo Número Dos (Veinte de Noviembre);15.951;-93.810;7
+Nuevo Mazapa;15.776;-92.140;7
+Nuevo Mezcalapa;16.973;-93.448;7
+Nuevo México;16.569;-92.085;7
+La Nueva;17.051;-93.166;6
+Nueva Coapa (Estación Echegaray);15.625;-93.166;6
+Nuevo Mariscal;16.979;-91.184;6
+Nueva Esperanza;16.213;-93.289;6
+Jardín del Nuevo Edén;16.592;-92.514;6
+Nueva Morelia;15.758;-92.449;6
+Nuevo Brasil;15.198;-92.533;6
+Nueva Esperanza Uno;15.442;-92.243;6
+Nuevo Zinacantán;16.604;-92.521;6
+Nuevo Sonora;17.423;-91.887;6
+Chiapas Nuevo;16.455;-93.827;6
+Nueva Independencia (Ampliación Calera);15.207;-92.347;6
+Nueva Costa Rica;15.468;-92.813;6
+Nueva Libertad;16.267;-92.280;6
+Nueva Esperanza (La Esperanza);17.111;-91.677;6
+Barrio Nuevo;15.243;-92.692;6
+Nuevo San Carlos;16.693;-91.967;6
+San Antonio Nuevo León;17.159;-92.552;6
+Nuevo Rodulfo Figueroa;16.221;-91.262;5
+Ach'Lum Tierra Nueva;17.009;-93.523;5
+Nuevo Jerusalén;16.896;-92.026;5
+Nueva América;15.284;-92.443;5
+Nuevo San Gregorio;15.845;-91.984;5
+La Nueva Unión;16.087;-90.773;5
+Nueva Reforma;16.188;-90.586;5
+Nuevo Santo Tomás;16.203;-91.410;5
+Nuevo San Joaquín;17.278;-91.758;5
+Nueva Libertad;17.101;-91.308;5
+Nuevo México;17.208;-93.580;5
+Nuevo San Juan Chamula;16.899;-93.515;5
+Nuevo Jericó;17.132;-91.543;5
+Nuevo Matzám;16.123;-91.363;5
+#MX;Chihuahua
+Kilómetro Noventa y Nueve;28.127;-105.580;11
+Campo Número Dos;28.448;-106.944;6
+#MX;Coahuila
+Agua Nueva;25.188;-101.088;15
+Nuevo León;25.719;-103.295;15
+Nuevo Mieleras;25.441;-103.335;9
+#MX;Colima
+Nuevo Cuyutlán;19.020;-104.118;9
+#MX;Durango
+Nuevo Ideal;24.888;-105.075;109
+Ciénega de Nuestra Señora de Guadalupe;25.063;-106.329;17
+Nuevo Graseros;25.258;-103.743;9
+Praxedis G. Guerrero Nuevo (La Loma);23.941;-104.566;7
+El Nuevo Porvenir;24.855;-104.970;6
+Nuevo San Diego (El Caballo);24.954;-105.974;6
+Chavarría Nuevo;23.648;-105.592;5
+#MX;Guanajuato
+Pueblo Nuevo;20.526;-101.372;37
+Colonias Nuevo México;20.985;-101.484;36
+Rancho Nuevo de la Cruz;20.651;-101.518;34
+San Pedro Tenango el Nuevo;20.531;-100.672;27
+Zangarro (Zangarro Nuevo);20.858;-101.273;14
+San José el Nuevo;20.444;-100.772;12
+Colonia Patria Nueva;20.528;-100.879;12
+San José de Rancho Nuevo (Los Arrieros);21.596;-101.004;12
+Soledad Nueva;21.280;-100.922;12
+Rancho Nuevo de la Luz;20.964;-101.645;10
+Rancho Nuevo del Llanito;20.824;-101.369;10
+Nueva Colonia Copalillo (El Atorón);20.752;-101.375;9
+Rancho Nuevo;20.529;-100.743;9
+Nuevo Lindero;20.958;-101.638;9
+Rancho Nuevo de San Andrés;20.377;-101.284;9
+Nuevo Valle de Moreno;21.212;-101.425;9
+Joroches (Joroches Nuevo);20.330;-101.509;8
+Nuevo Santa Elena de Aceves (El Capricho);20.474;-101.978;8
+El Nuevo Condado;20.931;-101.443;7
+Rancho Nuevo de Dolores (El Cuero);20.627;-101.415;6
+El Nuevo Refugio;20.898;-101.396;6
+Pueblo Nuevo;21.099;-100.407;6
+Rancho Nuevo de Atotonilquillo;20.676;-101.896;6
+Ranchito Nuevo de Buenavistilla;20.941;-100.391;6
+Nueva Colonia San Carlos;21.049;-101.593;6
+#MX;Guerrero
+Ejido Nuevo;16.974;-99.737;24
+Nuxco;17.209;-100.756;20
+Barrio Nuevo;17.720;-101.636;17
+Nuevo Balsas;18.033;-99.759;17
+Nuevo Guerrero;18.226;-100.526;14
+Barrio Nuevo de los Muertos;16.893;-99.544;12
+Rancho Viejo (Rancho Nuevo de la Democracia);17.033;-98.224;11
+Nueva Frontera;16.888;-99.816;11
+Colonia Nueva Revolución;16.898;-99.806;10
+Tlalchichiltipán Nuevo;17.398;-98.999;8
+Nuevo Galeana;18.546;-100.628;8
+Cuadrilla Nueva;17.577;-99.215;8
+Rancho Nuevo;16.944;-99.471;8
+Barrio Nuevo del Progreso;17.225;-100.071;7
+Cuadrilla Nueva;18.432;-100.571;6
+Nuevo Poblado el Caracol;17.959;-100.022;5
+#MX;Hidalgo
+Colonia Morelos (El Nueve);20.225;-99.141;22
+Patria Nueva;20.370;-99.053;18
+Nuevo Centro de Población Agrícola el Chacón;20.070;-98.739;17
+Pueblo Nuevo;20.459;-99.160;12
+Colonia Nueva Tlaxiaca;20.028;-98.853;9
+Colonia Nueva Santa María;19.998;-99.351;9
+Rancho Nuevo;19.748;-98.279;8
+Pueblo Nuevo;20.173;-98.689;8
+#MX;Jalisco
+José María Pino Suárez (Nuevo Nahuapa);19.949;-105.328;26
+Nuevo Refugio de Afuera (Nuevo Refugio);20.549;-102.707;10
+Nuevo Valle (Ex-Hacienda del Valle);20.471;-102.588;7
+Nuevo Israel;20.698;-103.267;6
+Rancho Nuevo;19.309;-102.705;5
+#MX;Michoacán
+Nuevo San Juan Parangaricutiro;19.418;-102.131;148
+Numarán;20.255;-101.947;49
+Nurio;19.656;-102.129;37
+San Felipe los Alzati (Colonia Nueva);19.490;-100.374;27
+La Ermita (Nueva Jerusalén);19.074;-101.507;25
+Nuevo Zirosto;19.549;-102.348;22
+Nuevo Urecho;19.166;-101.868;13
+Mesón Nuevo (Cañada de la Magdalena);19.815;-101.166;13
+Paso de Núñez (Buenavista);18.895;-100.947;12
+San Antonio Corrales (Nuevo Coronillas);19.774;-101.045;9
+Estación Nueva Italia;19.066;-102.087;8
+Nuevo Capirio;18.864;-102.119;8
+Bellas Fuentes (Nuevo Centro);18.743;-102.006;7
+Rancho Nuevo;19.787;-101.207;6
+Villanueva (Villa Nueva);20.323;-102.356;6
+Rancho Nuevo (Joyas del Pedregal);19.969;-102.354;6
+Nuevo Progreso (Casas Viejas);20.049;-101.651;5
+Cortijo Nuevo;19.783;-101.701;5
+#MX;Morelos
+Pueblo Nuevo de Morelos;19.762;-99.054;12
+Pueblo Nuevo;18.701;-99.153;11
+Tierra Larga (Campo Nuevo);18.864;-98.948;11
+Rancho Nuevo;18.551;-99.368;7
+Temilpa Nuevo;18.712;-99.107;6
+#MX;México
+Nueva Santa Rosa;19.590;-98.960;50
+Pueblo Nuevo;19.937;-99.915;44
+Pueblo Nuevo;19.674;-99.617;39
+San Juan Pueblo Nuevo;19.776;-99.019;22
+Pueblo Nuevo Tlalmimilolpan;19.392;-99.502;18
+San Felipe Pueblo Nuevo;19.768;-99.758;18
+Barrio Bordo Nuevo;19.379;-99.673;17
+Santa Cruz Pueblo Nuevo;19.099;-99.657;16
+Santa Cruz Pueblo Nuevo (Pueblo Nuevo);19.100;-99.658;16
+Casa Nueva;19.833;-99.209;16
+Pueblo Nuevo;18.948;-99.584;14
+Plaza Nueva;18.929;-99.434;13
+Pueblo Nuevo;19.141;-99.426;10
+Nueva Ameyalco;19.298;-99.505;10
+Pueblo Nuevo de los Ángeles;19.776;-100.008;10
+Fábrica Pueblo Nuevo;19.679;-100.149;8
+Mesón Nuevo;18.810;-99.717;8
+Colonia Pueblo Nuevo (Hacienda San Rosendo);19.769;-99.121;8
+Casa Nueva (Casa Nueva Yebuciví);19.490;-99.916;8
+Lumbrera Número Diez;19.731;-99.225;7
+Colonia Llano Grande (Nuevo Ejido);19.601;-99.361;7
+Potrero Nuevo;18.899;-99.629;7
+Nuevo Copaltepec;18.384;-100.287;7
+Nuevo Bosque;19.496;-100.035;7
+Pueblo Nuevo;19.290;-100.028;6
+#MX;Nayarit
+Nuevo Vallarta;20.702;-105.294;13
+Rancho Nuevo;21.896;-105.560;8
+San Miguel Número Dos (El Quemado);21.829;-105.391;7
+Pueblo Nuevo;21.772;-105.309;5
+#MX;Nuevo León
+Simeprodeso (Colectivo Nuevo);25.853;-100.292;32
+Pueblo Nuevo;25.486;-99.762;13
+#MX;Oaxaca
+Nuevo Ixcatlán;17.641;-95.438;38
+Nuevo Paso Nazareno (Chichicazapa);18.297;-96.347;22
+San Jorge Nuchita;17.657;-98.103;19
+Arroyo Chical (Nuevo Arroyo Chicali);18.216;-96.337;12
+Nuevo San Martín;17.580;-95.523;12
+El Capulín (La Nueva Pochota);18.230;-96.278;11
+Nuevo Pescadito de Abajo;18.238;-96.354;9
+Llano Nuevo;16.601;-97.508;9
+Nuevo Pescadito de Abajo Dos;18.147;-96.401;9
+Nuevo Pescadito de Málzaga (La Breña);18.353;-96.381;9
+Santa María Nutío;16.485;-97.904;8
+Nuevo Progreso;16.522;-97.894;8
+Patria Nueva;16.180;-97.797;8
+Paso Nuevo la Hamaca;17.760;-96.226;8
+Nuevo Progreso;17.138;-95.050;7
+Nueva Patria;18.313;-96.427;7
+San Pedro Ñumí;17.377;-97.669;7
+Nuevo Pescadito de Enmedio;18.271;-96.379;7
+Nuevo Paso Nacional;18.243;-96.397;6
+Nuevo Cerro Mojarra;17.446;-95.329;6
+Villa Nueva;16.561;-97.824;6
+Villa Nueva;18.178;-96.981;5
+Barrio Nuevo;15.834;-96.655;5
+Sabinillo Ñumí;17.454;-97.780;5
+Rancho Nuevo;16.444;-98.234;5
+Guadalupe Nuevo Centro;16.797;-97.902;5
+Pueblo Nuevo Ojo de Agua;17.894;-95.918;5
+Santiago Nuxaño;17.405;-98.012;5
+San Jerónimo Nuchita;17.644;-98.094;5
+Santiago Nuyoó;17.015;-97.767;4
+San Francisco Nuxaño;17.381;-97.344;4
+Santa Cruz Nundaco;17.172;-97.724;3
+San Vicente Nuñú;17.456;-97.443;3
+San Juan Ñumí;17.398;-97.706;2
+Santiago Nundiche;17.332;-97.674;1
+#MX;Puebla
+Nuevo Necaxa;20.210;-98.007;82
+Barrio de Nuevo León;19.089;-98.290;21
+Nuevo México;19.455;-97.618;18
+Rancho Nuevo;18.581;-97.225;14
+Hacienda Nueva (San Pedro el Águila);19.334;-97.412;9
+Nuevo Centro de Población Tlachichuca;19.282;-97.569;8
+Rancho Nuevo;19.180;-97.054;8
+Pueblo Nuevo de Porfirio Díaz;18.512;-98.556;8
+Nuevo Zoquiapan;20.438;-97.761;7
+Nuevo Carrizal;20.501;-97.895;7
+Jesús Nazareno (Rancho Nuevo);18.906;-97.458;7
+Rancho Nuevo;18.459;-97.060;6
+Nuevo Vicencio;19.288;-97.686;6
+Pueblo Nuevo;19.106;-98.439;6
+Nuevo Tenancingo;20.424;-97.925;5
+Pueblo Nuevo (Peñuelas);19.956;-98.111;5
+San Francisco Rancho Nuevo;18.260;-98.061;5
+#MX;Querétaro
+Noria Nueva;20.556;-100.125;16
+Patria Nueva;20.632;-100.477;12
+La Nueva Unidad;20.649;-99.864;7
+Villa Nueva;20.670;-99.820;7
+Nuevo Amanecer;20.186;-100.119;6
+El Nuevo Rumbo;20.744;-100.033;6
+#MX;Quintana Roo
+Nuevo Xcán;20.869;-87.603;11
+Nuevo Becar;18.725;-89.131;6
+#MX;San Luis Potosí
+Tierra Nueva;21.669;-100.573;53
+Nuevo Tampaón;22.062;-98.565;33
+Rancho Nuevo;22.222;-100.923;28
+Nueva Primavera;21.913;-98.858;13
+Nuevo Crucitas;22.108;-99.204;10
+Nuevo Ahuacatitla;21.926;-98.650;9
+Rancho Nuevo;21.698;-99.037;9
+Rancho Nuevo;21.455;-98.935;8
+Núñez;22.689;-100.506;8
+Nuevo Miramar;21.381;-99.033;8
+Los Sabinos Número Dos;22.100;-98.976;7
+Nuevo Aquismón;22.326;-98.819;7
+Nuevo Cueytzén;21.696;-98.873;7
+Rancho Nuevo;21.200;-98.727;6
+Rancho Nuevo;21.876;-99.089;6
+Nuevo Ayotoxco;21.456;-98.840;6
+Cuartillo Nuevo;21.354;-98.942;5
+#MX;Sinaloa
+Nuevo San Miguel;25.963;-109.054;30
+El Varal (San Sebastián Número Uno);25.643;-108.425;27
+Ejido Cajón Ojo de Agua Número Dos;22.900;-105.971;18
+Pueblo Nuevo;23.991;-106.956;17
+Pueblo Nuevo;24.594;-107.353;15
+Bachomobampo Número Dos;25.739;-109.146;14
+CERESO Nuevo;25.891;-109.042;12
+Ejido Tierra y Libertad Número Dos;24.495;-107.313;10
+San José de Conitaca (Nuevo Conitaca);24.121;-106.883;8
+Nuevo Centro de Población Ejidal el 30;24.610;-107.389;8
+Pueblo Nuevo Luis Echeverría;25.812;-108.862;6
+San Sebastián Número Dos;25.674;-108.398;6
+Ruiz Cortines Número Uno;25.746;-108.697;6
+Ejido Mezquitillo Número Dos;24.510;-107.387;6
+El Ejido Tablón Número Uno (Las Cruces Cuatas);23.076;-105.987;5
+Agua Nueva;25.885;-109.094;5
+#MX;Sonora
+Bacame Nuevo;27.159;-109.592;35
+Centro de Readaptación Social Nuevo;31.184;-110.968;22
+San Pedro Nuevo;27.021;-109.632;15
+Nuevo Michoacán (Estación Riíto);32.166;-114.962;14
+Agiabampo Número Dos;26.324;-109.096;5
+#MX;Tabasco
+Pueblo Nuevo de las Raíces;17.845;-92.878;18
+Nueva División del Bayo (Guatemala);17.840;-92.489;16
+Nuevo Torno Largo;18.432;-93.164;15
+Rancho Nuevo;18.073;-93.071;13
+Nuevo Centla;18.623;-92.525;8
+Nueva Esperanza;17.874;-92.544;7
+#MX;Tamaulipas
+Nuevo Progreso;26.054;-97.951;103
+Nueva Villa de Padilla;24.048;-98.901;55
+Nueva Ciudad Guerrero;26.564;-99.226;43
+Nueva Apolonia;22.498;-98.631;24
+Nuevo Morelos;22.536;-99.218;22
+CEFERESO Número 3;25.847;-97.633;21
+Nuevo Tantoán;22.427;-98.571;18
+Nuevo Cereso Regional de Altamira;22.461;-98.008;12
+Triunfo Número Dos;22.533;-98.885;9
+Nuevo Morelos;24.001;-98.331;9
+Camotero Número Dos;22.561;-98.670;8
+El Nuevo Encino (El Encino);23.139;-99.114;7
+Nuevo Progreso;23.176;-97.950;7
+El Olmo (Rancho Nuevo del Castillo);23.699;-99.086;5
+#MX;Veracruz
+Mundo Nuevo;18.088;-94.389;84
+Paraje Nuevo;18.879;-96.863;45
+Corral Nuevo;18.115;-95.115;33
+Chapopote Núñez;20.932;-97.684;27
+Pacho Nuevo;19.475;-96.878;27
+Nuevo Progreso;20.617;-97.507;24
+Laguna Chica (Pueblo Nuevo);18.543;-96.733;19
+La Nueva Victoria;18.656;-95.258;17
+Tierra Nueva;19.939;-97.016;12
+Nuevo San José Independencia;18.389;-96.061;12
+Rancho Nuevo;20.672;-97.206;12
+Tierra Nueva;18.210;-95.021;12
+Ojite Rancho Nuevo;20.969;-97.528;11
+Rancho Nuevo;18.543;-96.778;11
+La Nueva Era;17.699;-95.808;11
+Rancho Nuevo;20.586;-97.461;10
+Nuevo Renacimiento 2000;20.436;-97.071;10
+Nuevo Teapa;18.075;-94.321;10
+Cruz Blanca Número Uno;20.640;-97.279;10
+Campo Nuevo;17.702;-95.072;9
+Nueva Esperanza;17.497;-94.163;9
+Nuevo Atoyac;17.657;-94.404;9
+Paseo Nuevo;18.793;-97.199;8
+Rancho Nuevo;17.911;-95.080;8
+Rancho Nuevo;21.336;-97.672;8
+Poblado Cinco (Nuevo Villa Ojitlán);18.433;-96.064;8
+Nuevo Chicayán;21.763;-98.171;8
+Nuevo Tejamanil;20.723;-97.392;8
+Raudal Nuevo;20.881;-97.582;8
+Nuevo Cantón;17.324;-94.527;7
+Barranca Nueva;19.338;-97.039;7
+Nueva Vaquería;19.094;-97.212;7
+Cabellal Número Uno;20.676;-97.324;7
+Nueva Tabasqueña;17.523;-93.999;7
+El Hule Nuevo;21.636;-98.556;7
+Rancho Nuevo;19.730;-96.674;6
+Rancho Nuevo;21.418;-98.276;6
+Pánuco (La Pitahaya) [Nuevo Centro de Población];21.946;-98.137;6
+El Viejón Nuevo;19.688;-96.411;6
+Rancho Nuevo;21.362;-97.901;6
+La Nueva Raza;17.451;-95.164;6
+El Nuevo Manantial;18.266;-96.226;6
+Nuevo Poblado el Hato;17.937;-94.969;6
+Paso Nuevo;18.606;-96.576;6
+Nuevo Potrero;18.105;-95.608;6
+El Porvenir Número Dos;20.191;-97.156;5
+El Santuario (Barrio Nuevo);19.274;-96.897;5
+Cuilonia Nuevo;18.155;-94.914;5
+Villa Hermosa (Villa Nueva);18.606;-96.844;5
+Anayal Número Uno;20.136;-97.551;5
+Quilate Nuevo;19.875;-96.984;5
+Francia Nueva;21.117;-97.953;5
+Villa Nueva;19.516;-96.663;5
+El Porvenir Número Uno;20.390;-97.298;5
+#MX;Zacatecas
+Hacienda Nueva;22.825;-102.608;34
+Rancho Nuevo;22.408;-102.349;15
+Rancho Nuevo de Morelos (De Guadalupe);22.341;-101.785;14
+Rancho Nuevo;22.611;-102.119;9
+Tanque Nuevo;24.382;-100.967;9
+Nuevo Mundo;22.734;-102.204;6
+México Nuevo Uno (México Nuevo);23.181;-103.016;6
+Nueva Pastoría;23.587;-101.912;5
+Presa Nueva;22.132;-101.676;5
+#NG;Akwa Ibom State
+Nung Udoe;4.917;7.963;0
+#NI;Estelí Department
+Pueblo Nuevo;13.380;-86.481;46
+#NI;León Department
+Nuevo Renacer;12.482;-86.478;10
+#NL;Groningen
+Nuis;53.151;6.306;7
+#NL;Limburg
+Nuth;50.917;5.886;46
+#NL;North Brabant
+Nuland;51.726;5.435;46
+#NL;South Holland
+Numansdorp;51.732;4.438;43
+#PA;Bocas del Toro Province
+Nuevo Paraíso;9.286;-82.411;7
+#PA;Chiriquí Province
+Nuevo San Carlitos;8.462;-82.442;17
+Pueblo Nuevo;8.303;-82.100;6
+Pueblo Nuevo;8.536;-82.506;5
+Pueblo Nuevo;8.584;-82.423;5
+San Pablo Nuevo;8.428;-82.500;4
+#PA;Coclé
+Pueblo Nuevo;8.391;-80.205;7
+Nuestro Amo;8.448;-80.594;2
+#PA;Colón
+Nuevo Vigía;9.244;-79.609;22
+Nuevo San Juan;9.226;-79.666;15
+Nuevo Tonosí;9.556;-79.613;6
+Nuevo Chagres;9.240;-80.083;4
+Nueva Providencia;9.263;-79.816;0
+#PA;Darién
+Pueblo Nuevo;8.152;-77.692;7
+Pueblo Nuevo;8.154;-78.244;0
+Agua Fría Número Uno;8.860;-78.198;0
+#PA;Los Santos Province
+Nuario;7.527;-80.320;1
+#PA;Ngöbe-Buglé Comarca
+Pueblo Nuevo;8.881;-82.224;11
+Nutiví;8.871;-81.841;5
+#PA;Panamá
+Nuevo Belén;9.089;-79.392;241
+Nueva Esperanza;9.105;-79.333;93
+Cabra Número Uno;9.112;-79.334;14
+#PA;Panamá Oeste Province
+Nuevo Arraiján;8.926;-79.720;149
+Nueva Gorgona;8.555;-79.874;35
+Nuevo Emperador;9.003;-79.730;20
+Nuevo Guararé;8.944;-79.719;9
+Nueva Arenosa;8.870;-79.997;3
+Santa Rosa Número Uno;8.868;-80.098;0
+#PE;Amazonas
+Nuevo Horizonte;-5.836;-78.526;6
+#PE;Cuzco Department
+Nueva Luz;-11.468;-73.032;7
+#PE;Huancavelica
+Nuevo Occoro;-12.595;-75.020;0
+#PE;Huánuco Department
+Pueblo Nuevo;-9.079;-76.063;0
+Nuevo Progreso;-8.453;-76.324;0
+#PE;Ica
+Pueblo Nuevo;-14.128;-75.707;0
+#PE;Junin
+La Nueva Esperanza;-11.834;-75.328;6
+#PE;La Libertad
+Pueblo Nuevo;-7.188;-79.515;58
+#PE;Lambayeque
+Pueblo Nuevo;-5.717;-79.883;125
+Nuevo Reque;-6.880;-79.815;8
+Valle Nuevo;-6.581;-79.916;5
+Nueva Arica;-6.873;-79.343;0
+#PE;Loreto
+Nueva Vida;-5.552;-76.693;7
+Nuevo Andoas;-2.808;-76.455;6
+#PE;Moquegua Department
+Pueblo Nuevo;-17.615;-71.338;0
+#PE;Piura
+San Lucas ( Pueblo Nuevo de Colan);-4.909;-81.057;99
+Nuevo Sullana;-4.921;-80.727;55
+El Ñuro;-4.216;-81.172;10
+Pueblo Nuevo;-5.238;-79.991;8
+#PE;Puno
+Nuñoa;-14.477;-70.636;43
+#PE;San Martín Department
+Nuevo Celedin;-6.586;-76.537;7
+Nueva Santa Cruz;-5.868;-77.422;5
+Nuevo Lima;-7.100;-76.472;0
+Nueva Cajamarca;-5.941;-77.308;0
+#PE;Tumbes
+Nueva Esperanza;-3.642;-80.607;7
+#PE;Ucayali
+Nueva Requena;-8.311;-74.862;0
+#PG;Gulf Province
+Silo Number 1;-8.037;145.885;12
+Uamai Number 1;-8.050;145.883;9
+#PH;Autonomous Region in Muslim Mindanao
+Nuyo;7.418;124.411;22
+#PH;Bicol Region
+Baliuag Nuevo;13.521;123.202;46
+#PH;Central Visayas
+Nueva Vida Sur;9.785;124.174;31
+Nugas;9.697;123.442;28
+Nueva Fuerza;9.846;124.167;22
+#PH;Davao Region
+Nuing;5.633;125.435;26
+#PH;Ilocos
+Nueva Era;17.916;120.664;0
+#PH;Soccsksargen
+Nunguan;7.128;124.689;26
+#PH;Western Visayas
+Barotac Nuevo;10.894;122.704;116
+Brgy. Bulwang, Numancia;11.722;122.361;35
+Nueva Valencia;10.511;122.531;27
+Brgy. Bubog, Numancia;11.710;122.350;10
+Numancia;11.706;122.328;0
+#PL;Mazovia
+Nur;52.668;22.322;8
+#PL;Podlasie
+Nurzec-Stacja;52.462;23.086;20
+#PR;Cidra
+Parcelas Nuevas;18.140;-66.172;16
+#PR;Manatí
+Tierras Nuevas Poniente;18.462;-66.489;24
+#PS;West Bank
+Nūbā;31.609;35.035;43
+Khallat an Nu‘mān;31.717;35.242;14
+An Nuway‘imah;31.892;35.435;12
+#PT;Guarda
+Freixo de Numão;41.067;-7.221;6
+#PY;Caaguazú Department
+Nueva Londres;-25.404;-56.549;8
+#PY;Canindeyú
+Nueva Esperanza;-24.508;-54.855;127
+#PY;Central Department
+Nueva Italia;-25.611;-57.466;28
+#PY;Cordillera Department
+Nueva Colombia;-25.188;-57.305;7
+#PY;Guairá
+Ñumi;-25.951;-56.330;9
+#PY;San Pedro Department
+Colonia Nueva Germania;-23.911;-56.701;12
+#RO;Arges
+Nucşoara;45.333;24.783;17
+#RO;Bihor County
+Nucet;46.487;22.558;15
+#RO;Bistrița-Năsăud County
+Nuşeni;47.100;24.200;32
+#RO;Buzău County
+Valea Nucului;45.258;26.730;8
+Plaiu Nucului;45.482;26.523;7
+#RO;Constanța County
+Nuntași;44.538;28.649;11
+#RO;Călărași County
+Nucetu;44.395;26.900;8
+#RO;Dâmbovița County
+Nucet;44.783;25.550;43
+#RO;Ilfov
+Nuci;44.717;26.300;32
+#RO;Prahova
+Nucșoara de Jos;45.291;26.108;10
+Nucșoara de Sus;45.281;26.114;8
+Nucet;45.159;26.288;5
+#RO;Sălaj County
+Nuşfalău;47.200;22.733;54
+#RO;Tulcea County
+Valea Nucarilor;45.033;28.933;40
+Nufăru;45.150;28.917;24
+#RU;Dagestan
+Nuradilovo;43.284;46.458;34
+#RU;Leningradskaya Oblast'
+Nurma;59.550;31.017;33
+#RU;Moscow Oblast
+Nudol’;56.100;36.517;12
+#SD;Northern State
+Karmah an Nuzul;19.633;30.417;39
+#SE;Dalarna
+Nusnäs;60.967;14.633;7
+#SV;Chalatenango Department
+Nueva Concepción;14.133;-89.300;100
+#SV;La Libertad Department
+Nuevo Cuscatlán;13.649;-89.265;65
+#SV;La Union
+Nueva Esparta;13.784;-87.839;25
+#SV;San Miguel Department
+Nueva Guadalupe;13.533;-88.350;58
+#SY;Idlib
+Ma‘arrat an Nu‘mān;35.648;36.677;0
+#TH;Bangkok
+Bang Khae Nuea;13.706;100.389;598
+Bang Bon Nuea;13.653;100.359;226
+#TH;Krabi
+Nuea Khlong;8.071;98.999;122
+#TH;Lampang
+Wang Nuea;19.147;99.619;0
+#TH;Mae Hong Son
+Wiang Nuea;19.380;98.446;13
+#TH;Surat Thani
+Takuk Nuea;9.239;98.979;0
+#TK;Nukunonu
+Nukunonu;-9.200;-171.848;5
+#TO;Tongatapu
+Nukunuku;-21.133;-175.300;21
+#TR;Afyonkarahisar Province
+Nuh;38.596;30.332;7
+#TR;Gaziantep
+Nurdağı;37.168;36.736;128
+#TR;Iğdır
+Said Nursi Mahallesi;39.899;44.019;21
+#TR;Kahramanmaraş
+Nurhak;37.964;37.440;86
+#TR;Kocaeli
+Nüzhetiye;40.640;29.863;6
+#TR;Muş
+Nurettin;39.281;42.507;0
+Nurettin;39.229;42.418;0
+#TR;Rize Province
+Nurluca;41.033;40.908;34
+#TR;Şanlıurfa
+Şehit Nusretbey;36.847;38.736;0
+#UA;Volyn
+Nuino;51.546;24.910;17
+#US;Alaska
+Nunapitchuk;60.897;-162.459;5
+#US;California
+Van Nuys;34.187;-118.449;1364
+Nuevo;33.801;-117.146;64
+#US;Colorado
+Nucla;38.269;-108.548;7
+#US;Hawaii
+Nuuanu - Punchbowl;21.342;-157.829;162
+#US;New York
+Nunda;42.580;-77.942;13
+#US;Pennsylvania
+Nuangola;41.155;-75.978;7
+#US;Texas
+Nurillo;26.267;-98.121;55
+Pueblo Nuevo Colonia;27.494;-99.310;5
+Pueblo Nuevo;27.489;-99.310;5
+#US;West Virginia
+Nutter Fort;39.263;-80.320;16
+#US;Wyoming
+Bar Nunn;42.914;-106.343;28
+#UY;Colonia
+Nueva Helvecia;-34.300;-57.233;101
+Nueva Palmira;-33.870;-58.412;99
+#UY;Río Negro Department
+Nuevo Berlín;-32.980;-58.059;24
+#UZ;Navoiy Region
+Nurota Shahri;40.568;65.679;0
+#UZ;Samarqand Region
+Nurobod Shahri;39.609;66.287;0
+#VE;Barinas
+Las Casitas del Vegon de Nutrias;8.237;-69.418;0
+Puerto de Nutrias;8.073;-69.302;0
+Ciudad De Nutrias;8.095;-69.308;0
+#VN;Ca Mau
+Cái Nước;8.942;105.014;0
+#VN;Hai Phong
+Núi Đèo;20.916;106.674;0
+Núi Đối;20.751;106.669;0
+#ZA;Northern Cape
+Nuwerus NC;-28.474;21.270;85
+
+nuestra senora de la paz;La Paz;BO
+nun oa;Ñuñoa;CL
+nugaundere;Ngaoundéré;CM
+nui kong su;Neijiang;CN
+nuernbarg;Nuremberg;DE
+nuernberg;Nuremberg;DE
+nuernberq;Nuremberg;DE
+nuremburg;Nuremberg;DE
+nurenberg;Nuremberg;DE
+nurenburg;Nuremberg;DE
+nurnberg;Nuremberg;DE
+nurnbarg;Nuremberg;DE
+nurnberq;Nuremberg;DE
+nurem beirk;Nuremberg;DE
+nuo ding han;Nottingham;GB
+nuo ding xian;Nottingham;GB
+nukasla pie tainas;Newcastle upon Tyne;GB
+nueva guatemala;Guatemala City;GT
+nueba deli;New Delhi;IN
+nueva delhi;New Delhi;IN
+nuova delhi;New Delhi;IN
+numbai;Mumbai;IN
+nuo yi da;Noida;IN
+nur soltan;Astana;KZ
+nur sultan;Astana;KZ
+nuakchot;Nouakchott;MR
+nuakshot;Nouakchott;MR
+nuaksjott;Nouakchott;MR
+nuaksot;Nouakchott;MR
+nuakxot;Nouakchott;MR
+nu wa ke xiao te;Nouakchott;MR
+nu akacota;Nouakchott;MR
+nu oyakasuta;Nouakchott;MR
+nuagsyoteu;Nouakchott;MR
+nuakushotto;Nouakchott;MR
+nuvakcut;Nouakchott;MR
+nuehvo laredo;Nuevo Laredo;MX
+nuevo laredas;Nuevo Laredo;MX
+nuebolaledo;Nuevo Laredo;MX
+nuo jia lai si;Nogales;MX
+nusajaya;Iskandar Puteri;MY
+nuestra senora santa maria de la asuncion;Asunción;PY
+nuo wei sa;Novi Sad;RS
+nui fu khi;Neihu;TW
+nueva taipei;New Taipei City;TW
+nuova taipei;New Taipei City;TW
+nueva orleans;New Orleans;US
+nuoba orleanes;New Orleans;US
+nuorleana;New Orleans;US
+nuo fu ke;Norfolk;US
+nuarka;Newark;US
+nuvark;Newark;US
+nua eabhrac;New York City;US
+nueva york;New York City;US
+nujorka;New York City;US
+nuova york;New York City;US
+nu ku si;Nukus;UZ
+nu kus;Nukus;UZ
+nuestra senora del rosario de baruta;Baruta;VE

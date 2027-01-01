@@ -1,0 +1,1959 @@
+#AG;Saint John Parish
+Crosbies;17.166;-61.824;8
+#AR;Cordoba
+Cruz Alta;-33.008;-61.808;69
+James Craik;-32.161;-63.468;46
+#AR;Corrientes
+La Cruz;-29.176;-56.643;86
+Cruz de los Milagros;-28.836;-59.006;18
+#AR;Entre Rios
+La Criolla;-31.269;-58.109;19
+#AR;Mendoza
+Godoy Cruz;-32.925;-68.844;0
+#AR;Santa Cruz
+Puerto Santa Cruz;-50.019;-68.524;54
+#AR;Santa Fe
+San Cristóbal;-30.310;-61.235;143
+#AU;Australian Capital Territory
+Crace;-35.203;149.107;44
+#AU;New South Wales
+Cronulla;-34.063;151.150;177
+Cranebrook;-33.706;150.709;156
+Cremorne;-33.827;151.226;111
+Croydon;-33.883;151.117;105
+Cromer;-33.731;151.268;75
+Wolli Creek;-33.931;151.152;66
+Ropes Crossing;-33.733;150.791;62
+Crows Nest;-33.825;151.204;47
+Crestwood;-35.348;149.218;46
+Crookwell;-34.459;149.471;26
+Cremorne Point;-33.840;151.227;24
+Kemps Creek;-33.881;150.788;23
+Cringila;-34.471;150.868;22
+Crescent Head;-31.189;152.973;16
+Dora Creek;-33.081;151.497;16
+King Creek;-31.492;152.757;15
+Werris Creek;-31.349;150.649;15
+Coutts Crossing;-29.826;152.892;10
+Falls Creek;-34.967;150.600;9
+Eastern Creek;-33.806;150.861;9
+Crackenback;-36.443;148.500;7
+Crosslands;-31.439;152.715;6
+Mullion Creek;-33.125;149.128;5
+Duns Creek;-32.633;151.633;5
+Croudace Bay;-33.005;151.648;5
+Mullumbimby Creek;-28.547;153.436;5
+Carrolls Creek;-28.823;152.103;0
+#AU;Northern Territory
+Rapid Creek;-12.380;130.859;33
+Tennant Creek;-19.650;134.191;31
+Bees Creek;-12.579;131.059;9
+#AU;Queensland
+Albany Creek;-27.354;152.968;155
+Crestmead;-27.688;153.084;121
+Mountain Creek;-26.703;153.101;111
+Slacks Creek;-27.650;153.150;104
+Reedy Creek;-28.112;153.396;66
+Cranbrook;-19.306;146.753;58
+Crows Nest;-27.260;152.052;22
+Mount Crosby;-27.539;152.806;18
+Craignish;-25.283;152.724;18
+Cranley;-27.515;151.923;14
+Sadliers Crossing;-27.613;152.746;14
+Alligator Creek;-19.392;146.938;13
+Coes Creek;-26.647;152.949;13
+Bakers Creek;-21.220;149.147;11
+Craiglie;-16.538;145.470;11
+Delaneys Creek;-27.000;152.796;11
+Pie Creek;-26.230;152.608;10
+Peak Crossing;-27.784;152.726;9
+Cedar Creek;-27.862;153.200;8
+Etna Creek;-23.217;150.467;8
+Alligator Creek;-21.333;149.200;8
+Yandina Creek;-26.539;153.039;7
+Cedar Creek;-27.333;152.819;7
+Julia Creek;-20.656;141.741;7
+Apple Tree Creek;-25.217;152.233;6
+East Deep Creek;-26.198;152.717;6
+Murphys Creek;-27.464;152.055;6
+Hail Creek;-21.568;148.416;6
+Spring Creek;-27.453;152.332;6
+Sandy Creek;-26.851;152.638;6
+Lakes Creek;-23.362;150.576;5
+Southern Cross;-20.026;146.181;5
+#AU;South Australia
+Craigmore;-34.701;138.710;109
+West Croydon;-34.894;138.559;41
+Croydon Park;-34.880;138.568;39
+Craigburn Farm;-35.040;138.605;23
+Crafers West;-34.991;138.682;20
+Crafers;-34.989;138.716;19
+Crystal Brook;-33.353;138.210;15
+Gepps Cross;-34.841;138.596;7
+#AU;Tasmania
+Cressy;-41.686;147.078;11
+Sulphur Creek;-41.095;146.023;6
+Cremorne;-42.958;147.531;5
+Mole Creek;-41.578;146.404;5
+#AU;Victoria
+Craigieburn;-37.600;144.950;652
+Hoppers Crossing;-37.883;144.700;372
+Croydon;-37.800;145.283;265
+Cranbourne North;-38.078;145.299;247
+Cranbourne East;-38.115;145.298;247
+Cranbourne;-38.113;145.283;213
+Cranbourne West;-38.096;145.267;200
+Diamond Creek;-37.667;145.150;125
+Croydon North;-37.767;145.291;77
+Croydon Hills;-37.774;145.266;48
+Croydon South;-37.816;145.278;48
+Armstrong Creek;-38.231;144.374;42
+Falls Creek;-36.865;147.278;33
+Creswick;-37.424;143.895;32
+Crib Point;-38.350;145.200;31
+Campbells Creek;-37.087;144.202;17
+Cranbourne South;-38.135;145.240;16
+Cremorne;-37.832;144.994;16
+Badger Creek;-37.700;145.517;16
+Ferny Creek;-37.883;145.333;15
+Smythes Creek;-37.600;143.783;14
+Ross Creek;-37.650;143.750;11
+Menzies Creek;-37.917;145.400;10
+Chum Creek;-37.605;145.487;10
+Fish Creek;-38.683;146.083;8
+Cannons Creek;-38.212;145.315;7
+Hoddles Creek;-37.833;145.583;6
+#AU;Western Australia
+Bull Creek;-32.056;115.862;76
+Craigie;-31.787;115.770;57
+Crawley;-31.984;115.816;42
+Pegs Creek;-20.738;116.833;20
+Fitzroy Crossing;-18.197;125.567;18
+Halls Creek;-18.225;127.666;17
+Mahogany Creek;-31.906;116.137;9
+Southern Cross;-31.227;119.324;7
+#BA;Federation of B&H
+Crnići;43.132;17.865;58
+#BA;Srpska
+Crnča;44.832;17.908;8
+#BB;Christ Church
+Six Cross Roads;13.118;-59.477;10
+#BB;Saint John
+Four Cross Roads;13.170;-59.522;0
+#BB;Saint Lucy
+Crab Hill;13.320;-59.638;7
+#BB;Saint Philip
+Crane;13.105;-59.449;9
+#BE;Wallonia
+Crisnée;50.717;5.398;26
+Crombach;50.260;6.067;25
+Crehen;50.660;5.063;8
+Rosoux-Crenwick;50.707;5.190;7
+Cras-Avernas;50.697;5.124;6
+Crupet;50.350;4.961;5
+#BO;Oruro
+Cruz de Machacamarca;-18.884;-68.420;0
+#BR;Bahia
+Cristópolis;-12.236;-44.416;140
+Santa Cruz da Vitória;-14.961;-39.812;47
+Cravolândia;-13.359;-39.815;44
+#BR;Ceará
+Cruz;-2.921;-40.176;87
+#BR;Goiás
+Nova Crixás;-14.099;-50.327;129
+Cromínia;-17.287;-49.381;39
+Cristianópolis;-17.199;-48.706;35
+Santa Cruz de Goiás;-17.316;-48.482;30
+#BR;Maranhão
+São Pedro dos Crentes;-6.826;-46.532;58
+#BR;Mato Grosso
+Santa Cruz Do Xingu;-10.156;-52.394;28
+#BR;Minas Gerais
+Cristais;-20.876;-45.519;122
+Pedras de Maria da Cruz;-15.607;-44.391;104
+Cristina;-22.212;-45.264;104
+Santa Cruz de Minas;-21.120;-44.223;81
+Crucilândia;-20.384;-44.337;54
+Crisólita;-17.237;-40.912;53
+Cristália;-16.718;-42.866;51
+Santa Cruz do Escalvado;-20.236;-42.814;47
+Cristiano Otoni;-20.832;-43.806;47
+Santa Cruz de Salinas;-16.098;-41.746;39
+Cruzeiro da Fortaleza;-18.946;-46.674;35
+#BR;Paraná
+Santa Cruz de Monte Castelo;-22.953;-53.297;86
+Vera Cruz do Oeste;-25.058;-53.877;82
+Cruzeiro do Sul;-22.962;-52.161;45
+Cruzeiro do Iguaçu;-25.616;-53.128;41
+Cruzmaltina;-23.994;-51.444;29
+#BR;Paraíba
+Brejo do Cruz;-6.349;-37.498;142
+Belém do Brejo do Cruz;-6.189;-37.536;63
+Santa Cruz;-6.533;-38.062;59
+São José do Brejo do Cruz;-6.213;-37.352;17
+#BR;Pará
+Santa Cruz do Arari;-0.663;-49.175;74
+#BR;Pernambuco
+Santa Cruz da Baixa Verde;-7.821;-38.153;116
+Santa Cruz;-8.239;-40.332;0
+#BR;Piauí
+Cristino Castro;-8.818;-44.224;105
+Cristalândia do Piauí;-10.651;-45.186;74
+Santa Cruz do Piauí;-7.185;-41.767;58
+Santa Cruz dos Milagres;-5.800;-41.959;34
+#BR;Rio Grande do Norte
+Vera Cruz;-6.044;-35.428;107
+Cruzeta;-6.412;-36.790;80
+Tenente Laurentino Cruz;-6.148;-36.719;59
+Riacho da Cruz;-5.936;-37.946;27
+#BR;Rio Grande do Sul
+Crissiumal;-27.500;-54.101;133
+Cruzeiro do Sul;-29.513;-51.985;116
+Cristal;-31.000;-52.048;73
+Cristal do Sul;-27.454;-53.246;27
+Cruzaltense;-27.668;-52.648;16
+Porto Vera Cruz;-27.736;-54.901;16
+#BR;Rio de Janeiro
+Santo Cristo;-22.899;-43.201;99
+#BR;Rondônia
+Rio Crespo;-9.705;-62.900;35
+#BR;Santa Catarina
+São Cristovão do Sul;-27.267;-50.441;61
+Morro da Cruz;-27.585;-48.536;50
+#BR;São Paulo
+Vera Cruz;-22.220;-49.819;102
+Cristais Paulista;-20.405;-47.418;93
+Santa Cruz da Conceição;-22.140;-47.452;43
+Santa Cruz da Esperança;-21.291;-47.430;21
+Cruzália;-22.736;-50.794;21
+#BR;Tocantins
+Cristalândia;-10.600;-49.193;64
+Crixás do Tocantins;-11.104;-48.919;0
+#BZ;Belize District
+Crooked Tree;17.776;-88.542;9
+#BZ;Cayo District
+Roaring Creek;17.259;-88.796;24
+Cristo Rey;17.131;-89.055;13
+Callac Creek;17.127;-89.137;6
+Lower Barton Creek;17.158;-88.915;5
+#BZ;Corozal District
+Cristo Rey;18.349;-88.495;9
+#BZ;Orange Walk District
+Yo Creek;18.091;-88.646;19
+Indian Creek;17.752;-88.719;11
+Blue Creek Village;17.893;-88.890;8
+#BZ;Stann Creek
+Independence and Mango Creek;16.534;-88.419;49
+Santa Cruz;16.698;-88.425;30
+Hope Creek;17.003;-88.313;12
+#BZ;Toledo District
+Indian Creek Village;16.315;-88.832;8
+Silver Creek;16.280;-88.890;7
+Santa Cruz;16.234;-89.077;5
+#CA;Alberta
+Cranston;50.889;-113.981;208
+Crescent Heights;51.063;-114.068;62
+Crawford Plains;53.439;-113.406;44
+Pincher Creek;49.483;-113.952;39
+La Crête;58.183;-116.403;29
+Blackmud Creek;53.420;-113.511;26
+Crossfield;51.433;-114.035;25
+Fox Creek;54.400;-116.802;25
+Crestmont;51.085;-114.261;23
+Crestwood;53.533;-113.567;21
+Cromdale;53.562;-113.462;19
+Carter Crest;53.464;-113.578;17
+Garden Creek;58.700;-113.886;7
+Saprae Creek;56.651;-111.143;6
+Bragg Creek;50.951;-114.560;6
+#CA;British Columbia
+Vedder Crossing;49.100;-121.967;226
+Dawson Creek;55.760;-120.240;123
+Creston;49.100;-116.502;56
+Smith Creek;49.853;-119.620;35
+Scott Creek;49.290;-122.807;28
+Twin Creeks;49.302;-122.832;26
+Roberts Creek;49.424;-123.648;19
+Crofton;48.866;-123.653;14
+Crescent Beach;49.050;-122.883;12
+Cache Creek;50.810;-121.325;11
+French Creek;49.341;-124.355;10
+Noons Creek;49.293;-122.820;10
+Whisky Creek;49.308;-124.506;9
+Scotch Creek;50.900;-119.452;7
+Campbell Creek;50.657;-120.083;7
+Heffley Creek;50.857;-120.275;6
+#CA;Manitoba
+Dakota Crossing;49.813;-97.082;126
+Crestview;49.891;-97.307;85
+Sage Creek;49.830;-97.039;74
+Sturgeon Creek;49.887;-97.292;30
+Crescentwood;49.871;-97.167;29
+Crescent Park;49.838;-97.142;26
+Cross Lake 19A;54.651;-97.768;20
+Wellington Crescent;49.876;-97.182;15
+Kingston Crescent;49.854;-97.134;8
+Cranberry Portage;54.586;-101.378;8
+Victoria Crescent;49.840;-97.127;6
+#CA;New Brunswick
+Eel River Crossing;48.016;-66.422;18
+Youngs Crossing;45.967;-66.599;15
+Garden Creek;45.964;-66.707;14
+Pepper Creek;45.953;-66.590;8
+#CA;Newfoundland and Labrador
+Glenridge Crescent;47.578;-52.711;33
+Stephenville Crossing;48.504;-58.437;16
+Crosbie;47.559;-52.745;7
+#CA;Nova Scotia
+Crichton Park;44.681;-63.567;26
+Balls Creek;46.150;-60.311;8
+#CA;Ontario
+Black Creek;43.765;-79.522;217
+Highland Creek;43.791;-79.176;125
+Crystal Beach;42.864;-79.059;95
+#CA;Quebec
+Desmarchais-Crawford;45.446;-73.582;297
+Metabetchouan-Lac-a-la-Croix;48.410;-71.780;41
+Sainte-Croix;46.624;-71.733;24
+Crabtree;45.967;-73.466;22
+Sainte-Croix;45.134;-72.801;14
+Pointe-à-la-Croix;48.016;-66.682;13
+#CA;Saskatchewan
+Arbor Creek;52.132;-106.572;52
+Maple Creek;49.906;-109.481;21
+Creighton;54.750;-101.901;12
+#CH;Bern
+Crémines;47.283;7.440;5
+#CH;Neuchâtel
+Cressier;47.049;7.035;19
+#CH;Ticino
+Cresciano;46.279;9.003;6
+#CH;Valais
+Crans-Montana;46.313;7.479;102
+#CH;Vaud
+Crissier;46.546;6.576;66
+Sainte-Croix;46.822;6.503;42
+Crassier;46.375;6.164;8
+#CI;Lagunes District
+Duquesnes-Crémone;6.176;-3.907;17
+#CO;Antioquia
+Cruces de Anorí;7.183;-75.067;48
+#CO;Arauca Department
+Cravo Norte;6.302;-70.204;48
+#CO;Bolívar
+San Cristóbal;9.878;-75.252;47
+Santa Cruz del Islote;9.786;-75.859;12
+San Cristóbal;10.395;-75.066;0
+#CO;Nariño
+La Cruz;1.602;-76.971;88
+#CR;Guanacaste Province
+Santa Cruz;10.261;-85.585;123
+La Cruz;11.074;-85.633;43
+#CU;Villa Clara Province
+Crucero Carmita;22.455;-79.792;7
+#CV;Praia
+Bairro Craveiro Lopes;14.922;-23.512;13
+#CV;Sal
+Alto Santo Cruz;16.765;-22.944;16
+#CV;Santa Catarina
+Cruz Grande;15.130;-23.672;9
+#CV;Santa Cruz
+Santa Cruz;15.134;-23.559;95
+#CV;São Vicente
+Ribeira de Craquinha;16.870;-24.980;27
+Cruz João Évora;16.890;-24.980;20
+Monte/Craca;16.881;-24.989;9
+#DE;Baden-Wurttemberg
+Creglingen;49.469;10.031;48
+#DE;Bavaria
+Creußen;49.845;11.627;49
+#DE;Brandenburg
+Crinitz;51.733;13.767;15
+#DE;Hamburg
+Cranz;53.537;9.780;8
+#DE;Hesse
+Crumstadt;49.812;8.511;44
+Fränkisch-Crumbach;49.746;8.859;34
+#DE;Lower Saxony
+Cremlingen;52.248;10.655;128
+Cramme;52.113;10.447;10
+#DE;Mecklenburg-Vorpommern
+Crivitz;53.574;11.651;50
+Cramonshagen;53.706;11.275;6
+#DE;Rheinland-Pfalz
+Cramberg;50.342;7.943;5
+Cronenberg;49.650;7.617;2
+#DE;Saxony
+Crottendorf;50.517;12.950;47
+Crostau;51.085;14.456;18
+Crostwitz;51.238;14.243;12
+#DE;Thuringia
+Creuzburg;51.053;10.248;27
+Crawinkel;50.783;10.783;16
+Crossen an der Elster;50.975;11.978;15
+Crispendorf;50.591;11.734;5
+Crimla;50.800;12.050;4
+#DO;Independencia
+Cristóbal;18.294;-71.293;27
+#DO;Monte Cristi Province
+Las Matas de Santa Cruz;19.671;-71.505;102
+#DO;Nacional
+Cristo Rey;18.500;-69.933;571
+#EC;Carchi
+Cristóbal Colón;0.606;-77.812;0
+#EH;
+Bu Craa;26.354;-12.784;25
+#ES;Andalusia
+Cabra del Santo Cristo;37.704;-3.288;22
+Villanueva de las Cruces;37.628;-7.024;4
+#ES;Aragon
+Cretas;40.928;0.212;6
+Pueyo de Santa Cruz;41.858;0.157;3
+Santa Cruz de Grío;41.370;-1.430;2
+Santa Cruz de la Serós;42.523;-0.675;2
+Santa Cruz de Moncayo;41.882;-1.756;1
+Crivillén;40.883;-0.577;1
+Santa Cruz de Nogueras;41.115;-1.089;0
+#ES;Balearic Islands
+Porto Cristo;39.540;3.333;74
+#ES;Canary Islands
+Cruce de Arinaga;27.877;-15.428;27
+#ES;Cantabria
+Santa Cruz de Bezana;43.444;-3.903;113
+#ES;Castille and León
+San Cristóbal de Segovia;40.952;-4.077;24
+San Cristóbal de Entreviñas;42.046;-5.635;16
+Santa Cristina de la Polvorosa;42.000;-5.714;12
+San Cristóbal de la Polantera;42.390;-5.907;9
+Crémenes;42.904;-5.144;9
+Crespos;40.871;-4.971;6
+San Cristóbal de la Cuesta;41.029;-5.618;6
+Santa Cruz del Valle;40.252;-5.001;5
+Santa Croya de Tera;41.983;-5.977;4
+Santa Cristina de Valmadrigal;42.354;-5.309;3
+Cristóbal;40.469;-5.890;2
+San Cristóbal de Cuéllar;41.406;-4.404;2
+Santa Cruz de Pinares;40.543;-4.580;2
+Santa Cruz de la Salceda;41.596;-3.593;2
+Aldeanueva de Santa Cruz;40.382;-5.421;2
+Fuente de Santa Cruz;41.210;-4.635;2
+San Cristóbal de la Vega;41.112;-4.644;1
+Cervillego de la Cruz;41.188;-4.950;1
+Santa Cruz del Valle Urbión;42.306;-3.221;1
+Santa Cruz de Yanguas;42.062;-2.449;1
+Santa Cruz de Boedo;42.525;-4.374;0
+San Cristóbal de Boedo;42.542;-4.353;0
+#ES;Castille-La Mancha
+Santa Cruz de Mudela;38.642;-3.466;48
+Santa Cruz de la Zarza;39.981;-3.188;48
+Santa Cruz del Retamar;40.119;-4.242;24
+Santa Cruz de los Cáñamos;38.638;-2.866;6
+Santa Cruz de Moya;39.950;-1.267;4
+#ES;Catalonia
+Sant Cristòfol de les Fonts;42.170;2.499;88
+Santa Cristina d'Aro;41.817;3.000;51
+Creixell;41.166;1.440;25
+Cruïlles;41.950;3.017;12
+Crespià;42.183;2.800;2
+#ES;Extremadura
+Cristina;38.837;-6.099;6
+Puerto de Santa Cruz;39.316;-5.859;4
+Santa Cruz de Paniagua;40.192;-6.340;4
+Santa Cruz de la Sierra;39.336;-5.846;3
+#ES;Madrid
+San Cristobal;40.341;-3.688;173
+#ES;Murcia
+Santa Cruz;38.022;-1.057;25
+Mar de Cristal;37.641;-0.763;8
+#ES;Valencia
+L'Alcúdia de Crespìns;38.967;-0.583;48
+#FR;Auvergne-Rhône-Alpes
+Crolles;45.277;5.878;90
+Crest;44.726;5.015;85
+Craponne;45.745;4.723;85
+La Grand-Croix;45.504;4.559;50
+Cranves-Sales;46.188;6.299;49
+Cruseilles;46.030;6.108;38
+Crémieu;45.726;5.249;34
+Creuzier-le-Vieux;46.163;3.433;31
+Craponne-sur-Arzon;45.331;3.848;28
+Saint-Étienne-de-Crossey;45.380;5.644;27
+Cruas;44.657;4.763;25
+Crottet;46.276;4.894;16
+Creys-Mépieu;45.733;5.483;12
+Le Crest;45.687;3.127;12
+Cruet;45.529;6.092;11
+Cras-sur-Reyssouze;46.308;5.172;10
+Creuzier-le-Neuf;46.182;3.450;10
+Cremeaux;45.907;3.922;9
+Craintilleux;45.582;4.229;9
+Crevant-Laveine;45.915;3.375;9
+Cruzilles-lès-Mépillat;46.225;4.879;8
+Cressanges;46.446;3.161;7
+Le Crestet;45.014;4.655;5
+Saint-Sauveur-de-Cruzières;44.300;4.254;5
+Saint-André-de-Cruzières;44.315;4.217;5
+Sainte-Croix;45.894;5.053;5
+Crépol;45.176;5.072;5
+#FR;Bourgogne-Franche-Comté
+Crêches-sur-Saône;46.245;4.787;28
+Crissey;46.817;4.882;22
+Cravanche;47.653;6.832;19
+Dannemarie-sur-Crête;47.205;5.870;14
+Cravant;47.683;3.691;9
+Crotenay;46.753;5.813;7
+Crissey;47.068;5.483;6
+Cronat;46.722;3.686;6
+Crimolois;47.273;5.121;5
+Crançot;46.686;5.660;5
+#FR;Brittany
+Crozon;48.246;-4.490;81
+Crach;47.617;-3.002;32
+Crevin;47.937;-1.662;19
+Pont-Croix;48.041;-4.487;18
+Créhen;48.545;-2.214;16
+Crédin;48.034;-2.768;15
+La Vraie-Croix;47.690;-2.544;11
+Le Croisty;48.065;-3.364;7
+La Croix-Helléan;47.957;-2.501;7
+Cruguel;47.879;-2.596;6
+#FR;Centre-Val de Loire
+Argenton-sur-Creuse;46.590;1.520;53
+La Croix-en-Touraine;47.340;0.990;21
+Yzeures-sur-Creuse;46.786;0.872;16
+Cravant;47.829;1.571;9
+Cravant-les-Coteaux;47.158;0.346;8
+Bengy-sur-Craon;47.001;2.746;7
+Aunay-sous-Crécy;48.670;1.303;7
+Crouy-sur-Cosson;47.651;1.610;6
+Crotelles;47.543;0.838;6
+Crouzilles;47.124;0.460;5
+Crézancy-en-Sancerre;47.300;2.750;5
+#FR;Grand Est
+Creutzwald;49.205;6.697;144
+Créhange;49.059;6.582;40
+Sainte-Croix-en-Plaine;48.009;7.386;24
+Sainte-Croix-aux-Mines;48.262;7.227;21
+Crusnes;49.434;5.916;16
+Creney-près-Troyes;48.333;4.133;16
+Crévic;48.639;6.404;9
+Cramant;48.988;3.992;9
+Crancey;48.517;3.639;9
+Croismare;48.599;6.570;6
+Crugny;49.254;3.739;6
+La Croix-aux-Mines;48.219;7.048;6
+#FR;Hauts-de-France
+Crespin;50.421;3.661;44
+Crèvecœur-le-Grand;49.600;2.083;32
+Crouy;49.403;3.358;26
+Le Crotoy;50.216;1.625;25
+Crépy;49.600;3.517;17
+Crécy-sur-Serre;49.696;3.625;16
+Crécy-en-Ponthieu;50.252;1.881;15
+Crézancy;49.048;3.510;13
+Croisilles;50.200;2.879;12
+Saint-Crépin-Ibouvillers;49.263;2.078;11
+Crisolles;49.623;3.015;10
+Crouy-en-Thelle;49.215;2.321;10
+Crémarest;50.700;1.785;7
+Crochte;50.935;2.387;6
+Cramoisy;49.256;2.402;6
+Créquy;50.494;2.055;6
+#FR;New Aquitaine
+La Crèche;46.367;-0.300;49
+Créon;44.775;-0.348;31
+Creysse;44.855;0.566;24
+Croix-Chapeau;46.109;-1.006;10
+Sainte-Croix-du-Mont;44.594;-0.281;9
+Marcillac-la-Croisille;45.272;2.029;8
+La Croix-Blanche;44.295;0.692;8
+La Croisille-sur-Briance;45.630;1.583;7
+Croutelle;46.540;0.291;7
+Cravans;45.597;-0.711;6
+Saint-Cricq-Chalosse;43.654;-0.685;6
+Crozant;46.392;1.621;6
+Crocq;45.868;2.369;6
+Cramchaban;46.217;-0.717;6
+Criteuil-la-Magdeleine;45.538;-0.216;5
+Cressat;46.140;2.108;5
+#FR;Normandy
+Criel-sur-Mer;50.015;1.315;28
+Criquetot-l'Esneval;49.646;0.266;23
+Créances;49.199;-1.569;21
+Creully;49.285;-0.540;15
+Croth;48.846;1.379;13
+Cresserons;49.287;-0.356;13
+Blainville-Crevon;49.504;1.300;11
+Criquebeuf-sur-Seine;49.306;1.100;11
+La Croix-Saint-Leufroy;49.109;1.243;10
+Saint-Germain-du-Crioult;48.856;-0.604;8
+Crulai;48.704;0.667;8
+Urou-et-Crennes;48.753;0.018;7
+Sainte-Croix-Hague;49.638;-1.773;6
+Criquetot-sur-Ouville;49.674;0.851;6
+Croix-Mare;49.599;0.853;6
+Sainte-Croix-sur-Buchy;49.565;1.351;6
+Saint-Vincent-Cramesnil;49.503;0.360;5
+Crosville-la-Vieille;49.158;0.934;5
+Crevecoeur-en-Auge;49.117;0.017;5
+#FR;Occitanie
+Le Crès;43.648;3.939;76
+La Tour-du-Crieu;43.104;1.654;22
+Cransac-les-Thermes;44.524;2.284;17
+Creissels;44.086;3.062;16
+Creissan;43.375;3.011;11
+Cruzy;43.355;2.941;9
+Sainte-Croix-Volvestre;43.125;1.175;6
+Cressensac;45.021;1.520;6
+Crampagna;43.029;1.607;6
+Sainte-Croix-de-Quintillargues;43.773;3.909;6
+Cruviers-Lascours;44.004;4.204;6
+#FR;Pays de la Loire
+Saint-Gilles-Croix-de-Vie;46.700;-1.946;73
+Craon;47.848;-0.950;51
+Le Croisic;47.293;-2.518;46
+Crossac;47.412;-2.168;23
+Saint-Crespin-sur-Moine;47.100;-1.187;15
+Clermont-Créans;47.718;-0.015;11
+La Selle-Craonnaise;47.843;-1.043;9
+Crosmières;47.746;-0.152;7
+Cré-sur-Loir;47.677;-0.158;7
+La Croixille;48.205;-1.058;6
+Bouchamps-lès-Craon;47.815;-0.993;5
+Crissé;48.169;-0.060;5
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Martin-de-Crau;43.640;4.813;116
+La Croix-Rouge;43.333;5.454;63
+Les Crottes;43.323;5.368;42
+La Croix-Valmer;43.208;6.568;30
+Cruis;44.062;5.836;6
+Saint-Crépin;44.706;6.607;6
+#FR;Île-de-France
+Croissy-sur-Seine;48.879;2.138;108
+Crosne;48.719;2.457;86
+La Chapelle-sur-Crécy;48.859;2.926;42
+Crégy-lès-Meaux;48.976;2.875;41
+Croissy-Beaubourg;48.828;2.670;21
+Crouy-sur-Ourcq;49.090;3.075;17
+Crespières;48.883;1.922;16
+La Croix-en-Brie;48.594;3.077;7
+Crisenoy;48.596;2.742;6
+#GB;England
+New Cross;51.475;-0.038;158
+Hunts Cross;53.356;-2.866;157
+Crofton Park;51.451;-0.034;149
+Croxteth;53.451;-2.904;144
+King's Cross;51.531;-0.123;141
+Croxley Green;51.633;-0.450;135
+Cranford;51.477;-0.413;123
+Crystal Palace;51.419;-0.079;123
+Cross Hills;53.906;-1.985;117
+Crumpsall;53.518;-2.244;114
+Cranleigh;51.142;-0.484;111
+Crouch End;51.580;-0.124;101
+Waltham Cross;51.686;-0.036;100
+Crook;54.713;-1.750;95
+Cromer;52.931;1.299;88
+Crediton;50.783;-3.650;78
+Crewkerne;50.883;-2.796;78
+Burnham-on-Crouch;51.633;0.815;76
+Creswell;53.263;-1.220;54
+Cranfield;52.069;-0.609;54
+Crofton;53.656;-1.430;53
+Cradley Heath;52.472;-2.082;50
+Cranbrook;51.097;0.536;44
+Crawley Down;51.121;-0.077;43
+Crowland;52.676;-0.168;42
+Cricklade;51.641;-1.857;40
+Crowle;53.608;-0.833;39
+Croston;53.662;-2.775;29
+Cranham;51.566;0.266;28
+Maple Cross;51.625;-0.508;26
+Long Crendon;51.773;-0.997;23
+Craven Arms;52.443;-2.836;23
+Credenhill;52.084;-2.808;23
+Cringleford;52.605;1.243;21
+Cromford;53.108;-1.560;21
+Crick;52.348;-1.137;19
+Cropwell Bishop;52.915;-0.985;19
+Creech Saint Michael;51.023;-3.038;18
+Croft;52.557;-1.246;18
+Three Legged Cross;50.850;-1.883;15
+Croft;53.433;-2.550;15
+Cranwell;53.037;-0.462;14
+Crondall;51.233;-0.863;12
+Croughton;51.998;-1.205;10
+Stoke Holy Cross;52.570;1.295;9
+Crowhurst;50.885;0.495;9
+Crantock;50.403;-5.112;8
+North Crawley;52.093;-0.649;7
+Cropredy;52.117;-1.318;7
+Cressage;52.634;-2.605;7
+Croyde;51.130;-4.225;7
+Alfold Crossways;51.108;-0.515;7
+Cragg vale;53.706;-1.999;6
+Ampney Crucis;51.714;-1.905;6
+Crudwell;51.633;-2.070;6
+Cranborne;50.919;-1.921;6
+Croscombe;51.197;-2.589;6
+Crow Hill;51.940;-2.523;6
+Croxton Kerrial;52.855;-0.761;5
+South Creake;52.885;0.765;5
+Croxdale;54.728;-1.586;5
+Husborne Crawley;52.016;-0.611;2
+Croxton;53.596;-0.348;0
+Crigglestone;53.642;-1.529;0
+Cresswell;55.217;-1.550;0
+Cranoe;52.549;-0.881;0
+#GB;Northern Ireland
+Crumlin;54.621;-6.214;51
+Crossgar;54.397;-5.761;17
+Crossmaglen;54.083;-6.600;14
+#GB;Scotland
+Crieff;56.373;-3.839;73
+Crosshouse;55.613;-4.551;28
+Crossgates;56.084;-3.377;25
+Crossford;56.063;-3.497;24
+Crail;56.260;-2.627;17
+Cruden Bay;57.418;-1.853;17
+Croy;55.961;-4.039;14
+Crimond;57.601;-1.916;9
+Cromarty;57.681;-4.034;7
+Crossford;55.700;-3.867;7
+Creetown;54.902;-4.380;6
+Croy;57.517;-4.033;6
+Crook of Devon;56.185;-3.555;6
+#GB;Wales
+Crumlin;51.678;-3.135;59
+Cross Hands;51.793;-4.088;45
+Crickhowell;51.860;-3.138;21
+Criccieth;52.921;-4.235;18
+Crynant;51.729;-3.748;16
+Croeserw;51.645;-3.640;16
+Three Crosses;51.629;-4.063;16
+Four Crosses;52.759;-3.081;14
+Cefn Cribwr;51.532;-3.653;13
+Crofty;51.634;-4.129;10
+Crymych;51.974;-4.647;7
+Crundale;51.824;-4.948;6
+Crosskeys;51.619;-3.124;0
+Cray;51.900;-3.617;0
+#GT;Alta Verapaz
+Santa Cruz Verapaz;15.373;-90.429;58
+#GT;Chimaltenango
+Santa Cruz Balanyá;14.685;-90.919;78
+#GT;El Progreso
+San Cristóbal Acasaguastlán;14.925;-89.874;22
+#GT;Retalhuleu
+Santa Cruz Muluá;14.582;-91.624;27
+#GT;San Marcos
+San Cristóbal Cucho;14.905;-91.781;92
+#GT;Santa Rosa Department
+Santa Cruz Naranjo;14.388;-90.370;63
+#GT;Sololá
+Santa Cruz La Laguna;14.744;-91.207;14
+#GT;Totonicapán
+San Cristóbal Totonicapán;14.917;-91.441;42
+#HN;Atlántida Department
+Sambo Creek;15.817;-86.683;25
+El Triunfo de la Cruz;15.767;-87.433;22
+Atenas de San Cristóbal;15.683;-87.317;18
+#HN;Choluteca Department
+Santa Cruz;13.258;-87.348;12
+#HN;Copán Department
+Santa Cruz;14.750;-88.983;9
+#HN;El Paraíso Department
+Santa Cruz;13.867;-86.633;14
+#HN;Intibucá Department
+Santa Cruz;14.017;-88.383;71
+#HN;Santa Bárbara Department
+Santa Cruz Minas;15.367;-88.300;8
+#HN;Valle Department
+La Criba;13.454;-87.413;10
+#HR;County of Osijek-Baranja
+Črnkovci;45.708;18.295;6
+#HR;Primorje-Gorski Kotar
+Crikvenica;45.177;14.693;62
+Cres;44.961;14.412;22
+#HR;Sisak-Moslavina
+Crnac;45.441;16.420;7
+#HR;Varaždin
+Črešnjevo;46.254;16.271;7
+Črnec Biškupečki;46.267;16.350;6
+#HR;Virovitica-Podravina
+Crnac;45.696;17.937;4
+#HR;Zadar
+Crno;44.114;15.291;6
+#ID;Central Java
+Criwik;-6.706;111.495;0
+#ID;East Java
+Krajan Craken;-8.296;111.544;0
+Crabak;-8.140;111.614;0
+#IE;Connacht
+Crossmolina;54.100;-9.317;10
+Craughwell;53.226;-8.733;8
+#IE;Leinster
+Crumlin;53.322;-6.314;113
+Brownstown Cross Roads;53.138;-6.840;8
+Allenwood Cross Roads;53.284;-6.862;8
+Crinkill;53.077;-7.897;7
+#IE;Munster
+Crosshaven;51.798;-8.301;26
+Croom;52.519;-8.718;12
+Cratloe;52.695;-8.760;7
+Crusheen;52.939;-8.893;5
+#IM;Marown
+Crosby;54.183;-4.567;0
+#IT;Abruzzo
+Santa Croce;42.798;13.730;8
+Tre Croci;42.358;14.087;6
+Crecchio;42.298;14.327;5
+Crognaleto;42.588;13.489;0
+#IT;Aosta Valley
+La Cretaz-Roisan;45.784;7.313;7
+#IT;Apulia
+Crispiano;40.604;17.233;124
+#IT;Basilicate
+Craco Peschiera;40.359;16.496;6
+Craco-Sant'Angelo;40.380;16.437;1
+#IT;Calabria
+Crichi;38.953;16.642;22
+Cropani Marina;38.924;16.811;20
+Cropani;38.967;16.780;15
+Piane Crati;39.235;16.323;12
+San Nicola da Crissa;38.664;16.286;11
+Cropalati;39.517;16.727;11
+Santa Cristina d'Aspromonte;38.255;15.970;8
+Crucoli;39.427;17.003;8
+Crosia;39.568;16.771;5
+#IT;Campania
+Crispano;40.953;14.286;116
+Malche-Santa Croce-Serroni;40.709;14.907;11
+Santa Croce del Sannio;41.388;14.732;6
+#IT;Emilia-Romagna
+Crevalcore;44.720;11.148;90
+Crespellano;44.512;11.132;44
+Vezzano sul Crostolo;44.602;10.545;24
+Santa Croce Scuole;44.763;10.849;11
+Croce;43.924;12.590;6
+#IT;Friuli Venezia Giulia
+Santa Croce;45.735;13.693;12
+Cras;46.174;13.623;0
+#IT;Lazio
+Cretone;42.071;12.704;11
+Case Cibba-Sciascia-Crocifisso-Tondarella-Virano;41.708;13.427;10
+Crocefisso;41.466;12.827;9
+Cruci;41.786;12.948;7
+Santa Croce;42.467;12.915;6
+#IT;Liguria
+Piana Crixia;44.485;8.308;8
+Crocefieschi;44.581;9.024;5
+#IT;Lombardy
+San Cristoforo;45.441;9.159;138
+Bagnolo Cremasco;45.361;9.613;46
+Vaiano Cremasco;45.371;9.588;38
+Trescore Cremasco;45.403;9.623;28
+Monte Cremasco;45.372;9.573;24
+Credaro;45.661;9.931;22
+Crugnola;45.730;8.745;21
+Crespiatica;45.351;9.577;20
+San Giovanni in Croce;45.074;10.373;18
+Santa Cristina;45.158;9.400;18
+Sesto Cremonese;45.176;9.914;18
+Cremella;45.739;9.301;17
+Crone;45.737;10.475;15
+Cremosano;45.395;9.638;15
+Grumello Cremonese;45.194;9.864;14
+Casale Cremasco;45.432;9.714;13
+Cremenaga;45.989;8.803;8
+Cremia;46.086;9.271;8
+Acquanegra Cremonese;45.169;9.891;7
+Credera;45.303;9.655;7
+Crist;45.974;10.322;7
+Cremeno;45.935;9.471;7
+Crosio della Valle;45.760;8.770;6
+Crotta d'Adda;45.159;9.857;5
+Campagnola Cremasca;45.398;9.669;5
+Cremignane;45.650;10.018;5
+Crebbio;45.913;9.334;5
+Pessina Cremonese;45.185;10.248;3
+Crandola Valsassina;46.023;9.379;3
+#IT;Molise
+Santa Croce di Magliano;41.712;14.987;47
+#IT;Piedmont
+Crocetta;45.058;7.666;183
+Cristo;44.901;8.603;76
+Crescentino;45.199;8.086;60
+Crevoladossola;46.149;8.297;42
+Borgo Crimea;45.056;7.694;20
+Crevacuore;45.685;8.244;15
+Crocemosso;45.644;8.154;9
+Crodo;46.217;8.322;9
+Croppo;46.114;8.309;7
+Cressa;45.648;8.509;7
+Crava;44.430;7.745;7
+San Cristoforo;44.693;8.749;6
+Craveggia;46.141;8.489;5
+Crova;45.331;8.211;4
+Cravanzana;44.574;8.127;2
+Maglione-Crosa;45.603;8.149;2
+Crissolo;44.700;7.156;2
+Cremolino;44.637;8.586;2
+Serralunga di Crea;45.101;8.281;1
+Cravagliana;45.848;8.202;0
+#IT;Sicily
+Santa Croce Camerina;36.828;14.525;77
+Cresta;38.132;14.766;9
+Crocevie;38.036;12.654;8
+Santa Cristina Gela;37.985;13.327;6
+Crociate;37.755;14.403;5
+#IT;The Marches
+Pietra la Croce;43.602;13.539;38
+Cretarola;43.232;13.737;7
+#IT;Trentino-Alto Adige
+Santa Cristina Valgardena;46.563;11.732;15
+Canale-San Cristoforo;46.042;11.231;9
+Creto;45.941;10.640;8
+Croviana;46.345;10.903;7
+Crosano;45.820;10.973;6
+#IT;Tuscany
+Santa Croce sull'Arno;43.717;10.772;117
+Cascine-La Croce;43.729;10.615;33
+Crespina;43.573;10.564;6
+#IT;Veneto
+Caldogno-Rettorgole-Cresole;45.608;11.503;104
+Creazzo;45.532;11.478;101
+Crocetta del Montello;45.837;12.034;57
+Crespano del Grappa;45.828;11.834;43
+Crocetta-Nogarè;45.827;12.030;35
+Crepaldo;45.595;12.697;25
+Montecchia di Crosara;45.482;11.254;23
+Santa Cristina;45.644;12.139;12
+Crespino;44.985;11.890;12
+Crispi Cavour;45.582;11.501;11
+Cervarese Santa Croce;45.424;11.688;10
+Crespignaga;45.794;11.943;9
+Croce;45.632;12.523;7
+Santa Croce Bigolina;45.666;11.719;7
+Crespadoro;45.620;11.226;5
+#JM;St. Elizabeth
+Santa Cruz;18.053;-77.698;82
+#KY;
+Town Hall Crescent;19.375;-81.407;35
+Creek;19.744;-79.766;11
+#LU;Esch-sur-Alzette
+Crauthem;49.536;6.147;16
+#MD;Briceni
+Criva;48.274;26.671;9
+#MD;Cahul
+Crihana Veche;45.847;28.195;37
+#MD;Chișinău Municipality
+Cricova;47.138;28.862;95
+Cruzeşti;47.080;28.973;17
+#MD;Criuleni
+Criuleni;47.213;29.158;69
+#MD;Transnistria
+Crasnoe;46.643;29.823;42
+Cremenciug;46.706;29.674;11
+#MK;Bitola
+Crnobuki;41.124;21.322;8
+Crnovec;41.156;21.224;6
+#MK;Dolneni
+Crnilište;41.530;21.414;13
+#MK;Grad Skopje
+Cresevo;42.051;21.510;15
+#MK;Krivogashtani
+Bela Crkva;41.280;21.345;8
+#MK;Resen
+Gorna Bela Crkva;41.050;21.028;6
+#MK;Studenichani
+Crn Vrv;41.812;21.378;8
+#MU;Pamplemousses
+Crève Coeur;-20.193;57.563;31
+#MX;Aguascalientes
+Ojo de Agua de Crucitas;21.964;-101.952;11
+Crucero las Pilas;21.828;-102.760;10
+#MX;Campeche
+Santa Cruz Pueblo;20.334;-90.103;19
+Santa Cruz Ex-Hacienda;20.398;-90.240;13
+Santa Cruz;20.204;-90.117;11
+La Cristalina;18.729;-91.055;7
+Crucero San Luis;19.700;-89.989;6
+José de la Cruz Blanco;18.622;-90.785;6
+#MX;Chiapas
+Cristóbal Obregón;16.432;-93.457;47
+Cruztón;16.762;-92.579;18
+Cristóbal Colón;17.192;-91.629;16
+Cristóbal Colón;17.354;-92.656;10
+Santa Cruz la Reforma;17.053;-92.297;9
+Platanar Abajo 1ra. Sección (La Crimea);17.593;-93.325;9
+Cruztón;16.949;-92.437;9
+Cruzchén;16.829;-92.472;8
+Cantón Santa Cruz la Unión;15.185;-92.595;8
+Cristóbal Colón;16.573;-93.588;8
+Cruztón;16.843;-92.338;7
+San Cristóbal Buenavista;14.801;-92.375;7
+El Crucero;16.800;-92.566;7
+Cruz Quemada;16.824;-92.694;7
+Santa Cruz;17.809;-93.163;7
+San Cristobalito;16.913;-92.820;6
+Santa Cruz Tepate Abajo;17.799;-93.037;6
+Las Cruces;15.281;-92.732;6
+Cruztón;17.056;-92.528;6
+Las Cruces;15.544;-92.330;6
+Cruz Pilar;16.908;-92.449;5
+El Crucero;17.369;-92.463;5
+#MX;Chihuahua
+Santa Cruz de Rosales;28.187;-105.556;56
+Creel;27.753;-107.635;50
+La Cruz;27.863;-105.197;17
+Cruces;29.433;-107.389;12
+Estación la Cruz;27.826;-105.188;7
+#MX;Coahuila
+La Cruz;26.993;-101.497;17
+#MX;Durango
+San Miguel de Cruces;24.412;-105.837;18
+Santa Cruz Luján;25.723;-103.359;16
+Santa Cruz de Guadalupe;23.852;-104.178;10
+#MX;Guanajuato
+San Cristóbal;20.658;-101.476;44
+Rancho Nuevo de la Cruz;20.651;-101.518;34
+Primera Fracción de Crespo;20.496;-100.854;31
+San Cristóbal;20.982;-101.702;25
+La Cruz;20.457;-100.796;18
+La Cruz del Palmar;20.968;-100.844;10
+La Cruz del Padre Razo (Las Crucitas);21.185;-100.924;9
+San Cristóbal;20.391;-101.398;9
+San Cristóbal;20.504;-100.616;9
+Santa Cruz de Gamboa;20.389;-100.516;9
+Las Cruces;20.099;-100.977;8
+Congregación de la Cruz;20.459;-100.689;8
+Cruces de Rojas;20.252;-101.891;8
+San Juan de la Cruz;20.635;-100.912;7
+La Santa Cruz;21.171;-101.629;7
+Cristo Rey;21.109;-101.579;6
+La Cruz de Aguilar;20.815;-101.594;5
+Las Cruces;20.532;-101.574;5
+Puerto de la Cruz;20.701;-101.586;5
+Santa Rosa Temascatío (Santa Rosa de la Cruz);20.777;-101.254;5
+Crucitas;20.358;-101.206;5
+#MX;Guerrero
+Cruz Grande;16.723;-99.124;118
+El Rincón (Santa Cruz del Rincón);16.996;-98.735;24
+Las Cruces;16.972;-99.446;17
+Cruz Quemada;16.997;-99.179;17
+Santa Cruz;17.531;-98.401;13
+San Cristóbal;16.822;-98.402;13
+Santa Cruz Yucucani;17.076;-98.112;13
+San Cristóbal;18.169;-100.488;13
+Santa Cruz;17.766;-98.571;11
+San Cristóbal;17.276;-99.940;11
+San Andrés de la Cruz;17.256;-100.359;8
+Las Cruces;18.247;-100.773;8
+Tres Cruces;17.017;-98.926;7
+Las Cruces de Cacahuatepec;16.847;-99.616;7
+Santa Cruz;17.311;-99.265;7
+Cruztomáhuac;17.046;-98.637;7
+Acatlán de la Cruz;18.395;-99.935;7
+Santa Cruz;18.207;-99.405;6
+San Juan de la Cruz;18.266;-100.670;6
+Santa Cruz;17.648;-99.118;6
+Cruz Verde II;16.698;-98.294;6
+Santa Cruz Lomalapa (Lomalapa);17.915;-98.671;6
+Santa Cruz;17.318;-98.538;5
+Cruz de Corazón;16.693;-98.442;5
+#MX;Hidalgo
+Santa Cruz;21.198;-98.493;18
+La Cruz;20.176;-99.242;17
+San Cristóbal Chacón;20.080;-98.733;11
+San Cristóbal;20.641;-98.830;10
+San Cristóbal;20.956;-98.662;9
+Santa Cruz;19.958;-98.684;7
+Cruztitla;21.242;-98.516;6
+La Cruz de Tenango;20.283;-98.274;6
+El Crestón;20.062;-99.366;6
+La Cruz;20.390;-99.761;5
+La Cruz;20.221;-99.106;5
+#MX;Jalisco
+Santa Cruz del Valle;20.533;-103.433;146
+Santa Cruz de las Flores;20.481;-103.503;112
+Cristeros [Fraccionamiento];21.321;-101.973;36
+El Crucero de Santa María;20.383;-103.861;32
+Santa Cruz el Grande;20.375;-102.864;28
+Santa Cruz del Astillero;20.747;-103.643;25
+San Cristóbal Zapotitlán;20.225;-103.372;21
+La Cruz de Loreto;20.008;-105.455;19
+Santa Cruz de la Soledad;20.317;-103.159;17
+Santa Cruz de Bárcenas;20.669;-104.001;15
+Santa Cruz de las Flores;20.394;-103.949;15
+Santa Cruz de la Loma (Tepetates);20.488;-103.550;13
+San Cristóbal;21.680;-101.940;11
+El Pozo Santo (Crucero del Tule);19.326;-103.386;9
+San Cristóbal de la Barranca;21.045;-103.429;9
+Santa Elena de la Cruz;20.394;-102.341;8
+Las Cruces;21.228;-101.858;8
+Las Cruces;21.023;-103.113;6
+Cruz Vieja;20.495;-103.573;5
+#MX;Mexico City
+Cruz Blanca;19.318;-99.323;6
+#MX;Michoacán
+Crescencio Morales (San Mateo);19.491;-100.243;17
+El Tigre (Segunda Manzana de Crescencio Morales);19.474;-100.244;10
+La Barranca (Quinta Manzana Crescencio Morales);19.458;-100.264;9
+Santa Cruz;19.854;-101.157;8
+Santa Cruz de Villa Gómez;18.374;-100.631;6
+Manzana el Mortero de San Cristóbal;19.566;-100.346;6
+La Manzana de Santa Cruz;19.541;-100.362;6
+Las Crucitas;18.900;-102.234;5
+La Presa (Segunda Manzana Barrio de Santa Cruz);19.529;-100.408;5
+#MX;Morelos
+Lorenzo Vázquez (Santa Cruz);18.574;-99.073;8
+Santa Cruz Vista Alegre;18.730;-99.382;6
+#MX;México
+Santa Cruz Atizapán;19.177;-99.488;81
+Santa Cruz Cuauhtenco;19.248;-99.729;75
+Santa Cruz del Monte;19.767;-99.229;67
+San Cristóbal Nexquipayac;19.581;-98.930;67
+Santa Cruz Ayotuzco;19.382;-99.371;50
+Barrio Santa Cruz;19.351;-99.663;38
+Manzana Tercera de Santa Cruz Tepexpan;19.569;-99.704;38
+Santa Cruz Bombatevi;19.805;-99.887;28
+Santa Cruz;18.833;-99.983;24
+Nepantla de Sor Juana Inés de la Cruz;18.980;-98.841;23
+Santa Cruz;19.694;-99.259;20
+Santa Cruz Mextepec;19.660;-99.953;18
+Santa Cruz Pueblo Nuevo;19.099;-99.657;16
+Santa Cruz Pueblo Nuevo (Pueblo Nuevo);19.100;-99.658;16
+Santa Cruz Huitzizilapan;19.397;-99.448;16
+Colonia 3 de Mayo (La Cruz);19.981;-99.164;13
+San Marcos de la Cruz;19.187;-99.653;11
+Ejido San Cristóbal;19.543;-98.894;11
+La Cruz y Carrizal;19.827;-99.418;10
+Miahuatlán de Hidalgo (Santa Cruz Miahuatlán);19.302;-100.293;10
+Cruz Larga;19.176;-99.399;9
+Santa Cruz de Bravo (Santa Cruz);19.201;-99.412;8
+San Cristóbal Colhuacán;19.777;-98.823;8
+Barrio Santa Cruz de San Pablo Tlalchichilpa;19.709;-99.982;7
+Santa Cruz del Rincón;19.667;-100.113;7
+La Cruz (San Simón la Cruz);19.729;-99.588;7
+Las Cruces;19.094;-99.605;6
+Cruz Vidriada;19.002;-99.643;6
+Santa Cruz del Tejocote;19.680;-100.168;6
+Santa Cruz Tultepec;19.227;-99.471;6
+Cruz de Piedra;18.940;-99.814;5
+Barrio de la Cruz;19.250;-99.657;5
+#MX;Nayarit
+Cruz de Huanacaxtle;20.754;-105.377;32
+Santa Cruz;21.982;-105.602;13
+Llano de la Cruz;22.434;-105.376;7
+Santa Cruz de Camotlán;20.958;-104.671;6
+#MX;Oaxaca
+Santa Cruz Amilpas;17.058;-96.683;101
+Heroica Ciudad de Ejutla de Crespo;16.565;-96.732;97
+San Cristóbal Amatlán;16.318;-96.409;41
+Santa Cruz Xitla;16.322;-96.673;39
+Santa Cruz Tacache de Mina;17.829;-98.153;21
+Santa Cruz Papalutla;16.957;-96.584;18
+Santa Cruz Mixtepec;16.792;-96.882;13
+Santa Cruz Lachixolana;17.228;-96.856;13
+San Cristóbal Lachirioag;17.336;-96.165;12
+Santa Cruz Acatepec;18.164;-96.875;11
+Santa Cruz Ozolotepec;16.070;-96.302;11
+San Cristóbal Honduras;16.325;-97.041;11
+Santa Cruz de Juárez;18.150;-96.835;10
+Cruz Blanca;17.016;-96.761;10
+Santa Cruz Itundujia;16.874;-97.660;9
+Santa Cruz Bamba y Garrapatero;16.031;-95.424;9
+San Cristóbal;16.445;-95.532;9
+Trapiche Santa Cruz;16.762;-96.854;8
+Llano Crucero;16.910;-96.077;8
+Santa Cruz Ocotal;16.981;-95.823;8
+Santa Cruz Nexila;16.634;-96.850;7
+Barra de la Cruz;15.841;-95.971;7
+Santa Cruz Loxícha;16.003;-96.681;7
+San Cristóbal;16.484;-97.866;7
+Santa Cruz Tutiahua;16.768;-97.911;6
+Santa Cruz Zenzontepec;16.534;-97.495;6
+Santa Cruz Yagavila;17.438;-96.323;6
+Santa Cruz Tacahua;16.919;-97.492;6
+Loma Santa Cruz;16.989;-95.324;6
+Santa Cruz Tihuixte;16.319;-97.663;6
+Cruz del Itacuán;16.288;-98.024;5
+San Cristóbal Amoltepec;17.285;-97.570;5
+Santa Cruz de Bravo;17.581;-98.224;4
+Santa Cruz Nundaco;17.172;-97.724;3
+Santa Cruz Tayata;17.358;-97.569;1
+#MX;Puebla
+Analco de Ponciano Arriaga (Santa Cruz Analco);19.264;-98.500;25
+Santa Cruz Acapa;18.406;-97.326;19
+Santa Cruz Huitziltepec;18.733;-97.876;16
+Los Cristales (Talican);19.872;-97.594;16
+Emilio Carranza (Santa Cruz);19.713;-97.653;16
+Santa Cruz Xaltetela;19.874;-97.581;15
+Santa Cruz Cuautomatitla;18.889;-98.659;14
+Santa Cruz Ajajalpan;18.952;-97.950;14
+San Cristóbal Hidalgo;19.022;-97.810;13
+San Cristóbal los Nava;18.995;-97.832;12
+Santa Cruz Texmalaquilla;18.943;-97.287;12
+Lomas de Santa Cruz;18.924;-97.730;12
+Santa Cruz Otlatla;19.372;-98.623;11
+San Cristóbal Xochimilpa;20.066;-97.907;11
+Santa Cruz Monterrosas;18.876;-97.562;8
+Santa Cruz Moxolahuac;19.448;-98.545;8
+Santa Cruz Magdalena;19.370;-97.649;7
+Santa Cruz Tejalpa;18.360;-98.360;7
+La Cruz;20.136;-97.818;7
+Cristalaco;19.480;-97.847;6
+Agua Escondida (Santa Cruz Agua Escondida);18.560;-98.451;6
+Santa Cruz Coyotepec;19.022;-97.561;6
+Santa Cruz Alpuyeca;18.982;-98.081;6
+Crutzitzin;19.797;-97.394;6
+Bugambilias (La Cruz);20.173;-97.697;5
+Cruz de León;19.582;-97.870;5
+Santa Cruz Cuyachapa;18.889;-97.340;5
+#MX;Querétaro
+Santa Cruz;20.709;-100.303;39
+Colinas de Santa Cruz Segunda Sección;20.624;-100.467;33
+Hacienda la Cruz [Fraccionamiento];20.633;-100.263;24
+Santa Cruz Escandón;20.416;-99.955;13
+Cerro de la Cruz;20.815;-100.501;10
+Chitejé de la Cruz;20.152;-100.157;8
+San Cristobal (El Colorado);20.556;-100.252;8
+Lomas de la Cruz;20.516;-100.453;5
+Pinalito de la Cruz;21.320;-99.174;5
+#MX;Quintana Roo
+Chan Santa Cruz;19.368;-88.332;6
+#MX;San Luis Potosí
+Nuevo Crucitas;22.108;-99.204;10
+Barrio la Cruz;21.520;-99.056;8
+Palma de la Cruz;22.228;-100.871;7
+Cerrito de la Cruz;21.890;-99.712;6
+Guanajuatito (Cerrito de la Cruz);21.810;-100.760;6
+Santa Cruz;23.270;-100.618;6
+Cruz Blanca;21.541;-99.003;5
+#MX;Sinaloa
+Cristo Rey;22.582;-105.724;19
+Cruz Blanca;25.670;-108.374;10
+Las Crucecitas;25.581;-108.438;7
+El Ejido Tablón Número Uno (Las Cruces Cuatas);23.076;-105.987;5
+La Cruz de Eldorado (Cruz de Navito);24.349;-107.328;5
+Cruz Blanca;25.450;-108.274;5
+#MX;Sonora
+Santa Cruz;31.233;-110.596;10
+Cruz de Piedra;27.953;-110.680;9
+El Crucero;30.773;-110.872;7
+Villa Tres Cruces;26.906;-109.668;7
+#MX;Tabasco
+Gobernador Cruz;18.434;-92.873;16
+Álvaro Obregón (Santa Cruz);18.394;-92.800;13
+Pechucalco 2da. Sección (Las Cruces);18.127;-93.191;12
+La Cruz;18.134;-93.030;7
+La Cruz del Bajío;17.972;-92.785;7
+Santa Cruz;17.418;-91.025;5
+#MX;Tamaulipas
+Cruillas;24.755;-98.537;8
+Cruz y Cruz;24.098;-99.189;6
+#MX;Tlaxcala
+Santa Cruz Tlaxcala;19.355;-98.151;48
+Santa Cruz Quilehtla;19.215;-98.222;45
+Santa Cruz Aquiahuac;19.239;-98.282;39
+Santa Cruz Tetela;19.293;-98.208;27
+Santa Cruz el Porvenir;19.332;-98.348;14
+Santa Cruz Pocitos;19.379;-97.761;14
+Santa Cruz Zacatzontetla;19.398;-98.035;8
+San Cristobal;19.568;-98.662;6
+#MX;Veracruz
+Cruz del Milagro;17.908;-95.011;21
+Cruz Blanca;19.637;-97.167;19
+Fraccionamiento Santa Cruz;17.972;-94.895;16
+San Cristóbal;18.830;-97.124;15
+Cruz Verde;19.137;-97.109;10
+Cruz Tetela;18.689;-96.728;10
+Cruz Blanca Número Uno;20.640;-97.279;10
+Cristóbal Hidalgo;19.850;-96.758;9
+Cruz de Chocamán;18.973;-97.175;8
+Santa Cruz Hidalgo;19.967;-96.879;8
+Arroyo Colorado (Cruz Verde);17.539;-95.693;8
+Cruz de los Esteros;20.440;-97.021;8
+Santa Cruz;20.796;-98.420;8
+Cruz de Palma;21.525;-98.283;7
+San Cristóbal;17.809;-94.540;7
+Cruz Naranjos;20.974;-97.441;7
+Las Cruces;21.259;-97.950;7
+Totolapa (Cruz Verde);19.202;-96.964;7
+El Crucero (Estación Pedernales);22.178;-97.948;7
+Cruz Verde;20.288;-97.660;6
+Santa Cruz;18.729;-97.078;6
+Cruz Manantial;21.325;-97.974;6
+La Cruz;20.200;-97.670;6
+Santa Cruz;19.938;-97.219;6
+El Crucero;19.316;-96.522;6
+Santa Cruz;18.169;-96.094;5
+El Crucero;20.218;-97.701;5
+#MX;Yucatán
+Santa Cruz Palomeque;20.881;-89.655;8
+San Crisanto;21.353;-89.172;6
+#MX;Zacatecas
+San Cristóbal;22.590;-102.231;15
+Tapias de Santa Cruz (Pedro Ruiz González);23.189;-103.131;15
+Crisóstomos;22.230;-101.996;14
+Cerrito de la Cruz;22.657;-102.272;10
+San Cristóbal;23.176;-103.055;7
+#NI;Jinotega Department
+LLano de La Cruz;13.125;-86.009;16
+#NI;South Caribbean Coast
+La Cruz de Río Grande;13.113;-84.186;17
+#NL;Flevoland
+Creil;52.764;5.660;17
+#NL;North Brabant
+Cromvoirt;51.661;5.232;7
+#NL;North Holland
+Cruquius;52.336;4.635;25
+Crailo;52.269;5.204;5
+#NZ;Otago
+Cromwell;-45.038;169.200;52
+#NZ;Wellington Region
+Cannons Creek;-41.140;174.867;92
+Crofton Downs;-41.257;174.762;17
+#PA;Bocas del Toro Province
+San Cristóbal;9.281;-82.268;5
+#PA;Chiriquí Province
+Santa Cruz;8.235;-81.913;4
+Santa Cruz;8.646;-82.761;3
+#PA;Coclé
+El Cristo;8.254;-80.620;10
+#PA;Colón
+Cristóbal;9.352;-79.904;24
+#PA;Herrera Province
+Llano de La Cruz;7.956;-80.641;2
+#PA;Los Santos Province
+Las Cruces;7.827;-80.430;8
+#PA;Panamá Oeste Province
+La Cresta;8.638;-79.880;6
+#PE;Arequipa
+El Triunfo ( El Cruce);-16.493;-71.853;64
+#PE;Ayacucho
+San Cristóbal;-14.743;-74.222;0
+#PE;Cajamarca Department
+Santa Cruz De Succhabamba;-6.625;-78.946;47
+Santa Cruz;-6.095;-78.853;0
+#PE;Huancavelica
+Puca Cruz;-12.746;-74.629;6
+#PE;Huánuco Department
+San Cristobal de Jacas Chico;-9.886;-76.503;7
+Cruz Pampa;-9.712;-76.773;6
+#PE;Ica
+Santa Cruz;-13.832;-76.135;6
+Santa Cruz;-14.484;-75.245;0
+#PE;Junin
+San Cristóbal;-11.735;-76.063;8
+#PE;Lambayeque
+Cruz Blanca;-6.498;-79.869;5
+#PE;Lima region
+Santa Cruz;-13.078;-76.443;6
+Santa Cruz de Andamarca;-11.195;-76.634;4
+Santa Cruz;-11.060;-76.930;2
+Cruz Blanca;-11.097;-77.593;0
+#PE;Loreto
+Alianza Cristiana;-3.475;-76.434;5
+Santa Cruz;-5.550;-75.800;0
+#PE;Moquegua Department
+San Cristobal;-16.740;-70.706;9
+#PE;Piura
+Alto de la Cruz;-5.346;-80.770;10
+San Cristóbal;-5.410;-79.587;5
+#PE;Puno
+Crucero;-14.361;-70.024;74
+Mazo Cruz;-16.742;-69.716;8
+#PE;San Martín Department
+Santa Cruz;-6.615;-76.727;9
+Santa Cruz;-8.554;-76.283;8
+Nueva Santa Cruz;-5.868;-77.422;5
+#PE;Tumbes
+Cruz Blanca;-3.668;-80.424;7
+Caleta Cruz;-3.638;-80.592;0
+#PH;Bicol Region
+Santa Cruz;12.876;124.057;21
+#PH;Cagayan Valley
+Santa Cruz;18.516;121.311;23
+#PH;Calabarzon
+Santa Cruz;13.865;121.189;26
+Santa Cruz;14.117;121.283;23
+Santa Cruz;14.021;121.357;0
+#PH;Central Luzon
+Santo Cristo;15.297;120.890;87
+Santo Cristo;15.338;120.593;43
+Santa Cruz;15.308;120.853;34
+San Cristobal;15.554;120.767;32
+#PH;Central Visayas
+Santa Cruz;9.535;123.105;47
+Santa Cruz;10.651;124.339;43
+Cogon Cruz;10.509;123.970;29
+Santa Cruz;10.007;123.414;25
+#PH;Davao Region
+Santa Cruz;6.837;125.413;0
+#PH;Ilocos
+Santa Cruz;17.086;120.452;28
+#PH;Mimaropa
+Santa Cruz;13.476;122.028;99
+Santa Cruz;13.074;120.723;98
+#PH;National Capital Region
+Santa Cruz;14.600;120.983;1267
+#PH;Northern Mindanao
+Maria Cristina;8.166;124.204;55
+#PH;Western Visayas
+Santa Cruz;10.634;123.082;29
+#PT;Azores
+Santa Cruz da Graciosa;39.086;-28.006;18
+Santa Cruz das Flores;39.458;-31.130;17
+#PT;Braga
+Cristelo;41.480;-8.698;19
+#PT;Leiria
+Cruz da Légua;39.601;-8.876;6
+#PT;Madeira
+Santa Cruz;32.688;-16.794;60
+Porto da Cruz;32.767;-16.833;26
+#PT;Porto
+Santa Cruz do Bispo;41.215;-8.674;62
+Cruz;41.167;-8.583;51
+Crestuma;41.066;-8.500;26
+#PT;Vila Real
+Santa Cruz;41.760;-7.468;34
+#RO;Alba County
+Crăciunelu de Jos;46.173;23.833;43
+Cricău;46.183;23.567;21
+#RO;Arad County
+Chişineu-Criş;46.525;21.518;82
+Cruceni;46.069;21.336;6
+Craiva;46.583;21.967;6
+Crocna;46.327;22.295;6
+#RO;Arges
+Crâmpotani;45.017;24.700;6
+#RO;Bacău County
+Crăiești;46.387;27.340;6
+#RO;Bihor County
+Vadu Crişului;46.983;22.517;43
+Girișu de Criș;47.064;21.761;15
+Uileacu de Criș;47.082;22.214;9
+Husasău de Criș;47.086;22.064;9
+Valea Crișului;46.951;22.644;6
+Valea Mare de Criș;46.993;22.574;5
+Cresuia;46.709;22.481;5
+Topa de Criș;47.002;22.533;5
+Criştioru de Jos;46.419;22.535;4
+#RO;Bistrița-Năsăud County
+Cristeștii Ciceului;47.193;24.096;11
+Crainimăt;47.071;24.401;8
+#RO;Botoșani County
+Cristeşti;47.633;26.733;47
+Cristineşti;48.100;26.383;39
+Hilișeu-Crișan;48.036;26.237;10
+Crasnaleuca;48.157;26.957;7
+#RO;Brașov County
+Cristian;45.617;25.467;38
+Crivina;45.583;25.983;33
+Crizbav;45.815;25.467;14
+Crihalma;45.926;25.202;7
+Criț;46.123;25.020;6
+#RO;Buzău County
+Buda Crăciunești;45.181;26.384;10
+Crâng;45.317;26.350;6
+#RO;Caraș-Severin County
+Globu Craiovei;44.995;22.271;9
+Crușovăț;44.997;22.321;7
+#RO;Cluj County
+Recea Cristur;47.067;23.533;17
+Izvoru Crişului;46.833;23.100;16
+#RO;Constanța County
+Crucea;44.533;28.233;34
+#RO;Covasna County
+Valea Crişului;45.917;25.767;34
+Crasna;45.590;26.144;6
+#RO;Călărași County
+Crivăț;44.193;26.438;27
+#RO;Dolj
+Siliştea Crucii;44.043;23.475;18
+#RO;Dâmbovița County
+Crevedia;44.600;25.933;67
+Crângurile de Sus;44.765;25.242;34
+Crovu;44.589;25.537;13
+Croitori;44.575;25.414;10
+Crețu;44.625;25.830;6
+Valea Lungă-Cricov;45.065;25.588;3
+#RO;Galați County
+Crăiești;45.943;27.811;11
+#RO;Giurgiu County
+Crevedia Mare;44.429;25.626;49
+Crevedia Mică;44.442;25.610;10
+Crânguri;44.207;25.980;10
+Crivina;44.431;25.786;9
+#RO;Gorj County
+Crasna;45.167;23.500;55
+Crușeț;44.633;23.667;6
+Croici;44.831;23.097;5
+Crasna din Deal;45.185;23.544;5
+#RO;Harghita County
+Cristuru Secuiesc;46.283;25.033;96
+Crișeni;46.416;24.973;7
+Crăciunel;46.182;25.433;5
+#RO;Hunedoara County
+Crişcior;46.117;22.867;42
+Baia de Criş;46.167;22.717;30
+Cristur;45.829;22.943;14
+Crișan;46.171;22.798;6
+#RO;Ialomița County
+Crunți;44.661;27.111;7
+#RO;Iași County
+Cristeşti;47.267;26.567;43
+Crivești;47.324;26.782;15
+Crucea;47.166;27.171;13
+Cristești;47.162;27.082;13
+Cristești;47.171;27.724;6
+#RO;Ilfov
+Crețești;44.282;26.135;27
+#RO;Maramureş
+Crasna Vișeului;47.829;24.230;20
+Crăciunești;47.956;23.983;15
+#RO;Mehedinți County
+Crivina;44.506;22.572;9
+Crăguești;44.760;22.773;6
+#RO;Mureș County
+Cristeşti;46.500;24.483;55
+Crăciuneşti;46.479;24.582;43
+Crăieşti;46.297;24.192;10
+Crăiești;46.758;24.425;8
+Criș;46.144;24.694;7
+#RO;Neamț County
+Poiana Crăcăoani;47.067;26.317;45
+Ion Creangă;46.870;26.980;23
+Crăcăoani;47.098;26.311;21
+Cracăul Negru;47.094;26.241;12
+#RO;Olt
+Crâmpoia;44.302;24.745;32
+Crușovu;43.925;24.415;16
+Crăciunei;44.146;24.663;10
+Criva de Sus;44.377;24.319;6
+Criva de Jos;44.370;24.314;6
+#RO;Prahova
+Gornet-Cricov;45.083;26.267;27
+Crivina;44.786;26.056;12
+#RO;Satu Mare County
+Crucişor;47.683;23.250;25
+Craidorolţ;47.617;22.700;22
+#RO;Sibiu County
+Cristian;45.783;24.033;34
+#RO;Suceava
+Crucea;47.350;25.617;23
+#RO;Sălaj County
+Crasna;47.167;22.900;62
+Creaca;47.200;23.250;30
+Horoatu Crasnei;47.133;22.883;28
+Crişeni;47.233;23.050;24
+Cristolţ;47.200;23.433;15
+Criștelec;47.264;22.723;7
+Cristur Crișeni;47.260;23.095;6
+Cristolțel;47.244;23.405;5
+#RO;Teleorman County
+Crângeni;44.033;24.783;35
+Crevenicu;44.241;25.589;17
+Crângu;43.846;25.073;12
+#RO;Timiș County
+Criciova;45.633;22.067;17
+Crai Nou;45.488;21.000;5
+#RO;Tulcea County
+Crişan;44.967;29.467;14
+Crișan;45.175;29.386;5
+#RO;Vaslui County
+Crețeștii de Sus;46.639;27.980;7
+Crețești;46.633;27.950;6
+#RO;Vrancea
+Poiana Cristei;45.650;26.983;28
+Crucea de Sus;45.917;27.083;9
+#RO;Vâlcea County
+Creţeni;44.683;24.183;26
+#RS;Central Serbia
+Crna Bara;44.874;19.395;26
+Salaš Crnobarski;44.828;19.394;15
+Malo Crniće;44.556;21.286;0
+Crna Trava;42.810;22.299;0
+#RS;Vojvodina
+Bela Crkva;44.898;21.417;107
+Crvenka;45.661;19.454;85
+Srpska Crnja;45.725;20.690;55
+Crepaja;45.010;20.637;54
+Nova Crnja;45.668;20.605;27
+Crna Bara;45.973;20.276;7
+#SI;Ljubljana
+Črna Vas;45.997;14.471;8
+#SI;Municipality of Dravograd
+Črneče;46.588;15.001;7
+#SI;Municipality of Gornja Radgona
+Črešnjevci;46.655;15.996;8
+#SI;Municipality of Idrija
+Črni Vrh;45.924;14.044;6
+#SI;Municipality of Slovenska Bistrica
+Črešnjevec;46.376;15.616;5
+#SI;Municipality of Črenšovci
+Črenšovci;46.558;16.304;12
+#SI;Municipality of Črna na Koroškem
+Črna na Koroškem;46.470;14.850;24
+#SI;Municipality of Črnomelj
+Črnomelj;45.573;15.192;55
+#TC;
+Bottle Creek Settlements;21.884;-71.922;6
+#US;Alabama
+Creola;30.892;-88.040;20
+Crossville;34.288;-85.994;18
+Owens Cross Roads;34.588;-86.459;18
+Rock Creek;33.477;-87.080;15
+Shoal Creek;33.431;-86.611;14
+Town Creek;34.681;-87.406;11
+Bear Creek;34.275;-87.701;10
+Hollis Crossroads;33.524;-85.637;6
+#US;Alaska
+Bear Creek;60.164;-149.395;20
+Fritz Creek;59.736;-151.295;19
+Craig;55.476;-133.148;12
+Moose Creek;64.710;-147.144;7
+#US;Arizona
+Village of Oak Creek (Big Park);34.781;-111.762;61
+Cave Creek;33.833;-111.951;53
+Gila Crossing;33.277;-112.167;6
+Walnut Creek;35.131;-114.127;6
+#US;Arkansas
+Crossett;33.128;-91.961;52
+North Crossett;33.166;-91.942;31
+Prairie Creek;36.342;-94.062;21
+West Crossett;33.141;-91.994;13
+#US;California
+Crestline;34.242;-117.286;108
+Oak Creek;33.674;-117.771;100
+Crescent City;41.756;-124.202;68
+Boulder Creek;37.126;-122.122;49
+Crockett;38.052;-122.213;31
+Dixon Lane-Meadow Creek;37.386;-118.415;26
+Crest;32.807;-116.868;26
+Sutter Creek;38.393;-120.802;25
+Willow Creek;40.940;-123.631;17
+Berry Creek;39.645;-121.403;14
+Lytle Creek;34.259;-117.500;7
+#US;Colorado
+Cherry Creek;39.611;-104.861;111
+Craig;40.515;-107.546;88
+Todd Creek;39.978;-104.873;38
+Coal Creek;39.906;-105.377;24
+Crested Butte;38.870;-106.988;16
+Cripple Creek;38.747;-105.178;12
+Upper Bear Creek;39.624;-105.418;11
+Oak Creek;40.275;-106.958;9
+Mount Crested Butte;38.905;-106.960;8
+Dove Creek;37.766;-108.906;7
+Cattle Creek;39.458;-107.263;6
+Salt Creek;38.238;-104.587;6
+Creede;37.849;-106.926;4
+#US;Connecticut
+Cromwell;41.595;-72.645;138
+Crystal Lake;41.932;-72.378;19
+#US;Delaware
+Pike Creek Valley;39.736;-75.698;112
+Pike Creek;39.731;-75.704;79
+#US;Florida
+Hunters Creek;28.361;-81.422;143
+Pebble Creek;28.148;-82.346;76
+Crystal Lake;28.036;-81.908;55
+Samsula-Spruce Creek;29.049;-81.062;50
+Whiskey Creek;26.573;-81.890;47
+Taylor Creek;27.217;-80.790;43
+Crawfordville;30.176;-84.375;37
+Crystal River;28.902;-82.593;31
+Crooked Lake Park;27.829;-81.584;17
+Cross City;29.635;-83.127;17
+Crescent City;29.430;-81.511;15
+Crystal Springs;28.181;-82.158;13
+Limestone Creek;26.943;-80.141;10
+Crescent Beach;29.769;-81.254;9
+#US;Georgia
+Reed Creek;34.446;-82.925;26
+Crawford;33.883;-83.155;8
+Crawfordville;33.554;-82.896;5
+#US;Illinois
+Belmont Cragin;41.932;-87.769;792
+Greater Grand Crossing;41.761;-87.615;323
+Hazel Crest;41.572;-87.694;141
+Crestwood;41.645;-87.742;110
+Crete;41.444;-87.631;82
+Creve Coeur;40.647;-89.591;53
+Crystal Lawns;41.570;-88.158;19
+East Hazel Crest;41.574;-87.646;15
+Crainville;37.752;-89.068;14
+Long Creek;39.812;-88.848;13
+Crossville;38.162;-88.065;7
+Deer Creek;40.630;-89.333;7
+Creston;41.931;-88.965;6
+Crescent City;40.770;-87.859;6
+Indian Creek;42.227;-87.980;5
+Creal Springs;37.619;-88.837;5
+#US;Indiana
+Trail Creek;41.698;-86.859;20
+Crothersville;38.801;-85.842;16
+La Crosse;41.318;-86.891;5
+Cromwell;41.401;-85.616;5
+#US;Iowa
+Creston;41.059;-94.361;79
+Cresco;43.381;-92.114;38
+Battle Creek;42.316;-95.599;7
+Crescent;41.365;-95.858;6
+#US;Kansas
+La Crosse;38.531;-99.309;13
+#US;Kentucky
+Crestwood;38.324;-85.472;48
+Crescent Springs;39.051;-84.582;40
+Crittenden;38.783;-84.605;38
+Crestview Hills;39.027;-84.585;33
+Elk Creek;38.100;-85.371;15
+Heritage Creek;38.124;-85.720;11
+Crab Orchard;37.465;-84.507;8
+Hollow Creek;38.153;-85.624;8
+Crofton;37.048;-87.485;8
+#US;Louisiana
+Crowley;30.214;-92.375;131
+Crescent;30.248;-91.287;10
+#US;Maryland
+Cross Country;39.366;-76.698;53
+Cresaptown;39.593;-78.833;46
+Crisfield;37.983;-75.854;27
+Croom;38.753;-76.764;26
+Crownsville;39.028;-76.601;18
+Heritage Crossing;39.296;-76.628;9
+Village of Cross Keys;39.357;-76.647;9
+#US;Massachusetts
+Green Harbor-Cedar Crest;42.075;-70.658;26
+#US;Michigan
+Swartz Creek;42.957;-83.831;56
+Croswell;43.276;-82.621;23
+Crystal Falls;46.098;-88.334;14
+#US;Minnesota
+Crookston;47.774;-96.608;78
+La Crescent;43.828;-91.304;48
+Lake Crystal;44.106;-94.219;25
+Crosby;46.482;-93.958;23
+Crosslake;46.659;-94.114;21
+Rock Creek;45.757;-92.962;16
+Lake Saint Croix Beach;44.921;-92.767;11
+Marine on Saint Croix;45.198;-92.771;7
+#US;Mississippi
+Crystal Springs;31.987;-90.357;49
+Crenshaw;34.503;-90.199;9
+Crowder;34.173;-90.138;7
+Crawford;33.302;-88.615;6
+#US;Missouri
+Crestwood;38.557;-90.382;120
+Crystal City;38.221;-90.379;48
+Sugar Creek;39.110;-94.445;33
+LaBarque Creek;38.417;-90.680;16
+Crane;36.905;-93.572;14
+Crocker;37.949;-92.264;11
+Silver Creek;37.041;-94.473;6
+Bull Creek;36.715;-93.204;6
+#US;Montana
+Crow Agency;45.602;-107.461;16
+#US;Nebraska
+Crete;40.628;-96.961;70
+Battle Creek;41.999;-97.598;12
+Creighton;42.467;-97.906;11
+Crawford;42.683;-103.413;10
+Elm Creek;40.719;-99.372;10
+Crofton;42.729;-97.496;7
+#US;Nevada
+Spring Creek;40.727;-115.586;124
+#US;New Hampshire
+Croydon;43.451;-72.163;7
+#US;New Jersey
+Cresskill;40.941;-73.959;88
+Crestwood Village;39.948;-74.361;79
+Wildwood Crest;38.975;-74.834;32
+Pine Ridge at Crestwood;39.955;-74.315;24
+Cranbury;40.316;-74.514;22
+Crandon Lakes;41.124;-74.840;12
+#US;New Mexico
+Crownpoint;35.678;-108.151;23
+Cedar Crest;35.108;-106.373;10
+#US;New York
+Croton-on-Hudson;41.208;-73.891;83
+Crown Heights;41.642;-73.929;28
+Silver Creek;42.544;-79.167;25
+Crompond;41.288;-73.848;23
+Crown Point;43.950;-73.437;19
+Cropseyville;42.749;-73.557;17
+Crugers;41.233;-73.923;15
+Sandy Creek;43.644;-76.086;7
+Crystal Beach;42.814;-77.264;6
+North Creek;43.698;-73.986;6
+Croghan;43.896;-75.392;6
+Red Creek;43.247;-76.724;5
+#US;North Carolina
+Creedmoor;36.122;-78.686;44
+Cramerton;35.239;-81.075;43
+Brices Creek;35.056;-77.088;31
+Buies Creek;35.413;-78.736;29
+Broad Creek;34.721;-76.936;23
+Millers Creek;36.189;-81.238;21
+Avery Creek;35.463;-82.583;20
+Cricket;36.172;-81.194;19
+Bent Creek;35.509;-82.608;13
+Cove Creek;35.606;-83.011;12
+Hoopers Creek;35.439;-82.467;11
+Walnut Creek;35.307;-77.865;9
+Black Creek;35.635;-77.933;8
+Red Cross;35.267;-80.356;7
+#US;North Dakota
+Crosby;48.914;-103.295;14
+#US;Ohio
+Crestline;40.788;-82.737;44
+Crooksville;39.769;-82.092;25
+Creston;40.987;-81.894;22
+Cridersville;40.654;-84.151;18
+Crystal Lakes;39.889;-84.027;15
+Apple Creek;40.752;-81.839;12
+La Croft;40.646;-80.598;11
+Craig Beach;41.117;-80.983;11
+Pigeon Creek;41.111;-81.673;9
+Walnut Creek;40.541;-81.722;9
+Rock Creek;41.660;-80.861;5
+#US;Oklahoma
+Pryor Creek;36.309;-95.318;95
+Crescent;35.953;-97.595;15
+Pond Creek;36.669;-97.801;9
+Flint Creek;36.177;-94.741;7
+#US;Oregon
+Creswell;43.918;-123.025;52
+Myrtle Creek;43.020;-123.293;35
+Culp Creek;43.703;-122.848;20
+Foots Creek;42.405;-123.139;8
+#US;Pennsylvania
+Cobbs Creek;39.948;-75.240;334
+Croydon;40.087;-74.903;100
+Mill Creek;39.966;-75.215;83
+Crafton;40.435;-80.066;59
+Turtle Creek;40.406;-79.825;53
+Cresco;41.154;-75.280;42
+Saw Creek;41.113;-75.051;40
+Cresson;40.460;-78.592;16
+Cressona;40.627;-76.193;16
+Stony Creek Mills;40.346;-75.870;10
+Falls Creek;41.145;-78.804;10
+Crucible;39.948;-79.965;7
+Penns Creek;40.860;-77.055;7
+Beech Creek;41.076;-77.589;7
+Briar Creek;41.046;-76.282;7
+Martins Creek;40.783;-75.186;6
+Cranesville;41.905;-80.344;6
+Columbia Cross Roads;41.836;-76.802;6
+Park Crest;40.817;-76.047;5
+Cross Roads;39.820;-76.577;5
+#US;South Dakota
+Crooks;43.665;-96.811;13
+Manderson-White Horse Creek;43.235;-102.491;6
+#US;Tennessee
+Crossville;35.949;-85.027;114
+Sale Creek;35.382;-85.109;28
+Pine Crest;36.276;-84.129;26
+Pine Crest;36.302;-82.313;24
+Cross Plains;36.549;-86.696;17
+Crump;35.222;-88.318;14
+Powells Crossroads;35.190;-85.486;13
+Crab Orchard;35.909;-84.878;8
+#US;Texas
+Crowley;32.579;-97.363;149
+Crystal City;28.677;-99.828;75
+Crockett;31.318;-95.457;66
+Hunters Creek Village;29.771;-95.496;48
+Lost Creek;30.295;-97.844;45
+Hickory Creek;33.122;-97.043;41
+Crane;31.397;-102.350;39
+Crandall;32.628;-96.456;32
+Grape Creek;31.579;-100.548;32
+Cross Mountain;29.645;-98.659;31
+Barton Creek;30.285;-97.869;31
+Hickory Creek;31.379;-95.321;31
+Paloma Creek South;33.211;-96.936;28
+Paloma Creek;33.225;-96.937;25
+Elm Creek;28.774;-100.492;25
+Crosby;29.912;-95.062;23
+Onion Creek;30.137;-97.784;21
+Jones Creek;28.969;-95.455;21
+Lowry Crossing;33.155;-96.547;18
+Crosbyton;33.660;-101.238;17
+Quail Creek;28.776;-97.082;16
+Oyster Creek;29.003;-95.332;11
+Cross Plains;32.126;-99.165;10
+Crowell;33.984;-99.725;9
+Cross Roads;33.231;-97.002;8
+Cresson;32.533;-97.618;8
+Crawford;31.534;-97.443;7
+Marshall Creek;33.017;-97.209;5
+#US;Utah
+Woods Cross;40.872;-111.892;113
+Little Cottonwood Creek Valley;40.604;-111.829;83
+Wolf Creek;41.333;-111.827;13
+#US;Virginia
+Crozet;38.070;-78.701;56
+Crewe;37.173;-78.123;22
+Crimora;38.154;-78.850;22
+Plum Creek;37.130;-80.501;15
+Craigsville;38.079;-79.383;9
+Rich Creek;37.382;-80.823;7
+La Crosse;36.700;-78.100;6
+#US;Washington
+Woods Creek;47.879;-121.898;56
+Crocker;47.081;-122.104;13
+Stimson Crossing;48.123;-122.183;9
+May Creek;47.854;-121.667;8
+#US;West Virginia
+Cross Lanes;38.420;-81.791;100
+Crab Orchard;37.741;-81.231;27
+Craigsville;38.331;-80.653;22
+Alum Creek;38.286;-81.811;17
+Gilbert Creek;37.576;-81.895;11
+Mill Creek;38.731;-79.970;7
+#US;Wisconsin
+Cross Plains;43.114;-89.656;40
+Johnson Creek;43.076;-88.774;29
+Saint Croix Falls;45.410;-92.640;21
+Crandon;45.572;-88.903;19
+Black Creek;44.477;-88.451;13
+Fall Creek;44.764;-91.277;13
+Crivitz;45.232;-88.008;10
+Francis Creek;44.199;-87.721;7
+#US;Wyoming
+Antelope Valley-Crestview;44.225;-105.474;17
+#VE;Aragua
+Santa Cruz;10.180;-67.512;0
+#VE;Barinas
+Santa Cruz de Guacas;7.443;-71.301;0
+#VE;Falcón
+Santa Cruz de Bucaral;10.819;-69.277;0
+La Cruz de Taratara;11.063;-69.713;0
+#VI;Saint John Island
+Cruz Bay;18.331;-64.794;27
+#YE;Aden
+Crater;12.775;45.039;0
+#ZA;KwaZulu-Natal
+Craigieburn;-30.197;30.752;135
+Creighton;-30.027;29.840;0
+#ZA;Mpumalanga
+Croquet Lawn A;-24.847;31.289;28
+Croquet Lawn B;-24.835;31.257;6
+
+creciuna;Criciúma;BR
+cresciuma;Criciúma;BR
+crefeld;Krefeld;DE
+crocodilopolis;Al Fayyum;EG
+cristcirice;Christchurch;NZ
+cracau;Kraków;PL
+cracovia;Kraków;PL
+cracovie;Kraków;PL
+cracow;Kraków;PL
+croiova;Craiova;RO
+crescent city;New Orleans;US
+cross creek;Fayetteville;US

@@ -1,0 +1,129 @@
+#AS;Western District
+Aoloau;-14.320;-170.770;10
+#CI;Comoé District
+Aounienfoutou;6.781;-4.376;34
+#CI;Lacs District
+Aoussakomoékrou;7.154;-3.655;24
+Aounyassou;7.168;-5.059;15
+Aouan;7.519;-3.667;13
+Aouakamissi;7.440;-3.551;11
+Aouma;7.811;-4.421;8
+#CI;Lagunes District
+Aouabo;6.240;-3.792;51
+#CI;Vallée du Bandama District
+Aounzé;7.751;-5.399;16
+Aouniafoutou;7.690;-5.322;13
+Kolikro Aouniénou;7.814;-5.445;12
+Aokokro;7.806;-5.451;12
+Aourikro;8.006;-5.446;8
+Aounyassou;7.443;-5.368;7
+#CI;Zanzan District
+Aourossua;7.408;-3.059;26
+#CN;Fujian
+Aotoucun;24.541;118.229;8
+Aozhong;23.935;117.748;0
+Aoyang;27.459;119.501;0
+Aoqian;25.465;119.844;0
+Aodong;25.453;119.729;0
+Aojiang;26.201;119.536;0
+#CN;Guangdong
+Aojingchong;22.683;113.787;91
+Aozai;23.793;112.305;0
+Aotou;23.621;113.415;0
+Aotou;22.726;114.536;0
+Aotou;21.553;110.858;0
+Aojiang;22.938;116.048;0
+#CN;Guizhou
+Aoshi;26.402;109.071;110
+#CN;Heilongjiang
+Aoqi;46.743;130.093;0
+#CN;Inner Mongolia
+Aoluguya Ewenke Minzu;52.176;122.079;0
+Tawen Aobao;49.057;124.113;0
+#CN;Jiangxi
+Aoyang;28.239;114.921;0
+Aoqiao;28.400;114.804;0
+Aoshan;28.262;114.979;0
+#CN;Liaoning
+Aojiabao;41.911;124.777;0
+#CN;Shanxi
+Aoshi;39.967;113.966;0
+#DZ;Timimoun
+Aougrout;28.703;0.335;73
+#ES;Navarre
+Aoiz;42.786;-1.373;22
+#FR;Auvergne-Rhône-Alpes
+Aouste-sur-Sye;44.718;5.054;21
+Aoste;45.594;5.607;20
+#FR;Centre-Val de Loire
+Saint-Août;46.731;1.965;8
+#JP;Kanagawa
+Aobadai;35.547;139.517;395
+#JP;Mie
+Aoyama-hane;34.662;136.170;116
+#JP;Nagano
+Aoki;36.369;138.126;41
+#JP;Tokyo
+Aoto;35.750;139.854;280
+Minami-aoyama;35.665;139.715;152
+Aobadai;35.651;139.693;84
+Kita-aoyama;35.673;139.720;26
+Aomi;35.619;139.779;10
+#KH;Kampong Speu Province
+Aoral;11.688;104.130;0
+#MA;Dakhla-Oued Ed-Dahab
+Aousserd;22.554;-14.330;58
+#MA;Drâa-Tafilalet
+Aoufous;31.680;-4.170;13
+#NZ;Manawatu-Wanganui
+Aokautere;-40.367;175.667;9
+#NZ;Wellington Region
+Aotea;-39.628;175.310;42
+#TD;Tibesti
+Aozou;21.837;17.427;19
+#TH;Krabi
+Ao Luek;8.378;98.721;96
+#TN;Bizerte Governorate
+Aousja;37.141;10.102;51
+#TN;Sidi Bouzid Governorate
+Ben Aoun;34.853;9.144;93
+
+ao lu luo;Oruro;BO
+ao lin da;Olinda;BR
+ao tuo lan di ya;Hortolândia;BR
+ao ke wei er;Oakville;CA
+ao er jin;Holguín;CU
+ao si te la wa;Ostrava;CZ
+ao bo hao sen;Oberhausen;DE
+aounksmpournk;Augsburg;DE
+ao ge si bao;Augsburg;DE
+aoke;Aachen;DE
+ao hu si;Århus;DK
+ao wei ye duo;Oviedo;ES
+ao lu;Oulu;FI
+ao er de mu;Oldham;GB
+ao en ge lai;Ongole;IN
+aomoli si;Aomori;JP
+ao shen;Osh;KG
+aomen;Macau;MO
+aomin;Macau;MO
+ao men;Macau;MO
+ao fu lei gong cheng;Ciudad Obregón;MX
+ao wei li;Owerri;NG
+ao ni cha;Onitsha;NG
+ao si lu;Oslo;NO
+ao ke lan dou hui qu;Auckland;NZ
+ao long a bo;Olongapo;PH
+ao er si ke;Orsk;RU
+ao lun bao;Orenburg;RU
+ao si man ni ye;Osmaniye;TR
+ao vien;Taoyuan;TW
+ao de sa;Odesa;UA
+ao lan duo;Orlando;US
+ao ke la he ma shi;Oklahoma City;US
+ao si ting;Austin;US
+ao ma ha;Omaha;US
+ao ke lan;Oakland;US
+ao ke si na de;Oxnard;US
+ao luo la;Aurora;US
+ao he da cheng;Ciudad Ojeda;VE

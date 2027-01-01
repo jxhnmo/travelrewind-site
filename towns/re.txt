@@ -1,0 +1,2193 @@
+#AL;Berat County
+Rërëz;40.777;19.761;9
+#AL;Fier County
+Remas;40.886;19.511;0
+#AL;Lezhë County
+Reps;41.866;20.026;9
+#AR;Buenos Aires F.D.
+Retiro;-34.583;-58.383;386
+#AR;Catamarca
+Recreo;-29.282;-65.061;142
+#AR;Cordoba
+Huinca Renancó;-34.841;-64.375;86
+Villa Reducción;-33.201;-63.862;15
+#AR;La Pampa
+Realicó;-35.038;-64.246;82
+#AR;Mendoza
+Real del Padre;-34.840;-67.763;40
+#AR;Santa Fe
+Recreo;-31.491;-60.733;128
+#AT;Burgenland
+Rechnitz;47.305;16.441;30
+Weiden bei Rechnitz;47.300;16.350;1
+#AT;Carinthia
+Reding;46.817;14.850;28
+Reichenfels;47.007;14.744;10
+Reifnitz;46.607;14.182;8
+Reichersdorf;46.600;14.367;7
+Rennweg am Katschberg;47.017;13.617;4
+#AT;Lower Austria
+Retz;48.757;15.955;24
+Schönkirchen-Reyersdorf;48.355;16.691;20
+Rehberg;48.431;15.587;18
+Reisenberg;47.994;16.520;17
+Reichenau an der Rax;47.695;15.846;12
+Reidling;48.319;15.818;11
+Rekawinkel;48.179;16.024;8
+Reichersdorf;48.338;15.698;7
+Reinsberg;47.986;15.071;5
+Reingers;48.967;15.133;2
+#AT;Salzburg
+Reinbach;47.347;13.191;22
+Reitberg;47.853;13.157;12
+Rettenstein;47.350;13.217;8
+Reitdorf;47.367;13.383;7
+#AT;Styria
+Rein;47.133;15.283;8
+Reichendorf;47.189;15.762;6
+Rettenegg;47.527;15.781;5
+Retznei;46.733;15.567;3
+Reifling;47.133;14.667;1
+#AT;Tyrol
+Reutte;47.483;10.717;74
+Reith im Alpbachtal;47.417;11.878;23
+Reith bei Kitzbühel;47.467;12.350;18
+Reith bei Seefeld;47.300;11.200;16
+Rettenschöss;47.657;12.269;6
+#AT;Upper Austria
+Reiterndorf;47.704;13.629;27
+Reichraming;47.883;14.450;10
+Reichenthal;48.543;14.385;10
+Reichersberg;48.336;13.360;9
+Reichenau im Mühlkreis;48.457;14.349;9
+Reith;48.266;14.244;9
+Regau;47.991;13.688;8
+Reith;48.291;14.176;6
+Redlham;48.024;13.747;3
+#AT;Vorarlberg
+Rehmen;47.322;9.998;8
+Reuthe;47.371;9.895;7
+#AU;Australian Capital Territory
+Red Hill;-35.326;149.119;31
+Reid;-35.286;149.139;16
+#AU;New South Wales
+Revesby;-33.950;151.017;141
+Redfern;-33.893;151.204;131
+Regents Park;-33.883;151.017;49
+San Remo;-33.215;151.521;43
+Redhead;-33.012;151.711;34
+Freemans Reach;-33.558;150.796;20
+Revesby Heights;-33.967;151.018;17
+Regentville;-33.775;150.666;8
+Repton;-30.443;153.037;6
+Renwick;-34.448;150.470;6
+Red Rock;-29.985;153.226;5
+Forest Reefs;-33.464;149.079;5
+Red Head;-32.057;152.536;5
+#AU;Queensland
+Redbank Plains;-27.646;152.860;191
+Redland Bay;-27.611;153.300;146
+Regents Park;-27.677;153.042;109
+Redlynch;-16.925;145.696;97
+Reedy Creek;-28.112;153.396;66
+Red Hill;-20.317;148.500;54
+Red Hill;-27.452;153.002;54
+Logan Reserve;-27.721;153.106;35
+Regency Downs;-27.534;152.440;23
+Redbank;-27.600;152.867;18
+Redridge;-25.170;152.361;6
+Reesville;-26.759;152.788;6
+#AU;South Australia
+Redwood Park;-34.812;138.707;52
+Reynella;-35.094;138.531;47
+Renmark;-34.177;140.747;47
+Old Reynella;-35.104;138.534;33
+Reynella East;-35.092;138.557;19
+Renown Park;-34.892;138.577;17
+Renmark West;-34.165;140.710;12
+Renmark North;-34.126;140.713;6
+#AU;Victoria
+Reservoir;-37.717;145.000;511
+Red Cliffs;-34.309;142.190;53
+Miners Rest;-37.481;143.801;30
+Redan;-37.576;143.839;29
+Diggers Rest;-37.626;144.719;28
+Research;-37.700;145.183;26
+San Remo;-38.525;145.376;13
+Red Hill;-38.350;145.017;9
+Swan Reach;-37.833;147.867;7
+Red Hill South;-38.383;145.033;6
+#AU;Western Australia
+Ocean Reef;-31.759;115.736;77
+Redcliffe;-31.938;115.946;49
+San Remo;-32.490;115.745;9
+#BE;Flanders
+Retie;51.267;5.082;80
+Reet;51.102;4.413;69
+Rekkem;50.784;3.163;49
+Rekem;50.922;5.694;45
+Relegem;50.899;4.277;16
+Reningelst;50.815;2.771;15
+Ressegem;50.891;3.911;13
+Reppel;51.154;5.562;11
+Reninge;50.948;2.789;11
+#BE;Wallonia
+Rebecq-Rognon;50.651;4.107;100
+Remicourt;50.681;5.328;50
+Retinne;50.631;5.698;46
+Sougné-Remouchamps;50.482;5.708;44
+Ressaix;50.423;4.194;41
+Petit-Rechain;50.615;5.834;35
+La Reid;50.489;5.791;29
+Rendeux;50.234;5.504;23
+Recogne;49.912;5.354;18
+Rèves;50.538;4.411;17
+Reuland;50.196;6.135;16
+Grand-Reng;50.331;4.075;15
+Grand-Rechain;50.608;5.811;14
+Recht;50.338;6.049;13
+Lens-Saint-Remy;50.651;5.132;12
+Aische-en-Refail;50.600;4.838;12
+Saint-Remy;50.696;5.704;11
+Rebaix;50.660;3.783;10
+Resteigne;50.083;5.177;6
+Saint-Remy-Geest;50.747;4.858;6
+Renlies;50.191;4.267;5
+#BO;Beni Department
+Reyes;-14.295;-67.336;74
+#BR;Amapá
+Ressaca do Muca;0.009;-51.080;120
+Ressaca Pacoval;0.054;-51.062;117
+Ressaca Beirol;0.012;-51.067;66
+Ressaca Nova Esperança;0.028;-51.081;38
+#BR;Bahia
+Retirolândia;-11.495;-39.426;145
+Nova Redenção;-12.817;-41.071;75
+#BR;Mato Grosso
+Reserva do Cabaçal;-15.122;-58.383;21
+#BR;Minas Gerais
+Bom Repouso;-22.471;-46.145;126
+Resende Costa;-20.922;-44.237;112
+Recreio;-21.525;-42.469;110
+Senhora dos Remédios;-21.028;-43.583;104
+Reduto;-20.219;-41.983;78
+Santo Antônio do Retiro;-15.343;-42.622;66
+Ressaquinha;-21.062;-43.763;45
+#BR;Paraná
+Reserva;-24.650;-50.851;268
+Rebouças;-25.621;-50.693;150
+Renascença;-26.158;-52.969;68
+Reserva do Iguaçu;-25.837;-52.027;66
+#BR;Paraíba
+Serra Redonda;-7.178;-35.675;68
+Pedro Régis;-6.640;-35.276;58
+#BR;Pará
+Novo Repartimento;-4.250;-49.946;0
+#BR;Pernambuco
+Vila dos Remédios;-3.842;-32.411;32
+#BR;Piauí
+Nossa Senhora dos Remédios;-3.979;-42.621;85
+Redenção do Gurguéia;-9.489;-44.582;84
+#BR;Rio Grande do Norte
+Campo Redondo;-6.241;-36.182;102
+#BR;Rio Grande do Sul
+Restinga Sêca;-29.813;-53.375;149
+Bom Retiro do Sul;-29.609;-51.943;123
+Redentora;-27.664;-53.638;97
+Vale Real;-29.398;-51.254;61
+Morro Redondo;-31.588;-52.632;60
+Morro Reuter;-29.538;-51.081;60
+Relvado;-29.111;-52.072;18
+#BR;Santa Catarina
+Lebon Régis;-26.929;-50.695;115
+Residencia Moacir PU5BHV;-26.910;-49.365;100
+Bom Retiro;-27.799;-49.489;84
+Residência Fuck;-26.710;-50.288;7
+#BR;São Paulo
+Capao Redondo;-23.669;-46.781;2708
+Republica;-23.545;-46.641;607
+Bom Retiro;-23.525;-46.639;335
+Reginópolis;-21.888;-49.225;77
+Restinga;-20.603;-47.483;64
+Redenção da Serra;-23.282;-45.533;45
+Dirce Reis;-20.466;-50.606;16
+#BR;Tocantins
+Recursolândia;-8.728;-47.243;35
+#BY;Brest
+Rechytsa;51.859;26.784;0
+#BZ;Stann Creek
+Red Bank Village;16.616;-88.559;23
+#CA;Alberta
+Redstone;51.170;-113.958;90
+Renfrew;51.063;-114.039;66
+Redcliff;50.083;-110.785;56
+Red Carpet;51.041;-113.940;17
+#CA;British Columbia
+Renfrew-Collingwood;49.245;-123.038;515
+Renfrew Heights;49.254;-123.032;206
+Revelstoke;50.997;-118.195;75
+#CA;Manitoba
+Kildare-Redonda;49.903;-96.988;63
+#CA;New Brunswick
+Red Head;45.249;-66.000;15
+Rexton;46.650;-64.883;9
+#CA;Newfoundland and Labrador
+Reidville;49.233;-57.382;6
+#CA;Nova Scotia
+Reserve Mines;46.180;-60.020;24
+#CA;Ontario
+Regent Park;43.660;-79.362;108
+Rexdale-Kipling;43.724;-79.566;105
+Elms-Old Rexdale;43.722;-79.549;95
+Renfrew;45.467;-76.683;82
+Red Lake;51.017;-93.827;44
+Reddendale;44.216;-76.569;13
+Red Lake;51.067;-93.734;12
+Red Rock;48.945;-88.260;9
+#CA;Quebec
+Saint-Rémi;45.267;-73.616;69
+Saint-René;46.010;-70.618;9
+Très-Saint-Rédempteur;45.433;-74.383;9
+Saint-Rémi-de-Tingwick;45.867;-71.816;0
+#CA;Saskatchewan
+Northeast Regina;50.477;-104.607;73
+Regent Park;50.473;-104.646;29
+Regina Beach;50.791;-104.980;16
+#CH;Aargau
+Reinach;47.257;8.181;78
+Rekingen;47.572;8.318;9
+#CH;Appenzell Ausserrhoden
+Rehetobel;47.426;9.483;18
+#CH;Basel-Landschaft
+Reigoldswil;47.398;7.687;15
+#CH;Bern
+Reconvilier;47.234;7.222;23
+Reutigen;46.694;7.621;10
+#CH;Fribourg
+Rechthalten;46.768;7.240;11
+#CH;Lucerne
+Reiden;47.247;7.971;39
+#CH;Saint Gallen
+Rebstein;47.398;9.585;42
+#CH;Schwyz
+Reichenburg;47.171;8.977;29
+#CH;Zurich
+Regensdorf;47.434;8.469;75
+Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie;47.307;8.603;15
+Regensdorf / Feldblumen-Riedthofstrasse;47.436;8.467;11
+Regensdorf / Obstgarten;47.428;8.466;11
+Regensdorf / Hofacher-Geeren;47.435;8.462;10
+Rebwies;47.347;8.586;9
+Regensdorf / Hubacher;47.429;8.461;7
+Regensdorf / Zentrum;47.431;8.469;6
+Erlenbach / rechts des Dorfbachs unterhalb Bahnlinie;47.305;8.590;6
+Regensdorf / Watterstrasse;47.434;8.470;5
+#CL;Araucania
+Renaico;-37.671;-72.584;66
+#CL;Maule Region
+Retiro;-36.052;-71.758;57
+#CL;O'Higgins Region
+Requínoa;-34.286;-70.817;115
+#CM;North
+Rey Bouba;8.672;14.179;115
+#CN;
+Shekou Residential;22.488;113.927;62
+#CN;Anhui
+Rencunwan;31.092;118.758;0
+Renheji;32.626;119.115;0
+#CN;Chongqing
+Renhe;29.625;106.526;0
+Renhe;30.984;108.660;0
+Renjia;30.143;107.874;0
+Renyi;29.886;107.592;0
+#CN;Fujian
+Rentian;24.853;116.599;0
+#CN;Gansu
+Renminlu;36.551;104.170;0
+#CN;Guangdong
+Shajing Residential District;22.732;113.812;171
+Shatou Residential;22.528;114.043;117
+Yuehai Residential;22.514;113.929;97
+Nanyuan Residential;22.541;114.095;94
+Shahe Residential;22.535;113.980;93
+Futian Residential District;22.525;114.065;79
+Nanshan Residential;22.533;113.930;73
+Samsung Renjia;22.571;113.883;50
+Renhe;23.333;113.292;0
+Renshan;22.836;114.805;0
+Renju;24.817;115.883;0
+Renhua;25.091;113.744;0
+Rencun;22.659;112.366;0
+Reshui;24.454;114.828;0
+Rezhe;24.536;115.980;0
+#CN;Guizhou
+Renhuai;27.791;106.401;0
+#CN;Hebei
+Renhou;38.747;114.980;0
+Rencheng;37.129;114.681;0
+#CN;Heilongjiang
+Renmin;46.635;125.543;0
+#CN;Henan
+Rendian;33.627;113.227;0
+#CN;Hubei
+Renheping;30.102;111.237;0
+Renmindayuan;29.835;112.470;0
+#CN;Hunan
+Reshi;29.321;111.322;0
+Renchaoxi;29.609;110.586;0
+#CN;Jiangsu
+Rengang;32.011;120.835;0
+#CN;Jiangxi
+Rentian;25.987;116.117;0
+Renhe;27.657;115.260;0
+Renhe;28.025;114.938;0
+#CN;Qinghai
+Reshui;36.220;98.169;0
+#CN;Shaanxi
+Renliu;34.490;109.227;0
+Renshui;33.036;106.812;0
+#CN;Shandong
+Renhe;36.891;122.300;0
+Rencheng;35.415;116.583;0
+#CN;Sichuan
+Renhe;26.499;101.739;0
+#CN;Tianjin
+Renfengzhuang;39.311;117.662;30
+#CN;Tibet
+Rendui;30.073;89.105;0
+Reyu;31.160;95.133;0
+Renwu;29.605;89.005;0
+#CN;Yunnan
+Rende;25.558;103.276;0
+#CN;Zhejiang
+Renzhuang;28.045;120.248;0
+Renhe;30.446;120.075;0
+Rengong;28.170;120.173;0
+#CO;Antioquia
+Remedios;7.028;-74.694;64
+#CO;Bolívar
+Regidor;8.666;-73.822;53
+#CO;Casanare Department
+Recetor;5.229;-72.761;2
+#CO;Guaviare Department
+El Retorno;2.330;-72.628;113
+#CO;Magdalena Department
+Remolino;10.702;-74.716;83
+#CO;Valle del Cauca Department
+Restrepo;3.822;-76.523;95
+#CU;Havana
+Plaza de la Revolución;23.119;-82.392;1391
+#CV;Mosteiros
+Relva;14.977;-24.298;11
+#CV;Santa Cruz
+Renque de Purga;15.081;-23.525;8
+#CZ;Central Bohemia
+Řevnice;49.914;14.236;36
+Řevničov;50.185;13.808;15
+Řež;50.177;14.357;10
+Řepov;50.402;14.957;6
+Řepín;50.367;14.635;6
+#CZ;Moravian-Silesian Region
+Řepiště;49.733;18.317;19
+Řeka;49.641;18.571;6
+#CZ;Pardubice Region
+Řečany nad Labem;50.036;15.477;14
+Horní Ředice;50.077;15.959;8
+Dolní Ředice;50.078;15.924;8
+Řetová;49.946;16.381;7
+#CZ;Plzeň Region
+Řenče;49.580;13.414;9
+#CZ;Prague
+Řeporyje;50.032;14.317;47
+#CZ;South Bohemian Region
+Kardašova Řečice;49.185;14.853;22
+#CZ;South Moravian
+Řečkovice;49.252;16.581;134
+Rebešovice;49.105;16.635;11
+Hostěrádky-Rešov;49.118;16.784;8
+#CZ;Vysocina
+Červená Řečice;49.511;15.178;10
+#CZ;Ústí nad Labem Region
+Řehlovice;50.607;13.954;15
+#DE;Baden-Wurttemberg
+Reichenbach an der Fils;48.710;9.464;80
+Reilingen;49.295;8.569;70
+Renchen;48.589;8.013;70
+Rechberghausen;48.731;9.644;56
+Reichenau;47.689;9.064;51
+Böbingen an der Rems;48.820;9.921;47
+Reichartshausen;49.355;8.945;19
+Renquishausen;48.083;8.900;8
+Reichenbach;47.929;8.226;5
+Rechtenstein;48.241;9.546;3
+Reichenbach am Heuberg;48.133;8.850;0
+#DE;Bavaria
+Regenstauf;49.120;12.130;150
+Regen;48.972;13.128;123
+Rehau;50.249;12.034;101
+Reinhausen;49.031;12.113;92
+Reisbach;48.570;12.628;76
+Reichertshofen;48.658;11.466;73
+Rednitzhembach;49.301;11.080;70
+Rennertshofen;48.759;11.045;50
+Reichertshausen;47.899;11.558;50
+Rettenberg;47.574;10.292;40
+Reichenberg;49.732;9.915;40
+Markt Rettenbach;47.947;10.396;37
+Redwitz an der Rodach;50.173;11.208;34
+Regnitzlosau;50.300;12.050;26
+Reit im Winkl;47.677;12.471;26
+Reischach;48.291;12.726;26
+Rehling;48.483;10.933;24
+Reichenschwand;49.514;11.373;23
+Reichersbeuern;47.767;11.633;21
+Rettenbach;49.067;12.450;18
+Reut;48.592;13.123;18
+Rechtmehring;48.125;12.161;18
+Reichling;47.923;10.928;17
+Reichertsheim;48.200;12.283;17
+Rentweinsdorf;50.063;10.799;16
+Retzstadt;49.913;9.882;16
+Rettenbach;48.459;10.352;16
+Remlingen;49.805;9.695;15
+Reimlingen;48.817;10.517;13
+Reuth;49.991;11.695;13
+Reichenbach;49.183;12.350;12
+Rechtenbach;49.983;9.508;10
+Reichenbach;50.243;11.500;8
+Reut;48.317;12.933;0
+Reichertshausen;48.467;11.517;0
+Reichenbach;50.424;11.413;0
+Reckendorf;50.017;10.833;0
+#DE;Brandenburg
+Rehfelde;52.534;13.909;46
+Reichenwalde;52.267;14.000;11
+Retzow;52.625;12.686;6
+Reitwein;52.501;14.582;5
+#DE;Hamburg
+Reitbrook;53.468;10.149;5
+#DE;Hesse
+Reiskirchen;50.600;8.833;107
+Reichelsheim;49.712;8.839;90
+Reichelsheim;50.356;8.874;68
+Reinhardshausen;51.112;9.075;12
+#DE;Lower Saxony
+Rehburg-Loccum;52.470;9.200;109
+Reppenstedt;53.248;10.353;67
+Rethem;52.785;9.379;25
+Rechtsupweg;53.526;7.324;21
+Remlingen;52.114;10.674;21
+Rehden;52.610;8.481;18
+Reeßum;53.132;9.206;18
+Reinstorf;53.234;10.573;13
+Rethen;52.377;10.479;11
+Regesbostel;53.381;9.649;11
+Rennau;52.296;10.912;7
+Rehlingen;53.106;10.221;7
+Renkenberge;52.908;7.379;7
+Rehren;52.233;9.233;0
+#DE;Mecklenburg-Vorpommern
+Rehna;53.780;11.052;29
+Rechlin;53.335;12.725;24
+Börgerende-Rethwisch;54.142;11.925;17
+Retgendorf;53.729;11.504;12
+Reinberg;53.675;13.148;11
+Retschow;54.046;11.878;10
+Reddelich;54.089;11.851;9
+Remplin;53.754;12.697;9
+Redefin;53.349;11.203;6
+Reimershagen;53.672;12.176;5
+#DE;North Rhine-Westphalia
+Recke;52.369;7.721;118
+Reken;51.830;7.045;53
+Klein Reken;51.787;7.044;26
+Bahnhof Reken;51.804;7.044;23
+#DE;Rheinland-Pfalz
+Rennerod;50.608;8.067;39
+Rengsdorf;50.500;7.500;27
+Reinsfeld;49.683;6.883;23
+Reichenbach-Steegen;49.500;7.550;15
+Schweigen-Rechtenbach;49.053;7.956;15
+Reil;50.017;7.117;11
+Rehe;50.633;8.117;10
+Reifenberg;49.283;7.510;8
+Rehborn;49.733;7.683;8
+Haschbach am Remigiusberg;49.533;7.433;7
+Reichenbach;49.641;7.287;7
+Reifferscheid;50.405;6.885;6
+Rech;50.517;7.033;6
+Reichweiler;49.533;7.283;6
+Rettert;50.231;7.938;5
+Rehweiler;49.486;7.442;5
+Reudelsterz;50.317;7.150;4
+Reipoltskirchen;49.633;7.667;4
+Reckershausen;49.983;7.400;4
+Reiferscheid;50.650;7.550;4
+Reich;50.000;7.433;4
+Retterath;50.267;7.017;4
+Reitzenhain;50.150;7.783;4
+Rettershain;50.150;7.833;3
+Rettersen;50.700;7.500;3
+Reiffelbach;49.683;7.683;3
+Reichenberg;50.150;7.767;2
+Reuth;50.300;6.483;2
+Relsberg;49.600;7.667;2
+Reidenhausen;50.050;7.317;2
+Reckenroth;50.230;8.023;2
+Reichsthal;49.600;7.733;1
+Reipeldingen;50.083;6.183;1
+Reimerath;50.300;6.967;1
+Reiff;50.100;6.200;1
+Rehbach;49.850;7.633;0
+Zehnhausen bei Rennerod;50.647;8.060;0
+#DE;Saxony
+Reinsdorf;50.698;12.556;89
+Reichenbach;51.141;14.803;44
+Regis-Breitingen;51.089;12.438;42
+Reinsberg;51.008;13.365;33
+Reinhardtsgrimma;50.893;13.755;31
+Rechenberg-Bienenmühle;50.738;13.535;25
+Remse;50.850;12.567;20
+Reuth;50.617;12.217;11
+Reuth;50.470;11.959;0
+#DE;Saxony-Anhalt
+Reichardtswerben;51.249;11.953;13
+Reußen;51.501;12.130;10
+Reinsdorf;51.894;12.604;9
+Reddeber;51.866;10.804;9
+Redekin;52.466;12.076;7
+Reesen;52.284;11.938;5
+Renneritz;51.602;12.226;5
+#DE;Schleswig-Holstein
+Rellingen;53.651;9.829;137
+Reinfeld;53.831;10.492;83
+Kölln-Reisiek;53.757;9.698;25
+Schülp bei Rendsburg;54.259;9.631;12
+Rendswühren;54.083;10.183;8
+Reher;54.067;9.575;8
+Rethwisch;53.867;9.586;6
+Rehm-Flehde-Bargen;54.283;9.017;6
+Remmels;54.116;9.651;4
+Reinsbüttel;54.179;8.912;4
+Reußenköge;54.602;8.903;4
+Reesdorf;54.191;10.062;2
+Rehhorst;53.876;10.470;0
+#DE;State of Berlin
+Reinickendorf;52.564;13.336;840
+#DE;Thuringia
+Neuhaus am Rennweg;50.510;11.138;65
+Remptendorf;50.533;11.650;42
+Schmiedefeld am Rennsteig;50.609;10.813;20
+Neustadt am Rennsteig;50.582;10.933;11
+Remstädt;50.979;10.688;10
+Reichenbach;50.685;11.436;10
+Reurieth;50.450;10.650;10
+Reinsdorf;50.680;11.850;10
+Reichmannsdorf;50.550;11.258;9
+Remda;50.759;11.227;8
+Reinholterode;51.422;10.194;8
+Reudnitz;50.676;12.281;7
+Reinstädt;50.809;11.474;6
+Rehungen;51.383;10.523;6
+Renthendorf;50.800;11.847;5
+Reinsdorf;51.333;11.267;0
+Reichenbach;50.869;11.878;0
+#DK;Zealand
+Reersø;55.525;11.110;5
+#DO;Dajabón
+Restauración;19.315;-71.692;20
+#EC;Sucumbíos
+El Reventador;-0.046;-77.529;0
+#ES;Andalusia
+Mancha Real;37.786;-3.612;110
+Retamar;36.833;-2.316;45
+Zalamea la Real;37.680;-6.660;35
+Villanueva de la Reina;38.004;-3.916;34
+Encinas Reales;37.274;-4.488;24
+Cañete la Real;36.952;-5.024;21
+Santa Ana la Real;37.862;-6.724;0
+#ES;Aragon
+Remolinos;41.839;-1.178;12
+Puente la Reina de Jaca;42.559;-0.788;3
+Torrecilla del Rebollar;40.910;-1.072;2
+Retascón;41.144;-1.384;1
+Villanueva del Rebollar de la Sierra;40.891;-1.008;1
+#ES;Canary Islands
+La Restinga;27.641;-17.982;5
+#ES;Cantabria
+Reinosa;43.000;-4.138;103
+Reocín;43.339;-4.094;72
+Renedo;43.353;-3.950;53
+Santiurde de Reinosa;43.061;-4.084;4
+#ES;Castille and León
+Villares de la Reina;41.008;-5.649;41
+Santa María la Real de Nieva;41.070;-4.407;13
+Quintana Redonda;41.639;-2.614;6
+Regumiel de la Sierra;41.956;-2.988;5
+Villaseco de los Reyes;41.163;-6.184;4
+Aldea Real;41.186;-4.166;4
+Regueras de Arriba;42.294;-5.860;4
+Remondo;41.341;-4.484;3
+Revellinos;41.890;-5.569;3
+Moral de la Reina;41.986;-5.072;3
+Retortillo;40.801;-6.360;3
+Renedo de la Vega;42.453;-4.703;3
+Castrillo de la Reina;41.987;-3.236;2
+Retortillo de Soria;41.311;-2.982;2
+Respenda de la Peña;42.765;-4.685;2
+Bercianos del Real Camino;42.387;-5.145;2
+Revillarruz;42.230;-3.652;2
+Revenga de Campos;42.284;-4.482;2
+Rebolledo de la Torre;42.689;-4.227;2
+Revilla del Campo;42.211;-3.543;1
+Redecilla del Camino;42.438;-3.065;1
+Reyero;42.949;-5.199;1
+Rebollo;41.193;-3.858;1
+Renieblas;41.820;-2.372;1
+Cordovilla la Real;42.080;-4.260;1
+Recuerda;41.474;-2.995;1
+Villanueva del Rebollar;42.241;-4.743;1
+Redecilla del Campo;42.467;-3.115;1
+Revilla de Collazos;42.630;-4.503;1
+Narrillos del Rebollar;40.665;-4.966;1
+Reinoso de Cerrato;41.976;-4.383;1
+Retuerta;42.029;-3.507;1
+Reznos;41.591;-2.028;0
+Requena de Campos;42.308;-4.343;0
+Rello;41.333;-2.749;0
+Rezmondo;42.516;-4.239;0
+Reinoso;42.509;-3.385;0
+Requejo;42.030;-6.742;0
+#ES;Castille-La Mancha
+Recas;40.053;-3.991;29
+Santa Cruz del Retamar;40.119;-4.242;24
+Las Ventas de Retamosa;40.155;-4.115;14
+El Real de San Vicente;40.136;-4.691;11
+Retuerta de Bullaque;39.464;-4.414;10
+Prados Redondos;40.785;-1.793;1
+Reíllo;39.900;-1.867;1
+Renera;40.490;-3.014;1
+Retiendas;40.968;-3.272;0
+Rebollosa de Jadraque;41.090;-2.842;0
+#ES;Catalonia
+Regencós;41.953;3.170;3
+Renau;41.224;1.311;1
+Puig-reig;41.967;1.883;0
+Palol de Revardit;42.067;2.800;0
+#ES;Extremadura
+Talavera La Real;38.878;-6.769;54
+Higuera la Real;38.141;-6.689;25
+Villar de Rena;39.077;-5.811;15
+Puebla de la Reina;38.665;-6.102;9
+Rena;39.053;-5.809;6
+Casas de Reina;38.200;-5.967;2
+Reina;38.183;-5.950;2
+#ES;Galicia
+Caldas de Reis;42.605;-8.642;100
+#ES;Madrid
+Retiro;40.413;-3.683;1261
+Rejas;40.445;-3.570;174
+Recoletos;40.425;-3.686;154
+Soto del Real;40.753;-3.780;87
+Campo Real;40.333;-3.383;67
+Manzanares el Real;40.726;-3.863;62
+Redueña;40.817;-3.598;2
+Rozas de Puerto Real;40.317;-4.483;0
+#ES;Murcia
+Cala Reona;37.617;-0.717;7
+#ES;Navarre
+Puente la Reina;42.673;-1.814;26
+#ES;Valencia
+Redován;38.116;-0.910;65
+Real de Montroi;39.333;-0.600;20
+Real de Gandía;38.948;-0.192;19
+Relleu;38.587;-0.312;10
+Fuente la Reina;40.067;-0.600;0
+#FI;Kanta-Häme
+Renko;60.896;24.288;24
+#FI;North Ostrobothnia
+Reisjärvi;63.617;24.900;25
+#FI;Ostrobothnia
+Replot;63.229;21.417;21
+#FI;Uusimaa
+Reimarla;60.228;24.853;48
+Rekola;60.331;25.073;30
+#FR;Auvergne-Rhône-Alpes
+Reignier-Ésery;46.133;6.267;59
+Reyrieux;45.936;4.815;40
+Saint-Georges-de-Reneins;46.062;4.722;40
+Renage;45.333;5.489;36
+Replonges;46.301;4.883;31
+Renaison;46.050;3.924;28
+Retournac;45.204;4.033;26
+Saint-Rémy-sur-Durolle;45.888;3.593;18
+Reventin-Vaugris;45.466;4.842;17
+Régny;45.991;4.217;16
+Saint-Rémy-en-Rollat;46.183;3.391;15
+Saint-Restitut;44.324;4.793;13
+Neuilly-le-Réal;46.464;3.432;13
+Revel;45.186;5.872;13
+Saint-Rémy-de-Maurienne;45.400;6.267;10
+Cras-sur-Reyssouze;46.308;5.172;10
+Reilhac;44.974;2.421;10
+Revel;45.382;5.034;9
+Saint-Rémy;46.190;5.166;9
+Réaumont;45.366;5.524;8
+Reyssouze;46.435;4.921;8
+Saint-Maurice-de-Rémens;45.958;5.274;7
+Chavannes-sur-Reyssouze;46.431;4.997;6
+Saint-Jean-sur-Reyssouze;46.396;5.062;6
+Saint-Remèze;44.392;4.502;6
+Saint-Julien-sur-Reyssouze;46.403;5.109;6
+Revonnas;46.164;5.330;5
+#FR;Bourgogne-Franche-Comté
+Saint-Rémy;46.763;4.839;60
+Savigny-en-Revermont;46.635;5.420;9
+Saint-Rémy;47.637;4.298;9
+Saint-Remy;47.833;6.100;8
+Réchésy;47.509;7.112;8
+Remilly-sur-Tille;47.316;5.208;8
+Alise-Sainte-Reine;47.538;4.486;7
+Montigny-la-Resle;47.866;3.680;6
+Recologne;47.273;5.830;6
+#FR;Brittany
+Le Relecq-Kerhuon;48.408;-4.397;119
+Redon;47.652;-2.084;95
+Saint-Renan;48.431;-4.622;72
+Retiers;47.914;-1.379;35
+Rédené;47.860;-3.461;25
+Saint-Georges-de-Reintembault;48.509;-1.243;18
+Réguiny;47.977;-2.746;17
+Renac;47.721;-1.975;10
+Remungol;47.933;-2.896;9
+Moustoir-Remungol;47.997;-2.902;7
+Saint-Rémy-du-Plain;48.370;-1.571;6
+#FR;Centre-Val de Loire
+Château-Renault;47.592;0.911;58
+Saint-Rémy-sur-Avre;48.761;1.245;37
+Château-Renard;47.933;2.933;23
+Reuilly;47.085;2.043;20
+Reugny;47.482;0.885;15
+Rebréchien;47.987;2.044;12
+Restigné;47.282;0.228;11
+Reignac-sur-Indre;47.227;0.916;11
+#FR;Corsica
+Santa-Reparata-di-Balagna;42.604;8.929;9
+#FR;Grand Est
+Remiremont;48.018;6.588;93
+Rethel;49.510;4.367;85
+Revin;49.940;4.635;80
+Reichshoffen;48.933;7.666;55
+Reichstett;48.649;7.755;51
+Witry-lès-Reims;49.292;4.119;47
+Saint-Étienne-lès-Remiremont;48.023;6.609;42
+Revigny-sur-Ornain;48.830;4.986;37
+Réhon;49.499;5.755;33
+Réding;48.752;7.107;24
+Rémilly;49.014;6.392;20
+Dommartin-lès-Remiremont;47.999;6.640;19
+Sault-lès-Rethel;49.500;4.362;18
+Réguisheim;47.896;7.353;18
+Reiningue;47.752;7.233;17
+Rémelfing;49.089;7.088;15
+Petit-Réderching;49.055;7.306;15
+Renwez;49.838;4.603;14
+Retonfey;49.136;6.306;14
+Cernay-lès-Reims;49.264;4.102;12
+Gros-Réderching;49.068;7.219;12
+Pouru-Saint-Remy;49.683;5.083;12
+Reipertswiller;48.933;7.464;10
+Recy;48.989;4.314;9
+Rehainviller;48.563;6.470;9
+Rémering-lès-Puttelange;49.036;6.938;9
+Rédange;49.494;5.919;8
+Remilly-Aillicourt;49.652;4.994;8
+Rettel;49.442;6.330;8
+Réchicourt-le-Château;48.665;6.839;8
+Retzwiller;47.632;7.094;6
+Remoncourt;48.230;6.051;6
+Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson;48.633;4.650;6
+Le Châtelet-sur-Retourne;49.416;4.279;5
+Laneuville-à-Rémy;48.474;4.884;0
+#FR;Hauts-de-France
+Neuville-Saint-Rémy;50.186;3.224;37
+Recquignies;50.284;4.037;26
+Renescure;50.728;2.368;22
+Remy;49.433;2.717;20
+Rety;50.800;1.767;20
+Rexpoëde;50.939;2.539;16
+Ressons-sur-Matz;49.539;2.744;16
+Pont-Remy;50.050;1.917;15
+Ressons-le-Long;49.388;3.149;8
+Rethondes;49.416;2.939;7
+Recques-sur-Hem;50.834;2.088;5
+Revelles;49.849;2.122;5
+#FR;New Aquitaine
+La Réole;44.582;-0.039;47
+Rouffignac-Saint-Cernin-de-Reilhac;45.050;0.967;15
+Lathus-Saint-Rémy;46.334;0.958;14
+Reignac;45.234;-0.508;13
+Rétaud;45.679;-0.728;9
+Saint-Rémy;46.371;-0.527;9
+Rébénacq;43.159;-0.396;7
+Reignac;45.423;-0.184;6
+Champniers-et-Reilhac;45.672;0.731;6
+Réparsac;45.730;-0.237;5
+Réaux;45.478;-0.374;5
+Renung;43.749;-0.360;5
+#FR;Normandy
+Val-de-Reuil;49.274;1.210;138
+Saint-Pierre-du-Regard;48.843;-0.546;13
+Rémalard;48.429;0.772;13
+La Remuée;49.528;0.403;12
+Réville;49.619;-1.259;12
+La Chapelle-Réanville;49.098;1.382;11
+Saint-Rémy;48.940;-0.503;11
+Regnéville-sur-Mer;49.009;-1.551;8
+Remilly-sur-Lozon;49.180;-1.257;6
+Reuilly;49.078;1.225;5
+Reffuveille;48.669;-1.114;5
+#FR;Occitanie
+Revel;43.459;2.004;87
+Réalmont;43.778;2.189;31
+Redessan;43.831;4.496;31
+Remoulins;43.940;4.566;22
+Réquista;44.033;2.535;21
+Réalville;44.115;1.480;17
+Restinclières;43.723;4.037;16
+Reynès;42.477;2.707;13
+Reyniès;43.918;1.398;8
+#FR;Pays de la Loire
+Saint-Père-en-Retz;47.207;-2.045;39
+Saint-Nicolas-de-Redon;47.644;-2.066;31
+Renazé;47.793;-1.057;29
+Arthon-en-Retz;47.117;-1.939;29
+Bourgneuf-en-Retz;47.043;-1.953;26
+La Bernerie-en-Retz;47.081;-2.037;23
+Sainte-Reine-de-Bretagne;47.441;-2.194;18
+Remouillé;47.056;-1.377;16
+Les Magnils-Reigniers;46.483;-1.217;14
+Saint-Rémy-en-Mauges;47.272;-1.075;13
+La Regrippière;47.181;-1.176;12
+Les Moutiers-en-Retz;47.064;-1.999;11
+La Remaudière;47.238;-1.244;11
+Requeil;47.785;0.162;11
+Saint-Révérend;46.699;-1.830;10
+Fresnay-en-Retz;47.024;-1.876;9
+Saint-Rémy-la-Varenne;47.397;-0.315;9
+La Réorthe;46.607;-1.050;9
+La Renaudière;47.120;-1.059;8
+Saint-Rémy-de-Sillé;48.187;-0.093;8
+Saint-Mars-la-Réorthe;46.862;-0.926;8
+Réaumur;46.720;-0.803;8
+Chavagnes-les-Redoux;46.717;-0.919;8
+La Chapelle-Saint-Rémy;48.107;0.456;8
+Saint-Rémy-des-Monts;48.309;0.400;7
+Cheix-en-Retz;47.182;-1.814;6
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Rémy-de-Provence;43.788;4.832;106
+Saint-Mitre-les-Remparts;43.455;5.014;58
+Le Puy-Sainte-Réparade;43.664;5.435;50
+Le Redon;43.246;5.429;49
+Ensuès-la-Redonne;43.355;5.204;47
+Le Revest-les-Eaux;43.176;5.927;37
+Reillanne;43.879;5.659;14
+Régusse;43.655;6.132;12
+Revest-du-Bion;44.083;5.548;6
+#FR;Île-de-France
+Saint-Rémy-lès-Chevreuse;48.707;2.077;81
+La Chapelle-la-Reine;48.318;2.572;30
+Rebais;48.847;3.232;21
+Aubepierre-Ozouer-le-Repos;48.633;2.883;9
+Reuil-en-Brie;48.960;3.147;9
+Saint-Rémy-la-Vanne;48.792;3.233;9
+Saint-Denis-lès-Rebais;48.835;3.210;9
+Réau;48.610;2.624;8
+Recloses;48.347;2.643;7
+#GB;England
+Regent's Park;51.530;-0.162;116
+Redbourn;51.799;-0.396;51
+Lyme Regis;50.727;-2.935;47
+Rendlesham;52.127;1.415;30
+Redlynch;51.099;-2.427;27
+Repton;52.840;-1.551;26
+Reepham;52.763;1.111;23
+Reepham;53.233;-0.433;22
+Heath and Reach;51.945;-0.657;13
+Bere Regis;50.754;-2.216;13
+Red Scar;53.787;-2.646;12
+Reedham;52.561;1.571;12
+Rowley Regis;52.483;-2.044;10
+Reeth;54.387;-1.945;7
+Newton Regis;52.666;-1.588;6
+Letcombe Regis;51.577;-1.452;6
+Redbourne;53.487;-0.536;4
+Remenham;51.552;-0.891;0
+Houghton Regis;51.904;-0.521;0
+#GB;Scotland
+Redding;55.989;-3.732;25
+Renton;55.972;-4.584;25
+Reddingmuirhead;55.980;-3.749;16
+#GB;Wales
+Resolven;51.712;-3.697;21
+Redwick;51.553;-2.850;0
+#GE;Abkhazia
+Kholodnaia-Rech’ka;43.359;40.152;16
+#GF;
+Résidence Cogneau-Larivot;4.894;-52.341;27
+Résidence Arc-en-Ciel;4.893;-52.287;20
+#GF;Guyane
+Régina;4.313;-52.131;17
+Rémire;4.886;-52.279;0
+#GI;
+Reclamation Areas;36.144;-5.357;137
+#GQ;Bioko Norte
+Rebola;3.717;8.833;83
+#GR;Central Greece
+Rengínion;38.720;22.710;6
+#GR;Central Macedonia
+Rentína;40.661;23.610;5
+#GR;Crete
+Stavroménos Rethýmnis;35.383;24.591;7
+#GR;Thessaly
+Rentína;39.063;21.979;8
+#GT;San Marcos
+La Reforma;14.801;-91.822;49
+#GT;Totonicapán
+Santa Lucia La Reforma;15.128;-91.236;14
+#GY;Pomeroon-Supenaam
+Anna Regina;7.266;-58.483;124
+#HK;Eastern District
+Island Resort;22.267;114.251;90
+#HK;Southern District
+Residence Bel-air;22.255;114.133;88
+#HN;Francisco Morazán Department
+Reitoca;13.826;-87.465;11
+#HN;Olancho Department
+Santa María del Real;14.767;-85.950;108
+#HN;Santa Bárbara Department
+La Reina;15.117;-88.633;10
+#HR;Brod-Posavina
+Rešetari;45.262;17.423;21
+#HR;Karlovac
+Duga Resa;45.446;15.499;54
+#HR;Koprivnica-Križevci
+Reka;46.130;16.767;13
+#HR;Sisak-Moslavina
+Repušnica;45.493;16.731;16
+#HR;Varaždin
+Remetinec;46.185;16.328;14
+#HR;Virovitica-Podravina
+Rezovac;45.805;17.411;11
+#HR;Vukovar-Srijem
+Retkovci;45.233;18.653;10
+#HR;Zagreb
+Ivanja Reka;45.802;16.119;18
+#HU;Budapest
+Rendessytelep;47.453;19.166;16
+Régiakadémiatelep;47.490;19.247;10
+#HU;Bács-Kiskun
+Rém;46.247;19.141;12
+#HU;Heves County
+Recsk;47.933;20.117;24
+#HU;Komárom-Esztergom
+Réde;47.430;17.914;15
+#HU;Nógrád
+Rétság;47.928;19.137;26
+#HU;Pest County
+Remetekertváros;47.551;18.956;28
+Remeteszőlős;47.560;18.920;10
+#HU;Vas County
+Répcelak;47.421;17.018;26
+#HU;Veszprém
+Révfülöp;46.826;17.620;11
+#ID;Aceh
+Simpang Tiga Redelong;4.722;96.874;0
+#ID;Bali
+Rejasa Kaja;-8.461;115.117;0
+#ID;Central Java
+Rejamulya;-7.479;108.741;0
+Rejanegara;-7.685;109.038;0
+Rejoso;-6.659;111.070;0
+Regaloh;-6.697;111.025;0
+Rendole;-6.733;111.012;0
+Rembang;-6.707;111.350;0
+Rendeng;-6.810;111.514;0
+#ID;East Java
+Rembes;-6.904;112.136;0
+Rejoyoso;-8.217;112.578;0
+Rembun;-8.194;112.712;0
+Resapombo;-8.044;112.419;0
+Renes;-8.231;113.702;0
+Rejosari Krajan;-8.230;114.332;0
+Rejoagung Satu;-8.378;114.310;0
+Rejoso;-8.197;112.336;0
+Recobanteng;-8.199;113.217;0
+Rejoagung;-8.202;113.417;0
+Rejoagung;-8.044;111.913;0
+Remen;-6.774;111.963;0
+Krajan Rejosari;-8.274;112.599;0
+Rejosarikrajan;-8.280;113.429;0
+Rejoagung;-8.562;114.060;0
+Rejowinangun;-8.048;111.733;0
+Rejosari;-8.072;111.675;0
+#ID;East Nusa Tenggara
+Reo;-8.310;120.489;0
+Rego;-8.427;120.257;0
+Redakodi;-9.454;119.227;0
+Rerawere;-8.579;121.572;0
+Reweng;-8.499;120.644;0
+Rentung;-8.675;120.564;0
+Retenggoma;-8.666;122.068;0
+Rega;-8.768;121.209;0
+Rentung;-8.457;120.550;0
+Retijawa;-9.489;120.102;0
+#ID;Riau
+Rengat;-0.375;102.548;0
+#ID;West Java
+Rengganis;-7.213;107.899;0
+#ID;West Nusa Tenggara
+Rempe;-8.647;116.866;0
+Rempungtimur Utara;-8.612;116.499;0
+#IL;
+Revava;32.119;35.129;32
+#IL;Central District
+Bne Re’em;31.770;34.791;14
+#IL;Haifa
+Rekhasim;32.750;35.101;151
+#IL;Northern District
+Regba;32.977;35.099;11
+Reshafim;32.481;35.476;11
+#IL;Southern District
+Revivim;31.044;34.722;9
+Revadim;31.773;34.817;8
+Revaẖa;31.650;34.733;6
+Retamim;31.055;34.690;5
+#IN;Andhra Pradesh
+Reddivaripalle;13.603;79.047;23
+#IN;Assam
+Rengte;24.481;92.759;106
+Numaligarh Refinery Township;26.589;93.744;23
+#IN;Goa
+Reis Magos;15.508;73.810;81
+#IN;Gujarat
+Reliance Complex;22.344;69.859;128
+#IN;Jammu and Kashmir
+Rehambal;32.898;75.068;74
+#IN;Jharkhand
+Rermā;24.037;84.082;125
+Religāra;23.713;85.361;82
+#IN;Madhya Pradesh
+Rehti;22.738;77.434;116
+#IN;Maharashtra
+Revadanda;18.554;72.926;104
+Rees;18.895;73.200;86
+Red;16.999;74.152;16
+#IN;Odisha
+Rengāli;21.646;84.053;109
+Rengāli;21.254;85.033;63
+#IN;Rajasthan
+Reodhar;24.620;72.526;81
+#IN;Telangana
+Rekurti;18.469;79.112;76
+#IR;Alborz Province
+Reẕāābād-e Şūfīān;35.851;50.667;8
+#IR;Hormozgan
+Reẕvān;27.574;56.075;51
+#IR;Isfahan
+Rehnān;32.683;51.602;491
+Rezveh;32.836;50.570;43
+Reẕvānshahr;32.706;51.104;36
+#IR;Māzandarān
+Reyḩānābād;36.719;53.700;10
+#IR;Qazvin Province
+Reshtaqūn;36.333;50.152;16
+#IR;Razavi Khorasan
+Reẕvān;36.553;59.646;8
+#IR;Tehran
+Reyḩānābād;35.379;51.639;44
+Reyeh;35.484;51.157;15
+Yūsef Reẕā;35.358;51.693;15
+Rey;35.594;51.440;0
+#IR;West Azerbaijan
+Reyḩānābād;37.582;45.117;105
+#IR;Yazd Province
+Reẕvānshahr;32.021;54.197;36
+#IS;East
+Reyðarfjörður;65.032;-14.218;14
+#IT;Calabria
+Rende;39.332;16.180;14
+Redipiano;39.353;16.316;7
+Scaro-Reggio-Scornavacca-Vardano;39.228;16.061;6
+#IT;Campania
+Recale;41.057;14.303;76
+Rettifilo-Vannullo;40.451;15.028;14
+Reino;41.292;14.823;7
+#IT;Emilia-Romagna
+Reggiolo;44.918;10.810;68
+Calderara di Reno;44.563;11.271;63
+Poggio Renatico;44.766;11.487;53
+Renazzo;44.765;11.286;43
+Tresigallo-Final di Rero;44.816;11.895;39
+Corpo Reno;44.756;11.308;15
+Lama di Reno;44.367;11.217;10
+Reno Centese;44.828;11.330;10
+Reda;44.302;11.969;9
+#IT;Friuli Venezia Giulia
+Reana del Rojale;46.143;13.247;47
+Reana del Roiale;46.137;13.223;43
+Remanzacco;46.085;13.324;34
+Sesto al Reghena;45.849;12.813;10
+Redipuglia;45.846;13.486;7
+Repen;45.723;13.791;6
+Resiutta;46.394;13.218;2
+#IT;Lazio
+Regola;41.897;12.468;30
+Regolelli;42.293;12.351;13
+Morro Reatino;42.522;12.834;1
+#IT;Liguria
+Recco;44.362;9.144;97
+Rezzo;44.021;7.872;2
+Rezzoaglio;44.526;9.388;1
+#IT;Lombardy
+Rescaldina;45.620;8.949;142
+Rezzato;45.512;10.317;128
+Garibaldi Repubblica;45.483;9.191;59
+Regoledo;46.133;9.546;46
+Renate;45.724;9.280;42
+Remedello;45.278;10.372;30
+Remedello di Sopra;45.279;10.371;23
+Revere;45.052;11.131;21
+Retorbido;44.950;9.037;14
+Villaggio Residenziale;45.528;9.467;13
+Redavalle;45.038;9.202;10
+Quartiere Repubblica;45.467;8.916;10
+Retegno;45.149;9.699;10
+Cascina Restelli;45.681;8.989;9
+Redondesco;45.166;10.512;8
+Remondò;45.240;8.804;8
+Remedello di Sotto;45.260;10.380;7
+Regona;45.205;9.819;7
+Rea;45.113;9.155;4
+Rezzago;45.867;9.249;3
+Val Rezzo;46.073;9.112;2
+#IT;Piedmont
+Regio Parco;45.098;7.709;91
+Rebaudengo;45.109;7.700;50
+Revigliasco;45.016;7.733;23
+Revello;44.655;7.390;22
+Reano;45.052;7.428;16
+Refrancore;44.936;8.341;9
+Recetto;45.460;8.435;8
+Borgo Revel;45.193;8.022;7
+Revislate;45.693;8.553;6
+Re;46.131;8.546;5
+Revigliasco d'Asti;44.858;8.160;5
+Ceresole Reale;45.432;7.235;0
+#IT;Sicily
+Regalbuto;37.652;14.639;68
+Realmonte;37.308;13.464;34
+Resuttano;37.679;14.029;19
+Reitano;37.972;14.344;5
+#IT;The Marches
+Recanati;43.404;13.554;143
+Porto Recanati;43.433;13.662;103
+Ponte Armellina Zona Residenziale;43.781;12.712;5
+#IT;Trentino-Alto Adige
+Renon;46.542;11.457;70
+Revò;46.392;11.058;11
+Resia;46.828;10.521;7
+Vigo Rendena;46.080;10.721;5
+Villa Rendena;46.063;10.713;4
+#IT;Tuscany
+Reggello;43.680;11.530;37
+#IT;Umbria
+Resina I;43.203;12.426;5
+#IT;Veneto
+Caldogno-Rettorgole-Cresole;45.608;11.503;104
+Recoaro Terme;45.704;11.222;33
+Resana;45.635;11.955;30
+Revine;45.999;12.256;12
+Refrontolo;45.923;12.209;6
+#JP;Hokkaido
+Rebun;42.574;140.601;27
+#KH;Kampong Speu Province
+Reaksmei Sameakki;11.602;104.176;46
+#KH;Mondolkiri
+Ou Reang;12.333;107.170;10
+#KH;Preah Sihanouk
+Ream;10.585;103.647;103
+#KH;Pursat
+Anlong Reab;12.279;103.017;52
+#KH;Siem Reap
+Siem Reab;11.400;104.864;55
+#KY;
+Red Bay Estate;19.287;-81.341;75
+#LC;Micoud
+Mon Repos;13.860;-60.902;12
+#LC;Vieux-Fort
+La Resource;13.745;-60.958;15
+#LU;Diekirch
+Reisdorf;49.869;6.268;5
+#LU;Esch-sur-Alzette
+Reckange-sur-Mess;49.562;6.009;6
+#LU;Mersch
+Reckange;49.750;6.083;10
+#LU;Redange
+Redange-sur-Attert;49.764;5.890;12
+#LU;Remich
+Remich;49.545;6.367;40
+Remerschen;49.489;6.352;8
+#MA;Marrakesh-Safi
+Skhour Rehamna;32.482;-7.915;58
+#MA;Rabat-Salé-Kénitra
+Sidi Redouane;34.687;-5.445;0
+#MA;Souss-Massa
+Reggada;29.580;-9.701;0
+#MC;Municipality of Monaco
+Les Révoires;43.734;7.413;25
+#MD;Chișinău Municipality
+Revaca;46.909;28.942;11
+#MD;Rezina
+Rezina;47.749;28.968;98
+#MK;Sopište
+Patiška Reka;41.800;21.317;6
+#MK;Tetovo
+Golema Rečica;41.988;20.945;30
+#MU;Rivière du Rempart
+Rivière du Rempart;-20.103;57.685;108
+#MX;Aguascalientes
+El Refugio de Peñuelas;21.717;-102.289;16
+El Refugio de Providencia (Providencia);22.347;-102.258;14
+El Refugio de Agua Zarca;22.361;-102.276;9
+Residencial San Nicolás [Baños la Cantera];21.851;-102.356;8
+Francisco Sarabia (La Reforma);21.969;-102.019;6
+El Retoño;21.840;-102.167;6
+El Refugio;22.171;-102.227;6
+#MX;Baja California
+Reacomodo Río Colorado;32.602;-115.526;6
+Represa Aurelio Benansini (Carehey);32.567;-115.099;6
+#MX;Campeche
+Bolonchén de Rejón;20.004;-89.748;40
+Revolución;18.904;-90.732;6
+#MX;Chiapas
+Revolución Mexicana;16.171;-93.075;80
+Monte Redondo;15.651;-92.051;12
+Reforma y Planada;17.387;-92.866;12
+Reforma;15.919;-92.664;11
+Congregación Reforma;14.782;-92.314;11
+Nuevo Resplandor;15.963;-92.301;9
+La Reforma;16.957;-91.901;9
+Santa Cruz la Reforma;17.053;-92.297;9
+Villahermosa (Reymundo Enríquez);16.721;-93.257;9
+El Retiro;15.205;-92.426;8
+Reforma;15.533;-92.122;7
+La Revolución;17.295;-92.522;7
+Xochimilco (Reymundo Enríquez);17.389;-93.304;7
+El Retiro;16.800;-92.458;6
+El Retiro;16.796;-92.362;6
+La Reforma de Ocampo;17.313;-91.695;6
+La Reforma;15.709;-92.207;5
+El Recreo;17.144;-92.385;5
+Nueva Reforma;16.188;-90.586;5
+#MX;Chihuahua
+Colonia Revolución;28.242;-105.444;40
+La Regina;28.414;-105.452;7
+#MX;Coahuila
+El Retiro;25.828;-103.130;18
+El Refugio;25.432;-103.172;9
+Centro de Readaptación Social Piedras Negras;28.773;-100.603;8
+Fraccionamiento Villa Real;28.694;-100.584;8
+#MX;Colima
+Los Reyes (Zorrillos);18.982;-104.063;6
+#MX;Durango
+José Refugio Salcido;23.964;-104.518;13
+Revolución;26.206;-105.084;9
+San Jose de Reyes;24.440;-103.130;9
+El Refugio (El Conejo);23.975;-104.700;7
+Reforma;25.720;-103.375;6
+#MX;Guanajuato
+Santa María del Refugio;20.440;-100.801;30
+El Recuerdo de Ancón (Xoconoxtle de Arriba);20.638;-101.127;24
+Ojo de Agua del Refugio;21.014;-100.317;18
+Ladrilleras del Refugio;21.085;-101.554;16
+El Refugio de los Sauces;21.015;-101.530;14
+Fraccionamiento Paraíso Real;21.113;-101.581;12
+Los Remedios;21.185;-100.199;10
+Catalán del Refugio (Catalanes);21.324;-100.737;10
+La Reserva;21.079;-101.746;9
+Puerta de la Reserva;20.645;-101.694;9
+El Refugio;20.963;-101.897;8
+La Estancia del Refugio;20.296;-101.932;8
+El Resplandor;21.002;-101.605;7
+Jaral del Refugio;20.115;-100.723;7
+La Esperanza del Refugio;21.012;-101.521;7
+Ojo de Agua de los Reyes;21.189;-101.622;6
+Real de la Joya;21.152;-101.759;6
+Rinconcillo (Rinconcillo de los Remedios);20.789;-100.804;6
+El Nuevo Refugio;20.898;-101.396;6
+La Redonda;21.082;-100.317;5
+Soledad de Reynoso;20.907;-101.412;5
+La Reforma;21.053;-100.391;5
+Gaytán del Refugio;20.148;-100.667;5
+#MX;Guerrero
+Amuco de la Reforma;18.294;-100.640;27
+Colonia Renacimiento;16.763;-98.182;13
+El Refugio;17.038;-99.201;12
+Colonia Nueva Revolución;16.898;-99.806;10
+Los Reyes (Las Chiveras);17.640;-101.491;10
+Joya Real;17.083;-98.387;7
+El Remance;18.178;-100.333;7
+Reforma de Lázaro Cárdenas (El Aterrizaje);18.293;-100.286;6
+El Reparo;18.120;-100.506;5
+Colonia la Reforma;17.424;-98.718;5
+#MX;Hidalgo
+Los Reyes;20.155;-98.164;39
+El Refugio;20.004;-99.188;18
+La Reforma;21.074;-98.870;12
+Residencial Arboledas;20.064;-99.302;11
+San Miguel Regla;20.219;-98.560;9
+Paseo de las Reynas;20.086;-98.710;9
+San Antonio Farías (Colonia Camino Real);20.089;-98.394;8
+San Guillermo la Reforma;20.120;-98.699;8
+Los Remedios;20.539;-99.204;8
+San Miguel del Resgate;20.228;-98.176;7
+Xiteje de la Reforma;20.143;-99.485;7
+Real de Oriente;20.106;-98.725;5
+#MX;Jalisco
+Real del Valle (El Paraíso) [Fraccionamiento];20.546;-103.370;139
+Centro de Readaptación Social;20.554;-103.194;131
+La Resolana;19.604;-104.434;112
+El Refugio;20.672;-103.738;63
+El Refugio;20.727;-102.898;24
+Belén del Refugio;21.530;-102.436;24
+Campo Real;20.787;-103.443;20
+San José de los Reynoso;21.073;-102.285;12
+Nuevo Refugio de Afuera (Nuevo Refugio);20.549;-102.707;10
+San Gaspar de los Reyes;21.290;-102.503;9
+El Refugio;20.527;-103.289;9
+Residencias el Prado (Jardines del Prado);20.685;-103.219;8
+El Refugio (El Maguey);21.428;-101.795;7
+Rancho Viejo del Refugio;20.451;-102.639;7
+El Paso Real;19.605;-103.959;6
+Sendero Real;20.528;-103.352;6
+Santa Rosa (Real Tulipanes) [Fraccionamiento];20.573;-103.376;6
+El Rebalsito de Apazulco;19.306;-104.887;6
+#MX;Michoacán
+Cojumatlán de Régules;20.118;-102.851;68
+Real Hacienda (Metrópolis);19.751;-101.197;39
+Fraccionamiento Ex-Hacienda el Refugio;19.951;-102.256;26
+Los Remedios;19.977;-102.679;19
+Atacheo de Regalado;20.062;-102.187;14
+Teremendo de los Reyes;19.785;-101.480;14
+San José del Reparo;20.208;-101.520;9
+Estación Jácuaro (Colonia la Reunión);19.596;-101.291;8
+El Recreo;19.109;-102.416;8
+Los Remedios;19.801;-100.195;8
+Los Reyes;20.218;-101.420;8
+El Refugio;20.279;-102.233;7
+Héroes de la Revolución;20.181;-101.706;7
+El Fresno de la Reforma;19.958;-101.764;6
+J. Trinidad Regalado (La Colonia);20.029;-101.749;6
+El Refugio;19.471;-101.491;6
+David Franco Reyes;19.756;-101.725;5
+Los Reyes;19.758;-100.258;5
+#MX;Morelos
+Ninguno [Centro de Readaptación Social de Atlacholoaya];18.758;-99.229;25
+Reforma;18.782;-98.934;7
+#MX;México
+Los Reyes;19.681;-99.761;40
+Fraccionamiento Real de San Pablo;19.389;-99.649;30
+San Isidro (El Reservado);19.307;-99.779;21
+Colonia el Refugio;19.227;-99.694;18
+Laguna de Tabernillas (El Resbaloso);19.461;-99.878;16
+San Pablo de los Remedios;19.641;-99.838;16
+La Magdalena de los Reyes (La Magdalena);19.190;-99.410;14
+Colonia Reforma Tlalmimilolpan;19.388;-99.489;14
+Calle Real;19.490;-99.610;14
+Colonia los Remedios;19.734;-98.791;12
+Los Reyes Acatlixhuayan;19.209;-98.883;11
+El Recodo de San José Axalco;19.203;-98.903;10
+San Antonio de los Remedios;19.638;-99.867;9
+San Pedro Arriba 4ta. Sección (Cinco Reales);19.487;-99.567;9
+Reforma Agraria (El Pedregal);18.995;-99.437;8
+Guadalupe Relinas;19.875;-98.777;7
+Recibitas (El Remolino);19.234;-99.759;6
+El Refugio;18.830;-99.715;6
+#MX;Nayarit
+El Refugio;21.416;-104.775;9
+Francisco Villa (El Retiro);22.221;-105.329;9
+Presidio de los Reyes;22.038;-104.927;8
+El Recodo;22.522;-105.343;8
+El Resbalón;22.395;-105.301;7
+Paso Real del Bejuco;22.020;-105.187;6
+Reforma Agraria;21.662;-105.196;6
+#MX;Nuevo León
+Real del Sol;25.938;-100.181;60
+Alianza Real;25.851;-100.383;40
+#MX;Oaxaca
+Santos Reyes Nopala;16.107;-97.144;52
+Reyes Mantecón;16.907;-96.727;40
+Reforma de Pineda;16.401;-94.458;27
+Santos Reyes Pápalo;17.805;-96.861;22
+Reyes Etla;17.202;-96.818;20
+Fraccionamiento Real del Valle;16.933;-96.768;18
+La Reforma;16.624;-97.845;14
+Santos Reyes Tepejillo;17.438;-97.938;11
+La Reforma;18.304;-96.316;11
+Paso Real de Sarabia;17.074;-95.047;10
+La Reforma;17.948;-96.071;10
+Santos Reyes Zochiquilazola;17.266;-98.184;9
+San Miguel Reyes;16.921;-97.893;8
+Reyes;15.817;-96.487;7
+La Reforma San Mateo;18.132;-96.870;7
+La Reforma;15.987;-96.982;7
+Santos Reyes Yucuna;17.777;-98.001;6
+Xambao (Colonia Revolución);16.966;-95.993;6
+Guadalupe del Recreo;17.800;-98.333;6
+La Reforma;18.301;-96.333;6
+Paso de la Reina;16.251;-97.596;5
+San Miguel Reagui;17.460;-96.231;5
+La Reforma;16.239;-96.401;5
+Fraccionamiento Real Santa María;17.118;-96.793;5
+#MX;Puebla
+La Resurrección;19.103;-98.130;91
+Los Reyes Tlanechicolpan;19.032;-98.353;17
+Tepetitán Reyeshogpan de Hidalgo;20.084;-97.494;13
+Rincón de los Reyes;19.194;-97.161;11
+Xixingo de los Reyes;17.894;-98.406;10
+Los Reyes Teolco;18.739;-98.695;9
+Resurgimiento Atotonilco;18.952;-98.206;8
+Santa Catarina los Reyes;18.882;-97.436;7
+Reyes de Vallarta;20.107;-97.532;6
+Palma Real de Adentro;20.798;-97.729;6
+Los Reyes de Ocampo;19.051;-97.839;6
+San Isidro Reynosa;19.258;-97.069;6
+#MX;Querétaro
+Vista Real y Country Club;20.522;-100.403;8
+Fraccionamiento del Parque Residencial;20.584;-100.337;5
+#MX;Quintana Roo
+Reforma;18.814;-88.572;10
+#MX;San Luis Potosí
+Villa de Reyes;21.803;-100.934;104
+Real de Catorce;23.690;-100.887;14
+La Reforma;21.999;-100.095;13
+Norias del Refugio;23.013;-100.472;11
+Ejido la Reforma;22.017;-98.465;9
+Reforma;22.756;-101.646;9
+Los Retes;22.250;-101.064;6
+La Redonda;22.442;-100.650;5
+#MX;Sinaloa
+La Reforma;25.082;-108.056;67
+Recoveco;24.995;-107.728;16
+Buen Retiro (El Retiro);25.462;-108.478;14
+El Refugio;25.996;-109.300;11
+Lo de Reyes;24.760;-107.772;10
+El Pueblito (El Realito);25.839;-108.142;7
+Revolución Mexicana;26.311;-108.943;7
+El Recodo;23.407;-106.213;6
+El Recreo;23.446;-106.533;6
+#MX;Sonora
+Centro de Readaptación Social Nuevo;31.184;-110.968;22
+El Diamante (La Retranca);30.846;-112.640;14
+El Recodo;27.077;-109.528;10
+Loma del Refugio;27.122;-109.459;10
+#MX;Tabasco
+Reforma;18.214;-93.342;23
+El Recreo;18.281;-93.093;11
+Redención del Campesino;17.328;-91.284;9
+Paso Real de la Victoria;18.137;-92.875;7
+Lázaro Cárdenas 2da. Sección (El Retiro);18.323;-93.474;7
+#MX;Tamaulipas
+El Realito;25.665;-97.876;32
+Lomas del Real;22.521;-97.900;13
+Nuevo Cereso Regional de Altamira;22.461;-98.008;12
+El Ranchito y Refugio;25.841;-97.355;10
+#MX;Tlaxcala
+Los Reyes Quiahuixtlan;19.340;-98.252;23
+#MX;Veracruz
+Amatlán de los Reyes;18.847;-96.916;91
+Ixhuacán de los Reyes;19.355;-97.118;26
+Centro de Readaptación Social;19.625;-97.220;24
+Colonia el Renacimiento;19.219;-96.216;21
+Centro de Readaptación Social;18.137;-94.519;17
+San Juan de los Reyes (Luis Valenzuela);18.518;-95.449;16
+Residencial las Olas;18.119;-94.566;14
+La Reforma;19.596;-96.633;14
+Residencial Tajín;20.598;-97.417;13
+El Remolino;20.389;-97.212;12
+Centro de Readaptación Social;18.838;-96.939;10
+Nuevo Renacimiento 2000;20.436;-97.071;10
+La Redonda;18.327;-95.297;10
+Los Reyes;18.671;-97.043;10
+Poza Azul de los Reyes;20.620;-97.686;10
+Paso Real;22.061;-98.174;9
+Real del Oro;19.424;-96.409;8
+Remojadas;19.080;-96.389;8
+Paso Real;21.803;-98.105;8
+La Reforma;21.420;-97.539;8
+Reforma Escolín;20.487;-97.386;8
+Revolución;18.888;-97.091;8
+Reventadero;22.117;-98.201;7
+La Reforma;20.866;-97.656;7
+Kilómetro Treinta y Tres (Paso Real);20.903;-97.594;7
+La Reforma (Kilómetro 9);19.887;-96.809;6
+Palma Real;20.806;-98.135;6
+La Reforma;20.816;-98.146;6
+El Remolino;18.296;-95.263;6
+La Reforma;19.326;-96.938;6
+El Remanso;21.302;-98.352;6
+Residencial Cecadys;18.911;-96.959;6
+Reyixtla;20.876;-98.054;5
+La Reforma;20.075;-97.116;5
+La Reforma;20.129;-96.927;5
+El Salto de la Reforma;20.791;-97.375;5
+Paso Real;19.183;-96.362;5
+#MX;Yucatán
+Tekik de Regil;20.817;-89.561;19
+#MX;Zacatecas
+El Refugio;22.370;-101.761;17
+El Remolino;21.364;-103.125;8
+El Refugio;22.615;-102.327;8
+Colonia Lomas del Refugio;21.363;-102.827;6
+#MY;Johor
+Rengit;1.681;103.148;120
+#MY;Kedah
+Kampung Relau;5.231;100.556;24
+#MY;Melaka
+Rembia;2.328;102.210;62
+#MY;Pahang
+Kemajuan Tanah Rentam;3.268;102.623;51
+#MY;Perak
+Redang Panjang;5.117;100.783;24
+#NC;South Province
+Receiving;-22.292;166.443;26
+#NI;Boaco Department
+San José de los Remates;12.598;-85.762;21
+#NI;Chinandega Department
+El Realejo;12.543;-87.165;62
+#NI;León Department
+Nuevo Renacer;12.482;-86.478;10
+#NL;Friesland
+Reduzum;53.118;5.788;11
+#NL;Gelderland
+Renkum;51.977;5.733;94
+#NL;Groningen
+Reitdiep;53.243;6.520;26
+#NL;Limburg
+Reuver;51.284;6.078;61
+Reijmerstok;50.799;5.838;5
+#NL;North Brabant
+Reusel;51.362;5.165;71
+De Reit;51.560;5.049;61
+Reek;51.746;5.682;15
+#NL;North Holland
+Rembrantplein en omgeving;52.366;4.896;9
+#NL;South Holland
+Reeuwijk;52.047;4.725;128
+#NL;Utrecht
+Renswoude;52.073;5.540;34
+#NL;Zeeland
+Renesse;51.733;3.775;11
+#NO;Innlandet
+Rena;61.132;11.372;22
+Reinsvoll;60.680;10.622;11
+#NO;Møre og Romsdal
+Rensvik;63.098;7.820;21
+#NO;Nordland
+Reine;67.932;13.090;3
+#NO;Vestfold
+Revetal;59.372;10.263;0
+#NZ;Auckland
+Red Hill;-37.058;174.970;26
+#NZ;Bay of Plenty
+Reporoa;-38.436;176.341;6
+#NZ;Canterbury
+Redwood;-43.468;172.610;85
+Redcliffs;-43.562;172.737;22
+#NZ;Marlborough
+Redwoodtown;-41.528;173.950;112
+Renwick;-41.500;173.833;26
+#NZ;West Coast
+Reefton;-42.117;171.867;9
+#PA;Chiriquí Province
+Remedios;8.225;-81.829;8
+#PA;Coclé
+Buen Retiro;8.418;-80.235;6
+El Retiro;8.477;-80.157;4
+#PA;Darién
+El Real de Santa María;8.108;-77.734;8
+#PA;Veraguas Province
+Los Remedios;8.143;-81.024;5
+#PE;Ancash
+Recuay;-9.722;-77.456;0
+#PE;Cuzco Department
+Tambo Real;-13.477;-72.239;5
+#PE;Lambayeque
+Reque;-6.866;-79.818;98
+Nuevo Reque;-6.880;-79.815;8
+#PE;Loreto
+Requena;-5.061;-73.850;253
+San Regis;-4.511;-73.904;9
+Remanso;-2.408;-71.177;0
+#PE;San Martín Department
+Pinto Recodo;-6.379;-76.604;11
+#PE;Ucayali
+Nueva Requena;-8.311;-74.862;0
+#PH;Bicol Region
+Recodo;11.949;123.737;22
+#PH;Cagayan Valley
+Reina Mercedes;16.985;121.827;62
+#PH;Calabarzon
+Real;14.664;121.604;92
+#PH;Central Luzon
+Doña Remedios Trinidad;15.000;121.083;35
+#PH;Central Visayas
+San Remigio;11.081;123.938;38
+#PH;Davao Region
+San Remigio;6.923;125.776;21
+#PH;Ilocos
+Real;15.809;120.345;23
+#PH;Northern Mindanao
+Rebe;7.908;123.816;44
+#PH;Western Visayas
+Hacienda Refugio;10.522;123.445;23
+San Remigio;10.833;122.088;0
+#PL;Lesser Poland
+Regulice;50.083;19.528;19
+#PL;Lower Silesia
+Rejon placu Świętego Macieja;51.121;17.038;441
+Rejon placu Grunwaldzkiego;51.117;17.061;270
+Rejon ulicy Traugutta;51.102;17.048;206
+Rejon ulicy Mieleckiej;51.091;17.002;68
+Rejon ulicy Klęczkowskiej;51.130;17.034;62
+Rejon alei Kromera;51.134;17.071;44
+Osobowice-Rędzin;51.167;16.983;30
+Rejon ulicy Borowskiej-Południe;51.077;17.026;27
+Rejon ulicy Saperów;51.086;17.000;14
+#PL;Lublin
+Rejowiec Fabryczny;51.114;23.247;45
+Rejowiec;51.091;23.282;21
+#PL;Mazovia
+Wola Rębkowska;51.902;21.558;14
+Michałów-Reginów;52.417;20.966;13
+Reguły;52.176;20.864;10
+Rębków;51.876;21.554;9
+Repki;52.386;22.391;8
+Regimin;52.942;20.553;5
+#PL;Opole Voivodeship
+Reńska Wieś;50.316;18.126;18
+#PL;Pomerania
+Rekowo Dolne;54.631;18.363;15
+Rewa;54.633;18.509;9
+#PL;Silesia
+Rędziny;50.859;19.216;48
+#PL;Warmia-Masuria
+Reszel;54.050;21.146;52
+#PL;West Pomerania
+Resko;53.773;15.406;44
+Recz;53.260;15.547;30
+Rewal;54.081;15.015;10
+#PL;Łódź Voivodeship
+Lipce Reymontowskie;51.899;19.942;12
+Ręczno;51.190;19.854;7
+Regnów;51.748;20.387;3
+#PR;Cabo Rojo
+Puerto Real;18.075;-67.187;62
+#PT;Aveiro
+Nogueira da Regedoura;41.005;-8.592;53
+#PT;Azores
+Relva;37.753;-25.718;30
+#PT;Braga
+Real;41.558;-8.443;117
+Refojos de Basto;41.513;-7.995;50
+Rendufe;41.629;-8.409;11
+#PT;Faro
+Vila Real de Santo António;37.195;-7.418;116
+#PT;Leiria
+Monte Real;39.852;-8.863;58
+Monte Redondo;39.899;-8.832;45
+Reixida;39.683;-8.779;7
+Reguengo do Fetal;39.641;-8.764;6
+#PT;Lisbon
+Principe Real;38.718;-9.152;97
+Restelo;38.700;-9.214;73
+#PT;Portalegre
+Reguengo;39.298;-7.392;0
+#PT;Porto
+Rebordosa;41.224;-8.407;115
+Recarei;41.154;-8.412;49
+Rebordões;41.355;-8.424;34
+#PT;Vila Real
+Peso da Régua;41.163;-7.789;50
+#PT;Viseu
+Resende;41.106;-7.966;32
+#PT;Évora
+Reguengos de Monsaraz;38.425;-7.535;72
+Redondo;38.649;-7.547;58
+#PY;Caaguazú Department
+Repatriación;-25.535;-55.992;71
+#RO;Arges
+Recea;44.533;25.017;32
+Retevoiești;45.140;24.838;19
+#RO;Bacău County
+Recea;46.391;27.055;6
+#RO;Bihor County
+Remetea;46.733;22.350;31
+#RO;Bistrița-Năsăud County
+Rebrişoara;47.283;24.450;46
+Rebra;47.317;24.500;30
+Reteag;47.196;24.019;28
+Liviu Rebreanu;47.267;24.433;7
+#RO;Botoșani County
+Rediu;48.231;26.778;11
+Rediu;47.541;27.241;6
+#RO;Brașov County
+Recea;45.713;24.932;32
+Colonia Reconstrucția;45.827;25.571;7
+#RO;Cluj County
+Recea Cristur;47.067;23.533;17
+Rediu;46.682;23.693;8
+Muntele Rece;46.645;23.285;6
+#RO;Covasna County
+Reci;45.850;25.933;22
+#RO;Dolj
+Izvorul Rece;44.356;23.753;6
+#RO;Galați County
+Rediu;45.717;27.833;39
+#RO;Giurgiu County
+Remuș;43.943;25.980;20
+#RO;Harghita County
+Remetea;46.783;25.450;62
+Valea Rece;46.621;25.958;22
+#RO;Ialomița County
+Reviga;44.717;27.100;33
+#RO;Iași County
+Rediu;47.217;27.500;65
+Rediu;47.240;26.864;14
+#RO;Maramureş
+Recea;47.633;23.517;54
+Repedea;47.833;24.400;47
+Remeţi;47.983;23.633;30
+Remetea Chioarului;47.533;23.550;30
+Remeți pe Someș;47.482;23.340;7
+#RO;Mehedinți County
+Recea;44.319;22.917;10
+#RO;Mureș County
+Reghin-Sat;46.783;24.717;355
+Remetea;46.574;24.514;42
+Reghin;46.774;24.702;0
+#RO;Neamț County
+Rediu;46.756;26.563;52
+Rediu;47.010;27.005;9
+Recea;46.850;26.955;7
+#RO;Olt
+Redea;44.050;24.300;32
+Reșca;44.173;24.392;9
+Redișoara;44.042;24.347;7
+#RO;Satu Mare County
+Remetea Oașului;47.876;23.318;7
+#RO;Sibiu County
+Retiș;46.043;24.851;6
+#RO;Sălaj County
+Recea;47.196;22.946;7
+#RO;Timiș County
+Recaş;45.799;21.501;85
+Remetea Mare;45.779;21.376;35
+#RO;Tulcea County
+Revărsarea;45.276;28.394;6
+#RO;Vaslui County
+Rebricea;46.867;27.550;36
+Rediu;46.634;27.694;11
+Rediu Galian;46.886;27.732;7
+#RO;Vrancea
+Reghiu;45.783;26.833;27
+Diocheți-Rediu;45.931;27.139;7
+#RO;Vâlcea County
+Izvoru Rece;45.167;23.901;8
+#RS;Central Serbia
+Rekovac;43.863;21.093;0
+#RU;Altai Krai
+Rebrikha;53.079;82.339;89
+#RU;Buryatiya Republic
+Rechka-Vydrino;51.487;104.848;52
+#RU;Irkutsk Oblast
+Bol’shaya Rechka;51.954;104.734;26
+#RU;Kabardino-Balkariya Republic
+Belaya Rechka;43.438;43.535;34
+#RU;Leningradskaya Oblast'
+Chernaya Rechka;59.986;30.303;564
+#RU;Moscow Oblast
+Rechitsy;55.598;38.471;34
+Reshetnikovo;56.450;36.567;32
+#RU;Murmansk
+Revda;67.937;34.561;98
+#RU;Nizhny Novgorod Oblast
+Reshetikha;56.216;43.288;67
+#RU;Primorye
+Rettikhovka;44.170;132.770;27
+#RU;Rostov
+Remontnoye;46.561;43.649;74
+#RU;Saratov Oblast
+Repnoye;51.592;43.186;31
+Rekord;50.962;46.662;7
+#RU;St. Petersburg
+Repino;60.172;29.869;25
+#RU;Sverdlovsk Oblast
+Shirokaya Rechka;56.799;60.485;11
+#RU;Tula Oblast
+Revyakino;54.365;37.662;32
+#RU;Tver Oblast
+Redkino;56.648;36.297;115
+#RU;Vladimir Oblast
+Belaya Rechka;56.285;39.407;26
+#RU;Voronezh Oblast
+Rep’yëvka;51.083;38.643;0
+#SE;Jönköping
+Reftele;57.175;13.595;13
+#SE;Stockholm
+Resarö;59.429;18.334;32
+#SE;Östergötland
+Rejmyre;58.833;15.917;9
+#SG;
+Nature Reserve;1.373;103.776;40
+#SI;Municipality of Laško
+Spodnja Rečica;46.164;15.215;6
+#SI;Municipality of Renče–Vogrsko
+Renče;45.890;13.669;19
+#SI;Municipality of Rečica ob Savinji
+Rečica ob Savinji;46.317;14.917;5
+#SI;Municipality of Turnišče
+Renkovci;46.637;16.303;6
+#SI;Škofja Loka
+Reteče;46.160;14.367;6
+#SK;Banská Bystrica Region
+Revúca;48.683;20.117;110
+#SK;Bratislava Region
+Reca;48.231;17.454;17
+#SK;Košice Region
+Blatné Remety;48.708;22.104;7
+Remetské Hámre;48.850;22.184;6
+Veľké Revištia;48.733;22.100;5
+#TH;Nakhon Phanom
+Renu Nakhon;17.052;104.677;0
+#TN;Mahdia Governorate
+Rejiche;35.467;11.038;114
+#TN;Sidi Bouzid Governorate
+Er Regueb;34.859;9.787;114
+#TN;Tataouine
+Remada;32.317;10.396;63
+#TR;Adıyaman Province
+Rezip;37.874;38.280;5
+#TR;Afyonkarahisar Province
+Reşadiye;38.422;30.168;10
+#TR;Erzincan
+Refahiye;39.893;38.766;56
+#TR;Konya
+Reis;38.271;31.571;0
+#TR;Mersin
+Resulköy;36.880;34.593;9
+#TR;Tokat Province
+Reşadiye;40.392;37.337;0
+#UA;Cherkasy
+Revbyntsi;49.581;32.386;6
+#UA;Chernivtsi
+Repuzhyntsi;48.656;25.791;16
+Revne;48.335;25.796;11
+Revakivtsi;48.372;25.684;8
+Revkivtsi;48.282;26.207;6
+#UA;Ivano-Frankivsk
+Rechka;48.280;24.933;21
+#UA;Kyiv City
+Darnytsya Car Repair Plant Microdistrict;50.450;30.676;176
+Rembaza;50.420;30.696;69
+#UA;Kyiv Oblast
+Revne;50.288;30.835;15
+#UA;Lviv
+Remeniv;49.952;24.209;30
+#UA;Poltava
+Reshetylivka;49.563;34.079;92
+Revivka;49.089;33.388;37
+#UA;Zakarpattia
+Tur'i Remety;48.715;22.591;33
+Repynne;48.581;23.444;11
+Nyzhni Remety;48.257;22.827;9
+#US;Alabama
+Red Bay;34.440;-88.141;31
+Redstone Arsenal;34.684;-86.648;19
+Reform;33.378;-88.015;16
+Rehobeth;31.123;-85.453;14
+Reeltown;32.604;-85.805;8
+Reece City;34.072;-86.033;6
+#US;Arkansas
+Rector;36.263;-90.293;18
+Redfield;34.445;-92.183;15
+#US;California
+Reseda;34.201;-118.536;650
+El Camino Real;33.697;-117.777;160
+Red Bluff;40.178;-122.236;141
+Redwood Shores;37.532;-122.248;105
+Redwood Valley;39.265;-123.204;17
+Rancho Tehama Reserve;40.016;-122.401;15
+Red Corral;38.412;-120.606;14
+Redway;40.120;-123.823;12
+University Research Park;33.643;-117.856;10
+Rough and Ready;39.230;-121.136;10
+Point Reyes Station;38.069;-122.807;8
+#US;Colorado
+Redlands;39.079;-108.636;87
+#US;Delaware
+Rehoboth Beach;38.721;-75.076;15
+#US;District of Columbia
+The Parks At Walter Reed;38.974;-77.030;83
+Georgia Avenue / Walter Reed;38.983;-77.026;80
+#US;Florida
+Lely Resort;26.081;-81.698;46
+Redington Shores;27.826;-82.829;22
+Redington Beach;27.809;-82.811;15
+North Redington Beach;27.816;-82.821;15
+Reddick;29.367;-82.197;5
+#US;Georgia
+Reidsville;32.087;-82.118;26
+Reed Creek;34.446;-82.925;26
+Reynoldstown;33.752;-84.354;17
+Remerton;30.844;-83.310;11
+Reynolds;32.560;-84.096;10
+Resaca;34.580;-84.943;8
+#US;Illinois
+Red Bud;38.212;-89.994;36
+Reynolds;41.330;-90.670;5
+#US;Indiana
+Rensselaer;40.937;-87.151;59
+Redkey;40.349;-85.150;13
+Remington;40.761;-87.151;12
+Reynolds;40.749;-86.872;5
+#US;Iowa
+Red Oak;41.010;-95.226;55
+Reinbeck;42.324;-92.599;16
+Remsen;42.815;-95.973;16
+Redfield;41.589;-94.196;9
+Readlyn;42.702;-92.225;8
+#US;Kentucky
+Reidland;37.018;-88.531;45
+Saint Regis Park;38.227;-85.617;15
+#US;Louisiana
+Reserve;30.054;-90.552;98
+Red Chute;32.556;-93.613;63
+Reddell;30.674;-92.426;7
+#US;Maine
+Readfield;44.388;-69.967;25
+#US;Maryland
+Redland;39.145;-77.144;172
+Reservoir Hill;39.314;-76.633;53
+Remington;39.320;-76.623;27
+Reisterstown Station;39.353;-76.703;18
+#US;Massachusetts
+North Reading;42.575;-71.079;141
+Rehoboth;41.840;-71.249;115
+Reservoir;42.335;-71.148;59
+Readville;42.240;-71.137;50
+#US;Michigan
+Reed City;43.875;-85.510;24
+Reese;43.451;-83.696;14
+Reading;41.839;-84.748;11
+Republic;46.407;-87.976;6
+#US;Minnesota
+Redwood Falls;44.539;-95.117;51
+Red Lake;47.876;-95.017;17
+Red Lake Falls;47.882;-96.274;14
+Redby;47.879;-94.913;13
+Renville;44.789;-95.212;12
+#US;Mississippi
+Tunica Resorts;34.836;-90.347;19
+Renova;33.779;-90.721;7
+Redwater;32.767;-89.537;6
+#US;Missouri
+Reeds Spring;36.750;-93.378;9
+#US;Montana
+Red Lodge;45.186;-109.247;22
+#US;Nebraska
+Red Cloud;40.089;-98.519;10
+#US;New Jersey
+Red Bank;40.347;-74.064;122
+Port Reading;40.565;-74.260;37
+Port Republic;39.521;-74.486;11
+#US;New Mexico
+Reserve;33.713;-108.758;3
+#US;New York
+Rego Park;40.726;-73.853;439
+Rensselaer;42.643;-73.743;94
+Red Oaks Mill;41.656;-73.875;36
+Remsenburg-Speonk;40.826;-72.697;26
+Red Hook;41.995;-73.875;20
+Redwood;44.301;-75.801;6
+Redfield;43.533;-75.822;6
+Red Creek;43.247;-76.724;5
+#US;North Carolina
+Reidsville;36.355;-79.664;141
+Red Springs;34.815;-79.183;34
+Red Oak;36.038;-77.906;34
+Red Cross;35.267;-80.356;7
+#US;North Dakota
+Reiles Acres;46.923;-96.865;5
+#US;Ohio
+Reading;39.224;-84.442;103
+Mount Repose;39.201;-84.224;47
+Reminderville;41.346;-81.395;40
+Fort Recovery;40.413;-84.776;14
+Reno;39.373;-81.396;13
+Republic;41.122;-83.016;5
+#US;Oklahoma
+Remy;35.462;-94.508;6
+Red Oak;34.951;-95.080;5
+#US;Oregon
+Reedsport;43.702;-124.097;41
+Redwood;42.422;-123.387;26
+#US;Pennsylvania
+Red Lion;39.901;-76.606;63
+Red Lion;40.481;-75.616;61
+West Reading;40.334;-75.947;42
+Reiffton;40.320;-75.874;42
+Reamstown;40.211;-76.123;34
+Reynoldsville;41.097;-78.889;27
+Red Hill;40.373;-75.481;24
+Reynolds Heights;41.345;-80.394;21
+Reinholds;40.267;-76.115;18
+Renovo;41.326;-77.751;12
+Rennerdale;40.398;-80.141;12
+Republic;39.963;-79.877;11
+Reedsville;40.664;-77.596;6
+Renningers;40.650;-76.148;6
+Revloc;40.492;-78.764;6
+Reservoir;40.407;-78.380;0
+#US;South Carolina
+Red Hill;34.000;-79.258;132
+Red Hill;33.821;-79.019;132
+Red Bank;33.932;-81.238;96
+Travelers Rest;34.968;-82.443;50
+Reidville;34.863;-82.114;6
+#US;South Dakota
+Redfield;44.876;-98.519;24
+#US;Tennessee
+Red Bank;35.112;-85.294;118
+Red Boiling Springs;36.533;-85.850;11
+#US;Texas
+Rendon;32.576;-97.241;126
+Red Oak;32.518;-96.804;120
+Redwood;29.810;-97.911;43
+Morgans Point Resort;31.148;-97.463;42
+Reno;33.663;-95.462;33
+Refugio;28.305;-97.275;29
+Reno;32.944;-97.577;27
+Redwater;33.358;-94.254;11
+Redland;31.404;-94.721;10
+Red Lick;33.465;-94.171;10
+Reid Hope King;25.922;-97.414;8
+Reid Hope King Colonia;25.919;-97.414;8
+#US;Utah
+Redmond;39.006;-111.862;7
+#US;Virginia
+Rural Retreat;36.894;-81.276;15
+Remington;38.534;-77.808;6
+Shenandoah Retreat;39.134;-77.865;5
+#US;Washington
+East Renton Highlands;47.485;-122.112;111
+Republic;48.648;-118.738;11
+Reardan;47.670;-117.878;6
+#US;West Virginia
+Reedsville;39.511;-79.798;6
+Red Jacket;37.648;-82.140;6
+#US;Wisconsin
+Reedsburg;43.532;-90.003;95
+Redgranite;44.042;-89.098;21
+Reedsville;44.154;-87.957;12
+Reeseville;43.305;-88.845;7
+#US;Wyoming
+Reliance;41.669;-109.197;7
+#UY;Durazno Department
+Carlos Reyles;-33.057;-56.477;10
+#VC;Saint Andrew Parish
+Redemption;13.164;-61.229;19
+#VE;Barinas
+El Real;8.435;-69.996;0
+El Regalo;8.435;-69.177;0
+#ZA;Free State
+Reddersburg;-29.653;26.168;59
+#ZA;Gauteng
+Rethabiseng;-25.723;28.717;131
+#ZA;Mpumalanga
+Pilgrim’s Rest;-24.905;30.753;21
+Relani;-24.775;31.060;20
+Sabi-Sand Game Reserve;-24.799;31.499;12
+
+resue l hayme;Ras Al Khaimah;AE
+resu l hayme;Ras Al Khaimah;AE
+revan;Yerevan;AM
+resistancia;Resistencia;AR
+resistenseje;Resistencia;AR
+resistensia;Resistencia;AR
+resistensija;Resistencia;AR
+resistentia;Resistencia;AR
+re si s ten seiy;Resistencia;AR
+rejistenasiya;Resistencia;AR
+rejistensiya;Resistencia;AR
+reshisutenshia;Resistencia;AR
+resisitenisiya;Resistencia;AR
+recifo;Recife;BR
+rehsifi;Recife;BR
+resife;Recife;BR
+resifi;Recife;BR
+re sifi;Recife;BR
+recihpi;Recife;BR
+reshife;Recife;BR
+resiphe;Recife;BR
+resipi;Recife;BR
+reboucas;Sumaré;BR
+regiao de campinas;Campinas;BR
+re bo a tao;Jaboatão dos Guararapes;BR
+redzaina;Regina;CA
+redzajna;Regina;CA
+redzhajna;Regina;CA
+regino;Regina;CA
+rehdzhajna;Regina;CA
+rejayna;Regina;CA
+rejina;Regina;CA
+rengina;Regina;CA
+rejaina;Regina;CA
+repartimiento mantilla;Mantilla;CU
+reval;Tallinn;EE
+revel;Tallinn;EE
+resid;Rosetta;EG
+rehn;Rennes;FR
+renas;Rennes;FR
+renes;Rennes;FR
+renn;Rennes;FR
+ren nu;Rennes;FR
+reni;Rennes;FR
+reding;Reading;GB
+resuta;Leicester;GB
+reva;Rewa;IN
+remadi;Ramadi;IQ
+reshh;Rasht;IR
+resht;Rasht;IR
+rest;Rasht;IR
+reza iyeh;Orūmīyeh;IR
+rezaeyeh;Orūmīyeh;IR
+rezaiyye;Orūmīyeh;IR
+re na ya;Genoa;IT
+ren chuan guang yu shi;Incheon;KR
+reiga;Riga;LV
+reinosa;Reynosa;MX
+rejnosa;Reynosa;MX
+reon;León de los Aldama;MX
+regio de callao;Callao;PE
+resania;Ryazan’;RU
+reqa;Ar Raqqah;SY
+rekishinton;Lexington;US
+rele;Raleigh;US
+reli;Raleigh;US
+rehno;Reno;US
+restenberha;Rustenburg;ZA
+rendburg;Randburg;ZA
+rendabarga;Randburg;ZA
+rentpark;Randburg;ZA

@@ -1,0 +1,5 @@
+#PL;Subcarpathia
+Cmolas;50.295;21.744;40
+#PL;Świętokrzyskie
+Ćmielów;50.890;21.514;32
+

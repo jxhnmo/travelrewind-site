@@ -1,0 +1,102 @@
+#AT;Lower Austria
+Sankt Aegyd am Neuwalde;47.854;15.570;12
+#AT;Upper Austria
+Sankt Aegidi;48.479;13.737;3
+#CH;Basel-Landschaft
+Aesch;47.471;7.597;101
+#CH;Bern
+Aeschi b. Spiez;46.658;7.697;20
+#CH;Lucerne
+Aesch;47.256;8.241;9
+#CH;Solothurn
+Aedermannsdorf;47.304;7.611;5
+#CH;Zurich
+Aesch;47.330;8.654;17
+Aeugst / Aeugst (Dorf);47.269;8.485;10
+Aesch;47.337;8.441;9
+Rümlang / Säntisstrasse-Aegler;47.453;8.526;8
+Dübendorf / Aesch;47.395;8.626;7
+Aeugst am Albis;47.267;8.485;0
+#CI;Lacs District
+Aérokro;6.990;-4.549;9
+#CN;Heilongjiang
+A’erda;47.133;87.508;0
+#CN;Inner Mongolia
+A’erla;48.680;124.100;0
+A’ershan;48.701;116.926;0
+#DE;Lower Saxony
+Aerzen;52.050;9.259;108
+#DE;Schleswig-Holstein
+Aebtissinwisch;53.967;9.289;1
+#DK;South Denmark
+Ærøskøbing;54.888;10.411;9
+#EE;Harjumaa
+Aegviidu;59.286;25.614;9
+#ES;Madrid
+Aeropuerto;40.476;-3.559;19
+#FI;Pirkanmaa
+Äetsä;61.295;22.705;49
+#GR;Attica
+Aegina;37.747;23.427;69
+#GR;Peloponnese
+Aetós;37.245;21.833;15
+#GR;West Macedonia
+Aetós;40.661;21.554;8
+#ID;East Java
+Aenganyar;-7.191;113.897;0
+Aengceleng;-7.718;114.074;0
+#ID;East Nusa Tenggara
+Aegela;-8.732;121.337;0
+Aefeo;-8.763;121.674;0
+Aemura;-8.809;121.668;0
+Aemalu;-8.766;121.944;0
+Aeteke;-8.800;121.978;0
+Aelande;-8.596;121.725;0
+Aeka;-10.087;124.162;0
+#ID;North Sumatra
+Aek Kanopan;2.570;99.653;0
+#KH;Battambang
+Aek Phnum;13.160;103.231;0
+#KH;Ratanakiri
+Aekapheap;13.748;107.096;18
+#KH;Ŏtâr Méanchey
+Aekakpheap;14.290;104.120;32
+#MX;Guerrero
+Colonia Aeropuerto;17.620;-101.459;16
+#MX;Nuevo León
+Colinas del Aeropuerto;25.817;-100.103;38
+#MX;Oaxaca
+Colonia Ampliación Aeropuerto;17.893;-96.516;6
+#NC;South Province
+Aérodrome;-22.255;166.470;40
+#NL;Gelderland
+Aerdt;51.894;6.085;5
+#NL;North Holland
+Aerdenhout;52.362;4.597;48
+#RU;St. Petersburg
+Komendantsky aerodrom;60.004;30.275;841
+#UA;Crimea
+Aeroflotskyi;45.020;34.002;18
+#UA;Donetsk
+Aerodrom;47.132;37.559;91
+#US;Colorado
+Aetna Estates;39.738;-104.673;8
+#US;Maryland
+Mount Aetna;39.602;-77.624;6
+#VE;Sucre
+San José de Aerocuar;10.600;-63.329;0
+
+aebu saby;Abu Dhabi;AE
+aedeulleideu;Adelaide;AU
+aebura;Edinburgh;GB
+aelia capitolina;Jerusalem;IL
+aemstelredamme;Amsterdam;NL
+aemsterdam;Amsterdam;NL
+aeaenislinna;Petrozavodsk;RU
+aebha;Abha;SA
+aemona;Ljubljana;SI
+aeteullaenta;Atlanta;US
+aebura;New York City;US
+aeneohaim;Anaheim;US
+aelbeokeoki;Albuquerque;US
+aengkeoliji;Anchorage;US

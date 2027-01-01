@@ -1,0 +1,15 @@
+
+
+d xr thmund;Dortmund;DE
+d ire daua;Dire Dawa;ET
+d akarta;Jakarta;ID
+d ehradun;Dehradun;IN
+d n haog;The Hague;NL
+d ohargala;Grozny;RU
+d oxar;Grozny;RU
+d seiyr cinskh;Dzerzhinsk;RU
+d okuuskaj;Yakutsk;RU
+d mshq;Damascus;SY
+d ni por pet rxfskh;Dnipro;UA
+d llas;Dallas;US
+d town;Detroit;US

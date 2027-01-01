@@ -1,0 +1,4795 @@
+#AD;Encamp
+Vila;42.532;1.567;14
+#AE;Dubai
+Knowledge Village;25.102;55.164;150
+#AG;Saint George Parish
+Sea View Farm;17.088;-61.803;8
+#AG;Saint John Parish
+Potters Village;17.113;-61.820;14
+Saint Johnston Village;17.119;-61.827;5
+#AI;Blowing Point
+Blowing Point Village;18.176;-63.094;9
+#AI;East End
+East End Village;18.233;-63.000;7
+#AI;North Hill
+North Hill Village;18.205;-63.078;0
+#AI;Sandy Ground
+Sandy Ground Village;18.201;-63.090;3
+#AI;South Hill
+South Hill Village;18.192;-63.088;0
+#AI;West End
+West End Village;18.172;-63.149;0
+#AL;Gjirokastër County
+Vithkuq;40.205;20.259;0
+#AL;Korçë County
+Vithkuq;40.525;20.582;0
+#AM;Ararat
+Ararat village;39.832;44.705;83
+#AO;Bengo
+Bela Vista;-7.812;13.799;106
+#AO;Benguela
+Viangombe;-13.032;14.126;0
+#AO;Cubango
+Vissati;-14.207;16.741;0
+#AO;Huíla
+Viti Vivali;-14.437;14.041;0
+#AO;Uíge
+Vista Alegre;-7.606;15.761;0
+#AR;Buenos Aires
+Coronel Vidal;-37.447;-57.729;76
+Villalonga;-39.917;-62.619;60
+Villa Iris;-38.172;-63.236;18
+#AR;Buenos Aires F.D.
+Villa Lugano;-34.679;-58.473;1140
+Villa Santa Rita;-34.611;-58.481;340
+Villa Ortúzar;-34.580;-58.468;225
+#AR;Catamarca
+Villa Las Pirquitas;-28.280;-65.732;12
+#AR;Chaco
+Villa Berthet;-27.286;-60.416;120
+Puerto Vilelas;-27.511;-58.942;85
+#AR;Cordoba
+Villa Allende;-31.294;-64.298;217
+Vicuña Mackenna;-33.918;-64.391;90
+Villa de Soto;-30.855;-64.985;73
+Villa del Totoral;-30.817;-63.717;71
+Villa de María;-29.907;-63.723;60
+Villa General Belgrano;-31.978;-64.556;59
+Villa Huidobro;-34.838;-64.587;52
+Villa Berna;-31.914;-64.732;50
+Villa Cura Brochero;-31.706;-65.019;47
+Villa Giardino;-31.050;-64.497;47
+Villa del Dique;-32.176;-64.457;28
+Villa de las Rosas;-31.947;-65.052;25
+Villa Valeria;-34.341;-64.921;25
+Villa Ascasubi;-32.163;-63.892;21
+Villa Rumipal;-32.189;-64.479;19
+Viamonte;-33.746;-63.097;16
+Villa Concepción del Tío;-31.322;-62.814;16
+Villa Reducción;-33.201;-63.862;15
+Villa Tulumba;-30.395;-64.122;12
+#AR;Corrientes
+Bella Vista;-28.508;-59.041;0
+#AR;Entre Rios
+Villa Elisa;-32.163;-58.401;93
+Viale;-31.868;-60.008;89
+Villa Hernandarias;-31.231;-59.985;54
+Villa Paranacito;-33.714;-58.658;40
+Villa del Rosario;-30.796;-57.912;35
+Villa Domínguez;-31.986;-58.962;19
+Villa Urquiza;-31.648;-60.375;16
+Villa Mantero;-32.398;-58.746;15
+Villa San Justo;-32.446;-58.435;15
+#AR;Formosa
+Villa General Guemes;-24.755;-59.489;40
+Villa Escolar;-26.623;-58.670;13
+#AR;La Pampa
+Victorica;-36.217;-65.437;66
+#AR;La Rioja
+Vinchina;-28.760;-68.207;28
+Villa Bustos;-29.286;-67.021;22
+Villa Unión;-29.317;-68.227;0
+Villa Castelli;-29.014;-68.223;0
+#AR;Mendoza
+Villa Tulumaya;-32.721;-68.596;124
+Villa Nueva;-32.897;-68.787;111
+Villa Atuel;-34.830;-67.923;35
+#AR;Misiones
+Campo Viera;-27.333;-55.057;92
+Colonia Victoria;-26.331;-54.621;22
+Villa Roulet;-26.443;-54.639;11
+#AR;Neuquen
+Villa La Angostura;-40.762;-71.646;75
+Vista Alegre Norte;-38.734;-68.171;29
+Vista Alegre Sur;-38.773;-68.135;20
+#AR;Rio Negro
+Villa Manzano;-38.681;-68.216;22
+Pilcaniyeu Viejo;-41.022;-70.615;7
+#AR;Salta
+Santa Victoria Este;-22.274;-62.713;31
+La Viña;-25.467;-65.567;22
+Santa Victoria;-22.251;-64.965;13
+#AR;San Juan
+Villa Media Agua;-31.983;-68.425;112
+Villa Borjas;-31.812;-68.328;68
+Villa Santa Rosa;-31.745;-68.314;63
+Villa El Salvador;-31.453;-68.404;61
+Villa San Agustín;-30.635;-67.468;57
+Villa Basilio Nievas;-31.550;-68.733;40
+Villa Don Bosco;-31.553;-68.339;36
+Villa Independencia;-31.625;-68.314;19
+Villa Mercedes;-30.108;-68.703;16
+Villa Krause;-31.567;-68.533;0
+Villa Aberastain;-31.658;-68.580;0
+#AR;San Luis
+Villa General Roca;-32.666;-66.451;2
+#AR;Santa Fe
+Villa Cañás;-34.004;-61.607;93
+Villa Minetti;-28.622;-61.627;60
+Villa Trinidad;-30.215;-61.876;29
+Villa Mugueta;-33.311;-61.055;28
+#AR;Santiago del Estero
+Villa Ojo de Agua;-29.503;-63.695;58
+Villa General Mitre;-29.142;-62.655;36
+Villa Atamisqui;-28.496;-63.817;27
+Villa Unión;-29.414;-62.790;0
+#AR;Tucuman
+Villa Burruyacú;-26.500;-64.744;20
+#AT;Carinthia
+Viktring;46.592;14.269;94
+Villach-Innere Stadt;46.613;13.846;86
+Villacher Vorstadt;46.625;14.292;84
+Viktringer Vorstadt;46.618;14.309;34
+#AT;Lower Austria
+Viehofen;48.229;15.643;48
+Vitis;48.760;15.183;13
+Viehdorf;48.151;14.893;6
+#AT;Salzburg
+Viehhausen;47.783;12.983;25
+Bad Vigaun;47.667;13.133;21
+Viehhofen;47.367;12.733;6
+#AT;Styria
+Sankt Kathrein am Offenegg I Viertel;47.298;15.583;6
+Sankt Kathrein am Offenegg II Viertel;47.327;15.568;5
+#AT;Tyrol
+Vils;47.550;10.633;15
+Virgen;47.004;12.457;12
+#AT;Upper Austria
+Viechtwang;47.915;13.963;13
+#AT;Vorarlberg
+Viktorsberg;47.301;9.675;4
+#AU;Australian Capital Territory
+Jervis Bay Village;-35.128;150.704;5
+#AU;New South Wales
+Bella Vista;-33.741;150.955;81
+Villawood;-33.884;150.980;61
+Vincentia;-35.068;150.675;32
+Bay View;-33.660;151.299;31
+Basin View;-35.088;150.555;15
+Vineyard;-33.650;150.853;12
+Cambewarra Village;-34.823;150.559;12
+Mount Victoria;-33.591;150.255;10
+Tallwoods Village;-32.055;152.510;7
+#AU;Northern Territory
+Virginia;-12.519;131.028;21
+#AU;Queensland
+Victoria Point;-27.583;153.312;147
+Flinders View;-27.650;152.775;57
+Rural View;-21.064;149.165;45
+Logan Village;-27.768;153.108;43
+Vincent;-19.283;146.765;23
+Virginia;-27.383;153.067;22
+Ocean View;-27.127;152.805;9
+Victory Heights;-26.172;152.690;5
+#AU;South Australia
+Valley View;-34.840;138.661;60
+Victor Harbor;-35.550;138.622;45
+Para Vista;-34.824;138.664;29
+Virginia;-34.666;138.560;18
+Vista;-34.835;138.723;9
+#AU;Victoria
+Dingley Village;-37.983;145.134;105
+Viewbank;-37.740;145.093;68
+Weir Views;-37.731;144.576;44
+Junction Village;-38.136;145.297;10
+Violet Town;-36.636;145.715;8
+Cardigan Village;-37.517;143.714;7
+Echuca Village;-36.133;144.817;5
+#AU;Western Australia
+East Victoria Park;-31.989;115.904;99
+Victoria Park;-31.976;115.905;85
+Swan View;-31.883;116.050;77
+The Vines;-31.755;116.002;48
+Viveash;-31.879;115.997;10
+Victory Heights;-30.779;121.473;9
+#AW;
+Alto Vista;12.570;-70.019;51
+#BA;Federation of B&H
+Vitez;44.154;17.790;81
+Vitina;43.237;17.484;44
+Vidoši;43.771;17.028;39
+#BA;Srpska
+Višegrad;43.783;19.293;61
+#BE;Flanders
+Vichte;50.839;3.401;47
+Sint-Eloois-Vijve;50.909;3.415;40
+Sint-Baafs-Vijve;50.907;3.391;24
+Viane;50.742;3.925;19
+Vinkt;51.009;3.479;14
+Vissenaken;50.838;4.905;14
+Viersel;51.188;4.649;13
+Vinderhoute;51.088;3.642;12
+#BE;Wallonia
+Virton;49.568;5.533;113
+Villers-la-Ville;50.580;4.534;96
+Saint-Vith;50.281;6.127;91
+Fosses-la-Ville;50.395;4.696;91
+Habay-la-Vieille;49.723;5.620;77
+Vielsalm;50.284;5.915;73
+Chastre-Villeroux-Blanmont;50.609;4.642;62
+Villers-le-Bouillet;50.577;5.259;61
+Vivegnis;50.692;5.648;44
+Bois-de-Villers;50.390;4.824;33
+Virginal-Samme;50.640;4.206;28
+Meix-devant-Virton;49.606;5.480;26
+Viesville;50.491;4.409;23
+Nil-Saint-Vincent-Saint-Martin;50.643;4.682;23
+Vieux-Genappe;50.608;4.441;20
+Ville-sur-Haine;50.477;4.064;19
+Villers-l'Évêque;50.705;5.440;19
+Mussy-la-Ville;49.570;5.662;17
+Vitrival;50.393;4.658;16
+Vierset-Barse;50.484;5.298;14
+Villers-le-Temple;50.509;5.371;14
+Vinalmont;50.563;5.232;14
+Villers-Perwin;50.528;4.480;13
+Villers-Poterie;50.354;4.549;13
+Cambron-Saint-Vincent;50.585;3.922;10
+Viemme;50.647;5.272;9
+Olloy-sur-Viroin;50.073;4.608;9
+Villers-aux-Tours;50.498;5.516;8
+Villers-le-Peuplier;50.657;5.094;8
+Virelles;50.064;4.335;8
+Ville-en-Hesbaye;50.617;5.117;7
+Villerot;50.486;3.791;7
+Villance;49.972;5.221;7
+Villers-le-Gambon;50.190;4.607;7
+Villers-Saint-Ghislain;50.430;4.040;7
+Saint-Vincent;49.677;5.475;6
+Villers-Saint-Amand;50.623;3.731;6
+Villers-Saint-Siméon;50.711;5.539;6
+Villers-devant-Orval;49.619;5.330;6
+Villers-la-Tour;50.036;4.261;5
+Vierves-sur-Viroin;50.081;4.634;5
+#BG;Veliko Tarnovo
+Vinograd;43.333;25.833;7
+#BO;Chuquisaca Department
+Villa Serrano;-19.125;-64.323;0
+Villa Charcas;-20.723;-64.885;0
+#BO;Cochabamba
+Puerto Villarroel;-16.843;-64.800;18
+#BO;La Paz Department
+Viloco;-16.950;-67.550;19
+#BO;Santa Cruz Department
+Buena Vista;-17.458;-63.671;43
+Abapó Viejo;-18.886;-63.383;24
+#BR;Amapá
+Vitória do Jari;-0.807;-52.453;113
+Vitória do Jari;-0.926;-52.424;0
+#BR;Amazonas
+Boa Vista do Ramos;-2.970;-57.587;0
+Colônia Boa Vista;-3.297;-60.441;0
+Vila Santa Maria;-2.380;-56.990;0
+#BR;Bahia
+Manoel Vitorino;-14.148;-40.241;131
+São José da Vitória;-15.081;-39.338;53
+Santa Cruz da Vitória;-14.961;-39.812;47
+#BR;Ceará
+Juá dos Vieiras;-3.533;-41.300;62
+#BR;Espírito Santo
+Vila Valério;-18.998;-40.389;137
+Atilio Vivacqua;-20.914;-41.198;105
+Vila Pavão;-18.615;-40.611;89
+#BR;Federal District
+Vicente Pires;-15.810;-48.031;969
+#BR;Goiás
+Vianópolis;-16.742;-48.516;140
+Vicentinópolis;-17.735;-49.805;88
+Vila Propício;-15.457;-48.889;58
+Vila Boa;-15.038;-47.059;42
+#BR;Maranhão
+Bela Vista do Maranhão;-3.741;-45.251;118
+Vila Nova dos Martírios;-5.184;-48.140;104
+Godofredo Viana;-1.415;-45.772;102
+Boa Vista do Gurupi;-1.788;-46.303;76
+#BR;Mato Grosso
+Alto Boa Vista;-11.674;-51.379;59
+#BR;Mato Grosso do Sul
+Vicentina;-22.409;-54.436;63
+#BR;Minas Gerais
+Virgem da Lapa;-16.804;-42.343;118
+Virginópolis;-18.823;-42.704;103
+Bela Vista de Minas;-19.830;-43.091;102
+Virgínia;-22.333;-45.092;89
+São Vicente de Minas;-21.712;-44.444;68
+São Sebastião da Bela Vista;-22.159;-45.754;64
+Virgolândia;-18.476;-42.307;46
+Vieiras;-20.866;-42.244;37
+Dom Viçoso;-22.254;-45.161;31
+Passa Vinte;-22.209;-44.234;22
+#BR;Paraná
+Vitorino;-26.265;-52.781;97
+Boa Vista da Aparecida;-25.436;-53.408;79
+São José da Boa Vista;-23.916;-49.652;60
+Bela Vista da Caroba;-25.881;-53.665;40
+Virmond;-25.381;-52.199;38
+Porto Vitória;-26.161;-51.232;36
+#BR;Paraíba
+São Vicente do Seridó;-6.934;-36.402;103
+Boa Vista;-7.259;-36.240;64
+Vieirópolis;-6.544;-38.278;49
+Vista Serrana;-6.738;-37.567;36
+Frei Vital - Porto do Capim - Quinze de Nov - Nassau e Nova II;-7.115;-34.892;9
+#BR;Pernambuco
+Vila dos Remédios;-3.842;-32.411;32
+#BR;Piauí
+Bela Vista do Piauí;-7.973;-41.872;41
+Vila Nova do Piauí;-7.136;-40.940;29
+#BR;Rio Grande do Norte
+Marcelino Vieira;-6.294;-38.167;79
+São Vicente;-6.217;-36.684;63
+Vila Flor;-6.314;-35.077;32
+Vila Assis;-5.238;-35.586;25
+Viçosa;-5.994;-37.944;18
+Vila Punaú;-5.363;-35.415;15
+#BR;Rio Grande do Sul
+São Vicente do Sul;-29.692;-54.679;81
+Santana da Boa Vista;-30.872;-53.115;70
+Boa Vista do Buricá;-27.669;-54.110;70
+Manoel Viana;-29.589;-55.483;68
+Viadutos;-27.569;-52.020;48
+Vicente Dutra;-27.162;-53.405;47
+Vila Maria;-28.535;-52.154;44
+Fazenda Vilanova;-29.589;-51.825;43
+Vila Nova do Sul;-30.344;-53.883;39
+Vila Flores;-28.863;-51.533;36
+Vitória das Missões;-28.351;-54.496;33
+Vista Gaúcha;-27.289;-53.703;28
+Victor Graeff;-28.562;-52.747;28
+Boa Vista do Sul;-29.351;-51.676;28
+Vista Alegre;-27.367;-53.490;27
+Boa Vista do Incra;-28.818;-53.388;23
+Boa Vista do Cadeado;-28.577;-53.814;22
+Vila Lângaro;-28.107;-52.144;21
+Nova Boa Vista;-27.994;-52.979;20
+Boa Vista das Missões;-27.663;-53.314;19
+Vista Alegre do Prata;-28.808;-51.787;16
+#BR;Rio de Janeiro
+Vila Militar;-22.862;-43.397;132
+Vila Sarapui;-22.752;-43.299;0
+#BR;Santa Catarina
+Major Vieira;-26.368;-50.328;74
+Vidal Ramos;-27.392;-49.356;62
+Bela Vista do Toldo;-26.273;-50.464;59
+Vitor Meireles;-26.882;-49.835;54
+Alto Bela Vista;-27.457;-51.879;19
+São Miguel da Boa Vista;-26.690;-53.251;18
+#BR;São Paulo
+Vila Andrade;-23.626;-46.728;1687
+Vila Curuca;-23.510;-46.416;1407
+Vila Jacui;-23.503;-46.462;1342
+Vila Mariana;-23.588;-46.635;1273
+Vila Medeiros;-23.489;-46.578;1148
+Vila Maria;-23.514;-46.586;1085
+Vila Prudente;-23.593;-46.573;1056
+Vila Matilde;-23.539;-46.518;1036
+Vila Formosa;-23.568;-46.546;922
+Bela Vista;-23.561;-46.648;600
+Vila Guilherme;-23.509;-46.606;526
+Vila Leopoldina;-23.529;-46.734;469
+Vista Alegre do Alto;-21.171;-48.629;81
+São José da Bela Vista;-20.593;-47.640;76
+Gastão Vidigal;-20.799;-50.187;33
+Vitória Brasil;-20.197;-50.484;18
+#BY;Grodnenskaya
+Vishnyeva;54.710;26.523;70
+#BY;Minsk
+Vishnyavyets;53.347;26.689;6
+#BY;Mogilev
+Vishow;53.980;29.992;12
+#BY;Vitebsk
+Vidzy;55.396;26.632;15
+#BZ;Cayo District
+Benque Viejo el Carmen;17.075;-89.139;72
+Teakettle Village;17.230;-88.855;20
+Ontario Village;17.221;-88.892;10
+Buena Vista;17.251;-88.941;9
+#BZ;Corozal District
+San Victor;18.259;-88.576;11
+Buena Vista;18.237;-88.527;5
+#BZ;Orange Walk District
+Blue Creek Village;17.893;-88.890;8
+#BZ;Stann Creek
+Red Bank Village;16.616;-88.559;23
+San Roman Village;16.653;-88.474;22
+Santa Rosa Village;16.666;-88.454;20
+Seine Bight Village;16.569;-88.365;19
+#BZ;Toledo District
+Bella Vista;16.509;-88.532;63
+Trio Village;16.515;-88.636;17
+Indian Creek Village;16.315;-88.832;8
+Pueblo Viejo;16.205;-89.142;7
+#CA;Alberta
+East Village;51.046;-114.052;31
+Country Hills Village;51.158;-114.065;25
+Vista Heights;51.074;-114.014;23
+Westview Village;53.552;-113.698;21
+Viking;53.096;-111.775;11
+Virginia Park;53.562;-113.452;8
+#CA;British Columbia
+Victoria-Downtown;48.428;-123.361;463
+Davie Village;49.280;-123.131;138
+View Royal;48.458;-123.453;116
+Garden Village;49.233;-123.000;101
+Olympic Village;49.270;-123.112;94
+Victoria West;48.432;-123.382;84
+Victory Heights;49.235;-122.900;42
+Golden Village;49.188;-123.128;29
+Harbour Village;49.267;-122.817;27
+Edgemont Village;49.338;-123.101;12
+#CA;Manitoba
+St. Vital;49.831;-97.099;696
+Virden;49.851;-100.933;31
+Victoria West;49.898;-97.014;26
+Varsity View;49.863;-97.258;25
+St. Vital Perimeter South;49.782;-97.094;18
+Vista;49.824;-97.108;14
+Vialoux;49.870;-97.256;9
+Victoria Crescent;49.840;-97.127;6
+#CA;New Brunswick
+Southern Victoria;46.774;-67.721;26
+Island View Heights;45.234;-66.127;11
+#CA;Newfoundland and Labrador
+Evergreen Village;47.539;-52.834;46
+Pearl View;47.529;-52.812;21
+Virginia Park;47.598;-52.692;17
+Victoria;47.767;-53.231;17
+Quidi Vidi;47.580;-52.682;16
+Virgin Arm-Carter's Cove;49.533;-54.781;6
+#CA;Nova Scotia
+Colby Village;44.665;-63.485;49
+Micmac Village;44.684;-63.558;24
+Keystone Village;44.705;-63.537;12
+New Victoria;46.254;-60.128;11
+#CA;Ontario
+Don Valley Village;43.783;-79.354;271
+Alta Vista;45.386;-75.658;247
+Kingsview Village-The Westway;43.699;-79.548;220
+Bayview Village;43.776;-79.380;214
+Oakwood Village;43.683;-79.438;212
+Victoria Village;43.728;-79.315;175
+Hillcrest Village;43.805;-79.354;169
+Scarborough Village;43.739;-79.221;167
+Pleasant View;43.786;-79.335;158
+Victoria Hills;43.441;-80.521;105
+Runnymede-Bloor West Village;43.659;-79.486;101
+Lakeshore Village;43.488;-80.551;66
+Viscount Alexander Park;45.453;-75.631;54
+Vickers Park;48.375;-89.261;43
+Vineland;43.151;-79.394;41
+Virgil;43.217;-79.133;29
+Waterloo Village;44.254;-76.552;22
+Haliburton Village;45.049;-78.509;11
+#CA;Quebec
+Le Vieux-Longueuil;45.537;-73.508;1352
+Victoriaville;46.050;-71.966;344
+Ville-Émard;45.450;-73.602;304
+Pont-Viau;45.572;-73.686;142
+Vieux-Montréal;45.506;-73.542;55
+Ville-Marie;47.333;-79.433;28
+Saint-Victor;46.150;-70.902;23
+Saint-Victor;45.611;-73.515;12
+#CA;Saskatchewan
+Hampton Village;52.154;-106.718;93
+Prairie View;50.477;-104.686;85
+Varsity View;52.122;-106.640;39
+Buena Vista;52.111;-106.666;34
+#CH;Aargau
+Villmergen;47.350;8.248;55
+Villnachern;47.471;8.160;15
+Villigen;47.527;8.215;14
+#CH;Bern
+Villeret;47.158;7.019;9
+#CH;Fribourg
+Villars-sur-Glâne;46.791;7.117;100
+Villaz-Saint-Pierre;46.721;6.956;11
+Pont-la-Ville;46.698;7.111;0
+#CH;Geneva
+Aire-la-Ville;46.191;6.043;11
+#CH;Grisons
+San Vittore;46.237;9.107;7
+#CH;Jura
+Vicques;47.350;7.413;17
+#CH;Lucerne
+Vitznau;47.010;8.484;15
+#CH;Ticino
+Viganello;46.013;8.969;64
+Riva San Vitale;45.901;8.972;24
+Vira;46.143;8.842;6
+#CH;Valais
+Visp;46.294;7.881;79
+Vionnaz;46.311;6.901;17
+Visperterminen;46.259;7.902;14
+#CH;Vaud
+Villeneuve;46.399;6.927;43
+Villars-sur-Ollon;46.298;7.056;25
+Oron-la-Ville;46.571;6.826;12
+Goumoens-la-Ville;46.659;6.604;6
+Villars-Burquin;46.849;6.628;6
+#CH;Zurich
+Langnau / Vitaquartier;47.294;8.538;12
+#CI;Lagunes District
+Vieil-Aklodj;5.419;-4.352;20
+Vieux Badien;5.365;-4.618;16
+Vieux Ousrou;5.416;-4.536;9
+#CI;Montagnes
+Guinglo-Ville;7.188;-7.409;12
+#CI;Savanes District
+Sodesucre Village;9.507;-5.278;99
+Village Sodesucre;9.606;-5.279;32
+Village-Sodefel;9.622;-5.315;17
+#CI;Vallée du Bandama District
+Sucaf Ci Village;9.298;-5.293;73
+#CI;Woroba
+Dianra-Village;8.764;-6.244;140
+#CL;Los Ríos Region
+Villa Europa;-39.839;-73.235;10
+#CL;Maule Region
+Villa Alegre;-35.673;-71.744;147
+#CL;O'Higgins Region
+San Vicente;-34.433;-71.083;226
+#CL;Santiago Metropolitan
+Villa Presidente Frei;-33.461;-70.580;150
+Villa Alhué;-34.033;-71.100;41
+#CN;Guangdong
+Chentian Village;22.591;113.878;51
+#CO;Antioquia
+Vigía del Fuerte;6.589;-76.896;56
+La Florida village;6.335;-74.957;0
+#CO;Bolívar
+Villanueva;10.444;-75.273;128
+Río Viejo;8.589;-73.840;81
+Talaigua Viejo;9.312;-74.585;62
+#CO;Boyacá
+Santa Rosa de Viterbo;5.874;-72.982;113
+Villa de Leyva;5.634;-73.524;51
+Socha Viejo;5.982;-72.715;34
+Viracachá;5.436;-73.296;5
+La Victoria;5.526;-74.236;0
+#CO;Caldas Department
+Viterbo;5.063;-75.872;124
+Victoria;5.316;-74.911;47
+#CO;Caquetá
+San Vicente del Caguán;2.122;-74.766;0
+#CO;Casanare Department
+Villanueva;4.612;-72.928;0
+#CO;Cauca Department
+Villa Rica;3.175;-76.462;0
+#CO;Cundinamarca
+Viotá;4.437;-74.522;126
+Villapinzón;5.216;-73.595;59
+Vianí;4.874;-74.562;16
+Villagómez;5.274;-74.196;8
+#CO;Córdoba
+San Bernardo del Viento;9.353;-75.952;90
+#CO;Huila Department
+Villavieja;3.221;-75.219;27
+#CO;Meta Department
+Vistahermosa;3.124;-73.752;43
+#CO;Norte de Santander Department
+Villa Caro;7.914;-72.971;0
+#CO;Putumayo Department
+Villagarzón;1.038;-76.627;70
+#CO;Santander Department
+San Vicente de Chucurí;6.881;-73.410;113
+Villanueva;6.672;-73.174;37
+#CO;Tolima Department
+Villahermosa;5.031;-75.116;42
+Villarrica;3.935;-74.600;31
+#CO;Valle del Cauca Department
+La Victoria;4.525;-76.039;111
+Vijes;3.699;-76.442;41
+#CR;Heredia Province
+La Virgen;10.402;-84.133;0
+#CR;Puntarenas Province
+San Vito;8.821;-82.971;40
+#CU;Havana
+La Habana Vieja;23.130;-82.353;954
+Víbora;23.094;-82.372;231
+Víbora Park;23.081;-82.354;230
+#CV;Maio
+Vila do Maio;15.138;-23.212;45
+#CV;Praia
+Bela Vista;14.926;-23.524;40
+Vila Nova;14.933;-23.511;35
+#CV;São Vicente
+Bela Vista;16.880;-24.973;51
+Vila Nova/Lombo Tanque;16.888;-24.983;39
+Ribeira da Vinha;16.862;-25.000;5
+#CZ;Carlsbad Region
+Vintířov;50.234;12.717;11
+#CZ;Central Bohemia
+Vinařice;50.176;14.091;21
+Vitice;50.031;14.915;10
+Višňová;49.706;14.145;6
+#CZ;Hradec Králové Region
+Vítězná;50.487;15.798;15
+#CZ;Liberec Region
+Višňová;50.967;15.025;13
+Víchová nad Jizerou;50.630;15.488;9
+#CZ;Moravian-Silesian Region
+Vítkov;49.774;17.749;62
+#CZ;Olomouc Region
+Vikýřovice;49.978;17.012;21
+Vidnava;50.372;17.186;12
+Víceměřice;49.344;17.172;6
+Vícov;49.488;16.960;6
+#CZ;South Bohemian Region
+Vimperk;49.059;13.783;80
+Vidov;48.927;14.495;6
+#CZ;South Moravian
+Vinohrady;49.207;16.663;112
+Viničné Šumice;49.214;16.825;14
+Višňové;48.982;16.150;11
+#CZ;Vysocina
+Vilémov;49.816;15.536;10
+Vilémov;49.536;15.383;10
+Vír;49.557;16.324;6
+#CZ;Zlín
+Vizovice;49.223;17.855;45
+Vidče;49.442;18.095;16
+Vigantice;49.444;18.184;9
+#CZ;Ústí nad Labem Region
+Vilémov;50.991;14.335;10
+Vilémov;50.301;13.312;6
+#DE;Baden-Wurttemberg
+Villingendorf;48.200;8.583;32
+#DE;Bavaria
+Vilsbiburg;48.453;12.356;114
+Viechtach;49.080;12.886;87
+Vilseck;49.615;11.803;66
+Vierkirchen;48.367;11.467;42
+Viereth-Trunstadt;49.922;10.777;37
+Vilgertshofen;47.950;10.917;24
+Vilsheim;48.449;12.107;24
+Villenbach;48.509;10.615;13
+#DE;Hesse
+Villmar;50.393;8.193;73
+#DE;Lower Saxony
+Vienenburg;51.952;10.564;114
+Visselhövede;52.986;9.581;108
+Visbek;52.836;8.311;92
+Bruchhausen-Vilsen;52.829;8.991;62
+Viewegs Garten;52.258;10.538;34
+Vierhöfen;53.268;10.216;10
+Vierden;53.329;9.507;8
+#DE;Mecklenburg-Vorpommern
+Viereck;53.549;14.040;14
+Klein Vielen;53.452;13.028;8
+Vielank;53.235;11.140;7
+Hohen Viecheln;53.785;11.511;7
+Vielist;53.554;12.640;5
+#DE;Rheinland-Pfalz
+Vinningen;49.156;7.552;17
+Vielbach;50.511;7.772;6
+Virneburg;50.350;7.083;4
+#DE;Saxony-Anhalt
+Vitzenburg;51.302;11.568;8
+#DE;Schleswig-Holstein
+Viöl;54.571;9.180;20
+#DE;State of Berlin
+Märkisches Viertel;52.598;13.358;401
+#DE;Thuringia
+Viernau;50.662;10.558;22
+Vieselbach;50.999;11.145;22
+Vippachedelhausen;51.081;11.209;6
+#DK;Capital Region
+Gammel Virum;55.790;12.470;150
+Vigerslev;55.663;12.484;75
+Vibekevang;55.706;12.555;10
+#DK;Central Jutland
+Videbæk;56.088;8.629;43
+Vildbjerg;56.200;8.767;38
+Virklund;56.132;9.556;31
+Vinderup;56.482;8.780;31
+Vivild;56.484;10.445;8
+#DK;South Denmark
+Vissenbjerg;55.385;10.138;33
+Vindeby;55.045;10.613;24
+#DK;Zealand
+Viby;55.549;12.024;52
+Vindinge;55.623;12.139;32
+Vipperød;55.668;11.740;23
+Neder Vindinge;55.032;11.884;19
+#DM;Saint Andrew Parish
+Vieille Case;15.614;-61.408;7
+#DO;Azua Province
+Yayas de Viajama;18.607;-70.928;57
+Pueblo Viejo;18.400;-70.768;42
+Villarpando;18.659;-71.039;30
+#DO;Baoruco Province
+Villa Jaragua;18.491;-71.484;92
+#DO;Barahona Province
+Vicente Noble;18.384;-71.180;111
+#DO;Duarte Province
+Villa Riva;19.181;-69.913;57
+#DO;Espaillat Province
+San Víctor Arriba;19.477;-70.536;56
+#DO;Hermanas Mirabal
+Villa Tapia;19.301;-70.422;31
+#DO;Monte Cristi Province
+Villa Vásquez;19.741;-71.446;116
+Villa Elisa;19.686;-71.270;11
+#DO;Nacional
+Bella Vista;18.455;-69.945;1757
+Villa Francisca;18.483;-69.889;502
+Villa Consuelo;18.483;-69.900;286
+#DO;Puerto Plata
+Villa Isabela;19.816;-71.061;39
+#DO;Santiago Province
+Villa González;19.541;-70.789;102
+#DO;Sánchez Ramírez
+Villa La Mata;19.017;-70.267;0
+#EC;Carchi
+San Vicente de Pusir;0.493;-78.046;0
+#EC;Chimborazo Province
+Villa La Unión;-1.702;-78.773;0
+#EC;El Oro
+Buena Vista;-3.363;-79.845;0
+#EC;Esmeraldas
+Viche;0.658;-79.541;0
+#EC;Galápagos
+Puerto Villamil;-0.955;-90.967;22
+#EC;Guayas
+Valle de La Virgen;-1.740;-80.196;0
+#EC;Loja
+Vilcabamba;-4.261;-79.223;0
+San Pedro de Vilcabamba;-4.243;-79.222;0
+#EC;Los Ríos
+Pueblo Viejo;-1.551;-79.534;0
+#EC;Manabí
+San Vicente;-0.590;-80.407;0
+#EC;Pichincha
+Pedro Vicente Maldonado;0.085;-79.051;0
+#EC;Sucumbíos
+San Vicente;-0.304;-76.536;0
+#EC;Zamora Chinchipe
+La Victoria de Imbana;-3.847;-79.120;0
+#EE;Harjumaa
+Viimsi;59.505;24.848;27
+Viimsi;59.501;24.863;15
+#EE;Lääne-Virumaa
+Vinni;59.296;26.432;10
+#EE;Pärnumaa
+Virtsu;58.570;23.524;5
+#EE;Raplamaa
+Vana-Vigala;58.770;24.274;6
+#EE;Viljandimaa
+Viiratsi;58.360;25.637;13
+#ES;Andalusia
+Villamartín;36.860;-5.645;125
+Villacarrillo;38.116;-3.085;113
+Villanueva de Córdoba;38.323;-4.629;101
+La Gangosa Vistasol;36.806;-2.622;98
+Villanueva del Arzobispo;38.168;-3.007;87
+Villa del Río;37.981;-4.290;74
+Benalup-Casas Viejas;36.344;-5.813;68
+Villaverde del Río;37.589;-5.874;67
+Villanueva del Ariscal;37.396;-6.141;55
+Los Villares;37.691;-3.819;53
+Villanueva del Río y Minas;37.655;-5.714;52
+Villanueva del Trabuco;37.028;-4.339;51
+Vilches;38.207;-3.510;49
+Villanueva de Algaidas;37.184;-4.450;44
+Viator;36.890;-2.427;39
+Villafranca de Córdoba;37.963;-4.545;38
+Villamanrique de la Condesa;37.245;-6.307;38
+Villalba del Alcor;37.397;-6.475;34
+Villanueva de la Reina;38.004;-3.916;34
+Villanueva del Rosario;36.997;-4.365;34
+Villaviciosa de Córdoba;38.083;-5.017;33
+Villarrubia;37.850;-4.900;29
+El Viso;38.483;-4.950;26
+Villablanca;37.302;-7.344;23
+La Victoria;37.681;-4.852;23
+Villarrasa;37.388;-6.606;21
+Villanueva de Tapia;37.183;-4.334;17
+Villanueva del Duque;38.383;-5.000;17
+Viñuela;36.863;-4.141;16
+Villanueva de San Juan;37.050;-5.175;14
+Villaralto;38.450;-4.983;14
+Benalúa de las Villas;37.427;-3.683;14
+Villardompardo;37.837;-4.001;12
+Villanueva de los Castillejos;37.499;-7.291;8
+Víznar;37.231;-3.554;8
+Villanueva de las Torres;37.557;-3.089;8
+Villaharta;38.133;-4.900;6
+Villaluenga del Rosario;36.696;-5.386;5
+Villanueva de las Cruces;37.628;-7.024;4
+Villanueva de Mesía;37.215;-4.014;0
+Villanueva de la Concepción;36.930;-4.530;0
+Dehesas Viejas;37.474;-3.552;0
+#ES;Aragon
+Villanueva de Gállego;41.769;-0.824;38
+Villamayor de Gállego;41.686;-0.772;28
+Villarquemado;40.517;-1.265;9
+Villafranca de Ebro;41.575;-0.650;7
+Villarroya de la Sierra;41.463;-1.784;6
+Villanueva del Huerva;41.353;-1.036;6
+Villanueva de Sigena;41.716;-0.009;5
+Villastar;40.281;-1.151;5
+Villanúa;42.680;-0.538;4
+Villalengua;41.435;-1.841;4
+Villafranca del Campo;40.695;-1.347;4
+Villel;40.235;-1.186;4
+Villar del Cobo;40.395;-1.673;2
+Villafeliche;41.195;-1.510;2
+Villarluengo;40.648;-0.531;2
+Villarreal de Huerva;41.190;-1.290;2
+Villarroya de los Pinares;40.529;-0.669;2
+Visiedo;40.686;-1.097;2
+Villar de los Navarros;41.159;-1.042;1
+Villalba de Perejil;41.327;-1.548;1
+Villahermosa del Campo;41.109;-1.247;1
+Villar del Salz;40.682;-1.500;1
+Villadoz;41.162;-1.288;1
+Vierlas;41.927;-1.681;1
+Vivel del Río Martín;40.871;-0.939;1
+Villarroya del Campo;41.143;-1.324;1
+Villanueva de Jiloca;41.076;-1.390;1
+Villanueva del Rebollar de la Sierra;40.891;-1.008;1
+Vistabella;41.218;-1.154;0
+Villanova;42.547;0.462;0
+#ES;Asturias
+Villaviciosa;43.481;-5.436;144
+Vilaión;43.449;-6.705;18
+Villapedre;43.546;-6.649;7
+Villanueva de Oscos;43.311;-6.986;4
+#ES;Balearic Islands
+Vilafranca de Bonany;39.569;3.088;25
+Lloret de Vistalegre;39.618;2.975;11
+#ES;Basque Country
+Gasteiz / Vitoria;42.850;-2.673;2574
+Villabona;43.185;-2.053;58
+Villanueva de Valdegovía;42.848;-3.099;11
+Eskuernaga / Villabuena de Álava;42.548;-2.666;3
+#ES;Canary Islands
+La Victoria de Acentejo;28.432;-16.462;90
+Vilaflor;28.156;-16.636;20
+#ES;Cantabria
+San Vicente de la Barquera;43.385;-4.399;42
+Villaescusa;42.963;-4.167;34
+Puente Viesgo;43.298;-3.968;26
+Ramales de la Victoria;43.257;-3.465;23
+Vioño;43.364;-3.969;19
+Villacarriedo;43.229;-3.811;17
+Villafufre;43.266;-3.894;11
+Villanueva de Villaescusa;43.367;-3.863;10
+#ES;Castille and León
+Villablino;42.939;-6.319;89
+Villamuriel de Cerrato;41.949;-4.516;54
+Valverde de la Virgen;42.568;-5.685;47
+Villamayor;40.999;-5.696;45
+Villares de la Reina;41.008;-5.649;41
+Villafranca del Bierzo;42.606;-6.811;37
+Villasana de Mena;43.100;-3.283;34
+Villarejo de Órbigo;42.446;-5.905;33
+Vitigudino;41.009;-6.434;30
+Morales del Vino;41.447;-5.731;22
+Villadecanes;42.580;-6.760;21
+Villalón de Campos;42.100;-5.034;21
+Villadiego;42.516;-4.010;19
+Viana de Cega;41.529;-4.752;18
+Villaturiel;42.518;-5.486;17
+Villaralbo;41.492;-5.684;17
+Villacastín;40.780;-4.414;16
+Villalpando;41.865;-5.412;16
+Villoría;40.994;-5.374;14
+Villanubla;41.699;-4.842;14
+Moraleja del Vino;41.464;-5.656;13
+Villamañán;42.322;-5.582;13
+Santibáñez de Vidriales;42.074;-6.015;13
+Villabrágima;41.822;-5.115;12
+Fresno El Viejo;41.198;-5.144;12
+Villada;42.251;-4.967;12
+Villasabariego;42.533;-5.413;11
+Villamanín;42.939;-5.657;11
+Villagonzalo-Pedernales;42.301;-3.735;11
+Villanueva de Duero;41.519;-4.867;11
+Villarino de los Aires;41.271;-6.468;11
+Villanueva del Campo;41.985;-5.407;11
+Villavieja de Yeltes;40.876;-6.468;10
+Villadangos del Páramo;42.517;-5.767;10
+Vinuesa;41.910;-2.765;10
+Villaquejida;42.145;-5.597;10
+Villarramiel;42.043;-4.912;10
+Villoruela;41.009;-5.394;10
+Villamontán de la Valduerna;42.310;-5.997;10
+Villazala;42.361;-5.856;9
+Quiruelas de Vidriales;42.018;-5.829;9
+Villabuena del Puente;41.381;-5.408;9
+Villalbilla de Burgos;42.348;-3.781;9
+Villamejil;42.562;-6.025;9
+Villares de Órbigo;42.470;-5.910;8
+Villaumbrales;42.089;-4.614;8
+Villar del Buey;41.330;-6.189;8
+Vilviestre del Pinar;41.950;-3.078;7
+Villalobón;42.030;-4.503;7
+Villagatón;42.634;-6.162;7
+Villaverde de Iscar;41.307;-4.528;7
+Villaluenga de la Vega;42.524;-4.765;7
+San Vitero;41.777;-6.349;7
+Villazanzo de Valderaduey;42.536;-4.965;7
+Villaobispo de Otero;42.501;-6.058;6
+Villafáfila;41.847;-5.615;6
+Villalcampo;41.522;-6.048;6
+Villalba de Duero;41.682;-3.744;6
+Villaverde de Medina;41.307;-5.026;6
+Quintanilla-Vivar;42.416;-3.688;6
+Castellanos de Villiquera;41.051;-5.695;6
+Villarrín de Campos;41.795;-5.639;6
+Villamor de los Escuderos;41.252;-5.575;6
+Villanueva de las Manzanas;42.473;-5.480;6
+San Vicente de la Cabeza;41.807;-6.250;5
+Villalba de los Alcores;41.864;-4.861;5
+Vilvestre;41.106;-6.727;5
+Villafrechós;41.893;-5.219;5
+Villardeciervos;41.942;-6.286;5
+Villabáñez;41.631;-4.522;5
+Villamayor de Campos;41.899;-5.360;5
+Villarejo del Valle;40.286;-4.997;5
+Villalmanzo;42.048;-3.742;5
+Villademor de la Vega;42.270;-5.568;5
+Villalar de los Comuneros;41.550;-5.138;4
+Villoldo;42.248;-4.596;4
+Ayoó de Vidriales;42.130;-6.066;4
+Cabezas del Villar;40.716;-5.210;4
+Villaseco de los Reyes;41.163;-6.184;4
+Villariezo;42.270;-3.733;4
+Villagarcía de Campos;41.780;-5.192;4
+Villaviudas;41.962;-4.342;4
+Villota del Páramo;42.552;-4.849;4
+Villafranca de Duero;41.433;-5.302;4
+Villaflores;41.084;-5.234;4
+Viloria;41.446;-4.384;4
+Nueva Villa de las Torres;41.268;-5.057;4
+Villabrázaro;42.054;-5.727;4
+Villalazán;41.494;-5.589;4
+Villamandos;42.181;-5.594;4
+Villanázar;41.974;-5.780;4
+Villaescusa;41.206;-5.464;4
+Villar de Ciervo;40.738;-6.739;3
+Villahoz;42.076;-3.913;3
+Villar de Peralonso;41.032;-6.223;3
+Villangómez;42.180;-3.774;3
+Castillejo de Martín Viejo;40.697;-6.638;3
+Villamoronta;42.403;-4.699;3
+Villanueva de Azoague;41.976;-5.664;3
+Villavicencio de los Caballeros;42.059;-5.236;3
+Villalba de la Lampreana;41.743;-5.641;3
+Villalobos;41.946;-5.475;3
+Villanueva de Gumiel;41.738;-3.627;3
+Villasrubias;40.338;-6.639;3
+Campo de Villavidel;42.439;-5.528;3
+Villasbuenas;41.063;-6.597;3
+Villar de la Yegua;40.726;-6.704;3
+Villadepera;41.547;-6.133;3
+Villaveza del Agua;41.919;-5.679;3
+Monteagudo de las Vicarías;41.365;-2.170;3
+Villaherreros;42.390;-4.463;3
+Villalube;41.610;-5.545;2
+Villafruela;41.916;-3.914;2
+Villatoro;40.556;-5.113;2
+Castrillo de Villavega;42.455;-4.481;2
+Villanueva de los Caballeros;41.759;-5.248;2
+Villarrabé;42.421;-4.784;2
+Villasandino;42.371;-4.110;2
+Villagonzalo de Tormes;40.892;-5.497;2
+Villalba de Guardo;42.722;-4.823;2
+San Vicente del Palacio;41.219;-4.852;2
+Villamediana;42.050;-4.361;2
+Videmala;41.613;-6.041;2
+San Vicente de Arévalo;40.968;-4.802;2
+Villanueva del Conde;40.510;-6.012;2
+Espinosa de Villagonzalo;42.479;-4.372;2
+Villaturde;42.378;-4.671;2
+Villasarracino;42.412;-4.496;2
+Villamayor de los Montes;42.106;-3.765;2
+Villamol;42.428;-5.048;2
+Villarmayor;41.015;-5.972;2
+Villardefrades;41.724;-5.255;2
+Villavaquerín;41.664;-4.463;2
+Villalcázar de Sirga;42.317;-4.543;2
+Villaverde de Guareña;41.064;-5.525;2
+Villaseco de los Gamitos;41.036;-6.113;2
+Villavendimio;41.578;-5.343;2
+Villar de Gallimazo;40.954;-5.288;2
+Villalba de los Llanos;40.800;-5.976;2
+Villamartín de Don Sancho;42.569;-5.061;2
+Villar del Río;42.076;-2.351;2
+Villaquirán de los Infantes;42.227;-4.009;2
+Villán de Tordesillas;41.593;-4.922;2
+Villamoratiel de las Matas;42.398;-5.301;2
+Villafranca de la Sierra;40.498;-5.230;2
+Villanueva de Campeán;41.354;-5.770;2
+Villanueva del Campillo;40.576;-5.180;2
+Villanueva del Aceral;41.041;-4.854;2
+Villares de Yeltes;40.866;-6.413;2
+Villanueva de las Peras;41.935;-5.979;2
+Villaverde del Monte;42.161;-3.814;2
+Villardiegua de la Ribera;41.535;-6.183;2
+Villaferrueña;42.098;-5.858;2
+Villalbarba;41.604;-5.213;2
+Vega de Villalobos;41.971;-5.463;2
+Villodrigo;42.144;-4.095;1
+Villafuerte;41.734;-4.324;1
+Villaflor;40.759;-4.874;1
+Villanueva de Gómez;40.883;-4.716;1
+Villabraz;42.247;-5.446;1
+Villeguillo;41.253;-4.580;1
+Villameriel;42.528;-4.476;1
+Villaveza de Valverde;41.945;-5.848;1
+Villamartín de Campos;42.016;-4.664;1
+Villaescusa de Roa;41.727;-4.017;1
+Villarmentero de Esgueva;41.685;-4.546;1
+Villanueva de San Mancio;41.928;-5.012;1
+Villanueva de Argaño;42.380;-3.934;1
+Villardondiego;41.585;-5.377;1
+Villalbilla de Gumiel;41.806;-3.626;1
+Villahán;42.050;-4.131;1
+Villaciervos;41.762;-2.627;1
+Villar de Samaniego;41.117;-6.433;1
+Villaco;41.740;-4.268;1
+Villegas;42.469;-4.018;1
+Villalonso;41.598;-5.298;1
+Villasexmir;41.639;-5.065;1
+Villanuño de Valdavia;42.508;-4.519;1
+Villovieco;42.295;-4.481;1
+Villanueva del Rebollar;42.241;-4.743;1
+Villaverde-Mogina;42.160;-4.050;1
+Villacid de Campos;42.083;-5.125;1
+Villafrades de Campos;42.079;-4.971;1
+Villárdiga;41.819;-5.464;1
+Vidayanes;41.910;-5.574;1
+Vita;40.812;-5.006;1
+Villasayas;41.353;-2.610;1
+Villar de Fallaves;41.925;-5.340;1
+Villasila de Valdavia;42.532;-4.559;1
+Villamayor de Treviño;42.460;-4.119;1
+Villagómez la Nueva;42.156;-5.142;1
+Villagalijo;42.349;-3.192;1
+Villacarralón;42.190;-5.043;1
+Villalcón;42.293;-4.855;1
+Villaconancio;41.872;-4.224;1
+Villamuriel de Campos;41.947;-5.207;1
+Villaprovedo;42.517;-4.396;1
+Viñegra de Moraña;40.851;-4.921;1
+Villavellid;41.692;-5.276;1
+Villazopeque;42.198;-4.017;1
+Villalaco;42.156;-4.259;1
+Viana de Duero;41.534;-2.461;1
+Villar de Corneja;40.475;-5.433;1
+Villacidaler;42.222;-4.977;1
+Villaeles de Valdavia;42.566;-4.583;1
+Villoruebo;42.169;-3.442;1
+Villaldemiro;42.247;-3.985;1
+Muriel Viejo;41.783;-2.915;1
+Villaescusa la Sombría;42.415;-3.418;1
+Villatuelda;41.815;-3.881;1
+Viloria de Rioja;42.426;-3.101;1
+Villamuera de la Cueza;42.258;-4.689;1
+San Vicente del Valle;42.338;-3.162;1
+Villaverde de Montejo;41.522;-3.655;1
+Villanueva de Teba;42.649;-3.163;1
+Villageriz;42.119;-5.956;1
+Garganta del Villar;40.450;-5.104;1
+Vizcaínos;42.104;-3.267;1
+Villar del Ala;41.916;-2.567;1
+Villaquirán de la Puebla;42.283;-4.100;1
+Villarmuerto;41.056;-6.363;1
+Villalán de Campos;42.015;-5.236;1
+Villabaruz de Campos;42.011;-4.996;0
+Villanueva de la Condesa;42.149;-5.096;0
+Villalba de la Loma;42.175;-5.190;0
+Ahigal de Villarino;41.158;-6.380;0
+Villaseca de Arciel;41.624;-2.162;0
+Villamiel de la Sierra;42.191;-3.418;0
+Vizmanos;42.023;-2.409;0
+Villar del Campo;41.789;-2.150;0
+Villodre;42.212;-4.245;0
+Vileña;42.622;-3.323;0
+Villanueva de Carazo;41.983;-3.324;0
+Villamedianilla;42.161;-4.146;0
+Villanueva de Gormaz;41.467;-3.062;0
+Villaespasa;42.100;-3.404;0
+Villasdardo;41.004;-6.163;0
+Villarmentero de Campos;42.298;-4.500;0
+Viñas;41.773;-6.471;0
+Villaselán;42.561;-5.048;0
+#ES;Castille-La Mancha
+Villarrubia de los Ojos;39.221;-3.608;112
+Villacañas;39.624;-3.338;106
+Villafranca de los Caballeros;39.428;-3.361;52
+Villanueva de la Torre;40.582;-3.298;49
+Villa de Don Fadrique;39.615;-3.219;42
+Villamalea;39.367;-1.583;40
+Villanueva de Alcardete;39.673;-3.014;37
+Villarta de San Juan;39.238;-3.423;31
+Viso del Marqués;38.522;-3.563;29
+Villarrubia de Santiago;39.986;-3.369;29
+Villamayor de Santiago;39.731;-2.924;28
+Villanueva de la Fuente;38.695;-2.696;26
+Villasequilla de Yepes;39.876;-3.731;25
+Villahermosa;38.750;-2.871;24
+Villatobas;39.902;-3.324;24
+Villanueva de la Jara;39.433;-1.933;22
+El Viso de San Juan;40.142;-3.918;20
+Villaseca de la Sagra;39.962;-3.883;16
+Villamanrique;38.546;-2.997;15
+Villalpardo;39.467;-1.633;12
+Villagordo del Júcar;39.300;-2.067;11
+El Real de San Vicente;40.136;-4.691;11
+Villar de Olalla;40.015;-2.196;10
+Villagarcía del Llano;39.317;-1.833;9
+Villarta;39.450;-1.650;8
+Villanueva de Bogas;39.723;-3.657;8
+Villapalacios;38.575;-2.634;8
+Villarejo de Fuentes;39.788;-2.697;7
+Villamuelas;39.818;-3.735;7
+Villamiel de Toledo;39.965;-4.126;7
+Villalba de la Sierra;40.234;-2.089;7
+Villalba del Rey;40.347;-2.639;7
+Villares del Saz;39.841;-2.504;6
+Villamayor de Calatrava;38.788;-4.138;6
+Villaescusa de Haro;39.599;-2.674;6
+Villaminaya;39.712;-3.871;6
+Villarejo-Periesteban;39.872;-2.441;5
+Hinojosa de San Vicente;40.105;-4.723;5
+Villaconejos de Trabaque;40.401;-2.320;5
+Villar de Cañas;39.779;-2.564;5
+Viveros;38.773;-2.574;5
+Villanueva de San Carlos;38.622;-3.909;4
+Villaverde y Pasaconsol;39.771;-2.266;4
+Villaverde de Guadalimar;38.455;-2.518;4
+Villar del Humo;39.867;-1.633;4
+Villanueva de Alcorón;40.680;-2.251;3
+Puerto de San Vicente;39.523;-5.114;3
+Villar de Domingo García;40.237;-2.291;3
+Villavaliente;39.126;-1.457;3
+Villarrubio;39.945;-2.894;3
+Villel de Mesa;41.126;-1.991;2
+Villar de la Encina;39.637;-2.522;2
+Villatoya;39.333;-1.300;2
+Villar del Pozo;38.850;-3.964;1
+Viñuelas;40.792;-3.340;1
+Villalgordo del Marquesado;39.682;-2.509;1
+Villa de Ves;39.200;-1.233;1
+Villaseca de Uceda;40.818;-3.349;1
+Villarejo de Montalbán;39.769;-4.573;1
+Villaseca de Henares;40.961;-2.798;1
+Villares de Jadraque;41.102;-3.026;1
+Villar del Infantado;40.455;-2.479;0
+Villanueva de Argecilla;40.903;-2.914;0
+Viana de Jadraque;41.026;-2.770;0
+Villarejo de la Peñuela;40.087;-2.410;0
+Vindel;40.587;-2.381;0
+Urbanizacion Casas Viejas;38.983;-1.941;0
+#ES;Catalonia
+la Vila de Gràcia;41.403;2.157;509
+Vilapicina i la Torre Llobeta;41.429;2.174;255
+Vilanova del Camí;41.572;1.638;126
+Sant Joan de Vilatorrada;41.745;1.805;108
+la Vila Olímpica del Poblenou;41.391;2.197;94
+Sant Vicenç de Castellet;41.667;1.867;81
+Sant Vicenç de Montalt;41.579;2.509;60
+Vielha;42.702;0.796;54
+Vilafant;42.247;2.938;48
+Baró de Viver;41.446;2.199;25
+Vilablareix;41.957;2.774;22
+Sant Vicenç de Torelló;42.063;2.273;15
+Vilanova de Bellpuig;41.614;0.964;11
+Vilajuïga;42.325;3.093;11
+Vimbodí;41.401;1.051;10
+Viladrau;41.847;2.390;10
+Vilanova de Segrià;41.717;0.617;9
+Vilamalla;42.217;2.970;9
+Vilabertran;42.283;2.981;8
+Vilademuls;42.139;2.888;8
+Vilabella;41.248;1.330;8
+Vilaller;42.476;0.717;6
+Vinaixa;41.433;0.983;6
+Vilaplana;41.228;1.033;6
+Vinebre;41.185;0.589;4
+Vilanova de Sau;41.947;2.384;3
+Vilanant;42.255;2.889;3
+Vilamacolum;42.196;3.057;3
+Vilopriu;42.100;3.000;2
+Vilamaniscle;42.375;3.068;2
+Vilanova de Prades;41.349;0.957;2
+Vidrà;42.123;2.310;2
+Vilobí d'Onyar;41.883;2.750;0
+Vilobí del Penedès;41.383;1.650;0
+Vilalba dels Arcs;41.117;0.417;0
+Vila-sacra;42.266;3.018;0
+Vilanova d'Escornalbou;41.117;0.933;0
+Viladasens;42.083;2.933;0
+Viladecavalls;41.550;1.950;0
+Vilada;42.137;1.932;0
+Vidreres;41.783;2.783;0
+Sant Julià de Vilatorta;41.922;2.324;0
+Sant Pere de Vilamajor;41.683;2.383;0
+Riells i Viabrea;41.783;2.517;0
+#ES;Extremadura
+Villafranca de los Barros;38.561;-6.338;134
+Villanueva del Fresno;38.376;-7.168;36
+Orellana la Vieja;39.006;-5.534;32
+Villar del Rey;39.133;-6.848;23
+Villanueva de la Vera;40.130;-5.463;20
+Villalba de los Barros;38.613;-6.509;17
+Villar de Rena;39.077;-5.811;15
+Villagonzalo;38.863;-6.197;13
+Villagarcía de la Torre;38.300;-6.083;10
+Villar del Pedroso;39.706;-5.196;7
+Villa del Campo;40.142;-6.427;6
+Villamiel;40.186;-6.784;6
+Villanueva de la Sierra;40.202;-6.406;6
+Villasbuenas de Gata;40.179;-6.626;5
+Villamesías;39.246;-5.873;3
+Viandar de la Vera;40.122;-5.536;3
+Villar de Plasencia;40.138;-6.028;2
+Villa del Rey;39.660;-6.821;1
+Villarta de los Montes;39.214;-4.792;0
+San Vicente de Alcántara;39.361;-7.138;0
+#ES;Galicia
+Vilalba;43.298;-7.681;142
+Vilanova de Arousa;42.564;-8.828;107
+Vilasantar;43.071;-8.122;15
+Vilaxoán;42.584;-8.794;14
+Vilamartín de Valdeorras;42.414;-7.061;10
+Vilamarín;42.465;-7.891;5
+Vilariño;42.167;-7.183;2
+Vimianzo;43.110;-9.034;0
+Vilarnaz;42.401;-7.863;0
+#ES;La Rioja
+Villamediana de Iregua;42.427;-2.419;38
+San Vicente de la Sonsierra;42.563;-2.761;12
+El Villar de Arnedo;42.321;-2.095;6
+Viguera;42.309;-2.533;4
+Villoslada de Cameros;42.114;-2.674;4
+Villar de Torre;42.371;-2.864;3
+Villarta-Quintana;42.430;-3.048;2
+Villalba de Rioja;42.610;-2.887;2
+Viniegra de Abajo;42.151;-2.889;1
+Villanueva de Cameros;42.167;-2.650;1
+Villalobar de Rioja;42.491;-2.964;1
+Villavelayo;42.131;-2.986;1
+Villaverde de Rioja;42.321;-2.814;1
+Viniegra de Arriba;42.095;-2.833;0
+Villarejo;42.374;-2.887;0
+Villarroya;42.131;-2.069;0
+#ES;Madrid
+Tetuán de las Victorias;40.460;-3.697;1550
+Villaverde;40.350;-3.700;1268
+Vicálvaro;40.400;-3.600;664
+Villa de Vallecas;40.367;-3.601;652
+Vista Alegre;40.384;-3.746;474
+Casco Histórico de Vicálvaro;40.392;-3.570;355
+Bellas Vistas;40.452;-3.708;294
+El Viso;40.446;-3.684;273
+Vinateros;40.405;-3.642;169
+Villalbilla;40.430;-3.299;81
+Villarejo de Salvanés;40.167;-3.273;73
+Villa del Prado;40.279;-4.305;73
+Cuatro Vientos;40.371;-3.774;61
+Villaconejos;40.101;-3.483;30
+Soto de Viñuelas;40.610;-3.689;20
+Villamanta;40.299;-4.109;19
+Villar del Olmo;40.335;-3.234;18
+Villanueva de Perales;40.345;-4.099;10
+Villamanrique de Tajo;40.066;-3.237;7
+Villamantilla;40.338;-4.130;6
+Villavieja del Lozoya;41.004;-3.669;2
+Cadalso de los Vidrios;40.301;-4.433;0
+#ES;Murcia
+Javalí Viejo;37.988;-1.204;15
+#ES;Navarre
+Villafranca;42.279;-1.746;28
+Villatuerta;42.660;-1.992;10
+Villamayor de Monjardín;42.629;-2.105;1
+Viana;42.516;-2.371;0
+#ES;Valencia
+Villanueva de Castellón;39.077;-0.512;71
+Vilamarxant;39.569;-0.625;67
+Villalonga;38.886;-0.208;40
+Villar del Arzobispo;39.733;-0.817;36
+Villavieja;39.850;-0.183;34
+Vinalesa;39.533;-0.367;26
+Villafranca del Cid;40.429;-0.258;22
+Cuevas de Vinromá;40.310;0.121;18
+Villafamés;40.117;-0.050;17
+Viver;39.917;-0.600;14
+Villargordo del Cabriel;39.533;-1.433;7
+Villahermosa del Río;40.203;-0.420;4
+Vistabella del Maestrazgo;40.296;-0.294;4
+Daya Vieja;38.105;-0.738;3
+Castillo de Villamalefa;40.133;-0.383;1
+Villamalur;39.967;-0.400;1
+Villanueva de Viver;40.050;-0.650;1
+Villores;40.675;-0.200;1
+#FI;Central Finland
+Viitasaari;63.067;25.867;58
+#FI;Kymenlaakso
+Virolahti;60.517;27.683;28
+Virojoki;60.579;27.704;13
+#FI;North Ostrobothnia
+Vihanti;64.485;24.992;33
+#FI;North Savo
+Vieremä;63.750;27.017;34
+#FI;Pirkanmaa
+Virrat;62.248;23.780;62
+Viiala;61.210;23.767;55
+Vilppula;62.021;24.505;54
+Viljakkala;61.706;23.267;21
+Viiala;61.476;23.856;15
+Viinikka;61.488;23.782;13
+Villilä;61.494;23.616;10
+#FI;South Ostrobothnia
+Vimpeli;63.162;23.819;26
+#FI;South Savo
+Virtasalmi;62.127;27.463;11
+#FI;Southwest Finland
+VI kaupunginosa;60.455;22.270;75
+VII kaupunginosa;60.451;22.259;44
+Vinkkilä;60.683;21.717;0
+#FI;Uusimaa
+Viikki;60.222;25.024;152
+Viertola;60.295;25.023;80
+Viherlaakso;60.229;24.741;52
+Vierumäki;60.359;25.037;14
+Viikinranta;60.219;24.987;13
+Viikin Tiedepuisto;60.225;25.014;13
+#FM;Chuuk
+Lukunor Village;5.507;153.821;9
+Pulap Village;7.637;149.428;9
+Kuttu Village;5.457;153.460;9
+Moch Village;5.492;153.541;9
+Satowan Village;5.334;153.738;8
+Nomwin Village;8.433;151.746;7
+Oneop Village;5.507;153.711;5
+#FM;Yap State
+Ifalik Village;7.254;144.453;6
+Satawal Village;7.380;147.026;5
+Eauripik Village;6.684;143.078;1
+#FO;Eysturoy
+Við Sjógv;62.120;-6.750;12
+#FO;Norðoyar
+Viðareiði;62.360;-6.531;0
+#FR;Auvergne-Rhône-Alpes
+Villars;45.468;4.355;87
+Vizille;45.078;5.771;80
+Villard-Bonnot;45.235;5.883;74
+Ville-la-Grand;46.203;6.250;70
+Vif;45.057;5.672;69
+Viriat;46.255;5.216;58
+Saint-Martin-le-Vinoux;45.203;5.716;56
+Vic-le-Comte;45.643;3.246;46
+Villars-les-Dombes;46.002;5.032;46
+Cours-la-Ville;46.100;4.317;45
+Villerest;45.995;4.035;44
+Villard-de-Lans;45.072;5.556;43
+Vinay;45.208;5.406;38
+Viuz-en-Sallaz;46.147;6.408;37
+Viviers;44.483;4.689;36
+Viry;46.113;6.038;34
+Creuzier-le-Vieux;46.163;3.433;31
+Villeneuve-de-Berg;44.557;4.502;27
+Bâgé-la-Ville;46.316;4.941;26
+Villaz;45.951;6.194;23
+Saint-Victor;46.395;2.608;20
+Vic-sur-Cère;44.980;2.625;19
+Vernoux-en-Vivarais;44.896;4.645;19
+Saint-Victor-de-Cessieu;45.541;5.391;18
+Sathonay-Village;45.833;4.878;18
+Villié-Morgon;46.162;4.681;17
+Viviers-du-Lac;45.650;5.900;16
+Vimines;45.546;5.865;16
+Villemoirieu;45.719;5.226;16
+Saint-Jean-le-Vieux;46.030;5.388;15
+Saint-Vincent-de-Mercuze;45.372;5.954;15
+Violay;45.853;4.360;14
+Viriville;45.316;5.204;14
+Villefranche-d'Allier;46.397;2.857;13
+Villereversure;46.185;5.383;13
+Villette-de-Vienne;45.590;4.915;13
+Viuz-la-Chiésaz;45.812;6.066;12
+Saint-Georges-Haute-Ville;45.557;4.098;12
+Vieille-Brioude;45.265;3.405;12
+Villevocance;45.225;4.588;11
+Ville-sous-Anjou;45.373;4.851;11
+Villebois;45.848;5.433;11
+Vinsobres;44.333;5.062;11
+Saint-André-sur-Vieux-Jonc;46.159;5.148;11
+Virieu-le-Grand;45.848;5.651;10
+Villebret;46.267;2.639;10
+Villargondran;45.264;6.377;10
+Virieu;45.484;5.476;10
+Villeneuve;46.021;4.836;10
+Les Villards-sur-Thônes;45.914;6.375;10
+Saint-Vincent;45.144;3.909;10
+Villeneuve-sur-Allier;46.660;3.248;10
+Villemontais;45.981;3.955;10
+Villeneuve-de-Marc;45.477;5.101;10
+Saint-Victor-de-Morestel;45.700;5.500;9
+Saint-Victor-sur-Rhins;46.004;4.282;9
+Saint-Vincent-de-Boisset;46.008;4.122;9
+Charbonnières-les-Vieilles;45.995;2.998;9
+Le Vigean;45.227;2.354;9
+Les Villettes;45.235;4.183;9
+Saint-Victor;45.101;4.672;9
+Saint-Haon-le-Vieux;46.075;3.906;9
+Laurac-en-Vivarais;44.509;4.290;9
+Saint-Cyr-les-Vignes;45.670;4.297;9
+Vignieu;45.634;5.427;8
+Vion;45.110;4.807;8
+Saint-Sorlin-de-Vienne;45.467;4.933;8
+Ville-en-Sallaz;46.145;6.421;7
+Virignin;45.719;5.713;7
+Vinzier;46.349;6.619;7
+Vollore-Ville;45.785;3.600;7
+Saint-Victor-Malescours;45.292;4.312;7
+Villard-sur-Doron;45.726;6.540;7
+Ville-sur-Jarnioux;45.962;4.608;7
+Villechenève;45.813;4.406;6
+Saint-Vincent-de-Barrès;44.662;4.709;6
+Saint-Vital;45.628;6.299;6
+Colombier-le-Vieux;45.066;4.697;6
+Entremont-le-Vieux;45.433;5.883;6
+Villarodin;45.208;6.710;5
+Villedieu;44.999;3.064;5
+Villers;46.121;4.221;5
+Villemotier;46.347;5.321;5
+#FR;Bourgogne-Franche-Comté
+Villeneuve-sur-Yonne;48.082;3.297;56
+Villers-le-Lac;47.063;6.667;44
+Villeneuve-la-Guyard;48.341;3.062;27
+Château-Chinon(Ville);47.067;3.933;27
+Vieux-Charmont;47.522;6.837;26
+Saint-Léger-des-Vignes;46.841;3.455;21
+Champlitte-la-Ville;47.613;5.532;19
+Pouilley-les-Vignes;47.258;5.936;19
+Villeblevin;48.324;3.080;16
+Villersexel;47.551;6.433;16
+La Roche-Vineuse;46.345;4.720;14
+Virey-le-Grand;46.833;4.867;14
+Vercel-Villedieu-le-Camp;47.183;6.401;13
+Vinneuf;48.348;3.140;13
+Vitteaux;47.397;4.542;12
+Gray-la-Ville;47.439;5.573;11
+Joux-la-Ville;47.622;3.862;11
+Saint-Bris-le-Vineux;47.744;3.649;11
+Vitry-en-Charollais;46.783;4.050;10
+Viré;46.450;4.843;10
+Vincelles;47.703;3.633;10
+Coulanges-la-Vineuse;47.701;3.582;10
+Villefargeau;47.780;3.503;9
+Villers-les-Pots;47.217;5.350;9
+Norges-la-Ville;47.407;5.077;9
+Viry;46.299;5.738;9
+Vignoles;47.029;4.888;8
+Vinzelles;46.273;4.768;7
+Villethierry;48.264;3.074;7
+Villevieux;46.737;5.464;7
+Villard-Saint-Sauveur;46.360;5.862;7
+Villette-lès-Dole;47.046;5.497;7
+Villemanoche;48.300;3.181;6
+Montacher-Villegardin;48.167;3.033;6
+Vieilley;47.336;6.080;6
+Mailly-la-Ville;47.601;3.682;6
+Berzé-la-Ville;46.363;4.704;5
+Villapourçon;46.949;3.959;5
+Villefranche;47.933;3.133;5
+Villers-le-Sec;47.599;6.220;5
+#FR;Brittany
+Noyal-sur-Vilaine;48.112;-1.525;48
+Servon-sur-Vilaine;48.121;-1.461;33
+Pommerit-le-Vicomte;48.620;-3.089;18
+Vignoc;48.248;-1.782;12
+Châteauneuf-d'Ille-et-Vilaine;48.561;-1.930;12
+Saint-Vincent-sur-Oust;47.700;-2.147;12
+Le Vieux-Marché;48.600;-3.450;11
+Le Vivier-sur-Mer;48.602;-1.775;11
+Saint-Jean-sur-Vilaine;48.117;-1.361;10
+Vildé-Guingalan;48.438;-2.159;9
+Vieux-Vy-sur-Couesnon;48.342;-1.489;9
+Sainte-Anne-sur-Vilaine;47.730;-1.826;9
+La Vicomté-sur-Rance;48.489;-1.983;8
+Visseiche;47.956;-1.302;7
+La Ville-ès-Nonais;48.548;-1.953;7
+Bréal-sous-Vitré;48.104;-1.061;6
+#FR;Centre-Val de Loire
+Vineuil;47.584;1.376;70
+Villemandeur;47.987;2.718;65
+La Ville-aux-Dames;47.396;0.768;49
+La Chaussée-Saint-Victor;47.616;1.368;43
+Villefranche-sur-Cher;47.300;1.767;26
+Villedieu-sur-Indre;46.846;1.540;24
+Villebarou;47.623;1.323;23
+Marcilly-en-Villette;47.765;2.023;20
+Pithiviers-le-Vieil;48.163;2.209;20
+Vignoux-sur-Barangeon;47.201;2.173;19
+Vitry-aux-Loges;47.933;2.267;18
+Vienne-en-Val;47.800;2.135;16
+Villemeux-sur-Eure;48.673;1.465;16
+Ménestreau-en-Villette;47.700;2.023;15
+Villedômer;47.547;0.888;13
+Villiers-le-Morhier;48.620;1.563;13
+La Ville-aux-Clercs;47.918;1.085;12
+Villiers-sur-Loir;47.805;0.998;12
+Saint-Viâtre;47.524;1.933;12
+Vineuil;46.900;1.635;11
+Villandry;47.340;0.510;11
+Vimory;47.948;2.687;11
+Saint-Ouen-les-Vignes;47.467;0.995;10
+Villaines-les-Rochers;47.222;0.496;10
+Villorceau;47.801;1.597;10
+Viglain;47.728;2.303;9
+Villeperdue;47.202;0.635;8
+La Ferté-Vidame;48.612;0.901;8
+Vicq-sur-Nahon;47.106;1.539;8
+Villerbon;47.663;1.372;8
+Yèvre-la-Ville;48.145;2.326;8
+Vignoux-sous-les-Aix;47.188;2.465;7
+Villeloin-Coulangé;47.141;1.223;7
+Villentrois;47.194;1.463;6
+Villiers-au-Bouin;47.575;0.313;6
+Villemurlin;47.686;2.335;6
+Parçay-sur-Vienne;47.106;0.477;6
+Villeherviers;47.367;1.800;5
+Marcilly-sur-Vienne;47.043;0.540;5
+Villerable;47.758;1.031;5
+Villemoutiers;47.995;2.560;5
+#FR;Corsica
+Vico;42.167;8.799;9
+Vivario;42.171;9.171;5
+#FR;Grand Est
+Villerupt;49.467;5.932;98
+Saint-Julien-les-Villas;48.271;4.099;65
+Vittel;48.201;5.948;57
+Villers-Semeuse;49.742;4.747;35
+Vivier-au-Court;49.733;4.829;34
+Village-Neuf;47.607;7.570;33
+Vieux-Thann;47.804;7.121;31
+Villenauxe-la-Grande;48.583;3.550;27
+Vitry-sur-Orne;49.266;6.111;24
+Vincey;48.337;6.331;22
+Pont-Saint-Vincent;48.605;6.098;21
+Dambach-la-Ville;48.324;7.425;21
+Vireux-Wallerand;50.082;4.730;20
+Vireux-Molhain;50.079;4.724;18
+Villé;48.343;7.303;17
+Vic-sur-Seille;48.782;6.531;16
+Vigneulles-lès-Hattonchâtel;48.982;5.705;15
+Villiers-en-Lieu;48.668;4.898;14
+Villers-la-Montagne;49.472;5.825;14
+Vigy;49.204;6.299;13
+Vignot;48.774;5.609;13
+Ville-sous-la-Ferté;48.121;4.790;13
+Villey-Saint-Étienne;48.733;5.979;11
+Roussy-le-Village;49.457;6.174;10
+Montreux-Vieux;47.618;7.022;9
+Vitry-en-Perthois;48.748;4.627;8
+Villers-Allerand;49.165;4.026;8
+Viterne;48.588;6.030;7
+Villechétif;48.312;4.143;7
+Virey-sous-Bar;48.140;4.311;7
+Villegusien-le-Lac;47.736;5.321;7
+Viviers-sur-Chiers;49.473;5.633;6
+Vienne-le-Château;49.191;4.887;6
+Ville-en-Vermois;48.615;6.254;6
+Ville-Houdlémont;49.546;5.648;6
+Villers-Marmery;49.135;4.196;6
+Vieux-Ferrette;47.503;7.301;6
+Ville-en-Tardenois;49.181;3.800;5
+Saint-Germain-la-Ville;48.882;4.448;5
+Villers-la-Chèvre;49.503;5.696;5
+Villemoyenne;48.179;4.227;5
+Villiers-le-Sec;48.104;5.062;5
+Sanry-lès-Vigy;49.183;6.280;5
+Vinay;49.011;3.899;5
+#FR;Hauts-de-France
+Vieux-Condé;50.459;3.567;108
+Villers-Cotterêts;49.253;3.090;101
+Vendin-le-Vieil;50.474;2.867;67
+Villers-Saint-Paul;49.289;2.490;62
+Vimy;50.372;2.810;48
+Vitry-en-Artois;50.327;2.980;47
+Villers-Bretonneux;49.868;2.517;40
+Violaines;50.542;2.789;37
+Orry-la-Ville;49.133;2.511;35
+Feuquières-en-Vimeu;50.060;1.605;24
+Villeneuve-Saint-Germain;49.380;3.360;23
+Villers-Outréaux;50.036;3.299;23
+Vieux-Berquin;50.695;2.644;23
+Vignacourt;50.012;2.197;22
+Villers-sous-Saint-Leu;49.212;2.395;20
+Viry-Noureuil;49.632;3.243;20
+Vic-sur-Aisne;49.406;3.112;18
+Vineuil-Saint-Firmin;49.200;2.496;15
+Villers-Bocage;49.998;2.317;15
+Beaucamps-le-Vieux;49.846;1.783;14
+Villers-sur-Coudun;49.483;2.805;14
+Viesly;50.153;3.462;14
+Villers-Pol;50.285;3.614;13
+Villers-en-Cauchies;50.226;3.404;12
+Vicq;50.407;3.603;12
+Vieille-Église;50.928;2.077;12
+Coudekerque-Village;51.000;2.417;11
+Villeneuve-les-Sablons;49.238;2.078;11
+Viels-Maisons;48.897;3.396;10
+Villers-Saint-Sépulcre;49.366;2.215;9
+Muille-Villette;49.728;3.068;8
+Villereau;50.256;3.665;8
+Tours-en-Vimeu;50.035;1.684;7
+Vivaise;49.621;3.561;7
+Vieille-Chapelle;50.591;2.701;7
+Ville;49.553;2.939;7
+Les Rues-des-Vignes;50.096;3.239;7
+Villers-au-Tertre;50.302;3.182;7
+Villeneuve-sur-Verberie;49.275;2.690;7
+Villers-Guislain;50.041;3.155;7
+Villers-Faucon;49.978;3.102;6
+Vieux-Moulin;49.393;2.933;6
+Villers-Saint-Frambourg;49.255;2.640;6
+Villequier-Aumont;49.658;3.206;6
+Vis-en-Artois;50.248;2.939;6
+Landouzy-la-Ville;49.861;4.047;5
+Neuville-Vitasse;50.248;2.820;5
+Vieux-Mesnil;50.253;3.861;5
+Acheux-en-Vimeu;50.065;1.676;5
+Coupelle-Vieille;50.524;2.100;5
+Villers-Saint-Barthélemy;49.397;1.949;5
+#FR;New Aquitaine
+Le Palais-sur-Vienne;45.864;1.323;59
+Saint-Vincent-de-Tyrosse;43.661;-1.304;59
+Aixe-sur-Vienne;45.797;1.136;57
+Condat-sur-Vienne;45.793;1.232;44
+Verneuil-sur-Vienne;45.849;1.127;36
+Vivonne;46.430;0.264;31
+Boyard-Ville;45.967;-1.243;30
+Saint-Vincent-de-Paul;43.744;-1.007;26
+Villeneuve-de-Marsan;43.893;-0.307;23
+Villefranque;43.437;-1.453;21
+Vouneuil-sur-Vienne;46.718;0.540;20
+Cenon-sur-Vienne;46.774;0.537;18
+Le Vigen;45.752;1.289;17
+Saint-Vivien-de-Médoc;45.431;-1.036;16
+Virazeil;44.507;0.220;16
+Cabanac-et-Villagrains;44.600;-0.550;15
+Saint-Victurnien;45.878;1.013;15
+Vieux-Boucau-les-Bains;43.786;-1.404;15
+Saint-Viance;45.218;1.453;15
+Saint-Brice-sur-Vienne;45.880;0.954;14
+La Villedieu-du-Clain;46.455;0.370;14
+Villiers-en-Plaine;46.409;-0.537;13
+Saint-Vite;44.473;0.940;13
+Villeréal;44.637;0.743;13
+Vianne;44.197;0.321;13
+Vigeois;45.379;1.517;12
+Villegouge;44.967;-0.308;12
+Saint-Vincent-de-Paul;44.954;-0.469;11
+Saint-Hilaire-de-Villefranche;45.851;-0.530;11
+Vicq-sur-Breuilh;45.646;1.382;11
+Vielle-Saint-Girons;43.950;-1.300;11
+Sauviat-sur-Vige;45.907;1.607;11
+Villefagnan;46.013;0.079;11
+Viennay;46.690;-0.244;11
+Exideuil-sur-Vienne;45.886;0.674;11
+Mouliets-et-Villemartin;44.833;-0.017;11
+Villedoux;46.241;-1.068;10
+Chaillac-sur-Vienne;45.879;0.872;10
+Virsac;45.033;-0.450;10
+Saint-Jean-le-Vieux;43.165;-1.194;10
+Le Grand-Village-Plage;45.861;-1.237;10
+Saillat-sur-Vienne;45.872;0.816;9
+Villefranche-de-Lonchat;44.949;0.056;9
+Vindelle;45.720;0.121;9
+Ansac-sur-Vienne;45.994;0.646;9
+Saint-Vivien;46.079;-1.053;9
+Villandraut;44.458;-0.373;9
+Virelade;44.666;-0.382;9
+Villamblard;45.022;0.540;9
+Villefranche-du-Périgord;44.631;1.076;8
+Saint-Romain-la-Virvée;44.966;-0.400;8
+Vitrac;44.831;1.226;8
+Villetoureix;45.264;0.343;8
+Viodos;43.241;-0.881;8
+Villebois-Lavalette;45.483;0.279;8
+Saint-Martin-le-Vieux;45.745;1.119;8
+Saint-Laurent-des-Vignes;44.816;0.454;8
+Le Vigeant;46.225;0.650;8
+Villeneuve-la-Comtesse;46.098;-0.505;8
+Vicq-sur-Gartempe;46.721;0.862;8
+Vieux Vouzan;45.599;0.345;7
+Vaux-sur-Vienne;46.913;0.567;6
+Nieul-le-Virouil;45.408;-0.531;6
+Saint-Vincent-la-Châtre;46.221;-0.037;6
+Vignols;45.320;1.390;6
+Vitré;46.283;-0.198;6
+Mourioux-Vieilleville;46.083;1.650;6
+Villejésus;45.895;0.030;6
+Villars;45.420;0.754;6
+Villeton;44.375;0.288;6
+Saint-Vincent-de-Connezac;45.164;0.397;5
+Vitrac-Saint-Vincent;45.796;0.494;5
+Vignonet;44.844;-0.163;5
+#FR;Normandy
+Vire;48.838;-0.889;146
+Vimoutiers;48.928;0.198;40
+Villedieu-les-Poêles;48.833;-1.217;39
+Condé-sur-Vire;49.050;-1.033;31
+Villers-Bocage;49.080;-0.654;30
+Torigni-sur-Vire;49.037;-0.982;26
+Villers-sur-Mer;49.323;0.000;26
+Saint-Sauveur-le-Vicomte;49.385;-1.533;23
+Saint-Vigor-le-Grand;49.282;-0.686;20
+Villers-Écalles;49.541;0.919;18
+Saint-Germain-Village;49.349;0.503;16
+Saint-Martin-du-Vivier;49.467;1.167;15
+Tessy-sur-Vire;48.974;-1.061;15
+Roncherolles-sur-le-Vivier;49.467;1.183;11
+Virey;48.584;-1.133;10
+Villiers-en-Désœuvre;48.950;1.500;8
+Ouilly-le-Vicomte;49.183;0.223;8
+Le Vieil-Évreux;49.005;1.238;8
+Virandeville;49.569;-1.726;8
+Villequier;49.513;0.673;8
+Villerville;49.401;0.128;7
+Viessoix;48.839;-0.800;7
+Villy-Bocage;49.096;-0.643;7
+Saint-Georges-du-Vièvre;49.244;0.585;7
+Saint-Martin-du-Vieux-Bellême;48.381;0.543;7
+Vieux-Manoir;49.569;1.297;7
+Vieux-Rouen-sur-Bresle;49.834;1.720;7
+Villers-sur-le-Roule;49.197;1.326;6
+La Vieille-Lyre;48.917;0.750;6
+Vieux;49.107;-0.434;6
+Vittefleur;49.821;0.637;6
+Villons-les-Buissons;49.240;-0.410;6
+Vibeuf;49.693;0.904;5
+Vimont;49.122;-0.199;5
+Sainte-Suzanne-sur-Vire;49.062;-1.059;5
+Villers-Canivet;48.941;-0.256;5
+Saint-Vincent-Cramesnil;49.503;0.360;5
+La Mancellière-sur-Vire;49.069;-1.071;5
+Crosville-la-Vieille;49.158;0.934;5
+Savigny-le-Vieux;48.521;-1.049;5
+#FR;Occitanie
+Villefranche-de-Rouergue;44.352;2.037;140
+Villeneuve-lès-Avignon;43.968;4.793;135
+Villeneuve-Tolosane;43.523;1.341;93
+Villeneuve-lès-Maguelone;43.532;3.860;83
+Villemur-sur-Tarn;43.867;1.503;56
+Vic-en-Bigorre;43.387;0.055;54
+Vias;43.312;3.418;49
+Saint-Privat-des-Vieux;44.144;4.129;45
+Villeneuve-de-la-Raho;42.637;2.917;40
+Vic-Fezensac;43.759;0.303;38
+Villefranche-de-Lauragais;43.400;1.717;37
+Villeneuve-lès-Béziers;43.315;3.280;36
+Lunel-Viel;43.679;4.093;36
+Villemoustaussou;43.253;2.364;29
+Jonquières-Saint-Vincent;43.828;4.563;29
+Vic-la-Gardiole;43.491;3.797;28
+Villelongue-de-la-Salanque;42.727;2.982;27
+Aigues-Vives;43.740;4.180;25
+Villeveyrac;43.501;3.606;25
+Palau-del-Vidre;42.572;2.961;23
+Vinassan;43.204;3.075;22
+Villeneuve;44.437;2.031;21
+Balaruc-le-Vieux;43.461;3.685;20
+Vinça;42.645;2.528;18
+Viviers-lès-Montagnes;43.555;2.177;17
+Saint-Victor-la-Coste;44.062;4.642;17
+Viviez;44.557;2.216;16
+Villeneuve-de-Rivière;43.121;0.666;16
+Villegailhenc;43.269;2.355;15
+Villevieille;43.788;4.098;13
+Le Vigan-en-Quercy;44.741;1.439;13
+Vilallonga dels Monts;42.526;2.904;13
+Villaudric;43.830;1.432;12
+Villepinte;43.282;2.087;12
+Villeneuve-d'Olmes;42.908;1.821;12
+Villeneuve-la-Rivière;42.694;2.801;12
+Villeneuve-la-Comptal;43.287;1.921;11
+Vielmur-sur-Agout;43.617;2.100;11
+Villefranche-d'Albigeois;43.896;2.330;11
+Villeneuve-lès-Bouloc;43.769;1.426;11
+Villenouvelle;43.436;1.663;10
+Villetelle;43.732;4.137;10
+Le Malzieu-Ville;44.856;3.330;10
+Vieille-Toulouse;43.524;1.442;10
+Villemolaque;42.589;2.838;10
+Vigoulet;43.507;1.459;10
+Villalier;43.257;2.413;10
+Villebrumier;43.908;1.456;10
+Viols-le-Fort;43.743;3.704;10
+Villasavary;43.221;2.038;9
+Villematier;43.829;1.509;9
+Villeneuve-Minervois;43.315;2.462;9
+Villegly;43.287;2.440;8
+Villefranche-de-Panat;44.089;2.705;8
+Villecomtal-sur-Arros;43.400;0.200;8
+Lafitte-Vigordane;43.300;1.162;7
+Villemade;44.075;1.288;7
+Villariès;43.751;1.491;7
+Villefort;44.440;3.932;7
+Viane;43.737;2.584;7
+Saint-Vincent-de-Barbeyrargues;43.707;3.878;6
+Villesèquelande;43.238;2.232;6
+Saint-Victor-de-Malcap;44.248;4.221;6
+Viella;43.599;-0.139;6
+Villeneuve-du-Paréage;43.154;1.637;6
+Viala-du-Tarn;44.072;2.877;5
+Vicdessos;42.770;1.498;5
+Vialas;44.334;3.896;5
+Vingrau;42.849;2.778;5
+Aigues-Vives;42.997;1.876;5
+Le Vigan;43.991;3.606;0
+#FR;Pays de la Loire
+Vigneux-de-Bretagne;47.325;-1.737;51
+Vihiers;47.146;-0.535;41
+Vieillevigne;46.972;-1.434;35
+Villaines-la-Juhel;48.345;-0.280;33
+Cossé-le-Vivien;47.945;-0.912;29
+La Chaize-le-Vicomte;46.673;-1.292;29
+Saint-Florent-le-Vieil;47.361;-1.015;28
+Villevêque;47.561;-0.424;28
+Vibraye;48.060;0.735;27
+Pellouailles-les-Vignes;47.522;-0.440;23
+Villedieu-la-Blouère;47.147;-1.063;22
+Vivy;47.326;-0.056;21
+Saint-Viaud;47.256;-2.019;20
+Vix;46.364;-0.860;17
+Saint-Vincent-des-Landes;47.656;-1.495;14
+Villebernier;47.254;-0.031;14
+Le Vieil-Baugé;47.532;-0.119;13
+Saint-Léger-les-Vignes;47.136;-1.732;12
+Vion;47.819;-0.239;12
+Saint-Vincent-sur-Graon;46.517;-1.390;11
+Nuillé-sur-Vicoin;47.985;-0.783;11
+Villiers-Charlemagne;47.922;-0.676;10
+La Salle-de-Vihiers;47.156;-0.637;10
+Saint-Pierre-le-Vieux;46.387;-0.750;9
+Saint-Vincent-sur-Jard;46.415;-1.549;9
+Saint-Vincent-du-Lorouër;47.825;0.489;9
+Vivoin;48.234;0.156;9
+Marcillé-la-Ville;48.306;-0.495;8
+Villaines-sous-Malicorne;47.764;-0.099;8
+Torcé-Viviers-en-Charnie;48.100;-0.267;8
+Chantenay-Villedieu;47.921;-0.161;8
+Villepot;47.776;-1.278;7
+Saint-Vincent-Sterlanges;46.741;-1.087;6
+Villaines-sous-Lucé;47.866;0.482;6
+Villemoisan;47.464;-0.893;5
+#FR;Provence-Alpes-Côte d'Azur
+Villeneuve-Loubet;43.658;7.122;144
+La Villette;43.312;5.374;83
+Vieille Chapelle;43.245;5.378;82
+Vidauban;43.427;6.432;79
+Villefranche-sur-Mer;43.704;7.311;71
+Saint-Victoret;43.420;5.234;71
+Marseille Saint-Victor;43.290;5.368;69
+La Viste;43.359;5.356;68
+Vieille Ville;43.697;7.277;64
+Pont de Vivaux;43.276;5.416;41
+Villeneuve;44.945;6.565;34
+Puget-Ville;43.290;6.136;33
+Villeneuve;43.894;5.863;33
+Vinon-sur-Verdon;43.725;5.812;33
+Villelaure;43.711;5.434;31
+Sainte-Cécile-les-Vignes;44.245;4.886;23
+Solliès-Ville;43.183;6.038;22
+Visan;44.315;4.950;17
+Violès;44.162;4.955;17
+Villar-Saint-Pancrace;44.873;6.627;15
+Oppède le Vieux;43.828;5.161;13
+Villecroze;43.582;6.276;12
+Villes-sur-Auzon;44.057;5.234;11
+Châteauneuf-Villevieille;43.808;7.297;10
+Saint-Romain-en-Viennois;44.258;5.109;8
+Villars;43.923;5.406;7
+Vins-sur-Caramy;43.434;6.142;6
+Villars-sur-Var;43.937;7.097;6
+Villedieu;44.284;5.035;5
+Viens;43.895;5.565;5
+#FR;Île-de-France
+Saint-Vincent de Paul;48.881;2.355;203
+Villetaneuse;48.958;2.342;120
+Ville-d'Avray;48.824;2.193;114
+Villebon-sur-Yvette;48.706;2.240;100
+Villepreux;48.828;1.998;99
+Chanteloup-les-Vignes;48.976;2.033;95
+Villecresnes;48.720;2.539;90
+Paray-Vieille-Poste;48.714;2.363;76
+Villemoisson-sur-Orge;48.666;2.337;72
+Saint-Thibault-des-Vignes;48.871;2.680;65
+La Ville-du-Bois;48.655;2.268;62
+Marly-la-Ville;49.082;2.503;60
+Villabé;48.589;2.451;51
+Villennes-sur-Seine;48.941;1.991;51
+Viarmes;49.131;2.371;50
+L'Étang-la-Ville;48.870;2.057;46
+Villiers-sur-Orge;48.660;2.300;40
+Villenoy;48.941;2.860;39
+Villiers-Saint-Fréderic;48.817;1.883;26
+Cernay-la-Ville;48.673;1.974;18
+Limetz-Villez;49.067;1.550;18
+Villeneuve-le-Comte;48.814;2.830;18
+Villevaudé;48.918;2.652;18
+Villejust;48.683;2.236;17
+Villiers-sur-Morin;48.861;2.878;17
+Villeneuve-sur-Bellot;48.862;3.341;12
+Villiers-le-Bâcle;48.728;2.119;12
+Villiers-Saint-Georges;48.650;3.408;11
+Vigny;49.079;1.928;11
+Moussy-le-Vieux;49.047;2.625;11
+Gometz-la-Ville;48.672;2.129;11
+Fontenay-le-Vicomte;48.548;2.399;9
+Villemaréchal;48.267;2.867;9
+Isles-lès-Villenoy;48.912;2.827;9
+Bernay-Vilbert;48.677;2.937;9
+Villiers-sous-Grez;48.319;2.648;8
+Villiers-Adam;49.064;2.234;8
+Villecerf;48.328;2.847;8
+Vieille-Église-en-Yvelines;48.667;1.877;8
+Ville-Saint-Jacques;48.343;2.899;7
+Neauphle-le-Vieux;48.815;1.862;7
+Villeneuve-Saint-Denis;48.816;2.794;7
+Villeron;49.058;2.542;7
+Villemer;48.301;2.824;7
+Villeconin;48.514;2.125;7
+Villiers-le-Mahieu;48.861;1.772;6
+Villeneuve-sur-Auvers;48.475;2.248;6
+Villeroy;48.983;2.782;6
+Villaines-sous-Bois;49.076;2.358;6
+Videlles;48.465;2.430;6
+Villeneuve-sous-Dammartin;49.035;2.641;6
+La Villeneuve-en-Chevrie;49.015;1.527;6
+Villeneuve-les-Bordes;48.483;3.049;6
+Bannost-Villegagnon;48.678;3.192;5
+Villette;48.928;1.692;5
+#GB;England
+Vincent Square;51.493;-0.132;103
+Virginia Water;51.403;-0.567;30
+Southchurch Village;51.540;0.729;20
+Hardwick Village;53.274;-1.043;19
+Wood Street Village;51.251;-0.637;16
+#GB;Scotland
+Glenochil Village;56.141;-3.814;8
+Quarrier's Village;55.866;-4.623;8
+#GD;Saint Mark Parish
+Victoria;12.190;-61.707;23
+#GP;Guadeloupe
+Vieux-Habitants;16.059;-61.767;77
+#GR;Attica
+Vília;38.167;23.337;25
+#GR;Central Greece
+Víniani;38.989;21.687;8
+#GR;Crete
+Violí Charáki;35.359;24.439;28
+#GR;Ionian Islands
+Virós;39.583;19.883;12
+#GR;South Aegean
+Vívlos;37.058;25.408;7
+#GR;Thessaly
+Ágios Vissaríonas;39.471;21.619;9
+#GT;Escuintla
+San Vicente Pacaya;14.415;-90.636;72
+#GT;Retalhuleu
+San Andrés Villa Seca;14.578;-91.585;51
+#GT;Santa Rosa Department
+Pueblo Nuevo Viñas;14.226;-90.476;42
+#GT;Sololá
+Santa María Visitación;14.717;-91.308;15
+#GU;Agana Heights
+Agana Heights Village;13.466;144.748;39
+#GU;Agat
+Agat Village;13.383;144.660;33
+#GU;Asan
+Asan-Maina Village;13.472;144.717;21
+#GU;Barrigada
+Barrigada Village;13.469;144.799;89
+#GU;Chalan Pago-Ordot
+Chalan Pago-Ordot Village;13.447;144.759;68
+#GU;Hagatna
+Hagåtña Village;13.473;144.758;11
+#GU;Inarajan
+Inarajan Village;13.274;144.748;31
+#GU;Merizo
+Merizo Village;13.266;144.669;22
+#GU;Mongmong-Toto-Maite
+Mongmong-Toto-Maite Village;13.469;144.782;68
+#GU;Piti
+Piti Village;13.463;144.693;17
+#GU;Santa Rita
+Santa Rita Village;13.386;144.672;75
+#GU;Sinajana
+Sinajana Village;13.463;144.754;29
+#GU;Talofofo
+Talofofo Village;13.355;144.758;32
+#GU;Umatac
+Umatac Village;13.298;144.663;9
+#GU;Yona
+Yona Village;13.410;144.777;65
+#GY;Demerara-Mahaica
+Mahaica Village;6.682;-57.922;49
+#GY;Mahaica-Berbice
+Mahaicony Village;6.572;-57.806;21
+#HK;Eastern District
+Victoria Park;22.285;114.191;135
+Healthy Village;22.291;114.206;53
+#HK;Southern District
+Baguio Villa;22.262;114.134;53
+#HK;Wong Tai Sin District
+Grand View Garden;22.341;114.208;66
+#HN;Copán Department
+Vivistorio;14.900;-88.733;9
+#HN;Cortés Department
+Pimienta Vieja;15.233;-87.967;88
+#HN;Francisco Morazán Department
+Villa de San Francisco;14.167;-86.967;108
+Villa Nueva;14.032;-87.141;23
+#HN;Lempira Department
+Virginia;14.017;-88.567;26
+La Virtud;14.061;-88.695;13
+#HN;Santa Bárbara Department
+San Vicente Centenario;14.890;-88.285;36
+#HN;Yoro Department
+Victoria;15.504;-87.826;29
+#HR;County of Osijek-Baranja
+Višnjevac;45.569;18.614;59
+Kneževi Vinogradi;45.750;18.733;13
+Viljevo;45.751;18.063;10
+Viškovci;45.345;18.462;9
+#HR;Dubrovnik-Neretva
+Vid;43.080;17.626;7
+#HR;Istria
+Vinež;45.098;14.107;12
+Višnjan - Visignano;45.276;13.721;7
+Vinkuran;44.836;13.862;7
+Vižinada;45.329;13.759;3
+#HR;Koprivnica-Križevci
+Virje;46.067;16.990;28
+Novo Virje;46.091;17.152;10
+#HR;Međimurje
+Donji Vidovec;46.329;16.787;12
+#HR;Požega-Slavonia
+Vidovci;45.333;17.715;13
+#HR;Primorje-Gorski Kotar
+Viškovo;45.376;14.384;36
+Novi Vinodolski;45.128;14.789;33
+#HR;Split-Dalmatia
+Donji Vinjani;43.446;17.241;17
+Vis;43.062;16.183;16
+Gornji Vinjani;43.484;17.236;12
+Vinišće;43.490;16.113;7
+#HR;Varaždin
+Vinica;46.336;16.149;10
+Vidovec;46.283;16.241;8
+Vinogradi Ludbreški;46.235;16.629;7
+Donja Višnjica;46.293;16.011;5
+Visoko;46.090;16.325;5
+#HR;Virovitica-Podravina
+Virovitica;45.834;17.386;135
+#HR;Zadar
+Vir;44.303;15.085;30
+#HU;Baranya
+Villány;45.869;18.454;27
+#HU;Budapest
+Budapest VIII. kerület;47.489;19.070;822
+#HU;Nógrád
+Vizslás;48.052;19.820;11
+#HU;Pest County
+Visegrád;47.785;18.971;17
+#ID;West Java
+VILLA PERMATA HIJAU;-6.042;106.085;10
+#IE;Ulster
+Virginia;53.834;-7.076;26
+#IL;Central District
+Kefar Vitqin;32.380;34.875;20
+#IN;Assam
+Ambicapur Pt VIII;24.821;92.775;117
+Forest Village Lakhipathar;27.453;95.581;61
+#IN;Chhattisgarh
+Visrampuree;20.079;81.772;96
+#IN;Delhi
+Yamuna Vihar;28.699;77.274;100
+#IN;Gujarat
+Viramgām;23.126;72.050;558
+Vīsāvadar;21.340;70.750;195
+Vinchia;22.210;71.380;124
+Virpur;23.189;73.480;102
+Vijayanagar;23.997;73.286;61
+Vithal Udyognagar INA;22.534;72.925;50
+#IN;Jammu and Kashmir
+Vijaypur;32.565;75.019;80
+#IN;Karnataka
+Adde Vishwanathapura;13.206;77.547;18
+#IN;Maharashtra
+Vilholi;19.923;73.717;68
+Artist Village;19.032;73.043;60
+Vikramgad;19.797;73.095;60
+#IN;Rajasthan
+Chenar Village;27.202;73.760;56
+#IN;Tamil Nadu
+Virugambakkam;13.046;80.191;214
+Vilavūr;8.267;77.305;143
+Vikravāndi;12.037;79.546;120
+Virālimalai;10.602;78.547;109
+Vīraganūr;11.476;78.736;109
+Vilār;10.731;79.155;90
+Vilavancode;8.313;77.205;83
+Vilāchcheri;9.894;78.060;78
+Virinchīpuram;12.923;79.022;77
+Virudampattu;12.959;79.144;77
+Vijayapuri;11.245;77.501;72
+Viraganūr;9.904;78.155;71
+Vīrapāndiyanpattanam;8.519;78.118;60
+#IN;Uttarakhand
+Vikāsnagar;30.469;77.773;131
+#IO;
+Seabreeze village;-7.287;72.381;10
+#IR;Gilan Province
+Vīznah;38.259;48.878;30
+Jīrsar-e Vīshkā;37.362;49.738;6
+Vīshkā-ye Bālā Maḩalleh;37.335;49.736;5
+#IR;Hamadan Province
+Vīrā’ī;34.722;48.226;6
+#IR;West Azerbaijan
+Gond-e Vīlā;37.037;45.201;7
+#IS;South
+Vík í Mýrdal;63.419;-19.010;8
+#IT;Abruzzo
+Sant'Egidio alla Vibrata;42.817;13.722;78
+Villa Raspa;42.455;14.185;51
+Villa Rosa;42.851;13.920;43
+San Vito Chietino;42.290;14.443;20
+Villanova;42.383;14.123;15
+Villa Caldari;42.296;14.362;13
+Villa Santa Maria;41.951;14.351;12
+Marina di San Vito;42.305;14.448;12
+Villamagna;42.330;14.237;11
+Villa Lempa;42.793;13.644;11
+Tordinia-Villa Ripa;42.633;13.657;10
+Villavallelonga;41.871;13.621;9
+Vittorito;42.127;13.817;9
+Villagrande;42.295;13.300;7
+Villetta Barrea;41.776;13.939;7
+Villa Oliveti;42.338;14.067;6
+Villalago;41.935;13.839;6
+San Vincenzo Valle Roveto Superiore;41.833;13.524;6
+Villa Vomano;42.613;13.764;6
+Villa San Leonardo;42.311;14.400;5
+Villa Grande;42.329;14.364;5
+Villa Zaccheo;42.697;13.848;5
+Villalfonsina;42.160;14.569;5
+Villa Sant'Angelo;42.270;13.537;4
+Villa Celiera;42.382;13.859;2
+San Vincenzo Valle Roveto;41.845;13.536;2
+Villa Santa Lucia degli Abruzzi;42.333;13.778;2
+Vicoli;42.341;13.897;1
+#IT;Aosta Valley
+Saint-Vincent;45.751;7.648;40
+Villair-Amerique;45.748;7.390;18
+Villefranche;45.741;7.416;6
+Challand-Saint-Victor;45.690;7.705;6
+Villeneuve;45.702;7.207;4
+Villa-Nabian;45.690;7.705;3
+Ville Sur Sarre;45.733;7.259;0
+#IT;Apulia
+Vieste;41.882;16.171;112
+Vico del Gargano;41.897;15.957;73
+Villa Castelli;40.583;17.475;70
+Vignacastrisi;40.016;18.407;14
+Vitigliano;40.040;18.412;11
+Villa Baldassarri;40.416;17.965;10
+Celle di San Vito;41.326;15.181;2
+#IT;Basilicate
+Villa d'Agri;40.354;15.828;36
+Viggiano;40.342;15.900;24
+Vietri di Potenza;40.600;15.508;19
+Viggianello;39.972;16.085;5
+#IT;Calabria
+Villa San Giovanni;38.220;15.637;137
+Villapiana Lido;39.812;16.488;21
+San Vito Sullo Ionio;38.707;16.409;16
+Villapiana;39.846;16.455;15
+Villapiana Scalo;39.790;16.479;7
+San Vincenzo la Costa;39.365;16.151;7
+#IT;Campania
+Vicaria;40.862;14.273;151
+Santa Maria A Vico;41.026;14.465;141
+Vico Equense;40.660;14.434;128
+Villa Literno;41.009;14.076;100
+Vitulazio;41.163;14.213;66
+San Vitaliano;40.924;14.475;61
+Villa di Briano;41.000;14.161;58
+Visciano;40.924;14.582;46
+Vietri sul Mare;40.670;14.727;39
+Vitulano;41.174;14.648;20
+Villanova del Battista;41.119;15.158;11
+Villammare;40.077;15.594;10
+Vibonati;40.099;15.584;9
+Villa;40.787;14.791;9
+Villamaina;40.971;15.089;7
+Vico;40.873;14.569;7
+Via Fausto Coppi;41.210;14.528;6
+Via S. Giovanni;41.213;14.511;6
+Villa Littorio;40.366;15.337;5
+#IT;Emilia-Romagna
+Villa Verucchio;44.005;12.436;66
+Veggia-Villalunga;44.561;10.756;61
+Granarolo dell'Emilia e Viadagola;44.553;11.443;56
+Vigarano Mainarda;44.841;11.494;39
+Villanova;44.500;11.431;23
+Villanova;44.448;12.050;21
+Santa Vittoria;44.855;10.633;20
+Vigarano Pieve;44.861;11.509;20
+Vigolzone;44.914;9.669;20
+San Vincenzo;44.739;11.437;19
+Vicofertile;44.786;10.262;17
+San Pietro In Vincoli;44.301;12.146;16
+Villa Fontana;44.495;11.609;15
+Villarotta;44.925;10.744;14
+Villanova;44.689;10.917;13
+Vigatto;44.720;10.330;13
+Villa Minozzo;44.365;10.465;12
+Viano;44.545;10.624;11
+San Vito;44.558;10.974;11
+Villanova;45.026;9.999;10
+Villa Salina;44.554;11.352;10
+Villaggio Argentina;43.973;12.675;10
+San Vitale Grande;44.548;11.291;10
+Via Larga;44.672;11.069;8
+Villa Inferno;44.231;12.318;8
+Villanova;44.247;11.981;8
+Vidiciatico;44.170;10.876;7
+Villa San Martino;44.416;11.867;7
+Vignale;44.637;10.399;6
+Villanova;44.381;12.116;6
+Villa Motta;44.825;10.997;6
+Villagrande;43.841;12.360;5
+Vigolo Marchese;44.880;9.844;5
+#IT;Friuli Venezia Giulia
+San Vito al Tagliamento;45.917;12.859;126
+Vigonovo-Fontanafredda;45.989;12.547;83
+Sistiana-Visogliano;45.772;13.638;30
+Puia-Villanova;45.862;12.571;22
+Villa Santina;46.414;12.924;21
+Basiliano-Vissandone;46.023;13.093;21
+Villesse;45.865;13.444;17
+Villotta;45.863;12.754;14
+Villa Vicentina;45.814;13.393;13
+San Vito al Torre;45.896;13.376;11
+Villanova;46.132;12.971;10
+San Vito di Fagagna;46.091;13.066;10
+Nespoledo-Villacaccia;45.983;13.091;9
+Villanova;45.955;13.420;8
+Villa D'Arco;46.000;12.666;8
+Visco;45.892;13.349;8
+Visinale;45.896;12.614;7
+Villaorba;46.010;13.070;6
+Vivaro;46.077;12.779;6
+Vico;46.424;12.584;0
+#IT;Lazio
+Della Vittoria;41.909;12.446;334
+Villa Adriana;41.955;12.772;120
+Villalba;41.954;12.729;88
+Vitinia;41.791;12.408;58
+Vignanello;42.379;12.278;43
+Vicovaro;42.019;12.900;36
+San Vito Romano;41.880;12.978;33
+Sant'Angelo in Villa-Giglio;41.662;13.429;21
+Vitorchiano;42.466;12.172;20
+Villa San Giovanni in Tuscia;42.279;12.053;13
+Case Cibba-Sciascia-Crocifisso-Tondarella-Virano;41.708;13.427;10
+Villa Santa Lucia;41.512;13.769;10
+San Vittore del Lazio;41.462;13.934;9
+Villa Latina;41.615;13.836;9
+Vico nel Lazio;41.778;13.343;8
+Via Latina Iv Km;41.735;12.962;8
+La Vittoria;41.672;13.426;5
+Vicalvi;41.678;13.708;5
+Villa Felice;41.555;13.618;5
+Villa Santo Stefano;41.517;13.310;5
+Viticuso;41.525;13.970;3
+Vivaro Romano;42.101;13.006;2
+#IT;Liguria
+Villanova d'Albenga;44.047;8.143;22
+Villafranca;44.033;8.105;12
+Castel Vittorio;43.928;7.675;3
+Villa Faraldi;43.968;8.090;1
+#IT;Lombardy
+Magenta - S. Vittore;45.464;9.171;180
+Vigentina;45.450;9.193;137
+Villasanta;45.606;9.308;134
+Villa Carcina;45.633;10.196;107
+Vignate;45.499;9.377;88
+San Vittore Olona;45.586;8.941;82
+Vittuone;45.488;8.951;81
+Motta Visconti;45.288;8.993;76
+Villa Guardia;45.775;9.023;75
+Villongo;45.669;9.931;74
+Villa di Serio;45.723;9.735;64
+Vill'Albese;45.797;9.189;62
+Villa d'Almè;45.748;9.617;62
+Villa Cortese;45.567;8.887;61
+Villanuova sul Clisi;45.599;10.453;51
+Vidigulfo;45.292;9.235;47
+Villa d'Adda;45.714;9.462;45
+Vighignolo;45.495;9.043;41
+Massalengo-Motta Vigana;45.265;9.490;40
+San Vigilio;45.608;10.194;34
+Vigliano-Bettolino;45.433;9.344;33
+Vizzolo Predabissi;45.356;9.348;31
+Viggiù;45.871;8.909;31
+Villanterio;45.218;9.361;29
+Vighizzolo;45.435;10.355;28
+Vidardo;45.257;9.402;25
+Villa Pedergnano;45.585;9.994;24
+Villa;46.204;10.134;22
+Villa Raverio;45.692;9.262;22
+Bagnolo San Vito;45.089;10.877;20
+Viganò;45.725;9.325;20
+Villa d'Ogna;45.905;9.931;19
+Visano;45.317;10.371;17
+San Vittore;46.308;9.383;17
+Gudo Visconti;45.374;9.000;16
+Castiraga Vidardo;45.257;9.405;16
+Villa Poma;45.002;11.114;16
+Cadegliano-Viconago;45.959;8.843;16
+Vilminore di Scalve;45.998;10.094;15
+Villaggio del Sole;45.614;9.107;15
+Villanova;45.640;9.392;15
+Villimpenta;45.141;11.032;14
+Cunettone-Villa;45.588;10.518;14
+Villapinta;46.175;9.680;14
+Villaggio Residenziale;45.528;9.467;13
+Villa;45.718;10.279;13
+Vicomoscano;44.975;10.450;13
+Vistarino;45.211;9.308;12
+Viadana;45.372;10.336;12
+Villa di Chiavenna;46.331;9.481;11
+Villassio;45.863;9.845;11
+Vergano-Villa;45.794;9.375;11
+Vidalengo;45.522;9.641;11
+Vigonzone;45.273;9.310;11
+Villachiara;45.354;9.931;11
+Vigano San Martino;45.726;9.896;10
+Villadosia;45.750;8.728;9
+Villastrada;44.976;10.643;9
+Vigano;45.382;9.029;8
+San Vito;45.417;9.014;8
+Viadanica;45.685;9.961;8
+Villa;46.331;9.484;8
+Villanova d'Ardenghi;45.170;9.041;7
+Villa Saviola;45.030;10.800;7
+Villa Pasquali;44.999;10.515;6
+Vilminore;45.998;10.095;6
+Sant'Alessio Con Vialone;45.222;9.226;6
+Vigalfo;45.196;9.282;5
+Vignola;46.088;9.275;5
+Dosso-Ville;45.753;10.274;5
+Villanuova;45.442;9.867;5
+Vigolo;45.716;10.026;5
+Villanova del Sillaro;45.238;9.482;5
+Villa d'Oneta;45.871;9.819;3
+Vione;46.248;10.448;3
+Torlino Vimercati;45.417;9.595;3
+Villa Biscossi;45.091;8.787;1
+Vizzola Ticino;45.626;8.697;0
+Villa Fornace;44.972;9.252;0
+#IT;Molise
+Vinchiaturo;41.493;14.592;17
+Castel San Vincenzo;41.655;14.062;4
+#IT;Piedmont
+Circoiscrizione VIII;45.038;7.672;1340
+Borgo Vittoria;45.102;7.679;148
+Villa La Tesoriera;45.078;7.638;145
+Vinovo;44.947;7.633;102
+Vigliano Biellese;45.563;8.105;79
+Villadossola;46.071;8.267;66
+Villastellone;44.922;7.744;46
+Villanova Mondovì;44.348;7.768;41
+Villar Perosa;44.918;7.248;39
+Vigone;44.842;7.498;39
+Villanova d'Asti;44.943;7.937;38
+Villaggio Snia;45.120;7.710;37
+Villafranca Piemonte;44.788;7.508;32
+Viguzzolo;44.906;8.920;29
+Santa Vittoria d'Alba;44.699;7.937;25
+Villar Dora;45.115;7.384;23
+Villafranca d'Asti;44.915;8.027;23
+Vicoforte;44.364;7.863;21
+Villarbasse;45.045;7.468;21
+Villar Focchiardo;45.112;7.238;20
+Villaggio Leumann;45.071;7.560;20
+Vignole Borbera;44.708;8.890;20
+Villanova Monferrato;45.181;8.478;17
+Villata;45.386;8.433;16
+Vignolo;44.364;7.472;15
+Villafalletto;44.546;7.541;14
+Villa;44.746;7.901;12
+Viverone;45.427;8.049;11
+Virle Piemonte;44.864;7.570;11
+Vische;45.336;7.945;11
+Villanova Canavese;45.244;7.552;10
+Massino Visconti;45.824;8.541;10
+Villalvernia;44.814;8.855;10
+Vignone;45.961;8.564;9
+Visone;44.662;8.501;8
+Settimo Vittone;45.549;7.833;8
+Villareggia;45.309;7.977;8
+Villar Pellice;44.809;7.160;8
+Vicolungo;45.475;8.461;8
+Villa-Borgo;44.699;7.935;7
+Viotto;44.903;7.439;6
+Vignale Monferrato;45.010;8.397;6
+Villaromagnano;44.850;8.888;6
+Villanova Solaro;44.730;7.574;6
+Vigellio;45.461;8.115;5
+Villar San Costanzo;44.485;7.382;5
+Viù;45.238;7.373;5
+Viarigi;44.981;8.357;5
+Vistrorio;45.441;7.768;4
+Vico Canavese;45.493;7.779;4
+Vinadio;44.308;7.176;4
+La Villa;45.267;7.431;4
+Vinchio;44.811;8.321;4
+Vidracco;45.431;7.757;3
+Villa del Bosco;45.617;8.278;3
+Villarboit;45.438;8.337;3
+Villa;44.719;7.941;3
+Villette;46.132;8.534;3
+Villa San Secondo;45.005;8.135;2
+Vigliano d'Asti;44.834;8.229;2
+Vinzaglio;45.323;8.520;2
+Viale;45.000;8.050;2
+Vialfrè;45.381;7.818;2
+Mandello Vitta;45.496;8.460;2
+Viola;44.291;7.965;2
+Villadeati;45.072;8.168;2
+Viganella;46.052;8.194;1
+Villanova Biellese;45.482;8.194;1
+Villamiroglio;45.135;8.171;0
+#IT;Sardinia
+Villacidro;39.457;8.741;128
+Villasor;39.381;8.943;66
+Villaputzu;39.441;9.576;37
+San Vito;39.441;9.541;34
+Villamassargia;39.275;8.641;31
+Villasimius;39.145;9.518;30
+Villamar;39.619;8.959;28
+Villagrande Strisaili;39.959;9.509;26
+Villanova Monteleone;40.503;8.471;24
+Villaspeciosa;39.311;8.926;23
+Trinità d'Agultu e Vignola;40.984;8.916;20
+Villa San Pietro;39.036;8.997;18
+Villaurbana;39.885;8.778;17
+Viddalba;40.913;8.890;15
+Villanovafranca;39.644;9.002;14
+Villanova Tulo;39.780;9.214;11
+Villasalto;39.492;9.390;11
+Villaperuccio;39.112;8.670;9
+Villanova Strisaili;39.960;9.464;8
+Villanovaforru;39.632;8.870;7
+Nughedu Santa Vittoria;40.101;8.952;5
+Villa Sant'Antonio;39.859;8.902;4
+Villa Verde;39.796;8.821;3
+Villanova Truschedu;39.988;8.752;3
+#IT;Sicily
+Villafranca Tirrena;38.240;15.439;81
+Viagrande;37.610;15.098;69
+Villaseta;37.299;13.559;62
+Vizzini;37.162;14.757;60
+Santa Caterina Villarmosa;37.590;14.036;55
+Villarosa;37.588;14.171;42
+Villafrati;37.906;13.485;31
+Villasmundo;37.251;15.091;30
+San Vito Lo Capo;38.174;12.736;27
+Vicari;37.824;13.569;26
+Vita;37.869;12.828;21
+Villaggio del Pino-Le Ginestre;37.583;15.004;20
+Villa Ciambra;38.061;13.320;19
+Villalba;37.655;13.845;17
+Villafranca Sicula;37.588;13.290;14
+Vigliatore 2;38.122;15.131;11
+Santa Domenica Vittoria;37.916;14.963;10
+Villaggio Gulfi;37.038;14.682;7
+Villadoro;37.692;14.260;6
+Villapriolo;37.630;14.193;6
+#IT;The Marches
+Piattoni-Villa Sant'Antonio;42.866;13.711;77
+Villa Pigna;42.833;13.634;51
+Villa Musone;43.446;13.603;22
+Villa Potenza;43.321;13.426;21
+Villa San Giuseppe;42.869;13.745;20
+Villa Ceccolini;43.865;12.836;20
+Villanova;43.739;12.935;15
+Monte San Vito;43.601;13.268;15
+Villa San Filippo;43.260;13.593;10
+Visso;42.934;13.081;8
+Villaggio Taunus;43.501;13.611;7
+Campolungo-Villa Sant'Antonio;42.850;13.683;7
+Villagrande;43.806;12.861;6
+Santa Vittoria in Matenano;43.020;13.496;6
+Monte Vidon Combatte;43.049;13.631;5
+Monte Vidon Combatte;43.033;13.450;5
+Monte Vidon Corrado;43.121;13.489;4
+Poggio San Vicino;43.375;13.080;1
+#IT;Trentino-Alto Adige
+Caldaro sulla Strada del Vino;46.413;11.246;62
+Vipiteno;46.893;11.430;54
+Vandoies - Vintl;46.815;11.721;31
+Bolognano-Vignole;45.912;10.905;28
+Funes - Villnoess;46.643;11.678;24
+Villa Lagarina;45.918;11.033;20
+Villandro - Villanders;46.631;11.537;18
+Vigolo Vattaro;46.005;11.198;18
+San Vigilio;46.699;11.931;14
+Villabassa;46.738;12.173;14
+Vigo di Fassa;46.419;11.674;10
+Magrè sulla Strada del Vino;46.288;11.211;10
+Cortaccia sulla Strada del Vino;46.314;11.224;9
+Villa-Campolasta;46.666;11.365;9
+La Villa;46.586;11.905;9
+Vigo Meano;46.134;11.134;9
+Villa-Agnedo;46.054;11.528;8
+Vigo;45.978;10.980;8
+Villandro;46.631;11.538;8
+Villamontagna;46.087;11.159;7
+Vilpiano;46.559;11.223;7
+Cortina sulla Strada del Vino;46.269;11.222;6
+Vigo di Ton;46.265;11.088;6
+Villa;46.780;11.690;5
+Vigo Rendena;46.080;10.721;5
+Villa Rendena;46.063;10.713;4
+Vignola;46.044;11.277;0
+#IT;Tuscany
+Viareggio;43.867;10.250;622
+San Vincenzo;43.091;10.542;62
+Vicopisano;43.693;10.584;56
+Vicchio;43.934;11.460;37
+Vicarello;43.612;10.465;31
+Villafranca in Lunigiana;44.298;9.953;31
+Vinci;43.781;10.924;15
+Vignale Riotorto;42.980;10.685;14
+Vignole-Olmi;43.867;10.990;14
+San Vito-Cerreto;44.023;10.172;13
+Viciomaggio;43.432;11.773;10
+Vitolini;43.779;10.955;8
+Villa Campanile;43.791;10.688;7
+San Vincenzo a Torri;43.701;11.096;6
+Ville;43.566;11.571;5
+Vivo d'Orcia;42.932;11.642;5
+Villa Basilica;43.926;10.645;5
+Villa Collemandina;44.159;10.398;1
+#IT;Umbria
+Via Lippia;43.086;12.481;15
+Castel Viscardo;42.754;12.001;11
+San Vitale;43.046;12.638;6
+Monte Castello di Vibio;42.840;12.352;5
+Fossato di Vico;43.296;12.761;4
+#IT;Veneto
+Vigonza;45.435;11.975;138
+Porto Viro;45.027;12.218;136
+Altavilla Vicentina;45.513;11.469;101
+Marano Vicentino;45.696;11.432;91
+Camisano Vicentino;45.522;11.708;82
+Cornedo Vicentino;45.616;11.332;77
+Noventa Vicentina;45.294;11.548;76
+Vigasio;45.318;10.944;69
+Vigodarzere;45.458;11.886;63
+Villatora;45.388;11.967;62
+Montebello Vicentino;45.459;11.383;51
+Villadose;45.072;11.899;51
+Villanova;45.489;11.975;45
+Villaverla;45.649;11.492;44
+Isola Vicentina;45.629;11.446;43
+Bolzano Vicentino;45.602;11.622;37
+Vigonovo;45.387;12.006;35
+Vidor;45.867;12.045;35
+Villafranca Padovana;45.492;11.793;35
+Villa Bartolomea;45.155;11.354;32
+San Vito di Leguzzano;45.685;11.389;32
+Lugo di Vicenza;45.745;11.529;24
+Villa del Conte;45.585;11.859;23
+Montorso Vicentino;45.491;11.360;20
+Quinto Vicentino;45.575;11.628;20
+Mason Vicentino;45.719;11.607;17
+Villanova del Ghebbo Canton;45.059;11.643;16
+Villaguattera;45.444;11.818;16
+San Vito;46.463;12.206;15
+San Vito;45.755;11.916;15
+Megliadino San Vitale;45.196;11.524;15
+Fara Vicentino;45.744;11.545;15
+Villa d'Asolo;45.772;11.900;14
+Barbarano Vicentino;45.409;11.543;14
+San Vito al Mantico;45.472;10.892;14
+Villa Estense;45.175;11.670;14
+Vigardolo;45.606;11.589;13
+San Pietro Viminario;45.245;11.820;12
+San Vito;45.419;11.962;11
+Villaganzerla;45.436;11.619;11
+Villaggio Montegrappa;45.546;11.614;10
+Villabruna-Umin;46.057;11.927;10
+Villapiana-Ronchena;46.033;12.000;10
+Via Pastrengo;45.476;10.829;10
+Vigonovo di Sopra;45.716;12.472;10
+Visnadello;45.759;12.247;9
+Villabella;45.403;11.246;9
+Villa di Villa;45.966;12.415;9
+Villanova Santa Margherita;45.767;12.895;8
+Villa di Villa;46.042;12.063;8
+Villa d'Adige;45.109;11.436;8
+Villamarzana;45.015;11.692;7
+Villarazzo;45.680;11.904;7
+Visome;46.115;12.201;7
+San Vittore;45.430;11.222;6
+Vighizzolo d'Este;45.176;11.625;6
+Villa del Bosco;45.216;12.031;6
+Villafontana;45.293;11.085;6
+Villaggio Busonera;45.147;12.096;6
+Villa di Molvena;45.727;11.625;6
+Villalta;45.577;11.680;5
+Villaraspa;45.718;11.626;5
+Villanova Marchesana;44.992;11.967;4
+Nogarole Vicentino;45.560;11.288;3
+Vigo di Cadore;46.499;12.471;3
+Villaga;45.403;11.535;2
+Via Monti Lessini;45.435;11.042;0
+#JM;Saint Andrew Parish
+Mountain View Gardens;17.986;-76.767;103
+#JM;Saint Thomas Parish
+Trinity Ville;17.961;-76.514;29
+#KE;Busia County
+Port Victoria;0.098;33.972;122
+#KE;Kilifi County
+Vipingo;-3.815;39.813;122
+#KI;Gilbert Islands
+Betio Village;1.358;172.921;125
+Bikenibeu Village;1.367;173.124;62
+Teaoraereke Village;1.333;173.012;39
+Bairiki Village;1.329;172.975;28
+Eita Village;1.362;173.081;23
+Bonriki Village;1.381;173.139;21
+Temaiku Village;1.363;173.162;20
+Makin Village;3.364;172.984;18
+Banraeaba Village;1.345;173.035;18
+Nawerewere Village;1.364;173.139;18
+Ambo Village;1.353;173.043;17
+Buota Village;1.391;173.131;14
+Rawannawi Village;2.054;173.264;11
+Taborio Village;1.356;173.054;10
+Abarao Village;1.363;173.110;9
+Taborio Village;1.520;173.003;8
+Eita Village;-1.178;174.728;8
+Nanikai Village;1.330;172.998;8
+Roreti Village;-2.655;176.833;8
+Toboiaki Village;-0.738;174.454;7
+Kuma Village;3.173;172.960;6
+Rotuma Village;-0.631;174.414;6
+Buariki Village;1.609;172.955;6
+Tabiang Village;0.486;173.829;6
+Bakaka Village;-2.500;175.980;6
+Kiebu Village;3.323;172.975;6
+Matang Village;-0.671;174.450;5
+Tanaeang Village;-1.138;174.677;5
+Buariki Village;0.177;173.637;5
+#KI;Line Islands
+Tabwakea Village;2.016;-157.488;19
+London Village;1.985;-157.475;18
+Banana Village;1.983;-157.365;12
+Napari Village;3.908;-159.388;2
+#KY;
+Driftwood Village;19.353;-81.246;100
+Vicksville;19.378;-81.416;38
+#LA;Houaphan
+Viangxai;20.407;104.224;0
+Viengxay;20.342;104.345;0
+Viengthong;20.328;103.409;0
+#LC;Vieux-Fort
+Vieux Fort;13.717;-60.950;46
+#LT;Alytus
+Viečiūnai;54.055;24.055;18
+#LT;Kaunas
+Vilkija;55.046;23.586;23
+#LT;Marijampolė County
+Vilkaviskis;54.652;23.032;94
+Virbalis;54.629;22.823;9
+#LT;Telsiai
+Viekšniai;56.236;22.517;19
+#LT;Vilnius
+Naujoji Vilnia;54.695;25.420;368
+Vilkpėdė;54.670;25.248;213
+Vievis;54.773;24.811;45
+#LU;Luxembourg
+Ville Haute;49.612;6.126;34
+#LU;Redange
+Vichten;49.803;6.000;8
+#LU;Vianden
+Vianden;49.935;6.209;22
+#LV;Balvi Municipality
+Viļaka;57.185;27.672;11
+#LV;Jelgava Municipality
+Vilce;56.420;23.548;15
+#LV;Jēkabpils Municipality
+Viesīte;56.348;25.555;15
+#LV;Rēzekne Municipality
+Viļāni;56.553;26.924;27
+#MC;Municipality of Monaco
+Monaco-Ville;43.731;7.422;11
+#MD;Cantemir
+Vişniovca;46.333;28.448;18
+#MD;Dubăsari District
+Vîşcăuţi;47.431;29.076;9
+#MK;Grad Skopje
+Vizbegovo;42.036;21.409;37
+#MK;Gradsko
+Viničani;41.601;21.898;6
+#MP;Saipan
+Chalan Piao village;15.141;145.700;13
+Fananganan village;15.205;145.728;11
+Chalan Laulau Village;15.181;145.714;11
+China Town Village;15.203;145.722;10
+Capitol Hill Village;15.208;145.753;10
+#MP;Tinian
+San Jose Village;14.968;145.620;150
+#MT;Gozo
+Victoria;36.045;14.241;66
+#MT;Port
+Vittoriosa;35.892;14.518;25
+#MU;Agalega Islands
+Vingt Cinq;-10.388;56.618;2
+#MU;Flacq
+Queen Victoria;-20.220;57.708;30
+#MU;Grand Port
+Bambous Virieux;-20.343;57.758;15
+#MV;Gaafu Alif Atoll
+Viligili;0.759;73.433;29
+#MV;Thaa Atholhu
+Vilufushi;2.503;73.309;21
+#MX;Aguascalientes
+Villa Juárez;22.094;-102.070;49
+Villa Licenciado Jesús Terán (Calvillito);21.825;-102.188;45
+Ex-Viñedos Guadalupe;21.959;-102.274;35
+Puertecito de la Virgen;21.960;-102.269;20
+Tapias Viejas;21.848;-102.535;9
+Francisco Villa;22.085;-101.969;8
+Viudas de Poniente;22.104;-102.085;7
+Villas del Mediterráneo;21.843;-102.329;6
+Viñedos Rivier;21.978;-102.286;6
+La Victoria;22.216;-102.236;6
+#MX;Baja California
+Villa del Campo;32.508;-116.738;139
+Vicente Guerrero;30.731;-115.989;115
+San Vicente;31.326;-116.248;44
+Viñas del Sol;32.627;-115.547;25
+Ejido Vicente Guerrero;32.396;-115.141;15
+Villa de Juárez;31.969;-116.655;9
+Vista Marina;32.253;-116.940;9
+Playas de la Vicente Guerrero;30.683;-115.983;6
+#MX;Baja California Sur
+Villa Alberto Andrés Alvarado Arámburo;27.644;-113.385;69
+Villa Morelos;24.930;-111.628;12
+Buena Vista;23.646;-109.684;6
+#MX;Campeche
+Villa Madero;19.528;-90.699;40
+Vicente Guerrero;19.579;-89.602;32
+La Victoria;18.491;-90.924;9
+#MX;Chiapas
+Villa Corzo;16.185;-93.268;108
+Villa Comaltitlán;15.213;-92.576;72
+Vida Mejor I;14.870;-92.308;65
+San Vicente la Mesilla;16.179;-92.293;30
+Nuevo Vicente Guerrero;16.039;-92.976;29
+Villa Hidalgo;16.305;-93.155;25
+Villahermosa Yaluma;16.334;-92.078;24
+Nuevo Vicente Guerrero (El Chichonal);16.485;-92.871;21
+Vicente Guerrero;16.680;-93.261;20
+Vicente Guerrero;16.439;-92.712;20
+Guadalupe Victoria;16.627;-93.335;19
+Unión Buena Vista;16.486;-92.818;18
+Guadalupe Victoria;16.405;-92.552;18
+Viva México;14.911;-92.327;17
+Villamorelos;16.480;-93.928;17
+Bella Vista;15.583;-92.246;17
+Guadalupe Victoria;15.607;-92.063;15
+Viva Cárdenas;16.836;-93.193;14
+Vicente Guerrero;16.660;-93.583;14
+Francisco Villa;16.214;-93.337;14
+Guadalupe Victoria;14.804;-92.251;13
+Morelia (Victórico Rodolfo Grajales);16.723;-91.968;12
+Villa Hidalgo;15.107;-92.375;11
+Cantón Villaflor;15.114;-92.353;10
+La Virginia;16.878;-92.174;10
+Guadalupe Victoria Dos;17.165;-92.764;10
+Villahermosa (Reymundo Enríquez);16.721;-93.257;9
+Nueva Victoria;15.020;-92.472;9
+Golonchán Viejo;17.032;-92.385;9
+Guadalupe Victoria;16.013;-92.896;9
+Vicente Guerrero;16.004;-91.820;8
+Vicente Guerrero;14.857;-92.206;8
+Guadalupe Victoria;15.163;-92.406;8
+Vicente Guerrero;15.262;-92.555;8
+Francisco Villa;16.591;-92.678;8
+General Francisco Villa;17.001;-93.461;8
+Victórico R. Grajales (Iglesia Vieja);16.899;-92.886;8
+Vistahermosa;16.581;-92.508;8
+Villa Luz;17.281;-92.718;8
+Vicente Guerrero;17.310;-92.051;7
+Guadalupe Victoria;17.369;-92.872;7
+Vicente Guerrero;16.001;-93.749;7
+Nuevo Villaflores;15.856;-91.978;7
+Vicente Guerrero;17.291;-93.209;7
+Rivera el Viejo Carmen;17.285;-93.274;7
+Vicente Guerrero;16.852;-93.218;7
+Francisco Villa;16.183;-92.284;6
+Vicente Guerrero;16.385;-91.675;6
+Vicente Guerrero;17.132;-93.060;6
+La Victoria;14.820;-92.496;6
+Guadalupe Victoria;15.506;-92.879;6
+Villahermosa;16.017;-93.819;6
+Vicente Guerrero;17.886;-93.139;6
+Viejo Nicapa;17.424;-93.211;6
+Vinoté;17.148;-92.511;6
+Yabteclum (Pueblo Viejo);16.939;-92.567;6
+Capitán Luis Ángel Vidal;15.601;-92.628;6
+Villaflores;17.356;-92.961;6
+Guadalupe Victoria;17.322;-93.161;6
+San Vicente;16.956;-92.923;5
+#MX;Chihuahua
+Puerto Palomas de Villa;31.778;-107.635;57
+Guadalupe Victoria;31.534;-107.738;14
+Guadalupe Victoria;28.333;-105.428;10
+Colonia Vicente Guerrero;28.034;-105.315;10
+Alta Vista;27.718;-105.199;10
+Pancho Villa;30.802;-108.645;8
+Santa Catalina de Villela;29.183;-106.974;6
+Colonia Vicente Guerrero;28.198;-105.429;6
+Guadalupe Victoria (Santa Lucía);28.393;-106.791;6
+#MX;Coahuila
+Villa Unión;28.222;-100.726;54
+Villa Union;28.217;-100.717;51
+Viesca;25.339;-102.805;36
+Chula Vista;27.041;-103.366;17
+Las Virginias;25.801;-103.272;14
+Fraccionamiento Villa Real;28.694;-100.584;8
+La Victoria;25.864;-103.177;5
+#MX;Colima
+Augusto Gómez Villanueva;19.021;-104.003;10
+Francisco Villa;19.108;-104.258;10
+#MX;Durango
+Villa Unión;23.975;-104.045;108
+Villa Juárez;25.492;-103.594;71
+Villa de Guadalupe;25.514;-103.489;24
+Tamazula de Victoria;24.969;-106.966;23
+San José de Viñedo;25.649;-103.401;20
+San Atenógenes (La Villita);23.991;-104.017;18
+Villa Montemorelos;23.991;-104.480;16
+Villa Gregorio García;25.753;-103.352;14
+Villa Ocampo;26.441;-105.506;11
+Estación Viñedo;25.662;-103.412;8
+San Vicente de Chupaderos;24.118;-104.714;8
+Villa Hidalgo;26.251;-104.914;6
+Villa Hermosa;24.848;-105.122;5
+#MX;Guanajuato
+Villas de Irapuato;20.687;-101.405;52
+Victoria de Cortazar;20.335;-101.032;40
+Victoria;21.212;-100.217;26
+Rancho Viejo;21.021;-100.771;20
+El Sauz (El Sauz de Villaseñor);20.411;-100.797;18
+San Vicente;20.828;-101.342;17
+Fraccionamiento Villa Jardín;20.992;-101.852;13
+San José Viborillas;20.568;-100.634;13
+El Vicario;20.582;-100.671;12
+Fraccionamiento Villas de Guanajuato;20.960;-101.298;11
+San Vicente de Flores;20.622;-101.254;10
+Vista Hermosa;20.754;-101.519;10
+Chirimoya Vieja;21.556;-101.097;10
+Guadalupe Villa Cárdenas;20.835;-101.351;9
+San Vicente de Garma (Garma);20.427;-101.211;9
+San Vicente;20.468;-100.544;9
+Bella Vista de Santa María;20.363;-101.121;9
+Zapote de San Vicente;20.441;-101.234;8
+La Virgen;20.142;-100.904;8
+San Juan Viejo;20.094;-100.749;7
+San Antonio de Aguirre (San Vicente);20.362;-101.726;7
+El Pocito (El Pocito de la Virgen);20.401;-100.625;7
+San Miguel Viejo;20.908;-100.780;7
+Maravillas de las Victorias;20.853;-101.470;7
+Francisco Villa [Fraccionamiento];20.938;-100.734;7
+Castillo de Villaseñor;20.282;-101.845;6
+Villas de Guadalupe;20.949;-101.404;6
+Fuerte Viejo;21.572;-101.341;6
+Villa de Guadalupe;20.566;-101.382;6
+Colonia Vista Alegre;20.678;-101.404;6
+Guadalupe Victoria;21.019;-101.579;5
+#MX;Guerrero
+San José Ixtapa (Barrio Viejo);17.702;-101.619;87
+Las Vigas;16.761;-99.228;45
+Taxco el Viejo;18.484;-99.584;32
+Villa Nicolás Bravo;18.215;-100.549;26
+Guadalupe Victoria;16.756;-98.182;23
+Buena Vista;16.962;-98.581;23
+Buena Vista de la Salud;17.260;-99.502;22
+San Vicente Zoyatlán;17.323;-98.364;19
+San Vicente;17.513;-99.684;19
+Pueblo Viejo;17.097;-99.988;15
+Villa Hermosa (Las Pozas);17.634;-101.466;15
+Villa Rotaria;17.194;-100.669;14
+Villa Hermosa;16.939;-99.330;14
+Villa Madero;18.410;-100.449;13
+Ejido Viejo;16.948;-99.947;13
+Villa Hidalgo (El Cubo);18.162;-100.315;13
+Pueblo Viejo;17.539;-100.118;12
+San Vicente Palapa;18.324;-99.410;11
+Rancho Viejo;16.865;-99.289;11
+Rancho Viejo (Rancho Nuevo de la Democracia);17.033;-98.224;11
+Barra Vieja;16.691;-99.627;9
+San José Vista Hermosa;16.992;-98.681;9
+Huerta Vieja;17.680;-99.944;7
+Las Vigas;16.677;-98.456;7
+Colonia Francisco Villa;18.381;-99.523;7
+Santa Elena de la Villa;16.873;-99.322;7
+Villa de Guadalupe;17.396;-98.836;6
+Pueblo Viejo;17.227;-99.273;6
+Rancho Viejo;17.095;-99.400;6
+San Vicente Amole;17.350;-98.710;6
+Colonia Vista Mar;17.604;-101.424;6
+Bella Vista Papagayo;16.774;-99.601;6
+Las Vinatas;17.860;-99.851;6
+Coyuquilla Sur (Coyuquilla Viejo);17.359;-101.069;5
+Villa Hidalgo;16.726;-98.397;5
+Guadalupe Victoria;17.977;-98.386;5
+San Vicente de Jesús;17.278;-100.270;5
+#MX;Hidalgo
+San Miguel Vindho;19.990;-99.326;80
+Campestre Villas del Álamo;20.102;-98.707;62
+Vito;19.990;-99.199;41
+Guadalupe Victoria;20.033;-98.267;22
+Cantera de Villagrán;19.841;-99.309;16
+Vicente Guerrero;20.171;-99.056;16
+Déxtho de Victoria;20.325;-99.024;14
+Julián Villagrán;20.397;-99.104;13
+Vicente Guerrero (San Javier);19.950;-98.901;11
+Nopala de Villagrán;20.252;-99.645;11
+Viveros de la Loma;20.102;-98.340;10
+Rancho Viejo;21.163;-98.317;8
+Villas de San Marcos;20.029;-98.787;8
+Iglesia Vieja;21.108;-98.967;8
+Vicente Guerrero;20.204;-98.395;7
+Villa Margarita;19.980;-98.717;7
+Francisco Villa;19.940;-98.577;7
+Vicente Guerrero;21.052;-99.312;6
+La Victoria;20.255;-98.294;5
+Vixtha de Madero;20.274;-99.040;5
+#MX;Jalisco
+Villas de la Hacienda [Fraccionamiento];20.531;-103.383;111
+Villa Corona;20.416;-103.664;76
+Villa Guerrero;21.983;-103.595;39
+Vistas del Maguey [Fraccionamiento];20.528;-102.523;38
+Vista Hermosa;19.693;-103.340;35
+Villa Emiliano Zapata;20.166;-102.992;29
+Paseo Puente Viejo;20.569;-103.191;27
+Villa de García Márquez;20.431;-102.495;22
+Hacienda Vieja del Castillo (Castillo Viejo);20.540;-103.244;19
+Villa de los Niños;20.407;-103.542;15
+San Vicente;20.428;-102.655;11
+Guadalupe Victoria;21.701;-101.618;11
+San Vicente;19.649;-103.251;10
+Francisco Villa;19.386;-104.969;9
+Villa Doctor Gómez (Las Lomas);19.430;-102.660;8
+Apazulco (Miguel Hidalgo Viejo);19.370;-104.879;8
+Colonia Pinal Villa;19.238;-104.694;7
+La Villita;20.541;-103.623;7
+Rancho Viejo del Refugio;20.451;-102.639;7
+Villa Morelos;20.056;-103.146;6
+La Villita;20.586;-104.172;5
+Cruz Vieja;20.495;-103.573;5
+#MX;Michoacán
+Conjunto Habitacional Villas del Pedregal;19.684;-101.304;109
+Vista Hermosa de Negrete;20.273;-102.474;108
+Villa Madero;19.392;-101.279;66
+Villa Magna;19.684;-101.327;46
+Villas de la Loma;19.690;-101.299;43
+Villa Jiménez;19.923;-101.747;42
+Villachuato;20.148;-101.634;40
+Villamar;20.020;-102.596;31
+Colonia Vista Bella (Lomas del Peaje);19.491;-101.594;30
+San Antonio Villalongín;19.533;-100.753;26
+Villa Morelos;20.004;-101.413;24
+Coahuayana Viejo;18.752;-103.668;24
+Manuel Villalongín;20.238;-101.527;19
+Rancho Viejo;19.249;-100.418;15
+General Francisco Villa;18.744;-102.250;13
+Francisco Villa;19.875;-100.936;11
+Pueblo Viejo;19.776;-100.815;10
+San Juan de Viña;19.344;-101.479;10
+Villa Victoria;18.758;-103.369;10
+Yoricostio (La Villita);19.340;-101.411;10
+Vicente Guerrero;19.074;-102.542;9
+San Vicente;19.276;-101.846;8
+La Virgen;19.884;-101.767;8
+Pueblo Viejo;20.126;-102.608;8
+La Viña;19.266;-101.469;8
+Villas de las Lomas;20.298;-101.989;7
+Villa Eréndira;19.174;-101.891;7
+Colonia Linda Vista;19.988;-102.245;7
+Fraccionamiento Villa Tzipekua (Fraccionamiento Erandeni 3);19.749;-101.183;7
+Cortijo Viejo;19.799;-101.693;7
+Francisco Villa;19.753;-101.168;7
+Santa Cruz de Villa Gómez;18.374;-100.631;6
+Villanueva (Villa Nueva);20.323;-102.356;6
+Guadalupe Victoria;19.778;-100.261;6
+San Vicente el Chico;19.778;-100.481;6
+Nuevo Progreso (Casas Viejas);20.049;-101.651;5
+#MX;Morelos
+San José Vista Hermosa;18.655;-99.266;44
+Villa Santiago;18.980;-99.185;34
+San Vicente de Juárez;18.683;-98.984;14
+Las Vivianas;18.931;-99.028;10
+Temilpa Viejo;18.699;-99.105;10
+Francisco Villa;18.787;-99.245;10
+El Vigía;19.011;-98.960;8
+Santa Cruz Vista Alegre;18.730;-99.382;6
+Colonia Vista Hermosa;18.757;-99.354;5
+#MX;México
+Villa Santiago Cuautlalpan;19.432;-98.903;123
+Villa Cuauhtémoc;19.417;-99.559;112
+Villa Guerrero;18.961;-99.641;95
+Villa del Carbón;19.728;-99.464;88
+El Cerrillo Vista Hermosa;19.323;-99.543;87
+Villa de San Nicolás Coatepec de las Bateas;19.136;-99.430;76
+Villa Luvianos;18.920;-100.298;75
+Vista Hermosa;19.516;-99.223;63
+Villa de Acambay de Ruíz Castañeda;19.956;-99.844;58
+San José el Vidrio;19.653;-99.384;52
+Villas de la Laguna;19.836;-99.090;40
+Villa Victoria;19.440;-99.996;38
+Villa URBI del Rey;19.841;-99.257;36
+San Bartolo el Viejo;19.299;-99.824;33
+San Miguel de la Victoria;20.067;-99.592;32
+Arroyo Vista Hermosa;19.338;-99.549;32
+Villa de Almoloya de Juárez;19.370;-99.759;31
+San Vicente Chimalhuacán;19.025;-98.802;26
+Colonia Guadalupe Victoria (La Capilla);19.402;-99.454;23
+Mina Vieja;19.552;-99.944;18
+Colonia Guadalupe Victoria;19.499;-98.919;17
+Villas del Campo;19.180;-99.612;17
+San Mateo el Viejo;19.915;-99.910;14
+Barrio el Vivero;19.453;-100.035;14
+San José Villa de Allende;19.375;-100.149;14
+San Vicente (Calpulalpan Tercera Manzana);20.037;-99.642;12
+Chimalpa Viejo;19.450;-99.344;11
+Colonia Rincón Villa del Valle;19.210;-100.119;11
+Cuadrilla Vieja;19.512;-99.987;10
+Casas Viejas;19.152;-100.108;10
+Ejido la Virgen;19.597;-100.053;9
+Guadalupe Victoria;19.232;-99.424;9
+Colonia Pozos y Vías (Fracción Diecisiete A);19.703;-99.077;8
+Barrio la Viga (Cerro Loco);19.425;-99.369;8
+Colonia Francisco Villa;19.142;-99.651;8
+El Progreso (Villa Esmeralda);19.687;-99.084;7
+Ixtlahuaca de Villada;18.919;-99.808;7
+Plan de Vigas;18.804;-99.881;7
+Colonia Guadalupe Victoria;18.760;-99.475;6
+Cruz Vidriada;19.002;-99.643;6
+La Lupita (Casas Viejas);19.422;-99.422;6
+Zanja Vieja;19.496;-99.579;6
+Frontón Vivero;19.176;-100.225;6
+Santa Lucía (Ejido de San Mateo el Viejo);19.897;-99.907;6
+Barrio de Rancho Viejo;19.488;-99.342;6
+San Antonio el Viejo;20.210;-99.821;6
+Colonia la Virgen;19.304;-99.726;6
+Loma Vicente Guerrero;19.583;-99.653;6
+Estancia Vieja (San José la Estancia);19.012;-100.039;5
+Colonia Villas de Tolimpa;19.475;-98.884;5
+#MX;Nayarit
+San Vicente;20.749;-105.250;143
+Villa Hidalgo;21.741;-105.231;99
+San Vicente;21.950;-105.297;46
+Villa Juárez;21.689;-105.390;30
+Guadalupe Victoria;21.680;-105.328;29
+Milpas Viejas;22.365;-105.475;17
+Río Viejo;22.393;-105.535;10
+Francisco Villa (El Retiro);22.221;-105.329;9
+Linda Vista;22.394;-104.824;8
+Vicente Guerrero (El Mogote);22.003;-105.379;6
+Pozo de Villa;21.832;-105.303;6
+#MX;Nuevo León
+Salinas Victoria;25.964;-100.292;90
+Villas de Alcalá;25.915;-100.185;54
+Ciudad de Villaldama;26.501;-100.427;29
+Entronque Laredo-Salinas Victoria;25.855;-100.247;28
+Buena Vista;25.852;-100.360;18
+Los Villarreales;26.049;-100.325;8
+Alberto Villarreal;25.944;-100.412;7
+#MX;Oaxaca
+Villa de Zaachila;16.950;-96.749;140
+Vicente Guerrero;16.933;-96.701;138
+Heroica Villa de San Blas Atempa;16.326;-95.227;120
+Putla Villa de Guerrero;17.026;-97.928;109
+Colonia Rincón Viejo;16.887;-95.047;85
+San Pablo Villa de Mitla;16.922;-96.363;82
+Villa de Etla;17.206;-96.799;73
+Vicente Camalote;18.514;-96.528;72
+Tamazulapam Villa del Progreso;17.677;-97.573;50
+Trinidad de Viguera;17.131;-96.750;46
+San Francisco del Mar Viejo;16.232;-94.633;40
+San Vicente Coatlán;16.389;-96.844;36
+Villa Díaz Ordaz;16.996;-96.433;27
+Villa Chalcatongo de Hidalgo;17.032;-97.571;24
+Villa de Santiago Chazumba;18.189;-97.680;19
+Villa Sola de Vega;16.518;-96.978;18
+Villa Hidalgo Yalálag;17.185;-96.179;18
+Totontepec Villa de Morelos;17.257;-96.028;17
+Villa Talea de Castro;17.360;-96.250;17
+Vista Hermosa;17.796;-97.757;16
+Pueblo Viejo;17.908;-96.057;14
+San Lorenzo Vista Hermosa;17.959;-98.069;14
+San Ildefonso Villa Alta;17.338;-96.153;13
+San Vicente Lachixío;16.704;-97.019;13
+Guadalupe Victoria;16.896;-95.850;11
+Villa Tejúpam de la Unión;17.663;-97.471;10
+Rancho Viejo;16.340;-97.964;10
+San Vicente Piñas;16.785;-98.060;10
+Mazatlán Villa de Flores;18.032;-96.914;10
+Cuyamecalco Villa de Zaragoza;17.965;-96.831;10
+Francisco Villa;17.474;-95.455;9
+Guadalupe Victoria;16.016;-95.888;9
+Mogoñé Viejo;17.006;-95.026;9
+Santa María Vigallo;16.857;-96.817;8
+Colonia Buena Vista;17.824;-97.816;7
+El Vigía;15.721;-96.470;7
+Villa de Guadalupe Victoria;17.070;-97.611;7
+Vista Hermosa;16.536;-98.176;7
+Vista Hermosa;18.028;-96.450;7
+Pueblo Viejo;16.551;-97.630;7
+Piedra Virgen;15.948;-96.663;6
+San Juan Juquila Vijanos;17.355;-96.303;6
+San Vicente Yogodoy;16.069;-96.617;6
+Hacienda Vieja;16.540;-96.759;6
+Linda Vista;17.022;-95.996;6
+Villa Nueva;16.561;-97.824;6
+Villa Nueva;18.178;-96.981;5
+Villa Hermosa;16.210;-95.124;5
+Guadalupe Victoria;17.070;-96.034;5
+San Lorenzo Victoria;17.669;-98.120;5
+San Vicente Nuñú;17.456;-97.443;3
+#MX;Puebla
+Villa Lázaro Cárdenas;20.462;-97.700;123
+Guadalupe Victoria;19.291;-97.343;100
+Villa Avila Camacho;20.386;-97.880;88
+Villanueva;19.061;-97.719;69
+San Isidro Vista Hermosa;18.506;-97.400;32
+San Vicente Boquerón;18.280;-98.055;27
+Bellavista de Victoria (San José Bellavista);18.876;-97.544;25
+Santa Catarina Villanueva;18.999;-97.615;22
+San Antonio Virreyes;19.410;-97.637;16
+Guadalupe Victoria;19.560;-97.660;15
+San Lucas el Viejo;18.677;-97.718;15
+Vicente Guerrero;20.123;-97.654;15
+Buena Vista;20.128;-97.454;14
+Putlunichuchut (Vista Hermosa);20.156;-97.616;13
+San Vicente Coyotepec;18.404;-97.829;13
+Villa Cuauhtémoc;19.778;-98.097;12
+Guadalupe Victoria;19.104;-97.606;11
+San José Buena Vista;18.405;-97.268;11
+Francisco Villa;18.844;-97.763;10
+Viborillas de Hidalgo;18.492;-98.575;10
+Vista Hermosa;19.118;-97.731;9
+Vincente Guerrero;19.059;-97.817;9
+Guadalupe Victoria;18.670;-97.710;9
+Villa Alegría;18.529;-97.421;9
+Guadalupe Victoria;18.537;-97.845;9
+Vista Hermosa Zayulapa;18.431;-97.098;9
+Vista Hermosa;20.484;-97.902;8
+Buena Vista;18.744;-97.376;8
+Vicente Guerrero;19.261;-97.230;7
+Vista Hermosa;19.910;-97.783;7
+Victoria;18.655;-97.941;6
+Ejido Carrizal Viejo;20.523;-97.879;6
+Nuevo Vicencio;19.288;-97.686;6
+Guadalupe Victoria;19.642;-97.535;5
+Buena Vista;19.903;-97.476;5
+Vista Hermosa;18.076;-98.133;5
+Villa Hermosa (San José);19.259;-97.080;5
+Buena Vista de Cuauhtémoc;18.314;-96.836;5
+#MX;Querétaro
+Villa Progreso;20.642;-99.836;56
+Visthá;20.447;-99.977;34
+Vizarrón de Montes;20.832;-99.720;22
+San Vicente Ferrer;20.727;-100.346;22
+Villas Fundadores [Fraccionamiento];20.378;-99.909;20
+Bella Vista del Río;20.690;-99.571;20
+Villa Guerrero;20.697;-99.761;17
+Vista Hermosa (Cuasinada);20.369;-100.013;14
+San Vicente el Alto;20.568;-100.165;14
+Sergio Villaseñor;20.645;-100.421;12
+Viborillas;20.608;-100.186;11
+Barrio de Casas Viejas;20.914;-99.919;10
+Villa Emiliano Zapata (Extoraz);21.034;-99.777;8
+Vista Real y Country Club;20.522;-100.403;8
+Vista Hermosa;20.755;-100.172;7
+Villa Nueva;20.670;-99.820;7
+Villas Fontana [Fraccionamiento];20.659;-100.407;6
+#MX;Quintana Roo
+Leona Vicario;20.990;-87.202;57
+Francisco Villa;18.478;-88.844;9
+Vicente Guerrero;20.983;-87.492;6
+#MX;San Luis Potosí
+Villa de Reyes;21.803;-100.934;104
+Villa Zaragoza;22.037;-100.731;99
+Villa de Arista;22.643;-100.848;76
+San Vicente Tancuayalab;21.719;-98.588;64
+Villa de Arriaga;21.909;-101.382;54
+Villa de la Paz;23.676;-100.712;37
+Villa Juárez;22.326;-100.267;35
+Villa Hidalgo;22.450;-100.678;28
+Laguna de San Vicente;21.946;-100.859;28
+Villa de Ramos;22.830;-101.911;25
+Guadalupe Victoria;22.163;-101.070;12
+Villa de Guadalupe;23.374;-100.757;10
+Labor Vieja;22.013;-100.143;8
+Villela;21.678;-100.724;8
+San Diego (Pueblo Viejo);21.497;-99.487;8
+Minas Viejas;22.404;-99.336;8
+San Vicente;21.967;-99.764;7
+#MX;Sinaloa
+Villa Unión;23.190;-106.219;134
+Guadalupe Victoria;24.299;-107.271;24
+Benito Juárez (Vinatería);25.974;-108.873;21
+Pueblo Viejo;25.614;-108.416;16
+Las Puentes (Guadalupe Victoria);24.532;-107.541;10
+Rancho Viejo;25.122;-107.757;8
+Península de Villamoros;24.167;-107.223;8
+San Lorenzo Viejo;25.953;-109.301;8
+Villamoros;24.665;-107.672;8
+Vicente Guerrero;25.482;-108.370;8
+Celestino Gazca Villaseñor;23.819;-106.880;7
+Casas Viejas;24.038;-106.810;6
+#MX;Sonora
+Villa Juárez;27.130;-109.837;138
+Nacozari Viejo;30.400;-109.650;119
+Vicam;27.643;-110.295;88
+La Victoria;29.123;-110.893;20
+Villa Hidalgo;30.162;-109.321;14
+Vicente Guerrero;27.538;-109.977;13
+Mora Villalobos;27.512;-110.056;11
+San Pedro Viejo;27.018;-109.623;9
+Siempre Viva;30.746;-112.454;8
+Francisco Villa;27.370;-109.809;8
+Vícam Pueblo;27.587;-110.322;8
+Santa Ana Viejo;30.547;-111.138;7
+Villa Tres Cruces;26.906;-109.668;7
+Villa Pesqueira;29.118;-109.967;6
+#MX;Tabasco
+Vicente Guerrero;18.389;-92.895;82
+Río Viejo Primera Sección;17.939;-92.980;67
+Buena Vista 1ra. Sección;18.144;-92.750;30
+Buena Vista (Apasco);17.656;-92.444;16
+Vicente Guerrero;17.513;-92.922;16
+Buena Vista (Puxcatán);17.731;-92.620;14
+La Victoria;18.591;-92.632;12
+Pueblo Viejo;18.201;-93.086;11
+Vicente Guerrero;17.767;-91.636;8
+Paso Real de la Victoria;18.137;-92.875;7
+Francisco Villa;17.659;-92.557;7
+Francisco Villa;18.404;-92.880;6
+Leona Vicario;17.692;-91.542;5
+#MX;Tamaulipas
+Nueva Villa de Padilla;24.048;-98.901;55
+Guadalupe Victoria;24.082;-98.233;23
+Villagrán;24.473;-99.491;13
+Guadalupe Victoria;24.075;-99.143;9
+Guadalupe Victoria (El Norteño);25.297;-97.975;9
+Villa Mainero;24.560;-99.616;4
+#MX;Tlaxcala
+Villa de El Carmen Tequexquitla;19.324;-97.653;142
+Villa Mariano Matamoros;19.327;-98.378;65
+Villa Alta;19.293;-98.401;60
+Francisco Villa;19.586;-98.462;31
+Fraccionamiento la Virgen;19.323;-98.274;15
+San José Villarreal;19.533;-97.897;14
+Guadalupe Victoria;19.443;-97.946;10
+Guadalupe Victoria;19.233;-98.335;9
+Guadalupe Victoria;19.280;-98.386;9
+Vicente Guerrero;19.422;-98.490;7
+#MX;Veracruz
+Las Vigas de Ramírez;19.637;-97.098;97
+Villa Zempoala;19.444;-96.408;92
+Naolinco de Victoria;19.655;-96.873;92
+Playa Vicente;17.831;-95.812;91
+Villa Azueta;18.074;-95.712;68
+Guadalupe Victoria;19.555;-96.961;61
+Villa Emilio Carranza;19.970;-96.612;57
+Pacho Viejo;19.481;-96.918;50
+Villa Emiliano Zapata;19.364;-96.658;45
+Delfino Victoria (Santa Fe);19.207;-96.273;39
+Villa Aldama;19.649;-97.223;33
+Guadalupe Victoria;20.167;-96.915;25
+Potrero Viejo;18.877;-96.843;22
+La Victoria;18.374;-95.121;18
+La Nueva Victoria;18.656;-95.258;17
+Villa de las Flores;20.576;-97.434;17
+La Victoria (La Peñita);20.937;-97.373;17
+Fraccionamiento Villas de la Llave;18.916;-96.991;13
+Vicente Herrera;20.577;-97.349;12
+Villa Unión;18.854;-96.981;12
+Vicente Guerrero;17.496;-94.719;12
+Trapiche Viejo;18.843;-96.946;11
+Rancho Viejo;19.446;-96.783;11
+Buena Vista;19.043;-96.857;11
+Rincón de Buena Vista;18.756;-96.869;10
+Guadalupe Victoria;19.542;-97.278;10
+Vista Hermosa;17.924;-95.061;10
+La Victoria (Kilómetro 47);20.597;-97.422;10
+Villa Alta;17.599;-94.756;10
+Vicente Guerrero (Tepetates);19.611;-96.807;9
+Francisco Villa;20.364;-97.332;9
+Buena Vista;19.404;-96.559;9
+Rancho Viejo;19.527;-96.978;9
+Casas Viejas;17.987;-95.258;9
+Pueblo Viejo;19.816;-96.874;9
+Vicente Guerrero (El Aguacate);18.227;-95.687;9
+Vicente Guerrero;19.865;-96.902;9
+Francisco Villa;20.180;-97.648;8
+Vista Hermosa;18.427;-95.320;8
+Villanueva;20.093;-97.014;8
+Guadalupe Victoria;20.262;-97.373;8
+Lomas de Vinazco;20.862;-97.883;8
+Vista Hermosa de Madero;20.370;-97.432;8
+Poblado Cinco (Nuevo Villa Ojitlán);18.433;-96.064;8
+Leona Vicario;19.854;-96.801;8
+Guadalupe Victoria;20.379;-97.563;8
+Buena Vista;19.751;-97.226;7
+Villa Libertad;18.814;-96.957;7
+Cuatotolapan Viejo;18.146;-95.267;7
+Pueblo Viejo Dos;20.056;-97.021;7
+La Victoria;17.884;-95.757;7
+Zoquitlán Viejo;18.834;-97.052;7
+Vicente Guerrero;19.918;-97.267;6
+La Vigueta;20.334;-96.880;6
+Rancho Viejo;18.785;-97.209;6
+La Victoria;17.864;-94.641;6
+El Viejón Nuevo;19.688;-96.411;6
+Jardín Viejo;20.912;-97.652;6
+Toluquilla Buena Vista;18.746;-96.744;6
+La Victoria;18.458;-96.324;6
+Villa Hermosa;18.971;-97.159;6
+Francisco Villa;20.792;-97.561;6
+Villanueva;18.692;-95.989;6
+Ejido Guadalupe Victoria;17.644;-95.089;6
+Lima Vieja;20.788;-97.631;6
+Villa Hermosa;20.956;-97.585;6
+Mata Cabestro (La Víbora);18.914;-96.069;5
+Villa Hermosa (Villa Nueva);18.606;-96.844;5
+Villa Nueva;19.516;-96.663;5
+Paredón Viejo;18.835;-97.136;5
+Vizcaíno;20.484;-97.568;5
+#MX;Yucatán
+Leona Vicario;20.909;-89.601;28
+#MX;Zacatecas
+Villanueva;22.355;-102.884;123
+Villa García;22.162;-101.955;65
+Villa González Ortega;22.513;-101.914;62
+Villa de Cos;23.294;-102.347;58
+Villa Hidalgo;22.354;-101.713;46
+La Victoria;22.259;-101.629;25
+Villa Insurgentes (El Calabazal);23.743;-103.843;14
+Guadalupe Victoria;21.714;-103.011;9
+Víboras;22.415;-103.172;8
+Caballerías (Caballería Villa Hidalgo);22.386;-101.653;7
+José Santos Bañuelos (Bañuelos Viejo);23.997;-103.484;7
+Villa Cárdenas;24.290;-103.105;6
+#MY;Selangor
+Sungai Pelek New Village;2.650;101.700;138
+#MZ;Gaza Province
+Vila Eduardo Mondlane;-22.079;31.679;97
+#MZ;Maputo Province
+Bela Vista;-26.341;32.667;30
+#NI;Chinandega Department
+Villanueva;12.964;-86.815;0
+#NI;Chontales Department
+Villa Sandino;12.048;-84.994;78
+#NI;Managua Department
+Villa El Carmen;11.980;-86.506;52
+#NL;Limburg
+Vijlen;50.788;5.965;13
+Vilt;50.858;5.808;9
+#NL;North Brabant
+Villapark;51.441;5.494;20
+Vianen;51.718;5.857;10
+#NL;North Holland
+Vijfhuizen;52.351;4.678;44
+Vijzelstraatbuurt;52.364;4.892;14
+#NL;South Holland
+Vierpolders;51.879;4.179;12
+#NL;Utrecht
+Vinkeveen;52.215;4.934;23
+#NO;Agder
+Vigeland;58.084;7.305;15
+#NO;Buskerud
+Vikersund;59.968;9.991;32
+Vik;60.077;10.279;0
+#NO;Innlandet
+Vinstra;61.595;9.751;27
+#NO;Nordland
+Vik;65.313;12.167;4
+#NO;Rogaland
+Vigrestad;58.571;5.682;21
+Vikeså;58.638;6.091;10
+Visnes;59.357;5.238;6
+Vikevåg;59.098;5.698;5
+#NO;Vestland
+Vik;61.057;6.578;29
+Vikøyri;61.087;6.579;0
+#NZ;Bay of Plenty
+Victoria;-38.142;176.251;23
+#NZ;Hawke's Bay Region
+Bay View;-39.420;176.867;24
+#NZ;Waikato Region
+Temple View;-37.821;175.226;14
+#NZ;Wellington Region
+Mount Victoria;-41.297;174.794;48
+Grenada Village;-41.208;174.820;19
+#PA;Chiriquí Province
+San Pablo Viejo Abajo;8.455;-82.505;60
+Pueblo Viejo;8.251;-81.663;10
+San Pablo Viejo Arriba;8.483;-82.504;7
+San Vicente;8.592;-82.637;7
+Cerro Viejo;8.254;-81.575;3
+Bella Vista;8.215;-81.620;0
+#PA;Coclé
+Vista Hermosa;8.527;-80.375;31
+#PA;Colón
+Buena Vista;9.274;-79.696;41
+Nuevo Vigía;9.244;-79.609;22
+Villa Alondra;9.389;-79.782;7
+Viento Frío;9.583;-79.407;4
+#PA;Darién
+Villa Darién;8.545;-78.008;5
+#PA;Los Santos Province
+Bella Vista;7.743;-80.234;11
+Villa Lourdes;7.810;-80.472;4
+#PA;Panamá
+Villa Unida;9.192;-79.624;149
+San Vicente;9.115;-79.599;141
+Vista Hermosa;9.115;-79.359;47
+Bella Vista;8.985;-79.525;0
+#PA;Panamá Oeste Province
+Vista Alegre;8.929;-79.700;87
+Villa Rosario;8.780;-79.874;38
+San Vicente de Bique;8.916;-79.672;18
+Villa Carmen;8.803;-79.868;10
+#PA;Veraguas Province
+Puerto Vidal;8.049;-81.605;5
+Rodeo Viejo;8.115;-81.316;1
+Viguí;8.340;-81.498;1
+#PE;Amazonas
+Siempre Viva;-5.747;-78.668;6
+Vista Alegre;-6.151;-77.301;3
+#PE;Ancash
+Viscas;-9.145;-76.841;7
+Vicos;-9.328;-77.552;6
+Buena Vista Alta;-9.432;-78.207;0
+#PE;Apurímac Department
+Vilcabamba;-14.078;-72.625;10
+Buena Vista;-13.693;-73.479;6
+San Juan de Virundo;-14.251;-72.681;0
+#PE;Arequipa
+Vizcachane;-15.809;-71.201;44
+Vítor;-16.466;-71.935;0
+Viraco;-15.657;-72.525;0
+#PE;Ayacucho
+Vischongo;-13.589;-73.995;7
+Vinchos;-13.242;-74.354;7
+Vilcanchos;-13.612;-74.532;4
+Viracochan;-12.594;-74.331;0
+#PE;Cajamarca Department
+Vista Alegre;-7.356;-78.549;7
+#PE;Cuzco Department
+Virginniyoc;-15.009;-71.643;0
+Villa Kintiarina;-12.919;-73.528;0
+Villa Virgen;-13.002;-73.513;0
+#PE;Huancavelica
+Viñas;-12.416;-74.862;6
+Vilca;-12.477;-75.183;3
+#PE;Huánuco Department
+Vilcabamba;-9.785;-76.177;9
+#PE;Junin
+Villa Capiri;-11.129;-74.673;7
+Vilcabamba;-11.357;-75.629;7
+Vicso;-11.972;-75.355;6
+Vilcacoto;-12.015;-75.181;5
+Viques;-12.160;-75.232;0
+#PE;La Libertad
+Puente Viru;-8.425;-78.781;90
+Victor Raul;-8.405;-78.823;84
+Buena Vista;-8.480;-78.633;10
+San Vicente de Paúl;-7.005;-77.923;10
+#PE;Lambayeque
+Villa El Milagro;-6.898;-79.843;8
+La Viña;-6.371;-79.764;7
+#PE;Lima region
+Buena Vista;-11.546;-77.254;10
+Caleta Vidal;-10.855;-77.703;9
+Vicas;-11.712;-76.602;5
+Vinto Bajo;-10.689;-77.695;5
+Vitis;-12.224;-75.808;5
+Viñac;-12.931;-75.779;3
+Vitarte;-12.033;-76.933;0
+#PE;Loreto
+Nueva Vida;-5.552;-76.693;7
+#PE;Pasco
+Villa Rica;-10.739;-75.270;74
+Vinchos;-10.440;-76.284;5
+Vilcabamba;-10.478;-76.448;0
+Vicco;-10.841;-76.236;0
+#PE;Piura
+Vice;-5.417;-80.783;129
+La Viña;-5.047;-80.156;7
+Viduque;-5.250;-80.661;6
+Piura La Vieja;-5.152;-80.074;5
+#PE;Puno
+Vilavila;-15.188;-70.660;10
+Vilque;-15.767;-70.259;7
+Vilque Chico;-15.215;-69.689;5
+#PE;San Martín Department
+La Victoria;-7.135;-76.742;6
+Vista Alegre;-5.825;-77.395;5
+#PE;Tacna
+Villa Alto Camilaca;-17.243;-70.389;0
+#PE;Tumbes
+San Juan de la Virgen;-3.627;-80.431;16
+#PG;East Sepik Province
+Angoram Village;-4.052;144.073;0
+#PH;Bicol Region
+San Vicente;14.106;122.873;45
+San Vicente;13.408;123.419;43
+Viga;13.872;124.309;41
+San Vicente;13.453;123.373;34
+San Vicente;13.574;123.053;29
+San Vicente;13.700;123.200;27
+Lupi Viejo;13.790;122.910;25
+Villahermosa;13.046;123.713;24
+San Vicente;13.261;123.433;24
+San Vicente;12.978;123.822;20
+#PH;Cagayan Valley
+Siempre Viva;17.229;121.633;39
+San Vicente;18.507;122.150;33
+Villa Verde;16.599;121.188;0
+#PH;Calabarzon
+San Vicente;13.897;122.205;32
+#PH;Central Luzon
+San Vicente;15.213;120.819;68
+San Vicente;14.946;120.749;64
+Villa Aglipay;15.466;120.453;48
+San Vincente;13.407;121.175;27
+Vizal Santo Niño;15.029;120.905;25
+Vizal San Pablo;15.062;120.900;23
+Villa Isla;15.770;120.867;23
+Victoria;15.578;120.682;0
+#PH;Central Visayas
+Enrique Villanueva;9.276;123.647;61
+Nueva Vida Sur;9.785;124.174;31
+#PH;Cordillera
+Villarosa;15.550;120.750;28
+Villaviciosa;17.438;120.626;9
+#PH;Davao Region
+New Visayas;7.523;125.623;148
+San Vicente;7.833;125.817;0
+#PH;Eastern Visayas
+Villareal;11.566;124.928;38
+Villaba;11.213;124.392;33
+Victoria;12.447;124.311;27
+San Vicente;12.271;124.100;25
+Viriato;12.290;124.353;22
+San Vicente;11.118;124.566;21
+Viga;12.516;125.053;20
+#PH;Ilocos
+Vintar;18.228;120.647;53
+Villanueva;15.798;120.547;26
+San Vicente;17.597;120.374;0
+#PH;Mimaropa
+San Vicente;10.530;119.254;46
+Vigo;13.827;120.179;25
+#PH;National Capital Region
+Sambayanihan People's Village;14.456;120.998;25
+#PH;Northern Mindanao
+Villanueva;8.589;124.776;74
+San Vicente;7.651;125.034;23
+#PH;Soccsksargen
+San Vicente;6.454;124.780;32
+Villamor;6.704;124.520;24
+#PH;Western Visayas
+Barotac Viejo;11.042;122.852;86
+Vito;10.903;123.515;61
+Viejo Daan Banua;10.904;123.060;40
+Vista Alegre;9.998;122.766;27
+#PH;Zamboanga Peninsula
+Vitali;7.371;122.289;97
+#PL;Pomerania
+VII Dwór;54.393;18.574;38
+#PR;Arroyo
+Buena Vista;17.996;-66.052;20
+#PR;Loíza
+Vieques;18.425;-65.833;43
+#PR;Villalba
+Villalba;18.127;-66.492;46
+#PT;Aveiro
+Vila Chã;40.867;-8.467;43
+#PT;Azores
+Praia da Vitória;38.733;-27.067;61
+Vila Franca do Campo;37.716;-25.432;50
+São Vicente;37.818;-25.666;24
+#PT;Beja
+Vidigueira;38.210;-7.801;59
+Vila Nova de Milfontes;37.724;-8.783;44
+Santa Vitória;37.969;-8.027;10
+#PT;Braga
+Caldas de Vizela;41.382;-8.309;102
+Vila Nova de Famalicão;41.408;-8.520;95
+Vila Verde;41.647;-8.437;44
+Vila Frescainha;41.538;-8.640;40
+Vila Cova;41.551;-8.716;26
+Vilar de Figos;41.476;-8.654;21
+Vieira do Minho;41.633;-8.143;17
+Vilaça;41.518;-8.484;16
+Vila Seca;41.500;-8.685;12
+Vizela;41.391;-8.264;0
+#PT;Bragança
+Vinhais;41.835;-7.005;91
+Vila Flor;41.309;-7.154;0
+Vimioso;41.585;-6.528;0
+#PT;Castelo Branco
+Vila Velha de Ródão;39.656;-7.677;35
+Vila de Rei;39.676;-8.146;35
+#PT;Coimbra
+Castelo Viegas;40.163;-8.407;119
+Vila Nova de Ceira;40.182;-8.151;9
+#PT;Faro
+Vila Real de Santo António;37.195;-7.418;116
+Vila do Bispo;37.083;-8.911;57
+Vila Nova De Cacela;37.174;-7.532;39
+Vilamoura;37.087;-8.117;28
+#PT;Guarda
+Vila Nova de Foz Côa;41.082;-7.141;73
+Vide;40.295;-7.784;8
+#PT;Leiria
+Vieira de Leiria;39.869;-8.932;58
+Figueiró dos Vinhos;39.904;-8.275;16
+Boa Vista;39.784;-8.752;12
+Vidais;39.369;-9.049;12
+#PT;Lisbon
+Arruda dos Vinhos;38.984;-9.077;62
+Vimeiro;39.178;-9.317;15
+Vila Verde dos Francos;39.155;-9.115;12
+#PT;Madeira
+São Vicente;32.797;-17.043;61
+Vila Baleira;33.059;-16.334;0
+#PT;Portalegre
+Castelo de Vide;39.416;-7.457;38
+#PT;Porto
+Vilar do Paraíso;41.090;-8.621;147
+Vila Cova;41.324;-8.157;61
+Vila Nova da Telha;41.257;-8.666;60
+Vila da Lixa;41.323;-8.147;60
+Vila Nova da Telha;41.072;-8.641;58
+Bela Vista;41.160;-8.585;52
+Vila Meã;41.251;-8.184;50
+Vilarinho;41.360;-8.331;42
+Vizela;41.382;-8.249;41
+#PT;Santarém
+Vila Nova da Barquinha;39.461;-8.436;73
+São Vicente do Paul;39.349;-8.622;29
+Vila Chã de Ourique;39.172;-8.767;28
+#PT;Viana do Castelo
+Vila Praia de Âncora;41.811;-8.853;50
+Vila Nova de Cerveira;41.941;-8.742;0
+Vila;42.030;-8.159;0
+#PT;Vila Real
+Vilela;41.225;-7.603;55
+Vidago;41.640;-7.572;53
+Vila Pouca de Aguiar;41.500;-7.644;0
+#PT;Viseu
+Vila Nova de Paiva;40.853;-7.728;52
+Cabanas de Viriato;40.477;-7.974;15
+#PT;Évora
+Vila Viçosa;38.778;-7.418;83
+Viana do Alentejo;38.335;-8.004;0
+#PW;Hatohobei
+Tobi Village;3.005;131.122;0
+#PW;Melekeok
+Melekeok Village;7.496;134.637;3
+#PW;Sonsorol
+Sonsorol Village;5.326;132.219;0
+#PY;Amambay Department
+Bella Vista;-22.122;-56.515;57
+#PY;Boquerón Department
+Villa Choferes del Chaco Sub-urbano;-22.472;-60.053;0
+#PY;Caazapá
+Buena Vista;-26.187;-56.083;16
+#PY;Canindeyú
+Villa Ygatimí;-24.124;-55.644;28
+#PY;Itapúa
+Bella Vista;-27.049;-55.572;23
+#PY;Misiones Department
+Villa Florida;-26.411;-57.121;23
+#PY;Ñeembucú Department
+Villa Oliva;-26.016;-57.856;8
+#RE;Reunion
+Vincendo;-21.371;55.670;50
+#RO;Alba County
+Vințu de Jos;45.995;23.486;31
+Vinerea;45.886;23.353;24
+Bucerdea Vinoasă;46.163;23.529;9
+Vingard;46.013;23.747;7
+Valea Vințului;46.018;23.456;5
+Vidra;46.368;22.888;1
+#RO;Arad County
+Vinga;46.017;21.200;63
+#RO;Arges
+Viișoara;44.855;24.960;7
+#RO;Bacău County
+Viișoara;46.283;26.662;12
+Viișoara;46.231;26.885;6
+#RO;Bihor County
+Viişoara;47.383;22.450;13
+Vintere;46.769;22.147;10
+#RO;Bistrița-Năsăud County
+Viile Tecii;46.933;24.483;11
+Viișoara;47.103;24.449;11
+Visuia;46.837;24.295;6
+#RO;Botoșani County
+Viişoara;48.167;26.733;23
+Victoria;47.610;27.167;14
+Viișoara Mică;48.154;26.786;6
+Vicoleni;47.880;26.848;5
+Mihai Viteazu;47.928;26.783;5
+#RO;Brașov County
+Victoria;45.730;24.703;102
+Viscri;46.055;25.094;25
+Viștea de Jos;45.796;24.724;8
+Viștea de Sus;45.746;24.742;7
+#RO;Brăila County
+Viziru;45.017;27.700;63
+Victoria;44.817;27.617;39
+Vişani;45.150;27.283;28
+#RO;Buzău County
+Vipereşti;45.233;26.467;36
+Vintilă Vodă;45.467;26.717;34
+Vintileanca;44.985;26.580;10
+Dealul Viei;45.113;26.655;9
+Valea Viei;45.310;26.349;5
+#RO;Cluj County
+Viişoara;46.550;23.917;58
+Mihai Viteazu;46.533;23.750;57
+Viștea;46.803;23.402;9
+Vișea;46.856;23.874;6
+#RO;Constanța County
+Mihai Viteazu;44.633;28.683;33
+Viișoara;44.078;28.194;16
+Viile;44.162;27.758;10
+Viroaga;43.872;28.089;6
+#RO;Călărași County
+Mihai Viteazu;44.349;27.074;10
+Vișinii;44.297;27.186;6
+#RO;Dolj
+Viișoara;44.232;24.112;5
+#RO;Dâmbovița County
+Vişina;44.583;25.333;66
+Vişineşti;45.100;25.550;24
+Viforâta;44.960;25.458;21
+Viișoara;44.881;25.427;12
+Vizurești;44.640;25.807;10
+#RO;Galați County
+Viile;45.807;27.947;17
+#RO;Giurgiu County
+Vieru;43.888;25.810;10
+#RO;Gorj County
+Vierșani;44.879;23.531;10
+Valea Viei;44.741;23.334;5
+#RO;Iași County
+Victoria;47.283;27.583;43
+#RO;Ilfov
+Vidra;44.261;26.170;83
+#RO;Maramureş
+Vişeu de Jos;47.726;24.366;52
+Vișeu de Mijloc;47.716;24.407;32
+Crasna Vișeului;47.829;24.230;20
+Valea Vișeului;47.912;24.158;18
+Vima Mică;47.400;23.717;16
+Viile Apei;47.781;23.291;6
+#RO;Mehedinți County
+Viașu;44.354;22.826;7
+#RO;Mureș County
+Viişoara;46.283;24.600;16
+Viforoasa;46.432;24.810;9
+Vidrasău;46.476;24.415;8
+Vișinelu;46.738;24.102;5
+#RO;Neamț County
+Viişoara;46.933;26.233;50
+#RO;Olt
+Vişina;43.867;24.450;33
+Vitomireşti;44.867;24.400;27
+Vitănești;44.527;24.696;23
+Vișina Nouă;43.874;24.418;22
+#RO;Prahova
+Gura Viţioarei;45.150;26.033;59
+Vitioara de Sus;45.180;26.066;7
+Vistieru;45.223;25.702;5
+#RO;Satu Mare County
+Viile Satu Mare;47.667;22.950;32
+Valea Vinului;47.717;23.183;22
+#RO;Sibiu County
+Valea Viilor;46.083;24.283;20
+#RO;Suceava
+Vicovu de Sus;47.933;25.683;141
+Vicovu de Jos;47.900;25.733;60
+#RO;Teleorman County
+Videle;44.278;25.524;118
+Vităneşti;44.000;25.417;32
+Viişoara;43.783;25.167;22
+#RO;Timiș County
+Victor Vlad Delamarina;45.641;21.893;29
+Vișag;45.550;21.812;5
+#RO;Tulcea County
+Vișina;44.758;28.843;9
+Visterna;44.860;28.771;5
+#RO;Vaslui County
+Vinderei;46.150;27.800;47
+Viişoara;46.383;27.883;39
+Vinețești;46.630;27.901;8
+Viișoara;46.643;27.786;6
+#RO;Vrancea
+Vidra;45.917;26.900;74
+Vizantea-Mânăstirească;45.983;26.783;42
+Vintileasca;45.608;26.706;22
+Viișoara;46.052;27.096;10
+Vizantea Răzășească;45.970;26.814;9
+Viișoara;45.921;26.824;9
+Vitănești;45.884;27.039;7
+Vităneștii de Sub Măgură;45.874;27.027;7
+#RS;Central Serbia
+Vinča;44.759;20.617;66
+#RS;Vojvodina
+Višnjićevo;44.967;19.290;20
+Vilovo;45.249;20.155;11
+#RU;Chelyabinsk
+Vishnëvogorsk;55.991;60.658;58
+#RU;Dagestan
+Novyye Vikri;42.301;47.994;33
+#RU;Irkutsk Oblast
+Vidim;56.409;103.111;14
+Vitimskiy;58.224;113.263;9
+#RU;Ivanovo Oblast
+Staraya Vichuga;57.268;41.879;56
+#RU;Kaluga Oblast
+Polyana village;53.856;35.542;10
+#RU;Komi
+Vizinga;61.073;50.078;68
+#RU;Krasnodar Krai
+Vityazevo;45.001;37.282;61
+Vinogradnyy;45.056;37.321;32
+#RU;Kuzbass
+Vishnëvka;54.412;86.397;0
+#RU;Leningradskaya Oblast'
+Vistino;59.776;28.477;24
+Vinnitsy;60.629;34.773;22
+#RU;Mariy-El Republic
+Vilovatovo;56.172;46.601;13
+#RU;Moscow Oblast
+Vinogradovo;55.947;37.538;96
+Vishnyakovskiye Dachi;55.765;38.133;18
+Vinogradovo;55.427;38.536;10
+#RU;Murmansk
+Vidyayevo;69.319;32.805;71
+#RU;Nizhny Novgorod Oblast
+Vilya;55.246;42.209;36
+#RU;Novgorod Oblast
+Malaya Vishera;58.845;32.222;138
+#RU;Ryazan Oblast
+Vilenka;54.269;38.917;12
+#RU;Sakha
+Vilyuysk;63.751;121.633;99
+Vitim;59.443;112.570;38
+#RU;Stavropol Kray
+Vinsady;44.081;42.965;89
+#RU;Sverdlovsk Oblast
+Visim;57.649;59.501;17
+Visimo-Utkinsk;57.684;59.358;8
+#RU;Tyumen Oblast
+Vinzili;56.959;65.771;112
+Vikulovo;56.817;70.606;70
+#SE;Dalarna
+Vikarbyn;60.917;15.017;12
+Vikmanshyttan;60.298;15.831;8
+Vika;60.513;15.716;6
+#SE;Gotland
+Vibble;57.605;18.256;17
+#SE;Halland
+Villshärad;56.695;12.696;8
+Vinberg;56.950;12.544;6
+#SE;Kalmar
+Vimmerby;57.666;15.855;80
+Virserum;57.317;15.583;18
+Vissefjärda;56.533;15.583;7
+#SE;Kronoberg
+Vislanda;56.783;14.450;18
+#SE;Norrbotten
+Vittangi;67.676;21.642;8
+Vidsel;65.835;20.519;5
+#SE;Skåne
+Viken;56.151;12.574;56
+Vinslöv;56.100;13.917;40
+Vittsjö;56.344;13.661;18
+Vintrie;55.550;12.967;8
+Gessie Villastad;55.500;12.958;5
+#SE;Stockholm
+Hässelby Villastad;59.380;17.809;190
+Viksäter;59.241;17.615;9
+Vidja;59.200;18.067;7
+Stora Vika;58.956;17.786;7
+#SE;Södermanland
+Vingåker;59.043;15.874;45
+#SE;Uppsala
+Viby;60.100;17.200;9
+Vittinge;59.900;17.067;6
+#SE;Västerbotten
+Viken;64.726;20.915;38
+Vilhelmina;64.624;16.656;36
+Vindeln;64.202;19.719;24
+#SE;Västernorrland
+Vi;62.433;17.417;58
+Vi;62.300;17.167;48
+#SE;Västra Götaland
+Viskafors;57.629;12.849;37
+Vinninga;58.450;13.267;10
+#SE;Örebro
+Vintrosa;59.250;14.950;23
+#SE;Östergötland
+Vikingstad;58.383;15.432;23
+#SG;
+Holland Village;1.312;103.793;108
+West Coast Village;1.317;103.750;69
+Lam San Village;1.377;103.731;33
+Bukit Mandai Village;1.412;103.757;21
+Changi Village;1.390;103.987;18
+#SI;Dol pri Ljubljani
+Videm;46.083;14.636;7
+#SI;Municipality of Dobrepolje
+Videm;45.850;14.694;6
+#SI;Municipality of Domžale
+Vir;46.153;14.607;34
+#SI;Municipality of Ivančna Gorica
+Višnja Gora;45.954;14.745;10
+#SI;Municipality of Slovenska Bistrica
+Visole;46.404;15.528;5
+#SI;Municipality of Sveti Andraž v Slovenskih Goricah
+Vitomarci;46.528;15.939;3
+#SI;Municipality of Videm
+Videm pri Ptuju;46.369;15.906;5
+#SI;Municipality of Vipava
+Vipava;45.846;13.962;18
+#SI;Municipality of Vitanje
+Vitanje;46.383;15.297;9
+#SI;Municipality of Šenčur
+Visoko;46.271;14.418;9
+#SI;Urban Municipality of Nova Gorica
+Vitovlje;45.939;13.766;5
+#SI;Škofja Loka
+Virmaše;46.183;14.333;7
+#SK;Bratislava Region
+Viničné;48.272;17.302;28
+Vinosady;48.311;17.290;16
+Vištuk;48.333;17.399;14
+#SK;Košice Region
+Vinné;48.810;21.968;16
+Poruba pod Vihorlátom;48.826;22.137;6
+#SK;Trenčín Region
+Visolaje;49.067;18.363;10
+#SK;Žilina Region
+Višňové;49.161;18.784;30
+#ST;São Tomé Island
+Bela Vista;0.359;6.689;5
+#SV;Cabanas
+Victoria;13.950;-88.633;20
+#SX;
+Simson Bay Village;18.038;-63.119;7
+#TK;Atafu
+Atafu Village;-8.542;-172.516;5
+#TL;Viqueque
+Viqueque;-8.857;126.365;61
+#TN;Zaghouan Governorate
+Zriba-Village;36.343;10.249;118
+#TR;Kırklareli
+Vize;41.576;27.767;110
+#TV;Funafuti
+Senala Village;-8.517;179.198;11
+Alapi Village;-8.521;179.197;10
+Fakaifou Village;-8.518;179.201;10
+Teone Village;-8.499;179.195;5
+Vaiaku Village;-8.525;179.194;5
+#TV;Nanumanga
+Toga Village;-6.288;176.315;3
+#TV;Niutao
+Kulia Village;-6.108;177.334;2
+#TV;Nui
+Tanrake Village;-7.246;177.145;4
+#TV;Nukufetau
+Savave Village;-8.027;178.314;6
+#TV;Vaitupu
+Asau Village;-7.490;178.680;2
+#TW;Fujian
+Shangqi Village;24.411;118.216;31
+Xikou Village;24.443;118.236;26
+#UA;Cherkasy
+Vilkhovets;49.036;30.888;30
+Vilshana;49.217;31.218;30
+Vitove;49.106;32.751;11
+Vilkhy;49.638;31.982;9
+#UA;Chernivtsi
+Vikno;48.571;25.972;16
+Vitrianka;48.541;27.248;15
+#UA;Crimea
+Vilino;44.846;33.672;70
+Vishennoye;45.145;34.597;18
+Vinnytske;44.981;33.739;10
+Vidnoye;45.502;34.337;7
+Viktorovka;44.791;33.803;7
+Vitino;45.217;33.160;6
+#UA;Dnipropetrovsk
+Vilne;47.638;34.817;54
+#UA;Donetsk
+Vitka;48.038;37.792;120
+Virolyubivka;48.610;37.719;6
+#UA;Kharkiv
+Vilshany;50.054;35.882;67
+Vilcha;50.246;36.942;17
+Vilkhuvatka;50.187;37.515;13
+Vilkhivka;49.988;36.514;12
+#UA;Khmelnytskyi
+Vinkivtsi;49.034;27.231;61
+Viytivtsi;49.492;26.440;8
+#UA;Kirovohrad
+Vilshanka;48.234;30.873;46
+#UA;Kyiv City
+Vidradnyi;50.432;30.422;698
+Vitryani Hory;50.511;30.437;182
+Vita-Lytovska;50.326;30.551;23
+#UA;Kyiv Oblast
+Vilnius Quarter;51.529;30.754;18
+Vita-Poshtova;50.319;30.381;16
+Vinnytski Stavy;50.010;30.122;6
+Mala Vilshanka;49.697;30.078;0
+#UA;Luhansk
+Vilkhivskyi;48.543;39.282;1263
+Vivcharove;49.854;38.585;7
+#UA;Mykolaiv
+Vilne Zaporizhzhya;47.573;32.620;6
+#UA;Odesa
+Vilne;45.983;29.049;17
+Vilshanka;48.140;30.160;10
+Viktorivka;47.482;30.304;8
+Viktorivka;47.165;30.959;8
+#UA;Poltava
+Vilna Tereshkivka;49.181;33.401;16
+Viktoriia;50.241;32.284;10
+Vilkhuvatka;48.947;34.193;7
+Vilkhuvatka;49.620;35.333;7
+Viazivok;49.955;32.941;6
+Vilshanka;50.041;33.023;5
+#UA;Sevastopol City
+Pershe viddilennya Zolotoyi Balky;44.532;33.594;6
+#UA;Sumy
+Vilshana;50.820;34.023;0
+#UA;Vinnytsia
+Vinnytski Khutory;49.207;28.555;68
+Viitivka;48.423;29.545;44
+Viitivtsi;49.622;27.895;0
+#UA;Zakarpattia
+Vilkhivtsi;48.107;23.748;34
+Vilkhivtsi-Lazy;48.128;23.692;32
+Vilkhivka;48.265;23.067;19
+Nyzhnia Viznytsia;48.516;22.762;15
+Vilkhivchyk;48.128;23.736;14
+Vilkhovatyi;48.012;24.170;14
+Vilshany;48.339;23.614;11
+Vilkhovytsia;48.481;22.850;7
+Vilshynky;48.778;22.649;6
+#UA;Zaporizhzhia
+Vidrodzhennia;47.079;35.239;8
+Vidnozhyne;47.326;35.034;6
+#UA;Zhytomyr Oblast
+Vilshanka;50.019;28.143;0
+#US;Alabama
+Indian Springs Village;33.355;-86.754;25
+Vincent;33.385;-86.412;21
+Lake View;33.281;-87.138;21
+South Vinemont;34.239;-86.864;8
+#US;Alaska
+Mountain Village;62.086;-163.729;9
+#US;Arizona
+Sierra Vista Southeast;31.454;-110.216;148
+Verde Village;34.711;-112.012;116
+Village of Oak Creek (Big Park);34.781;-111.762;61
+Kachina Village;35.097;-111.693;26
+Valle Vista;35.411;-113.863;17
+Grand Canyon Village;36.046;-112.154;16
+Arizona Village;34.853;-114.584;9
+Ak-Chin Village;33.028;-112.088;9
+Kykotsmovi Village;35.874;-110.623;7
+Vicksburg;33.744;-113.752;6
+#US;Arkansas
+Hot Springs Village;34.672;-92.999;128
+Cherokee Village;36.298;-91.516;46
+Vilonia;35.084;-92.208;44
+Mountain View;35.868;-92.118;28
+Lake Village;33.329;-91.282;26
+Cammack Village;34.778;-92.349;7
+#US;California
+Visitacion Valley;37.717;-122.404;225
+Atwater Village;34.116;-118.256;155
+Valle Vista;33.748;-116.893;146
+Sun Village;34.560;-117.957;116
+Lakeland Village;33.639;-117.344;115
+View Park-Windsor Hills;33.996;-118.348;111
+Cypress Village;33.688;-117.759;96
+Westlake Village;34.146;-118.806;85
+Rio Vista;38.164;-121.696;83
+Walnut Village;33.710;-117.797;77
+Vandenberg Village;34.708;-120.468;65
+Villa Park;33.814;-117.813;60
+Mayflower Village;34.115;-118.010;55
+Carmel Valley Village;36.506;-121.766;44
+Lincoln Village;38.005;-121.328;44
+Oak View;34.400;-119.300;41
+Tarpey Village;36.793;-119.701;39
+Vine Hill;38.009;-122.096;38
+Meadow Vista;39.001;-121.022;32
+Mountain View Acres;34.497;-117.349;31
+Mono Vista;37.998;-120.270;31
+Vista Santa Rosa;33.628;-116.218;29
+Bella Vista;40.641;-122.233;28
+Mountain View;38.009;-122.117;24
+Desert View Highlands;34.591;-118.153;24
+Buena Vista;37.321;-121.917;17
+Tahoe Vista;39.240;-120.051;14
+Mi-Wuk Village;38.066;-120.185;9
+Camanche Village;38.270;-120.973;8
+East Tulare Villa;36.204;-119.282;8
+Patton Village;40.141;-120.155;7
+#US;Colorado
+Cherry Hills Village;39.642;-104.959;65
+Monte Vista;37.579;-106.148;43
+West Pleasant View;39.733;-105.179;38
+Snowmass Village;39.213;-106.938;29
+Buena Vista;38.842;-106.131;28
+Mountain Village;37.931;-107.856;14
+Log Lane Village;40.271;-103.830;9
+Grand View Estates;39.544;-104.821;5
+Mountain View;39.774;-105.056;5
+Loghill Village;38.195;-107.779;5
+#US;Connecticut
+Cheshire Village;41.503;-72.900;58
+Heritage Village;41.486;-73.238;37
+Plainfield Village;41.677;-71.925;26
+Essex Village;41.355;-72.391;25
+Bethlehem Village;41.640;-73.203;20
+Falls Village;41.956;-73.363;5
+#US;Delaware
+Ocean View;38.545;-75.089;20
+Rodney Village;39.132;-75.532;15
+#US;District of Columbia
+Brentwood Village;38.921;-76.984;114
+#US;Florida
+Villas;26.550;-81.869;116
+Viera East;28.262;-80.714;108
+North Bay Village;25.846;-80.154;83
+Eglin Village;30.463;-86.539;70
+Viera West;28.245;-80.734;66
+Jan-Phyl Village;28.018;-81.770;56
+Progress Village;27.900;-82.365;54
+Nassau Village-Ratliff;30.511;-81.809;53
+Villages of Oriole;26.462;-80.153;48
+Vineyards;26.224;-81.728;34
+Villano Beach;29.939;-81.302;27
+Virginia Gardens;25.810;-80.302;25
+Key Vista;28.195;-82.770;18
+Melbourne Village;28.085;-80.666;7
+#US;Georgia
+Villa Rica;33.732;-84.919;149
+Vidalia;32.218;-82.413;107
+Vinings;33.865;-84.464;97
+Vienna;32.092;-83.795;38
+Buena Vista;32.319;-84.517;22
+Sunset Village;32.898;-84.404;8
+#US;Hawaii
+Village Park;21.398;-158.030;111
+ʻEwa Villages-Honouliuli;21.345;-158.051;67
+‘Ewa Villages;21.341;-158.040;61
+Whitmore Village;21.514;-158.025;45
+Hawaiian Ocean View;19.069;-155.765;44
+Ward Village;21.293;-157.852;39
+Mountain View;19.556;-155.108;39
+Pū‘ōhala Village;21.408;-157.796;39
+#US;Idaho
+Victor;43.603;-111.111;20
+#US;Illinois
+Ukrainian Village;41.899;-87.685;150
+Village of Campton Hills;41.937;-88.397;135
+Sauk Village;41.488;-87.568;105
+Lake Villa;42.417;-88.074;88
+Virden;39.501;-89.768;34
+Venetian Village;42.399;-88.053;28
+Villa Grove;39.863;-88.162;25
+Vienna;37.415;-88.898;16
+Southern View;39.757;-89.654;16
+Virginia;39.951;-90.212;15
+Viola;41.203;-90.587;9
+Forest View;41.809;-87.793;7
+#US;Indiana
+Lake Village;41.138;-87.449;8
+#US;Iowa
+Vinton;42.169;-92.024;51
+Park View;41.694;-90.546;24
+Villisca;40.930;-94.976;12
+Lake View;42.312;-95.053;11
+Victor;41.732;-92.298;9
+#US;Kansas
+Victoria;38.853;-99.148;12
+#US;Kentucky
+Villa Hills;39.063;-84.593;75
+Vine Grove;37.810;-85.981;58
+Pioneer Village;38.061;-85.678;28
+Coal Run Village;37.513;-82.558;16
+Beechwood Village;38.255;-85.631;14
+Parkway Village;38.213;-85.740;7
+Strathmoor Village;38.223;-85.678;7
+#US;Louisiana
+Ville Platte;30.688;-92.272;73
+Village Saint George;30.362;-91.067;71
+Violet;29.896;-89.898;50
+Bayou Vista;29.690;-91.271;47
+Vidalia;31.565;-91.426;41
+Vivian;32.872;-93.987;36
+Vinton;30.191;-93.581;34
+Vienna Bend;31.732;-93.041;13
+Port Vincent;30.334;-90.850;7
+#US;Maine
+Greene Village;44.190;-70.140;42
+Vinalhaven;44.048;-68.832;13
+New Vineyard;44.804;-70.121;8
+Vienna;44.533;-69.985;5
+#US;Maryland
+Marlboro Village;38.831;-76.770;94
+Charles Village;39.323;-76.613;83
+Peppermill Village;38.895;-76.887;49
+Washington Village/Pigtown;39.282;-76.632;48
+Friendship Village;38.963;-77.089;48
+Edmondson Village;39.295;-76.682;36
+Violetville;39.268;-76.674;24
+Chevy Chase Village;38.969;-77.079;21
+Cameron Village;39.357;-76.600;13
+Chevy Chase View;39.020;-77.082;10
+Village of Cross Keys;39.357;-76.647;9
+Pleasant View Gardens;39.294;-76.602;7
+#US;Massachusetts
+Milton Village;42.267;-71.072;51
+Vineyard Haven;41.454;-70.601;21
+#US;Michigan
+Buena Vista;43.420;-83.899;68
+Lathrup Village;42.496;-83.223;41
+Vicksburg;42.120;-85.533;32
+#US;Minnesota
+Mounds View;45.105;-93.209;129
+Victoria;44.859;-93.662;87
+Virginia;47.523;-92.537;86
+Vineland;46.164;-93.757;10
+Rushford Village;43.807;-91.792;8
+#US;Missouri
+Glasgow Village;38.754;-90.198;54
+Mountain View;36.995;-91.704;27
+Villa Ridge;38.473;-90.887;26
+Country Club Village;39.832;-94.822;24
+Vinita Park;38.690;-90.343;19
+Velda Village;38.690;-90.294;14
+Velda Village Hills;38.691;-90.287;11
+Grantwood Village;38.550;-90.355;9
+Olympian Village;38.136;-90.458;8
+Bella Villa;38.541;-90.280;7
+Viburnum;37.715;-91.135;7
+Vienna;38.187;-91.947;6
+#US;Montana
+Victor;46.417;-114.150;7
+Virginia City;45.294;-111.946;2
+#US;Nevada
+Incline Village;39.251;-119.973;88
+Virginia City;39.310;-119.650;9
+#US;New Jersey
+Villas;39.029;-74.939;95
+Crestwood Village;39.948;-74.361;79
+Leisure Village;40.043;-74.185;44
+Leisure Village East;40.030;-74.164;42
+Leisure Village West-Pine Lake Park;40.004;-74.266;35
+Victory Lakes;39.633;-74.966;21
+Vista Center;40.159;-74.318;21
+Victory Gardens;40.876;-74.542;15
+Vienna;40.869;-74.889;10
+#US;New Mexico
+Flora Vista;36.794;-108.080;22
+La Villita;36.103;-106.048;10
+Bluewater Village;35.227;-107.983;6
+#US;New York
+East Village;40.729;-73.987;628
+Queens Village;40.727;-73.742;519
+West Village;40.734;-74.009;325
+Middle Village;40.716;-73.881;295
+Viola;41.136;-74.082;69
+Grandyle Village;42.996;-78.955;46
+Village Green;43.133;-76.313;39
+Victor;42.983;-77.409;28
+Village of the Branch;40.856;-73.187;18
+Rosendale Village;41.850;-74.074;13
+Cape Vincent;44.128;-76.333;7
+Victory Mills;43.088;-73.594;6
+Victory;43.197;-76.654;5
+#US;North Carolina
+Mountain View;35.683;-81.369;36
+Fearrington Village;35.804;-79.090;23
+Plain View;35.248;-78.555;20
+#US;North Dakota
+Four Bears Village;47.983;-102.579;5
+#US;Ohio
+Lincoln Village;39.955;-83.131;90
+The Village of Indian Hill;39.179;-84.335;58
+Valley View;41.388;-81.605;20
+North Fork Village;39.336;-83.029;20
+New Vienna;39.324;-83.691;12
+Logan Elm Village;39.570;-82.952;11
+Bay View;41.433;-82.960;7
+Vienna Center;41.234;-80.653;6
+Mount Victory;40.535;-83.520;6
+Valley View;39.966;-83.072;6
+Bay View;41.469;-82.827;6
+#US;Oklahoma
+The Village;35.561;-97.551;94
+Vinita;36.639;-95.154;56
+Vian;35.498;-94.970;14
+Mountain View;35.098;-98.746;8
+Vici;36.150;-99.298;7
+#US;Oregon
+Mount Hood Village;45.355;-121.981;49
+Wood Village;45.534;-122.419;40
+Adair Village;44.671;-123.218;8
+#US;Pennsylvania
+Park Forest Village;40.807;-77.917;97
+Villanova;40.037;-75.349;82
+Village Green-Green Ridge;39.864;-75.425;78
+West View;40.522;-80.034;67
+Bella Vista;39.935;-75.157;62
+Queen Village;39.934;-75.149;61
+Sierra View;41.012;-75.459;48
+Skyline View;40.339;-76.726;40
+Village Shires;40.203;-74.970;39
+River View Park;40.393;-75.959;34
+Valley View;39.950;-76.701;28
+Bartram Village;39.930;-75.217;26
+Garden View;41.254;-77.046;25
+Valley View;40.646;-76.539;17
+Vinco;40.405;-78.856;13
+Pleasant View;40.611;-79.574;8
+Pennsbury Village;40.428;-80.101;7
+#US;South Carolina
+City View;34.862;-82.432;13
+Lake View;34.346;-79.166;8
+#US;South Dakota
+Viborg;43.170;-97.081;8
+Meadow View Addition;43.620;-96.711;5
+#US;Tennessee
+Tellico Village;35.683;-84.255;58
+Eagleton Village;35.795;-83.932;51
+Pleasant View;36.394;-87.037;43
+#US;Texas
+Vidor;30.132;-94.015;109
+Jersey Village;29.888;-95.563;79
+Lago Vista;30.460;-97.988;66
+Prairie View;30.093;-95.988;64
+Wake Village;33.427;-94.106;55
+Providence Village;33.233;-96.962;48
+Hunters Creek Village;29.771;-95.496;48
+Bunker Hill Village;29.767;-95.530;40
+Taylor Lake Village;29.575;-95.050;37
+Piney Point Village;29.760;-95.517;34
+Laguna Vista;26.101;-97.290;32
+Edgecliff Village;32.658;-97.343;30
+La Villa;26.299;-97.929;26
+Hedwig Village;29.777;-95.517;26
+Rancho Viejo;26.040;-97.556;25
+Wild Peach Village;29.084;-95.634;25
+Panorama Village;30.381;-95.494;23
+Vinton;31.951;-106.602;20
+Patton Village;30.193;-95.169;16
+Bayou Vista;29.326;-94.939;16
+Brookside Village;29.587;-95.325;16
+Hill Country Village;29.582;-98.491;11
+Rio Vista;32.233;-97.374;9
+Villa Verde;26.132;-97.998;9
+Larga Vista;27.499;-99.430;8
+Hilshire Village;29.791;-95.489;8
+Villa Pancho;25.884;-97.416;8
+Valley View;33.488;-97.165;8
+Sunrise Beach Village;30.600;-98.410;7
+Buchanan Lake Village;30.851;-98.449;7
+Lakewood Village;33.143;-96.969;6
+#US;Utah
+Pleasant View;41.318;-111.992;93
+Vineyard;40.297;-111.747;32
+Virgin;37.208;-113.188;6
+#US;Vermont
+Middlebury (village);44.016;-73.169;66
+#US;Virginia
+Vinton;37.281;-79.897;82
+Buena Vista;37.734;-79.354;66
+Victoria;36.995;-78.227;17
+Villa Heights;37.295;-79.978;8
+Villa Heights;36.697;-79.904;7
+#US;Washington
+Mount Vista;45.734;-122.633;78
+Summit View;47.136;-122.352;72
+Clarkston Heights-Vineland;46.387;-117.083;63
+Bay View;48.484;-122.478;7
+#US;West Virginia
+Vienna;39.327;-81.548;106
+Piney View;37.836;-81.135;10
+#US;Wisconsin
+Viroqua;43.557;-90.889;44
+Viola;43.506;-90.668;7
+Superior Village;46.657;-92.104;6
+#US;Wyoming
+Mountain View;41.269;-110.340;13
+Vista West;42.867;-106.435;10
+#UY;Durazno Department
+Villa del Carmen;-33.239;-56.009;27
+#UY;Rivera Department
+Vichadero;-31.778;-54.692;37
+#UY;Salto Department
+Villa Constitución;-31.069;-57.849;28
+#UY;Soriano
+Villa Soriano;-33.398;-58.322;11
+#UY;Treinta y Tres Department
+Villa Sara;-33.253;-54.419;12
+#VC;Charlotte Parish
+Byera Village;13.256;-61.120;14
+Friendly Village;13.228;-61.128;11
+#VE;Barinas
+Puerto Vivas;7.500;-71.844;0
+Pedraza La Vieja;7.917;-71.059;0
+#VE;Táchira
+Capacho Viejo;7.829;-72.319;0
+#VN;An Giang
+Vĩnh Thuận;9.508;105.257;0
+#VN;Cao Bằng Province
+Tân Việt;22.864;105.459;0
+#VN;Da Nang City
+Tra Que Vegetable Village;15.902;108.339;100
+#VN;Dong Nai
+Vĩnh An;11.089;107.035;0
+#VN;Dong Thap
+Vĩnh Bình;10.345;106.581;0
+#VN;Gia Lai
+Vĩnh Thạnh;14.109;108.784;0
+#VN;Hanoi
+Yên Viên;21.083;105.917;145
+#VN;Hà Tĩnh Province
+Khánh Vĩnh Yên;18.463;105.713;102
+Vĩnh Lộc;18.449;105.721;30
+#VN;Khanh Hoa
+Khánh Vĩnh;12.284;108.905;0
+#VN;Ninh Binh
+Vĩnh Trụ;20.560;106.028;0
+#VN;Phu Tho
+Vĩnh Tường;21.216;105.512;60
+#VN;Tay Ninh
+Vĩnh Hưng;10.891;105.785;0
+#VN;Thanh Hóa Province
+Vĩnh Lộc;20.054;105.616;0
+#VN;Thừa Thiên Huế Province
+Phú Vinh;16.228;107.296;9
+#VN;Tuyen Quang
+Thị Trấn Vĩnh Tuy;22.274;104.891;56
+Thị Trấn Việt Lâm;22.625;104.960;0
+Thị Trấn Vinh Quang;22.741;104.680;0
+Thị Trấn Vĩnh Lộc;22.144;105.272;0
+#YE;Dhamār
+Al-Medy Village, قرية المدي;14.402;43.792;20
+#YE;Ta‘izz
+Village of ALAMRAH;13.743;43.730;45
+#ZA;Free State
+Bertha Shaft Village;-26.755;27.939;22
+#ZA;Mpumalanga
+Mapulaneng View;-24.850;31.071;46
+Violetbank D;-24.737;31.016;38
+#ZA;North West
+Carousel View;-25.323;28.290;89
+Sun Village;-25.359;27.103;16
+#ZA;Northern Cape
+Victoria West;-31.404;23.115;83
+#ZA;Western Cape
+Villiersdorp;-33.991;19.292;120
+Victor Verster;-33.841;18.999;34
+Vierlanden;-33.812;18.657;12
+
+vila henrique de carvalho;Saurimo;AO
+vila marchel carmona;Uíge;AO
+vila serpa pinto;Menongue;AO
+vila luso;Luena;AO
+vila luzo;Luena;AO
+vila luzu;Luena;AO
+villa luso;Luena;AO
+vila salva porto;Cuíto;AO
+vila de neuquen;Neuquén;AR
+vila de cordoba;Córdoba;AR
+viden;Vienna;AT
+vieden;Vienna;AT
+vien;Vienna;AT
+viin;Vienna;AT
+vinarborg;Vienna;AT
+vindobona;Vienna;AT
+vine;Vienna;AT
+viyana;Vienna;AT
+vinipoppolis;Plovdiv;BG
+vila nova do poti;Teresina;BR
+vila nova de imperatriz;Imperatriz;BR
+vitorija da konkista;Vitória da Conquista;BR
+victoria;Vitória;BR
+viktoriya;Vitória;BR
+vitorija;Vitória;BR
+vitorio;Vitória;BR
+vitori a;Vitória;BR
+vitoriya;Vitória;BR
+vila vela;Vila Velha;BR
+vila velja;Vila Velha;BR
+vila vel ja;Vila Velha;BR
+viaman;Viamão;BR
+vijamao;Viamão;BR
+vila real da praia grande;Niterói;BR
+villa real da praia grande;Niterói;BR
+vila real do senhor bom jesus de cuiaba;Cuiabá;BR
+vila americana;Americana;BR
+villa americana;Americana;BR
+vicebsk;Viciebsk;BY
+vicebszk;Viciebsk;BY
+vit b sku;Viciebsk;BY
+vitebs k;Viciebsk;BY
+vitebscum;Viciebsk;BY
+vitebsk;Viciebsk;BY
+vitepsk;Viciebsk;BY
+vitsebsk;Viciebsk;BY
+vitsemp sk;Viciebsk;BY
+vitsiebsk;Viciebsk;BY
+vitsyebsk;Viciebsk;BY
+vitebasaka;Viciebsk;BY
+vitebaska;Viciebsk;BY
+vitebisiki;Viciebsk;BY
+viktori;Victoria;CA
+vikatori a;Victoria;CA
+vikitoriya;Victoria;CA
+vindzor;Windsor;CA
+vinipeg;Winnipeg;CA
+vinnipeg;Winnipeg;CA
+vinnipeq;Winnipeg;CA
+vinipaiga;Winnipeg;CA
+vinippek;Winnipeg;CA
+vila de quebec;Québec;CA
+ville de quebec;Québec;CA
+vilojati bandundu;Bandundu Province;CD
+vin ja del mar;Viña del Mar;CL
+vinea maris;Viña del Mar;CL
+vinja del mar;Viña del Mar;CL
+vinya del mar;Viña del Mar;CL
+vi nam;Weinan;CN
+vijavisensio;Villavicencio;CO
+vil javisensio;Villavicencio;CO
+viljavisensijas;Villavicencio;CO
+viljavisensio;Villavicencio;CO
+vilavisenasi o;Villavicencio;CO
+vilavisenisiyo;Villavicencio;CO
+viliavisensio;Villavicencio;CO
+villavisensiyo;Villavicencio;CO
+villa de robledo;Pereira;CO
+victoria;Las Tunas;CU
+viktoria de las tunas;Las Tunas;CU
+viktorija de las tunas;Las Tunas;CU
+visbadehn;Wiesbaden;DE
+visbaden;Wiesbaden;DE
+vizmpanten;Wiesbaden;DE
+visabadena;Wiesbaden;DE
+visabaidana;Wiesbaden;DE
+ville de ramadan;Al ‘Āshir min Ramaḑān;EG
+victoriacum;Gasteiz / Vitoria;ES
+vitoria;Gasteiz / Vitoria;ES
+vitorija;Gasteiz / Vitoria;ES
+vitorio;Gasteiz / Vitoria;ES
+viga;Vigo;ES
+vigu;Vigo;ES
+ville lumiere;Paris;FR
+vil ja nuehva;Villa Nueva;GT
+vilja nueva;Villa Nueva;GT
+viljanueva;Villa Nueva;GT
+victoria;Hong Kong;HK
+viktoria;Victoria;HK
+ville de port au prince;Port-au-Prince;HT
+ville de petion ville;Pétionville;HT
+viguyanagram;Vizianagaram;IN
+vizianagarm;Vizianagaram;IN
+vizianagram;Vizianagaram;IN
+vizijanagaram;Vizianagaram;IN
+vijayanagara;Vizianagaram;IN
+vijayanakaram;Vizianagaram;IN
+visak;Visakhapatnam;IN
+vishakapatnam;Visakhapatnam;IN
+vishakhapatanam;Visakhapatnam;IN
+vishakhapatnam;Visakhapatnam;IN
+vishakkhapatnam;Visakhapatnam;IN
+vizag;Visakhapatnam;IN
+vicakappattinam;Visakhapatnam;IN
+vidzajavada;Vijayawada;IN
+vidzhajavada;Vijayawada;IN
+vidzsajavada;Vijayawada;IN
+vijajauada;Vijayawada;IN
+vijayavada;Vijayawada;IN
+vicayavata;Vijayawada;IN
+vijaiavada;Vijayawada;IN
+vijaivara;Vijayawada;IN
+vijayavara;Vijayawada;IN
+vijayavata;Vijayawada;IN
+visakhapatnam;Rasapūdipalem;IN
+vijapura;Vijayapura;IN
+vijayapur;Vijayapura;IN
+visiapur;Vijayapura;IN
+vilojati karbalo;Karbala;IQ
+viloati arbil;Erbil;IQ
+ville de phnom penh;Phnom Penh;KH
+virnij;Almaty;KZ
+vianchan;Vientiane;LA
+viang chan;Vientiane;LA
+viangchan;Vientiane;LA
+vien can;Vientiane;LA
+vien chang;Vientiane;LA
+vienciana;Vientiane;LA
+vieng quy;Vientiane;LA
+vieng caen;Vientiane;LA
+vieng chan;Vientiane;LA
+vieng c n;Vientiane;LA
+viengchan;Vientiane;LA
+viengtjan;Vientiane;LA
+vientane;Vientiane;LA
+vientian;Vientiane;LA
+vientijan;Vientiane;LA
+vientjan;Vientiane;LA
+vientyan;Vientiane;LA
+vijentijan;Vientiane;LA
+vi anga cana;Vientiane;LA
+viyancan;Vientiane;LA
+viyen tiyen;Vientiane;LA
+vil njus;Vilnius;LT
+vil no;Vilnius;LT
+vil nyus;Vilnius;LT
+viln;Vilnius;LT
+vilojati bengazi;Benghazi;LY
+ville de kenitra;Kenitra;MA
+villa alhucemas;Al Hoceïma;MA
+villa sanjurjo;Al Hoceïma;MA
+villa obregon;Álvaro Obregón;MX
+vil jaehrmosa;Villahermosa;MX
+vil jakhermosa;Villahermosa;MX
+vilaermosa;Villahermosa;MX
+viljaermosa;Villahermosa;MX
+viljahermosa;Villahermosa;MX
+villa hermosa;Villahermosa;MX
+vilaharamosa;Villahermosa;MX
+vilaharmosa;Villahermosa;MX
+vilaherimosa;Villahermosa;MX
+viliaermosa;Villahermosa;MX
+villa gustavo a madero;Gustavo Adolfo Madero;MX
+villa madero;Gustavo Adolfo Madero;MX
+villa de guadalupe;Gustavo Adolfo Madero;MX
+victoria;Ciudad Victoria;MX
+villa juarez;Ciudad Benito Juárez;MX
+villa guadalupe;Guadalupe;MX
+villa de guadalupe;Guadalupe;MX
+viktorija de durango;Victoria de Durango;MX
+villa acuna;Ciudad Acuña;MX
+vila de santiago maior;Tete;MZ
+vila salazar;Matola;MZ
+vila cabral;Lichinga;MZ
+vila pery;Chimoio;MZ
+vindguk;Windhoek;NA
+vindhuk;Windhoek;NA
+vindkhuk;Windhoek;NA
+vinduque;Windhoek;NA
+vindxuk;Windhoek;NA
+vintchouk;Windhoek;NA
+vindahoka;Windhoek;NA
+vintok;Windhoek;NA
+vilojati groningen;Groningen;NL
+viratanagara;Biratnagar;NP
+viratscahp;Wrocław;PL
+ville de porto rico;San Juan;PR
+ville de sainte jean de porto rico;San Juan;PR
+viatka;Kirov;RU
+vil sibirkar;Novosibirsk;RU
+viysk;Biysk;RU
+vilativostok;Vladivostok;RU
+vinejok;Winejok;SS
+vizantija vizantija;Istanbul;TR
+vinh khang;Yongkang;TW
+vigurivshhina troeshhina;Vyhurivshchyna-Troyeshchyna;UA
+vigurovshhina troeshhina;Vyhurivshchyna-Troyeshchyna;UA
+vinica;Vinnytsya;UA
+vinicja;Vinnytsya;UA
+vinitsa;Vinnytsya;UA
+vinnica;Vinnytsya;UA
+vinnicja;Vinnytsya;UA
+vinniza;Vinnytsya;UA
+vinnycja;Vinnytsya;UA
+vinnytsia;Vinnytsya;UA
+villanueva;Tallahassee;US
+vichita;Wichita;US
+vicita;Wichita;US
+vicito;Wichita;US
+vinston salem;Winston-Salem;US
+vinston sejlem;Winston-Salem;US
+vinstonas seilemas;Winston-Salem;US
+villa de san augustine de laredo;Laredo;US
+vijini beach;Virginia Beach;US
+virciniya bic;Virginia Beach;US
+virdzhini bich;Virginia Beach;US
+virdzhinija bijch;Virginia Beach;US
+virdzhinija bich;Virginia Beach;US
+virdzhynija bich;Virginia Beach;US
+virdzinija bich;Virginia Beach;US
+virdzinija bycas;Virginia Beach;US
+virdzinijabica;Virginia Beach;US
+virginian bch;Virginia Beach;US
+virginija bich;Virginia Beach;US
+virginijabico;Virginia Beach;US
+virtzinia bits;Virginia Beach;US
+virjinia bichi;Virginia Beach;US
+vigornia;Worcester;US
+vistula;Toledo;US
+ville du cap;Vũng Tàu;VN
+vinis;Vinh;VN
+vina;Vinh;VN
+vinihi;Vinh;VN
+vietri;Việt Trì;VN
+vi eta tri;Việt Trì;VN
+viyata tri;Việt Trì;VN
+viyeti tiri;Việt Trì;VN
+vilojati kuang ngaj;Quảng Ngãi;VN
+vinh dien;Điện Bàn;VN
+vilojati bak giang;Bắc Giang;VN
+vitbank;Emalahleni;ZA

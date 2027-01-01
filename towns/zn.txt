@@ -1,0 +1,41 @@
+#BY;Brest
+Znamenka;51.882;23.655;13
+#GE;
+Znaur;42.194;43.774;8
+#PL;Kujawsko-Pomorskie
+Żnin;52.850;17.720;140
+#RU;Chechnya
+Znamenskoye;43.677;45.128;96
+#RU;Kaliningrad Oblast
+Znamensk;54.614;21.227;46
+#RU;Omsk Oblast
+Znamenskoye;57.127;73.826;133
+#RU;Oryol oblast
+Znamenka;52.898;35.977;120
+Znamenskoye;53.276;35.684;20
+#RU;Tambov Oblast
+Znamenka;52.418;41.432;89
+#UA;Kirovohrad
+Znamyanka Druha;48.712;32.597;50
+#UA;Odesa
+Znamyanka;47.017;30.295;41
+#UA;Poltava
+Nova Znamianka;49.155;33.407;24
+#UA;Sumy
+Znob Novhorodske;52.263;33.602;18
+#UA;Zakarpattia
+Znyats’ovo;48.484;22.515;17
+#UA;Zaporizhzhia
+Velyka Znamianka;47.445;34.351;90
+
+znev;Geneva;CH
+znbh;Geneva;CH
+znng;Xining;CN
+zngdw;Chengdu;CN
+znjan;Zanjan;IR
+zngwwn;Changwon;KR
+zndr;Zinder;NE
+znstwhwbh;Częstochowa;PL
+zngbar;Zanzibar;TZ
+znjbar;Zanzibar;TZ
+znzybr syty;Zanzibar;TZ

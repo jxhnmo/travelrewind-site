@@ -1,0 +1,322 @@
+#AM;Aragatsotn
+Ushi;40.347;44.375;18
+#AO;Huambo
+Ussoque;-12.354;15.102;0
+#AU;Western Australia
+Usher;-33.380;115.629;21
+#BA;Federation of B&H
+Ustikolina;43.583;18.791;44
+#BY;Minsk
+Usiazh;54.076;28.007;15
+#BY;Minsk City
+Uschod;53.938;27.646;230
+#BY;Vitebsk
+Ushachi;55.176;28.619;58
+#CH;Zurich
+Uster / Kirch-Uster;47.346;8.718;104
+Uster / Ober-Uster;47.349;8.733;51
+Uster / Nieder-Uster;47.347;8.701;41
+Uster / Gschwader;47.360;8.714;18
+Uster / Nossikon;47.341;8.726;14
+#CO;Atlántico
+Usiacurí;10.743;-74.976;95
+#CZ;Olomouc Region
+Úsov;49.798;17.011;12
+Ústí;49.517;17.766;6
+#CZ;Pardubice Region
+Ústí nad Orlicí;49.974;16.394;140
+#CZ;South Bohemian Region
+Sezimovo Ústí;49.385;14.685;74
+#CZ;Vysocina
+Úsobí;49.514;15.502;7
+#CZ;Zlín
+Ústí;49.308;18.003;6
+#CZ;Ústí nad Labem Region
+Úštěk;50.585;14.343;27
+#DE;Bavaria
+Ustersbach;48.317;10.650;12
+#DE;Hesse
+Usingen;50.336;8.537;135
+#DE;Mecklenburg-Vorpommern
+Usedom;53.875;13.924;19
+Userin;53.339;12.980;8
+#DE;Rheinland-Pfalz
+Usch;50.100;6.600;1
+#ES;Aragon
+Used;41.056;-1.560;4
+#ES;Basque Country
+Usurbil;43.272;-2.049;56
+#ES;Extremadura
+Usagre;38.350;-6.167;20
+#ES;Madrid
+Usera;40.389;-3.700;1412
+#ES;Valencia
+Useras;40.158;-0.165;10
+#FR;Auvergne-Rhône-Alpes
+Usson-en-Forez;45.392;3.941;13
+#FR;Bourgogne-Franche-Comté
+Saint-Usuge;46.679;5.251;11
+Saint-Usage;47.110;5.260;10
+Goux-les-Usiers;46.973;6.277;6
+Bians-les-Usiers;46.964;6.275;5
+#FR;Centre-Val de Loire
+Marigny-les-Usages;47.958;2.015;12
+Rigny-Ussé;47.252;0.300;5
+#FR;New Aquitaine
+Ussel;45.548;2.309;114
+Ustaritz;43.400;-1.457;57
+Ussac;45.194;1.513;34
+Usson-du-Poitou;46.278;0.528;15
+Usseau;46.174;-0.580;7
+Usseau;46.876;0.509;6
+#FR;Normandy
+Ussy;48.949;-0.284;8
+#FR;Île-de-France
+Us;49.100;1.967;12
+Ussy-sur-Marne;48.957;3.073;9
+#GB;England
+Ushaw Moor;54.778;-1.647;74
+#GB;Wales
+Usk;51.703;-2.903;28
+#GE;Abkhazia
+Gruzinskoye Ushchel’ye;43.291;40.277;5
+#GT;Quiché
+Uspantán;15.347;-90.871;67
+#GT;Zacapa
+Usumatlán;14.948;-89.777;50
+#HU;Bács-Kiskun
+Uszód;46.570;18.901;10
+#IL;Haifa
+Usha;32.795;35.115;5
+#IN;Goa
+Usgao;15.433;74.067;124
+#IN;Tamil Nadu
+Usuppūr;11.382;79.697;82
+#IT;Friuli Venezia Giulia
+Usago;46.184;12.877;5
+#IT;Liguria
+Uscio;44.412;9.162;22
+#IT;Lombardy
+Usmate-Velate;45.648;9.362;91
+Brenno Useria;45.861;8.878;18
+#IT;Piedmont
+Usseglio;45.233;7.220;1
+Usseaux;45.049;7.029;1
+#IT;Sardinia
+Ussana;39.394;9.075;42
+Usini;40.664;8.539;42
+Usellus;39.808;8.852;6
+Ussassai;39.810;9.395;6
+Ussaramanna;39.693;8.909;6
+#IT;Sicily
+Ustica;38.710;13.193;8
+#JP;Chiba
+Ushigome;35.464;140.392;103
+Usui;35.733;140.183;74
+#JP;Oita
+Usa;33.439;131.337;0
+#KE;Siaya County
+Usenge;-0.067;34.057;80
+#KZ;East Kazakhstan
+Ūst’-Talovka;50.551;81.848;61
+#KZ;Pavlodar Region
+Uspenka;52.907;77.418;0
+#KZ;Zhetysu Region
+Usharal;46.169;80.943;0
+#LU;Redange
+Useldange;49.770;5.982;7
+#MD;Dubăsari District
+Ustia;47.255;29.124;33
+#MK;Grad Skopje
+Usje;41.959;21.458;11
+#MX;Chiapas
+Usipa;17.500;-92.438;14
+#MX;Jalisco
+Usmajac;19.875;-103.541;73
+#MX;Michoacán
+Uspero;19.014;-102.267;11
+#MX;Oaxaca
+San Felipe Usila;17.885;-96.527;48
+#MX;Tabasco
+Usumacinta;17.553;-91.493;8
+Uspí;18.250;-93.124;7
+#MX;Yucatán
+Uspibil;20.769;-88.005;9
+#NA;Erongo Region
+Usakos;-22.002;15.586;91
+#NG;Edo State
+Uselu;6.384;5.610;0
+#NL;Groningen
+Usquert;53.403;6.611;13
+#NO;Vestland
+Uskedalen;59.933;5.863;7
+#PA;Guna Yala
+Ustupo;9.131;-77.926;25
+#PE;Ayacucho
+San José de Ushua;-15.225;-73.227;1
+#PE;La Libertad
+Usquil;-7.816;-78.419;10
+#PE;Puno
+Usicayos;-14.125;-69.966;0
+#PH;Bicol Region
+Uson;12.225;123.783;44
+Usab;12.330;123.581;24
+#PL;Lesser Poland
+Porąbka Uszewska;49.943;20.691;13
+Uście Gorlickie;49.522;21.138;12
+Uście Solne;50.119;20.514;9
+#PL;Lublin
+Uścimów Nowy;51.462;22.923;6
+Uścimów Stary;51.470;22.955;3
+#PL;Subcarpathia
+Ustrzyki Dolne;49.430;22.594;96
+#PL;West Pomerania
+Ustronie Morskie;54.215;15.756;21
+#PS;West Bank
+Ūşarīn;32.125;35.310;16
+#RO;Arad County
+Ususău;46.071;21.814;5
+#RO;Vâlcea County
+Ușurei;44.632;24.092;7
+#RU;Altai
+Ust’-Koksa;50.272;85.626;40
+Ust’-Kan;50.933;84.766;35
+#RU;Altai Krai
+Ust’-Kalmanka;52.123;83.308;67
+Ust’-Charyshskaya Pristan’;52.395;83.663;56
+Usyatskoye;52.568;85.761;14
+Ust’-Isha;52.182;85.968;14
+Ust’yanka;53.453;78.743;11
+#RU;Amur Oblast
+Ushumun;52.786;126.542;28
+#RU;Arkhangelskaya
+Ust’-Shonosha;61.153;41.343;23
+#RU;Buryatiya Republic
+Ust’-Barguzin;53.411;109.031;72
+#RU;Chelyabinsk
+Ust’-Bagaryak;56.133;61.847;34
+#RU;Dagestan
+Usisha;42.251;47.393;44
+Usukhchay;41.422;47.913;20
+#RU;Irkutsk Oblast
+Ust’-Ordynskiy;52.809;104.747;145
+Ust’-Uda;54.174;103.029;52
+#RU;Kamchatka
+Ust’-Kamchatsk;56.236;162.533;0
+Ust’-Bol’sheretsk;52.826;156.283;0
+#RU;Khakasiya Republic
+Ust’-Abakan;53.836;91.390;147
+#RU;Komi
+Usogorsk;63.411;48.687;53
+Ust’-Kulom;61.688;53.689;52
+Ust-Tsilma;65.441;52.150;51
+Ust’-Vym’;62.226;50.391;8
+#RU;Krasnodar Krai
+Uspenskoye;44.832;41.386;118
+Uspenskaya;45.764;41.067;47
+Usatova Balka;44.893;37.427;9
+#RU;Leningradskaya Oblast'
+Ust’-Luga;59.668;28.287;20
+#RU;Magadan Oblast
+Ust’-Omchug;61.137;149.633;45
+#RU;Moscow Oblast
+Usovo-Tupik;55.730;37.220;12
+#RU;Novosibirsk Oblast
+Ust’-Tarka;55.567;75.706;43
+#RU;Omsk Oblast
+Ust’-Ishim;57.693;71.166;50
+#RU;Perm Krai
+Usol’ye;59.422;56.684;54
+Ust’-Kishert’;57.366;57.248;44
+Ust’-Kachka;58.004;55.672;42
+#RU;Pskov Oblast
+Usvyaty;55.743;30.752;31
+#RU;Rostov
+Ust’-Donetskiy;47.644;40.872;114
+#RU;Sakha
+Ust-Nera;64.570;143.237;91
+Ust-Maya;60.416;134.544;31
+Ust-Kuyga;70.002;135.549;15
+#RU;Samara Oblast
+Ust’-Kinel’skiy;53.268;50.578;106
+#RU;St. Petersburg
+Ust’-Izhora;59.812;30.581;14
+Ushkovo;60.202;29.626;6
+#RU;Tatarstan Republic
+Verkhniy Uslon;55.768;48.978;43
+#RU;Tyumen Oblast
+Uspenka;56.802;69.227;32
+#RU;Vologda Oblast
+Ustyuzhna;58.839;36.432;106
+Ust’ye;59.630;39.736;42
+#RU;Zabaykalskiy (Transbaikal) Kray
+Verkh-Usugli;52.700;115.167;26
+Ust’-Karsk;52.700;118.800;19
+Verkh-Usugli;52.687;115.187;0
+#TR;Istanbul
+Uskumruköy;41.220;29.023;99
+#TR;Kırklareli
+Üsküp;41.736;27.405;23
+#TZ;Tabora
+Usoke;-5.167;32.350;73
+#UA;Chernivtsi
+Ust-Putila;48.086;25.114;6
+#UA;Donetsk
+Uspenka;47.729;38.707;15
+Uspenivka;48.200;37.020;5
+#UA;Khmelnytskyi
+Nova Ushytsya;48.837;27.271;41
+Stara Ushytsya;48.594;27.075;21
+#UA;Kirovohrad
+Ustynivka;47.956;32.539;34
+Uspenka;48.929;33.653;9
+#UA;Luhansk
+Uspenka;48.391;39.163;86
+#UA;Lviv
+Ushkovychi;49.643;24.548;6
+#UA;Odesa
+Usatove;46.529;30.650;85
+Uspenivka;46.185;29.864;22
+Usatove;46.516;30.609;12
+#UA;Poltava
+Ustyvytsia;49.861;33.803;22
+Ustymivka;49.304;33.232;7
+Ustymivka;49.521;33.192;7
+#UA;Ternopil
+Ustya-Zelene;49.029;24.970;6
+#UA;Volyn
+Ustyluh;50.861;24.153;21
+#UA;Zakarpattia
+Ust-Chorna;48.325;23.934;15
+#UA;Zaporizhzhia
+Uspenivka;47.778;36.405;14
+Uspenivka;47.061;36.606;12
+#UA;Zhytomyr Oblast
+Ushomyr;50.862;28.469;13
+#UZ;Jizzakh Region
+Usmat Shaharchasi;39.740;67.648;0
+#YE;Shabwah
+‘Usaylān;15.032;45.828;0
+
+usumbura;Bujumbura;BI
+usjueh;Wuxue;CN
+usis;Wuxi;CN
+usi si;Wuxi;CN
+usseunomiya si;Utsunomiya;JP
+usan;Osan;KR
+ust kamenogorsk;Öskemen;KZ
+ust kamienogorsk;Öskemen;KZ
+usata kamenogorasaka;Öskemen;KZ
+usta kamenogorska;Öskemen;KZ
+uskub;Skopje;MK
+uskup;Skopje;MK
+uskhodni ierusalim;East Jerusalem;PS
+ust sysol sk;Syktyvkar;RU
+ustinov;Izhevsk;RU
+uschak;Uşak;TR
+usha;Uşak;TR
+usyakeu;Uşak;TR
+uskjudar;Üsküdar;TR
+ustur;Worcester;US
+useuteo;Worcester;US
+usuta;Worcester;US

@@ -1,0 +1,40 @@
+#BY;Grodnenskaya
+Iwye;53.932;25.776;69
+#FR;Hauts-de-France
+Iwuy;50.233;3.321;31
+#GB;England
+Iwade;51.378;0.729;31
+Iwerne Minster;50.928;-2.191;10
+#JP;Gunma
+Iwado;36.167;138.733;16
+#JP;Hokkaido
+Iwanai;42.974;140.509;132
+#JP;Iwate
+Iwaizumi;39.850;141.800;90
+#JP;Kumamoto
+Iwashita;32.653;130.812;101
+#JP;Tokyo
+Iwamotochō;35.694;139.777;33
+#JP;Tottori
+Iwai;35.555;134.363;108
+#KR;North Chungcheong
+Iwon;36.246;127.620;0
+#MX;Chiapas
+Iwiltic;16.980;-92.434;8
+#NG;Oyo State
+Iwere-Ile;7.999;3.089;0
+#PL;Lesser Poland
+Iwkowa;49.817;20.590;27
+Iwanowice;50.226;19.961;5
+#PL;Mazovia
+Nowa Iwiczna;52.092;21.004;7
+#PL;Subcarpathia
+Iwonicz-Zdrój;49.563;21.790;19
+Iwierzyce;50.030;21.754;9
+#PL;Świętokrzyskie
+Iwaniska;50.731;21.281;13
+#US;Hawaii
+Iwilei-Anuenue;21.315;-157.873;25
+
+iwanowo;Ivanovo;RU
+iwano frankiwsk;Ivano-Frankivsk;UA

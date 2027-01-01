@@ -1,0 +1,20 @@
+#FI;Lapland
+Ylitornio;66.309;23.677;37
+#FI;North Ostrobothnia
+Ylikiiminki;65.083;26.250;34
+Yli-Ii;65.372;25.846;22
+#FI;Pirkanmaa
+Ylä-Pispala;61.502;23.718;17
+#FI;South Karelia
+Ylämaa;60.800;28.000;14
+#FI;South Ostrobothnia
+Ylihärmä;63.150;22.783;28
+#FI;Southwest Finland
+Yli-maaria;60.550;22.309;30
+Yläne;60.883;22.417;21
+#FI;Uusimaa
+Yliskylä;60.177;25.054;136
+Ylä-Malmi;60.254;25.009;66
+Ylästö;60.284;24.914;55
+
+ylysbtgrd;Kropyvnytskyi;UA

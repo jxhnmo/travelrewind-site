@@ -1,0 +1,243 @@
+#BE;Wallonia
+Vyle-et-Tharoul;50.445;5.262;5
+#BY;Brest
+Vysokaye;52.371;23.371;49
+#BY;Grodnenskaya
+Vyalikaya Byerastavitsa;53.196;24.020;56
+#BY;Homyel’ Voblasc’
+Vyetka;52.554;31.181;86
+#BY;Minsk
+Vyaliki Trastsyanets;53.851;27.714;21
+#BY;Mogilev
+Vyalikaya Mashchanitsa;53.954;29.625;6
+#CZ;Central Bohemia
+Vysoký Újezd;49.992;14.206;20
+Vysoká;50.413;14.538;9
+Vysoký Chlumec;49.618;14.390;8
+Vyšehořovice;50.118;14.774;7
+#CZ;Hradec Králové Region
+Vysoké Veselí;50.331;15.436;9
+Vysoká nad Labem;50.153;15.825;8
+#CZ;Liberec Region
+Vysoké nad Jizerou;50.686;15.402;14
+#CZ;Moravian-Silesian Region
+Vyšní Lhoty;49.636;18.457;8
+#CZ;Olomouc Region
+Výšovice;49.416;17.139;6
+#CZ;Pardubice Region
+Vysoké Mýto;49.953;16.162;128
+Výprachtice;49.987;16.664;9
+#CZ;Prague
+Vyšehrad;50.065;14.417;19
+#CZ;South Bohemian Region
+Vyšší Brod;48.616;14.312;26
+#CZ;South Moravian
+Vysočany;49.433;16.813;8
+Vysoké Popovice;49.183;16.285;6
+#CZ;Vysocina
+Výčapy;49.144;15.878;8
+Vyskytná nad Jihlavou;49.419;15.508;7
+Vyskytná;49.428;15.366;6
+#CZ;Zlín
+Vysoké Pole;49.177;17.937;8
+#CZ;Ústí nad Labem Region
+Vysoká Pec;50.520;13.470;8
+#FR;Bourgogne-Franche-Comté
+Vy-lès-Lure;47.645;6.445;6
+#GR;Central Macedonia
+Vyróneia;41.265;23.252;8
+#GR;East Macedonia and Thrace
+Néa Výssa;41.584;26.543;17
+#GR;Peloponnese
+Vytína;37.670;22.183;9
+#RU;Arkhangelskaya
+Vychegodskiy;61.247;46.898;129
+#RU;Bryansk Oblast
+Vygonichi;53.100;34.067;51
+Vyshkov;52.476;31.687;29
+#RU;Buryatiya Republic
+Vydrino;51.463;104.642;53
+Rechka-Vydrino;51.487;104.848;52
+#RU;Chelyabinsk
+Vyazovaya;54.905;58.356;21
+#RU;Kaluga Oblast
+Vysokinichi;54.909;36.931;19
+#RU;Karelia
+Vyartsilya;62.176;30.693;31
+#RU;Khabarovsk
+Vysokogornyy;50.099;139.123;39
+#RU;Khanty-Mansia
+Vysokiy Mys;61.227;72.137;65
+#RU;Komi
+Vyl’gort;61.624;50.757;0
+#RU;Krasnodar Krai
+Vyshestebliyevskaya;45.196;37.018;43
+Vysokoye;43.463;39.967;31
+#RU;Leningradskaya Oblast'
+Vyritsa;59.408;30.348;111
+Russko-Vysotskoye;59.700;29.944;47
+Vysotsk;60.625;28.568;19
+#RU;Mordoviya Republic
+Vysha;53.848;42.378;11
+#RU;Moscow
+Vykhino-Zhulebino;55.702;37.812;2160
+#RU;Moscow Oblast
+Vysokovsk;56.317;36.550;108
+Bol'shiye Vyazëmy;55.621;36.976;49
+#RU;Murmansk
+Vysokiy;68.136;33.419;69
+#RU;Nizhny Novgorod Oblast
+Vyyezdnoye;55.382;43.786;79
+#RU;Oryol oblast
+Vyshneye Dolgoye;52.063;37.405;50
+#RU;Penza Oblast
+Vyazëmka;53.605;42.676;6
+#RU;Pskov Oblast
+Vybor;57.227;29.166;15
+#RU;Stavropol Kray
+Vysotskoye;45.025;42.906;31
+#RU;Tatarstan Republic
+Nizhniye Vyazovyye;55.799;48.525;83
+Vysokaya Gora;55.910;49.313;80
+#RU;Tver Oblast
+Vypolzovo;57.877;33.699;20
+Vydropuzhsk;57.365;34.843;11
+#RU;Vologda Oblast
+Vytegra;61.006;36.448;111
+#RU;Yaroslavl Oblast
+Vyatskoye;57.867;40.265;9
+#SK;Bratislava Region
+Vysoká pri Morave;48.329;16.912;22
+#SK;Košice Region
+Vysoká nad Uhom;48.626;22.091;8
+Vyšný Medzev;48.714;20.903;5
+#SK;Nitra Region
+Výčapy-Opatovce;48.411;18.082;22
+#SK;Prešov Region
+Vysoké Tatry;49.136;20.244;38
+Výborná;49.234;20.398;15
+Vyšné Ružbachy;49.304;20.566;14
+Vyšný Hrušov;48.994;22.013;5
+#SK;Trnava Region
+Vydrany;48.018;17.586;18
+#SK;Žilina Region
+Vysoká nad Kysucou;49.379;18.544;30
+#UA;Cherkasy
+Vynohrad;49.239;30.547;12
+#UA;Chernihiv Oblast
+Vysoke;51.332;32.556;0
+#UA;Chernivtsi
+Vyzhnytsya;48.245;25.181;40
+Vytylivka;48.405;25.805;10
+Vyzhenka;48.211;25.182;10
+#UA;Crimea
+Vynohradne;44.482;34.124;15
+Vynohradne;45.293;35.845;10
+Vyshnivka;45.960;33.953;10
+Vynohradove;45.393;33.647;9
+#UA;Dnipropetrovsk
+Vyshchetarasivka;47.571;34.881;37
+Vyshneve;48.437;33.912;23
+#UA;Donetsk
+Vynohradne;47.094;37.686;17
+Vysoke;47.945;38.057;6
+Vynohradne;47.921;38.231;5
+#UA;Ivano-Frankivsk
+Vyhoda;48.932;23.909;23
+Vytvytsia;48.991;23.852;0
+#UA;Kharkiv
+Vysokyi;49.894;36.124;110
+Vysochynivka;49.695;36.294;6
+#UA;Kherson
+Vynohradove;46.369;32.938;44
+Vysokopillya;47.489;33.531;40
+Vysoke;46.920;33.096;10
+#UA;Kirovohrad
+Mala Vyska;48.647;31.632;104
+Velyka Vyska;48.561;31.853;25
+Vyshnivtsi;48.816;33.470;6
+#UA;Kyiv City
+Vyhurivshchyna-Troyeshchyna;50.511;30.603;2400
+Vynohradar;50.514;30.425;460
+Vyshhorodskyi Masyv;50.510;30.454;352
+Vydubychi;50.417;30.568;144
+#UA;Kyiv Oblast
+Vyshenky;50.299;30.720;30
+Vytachiv;50.114;30.870;8
+#UA;Lviv
+Sudova Vyshnia;49.787;23.374;65
+Vynnychky;49.773;24.160;7
+Vyshnivchyk;49.700;24.748;6
+#UA;Mykolaiv
+Vysunsk;47.261;32.823;22
+Vynohradivka;47.193;32.265;14
+Vynohradne;46.698;31.226;5
+#UA;Odesa
+Vylkove;45.403;29.587;77
+Vypasne;46.191;30.256;77
+Vyhoda;46.617;30.403;40
+Vynohradivka;45.679;28.576;39
+Vynohradivka;45.828;29.382;33
+Vynohradne;45.808;28.995;21
+Vyshneve;45.482;29.046;20
+Vynohradar;46.680;30.341;17
+Vynohradivka;46.080;29.120;16
+Vyshneve;45.807;29.774;14
+Vynohradne;47.225;31.099;12
+Vyzyrka;46.686;30.999;12
+Vysochanske;46.486;29.042;9
+Vyhon;46.142;30.297;7
+Vyshneve;47.192;30.088;6
+Vyshniaky;46.079;29.498;6
+Vynohradivka;46.731;30.075;5
+#UA;Poltava
+Vyshniaky;49.761;33.312;21
+Vyrishalne;50.193;33.445;18
+Vyshneve;49.997;32.631;13
+Vyshchyi Bulatets;50.030;32.900;11
+Vyshneve;49.706;33.209;6
+Vysoka Vakulivka;49.351;33.938;6
+Vyshneve;50.325;32.647;6
+Vysoke;50.330;34.273;5
+#UA;Rivne Oblast
+Vysotsk;51.724;26.660;17
+Vyry;51.242;26.941;0
+#UA;Sevastopol City
+Vyshneve;44.732;33.605;7
+#UA;Ternopil
+Vyshnivets;49.901;25.744;32
+Vyshnivchyk;49.231;25.372;11
+#UA;Vinnytsia
+Vyshenka;49.229;28.411;612
+#UA;Volyn
+Stara Vyzhivka;51.437;24.440;51
+Vyderta;51.733;25.022;23
+Vyshniv;51.198;24.030;12
+Vydrychi;51.643;24.770;7
+#UA;Zakarpattia
+Vyshkovo;48.049;23.420;82
+Vylok;48.110;22.839;31
+Vydrychka;48.054;24.313;23
+Vyshovatyi;48.096;23.767;18
+Verkhnia Vyznytsia;48.545;22.745;14
+Vyshka;48.945;22.694;9
+Vyshnii Dubovets;48.178;23.898;7
+#UA;Zaporizhzhia
+Vysoke;47.232;35.406;7
+Vysoke;46.810;34.982;7
+#UA;Zhytomyr Oblast
+Vyshevychi;50.631;29.405;15
+Vysoke;50.406;28.807;0
+
+vyana;Vienna;AT
+vysbadenas;Wiesbaden;DE
+vyantyan;Vientiane;LA
+vyentyan;Vientiane;LA
+vylnyws;Vilnius;LT
+vychodni jeruzalem;East Jerusalem;PS
+vykhino;Vykhino-Zhulebino;RU
+vyatka;Kirov;RU
+vyzantio;Istanbul;TR
+vygurivshchyna troieshchyna;Vyhurivshchyna-Troyeshchyna;UA
+vygurivshchyna troyeshchyna;Vyhurivshchyna-Troyeshchyna;UA
+vyhurivshchyna troieshchyna;Vyhurivshchyna-Troyeshchyna;UA

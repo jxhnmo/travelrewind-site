@@ -1,0 +1,99 @@
+#AM;Ararat
+Nor Ughi;39.925;44.639;9
+#BA;Srpska
+Ugljevik;44.693;18.994;39
+Ugljevička Obrijež;44.694;19.040;9
+Stari Ugljevik;44.670;19.009;7
+#BG;Lovech
+Ugarchin;43.100;24.417;30
+#ES;Andalusia
+Ugíjar;36.961;-3.055;25
+#ES;Canary Islands
+Uga;28.950;-13.744;10
+#ES;Castille-La Mancha
+Ugena;40.156;-3.876;30
+#FR;Auvergne-Rhône-Alpes
+Ugine;45.756;6.415;77
+#FR;Grand Est
+Ugny;49.471;5.697;6
+#HR;Zadar
+Ugljan;44.131;15.103;10
+#HU;Veszprém
+Ugod;47.321;17.600;17
+#IN;Punjab
+Uggi;31.215;75.431;41
+#IN;Uttar Pradesh
+Ugu;26.797;80.321;65
+#IT;Apulia
+Ugento;39.927;18.158;89
+Uggiano la Chiesa;40.101;18.449;33
+Uggiano Montefusco;40.386;17.605;17
+#IT;Lombardy
+Uggiate Trevano;45.823;8.960;37
+#IT;Tuscany
+Mantignano-Ugnano;43.782;11.170;29
+Uggia-Pazzera-Bizzarrino;43.834;10.832;14
+#LV;Ventspils Municipality
+Ugāle;57.275;22.032;15
+#MX;México
+Rincón de Ugarte;18.927;-100.151;7
+#NG;Benue State
+Ugbokpo;7.653;7.884;142
+Ugba;7.507;9.348;0
+#NG;Ebonyi State
+Ugbodo;6.512;8.130;0
+#NG;Kogi State
+Ugwolawo;7.237;6.923;0
+#NL;Gelderland
+Ugchelen;52.185;5.932;35
+#NO;Vestland
+Uggdal;60.004;5.529;3
+#PE;Loreto
+Alfonso Ugarte;-7.823;-74.828;6
+#PH;Cagayan Valley
+Ugac Sur;17.613;121.716;22
+Ugad;17.308;121.800;22
+#RO;Harghita County
+Valea Ugra;46.525;25.977;6
+#RS;Central Serbia
+Ugrinovci;44.876;20.188;119
+Ugao;43.050;20.057;5
+#RU;Altai Krai
+Uglovskoye;51.361;80.190;47
+#RU;Khanty-Mansia
+Ult-Ugun;61.506;74.216;21
+#RU;Novgorod Oblast
+Uglovka;58.239;33.511;35
+#RU;Perm Krai
+Ugleural’skiy;58.944;57.594;95
+#RU;Primorye
+Uglovoye;43.332;132.086;124
+Uglekamensk;43.221;133.232;65
+#RU;Rostov
+Uglerodovskiy;48.146;40.064;30
+Uglegorskiy;48.243;41.253;25
+#RU;Sakhalin Oblast
+Uglegorsk;49.080;142.069;127
+Uglezavodsk;47.324;142.633;16
+#RU;Smolensk Oblast
+Ugra;54.778;34.327;47
+#RU;Voronezh Oblast
+Uglyanets;51.821;39.596;36
+#TR;Antalya
+Uğrar;36.291;29.701;9
+#TR;Bartın
+Uğurlar;41.699;32.397;5
+#TR;Gaziantep
+Uğruca;37.272;37.468;6
+#TR;Çorum
+Uğurludağ;40.446;34.453;74
+#TR;İzmir Province
+Uğur Mumcu;38.525;27.044;62
+#TR;Şırnak
+Uğrak;37.198;41.763;7
+#UA;Crimea
+Uglovoye;44.821;33.605;33
+
+ugda;Oujda;MA
+ugwu ocha;Port Harcourt;NG
+ugansk;Luhansk;UA

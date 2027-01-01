@@ -1,0 +1,186 @@
+#AL;Vlorë County
+Xarrë;39.728;20.054;43
+#AO;Cuando Province
+Xamavera;-17.905;20.440;0
+#AO;Luanda Norte
+Xá Muteba;-9.523;17.808;0
+#AO;Lunda Sul
+Xassengue;-10.459;18.533;0
+#AO;Malanje
+Xandel;-9.386;17.194;0
+#BR;Minas Gerais
+Coronel Xavier Chaves;-21.024;-44.223;35
+#BR;Paraná
+Xambrê;-23.736;-53.490;58
+#BR;Pará
+Xambioá;-6.411;-48.531;0
+#BR;Rio Grande do Sul
+Porto Xavier;-27.906;-55.138;99
+Fontoura Xavier;-28.983;-52.346;96
+Gramado Xavier;-29.268;-52.579;33
+#BR;Santa Catarina
+Xavantina;-27.069;-52.342;37
+#BR;Tocantins
+Xambioá;-6.411;-48.536;115
+#BZ;Corozal District
+Xaibe;18.387;-88.434;18
+#CA;Manitoba
+St. François Xavier;49.913;-97.542;7
+#CA;Quebec
+Saint-François-Xavier-de-Brompton;45.534;-72.049;21
+#CN;Inner Mongolia
+Xar Holoi;42.560;120.754;0
+#CN;Qinghai
+Xarag;36.400;98.183;0
+Xangda;32.206;96.478;0
+#CN;Tibet
+Xarsingma;27.494;88.953;0
+Xagqu;31.808;92.826;0
+Xarma;30.798;92.681;0
+Xagmakajor;31.494;82.332;0
+Xarlung;29.900;93.300;0
+Xamqu;31.485;93.788;0
+#CN;Xinjiang
+Xazgat;46.343;86.235;0
+Xalxikay;47.523;86.216;0
+#FR;New Aquitaine
+Saint-Xandre;46.204;-1.104;44
+#FR;Pays de la Loire
+Xanton-Chassenon;46.453;-0.697;7
+#KZ;Atyrau Oblisi
+Xamït Erğalïyev awılı;47.353;51.201;35
+#LA;Attapu
+Xaysetha;14.814;106.934;0
+#LA;Houaphan
+Ban Xamtai;19.990;104.635;62
+Xamtay;19.945;104.517;0
+#MT;Gozo
+Xagħra;36.050;14.264;37
+#MX;Chiapas
+Xaxajatic;17.150;-92.157;5
+#MX;Guerrero
+Xaltianguis;17.099;-99.713;70
+Xalpatláhuac;17.471;-98.606;43
+Xalpatláhuac;17.021;-99.330;37
+Xalatzala;17.473;-98.573;20
+Xalitla;17.999;-99.542;14
+Xalpitzáhuac;17.426;-98.878;10
+#MX;Hidalgo
+Xalcuatla;21.184;-98.763;8
+Xalacahuantla;20.786;-98.493;5
+#MX;México
+Ex-Hacienda de Xalpa;19.822;-99.183;91
+San Pedro Xalpa;19.826;-99.185;42
+San Antonio Xahuento;19.692;-99.107;12
+Xala;19.763;-98.648;9
+#MX;Oaxaca
+Santa María Xadani;16.362;-95.018;76
+Xaagá;16.904;-96.328;15
+Santo Domingo Xagacía;17.155;-96.268;10
+Santa María Xadani;15.949;-96.073;10
+Santiago Xanica;16.010;-96.224;9
+Xambao (Colonia Revolución);16.966;-95.993;6
+#MX;Puebla
+Xaltepec;18.882;-97.608;89
+Xalacapan de Lucke;19.904;-97.590;44
+Xaltepuxtla;20.175;-97.972;38
+Xaltepec;20.165;-98.001;26
+Xalitzintla;19.082;-98.516;22
+Santa Cruz Xaltetela;19.874;-97.581;15
+Xalticpac;19.843;-97.596;12
+San Jerónimo Xayacatlán;18.220;-97.913;12
+Xayacatlán de Bravo;18.237;-97.975;12
+Xacaxomulco;19.189;-97.147;10
+San José Xacxamayo;18.862;-98.166;8
+Xaltipan;20.088;-97.531;7
+Xaltipan (Sección Décima);19.761;-97.339;7
+Xaltipanapa;19.567;-97.498;7
+Xalcuahuta;20.088;-97.512;7
+Xalpantzingo;20.025;-97.471;6
+Xaltatempa de Lucas;19.878;-97.846;5
+#MX;Querétaro
+Santa Rosa Xajay;20.436;-99.899;36
+#MX;San Luis Potosí
+Xaltipa;21.248;-98.859;7
+#MX;Tlaxcala
+Xaloztoc;19.408;-98.046;102
+San Benito Xaltocan;19.406;-98.167;54
+San Pedro Xalcaltzinco;19.228;-98.228;20
+El Carmen Xalpatlahuaya;19.392;-97.982;19
+San Lorenzo Xaltelulco;19.341;-98.106;10
+Xaltianquisco;19.370;-98.082;9
+Xaltocan;19.424;-98.210;7
+Xaltitla;19.423;-97.774;6
+#MX;Veracruz
+Xalatlaco;19.050;-97.041;12
+Sabanas de Xalostoc;20.222;-97.535;11
+Xaltepec;19.600;-96.933;9
+Xaltepec;19.380;-97.356;9
+Fraccionamiento Xana;19.161;-96.180;8
+Xaltepec;18.522;-97.049;5
+#MX;Yucatán
+Xaya;20.296;-89.187;18
+Xanabá;20.836;-89.014;14
+#SO;Mudug
+Xarardheere;4.654;47.858;20
+#VN;Ho Chi Minh City (HCMC)
+Xã Bình Giả;10.650;107.267;98
+Xã An Ngãi;10.483;107.233;57
+#VN;Lam Dong
+Xã Phúc Thọ;11.807;108.129;0
+Xã Tân Hà;11.735;108.202;0
+Xã Tân Văn;11.775;108.225;0
+Xã Hoài Đức;11.745;108.147;0
+Xã Tân Thanh;11.752;108.070;0
+Xã Đạ K'Nàng;11.894;108.135;0
+#ZA;Limpopo
+Xanthia;-24.834;31.149;36
+
+xarja;Sharjah;AE
+xa bud abi;Abu Dhabi;AE
+xapeco;Chapecó;BR
+xa ra ka cu;Aracaju;BR
+xabi can;Abidjan;CI
+xan to faka s ta;Antofagasta;CL
+xangai;Shanghai;CN
+xanchjou;Hangzhou;CN
+xangzhou;Hangzhou;CN
+xarbin;Harbin;CN
+xa khein;Aachen;DE
+xa lek san de riy;Alexandria;EG
+xa li kan te;Alicante;ES
+xa ko ruya;A Coruña;ES
+xak kra;Accra;GH
+xacarta;Jakarta;ID
+xah mda bad;Ahmedabad;IN
+xam man;Amman;JO
+xa sungi;Atsugi;JP
+xa ka chi;Akashi;JP
+xa sa hi kawa;Asahikawa;JP
+xal mati;Almaty;KZ
+xan ta nana ri wo;Antananarivo;MG
+xalapa;Xalapa de Enríquez;MX
+xa ka pul ko;Acapulco de Juárez;MX
+xa k was ka leiyn tes;Aguascalientes;MX
+xabu ca;Abuja;NG
+xamstexrdam;Amsterdam;NL
+xareki pa;Arequipa;PE
+xa sun si xxng;Asunción;PY
+xabarovsk;Khabarovsk;RU
+xabarovisiki;Khabarovsk;RU
+xat t xxif;Ta’if;SA
+xad dam mam;Dammam;SA
+xartum;Khartoum;SD
+xamar;Mogadishu;SO
+xalab;Aleppo;SY
+xa lep po;Aleppo;SY
+xa chka bat;Ashgabat;TM
+xarberd;Elazığ;TR
+xangkara;Ankara;TR
+xa da na;Adana;TR
+xarkov;Kharkiv;UA
+xar ling tan;Arlington;US
+xap pexr west sid;Upper West Side;US
+xa xuan loc;Xuân Lộc;VN
+xa vung tau;Vũng Tàu;VN
+xa phan thiet;Phan Thiết;VN

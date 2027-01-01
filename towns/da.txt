@@ -1,0 +1,3332 @@
+#AE;Dubai
+Dayrah;25.271;55.302;4000
+DAMAC Hills;25.029;55.253;80
+#AF;Badakhshan
+Darāyim;36.867;70.383;0
+#AF;Baghlan
+Ḩukūmatī Dahanah-ye Ghōrī;35.906;68.489;33
+#AF;Farah
+Anār Darah;32.759;61.654;100
+Dasht-e Qal‘ah;33.030;63.840;0
+#AF;Helmand
+Markaz-e Ḩukūmat-e Darwēshān;31.132;64.193;90
+#AF;Jowzjan
+Darzāb;35.977;65.378;96
+#AF;Kunar
+Dāngām;34.992;71.419;0
+#AF;Kunduz
+Dasht-e Archī;37.133;69.167;83
+#AF;Nangarhar
+Muhmand Dara;34.247;70.872;68
+#AF;Panjshir
+Now Dahānak;35.624;70.005;0
+#AF;Parwan
+Ḏanḏar;34.791;69.475;0
+Dahan-e Jarf;34.929;68.463;0
+#AF;Takhar
+Darqad;37.384;69.453;0
+#AL;Dibër County
+Zall-Dardhë;41.807;20.336;11
+#AL;Korçë County
+Dardhas;40.846;20.657;0
+#AL;Lezhë County
+Gjadër, Dajc;41.880;19.591;20
+Dajç;41.916;19.604;0
+#AL;Shkodër County
+Dajç;41.992;19.411;0
+#AL;Tirana
+Dajt;41.394;19.916;0
+#AM;Aragatsotn
+Davtashen;40.361;43.956;8
+Dashtadem;40.342;43.858;6
+#AM;Ararat
+Darakert;40.106;44.414;28
+Dalar;39.975;44.528;28
+Dashtavan;40.100;44.392;21
+Darbnik;40.108;44.378;11
+Dashtakar;39.922;44.756;6
+#AM;Armavir
+Dalarik;40.226;43.872;47
+Dasht;40.228;44.300;10
+#AM;Lori
+Darpas;40.837;44.425;20
+#AM;Syunik
+Davit Bek;39.320;46.495;7
+Darbas;39.442;46.124;5
+#AM;Yerevan
+Davtashen;40.216;44.481;521
+#AO;Bíe
+Dala;-13.783;16.717;75
+Dando;-11.243;17.415;0
+#AO;Cuanza Norte
+Dange ya Menha;-9.532;14.653;0
+#AO;Kwanza Sul
+Dala Cachibo;-10.465;14.646;0
+#AO;Lunda Sul
+Dala;-11.033;20.200;75
+#AO;Uíge
+Damba;-6.679;15.131;120
+Banza Damba;-6.888;15.015;120
+Dambi;-7.768;15.173;0
+#AR;Buenos Aires
+Daireaux;-36.600;-61.750;139
+General Daniel Cerri;-38.719;-62.395;77
+Darregueira;-37.689;-63.161;62
+#AR;Cordoba
+Dalmacio Vélez;-32.609;-63.583;13
+#AR;Rio Negro
+Darwin;-39.203;-65.740;11
+#AR;San Luis
+Justo Daract;-33.861;-65.182;97
+#AT;Styria
+Ramsau am Dachstein;47.422;13.655;29
+#AT;Vorarlberg
+Dalaas;47.124;9.991;10
+Damüls;47.280;9.892;3
+#AU;New South Wales
+Darlinghurst;-33.879;151.219;121
+Dapto;-34.504;150.794;106
+Darling Point;-33.871;151.239;42
+Davidson;-33.743;151.201;28
+Darlington;-33.891;151.195;26
+Davistown;-33.486;151.362;24
+Dalmeny;-36.166;150.129;19
+Daceyville;-33.929;151.226;12
+Darlington Point;-34.569;145.999;12
+Daruka;-31.037;150.971;8
+Daleys Point;-33.497;151.355;7
+Dareton;-34.095;142.040;5
+#AU;Northern Territory
+Darwin River;-12.819;130.970;7
+Douglas-Daly;-13.800;131.352;5
+#AU;Queensland
+Dalby;-27.182;151.262;128
+Daisy Hill;-27.630;153.158;66
+Darling Heights;-27.597;151.930;53
+Darra;-27.567;152.954;43
+Dakabin;-27.226;152.991;35
+Dayboro;-27.196;152.823;21
+D’Aguilar;-26.983;152.800;12
+The Dawn;-26.242;152.679;5
+#AU;South Australia
+Davoren Park;-34.691;138.669;64
+Daw Park;-34.990;138.584;28
+Darlington;-35.032;138.555;11
+#AU;Victoria
+Dandenong;-37.983;145.200;301
+Dandenong North;-37.966;145.208;226
+Darley;-37.658;144.443;83
+Dallas;-37.671;144.935;68
+Daylesford;-37.341;144.143;28
+Mount Dandenong;-37.833;145.367;12
+Darnum;-38.188;146.005;7
+Dalyston;-38.567;145.550;6
+#AU;Western Australia
+Dalyellup;-33.408;115.615;87
+Darch;-31.813;115.846;70
+Dawesville;-32.632;115.629;55
+Dalkeith;-31.995;115.800;41
+Darlington;-31.919;116.081;36
+Dayton;-31.853;115.975;28
+Dampier Peninsula;-16.932;122.866;15
+Daglish;-31.952;115.809;14
+Darling Downs;-32.194;115.992;12
+Dampier;-20.663;116.713;12
+Dalwallinu;-30.280;116.660;8
+North Dandalup;-32.517;115.972;7
+Dardanup West;-33.386;115.730;6
+#AZ;Baki
+Neft Daşları;40.252;50.840;9
+#AZ;Daşkǝsǝn
+Dashkasan;40.524;46.082;106
+Yukhari Dashkasan;40.494;46.072;19
+#AZ;Goranboy District
+Dalimammadli;40.694;46.574;53
+#AZ;Shaki
+Daşüz;41.097;47.084;12
+#AZ;Şǝmkir
+Dallar;40.863;46.035;54
+#BD;Chittagong
+Dakshinpāra;20.757;92.333;41
+Dailpāra;20.814;92.310;15
+#BD;Dhaka Division
+Dasyu Nārāyanpur;24.135;90.544;25
+#BD;Khulna Division
+Daulatdihi;23.233;89.173;40
+Dākātia;23.204;89.196;35
+Dahārpāra;23.243;89.184;27
+Dakshin Māgura;23.778;89.008;15
+#BD;Mymensingh Division
+Beri Daulatpur;24.674;91.190;5
+#BD;Rajshahi Division
+Dashtika;24.901;89.337;54
+#BD;Rangpur Division
+Dakkhingaon;25.728;88.493;7
+#BE;Flanders
+Damme;51.251;3.281;109
+Dadizele;50.851;3.095;38
+Daknam;51.126;3.982;9
+#BE;Wallonia
+Dampremy;50.417;4.431;67
+Dalhem;50.713;5.728;64
+Sart-Dames-Avelines;50.569;4.492;30
+Dave;50.415;4.888;15
+Daverdisse;50.022;5.118;13
+Marche-les-Dames;50.486;4.960;10
+Chaussée-Notre-Dame-Louvignies;50.592;3.998;9
+Dampicourt;49.554;5.498;8
+Tongre-Notre-Dame;50.582;3.776;6
+Daussois;50.219;4.457;6
+#BF;Centre
+Tanghin-Dassouri;12.273;-1.717;0
+#BF;Plateau-Central
+Dapélogo;12.673;-1.539;0
+#BG;Montana
+Georgi Damyanovo;43.386;23.031;7
+#BG;Pleven
+Dolni Dabnik;43.400;24.433;53
+#BG;Stara Zagora
+Bratya Daskalovi;42.302;25.212;10
+#BG;Varna
+Dalgopol;43.050;27.350;53
+#BR;Alagoas
+Olho d'Água do Casado;-9.502;-37.834;85
+Tanque d'Arca;-9.532;-36.433;59
+Olho d'Água Grande;-10.058;-36.817;44
+#BR;Bahia
+Dário Meira;-14.436;-39.908;108
+#BR;Goiás
+São João d'Aliança;-14.706;-47.525;141
+Damianópolis;-14.564;-46.177;38
+Sítio dAbadia;-14.805;-46.253;29
+Damolândia;-16.253;-49.370;27
+Davinópolis;-18.153;-47.562;19
+#BR;Maranhão
+Davinópolis;-5.526;-47.391;144
+#BR;Minas Gerais
+Datas;-18.446;-43.656;55
+Olhos d'Água;-17.397;-43.573;54
+Pingo-d’Água;-19.728;-42.411;47
+Córrego Danta;-19.824;-45.904;30
+Estrela Dalva;-21.742;-42.461;22
+#BR;Paraíba
+Olho d'Água;-7.228;-37.751;61
+Damião;-6.603;-35.937;50
+Poço Dantas;-6.405;-38.497;38
+Mãe d'Água;-7.259;-37.427;36
+Damião;-6.632;-35.905;0
+#BR;Pará
+Pau d'Arco;-7.833;-50.044;69
+#BR;Piauí
+Barra dAlcântara;-6.517;-42.114;40
+Pau d’Arco do Piauí;-5.254;-42.388;39
+Olho d'Água do Piauí;-5.841;-42.575;26
+#BR;Rio Grande do Norte
+Carnaúba dos Dantas;-6.556;-36.595;80
+Lagoa d'Anta;-6.391;-35.598;67
+Olho d'Água do Borges;-5.956;-37.706;39
+Francisco Dantas;-6.089;-38.123;27
+#BR;Rio Grande do Sul
+David Canabarro;-28.389;-51.847;43
+#BR;São Paulo
+São João do Pau d'Alho;-21.268;-51.666;22
+#BR;Tocantins
+Darcinópolis;-6.707;-47.749;61
+Pau d'Arco;-7.540;-49.372;41
+#BT;Chukha
+Daphu;26.967;89.383;17
+#BT;Dagana
+Daga;27.075;89.877;22
+#BT;Samdrup Jongkhar
+Daifam;26.900;92.100;7
+#BY;Brest
+Davyd-Haradok;52.057;27.216;57
+Damachava;51.744;23.605;12
+#BY;Mogilev
+Dashkawka;53.735;30.262;15
+#BZ;Stann Creek
+Dangriga;16.970;-88.233;99
+#CA;Alberta
+Dalhousie;51.112;-114.159;85
+Daly Grove;53.449;-113.397;35
+#CA;British Columbia
+Davie Village;49.280;-123.131;138
+Dawson Creek;55.760;-120.240;123
+Dallas;50.666;-120.169;45
+Dashwood;49.366;-124.519;10
+Daajing Giids;53.255;-132.088;10
+#CA;Manitoba
+Dakota Crossing;49.813;-97.082;126
+Daniel McIntyre;49.898;-97.166;94
+Dauphin;51.149;-100.050;85
+#CA;New Brunswick
+Dalhousie;48.064;-66.375;32
+Notre-Dame-des-Érables;47.638;-65.240;8
+#CA;Nova Scotia
+Downtown Dartmouth;44.667;-63.566;63
+#CA;Ontario
+East End-Danforth;43.684;-79.299;214
+Danforth East York;43.689;-79.331;172
+Corso Italia-Davenport;43.678;-79.447;141
+Danforth;43.684;-79.330;97
+Playter Estates-Danforth;43.680;-79.355;78
+Dawson Heights;48.463;-89.264;9
+#CA;Quebec
+Notre-Dame-de-Grâce;45.477;-73.614;682
+Notre-Dame-de-l'Île-Perrot;45.367;-73.933;99
+Notre-Dame-des-Prairies;46.050;-73.432;82
+Notre-Dame-du-Mont-Carmel;46.488;-72.656;61
+Val-David;46.033;-74.216;52
+Notre-Dame-de-Lourdes;46.099;-73.428;31
+Saint-Christophe-d'Arthabaska;46.034;-71.940;30
+Saint-Paul-d'Abbotsford;45.435;-72.883;29
+Saint-Damien;46.335;-73.479;24
+Notre-Dame-des-Pins;46.188;-70.709;18
+Danville;45.783;-72.016;18
+Saint-Damase;45.533;-72.999;13
+Saint-Léonard-d'Aston;46.107;-72.374;13
+Daveluyville;46.200;-72.132;13
+Notre-Dame-du-Portage;47.768;-69.607;13
+Saint-Norbert-d'Arthabaska;46.092;-71.769;12
+Notre-Dame-des-Neiges;48.103;-69.208;12
+Notre-Dame-du-Lac;46.750;-79.050;12
+Sainte-Jeanne-d'Arc;48.867;-72.082;11
+Sainte-Jeanne-d'Arc;48.496;-67.960;11
+Notre-Dame-du-Mont-Carmel;46.017;-75.083;11
+Notre-Dame-du-Nord;47.600;-79.483;11
+Saint-David;45.957;-72.855;9
+Notre-Dame-du-Sacré-Coeur-d'Issoudun;46.588;-71.612;9
+Saint-Nazaire-d'Acton;45.737;-72.619;8
+Notre-Dame-des-Monts;47.665;-70.381;8
+Notre-Dame-de-Lourdes;46.321;-71.827;8
+Notre-Dame-Auxiliatrice-de-Buckland;46.619;-70.545;8
+Saint-François-d'Assise;47.984;-67.161;7
+Notre-Dame-de-Stanbridge;45.170;-73.030;7
+Notre-Dame-de-la-Paix;45.808;-74.965;6
+Saint-Damase-de-L'Islet;47.199;-70.127;6
+#CA;Saskatchewan
+Dalmeny;52.341;-106.771;15
+Davidson;51.267;-105.984;12
+#CA;Yukon
+Dawson City;64.060;-139.433;14
+#CF;Ombella-M'Poko
+Damara;4.961;18.703;91
+#CH;Aargau
+Dättwil;47.455;8.285;35
+#CH;Bern
+Därstetten;46.659;7.491;9
+Därligen;46.662;7.808;4
+#CH;Geneva
+Dardagny;46.196;5.995;13
+#CH;Grisons
+Davos;46.804;9.837;109
+#CH;Lucerne
+Dagmersellen;47.214;7.985;33
+#CH;Nidwalden
+Dallenwil;46.924;8.388;17
+#CH;Vaud
+Daillens;46.621;6.549;7
+#CH;Zurich
+Hegnau / Dammboden-Grindel;47.387;8.667;28
+Dänikon;47.447;8.406;17
+Dällikon / Dällikon (Dorf);47.440;8.438;16
+Töss (Kreis 4) / Vorder-Dättnau;47.481;8.699;15
+Dachsen;47.665;8.618;15
+Dällikon / Sytenacher;47.438;8.445;9
+Dänikon / Bifang;47.447;8.408;8
+#CI;Bas-Sassandra District
+Dakpadou;5.257;-6.068;148
+Dapéoua;6.138;-6.878;139
+Dafrahinou Darinsala;6.432;-7.088;132
+Dahiri;5.262;-5.529;109
+Dahili;5.503;-6.784;66
+Dabégo;4.996;-5.974;40
+Dapo-Iboké;4.730;-7.386;19
+Daoro;5.192;-6.817;13
+Dahioké;4.775;-7.529;7
+#CI;Comoé District
+Damé;7.071;-3.149;125
+Dadressio;5.503;-2.834;25
+Dalou;6.751;-3.787;13
+#CI;Goh-Djiboua
+Datta;5.936;-5.325;101
+Dairo;5.661;-5.474;70
+Daligépalenyoa;5.834;-5.936;49
+Daako;6.078;-5.184;40
+Dabori;5.836;-5.440;26
+Dahiépa-Kéhi;6.213;-5.846;24
+Dahopa;6.157;-5.849;20
+Dakoulitrohoin;5.971;-5.597;14
+Darililié;5.940;-5.813;8
+Dagodio;6.155;-6.091;7
+#CI;Lacs District
+Daouakro;7.043;-4.405;19
+Dangoukro;7.538;-4.292;18
+Daoulébo;7.201;-4.006;13
+Dadiékro;7.681;-4.345;10
+Daigbai-Bayanou;7.327;-4.280;9
+Dahamien;6.915;-4.339;8
+Dadié Kouassikro;6.713;-4.613;6
+Dabokria;7.830;-4.363;6
+#CI;Lagunes District
+Danguira;5.670;-3.768;115
+Daguikoi;6.285;-3.980;29
+#CI;Montagnes
+Dainé II;7.430;-7.605;53
+Dahoua;6.683;-7.348;50
+Daobli;5.882;-7.476;49
+Da;6.975;-7.546;45
+Dakouépleu;7.185;-7.573;42
+Danipleu;7.497;-8.408;32
+Daleu;7.511;-8.106;31
+Danguineu;7.289;-8.195;24
+Dakougoume;7.104;-7.981;21
+Datouzon;7.281;-7.359;16
+Zotro Darra;6.929;-8.285;11
+Dantongouiné;7.655;-8.097;11
+Danta;7.025;-8.166;7
+Dankouampleu;7.449;-8.388;7
+Daoulé;7.742;-7.425;7
+Dantomba;7.770;-7.545;5
+#CI;Sassandra-Marahoue
+Dahira;6.541;-6.321;97
+Dania;7.151;-6.841;79
+Daouo;7.403;-6.618;53
+Dananon;7.611;-6.363;51
+Zoola Danangoro;7.176;-5.925;42
+Dadéguhé;6.519;-6.751;42
+Dalia;6.289;-6.516;30
+Daoungbeu;6.768;-6.855;22
+Dagbaboua;6.736;-6.470;17
+Dabouzra;6.938;-5.987;11
+Dagourahio;6.498;-6.436;9
+#CI;Savanes District
+Dagba;9.245;-5.965;47
+Dalangbo;9.066;-5.613;19
+Dassoungboho;9.389;-5.786;18
+Dagbaplé;9.574;-5.821;15
+Danzourou;10.432;-6.350;11
+Danbaïra;9.387;-4.739;8
+Dariniani;10.438;-6.381;6
+#CI;Vallée du Bandama District
+Darakokaha;8.289;-5.159;77
+Darala;8.444;-4.362;17
+#CI;Woroba
+Dandougou;8.384;-5.901;40
+Dawara;8.283;-6.074;29
+Daso;7.984;-6.895;21
+Daragboué;9.079;-6.307;19
+Dantogo;7.811;-6.222;14
+Dangrézo;8.050;-7.092;11
+Dar Es;7.983;-6.903;10
+Dabakaratou;8.103;-5.719;10
+Dabé;8.759;-6.917;7
+Dagbaso;8.207;-5.847;7
+#CI;Zanzan District
+Kouassi-Datékro;7.817;-3.526;80
+Daridougou;8.175;-3.628;36
+Dadiassé;7.813;-2.948;18
+Dalawaré;8.163;-3.834;17
+Abokro-Damé;7.519;-3.359;13
+Dabokréla;7.609;-3.662;8
+Danoa;9.688;-3.079;7
+Daboukro;7.551;-3.507;7
+Dakro;7.653;-3.507;7
+Kouamé-Dari;7.671;-2.928;6
+Dagnamadouo;9.272;-2.842;6
+Datékroum;7.714;-3.012;6
+Dadiassé-Abrikokro;7.435;-2.963;6
+Danbé;8.067;-3.014;5
+#CL;Los Lagos Region
+Dalcahue;-42.378;-73.650;131
+#CN;Anhui
+Dainan;31.181;118.431;0
+Dazha;31.378;118.516;0
+Datan;29.946;117.751;0
+Daguyun;30.061;118.422;0
+Daying;32.303;118.601;0
+Datong;32.828;118.844;0
+Daqiao;31.465;118.409;0
+Dangcheng;34.428;116.377;0
+Dalong;31.434;118.713;0
+Daihui;30.891;118.183;0
+#CN;Beijing
+Dashiwo;39.554;115.814;0
+Dahongmen;39.836;116.399;0
+Da’anshan;39.886;115.779;0
+Dazhuangke;40.435;116.223;0
+Dayushu;40.433;116.021;0
+Daxingzhuang;40.147;117.045;0
+Datun;39.988;116.418;0
+Dahuashan;40.276;117.067;0
+Dachengzi;40.392;117.105;0
+Dayu;39.938;116.097;0
+#CN;Chongqing
+Dandu;29.837;107.146;145
+Daxi;29.094;109.148;133
+Dazhou;30.879;108.498;122
+Daguan;30.555;107.806;108
+Dayou;28.989;107.330;100
+Dashi;30.200;107.536;94
+Dahe;31.503;109.621;83
+Daxi;30.999;109.638;73
+Daxi;28.802;109.168;60
+Dangyang;31.406;109.978;52
+Daya;29.026;107.886;34
+Damu;29.619;107.663;32
+Dadong;31.503;109.618;0
+Daruoyan;28.283;120.614;0
+Da’ao;28.439;120.531;0
+Dazhulin;29.628;106.463;0
+#CN;Fujian
+Dazuocun;24.888;118.967;96
+Daqiao;26.615;118.906;40
+Dadeng;24.544;118.328;25
+Danyang;26.351;119.480;20
+Daixi;26.812;119.114;13
+Dapingcun;26.318;119.031;8
+Dayuan;26.940;117.374;0
+Dayang;25.721;119.077;0
+Datong;24.735;118.143;0
+Datian;26.929;117.000;0
+Danyun;25.994;119.022;0
+Daluo;26.251;117.789;0
+Dalikou;26.889;118.002;0
+Dajia;26.639;119.275;0
+Daitou;25.258;119.226;0
+Dahu;26.366;119.091;0
+Dahu;26.050;117.324;0
+Daheng;26.767;118.258;0
+Dahe;25.401;116.101;0
+Dagan;26.932;117.733;0
+Dabu;25.311;118.163;0
+Daxi;24.631;116.909;0
+Dadong;24.311;116.889;0
+Daming;25.691;118.079;0
+Daji;25.373;118.635;0
+Datong;25.842;116.359;0
+Dalian;25.640;119.686;0
+Da’an;27.510;119.519;0
+Dabu;26.714;117.009;0
+#CN;Gansu
+Dabao;33.471;105.577;96
+Daqiao;33.746;105.279;96
+Dananyu;33.431;105.758;95
+Dahedian;33.653;106.050;84
+Danbao;32.861;104.773;73
+Dachuan;33.716;104.436;57
+Dayu;33.831;104.040;51
+Daogao;34.503;103.124;48
+Damai;35.200;102.664;36
+Dala;33.883;103.333;21
+Dangchengwan;39.500;95.041;0
+Damaying;38.367;101.200;0
+Dangjiaxian;35.530;105.302;0
+Daman;38.825;100.416;0
+Dahejia;35.834;102.758;0
+Dagou;35.980;105.233;0
+Danian;33.429;104.630;0
+Dazu;34.583;103.422;0
+Daping;33.650;105.720;0
+#CN;Guangdong
+Daliang;22.841;113.250;2104
+Dalingxia;22.543;114.004;83
+Dachan Bay;22.541;113.859;9
+Dazhe;24.576;115.892;0
+Dazhan;24.152;113.398;0
+Daze;22.520;112.934;0
+Dayukou;23.685;111.736;0
+Dayuan;25.274;113.287;0
+Dayong;22.471;113.285;0
+Dawan;24.341;112.937;0
+Dawan;22.821;111.630;0
+Datian;22.264;112.224;0
+Datang;24.774;113.693;0
+Datang;23.442;112.894;0
+Dasha;23.248;112.743;0
+Dasha;22.520;112.345;0
+Daqiao;24.983;113.133;0
+Dapo;22.081;111.245;0
+Daping;24.372;115.961;0
+Daping;23.179;115.848;0
+Dapeng;22.601;114.473;0
+Daojiao;23.001;113.659;0
+Danzao;23.043;112.914;0
+Danchang;21.513;111.101;0
+Dama;24.344;116.529;0
+Dalubian;25.028;112.620;0
+Dalang;24.450;112.487;0
+Dalang;22.948;113.928;0
+Dajing;22.084;110.871;0
+Dajiang;22.377;112.800;0
+Dahuai;22.098;112.229;0
+Dahu;24.240;114.832;0
+Dahao;23.289;116.718;0
+Dagou;21.835;112.157;0
+Dagang;22.806;113.404;0
+Dafang;22.971;111.580;0
+Dabu;24.533;113.145;0
+Da’an;23.068;115.638;0
+Dacheng;22.298;111.106;0
+Daba;22.073;111.960;0
+Da’ao;22.486;113.206;0
+Dajiang;22.480;112.119;0
+Dagang;23.883;112.036;0
+Daqiao;21.573;110.497;0
+Dahu;22.838;115.568;0
+Dalong;22.958;113.427;0
+Daling;23.016;114.696;0
+Dali;23.120;113.117;0
+Dadong;24.029;113.069;0
+Daba;24.508;114.935;0
+Daqiao;24.911;113.755;0
+Danxia;25.047;113.749;0
+Datang;25.281;114.525;0
+Daping;24.328;115.578;0
+Dalonghua;24.063;116.313;0
+Datian;23.858;115.446;0
+Dacheng;23.612;117.162;0
+Daxi;23.423;115.959;0
+Dananshan;23.258;116.175;0
+Dazhou;23.517;111.539;0
+Damaishan;24.489;112.269;0
+Dafu;24.648;112.056;0
+Daba;23.364;116.187;0
+Dashanjiang;21.428;110.797;0
+Daping;24.651;112.158;0
+Dalang;22.678;114.009;0
+Dashi;23.022;113.305;0
+Dawan;23.045;112.397;0
+#CN;Guangxi
+Dazhaicun;25.808;110.152;20
+Daxin;22.833;107.196;0
+Dahua;23.738;107.994;0
+#CN;Guizhou
+Dajia;26.367;108.850;98
+Darong;25.785;108.864;12
+Dabachang;27.742;108.343;11
+Daba;28.016;106.428;6
+Daoba;28.240;108.585;0
+Datong;28.501;105.677;0
+Daqian;28.976;107.447;0
+Daping;28.583;107.934;0
+Dapingchang;28.110;109.107;0
+Dalucao;28.017;107.300;0
+Dahe;28.324;106.836;0
+Dalu;28.143;108.954;0
+#CN;Hainan
+Dazhipo;19.803;110.682;0
+Dalu;19.390;110.465;0
+Da’an;19.285;109.369;0
+Da’an;18.696;109.210;0
+Dapo;19.616;110.572;0
+Damao;18.849;110.392;0
+#CN;Hebei
+Dangcheng;38.737;114.572;0
+Daming;36.285;115.145;0
+Dahe;38.138;114.377;0
+Dachang;39.887;116.982;0
+Daguo;38.074;114.410;0
+Dayang;38.771;114.794;0
+Datai;38.981;114.373;0
+#CN;Heilongjiang
+Daxing;46.875;123.742;0
+Dawusu;51.800;124.518;0
+Datong;46.037;124.806;0
+Dasizhan;45.856;130.427;0
+Daotaiqiao;46.198;129.843;0
+Daohe;44.033;130.829;0
+Daluo;46.623;127.572;0
+Daluomi;45.957;129.205;0
+Dalianhe;46.169;129.404;0
+Dalai;46.682;129.946;0
+Dailing;47.024;129.019;0
+Dagui;46.242;127.806;0
+Daduchuan;43.945;131.068;0
+Dahudian;47.529;123.810;0
+Daling;45.506;127.113;0
+Damin;47.266;123.903;0
+Dazhong;47.793;125.869;0
+Dayong;46.284;126.715;0
+Manggetu Dawo’er Zu;47.783;124.136;0
+Daoli;45.756;126.603;0
+Daowai;45.789;126.644;0
+#CN;Henan
+Daying;34.722;111.103;0
+Daying;33.937;112.883;0
+Daliu;33.504;113.903;0
+Daguo;33.791;113.796;0
+Dafengying;33.007;112.842;0
+Dabei;38.973;114.922;0
+#CN;Hubei
+Dawu Chengguanzhen;31.610;114.118;0
+Dayan;30.339;111.084;0
+Daxin;31.721;114.154;0
+Daqi;30.853;115.191;0
+Dandian;30.768;115.178;0
+Dajin;29.998;115.612;0
+Daji;30.509;114.043;0
+Dahe’an;30.840;115.477;0
+Dafan;29.659;114.664;0
+Dachuan;32.544;110.703;0
+Daliu;33.016;110.736;0
+Dahe;29.432;109.179;0
+Dayanpo;31.609;113.438;0
+Daodian;31.185;113.726;0
+Damu;29.809;114.539;0
+Dalu;29.599;114.432;0
+Dafasi;29.950;115.477;0
+Dawang;30.039;115.118;0
+Dalukou;30.274;114.999;0
+Dajipu;30.044;115.014;0
+Daping;29.330;113.690;0
+Daijiachang;30.031;113.222;0
+Daoqiao;30.819;113.753;0
+Dazhiping;30.669;110.132;0
+Damiao;32.534;109.732;0
+Danzhaolu;32.553;111.528;0
+Dahe;30.094;115.832;0
+Datong;30.497;115.800;0
+#CN;Hunan
+Dabaozi;26.696;109.448;14
+Daping;27.341;110.304;8
+Dankou;26.360;110.243;7
+Dayandang;29.750;111.633;0
+Daohe;29.546;111.728;0
+Datuo;28.059;112.949;0
+Daping;29.013;110.493;0
+Daojiang;25.496;111.551;0
+Dalongzhan;29.205;111.753;0
+Daba;28.933;109.800;0
+Da’anping;29.536;109.671;0
+Daweishan;28.462;114.008;0
+Datong;29.061;112.416;0
+Daming;29.108;110.051;0
+Daping;29.661;111.644;0
+Dao’er;28.515;109.441;0
+Datuo;28.676;109.467;0
+Dalongdong;28.279;109.477;0
+Dashuitian;27.413;110.815;0
+Daqiao;25.114;112.109;0
+Daojiang;25.533;111.581;0
+Danzhou;29.010;111.635;0
+Datian;28.132;109.577;0
+Damatou;28.597;112.318;0
+#CN;Inner Mongolia
+Mo’er Daoga;51.259;120.771;0
+Daihai;40.521;112.493;0
+Dayangshu;49.750;124.567;0
+Dayangqi;51.000;124.083;0
+Datan;41.266;112.170;0
+Daqin Tal;42.887;120.675;0
+Damiao;41.092;110.506;0
+Daliuhao;41.226;113.291;0
+Dalai;44.626;112.989;0
+Daban;43.533;118.667;0
+Dabagou;46.069;121.916;0
+Bayin Tala Dahan’er Minzu;49.016;119.726;0
+Dalaidong;49.380;117.110;0
+Dalai;49.127;116.971;0
+Dawo’er Minzu;48.015;123.000;0
+Dahewan;47.849;123.128;0
+Dadoupu;41.163;111.600;0
+Dalanqi;41.147;111.746;0
+Daqingshan;41.000;111.444;0
+Danglang Hudong;41.675;112.911;0
+#CN;Jiangsu
+Dagong;32.615;120.519;0
+Daiyao;32.929;120.214;0
+Danyang;31.629;118.716;0
+Dayou;34.221;119.881;0
+Dayi;32.543;119.238;0
+Daxin;31.972;120.543;0
+Daxing;31.756;121.676;0
+Dasi;32.358;119.969;0
+Dasheng;32.141;119.983;0
+Daqiao;32.993;120.636;0
+Daqiao;32.370;119.706;0
+Dashu;31.838;119.687;0
+Dalun;32.444;120.242;0
+Dalu;32.215;119.732;0
+Daitou;31.496;119.517;0
+Dainan;32.717;120.129;0
+Daibu;31.311;119.497;0
+Dagang;32.194;119.663;0
+Daduo;32.897;120.034;0
+Danyang;31.648;118.715;0
+Dayu;32.311;121.297;0
+#CN;Jiangxi
+Dayou;26.145;116.182;0
+Daxi;28.588;116.698;0
+Datian;25.856;115.128;0
+Datangping;28.994;115.902;0
+Daqiao;25.352;115.148;0
+Damiao;28.077;114.884;0
+Dajishan;24.605;114.361;0
+Daifang;27.551;115.706;0
+Dahuang;28.783;116.933;0
+Dagang;28.155;116.173;0
+Daduan;28.658;114.554;0
+Dadong;29.488;114.950;0
+Dacheng;28.538;115.519;0
+Dabu;25.693;115.070;0
+Dabaidi;26.102;116.042;0
+Danxi;24.609;115.775;0
+Dashi;28.402;118.212;0
+Daqiao;28.055;115.581;0
+Datang;28.780;116.518;0
+Dayangzhou;27.901;115.449;0
+Danan;28.549;118.244;0
+Dayuan;28.738;117.177;0
+Dagu;26.734;115.786;0
+Dagang;29.547;116.482;0
+Dasha;29.265;116.327;0
+Dashu;29.278;116.262;0
+Dalong;29.744;116.384;0
+Dagangshan;27.656;114.588;0
+Dachong;27.335;114.847;0
+Daqiao;28.960;114.109;0
+Daixi;28.674;114.626;0
+Dachun;29.119;114.250;0
+#CN;Jilin
+Dalazi;42.639;129.562;0
+Dahuanggou;42.051;126.127;0
+Dadianzi;42.873;128.324;0
+Daxinggou;43.407;129.661;0
+Dashahe;42.723;128.254;0
+Daquanyuan;41.554;125.604;0
+Dapuchaihe;42.880;128.030;0
+Dandai;46.274;123.840;0
+Dalu;40.995;125.771;0
+Dalizi;41.730;126.833;0
+Dajinggou;41.862;126.524;0
+Daduling;41.617;125.691;0
+Da’an;41.836;126.127;0
+Dashiren;41.934;126.547;0
+Dachuan;41.548;125.539;0
+#CN;Liaoning
+Dalian;41.070;122.599;0
+Dayingzi;40.314;123.608;0
+Daxing;40.966;120.942;0
+Dawa;40.994;122.068;0
+Dasuhe;41.918;124.956;0
+Dasiping;41.317;124.713;0
+Dashi;41.774;121.770;0
+Dafangshen;40.495;123.330;0
+Dadianzi;40.232;119.807;0
+Datun;40.994;122.913;0
+Dasijiazi;42.756;123.637;0
+Daxing;42.788;123.845;0
+Dabaimashi;40.765;120.904;0
+#CN;Qinghai
+Ha’ergai Dadui;37.252;100.421;111
+Xia Dawo;35.004;99.260;0
+Da Qaidam;37.833;95.300;0
+Dagur;36.417;95.733;0
+Dawu;34.466;100.230;0
+Daotanghe;36.399;100.965;0
+Dagkar;32.995;100.067;0
+Dangshun;35.846;102.027;0
+Dawu;34.493;100.216;0
+Dahua;36.693;101.213;0
+#CN;Shaanxi
+Dawang;34.303;109.475;0
+Dawang;34.203;108.651;0
+Daqiang;34.450;108.338;0
+Daoxian;34.860;109.316;0
+Dangmu;34.814;109.621;0
+Dancun;34.719;109.054;0
+Dali;34.796;109.939;0
+Dajing;34.058;109.864;0
+Daijiaba;33.010;106.184;0
+Dadian;34.775;108.609;0
+Dacheng;34.661;109.134;0
+Da’an;33.056;106.296;0
+Dahekan;33.041;107.036;0
+Dazhuang;34.253;108.162;0
+Daiwang;34.397;109.294;0
+Daminggong;34.305;108.963;0
+Dayang;34.498;108.311;0
+Daijia;34.335;108.150;0
+Daming;34.429;109.672;0
+Daying;34.409;107.668;0
+#CN;Shandong
+Dayao;37.389;121.657;0
+Daxindian;37.621;120.852;0
+Datuan;37.117;122.308;0
+Dashuipo;37.185;122.247;0
+Daliuhang;37.608;121.048;0
+Dajijia;37.666;121.053;0
+Dagushan;36.917;121.628;0
+Daqinjia;37.359;120.457;0
+#CN;Shanghai
+Datuan;30.974;121.734;0
+#CN;Shanxi
+Danzhu;36.124;112.861;0
+Dahuaishu;36.266;111.675;0
+Daying;39.290;113.758;0
+Dayanbei;39.156;112.022;0
+Daxinzhuang;36.233;113.083;0
+Darenzhuang;39.684;113.890;0
+Dangliuzhuang;39.989;113.422;0
+Dalinhe;39.556;113.361;0
+Daiyue;39.520;112.817;0
+Dahuangwei;39.531;113.072;0
+Daciyao;39.638;113.729;0
+Dadeng;35.921;111.534;0
+#CN;Sichuan
+Dahe;32.196;106.932;10
+Dacun;28.020;106.147;10
+Dazhu;30.736;107.206;0
+Dadukou;26.548;101.705;0
+Dazhasi;33.578;102.964;0
+Dayuanhuizu;32.423;105.234;0
+Dachuan;31.198;107.506;0
+Dazhou District;31.209;107.469;0
+#CN;Tianjin
+Dabizhuang;39.193;117.256;58
+Dakoutun;39.583;117.229;58
+Dawangtai;39.275;117.485;52
+Darenzhuang;39.039;117.252;40
+Dabao’anzhen;39.899;117.476;26
+Dashentang;39.217;117.953;24
+Dayanggezhuang;39.819;117.424;23
+Datangzhuang;39.399;117.434;23
+Dadunqiu;39.406;117.033;23
+Datianzhuang;39.273;117.754;23
+Daliang;39.539;117.095;21
+Dazhongzhuang;39.681;117.564;19
+Dabaizhuang;39.445;117.380;13
+Dahuangpu;39.441;117.278;13
+Dasi;39.018;117.238;12
+Dajianchang;39.478;117.083;11
+Daxinzhuang;39.504;117.686;8
+Dahengshang;39.844;117.492;7
+Dadengzhuang;39.486;117.618;6
+Dazhangzhuang;39.286;117.226;0
+Dafengdui;38.893;117.004;0
+Daqiuzhuang;38.835;117.053;0
+Dahutong;39.146;117.182;0
+Dazhigu;39.109;117.239;0
+Dawangzhuang;39.127;117.216;0
+Dayingmen;39.107;117.210;0
+#CN;Tibet
+Darchen;30.931;81.289;8
+Dartang;31.933;94.000;0
+Daqian;31.747;92.752;0
+Dagsar;31.273;92.288;0
+Dazi;29.602;89.620;0
+Dazi;29.071;89.437;0
+Damnyain;29.445;94.705;0
+Dagar;29.337;90.681;0
+Dana;29.705;89.236;0
+#CN;Xinjiang
+Damusi;37.756;76.612;97
+Darya Boyi;38.383;82.000;13
+Damiku;36.979;81.094;0
+Dabancheng;43.356;88.305;0
+Daquan;44.363;85.581;0
+Dafeng;44.179;86.591;0
+Daxiqu;44.107;87.277;0
+Daqiao;41.631;81.555;0
+#CN;Yunnan
+Daxinshao;24.241;103.452;0
+Daxing;22.969;102.406;0
+Danfeng;24.831;104.008;0
+Dajie;24.296;102.751;0
+Dalongtan;24.436;102.108;0
+Dayingjie;24.307;102.639;0
+Anhua Daying;24.419;102.673;0
+Dake;24.616;103.239;0
+Dayingjie;24.339;102.495;0
+Daliyuan;27.184;103.486;0
+Dasongshu;26.137;103.573;0
+#CN;Zhejiang
+Dayang;28.509;120.258;0
+Danxi;28.232;120.991;0
+Dayuan;30.006;119.996;0
+Dayuan;28.610;120.319;0
+Dayin;29.940;121.371;0
+Dayang;29.442;119.509;0
+Dayan;29.508;121.300;0
+Daxu;29.532;121.880;0
+Daxi;28.466;121.250;0
+Datong;29.311;119.107;0
+Datian;28.908;121.198;0
+Dashiju;29.445;121.034;0
+Daqi;29.892;121.796;0
+Daqiao;28.743;118.406;0
+Daoshi;30.292;118.948;0
+Danxi;29.475;121.866;0
+Dama;30.502;120.341;0
+Dajing;28.409;121.154;0
+Daji;27.814;119.586;0
+Daixi;30.663;120.010;0
+Daishan;30.246;122.199;0
+Dachen;29.452;120.125;0
+Da’an;27.454;119.882;0
+Dangshan;30.164;120.519;0
+Dazhan;28.822;120.814;0
+Dajiahe;29.429;121.551;0
+Dadong’ao;29.922;122.389;0
+Daixi;30.293;122.123;0
+Daidaon;30.295;122.198;0
+Dashe;29.908;118.907;0
+Datou;29.153;118.758;0
+Dadi;27.766;119.460;0
+Dajun;27.954;119.562;0
+Datang’an;29.692;120.164;0
+Dacun;29.056;121.198;0
+Daotouzui;29.743;122.022;0
+Daochang;30.848;120.093;0
+Daoxu;30.046;120.768;0
+Daicun;30.018;120.196;0
+Dangwan;30.230;120.544;0
+Dayun;30.783;120.946;0
+Daqiao;30.748;120.857;0
+Danzhu;28.673;120.572;0
+Dayang;28.868;121.153;0
+#CO;Valle del Cauca Department
+Dagua;3.657;-76.689;123
+#CR;San José
+Daniel Flores;9.336;-83.670;100
+#CY;Nicosia
+Dáli;35.023;33.422;124
+#CZ;Carlsbad Region
+Dalovice;50.248;12.896;19
+#CZ;Central Bohemia
+Davle;49.892;14.400;18
+#CZ;Moravian-Silesian Region
+Darkovice;49.936;18.222;14
+#CZ;Olomouc Region
+Daskabát;49.579;17.447;6
+#CZ;Pardubice Region
+Dašice;50.028;15.912;18
+Damníkov;49.871;16.560;7
+#CZ;South Bohemian Region
+Dačice;49.082;15.437;72
+#CZ;South Moravian
+Dambořice;49.038;16.918;15
+#CZ;Vysocina
+Dalečín;49.591;16.240;7
+Dalešice;49.129;16.082;6
+#DE;Baden-Wurttemberg
+Dachswald;48.745;9.118;46
+Dauchingen;48.090;8.550;37
+Daisendorf;47.713;9.268;15
+Dautmergen;48.242;8.741;4
+Dachsberg;47.729;8.100;0
+#DE;Bavaria
+Dasing;48.385;11.047;53
+Dachsbach;49.641;10.707;18
+Daiting;48.792;10.905;8
+#DE;Brandenburg
+Dallgow-Döberitz;52.543;13.058;74
+Dahme;51.870;13.427;59
+Dahlewitz;52.321;13.440;25
+Dabergotz;52.903;12.725;6
+#DE;Lower Saxony
+Dassel;51.802;9.689;113
+Davenstedt;52.366;9.672;107
+Dannenberg;53.097;11.090;84
+Dahlenburg;53.188;10.737;35
+Danndorf;52.425;10.913;22
+Neu Darchau;53.229;10.885;15
+Dahlum;52.133;10.850;8
+Dahlem;53.204;10.745;5
+Damnatz;53.136;11.177;3
+#DE;Mecklenburg-Vorpommern
+Dargun;53.901;12.850;36
+Dassow;53.911;10.976;32
+Dabel;53.661;11.900;14
+Damshagen;53.929;11.153;9
+Damm;54.009;12.152;7
+Dahmen;53.661;12.581;6
+Dargen;53.887;14.066;6
+Damm;53.440;11.755;5
+#DE;North Rhine-Westphalia
+Dahlhausen;51.427;7.148;128
+Dahlem;50.386;6.548;42
+Dansweiler;50.957;6.766;29
+Dalheim;51.150;6.183;11
+#DE;Rheinland-Pfalz
+Daun;50.197;6.829;85
+Dannstadt-Schauernheim;49.440;8.309;72
+Dahn;49.151;7.778;50
+Daaden;50.733;7.967;45
+Dattenberg;50.554;7.294;16
+Dausenau;50.333;7.767;14
+Dachsenhausen;50.254;7.727;11
+Dalheim;49.827;8.295;10
+Dannenfels;49.629;7.944;10
+Dahlheim;50.210;7.696;9
+Daleiden;50.070;6.184;9
+Daxweiler;49.967;7.750;9
+Darscheid;50.217;6.883;9
+Damflos;49.667;6.983;7
+Damscheid;50.100;7.683;7
+Daubach;50.391;7.845;5
+Dackenheim;49.521;8.187;4
+Dahnen;50.067;6.150;4
+Dasburg;50.050;6.133;3
+Dalberg;49.900;7.733;2
+Daubach;49.846;7.635;2
+Dahlem;49.917;6.600;2
+Datzeroth;50.517;7.417;2
+Darstein;49.150;7.883;2
+Dackscheid;50.117;6.383;2
+Dambach;49.633;7.133;2
+Dankerath;50.333;6.817;1
+Dauwelshausen;50.000;6.183;1
+#DE;Saxony
+Dahlen;51.365;12.999;52
+#DE;Saxony-Anhalt
+Darlingerode;51.847;10.731;23
+Dahlenwarsleben;52.195;11.537;14
+Dähre;52.798;10.907;9
+Dankerode;51.592;11.140;9
+Dahlen;52.560;11.826;7
+Dannigkow;52.070;11.874;7
+Dabrun;51.833;12.709;7
+Danstedt;51.912;10.886;6
+#DE;Schleswig-Holstein
+Dänischenhagen;54.428;10.126;34
+Dassendorf;53.495;10.360;31
+Damp;54.585;10.018;17
+Dahme;54.222;11.085;11
+Dannewerk;54.485;9.506;11
+Dägeling;53.878;9.532;10
+Dagebüll;54.729;8.701;9
+Daldorf;54.017;10.249;8
+Dannau;54.241;10.542;7
+Damlos;54.245;10.906;6
+Dätgen;54.181;9.931;6
+Damendorf;54.423;9.736;5
+Dalldorf;53.435;10.612;4
+Dammfleth;53.909;9.373;3
+Damsdorf;54.065;10.315;3
+Dahmker;53.587;10.445;2
+#DE;State of Berlin
+Dahlem;52.458;13.287;169
+#DE;Thuringia
+Dachwig;51.078;10.855;16
+Dankmarshausen;50.925;10.016;11
+#DJ;Ali Sabieh
+Dasbiyo;11.253;42.799;18
+#DJ;Djibouti
+Damêrdjôg;11.486;43.187;51
+#DJ;Obock
+Alaïli Ḏaḏḏa‘;12.422;42.896;15
+#DK;South Denmark
+Store Darum;55.426;8.655;9
+#DK;Zealand
+Store Damme;54.915;12.163;6
+#EC;Esmeraldas
+Daule;0.406;-80.013;0
+#EG;South Sinai
+Dahab;28.482;34.495;80
+#EH;
+Uad Damran;27.462;-12.992;11
+Daoura;27.462;-12.994;11
+#ES;Andalusia
+Dalías;36.822;-2.871;40
+Darro;37.350;-3.295;15
+Darrícal;36.920;-3.029;5
+#ES;Aragon
+Daroca;41.115;-1.415;22
+#ES;Balearic Islands
+Platja d'Alcúdia;39.834;3.121;67
+Port d'Alcúdia;39.842;3.133;51
+#ES;Castille and León
+Laguna Dalga;42.332;-5.752;8
+#ES;Catalonia
+Lliçà d'Amunt;41.617;2.233;141
+Sant Sadurní d'Anoia;41.426;1.785;122
+Premià de Dalt;41.500;2.350;104
+Castell-Platja d'Aro;41.818;3.067;104
+Santa Cristina d'Aro;41.817;3.000;51
+Les Cases d'Alcanar;40.554;0.530;15
+Gualba de Dalt;41.733;2.500;10
+Darnius;42.367;2.833;5
+Serra de Daró;42.029;3.072;2
+Das;42.361;1.871;0
+#ES;La Rioja
+Daroca de Rioja;42.371;-2.582;0
+#ES;Madrid
+Daganzo de Arriba;40.543;-3.455;72
+#ES;Valencia
+Daimús;38.967;-0.150;22
+Daya Nueva;38.113;-0.760;15
+Atzeneta d'Albaida;38.833;-0.500;13
+Daya Vieja;38.105;-0.738;3
+#FR;Auvergne-Rhône-Alpes
+L'Isle-d'Abeau;45.620;5.225;120
+Dardilly;45.806;4.753;86
+Chazay-d'Azergues;45.876;4.713;44
+Dagneux;45.851;5.078;41
+Pont-d'Ain;46.056;5.340;29
+Davézieux;45.255;4.707;28
+Saint-Marcel-d'Ardèche;44.327;4.618;24
+Vallon-Pont-d'Arc;44.407;4.394;23
+Cosne-d'Allier;46.475;2.831;20
+Les Martres-d'Artière;45.833;3.267;20
+Les Côtes-d'Arey;45.456;4.867;19
+La Motte-d'Aveillans;44.960;5.744;18
+Saint-Gervais-d'Auvergne;46.029;2.819;15
+Neuville-les-Dames;46.162;5.007;14
+Villefranche-d'Allier;46.397;2.857;13
+Notre-Dame-de-Mésage;45.062;5.759;13
+Arthaz-Pont-Notre-Dame;46.159;6.266;13
+Saint-Just-d'Ardèche;44.304;4.611;12
+Dallet;45.770;3.239;12
+Saint-Jean-d'Aulps;46.234;6.653;12
+Lalevade-d'Ardèche;44.648;4.323;12
+Saint-Sauves-d'Auvergne;45.607;2.688;11
+Cléon-d'Andran;44.611;4.935;9
+Notre-Dame-des-Millières;45.622;6.337;9
+La Tour-d'Auvergne;45.534;2.689;8
+Noyant-d'Allier;46.480;3.123;7
+Saint-Nizier-d'Azergues;46.088;4.466;7
+Saint-Dier-d'Auvergne;45.676;3.483;6
+Notre-Dame-de-Bellecombe;45.808;6.518;6
+Davayat;45.947;3.109;5
+Notre-Dame-de-Boisset;46.001;4.133;5
+#FR;Bourgogne-Franche-Comté
+Baume-les-Dames;47.353;6.361;58
+Danjoutin;47.618;6.862;35
+Damparis;47.076;5.414;29
+Damprichard;47.244;6.881;19
+Bois-d'Amont;46.533;6.138;17
+Dampierre-les-Bois;47.506;6.913;15
+Daix;47.351;5.001;15
+Dannemarie-sur-Crête;47.205;5.870;14
+Dasle;47.478;6.897;14
+Saint-Benin-d'Azy;46.999;3.393;13
+Dampierre-sur-Salon;47.557;5.680;12
+Dampierre;47.155;5.742;12
+Davayé;46.304;4.743;8
+Dampierre-sur-Linotte;47.511;6.233;7
+Dambenois;47.545;6.868;7
+Dampierre-sur-le-Doubs;47.475;6.731;5
+Damerey;46.834;4.990;5
+#FR;Brittany
+Plougastel-Daoulas;48.374;-4.370;137
+Sainte-Anne-d'Auray;47.704;-2.954;23
+Daoulas;48.361;-4.260;19
+Logonna-Daoulas;48.321;-4.299;17
+Damgan;47.520;-2.578;14
+#FR;Centre-Val de Loire
+La Ville-aux-Dames;47.396;0.768;49
+Saint-Martin-d'Auxigny;47.204;2.416;21
+Dadonville;48.158;2.272;20
+Les Aix-d'Angillon;47.197;2.565;19
+Darvoy;47.858;2.100;18
+Dammarie;48.343;1.494;14
+Dampierre-en-Burly;47.761;2.520;12
+Dangeau;48.208;1.286;8
+Danzé;47.894;1.026;7
+Dampierre-sur-Avre;48.763;1.149;6
+Pouligny-Notre-Dame;46.483;2.017;6
+Dammarie-sur-Loing;47.783;2.881;5
+#FR;Grand Est
+Bouxières-aux-Dames;48.754;6.163;42
+Dabo;48.654;7.236;29
+Damelevières;48.559;6.385;29
+Dambach-la-Ville;48.324;7.425;21
+Dannemarie;47.630;7.119;21
+Montcy-Notre-Dame;49.775;4.742;16
+Dauendorf;48.830;7.655;15
+Darney;48.087;6.049;14
+Damery;49.072;3.880;14
+Dachstein;48.561;7.532;13
+Darnieulles;48.200;6.349;11
+Dambach;49.005;7.629;8
+Damvillers;49.344;5.401;7
+Dangolsheim;48.572;7.465;6
+Dahlenheim;48.586;7.507;6
+Dalem;49.241;6.612;6
+Buzy-Darmont;49.167;5.700;6
+Danne;48.764;7.294;5
+Seuil-d'Argonne;48.979;5.062;5
+#FR;Hauts-de-France
+Dainville;50.281;2.726;56
+Fontaine-Notre-Dame;50.167;3.158;17
+Liesse-Notre-Dame;49.617;3.800;15
+Dargnies;50.041;1.525;14
+Dannes;50.588;1.614;13
+Berteaucourt-les-Dames;50.047;2.158;11
+Daours;49.904;2.445;8
+Mont-Notre-Dame;49.296;3.585;6
+Danizy;49.666;3.392;6
+#FR;New Aquitaine
+Saint-Jean-d'Angély;45.944;-0.521;71
+Dangé-Saint-Romain;46.933;0.600;34
+Notre-Dame-de-Sanilhac;45.121;0.717;27
+Pont-l'Abbé-d'Arnoult;45.828;-0.875;17
+Saint-Sauveur-d'Aunis;46.216;-0.888;15
+Le Mas-d'Agenais;44.411;0.217;14
+Damazan;44.291;0.275;14
+Saint-Pierre-d'Aurillac;44.572;-0.192;13
+Saint-Ciers-d'Abzac;45.031;-0.278;12
+Ciré-d'Aunis;46.055;-0.931;12
+Saint-Girons-d'Aiguevives;45.140;-0.542;9
+Labastide-d'Armagnac;43.970;-0.186;7
+Dampniat;45.168;1.632;6
+Daglan;44.742;1.193;6
+Arthez-d'Asson;43.089;-0.253;5
+#FR;Normandy
+Darnétal;49.445;1.151;91
+Notre-Dame-de-Gravenchon;49.489;0.572;88
+Notre-Dame-de-Bondeville;49.483;1.050;78
+Saint-Nicolas-d'Aliermont;49.879;1.225;40
+Damigny;48.450;0.067;30
+Saint-Jacques-sur-Darnétal;49.440;1.204;25
+Damville;48.869;1.075;22
+Saint-Aubin-d'Arquenay;49.263;-0.290;11
+Les Damps;49.302;1.178;10
+Esquay-Notre-Dame;49.112;-0.472;9
+Le Val-David;48.983;1.250;8
+Notre-Dame-de-Cenilly;48.995;-1.258;7
+Notre-Dame-du-Touchet;48.583;-0.957;7
+Saint-Jean-de-Daye;49.228;-1.136;6
+Dangy;49.045;-1.224;6
+Dangu;49.253;1.695;6
+Notre-Dame-de-Bliquetuit;49.492;0.765;6
+Notre-Dame-de-Fresnay;48.963;0.043;0
+#FR;Occitanie
+Le Cap d'Agde;43.278;3.514;46
+Saint-Chély-d'Apcher;44.803;3.276;42
+els Banys d'Arles;42.473;2.669;38
+Saint-Féliu-d'Avall;42.682;2.738;24
+Saint-Nazaire-d'Aude;43.245;2.894;18
+Daux;43.695;1.269;14
+Valence-d'Albigeois;44.020;2.404;13
+Villefranche-d'Albigeois;43.896;2.330;11
+Montesquiu d'Albera;42.518;2.882;11
+Labastide-d'Anjou;43.347;1.851;10
+Damiatte;43.653;1.977;8
+Saint-Féliu-d'Amont;42.686;2.722;7
+Daumazan-sur-Arize;43.144;1.307;7
+Dalou;43.034;1.641;7
+#FR;Pays de la Loire
+Vern-d'Anjou;47.601;-0.835;21
+Notre-Dame-des-Landes;47.381;-1.709;18
+Notre-Dame-de-Riez;46.745;-1.908;18
+Notre-Dame-de-Monts;46.831;-2.131;16
+Daumeray;47.701;-0.361;14
+Le Puy-Notre-Dame;47.125;-0.235;13
+La Daguenière;47.419;-0.431;13
+Clefs-Val d'Anjou;47.625;-0.070;9
+Chaufour-Notre-Dame;48.025;0.076;9
+Damvix;46.315;-0.734;8
+Dangeul;48.248;0.257;5
+#FR;Provence-Alpes-Côte d'Azur
+Notre-Dame Limite;43.382;5.363;124
+Notre-Dame du Mont;43.292;5.385;70
+La Roque-d'Anthéron;43.715;5.310;55
+Cap-d'Ail;43.721;7.406;50
+Plan-d'Aups-Sainte-Baume;43.333;5.717;12
+Dauphin;43.898;5.782;9
+Bras-d'Asse;43.925;6.125;6
+#FR;Île-de-France
+Bois-d'Arcy;48.800;2.023;135
+Ville-d'Avray;48.824;2.193;114
+Dammartin-en-Goële;49.054;2.678;86
+Dampmart;48.889;2.741;30
+Couilly-Pont-aux-Dames;48.885;2.857;20
+Dampierre-en-Yvelines;48.700;1.983;11
+Dammartin-en-Serve;48.903;1.620;10
+Darvault;48.270;2.731;9
+Dammartin-sur-Tigeaux;48.819;2.919;8
+Dannemois;48.454;2.479;7
+Villeneuve-sous-Dammartin;49.035;2.641;6
+#GB;England
+Darras Hall;55.036;-1.764;150
+Dawlish;50.581;-3.466;113
+Darfield;53.534;-1.376;82
+Dalton in Furness;54.158;-3.180;78
+Danbury;51.716;0.582;67
+Dartmouth;50.352;-3.579;56
+Datchet;51.484;-0.579;49
+Daresbury;53.342;-2.635;41
+Denby Dale;53.572;-1.659;30
+Darenth;51.421;0.258;25
+Thornton Dale;54.235;-0.720;18
+Danby;54.466;-0.911;15
+Dalston;54.842;-2.985;13
+Datchworth;51.851;-0.160;12
+Darrington;53.676;-1.269;12
+Darlaston;52.567;-2.033;10
+Dartington;50.444;-3.710;9
+Darley;54.033;-1.700;8
+Great Dalby;52.723;-0.900;6
+Dalton;54.183;-1.350;5
+Compton Dando;51.379;-2.514;0
+#GB;Scotland
+Dalkeith;55.893;-3.068;127
+Dalgety Bay;56.035;-3.350;98
+Dalmuir;55.911;-4.429;89
+Dalry;55.710;-4.722;56
+Dalbeattie;54.933;-3.823;43
+Darvel;55.610;-4.281;39
+Danderhall;55.914;-3.111;28
+Dalrymple;55.398;-4.592;15
+Dalmellington;55.324;-4.402;14
+Dailly;55.276;-4.724;8
+#GB;Wales
+Saint Davids;51.881;-5.266;18
+Dale;51.709;-5.173;0
+#GD;Saint David Parish
+Saint David’s;12.049;-61.669;13
+#GE;Adjara
+Dandalo;41.645;42.102;3
+#GM;Central River
+Dankunku;13.567;-15.317;16
+#GM;North Bank
+Daru Rilwan;13.550;-15.983;10
+#GM;Upper River
+Daba Kunda;13.317;-14.300;13
+#GN;Mamou Region
+Dalaba;10.692;-12.250;99
+#GR;Central Macedonia
+Dasochóri;41.163;23.268;8
+#GR;Crete
+Darátsos;35.500;23.975;47
+#GR;East Macedonia and Thrace
+Dadía;41.128;26.224;8
+#GR;North Aegean
+Dáfia;39.242;26.199;10
+#GR;Peloponnese
+Dáfni;36.928;22.536;7
+#GR;Thessaly
+Dasochóri;39.692;22.418;6
+#HR;Bjelovar-Bilogora
+Daruvar;45.591;17.225;74
+Donji Daruvar;45.614;17.231;6
+Brestovac Daruvarski;45.618;17.126;5
+#HR;Brod-Posavina
+Davor;45.115;17.516;20
+#HR;County of Osijek-Baranja
+Darda;45.628;18.700;42
+Dalj;45.484;18.986;29
+Ivanovci Đakovački;45.370;18.409;5
+#HT;Grand'Anse
+Dame-Marie;18.561;-74.422;60
+#HU;Bács-Kiskun
+Dávod;45.995;18.917;22
+#HU;Komárom-Esztergom
+Dad;47.519;18.226;10
+Dág;47.663;18.720;9
+#HU;Pest County
+Dány;47.520;19.544;46
+Dánszentmiklós;47.215;19.547;26
+#ID;Aceh
+Paya Dapur;3.210;97.418;0
+Danauparis;2.411;98.085;0
+Blang Dalam;4.896;95.620;0
+#ID;Bali
+Dajanpeken;-8.470;115.184;0
+Banjar Dalam;-8.447;115.493;0
+Dawan;-8.541;115.442;0
+Dajanrurung;-8.201;114.890;0
+Banjar Dawan;-8.200;114.959;0
+Dajanpura;-8.218;114.996;0
+Banjar Danginsema;-8.450;115.616;0
+Banjar Dauhpangkung;-8.545;115.075;0
+Banjar Dauhrurung;-8.595;115.096;0
+Banjar Danginpangkung;-8.575;115.165;0
+Banjar Dauh Peken;-8.591;115.143;0
+Dalangdesa;-8.440;115.081;0
+Banjar Dauhpura;-8.202;115.023;0
+Banjar Dauhmargi;-8.137;115.065;0
+Banjar Dauhpura;-8.149;115.086;0
+Dajan Tangluk;-8.646;115.239;0
+Banjar Dauhmarga;-8.392;114.673;0
+Banjar Dangin Pangkung;-8.427;114.839;0
+Banjar Dajanmargi;-8.150;115.124;0
+#ID;Banten
+Dahu Satu;-6.737;105.801;0
+Daleum;-6.752;105.969;0
+Datarcae;-6.651;106.162;0
+Dahu;-6.216;105.874;0
+#ID;Central Java
+Dayeuhluhur;-7.259;108.611;0
+Datar;-7.208;108.632;0
+Dasun;-6.678;111.445;0
+Dawuhan;-7.604;109.082;0
+Daulan;-6.770;111.136;0
+Dadapan;-6.709;111.540;0
+#ID;East Java
+Dasuk;-6.902;113.814;0
+Danurejo;-8.242;113.072;0
+Dadapan;-8.322;114.195;0
+Dares;-7.369;112.762;0
+Damarsi;-7.418;112.760;0
+Darungan;-8.222;111.938;0
+Dadapan;-8.206;112.494;0
+Dawung;-7.201;111.693;0
+Dagangan;-7.091;112.460;0
+Darungan;-8.042;113.203;0
+Darungan Lor;-8.044;113.234;0
+Dawuhan;-8.168;112.131;0
+Darungan Satu;-8.160;112.177;0
+Krajan Dua Dawuan Wetan;-8.149;113.278;0
+Darunban;-8.193;113.262;0
+Darungan;-8.249;113.256;0
+Darungan;-8.158;113.490;0
+Dawuhanmangli;-8.051;113.844;0
+Dawuhan;-8.114;111.947;0
+Dawung;-6.929;112.112;0
+Dateng;-6.976;112.231;0
+Dadapan;-6.922;112.314;0
+Dagan;-6.916;112.412;0
+Dawang;-8.035;111.415;0
+Darungan;-8.299;113.508;0
+Dami;-8.081;111.865;0
+Biris Daja;-7.154;113.520;0
+Daleman Tengah;-7.105;113.591;0
+Budan Daja;-7.199;113.895;0
+Dadap;-7.176;113.925;0
+Mrongi Daja;-7.097;113.659;0
+Ketapang Daja;-7.113;113.653;0
+Dajalorong;-7.061;113.714;0
+Dajasongai;-7.045;113.734;0
+Darmaayu;-7.000;113.973;0
+Polongan Daja;-6.941;112.865;0
+Mangkon Daja;-6.960;112.852;0
+Tenggun Dajah;-6.897;112.918;0
+Dangkah;-6.908;113.064;0
+Dangbigih;-6.970;113.076;0
+Dangbigih;-6.987;113.088;0
+Mandeman Daya;-6.900;113.156;0
+Tenggina Daya;-6.960;113.197;0
+Dampol;-6.913;113.251;0
+Sorren Daya;-6.924;113.261;0
+Kemiri Daya;-6.970;113.272;0
+Pangtangis Dajah;-6.920;113.426;0
+Lonpao Dajah;-6.899;113.489;0
+Timur Dajah;-6.897;113.522;0
+Danpateh;-6.929;113.537;0
+Daleman;-6.896;113.761;0
+Dajalorong;-6.937;113.769;0
+Daja;-6.950;113.798;0
+Daja;-6.919;113.813;0
+Dajalorong;-6.996;113.933;0
+Daja Lorong;-6.971;114.076;0
+Daleman;-7.092;114.323;0
+Pabungkon Daja;-7.155;114.393;0
+Gapurana Daya;-7.074;113.988;0
+#ID;East Nusa Tenggara
+Dalong;-8.565;119.936;0
+Dahot;-8.647;120.072;0
+Dalo;-8.659;120.697;0
+Dawe;-8.846;121.203;0
+Dampek;-8.301;120.594;0
+Danirai;-10.573;121.739;0
+Dairiti;-10.539;121.853;0
+Danidehe;-10.607;121.821;0
+Daikela;-10.568;121.899;0
+Daeosin Satu;-10.624;123.197;0
+Daniwato;-8.488;122.952;0
+Daudulu;-10.744;122.984;0
+#ID;Jambi
+Pelabuhan Dagang;-1.146;103.085;0
+#ID;Lampung
+Bara Datu;-4.744;104.496;0
+#ID;North Kalimantan
+Data Dian;2.017;115.259;0
+#ID;North Maluku
+Daruba;2.050;128.294;236
+#ID;Papua
+Dabra;-3.245;138.588;0
+#ID;Riau
+Teluk Dalam;0.533;103.266;0
+Dalududalu;1.081;100.245;0
+#ID;Riau Islands
+Dabo;-0.493;104.563;104
+Daik Lingga;-0.215;104.618;0
+#ID;South Kalimantan
+Danaupanggang;-2.408;115.040;0
+#ID;South Sumatra
+Gunungmegang Dalam;-3.450;103.870;0
+#ID;West Java
+Dalamdesa Kalapadua;-7.004;108.227;0
+Dayeuhluhur;-7.175;108.385;0
+Darma;-7.005;108.403;0
+Dangiang;-7.459;107.876;0
+Datarpasang;-7.585;107.772;0
+Datarnangka;-7.199;106.848;0
+Dampit Satu;-7.158;106.990;0
+Dangdeur;-7.253;107.829;0
+Datarnangka;-7.571;107.957;0
+Dangur;-7.360;108.084;0
+Datarsitu;-7.509;108.239;0
+Datarkadu;-7.587;108.210;0
+Datartua;-7.484;108.233;0
+Dadaha;-7.334;108.222;0
+Dawagung;-7.234;108.188;0
+Darmasari;-7.381;108.354;0
+Desa Darmacaang;-7.275;108.272;0
+Dadiharja;-7.152;108.510;0
+#ID;West Nusa Tenggara
+Darmaji;-8.672;116.336;0
+Denggen Daya;-8.666;116.510;0
+Gubuk Daya;-8.525;116.573;0
+Dasanlian Lauk;-8.551;116.519;0
+Gubuk Daya;-8.569;116.624;0
+Jorowaru Daya;-8.787;116.481;0
+Dasangeria Selatan;-8.556;116.148;0
+Tanakbeak Daye;-8.607;116.203;0
+Lendangtampel Daya;-8.613;116.287;0
+Dalam;-8.742;116.849;0
+Dalam;-8.515;116.995;0
+Blong Daye;-8.693;116.226;0
+Karang Daye;-8.745;116.241;0
+Danger Utara;-8.612;116.459;0
+Dayanpeken;-8.592;116.421;0
+Dalamdesa Selatan;-8.594;116.412;0
+Jorok Dalam;-8.411;117.135;0
+Dalam Daya;-8.680;116.471;0
+Tanahsong Daya;-8.351;116.168;0
+#IE;Leinster
+Dalkey;53.278;-6.100;66
+Darndale;53.399;-6.189;57
+Daingean;53.296;-7.289;10
+#IL;Central District
+Bet Dagan;32.001;34.830;71
+Bne Darom;31.820;34.692;11
+Mishmar David;31.823;34.901;9
+#IL;Northern District
+Dabbūrīya;32.693;35.371;83
+Esh Sheikh Dannūn;32.994;35.148;30
+Dafna;33.230;35.638;10
+Daliyya;32.590;35.073;9
+Dalton;33.017;35.489;9
+Dan;33.240;35.653;7
+Nir David;32.504;35.457;7
+Ramat David;32.679;35.202;7
+Ed Dahī;32.621;35.344;7
+#IL;Southern District
+Sde Dawid;31.576;34.684;6
+#IN;Arunachal Pradesh
+Daporijo;27.991;94.230;134
+#IN;Assam
+Dahali;26.097;91.498;84
+Damara Patpara;25.939;90.787;49
+#IN;Bihar
+Damodarpur;26.140;85.351;139
+Dumari urf Damodarpur Shahjahan;26.105;85.358;63
+Dariāpur;25.385;85.964;49
+#IN;Chandigarh
+Dariya;30.699;76.818;145
+#IN;Chhattisgarh
+Dantewāra;18.889;81.351;136
+Dabra;21.780;83.082;79
+Daundi Lohara;20.791;81.056;60
+#IN;Dadra and Nagar Haveli and Daman and Diu
+Dadra;20.325;72.966;130
+#IN;Delhi
+Daryāpur Kalān;28.814;77.011;63
+#IN;Goa
+Dabolim;15.399;73.856;67
+#IN;Gujarat
+Dākor;22.753;73.150;257
+Dayapar;23.634;68.902;120
+Daheli;20.270;72.879;105
+#IN;Himachal Pradesh
+Dalhousie;32.552;75.947;76
+Daulatpur;31.789;75.992;48
+Daulatpur;32.056;76.261;36
+Dagshai;30.884;77.052;30
+#IN;Jammu and Kashmir
+Dārapur;34.512;74.414;85
+Dāra;34.179;74.908;32
+Kun Daroriān;32.981;74.942;7
+#IN;Jharkhand
+Dāndedih;24.163;86.327;78
+Dari;23.722;85.384;64
+Danguwapasi;22.169;85.588;46
+#IN;Karnataka
+Dadadakallahalli;12.384;76.482;17
+Dasarahalli;13.099;77.832;0
+#IN;Madhya Pradesh
+Dahi;22.112;74.588;85
+#IN;Maharashtra
+Daulatābād;19.936;75.221;100
+Dābhol;17.590;73.180;91
+Dandi;19.798;72.765;89
+Dāvrapāda;18.796;73.078;54
+Naigaon Dattapur;20.244;76.575;25
+#IN;Mizoram
+Darlawn;24.013;92.924;40
+#IN;Odisha
+Damonojodi;18.763;82.919;89
+Dāringbārhi;19.907;84.124;70
+Daspalla;20.340;84.847;69
+Dadhapatna;20.411;85.827;50
+Daitari;21.100;85.750;41
+Danara;20.946;85.097;41
+#IN;Punjab
+Daulatpur;32.267;75.633;130
+Dappar;30.521;76.816;59
+Daduwāl;31.208;75.670;31
+#IN;Rajasthan
+Dariāwad;24.101;74.443;114
+Dariba;24.949;74.134;31
+Dād;23.369;73.894;11
+#IN;Tamil Nadu
+Dāsiripuram;13.124;80.030;93
+Dalavaipatti;11.661;78.083;77
+Dāsināyakkanpatti;11.609;78.144;59
+Dalavaypuram;9.392;77.498;55
+Dāmalerimuttūr;12.536;78.567;52
+#IN;Uttar Pradesh
+Dankaur;28.351;77.555;130
+Dalmau;26.065;81.030;114
+Daurāla;29.113;77.705;109
+Dayāl Bāgh;27.221;78.011;34
+#IN;West Bengal
+Daulatpur;25.326;88.330;76
+#IQ;Erbil
+Dare Tû;36.126;44.046;0
+#IQ;Kirkuk
+Dāqūq;35.139;44.449;0
+#IQ;Salah ad Din
+Ad Dawr;34.456;43.793;0
+#IR;Alborz Province
+Dangīzak;35.930;50.638;16
+#IR;Ardabil Province
+Davechī-ye ‘Olyā;38.651;47.877;8
+Dadeh Beyglū;38.556;47.837;7
+#IR;Bushehr
+Dālakī;29.429;51.293;64
+#IR;Chaharmahal and Bakhtiari
+Sefīd Dasht;32.132;51.182;55
+Dastnā’;32.058;50.771;51
+Dashtak;32.163;50.453;40
+Dastgerd-e Emāmzādeh;32.100;50.987;28
+Garm Darreh;32.689;50.816;13
+Dārjūneh;31.519;50.785;10
+#IR;East Azerbaijan
+Daryān;38.216;45.628;41
+Dāman Jān;37.809;47.386;18
+Dastjerd;37.756;45.896;16
+Shūr Daraq;38.350;45.892;10
+Lomeh Daraq;39.081;47.395;6
+Dānālū;37.486;45.842;6
+Dastjerd;37.634;47.471;5
+#IR;Fars
+Dabīrān;28.406;54.188;138
+Dārīūn;29.564;52.929;100
+Darreh Shūr;28.296;54.381;18
+Maḩmūdābād-e Do Dāng;29.253;52.732;14
+Bāgh Dasht;29.224;51.975;10
+Shahrak-e Dastgheyb;28.712;52.701;10
+Maḩmūdābād-e Seh Dāng;29.259;52.720;9
+Dasht-e Shūr;28.348;53.061;6
+#IR;Gilan Province
+Dastak;37.386;50.143;21
+Dāfchāh;37.356;49.701;13
+Dāvān;37.937;48.893;11
+Marz Dasht;37.387;49.680;10
+Dahaneh Sar-e Shījān;37.428;49.575;10
+Lab-e Daryā;37.402;50.033;6
+#IR;Hamadan Province
+Qorveh-ye Dargazīn;35.310;49.100;95
+Dāqdāqābād;35.183;48.788;42
+Dastjerd;35.010;48.527;30
+Darjazīn;35.361;49.076;13
+Dahnejerd;34.966;48.505;10
+Dārānī-ye ‘Olyā;34.502;48.431;6
+#IR;Hormozgan
+Dargahān;26.963;56.063;145
+Dashtī;27.178;53.005;45
+Dayrestān;26.746;55.935;18
+Dargaz;27.829;56.291;9
+Dar Kūh;26.641;55.392;6
+#IR;Isfahan
+Dāmaneh;33.016;50.489;48
+Dārgān;32.436;51.558;24
+Darreh Bīd;33.075;50.453;23
+Dashtchī;32.564;51.493;20
+Darreh Bīd;32.965;50.744;15
+Dastgerd-e Mehr Āvarān;32.408;51.585;10
+Darcheh ‘Ābed;32.503;51.503;10
+Dashtlū;32.525;51.494;9
+#IR;Kerman
+Darb-e Behesht;29.236;57.332;107
+#IR;Khuzestan
+Darvīsheh;31.244;48.666;118
+Dārkhovīn;30.744;48.423;57
+Daghāgheleh;31.389;48.689;51
+Abū Dabos;31.249;48.628;14
+Dasht-e Bozorg;32.118;48.925;9
+Salmān Dāvūd;31.890;48.429;7
+#IR;Lorestan Province
+Darb-e Gonbad;33.689;47.151;21
+Darband;33.443;49.315;19
+#IR;Markazi
+Dāvūdābād;34.294;49.856;55
+#IR;Māzandarān
+Dārāb Kolā;36.561;53.252;53
+Āhī Dasht;36.524;53.069;41
+Daryā Kenār;36.698;52.592;22
+Dabudasht;36.480;52.451;18
+Āhū Dasht;36.501;52.151;16
+Dānyāl Peyghambar;36.680;51.186;12
+Dang Sarak;36.793;53.247;10
+Darzī Kolā;36.628;51.536;9
+Darzī Kolā;36.502;52.411;8
+Rūdbār Dasht;36.420;52.361;6
+Dalīr;36.326;51.093;6
+Mīān Dasteh;36.534;52.555;5
+#IR;North Khorasan
+Dasht;37.306;56.009;14
+#IR;Qazvin Province
+Dānesfahān;35.812;49.743;94
+Dākān;35.987;49.584;9
+#IR;Razavi Khorasan
+Dāghīān;37.141;58.224;10
+Dāvarzan;36.351;56.875;0
+#IR;Tehran
+Meshkīn Dasht;35.750;50.944;620
+Dāvūdābād;35.399;51.561;64
+#IR;West Azerbaijan
+Darībekeh;36.732;45.178;20
+Bāgh Daraq;38.626;45.047;7
+Chap Darreh;36.356;47.055;6
+#IS;Northeast
+Dalvík;65.970;-18.529;14
+#IT;Abruzzo
+Caprara d'Abruzzo;42.432;14.110;7
+Piane d'Archi-Quadroni;42.103;14.370;7
+Massa d'Albe-Corona;42.107;13.394;6
+Piano d'Accio;42.684;13.758;6
+Prata d'Ansidonia;42.278;13.608;3
+Civita d'Antino;41.886;13.472;2
+#IT;Aosta Valley
+Rhemes-Notre-Dame;45.570;7.119;1
+#IT;Apulia
+Monti d'Arena-Bosco Caggione;40.355;17.364;14
+Castelnuovo della Daunia;41.581;15.118;14
+Sant'Antonio d'Ascula;40.882;17.339;8
+#IT;Basilicate
+Villa d'Agri;40.354;15.828;36
+San Martino d'Agri;40.239;16.052;5
+#IT;Calabria
+Sant'Eufemia d'Aspromonte;38.263;15.857;36
+Marina di Davoli;38.664;16.548;35
+San Mango d'Aquino;39.060;16.192;14
+Dasà;38.565;16.195;13
+Davoli;38.649;16.488;10
+Santa Cristina d'Aspromonte;38.255;15.970;8
+Piano D'Agazio;38.915;16.755;8
+Serra d'Aiello;39.090;16.126;4
+#IT;Campania
+San Cipriano d'Aversa;40.999;14.132;134
+Ospedaletto d'Alpinolo;40.939;14.747;13
+Sant'Angelo d'Alife;41.361;14.261;9
+Casa Rocco d'Amato;40.680;14.832;7
+#IT;Emilia-Romagna
+Fiorenzuola d'Arda;44.924;9.913;132
+Castello d'Argile;44.678;11.297;38
+Lugagnano Val d'Arda;44.823;9.828;30
+San Damaso;44.601;10.974;28
+Castel d'Aiano;44.278;11.001;6
+#IT;Friuli Venezia Giulia
+San Daniele del Friuli;46.157;13.007;67
+Terzo d'Aquileia;45.800;13.342;27
+Villa D'Arco;46.000;12.666;8
+Rive d'Arcano;46.127;13.032;6
+#IT;Lazio
+Santi Cosma e Damiano;41.301;13.816;8
+Civitella d'Agliano;42.603;12.186;6
+Rocca d'Arce;41.587;13.585;2
+#IT;Liguria
+Villanova d'Albenga;44.047;8.143;22
+Santo Stefano d'Aveto;44.547;9.453;5
+Davagna;44.466;9.087;2
+Borghetto d'Arroscia;44.057;7.981;1
+#IT;Lombardy
+Darfo Boario Terme;45.892;10.189;149
+Cornate d'Adda;45.628;9.474;89
+Calusco d'Adda;45.688;9.471;82
+Vaprio d'Adda;45.576;9.524;79
+Rivolta d'Adda;45.470;9.513;72
+Spino d'Adda;45.401;9.487;66
+Fara Gera d'Adda;45.557;9.537;66
+Villa d'Almè;45.748;9.617;62
+Brignano Gera d'Adda;45.543;9.644;59
+Dairago;45.566;8.863;55
+San Paolo d'Argon;45.688;9.802;48
+Castiglione d'Adda;45.217;9.693;46
+Villa d'Adda;45.714;9.462;45
+Canonica d'Adda;45.576;9.542;41
+Castel d'Ario;45.188;10.974;39
+Paderno d'Adda;45.679;9.445;38
+Casirate d'Adda;45.495;9.569;35
+Daverio;45.778;8.773;30
+Pozzo d'Adda;45.573;9.503;28
+Misano di Gera d'Adda;45.469;9.621;28
+Arzago d'Adda;45.481;9.564;26
+Cervignano d'Adda;45.374;9.424;21
+Boffalora d'Adda;45.359;9.496;17
+Cavenago d'Adda;45.283;9.599;17
+San Martino Dall'Argine;45.097;10.518;16
+Castelnuovo Bocca d'Adda;45.111;9.864;14
+San Daniele Po;45.067;10.176;11
+Castello d'Agogna;45.235;8.687;11
+Porto d'Adda;45.662;9.476;11
+Cassino d'Alberi;45.392;9.391;10
+Torre d'Arese;45.243;9.317;9
+Dal Pozzo;45.631;9.055;7
+Villanova d'Ardenghi;45.170;9.041;7
+San Damiano al Colle;45.027;9.349;6
+Crotta d'Adda;45.159;9.857;5
+Dazio;46.161;9.601;4
+Ca' d'Andrea;45.120;10.277;2
+Cella Dati;45.095;10.221;2
+Darfo;45.878;10.181;0
+#IT;Molise
+Colle d'Anchise;41.510;14.519;5
+#IT;Piedmont
+Borgo San Dalmazzo;44.338;7.493;111
+San Damiano d'Asti;44.833;8.064;43
+Villanova d'Asti;44.943;7.937;38
+Santa Vittoria d'Alba;44.699;7.937;25
+Borgo d'Ale;45.350;8.052;23
+Villafranca d'Asti;44.915;8.027;23
+Isola d'Asti;44.833;8.180;20
+Monticello d'Alba;44.719;7.943;19
+Costigliole d'Asti;44.785;8.184;18
+Corneliano d'Alba;44.736;7.957;17
+Buttigliera d'Asti;45.022;7.951;17
+Vezza d'Alba;44.763;8.008;14
+Cavaglio D'Agogna;45.613;8.486;13
+Fontaneto D'Agogna;45.643;8.479;12
+Montechiaro d'Asti;45.007;8.113;12
+Piobesi d'Alba;44.734;7.979;11
+Monforte d'Alba;44.583;7.968;10
+Vaprio D'Agogna;45.603;8.554;9
+Baldichieri d'Asti;44.906;8.092;9
+Diano d'Alba;44.653;8.027;7
+Cisterna d'Asti;44.825;8.001;7
+Dagnente;45.782;8.535;5
+Baldissero d'Alba;44.762;7.909;5
+Revigliasco d'Asti;44.858;8.160;5
+Azzano d'Asti;44.873;8.267;3
+San Damiano Macra;44.488;7.256;3
+Rocca d'Arazzo;44.872;8.285;3
+Vigliano d'Asti;44.834;8.229;2
+Pino d'Asti;45.057;7.986;2
+Chiusano d'Asti;44.987;8.119;2
+Serralunga d'Alba;44.610;7.999;2
+Cerreto d'Asti;45.052;8.035;2
+Montechiaro d'Acqui;44.594;8.379;0
+#IT;Sardinia
+San Nicolò d'Arcidano;39.684;8.644;26
+Trinità d'Agultu e Vignola;40.984;8.916;20
+Trinità d'Agultu;40.986;8.914;13
+#IT;Sicily
+San Marco d'Alunzio;38.073;14.701;18
+Cava d'Aliga;36.730;14.690;17
+Motta d'Affermo;37.981;14.303;6
+Forza d'Agrò;37.915;15.334;5
+#IT;The Marches
+Morro d'Alba;43.600;13.213;16
+#IT;Trentino-Alto Adige
+Lodrone-Darzo;45.830;10.536;17
+Daiano;46.302;11.449;7
+Daone;45.947;10.621;6
+Dambel;46.405;11.093;4
+#IT;Tuscany
+Monteroni d'Arbia;43.230;11.422;49
+Incisa in Val d'Arno;43.655;11.449;46
+Taverne D'Arbia;43.295;11.395;24
+Isola D'Arbia;43.259;11.379;11
+San Giovanni d'Asso;43.153;11.589;3
+#IT;Umbria
+Ponte d'Assi;43.310;12.576;6
+#IT;Veneto
+Ca' di David;45.381;10.998;89
+Quarto d'Altino;45.579;12.373;59
+Fiesso d'Artico;45.421;12.029;58
+Cortina d'Ampezzo;46.537;12.139;54
+Monteforte d'Alpone;45.420;11.284;52
+Albaredo d'Adige;45.319;11.278;28
+Velo d'Astico;45.788;11.368;24
+Farra d'Alpago;46.121;12.359;19
+Puos d'Alpago;46.142;12.362;15
+Villa d'Asolo;45.772;11.900;14
+Santa Margherita d'Adige;45.212;11.558;14
+Piacenza d'Adige;45.127;11.543;10
+Villa d'Adige;45.109;11.436;8
+Canale d'Agordo;46.357;11.914;7
+Danta;46.567;12.521;5
+Sant'Anna d'Alfaedo;45.627;10.952;4
+Pieve d'Alpago;46.167;12.353;3
+#JM;Saint Thomas Parish
+Dalvey;17.912;-76.249;30
+#JM;Westmoreland
+Darliston;18.237;-77.976;21
+#JO;Balqa
+Dayr ‘Allā;32.196;35.622;0
+#JO;Irbid
+Dayr Yūsuf;32.487;35.796;62
+Dayr Abū Sa‘īd;32.498;35.687;0
+#JO;Mafraq
+Dayr al Kahf;32.275;36.839;0
+#JP;Fukuoka
+Daigyōji;33.598;130.851;50
+#JP;Fukushima
+Dake-onsen;37.606;140.355;88
+#JP;Osaka
+Daitōchō;34.715;135.620;12
+#JP;Tokyo
+Daiba;35.628;139.773;55
+Daikan’yamachō;35.651;139.705;21
+#KE;Garissa County
+Dadaab;0.052;40.309;115
+#KG;Osh Region
+Daroot-Korgon;39.553;72.205;64
+#KH;Banteay Meanchey
+Yeang Dangkum;13.755;102.756;78
+#KH;Battambang
+Ampil Pram Daeum;13.260;102.770;128
+Bat Dambang;13.263;103.090;0
+#KH;Kampong Speu Province
+Dak Por;11.450;104.189;27
+#KH;Kampong Thom
+Damrei Choan Khla;12.693;104.899;70
+Damrei Slab;12.902;104.693;32
+#KH;Kampot
+Damnak Sokram;10.742;104.451;38
+Daeum Doung;10.703;104.649;26
+#KH;Kandal
+Leuk Daek;11.175;105.229;0
+#KH;Kep
+Damnak Chang’aeur;10.530;104.369;0
+#KH;Kratie
+Damrei Phong;12.169;106.080;91
+Kampong Damrei;12.114;106.077;67
+#KH;Mondolkiri
+Dak Dam;12.421;107.309;12
+#KH;Phnom Penh
+Dangkao;11.562;104.856;0
+#KH;Preah Vihear
+Dang Phlet;13.903;105.456;12
+#KH;Siem Reap
+Damnak Khchas;13.496;103.410;64
+#KM;Anjouan
+Daji;-12.326;44.489;27
+Dar Salam;-12.251;44.388;11
+#KR;Gyeongsangnam-do
+Daehap;35.614;128.472;0
+#KR;Jeollabuk-do
+Daesan;35.342;126.603;0
+#KR;Jeollanam-do
+Daema;35.302;126.577;0
+#LA;Savannakhet Province
+Ban Dansavan;16.625;106.578;19
+#LA;Vientiane
+Ban Dansavan;18.441;102.560;12
+#LA;Xékong
+Dak Cheung;15.467;107.267;36
+Dark Man;15.449;107.366;5
+#LB;North Lebanon
+Sîr ed Danniyé;34.385;36.031;0
+#LT;Alytus
+Daugai;54.367;24.333;13
+#LT;Kaunas
+Dainava (Kaunas);54.915;23.968;700
+#LU;Remich
+Dalheim;49.541;6.260;14
+#LV;Krāslava Municipality
+Dagda;56.095;27.537;18
+#LV;Riga
+Dārzciems;56.946;24.175;176
+Daugavgrīva;57.043;24.036;100
+#LY;Banghazi
+Daryānah;32.348;20.309;76
+#LY;Nalut
+Daraj;30.165;10.458;61
+#MA;Beni Mellal-Khenifra
+Dar Ould Zidouh;32.312;-6.905;125
+#MA;Drâa-Tafilalet
+Boumalne Dades;31.380;-5.988;135
+#MA;Fes-Meknes
+Oulad Daoud;34.404;-4.693;0
+#MA;Oriental
+Dar Kebdani;35.122;-3.331;39
+#MA;Souss-Massa
+Dakhla;30.411;-9.553;556
+#MA;Tanger-Tetouan-Al Hoceima
+Dar Chaoui;35.538;-5.717;14
+#MD;Hînceşti
+Dancu;46.758;28.207;100
+#ME;Danilovgrad
+Danilovgrad;42.554;19.146;52
+#MM;Chin State
+Darling;22.110;93.201;6
+#MM;Yangon
+Da Nyin Kone;16.933;96.093;227
+Dar Pein South;17.030;96.366;114
+Dar Pein North;17.037;96.366;39
+Ta Gun Daing;16.745;95.880;31
+Day Da Naw;16.472;96.048;25
+Da Yei Lu;16.438;96.194;19
+Da Noke San Pya;16.618;96.217;19
+Daunt Gyi;17.001;95.884;18
+Hnget Gyi Daung;16.399;96.192;12
+Da La Ban;16.944;96.360;10
+#MN;Bulgan
+Dashinchilling;47.850;104.050;23
+Darhan;48.255;103.881;0
+#MN;East Aimak
+Dashbalbar;49.546;114.403;0
+#MN;Govi-Altai Province
+Sangiyn Dalay;45.133;97.750;0
+Darvi;46.450;94.117;0
+#MN;Hentiy
+Darhan;46.617;109.417;0
+#MN;Hovd
+Darvi;46.937;93.617;0
+#MN;Middle Govĭ
+Sangiyn Dalay;46.008;104.942;0
+#MN;Ömnögovĭ
+Sangiyn Dalay;42.842;105.138;0
+Dalay;43.468;103.513;0
+#MN;Övörhangay
+Sangiyn Dalay;46.650;103.317;0
+#MR;Brakna
+Dar el Barka;16.683;-14.700;124
+#MU;Moka
+Dagotière;-20.245;57.562;75
+#MU;Pamplemousses
+Notre Dame;-20.143;57.560;40
+#MX;Chiapas
+Damasco;17.162;-91.601;24
+#MX;Durango
+Damián Carmona;23.941;-104.132;6
+#MX;Guanajuato
+San Damián;20.939;-100.957;5
+#MX;Hidalgo
+El Daxtha;20.280;-98.979;23
+Dajiedhi;20.312;-98.940;20
+Dantzibojay;20.437;-99.587;10
+El Damo;20.328;-98.221;9
+San Andrés Daboxtha;20.525;-99.064;9
+Danghu;20.506;-99.348;8
+El Dadhó;20.407;-99.235;7
+Durango Daboxtha;20.544;-99.068;6
+Barrio el Dajie;20.124;-98.936;5
+Santa Teresa Daboxtha;20.560;-99.068;5
+#MX;Michoacán
+David Franco Reyes;19.756;-101.725;5
+#MX;México
+San Juan Daxthi;20.098;-99.526;11
+Dangú;19.517;-99.400;7
+#MX;Puebla
+Guadalupito las Dalias;19.416;-98.526;8
+#MX;San Luis Potosí
+Damian Carmona;22.097;-99.292;21
+#MX;Sinaloa
+Dautillos;24.722;-107.975;21
+#MX;Tlaxcala
+San Damián Texoloc;19.278;-98.285;50
+#MX;Zacatecas
+Daniel Camarena;21.347;-102.894;8
+#MY;Kelantan
+Dabong;5.377;102.010;31
+#MY;Kuala Lumpur
+Kampong Datuk Keramat;3.167;101.733;131
+Mutiara Damansara;3.157;101.608;100
+Bukit Damansara;3.150;101.655;52
+#MY;Pahang
+FELDA Bukit Damar;3.540;102.119;19
+#MY;Perak
+Bagan Datuk;3.990;100.782;137
+Bagan Datoh;3.983;100.783;90
+#MY;Sarawak
+Data Kakus;2.655;113.622;34
+#MY;Selangor
+Kampung Labohan Dagang;2.802;101.620;30
+#NE;Zinder Region
+Damagaram Takèr;14.138;9.484;46
+#NG;Bauchi
+Dass;10.001;9.516;74
+Dambam;11.679;10.708;0
+#NG;Borno State
+Damasak;13.105;12.509;139
+#NG;Gombe State
+Dadiya;9.619;11.441;72
+#NG;Kano State
+Dambatta;12.435;8.515;89
+Dan Gora;11.535;8.152;79
+Dawakin Tofa;12.105;8.330;0
+Dawakin Kudu;11.837;8.597;0
+#NG;Katsina State
+Danja;11.377;7.561;97
+Dankama;13.298;7.795;65
+Dan Musa;12.262;7.334;0
+Dandume;11.459;7.126;0
+#NG;Kebbi
+Dakingari;11.648;4.062;126
+Dabai;11.477;5.206;60
+#NG;Sokoto
+Dange;12.853;5.346;124
+#NG;Yobe State
+Dapchi;12.495;11.500;141
+Dankalwa;11.744;12.185;57
+Damagum;11.678;11.335;0
+#NG;Zamfara State
+Dan Sadau;11.296;6.495;76
+#NI;Matagalpa Department
+Ciudad Darío;12.731;-86.124;133
+La Dalia;13.137;-85.737;0
+#NL;Drenthe
+Dalen;52.699;6.756;33
+Darp;52.775;6.204;6
+Dalerpeel;52.680;6.660;6
+#NL;Friesland
+Damwâld;53.290;5.998;57
+#NL;North Holland
+Dapperbuurt;52.362;4.928;98
+#NL;Overijssel
+Daarle;52.434;6.537;9
+#NL;South Holland
+Dalem;51.828;5.010;9
+#NL;Zeeland
+Dauwendaele;51.493;3.626;62
+#NO;Innlandet
+Dale;61.775;9.495;8
+#NO;Rogaland
+Hauge i Dalane;58.344;6.281;21
+#NO;Telemark
+Dalen;59.445;8.005;5
+#NO;Vestland
+Dale;60.586;5.819;12
+Dale;61.364;5.400;12
+#NP;Gandaki Pradesh
+Bhattarai Danda;27.883;83.933;55
+#NZ;Auckland
+Dairy Flat;-36.667;174.650;51
+#NZ;Canterbury
+Darfield;-43.483;172.117;34
+Dallington;-43.508;172.670;26
+#NZ;Manawatu-Wanganui
+Dannevirke;-40.205;176.101;56
+#NZ;Northland
+Dargaville;-35.933;173.883;52
+#NZ;Wellington Region
+Days Bay;-41.281;174.907;22
+#OM;Musandam Governorate
+Mīnā’ Dabā;25.651;56.265;99
+#PA;Darién
+Villa Darién;8.545;-78.008;5
+#PE;Amazonas
+Daguas;-6.227;-77.741;0
+#PE;Lima region
+San Damián;-12.017;-76.392;8
+#PH;Autonomous Region in Muslim Mindanao
+Dalican;6.967;124.400;139
+Dalumangcob;7.217;124.300;94
+Datu Piang;7.028;124.502;82
+Dado;7.050;124.460;52
+Parian Dakula;5.557;120.772;40
+Datu Paglas;6.767;124.850;39
+Damatulan;7.039;124.483;33
+Damabalas;7.016;124.514;32
+Luuk Datan;4.812;119.845;26
+Dadus;7.058;124.322;23
+#PH;Bicol Region
+Daraga;13.148;123.712;67
+Dalupaon;13.552;122.946;39
+Daguit;14.190;122.727;34
+Dangcalan;12.917;123.584;22
+Dapdap;12.216;123.766;21
+#PH;Cagayan Valley
+Dassun;17.745;121.711;60
+Dalaoig;17.949;121.715;25
+Daragutan;17.000;122.033;23
+Dagupan;17.700;121.504;23
+#PH;Calabarzon
+Dayap;14.180;121.333;51
+Daraitan;14.603;121.432;37
+Dagatan;14.002;121.377;29
+Dagatan;13.739;121.199;26
+Dayapan;13.937;120.916;24
+#PH;Caraga
+Dapa;9.756;126.052;88
+#PH;Central Luzon
+Dampol;14.901;120.822;28
+#PH;Central Visayas
+Dalaguete;9.761;123.535;81
+Danao;9.633;124.200;34
+Dauin;9.191;123.265;33
+Damolog;10.773;124.006;29
+Dagohoy;9.900;124.283;27
+Datagon;9.446;123.089;26
+Dauis;9.625;123.866;26
+Dapitan;10.262;123.950;22
+Danao;9.945;124.223;0
+#PH;Cordillera
+Dalupirip;16.326;120.724;26
+Dangdangla;17.599;120.632;22
+Dalipey;16.800;120.717;21
+Daguioman;17.451;120.915;20
+Damag;17.007;121.314;11
+Danglas;17.701;120.656;0
+#PH;Davao Region
+Davan;6.915;126.153;40
+Dacudao;7.215;125.471;37
+#PH;Eastern Visayas
+Dagami;11.061;124.903;44
+Daram;11.634;124.795;31
+Dao;12.100;125.437;24
+Dapdap;12.062;125.488;22
+#PH;Ilocos
+Dasol;15.990;119.883;39
+Davila;18.473;120.576;35
+Darapidap;17.200;120.418;27
+Damortis;16.241;120.406;23
+Dagup;16.637;120.446;21
+#PH;Mimaropa
+Dapawan;12.407;122.028;29
+Daykitin;13.271;121.911;27
+#PH;Northern Mindanao
+Dalipuga;8.316;124.255;142
+Damilag;8.355;124.812;110
+Damulog;7.484;124.943;88
+Dagumba-an;8.153;124.591;66
+Dalwangan;8.201;125.041;49
+Dancagan;7.609;125.004;49
+Dalirig;8.377;124.901;37
+Sapang Dalaga;8.540;123.562;27
+Dalorong;7.586;125.133;26
+#PH;Soccsksargen
+Dahay;6.391;124.715;76
+Dansuli;6.641;124.583;46
+Daguma;6.603;124.570;38
+Daliao;5.861;124.953;23
+Damawato;6.700;124.783;23
+#PH;Western Visayas
+Dao;11.394;122.686;107
+Dancalan;9.982;122.739;99
+Viejo Daan Banua;10.904;123.060;40
+Dapdapan;11.494;122.631;30
+Damayan;11.494;122.553;23
+Daliciasao;9.986;122.762;23
+Da-an Sur;11.261;122.420;21
+#PH;Zamboanga Peninsula
+Dalangin;7.851;122.578;31
+Danlugan;7.892;123.371;27
+Dawa-Dawa;7.468;122.837;23
+#PK;Balochistan
+Dalbandin;28.888;64.406;146
+#PK;Gilgit-Baltistan
+Dambudas;35.598;75.225;0
+#PK;Khyber Pakhtunkhwa
+Datta Khel;32.908;69.745;10
+Daggar;34.511;72.484;0
+Dasu;35.292;73.291;0
+#PK;Punjab
+Daska;32.324;74.350;1269
+Daira Din Panah;30.571;70.937;149
+Daultala;33.193;73.141;118
+Dandot RS;32.642;72.975;20
+Dajjal wala;30.779;70.885;10
+#PK;Sindh
+Daulatpur;26.502;67.971;146
+Daromehar;24.794;68.180;109
+Darya Khan Marri;26.678;68.287;90
+#PL;Greater Poland
+Damasławek;52.840;17.501;25
+Dąbie;52.087;18.823;20
+Daszewice;52.300;16.957;14
+#PL;Kujawsko-Pomorskie
+Dąbrowa Chełmińska;53.175;18.305;14
+Dąbrowa;52.747;17.943;11
+Dąbrowa Biskupia;52.779;18.543;10
+#PL;Lesser Poland
+Dąbrowa Tarnowska;50.175;20.986;113
+Dąbrowa;50.006;20.254;10
+Damienice;49.992;20.397;8
+#PL;Lower Silesia
+Dąbie;51.106;17.081;12
+#PL;Lubusz
+Dąbie;52.011;15.152;4
+#PL;Mazovia
+Dąbrówka;52.484;21.298;5
+#PL;Opole Voivodeship
+Dalachów;51.077;18.578;13
+Dąbrowa;50.684;17.750;11
+#PL;Podlasie
+Dąbrowa Białostocka;53.654;23.348;60
+Jabłoń Dąbrowa;52.910;22.697;47
+#PL;Pomerania
+Damnica;54.500;17.272;12
+Czarna Dąbrówka;54.356;17.565;11
+#PL;Silesia
+Dąbrowa Zielona;50.844;19.557;9
+Dąbrowno;50.672;19.541;5
+#PL;Warmia-Masuria
+Dąbrówno;53.434;20.035;14
+#PL;West Pomerania
+Darłowo;54.421;16.411;133
+Dąbie;53.400;14.676;133
+Darłówko;54.435;16.377;16
+Stara Dąbrowa;53.422;15.144;6
+Dargomyśl;52.707;14.647;6
+#PL;Łódź Voivodeship
+Dąbrowice;52.311;19.084;13
+Daszyna;52.155;19.182;6
+Dalików;51.885;19.119;4
+#PL;Świętokrzyskie
+Daleszyce;50.802;20.808;29
+#PR;Naguabo
+Daguao;18.226;-65.683;15
+#PS;West Bank
+Ad Dawḩah;31.699;35.180;96
+Dayr al Ghuşūn;32.352;35.077;92
+Dayr Dibwān;31.911;35.267;67
+Dayr Sāmit;31.521;34.974;61
+Dayr Abū Ḑa‘īf;32.456;35.362;55
+Dayr Jarīr;31.966;35.293;42
+Dayr Istiyā;32.131;35.140;37
+Dayr Ballūţ;32.066;35.025;36
+Bayt Dajan;32.193;35.371;35
+Dayr Abū Mash‘al;31.999;35.068;35
+Dayr Sharaf;32.253;35.189;27
+Neve Daniel;31.677;35.144;23
+Dayr al Ḩaţab;32.217;35.321;22
+Dayr as Sūdān;32.032;35.148;21
+Dayr Ibzī‘;31.917;35.121;20
+Dayr Qiddīs;31.949;35.044;19
+Dayr al ‘Asal al Fawqā;31.468;34.938;19
+Dayr Ghazālah;32.496;35.351;9
+Dayr Niz̧ām;32.003;35.114;9
+Umm ad Daraj;31.445;35.201;8
+Ad Dayrāt;31.444;35.164;8
+Khashm ad Daraj;31.416;35.239;6
+Dayr al ‘Asal at Taḩtā;31.473;34.945;5
+#PT;Viana do Castelo
+Darque;41.682;-8.803;81
+#PT;Viseu
+Castro Daire;40.898;-7.934;47
+#PY;Itapúa
+San Cosme y Damián;-27.319;-56.332;22
+#QA;Baladiyat ad Dawhah
+Ad Dawḩah al Jadīdah;25.277;51.533;150
+#RO;Alba County
+Daia Română;46.017;23.667;31
+Dăroaia;46.305;23.051;6
+#RO;Arges
+Dărmăneşti;45.017;24.900;37
+Valea Danului;45.183;24.650;31
+Davideşti;45.017;25.033;28
+Dâmbovicioara;45.450;25.233;10
+#RO;Bacău County
+Dărmăneşti;46.367;26.483;143
+Dămoc;46.467;26.867;35
+Dămieneşti;46.733;26.983;19
+#RO;Bihor County
+Damiș;46.868;22.553;9
+#RO;Botoșani County
+Darabani;48.183;26.583;119
+Dângeni;47.850;26.967;31
+Dămideni;47.696;27.254;5
+#RO;Brașov County
+Dălghiu;45.571;25.911;9
+Dăișoara;45.972;25.168;7
+Dacia;46.009;25.153;7
+#RO;Buzău County
+Dâmbroca;45.123;26.956;12
+Dăscălești;45.406;27.250;11
+Mucești-Dănulești;45.522;26.929;6
+#RO;Caraș-Severin County
+Constantin Daicoviciu;45.550;22.150;29
+Dalboșeț;44.864;21.959;11
+#RO;Cluj County
+Dăbâca;46.983;23.667;18
+#RO;Constanța County
+Valea Dacilor;44.195;28.318;12
+Darabani;43.787;28.297;7
+#RO;Covasna County
+Dalnic;45.922;25.987;10
+#RO;Călărași County
+Dâlga-Gară;44.433;27.050;14
+Dâlga;44.442;27.073;7
+#RO;Dolj
+Dăbuleni;43.800;24.083;136
+Dăneţi;43.983;24.050;71
+#RO;Dâmbovița County
+Dărmăneşti;44.917;25.783;79
+Văleni-Dâmbovița;45.167;25.183;24
+Dârza;44.602;25.950;19
+Dâmbovicioara;44.676;25.554;13
+#RO;Giurgiu County
+Daia;44.000;25.983;31
+Dărăști-Vlașca;44.294;26.011;24
+#RO;Gorj County
+Dăneşti;44.967;23.333;39
+Dănciuleşti;44.733;23.750;28
+#RO;Harghita County
+Dăneşti;46.517;25.750;45
+Dârjiu;46.200;25.200;12
+#RO;Iași County
+Dancu;47.154;27.666;69
+Dagâţa;46.933;27.183;0
+#RO;Ilfov
+Dărăşti-Ilfov;44.309;26.018;30
+Dascălu;44.600;26.233;26
+Dârvari;44.421;25.880;17
+#RO;Maramureş
+Dămăcușeni;47.457;23.909;10
+Dănești;47.620;23.733;6
+#RO;Mehedinți County
+Dârvari;44.200;23.050;30
+Dănceu;44.364;22.721;14
+#RO;Mureș County
+Daneş;46.217;24.700;48
+Dâmbău;46.320;24.234;12
+Dâmbu;46.743;24.269;6
+Daia;46.147;24.903;6
+#RO;Neamț County
+Dămuc;46.800;25.900;31
+Davideni;47.126;26.600;10
+#RO;Olt
+Dăneasa;44.150;24.567;38
+#RO;Prahova
+Dâmbu;45.045;25.889;14
+Dârvari;44.917;26.159;6
+#RO;Satu Mare County
+Dara;47.816;22.752;12
+#RO;Sibiu County
+Dârlos;46.183;24.400;32
+Daia;45.801;24.285;8
+#RO;Suceava
+Dărmăneşti;47.733;26.150;58
+Dănila;47.752;26.102;8
+#RO;Timiș County
+Darova Nouă;45.633;21.767;30
+Darova;45.642;21.773;14
+#RO;Tulcea County
+Dăeni;44.833;28.117;25
+#RO;Vaslui County
+Dăneşti;46.850;27.667;24
+Valea lui Darie;46.449;27.943;7
+#RO;Vrancea
+Dălhăuți;45.692;27.049;7
+#RO;Vâlcea County
+Dăeşti;44.968;24.114;28
+Dealu Dănicei;44.900;24.433;25
+Dăești;45.201;24.387;9
+#RU;Ingushetiya Republic
+Dalakovo;43.238;44.590;100
+#RU;Kirov Oblast
+Darovskoy;58.770;47.958;73
+#RU;Kurgan Oblast
+Dalmatovo;56.260;62.935;145
+#RU;Moscow
+Davydkovo;55.718;37.473;300
+#RU;Moscow Oblast
+Davydovo;55.609;38.861;106
+Petrovo-Dal’neye;55.747;37.173;28
+Zagorskie Dali;56.391;37.992;19
+Vishnyakovskiye Dachi;55.765;38.133;18
+Danki;54.918;37.570;11
+#RU;Nizhny Novgorod Oblast
+Dal’neye Konstantinovo;55.808;44.089;45
+#RU;North Ossetia–Alania
+Dachnoye;43.085;44.736;46
+#RU;St. Petersburg
+Dachnoye;59.842;30.256;728
+#RU;Volgograd Oblast
+Danilovka;50.358;44.115;60
+#RU;Voronezh Oblast
+Davydovka;51.158;39.429;58
+#RU;Zabaykalskiy (Transbaikal) Kray
+Darasun;51.659;113.974;78
+Vershino-Darasunskiy;52.366;115.530;65
+Dauriya;49.926;116.845;41
+Kurort-Darasun;51.202;113.714;33
+Davenda;53.554;119.318;10
+#SA;Jazan Region
+Ad Darb;17.723;42.253;54
+#SD;Northern State
+Ad Dabbah;18.050;30.950;116
+#SD;Southern Darfur
+Umm Dafog;10.463;23.317;67
+#SE;Skåne
+Dalby;55.667;13.350;63
+#SE;Stockholm
+Dalarö;59.133;18.406;18
+#SE;Västra Götaland
+Dalsjöfors;57.717;13.083;36
+Dals Långed;58.926;12.309;14
+Dals Rostock;58.717;12.350;9
+Dalstorp;57.604;13.523;7
+Dalum;57.899;13.465;7
+#SG;
+Dairy Farm;1.366;103.774;79
+#SK;Banská Bystrica Region
+Slovenské Ďarmoty;48.091;19.296;5
+#SK;Košice Region
+Danišovce;48.950;20.620;5
+#SL;Eastern Province
+Daru;7.990;-10.842;60
+#SN;Kolda
+Dabo;12.883;-14.483;61
+#SY;Aleppo
+Tall aḑ Ḑamān;35.808;37.254;0
+Dārat ‘Izzah;36.282;36.852;0
+#SY;Idlib
+Darkūsh;35.992;36.394;0
+#SY;Latakia
+Ad Dālīyah;35.236;36.144;0
+#SY;Rif-dimashq
+Dayr al ‘Aşāfīr;33.466;36.420;62
+Dayr Mākir;33.233;36.028;32
+Dayr ‘Aţīyah;34.095;36.768;0
+#SZ;Hhohho Region
+Darkton;-26.233;31.033;13
+#TG;Plateaux
+Danyi-Apéyémé;7.204;0.696;58
+#TH;Buriram
+Non Din Daeng;14.314;102.748;0
+#TH;Chaiyaphum
+Nong Bua Daeng;16.080;101.802;0
+#TH;Chiang Rai
+Pa Daet;19.505;99.992;136
+#TH;Kanchanaburi
+Dan Makham Tia;13.853;99.410;0
+#TH;Loei
+Dan Sai;17.280;101.147;0
+#TH;Nakhon Ratchasima
+Non Daeng;15.411;102.540;0
+#TH;Pattani
+Thung Yang Daeng;6.618;101.427;0
+#TH;Rayong
+Pluak Daeng;12.972;101.215;0
+#TH;Saraburi
+Wihan Daeng;14.342;100.994;0
+#TH;Suphan Buri
+Dan Chang;14.842;99.698;0
+#TH;Ubon Ratchathani
+Don Mot Daeng;15.379;105.028;0
+#TJ;Republican Subordination
+Darband;38.868;69.966;11
+#TL;Dili Municipality
+Dare;-8.593;125.571;41
+#TM;Balkan
+Daýna;38.192;57.007;12
+#TM;Lebap
+Darganata;40.482;62.159;138
+#TN;Kairouan
+Dar Haj Ahmed Ben Ameur;35.666;9.967;29
+#TN;Kasserine Governorate
+Dar Ouled Khalifa;35.350;8.617;77
+#TN;Monastir Governorate
+Dar Ali Ben Hassene;35.500;10.700;51
+#TR;Adana
+Dağdibi;37.645;35.006;6
+#TR;Adıyaman Province
+Damlacık;37.914;38.654;5
+#TR;Afyonkarahisar Province
+Dazkırı;37.919;29.861;64
+Dadak;38.597;30.455;6
+Davulga;38.979;31.371;6
+Davulga;38.578;29.889;5
+#TR;Antalya
+Dağ;37.193;30.504;0
+#TR;Ardahan
+Damal;41.341;42.837;29
+Dağcı;40.900;42.904;5
+#TR;Artvin
+Damar;41.252;41.575;13
+#TR;Aydın
+Dallıca;37.907;28.283;30
+Dalama;37.790;28.066;18
+Dağyeni;37.977;27.549;9
+#TR;Ağrı
+Süphan Dağı;39.212;42.844;21
+Davutköy;39.467;43.680;7
+Yukarı Dalören;39.424;43.613;7
+Dalbahçe;39.668;43.845;7
+#TR;Balıkesir
+Danişment;39.869;27.633;0
+Darıca;40.021;27.864;0
+#TR;Bartın
+Dallıca;41.662;32.330;5
+#TR;Batman
+Danalı;37.882;41.257;6
+#TR;Canakkale
+Danişment;40.238;27.101;5
+#TR;Diyarbakır Province
+Dağarası;38.220;39.606;5
+#TR;Düzce
+Dadalı;41.054;31.202;6
+#TR;Erzurum
+Dadaşköy;39.945;41.255;0
+#TR;Hakkâri
+Dağlıca;37.367;44.085;0
+#TR;Hatay
+Büyük Dalyan;36.288;36.209;19
+#TR;Kastamonu
+Daday;41.479;33.467;52
+#TR;Kocaeli
+Darıca;40.780;29.395;0
+#TR;Kütahya
+Dağardı;39.431;28.996;0
+#TR;Mardin
+Dallıağaç;37.298;41.060;5
+#TR;Mersin
+Dağlı;36.710;34.262;8
+Darıpınarı;37.144;34.723;7
+#TR;Muğla
+Datça;36.738;27.684;101
+Dalyan;36.834;28.645;50
+#TR;Muş
+Dagarası;38.932;41.307;6
+#TR;Niğde Province
+Darboğaz;37.474;34.559;15
+#TR;Sivas
+Danişment;39.172;38.199;0
+#TR;Tekirdağ
+Dambaslar;41.224;27.248;0
+#TR;Trabzon
+Dağbaşı;40.728;39.912;0
+#TR;Tunceli
+Darıkent;38.963;39.808;3
+Dallıbahçe;39.133;39.879;0
+Dağyolu;39.538;39.908;0
+#TR;İzmir Province
+Dağkızılca;38.311;27.391;0
+#TR;Şanlıurfa
+Damlacık;36.915;40.102;8
+Damlasu;36.784;39.434;5
+Dağbaşı;37.898;39.334;0
+#TR;Şırnak
+Dağlıca;37.432;42.776;13
+Dağdibi;37.394;43.102;9
+#UA;Chernivtsi
+Davydivka;48.138;25.547;33
+Davydivtsi;48.488;25.708;11
+Dankivtsi;48.428;26.511;10
+#UA;Crimea
+Dachne;44.884;34.983;26
+Dalekoye;45.660;33.081;8
+#UA;Dnipropetrovsk
+Damanskyi;48.145;33.590;207
+Nova Dacha;48.557;36.216;13
+#UA;Donetsk
+Davydovske;47.661;37.166;12
+#UA;Kharkiv
+Mala Danylivka;50.062;36.168;72
+Velyka Danylivka;50.045;36.334;50
+#UA;Kherson
+Davydiv Brid;47.239;33.191;12
+Darivka;46.750;32.790;0
+#UA;Kirovohrad
+Danylova Balka;48.257;30.251;10
+#UA;Kyiv City
+Darnytsya;50.416;30.695;3434
+Darnytskyi Masyv;50.443;30.628;689
+Nova Darnytsya;50.424;30.656;457
+Karavayevi Dachi;50.430;30.437;356
+Stara Darnytsya;50.433;30.633;259
+Darnytsya Car Repair Plant Microdistrict;50.450;30.676;176
+#UA;Kyiv Oblast
+Danylivka;50.251;30.220;36
+#UA;Lviv
+Davydiv;49.747;24.139;52
+Dashava;49.265;24.017;24
+#UA;Odesa
+Dachne;46.582;30.547;85
+Velykyi Dalnyk;46.472;30.563;77
+Dalnyk;46.226;30.530;12
+#UA;Poltava
+Davydivka;50.364;32.396;8
+#UA;Vinnytsia
+Dashiv;49.004;29.440;39
+#UA;Zakarpattia
+Nove Davydkovo;48.441;22.623;39
+Danylovo;48.147;23.456;19
+Stare Davydkovo;48.456;22.634;8
+#UA;Zaporizhzhia
+Davydivka;46.515;35.141;10
+Danylo-Ivanivka;46.753;35.280;7
+#US;Alabama
+Danville;34.415;-87.088;62
+Daleville;31.310;-85.713;51
+Dadeville;32.831;-85.764;32
+Dauphin Island;30.255;-88.110;13
+#US;Arizona
+Saint David;31.904;-110.214;17
+#US;Arkansas
+Dardanelle;35.223;-93.158;47
+Danville;35.054;-93.394;24
+#US;California
+Day Valley;37.036;-121.862;34
+#US;Colorado
+Dacono;40.085;-104.939;48
+#US;Connecticut
+Danielson;41.803;-71.886;40
+North Grosvenor Dale;41.986;-71.899;15
+#US;Delaware
+Dagsboro;38.549;-75.246;9
+#US;Florida
+South Daytona;29.166;-81.004;126
+Dade City;28.365;-82.196;70
+Daytona Beach Shores;29.176;-80.983;44
+Davenport;28.161;-81.602;35
+Dade City North;28.383;-82.194;31
+Hill 'n Dale;28.520;-82.299;19
+#US;Georgia
+Dallas;33.924;-84.841;129
+Dahlonega;34.533;-83.985;64
+Dacula;33.989;-83.898;53
+Dawson;31.774;-84.448;44
+Dawsonville;34.421;-84.119;25
+Davisboro;32.979;-82.608;20
+Darien;31.370;-81.434;19
+Dasher;30.747;-83.221;10
+Danielsville;34.124;-83.221;6
+#US;Idaho
+Dalton Gardens;47.730;-116.770;24
+#US;Illinois
+Wood Dale;41.963;-87.979;139
+Davis Junction;42.102;-89.093;23
+Danvers;40.529;-89.177;11
+Dallas City;40.636;-91.167;9
+Dalzell;41.358;-89.176;7
+Davis;42.423;-89.414;6
+Saint David;40.493;-90.049;6
+Danforth;40.820;-87.978;6
+Dayton;41.385;-88.794;5
+Dalton City;39.712;-88.805;5
+Dahlgren;38.198;-88.684;5
+#US;Indiana
+Danville;39.761;-86.526;96
+Notre Dame;41.700;-86.238;60
+Daleville;40.121;-85.558;16
+Dayton;40.374;-86.769;16
+Dale;40.017;-86.400;15
+Dale;38.169;-86.990;15
+Darmstadt;38.099;-87.579;15
+Lake Dalecarlia;41.331;-87.395;14
+Darlington;40.110;-86.772;8
+Dana;39.808;-87.495;6
+#US;Iowa
+Dallas Center;41.684;-93.961;18
+Melcher-Dallas;41.225;-93.241;13
+Danville;40.864;-91.315;9
+Dakota City;42.722;-94.197;8
+Dayton;42.261;-94.069;8
+#US;Kentucky
+Dayton;39.113;-84.473;54
+Dawson Springs;37.167;-87.693;27
+#US;Maine
+Dayton;43.550;-70.576;18
+Damariscotta;44.033;-69.519;11
+Danforth;45.660;-67.868;7
+#US;Maryland
+Glenn Dale;38.993;-76.808;135
+Davidsonville;38.923;-76.628;80
+Darnestown;39.103;-77.291;68
+Loyola/Notre Dame;39.349;-76.621;30
+Darley Park;39.315;-76.594;9
+#US;Massachusetts
+Dalton;42.474;-73.166;70
+West Somerville/Davis Square;42.396;-71.123;64
+#US;Michigan
+Davison;43.035;-83.518;50
+Dansville;42.556;-84.303;6
+#US;Minnesota
+Dayton;45.244;-93.515;51
+Dawson;44.933;-96.054;14
+Dassel;45.082;-94.307;14
+#US;Missouri
+Dardenne Prairie;38.770;-90.729;129
+#US;Montana
+Darby;46.023;-114.178;7
+#US;Nebraska
+David City;41.253;-97.130;28
+Dakota City;42.416;-96.418;19
+#US;Nevada
+Dayton;39.237;-119.593;90
+#US;New Hampshire
+Danville;42.913;-71.124;45
+Danbury;43.526;-71.862;11
+Dalton;44.416;-71.695;10
+#US;New Jersey
+Dayton;40.373;-74.510;71
+#US;New York
+Dansville;42.561;-77.696;46
+Dannemora;44.721;-73.724;36
+Davis Park;40.684;-73.005;7
+South Dayton;42.364;-79.056;6
+#US;North Carolina
+Davidson;35.502;-80.839;122
+Dallas;35.317;-81.176;46
+Dana;35.329;-82.375;33
+Danbury;36.409;-80.206;2
+#US;Ohio
+Lake Darby;39.957;-83.229;46
+Day Heights;39.174;-84.226;26
+Dalton;40.799;-81.695;18
+Danville;40.448;-82.260;10
+Darbydale;39.854;-83.183;8
+Darrtown;39.496;-84.661;5
+#US;Oklahoma
+Davis;34.505;-97.119;28
+Davenport;35.705;-96.765;8
+#US;Oregon
+Damascus;45.418;-122.459;110
+Dayton;45.221;-123.076;26
+#US;Pennsylvania
+Darby;39.918;-75.259;107
+Danville;40.963;-76.613;47
+Dallastown;39.900;-76.640;40
+Dallas;41.336;-75.963;28
+Dalton;41.534;-75.736;12
+Dale;40.313;-78.904;12
+Davidsville;40.227;-78.936;11
+Dauberville;40.464;-75.982;8
+Dauphin;40.367;-76.931;8
+Dayton;40.880;-79.242;5
+#US;South Carolina
+Darlington;34.300;-79.876;62
+Dalzell;34.017;-80.430;31
+#US;South Dakota
+Dakota Dunes;42.487;-96.486;25
+#US;Tennessee
+Soddy-Daisy;35.236;-85.191;132
+Dayton;35.494;-85.012;74
+Dandridge;36.015;-83.415;29
+#US;Texas
+Dalhart;36.059;-102.513;84
+Lake Dallas;33.119;-97.026;79
+Dayton;30.047;-94.885;76
+Daingerfield;33.032;-94.722;25
+Dalworthington Gardens;32.703;-97.155;24
+Danbury;29.228;-95.345;18
+Fort Davis;30.588;-103.895;12
+Daisetta;30.113;-94.643;10
+Dawson;31.894;-96.715;8
+Damon;29.291;-95.735;6
+#US;Utah
+Castle Dale;39.212;-111.020;16
+Daniel;40.471;-111.415;11
+Dammeron Valley;37.305;-113.671;8
+#US;Vermont
+Danby;43.346;-72.995;13
+#US;Virginia
+Dahlgren;38.331;-77.051;27
+Daleville;37.410;-79.913;26
+Dayton;38.415;-78.939;16
+Damascus;36.634;-81.784;8
+Dante;36.978;-82.298;6
+#US;Washington
+Dayton;46.324;-117.972;25
+Davenport;47.654;-118.150;17
+Darrington;48.255;-121.602;14
+Dallesport;45.617;-121.180;12
+Dash Point;47.319;-122.427;9
+#US;West Virginia
+Daniels;37.743;-81.124;19
+Davis;39.129;-79.465;7
+Danville;38.081;-81.834;7
+East Dailey;38.780;-79.891;6
+#US;Wisconsin
+Darlington;42.683;-90.118;24
+Darien;42.602;-88.708;16
+Dakota;43.990;-89.357;12
+Dane;43.251;-89.502;11
+Dale;44.273;-88.678;5
+#US;Wyoming
+Dayton;44.875;-107.262;8
+#UZ;Fergana
+Dang‘ara;40.584;70.914;0
+#UZ;Samarqand Region
+Dahbed;39.764;66.916;80
+#VN;Ca Mau
+Đầm Dơi;8.992;105.196;0
+#VN;Da Nang City
+Đại Nghĩa;15.879;108.089;108
+Đại Quang;15.867;108.050;107
+Đại Đồng;15.874;108.021;107
+Đại Cường;15.850;108.083;84
+Đại Tân;15.833;108.050;59
+Ka Dăng;15.881;107.808;16
+Dang;15.827;107.579;15
+#VN;Gia Lai
+Đăk Đoa;13.995;108.112;0
+#VN;Hanoi
+Tây Đằng;21.198;105.422;129
+Đại Nghĩa;20.687;105.745;0
+#VN;Ho Chi Minh City (HCMC)
+Dầu Tiếng;11.274;106.359;0
+#VN;Lam Dong
+Đắk Mil;12.450;107.622;0
+Đắk Song;12.255;107.609;0
+Đắk Mâm;12.458;107.862;0
+Đạ Tẻh;11.511;107.491;0
+#VN;Lạng Sơn Province
+Thị Trấn Đồng Đăng;21.951;106.698;89
+#VN;Phu Tho
+Đà Bắc;20.877;105.254;0
+#VN;Quang Ngai
+Đắk Tô;14.661;107.839;0
+Đắk Glei;15.086;107.736;0
+Đắk Hà;14.513;107.921;0
+Đắk Rve;14.507;108.247;0
+#YE;Al Hudaydah
+Aḑ Ḑaḩī;15.215;43.070;0
+#YE;Al Mahrah Governorate
+Daḩasuways;15.724;50.729;0
+#YE;Aḑ Ḑāli‘
+Aḑ Ḑāli‘;13.696;44.731;148
+Ḑawrān;13.774;44.442;0
+Ḩammām Damt;14.090;44.670;0
+#YE;Dhamār
+Ḑawrān ad Daydah;14.739;44.207;0
+Ad Dann;14.352;43.853;0
+#YE;Ibb Governorate
+Qaryat ad Da‘īs;13.988;44.275;0
+#YE;Ta‘izz
+Dār an Nāşir;13.557;44.015;0
+#YT;Bandrele
+Dapani;-12.971;45.161;8
+#ZA;KwaZulu-Natal
+Dannhauser;-28.015;30.057;104
+Darnall;-29.267;31.358;101
+Dalton;-29.341;30.631;18
+#ZA;Mpumalanga
+Davel;-26.445;29.665;14
+#ZA;Northern Cape
+Daniëlskuil;-28.189;23.540;101
+#ZA;Western Cape
+Darling;-33.378;18.379;125
+#ZW;Mashonaland Central
+Mount Darwin;-16.773;31.584;63
+
+dabei;Dubai;AE
+daira;Dayrah;AE
+daaka;Dhaka;BD
+daca;Dhaka;BD
+dacca;Dhaka;BD
+daka;Dhaka;BD
+dakk;Dhaka;BD
+dako;Dhaka;BD
+da ka;Dhaka;BD
+da kan pi na;Campina Grande;BR
+da pu la ya;Praia Grande;BR
+da luo ya;Daloa;CI
+dalloa;Daloa;CI
+dalo a;Daloa;CI
+dalowe;Daloa;CI
+daloya;Daloa;CI
+dalwa;Daloa;CI
+daroa;Daloa;CI
+dakbayan sa valparaiso;Valparaíso;CL
+dau ala;Douala;CM
+dang ciu;Zhengzhou;CN
+daiyienz;Taiyuan;CN
+dan chzhou;Nada;CN
+danxian;Nada;CN
+danzhou;Nada;CN
+dan zhou shi;Nada;CN
+daik ciu;Dezhou;CN
+daik iong;Deyang;CN
+dayong;Zhangjiajie;CN
+dachzhou;Dazhou;CN
+dak ciu;Dazhou;CN
+dasyan;Dazhou;CN
+daxian;Dazhou;CN
+da zhou;Dazhou;CN
+dajeou si;Dazhou;CN
+dazhw;Dazhou;CN
+daljan;Daliang;CN
+da liang;Daliang;CN
+dairen;Dalian;CN
+dal niy;Dalian;CN
+daljan;Dalian;CN
+dalny;Dalian;CN
+da lian;Dalian;CN
+daelyeon;Dalian;CN
+dalyan;Dalian;CN
+dalyen si;Dalian;CN
+da li;Dali;CN
+dachan;Dachang;CN
+da chang;Dachang;CN
+dai dou;Beijing;CN
+dagu;Datong;CN
+daido;Datong;CN
+datun;Datong;CN
+da tong shi;Datong;CN
+datwng;Datong;CN
+dacing;Daqing;CN
+dachin;Daqing;CN
+dacin;Daqing;CN
+dacyn;Daqing;CN
+dai keng;Daqing;CN
+da qing;Daqing;CN
+dachyng;Daqing;CN
+dakyng;Daqing;CN
+dan dun;Dandong;CN
+dandun;Dandong;CN
+dang dung;Dandong;CN
+dan dong;Dandong;CN
+dandwng;Dandong;CN
+dandwnj;Dandong;CN
+dasinanlin;Daxing’anling;CN
+da xing an ling;Daxing’anling;CN
+dasaladorapha;Düsseldorf;DE
+daseladorfa;Düsseldorf;DE
+dajelapha;Djelfa;DZ
+damiata;Damietta;EG
+damieta;Damietta;EG
+damieti;Damietta;EG
+damiette;Damietta;EG
+damijeta;Damietta;EG
+da meiy t ta;Damietta;EG
+dami ata;Damietta;EG
+damanhour;Damanhur;EG
+damankhur;Damanhur;EG
+daredawa;Dire Dawa;ET
+dase;Dessie;ET
+darbi;Derby;GB
+dabi;Derby;GB
+dar bi;Derby;GB
+darby anglstan;Derby;GB
+da bu;Tai Po;HK
+dapu;Tai Po;HK
+daerah istimewa yogyakarta;Yogyakarta;ID
+dan rong bin lang;Tanjung Pinang;ID
+dang ge lang;Tangerang;ID
+daerah khusus ibukota jakarta;Jakarta;ID
+dan pa sha;Denpasar;ID
+dablin;Dublin;IE
+dabalina;Dublin;IE
+daburin;Dublin;IE
+dan abad;Dhanbad;IN
+danbad;Dhanbad;IN
+daehli;Delhi;IN
+dahli;Delhi;IN
+davanagere;Davangere;IN
+davanagiri;Davangere;IN
+davangeri;Davangere;IN
+darbanga;Darbhanga;IN
+darbkhanga;Darbhanga;IN
+da er bang ge a;Darbhanga;IN
+dalabhang ga;Darbhanga;IN
+darabhaga;Darbhanga;IN
+darabhanga;Darbhanga;IN
+darbnja;Darbhanga;IN
+darubanga;Darbhanga;IN
+dakbayan sa bombay;Mumbai;IN
+da nuo yi da;Greater Noida;IN
+dahuk;Dihok;IQ
+dakhuk;Dihok;IQ
+da huo ke;Dihok;IQ
+dakbayan sa yazd;Yazd;IR
+davrez;Tabriz;IR
+dawrez;Tabriz;IR
+da bu li shi;Tabriz;IR
+dakbayan sa qom;Qom;IR
+dakbayan sa qazvin;Qazvin;IR
+dakbayan sa kerman;Kerman;IR
+dakbayan sa esfahan;Isfahan;IR
+dakasaki si;Takasaki;JP
+dakalajeuka si;Takarazuka;JP
+dakamasseu si;Takamatsu;JP
+da jin;Ōtsu;JP
+da ban;Osaka;JP
+da fen;Ōita;JP
+da tian qu;Ōta;JP
+da he;Yamato;JP
+daejon;Daejeon;KR
+daiden;Daejeon;KR
+daigono;Daejeon;KR
+da tian guang yu shi;Daejeon;KR
+da ejona;Daejeon;KR
+dayijoni;Daejeon;KR
+dayjywn;Daejeon;KR
+daikyu;Daegu;KR
+da qiu guang yu shi;Daegu;KR
+da egu;Daegu;KR
+daigu;Daegu;KR
+dayigu;Daegu;KR
+dayjw;Daegu;KR
+dai xi wa lei mang te la wei ni;Dehiwala-Mount Lavinia;LK
+dar el beida;Casablanca;MA
+dar uel beyda;Casablanca;MA
+darul baidha;Casablanca;MA
+dar ul beyda;Casablanca;MA
+daralbyda;Casablanca;MA
+dagon;Yangon;MM
+da hueryee;Ulan Bator;MN
+da huryee;Ulan Bator;MN
+da khure;Ulan Bator;MN
+da kure;Ulan Bator;MN
+dakbayan sa chihuahua;Chihuahua;MX
+da shan jiao;Bukit Mertajam;MY
+damsko;Amsterdam;NL
+dakbayan sa zamboanga;Zamboanga;PH
+dakbayan sa valencia;Valencia;PH
+dakbayan sa talisay;Toledo;PH
+dakbayan sa toledo;Toledo;PH
+dakbayan sa tacloban;Tacloban;PH
+dakuban;Tacloban;PH
+dayeuh tacloban;Tacloban;PH
+dakbayan sa san fernando;San Fernando;PH
+dakbayan sa puerto princesa;Puerto Princesa;PH
+dakbayan sa ormoc;Ormoc;PH
+dakbayan sa olongapo;Olongapo;PH
+dansalan;Marawi City;PH
+dakbayan sa manila;Manila;PH
+dakbayan sa mandaue;Mandaue City;PH
+dakbayan sa malolos;Malolos;PH
+dakbayan sa lucena;Lucena;PH
+dakbayan sa lapu lapu;Lapu-Lapu City;PH
+dakbayan sa iligan;Iligan;PH
+dadiangas;General Santos;PH
+dakbayan sa general santos;General Santos;PH
+dakbayan sa davao;Davao;PH
+davaa;Davao;PH
+da wo shi;Davao;PH
+dabao;Davao;PH
+dabha o;Davao;PH
+dafaw;Davao;PH
+dava o;Davao;PH
+davawo;Davao;PH
+dawaw;Davao;PH
+dawayw syty;Davao;PH
+dasmarin jas;Dasmariñas;PH
+dasmarines;Dasmariñas;PH
+da si ma li ni ya si;Dasmariñas;PH
+daseumalinyaseu;Dasmariñas;PH
+dasmarngas;Dasmariñas;PH
+dasmarynyas;Dasmariñas;PH
+dasumarinyasu;Dasmariñas;PH
+dakbayan sa cotabato;Cotabato;PH
+dakbayan sa sugbo;Cebu City;PH
+dakbayan sa cagayan de oro;Cagayan de Oro;PH
+dakbayan sa butuan;Butuan;PH
+dakbayan sa baguio;Baguio;PH
+dakbayan sa bacolod;Bacolod City;PH
+danceke;Gdańsk;PL
+dancigo;Gdańsk;PL
+dantsic;Gdańsk;PL
+danzica;Gdańsk;PL
+danzig;Gdańsk;PL
+dakbayan sa gaza;Gaza;PS
+daeuha;Doha;QA
+dauha;Doha;QA
+dawha;Doha;QA
+da nuo fu ge luo de;Velikiy Novgorod;RU
+daa if;Ta’if;SA
+daemmam;Dammam;SA
+damam;Dammam;SA
+damman;Dammam;SA
+da man;Dammam;SA
+dam mam;Dammam;SA
+danmamu;Dammam;SA
+danmaxi;Singapore;SG
+dan bin ni;Tampines New Town;SG
+dacar;Dakar;SN
+dakaa;Dakar;SN
+da ka er;Dakar;SN
+dakaleu;Dakar;SN
+damas;Damascus;SY
+dameski;Damascus;SY
+dammeseq;Damascus;SY
+damsyik;Damascus;SY
+da ma shi ge;Damascus;SY
+dameska;Damascus;SY
+damiska;Damascus;SY
+dair az zaur;Deir ez-Zor;SY
+dajr az zaur;Deir ez-Zor;SY
+dajr ez zaur;Deir ez-Zor;SY
+dajr ehz zaur;Deir ez-Zor;SY
+dayr al zawr;Deir ez-Zor;SY
+dayr al zor;Deir ez-Zor;SY
+dayr az zawr;Deir ez-Zor;SY
+dayr az zur;Deir ez-Zor;SY
+dayr uz zur;Deir ez-Zor;SY
+dai er zu er;Deir ez-Zor;SY
+dashaguz;Daşoguz;TM
+dashhowuz;Daşoguz;TM
+dashkhovuz;Daşoguz;TM
+dashoguz;Daşoguz;TM
+dashogyz;Daşoguz;TM
+dashowuz;Daşoguz;TM
+daszoguz;Daşoguz;TM
+da sha gu ci;Daşoguz;TM
+dash awghwz;Daşoguz;TM
+dashwghwz;Daşoguz;TM
+dasoguja;Daşoguz;TM
+daswghwz;Daşoguz;TM
+daswgz;Daşoguz;TM
+dasyogujeu;Daşoguz;TM
+da shu;Tarsus;TR
+dai ni zi li;Denizli;TR
+dai nang;Tainan;TW
+dadoma;Dodoma;TZ
+dar es salam;Dar es Salaam;TZ
+dar as salom;Dar es Salaam;TZ
+dar ehs salam;Dar es Salaam;TZ
+darasalam;Dar es Salaam;TZ
+daresalama;Dar es Salaam;TZ
+daresalamo;Dar es Salaam;TZ
+daressalaam;Dar es Salaam;TZ
+daressalam;Dar es Salaam;TZ
+daruesselam;Dar es Salaam;TZ
+darusselam;Dar es Salaam;TZ
+da lei si sa la mu;Dar es Salaam;TZ
+daleueseusallam;Dar es Salaam;TZ
+dar alslam;Dar es Salaam;TZ
+dar xes salam;Dar es Salaam;TZ
+dara asa salama;Dar es Salaam;TZ
+dara esa salama;Dar es Salaam;TZ
+daralslam;Dar es Salaam;TZ
+daruesusaramu;Dar es Salaam;TZ
+daneck;Donetsk;UA
+daneparo;Dnipro;UA
+darnic kij rajon;Darnytsya;UA
+darnicja;Darnytsya;UA
+darnickiji keruelet;Darnytsya;UA
+darnickiji kerulet;Darnytsya;UA
+darnytsia;Darnytsya;UA
+darnytskyi raion;Darnytsya;UA
+darnytskyi rayon;Darnytsya;UA
+darnytskyy raion;Darnytsya;UA
+darnytskyy rayon;Darnytsya;UA
+darunitsuki de qu;Darnytsya;UA
+daru;Njeru;UG
+da la ha xi;Tallahassee;US
+daram;Durham;US
+darehm;Durham;US
+darem;Durham;US
+dalas;Dallas;US
+da la si;Dallas;US
+daelleoseu;Dallas;US
+dailasa;Dallas;US
+darasu;Dallas;US
+davis folly;San Diego;US
+dainavara;Denver;US
+dan fu;Denver;US
+da jin ma;Tacoma;US
+daskent;Tashkent;UZ
+danan;Da Nang;VN
+da nam;Da Nang;VN
+da nanj;Da Nang;VN
+da lat;Ðà Lạt;VN
+dalat;Ðà Lạt;VN
+da laita;Ðà Lạt;VN
+daratto;Ðà Lạt;VN
+daban;Durban;ZA
+darabana;Durban;ZA
+darban;Durban;ZA

@@ -1,0 +1,1999 @@
+#AI;West End
+West End Village;18.172;-63.149;0
+#AR;Cordoba
+Wenceslao Escalante;-33.172;-62.769;15
+#AT;Burgenland
+Weiden am See;47.925;16.869;26
+Weppersdorf;47.580;16.427;11
+Weingraben;47.514;16.364;3
+Weichselbaum;46.942;16.187;1
+Weiden bei Rechnitz;47.300;16.350;1
+#AT;Carinthia
+Weissbriach;46.684;13.253;7
+Wernberg;46.617;13.933;6
+Weissenstein;46.686;13.730;6
+Weitensfeld;46.847;14.192;5
+#AT;Lower Austria
+Wolkersdorf im Weinviertel;48.383;16.517;46
+Weidling;48.291;16.309;33
+Weigelsdorf;47.950;16.400;27
+Weistrach;48.050;14.583;25
+Kirchberg am Wechsel;47.607;15.991;18
+Weitra;48.700;14.883;15
+Kirchschlag in der Buckligen Welt;47.503;16.297;15
+Weikendorf;48.344;16.767;11
+Weikersdorf am Steinfelde;47.806;16.144;11
+Neudorf im Weinviertel;48.721;16.491;10
+Weissenbach an der Triesting;47.982;16.039;9
+Weinzierl;48.127;15.126;9
+Weißenkirchen in der Wachau;48.398;15.469;9
+Feistritz am Wechsel;47.600;16.050;9
+Weinburg;48.114;15.533;8
+Königsbrunn im Weinviertel;48.348;16.409;8
+Weitersfeld;48.781;15.813;6
+Weidlingbach;48.267;16.250;5
+Weiten;48.291;15.265;4
+Sankt Corona am Wechsel;47.583;16.000;4
+Weinzierl am Walde;48.432;15.432;2
+#AT;Salzburg
+Werfen;47.476;13.190;17
+Werfenweng;47.462;13.256;7
+Weng;47.317;13.083;6
+#AT;Styria
+Wetzelsdorf;47.053;15.399;157
+Weiz;47.217;15.617;98
+Werndorf;46.924;15.491;30
+Weitendorf;46.896;15.467;14
+Weißkirchen in Steiermark;47.154;14.739;12
+Weißenbach bei Liezen;47.573;14.205;12
+Sankt Josef (Weststeiermark);46.909;15.336;7
+Puch bei Weiz;47.224;15.725;6
+Landscha bei Weiz;47.228;15.630;6
+Weißenbach;47.423;13.779;6
+Wettmannstätten;46.831;15.387;6
+Weitersfeld an der Mur;46.700;15.717;6
+Weng im Gesäuse;47.602;14.504;6
+Sankt Lorenzen am Wechsel;47.442;15.955;5
+Weinburg am Saßbach;46.754;15.721;3
+Ratsch an der Weinstraße;46.689;15.571;3
+Wernersdorf;46.716;15.207;2
+Sulztal an der Weinstraße;46.676;15.549;1
+#AT;Tyrol
+Westendorf;47.432;12.214;38
+Weerberg;47.298;11.666;26
+Weissach;47.571;12.163;22
+Wenns;47.167;10.733;22
+Weer;47.304;11.645;18
+Weissenbach am Lech;47.442;10.641;12
+#AT;Upper Austria
+Thalheim bei Wels;48.150;14.033;46
+Weyer;47.857;14.664;31
+Weichstetten;48.121;14.321;11
+Weisskirchen an der Traun;48.162;14.124;11
+Weyregg;47.903;13.572;8
+Weibern;48.183;13.700;8
+Weng im Innkreis;48.235;13.178;7
+Pichl bei Wels;48.185;13.899;7
+Wernstein am Inn;48.508;13.461;6
+Weifersdorf;48.128;14.234;5
+Wendling;48.232;13.666;4
+Weitersfelden;48.477;14.725;4
+Weilbach;48.277;13.372;2
+Waldkirchen am Wesen;48.441;13.822;2
+Weißenkirchen im Attergau;47.950;13.418;0
+#AT;Vorarlberg
+Weiler;47.300;9.650;23
+#AU;Australian Capital Territory
+Weston;-35.336;149.059;35
+Weetangera;-35.250;149.050;25
+#AU;New South Wales
+Westmead;-33.804;150.988;178
+West Pennant Hills;-33.746;151.048;162
+West Ryde;-33.805;151.074;133
+Toongabbie West;-33.783;150.933;116
+Fairfield West;-33.867;150.917;115
+Wentworthville;-33.807;150.968;113
+West Hoxton;-33.934;150.832;100
+Homebush West;-33.863;151.067;85
+Cabramatta West;-33.893;150.912;71
+Wentworth Point;-33.831;151.074;69
+Merrylands West;-33.833;150.969;65
+Concord West;-33.848;151.086;64
+South Wentworthville;-33.819;150.963;63
+Tweed Heads West;-28.187;153.523;63
+Wetherill Park;-33.843;150.901;61
+Wentworth Falls;-33.710;150.375;59
+West Tamworth;-31.102;150.914;53
+West Pymble;-33.767;151.133;52
+Guildford West;-33.849;150.965;49
+West Kempsey;-31.058;152.828;49
+South West Rocks;-30.886;153.041;48
+West Wollongong;-34.425;150.864;48
+Westleigh;-33.712;151.071;43
+Wellington;-32.556;148.945;41
+Werrington;-33.759;150.753;41
+West Albury;-36.080;146.892;38
+West Bathurst;-33.409;149.563;37
+Werrington County;-33.746;150.739;36
+West Wyalong;-33.924;147.205;33
+Werrington Downs;-33.742;150.728;32
+Queanbeyan West;-35.355;149.204;31
+West Ballina;-28.862;153.533;30
+Waratah West;-32.900;151.712;29
+Westdale;-31.091;150.857;27
+Lane Cove West;-33.816;151.151;26
+West Wallsend;-32.900;151.583;22
+Wee Waa;-30.227;149.440;21
+Mayfield West;-32.892;151.727;19
+Werris Creek;-31.349;150.649;15
+Wentworth;-34.107;141.913;15
+Chatswood West;-33.794;151.165;15
+West Nowra;-34.886;150.583;14
+West Gosford;-33.426;151.317;14
+West Haven;-31.636;152.784;11
+Denistone West;-33.800;151.076;9
+Werombi;-33.983;150.583;9
+Newcastle West;-32.924;151.757;8
+Welby;-34.439;150.431;7
+Wedderburn;-34.133;150.817;6
+Werri Beach;-34.737;150.831;5
+#AU;Northern Territory
+West Arnhem;-12.235;134.060;8
+#AU;Queensland
+Wellington Point;-27.483;153.250;121
+Wynnum West;-27.458;153.153;120
+Manly West;-27.474;153.166;117
+West End;-27.479;153.010;93
+Chermside West;-27.384;153.016;64
+Waterford West;-27.691;153.133;63
+West Mackay;-21.155;149.162;63
+Holland Park West;-27.526;153.060;63
+Caloundra West;-26.806;153.109;62
+West Gladstone;-23.861;151.245;47
+Westlake;-27.549;152.913;42
+West End;-19.267;146.794;39
+Westcourt;-16.930;145.753;39
+Westbrook;-27.617;151.867;38
+Westcourt;-26.800;150.150;32
+Bundaberg West;-24.873;152.336;29
+Weipa;-12.623;141.879;28
+Meringandan West;-27.416;151.887;22
+Jacobs Well;-27.780;153.362;18
+West Rockhampton;-23.379;150.482;18
+Wellesley Islands;-16.632;139.401;11
+West Woombye;-26.666;152.926;10
+Maryborough West;-25.505;152.666;5
+West Stowe;-23.912;151.130;5
+#AU;South Australia
+Munno Para West;-34.657;138.671;58
+West Lakes;-34.873;138.495;56
+West Beach;-34.946;138.509;50
+Port Augusta West;-32.486;137.758;44
+West Croydon;-34.894;138.559;41
+Hackham West;-35.143;138.514;35
+Para Hills West;-34.805;138.643;31
+Woodville West;-34.886;138.531;31
+West Lakes Shore;-34.860;138.490;31
+Port Pirie West;-33.178;137.999;26
+Two Wells;-34.593;138.514;25
+Westbourne Park;-34.972;138.595;25
+Crafers West;-34.991;138.682;20
+West Hindmarsh;-34.908;138.564;15
+Renmark West;-34.165;140.710;12
+Westrichmond;-34.939;138.552;10
+Gawler West;-34.604;138.732;9
+Welland;-34.904;138.558;8
+#AU;Tasmania
+West Hobart;-42.877;147.307;58
+West Ulverstone;-41.147;146.127;41
+West Launceston;-41.451;147.131;40
+West Moonah;-42.850;147.282;39
+Westbury;-41.529;146.839;19
+West Strahan;-42.152;145.317;6
+#AU;Victoria
+Werribee;-37.900;144.667;500
+Cranbourne West;-38.096;145.267;200
+Sunshine West;-37.791;144.816;186
+Wendouree;-37.531;143.828;150
+Brunswick West;-37.765;144.944;147
+West Wodonga;-36.123;146.852;143
+West Footscray;-37.797;144.877;117
+Melton West;-37.679;144.569;88
+Airport West;-37.725;144.881;75
+Geelong West;-38.139;144.348;68
+Westmeadows;-37.676;144.887;58
+West Melbourne;-37.810;144.950;56
+Heidelberg West;-37.739;145.040;55
+Rosebud West;-38.364;144.877;49
+Weir Views;-37.731;144.576;44
+St Kilda West;-37.860;144.971;31
+Lake Wendouree;-37.550;143.847;29
+Werribee South;-37.947;144.717;18
+Essendon West;-37.755;144.883;14
+Kinglake West;-37.467;145.233;11
+Wesburn;-37.767;145.633;11
+Wedderburn;-36.419;143.614;10
+Nyah West;-35.185;143.351;7
+Portland West;-38.354;141.574;6
+#AU;Western Australia
+Wembley;-31.933;115.818;121
+Wellard;-32.267;115.833;88
+West Busselton;-33.658;115.323;81
+Wembley Downs;-31.912;115.774;62
+Westminster;-31.867;115.839;61
+West Perth;-31.949;115.842;58
+West Leederville;-31.941;115.831;39
+Millars Well;-20.742;116.817;18
+Kambalda West;-31.202;121.631;17
+West Beach;-33.875;121.890;14
+West Lamington;-30.747;121.452;14
+West Swan;-31.846;115.989;9
+Dardanup West;-33.386;115.730;6
+West End;-28.782;114.579;6
+North West Cape;-21.926;114.029;6
+West Toodyay;-31.533;116.417;5
+#BB;Saint Thomas
+Welchman Hall;13.187;-59.577;0
+#BD;Khulna Division
+West Hetālia;22.343;90.303;10
+#BE;Flanders
+Wemmel;50.908;4.306;144
+Wezembeek-Oppem;50.840;4.494;132
+Westmalle;51.298;4.690;82
+Wellen;50.841;5.339;68
+Sint-Denijs-Westrem;51.021;3.672;64
+Westende;51.160;2.769;55
+Westkapelle;51.315;3.302;49
+Weelde;51.408;4.993;49
+Welle;50.899;4.056;47
+Wezemaal;50.948;4.755;44
+Wenduine;51.298;3.082;40
+Wechelderzande;51.263;4.787;39
+Wespelaar;50.961;4.640;36
+Werchter;50.973;4.701;36
+Weerde;50.973;4.475;29
+Webbekom;50.974;5.040;25
+Westmeerbeek;51.061;4.838;24
+Westrozebeke;50.932;3.010;23
+Westkerke;51.164;3.011;20
+Sint-Joris-Weert;50.802;4.653;19
+Westouter;50.797;2.746;13
+Welden;50.877;3.655;13
+Molenbeek-Wersbeek;50.919;4.948;12
+Westvleteren;50.927;2.717;12
+Werken;51.029;2.964;10
+Westrem;50.969;3.862;9
+Werm;50.833;5.480;7
+#BE;Wallonia
+Welkenraedt;50.660;5.970;90
+Wépion;50.422;4.864;66
+Wegnez;50.579;5.817;34
+Wellin;50.081;5.114;29
+Wez-Velvain;50.546;3.389;10
+Werbomont;50.381;5.682;9
+Weris;50.326;5.531;8
+#BR;Minas Gerais
+Wenceslau Braz;-22.535;-45.362;24
+#BR;Rio Grande do Sul
+Westfália;-29.428;-51.766;31
+#BS;Spanish Wells
+Spanish Wells;25.547;-76.764;15
+#BS;West Grand Bahama
+West End;26.687;-78.977;127
+#BW;Kgalagadi
+Werda;-25.267;23.283;21
+#BZ;Belize District
+Western Paradise;17.471;-88.295;14
+#CA;Alberta
+Wetaskiwin;52.967;-113.369;126
+West Springs;51.061;-114.198;116
+West Hillhurst;51.054;-114.121;66
+Westmount;53.555;-113.542;59
+Westlock;54.150;-113.869;47
+Weinlos;53.460;-113.414;34
+West Meadowlark Park;53.525;-113.608;33
+Westwood;53.577;-113.499;33
+Westgate;51.045;-114.158;32
+Wellington;53.596;-113.552;31
+West Jasper Place;53.536;-113.583;30
+Downtown West End;51.047;-114.088;28
+Westview Village;53.552;-113.698;21
+Wembley;55.150;-119.136;15
+Wedgewood Heights;53.479;-113.645;15
+Westlake;55.222;-118.804;14
+Westridge;53.507;-113.606;13
+Westbrook Estates;53.469;-113.550;12
+Wedgewood;55.122;-118.773;8
+Webber Greens;53.531;-113.676;5
+#CA;British Columbia
+West End;49.283;-123.133;472
+Coquitlam West;49.257;-122.879;257
+Westwood Plateau;49.305;-122.793;198
+West Clayton;49.129;-122.716;131
+West Point Grey;49.267;-123.200;131
+West Cambie;49.183;-123.117;123
+Westsyde;50.767;-120.350;107
+Victoria West;48.432;-123.382;84
+Wellington;49.216;-124.042;39
+West End;49.200;-122.933;36
+West End;50.673;-120.349;34
+Westridge;49.283;-122.950;25
+East Wellington;49.174;-124.017;14
+Upper West Lynn;49.330;-123.036;14
+Lower West Lynn;49.320;-123.050;13
+Welcome Beach;49.480;-123.892;11
+West Lynn Terrace;49.332;-123.026;11
+Westmount;49.345;-123.218;11
+Riverside West;49.316;-123.014;7
+#CA;Manitoba
+Richmond West;49.783;-97.166;82
+Westwood;49.872;-97.300;71
+West St. Paul;50.010;-97.142;67
+Westdale;49.854;-97.316;46
+West Alexander;49.905;-97.159;41
+Norwood West;49.875;-97.128;28
+Victoria West;49.898;-97.014;26
+Wellington Crescent;49.876;-97.182;15
+River West Park;49.867;-97.318;14
+Ebby-Wentworth;49.861;-97.151;7
+#CA;New Brunswick
+Grand Bay-Westfield;45.362;-66.242;52
+Grand Bay-Westfield;45.341;-66.253;50
+Westmorland Heights;45.292;-66.042;26
+Brookside West;46.000;-66.651;14
+Wells;45.385;-65.929;13
+Dennis-Weston;45.242;-67.285;10
+#CA;Newfoundland and Labrador
+West End;47.535;-52.766;248
+West Heights;47.549;-52.754;35
+Wedgewood Park;47.607;-52.712;27
+Westgate;47.545;-52.799;20
+Old West End;47.549;-52.727;12
+North West River;53.527;-60.144;6
+#CA;Northwest Territories
+Norman Wells;65.282;-126.833;10
+#CA;Nova Scotia
+Halifax West End;44.649;-63.619;227
+Clayton Park West;44.658;-63.669;166
+Westmount;44.647;-63.611;64
+Westville;45.567;-62.715;36
+Westmount;46.135;-60.219;30
+Westphal;44.685;-63.541;25
+Wedgewood;44.682;-63.672;10
+#CA;Ontario
+Islington-City Centre West;43.633;-79.543;440
+West Humber-Clairville;43.716;-79.596;333
+Mount Pleasant West;43.704;-79.393;297
+Wexford/Maryvale;43.749;-79.299;279
+West Hill;43.767;-79.180;274
+Westminster-Branson;43.779;-79.452;263
+Newtonbrook West;43.786;-79.431;238
+Agincourt South-Malvern West;43.789;-79.266;238
+Kingsview Village-The Westway;43.699;-79.548;220
+Eringate-Centennial-West Deane;43.658;-79.580;186
+Weston;43.704;-79.515;180
+Willowdale West;43.771;-79.428;169
+Lansing-Westgate;43.754;-79.425;162
+West Nipissing;46.372;-79.925;146
+Highland West;43.432;-80.544;131
+Etobicoke West Mall;43.646;-79.570;118
+Weston-Pellam Park;43.674;-79.460;111
+Keelesdale-Eglinton West;43.686;-79.471;111
+Humber Heights-Westmount;43.692;-79.522;109
+Runnymede-Bloor West Village;43.659;-79.486;101
+Cataraqui Westbrook;44.267;-76.598;98
+Westfort;48.365;-89.289;83
+Beechwood West;43.458;-80.566;70
+Westvale;43.445;-80.557;67
+Country Hills West;43.411;-80.487;66
+Westwoods;44.257;-76.598;47
+West End;48.437;-89.248;41
+Westmount;43.456;-80.528;40
+Wellesley;43.477;-80.762;32
+Bayridge West;44.247;-76.600;29
+West Lorne;42.600;-81.600;13
+Wendover;45.573;-75.128;13
+Bridgeport West;43.478;-80.484;11
+#CA;Prince Edward Island
+West Royalty;46.258;-63.163;44
+#CA;Quebec
+Wendake;46.861;-71.357;22
+Saint-Cyrille-de-Wendover;45.933;-72.432;13
+Westbury;45.508;-71.662;11
+Weedon Centre;45.708;-71.460;11
+Weymontachie;47.899;-73.777;10
+Wentworth;45.796;-74.353;7
+#CA;Saskatchewan
+Weyburn;49.667;-103.851;109
+Westview;52.148;-106.703;40
+Westmount;52.134;-106.686;28
+Normanview West;50.478;-104.676;28
+Dieppe-Westerra;50.457;-104.682;27
+#CH;Aargau
+Wegenstetten;47.498;7.931;11
+#CH;Bern
+Wengi;47.084;7.399;6
+#CH;Lucerne
+Weggis;47.032;8.432;39
+Werthenstein;47.056;8.102;19
+#CH;Saint Gallen
+Weesen;47.134;9.096;14
+#CH;Solothurn
+Welschenrohr;47.281;7.527;12
+#CH;Thurgau
+Weinfelden;47.567;9.100;94
+#CH;Zurich
+Zürich (Kreis 8) / Weinegg;47.352;8.570;50
+Wetzikon / Kempten;47.333;8.810;44
+Zürich (Kreis 4) / Werd;47.372;8.526;39
+Wetzikon / Ober-Wetzikon;47.325;8.800;39
+Wettswil / Wettswil (Dorf);47.342;8.471;36
+Wallisellen / Wallisellen-West;47.419;8.586;35
+Rüti / Westlicher Dorfteil;47.255;8.845;31
+Wetzikon / Unter-Wetzikon;47.316;8.794;25
+Wetzikon / Robenhausen;47.331;8.788;22
+Weisslingen;47.431;8.768;20
+Weiningen;47.420;8.436;18
+Wettswil / Ausser-Dorf;47.332;8.477;14
+Seuzach Dorf / Breite-Weid;47.533;8.734;10
+Wülflingen (Kreis 6) / Weinberg;47.511;8.701;10
+Weiach;47.559;8.433;9
+Weiach / Weiach (Dorfkern);47.556;8.439;8
+Wermatswil;47.364;8.742;8
+Weid (bei Adetswil);47.340;8.849;6
+Wernetshausen;47.299;8.865;6
+Wettswil;47.337;8.475;0
+#CI;Bas-Sassandra District
+Wèoulo;4.666;-7.081;23
+#CI;Comoé District
+Wehou;5.524;-3.451;43
+#CI;Savanes District
+Wélélokaha;8.844;-5.795;12
+#CI;Vallée du Bandama District
+Wendéné;8.573;-4.090;15
+#CI;Woroba
+Wébaso;8.252;-7.160;27
+Wérébo;8.404;-5.950;5
+#CN;Anhui
+Wenchang;30.904;118.489;0
+Wenwucao;30.921;118.110;0
+#CN;Beijing
+Weishanzhuang;39.630;116.416;0
+Wenquan;40.042;116.191;0
+#CN;Chongqing
+Weilong;29.623;106.007;147
+Wenhua;30.814;107.774;124
+Weixin;30.047;105.891;109
+Wenfu;29.279;107.952;69
+#CN;Fujian
+Wenjiang;25.990;117.867;0
+Weitian;27.713;118.787;0
+Wenwusha;25.899;119.575;0
+Wenling;25.997;119.650;0
+Wenquan;26.100;119.303;0
+#CN;Gansu
+Weirong;35.368;105.761;0
+Weiqi;38.633;101.100;0
+Weixin;34.667;103.869;0
+Weihe;32.995;105.325;0
+Wenfeng Zhen;34.952;104.698;0
+Wentai;36.365;107.907;0
+Wenshu;39.694;98.372;0
+#CN;Guangdong
+Weisi Science & Technology Garden;22.685;113.782;50
+West Gate;22.573;113.905;30
+West Gate;22.518;114.057;20
+Wenquan;23.649;113.650;0
+Wenlou;22.094;110.422;0
+Wengcheng;24.376;113.827;0
+Wencun;21.863;112.495;0
+Weizheng;23.651;112.731;0
+Weidi;22.713;111.667;0
+Wenlang;23.984;112.282;0
+Wenshao;25.140;113.884;0
+Wenfu;24.746;116.195;0
+Wenci;23.770;116.672;0
+#CN;Guangxi
+Wenquan;22.325;110.256;0
+#CN;Guizhou
+Wenshui;28.451;106.527;55
+Wenquan;28.202;107.345;0
+Wenping;28.314;108.217;0
+#CN;Hainan
+Wenjiao;19.670;110.907;0
+Wengtian;19.933;110.873;0
+Wenluo;18.518;109.953;0
+#CN;Hebei
+Wen’an;38.865;116.455;0
+Weizhou;38.106;114.150;0
+Wei Xian;36.357;114.930;0
+Weishui;38.034;114.137;0
+Weichang;41.948;117.758;0
+#CN;Heilongjiang
+Wenchun;44.430;129.487;0
+Weihe;44.955;128.377;0
+Weiguo;45.024;127.348;0
+Weixing;46.718;126.658;0
+Weiguo;46.894;127.810;0
+#CN;Henan
+Wenquan;34.941;113.072;0
+Wencheng;33.056;113.798;0
+Weishi;34.415;114.182;0
+Weihui;35.407;114.059;0
+Wenfeng;33.447;113.575;0
+Wende;38.576;114.748;0
+Wenfeng;36.090;114.359;0
+Weibin;35.303;113.853;0
+Weidong;33.742;113.330;0
+Weidu;34.036;113.825;0
+#CN;Hubei
+Wenquan;30.849;115.699;0
+Wendou;29.891;108.591;0
+Wen’an;30.524;111.823;0
+Weiyuankou;30.133;115.233;0
+Wenji;31.159;112.529;0
+Weishui;29.987;111.611;0
+#CN;Hunan
+Wentang;29.170;110.204;0
+Weixin;29.760;111.108;0
+Weixi;28.248;110.564;0
+Wenjia;29.381;111.545;0
+Weidihu;28.976;111.962;0
+#CN;Inner Mongolia
+Wenkutu;49.446;122.484;0
+Wentugaole;41.426;102.116;0
+#CN;Jiangsu
+Weicun;31.969;119.927;0
+Weitang;31.465;120.645;0
+Wenhe;32.395;119.427;0
+Weiting;31.347;120.694;0
+#CN;Jiangxi
+Wentang;27.693;114.286;0
+Wenquan;29.416;115.890;0
+Wenqiao;29.661;116.299;0
+Wenlong;24.767;114.899;0
+Wengang;28.287;116.109;0
+Wenfeng;27.199;115.120;0
+Wenfang;28.039;117.339;0
+Wenbei;26.943;115.114;0
+Wenwuba;25.603;115.796;0
+Wenquan;28.537;114.349;0
+Wenfeng;24.965;115.634;0
+Wenquan;27.964;116.254;0
+#CN;Jilin
+Weishahe;41.737;126.748;0
+#CN;Liaoning
+Weiziyu;41.436;124.505;0
+Weiziyu;40.482;122.727;0
+#CN;Qinghai
+Wenquan;35.217;99.663;0
+Weiyuan;36.853;101.992;0
+#CN;Shaanxi
+Wenquan;33.133;106.744;0
+Wenjiapo;34.693;107.135;0
+Wenjiangsi;33.812;106.539;0
+Weizhuang;34.974;109.927;0
+Weizhai;34.108;109.172;0
+Weifeng;34.195;108.613;0
+Weibin;34.316;108.646;0
+Weicheng;34.384;108.778;0
+Weiyanggong;34.289;108.911;0
+Weiyang;34.355;108.739;0
+Weicheng;34.331;108.717;0
+Weiyang;34.298;108.940;0
+#CN;Shandong
+Wendengying;37.213;122.100;0
+Wenquan;37.376;122.164;0
+Wenhua;37.391;121.590;0
+Wenfenglu;37.126;119.928;0
+#CN;Shanxi
+Weifen;38.481;111.167;0
+Weiyuan;39.949;112.341;0
+Wenbi;39.387;111.191;0
+#CN;Sichuan
+Wenchang;31.636;105.155;0
+Wenlin;29.998;104.140;0
+Weizhou;31.493;103.585;0
+#CN;Tianjin
+Weiwangzhuang;39.025;117.441;22
+#CN;Yunnan
+Wenshan City;23.363;104.250;4500
+Wendong;23.167;99.900;145
+Wenping;27.193;103.527;0
+Weiyuan;23.468;100.684;0
+Weishan;25.229;100.307;0
+Wenlan;23.360;103.437;0
+Weize;24.708;103.405;0
+#CN;Zhejiang
+Wenyan;30.127;120.171;0
+Wenxi;28.159;120.386;0
+Wengyang;28.029;120.966;0
+Wenchang;29.782;119.201;0
+Weitang;30.850;120.911;0
+Weishan;29.330;120.435;0
+Weiping;29.727;118.784;0
+Wenshan;29.131;118.349;0
+Wengshan;27.569;119.973;0
+Weixin;28.933;120.614;0
+#CW;
+Sabana Westpunt;12.370;-69.154;8
+#DE;Baden-Wurttemberg
+Weil der Stadt;48.750;8.872;193
+Petershausen-West;47.674;9.178;160
+Wehr;47.630;7.904;130
+Ubstadt-Weiher;49.163;8.632;127
+Wernau;48.693;9.415;125
+Weinsberg;49.151;9.288;119
+Welzheim;48.877;9.634;113
+Weil im Schönbuch;48.623;9.064;100
+Weilheim an der Teck;48.616;9.538;96
+Weingarten;49.055;8.527;96
+Weissach;48.847;8.928;77
+Weikersheim;49.479;9.900;76
+Westhausen;48.883;10.183;59
+Wehingen;48.145;8.792;37
+Werbach;49.671;9.639;36
+Weilheim;47.667;8.233;32
+Wellendingen;48.147;8.704;31
+Westerheim;48.515;9.624;29
+Weisenbach;48.728;8.354;27
+Rietheim-Weilheim;48.017;8.767;26
+Westerstetten;48.519;9.955;22
+Weisweil;48.199;7.677;21
+Weißbach;49.297;9.595;21
+Welschingen;47.825;8.762;16
+Weidenstetten;48.553;9.996;12
+Wallgraben-West;48.726;9.117;9
+Weilen unter den Rinnen;48.190;8.765;6
+Weiler bei Weinsberg;49.118;9.398;6
+Wembach;47.773;7.887;3
+#DE;Bavaria
+Weißenhorn;48.305;10.160;134
+Feldkirchen-Westerham;47.907;11.843;104
+Werneck;49.982;10.099;101
+Wertingen;48.563;10.681;90
+Wetzendorf;49.471;11.041;83
+Wenzenbach;49.076;12.200;81
+Weiler-Simmerberg;47.583;9.914;65
+Weisendorf;49.623;10.825;61
+Wernberg-Köblitz;49.539;12.161;58
+Wegscheid;48.601;13.787;58
+Wemding;48.875;10.725;57
+Weitramsdorf;50.256;10.880;52
+Weßling;48.075;11.248;52
+Weitnau;47.642;10.127;51
+Weismain;50.085;11.240;48
+Weiherhammer;49.633;12.067;40
+Welden;48.455;10.661;38
+Weil;48.117;10.922;37
+Bad Weißenstadt;50.102;11.888;35
+Weidhausen bei Coburg;50.204;11.140;33
+Westheim;48.386;10.818;33
+Weyarn;47.858;11.799;32
+Weichs;48.383;11.417;31
+Weißenbrunn;50.200;11.350;31
+Wehringen;48.250;10.800;29
+Weihenzell;49.350;10.617;28
+Wertach;47.603;10.410;27
+Weißensberg;47.581;9.726;27
+Weihmichl;48.600;12.050;25
+Weiding;49.263;12.763;25
+Weilbach;49.668;9.216;23
+Weidenbach;49.198;10.645;23
+Weichering;48.717;11.321;22
+Weibersbrunn;49.931;9.366;21
+Westerheim;48.017;10.300;21
+Wessobrunn;47.874;11.025;21
+Weilersbach;49.750;11.117;20
+Westendorf;47.933;10.717;18
+Westendorf;48.572;10.840;15
+Weiltingen;49.039;10.451;14
+Wechingen;48.892;10.613;14
+Weng;48.659;12.369;14
+Weißdorf;50.183;11.850;14
+Weigendorf;49.498;11.569;13
+Westheim;49.000;10.667;12
+Weißenohe;49.631;11.254;11
+Weigenheim;49.576;10.264;10
+Wettringen;49.258;10.157;10
+Wettstetten;48.823;11.414;0
+Weiding;49.483;12.567;0
+#DE;Brandenburg
+Werneuchen;52.633;13.734;78
+Potsdam West;52.388;13.023;75
+Welzow;51.584;14.171;42
+Werben;51.817;14.183;19
+Werftpfuhl;52.660;13.794;15
+Wendisch Rietz;52.216;14.008;15
+Weisen;53.025;11.787;11
+Wenzlow;52.300;12.450;6
+#DE;Hamburg
+Hoheluft-West;53.581;9.967;134
+Wellingsbüttel;53.641;10.080;109
+#DE;Hesse
+Weilburg;50.484;8.262;138
+Wehrheim;50.300;8.567;94
+Wetter;50.903;8.724;89
+Weilmünster;50.431;8.377;87
+Wehrda;50.838;8.756;57
+Weinbach;50.438;8.291;48
+Weiten-Gesäß;49.702;9.050;10
+Wendershausen;51.320;9.880;7
+Weidelbach;50.813;8.271;7
+Weißenborn;51.125;10.116;0
+#DE;Lower Saxony
+Wennigsen;52.274;9.573;141
+Wettbergen;52.330;9.695;131
+Wendeburg;52.330;10.393;101
+Werlte;52.851;7.675;93
+Westhagen;52.404;10.739;92
+Weinberg;52.257;10.474;89
+Wesendorf;52.592;10.537;49
+Wenden;52.324;10.514;40
+Petritor - West;52.266;10.494;35
+Weyhausen;52.462;10.717;27
+Westerholt;53.590;7.457;24
+Wetschen;52.613;8.449;18
+Westergellersen;53.234;10.246;17
+Schuntersdlg - West;52.295;10.542;17
+Wendisch Evern;53.216;10.471;16
+Wenzendorf;53.349;9.772;13
+Welle;53.240;9.802;13
+Werpeloh;52.872;7.508;11
+Weste;53.059;10.703;11
+Westfeld;52.050;9.917;10
+Wehrbleck;52.629;8.690;9
+Werlaburgdorf;52.050;10.537;8
+Westerwalsede;53.032;9.363;7
+Werdum;53.658;7.719;7
+Westertimke;53.237;9.131;6
+Wettrup;52.589;7.599;6
+Wehnsen;52.425;10.264;5
+Weenzen;52.033;9.667;4
+#DE;Mecklenburg-Vorpommern
+Weststadt;53.635;11.396;121
+Werdervorstadt;53.639;11.428;41
+Wesenberg;53.280;12.969;33
+Weitenhagen;54.054;13.410;16
+Dierkow-West;54.106;12.150;12
+Wendorf;54.255;13.077;11
+Wendisch Baggendorf;54.074;12.943;6
+Wessin;53.573;11.731;5
+Weitendorf;53.896;11.354;5
+Werder;53.501;12.008;5
+#DE;North Rhine-Westphalia
+Wersten;51.185;6.812;272
+Bochum-Werne;51.488;7.312;153
+Werther;52.078;8.418;116
+Westerkappeln;52.316;7.877;114
+Weeze;51.627;6.198;101
+Wettringen;52.209;7.319;79
+Wellinghofen;51.469;7.490;72
+Westerfilde;51.544;7.374;70
+Neue Kolonie Westhausen;51.550;7.367;67
+Westhofen;51.423;7.533;51
+Wenden;50.967;7.867;51
+Welver;51.617;7.967;50
+Westrich;51.518;7.353;26
+Wewelsburg;51.606;8.653;22
+Wemb;51.586;6.176;10
+Welda;51.452;9.109;8
+#DE;Rheinland-Pfalz
+Weißenthurm;50.417;7.451;76
+Westerburg;50.559;7.975;59
+Weilerbach;49.483;7.633;45
+Westhofen;49.704;8.248;33
+Hoppstädten-Weiersbach;49.617;7.200;27
+Weiler;49.957;7.865;27
+Welschbillig;49.850;6.567;26
+Weitefeld;50.725;7.928;25
+Weitersburg;50.417;7.600;22
+Weidenthal;49.417;8.000;20
+Weinsheim;49.833;7.767;19
+Kirchheim an der Weinstraße;49.537;8.181;17
+Westheim;49.246;8.324;17
+Weibern;50.408;7.147;16
+Weingarten;49.259;8.286;15
+Weyerbusch;50.717;7.550;15
+Wendelsheim;49.767;8.000;15
+Weselberg;49.337;7.608;14
+Weisel;50.117;7.800;12
+Wehr;50.417;7.217;12
+Wernersberg;49.191;7.928;11
+Weinsheim;50.233;6.467;10
+Welschneudorf;50.373;7.798;10
+Westernohe;50.589;8.100;9
+Welling;50.333;7.317;9
+Wershofen;50.445;6.813;9
+Weißenberg;50.685;8.106;8
+Wellen;49.667;6.433;8
+Weinolsheim;49.816;8.273;7
+Gau-Weinheim;49.846;8.048;7
+Welgesheim;49.883;7.967;6
+Neustadt/Westerwald;50.630;8.040;6
+Weyher;49.268;8.085;6
+Weidenhahn;50.547;7.834;5
+Welterod;50.133;7.883;5
+Weiler;50.317;7.117;5
+Weyer;50.183;7.717;5
+Hangen-Weisheim;49.710;8.184;5
+Weitersweiler;49.617;8.000;5
+Weinähr;50.323;7.847;5
+Weidenbach;50.133;6.717;3
+Weltersburg;50.532;7.961;3
+Weitersborn;49.850;7.533;3
+Werkhausen;50.733;7.533;2
+Weidingen;50.017;6.383;2
+Welchweiler;49.578;7.505;2
+Welkenbach;50.633;7.726;1
+Welcherath;50.317;6.967;1
+Weidenbach;50.150;7.883;1
+Weiden;49.817;7.300;1
+Weitersbach;49.867;7.317;1
+Welschenbach;50.367;7.067;1
+Wettlingen;49.933;6.400;1
+Weroth;50.460;7.948;0
+Weisenheim am Sand;49.518;8.248;0
+Weisenheim am Berg;49.513;8.154;0
+Weiler;50.150;7.083;0
+#DE;Saarland
+Weiskirchen;49.550;6.817;63
+Weiten;49.530;6.541;12
+#DE;Saxony
+Weinböhla;51.167;13.567;105
+Wermsdorf;51.283;12.950;61
+Weischlitz;50.450;12.067;36
+Weißenberg;51.196;14.659;31
+Weißenborn;50.740;12.471;27
+Wechselburg;51.002;12.777;22
+Werda;50.438;12.305;18
+Stadt Wehlen;50.958;14.031;17
+Weißkeißel;51.494;14.715;15
+Weißig;51.292;13.441;10
+Weifa;51.076;14.361;7
+#DE;Saxony-Anhalt
+Wegeleben;51.884;11.173;31
+Weferlingen;52.312;11.058;24
+Wefensleben;52.183;11.161;22
+Westerhausen;51.806;11.056;22
+Westeregeln;51.963;11.393;21
+Wettin;51.586;11.806;20
+Welsleben;52.003;11.639;19
+Weißandt-Gölzau;51.671;12.073;14
+Wellen;52.145;11.441;13
+Wetterzeube;51.000;12.017;11
+Weddersleben;51.765;11.085;11
+Wengelsdorf;51.281;12.042;10
+Werben;52.860;11.982;9
+Westdorf;51.736;11.435;8
+Welbsleben;51.707;11.424;8
+Wethau;51.137;11.857;7
+Wettelrode;51.516;11.287;6
+Wenze;52.564;11.134;6
+Weißenschirmbach;51.314;11.551;5
+Wedderstedt;51.840;11.244;5
+#DE;Schleswig-Holstein
+Westerland;54.908;8.303;125
+Wentorf bei Hamburg;53.495;10.254;121
+Westerrönfeld;54.280;9.650;52
+Jarplund-Weding;54.737;9.418;44
+Wesselburen;54.212;8.924;31
+Wees;54.806;9.517;22
+Weddingstedt;54.234;9.091;22
+Elsdorf-Westermühlen;54.267;9.517;18
+Westensee;54.275;9.896;16
+Wewelsfleth;53.845;9.405;15
+Wesseln;54.210;9.076;14
+Westerhorn;53.857;9.680;13
+Wendtorf;54.412;10.290;11
+Wester-Ohrstedt;54.508;9.186;11
+Weddelbrook;53.903;9.829;10
+Weede;53.923;10.371;10
+Wesenberg;53.833;10.550;10
+Westerdeichstrich;54.161;8.864;9
+Westerau;53.777;10.488;8
+Wensin;53.983;10.417;8
+Klein Wesenberg;53.813;10.551;8
+Westerholz;54.490;9.273;7
+Wentorf;53.677;10.475;7
+Westerrade;53.935;10.460;5
+Welmbüttel;54.197;9.247;5
+Weesby;54.833;9.150;5
+Westre;54.850;8.983;4
+Westermoor;53.914;9.624;4
+Welt;54.302;8.795;2
+Wesselburener Deichhausen;54.176;8.938;2
+Wesselburenerkoog;54.244;8.871;1
+Westerhever;54.382;8.677;1
+Westerborstel;54.220;9.260;1
+Wennbüttel;54.133;9.333;1
+Westerholz;54.816;9.672;0
+#DE;State of Berlin
+Wedding;52.547;13.356;853
+Weißensee;52.556;13.466;477
+Westend;52.517;13.276;413
+#DE;Thuringia
+Wenigenjena;50.932;11.600;119
+Weida;50.774;12.060;85
+Weißensee;51.200;11.069;37
+Wernshausen;50.724;10.351;31
+Günthersleben-Wechmar;50.894;10.770;30
+Weißenborn-Lüderode;51.532;10.419;15
+Weißenborn;50.924;11.879;13
+Weilar;50.767;10.150;9
+Wernburg;50.678;11.602;8
+Werningshausen;51.140;11.001;7
+Weberstedt;51.108;10.511;6
+Westhausen;50.316;10.662;6
+Westhausen;51.017;10.683;5
+Westgreußen;51.239;10.919;4
+Weira;50.700;11.717;4
+Wehnde;51.483;10.317;4
+Weißendorf;50.683;12.000;4
+Weißbach;50.817;11.783;0
+#DM;Saint Andrew Parish
+Wesley;15.567;-61.317;19
+#ET;Amhara
+Debre Werk’;10.667;38.167;106
+#FI;Uusimaa
+Westend;60.164;24.798;33
+#FM;Chuuk
+Weno;7.446;151.841;139
+#FR;Grand Est
+Stiring-Wendel;49.202;6.932;131
+Weyersheim;48.716;7.801;31
+Weitbruch;48.755;7.779;26
+Wettolsheim;48.058;7.298;17
+Westhoffen;48.604;7.443;16
+Husseren-Wesserling;47.884;6.990;10
+Westhalten;47.957;7.260;8
+Werentzhouse;47.518;7.355;6
+Weiterswiller;48.854;7.412;6
+Wentzwiller;47.551;7.479;6
+Weislingen;48.921;7.254;6
+Weyer;48.855;7.160;5
+Weinbourg;48.871;7.441;5
+#FR;Hauts-de-France
+Sainghin-en-Weppes;50.564;2.898;56
+Wervicq-Sud;50.775;3.042;44
+Fournes-en-Weppes;50.585;2.888;20
+Ennetières-en-Weppes;50.635;2.940;12
+Radinghem-en-Weppes;50.619;2.909;11
+Acquin-Westbécourt;50.728;2.090;6
+West-Cappel;50.930;2.506;5
+#GB;England
+Wealdstone;51.600;-0.337;185
+West Drayton;51.500;-0.467;144
+Harrow Weald;51.611;-0.337;143
+West Wickham;51.367;-0.017;143
+West Derby;53.433;-2.910;138
+Wetherby;53.928;-1.387;136
+West Watford;51.657;-0.417;128
+Westbourne;51.521;-0.194;117
+West End;51.512;-0.144;115
+Wells;51.208;-2.649;111
+West End of London;51.514;-0.155;106
+Westergate;50.840;-0.671;98
+Clayton West;53.595;-1.611;81
+West Thurrock;51.478;0.277;78
+Wendover;51.762;-0.740;77
+West Kirby;53.373;-3.184;77
+West Mersea;51.778;0.919;71
+Westgate on Sea;51.382;1.337;66
+Market Weighton;53.863;-0.665;64
+West Hallam;52.971;-1.358;63
+Weaverham;53.260;-2.573;61
+Wellesbourne Mountford;52.192;-1.610;60
+Wem;52.858;-2.718;59
+Wellesbourne;52.197;-1.591;58
+West Kingsdown;51.343;0.261;55
+West Clandon;51.261;-0.503;54
+West Byfleet;51.338;-0.506;51
+West End;50.927;-1.333;42
+West Bay;50.711;-2.761;41
+Tenbury Wells;52.311;-2.596;38
+Westerham;51.266;0.069;33
+Welwyn;51.833;-0.214;33
+West Bergholt;51.912;0.850;32
+Appleby-in-Westmorland;54.577;-2.490;30
+Welham Green;51.735;-0.221;30
+West Wellow;50.973;-1.583;29
+Weedon Bec;52.230;-1.084;27
+Westcott;51.224;-0.372;25
+West Rainton;54.817;-1.500;23
+West Malling;51.293;0.409;23
+Much Wenlock;52.596;-2.557;22
+Wells-next-the-Sea;52.952;0.851;22
+Westoning;51.981;-0.497;21
+Weston Turville;51.792;-0.758;21
+Weeting;52.464;0.615;18
+Wembury;50.323;-4.075;18
+West Walton;52.698;0.174;17
+West Haddon;52.342;-1.078;17
+Westonzoyland;51.109;-2.928;17
+West Horndon;51.570;0.340;16
+Wetheral;54.884;-2.833;16
+Wedmore;51.227;-2.812;14
+West Horsley;51.260;-0.456;13
+Westwood;51.335;-2.280;12
+West Coker;50.919;-2.687;12
+Weobley;52.160;-2.875;11
+Blackheath Westcombe;51.475;0.017;11
+Welford;52.417;-1.059;10
+Little Weighton;53.790;-0.507;10
+Westcliff-on-Sea;51.544;0.692;10
+Welland;52.058;-2.299;9
+West Wittering;50.781;-0.896;9
+Weston;53.067;-2.400;8
+Edith Weston;52.638;-0.632;8
+West Runton;52.938;1.244;8
+Westbury-sub-Mendip;51.236;-2.717;8
+Westhead;53.563;-2.844;8
+West Butterwick;53.542;-0.742;8
+Wetwang;54.017;-0.577;8
+Weston upon Trent;52.848;-1.401;8
+West Meon;51.012;-1.088;7
+West Felton;52.825;-2.974;7
+Wethersfield;51.954;0.489;7
+West Pennard;51.141;-2.647;7
+Weston under Penyard;51.908;-2.537;7
+Wexham Street;51.543;-0.573;7
+Wereham;52.586;0.481;7
+Westbury;52.679;-2.954;7
+Westhumble;51.255;-0.335;6
+Welbourn;53.076;-0.559;6
+West Stockwith;53.443;-0.814;6
+Weyhill;51.219;-1.550;6
+Hail Weston;52.245;-0.294;6
+West Chinnock;50.918;-2.759;6
+Westerleigh;51.516;-2.434;6
+Witton le Wear;54.676;-1.774;6
+Weybourne;52.943;1.141;5
+Welney;52.523;0.248;5
+Wellow;51.324;-2.374;5
+Weeton;53.822;-2.939;5
+Weston on the Green;51.864;-1.229;5
+West Wratting;52.143;0.347;5
+Wentworth;53.478;-1.415;4
+West Ilsley;51.540;-1.324;3
+Weston Underwood;52.146;-0.739;0
+Werrington;50.667;-4.367;0
+Wendron;50.133;-5.250;0
+Welton;53.732;-0.552;0
+Wellington;52.129;-2.742;0
+Welford;51.457;-1.411;0
+Eyton upon the Weald Moors;52.733;-2.517;0
+Wentworth;52.385;0.175;0
+#GB;Scotland
+Westhill;57.153;-2.280;121
+Westhill;57.473;-4.149;54
+Bridge of Weir;55.856;-4.579;49
+West Kilbride;55.690;-4.858;48
+West Calder;55.852;-3.570;31
+Wemyss Bay;55.876;-4.889;26
+East Wemyss;56.160;-3.064;20
+West Linton;55.750;-3.356;15
+Westquarter;55.991;-3.740;12
+West Barns;55.994;-2.553;7
+Coaltown of Wemyss;56.151;-3.089;6
+Wellbank;56.524;-2.860;6
+#GB;Wales
+Welshpool;52.660;-3.147;68
+Llandrindod Wells;52.242;-3.379;53
+Builth Wells;52.149;-3.405;28
+Wenvoe;51.448;-3.264;12
+Llanwrtyd Wells;52.107;-3.639;6
+#GM;Lower River
+Wellingara Ba;13.417;-15.400;15
+#GY;Mahaica-Berbice
+Fort Wellington;6.392;-57.596;1
+#HK;Kowloon City
+Kowloon West End;22.328;114.185;747
+#HK;Sham Shui Po District
+Tai Hang Estate (East & West);22.332;114.171;73
+Cullinan West;22.327;114.154;53
+#HU;Budapest
+Wekerletelep;47.456;19.126;115
+#ID;Banten
+Cikiruh Wetan;-6.826;105.876;0
+Weru;-6.462;105.839;0
+#ID;Central Java
+Wedarijaksa;-6.682;111.072;0
+Lodan Wetan;-6.785;111.609;0
+Genteng Wetan;-7.367;108.866;0
+Bancak Wetan;-6.556;110.986;0
+Ploso Wetan;-7.189;111.411;0
+Balong Wetan;-7.001;111.261;0
+Mojo Wetan;-7.031;111.368;0
+Karang Wetan;-6.812;111.175;0
+Kincir Wetan;-6.701;111.120;0
+Bakaran Wetan;-6.707;111.135;0
+Ketitang Wetan;-6.711;111.190;0
+Dresi Wetan;-6.713;111.276;0
+Weton;-6.733;111.370;0
+Kaliombo Wetan;-6.787;111.362;0
+Lambangan Wetan;-6.829;111.367;0
+Pondokrejo Wetan;-6.837;111.324;0
+Trahan Wetan;-6.637;111.482;0
+Mentoro Wetan;-6.699;111.490;0
+Pandangan Wetan;-6.670;111.590;0
+Kerep Wetan;-6.756;111.390;0
+Weru;-6.947;111.418;0
+Cimanggu Wetan;-7.351;108.841;0
+#ID;East Java
+Tuwiri Wetan;-6.874;111.977;0
+Sumbermanjing Wetan;-8.281;112.690;0
+Ramban Wetan;-7.778;114.026;0
+Gondanglegi Wetan;-8.180;112.641;0
+Gedog Wetan;-8.200;112.695;0
+Wedoro;-7.351;112.751;0
+Tekik Wetan;-8.225;111.957;0
+Tempursari Wetan;-8.052;112.489;0
+Wanglu Wetan;-7.024;111.733;0
+Wedeng;-7.046;112.422;0
+Deket Wetan;-7.118;112.444;0
+Krajan Wetan;-8.088;113.242;0
+Genting Wetan Krajan;-8.365;114.163;0
+Sumbersari Wetan;-8.174;113.718;0
+Gambiran Wetan;-8.155;113.809;0
+Klayu Wetan;-8.184;113.801;0
+Kepuh Wetan;-8.249;114.357;0
+Krajan Dua Dawuan Wetan;-8.149;113.278;0
+Tanggul Wetan;-8.172;113.471;0
+Weden;-6.830;111.679;0
+Krajan Weden;-6.980;111.722;0
+Krajan Prunggahan Wetan;-6.938;112.049;0
+Leran Wetan;-6.923;112.154;0
+Weru;-6.880;112.451;0
+Ngulung Wetan;-8.293;111.487;0
+Sumbergesing Wetan;-8.299;112.660;0
+Krajan Puger Wetan;-8.373;113.479;0
+Krajan Wetan Tanjungrejo;-8.344;113.568;0
+Curahlele Wetan;-8.245;113.546;0
+Margo Wetan;-8.271;111.711;0
+Suko Wetan;-8.111;111.680;0
+Kasreman Wetan;-8.146;111.841;0
+Welahan;-8.209;111.784;0
+Ngulan Wetan;-8.063;111.752;0
+Gempolan Wetan;-8.114;111.858;0
+Jabung Wetan;-7.742;113.487;0
+Krajan Wetan Wonojoyo;-7.823;112.079;0
+#ID;East Nusa Tenggara
+Wera;-8.340;120.720;0
+Wekmurak;-9.562;124.720;0
+Weetobula;-9.441;119.232;0
+Welibo;-9.726;119.340;0
+Wengaingo;-9.733;119.346;0
+Welamosa;-8.606;121.718;0
+Weetombo;-9.566;119.128;0
+Weekombaka;-9.510;119.142;0
+Weekaka;-9.566;119.221;0
+Weegaingo;-9.528;119.352;0
+Weerame;-9.542;119.288;0
+Weelimbu;-9.562;119.337;0
+Weepanapi;-9.574;119.446;0
+Weepangali;-9.427;119.263;0
+Werang;-8.649;120.011;0
+Weleng;-8.405;120.523;0
+Wewoloe;-8.532;121.260;0
+Were;-8.873;121.060;0
+Welai;-8.235;124.561;0
+Werangrae;-8.179;123.764;0
+Weikoro;-8.199;123.828;0
+Werangere;-8.301;123.261;0
+Wewit;-8.302;123.157;0
+#ID;Maluku
+Werinama;-3.503;130.111;0
+#ID;North Maluku
+Weda;0.330;127.874;0
+#ID;West Java
+Werasari;-7.036;108.235;0
+Nagrog Wetan;-7.207;107.947;0
+Cogreg Wetan;-7.219;107.937;0
+Parakanhonje Wetan;-7.280;108.194;0
+Desa Werasari;-7.280;108.317;0
+Warung Wetan;-7.317;108.307;0
+Desa Wetan Ciakar;-7.194;108.355;0
+Utama Wetan;-7.322;108.382;0
+Wedangtemu;-7.071;108.394;0
+Cikadu Wetan;-7.020;108.666;0
+Parenca Wetan;-7.044;108.729;0
+#ID;West Papua
+Weriagar;-2.271;132.891;0
+#IE;Connacht
+Westport;53.800;-9.517;62
+#IE;Munster
+Newcastle West;52.449;-9.061;66
+Passage West;51.871;-8.335;58
+#IL;Jerusalem
+West Jerusalem;31.782;35.220;4000
+#IN;Mizoram
+West Bunghmun;23.180;92.487;11
+#IT;Trentino-Alto Adige
+La Valle - Wengen;46.658;11.924;12
+#KM;Grande Comore
+Wela;-11.654;43.281;10
+#LK;Uva Province
+Wellawaya;6.737;81.103;100
+#LU;Clervaux
+Weiswampach;50.137;6.075;7
+#LU;Grevenmacher
+Wecker;49.695;6.385;7
+#LU;Luxembourg
+Neudorf-Weimershof;49.626;6.169;70
+Weimerskirch;49.628;6.136;25
+Weiler-la-Tour;49.541;6.201;5
+#LU;Remich
+Wellenstein;49.524;6.342;7
+#LU;Wiltz
+Weidingen;49.971;5.939;8
+#ML;Ségou
+Werekela;14.333;-5.945;0
+#MM;Chin State
+Webula;23.017;93.917;10
+#MM;Shan State
+Wein Nawng;21.836;98.587;27
+Man Wein;21.941;98.982;17
+#MM;Yangon
+Ywar Ma West;16.897;96.092;307
+Kyo Kone West;16.873;96.113;123
+Kyar Inn West;17.174;96.138;114
+Kan Nar West;16.881;96.093;95
+Hpaung Gyi West;17.328;96.173;72
+Wet Kaik;16.374;96.233;46
+Ma Lit West;16.987;96.238;26
+Ka Li Htaw West;17.137;96.220;25
+Wea Gyi;16.639;96.461;22
+Zay Kone West;16.886;96.102;21
+Ah Waing West;17.006;96.253;16
+#MX;México
+Colonia Wenceslao Labra;19.828;-99.124;12
+#NC;Loyalty Islands
+Wé;-20.917;167.265;104
+#NL;Drenthe
+Westerbork;52.850;6.608;46
+Weiteveen;52.672;6.987;15
+Westlaren;53.085;6.665;14
+Weerdinge;52.819;6.918;6
+#NL;Friesland
+De Westereen;53.257;6.036;52
+Westeinde;53.209;5.768;39
+West-Terschelling;53.359;5.215;25
+Westergeast;53.292;6.085;6
+Weidum;53.146;5.743;5
+#NL;Gelderland
+Wezep;52.462;5.999;139
+Wehl;51.961;6.211;70
+Westervoort;51.956;5.972;56
+Malburgen West;51.968;5.897;42
+Welgelegen;52.214;5.976;38
+Westenenk;52.196;5.957;37
+Geldermalsen-West;51.880;5.280;26
+Wekerom;52.112;5.714;25
+Westeneng;52.127;5.715;13
+Nieuw-Wehl;51.968;6.174;13
+#NL;Groningen
+Westerlee;53.146;6.987;13
+Wedde;53.069;7.079;6
+#NL;Limburg
+Well;51.550;6.089;25
+Wessem;51.160;5.881;20
+Wellerlooi;51.534;6.136;12
+#NL;North Brabant
+Werkendam;51.810;4.894;112
+Westerhoven;51.333;5.396;16
+Welberg;51.577;4.331;14
+Wernhout;51.455;4.642;10
+Weebosch;51.308;5.294;5
+#NL;North Holland
+Amsterdam Nieuw-West;52.356;4.806;1517
+Amsterdam-West;52.378;4.866;1438
+Grachtengordel West;52.376;4.888;65
+Wervershoof;52.730;5.158;63
+Westzaan;52.464;4.772;51
+Westelijke Eilanden;52.387;4.888;29
+Weteringbuurt;52.361;4.891;24
+Haarlemmerbuurt-West;52.383;4.886;24
+Westerdokseiland;52.386;4.892;18
+Westwoud;52.685;5.135;13
+Westerland;52.894;4.929;10
+De Weere;52.727;4.994;8
+Westbeemster;52.575;4.899;8
+West-Graftdijk;52.554;4.796;8
+Zwaagdijk-West;52.675;5.054;6
+#NL;Overijssel
+Westerhaar-Vriezenveensewijk;52.456;6.624;45
+Weerselo;52.352;6.857;7
+Welsum;52.336;6.092;6
+#NL;South Holland
+Oude Wetering;52.214;4.644;31
+Capelle-West;51.917;4.567;24
+Westmaas;51.787;4.475;18
+Weijpoort;52.082;4.803;14
+Weerestein;52.304;4.589;11
+Nieuwe Wetering;52.208;4.618;6
+#NL;Utrecht
+Werkhoven;52.025;5.244;20
+Westbroek;52.150;5.125;12
+#NL;Zeeland
+Wemeldinge;51.518;3.997;29
+Westkapelle;51.529;3.440;25
+Westdorpe;51.233;3.826;21
+West-Souburg;51.464;3.592;18
+Westerzicht;51.463;3.587;16
+#NZ;Auckland
+West Harbour;-36.818;174.610;121
+Western Heights;-36.878;174.610;99
+Westmere;-36.855;174.720;22
+Wellsford;-36.283;174.517;21
+#NZ;Canterbury
+West End;-44.388;171.220;29
+West Melton;-43.517;172.367;27
+Westmorland;-43.578;172.600;22
+West Eyreton;-43.350;172.383;16
+#NZ;Manawatu-Wanganui
+West End;-40.366;175.598;55
+#NZ;Otago
+Weston;-45.083;170.917;12
+#NZ;Taranaki Region
+Westown;-39.071;174.062;48
+Welbourn;-39.072;174.091;36
+#NZ;Waikato Region
+Hamilton West;-37.788;175.270;14
+#NZ;Wellington Region
+Wellington Central;-41.288;174.775;34
+#NZ;West Coast
+Westport;-41.753;171.604;46
+#PH;Cagayan Valley
+Nabannagan West;18.072;121.536;36
+Masipi West;17.379;121.839;31
+Ramos West;16.698;121.614;30
+#PH;Calabarzon
+Maugat West;13.861;121.283;26
+#PH;Central Luzon
+Santa Ines West;15.557;120.464;58
+#PH;Cordillera
+Cosili West;17.583;120.643;15
+#PH;Ilocos
+Pasibi West;15.859;120.379;32
+Caronoan West;16.263;120.446;26
+Halog West;16.367;120.415;25
+Bacundao Weste;15.915;120.477;23
+#PL;Greater Poland
+Węglew;52.234;18.165;9
+#PL;Lesser Poland
+Węgrzce Wielkie;50.015;20.111;15
+Węglówka;49.734;20.086;11
+#PL;Lower Silesia
+Węgliniec;51.288;15.229;30
+Węgry;50.929;17.040;6
+#PL;Lublin
+Werbkowice;50.754;23.764;30
+#PL;Mazovia
+Węgrów;52.400;22.016;125
+#PL;Opole Voivodeship
+Węgry;50.743;18.017;10
+#PL;Pomerania
+Żabianka-Wejhera-Jelitkowo-Tysiąclecia;54.423;18.574;145
+#PL;Silesia
+Węgierska Górka;49.608;19.116;42
+#PL;Subcarpathia
+Wesoła;49.800;22.100;20
+Węgierka;49.889;22.560;9
+#PL;Warmia-Masuria
+Węgorzewo;54.216;21.737;119
+#PL;West Pomerania
+Węgorzyno;53.541;15.560;30
+#SA;Al-Qassim Region
+Wed Alnkil;25.427;42.834;15
+#SG;
+West Coast Village;1.317;103.750;69
+#SL;Eastern Province
+Weima;8.170;-10.947;40
+#SR;Paramaribo District
+Welgelegen;5.842;-55.219;193
+Weg naar Zee;5.871;-55.215;160
+#US;Alabama
+Wetumpka;32.544;-86.212;80
+West End-Cobb Town;33.653;-85.874;35
+Weaver;33.752;-85.811;31
+Selmont-West Selmont;32.378;-87.007;27
+Westover;33.350;-86.536;15
+Webb;31.260;-85.273;14
+West Blocton;33.118;-87.125;13
+Wedowee;33.309;-85.485;8
+West Point;34.239;-86.959;6
+#US;Arizona
+West Sedona;34.867;-111.805;113
+Valencia West;32.132;-111.114;94
+Wellton;32.673;-114.147;29
+Wenden;33.823;-113.542;7
+#US;Arkansas
+Helena-West Helena;34.529;-90.590;111
+West Helena;34.551;-90.642;77
+West Fork;35.924;-94.189;25
+West Crossett;33.141;-91.994;13
+Weiner;35.620;-90.898;7
+#US;California
+West Hills;34.197;-118.644;414
+West Hollywood;34.090;-118.362;362
+Westpark;33.685;-117.814;230
+West Athens;33.923;-118.303;87
+Westlake Village;34.146;-118.806;85
+West Modesto;37.618;-121.039;57
+West Rancho Dominguez;33.894;-118.271;57
+Indian Wells;33.718;-116.343;53
+West Menlo Park;37.434;-122.203;37
+Weaverville;40.731;-122.942;36
+Weedpatch;35.238;-118.915;27
+Weldon;35.666;-118.290;26
+West Bishop;37.361;-118.455;26
+Weed;41.423;-122.386;26
+Westmorland;33.037;-115.621;23
+Westwood;34.056;-118.431;20
+Westwood;40.306;-121.006;16
+Westhaven-Moonstone;41.045;-124.102;12
+West Park;36.710;-119.851;12
+West Point;38.399;-120.527;7
+Westley;37.549;-121.199;6
+#US;Colorado
+Welby;39.837;-104.959;148
+Wellington;40.704;-105.009;78
+West Pleasant View;39.733;-105.179;38
+Cheyenne Wells;38.821;-102.353;8
+Westcliffe;38.135;-105.466;6
+#US;Connecticut
+Weatogue;41.844;-72.828;28
+West Simsbury;41.873;-72.858;24
+Westbrook Center;41.280;-72.443;24
+#US;Florida
+West Hollywood;26.021;-80.184;608
+Horizon West;28.434;-81.623;140
+Westwood Lake;25.729;-80.373;118
+West Perrine;25.606;-80.363;106
+Westview;25.882;-80.242;96
+Rotonda West;26.884;-82.290;88
+North Weeki Wachee;28.550;-82.559;85
+West Gate;26.703;-80.098;80
+West Vero Corridor;27.638;-80.486;71
+Wedgefield;28.488;-81.077;67
+Viera West;28.245;-80.734;66
+West Miami;25.757;-80.296;60
+Cocoa West;28.359;-80.771;59
+Zephyrhills West;28.231;-82.206;59
+West Samoset;27.469;-82.557;56
+West Bradenton;27.503;-82.614;42
+West DeLand;29.016;-81.333;35
+Wellborn;30.231;-82.820;27
+Wewahitchka;30.113;-85.200;20
+Weeki Wachee Gardens;28.534;-82.630;11
+Webster;28.610;-82.055;10
+Welaka;29.479;-81.671;7
+#US;Georgia
+Port Wentworth;32.149;-81.163;76
+West Point;32.878;-85.183;37
+West Point;32.793;-83.807;32
+West Warrenton;33.412;-82.675;23
+#US;Hawaii
+West Loch Estates;21.372;-158.024;55
+#US;Idaho
+Weiser;44.251;-116.969;53
+Wendell;42.776;-114.704;27
+#US;Illinois
+West Town;41.894;-87.675;864
+West Ridge;42.000;-87.693;722
+Lower West Side;41.854;-87.666;344
+West Lawn;41.773;-87.722;327
+West Englewood;41.778;-87.667;322
+West Elsdon;41.794;-87.725;192
+West Garfield Park;41.881;-87.729;177
+Western Springs;41.810;-87.901;134
+West Frankfort;37.898;-88.931;81
+West Dundee;42.098;-88.283;74
+West Peoria;40.693;-89.628;44
+Westville;40.042;-87.639;31
+Wenona;41.053;-89.050;10
+West Salem;38.521;-88.005;9
+West City;37.994;-88.935;7
+Westfield;39.456;-87.996;6
+#US;Indiana
+Westville;41.541;-86.901;57
+West Terre Haute;39.465;-87.450;22
+Westport;39.176;-85.573;14
+North Webster;41.326;-85.698;12
+West Lebanon;40.270;-87.387;7
+West College Corner;39.568;-84.816;6
+Westpoint;40.345;-87.043;6
+West Baden Springs;38.565;-86.611;6
+#US;Iowa
+Webster City;42.469;-93.816;78
+West Liberty;41.570;-91.264;37
+West Burlington;40.825;-91.157;30
+West Union;42.963;-91.808;24
+West Branch;41.671;-91.347;23
+Wellman;41.464;-91.838;14
+West Point;40.717;-91.450;10
+West Bend;42.957;-94.441;8
+Wellsburg;42.459;-92.939;7
+#US;Kansas
+Wellington;37.265;-97.372;80
+Wellsville;38.718;-95.082;18
+Westwood;39.041;-94.617;17
+Westmoreland;39.394;-96.414;8
+Weir;37.310;-94.772;6
+#US;Kentucky
+Westwood;38.483;-82.670;47
+West Liberty;37.921;-83.260;33
+West Buechel;38.197;-85.663;13
+West Point;38.000;-85.944;9
+Westwood;38.280;-85.583;7
+Wellington;38.216;-85.669;6
+#US;Louisiana
+West Monroe;32.518;-92.148;130
+Westwego;29.906;-90.142;85
+Westlake;30.242;-93.251;46
+Welsh;30.236;-92.823;32
+Westminster;30.414;-91.088;30
+West Ferriday;31.640;-91.573;15
+Welcome;30.059;-90.868;8
+#US;Maine
+Wells Beach Station;43.324;-70.591;102
+West Paris;44.324;-70.574;18
+West Kennebunk;43.409;-70.581;12
+Westport;43.899;-69.708;8
+Westfield;46.570;-67.923;6
+#US;Maryland
+Westphalia;38.823;-76.833;73
+West Ocean City;38.331;-75.107;44
+West Laurel;39.101;-76.900;42
+Westfield;39.359;-76.551;31
+Westgate;39.284;-76.707;26
+West Forest Park;39.320;-76.692;22
+West Hills;39.297;-76.707;19
+Westernport;39.485;-79.045;18
+West Arlington;39.337;-76.695;18
+Greenmount West;39.309;-76.612;17
+Westport;39.262;-76.636;13
+#US;Massachusetts
+Westfield;42.125;-72.750;417
+West Roxbury;42.279;-71.150;304
+Head of Westport;41.621;-71.062;148
+Westwood;42.214;-71.225;140
+Weston;42.367;-71.303;117
+Webster;42.050;-71.880;114
+West Newton;42.350;-71.233;93
+West Cambridge/Harvard Square;42.372;-71.119;80
+West Boylston;42.367;-71.786;76
+Westminster;42.546;-71.911;70
+West Bridgewater;42.019;-71.008;68
+West Fens;42.343;-71.098;65
+West Somerville/Davis Square;42.396;-71.123;64
+West Concord;42.458;-71.395;60
+West Yarmouth;41.650;-70.241;60
+North Westport;41.660;-71.088;46
+Wenham;42.604;-70.891;45
+West Newbury;42.801;-70.990;42
+Westborough;42.270;-71.616;40
+Wellfleet;41.938;-70.033;28
+West Tisbury;41.381;-70.674;25
+West Dennis;41.665;-70.173;22
+Weweantic;41.735;-70.732;21
+West Wareham;41.790;-70.760;21
+West Falmouth;41.604;-70.634;17
+West Barnstable;41.706;-70.374;15
+Westhampton;42.303;-72.775;15
+West Stockbridge;42.346;-73.366;14
+West Brookfield;42.235;-72.141;14
+West Chatham;41.681;-69.991;14
+Wendell;42.548;-72.397;10
+#US;Michigan
+Westwood;42.303;-85.634;87
+West Monroe;41.914;-83.432;35
+West Ishpeming;46.484;-87.701;27
+West Branch;44.276;-84.239;21
+Webberville;42.667;-84.174;13
+Weidman;43.688;-84.969;10
+Westphalia;42.929;-84.799;9
+#US;Minnesota
+Wells;43.746;-93.729;22
+West Concord;44.154;-92.900;8
+Westbrook;44.042;-95.436;7
+Welcome;43.667;-94.619;7
+#US;Mississippi
+West Point;33.608;-88.650;110
+West Hattiesburg;31.319;-89.375;59
+Wesson;31.701;-90.398;19
+Webb;33.947;-90.344;5
+#US;Missouri
+West Plains;36.728;-91.852;123
+Webb City;37.146;-94.463;112
+Weldon Spring;38.713;-90.689;56
+Wellston;38.673;-90.299;23
+Weatherby Lake;39.238;-94.696;18
+Weston;39.411;-94.902;17
+Wellsville;39.072;-91.570;12
+South West City;36.513;-94.611;10
+Wellington;39.134;-93.983;8
+West Alton;38.865;-90.223;5
+#US;Montana
+Helena Valley West Central;46.663;-112.060;79
+West Glendive;47.111;-104.750;19
+Bonner-West Riverside;46.877;-113.887;17
+Helena West Side;46.597;-112.113;16
+West Yellowstone;44.662;-111.104;13
+#US;Nebraska
+West Point;41.842;-96.709;34
+Weeping Water;40.870;-96.141;11
+#US;Nevada
+West Wendover;40.739;-114.073;43
+Wells;41.112;-114.964;13
+#US;New Hampshire
+Weare;43.095;-71.731;86
+Westmoreland;42.962;-72.442;19
+Webster;43.329;-71.718;17
+West Swanzey;42.870;-72.322;13
+Wentworth;43.872;-71.914;8
+#US;New Jersey
+Weehawken;40.770;-74.020;141
+West Freehold;40.242;-74.301;136
+Westwood;40.991;-74.033;112
+West Long Branch;40.290;-74.018;80
+Westville;40.845;-74.300;44
+Westville;39.868;-75.132;42
+Beach Haven West;39.670;-74.232;39
+Leisure Village West-Pine Lake Park;40.004;-74.266;35
+West Belmar;40.169;-74.035;25
+Wenonah;39.795;-75.149;23
+Cedar Glen West;40.042;-74.293;13
+Weston;40.522;-74.578;12
+West Cape May;38.939;-74.942;10
+West Wildwood;39.002;-74.824;6
+West Caldwell;40.849;-74.297;0
+#US;New Mexico
+West Hammond;36.681;-108.049;28
+#US;New York
+Upper West Side;40.787;-73.975;2270
+West Village;40.734;-74.009;325
+West Henrietta;43.040;-77.662;117
+West Haverstraw;41.210;-73.985;104
+Westerleigh;40.621;-74.132;89
+Westmere;42.691;-73.869;73
+West Glens Falls;43.300;-73.684;71
+West Point;41.391;-73.956;68
+Wesley Hills;41.159;-74.070;59
+West Hills;40.816;-73.432;56
+Webster;43.212;-77.430;55
+West Sayville;40.728;-73.098;50
+West Elmira;42.078;-76.845;50
+Westvale;43.039;-76.218;50
+Wellsville;42.876;-74.272;48
+Old Westbury;40.789;-73.600;47
+West Bay Shore;40.709;-73.281;46
+Wellsville;42.122;-77.948;45
+West Nyack;41.096;-73.973;34
+Westfield;42.322;-79.578;31
+Westhampton;40.825;-72.666;31
+West Sand Lake;42.643;-73.609;27
+Jamestown West;42.089;-79.281;24
+Greenport West;41.102;-72.372;21
+West Carthage;43.974;-75.615;21
+West End;42.469;-75.094;19
+West Hurley;41.997;-74.105;19
+Weedsport;43.049;-76.563;18
+Westons Mills;42.062;-78.377;18
+Westhampton Beach;40.803;-72.615;17
+Weston Mills;42.076;-78.373;15
+Plattsburgh West;44.683;-73.503;14
+Cortland West;42.594;-76.226;14
+West Winfield;42.885;-75.193;9
+West Farms;40.840;-73.878;8
+Wellsburg;42.016;-76.727;6
+West Chazy;44.821;-73.507;5
+West Valley;42.403;-78.610;5
+Westport;44.184;-73.436;5
+#US;North Carolina
+West Raleigh;35.787;-78.664;3388
+Weddington;35.022;-80.761;105
+Wesley Chapel;35.007;-80.675;84
+Wendell;35.781;-78.370;63
+Welcome;35.903;-80.257;42
+Westport;35.501;-80.979;40
+Weaverville;35.697;-82.561;39
+Wentworth;36.400;-79.774;28
+Weldon;36.427;-77.596;16
+West Marion;35.658;-82.025;13
+West Jefferson;36.404;-81.493;13
+West Canton;35.538;-82.858;12
+South Weldon;36.416;-77.603;7
+#US;Ohio
+West Carrollton City;39.672;-84.252;133
+Van Wert;40.869;-84.584;108
+Wellston;39.123;-82.533;55
+Wellington;41.169;-82.218;49
+West Milton;39.963;-84.328;47
+West Jefferson;39.945;-83.269;43
+Wellsville;40.603;-80.649;34
+West Union;38.795;-83.545;32
+West Portsmouth;38.758;-83.029;31
+West Lafayette;40.275;-81.751;23
+West Hill;41.233;-80.519;23
+West Liberty;40.252;-83.756;18
+West Unity;41.586;-84.435;16
+Weston;41.345;-83.797;16
+West Salem;40.971;-82.110;15
+West Alexandria;39.745;-84.532;13
+Wetherington;39.364;-84.377;13
+Westfield Center;41.026;-81.933;11
+South Webster;38.813;-82.727;8
+West Mansfield;40.402;-83.545;7
+#US;Oklahoma
+Weatherford;35.526;-98.708;121
+Wewoka;35.159;-96.493;34
+Westville;35.993;-94.568;16
+Wetumka;35.238;-96.242;12
+Weleetka;35.336;-96.136;10
+West Siloam Springs;36.176;-94.575;8
+Wellston;35.694;-97.063;8
+Welling;35.878;-94.901;8
+Welch;36.874;-95.096;6
+Webbers Falls;35.511;-95.130;6
+#US;Oregon
+West Haven-Sylvan;45.516;-122.768;80
+West Slope;45.499;-122.765;66
+West Haven;45.518;-122.770;60
+Weston;45.814;-118.425;6
+#US;Pennsylvania
+West Oak Lane;40.069;-75.166;387
+West Norriton;40.130;-75.379;147
+Allegheny West;40.008;-75.178;142
+Weigelstown;39.984;-76.822;129
+West Mount Airy;40.053;-75.198;126
+West Kensington;39.986;-75.139;115
+West View;40.522;-80.034;67
+Wescosville;40.567;-75.553;59
+Westmont;40.316;-78.952;49
+West Pittston;41.328;-75.793;48
+West York;39.953;-76.751;46
+West Hazleton;40.959;-75.996;45
+West Reading;40.334;-75.947;42
+West Wyomissing;40.325;-75.991;34
+Wellsboro;41.749;-77.301;33
+Wesleyville;42.140;-80.015;32
+West Grove;39.822;-75.827;29
+West Wyoming;41.320;-75.846;27
+West Newton;40.210;-79.767;25
+Wernersville;40.330;-76.081;25
+Weatherly;40.942;-75.830;25
+West Hamburg;40.548;-76.002;20
+West Homestead;40.394;-79.912;19
+West Lawn;40.330;-75.994;17
+Weissport East;40.837;-75.686;16
+West Conshohocken;40.070;-75.316;14
+West Leechburg;40.622;-79.613;13
+West Fairview;40.275;-76.916;13
+West Hills;40.824;-79.543;13
+West Easton;40.679;-75.237;13
+West Mayfield;40.780;-80.338;12
+West Kittanning;40.810;-79.529;11
+Westfield;41.919;-77.539;11
+West Brownsville;40.024;-79.891;10
+Westwood;39.972;-75.853;10
+West Milton;41.020;-76.872;9
+West Middlesex;41.174;-80.453;8
+West Pittsburg;40.933;-80.363;8
+West Nanticoke;41.222;-76.015;7
+West Alexander;40.105;-80.508;6
+Weedville;41.277;-78.492;5
+West Decatur;40.928;-78.278;5
+West Elizabeth;40.271;-79.899;5
+#US;Rhode Island
+West Greenwich;41.637;-71.660;61
+#US;South Carolina
+Welcome;34.827;-82.439;67
+Wellford;34.951;-82.106;25
+Westminster;34.665;-83.097;25
+Wedgewood;33.884;-80.513;16
+Wedgefield;33.893;-80.518;16
+Due West;34.333;-82.388;12
+West Pelzer;34.645;-82.470;9
+#US;South Dakota
+Webster;45.332;-97.520;18
+Wessington Springs;44.079;-98.570;9
+#US;Tennessee
+Westmoreland;36.562;-86.248;23
+#US;Texas
+West University Place;29.718;-95.434;157
+Mineral Wells;32.808;-98.113;148
+Wells Branch;30.446;-97.679;121
+Webster;29.538;-95.118;111
+West Livingston;30.698;-95.002;81
+Westway;31.959;-106.578;42
+West Columbia;29.144;-95.645;39
+West Orange;30.082;-93.758;35
+West Lake Hills;30.298;-97.802;33
+West;31.802;-97.092;29
+George West;28.332;-98.118;26
+Weston Lakes;29.683;-95.936;26
+West Sharyland;26.272;-98.340;23
+Wellington;34.856;-100.214;22
+Weimar;29.703;-96.781;22
+Westworth;32.757;-97.411;21
+West Tawakoni;32.894;-96.029;16
+Western Lake;32.623;-97.812;15
+Westlake;32.991;-97.195;13
+Westminster;33.363;-96.462;9
+Wells;31.489;-94.940;8
+Big Wells;28.573;-99.569;8
+Westover Hills;32.745;-97.414;7
+West Alto Bonito Colonia;26.314;-98.663;7
+Ranchos Penitas West;27.674;-99.611;6
+Ranchos Penitas West Colonia;27.675;-99.603;6
+#US;Utah
+West Haven;41.203;-112.051;119
+West Point;41.118;-112.084;103
+South Weber;41.132;-111.930;70
+Farr West;41.297;-112.028;66
+West Bountiful;40.894;-111.902;55
+Wellsville;41.639;-111.934;36
+Wellington;39.542;-110.735;16
+Wendover;40.737;-114.038;14
+West Mountain;40.061;-111.788;12
+West Wood;39.605;-110.842;8
+#US;Vermont
+West Brattleboro;42.856;-72.603;27
+West Rutland;43.593;-73.045;20
+Weston;43.291;-72.793;6
+Websterville;44.161;-72.470;6
+West Pawlet;43.354;-73.252;5
+#US;Virginia
+Kings Park West;38.814;-77.296;134
+West Gate;38.783;-77.497;80
+West Point;37.532;-76.796;33
+Weyers Cave;38.288;-78.913;25
+Weber City;37.755;-78.284;13
+Weber City;36.623;-82.562;13
+Westlake Corner;37.123;-79.699;10
+#US;Washington
+West Richland;46.304;-119.361;137
+East Wenatchee;47.416;-120.293;137
+West Valley;46.592;-120.605;127
+East Wenatchee Bench;47.426;-120.281;89
+West Side Highway;46.184;-122.917;55
+West Clarkston-Highland;46.403;-117.064;53
+West Pasco;46.245;-119.183;37
+West Longview;46.168;-122.999;27
+Westport;46.890;-124.104;20
+West Wenatchee;47.444;-120.353;16
+South Wenatchee;47.390;-120.290;16
+Weallup Lake;48.110;-122.306;10
+#US;West Virginia
+Westover;39.635;-79.970;42
+Weston;39.038;-80.467;41
+Wellsburg;40.272;-80.610;27
+Welch;37.433;-81.585;20
+Mineral Wells;39.178;-81.512;20
+West Liberty;40.170;-80.594;16
+Webster Springs;38.479;-80.413;10
+West Union;39.296;-80.777;8
+West Hamlin;38.286;-82.196;8
+West Milford;39.201;-80.404;6
+#US;Wisconsin
+West Salem;43.899;-91.081;50
+West Milwaukee;43.013;-87.973;42
+Westby;43.657;-90.854;23
+Weyauwega;44.321;-88.934;19
+West Baraboo;43.474;-89.770;14
+Westfield;43.884;-89.493;12
+Webster;45.877;-92.367;6
+#US;Wyoming
+Vista West;42.867;-106.435;10
+#ZA;Eastern Cape
+Cintsa Mouth West;-32.845;28.116;21
+Wesley;-33.319;27.340;20
+Westville;-33.829;25.486;0
+#ZA;Free State
+Wepener;-29.729;27.038;114
+#ZA;Gauteng
+Welverdiend;-26.388;27.278;32
+Western Areas;-26.350;27.700;23
+#ZA;KwaZulu-Natal
+Weenen;-28.849;30.077;82
+Westbrook;-29.592;31.165;18
+#ZA;Limpopo
+Welverdiend;-24.580;31.326;76
+#ZA;Northern Cape
+Barkly West;-28.535;24.522;116
+Victoria West;-31.404;23.115;83
+Wegdraai;-28.841;21.875;26
+#ZA;Western Cape
+Riebeek West;-33.350;18.870;52
+Wemmershoek;-33.873;19.043;12
+
+wean;Vienna;AT
+wene;Vienna;AT
+wei ye na;Vienna;AT
+weiynna;Vienna;AT
+wei duo li ya da kong ji si ta;Vitória da Conquista;BR
+wei li ya zhen;Vila Velha;BR
+wei ya mang;Viamão;BR
+wei liu gang;Porto Velho;BR
+wei jie bu si ke;Viciebsk;BY
+wen ge hua;Vancouver;CA
+wei duo li ya;Victoria;CA
+wen sha;Windsor;CA
+wen ni bo;Winnipeg;CA
+wen chou;Wenzhou;CN
+wen cou;Wenzhou;CN
+wenchow;Wenzhou;CN
+wenju shehiri;Wenzhou;CN
+wentsjou;Wenzhou;CN
+wen zhou;Wenzhou;CN
+wen ch ang hsien;Wenchang;CN
+wen ch eng chen;Wenchang;CN
+wen chiang;Wenchang;CN
+wencheng;Wenchang;CN
+wen chang;Wenchang;CN
+wen cheng;Wenchang;CN
+wei nan hsien;Weinan;CN
+wej nan;Weinan;CN
+wei nan;Weinan;CN
+wei hai shih;Weihai;CN
+wei hai wei;Weihai;CN
+wej chaj;Weihai;CN
+wei hai;Weihai;CN
+wey hi;Weihai;CN
+wei fang shih;Weifang;CN
+wei hsien;Weifang;CN
+wej fang;Weifang;CN
+wei fang;Weifang;CN
+weipang si;Weifang;CN
+weichow;Huizhou;CN
+weyang si;Yueyang;CN
+wenshan;Wenshan City;CN
+wen shan;Wenshan City;CN
+wei duo li ya de la si tu na si;Las Tunas;CU
+wei si ba deng;Wiesbaden;DE
+wehran;Oran;DZ
+wei ge;Vigo;ES
+werder;Warder;ET
+westminster;City of Westminster;GB
+westjerusalem;West Jerusalem;IL
+wei ji ya ne ge lei mu;Vizianagaram;IN
+wei sha ka pa te nan;Visakhapatnam;IN
+wei jie ya wa da;Vijayawada;IN
+wei luo er;Vellore;IN
+west godavari;Eluru;IN
+werona;Verona;IT
+wei luo na;Verona;IT
+wen jing;Bunkyo;JP
+wensen;Wŏnsan;KP
+wei shan;Ulsan;KR
+werny;Almaty;KZ
+wei t ien;Vientiane;LA
+weiyngcanthn;Vientiane;LA
+wei er niu si;Vilnius;LT
+wejda;Oujda;MA
+wei la ke lu si;Veracruz;MX
+wer a kru s;Veracruz;MX
+wei duo li ya cheng;Ciudad Victoria;MX
+wen de he ke;Windhoek;NA
+wen he ke;Windhoek;NA
+welinton;Wellington;NZ
+wellinton;Wellington;NZ
+weolingtun;Wellington;NZ
+wei ling dun;Wellington;NZ
+wellingtan;Wellington;NZ
+wellingteon;Wellington;NZ
+weliki nowgorod;Velikiy Novgorod;RU
+wedi medani;Wad Medani;SD
+wen ni cha;Vinnytsya;UA
+wei qi tuo;Wichita;US
+westport;Kansas City;US
+wen si dun sai lei mu;Winston-Salem;US
+wei zhen ni ya hai tan;Virginia Beach;US
+wexr ci neiy bich;Virginia Beach;US
+wei en bao;Fort Wayne;US
+weberville;Stockton;US
+westside;Las Vegas;US
+wei te ban ke;Emalahleni;ZA
+wei er ke mu;Welkom;ZA

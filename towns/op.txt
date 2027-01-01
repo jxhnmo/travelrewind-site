@@ -1,0 +1,270 @@
+#AR;Buenos Aires
+Open Door;-34.491;-59.075;50
+#AT;Lower Austria
+Opponitz;47.878;14.823;0
+#AT;Styria
+Oppenberg;47.483;14.267;2
+#BE;Flanders
+Wezembeek-Oppem;50.840;4.494;132
+Opwijk;50.967;4.184;120
+Opglabbeek;51.043;5.583;95
+Opoeteren;51.069;5.656;43
+Opgrimbie;50.942;5.680;36
+Opdorp;51.028;4.218;35
+Ophoven;51.126;5.802;31
+Opitter;51.117;5.647;25
+Oplinter;50.830;4.990;23
+Oppuurs;51.066;4.242;21
+Ophasselt;50.817;3.893;19
+Opbrakel;50.792;3.749;17
+Opvelp;50.810;4.793;11
+#BE;Wallonia
+Ophain-Bois-Seigneur-Isaac;50.666;4.349;43
+Opprebais;50.680;4.798;16
+Opheylissem;50.747;4.977;9
+#BG;Stara Zagora
+Opan;42.217;25.700;5
+#BG;Targovishte
+Opaka;43.450;26.167;30
+#BY;Vitebsk
+Opsa;55.538;26.827;7
+#CH;Zurich
+Grossacker/Opfikon;47.427;8.579;11
+#CO;Huila Department
+Oporapa;2.024;-75.996;111
+#CO;Santander Department
+Santa Helena del Opón;6.340;-73.617;0
+#CZ;Central Bohemia
+Opolany;50.131;15.217;8
+#CZ;Hradec Králové Region
+Opočno;50.267;16.115;32
+#CZ;Moravian-Silesian Region
+Branka u Opavy;49.888;17.883;11
+#CZ;Olomouc Region
+Opatovice;49.499;17.739;8
+#CZ;Pardubice Region
+Opatovice nad Labem;50.145;15.790;30
+Opatov;49.825;16.505;11
+Opatovec;49.805;16.480;7
+#CZ;South Bohemian Region
+Opařany;49.397;14.481;14
+#CZ;South Moravian
+Velké Opatovice;49.612;16.679;34
+Opatovice;49.075;16.641;10
+Opatovice;49.302;16.955;8
+#CZ;Vysocina
+Opatov;49.224;15.662;8
+#DE;Baden-Wurttemberg
+Oppenau;48.473;8.160;50
+Oppenweiler;48.983;9.459;43
+Öpfingen;48.286;9.803;23
+#DE;Bavaria
+Opfenbach;47.633;9.833;23
+#DE;North Rhine-Westphalia
+Oppum;51.322;6.615;129
+#DE;Rheinland-Pfalz
+Oppenheim;49.855;8.360;68
+Oppertshausen;49.950;7.467;1
+#DE;Saxony
+Oppach;51.067;14.500;31
+#DE;Saxony-Anhalt
+Oppin;51.551;12.033;16
+#DE;Thuringia
+Oppurg;50.711;11.653;13
+Oppershausen;51.133;10.450;4
+#ES;Madrid
+Opañel;40.390;-3.722;339
+#FR;Auvergne-Rhône-Alpes
+Optevoz;45.754;5.332;6
+#FR;Occitanie
+Opoul-Périllos;42.867;2.883;6
+#FR;Provence-Alpes-Côte d'Azur
+Opéra;43.294;5.376;41
+Opio;43.669;6.982;21
+Oppède le Vieux;43.828;5.161;13
+#HN;Copán Department
+San Juan de Opoa;14.779;-88.696;97
+#HN;La Paz Department
+Opatoro;14.083;-87.900;76
+#HR;Brod-Posavina
+Oprisavci;45.146;18.216;7
+#HR;Dubrovnik-Neretva
+Opuzen;43.015;17.566;24
+#HR;Istria
+Oprtalj;45.382;13.826;1
+#HR;Primorje-Gorski Kotar
+Opatija;45.337;14.308;57
+Opric;45.309;14.273;7
+#HU;Csongrád
+Ópusztaszer;46.486;20.087;23
+#HU;Szabolcs-Szatmár-Bereg
+Ópályi;47.998;22.326;30
+#ID;East Nusa Tenggara
+Op;-9.915;124.647;0
+#IT;Abruzzo
+Opi;41.778;13.829;3
+#IT;Basilicate
+Oppido Lucano;40.762;15.988;36
+#IT;Calabria
+Oppido Mamertina;38.293;15.984;35
+#IT;Friuli Venezia Giulia
+Opicina;45.688;13.789;80
+#IT;Lombardy
+Opera;45.374;9.211;115
+#IT;Veneto
+Oppeano;45.303;11.180;27
+Ca' degli Oppi;45.295;11.130;13
+#LA;Attapu
+Ban Ôpphagnôpxouakhao;14.823;106.834;9
+#MV;Baa Atholhu
+Open Stage;5.105;73.071;13
+#MX;Michoacán
+Opopeo;19.412;-101.607;101
+#MX;Sinaloa
+El Opochi;25.818;-108.203;10
+#MX;Sonora
+Opodepe;29.926;-110.629;3
+#MX;Veracruz
+Opotzinga;18.554;-97.008;8
+#MX;Yucatán
+Opichén;20.552;-89.857;48
+Opichén;20.950;-89.679;5
+#NA;Kunene Region
+Opuwo;-18.061;13.840;91
+#NG;Bayelsa State
+Oporoma;4.806;6.080;0
+#NG;Enugu State
+Opi;6.782;7.433;112
+#NG;Kwara State
+Araromi-Opin;8.065;5.256;0
+#NG;Rivers State
+Opobo;4.514;7.538;0
+#NL;Friesland
+Opeinde;53.134;6.057;18
+Oppenhuizen;53.012;5.695;11
+#NL;Gelderland
+Opheusden;51.932;5.632;55
+Ophemert;51.845;5.388;14
+Opijnen;51.829;5.299;11
+#NL;Groningen
+Opende;53.173;6.199;29
+#NL;Limburg
+Ophoven;50.990;5.859;41
+#NL;North Brabant
+Oploo;51.608;5.874;10
+#NL;North Holland
+Opmeer;52.707;4.944;24
+Opperdoes;52.759;5.075;20
+#NL;South Holland
+Opperduit;51.899;4.713;6
+#NL;Utrecht
+Op Buuren;52.128;5.058;15
+#NO;Nordland
+Oppeid;68.085;15.609;6
+#NO;Trøndelag
+Oppdal;62.594;9.691;43
+#NZ;Auckland
+Opaheke;-37.083;174.967;34
+#NZ;Bay of Plenty
+Opotiki;-38.009;177.287;49
+#NZ;Canterbury
+Opawa;-43.555;172.661;13
+#NZ;Northland
+Opua;-35.317;174.117;13
+#NZ;Otago
+Opoho;-45.848;170.520;13
+#NZ;Taranaki Region
+Opunake;-39.456;173.858;15
+#PH;Eastern Visayas
+Tomas Oppus;10.251;124.983;24
+#PH;Northern Mindanao
+Opol;8.521;124.571;35
+#PK;Sindh
+Karachi University Employees Co-operative Housing Society;24.963;67.119;410
+#PL;Greater Poland
+Opalenica;52.309;16.413;90
+Opatówek;51.740;18.217;38
+Opatów;51.215;18.146;12
+Łęka Opatowska;51.212;18.107;7
+#PL;Lower Silesia
+Rakowiec-Opatowice;51.089;17.103;8
+#PL;Lublin
+Opole Lubelskie;51.148;21.969;88
+#PL;Mazovia
+Kolonia Opacz;52.179;20.901;12
+Opinogóra Górna;52.906;20.718;6
+#PL;Opole Voivodeship
+Tarnów Opolski;50.576;18.084;38
+Kąty Opolskie;50.559;17.974;10
+#PL;Silesia
+Opatów;50.956;18.819;12
+#PL;Łódź Voivodeship
+Bukowiec Opoczyński;51.417;20.266;7
+Oporów;52.264;19.564;3
+#PL;Świętokrzyskie
+Opatów;50.801;21.425;68
+Opatowiec;50.243;20.723;4
+#RO;Brăila County
+Oprișenești;45.137;27.549;9
+#RO;Iași County
+Oprișeni;47.129;27.826;7
+#RO;Mehedinți County
+Oprişor;44.283;23.083;30
+#RO;Olt
+Optaşi;44.583;24.650;36
+Oporelu;44.600;24.417;13
+#RO;Timiș County
+Opatița;45.414;21.270;6
+#RO;Vaslui County
+Oprișița;46.611;27.572;8
+#RS;Vojvodina
+Opovo;45.052;20.430;48
+#RU;Kirov Oblast
+Oparino;59.851;48.286;50
+#RU;Moscow Oblast
+Opalikha;55.826;37.253;51
+#RU;Novgorod Oblast
+Opechenskiy Posad;58.275;34.117;19
+#RU;Pskov Oblast
+Opochka;56.714;28.663;135
+#SI;Municipality of Oplotnica
+Oplotnica;46.387;15.446;14
+#SK;Nitra Region
+Výčapy-Opatovce;48.411;18.082;22
+#SK;Trenčín Region
+Opatovce nad Nitrou;48.764;18.572;15
+#SK;Trnava Region
+Opoj;48.302;17.644;13
+#SV;La Libertad Department
+San Juan Opico;13.876;-89.360;71
+#UA;Chernivtsi
+Oprysheny;48.053;26.027;94
+#UA;Donetsk
+Opytne;48.556;38.017;20
+Opytne;48.097;37.722;8
+#UA;Poltava
+Opishnya;49.959;34.606;53
+Opryshky;49.366;33.156;7
+#UA;Rivne Oblast
+Oparypsy;50.140;25.232;8
+#US;Alabama
+Opp;31.283;-86.256;67
+#US;Arkansas
+Oppelo;35.101;-92.768;8
+#US;Florida
+Opa-locka;25.902;-80.250;166
+#US;Virginia
+Opal;38.621;-77.800;7
+#US;Washington
+Opportunity;47.650;-117.240;259
+#ZA;Western Cape
+Op-die-Berg;-33.017;19.311;18
+
+oppidum ubiorum;Köln;DE
+opstina nuevo laredo;Nuevo Laredo;MX
+opstina uruapan;Uruapan;MX
+opstina tonala;Tonalá;MX
+opstina apodaca;Ciudad Apodaca;MX
+opon;Lapu-Lapu City;PH
+oporto;Porto;PT
+opstina novi beograd;Novi Beograd;RS

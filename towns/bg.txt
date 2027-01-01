@@ -1,0 +1,4 @@
+#NL;North Holland
+BG-terrein en omgeving;52.369;4.895;7
+
+bghdad;Baghdad;IQ

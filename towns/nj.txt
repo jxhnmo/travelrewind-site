@@ -1,0 +1,37 @@
+#CM;North-West
+Njinikom;6.233;10.283;82
+#HR;Primorje-Gorski Kotar
+Njivice;45.158;14.539;11
+#KE;Nyandarua County
+Ndunyu Njeru;-0.546;36.562;44
+#ME;Cetinje
+Njeguši;42.434;18.810;5
+#SE;Gävleborg
+Njutånger;61.612;17.056;8
+#SE;Västernorrland
+Njurundabommen;62.263;17.384;20
+#SI;Hajdina
+Njiverce;46.404;15.807;7
+
+njukasl;Newcastle;AU
+njukasul;Newcastle;AU
+njunoa;Ñuñoa;CL
+njingci;Nyingchi;CN
+njurnberg;Nuremberg;DE
+njukasl na tajnu;Newcastle upon Tyne;GB
+njukasul upon tajn;Newcastle upon Tyne;GB
+nju delkhi;New Delhi;IN
+njf abad;Najafābād;IR
+njran;Najrān;SA
+njala;Nyala;SD
+njalo;Nyala;SD
+njamena;N'Djamena;TD
+njamyna;N'Djamena;TD
+njmyna;N'Djamena;TD
+nju orleans;New Orleans;US
+nju orliuns;New Orleans;US
+njuark;Newark;US
+nju jork;New York City;US
+njujork;New York City;US
+nja chang;Nha Trang;VN
+njachang;Nha Trang;VN

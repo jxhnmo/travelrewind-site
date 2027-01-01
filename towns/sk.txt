@@ -1,0 +1,436 @@
+#AL;Berat County
+Qendër Skrapar;40.508;20.234;25
+Skrevan;40.748;19.825;8
+#AL;Elbasan County
+Skënderbegas;40.776;20.241;0
+Qukës-Skënderbe;41.084;20.438;0
+#AL;Gjirokastër County
+Skore;40.107;20.366;0
+#AU;New South Wales
+Skennars Head;-28.829;153.602;12
+#AU;Victoria
+Skye;-38.105;145.216;81
+Skipton;-37.686;143.365;6
+#BA;Federation of B&H
+Skokovi;45.031;15.914;36
+#BG;Stara Zagora
+Skobelevo;42.680;25.198;6
+#BY;Brest
+Skoki;52.155;23.633;10
+#BY;Grodnenskaya
+Skidel’;53.590;24.248;97
+#CA;Alberta
+Skyview Ranch;51.158;-113.957;129
+Skyrattler;53.451;-113.524;19
+#CA;British Columbia
+Skidegate;53.266;-131.991;8
+Skowkale 10;49.136;-121.942;6
+#CA;New Brunswick
+Skyline Acres;45.934;-66.638;33
+#CA;Ontario
+Skatepark;44.251;-76.944;15
+#CZ;Carlsbad Region
+Skalná;50.170;12.361;19
+#CZ;Central Bohemia
+Škvorec;50.047;14.730;23
+Stříbrná Skalice;49.898;14.846;9
+#CZ;Hradec Králové Region
+Česká Skalice;50.395;16.043;54
+Skuhrov nad Bělou;50.229;16.292;11
+Skřivany;50.269;15.499;10
+Skalice;50.276;15.872;5
+#CZ;Liberec Region
+Skalice u České Lípy;50.748;14.530;16
+Malá Skála;50.646;15.195;11
+Hrubá Skála;50.546;15.209;5
+Skuhrov;50.676;15.213;5
+#CZ;Moravian-Silesian Region
+Skřipov;49.819;17.910;10
+Skotnice;49.657;18.134;9
+#CZ;Olomouc Region
+Skrbeň;49.641;17.177;12
+Skorošice;50.309;17.081;7
+Skalička;49.867;16.850;5
+Skalička;49.515;17.796;5
+#CZ;Pardubice Region
+Skuteč;49.843;15.997;50
+#CZ;South Moravian
+Skalice nad Svitavou;49.481;16.604;7
+Skalice;48.964;16.225;5
+Skoronice;48.981;17.153;5
+#CZ;Vysocina
+Škrdlovice;49.635;15.926;6
+#DK;Capital Region
+Skovlunde;55.716;12.398;148
+Skibby;55.751;11.961;32
+Skævinge;55.908;12.150;30
+Skodsborg;55.822;12.573;12
+#DK;Central Jutland
+Skanderborg;56.034;9.932;135
+Skødstrup;56.263;10.304;100
+Skjern;55.950;8.500;71
+Skovby;56.157;9.945;25
+Skals;56.557;9.404;18
+#DK;North Denmark
+Skagen;57.721;10.584;72
+Skørping;56.836;9.893;30
+#DK;South Denmark
+Skaerbaek;55.157;8.769;31
+Skårup;55.091;10.690;19
+Vester-Skerninge;55.073;10.455;13
+#DK;Zealand
+Skælskør;55.251;11.294;63
+Lille Skensved;55.510;12.135;17
+#FI;South Karelia
+Skinnarila;61.064;28.101;49
+#FO;Eysturoy
+Skáli;62.155;-6.779;8
+#FO;Sandoy
+Skopun;61.903;-6.882;5
+Skálavík;61.831;-6.662;2
+Skúvoy;61.771;-6.805;1
+#FO;Streymoy
+Ytri Skáli;62.159;-6.783;6
+#GB;England
+Skelmersdale;53.550;-2.773;388
+Skipton;53.961;-2.017;146
+Skelton;53.725;-0.842;65
+Skelton;54.561;-0.988;65
+Skelmanthorpe;53.591;-1.652;45
+Skellingthorpe;53.235;-0.619;34
+Skinningrove;54.569;-0.899;16
+Skelton;54.000;-1.133;15
+Skidby;53.789;-0.461;11
+Skipsea;53.977;-0.221;7
+#GB;Scotland
+Skelmorlie;55.870;-4.885;20
+#GR;Attica
+Skála Oropoú;38.320;23.788;14
+Skarmagkás;38.011;23.603;13
+#GR;Central Greece
+Skýros;38.904;24.563;17
+Skoúrta;38.214;23.551;10
+#GR;Central Macedonia
+Skoútari;41.019;23.520;47
+Skýdra;40.767;22.152;46
+Skotoússa;41.128;23.382;32
+Néos Skopós;41.024;23.609;19
+Skotína;40.015;22.552;10
+Néa Skióni;39.947;23.532;8
+Palaió Skyllítsi;40.606;22.329;6
+Skála Foúrkas;39.999;23.383;5
+#GR;Crete
+Skalánion;35.283;25.187;10
+#GR;East Macedonia and Thrace
+Skála Kalliráchis;40.706;24.534;6
+#GR;Ionian Islands
+Skoulikádo;37.801;20.785;7
+#GR;North Aegean
+Skópelos;39.029;26.448;15
+Skoutáros;39.292;26.134;9
+Skalokhóri;39.259;26.075;5
+#GR;Peloponnese
+Skála;36.850;22.667;28
+#GR;South Aegean
+Skála;37.322;26.543;17
+#GR;Thessaly
+Skiáthos;39.162;23.491;49
+Skópelos;39.121;23.727;29
+#GR;West Greece
+Skourochóri;37.686;21.358;6
+#GR;West Macedonia
+Skopiá;40.763;21.410;6
+#GY;East Berbice-Corentyne
+Skeldon;5.870;-57.147;59
+#HK;Kowloon City
+Sky Tower;22.323;114.190;57
+#HR;Krapina-Zagorje
+Škarićevo;46.126;15.850;6
+#HR;Primorje-Gorski Kotar
+Škrljevo;45.321;14.533;12
+Skrad;45.432;14.906;6
+#HR;Zadar
+Škabrnje;44.091;15.454;13
+#HR;Šibenik-Knin
+Skradin;43.820;15.924;5
+#IE;Leinster
+Skerries;53.581;-6.107;100
+#IE;Munster
+Skibbereen;51.550;-9.267;28
+#LT;Klaipėda County
+Skuodas;56.271;21.532;55
+#LT;Vilnius
+Skaidiškės;54.614;25.396;42
+#LV;Aizkraukle Municipality
+Skrīveri;56.645;25.121;24
+#LV;Kuldīga Municipality
+Skrunda;56.677;22.016;18
+#MA;Drâa-Tafilalet
+Skoura;31.063;-6.553;47
+#MA;Fes-Meknes
+Skoura;33.519;-4.544;25
+#MA;Marrakesh-Safi
+Skhour Rehamna;32.482;-7.915;58
+#ME;Kotor
+Škaljari;42.419;18.766;5
+#MY;Johor
+Skudai;1.537;103.658;1597
+#NO;Agder
+Skålevik;58.080;8.016;26
+#NO;Akershus
+Ski;59.719;10.836;125
+Skui;59.927;10.447;35
+#NO;Buskerud
+Skoger;59.713;10.254;12
+#NO;Innlandet
+Skarnes;60.254;11.685;26
+Skotterud;59.983;12.128;14
+Skreia;60.653;10.936;10
+#NO;Møre og Romsdal
+Skarbøvik;62.465;6.114;40
+Skodje;62.505;6.693;25
+#NO;Rogaland
+Skudeneshavn;59.149;5.259;33
+Skjold;59.503;5.587;6
+#NO;Troms
+Skjervøy;70.031;20.971;25
+#NO;Trøndelag
+Skogn;63.704;11.193;19
+Skaun;63.251;10.052;17
+Skage;64.467;11.756;6
+#NO;Vestfold
+Skoppum;59.386;10.411;17
+#NO;Vestland
+Skånevik;59.733;5.938;6
+#NO;Østfold
+Skjeberg;59.211;11.190;19
+Skjærhalden;59.025;11.037;6
+Skjønhaug;59.641;11.316;0
+#PL;Greater Poland
+Nowe Skalmierzyce;51.710;17.993;50
+Skoki;52.672;17.161;40
+Skalmierzyce;51.701;17.963;18
+Skulsk;52.482;18.331;14
+Skrzatusz;53.204;16.582;6
+#PL;Kujawsko-Pomorskie
+Skępe;52.868;19.356;35
+Skrwilno;53.016;19.624;16
+Skąpe;53.217;18.615;6
+#PL;Lesser Poland
+Skrzyszów;49.994;21.061;37
+Skała;50.231;19.854;36
+Skawica;49.677;19.623;26
+Skawinki;49.823;19.713;16
+Skomielna Czarna;49.727;19.836;14
+Skrzydlna;49.753;20.186;11
+Skidziń;49.979;19.199;8
+#PL;Lublin
+Skierbieszów;50.852;23.359;13
+#PL;Lubusz
+Skwierzyna;52.599;15.507;101
+Skąpe;52.153;15.458;4
+#PL;Mazovia
+Skaryszew;51.311;21.252;41
+Skórzec;52.107;22.131;10
+#PL;Opole Voivodeship
+Skarbimierz Osiedle;50.846;17.419;18
+Skoroszyce;50.596;17.382;14
+Skorogoszcz;50.759;17.682;12
+#PL;Pomerania
+Skarszewy;54.069;18.444;69
+Skórcz;53.794;18.526;36
+#PL;Silesia
+Skoczów;49.801;18.788;148
+Skrzyszów;49.949;18.489;34
+Polskich Skrzydeł;49.812;18.999;28
+#PL;Subcarpathia
+Wielopole Skrzyńskie;49.946;21.615;40
+Skołyszyn;49.750;21.337;15
+#PL;West Pomerania
+Skwierzynka;54.231;16.206;9
+Skibno;54.245;16.295;8
+#PL;Łódź Voivodeship
+Skomlin;51.171;18.387;17
+#PL;Świętokrzyskie
+Skarżysko Kościelne;51.138;20.912;27
+Skalbmierz;50.320;20.399;13
+#RS;Central Serbia
+Padinska Skela;44.943;20.425;85
+#RU;Amur Oblast
+Skovorodino;53.984;123.940;100
+#RU;Belgorod Oblast
+Skorodnoye;51.071;37.228;37
+#RU;Moscow Oblast
+Skoropuskovskiy;56.367;38.167;54
+Skolkovo;55.688;37.368;15
+#RU;Penza Oblast
+Skanovo;53.868;43.760;8
+#RU;Sverdlovsk Oblast
+Skatinskoye;56.724;62.862;7
+#RU;Tula Oblast
+Skuratovskiy;54.102;37.604;133
+Bol’shoye Skuratovo;53.439;36.841;12
+#SE;Blekinge
+Skavkulla;56.183;15.517;8
+#SE;Halland
+Skrea;56.883;12.567;18
+Skällinge;57.183;12.467;6
+Skottorp;56.449;12.961;5
+#SE;Jönköping
+Skillingaryd;57.430;14.094;40
+#SE;Kalmar
+Skogsby;56.636;16.523;9
+#SE;Kronoberg
+Skruv;56.676;15.366;6
+Skruv;57.150;15.167;5
+#SE;Skåne
+Skurup;55.478;13.502;80
+Skanör med Falsterbo;55.400;12.850;71
+Skåre;55.383;13.050;52
+Skivarp;55.417;13.567;13
+Skegrie;55.406;13.077;12
+Skillinge;55.474;14.283;10
+Skepparkroken;56.292;12.800;7
+#SE;Stockholm
+Skänninge;59.933;18.483;32
+#SE;Södermanland
+Skogstorp;59.325;16.483;22
+Sköldinge;59.031;16.447;7
+#SE;Uppsala
+Skutskär;60.625;17.416;63
+Skärplinge;60.467;17.767;7
+Skyttorp;60.083;17.733;6
+#SE;Värmland
+Skoghall;59.323;13.466;136
+Skåre;59.433;13.433;54
+Skattkärr;59.412;13.671;20
+#SE;Västerbotten
+Skelleftehamn;64.683;21.233;31
+#SE;Västernorrland
+Skottsund;62.291;17.387;11
+#SE;Västmanland
+Skultuna;59.717;16.417;34
+Skinnskatteberg;59.830;15.693;24
+Skillinge;59.424;16.117;8
+#SE;Västra Götaland
+Skara;58.387;13.438;114
+Skultorp;58.350;13.833;36
+Skärhamn;57.987;11.557;35
+Skepplanda;57.983;12.200;18
+Skee;58.926;11.269;7
+#SE;Örebro
+Sköllersta;59.137;15.339;11
+#SE;Östergötland
+Skärblacka;58.567;15.900;40
+Skänninge;58.394;15.087;34
+#SI;Municipality of Hoče–Slivnica
+Skoke;46.486;15.694;10
+#SI;Municipality of Škocjan
+Škocjan;45.907;15.291;2
+#SI;Municipality of Škofljica
+Škofljica;45.984;14.575;22
+#SI;Urban Municipality of Koper
+Spodnje Škofije;45.572;13.793;14
+Zgornje Škofije;45.566;13.799;9
+Škocjan;45.534;13.764;5
+#SI;Urban Municipality of Velenje
+Škale;46.376;15.105;9
+#SI;Škofja Loka
+Škofja Loka;46.166;14.306;116
+#SK;Nitra Region
+Skýcov;48.503;18.421;10
+#SK;Trenčín Region
+Skalka nad Váhom;48.926;18.070;12
+#SK;Žilina Region
+Skalité;49.497;18.897;52
+#SN;Ziguinchor
+Cap Skirring;12.350;-16.717;18
+#TN;Sfax Governorate
+Skhira;34.299;10.070;119
+#UA;Cherkasy
+Skorodystyk;49.535;32.313;13
+Skorykivka;49.815;32.085;6
+#UA;Crimea
+Skalistoye;44.817;33.978;30
+Skvortsovo;45.075;33.821;25
+Belaya Skala;45.093;34.622;6
+#UA;Kirovohrad
+Skalivski Khutory;48.659;30.948;7
+Velyka Skelova;48.957;33.196;5
+#UA;Luhansk
+Skhidni Kvartaly;48.566;39.383;1025
+#UA;Lviv
+Skole;49.038;23.514;65
+Skhidnytsia;49.224;23.352;23
+Sknyliv;49.800;23.950;11
+Skelivka;49.537;22.967;11
+#UA;Odesa
+Skosarivka;47.444;30.526;10
+#UA;Poltava
+Skorokhodove;49.774;35.074;32
+#UA;Ternopil
+Skala-Podilska;48.850;26.201;42
+Skalat;49.425;25.976;38
+Skoryky;49.598;26.141;0
+#UA;Zakarpattia
+Skotarske;48.733;23.265;14
+#UA;Zaporizhzhia
+Skelky;47.440;35.124;22
+#US;Alabama
+Skyline;34.814;-86.115;8
+#US;Alaska
+Skagway;59.458;-135.314;12
+#US;California
+Sky Valley;33.890;-116.353;24
+#US;Florida
+Sky Lake;28.457;-81.391;62
+#US;Georgia
+Skidaway Island;31.935;-81.047;83
+#US;Maine
+Skowhegan;44.765;-69.719;63
+#US;Michigan
+Skidway Lake;44.183;-84.035;34
+#US;New Mexico
+Skyline-Ganipa;35.033;-107.614;12
+#US;New York
+Skaneateles;42.947;-76.429;25
+#US;North Carolina
+Skippers Corner;34.339;-77.903;28
+#US;Ohio
+Skyline Acres;39.229;-84.567;17
+#US;Oklahoma
+Skiatook;36.368;-96.001;79
+#US;Pennsylvania
+Skyline View;40.339;-76.726;40
+Skippack;40.223;-75.399;38
+#US;Texas
+Skidmore;28.254;-97.686;9
+#US;Virginia
+Skyland Estates;38.923;-78.082;8
+#US;Washington
+Skokomish;47.333;-123.157;6
+#ZA;Mpumalanga
+Skoonplaas;-25.757;31.636;28
+
+skndr abad;Secunderabad;IN
+skop e;Skopje;MK
+skope;Skopje;MK
+skopia;Skopje;MK
+skopie;Skopje;MK
+skopiye;Skopje;MK
+skopjo;Skopje;MK
+skople;Skopje;MK
+skoplie;Skopje;MK
+skoplje;Skopje;MK
+skopye;Skopje;MK
+skwbyh;Skopje;MK
+skr pakstan;Sukkur;PK
+skrdw;Skardu;PK
+skhidnij erusalim;East Jerusalem;PS
+skutari;Üsküdar;TR
+skotsdejl;Scottsdale;US
+skottsdejl;Scottsdale;US
+skatasdela;Scottsdale;US
+skatzdyl aryzwna;Scottsdale;US
+skwtsdyl;Scottsdale;US
+skobelev;Fergana;UZ

@@ -1,0 +1,1035 @@
+#AF;Balkh
+Islām Chumgar;37.301;66.462;50
+#AI;Island Harbour
+Island Harbour;18.256;-63.010;0
+#AL;Durrës County
+Ishëm;41.545;19.600;50
+#AM;Shirak
+Isahakyan;40.616;43.726;10
+#AR;Cordoba
+Isla Verde;-33.239;-62.403;42
+#AR;La Pampa
+Santa Isabel;-36.230;-66.939;25
+#AR;Salta
+Isla de Cañas;-22.899;-64.665;15
+#AT;Tyrol
+Ischgl;47.013;10.292;13
+#AT;Upper Austria
+Bad Ischl;47.711;13.619;18
+Kinderdorf Sankt Isidor;48.264;14.266;9
+#AU;Australian Capital Territory
+Isabella Plains;-35.428;149.088;43
+Isaacs;-35.369;149.116;23
+#AU;New South Wales
+Islington;-32.914;151.747;18
+St Huberts Island;-33.496;151.346;11
+Palmers Island;-29.420;153.288;6
+Scotland Island;-33.641;151.287;6
+#AU;Queensland
+Hope Island;-27.870;153.352;112
+Boyne Island;-23.948;151.353;47
+Clear Island Waters;-28.053;153.398;41
+Thursday Island;-10.583;142.219;28
+Russell Island;-27.649;153.381;27
+Macleay Island;-27.611;153.360;26
+Palm Island;-18.736;146.578;25
+Magnetic Island;-19.155;146.849;21
+Wellesley Islands;-16.632;139.401;11
+Coochiemudlo Island;-27.574;153.330;7
+Moreton Island;-27.220;153.388;6
+North Isis;-25.177;152.264;5
+#AU;South Australia
+Hindmarsh Island;-35.510;138.868;13
+#AU;Victoria
+Phillip Island;-38.483;145.231;71
+#AU;Western Australia
+Garden Island;-32.243;115.695;16
+Rottnest Island;-31.995;115.540;6
+#BE;Wallonia
+Ophain-Bois-Seigneur-Isaac;50.666;4.349;43
+Isières;50.663;3.819;12
+Isnes;50.506;4.728;9
+#BG;Pleven
+Iskar;43.460;24.257;43
+Iskar;43.671;24.452;0
+#BG;Razgrad
+Isperih;43.717;26.833;97
+#BI;Bujumbura Rural
+Isale;-3.349;29.484;77
+#BR;Goiás
+Santa Isabel;-15.298;-49.427;35
+Israelândia;-16.318;-50.908;26
+#BR;Paraná
+Santa Isabel do Ivaí;-23.003;-53.197;89
+#BR;Piauí
+Isaías Coelho;-7.738;-41.676;78
+#BZ;Toledo District
+San Isidro;16.512;-88.545;10
+#CA;Alberta
+Bow Island;49.867;-111.368;20
+#CA;British Columbia
+Bowen Island;49.385;-123.336;43
+Fairfield Island;49.186;-121.942;42
+Denman Island Trust Area;49.552;-124.799;12
+Hornby Island;49.534;-124.669;11
+Denman Island;49.533;-124.820;10
+Hatzic Island;49.164;-122.238;5
+#CA;Manitoba
+Island Lakes;49.835;-97.061;73
+#CA;New Brunswick
+Island View Heights;45.234;-66.127;11
+Campobello Island;44.895;-66.925;9
+Saint-Isidore;47.555;-65.045;8
+#CA;Newfoundland and Labrador
+Fogo Island;49.716;-54.170;21
+Upper Island Cove;47.650;-53.215;11
+Joe Batt's Arm-Barr'd Islands-Shoal Bay;49.717;-54.181;8
+Heart's Delight-Islington;47.767;-53.481;6
+Isle aux Morts;47.583;-58.982;6
+Burnt Islands;47.600;-58.882;5
+#CA;Ontario
+Waterfront Communities-The Island;43.634;-79.377;659
+Islington-City Centre West;43.633;-79.543;440
+Walpole Island;42.615;-82.514;19
+#CA;Quebec
+Saint-Isidore;46.582;-71.090;33
+Saint-Isidore;45.300;-73.680;28
+Saint-Isidore;47.433;-79.300;11
+Rock Island;45.007;-72.096;9
+#CD;Kasai
+Isamba;-4.033;21.983;87
+#CH;Uri
+Isenthal;46.911;8.561;6
+#CH;Valais
+Iserables;46.162;7.245;9
+#CI;Comoé District
+Issoufkro;6.212;-3.273;6
+#CI;Montagnes
+Issoneu;7.238;-7.848;11
+#CI;Zanzan District
+Issikro;7.922;-3.318;11
+#CL;Santiago Metropolitan
+La Islita;-33.750;-70.867;136
+Isla de Maipo;-33.747;-70.898;132
+#CO;Bolívar
+Santa Cruz del Islote;9.786;-75.859;12
+#CO;Chocó
+Istmina;5.160;-76.686;138
+#CO;Nariño
+Iscuandé;2.451;-77.980;49
+#CO;San Andres y Providencia
+Santa Isabel;13.382;-81.369;49
+#CO;Tolima Department
+Santa Isabel;3.349;-74.981;64
+Santa Isabel;4.714;-75.098;0
+#CU;Villa Clara Province
+Isabela de Sagua;22.939;-80.012;32
+#DE;Baden-Wurttemberg
+Isny;47.693;10.039;144
+Ispringen;48.917;8.667;60
+#DE;Bavaria
+Landau an der Isar;48.672;12.693;148
+Ismaning;48.233;11.683;146
+Pullach im Isartal;48.061;11.521;86
+Isen;48.212;12.057;52
+Wörth an der Isar;48.623;12.339;24
+Issigau;50.375;11.721;0
+#DE;Lower Saxony
+Isenbüttel;52.435;10.579;63
+Isernhagen-Süd;52.438;9.799;30
+Isterberg;52.353;7.146;6
+#DE;North Rhine-Westphalia
+Isselburg;51.832;6.464;112
+Issum;51.533;6.433;56
+#DE;Rheinland-Pfalz
+Isenburg;50.483;7.600;7
+Isselbach;50.400;7.900;4
+Isert;50.733;7.700;2
+#DE;Thuringia
+Isserstedt;50.960;11.522;8
+Isseroda;50.957;11.220;5
+#DK;Central Jutland
+Isenvad;56.099;9.205;6
+#DO;Puerto Plata
+Villa Isabela;19.816;-71.061;39
+#EC;Carchi
+San Isidro;0.602;-77.987;0
+#EC;Chimborazo Province
+San Isidro de Patulú;-1.586;-78.690;0
+#EC;Cotopaxi
+Isinliví;-0.759;-78.870;0
+#EC;Guayas
+Isidro Ayora;-1.880;-80.145;0
+#EC;Los Ríos
+Isla de Bejucal;-1.677;-79.645;0
+#EC;Manabí
+San Isidro;-0.379;-80.186;0
+#EG;
+Jam‘īyat Iskān aḑ Ḑubbāţ bi Akādīmīyat ash Shurţah;30.056;31.423;12
+#EG;Cairo
+Masākin Shirkat Abū al Wafā lil Muqāwalāt wa al Istithmār al ‘Aqārī;30.033;31.296;26
+#ES;Andalusia
+Istán;36.583;-4.950;15
+Islantilla;37.206;-7.237;13
+#ES;Aragon
+Mesones de Isuela;41.551;-1.539;3
+Isuerre;42.487;-1.054;1
+#ES;Basque Country
+Ispaster;43.367;-2.533;6
+#ES;Castille and León
+Iscar;41.361;-4.533;66
+Villaverde de Iscar;41.307;-4.528;7
+Santa María de la Isla;42.355;-5.929;6
+Isar;42.361;-3.930;4
+#ES;Catalonia
+Sant Iscle de Vallalta;41.617;2.567;0
+Isòvol;42.378;1.818;0
+#ES;Madrid
+San Isidro;40.397;-3.728;404
+#ES;Valencia
+San Isidro;38.172;-0.839;0
+#FI;South Ostrobothnia
+Isokyrö;63.012;22.333;43
+Isojoki;62.113;21.959;18
+#FI;Southwest Finland
+Iso-Heikkilä;60.450;22.220;19
+#FR;Auvergne-Rhône-Alpes
+Saint-Ismier;45.252;5.831;66
+Châteauneuf-sur-Isère;45.017;4.933;36
+Gilly-sur-Isère;45.659;6.351;27
+Saint-Quentin-sur-Isère;45.278;5.545;13
+Grésy-sur-Isère;45.599;6.254;11
+Sainte-Hélène-sur-Isère;45.614;6.321;11
+Saint-Paul-sur-Isère;45.598;6.439;6
+Feissons-sur-Isère;45.560;6.471;5
+#FR;Bourgogne-Franche-Comté
+Is-sur-Tille;47.527;5.106;41
+Issy-l'Évêque;46.708;3.974;8
+#FR;Brittany
+Belle-Isle-en-Terre;48.545;-3.396;11
+#FR;Centre-Val de Loire
+Issoudun;46.948;1.994;144
+Isdes;47.671;2.256;5
+#FR;Grand Est
+Issenheim;47.904;7.252;34
+Les Islettes;49.109;5.003;8
+Isles-sur-Suippe;49.356;4.201;7
+Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson;48.633;4.650;6
+Is-en-Bassigny;48.031;5.448;6
+Isle-Aumont;48.212;4.126;6
+#FR;Hauts-de-France
+Isbergues;50.623;2.459;101
+Isques;50.674;1.654;12
+#FR;New Aquitaine
+Isle;45.805;1.226;81
+Saint-Pardoux-Isaac;44.612;0.373;13
+Mézières-sur-Issoire;46.107;0.911;9
+Issigeac;44.730;0.607;7
+Ispoure;43.171;-1.235;7
+Isle-Saint-Georges;44.725;-0.474;6
+#FR;Normandy
+Isigny-sur-Mer;49.316;-1.104;31
+Isigny-le-Buat;48.617;-1.170;31
+Isneauville;49.498;1.154;24
+#FR;Occitanie
+Ispagnac;44.371;3.535;8
+#FR;Pays de la Loire
+Issé;47.623;-1.451;19
+#FR;Provence-Alpes-Côte d'Azur
+Flassans-sur-Issole;43.369;6.222;27
+Besse-sur-Issole;43.349;6.177;19
+Sainte-Anastasie-sur-Issole;43.343;6.125;17
+Isola;44.186;7.053;6
+#FR;Île-de-France
+Issou;48.990;1.793;45
+Isles-lès-Villenoy;48.912;2.827;9
+Isles-les-Meldeuses;48.999;3.006;7
+#GB;England
+Istead Rise;51.406;0.351;34
+Isleham;52.343;0.412;22
+Isles of Scilly;49.925;-6.299;22
+Isham;52.357;-0.703;8
+Port Isaac;50.593;-4.829;7
+Islip;51.824;-1.237;7
+Sunk Island;53.652;-0.084;0
+#GB;Scotland
+Isle of Bute;55.837;-5.056;72
+Isle of Arran;55.581;-5.212;51
+Isle of Islay;55.785;-6.239;35
+Isle Of Mull;56.447;-5.774;27
+Isle of South Uist;57.246;-7.333;18
+Isle of Cumbrae;55.769;-4.919;14
+Isle of North Uist;57.606;-7.340;13
+#GR;Central Greece
+Istiaía;38.955;23.152;43
+#GR;Crete
+Ístro;35.125;25.739;7
+#GR;Peloponnese
+Isthmía;37.914;23.005;27
+#HK;
+Hong Kong Island;22.263;114.184;11955
+#HK;Eastern District
+Island Resort;22.267;114.251;90
+#HK;Yau Tsim Mong District
+Island Harbourview;22.318;114.157;62
+#HU;Budapest
+Istvánmező;47.505;19.096;118
+#HU;Fejér
+Isztimér;47.279;18.195;9
+#HU;Heves County
+Istenmezeje;48.079;20.051;12
+#HU;Pest County
+Isaszeg;47.530;19.402;115
+#HU;Somogy County
+Istvándi;46.018;17.623;5
+#ID;Aceh
+Isak;4.460;96.882;0
+#ID;Gorontalo
+Isimu;0.645;122.861;0
+#IL;Haifa
+‘Isfiyā;32.718;35.065;134
+#IN;Haryana
+Ismāilābād;30.117;76.669;137
+#IN;Jharkhand
+Isri;23.987;86.029;97
+#IN;Madhya Pradesh
+Isāgarh;24.839;77.883;126
+#IN;Maharashtra
+Īsāpur;19.884;79.326;94
+Isasani;21.098;79.004;44
+#IN;Punjab
+Ishanpur;30.639;76.118;9
+#IN;Rajasthan
+Islāmpur;28.150;75.540;102
+#IN;Telangana
+Isnapuram;17.542;78.199;83
+#IN;West Bengal
+Islāmpur;22.574;88.058;78
+#IR;Bushehr
+‘Īsvand;29.151;51.098;8
+#IR;Hormozgan
+Poshteh Īsīn;27.307;56.294;30
+#IS;Westfjords
+Ísafjörður;66.075;-23.135;27
+#IT;Abruzzo
+Isola del Gran Sasso d'Italia;42.503;13.657;22
+#IT;Aosta Valley
+Issogne;45.655;7.686;13
+Issime;45.685;7.854;1
+#IT;Apulia
+Ischitella;41.904;15.899;35
+Isole Tremiti;42.121;15.504;4
+#IT;Calabria
+Isola di Capo Rizzuto;38.958;17.092;110
+Isca Marina;38.603;16.557;12
+Isca sullo Ionio;38.601;16.520;4
+#IT;Campania
+Ispani;40.087;15.558;1
+#IT;Friuli Venezia Giulia
+San Lorenzo Isontino;45.930;13.525;15
+Isola;46.256;13.179;2
+#IT;Lazio
+Isola del Liri;41.687;13.597;108
+Ischia di Castro;42.544;11.758;22
+#IT;Liguria
+Casano-Dogana-Isola;44.076;10.034;67
+Isoverde;44.529;8.860;11
+Isola del Cantone;44.648;8.957;9
+Isorelle;44.567;8.962;6
+Isolabona;43.881;7.640;5
+#IT;Lombardy
+Isola;45.490;9.190;229
+Iseo;45.659;10.050;53
+Ispra;45.815;8.613;45
+Isorella;45.309;10.323;36
+Isola Dovarese;45.173;10.309;12
+Isolaccia;46.489;10.294;11
+Isso;45.477;9.759;3
+Isola di Fondra;45.979;9.747;2
+#IT;Piedmont
+Isola d'Asti;44.833;8.180;20
+Isola Sant'Antonio;45.030;8.849;4
+Isolabella;44.906;7.909;4
+Issiglio;45.446;7.753;3
+Isasca;44.588;7.382;1
+#IT;Sardinia
+Isili;39.740;9.111;28
+Is Urigus;39.135;8.495;6
+#IT;Sicily
+Ispica;36.786;14.905;137
+Isola delle Femmine;38.191;13.247;71
+Isnello;37.943;14.007;14
+#IT;The Marches
+Isola del Piano;43.738;12.784;4
+#IT;Trentino-Alto Adige
+Colle Isarco;46.939;11.442;10
+Isera;45.888;11.009;10
+#IT;Tuscany
+Istia D'Ombrone-Le Stiacciole;42.782;11.188;15
+Isola del Giglio;42.358;10.907;14
+Isola D'Arbia;43.259;11.379;11
+Isola;43.713;10.876;6
+Capraia Isola;43.051;9.843;3
+#IT;Veneto
+Isola della Scala;45.269;11.008;83
+Isola Vicentina;45.629;11.446;43
+Istrana;45.677;12.101;37
+Isola Rizza;45.292;11.199;24
+Isolalta;45.337;10.923;8
+#JM;Saint Mary Parish
+Islington;18.309;-76.855;30
+#JP;Kagoshima
+Isen;27.676;128.937;66
+#JP;Kumamoto
+Isshōchi;32.242;130.645;24
+#KE;Kajiado County
+Isinya;-1.679;36.851;144
+Isineti;-2.736;37.507;44
+#KN;Middle Island
+Middle Island;17.326;-62.811;23
+#MA;Beni Mellal-Khenifra
+Zaouïa Aït Ishak;32.762;-5.725;133
+Isseksi;32.230;-6.277;0
+#MA;Tanger-Tetouan-Al Hoceima
+Issaguen;34.919;-4.569;27
+#MD;Basarabeasca
+Iserlia;46.484;28.955;5
+#MD;Cahul
+Vadul lui Isac;45.763;28.171;30
+#MD;Orhei
+Isacova;47.369;28.720;11
+#MX;Aguascalientes
+Santa Isabel [Fraccionamiento];22.081;-102.268;11
+#MX;Baja California
+Islas Agrarias Grupo A;32.611;-115.331;20
+Islas Agrarias Grupo B;32.600;-115.271;11
+Isla Cedros;32.433;-117.044;7
+Isla Cozumel;32.436;-117.043;7
+#MX;Campeche
+Isla Aguada;18.787;-91.490;62
+Isla Arena;20.691;-90.453;8
+Santa Isabel;18.333;-92.095;6
+San Isidro;18.633;-91.050;6
+#MX;Chiapas
+San Isidro;15.744;-93.353;16
+San Isidro las Banderas;17.230;-93.060;13
+Yerbabuena Isbontick;16.933;-92.866;9
+San Isidro el Zapotal;16.158;-91.614;8
+San Isidro;16.329;-91.641;7
+San Isidro Tinajab;16.288;-92.110;6
+Dos Lagunas (San Isidro);16.599;-92.432;6
+Chijiltec (San Isidro);16.556;-92.529;5
+#MX;Chihuahua
+San Isidro;31.547;-106.280;35
+Santa Isabel;28.343;-106.368;14
+San Isidro (Los Hoyos);28.878;-106.234;10
+#MX;Coahuila
+San Isidro;25.367;-103.337;5
+#MX;Durango
+José Isabel Robles;24.642;-103.293;7
+San Isidro de Murillos;23.669;-104.046;7
+Las Isabeles;25.497;-103.558;6
+#MX;Guanajuato
+San Isidro de la Concepción;20.628;-100.785;20
+San Isidro de los Sauces;21.021;-101.537;17
+San Isidro de Gamboa;20.395;-100.527;11
+San Isidro de la Estacada;21.147;-100.685;11
+Cano de San Isidro;21.073;-100.222;10
+San Isidro;21.373;-100.548;9
+San Isidro Culiacán;20.365;-100.997;9
+San Isidro de los Palominos;20.853;-101.804;8
+San Isidro (La Loma);20.702;-100.776;8
+San Isidro;20.292;-100.885;8
+San Isidro de las Colonias;21.036;-101.722;8
+San Isidro;20.463;-101.494;8
+San Isidro de Mogotes;20.424;-101.275;8
+San Isidro;20.953;-101.270;6
+San Isidro Ojo de Agua;20.778;-101.659;6
+La Isla;20.448;-101.109;6
+San Isidro del Arenal;20.905;-101.439;5
+#MX;Guerrero
+San Isidro Gallinero (El Gallinero);16.881;-99.714;23
+Islaltepec (Las Parotas);16.578;-98.840;7
+San Isidro el Puente (El Puente);16.655;-98.627;7
+Colonia San Isidro;16.974;-99.941;6
+#MX;Hidalgo
+San Isidro;19.788;-98.591;12
+San Isidro;20.546;-99.324;9
+San Isidro el Tanque;20.175;-99.287;6
+San Isidro;21.019;-98.432;6
+#MX;Jalisco
+Matancillas (San Isidro Matancillas);21.890;-101.651;48
+San Isidro Mazatepec;20.522;-103.613;37
+San Isidro;20.791;-103.351;14
+La Isla;20.488;-102.349;11
+San Isidro;20.572;-102.715;8
+Nuevo Israel;20.698;-103.267;6
+El Ranchito (San Isidro);20.601;-103.784;6
+#MX;Mexico City
+San Isidro Cuatepec;19.219;-99.008;7
+#MX;Michoacán
+Isaac Arriaga (Santa Ana Mancera);20.246;-101.494;22
+San Isidro Alta Huerta;19.725;-100.639;18
+Istaro;19.328;-101.754;16
+San Isidro;19.739;-102.298;15
+San Isidro;19.768;-100.204;11
+San Isidro;19.849;-101.569;9
+San Isidro;19.643;-101.829;9
+#MX;Morelos
+San Isidro;18.822;-99.094;9
+#MX;México
+San Antonio la Isla;19.164;-99.567;125
+Santa Isabel Ixtapan;19.587;-98.947;44
+San Isidro Boxipe;19.601;-99.891;26
+San Bartolo del Llano (San Isidro);19.305;-99.828;23
+San Juan la Isla;19.129;-99.570;22
+Santa Isabel Chalma;19.156;-98.764;22
+San Isidro (El Reservado);19.307;-99.779;21
+Colonia Isidro Fabela;19.301;-99.523;15
+Barrio de San Isidro;19.521;-99.959;12
+San Isidro Xochitla;18.793;-100.019;8
+San Isidro;19.392;-100.093;7
+San Isidro del Bosque;19.654;-99.495;7
+San Isidro las Trojes;19.433;-99.539;7
+San Isidro del Progreso;19.709;-98.915;6
+Colonia la Loma (La loma San Isidro);19.589;-98.828;6
+Santa Isabel;19.535;-99.623;5
+El Islote;18.968;-99.659;5
+#MX;Nayarit
+Santa Isabel;21.162;-104.624;12
+#MX;Nuevo León
+San Isidro;25.667;-99.743;6
+Santa Isabel y Dolores;25.535;-99.777;5
+#MX;Oaxaca
+Isla Soyaltepec;18.201;-96.483;81
+San Isidro Monjas;17.002;-96.749;16
+San Isidro Apango;15.810;-96.359;10
+San Isidro Zoquiápam;18.097;-96.926;9
+San Isidro del Palmar;15.721;-96.610;8
+San Isidro Aloápam;17.434;-96.658;8
+San Isidro Chinantilla;17.818;-96.239;7
+San Isidro;18.045;-96.759;7
+San Isidro;17.217;-97.571;7
+San Isidro Naranjal;17.889;-96.127;6
+Fraccionamiento San Isidro;16.363;-98.066;6
+San Isidro;17.194;-96.828;6
+San Isidro Chihuiro;16.515;-96.037;6
+#MX;Puebla
+San Isidro Vista Hermosa;18.506;-97.400;32
+San Isidro;19.796;-97.384;25
+Santa Isabel Cholula;18.997;-98.379;19
+San Isidro;19.965;-97.226;15
+San Isidro Huilotepec;18.881;-98.383;14
+San Isidro Monterrosas;18.857;-97.575;14
+Manuel Edgardo Ávalos (San Isidro);19.068;-97.392;11
+San Isidro;19.355;-97.176;9
+Tezuapan (San Isidro);18.764;-97.405;8
+San Isidro Petlácatl;18.966;-98.300;8
+San Isidro Canoas Altas;18.983;-97.352;6
+San Isidro Reynosa;19.258;-97.069;6
+San Isidro el Organal;18.537;-98.623;6
+San Isidro;20.250;-97.961;5
+San Isidro Labrador;18.106;-98.071;5
+#MX;Querétaro
+San Isidro Miranda;20.569;-100.323;38
+San Isidro Buenavista;20.788;-100.449;16
+#MX;Quintana Roo
+Isla Mujeres;21.231;-86.731;126
+Zona Urbana Ejido Isla Mujeres;21.225;-86.854;27
+Isla Holbox;21.523;-87.378;15
+San Isidro la Laguna;18.811;-88.371;9
+#MX;San Luis Potosí
+San Isidro;23.866;-100.775;12
+San Isidro;21.524;-99.039;5
+#MX;Sinaloa
+Isla del Bosque;22.733;-105.846;58
+San Isidro;25.977;-109.251;16
+San Isidro;25.428;-108.115;9
+#MX;Sonora
+Islita;32.385;-114.867;18
+#MX;Tabasco
+Isla Guadalupe;18.216;-92.943;7
+La Isla;17.481;-91.486;6
+#MX;Tlaxcala
+San Isidro Buen Suceso;19.155;-98.105;88
+Santa Isabel Xiloxoxtla;19.268;-98.214;44
+Colonia San Isidro;19.412;-98.113;24
+#MX;Veracruz
+La Isla Km 10;20.607;-97.499;35
+San Isidro;18.891;-97.126;22
+San Isidro;19.482;-96.379;16
+San Isidro Xoteapan (San Isidro Texcaltitán);18.468;-95.238;13
+San Isidro el Berro;18.927;-97.206;12
+Santa Isabel;20.192;-97.529;12
+La Isla (Kilómetro 10);20.608;-97.501;11
+San Isidro Palotal;18.944;-96.966;11
+Buenos Aires (San Isidro);20.840;-97.601;10
+Arroyo San Isidro;18.487;-95.413;10
+La Isla de Chapachapa;20.122;-96.882;10
+San Isidro;18.258;-95.986;7
+La Isla;20.344;-97.250;6
+#MX;Yucatán
+San Isidro Ochil;20.637;-89.342;10
+#MX;Zacatecas
+Colonia San Isidro;22.476;-102.469;8
+#MY;Perak
+Seri Iskandar;4.360;100.985;148
+#NG;Abia State
+Nkwoagu Isuochi;5.991;7.394;0
+Isiala Oboro;5.406;7.568;0
+#NG;Delta
+Issele-Uku;6.316;6.476;0
+Isiokolo;5.596;6.000;0
+#NG;Ebonyi State
+Isu;6.150;7.801;0
+Isiaka;5.863;7.546;0
+#NG;Imo State
+Isinweke;5.620;7.350;0
+#NG;Kogi State
+Isanlu;8.288;5.818;0
+#NG;Kwara State
+Owu-Isin;8.281;5.019;0
+#NG;Lagos
+Lagos Island;6.466;3.418;0
+#NG;Ogun State
+Isara;6.989;3.682;82
+Alari-Isadan;6.734;2.788;29
+#NG;Ondo State
+Isua;7.454;5.910;0
+#NG;Rivers State
+Isiokpo;5.002;6.873;0
+#NG;Sokoto
+Isa;13.201;6.405;0
+#NI;Matagalpa Department
+San Isidro;12.930;-86.195;0
+#NO;Vestland
+Isdalstø;60.555;5.269;0
+#NO;Østfold
+Ise;59.300;11.220;7
+#NZ;Canterbury
+Islington;-43.538;172.500;10
+#NZ;Otago
+Green Island;-45.888;170.430;24
+#NZ;Wellington Region
+Island Bay;-41.336;174.774;72
+#PA;Bocas del Toro Province
+Isla Bastimentos;9.300;-82.133;15
+Isla Tigre;9.176;-82.082;5
+#PA;Chiriquí Province
+San Isidro;8.534;-82.831;16
+#PA;Colón
+Santa Isabel;9.539;-79.196;3
+#PA;Guna Yala
+Isla Tigre;9.432;-78.521;8
+#PE;Arequipa
+Islay (Matarani);-16.996;-72.101;48
+Ispacas;-15.758;-72.919;8
+Santa Isabel de Sihuas;-16.321;-72.101;0
+#PE;Junin
+Iscos;-12.098;-75.293;7
+#PE;Lambayeque
+Santa Isabel;-6.483;-79.964;10
+#PE;Loreto
+Monte Israel;-3.884;-71.442;60
+San Isidro;-3.865;-71.353;6
+Santa Isabel;-5.767;-74.517;0
+Islandia;-4.353;-70.041;0
+#PE;Pasco
+Iscozacín;-10.186;-75.150;0
+#PH;Bicol Region
+San Isidro;12.974;123.857;31
+#PH;Cagayan Valley
+San Isidro;16.733;121.617;0
+#PH;Calabarzon
+Isabang;13.957;121.571;35
+San Isidro;13.633;122.243;35
+San Isidro;14.034;121.109;34
+San Isidro;14.209;121.398;32
+San Isidro;13.769;121.231;30
+#PH;Caraga
+San Isidro;9.937;126.089;0
+#PH;Central Luzon
+San Isidro;15.021;120.820;61
+San Isidro;15.443;120.726;41
+San Isidro;15.235;120.641;41
+Villa Isla;15.770;120.867;23
+#PH;Central Visayas
+San Isidro;9.917;123.883;91
+San Isidro;10.551;123.734;24
+San Isidro;9.771;124.253;24
+#PH;Cordillera
+San Isidro;17.465;120.603;0
+#PH;Eastern Visayas
+Isabel;10.927;124.434;86
+San Isidro;11.406;124.352;49
+San Isidro;10.963;124.430;27
+San Isidro;12.388;124.331;0
+#PH;Ilocos
+Isla;15.895;120.301;24
+#PH;Mimaropa
+Isugod;9.341;118.120;37
+#PH;Northern Mindanao
+San Isidro;8.258;124.593;43
+#PK;Sindh
+Islamkot;24.699;70.180;124
+#PL;Silesia
+Istebna;49.563;18.906;49
+Iskrzyczyn;49.796;18.744;6
+#PR;Canóvanas
+San Isidro;18.392;-65.885;81
+#PR;Isabela
+Isabela;18.501;-67.024;125
+#PR;Santa Isabel
+Santa Isabel;17.966;-66.405;73
+#PR;Vieques
+Isabel Segunda;18.149;-65.443;93
+#PS;West Bank
+Dayr Istiyā;32.131;35.140;37
+Iskākā;32.104;35.225;9
+#PT;Lisbon
+Santo Isidoro;38.996;-9.399;38
+#PY;Canindeyú
+San Isidro de Curuguaty;-24.472;-55.692;111
+#PY;Cordillera Department
+Isla Pucú;-25.309;-56.899;15
+#RO;Constanța County
+Istria;44.567;28.717;26
+#RO;Dolj
+Işalniţa;44.400;23.733;40
+#RO;Hunedoara County
+Iscroni;45.378;23.342;20
+#RO;Ilfov
+Islaz;44.461;26.387;13
+#RO;Mehedinți County
+Isverna;44.980;22.629;25
+#RO;Teleorman County
+Islaz;43.720;24.764;60
+#RO;Tulcea County
+Isaccea;45.267;28.467;54
+#RU;Altai Krai
+Bystryy Istok;52.373;84.386;45
+Ust’-Isha;52.182;85.968;14
+#RU;Bashkortostan Republic
+Isyangulovo;52.189;56.587;75
+Iskino;54.519;55.911;6
+#RU;Buryatiya Republic
+Istok;52.095;106.248;31
+#RU;Chechnya
+Ishcherskaya;43.714;45.134;49
+Ishkhoy-Yurt;43.213;46.389;31
+#RU;Chuvash Republic
+Ishley;56.023;47.051;32
+#RU;Kabardino-Balkariya Republic
+Islamey;43.676;43.455;109
+#RU;Kaliningrad Oblast
+Bol'shoe Isakovo;54.718;20.603;32
+Maloye Isakovo;54.733;20.584;26
+#RU;Karachayevo-Cherkesiya Republic
+Ispravnaya;44.068;41.610;46
+#RU;Kirov Oblast
+Istobensk;58.417;48.787;6
+#RU;Leningradskaya Oblast'
+Issad;60.067;32.343;11
+#RU;Nenets
+Iskateley;67.680;53.151;65
+#RU;Omsk Oblast
+Ust’-Ishim;57.693;71.166;50
+#RU;Penza Oblast
+Issa;53.870;44.858;55
+#RU;Samara Oblast
+Isakly;54.131;51.537;44
+#RU;Sverdlovsk Oblast
+Istok;56.791;60.779;57
+Is;58.791;59.718;47
+Iset’;56.978;60.372;32
+#RU;Tyumen Oblast
+Isetskoye;56.483;65.316;72
+#RU;Ulyanovsk
+Isheyevka;54.426;48.270;99
+#RU;Yaroslavl Oblast
+Ishnya;57.191;39.360;33
+#SO;Bari
+Iskushuban;10.284;50.230;58
+#TJ;Khatlon Province
+20-solagii Istiḳlolijati Toçikiston;37.547;68.461;80
+Ismoili Somoní;37.766;68.801;0
+#TM;Balkan
+Isgender;39.077;55.929;9
+#TR;Adana
+Işıklı;37.368;35.804;7
+#TR;Afyonkarahisar Province
+İscehisar;38.862;30.750;118
+Işıklar;38.671;30.741;72
+#TR;Antalya
+İslâmlar;36.639;29.755;5
+İshaklı;36.435;32.158;5
+#TR;Aydın
+Işıklı;37.835;27.804;48
+İsabeyli;37.901;28.265;46
+Işıklar;38.059;28.360;9
+Işıklar;37.754;28.735;9
+#TR;Ağrı
+İshakpaşa;39.554;44.071;70
+İsaağa;39.539;43.672;31
+İstiklal;39.797;42.690;16
+#TR;Canakkale
+Işıklar;40.149;26.497;15
+#TR;Denizli
+İshaklı;38.200;30.013;2
+#TR;Düzce
+İslahiye;40.842;31.041;6
+İstilli;40.834;31.087;6
+#TR;Edirne
+İskender;41.630;26.673;5
+#TR;Erzurum
+İspir;40.480;40.994;129
+#TR;Gaziantep
+Işıklı;37.145;37.192;28
+İslahiye;37.025;36.631;0
+#TR;Istanbul
+İstinye;41.110;29.051;157
+İshaklı;41.141;29.301;14
+#TR;Kars Province
+İstasyon;40.609;43.104;98
+İstiklal;40.328;42.624;21
+İstasyon;40.340;42.576;11
+İstasyon Mahallesi;40.745;43.621;7
+#TR;Mardin
+İşgören;37.657;40.658;10
+#TR;Mersin
+Işıklı;36.385;33.367;15
+#TR;Şanlıurfa
+Işıklar;36.994;40.126;12
+#TZ;Mara
+Issenye;-2.000;34.333;78
+#UA;Chernivtsi
+Ispas;48.299;25.269;56
+#UA;Crimea
+Islyam-Terek;45.230;35.200;71
+Ishun’;45.924;33.824;29
+Istochnoye;45.906;34.026;7
+#UA;Kirovohrad
+Iskrivka;48.194;33.385;11
+#UA;Odesa
+Isayeve;47.475;30.502;15
+#UA;Poltava
+Hyriavi Iskivtsi;50.426;33.310;10
+Iskivtsi;49.942;32.806;9
+Iskivtsi;50.263;33.213;7
+Iskrivka;49.822;35.177;7
+#US;Alabama
+Dauphin Island;30.255;-88.110;13
+#US;Arkansas
+Holiday Island;36.485;-93.732;24
+#US;California
+Lake Isabella;35.618;-118.473;35
+Channel Islands Beach;34.158;-119.223;31
+Bethel Island;38.015;-121.641;21
+Isleton;38.162;-121.612;8
+#US;Florida
+Isle of Normandy;25.853;-80.135;88
+Islamorada;24.924;-80.628;71
+Treasure Island;27.769;-82.769;69
+Belle Isle;28.458;-81.359;67
+Bay Harbor Islands;25.888;-80.131;60
+Pine Island Ridge;26.095;-80.274;52
+Hutchinson Island South;27.299;-80.220;52
+Stock Island;24.567;-81.738;39
+Rock Island;26.155;-80.177;31
+Island Walk;26.251;-81.711;30
+Pine Island Center;26.614;-82.118;19
+Jupiter Island;27.031;-80.101;9
+#US;Georgia
+Saint Simons Island;31.151;-81.370;130
+Skidaway Island;31.935;-81.047;83
+Whitemarsh Island;32.029;-81.017;68
+Tybee Island;32.000;-80.846;31
+Isle of Hope;31.982;-81.061;24
+Jekyll Island;31.070;-81.423;9
+#US;Hawaii
+Ford Island;21.350;-157.959;77
+#US;Illinois
+Island Lake;42.276;-88.192;81
+#US;Louisiana
+Eden Isle;30.229;-89.799;70
+Grand Isle;29.237;-89.987;14
+Sicily Island;31.847;-91.656;5
+#US;Maine
+Presque Isle;46.681;-68.016;92
+Deer Isle;44.224;-68.678;20
+Island Falls;46.009;-68.271;8
+Islesboro;44.308;-68.903;6
+Grand Isle;47.305;-68.152;5
+#US;Maryland
+Cobb Island;38.258;-76.844;12
+Tilghman Island;38.704;-76.339;8
+#US;Massachusetts
+White Island Shores;41.800;-70.635;21
+#US;Michigan
+Ishpeming;46.489;-87.668;65
+West Ishpeming;46.484;-87.701;27
+Lake Isabella;43.644;-84.997;17
+#US;Minnesota
+Isanti;45.490;-93.248;55
+Pine Island;44.201;-92.646;33
+Bird Island;44.767;-94.896;10
+Isle;46.138;-93.471;8
+Green Isle;44.679;-94.008;5
+#US;Mississippi
+Isola;33.262;-90.592;7
+#US;New Jersey
+Mystic Island;39.544;-74.382;85
+Sea Isle City;39.153;-74.693;21
+Island Heights;39.942;-74.150;17
+#US;New York
+Coney Island;40.578;-73.994;600
+Long Island City;40.745;-73.949;256
+East Islip;40.732;-73.186;145
+Roosevelt Island;40.764;-73.948;117
+Middle Island;40.884;-72.937;105
+Islip Terrace;40.750;-73.194;54
+Island Park;40.604;-73.655;48
+City Island;40.847;-73.787;44
+Islandia;40.804;-73.169;34
+Green Island;42.744;-73.692;26
+Barnum Island;40.605;-73.644;24
+Shelter Island;41.068;-72.339;13
+Harbor Isle;40.603;-73.665;13
+Shelter Island Heights;41.084;-72.356;10
+#US;North Carolina
+Oak Island;33.917;-78.161;75
+Emerald Isle;34.678;-76.951;37
+Harkers Island;34.695;-76.559;12
+Ocean Isle Beach;33.894;-78.427;6
+#US;Oklahoma
+Rock Island;35.182;-94.474;6
+#US;Oregon
+Island City;45.341;-118.045;10
+#US;South Carolina
+James Island;32.724;-79.963;60
+Isle of Palms;32.787;-79.795;41
+Seabrook Island;32.577;-80.171;18
+Sullivans Island;32.763;-79.837;18
+Kiawah Island;32.608;-80.085;17
+#US;Tennessee
+Shackle Island;36.371;-86.617;28
+#US;Texas
+Port Isabel;26.073;-97.209;50
+South Padre Island;26.104;-97.165;29
+Pine Island;30.058;-96.037;11
+Tiki Island;29.297;-94.917;10
+#US;Vermont
+Island Pond;44.815;-71.880;8
+#US;Virginia
+Lowes Island;39.060;-77.352;108
+Isle of Wight;36.908;-76.708;0
+#US;Washington
+Fox Island;47.251;-122.629;36
+Rock Island;47.377;-120.144;8
+#US;Wisconsin
+French Island;43.858;-91.260;42
+#UY;Cerro Largo
+Isidoro Noblía;-31.962;-54.123;23
+#UZ;Samarqand Region
+Ishtixon Shahri;39.966;66.486;130
+#VE;Amazonas
+Isla Ratón;5.069;-67.813;0
+#VE;Trujillo
+Santa Isabel;9.632;-70.808;0
+#VU;Tafea
+Isangel;-19.542;169.282;14
+#XK;Gjakova
+Isniq;42.557;20.303;55
+#ZA;Mpumalanga
+Islington;-24.624;31.267;46
+Iswepe;-26.841;30.535;34
+
+islamabad;Chattogram;BD
+isirio;Isiro;CD
+ishiro;Isiro;CD
+ishuj;Yishui;CN
+isin;Yixing;CN
+isna;Esna;EG
+ismailieh;Ismailia;EG
+ismailija;Ismailia;EG
+ismailiya;Ismailia;EG
+ismailiye;Ismailia;EG
+ismalia;Ismailia;EG
+ismayilia;Ismailia;EG
+ismoiliya;Ismailia;EG
+iszmailija;Ismailia;EG
+iseumaillia;Ismailia;EG
+isma iliya;Ismailia;EG
+isumairia;Ismailia;EG
+iskandariah;Alexandria;EG
+iskandariya;Alexandria;EG
+iskandri;Alexandria;EG
+iskenderiye;Alexandria;EG
+iskindiriya;Alexandria;EG
+isabili a;Sevilla;ES
+islinqton;Islington;GB
+isatis;Yazd;IR
+isbahan;Isfahan;IR
+isfachan;Isfahan;IR
+isfahon;Isfahan;IR
+isfakhan;Isfahan;IR
+isfehan;Isfahan;IR
+ispahan;Isfahan;IR
+iszfahan;Isfahan;IR
+isafahana;Isfahan;IR
+iseupahan;Isfahan;IR
+isphahana;Isfahan;IR
+islamshekhr;Eslamshahr;IR
+iseaki;Isesaki;JP
+isehsaki;Isesaki;JP
+isezaki;Isesaki;JP
+isliten;Zliten;LY
+istapaluka;Ixtapaluca;MX
+istapalapa;Iztapalapa;MX
+iskantar puttiri;Iskandar Puteri;MY
+isejin;Iseyin;NG
+islamic city of marawi;Marawi City;PH
+islamahbad;Islamabad;PK
+islamampant;Islamabad;PK
+iszlamabad;Islamabad;PK
+isalamabada;Islamabad;PK
+iseullamabadeu;Islamabad;PK
+islamapat;Islamabad;PK
+isuramabado;Islamabad;PK
+istochen erusalim;East Jerusalem;PS
+istocni jerusalem;East Jerusalem;PS
+istocni jeruzalem;East Jerusalem;PS
+isaratov;Saratov;RU
+ischewsk;Izhevsk;RU
+ishewsk;Izhevsk;RU
+istaravchan;Istaravshan;TJ
+istaravsan;Istaravshan;TJ
+istaravsjan;Istaravshan;TJ
+istaravson;Istaravshan;TJ
+istarawschan;Istaravshan;TJ
+istarawshan;Istaravshan;TJ
+istarawszan;Istaravshan;TJ
+iseuteulabeusyan;Istaravshan;TJ
+isutarafushan;Istaravshan;TJ
+iseupala;Isfara;TJ
+isufara;Isfara;TJ
+ismir;İzmir;TR
+iskandariyah;İskenderun;TR
+iskanderun;İskenderun;TR
+iskendehrun;İskenderun;TR
+iskenderon;İskenderun;TR
+iseukendelun;İskenderun;TR
+istamboul;Istanbul;TR
+istambul;Istanbul;TR
+istambu;Istanbul;TR
+istampoul;Istanbul;TR
+istanbu;Istanbul;TR
+isztambul;Istanbul;TR
+isatambula;Istanbul;TR
+iseutanbul;Istanbul;TR
+isutanburu;Istanbul;TR
+ist londan;East London;ZA
+ist london;East London;ZA
+istochni london;East London;ZA
+iseuteuleondeon;East London;ZA
+ista landana;East London;ZA

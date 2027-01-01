@@ -1,0 +1,28 @@
+#AR;Misiones
+Hipólito Yrigoyen;-27.092;-55.286;16
+#AR;Salta
+Hipólito Yrigoyen;-23.246;-64.276;121
+#CI;Montagnes
+Yrozon;6.840;-7.219;58
+Yrougouin;7.641;-7.608;12
+#FI;Uusimaa
+Pitäjänmäen yritysalue;60.222;24.872;39
+Herttoniemen yritysalue;60.194;25.043;17
+#FR;Auvergne-Rhône-Alpes
+Yronde;45.613;3.255;6
+#FR;New Aquitaine
+Saint-Yrieix-la-Perche;45.514;1.203;79
+Saint-Yrieix-sur-Charente;45.675;0.127;68
+#KZ;Aktobe
+Yrghyz;48.620;61.261;47
+#US;California
+Yreka;41.735;-122.634;76
+
+yryfan;Yerevan;AM
+yrywan;Yerevan;AM
+yrwshlm;Jerusalem;IL
+yrwslm;Jerusalem;IL
+yrwslym;Jerusalem;IL
+yrwslbl;Yaroslavl;RU
+yrymbur;Orenburg;RU
+yrynbur;Orenburg;RU

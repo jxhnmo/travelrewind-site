@@ -1,0 +1,199 @@
+#AU;New South Wales
+Wyoming;-33.404;151.363;99
+Wyong;-33.283;151.423;43
+West Wyalong;-33.924;147.205;33
+Wyee;-33.183;151.488;24
+Wyongah;-33.275;151.489;20
+Wyee Point;-33.146;151.508;11
+Lake Wyangan;-34.232;146.021;9
+Wyalong;-33.926;147.243;6
+#AU;Queensland
+Wynnum;-27.445;153.158;126
+Wynnum West;-27.458;153.153;120
+Wyreema;-27.656;151.855;18
+#AU;South Australia
+Wynn Vale;-34.799;138.687;76
+#AU;Tasmania
+Wynyard;-40.990;145.726;58
+#AU;Victoria
+Wyndham Vale;-37.891;144.624;205
+Wy Yung;-37.800;147.583;16
+Wycheproof;-36.078;143.227;6
+#AU;Western Australia
+High Wycombe;-31.944;116.003;120
+Wyndham;-15.487;128.124;9
+#CA;British Columbia
+Wynndel;49.180;-116.552;9
+#CA;Ontario
+Wychwood;43.678;-79.422;143
+Wyoming;42.950;-82.117;23
+#CA;Saskatchewan
+Wynyard;51.767;-104.184;17
+#CH;Bern
+Wynigen;47.106;7.667;21
+Wynau;47.256;7.816;16
+Wyssachen;47.079;7.829;13
+#CH;Zurich
+Zürich (Kreis 5) / Escher-Wyss;47.391;8.513;18
+Glattbrugg / Wydacker/Bettacker/Lättenwiesen;47.429;8.567;16
+#DE;Baden-Wurttemberg
+Grenzach-Wyhlen;47.550;7.683;138
+Wyhl;48.166;7.649;36
+#DE;Schleswig-Holstein
+Wyk auf Föhr;54.691;8.567;44
+#GB;England
+Shipton under Wychwood;51.860;-1.598;29
+Wye;51.182;0.937;19
+Wylam;54.977;-1.822;14
+Wychbold;52.290;-2.116;14
+Wymeswold;52.805;-1.113;13
+Little Wymondley;51.933;-0.236;10
+Wybunbury;53.045;-2.452;9
+Ascott under Wychwood;51.867;-1.565;6
+Wymondham;52.760;-0.741;5
+#HK;Kowloon City
+Chong Chien Court - Wyler Gardens;22.318;114.192;67
+#NZ;Southland
+Wyndham;-46.333;168.850;6
+#PL;Greater Poland
+Wyrzysk;53.153;17.268;53
+Wysoka;53.181;17.084;27
+#PL;Lesser Poland
+Raba Wyżna;49.567;19.880;41
+Wysoka;49.907;19.604;15
+Wysoka;49.620;19.848;8
+Wysokie;49.654;20.544;7
+#PL;Lublin
+Wysokie;50.754;23.222;7
+Wysokie;50.911;22.666;6
+#PL;Lubusz
+Wymiarki;51.511;15.082;13
+Wysoka;52.777;15.038;6
+#PL;Mazovia
+Wyszogród;52.390;20.191;28
+Wyśmierzyce;51.625;20.814;9
+#PL;Opole Voivodeship
+Wysoka;50.024;17.819;6
+#PL;Podlasie
+Wysokie Mazowieckie;52.917;22.517;92
+Wyszki;52.841;22.981;0
+#PL;Pomerania
+Wyspa Sobieszewska;54.333;18.891;33
+#PL;Silesia
+Wyry;50.133;18.901;33
+Wysoka;50.430;19.354;12
+Wysoka Lelowska;50.636;19.338;7
+Wymysłów;50.411;18.987;6
+#PL;Subcarpathia
+Krościenko Wyżne;49.679;21.829;37
+Wysoka;50.045;22.260;24
+Wysoka Głogowska;50.160;22.021;22
+Wysoka Strzyżowska;49.831;21.741;22
+Wylewa;50.192;22.623;8
+#PL;Warmia-Masuria
+Wydminy;53.982;22.032;24
+#PL;Świętokrzyskie
+Wymysłów;50.969;21.343;5
+#US;Arkansas
+Wynne;35.225;-90.787;82
+#US;Delaware
+Wyoming;39.118;-75.559;15
+#US;Illinois
+Wyoming;41.062;-89.773;14
+Wyanet;41.365;-89.584;10
+#US;Iowa
+Wyoming;42.059;-91.007;5
+#US;Michigan
+Wyandotte;42.214;-83.150;252
+#US;Minnesota
+Wyoming;45.336;-92.997;78
+#US;Montana
+Wye;46.953;-114.121;5
+#US;Nebraska
+Wymore;40.122;-96.663;14
+#US;New York
+Wykagyl;40.941;-73.799;141
+Wyandanch;40.754;-73.360;116
+Wynantskill;42.697;-73.644;33
+#US;Ohio
+Wyoming;39.231;-84.466;84
+#US;Oklahoma
+Wynnewood;34.643;-97.164;22
+#US;Pennsylvania
+Wyomissing;40.330;-75.965;105
+Wynnefield Heights;40.003;-75.205;76
+Penn Wynne;39.986;-75.275;57
+Wyndmoor;40.081;-75.189;55
+West Wyomissing;40.325;-75.991;34
+Wyncote;40.095;-75.149;30
+Wyoming;41.312;-75.837;30
+West Wyoming;41.320;-75.846;27
+Lake Wynonah;40.599;-76.164;26
+Wyomissing Hills;40.338;-75.980;26
+Wyalusing;41.668;-76.262;6
+#US;South Carolina
+Lake Wylie;35.108;-81.043;88
+#US;Texas
+Wyldwood;30.129;-97.473;25
+#US;Virginia
+Wyndham;37.698;-77.612;98
+Wytheville;36.948;-81.085;81
+#US;Wisconsin
+Wyocena;43.496;-89.308;7
+#ZA;Northern Cape
+Van Wyksvlei;-30.351;21.825;17
+
+wygh;Uíge;AO
+wynh;Vienna;AT
+wytwrya;Vitória;BR
+wytwryh;Vitória;BR
+wylh wlyh;Vila Velha;BR
+wytbsk;Viciebsk;BY
+wytbsq;Viciebsk;BY
+wynkwwr;Vancouver;CA
+wyktwrya;Victoria;CA
+wyqtwryh;Victoria;CA
+wyndzwr;Windsor;CA
+wynzr antaryw;Windsor;CA
+wynybygh;Winnipeg;CA
+wynypg;Winnipeg;CA
+wynya dl mar;Viña del Mar;CL
+wynchang;Wenchang;CN
+wyynan;Weinan;CN
+wyhay;Weihai;CN
+wyfang;Weifang;CN
+wylawysnsyw;Villavicencio;CO
+wylawysynsyw;Villavicencio;CO
+wylydwpar;Valledupar;CO
+wysbadn;Wiesbaden;DE
+wylnsya;Valencia;ES
+wytwryh;Gasteiz / Vitoria;ES
+wygw;Vigo;ES
+wya nwywa gwatymala;Villa Nueva;GT
+wysakapatnam;Visakhapatnam;IN
+wyjyawada;Vijayawada;IN
+wylwr;Vellore;IN
+wyentyan;Vientiane;LA
+wyntyan;Vientiane;LA
+wylnh;Vilnius;LT
+wylnyws;Vilnius;LT
+wylahrmsa tabaskw;Villahermosa;MX
+wylahrmwsa;Villahermosa;MX
+wynhoeke;Windhoek;NA
+wyndhwk;Windhoek;NA
+wyndhwq;Windhoek;NA
+wylynghtwn;Wellington;NZ
+wylynjtwn;Wellington;NZ
+wynytsa;Vinnytsya;UA
+wynyzh;Vinnytsya;UA
+wychyta kanzas;Wichita;US
+wychyta knsas;Wichita;US
+wytshyta;Wichita;US
+wyzyth;Wichita;US
+wynstwn salm karwlayna alshmalyt;Winston-Salem;US
+wynstwn sylm;Winston-Salem;US
+wyrgynyh byz;Virginia Beach;US
+wyrjynya bych wyrjynya;Virginia Beach;US
+wyn wytnam;Vinh;VN
+wynh;Vinh;VN
+wyt try;Việt Trì;VN

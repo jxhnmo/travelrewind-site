@@ -1,0 +1,1274 @@
+#AI;Blowing Point
+Blowing Point Village;18.176;-63.094;9
+#AL;Lezhë County
+Blinisht;41.861;20.000;0
+#AL;Shkodër County
+Blerim;42.161;20.192;0
+#AR;Catamarca
+Palo Blanco;-27.335;-67.755;11
+#AR;Cordoba
+Cuesta Blanca;-31.487;-64.572;32
+#AR;Entre Rios
+Piedras Blancas;-31.186;-59.952;17
+#AR;La Rioja
+San Blas;-28.408;-67.092;0
+#AR;Salta
+Aguas Blancas;-22.736;-64.354;34
+Los Blancos;-23.610;-62.595;14
+#AT;Carinthia
+Bleiburg/Pliberk;46.590;14.799;41
+Bleiberg-Kreuth;46.632;13.636;8
+Nötsch bei Bleiberg;46.624;13.647;7
+Sankt Michael ob Bleiburg;46.579;14.743;6
+Feistritz ob Bleiburg;46.561;14.762;3
+#AT;Lower Austria
+Blindenmarkt;48.127;14.986;25
+Blumau;47.916;16.289;19
+#AT;Styria
+Blumegg;46.932;15.323;7
+Bad Blumau;47.117;16.050;5
+Sankt Blasen;47.083;14.300;5
+Blaindorf;47.175;15.868;3
+#AT;Upper Austria
+Blindendorf;48.274;14.489;5
+#AT;Vorarlberg
+Bludenz;47.155;9.823;140
+Bludesch;47.200;9.733;26
+Blons;47.223;9.834;4
+#AU;New South Wales
+Blue Mountains;-33.713;150.331;781
+Blacktown;-33.767;150.917;469
+Blaxland;-33.750;150.600;73
+Bligh Park;-33.640;150.802;63
+Blue Haven;-33.211;151.504;63
+Blakehurst;-33.992;151.109;61
+Blackheath;-33.636;150.283;44
+Blackett;-33.738;150.818;34
+Blayney;-33.532;149.254;34
+Blackbutt;-34.572;150.838;33
+Blair Athol;-34.062;150.801;29
+Blackalls Park;-32.999;151.580;27
+Blair Athol;-30.650;150.200;26
+Blackwall;-33.503;151.328;19
+Blacksmiths;-33.072;151.655;18
+Blue Bay;-33.354;151.500;10
+Black Head;-32.072;152.535;8
+Black Hill;-32.838;151.619;5
+#AU;Queensland
+Bli Bli;-26.617;153.037;76
+Blackwater;-23.584;148.879;61
+Blacks Beach;-21.055;149.190;38
+Black River;-19.225;146.618;15
+Black Mountain;-26.399;152.876;14
+Blackall;-24.423;145.463;14
+Bluewater;-19.182;146.558;11
+Blackstone;-27.625;152.808;10
+Bluewater Park;-19.205;146.513;10
+Blue Mountain Heights;-27.505;151.956;9
+Blackbutt;-26.886;152.102;8
+Bloomsbury;-20.717;148.600;6
+Bluff;-23.581;149.069;5
+#AU;South Australia
+Blakeview;-34.676;138.710;70
+Blair Athol;-34.859;138.597;46
+Blackwood;-35.021;138.614;41
+Black Forest;-34.960;138.577;19
+#AU;Tasmania
+Blackmans Bay;-43.003;147.317;69
+Blackstone Heights;-41.460;147.084;12
+#AU;Victoria
+Blackburn;-37.819;145.153;145
+Blackburn South;-37.840;145.155;109
+Blackburn North;-37.809;145.152;76
+Black Rock;-37.974;145.016;60
+Blairgowrie;-38.361;144.780;22
+Black Hill;-37.550;143.867;21
+Blind Bight;-38.214;145.338;13
+#AU;Western Australia
+Bluff Point;-28.737;114.623;13
+#BA;Federation of B&H
+Blagaj;43.259;17.888;47
+#BA;Srpska
+Blatnica;44.487;17.823;57
+#BB;Saint Joseph
+Blackmans;13.185;-59.545;6
+#BE;Flanders
+Blaasveld;51.056;4.377;44
+Blanden;50.826;4.710;25
+Sint-Blasius-Boekel;50.852;3.722;8
+#BE;Wallonia
+Blégny;50.673;5.725;127
+Chastre-Villeroux-Blanmont;50.609;4.642;62
+Blaton;50.500;3.660;43
+Blaugies;50.372;3.806;14
+Bléharies;50.513;3.413;12
+Blaregnies;50.358;3.892;10
+Bleid;49.569;5.627;9
+Mesnil-Saint-Blaise;50.168;4.885;9
+Blicquy;50.588;3.686;8
+Blandain;50.621;3.305;7
+Bleret;50.690;5.288;6
+#BG;Varna
+Bliznatsi;43.062;27.868;9
+#BS;Black Point
+Black Point;24.090;-76.391;4
+#BY;Minsk
+Blon’;53.527;28.173;18
+#BZ;Cayo District
+Blackman Eddy;17.217;-88.917;7
+#BZ;Orange Walk District
+Blue Creek Village;17.893;-88.890;8
+#BZ;Toledo District
+Bladen;16.472;-88.625;8
+#CA;Alberta
+Blackfalds;52.383;-113.785;110
+Blue Quill;53.458;-113.527;46
+Black Diamond;50.688;-114.232;37
+Blackmud Creek;53.420;-113.511;26
+Blairmore;49.600;-114.435;15
+Blackburne;53.430;-113.503;15
+Blue Quill Estates;53.458;-113.540;13
+#CA;British Columbia
+Blundell;49.155;-123.157;181
+Blind Bay;50.883;-119.386;24
+Blueridge;49.329;-122.992;22
+#CA;New Brunswick
+Black River-Hardwicke;47.021;-65.208;11
+Blackville;46.740;-65.832;9
+Blacks Harbour;45.059;-66.785;9
+#CA;Newfoundland and Labrador
+Blaketown;47.483;-53.565;6
+Bloomfield;48.383;-53.898;5
+Port Blandford;48.350;-54.165;5
+#CA;Ontario
+Black Creek;43.765;-79.522;217
+Blossom Park;45.349;-75.627;142
+Runnymede-Bloor West Village;43.659;-79.486;101
+The Blue Mountains;44.558;-80.458;94
+Blair Road;43.371;-80.334;93
+Blackburn Hamlet;45.437;-75.565;82
+Blake-Jones;43.675;-79.340;77
+Bluewater;43.467;-81.600;70
+Blind River;46.183;-82.958;34
+Blackstock;44.100;-78.816;8
+#CA;Quebec
+Riviere-Bleue;47.434;-69.043;13
+Saint-Louis-de-Blandford;46.255;-72.010;11
+#CA;Saskatchewan
+Blairmore;52.131;-106.743;93
+Blairmore Urban Centre;52.128;-106.759;17
+#CH;Basel-Landschaft
+Blauen;47.450;7.519;7
+#CH;Bern
+Blumenstein;46.742;7.521;12
+#CH;Neuchâtel
+Saint-Blaise;47.015;6.988;31
+#CH;Vaud
+Blécherette;46.539;6.622;65
+Blonay;46.468;6.896;52
+#CH;Zurich
+Veltheim (Kreis 5) / Blumenau;47.506;8.716;41
+Schwerzenbach / Blatten;47.383;8.650;11
+#CI;Abidjan Autonomous District
+Azaguié Blida;5.526;-4.091;23
+#CI;Bas-Sassandra District
+Blahou;4.931;-6.558;100
+Blédouagui;5.656;-6.767;49
+Blésséoua;6.245;-6.462;37
+Blagbanié;5.353;-6.588;27
+Bloho;4.882;-7.021;23
+#CI;Comoé District
+Blékoum;6.391;-3.537;45
+Bléoulékro;5.175;-2.940;18
+#CI;Goh-Djiboua
+Bléanianda;6.307;-5.705;68
+Blékoua;6.324;-5.642;25
+Blouzom;6.446;-5.963;5
+#CI;Lacs District
+Nda Bloukro;7.053;-4.433;15
+Nzi-Nzi-Blékro;7.379;-4.000;11
+Abo Blakro;7.093;-4.983;8
+Assé Blédoukro;7.389;-4.985;7
+#CI;Montagnes
+Blaguiéhi;6.958;-7.665;95
+Blodi;6.794;-7.297;95
+Blapleu;7.639;-7.737;70
+Blédi Diéya;6.586;-8.067;66
+Blotilé;7.049;-7.692;57
+Blépleu;7.390;-7.830;40
+Blolé;7.319;-7.513;36
+Blita;7.528;-7.946;28
+Blonleu;7.128;-8.065;27
+Blagouin;7.695;-7.700;23
+Bloteu;7.261;-7.803;19
+Bloma;7.806;-8.059;16
+Blinleu;7.050;-8.108;12
+Bloleu;6.870;-8.271;11
+Blagouin;7.687;-7.460;9
+Blédi;7.145;-7.366;7
+Blizreu;7.250;-8.206;7
+#CI;Sassandra-Marahoue
+Blablata;7.286;-6.246;53
+Blé;6.820;-5.853;48
+Blenfla;6.856;-5.764;41
+Blanoufla;6.796;-6.037;39
+Bla;6.727;-6.476;12
+#CI;Savanes District
+Blésségue;10.198;-6.408;72
+Blédiéméné;9.769;-6.584;17
+Blawara;9.498;-5.728;12
+Blagounon;9.756;-6.165;10
+Blawara;8.950;-5.652;6
+Blabokaha;9.383;-5.567;5
+#CI;Vallée du Bandama District
+Blédi;7.499;-5.095;11
+Gori Blénou;7.499;-5.322;9
+Ando Blékro;7.272;-5.331;6
+Bloukro;7.681;-4.826;5
+#CI;Woroba
+Bléla;7.873;-6.450;5
+#CR;San José
+Calle Blancos;9.945;-84.067;207
+#CZ;Carlsbad Region
+Horní Blatná;50.390;12.771;7
+#CZ;Central Bohemia
+Louňovice pod Blaníkem;49.637;14.847;7
+#CZ;Liberec Region
+Blíževedly;50.608;14.396;6
+#CZ;Moravian-Silesian Region
+Horní Bludovice;49.750;18.437;26
+#CZ;Olomouc Region
+Bludov;49.941;16.928;32
+Blatec;49.528;17.239;6
+#CZ;Plzeň Region
+Blovice;49.582;13.540;39
+Blížejov;49.500;12.989;10
+Blatnice;49.720;13.156;7
+#CZ;South Bohemian Region
+Blatná;49.425;13.882;67
+Strunkovice nad Blanicí;49.084;14.055;12
+#CZ;South Moravian
+Blučina;49.055;16.645;20
+Blatnice pod Svatým Antonínkem;48.947;17.464;19
+Blížkovice;49.000;15.835;12
+Blažovice;49.166;16.786;11
+#CZ;Zlín
+Boršice u Blatnice;48.933;17.574;8
+#CZ;Ústí nad Labem Region
+Blšany;50.217;13.471;10
+Blatno;50.097;13.390;5
+#DE;Baden-Wurttemberg
+Blaubeuren;48.412;9.784;118
+Blumberg;47.841;8.533;105
+Blaufelden;49.298;9.974;53
+Sankt Blasien;47.763;8.127;41
+Blaustein;48.417;9.917;0
+#DE;Bavaria
+Blaichach;47.542;10.258;56
+Neukirchen beim Heiligen Blut;49.259;12.969;41
+Blaibach;49.167;12.817;21
+Blindheim;48.631;10.620;17
+Blankenbach;50.067;9.233;17
+#DE;Brandenburg
+Blankenfelde;52.337;13.412;119
+Bliesdorf;52.693;14.159;12
+#DE;Hamburg
+Blankenese;53.557;9.806;136
+#DE;Lower Saxony
+Bleckede;53.287;10.735;98
+Blender;52.925;9.132;30
+Bliedersdorf;53.482;9.571;17
+Blomberg;53.577;7.558;15
+#DE;Mecklenburg-Vorpommern
+Blankensee;53.404;13.268;17
+Blowatz;53.990;11.534;12
+Blankenhagen;54.168;12.344;9
+Blumenholz;53.414;13.120;9
+Blankenhof;53.578;13.131;7
+Blievenstorf;53.362;11.666;5
+#DE;North Rhine-Westphalia
+Blankenheim;50.433;6.650;88
+#DE;Rheinland-Pfalz
+Blankenrath;50.039;7.302;18
+Bleialf;50.233;6.283;12
+Blaubach;49.567;7.400;5
+Bleckhausen;50.133;6.783;3
+#DE;Saxony
+Blasewitz;51.053;13.798;249
+#DE;Saxony-Anhalt
+Blankenheim;51.507;11.429;14
+#DE;Schleswig-Holstein
+Blekendorf;54.282;10.658;19
+Blomesche Wildnis;53.800;9.417;7
+Bliestorf;53.767;10.592;7
+Blumenthal;54.233;10.000;7
+Blunk;54.009;10.314;6
+#DE;State of Berlin
+Blankenburg;52.593;13.455;69
+Blankenfelde;52.619;13.391;19
+#DE;Thuringia
+Bad Blankenburg;50.682;11.274;76
+Blankenhain;50.860;11.344;69
+Bleicherode;51.440;10.572;65
+Blankenberg;50.403;11.716;8
+Blankenstein;50.402;11.699;6
+Blankenburg;51.200;10.750;2
+#DK;Capital Region
+Blovstrød;55.870;12.386;30
+#DK;North Denmark
+Blenstrup;56.880;10.012;5
+#DK;South Denmark
+Blommenslyst;55.390;10.263;5
+#DO;Monseñor Nouel
+Piedra Blanca;18.844;-70.317;85
+#EC;Imbabura
+San Blas;0.412;-78.205;0
+#ES;Andalusia
+Vélez-Blanco;37.692;-2.096;20
+Blázquez;38.400;-5.433;7
+#ES;Aragon
+Blancas;40.814;-1.482;2
+Blesa;41.051;-0.885;1
+#ES;Asturias
+Piedras Blancas;43.559;-5.976;95
+Blimea;43.272;-5.590;36
+#ES;Canary Islands
+Playa Blanca;28.864;-13.828;100
+#ES;Castille and León
+Blascomillán;40.801;-5.087;3
+Blascosancho;40.877;-4.637;1
+Blacos;41.681;-2.858;1
+Bliecos;41.528;-2.271;0
+#ES;Catalonia
+Blancafort;41.437;1.160;0
+#ES;Galicia
+Blancos;41.997;-7.752;11
+#ES;Madrid
+San Blas-Canillejas;40.439;-3.615;1574
+#ES;Murcia
+Blanca;38.179;-1.375;61
+#ES;Valencia
+Tavernes Blanques;39.500;-0.367;90
+#FR;Auvergne-Rhône-Alpes
+Chamonix-Mont-Blanc;45.924;6.869;106
+Blanzat;45.830;3.078;41
+La Roche-Blanche;45.701;3.126;31
+Blavozy;45.057;3.980;14
+Blacé;46.032;4.644;13
+Chantemerle-les-Blés;45.116;4.896;9
+Saint-Blaise-du-Buis;45.378;5.518;9
+Mirabel-et-Blacons;44.713;5.108;9
+Sainte-Blandine;45.545;5.441;8
+Blyes;45.848;5.252;8
+Blesle;45.319;3.171;7
+Esserts-Blay;45.614;6.436;7
+Montaigut-le-Blanc;45.586;3.090;6
+#FR;Bourgogne-Franche-Comté
+Blanzy;46.700;4.388;73
+Bléneau;47.700;2.950;15
+Bletterans;46.747;5.454;14
+Bligny-lès-Beaune;46.986;4.826;12
+Blamont;47.385;6.848;11
+Bligny-sur-Ouche;47.106;4.669;8
+Sainte-Marie-la-Blanche;46.978;4.890;7
+Roches-lès-Blamont;47.408;6.850;7
+Blaisy-Bas;47.371;4.738;6
+#FR;Brittany
+Bourg-Blanc;48.499;-4.506;32
+Saint-Marc-le-Blanc;48.365;-1.409;12
+La Noë-Blanche;47.804;-1.741;9
+#FR;Centre-Val de Loire
+Saint-Jean-le-Blanc;47.893;1.915;90
+Le Blanc;46.634;1.063;70
+Bléré;47.327;0.992;48
+Blancafort;47.532;2.530;10
+Blet;46.895;2.732;6
+La Chapelle-Blanche-Saint-Martin;47.086;0.792;6
+#FR;Grand Est
+Blénod-lès-Pont-à-Mousson;48.885;6.048;50
+Blotzheim;47.603;7.497;36
+Blodelsheim;47.885;7.536;15
+Blaesheim;48.506;7.609;14
+Blagny;49.622;5.192;13
+Blénod-lès-Toul;48.599;5.837;10
+Bliesbruck;49.115;7.181;10
+Andelot-Blancheville;48.250;5.300;10
+Blies-Guersviller;49.149;7.083;7
+Blacy;48.725;4.554;6
+Blies-Ébersing;49.124;7.145;5
+#FR;Hauts-de-France
+Saint-Laurent-Blangy;50.294;2.807;57
+Blendecques;50.718;2.286;53
+Blaringhem;50.691;2.403;21
+Blérancourt;49.517;3.150;13
+Blaincourt-lès-Précy;49.233;2.350;12
+Saint-Blimont;50.120;1.574;10
+Estrée-Blanche;50.594;2.320;9
+Nielles-lès-Bléquin;50.674;2.031;8
+Blangy-sur-Ternoise;50.422;2.169;8
+Blessy;50.616;2.332;7
+Blangy-Tronville;49.879;2.423;6
+#FR;New Aquitaine
+Carbon-Blanc;44.895;-0.502;68
+Blaye;45.128;-0.662;53
+Saint-Christoly-de-Blaye;45.131;-0.508;20
+Blanzay;46.202;0.255;8
+Blanzac-Porcheresse;45.483;0.033;8
+La Croix-Blanche;44.295;0.692;8
+Blasimon;44.749;-0.074;8
+Saint-Aubin-de-Blaye;45.268;-0.561;8
+Blond;46.045;1.018;7
+Civrac-de-Blaye;45.112;-0.443;7
+Sainte-Blandine;46.241;-0.274;6
+Blanquefort-sur-Briolance;44.600;0.970;5
+Blessac;45.959;2.125;5
+#FR;Normandy
+Blainville-sur-Orne;49.229;-0.301;46
+Blangy-sur-Bresle;49.932;1.625;35
+Saint-Germain-la-Blanche-Herbe;49.183;-0.404;25
+Blonville-sur-Mer;49.337;0.027;14
+Blainville-sur-Mer;49.066;-1.583;14
+Blainville-Crevon;49.504;1.300;11
+Blangy-le-Château;49.243;0.273;9
+Saint-Mards-de-Blacarville;49.370;0.521;8
+Notre-Dame-de-Bliquetuit;49.492;0.765;6
+Bricqueville-la-Blouette;49.034;-1.479;6
+Blacqueville;49.562;0.867;5
+Saint-Nicolas-de-Bliquetuit;49.508;0.732;5
+#FR;Occitanie
+Blaye-les-Mines;44.031;2.131;33
+Blauzac;43.963;4.367;10
+Blan;43.528;2.008;8
+Blajan;43.260;0.643;5
+#FR;Pays de la Loire
+Blain;47.476;-1.764;83
+Villedieu-la-Blouère;47.147;-1.063;22
+Blaison-Gohier;47.400;-0.377;10
+La Roche-Blanche;47.441;-1.140;9
+Blou;47.362;-0.037;9
+#FR;Provence-Alpes-Côte d'Azur
+La Blancarde;43.300;5.406;153
+Cheval-Blanc;43.802;5.062;38
+Marseille Roucas-Blanc;43.277;5.365;37
+Blausasc;43.806;7.365;13
+Saint-Blaise;43.822;7.238;9
+#FR;Île-de-France
+Blaru;49.048;1.480;8
+Blandy;48.567;2.782;8
+Blennes;48.258;3.023;5
+#GB;England
+Blackwall;51.510;-0.002;195
+Blacon;53.208;-2.925;135
+Blandford Forum;50.861;-2.162;117
+Blackley;53.518;-2.214;102
+Saint Blazey;50.363;-4.719;66
+Blaby;52.576;-1.164;63
+Blackrod;53.592;-2.580;51
+Blidworth;53.098;-1.117;45
+Blackmoorfoot;53.614;-1.856;38
+Bloxham;52.020;-1.373;34
+Blackwell;53.117;-1.333;30
+Bluntisham;52.355;0.009;29
+Bletchingley;51.241;-0.100;22
+Black Notley;51.853;0.568;20
+Broad Blunsdon;51.613;-1.779;18
+Blisworth;52.175;-0.941;16
+Blewbury;51.569;-1.233;16
+Blean;51.307;1.043;15
+Blyth;53.379;-1.062;13
+Blyton;53.444;-0.718;12
+Blindley Heath;51.193;-0.051;11
+Blockley;52.012;-1.763;11
+Blackheath Westcombe;51.475;0.017;11
+Blagdon;51.327;-2.717;10
+Blunham;52.147;-0.322;9
+Bleadon;51.309;-2.947;9
+Bladon;51.829;-1.351;9
+Blackmore;51.693;0.319;8
+Bleasby;53.039;-0.935;8
+Blackford;51.226;-2.848;7
+Bletchingdon;51.855;-1.272;6
+Ince Blundell;53.524;-3.027;5
+Blakesley;52.147;-1.088;5
+Bledington;51.903;-1.645;5
+Kingston Blount;51.689;-0.932;5
+Blakemere;52.065;-2.934;0
+#GB;Scotland
+Blairgowrie and Rattray;56.592;-3.340;89
+Blackburn;55.867;-3.633;55
+Blackburn;57.204;-2.288;30
+Blackridge;55.885;-3.775;20
+Blackwood;55.667;-3.917;19
+Blairhall;56.088;-3.602;10
+Blackford;56.260;-3.783;8
+#GB;Wales
+Blaenavon;51.774;-3.085;56
+Blaenau-Ffestiniog;52.995;-3.937;40
+Blaengwynfi;51.656;-3.604;14
+Blackmill;51.568;-3.539;7
+#GT;Jutiapa
+Agua Blanca;14.498;-89.650;28
+#GT;San Marcos
+Río Blanco;15.038;-91.685;8
+La Blanca;14.579;-92.141;0
+#HN;Comayagua Department
+Cerro Blanco;14.663;-87.785;12
+#HN;Cortés Department
+Peña Blanca;15.533;-88.050;36
+Río Blanquito;15.728;-87.902;25
+#HN;Yoro Department
+Agua Blanca Sur;15.250;-87.883;76
+#HR;Dubrovnik-Neretva
+Blato;42.941;16.792;33
+Blato;42.763;17.482;0
+#HR;Zagreb
+Blaguša;45.927;16.131;5
+#HR;Zagreb County
+Blaškovec;45.912;16.189;6
+#HT;Nord-Ouest
+Fond Bassin Bleu;19.794;-72.799;12
+#HT;Sud
+Fond des Blancs;18.278;-73.127;27
+#ID;Aceh
+Blangkejeren;3.997;97.338;0
+Blang Ara;4.282;96.371;0
+Blang Mane;5.017;96.772;0
+Blang Dalam;4.896;95.620;0
+Blang Ara;5.111;97.030;0
+Blangpulo;5.207;97.077;0
+#ID;Central Java
+Blingi;-6.774;111.186;0
+Blimbing;-6.634;111.537;0
+Blimbing;-6.912;111.535;0
+Blandongan;-7.089;108.838;0
+#ID;East Java
+Bluto;-7.103;113.810;0
+Blobo;-8.115;112.597;0
+Blayu;-8.112;112.735;0
+Blimbing;-8.128;112.085;0
+Blimbing;-7.184;111.600;0
+Blajo;-7.043;112.393;0
+Blawi;-7.050;112.457;0
+Blokagung;-8.440;114.104;0
+Blukon;-8.138;113.270;0
+Blimbing;-8.124;111.884;0
+Blimbing;-6.876;112.296;0
+Blumbang;-6.973;112.309;0
+Bluri;-6.915;112.421;0
+Blumbang;-8.022;111.579;0
+Blendis;-8.060;111.825;0
+#ID;East Nusa Tenggara
+Bloro;-8.684;122.159;0
+Blaloudeng;-8.399;122.789;0
+#ID;Lampung
+Blambangan Umpu;-4.503;104.519;0
+#ID;West Java
+Blokdesa Situgede;-7.105;108.557;0
+#ID;West Nusa Tenggara
+Blong Daye;-8.693;116.226;0
+#IE;Leinster
+Blackrock;53.301;-6.178;88
+Blessington;53.170;-6.532;55
+Blackrock;53.964;-6.365;50
+Blackwood;53.293;-6.818;7
+#IE;Munster
+Blarney;51.933;-8.567;25
+Blennerville;52.250;-9.733;7
+#IL;Northern District
+Kfar Blum;33.172;35.610;8
+#IS;Northwest
+Blönduós;65.659;-20.281;9
+#IT;Friuli Venezia Giulia
+Blessano;46.040;13.104;8
+#IT;Lazio
+Blera;42.273;12.030;25
+#IT;Lombardy
+Blevio;45.842;9.105;12
+Blessagno;45.959;9.098;2
+Blello;45.838;9.571;0
+#IT;Sicily
+Piano Maglio-Blandino;38.058;13.309;21
+Blufi;37.752;14.073;8
+#IT;Trentino-Alto Adige
+Bleggio Superiore;46.025;10.838;15
+#IT;Veneto
+Pramaggiore Blessaglia;45.805;12.725;26
+#JM;St. Elizabeth
+Black River;18.026;-77.849;42
+#JM;Westmoreland
+Bluefields;18.166;-78.027;28
+#KY;
+Blakes;19.303;-81.098;59
+Sand Bluff;19.318;-81.088;44
+#LU;Mersch
+Blaschette;49.703;6.169;5
+#MD;Transnistria
+Blijnii Hutor;46.888;29.647;73
+#MK;Vinica
+Blatec;41.837;22.579;20
+#MU;
+Montagne Blanche;-20.285;57.659;94
+#MX;Aguascalientes
+Arboledas Paso Blanco [Fraccionamiento];21.964;-102.302;33
+Paso Blanco;21.974;-102.317;17
+#MX;Campeche
+José de la Cruz Blanco;18.622;-90.785;6
+#MX;Chiapas
+Doctor Rodulfo Figueroa (Tierra Blanca);15.851;-92.062;22
+Río Blanco;16.205;-91.634;14
+Agua Blanca Serranía;17.268;-91.836;13
+Grandeza del Río Blanco;16.384;-92.501;9
+#MX;Chihuahua
+Loma Blanca;31.579;-106.298;22
+Peña Blanca;29.290;-107.711;11
+Barranco Blanco;28.438;-105.612;7
+#MX;Durango
+Peñón Blanco;24.792;-104.034;53
+Colonia Anáhuac (Palo Blanco);24.410;-104.611;9
+Palo Blanco;25.717;-103.522;6
+#MX;Guanajuato
+Tierra Blanca;21.100;-100.160;21
+Presa Blanca;20.642;-100.794;19
+San Bernardo Peña Blanca;20.462;-101.483;12
+Lucio Blanco (Los Gavilanes);21.115;-101.551;12
+Monte Blanco;20.355;-101.528;11
+Guadalupe de Paso Blanco;20.754;-101.403;11
+Maguey Blanco;21.316;-100.553;10
+Tierra Blanca;20.698;-100.605;9
+Palo Blanco;20.508;-101.207;7
+Cerritos Blancos;20.237;-101.902;7
+Pozo Blanco;21.282;-100.649;5
+#MX;Guerrero
+Palo Blanco;17.404;-99.466;27
+Aguas Blancas;17.036;-100.062;23
+Julián Blanco (Dos Caminos);17.219;-99.525;20
+Palos Blancos;17.557;-101.331;16
+Tierra Blanca;16.610;-98.322;9
+Tierra Blanca;17.153;-99.065;9
+Tierra Blanca;17.269;-98.469;8
+Piedra Blanca;16.908;-99.501;6
+Ceja Blanca;18.294;-99.562;5
+Tierra Blanca;18.332;-100.689;5
+#MX;Hidalgo
+Maguey Blanco;20.424;-99.170;19
+Jagüey Blanco;20.276;-99.152;12
+Casa Blanca;20.244;-98.991;7
+La Blanca;20.366;-99.029;7
+Llano Blanco;20.710;-99.353;6
+Ejido de Agua Blanca (Cerro Alto);20.325;-98.373;5
+Corral Blanco (Todos por Hidalgo);21.153;-98.388;5
+Agua Blanca de Iturbide;20.349;-98.357;0
+#MX;Mexico City
+Cruz Blanca;19.318;-99.323;6
+#MX;Michoacán
+Casa Blanca;19.864;-100.448;8
+Loma Blanca;19.079;-102.798;6
+Tierras Blancas;19.947;-102.161;5
+#MX;México
+Tierra Blanca;19.507;-99.584;14
+Tierra Blanca;18.972;-99.592;12
+Agua Blanca;19.221;-99.471;11
+Piedras Blancas (Piedras Blancas Centro);19.526;-99.935;8
+Casa Blanca;19.363;-100.168;7
+Tierras Blancas;19.870;-99.861;7
+San Blas Otzacatipan;19.378;-99.566;6
+Tierra Blanca;19.572;-99.682;6
+#MX;Nayarit
+San Blas;21.541;-105.288;102
+Rosa Blanca;21.123;-104.358;27
+Higuera Blanca;20.797;-105.469;14
+Cerro Blanco;21.378;-104.620;7
+Heroico Batallón de San Blas;21.905;-105.161;6
+#MX;Nuevo León
+Cerros Blancos;23.339;-100.189;5
+#MX;Oaxaca
+Heroica Villa de San Blas Atempa;16.326;-95.227;120
+Hacienda Blanca;17.140;-96.776;78
+La Blanca;16.595;-94.693;12
+Piedra Blanca;16.989;-95.013;12
+Cruz Blanca;17.016;-96.761;10
+Tierra Blanca;17.027;-96.047;9
+Tierra Blanca;17.150;-97.911;8
+Piedra Blanca;16.261;-97.997;8
+Arroyo Blanco;17.540;-95.862;7
+#MX;Puebla
+Cuesta Blanca;18.845;-97.468;39
+San José Corral Blanco;19.909;-98.178;11
+Casa Blanca (Cuyotliapa);18.585;-98.513;9
+#MX;Querétaro
+El Blanco;20.611;-100.102;31
+Tierra Blanca;20.779;-100.380;30
+Bordo Blanco;20.496;-99.928;27
+Charco Blanco;20.434;-100.472;18
+Casa Blanca;20.386;-100.020;13
+Casa Blanca;20.752;-100.505;9
+Tunas Blancas;20.712;-99.876;9
+Casa Blanca;20.931;-99.968;7
+Acequia Blanca;20.719;-100.467;6
+Hacienda Blanca;20.272;-100.102;5
+Peña Blanca;21.040;-99.731;5
+#MX;Quintana Roo
+Othón P. Blanco;19.620;-89.005;6
+#MX;San Luis Potosí
+Bledos;21.841;-101.117;19
+Paso Blanco;22.206;-101.071;10
+Peña Blanca;21.429;-98.981;7
+Charco Blanco;22.633;-100.520;7
+El Zapote (Cerrito Blanco);22.460;-101.114;6
+Cuesta Blanca;21.821;-99.440;5
+Cruz Blanca;21.541;-99.003;5
+#MX;Sinaloa
+San Blas;26.082;-108.761;61
+Casa Blanca;25.432;-108.425;14
+Cruz Blanca;25.670;-108.374;10
+Bledal;24.823;-107.811;10
+Agua Blanca;25.876;-108.116;5
+Cinco de Mayo (Agua Blanca);25.634;-108.583;5
+Cruz Blanca;25.450;-108.274;5
+#MX;Sonora
+Tierra Blanca;27.188;-109.345;11
+Agua Blanca;27.114;-109.735;9
+#MX;Tabasco
+Blasillo 1ra. Sección (Nicolás Bravo);18.079;-93.918;21
+Blasillo 2da. Sección (Otates);18.065;-93.942;9
+Agua Blanca;17.486;-92.621;6
+#MX;Tamaulipas
+El Barrancón del Tío Blas (El Barrancón);25.016;-97.717;10
+Mártires de Río Blanco;22.831;-99.006;8
+Tanque Blanco;22.954;-99.768;6
+General Lucio Blanco;24.733;-99.402;6
+#MX;Tlaxcala
+Casa Blanca;19.662;-98.241;7
+#MX;Veracruz
+Monte Blanco;18.966;-97.017;69
+Cruz Blanca;19.637;-97.167;19
+Tierra Blanca;21.160;-97.920;17
+Monte Blanco;19.377;-96.929;17
+Blanca Espuma;19.581;-96.688;17
+Tierra Blanca Booxter;20.994;-97.718;16
+Tierra Blanca;20.875;-97.460;12
+El Blanco;18.074;-95.281;11
+Venustiano Carranza (Peña Blanca);17.642;-94.754;11
+Nicolás Blanco (San Pancho);19.352;-96.338;11
+Palo Blanco;20.915;-97.756;10
+Cruz Blanca Número Uno;20.640;-97.279;10
+Arroyo Blanco;20.215;-97.060;9
+Palo Blanco;21.302;-97.436;8
+Paso Blanco;19.868;-96.873;8
+Carolino Anaya (Espina Blanca);19.556;-96.967;7
+Tierra Blanca;19.720;-96.675;6
+Cañada Blanca;18.954;-96.857;6
+Flor Blanca;19.533;-96.616;5
+#MX;Zacatecas
+Charco Blanco;23.863;-103.657;26
+Tierra Blanca;22.349;-102.065;23
+Tierra Blanca;23.827;-103.077;14
+San Blas;22.298;-101.955;11
+Casa Blanca;22.885;-102.306;9
+La Blanca (Chihuahua);22.081;-101.564;6
+Tierritas Blancas;22.120;-101.918;6
+La Blanquita;22.789;-102.377;6
+Tierra y Libertad (San Blas);23.454;-102.389;5
+#MY;Pahang
+Blue Valley;4.583;101.414;13
+#NC;South Province
+Faubourg Blanchot;-22.282;166.454;27
+#NL;Friesland
+De Blesse;52.843;6.041;7
+Blije;53.352;5.861;6
+Blauwhuis;53.021;5.534;6
+#NL;Groningen
+Blijham;53.109;7.076;21
+#NL;Limburg
+Bleijerheide;50.855;6.068;43
+Hout-Blerick;51.358;6.131;29
+Blitterswijck;51.531;6.108;11
+#NL;North Brabant
+Bladel;51.368;5.221;98
+De Blaak;51.546;5.045;60
+Blaarthem;51.425;5.458;25
+#NL;North Holland
+Blaricum;52.273;5.242;129
+Bloemendaal;52.403;4.622;67
+#NL;Overijssel
+Blokzijl;52.727;5.961;11
+#NL;South Holland
+Bloemhof;51.897;4.499;137
+Bleiswijk;52.011;4.532;105
+Bloemendaal;52.029;4.694;99
+Bleskensgraaf;51.873;4.783;28
+#NO;Agder
+Blakstad;58.505;8.646;0
+#NO;Akershus
+Blakstad;59.819;10.464;19
+#NZ;Auckland
+Blockhouse Bay;-36.918;174.700;145
+#NZ;Southland
+Bluff;-46.600;168.333;19
+#NZ;Taranaki Region
+Bell Block;-39.033;174.150;83
+#NZ;West Coast
+Blaketown;-42.454;171.196;8
+#PA;Chiriquí Province
+Finca Blanco;8.383;-82.874;11
+#PA;Coclé
+Aguas Blancas;8.507;-80.308;11
+#PA;Embera
+Lajas Blancas;8.415;-77.809;0
+#PA;Los Santos Province
+Peña Blanca;7.720;-80.284;8
+#PA;Ngöbe-Buglé Comarca
+Peña Blanca;8.470;-81.688;0
+#PA;Panamá
+Paso Blanco;9.128;-79.245;9
+#PE;Apurímac Department
+Río Blanco;-13.435;-73.822;3
+#PE;Cajamarca Department
+Agua Blanca;-7.046;-79.061;5
+#PE;Lambayeque
+Cruz Blanca;-6.498;-79.869;5
+#PE;Lima region
+Casa Blanca;-13.034;-76.455;6
+Cruz Blanca;-11.097;-77.593;0
+#PE;Piura
+Palo Blanco;-5.402;-79.806;6
+Palo Blanco;-5.054;-80.088;5
+#PE;San Martín Department
+Agua Blanca;-6.723;-76.696;0
+#PE;Tacna
+Piedra Blanca;-17.971;-70.181;6
+#PE;Tumbes
+Casa Blanqueada;-3.737;-80.454;9
+Cruz Blanca;-3.668;-80.424;7
+#PH;Autonomous Region in Muslim Mindanao
+Blinsung;7.018;124.181;42
+#PH;Soccsksargen
+Blingkong;6.588;124.890;50
+#PL;Greater Poland
+Blizanów;51.904;18.010;5
+#PL;Kujawsko-Pomorskie
+Białe Błota;53.095;17.916;60
+#PL;Lesser Poland
+Błonie;49.952;20.903;6
+#PL;Lubusz
+Bledzew;52.517;15.414;13
+#PL;Mazovia
+Błonie;52.198;20.617;122
+Błędów;51.778;20.698;11
+Stara Błotnica;51.547;20.975;3
+#PL;Opole Voivodeship
+Bliszczyce;50.081;17.757;5
+#PL;Silesia
+Blachownia;50.780;18.964;99
+Bładnice;49.779;18.779;7
+Bliżyce;50.633;19.557;6
+#PL;Subcarpathia
+Blizne;49.753;21.974;35
+Błażowa;49.885;22.100;21
+Błonie;50.213;21.484;7
+#PL;Łódź Voivodeship
+Błaszki;51.652;18.435;21
+Błonie;52.077;19.136;6
+#PL;Świętokrzyskie
+Bliżyn;51.108;20.759;20
+#PR;Naguabo
+Río Blanco;18.218;-65.788;14
+#RO;Alba County
+Blideşti;46.300;23.133;38
+Blândiana;45.979;23.385;12
+#RO;Bacău County
+Blăgeşti;46.683;26.650;72
+Blidari;46.161;26.921;9
+#RO;Botoșani County
+Blândeşti;47.700;26.867;0
+#RO;Buzău County
+Blăjani;45.317;26.817;12
+#RO;Galați County
+Blânzi;45.936;27.651;12
+Slobozia Blăneasa;45.938;27.480;10
+#RO;Gorj County
+Blahnița de Sus;45.136;23.551;6
+#RO;Hunedoara County
+Blăjeni;46.233;22.900;15
+#RO;Neamț County
+Blebea;47.197;26.408;8
+#RO;Prahova
+Blejoi;45.000;26.017;76
+#RO;Sibiu County
+Blăjel;46.217;24.317;24
+#RO;Sălaj County
+Poiana Blenchii;47.300;23.750;13
+#RO;Teleorman County
+Blejeşti;44.300;25.467;41
+#RO;Vaslui County
+Blăgeşti;46.137;28.013;18
+#RO;Vrancea
+Blidari;45.663;27.058;6
+#RO;Vâlcea County
+Blejani;44.826;24.204;7
+#RS;Central Serbia
+Blace;43.295;21.286;0
+#RS;Vojvodina
+Belo Blato;45.273;20.375;17
+#RU;Adygeya Republic
+Blechepsin;44.820;40.500;30
+#RU;Altai Krai
+Blagoveshchenka;52.834;79.875;123
+#RU;Komi
+Blagoyevo;63.423;47.965;25
+#RU;Krasnodar Krai
+Blagovetschenskaya;45.055;37.133;28
+#RU;Nizhny Novgorod Oblast
+Blizhne-Pesochnoye;55.346;42.102;32
+#RU;Primorye
+Blagodatnoye;44.323;132.092;24
+#RU;Pskov Oblast
+Blyasino;56.946;28.306;0
+#RU;Stavropol Kray
+Blagodatnoye;45.400;42.587;52
+#SE;Kalmar
+Blomstermåla;56.983;16.333;24
+#SE;Skåne
+Blentarp;55.583;13.600;15
+#SE;Stockholm
+Blidö;59.615;18.892;12
+#SE;Västra Götaland
+Blidsberg;57.933;13.483;5
+#SG;
+Telok Blangah;1.275;103.812;193
+#SI;Municipality of Bled
+Bled;46.369;14.117;52
+Blejska Dobrava;46.400;14.100;10
+#SK;Bratislava Region
+Blatné;48.267;17.419;18
+#SK;Košice Region
+Blatné Remety;48.708;22.104;7
+#SK;Trnava Region
+Veľké Blahovo;48.004;17.576;16
+#SL;Eastern Province
+Blama;7.875;-11.345;81
+#SR;Paramaribo District
+Blauwgrond;5.843;-55.119;315
+#TC;
+Blue Hills Settlements;21.807;-72.277;12
+#TG;Centrale
+Blitta;8.323;0.986;97
+#UA;Cherkasy
+Blahodatne;49.556;32.098;33
+#UA;Chernihiv Oblast
+Blystova;51.889;32.919;7
+#UA;Crimea
+Blizhnye;45.057;35.331;28
+Blizhneye;45.523;34.299;10
+Blizhnegorodskoye;45.641;34.381;6
+#UA;Donetsk
+Blahodatne;47.881;38.484;35
+Blahodatne;47.700;37.419;13
+Blahodatne;47.798;36.814;7
+#UA;Kharkiv
+Blyzniuky;48.856;36.554;35
+#UA;Kherson
+Blahodatne;46.236;33.145;11
+#UA;Kirovohrad
+Blahovishchenske;48.328;30.236;61
+#UA;Mykolaiv
+Blahodatne;47.993;31.140;17
+Blahodarivka;46.970;31.714;9
+#UA;Volyn
+Blahodatne;50.664;24.249;47
+#UA;Zaporizhzhia
+Blahovishchenka;47.456;34.828;29
+#US;Alabama
+Hokes Bluff;33.998;-85.866;43
+Cedar Bluff;34.220;-85.608;18
+Blountsville;34.081;-86.591;17
+Blue Ridge;32.493;-86.191;13
+West Blocton;33.118;-87.125;13
+#US;Arizona
+Black Canyon City;34.071;-112.151;28
+Casa Blanca;33.120;-111.888;14
+Blackwater;33.031;-111.583;11
+Bluewater;34.169;-114.265;7
+#US;Arkansas
+Blytheville;35.927;-89.919;147
+Black Rock;36.108;-91.097;6
+De Valls Bluff;34.785;-91.458;6
+#US;California
+Red Bluff;40.178;-122.236;141
+Blackhawk;37.821;-121.908;94
+Black Point-Green Point;38.115;-122.513;13
+Blue Lake;40.883;-123.984;13
+Blacklake;35.050;-120.539;9
+#US;Colorado
+Black Forest;39.013;-104.701;131
+Blue River;39.430;-106.044;9
+Blende;38.246;-104.569;9
+#US;Connecticut
+Blue Hills;41.813;-72.698;29
+#US;Delaware
+Blades;38.636;-75.610;14
+#US;District of Columbia
+Bloomingdale;38.917;-77.011;50
+#US;Florida
+Harbor Bluffs;27.909;-82.828;29
+Blountstown;30.444;-85.047;25
+Belleair Bluffs;27.921;-82.817;21
+Black Diamond;28.912;-82.486;11
+#US;Georgia
+Blakely;31.378;-84.934;49
+Blackshear;31.306;-82.242;36
+Bloomingdale;32.132;-81.299;28
+Blue Ridge;34.864;-84.324;13
+Blue Ridge Manor;33.860;-84.600;11
+Blythe;33.293;-82.202;7
+Blairsville;34.876;-83.958;6
+#US;Idaho
+Blackfoot;43.190;-112.345;117
+#US;Illinois
+Lake Bluff;42.279;-87.834;57
+Blue Mound;39.701;-89.123;11
+Bluffs;39.752;-90.535;7
+Bluford;38.331;-88.726;7
+Blandinsville;40.556;-90.866;6
+#US;Indiana
+Bluffton;40.739;-85.172;100
+Bloomfield;39.027;-86.938;23
+#US;Iowa
+Sergeant Bluff;42.404;-96.359;45
+Bloomfield;40.752;-92.415;26
+Blue Grass;41.509;-90.766;17
+Blairstown;41.909;-92.084;7
+#US;Kansas
+Blue Rapids;39.682;-96.660;10
+#US;Kentucky
+Bloomfield;37.910;-85.317;11
+Blue Ridge Manor;38.243;-85.563;8
+#US;Louisiana
+Moss Bluff;30.303;-93.191;116
+Blanchard;32.581;-93.893;29
+#US;Maine
+Blue Hill;44.414;-68.587;9
+#US;Maryland
+Bladensburg;38.939;-76.934;96
+#US;Massachusetts
+Blackstone;42.018;-71.541;92
+Bliss Corner;41.612;-70.938;53
+Ocean Bluff-Brant Rock;42.102;-70.657;50
+Oak Bluffs;41.456;-70.568;38
+#US;Michigan
+Grand Blanc;42.928;-83.630;80
+Bloomfield Hills;42.584;-83.245;40
+Blissfield;41.833;-83.862;33
+#US;Minnesota
+Blue Earth;43.637;-94.102;32
+Blooming Prairie;43.867;-93.051;20
+Blackduck;47.733;-94.549;8
+#US;Mississippi
+Blue Mountain;34.671;-89.026;10
+#US;Missouri
+Black Jack;38.793;-90.267;69
+Bloomfield;36.886;-89.929;19
+New Bloomfield;38.720;-92.091;7
+Bloomsdale;38.010;-90.218;5
+Bland;38.302;-91.633;5
+#US;Montana
+Black Eagle;47.525;-111.278;9
+#US;Nebraska
+Blair;41.544;-96.125;80
+Bloomfield;42.599;-97.646;10
+Blue Hill;40.333;-98.449;9
+Cedar Bluffs;41.397;-96.611;6
+#US;New Jersey
+Bloomingdale;41.002;-74.327;82
+Bloomingdale;40.498;-74.647;77
+Blackwood;39.802;-75.064;45
+Bloomsbury;40.654;-75.087;8
+Blackwells Mills;40.484;-74.577;8
+Blairstown;40.983;-74.960;5
+#US;New Mexico
+Bloomfield;36.711;-107.985;73
+Black Rock;35.088;-108.791;13
+Peña Blanca;35.571;-106.338;7
+Bluewater Village;35.227;-107.983;6
+#US;New York
+Blauvelt;41.063;-73.958;57
+Blue Point;40.744;-73.035;48
+South Blooming Grove;41.373;-74.178;32
+Blossvale;43.280;-75.644;28
+Blasdell;42.797;-78.823;26
+Black River;44.013;-75.794;13
+Bloomfield;40.613;-74.178;12
+Bliss;42.577;-78.253;5
+#US;North Carolina
+Black Mountain;35.618;-82.321;83
+Bladenboro;34.539;-78.788;17
+Blowing Rock;36.135;-81.678;13
+Fair Bluff;34.313;-79.037;9
+Black Creek;35.635;-77.933;8
+#US;Ohio
+Blue Ash;39.232;-84.378;122
+Blacklick Estates;39.905;-82.864;87
+Blanchester;39.293;-83.989;42
+Bluffton;40.895;-83.889;42
+South Bloomfield;39.718;-82.987;19
+Blue Jay;39.227;-84.737;10
+Bloomville;41.052;-83.015;9
+Bloomingburg;39.605;-83.395;9
+Bloomdale;41.173;-83.556;7
+#US;Oklahoma
+Blanchard;35.138;-97.658;83
+Blackwell;36.804;-97.283;69
+Blair;34.780;-99.335;8
+#US;Pennsylvania
+Bloomsburg;41.004;-76.455;146
+Blandon;40.441;-75.887;72
+Blue Grass;40.066;-75.027;64
+Blakely;41.481;-75.595;63
+Blue Bell;40.152;-75.266;61
+Blairsville;40.431;-79.261;33
+Blossburg;41.680;-77.064;15
+Black Lick;40.472;-79.187;15
+Blawnox;40.493;-79.861;14
+Bloomfield;40.461;-79.951;11
+New Bloomfield;40.420;-77.186;11
+Blue Ball;40.119;-76.047;10
+Blue Ridge Summit;39.724;-77.471;9
+Blanchard;41.064;-77.598;7
+#US;South Carolina
+Blythewood;34.214;-80.974;28
+Blackville;33.358;-81.271;23
+Blacksburg;35.121;-81.516;19
+#US;South Dakota
+Blackhawk;44.151;-103.308;29
+#US;Tennessee
+Bloomingdale;36.585;-82.489;99
+White Bluff;36.108;-87.221;34
+Blountville;36.533;-82.327;31
+Blaine;36.154;-83.704;19
+Bluff City;36.474;-82.261;17
+#US;Texas
+Fort Bliss;31.814;-106.412;86
+Blue Mound;32.857;-97.339;25
+La Blanca;26.293;-98.038;25
+Bloomington;28.648;-96.892;25
+Blanco;30.098;-98.421;19
+Blossom;33.661;-95.386;16
+Blessing;28.871;-96.218;9
+Blue Ridge;31.276;-96.741;9
+Blue Berry Hill;28.389;-97.782;9
+Blue Ridge;33.298;-96.402;8
+Blooming Grove;32.092;-96.716;8
+Sierra Blanca;31.175;-105.357;6
+#US;Utah
+Bluffdale;40.490;-111.939;109
+Blanding;37.624;-109.480;38
+#US;Virginia
+Bluefield;37.253;-81.271;53
+Blackstone;37.080;-77.997;35
+Blue Ridge;37.378;-79.807;31
+Cedar Bluff;37.088;-81.759;11
+Cedar Bluff;37.264;-79.935;11
+Blairs;36.680;-79.373;9
+Blue Ridge Shores;38.105;-78.025;8
+Bland;37.102;-81.116;4
+#US;Washington
+Blaine;48.994;-122.747;51
+Black Diamond;47.309;-122.003;44
+Green Bluff;47.827;-117.272;8
+#US;West Virginia
+Bluefield;37.270;-81.222;103
+Blennerhassett;39.264;-81.629;31
+Bluewell;37.313;-81.260;22
+#US;Wisconsin
+Black River Falls;44.295;-90.852;36
+Bloomer;45.100;-91.489;35
+Black Earth;43.137;-89.747;14
+Blair;44.294;-91.235;14
+Maple Bluff;43.118;-89.380;13
+Black Creek;44.477;-88.451;13
+Blue Mounds;43.018;-89.835;9
+Blanchardville;42.810;-89.862;8
+Bluffview;43.371;-89.773;7
+Bloomington;42.885;-90.923;7
+#US;Wyoming
+Pine Bluffs;41.182;-104.069;11
+#UY;Durazno Department
+Blanquillo;-32.767;-55.633;11
+#UY;Montevideo Department
+Pajas Blancas;-34.802;-56.334;20
+#VE;Portuguesa
+Agua Blanca;9.662;-69.107;0
+#ZA;Mpumalanga
+Blinkpan;-26.083;29.433;14
+
+blwfdyf;Plovdiv;BG
+blwmynaw;Blumenau;BR
+blw hwryzwnth;Belo Horizonte;BR
+blbala;Balbala;DJ
+blnsyt;Valencia;ES
+bld alwlyd;Valladolid;ES
+blbaw;Bilbao;ES
+blymwth;Plymouth;GB
+blfast;Belfast;GB
+blary;Ballari;IN
+bllary;Ballari;IN
+blgam;Belagavi;IN
+blgaywm;Belagavi;IN
+blrm;Palermo;IT
+blantair;Blantyre;MW
+blantajer;Blantyre;MW
+blantajr;Blantyre;MW
+blantajur;Blantyre;MW
+blantire;Blantyre;MW
+blantjiro;Blantyre;MW
+blamtayara;Blantyre;MW
+blantayara;Blantyre;MW
+blantayr;Blantyre;MW
+blantyyr;Blantyre;MW
+blntyyr;Blantyre;MW
+blyantayara;Blantyre;MW
+blghrad;Belgrade;RS
+blgrd;Belgrade;RS
+blantimir;Vladimir;RU
+blgwrwd;Belgorod;RU
+bladibostok;Vladivostok;RU
+blagaveshchansk;Blagoveshchensk;RU
+blagovechtchensk;Blagoveshchensk;RU
+blagovescensk;Blagoveshchensk;RU
+blagoveschensk;Blagoveshchensk;RU
+blagovescsenszk;Blagoveshchensk;RU
+blagoveshensk;Blagoveshchensk;RU
+blagoveshhens k;Blagoveshchensk;RU
+blagoveshhensk;Blagoveshchensk;RU
+blagovesjtjensk;Blagoveshchensk;RU
+blagovesjtsjensk;Blagoveshchensk;RU
+blagovestsensk;Blagoveshchensk;RU
+blagovesxensk;Blagoveshchensk;RU
+blagovextxensk;Blagoveshchensk;RU
+blagovjescensk;Blagoveshchensk;RU
+blagovjeshchensk;Blagoveshchensk;RU
+blagovyeshchensk;Blagoveshchensk;RU
+blagoweschtschensk;Blagoveshchensk;RU
+blagowesjtsjensk;Blagoveshchensk;RU
+blagowieszczensk;Blagoveshchensk;RU
+blagowjeschtschensk;Blagoveshchensk;RU
+blaghwfyshtshynsk;Blagoveshchensk;RU
+blagobhesacenaska;Blagoveshchensk;RU
+blagovesacenska;Blagoveshchensk;RU
+blagwwshchnsk;Blagoveshchensk;RU
+blagwwyshchnsk;Blagoveshchensk;RU
+blagwwyshchynsk;Blagoveshchensk;RU
+blanw;Plano;US
+blnsyt;Valencia;VE
+blumfantehjn;Bloemfontein;ZA
+blumfonteina;Bloemfontein;ZA
+blumfontejn;Bloemfontein;ZA
+blumfonteyn;Bloemfontein;ZA
+blomaphante ina;Bloemfontein;ZA
+blum fxn then;Bloemfontein;ZA
+blumafonatena;Bloemfontein;ZA
+blumaphamtena;Bloemfontein;ZA
+blwmfwntn;Bloemfontein;ZA
+blwmfwntyn;Bloemfontein;ZA
+blwmpwntyyn;Bloemfontein;ZA
+blawyw;Bulawayo;ZW

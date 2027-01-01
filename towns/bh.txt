@@ -1,0 +1,204 @@
+#BD;Barisal Division
+Bhangarmona;22.917;90.382;10
+#BT;Samdrup Jongkhar
+Bhangtar;26.817;91.717;7
+#ID;Aceh
+Kuala Bhee;4.386;96.047;0
+#ID;East Nusa Tenggara
+Bhokadoke;-8.802;121.312;0
+#IN;Andhra Pradesh
+Bhānumukkala;15.312;78.228;143
+Bhuja Bhuja Nellore;14.395;79.940;109
+Pedda bhogili;18.661;83.378;67
+#IN;Assam
+Bhuragaon Rev. Town;26.404;92.239;98
+Bhalukdubi;26.157;90.613;96
+Bhairabi;24.195;92.545;43
+#IN;Bihar
+Bhadauni;24.875;85.534;207
+Bhagwānpur Desua;25.812;85.838;110
+Bhuindhara;25.852;85.761;66
+Bhagwānpur Kamla;25.771;85.783;59
+Bhāgīrathpur;25.894;85.776;53
+Bhardua;24.920;83.795;53
+Bhagirathpur;26.270;86.063;35
+#IN;Chhattisgarh
+Bhatgaon;23.360;82.997;112
+Bhairamgarh;19.006;81.059;90
+Bhānupratāppur;20.310;81.073;81
+Bhatgaon;21.150;81.700;80
+Bhakhāra;20.900;81.603;75
+Bhopālpatnam;18.863;80.385;44
+Bhatpal;19.666;81.460;12
+#IN;Dadra and Nagar Haveli and Daman and Diu
+Bhimpur;20.450;72.883;109
+#IN;Delhi
+Bhorgarh;28.829;77.095;86
+#IN;Gujarat
+Bhalpara;20.914;70.387;147
+Bhadkodara;21.604;73.015;132
+Bhagdawada;20.433;72.914;123
+Bhilad;20.277;72.886;90
+Bhat;23.103;72.636;68
+Bhāgal Jagāna;24.126;72.386;62
+Bhurivel;21.226;73.585;57
+Bharthana Kosad;21.267;72.871;57
+Nava Bhildi;24.191;72.006;50
+Bharuch INA;21.734;73.011;33
+#IN;Haryana
+Bhākli;28.417;76.475;100
+Bhuran;29.353;76.508;56
+#IN;Himachal Pradesh
+Bhuntar;31.860;77.150;45
+Bhota;31.608;76.564;15
+#IN;Jammu and Kashmir
+Bhulwāl;32.837;74.819;142
+Bhadarwāh;32.979;75.717;134
+Bhore;32.667;74.829;64
+#IN;Jharkhand
+Bhojudih;23.640;86.441;91
+Bhim Kanari;23.798;86.195;52
+Bhamal;23.781;86.735;48
+Bhandra;23.879;86.104;46
+#IN;Karnataka
+Bhairāpura;12.220;76.899;143
+Bhimarayanagudi;16.726;76.798;80
+#IN;Madhya Pradesh
+Bhonrāsa;22.993;76.210;122
+Bhābhra;22.530;74.328;110
+Bharwelī;21.837;80.227;104
+Bhilakhedi;22.599;77.704;95
+Bherāghāt;23.132;79.801;67
+Bhainsa;23.865;78.730;51
+#IN;Maharashtra
+Bhīmnagar;20.724;78.584;144
+Bhagur;19.876;73.834;124
+Bhuwaneshwar;18.432;73.123;89
+Bhigvan;18.301;74.767;88
+Bhokra;21.228;79.068;86
+#IN;Odisha
+Bhakarsahi;20.186;86.010;71
+Bhapur;20.174;86.006;64
+Bhatli;21.458;83.536;49
+#IN;Punjab
+Bhucho Mandi;30.213;75.097;150
+Bhagta;30.476;75.098;145
+Bhamiān Kalān;30.919;75.942;132
+Bhattiān;30.961;75.829;111
+Bhankarpur;30.606;76.836;108
+Bhulath Gharbi;31.543;75.508;107
+Bhādson;30.507;76.247;73
+Bhisiyāna;30.281;74.772;49
+Bhandal Himmat;31.123;75.578;9
+Bhullar;31.103;75.397;9
+Bhandal Būta;31.124;75.576;7
+Bhodipur;31.130;75.398;5
+#IN;Rajasthan
+Bhim;25.738;74.080;116
+Bhūgor;27.517;76.610;77
+Bhuma;27.783;74.933;57
+#IN;Tamil Nadu
+Bhavanisagar;11.481;77.129;77
+#IN;Telangana
+Bhīmavaram;18.030;79.539;138
+Bhānūr;17.490;78.177;92
+#IN;Uttar Pradesh
+Bhagwantnagar;26.224;80.757;66
+#IN;Uttarakhand
+Bhīm Tāl;29.344;79.563;66
+Bhowali;29.390;79.505;57
+#IN;West Bengal
+Bhandārdaha;22.615;88.192;51
+#LB;Mount Lebanon
+Bhamdoûn el Mhatta;33.809;35.660;50
+Bhamdoun;33.795;35.651;15
+#MA;Fes-Meknes
+Bhalil;33.852;-4.872;142
+#NP;Bagmati Province
+Chapali̇̄ Bhaḍrakāli̇̄;27.782;85.374;108
+Bhaktapur;27.673;85.430;0
+#NP;Gandaki Pradesh
+Bhattarai Danda;27.883;83.933;55
+#NP;Koshi
+Bhojpur;27.172;87.046;32
+#NP;Lumbini Province
+Bhojpur;28.035;82.296;26
+#PK;Balochistan
+Bhag;29.042;67.824;146
+#PK;Punjab
+Bhagowal;32.438;74.669;120
+Bhata;33.420;73.301;42
+#PK;Sindh
+Bhiria;26.910;68.195;144
+Mirpur Bhtoro;24.729;68.260;89
+#SZ;Manzini Region
+Bhunya;-26.538;31.012;30
+#VN;Da Nang City
+Bha Lê;15.973;107.510;23
+
+bharna;Varna;BG
+bholata redonda;Volta Redonda;BR
+bhitoriya da konaku ista;Vitória da Conquista;BR
+bhitoriya;Vitória;BR
+bhila bhelaha;Vila Velha;BR
+bhi ama o;Viamão;BR
+bhte;Belo Horizonte;BR
+bhitebaska;Viciebsk;BY
+bhyanakubhara;Vancouver;CA
+bhiktoriya;Victoria;CA
+bhalapara iso;Valparaíso;CL
+bhillabhisenasi o;Villavicencio;CO
+bhyaledupara;Valledupar;CO
+bhisabadena;Wiesbaden;DE
+bhr dar;Bahir Dar;ET
+bhr dr;Bahir Dar;ET
+bhellora;Vellore;IN
+bhadodara;Vadodara;IN
+bhaganagar;Hyderabad;IN
+bhubaneshwar;Bhubaneswar;IN
+bhubanesbara;Bhubaneswar;IN
+bhuvanesvara;Bhubaneswar;IN
+bhojpal;Bhopal;IN
+bhivandi;Bhiwandi;IN
+bhiwndi;Bhiwandi;IN
+bhi oyadi;Bhiwandi;IN
+bhilaj nagar;Bhilai;IN
+bhilajus;Bhilai;IN
+bhila i;Bhilai;IN
+bhayander;Bhayandar;IN
+bhayndar;Bhayandar;IN
+bhayundar;Bhayandar;IN
+bha indara;Bhayandar;IN
+bhayandr;Bhayandar;IN
+bharnagar;Bhavnagar;IN
+bhaunagar;Bhavnagar;IN
+bhunagar;Bhavnagar;IN
+bhavanagara;Bhavnagar;IN
+bhatinda;Bathinda;IN
+bharatapura;Bharatpur;IN
+bharatbwr;Bharatpur;IN
+bharatpwr rajstan;Bharatpur;IN
+bhrtpwr;Bharatpur;IN
+bhiyenatiyena;Vientiane;LA
+bhilani usa;Vilnius;LT
+bhilaharmosa;Villahermosa;MX
+bharu;Johor Bahru;MY
+bharu;Kota Bharu;MY
+bharatapura;Bharatpur;NP
+bhrtpwr;Bharatpur;NP
+bhanawa;Bhawana;PK
+bhavana;Bhawana;PK
+bhowana;Bhawana;PK
+bhawna;Bhawana;PK
+bhwanh;Bhawana;PK
+bhrokalabha;Wrocław;PL
+bhelikiya nobhagoroda;Velikiy Novgorod;RU
+bhladibhostaka;Vladivostok;RU
+bhry;Khartoum North;SD
+bhana;Van;TR
+bhyana;Van;TR
+bharjiniya bica;Virginia Beach;US
+bhyalensiya;Valencia;VE
+bhinaha;Vinh;VN
+bhiyeta tri;Việt Trì;VN
+bhin dinh;An Nhơn;VN

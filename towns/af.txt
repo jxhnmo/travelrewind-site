@@ -1,0 +1,181 @@
+#AF;Takhar
+Āfāqī;36.662;69.351;0
+#AS;Eastern District
+Āfono;-14.264;-170.651;5
+#AT;Styria
+Aflenz Kurort;47.542;15.239;11
+Affental;47.241;15.587;8
+#BR;Maranhão
+Afonso Cunha;-4.133;-43.324;61
+#BR;Mato Grosso
+Santo Afonso;-14.495;-57.003;0
+#BR;Rio Grande do Norte
+Afonso Bezerra;-5.498;-36.506;108
+Almino Afonso;-6.152;-37.766;48
+#BR;Tocantins
+Pedro Afonso;-8.967;-48.175;147
+#CH;Thurgau
+Affeltrangen;47.526;9.033;21
+#CH;Zurich
+Zürich (Kreis 11) / Affoltern;47.418;8.512;172
+Affoltern am Albis;47.277;8.451;122
+Affoltern / Unterdorf;47.283;8.454;20
+Affoltern / Oberdorf;47.279;8.457;18
+Affoltern / Hasenbüel;47.273;8.452;17
+Affoltern / Sonnenberg;47.281;8.460;13
+Affoltern / Butzen;47.277;8.457;10
+Affoltern / Goldiger Berg;47.279;8.445;9
+#CI;Comoé District
+Aféré;6.903;-4.084;86
+Affalikro;6.645;-3.384;86
+Affiénou;5.411;-2.925;85
+#CI;Lacs District
+Affouékro;7.202;-4.993;8
+#CI;Lagunes District
+Affounvassou;6.185;-4.600;27
+#CI;Vallée du Bandama District
+Afotobo;7.670;-5.463;26
+Afoumvassou;7.863;-4.964;11
+Afouékro;7.756;-4.923;9
+#CI;Zanzan District
+Aféri;7.750;-3.519;6
+#CV;Sal
+África 70;16.761;-22.936;15
+#DE;Baden-Wurttemberg
+Affalterbach;48.923;9.324;46
+Affaltrach;49.137;9.382;45
+#DE;Bavaria
+Affing;48.467;10.983;52
+#DE;Lower Saxony
+Affinghausen;52.785;8.876;9
+#DE;Rheinland-Pfalz
+Affler;50.017;6.150;0
+#FR;Corsica
+Afa;41.984;8.798;22
+#FR;Occitanie
+Saint-Affrique;43.956;2.889;85
+Saint-Affrique-les-Montagnes;43.537;2.206;6
+#GR;Attica
+Afidnés;38.203;23.840;37
+#GR;Central Greece
+Afrátion;38.452;23.688;14
+#GR;Central Macedonia
+Áfytos;40.099;23.437;12
+#GR;Ionian Islands
+Áfra;39.622;19.858;8
+#GR;South Aegean
+Afántou;36.294;28.162;56
+#IL;Northern District
+Afiqim;32.681;35.577;11
+Afeq;32.839;35.128;8
+#IQ;Nineveh
+Tall ‘Afar;36.379;42.448;0
+#IR;Chaharmahal and Bakhtiari
+Bar Āftāb-e Mīlās;31.497;50.786;12
+#IR;Isfahan
+Afūs;33.024;50.093;37
+Afjān;32.809;50.971;15
+#IR;Māzandarān
+Bālā Afrākotī;36.479;52.912;8
+#IR;Sistan and Baluchestan
+Afshān;26.651;61.691;15
+#IT;Calabria
+Africo Nuovo;38.051;16.133;32
+#IT;Lazio
+Affile;41.884;13.099;13
+#IT;Veneto
+Affi;45.553;10.786;17
+#MA;Beni Mellal-Khenifra
+Afourer;32.207;-6.538;144
+#MG;Sofia
+Antsirabe Afovoany;-15.950;48.967;130
+#MX;Jalisco
+Soyatlán de Afuera;19.691;-103.283;15
+Nuevo Refugio de Afuera (Nuevo Refugio);20.549;-102.707;10
+#MX;Puebla
+África;20.139;-97.768;6
+#MX;Veracruz
+Peña de Afuera;20.835;-97.366;6
+#NG;Akwa Ibom State
+Afaha Ikot Ebak;5.125;7.657;0
+Afaha Offiong;4.862;7.906;0
+#NG;Edo State
+Afuze;6.969;6.043;0
+#NG;Enugu State
+Obollo-Afor;6.916;7.518;0
+#NG;Imo State
+Afor-Oru;5.541;7.268;0
+#NG;Kwara State
+Afon;8.313;4.527;0
+#NG;Rivers State
+Afam;4.790;7.312;0
+#NL;Gelderland
+Afferden;51.880;5.635;14
+#NO;Trøndelag
+Å i Åfjord;63.961;10.225;11
+#PF;Îles du Vent
+Afaahiti;-17.744;-149.324;52
+Afareaitu;-17.550;-149.783;32
+#PH;Cagayan Valley
+Afusing Centro;17.853;121.627;35
+#RO;Dolj
+Afumaţi;44.000;23.467;32
+#RO;Ilfov
+Afumaţi;44.517;26.267;67
+#RU;Irkutsk Oblast
+Afanas’yeva;54.640;100.618;11
+#RU;Kirov Oblast
+Afanas’yevo;58.865;53.258;0
+#RU;Murmansk
+Afrikanda;67.443;32.783;18
+#RU;Nizhny Novgorod Oblast
+Afonino;56.262;44.095;32
+#ST;São Tomé Island
+Ribeira Afonso;0.196;6.701;13
+#SY;Idlib
+Afis;35.907;36.804;63
+#TG;Maritime
+Afanyangan;6.483;1.650;89
+#TR;Isparta
+Afşar;38.136;30.978;7
+#UA;Donetsk
+Afiny;47.296;37.611;20
+#UA;Kharkiv
+Afrykanivka;48.886;36.809;8
+#UA;Mykolaiv
+Afanasiyivka;47.021;32.815;6
+#US;Iowa
+Afton;41.027;-94.198;8
+#US;Minnesota
+Afton;44.903;-92.784;30
+#US;New York
+Afton;42.228;-75.527;8
+#US;Oklahoma
+Afton;36.694;-94.963;10
+#US;Wyoming
+Afton;42.725;-110.932;20
+#WS;Tuamasaga
+Afega;-13.797;-171.853;19
+#YE;Ḩajjah
+Kuḩlān ‘Affār;15.733;43.719;0
+
+afyanyda;Avellaneda;AR
+afina;Athens;GR
+afini;Athens;GR
+afiny;Athens;GR
+afumadabado;Ahmedabad;IN
+afuvuazu;Ahvaz;IR
+af on karakhisar;Afyonkarahisar;TR
+af onkarakhisar;Afyonkarahisar;TR
+afion;Afyonkarahisar;TR
+afioun kara hissar;Afyonkarahisar;TR
+afium kara hissar;Afyonkarahisar;TR
+afium karahisar;Afyonkarahisar;TR
+afiun karahissar;Afyonkarahisar;TR
+afiun qarahisar;Afyonkarahisar;TR
+afiun carahissar;Afyonkarahisar;TR
+afjon;Afyonkarahisar;TR
+afyon;Afyonkarahisar;TR
+af on karahissar;Afyonkarahisar;TR
+afiyonkarahisaru;Afyonkarahisar;TR
+afywn qrh hsar;Afyonkarahisar;TR

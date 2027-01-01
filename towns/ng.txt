@@ -1,0 +1,461 @@
+#AL;Fier County
+Ngraçan;40.644;19.793;6
+#AO;Malanje
+Mbanji ya Ngola;-8.438;16.670;0
+#AO;Moxico
+Lumbala Nguimbo;-14.133;21.383;0
+#AU;Australian Capital Territory
+Ngunnawal;-35.173;149.111;110
+#AU;Northern Territory
+Ngukurr;-14.731;134.731;12
+#BT;Samdrup Jongkhar
+Nganglam;26.783;91.250;7
+#CG;Plateaux
+Ngo;-2.487;15.756;146
+#CG;Pool
+Ngabé;-3.215;16.174;25
+#CI;Bas-Sassandra District
+N'Guessangui;5.474;-6.487;14
+#CI;Comoé District
+Nguinou;6.751;-4.161;105
+Nguessankro;6.635;-4.303;61
+Nguiémé;5.146;-3.050;49
+Nguessankro;7.121;-3.343;48
+Ngohinou;6.543;-4.508;42
+N'Grakon;6.615;-3.636;34
+N'Gouanda;6.522;-3.342;33
+N'Grah;7.073;-3.411;32
+#CI;Denguélé District
+Ngoloblasso;9.685;-7.224;30
+N’gapyé;9.588;-6.832;16
+Ngolondié;9.988;-7.389;9
+#CI;Lacs District
+Ngatakro;7.064;-3.759;48
+Ngata Dorikro;7.288;-5.152;38
+N'Gbribo;6.269;-4.446;25
+Ngom;7.367;-5.065;25
+Akakro-N'Gban;6.319;-4.927;24
+Koffi Ngonankro;6.999;-5.005;23
+Nguéssambakro;6.514;-5.202;23
+Assé Ngatakro;7.058;-5.095;17
+N'Gatta-Yébouékro;7.172;-4.577;16
+Ngassokro;6.836;-4.485;15
+Ngata Kokokro;7.140;-4.504;15
+Ahougnassou-N'Gbanou;7.162;-5.076;13
+Kouassi-Ngatakro;7.384;-3.994;11
+Bofoué-Ngatakro;7.398;-3.991;11
+Ngokro;7.268;-5.028;11
+Gbanhan Ngatakro;7.408;-4.702;11
+N'Gangoro-Ahitou;7.031;-5.076;11
+Dida-N'Glossou;6.442;-4.749;11
+Ngouan Té;7.034;-4.709;10
+Nguessankro;7.702;-4.020;10
+Soh Nguessankro;7.050;-4.519;9
+Ngodiou;7.595;-3.944;9
+Nglobo;7.040;-4.843;9
+Kouassi Nguessankro;7.064;-4.851;7
+Ngata Nguessamblékro;7.048;-5.023;5
+#CI;Lagunes District
+Bédé-N'Goran-M'Po;6.157;-4.462;29
+Amani-N'Guessankro;6.174;-4.417;15
+Ngatty;5.294;-4.343;13
+Nguessankoa;5.939;-3.941;11
+#CI;Sassandra-Marahoue
+Aka Nguessankro;7.168;-5.776;38
+N'Gattakro;6.947;-5.723;12
+#CI;Savanes District
+Nganon;9.682;-5.992;46
+Ngandana;10.239;-5.940;28
+N'Golokaha;10.089;-6.056;6
+#CI;Vallée du Bandama District
+Ngolodougou;9.133;-5.160;24
+Nguessankankro;7.957;-5.313;18
+N'Guessankro;8.006;-5.440;17
+N'Gatta;7.884;-5.148;16
+N'Guessan;7.763;-5.207;14
+Ngata Sakassou;7.824;-5.067;13
+Ngorla;8.398;-4.508;12
+N'Gbédjo-Kongodja;7.536;-5.353;7
+Ngala;8.361;-4.364;7
+Ngata Kongouakro;7.960;-5.291;5
+#CI;Woroba
+Ngisidougou;8.717;-6.148;18
+N'Gonwo;8.221;-6.884;7
+Ngolodougou;8.395;-7.625;7
+N'Gamonsso;7.895;-7.651;6
+#CI;Yamoussoukro
+Ngatakro;6.877;-5.331;21
+N'Gbodo-N'Guessankro;6.941;-5.122;8
+#CI;Zanzan District
+Nguessan-Brindoukrou;7.106;-3.076;19
+Ngolato;7.550;-3.231;14
+Ngam;7.683;-2.896;13
+#CM;Centre
+Ngomedzap;3.250;11.200;43
+Ngoro;4.950;11.383;23
+#CM;Littoral
+Ngambé;4.233;10.615;64
+#CM;South-West
+Nguti;5.330;9.418;55
+#CM;West
+Ngou;5.197;10.386;76
+#CN;Tibet
+Ngamring;29.233;87.167;0
+Ngarrab;29.145;92.590;0
+#FM;Pohnpei State
+Ngatik;5.788;157.160;6
+#FM;Yap State
+Ngulu;8.450;137.484;0
+#GA;Haut-Ogooué
+Ngwoni;-1.500;13.792;27
+#HK;Islands
+Ngong Ping;22.256;113.904;50
+#ID;Aceh
+Ngkan;3.402;97.669;0
+#ID;Central Java
+Ngliron;-7.106;111.426;0
+Nglengkir;-6.920;111.511;0
+Ngawen;-7.003;111.313;0
+Ngandang;-6.816;111.556;0
+Ngangguk;-6.755;111.082;0
+Ngapus;-6.943;111.245;0
+Ngraho;-7.171;111.497;0
+Ngroto;-7.126;111.605;0
+Ngelo;-7.135;111.605;0
+Nglanjuk;-7.166;111.585;0
+Nglego;-7.001;111.446;0
+Ngampon;-7.011;111.429;0
+Ngablak;-7.019;111.387;0
+Ngetuk;-6.566;111.015;0
+Ngulakan;-6.776;111.225;0
+Ngurenrejo;-6.696;111.082;0
+Ngaliyan;-6.704;111.043;0
+Ngulaan;-6.703;111.066;0
+Ngepungkrajan;-6.721;111.072;0
+Ngarus;-6.741;111.033;0
+Ngurensiti;-6.699;111.086;0
+Krajan Ngagel;-6.487;111.038;0
+Ngening;-6.721;111.180;0
+Ngelak;-6.692;111.268;0
+Ngotet Kidul;-6.731;111.358;0
+Ngadem;-6.738;111.338;0
+Ngrojo;-6.835;111.353;0
+Ngaglik;-6.840;111.367;0
+Ngiyono;-6.899;111.312;0
+Ngrambitan;-6.963;111.307;0
+Ngenden;-6.669;111.459;0
+Ngodo;-6.691;111.415;0
+Ngargomulyo;-6.692;111.488;0
+Ngandangan;-6.695;111.464;0
+Ngulangan;-6.718;111.487;0
+Ngangpo;-6.731;111.388;0
+Nggambel;-6.654;111.503;0
+Ngroto;-6.713;111.520;0
+Ngasinan;-6.714;111.587;0
+Ngemplakrejo Lor;-6.789;111.455;0
+Ngemplak Kidul;-6.803;111.391;0
+Ngampel;-6.893;111.442;0
+Ngadipurwo;-6.914;111.447;0
+Ngundaan;-6.926;111.398;0
+Nglaroh;-6.962;111.452;0
+Nglarohgunung;-6.963;111.482;0
+Ngulahan;-6.761;111.527;0
+Nglojo;-6.750;111.616;0
+Ngilengan;-6.723;111.633;0
+Ngablak;-6.931;111.373;0
+#ID;East Java
+Ngrejo;-8.101;112.504;0
+Ngrayun;-8.072;111.449;0
+Nglongsor;-8.047;111.662;0
+Nginokrajan;-6.994;112.065;0
+Ngebruk;-8.150;112.516;0
+Ngantru;-8.010;111.925;0
+Ngembo;-6.909;112.502;0
+Ngasem;-8.095;112.559;0
+Ngingit;-8.029;112.717;0
+Ngebruk;-8.047;112.737;0
+Ngadilangkung;-8.106;112.576;0
+Ngantru;-8.118;112.568;0
+Ngejring;-8.172;111.954;0
+Ngrejo;-8.177;111.943;0
+Nganggrek;-8.181;111.983;0
+Ngluweng Dua;-8.168;112.001;0
+Ngrejo;-8.239;112.081;0
+Ngreco;-8.141;112.449;0
+Nguken;-7.161;111.595;0
+Ngeper;-7.192;111.601;0
+Ngori;-7.237;111.546;0
+Ngrejeng;-7.217;111.708;0
+Ngrowo;-7.077;111.627;0
+Ngujung;-7.124;111.709;0
+Ngujung;-7.064;112.419;0
+Ngaglik Timur;-7.118;112.413;0
+Nginjen;-7.119;112.474;0
+Ngembul;-8.174;112.332;0
+Ngadri;-8.181;112.362;0
+Ngampelrejo;-8.219;113.377;0
+Ngamba;-8.015;111.986;0
+Ngasinan;-8.012;111.932;0
+Ngrawan;-8.034;111.979;0
+Ngrukem;-8.079;111.979;0
+Ngipik;-8.104;111.877;0
+Ngujuran;-6.824;111.693;0
+Ngijo;-6.919;111.686;0
+Ngancar;-6.922;111.668;0
+Nglateng Barat;-6.955;111.644;0
+Ngrojo;-6.982;111.717;0
+Ngembak;-6.780;111.768;0
+Ngulahan;-6.877;111.783;0
+Ngablak;-6.973;111.795;0
+Nguluhan;-6.979;111.836;0
+Ngluwuk;-6.878;111.875;0
+Ngadipuro;-8.271;112.231;0
+Ngimbang;-6.963;112.144;0
+Nglebeng;-8.256;111.454;0
+Krajan Ngrambingan;-8.259;111.489;0
+Ngulung Wetan;-8.293;111.487;0
+Ngangkruk;-8.237;111.412;0
+Ngromo;-8.203;111.418;0
+Ngrencak;-8.238;111.464;0
+Ngembel;-8.089;111.415;0
+Nglorogan;-8.094;111.463;0
+Ngulung Kulon;-8.304;111.507;0
+Krajan Ngerdani;-8.197;111.611;0
+Nglampir;-8.191;111.734;0
+Ngembel;-8.191;111.699;0
+Krajan Nglinggis;-8.040;111.602;0
+Ngares;-8.029;111.708;0
+Ngantrukrajan;-8.055;111.705;0
+Ngentrong;-8.043;111.680;0
+Ngulankulonkrajan;-8.063;111.742;0
+Ngepoh;-8.078;111.719;0
+Ngunggahan;-8.177;111.788;0
+Nglempung;-8.153;111.767;0
+Ngrance;-8.138;111.842;0
+Ngayem;-8.195;111.873;0
+Ngepoh Kidul;-8.209;111.867;0
+Ngrejo;-8.229;111.853;0
+Ngentrong;-8.209;111.826;0
+Ngulan Wetan;-8.063;111.752;0
+Ngrendeng;-8.068;111.849;0
+Nglengkong;-8.108;111.835;0
+Ngeni;-8.254;112.210;0
+Ngabungan;-6.957;114.027;0
+Ngasem;-7.796;112.045;0
+#ID;East Nusa Tenggara
+Nggalak;-8.354;120.317;0
+Ngkolong;-8.551;120.716;0
+Ngkodal;-8.565;120.718;0
+Ngkiong;-8.568;120.657;0
+Ngalupolo;-8.872;121.735;0
+Nggesa;-8.603;121.819;0
+Ngarangiakambera;-9.671;120.005;0
+Nggongi;-10.194;120.234;0
+Nggongi Satu;-10.195;120.231;0
+Ngedhubasa;-8.944;121.059;0
+Ngedhusuba;-8.954;121.032;0
+Ngaduloda;-9.692;119.370;0
+Ngondokandawu;-9.660;119.076;0
+Ngusu;-8.707;120.677;0
+Ngedukelu;-8.788;120.975;0
+Nggilat;-8.308;120.250;0
+Nggelok;-8.649;120.762;0
+Nggalai Barat;-10.829;123.020;0
+Nggenamadale;-10.761;123.197;0
+Ngalu;-10.145;120.708;0
+Nggai;-10.207;120.353;0
+#ID;West Java
+Ngamplang;-7.254;107.900;0
+Ngamprah;-6.804;107.275;0
+Ngompot;-7.173;107.917;0
+#ID;West Kalimantan
+Ngabang;0.383;109.950;0
+#ID;West Nusa Tenggara
+Ngeru;-8.517;117.516;0
+#KE;Kiambu County
+Ngewa;-1.092;36.866;25
+#KH;Ratanakiri
+Ten Ngol;13.672;107.421;5
+#KM;Anjouan
+Koni-Ngani;-12.216;44.480;33
+#LA;Luang Prabang Province
+Ban Xiang-Ngeun;19.759;102.182;0
+#MM;Kachin State
+Ngar Bat Gyi;24.177;96.805;26
+#MM;Rakhine
+Ngapali;18.437;94.322;110
+#MM;Yangon
+Ngazutaung;17.211;96.209;50
+Ma Ngay Su;16.934;95.902;34
+Nyaung Ngoke To;16.728;96.140;13
+Hpa Yar Ngoke To North;16.717;96.029;7
+Hpa Yar Ngoke To South;16.714;96.031;5
+#MW;Southern Region
+Ngabu;-16.494;34.911;79
+#NC;South Province
+N'Géa;-22.290;166.454;36
+#NE;Diffa
+Ngourti;15.331;13.199;22
+#NG;Abia State
+Okpuala-Ngwa;5.357;7.388;0
+#NG;Adamawa
+Ngurore;9.289;12.240;81
+#NG;Borno State
+Ngala;12.341;14.187;140
+#NG;Ebonyi State
+Nguzu Edda;5.755;7.817;0
+#NG;Imo State
+Umuneke-Ngor;5.336;7.152;0
+#NG;Rivers State
+Ngo;4.484;7.414;0
+#NZ;Bay of Plenty
+Ngongotaha;-38.083;176.200;52
+#NZ;Northland
+Ngunguru;-35.617;174.500;14
+#NZ;Waikato Region
+Ngaruawahia;-37.667;175.156;85
+Ngatea;-37.283;175.500;12
+#NZ;Wellington Region
+Ngaio;-41.250;174.774;57
+#PW;Aimeliik
+Ngchemiangel;7.446;134.477;3
+#PW;Airai
+Ngetkib;7.365;134.515;1
+#PW;Koror
+Ngerbeched Hamlet;7.332;134.476;14
+Ngerchemai Hamlet;7.350;134.489;14
+Ngermid Hamlet;7.340;134.502;10
+Ngerekebesang Hamlet;7.354;134.446;7
+Ngerkeseuaol Hamlet;7.343;134.489;6
+#PW;Ngardmau
+Ngardmau;7.610;134.574;2
+#PW;Ngatpang
+Ngereklmadel;7.488;134.486;0
+#PW;Ngchesar
+Ngchesar Hamlet;7.469;134.610;3
+#PW;Ngiwal
+Ngerkeai;7.555;134.636;2
+#SB;Guadalcanal Province
+Nggosi;-9.431;159.921;260
+#SN;Dakar
+Bargny Ngoude;14.694;-17.235;512
+#SN;Kaffrine
+Nganda;13.833;-15.417;144
+#SN;Matam
+Nguidjlone;15.941;-13.351;104
+#SN;Thies
+Ngaparou;14.464;-17.056;95
+#SZ;Lubombo Region
+Ngwenya;-26.228;31.039;8
+#TD;Chari-Baguirmi
+Ngama;11.783;17.167;124
+#TD;Hadjer-Lamis
+Ngama;11.787;17.159;131
+#TD;Logone Occidental
+Ngouri;8.514;16.007;105
+#TH;Kamphaeng Phet
+Sai Ngam;16.469;99.888;0
+#TH;Lampang
+Soem Ngam;18.065;99.245;0
+Ngao;18.757;99.978;0
+#TH;Narathiwat
+Ban Su-ngai Pa Di;6.072;101.872;143
+Su-ngai Padi;6.086;101.880;0
+#TH;Phichit
+Sam Ngam;16.507;100.205;0
+#TH;Prachin Buri
+Ban Tha Ngam;14.034;101.414;47
+#TH;Sakon Nakhon
+Tao Ngoi;16.997;104.167;0
+#TH;Surat Thani
+Ko Pha Ngan;9.758;100.029;118
+Ko Pha Ngan;9.719;99.995;0
+#TH;Tak
+Sam Ngao;17.243;99.023;0
+#TZ;Arusha
+Ngorongoro;-3.240;35.487;108
+#TZ;Zanzibar Central/South
+Nganane;-6.400;39.550;19
+#VN;Ca Mau
+Thị Trấn Ngan Dừa;9.567;105.450;0
+Ngọc Hiển;8.657;105.060;0
+#VN;Can Tho City
+Ngã Sáu;9.923;105.805;0
+Một Ngàn;9.924;105.630;0
+Huỳnh Hữu Nghĩa;9.635;105.812;0
+#VN;Cao Bằng Province
+Thị Trấn Nguyên Bình;22.650;105.960;66
+#VN;Da Nang City
+Đại Nghĩa;15.879;108.089;108
+Jơ Ngây;15.929;107.773;21
+Ngũ Hành Sơn;16.016;108.253;0
+#VN;Hanoi
+Ngọc Hồi;20.922;105.852;135
+Phụng Nghia;20.950;105.717;115
+Nguyễn Du;21.017;105.850;101
+Đại Nghĩa;20.687;105.745;0
+#VN;Ho Chi Minh City (HCMC)
+Suối Nghệ;10.592;107.216;119
+Xã An Ngãi;10.483;107.233;57
+#VN;Hà Tĩnh Province
+Nghi Xuân;18.658;105.752;26
+#VN;Nghệ An Province
+Nghĩa Đàn;19.300;105.433;50
+Hưng Nguyên;18.672;105.629;0
+#VN;Ninh Binh
+Thanh Nguyên;20.415;105.926;63
+Ngô Đồng;20.283;106.443;0
+#VN;Quang Ngai
+Tư Nghĩa;15.085;108.826;0
+Nghĩa Hành;15.046;108.777;0
+#VN;Tay Ninh
+Hậu Nghĩa;10.894;106.397;0
+#VN;Thanh Hóa Province
+Ngọc Lặc;20.092;105.368;0
+#VN;Thừa Thiên Huế Province
+Hương Nguyên;16.239;107.441;9
+#VN;Vinh Long
+Ấp Tân Ngãi;10.233;106.283;89
+#ZA;Eastern Cape
+Ngcobo;-31.675;27.997;118
+Ngqeleni;-31.673;29.033;32
+Ngabangu;-32.629;27.398;28
+Ngqamakhwe;-32.196;27.938;19
+#ZA;KwaZulu-Natal
+Ngagane;-27.840;29.998;13
+#ZA;Mpumalanga
+Ngema Tribal Trust;-27.073;30.542;56
+Ngodwana;-25.569;30.679;42
+
+ngunza;Sumbe;AO
+ngu hang krading;Cascavel;BR
+ngaundere;Ngaoundéré;CM
+ngawndrh;Ngaoundéré;CM
+ngiuk lim su;Yulin;CN
+ngoc lam;Yulin;CN
+nguk ling;Yulin;CN
+ngan xuyen;Yinchuan;CN
+ngung chiong;Yinchuan;CN
+nghi xuan;Yichun;CN
+ngi chung;Yichun;CN
+nghi xuong;Yichang;CN
+ngi chiong;Yichang;CN
+nghi tan;Yibin;CN
+ngi bing;Yibin;CN
+ng chu su;Wuzhou;CN
+ngo chau;Wuzhou;CN
+ngo chiu chhi;Wuzhou;CN
+ngouzcouh;Wuzhou;CN
+ngu ciu;Wuzhou;CN
+ng chioh chhi;Huangshi;CN
+ng kng;Huanggang;CN
+nganking;Anqing;CN
+ngok yong su;Yueyang;CN
+ng kng chhi;Huanggang;CN
+nga ka that su tu thit khi;Jakarta;ID
+ngwyh;Nagoya;JP
+ngiong kong;Yangon;MM
+ngameno;N'Djamena;TD
+ng mnh;N'Djamena;TD
+nga tsong su;Nha Trang;VN
+ngkhi son;Nghi Sơn;VN

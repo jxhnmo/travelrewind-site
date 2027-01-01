@@ -1,0 +1,41 @@
+#AU;Northern Territory
+Nhulunbuy;-12.182;136.778;34
+#AU;Victoria
+Nhill;-36.333;141.650;22
+#BR;São Paulo
+Nhandeara;-20.690;-50.041;99
+#CV;
+Nhagar;15.105;-23.673;14
+#GW;Oio
+Nhacra;11.967;-15.550;20
+#MZ;Tete
+Nhamayabué;-17.421;35.066;101
+#SZ;Shiselweni
+Nhlangano;-27.112;31.198;90
+#VN;An Giang
+Nhà Bàng;10.618;105.003;123
+#VN;Bac Ninh
+Nhã Nam;21.450;106.100;85
+#VN;Cao Bằng Province
+Thị Trấn Thanh Nhật;22.687;106.670;0
+#VN;Dong Nai
+Nhơn Trạch;10.723;106.883;0
+Thống Nhất;10.951;107.146;0
+#VN;Ho Chi Minh City (HCMC)
+Quận Phú Nhuận;10.795;106.676;0
+#VN;Hưng Yên Province
+Như Quỳnh;20.982;105.985;0
+Bẩn Yên Nhân;20.937;106.057;0
+#VN;Ninh Binh
+Nho Quan;20.323;105.752;0
+#VN;Thừa Thiên Huế Province
+Quảng Nhâm;16.231;107.184;45
+#VN;Vinh Long
+Cái Nhum;10.174;106.111;0
+
+nhac duong;Yueyang;CN
+nhat chieu;Rizhao;CN
+nhan xuyen;Incheon;KR
+nha tram;Nha Trang;VN
+nha tranj;Nha Trang;VN
+nha trng;Nha Trang;VN

@@ -1,0 +1,7 @@
+#CZ;South Moravian
+Vnorovy;48.931;17.351;29
+#RU;Moscow Oblast
+Vniissok;55.656;37.212;79
+#SI;Municipality of Brezovica
+Vnanje Gorice;46.007;14.422;22
+

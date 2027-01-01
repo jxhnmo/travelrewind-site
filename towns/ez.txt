@@ -1,0 +1,50 @@
+#BR;Rio Grande do Norte
+Coronel Ezequiel;-6.383;-36.215;51
+#ES;La Rioja
+Ezcaray;42.325;-3.013;21
+#ES;Navarre
+Ezkurra;43.083;-1.817;0
+#FR;Normandy
+Ézy-sur-Eure;48.867;1.417;32
+#FR;Provence-Alpes-Côte d'Azur
+Èze;43.728;7.362;26
+#FR;Île-de-France
+Ézanville;49.028;2.368;90
+#IL;Southern District
+Bet ‘Ezra;31.736;34.656;12
+‘Ézer;31.737;34.671;8
+#IR;Kerman
+‘Ezzatābād;29.375;55.784;21
+#IR;Māzandarān
+Ezbārān;36.650;52.489;27
+#IR;West Azerbaijan
+‘Ezzatābād;38.585;44.969;19
+#IT;Veneto
+San Zenone degli Ezzelini;45.780;11.837;65
+#LT;Kaunas
+Ežerėlis;54.883;23.604;21
+#MA;Rabat-Salé-Kénitra
+Ezzhiliga;33.300;-6.530;42
+#MX;Querétaro
+Ezequiel Montes;20.666;-99.899;141
+#MX;Sinaloa
+Ezequiel Leyva (Tacuache);24.714;-107.796;5
+#NG;Ebonyi State
+Ezzamgbo;6.399;7.962;0
+Ezillo;6.429;7.818;0
+#NL;Groningen
+Ezinge;53.310;6.442;7
+#PS;West Bank
+‘Ez Efrayim;32.120;35.047;23
+Kefar ‘Eẕyon;31.650;35.117;12
+#RO;Caraș-Severin County
+Ezeriş;45.411;21.886;14
+#SZ;Lubombo Region
+Ezulwini;-26.400;31.167;27
+#ZA;KwaZulu-Natal
+Ezibomvu;-28.090;30.779;29
+
+ezhou;E’zhou;CN
+ez zaqaziq;Zagazig;EG
+ez zauia;Az Zāwīyah;LY
+ez zaviye;Az Zāwīyah;LY

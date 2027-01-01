@@ -1,0 +1,12 @@
+#CA;Manitoba
+J. B. Mitchell;49.860;-97.201;20
+#MX;Michoacán
+J. Trinidad Regalado (La Colonia);20.029;-101.749;6
+#MX;Zacatecas
+J. Jesús González Ortega (San Mateo);22.887;-103.485;11
+#NL;North Holland
+J. J. Allanstraat;52.450;4.775;7
+
+j han catar;Jhang Sadr;PK
+j tom r;Zhytomyr;UA
+j ohanesborg;Johannesburg;ZA

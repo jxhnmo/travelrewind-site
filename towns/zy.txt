@@ -1,0 +1,74 @@
+#AZ;Baki
+Zyrya;40.366;50.292;101
+#BY;Minsk
+Zyalyony Bor;54.012;28.484;10
+Zyembin;54.358;28.221;7
+#CI;Montagnes
+Zyogouiné;7.192;-7.641;41
+#CI;Savanes District
+Zyékaha;9.593;-5.441;5
+#CY;Larnaka
+Zýgi;34.729;33.338;5
+#GR;East Macedonia and Thrace
+Zygós;41.013;24.381;16
+Neos Zygos;40.986;24.375;6
+#KG;Issyk-Kul
+Zyndan;42.643;78.870;14
+#PL;Lublin
+Żyrzyn;51.499;22.092;14
+#PL;Subcarpathia
+Żyraków;50.085;21.396;14
+#PL;Łódź Voivodeship
+Żychlin;52.244;19.626;90
+Żytno;50.927;19.628;7
+#RU;Krasnoyarsk Krai
+Zykovo;55.955;93.161;54
+#RU;Mordoviya Republic
+Zykovo;54.069;45.086;11
+#RU;Moscow
+Zyablikovo;55.617;37.767;1290
+Zyuzino;55.656;37.568;1210
+#RU;Perm Krai
+Zyukayka;58.204;54.708;46
+#RU;Sakha
+Zyryanka;65.735;150.894;36
+#RU;Sverdlovsk Oblast
+Zyuzel’skiy;56.486;60.133;13
+Zyryanovskiy;57.733;61.700;9
+#RU;Tomsk Oblast
+Zyryanskoye;56.832;86.629;63
+#TM;Lebap
+Zynhary;38.110;64.745;23
+#UA;Crimea
+Zybiny;45.237;34.650;12
+#UA;Kirovohrad
+Zybkove;48.770;33.469;9
+#UA;Luhansk
+Zymohirya;48.585;38.938;96
+#UA;Lviv
+Zymna Voda;49.826;23.882;114
+#UA;Volyn
+Zymne;50.801;24.332;0
+
+zytgwng;Chattogram;BD
+zyriche;Zürich;CH
+zyrihu;Zürich;CH
+zyryk;Zürich;CH
+zyurikha;Zürich;CH
+zywrch;Zürich;CH
+zywrh;Zürich;CH
+zywrkh;Zürich;CH
+zygang;Zigong;CN
+zygwng;Zigong;CN
+zyjwnj;Zigong;CN
+zybw;Zibo;CN
+zyu hoi;Zhuhai;CN
+zywn;Jerusalem;IL
+zyndr;Zinder;NE
+zyghnshwr;Ziguinchor;SN
+zygnchwr;Ziguinchor;SN
+zygnshwr;Ziguinchor;SN
+zygynchwr;Ziguinchor;SN
+zytomierz;Zhytomyr;UA
+zytomyr;Zhytomyr;UA
+zynwbyybsq;Kropyvnytskyi;UA

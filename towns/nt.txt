@@ -1,0 +1,80 @@
+#CG;Cuvette
+Ntokou-Raymondville;0.000;16.391;59
+#CI;Lacs District
+Ntopadrikro;6.833;-4.431;15
+#CM;Centre
+Ntui;4.450;11.633;62
+#ID;East Nusa Tenggara
+Ntaram;-8.528;120.694;0
+Ntaur Satu;-8.691;120.529;0
+#ID;West Nusa Tenggara
+Ntonggu;-8.530;118.761;0
+Ntoke;-8.408;118.907;0
+Ntobo;-8.450;118.779;0
+#KE;Narok County
+Ntulelei;-1.096;36.086;34
+#KM;Grande Comore
+Ntsoudjini;-11.661;43.272;36
+Ntsaouéni;-11.466;43.263;28
+#ML;Sikasso
+Ntossoni;12.530;-5.770;87
+#MW;Central Region
+Ntchisi;-13.528;33.915;79
+#NG;Akwa Ibom State
+Nto Edino;5.257;7.576;0
+Ibiaku Ntok Okpo;5.309;7.711;0
+#NG;Anambra
+Nteje;6.268;6.921;0
+#SZ;Hhohho Region
+Ntfonjeni;-25.827;31.327;0
+#UG;Western Region
+Ntoroko;1.041;30.481;0
+#ZA;Eastern Cape
+Ntabankulu;-30.959;29.303;39
+Ntabozuko;-32.883;27.582;36
+#ZA;Limpopo
+Nthabalala;-23.220;29.993;60
+Nthabiseng;-23.483;29.915;32
+#ZA;Mpumalanga
+Nthrowane;-26.748;28.750;83
+
+ntoumpai;Dubai;AE
+ntaka;Dhaka;BD
+ntakka;Dhaka;BD
+ntouala;Douala;CM
+ntonkouan;Dongguan;CN
+ntalian;Dalian;CN
+ntiselntorph;Düsseldorf;DE
+ntysselntorf;Düsseldorf;DE
+ntouismpournk;Duisburg;DE
+ntortmount;Dortmund;DE
+ntesie;Dessie;ET
+ntermpi;Derby;GB
+ntempretsen;Debrecen;HU
+ntenpasar;Denpasar;ID
+ntanya;Netanya;IL
+ntnyh;Netanya;IL
+ntarnk;Durg;IN
+ntarmpchan nka;Darbhanga;IN
+ntochouk;Dihok;IQ
+ntenkou;Daegu;KR
+ntocha;Doha;QA
+ntamam;Dammam;SA
+ntakar;Dakar;SN
+nteir al zor;Deir ez-Zor;SY
+ntousanmpe;Dushanbe;TJ
+ntigiarmpakir;Diyarbakır;TR
+ntenizli;Denizli;TR
+ntakyt;Antakya;TR
+ntontoma;Dodoma;TZ
+ntar es salam;Dar es Salaam;TZ
+ntontoma;Dar es Salaam;TZ
+ntonetsk;Donetsk;UA
+ntnipro;Dnipro;UA
+ntniprontzerzinsk;Kamyanske;UA
+ntalas;Dallas;US
+nte moin;Des Moines;US
+ntitroit;Detroit;US
+ntenver;Denver;US
+ntermpan;Durban;ZA
+ntola;Ndola;ZM

@@ -1,0 +1,5 @@
+#BO;Potosí Department
+Ckochas;-19.907;-64.865;143
+#CZ;South Bohemian Region
+Čkyně;49.115;13.829;16
+

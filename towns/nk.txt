@@ -1,0 +1,51 @@
+#BW;Kweneng
+Nkoyaphiri;-24.632;25.831;16
+#CI;Lagunes District
+Nkoupé;6.073;-3.935;43
+#KE;Meru County
+Nkubu;-0.069;37.666;77
+#KM;Grande Comore
+Nkourani;-11.390;43.288;100
+#NA;Kavango West
+Nkurenkuru;-17.642;18.620;7
+#NG;Abia State
+Nkwoagu Isuochi;5.991;7.394;0
+#NG;Akwa Ibom State
+Ikot Akpa Nkuk;4.872;7.565;0
+#NG;Enugu State
+Nkwo Nike;6.509;7.510;0
+#TZ;Arusha
+Nkoaranga;-3.334;36.849;147
+#TZ;Rukwa
+Nkove;-7.950;30.850;54
+#UG;Western Region
+Nkoma;0.300;30.617;144
+#ZA;KwaZulu-Natal
+Nkandla;-28.621;31.091;43
+Nkongolwane;-27.689;31.039;32
+
+nkrats;Graz;AT
+nkantza;Ganja;AZ
+nkamporone;Gaborone;BW
+nkelzen kirchen;Gelsenkirchen;DE
+nkontair;Gonder;ET
+nkran;Accra;GH
+nkvalior;Gwalior;IN
+nkournkaon;Gurugram;IN
+nkountour;Guntur;IN
+nkorakpour;Gorakhpur;IN
+nkoyo;Mexico City;MX
+nkotzra;Gojra;PK
+nkilnkit;Gilgit;PK
+nkntinia;Gdynia;PL
+nkntansk;Gdańsk;PL
+nkalatsi;Galaţi;RO
+nkrozny;Grozny;RU
+nketempornk;Gothenburg;SE
+nkaziantep;Gaziantep;TR
+nkhr sin cu;Hsinchu;TW
+nkarlant;Garland;US
+nkhr niwyxrk;New York City;US
+nklenteil;Glendale;US
+nkhshb;Qarshi;UZ
+nkana kitwe;Kitwe;ZM

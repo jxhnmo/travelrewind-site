@@ -1,0 +1,317 @@
+#AM;Gegharkunik
+Dzoragyugh;40.168;45.194;48
+#AM;Kotayk
+Dzoraghbyur;40.200;44.634;29
+#AM;Shirak
+Dzithankov;40.508;43.821;12
+Dzorakap;40.568;43.881;12
+#AZ;Şǝmkir
+Dollyar-Dzhagir;40.882;46.037;50
+#BG;Blagoevgrad
+Dzhigurovo;41.550;23.317;6
+#BG;Kardzhali
+Dzhebel;41.496;25.304;33
+#BT;
+Tashi Chho Dzong;27.483;89.617;6
+#BY;Vitebsk
+Dzisna;55.568;28.211;15
+#GE;Mtskheta-Mtianeti
+Dzegvi;41.846;44.601;29
+#KG;Batken
+Kara-Dzhygach;40.122;72.093;0
+#KG;Naryn Region
+Ak-Dzhar;41.174;75.789;56
+#KM;Anjouan
+Dziani;-12.183;44.483;18
+#KM;Grande Comore
+Dzahadjou;-11.853;43.350;20
+Dzahani;-11.657;43.276;5
+#KZ;Karaganda
+Dzhambul;47.206;71.395;13
+#KZ;Zhetysu Region
+Dzerzhinskoye;45.818;81.080;27
+#MK;Tetovo
+Džepčište;42.033;20.998;82
+#MN;Arkhangai Province
+Dzegstey;47.668;102.550;0
+Dzaanhoshuu;47.493;100.878;0
+#MN;Bayankhongor
+Dzalaa;44.533;99.267;0
+Dzag;46.942;99.167;0
+Dzadgay;46.211;99.599;0
+#MN;Central Aimak
+Dzogsool;46.800;107.150;0
+#MN;Dzabkhan
+Dzuunmod;48.220;97.374;0
+Dzür;49.658;95.793;0
+#MN;East Aimak
+Dzüünbulag;46.953;115.294;0
+#MN;Govi-Altai Province
+Dzüyl;46.307;93.904;0
+#MN;Khövsgöl Province
+Dzöölön;51.107;99.672;0
+#MN;Selenge Province
+Dzüünkharaa;48.633;106.733;0
+Dzelter;50.316;105.046;0
+#MN;Sühbaatar
+Dzüünbulag;46.383;112.183;0
+#MN;Uvs Province
+Dzüünhövöö;50.610;92.402;0
+Dzel;49.907;93.786;0
+#MX;Campeche
+Dzitbalché;20.320;-90.057;117
+Dzibalchén;19.458;-89.732;23
+Dzitnup;20.184;-90.108;9
+#MX;Quintana Roo
+Dziuche;19.897;-88.809;29
+Dzula;19.603;-88.416;12
+Dzitox;20.383;-88.087;9
+#MX;Yucatán
+Dzidzantun;21.249;-89.042;74
+Dzilam González;21.281;-88.930;59
+Dzan;20.390;-89.468;49
+Dzemul;21.211;-89.309;32
+Dzitás;20.840;-88.528;29
+Dzilam de Bravo;21.392;-88.894;24
+Dzoncauich;21.129;-88.891;23
+Dzonot Carretero;21.403;-87.878;22
+Dzununcán;20.865;-89.653;18
+Dzityá;21.051;-89.680;16
+Dzibikak;20.901;-89.794;14
+Dzitnup;20.648;-88.245;12
+Xcalak Dzonot;20.440;-88.569;8
+Dzidzibachi;20.570;-90.127;7
+Dzalbay;20.835;-88.053;6
+#PL;Lesser Poland
+Dziewin;50.076;20.455;10
+#PL;Lower Silesia
+Dziadowa Kłoda;51.235;17.709;12
+Dziećmorowice;50.769;16.352;12
+#PL;Lublin
+Dzwola;50.697;22.567;9
+Dzierzkowice;50.960;22.066;0
+#PL;Mazovia
+Dziekanów Leśny;52.352;20.851;15
+Dziekanów Bajkowy;52.358;20.851;7
+Dzierzgowo;53.153;20.663;7
+Dzierzążnia;52.628;20.234;4
+#PL;Opole Voivodeship
+Dziergowice;50.242;18.286;26
+#PL;Podlasie
+Dziadkowice;52.564;22.917;0
+#PL;Pomerania
+Dzierzgoń;53.922;19.347;55
+Dziemiany;54.006;17.768;18
+#PL;Silesia
+Dzięgielów;49.723;18.705;13
+#PL;Subcarpathia
+Dzikowiec;50.273;21.844;14
+Dzików Stary;50.247;22.930;13
+#PL;Warmia-Masuria
+Dźwierzuty;53.705;20.960;14
+#PL;West Pomerania
+Dziwnów;54.028;14.767;29
+Dźwirzyno;54.159;15.411;7
+#PL;Łódź Voivodeship
+Działoszyn;51.117;18.865;62
+Dzietrzkowice;51.158;18.325;10
+#PL;Świętokrzyskie
+Działoszyce;50.365;20.352;10
+#RU;Buryatiya Republic
+Dzhida;50.677;106.181;49
+#RU;Chechnya
+Dzhalka;43.319;45.988;63
+#RU;Dagestan
+Nizhniy Dzhengutay;42.700;47.245;74
+#RU;Ingushetiya Republic
+Dzhayrakh;42.824;44.677;12
+#RU;Irkutsk Oblast
+Dzerzhinsk;52.280;104.387;11
+#RU;Krasnodar Krai
+Dzhubga;44.321;38.707;53
+Dzhiginka;45.133;37.338;41
+#RU;Krasnoyarsk Krai
+Dzerzhinskoye;56.830;95.227;78
+#RU;Sakha
+Dzhebariki-Khaya;62.211;135.849;21
+#RU;Tatarstan Republic
+Dzhalil’;55.024;52.736;148
+#UA;Cherkasy
+Dzendzelivka;48.962;30.251;13
+#UA;Ivano-Frankivsk
+Dzvyniach;48.744;24.422;0
+#UA;Vinnytsia
+Dzhuryn;48.680;28.285;0
+Dzhulynka;48.440;29.748;0
+#YT;Bandraboua
+Dzumogne;-12.717;45.117;61
+
+dzhebel ali;Jebel Ali;AE
+dzalalabad;Jalālābād;AF
+dzhalalabad;Jalālābād;AF
+dzhelalabad;Jalālābād;AF
+dzhelong;Geelong;AU
+dzhilong;Geelong;AU
+dzilong;Geelong;AU
+dzhessor;Jessore;BD
+dzuni;Zunyi;CN
+dzigongas;Zigong;CN
+dzugun;Zigong;CN
+dzhudzhou;Zhuzhou;CN
+dzudzou;Zhuzhou;CN
+dzudzov;Zhuzhou;CN
+dzoukou;Zhoukou;CN
+dzendzou;Zhengzhou;CN
+dzengdzou;Zhengzhou;CN
+dzengdzov;Zhengzhou;CN
+dzhundzhou;Zhengzhou;CN
+dzaocing;Zhaoqing;CN
+dzangdzou;Zhangzhou;CN
+dzhandzhou;Zhangzhou;CN
+dzhanie;Zhangye;CN
+dzubo;Zibo;CN
+dzhukhaj;Zhuhai;CN
+dzukhaj;Zhuhai;CN
+dzjudzjan;Jiujiang;CN
+dzining;Jining;CN
+dzindzhou;Jingzhou;CN
+dzinchun;Jincheng;CN
+dzinan;Jinan;CN
+dzjinana;Jinan;CN
+dziasingas;Jiaxing;CN
+dzjasin;Jiaxing;CN
+dziangmenas;Jiangmen;CN
+dzjanmun;Jiangmen;CN
+dzhw;Dezhou;CN
+dzhandzjakou;Zhangjiakou;CN
+dzisi;Jixi;CN
+dzindzou;Jinzhou;CN
+dzinjou;Jinzhou;CN
+dzilin;Jilin;CN
+dziamusi;Jiamusi;CN
+dzungshan;Zhongshan;CN
+dzewin;Magdeburg;DE
+dzjusel dorf;Düsseldorf;DE
+dzhibuti;Djibouti;DJ
+dzhybuci;Djibouti;DJ
+dzibuti;Djibouti;DJ
+dzjibuty;Djibouti;DJ
+dzsibuti;Djibouti;DJ
+dzsybwty;Djibouti;DJ
+dzhelfa;Djelfa;DZ
+dzilfa;Djelfa;DZ
+dzhimma;Jimma;ET
+dzima;Jimma;ET
+dzimma;Jimma;ET
+dzhidzhiga;Jijiga;ET
+dzidziga;Jijiga;ET
+dzhordzhtaun;Georgetown;GY
+dzordztaun;Georgetown;GY
+dzhodzhakarta;Yogyakarta;ID
+dzhok jakarta;Yogyakarta;ID
+dzhokjakarta;Yogyakarta;ID
+dzogdzakarta;Yogyakarta;ID
+dzogjakarta;Yogyakarta;ID
+dzhepara;Jepara;ID
+dzhember;Jember;ID
+dzhambi;Jambi City;ID
+dzakarta;Jakarta;ID
+dzhakarta;Jakarta;ID
+dzajapura;Jayapura;ID
+dzhajapura;Jayapura;ID
+dzhunagadkh;Jūnāgadh;IN
+dzalandar;Jalandhar;IN
+dzalandhar;Jalandhar;IN
+dzhalandkhar;Jalandhar;IN
+dzsalandhar;Jalandhar;IN
+dzhodkhpur;Jodhpur;IN
+dzodhpur;Jodhpur;IN
+dzodpur;Jodhpur;IN
+dzsodhpur;Jodhpur;IN
+dzhkhansi;Jhānsi;IN
+dzamsedpur;Jamshedpur;IN
+dzamshedpur;Jamshedpur;IN
+dzhamshedpur;Jamshedpur;IN
+dzhamshehdpur;Jamshedpur;IN
+dzsamsedpur;Jamshedpur;IN
+dzamnagar;Jamnagar;IN
+dzhamnagar;Jamnagar;IN
+dzsamnagar;Jamnagar;IN
+dzammu;Jammu;IN
+dzamu;Jammu;IN
+dzhammu;Jammu;IN
+dzhamu;Jammu;IN
+dzhalna;Jālna;IN
+dzalgaon;Jalgaon;IN
+dzhalgaon;Jalgaon;IN
+dzaipur;Jaipur;IN
+dzajpur;Jaipur;IN
+dzhajpur;Jaipur;IN
+dzsaipur;Jaipur;IN
+dzabalpur;Jabalpur;IN
+dzhabalpur;Jabalpur;IN
+dzsabalpur;Jabalpur;IN
+dzhajmau;Jājmau;IN
+dzfwl;Dezful;IR
+dzenova;Genoa;IT
+dzondzu;Jeonju;KR
+dzhambul;Taraz;KZ
+dzadida;El Jadida;MA
+dzhokhor bakhru;Johor Bahru;MY
+dzhokhor baru;Johor Bahru;MY
+dzohor baru;Johor Bahru;MY
+dzokhor bakhru;Johor Bahru;MY
+dzhos;Jos;NG
+dzos;Jos;NG
+dzhimeta;Jimeta;NG
+dzchang sadaras;Jhang Sadr;PK
+dzhang sadar;Jhang Sadr;PK
+dzhkhang sadr;Jhang Sadr;PK
+dzalalpur pirwala;Jalalpur Pirwala;PK
+dzhalalpur piruala;Jalalpur Pirwala;PK
+dzhejkobabad;Jacobabad;PK
+dzaeudzhykhuaeu;Vladikavkaz;RU
+dzhaudzhikau;Vladikavkaz;RU
+dzhokhar;Grozny;RU
+dzohar;Grozny;RU
+dzohhar;Grozny;RU
+dzerhinsh;Dzerzhinsk;RU
+dzerjinsk;Dzerzhinsk;RU
+dzerzhins k;Dzerzhinsk;RU
+dzerzinsk;Dzerzhinsk;RU
+dzerzjinsk;Dzerzhinsk;RU
+dzierzynsk;Dzerzhinsk;RU
+dzjarzhynsk;Dzerzhinsk;RU
+dzrzhynsk;Dzerzhinsk;RU
+dzyrjynsk;Dzerzhinsk;RU
+dzyrzhnsk;Dzerzhinsk;RU
+dzeda;Jeddah;SA
+dzedda;Jeddah;SA
+dzhida;Jeddah;SA
+dzhidda;Jeddah;SA
+dzhidde;Jeddah;SA
+dzhyda;Jeddah;SA
+dzida;Jeddah;SA
+dzidd;Jeddah;SA
+dzsidda;Jeddah;SA
+dzudda;Jeddah;SA
+dzhubail;Al Jubayl;SA
+dzubail;Al Jubayl;SA
+dzhurong;Jurong Town;SG
+dzhurong vest;Jurong West;SG
+dzhishun novyj gorod;Yishun New Town;SG
+dzhuba;Juba;SS
+dzeksonvil;Jacksonville;US
+dzhaksnvil;Jacksonville;US
+dzhehksanvil;Jacksonville;US
+dzhehksonvill;Jacksonville;US
+dzheksonvill;Jacksonville;US
+dzersi siti;Jersey City;US
+dzersisitija;Jersey City;US
+dzerzi siti;Jersey City;US
+dzhehrsi sici;Jersey City;US
+dzhersej siti;Jersey City;US
+dzhersi siti;Jersey City;US
+dzhursi siti;Jersey City;US
+dzhamejka;Jamaica;US
+dzhermiston;Germiston;ZA

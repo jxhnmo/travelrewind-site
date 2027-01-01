@@ -1,0 +1,655 @@
+#AL;Dibër County
+Zerqan;41.502;20.361;41
+#AL;Lezhë County
+Zejmen;41.708;19.689;0
+#AM;Yerevan
+Kanaker-Zeytun;40.220;44.538;755
+#AO;Cuanza Norte
+Zenza do Itombe;-9.287;14.211;0
+#AT;Burgenland
+Zemendorf;47.763;16.451;8
+#AT;Carinthia
+Zellach;46.861;14.855;6
+#AT;Lower Austria
+Zeillern;48.130;14.808;19
+Zell-Arzberg;47.952;14.793;15
+Zeiselmauer;48.329;16.176;14
+Zellerndorf;48.697;15.958;11
+Zell-Markt;47.959;14.783;11
+#AT;Salzburg
+Zell am See;47.323;12.798;74
+Zederhaus;47.156;13.506;12
+Zeller-Fusch;47.228;12.825;5
+#AT;Styria
+Zeltweg;47.183;14.750;43
+Zeil-Pöllau;47.324;15.838;7
+Zeil;47.256;15.809;6
+Zettling;46.952;15.434;5
+Zerlach;46.946;15.651;4
+Zeutschach;47.067;14.367;2
+#AT;Tyrol
+Zell;47.583;12.150;26
+Zell am Ziller;47.233;11.883;18
+Zellberg;47.233;11.850;4
+#AT;Upper Austria
+Bad Zell;48.349;14.669;14
+Zell an der Pram;48.316;13.629;12
+Zell am Moos;47.900;13.317;7
+Zehetner;47.959;14.275;5
+Zell am Pettenfirst;48.080;13.599;2
+#AU;New South Wales
+Zetland;-33.907;151.209;126
+#AU;Tasmania
+Zeehan;-41.883;145.336;8
+#BA;Federation of B&H
+Žepče;44.427;18.038;85
+Željezno Polje;44.399;17.941;58
+#BE;Flanders
+Zelzate;51.190;3.808;119
+Zellik;50.884;4.273;109
+Zeebrugge;51.329;3.182;39
+Zepperen;50.821;5.248;36
+Zelem;50.977;5.107;29
+Zeveneken;51.108;3.890;23
+Zerkegem;51.166;3.070;18
+Zevergem;50.979;3.693;18
+Zegelsem;50.819;3.718;10
+Zeveren;50.996;3.499;9
+Zevekote;51.138;2.921;7
+#BE;Wallonia
+Zétrud-Lumay;50.757;4.887;11
+#BG;Pernik
+Zemen;42.479;22.749;21
+#BG;Plovdiv
+Zelenikovo;42.400;25.083;0
+#BY;Grodnenskaya
+Zel’va;53.149;24.812;62
+#CA;Ontario
+Zephyr;44.200;-79.266;5
+#CH;Aargau
+Zeihen;47.476;8.085;10
+#CH;Basel-Landschaft
+Zeglingen;47.417;7.906;5
+#CH;Grisons
+Zernez;46.699;10.093;11
+#CH;Lucerne
+Zell;47.137;7.925;19
+#CH;Valais
+Zermatt;46.020;7.749;66
+#CH;Zurich
+Kloten / Kloten (Zentrum);47.451;8.587;17
+Oberengstringen / Zentrum;47.407;8.463;13
+Schlieren / Zentrum;47.398;8.448;12
+Hegnau / Im Zentrum;47.387;8.681;9
+Urdorf / Zentrum;47.386;8.424;9
+Glattbrugg / Zentrum Müllacker;47.434;8.569;9
+Dübendorf / Zelgli;47.393;8.615;8
+Oetwil / Zelgliacker;47.274;8.721;7
+Regensdorf / Zentrum;47.431;8.469;6
+#CI;Bas-Sassandra District
+Zegban;5.164;-5.589;138
+Zéribéri;5.384;-5.444;65
+Zégréboué;5.373;-5.918;40
+Zergbeu;5.901;-6.595;28
+#CI;Comoé District
+Zébénou;6.821;-3.568;36
+#CI;Denguélé District
+Zeguetiela;9.812;-7.209;23
+Zegbao;9.433;-7.272;14
+Zébénin;9.316;-7.321;13
+Zesso;10.160;-6.711;9
+#CI;Goh-Djiboua
+Zérédoukou;5.927;-5.046;38
+Zégo;6.141;-5.192;35
+Zéhiri;6.025;-5.233;34
+Zébizékou;6.349;-5.941;14
+#CI;Lacs District
+Zékrézinssou;7.072;-4.280;80
+#CI;Montagnes
+Zérégbo;7.071;-7.910;123
+Zéalé;6.988;-8.161;65
+Zélé;7.367;-7.584;39
+Zérégouiné;7.565;-7.968;34
+Zéo;7.120;-7.469;32
+Zérolé;7.744;-7.318;21
+Zé;7.387;-7.469;14
+Zétrozon;7.049;-7.170;11
+Zéitouo;6.629;-8.361;10
+#CI;Sassandra-Marahoue
+Zéga;6.501;-6.421;104
+Zépréguhé;6.906;-6.370;70
+Zébra;6.921;-6.529;49
+Zérifla;7.679;-5.990;26
+Zéménéfla;6.641;-5.832;20
+Zézra;7.691;-6.506;18
+Zéménéfla;6.543;-5.789;17
+Zédéguhé;6.520;-6.777;13
+Zégata;6.976;-5.589;13
+Zézayo;6.366;-6.244;13
+Zegata-Gouro;6.792;-6.057;12
+Zéréguhé;6.432;-6.543;11
+Zéhouo;6.600;-5.822;10
+Zetodigba;6.910;-6.566;9
+#CI;Savanes District
+Zémongokaha;9.646;-5.620;47
+Zélésso;10.504;-6.502;31
+Zéguéré;9.845;-6.014;11
+#CI;Vallée du Bandama District
+Zédékan;7.629;-5.569;16
+Zédé-N'Drébo;7.509;-5.508;11
+Zéngouanou;7.779;-5.389;9
+Zèdè-Bossi;7.517;-5.461;9
+#CI;Zanzan District
+Zépo;8.119;-3.211;15
+Zéré;8.012;-3.020;9
+#CN;Chongqing
+Zengjia;29.551;106.298;0
+#CN;Guangdong
+Zengtian;24.017;114.983;0
+Zengguang;23.018;114.872;0
+Zengjiang;23.319;113.860;0
+#CN;Hebei
+Zengcun;38.245;114.737;0
+#CN;Hubei
+Zengji;30.720;112.370;0
+Zengdian;31.126;113.770;0
+Zekou;30.487;112.872;0
+#CN;Hunan
+Zejia;28.853;109.778;0
+#CN;Jiangxi
+Zengtian;27.356;115.839;0
+Zeqin;25.844;116.015;0
+Zequan;29.324;115.847;0
+#CN;Shaanxi
+Zengjiahe;33.121;106.126;0
+#CN;Shandong
+Zetou;37.049;121.888;0
+Zeku;36.940;122.054;0
+#CN;Shanxi
+Zezhang;35.716;111.156;0
+#CN;Sichuan
+Zengjia;32.620;106.101;14
+#CN;Xinjiang
+Zekti;43.537;83.279;0
+#CN;Zhejiang
+Zeguo;28.512;121.361;0
+#CO;Boyacá
+Zetaquira;5.282;-73.169;10
+#CO;Magdalena Department
+San Zenón;9.242;-74.500;65
+#CZ;Central Bohemia
+Zeleneč;50.134;14.661;32
+Žebrák;49.876;13.897;21
+Kamenné Žehrovice;50.127;14.018;16
+Žehušice;49.969;15.407;6
+#CZ;Hradec Králové Region
+Železnice;50.473;15.385;11
+#CZ;Liberec Region
+Železný Brod;50.643;15.254;64
+#CZ;Moravian-Silesian Region
+Ženklava;49.564;18.107;9
+#CZ;Olomouc Region
+Želeč;49.346;17.098;6
+Želatovice;49.444;17.506;6
+#CZ;Plzeň Region
+Železná Ruda;49.137;13.235;16
+#CZ;South Bohemian Region
+Želeč;49.318;14.647;8
+#CZ;South Moravian
+Žebětín;49.207;16.488;56
+Želešice;49.117;16.581;13
+Žeravice;49.023;17.237;10
+Želetice;49.014;17.008;5
+#CZ;Vysocina
+Želetava;49.142;15.673;16
+Želiv;49.530;15.222;12
+#CZ;Zlín
+Želechovice nad Dřevnicí;49.217;17.745;19
+Žeranovice;49.291;17.604;8
+#CZ;Ústí nad Labem Region
+Malé Žernoseky;50.534;14.055;7
+#DE;Baden-Wurttemberg
+Zell;48.692;8.063;80
+Zell im Wiesental;47.706;7.852;62
+Zell unter Aichelberg;48.649;9.571;30
+#DE;Bavaria
+Zellingen;49.897;9.817;64
+Zeil;50.010;10.595;60
+Zeitlarn;49.078;12.112;58
+Zell am Main;49.812;9.870;40
+Zeilarn;48.300;12.843;23
+Zeitlofs;50.262;9.672;22
+Neuhof an der Zenn;49.457;10.645;21
+Zell im Fichtelgebirge;50.135;11.823;19
+Zenting;48.791;13.260;12
+Zell;49.143;12.412;0
+#DE;Brandenburg
+Zehdenick;52.979;13.332;148
+Zeuthen;52.348;13.622;101
+Zechin;52.608;14.453;8
+#DE;Hesse
+Zeppelinheim;50.035;8.613;14
+#DE;Lower Saxony
+Zeven;53.296;9.276;126
+Zetel;53.416;7.968;117
+Zernien;53.068;10.883;17
+#DE;Mecklenburg-Vorpommern
+Seebad Zempin;54.065;13.953;9
+Zemitz;53.978;13.755;9
+Zehna;53.716;12.138;7
+Zerrenthin;53.494;14.090;5
+Zepelin;53.835;12.046;5
+#DE;Rheinland-Pfalz
+Zell;50.029;7.182;44
+Zemmer;49.900;6.700;29
+Zeltingen-Rachtig;49.950;7.017;23
+Zeiskam;49.233;8.247;23
+Zerf;49.600;6.683;17
+Zettingen;50.233;7.200;3
+Zehnhausen bei Wallmerod;50.476;7.924;2
+Zendscheid;50.100;6.600;2
+Zehnhausen bei Rennerod;50.647;8.060;0
+#DE;Saxony
+Zeithain;51.334;13.338;58
+Zettlitz;51.074;12.836;9
+#DE;Saxony-Anhalt
+Zeppernick;52.125;12.022;8
+#DE;Schleswig-Holstein
+Klein Zecher;53.577;10.873;2
+#DE;State of Berlin
+Zehlendorf;52.433;13.250;543
+#DE;Thuringia
+Zeulenroda-Triebes;50.650;11.984;157
+Zeulenroda;50.653;11.984;138
+Zella-Mehlis;50.656;10.660;122
+Zedlitz;50.817;12.033;7
+#ES;Basque Country
+Zeanuri;43.100;-2.750;12
+Zestoa;43.240;-2.258;0
+Zerain;43.012;-2.273;0
+Zegama;42.976;-2.291;0
+#FR;Grand Est
+Zellwiller;48.397;7.497;8
+#FR;Hauts-de-France
+Zegerscappel;50.883;2.400;12
+#GB;England
+South Zeal;50.726;-3.913;9
+Zeals;51.086;-2.312;7
+#GE;Abkhazia
+Zemo-Barghebi;42.567;41.654;12
+Zemo Gulripshi;42.949;41.137;11
+Zemo Eshera;43.075;40.879;11
+Zemo P’shap’i;42.886;41.146;9
+Zemo-Machara;43.011;41.193;7
+#GE;Imereti
+Zeda Sakara;42.144;43.066;21
+#GE;Kvemo Kartli
+Zemo Orozmani;41.298;44.181;6
+#GR;Attica
+Zefyri;38.066;23.717;99
+#GR;Central Greece
+Zéli;38.659;22.875;7
+#GR;Central Macedonia
+Áno Zervochóri;40.656;22.216;7
+#GR;Peloponnese
+Zevgolateió;37.933;22.800;44
+#GR;West Greece
+Zevgarákion;38.537;21.414;8
+#HR;Zadar
+Zemunik Donji;44.107;15.381;16
+#HR;Zagreb
+Žerjavinec;45.867;16.167;5
+#HR;Zagreb County
+Sveti Ivan Zelina;45.960;16.243;26
+Biškupec Zelinski;45.961;16.233;9
+Donja Zelina;45.910;16.230;8
+#HU;Pest County
+Zebegény;47.800;18.911;13
+#ID;East Nusa Tenggara
+Zepe;-8.768;121.093;0
+#IL;Central District
+Zemer;32.365;35.038;71
+Zetan;31.976;34.889;12
+#IL;Jerusalem
+Zekharya;31.709;34.945;14
+#IL;Northern District
+Bet Zera‘;32.689;35.574;9
+#IL;Southern District
+Sde Ẕevi;31.449;34.713;7
+#IR;Fars
+Khāneh Zenyān;29.672;52.148;40
+#IR;Gilan Province
+Zeyābar;37.426;49.246;36
+#IR;Hormozgan
+Zehūkī;27.077;57.064;45
+Zeynabī;26.884;55.959;12
+#IR;Isfahan
+Zefreh;32.904;52.287;18
+#IR;Kerman
+Zeydābād;29.600;55.537;91
+Zehkalūt;27.792;58.588;68
+#IR;Māzandarān
+Zenīvand;36.795;53.321;15
+#IR;Razavi Khorasan
+Zendeh Jān;35.253;58.406;18
+#IR;Sistan and Baluchestan
+Zehak;30.894;61.680;143
+#IT;Calabria
+Bruzzano Zeffirio;38.013;16.083;9
+#IT;Emilia-Romagna
+Zerba;44.666;9.288;1
+#IT;Lazio
+Zepponami;42.525;12.054;17
+#IT;Lombardy
+Bettola-Zeloforomagno;45.431;9.309;138
+Zelo Buon Persico;45.412;9.432;61
+Canova-San Zeno;45.721;9.400;49
+San Zeno Naviglio;45.493;10.218;45
+San Zenone al Lambro;45.327;9.356;32
+Zeccone;45.258;9.201;16
+Zelo Surrigone;45.388;8.985;14
+Zeme;45.197;8.667;10
+Zerbino;45.494;10.166;9
+Zerbolò;45.207;9.014;9
+San Zenone al Po;45.109;9.362;6
+Zerbo;45.110;9.396;4
+San Zenone;45.642;10.147;4
+Zelbio;45.905;9.181;2
+Zenevredo;45.054;9.327;1
+#IT;Sardinia
+Zerfaliu;39.961;8.710;11
+Zeddiani;39.989;8.596;10
+#IT;Tuscany
+Zeri;44.354;9.763;14
+#IT;Veneto
+Zevio;45.372;11.129;120
+San Zeno-San Giuseppe;45.757;11.762;93
+San Zenone degli Ezzelini;45.780;11.837;65
+Zero Branco;45.600;12.164;58
+Zelarino;45.515;12.208;53
+Zermeghedo;45.476;11.374;12
+San Zeno di Montagna;45.637;10.732;12
+Zenson di Piave;45.680;12.489;11
+San Zeno;45.634;10.730;11
+San Zeno;45.319;10.829;10
+Zerman;45.578;12.269;8
+Zeminiana;45.533;12.024;7
+#KZ;Aqmola
+Zerenda;52.906;69.156;0
+#LT;Klaipėda County
+Žemaičių Naumiestis;55.359;21.704;13
+#LV;Dobele Municipality
+Zelmeņi;56.452;23.352;0
+#MA;Casablanca-Settat
+Zemamra;32.623;-8.702;145
+#MA;Fes-Meknes
+Moulay Driss Zerhoun;34.056;-5.521;127
+Zerarda;33.970;-4.380;46
+#MA;Laayoune-Sakia El Hamra
+Gueltat Zemmour;25.143;-12.372;67
+#MA;Marrakesh-Safi
+Zerkten;31.445;-7.392;0
+#MK;Zelenikovo
+Zelenikovo;41.884;21.590;40
+Zelenikovo;41.873;21.603;10
+#MM;Sagaing Region
+Zee Hpyu Kone;25.990;95.697;50
+#MM;Yangon
+Ma Se Zeik;16.532;95.922;50
+Zee Pin Wea;17.084;96.220;17
+#MT;Gozo
+Żebbuġ;36.072;14.237;18
+#MT;Southern
+Żejtun;35.855;14.533;115
+#MT;Western
+Haz-Zebbug;35.872;14.441;111
+#MX;Chiapas
+Zequentic;16.717;-92.827;12
+#MX;Guanajuato
+Loma de Zempoala;20.291;-101.081;18
+Zempoala;20.318;-101.080;7
+#MX;Guerrero
+Zelocotitlán;17.448;-99.108;11
+#MX;Hidalgo
+Zempoala;19.915;-98.669;68
+#MX;México
+San Gabriel Zepayautla;19.013;-99.552;23
+San Francisco Zentlalpan;19.149;-98.786;18
+#MX;Oaxaca
+Santa Ana Zegache;16.838;-96.728;26
+Santa Cruz Zenzontepec;16.534;-97.495;6
+San Jerónimo Zegache;16.851;-96.750;5
+#MX;Puebla
+San Nicolás Zecalacoayan;19.199;-98.488;26
+Acaxtlahuacán de Albino Zertuche;18.017;-98.540;17
+Zempoala;20.087;-97.999;16
+San José Zetina;18.921;-98.274;6
+#MX;Veracruz
+Villa Zempoala;19.444;-96.408;92
+#NL;Drenthe
+Zeyen;53.047;6.546;7
+#NL;Gelderland
+Zelhem;52.007;6.349;58
+Zetten;51.928;5.714;30
+Zeddam;51.903;6.260;23
+Zevenhuizen;52.218;5.978;23
+#NL;Limburg
+Ven-Zelderheide;51.712;6.024;6
+#NL;North Brabant
+Zeelst;51.424;5.416;53
+Zeeland;51.697;5.676;48
+Zesgehuchten;51.417;5.550;35
+Zeilberg;51.455;5.819;18
+Zegge;51.557;4.518;16
+Zevenbergschen Hoek;51.672;4.679;12
+#NL;North Holland
+Kop Zeedijk;52.376;4.900;12
+#NL;Overijssel
+Zenderen;52.324;6.724;10
+Zeldam;52.257;6.629;5
+#NL;South Holland
+Zevenhoven;52.182;4.779;22
+#NL;Utrecht
+Zegveld;52.115;4.836;23
+#PE;Arequipa
+Horacio Zeballos Gamez;-16.492;-71.507;84
+#PE;Puno
+Zepita;-16.497;-69.103;0
+#PK;Punjab
+Kaure Shah Zerin;30.842;73.108;85
+#PL;Greater Poland
+Żerków;52.069;17.563;21
+Żelazków;51.854;18.174;12
+#PL;Lesser Poland
+Kalwaria Zebrzydowska;49.868;19.677;44
+Zembrzyce;49.775;19.601;29
+Zebrzydowice;49.890;19.673;19
+Żegocina;49.814;20.420;15
+Zelków;50.159;19.795;6
+#PL;Lower Silesia
+Żerniki;51.123;16.920;40
+Żerniki Wrocławskie;51.033;17.057;14
+Nowe Żerniki-Kolonie Żernickie;51.135;16.923;8
+#PL;Mazovia
+Żelechów;51.811;21.897;41
+#PL;Opole Voivodeship
+Zębowice;50.763;18.344;15
+#PL;Pomerania
+Żelistrzewo;54.678;18.417;23
+#PL;Silesia
+Zebrzydowice;49.878;18.611;50
+Żernica;50.248;18.615;34
+Zebrzydowice;50.100;18.500;32
+#PL;Łódź Voivodeship
+Zelów;51.465;19.220;80
+Żelechlinek;51.712;20.035;5
+#PS;West Bank
+Givat Zeev;31.861;35.169;118
+#PT;Santarém
+Ferreira do Zêzere;39.694;-8.292;0
+#RO;Arad County
+Zerind;46.617;21.517;14
+#RO;Bacău County
+Zemeş;46.583;26.417;52
+#RO;Caraș-Severin County
+Zervești;45.407;22.292;6
+#RO;Harghita County
+Zetea;46.383;25.367;57
+Zencani;46.927;25.334;10
+#RO;Mehedinți County
+Zegujani;44.809;22.915;7
+#RO;Prahova
+Ariceștii Zeletin;45.222;26.180;10
+#RO;Tulcea County
+Zebil;44.946;28.769;19
+#RS;Vojvodina
+Novi Žednik;45.941;19.671;24
+Stari Žednik;45.949;19.630;19
+#RU;Astrakhan Oblast
+Zenzeli;45.924;47.047;31
+#RU;Irkutsk Oblast
+Tselinnyye Zemli;54.698;100.629;10
+#RU;Khanty-Mansia
+Zelenoborsk;61.471;64.043;23
+#RU;Komi
+Zelenets;61.885;50.749;30
+#RU;Krasnoyarsk Krai
+Zelënyy Bor;53.622;91.615;26
+#RU;Kuzbass
+Zelenogorskiy;55.033;87.000;52
+#RU;Moscow Oblast
+Zelenogradskiy;56.100;37.917;22
+#RU;Murmansk
+Zelenoborskiy;66.845;32.362;72
+#RU;Nizhny Novgorod Oblast
+Zelyony Gorod;56.178;44.074;20
+#RU;Penza Oblast
+Zemetchino;53.497;42.616;119
+#RU;St. Petersburg
+Zelenogorsk;60.200;29.702;150
+#RU;Tambov Oblast
+Posëlok Zelënyy Gay;52.955;40.396;11
+#RU;Voronezh Oblast
+Zemlyansk;51.904;38.733;31
+#SI;Municipality of Ilirska Bistrica
+Dolnji Zemon;45.548;14.266;5
+#SI;Municipality of Kočevje
+Željne;45.659;14.886;6
+#SI;Municipality of Železniki
+Železniki;46.225;14.172;31
+#SI;Municipality of Žetale
+Žetale;46.274;15.827;4
+#SK;Košice Region
+Žehra;48.980;20.792;27
+Zemplínska Teplica;48.647;21.572;18
+Zemplínska Široká;48.693;21.977;10
+Zemplínsky Branč;48.543;21.720;5
+#SK;Nitra Region
+Želiezovce;48.051;18.654;66
+Zemianska Olča;47.808;17.867;23
+Zemné;47.984;17.995;21
+#SK;Trenčín Region
+Zemianske Kostoľany;48.688;18.527;17
+Zemianske Podhradie;48.840;17.833;8
+#SK;Trnava Region
+Zeleneč;48.329;17.595;26
+#TR;Adana
+Zeytinbeli;36.812;35.740;14
+Zeytinli;36.993;35.134;13
+#TR;Adıyaman Province
+Zey;37.787;38.244;45
+Zey;37.808;38.249;45
+#TR;Artvin
+Zeytinlik;41.118;41.856;2
+#TR;Bursa Province
+Zeytinbağı;40.391;28.796;0
+#TR;Gaziantep
+Zeytinli;36.952;37.422;6
+#TR;Hatay
+Zeytinoba;36.716;36.441;5
+#TR;Istanbul
+Zerzavatçı;41.128;29.159;10
+#TR;Manisa
+Zeytinliova;38.991;27.676;28
+#TR;Mersin
+Zeyne;36.445;33.529;14
+#TR;İzmir Province
+Zeytindağ;38.967;27.072;32
+#UA;Chernivtsi
+Zelena;48.364;26.735;20
+Zelenyy Hay;48.225;26.212;19
+Zeleniv;48.355;25.639;8
+#UA;Crimea
+Zelenogorskoye;45.012;34.468;19
+Zernovoye;45.324;34.481;10
+Zernovoye;45.288;33.864;9
+Zelene;45.465;34.733;9
+Zemlyanichnoye;44.974;34.836;7
+Zernovoye;45.630;34.144;6
+Zelyonaya Niva;45.935;33.892;6
+Zelene;44.596;34.009;3
+#UA;Dnipropetrovsk
+Zelenodolsk;47.555;33.659;127
+#UA;Donetsk
+Zemlianky;48.130;37.913;17
+Zelenyi Hai;48.070;36.653;9
+Zelene Pole;47.827;36.623;6
+Zelene;47.945;38.175;6
+#UA;Ivano-Frankivsk
+Zelene;48.047;24.750;8
+#UA;Kherson
+Zelenivka;46.717;32.657;58
+Zelenotropynske;46.272;32.446;5
+Zelenyi Pid;46.678;33.783;0
+#UA;Kirovohrad
+Zelene;48.457;33.421;6
+#UA;Mykolaiv
+Zelenyi Hai;46.942;32.242;11
+Zelenyy Yar;47.687;31.002;9
+Zelenyi Yar;47.014;31.745;8
+Zeleni Koshary;47.881;30.840;7
+Zelenyy Hay;47.239;31.569;6
+#UA;Odesa
+Zelenohirske;47.878;30.098;15
+#UA;Rivne Oblast
+Zelen;51.692;26.206;6
+#UA;Ternopil
+Ustya-Zelene;49.029;24.970;6
+#UA;Zaporizhzhia
+Zelenyi Hai;47.018;34.712;6
+#US;Florida
+Zephyrhills;28.234;-82.181;146
+Zephyrhills West;28.231;-82.206;59
+Zephyrhills South;28.215;-82.189;53
+Zellwood;28.731;-81.601;28
+Zephyrhills North;28.252;-82.166;26
+#US;Georgia
+Zebulon;33.102;-84.343;12
+#US;Illinois
+Zeigler;37.899;-89.052;18
+#US;Iowa
+Zearing;42.161;-93.297;5
+#US;Michigan
+Zeeland;42.813;-86.019;56
+#US;Nevada
+Zephyr Cove;39.002;-119.956;6
+#US;New York
+Zena;42.017;-74.076;10
+#US;North Carolina
+Zebulon;35.824;-78.315;50
+#US;Pennsylvania
+Zelienople;40.795;-80.137;37
+#VE;Mérida
+Zea;8.377;-71.784;87
+
+zeurich;Zürich;CH
+zeneva;Geneva;CH
+zengzou;Zhengzhou;CN
+zetang;Lhoka;CN
+zendzhan;Zanjan;IR
+zenjan;Zanjan;IR
+zena;Genoa;IT
+zerka;Zarqa;JO
+zephyrium;Mersin;TR
+ze xi shi;Jersey City;US
+zenos;Mesa;US

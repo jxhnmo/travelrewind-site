@@ -1,0 +1,1167 @@
+#AF;Kandahar
+Amānzī;30.211;66.048;0
+#AF;Khowst
+Shaykh Amīr Kêlay;33.287;69.913;0
+#AM;Aragatsotn
+Nor Amanos;40.234;44.067;8
+#AM;Armavir
+Amberd;40.242;44.271;16
+Amasia;40.083;43.967;11
+#AM;Lori
+Amrakits;40.994;44.439;5
+#AM;Shirak
+Amasia;40.956;43.784;17
+#AO;Bengo
+Ambriz;-7.846;13.108;116
+#AO;Kwanza Sul
+Amboíva;-11.527;14.737;0
+#AO;Uíge
+Ambiula;-7.445;14.649;0
+#AR;Buenos Aires
+América;-35.498;-62.974;136
+Florentino Ameghino;-34.844;-62.467;91
+#AR;La Rioja
+Aminga;-28.848;-66.930;0
+#AR;Misiones
+Florentino Ameghino;-27.633;-55.084;20
+#AR;Santa Fe
+Los Amores;-28.103;-59.978;10
+#AT;Lower Austria
+Mauer bei Amstetten;48.096;14.801;24
+Amaliendorf;48.833;15.083;7
+#AT;Salzburg
+Am Feuersang;47.367;13.400;9
+#AT;Tyrol
+Amras;47.260;11.429;56
+Ampass;47.263;11.462;19
+Amlach;46.816;12.764;5
+#AT;Upper Austria
+Ampflwang;48.083;13.567;12
+#AU;Australian Capital Territory
+Amaroo;-35.170;149.128;56
+#AU;New South Wales
+Ambarvale;-34.089;150.797;73
+#AU;Queensland
+Amamoor;-26.349;152.679;6
+#AU;Tasmania
+Ambleside;-41.203;146.372;6
+#BE;Flanders
+Sint-Amands;51.056;4.210;77
+#BE;Wallonia
+Amay;50.548;5.310;133
+Amblève;50.354;6.170;52
+Ampsin;50.542;5.278;36
+Amougies;50.744;3.507;11
+Saint-Amand;50.506;4.550;11
+Amberloup;50.031;5.530;9
+Ambresin;50.631;5.031;7
+Villers-Saint-Amand;50.623;3.731;6
+#BO;La Paz Department
+Amarete;-15.237;-68.985;22
+#BR;Amapá
+Amapá;2.045;-50.788;79
+#BR;Amazonas
+Amaturá;-3.375;-68.202;114
+#BR;Bahia
+Ribeira do Amparo;-11.047;-38.433;146
+#BR;Goiás
+Americano do Brasil;-16.255;-49.983;53
+Amaralina;-13.926;-49.297;33
+Amorinópolis;-16.619;-51.094;30
+Nova América;-15.022;-49.896;23
+#BR;Maranhão
+Amapá do Maranhão;-1.676;-46.013;72
+Santo Amaro do Maranhão;-2.504;-43.251;0
+#BR;Minas Gerais
+Senador Amaral;-22.587;-46.177;62
+Bom Jesus do Amparo;-19.704;-43.474;56
+Amparo do Serra;-20.507;-42.803;45
+#BR;Paraná
+São Sebastião da Amoreira;-23.465;-50.761;81
+Amaporã;-23.096;-52.788;48
+Porto Amazonas;-25.545;-49.890;41
+Santa Amélia;-23.266;-50.424;34
+Nova América da Colina;-23.331;-50.718;33
+#BR;Paraíba
+Amparo;-7.568;-37.064;22
+#BR;Rio Grande do Sul
+Ametista do Sul;-27.361;-53.182;76
+Amaral Ferrador;-30.878;-52.258;53
+#BR;Roraima
+Amajari;3.652;-61.371;139
+#BR;Sergipe
+Santo Amaro das Brotas;-10.789;-37.054;111
+Amparo do São Francisco;-10.134;-36.930;22
+#BR;São Paulo
+Santo Amaro;-23.645;-46.704;853
+Américo de Campos;-20.299;-49.732;60
+#CA;Alberta
+Ambleside;53.430;-113.599;62
+#CA;British Columbia
+Ambleside;49.328;-123.144;120
+#CA;Nova Scotia
+Amherst;45.833;-64.199;94
+#CA;Ontario
+Brookhaven-Amesbury;43.701;-79.486;178
+Amherstburg;42.100;-83.100;139
+Amherstview;44.223;-76.645;80
+Amethyst Harbour;48.543;-88.873;32
+Amigo Beach;44.692;-79.393;15
+#CA;Quebec
+Saint-Amable;45.650;-73.299;95
+Amqui;48.464;-67.431;63
+Saint-Ambroise-de-Kildare;46.076;-73.556;41
+Saint-Ambroise;48.554;-71.321;17
+Amherst;46.050;-74.766;16
+#CH;Bern
+Amsoldingen;46.728;7.582;8
+#CH;Saint Gallen
+Amden;47.149;9.142;16
+#CH;Thurgau
+Amriswil;47.547;9.296;114
+#CI;Bas-Sassandra District
+Amaragui;5.813;-6.716;52
+Amoragui;5.402;-6.651;18
+#CI;Comoé District
+Amélékia;6.830;-3.575;112
+Amoriakro;7.099;-3.528;92
+Amian;6.467;-3.640;90
+#CI;Lacs District
+Amoriki;7.088;-4.162;64
+Aman Salékro;7.252;-5.580;46
+Koffi Amoukro;7.468;-3.961;32
+Amoukoukro;7.116;-3.628;28
+Amangouakro;6.867;-3.770;25
+Amonkro;7.085;-5.031;17
+Amankro;7.416;-3.995;11
+Amanikro;7.373;-4.058;9
+Amanakro;6.983;-4.655;8
+Amoikro;6.414;-4.665;8
+Amonkro;6.598;-4.234;6
+Aman-Pokoukro;6.941;-4.771;5
+Kouadio-Amanikro;7.687;-4.353;5
+#CI;Lagunes District
+Amani;5.698;-4.723;70
+Amangbo;6.021;-4.371;56
+Amanikro;6.179;-4.636;23
+Amani-N'Guessankro;6.174;-4.417;15
+#CI;Vallée du Bandama District
+Amanikro;7.580;-5.023;10
+Amianou;7.603;-5.037;7
+Lama Amanikro;7.940;-4.917;7
+#CI;Yamoussoukro
+Amonkro;6.970;-5.428;12
+#CI;Zanzan District
+Amanvi;7.970;-3.139;19
+Amorofikroum;7.601;-3.150;16
+Amodi;8.135;-3.071;13
+Amapo;7.715;-3.722;7
+#CL;Atacama
+Tierra Amarilla;-27.466;-70.263;129
+#CN;Gansu
+Amuquhu;34.811;102.687;126
+#CN;Heilongjiang
+Amu’er Jingtao Shequ;52.861;123.149;108
+#CN;Inner Mongolia
+Amgalang;48.250;118.200;0
+Amu Gulang Baolige;48.359;118.141;0
+#CO;Antioquia
+Amagá;6.040;-75.703;122
+Amalfi;6.910;-75.078;97
+#CO;Tolima Department
+Ambalema;4.784;-74.763;67
+#CV;Tarrafal de São Nicolau
+Amarelo Pintado;16.569;-24.354;6
+#DE;Baden-Wurttemberg
+Amstetten;48.579;9.874;40
+Amtzell;47.700;9.750;35
+#DE;Bavaria
+Dießen am Ammersee;47.951;11.103;100
+Herrsching am Ammersee;47.999;11.177;100
+Ampfing;48.254;12.415;62
+Inning am Ammersee;48.076;11.152;41
+Utting am Ammersee;48.026;11.086;40
+Schondorf am Ammersee;48.053;11.091;39
+Amendingen;48.003;10.179;37
+Amerang;47.991;12.308;36
+Haag an der Amper;48.458;11.828;29
+Ammerndorf;49.423;10.850;21
+Ammerthal;49.441;11.762;20
+Amberg;48.067;10.683;13
+Amerdingen;48.726;10.486;9
+#DE;Brandenburg
+Am Mellensee;52.183;13.400;73
+#DE;Hesse
+Amöneburg;50.796;8.923;54
+#DE;Lower Saxony
+Am Hagenring;52.273;10.542;126
+Amelinghausen;53.124;10.213;39
+#DE;Saxony-Anhalt
+Groß Ammensleben;52.233;11.522;14
+Amesdorf;51.780;11.600;8
+Klein Ammensleben;52.218;11.520;8
+Amsdorf;51.465;11.727;5
+#DE;Thuringia
+Ammerbach;50.905;11.556;5
+#DO;Valverde Province
+Amina;19.548;-70.996;19
+#EC;Loja
+Amarillos;-3.872;-79.693;0
+#EC;Santo Domingo de los Tsáchilas
+Luz de América;-0.406;-79.303;0
+#EC;Tungurahua Province
+Ambatillo;-1.229;-78.658;0
+#EH;
+Amgala;26.287;-11.135;44
+#ES;Aragon
+Ambel;41.795;-1.615;3
+#ES;Asturias
+Amieva;43.244;-5.075;9
+#ES;Basque Country
+Amurrio;43.050;-3.000;103
+Amoroto;43.326;-2.513;4
+Amezketa;43.048;-2.085;0
+#ES;Canary Islands
+Playa de las Américas;28.064;-16.730;30
+#ES;Cantabria
+Ampuero;43.343;-3.417;37
+#ES;Castille and León
+Soto y Amío;42.775;-5.887;10
+Ampudia;41.916;-4.780;7
+Amusco;42.173;-4.470;5
+Amavida;40.574;-5.065;2
+Amusquillo;41.749;-4.301;2
+Ameyugo;42.656;-3.062;1
+Amayuelas de Arriba;42.211;-4.489;0
+#ES;Extremadura
+Santa Amalia;39.011;-6.012;44
+#ES;Galicia
+Amoeiro;42.417;-7.950;24
+Ambía;42.206;-7.737;19
+San Amaro;42.374;-8.073;14
+#ES;Madrid
+Amposta;40.426;-3.622;91
+Ambite;40.332;-3.180;4
+#FI;Pirkanmaa
+Amuri;61.500;23.745;54
+Amuri A;61.501;23.744;31
+Amuri B;61.499;23.746;23
+#FR;Auvergne-Rhône-Alpes
+Ambérieu-en-Bugey;45.959;5.352;133
+Ambert;45.549;3.742;79
+Amplepuis;45.973;4.330;53
+Ampuis;45.489;4.810;23
+Ambronay;46.005;5.363;22
+Amancy;46.073;6.329;19
+Saint-Amant-Tallende;45.669;3.108;18
+Ambierle;46.106;3.893;18
+Ambérieux-en-Dombes;45.999;4.901;15
+Hières-sur-Amby;45.797;5.293;11
+Ambutrix;45.938;5.339;6
+Saint-Amant-Roche-Savine;45.576;3.632;6
+#FR;Bourgogne-Franche-Comté
+Saint-Amour;46.436;5.344;22
+Saint-Amand-en-Puisaye;47.529;3.074;14
+Amance;47.801;6.059;8
+Amagney;47.305;6.151;7
+Amancey;47.038;6.072;6
+Montigny-aux-Amognes;47.028;3.291;5
+#FR;Brittany
+Amanlis;48.006;-1.476;16
+Ambon;47.554;-2.557;13
+#FR;Centre-Val de Loire
+Amilly;47.973;2.772;131
+Amboise;47.412;0.983;127
+Saint-Amand-Montrond;46.723;2.505;120
+Amilly;48.443;1.393;19
+Ambillou;47.451;0.447;14
+Saint-Amand-Longpré;47.683;1.017;11
+Ambrault;46.784;1.959;7
+#FR;Grand Est
+Amnéville;49.257;6.134;102
+Saint-Amarin;47.875;7.029;26
+Ammerschwihr;48.125;7.283;20
+Amanvillers;49.168;6.044;20
+Haute-Amance;47.833;5.550;10
+Ambonnay;49.077;4.173;9
+Saint-Amand-sur-Fion;48.812;4.606;9
+Amagne;49.517;4.504;7
+#FR;Hauts-de-France
+Ambleteuse;50.810;1.609;20
+Amblainville;49.204;2.122;18
+Bruille-Saint-Amand;50.466;3.500;15
+Dreuil-lès-Amiens;49.915;2.229;15
+Lieu-Saint-Amand;50.273;3.346;13
+Sains-en-Amiénois;49.817;2.319;13
+Ambleny;49.381;3.184;12
+Thun-Saint-Amand;50.473;3.451;11
+Neuville-Saint-Amand;49.826;3.334;9
+Amigny-Rouy;49.610;3.304;6
+Ames;50.541;2.415;5
+Acheux-en-Amiénois;50.073;2.532;5
+#FR;New Aquitaine
+Ambarès-et-Lagrave;44.927;-0.491;130
+Ambazac;45.957;1.400;50
+Ambès;45.011;-0.532;31
+Amou;43.593;-0.747;16
+Saint-Amand-sur-Sèvre;46.869;-0.796;13
+Saint-Amant-de-Boixe;45.798;0.134;12
+Amailloux;46.747;-0.316;7
+Saint-Amant-de-Montmoreau;45.400;0.150;7
+Saint-Amand;45.982;2.208;5
+#FR;Normandy
+Amfreville-la-Mi-Voie;49.408;1.139;29
+Saint-Amand;49.043;-0.965;20
+Amfreville;49.250;-0.233;12
+Anneville-Ambourville;49.461;0.886;10
+Amfreville-la-Campagne;49.213;0.932;9
+Amfreville-sur-Iton;49.147;1.151;8
+Amayé-sur-Orne;49.085;-0.439;7
+#FR;Occitanie
+Saint-Ambroix;44.261;4.198;35
+Saint-Amans-Soult;43.477;2.487;18
+Saint-Amans-Valtoret;43.482;2.491;10
+Saint-Amans-des-Cots;44.689;2.659;8
+Ambres;43.732;1.813;8
+#FR;Pays de la Loire
+Ambrières-les-Vallées;48.402;-0.631;28
+Ambillou-Château;47.262;-0.344;9
+#FR;Provence-Alpes-Côte d'Azur
+Ampus;43.607;6.382;8
+#FR;Île-de-France
+Saint-Ambroise;48.862;2.375;308
+Le Mesnil-Amelot;49.018;2.594;8
+Amillis;48.741;3.129;8
+#GB;England
+Amesbury;51.175;-1.781;101
+Amble;55.333;-1.583;60
+Little Amwell;51.783;-0.033;26
+Ambleside;54.433;-2.962;25
+Ambrosden;51.871;-1.121;17
+Great Amwell;51.790;-0.017;11
+Ampleforth;54.200;-1.107;7
+Down Ampney;51.673;-1.857;6
+Ampney Crucis;51.714;-1.905;6
+Amberley;50.907;-0.535;6
+Huttons Ambo;54.103;-0.847;0
+#GB;Wales
+Amlwch;53.410;-4.347;32
+Ambleston;51.896;-4.907;0
+#GE;Racha-Lechkhumi and Kvemo Svaneti
+Ambrolauri;42.523;43.150;20
+#GM;Western
+Amdalai;13.432;-16.723;12
+#GR;Attica
+Ampelákia;37.951;23.528;70
+#GR;Central Greece
+Ámfissa;38.528;22.377;69
+Amárynthos;38.393;23.885;61
+Amfíkleia;38.639;22.592;30
+#GR;Central Macedonia
+Ampeleíes;40.834;22.388;11
+Ammoudhiá;41.143;23.335;10
+Ammoulianí;40.333;23.921;5
+Ampelókipoi;40.653;22.926;0
+#GR;Crete
+Pacheía Ámmos;35.109;25.809;8
+#GR;East Macedonia and Thrace
+Amygdaleónas;40.963;24.360;27
+Amisianá;40.933;24.338;9
+#GR;Epirus
+Ammótopos;39.271;20.943;6
+Amfithéa;39.691;20.865;6
+#GR;Ionian Islands
+Ambelókipoi;37.758;20.872;21
+#GR;Peloponnese
+Amíklai;37.027;22.436;8
+#GR;South Aegean
+Amorgós;36.832;25.898;4
+#GR;Thessaly
+Ampelóna;39.745;22.366;73
+#GR;West Greece
+Amfilochía;38.859;21.166;40
+#GR;West Macedonia
+Amýntaio;40.690;21.680;37
+Ammochóri;40.782;21.485;11
+Ampelókipoi;40.466;21.310;7
+#GT;Izabal Department
+Los Amates;15.256;-89.097;34
+#HN;Atlántida Department
+Piedras Amarillas;15.683;-86.567;10
+#HN;Copán Department
+Río Amarillo;14.967;-89.133;10
+#HN;Valle Department
+Amapala;13.292;-87.654;127
+#HU;Csongrád
+Ambrózfalva;46.350;20.733;5
+#ID;Bali
+Banjar Ambengan;-8.169;115.119;0
+Ambian;-8.200;114.969;0
+#ID;East Java
+Ambuten;-6.888;113.739;0
+Ampelgading;-8.047;112.446;0
+Ampeldentokrajan;-8.308;113.434;0
+Ambat;-6.923;112.888;0
+#ID;East Nusa Tenggara
+Amononi;-9.961;124.484;0
+Amagarapati;-8.335;122.993;0
+#ID;Jambi
+Rantau Ambacang;-1.398;101.919;0
+#ID;Maluku
+Amahusu;-3.725;128.147;0
+#ID;North Sumatra
+Ambarita;2.681;98.831;20
+#ID;Riau
+Parit Aman;2.200;100.813;0
+#ID;South Sulawesi
+Amparita;-3.994;119.812;0
+#ID;West Java
+Amerta;-7.277;107.774;0
+Ampera;-7.323;108.211;0
+#ID;West Nusa Tenggara
+Ampanlolat;-8.720;116.198;0
+Ampu;-8.723;118.005;0
+#IL;Jerusalem
+‘Amminadav;31.751;35.141;9
+#IL;Northern District
+Ben ‘Ammi;33.007;35.126;8
+‘Amir;33.179;35.621;7
+Ami'ad;32.930;35.541;6
+#IN;Andhra Pradesh
+Amarāvati;16.542;80.515;0
+#IN;Assam
+Ambikapur Part-X;24.799;92.792;143
+Ambicapur Pt VIII;24.821;92.775;117
+Amingaon;26.185;91.679;89
+Amguri;26.815;94.526;85
+Ambicapur Pt VI;24.783;92.789;80
+#IN;Bihar
+Amha;26.052;86.691;104
+#IN;Chhattisgarh
+Ambāgarh Chauki;20.776;80.746;99
+#IN;Gujarat
+Ambaliyasan;23.450;72.423;71
+Amboli;21.289;72.951;61
+Amardad;21.697;69.721;59
+#IN;Jharkhand
+Amlabad;23.687;86.377;46
+#IN;Karnataka
+Ambikanagar;15.127;74.657;36
+Amaravati;14.516;75.819;26
+#IN;Lakshadweep
+Amini;11.114;72.719;78
+#IN;Madhya Pradesh
+Amarwāra;22.298;79.169;141
+Amānganj;24.427;80.036;139
+Amkhera;23.213;79.933;90
+Amarkantak;22.675;81.759;84
+Ambara;22.190;78.671;63
+#IN;Maharashtra
+Amgaon;21.372;80.384;110
+Ambivali T. Tungartan;18.898;73.173;65
+Ambepur;18.688;72.986;50
+#IN;Meghalaya
+Ampati;25.462;89.933;0
+#IN;Punjab
+Amloh;30.608;76.232;147
+Amargarh;30.462;76.014;73
+#IN;Tamil Nadu
+Ammāpettai;10.795;79.320;146
+Ammūr;12.975;79.363;125
+Ammavarikuppam;13.178;79.413;108
+Ammāpettai;11.620;77.743;86
+Ammanūr;13.065;79.653;77
+Ammāpattinam;10.015;79.231;67
+Kila Ambur;8.761;77.401;62
+Amathur;9.563;77.859;47
+#IN;Tripura
+Amarpur;23.526;91.659;119
+#IN;Uttar Pradesh
+Ambahta;29.857;77.336;143
+Amethī;26.157;81.805;137
+Amethi;28.017;81.050;122
+Amānpur;27.712;78.738;104
+Amrāla;28.780;77.609;33
+#IQ;Duhok
+Al ‘Amādīyah;37.092;43.488;0
+#IR;Bushehr
+‘Āmerī;28.508;51.100;26
+#IR;East Azerbaijan
+Khān Amīr;37.779;45.992;24
+Amīr Zakarīā;38.203;45.854;7
+#IR;Gilan Province
+Amīr Kīāsar;37.409;50.005;9
+Amīnābād;37.443;49.808;6
+Bāgh-e Amīr Bekandeh;37.444;49.753;5
+#IR;Khuzestan
+Ām Ālṭamīr;31.250;48.555;50
+#IR;Markazi
+Amānābād;34.008;49.915;21
+#IR;Māzandarān
+Amīrābād;36.793;53.349;22
+Amīr Rūd;36.634;51.567;12
+#IR;Qazvin Province
+Amīrābād;35.737;49.994;18
+Amīrābād-e Kohneh;35.869;50.049;7
+#IR;Razavi Khorasan
+Kharābeh Amīn;36.505;59.352;14
+Amīnābād;36.425;59.489;13
+#IR;Semnan
+Amīrīyeh;36.028;54.140;36
+#IR;Tehran
+Amīrābād;35.682;50.795;52
+#IT;Abruzzo
+Cagnano Amiterno;42.457;13.228;3
+#IT;Aosta Valley
+Villair-Amerique;45.748;7.390;18
+Pont Suaz-Ampaillant;45.727;7.319;7
+#IT;Calabria
+Amantea;39.127;16.075;89
+Amaroni;38.794;16.448;17
+Amica;39.601;16.667;14
+Amendolara;39.952;16.583;13
+Amato;38.383;16.133;11
+Amato;38.374;15.961;11
+Amato;38.942;16.462;8
+Amendola;39.343;16.137;7
+San Pietro in Amantea;39.137;16.112;2
+#IT;Campania
+Amalfi;40.635;14.602;49
+Lacco Ameno;40.749;13.887;41
+Amorosi;41.203;14.466;22
+Amodio-Massariola;40.889;14.091;20
+#IT;Emilia-Romagna
+Ambrogio;44.912;11.912;10
+#IT;Friuli Venezia Giulia
+Amaro;46.374;13.094;8
+Ampezzo;46.415;12.796;8
+#IT;Lazio
+Amaseno;41.467;13.335;16
+Amatrice;42.627;13.295;10
+#IT;Liguria
+Ameglia;44.071;9.966;26
+Fiumaretta di Ameglia;44.053;9.989;8
+#IT;Lombardy
+Ambivere;45.720;9.550;19
+Ambria-Spino;45.809;9.681;8
+#IT;Piedmont
+Ameno;45.789;8.440;5
+#IT;The Marches
+Amandola;42.978;13.355;19
+#IT;Trentino-Alto Adige
+Amblar;46.395;11.147;2
+#IT;Tuscany
+Ambra;43.415;11.603;12
+#IT;Umbria
+Amelia;42.552;12.421;55
+#JP;Hyōgo
+Amaji;34.991;134.759;112
+#JP;Kagoshima
+Amagi;27.817;128.900;64
+#JP;Shimane
+Ama;36.093;133.092;23
+#KE;Busia County
+Amagoru;0.632;34.328;42
+#KH;Battambang
+Ampil Pram Daeum;13.260;102.770;128
+#KH;Kampong Chhnang
+Âmleăng;11.800;104.344;35
+#KH;Kandal
+Ampov Prey;11.387;104.880;75
+#KH;Koh Kong
+Srae Ambel;11.122;103.754;0
+#KH;Ŏtâr Méanchey
+Banteay Ampil;14.237;103.129;42
+Ampil;14.047;103.546;12
+#KI;Gilbert Islands
+Ambo Village;1.353;173.043;17
+#KZ;Kostanay
+Amangeldi;50.183;65.190;0
+#LB;North Lebanon
+Amioûn;34.300;35.809;0
+#MA;Beni Mellal-Khenifra
+Sidi Amar;32.950;-5.832;0
+Amersid;32.750;-4.471;0
+#MA;Casablanca-Settat
+Oulad Amrane;32.393;-8.520;20
+#MA;Drâa-Tafilalet
+Amouguer;32.275;-4.935;0
+Amerzgane;31.044;-7.210;0
+#MA;Fes-Meknes
+Oued Amlil;34.200;-4.280;114
+#MA;Souss-Massa
+Amalou;30.192;-8.749;0
+#MG;Analamanga
+Ambohitrandriamanitra;-19.083;47.783;80
+Ambohitseheno;-18.783;47.800;60
+Ambatolaona;-18.933;47.900;50
+#MG;Anosy
+Ambalasoa;-23.117;46.000;40
+Amboasary;-24.333;45.950;0
+#MG;Sava
+Ambodivoara;-14.333;49.983;100
+#MG;Upper Matsiatra
+Ambohimahasoa;-21.117;47.217;123
+#MK;Sveti Nikole
+Amzabegovo;41.812;21.994;6
+#MN;Middle Govĭ
+Amardalay;46.126;106.374;0
+#MR;Hodh Ech Chargi
+Amourj;16.109;-7.214;55
+#MU;Grand Port
+Bois des Amourettes;-20.363;57.731;20
+#MU;Rivière du Rempart
+Amaury;-20.134;57.666;29
+#MX;Baja California
+Ampliación Ejido Lázaro Cárdenas;32.426;-116.988;7
+#MX;Chiapas
+Benemérito de las Américas;16.515;-90.653;73
+Amatenango del Valle;16.527;-92.435;47
+Amatán;17.373;-92.818;39
+El Ámbar (El Ámbar de Echeverría);16.096;-92.833;26
+Cereso 14 (El Amate);16.595;-93.803;22
+Nuevo Amatenango;15.509;-92.110;16
+Amado Nervo;17.231;-92.246;14
+El Ámbar;17.025;-92.834;12
+América Libre;16.615;-92.992;11
+Nueva América;15.922;-92.306;11
+San José el Amate;14.995;-92.437;9
+Amatenango de la Frontera;15.435;-92.115;8
+Amparo Agua Tinta;16.135;-91.491;8
+Amaquil (Patio Amplio);16.921;-92.453;7
+Nueva Independencia (Ampliación Calera);15.207;-92.347;6
+Concepción el Amparo;17.077;-92.623;6
+Amatal;16.637;-92.996;5
+Amador Hernández;16.538;-91.333;5
+Nueva América;15.284;-92.443;5
+Los Amates;15.346;-92.693;5
+#MX;Chihuahua
+Salón de Actos (Ampliación Cuarenta y Siete);28.497;-105.549;7
+#MX;Durango
+Antonio Amaro;24.277;-104.017;35
+Amado Nervo;23.846;-104.186;7
+#MX;Guanajuato
+Amexhe;20.552;-100.585;29
+Caleras de Amexhe;20.562;-100.560;20
+Los Amoles;20.795;-101.628;8
+#MX;Guerrero
+Amatillo;16.820;-99.666;33
+Amuco de la Reforma;18.294;-100.640;27
+Amojileca;17.569;-99.569;10
+Ameyaltepec;17.966;-99.508;10
+Amate Amarillo;17.587;-99.204;9
+Los Amates;17.546;-99.193;7
+San Vicente Amole;17.350;-98.710;6
+Amatepec;16.980;-99.507;6
+El Amatal;16.878;-99.312;6
+Amatlicha;17.827;-98.804;5
+#MX;Hidalgo
+Santa María Amealco;20.237;-99.550;20
+Santa María Amajac;20.229;-98.998;15
+Santa María Amajac;20.324;-98.742;15
+La Amistad;20.008;-99.320;14
+San Ambrosio;20.527;-98.021;10
+La Ameca;21.248;-98.930;9
+Amola de Ocampo;21.071;-98.896;7
+Ámaxac;21.216;-98.478;6
+Colonia Ampliación (Segunda Manzana);20.188;-99.372;5
+#MX;Jalisco
+Amatitán;20.834;-103.730;110
+Amacueca;20.012;-103.600;29
+Los Amiales;20.614;-103.231;7
+El Amarillo;20.631;-103.894;6
+#MX;Michoacán
+Santa Ana Amatlán;19.161;-102.540;42
+La Estancia de Amezcua;20.007;-102.247;14
+#MX;Morelos
+Pedro Amaro;18.596;-99.173;56
+Amacuzac;18.599;-99.369;54
+Amayuca;18.724;-98.798;53
+Amilcingo;18.744;-98.772;35
+Zacualpan de Amilpas;18.784;-98.766;35
+Amacuitlapilco;18.696;-98.812;23
+Amatlán de Quetzalcóatl;18.979;-99.036;10
+Ampliación Nicolás Bravo;18.625;-99.212;8
+Amatlipac (San Agustín Amatlipac);18.984;-98.970;6
+Colonia Ampliación 3 de Mayo;18.744;-99.251;6
+Ampliación las Fuentes;18.875;-99.161;5
+#MX;México
+San Jerónimo Amanalco;19.518;-98.762;65
+Amanalco de Becerra;19.317;-100.017;60
+Granjas Ampliación Santa Rosa;19.593;-98.967;58
+San Miguel Ameyalco;19.306;-99.458;54
+San Lucas Amalinalco;19.270;-98.865;36
+Amatepec;18.682;-100.186;22
+Palos Amarillos (Palos Amarillos Yebuciví);19.539;-99.917;20
+Amanalco de Becerra;19.253;-100.020;13
+Ampliación Tezoyuca;19.583;-98.925;11
+San Nicolás Amealco;19.326;-99.871;11
+Nueva Ameyalco;19.298;-99.505;10
+Dolores Amarillas;19.627;-99.708;8
+Amomolulco;19.286;-99.489;8
+Colonia Ampliación (San Miguel Tláhuac);19.294;-98.963;7
+Ampliación 6 de Junio;19.337;-98.926;7
+Ampliación el Tejocote;19.485;-99.290;7
+Ampliación los Potros (Tres Piedras);19.734;-99.238;6
+Agua Amarga;18.963;-99.752;6
+Palo Amarillo;19.661;-100.225;6
+#MX;Nayarit
+Amatlán de Cañas;20.808;-104.405;32
+Amapa;21.784;-105.254;22
+#MX;Oaxaca
+San Jacinto Amilpas;17.102;-96.762;139
+Santa Cruz Amilpas;17.058;-96.683;101
+San Pedro Amuzgos;16.654;-98.092;49
+San Cristóbal Amatlán;16.318;-96.409;41
+Piedra de Amolar;18.120;-96.451;20
+San Agustín Amatengo;16.510;-96.789;13
+Santiago Amoltepec;16.643;-97.497;13
+San Esteban Amatlán;16.504;-96.550;10
+San Ildefonso Amatlán;16.334;-96.492;9
+San Luis Amatlán;16.389;-96.497;7
+San Miguel Amatitlán;17.892;-98.025;7
+Ampliación Barrio Grande y la Asunción;16.234;-97.295;7
+San Pedro Amatlán;16.327;-96.449;6
+Arroyo Peña Amarilla;17.539;-95.260;6
+Colonia Ampliación Aeropuerto;17.893;-96.516;6
+San Cristóbal Amoltepec;17.285;-97.570;5
+#MX;Puebla
+San Juan Amecac;18.835;-98.659;40
+Amixtlán;20.048;-97.799;25
+Amatitlán de Azueta;18.176;-98.076;16
+Ameluca;20.563;-97.826;11
+San Ambrosio;19.820;-97.447;7
+Amatetel;19.957;-97.305;7
+Amozoquillo Piletas;18.835;-97.397;6
+Amapoloa;20.244;-98.224;5
+#MX;Querétaro
+Amealco de Bonfil;20.187;-100.144;77
+Amazcala;20.700;-100.263;58
+Pinal de Amoles;21.135;-99.627;20
+San Miguel Amazcala;20.751;-100.236;12
+Sabino de San Ambrosio;20.919;-99.970;6
+Nuevo Amanecer;20.186;-100.119;6
+#MX;San Luis Potosí
+Ampliación la Hincada;22.215;-99.236;18
+Amaxac;21.498;-98.898;8
+Amatitla Tamán;21.226;-98.858;8
+Amatitla Santiago;21.220;-98.859;6
+Agua Amarga;21.545;-99.099;5
+#MX;Sinaloa
+Las Américas;25.586;-108.310;8
+El Amole;25.387;-108.439;6
+Cubiri del Amole;25.398;-108.437;5
+#MX;Tabasco
+Huacapa y Amestoy;18.053;-93.198;21
+Amado Gómez;18.148;-93.356;12
+Barrancas y Amate 3ra. Sección;17.971;-92.762;11
+Tierra Amarilla 3ra. Sección;18.066;-92.898;10
+La Guayaba (Alto Amatitán);17.900;-91.818;7
+La Unión 1ra. Sección (Amatillo);18.435;-93.314;7
+Las Coloradas 2da. Sección (Ampliación las Aldeas);18.329;-93.550;7
+Tierras Peleadas (Tierras Amigas);18.146;-93.037;6
+Chicoacán (Ampliación);17.756;-93.453;5
+#MX;Tamaulipas
+Emiliano Zapata (Ampliación San Germán);25.089;-98.054;8
+Ampliación Río Bravo;25.940;-98.127;6
+#MX;Tlaxcala
+Amaxac de Guerrero;19.347;-98.171;91
+San Ambrosio Texantla;19.356;-98.257;9
+#MX;Veracruz
+Las Amapolas;19.152;-96.198;146
+Amatlán de los Reyes;18.847;-96.916;91
+Amatlán;21.334;-97.757;19
+Amatitlán;18.432;-95.733;13
+Hidalgo Amajac;20.905;-97.629;12
+Cuesta Amarilla;18.347;-95.234;12
+Zapoapan de Amapan;18.238;-95.184;10
+Amatiopa;19.110;-96.940;9
+Cerro Amarillo de Arriba;18.424;-95.243;8
+Paso Amapa;18.649;-96.650;7
+Dos Amates;18.492;-95.060;7
+Amatán;17.276;-93.684;6
+El Amate;18.541;-96.382;6
+Amamaloya;18.149;-94.809;6
+Cerro Amarillo de Abajo;18.418;-95.252;6
+Encino Amarillo;18.289;-94.793;6
+#MX;Zacatecas
+El Plateado de Joaquín Amaro;21.936;-103.092;5
+#NG;Bayelsa State
+Amassoma;4.970;6.109;70
+#NG;Enugu State
+Amagunze;6.331;7.652;96
+#NG;Imo State
+Amaigbo;5.730;7.115;0
+#NG;Oyo State
+Ago-Amodu;8.623;3.614;0
+#NG;Plateau State
+Amper;9.355;9.701;122
+#NL;Drenthe
+Nieuw-Amsterdam;52.712;6.856;47
+#NL;Gelderland
+Ammerzoden;51.749;5.221;30
+#NL;Limburg
+Amby;50.862;5.732;65
+Amstenrade;50.939;5.924;17
+America;51.437;5.979;12
+#NL;North Brabant
+Amsteleind;51.767;5.500;8
+#NL;North Holland
+Amsterdam Nieuw-West;52.356;4.806;1517
+Amsterdam-Zuid;52.347;4.877;1444
+Amsterdam-West;52.378;4.866;1438
+Amsterdam-Oost;52.352;4.934;1358
+Amsterdam-Zuidoost;52.307;4.972;879
+Amsterdam-Centrum;52.374;4.899;864
+Ouderkerk aan de Amstel;52.295;4.907;89
+Amstelveldbuurt;52.364;4.898;15
+Nes aan de Amstel;52.260;4.872;10
+#NL;South Holland
+Groot-Ammers;51.923;4.824;33
+Ammerstol;51.928;4.808;16
+#NL;Utrecht
+Amerongen;52.002;5.460;51
+Ameide;51.955;4.963;35
+Amstelhoek;52.231;4.833;10
+#NO;Agder
+Åmli;58.766;8.484;6
+#NO;Telemark
+Åmot;59.633;8.367;6
+Åmot;59.570;7.989;0
+#NZ;Canterbury
+Amberley;-43.156;172.730;28
+#PA;Los Santos Province
+El Espino Amarillo;7.676;-80.436;0
+#PE;Ancash
+Amashca;-9.239;-77.646;7
+#PE;Ayacucho
+Puerto Amargura;-12.407;-73.906;5
+#PE;Cuzco Department
+Amaybamba;-13.287;-73.267;0
+#PE;Huancavelica
+Ambato;-12.750;-74.822;6
+#PE;Huánuco Department
+Ambo;-10.131;-76.205;69
+#PE;Ica
+Tupac Amaru;-13.711;-76.150;112
+#PE;Lima region
+Ambar;-10.733;-77.267;5
+#PE;Loreto
+Puerto América;-4.728;-77.060;7
+#PE;Piura
+Amotape;-4.882;-81.016;0
+#PE;Puno
+Amantaní;-15.657;-69.718;0
+#PG;East Sepik Province
+Ambunti;-4.217;142.818;21
+#PH;Autonomous Region in Muslim Mindanao
+Ampatuan;6.867;124.467;40
+#PH;Cagayan Valley
+Amulung;17.836;121.724;24
+#PH;Calabarzon
+Ambulong;14.088;121.061;91
+#PH;Caraga
+Amaga;8.531;126.070;22
+#PH;Central Luzon
+Amuñgan;15.365;119.958;124
+Amacalan;15.582;120.611;27
+Amucao;15.464;120.686;25
+#PH;Central Visayas
+Amio;9.357;122.941;23
+Amdos;9.882;123.097;22
+#PH;Cordillera
+Ambuclao;16.483;120.750;28
+Amlimay;16.694;120.837;24
+Ampusungan;16.780;120.725;21
+Amganad;16.891;121.071;17
+Ambasing;17.072;120.899;8
+#PH;Ilocos
+Amagbagan;16.091;120.523;24
+#PH;Soccsksargen
+Amas;7.057;124.984;62
+#PH;Western Visayas
+Ag-ambulong;11.368;122.509;23
+Ambulong;11.579;122.499;22
+#PK;Khyber Pakhtunkhwa
+Amirabad;34.187;73.091;30
+#PS;West Bank
+Bayt ‘Amrah;31.450;35.050;21
+Bayt Amīn;32.131;35.021;10
+#PT;Braga
+Amares;41.631;-8.351;0
+#PT;Leiria
+Amor;39.804;-8.860;49
+#PT;Portalegre
+Vale da Amoreira;39.070;-7.698;108
+#PT;Porto
+Ameal;41.167;-8.600;98
+Amarante;41.273;-8.082;68
+Amorim;41.405;-8.750;29
+#PT;Santarém
+Amiães de Baixo;39.443;-8.734;19
+#QA;Baladiyat ar Rayyan
+Farīj al Amīr;25.287;51.471;333
+#RO;Alba County
+Ampoița;46.118;23.450;7
+#RO;Buzău County
+Amaru;44.933;26.583;27
+Amara;45.249;27.292;17
+#RO;Constanța County
+Amzacea;43.950;28.400;26
+#RO;Dolj
+Amărăştii de Jos;43.950;24.167;59
+Amărăştii de Sus;43.983;24.150;39
+Amărăști;44.586;23.728;6
+#RO;Gorj County
+Roşia de Amaradia;45.050;23.750;35
+#RO;Ialomița County
+Amara;44.617;27.317;76
+#RO;Satu Mare County
+Ambud;47.772;22.944;10
+Amați;47.743;22.920;9
+#RO;Vâlcea County
+Amărăşti;44.767;24.150;21
+#RU;Bashkortostan Republic
+Amzya;56.235;54.385;48
+#RU;Jewish Autonomous Oblast
+Amurzet;47.694;131.096;52
+#RU;Kalmykiya Republic
+Tsagan Aman;47.563;46.720;58
+#RU;Karelia
+Ambarnyy;65.898;33.715;9
+#RU;Khabarovsk
+Komsomolsk-on-Amur;50.550;137.010;2759
+#RU;Moscow
+Amin’yevo;55.700;37.467;300
+#RU;Nenets
+Amderma;69.758;61.666;6
+#RU;Sakha
+Amga;60.899;131.982;62
+#RU;Zabaykalskiy (Transbaikal) Kray
+Amazar;53.856;120.872;25
+#SE;Värmland
+Åmotfors;59.762;12.362;13
+#SE;Västra Götaland
+Åmål;59.051;12.705;94
+Ammenäs;58.314;11.827;6
+#SN;Matam
+Amady Ounaré;15.347;-13.016;102
+#SR;Commewijne District
+Nieuw Amsterdam;5.886;-55.089;49
+#ST;São Tomé Island
+Santo Amaro;0.366;6.689;11
+#SY;Hama
+‘Ammūrīn;35.322;36.382;11
+#TD;Sila
+Am Dam;12.767;20.483;77
+#TG;Plateaux
+Amlamé;7.467;0.900;99
+#TH;Amnat Charoen
+Lue Amnat;15.695;104.648;0
+#TH;Bangkok
+Arun Amarin;13.767;100.483;199
+#TH;Sakon Nakhon
+Akat Amnuai;17.596;103.982;0
+#TH;Samut Songkhram
+Amphawa;13.424;99.957;0
+#TJ;Sughd
+Amondara;39.514;67.811;134
+#TN;Kairouan
+Sidi Amor Bou Hajela;35.397;10.048;78
+Dar Haj Ahmed Ben Ameur;35.666;9.967;29
+#TN;Manouba
+Borj el Amri;36.713;9.882;65
+#TN;Monastir Governorate
+Sidi Ameur;35.750;10.700;85
+Amiret Hajjaj;35.501;10.820;81
+Amiret Touazra;35.486;10.763;63
+Amiret El Fhoul;35.444;10.828;53
+#TN;Sidi Bouzid Governorate
+El Amra;35.148;9.281;34
+#TR;Bartın
+Amasra;41.746;32.386;62
+#TR;Diyarbakır Province
+Ambar;37.853;40.528;51
+#UA;Crimea
+Amurskoye;45.278;34.128;27
+#UA;Odesa
+Ambariv;47.390;30.719;5
+#UG;Eastern Region
+Amuria;2.004;33.651;0
+#UG;Northern Region
+Amudat;1.950;34.950;150
+Amolatar;1.616;32.840;0
+Amuru;2.814;31.939;0
+#US;Arkansas
+Amity;34.265;-93.461;7
+#US;California
+Amesti;36.964;-121.779;35
+#US;Idaho
+Ammon;43.470;-111.967;150
+American Falls;42.786;-112.854;43
+#US;Illinois
+Amboy;41.714;-89.329;24
+#US;Iowa
+Middle Amana;41.796;-91.900;6
+#US;Kansas
+Americus;38.507;-96.262;9
+#US;Louisiana
+Amite;30.727;-90.509;46
+Amelia;29.666;-91.102;25
+Ama;29.952;-90.296;13
+#US;Massachusetts
+North Amherst;42.410;-72.531;68
+South Amherst;42.340;-72.505;50
+#US;Minnesota
+Norwood Young America;44.774;-93.922;37
+Amboy;43.888;-94.157;5
+#US;Mississippi
+Amory;33.984;-88.488;71
+#US;New Hampshire
+Amherst;42.861;-71.625;6
+#US;New Jersey
+South Amboy;40.478;-74.291;88
+#US;New Mexico
+Ojo Amarillo;36.693;-108.369;7
+Tierra Amarilla;36.700;-106.550;4
+#US;New York
+Amityville;40.679;-73.417;95
+Amagansett;40.974;-72.144;12
+Amenia;41.849;-73.557;10
+#US;North Dakota
+Amidon;46.482;-103.322;0
+#US;Ohio
+Amherst;41.398;-82.222;121
+Amelia;39.028;-84.218;49
+Amberley;39.205;-84.428;36
+South Amherst;41.356;-82.254;17
+Amanda;39.650;-82.744;7
+Amsterdam;39.958;-82.378;5
+#US;Oregon
+Amity;45.116;-123.207;16
+#US;Pennsylvania
+Ambridge;40.589;-80.225;69
+Ambler;40.155;-75.222;65
+Amity Gardens;40.274;-75.735;34
+#US;Texas
+Ames;31.521;-97.779;12
+Ames;30.054;-94.744;11
+Amherst;34.010;-102.415;7
+#US;Utah
+Amalga;41.861;-111.896;5
+#US;Virginia
+Amherst;37.585;-79.051;22
+Amelia Court House;37.343;-77.981;11
+#US;Washington
+Amboy;45.910;-122.446;16
+Ames Lake;47.633;-121.966;15
+#US;Wisconsin
+Amery;45.307;-92.362;28
+Amherst;44.451;-89.285;10
+#UZ;Tashkent Region
+Amir Timur;41.019;68.941;0
+#YE;Ma’rib
+Al ‘Amūd;14.721;45.207;0
+#YE;Muhafazat Hadramaout
+‘Amd;15.300;47.983;0
+#ZA;Mpumalanga
+Amersfoort;-27.009;29.866;148
+#ZA;North West
+Amalia;-27.248;25.046;66
+
+amart alsharqt;Sharjah;AE
+ampou ntampi;Abu Dhabi;AE
+amberes;Antwerp;BE
+amberis;Antwerp;BE
+amversa;Antwerp;BE
+amtavarpa;Antwerp;BE
+amerikana;Americana;BR
+amrykna sayw paywlw;Americana;BR
+amiltan;Hamilton;CA
+ampitzan;Abidjan;CI
+amoy;Xiamen;CN
+amborg;Hamburg;DE
+ambourgo;Hamburg;DE
+amburgo;Hamburg;DE
+amburgu;Hamburg;DE
+amburg;Hamburg;DE
+ambata;Ambato;EC
+ampatu llaqta;Ambato;EC
+ambatw;Ambato;EC
+amabere;Tampere;FI
+amboina;Ambon;ID
+amboyna;Ambon;ID
+ambun;Ambon;ID
+ambn;Ambon;ID
+ambwn;Ambon;ID
+amricar;Amritsar;IN
+amritszar;Amritsar;IN
+amrytsar;Amritsar;IN
+ambrsr;Amritsar;IN
+amirtacaras;Amritsar;IN
+amlichaleu;Amritsar;IN
+amritasara;Amritsar;IN
+amrtasara;Amritsar;IN
+amrtsr;Amritsar;IN
+amuritosaru;Amritsar;IN
+amaravati;Amravati;IN
+amarnath;Ambarnath;IN
+amarnatkh;Ambarnath;IN
+amadavad;Ahmedabad;IN
+amdavada;Ahmedabad;IN
+amedabato;Ahmedabad;IN
+amedebatum;Ahmedabad;IN
+amadabada;Ahmedabad;IN
+amadabadeu;Ahmedabad;IN
+amadaraada;Ahmedabad;IN
+amara;Al ‘Amārah;IQ
+amare;Al ‘Amārah;IQ
+amul;Āmol;IR
+ampantan;Abadan;IR
+aman;Amman;JO
+ammon;Amman;JO
+am man;Amman;JO
+amajapuja;Amarapura;MM
+amayabuya;Amarapura;MM
+amalapula;Amarapura;MM
+amrapwra;Amarapura;MM
+amwahya;Umuahia;NG
+amwhya;Umuahia;NG
+ampouza;Abuja;NG
+amestelledamme;Amsterdam;NL
+amesterda;Amsterdam;NL
+amistardam;Amsterdam;NL
+amseutereudam;Amsterdam;NL
+amstadem;Amsterdam;NL
+amstardam;Amsterdam;NL
+amstedam;Amsterdam;NL
+amstehrdam;Amsterdam;NL
+amsteladamum;Amsterdam;NL
+amstelodamum;Amsterdam;NL
+amstelodhamon;Amsterdam;NL
+amsterda;Amsterdam;NL
+amsterntam;Amsterdam;NL
+amsterodam;Amsterdam;NL
+amstyerdam;Amsterdam;NL
+amsut erudam;Amsterdam;NL
+amszterdam;Amsterdam;NL
+amusitedan;Amsterdam;NL
+amusuterudamu;Amsterdam;NL
+amasataradama;Amsterdam;NL
+amastaradama;Amsterdam;NL
+amastararyama;Amsterdam;NL
+amseuteleudam;Amsterdam;NL
+amstartam;Amsterdam;NL
+amstrdam;Amsterdam;NL
+amws;Imus;PH
+amsk;Omsk;RU
+am drman;Omdurman;SD
+ama daramana;Omdurman;SD
+amphoe phra nakhon;Bangkok;TH
+amphoe muang chon buri;Chon Buri;TH
+amed;Diyarbakır;TR
+amida;Diyarbakır;TR
+amisos;Samsun;TR
+amisus;Samsun;TR
+ambya;Mbeya;TZ
+amkareja;Anchorage;US

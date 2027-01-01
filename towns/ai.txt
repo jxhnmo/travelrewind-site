@@ -1,0 +1,548 @@
+#AD;Sant Julià de Loria
+Aixirivall;42.462;1.502;10
+#AS;Western District
+Malaeloa/Aitulagi;-14.339;-170.768;6
+#AT;Styria
+Aibl;46.681;15.226;4
+Aigen im Ennstal;47.521;14.142;4
+Sankt Anna am Aigen;46.831;15.971;0
+Aich;47.423;13.821;0
+#AT;Tyrol
+Ainet;46.866;12.690;8
+#AT;Upper Austria
+Aigen im Mühlkreis;48.646;13.971;19
+Wartberg ob der Aist;48.348;14.508;13
+Aistersheim;48.187;13.742;5
+Aichkirchen;48.109;13.792;2
+#AU;Australian Capital Territory
+Ainslie;-35.263;149.144;51
+#AU;New South Wales
+Airds;-34.086;150.833;30
+#AU;Queensland
+Aitkenvale;-19.301;146.771;49
+Airlie Beach;-20.268;148.715;13
+#AU;Victoria
+Aintree;-37.723;144.668;80
+Airport West;-37.725;144.881;75
+Aireys Inlet;-38.464;144.104;8
+Melbourne Airport;-37.674;144.852;7
+#BD;Dhaka Division
+Aich Noadda Shahibag;23.850;90.267;134
+#BE;Wallonia
+Aiseau;50.412;4.587;109
+Houdeng-Aimeries;50.481;4.145;75
+Aische-en-Refail;50.600;4.838;12
+Aisemont;50.405;4.652;6
+Arc-Ainières;50.702;3.554;6
+#BO;Cochabamba
+Aiquile;-18.204;-65.181;82
+#BR;Bahia
+Aiquara;-14.129;-39.888;44
+#BR;Ceará
+Aiuaba;-6.574;-40.124;141
+#BR;Minas Gerais
+Serra dos Aimorés;-17.782;-40.248;69
+Aiuruoca;-21.976;-44.603;62
+#BR;Pernambuco
+Buenos Aires;-7.723;-35.326;0
+#CA;Newfoundland and Labrador
+Airport Heights;47.600;-52.748;50
+#CA;Quebec
+Saint-Aimé-du-Lac-des-Îles;46.406;-75.511;8
+Lac-des-Aigles;47.990;-68.678;6
+#CH;Geneva
+Aire-la-Ville;46.191;6.043;11
+#CH;Ticino
+Airolo;46.529;8.612;16
+#CH;Vaud
+Aigle;46.318;6.965;101
+#CN;Anhui
+Aimin;30.647;118.617;0
+#CN;Chongqing
+Aikou;28.329;108.803;150
+#CN;Guangdong
+Aipi;23.228;114.638;0
+Aizi;24.618;113.989;0
+#CN;Heilongjiang
+Aiguo;47.766;126.403;0
+Aimin;47.588;126.680;0
+Ainong;47.375;125.717;0
+Aimin;44.588;129.580;0
+#CN;Hubei
+Aijia;30.624;111.346;0
+#CN;Hunan
+Aizhai;28.326;109.595;0
+#CN;Inner Mongolia
+Ailibugai;38.867;101.567;0
+#CN;Jiangxi
+Aicheng;29.088;115.762;0
+Aimin;29.441;115.542;0
+#CN;Xinjiang
+Katang Ailieke;38.153;85.518;80
+Jiawa Airikecun;38.168;85.510;42
+Aiximan;39.277;76.515;0
+#CN;Yunnan
+Aihua;24.417;100.100;0
+Aitianba;28.154;104.182;0
+#CO;Cauca Department
+Buenos Aires;3.014;-76.646;21
+#CO;Huila Department
+Aipe;3.222;-75.237;80
+#CR;Puntarenas Province
+Buenos Aires;9.173;-83.333;117
+#CY;Ammochostos
+Aigialoúsa;35.535;34.189;18
+#DE;Baden-Wurttemberg
+Aidlingen;48.678;8.895;93
+Aichhalden;48.267;8.402;42
+Zell unter Aichelberg;48.649;9.571;30
+Aichstetten;47.893;10.078;28
+Aitrach;47.933;10.083;26
+Aichelberg;48.636;9.564;12
+Aitern;47.800;7.900;6
+#DE;Bavaria
+Höchstadt an der Aisch;49.706;10.813;139
+Neustadt an der Aisch;49.580;10.611;124
+Ainring;47.813;12.940;100
+Aindling;48.514;10.953;45
+Aiterhofen;48.847;12.620;35
+Aidenbach;48.570;13.090;30
+Aitrang;47.817;10.533;20
+Aidhausen;50.150;10.433;19
+Aiglsbach;48.692;11.708;17
+Aislingen;48.506;10.458;15
+Aichen;48.229;10.539;12
+Aicha vorm Wald;48.676;13.295;0
+#DE;Rheinland-Pfalz
+Ailertchen;50.599;7.942;7
+#DJ;Tadjourah
+Airolaf;11.770;42.652;10
+#DZ;Aïn Defla
+Aïn Lechiakh;36.158;2.405;137
+#DZ;Medea
+’Aïn Boucif;35.891;3.159;120
+#DZ;Saida
+’Aïn el Hadjar;34.758;0.145;130
+#DZ;Timimoun
+Oulad Aïssa;29.418;-0.088;14
+#DZ;Tizi Ouzou
+Ait Yahia;36.589;4.335;0
+#EC;Imbabura
+La Merced de Buenos Aires;0.618;-78.317;0
+#ES;Aragon
+Aínsa;42.415;0.140;15
+Ainzón;41.816;-1.520;12
+#ES;Basque Country
+Aizarnazabal;43.256;-2.236;6
+Aia;43.237;-2.148;0
+#ES;Castille and León
+Villarino de los Aires;41.271;-6.468;11
+Pedrosillo de los Aires;40.715;-5.705;4
+#ES;Catalonia
+Aiguafreda;41.768;2.251;23
+Aitona;41.483;0.467;23
+Aiguamúrcia;41.333;1.367;7
+Aiguaviva;41.938;2.762;6
+#ES;Navarre
+Áibar;42.592;-1.360;9
+#ES;Valencia
+Aielo de Malferit;38.883;-0.583;43
+Aigües;38.500;-0.350;10
+#FR;Auvergne-Rhône-Alpes
+Aime;45.556;6.650;35
+Aigueblanche;45.505;6.502;29
+Aigueperse;46.023;3.202;26
+Aiton;45.561;6.260;13
+Ainay-le-Château;46.711;2.692;12
+Chaudes-Aigues;44.855;3.004;10
+Aiguebelle;45.544;6.304;10
+#FR;Bourgogne-Franche-Comté
+Aillevillers-et-Lyaumont;47.920;6.338;17
+Aillant-sur-Tholon;47.874;3.350;15
+Aiserey;47.172;5.163;12
+#FR;Brittany
+Saint-Aignan;48.182;-3.014;7
+#FR;Centre-Val de Loire
+Saint-Aignan;47.269;1.376;38
+Aigurande;46.434;1.830;17
+Saint-Aignan-le-Jaillard;47.743;2.437;6
+#FR;Grand Est
+Aix-en-Othe;48.224;3.734;22
+Aiglemont;49.780;4.765;17
+Remilly-Aillicourt;49.652;4.994;8
+Aingeray;48.739;6.002;6
+#FR;Hauts-de-France
+Aire-sur-la-Lys;50.639;2.399;104
+Aix-Noulette;50.426;2.706;37
+Ailly-sur-Somme;49.929;2.196;34
+Ailly-sur-Noye;49.757;2.364;27
+Vailly-sur-Aisne;49.408;3.516;21
+Airaines;49.968;1.943;21
+Vic-sur-Aisne;49.406;3.112;18
+Billy-sur-Aisne;49.356;3.384;12
+Berneuil-sur-Aisne;49.415;3.009;10
+Aix-en-Pévèle;50.490;3.295;10
+Ailly-le-Haut-Clocher;50.079;1.994;9
+Airion;49.425;2.417;7
+Aigneville;50.035;1.621;7
+Missy-sur-Aisne;49.387;3.436;7
+Ligny-lès-Aire;50.557;2.349;5
+Neufchâtel-sur-Aisne;49.431;4.034;5
+#FR;New Aquitaine
+Aire-sur-l'Adour;43.703;-0.263;62
+Aixe-sur-Vienne;45.797;1.136;57
+Aiffres;46.289;-0.415;48
+Aiguillon;44.299;0.339;46
+Airvault;46.827;-0.138;32
+Saint-Aigulin;45.157;-0.009;21
+Saint-Priest-sous-Aixe;45.817;1.100;15
+Carsac-Aillac;44.840;1.275;15
+Aigre;45.892;0.008;12
+Aillas;44.474;-0.075;7
+Ainhoa;43.307;-1.499;7
+Aïcirits-Camou-Suhast;43.337;-1.024;6
+Taizé-Aizie;46.063;0.240;6
+#FR;Normandy
+Airan;49.101;-0.152;7
+#FR;Occitanie
+Aigues-Mortes;43.567;4.191;65
+Aimargues;43.685;4.208;42
+Aiguefonde;43.494;2.317;28
+Aigues-Vives;43.740;4.180;25
+Aignan;43.698;0.083;9
+Aigrefeuille;43.568;1.589;6
+Les Aires;43.582;3.104;6
+Aigues-Vives;42.997;1.876;5
+#FR;Pays de la Loire
+Aizenay;46.740;-1.609;65
+Aigrefeuille-sur-Maine;47.080;-1.404;24
+Aigné;48.067;0.119;14
+Saint-Aignan-sur-Roë;47.840;-1.137;10
+#FR;Provence-Alpes-Côte d'Azur
+Aix-en-Provence;43.528;5.450;1468
+Camaret-sur-Aigues;44.164;4.873;38
+#FR;Île-de-France
+Aigremont;48.904;2.019;9
+Aincourt;49.072;1.773;9
+#GB;England
+Aigburth;53.365;-2.918;56
+Airmyn;53.721;-0.900;8
+Ailsworth;52.576;-0.350;0
+#GB;Scotland
+Airth;56.070;-3.772;18
+#GR;Attica
+Aiánteio;37.921;23.459;49
+#GR;Central Greece
+Loutrá Aidhipsoú;38.857;23.047;26
+Aidipsós;38.879;23.047;12
+#GR;Central Macedonia
+Aigínio;40.501;22.540;43
+#GR;Thessaly
+Aigáni;39.953;22.612;10
+#GR;West Greece
+Aitolikó;38.437;21.354;62
+Aíyira;38.148;22.354;23
+#GR;West Macedonia
+Aianí;40.164;21.819;28
+#HN;Copán Department
+Buenos Aires;15.033;-88.967;11
+#HN;Cortés Department
+Buenos Aires;15.483;-88.183;10
+#HN;Yoro Department
+Buenos Aires;15.467;-86.400;10
+#ID;East Nusa Tenggara
+Aimere;-8.843;120.858;0
+Aipetu;-8.795;121.977;0
+Aibura;-8.667;122.332;0
+Aimadamodo;-10.582;121.806;0
+Airnona;-10.181;123.585;0
+Airmata;-10.166;123.578;0
+Airsagu;-10.200;123.580;0
+#ID;Maluku
+Airbuaya;-3.103;126.421;0
+#ID;Riau
+Air Molek;-0.370;102.292;0
+#ID;Southwest Papua
+Aitinyo;-1.312;132.345;0
+Aifat;-1.166;132.501;0
+Aimas;-0.957;131.335;0
+#ID;West Nusa Tenggara
+Aikmel;-8.568;116.531;0
+Airsuning;-8.651;116.855;0
+#ID;West Sumatra
+Air Bangis;0.202;99.380;0
+#IN;Jammu and Kashmir
+Aish Maqām;33.865;75.284;65
+#IN;Tamil Nadu
+Airāvadanallūr;9.906;78.155;74
+#IN;Uttar Pradesh
+Air Khās;25.932;79.515;38
+#IR;Tehran
+Ā’īneh Varzān;35.662;52.207;12
+#IT;Abruzzo
+Aielli Stazione;42.064;13.585;7
+Aielli;42.081;13.591;6
+#IT;Calabria
+Aiello Calabro;39.118;16.165;7
+Aieta;39.928;15.823;7
+#IT;Campania
+Airola;41.059;14.559;73
+Aiello del Sabato;40.888;14.821;19
+Ailano;41.390;14.205;8
+#IT;Friuli Venezia Giulia
+Aiello del Friuli;45.873;13.360;22
+#IT;Liguria
+Airole;43.871;7.554;4
+#IT;Lombardy
+Buenos Aires - Venezia;45.476;9.215;623
+Airuno;45.754;9.428;28
+Aicurzio;45.640;9.415;21
+#IT;Piedmont
+Airali;44.817;7.252;56
+Airasca;44.917;7.483;36
+Aisone;44.314;7.220;2
+Ailoche;45.698;8.221;1
+#IT;Sardinia
+Aidomaggiore;40.171;8.857;5
+#IT;Sicily
+Aidone;37.415;14.445;49
+#JP;Hokkaido
+Aibetsu;43.907;142.577;30
+#LB;Baalbek-Hermel Governorate
+Aïnâta;34.187;36.081;30
+#LB;Nabatieh
+Ain Ebel;33.110;35.403;20
+#LV;Aizkraukle Municipality
+Aizkraukle;56.605;25.255;67
+#LV;Limbaži Municipality
+Ainaži;57.863;24.359;13
+#LV;South Kurzeme Municipality
+Aizpute;56.721;21.602;81
+#MA;Beni Mellal-Khenifra
+Aït Ouaoumana;32.710;-5.806;60
+#MA;Casablanca-Settat
+Aïn Harrouda;33.637;-7.450;682
+#MA;Fes-Meknes
+Aïn Cheggag;33.893;-5.037;111
+Ain Aicha;34.461;-4.690;78
+Aïn Leuh;33.290;-5.339;54
+Ain Karma;34.007;-5.616;54
+Aïn Jemaa;34.026;-5.794;27
+#MA;Marrakesh-Safi
+Aït Lous;31.108;-9.344;32
+Ait Khallouf;31.262;-9.273;21
+#MA;Oriental
+Ain Erreggada;34.933;-2.230;29
+#MA;Tanger-Tetouan-Al Hoceima
+Ain Dourij;34.614;-5.287;37
+#MH;Ailinglaplap Atoll
+Airuk;7.277;168.820;0
+#MH;Ailuk Atoll
+Ailuk;10.220;169.980;5
+#MM;Yangon
+Gway Tauk Aing;17.294;96.191;48
+Kywe Lu Aing;16.635;96.124;19
+#MX;Baja California
+Buenos Aires;32.423;-116.941;18
+#MX;Chiapas
+Buenos Aires;14.890;-92.482;43
+Buenos Aires;15.586;-92.499;6
+#MX;Guerrero
+Colonia Buenos Aires;17.156;-100.414;6
+#MX;Hidalgo
+Buenos Aires;20.021;-98.292;8
+#MX;Jalisco
+Concepción de Buenos Aires;19.978;-103.261;47
+Buenos Aires;20.581;-104.031;6
+Buenos Aires;20.384;-102.176;6
+#MX;Michoacán
+Buenos Aires;18.024;-102.286;99
+Buenos Aires;19.075;-102.181;13
+#MX;México
+Tenango del Aire;19.158;-98.857;59
+San Sebastián Buenos Aires;19.727;-99.604;29
+Buenos Aires;19.618;-99.668;15
+Venta del Aire;19.836;-100.047;6
+Los Ailes;19.645;-99.283;5
+#MX;Oaxaca
+Cerro del Aire;16.110;-97.204;15
+Buenos Aires;17.951;-96.848;10
+Buenos Aires;18.258;-96.615;7
+Buenos Aires el Apompo;18.143;-96.288;6
+#MX;Puebla
+San Nicolas Buenos Aires;19.165;-97.551;32
+Buenos Aires;20.153;-97.748;17
+Caporalco Buenos Aires;18.519;-97.153;9
+Aire Libre;19.878;-97.395;6
+#MX;Veracruz
+Buenos Aires;18.465;-95.249;20
+Buenos Aires (San Isidro);20.840;-97.601;10
+Aire Libre;20.816;-97.317;7
+Buenos Aires;20.958;-97.500;7
+Buenos Aires;18.942;-96.767;5
+#NG;Lagos
+Aiyetoro;6.459;3.342;54
+#NI;Rivas Department
+Buenos Aires;11.469;-85.817;17
+#NZ;Canterbury
+Aidanfield;-43.567;172.569;42
+#PA;Guna Yala
+Ailigandí;9.228;-78.028;17
+#PA;Ngöbe-Buglé Comarca
+Buenos Aires;8.415;-81.480;4
+#PA;Panamá Oeste Province
+Buenos Aires;8.631;-79.948;5
+#PE;Ancash
+Aija;-9.781;-77.610;8
+Buenos Aires;-9.124;-78.498;0
+#PE;La Libertad
+Buenos Aires;-8.139;-79.040;0
+#PE;Piura
+Buenos Aires;-5.267;-79.968;79
+#PE;San Martín Department
+Buenos Aires;-6.794;-76.327;8
+Buenos Aires;-5.923;-77.079;6
+#PG;Sandaun Province
+Aitape;-3.137;142.349;55
+#PR;Aibonito
+Aibonito;18.140;-66.266;89
+#RO;Alba County
+Aiudul de Sus;46.317;23.691;23
+Poiana Aiudului;46.365;23.606;5
+#RO;Cluj County
+Aiton;46.683;23.733;13
+#RO;Covasna County
+Aita Mare;45.967;25.550;18
+Aita Seacă;46.039;25.695;9
+Aita Medie;45.976;25.612;9
+#SA;Riyadh Region
+Ain AlBaraha;24.758;43.774;15
+#TH;Narathiwat
+Cho-airong;6.226;101.811;0
+#TL;Aileu
+Aissirimou;-8.726;125.571;22
+#TL;Ainaro
+Ainaro;-8.992;125.508;120
+#TN;Jendouba Governorate
+Aïne Draham;36.779;8.687;97
+#TN;Kairouan
+Hajeb el Aïoun;35.396;9.544;106
+Ain Jaloulah;35.800;9.805;18
+Ailet Jridani;35.101;10.034;17
+#UA;Crimea
+Aikavan;45.010;34.152;7
+#UA;Luhansk
+Aidar-Mykolaivka;48.975;38.969;11
+#US;California
+Del Aire;33.916;-118.370;100
+#US;Colorado
+Air Force Academy;38.994;-104.864;67
+#US;Florida
+Palm Aire;26.206;-80.192;17
+#US;Georgia
+Mount Airy;34.519;-83.501;13
+Ailey;32.187;-82.566;6
+#US;Hawaii
+Airport;21.340;-157.928;289
+‘Aiea;21.382;-157.934;93
+‘Aiea Heights;21.391;-157.921;55
+Lower Aiea;21.379;-157.932;49
+Aina Haina-Hawaii Loa Ridge;21.291;-157.756;36
+Aina Haina;21.282;-157.752;36
+Ainaloa;19.527;-154.993;30
+Waialae Nui Ridge-Ainakoa;21.281;-157.780;28
+Wheeler Army Airfield;21.475;-158.034;24
+#US;Iowa
+Ainsworth;41.289;-91.552;6
+#US;Maryland
+Mount Airy;39.376;-77.155;94
+#US;Minnesota
+Aitkin;46.533;-93.710;21
+#US;Missouri
+Airport Drive;37.143;-94.511;8
+#US;Nebraska
+Ainsworth;42.550;-99.863;16
+#US;New York
+Airmont;41.101;-74.116;89
+Big Flats Airport;42.169;-76.890;76
+#US;North Carolina
+Mount Airy;36.499;-80.607;104
+#US;Pennsylvania
+East Mount Airy;40.065;-75.188;185
+West Mount Airy;40.053;-75.198;126
+Airville;39.832;-76.406;31
+#US;Washington
+Airway Heights;47.645;-117.593;66
+Desert Aire;46.679;-119.917;16
+#UY;Maldonado
+Aiguá;-34.205;-54.757;25
+#VN;Quang Tri
+Ái Tử;16.769;107.165;0
+#ZA;Limpopo
+Louis Trichardt Airforce Base;-23.153;29.704;13
+
+ainas;Al Ain City;AE
+ai yin;Al Ain City;AE
+aidileda;Adelaide;AU
+ai er a er tuo;El Alto;BO
+ai de meng dun;Edmonton;CA
+aidamatana;Edmonton;CA
+ai hun;Heihe;CN
+aigun;Heihe;CN
+aihui;Heihe;CN
+ai mu si bi te er qu;Eimsbüttel;DE
+ai sen;Essen;DE
+aisana;Essen;DE
+ai er fu te;Erfurt;DE
+airapharata;Erfurt;DE
+aix la chapelle;Aachen;DE
+ai er qie;Elche;ES
+ai si bo;Espoo;FI
+ai ding bao;Edinburgh;GB
+aifa;Haifa;IL
+ai luo de;Erode;IN
+ai lu lu;Eluru;IN
+aimand;Anand;IN
+ai jal;Aizawl;IN
+aidzhal;Aizawl;IN
+aijal;Aizawl;IN
+aizal;Aizawl;IN
+aizavlis;Aizawl;IN
+aizol;Aizawl;IN
+aizwal;Aizawl;IN
+ai zao er;Aizawl;IN
+aijaul;Aizawl;IN
+aijavla;Aizawl;IN
+aijhavala;Aizawl;IN
+aijhola;Aizawl;IN
+aijola;Aizawl;IN
+aizauru;Aizawl;IN
+ai ha mai da ba de;Ahmedabad;IN
+ai ha mai de bao;Ahmedabad;IN
+ai er bi lei sheng;Erbil;IQ
+aichi;Okazaki;JP
+aikhara;Aihara;JP
+ai er duo lei te;Eldoret;KE
+ai ka te pei ke de mo lei luo si;Ecatepec de Morelos;MX
+ai mo xi yue;Hermosillo;MX
+ai nu gu;Enugu;NG
+aintchofen;Eindhoven;NL
+ai yin huo wen;Eindhoven;NL
+aintohofen;Eindhoven;NL
+aimstardaima;Amsterdam;NL
+aitarapat;Hyderabad;PK
+ainain;Al Jubayl;SA
+ainan;Al Jubayl;SA
+ai bo ha;Abha;SA
+aintab;Gaziantep;TR
+ai si ji xie xi er;Eskişehir;TR
+ai er zu lu mu;Erzurum;TR
+airazuruma;Erzurum;TR
+ai la ze;Elazığ;TR
+ai nam;Tainan;TW
+ai trung;Taichung;TW
+ai rong;Irving;US
+ai er pa suo;El Paso;US
+ai er di ge lei;El Tigre;VE
+aidin;Aden;YE
+ainadola;Ndola;ZM

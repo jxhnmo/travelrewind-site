@@ -1,0 +1,32 @@
+#GE;Mtskheta-Mtianeti
+Mtskheta;41.845;44.719;74
+#KE;Makueni County
+Mtito Andei;-2.690;38.167;56
+#KM;Grande Comore
+Mtsamdou;-11.607;43.381;12
+#KM;Mohéli
+Mtakoudja;-12.261;43.704;14
+#TZ;Lindi
+Mtama;-10.300;39.367;119
+#TZ;Morogoro
+Mtimbira;-8.783;36.350;111
+#TZ;Pemba South
+Mtambile;-5.383;39.700;68
+#YT;Acoua
+Mtsangadoua;-12.711;45.051;15
+#YT;Bandraboua
+Mtsangamboua;-12.690;45.109;13
+#YT;Bandrele
+Mtsamoudou;-12.962;45.174;19
+#YT;M'Tsangamouji
+M'Tsangamouji;-12.759;45.084;50
+#YT;Mamoudzou
+Mtsapéré;-12.786;45.217;159
+#YT;Mtsamboro
+Mtsamboro;-12.700;45.069;77
+Mtsahara;-12.681;45.083;25
+#ZA;KwaZulu-Natal
+Mtunzini;-28.957;31.754;26
+#ZA;Limpopo
+Mtititi;-23.093;30.899;14
+

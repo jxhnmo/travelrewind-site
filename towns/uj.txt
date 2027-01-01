@@ -1,0 +1,106 @@
+#AL;Kukës County
+Ujmisht;41.908;20.347;11
+#AM;Aragatsotn
+Ujan;40.297;44.205;31
+#BD;Khulna Division
+Ujalpur;23.806;88.624;45
+#CZ;Central Bohemia
+Vysoký Újezd;49.992;14.206;20
+Červený Újezd;50.070;14.166;16
+Malý Újezd;50.332;14.530;8
+Pletený Újezd;50.109;14.116;7
+Újezd;49.831;13.837;6
+#CZ;Hradec Králové Region
+Podhorní Újezd a Vojice;50.391;15.514;6
+Bílý Újezd;50.238;16.225;6
+#CZ;Olomouc Region
+Velký Újezd;49.579;17.483;14
+Újezd;49.764;17.180;13
+Dolní Újezd;49.546;17.535;11
+#CZ;Pardubice Region
+Dolní Újezd;49.826;16.255;20
+#CZ;Plzeň Region
+Kamenný Újezd;49.724;13.619;6
+#CZ;Prague
+Újezd nad Lesy;50.076;14.659;104
+#CZ;South Bohemian Region
+Kamenný Újezd;48.898;14.446;27
+#CZ;South Moravian
+Újezd u Brna;49.105;16.756;34
+#CZ;Zlín
+Újezd;49.168;17.906;12
+Hřivínův Újezd;49.124;17.692;6
+#CZ;Ústí nad Labem Region
+Újezdeček;50.646;13.790;9
+#ES;Castille-La Mancha
+Ujados;41.235;-3.005;0
+#ES;Navarre
+Ujué;42.500;-1.500;2
+#HU;
+Újszeged;46.248;20.166;253
+#HU;Bekes County
+Újkígyós;46.583;21.033;56
+#HU;Borsod-Abaúj-Zemplén
+Újcsanálos;48.133;21.017;7
+#HU;Budapest
+Újpest;47.569;19.085;1007
+Újlipótváros;47.516;19.053;369
+Újhegy;47.467;19.166;149
+Újpéteritelep;47.407;19.190;107
+Újlak;47.529;19.038;70
+Újpest városközpont;47.561;19.090;69
+Soroksár-Ujtelep;47.416;19.132;60
+#HU;Csongrád
+Újszentiván;46.186;20.185;16
+#HU;Jász-Nagykun-Szolnok
+Újszász;47.300;20.083;69
+#HU;Pest County
+Újpalota;47.537;19.144;363
+Rákoscsaba-Újtelep;47.501;19.286;111
+Újhartyán;47.220;19.386;29
+Újszilvás;47.275;19.925;26
+Újlengyel;47.228;19.449;19
+#HU;Szabolcs-Szatmár-Bereg
+Újfehértó;47.800;21.683;135
+Újdombrád;48.195;21.870;7
+#ID;Central Java
+Ujungbarang Satu;-7.220;108.784;0
+#ID;East Java
+Ujungpangkah;-6.917;112.555;0
+Ujung;-8.214;114.382;0
+#ID;East Kalimantan
+Ujoh Bilang;0.550;115.250;0
+#ID;East Nusa Tenggara
+Ujudima;-10.608;121.609;0
+#ID;North Sumatra
+Ujungbatu;1.042;99.935;0
+#ID;West Sumatra
+Ujung Gading;0.273;99.558;0
+#IN;Maharashtra
+Ujalaiwadi;16.665;74.271;91
+#MH;Ujae Atoll
+Ujae;8.932;165.764;4
+#MY;Melaka
+Ujong Pasir;2.189;102.273;32
+#PL;Greater Poland
+Ujście;53.053;16.732;39
+#PL;Opole Voivodeship
+Ujazd;50.389;18.349;16
+#PL;Silesia
+Ujsoły;49.483;19.138;24
+#PL;Subcarpathia
+Ujezna;50.068;22.590;9
+#PL;Łódź Voivodeship
+Ujazd;51.598;19.922;17
+
+ujman;Ajman;AE
+ujeou si;Wuzhou;CN
+ujungpandang;Makassar;ID
+ujjayn;Ujjain;IN
+ujain;Ujjain;IN
+ujjayin;Ujjain;IN
+ujjeyan;Ujjain;IN
+ujda;Oujda;MA
+ujada;Oujda;MA
+ujida;Oujda;MA
+ujvidek;Novi Sad;RS

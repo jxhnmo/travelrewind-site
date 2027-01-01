@@ -1,0 +1,1624 @@
+#AF;Paktika
+Yaḩyá Khēl;32.937;68.646;0
+#AF;Takhar
+Yangī Qal‘ah;37.466;69.611;111
+#AR;Corrientes
+Yapeyú;-29.469;-56.818;21
+Yatayti Calle;-29.028;-58.912;21
+#AR;Santa Cruz
+Yacimientos Río Turbio;-51.536;-72.338;66
+#AU;Australian Capital Territory
+Yarralumla;-35.300;149.106;29
+#AU;New South Wales
+Yagoona;-33.905;151.020;179
+Yamba;-29.438;153.359;69
+Yass;-34.840;148.910;65
+Yarrawarrah;-34.054;151.036;27
+Yarravel;-31.043;152.762;11
+Yanco;-34.599;146.410;10
+Yarramundi;-33.619;150.675;8
+Yanderra;-34.320;150.575;7
+#AU;Queensland
+Yamanto;-27.660;152.739;48
+Yarrabilba;-27.809;153.112;36
+Yarrabah;-16.995;145.897;26
+Yandina;-26.562;152.956;24
+Yaroomba;-26.551;153.097;16
+Yatala;-27.717;153.217;13
+Yarraman;-26.842;151.981;10
+Yandina Creek;-26.539;153.039;7
+Yabulu;-19.201;146.589;7
+#AU;South Australia
+Yankalilla;-35.457;138.350;9
+#AU;Victoria
+South Yarra;-37.838;144.991;252
+Yarraville;-37.817;144.900;156
+Yarrawonga;-36.019;146.000;76
+Yallambie;-37.725;145.094;42
+Woori Yallock;-37.781;145.538;29
+Yarra Glen;-37.658;145.374;29
+Yarra Junction;-37.782;145.614;25
+Yarram;-38.565;146.676;21
+Yackandandah;-36.314;146.840;18
+Yarragon;-38.205;146.061;16
+Yarrambat;-37.638;145.135;15
+Yallourn North;-38.161;146.364;15
+Yarroweyah;-35.924;145.557;5
+#AU;Western Australia
+Yanchep;-31.547;115.632;86
+Yangebup;-32.121;115.816;73
+Yakamia;-35.004;117.878;28
+Yalyalup;-33.675;115.414;24
+Yallingup;-33.646;115.035;10
+Yalgoo;-28.344;116.683;7
+#AZ;Nakhchivan
+Yaycı;38.941;45.732;85
+#AZ;Tovuz District
+Yanıqlı;40.843;45.680;24
+#AZ;Yardimli District
+Yardımlı;38.908;48.241;76
+#BG;Blagoevgrad
+Yakoruda;42.025;23.684;60
+#BG;Lovech
+Yablanitsa;43.028;24.102;32
+#BG;Montana
+Yakimovo;43.635;23.354;27
+#BG;Stara Zagora
+Yasenovo;42.683;25.250;6
+#BO;Beni Department
+Santa Ana de Yacuma;-13.744;-65.427;128
+Santa Rosa de Yacuma;-14.077;-66.793;45
+#BO;Chuquisaca Department
+Yamparáez;-19.189;-65.123;0
+#BT;Trashi Yangste
+Trashi Yangtse;27.612;91.498;30
+#BY;Mogilev
+Yalizava;53.399;29.005;26
+#BY;Vitebsk
+Yazno;55.426;28.156;7
+#CA;British Columbia
+Yaletown;49.276;-123.118;146
+Yarrow;49.082;-122.050;33
+#CA;Manitoba
+Stock Yards;49.878;-97.085;8
+#CA;Nova Scotia
+Yarmouth;43.833;-66.116;68
+#CA;Quebec
+Yamachiche;46.282;-72.829;12
+#CI;Bas-Sassandra District
+Yacoéoua;5.977;-6.488;92
+#CI;Comoé District
+Yaou;5.798;-3.138;100
+Yakassé-Feyassé;6.956;-3.413;99
+Yapokro;5.368;-3.400;5
+#CI;Denguélé District
+Yakbedougou;8.974;-7.577;6
+#CI;Goh-Djiboua
+Yaouda;6.492;-5.552;25
+Yazermi;6.459;-6.013;7
+#CI;Lacs District
+Yaffo-Abongoua;6.587;-4.031;37
+Gbanhan Yaokro;7.521;-4.606;24
+Yadibikro;7.104;-5.359;22
+Yafi-Kouamékro;7.050;-4.296;19
+Yaokro;7.746;-3.986;18
+Kondé Yaokro;7.086;-5.231;18
+Adi-Yaprikro;7.559;-4.310;18
+Yaffo-Agni;6.553;-3.935;17
+Ya;7.168;-4.374;16
+Yakpabo-Sakassou;6.928;-4.887;15
+Sussu Yakro;7.145;-4.523;13
+Agbanan-Yakro;6.844;-4.410;9
+Djonan Yakro;7.208;-4.602;8
+Koffi Yaokro;7.470;-4.455;8
+Yao Kouadiokro;6.477;-5.063;7
+Yaokro;7.405;-5.033;7
+Yassuikro;6.992;-4.694;5
+Yakpabo-Kpangbassou;6.987;-4.911;5
+#CI;Lagunes District
+Yakassé-Attobrou;6.182;-3.651;149
+Yakassémé;5.811;-3.951;127
+Grand Yapo;5.826;-4.155;57
+Yaobou;5.712;-4.413;55
+Yadio;6.073;-4.074;46
+Yapo-Gare;5.797;-4.138;22
+Petit Yapo;5.795;-4.136;19
+Yaffo-Attié;6.540;-3.934;18
+Yapokpa;5.806;-4.144;15
+Yapokoi;5.809;-3.684;14
+#CI;Montagnes
+Yaoudé;6.559;-7.446;136
+Yapleu;7.091;-7.710;85
+Yasségouiné;7.526;-8.014;45
+Yaogotouo;6.847;-8.285;24
+Yanguileu;7.678;-8.110;19
+Babli Yaya;6.612;-8.153;17
+Zou-Yahi;6.330;-8.243;13
+Yabligué;7.028;-7.411;13
+Yabli-Guinglo;7.029;-7.452;11
+Yaoglogleu;6.843;-8.304;9
+Yaloba;7.774;-7.563;9
+#CI;Sassandra-Marahoue
+Yala;7.378;-6.826;63
+Yanantifla;6.593;-6.045;23
+Nda Kofi Yabouékro;7.014;-5.567;7
+#CI;Savanes District
+Yapoidiovogo;9.698;-5.479;6
+Yama;9.599;-6.310;5
+#CI;Vallée du Bandama District
+Yaplassou;7.483;-5.270;18
+Yaossédougou;8.250;-4.250;9
+Yao;7.854;-4.638;9
+Yakouakoukro;7.345;-5.403;8
+Yapo Kouakoukro;7.733;-4.896;6
+Kouamé Yaokro;7.694;-5.217;6
+#CI;Woroba
+Massasso-Bas-Yani;8.637;-6.612;30
+Yamatoulo;7.968;-7.641;9
+#CI;Yamoussoukro
+Allai-Yaokro;6.977;-5.495;14
+#CI;Zanzan District
+Yakassé;7.779;-3.508;27
+Yaokimkroum;7.601;-3.004;25
+Yaokro;7.298;-3.219;22
+Yabrasso;7.444;-3.470;20
+Yango;7.710;-2.993;17
+Yakassé-Akidom;7.805;-2.884;12
+Yaégo;8.356;-2.956;11
+Yaotroukro;7.658;-3.697;10
+Yakokoroko;8.071;-3.083;9
+Yaobilikouro;7.594;-3.514;8
+Yao;7.668;-3.300;8
+Yanvo;7.763;-3.114;7
+Yao Bango;7.807;-3.376;6
+#CM;Littoral
+Yabassi;4.457;9.968;76
+#CN;Anhui
+Yandun;30.722;118.158;0
+Yangshu;29.946;117.509;0
+Yashan;30.817;118.017;0
+Yaokou;32.450;116.780;0
+Yaodu;30.100;117.017;0
+Yaocun;30.892;119.101;0
+Yansi;29.824;118.338;0
+Yanjiao;29.820;118.041;0
+Yangxi;30.157;118.642;0
+Yangtan;30.706;119.168;0
+Yangliu;30.838;118.612;0
+Yanghu;29.704;118.304;0
+Yangcun;32.791;118.978;0
+Yangong;30.651;118.450;0
+Yalukou;30.662;119.015;0
+#CN;Beijing
+Yanjiatai;40.001;115.562;0
+Yanqing;40.461;115.972;0
+Yangsong;40.295;116.678;0
+Yangzhen;40.152;116.817;0
+Yangfang;40.139;116.129;0
+Yanchi;40.016;115.827;0
+Yanqi;40.362;116.656;0
+#CN;Chongqing
+Yanjing;29.945;106.350;247
+Yangjiao;29.398;107.606;147
+Yanxi;30.297;108.127;132
+Yajiang;28.459;109.178;119
+Yangshi;30.814;109.046;100
+Yanshan;30.554;108.309;98
+Yanwan;31.196;109.530;87
+Yandong;29.286;108.238;73
+Yanhe;32.059;108.396;54
+Yanglu;31.090;108.552;0
+Yangjiaping;29.505;106.501;0
+Yaoling;30.658;108.897;0
+Yangdu;30.130;107.928;0
+#CN;Fujian
+Yakoucun;24.672;118.637;37
+Yangzhong;26.706;119.374;36
+Yantian;26.853;119.858;32
+Yanghou;26.641;118.508;25
+Yanqian;26.263;117.452;0
+Yanqian;24.869;116.223;0
+Yangyuan;27.151;119.016;0
+Yangxi;26.311;117.727;0
+Yangli;26.365;118.956;0
+Yangkou;26.801;117.900;0
+Yangdun;27.025;117.874;0
+Yacheng;26.988;120.188;0
+Yajin;25.126;116.794;0
+Yanshang;24.438;116.809;0
+Yanshan;25.159;117.178;0
+Yanshi;25.256;117.138;0
+Yanggu;25.386;116.316;0
+Yangxia;25.742;119.380;0
+Yanping;26.638;118.168;0
+#CN;Gansu
+Yan’anxiang;34.460;104.917;139
+Yanghe;34.518;105.008;134
+Yangba;33.010;105.766;116
+Yacheng;34.323;105.135;103
+Yanjia;34.923;106.374;83
+Yangyong;34.646;103.472;78
+Yangsha;34.832;103.668;60
+Yangdian;33.933;106.427;37
+Yanchiwan;38.982;96.114;0
+Yangjiaqiao;40.126;94.664;0
+Yanwu;36.158;107.074;0
+Yangtian;33.184;105.665;0
+Yangzhuang;35.067;104.039;0
+Yangjingziwan;40.022;98.996;0
+Yaozhanzi;40.477;96.721;0
+Yangxiang;37.990;101.993;0
+#CN;Guangdong
+Yanhanshan;22.537;113.982;98
+Yabian;22.742;113.812;20
+Yatang;21.613;110.041;0
+Yaogu;22.893;112.282;0
+Yanyang;24.416;116.322;0
+Yantian;22.560;114.235;0
+Yangqing;21.354;110.108;0
+Yangming;24.453;114.935;0
+Yangmei;24.100;112.558;0
+Yangcun;23.435;114.476;0
+Yangcheng;24.479;112.642;0
+Yamen;22.299;113.048;0
+Yangjiao;21.678;110.984;0
+Yashao;21.822;112.049;0
+Yayao;22.711;113.006;0
+Yangjia;20.898;109.960;0
+Yanggan;21.322;109.918;0
+Yangmei;21.544;110.609;0
+Yaotian;23.983;113.826;0
+Yanzhen;24.489;115.450;0
+Yaoshang;24.314;115.929;0
+Yanhong;23.596;116.857;0
+Yanbei;24.274;112.822;0
+Yao’an;25.020;112.404;0
+Yanzhou;22.726;114.939;0
+Yayao;23.364;113.216;0
+Yangqiao;23.444;114.480;0
+Yanghe;22.868;112.792;0
+#CN;Guangxi
+Yanshan;25.103;110.282;0
+#CN;Guizhou
+Yandong;26.099;108.966;105
+Yangliujie;26.367;107.500;101
+Yangtou;27.689;109.414;11
+Yaolu;25.451;108.056;9
+Yangping;27.151;108.798;9
+Yangliugou;27.462;108.794;5
+Yangdeng;28.717;106.960;5
+Yajia;28.455;109.184;0
+Yantang;28.224;108.105;0
+Yangxing;28.710;107.386;0
+Yangxi;29.090;107.582;0
+Yanshan;28.802;107.895;0
+#CN;Hainan
+Yacheng;18.376;109.165;0
+Yacha;19.231;109.448;0
+Yangjiang;19.101;110.343;0
+Yanfeng;19.956;110.546;0
+#CN;Hebei
+Yaocheng;37.333;114.701;0
+Yanzhao;38.550;114.806;0
+Yanshan;38.057;117.225;0
+Yangjiao;38.983;114.695;0
+#CN;Heilongjiang
+Yaotun;49.435;127.496;0
+Yantongtun;47.008;124.167;0
+Yanshou;45.444;128.305;0
+Yanjiang;49.573;127.783;0
+Yanjia;46.101;130.516;0
+Yangcao;46.332;125.415;0
+Yahe;45.396;130.428;0
+Yagou;45.481;127.079;0
+Yabuli;44.930;128.609;0
+Yanglin;46.078;127.132;0
+Ya’ersai;47.447;123.901;0
+Yangchun;47.763;125.492;0
+Yangjia;47.838;126.746;0
+Yanjiang;46.792;130.210;0
+Yanhe;45.388;128.137;0
+Yanjiang;44.567;129.578;0
+Yangming;44.594;129.629;0
+#CN;Henan
+Yanling;34.099;114.186;0
+Yanjin;35.147;114.194;0
+Yangce;32.993;113.247;0
+Yancheng;33.598;114.009;0
+Yanshi;34.724;112.784;0
+Yangying;33.002;112.167;0
+Yangjiaji;32.829;113.338;0
+Yangfeng;33.134;113.853;0
+Yangzhuang;33.269;113.481;0
+Yangzhuang;33.337;113.837;0
+Yangzhuang;33.836;113.035;0
+Yaozhuang;33.876;113.271;0
+Yaoshan;33.753;112.384;0
+Yangji;33.327;112.993;0
+Yangping;38.528;114.708;0
+Yanji;33.965;116.451;0
+#CN;Hubei
+Yangri;31.740;110.815;101
+Yaqueling;30.645;111.586;0
+Yaojiaji;31.213;114.366;0
+Yaojiadian;30.367;111.438;0
+Yanzi;29.968;110.220;0
+Yanxia;29.570;114.863;0
+Yanji;30.400;115.009;0
+Yanjiahe;31.210;115.116;0
+Yangzi;31.292;112.632;0
+Yangwei;32.814;110.195;0
+Yangping;31.224;111.554;0
+Yangloudong;29.541;113.744;0
+Yangliuwan;30.822;115.771;0
+Yanglinwei;30.135;113.510;0
+Yanglinshi;29.979;111.776;0
+Yanglingou;30.534;113.641;0
+Yangzhai;31.493;114.016;0
+Yangji;31.219;112.995;0
+Yangjiachang;30.066;112.285;0
+Yanghe;31.096;113.581;0
+Yanggang;29.578;115.137;0
+Yangfanglin;29.484;114.363;0
+Yangdian;31.027;114.107;0
+Yangdang;32.312;112.637;0
+Yanduhe;31.226;110.291;0
+Yanchihe;32.329;111.051;0
+Yandian;31.335;113.567;0
+Yangshi;30.370;112.900;0
+Yanmenkou;30.835;112.975;0
+Yantianhe;30.970;115.171;0
+Yangye;30.315;115.066;0
+Yanglin;30.641;113.188;0
+Yangling;30.902;113.399;0
+Yanglinqiao;30.749;110.759;0
+Yazikou;30.446;110.926;0
+Yaowan;30.714;111.300;0
+Yangxipu;32.835;110.877;0
+Yangping;31.498;114.111;0
+#CN;Hunan
+Yanmen;27.855;109.740;16
+Yaoshi;26.293;110.789;16
+Yatunpu;26.155;109.627;14
+Yaoshi;27.639;109.530;14
+Huangjin Yaozuxiang;26.420;110.555;8
+Yaqiao;28.417;109.420;0
+Yaopi;26.895;113.649;0
+Yantang;26.788;113.696;0
+Yankou;27.348;111.088;0
+Yanjing;29.843;111.759;0
+Yangluozhou;29.050;112.576;0
+Yanglinzhai;28.767;112.717;0
+Yangjiaotang;28.535;111.622;0
+Yangchao;28.664;109.699;0
+Yanbodu;29.375;110.968;0
+Yanwukou;29.501;109.916;0
+Yanbanpu;29.091;109.833;0
+Yanchi;29.799;110.930;0
+Yangban;29.530;111.691;0
+Yanchong;28.807;109.342;0
+Yaxi;28.201;109.375;0
+Yatian;27.592;111.014;0
+Yaoshui;26.826;113.685;0
+Yanggu’ao;27.487;110.944;0
+Yanghe;29.265;110.704;0
+Yanliupu;29.569;111.128;0
+#CN;Inner Mongolia
+Yadong;48.503;123.783;0
+Yangjiayao;39.970;111.796;0
+Ya’ergenchu;47.746;122.608;0
+Yaogou;39.815;111.433;0
+#CN;Jiangsu
+Yanjiang;32.164;118.712;0
+Yazhou;32.397;120.328;0
+Yaxi;31.370;119.160;0
+Yaotang;31.718;119.676;0
+Yaowang;32.217;120.067;0
+Yaoqiao;32.164;119.772;0
+Yaohua;32.122;118.872;0
+Yaoguan;31.698;120.032;0
+Yanziji;32.144;118.819;0
+Yanweigang;34.467;119.767;0
+Yanling;31.881;119.477;0
+Yangxiang;31.478;119.588;0
+Yangmiao;32.416;119.330;0
+Yangshan;31.579;120.088;0
+Yangjian;31.629;120.555;0
+Yangjiang;31.334;118.808;0
+Yaosai;31.905;120.282;0
+Yangdenghu;31.494;120.724;0
+Yanqiao;31.689;120.278;0
+#CN;Jiangxi
+Yaqian;28.290;116.453;0
+Yaoxu;27.854;115.208;0
+Yaoli;29.546;117.575;0
+Yanxi;27.643;115.039;0
+Yantian;27.366;114.374;0
+Yangzi;29.641;116.604;0
+Yangzhou;29.163;115.380;0
+Yangxu;28.369;115.158;0
+Yangxi;28.230;116.732;0
+Yangxi;27.298;114.213;0
+Yangqiao;27.957;114.590;0
+Yangjiang;27.857;114.534;0
+Yangdi;26.049;116.328;0
+Yangcun;24.637;114.628;0
+Yanrui;28.714;118.337;0
+Yanbei;27.370;115.532;0
+Yangqiaodian;28.372;116.542;0
+Yangshan;28.761;115.029;0
+Yangsi;28.994;115.756;0
+Yaotian;27.130;115.621;0
+Yaoxu;28.110;116.793;0
+Yanglin;28.141;117.692;0
+Yangzizhou;28.722;115.906;0
+Yanghuxiang;28.023;115.493;0
+Yangxi;26.622;116.393;0
+Yaquehu;29.324;116.629;0
+Yangfeng;29.291;116.378;0
+Yanfang;29.224;115.701;0
+Yangmen;27.135;114.397;0
+Yanyang;29.121;115.124;0
+#CN;Jilin
+Yangmulinzi;42.902;130.496;0
+Yanping;42.269;126.911;0
+Yanhe;45.116;126.920;0
+#CN;Liaoning
+Yangshufang;40.243;122.433;0
+Yangjiapu;40.193;123.331;0
+Yahe;40.228;123.277;0
+Yanghe;40.058;123.409;0
+#CN;Ningxia
+Yanglang;36.226;106.170;0
+Yanglu;36.637;106.142;0
+#CN;Qinghai
+Yanglong;38.808;98.434;24
+Yangkang;37.683;98.750;0
+Yartang;32.763;100.783;0
+Yaluhu;35.891;102.329;0
+Yaga;35.766;102.277;0
+Yalang;35.494;101.951;0
+Yashiga;36.071;101.936;0
+#CN;Shaanxi
+Yaozhou;34.905;108.970;0
+Yaoshi;34.058;109.937;0
+Yaojiagou;34.566;107.521;0
+Yaodian;34.407;108.852;0
+Yanzibian;32.901;105.925;0
+Yanwan;34.034;106.978;0
+Yangyu;34.641;108.209;0
+Yangpingguan;32.962;106.054;0
+Yangping;34.338;107.490;0
+Yangling;34.272;108.079;0
+Yanghong;34.520;108.315;0
+Yangguo;34.356;109.520;0
+Yabai;34.179;108.087;0
+Yangzhuang;34.041;109.140;0
+Yanxia;34.576;108.543;0
+Yanwang;34.572;108.802;0
+Yanta;34.206;108.952;0
+Yancun;34.419;109.495;0
+Yangchun;33.033;106.901;0
+#CN;Shandong
+Yangxin;37.645;117.577;0
+Yangting;37.424;122.034;0
+Yangchu;37.191;120.781;0
+Yangying;35.818;115.948;0
+Yaxi;37.252;122.366;0
+Yangmadao;37.457;121.610;0
+Yangzi;37.045;119.154;0
+Yangkou;37.264;118.856;0
+#CN;Shanxi
+Yantou;39.061;113.329;0
+Yanmenguan;39.190;112.859;0
+Yangyu;35.420;111.091;0
+Yangwang;35.507;111.115;0
+Yangtan;35.775;111.538;0
+Yangmingbu;39.013;112.872;0
+Yangfangkou;39.101;112.331;0
+Yangcheng;35.492;112.404;0
+Ya’erya;39.969;112.993;0
+Yaofeng;35.139;111.212;0
+Yancheng;38.915;111.869;0
+Yanglinjie;39.009;113.591;0
+Yangqianhe;40.101;112.305;0
+#CN;Sichuan
+Yangba;32.475;106.782;8
+Yantan;29.274;104.874;0
+Yanling;29.531;104.661;0
+Yankou;30.351;106.287;0
+Yanjing;27.427;101.510;0
+Yancheng;29.651;104.067;0
+Yancheng;29.744;103.567;0
+Yanhe;32.549;106.339;0
+#CN;Tianjin
+Yangezhuang;39.996;117.690;37
+Yangjiapo;39.294;117.888;29
+Yangjinzhuang;39.885;117.398;19
+Yangchengzhuang;38.942;117.049;0
+Yaoliuqiao;39.100;117.381;0
+#CN;Tibet
+Yanduo;30.657;97.573;0
+Ya’ngan;31.844;94.437;0
+Yag La;31.895;93.776;0
+Yangxoi;31.210;93.968;0
+#CN;Xinjiang
+Yak'airike;38.196;76.965;102
+Yantak;38.994;77.661;0
+Yangmaogong;44.158;87.586;0
+Yamansu;41.149;79.085;0
+Yangzi Jianglu;43.773;87.589;0
+#CN;Yunnan
+Yanjin;28.112;104.233;0
+Yangzongnan Hengjie;24.822;102.969;0
+Yangguang;24.137;102.794;0
+Yangla;28.942;99.128;0
+Yanmen;28.072;99.023;0
+Yanhe;24.259;102.496;0
+#CN;Zhejiang
+Yantou;28.342;120.729;0
+Yantan;28.448;120.725;0
+Yafan;29.037;119.675;0
+Yangqitan;29.435;118.544;0
+Yangjia;30.104;121.467;0
+Yanguan;30.456;120.547;0
+Yanling;28.833;120.288;0
+Yandang;28.354;121.140;0
+Yancang;30.033;122.057;0
+Yantou;29.490;119.955;0
+Yaolin;29.899;119.539;0
+Yangbu;29.095;119.330;0
+Yaojia;29.553;118.784;0
+Yanxi;27.735;119.595;0
+Yangxi;27.403;119.805;0
+Yanjiang;28.744;121.236;0
+Yangjialusanqiu;30.220;121.068;0
+Yaoshan;29.964;119.067;0
+Yaozhuang;30.914;120.957;0
+Yangxunqiao;30.143;120.356;0
+Yaqian;30.162;120.404;0
+Yangshan;30.594;122.077;0
+Yanhu;28.310;121.004;0
+Yangmiao;30.855;120.819;0
+#CO;Antioquia
+Yalí;6.675;-74.834;39
+#CO;Cundinamarca
+Yacopí;5.459;-74.338;109
+#CO;Huila Department
+Yaguará;2.664;-75.518;57
+#CO;Nariño
+Yacuanquer;1.116;-77.402;106
+#DE;Baden-Wurttemberg
+Yach;48.159;8.091;10
+#DO;Azua Province
+Yayas de Viajama;18.607;-70.928;57
+#DO;Monte Plata Province
+Yamasá;18.773;-70.026;116
+#DO;San Cristóbal
+Yaguate;18.335;-70.181;56
+#DZ;Tizi Ouzou
+Ait Yahia;36.589;4.335;0
+#EC;Chimborazo Province
+Yaruquíes;-1.689;-78.676;0
+#EC;Loja
+Yamana;-4.000;-79.698;0
+#EC;Pichincha
+Yaruquí;-0.165;-78.316;0
+#EC;Tungurahua Province
+Yanayacu;-1.434;-78.665;0
+#EC;Zamora Chinchipe
+Yantzaza;-3.833;-78.761;100
+#EG;Beheira
+Al Yāsīnīyah;30.950;30.067;69
+#ES;Castille and León
+San Leonardo de Yagüe;41.830;-3.069;24
+Yanguas de Eresma;41.072;-4.239;2
+Yanguas;42.102;-2.340;1
+Santa Cruz de Yanguas;42.062;-2.449;1
+#ES;Valencia
+Yátova;39.383;-0.800;20
+#FR;Normandy
+Yainville;49.454;0.829;12
+#GB;England
+Yatton;51.388;-2.824;103
+Yaxley;52.518;-0.259;92
+Yapton;50.821;-0.613;55
+Yarnton;51.804;-1.311;25
+Yalding;51.224;0.429;14
+Yarmouth;50.705;-1.499;9
+Yatton Keynell;51.486;-2.193;8
+Yardley Hastings;52.206;-0.735;7
+Yazor;52.117;-2.867;0
+Yatton;51.967;-2.533;0
+#GF;Guyane
+Awala-Yalimapo;5.736;-53.909;15
+#GM;North Bank
+Yallal;13.550;-15.700;5
+#HK;Sham Shui Po District
+Yau Yat Chuen;22.331;114.174;141
+#HN;El Paraíso Department
+Yauyupe;13.743;-87.060;14
+#HN;Francisco Morazán Department
+Yaguacire;14.016;-87.216;14
+#HN;La Paz Department
+Yarula;14.117;-88.083;92
+Yarumela;14.336;-87.646;31
+#HN;Ocotepeque Department
+Yaruchel;14.528;-88.816;11
+#ID;Bali
+Yatnyaketi;-8.237;114.930;0
+#IL;Central District
+Kokhav Ya’ir;32.226;35.001;87
+Yad Binyamin;31.797;34.821;43
+Neve Yamin;32.172;34.940;14
+Yad Rambam;31.900;34.900;12
+Neve Yaraq;32.133;34.924;12
+Yarẖiv;32.154;34.969;12
+Yashresh;31.915;34.848;11
+Yad H̱anna;32.327;35.005;10
+Qvutsat Yavne;31.816;34.721;10
+Yanuv;32.305;34.949;9
+Yagel;31.988;34.880;9
+Yatsits;31.864;34.861;8
+Yaqum;32.249;34.842;8
+#IL;Haifa
+Yagur;32.743;35.078;15
+#IL;Northern District
+Kfar Yasif;32.955;35.162;105
+Yanuah Jat;32.980;35.238;67
+Yanuh-Jat;32.985;35.249;66
+Yavne’el;32.706;35.504;48
+‘En Ya‘aqov;33.010;35.231;11
+Sde Ya‘aqov;32.698;35.142;11
+Ashdot Ya‘aqov Iẖud;32.658;35.581;10
+Yas‘ur;32.900;35.166;9
+Ya‘ara;33.068;35.187;8
+Nir Yafe;32.570;35.246;7
+Ya‘ad;32.879;35.242;7
+She’ar Yashuv;33.230;35.648;7
+Ashdot Ya‘aqov Me’uẖad;32.663;35.584;5
+#IL;Southern District
+Talmé Yafe;31.617;34.613;8
+‘En Yahav;30.658;35.237;7
+Yad Mordekhay;31.589;34.558;7
+Yakhini;31.483;34.599;7
+Yated;31.206;34.328;5
+#IN;Andhra Pradesh
+Yārāda;17.659;83.274;34
+#IN;Delhi
+Yamuna Vihar;28.699;77.274;100
+#IN;Jammu and Kashmir
+Yāripur;33.722;75.018;121
+#IN;Manipur
+Yairipok;24.678;94.048;96
+#IR;Chaharmahal and Bakhtiari
+Yān Cheshmeh;32.669;50.726;22
+Yāseh Chāh;32.626;50.848;6
+#IR;East Azerbaijan
+Yāmchī;38.523;45.638;104
+Yālqūz Āghāj;38.482;45.652;35
+#IR;Gilan Province
+Ḩājj Yadollāh Maḩalleh;38.169;48.901;8
+#IR;Isfahan
+Yazdel;34.092;51.364;24
+#IR;Kurdistan Province
+Yāsūkand;36.284;47.746;35
+#IR;Markazi
+Yalābād;34.954;50.307;38
+#IR;Māzandarān
+Ya‘qūb Lengeh;36.842;53.349;12
+#IR;Tehran
+Yabārak;35.619;50.994;25
+#IR;West Azerbaijan
+Yazdekān;38.408;44.795;24
+Yārījān-e Khāleşeh;37.043;46.004;9
+#JM;Saint Thomas Parish
+Yallahs;17.875;-76.562;76
+#JO;Balqa
+Yarqā;31.976;35.696;48
+#JO;Irbid
+Bayt Yāfā;32.523;35.786;78
+#JP;Fukuoka
+Yamada;33.663;130.488;91
+#JP;Fukushima
+Yamakiya;37.605;140.661;122
+Yachigoya;37.877;140.905;79
+Yagoshima;37.269;139.887;53
+Yanaizu;37.524;139.722;33
+#JP;Gifu
+Yaotsu;35.467;137.150;110
+Yamagata;35.583;136.758;0
+#JP;Kagoshima
+Yamatohama;28.361;129.394;14
+#JP;Kanagawa
+Yabe;35.572;139.386;116
+Yamakita;35.363;139.080;98
+#JP;Kochi
+Yasuda;33.436;133.985;26
+Yanase;33.621;134.113;7
+#JP;Kumamoto
+Yamada;32.697;130.965;135
+Yanase;32.219;130.794;41
+Yamae;32.247;130.767;32
+Yatsushiro;32.557;130.653;0
+#JP;Nagano
+Yamabuki;35.577;137.900;128
+Yasuoka;35.378;137.846;15
+#JP;Niigata
+Yahiko;37.700;138.833;77
+#JP;Okayama
+Yakage;34.628;133.592;140
+#JP;Shimane
+Yasugi;35.336;133.184;0
+#JP;Yamagata
+Yamanobe;38.291;140.267;137
+#JP;Yamanashi
+Yamanaka;35.425;138.842;52
+#KE;Siaya County
+Yala;0.094;34.536;32
+#KH;Ratanakiri
+Yaem;13.660;107.227;5
+#KR;Incheon
+Yangsa;37.799;126.408;0
+#KZ;North Kazakhstan
+Yavlenka;54.345;68.457;49
+#LA;Oudômxai
+Ban Yangmôn;20.817;101.951;8
+#MA;Beni Mellal-Khenifra
+Oulad Yaïch;32.435;-6.324;106
+Sidi Yahya Ou Saad;32.680;-5.577;0
+#MA;Fes-Meknes
+Moulay Yacoub;34.088;-5.182;50
+#MA;Marrakesh-Safi
+Talat-n-Ya’qoub;30.989;-8.189;77
+#MA;Rabat-Salé-Kénitra
+Sidi Yahya Zaer;33.830;-6.913;109
+Souq Khmis Aït Yadine;33.972;-6.017;79
+#MM;Sagaing Region
+Yana;25.615;95.445;13
+Kye Tha Yauk(Sun Par);27.108;96.374;5
+#MM;Shan State
+Hnget Yawng;21.998;98.782;17
+Yawng Au;21.654;98.924;7
+#MM;Yangon
+Yangon Rubber Chan;16.681;95.939;37
+Yae Kyaw;16.780;96.009;32
+Yae Kyaw;16.701;96.342;31
+Yae Kyaw Su;16.676;96.044;30
+Yae Twin Kone;16.818;95.960;26
+Yangon Pauk;16.712;96.046;25
+Yae Twin Kone;17.117;95.913;17
+Yae Hpyu Twin;16.621;96.090;15
+Kha Yaik Kha Ni;16.537;96.201;13
+Yae Tein;16.478;96.094;9
+Yae Paw Thaung;17.233;95.850;5
+#MX;Chiapas
+Villahermosa Yaluma;16.334;-92.078;24
+Yashanal;16.829;-92.452;19
+Yasha;16.391;-92.069;19
+Yaltem;16.844;-92.791;17
+Carmen Yalchuch;16.645;-92.362;11
+San José Yashitinín;16.655;-92.445;11
+Yabteclum Fracción Dos;16.931;-92.561;9
+Yaltzi Tres Lagunas;16.300;-92.259;8
+Yalchitom;16.815;-92.812;8
+Yaaltz'Unun;16.807;-92.773;7
+Yalentay (San Joaquín);16.736;-92.756;6
+Yabteclum (Pueblo Viejo);16.939;-92.567;6
+Yaxalumil;16.919;-92.577;6
+Yalcoc;16.340;-91.989;6
+#MX;Hidalgo
+Yahualica;20.954;-98.380;14
+#MX;Jalisco
+Yahualica de González Gallo;21.180;-102.886;137
+#MX;México
+Santiago Yancuitlalpan;19.386;-99.305;100
+San Marcos Yachihuacaltepec;19.323;-99.679;59
+San Juan Yautepec;19.348;-99.342;44
+Ejido San Marcos Yachihuacaltepec;19.378;-99.718;8
+#MX;Nayarit
+Yago;21.837;-105.064;40
+#MX;Oaxaca
+Santiago Yaitepec;16.226;-97.270;41
+San Agustín Yatareni;17.082;-96.666;37
+Yaxe;16.725;-96.472;27
+Fraccionamiento Ciudad Yagul;16.977;-96.462;24
+Villa Hidalgo Yalálag;17.185;-96.179;18
+San Jerónimo Yahuiche;17.109;-96.770;18
+San Pablo Yaganiza;17.145;-96.230;11
+Santo Domingo Yanhuitlán;17.529;-97.343;10
+Yacochi;17.141;-96.050;10
+Santa Inés Yatzeche;16.806;-96.757;9
+San Carlos Yautepec;16.498;-96.105;9
+San Juan Yaeé;17.430;-96.284;8
+Santa Ana Yareni;17.397;-96.611;8
+San Bartolo Yautepec;16.430;-95.974;6
+Santa María Yaviche;17.401;-96.294;6
+Santa Cruz Yagavila;17.438;-96.323;6
+San Andrés Yatuni;17.251;-96.404;6
+San Pedro Yaneri;17.420;-96.355;6
+Yalahui;17.406;-96.138;6
+Santiago Yaveo;17.335;-95.699;5
+Santa María Yavesía;17.235;-96.430;4
+San Juan Yatzona;17.402;-96.169;4
+Santa María Yalina;17.240;-96.262;4
+San Baltazar Yatzachi el Bajo;17.227;-96.221;2
+#MX;Puebla
+Yaonahuac;19.871;-97.466;45
+San Pedro Yancuitlalpan;19.078;-98.483;27
+La Magdalena Yancuitlalpan;18.911;-98.589;22
+Santiago Yancuictlalpan;20.061;-97.472;10
+San Andrés Yahuitlalpan;19.673;-97.727;10
+Santa Ana Yancuitlalpan (Chilhuacán);18.885;-98.400;10
+#MX;Quintana Roo
+X-yatil;19.662;-88.444;9
+Yaxley;19.769;-88.200;6
+#MX;San Luis Potosí
+Cañada de Yáñez;21.812;-100.655;9
+#MX;Sonora
+Pueblo Yaqui;27.355;-110.034;142
+Yavaros;26.705;-109.520;37
+#MX;Tlaxcala
+Yauhquemehcan;19.407;-98.182;42
+#MX;Veracruz
+Yanga;18.833;-96.798;56
+Las Yaguas;18.323;-96.227;7
+#MX;Yucatán
+Yaxcabá;20.547;-88.827;30
+Yaxkukul;21.062;-89.419;28
+Yalkoba;20.792;-88.037;28
+Yaxhachen;20.052;-89.566;16
+Yaxcopoil;20.745;-89.722;11
+Yaxché de Peón;21.044;-89.755;8
+Yaxnic;20.789;-89.618;8
+Yaxunah;20.541;-88.676;6
+#MX;Zacatecas
+Rafael Yáñez Sosa (El Mezquite);23.328;-102.610;21
+#NC;South Province
+Yaté-Barrage;-22.150;166.883;19
+#NG;Bauchi
+Yamrat;10.112;9.826;71
+Yanda Bayo;11.507;10.746;59
+Yana;11.407;10.013;0
+#NG;Benue State
+Yandev;7.363;9.042;78
+#NG;Borno State
+Yajiwa;11.386;12.720;69
+Bornu Yassu;12.275;12.569;58
+#NG;Kebbi
+Bin Yauri;10.782;4.811;115
+#NG;Kwara State
+Yashikira;9.768;3.398;145
+#NG;Sokoto
+Yabo;12.722;5.013;0
+#NG;Yobe State
+Buni Yadi;11.274;12.009;0
+#NI;Jinotega Department
+San Sebastián de Yalí;13.305;-86.186;45
+#NI;Madriz Department
+Yalagüina;13.484;-86.493;23
+#NR;Aiwo District
+Yangor;-0.535;166.910;13
+#NZ;Canterbury
+Yaldhurst;-43.517;172.517;22
+#PA;Darién
+Yaviza;8.158;-77.693;17
+#PA;Embera
+Yape;8.098;-77.598;2
+#PE;Amazonas
+Yambrasbamba;-5.736;-77.925;7
+#PE;Ancash
+Yauya;-8.991;-77.291;91
+Yanas;-9.159;-76.798;9
+Yanama;-9.021;-77.471;6
+Yanac;-8.618;-77.864;3
+Yaután;-9.512;-77.996;0
+#PE;Apurímac Department
+Yanaca;-14.226;-73.160;6
+#PE;Arequipa
+Yanaquihua;-15.775;-72.876;6
+Yarabamba;-16.547;-71.475;3
+Yauca;-15.661;-74.527;0
+Yanque;-15.649;-71.658;0
+Yanahuara;-16.386;-71.540;0
+#PE;Cajamarca Department
+Yauyucán;-6.677;-78.819;8
+#PE;Cuzco Department
+Yanaoca;-14.218;-71.432;39
+Yaurisque;-13.661;-71.923;5
+#PE;Huancavelica
+Yauli;-12.770;-74.851;0
+#PE;Huánuco Department
+Yanas;-9.715;-76.749;9
+Yarumayo;-10.005;-76.469;0
+Yacus;-9.985;-76.505;0
+Santa Rosa de Alto Yanajanca;-8.655;-76.315;0
+#PE;Ica
+Rosario de Yauca;-14.135;-75.574;5
+Yanac;-13.208;-75.784;0
+#PE;Junin
+Yanamuclo;-11.874;-75.380;9
+Yauli;-11.713;-75.474;8
+Yavirironi;-11.077;-74.717;6
+Yanacancha;-12.201;-75.386;6
+Yauli;-11.666;-76.087;0
+Yauyos;-11.781;-75.499;0
+#PE;Lima region
+Yangas;-11.695;-76.847;6
+Yauyos;-12.459;-75.917;0
+#PE;Moquegua Department
+Yacango;-17.094;-70.865;10
+#PE;Pasco
+Yanahuanca;-10.517;-76.499;60
+Yarusyacán;-10.490;-76.197;9
+Yanacocha;-10.471;-76.502;6
+Yanahuanca;-10.491;-76.517;0
+#PE;Piura
+Yamango;-5.181;-79.751;10
+#PE;Puno
+Pampa Yanamayo;-14.002;-69.276;6
+Yanahuaya;-14.259;-69.169;0
+#PE;San Martín Department
+Yantaló;-5.974;-77.020;0
+#PE;Tacna
+Las Yaras;-17.864;-70.561;6
+#PH;Western Visayas
+Yapak;11.950;121.933;24
+#PR;Arroyo
+Yaurel;18.027;-66.057;15
+#PR;Yabucoa
+Yabucoa;18.051;-65.879;70
+#PS;West Bank
+Ya‘bad;32.446;35.168;135
+Kokhav Ya‘aqov;31.881;35.244;82
+‘Ayn Yabrūd;31.949;35.251;30
+Yatmā;32.109;35.269;29
+Yāşīd;32.297;35.278;22
+Yaqqir;32.150;35.115;22
+Yāsūf;32.108;35.238;16
+Yabrūd;31.973;35.245;6
+#PY;Paraguarí
+Yaguarón;-25.562;-57.287;72
+#PY;San Pedro Department
+Yataity del Norte;-24.848;-56.355;14
+#RU;Arkhangelskaya
+Yarensk;62.174;49.098;39
+#RU;Astrakhan Oblast
+Yandyki;45.769;47.126;34
+Yaksatovo;46.243;48.015;34
+#RU;Bashkortostan Republic
+Yazykovo;55.220;56.135;59
+Yazykovo;54.692;55.010;0
+#RU;Belgorod Oblast
+Krasnaya Yaruga;50.802;35.658;79
+Yakovlevo;50.855;36.446;26
+#RU;Buryatiya Republic
+Yanchukan;56.251;112.798;5
+#RU;Chechnya
+Yalkhoy-Mokhk;43.105;46.190;41
+#RU;Chuvash Republic
+Yadrin;55.941;46.206;107
+Yantikovo;55.822;47.910;33
+#RU;Dagestan
+Adil’-Yangiyurt;43.563;46.585;40
+#RU;Irkutsk Oblast
+Yantal’;56.847;105.254;24
+#RU;Kaliningrad Oblast
+Yantarnyy;54.871;19.940;55
+Yasnaya Polyana;54.569;22.446;10
+#RU;Kalmykiya Republic
+Yashkul’;46.171;45.342;72
+Yashalta;46.338;42.273;47
+#RU;Karelia
+Yanis’yarvi;61.891;30.948;30
+Yanishpole;62.111;34.270;11
+#RU;Khanty-Mansia
+Pyt-Yakh;60.750;72.858;415
+#RU;Komi
+Yarega;63.435;53.577;81
+#RU;Krasnodar Krai
+Yaroslavskaya;44.611;40.464;55
+Yasenskaya;46.358;38.269;49
+#RU;Kuzbass
+Yaya;56.199;86.434;132
+Yagunovskiy;55.283;85.978;82
+Yagunovo;55.246;86.011;25
+#RU;Leningradskaya Oblast'
+Yanino-1;59.948;30.559;45
+Yakovlevo;60.294;29.488;18
+Yaroslavichi;60.493;34.508;2
+#RU;Magadan Oblast
+Yagodnoye;62.527;149.625;39
+#RU;Mordoviya Republic
+Yavas;54.416;42.849;78
+Yalga;54.126;45.130;62
+#RU;Moscow
+Yasenevo;55.607;37.520;1800
+Yaroslavskiy;55.883;37.717;910
+#RU;Moscow Oblast
+Yakhroma;56.301;37.458;127
+Yakovlevskoye;55.442;37.948;43
+Yam;55.488;37.745;32
+Yamkino;55.921;38.404;19
+Yaropolets;56.133;35.833;12
+#RU;Novosibirsk Oblast
+Yarkovo;54.806;82.599;51
+#RU;Perm Krai
+Yayva;59.335;57.259;106
+#RU;Primorye
+Yaroslavskiy;44.186;132.229;100
+Yakovlevka;44.427;133.476;50
+#RU;Ryazan Oblast
+Yambirno;54.123;42.091;16
+#RU;Sakhalin Oblast
+Yablochnyy;47.152;142.057;21
+#RU;Stavropol Kray
+Yasnaya Polyana;44.023;42.754;51
+#RU;Tula Oblast
+Yasnaya Polyana;54.069;37.524;8
+#RU;Tyumen Oblast
+Yarkovo;57.403;67.068;69
+#RU;Udmurtiya Republic
+Yar;58.246;52.105;71
+Yakshur-Bod’ya;57.184;53.161;0
+#RU;Ulyanovsk
+Yazykovo;54.292;47.389;49
+#RU;Yamalo-Nenets
+Yar-Sale;66.865;70.838;49
+#RU;Zabaykalskiy (Transbaikal) Kray
+Yasnogorsk;50.873;115.696;89
+Yasnaya;50.828;115.803;78
+Yablonovo;51.841;112.757;8
+#SA;Najran Region
+Yadamah;18.529;44.203;50
+#SO;Sool
+Yagoori;8.752;46.964;122
+#SY;Al-Hasakah
+Al Ya‘rubīyah;36.811;42.062;0
+#SY;Latakia
+Bayt Yāshūţ;35.310;36.115;0
+#SY;Rif-dimashq
+Judaydat Yābūs;33.655;35.973;10
+#TD;Batha
+Yao;12.849;17.557;76
+#TH;Kalasin
+Yang Talat;16.400;103.368;134
+#TH;Maha Sarakham
+Yang Si Surat;15.684;103.103;0
+#TH;Nakhon Phanom
+Wang Yang;17.058;104.453;0
+#TH;Nakhon Ratchasima
+Mueang Yang;15.421;102.893;0
+#TH;Pattani
+Yarang;6.760;101.293;0
+Thung Yang Daeng;6.618;101.427;0
+#TH;Si Sa Ket
+Yang Chum Noi;15.265;104.398;0
+#TH;Suphan Buri
+Nong Yasai;14.780;99.911;0
+#TH;Tak
+Tha Song Yang;17.227;98.226;0
+#TH;Trang
+Yan Ta Khao;7.386;99.667;0
+#TH;Ubon Ratchathani
+Ban Yang Sak Krapho Lum;15.439;104.811;8
+#TH;Uthai Thani
+Nong Kha Yang;15.364;99.929;0
+#TH;Yala
+Yaha;6.480;101.132;0
+#TM;
+Ýagtyýol;37.803;62.023;105
+Ýaňyajy;40.021;53.327;10
+#TM;Ahal
+Ýaňgala;38.123;57.947;87
+Ýaşlyk;37.780;58.889;82
+Ýaşyldepe;37.803;58.844;66
+#TM;Balkan
+Ýasga;39.708;55.558;15
+Ýartygala;38.162;56.238;10
+Ýankel;38.429;56.359;9
+#TN;Siliana Governorate
+Robâa Ouled Yahia;36.094;9.567;49
+#TR;Adana
+Yakapınar;36.973;35.620;28
+Yassıçalı;37.361;35.828;8
+Yağızlar;37.232;35.546;8
+Yarımca;37.073;35.561;7
+Yardibi;37.862;36.099;6
+Yalmanlı;36.903;35.302;6
+Yamanlı;38.181;36.240;5
+#TR;Adıyaman Province
+Yaylakonak;37.824;38.082;17
+Yapraklı;37.833;38.825;9
+Yarmakaya;37.717;38.167;9
+Yazıkarakuyu;37.559;38.023;7
+Yarpuzlu;38.054;38.521;6
+#TR;Afyonkarahisar Province
+Yarışlı;38.547;30.646;16
+Yakasinek;38.552;31.172;13
+Yavaşlar;38.513;29.961;7
+Yağcı;38.676;30.027;7
+Yakaköy;37.867;30.046;6
+#TR;Amasya
+Yakacık;40.896;35.429;10
+Yaylasaray;40.683;36.150;6
+#TR;Antalya
+Yavrudoğan;36.879;31.311;17
+Yağca;37.063;30.558;14
+Yaylalı;36.514;32.106;13
+Yazır;36.476;29.972;11
+Yalnız;36.467;30.117;7
+#TR;Ardahan
+Yalnızçam;41.064;42.501;4
+#TR;Aydın
+Yalıköy;37.416;27.223;25
+Yazıkent;37.693;28.387;18
+Yaylaköy;37.777;27.325;8
+Yakaköy;37.639;28.364;6
+#TR;Ağrı
+Yavuz;39.721;43.050;58
+Yayladüzü;39.823;42.304;21
+Yalçınkaya;39.177;42.848;14
+Yakınca;39.665;43.074;8
+Yardımcılar;39.594;43.378;7
+#TR;Balıkesir
+Yağcılar;39.417;28.381;0
+#TR;Bartın
+Yanaz;41.574;32.428;7
+#TR;Batman
+Yanıkkaya;38.247;41.304;9
+Yayalar;38.205;41.321;5
+#TR;Bilecik
+Yarhisar;40.217;29.871;1
+#TR;Bingöl
+Yayladere;39.226;40.069;39
+Yamaç;38.776;40.439;3
+Yayla;38.631;40.528;0
+#TR;Bitlis
+Yalıntaş;38.549;41.666;8
+#TR;Burdur
+Yarışlı;37.597;29.938;5
+#TR;Bursa Province
+Yalıntaş;40.018;28.398;62
+Yaylacık;40.173;28.902;20
+#TR;Canakkale
+Yaykın;40.016;27.131;6
+#TR;Denizli
+Yahşiler;37.645;28.881;11
+Yaylapınar;37.131;29.262;6
+#TR;Diyarbakır Province
+Yaprakbaşı;37.654;40.546;15
+Yazçiçeği;37.601;40.380;9
+Yarımkaş;37.706;40.138;6
+Yatır;38.146;40.156;6
+Yaylacık;37.978;39.281;5
+Yalankoz;37.826;40.002;5
+#TR;Düzce
+Yakabaşı;40.849;30.985;7
+Yakaköy;40.913;31.140;6
+#TR;Elazığ
+Yarımca;38.658;39.762;11
+#TR;Erzurum
+Yakutiye;39.898;41.269;0
+#TR;Gaziantep
+Yavuzeli;37.318;37.568;82
+Yalankoz;37.221;37.407;15
+Yamaçoba;37.172;37.088;10
+Yakacık;36.896;37.542;6
+Yayıktaş;37.254;37.423;6
+Yazılı;36.847;37.459;6
+#TR;Giresun
+Yavuzkemal;40.693;38.337;0
+Yağlıdere;40.857;38.620;0
+#TR;Gümüşhane Province
+Yağlıdere;40.544;39.528;41
+Yağmurdere;40.575;39.862;0
+#TR;Hatay
+Yayladağı;35.903;36.063;83
+Yalangöz;36.577;36.508;0
+#TR;Isparta
+Yaka;38.101;31.041;14
+#TR;Istanbul
+Yalıköy;41.481;28.298;15
+#TR;Iğdır
+Yaycı;39.948;43.969;7
+Yağlı;39.844;43.730;5
+#TR;Kars Province
+Yalınkaya;40.617;43.260;6
+Yayıklı;40.420;42.661;6
+Yağlıca;40.272;43.360;5
+#TR;Kilis
+Yavuzlu;36.696;37.272;12
+#TR;Kocaeli
+Yalakdere;40.606;29.562;20
+#TR;Konya
+Yalıhüyük;37.301;32.085;61
+Yarma;37.811;32.883;26
+#TR;Kırıkkale
+Yahşihan;39.850;33.453;0
+#TR;Malatya
+Yazıhan;38.593;38.173;52
+#TR;Manisa
+Yağcılar;38.673;27.292;11
+Yarbasan;38.989;28.808;0
+#TR;Mardin
+Yayvantepe;37.300;41.520;18
+Yaylı;37.202;40.754;16
+Yaylacık;37.442;40.684;6
+Yaşarköy;37.084;40.543;5
+Yarımca;36.987;40.294;5
+#TR;Mersin
+Kuskan Yaylası;36.505;33.225;18
+Yanışlı;36.164;33.500;15
+Yarmasu;36.375;33.092;5
+#TR;Muğla
+Yalıkavak;37.105;27.297;112
+Yaniklar;36.708;29.051;26
+Yaraş;37.167;28.483;8
+Ortyakent Yahşi;37.049;27.348;0
+#TR;Muş
+Yaygın;38.897;41.306;0
+#TR;Osmaniye
+Yarpuz;37.048;36.431;0
+#TR;Samsun
+Yakakent;41.633;35.529;51
+Yağınözü;41.169;35.395;12
+Yalı;41.269;36.539;9
+Yaylageriş;41.107;36.455;8
+Yağcı;41.105;35.520;7
+#TR;Siirt
+Yapraktepe;37.819;42.782;8
+Yanarsu;38.036;41.552;0
+#TR;Sivas
+Yazyurdu;38.799;36.932;0
+Yavu;39.792;36.206;0
+#TR;Tekirdağ
+Yaylagöne;40.901;26.758;5
+#TR;Van
+Yalınca;37.857;43.522;0
+#TR;Zonguldak Province
+Yazıbaşı;41.423;32.134;5
+#TR;Çankırı
+Yapraklı;40.758;33.778;64
+#TR;İzmir Province
+Yakakent;38.508;27.073;103
+Yahşeli;38.615;27.112;47
+#TR;Şanlıurfa
+Yağmurlu;36.997;39.339;5
+Yarımtepe;36.709;39.290;5
+Yaylak;37.383;38.339;0
+Yardımcı;37.021;39.005;0
+#TR;Şırnak
+Yavşan;37.200;41.984;9
+Yarbaşı;37.391;41.865;7
+Yazman;37.248;41.762;5
+#UA;Cherkasy
+Yavorivka;50.130;32.059;8
+#UA;Chernihiv Oblast
+Novi Yarylovychi;52.030;31.006;7
+Yablunivka;50.459;32.184;0
+#UA;Chernivtsi
+Yarivka;48.359;26.530;12
+Yablunytsya;48.032;24.917;7
+Yaseny;48.276;25.669;6
+#UA;Crimea
+Yarkoye Pole;45.206;35.198;49
+Yaponka;45.368;36.461;24
+Yantarne;45.435;34.221;24
+Yarkoye;45.691;34.263;18
+Yarkoye Pole;45.613;34.318;9
+Yasnopolyanskoye;45.941;34.353;7
+Yarkoye;45.160;33.806;6
+#UA;Dnipropetrovsk
+Yavornytske;48.405;35.279;88
+#UA;Donetsk
+Yasnohirka;48.774;37.554;80
+Yalta;46.961;37.274;55
+Yasynivka;48.132;37.945;36
+Yampil’;48.936;37.956;23
+Yasna Polyana;48.744;37.528;22
+Yakovlivka;48.712;38.146;13
+Yakovlivka;48.090;37.827;10
+Yarova;49.063;37.631;9
+Yats’kivka;49.180;37.524;0
+#UA;Ivano-Frankivsk
+Yaremche;48.449;24.553;81
+Yamnytsia;48.986;24.708;32
+Yabluniv;48.402;24.940;20
+Yablunytsia;48.311;24.484;20
+Verkhniy Yasenov;48.162;24.945;12
+#UA;Kharkiv
+Yakovlivka;49.830;36.141;8
+#UA;Khmelnytskyi
+Yarmolyntsi;49.193;26.834;74
+Yampil;49.962;26.239;19
+#UA;Kirovohrad
+Yasynuvatka;48.743;32.896;7
+#UA;Kyiv City
+Yamky;50.445;30.493;50
+#UA;Kyiv Oblast
+Yasnohorodka;50.356;30.022;7
+Polohy-Yanenky;49.956;31.729;7
+#UA;Luhansk
+Yashchykove;48.403;38.738;18
+#UA;Lviv
+Yavoriv;49.938;23.384;128
+Novyi Yarychiv;49.905;24.305;28
+#UA;Mykolaiv
+Yavkyne;47.269;32.611;14
+Yastrubynove;47.506;31.393;12
+#UA;Odesa
+Yasky;46.510;30.076;41
+Yasenove Druhe;47.899;30.012;19
+Yaroslavka;46.076;29.872;14
+Yarove;46.045;29.096;12
+Yakovlivka;46.861;29.960;10
+Yanyshivka;47.924;30.252;10
+Yaroslavove;46.157;29.085;7
+Yasenove Pershe;47.911;30.014;6
+#UA;Poltava
+Yaresky;49.838;33.913;40
+Yakivtsi;49.626;34.569;20
+Yakhnyky;50.417;33.254;13
+Yalyntsi;49.164;33.313;9
+Yakymove;49.757;33.675;8
+Yalosovetske;49.685;33.420;7
+Yatsyny;50.297;32.757;5
+#UA;Rivne Oblast
+Yaroslavychi;50.642;25.429;0
+#UA;Sumy
+Yampil’;51.948;33.788;72
+#UA;Ternopil
+Yahilnytsia;48.941;25.749;12
+Yazlovets;48.965;25.442;6
+Stara Yahilnytsia;48.978;25.710;6
+#UA;Vinnytsia
+Yampil;48.241;28.281;110
+Yakushyntsi;49.261;28.362;25
+Yaryshiv;48.514;27.632;0
+#UA;Volyn
+Velyka Yablunka;51.219;25.544;8
+#UA;Zakarpattia
+Yasinya;48.273;24.360;86
+Yanoshi;48.254;22.627;20
+Yablunivka;48.012;23.511;15
+Yarok;48.643;22.438;7
+Yabluniv;48.388;22.865;6
+#UA;Zaporizhzhia
+Yakymivka;46.701;35.163;111
+Yasne;47.030;35.653;5
+#UA;Zhytomyr Oblast
+Yarun;50.547;27.463;0
+#US;Alaska
+Yakutat;59.547;-139.727;7
+#US;Arizona
+Yarnell;34.222;-112.747;6
+#US;Florida
+Yalaha;28.739;-81.809;14
+Yankeetown;29.030;-82.716;5
+#US;Illinois
+Yates City;40.779;-90.015;7
+#US;Kansas
+Yates Center;37.881;-95.733;13
+#US;Maine
+Yarmouth;43.801;-70.187;59
+#US;Maryland
+Yale Heights;39.276;-76.691;20
+#US;Massachusetts
+South Yarmouth;41.667;-70.185;111
+West Yarmouth;41.650;-70.241;60
+Yarmouth Port;41.702;-70.249;53
+#US;Michigan
+Yale;43.130;-82.798;19
+#US;Mississippi
+Yazoo City;32.855;-90.406;112
+#US;New Jersey
+Yardville;40.181;-74.664;72
+#US;New Mexico
+Yah-ta-hey;35.628;-108.780;6
+#US;New York
+Yaphank;40.837;-72.917;59
+#US;North Carolina
+Yadkinville;36.135;-80.660;29
+Yanceyville;36.404;-79.336;20
+Yaupon Beach;33.905;-78.078;9
+#US;North Dakota
+Fort Yates;46.087;-100.630;2
+#US;Oklahoma
+Yale;36.114;-96.699;12
+#US;Oregon
+Yamhill;45.342;-123.187;11
+Yachats;44.311;-124.105;7
+#US;Pennsylvania
+Yardley;40.246;-74.846;24
+Yatesville;40.825;-76.171;6
+Yatesville;41.303;-75.787;6
+#US;South Dakota
+Yankton;42.871;-97.397;146
+#US;Washington
+Navy Yard City;47.553;-122.665;25
+Yacolt;45.866;-122.406;17
+Yarrow Point;47.646;-122.217;11
+#UZ;Bukhara
+Yangibozor Qishlog’i;40.038;64.386;0
+#UZ;Fergana
+Yangi Marg‘ilon;40.427;71.719;141
+#UZ;Qashqadaryo
+Yangi Mirishkor;38.851;65.278;0
+Yakkabog‘ Shahri;38.977;66.689;0
+Yangi-Nishon Shahri;38.645;65.690;0
+#UZ;Xorazm Region
+Yangibozor;41.712;60.534;0
+Yangiariq;41.366;60.604;0
+#VE;Falcón
+Yaracal;10.970;-68.546;0
+#VE;Miranda
+San Francisco de Yare;10.178;-66.746;0
+#VE;Sucre
+Yaguaraparo;10.568;-62.826;136
+
+ya ka lei yi;Jacareí;BR
+ya mei li jia na;Americana;BR
+yamosukro;Yamoussoukro;CI
+yamousoukro;Yamoussoukro;CI
+yamoussokro;Yamoussoukro;CI
+yamussukro;Yamoussoukro;CI
+yamusukro;Yamoussoukro;CI
+ya mu su ke lei;Yamoussoukro;CI
+ya mu su ke luo;Yamoussoukro;CI
+ya mussu kor;Yamoussoukro;CI
+yamucukro;Yamoussoukro;CI
+yamusasutro;Yamoussoukro;CI
+yamusukaro;Yamoussoukro;CI
+yamusukeulo;Yamoussoukro;CI
+yamusukuro;Yamoussoukro;CI
+yamwsswkrw;Yamoussoukro;CI
+yamwswkrw;Yamoussoukro;CI
+yaunde;Yaoundé;CM
+yawunde;Yaoundé;CM
+ya wen de;Yaoundé;CM
+ya unde;Yaoundé;CM
+yavunte;Yaoundé;CM
+yawndy;Yaoundé;CM
+yaxunde;Yaoundé;CM
+yaywndh;Yaoundé;CM
+yangi shahr;Aqsu;CN
+yanjiang;Ziyang;CN
+yan jiang;Ziyang;CN
+yanfw;Yunfu;CN
+yangchng;Yuncheng;CN
+yan tai;Yantai;CN
+yantay;Yantai;CN
+yang chou;Yangzhou;CN
+yang chow fu;Yangzhou;CN
+yangchow;Yangzhou;CN
+yangjo shehiri;Yangzhou;CN
+yangtsjou;Yangzhou;CN
+yang zhou;Yangzhou;CN
+yanghtshw;Yangzhou;CN
+yangjeou si;Yangzhou;CN
+yangzhw;Yangzhou;CN
+yang shuo chen;Yangshuo;CN
+yang shuo hsien;Yangshuo;CN
+yangso;Yangshuo;CN
+yang shuo;Yangshuo;CN
+yang she chen;Zhangjiagang;CN
+yang she ying;Zhangjiagang;CN
+yangshe;Zhangjiagang;CN
+yang ch uan;Yangquan;CN
+yang quan;Yangquan;CN
+yangchwan;Yangquan;CN
+yangchwian si;Yangquan;CN
+yangkwan;Yangquan;CN
+yang pu;Yangpu;CN
+yang chia hang;Yanghang;CN
+yang xing;Yanghang;CN
+yan cheng;Yancheng;CN
+yanchng;Yancheng;CN
+yanan;Yan’an;CN
+ya chou;Ya'an;CN
+yachow;Ya'an;CN
+yang ch u;Taiyuan;CN
+yangku;Taiyuan;CN
+yanka;Taiyuan;CN
+ya xian;Sanya;CN
+ya hsien;Sanya;CN
+yai hsien;Sanya;CN
+yamchow;Qinzhou;CN
+yamhsien;Qinzhou;CN
+yaodu qu;Linfen;CN
+yao dou qu;Linfen;CN
+yang chiang;Yangjiang;CN
+yang jiang;Yangjiang;CN
+yang jyang;Yangjiang;CN
+yangjang si;Yangjiang;CN
+yangzhyang;Yangjiang;CN
+yang chi t eng;Yanji;CN
+yan ji;Yanji;CN
+yangzhy;Yanji;CN
+yanjy;Yanji;CN
+ya hu lu p ao;Fendou;CN
+ya chen;Aachen;DE
+yaljyr;Algiers;DZ
+ya li shan da gang;Alexandria;EG
+ya li shan zhuo;Alexandria;EG
+ya dian;Athens;GR
+yapara;Jepara;ID
+yajgyadaz;Jakarta;ID
+yakarta;Jakarta;ID
+ya jia da;Jakarta;ID
+ya lu sat lang;Jerusalem;IL
+yarusalama;Jerusalem;IL
+yamunanagar;Yamuna Nagar;IN
+yamrytsar;Amritsar;IN
+ya mei da ba de;Ahmedabad;IN
+yasd;Yazd;IR
+ya ci de;Yazd;IR
+yajeudeu;Yazd;IR
+yazudo;Yazd;IR
+yahudiya;Isfahan;IR
+yamman;Amman;JO
+yatraw;Atyrau;KZ
+yastana;Astana;KZ
+yangjgvangh;Yangon;MM
+yankoun;Yangon;MM
+yanqon;Yangon;MM
+yang guang;Yangon;MM
+yang gon;Yangon;MM
+yanghwn;Yangon;MM
+yangkung;Yangon;MM
+yanguna;Yangon;MM
+yangwn;Yangon;MM
+yanjwn;Yangon;MM
+yankon;Yangon;MM
+ya hor bah ru;Johor Bahru;MY
+ya bi;Kota Kinabalu;MY
+yaluo shida;Alor Setar;MY
+ya luo shi da;Alor Setar;MY
+yakoba;Bauchi;NG
+yakubu;Bauchi;NG
+yan hao fen;Eindhoven;NL
+yala;Pātan;NP
+yavkland;Auckland;NZ
+ya ge bu a ba de;Jacobabad;PK
+ya song sen;Asunción;PY
+yashi;Iaşi;RO
+yasi;Iaşi;RO
+yassi;Iaşi;RO
+yassy;Iaşi;RO
+yass;Iaşi;RO
+ya xi;Iaşi;RO
+yach;Iaşi;RO
+yasa;Iaşi;RO
+yash;Iaşi;RO
+ya luo si la fu er;Yaroslavl;RU
+ya ro sla fl;Yaroslavl;RU
+yaloseullabeul;Yaroslavl;RU
+yaroslava;Yaroslavl;RU
+yarosuravuri;Yaroslavl;RU
+yarwslafl;Yaroslavl;RU
+yarwslawl;Yaroslavl;RU
+yar calli;Naberezhnyye Chelny;RU
+yar call;Naberezhnyye Chelny;RU
+yakucheukeu;Yakutsk;RU
+yakutasaka;Yakutsk;RU
+yakutisiki;Yakutsk;RU
+yakutsuku;Yakutsk;RU
+yakwtsk;Yakutsk;RU
+yambo;Yanbu;SA
+yathrib;Madinah;SA
+yamena;N'Djamena;TD
+yashkhabad;Ashgabat;TM
+yazmir;İzmir;TR
+yantalya;Antalya;TR
+yadyyama;Adıyaman;TR
+yadana;Adana;TR
+yadapazary;Adapazarı;TR
+ya te lan da;Atlanta;US
+yancuic orleans;New Orleans;US
+yang ke si;Yonkers;US
+yankrz;Yonkers;US
+yan hu cheng;Salt Lake City;US
+ya cang;Nha Trang;VN
+ya zhuang;Nha Trang;VN
+ya ding;Aden;YE

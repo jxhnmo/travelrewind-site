@@ -1,0 +1,355 @@
+#AO;Cunene
+Oncócua;-16.656;13.423;0
+#AR;Cordoba
+Oncativo;-31.913;-63.682;146
+#AU;Queensland
+One Mile;-27.629;152.738;21
+#AU;South Australia
+Onkaparinga Hills;-35.135;138.567;25
+One Tree Hill;-34.700;138.767;11
+#AU;Western Australia
+Onslow;-21.638;115.112;12
+#BE;Flanders
+Onze-Lieve-Vrouw-Waver;51.063;4.579;56
+Onkerzele;50.782;3.911;31
+Onze-Lieve-Vrouw-Lombeek;50.820;4.110;9
+#BE;Wallonia
+Onhaye;50.241;4.841;30
+On;50.172;5.289;18
+#BR;Minas Gerais
+Onça de Pitangui;-19.730;-44.807;30
+Onça;-19.729;-44.805;0
+#BR;São Paulo
+Onda Verde;-20.608;-49.295;48
+#BZ;Cayo District
+Ontario Village;17.221;-88.892;10
+#CA;Quebec
+Saint-Onésime-d'Ixworth;47.327;-69.982;5
+#CI;Comoé District
+Ono Salci;5.381;-3.566;67
+#CI;Goh-Djiboua
+Ondjahio;6.177;-6.228;25
+Ony-Tabré;6.180;-5.959;10
+Ony-Babré;6.173;-5.959;10
+#CI;Vallée du Bandama District
+Ongourakro;8.033;-5.317;7
+#CI;Zanzan District
+Ondéfidouo;9.044;-3.083;56
+#CN;Jilin
+Bor Ondor;44.267;122.400;0
+#CO;Santander Department
+Onzaga;6.344;-72.817;14
+#CZ;Central Bohemia
+Ondřejov;49.905;14.784;11
+#CZ;Moravian-Silesian Region
+Stará Ves nad Ondřejnicí;49.728;18.189;30
+Kunčice pod Ondřejníkem;49.551;18.261;25
+#DE;Rheinland-Pfalz
+Onsdorf;49.650;6.483;2
+#EC;Esmeraldas
+San Francisco de Onzole;0.887;-79.078;0
+Santo Domingo de Onzole;0.799;-79.070;0
+#ES;Aragon
+Ontinar de Salz;41.935;-0.757;8
+Ontiñena;41.677;0.089;6
+Lobera de Onsella;42.478;-1.022;1
+#ES;Asturias
+Cangas de Onís;43.351;-5.129;66
+Onís;43.338;-4.966;8
+#ES;Basque Country
+Oñati;43.033;-2.410;109
+Ondarroa;43.317;-2.417;95
+#ES;Castille and León
+Onzonilla;42.524;-5.582;16
+Fuentes de Oñoro;40.591;-6.811;15
+Oña;42.734;-3.415;15
+Quintanilla de Onésimo;41.625;-4.363;11
+Quintanilla de Onsoña;42.469;-4.664;2
+Castrillo de Onielo;41.858;-4.301;2
+Oncala;41.970;-2.315;1
+#ES;Castille-La Mancha
+Ontur;38.615;-1.497;24
+Ontígola;40.004;-3.572;20
+#ES;Valencia
+Onil;38.626;-0.673;75
+Ondara;38.828;0.017;58
+#FM;Chuuk
+Onoun;8.579;149.683;6
+Oneop Village;5.507;153.711;5
+Onoun;8.575;149.687;0
+Onou;8.799;150.292;0
+Oneop;5.507;153.710;0
+#FR;Auvergne-Rhône-Alpes
+Onnion;46.173;6.478;9
+Saint-Ondras;45.518;5.548;5
+Attignat-Oncin;45.508;5.777;5
+#FR;Brittany
+Saint-Méloir-des-Ondes;48.638;-1.904;33
+Saint-Benoît-des-Ondes;48.620;-1.854;9
+Saint-Onen-la-Chapelle;48.177;-2.174;9
+#FR;Centre-Val de Loire
+Onzain;47.500;1.177;34
+#FR;Grand Est
+Onville;49.017;5.969;5
+#FR;Hauts-de-France
+Onnaing;50.386;3.600;87
+Ons-en-Bray;49.416;1.923;13
+#FR;New Aquitaine
+Ondres;43.562;-1.449;40
+Onesse-Laharie;44.062;-1.070;10
+#FR;Occitanie
+Ondes;43.782;1.308;10
+#FR;Île-de-France
+Oncy-sur-École;48.383;2.467;9
+#GA;Haut-Ogooué
+Onga;-0.760;14.306;11
+#GB;England
+Chipping Ongar;51.704;0.245;40
+High Ongar;51.710;0.262;12
+#GE;Racha-Lechkhumi and Kvemo Svaneti
+Oni;42.585;43.444;25
+#HK;Kowloon City
+On Wo Yuen;22.317;114.191;28
+One Kai Tak;22.330;114.200;28
+#HU;Borsod-Abaúj-Zemplén
+Onga;48.117;20.917;47
+Ónod;48.000;20.917;25
+#ID;East Nusa Tenggara
+Onewitu;-8.840;121.645;0
+Onekore;-8.837;121.652;0
+Oni;-10.081;124.463;0
+Ongabelen;-8.335;123.201;0
+Ongalereng;-8.445;123.008;0
+#ID;North Sulawesi
+Ondong Siau;2.747;125.361;0
+#ID;North Sumatra
+Onolimbu;0.995;97.497;0
+Onan Ganjang Satu;2.159;98.630;0
+#ID;West Java
+Onyam;-7.550;107.832;0
+#ID;West Nusa Tenggara
+Ongko;-8.739;118.044;0
+#ID;West Papua
+Onimsari;-2.867;132.992;0
+#IM;Onchan
+Onchan;54.173;-4.453;0
+#IN;Goa
+Onda;15.556;74.058;59
+#IT;Lazio
+Onano;42.691;11.816;9
+#IT;Liguria
+Onzo;44.070;8.052;2
+#IT;Lombardy
+Ono San Pietro;46.017;10.328;10
+Onore;45.892;10.011;8
+Oneta;45.871;9.819;7
+#IT;Piedmont
+Oncino;44.677;7.190;0
+#IT;Sardinia
+Oniferi;40.272;9.170;8
+Onifai;40.407;9.650;7
+Onanì;40.485;9.443;4
+#IT;Veneto
+Onè;45.784;11.874;40
+Onigo;45.857;11.991;20
+Ca' Onorai;45.672;11.800;8
+#JP;Fukushima
+Ono-niimachi;37.287;140.633;95
+Dake-onsen;37.606;140.355;88
+#JP;Hokkaido
+Tōyako-onsemmachi;42.567;140.817;84
+#JP;Miyagi
+Onagawa Chō;38.447;141.448;64
+#JP;Nara
+Ōnishi;34.679;136.043;32
+#JP;Okinawa
+Onna;26.495;127.851;109
+#JP;Tochigi
+Kinugawa Onsen;36.844;139.719;36
+#JP;Yamanashi
+Onuma;35.517;138.850;40
+#KM;Anjouan
+Ongoni;-12.170;44.507;21
+#KR;Gyeonggi-do
+Onam;37.698;127.206;0
+#KR;Jeollanam-do
+Ongnyong;35.018;127.619;0
+#MN;East Aimak
+Öndörhoshuu;48.000;113.933;0
+#MN;Hentiy
+Bor-Öndör;46.267;109.438;89
+Onon;48.617;110.600;0
+#MN;Middle Govĭ
+Ongi;45.450;103.900;0
+#MN;Övörhangay
+Ongon;46.983;103.784;0
+Ongi;46.467;102.283;0
+#MX;Chiapas
+Once de Abril;15.053;-92.142;12
+Oniltic;16.969;-92.388;8
+#MX;México
+Cañada de Onofres;19.564;-99.348;7
+#MX;Sonora
+Onavas;28.461;-109.529;4
+#MX;Yucatán
+Oncán;20.963;-89.484;6
+#NA;Ohangwena Region
+Ongenga;-17.442;15.674;5
+#NA;Omusati Region
+Ongandjera;-17.878;15.070;27
+#NA;Oshikoto Region
+Ondangwa East;-17.930;16.017;57
+Oniipa;-17.917;16.033;47
+#NG;Anambra
+Onitsha;6.150;6.786;15530
+#NG;Ebonyi State
+Onueke;6.155;8.037;0
+Onuebonyi Echara;6.095;8.152;0
+#NG;Kogi State
+Onyedega;6.882;6.676;0
+#NL;Groningen
+Onstwedde;53.035;7.040;19
+Onderdendam;53.334;6.590;5
+#NL;North Holland
+Onderdijk;52.743;5.138;19
+#NZ;Auckland
+Onehunga;-36.918;174.780;129
+Oneroa;-36.778;175.010;14
+#NZ;Hawke's Bay Region
+Onekawa;-39.509;176.890;73
+#NZ;Northland
+Onerahi;-35.767;174.367;66
+#NZ;Wellington Region
+Onepoto;-41.108;174.840;20
+#PE;Apurímac Department
+Ongoy;-13.404;-73.670;2
+#PE;Junin
+Ondores;-11.084;-76.147;9
+#PE;Piura
+Onza de Oro;-5.488;-80.746;6
+#PH;Western Visayas
+Ondoy;11.819;122.126;20
+#RO;Bacău County
+Onceşti;46.467;27.250;17
+Onesti;46.250;26.750;0
+#RO;Botoșani County
+Oneaga;47.576;26.732;18
+#RO;Dâmbovița County
+Oncești;45.109;25.214;9
+#RO;Giurgiu County
+Oncești;43.956;25.880;5
+#RO;Maramureş
+Oncești;47.848;23.982;16
+#RO;Neamț County
+Oniceni;46.817;27.150;33
+#RO;Suceava
+Oniceni;47.324;26.462;10
+#RU;Altai
+Onguday;50.750;86.134;54
+#RU;Buryatiya Republic
+Onokhoy;51.926;108.060;105
+#RU;Tyumen Oblast
+Onokhino;56.925;65.539;30
+#SE;Halland
+Onsala;57.425;12.029;123
+#SE;Skåne
+Önnestad;56.057;14.022;14
+Onslunda;55.598;14.051;5
+#SG;
+One Tree Hill;1.302;103.827;23
+One North;1.300;103.787;10
+#SR;Para District
+Onverwacht;5.590;-55.195;21
+#TH;Nakhon Nayok
+Ongkharak;14.120;101.001;133
+#TM;Ahal
+Öňaldy;37.998;58.605;25
+#TR;Samsun
+Ondokuzmayıs;41.501;36.069;0
+#TR;Şanlıurfa
+Öncül;36.712;39.029;16
+#UA;Chernivtsi
+Onut;48.567;26.054;6
+#UA;Crimea
+Biyuk-Onlar;45.289;34.135;102
+#UA;Kirovohrad
+Onufriyivka;48.899;33.450;39
+#UA;Mykolaiv
+Onyskove;48.157;30.422;6
+#UA;Odesa
+Onyskove;46.922;30.825;8
+Onylove;47.453;29.893;5
+#UA;Poltava
+Onyshky;49.816;32.731;9
+#UA;Zakarpattia
+Onok;48.225;23.004;31
+Onokivtsi;48.657;22.342;22
+#US;Alabama
+Oneonta;33.948;-86.473;66
+#US;Florida
+On Top of the World;29.115;-82.291;127
+#US;Illinois
+Onarga;40.715;-88.006;13
+Oneida;41.072;-90.225;7
+#US;Iowa
+Onawa;42.027;-96.097;29
+#US;Kansas
+Onaga;39.489;-96.170;7
+#US;Massachusetts
+Onset;41.742;-70.658;16
+#US;Michigan
+Ontonagon;46.871;-89.314;13
+Onsted;42.006;-84.190;9
+Onaway;45.358;-84.224;8
+#US;Minnesota
+Onamia;46.071;-93.668;9
+#US;Nebraska
+O'Neill;42.458;-98.648;37
+#US;New York
+Oneonta;42.453;-75.064;139
+Oneida;43.093;-75.651;111
+Ontario;43.221;-77.283;22
+Oneida Castle;43.083;-75.634;6
+#US;Ohio
+Ontario;40.760;-82.590;61
+#US;Oregon
+Ontario;44.027;-116.963;110
+#US;South Dakota
+Onida;44.708;-100.060;7
+#US;Tennessee
+Oneida;36.498;-84.513;37
+#US;Texas
+Onion Creek;30.137;-97.784;21
+Onalaska;30.806;-95.116;18
+#US;Virginia
+Onancock;37.712;-75.749;13
+Onley;37.691;-75.716;5
+#US;Washington
+Onalaska;46.575;-122.718;6
+#US;Wisconsin
+Oneida;44.499;-88.183;12
+Ontario;43.726;-90.592;6
+#VE;Anzoátegui
+Onoto;9.597;-65.194;0
+#VN;Ca Mau
+Ông Yến;9.483;105.346;141
+Ông Do;8.824;105.009;93
+#YT;Dembeni
+Ongojou;-12.839;45.160;21
+#ZA;Gauteng
+Onverwacht;-25.602;28.599;18
+
+on thit vi phu;Antwerp;BE
+ong siang;Yuncheng;CN
+on chau;Wenzhou;CN
+ong dinh;Dongying;CN
+ondra;London;GB
+ong gol;Ongole;IN
+ongol;Ongole;IN
+ongore;Ongole;IN
+onkol;Ongole;IN
+onsan;Wŏnsan;KP
+onasana;Wŏnsan;KP
+onicha;Onitsha;NG
+onicjo;Onitsha;NG
+ong jerusalem;East Jerusalem;PS

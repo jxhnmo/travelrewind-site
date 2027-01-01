@@ -1,0 +1,20 @@
+#CZ;Central Bohemia
+Mělnické Vtelno;50.352;14.695;8
+#RU;Jewish Autonomous Oblast
+Volochayevka Vtoraya;48.569;134.580;20
+#RU;Kabardino-Balkariya Republic
+Chegem Vtoroy;43.596;43.599;110
+#RU;Khabarovsk
+Khabarovsk Vtoroy;48.438;135.130;26
+#RU;Kursk Oblast
+Ponyri Vtoryye;52.280;36.225;46
+#RU;Moscow Oblast
+Gorki Vtoryye;55.726;37.163;30
+#RU;Primorye
+Kiparisovo-Vtoroye;43.446;131.934;7
+#RU;Tambov Oblast
+Gavrilovka Vtoraya;52.877;42.771;27
+#SK;Trenčín Region
+Lehota pod Vtáčnikom;48.691;18.599;38
+Kamenec pod Vtáčnikom;48.673;18.551;18
+

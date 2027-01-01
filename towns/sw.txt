@@ -1,0 +1,270 @@
+#AG;Saint Paul Parish
+Swetes;17.050;-61.801;18
+#AU;New South Wales
+Swansea;-33.088;151.637;50
+Swansea Heads;-33.097;151.655;6
+#AU;Tasmania
+Swansea;-42.123;148.074;9
+#AU;Victoria
+Swan Hill;-35.338;143.554;115
+Swan Reach;-37.833;147.867;7
+#AU;Western Australia
+Swan View;-31.883;116.050;77
+Swanbourne;-31.969;115.767;40
+Middle Swan;-31.850;116.017;28
+West Swan;-31.846;115.989;9
+Upper Swan;-31.770;116.027;6
+#BZ;Corozal District
+Swasey Branch Barquedier;18.188;-88.472;6
+#CA;Alberta
+Sweet Grass;53.462;-113.525;26
+Swan Hills;54.717;-115.402;19
+#CA;Manitoba
+Swan River;52.106;-101.268;42
+#CA;Ontario
+High Park-Swansea;43.645;-79.468;239
+#CI;Woroba
+Swanso;8.350;-5.900;8
+#GB;England
+Swanage;50.608;-1.957;105
+Swaffham;52.648;0.686;73
+Swillington;53.768;-1.417;31
+Swanmore;50.944;-1.180;27
+Swavesey;52.302;-0.005;25
+Sway;50.787;-1.603;24
+Swineshead;52.945;-0.159;22
+Swarthmoor;54.185;-3.117;11
+Swaffham Prior;52.254;0.296;8
+Swinefleet;53.691;-0.835;8
+Swaffham Bulbeck;52.238;0.277;7
+Swimbridge;51.053;-3.971;7
+Swarland;55.324;-1.745;6
+Hanley Swan;52.084;-2.274;6
+Swardeston;52.576;1.248;6
+Swainby;54.413;-1.267;6
+Swinford;52.410;-1.165;6
+Swineshead;52.280;-0.450;0
+Swindon;51.924;-2.098;0
+Swallowfield;51.379;-0.958;0
+#GH;Eastern
+Akim Swedru;5.894;-1.016;100
+#ID;Bali
+Banjar Swastika;-8.432;114.860;0
+#ID;Lampung
+Swastika Buana;-4.798;105.511;21
+#IE;Connacht
+Swinford;53.939;-8.943;14
+#IN;Madhya Pradesh
+Swroop Nagar;23.827;77.942;73
+#IN;Tamil Nadu
+Swāmimalai;10.957;79.329;73
+#MM;Yangon
+Peik Swei;16.726;96.069;25
+#MT;Eastern
+Swieqi;35.922;14.480;145
+#NL;Flevoland
+Swifterbant;52.568;5.643;65
+#NL;Friesland
+Sweagerbosk;53.248;6.047;6
+#NL;Limburg
+Swolgen;51.492;6.118;9
+Sweikhuizen;50.954;5.847;6
+Swartbroek;51.230;5.774;6
+#NZ;Canterbury
+Swannanoa;-43.383;172.467;10
+#PL;Greater Poland
+Święciechowa;51.855;16.498;26
+#PL;Kujawsko-Pomorskie
+Świekatowo;53.419;18.097;11
+Świedziebnia;53.152;19.555;10
+Świecie nad Osą;53.444;19.102;9
+#PL;Lesser Poland
+Świątniki Górne;49.934;19.954;21
+Swarzów;50.195;20.956;8
+Świnna Poręba;49.836;19.521;7
+#PL;Lower Silesia
+Rejon placu Świętego Macieja;51.121;17.038;441
+Przedmieście Świdnickie;51.101;17.035;139
+Świeradów-Zdrój;50.909;15.343;45
+Świerzawa;51.014;15.895;25
+Święta Katarzyna;51.026;17.115;20
+Swojczyce;51.116;17.125;12
+Świniary;51.196;16.980;7
+#PL;Lublin
+Świerże;51.217;23.735;10
+#PL;Lubusz
+Świdnica;51.888;15.390;14
+Swarzynice;52.001;15.752;6
+#PL;Mazovia
+Świercze;52.671;20.764;7
+#PL;Opole Voivodeship
+Swierkle;50.764;17.931;6
+Świerczów;50.960;17.759;5
+#PL;Pomerania
+Swarzewo;54.762;18.398;10
+#PL;Silesia
+Świerklany Górne;50.028;18.590;39
+Świerklaniec;50.442;18.937;38
+Świerklany Dolne;50.018;18.577;34
+Świnna;49.658;19.254;19
+Świętoszówka;49.805;18.900;6
+#PL;Subcarpathia
+Świlcza;50.072;21.898;30
+Świebodna;49.903;22.443;6
+#PL;Warmia-Masuria
+Świętajno;53.567;21.215;20
+Swiętajno;54.002;22.318;16
+Świątki;53.927;20.243;9
+#PL;West Pomerania
+Świerczewo;53.427;14.513;160
+Świerzno;53.965;14.965;7
+#PL;Łódź Voivodeship
+Świnice Warckie;52.041;18.918;15
+Góra Świętej Małgorzaty;52.057;19.320;4
+#PL;Świętokrzyskie
+Świniary Stare;50.537;21.531;6
+Świerczów;51.115;20.630;5
+#SG;
+Bukit Ho Swee Estate;1.288;103.830;144
+#US;Arizona
+Swift Trail Junction;32.730;-109.714;29
+#US;Arkansas
+Sweet Home;34.686;-92.242;8
+Swifton;35.822;-91.128;8
+#US;Colorado
+Swink;38.014;-103.628;6
+#US;Georgia
+Swainsboro;32.597;-82.334;75
+#US;Illinois
+Swansea;38.534;-89.989;135
+#US;Indiana
+Sweetser;40.572;-85.769;12
+Cordry Sweetwater Lakes;39.305;-86.118;11
+Swayzee;40.508;-85.826;10
+#US;Iowa
+Swisher;41.846;-91.693;9
+Swea City;43.384;-94.315;5
+#US;Louisiana
+Swartz;32.569;-91.985;45
+#US;Maine
+Swanville;44.521;-68.998;14
+New Sweden Station;46.954;-68.101;6
+#US;Massachusetts
+Swampscott;42.471;-70.918;138
+#US;Michigan
+Swartz Creek;42.957;-83.831;56
+#US;Missouri
+Sweet Springs;38.964;-93.415;15
+#US;New Hampshire
+Swanzey;42.870;-72.282;72
+West Swanzey;42.870;-72.322;13
+#US;New Jersey
+Swedesboro;39.748;-75.310;26
+#US;North Carolina
+Swannanoa;35.598;-82.400;46
+Swansboro;34.688;-77.119;31
+Swepsonville;36.021;-79.361;12
+Swanquarter;35.406;-76.329;3
+#US;Ohio
+Swanton;41.589;-83.891;39
+#US;Oregon
+Sweet Home;44.398;-122.736;93
+#US;Pennsylvania
+Swissvale;40.424;-79.883;89
+Swarthmore;39.902;-75.350;62
+Swoyersville;41.292;-75.875;50
+Swartzville;40.233;-76.078;23
+Swedeland;40.088;-75.331;15
+#US;South Carolina
+Swansea;33.738;-81.098;9
+#US;Tennessee
+Sweetwater;35.601;-84.461;59
+#US;Texas
+Sweetwater;32.471;-100.406;108
+Camp Swift;30.191;-97.292;64
+Sweeny;29.039;-95.699;38
+#US;Vermont
+Swanton;44.918;-73.124;24
+#US;Washington
+White Swan;46.383;-120.731;8
+Swede Heaven;48.284;-121.728;8
+#US;West Virginia
+Switzer;37.793;-81.988;6
+#ZA;Limpopo
+Swartklip;-24.936;27.158;42
+#ZA;Mpumalanga
+Swalluwnest;-26.232;30.871;25
+#ZA;North West
+Swartruggens;-25.650;26.689;126
+#ZA;Northern Cape
+Swartkop;-28.519;21.204;20
+
+swrmw;Saurimo;AO
+swmbh angwla;Sumbe;AO
+swmby;Sumbe;AO
+swmghayt;Sumgayit;AZ
+swmghayyt;Sumgayit;AZ
+swfya;Sofia;BG
+swfyh;Sofia;BG
+swpyh;Sofia;BG
+swkrh;Sucre;BO
+swkry;Sucre;BO
+swqrh;Sucre;BO
+swry;Surrey;CA
+swijeou si;Tongshan;CN
+swyzhw;Suizhou;CN
+swynyng;Suining;CN
+swzgyahcuengh;Shijiazhuang;CN
+swabue;Shanwei;CN
+swatow;Shantou;CN
+swjw;Suzhou;CN
+swzhw;Suzhou;CN
+swang yasan si;Shuangyashan;CN
+swnjyangh;Shenyang;CN
+swijeou si;Xuzhou;CN
+swswta;Cúcuta;CO
+swhaj;Sohag;EG
+swys;Suez;EG
+swyyz;Suez;EG
+swyz;Suez;EG
+swya;Sevilla;ES
+swydad lynyal;Ciudad Lineal;ES
+swyndwn;Swindon;GB
+swyyndwn;Swindon;GB
+swansy;Swansea;GB
+swanzy;Swansea;GB
+swwnsy;Swansea;GB
+swrakarta;Surakarta;ID
+swrabaya;Surabaya;ID
+swrbyh;Surabaya;ID
+swkabwmy;Sukabumi;ID
+swydd de dulyn;South Dublin;IE
+swlymnyh;Sulaymaniyah;IQ
+swyta awsaka;Suita;JP
+swyyta awsaka;Suita;JP
+swwn;Suwon;KR
+swwwn;Suwon;KR
+swimkenteu;Shymkent;KZ
+swbang jaya;Subang Jaya;MY
+swbangh jaya;Subang Jaya;MY
+swkwtw;Sokoto;NG
+swsnwbyz;Sosnowiec;PL
+swrghwt;Surgut;RU
+swrgwt;Surgut;RU
+swyapangw;Soyapango;SV
+swsh;Sousse;TN
+swst;Sousse;TN
+swmbawanga;Sumbawanga;TZ
+swmbawanja;Sumbawanga;TZ
+swngya;Songea;TZ
+swnjya;Songea;TZ
+swmy;Sumy;UA
+swastwpwl;Sevastopol;UA
+swlt lyyq syty;Salt Lake City;US
+swk trang;Sóc Trăng;VN
+swk tranj;Sóc Trăng;VN
+swwtw;Soweto;ZA
+swwytw;Soweto;ZA
+swytw;Soweto;ZA
+swlwyzy;Solwezi;ZM
+swlwzy;Solwezi;ZM

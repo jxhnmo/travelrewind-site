@@ -1,0 +1,339 @@
+#AF;Logar
+Ḩukūmatī Azrah;34.174;69.646;125
+#AM;Ararat
+Azatavan;39.986;44.506;30
+Azatashen;40.136;44.417;8
+#AM;Shirak
+Azatan;40.720;43.827;57
+#AM;Tavush
+Azatamut;40.988;45.207;29
+#AM;Vayots Dzor
+Azatek;39.650;45.439;5
+#AR;Misiones
+Cerro Azul;-27.634;-55.497;53
+Azara;-28.061;-55.677;44
+Pozo Azul;-26.346;-54.152;35
+#BH;Southern Governorate
+Az Zallāq;26.047;50.486;91
+#BO;Chuquisaca Department
+Azurduy;-20.106;-64.414;0
+#BR;Bahia
+Floresta Azul;-14.860;-39.660;106
+#BR;Maranhão
+São Domingos do Azeitão;-6.813;-44.644;80
+#BR;Minas Gerais
+Serra Azul de Minas;-18.363;-43.170;38
+Campo Azul;-16.504;-44.811;37
+#BR;Paraná
+Céu Azul;-25.147;-53.849;118
+#BR;Rio Grande do Sul
+Barra do Rio Azul;-27.409;-52.410;17
+#BR;São Paulo
+Serra Azul;-21.311;-47.566;127
+#BY;Grodnenskaya
+Azyory;53.722;24.184;10
+#BY;Minsk
+Azyartso;53.840;27.392;12
+#CA;Ontario
+Azilda;46.550;-81.100;47
+#CI;Abidjan Autonomous District
+Azaguié Blida;5.526;-4.091;23
+#CI;Comoé District
+Azuretti;5.205;-3.778;15
+#CN;Gansu
+Azitan;34.709;103.313;69
+#DZ;Medea
+Aziz;35.823;2.452;125
+#ES;Andalusia
+Aznalcóllar;37.519;-6.270;58
+Aznalcázar;37.304;-6.250;36
+#ES;Aragon
+Azuara;41.258;-0.871;7
+Azara;42.070;-0.029;2
+Azlor;42.094;-0.046;2
+#ES;Basque Country
+Azpeitia;43.182;-2.267;148
+Azkoitia;43.177;-2.311;113
+#ES;Castille and León
+Miranda de Azán;40.888;-5.682;4
+Villanueva de Azoague;41.976;-5.664;3
+Ituero de Azaba;40.485;-6.693;3
+Puebla de Azaba;40.447;-6.746;3
+Campillo de Azaba;40.510;-6.687;2
+Carpio de Azaba;40.596;-6.647;1
+#ES;Castille-La Mancha
+Azután;39.786;-5.127;3
+#ES;Extremadura
+Azuaga;38.267;-5.683;82
+#ES;La Rioja
+Azofra;42.424;-2.801;3
+#ES;Navarre
+Azagra;42.300;-1.900;38
+Azuelo;42.608;-2.350;0
+#ES;Valencia
+Azuébar;39.833;-0.367;4
+#FR;Auvergne-Rhône-Alpes
+Lamure-sur-Azergues;46.063;4.492;11
+#FR;Bourgogne-Franche-Comté
+Azé;46.431;4.761;10
+#FR;Centre-Val de Loire
+Azay-le-Rideau;47.264;0.471;33
+Azay-sur-Cher;47.350;0.846;29
+Azé;47.851;0.998;10
+Azay-le-Ferron;46.851;1.071;10
+#FR;Grand Est
+Azerailles;48.489;6.695;8
+#FR;New Aquitaine
+Azay-le-Brûlé;46.401;-0.247;16
+Azay-sur-Thouet;46.625;-0.351;10
+Azerables;46.354;1.474;9
+#FR;Occitanie
+Azille;43.278;2.659;11
+Azereix;43.209;-0.008;9
+#FR;Pays de la Loire
+Azé;47.822;-0.683;33
+#GR;Thessaly
+Ázoros;40.001;22.079;7
+#HN;Cortés Department
+Agua Azul;14.917;-87.967;11
+Agua Azul Rancho;14.900;-87.950;10
+#HN;Intibucá Department
+Azacualpa;14.267;-88.383;10
+#HN;Santa Bárbara Department
+Azacualpa;15.344;-88.552;59
+#IL;Southern District
+‘Azriqam;31.751;34.695;17
+Kfar ‘Azza;31.484;34.533;7
+#IL;Tel Aviv
+Azor;32.024;34.806;131
+#IN;Assam
+Azara;26.124;91.612;88
+#IN;Kerala
+Azhikkal;11.940;75.305;81
+#IN;Tamil Nadu
+Azhagiapāndipuram;8.301;77.444;114
+#IQ;Duhok
+Taxe Cheya Azadiye;37.048;43.360;26
+#IR;Chaharmahal and Bakhtiari
+Āzādegān;32.682;50.481;8
+#IR;Golestan
+‘Azīzābād;37.541;55.695;5
+#IR;Hamadan Province
+Aznāv;34.300;48.858;54
+#IR;Isfahan
+Aznāvleh;33.106;50.116;6
+#IR;Khuzestan
+Āzādī;32.404;48.252;50
+#IR;Māzandarān
+‘Azīnābād;36.700;52.808;7
+#IR;Sistan and Baluchestan
+Āzmanābād;27.252;60.939;20
+#IR;West Azerbaijan
+‘Az̄āb;38.463;44.961;16
+#IT;Apulia
+Lido Azzurro;40.517;17.138;6
+#IT;Friuli Venezia Giulia
+Azzano Decimo;45.909;12.664;123
+#IT;Lombardy
+Azzano San Paolo;45.658;9.673;71
+Azzate;45.778;8.794;44
+Azzano Mella;45.455;10.117;29
+Azzano;45.981;9.203;10
+Azzio;45.885;8.709;8
+Azzanello;45.313;9.920;7
+Azzone;45.979;10.113;3
+#IT;Piedmont
+Azeglio;45.423;7.992;10
+Azzano d'Asti;44.873;8.267;3
+#IT;Tuscany
+Porto Azzurro;42.768;10.397;31
+#JO;Zarqa
+Al Azraq ash Shamālī;31.882;36.830;148
+Muthallath al Azraq;31.833;36.815;0
+#JP;Tokyo
+Azabu-jūban;35.656;139.735;64
+#KW;Al Asimah
+Az Zawr;29.442;48.275;58
+#MA;Beni Mellal-Khenifra
+Moulay Bou ’azza;33.226;-6.198;58
+#MA;Marrakesh-Safi
+Azgour;31.138;-8.315;0
+#MX;Chiapas
+Azteca;16.218;-93.946;18
+Aztlán;16.769;-92.923;11
+Agua Azul;16.814;-91.524;11
+El Azufre;17.204;-92.646;9
+Playa Azul;16.182;-91.608;6
+#MX;Guanajuato
+San José Agua Azul;20.486;-100.656;51
+#MX;Guerrero
+Azoyú;16.733;-98.602;42
+La Azozuca;16.821;-99.042;19
+Aztatepec;17.375;-99.281;10
+Huajojutla (El Azul);18.579;-99.573;9
+#MX;Hidalgo
+Barrio Aztlán;20.466;-98.086;10
+San Gabriel Azteca;19.880;-98.615;10
+#MX;Jalisco
+Los Azulitos;21.846;-101.965;22
+#MX;Michoacán
+Playa Azul;17.983;-102.350;31
+Santiago Azajo;19.708;-101.687;16
+Puerto Azul (Quinta Manzana de San Felipe);19.479;-100.397;6
+#MX;México
+Santo Domingo Aztacameca;19.782;-98.769;30
+Colonia Azteca;19.078;-99.654;16
+#MX;Nayarit
+San Felipe Aztatán;22.384;-105.419;45
+Puerta Azul;21.830;-105.171;8
+#MX;Oaxaca
+Cuapinolito (Azulillo);15.822;-96.318;13
+Fraccionamiento Loma Azul;16.795;-95.096;7
+El Azufre;15.988;-97.781;5
+#MX;Puebla
+San Andrés Azumiatla;18.904;-98.253;85
+Azumbilla;18.646;-97.398;39
+San Gregorio Aztotoacan;19.264;-98.492;25
+Amatitlán de Azueta;18.176;-98.076;16
+#MX;Querétaro
+Agua Azul;20.603;-100.204;23
+Jardines de Azucenas (La Floresta);20.633;-100.482;6
+#MX;San Luis Potosí
+Azogueros;22.598;-101.772;6
+#MX;Sinaloa
+Costa Azul;25.102;-108.137;15
+Flor Azul;25.869;-109.009;14
+#MX;Tabasco
+Azucena 3ra. Sección (El Triunfo);18.282;-93.686;7
+Aztlán 5ta. Sección (Palomillal);18.124;-92.644;7
+Sección 10 de Azucareros;17.954;-93.363;6
+Azucenita 1ra. Sección B;18.257;-93.632;6
+#MX;Tamaulipas
+Los Aztecas;22.500;-98.613;21
+El Barranco Azul;24.400;-99.116;6
+#MX;Tlaxcala
+El Carmen Aztama;19.230;-98.219;26
+San José Aztatla;19.310;-98.127;26
+#MX;Veracruz
+Villa Azueta;18.074;-95.712;68
+Arroyo Azul;18.823;-96.684;10
+Poza Azul de los Reyes;20.620;-97.686;10
+Cerro Azul;19.004;-96.799;9
+Jonotal Azteca;20.672;-98.106;8
+El Azotal;19.921;-97.004;6
+Donato Márquez Azuara;20.525;-97.364;5
+#NG;Borno State
+Azare;10.526;12.291;0
+#PA;Ngöbe-Buglé Comarca
+Bahía Azul;9.142;-81.894;4
+#PA;Panamá
+Cerro Azul;9.157;-79.421;13
+Unión de Azuero;9.158;-79.168;10
+#PE;Lima region
+Azángaro;-12.998;-75.837;2
+#PE;Puno
+Azángaro;-14.914;-70.198;133
+#PE;San Martín Department
+Segunda Jerusalén - Azunguillo;-5.989;-77.277;64
+#PH;Central Visayas
+Azagra;9.478;123.137;47
+#PS;West Bank
+‘Azzūn;32.175;35.058;77
+Az Zaytūnīyah;31.954;35.162;61
+Az Zāwiyah;32.096;35.040;49
+Az Zabābidah;32.387;35.324;38
+Az Za‘ayyim;31.789;35.265;34
+‘Azmūţ;32.223;35.310;26
+Azun Atme;32.122;35.020;17
+Az Zubaydāt;32.173;35.530;14
+Az Zāwiyah;32.376;35.232;8
+#PT;Aveiro
+Oliveira de Azemeis;40.841;-8.476;118
+#PT;Leiria
+Azoia;39.714;-8.831;8
+#PT;Lisbon
+Azinhaga;39.050;-9.350;50
+Azueira;39.007;-9.289;44
+Azoia;38.776;-9.477;23
+Azenhas do Mar;38.841;-9.458;8
+#PT;Porto
+Azevedo;41.150;-8.567;140
+Azenha;41.077;-8.625;123
+#PT;Santarém
+Azinhaga;39.349;-8.530;16
+#RO;Prahova
+Azuga;45.450;25.550;50
+#RU;Krasnodar Krai
+Azovskaya;44.791;38.626;40
+#RU;Mariy-El Republic
+Azanovo;56.718;48.224;18
+#RU;Omsk Oblast
+Azovo;54.705;73.024;53
+#RU;Sverdlovsk Oblast
+Azanka;58.040;64.789;32
+#SA;Jazan Region
+Az̧ Z̧abyah;17.118;42.667;113
+#SY;Aleppo
+Az Zarbah;36.068;36.980;0
+#SY;Hama
+Az Ziyārah;35.685;36.339;0
+#TN;Nabeul Governorate
+Zaouiet Azmour;36.924;11.008;51
+#TR;Aydın
+Azizabat;37.877;28.567;5
+#TR;Burdur
+Aziziye;37.424;30.256;5
+#TR;Kastamonu
+Azdavay;41.643;33.300;33
+#TR;Mardin
+Aşağı Azıklı;37.245;40.682;6
+#UA;Crimea
+Azovske;45.586;34.567;37
+#UA;Donetsk
+Azotne;48.011;37.736;166
+#UA;Kherson
+Azovske;46.264;34.864;23
+#UA;Zaporizhzhia
+Rayon Azmol;46.768;36.769;53
+Azovs'ke;46.804;36.679;25
+Azov;47.453;37.116;9
+#US;Florida
+Azalea Park;28.541;-81.301;126
+#US;New Mexico
+Aztec;36.822;-107.993;61
+#US;Texas
+Azle;32.895;-97.546;117
+#US;Wisconsin
+Aztalan;43.073;-88.862;15
+#UY;Maldonado
+Pan de Azúcar;-34.779;-55.236;66
+#UY;Rocha Department
+Costa Azul;-34.629;-54.153;11
+#YE;Al Bayda
+Az Zāhir;13.967;45.483;0
+#YE;Al Hudaydah
+Az Zuhrah;15.724;42.996;0
+Az Zaydīyah;15.330;43.006;0
+#YE;Al Jawf
+Az Zāhir;16.317;44.495;0
+#YE;Muhafazat Hadramaout
+Az̧ Z̧alī‘ah;15.017;48.017;0
+
+azyrw;Isiro;CD
+az zagazig;Zagazig;EG
+az zaqaziq;Zagazig;EG
+az zukhur;Az-Zuhūr;EG
+azotus;Ashdod;IL
+azimabad;Patna;IN
+az zarqa;Zarqa;JO
+az zawiya;Az Zāwīyah;LY
+aza zavi a;Az Zāwīyah;LY
+aza zaviyaha;Az Zāwīyah;LY
+azkapotzalko;Azcapotzalco;MX
+azzah;Gaza;PS
+azza;Gaza;PS
+azhyfsk;Izhevsk;RU
+azwsk;Izhevsk;RU
+azaura;Deir ez-Zor;SY
+azmir;İzmir;TR
+azmyr;İzmir;TR

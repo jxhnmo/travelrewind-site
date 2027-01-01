@@ -1,0 +1,83 @@
+#BE;Flanders
+Uitkerke;51.307;3.137;79
+Uitbergen;51.022;3.955;20
+Uikhoven;50.924;5.719;12
+#BR;Bahia
+Uibaí;-11.337;-42.133;134
+#BR;Goiás
+Uirapuru;-14.285;-49.922;28
+#BR;Paraíba
+Uiraúna;-6.518;-38.412;149
+#BR;Roraima
+Uiramutã;4.596;-60.168;138
+#CH;Zurich
+Uitikon;47.369;8.457;33
+Uitikon / Waldegg;47.363;8.464;8
+Uitikon / Uitikon (Dorfkern);47.371;8.453;6
+Uitikon / Halde;47.372;8.456;6
+#DE;Saxony-Anhalt
+Uichteritz;51.207;11.922;15
+#EC;Esmeraldas
+Uimbí;0.958;-78.772;0
+#FI;Southwest Finland
+Uittamo;60.420;22.257;36
+#GB;Scotland
+Isle of South Uist;57.246;-7.333;18
+Isle of North Uist;57.606;-7.340;13
+#ID;East Nusa Tenggara
+Uitiuhtuan;-10.283;123.318;0
+Uiasa;-10.154;123.463;0
+Uitao;-10.191;123.407;0
+#KP;Chagang
+Ŭijin-dong;40.975;126.496;0
+#NA;Erongo Region
+Uis;-21.218;14.866;18
+#NL;Groningen
+Uithuizen;53.407;6.671;49
+Uithuizermeeden;53.414;6.724;28
+#NL;North Holland
+Uitgeest;52.529;4.710;135
+#NL;Utrecht
+De Uithof;52.085;5.175;28
+Uitweg;51.983;5.017;5
+#RO;Alba County
+Uioara de Jos;46.371;23.839;13
+#RO;Arges
+Uiasca;44.883;24.824;6
+#RO;Bihor County
+Uileacu de Criș;47.082;22.214;9
+Uileacu de Beiuș;46.685;22.221;8
+Uileacu de Munte;47.118;21.998;6
+#RO;Maramureş
+Someș-Uileac;47.459;23.228;10
+#RO;Mureș County
+Uila;46.931;24.619;6
+#RO;Sălaj County
+Uileacu Șimleului;47.279;22.754;5
+#RO;Timiș County
+Uivar;45.658;20.906;44
+Uihei;45.912;20.862;5
+#RU;Perm Krai
+Uinskoye;56.881;56.581;43
+#US;Utah
+Uintah;41.144;-111.923;13
+
+uije;Uíge;AO
+uizhe;Uíge;AO
+uindzur;Windsor;CA
+uinsor;Windsor;CA
+uindzori;Windsor;CA
+uinza;Windsor;CA
+uinipeg;Winnipeg;CA
+uinnipeg;Winnipeg;CA
+ui lam chhi;Weinan;CN
+ui hai;Weihai;CN
+uisibada;Wiesbaden;DE
+uijeongbu;Uijeongbu-si;KR
+uintofukku;Windhoek;NA
+uichita;Wichita;US
+uichito;Wichita;US
+uichyta;Wichita;US
+uinston sejlem;Winston-Salem;US
+uinstun sejlum;Winston-Salem;US
+uitenhage;Kariega;ZA

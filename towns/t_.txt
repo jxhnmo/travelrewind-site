@@ -1,0 +1,54 @@
+#NL;Gelderland
+t Harde;52.416;5.879;67
+t Loo;52.444;5.951;13
+#NL;North Brabant
+'t Hofke;51.449;5.519;35
+#NL;North Holland
+'t Zand;52.837;4.756;28
+t Veld;52.740;4.857;23
+t Kruis;52.651;4.844;7
+#NL;Utrecht
+t Goy;52.002;5.224;5
+
+t u lu fan;Turpan;CN
+t urfang;Turpan;CN
+t ung nan;Zitong;CN
+t ung shan;Tongshan;CN
+t un ch i;Huangshan;CN
+t un hsi;Huangshan;CN
+t ung ling;Tongling;CN
+t ien chin;Tianjin;CN
+t eng;Chengtangcun;CN
+t ang shan chen;Tangshan;CN
+t ang shan shih;Tangshan;CN
+t ang ho;Tanghe;CN
+t ang ku;Tanggu;CN
+t ai;Taizhou;CN
+t ai yuan shih;Taiyuan;CN
+t ai ts ang;Taicang;CN
+t ai an hsien;Tai’an;CN
+t ai an shih;Tai’an;CN
+t ung ch uan;Tongchuanshi;CN
+t ung chou;Nantong;CN
+t a ho;Luohe;CN
+t ien men;Jingling;CN
+t su hsiung fu;Chuxiong;CN
+t ciw;Chaozhou;CN
+t sang chou shih;Cangzhou;CN
+t ung liang;Bachuan;CN
+t ung liao;Tongliao;CN
+t ou tao chiang;Tonghua;CN
+t ung hua;Tonghua;CN
+t e ling;Tieling;CN
+t ieh ling;Tieling;CN
+t a kou;Lingyuan;CN
+t a k a ta;Longshan;CN
+t ao an;Baicheng;CN
+t ao yen;Baicheng;CN
+t flis;Tbilisi;GE
+t weiyr;Tver;RU
+t ai pei;Taipei;TW
+t ai nan;Tainan;TW
+t kope;Tacoma;US
+t kopt;Tacoma;US
+t p ho chi minh;Ho Chi Minh City;VN

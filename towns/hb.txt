@@ -1,0 +1,4 @@
+#CZ;Central Bohemia
+Dolní Hbity;49.657;14.170;8
+
+hbrwbsq;Khabarovsk;RU

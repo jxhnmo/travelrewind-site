@@ -1,0 +1,90 @@
+#AR;Entre Rios
+Ubajay;-31.795;-58.315;23
+#AT;Styria
+Übelbach;47.225;15.236;11
+Übersbach;47.023;16.055;7
+Land-Übelbach;47.221;15.259;6
+#AT;Vorarlberg
+Übersaxen;47.253;9.671;6
+#BR;Mato Grosso
+Nova Ubiratã;-13.033;-55.255;121
+#BR;Minas Gerais
+Ubaporanga;-19.635;-42.106;130
+Ubaí;-16.285;-44.778;117
+#BR;Rio Grande do Sul
+Ubiretama;-28.046;-54.681;20
+#BR;São Paulo
+Ubarana;-21.166;-49.718;54
+Ubirajara;-22.527;-49.663;51
+#CA;Quebec
+Saint-Ubalde;46.750;-72.266;15
+#CO;Cundinamarca
+Ubalá;4.748;-72.537;19
+Ubaque;4.487;-73.937;10
+Ubalá;4.744;-73.535;0
+#DE;Baden-Wurttemberg
+Ubstadt-Weiher;49.163;8.632;127
+Bad Überkingen;48.600;9.796;40
+#DE;Bavaria
+Übersee;47.817;12.483;49
+#DE;North Rhine-Westphalia
+Überruhr-Holthausen;51.418;7.085;82
+#DE;Rheinland-Pfalz
+Urbach-Überdorf;50.557;7.587;16
+Übereisenbach;50.000;6.150;1
+#DE;Saarland
+Überherrn;49.242;6.698;121
+#ES;Basque Country
+Ubide;43.024;-2.688;0
+#FR;Grand Est
+Uberach;48.850;7.629;12
+#ID;Bali
+Banjar Ubud;-8.476;115.293;0
+#ID;East Nusa Tenggara
+Ubajami;-10.518;121.790;0
+#ID;Papua
+Ubrub;-3.713;140.880;0
+#IT;Lombardy
+Uboldo;45.615;9.004;98
+Ubiale Clanezzo;45.784;9.619;13
+Ubiale;45.783;9.617;8
+#JP;Kumamoto
+Ubuyama;33.000;131.239;14
+#JP;Tochigi
+Ubagai;36.550;140.067;150
+#MX;Chiapas
+Ubilio García;17.084;-91.472;13
+#NG;Borno State
+Uba;10.455;13.222;116
+#NL;Limburg
+Ubachsberg;50.853;5.949;14
+#PE;Moquegua Department
+Ubinas;-16.400;-70.867;5
+#PH;Central Visayas
+Ubay;10.056;124.473;38
+#PL;Subcarpathia
+Ubieszyn;50.164;22.580;7
+#PS;West Bank
+Al ‘Ubaydīyah;31.717;35.290;106
+#RS;Central Serbia
+Ub;44.456;20.074;0
+#RU;Novosibirsk Oblast
+Ubinskoye;55.307;79.682;59
+#SK;Košice Region
+Úbrež;48.786;22.132;9
+#SK;Prešov Region
+Ubľa;48.899;22.393;8
+#TH;Khon Kaen
+Khuean Ubonrat;16.753;102.632;0
+Ubonratana;16.753;102.632;0
+#US;Michigan
+Ubly;43.710;-82.932;8
+#YE;Al Hudaydah
+‘Ubāl;14.988;43.544;0
+
+uberlandija;Uberlândia;BR
+ubeleullanjia;Uberlândia;BR
+uberlandiya;Uberlândia;BR
+uberuranjia;Uberlândia;BR
+ubed;El Obeid;SD
+ubiana;Ljubljana;SI

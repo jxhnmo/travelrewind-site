@@ -1,0 +1,45 @@
+#AO;Zaire
+Mpala;-6.140;13.742;0
+#CI;Abidjan Autonomous District
+Mpody;5.578;-4.227;35
+#CI;Comoé District
+Mpossa;5.483;-2.850;42
+#CI;Denguélé District
+Mpana;10.268;-7.496;8
+#CI;Zanzan District
+Mpriti;7.572;-3.116;22
+#GH;Eastern
+Mpraeso;6.593;-0.735;90
+#KE;Lamu
+Mpeketoni;-2.389;40.698;60
+#LS;
+Mpharane;-30.017;27.550;22
+#LS;Quthing
+Mphaki;-30.194;28.130;20
+#ZA;KwaZulu-Natal
+Mpungamhlophe;-28.267;31.253;22
+#ZA;Mpumalanga
+Mphenyatsatsi;-24.838;31.044;22
+Mpakeni;-25.486;31.261;17
+
+mpakou;Baku;AZ
+mpournkas;Burgas;BG
+mpouzoumpoura;Bujumbura;BI
+mprazilia;Brasília;BR
+mpan nkoui;Bangui;CF
+mprazabil;Brazzaville;CG
+mponkota;Bogotá;CO
+mprno;Brno;CZ
+mpilephelnt;Bielefeld;DE
+mpermincham;Birmingham;GB
+mpelphast;Belfast;GB
+mpissaou;Bissau;GW
+mpari;Bari;IT
+mpiskek;Bishkek;KG
+mpamako;Bamako;ML
+mpwtw;Maputo;MZ
+mpisk;Biysk;RU
+mparnaoul;Barnaul;RU
+mpratislaba;Bratislava;SK
+mpanzaville;Soweto;ZA
+mploumphontein;Bloemfontein;ZA

@@ -1,0 +1,90 @@
+#BI;Gitega
+Mwaro;-3.511;29.703;37
+#KE;Nyeri County
+Mweiga;-0.320;36.902;36
+#KE;Taita Taveta
+Mwatate;-3.505;38.377;96
+#TZ;Kilimanjaro
+Mwembe;-4.150;37.850;90
+#TZ;Mbeya
+Mwaya;-9.550;33.950;76
+#TZ;Tanga
+Mwanga;-4.800;38.200;128
+#ZM;Luapula Province
+Mwense;-10.384;28.698;44
+
+mwsamdys;Mossamedes;AO
+mwsamyds;Mossamedes;AO
+mwghylyf;Mahilioŭ;BY
+mwgylb;Mahilioŭ;BY
+mwgylf;Mahilioŭ;BY
+mwgylyf;Mahilioŭ;BY
+mwhylb;Mahilioŭ;BY
+mwntral;Montréal;CA
+mwntryal;Montréal;CA
+mwdanjyang;Mudanjiang;CN
+mwntrya;Montería;CO
+mwntyrya;Montería;CO
+mwinseuteo;Münster;DE
+mwnstr;Münster;DE
+mwinhen;Munich;DE
+mwnkh;Munich;DE
+mwnykh;Munich;DE
+mwnshnghladbakh;Mönchengladbach;DE
+mwrsya;Murcia;ES
+mwrsyh;Murcia;ES
+mwstwls;Móstoles;ES
+mwstwlys;Móstoles;ES
+mwnblyyh;Montpellier;FR
+mwnplyh;Montpellier;FR
+mwnplyyh;Montpellier;FR
+mworiyah;Jerusalem;IL
+mwryh;Jerusalem;IL
+mwryna;Morena;IN
+mwmbay;Mumbai;IN
+mwmbyy;Mumbai;IN
+mwsl;Mosul;IQ
+mwswl;Mosul;IQ
+mwrywka;Morioka;JP
+mwmbasa;Mombasa;KE
+mwmbsh;Mombasa;KE
+mwnrwbyh;Monrovia;LR
+mwnrwfya;Monrovia;LR
+mwnrwwya;Monrovia;LR
+mwlmyn;Mawlamyine;MM
+mwrlya mychwakan;Morelia;MX
+mwrlyh;Morelia;MX
+mwrylya;Morelia;MX
+mwntry;Monterrey;MX
+mwntyry;Monterrey;MX
+mwnklwwa;Monclova;MX
+mwrydk;Muridke;PK
+mwrmansk;Murmansk;RU
+mwrmnsq;Murmansk;RU
+mwskva;Moscow;RU
+mwskw;Moscow;RU
+mwsqbh;Moscow;RU
+mwgadyshw;Mogadishu;SO
+mwgdysw;Mogadishu;SO
+mwghadyshw;Mogadishu;SO
+mwngadyshw;Mogadishu;SO
+mwqadyshw;Mogadishu;SO
+mwang nwntabwry;Mueang Nonthaburi;TH
+mwanj nwntabwry;Mueang Nonthaburi;TH
+mwamza;Mwanza;TZ
+mwansa;Mwanza;TZ
+mwshy;Moshi;TZ
+mwsy;Moshi;TZ
+mwrwghwrw;Morogoro;TZ
+mwrwgwrw;Morogoro;TZ
+mwdstw;Modesto;US
+mwdystw;Modesto;US
+mwrnw wly kalyfrnya;Moreno Valley;US
+mwrnw wly kalyfwrnya;Moreno Valley;US
+mwrynw faly;Moreno Valley;US
+mwrynw wyly;Moreno Valley;US
+mwntfydw;Montevideo;UY
+mwnth wydyw;Montevideo;UY
+mwntybydyw;Montevideo;UY
+mwtarh;Mutare;ZW
+mwtary;Mutare;ZW

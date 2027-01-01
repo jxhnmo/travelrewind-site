@@ -1,0 +1,30 @@
+#CI;Woroba
+Fwala;8.159;-7.506;7
+
+fwrmwza;Formosa;AR
+fwrtalyza;Fortaleza;BR
+fwrtalza;Fortaleza;BR
+fwz dw ayghwasw;Foz do Iguaçu;BR
+fwz dw lwachw;Foz do Iguaçu;BR
+fwzhw jyangshy;Fuzhou;CN
+fwzhwa;Fuzhou;CN
+fw jw;Fuzhou;CN
+fwjw;Fuzhou;CN
+fwzhw;Fuzhou;CN
+fwyang;Fuyang;CN
+fwshan;Foshan;CN
+fwshn;Fuxin;CN
+fwshwn;Fushun;CN
+fwbrtal;Wuppertal;DE
+fwnabashy;Honchō;JP
+fwkwyama;Fukuyama;JP
+fwkwka;Fukuoka;JP
+fwjysawa;Fujisawa;JP
+fwjy;Fuji;JP
+fwlwghda;Vologda;RU
+fwlghwghrad;Volgograd;RU
+fwljwjrad;Volgograd;RU
+fwr lamy;N'Djamena;TD
+fwrt wwrth;Fort Worth;US
+fwrt wayn;Fort Wayne;US
+fwntana;Fontana;US

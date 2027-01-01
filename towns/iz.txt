@@ -1,0 +1,249 @@
+#BA;Federation of B&H
+Izačić;44.875;15.783;41
+#BE;Wallonia
+Izel;49.694;5.374;18
+Izier;50.384;5.579;5
+#BR;Paraná
+Santa Izabel do Oeste;-25.821;-53.484;141
+#CI;Goh-Djiboua
+Izambré;6.265;-6.021;29
+#CO;Boyacá
+Iza;5.612;-72.979;7
+#EC;Tungurahua Province
+Izamba;-1.227;-78.586;0
+#ES;Andalusia
+Iznalloz;37.393;-3.528;70
+Iznájar;37.258;-4.308;49
+Iznatoraf;38.157;-3.032;12
+Iznate;36.783;-4.183;8
+#ES;Basque Country
+Izurtza;43.150;-2.633;3
+#ES;Castille and León
+Gumiel de Izán;41.773;-3.688;7
+Izagre;42.224;-5.257;2
+#ES;Navarre
+Iza;42.837;-1.729;7
+#FR;Auvergne-Rhône-Alpes
+Izeaux;45.335;5.425;20
+Izernore;46.214;5.552;18
+Izeron;45.144;5.372;7
+#FR;Bourgogne-Franche-Comté
+Izier;47.281;5.189;7
+Izeure;47.170;5.138;6
+#FR;Hauts-de-France
+Izel-lès-Équerchin;50.361;2.950;8
+Izel-lès-Hameau;50.317;2.533;7
+#FR;New Aquitaine
+Izon;44.921;-0.362;43
+#GT;Escuintla
+Iztapa;13.933;-90.707;40
+#HU;Borsod-Abaúj-Zemplén
+Izsófalva;48.300;20.667;17
+#HU;Bács-Kiskun
+Izsák;46.805;19.352;61
+#IR;Fars
+Īzad Khvāst;31.520;52.128;59
+#IR;Māzandarān
+Īzad Shahr;36.599;52.127;74
+#IT;Lombardy
+Izano;45.356;9.751;20
+#JP;Fukushima
+Izumizaki;37.159;140.297;63
+#JP;Niigata
+Izumozaki;37.533;138.683;41
+#JP;Okinawa
+Izena;26.917;127.931;15
+#MK;Lipkovo
+Izvor;42.203;21.578;10
+#MX;Chiapas
+1ra. Sección de Izapa;14.921;-92.171;13
+#MX;Guerrero
+Izotepec;17.585;-99.954;12
+#MX;Puebla
+Ízhuapa;18.384;-97.018;8
+#MX;San Luis Potosí
+Iztacapa;21.370;-98.942;13
+#MX;Sinaloa
+Las Grullas Margen Izquierda;25.854;-109.329;26
+#MX;Tabasco
+Chilapa 1ra. Sección (Margen Izquierda);18.216;-92.689;7
+#MX;Veracruz
+Loma del Izote (Mata Planta);18.624;-96.604;5
+#PE;Huancavelica
+Izcuchaca;-12.501;-74.997;6
+#PL;Kujawsko-Pomorskie
+Izbica Kujawska;52.421;18.763;28
+#PL;Lesser Poland
+Izdebnik;49.872;19.768;21
+#PL;Lublin
+Izbica;50.887;23.152;19
+#PL;Mazovia
+Izabelin;52.300;20.817;30
+Izabelin C;52.299;20.804;15
+#PL;Opole Voivodeship
+Izbicko;50.572;18.156;11
+#PS;West Bank
+‘Izbat Salmān;32.142;34.998;7
+#PT;Porto
+Santo Izidoro;41.211;-8.142;15
+#RO;Alba County
+Izvoarele;46.170;23.904;21
+#RO;Arges
+Izvoru;44.494;25.065;29
+Izvoru de Sus;44.817;24.650;26
+Izvorani;44.873;24.941;8
+#RO;Bacău County
+Izvoru Berheciului;46.583;27.217;17
+#RO;Bihor County
+Izbuc;46.440;22.468;7
+#RO;Buzău County
+Izvoru Dulce;45.342;26.777;11
+Izvoru Dulce;45.112;26.632;9
+Izvoru;45.192;26.592;3
+#RO;Cluj County
+Izvoru Crişului;46.833;23.100;16
+#RO;Dolj
+Izvoare;44.148;23.296;21
+Izvorul Rece;44.356;23.753;6
+#RO;Dâmbovița County
+Izvoarele;45.033;25.267;68
+Izvoru;44.609;25.374;7
+Izvoru;45.076;25.535;5
+#RO;Galați County
+Izvoarele;45.546;27.769;10
+#RO;Giurgiu County
+Izvoarele;44.034;25.775;48
+Izvoarele;44.170;26.314;15
+Izvoru;43.885;25.664;10
+Izvoru;44.510;25.541;9
+#RO;Gorj County
+Izvoarele;44.717;23.399;7
+#RO;Harghita County
+Izvoru Mureșului;46.627;25.683;8
+Izvorul Trotușului;46.483;25.942;7
+#RO;Iași County
+Izvoarele;47.042;26.902;15
+#RO;Ilfov
+Izvorani;44.699;26.121;6
+#RO;Maramureş
+Vadu Izei;47.933;23.883;28
+Vadu Izei;47.888;23.932;23
+Poienile Izei;47.700;24.117;10
+#RO;Mehedinți County
+Izvoru Bârzii;44.707;22.674;31
+Izimșa;44.178;22.956;13
+Izvoarele;44.310;22.663;12
+#RO;Mureș County
+Valea Izvoarelor;46.439;24.376;11
+#RO;Neamț County
+Izvoare;46.747;26.802;14
+Izvoare;46.910;26.470;11
+#RO;Olt
+Izbiceni;43.822;24.663;51
+Izvoarele;44.267;24.517;38
+Izvoru;44.428;24.250;9
+#RO;Prahova
+Izvoarele;45.284;26.001;23
+Coada Izvorului;44.858;25.819;11
+#RO;Suceava
+Izvoarele Sucevei;47.750;25.183;23
+#RO;Teleorman County
+Izvoarele;43.817;25.383;26
+#RO;Timiș County
+Izvin;45.800;21.461;14
+#RO;Tulcea County
+Izvoarele;45.033;28.533;38
+#RO;Vâlcea County
+Izvoru Rece;45.167;23.901;8
+Izvoru;44.729;24.173;7
+#RS;Vojvodina
+Izbište;45.023;21.184;21
+#RU;Jewish Autonomous Oblast
+Izvestkovyy;48.980;131.555;22
+#RU;Kaluga Oblast
+Iznoski;54.988;35.309;19
+#RU;Komi
+Izhma;65.008;53.911;36
+#RU;Krasnodar Krai
+Orël-Izumrud;43.460;39.924;46
+#RU;Kuzbass
+Izhmorskiy;56.192;86.642;60
+#RU;Leningradskaya Oblast'
+Bol’shaya Izhora;59.938;29.569;37
+#RU;Lipetsk Oblast
+Izmalkovo;52.688;37.966;41
+#RU;Moscow
+Izmaylovo;55.797;37.782;1040
+#RU;Moscow Oblast
+Izmaylovo;55.564;37.643;16
+#RU;Penza Oblast
+Bol’shaya Izhmora;53.555;42.833;9
+#RU;Pskov Oblast
+Novyy Izborsk;57.771;27.973;15
+Izborsk;57.708;27.863;10
+#RU;Ryazan Oblast
+Izhevskoye;54.557;40.875;37
+#RU;St. Petersburg
+Ust’-Izhora;59.812;30.581;14
+#RU;Sverdlovsk Oblast
+Izumrud;57.079;61.399;13
+#RU;Tver Oblast
+Izoplit;56.626;36.222;43
+#RU;Ulyanovsk
+Izmaylovo;53.721;47.246;31
+#SI;Municipality of Beltinci
+Ižakovci;46.589;16.221;8
+#SI;Municipality of Izola
+Izola;45.537;13.660;112
+#SI;Municipality of Zagorje ob Savi
+Izlake;46.150;14.950;12
+#SK;Nitra Region
+Iža;47.752;18.228;18
+#ST;São Tomé Island
+Obo Izaquente;0.320;6.689;8
+#SY;Aleppo
+Dārat ‘Izzah;36.282;36.852;0
+#SY;Daraa
+Izra‘;32.867;36.251;139
+#TR;Istanbul
+İzzettin;41.177;28.504;12
+#TR;İzmir Province
+İzkent;38.512;27.065;63
+#UA;Crimea
+Izobilne;44.703;34.354;23
+Izumrudne;45.737;34.413;19
+Izyumovka;45.044;35.137;11
+Izobilne;45.570;34.945;10
+#UA;Kharkiv
+Izyumske;49.270;37.810;7
+#UA;Luhansk
+Izvaryne;48.288;39.896;16
+#UA;Zakarpattia
+Iza;48.215;23.329;52
+Izky;48.650;23.365;12
+#UZ;Andijan Region
+Izboskan;41.038;72.337;68
+#ZA;KwaZulu-Natal
+Izingolweni;-30.784;30.123;0
+
+iziro;Isiro;CD
+izlingtan;Islington;GB
+izurinton;Islington;GB
+izliten;Zliten;LY
+izcalli;Cuautitlán Izcalli;MX
+iztapaluca;Ixtapaluca;MX
+iztaoalaoa;Iztapalapa;MX
+iztakalko;Iztacalco;MX
+iztochen jerusalim;East Jerusalem;PS
+izevsk;Izhevsk;RU
+izewsk;Izhevsk;RU
+izhau;Izhevsk;RU
+izhehusk;Izhevsk;RU
+izhevs k;Izhevsk;RU
+izhkar;Izhevsk;RU
+izjefsk;Izhevsk;RU
+izjevsk;Izhevsk;RU
+izsevszk;Izhevsk;RU
+izamira;İzmir;TR
+izumiru;İzmir;TR
+iztochen london;East London;ZA

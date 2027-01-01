@@ -1,0 +1,125 @@
+#AM;Yerevan
+Ajapnyak;40.199;44.471;1228
+#BD;Sylhet Division
+Ajmiriganj;24.557;91.242;135
+#BR;Rio Grande do Sul
+Ajuricaba;-28.239;-53.771;67
+#ES;Castille and León
+Velilla de los Ajos;41.491;-2.256;0
+#ES;Castille-La Mancha
+Ajofrín;39.711;-3.982;22
+#ES;La Rioja
+Ajamil;42.167;-2.488;1
+#ES;Madrid
+Ajalvir;40.532;-3.478;31
+#FR;New Aquitaine
+Ajain;46.207;1.997;10
+#GW;Bissau
+Ajuda;11.860;-15.614;104
+#HN;Comayagua Department
+Ajuterique;14.383;-87.710;114
+#HU;Szabolcs-Szatmár-Bereg
+Ajak;48.177;22.063;40
+#ID;East Java
+Ajung;-8.206;113.656;0
+Ajung;-8.133;113.821;0
+#IN;Karnataka
+Ajjampur;13.728;76.007;108
+#IN;Maharashtra
+Ajani Khurd;18.620;76.941;12
+Ajani Budruk;20.586;77.152;10
+Ajani;18.256;77.137;9
+Ajani Khurd;20.573;77.139;5
+#IN;Punjab
+Ajtāni;31.053;75.533;7
+#IR;Alborz Province
+Ājīn Dojīn;35.992;50.836;10
+#IR;Ardabil Province
+Ajīrlū;39.621;47.918;43
+#IR;East Azerbaijan
+Ajab Shir Military Garrison;37.491;45.926;54
+#IR;Gilan Province
+Ājī Būzāyeh;37.345;49.772;6
+#JP;Aomori
+Ajigasawa;40.774;140.203;96
+#JP;Nagano
+Ajima;35.517;137.883;60
+#JP;Osaka
+Ajiharacho;34.667;135.528;13
+#MA;Fes-Meknes
+Ajdir;34.743;-3.976;16
+#MA;Tanger-Tetouan-Al Hoceima
+Ajdir;35.195;-3.912;58
+#MX;Chiapas
+Ajilhó;16.984;-92.938;13
+#MX;Guerrero
+Ajuchitlán del Progreso;18.152;-100.484;63
+Ajuatetla;17.782;-99.074;6
+#MX;Hidalgo
+Ajacuba;20.093;-99.122;72
+#MX;Jalisco
+Ajijic;20.300;-103.261;114
+#MX;Michoacán
+Ajuno;19.513;-101.722;17
+#MX;México
+Santa María Ajoloapan;19.977;-99.045;92
+#MX;Puebla
+San Luis Ajajalpan;18.936;-97.934;24
+Santa Cruz Ajajalpan;18.952;-97.950;14
+Ajocotzingo;19.816;-97.482;6
+#MX;Querétaro
+Ajuchitlán;20.708;-100.021;55
+Ajuchitlancito;20.476;-100.216;32
+#MX;San Luis Potosí
+Ajuatitla Primera Sección;21.516;-98.907;5
+#MX;Veracruz
+Los Ajos;21.193;-98.145;10
+#MY;Terengganu
+Ajil;5.083;103.086;39
+#NG;Anambra
+Ajalli;6.044;7.209;0
+#NG;Kano State
+Ajingi;11.968;9.037;0
+#NG;Kogi State
+Ajaka;7.174;6.825;0
+#NG;Kwara State
+Ajasse Ipo;8.233;4.817;127
+#NG;Oyo State
+Ajaawa;7.931;4.127;0
+#PE;Puno
+Ajoyani;-14.230;-70.224;0
+#PH;Western Visayas
+Ajuy;11.172;123.020;87
+#PS;West Bank
+‘Ajjah;32.361;35.196;50
+‘Ajjūl;32.022;35.180;12
+#PT;Azores
+Fenais da Ajuda;37.851;-25.324;11
+#PT;Lisbon
+Ajuda;38.700;-9.208;143
+#SI;Municipality of Ajdovščina
+Ajdovščina;45.886;13.909;68
+#TM;Balkan
+Ajyýap;37.420;54.158;40
+#US;Arizona
+Ajo;32.372;-112.861;33
+
+ajma;Ajman;AE
+ajamana;Ajman;AE
+ajuman;Ajman;AE
+ajmsbitel;Eimsbüttel;DE
+ajmsbjuttel;Eimsbüttel;DE
+ajyn;Ujjain;IN
+ajni;Nagpur;IN
+ajamera;Ajmer;IN
+ajamira;Ajmer;IN
+ajimeleu;Ajmer;IN
+ajmir;Ajmer;IN
+ajmyr;Ajmer;IN
+ajumeru;Ajmer;IN
+ajzol;Aizawl;IN
+ajarthala;Agartala;IN
+aja ja u iyaha;Az Zāwīyah;LY
+ajndkhoven;Eindhoven;NL
+ajntoven;Eindhoven;NL
+ajalo;Oslo;NO

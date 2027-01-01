@@ -1,0 +1,488 @@
+#AF;Badakhshan
+Zīrakī;37.592;70.558;0
+#AF;Herat
+Zindah Jān;34.343;61.747;104
+#AF;Kandahar
+Zīārat-e Shāh Maqşūd;31.985;65.474;0
+#AF;Paktika
+Zīṟūk ‘Alāqahdārī;33.158;69.313;0
+#AO;Cabinda
+Tando Zinze;-5.367;12.500;0
+#AT;Burgenland
+Sankt Andrä am Zicksee;47.784;16.942;14
+Zillingtal;47.814;16.409;11
+#AT;Lower Austria
+Zistersdorf;48.543;16.761;29
+Ziersdorf;48.530;15.927;16
+Zillingdorf;47.850;16.333;12
+Zillingdorf-Bergwerk;47.844;16.381;9
+#AT;Salzburg
+Zilling;47.850;13.100;6
+#AT;Styria
+Kulm am Zirbitz;47.058;14.487;3
+#AT;Tyrol
+Zirl;47.274;11.240;83
+Aschau im Zillertal;47.266;11.895;18
+Zell am Ziller;47.233;11.883;18
+Ramsau im Zillertal;47.204;11.875;17
+Ried im Zillertal;47.300;11.867;12
+Hart im Zillertal;47.351;11.865;9
+Strass im Zillertal;47.396;11.820;8
+Bruck am Ziller;47.390;11.851;6
+#AT;Upper Austria
+Steinbach am Ziehberg;47.893;14.030;9
+#AU;Queensland
+Zillmere;-27.356;153.045;89
+Zilzie;-23.289;150.798;27
+#BA;Federation of B&H
+Živinice;44.449;18.650;136
+Gornje Živinice;44.429;18.617;47
+#BA;Srpska
+Živinice;44.548;17.374;37
+Živinice;44.963;17.941;13
+#BE;Flanders
+Zingem;50.904;3.653;66
+Zichem;51.002;4.983;65
+Zichen-Zussen-Bolder;50.794;5.625;32
+Zillebeke;50.835;2.922;21
+Scherpenheuvel-Zichem;51.010;4.975;0
+#BF;Plateau-Central
+Zitenga;12.748;-1.310;0
+#CH;Bern
+Zimmerwald;46.881;7.477;8
+#CH;Grisons
+Zizers;46.936;9.565;30
+#CH;Zurich
+Oberwinterthur (Kreis 2) / Zinzikon;47.520;8.756;18
+Zimikon / Rütiwies;47.384;8.666;5
+#CI;Bas-Sassandra District
+Ziéagui;5.564;-6.907;71
+Ziwayo;5.695;-6.151;18
+#CI;Comoé District
+Zinzénou;6.881;-3.458;43
+#CI;Denguélé District
+Ziévaso;9.421;-7.586;13
+#CI;Goh-Djiboua
+Ziplignan;6.449;-5.840;88
+Zikisso;6.064;-5.702;68
+Ziki;5.760;-5.445;47
+Ziriwa;6.318;-6.180;26
+Zigopa;6.192;-5.770;16
+Zigrigbi;5.612;-5.423;11
+Zigbohouri;6.433;-5.921;9
+#CI;Lacs District
+Ziziessou;7.100;-5.076;18
+#CI;Montagnes
+Ziondrou Zibo;7.175;-7.396;17
+Ziombli;6.546;-8.375;15
+Gohouo-Zibiao;7.230;-7.359;12
+Ziglo;6.563;-7.796;8
+Béoua-Zibiao;7.152;-7.448;8
+Zilébli;6.329;-8.139;7
+Ziouébli;6.652;-8.440;6
+Zinampleu;6.886;-8.222;6
+#CI;Sassandra-Marahoue
+Zitta;6.751;-6.919;24
+Kaya-Ziduho;7.409;-6.048;18
+Ziguédia;6.756;-6.518;16
+Ziduho-Bouénou;7.383;-6.169;9
+Zigofla;7.551;-5.969;8
+Zikibouo;6.479;-6.327;8
+#CI;Savanes District
+Ziasso;10.000;-6.500;28
+Ziédougou;9.253;-6.488;13
+Zienkolo;9.488;-5.826;10
+#CN;Chongqing
+Zizhao;30.533;107.938;88
+Zili;29.566;107.371;0
+#CN;Guangdong
+Zicheng;23.647;115.177;0
+Zishi;23.932;115.351;0
+#CN;Guangxi
+Ziyuan;26.038;110.639;0
+#CN;Henan
+Ziyun;33.820;113.429;0
+#CN;Hubei
+Ziqiu;30.437;110.678;0
+Zilingpu;31.131;112.218;0
+Zijin;32.135;111.306;0
+Zishi;30.182;112.409;0
+#CN;Hunan
+Zilang;30.004;111.211;0
+Ziliang;25.229;112.090;0
+#CN;Jiangxi
+Zixi;28.069;117.784;0
+Zishan;25.960;115.541;0
+Zibu;28.853;116.863;0
+Zixiao;27.018;116.283;0
+Zihu;28.906;118.155;0
+#CN;Qinghai
+Ziketan;35.586;99.988;0
+#CN;Shaanxi
+Ziwu;34.058;108.894;0
+#CN;Shanxi
+Zirun;39.303;112.684;0
+#CN;Sichuan
+Zitong;30.750;103.697;0
+#CN;Tibet
+Zito;30.739;95.836;0
+Zijin;28.920;89.533;0
+#CN;Xinjiang
+Zirefuxiati;38.216;77.034;105
+#CO;Cundinamarca
+Zipacón;4.759;-74.380;15
+#CZ;Central Bohemia
+Žiželice;50.132;15.393;13
+Žižice;50.246;14.154;8
+Žilina;50.100;14.006;7
+#CZ;Moravian-Silesian Region
+Dolní Životice;49.897;17.780;11
+Hladké Životice;49.683;17.957;9
+Životice u Nového Jičína;49.560;18.045;7
+#CZ;Pardubice Region
+Žichlínek;49.884;16.636;10
+Živanice;50.062;15.649;8
+#CZ;Plzeň Region
+Žihle;50.045;13.375;13
+Žinkovy;49.483;13.489;9
+Žichovice;49.267;13.628;7
+Žihobce;49.215;13.632;7
+#CZ;South Bohemian Region
+Žimutice;49.204;14.510;6
+#CZ;South Moravian
+Židlochovice;49.040;16.619;37
+Moravský Žižkov;48.833;16.931;15
+#CZ;Vysocina
+Žirovnice;49.253;15.188;31
+#CZ;Ústí nad Labem Region
+Žitenice;50.555;14.157;14
+#DE;Baden-Wurttemberg
+Zimmern ob Rottweil;48.167;8.594;61
+Zimmern unter der Burg;48.221;8.719;0
+#DE;Bavaria
+Ziemetshausen;48.292;10.535;30
+Ziertheim;48.652;10.399;10
+#DE;Brandenburg
+Ziesar;52.266;12.290;29
+Ziltendorf;52.206;14.624;16
+Zichow;53.189;14.038;6
+#DE;Hesse
+Groß-Zimmern;49.874;8.829;139
+Zierenberg;51.369;9.302;68
+#DE;Mecklenburg-Vorpommern
+Ostseebad Zinnowitz;54.076;13.909;42
+Zingst;54.436;12.689;32
+Ziesendorf;53.994;12.039;14
+Ziegendorf;53.296;11.814;8
+Zierow;53.926;11.376;7
+Zirchow;53.891;14.139;7
+Zickhusen;53.759;11.414;6
+#DE;Rheinland-Pfalz
+Zilshausen;50.117;7.383;3
+Ziegenhain;50.683;7.533;1
+Zimmerschied;50.350;7.783;1
+#DE;Saxony
+Zinna;51.568;12.954;17
+#DE;Saxony-Anhalt
+Zielitz;52.290;11.676;22
+Ziegelroda;51.333;11.466;9
+#DE;Schleswig-Holstein
+Ziethen;53.694;10.809;9
+#DE;Thuringia
+Ziegelheim;50.933;12.550;10
+Ziegenrück;50.608;11.650;8
+Zimmernsupra;50.983;10.867;4
+Zimmern;51.000;11.633;2
+#DZ;Jijel
+Ziama Mansouria;36.673;5.481;126
+#ES;Basque Country
+Zierbena;43.350;-3.083;94
+#ES;Murcia
+Urbanización Collados Zieschang;37.427;-1.546;8
+#ES;Navarre
+Zizur Mayor;42.788;-1.691;133
+Ziordia;42.871;-2.230;0
+#FR;Grand Est
+Zillisheim;47.696;7.297;25
+Dossenheim-sur-Zinsel;48.806;7.403;11
+Zimmersheim;47.721;7.388;11
+Zimmerbach;48.074;7.236;9
+Zinswiller;48.920;7.590;8
+Zimming;49.124;6.588;6
+#GR;Central Macedonia
+Néa Zíchni;41.032;23.829;25
+#GR;Epirus
+Zítsa;39.754;20.650;6
+#GR;South Aegean
+Zipári;36.877;27.205;27
+#GR;Thessaly
+Zileftí;39.587;21.819;6
+#GR;West Greece
+Zíria;38.300;21.980;8
+#HU;Fejér
+Zichyújfalu;47.133;18.683;9
+#HU;Veszprém
+Zirc;47.264;17.874;73
+#IL;Northern District
+Kerem Ben Zimra;33.038;35.468;5
+#IL;Southern District
+Ziqim;31.607;34.522;9
+Zimrat;31.448;34.554;6
+#IN;Arunachal Pradesh
+Ziro;27.595;93.839;139
+#IR;Bushehr
+Zīārat;29.282;51.071;28
+#IR;Gilan Province
+Zībā Kenār;37.434;49.875;15
+#IR;Golestan
+Zīārat;36.709;54.478;23
+#IR;Hormozgan
+Zīārat ‘Alī;27.743;57.226;27
+Zīārat;26.681;57.075;5
+#IR;Isfahan
+Zibashahr;32.382;51.568;102
+#IR;Qazvin Province
+Ẕīā’ābād;35.993;49.446;83
+Zīārān;36.120;50.529;37
+#IT;Emilia-Romagna
+Zibello;45.018;10.130;9
+Ziano Piacentino;45.000;9.395;6
+#IT;Friuli Venezia Giulia
+Ziracco;46.112;13.343;6
+#IT;Liguria
+Pieve di Zignago;44.278;9.746;5
+#IT;Lombardy
+Zibido San Giacomo;45.360;9.111;37
+Zinasco Vecchio;45.128;9.030;10
+Zibido al Lambro;45.279;9.274;6
+Zinasco Nuovo;45.122;9.001;6
+#IT;Piedmont
+Zimone;45.449;8.037;4
+#IT;Trentino-Alto Adige
+Ziano di Fiemme;46.286;11.565;17
+#IT;Veneto
+Zimella;45.332;11.377;8
+#KM;Grande Comore
+Zivandani;-11.646;43.266;10
+#KM;Mohéli
+Ziroudani;-12.332;43.778;12
+#LT;Kaunas
+Žiežmariai;54.807;24.441;33
+#LV;Ludza Municipality
+Zilupe;56.386;28.122;19
+#LY;Al Jufrah
+Zillah;28.551;17.544;100
+#MA;Beni Mellal-Khenifra
+Dar Ould Zidouh;32.312;-6.905;125
+#MA;Rabat-Salé-Kénitra
+Zirara;34.241;-5.742;87
+#MA;Tanger-Tetouan-Al Hoceima
+Zinat;35.430;-5.400;0
+#MD;Cahul
+Zîrnești;46.012;28.163;19
+#MK;Dolneni
+Žitoše;41.420;21.291;21
+#MM;Yangon
+Zi Byu Gon;16.737;95.917;52
+#MX;Campeche
+Altamira de Zináparo;18.581;-90.256;10
+#MX;Chiapas
+Zinacantán;16.760;-92.723;39
+Nuevo Zinacantán;16.604;-92.521;6
+#MX;Guerrero
+Zitlala;17.690;-99.185;61
+Zirándaro de los Chávez;18.478;-100.977;33
+Zizicazapa;17.516;-99.153;12
+Zilacayotitlán;17.295;-98.549;11
+Zinzintitlán;17.538;-99.153;8
+Zilacayota;17.302;-98.807;8
+Zicapa;17.923;-99.039;6
+Zinantla;17.531;-99.188;6
+#MX;Hidalgo
+Zimapán;20.738;-99.383;132
+Zimapantongo;20.240;-99.456;7
+#MX;Michoacán
+Zicuirán;18.877;-101.970;32
+Zirahuén;19.454;-101.732;29
+Zipiajo;19.794;-101.554;26
+San Andrés Ziróndaro;19.670;-101.633;23
+Nuevo Zirosto;19.549;-102.348;22
+Zirahuato de los Bernal;19.521;-100.407;21
+Zináparo;20.172;-101.998;19
+Colonia Emiliano Zapata (San Juan Zitácuaro);19.448;-100.306;19
+Ziquítaro;20.063;-101.890;18
+Santa Ana Zirosto;19.535;-102.323;16
+Zirimícuaro;19.409;-101.959;13
+Puentecillas (Tercera Manzana de Zirahuato);19.505;-100.405;10
+Zirimondiro;19.351;-102.344;9
+Zipimeo;19.925;-101.768;9
+Zirimbo;19.302;-102.318;8
+#MX;México
+San Pedro Zictepec;19.037;-99.578;56
+Santa Ana Zicatecoyan;18.572;-100.220;15
+#MX;Oaxaca
+Zimatlán de Álvarez;16.867;-96.785;110
+Brisas de Zicatela;15.837;-97.042;98
+Ciénega de Zimatlán;16.893;-96.767;28
+Zimatlán;16.938;-97.832;6
+#MX;Puebla
+Zihuateutla;20.251;-97.888;11
+Zitlala;20.035;-97.668;7
+#MX;Querétaro
+Zituní;20.713;-99.830;9
+#MX;Tlaxcala
+Zimatepec;19.421;-98.165;74
+Zitlaltépec;19.204;-97.907;63
+#MX;Veracruz
+Zimpizahua;19.434;-96.948;8
+Zilacatipan;20.657;-98.431;5
+#NG;Taraba State
+Zing;8.991;11.748;0
+#NL;North Brabant
+Zijtaart;51.593;5.542;11
+#NL;North Holland
+Burgwallen-Oude Zijde;52.373;4.897;47
+Burgwallen-Nieuwe Zijde;52.375;4.891;43
+#NL;Utrecht
+Zijderveld;51.942;5.140;8
+#NL;Zeeland
+Zierikzee;51.650;3.919;105
+#PK;Balochistan
+Ziarat;30.382;67.726;7
+#PL;Lesser Poland
+Zielonki;50.121;19.922;29
+#PL;Lower Silesia
+Ziębice;50.601;17.041;93
+#PL;Lublin
+Rzeczyca Ziemiańska;50.844;22.185;10
+#PL;Mazovia
+Zielonki-Wieś;52.253;20.806;9
+#PL;Opole Voivodeship
+Zimna Wódka;50.437;18.316;7
+Zielina;50.441;17.794;6
+#PL;Silesia
+Dąbrowa Zielona;50.844;19.557;9
+#PS;West Bank
+Kafr Zībād;32.226;35.072;11
+Zīf;31.467;35.137;8
+#PT;Santarém
+Zibreira;39.483;-8.610;6
+#RO;Arad County
+Zimandu Nou;46.283;21.400;44
+#RO;Arges
+Zigoneni;45.092;24.680;9
+#RO;Brașov County
+Zizin;45.637;25.779;20
+#RO;Buzău County
+Ziduri;45.300;27.083;47
+Zilișteanca;45.250;26.870;8
+#RO;Dâmbovița County
+Zidurile;44.582;25.555;10
+#RO;Sălaj County
+Zimbor;47.000;23.267;13
+#RO;Teleorman County
+Zimnicele;43.661;25.413;13
+#RS;Central Serbia
+Žitni Potok;43.090;21.575;8
+Žitorađa;43.190;21.713;0
+#RS;Vojvodina
+Žitište;45.485;20.550;31
+#RU;Bashkortostan Republic
+Zilair;52.233;57.442;59
+Zirgan;53.222;55.919;41
+#RU;Novgorod Oblast
+Zimogor’ye;57.959;33.278;8
+#SI;Municipality of Duplek
+Zimica;46.533;15.750;6
+#SI;Municipality of Slovenske Konjice
+Žiče;46.315;15.480;6
+#SI;Municipality of Črenšovci
+Žižki;46.567;16.315;6
+#SI;Municipality of Žiri
+Žiri;46.044;14.107;36
+#SI;Municipality of Žirovnica
+Žirovnica;46.405;14.140;6
+#SK;Banská Bystrica Region
+Žiar nad Hronom;48.592;18.850;170
+#SK;Nitra Region
+Dvory nad Žitavou;47.989;18.267;50
+Žihárec;48.072;17.887;17
+Nová Ves nad Žitavou;48.290;18.323;14
+Žirany;48.378;18.175;13
+Martin nad Žitavou;48.394;18.357;5
+Žikava;48.444;18.382;5
+#SK;Trnava Region
+Nový Život;48.113;17.469;23
+#SL;Southern Province
+Zimmi;7.314;-11.308;48
+#SY;Hama
+Az Ziyārah;35.685;36.339;0
+#TR;Ağrı
+Zirekli;39.043;42.973;13
+#TR;Diyarbakır Province
+Ziyaret;38.133;40.399;7
+#TR;Mardin
+Ziyaret;37.463;41.085;7
+#TR;Şanlıurfa
+Küçük Ziyaret;36.943;38.462;5
+#UA;Crimea
+Zimino;45.508;33.514;10
+#UA;Khmelnytskyi
+Zinkivtsi;48.685;26.562;8
+Zinkiv;49.094;27.075;0
+#UA;Poltava
+Zinkiv;50.210;34.360;95
+Zintsi;49.540;34.619;9
+#US;Georgia
+Mount Zion;33.634;-85.187;17
+Mount Zion;33.361;-83.008;15
+#US;Illinois
+Mount Zion;39.771;-88.874;59
+#US;Michigan
+Zilwaukee;43.476;-83.921;16
+#US;Minnesota
+Zimmerman;45.443;-93.590;54
+#US;New Mexico
+Zia Pueblo;35.507;-106.720;7
+#US;Pennsylvania
+Zion;40.914;-77.685;20
+#US;Washington
+Zillah;46.402;-120.262;31
+#UZ;Samarqand Region
+Ziyodin Shaharchasi;40.031;65.666;0
+
+zirich;Zürich;CH
+zirik;Zürich;CH
+zi urikha;Zürich;CH
+zi yang shi;Ziyang;CN
+zitun;Zitong;CN
+zi tong;Zitong;CN
+zi gong;Zigong;CN
+zizipuwu;Zhaotong;CN
+zi bo;Zibo;CN
+zizikar;Qiqihar;CN
+zion;Jerusalem;IL
+ziywon;Jerusalem;IL
+ziliten;Zliten;LY
+zindehr;Zinder;NE
+zidara;Zinder;NE
+zindara;Zinder;NE
+zinideri;Zinder;NE
+ziuda de panama;Panama City;PA
+zi you shi;Freetown;SL
+zighinkor;Ziguinchor;SN
+zigincor;Ziguinchor;SN
+ziginshor;Ziguinchor;SN
+ziginsor;Ziguinchor;SN
+zigiunchor;Ziguinchor;SN
+zinguinhor;Ziguinchor;SN
+ziginacora;Ziguinchor;SN
+ziginicori;Ziguinchor;SN
+zitomir;Zhytomyr;UA
+zinov evs k;Kropyvnytskyi;UA
+zinov evsk;Kropyvnytskyi;UA
+zinovievsk;Kropyvnytskyi;UA
+zinovyevsk;Kropyvnytskyi;UA
+zinowjewsk;Kropyvnytskyi;UA
+ziuda bolivar;Ciudad Bolívar;VE
+zien ban;Điện Bàn;VN

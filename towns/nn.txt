@@ -1,0 +1,7 @@
+#NG;Imo State
+Nnenasa;5.733;7.014;0
+
+nngbw;Ningbo;CN
+nnjng;Nanjing;CN
+nnchang;Nanchang;CN
+nndyd;Nanded;IN

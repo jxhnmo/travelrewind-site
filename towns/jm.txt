@@ -1,0 +1,8 @@
+#MR;Brakna
+’Elb el Jmel;17.011;-13.971;15
+
+jmshdpwr;Jamshedpur;IN
+jmshyd pwr;Jamshedpur;IN
+jmshydbwr;Jamshedpur;IN
+jmshydpwr;Jamshedpur;IN
+jmngr;Jamnagar;IN

@@ -1,6 +1,7 @@
 const fold = (s) => (/[^\x00-\x7f]/.test(s) ? s.replace(/[łøđıæœßəŁØĐÆŒ]/g, (c) => ({ ł: "l", Ł: "l", ø: "o", Ø: "o", đ: "d", Đ: "d", ı: "i", æ: "ae", Æ: "ae", œ: "oe", Œ: "oe", ß: "ss", ə: "a" })[c]).normalize("NFD").replace(/[\u0300-\u036f]/g, "") : s).toLowerCase();
 const SHORT = { st: "saint", ste: "sainte", mt: "mount", ft: "fort" };
 export const plain = (s) => fold(s).replace(/['’‘ʻʼ`.]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim().replace(/\b(?:ste?|mt|ft)\b/g, (w) => SHORT[w]);
+export const part = (s) => plain(s.split(",")[0]).slice(0, 2).padEnd(2, "_").replace(/[^a-z]/g, "_");
 
 const STATES = "al alabama,ak alaska,az arizona,ar arkansas,ca california,co colorado,ct connecticut,de delaware,dc district of columbia,fl florida,ga georgia,hi hawaii,id idaho,il illinois,in indiana,ia iowa,ks kansas,ky kentucky,la louisiana,me maine,md maryland,ma massachusetts,mi michigan,mn minnesota,ms mississippi,mo missouri,mt montana,ne nebraska,nv nevada,nh new hampshire,nj new jersey,nm new mexico,ny new york,nc north carolina,nd north dakota,oh ohio,ok oklahoma,or oregon,pa pennsylvania,ri rhode island,sc south carolina,sd south dakota,tn tennessee,tx texas,ut utah,vt vermont,va virginia,wa washington,wv west virginia,wi wisconsin,wy wyoming,bc british columbia,ab alberta,on ontario,qc quebec,ns nova scotia,mb manitoba,sk saskatchewan,nb new brunswick,nl newfoundland and labrador";
 const CODE = new Map(STATES.split(",").map((s) => [s.slice(3), s.slice(0, 2)]));
@@ -156,9 +157,10 @@ export function placeSearch(db) {
   const region = ({ name, g }) => [g.a !== name && g.a !== g.country && g.a, g.country !== name && g.country].filter(Boolean).join(", ");
   return {
     more(text) {
-      const [towns, names] = text.split("\n\n");
+      const [towns, names] = text.replace(/\r/g, "").split("\n\n");
       let g, cc;
       for (const l of towns.split("\n")) {
+        if (!l) continue;
         const x = l.split(";");
         if (l[0] === "#") g = group((cc = x[0].slice(1)), x[1]);
         else add(x[0], g, cc, +x[1], +x[2], x[3] * 100);

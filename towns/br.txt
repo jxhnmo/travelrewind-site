@@ -1,0 +1,3194 @@
+#AL;Elbasan County
+Bradashesh;41.105;20.023;0
+#AL;Vlorë County
+Brataj;40.268;19.669;28
+#AM;Syunik
+Brnakot;39.497;45.972;14
+#AR;Cordoba
+Brinkmann;-30.867;-62.043;112
+Villa Cura Brochero;-31.706;-65.019;47
+#AR;Santa Fe
+Colonia La Brava;-30.445;-60.140;6
+#AR;Santiago del Estero
+Brea Pozo;-28.244;-63.953;0
+#AT;Burgenland
+Bruckneudorf;48.020;16.778;28
+Breitenbrunn;47.945;16.731;19
+#AT;Carinthia
+Brückl;46.752;14.537;15
+#AT;Lower Austria
+Brunn am Gebirge;48.107;16.285;119
+Bruck an der Leitha;48.024;16.776;78
+Breitenfurt bei Wien;48.133;16.150;60
+Breitenau;47.734;16.143;16
+Brunn an der Schneebergbahn;47.824;16.159;13
+Breitenwaida;48.516;16.072;8
+Sankt Michael am Bruckbach;48.017;14.600;8
+Breitensee;48.244;16.879;8
+Brunn im Felde;48.429;15.699;7
+Brunn an der Wild;48.694;15.520;3
+Bromberg;47.665;16.210;3
+#AT;Salzburg
+Bruck an der Großglocknerstraße;47.285;12.823;49
+Bramberg am Wildkogel;47.270;12.338;41
+Brunn;47.890;13.135;10
+Bruckberg;47.300;12.783;9
+#AT;Styria
+Bruck an der Mur;47.406;15.258;89
+Sankt Jakob-Breitenau;47.392;15.430;10
+Brunn;46.729;15.300;10
+Bruckmühl;47.527;14.346;7
+Brunn;46.950;16.017;6
+Brodersdorf;47.110;15.653;6
+Breitenfeld an der Rittschein;47.030;15.958;4
+Bretstein;47.333;14.417;3
+Breitenfeld am Tannenriegel;46.850;15.633;2
+#AT;Tyrol
+Hopfgarten im Brixental;47.450;12.157;56
+Steinach am Brenner;47.083;11.467;28
+Brixen im Thale;47.450;12.250;27
+Breitenbach am Inn;47.478;11.974;22
+Brixlegg;47.429;11.878;21
+Breitenwang;47.487;10.734;14
+Gries am Brenner;47.038;11.481;13
+Brandenberg;47.491;11.895;11
+Matrei am Brenner;47.128;11.452;9
+Bruck am Ziller;47.390;11.851;6
+Obernberg am Brenner;47.017;11.417;4
+#AT;Upper Austria
+Braunau am Inn;48.256;13.043;42
+Brandln;48.145;13.995;30
+Braunau Neustadt;48.246;13.036;21
+#AT;Vienna
+Brigittenau;48.243;16.376;870
+#AT;Vorarlberg
+Brand;47.101;9.737;7
+#AU;Australian Capital Territory
+Bruce;-35.244;149.091;73
+Braddon;-35.271;149.136;62
+#AU;New South Wales
+Bradbury;-34.085;150.815;87
+Brighton-Le-Sands;-33.960;151.151;85
+Bronte;-33.902;151.266;66
+Breakfast Point;-33.843;151.111;41
+Brookvale;-33.761;151.274;31
+Bringelly;-33.933;150.733;25
+Brunswick Heads;-28.540;153.546;20
+Branxton;-32.655;151.351;20
+East Branxton;-32.654;151.366;18
+Broulee;-35.855;150.174;16
+Braidwood;-35.441;149.800;16
+Broadmeadow;-32.924;151.728;16
+Brewarrina;-29.961;146.860;12
+Brightwaters;-33.114;151.545;9
+Bray Park;-28.341;153.376;8
+Brooklyn;-33.549;151.225;7
+Brandy Hill;-32.689;151.696;6
+Broadwater;-29.011;153.436;6
+Broke;-32.751;151.104;6
+Brownsville;-34.483;150.811;5
+Broadwater;-28.259;153.503;5
+#AU;Northern Territory
+Braitling;-23.680;133.869;30
+Brinkin;-12.371;130.868;13
+#AU;Queensland
+Bracken Ridge;-27.317;153.031;167
+Brassall;-27.598;152.748;107
+Bray Park;-27.292;152.968;101
+Brisbane central business district;-27.471;153.027;95
+Brighton;-27.296;153.057;94
+Broadbeach;-28.028;153.433;87
+South Brisbane;-27.480;153.020;87
+Bridgeman Downs;-27.355;152.994;83
+Broadbeach Waters;-28.035;153.425;78
+East Brisbane;-27.481;153.044;57
+Brinsmead;-16.899;145.716;55
+Branyan;-24.913;152.273;40
+Brookfield;-27.500;152.900;34
+Brendale;-27.321;152.984;27
+Brookwater;-27.661;152.897;21
+Brandon;-19.554;147.353;11
+Brightview;-27.500;152.483;8
+Upper Brookfield;-27.467;152.867;8
+Broughton;-20.117;146.433;7
+Breddan;-19.980;146.290;5
+#AU;South Australia
+Murray Bridge;-35.120;139.273;145
+Brooklyn Park;-34.928;138.536;48
+Broadview;-34.876;138.615;41
+Bridgewater;-35.014;138.766;37
+Brighton;-35.018;138.524;35
+Brompton;-34.894;138.578;34
+Brahma Lodge;-34.776;138.653;33
+South Brighton;-35.028;138.528;24
+North Brighton;-35.003;138.522;22
+Crystal Brook;-33.353;138.210;15
+Port Broughton;-33.601;137.936;12
+Hamley Bridge;-34.358;138.681;7
+#AU;Tasmania
+Bridgewater;-42.737;147.228;41
+Brighton;-42.698;147.245;40
+Bridport;-41.000;147.392;14
+Brooklyn;-41.072;145.907;5
+#AU;Victoria
+Brunswick;-37.767;144.967;249
+Brighton;-37.906;145.003;233
+Brighton East;-37.902;145.017;168
+Brunswick West;-37.765;144.944;147
+Brunswick East;-37.773;144.972;133
+Broadmeadows;-37.680;144.919;125
+Brookfield;-37.701;144.560;108
+Braybrook;-37.787;144.855;93
+Broadford;-37.203;145.048;42
+Briar Hill;-37.706;145.121;32
+Brown Hill;-37.547;143.916;31
+Bright;-36.730;146.960;26
+North Brighton;-37.907;145.005;21
+Brooklyn;-37.816;144.841;18
+Briagolong;-37.844;147.073;11
+Breakwater;-38.180;144.368;10
+Bruthen;-37.707;147.831;8
+Cottles Bridge;-37.607;145.223;6
+#AU;Western Australia
+Broome;-17.955;122.239;147
+Broadwater;-33.663;115.284;44
+Jane Brook;-31.864;116.050;34
+Brabham;-31.827;115.974;32
+Brookdale;-32.167;116.002;29
+Bridgetown;-33.962;116.136;28
+Henley Brook;-31.814;115.988;25
+Brentwood;-32.043;115.852;20
+Brunswick;-33.232;115.863;11
+Brockman;-24.881;113.654;10
+Boyup Brook;-33.834;116.388;9
+Brigadoon;-31.773;116.073;8
+Brookton;-32.372;117.010;8
+Broadwood;-30.790;121.455;7
+Bruce Rock;-31.880;118.147;7
+Pickering Brook;-32.048;116.198;6
+#AX;Ålands skärgård
+Brändö;60.412;21.045;5
+#BA;Brčko
+Brka;44.828;18.724;28
+#BA;Federation of B&H
+Široki Brijeg;43.383;17.594;94
+Gornja Breza;44.038;18.246;37
+Šički Brod;44.523;18.595;13
+Breške;44.610;18.655;6
+Breza;44.019;18.261;0
+#BA;Srpska
+Brod;45.137;17.987;92
+Bratunac;44.185;19.331;47
+Bronzani Majdan;44.792;16.940;39
+Brodac-Gornji;44.864;19.264;10
+#BE;Flanders
+Bredene;51.235;2.976;149
+Bree;51.142;5.597;144
+Brecht;51.350;4.638;140
+Brakel;50.801;3.763;65
+Broechem;51.181;4.602;41
+Breendonk;51.043;4.324;29
+Grote-Brogel;51.153;5.506;28
+Brustem;50.805;5.223;27
+Brussegem;50.926;4.267;27
+Kleine-Brogel;51.173;5.451;18
+Brielen;50.868;2.848;9
+#BE;Wallonia
+Bressoux;50.640;5.606;126
+Braine-le-Château;50.680;4.274;96
+Strépy-Bracquegnies;50.473;4.120;89
+Bracquegnies;50.471;4.120;89
+La Bruyère;50.395;4.614;82
+Brunehault;50.505;4.432;76
+Braives;50.628;5.148;57
+Wauthier-Braine;50.682;4.298;37
+Brugelette;50.596;3.854;34
+Bray;50.432;4.106;30
+Bras;49.971;5.395;12
+Vellereille-les-Brayeux;50.380;4.151;11
+Sars-la-Bruyère;50.372;3.874;8
+Bruyelle;50.558;3.428;8
+Brasmenil;50.541;3.545;8
+Petit-Roeulx-lez-Braine;50.626;4.094;7
+Braibant;50.313;5.061;7
+Bra;50.324;5.732;6
+Branchon;50.629;4.973;5
+#BG;Montana
+Brusartsi;43.663;23.067;17
+#BG;Pazardzhik
+Bratsigovo;42.024;24.376;46
+#BG;Pernik
+Breznik;42.741;22.907;40
+#BG;Pleven
+Cherven Bryag;43.279;24.083;130
+#BG;Plovdiv
+Brezovo;42.347;25.076;19
+#BG;Stara Zagora
+Bratya Daskalovi;42.302;25.212;10
+#BG;Vidin
+Bregovo;44.152;22.639;29
+#BR;Acre
+Assis Brasil;-10.941;-69.567;81
+#BR;Alagoas
+Ouro Branco;-9.167;-37.357;115
+Branquinha;-9.246;-36.015;98
+São Brás;-10.128;-36.901;66
+#BR;Bahia
+Santa Brígida;-9.736;-38.128;141
+Brejões;-13.104;-39.796;129
+Tabocas do Brejo Velho;-12.704;-44.010;120
+Brotas de Macaúbas;-11.999;-42.626;101
+Pau Brasil;-15.464;-39.651;94
+Brejolândia;-12.486;-43.961;91
+#BR;Espírito Santo
+Brejetuba;-20.146;-41.290;130
+Águia Branca;-18.983;-40.740;97
+#BR;Goiás
+Britânia;-15.241;-51.161;57
+Americano do Brasil;-16.255;-49.983;53
+Brazabrantes;-16.431;-49.389;40
+Novo Brasil;-16.034;-50.711;35
+#BR;Maranhão
+São Pedro da Água Branca;-5.085;-48.429;143
+Brejo de Areia;-4.331;-45.585;92
+São Francisco do Brejão;-5.123;-47.386;91
+#BR;Mato Grosso
+Rio Branco;-15.241;-58.116;45
+Nova Brasilândia;-14.957;-54.966;39
+Ponte Branca;-16.764;-52.833;21
+Nova Brasilândia;-14.930;-54.974;0
+#BR;Mato Grosso do Sul
+Brasilândia;-21.256;-52.037;116
+#BR;Minas Gerais
+Brazópolis;-22.474;-45.608;142
+Bueno Brandão;-22.441;-46.351;109
+Capim Branco;-19.549;-44.117;107
+Braúnas;-19.056;-42.716;44
+Brás Pires;-20.921;-43.242;43
+São Brás do Suaçuí;-20.625;-43.949;40
+Belmiro Braga;-21.949;-43.415;32
+Wenceslau Braz;-22.535;-45.362;24
+#BR;Paraná
+Pato Bragado;-24.626;-54.225;57
+Braganey;-24.816;-53.122;49
+Presidente Castelo Branco;-23.278;-52.154;43
+Rio Branco do Ivaí;-24.324;-51.312;38
+Brasilândia do Sul;-24.197;-53.525;37
+#BR;Paraíba
+Brejo do Cruz;-6.349;-37.498;142
+Serra Branca;-7.483;-36.665;138
+Água Branca;-7.512;-37.641;93
+Serra Branca;-6.533;-38.267;88
+Gado Bravo;-7.583;-35.791;82
+Belém do Brejo do Cruz;-6.189;-37.536;63
+Caldas Brandão;-7.103;-35.326;58
+Brejo dos Santos;-6.377;-37.825;57
+Pedra Branca;-7.427;-38.068;37
+São José do Brejo do Cruz;-6.213;-37.352;17
+Caldas Brandão;-7.169;-35.343;0
+#BR;Pará
+Brejo Grande do Araguaia;-5.699;-48.413;68
+Breu Branco;-3.775;-49.569;0
+#BR;Pernambuco
+Brejão;-9.030;-36.569;94
+Brejinho;-9.100;-38.283;80
+Brejinho;-7.349;-37.286;77
+#BR;Piauí
+Milton Brandão;-4.703;-41.449;65
+Várzea Branca;-9.239;-42.964;51
+São Braz do Piauí;-9.064;-42.999;44
+Brejo do Piauí;-8.207;-42.835;39
+Brasileira;-4.130;-41.782;0
+#BR;Rio Grande do Norte
+Poço Branco;-5.623;-35.663;124
+Brejinho;-6.191;-35.357;122
+Ouro Branco;-6.701;-36.946;49
+#BR;Rio Grande do Sul
+Brochier;-29.545;-51.586;50
+Cerro Branco;-29.654;-52.934;38
+Braga;-27.614;-53.739;33
+Nova Bréscia;-29.214;-52.028;30
+#BR;Santa Catarina
+Pescaria Brava;-28.374;-48.883;102
+Braço do Trombudo;-27.358;-49.886;40
+Sul Brasil;-26.736;-52.965;28
+Brunópolis;-27.311;-50.839;25
+Presidente Castelo Branco;-27.223;-51.807;17
+#BR;Sergipe
+Santo Amaro das Brotas;-10.789;-37.054;111
+Brejo Grande;-10.429;-36.466;78
+#BR;São Paulo
+Brasilandia;-23.449;-46.688;2433
+Brás;-23.550;-46.617;388
+Santa Branca;-23.397;-45.884;140
+Braúna;-21.499;-50.316;54
+Brejo Alegre;-21.166;-50.185;26
+Oscar Bressane;-22.318;-50.281;25
+Vitória Brasil;-20.197;-50.484;18
+#BR;Tocantins
+Brejinho de Nazaré;-11.000;-48.566;48
+Brasilândia do Tocantins;-8.387;-48.481;20
+#BY;Homyel’ Voblasc’
+Bragin;51.791;30.267;46
+#BY;Vitebsk
+Braslav;55.644;27.057;93
+#BZ;Corozal District
+Swasey Branch Barquedier;18.188;-88.472;6
+#CA;Alberta
+Brooks;50.583;-111.885;145
+New Brighton;50.920;-113.945;129
+Bridlewood;50.900;-114.108;125
+Brentwood;51.098;-114.133;74
+Twin Brooks;53.443;-113.530;64
+Braeside;50.954;-114.105;57
+Brintnell;53.621;-113.408;52
+Britannia Youngstown;53.547;-113.600;47
+Hounsfield Heights/Briar Hill;51.064;-114.105;25
+Brander Gardens;53.496;-113.578;24
+Brookside;53.490;-113.567;19
+Breckenridge Greens;53.516;-113.684;19
+Britannia;51.013;-114.084;8
+Bragg Creek;50.951;-114.560;6
+#CA;British Columbia
+Brighouse-City Centre;49.167;-123.133;629
+Broadmoor;49.150;-123.133;230
+Brocklehurst;50.708;-120.413;167
+Brookswood;49.067;-122.667;133
+Brow of the Hill;49.202;-122.920;106
+Brentwood Park;49.275;-122.992;105
+Brentwood Bay;48.583;-123.453;76
+Bridgeview;49.208;-122.860;51
+Bridgeport;49.199;-123.114;41
+British Properties;49.350;-123.133;38
+Bradner;49.100;-122.417;32
+Braemar;49.345;-123.053;7
+#CA;Manitoba
+Bridgwater Forest;49.805;-97.183;53
+Bridgwater Trails;49.788;-97.204;41
+Bridgwater Lakes;49.797;-97.208;38
+Bruce Park;49.877;-97.217;21
+Brockville;49.846;-97.190;15
+Bridgwater Centre;49.794;-97.198;12
+La Broquerie;49.517;-96.500;11
+#CA;New Brunswick
+Sunny Brae;46.104;-64.777;21
+Estey's Bridge;46.035;-66.714;19
+Florenceville-Bristol;46.444;-67.615;16
+Brookside West;46.000;-66.651;14
+Shediac Bridge-Shediac River;46.269;-64.600;12
+Brantville;47.369;-64.971;9
+Baker-Brook;47.304;-68.511;6
+#CA;Newfoundland and Labrador
+Branscombe Pond;47.524;-52.782;24
+Harbour Breton;47.483;-55.798;19
+L'il Bride;47.547;-52.750;12
+George's Brook-Milton;48.221;-53.963;7
+Brigus;47.535;-53.209;7
+#CA;Nova Scotia
+Bridgewater;44.379;-64.519;88
+Bridgeview;44.671;-63.656;22
+Marion Bridge;45.981;-60.212;17
+Brookside;44.554;-63.724;14
+Albert Bridge;46.017;-60.060;13
+Bridgetown;44.843;-65.289;10
+Brooklyn;45.006;-64.010;8
+Lyons Brook;45.668;-62.787;8
+Brightwood;44.677;-63.572;7
+Brule Shore;45.741;-63.238;6
+#CA;Ontario
+Westminster-Branson;43.779;-79.452;263
+Brookhaven-Amesbury;43.701;-79.486;178
+Briar Hill-Belgravia;43.699;-79.453;143
+Broadview North;43.689;-79.356;115
+Long Branch;43.591;-79.533;101
+Bridle Path-Sunnybrook-York Mills;43.731;-79.379;93
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde;45.200;-78.417;72
+Bridgeport;43.483;-80.483;59
+Breslau;43.467;-80.416;51
+Brigadoon;43.392;-80.463;33
+Mount Brydges;42.900;-81.483;27
+Bridgeport North;43.494;-80.476;26
+Bridgeport East;43.478;-80.467;22
+Brussels;43.743;-81.250;12
+Bridgeport West;43.478;-80.484;11
+#CA;Prince Edward Island
+Brighton;46.235;-63.144;34
+Brackley;46.317;-63.149;6
+#CA;Quebec
+Brownsburg-Chatham;45.683;-74.416;67
+Lac-Brome;45.217;-72.516;56
+Breakeyville;46.680;-71.223;50
+Saint-Denis-de-Brompton;45.458;-72.080;46
+Bromont;45.317;-72.649;39
+Saint-Gabriel-de-Brandon;46.281;-73.380;27
+Saint-Bruno;48.467;-71.649;26
+Saint-François-Xavier-de-Brompton;45.534;-72.049;21
+East Broughton;46.214;-71.077;18
+Bristol;45.532;-76.457;11
+Saint-Bruno-de-Guigues;47.467;-79.433;11
+Brébeuf;46.076;-74.678;10
+Val-Brillant;48.531;-67.546;9
+Sainte-Brigitte-des-Saults;46.026;-72.489;7
+St-Bruno-de-Kamouraska;47.457;-69.754;5
+#CA;Saskatchewan
+Briarwood;52.111;-106.559;53
+Brevoort Park;52.110;-106.610;42
+Brighton;52.127;-106.561;38
+Bruno;52.267;-105.518;6
+#CH;Aargau
+Brugg;47.481;8.209;112
+Bremgarten;47.351;8.342;65
+Brittnau;47.260;7.947;37
+Lauffohr (Brugg);47.502;8.231;20
+#CH;Basel-City
+Bruderholz;47.530;7.599;94
+#CH;Basel-Landschaft
+Brislach;47.418;7.543;15
+Bretzwil;47.398;7.652;7
+#CH;Bern
+Brügg;47.124;7.279;39
+Brienz;46.755;8.038;31
+Brüttelen;47.023;7.148;6
+Brienzwiler;46.751;8.101;6
+#CH;Fribourg
+Broc;46.605;7.099;21
+#CH;Grisons
+Breíl;46.770;9.060;13
+Brusio;46.260;10.124;12
+Braggio;46.303;9.124;0
+#CH;Jura
+Les Breuleux;47.211;7.008;13
+#CH;Neuchâtel
+Les Brenets;47.068;6.705;12
+La Brévine;46.981;6.606;7
+#CH;Saint Gallen
+Bronschhofen;47.478;9.035;45
+Brunnadern;47.336;9.130;9
+#CH;Solothurn
+Breitenbach;47.407;7.546;32
+#CH;Ticino
+Brissago;46.120;8.712;18
+#CH;Valais
+Brig;46.317;7.983;50
+#CH;Zurich
+Brüttisellen;47.422;8.633;37
+Brütten;47.473;8.676;16
+Stadt Winterthur (Kreis 1) / Brühlberg;47.498;8.713;15
+Seuzach Dorf / Breite-Weid;47.533;8.734;10
+Kloten / Bramen;47.443;8.579;10
+Effretikon / Brandenriet / Vogelsang;47.421;8.686;8
+Seuzach Dorf / Brandbüel;47.537;8.742;8
+Breitenmatt;47.277;8.875;6
+#CI;Abidjan Autonomous District
+Brofodoumé;5.514;-3.931;34
+Brégbo;5.304;-3.822;27
+#CI;Bas-Sassandra District
+Pauli-Brousse;4.963;-6.190;85
+Bricolo;5.785;-6.452;69
+Brouagui;5.651;-6.824;55
+Bréguiagui;5.249;-6.379;53
+Pont-Brimé;4.842;-6.565;45
+Brazzaville;5.068;-6.559;37
+Nero-Brousse;4.806;-6.926;33
+Brodjé;4.964;-6.065;6
+#CI;Comoé District
+Brou akpaousso;6.909;-4.056;109
+Broukro;6.646;-4.223;90
+Brou-Attakro;6.677;-3.804;45
+Brindoukro;6.857;-3.284;34
+#CI;Goh-Djiboua
+Broudoukou-Kpenda;5.523;-5.514;104
+Brihi;6.450;-5.919;90
+Brozan;6.399;-5.503;74
+Brokohio;5.873;-6.107;37
+Brévet;5.740;-5.128;36
+Brahéri;5.468;-5.270;34
+Briéoa;6.114;-6.226;31
+Broudoumé;6.363;-5.871;26
+Brabodougou Douzarékro;5.798;-5.298;24
+Bronda;6.229;-5.668;24
+Brabori;5.913;-5.379;21
+Brékoua;6.168;-5.813;17
+#CI;Lacs District
+Bringakro;6.414;-5.090;22
+Brou Totokro;7.164;-4.863;12
+#CI;Lagunes District
+Broubrou;5.725;-4.824;55
+Braffédon;5.138;-4.990;46
+Brafouéby;5.650;-4.564;21
+Broukro;5.989;-4.913;16
+Achi-Brou;6.015;-4.452;5
+#CI;Sassandra-Marahoue
+Brouafla-nattis;7.596;-6.518;95
+Brizéboua;7.010;-6.469;91
+Brouta;7.250;-6.185;54
+Brouafla;7.244;-6.683;43
+Broma;6.485;-6.384;24
+Brodoufla;7.518;-5.815;16
+Brohouan;6.767;-6.513;14
+Brouzra;7.657;-5.940;11
+Brakaguhé;6.801;-6.548;11
+Bribouo;6.870;-6.506;9
+Broufla;6.541;-5.796;9
+#CI;Vallée du Bandama District
+Brobo;7.640;-4.825;104
+Broukro Ahoué;7.371;-5.219;11
+Broubrou-Sokoura;8.524;-4.311;11
+Sola-Boni-Broukro;7.585;-5.224;10
+#CI;Woroba
+Brahima;8.152;-6.160;37
+Grahipla Bragbrusso;7.819;-5.895;10
+#CI;Zanzan District
+Nguessan-Brindoukrou;7.106;-3.076;19
+Brayé;7.630;-3.361;9
+Brofouédou;7.229;-3.042;7
+Broukro-Banouan;7.352;-3.321;7
+Bromankoté;9.324;-3.033;6
+#CO;Antioquia
+Briceño;7.111;-75.552;22
+#CO;Boyacá
+Briceño;5.688;-73.918;6
+#CV;Praia
+Terra Branca;14.921;-23.523;70
+#CV;Ribeira Brava
+Ribeira Brava;16.616;-24.298;29
+#CV;Santa Cruz
+Terra Branca;15.133;-23.554;6
+#CV;São Domingos
+Milho Branco;15.027;-23.521;6
+#CV;São Miguel
+Espinho Branco;15.208;-23.635;8
+#CW;
+Brievengat;12.150;-68.900;47
+#CZ;Carlsbad Region
+Březová;50.146;12.650;28
+Březová;50.198;12.871;7
+#CZ;Central Bohemia
+Český Brod;50.074;14.861;74
+Mníšek pod Brdy;49.867;14.262;64
+Dolní Břežany;49.963;14.459;48
+Březnice;49.558;13.951;37
+Brandýsek;50.189;14.162;23
+Březová-Oleško;49.913;14.414;15
+Brodce;50.331;14.869;9
+Břežany II;50.091;14.807;9
+Braškov;50.102;14.101;9
+Broumy;49.955;13.852;8
+Bratronice;50.068;14.014;8
+Brázdim;50.183;14.589;7
+Panenské Břežany;50.214;14.440;7
+Březí;50.015;14.699;7
+Březno;50.406;15.005;6
+Bradlec;50.451;14.910;6
+#CZ;Hradec Králové Region
+Broumov;50.586;16.332;70
+Dolní Branná;50.593;15.594;9
+#CZ;Liberec Region
+Železný Brod;50.643;15.254;64
+Horní Branná;50.608;15.571;18
+Brniště;50.729;14.703;14
+#CZ;Moravian-Silesian Region
+Bruntál;49.988;17.465;148
+Brušperk;49.700;18.222;36
+Břidličná;49.912;17.371;28
+Brumovice;50.015;17.750;15
+Březová;49.792;17.866;13
+Brantice;50.064;17.629;12
+Bravantice;49.757;18.083;11
+Branka u Opavy;49.888;17.883;11
+Bruzovice;49.717;18.410;7
+#CZ;Olomouc Region
+Křelov-Břuchotín;49.613;17.191;20
+Brodek u Přerova;49.484;17.338;20
+Brodek u Prostějova;49.370;17.089;15
+Brodek u Konice;49.549;16.833;8
+Brníčko;49.895;16.968;6
+Bratrušov;50.009;16.950;6
+#CZ;Pardubice Region
+Březová nad Svitavou;49.644;16.518;15
+Brandýs nad Orlicí;50.002;16.285;14
+Brněnec;49.627;16.522;12
+Břehy;50.052;15.577;9
+#CZ;Plzeň Region
+Horní Bříza;49.840;13.356;45
+Břasy;49.837;13.578;23
+#CZ;South Bohemian Region
+Vyšší Brod;48.616;14.312;26
+Vlachovo Březí;49.081;13.958;17
+Brloh;48.930;14.219;10
+#CZ;South Moravian
+Brno-jih;49.175;16.623;76
+Slavkov u Brna;49.153;16.876;73
+Hrušovany u Brna;49.039;16.594;35
+Újezd u Brna;49.105;16.756;34
+Klobouky u Brna;48.996;16.863;25
+Ochoz u Brna;49.254;16.737;16
+Březí;48.819;16.567;15
+Březina;49.282;16.750;11
+Brumovice;48.961;16.896;10
+Břežany;48.870;16.342;9
+Brankovice;49.156;17.135;9
+Moravské Bránice;49.083;16.436;9
+Kobeřice u Brna;49.087;16.883;7
+Nové Bránice;49.071;16.442;7
+Bratčice;49.065;16.523;7
+Brod nad Dyjí;48.875;16.535;6
+Branišovice;48.963;16.435;5
+#CZ;Vysocina
+Brtnice;49.307;15.676;39
+Březník;49.172;16.194;7
+#CZ;Zlín
+Brumov-Bylnice;49.092;18.022;54
+Březolupy;49.121;17.580;16
+Březnice;49.186;17.663;11
+Březová;48.925;17.740;11
+Břest;49.351;17.441;10
+Branky;49.461;17.893;9
+Bratřejov;49.222;17.913;8
+Břestek;49.095;17.356;7
+Březůvky;49.153;17.700;6
+#CZ;Ústí nad Labem Region
+Velké Březno;50.663;14.142;20
+Brozany nad Ohří;50.454;14.145;13
+Březno;50.402;13.421;12
+Braňany;50.543;13.700;12
+Malé Březno;50.673;14.172;5
+#DE;Baden-Wurttemberg
+Breisach am Rhein;48.033;7.583;144
+Brühl;49.397;8.534;143
+Bretzfeld;49.179;9.438;122
+Brombach;47.633;7.695;70
+Bräunlingen;47.930;8.448;61
+Sontheim an der Brenz;48.552;10.291;57
+Gutach im Breisgau;48.116;7.988;44
+Braunsbach;49.199;9.791;24
+Breitnau;47.933;8.083;19
+Breitingen;48.517;9.992;3
+#DE;Bavaria
+Neunkirchen am Brand;49.612;11.130;82
+Bad Brückenau;50.309;9.790;73
+Brannenburg;47.740;12.092;56
+Bruckberg;48.522;11.994;51
+Breitengüßbach;49.972;10.886;46
+Brunnthal;48.007;11.684;46
+Bruck;49.249;12.307;45
+Breitenbrunn;49.364;12.020;35
+Breitenbrunn;48.133;10.400;23
+Breitenberg;48.704;13.793;22
+Brennberg;49.067;12.400;18
+Brunnen;48.230;10.973;16
+Breitbrunn;48.043;12.154;14
+Bruckberg;49.360;10.699;14
+Bächingen an der Brenz;48.546;10.313;13
+Brunn;49.236;12.192;13
+Breitenthal;48.238;10.300;13
+Bruck;48.021;11.908;12
+Brand;49.960;11.911;12
+Breitbrunn;50.017;10.700;11
+Schönau an der Brend;50.381;10.104;0
+Brunnen;48.629;11.309;0
+Brunn;49.100;11.900;0
+#DE;Brandenburg
+Brandenburger Vorstadt;52.395;13.039;115
+Brieselang;52.589;12.995;104
+Brück;52.198;12.769;40
+Brieskow-Finkenheerd;52.254;14.573;25
+Briesen;52.344;14.278;24
+Brüssow;53.400;14.125;23
+Britz;52.887;13.811;23
+Breese;53.001;11.788;17
+Breddin;52.886;12.224;10
+Briesen;51.816;14.244;8
+Bronkow;51.667;13.917;7
+Breese;53.004;11.793;0
+#DE;Hesse
+Braunfels;50.515;8.389;115
+Breidenbach;50.887;8.457;69
+Braunshardt;49.914;8.567;56
+Brensbach;49.774;8.884;54
+Breitscheid;50.685;8.191;50
+Breuna;51.416;9.185;39
+Breitenbach;50.957;9.783;20
+Bromskirchen;51.094;8.626;19
+Breitenborn;50.263;9.187;11
+#DE;Lower Saxony
+Bruchhausen-Vilsen;52.829;8.991;62
+Broitzem;52.235;10.477;59
+Braunlage;51.727;10.611;52
+Hagen im Bremischen;53.357;8.643;39
+Brome;52.600;10.936;34
+Brietlingen;53.333;10.443;32
+Bramstedt;53.366;8.690;19
+Brackel;53.300;10.049;17
+Brockel;53.096;9.522;14
+Breddorf;53.293;9.081;12
+Brockum;52.468;8.419;11
+Brüggen;52.042;9.774;10
+Brest;53.450;9.384;8
+Brevörde;51.917;9.417;8
+Breddenberg;52.955;7.611;8
+Brinkum;53.267;7.559;7
+Bröckel;52.516;10.215;0
+#DE;Mecklenburg-Vorpommern
+Brüel;53.737;11.715;31
+Broderstorf;54.081;12.264;29
+Brüsewitz;53.676;11.244;25
+Brandshagen;54.239;13.169;13
+Brunn;53.671;13.370;13
+Breege;54.615;13.363;8
+Brahlstorf;53.699;11.559;8
+Brünzow;54.105;13.565;7
+Breesen;53.630;13.166;6
+Alt Brenz;53.383;11.664;6
+Bresegard bei Eldena;53.247;11.369;0
+#DE;North Rhine-Westphalia
+Brechten;51.576;7.467;96
+Breckerfeld;51.259;7.468;92
+Brünninghausen;51.476;7.458;41
+Breinigerberg;50.737;6.239;10
+#DE;Rheinland-Pfalz
+Bad Breisig;50.505;7.289;90
+Bruchmühlbach-Miesau;49.383;7.433;78
+Braubach;50.274;7.645;32
+Brohl-Lützing;50.483;7.329;27
+Brachbach;50.817;7.933;25
+Bretzenheim;49.878;7.897;25
+Brücken;49.432;7.360;24
+Bruchweiler-Bärenbach;49.117;7.800;18
+Brey;50.273;7.626;16
+Brücken;49.633;7.117;13
+Bruttig-Fankel;50.133;7.233;12
+Brauneberg;49.906;6.981;12
+Briedel;50.017;7.150;11
+Breitscheidt;50.750;7.650;10
+Bruchhausen;50.600;7.250;9
+Dreis-Brück;50.266;6.792;9
+Bremm;50.100;7.117;9
+Bruchertseifen;50.750;7.717;8
+Breitenau;50.498;7.691;7
+Brodenbach;50.233;7.450;7
+Braunweiler;49.867;7.750;6
+Braunshorn;50.083;7.517;6
+Bruchweiler;49.798;7.226;6
+Brandscheid;50.561;7.920;5
+Bruch;49.957;6.782;5
+Breitenheim;49.700;7.633;4
+Breunigweiler;49.567;7.967;4
+Briedern;50.100;7.200;4
+Brandscheid;50.220;6.308;3
+Breitenthal;49.800;7.333;3
+Bruschied;49.833;7.400;3
+Bremberg;50.306;7.920;3
+Brachtendorf;50.233;7.233;3
+Breit;49.776;6.906;3
+Brecht;49.983;6.433;3
+Brockscheid;50.133;6.850;2
+Brenk;50.433;7.183;2
+Breitscheid;50.050;7.700;2
+Brieden;50.183;7.267;1
+Brücktal;50.317;6.983;1
+Brimingen;49.970;6.364;1
+Brauweiler;49.817;7.500;1
+Brohl;50.219;7.279;0
+Bretthausen;50.667;8.067;0
+Breitscheid;50.582;7.444;0
+Breitenbach;49.433;7.267;0
+#DE;Saarland
+Britten;49.521;6.677;14
+#DE;Saxony
+Brand-Erbisdorf;50.866;13.323;113
+Brandis;51.336;12.610;97
+Breitenfeld;51.404;12.342;90
+Breitenbrunn;50.476;12.766;52
+Regis-Breitingen;51.089;12.438;42
+Bad Brambach;50.217;12.317;23
+#DE;Saxony-Anhalt
+Braunsbedra;51.286;11.890;66
+Brehna;51.558;12.213;30
+Braschwitz;51.523;12.059;13
+Brumby;51.896;11.718;10
+Brachwitz;51.537;11.869;10
+Brachstedt;51.571;12.051;10
+Brettin;52.426;12.184;9
+Brücken;51.444;11.198;9
+Bretsch;52.841;11.630;7
+Brunau;52.748;11.468;6
+Braunschwende;51.590;11.242;6
+Bregenstedt;52.254;11.223;6
+Breitenhagen;51.923;11.949;5
+Bräunrode;51.642;11.405;5
+Breitenstein;51.620;10.946;5
+Breitungen;51.498;11.052;5
+#DE;Schleswig-Holstein
+Brunsbüttel;53.896;9.105;140
+Bad Bramstedt;53.918;9.882;132
+Brachenfeld-Ruthenberg;54.072;10.009;106
+Bredstedt;54.619;8.964;51
+Breklum;54.600;8.983;24
+Brokstedt;53.991;9.821;22
+Breitenfelde;53.606;10.633;18
+Brande-Hörnerkirchen;53.850;9.717;16
+Breiholz;54.206;9.524;15
+Bredenbek;54.322;9.873;13
+Brokdorf;53.864;9.323;11
+Brekendorf;54.421;9.633;11
+Breitenburg;53.906;9.570;10
+Brügge;54.176;10.069;10
+Braak;53.610;10.245;8
+Brodersby;54.533;9.717;7
+Braderup;54.835;8.890;7
+Brunstorf;53.493;10.425;6
+Brodersdorf;54.386;10.250;5
+Brammer;54.198;9.764;5
+Breitenberg;53.924;9.635;4
+Brebel;54.633;9.750;4
+Bröthen;53.479;10.668;3
+Bramstedtlund;54.850;9.067;3
+Brickeln;54.009;9.221;2
+Brunsmark;53.615;10.752;1
+Brinjahe;54.167;9.633;1
+Brodersby;54.635;9.980;0
+#DE;State of Berlin
+Britz;52.443;13.434;428
+#DE;Thuringia
+Breitungen;50.764;10.327;44
+Brotterode;50.824;10.444;31
+Breitenworbis;51.413;10.428;23
+Brehme;51.494;10.359;12
+Brahmenau;50.924;12.159;11
+Breitenbach;50.689;10.491;10
+Braunichswalde;50.800;12.217;7
+Bretleben;51.333;11.233;7
+Brüheim;51.000;10.583;5
+Bruchstedt;51.183;10.783;3
+Bremsnitz;50.799;11.772;2
+#DK;Capital Region
+Brøndby Strand;55.618;12.422;119
+#DK;Central Jutland
+Brande;55.943;9.128;73
+Brædstrup;55.972;9.611;39
+Bruunshåb;56.421;9.440;8
+#DK;North Denmark
+Brønderslev;57.270;9.941;125
+Brovst;57.097;9.523;27
+#DK;South Denmark
+Bramming;55.469;8.700;71
+Brørup;55.482;9.018;46
+Broager;54.889;9.675;32
+Brejning;55.666;9.672;22
+Bredsten;55.701;9.385;19
+Nørre Broby;55.252;10.230;14
+Bredebro;55.055;8.829;14
+Brenderup;55.484;9.979;14
+Bryndum;55.536;8.479;5
+#DM;Saint David Parish
+Castle Bruce;15.444;-61.257;14
+#ES;Andalusia
+Brenes;37.549;-5.871;125
+#ES;Aragon
+Brea de Aragón;41.524;-1.603;20
+Broto;42.604;-0.124;5
+Bronchales;40.512;-1.588;5
+#ES;Canary Islands
+Breña Alta;28.650;-17.783;71
+Breña Baja;28.630;-17.790;42
+#ES;Castille and León
+Briviesca;42.550;-3.323;69
+Peñaranda de Bracamonte;40.901;-5.200;63
+Brazuelo;42.497;-6.157;3
+Rubí de Bracamonte;41.214;-4.925;3
+Bretocino;41.884;-5.755;3
+Brañosera;42.936;-4.308;3
+Bretó;41.879;-5.739;2
+Brime de Sog;42.062;-6.048;2
+Brime de Urz;42.038;-5.873;1
+Brincones;41.113;-6.349;1
+Brazacorta;41.717;-3.367;1
+Brabos;40.778;-4.939;1
+Brieva;41.035;-4.054;1
+#ES;Castille-La Mancha
+Brihuega;40.760;-2.870;28
+Brazatortas;38.659;-4.294;11
+#ES;Catalonia
+Breda;41.748;2.560;36
+Bràfim;41.267;1.333;6
+Brunyola;41.900;2.683;0
+#ES;Extremadura
+Brozas;39.613;-6.778;19
+#ES;Galicia
+A Pobra do Brollon;42.556;-7.391;24
+#ES;La Rioja
+Briones;42.544;-2.786;8
+Briñas;42.601;-2.832;2
+Brieva de Cameros;42.165;-2.795;1
+#ES;Madrid
+Brunete;40.405;-3.998;78
+Brea de Tajo;40.233;-3.100;5
+Braojos;41.040;-3.643;2
+#FI;Kymenlaakso
+Broby;60.500;26.717;0
+#FR;Auvergne-Rhône-Alpes
+Brignais;45.674;4.754;124
+Brioude;45.294;3.384;75
+Brindas;45.721;4.693;49
+Brives-Charensac;45.048;3.929;47
+Brassac-les-Mines;45.414;3.329;36
+Saint-Siméon-de-Bressieux;45.339;5.266;28
+Montrevel-en-Bresse;46.335;5.123;22
+Brison-Saint-Innocent;45.724;5.889;20
+Brié-et-Angonnes;45.124;5.784;20
+Briennon;46.151;4.077;17
+Brézins;45.352;5.305;14
+Brugheas;46.077;3.368;13
+La Bridoire;45.525;5.741;12
+Vieille-Brioude;45.265;3.405;12
+Serrières-de-Briord;45.807;5.448;11
+Broût-Vernet;46.188;3.273;11
+Sault-Brénaz;45.861;5.400;11
+Le Breuil-sur-Couze;45.469;3.263;10
+Bressolles;46.531;3.317;10
+Brussieu;45.748;4.524;10
+Bresson;45.137;5.748;8
+Brens;45.730;5.691;8
+Briord;45.786;5.457;7
+Brenthonne;46.272;6.397;7
+Saint-Lager-Bressac;44.692;4.710;7
+Saint-Priest-Bramefant;46.029;3.441;7
+Saint-Pierre-de-Bressieux;45.317;5.287;7
+Brides-les-Bains;45.453;6.568;6
+Bressolles;45.868;5.096;6
+Brion;46.173;5.551;6
+Le Broc;45.501;3.244;6
+Brégnier-Cordon;45.642;5.624;6
+Brullioles;45.761;4.499;6
+Le Brignon;44.935;3.880;6
+Paray-sous-Briailles;46.290;3.365;5
+Bransat;46.322;3.229;5
+Brangues;45.694;5.531;5
+Bren;45.137;4.947;5
+#FR;Bourgogne-Franche-Comté
+Le Breuil;46.807;4.470;35
+Brienon-sur-Armançon;47.990;3.616;34
+Brazey-en-Plaine;47.138;5.215;26
+Branges;46.644;5.185;21
+Pierre-de-Bresse;46.883;5.250;20
+Saint-Martin-en-Bresse;46.817;5.060;18
+Saint-Bris-le-Vineux;47.744;3.649;11
+Montpont-en-Bresse;46.556;5.165;10
+Saint-Christophe-en-Bresse;46.752;4.988;9
+La Roche-en-Brenil;47.381;4.179;9
+Châtenoy-en-Bresse;46.792;4.912;9
+Brochon;47.238;4.969;9
+Bruailles;46.596;5.236;9
+Bretigny;47.400;5.100;8
+Bretenière;47.241;5.114;8
+Breuches;47.799;6.329;8
+Semur-en-Brionnais;46.266;4.095;7
+Saint-Étienne-en-Bresse;46.706;5.051;7
+Broye;46.872;4.291;7
+Brevans;47.097;5.525;7
+Brassy;47.262;3.935;6
+Brion;47.996;3.480;6
+Frangy-en-Bresse;46.733;5.333;6
+Brevilliers;47.582;6.790;6
+Bressey-sur-Tille;47.308;5.183;6
+Breurey-lès-Faverney;47.755;6.131;5
+Saint-Christophe-en-Brionnais;46.289;4.177;5
+Brannay;48.230;3.117;5
+Beaurepaire-en-Bresse;46.669;5.388;5
+#FR;Brittany
+Bruz;48.025;-1.747;145
+Chartres-de-Bretagne;48.040;-1.705;71
+Bain-de-Bretagne;47.847;-1.686;61
+Dol-de-Bretagne;48.550;-1.751;54
+Brech;47.721;-2.997;51
+Briec;48.102;-3.999;49
+Montauban-de-Bretagne;48.199;-2.048;46
+La Guerche-de-Bretagne;47.942;-1.231;46
+Bréal-sous-Montfort;48.048;-1.867;42
+Breteil;48.145;-1.899;32
+Maure-de-Bretagne;47.892;-1.992;27
+Saint-Jean-Brévelay;47.845;-2.723;26
+Saint-Brice-en-Coglès;48.411;-1.367;26
+Broons;48.317;-2.261;25
+Saint-Brandan;48.390;-2.870;22
+Mûr-de-Bretagne;48.201;-2.986;22
+Saint-Briac-sur-Mer;48.620;-2.133;19
+Sens-de-Bretagne;48.333;-1.536;19
+Brécé;48.109;-1.483;16
+Bréhand;48.403;-2.574;13
+Le Theil-de-Bretagne;47.920;-1.430;12
+Brasparts;48.301;-3.955;11
+Brandérion;47.794;-3.194;10
+Saint-Broladre;48.587;-1.657;10
+Brandivy;47.774;-2.945;10
+Brignogan-Plages;48.664;-4.327;9
+Bruc-sur-Aff;47.815;-2.020;9
+Brusvily;48.390;-2.127;8
+Brélès;48.478;-4.714;8
+Brie;47.951;-1.538;7
+Parthenay-de-Bretagne;48.192;-1.829;6
+Bréal-sous-Vitré;48.104;-1.061;6
+Brielles;48.009;-1.090;6
+Le Sel-de-Bretagne;47.900;-1.617;6
+#FR;Centre-Val de Loire
+Briare;47.633;2.744;65
+Brou;48.217;1.165;38
+Vernou-sur-Brenne;47.419;0.848;25
+Saint-Branchs;47.227;0.773;23
+Savigny-sur-Braye;47.879;0.810;23
+Brezolles;48.690;1.074;18
+Bracieux;47.549;1.541;12
+Mézières-en-Brenne;46.820;1.211;12
+Bray-en-Val;47.829;2.366;11
+Brinon-sur-Sauldre;47.566;2.256;11
+Bricy;47.998;1.779;11
+Saint-Brisson-sur-Loire;47.647;2.682;11
+Sargé-sur-Braye;47.924;0.853;10
+Marville-Moutiers-Brûlé;48.667;1.400;9
+Bréhémont;47.295;0.359;8
+Broué;48.749;1.523;8
+Brécy;47.124;2.620;7
+Neuville-sur-Brenne;47.617;0.917;7
+Bruère-Allichamps;46.768;2.433;6
+Briarres-sur-Essonne;48.233;2.417;6
+Briantes;46.557;2.022;6
+Brunelles;48.324;0.893;5
+Bridoré;47.028;1.083;5
+#FR;Corsica
+Brando;42.767;9.450;17
+#FR;Grand Est
+Brumath;48.734;7.711;95
+Brunstatt;47.721;7.320;58
+Briey;49.249;5.940;52
+La Bresse;48.000;6.865;51
+Saint-Brice-Courcelles;49.267;3.983;36
+Brienne-le-Château;48.393;4.526;35
+Bruyères;48.207;6.718;34
+La Broque;48.473;7.216;27
+Neuf-Brisach;48.018;7.528;22
+Bréviandes;48.257;4.095;21
+Ernolsheim-Bruche;48.565;7.565;18
+Dinsheim-sur-Bruche;48.543;7.427;14
+Breuschwickersheim;48.580;7.602;12
+Bruebach;47.701;7.359;10
+Breitenbach-Haut-Rhin;48.023;7.102;9
+Brousseval;48.490;4.967;8
+Brouderdorff;48.697;7.102;8
+Breuvannes-en-Bassigny;48.100;5.617;8
+Muhlbach-sur-Bruche;48.515;7.298;7
+Breitenbach;48.364;7.290;7
+Laveline-devant-Bruyères;48.189;6.757;7
+Bras-sur-Meuse;49.210;5.378;6
+Brin-sur-Seille;48.780;6.355;6
+Brillon-en-Barrois;48.712;5.095;6
+Bruley;48.707;5.853;6
+Brévonnes;48.359;4.400;6
+Brû;48.348;6.682;6
+Bronvaux;49.196;6.087;6
+Brouvelieures;48.237;6.731;5
+#FR;Hauts-de-France
+Bruay-sur-l'Escaut;50.399;3.544;117
+Bray-Dunes;51.078;2.517;47
+Brebières;50.333;3.017;45
+Breteuil;49.634;2.295;44
+Villers-Bretonneux;49.868;2.517;40
+Bresles;49.410;2.250;39
+Breuil-le-Vert;49.362;2.436;31
+Brenouille;49.306;2.544;23
+Breuil-le-Sec;49.371;2.451;22
+Braine;49.343;3.533;21
+Trosly-Breuil;49.400;2.967;20
+Le Plessis-Brion;49.464;2.891;16
+Bruyères-et-Montbérault;49.525;3.664;16
+Bruille-Saint-Amand;50.466;3.500;15
+Bray-sur-Somme;49.941;2.718;14
+Brêmes;50.855;1.977;14
+Ons-en-Bray;49.416;1.923;13
+Brasles;49.048;3.430;13
+Bruille-lez-Marchiennes;50.361;3.244;12
+Brouckerque;50.955;2.294;12
+Saint-Aubin-en-Bray;49.421;1.878;11
+Cuigy-en-Bray;49.426;1.827;9
+Saint-Pierre-Brouck;50.896;2.187;8
+Berneuil-en-Bray;49.350;2.067;8
+Brillon;50.435;3.329;7
+Brimeux;50.443;1.835;7
+Bouvaincourt-sur-Bresle;50.030;1.492;7
+Brancourt-en-Laonnois;49.514;3.419;7
+Brancourt-le-Grand;49.976;3.382;6
+Condé-en-Brie;49.005;3.564;6
+Briastre;50.161;3.485;6
+Brouchy;49.717;3.100;6
+Bréxent-Énocq;50.510;1.731;6
+Brunehamel;49.770;4.182;5
+Brégy;49.082;2.865;5
+#FR;New Aquitaine
+Bruges;44.883;-0.612;126
+Brie;45.738;0.241;35
+Breuillet;45.692;-1.055;23
+Briscous;43.460;-1.334;22
+Brantôme;45.364;0.649;22
+Saint-Antoine-de-Breuilh;44.844;0.154;20
+Brax;44.203;0.551;17
+Azay-le-Brûlé;46.401;-0.247;16
+Brioux-sur-Boutonne;46.142;-0.223;15
+Saint-Brice-sur-Vienne;45.880;0.954;14
+Braud-et-Saint-Louis;45.248;-0.626;14
+Sainte-Colombe-en-Bruilhois;44.178;0.515;14
+Breuil-Magné;45.984;-0.959;13
+Marigny-Brizay;46.747;0.377;11
+Vicq-sur-Breuilh;45.646;1.382;11
+Branne;44.831;-0.187;11
+Brigueuil;45.953;0.860;10
+Saint-Brice;45.688;-0.277;10
+Bretagne-de-Marsan;43.847;-0.465;10
+Bruges-Capbis-Mifaget;43.133;-0.300;10
+Brizambourg;45.820;-0.478;8
+Brignac-la-Plaine;45.189;1.339;8
+Brocas;44.044;-0.532;8
+Bruch;44.205;0.412;8
+Brion-près-Thouet;47.053;-0.187;7
+La Brée-les-Bains;46.015;-1.349;7
+La Croisille-sur-Briance;45.630;1.583;7
+Brux;46.236;0.193;7
+Brillac;46.061;0.777;7
+Brigueil-le-Chantre;46.396;1.088;6
+Bretignolles;46.863;-0.607;6
+Saint-Pardoux-du-Breuil;44.477;0.193;6
+Saint-Maurice-les-Brousses;45.700;1.236;6
+Brûlain;46.202;-0.320;6
+Brossac;45.330;-0.045;5
+Bréville;45.797;-0.262;5
+Grand-Brassac;45.294;0.478;5
+Blanquefort-sur-Briolance;44.600;0.970;5
+La Brousse;45.889;-0.364;5
+Saint-Bonnet-Briance;45.708;1.476;5
+#FR;Normandy
+Gournay-en-Bray;49.483;1.725;64
+Neufchâtel-en-Bray;49.733;1.440;54
+Bricquebec;49.470;-1.633;45
+Bretteville-sur-Odon;49.166;-0.417;43
+Brionne;49.196;0.715;43
+Breteuil;48.833;0.917;37
+Blangy-sur-Bresle;49.932;1.625;35
+Bréhal;48.899;-1.512;27
+Brécey;48.724;-1.166;23
+Bretteville-l'Orgueilleuse;49.212;-0.514;23
+Brix;49.545;-1.580;20
+Saint-Jouin-Bruneval;49.643;0.164;16
+Briouze;48.698;-0.368;16
+Bretteville-sur-Laize;49.045;-0.326;16
+Saint-Laurent-de-Brévedent;49.526;0.255;15
+Bretoncelles;48.431;0.888;14
+Bretteville-du-Grand-Caux;49.667;0.400;13
+Mesnières-en-Bray;49.762;1.382;12
+Broglie;49.009;0.529;12
+Breuilpont;48.964;1.429;12
+Bréauté;49.628;0.400;11
+Bretteville;49.654;-1.529;10
+Bricqueville-sur-Mer;48.913;-1.521;9
+Le Breuil-en-Auge;49.229;0.225;9
+Bracquemont;49.940;1.145;9
+Bréville-sur-Mer;48.866;-1.556;8
+Brachy;49.817;0.950;7
+Bréville-les-Monts;49.233;-0.233;7
+Saint-Ouen-du-Breuil;49.639;1.010;7
+Vieux-Rouen-sur-Bresle;49.834;1.720;7
+Brosville;49.100;1.117;6
+Les Baux-de-Breteuil;48.879;0.811;6
+Sigy-en-Bray;49.546;1.489;6
+Saint-Brice-de-Landelles;48.533;-1.153;6
+Bricqueville-la-Blouette;49.034;-1.479;6
+Saint-Symphorien-des-Bruyères;48.788;0.582;5
+#FR;Occitanie
+Bruguières;43.727;1.408;43
+Saint-Hilaire-de-Brethmas;44.081;4.125;40
+Bram;43.244;2.113;33
+Bressols;43.968;1.338;29
+Saint-Brès;43.667;4.029;28
+Brax;43.618;1.240;23
+Brens;43.887;1.907;18
+Briatexte;43.752;1.909;18
+Brassac;43.630;2.498;14
+Branoux-les-Taillades;44.221;3.990;14
+Bretenoux;44.915;1.838;13
+Castelnau-de-Brassac;43.649;2.514;8
+Brommat;44.830;2.685;8
+Brignon;43.989;4.213;7
+Broquiès;44.005;2.696;7
+Brouilla;42.567;2.903;7
+Saint-Jean-du-Bruel;44.023;3.360;7
+Brassac;42.946;1.538;6
+Bruniquel;44.055;1.664;6
+Brissac;43.879;3.702;6
+Brouzet-lès-Alès;44.137;4.246;5
+#FR;Pays de la Loire
+Saint-Brevin-les-Pins;47.247;-2.166;104
+Montoir-de-Bretagne;47.328;-2.149;68
+Vigneux-de-Bretagne;47.325;-1.737;51
+La Bruffière;47.014;-1.198;33
+Bretignolles-sur-Mer;46.628;-1.857;33
+Bessé-sur-Braye;47.834;0.750;27
+Fay-de-Bretagne;47.415;-1.792;27
+Brissac-Quincé;47.356;-0.449;25
+Saint-Mars-la-Brière;48.030;0.373;24
+Briollay;47.564;-0.508;24
+Brains;47.169;-1.723;23
+Les Brouzils;46.887;-1.322;23
+Marolles-les-Braults;48.252;0.314;23
+Sainte-Anne-sur-Brivet;47.461;-2.004;21
+Port-Brillet;48.113;-0.972;19
+Martigné-Briand;47.234;-0.429;19
+Sainte-Reine-de-Bretagne;47.441;-2.194;18
+Brain-sur-Allonnes;47.303;0.066;18
+Le Temple-de-Bretagne;47.329;-1.791;17
+Brette-les-Pins;47.912;0.336;16
+Brûlon;47.969;-0.235;14
+Brézé;47.173;-0.061;14
+Montigné-le-Brillant;48.009;-0.815;13
+Le Breil-sur-Mérize;48.008;0.477;12
+La Meilleraye-de-Bretagne;47.560;-1.402;11
+Brion;47.441;-0.156;11
+Brecé;48.398;-0.790;8
+Brain-sur-Longuenée;47.585;-0.762;8
+La Brûlatte;48.086;-0.953;7
+Breuil-Barret;46.652;-0.682;7
+Parigné-sur-Braye;48.316;-0.653;7
+Brissarthe;47.701;-0.449;6
+Noyal-sur-Brutz;47.776;-1.345;5
+#FR;Provence-Alpes-Côte d'Azur
+Briançon;44.900;6.642;116
+Breil-sur-Roya;43.938;7.515;21
+Bras;43.472;5.955;19
+Le Broc;43.809;7.169;11
+Le Brusquet;44.161;6.309;10
+Brue-Auriac;43.529;5.943;10
+La Brillanne;43.927;5.891;8
+La Brigue;44.063;7.616;8
+Saint-Martin-de-la-Brasque;43.770;5.537;7
+Bras-d'Asse;43.925;6.125;6
+#FR;Île-de-France
+Saint-Brice-sous-Forêt;49.001;2.354;136
+Voisins-le-Bretonneux;48.758;2.051;135
+La Queue-en-Brie;48.785;2.581;118
+Tournan-en-Brie;48.741;2.772;83
+Breuillet;48.571;2.174;78
+Le Châtelet-en-Brie;48.507;2.792;50
+Saint-Nom-la-Bretêche;48.859;2.022;48
+Brou-sur-Chantereine;48.883;2.633;47
+Bruyères-sur-Oise;49.158;2.326;36
+Briis-sous-Forges;48.624;2.121;34
+Bruyères-le-Châtel;48.589;2.190;32
+Chaumes-en-Brie;48.669;2.840;31
+Rozay-en-Brie;48.683;2.958;29
+Soignolles-en-Brie;48.654;2.700;21
+Bray-sur-Seine;48.414;3.239;21
+Chanteloup-en-Brie;48.855;2.739;19
+Presles-en-Brie;48.715;2.741;19
+Ferrières-en-Brie;48.824;2.707;18
+Fontenay-lès-Briis;48.620;2.153;18
+Bréval;48.945;1.533;17
+La Houssaye-en-Brie;48.754;2.866;16
+Chailly-en-Brie;48.790;3.125;15
+Marles-en-Brie;48.728;2.880;15
+Armentières-en-Brie;48.978;3.021;13
+Choisy-en-Brie;48.759;3.217;13
+Liverdy-en-Brie;48.700;2.776;11
+Neufmoutiers-en-Brie;48.769;2.832;10
+Les Bréviaires;48.708;1.814;10
+Reuil-en-Brie;48.960;3.147;9
+Brières-les-Scellés;48.456;2.137;9
+Saint-Brice;48.568;3.324;8
+Bray-et-Lû;49.138;1.656;8
+Bazoches-lès-Bray;48.399;3.188;8
+Saint-Ouen-en-Brie;48.558;2.919;8
+Maisoncelles-en-Brie;48.866;2.992;7
+Vaudoy-en-Brie;48.689;3.080;7
+La Brosse-Montceaux;48.345;3.019;7
+La Croix-en-Brie;48.594;3.077;7
+Valence-en-Brie;48.443;2.890;7
+Breuil-Bois-Robert;48.946;1.717;7
+Mousseaux-lès-Bray;48.415;3.228;7
+Auffreville-Brasseuil;48.954;1.710;6
+Brueil-en-Vexin;49.033;1.817;6
+Bransles;48.153;2.832;5
+#GB;England
+Brent;51.553;-0.302;3291
+Brixton;51.466;-0.107;663
+Bromborough;53.349;-2.979;148
+Brownhills;52.633;-1.933;134
+Broxbourne;51.747;-0.019;133
+Brackley;52.033;-1.150;130
+Broadfield;51.097;-0.207;130
+Bridgnorth;52.537;-2.420;127
+Brixton Hill;51.452;-0.123;125
+Bridport;50.734;-2.758;123
+Brentford;51.486;-0.308;108
+Broadstone;50.757;-1.994;103
+Brierfield;53.825;-2.234;103
+Bradwell;52.574;1.700;100
+Sowerby Bridge;53.709;-1.909;99
+Brandon;54.750;-1.617;96
+Braunton;51.108;-4.161;95
+Bradford on Avon;51.348;-2.251;93
+Bramcote;52.933;-1.250;92
+Broughton Astley;52.528;-1.218;89
+Broadwater;50.829;-0.376;84
+Brandon;52.384;-1.400;84
+Brightlingsea;51.812;1.023;81
+Britwell;51.536;-0.628;78
+Brigg;53.552;-0.492;68
+Brundall;52.624;1.435;59
+Bracebridge Heath;53.196;-0.534;57
+Broseley;52.613;-2.483;56
+Brotton;54.567;-0.939;54
+Appley Bridge;53.578;-2.721;53
+Brixworth;52.329;-0.903;52
+Whaley Bridge;53.330;-1.983;51
+Brampton;52.320;-0.220;49
+Broughton;53.567;-0.550;47
+Bromham;52.145;-0.529;47
+Brampton;54.950;-2.733;46
+Bricket Wood;51.707;-0.367;46
+Hebden Bridge;53.741;-2.013;42
+Bramley;51.327;-1.059;42
+Bromyard;52.190;-2.509;41
+Bramley;51.195;-0.559;41
+Brookmans Park;51.720;-0.202;40
+Eaton Bray;51.877;-0.592;39
+Sutton Bridge;52.770;0.185;39
+Branston;53.195;-0.475;39
+Bransgore;50.782;-1.738;37
+Brockenhurst;50.819;-1.573;36
+Stamford Bridge;53.989;-0.915;35
+Bramhope;53.885;-1.616;34
+Briston;52.854;1.059;31
+Bream;51.748;-2.577;30
+Bruton;51.112;-2.453;30
+Brayton;53.765;-1.089;29
+Brewood;52.677;-2.174;26
+South Brent;50.427;-3.834;26
+Broadway;52.038;-1.861;25
+Brinscall;53.689;-2.572;23
+Broughton;52.373;-0.775;21
+Bredon;52.030;-2.117;19
+Bramford;52.076;1.097;19
+Bradninch;50.825;-3.425;19
+Brompton;54.360;-1.424;18
+East Bridgford;52.980;-0.966;18
+Broad Blunsdon;51.613;-1.779;18
+Brading;50.680;-1.146;18
+Bramham;53.881;-1.355;16
+Bridge;51.245;1.126;16
+Haydon Bridge;54.975;-2.247;16
+Brimscombe;51.720;-2.186;16
+Braunston;52.290;-1.203;15
+Mylor Bridge;50.185;-5.080;14
+Pateley Bridge;54.086;-1.760;14
+Lower Broadheath;52.214;-2.277;14
+Brigstock;52.458;-0.608;14
+Abbots Bromley;52.817;-1.877;14
+Brandesburton;53.911;-0.301;13
+Brent Knoll;51.252;-2.957;13
+Brixton;50.350;-4.033;13
+Bratton;51.271;-2.124;12
+Low Bradley;53.932;-1.996;12
+Brooke;52.542;1.371;12
+Brenchley;51.151;0.398;12
+Bradfield;51.449;-1.131;12
+Brighstone;50.643;-1.395;12
+Brill;51.817;-1.050;11
+Brinklow;52.411;-1.364;11
+Lower Brailes;52.050;-1.542;10
+Bradford Abbas;50.926;-2.588;10
+Great Broughton;54.448;-1.157;9
+Bratton Fleming;51.123;-3.939;9
+Hatfield Broad Oak;51.827;0.247;9
+Braughing;51.907;0.028;9
+Broughton Gifford;51.372;-2.175;9
+Brasted;51.277;0.111;8
+Great Brickhill;51.966;-0.688;8
+Braithwell;53.447;-1.202;8
+Breadsall;52.954;-1.451;8
+Broughton Moor;54.687;-3.468;8
+Brigham;54.659;-3.416;8
+Brailsford;52.970;-1.622;8
+Brimfield;52.307;-2.696;8
+Brant Broughton;53.078;-0.633;7
+Breedon on the Hill;52.802;-1.403;7
+Burton Bradstock;50.703;-2.728;7
+Broad Chalke;51.027;-1.948;7
+Broadhempston;50.484;-3.690;7
+Brookenby;53.441;-0.193;7
+Bramshall;52.895;-1.911;7
+Broad Hinton;51.489;-1.848;6
+Bradworthy;50.902;-4.384;6
+East Brent;51.264;-2.935;6
+Dunford Bridge;53.518;-1.764;6
+Brassington;53.085;-1.656;6
+Askham Bryan;53.929;-1.161;6
+Bow Brickhill;52.003;-0.681;6
+Broadwindsor;50.820;-2.800;6
+Broughton in Furness;54.277;-3.211;5
+Bradley;52.758;-2.179;5
+Brockley;51.400;-2.767;5
+North Bradley;51.295;-2.205;0
+Milton Bryan;51.950;-0.583;0
+Broughton;52.050;-0.694;0
+Broomfleet;53.733;-0.667;0
+Brooke;52.643;-0.746;0
+Bromley;51.406;0.015;0
+Bromfield;52.383;-2.767;0
+Brockley;52.160;0.668;0
+Brockhampton;51.983;-2.583;0
+Brignall;54.505;-1.889;0
+Bremhill;51.457;-2.030;0
+Bray;51.503;-0.688;0
+Brantingham;53.752;-0.577;0
+Bransford;52.172;-2.302;0
+Bramley;53.417;-1.267;0
+Bradwell;52.049;-0.788;0
+Bradley;53.550;-0.133;0
+Bradfield;53.417;-1.600;0
+Ealing Broadway;51.516;-0.301;0
+Bradley;53.012;-1.669;0
+Bridge Sollers;52.077;-2.861;0
+#GB;Northern Ireland
+Broughshane;54.893;-6.209;26
+#GB;Scotland
+Brechin;56.730;-2.657;72
+Bridge of Allan;56.154;-3.946;53
+Bridge of Weir;55.856;-4.579;49
+Brightons;55.980;-3.716;47
+Bridge of Earn;56.348;-3.406;28
+Conon Bridge;57.566;-4.437;17
+Brora;58.010;-3.852;13
+Brodick;55.575;-5.147;8
+Broadford;57.242;-5.911;8
+Bridgend;55.964;-3.536;8
+Bridgend;57.400;-2.817;7
+Brae;60.396;-1.353;7
+Nethy Bridge;57.265;-3.656;7
+Braidwood;55.710;-3.843;6
+Braco;56.264;-3.879;6
+Spean Bridge;56.892;-4.920;6
+Brookfield;55.846;-4.534;6
+#GB;Wales
+Brynmawr;51.800;-3.183;149
+Brecon;51.946;-3.389;82
+Brynna;51.538;-3.464;67
+Broughton;53.163;-2.993;60
+Brynamman;51.800;-3.867;57
+Menai Bridge;53.228;-4.169;34
+Bryn;51.616;-3.712;9
+Broad Haven;51.780;-5.103;9
+Brawdy;51.880;-5.127;6
+Bryneglwys;53.017;-3.283;0
+#GM;Central River
+Brikama Ba;13.533;-14.933;51
+Brikama Nding;13.533;-14.933;11
+#GM;Upper River
+Brifu;13.500;-13.933;13
+#GT;Suchitepeque
+Río Bravo;14.400;-91.317;76
+#HK;Eastern District
+Braemar Hill Mansions;22.285;114.201;30
+#HK;Southern District
+Broadview Court;22.243;114.166;41
+#HN;Colón Department
+La Brea;15.800;-85.967;11
+#HN;Gracias a Dios Department
+Brus Laguna;15.750;-84.483;132
+#HR;Bjelovar-Bilogora
+Brezovac;45.867;16.841;10
+Garešnički Brestovac;45.609;16.950;8
+Brestovac Daruvarski;45.618;17.126;5
+#HR;Brod-Posavina
+Brodski Varoš;45.181;17.979;18
+Brodski Stupnik;45.168;17.804;13
+#HR;County of Osijek-Baranja
+Bijelo Brdo;45.517;18.871;15
+Briješće;45.524;18.627;12
+Brijest;45.521;18.672;10
+Branjin Vrh;45.796;18.610;8
+Breznica Našička;45.537;18.206;5
+#HR;Dubrovnik-Neretva
+Brašina;42.627;18.198;8
+#HR;Istria
+Brtonigla;45.381;13.629;7
+#HR;Koprivnica-Križevci
+Koprivnički Bregi;46.139;16.906;11
+Kunovec Breg;46.186;16.764;6
+Brodić;46.021;17.251;1
+#HR;Lika-Senj
+Brinje;45.002;15.134;12
+#HR;Međimurje
+Brezje;46.416;16.394;7
+#HR;Požega-Slavonia
+Brestovac;45.331;17.597;6
+#HR;Primorje-Gorski Kotar
+Bribir;45.161;14.765;15
+Bregi;45.349;14.298;7
+Veli Brgud;45.422;14.271;5
+Brod Moravice;45.463;14.971;3
+#HR;Sisak-Moslavina
+Brestača;45.356;16.959;8
+Bročice;45.313;16.954;8
+#HR;Split-Dalmatia
+Brnaze;43.680;16.650;31
+Brela;43.369;16.934;15
+#HR;Varaždin
+Varaždin Breg;46.232;16.385;17
+Breznica;46.071;16.271;7
+Breznički Hum;46.107;16.277;4
+#HR;Vukovar-Srijem
+Bršadin;45.363;18.911;9
+#HR;Zadar
+Briševo;44.163;15.305;7
+#HR;Zagreb
+Drežnik Brezovički;45.722;15.895;7
+Brezovica;45.727;15.911;6
+#HR;Zagreb County
+Brdovec;45.867;15.771;28
+Bregana;45.840;15.688;22
+Brezje;45.792;15.786;15
+Brckovljani;45.833;16.300;14
+Prigorje Brdovečko;45.879;15.738;13
+Zdenci Brdovečki;45.867;15.750;12
+Posavski Bregi;45.680;16.354;7
+Bratina;45.621;15.827;7
+Drenje Brdovečko;45.873;15.706;6
+Ključ Brdovečki;45.883;15.692;5
+Lugarski Breg;45.961;15.736;1
+#HR;Šibenik-Knin
+Brodarica;43.680;15.920;26
+#ID;Bali
+Brahmana;-8.487;115.210;0
+#ID;Central Java
+Brebes;-6.869;109.038;0
+Brak;-7.559;109.220;0
+Brani;-7.559;109.178;0
+Bradag;-6.993;111.295;0
+Bringin;-6.711;111.032;0
+#ID;East Java
+Brondong;-6.877;112.291;0
+Brakas;-7.152;114.614;0
+Brongkal;-8.181;112.594;0
+Brongkalan;-7.258;112.767;0
+Bringin;-7.005;111.903;0
+Brandil;-8.145;111.956;0
+Brengkok;-6.896;112.218;0
+Brangsi;-6.973;112.367;0
+Broto;-8.021;111.410;0
+Brongkah;-8.114;111.776;0
+Bringinanom;-7.743;113.454;0
+Bragang Tengah;-6.935;112.906;0
+Brumbung Laok;-6.927;113.516;0
+#ID;East Nusa Tenggara
+Brai;-8.659;122.226;0
+#IE;Leinster
+Little Bray;53.204;-6.121;80
+Brownstown Cross Roads;53.138;-6.840;8
+Johnstown Bridge;53.404;-6.859;6
+#IE;Munster
+Nenagh Bridge;52.882;-8.196;67
+Bruff;52.474;-8.546;8
+Bruree;52.422;-8.664;5
+#IL;Central District
+Giv‘at Brenner;31.867;34.801;25
+#IM;Braddan
+Kirk Braddan;54.167;-4.517;0
+#IM;Bride
+Bride;54.383;-4.389;0
+#IN;Jammu and Kashmir
+Gho Brāhmanān de;32.556;74.954;40
+#IN;Kerala
+Brahmakulam;10.581;76.069;144
+#IN;Madhya Pradesh
+Garha Brahman;23.869;77.357;10
+#IN;Maharashtra
+Brāhmani;21.248;78.906;103
+#IN;Odisha
+Bramhabarada;20.743;86.245;107
+#IN;Tripura
+Briddhanagar;23.845;91.351;70
+#IT;Abruzzo
+Brittoli;42.315;13.860;1
+#IT;Aosta Valley
+Breuil-Cervinia;45.934;7.632;8
+Brusson;45.759;7.729;4
+Grand Brissogne;45.726;7.393;1
+#IT;Basilicate
+San Brancato;40.258;16.257;40
+Brienza;40.478;15.629;27
+Brindisi Montagna;40.610;15.940;7
+#IT;Calabria
+Serra San Bruno;38.575;16.326;62
+Brancaleone;37.966;16.103;39
+Brancaleone-Marina;37.967;16.100;31
+Casole Bruzio;39.284;16.332;24
+Briatico;38.723;16.027;19
+Bruzzano Zeffirio;38.013;16.083;9
+Brattirò;38.646;15.887;8
+Brognaturo;38.601;16.341;7
+Fiumefreddo Bruzio;39.236;16.071;5
+#IT;Campania
+Villa di Briano;41.000;14.161;58
+Bracigliano;40.819;14.708;54
+Brezza;41.111;14.112;10
+San Mauro la Bruca;40.122;15.291;4
+#IT;Emilia-Romagna
+Brisighella;44.222;11.774;76
+Brescello;44.895;10.513;28
+Brugneto;44.922;10.762;9
+#IT;Friuli Venezia Giulia
+Brugnera;45.899;12.542;56
+Bressa;46.034;13.147;12
+Brazzacco;46.121;13.159;8
+Brazzano;45.976;13.454;6
+#IT;Lazio
+Bracciano;42.103;12.166;125
+Broccostella;41.700;13.635;15
+Brecciaro;41.631;13.474;8
+#IT;Liguria
+Brugnato;44.237;9.725;12
+#IT;Lombardy
+Brera;45.472;9.188;185
+Agrate Brianza;45.574;9.348;145
+Verano Brianza;45.689;9.225;90
+Besana in Brianza;45.702;9.295;85
+Broni;45.064;9.260;84
+Brembate di Sopra;45.717;9.579;76
+Cavenago di Brianza;45.583;9.413;69
+Brembate;45.605;9.555;65
+Brignano Gera d'Adda;45.543;9.644;59
+Brusaporto;45.671;9.760;52
+Bregnano;45.698;9.059;51
+Brivio;45.737;9.442;46
+Cassago Brianza;45.738;9.293;43
+Monticello Brianza;45.709;9.316;42
+Alzate Brianza;45.770;9.182;37
+Breno;45.959;10.306;36
+Monticelli Brusati;45.635;10.100;36
+Scano al Brembo;45.719;9.609;35
+Ronco Briantino;45.666;9.405;34
+Brebbia;45.830;8.650;31
+Briosco;45.710;9.241;29
+Bressana;45.078;9.131;27
+Brembio;45.212;9.572;24
+San Gervasio Bresciano;45.308;10.147;23
+Annone di Brianza;45.802;9.331;22
+Brembilla;45.822;9.597;22
+Cesana Brianza;45.817;9.300;22
+Castello di Brianza;45.759;9.345;22
+Bassano Bresciano;45.328;10.129;21
+Brenno Useria;45.861;8.878;18
+Brenta;45.894;8.684;18
+Brunate;45.821;9.099;17
+Brandico;45.454;10.053;15
+Colle Brianza;45.762;9.364;15
+Brenna;45.743;9.187;14
+Piazza Brembana;45.948;9.673;12
+Brongio;45.765;9.313;12
+Brozzo;45.720;10.231;10
+Castelletto di Branduzzo;45.069;9.098;10
+Brusimpiano;45.945;8.890;10
+Brezzo di Bedero;45.978;8.717;10
+Brinzio;45.889;8.787;9
+Brunello;45.765;8.795;9
+Bregano;45.826;8.688;8
+Breme;45.128;8.626;8
+Breda Cisoni;45.010;10.530;8
+Cazzago Brabbia;45.796;8.735;8
+Briale;45.704;10.317;7
+Santa Brigida;45.985;9.621;6
+Branzi;46.002;9.759;6
+Brione;45.642;10.148;5
+Braone;45.990;10.342;4
+Olmo al Brembo;45.970;9.650;4
+Brienno;45.912;9.131;4
+Brissago-Valtravaglia;45.949;8.746;3
+Bracca;45.823;9.708;1
+Brumano;45.855;9.501;1
+#IT;Piedmont
+Breo;44.399;7.819;148
+Brandizzo;45.177;7.836;84
+Bruino;45.015;7.478;81
+Briga Novarese;45.729;8.456;30
+Bricherasio;44.823;7.303;27
+Brusnengo;45.590;8.252;20
+Bruzolo;45.141;7.195;15
+Brusasco;45.155;8.061;12
+Briona;45.542;8.480;10
+Bricco Favole;44.655;7.812;10
+Brossasco;44.568;7.365;9
+Brovello-Carpugnino;45.842;8.532;5
+Brozolo;45.117;8.072;4
+Brosso;45.492;7.802;4
+Coniolo Bricco;45.148;8.371;3
+Bruno;44.793;8.440;3
+Briaglia;44.396;7.876;3
+Brignano;44.815;9.040;2
+Brovello;45.842;8.532;2
+Brondello;44.601;7.406;1
+Breia;45.765;8.306;1
+Briga Alta;44.083;7.749;1
+Bricco di Neive;44.712;8.134;1
+#IT;Sicily
+Brolo;38.156;14.828;49
+Sant'Angelo di Brolo;38.115;14.884;15
+Brucoli;37.282;15.188;11
+#IT;The Marches
+Case Bruciate;43.896;12.830;9
+#IT;Trentino-Alto Adige
+Brunico;46.799;11.934;123
+Bronzolo;46.403;11.321;24
+Brennero;47.006;11.506;21
+Brennero - Brenner;46.938;11.442;21
+Brentonico;45.819;10.955;18
+Braies;46.720;12.133;6
+Breguzzo;46.007;10.698;5
+Brez;46.432;11.106;5
+Bresimo;46.412;10.968;3
+Brione;45.895;10.590;1
+#IT;Tuscany
+Terranuova Bracciolini;43.551;11.581;60
+Braccagni;42.873;11.073;10
+Santa Brigida;43.851;11.397;10
+#IT;Umbria
+Bruna;42.821;12.689;13
+Brufa;43.057;12.471;10
+Branca;43.273;12.681;9
+#IT;Veneto
+Carmignano di Brenta;45.626;11.706;63
+Zero Branco;45.600;12.164;58
+Breganze;45.705;11.561;55
+Piazzola sul Brenta;45.538;11.784;44
+Brendola;45.478;11.439;37
+Brognoligo-Costalunga;45.449;11.294;28
+Brogliano;45.589;11.365;26
+Breda;45.722;12.331;25
+Brenzone;45.700;10.761;24
+Brugine;45.297;11.992;22
+Oltre Brenta;45.412;11.998;17
+Brentino Belluno;45.657;10.894;14
+Bressanvido;45.647;11.634;12
+Brigo-Paluello;45.411;12.051;10
+Braglia;44.984;12.034;9
+Bresega;45.208;11.583;7
+Campolongo sul Brenta;45.827;11.701;6
+San Giorgio in Brenta;45.613;11.772;6
+San Briccio;45.455;11.119;6
+#KE;Kericho County
+Brooke;-0.334;35.325;79
+#KY;
+Breakers;19.296;-81.198;112
+Brinkleys;19.349;-81.241;100
+Breezy Castle;19.296;-81.361;68
+#LB;Baalbek-Hermel Governorate
+Brîtel;33.934;36.149;42
+#LU;Capellen
+Bridel;49.656;6.080;35
+#LU;Mersch
+Brouch;49.736;6.023;10
+#LV;Saldus Rajons
+Brocēni;56.679;22.569;28
+#LY;Wadi ash Shati'
+Brak;27.550;14.271;162
+#MA;Beni Mellal-Khenifra
+Souq Al Had Bradya;32.449;-6.537;91
+#MA;Marrakesh-Safi
+Moulay Brahim;31.288;-7.968;34
+#MA;Tanger-Tetouan-Al Hoceima
+Brikcha;34.967;-5.573;13
+#MD;Briceni
+Briceni;48.363;27.078;99
+#MD;Cahul
+Brînza;45.675;28.174;14
+#MD;Donduşeni
+Briceni;48.356;27.703;7
+#MD;Ialoveni
+Brăila;46.912;28.843;10
+#MD;Orhei
+Brăneşti;47.305;28.929;16
+Brăviceni;47.432;28.659;14
+#MK;Bitola
+Brusnik;41.023;21.285;8
+#MK;Makedonski Brod
+Makedonski Brod;41.513;21.216;56
+#MK;Resen
+Brajčino;40.906;21.159;8
+#MR;Guidimaka
+Tachott Brana;15.433;-12.268;37
+#MU;Flacq
+Brisée Verdière;-20.164;57.647;77
+#MX;Baja California
+Las Brisas;30.961;-116.164;11
+#MX;Baja California Sur
+San Bruno;27.161;-112.159;6
+#MX;Campeche
+Manuel Castilla Brito;18.359;-89.442;5
+#MX;Chiapas
+Brisas del Suchiate;14.536;-92.224;137
+Las Brisas;15.517;-93.117;17
+Doctor Samuel León Brindis;17.435;-91.932;13
+Nicolás Bravo;16.511;-92.992;12
+Cantón las Brisas;15.148;-92.627;9
+Nicolás Bravo;16.268;-93.915;8
+Nicolás Bravo Dos Anexo Emiliano Zapata;15.335;-92.846;7
+Doctor Samuel León Brindis;15.507;-92.971;6
+Nuevo Brasil;15.198;-92.533;6
+Bremen;15.220;-92.349;6
+#MX;Chihuahua
+Nicolás Bravo;29.351;-107.933;19
+Colonia Nicolás Bravo (Kilómetro Noventa y Dos);28.092;-105.528;18
+#MX;Coahuila
+Río Bravo;28.312;-100.917;13
+#MX;Durango
+Nicolás Bravo;24.391;-104.743;13
+Bruno Martínez;24.519;-104.651;8
+Brittingham;25.758;-103.569;6
+#MX;Guanajuato
+Cuarta Brigada;20.622;-101.280;30
+San Miguel del Brete;20.552;-101.439;6
+#MX;Guerrero
+Villa Nicolás Bravo;18.215;-100.549;26
+Chacalapa de Bravos;17.030;-99.475;9
+Carrizal de Bravo;17.620;-99.838;9
+Puerto General Nicolás Bravo (Filo de Caballos);17.648;-99.844;9
+Nicolás Bravo (Zanja del Teniente);16.832;-99.748;7
+#MX;Jalisco
+Atemajac de Brizuela;20.141;-103.728;55
+#MX;Michoacán
+Briseñas de Matamoros;20.269;-102.562;42
+Venta de Bravo;19.864;-100.173;16
+#MX;Morelos
+Ampliación Nicolás Bravo;18.625;-99.212;8
+#MX;México
+San Andrés Nicolás Bravo;18.768;-99.465;15
+Santa Cruz de Bravo (Santa Cruz);19.201;-99.412;8
+Presa Brockman;19.766;-100.133;6
+#MX;Nuevo León
+General Bravo;25.793;-99.180;39
+#MX;Oaxaca
+Brisas de Zicatela;15.837;-97.042;98
+Nuevo Pescadito de Málzaga (La Breña);18.353;-96.381;9
+Bramadero;16.388;-96.367;5
+Santa Cruz de Bravo;17.581;-98.224;4
+#MX;Puebla
+Palmar de Bravo;18.836;-97.547;49
+Nicolás Bravo;19.016;-97.823;29
+Xayacatlán de Bravo;18.237;-97.975;12
+Nicolás Bravo;18.617;-97.308;11
+#MX;Querétaro
+Bravo;20.400;-100.424;14
+Ceja de Bravo;20.381;-100.390;11
+Presa de Bravo;20.429;-100.425;9
+#MX;Quintana Roo
+Nicolás Bravo;18.459;-88.928;40
+#MX;Sinaloa
+Las Brisas;25.491;-108.246;22
+La Brecha;25.370;-108.419;21
+San José de la Brecha;25.340;-108.439;8
+#MX;Tabasco
+Nicolás Bravo;18.161;-93.082;23
+Nicolás Bravo;18.292;-93.131;21
+Brisas del Carrizal;18.016;-92.971;21
+Blasillo 1ra. Sección (Nicolás Bravo);18.079;-93.918;21
+Huapacal 2da. Sección (Punta Brava);18.197;-93.172;18
+Nicolás Bravo 5ta. Sección (Punta Brava);18.278;-93.129;13
+Nicolás Bravo;17.716;-92.618;10
+González 1ra. Sección (Punta Brava);17.977;-93.028;6
+#MX;Tamaulipas
+Nicolás Bravo;24.002;-98.261;12
+Ampliación Río Bravo;25.940;-98.127;6
+Brecha 124 con Vía de FFCC;25.991;-97.969;6
+#MX;Tlaxcala
+Nicolás Bravo;19.422;-97.968;17
+#MX;Veracruz
+Medellín de Bravo;19.059;-96.158;27
+El Zapote Bravo;20.662;-97.999;15
+La Breña;17.499;-94.388;9
+Nicolás Bravo;19.888;-97.257;7
+Brazo de la Palma (El Rincón Caliente);18.624;-95.396;5
+#MX;Yucatán
+Dzilam de Bravo;21.392;-88.894;24
+#MY;Kuala Lumpur
+Brickfields;3.130;101.684;120
+#MY;Pahang
+Brinchang;4.491;101.388;12
+#NG;Bayelsa State
+Twon-Brass;4.312;6.241;111
+#NG;Borno State
+Briyel;10.348;11.610;0
+#NL;Friesland
+Broeksterwâld;53.275;5.996;12
+Britsum;53.254;5.786;9
+#NL;Gelderland
+Brakkenstein;51.813;5.865;38
+Brummelhof;52.205;5.968;35
+Brinkhorst;52.213;5.952;31
+Brakel;51.818;5.090;26
+Bredeweg;51.760;5.942;25
+Bredevoort;51.942;6.621;14
+Bruchem;51.787;5.236;14
+Beemte-Broekland;52.256;5.990;10
+Broekdijk;52.450;5.933;8
+Braamt;51.923;6.265;7
+#NL;Limburg
+Brukske;51.521;5.993;50
+Broekhem;50.871;5.821;20
+Brabander;51.536;5.968;17
+Broeksittard;51.003;5.895;16
+Brachterbeek;51.147;5.904;12
+Broekhuizenvorst;51.495;6.157;9
+Broekhuizen;51.486;6.164;6
+#NL;North Brabant
+Broekhoven;51.548;5.092;74
+Brand;51.458;5.624;13
+Breugel;51.517;5.511;11
+Son en Breugel;51.517;5.496;0
+#NL;North Holland
+Broek op Langedijk;52.674;4.806;62
+Breezand;52.890;4.804;39
+Broek in Waterland;52.434;4.996;32
+Broekhorn;52.672;4.821;20
+Broekerhaven;52.688;5.253;8
+#NL;Overijssel
+Brunnepe;52.562;5.903;38
+Brinkhoek;52.536;6.122;6
+#NL;South Holland
+Brielle;51.902;4.162;28
+#NL;Utrecht
+Breukelen;52.174;5.001;145
+#NL;Zeeland
+Breskens;51.396;3.556;43
+Bruinisse;51.662;4.094;31
+Brouwershaven;51.727;3.913;13
+Brigdamme;51.516;3.606;6
+#NO;Finnmark
+Breivikbotn;70.589;22.287;0
+#NO;Innlandet
+Brumunddal;60.881;10.939;110
+Bruflat;60.888;9.641;2
+#NO;Møre og Romsdal
+Brattvåg;62.600;6.444;21
+Bruhagen;63.053;7.634;0
+#NO;Nordland
+Brønnøysund;65.475;12.213;50
+#NO;Rogaland
+Bryne;58.735;5.648;125
+#NO;Troms
+Brøstadbotn;69.089;17.695;0
+#NO;Trøndelag
+Brekstad;63.687;9.665;18
+#NZ;Auckland
+Browns Bay;-36.719;174.737;108
+#NZ;Canterbury
+Bryndwr;-43.498;172.590;98
+New Brighton;-43.517;172.733;65
+New Brighton North;-43.492;172.720;41
+South New Brighton;-43.518;172.730;32
+#NZ;Otago
+Brockville;-45.858;170.450;25
+Brighton;-45.950;170.333;16
+#NZ;Tasman District
+Brightwater;-41.383;173.117;24
+#NZ;Wellington Region
+Brooklyn;-41.306;174.763;39
+Brown Owl;-41.098;175.090;38
+#PA;Chiriquí Province
+Breñón;8.626;-82.813;2
+#PA;Panamá
+Brujas;8.586;-78.531;2
+#PE;Loreto
+Bretaña;-5.267;-74.283;0
+#PE;Ucayali
+Breu;-9.483;-72.717;0
+#PH;Mimaropa
+Santa Brigida;12.568;121.489;25
+#PH;Western Visayas
+Brgy. Bulwang, Numancia;11.722;122.361;35
+Brgy. New Buswang, Kalibo;11.712;122.385;30
+Brgy. Mabilo, New Washington;11.678;122.407;24
+Brgy. Tinigao, Kalibo;11.700;122.367;20
+Brgy. Nalook, kalibo;11.686;122.369;20
+Brgy. Bachaw Norte, Kalibo;11.718;122.378;15
+Brgy. Bubog, Numancia;11.710;122.350;10
+#PK;Sindh
+Dil Sher Brohi;28.045;68.071;14
+#PL;Greater Poland
+Bralin;51.286;17.903;25
+Brudzew;52.099;18.604;16
+Brenno;51.923;16.215;12
+Broniszewice;51.967;17.816;11
+Brdów;52.354;18.730;10
+Brzeziny;51.596;18.255;9
+Brody;52.439;16.295;7
+Brodnica;52.141;16.891;7
+#PL;Kujawsko-Pomorskie
+Brześć Kujawski;52.605;18.902;45
+Brzozie;53.326;19.605;16
+Brzyskorzystewko;52.892;17.692;8
+Brzuze;53.055;19.262;4
+#PL;Lesser Poland
+Brzeszcze;49.982;19.152;109
+Brody;49.867;19.697;26
+Brzezinka;50.042;19.190;21
+Nowe Brzesko;50.132;20.377;18
+Brzeźnica;49.965;19.620;13
+Brzączowice;49.875;20.037;12
+Brzeźnica;49.958;20.491;12
+Brodła;50.043;19.589;10
+Brzoskwinia;50.094;19.713;9
+Brzezie;50.123;19.823;8
+Brzezowa;49.857;20.056;8
+Brzezinka;49.838;19.306;7
+Brzezinka;50.136;19.739;6
+#PL;Lower Silesia
+Brzeg Dolny;51.273;16.708;125
+Brzeźnica;50.540;16.732;6
+#PL;Lublin
+Brzozowa Gać;51.398;22.179;6
+Brzeźnica Bychawska;51.528;22.751;5
+#PL;Lubusz
+Brody;51.790;14.773;11
+Brójce;52.317;15.674;10
+Brzeźnica;51.714;15.393;9
+Brody;52.061;15.434;8
+#PL;Mazovia
+Brwinów;52.143;20.717;123
+Brok;52.699;21.857;19
+Brody-Parcele;52.478;20.750;16
+Brańszczyk;52.629;21.587;11
+Brudzeń Duży;52.669;19.504;9
+Brochów;52.319;20.263;4
+Płoniawy-Bramura;52.978;21.072;4
+#PL;Opole Voivodeship
+Lewin Brzeski;50.749;17.617;60
+Branice;50.051;17.794;23
+#PL;Podlasie
+Brańsk;52.744;22.838;38
+#PL;Pomerania
+Brzeźno Gdańskie;54.404;18.631;109
+Brętowo;54.370;18.571;74
+Brusy;53.884;17.718;47
+#PL;Silesia
+Brenna;49.726;18.902;59
+Brzeziny Śląskie;50.354;18.981;49
+Bronów;49.878;18.921;10
+Brzeźnica;50.148;18.221;6
+#PL;Subcarpathia
+Brzozów;49.695;22.019;78
+Brzóza Królewska;50.239;22.326;34
+Brzeźnica;50.101;21.480;28
+Brzostek;49.880;21.411;26
+Brzyska;49.822;21.390;19
+Brzóza Stadnicka;50.200;22.282;12
+Nowe Brusno;50.245;23.318;5
+#PL;Warmia-Masuria
+Brzozie Lubawskie;53.343;19.565;6
+#PL;West Pomerania
+Brojce;53.957;15.360;12
+Brzeżno;53.699;15.792;10
+#PL;Łódź Voivodeship
+Brzeziny;51.800;19.751;123
+Brzeźnio;51.494;18.622;12
+Brąszewice;51.499;18.450;11
+Nowa Brzeźnica;51.081;19.183;8
+Brójce;51.664;19.648;4
+#PL;Świętokrzyskie
+Brzeziny;50.773;20.573;20
+Brody;51.025;21.221;17
+Brzóstowa;50.891;21.483;7
+#PR;Vega Alta
+Brenas;18.467;-66.341;21
+#PS;West Bank
+Brūqīn;32.072;35.099;35
+Bruchin;32.082;35.090;11
+#PT;Aveiro
+Branca;40.767;-8.483;56
+Paços de Brandão;40.975;-8.584;46
+#PT;Azores
+Castelo Branco;38.522;-28.714;13
+#PT;Beja
+São Brissos;38.072;-7.947;6
+#PT;Braga
+Brito;41.458;-8.361;51
+#PT;Faro
+São Brás de Alportel;37.153;-7.888;112
+#PT;Leiria
+Brancas de Cima;39.647;-8.818;6
+#PT;Madeira
+Ribeira Brava;32.675;-17.063;59
+#PT;Porto
+Bairro Silva Braga;41.175;-8.627;55
+#PT;Viseu
+Britiande;41.063;-7.792;9
+#RE;Reunion
+Bras-Panon;-20.997;55.678;133
+#RO;Alba County
+Brusturei;46.300;23.533;7
+#RO;Arad County
+Brazii;46.233;22.333;14
+#RO;Arges
+Bradu;44.783;24.900;51
+Brăduleţ;45.283;24.767;21
+Valea Mare-Bratia;45.073;24.951;7
+Broșteni;44.717;24.867;7
+Valea Brazilor;45.053;24.682;7
+Brădetu;45.310;24.762;6
+Podu Broșteni;44.743;24.857;6
+Brătești;45.225;24.709;5
+#RO;Bacău County
+Brusturoasa;46.517;26.200;35
+Brătila;46.323;26.774;21
+Brătești;46.325;26.643;12
+#RO;Bihor County
+Bratca;46.933;22.617;55
+Brusturi;47.150;22.250;43
+Mihai Bravu;47.258;21.938;12
+Brădet;46.583;22.532;7
+#RO;Bistrița-Năsăud County
+Braniştea;47.167;24.067;33
+Breaza;47.351;24.062;11
+#RO;Botoșani County
+Broscăuţi;47.950;26.450;34
+Brăeşti;47.867;26.450;22
+Brehuiești;47.702;26.545;15
+Brăteni;47.861;27.021;7
+#RO;Brașov County
+Bran;45.516;25.371;52
+Breaza;45.706;24.883;6
+#RO;Brăila County
+Mihai Bravu;44.785;27.721;16
+#RO;Buzău County
+Breaza;45.100;26.533;31
+Brădeanu;44.933;26.850;29
+Brăeşti;45.433;26.500;25
+Brăgăreasa;44.824;26.933;7
+Brătilești;45.469;26.483;5
+#RO;Caraș-Severin County
+Brebu;45.420;21.992;13
+Broșteni;45.046;21.651;7
+Brădișoru de Jos;45.079;21.715;7
+Brebu Nou;45.233;22.133;1
+#RO;Covasna County
+Brăduţ;46.133;25.617;46
+Breţcu;46.050;26.300;39
+Brateş;45.833;26.067;15
+Brădet;45.653;25.993;8
+#RO;Călărași County
+Constantin Brâncoveanu;44.478;27.413;11
+#RO;Dolj
+Brădeşti;44.483;23.633;46
+Breasta;44.333;23.683;39
+Braloştiţa;44.500;23.517;38
+Brabova;44.367;23.433;18
+Brabeți;43.961;24.013;14
+Bratovoești;44.133;23.900;13
+Braniște;43.982;24.012;8
+Braniște;44.271;23.790;7
+#RO;Dâmbovița County
+Brăneşti;45.033;25.417;91
+Braniştea;44.683;25.583;44
+Brezoaia;44.557;25.785;25
+Brezoaele;44.583;25.733;16
+Broșteni;44.721;25.509;13
+Gemenea Brătulești;45.108;25.232;12
+Brâncoveanu;44.608;25.538;8
+Brebu;45.190;25.342;7
+Brăteștii de Jos;44.821;25.534;6
+Broșteni;44.606;25.349;6
+#RO;Galați County
+Brăhăşeştii de Sus;46.050;27.350;77
+Braniştea;45.450;27.850;41
+Brăhășești;46.033;27.367;26
+Brănești;45.802;28.086;10
+Brătulești;45.946;27.666;6
+#RO;Giurgiu County
+Mihai Bravu;44.141;26.063;27
+Braniștea;43.963;26.038;20
+Brăniștari;44.176;26.060;12
+#RO;Gorj County
+Brăneşti;44.650;23.467;25
+Brădiceni;45.058;23.079;7
+Brădet;44.867;23.072;6
+#RO;Harghita County
+Brădeşti;46.350;25.350;35
+#RO;Hunedoara County
+Brănişca;45.917;22.783;18
+Brazi;45.487;22.840;13
+Valea Bradului;46.151;22.829;9
+Valea de Brazi;45.318;23.082;7
+Bretea Mureșană;45.937;22.711;7
+Bretea Română;45.661;23.017;3
+#RO;Ialomița County
+Broșteni;44.672;26.748;14
+#RO;Iași County
+Brăeşti;47.150;27.100;33
+Brătești;47.191;26.686;19
+Brădicești;46.848;27.903;12
+Breazu;47.213;27.518;11
+Brătulești;47.126;26.969;5
+#RO;Ilfov
+Brăneşti;44.450;26.333;86
+Bragadiru;44.371;25.977;83
+#RO;Maramureş
+Breb;47.749;23.905;13
+#RO;Mehedinți County
+Brezniţa Ocol;44.667;22.618;40
+Broşteni;44.761;22.979;30
+Brezniţa-Motru;44.567;23.217;18
+Braniștea;44.242;22.974;17
+#RO;Mureș County
+Breaza;46.767;24.633;25
+Lunca Bradului;46.956;25.111;21
+Brâncoveneşti;46.856;24.759;0
+#RO;Neamț County
+Brusturi;47.283;26.383;56
+Bradu;47.005;25.854;8
+Brășăuți;46.865;26.437;6
+#RO;Olt
+Brastavățu;43.906;24.408;42
+Brâncoveni;44.317;24.300;33
+Brebeni;44.367;24.450;29
+Braneț;44.326;24.178;17
+#RO;Prahova
+Breaza de Sus;45.199;25.656;109
+Brazii de Sus;44.867;26.017;84
+Brebu Mânăstirei;45.183;25.767;66
+Brebu Megieșesc;45.168;25.775;29
+Breaza de Jos;45.171;25.676;23
+Brazii de Jos;44.851;26.025;7
+Brătești;44.802;25.915;7
+Brătășanca;44.934;25.811;5
+#RO;Sibiu County
+Brateiu;46.167;24.417;31
+Brădeni;46.083;24.833;15
+Bradu;45.722;24.332;11
+Bruiu;45.867;24.700;8
+#RO;Suceava
+Broşteni;47.233;25.700;66
+Brodina;47.883;25.417;37
+Breaza;47.615;25.318;17
+Brăiești;47.497;26.072;13
+Broșteni;47.305;26.556;12
+Brodina;47.781;25.272;9
+Brădățel;47.500;26.166;7
+#RO;Sălaj County
+Brebi;47.208;23.197;6
+#RO;Teleorman County
+Bragadiru;43.767;25.517;45
+Brânceni;43.883;25.400;31
+Perii Broșteni;44.203;25.264;14
+Brâncoveanca;43.941;24.693;14
+Brebina;44.167;24.974;10
+Brătășani;44.233;25.250;7
+#RO;Timiș County
+Breștea;45.352;21.276;6
+Brănești;45.814;22.252;6
+Brestovăț;45.873;21.682;3
+#RO;Tulcea County
+Mihai Bravu;44.950;28.650;26
+I. C. Brătianu;45.406;28.054;12
+#RO;Vaslui County
+Brodoc;46.651;27.677;18
+Brădești;46.162;27.773;7
+Broscoșești;46.567;28.222;5
+#RO;Vrancea
+Slobozia Bradului;45.500;27.050;51
+Broşteni;45.750;27.033;22
+#RO;Vâlcea County
+Brezoi;45.338;24.249;67
+Bratia din Vale;44.958;24.284;5
+#RS;Central Serbia
+Brdarica;44.554;19.771;17
+Brasina;44.465;19.157;15
+Sokolovo Brdo;43.137;19.806;13
+Brezovica;43.747;20.414;10
+Brezovica;42.952;22.179;10
+Braničevo;44.705;21.538;7
+#RS;Vojvodina
+Gornji Breg;45.920;20.018;25
+Bački Breg;45.920;18.929;18
+#RU;Buryatiya Republic
+Novaya Bryan’;51.715;108.261;49
+#RU;Chelyabinsk
+Bredy;52.420;60.337;104
+Brodokalmak;55.575;62.082;35
+#RU;Moscow
+Brateyevo;55.638;37.764;1020
+#RU;Moscow Oblast
+Bratovshchina;56.050;37.883;14
+Brëkhovo;55.934;37.189;9
+#RU;Tula Oblast
+Brusyanka;53.985;38.036;33
+#RU;Yaroslavl Oblast
+Breytovo;58.299;37.862;36
+Bol’shaya Brembola;56.747;38.916;7
+#SE;Blekinge
+Bräkne-Hoby;56.233;15.117;17
+#SE;Dalarna
+Brunna;60.263;16.010;39
+#SE;Jämtland
+Brunflo;63.076;14.832;39
+Bräcke;62.751;15.422;16
+#SE;Jönköping
+Bredaryd;57.173;13.738;15
+#SE;Kronoberg
+Braås;57.067;15.050;17
+#SE;Skåne
+Bromölla;56.076;14.470;79
+Broby;56.255;14.078;31
+Brösarp;55.724;14.103;7
+#SE;Stockholm
+Bromma;59.340;17.940;720
+Bro;59.517;17.633;83
+Brevik;59.350;18.200;80
+Brunna;59.517;17.750;39
+Brevik;59.217;18.383;18
+Brunn;59.280;18.430;12
+#SE;Uppsala
+Bredsand;59.583;17.067;9
+#SE;Västernorrland
+Bredbyn;63.447;18.110;12
+#SE;Västra Götaland
+Brastad;58.383;11.483;23
+Brålanda;58.563;12.349;15
+Brännö;57.645;11.782;9
+#SG;
+Brickworks Estate;1.287;103.808;198
+Braddell Heights Estate;1.345;103.865;98
+#SI;Log–Dragomer
+Log pri Brezovici;46.017;14.367;16
+Lukovica pri Brezovici;46.015;14.394;5
+#SI;Municipality of Beltinci
+Bratonci;46.618;16.219;7
+#SI;Municipality of Braslovče
+Braslovče;46.288;15.040;4
+#SI;Municipality of Brezovica
+Brezovica pri Ljubljani;46.023;14.415;32
+#SI;Municipality of Brežice
+Brežice;45.907;15.593;68
+#SI;Municipality of Cerklje na Gorenjskem
+Zgornji Brnik;46.239;14.484;7
+#SI;Municipality of Grosuplje
+Brezje pri Grosupljem;45.950;14.642;9
+#SI;Municipality of Polzela
+Breg pri Polzeli;46.270;15.088;10
+#SI;Municipality of Ravne na Koroškem
+Brdinje;46.533;15.000;7
+#SI;Municipality of Žirovnica
+Breg;46.400;14.133;7
+Breznica;46.394;14.154;5
+#SI;Radovljica
+Brezje;46.329;14.232;5
+#SI;Urban Municipality of Kranj
+Britof;46.260;14.390;19
+#SI;Urban Municipality of Krško
+Brestanica;45.995;15.477;10
+#SI;Urban Municipality of Maribor
+Bresternica;46.570;15.575;14
+#SI;Urban Municipality of Nova Gorica
+Branik;45.857;13.784;10
+#SI;Urban Municipality of Novo Mesto
+Velike Brusnice;45.804;15.258;5
+#SK;Banská Bystrica Region
+Brusno;48.792;19.382;22
+#SK;Bratislava Region
+Bratislava - Vajnory;48.206;17.208;55
+Most pri Bratislave;48.142;17.271;46
+#SK;Košice Region
+Zemplínsky Branč;48.543;21.720;5
+#SK;Nitra Region
+Branč;48.219;18.144;22
+#SK;Prešov Region
+Brekov;48.906;21.836;13
+Brestov;48.964;21.889;6
+#SK;Trenčín Region
+Brezová pod Bradlom;48.663;17.539;46
+Nedožery-Brezany;48.824;18.645;21
+Brusno;48.772;18.725;21
+Chrenovec-Brusno;48.779;18.727;14
+Dolná Breznica;49.081;18.261;10
+Brestovec;48.794;17.566;9
+#SK;Trnava Region
+Brodské;48.691;17.014;22
+#SK;Žilina Region
+Breza;49.388;19.384;16
+#SR;Brokopondo District
+Brokopondo;5.056;-54.980;147
+Brownsweg;5.004;-55.153;48
+#SY;Tartus
+Brummānat al Mashāyikh;35.019;36.171;0
+#UA;Cherkasy
+Kamyanyi Brid;49.263;30.683;10
+#UA;Chernivtsi
+Stari Broskivtsi;48.239;25.747;25
+Brusnytsia;48.356;25.613;21
+Novi Broskivtsi;48.220;25.705;15
+Brusenky;48.264;25.534;11
+Bratanivka;48.529;27.063;7
+#UA;Crimea
+Bratske;45.832;33.922;10
+Bryanskoye;44.866;33.804;9
+#UA;Ivano-Frankivsk
+Broshniv-Osada;48.998;24.194;55
+#UA;Kherson
+Brylivka;46.420;33.141;43
+Davydiv Brid;47.239;33.191;12
+#UA;Kirovohrad
+Kamyanyi Brid;48.259;30.161;9
+Pishchanyi Brid;48.285;31.311;0
+#UA;Kyiv City
+Pivnichno-Brovarskyi Masyv;50.463;30.617;376
+#UA;Lviv
+Bryukhovychi;49.905;23.960;64
+#UA;Mykolaiv
+Bratske;47.867;31.575;52
+Bratske;46.356;32.167;50
+Syniukhyn Brid;48.145;30.819;17
+Pischchanyy Brid;47.213;31.408;6
+#UA;Odesa
+Broska;45.369;28.788;37
+Brytivka;46.174;30.280;28
+#UA;Poltava
+Brovarky;49.369;32.971;11
+Breusivka;49.147;34.008;6
+Brusove;49.522;33.337;6
+Hryhoro-Bryhadyrivka;48.967;33.893;6
+Brychkivka;49.707;34.517;6
+#UA;Vinnytsia
+Bratslav;48.823;28.938;49
+Brayiliv;49.107;28.165;46
+Brodetske;49.760;28.618;21
+Bronnytsia;48.402;27.891;13
+#UA;Volyn
+Bronytsia;51.653;25.157;13
+#UA;Zakarpattia
+Brid;48.348;23.005;24
+Bronka;48.409;23.270;18
+Breboia;48.048;24.390;7
+#UA;Zhytomyr Oblast
+Brusyliv;50.282;29.520;47
+Kamyanyi Brid;50.416;27.840;24
+Brovky Pershi;49.931;29.198;10
+Kamyanyi Brid;50.477;28.948;6
+#US;Alabama
+Brook Highland;33.436;-86.674;67
+Brewton;31.105;-87.072;54
+Brent;32.937;-87.165;49
+Brighton;33.434;-86.947;29
+East Brewton;31.093;-87.063;24
+Bridgeport;34.948;-85.714;24
+Brundidge;31.720;-85.816;20
+Brookwood;33.256;-87.321;18
+Brookside;33.638;-86.917;13
+New Brockton;31.386;-85.929;12
+Branchville;33.700;-86.400;10
+Brantleyville;33.216;-86.875;9
+Brilliant;34.025;-87.758;9
+Brantley;31.582;-86.257;8
+#US;Arizona
+Brenda;33.680;-113.945;7
+#US;Arkansas
+Brookland;35.900;-90.582;30
+Brinkley;34.888;-91.195;29
+Bradford;35.423;-91.456;8
+Bradley;33.098;-93.655;6
+#US;California
+Brentwood;34.052;-118.474;333
+Fort Bragg;39.446;-123.805;73
+Bret Harte;37.602;-121.005;52
+Brisbane;37.681;-122.400;47
+Broadmoor;37.687;-122.483;42
+Brooktrails;39.444;-123.385;32
+Brookdale;37.106;-122.106;20
+Challenge-Brownsville;39.464;-121.263;11
+Bradbury;34.147;-117.971;11
+Bridgeport;38.256;-119.231;6
+Hamilton Branch;40.275;-121.091;5
+#US;Colorado
+Brush;40.259;-103.624;55
+Breckenridge;39.482;-106.038;49
+Pine Brook Hill;40.050;-105.315;10
+#US;Connecticut
+North Branford;41.328;-72.767;145
+Branford Center;41.277;-72.815;58
+Salmon Brook;41.956;-72.795;23
+Poquonock Bridge;41.345;-72.025;17
+East Brooklyn;41.797;-71.897;16
+Brooklyn;41.788;-71.950;10
+#US;Delaware
+Brookside;39.667;-75.727;144
+Bridgeville;38.743;-75.604;23
+#US;District of Columbia
+Brentwood Village;38.921;-76.984;114
+Brookland;38.933;-76.984;83
+#US;Florida
+Brooksville;28.556;-82.390;79
+Broadview Park;26.100;-80.209;71
+Gulf Breeze;30.357;-87.164;63
+Brookridge;28.551;-82.492;44
+West Bradenton;27.503;-82.614;42
+South Brooksville;28.536;-82.384;40
+Broward Estates;26.126;-80.193;38
+North Brooksville;28.573;-82.408;35
+East Bronson;29.459;-82.590;19
+Bradenton Beach;27.468;-82.698;12
+Bronson;29.448;-82.642;11
+Bristol;30.432;-84.977;10
+Branford;29.959;-82.928;7
+Bradley Junction;27.795;-81.980;7
+Briny Breezes;26.508;-80.051;6
+#US;Georgia
+Brunswick;31.150;-81.491;162
+Braselton;34.109;-83.763;95
+Flowery Branch;34.185;-83.925;67
+Bremen;33.721;-85.145;64
+Brooklet;32.380;-81.663;15
+Broxton;31.625;-82.887;12
+Brooks;33.291;-84.459;5
+#US;Illinois
+Brighton Park;41.819;-87.699;442
+Bridgeport;41.838;-87.651;339
+Oak Brook;41.833;-87.929;81
+Broadview;41.864;-87.853;79
+Braidwood;41.265;-88.212;62
+Breese;38.611;-89.527;45
+Brighton;39.040;-90.141;22
+Bridgeport;38.706;-87.760;18
+Brookport;37.124;-88.630;9
+Brimfield;40.839;-89.886;9
+Braceville;41.227;-88.265;8
+Brownstown;38.996;-88.953;7
+Bradford;41.177;-89.658;7
+Brooklyn;38.659;-90.166;7
+Olive Branch;37.169;-89.352;6
+#US;Indiana
+Brazil;39.524;-87.125;81
+Bright;39.218;-84.856;57
+Bremen;41.446;-86.148;46
+Brownstown;38.879;-86.042;30
+Fort Branch;38.251;-87.581;28
+Brookville;39.423;-85.013;26
+Bristol;41.721;-85.817;17
+Brooklyn;39.539;-86.369;16
+Brookston;40.603;-86.867;15
+Brook;40.866;-87.364;10
+#US;Iowa
+West Branch;41.671;-91.347;23
+Britt;43.098;-93.802;20
+Brooklyn;41.734;-92.445;14
+Brighton;41.175;-91.820;7
+#US;Kentucky
+Brandenburg;37.999;-86.169;29
+Brooks;38.070;-85.716;24
+Breckinridge Center;37.683;-87.863;21
+Brodhead;37.404;-84.414;12
+Brownsville;37.193;-86.268;8
+Bromley;39.082;-84.560;8
+Bromley;38.641;-84.848;8
+Brownsboro Farm;38.303;-85.596;7
+Brooksville;38.683;-84.066;6
+#US;Louisiana
+Broussard;30.147;-91.961;113
+Breaux Bridge;30.274;-91.899;84
+Bridge City;29.933;-90.170;77
+Brownsfield;30.547;-91.121;54
+Brownsville;32.487;-92.154;43
+Brusly;30.394;-91.254;28
+#US;Maine
+Brewer;44.797;-68.761;92
+Bristol;43.958;-69.509;27
+Bridgton;44.055;-70.713;21
+Brownville;45.307;-69.033;13
+Brownfield;43.938;-70.909;13
+Bradley;44.921;-68.628;13
+Bradford;45.067;-68.938;12
+Brooks;44.550;-69.121;11
+Brooksville;44.347;-68.684;9
+South Bristol;43.864;-69.561;9
+Brooklin;44.266;-68.569;9
+Bremen;44.001;-69.429;8
+Bridgewater;46.428;-67.843;6
+Brunswick Station;43.887;-69.933;6
+#US;Maryland
+Brooklyn Park;39.228;-76.616;144
+Brock Hall;38.850;-76.761;96
+Brooklyn;39.230;-76.602;95
+Bryans Road;38.627;-77.073;72
+Brandywine;38.697;-76.848;67
+Brunswick;39.314;-77.628;61
+Brookmont;38.942;-77.120;35
+Broadway East;39.308;-76.589;34
+Brentwood;38.943;-76.957;32
+Braddock Heights;39.419;-77.504;26
+Broening Manor;39.274;-76.538;20
+Bridgeview/Greenlawn;39.302;-76.655;17
+Brewers Hill;39.284;-76.565;15
+Panway/Braddish Avenue;39.313;-76.663;13
+Union Bridge;39.569;-77.177;10
+Dunbar-Broadway;39.296;-76.595;7
+Bryantown;38.555;-76.842;7
+North Brentwood;38.945;-76.952;5
+#US;Massachusetts
+East Bridgewater;42.033;-70.959;140
+Bridgewater;41.990;-70.975;78
+West Bridgewater;42.019;-71.008;68
+Brook Farm;42.289;-71.163;66
+North Brighton;42.358;-71.138;65
+VA Boston Healthcare System, Brockton Campus;42.366;-71.059;55
+Ocean Bluff-Brant Rock;42.102;-70.657;50
+Allston/Brighton;42.356;-71.142;42
+Brimfield;42.123;-72.201;34
+North Brookfield;42.267;-72.083;23
+Brewster;41.760;-70.083;20
+West Brookfield;42.235;-72.141;14
+East Brookfield;42.228;-72.047;13
+New Braintree;42.317;-72.126;9
+Brookfield;42.214;-72.102;8
+#US;Michigan
+Brighton;42.529;-83.780;76
+Bridgeport;43.359;-83.882;70
+Bronson;41.872;-85.195;23
+Bridgman;41.943;-86.557;23
+Brownlee Park;42.319;-85.142;21
+West Branch;44.276;-84.239;21
+Breckenridge;43.408;-84.475;13
+Brown City;43.212;-82.990;13
+Brooklyn;42.106;-84.248;12
+North Branch;43.229;-83.197;10
+Britton;41.987;-83.831;6
+#US;Minnesota
+Brainerd;46.358;-94.201;134
+North Branch;45.511;-92.980;102
+Breckenridge;46.264;-96.588;33
+Branch;45.485;-92.962;27
+Breezy Point;46.590;-94.220;24
+Braham;45.723;-93.171;18
+Browerville;46.086;-94.866;8
+Brooten;45.501;-95.124;7
+Brownton;44.732;-94.350;7
+Brownsdale;43.740;-92.869;7
+Browns Valley;45.595;-96.833;6
+#US;Mississippi
+Brookhaven;31.579;-90.441;124
+Bruce;33.992;-89.349;19
+Brooksville;33.235;-88.582;12
+#US;Missouri
+Bridgeton;38.767;-90.412;118
+Branson;36.644;-93.219;114
+Brentwood;38.618;-90.349;81
+Breckenridge Hills;38.715;-90.367;47
+Brookfield;39.784;-93.074;44
+Braymer;39.587;-93.796;8
+Brunswick;39.423;-93.130;8
+#US;Montana
+North Browning;48.570;-113.010;24
+South Browning;48.546;-113.014;18
+Browning;48.557;-113.013;10
+Bridger;45.296;-108.914;7
+Broadus;45.444;-105.411;5
+#US;Nebraska
+Broken Bow;41.402;-99.639;36
+Bridgeport;41.665;-103.099;15
+Brewster;41.939;-99.865;0
+#US;New Hampshire
+Brookline;42.735;-71.658;46
+Brentwood;42.979;-71.073;34
+Bristol;43.591;-71.737;17
+Bridgewater;43.638;-71.736;10
+Brookfield;43.559;-71.065;6
+#US;New Jersey
+Bradley Gardens;40.563;-74.655;142
+Saddle Brook;40.899;-74.093;131
+Browns Mills;39.973;-74.583;112
+Bound Brook;40.568;-74.538;105
+Brookdale;40.834;-74.183;92
+Brigantine;39.410;-74.365;92
+West Long Branch;40.290;-74.018;80
+South Bound Brook;40.553;-74.532;49
+Brielle;40.108;-74.057;48
+Bradley Beach;40.202;-74.012;43
+High Bridge;40.667;-74.896;36
+Brownville;40.401;-74.295;24
+Brooklawn;39.878;-75.121;19
+Brass Castle;40.765;-75.011;16
+Sea Bright;40.361;-73.974;13
+Branchville;41.146;-74.752;8
+Brookfield;39.883;-75.016;7
+Brookfield;40.817;-75.061;7
+#US;New York
+Brooklyn;40.650;-73.950;27361
+The Bronx;40.850;-73.866;13851
+Kings Bridge;40.879;-73.905;751
+Brownsville;40.661;-73.920;745
+Briarwood;40.709;-73.815;539
+Brighton Beach;40.578;-73.960;315
+Brooklyn Heights;40.695;-73.994;203
+Stony Brook;40.926;-73.141;137
+Rye Brook;41.019;-73.683;96
+Brockport;43.214;-77.939;84
+Briarcliff Manor;41.146;-73.824;80
+Downtown Brooklyn;40.694;-73.986;71
+Bronxville;40.938;-73.832;64
+Brewerton;43.238;-76.141;40
+Brookville;40.813;-73.567;36
+Brookhaven;40.779;-72.915;35
+New Brighton;40.642;-74.093;34
+Brightwaters;40.721;-73.267;31
+Brinckerhoff;41.544;-73.868;29
+Chenango Bridge;42.167;-75.862;29
+Broad Channel;40.603;-73.820;24
+Brewster;41.397;-73.617;23
+Old Brookville;40.832;-73.605;22
+Brewster Hill;41.424;-73.604;21
+Village of the Branch;40.856;-73.187;18
+Bridgehampton;40.938;-72.301;18
+Upper Brookville;40.839;-73.565;18
+Goldens Bridge;41.293;-73.677;16
+Bridgeport;43.155;-75.969;15
+Bridgeport;42.916;-76.752;15
+Brocton;42.389;-79.441;14
+Branchport;42.599;-77.154;14
+Broadalbin;43.059;-74.197;13
+Brownville;44.007;-75.984;12
+Brownville;41.800;-74.381;10
+Braman Corners;42.809;-74.219;10
+Palatine Bridge;42.911;-74.574;8
+Brasher Falls;44.808;-74.774;7
+Breesport;42.173;-76.734;6
+Central Bridge;42.711;-74.339;6
+#US;North Carolina
+Brevard;35.233;-82.734;77
+Briar Chapel;35.824;-79.117;51
+Brices Creek;35.056;-77.088;31
+Brogden;35.293;-78.034;26
+Broad Creek;34.721;-76.936;23
+Sea Breeze;34.063;-77.891;20
+Hemby Bridge;35.104;-80.628;17
+Bryson City;35.431;-83.449;15
+Broadway;35.458;-79.053;13
+Brunswick;34.287;-78.701;11
+#US;Ohio
+Bridgetown;39.153;-84.637;144
+Brecksville;41.320;-81.627;134
+Brooklyn;41.440;-81.735;109
+Bryan;41.475;-84.552;84
+Brookville;39.837;-84.411;59
+Brimfield;41.100;-81.347;33
+New Bremen;40.437;-84.380;30
+Brewster;40.707;-81.598;22
+Bradford;40.132;-84.431;18
+Bridgeport;40.070;-80.740;18
+Brooklyn Heights;41.425;-81.688;15
+Brilliant;40.265;-80.626;15
+Bremen;39.702;-82.427;14
+Brookfield Center;41.241;-80.558;12
+Bratenahl;41.543;-81.626;12
+Bradner;41.324;-83.439;10
+Briarwood Beach;41.077;-81.896;8
+Brookside;40.071;-80.761;6
+#US;Oklahoma
+Bristow;35.831;-96.391;42
+Broken Bow;34.029;-94.739;41
+Bray;34.638;-97.818;12
+Brushy;35.557;-94.725;9
+Valley Brook;35.402;-97.481;8
+Brent;35.368;-94.794;7
+#US;Oregon
+Brookings;42.053;-124.284;65
+Brownsville;44.393;-122.985;17
+Bridgeton;45.602;-122.669;6
+#US;Pennsylvania
+Point Breeze;39.933;-75.178;170
+Broomall;39.981;-75.357;108
+Bristol;40.101;-74.852;96
+Brentwood;40.371;-79.975;95
+Brewerytown;39.977;-75.182;93
+Bradford;41.956;-78.644;85
+Brookhaven;39.869;-75.382;81
+Bridesburg;40.000;-75.070;66
+New Brighton;40.730;-80.310;59
+Bridgeville;40.356;-80.110;51
+Bryn Mawr;40.304;-80.087;50
+North Braddock;40.399;-79.841;48
+Bridgeport;40.105;-75.345;46
+Breinigsville;40.537;-75.631;41
+Brookville;41.161;-79.083;39
+Bryn Mawr;40.021;-75.316;38
+Brittany Farms-Highlands;40.269;-75.214;37
+Brackenridge;40.608;-79.741;32
+New Britain;40.299;-75.181;30
+Brownstown;40.124;-76.214;28
+Brownsville;40.024;-79.884;23
+Braddock;40.403;-79.868;21
+Brockway;41.249;-78.799;20
+Braddock Hills;40.417;-79.865;19
+Brodheadsville;40.925;-75.394;18
+Honey Brook;40.094;-75.911;18
+Bressler;40.230;-76.820;14
+Browntown;41.310;-75.787;14
+Bryn Athyn;40.132;-75.067;14
+Brickerville;40.226;-76.302;13
+Foster Brook;41.975;-78.617;13
+Bradford Woods;40.638;-80.082;12
+West Brownsville;40.024;-79.891;10
+East Brady;40.986;-79.613;9
+Brownstown;40.335;-78.938;7
+Bridgewater;40.705;-80.301;7
+Briar Creek;41.046;-76.282;7
+Bradenville;40.321;-79.340;5
+Bruin;41.055;-79.727;5
+#US;Rhode Island
+Bradford;41.399;-71.737;14
+#US;South Carolina
+Brookdale;33.507;-80.823;49
+Branchville;33.251;-80.816;10
+Briarcliffe Acres;33.785;-78.743;5
+Brunson;32.925;-81.187;5
+#US;South Dakota
+Brandon;43.595;-96.572;99
+Britton;45.792;-97.751;12
+Lower Brule;44.079;-99.582;6
+#US;Tennessee
+Brentwood Estates;36.025;-86.779;313
+Brownsville;35.594;-89.262;99
+Brighton;35.484;-89.725;30
+Brighton;35.080;-86.439;23
+Bruceton;36.038;-88.244;14
+Fall Branch;36.418;-82.624;13
+Dodson Branch;36.313;-85.532;11
+Bradford;36.076;-88.810;10
+#US;Texas
+Wells Branch;30.446;-97.679;121
+Brownfield;33.181;-102.274;97
+Bridge City;30.021;-93.846;79
+Bridgeport;33.210;-97.755;64
+Briar;32.995;-97.543;57
+Breckenridge;32.756;-98.902;56
+Brady;31.135;-99.335;55
+Brookshire;29.786;-95.951;51
+Rio Bravo;27.364;-99.480;48
+Brazoria;29.044;-95.569;31
+Brackettville;29.311;-100.418;17
+Brookside Village;29.587;-95.325;16
+Lake Brownwood;31.824;-99.099;15
+Briarcliff;30.407;-98.044;15
+Bruceville-Eddy;31.305;-97.252;15
+Brownsboro;32.302;-95.614;11
+Bronte;31.887;-100.292;10
+Bremond;31.165;-96.677;9
+Bristol;32.462;-96.570;7
+Bryson;33.161;-98.386;5
+#US;Vermont
+Brattleboro;42.851;-72.558;74
+West Brattleboro;42.856;-72.603;27
+Bristol;44.133;-73.079;20
+Brandon;43.798;-73.088;16
+Bridport;43.985;-73.313;12
+Bradford;43.993;-72.129;8
+#US;Virginia
+Brandermill;37.432;-77.650;132
+Broadlands;39.018;-77.520;123
+Brambleton;38.982;-77.539;98
+Bristow;38.723;-77.536;89
+Bridgewater;38.382;-78.977;59
+Broadway;38.613;-78.799;38
+Bracey;36.600;-78.143;16
+Brookneal;37.050;-78.944;11
+Brightwood;38.422;-78.194;10
+Drakes Branch;36.993;-78.601;5
+#US;Washington
+Brier;47.785;-122.274;67
+Brush Prairie;45.733;-122.546;27
+Bridgeport;48.008;-119.671;25
+Brewster;48.096;-119.781;24
+Bryant;48.239;-122.158;19
+Browns Point;47.300;-122.441;12
+Brinnon;47.679;-122.898;8
+Brady;46.996;-123.512;7
+#US;West Virginia
+Bridgeport;39.286;-80.256;84
+Brookhaven;39.612;-79.905;52
+Bradley;37.865;-81.194;20
+Brush Fork;37.281;-81.256;12
+Gauley Bridge;38.168;-81.195;6
+Bruno;37.691;-81.869;5
+#US;Wisconsin
+Brown Deer;43.163;-87.965;121
+Bristol;42.559;-88.049;50
+Brodhead;42.618;-89.376;33
+Brillion;44.177;-88.064;31
+Browns Lake;42.693;-88.231;20
+Brice Prairie;43.939;-91.300;19
+Brooklyn;42.854;-89.370;14
+Brothertown;43.968;-88.309;13
+Brussels;44.736;-87.621;11
+Brandon;43.735;-88.781;9
+Bruce;45.457;-91.273;7
+Brownsville;43.616;-88.491;6
+#UY;Artigas
+Baltasar Brum;-30.719;-57.326;25
+#UY;Cerro Largo
+Río Branco;-32.598;-53.386;146
+#VE;Apure
+Bruzual;8.051;-69.333;0
+#XK;Mitrovica
+Broboniq;42.844;20.794;7
+#XK;Pristina
+Novo Brdo;42.616;21.434;67
+Bradash;42.940;21.138;26
+#ZA;Eastern Cape
+New Brighton;-33.899;25.603;479
+#ZA;Mpumalanga
+Jim Brown;-24.980;31.088;26
+#ZA;North West
+Bray;-25.461;23.697;16
+#ZA;Northern Cape
+Brandvlei;-30.465;20.487;29
+#ZA;Western Cape
+Brandwag;-34.065;22.063;18
+Brandvlei;-33.733;19.400;12
+
+bresbens;Brisbane;AU
+brisbano;Brisbane;AU
+brisbehn;Brisbane;AU
+brisben;Brisbane;AU
+brisbin;Brisbane;AU
+brismpein;Brisbane;AU
+brizbejn;Brisbane;AU
+brysben;Brisbane;AU
+brisabena;Brisbane;AU
+brizabana;Brisbane;AU
+brizbeni;Brisbane;AU
+brsban;Brisbane;AU
+brsbyn;Brisbane;AU
+brysban;Brisbane;AU
+bryzbn;Brisbane;AU
+bryzbyn;Brisbane;AU
+bryzbyyn;Brisbane;AU
+bryshal;Barishal;BD
+brakhmanbarija;Brāhmanbāria;BD
+brasels;Brussels;BE
+breissel;Brussels;BE
+brisel;Brussels;BE
+briuselis;Brussels;BE
+brjuksel;Brussels;BE
+brjusel;Brussels;BE
+brjussel;Brussels;BE
+brueksel;Brussels;BE
+bruessel;Brussels;BE
+bruesszel;Brussels;BE
+bruiseal;Brussels;BE
+bruksel;Brussels;BE
+brusehl;Brussels;BE
+brusel;Brussels;BE
+brussel;Brussels;BE
+bruxel;Brussels;BE
+brwsel;Brussels;BE
+bryssel;Brussels;BE
+bryusel;Brussels;BE
+bryxelles;Brussels;BE
+brusszel;Brussels;BE
+braselasa;Brussels;BE
+brassels;Brussels;BE
+briuseli;Brussels;BE
+brwksl;Brussels;BE
+brysl;Brussels;BE
+brgas;Burgas;BG
+brasiliopolis;Brasília;BR
+braxilia;Brasília;BR
+braxi ia;Brasília;BR
+brazileje;Brasília;BR
+brazilia;Brasília;BR
+brazilija;Brasília;BR
+brazilja;Brasília;BR
+braziljo;Brasília;BR
+breselya;Brasília;BR
+bra si leiy;Brasília;BR
+brajhiliya;Brasília;BR
+brasili a;Brasília;BR
+brasiliya;Brasília;BR
+brasylya;Brasília;BR
+brazili a;Brasília;BR
+brazylya;Brasília;BR
+bresiliya;Brasília;BR
+brzylyh;Brasília;BR
+brehst;Brest;BY
+bressicia;Brest;BY
+breszt;Brest;BY
+brzesc;Brest;BY
+braisata;Brest;BY
+brst;Brest;BY
+brysq;Brest;BY
+bramptun;Brampton;CA
+braimpatana;Brampton;CA
+brambtwn;Brampton;CA
+bramptan;Brampton;CA
+bramtana;Brampton;CA
+bremptana;Brampton;CA
+brmptwn antaryw;Brampton;CA
+brnaby;Burnaby;CA
+brnyby;Burnaby;CA
+braza;Brazzaville;CG
+brazzavil;Brazzaville;CG
+brzwwyl;Brazzaville;CG
+brnqyyh;Barranquilla;CO
+bragh;Prague;CZ
+bruenn;Brno;CZ
+bruna;Brno;CZ
+brunn;Brno;CZ
+brano;Brno;CZ
+brnw;Brno;CZ
+bryn;Brno;CZ
+brehmehn;Bremen;DE
+brehmen;Bremen;DE
+brema;Bremen;DE
+breme;Bremen;DE
+bremy;Bremen;DE
+brmn;Bremen;DE
+brymn;Bremen;DE
+braounsvaich;Braunschweig;DE
+braunshvajg;Braunschweig;DE
+braunshvejg;Braunschweig;DE
+braunshweyg;Braunschweig;DE
+braunsveiga;Braunschweig;DE
+bronswiek;Braunschweig;DE
+brunsvicum;Braunschweig;DE
+brunsvik;Braunschweig;DE
+brunswick;Braunschweig;DE
+brunswik;Braunschweig;DE
+brunswyck;Braunschweig;DE
+brunswyk;Braunschweig;DE
+brunszwik;Braunschweig;DE
+bra unasva iga;Braunschweig;DE
+branjavika;Braunschweig;DE
+branshwyg;Braunschweig;DE
+braunshvaigi;Braunschweig;DE
+brawnshfaygh;Braunschweig;DE
+brawnshwayg;Braunschweig;DE
+brlyn;Berlin;DE
+briskra;Biskra;DZ
+brshlwnt;Barcelona;ES
+brzlwnh;Barcelona;ES
+brstwn;Preston;GB
+bricgsto;Bristol;GB
+briosto;Bristol;GB
+bristo;Bristol;GB
+bristul;Bristol;GB
+brystal;Bristol;GB
+bryste;Bristol;GB
+bris txl;Bristol;GB
+bristala;Bristol;GB
+brystwl;Bristol;GB
+braiton;Brighton;GB
+brajtan;Brighton;GB
+brajton;Brighton;GB
+brajtun;Brighton;GB
+bra itana;Brighton;GB
+brayatana;Brighton;GB
+braytwn;Brighton;GB
+bryytwn;Brighton;GB
+bradanford;Bradford;GB
+brantfornt;Bradford;GB
+bredford;Bradford;GB
+brehdfard;Bradford;GB
+brehdford;Bradford;GB
+bradfwrd;Bradford;GB
+brdpwrd;Bradford;GB
+bredpordi;Bradford;GB
+brum;Birmingham;GB
+brmngm;Birmingham;GB
+brmynghham;Birmingham;GB
+brod;Erode;IN
+british cochin;Kochi;IN
+bramapur;Brahmapur;IN
+brhmapwr;Brahmapur;IN
+bryly;Bareilly;IN
+brhattara nayada;Greater Noida;IN
+brwjrd;Borūjerd;IR
+bresha;Brescia;IT
+breshia;Brescia;IT
+bresia;Brescia;IT
+bressia;Brescia;IT
+brixia;Brescia;IT
+bryshya;Brescia;IT
+brghn;Bergen;NO
+brgn;Bergen;NO
+brghnj;Birgañj;NP
+brgnj;Birgañj;NP
+brasloi;Wrocław;PL
+brassel;Wrocław;PL
+breslau;Wrocław;PL
+breslava;Wrocław;PL
+breslavia;Wrocław;PL
+breslavl;Wrocław;PL
+breslu;Wrocław;PL
+bresslau;Wrocław;PL
+bre lau;Wrocław;PL
+brombarg;Bydgoszcz;PL
+bromberch;Bydgoszcz;PL
+bromberg;Bydgoszcz;PL
+brashov;Braşov;RO
+brasso;Braşov;RO
+braszow;Braşov;RO
+brazov;Braşov;RO
+brashwf;Braşov;RO
+brasobha;Braşov;RO
+brswb;Braşov;RO
+brezhnev;Naberezhnyye Chelny;RU
+breansk;Bryansk;RU
+briansk;Bryansk;RU
+brjans k;Bryansk;RU
+brjansk;Bryansk;RU
+brayanaska;Bryansk;RU
+brayanska;Bryansk;RU
+bri ansaka;Bryansk;RU
+brynsk;Bryansk;RU
+brack;Bratsk;RU
+brats k;Bratsk;RU
+brydh;Buraydah;SA
+bracislava;Bratislava;SK
+bratislav;Bratislava;SK
+bratislawa;Bratislava;SK
+bratisllava;Bratislava;SK
+bratis awa;Bratislava;SK
+bratyslawa;Bratislava;SK
+bratys awa;Bratislava;SK
+bra ti sla wa;Bratislava;SK
+bratisalava;Bratislava;SK
+bratislabha;Bratislava;SK
+bratslawa;Bratislava;SK
+bratsylava;Bratislava;SK
+bratyslafa;Bratislava;SK
+bratyslava;Bratislava;SK
+bratyslaw;Bratislava;SK
+brbrh;Berbera;SO
+brbrt;Berbera;SO
+brossa;Bursa;TR
+broussa;Bursa;TR
+brousse;Bursa;TR
+brusa;Bursa;TR
+brussa;Bursa;TR
+bronks;The Bronx;US
+bronx;The Bronx;US
+breuckelen;Brooklyn;US
+breukelen;Brooklyn;US
+broklino;Brooklyn;US
+brucclinu;Brooklyn;US
+bruklin;Brooklyn;US
+bru klin;Brooklyn;US
+brukalina;Brooklyn;US
+brwklyn;Brooklyn;US
+brwqlyn;Brooklyn;US
+bridgetown;Portland;US
+brownville;Anchorage;US
+brqysymtw;Barquisimeto;VE
+brshlwnt;Barcelona;VE
+bryshtyna;Pristina;XK
+brytwrya;Pretoria;ZA
+broken hill;Kabwe;ZM

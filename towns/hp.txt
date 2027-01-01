@@ -1,0 +1,19 @@
+#MM;Sagaing Region
+Zee Hpyu Kone;25.990;95.697;50
+Nant Hpar;26.068;95.804;27
+Hpaung Saing;26.052;95.787;7
+#MM;Yangon
+Hpaung Gyi East;17.335;96.175;131
+Hpaung Gyi West;17.328;96.173;72
+Hpa Yar Gyi Su;16.740;96.059;63
+Hpa Yar Gyi;16.656;96.019;63
+Sar Hpyu Su;16.853;95.946;39
+Ah Hpyauk;16.616;96.047;35
+Hpe Kha Me;17.076;96.390;21
+Yae Hpyu Twin;16.621;96.090;15
+Boe Hpyu Chaung;16.627;96.173;12
+Hpoe Nat Pay;17.062;95.835;9
+Hpa Yar Ngoke To North;16.717;96.029;7
+Hpa Yar Ngoke To South;16.714;96.031;5
+
+hpyeng yang;Pyongyang;KP

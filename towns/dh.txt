@@ -1,0 +1,152 @@
+#AL;Vlorë County
+Dhërmi;40.151;19.639;18
+Dhivër;39.836;20.169;0
+#AU;New South Wales
+Dharruk;-33.748;150.816;28
+#BD;Dhaka Division
+Dhanmondi;23.742;90.369;542
+Dhanāid;23.949;90.315;72
+#BE;Wallonia
+Bois-d'Haine;50.502;4.216;45
+Dhuy;50.559;4.859;14
+#CA;Quebec
+Saint-Adolphe-d'Howard;45.967;-74.333;37
+Sainte-Sophie-d'Halifax;46.136;-71.729;6
+#CY;Larnaka
+Dhromolaxia;34.876;33.587;69
+#DE;Rheinland-Pfalz
+Neumagen-Dhron;49.856;6.898;24
+Hochstetten-Dhaun;49.800;7.500;16
+Dhronecken;49.717;6.983;1
+#ES;Catalonia
+la Vall d'Hebron;41.430;2.148;55
+les Planes d'Hostoles;42.057;2.541;18
+Sant Llorenç d'Hortons;41.467;1.833;0
+#FR;Bourgogne-Franche-Comté
+Saint-Léger-sur-Dheune;46.845;4.636;13
+#FR;Centre-Val de Loire
+Dhuizon;47.587;1.658;13
+#FR;New Aquitaine
+Saint-Genis-d'Hiersac;45.750;0.029;9
+#GB;
+Dhekelia;34.984;33.734;100
+#GR;Attica
+Dhráfi;38.024;23.908;30
+#GR;Central Greece
+Dhrosiá;38.484;23.548;50
+#GR;Ionian Islands
+Áyios Dhimítrios;37.800;20.798;6
+#GR;Peloponnese
+Káto Dhiminió;38.025;22.733;12
+Dhalamanára;37.618;22.770;9
+Dhervéni;38.131;22.420;8
+#GR;South Aegean
+Dhamatria;36.380;28.083;6
+#GR;West Greece
+Dhokímion;38.614;21.381;17
+#ID;Bali
+Banjar Dharmasemedi;-8.146;115.060;0
+#IN;Assam
+Dhakuākhanā;27.201;94.457;135
+Dhemāji;27.483;94.583;131
+Dharapur;26.150;91.642;81
+Pub - Dhaniram Pather;26.014;92.872;63
+Dhekorgorha;26.788;94.166;47
+#IN;Bihar
+Dharampur;25.875;85.769;53
+#IN;Chhattisgarh
+Dharamjaigarh;22.464;83.211;144
+Dhamda;21.450;81.317;100
+#IN;Delhi
+Khan Pur Dhani;28.710;77.283;70
+#IN;Gujarat
+Dhasa;21.805;71.516;144
+Dhuwaran;22.238;72.759;115
+Dhola;21.881;71.773;82
+#IN;Jammu and Kashmir
+Dhīnde;32.627;74.783;49
+#IN;Jharkhand
+Dhanwār;24.411;85.982;88
+#IN;Madhya Pradesh
+Dhāna;23.747;78.862;106
+Dhodra Mohār;22.274;77.886;60
+#IN;Maharashtra
+Dhārāvi;19.050;72.867;7000
+Dhanegaon;19.127;77.337;98
+Dhānal;21.151;79.542;63
+Dhatau;18.428;73.151;51
+#IN;Punjab
+Dhilwan;31.514;75.346;84
+Dhin;31.266;75.609;60
+Dhāki;32.257;75.626;42
+Dhesiān Kāhna;31.148;75.692;33
+Dhāliwāl;31.171;75.595;31
+Dhuleta;31.117;75.829;30
+Dhanda;31.116;75.748;16
+Aujla Dhak;31.139;75.895;12
+Chak Dhotrān;31.134;75.764;6
+#IN;Rajasthan
+Dhorīmanna;25.204;71.437;65
+#IN;Tamil Nadu
+Dhali;10.510;77.188;65
+Hale Dharmapuri;12.159;78.164;49
+#IN;Telangana
+Dharmaram;18.304;79.489;115
+#IN;Tripura
+Dharmaragar;24.349;92.131;88
+#IN;Uttarakhand
+Dhārchula;29.847;80.520;73
+#IN;West Bengal
+Dhasa;22.642;88.087;31
+#JO;Madaba
+Dhībān;31.499;35.783;0
+#MA;Fes-Meknes
+Dhar Souk;34.652;-4.279;57
+#MV;Haa Alifu Atholhu
+Dhihdhoo;6.887;73.114;30
+#PK;Punjab
+Dhok Awan;32.845;72.524;7
+#PS;West Bank
+Dhannābah;32.313;35.041;82
+#SA;Al-Qassim Region
+Adh Dhibiyah;26.027;43.157;51
+#SA;Jazan Region
+Dhahabān;18.100;41.616;94
+#SD;White Nile
+ALdinigila wad dhahi;13.882;32.377;150
+#SO;Galguduud
+Dhuusamarreeb;5.536;46.387;90
+#SO;Lower Juba
+Dhobley;0.410;41.010;50
+#SO;Sool
+Dhummay;8.331;47.064;10
+#SY;Deir ez-Zor
+Dhībān;35.015;40.510;0
+#SY;Suwayda
+Dhībbīn;32.437;36.563;0
+#US;Texas
+D'Hanis;29.331;-99.280;8
+#YE;Al Bayda
+Dhī Nā‘im;14.106;45.448;0
+#YE;Aḑ Ḑāli‘
+Dhī Jalāl;13.624;44.708;0
+#YE;Omran
+Dhaybīn;15.977;44.129;0
+#YE;Ta‘izz
+Dhubāb;12.943;43.410;0
+
+dhakka;Dhaka;BD
+dhundgal;Dindigul;IN
+dhulia;Dhule;IN
+dhanabad;Dhanbad;IN
+dhanbaid;Dhanbad;IN
+dhilli;Delhi;IN
+dhly;Delhi;IN
+dhradwn;Dehradun;IN
+dhwk;Dihok;IQ
+dhwq;Dihok;IQ
+dhika;Thika;KE
+dhywala mawnt lawynya;Dehiwala-Mount Lavinia;LK
+dhangarhi;Dhangaḍhi̇̄;NP
+dhantardhi;Dhangaḍhi̇̄;NP
+dh mwyn;Des Moines;US

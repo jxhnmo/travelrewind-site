@@ -1,0 +1,1446 @@
+#AE;Abu Dhabi
+Al Wiqan;23.754;55.327;20
+#AG;Saint George Parish
+New Winthorpes;17.146;-61.813;13
+#AG;Saint Philip Parish
+Willikies;17.087;-61.709;13
+#AR;La Pampa
+Winifreda;-36.226;-64.234;29
+#AT;Burgenland
+Wiesen;47.738;16.338;28
+Wimpassing an der Leitha;47.917;16.433;17
+Winden am See;47.950;16.756;14
+Wiesfleck;47.385;16.146;8
+#AT;Carinthia
+Winklern;46.874;12.875;7
+#AT;Lower Austria
+Wiener Neudorf;48.083;16.314;96
+Gerasdorf bei Wien;48.294;16.468;94
+Wilhelmsburg;48.106;15.605;66
+Breitenfurt bei Wien;48.133;16.150;60
+Wieselburg;48.133;15.133;50
+Wienersdorf;48.008;16.292;31
+Windhag;47.979;14.802;17
+Wimpassing im Schwarzatale;47.703;16.033;16
+Wiesmath;47.617;16.283;15
+Winklarn;48.091;14.848;15
+Winzendorf;47.812;16.113;13
+Wilfleinsdorf;48.017;16.717;11
+Wilfersdorf;48.583;16.633;11
+Sulz im Wienerwald;48.100;16.137;9
+Wildendürnbach;48.757;16.503;8
+Wienerherberg;48.059;16.552;8
+Göpfritz an der Wild;48.725;15.402;8
+Wilfersdorf;48.279;16.102;7
+Willendorf am Steinfelde;47.789;16.057;7
+Wittau;48.182;16.597;6
+Wirts;47.933;14.763;5
+Wimpassing an der Pielach;48.215;15.479;5
+Brunn an der Wild;48.694;15.520;3
+Windigsteig;48.767;15.283;3
+#AT;Salzburg
+Bramberg am Wildkogel;47.270;12.338;41
+Wimberg;47.717;13.151;9
+#AT;Styria
+Wildon;46.888;15.515;26
+Allerheiligen bei Wildon;46.914;15.554;11
+Altenmarkt bei Wies;46.717;15.250;9
+Windorf;46.992;15.400;8
+Wilfersdorf bei Gleisdorf;47.106;15.666;6
+Wildalpen;47.650;14.983;4
+Wies;46.720;15.272;4
+Winklern bei Oberwölz;47.200;14.233;3
+#AT;Tyrol
+Wilten;47.258;11.388;175
+Wiesing;47.405;11.797;17
+Scheffau am Wilden Kaiser;47.529;12.251;15
+Wildermieming;47.317;11.017;10
+Wildschönau;47.406;12.038;0
+#AT;Upper Austria
+Wimpassing;48.167;13.983;65
+Windischgarsten;47.722;14.328;24
+Wispl;48.165;13.998;21
+Wimsbach;48.067;13.900;12
+Sankt Peter am Wimberg;48.502;14.078;10
+Wipfing;48.048;13.986;8
+Wildenau;48.206;13.317;7
+Windhaag bei Perg;48.286;14.681;7
+Wiesen;47.948;13.750;6
+Sankt Johann am Wimberg;48.488;14.130;6
+Windhaag bei Freistadt;48.588;14.562;5
+Wippenham;48.222;13.379;2
+#AU;New South Wales
+Winston Hills;-33.776;150.981;116
+Wiley Park;-33.924;151.067;101
+Willoughby;-33.805;151.199;65
+Winmalee;-33.678;150.612;61
+South Windsor;-33.618;150.804;59
+Wingham;-31.867;152.370;53
+North Willoughby;-33.796;151.201;41
+Windale;-32.993;151.682;34
+Wilton;-34.241;150.698;31
+Wilberforce;-33.563;150.838;30
+Windradyne;-33.405;149.545;29
+Windang;-34.533;150.867;26
+Willmot;-33.725;150.793;25
+Windsor;-33.613;150.814;20
+Willoughby East;-33.798;151.205;18
+Windsor Downs;-33.659;150.811;12
+Williamtown;-32.806;151.844;11
+Wickham;-32.919;151.757;11
+Wilcannia;-31.559;143.377;8
+Windella;-32.703;151.480;7
+Windermere Park;-33.121;151.531;7
+Willow Vale;-34.435;150.470;7
+Wingello;-34.695;150.158;6
+#AU;Northern Territory
+Wickham;-12.554;130.922;6
+Winnellie;-12.429;130.886;6
+#AU;Queensland
+Wishart;-27.554;153.101;105
+Windsor;-27.436;153.029;70
+Wilsonton;-27.543;151.917;59
+Wilston;-27.432;153.019;38
+Windaroo;-27.746;153.193;28
+Wilsonton Heights;-27.532;151.924;26
+Willow Vale;-27.845;153.263;21
+Withcott;-27.554;152.024;18
+Willowbank;-27.682;152.674;13
+Winton;-22.382;143.042;12
+Witta;-26.700;152.817;12
+Winston;-20.709;139.497;11
+Witheren;-28.039;153.192;8
+Wights Mountain;-27.393;152.855;8
+Widgee;-26.217;152.431;8
+#AU;South Australia
+Windsor Gardens;-34.865;138.647;52
+Willaston;-34.586;138.741;33
+Williamstown;-34.672;138.891;27
+Willunga;-35.271;138.554;23
+Port Willunga;-35.262;138.464;16
+Wilmington;-32.650;138.098;6
+#AU;Victoria
+Williamstown;-37.863;144.899;144
+Windsor;-37.853;144.992;73
+Williams Landing;-37.862;144.744;66
+Winchelsea;-38.245;143.983;19
+Williamstown North;-37.855;144.883;16
+Willow Grove;-38.083;146.200;6
+Willaura;-37.545;142.740;5
+#AU;Western Australia
+Willetton;-32.053;115.888;193
+Wilson;-32.021;115.912;63
+Winthrop;-32.052;115.830;58
+Willagee;-32.052;115.805;48
+Withers;-33.368;115.630;29
+Wickham;-20.675;117.138;26
+Williams;-33.028;116.879;9
+Willyung;-34.943;117.880;6
+#BE;Flanders
+Wingene;51.058;3.274;129
+Wichelen;51.005;3.977;110
+Tielt-Winge;50.917;4.884;107
+Wilsele;50.892;4.698;98
+Wijnegem;51.228;4.519;89
+Wielsbeke;50.900;3.367;88
+Winksele;50.899;4.646;47
+Sint-Eloois-Winkel;50.876;3.181;41
+Wiekevorst;51.108;4.792;36
+Wijchmaal;51.135;5.413;30
+Sint-Joris-Winge;50.904;4.875;29
+Wieze;50.977;4.079;27
+Wijtschate;50.786;2.884;20
+Steenhuize-Wijnhuize;50.840;3.888;18
+Wijshagen;51.105;5.558;17
+Wilderen;50.815;5.142;14
+Wijer;50.899;5.224;13
+Wilskerke;51.181;2.840;8
+Wintershoven;50.852;5.420;6
+#BE;Wallonia
+Lillois-Witterzée;50.645;4.367;44
+Wiers;50.509;3.535;29
+Wihéries;50.385;3.754;21
+Wierde;50.426;4.951;18
+Willemeau;50.574;3.350;17
+Winenne;50.098;4.895;12
+Wihogne;50.729;5.505;12
+Hantes-Wihéries;50.306;4.177;6
+Witry;49.859;5.613;6
+Willaupuis;50.568;3.603;5
+#BR;Santa Catarina
+Witmarsum;-26.926;-49.796;43
+#CA;Alberta
+Wîhkwêntôwin;53.543;-113.522;182
+Wild Rose;53.471;-113.381;80
+Willow Park;50.956;-114.056;50
+Windsor Park;51.005;-114.076;44
+Winston Heights-Mountview;51.074;-114.042;36
+Windsor Park;53.525;-113.535;29
+Wildwood;51.050;-114.150;28
+Windermere;53.436;-113.622;21
+Wolf Willow;50.871;-114.005;5
+#CA;British Columbia
+Willoughby;49.126;-122.680;313
+Williams Lake;52.142;-122.145;142
+Willingdon Heights;49.275;-123.008;124
+Winfield;50.021;-119.407;91
+Windsor Park;49.312;-122.994;17
+Windridge;49.314;-123.000;6
+#CA;Manitoba
+Downtown Winnipeg;49.892;-97.149;684
+Winkler;49.182;-97.941;127
+Windsor Park;49.861;-97.074;98
+Wildwood;49.847;-97.132;10
+Winnipegosis;51.649;-99.927;9
+Wilkes South;49.828;-97.280;8
+#CA;Newfoundland and Labrador
+Grand Falls-Windsor;48.933;-55.665;139
+King William Estates;47.612;-52.696;34
+Wishingwell Park;47.561;-52.734;20
+Witless Bay;47.283;-52.831;16
+Fort William;47.573;-52.699;16
+Wigmore;47.562;-52.761;7
+#CA;Nova Scotia
+Williams Lake;44.618;-63.609;63
+Willowdale;44.651;-63.478;55
+Windsor;44.983;-64.132;39
+Wildwood Lake;44.687;-63.504;15
+Windsor Junction;44.789;-63.642;12
+Port Williams;45.100;-64.415;11
+#CA;Ontario
+Willowdale East;43.771;-79.401;504
+Willowridge-Martingrove-Richview;43.684;-79.554;222
+St. Andrew-Windfields;43.756;-79.379;178
+Willowdale West;43.771;-79.428;169
+Willowdale;43.479;-80.504;81
+Wingham;43.888;-81.311;29
+Williamsville;44.238;-76.499;27
+Winchester;45.083;-75.349;24
+Wiarton;44.742;-81.140;20
+#CA;Prince Edward Island
+Winsloe;46.293;-63.178;14
+#CA;Quebec
+Windsor;45.567;-71.999;54
+#CA;Saskatchewan
+Willowgrove;52.147;-106.555;90
+Wildwood;52.110;-106.594;83
+Wilkie;52.417;-108.701;13
+The Willows;52.077;-106.650;8
+#CH;Aargau
+Windisch;47.479;8.218;67
+Wittnau;47.481;7.976;11
+#CH;Bern
+Wichtrach;46.850;7.577;38
+Wilderswil;46.664;7.862;23
+Wimmis;46.676;7.640;22
+Wiedlisbach;47.252;7.646;22
+#CH;Lucerne
+Willisau;47.122;7.994;78
+Wikon;47.263;7.968;12
+Winikon;47.236;8.048;7
+#CH;Saint Gallen
+Wittenbach;47.461;9.386;85
+Winkeln;47.398;9.303;43
+Wildhaus;47.206;9.354;12
+#CH;Schaffhausen
+Wilchingen;47.667;8.468;22
+#CH;Thurgau
+Wigoltingen;47.598;9.031;20
+#CH;Valais
+Wiler;46.403;7.782;5
+#CH;Zurich
+Zürich (Kreis 10) / Wipkingen;47.395;8.525;157
+Zürich (Kreis 3) / Alt-Wiedikon;47.362;8.515;149
+Zürich (Kreis 7) / Witikon;47.358;8.591;91
+Stadt Winterthur (Kreis 1) / Lind;47.506;8.734;46
+Stadt Winterthur (Kreis 1) / Neuwiesen;47.502;8.716;31
+Stadt Winterthur (Kreis 1) / Heiligberg;47.494;8.723;30
+Stadt Winterthur (Kreis 1) / Tössfeld;47.493;8.715;22
+Stadt Winterthur (Kreis 1) / Altstadt;47.500;8.729;17
+Wiesendangen / Wiesendangen (Dorf);47.522;8.790;16
+Stadt Winterthur (Kreis 1) / Brühlberg;47.498;8.713;15
+Wila;47.419;8.845;14
+Winkel;47.492;8.554;9
+Wil;47.604;8.508;8
+Widum;47.328;8.792;7
+Winterberg;47.457;8.694;7
+Wiesendangen / Steinegg;47.528;8.782;6
+Embrach / Wildbach;47.512;8.591;5
+Schwerzenbach / Widacher;47.382;8.657;5
+#CL;Region of Magallanes
+Puerto Williams;-54.934;-67.610;20
+#DE;Baden-Wurttemberg
+Wildberg;48.623;8.745;102
+Bad Wildbad;48.751;8.550;96
+Willstätt;48.541;7.893;91
+Winterbach;48.799;9.479;78
+Bad Wimpfen;49.230;9.156;70
+Winterlingen;48.183;9.117;67
+Wiernsheim;48.883;8.850;64
+Zell im Wiesental;47.706;7.852;62
+Wilhelmsdorf;47.866;9.426;49
+Willsbach;49.136;9.356;42
+Wilhelmsfeld;49.471;8.754;34
+Wiesenbach;49.361;8.804;32
+Wimsheim;48.850;8.833;27
+Wiesensteig;48.561;9.625;22
+Widdern;49.318;9.422;20
+Wittnau;47.950;7.817;14
+Wittlingen;47.655;7.651;10
+Wies;47.748;7.768;7
+Wieden;47.841;7.882;6
+Wieslet;47.688;7.798;6
+#DE;Bavaria
+Bad Windsheim;49.503;10.415;120
+Windsbach;49.248;10.827;62
+Windischeschenbach;49.801;12.157;57
+Wilhermsdorf;49.483;10.716;51
+Wiggensbach;47.748;10.230;51
+Winhöring;48.267;12.650;49
+Wiesentheid;49.795;10.345;48
+Bad Wiessee;47.717;11.717;43
+Wilhelmsthal;50.311;11.373;41
+Winkelhaid;49.390;11.299;40
+Winzer;48.723;13.078;40
+Wiesau;49.908;12.189;39
+Wiesenfelden;49.041;12.540;36
+Luhe-Wildenau;49.584;12.149;35
+Windach;48.067;11.033;34
+Wildflecken;50.378;9.911;34
+Reit im Winkl;47.677;12.471;26
+Wiesent;49.017;12.383;26
+Wildpoldsried;47.767;10.400;25
+Wittislingen;48.619;10.417;24
+Willmering;49.250;12.667;22
+Wilburgstetten;49.024;10.395;22
+Wirsberg;50.106;11.605;20
+Witzmannsberg;48.622;13.494;17
+Wiesenthau;49.713;11.136;17
+Willanzheim;49.680;10.232;16
+Winterhausen;49.707;10.017;16
+Winklarn;49.427;12.480;15
+Wiesthal;50.033;9.433;14
+Missen-Wilhams;47.600;10.117;14
+Wiedergeltingen;48.039;10.674;14
+Wildenberg;48.730;11.898;14
+Wittelshofen;49.061;10.481;13
+Wilhelmsdorf;49.564;10.737;13
+Wildsteig;47.701;10.938;12
+Wiesen;50.117;9.367;11
+Wipfeld;49.917;10.167;11
+Windberg;48.943;12.746;11
+Windelsbach;49.400;10.300;10
+Wiesenbronn;49.750;10.300;10
+Winterrieden;48.121;10.226;9
+Winterbach;48.467;10.483;8
+Willmars;50.500;10.250;7
+Witzmannsberg;48.717;13.417;0
+Wittibreut;48.329;12.987;0
+Wieseth;49.167;10.483;0
+Wielenbach;47.874;11.159;0
+#DE;Brandenburg
+Wiesenburg;52.115;12.455;54
+Bad Wilsnack;52.956;11.949;29
+Wiesenau;52.231;14.591;14
+Wildau;52.317;13.633;0
+#DE;Hamburg
+Winterhude;53.594;10.011;564
+Wilhelmsburg;53.493;10.014;531
+#DE;Hesse
+Wieseck;50.605;8.702;102
+Wixhausen;49.931;8.650;64
+Willingen;51.294;8.609;57
+Willingshausen;50.850;9.200;54
+Wilhelmshausen;51.406;9.580;9
+#DE;Lower Saxony
+Wiefelstede;53.256;8.117;148
+Wiesmoor;53.415;7.736;132
+Winsen;52.683;9.910;128
+Wittingen;52.727;10.736;124
+Wietmarschen;52.518;7.134;109
+Wilhelmitor - Süd;52.251;10.511;83
+Wietze;52.651;9.845;82
+Wilhelmitor - Nord;52.259;10.498;58
+Wienhausen;52.580;10.189;43
+Wietzendorf;52.921;9.977;41
+Wingst;53.736;9.081;36
+Wischhafen;53.783;9.317;31
+Wieren;52.885;10.659;27
+Wietzen;52.711;9.076;22
+Wistedt;53.269;9.677;17
+Wilstedt;53.195;9.096;17
+Wilsum;52.538;6.846;16
+Wieda;51.634;10.587;15
+Wittmar;52.130;10.640;14
+Wittorf;53.330;10.376;14
+Wittorf;53.010;9.516;14
+Wildemann;51.828;10.282;11
+Windhausen;51.785;10.212;11
+Wirdum;53.477;7.206;11
+Wiedensahl;52.384;9.120;11
+Winnigstedt;52.066;10.769;9
+Wippingen;52.923;7.407;9
+Winzenburg;51.933;9.933;8
+Winkelsett;52.872;8.528;7
+Wielen;52.546;6.735;6
+Winsen (Aller);52.684;9.909;0
+#DE;Mecklenburg-Vorpommern
+Wittenburg;53.506;11.079;50
+Wittenförden;53.629;11.330;29
+Wittenhagen;54.184;13.071;14
+Wiek;54.622;13.292;13
+Wilhelmsburg;53.642;13.858;10
+Wiendorf;53.946;12.151;8
+Wittenbeck;54.123;11.787;8
+Wieck;54.409;12.581;7
+Wildberg;53.652;13.124;6
+Witzin;53.723;11.921;5
+#DE;North Rhine-Westphalia
+Rheda-Wiedenbrück;51.850;8.300;461
+Wiehl;50.950;7.551;263
+Winterberg;51.192;8.535;146
+Wickede;51.496;7.866;125
+Willebadessen;51.626;9.037;88
+Nachrodt-Wiblingwerde;51.317;7.617;69
+Wichlinghofen;51.453;7.491;24
+#DE;Rheinland-Pfalz
+Wissen;50.779;7.735;85
+Wirges;50.472;7.798;52
+Winnweiler;49.567;7.850;48
+Windhagen;50.641;7.354;44
+Klein-Winternheim;49.938;8.212;35
+Winningen;50.317;7.517;25
+Windesheim;49.900;7.817;20
+Wincheringen;49.609;6.426;15
+Wiltingen;49.659;6.593;13
+Wilgartswiesen;49.209;7.873;12
+Winden;49.098;8.117;11
+Wintrich;49.883;6.950;9
+Winterspelt;50.217;6.217;8
+Willroth;50.569;7.528;8
+Wißmannsdorf;49.983;6.450;8
+Winden;50.333;7.833;7
+Willmenrod;50.541;7.981;7
+Nieder-Wiesen;49.733;7.983;7
+Wittgert;50.500;7.700;6
+Wiesbaum;50.341;6.673;6
+Winterbach;49.303;7.473;6
+Sonnenberg-Winnenberg;49.667;7.283;5
+Winterbach;49.867;7.633;5
+Wied;50.639;7.757;5
+Wiebelsheim;50.083;7.633;5
+Wiesweiler;49.633;7.567;5
+Wimbach;50.367;6.917;5
+Winnen;50.573;8.012;5
+Wirschweiler;49.767;7.167;4
+Wierschem;50.226;7.352;3
+Wintersheim;49.779;8.280;3
+Wilzenberg-Hußweiler;49.700;7.217;3
+Wirscheid;50.467;7.667;3
+Willingen;50.668;8.088;3
+Wiesemscheid;50.333;6.883;3
+Winkelbach;50.650;7.733;2
+Winterburg;49.867;7.650;2
+Stein-Wingert;50.722;7.741;2
+Wiersdorf;50.000;6.450;2
+Wirfus;50.200;7.200;2
+Winnerath;50.429;6.877;2
+Wilsecker;50.017;6.583;2
+Winterborn;49.750;7.867;2
+Winterwerb;50.236;7.739;2
+Winterscheid;50.233;6.250;2
+Wickenrodt;49.817;7.350;2
+Wirft;50.367;6.867;2
+Winringen;50.150;6.417;1
+Willwerscheid;50.033;6.933;1
+Wiesbach;49.333;7.450;0
+#DE;Saxony
+Wilsdruff;51.052;13.537;138
+Wilkau-Haßlau;50.675;12.515;118
+Wilthen;51.097;14.393;63
+Wittichenau;51.385;14.244;63
+Wittgensdorf;50.883;12.870;44
+Wildenfels;50.668;12.609;41
+Wiesa;50.611;13.014;38
+Wiedemar;51.467;12.200;23
+Wildenhain;51.308;13.477;18
+Wiednitz;51.386;14.027;12
+Thermalbad Wiesenbad;50.617;13.050;0
+#DE;Saxony-Anhalt
+Wittenberg;51.866;12.650;300
+Wippra;51.573;11.275;16
+Wimmelburg;51.521;11.507;14
+Wiederstedt;51.665;11.527;12
+Wienrode;51.765;10.973;9
+Winningen;51.823;11.450;8
+Wittgendorf;50.977;12.195;7
+Winterfeld;52.739;11.243;6
+Wilsleben;51.800;11.426;6
+Wischroda;51.165;11.552;5
+#DE;Schleswig-Holstein
+Wittorf;54.057;9.967;58
+Wilster;53.923;9.375;44
+Wiemersdorf;53.958;9.903;15
+Witzhave;53.571;10.337;14
+Windeby;54.460;9.785;11
+Groß Wittensee;54.406;9.768;10
+Witzwort;54.400;8.983;10
+Witzeeze;53.452;10.608;9
+Windbergen;54.046;9.119;8
+Wittenborn;53.922;10.221;8
+Winnert;54.433;9.203;8
+Engelbrechtsche Wildnis;53.782;9.462;8
+Wittbek;54.473;9.206;8
+Wisch;54.411;10.343;7
+Blomesche Wildnis;53.800;9.417;7
+Wittdün;54.627;8.389;6
+Winnemark;54.616;9.924;5
+Stelle-Wittenwurth;54.267;9.050;5
+Winsen;53.831;10.016;4
+Winseldorf;53.944;9.606;3
+Klein Wittensee;54.391;9.733;2
+Wittmoldt;54.173;10.354;2
+Wittenbergen;53.933;9.686;2
+Friedrich-Wilhelm-Lübke-Koog;54.867;8.633;2
+Wiemerstedt;54.269;9.111;2
+Willenscharen;54.010;9.809;2
+Wiershop;53.442;10.451;2
+Witsum;54.699;8.441;0
+Wisch;54.411;9.151;0
+#DE;State of Berlin
+Wilmersdorf;52.483;13.317;1019
+Wilhelmstadt;52.524;13.189;405
+Wittenau;52.593;13.321;247
+Wilhelmsruh;52.587;13.369;81
+#DE;Thuringia
+Winzerla;50.893;11.584;106
+Wintersdorf;51.053;12.354;30
+Wiehe;51.266;11.413;23
+Windischleuba;51.016;12.469;23
+Windischholzhausen;50.947;11.093;20
+Wipperdorf;51.456;10.644;16
+Wingerode;51.390;10.240;12
+Witterda;51.036;10.890;12
+Wickerstedt;51.060;11.542;9
+Wiesenthal;50.700;10.167;8
+Wildetaube;50.717;12.117;7
+Witzleben;50.817;11.117;7
+Windischenbernsdorf;50.864;12.020;6
+Wintzingerode;51.443;10.334;6
+Windehausen;51.466;10.873;6
+Wiegendorf;50.983;11.433;4
+Wildenbörten;50.917;12.283;4
+Willerstedt;51.090;11.453;3
+Wilhelmsdorf;50.630;11.550;2
+Wichmar;51.033;11.683;2
+Wittgendorf;50.600;11.233;2
+#EC;Manabí
+Wilfrido Loor Moreira;-0.353;-79.660;0
+#FR;Grand Est
+Wittelsheim;47.809;7.242;102
+Wissembourg;49.037;7.945;88
+Wintzenheim;48.073;7.291;78
+Horbourg-Wihr;48.081;7.394;54
+Witry-lès-Reims;49.292;4.119;47
+Wisches;48.509;7.268;21
+Wittisheim;48.265;7.587;19
+Wingen-sur-Moder;48.919;7.380;16
+Wihr-au-Val;48.052;7.205;13
+Willerwald;49.025;7.037;13
+Wingersheim;48.721;7.635;11
+Wimmenau;48.912;7.422;11
+Widensolen;48.064;7.480;11
+Wiesviller;49.081;7.164;10
+Willgottheim;48.670;7.511;10
+Wittring;49.053;7.142;8
+Wittersdorf;47.622;7.275;7
+Wilwisheim;48.748;7.506;7
+Wintershouse;48.792;7.701;6
+Wickerschwihr;48.108;7.435;6
+Wittersheim;48.782;7.658;5
+Wiwersheim;48.640;7.606;5
+#FR;Hauts-de-France
+Wingles;50.494;2.855;88
+Wimereux;50.770;1.611;77
+Wimille;50.764;1.631;48
+Wizernes;50.712;2.243;35
+Wignehies;50.016;4.009;34
+Willems;50.632;3.238;29
+Winnezeele;50.841;2.551;11
+Wissant;50.885;1.663;11
+Wierre-Effroy;50.778;1.737;8
+Wittes;50.670;2.391;7
+Wirwignes;50.685;1.761;7
+Willerval;50.357;2.845;7
+Witternesse;50.609;2.361;6
+Wismes;50.654;2.071;5
+Ouve-Wirquin;50.648;2.137;5
+#FR;Île-de-France
+Wissous;48.734;2.323;48
+Saint-Witz;49.091;2.571;24
+#GB;England
+Wimbledon;51.422;-0.208;682
+West Wickham;51.367;-0.017;143
+Wimbledon Park;51.435;-0.199;112
+Hampton Wick;51.420;-0.315;102
+Wivenhoe;51.856;0.958;96
+Wideopen;55.045;-1.622;90
+Windermere;54.381;-2.907;78
+Old Windsor;51.458;-0.587;72
+Willington;54.717;-1.700;66
+Witley;51.150;-0.648;64
+Wingerworth;53.202;-1.434;64
+Withernsea;53.731;0.032;62
+Wigton;54.825;-3.161;58
+East Wittering;50.770;-0.874;56
+Wilsden;53.821;-1.860;55
+Wincanton;51.057;-2.406;54
+Wingate;54.732;-1.379;51
+Wirksworth;53.082;-1.574;50
+Winterton;53.655;-0.599;49
+Winscombe;51.318;-2.832;45
+Winchcombe;51.954;-1.964;45
+Hartley Wintney;51.304;-0.900;45
+Winslow;51.943;-0.881;44
+Wimblington;52.509;0.084;42
+Windlesham;51.365;-0.655;42
+Willingham;52.314;0.058;40
+Wickham Bishops;51.778;0.668;38
+Wilton;51.079;-1.862;36
+Willingham;53.350;-0.683;35
+Willand;50.883;-3.367;34
+Willaston;53.295;-2.997;28
+Williton;51.162;-3.322;26
+Wing;51.895;-0.720;26
+Willaston;53.067;-2.483;25
+Winwick;53.433;-2.600;24
+Witchford;52.387;0.206;24
+Wittering;52.607;-0.440;23
+Witton Gilbert;54.806;-1.637;23
+Wiveliscombe;51.041;-3.313;22
+Wilstead;52.081;-0.449;22
+Winterbourne;51.446;-1.347;22
+Wickham Market;52.153;1.363;22
+Wickham;50.899;-1.188;21
+Eton Wick;51.497;-0.634;20
+Wick;51.453;-2.424;20
+Wickham;51.443;-1.432;20
+Wilberfoss;53.949;-0.889;19
+Wickwar;51.594;-2.400;17
+Middle Winterslow;51.093;-1.655;16
+South Witham;52.765;-0.628;15
+Wingrave;51.865;-0.742;14
+Winchelsea Beach;50.917;0.722;14
+Winkleigh;50.856;-3.943;13
+Wingham;51.272;1.215;13
+Hockwold cum Wilton;52.464;0.546;12
+Winford;51.383;-2.661;12
+Witheridge;50.917;-3.704;12
+Wilmcote;52.221;-1.765;11
+Wivelsfield Green;50.963;-0.071;11
+South Wingfield;53.096;-1.440;11
+Wilburton;52.352;0.177;10
+Winteringham;53.687;-0.592;10
+Long Wittenham;51.641;-1.212;9
+West Wittering;50.781;-0.896;9
+Wisborough Green;51.023;-0.506;8
+Wigginton;51.783;-0.639;8
+East Winch;52.720;0.512;8
+Wittersham;51.014;0.708;8
+Wigmore;52.315;-2.858;8
+Wilbarston;52.486;-0.803;8
+Willington;52.134;-0.372;8
+Winsham;50.854;-2.889;7
+Wickhamford;52.072;-1.901;7
+Wicken;52.313;0.297;7
+Wimbotsham;52.620;0.389;7
+Great Wilbraham;52.193;0.267;7
+Winterborne Stickland;50.841;-2.236;7
+Winterbourne Abbas;50.714;-2.544;7
+Winthorpe;53.100;-0.783;6
+Winterborne Kingston;50.778;-2.198;6
+Winster;53.142;-1.643;6
+Widemouth Bay;50.790;-4.555;6
+Willoughby on the Wolds;52.822;-1.055;6
+Witton le Wear;54.676;-1.774;6
+Great Witley;52.293;-2.365;6
+Wickhambrook;52.171;0.548;6
+Bishop Wilton;53.986;-0.785;6
+Widford;51.823;0.059;5
+Wistow;52.412;-0.122;5
+Widdington;51.961;0.237;5
+Winfarthing;52.431;1.098;5
+Withington;52.717;-2.600;0
+Withington;52.100;-2.633;0
+Wintringham;54.146;-0.648;0
+Winterbourne Stoke;51.167;-1.898;0
+Winston;54.545;-1.789;0
+Winnersh;51.427;-0.880;0
+Wingfield;51.313;-2.260;0
+Wing;52.618;-0.683;0
+Wilsford;51.300;-1.850;0
+Willerby;53.761;-0.442;0
+Wilden;52.183;-0.396;0
+Wigginton;54.017;-1.083;0
+Winterbourne;51.523;-2.504;0
+Wimpole;52.131;-0.034;0
+Winterburn;54.023;-2.102;0
+#GB;Scotland
+Wick;58.439;-3.094;71
+Winchburgh;55.958;-3.465;25
+Windygates;56.195;-3.053;19
+Wigtown;54.868;-4.445;9
+#GB;Wales
+Wick;51.439;-3.549;7
+Wiston;51.826;-4.870;0
+#GH;Western North
+Sefwi Wiawso;6.206;-2.489;0
+#GY;Essequibo Islands-West Demerara
+Windsor Forest;6.846;-58.235;16
+#HK;Sham Shui Po District
+Wing Cheong Estate;22.329;114.155;36
+#ID;Central Java
+Windusakti Hilir;-7.155;108.723;0
+Winduasri;-7.138;108.733;0
+Winong;-6.520;111.037;0
+Winong;-6.745;111.031;0
+Widorokandang;-6.741;111.079;0
+Wiroto;-6.758;111.255;0
+Winangun;-7.357;108.703;0
+#ID;East Java
+Windu;-7.026;112.488;0
+Wiyayu Barat;-8.289;114.223;0
+Wirodayan;-8.213;114.370;0
+Wirotaman;-8.253;112.851;0
+Krajan Winong;-8.030;111.646;0
+Widoro;-8.121;111.721;0
+Winong;-8.044;111.900;0
+#ID;East Nusa Tenggara
+Witihama;-8.300;123.263;0
+#ID;Lampung
+Wiralaga Mulya;-3.843;105.494;0
+#ID;West Java
+Winduraja;-7.177;108.364;0
+Windusari;-7.019;108.446;0
+Wilanagara;-7.038;108.626;0
+#ID;West Papua
+Windesi;-2.426;134.215;0
+#IE;Leinster
+Wicklow;52.975;-6.049;130
+#JM;Manchester
+Williamsfield;18.067;-77.467;33
+#KE;Laikipia
+Wiyumiririe;-0.077;36.580;24
+#KE;Lamu
+Witu;-2.389;40.438;54
+#LU;Clervaux
+Wincrange;50.053;5.919;2
+#LU;Wiltz
+Wiltz;49.965;5.934;48
+Wilwerwiltz;49.989;5.999;2
+Winseler;49.968;5.890;1
+#MX;Tabasco
+Carlos Alberto Wilson Gómez;18.015;-93.330;8
+#NA;Omaheke Region
+Witvlei;-22.410;18.494;21
+#NI;Jinotega Department
+Wiwilí de Jinotega;13.615;-85.817;0
+#NI;Nueva Segovia Department
+Wiwilí;13.627;-85.825;70
+#NL;Drenthe
+De Wijk;52.673;6.290;25
+Wilhelminaoord;52.856;6.164;8
+Wijster;52.817;6.518;8
+#NL;Friesland
+Wijnjewoude;53.058;6.205;21
+Witmarsum;53.105;5.469;18
+Wirdum;53.149;5.804;11
+Winsum;53.152;5.634;11
+Wijckel;52.888;5.622;7
+De Wilgen;53.099;6.034;7
+#NL;Gelderland
+Winkewijert;52.191;5.958;18
+Wilp;52.218;6.150;10
+Eck en Wiel;51.969;5.457;10
+#NL;Groningen
+De Wijert;53.194;6.571;48
+Wildervank;53.081;6.862;30
+Winsum;53.330;6.521;14
+Kiel-Windeweer;53.112;6.779;7
+#NL;Limburg
+Wijlre;50.833;5.896;20
+Wijnandsrade;50.906;5.883;14
+#NL;North Brabant
+Sint Willebrord;51.548;4.589;87
+Wisselaar;51.613;4.784;42
+Wilhelminadorp;51.497;5.392;36
+Wintelre;51.444;5.340;21
+Wijbosch;51.617;5.468;14
+Willemstad;51.692;4.439;8
+Wilbertoord;51.656;5.775;8
+#NL;North Holland
+Wieringerwerf;52.851;5.026;63
+Winkel;52.754;4.903;36
+Wieringerwaard;52.836;4.865;24
+Wijk aan Zee;52.494;4.594;22
+Wijdewormer;52.500;4.892;17
+Wijdenes;52.635;5.157;15
+#NL;Overijssel
+Wijhe;52.387;6.135;56
+Wilsum;52.528;5.967;8
+Wijthmen;52.487;6.171;6
+Willemsoord;52.825;6.060;6
+Wiene;52.235;6.651;5
+#NL;South Holland
+Wijngaarden;51.845;4.763;7
+#NL;Utrecht
+Wilnis;52.197;4.897;57
+#NL;Zeeland
+Wissenkerke;51.585;3.747;10
+Wilhelminadorp;51.529;3.897;7
+#NZ;Auckland
+New Windsor;-36.898;174.700;87
+Wiri;-36.998;174.860;68
+Windsor Park;-36.740;174.742;40
+#NZ;Canterbury
+Wigram;-43.550;172.550;123
+#NZ;Marlborough
+Witherlea;-41.528;173.950;61
+#NZ;Otago
+Wingatui;-45.883;170.383;10
+#NZ;Southland
+Windsor;-46.398;168.360;34
+Winton;-46.150;168.333;22
+#NZ;Wellington Region
+Wilton;-41.269;174.760;22
+#PH;Davao Region
+Wines;7.194;125.389;29
+#PL;Greater Poland
+Grodzisk Wielkopolski;52.228;16.365;138
+Witkowo;52.440;17.773;78
+Koźmin Wielkopolski;51.827;17.454;67
+Krzyż Wielkopolski;52.881;16.011;63
+Wieleń;52.895;16.171;61
+Witaszyce;51.942;17.562;40
+Książ Wielkopolski;52.062;17.240;27
+Borek Wielkopolski;51.917;17.241;25
+Gorzyce Wielkie;51.637;17.730;21
+Wielichowo;52.116;16.352;17
+Wilkowice;51.885;16.534;16
+Wilczyn;52.488;18.161;12
+Wijewo;51.916;16.186;12
+Wilczogóra;52.473;18.167;12
+Chrzypsko Wielkie;52.628;16.229;9
+Golina Wielka;51.700;16.784;8
+Wiórek;52.304;16.908;7
+Godziesze Wielkie;51.645;18.173;7
+Słupia Wiełka;52.218;17.220;7
+Wioska;52.200;16.250;6
+Wielki Buczek;51.134;17.966;6
+Wierzbno;51.638;17.668;6
+Wierzbinek;52.440;18.511;4
+#PL;Kujawsko-Pomorskie
+Więcbork;53.354;17.491;60
+Janowiec Wielkopolski;52.756;17.490;51
+Dobrzyń nad Wisłą;52.638;19.319;23
+Nowa Wieś Wielka;52.972;18.090;22
+Wierzchosławice;52.869;18.356;14
+Wielgie;52.741;19.264;11
+Zławieś Wielka;53.096;18.329;7
+Jeziora Wielkie;52.530;18.268;6
+Wielgie;53.002;19.101;5
+Witkowo;52.760;19.179;5
+Wielka Nieszawka;52.996;18.510;5
+#PL;Lesser Poland
+Wieprz;49.891;19.357;50
+Lipnica Wielka;49.474;19.639;41
+Polanka Wielka;49.985;19.326;38
+Nowa Wieś;49.907;19.216;36
+Wierzchosławice;50.025;20.857;30
+Kamionka Wielka;49.568;20.824;29
+Kasina Wielka;49.730;20.136;28
+Nowy Wiśnicz;49.915;20.461;28
+Koszyce Wielkie;49.981;20.946;26
+Witkowice;49.907;19.280;21
+Lipnica Wielka;49.705;20.868;19
+Wiśniowa;49.788;20.115;19
+Poręba Wielka;50.011;19.284;19
+Witów;49.325;19.825;17
+Stary Wiśnicz;49.925;20.486;17
+Węgrzce Wielkie;50.015;20.111;15
+Wielka Wieś;49.936;20.823;13
+Gruszów Wielki;50.192;21.031;12
+Witanowice;49.918;19.526;12
+Wielka Wieś;50.157;19.844;11
+Nowa Wieś Szlachecka;50.027;19.697;10
+Strzelce Wielkie;50.094;20.581;8
+Książ Wielki;50.444;20.140;8
+Wierzchowisko;50.375;19.815;8
+Wietrzychowice;50.191;20.765;7
+Więckowice;50.137;19.764;6
+Zarzyce Wielkie;49.882;19.731;5
+Wilczyce;49.667;20.201;5
+Miechowice Wielkie;50.191;20.744;5
+#PL;Lower Silesia
+Muchobór Wielki;51.097;16.945;131
+Księże Małe-Księże Wielkie;51.073;17.089;55
+Widawa-Lipa Piotrowska-Polanowice;51.171;17.022;40
+Maślice Wielkie;51.163;16.928;35
+Wiązów;50.814;17.202;23
+Janowice Wielkie;50.876;15.923;21
+Wilków;51.092;15.928;20
+Wilczyce;51.129;17.155;20
+Wińsko;51.470;16.614;18
+Widawa;51.169;17.021;18
+Wierzbno;50.937;17.180;10
+Wierzchosławice;50.891;16.092;9
+Wądroże Wielkie;51.117;16.332;6
+Solniki Wielkie;51.164;17.473;5
+Wilków Wielki;50.753;16.849;5
+Wisznia Mała;51.248;17.045;5
+#PL;Lublin
+Wilkołaz;51.015;22.350;25
+Wisznice;51.789;23.208;16
+Józefów nad Wisłą;51.042;21.830;10
+Wierzbica;51.025;22.109;6
+Potok Wielki;50.791;22.216;5
+Wilków;51.262;21.878;2
+#PL;Lubusz
+Witnica;52.673;14.898;68
+Wilkowo;52.255;15.468;10
+Żarki Wielkie;51.594;14.760;6
+#PL;Mazovia
+Wilanów;52.163;21.087;140
+Wierzbica;51.249;21.083;40
+Wieliszew;52.451;20.968;34
+Dębe Wielkie;52.200;21.443;28
+Solec Nad Wisłą;51.136;21.766;16
+Wiskitki;52.088;20.387;14
+Mała Wieś;52.458;20.102;14
+Czerwińsk Nad Wisłą;52.398;20.310;12
+Wilga;51.852;21.378;10
+Wiązowna;52.171;21.291;10
+Wiśniew;52.073;22.294;9
+Zielonki-Wieś;52.253;20.806;9
+Wielgolas;52.032;21.732;8
+Wieniawa;51.362;20.795;7
+Wielgie;51.242;21.496;6
+Kuczbork-Wieś;53.083;20.043;6
+Winnica;52.643;20.941;6
+Wiśniew;52.258;21.725;5
+Wiśniewo;53.065;20.348;5
+Wierzbno;52.310;21.859;4
+Wieczfnia Kościelna;53.195;20.476;3
+#PL;Opole Voivodeship
+Dobrzeń Wielki;50.768;17.847;45
+Reńska Wieś;50.316;18.126;18
+Winów;50.636;17.906;11
+Większyce;50.337;18.102;11
+Wilków;51.102;17.663;9
+Lasowice Wielkie;50.870;18.227;8
+Ściborzyce Wielkie;50.020;18.030;5
+#PL;Podlasie
+Wizna;53.195;22.382;13
+Wiżajny;54.368;22.868;10
+#PL;Pomerania
+Wielki Kack;54.468;18.488;100
+Nowa Wieś Lęborska;54.559;17.728;22
+Wierzchucino;54.788;18.003;15
+Trąbki Wielkie;54.171;18.540;14
+Cedry Wielkie;54.247;18.846;10
+Wiślinka;54.336;18.796;9
+Wicko;54.671;17.618;7
+Wielkie Walichnowy;53.917;18.852;6
+#PL;Silesia
+Wisła;49.656;18.859;114
+Wilkowice;49.763;19.090;65
+Górki Wielkie;49.780;18.831;36
+Wieprz;49.647;19.180;35
+Wilamowice;49.917;19.152;28
+Wręczyca Wielka;50.846;18.921;27
+Pietrowice Wielkie;50.085;18.091;22
+Wilcza;50.189;18.597;21
+Wieszowa;50.384;18.759;19
+Kończyce Wielkie;49.835;18.645;18
+Wielowieś;50.510;18.616;18
+Sopotnia Wielka;49.569;19.283;17
+Pewel Wielka;49.675;19.375;15
+Rudnik Wielki;50.663;19.086;9
+Wiślica;49.821;18.783;7
+#PL;Subcarpathia
+Wielopole Skrzyńskie;49.946;21.615;40
+Wierzawice;50.236;22.451;34
+Stara Wieś;49.715;22.004;31
+Radomyśl Wielki;50.197;21.277;30
+Wiśniowa;49.869;21.655;18
+Wiązownica;50.081;22.707;17
+Łopuszka Wielka;49.935;22.393;16
+Rudna Wielka;50.088;21.948;13
+Wierzbna;50.033;22.601;12
+Wielkie Oczy;50.024;23.164;9
+Wiśniowa;49.998;21.754;9
+Cieszacin Wielki;49.994;22.594;8
+#PL;Warmia-Masuria
+Wielbark;53.399;20.946;29
+Wieliczki;53.985;22.562;7
+Kamiennik Wielki;54.185;19.545;6
+#PL;West Pomerania
+Wierzchowo;53.460;16.100;15
+Widuchowa;53.127;14.391;13
+Witnica;52.871;14.474;9
+Wisełka;53.965;14.569;5
+#PL;Łódź Voivodeship
+Wieruszów;51.295;18.155;87
+Wierzchlas;51.205;18.665;20
+Widawa;51.439;18.944;13
+Witonia;52.147;19.300;11
+Strzelce Wielkie;51.139;19.145;11
+Wielgomłyny;51.013;19.764;8
+Kobiele Wielkie;51.038;19.623;8
+Lgota Wielka;51.149;19.327;6
+#PL;Świętokrzyskie
+Kazimierza Wielka;50.266;20.494;57
+Wielka Wieś;51.071;20.967;14
+Wilczyce;50.747;21.658;8
+Wola Wiśniowa;50.825;19.997;8
+Wiślica;50.349;20.674;7
+Widuchowa;50.490;20.797;7
+Wielka Wieś;51.189;20.592;6
+Potok Wielki;50.601;20.227;6
+Wiśniowa;50.593;21.252;6
+Wiśniowa;50.807;21.089;5
+#SL;Eastern Province
+Wima;8.301;-11.205;37
+#TH;Bueng Kan
+Si Wilai;18.182;103.748;0
+#TH;Chiang Mai
+Wiang Haeng;19.557;98.642;0
+#TH;Chiang Rai
+Wiang Pa Pao;19.348;99.507;0
+Wiang Chai;19.884;99.933;0
+Wiang Chiang Rung;20.013;100.056;0
+Wiang Kaen;20.113;100.513;0
+#TH;Khon Kaen
+Phu Wiang;16.653;102.376;0
+Wiang Kao;16.682;102.285;0
+#TH;Lamphun
+Wiang Nong Long;18.420;98.750;0
+#TH;Mae Hong Son
+Wiang Nuea;19.380;98.446;13
+#TH;Nan
+Wiang Sa;18.599;100.741;0
+#TH;Saraburi
+Wihan Daeng;14.342;100.994;0
+#TH;Surat Thani
+Wiang Sa;8.636;99.367;119
+#TH;Trang
+Wang Wiset;7.736;99.399;0
+#TH;Ubon Ratchathani
+Sawang Wirawong;15.242;105.092;78
+#US;Alabama
+Winfield;33.929;-87.817;46
+Wilsonville;33.234;-86.484;20
+Wilton;33.079;-86.882;7
+Wilmer;30.823;-88.361;6
+#US;Alaska
+Willow;61.747;-150.037;21
+#US;Arizona
+Winslow;35.024;-110.697;96
+Wickenburg;33.969;-112.730;68
+Williamson;34.690;-112.541;54
+Willcox;32.253;-109.832;36
+Williams;35.249;-112.191;31
+Window Rock;35.681;-109.053;27
+Willow Valley;34.912;-114.607;11
+Wilhoit;34.426;-112.587;9
+Wittmann;33.776;-112.528;8
+#US;Arkansas
+De Witt;34.293;-91.338;33
+Wilson;35.568;-90.042;9
+Wilson;35.210;-92.930;8
+Wickes;34.303;-94.338;7
+Wilmot;33.057;-91.573;5
+Wilmar;33.629;-91.932;5
+#US;California
+Wilmington;33.780;-118.263;520
+Winnetka;34.213;-118.572;470
+View Park-Windsor Hills;33.996;-118.348;111
+Winton;37.389;-120.613;106
+Larkfield-Wikiup;38.513;-122.751;89
+Winters;38.525;-121.971;70
+Longwood - Winton Grove;37.659;-122.109;67
+Willows;39.524;-122.194;61
+Wilton;38.412;-121.272;54
+Williams;39.155;-122.149;52
+Lake Wildwood;39.233;-121.201;50
+Willits;39.410;-123.356;49
+Winchester;33.707;-117.084;25
+Willow Creek;40.940;-123.631;17
+Wilkerson;37.279;-118.388;6
+#US;Colorado
+Winter Park;39.892;-105.763;10
+Wiggins;40.231;-104.073;9
+Williamsburg;38.382;-105.152;7
+#US;Connecticut
+Windsor Locks;41.929;-72.627;125
+Winchester Center;41.900;-73.135;108
+Winsted;41.921;-73.060;77
+East Windsor;41.912;-72.545;41
+South Windham;41.680;-72.170;14
+#US;Delaware
+Wilmington Manor;39.687;-75.584;79
+#US;Florida
+Wilton Manors;26.160;-80.139;124
+Winston;28.032;-82.015;90
+Williamsburg;28.414;-81.443;76
+Willow Oak;27.916;-82.018;67
+Wildwood;28.865;-82.041;66
+Wimauma;27.713;-82.299;64
+Windermere;28.496;-81.535;32
+Williston;29.387;-82.447;27
+Williston Highlands;29.341;-82.541;23
+Winter Beach;27.719;-80.421;21
+Wiscon;28.540;-82.467;7
+East Williston;29.389;-82.417;7
+#US;Georgia
+Willacoochee;31.341;-83.046;14
+Winterville;33.967;-83.278;12
+#US;Hawaii
+Lower Wilhelmina;21.282;-157.794;30
+#US;Idaho
+Wilder;43.677;-116.912;16
+#US;Illinois
+Winnetka;42.108;-87.736;125
+Winfield;41.862;-88.161;97
+Willowbrook;41.770;-87.936;86
+Winthrop Harbor;42.479;-87.824;68
+Willow Springs;41.741;-87.860;57
+Wilmington;41.308;-88.147;57
+Winnebago;42.266;-89.241;30
+Willowbrook;41.458;-87.536;21
+Winchester;39.630;-90.456;15
+Williamsville;39.954;-89.549;15
+Windsor;39.441;-88.595;12
+Witt;39.256;-89.348;9
+New Windsor;41.202;-90.442;8
+South Wilmington;41.173;-88.277;7
+Willisville;37.984;-89.590;6
+Wilsonville;39.071;-89.856;6
+Williamsfield;40.923;-90.015;6
+#US;Indiana
+Winfield;41.405;-87.275;54
+Winona Lake;41.227;-85.822;50
+Winchester;40.172;-84.981;48
+Winamac;41.051;-86.603;24
+Williamsport;40.288;-87.294;18
+Winslow;38.382;-87.213;8
+Windfall;40.363;-85.956;8
+#US;Iowa
+De Witt;41.823;-90.538;52
+Winterset;41.331;-94.014;52
+Windsor Heights;41.598;-93.708;49
+Williamsburg;41.661;-92.009;32
+Wilton;41.589;-91.017;28
+Winfield;41.123;-91.441;11
+Winthrop;42.473;-91.734;8
+#US;Kansas
+Winfield;37.240;-96.996;122
+Wilson;38.825;-98.475;8
+Wilroads Gardens;37.724;-99.933;6
+Winchester;39.322;-95.267;5
+#US;Kentucky
+Wilmore;37.862;-84.662;62
+Williamsburg;36.743;-84.160;53
+Williamstown;38.638;-84.561;39
+Wilder;39.056;-84.487;31
+Windy Hills;38.274;-85.634;24
+Wickliffe;36.965;-89.089;7
+Winding Falls;38.283;-85.644;6
+Wingo;36.642;-88.739;6
+South Williamson;37.672;-82.284;6
+#US;Louisiana
+Winnsboro;32.163;-91.721;48
+Winnfield;31.926;-92.641;46
+Wisner;31.981;-91.656;9
+Wilson;30.920;-91.116;6
+#US;Maine
+Winslow;44.547;-69.621;78
+North Windham;43.834;-70.438;49
+Winthrop;44.305;-69.977;26
+Windsor;44.311;-69.581;23
+Wilton;44.593;-70.228;22
+South Windham;43.736;-70.424;14
+Winterport;44.638;-68.845;13
+Wiscasset;44.003;-69.666;11
+#US;Maryland
+Sandtown-Winchester;39.304;-76.643;62
+Wilson-Conococheague;39.654;-77.832;23
+Williamsport;39.601;-77.821;22
+New Windsor;39.542;-77.108;14
+Willards;38.391;-75.349;10
+Stonewood-Pentwood-Winston;39.348;-76.589;8
+Mount Winans;39.262;-76.644;7
+Wilson Park;39.343;-76.605;7
+Radnor-Winston;39.350;-76.612;6
+#US;Massachusetts
+Winter Hill;42.396;-71.099;126
+Williamstown;42.712;-73.204;43
+Winchendon;42.686;-72.044;42
+Wilbraham;42.124;-72.431;39
+Williamsburg;42.393;-72.730;25
+Windsor;42.512;-73.058;9
+#US;Michigan
+Wixom;42.525;-83.536;137
+Williamston;42.689;-84.283;39
+#US;Minnesota
+Windom;43.866;-95.117;46
+Winsted;44.964;-94.047;23
+Winnebago;43.768;-94.166;14
+Winthrop;44.543;-94.366;14
+#US;Mississippi
+Wiggins;30.858;-89.135;46
+Winona;33.482;-89.728;44
+#US;Missouri
+Willard;37.305;-93.429;55
+Windsor;38.532;-93.522;28
+Willow Springs;36.992;-91.970;22
+Winchester;38.590;-90.528;15
+Winfield;38.997;-90.738;14
+Winona;37.010;-91.323;13
+Lake Winnebago;38.831;-94.359;11
+#US;Montana
+Wibaux;46.985;-104.188;7
+Winnett;47.003;-108.352;2
+#US;Nebraska
+Wilber;40.481;-96.961;19
+Wisner;41.987;-96.914;12
+Winnebago;42.236;-96.473;8
+De Witt;40.394;-96.923;5
+#US;Nevada
+Winnemucca;40.973;-117.736;79
+#US;New Hampshire
+Windham;42.801;-71.304;131
+Winchester;42.773;-72.383;17
+Wilmot;43.452;-71.914;12
+Wilton;42.843;-71.735;12
+#US;New Jersey
+Wildwood;38.992;-74.815;51
+North Wildwood;39.001;-74.799;39
+Wildwood Crest;38.975;-74.834;32
+Winfield;40.643;-74.285;15
+West Wildwood;39.002;-74.824;6
+#US;New York
+Williamsburg;40.714;-73.953;330
+New Windsor;41.477;-74.024;89
+Williston Park;40.756;-73.645;73
+Williamsville;42.964;-78.738;53
+Willowbrook;40.603;-74.138;29
+East Williston;40.758;-73.635;26
+Williamson;43.224;-77.186;25
+Wilson;43.310;-78.826;12
+Wilmington;44.388;-73.815;9
+Windsor;42.076;-75.640;9
+West Winfield;42.885;-75.193;9
+Willsboro;44.357;-73.392;8
+Winthrop;44.795;-74.787;5
+#US;North Carolina
+Winterville;35.529;-77.401;95
+Williamston;35.855;-77.056;55
+North Wilkesboro;36.158;-81.148;42
+Wingate;34.984;-80.449;39
+Windsor;35.998;-76.946;38
+Wilkesboro;36.146;-81.161;35
+Wilsons Mills;35.584;-78.356;23
+Windsor;35.553;-77.361;22
+Winton;36.396;-76.932;7
+Winfall;36.219;-76.464;6
+#US;North Dakota
+Wishek;46.257;-99.557;10
+Wilton;47.159;-100.783;7
+#US;Ohio
+Willowick;41.633;-81.469;140
+Wickliffe;41.605;-81.453;125
+Wilmington;39.445;-83.829;124
+Willoughby Hills;41.598;-81.418;94
+Canal Winchester;39.843;-82.805;78
+Withamsville;39.062;-84.288;70
+Willard;41.053;-82.726;61
+Wintersville;40.375;-80.704;38
+Williamsburg;39.054;-84.053;25
+Wilberforce;39.716;-83.878;23
+Windham;41.235;-81.049;22
+Williamsport;39.586;-83.120;11
+Winchester;38.942;-83.651;10
+Williamsdale;39.441;-84.530;6
+#US;Oklahoma
+Wilburton;34.919;-95.309;27
+Wilson;34.162;-97.426;17
+Wilson;35.508;-96.035;16
+Wister;34.967;-94.725;11
+Winchester;35.786;-95.992;5
+#US;Oregon
+Winston;43.122;-123.413;54
+Willamina;45.079;-123.486;21
+Williams;42.219;-123.274;11
+Wimer;42.539;-123.149;7
+#US;Pennsylvania
+Wissinoming;40.022;-75.063;214
+Wilson;40.684;-75.242;78
+Willow Street;39.979;-76.276;76
+Wilson;40.310;-79.891;76
+South Williamsport;41.232;-76.999;63
+Glen Willow;40.035;-75.226;50
+Wister;40.035;-75.158;43
+Windber;40.240;-78.835;40
+Wind Gap;40.848;-75.292;27
+New Wilmington;41.122;-80.333;22
+Wilmerding;40.391;-79.810;22
+Winchester Park;40.055;-75.030;19
+Wickerham Manor-Fisher;40.177;-79.907;17
+Windsor;39.916;-76.584;15
+Williamstown;40.580;-76.618;14
+Williamsburg;40.462;-78.200;12
+Wiconisco;40.573;-76.691;9
+Winfield;40.909;-76.855;9
+Lake Winola;41.507;-75.853;7
+Winterstown;39.835;-76.618;6
+#US;South Carolina
+Williamston;34.618;-82.478;41
+Winnsboro;34.381;-81.086;34
+Williston;33.403;-81.420;30
+Wilkinson Heights;33.490;-80.832;25
+Winnsboro Mills;34.362;-81.085;19
+#US;South Dakota
+Winner;43.377;-99.859;28
+Wilmot;45.409;-96.858;5
+#US;Tennessee
+Winchester;35.186;-86.112;85
+Wildwood Lake;35.092;-84.854;31
+Hickory Withe;35.244;-89.589;30
+Wildwood;35.804;-83.871;11
+Winfield;36.556;-84.452;10
+#US;Texas
+Willis;30.425;-95.480;63
+Windcrest;29.516;-98.380;58
+Willow Park;32.763;-97.651;49
+Wilmer;32.589;-96.685;39
+Wills Point;32.709;-96.008;35
+Winnsboro;32.957;-95.290;33
+Winnie;29.820;-94.384;33
+Wimberley;29.997;-98.099;27
+Winters;31.957;-99.962;26
+Wild Peach Village;29.084;-95.634;25
+Old River-Winfree;29.868;-94.833;13
+Wildwood;30.524;-94.442;12
+Wink;31.751;-103.160;11
+Windemere;30.459;-97.661;10
+Winona;32.490;-95.167;6
+Wickett;31.570;-103.001;5
+Winfield;33.167;-95.112;5
+#US;Utah
+Willard;41.409;-112.036;18
+South Willard;41.363;-112.036;16
+#US;Vermont
+Williston;44.438;-73.068;83
+Winooski;44.491;-73.186;72
+Windsor;43.480;-72.385;21
+Wilder;43.673;-72.309;17
+Williamstown;44.122;-72.541;12
+#US;Virginia
+Wise;36.976;-82.576;31
+Windsor;36.808;-76.744;27
+King William;37.687;-77.014;3
+Isle of Wight;36.908;-76.708;0
+#US;Washington
+Wilburton;47.603;-122.181;38
+Wilderness Rim;47.447;-121.769;15
+Winlock;46.491;-122.938;13
+Wilbur;47.759;-118.706;8
+#US;West Virginia
+Williamson;37.674;-82.277;30
+Williamstown;39.401;-81.448;30
+Winfield;38.533;-81.893;24
+Wiley Ford;39.615;-78.775;10
+#US;Wisconsin
+Wind Lake;42.829;-88.159;53
+Lake Wisconsin;43.374;-89.576;42
+Windsor;43.218;-89.342;36
+Lake Wissota;44.926;-91.301;27
+Wisconsin Dells;43.627;-89.771;27
+Williams Bay;42.578;-88.541;26
+Winneconne;44.111;-88.713;24
+Wind Point;42.784;-87.766;17
+Wittenberg;44.827;-89.170;10
+Wild Rose;44.179;-89.249;7
+Winchester;44.199;-88.665;7
+Wilton;43.814;-90.528;5
+#US;Wyoming
+Moose Wilson Road;43.525;-110.845;18
+Wilson;43.501;-110.875;15
+#ZA;Eastern Cape
+Willowmore;-33.293;23.490;92
+Willowvale;-32.266;28.507;30
+#ZA;KwaZulu-Natal
+Winterton;-28.812;29.541;72
+#ZA;North West
+Witpoort;-27.172;26.127;21
+#ZA;Northern Cape
+Williston;-31.340;20.915;34
+#ZA;Western Cape
+Wilderness;-33.994;22.576;74
+Wittedrif;-34.004;23.332;22
+Wiesiesdraai;-33.895;19.075;21
+
+wieden;Vienna;AT
+wien;Vienna;AT
+witebsk;Viciebsk;BY
+wizebsk;Viciebsk;BY
+wi tebskh;Viciebsk;BY
+wiktoriye;Victoria;CA
+wiktxreiy;Victoria;CA
+winjeo;Windsor;CA
+win ni phek;Winnipeg;CA
+winipeg;Winnipeg;CA
+wilayah bandundu;Bandundu Province;CD
+winpu si;Yunfu;CN
+wincheong si;Yuncheng;CN
+wilin si;Yulin;CN
+wihae;Weihai;CN
+wiasban;Wiesbaden;DE
+wisibada;Wiesbaden;DE
+wissbade;Wiesbaden;DE
+wi sba dein;Wiesbaden;DE
+wisibadeni;Wiesbaden;DE
+wilaya de batna;Batna;DZ
+wisaw;Bissau;GW
+wisakha pat tnam;Visakhapatnam;IN
+widzajawada;Vijayawada;IN
+winam;Kisumu;KE
+wi dschu;Sinŭiju;KP
+wi ju;Sinŭiju;KP
+wiang chan;Vientiane;LA
+wiangcan;Vientiane;LA
+wien tsjan;Vientiane;LA
+wientian;Vientiane;LA
+wilna;Vilnius;LT
+wilnius;Vilnius;LT
+wilno;Vilnius;LT
+wilnus;Vilnius;LT
+wi lni xus;Vilnius;LT
+wilayah persekutuan kuala lumpur;Kuala Lumpur;MY
+windhuk;Windhoek;NA
+windoek;Windhoek;NA
+win dhuk;Windhoek;NA
+witeuleheuteu;Utrecht;NL
+winnica;Vinnytsya;UA
+winnyzja;Vinnytsya;UA
+wi chi thx;Wichita;US
+wichito;Wichita;US
+winnetonka;Kansas City;US
+winnwood;Kansas City;US
+winston;Winston-Salem;US
+winseuteonseilleom;Winston-Salem;US
+windy city;Chicago;US
+winnipesaukee;Milwaukee;US
+willmore city;Long Beach;US
+witbank;Emalahleni;ZA

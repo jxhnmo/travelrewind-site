@@ -1,0 +1,56 @@
+#AU;New South Wales
+Uki;-28.414;153.337;7
+#ID;Central Java
+Ukir;-6.804;111.512;0
+#IN;Gujarat
+Ukal;21.237;73.578;75
+#IN;Haryana
+Uklāna;29.511;75.878;132
+#IN;Madhya Pradesh
+Ukwā;21.971;80.466;74
+#IN;Uttarakhand
+Ukhimath;30.516;79.092;23
+#JP;Fukuoka
+Ukiha;33.356;130.750;280
+#JP;Kagoshima
+Uken;28.300;129.233;18
+#JP;Tokyo
+Ukima;35.791;139.698;240
+#MX;Campeche
+Ukum;19.242;-89.335;20
+#MX;Chiapas
+Ukumtic;16.791;-92.731;8
+#NG;Anambra
+Ukpor;5.942;6.929;0
+Ukpo;6.214;6.967;0
+#NG;Niger State
+Ukata;10.831;5.825;62
+#RU;Irkutsk Oblast
+Uk;55.079;98.859;23
+#RU;Krasnodar Krai
+Yeyskoye Ukrepleniye;46.707;38.613;20
+#RU;Ryazan Oblast
+Ukholovo;53.792;40.487;56
+#UA;Crimea
+Ukromnoye;45.043;34.003;46
+Ukrainka;44.886;34.141;25
+#UA;Dnipropetrovsk
+Ukrainske;48.500;36.570;0
+#UA;Donetsk
+Ukrayinsk;48.098;37.365;107
+Ukaly;47.996;37.086;9
+#UA;Kyiv Oblast
+Ukrayinka;50.143;30.746;136
+#UA;Mykolaiv
+Ukrayinka;46.826;32.142;12
+Ukrayinka;46.732;31.187;7
+#US;California
+Ukiah;39.150;-123.208;159
+#US;Illinois
+Ukrainian Village;41.899;-87.685;150
+
+ukhu;Wuhu;CN
+ukhan;Wuhan;CN
+ukhaj;Wuhai;CN
+ukreir;Ashdod;IL
+ukhtiubinskii;Aktobe;KZ

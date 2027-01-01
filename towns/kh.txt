@@ -1,0 +1,1444 @@
+#AE;Dubai
+Al Khawaneej 1;25.249;55.485;122
+Al Khabaisi;25.266;55.334;67
+#AF;Badakhshan
+Khandūd;36.951;72.318;55
+Deh Khwāhān;37.890;70.219;0
+#AF;Baghlan
+Khinjān;35.589;68.901;0
+#AF;Bamyan
+Khudāydād Khēl;35.178;67.688;0
+#AF;Daykundi
+Khadīr;33.922;65.934;0
+#AF;Jowzjan
+Khwājah Dū Kōh;36.829;65.624;0
+Khānaqāh;36.863;66.167;0
+Khamyāb;37.528;65.758;0
+#AF;Kandahar
+Khūgyāṉī;31.563;66.581;0
+#AF;Kapisa
+Ḩājī Khēl;35.109;69.433;0
+#AF;Khowst
+Khulbisāt;33.495;70.006;0
+#AF;Logar
+Khōshī;33.999;69.216;0
+#AF;Nangarhar
+Māmā Khēl;34.245;69.997;0
+#AF;Paktia
+Maīdān Khūlah;33.649;69.781;0
+‘Alī Khēl;33.943;69.719;0
+Salām Khēl;33.671;69.330;0
+#AF;Paktika
+Yaḩyá Khēl;32.937;68.646;0
+Mutā Khān;33.240;68.866;0
+Khōshāmand;32.686;68.238;0
+Jānī Khēl;32.763;68.397;0
+‘Alāqahdārī Yōsuf Khēl;33.052;68.650;0
+Khayr Kōṯ;32.854;68.450;0
+#AF;Panjshir
+Khinj;35.429;69.735;0
+#AF;Parwan
+Ibrāhīm Khān;35.054;69.257;0
+#AF;Takhar
+Khwājah Ghār;37.066;69.421;0
+Khānaqāh;36.626;69.537;0
+Ţāqchah Khānah;36.619;69.628;0
+#AF;Zabul
+Khākirān;32.839;67.074;0
+#AM;Ararat
+Nor Kharberd;40.092;44.481;88
+Khachpar;40.125;44.406;23
+#AM;Armavir
+Khoronk;40.136;44.247;30
+Khanjyan;40.187;43.977;19
+#AM;Gegharkunik
+Khachaghbyur;40.168;45.693;12
+#AM;Lori
+Nor Khachakap;40.838;44.357;6
+#AM;Syunik
+Khndzoresk;39.513;46.431;19
+Khot;39.444;46.337;9
+Khnatsakh;39.606;46.392;7
+#AM;Tavush
+Khashtarak;40.937;45.182;18
+#AM;Vayots Dzor
+Khachik;39.622;45.208;10
+Khndzorut;39.553;45.405;5
+#AZ;Baki
+Khojasan;40.413;49.769;51
+#AZ;Khojaly
+Khojaly;39.914;46.792;58
+#AZ;Khojavend
+Khojavend;39.795;47.112;37
+#AZ;Xankǝndi
+Khankendi;39.818;46.753;21
+#AZ;Xızı
+Khizi;40.908;49.075;16
+#BD;Dhaka Division
+Khanbaniara;23.782;90.184;50
+Khudādia;24.099;90.568;41
+Khalitākhāli;23.831;90.256;6
+#BD;Khulna Division
+Khojārhāt;23.228;89.197;21
+#BW;
+Khuis;-26.654;21.840;8
+#BW;Kweneng
+Khudumelapye;-23.883;24.750;20
+#BW;Ngwaketsi
+Khakhea;-24.690;23.494;21
+#BY;Homyel’ Voblasc’
+Khoyniki;51.908;29.983;130
+Khal’ch;52.564;31.136;12
+#BY;Minsk
+Kholopenichi;54.517;28.956;14
+Khatsyezhyna;53.909;27.307;11
+#BY;Mogilev
+Khodosy;53.927;31.479;20
+Khotimsk;53.408;32.579;0
+#DJ;Obock
+Khôr Angar;12.387;43.335;35
+#GE;Abkhazia
+Kheivani;43.384;40.044;31
+Kholodnaia-Rech’ka;43.359;40.152;16
+#GE;Adjara
+Khulo;41.645;42.315;9
+Kharaula;41.632;42.110;6
+Khelvachauri;41.585;41.673;0
+#GE;Imereti
+Khoni;42.325;42.422;77
+Kharagauli;42.021;43.198;17
+#GE;Samegrelo and Zemo Svaneti
+Khobi;42.317;41.900;30
+#GE;Samtskhe-Javakheti
+Khertvisi;41.478;43.286;10
+#GE;Shida Kartli
+Khet’agurovi;42.208;43.893;8
+#GR;Attica
+Khalkoútsion;38.333;23.732;21
+#GR;Crete
+Limín Khersonísou;35.323;25.393;30
+Khersónisos;35.308;25.372;9
+#GR;Peloponnese
+Khiliomódhi;37.810;22.870;15
+#GR;West Greece
+Megáli Khóra;38.646;21.373;14
+#ID;Riau
+Khairiahmandah;0.021;103.498;0
+#IL;Northern District
+Al Khushnīyah;32.999;35.811;0
+#IL;Southern District
+Khirbat Abu Tulūl;31.142;34.914;20
+#IN;Andhra Pradesh
+Tada Khandrika;13.589;80.034;61
+#IN;Arunachal Pradesh
+Khonsa;27.017;95.567;102
+#IN;Assam
+Khaira Bari;26.511;90.969;102
+Kharijapikon;26.033;90.667;56
+#IN;Bihar
+Majhauli Khetal;26.110;85.366;68
+#IN;Chandigarh
+Khuda Alisher;30.775;76.812;68
+#IN;Chhattisgarh
+Kharod;21.744;82.579;102
+Kharora;21.401;81.928;92
+Than-Khamharia;21.800;81.338;84
+Khamharia;20.976;82.251;70
+#IN;Delhi
+Tīkri Khurd;28.835;77.120;138
+Chilla Saroda Khadar;28.588;77.304;117
+Raj Pur Khurd;28.494;77.191;112
+Pūth Khurd;28.770;77.049;107
+Khera Khurd;28.776;77.100;98
+Khera Kalān;28.774;77.117;83
+Khaira;28.594;76.970;72
+Khan Pur Dhani;28.710;77.283;70
+#IN;Gujarat
+Kharaghoda;23.187;71.727;119
+Kharach;21.454;72.916;54
+Khanpur;23.284;73.682;0
+#IN;Haryana
+Kanīna Khās;28.331;76.311;130
+Satrod Khas;29.131;75.792;109
+Kheri Sāmpla;28.778;76.776;109
+Āsan Khurd;29.404;76.873;69
+Khori Kalān;28.215;76.881;60
+Sātraud Khurd;29.131;75.788;56
+#IN;Himachal Pradesh
+Chuāri Khās;32.431;76.014;38
+#IN;Jammu and Kashmir
+Khreuh;34.019;74.999;99
+Khore;32.823;74.511;69
+Khaur;32.603;74.809;67
+Ashmuji Khalsa;33.671;75.073;56
+Khonmoh;34.058;74.950;27
+Khān Sāhib;33.933;74.657;26
+#IN;Jharkhand
+Kharsāwān;22.791;85.831;72
+Akdoni Khurd;24.158;86.280;63
+Kharkhari;23.778;86.239;57
+#IN;Karnataka
+Kangarāli-khurd;15.895;74.499;82
+#IN;Madhya Pradesh
+Khargāpur;24.823;79.144;148
+Khujner;23.786;76.618;108
+Khanr;24.181;81.286;107
+Khamaria;23.213;80.031;98
+Tonk Khurd;23.098;76.216;80
+Khairī;22.598;80.392;64
+Khor;24.592;74.815;57
+Khawāsa;21.705;79.438;32
+Khata Khedi;23.872;77.290;8
+#IN;Maharashtra
+Kharghar;19.050;73.070;806
+Khadkale;18.761;73.558;134
+Kherdi;17.519;73.557;124
+Khadki Buzurg;20.668;77.022;121
+Khed;18.338;73.847;74
+Khapar;21.533;73.931;72
+Khamārī;21.427;80.234;68
+Khāndbāra;21.306;74.044;65
+Khardi;19.588;73.382;56
+Kharbav;19.297;72.996;52
+Anjani Khurd;20.067;76.479;30
+Kharpāda;18.836;73.094;17
+Ajani Khurd;18.620;76.941;12
+Ajani Khurd;20.573;77.139;5
+#IN;Manipur
+Kakching Khunou;24.405;93.900;114
+#IN;Meghalaya
+Khliehriat;25.358;92.366;0
+#IN;Mizoram
+Khawzawl;23.518;93.189;110
+Khawhai;23.378;93.128;25
+#IN;Odisha
+Khallikot;19.609;85.086;130
+Khandpara;20.264;85.177;90
+Khaliapāli;21.364;83.616;69
+Khatiguda;19.238;82.788;64
+#IN;Punjab
+Pakhi Khanauri;29.843;76.114;141
+Khem Karan;31.144;74.559;134
+Kot Īsa Khān;30.947;75.138;128
+Khamānon Kalān;30.817;76.355;101
+Sarai Khas;31.409;75.511;70
+Khambra on Nakodar Road;31.274;75.557;55
+Khotran;31.201;75.801;50
+Khilchiān;31.552;75.172;46
+Rūrka Khurd;31.121;75.795;32
+Khurampur;31.051;75.471;28
+Bajuha Khurd;31.197;75.576;21
+Pandori Khās;31.100;75.443;20
+Paddi Khālsa;31.172;75.786;14
+Sunār Khurd;31.157;75.703;10
+Sangha Khālsa;31.096;75.547;7
+Khela;31.039;75.691;6
+Ladhar Khurd;31.146;75.900;6
+#IN;Rajasthan
+Khānpur;24.732;76.396;149
+Khairābād;24.660;75.931;120
+Mahu Khurd;26.469;76.733;110
+Kherwāra;23.986;73.595;76
+Kherlīganj;24.881;76.668;70
+4 Arm (Kharwali);28.749;73.067;21
+#IN;Uttar Pradesh
+Khānpur;28.534;78.065;147
+Kharela;25.543;79.812;138
+Khāga;25.772;81.104;133
+Khailār;25.341;78.531;133
+Kharkhauda;28.836;77.742;132
+Khudāganj;28.146;79.715;126
+Khargupur;27.376;81.988;96
+Musāfir-Khāna;26.378;81.796;81
+Bīghāpur Khurd;26.347;80.657;64
+Air Khās;25.932;79.515;38
+Khorājpur;28.819;77.437;12
+#IN;West Bengal
+Kharar;22.722;87.678;120
+#IQ;Basra
+Abī al Khaşīb;30.446;47.978;0
+#IQ;Diyala
+Al Khāliş;33.851;44.520;0
+#IQ;Duhok
+Ibrāhīm al Khalīl;37.140;42.570;0
+#IQ;Nineveh
+Khaznah Tabah;36.363;43.358;141
+#IR;Alborz Province
+Khūr;36.015;50.706;44
+#IR;Ardabil Province
+Khūjīn;37.595;48.553;26
+#IR;Bushehr
+Khārk;29.261;50.331;82
+Māl-e Khalīfeh;29.598;50.497;25
+Bū ol Kheyr;28.531;51.096;23
+Khowsh Āb;29.227;51.120;9
+#IR;Chaharmahal and Bakhtiari
+Māl Khalīfeh;31.291;51.260;40
+Kharājī;32.093;50.831;29
+Khowy;32.343;50.665;28
+Cham Khalīfeh;32.505;50.878;10
+#IR;East Azerbaijan
+Khosrowshahr;37.950;46.053;220
+Ānā Khātūn;38.153;46.257;83
+Khūsheh Mehr-e Khūjeh Mīr;37.310;46.140;35
+Kheẕerlū;37.431;45.959;35
+Dīzaj Khalīl;38.152;45.727;31
+Ţāleb Khān;37.393;46.206;28
+Khāneh-ye Barq-e Mojarlū;37.305;46.021;24
+Khān Amīr;37.779;45.992;24
+Sefīdeh Khān;37.831;46.402;19
+Khomārlū;39.159;47.033;19
+Qareh Kheẕer;37.026;46.164;18
+Charzeh Khūn;37.808;46.849;17
+Khāşābād;37.907;45.937;14
+Tāzeh Kand-e Khūsheh Mehr;37.294;46.098;14
+Khāneqāh;37.625;45.822;11
+Khānīān;37.481;45.927;10
+Khormā Zard;37.418;46.164;9
+Qal‘eh Khāleşeh;37.336;46.188;8
+Khāneqāh;37.323;46.198;7
+Tāzeh Kand-e Khān Kandī;37.159;46.072;5
+#IR;Fars
+Khasht;27.235;53.435;96
+Khūr;27.646;54.344;73
+Khūmeh Zār;30.009;51.578;62
+Īzad Khvāst;31.520;52.128;59
+Khāneh Zenyān;29.672;52.148;40
+Khūzī;27.448;52.973;32
+Khānīman;30.349;52.243;30
+Khosūyeh;28.543;54.388;29
+Khonjesht;30.653;52.671;25
+Khosrow Shīrīn;30.900;52.005;20
+Kheyrābād;29.666;52.181;16
+Khalaf Ţāḩūneh;30.005;52.951;13
+Khātūnak;29.532;52.518;9
+#IR;Gilan Province
+Khalīlābād;36.809;49.415;105
+Khoshk Bījār;37.374;49.758;72
+Khvāchekīn;37.378;49.650;12
+Khoshk Esţalkh;37.437;49.836;11
+Khesht-e Masjed;37.316;49.749;9
+Khosrow Maḩalleh;38.313;48.845;8
+Khvājeh Karī;37.814;48.929;7
+Khvājeh Karī Maḩalleh;37.881;48.919;7
+Khāneh Sarā;37.005;50.465;5
+#IR;Golestan
+Khān Bebīn;37.012;54.988;109
+Khājeh Nafas;36.994;54.095;51
+Now Deh-e Khāndūz;37.076;55.263;30
+Yolmeh Khandān;37.020;54.499;13
+Khīvalī;37.072;54.706;12
+#IR;Hamadan Province
+Bād Khowreh;34.743;48.080;20
+Khākrīz;34.782;48.084;13
+Sefīd Khānī;34.070;48.508;7
+Chāsht Khowreh;34.465;48.267;7
+#IR;Hormozgan
+Kharājī;27.403;57.237;47
+Ḩājjī Khādemī;27.231;57.045;30
+Khomeynī Shahr;26.620;58.033;8
+#IR;Isfahan
+Khūr;33.775;55.083;68
+Khāledābād;33.701;51.988;30
+Khātūnābād;32.661;51.789;20
+Kharmanān;32.783;50.993;17
+Khūndāb;33.131;50.898;17
+Kham Pīch;33.302;50.445;14
+Khozāq;34.031;51.315;13
+Khafr;30.999;51.483;10
+#IR;Kerman
+Khātūnābād;30.008;55.421;55
+Kharmandeh;29.569;56.697;8
+#IR;Khuzestan
+Khovīs;32.029;48.274;35
+‘Abdol Khān-e Pā'īn;31.874;48.342;31
+Shahrak-e Kheybar;32.152;48.530;23
+Khalaf-e Mosallam;32.117;48.242;20
+Khobeyneh-ye Soflá;31.176;48.515;5
+Qal‘eh-ye Khvājeh;32.206;49.445;0
+#IR;Kohgiluyeh and Boyer-Ahmad
+Tall Khosrow;30.607;51.585;45
+Jān Khānī;30.927;50.273;9
+#IR;Kurdistan Province
+Khāmesān;34.983;47.098;14
+Khāndān Qolī;35.695;47.421;9
+#IR;Lorestan Province
+Chāh Kheyr;33.542;47.075;5
+#IR;Markazi
+Khondāb;34.393;49.184;78
+Khoshkrūd;35.399;50.334;52
+Gāv Khāneh;34.146;49.724;33
+Khenejīn;34.756;49.532;32
+Kheyrābād;34.140;50.010;23
+Khāneqāh-e ‘Olyā;34.254;49.350;10
+Khūgān;33.805;50.157;8
+#IR;Māzandarān
+Khorramābād;36.783;50.872;115
+Khalīl Shahr;36.702;53.642;110
+Khūsh Rūdpey;36.370;52.565;57
+Jām Khāneh;36.589;53.256;52
+Khoshk-e Sarā;36.632;51.457;42
+Khesht Sar;36.613;52.198;27
+Kūhī Kheyl;36.689;52.913;22
+Kheyr Rūd Kenār;36.613;51.560;20
+Nafar Kheyl;36.467;52.450;6
+#IR;North Khorasan
+Khān Laq;37.427;57.939;65
+Khartūt;37.923;56.660;7
+#IR;Qazvin Province
+Khoramdasht;35.927;49.515;66
+Ḩeşār Kharvān;36.208;50.221;39
+Khūnān;35.790;50.089;24
+#IR;Qom Province
+Khowrābād;34.511;50.958;19
+#IR;Razavi Khorasan
+Khalīlābād;35.254;58.286;128
+Kholqābād;36.393;59.635;29
+Khorramābād;36.652;57.564;15
+Kharābeh Amīn;36.505;59.352;14
+Khalīlābād;34.791;59.851;11
+Khvosh Havā;36.507;59.623;7
+Shotor Khosb;35.267;59.289;5
+#IR;Semnan
+Ḩaq ol Khvājeh;37.149;55.990;7
+#IR;Sistan and Baluchestan
+Dūst Moḩammad Khān;31.145;61.792;66
+#IR;South Khorasan Province
+Khūsf;32.781;58.890;57
+Khānkūk;34.031;58.110;11
+#IR;Tehran
+Khāvar Shahr;35.556;51.559;132
+Khūrīn;35.403;51.639;72
+Shotor Khār;35.461;51.114;54
+Qal‘eh Now Khāleseh;35.513;51.515;54
+Khalāzīr;35.608;51.362;24
+Deh Kheyr;35.532;51.466;22
+Khosrowābād;35.751;51.700;11
+Khāveh;35.207;51.728;10
+Maḩalleh-ye Kheyrābād;35.554;51.408;5
+#IR;West Azerbaijan
+Khūy;38.550;44.952;1988
+Zāvīyeh-e Ḩasan Khān;38.562;44.878;13
+Yārījān-e Khāleşeh;37.043;46.004;9
+Khazīneh Anbār-e Jadīd;37.120;46.036;9
+Khalvat;36.846;46.375;6
+Khāk Mardān;38.394;45.078;6
+Khāndīzaj;38.437;44.849;6
+Āq Kand-e Qareh Kheẕer;37.040;46.145;6
+Dīzaj-e Jamshīd Khān;38.648;44.950;4
+#IR;Yazd Province
+Khavīrak;31.800;54.508;10
+#IR;Zanjan
+Khondāb;36.264;48.493;16
+#JO;Amman
+Ḩayy Khildā;31.992;35.840;2510
+#JO;Irbid
+Kharjā;32.660;35.888;55
+#JO;Karak
+Al Khinzīrah;31.051;35.606;52
+#JO;Mafraq
+Al Khālidīyah;32.179;36.303;0
+#KE;Kakamega County
+Khayega;0.209;34.771;39
+#KG;Batken
+Khalmion;40.212;71.633;63
+#KH;Battambang
+Khnach Romeas;13.264;102.950;105
+#KH;Kampong Cham
+Phumĭ Khchau;11.916;105.137;87
+Khŭm Ângkôr Ban;11.956;105.208;77
+#KH;Kampong Thom
+Damrei Choan Khla;12.693;104.899;70
+Phumĭ Arâng Khnay;12.957;105.489;6
+#KH;Kampot
+Andoung Khmaer;10.607;104.174;105
+Banteay Meas Khang Kaeut;10.625;104.654;68
+Voat Angk Khang Tboung;10.721;104.530;54
+Voat Angk Khang Cheung;10.743;104.518;53
+Sdach Kong Khang Cheung;10.606;104.553;52
+Sdach Kong Khang Lech;10.630;104.536;46
+Trapeang Sala Khang Lech;10.717;104.600;43
+Tuk Meas Khang Kaeut;10.665;104.609;43
+Trapeang Sala Khang Kaeut;10.704;104.620;41
+Chrak Khley;10.685;104.526;12
+#KH;Kandal
+Khpob Ateav;11.063;105.190;54
+Ta Khmau;11.446;104.946;0
+#KH;Koh Kong
+Preaek Khsach;11.251;103.069;9
+Bak Khlang;11.569;102.955;0
+#KH;Kratie
+Khsach Andaet;12.252;105.867;33
+#KH;Prey Veng
+Preaek Khsay Kha;11.262;105.286;97
+Khŭm Ânsaông;11.129;105.544;76
+#KH;Ratanakiri
+Lung Khung;13.672;107.146;10
+#KH;Siem Reap
+Damnak Khchas;13.496;103.410;64
+#KH;Tboung Khmum
+Roka Khnaor;12.246;105.761;88
+#KZ;Zhambyl
+Khantau;44.226;73.794;14
+#KZ;Zhetysu Region
+Khorgos;44.223;80.385;11
+#LA;Bolikhamsai
+Muang Khamkeut;18.226;104.731;0
+#LA;Champasak Province
+Muang Không;14.118;105.855;150
+#LA;Phôngsali
+Khoa;21.078;102.506;0
+#LA;Xaisomboun
+Ban Khonxana;18.927;103.701;6
+#LA;Xiangkhoang
+Ban Khangviang;19.586;103.301;16
+#LS;
+Tsa Kholo;-29.669;27.152;27
+#LY;Al Marqab
+Al Khaḑrā’;32.444;13.767;95
+#MA;Marrakesh-Safi
+Ait Khallouf;31.262;-9.273;21
+#MA;Rabat-Salé-Kénitra
+Khenichet-sur Ouerrha;34.440;-5.679;112
+Souq Khmis Aït Yadine;33.972;-6.017;79
+#MA;Tanger-Tetouan-Al Hoceima
+Khemis Sahel;35.253;-6.080;68
+#MM;Sagaing Region
+Kha Maung;25.991;95.508;7
+#MM;Yangon
+Nwe Khway;17.023;96.146;142
+Kyan Khin Su;16.895;96.142;100
+Khat Hti Ya Ywar Thit;16.885;95.846;46
+Pi La Khat;16.462;96.265;41
+Tha Khut Pin;16.606;96.229;34
+Than Pu Yar Khon;16.941;95.956;30
+Kha Naung Ywar Ma;16.703;96.183;30
+Kha Lauk Chaik;16.841;96.063;30
+Ta Man Gyi Ta Khun Taing;16.805;96.024;29
+Let Khaik;16.522;96.070;27
+Kha Laung Ywa Ma;16.602;95.905;26
+Kya Khat Kone Gyi;16.390;96.177;23
+Min Ga Lun Kya Khat Kone Lay;16.359;96.125;22
+Sa Khan Gyi;17.123;96.220;21
+Kha Yan Wa;16.840;96.002;18
+Pi La Khat;16.642;96.378;14
+Kha Yaik Kha Ni;16.537;96.201;13
+Kha Yan Gyi;16.825;96.004;12
+Let Khoke Kone;16.339;96.162;8
+Kha Naung Upper;16.697;96.173;8
+Kha Naung;16.707;96.189;6
+#MN;Bayan-Ölgii Province
+Ulaan Khat;47.983;89.842;0
+#MN;Övörhangay
+Kharkhorin;47.192;102.813;148
+Khujirt;46.897;102.769;0
+#NA;Kunene Region
+Khorixas;-20.377;14.962;120
+#NG;Borno State
+Khaddamari;11.926;13.231;0
+#NP;Gandaki Pradesh
+Khudi;28.282;84.359;0
+#NP;Karnali Pradesh
+Khārpū;30.047;82.157;7
+#NZ;Wellington Region
+Khandallah;-41.245;174.794;86
+#PK;Azad Kashmir
+Khuiratta;33.357;74.028;82
+#PK;Balochistan
+Khadan Khak;30.752;67.711;66
+Musa Khel Bazar;30.859;69.822;0
+#PK;Gilgit-Baltistan
+Khaplu;35.162;76.334;0
+#PK;Khyber Pakhtunkhwa
+Abdul Khel;32.400;70.913;120
+Hasan Khel Shahdev;32.896;70.617;100
+Khar;34.736;71.527;100
+Datta Khel;32.908;69.745;10
+#PK;Punjab
+Jandiala Sher Khan;31.821;73.918;110
+Bakhri Ahmad Khan;30.736;70.838;20
+Khandowa;32.743;72.735;12
+Khanewal;30.302;71.932;0
+#PK;Sindh
+Miro Khan;27.760;68.092;106
+Khadro;26.147;68.718;100
+Darya Khan Marri;26.678;68.287;90
+Rajo Khanani;24.984;68.854;77
+Tando Mitha Khan;25.996;69.203;27
+Goth Lashkar Khan Lashari;27.317;67.709;18
+Abdullah Khaskheli;25.281;69.325;10
+#PS;Gaza Strip
+Khuzā‘ah;31.307;34.361;90
+#PS;West Bank
+Al Khaḑir;31.694;35.167;90
+Khārās;31.615;35.042;69
+Kharbathā al Mişbāḩ;31.885;35.072;51
+Khirbat Abū Falāḩ;32.017;35.301;40
+Khursā;31.482;35.017;34
+Kharbathā Banī Ḩārith;31.945;35.072;28
+Khallat ad Dār;31.497;35.114;22
+Khallat an Nu‘mān;31.717;35.242;14
+Khallat Ḩamāmah;31.722;35.192;14
+Khallat al Mayyah;31.442;35.143;14
+Khallat Şāliḩ;31.420;35.115;11
+Khashm ad Daraj;31.416;35.239;6
+Khallat al Lūzah;31.674;35.203;6
+Umm al Khayr;31.425;35.196;5
+Al Khuljān;32.454;35.144;5
+#QA;Baladiyat ad Dawhah
+Madīnat Khalīfah;25.320;51.478;445
+Ath Thumāmah Khamsūn;25.220;51.553;223
+#RU;Adygeya Republic
+Khanskaya;44.677;39.962;113
+Khatukay;45.191;39.663;45
+Khodz’;44.510;40.714;30
+#RU;Altai Krai
+Khabary;53.627;79.537;59
+#RU;Arkhangelskaya
+Kholmogory;64.228;41.651;44
+Kharitonovo;61.401;47.498;14
+#RU;Bryansk Oblast
+Kamenskiy Khutor;52.142;32.251;6
+Khoromnoye;52.069;32.043;6
+#RU;Buryatiya Republic
+Khorinsk;52.162;109.780;80
+Khonkholoy;51.130;108.227;15
+Kholtoson;50.298;103.310;10
+#RU;Chechnya
+Khankala;43.302;45.756;79
+Khambi-Irze;43.235;45.453;31
+Khima;42.655;45.853;0
+#RU;Dagestan
+Novyy Khushet;42.899;47.560;79
+Khadzhalmakhi;42.420;47.182;61
+Khamamatyurt;43.608;46.501;49
+Khunzakh;42.543;46.706;40
+Khazar;41.997;48.333;37
+Khuchni;41.951;47.949;36
+Khebda;42.445;46.552;27
+Khiv;41.755;47.931;24
+Khindakh;42.401;46.969;12
+Kheleturi;42.614;46.224;7
+Khindakh;42.660;46.573;6
+#RU;Irkutsk Oblast
+Khomutovo;52.466;104.403;49
+Khrebtovaya;56.703;104.249;20
+Khudoyelanskoye;54.704;99.630;20
+Khuzhir;53.194;107.340;11
+#RU;Ivanovo Oblast
+Il’inskoye-Khovanskoye;56.973;39.766;36
+Kholuy;56.577;41.867;10
+#RU;Jewish Autonomous Oblast
+Khingansk;49.129;131.198;21
+#RU;Kaliningrad Oblast
+Khrabrovo;54.897;20.580;21
+#RU;Kaluga Oblast
+Khvastovichi;53.468;35.093;45
+#RU;Karachayevo-Cherkesiya Republic
+Khabez;44.044;41.770;58
+Ikon-Khalk;44.305;41.914;42
+Adyge-Khabl;44.334;41.939;37
+#RU;Karelia
+Kharlu;61.809;30.938;32
+Khelyulya;61.739;30.689;31
+Khiitola;61.239;29.691;7
+#RU;Khabarovsk
+Khor;47.884;134.956;115
+Khurba;50.407;136.883;55
+Khabarovsk Vtoroy;48.438;135.130;26
+#RU;Khanty-Mansia
+Khulimsunt;62.863;61.644;24
+#RU;Kirov Oblast
+Belaya Kholunitsa;58.840;50.839;117
+Chërnaya Kholunitsa;58.851;51.715;15
+Khristoforovo;60.899;47.253;8
+#RU;Krasnoyarsk Krai
+Khatanga;71.980;102.471;32
+#RU;Kursk Oblast
+Khomutovka;51.921;34.562;49
+#RU;Leningradskaya Oblast'
+Khvalovo;59.948;32.737;15
+#RU;Lipetsk Oblast
+Khlevnoye;52.195;39.089;62
+Bol’shoy Khomutets;52.783;39.872;12
+#RU;Magadan Oblast
+Kholodnyy;62.713;147.910;12
+#RU;Moscow
+Khoroshëvo-Mnevniki;55.784;37.471;1590
+#RU;Moscow Oblast
+Khorlovo;55.333;38.814;39
+#RU;Nenets
+Khoreyver;67.422;58.049;7
+#RU;North Ossetia–Alania
+Khumalag;43.240;44.475;39
+#RU;Novgorod Oblast
+Khvoynaya;58.897;34.512;66
+Kholm;59.267;32.850;42
+Kholm;57.149;31.182;40
+#RU;Oryol oblast
+Khomutovo;52.852;37.441;46
+Khotynets;53.129;35.397;42
+#RU;Primorye
+Khorol’;44.427;132.077;112
+#RU;Republic of Tyva
+Kaa-Khem;51.694;94.570;104
+Kyzyl-Khaya;50.050;89.878;40
+Khovu-Aksy;51.133;93.713;37
+Khandagayty;50.733;92.076;31
+Bay-Khaak;51.161;94.464;31
+Toora-Khem;52.469;96.120;22
+Buren-Khem;51.651;95.008;10
+Chaa-Khol’;51.514;92.336;0
+#RU;Sakha
+Khandyga;62.653;135.566;68
+Khatassy;61.906;129.633;37
+Dzhebariki-Khaya;62.211;135.849;21
+Khani;57.038;121.004;9
+Khorintsy;60.663;121.446;6
+Khonuu;66.455;143.223;0
+#RU;Samara Oblast
+Khvorostyanka;52.611;48.960;49
+Khryashchevka;53.812;49.092;32
+#RU;Saratov Oblast
+Khvalynsk;52.491;48.106;134
+Khvatovka;52.352;46.563;23
+#RU;Smolensk Oblast
+Khislavichi;54.187;32.158;45
+Kholm-Zhirkovskiy;55.511;33.487;37
+#RU;Tula Oblast
+Khanino;54.211;36.623;13
+#RU;Tver Oblast
+Krasnyy Kholm;58.062;37.120;61
+#RU;Udmurtiya Republic
+Khokhryaki;56.916;53.322;35
+#RU;Vladimir Oblast
+Gus’-Khrustal’nyy;55.612;40.650;627
+#RU;Vologda Oblast
+Kharovsk;59.964;40.191;111
+Khokhlovo;59.149;37.400;25
+#RU;Voronezh Oblast
+Khokhol’skiy;51.570;38.771;80
+Verkhnyaya Khava;51.842;39.938;79
+Khrenovoye;51.118;40.290;55
+Khokhol;51.569;38.758;42
+#RU;Yamalo-Nenets
+Kharp;66.801;65.808;73
+#RU;Zabaykalskiy (Transbaikal) Kray
+Khilok;51.359;110.462;106
+Kholbon;51.900;116.250;25
+#SA;Medina Region
+Khaybar;25.713;39.280;0
+#SA;Najran Region
+Khubāsh;17.556;44.748;72
+#SO;Sanaag
+Las Khorey;11.159;48.197;69
+#SY;Aleppo
+Khanāşir;35.782;37.499;0
+Al Khafsah;36.231;38.022;0
+#SY;Daraa
+Khirbat Ghazālah;32.734;36.205;0
+#SY;Deir ez-Zor
+Khushām;35.301;40.289;0
+#SY;Homs
+Khirbat Tīn Nūr;34.701;36.557;0
+#SY;Quneitra
+Khān Arnabah;33.184;35.892;0
+#SY;Tartus
+Khirbat al Ma‘azzah;34.805;36.001;0
+Ra’s al Khashūfah;34.827;36.052;0
+#TH;Bangkok
+Khlong Chan;13.781;100.645;769
+Khlong Kum;13.788;100.680;691
+Bang Khae Nuea;13.706;100.389;598
+Khetsamsenok;13.793;100.583;382
+Ban Khlong Bang Phran;13.663;100.388;323
+Bang Khun Si;13.751;100.470;317
+Inner Huai Khwang;13.782;100.584;259
+Bang Yi Khan;13.763;100.490;247
+Khwaeng Bang Plat;13.788;100.495;220
+Ban Khlong Bang Phrom;13.758;100.411;136
+Ban Khlong Chak Phra;13.771;100.447;100
+Bang Khun Non;13.760;100.473;95
+Ban Khlong Sakae;13.731;100.622;22
+Bang Khen;13.877;100.626;0
+#TH;Bueng Kan
+Pak Khat;18.306;103.304;0
+Bueng Khong Long;17.961;104.047;0
+Bung Khla;18.302;103.974;0
+#TH;Buriram
+Khu Mueang;15.272;103.002;0
+Pa Kham;14.438;102.726;0
+Khaen Dong;15.325;103.133;0
+#TH;Chachoengsao
+Bang Khla;13.721;101.207;135
+Khlong Khuean;13.790;101.164;37
+Sanam Chai Khet;13.659;101.439;0
+#TH;Chai Nat
+Noen Kham;14.950;99.939;0
+#TH;Chaiyaphum
+Khon Sawan;15.932;102.281;0
+Khon San;16.613;101.919;0
+Ban Khwao;15.778;101.907;0
+#TH;Chanthaburi
+Khlung;12.455;102.222;133
+Khao Khitchakut;12.805;102.115;0
+#TH;Chiang Mai
+Ban Pa Khaem;19.105;99.058;7
+#TH;Chiang Rai
+Chiang Khong;20.261;100.405;145
+Khun Tan;19.834;100.259;0
+#TH;Kalasin
+Tha Khantho;16.940;103.246;0
+Rong Kham;16.269;103.747;0
+Kham Muang;16.929;103.635;0
+Khong Chai;16.260;103.458;0
+#TH;Kamphaeng Phet
+Khlong Lan;16.203;99.320;0
+Khlong Khlung;16.216;99.719;0
+#TH;Kanchanaburi
+Ban Khao Nang Sang Hua;14.543;99.768;93
+Ban Wang Khun Knachen;14.467;99.083;9
+Lao Khwan;14.595;99.774;0
+#TH;Khon Kaen
+Nong Na Kham;16.804;102.336;0
+Khuean Ubonrat;16.753;102.632;0
+Mancha Khiri;16.130;102.537;0
+Khok Pho Chai;16.084;102.399;0
+#TH;Krabi
+Nuea Khlong;8.071;98.999;122
+Khlong Thom;7.938;99.145;0
+Khao Phanom;8.265;99.051;0
+#TH;Loei
+Pha Khao;17.065;102.030;0
+Chiang Khan;17.894;101.660;0
+#TH;Lopburi
+Khok Samrong;15.066;100.722;0
+Khok Charoen;15.379;100.817;0
+#TH;Mae Hong Son
+Khun Yuam;18.830;97.933;0
+#TH;Mukdahan
+Nikhom Kham Soi;16.372;104.551;0
+Khamcha-i;16.578;104.420;0
+#TH;Nakhon Ratchasima
+Kham Sakae Saeng;15.332;102.173;110
+Khong;15.444;102.329;0
+Kham Thale So;14.961;101.948;0
+Wang Nam Khiao;14.418;101.861;0
+Phra Thong Kham;15.306;101.983;0
+#TH;Nakhon Sawan
+Phayuha Khiri;15.455;100.135;123
+#TH;Nakhon Si Thammarat
+Ban Sai Khao;8.057;100.205;80
+Phrom Khiri;8.523;99.823;0
+Bang Khan;8.027;99.474;0
+#TH;Nan
+Song Khwae;19.360;100.700;0
+#TH;Nong Khai
+Sa Khrai;17.675;102.751;0
+#TH;Pathum Thani
+Sam Khok;14.066;100.523;0
+#TH;Pattani
+Khok Pho;6.731;101.096;0
+#TH;Phang Nga
+Ban Khao Lak;8.615;98.240;17
+Khura Buri;9.194;98.415;0
+#TH;Phatthalung
+Khuan Khanun;7.735;100.009;0
+Khao Chaison;7.461;100.134;0
+#TH;Phayao
+Chiang Kham;19.523;100.300;141
+#TH;Phetchabun
+Khao Kho;16.658;101.022;0
+#TH;Phrae
+Nong Muang Khai;18.265;100.190;0
+#TH;Phuket
+Ban Mai Khao;8.127;98.307;50
+#TH;Prachin Buri
+Mai Khet;14.109;101.327;113
+Dong Khilek;14.084;101.427;96
+Khet Rop Mueang;14.062;101.361;61
+Ban Khok Mai Lai;14.144;101.308;40
+Ban Khlong Yai Tho;14.050;101.383;15
+#TH;Rayong
+Ban Khai;12.783;101.296;0
+Khao Chamao;12.976;101.685;0
+#TH;Roi Et
+Thung Khao Luang;15.994;103.863;0
+Chiang Khwan;16.163;103.754;0
+#TH;Sa Kaeo
+Khlong Hat;13.451;102.299;0
+Khok Sung;13.839;102.622;0
+Khao Chakan;13.653;102.088;0
+#TH;Sakon Nakhon
+Phang Khon;17.391;103.717;0
+Khok Si Suphan;17.045;104.276;0
+Kham Ta Kla;17.852;103.757;0
+#TH;Samut Songkhram
+Bang Khon Thi;13.469;99.940;0
+#TH;Satun
+Khuan Kalong;6.845;100.071;0
+Khuan Don;6.788;100.078;0
+#TH;Si Sa Ket
+Khun Han;14.617;104.425;0
+Khu Khan;14.714;104.198;0
+#TH;Songkhla
+Khuan Niang;7.191;100.354;0
+Khlong Hoi Khong;6.899;100.389;0
+#TH;Sukhothai
+Khiri Mat;16.833;99.800;113
+#TH;Surat Thani
+Tha Khanon;9.030;98.953;73
+Khian Sa;8.843;99.199;0
+#TH;Surin
+Si Khoraphum;14.944;103.797;0
+Khwao Sinarin;15.002;103.592;0
+#TH;Trang
+Yan Ta Khao;7.386;99.667;0
+#TH;Ubon Ratchathani
+Kut Khaopun;15.793;104.998;0
+Khueang Nai;15.390;104.551;0
+Khong Chiam;15.319;105.495;0
+Khemarat;16.043;105.218;0
+Nam Khun;14.584;104.925;0
+#TH;Udon Thani
+Sang Khom;17.826;103.093;0
+#TH;Uthai Thani
+Huai Khot;15.291;99.617;59
+#TH;Uttaradit
+Ban Khok;18.026;101.068;0
+Thong Saen Khan;17.471;100.331;0
+#TH;Yasothon
+Kho Wang;15.370;104.352;0
+Kham Khuean Kaeo;15.652;104.309;0
+#TJ;Khatlon Province
+Khovaling;38.342;69.975;0
+#TJ;Republican Subordination
+Khodzha-Maston;38.745;68.627;98
+#TN;Ben Arous Governorate
+Khledia;36.646;10.193;85
+#TN;Kasserine Governorate
+Dar Ouled Khalifa;35.350;8.617;77
+#TN;Kef Governorate
+Kalaat Khasba;35.663;8.586;26
+#TN;Medenine Governorate
+Beni Kheddache;33.253;10.199;30
+#TN;Monastir Governorate
+Khunays;35.717;10.817;129
+#TN;Nabeul Governorate
+Beni Khalled;36.650;10.590;154
+#TN;Sfax Governorate
+Bir Ali Ben Khalifa;34.736;10.092;49
+#UA;Cherkasy
+Khrystynivka;48.813;29.969;99
+Velykyi Khutir;49.857;32.100;19
+Khrestyteleve;49.726;32.519;12
+Khrushchivka;49.766;32.239;7
+Veselyi Khutir;49.657;32.465;7
+Kharkivka;49.017;30.309;5
+#UA;Chernihiv Oblast
+Kholmy;51.871;32.597;31
+Khaliavyn;51.597;31.297;11
+Khoroshe Ozero;51.098;32.242;11
+#UA;Chernivtsi
+Khotyn;48.506;26.490;89
+Khriatska;48.166;26.187;20
+Khreshchatyk;48.628;25.743;9
+#UA;Crimea
+Kholmovka;44.658;33.755;22
+Kholodovka;45.052;34.993;7
+#UA;Dnipropetrovsk
+Khrystoforivka;47.983;33.094;14
+Khoroshe;48.553;36.474;11
+Khashchevoye;48.701;35.340;9
+Khutoro-Hubynykha;48.715;35.083;8
+#UA;Donetsk
+Khanzhonkove;48.094;38.076;400
+Kholodne;48.030;38.064;14
+Khlibodarivka;47.479;37.401;13
+Khreshchatytske;47.233;37.927;12
+Khromove;48.601;37.949;11
+Troitsko-Khartsyzk;47.968;38.271;9
+#UA;Ivano-Frankivsk
+Khymchyn;48.380;25.148;31
+#UA;Kharkiv
+Kharkiv Tractor Plant Microdistrict;49.943;36.370;1310
+Kholodna Hora;50.004;36.176;446
+Khorosheve;49.852;36.228;44
+Vovchanski Khutori;50.299;37.033;13
+#UA;Kherson
+Khrestivka;46.401;33.718;17
+Khorly;46.080;33.297;9
+#UA;Kirovohrad
+Khutir;48.792;31.664;16
+Skalivski Khutory;48.659;30.948;7
+#UA;Kyiv City
+Kharkivskyi Masyv;50.408;30.660;937
+Khreshchatyi Yar;50.455;30.529;130
+Chervonyi Khutir;50.410;30.675;28
+#UA;Kyiv Oblast
+Khotiv;50.331;30.468;46
+Khodosivka;50.272;30.523;14
+Khotianivka;50.597;30.571;10
+#UA;Luhansk
+Bokovo-Khrustalne;48.151;38.780;114
+Khoroshe;48.624;38.848;16
+Khriashchuvate;48.517;39.425;12
+#UA;Lviv
+Khodoriv;49.407;24.313;90
+Khyriv;49.535;22.853;41
+Khorosnytsia;49.828;23.273;7
+#UA;Mykolaiv
+Khrystoforivka;47.268;32.256;11
+#UA;Odesa
+Kholmske;45.759;29.228;29
+Kholodna Balka;46.606;30.584;26
+Khlibodarske;46.485;30.594;26
+#UA;Poltava
+Khorol;49.783;33.272;125
+Khomutets;50.061;33.720;25
+Kharsiky;50.268;32.906;10
+Khoroshky;50.152;33.285;8
+Khoroshky;49.978;32.781;8
+Khorishki;49.367;33.950;8
+Khorishky;49.375;33.824;8
+Khyttsi;50.404;34.001;7
+Khylkivka;49.779;33.059;7
+Kharkivtsi;50.268;32.583;7
+Kharkivtsi;50.353;33.182;6
+Kharkivtsi;50.281;33.858;6
+Khvoshchivka;49.737;33.285;5
+#UA;Sevastopol City
+Khmelnytske;44.545;33.654;7
+#UA;Sumy
+Khutir-Mykhaylivskyi;52.048;33.945;52
+Khotin;51.080;34.773;23
+Khmeliv;50.887;33.483;11
+#UA;Ternopil
+Khorostkiv;49.214;25.920;67
+#UA;Vinnytsia
+Vinnytski Khutory;49.207;28.555;68
+#UA;Volyn
+Khoteshiv;51.718;24.802;15
+Khriask;51.285;25.886;7
+#UA;Zakarpattia
+Khyzha;48.109;23.208;17
+Khudlovo;48.586;22.478;14
+Kholmok;48.566;22.265;12
+Kholmets;48.524;22.386;9
+Khmilnyk;48.277;22.885;9
+Khustets;48.243;23.479;8
+Kholmovets;48.058;23.087;7
+#UA;Zhytomyr Oblast
+Khoroshiv;50.595;28.445;73
+Kharytonivka;50.285;29.019;0
+#VN;Can Tho City
+Khu Vực Chín;10.063;105.763;64
+Khu Vực Hai;10.098;105.714;44
+#VN;Da Nang City
+Khâm Đức;15.445;107.793;0
+#VN;Hanoi
+Triều Khúc;20.981;105.802;120
+Trại Khoai;21.132;105.345;118
+#VN;Hà Tĩnh Province
+Khánh Vĩnh Yên;18.463;105.713;102
+Khánh Lộc;18.443;105.741;39
+#VN;Hưng Yên Province
+Khoái Châu;20.839;105.978;0
+#VN;Khanh Hoa
+Diên Khánh;12.255;109.093;0
+Khánh Vĩnh;12.284;108.905;0
+#VN;Lao Cai
+Thị Trấn Mường Khương;22.761;104.122;97
+Thị Trấn Khánh Yên;22.089;104.251;66
+#VN;Phu Tho
+Mường Khến;20.614;105.279;0
+#VN;Quang Tri
+Khe Sanh;16.628;106.739;139
+#VN;Thừa Thiên Huế Province
+Khe Tre;16.169;107.718;0
+#YE;Aden
+Khawr Maksar;12.812;45.033;0
+#YE;Al Hudaydah
+Al Khawkhah;13.807;43.249;0
+#YE;Al Jawf
+Al Khirāb;16.554;44.290;0
+#YE;Al Mahwit Governorate
+Al Khamīs;15.185;43.511;0
+#YE;Omran
+Khamir;15.988;43.954;0
+#YE;Sanaa Governorate
+Al Khāniq;15.503;44.182;0
+#YE;Shabwah
+Khimār;14.320;46.739;30
+AL-khashā upper;14.340;46.714;11
+AL-khashā Lower;14.347;46.731;8
+Khawrah;14.432;46.154;0
+#YE;Şa‘dah
+Sūq al Khamīs;17.181;43.288;0
+Al Kharāb;16.991;43.339;0
+#YE;Ḩajjah
+Khayrān;16.022;43.379;0
+#ZA;Eastern Cape
+Khaya Mnandi;-33.826;25.454;55
+#ZA;Mpumalanga
+Khokhamoya;-24.954;31.321;95
+Khomanani;-24.838;31.310;33
+
+khaimah;Ras Al Khaimah;AE
+khabul;Kabul;AF
+kherat;Herāt;AF
+khuambo;Huambo;AO
+khoj ja khenda;Hoji ya Henda;AO
+khukhuj;San Salvador de Jujuy;AR
+khose k pas;José C. Paz;AR
+khwsh sy paz;José C. Paz;AR
+khwsyh sy baz;José C. Paz;AR
+khobart;Hobart;AU
+khoubart;Hobart;AU
+kham phi la;Canberra;AU
+khu mi l la;Comilla;BD
+khulana;Khulna;BD
+khwlna;Khulna;BD
+khwlnh;Khulna;BD
+khatazari;Hāthazāri;BD
+khenta;Gent;BE
+khnt;Gent;BE
+khamilton;Hamilton;CA
+khamiltun;Hamilton;CA
+khitche nex r;Kitchener;CA
+khalifaks;Halifax;CA
+kh wibek;Québec;CA
+khikh with;Kikwit;CD
+khotan;Gujangbagh;CN
+khtn;Gujangbagh;CN
+khorol khot;Korla;CN
+kha ra mey;Karamay;CN
+kha mi;Hami;CN
+khami;Hami;CN
+khehjuan;Heyuan;CN
+khuanshan;Huangshan;CN
+khiok cheng chhi;Qujing;CN
+khuc tinh;Qujing;CN
+kham chau;Qinzhou;CN
+khim chiu chhi;Qinzhou;CN
+khim chu su;Qinzhou;CN
+khuajan;Huai'an;CN
+khajdun;Nianbo;CN
+khehfehj;Luzhou;CN
+khechzhou;Linxia Chengguanzhen;CN
+khun beng chhi;Kunming;CN
+khunh ming;Kunming;CN
+khai phong;Kaifeng;CN
+khai hong chhi;Kaifeng;CN
+khi feing;Kaifeng;CN
+khuchzhou;Huzhou;CN
+khojchzhou;Huizhou;CN
+khuehjchzhou;Huizhou;CN
+khuejchzhou;Huizhou;CN
+khuejdzou;Huizhou;CN
+khuain;Huayin;CN
+khuayanchuan;Huayin;CN
+khuangshi;Huangshi;CN
+khuanshi;Huangshi;CN
+khuanshu;Huangshi;CN
+khuangan;Huanggang;CN
+khuajnan;Huainan;CN
+khuajkhua;Huaihua;CN
+khuajbehj;Huaibei;CN
+khuajbej;Huaibei;CN
+khunkou;Hongkou;CN
+khunczjan;Hongjiang;CN
+khuntszyan;Hongjiang;CN
+khece;Heze;CN
+khehczeh;Heze;CN
+khehchuan;Hechuan;CN
+khehnujan;Hengyang;CN
+khengjang;Hengyang;CN
+khunjan;Hengyang;CN
+khehnshuj;Hengshui;CN
+khengshuej;Hengshui;CN
+khenshuy;Hengshui;CN
+khefej;Hefei;CN
+khehfehj;Hefei;CN
+khufej;Hefei;CN
+khfy;Hefei;CN
+khekun;Hecun;CN
+khebi;Hebi;CN
+khehbi;Hebi;CN
+khan chzhun;Hanzhong;CN
+khanchzhou;Hangzhou;CN
+khandzhou;Hangzhou;CN
+khangdzou;Hangzhou;CN
+khangzhou;Hangzhou;CN
+khanzhou;Hangzhou;CN
+khanga;Hangu;CN
+khan dan;Handan;CN
+khandan;Handan;CN
+khan chehn;Hancheng;CN
+khanchen;Hancheng;CN
+khajkou;Haikou;CN
+khajjan;Dongcun;CN
+khaalgan;Zhangjiakou;CN
+khuludao;Huludao;CN
+khuan zhehn man chzhurskij avtonomnyj uezd;Huanren;CN
+khokh khot;Hohhot;CN
+khokhot;Hohhot;CN
+khukh khoto;Hohhot;CN
+khehjkheh;Heihe;CN
+khegan;Hegang;CN
+khehgan;Hegang;CN
+khugan;Hegang;CN
+kharbin;Harbin;CN
+khailar;Hailar;CN
+khajlar;Hailar;CN
+khundlun;Hondlon;CN
+khehchzhou;Hezhou;CN
+khvanpu;Huangpu;CN
+khuangan;Huanggang;CN
+khuochehn;Huocheng;CN
+khechi;Hechi;CN
+khoeloenbuir;Hulunbuir;CN
+khulunbujr;Hulunbuir;CN
+kholonbuir;Hulunbuir;CN
+khavana;Havana;CU
+kher fel d;Krefeld;DE
+kholoy;Köln;DE
+khil;Kiel;DE
+khannover;Hannover;DE
+khanover;Hannover;DE
+khamburg mite;Hamburg-Mitte;DE
+khamburg;Hamburg;DE
+khale;Halle (Saale);DE
+khemnic;Chemnitz;DE
+khe mniths;Chemnitz;DE
+khamburg nord;Hamburg-Nord;DE
+khopenheken;Copenhagen;DK
+kheluan;Ḩalwān;EG
+khadaik al kubbakh;Ḩadā’iq al Qubbah;EG
+khiro;Cairo;EG
+khurgada;Hurghada;EG
+khurgade;Hurghada;EG
+kherehs deh la frantehra;Jerez de la Frontera;ES
+kheres de la frontera;Jerez de la Frontera;ES
+kherez de la frontera;Jerez de la Frontera;ES
+khikhon;Gijón;ES
+khi khxn;Gijón;ES
+khykhn;Gijón;ES
+khykhwn;Gijón;ES
+khel sinki;Helsinki;FI
+khelsinki;Helsinki;FI
+khelzinki;Helsinki;FI
+khx wen thri;Coventry;GB
+khardif f;Cardiff;GB
+khongkong;Hong Kong;HK
+khonkong;Hong Kong;HK
+khxrk;Cork;IE
+khajfa;Haifa;IL
+khaipa;Haifa;IL
+kho chi khod;Kozhikode;IN
+khargpur;Kharagpur;IN
+kharagapura;Kharagpur;IN
+khargapura;Kharagpur;IN
+khragpwr;Kharagpur;IN
+khandava;Khandwa;IN
+khando oya;Khandwa;IN
+khandoraa;Khandwa;IN
+khandva;Khandwa;IN
+khajdarabad;Hyderabad;IN
+khajderabad;Hyderabad;IN
+khubli dkharvad;Hubballi;IN
+khosur;Hosūr;IN
+khospet;Hosapete;IN
+khisar;Hisar;IN
+khapur;Hāpur;IN
+khaora;Howrah;IN
+khuru khram;Gurugram;IN
+khun tur;Guntur;IN
+kho rakh pu ra;Gorakhpur;IN
+khir khuk;Kirkuk;IQ
+khila;Al Hillah;IQ
+khilla;Al Hillah;IQ
+khoramshahr;Khorramshahr;IR
+khorram shahr abadan;Khorramshahr;IR
+khorramchahre;Khorramshahr;IR
+khorramxahr;Khorramshahr;IR
+khorremshekhr;Khorramshahr;IR
+khunin shahr;Khorramshahr;IR
+khurramshahr;Khorramshahr;IR
+khrmshhr;Khorramshahr;IR
+khurramasahara;Khorramshahr;IR
+khur ramabad;Khorramabad;IR
+khurramobod;Khorramabad;IR
+khrm abad;Khorramabad;IR
+kha rac;Karaj;IR
+khamadan;Hamadān;IR
+khomejnishekhr;Khomeynī Shahr;IR
+khomeynishahr;Khomeynī Shahr;IR
+khmyny shhr;Khomeynī Shahr;IR
+khajj khilda;Ḩayy Khildā;JO
+khilda;Ḩayy Khildā;JO
+khlda;Ḩayy Khildā;JO
+kheiyw toa;Kyoto;JP
+khuru mea;Kurume;JP
+khurea;Kure;JP
+khu ra chiki;Kurashiki;JP
+khoa chi nga ya;Koshigaya;JP
+kho bea;Kobe;JP
+khi ta kiw chu;Kitakyushu;JP
+kha wa saki;Kawasaki;JP
+kha wangu chi;Kawaguchi;JP
+kha wa ngoa xea;Kawagoe;JP
+kha suk a bea;Kasukabe;JP
+khasu ngi;Kasugai;JP
+kha chi wa;Kashiwa;JP
+khiroshima;Hiroshima;JP
+khirosima;Hiroshima;JP
+khiracuka;Hiratsuka;JP
+khirakata;Hirakata;JP
+khimedzhi;Himeji;JP
+khimedzi;Himeji;JP
+khimehdzi;Himeji;JP
+khime i;Himeji;JP
+khigashiosaka;Higashiosaka;JP
+khamamacu;Hamamatsu;JP
+khachiodzhi;Hachiōji;JP
+khachiodzi;Hachiōji;JP
+khatiodzi;Hachiōji;JP
+kho ri ya ma;Kōriyama;JP
+khakodate;Hakodate;JP
+khachinokhe;Hachinohe;JP
+khacinokhe;Hachinohe;JP
+khynnam;Hŭngnam;KP
+khamkhyn;Hamhŭng;KP
+khehdzhu;Haeju;KP
+kh wang cu;Gwangju;KR
+khvason;Hwaseong-si;KR
+khanam;Hanam;KR
+khizilorda;Qyzylorda;KZ
+khuy si lxx r da;Qyzylorda;KZ
+kholambo;Colombo;LK
+khea nas;Kaunas;LT
+khoms;Al Khums;LY
+khums;Al Khums;LY
+khms lybya;Al Khums;LY
+khouribja;Khouribga;MA
+khuribga;Khouribga;MA
+khrybkt;Khouribga;MA
+khenifra;Kenitra;MA
+khlaingtaja;Hlaingthaya;MM
+khiko;Xico;MX
+kh jutepek;Jiutepec;MX
+khalapa de ehnrikes;Xalapa de Enríquez;MX
+khalaba dy anrykyz;Xalapa de Enríquez;MX
+khalapa d anrykz;Xalapa de Enríquez;MX
+khalapa dy anrykyz;Xalapa de Enríquez;MX
+khota baharu;Kota Bharu;MY
+khota bahru;Kota Bharu;MY
+khag;The Hague;NL
+khrwnyngn;Groningen;NL
+khatmandu;Kathmandu;NP
+khi rstcheirch;Christchurch;NZ
+khul jaka;Juliaca;PE
+khulijaka;Juliaca;PE
+khwlyaka;Juliaca;PE
+khewt ta;Quetta;PK
+khozdar;Khuzdar;PK
+khddar;Khuzdar;PK
+khangarh;Jacobabad;PK
+khajdarabad;Hyderabad;PK
+khajderabad;Hyderabad;PK
+khafizabad;Hafizabad;PK
+kha thok vi chu;Katowice;PL
+kha to wit se;Katowice;PL
+kha to wits;Katowice;PL
+khim su thok khok nga;Częstochowa;PL
+khxn s tan sa;Constanţa;RO
+khluch na po ka;Cluj-Napoca;RO
+khlynov;Kirov;RU
+khymky;Khimki;RU
+khuazan;Kazan;RU
+khusan;Kazan;RU
+kha san;Kazan;RU
+khabarausk;Khabarovsk;RU
+khabarovka;Khabarovsk;RU
+khabarovs k;Khabarovsk;RU
+khbarovsk;Khabarovsk;RU
+khabarobhaska;Khabarovsk;RU
+khabarovasaka;Khabarovsk;RU
+khabarwfsk;Khabarovsk;RU
+khabarwwsk;Khabarovsk;RU
+khikali;Kigali;RW
+khamis mushayt;Khamis Mushait;SA
+khamis mushajt;Khamis Mushait;SA
+khamis musaitt;Khamis Mushait;SA
+khamisa musa ita;Khamis Mushait;SA
+khamisa musaitha;Khamis Mushait;SA
+khmys mshyt;Khamis Mushait;SA
+khail;Ha'il;SA
+khafar al batin;Hafar Al-Batin;SA
+khartoum nord;Khartoum North;SD
+khartum nord;Khartoum North;SD
+khartoem;Khartoum;SD
+khartoun;Khartoum;SD
+khartum;Khartoum;SD
+khartun;Khartoum;SD
+khartwm;Khartoum;SD
+khrtwm;Khartoum;SD
+khougang novyj gorod;Hougang New Town;SG
+khargejsa;Hargeysa;SO
+khargejse;Hargeysa;SO
+kh oms;Homs;SY
+khiums;Homs;SY
+khims;Homs;SY
+khoms;Homs;SY
+khama;Ḩamāh;SY
+khaleb;Aleppo;SY
+khalepion;Aleppo;SY
+khasaka;Al Ḩasakah;SY
+khaseke;Al Ḩasakah;SY
+khuajseri;Kayseri;TR
+khadjibey;Odesa;UA
+khadzhibej;Odesa;UA
+kheiyf;Kyiv;UA
+kh ri wi rikh;Kryvyy Rih;UA
+khmel nic kij;Khmelnytskyi;UA
+khmel nickij;Khmelnytskyi;UA
+khmel nyts kyy;Khmelnytskyi;UA
+khar kov;Kharkiv;UA
+kharkov;Kharkiv;UA
+kharkwf;Kharkiv;UA
+khantsvil;Huntsville;US
+khuntsvil;Huntsville;US
+khajalia;Hialeah;US
+khajalija;Hialeah;US
+kholambas;Columbus;US
+khxrpaskh ri sti;Corpus Christi;US
+kh juston;Houston;US
+khjustn;Houston;US
+khjustan;Houston;US
+khjuston;Houston;US
+khntingtn bijch;Huntington Beach;US
+khantington bich;Huntington Beach;US
+khiu kim san;San Francisco;US
+khendehrsan;Henderson;US
+khenderson;Henderson;US
+khendersun;Henderson;US
+khonolulu;Honolulu;US
+kharsh khot;Qarshi;UZ
+khashymin;Ho Chi Minh City;VN
+kho shi min;Ho Chi Minh City;VN
+khoshimin;Ho Chi Minh City;VN
+khanh hong;Sóc Trăng;VN
+khanh hung;Sóc Trăng;VN
+khjue;Huế;VN
+khue;Huế;VN
+khalong;Hạ Long;VN
+kha tin;Hà Tĩnh;VN
+khatin;Hà Tĩnh;VN
+khanoj;Hanoi;VN
+khanwy;Hanoi;VN
+khajfon;Haiphong;VN
+khajzyong;Hải Dương;VN
+khai ba trung;Hai Bà Trưng;VN
+khep thawn;Cape Town;ZA
+kharare;Harare;ZW

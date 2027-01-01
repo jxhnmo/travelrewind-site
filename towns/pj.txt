@@ -1,0 +1,11 @@
+#BA;Federation of B&H
+Pjanići;44.986;15.823;35
+#HR;Istria
+Pjescana uvala;44.837;13.848;6
+
+pjoengjang;Pyongyang;KP
+pjongian;Pyongyang;KP
+pjongjang;Pyongyang;KP
+pjura;Piura;PE
+pjuro;Piura;PE
+pjetrozawodsk;Petrozavodsk;RU

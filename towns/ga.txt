@@ -1,0 +1,3033 @@
+#AL;Berat County
+Gajdë;40.847;19.819;6
+#AM;Armavir
+Gay;40.084;44.305;37
+#AM;Gegharkunik
+Gandzak;40.323;45.110;38
+Gagarin;40.540;44.870;19
+#AM;Kotayk
+Garni;40.119;44.734;83
+#AM;Lori
+Gargar;40.958;44.442;14
+#AM;Tavush
+Gandzakar;40.843;45.161;36
+#AO;Bíe
+Gamba;-11.751;17.112;0
+#AO;Huambo
+Galanga;-12.063;15.138;0
+#AO;Huíla
+Galangue;-13.794;16.106;0
+#AO;Kwanza Sul
+Gangula;-11.005;13.913;0
+#AR;Chaco
+Las Garcitas;-26.618;-59.801;42
+Gancedo;-27.489;-61.675;37
+#AR;Chubut
+Gaiman;-43.291;-65.498;58
+Gastre;-42.262;-69.221;0
+#AR;Corrientes
+Garruchos;-28.172;-55.654;12
+#AR;Entre Rios
+General Galarza;-32.720;-59.396;42
+#AR;Misiones
+Garuhapé;-26.821;-54.958;83
+#AR;Salta
+El Galpón;-25.381;-64.652;84
+Gaona;-25.241;-64.040;22
+#AR;Santa Fe
+Ángel Gallardo;-31.561;-60.677;16
+Gato Colorado;-28.022;-61.187;14
+#AR;Santiago del Estero
+Campo Gallo;-26.584;-62.847;55
+Garza;-28.153;-63.539;0
+#AT;Burgenland
+Gattendorf;48.017;16.983;15
+#AT;Carinthia
+Gailitz;46.561;13.704;9
+Feistritz an der Gail;46.578;13.607;6
+Maria Gail;46.592;13.881;6
+Gallizien;46.550;14.517;3
+#AT;Lower Austria
+Gänserndorf;48.339;16.720;123
+Gablitz;48.229;16.154;52
+Gainfarn;47.963;16.194;38
+Gaming;47.929;15.088;19
+Gars am Kamp;48.598;15.661;19
+Gaweinstal;48.480;16.588;16
+Gaaden;48.054;16.200;16
+Gallbrunn;48.050;16.633;7
+Gansbach;48.306;15.472;5
+Gaubitsch;48.650;16.383;4
+Gastern;48.894;15.220;3
+#AT;Salzburg
+Bad Gastein;47.115;13.135;39
+Garnei;47.648;13.131;10
+Gaißau;47.711;13.198;8
+#AT;Styria
+Gamlitz;46.720;15.553;15
+Sankt Gallen;47.690;14.618;12
+Altenmarkt bei Sankt Gallen;47.723;14.648;7
+Bad Gams;46.871;15.225;6
+Gaishorn;47.491;14.548;6
+Gassing;47.473;15.344;6
+Gams bei Hieflau;47.667;14.783;5
+Gabersdorf;46.777;15.584;4
+Gallmannsegg;47.183;15.067;2
+Garanas;46.767;15.117;2
+Gasen;47.383;15.567;1
+Gaal;47.273;14.670;1
+Ganz;47.582;15.683;1
+#AT;Tyrol
+Galtür;46.967;10.183;8
+Gallzein;47.368;11.772;7
+#AT;Upper Austria
+Gallneukirchen;48.354;14.416;67
+Garsten;48.022;14.407;22
+Gallspach;48.210;13.810;20
+Gaumberg;48.281;14.269;16
+Gaspoltshofen;48.143;13.736;14
+Gampern;47.989;13.554;8
+Gaflenz;47.895;14.725;8
+Gaisberg;47.851;13.337;6
+Garsten Nord;48.031;14.391;5
+#AT;Vorarlberg
+Gaißau;47.467;9.600;19
+Sankt Gallenkirch;47.021;9.973;14
+Gaschurn;46.986;10.027;12
+#AU;Australian Capital Territory
+Garran;-35.342;149.108;42
+#AU;New South Wales
+Stanhope Gardens;-33.722;150.926;91
+Acacia Gardens;-33.732;150.916;38
+Gateshead;-32.982;151.692;32
+Galston;-33.653;151.047;31
+Tea Gardens;-32.664;152.154;28
+Birmingham Gardens;-32.894;151.690;24
+Cambridge Gardens;-33.738;150.721;20
+Garden Suburb;-32.944;151.681;19
+Ganmain;-34.793;147.039;8
+#AU;Northern Territory
+Galiwinku;-12.028;135.565;22
+The Gardens;-12.449;130.837;9
+Gapuwiyak;-12.503;135.811;9
+#AU;Queensland
+Norman Gardens;-23.330;150.527;100
+Gatton;-27.559;152.276;70
+Gaythorne;-27.417;152.983;29
+Garbutt;-19.266;146.782;26
+Belgian Gardens;-19.245;146.795;23
+Gayndah;-25.625;151.611;20
+Gailes;-27.611;152.913;18
+Gaven;-27.957;153.335;15
+#AU;South Australia
+Parafield Gardens;-34.783;138.611;169
+Fulham Gardens;-34.915;138.513;61
+Gawler East;-34.599;138.763;53
+Windsor Gardens;-34.865;138.647;52
+Colonel Light Gardens;-34.986;138.597;32
+Seacombe Gardens;-35.023;138.546;30
+Dover Gardens;-35.024;138.537;28
+Toorak Gardens;-34.935;138.636;26
+Novar Gardens;-34.966;138.533;25
+Gawler South;-34.607;138.744;24
+Woodville Gardens;-34.868;138.548;24
+Kensington Gardens;-34.926;138.661;24
+Clarence Gardens;-34.975;138.580;23
+Allenby Gardens;-34.898;138.554;18
+Evanston Gardens;-34.623;138.722;18
+Hampstead Gardens;-34.874;138.629;14
+Trinity Gardens;-34.914;138.641;12
+Gawler Belt;-34.578;138.728;9
+Gawler West;-34.604;138.732;9
+Gawler city centre;-34.596;138.744;7
+Cherry Gardens;-35.063;138.663;6
+#AU;Tasmania
+Gagebrook;-42.748;147.270;14
+Gawler;-41.194;146.157;6
+#AU;Victoria
+Aspendale Gardens;-38.023;145.118;64
+Garfield;-38.090;145.675;17
+Lake Gardens;-37.546;143.817;16
+Gardenvale;-37.898;145.009;10
+#AU;Western Australia
+Garden Island;-32.243;115.695;16
+Gabbadah;-31.292;115.506;6
+#AZ;Ağstafa
+Garayazi;41.306;45.241;6
+#AZ;Gadabay District
+Gadabay;40.571;45.812;145
+#AZ;Goranboy District
+Gazanbulag;40.619;46.649;9
+#AZ;Qabala District
+Gamzali;41.000;47.804;14
+#AZ;Samux
+Garayeri;40.787;46.314;63
+Garaaghajli;40.940;46.379;16
+#BA;Srpska
+Gacko;43.167;18.535;34
+#BD;Barisal Division
+South Galāibhānga;22.949;90.408;7
+#BD;Rangpur Division
+Gaibandha;25.330;89.543;0
+#BE;Flanders
+Gavere;50.929;3.662;119
+Galmaarden;50.754;3.971;79
+#BE;Wallonia
+Gaurain-Ramecroix;50.589;3.488;36
+Villers-le-Gambon;50.190;4.607;7
+Mont-Gauthier;50.210;5.121;7
+#BF;Centre-Ouest
+Gao;11.650;-2.178;265
+#BF;Centre-Sud
+Gaongo;12.004;-1.165;0
+#BG;Blagoevgrad
+Garmen;41.600;23.817;18
+#BG;Kardzhali
+Gabrovo;41.800;25.267;0
+#BG;Shumen
+Gara Hitrino;43.433;26.917;13
+#BN;Brunei-Muara District
+Kampung Pangkalan Gadong;4.912;114.913;34
+#BQ;Saba
+Upper Hell's Gate;17.643;-63.226;28
+#BR;Bahia
+Gavião;-11.471;-39.784;44
+#BR;Goiás
+Gameleira de Goiás;-16.487;-48.646;35
+#BR;Mato Grosso
+Alto Garças;-16.944;-53.528;137
+Gaúcha do Norte;-13.242;-53.080;92
+Porto dos Gaúchos;-11.535;-57.414;57
+Gaúcha do Norte;-13.180;-53.254;0
+#BR;Minas Gerais
+Bom Jesus do Galho;-19.829;-42.316;145
+Chapada Gaúcha;-15.306;-45.618;124
+Galiléia;-18.999;-41.538;62
+Frei Gaspar;-18.066;-41.429;56
+Gameleiras;-15.082;-43.124;48
+Morro da Garça;-18.547;-44.602;24
+Santana do Garambéu;-21.601;-44.104;21
+#BR;Paraná
+Cidade Gaúcha;-23.380;-52.945;128
+#BR;Paraíba
+Gado Bravo;-7.583;-35.791;82
+Santana dos Garrotes;-7.384;-37.986;66
+#BR;Pernambuco
+Lagoa dos Gatos;-8.658;-35.900;141
+#BR;Rio Grande do Norte
+Monte das Gameleiras;-6.440;-35.787;23
+Galinhos;-5.091;-36.275;21
+#BR;Rio Grande do Sul
+Gaurama;-27.584;-52.094;57
+Vista Gaúcha;-27.289;-53.703;28
+Garruchos;-28.184;-55.639;27
+#BR;Rio de Janeiro
+Gamboa;-22.898;-43.193;114
+Comendador Levy Gasparian;-22.029;-43.205;90
+#BR;Santa Catarina
+Anita Garibaldi;-27.689;-51.130;83
+Galvão;-26.455;-52.686;32
+#BR;Sergipe
+Gararu;-9.967;-37.083;116
+#BR;São Paulo
+Gália;-22.291;-49.553;64
+Gavião Peixoto;-21.839;-48.495;47
+Gastão Vidigal;-20.799;-50.187;33
+Gabriel Monteiro;-21.531;-50.555;28
+#BT;Gasa
+Gasa;27.904;89.727;5
+#BW;Kweneng
+Gaphatshwe;-24.574;25.834;17
+Galekgatshwane;-24.519;25.808;7
+#BZ;Belize District
+Gardenia;17.670;-88.419;5
+#CA;Alberta
+Garneau;53.521;-113.513;95
+Kiniski Gardens;53.475;-113.401;66
+Royal Gardens;53.479;-113.528;35
+Garrison Woods;51.013;-114.114;29
+Brander Gardens;53.496;-113.578;24
+Gariepy;53.492;-113.621;19
+Garrison Green;51.003;-114.124;17
+Aspen Gardens;53.475;-113.544;16
+Garden Creek;58.700;-113.886;7
+#CA;British Columbia
+Gastown;49.285;-123.112;102
+Garden Village;49.233;-123.000;101
+Ganges;48.853;-123.500;60
+Garden City;49.167;-123.122;59
+Gabriola;49.170;-123.850;45
+Lions Gate;49.326;-123.122;27
+#CA;Manitoba
+Fort Garry;49.813;-97.176;997
+Mission Gardens;49.890;-97.040;43
+Garson;50.078;-96.707;6
+#CA;New Brunswick
+Garden Creek;45.964;-66.707;14
+Sunshine Gardens;45.962;-66.664;8
+Gagetown;45.770;-66.162;8
+#CA;Newfoundland and Labrador
+Gander;48.956;-54.616;119
+Cambridge Garden;47.545;-52.758;29
+Gambo;48.783;-54.215;20
+Gander Bay North;49.350;-54.481;9
+Garnish;47.230;-55.356;5
+#CA;Northwest Territories
+Gamèti;64.112;-117.353;0
+#CA;Nova Scotia
+Spring Garden;44.642;-63.582;45
+Gardiner Mines;46.208;-60.047;6
+#CA;Ontario
+Gardiners/Meadowbrook;44.246;-76.562;71
+Gananoque;44.333;-76.166;55
+Galt;43.356;-80.311;46
+East Galt;43.357;-80.305;37
+#CA;Quebec
+Gaspé;48.833;-64.482;148
+L'Ange-Gardien;46.920;-71.083;36
+Saint-Gabriel;46.300;-73.382;29
+Saint-Gabriel-de-Brandon;46.281;-73.380;27
+Ange-Gardien;45.350;-72.932;24
+Saint-Gabriel-Lalemant;47.383;-69.930;7
+#CA;Saskatchewan
+Walsh Acres-Lakeridge-Garden Ridge;50.497;-104.657;131
+#CF;Mambéré-Kadéï
+Gamboula;4.118;15.139;130
+#CF;Mbomou
+Gambo;4.648;22.263;50
+#CH;Aargau
+Gansingen;47.543;8.135;0
+#CH;Appenzell Ausserrhoden
+Gais;47.361;9.454;28
+#CH;Bern
+Gampelen;47.012;7.058;7
+Gals;47.028;7.052;7
+#CH;Fribourg
+Galmiz;46.949;7.158;6
+#CH;Saint Gallen
+Gams;47.204;9.442;30
+Sankt Gallenkappel;47.244;8.964;18
+Ganterschwil;47.381;9.092;11
+#CH;Schaffhausen
+Gächlingen;47.703;8.499;7
+#CH;Thurgau
+Gachnang;47.539;8.853;32
+#CH;Valais
+Gampel;46.316;7.742;14
+#CH;Zurich
+Seen (Kreis 3) / Ganzenbühl;47.481;8.762;24
+Gattikon;47.284;8.548;21
+#CI;Bas-Sassandra District
+Gaouroubré;5.281;-6.246;67
+Gadago;6.152;-6.438;36
+#CI;Comoé District
+Gaoussoukro;5.248;-2.971;53
+#CI;Goh-Djiboua
+Sané-Gazé;6.459;-5.802;51
+Gazahio;6.244;-6.355;51
+Gagoré;6.049;-5.629;31
+Gazaville;5.760;-5.321;15
+Gaougnagbolilié;5.884;-5.848;10
+Gazolilié;5.913;-5.681;8
+Gagoué;5.670;-5.763;7
+#CI;Lacs District
+Gangoro;7.191;-5.297;14
+Galébo;7.034;-4.923;12
+#CI;Lagunes District
+Galékro;5.685;-3.430;27
+Yapo-Gare;5.797;-4.138;22
+#CI;Montagnes
+Gangbapleu;7.749;-7.893;68
+Gan;7.066;-7.894;67
+Gama;7.619;-7.701;31
+Gahabli;5.939;-7.475;21
+Gatouo I;6.752;-8.301;20
+Ganlé;7.666;-7.510;20
+Gaba;7.995;-8.003;18
+Ganné;7.626;-7.318;17
+Gan-Houyé;6.749;-8.337;16
+Gaolé-Graba;7.580;-7.360;15
+Ganhiba;7.311;-8.197;15
+Gaoya;7.092;-7.406;12
+Gandié;7.616;-7.442;11
+Ganhia;6.613;-8.137;9
+Gaotè;7.719;-7.474;7
+Gagouin;7.461;-7.586;7
+Ganzon;7.023;-7.416;6
+Gahapleu;7.239;-8.342;5
+#CI;Sassandra-Marahoue
+Garango;6.963;-5.809;89
+Gaboua;7.062;-6.468;55
+Gamina;6.968;-6.655;50
+Gabia;6.409;-6.379;46
+Gazibouo;6.368;-6.494;40
+Garobo;6.766;-6.858;36
+Gazéhio;6.561;-6.354;32
+Ganoufla;6.757;-6.104;26
+Gatifla;7.372;-6.515;19
+Ganzra;7.416;-6.047;6
+Gaponoroguhé;6.510;-6.595;6
+#CI;Savanes District
+Ganaoni;9.285;-6.323;37
+Gama;9.059;-6.223;31
+Galgologo;10.342;-5.679;13
+Ganon;9.359;-5.812;5
+#CI;Woroba
+Ganwé;8.188;-7.851;16
+Gadoutolo;8.226;-7.946;13
+Gasso;7.946;-7.701;6
+#CI;Zanzan District
+Gansé;8.620;-3.914;25
+Koto-Ganda;7.587;-3.234;21
+Gankoro;8.207;-3.019;18
+Ganhimi;8.091;-2.991;10
+Garaoua;7.702;-3.369;7
+#CL;Araucania
+Galvarino;-38.414;-72.782;125
+#CL;Los Ríos Region
+Las Gaviotas;-39.867;-73.188;15
+#CN;Anhui
+Gaoqiao;30.800;118.573;0
+Gangnan;31.240;119.301;0
+Gaomiaoji;32.929;118.997;0
+Gaohe;30.742;116.843;0
+Gantang;30.297;118.131;0
+Gangkou;30.733;118.911;0
+#CN;Beijing
+Gantang;39.856;116.808;0
+Gaoliying;40.171;116.496;0
+Gaoling;40.602;117.105;0
+#CN;Chongqing
+Gaosheng;29.718;105.578;140
+Gaotian;28.490;108.841;136
+Gaoping;29.841;105.667;135
+Gaoyan;31.936;108.620;117
+Ganxi;28.981;108.960;116
+Gaoguan;31.849;108.891;73
+Gaolou;30.048;105.979;64
+Ganfeng;29.417;107.007;52
+Gaonan;32.133;108.515;51
+Gaoyang;31.099;108.679;0
+Ganchuan;28.578;109.097;0
+#CN;Fujian
+Gantang;26.920;119.633;28
+Gantang;26.798;118.936;28
+Gaotang;26.803;117.587;0
+Gaoshan;25.471;119.557;0
+Gaosha;26.428;117.906;0
+Gaoqiao;26.560;117.775;0
+Gaobei;24.978;116.871;0
+Gangwei;24.317;118.007;0
+Gangtou;25.553;119.481;0
+Gande;25.299;117.848;0
+Gaiyang;26.439;117.061;0
+Gaiyang;25.841;118.484;0
+Gaide;25.508;118.175;0
+Gaiwei;25.352;118.807;0
+Gaishan;26.024;119.330;0
+#CN;Gansu
+Ganquan;33.442;105.160;94
+Ganjia;35.401;102.516;73
+Ganjiangtou;33.927;104.522;68
+Gaoqiao;34.095;105.949;61
+Gahai;34.259;102.368;53
+Gaotai Chengguanzhen;39.345;99.800;0
+Gaolan Chengguanzhen;36.335;103.946;0
+Ganjun;38.966;100.170;0
+Gangouyi;35.956;105.019;0
+#CN;Guangdong
+Gaoxin;22.548;113.941;92
+Anle Garden;22.582;113.899;90
+Gao Fa Cheng Chi Yuan;22.523;114.058;90
+Gangsha;22.536;114.066;85
+Southeast Gate;22.585;113.883;72
+Weisi Science & Technology Garden;22.685;113.782;50
+West Gate;22.573;113.905;30
+West Gate;22.518;114.057;20
+Zhongshang Garden;22.555;113.900;12
+Lingzhi (Northwest Gate);22.568;113.907;10
+Haihua Park (Southwest gate);22.564;113.887;10
+Gaoyao;23.024;112.446;0
+Gaotan;23.184;115.304;0
+Gaoliang;23.283;111.942;0
+Gangmei;22.044;111.751;0
+Gangkou;22.590;113.375;0
+Gangbei;24.340;115.697;0
+Gaocun;22.944;111.888;0
+Gaofeng;22.959;112.042;0
+Gansa;23.967;112.314;0
+Gangmen;21.215;109.800;0
+Gaoqiao;21.609;109.764;0
+Gaoshan;21.654;110.898;0
+Gaobu;23.084;113.718;0
+Gaotian;23.817;113.181;0
+Gaogang;24.021;113.580;0
+Gaotang;23.725;116.946;0
+Ganping;23.988;111.970;0
+Gaopi;24.192;116.634;0
+Ganglie;21.850;111.963;0
+Gaoguan;24.258;114.718;0
+Gaodi;21.498;110.985;0
+Gaopu;23.157;115.966;0
+#CN;Guangxi
+Gangkou;21.656;108.374;0
+Gangnan;23.077;109.597;0
+#CN;Guizhou
+Gaoniang;26.843;109.179;25
+Gaozeng;25.802;108.938;16
+Gaowu;25.562;108.908;12
+Gaoshan;28.500;108.167;0
+Ganxi;28.390;108.421;0
+Ganlong;28.329;108.703;0
+#CN;Hainan
+Gancheng;18.852;108.640;0
+#CN;Hebei
+Gaoyi;37.604;114.604;0
+Gaoyang;38.691;115.772;0
+Gaocheng;38.025;114.837;0
+Gaobeidian;39.325;115.869;0
+Gangnan;38.322;114.022;0
+Gangshang;38.047;114.689;0
+Gamei;31.748;94.284;0
+Gaobeijie;36.858;115.683;0
+#CN;Heilongjiang
+Ganchazi;49.472;128.267;0
+Gaotaizi;46.132;124.794;0
+#CN;Henan
+Gaoyi;32.744;113.456;0
+Gaoqiu;33.159;112.076;0
+Gaodian;32.639;113.235;0
+Gaopeng;38.354;114.994;0
+Ganhechen;33.558;114.020;0
+#CN;Hubei
+Gaoqiao;31.229;110.544;0
+Gaoqiao;29.856;114.513;0
+Gaoping;30.664;110.080;0
+Gaoluo;29.732;109.491;0
+Gaoleshan;29.678;109.145;0
+Gaojiayan;30.609;111.056;0
+Gaocheng;31.947;113.442;0
+Ganyi;30.544;113.380;0
+Ganjiachang;29.750;112.067;0
+Gaoshibei;30.552;112.669;0
+Gaoyang;30.766;112.512;0
+Gaobazhou;30.438;111.418;0
+Gangkou;29.440;114.202;0
+Gaojian;29.279;114.068;0
+Gaojimiao;29.642;112.426;0
+Gaoling;29.735;112.311;0
+Gaotieling;29.862;113.793;0
+Ganhe;30.377;113.420;0
+Gaoyang;31.231;110.762;0
+Gaoqiao;31.203;114.564;0
+Gaodian;31.589;114.228;0
+#CN;Hunan
+Gaoqiao;26.634;110.900;17
+Gangdong;27.917;110.834;14
+Gaoyi;26.959;110.016;11
+Gaotangling;28.367;112.817;0
+Gaoping;27.480;111.142;0
+Gaolong;26.950;113.787;0
+Gaofeng;28.667;110.183;0
+Gaocun;27.877;109.785;0
+Ganziping;28.197;109.653;0
+Ganyan;29.279;110.779;0
+Ganxitan;29.868;111.376;0
+Gaofeng;29.437;110.917;0
+Gaoqiao;29.175;110.987;0
+Gaoshan;25.786;112.314;0
+#CN;Inner Mongolia
+Gaoliban;44.883;121.800;0
+Ganhe;50.650;123.100;0
+Galutu;38.601;108.847;0
+Bala Ga’er Gaole;44.591;117.624;0
+#CN;Jiangsu
+Gaojiazhuang;33.045;119.983;0
+Gaoming;32.250;120.371;0
+Gaoxu;34.333;119.008;0
+Gaogongdao;34.696;119.475;0
+Gaozi;32.169;119.302;0
+Gaoqiao;32.229;119.649;0
+Gaojia;31.826;121.584;0
+Gaocheng;31.457;119.806;0
+Ganquan;32.481;119.343;0
+Ganduo;32.876;119.761;0
+Gaoyou;32.776;119.473;0
+#CN;Jiangxi
+Ganlu;29.253;115.764;0
+Gaoxing;26.433;115.282;0
+Gaopai;25.490;115.608;0
+Gaolan;28.025;114.706;0
+Gaojialing;29.168;116.782;0
+Gaohu;28.926;115.236;0
+Gaocun;28.342;114.434;0
+Gaocheng;28.102;114.350;0
+Ganzhou;28.818;115.433;0
+Gangshangji;28.116;116.520;0
+Gangkoujie;29.725;115.782;0
+Gangkou;29.257;114.333;0
+Gangkou;28.736;114.289;0
+Gangkou;28.190;117.339;0
+Ganfang;28.643;114.866;0
+Gangdong;28.116;117.662;0
+Gangbian;28.466;117.689;0
+Gaojia;29.001;117.382;0
+Gangshang;28.417;115.863;0
+Gaoping;27.927;116.155;0
+Gaozhou;28.129;118.074;0
+Gaolong;26.056;115.722;0
+Gangmian;26.088;115.864;0
+Gaotang;29.415;115.775;0
+Gaofeng;29.643;115.556;0
+Gaoyunshan;25.169;115.522;0
+Gaoqiaolou;27.020;114.365;0
+Gaoshi;27.033;114.204;0
+Ganluo;27.208;114.586;0
+Gaoqiao;28.608;114.207;0
+Gaotian;27.763;116.848;0
+Gaotian;26.471;116.470;0
+#CN;Jilin
+Ganq Ger;46.213;123.667;0
+Gangou;41.863;125.714;0
+#CN;Liaoning
+Gaotun;40.434;122.603;0
+Gaotai;40.379;120.233;0
+Gaoshanzi;41.548;122.049;0
+Gaoqiao;40.899;120.997;0
+Gaoling;40.146;120.008;0
+Gaokan;40.773;122.374;0
+Ganwang;40.813;122.552;0
+Ganquan;40.964;122.854;0
+Gangtun;40.920;120.617;0
+Gaizhou;40.394;122.369;0
+Gaodianzi;40.383;120.139;0
+Gaotuo;41.134;122.660;0
+Gangdu;40.639;122.513;0
+#CN;Ningxia
+Gancheng;36.592;106.339;0
+Gaotai;36.449;106.378;0
+#CN;Qinghai
+Gasi;38.146;90.905;0
+Gaxung;32.067;95.657;0
+Gahe;38.800;97.633;0
+Ganglong;33.762;100.256;0
+Garang;36.227;101.562;0
+Gabasumdo;35.259;100.550;0
+Gaozhai;36.544;101.986;0
+Galengkou;35.699;102.227;0
+Gaduo;33.675;96.697;0
+Gandi;36.399;100.361;0
+Ganhetan;36.502;101.504;0
+#CN;Shaanxi
+Ganting;34.102;108.614;0
+Gaozhuang;34.464;108.927;0
+Gaoya;34.897;107.314;0
+Gaotang;34.407;109.652;0
+Ganjing;34.721;108.064;0
+Ganhe;34.158;108.514;0
+Gaoqiao;34.243;108.706;0
+Gaojia;34.360;107.068;0
+Gaojialing;32.935;107.033;0
+Gaotai;33.019;106.855;0
+#CN;Shandong
+Gaotuan;37.466;121.143;0
+Gaotang;36.860;116.222;0
+Gaoling;37.294;121.522;0
+Gaocun;37.084;122.193;0
+Gangxi;37.382;122.430;0
+Gangwan;36.880;122.425;0
+#CN;Shanxi
+Gaoxian;35.719;111.420;0
+Gaojiabu;39.792;112.446;0
+#CN;Sichuan
+Ganchang;32.405;106.925;8
+Ganzi;31.627;99.994;0
+Gaocheng;29.988;100.269;0
+Gaopo;32.092;106.338;0
+Gaoqiao;32.093;106.837;0
+#CN;Tianjin
+Gaozhuang;39.269;117.976;30
+Gaojingzhuang;39.416;117.630;12
+#CN;Tibet
+Gar;32.119;80.056;0
+Gartog;29.685;98.595;0
+Gala;28.263;89.382;0
+Gadong;29.213;89.178;0
+Gapu;28.765;89.140;0
+Garmo;31.261;94.916;0
+Gangba;28.217;88.474;0
+Gangsha;30.977;81.287;0
+#CN;Xinjiang
+Ganhezi;44.461;84.528;0
+Gaochang;42.941;89.186;0
+#CN;Yunnan
+Gaojiacun;25.259;104.063;0
+Gangou;26.515;103.148;0
+Gaoyao;24.986;102.623;0
+Gaocang;24.322;102.522;0
+#CN;Zhejiang
+Gaoyu;30.821;119.608;0
+Gaoqiao;30.525;120.544;0
+Gaoqiao;30.102;119.937;0
+Gaoqiao;29.908;121.454;0
+Gaobu;30.009;120.664;0
+Ganyao;30.889;120.885;0
+Ganpu;30.393;120.890;0
+Ganlin;29.521;120.714;0
+Ganlan;30.103;122.137;0
+Ganjiang;28.161;121.351;0
+Gaoxiang;29.928;119.591;0
+Gaojia;29.004;119.029;0
+Gaochengtou;29.583;120.061;0
+Gaoqiao;28.589;121.228;0
+Gaohong;30.320;119.721;0
+Gaibei;30.140;120.888;0
+Gao’er;28.924;120.581;0
+Gaohu;28.337;120.218;0
+Gaoshi;28.264;120.126;0
+#CO;Boyacá
+Garagoa;5.082;-73.363;111
+San Luis de Gaceno;4.821;-73.169;26
+Gámeza;5.803;-72.806;17
+Gachantivá;5.757;-73.540;5
+#CO;Cesar Department
+Gamarra;8.323;-73.742;124
+#CO;Cundinamarca
+Gachancipá;4.991;-73.872;113
+Gachetá;4.819;-73.637;41
+Gachalá;4.692;-73.520;17
+Gama;4.763;-73.611;6
+#CO;Meta Department
+Puerto Gaitán;4.313;-72.082;59
+#CO;Santander Department
+Galán;6.638;-73.289;11
+Gámbita;5.946;-73.344;7
+#CO;Tolima Department
+Gaitania;3.150;-75.817;110
+#CU;Ciego de Ávila Province
+Gaspar;21.740;-78.544;0
+#CV;Ribeira Grande
+Garça de Cima;17.114;-25.165;11
+#CV;Santa Catarina
+Achada Galego;15.093;-23.683;10
+#CV;São Domingos
+Água de Gato;15.035;-23.582;9
+#CV;São Filipe
+Galinheiros;14.999;-24.444;7
+#CY;Nicosia
+Galáta;34.997;32.899;7
+#DE;Baden-Wurttemberg
+Gaildorf;49.000;9.770;126
+Gärtringen;48.642;8.901;118
+Gammertingen;48.252;9.223;68
+Gaienhofen;47.683;8.983;32
+Gailingen;47.697;8.756;30
+Gaiberg;49.366;8.750;24
+Gammelshausen;48.640;9.651;14
+#DE;Bavaria
+Gaimersheim;48.807;11.368;108
+Garching an der Alz;48.135;12.582;88
+Gangkofen;48.437;12.564;66
+Gablingen;48.450;10.817;47
+Gars;48.154;12.278;38
+Gaißach;47.750;11.583;30
+Gaukönigshofen;49.633;10.000;23
+Gachenbach;48.500;11.233;23
+Gammelsdorf;48.550;11.950;15
+Gadheim;49.846;9.906;13
+Gattendorf;50.322;11.998;12
+Gallmersgarten;49.450;10.267;8
+Gädheim;50.033;10.350;0
+#DE;Brandenburg
+Gartz;53.208;14.392;25
+#DE;Hesse
+Gallus;50.100;8.630;420
+#DE;Lower Saxony
+Garrel;52.955;8.026;123
+Bad Gandersheim;51.872;10.025;111
+Garbsen-Mitte;52.427;9.604;75
+Viewegs Garten;52.258;10.538;34
+Gartenstadt;52.235;10.506;20
+Garstedt;53.285;10.161;15
+Gartow;53.025;11.462;14
+Garlstorf;53.237;10.101;11
+Gandesbergen;52.760;9.226;5
+#DE;Mecklenburg-Vorpommern
+Gadebusch;53.702;11.117;60
+Gägelow;53.686;11.896;27
+Garz;54.318;13.351;20
+Matzlow-Garwitz;53.447;11.704;7
+Ganzlin;53.383;12.249;6
+Gallin;53.510;12.124;6
+Galenbeck;53.620;13.705;0
+#DE;North Rhine-Westphalia
+Gangelt;50.992;5.998;115
+#DE;Rheinland-Pfalz
+Gartenstadt;49.459;8.404;177
+Gau-Algesheim;49.957;8.016;66
+Gau-Odernheim;49.785;8.194;37
+Gau-Bickelheim;49.835;8.021;21
+Gau-Bischofsheim;49.916;8.273;20
+Gabsheim;49.828;8.176;8
+Gau-Weinheim;49.846;8.048;7
+Gauersheim;49.660;8.072;7
+Gackenbach;50.367;7.867;6
+Gau-Heppenheim;49.742;8.173;6
+Gaugrehweiler;49.700;7.867;6
+Gamlen;50.233;7.200;6
+Gappenach;50.273;7.345;4
+Galenberg;50.433;7.200;2
+#DE;Saxony
+Gablenz;51.533;14.667;20
+Gahlenz;50.826;13.211;9
+#DE;Saxony-Anhalt
+Gardelegen;52.525;11.395;119
+Gatersleben;51.822;11.287;26
+Groß Garz;52.933;11.610;9
+#DE;Schleswig-Holstein
+Gadeland;54.056;10.025;57
+Gartenstadt;54.093;9.970;53
+Garding;54.331;8.781;31
+Galmsbüll;54.750;8.750;7
+Gammelby;54.500;9.793;6
+Gaushorn;54.195;9.225;2
+#DE;State of Berlin
+Gatow;52.483;13.183;35
+#DE;Thuringia
+Gaberndorf;50.997;11.276;16
+Sankt Gangloff;50.855;11.894;13
+Gangloffsömmern;51.189;10.943;12
+Gamstädt;50.949;10.885;7
+Garnsdorf;50.640;11.346;6
+Gauern;50.783;12.200;2
+#DJ;Dikhil
+Gâlâfi;11.716;41.836;18
+#DK;Capital Region
+Gammel Virum;55.790;12.470;150
+Ganløse;55.791;12.264;28
+#DK;Central Jutland
+Galten;56.159;9.917;49
+#DK;North Denmark
+Gandrup;57.057;10.181;16
+#DK;Zealand
+Gadstrup;55.569;12.095;20
+#DO;Baoruco Province
+Galván;18.502;-71.343;60
+#DO;Espaillat Province
+Gaspar Hernández;19.627;-70.278;65
+#DO;San Cristóbal
+Cambita Garabitos;18.455;-70.199;134
+#DO;Santiago Province
+Pedro García;19.592;-70.653;15
+#EC;Carchi
+San Gabriel;0.594;-77.831;145
+García Moreno;0.560;-77.948;0
+#EC;Esmeraldas
+Galera;0.817;-80.046;0
+#EC;Imbabura
+Vacas Galindo;0.304;-78.567;0
+#EH;
+Bir Ganduz;21.603;-16.450;46
+#ES;Andalusia
+La Gangosa Vistasol;36.806;-2.622;98
+Garrucha;37.181;-1.823;69
+Alcalá de los Gazules;36.462;-5.724;56
+Gádor;36.953;-2.493;30
+El Gastor;36.855;-5.323;19
+Gaucín;36.518;-5.316;18
+Galera;37.743;-2.552;11
+El Garrobo;37.626;-6.172;8
+Galaroza;37.929;-6.707;0
+#ES;Aragon
+Villanueva de Gállego;41.769;-0.824;38
+Gallur;41.868;-1.316;29
+Villamayor de Gállego;41.686;-0.772;28
+San Mateo de Gállego;41.830;-0.766;25
+Gurrea de Gállego;42.015;-0.761;17
+Sallent de Gállego;42.771;-0.334;13
+Gallocanta;40.996;-1.508;1
+Galve;40.656;-0.882;1
+Santa Eulalia de Gállego;42.287;-0.761;1
+Gargallo;40.836;-0.584;1
+#ES;Basque Country
+Gasteiz / Vitoria;42.850;-2.673;2574
+Gatika;43.363;-2.873;14
+San Pedro Galdames;43.250;-3.100;8
+Gaztelu;43.116;-2.024;2
+Leintz-Gatzaga;42.987;-2.569;0
+Gabiria;43.049;-2.280;0
+Gaintza;43.053;-2.133;0
+#ES;Canary Islands
+Garachico;28.778;-17.765;60
+Garachico;28.374;-16.763;60
+Garafía;28.817;-17.933;19
+#ES;Castille and León
+Gamonal;42.357;-3.673;600
+Galende;42.104;-6.663;13
+Garrafe de Torío;42.733;-5.524;11
+Gallegos del Río;41.735;-6.174;7
+Gavilanes;40.278;-4.853;7
+San Felices de los Gallegos;40.850;-6.708;6
+Garcihernández;40.861;-5.436;6
+Galindo y Perahuy;40.944;-5.874;5
+Pobladura de Pelayo García;42.306;-5.686;5
+Galinduste;40.663;-5.540;5
+Garray;41.816;-2.446;5
+Pozal de Gallinas;41.318;-4.839;5
+Galisancho;40.744;-5.555;5
+Garcillán;40.978;-4.266;4
+San Pedro de Gaíllos;41.227;-3.809;4
+Gallegos de Argañán;40.631;-6.702;4
+Garcibuey;40.516;-5.994;2
+Villaseco de los Gamitos;41.036;-6.113;2
+Gajates;40.783;-5.365;2
+Villar de Gallimazo;40.954;-5.288;2
+Santa Gadea del Cid;42.715;-3.059;2
+Gallegos del Pan;41.600;-5.581;2
+Gallegos de Hornija;41.610;-5.098;2
+San García de Ingelmos;40.769;-5.115;1
+Gamones;41.467;-6.176;1
+Gallegos;41.075;-3.786;1
+Garcirrey;40.900;-6.131;1
+Gallegos de Sobrinos;40.717;-5.112;1
+Garganta del Villar;40.450;-5.104;1
+Domingo García;41.115;-4.379;0
+Gatón de Campos;42.050;-4.981;0
+Galbarros;42.527;-3.438;0
+#ES;Castille-La Mancha
+Gálvez;39.702;-4.272;34
+Gamonal;39.961;-4.962;10
+Galápagos;40.693;-3.335;8
+Villar de Domingo García;40.237;-2.291;3
+Gabaldón;39.617;-1.933;2
+Castillo de Garcimuñoz;39.659;-2.380;2
+Gascueña;40.299;-2.519;2
+Galve de Sorbe;41.217;-3.183;1
+Garaballa;39.817;-1.367;1
+Rillo de Gallo;40.866;-1.937;1
+Gajanejos;40.841;-2.892;1
+Gascueña de Bornova;41.142;-3.019;1
+Casas de Garcimolina;40.000;-1.417;0
+Casas de San Galindo;40.872;-2.958;0
+#ES;Catalonia
+Sant Gervasi - Galvany;41.398;2.143;470
+la Garriga;41.683;2.283;150
+Gandesa;41.054;0.439;30
+La Galera;40.681;0.463;8
+Garriguella;42.344;3.065;7
+Garcia;41.133;0.650;5
+Garrigàs;42.193;2.954;3
+Gallifa;41.692;2.113;2
+Garrigoles;42.100;3.033;0
+#ES;Extremadura
+La Garrovilla;38.920;-6.477;24
+Garrovillas;39.711;-6.550;21
+Galisteo;39.976;-6.268;20
+Gata;40.238;-6.597;18
+Guijo de Galisteo;40.094;-6.410;15
+Garganta la Olla;40.110;-5.777;12
+Garcíaz;39.413;-5.628;9
+Garlitos;38.880;-5.048;7
+La Garganta;40.329;-5.823;6
+Garbayuela;39.050;-4.999;5
+Villasbuenas de Gata;40.179;-6.626;5
+Gargantilla;40.248;-5.921;4
+Gargüera;40.061;-5.928;2
+Robledillo de Gata;40.322;-6.471;2
+Garvín;39.720;-5.347;1
+#ES;Galicia
+As Pontes de García Rodríguez;43.453;-7.852;114
+#ES;La Rioja
+Galilea;42.347;-2.236;3
+Galbárruli;42.622;-2.961;1
+Gallinero de Cameros;42.172;-2.618;0
+#ES;Madrid
+Gaztambide;40.435;-3.715;230
+Garganta de los Montes;40.920;-3.684;4
+Gascones;41.018;-3.642;2
+#ES;Murcia
+Los Gabatos;37.633;-1.000;56
+#ES;Navarre
+Galar;42.761;-1.699;14
+Garínoain;42.600;-1.644;5
+Garralda;42.948;-1.286;2
+Garde;42.789;-0.926;2
+Gallipienzo;42.525;-1.411;2
+Garaioa;42.933;-1.233;0
+#ES;Valencia
+Gata de Gorgos;38.774;0.085;53
+Real de Gandía;38.948;-0.192;19
+Palma de Gandía;38.927;-0.220;17
+Gavarda;39.083;-0.550;12
+Gaibiel;39.933;-0.483;2
+Vall de Gallinera;38.823;-0.242;0
+#ET;Somali
+Gashamo Hawd Somali Ethiopia;8.120;45.346;29
+Garanuugle;8.224;45.814;2
+#ET;Āfar
+Gawanē;10.167;40.647;113
+#FR;Auvergne-Rhône-Alpes
+Gaillard;46.185;6.207;117
+Gannat;46.100;3.198;61
+Saint-Galmier;45.598;4.311;55
+Châteauneuf-de-Galaure;45.230;4.958;19
+Le Monastier-sur-Gazeille;44.933;4.000;18
+Château-Gaillard;45.972;5.304;17
+Livet-et-Gavet;45.108;5.933;15
+La Garde-Adhémar;44.397;4.758;12
+Garnat-sur-Engièvre;46.634;3.663;7
+Garnerans;46.208;4.842;6
+La Motte-de-Galaure;45.197;4.907;6
+Saint-Thomas-la-Garde;45.567;4.080;5
+#FR;Bourgogne-Franche-Comté
+Garchizy;47.048;3.096;39
+Fontaine-la-Gaillarde;48.220;3.379;5
+#FR;Brittany
+Ergué-Gabéric;47.997;-4.024;73
+La Gacilly;47.765;-2.132;25
+Montreuil-le-Gast;48.247;-1.727;18
+Gaël;48.133;-2.222;15
+Pleumeur-Gautier;48.802;-3.157;12
+Gahard;48.298;-1.520;10
+Garlan;48.602;-3.757;9
+Gâvres;47.694;-3.354;8
+Gausson;48.300;-2.754;6
+La Chapelle-Gaceline;47.784;-2.107;5
+#FR;Centre-Val de Loire
+Gallardon;48.526;1.693;36
+Saint-Gaultier;46.635;1.413;20
+Bazoches-les-Gallerandes;48.165;2.043;14
+Armenonville-les-Gâtineaux;48.544;1.647;12
+Gasville-Oisème;48.470;1.538;12
+Thiron Gardais;48.317;0.983;12
+Garnay;48.705;1.337;10
+Gâtelles;48.544;1.287;10
+Marcilly-en-Gault;47.466;1.874;8
+Saint-Laurent-en-Gâtines;47.587;0.778;8
+Gas;48.567;1.667;7
+Landes-le-Gaulois;47.654;1.184;6
+Chailly-en-Gâtinais;47.947;2.543;6
+Le Gault-Saint-Denis;48.233;1.483;6
+Sceaux-du-Gâtinais;48.106;2.596;5
+#FR;Corsica
+San-Gavino-di-Carbini;41.721;9.148;8
+#FR;Grand Est
+Gambsheim;48.692;7.883;41
+Gandrange;49.271;6.125;25
+Galfingue;47.706;7.224;6
+Gaye;48.684;3.805;6
+Gavisse;49.432;6.287;5
+#FR;Hauts-de-France
+Gauchy;49.828;3.274;57
+Gamaches;49.986;1.556;31
+Gauchin-Verloingt;50.396;2.312;9
+Gandelu;49.094;3.184;6
+#FR;New Aquitaine
+Gan;43.229;-0.387;54
+Bessines-sur-Gartempe;46.109;1.368;28
+Galgon;44.991;-0.272;27
+Gaillan-en-Médoc;45.325;-0.955;21
+Gabarret;43.986;0.011;16
+Garat;45.626;0.263;15
+Gardonne;44.836;0.333;15
+Meilhan-sur-Garonne;44.521;0.033;15
+Bussière-Galant;45.627;1.036;14
+Montlieu-la-Garde;45.250;-0.250;14
+Fourques-sur-Garonne;44.449;0.158;13
+Garlin;43.561;-0.272;13
+Gauriaguet;45.043;-0.397;10
+Gamarde-les-Bains;43.733;-0.874;10
+Mazières-en-Gâtine;46.533;-0.323;9
+Gauriac;45.068;-0.613;9
+Sérignac-sur-Garonne;44.214;0.485;9
+Vicq-sur-Gartempe;46.721;0.862;8
+Vernoux-en-Gâtine;46.636;-0.513;7
+Le Pian-sur-Garonne;44.586;-0.212;7
+Condat-sur-Ganaveix;45.467;1.594;6
+Château-Garnier;46.259;0.425;6
+Lestiac-sur-Garonne;44.693;-0.374;6
+Gabaston;43.360;-0.208;6
+Caumont-sur-Garonne;44.439;0.181;6
+Garindein;43.209;-0.906;6
+Saint-Paul-en-Gâtine;46.633;-0.616;5
+#FR;Normandy
+Gaillon;49.161;1.340;68
+Gasny;49.092;1.603;31
+Gainneville;49.518;0.262;24
+Gacé;48.793;0.296;22
+Garennes-sur-Eure;48.911;1.438;18
+Gavray;48.911;-1.351;15
+Gaillefontaine;49.654;1.615;15
+Saint-Aubin-sur-Gaillon;49.147;1.329;15
+Sainte-Gauburge-Sainte-Colombe;48.717;0.431;13
+Saint-Gatien-des-Bois;49.350;0.183;12
+Saint-Pierre-la-Garenne;49.147;1.396;9
+Gauciel;49.033;1.242;9
+Sainte-Geneviève-lès-Gasny;49.083;1.585;7
+Le Pin-la-Garenne;48.443;0.547;7
+Saint-Germain-le-Gaillard;49.486;-1.782;6
+Gatteville-le-Phare;49.687;-1.285;6
+Gauville-la-Campagne;49.045;1.090;6
+Garcelles-Secqueville;49.099;-0.290;5
+Garencières;48.956;1.265;5
+#FR;Occitanie
+Gaillac;43.902;1.897;126
+Saint-Orens-de-Gameville;43.552;1.534;126
+Saint-Gaudens;43.108;0.723;122
+Portet-sur-Garonne;43.523;1.405;98
+Rochefort-du-Gard;43.975;4.690;63
+Garons;43.768;4.428;40
+Ganges;43.934;3.708;40
+Argelès-Gazost;43.003;-0.099;35
+Verdun-sur-Garonne;43.854;1.234;33
+Saint-Jean-du-Gard;44.105;3.886;29
+Les Salles-du-Gardon;44.207;4.035;28
+Vic-la-Gardiole;43.491;3.797;28
+Gallargues-le-Montueux;43.717;4.167;25
+Gagnac-sur-Garonne;43.700;1.375;18
+Vers-Pont-du-Gard;43.967;4.533;17
+Saint-Mamert-du-Gard;43.888;4.189;12
+Le Garric;44.010;2.162;12
+Gaillac-Toulza;43.255;1.471;11
+Gardouch;43.391;1.684;11
+Castillon-du-Gard;43.970;4.554;11
+Capdenac-Gare;44.576;2.081;11
+Garidech;43.711;1.560;11
+Mercus-Garrabet;42.878;1.629;11
+Gagnières;44.307;4.129;10
+Cierp-Gaud;42.917;0.633;10
+Gaujac;44.079;4.579;9
+Galan;43.222;0.408;8
+Roquefort-sur-Garonne;43.165;0.974;8
+Gabian;43.513;3.272;7
+Ganac;42.947;1.563;7
+Gajan;43.897;4.215;7
+Saint-Gauzens;43.747;1.899;7
+Saint-Bonnet-du-Gard;43.927;4.544;6
+Gargas;43.757;1.468;6
+Galargues;43.771;4.022;6
+Garrigues-Sainte-Eulalie;43.983;4.317;6
+Garganvillar;43.979;1.068;5
+#FR;Pays de la Loire
+La Garnache;46.892;-1.832;38
+La Gaubretière;46.943;-1.065;27
+Quelaines-Saint-Gault;47.933;-0.800;18
+Saint-Denis-de-Gastines;48.342;-0.858;18
+Le Gâvre;47.521;-1.748;10
+Chemiré-le-Gaudin;47.929;-0.017;9
+Sougé-le-Ganelon;48.318;-0.030;8
+Gesnes-le-Gandelin;48.355;0.019;8
+Saint-Georges-le-Gaultier;48.297;-0.106;6
+Saint-Cyr-des-Gâts;46.569;-0.883;5
+#FR;Provence-Alpes-Côte d'Azur
+Gairaut;43.739;7.262;83
+Gambetta;43.698;7.252;69
+La Gaude;43.722;7.153;66
+Garéoult;43.328;6.046;53
+Gattières;43.760;7.176;37
+Gargas;43.902;5.358;32
+Châteauneuf-de-Gadagne;43.927;4.945;30
+Gassin;43.229;6.585;29
+La Garde-Freinet;43.317;6.469;18
+#FR;Île-de-France
+Gargenville;48.988;1.812;70
+La Ferté-Gaucher;48.783;3.307;46
+Garancières;48.823;1.755;24
+Gambais;48.774;1.672;22
+La Chapelle-Gauthier;48.549;2.898;14
+Gazeran;48.633;1.771;12
+Galluis;48.797;1.794;11
+Beaumont-du-Gâtinais;48.139;2.479;11
+Saint-Martin-la-Garenne;49.041;1.689;8
+Gaillon-sur-Montcient;49.033;1.900;7
+Gastins;48.629;3.020;6
+#GA;Ogooué-Maritime
+Gamba;-2.650;10.000;126
+#GB;England
+Garforth;53.792;-1.381;148
+Catterick Garrison;54.377;-1.722;118
+Lancaster Gate;51.513;-0.185;110
+Gascoigne;51.532;0.083;108
+Garstang;53.901;-2.774;95
+Garston;51.689;-0.395;73
+Garswood;53.489;-2.672;62
+Gateacre;53.383;-2.861;48
+Gamlingay;52.156;-0.193;32
+Galgate;53.994;-2.792;25
+Gargrave;53.984;-2.105;18
+Shotley Gate;51.958;1.269;15
+Garsington;51.716;-1.161;13
+Gainford;54.547;-1.736;11
+Stoke Gabriel;50.403;-3.621;11
+Gawcott;51.981;-1.010;8
+Gawsworth;53.232;-2.170;7
+Gazeley;52.249;0.518;7
+Little Gaddesden;51.810;-0.562;6
+Garboldisham;52.395;0.947;5
+East Garston;51.489;-1.479;5
+Gayhurst;52.114;-0.763;0
+#GB;Northern Ireland
+Garvagh;54.983;-6.667;14
+#GB;Scotland
+Galashiels;55.615;-2.807;101
+Galston;55.601;-4.382;47
+Gartcosh;55.888;-4.082;21
+Garelochhead;56.082;-4.829;21
+Gatehouse of Fleet;54.882;-4.184;10
+Gargunnock;56.125;-4.083;8
+Gardenstown;57.672;-2.338;7
+Gauldry;56.405;-3.011;7
+Garmouth;57.665;-3.109;6
+Boat of Garten;57.250;-3.756;5
+#GB;Wales
+Gaerwen;53.221;-4.274;16
+#GE;Abkhazia
+Gagra;43.279;40.271;118
+Gali;42.627;41.736;75
+Gantiadi;43.381;40.079;52
+Ganakhleba;42.935;41.282;9
+Gagida;42.493;41.578;7
+Ganakhleba;42.524;41.651;5
+#GE;Kvemo Kartli
+Gardabani;41.460;45.090;124
+#GM;Central River
+Galleh Manda;13.433;-14.783;19
+#GM;Upper River
+Gambissar;13.317;-13.950;134
+Garawol;13.417;-13.950;105
+#GN;Boké Region
+Gaoual;11.750;-13.200;75
+#GR;Attica
+Galatás;37.496;23.449;22
+#GR;Central Greece
+Galaxídhion;38.381;22.380;26
+#GR;Central Macedonia
+Galátista;40.468;23.280;25
+Galatádes;40.756;22.281;25
+Gallikós;40.858;22.876;10
+Gázoros;41.026;23.776;9
+Garéfeion;41.028;22.046;7
+Ganóchora;40.309;22.496;6
+#GR;Crete
+Gázi;35.325;25.067;126
+Galatás;35.499;23.963;32
+Gállos;35.347;24.452;9
+Galiá;35.078;24.870;9
+Agía Galíni;35.097;24.688;6
+#GR;Epirus
+Gardíki;39.359;20.565;7
+#GR;Ionian Islands
+Gaïtánion;37.791;20.874;19
+Gastoúri;39.561;19.898;7
+Káto Garoúna;39.539;19.865;6
+Gáïos;39.197;20.186;5
+#GR;Peloponnese
+Gargaliánoi;37.065;21.638;69
+#GR;South Aegean
+Gávrio;37.884;24.737;8
+#GR;West Greece
+Gastoúni;37.850;21.250;81
+Galatás;38.357;21.562;11
+Gavaloú;38.529;21.532;10
+#GR;West Macedonia
+Galatiní;40.320;21.551;21
+#GT;Huehuetenango
+San Gaspar Ixchil;15.388;-91.726;6
+#GT;Suchitepeque
+San Gabriel;14.511;-91.507;41
+#HK;Eastern District
+Fullview Garden;22.263;114.252;92
+Aldrich Garden;22.281;114.229;86
+Harmony Garden;22.266;114.249;67
+Kornhill Garden;22.285;114.216;56
+Cheerful Garden;22.263;114.251;54
+New Jade Garden;22.264;114.237;44
+Bedford Garden;22.290;114.205;40
+Fortress Garden;22.287;114.194;39
+Healthy Gardens;22.292;114.204;25
+#HK;Kowloon City
+Chong Chien Court - Wyler Gardens;22.318;114.192;67
+#HK;Sham Shui Po District
+Banyan Garden;22.335;114.148;65
+#HK;Southern District
+Pokfulam Gardens;22.258;114.138;30
+#HK;Wong Tai Sin District
+Tsui Chuk Garden;22.346;114.188;101
+Rhythm Garden;22.336;114.203;90
+Grand View Garden;22.341;114.208;66
+Galaxia;22.341;114.202;60
+Kai Tak Garden;22.338;114.195;39
+#HK;Yau Tsim Mong District
+Charming Garden;22.314;114.165;113
+Prosperous Garden;22.310;114.168;41
+#HN;Valle Department
+Jícaro Galán;13.532;-87.439;14
+#HR;Bjelovar-Bilogora
+Garešnica;45.574;16.941;33
+Garešnički Brestovac;45.609;16.950;8
+#HR;Brod-Posavina
+Garčin;45.183;18.183;7
+#HR;County of Osijek-Baranja
+Gat;45.706;18.326;6
+Gašinci;45.335;18.316;6
+#HR;Istria
+Galižana;44.932;13.869;16
+#HR;Međimurje
+Gardinovec;46.427;16.558;8
+#HR;Split-Dalmatia
+Gala;43.724;16.706;8
+Gata;43.467;16.700;6
+#HR;Zadar
+Galovac;44.071;15.393;13
+#HR;Zagreb County
+Galgovo;45.743;15.750;7
+#HT;Ouest
+Anse à Galets;18.834;-72.866;72
+#HU;Bekes County
+Gádoros;46.667;20.600;40
+#HU;Budapest
+Ganztelep;47.430;19.227;38
+Ganzkertváros;47.419;19.215;34
+Ganznegyed;47.488;19.100;14
+#HU;Bács-Kiskun
+Gara;46.032;19.043;27
+#HU;Fejér
+Gárdony;47.209;18.636;81
+#HU;Nógrád
+Galgaguta;47.851;19.388;6
+#HU;Pest County
+Galgahévíz;47.617;19.567;25
+Galgamácsa;47.696;19.387;18
+Galgagyörk;47.743;19.376;9
+#ID;Bali
+Banjar Gablogan;-8.511;115.029;0
+Banjar Galiran;-8.130;115.074;0
+#ID;Banten
+Gajrug;-6.527;106.380;0
+Ganjur Girang;-6.403;105.980;0
+Garawati;-6.364;106.119;0
+Garokgek;-6.311;106.032;0
+Gardutanjak;-6.313;106.101;0
+Gajahmada;-6.379;106.012;0
+#ID;Central Java
+Gandrungmangu;-7.520;108.854;0
+Garbi;-7.502;109.215;0
+Gambarsari;-7.531;109.201;0
+Gambarjati;-7.537;109.129;0
+Gambolempuk;-7.568;109.232;0
+Krajan Gajahmati;-6.762;111.046;0
+Gayam;-7.220;111.456;0
+Galuk;-7.110;111.487;0
+Gapuk;-7.033;111.334;0
+Gandrungmanis Lor;-7.529;108.857;0
+Gawanan;-6.534;111.049;0
+Krajan Gajihan;-6.580;111.002;0
+Gaplokan;-6.895;111.272;0
+Gandik;-6.721;111.376;0
+Garang;-6.723;111.403;0
+Gayam;-6.747;111.478;0
+Krajan Gandrirejo;-6.729;111.566;0
+Gayamsari;-7.438;108.732;0
+Gambiran;-6.799;111.495;0
+Gayamdesa;-6.926;111.542;0
+Gading Barat;-6.880;111.560;0
+Ganggawang;-7.164;108.817;0
+Gandoang;-7.167;108.844;0
+#ID;East Java
+Gayam;-7.164;114.331;0
+Garahan;-8.212;113.892;0
+Gapura;-6.997;113.956;0
+Gangseyan;-6.943;112.946;0
+Gandusari;-8.130;111.704;0
+Gandusari;-8.046;112.303;0
+Ganding;-7.039;113.689;0
+Gampang;-6.956;112.299;0
+Gambirono;-8.199;113.519;0
+Galis;-7.156;113.554;0
+Gadang;-8.012;112.628;0
+Gading;-8.102;112.635;0
+Ganjaran;-8.141;112.615;0
+Gayam;-7.176;111.714;0
+Gapluk;-7.205;111.662;0
+Gambuhan Kidul;-7.039;112.398;0
+Gajah;-7.112;112.453;0
+Gasri;-8.116;113.112;0
+Gambor Krajan;-8.338;114.244;0
+Gaplek;-8.129;113.627;0
+Gambiran Wetan;-8.155;113.809;0
+Gaplak;-8.219;114.347;0
+Gadingrejo;-8.236;113.435;0
+Gayasan Kulon;-8.266;113.663;0
+Gambangan;-8.032;113.769;0
+Gadon;-6.802;111.833;0
+Gampeng;-6.936;112.453;0
+Gayam;-8.235;111.451;0
+Gajahrejo Krajan;-8.341;112.649;0
+Gampingan;-8.308;112.847;0
+Gabahan;-8.019;111.453;0
+Gandekan;-8.083;111.998;0
+Gading;-8.292;111.697;0
+Gandu;-8.089;111.603;0
+Krajan Gading;-8.022;111.594;0
+Gajah;-8.046;111.602;0
+Gandong;-8.142;111.792;0
+Gambang;-8.135;111.771;0
+Gador;-8.091;111.810;0
+Gajah;-8.093;111.856;0
+Gagah;-7.107;113.595;0
+Galis Dua;-7.113;113.644;0
+Galis;-6.967;113.221;0
+Ganjur;-6.981;113.860;0
+Galtek;-7.073;114.029;0
+Gapurana Daya;-7.074;113.988;0
+Gapura;-6.947;113.997;0
+#ID;East Nusa Tenggara
+Galubakul;-9.621;119.567;0
+Gayabaru;-10.844;123.058;0
+Gayak;-8.377;123.296;0
+#ID;Lampung
+Gadingrejo;-5.372;105.062;0
+#ID;North Maluku
+Galela;1.823;127.789;88
+#ID;North Sumatra
+Onan Ganjang Satu;2.159;98.630;0
+#ID;South Kalimantan
+Gambut;-3.396;114.675;0
+#ID;West Java
+Garisul;-6.505;106.496;0
+Gardu;-7.076;108.385;0
+Garawangi;-6.999;108.539;0
+Garajati;-7.050;108.638;0
+Gadog;-7.794;108.438;0
+Galumpit;-7.212;106.623;0
+Gawul;-7.660;108.079;0
+Garunggang;-7.466;108.223;0
+Gareba;-7.201;108.369;0
+Gandapura;-7.392;108.422;0
+Garahaji;-7.050;108.611;0
+Garunggang;-7.205;108.442;0
+#ID;West Nusa Tenggara
+Ganti Dua;-8.769;116.395;0
+#ID;West Sulawesi
+Galunggalung;-3.489;118.896;0
+#ID;West Sumatra
+Ujung Gading;0.273;99.558;0
+#IL;Central District
+Gan Yoshiya;32.349;34.994;10
+Bet Gamli’él;31.856;34.762;10
+Gannot Hadar;32.320;34.901;10
+Ga‘ash;32.229;34.824;8
+Gan Shlomo;31.879;34.800;7
+#IL;Haifa
+Gan Shmu’el;32.452;34.950;9
+#IL;Northern District
+Gan Ner;32.529;35.337;27
+Gal‘ed;32.557;35.076;6
+#IL;Southern District
+Be'er Ganim;31.700;34.610;13
+Nir Gallim;31.825;34.683;13
+#IN;Andaman and Nicobar
+Garacharma;11.614;92.704;144
+#IN;Andhra Pradesh
+Gavaravaram;16.716;81.083;100
+Gajapatinagaram;18.279;83.336;57
+Ganguvāda;18.667;84.117;21
+#IN;Assam
+Gutlong Gaon;26.653;92.816;109
+Chatibor Gaon;26.518;90.523;82
+Kumar Kaibarta Gaon;26.751;94.236;81
+Bahbari Gaon;27.481;95.326;68
+Digaru Gaon;26.156;91.987;58
+Barua Bari Gaon;26.118;91.966;54
+Charingia Gaon;26.733;94.146;51
+Garal;26.139;91.607;44
+Nowsolia Gaon;26.731;94.186;43
+Kachujan Gaon;27.498;95.364;32
+Garamur;26.949;94.172;0
+#IN;Bihar
+Gauharpur;25.543;85.235;27
+#IN;Chhattisgarh
+Gandai;21.667;81.100;133
+Rāmānuj Ganj;23.806;83.700;119
+Gariāband;20.633;82.062;105
+#IN;Delhi
+Maidan Garhi;28.500;77.206;111
+#IN;Gujarat
+Gamdi;22.572;72.968;146
+Galpadar;23.097;70.125;132
+#IN;Haryana
+Garhi Harsāru;28.445;76.939;79
+#IN;Himachal Pradesh
+Gagret;31.658;76.061;38
+#IN;Jammu and Kashmir
+Rakh Gadi Garh;32.669;74.839;76
+Gagarzoo;34.108;74.770;12
+#IN;Jharkhand
+Gamhāria;22.809;86.103;75
+#IN;Karnataka
+Gargeswari;12.239;76.895;53
+#IN;Madhya Pradesh
+Gautampura;22.987;75.519;146
+Garhi;25.045;79.688;136
+Gamharia;23.860;78.814;80
+Gandhīsāgar Colony;24.690;75.567;72
+Garrā;21.809;80.141;55
+Garha Brahman;23.869;77.357;10
+#IN;Maharashtra
+Gadhinglaj;16.223;74.350;272
+Gandhinagar;16.707;74.300;126
+Ganeshpur;21.150;79.644;92
+#IN;Odisha
+Ganjām;19.387;85.051;117
+#IN;Punjab
+Garhdiwāla;31.741;75.756;76
+Garhi Māhān Singh;31.114;75.879;12
+Kot Garewāl;31.152;75.840;10
+#IN;Rajasthan
+Gajsinghpur;29.660;73.440;100
+Galiākot;23.520;74.020;69
+Garhi;23.590;74.148;52
+#IN;Tamil Nadu
+Gangavalli;11.498;78.650;120
+Ganguvārpatti;10.169;77.697;119
+Gangaikondān;8.858;77.780;108
+Gāndhī Nagar;13.006;80.254;98
+Gandhinagar;12.955;79.141;91
+Gangaikondān;11.539;79.477;64
+Gandipuram;8.180;77.445;61
+#IN;Telangana
+Garimellapadu;17.539;80.622;63
+#IN;Tripura
+Gandhigram;23.892;91.282;146
+Gakulnagar;23.712;91.257;114
+#IN;Uttar Pradesh
+Garhi Pūkhta;29.550;77.309;134
+Ganj Murādābād;26.957;80.184;100
+Garautha;25.572;79.298;95
+Gawān;28.420;78.352;87
+#IN;Uttarakhand
+Gangotri;30.996;78.943;8
+#IN;West Bengal
+Karbala Tea Garden;26.794;89.070;80
+Gangadharpur;22.760;88.220;79
+Tasti Tea Garden;26.648;89.147;56
+#IR;Ardabil Province
+Ganjgāh;37.709;48.258;7
+#IR;Bushehr
+Gargūr;28.871;51.047;10
+Āb Garmak;27.902;52.227;10
+Gāhī;28.546;51.088;5
+#IR;Chaharmahal and Bakhtiari
+Gandomān;31.866;51.154;63
+Gahrū;32.003;50.885;63
+Garm Darreh;32.689;50.816;13
+#IR;East Azerbaijan
+Ajab Shir Military Garrison;37.491;45.926;54
+#IR;Fars
+Galehdār;27.660;52.657;134
+Gachī;29.497;52.563;22
+Galūgāh;28.385;54.352;10
+#IR;Gilan Province
+Gasht;37.182;49.284;18
+Bālā Maḩalleh-ye Gafsheh;37.338;49.817;15
+Gālesh Kalām;37.208;50.250;7
+#IR;Golestan
+Gadamābād;37.259;55.146;82
+Gaz-e Gharbī;36.741;53.959;19
+Gāmīshlī Yelqī;36.988;54.549;15
+#IR;Hamadan Province
+Gamasb;34.038;48.462;11
+Gareh Choghā;34.340;48.099;6
+#IR;Hormozgan
+Garūk;26.588;57.094;40
+Gabrānī;27.001;57.083;8
+Gazdān;25.766;57.796;7
+Gazī;26.072;57.231;5
+#IR;Ilam Province
+Gandāb;33.051;47.264;11
+Gadmeh;33.821;46.499;7
+#IR;Isfahan
+Gavart;32.657;51.818;48
+#IR;Kerman
+Qal‘eh Ganj;27.524;57.881;0
+#IR;Khuzestan
+Gāvmīshābād;32.014;48.848;57
+Gāvmīshābād-e Sharqī;32.365;48.371;26
+#IR;Lorestan Province
+Garāb;33.474;47.236;33
+Gandomīneh;33.354;49.895;14
+#IR;Markazi
+Gāv Khāneh;34.146;49.724;33
+Garakān;34.551;49.962;7
+#IR;Māzandarān
+Gatāb;36.433;52.659;74
+Galūgāh;36.310;52.626;69
+Pol-e Gardan;36.544;53.080;28
+Gālesh Pol;36.583;52.286;14
+Gazanak;35.904;52.225;3
+#IR;North Khorasan
+Garmeh;36.987;56.289;0
+#IR;Razavi Khorasan
+Garū;37.031;59.687;17
+Gajvān;36.579;59.516;12
+#IR;Sistan and Baluchestan
+Galmūrtī;27.482;59.447;103
+Shahrak-e Maskūnī-ye Gawātar;25.164;61.497;7
+Gabūlān;25.499;60.454;6
+#IR;Tehran
+Garmābsard;35.468;52.352;8
+#IS;Capital Region
+Garðabær;64.089;-21.923;114
+#IS;Southern Peninsula
+Garður;64.071;-22.651;14
+#IT;Abruzzo
+Gagliano Aterno;42.126;13.700;3
+Gamberale;41.905;14.208;1
+#IT;Aosta Valley
+Gaby;45.713;7.882;4
+#IT;Apulia
+Galatone;40.147;18.069;142
+Vico del Gargano;41.897;15.957;73
+Gagliano del Capo;39.843;18.370;50
+Rodi Garganico;41.927;15.882;31
+Rignano Garganico;41.679;15.588;20
+Galugnano;40.256;18.215;11
+#IT;Basilicate
+Garaguso;40.549;16.228;10
+Gallicchio;40.292;16.136;8
+#IT;Calabria
+Gasperina;38.740;16.507;18
+Galatro;38.461;16.108;18
+Gagliato;38.676;16.461;4
+#IT;Campania
+Piazza del Galdo-Sant'Angelo;40.774;14.717;57
+San Bartolomeo in Galdo;41.416;15.017;45
+Gaiano;40.755;14.816;10
+Gauro;40.714;14.964;8
+Gallo Matese;41.465;14.225;8
+Gallo;40.942;14.545;5
+Gallo;41.465;14.225;3
+Galluccio;41.352;13.954;1
+#IT;Emilia-Romagna
+Gambettola;44.117;12.337;100
+Gatteo-Sant'Angelo;44.112;12.391;56
+Porto Garibaldi;44.681;12.237;47
+Galeata;43.996;11.911;21
+Cadè-Gaida;44.739;10.516;20
+Gatteo a Mare;44.171;12.435;19
+Gallo;44.731;11.553;17
+San Gabriele-Mondonuovo;44.667;11.583;16
+Gaggio Montano;44.196;10.935;14
+Gaggio;44.635;11.013;13
+Gaiano;44.724;10.173;11
+Gaibanella-Sant'Edigio;44.767;11.650;10
+Gaione;44.758;10.290;10
+Garofano;44.459;11.001;9
+Ganzanigo;44.479;11.656;8
+Gambulaga;44.744;11.791;8
+Gaiofana;44.005;12.569;7
+Gargallo;44.743;10.861;5
+Galliera;44.750;11.394;5
+Gavasseto;44.654;10.676;5
+Gazzola;44.960;9.549;3
+Praticello di Gattatico;44.805;10.475;0
+#IT;Friuli Venezia Giulia
+Galleriano;45.963;13.124;6
+#IT;Lazio
+Ponte Galeria-La Pisana;41.846;12.339;43
+Gallicano nel Lazio;41.864;12.835;38
+Castel Gandolfo;41.749;12.650;37
+Gallese;42.374;12.396;15
+Gavignano Sabino;42.273;12.617;8
+Gavignano;41.699;13.050;8
+Sant'Ambrogio sul Garigliano;41.394;13.869;6
+Sant'Andrea del Garigliano;41.369;13.842;5
+Gallinaro;41.655;13.798;2
+#IT;Liguria
+Garlenda;44.033;8.095;10
+Gattorna;44.431;9.185;7
+Gaiazza;44.505;8.872;6
+#IT;Lombardy
+Gallaratese;45.496;9.112;325
+Busto Garolfo;45.548;8.883;134
+Gardone Val Trompia;45.691;10.186;101
+Gavirate;45.837;8.726;92
+Garlasco;45.195;8.923;86
+Gavardo-Sopraponte;45.589;10.443;83
+Gambolò;45.262;8.858;79
+Gaggiano;45.405;9.035;69
+Garibaldi Repubblica;45.483;9.191;59
+Gandino;45.811;9.898;55
+Galbiate;45.816;9.379;45
+Gazzada Schianno;45.780;8.833;44
+Gambara;45.254;10.294;41
+Padenghe sul Garda;45.508;10.519;38
+Gazzaniga;45.793;9.830;38
+Manerba del Garda;45.550;10.552;38
+Puegnago sul Garda;45.567;10.510;28
+Gazoldo degli Ippoliti;45.200;10.578;27
+Garlate;45.812;9.400;26
+Gallo-Tre Re-Mezzana Corti;45.126;9.122;26
+Gaggino;45.808;8.964;25
+Moniga del Garda;45.527;10.537;24
+Gargnano;45.686;10.659;22
+Garbagnate Monastero;45.773;9.301;22
+Gardone Riviera;45.624;10.567;21
+Corneno-Galliano-Carella Mariaga;45.817;9.267;19
+Gavarno-Tribulina;45.717;9.775;17
+Gadesco-Pieve Delmona;45.158;10.116;16
+Polpenazze del Garda;45.551;10.505;14
+Garbagnate;45.770;9.298;12
+Gavarno Rinnovata;45.725;9.763;12
+Limone sul Garda;45.815;10.793;12
+Galgagnano;45.358;9.445;11
+Gazzuolo;45.062;10.572;10
+Galliate Lombardo;45.785;8.770;9
+Gallignano;45.438;9.838;9
+San Gallo;45.563;10.308;8
+Gaggiolo;45.838;8.910;8
+Gazzo;45.180;10.897;7
+Ganna;45.902;8.826;7
+Garzeno;46.134;9.250;7
+Gardola;45.742;10.719;6
+Gazzane;45.658;10.379;5
+Gaggio;45.745;9.256;5
+Gandosso;45.659;9.889;5
+Gandellino;45.991;9.946;5
+Gabbioneta;45.216;10.220;4
+Castel Gabbiano;45.468;9.718;4
+Gaverina Terme;45.756;9.887;4
+Galliavola;45.098;8.819;2
+Gambarana;45.029;8.763;2
+#IT;Molise
+Gambatesa;41.509;14.912;12
+San Giovanni in Galdo;41.591;14.752;4
+#IT;Piedmont
+Gassino Torinese;45.129;7.829;82
+Gattinara;45.613;8.365;80
+Garino;44.973;7.617;36
+Gaglianico;45.537;8.078;35
+Gattico;45.707;8.520;30
+Garessio;44.207;8.018;26
+Gavi;44.686;8.807;23
+Gabbio-Cereda-Ramate;45.910;8.421;19
+Gargallo;45.729;8.425;19
+Garbagna Novarese;45.389;8.661;13
+Gaiola;44.336;7.409;5
+Gamalero;44.809;8.541;4
+Garbagna;44.780;8.998;4
+Gabiano;45.157;8.195;3
+Garzigliana;44.837;7.374;3
+Gambasca;44.630;7.347;1
+Gavazzana;44.776;8.886;1
+Garadassi;44.754;9.154;0
+#IT;Sardinia
+San Gavino Monreale;39.550;8.791;86
+Santa Teresa Gallura;41.239;9.189;33
+Gavoi;40.161;9.195;27
+Galtellì;40.385;9.612;23
+Gairo Sant'Elena;39.850;9.505;13
+Sant'Antonio di Gallura;40.991;9.302;12
+Gadoni;39.914;9.186;9
+#IT;Sicily
+Priolo Gargallo;37.155;15.182;117
+Gangi;37.796;14.204;64
+Gagliano Castelferrato;37.710;14.535;34
+San Michele di Ganzaria;37.280;14.426;33
+Gaggi;37.860;15.221;31
+Galati Mamertino;38.032;14.771;21
+Giardina Gallotti;37.351;13.523;10
+La Gala;38.118;15.231;8
+Gallina;36.935;15.174;7
+Gallodoro;37.902;15.294;4
+#IT;The Marches
+Gabicce Mare;43.965;12.756;44
+Gallo;43.786;12.713;21
+Ca' Gallo;43.800;12.621;9
+Gadana;43.749;12.622;7
+Gagliole;43.238;13.068;1
+#IT;Trentino-Alto Adige
+Gais;46.837;11.949;18
+Gargazzone;46.585;11.202;14
+Cologna-Gavazzo Nuova;45.913;10.841;7
+Gazzadina;46.129;11.128;6
+Garniga Nuova;46.003;11.087;2
+Ganda;46.555;10.780;2
+Ponte Gardena;46.597;11.531;2
+Torbole sul Garda;45.870;10.876;0
+#IT;Tuscany
+Castelnuovo di Garfagnana;44.113;10.405;50
+Gallicano;44.058;10.442;26
+Gambassi Terme;43.536;10.952;21
+San Romano in Garfagnana;44.169;10.347;14
+Gabella;43.724;10.497;12
+Gaiole in Chianti;43.467;11.434;11
+Galliano;44.017;11.294;10
+Gabbro;43.482;10.442;9
+Gavinana;44.054;10.822;8
+Gavorrano;42.925;10.907;7
+Galleno;43.775;10.721;5
+Castiglione di Garfagnana;44.152;10.412;5
+#IT;Umbria
+Osteria del Gatto;43.285;12.745;14
+#IT;Veneto
+Marcon-Gaggio-Colmello;45.564;12.299;126
+Peschiera del Garda;45.439;10.686;77
+Galliera Veneta;45.667;11.822;67
+Castelnuovo del Garda;45.439;10.760;53
+Peseggia-Gardigiano;45.562;12.179;48
+Garda;45.579;10.718;36
+Galzignano;45.308;11.731;28
+Gambellara;45.460;11.340;26
+Galta;45.391;12.023;23
+Gaiarine;45.881;12.481;19
+Gazzolo-Volpino;45.375;11.313;16
+Gallio;45.885;11.534;15
+Gazzo;45.582;11.707;12
+Gavello;45.025;11.914;10
+Provinciale Gasparona;45.736;11.636;9
+Gaiba;44.946;11.481;8
+Gallese;45.224;11.332;5
+Gambugliano;45.588;11.439;3
+#JM;Saint Andrew Parish
+Mountain View Gardens;17.986;-76.767;103
+#JM;Saint Mary Parish
+Gayle;18.326;-77.010;33
+#JP;Saitama
+Gamō;35.865;139.802;93
+#KE;Garissa County
+Mado Gashi;0.731;39.174;118
+#KE;Kiambu County
+Gatundu;-1.050;36.900;79
+#KE;Kwale County
+Gazi;-4.424;39.506;52
+#KE;Tana River County
+Garsen;-2.266;40.110;72
+#KR;Gangwon-do
+Gangdong;37.729;128.954;0
+#KR;Gyeongsangbuk-do
+Gampo;35.805;129.501;0
+#KR;Jeollabuk-do
+Gangjin;35.530;127.164;0
+#KY;
+Omega Gardens;19.292;-81.327;86
+Tropical Gardens;19.291;-81.349;75
+Coral Gables;19.373;-81.414;38
+#KZ;Atyrau Oblisi
+Maloye Ganyushkino;46.600;49.267;84
+#LI;Gamprin
+Gamprin;47.220;9.509;17
+#LK;Western Province
+Gampaha;7.090;79.993;94
+#LR;Nimba
+Ganta;7.302;-8.531;138
+#LT;Kaunas
+Garliava;54.821;23.871;99
+#LU;Capellen
+Garnich;49.617;5.952;8
+#LU;Luxembourg
+Gare;49.602;6.130;114
+Gasperich;49.586;6.123;102
+#LV;Ropaži Municipality
+Garkalne;57.045;24.420;0
+#MA;Fes-Meknes
+Galaz;34.544;-4.804;0
+#MA;Tanger-Tetouan-Al Hoceima
+Sebt Bni Garfett;35.258;-5.833;113
+#MD;Cahul
+Găvănoasa;45.757;28.385;8
+#MD;Gagauzia
+Gaidar;46.108;28.766;25
+#MK;Bitola
+Ǵavato;41.082;21.137;5
+#MM;Yangon
+Ga Yet La Mi;16.635;95.854;37
+Wa Gauk Taw;16.431;95.952;17
+#MP;Saipan
+Garapan;15.211;145.720;31
+#MR;Gorgol
+Ganki Un;16.214;-13.240;112
+#MU;Rivière du Rempart
+Grand Gaube;-20.006;57.661;77
+#MV;Gaafu Dhaalu Atoll
+Gadhdhoo;0.290;73.457;0
+#MX;Aguascalientes
+Santa María de Gallardo;22.049;-102.115;10
+#MX;Baja California
+Benito García (El Zorrillo);31.671;-116.511;66
+Alfonso Garzón [Granjas Familiares];32.547;-116.617;12
+Pueblo Benito García;30.516;-115.933;10
+#MX;Campeche
+Pablo García;18.619;-90.141;7
+Pablo García;18.077;-90.925;6
+#MX;Chiapas
+Jesús María Garza;16.397;-93.294;67
+Gabriel Esquinca;16.941;-93.176;20
+Galecio Narcia;16.588;-93.021;16
+El Palmar (San Gabriel);16.846;-93.016;15
+Ubilio García;17.084;-91.472;13
+Hermenegildo Galeana;15.553;-93.007;12
+Rafael Pascacio Gamboa;17.918;-93.268;11
+Hermenegildo Galeana;16.577;-93.359;11
+Silvano Gatica;14.960;-92.206;10
+Úrsulo Galván;16.280;-93.415;9
+Galeana;16.225;-92.001;9
+Nueva Galilea;17.318;-91.853;8
+Rivera Galeana;17.126;-92.783;8
+Gabino Vázquez San Sebastián;16.351;-91.937;8
+El Gancho;14.567;-92.259;8
+Hermenegildo Galeana;17.314;-91.792;7
+Garrido Canaval;17.074;-93.027;6
+Galilea;16.610;-92.510;6
+Fracción Galeras;15.054;-92.230;5
+Pablo Galeana;15.571;-92.540;5
+#MX;Chihuahua
+Abdenago C. García;29.992;-107.552;21
+Los García;28.355;-105.428;9
+La Garita;28.146;-105.581;6
+Hermenegildo Galeana;30.113;-107.616;0
+#MX;Coahuila
+Gabino Vázquez (San Luis);25.483;-103.065;10
+Gregorio García (El Taconazo);25.299;-103.252;5
+#MX;Colima
+El Garcero;19.056;-104.231;8
+#MX;Durango
+Juan E. García;25.492;-103.692;25
+Villa Gregorio García;25.753;-103.352;14
+Gabriel Hernández (Mancinas);23.812;-104.024;13
+Gabino Santillán;23.981;-104.595;7
+San Pedro del Gallo;25.565;-104.293;6
+General Máximo García;23.971;-104.817;6
+#MX;Guanajuato
+San Antonio Gallardo;20.628;-100.768;34
+Gasca;20.604;-100.856;18
+Gavia de Rionda;20.833;-101.617;16
+La Gavia;20.394;-100.881;14
+Los Galvanes;21.068;-100.803;14
+Galera de Panales;20.295;-100.815;14
+San Gabriel;21.132;-100.834;14
+Lucio Blanco (Los Gavilanes);21.115;-101.551;12
+Cerrito de Gasca;20.619;-101.063;12
+La Palmita (La Palmita de San Gabriel);20.498;-100.878;12
+San Gabriel y San Ignacio;20.440;-101.608;11
+San Isidro de Gamboa;20.395;-100.527;11
+El Gallinero;21.181;-100.960;11
+Gachupines;21.763;-101.561;10
+La Garrida;20.749;-101.360;9
+La Noria de Gallegos;20.338;-100.785;9
+Santa Cruz de Gamboa;20.389;-100.516;9
+San Vicente de Garma (Garma);20.427;-101.211;9
+El Galomo;21.060;-100.434;9
+Galera de la Grulla;20.635;-101.633;8
+Rancho de Guadalupe (El Gato);20.344;-101.559;8
+Los Galvanes;20.651;-100.711;7
+Ojo de Agua de García;20.789;-100.938;7
+Garabatillo;21.315;-100.749;6
+San Francisco de Horta (El Gato);20.622;-101.530;6
+Las Gallinas;20.751;-100.710;5
+Santa Rosalía de Gavia;20.817;-101.640;5
+Gaytán del Refugio;20.148;-100.667;5
+#MX;Guerrero
+San Isidro Gallinero (El Gallinero);16.881;-99.714;23
+Plan de Gatica;17.130;-99.121;10
+San Pedro y las Garzas;18.089;-100.520;8
+Nuevo Galeana;18.546;-100.628;8
+San Antonio de la Gavia;18.113;-100.378;8
+Garrapatas (Garrapata);17.189;-99.519;8
+Rincón del Gallo (San José Guadalupe);18.274;-100.508;6
+Valle Galeana (El Tamarindo);18.130;-100.239;6
+Pablo Galeana;17.143;-99.696;6
+#MX;Hidalgo
+San Gabriel;20.173;-99.336;26
+Gandho;20.545;-99.688;22
+San Gabriel Azteca;19.880;-98.615;10
+Gargantilla;21.265;-98.958;8
+#MX;Jalisco
+Yahualica de González Gallo;21.180;-102.886;137
+Galaxia Bonito Jalisco;20.505;-103.205;91
+Galaxia la Noria;20.457;-103.419;57
+San Gabriel;19.748;-103.767;46
+San Gabriel;21.018;-103.014;44
+Los Gavilanes;20.569;-103.454;25
+Villa de García Márquez;20.431;-102.495;22
+Gargantillo;20.017;-105.345;11
+La Garita;19.775;-103.122;11
+San Gaspar de los Reyes;21.290;-102.503;9
+Paso de Ganado;19.720;-103.210;6
+San Antonio de la Garza;21.195;-102.093;5
+#MX;Michoacán
+Fraccionamiento Galaxia Tarímbaro;19.762;-101.194;60
+Copándaro de Galeana;19.893;-101.214;31
+Gámbara;18.932;-102.113;30
+Galeana;20.035;-101.572;30
+La Garita;19.477;-100.487;9
+Buenavistilla (La Garita);19.088;-102.628;5
+#MX;Morelos
+San Nicolás Galeana;18.639;-99.212;107
+San Gabriel las Palmas;18.614;-99.347;30
+Bonifacio García;18.718;-99.120;22
+Cliserio Alanís (San Gaspar);18.861;-99.160;21
+Cerritos de García;18.961;-99.183;6
+#MX;México
+Santiago Tianguistenco de Galeana;19.181;-99.468;131
+San Gaspar Tlahuelilpan;19.243;-99.547;85
+San Gaspar Tonatico;18.807;-99.669;76
+Ganzda;19.990;-99.847;24
+San Gabriel Zepayautla;19.013;-99.552;23
+San Gaspar;18.777;-99.549;19
+Pérez de Galeana;19.979;-99.141;18
+Galaxias Toluca;19.398;-99.650;17
+San Gabriel Ixtla;19.259;-100.124;16
+San Gaspar;18.952;-99.701;15
+San Pablo de los Gallos;19.677;-99.246;14
+San Andrés de los Gama;19.037;-99.973;12
+Maxtleca de Galeana;19.029;-99.557;11
+Silverio Galicia García;19.448;-99.622;9
+San Gaspar;19.228;-100.137;9
+San Gabriel;19.889;-99.646;7
+San Gabriel Cuentla;18.968;-100.057;6
+Barrio la Galera (La Galera);19.326;-99.851;6
+#MX;Nayarit
+Gavilán Grande;21.799;-105.293;9
+Ursulo Galván;20.952;-105.341;6
+#MX;Nuevo León
+Galeana;24.825;-100.076;70
+#MX;Oaxaca
+San Gabriel Mixtepec;16.096;-97.082;35
+San José la Garzona;16.680;-96.639;16
+Santa Cruz Bamba y Garrapatero;16.031;-95.424;9
+#MX;Puebla
+San Gabriel Chilac;18.326;-97.347;121
+San Gabriel Tetzoyocán;18.757;-97.703;61
+Rafael J. García;19.254;-97.183;49
+La Galarza;18.668;-98.455;41
+Galaxia la Calera;18.999;-98.153;28
+Los Garcías;18.803;-97.394;11
+Hermenegildo Galeana;18.257;-98.102;10
+Ignacio López Rayón (El Gavillero);19.350;-98.579;8
+Gachupinate;20.116;-97.403;8
+Tepetzintla de Galeana;20.280;-98.023;7
+Garzones (Santa Gertrudis);18.278;-98.030;7
+Temaxcalapa de Gabino Barreda;18.554;-98.606;6
+Gabino Barreda;18.169;-97.952;6
+Soto y Gama;18.762;-98.484;5
+#MX;Querétaro
+Pie de Gallo;20.785;-100.494;41
+Galindo;20.397;-100.098;31
+Galeras;20.618;-100.157;24
+El Gallo;20.670;-100.046;17
+Chitejé de Garabato;20.102;-100.188;16
+San Antonio la Galera;20.524;-100.239;10
+Barrio de García;20.869;-99.969;7
+#MX;Quintana Roo
+Tres Garantías;18.193;-88.983;8
+#MX;San Luis Potosí
+Palo Seco (El Gato);22.354;-100.192;13
+Santa Rosa de Gallinas;21.946;-101.398;9
+#MX;Sinaloa
+Gabriel Leyva Velázquez;25.791;-108.563;25
+Portugués de Gálvez;25.727;-108.396;20
+Agua Caliente Grande (De Gastélum);26.538;-108.348;15
+Tres Garantías;25.885;-108.718;15
+Gabriel Leyva Solano (Zapotillo Dos);25.883;-109.009;14
+Gambino;25.651;-108.387;12
+Gabriel Leyva Velázquez (La Escalera);25.449;-108.197;8
+Celestino Gazca Villaseñor;23.819;-106.880;7
+San Gabriel;25.530;-108.475;6
+#MX;Sonora
+Nacozari de García;30.375;-109.688;115
+Ursulo Galván;28.080;-110.686;6
+#MX;Tabasco
+Poblado C-21 Licenciado Benito Juárez García;18.068;-93.561;23
+Hermenegildo Galeana 2da. Sección;18.171;-93.135;19
+Gaviotas Sur (El Cedral);17.954;-92.891;15
+Hermenegildo Galeana;17.691;-93.002;9
+Francisco Martínez Gaytán;17.770;-93.812;8
+Hermenegildo Galeana (Chiveros);17.882;-92.468;5
+#MX;Tamaulipas
+El Galaneño;25.761;-97.544;11
+Garza Valdez;24.518;-99.387;5
+#MX;Veracruz
+Úrsulo Galván;19.405;-96.361;53
+Gabino Barreda;18.178;-96.092;47
+Colonia Úrsulo Galván;19.429;-96.978;17
+Helio García Alfaro;17.260;-94.288;16
+Úrsulo Galván;20.602;-97.440;15
+Palo Gacho;19.391;-96.636;14
+El Pueblito (Garbanzal);19.594;-96.924;11
+Mata Gallina;18.821;-96.615;8
+Hermenegildo Galeana;20.464;-97.156;8
+Salvador Gonzalo García;18.630;-96.418;7
+Máximo García;20.094;-96.969;7
+Galeras;18.244;-95.427;6
+Las Mesas San Gabriel (Las Mesas);21.392;-98.370;6
+Galeana;21.291;-97.691;6
+Ursulo Galván;18.393;-94.780;6
+Juan García;18.273;-95.642;6
+Úrsulo Galván;19.086;-97.045;6
+La Garita;21.315;-97.919;6
+Licenciado Gabriel Ramos Millán;17.597;-94.750;6
+El Gavilán;21.211;-98.008;6
+Palo Gacho;19.027;-96.808;5
+#MX;Zacatecas
+Villa García;22.162;-101.955;65
+Pozo de Gamboa;22.949;-102.571;52
+Francisco García Salinas;23.812;-103.182;18
+Colonia Flores García;23.884;-103.456;10
+San Gabriel;23.302;-102.993;8
+García de la Cadena;22.706;-102.664;5
+#MY;Kedah
+Titi Gajah;6.202;100.393;17
+#MY;Pahang
+Gambang;3.707;103.100;10
+#NE;Agadez
+I-n-Gall;16.788;6.934;106
+#NG;Bauchi
+Gamawa;12.134;10.538;135
+Gabarin;11.109;10.444;102
+#NG;Borno State
+Gajiram;12.491;13.212;0
+#NG;Cross River State
+Gakem;6.770;8.991;59
+#NG;Jigawa State
+Gagarawa;12.408;9.529;114
+Garki;12.435;9.190;0
+Gantsa;11.663;9.726;0
+#NG;Kano State
+Rimin Gado;11.967;8.248;0
+Garun Malam;11.686;8.370;0
+Garko;11.650;8.803;0
+#NG;Nasarawa State
+Garaku;8.847;8.130;0
+#NG;Niger State
+Gawu Babangida;9.278;6.993;0
+#NG;Sokoto
+Gandi;12.964;5.743;139
+Gada;13.754;5.657;0
+#NG;Taraba State
+Gassol;8.535;10.446;143
+#NG;Yobe State
+Sabon Garin Nangere;11.849;11.073;0
+#NL;Drenthe
+Gasselternijveen;52.988;6.853;18
+Gasselte;52.972;6.794;15
+Gasselternijveenschemond;52.995;6.898;6
+#NL;Friesland
+Garyp;53.167;5.967;18
+#NL;Gelderland
+Gaanderen;51.929;6.346;56
+Gameren;51.801;5.204;22
+Garderen;52.231;5.714;13
+#NL;North Brabant
+Oud Gastel;51.587;4.460;53
+Gageldonk;51.602;4.739;49
+Gastel;51.286;5.556;7
+Galder;51.515;4.776;6
+#NO;Vestland
+Gaupne;61.405;7.295;13
+#NZ;Bay of Plenty
+Gate Pa;-37.716;176.139;42
+#PA;Chiriquí Province
+Aserrío de Gariché;8.486;-82.789;18
+Gariché;8.483;-82.783;9
+#PA;Colón
+Gatuncillo;9.245;-79.646;46
+Gatún;9.289;-79.768;16
+#PA;Darién
+Garachiné;8.067;-78.364;12
+#PA;Guna Yala
+Gannirdup;8.903;-77.696;9
+#PA;Veraguas Province
+La Garceana;7.941;-81.015;1
+Gatú;8.528;-80.957;0
+#PE;Amazonas
+Pedro Ruiz Gallo;-5.945;-77.980;56
+Puerto Galilea;-4.015;-77.758;0
+#PE;Arequipa
+Horacio Zeballos Gamez;-16.492;-71.507;84
+#PE;Loreto
+Gallito;-3.835;-73.154;6
+#PE;Tumbes
+Garbanzal;-3.611;-80.435;8
+#PH;Autonomous Region in Muslim Mindanao
+Gang;7.246;124.266;33
+Gadung;6.803;124.020;25
+Ganassi;7.827;124.103;24
+#PH;Bicol Region
+San Gabriel;13.567;123.100;51
+Garchitorena;13.880;123.695;49
+Del Gallego;13.922;122.595;41
+Gabao;12.727;123.978;36
+Gatbo;13.583;123.383;24
+Gabao;12.992;124.017;23
+Gambalidio;13.620;122.891;23
+Gainza;13.617;123.142;22
+#PH;Cagayan Valley
+Gamu;17.050;121.836;55
+Gattaran;18.062;121.644;36
+Gadu;17.629;121.611;29
+Ganapi;17.202;121.865;28
+Gammad;17.710;121.744;26
+Gappal;16.836;121.822;25
+#PH;Calabarzon
+Padre Garcia;13.879;121.214;43
+#PH;Caraga
+Gamut;8.532;126.241;35
+Gamut;9.004;126.170;22
+#PH;Central Luzon
+Gabaldon;15.452;121.339;73
+#PH;Central Visayas
+Garcia Hernandez;9.614;124.295;26
+Gabi;10.263;123.961;26
+#PH;Cordillera
+Gambang;16.750;120.783;34
+Galonogon;16.966;121.354;12
+#PH;Davao Region
+Gabuyan;7.608;125.669;44
+Gabi;7.622;126.092;39
+#PH;Eastern Visayas
+Gamay;12.385;125.298;91
+Gandara;12.013;124.812;40
+Gabas;10.730;124.796;23
+#PH;Ilocos
+San Gabriel;16.676;120.403;47
+Gayaman;16.014;120.308;38
+San Gabriel First;15.767;120.457;30
+Gabon;16.014;120.369;29
+Galimuyod;17.184;120.472;0
+#PH;Mimaropa
+Puerto Galera;13.502;120.952;33
+Gabawan;12.427;122.013;24
+Gasan;13.324;121.847;22
+#PH;Soccsksargen
+Gansing;6.719;124.653;50
+#PH;Western Visayas
+Gabi;11.596;123.338;22
+#PH;Zamboanga Peninsula
+Ganyangan;7.679;122.909;22
+#PK;Azad Kashmir
+Garhi Dupatta;34.226;73.615;79
+#PK;Balochistan
+Gandava;28.613;67.486;0
+#PK;Gilgit-Baltistan
+Gahkuch;36.177;73.764;100
+#PK;Sindh
+Garhiyasin;27.906;68.512;148
+Goth Garelo;27.435;68.076;69
+#PL;Greater Poland
+Garki;51.538;17.643;7
+Gądki;52.312;17.047;5
+#PL;Kujawsko-Pomorskie
+Gąsawa;52.768;17.756;14
+#PL;Lower Silesia
+Gądów Mały;51.119;16.986;70
+Gaworzyce;51.628;15.882;15
+Gajków;51.060;17.187;5
+#PL;Lublin
+Garbów;51.355;22.329;21
+#PL;Mazovia
+Gąbin;52.398;19.735;41
+Garbatka-Letnisko;51.483;21.611;33
+Gąsocin;52.738;20.712;12
+#PL;Podlasie
+Gać;53.080;22.246;10
+#PL;Pomerania
+Gardeja;53.611;18.947;25
+Garcz;54.348;18.102;19
+#PL;Silesia
+Gaszowice;50.109;18.430;29
+Gardawice;50.117;18.800;19
+#PL;Subcarpathia
+Gać;50.027;22.359;16
+Gawłuszowice;50.414;21.383;7
+#PL;Łódź Voivodeship
+Gałków Mały;51.726;19.714;15
+Galewice;51.345;18.258;12
+Gałków Duży;51.736;19.725;9
+#PR;Barceloneta
+Garrochales;18.454;-66.566;12
+#PR;Cayey
+G. L. Garcia;18.127;-66.104;18
+#PR;Toa Alta
+Galateo;18.362;-66.259;27
+#PS;West Bank
+Ganei Modi'in;31.929;35.017;25
+#PT;Aveiro
+Gafanha;40.636;-8.713;148
+Quinta do Gato;40.630;-8.621;80
+Gafanha da Encarnação;40.618;-8.733;49
+#PT;Azores
+Ponta Garça;37.717;-25.367;35
+#PT;Braga
+Galegos;41.563;-8.572;54
+Gandra;41.522;-8.762;13
+#PT;Leiria
+Gaeiras;39.374;-9.129;24
+#PT;Portalegre
+Gavião;39.464;-7.934;41
+Gáfete;39.411;-7.684;9
+#PT;Porto
+Gandra;41.201;-8.434;60
+#PY;Boquerón Department
+General Eugenio A. Garay;-20.517;-62.133;24
+#RO;Alba County
+Galda de Jos;46.183;23.617;48
+Gârbova;45.867;23.733;20
+Gârda de Sus;46.450;22.817;18
+#RO;Arad County
+Galșa;46.288;21.651;20
+#RO;Arges
+Gălășești;44.956;24.786;10
+Gămăcești;45.251;24.931;9
+Găujani;44.544;24.955;8
+Gănești;45.122;24.841;7
+Galeșu;45.272;24.764;6
+#RO;Bacău County
+Găiceana;46.333;27.217;31
+Gârleni;46.667;26.800;17
+Gârlenii de Sus;46.654;26.795;16
+Galbeni;46.457;26.947;13
+Găzărie;46.489;26.519;11
+Galbeni;46.742;26.843;9
+#RO;Bihor County
+Galoșpetreu;47.483;22.217;10
+#RO;Bistrița-Năsăud County
+Galaţii Bistriţei;46.983;24.400;25
+#RO;Brăila County
+Galbenu;45.217;27.167;36
+Surdila-Găiseanca;45.067;27.333;27
+Constantin Gabrielescu;45.072;27.638;9
+#RO;Buzău County
+Gălbinaşi;45.083;26.917;40
+Găvănești;45.088;27.065;12
+#RO;Caraș-Severin County
+Gârnic;44.753;21.791;15
+Gârbovăț;44.868;22.010;8
+#RO;Cluj County
+Gădălin;46.840;23.848;8
+Gârbău;46.833;23.352;8
+#RO;Constanța County
+Gârliciu;44.767;28.083;18
+Galița;44.100;27.491;6
+#RO;Călărași County
+Lehliu-Gară;44.433;26.850;65
+Gălbinași;44.317;26.419;32
+Sărulești-Gară;44.444;26.658;18
+Gâldău;44.305;27.670;17
+Dâlga-Gară;44.433;27.050;14
+#RO;Dolj
+Galicea Mare;44.100;23.300;48
+Gângiova;43.900;23.850;30
+Moțăței Gară;44.039;23.193;9
+Galiciuica;44.103;23.391;0
+#RO;Galați County
+Gănești;46.090;27.993;11
+Gara Berheci;45.974;27.437;5
+#RO;Giurgiu County
+Găiseni;44.515;25.645;55
+Găujani;43.733;25.700;28
+Găiseanca;44.457;25.588;5
+#RO;Harghita County
+Gălăuţaş;46.912;25.401;26
+#RO;Ialomița County
+Fetești-Gară;44.420;27.825;238
+Gârbovi;44.783;26.767;44
+#RO;Iași County
+Gârbești;46.983;27.300;22
+Glodenii Gândului;46.952;27.299;21
+Gănești;47.167;27.032;8
+Dumitreștii Gălății;47.012;27.776;6
+#RO;Ilfov
+Găneasa;44.492;26.286;42
+#RO;Maramureş
+Gârdani;47.551;23.309;17
+#RO;Mehedinți County
+Gârla-Mare;44.209;22.775;53
+Gârdoaia;44.765;22.924;8
+#RO;Mureș County
+Găneşti;46.333;24.350;38
+Găleşti;46.517;24.750;29
+Sărmășel-Gară;46.785;24.206;8
+#RO;Neamț County
+Gârcina;46.977;26.346;24
+Gâdinţi;46.933;27.017;0
+#RO;Olt
+Găneasa;44.417;24.283;41
+Gârcov;43.759;24.616;27
+Găvănești;44.417;24.017;8
+#RO;Prahova
+Găgeni;45.022;25.946;21
+#RO;Suceava
+Gălăneşti;47.917;25.800;62
+Găinești;47.420;25.918;20
+#RO;Sălaj County
+Gâlgău Almaşului;47.197;23.325;27
+Gârbou;47.150;23.433;24
+Gâlgău;47.282;23.702;8
+#RO;Teleorman County
+Gălăţeni;44.217;25.350;32
+Gărăgău;44.232;25.189;10
+#RO;Timiș County
+Gătaia;45.431;21.430;80
+Gavojdia;45.617;22.017;31
+#RO;Tulcea County
+Garvăn;45.347;28.162;14
+#RO;Vaslui County
+Gârceni;46.767;27.283;26
+Găgeşti;46.333;27.967;23
+Gârdești;46.550;27.450;7
+Gara Banca;46.339;27.794;7
+Rediu Galian;46.886;27.732;7
+#RO;Vrancea
+Garoafa;45.783;27.200;46
+Găgești;45.856;27.055;15
+Găloiești;45.552;26.956;5
+#RO;Vâlcea County
+Galicea;44.917;24.283;41
+Găujani;45.453;24.377;8
+#RS;Central Serbia
+Gamzigrad;43.909;22.175;5
+Gadžin Han;43.223;22.032;0
+#RS;Vojvodina
+Gakovo;45.901;19.061;21
+Gardinovci;45.204;20.136;15
+#RU;Altai Krai
+Gal’bshtadt;53.227;78.987;18
+#RU;Bashkortostan Republic
+Galiakberovo;53.270;57.057;10
+#RU;Buryatiya Republic
+Gashey;51.040;107.371;6
+#RU;Dagestan
+Gagatli;42.801;46.292;34
+#RU;Ingushetiya Republic
+Galashki;43.117;44.991;69
+#RU;Irkutsk Oblast
+Gadaley;54.403;100.741;15
+#RU;Ivanovo Oblast
+Gavrilov Posad;56.559;40.120;69
+#RU;Khabarovsk
+Gatka;48.895;140.134;8
+#RU;Krasnodar Krai
+Gayduk;44.785;37.700;73
+#RU;Leningradskaya Oblast'
+Garbolovo;60.341;30.496;38
+#RU;Murmansk
+Gadzhiyevo;69.255;33.336;142
+#RU;Nizhny Novgorod Oblast
+Gagino;55.231;45.024;39
+Gavrilovka;56.232;43.724;9
+#RU;Perm Krai
+Gamovo;57.865;56.106;44
+Gayny;60.304;54.324;43
+#RU;Sakhalin Oblast
+Gastello;49.102;142.944;10
+#RU;Stavropol Kray
+Galyugayevskaya;43.697;44.934;33
+#RU;Sverdlovsk Oblast
+Gari;59.431;62.350;31
+Galkinskoye;56.906;62.727;8
+#RU;Tambov Oblast
+Gavrilovka Vtoraya;52.877;42.771;27
+#RU;Vladimir Oblast
+Galitsy;56.178;42.846;11
+#RU;Zabaykalskiy (Transbaikal) Kray
+Gazimurskiy Zavod;51.550;118.329;24
+#RW;Eastern Province
+Gahini;-1.841;30.482;79
+#SD;Khartoum
+Garden City;15.611;32.565;0
+#SE;Dalarna
+Gagnef;60.599;15.077;12
+Garpenberg;60.317;16.200;5
+#SE;Jämtland
+Gällö;62.913;15.232;8
+#SE;Kalmar
+Gamleby;57.895;16.405;28
+#SE;Norrbotten
+Gällivare;67.134;20.653;104
+Gammelstad;65.639;22.011;49
+#SE;Skåne
+Gantofta;55.987;12.805;13
+Gärsnäs;55.549;14.179;11
+Gärds Köpinge;55.933;14.150;9
+#SE;Stockholm
+Gamla Stan;59.326;18.073;30
+#SE;Uppsala
+Gamla Uppsala;59.898;17.634;180
+Gåvsta;59.943;17.878;5
+#SE;Värmland
+Gärsnäs;59.417;12.900;10
+#SE;Västra Götaland
+Gårdsten;57.805;12.029;80
+Gånghester;57.700;13.017;25
+Gällstad;57.667;13.433;5
+#SE;Örebro
+Garphyttan;59.304;14.946;16
+#SG;
+Serangoon Garden;1.364;103.858;361
+#SI;Ljubljana
+Srednje Gameljne;46.130;14.505;7
+Spodnje Gameljne;46.117;14.500;6
+#SI;Municipality of Beltinci
+Gančani;46.633;16.251;10
+#SI;Municipality of Kidričevo
+Gaj;46.405;15.673;7
+#SI;Municipality of Lendava
+Gaberje;46.555;16.400;6
+#SI;Municipality of Slovenska Bistrica
+Gabernik;46.426;15.594;6
+#SI;Municipality of Šoštanj
+Gaberke;46.397;15.079;7
+#SI;Municipality of Žalec
+Galicija;46.299;15.196;6
+#SI;Pesnica
+Gačnik;46.617;15.700;5
+#SI;Urban Municipality of Koper
+Gažon;45.519;13.701;6
+#SI;Urban Municipality of Novo Mesto
+Gabrje;45.782;15.276;6
+#SK;Bratislava Region
+Gajary;48.467;16.933;32
+#SK;Prešov Region
+Gánovce;49.030;20.328;14
+Gaboltov;49.367;21.141;5
+#SK;Trnava Region
+Gabčíkovo;47.892;17.579;53
+Gáň;48.229;17.719;9
+#SL;Southern Province
+Gandorhun;7.555;-11.693;123
+Gandorhun;7.494;-11.831;123
+#SN;Saint-Louis
+Gaé;16.567;-15.450;71
+Galoya Toucouleur;16.074;-13.859;53
+#SO;Gedo
+Garbahaarrey;3.329;42.221;127
+#SO;Lower Juba
+Buur Gaabo;-1.219;41.837;31
+#SO;Sanaag
+Garadag;9.488;46.867;100
+#TG;Plateaux
+Agou Gadzépé;6.883;0.733;45
+#TM;
+Garaşsyzlyk;37.392;60.435;87
+#TM;Ahal
+Gaňňaly;37.034;60.797;36
+Gäwers;37.794;58.727;34
+Garagum;37.849;59.103;15
+Gäwers bekedi;37.829;58.751;8
+#TM;Balkan
+Garadepe;38.032;54.034;90
+Garabogaz;41.540;52.573;79
+Gamyşlyja;38.393;54.017;21
+Garakel;38.428;56.332;9
+Garagöl;39.380;53.173;8
+Gargyly;38.240;56.833;6
+#TM;Dasoguz
+Garlyk;37.590;66.341;9
+#TM;Mary
+Garaköl;36.848;62.477;25
+#TN;Siliana Governorate
+Gafour;36.320;9.324;103
+#TR;Adana
+Gazi;37.296;35.852;13
+#TR;Afyonkarahisar Province
+Garipçe;38.771;30.351;11
+#TR;Ankara
+Gaziosmanpaşa;39.896;32.867;36
+#TR;Antalya
+Gaziler;37.256;31.184;37
+#TR;Ağrı
+Gazi;39.725;43.044;58
+#TR;Bingöl
+Garip;38.784;40.564;5
+#TR;Denizli
+Garipköy;37.472;29.009;7
+#TR;Erzurum
+Gaziler;40.422;42.348;0
+#TR;Iğdır
+Gaziler;40.081;43.452;6
+#TR;İzmir Province
+Gaziemir;38.324;27.129;0
+#TT;Couva-Tabaquite-Talparo
+Gasparillo;10.317;-61.426;99
+#TZ;Zanzibar North
+Gamba;-5.900;39.300;36
+#UA;Kyiv City
+Galagany;50.455;30.402;90
+#US;Alabama
+Gardendale;33.660;-86.813;137
+Gallant;33.999;-86.245;9
+#US;Alaska
+Gateway;61.573;-149.241;56
+Gambell;63.779;-171.735;7
+#US;Arizona
+Ganado;35.711;-109.542;12
+Gadsden;32.554;-114.785;7
+#US;Arkansas
+Gassville;36.283;-92.494;21
+Garfield;36.448;-93.974;5
+#US;California
+East San Gabriel;34.113;-118.085;149
+Hawaiian Gardens;33.831;-118.073;146
+Home Gardens;33.878;-117.521;116
+Garden Acres;37.964;-121.229;106
+South San Gabriel;34.049;-118.095;81
+Garnet;33.927;-116.477;75
+Old Fig Garden;36.799;-119.805;54
+Home Garden;36.303;-119.636;18
+Mountain Gate;40.716;-122.332;9
+Garberville;40.100;-123.795;9
+North Gate;37.906;-121.998;7
+Gasquet;41.845;-123.970;7
+#US;Connecticut
+Gales Ferry;41.430;-72.082;12
+#US;District of Columbia
+Capitol Gateway;38.891;-76.919;74
+#US;Florida
+Gulf Gate Estates;27.252;-82.515;109
+North Andrews Gardens;26.191;-80.144;101
+Cypress Gardens;27.994;-81.690;89
+Gateway;26.578;-81.750;84
+West Gate;26.703;-80.098;80
+Venice Gardens;27.073;-82.408;71
+South Gate Ridge;27.286;-82.497;57
+Miami Gardens;25.980;-80.203;27
+Virginia Gardens;25.810;-80.302;25
+Roosevelt Gardens;26.141;-80.180;25
+Gandy;27.869;-82.616;20
+Boulevard Gardens;26.123;-80.180;13
+Weeki Wachee Gardens;28.534;-82.630;11
+Garden Grove;28.480;-82.435;7
+#US;Georgia
+Garden City;32.114;-81.154;90
+Fort Gaines;31.609;-85.049;11
+#US;Idaho
+Garden City;43.622;-116.238;116
+Dalton Gardens;47.730;-116.770;24
+#US;Illinois
+Gage Park;41.795;-87.696;412
+East Garfield Park;41.881;-87.703;207
+West Garfield Park;41.881;-87.729;177
+Gages Lake;42.352;-87.983;102
+Galena;42.417;-90.429;33
+Galva;41.168;-90.043;25
+Parkway Garden Homes;41.778;-87.617;20
+Gardner;41.186;-88.310;14
+The Galena Territory;42.393;-90.326;11
+Galatia;37.841;-88.609;9
+East Galesburg;40.948;-90.310;8
+#US;Indiana
+Garrett;41.349;-85.136;63
+Gas City;40.487;-85.613;60
+Galena;38.352;-85.942;18
+Galveston;40.579;-86.190;13
+Gaston;40.314;-85.501;9
+#US;Iowa
+Garner;43.102;-93.602;31
+Garnavillo;42.869;-91.236;7
+Garwin;42.094;-92.676;5
+#US;Kansas
+Garnett;38.281;-95.242;33
+Galena;37.076;-94.640;29
+Garden Plain;37.658;-97.684;9
+Galva;38.382;-97.538;9
+Wilroads Gardens;37.724;-99.933;6
+Gas;37.924;-95.346;5
+#US;Kentucky
+Garrison;38.606;-83.173;9
+Seneca Gardens;38.229;-85.677;7
+#US;Louisiana
+Gardere;30.346;-91.140;106
+Galliano;29.442;-90.299;77
+Saint Gabriel;30.258;-91.099;67
+Garyville;30.056;-90.619;28
+Bayou Gauche;29.787;-90.413;21
+#US;Maine
+Gardiner;44.230;-69.775;56
+Garland;45.038;-69.160;10
+#US;Maryland
+Garrison;39.406;-76.761;88
+Ednor Gardens-Lakeside;39.333;-76.597;49
+Armistead Gardens;39.302;-76.549;38
+Gambrills;39.081;-76.658;28
+Gay Street;39.301;-76.597;17
+Callaway-Garrison;39.332;-76.680;16
+Garwyn Oaks;39.318;-76.679;13
+Garrett Park;39.038;-77.093;10
+Galesville;38.843;-76.544;7
+Pleasant View Gardens;39.294;-76.602;7
+Galena;39.341;-75.879;6
+#US;Michigan
+Gaylord;45.028;-84.675;37
+Galesburg;42.289;-85.418;20
+Galien;41.798;-86.499;5
+#US;Minnesota
+Gaylord;44.553;-94.221;22
+#US;Missouri
+Gallatin;39.914;-93.962;17
+Garden City;38.561;-94.191;16
+Gainesville;36.603;-92.428;8
+Galena;36.805;-93.467;4
+#US;Montana
+Gardiner;45.032;-110.706;9
+Gallatin Gateway;45.592;-111.198;9
+#US;Nevada
+Gardnerville Ranchos;38.888;-119.741;113
+Gardnerville;38.941;-119.750;57
+#US;New Jersey
+Bradley Gardens;40.563;-74.655;142
+Garwood;40.652;-74.323;44
+Ocean Gate;39.927;-74.134;20
+Glen Gardner;40.697;-74.941;17
+Victory Gardens;40.876;-74.542;15
+#US;New Mexico
+Skyline-Ganipa;35.033;-107.614;12
+#US;New York
+Kew Gardens Hills;40.730;-73.823;375
+Springfield Gardens;40.663;-73.762;305
+Kew Gardens;40.714;-73.831;190
+North Gates;43.176;-77.701;95
+Garden City Park;40.741;-73.663;78
+East Garden City;40.731;-73.598;62
+Galeville;43.090;-76.173;46
+Gardnertown;41.535;-74.070;44
+University Gardens;40.777;-73.723;42
+Gang Mills;42.146;-77.112;42
+Garden City South;40.712;-73.661;40
+Vails Gate;41.454;-74.058;34
+Gasport;43.199;-78.576;12
+Great Neck Gardens;40.797;-73.724;12
+Russell Gardens;40.781;-73.725;10
+Gardiner;41.680;-74.150;10
+#US;North Carolina
+South Gastonia;35.219;-81.206;53
+Pleasant Garden;35.962;-79.762;47
+Gamewell;35.869;-81.596;40
+Gaston;36.500;-77.645;11
+Garysburg;36.451;-77.559;10
+Garland;34.786;-78.394;6
+Gatesville;36.403;-76.753;3
+#US;North Dakota
+Garrison;47.652;-101.416;15
+#US;Ohio
+Galion;40.734;-82.790;101
+Gallipolis;38.810;-82.202;35
+Gambier;40.376;-82.397;24
+Garrettsville;41.284;-81.096;23
+Gates Mills;41.518;-81.403;22
+Galena;40.215;-82.880;7
+#US;Oklahoma
+Garber;36.437;-97.586;9
+#US;Oregon
+Garden Home-Whitford;45.464;-122.759;67
+Bayside Gardens;45.714;-123.915;9
+Garibaldi;45.560;-123.911;8
+Gaston;45.436;-123.140;7
+#US;Pennsylvania
+Academy Garden;40.062;-74.996;54
+Amity Gardens;40.274;-75.735;34
+Eastlawn Gardens;40.751;-75.296;33
+Garden Court;39.953;-75.221;29
+Gastonville;40.257;-79.996;28
+Garden View;41.254;-77.046;25
+Gap;39.987;-76.021;19
+Gallitzin;40.482;-78.552;16
+Galeton;41.733;-77.642;11
+#US;South Carolina
+Gantt;34.800;-82.424;142
+Gaffney;35.072;-81.650;126
+Garden City;33.593;-79.009;92
+East Gaffney;35.080;-81.633;31
+Gaston;33.817;-81.101;17
+Gadsden;33.846;-80.766;16
+Gayle Mill;34.702;-81.240;9
+#US;South Dakota
+Garretson;43.717;-96.503;12
+#US;Tennessee
+Gatlinburg;35.715;-83.512;42
+Gainesboro;36.356;-85.659;10
+Gallaway;35.326;-89.616;7
+Gates;35.838;-89.406;6
+Fair Garden;35.902;-83.413;5
+#US;Texas
+Galena Park;29.734;-95.230;112
+Central Gardens;29.995;-94.014;43
+Garden Ridge;29.635;-98.305;38
+Dalworthington Gardens;32.703;-97.155;24
+Ganado;29.041;-96.514;21
+Garfield;30.187;-97.558;17
+Gardendale;32.020;-102.380;16
+Gardendale;28.517;-99.216;12
+Fort Gates;31.400;-97.708;9
+Garrison;31.824;-94.491;9
+Garrett;32.363;-96.655;8
+Garza-Salinas II;26.352;-98.760;7
+Spring Gardens;27.762;-97.741;6
+Lakeshore Gardens-Hidden Acres;28.124;-97.861;5
+Garden City;31.864;-101.481;3
+Gail;32.770;-101.445;2
+#US;Utah
+Garland;41.741;-112.162;24
+Garden City;41.947;-111.394;6
+#US;Virginia
+Gainesville;38.796;-77.614;115
+West Gate;38.783;-77.497;80
+Galax;36.661;-80.924;69
+Southern Gateway;38.345;-77.504;28
+Gate City;36.638;-82.581;20
+Central Garage;37.744;-77.132;13
+#US;Washington
+Garrett;46.052;-118.403;14
+Garfield;47.008;-117.141;6
+#US;West Virginia
+Gassaway;38.673;-80.775;9
+Gary;37.364;-81.550;9
+Gallipolis Ferry;38.771;-82.199;8
+Gauley Bridge;38.168;-81.195;6
+#US;Wisconsin
+Galesville;44.082;-91.349;16
+Gays Mills;43.317;-90.845;5
+#UY;Florida
+Alejandro Gallinal;-33.863;-55.543;14
+#UY;Paysandú Department
+Gallinal;-31.885;-57.480;7
+#UZ;Bukhara
+Galaosiyo Shahri;39.857;64.446;126
+Gazli;40.131;63.457;81
+#VE;Táchira
+Garcia de Hevia Municipality;8.317;-72.252;0
+#VN;Ca Mau
+Thị Trấn Gành Hào;9.032;105.421;0
+#VN;Da Nang City
+Ga Ri;15.747;107.266;14
+#WS;Palauli
+Gataivai;-13.774;-172.388;11
+#ZA;Free State
+Gariep Dam;-30.601;25.495;19
+#ZA;Limpopo
+Ga-Kgapane;-23.644;30.223;130
+GaSekhaolelo;-23.955;28.983;52
+Ga-Maotole;-24.605;30.992;38
+#ZA;Mpumalanga
+Ga-Josepha;-24.668;31.026;43
+Ga-Boelang;-24.599;30.968;37
+Sabi-Sand Game Reserve;-24.799;31.499;12
+#ZA;North West
+Ganyesa;-26.596;24.176;0
+#ZA;Northern Cape
+Gannaput;-28.753;21.848;17
+Garies;-30.562;17.989;0
+#ZA;Western Cape
+Leeu-Gamka;-32.774;21.979;33
+
+gaencae;Ganja;AZ
+gaendz;Ganja;AZ
+ganca;Ganja;AZ
+gandja;Ganja;AZ
+gandza;Ganja;AZ
+gandzha;Ganja;AZ
+gandzhe;Ganja;AZ
+ganga;Ganja;AZ
+ganzha;Ganja;AZ
+gandzja;Ganja;AZ
+gandz;Ganja;AZ
+gaja;Ganja;AZ
+ganija;Ganja;AZ
+gajipura;Gazipur;BD
+gajipuru;Gazipur;BD
+gaent;Gent;BE
+gand;Gent;BE
+gant;Gent;BE
+gayaniya;Goiânia;BR
+gabaroneh;Gaborone;BW
+gaberones;Gaborone;BW
+gaberono;Gaborone;BW
+gaboron;Gaborone;BW
+gabolone;Gaborone;BW
+gabwrwn;Gaborone;BW
+gardinas;Hrodna;BY
+garodnja;Hrodna;BY
+gatino;Gatineau;CA
+gatynw;Gatineau;CA
+gamil tan;Hamilton;CA
+gamil ton;Hamilton;CA
+gamilton;Hamilton;CA
+galifaks;Halifax;CA
+gandazhika;Gandajika;CD
+gan oa;Gagnoa;CI
+ganjoa;Gagnoa;CI
+gagano a;Gagnoa;CI
+gaganoya;Gagnoa;CI
+gagnwa;Gagnoa;CI
+gaigano a;Gagnoa;CI
+ganyoa;Gagnoa;CI
+ganyowa;Gagnoa;CI
+ganywa;Gagnoa;CI
+gan sju;Jiuquan;CN
+ga uk guang;Jiayuguan;CN
+gangou;Zhangzhou;CN
+ganzhou;Zhangye;CN
+gan zhou;Zhangye;CN
+gaosuntang;Wanxian;CN
+gaa ding;Shanghai;CN
+ga hing;Jiaxing;CN
+garadskaja akruga gujlin;Guilin;CN
+gaochzhou;Gaozhou;CN
+gao zhou;Gaozhou;CN
+gaopin;Gaoping;CN
+gao ping;Gaoping;CN
+gan chzhou;Ganzhou;CN
+gandzou;Ganzhou;CN
+gandzov;Ganzhou;CN
+gang ciu;Ganzhou;CN
+gantsjou;Ganzhou;CN
+gan zhou;Ganzhou;CN
+ganjeou si;Ganzhou;CN
+ganzhww;Ganzhou;CN
+ganking;Anqing;CN
+ganjakou;Zhangjiakou;CN
+ga muk su;Jiamusi;CN
+gavana;Havana;CU
+gavane;Havana;CU
+gawanitanamo;Guantánamo;CU
+gannovehr;Hannover;DE
+gannover;Hannover;DE
+ganover;Hannover;DE
+gamburg;Hamburg;DE
+galle;Halle (Saale);DE
+gai er sen ji xing;Gelsenkirchen;DE
+garden city;Ḩadā’iq al Qubbah;EG
+gahire;Cairo;EG
+gasteiz;Gasteiz / Vitoria;ES
+gantar;Arba Minch;ET
+galasago;Glasgow;GB
+gankong;Hong Kong;HK
+gakarto;Jakarta;ID
+gan ji bu lei mu;Kanchipuram;IN
+galangar;Jalandhar;IN
+gamsedpur;Jamshedpur;IN
+gamnagar;Jamnagar;IN
+gamu;Jammu;IN
+galgaon;Jalgaon;IN
+gajpuro;Jaipur;IN
+gabalpuro;Jabalpur;IN
+gaziabad;Ghāziābād;IN
+gazijabad;Ghāziābād;IN
+gajhiyabad;Ghāziābād;IN
+gajiabadeu;Ghāziābād;IN
+gajiyabada;Ghāziābād;IN
+gasiyabad;Ghāziābād;IN
+gazi abada;Ghāziābād;IN
+gaziyabada;Ghāziābād;IN
+gazuiyabado;Ghāziābād;IN
+gaja;Gaya;IN
+gaurigandzh;Gauriganj;IN
+gao li gan ni;Gauriganj;IN
+gauligeoji;Gauriganj;IN
+gauhati;Guwahati;IN
+gaukhati;Guwahati;IN
+ganganagar;Sri Ganganagar;IN
+gandinagar;Gandhinagar;IN
+ganjinagaru;Gandhinagar;IN
+gandi dham;Gāndhīdhām;IN
+gandkhidkham;Gāndhīdhām;IN
+ganjam;Brahmapur;IN
+gajuuaka;Gajuwaka;IN
+gajuraaka;Gajuwaka;IN
+gajuvaka;Gajuwaka;IN
+gajwwaka;Gajuwaka;IN
+garchak;Qarchak;IR
+gazvin;Qazvin;IR
+gazuvuin;Qazvin;IR
+gabai;Isfahan;IR
+gao gui;Takatsuki;JP
+gao qi;Takasaki;JP
+gao song;Takamatsu;JP
+gang qi;Okazaki;JP
+gang shan;Okayama;JP
+gao zhi;Kochi;JP
+gawasaki si;Kawasaki;JP
+gawaguchi si;Kawaguchi;JP
+gawago e si;Kawagoe;JP
+gaseukabe si;Kasukabe;JP
+gaseugai si;Kasugai;JP
+gasiwa si;Kashiwa;JP
+ganajawa si;Kanazawa;JP
+gakogawa si;Kakogawachō-honmachi;JP
+gagosima si;Kagoshima;JP
+gang qu;Minato City;JP
+gaeseong;Kaesŏng;KP
+gaecheon;Kaech’ŏn;KP
+gang gye;Kanggye;KP
+gangreung;Gangneung;KR
+gangleung;Gangneung;KR
+gai ni te la;Kenitra;MA
+gang guan;Cancún;MX
+gatalajara;Guadalajara;MX
+gaaga;The Hague;NL
+garin cebu;Cebu City;PH
+gajranvala;Gujranwala;PK
+gajara;Gojra;PK
+gadanasaka;Gdańsk;PL
+gadanaska;Gdańsk;PL
+gadanska;Gdańsk;PL
+gaaza;Gaza;PS
+gaesa;Gaza;PS
+gasa;Gaza;PS
+gazza;Gaza;PS
+gazze;Gaza;PS
+gaja;Gaza;PS
+gajha;Gaza;PS
+galata;Iaşi;RO
+galac;Galaţi;RO
+galats;Galaţi;RO
+galatz;Galaţi;RO
+galaz;Galaţi;RO
+ga acz;Galaţi;RO
+galaty;Galaţi;RO
+gallachi;Galaţi;RO
+garatsui;Galaţi;RO
+gabouk;Tabuk;SA
+gadaref;Al Qadarif;SD
+gadarif;Al Qadarif;SD
+gautaborg;Gothenburg;SE
+garden city;Singapore;SG
+gama;Ḩamāh;SY
+gayseri;Kayseri;TR
+gazi ayintap;Gaziantep;TR
+gazijantehp;Gaziantep;TR
+gazijantep;Gaziantep;TR
+gaji antepa;Gaziantep;TR
+gajiantepeu;Gaziantep;TR
+gajiyantepa;Gaziantep;TR
+gaziyantepa;Gaziantep;TR
+gazuiantepu;Gaziantep;TR
+gai bu ze;Gebze;TR
+gaosjun;Kaohsiung;TW
+gaosyongshih;Kaohsiung;TW
+gaoxiong;Kaohsiung;TW
+gao xiong;Kaohsiung;TW
+gaosyung si;Kaohsiung;TW
+gantsvill;Huntsville;US
+gaksonvilo;Jacksonville;US
+ga na ta jen go na;Philadelphia;US
+garlend;Garland;US
+gallaendeu;Garland;US
+garalainda;Garland;US
+garalamda;Garland;US
+garalenda;Garland;US
+garalyanda;Garland;US
+garando;Garland;US
+garlnd tgzas;Garland;US
+garlyand;Garland;US
+gakaabikaang;Minneapolis;US
+ga no no;New York City;US
+ga sko sa ga;Rochester;US
+gaskosago;Rochester;US
+gantington bich;Huntington Beach;US
+gana rura;Honolulu;US
+gana ruru;Honolulu;US
+ganalulu;Honolulu;US
+ganaruro;Honolulu;US
+ganaruru;Honolulu;US
+ganoj;Hanoi;VN

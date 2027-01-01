@@ -1,0 +1,18 @@
+#AT;Lower Austria
+Ysper;48.289;15.061;11
+#FR;Auvergne-Rhône-Alpes
+Yssingeaux;45.143;4.124;73
+#FR;New Aquitaine
+Yssandon;45.208;1.376;6
+#GB;Wales
+Ystalyfera;51.767;-3.781;102
+Ystrad Mynach;51.643;-3.236;0
+Ystradgynlais;51.767;-3.767;0
+#NL;Limburg
+Ysselsteyn;51.490;5.897;23
+#US;New Mexico
+San Ysidro;32.351;-106.811;21
+
+yspyhan;Isfahan;IR
+ystanbul;Istanbul;TR
+yst londonas;East London;ZA

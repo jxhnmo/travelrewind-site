@@ -1,0 +1,54 @@
+#AM;Aragatsotn
+Hnaberd;40.637;44.141;21
+#AM;Ararat
+Hnaberd;40.006;44.574;6
+#CZ;Moravian-Silesian Region
+Hnojník;49.682;18.541;15
+Hněvošice;50.003;18.008;10
+#CZ;Olomouc Region
+Hněvotín;49.572;17.180;19
+Hnojice;49.716;17.224;6
+#CZ;Pardubice Region
+Hnátnice;50.020;16.439;8
+#CZ;Vysocina
+Hněvkovice;49.683;15.200;6
+#IN;Mizoram
+Hnahthial;22.966;92.930;72
+Hnahthial;22.910;92.760;0
+#MM;Shan State
+Hnget Yawng;21.998;98.782;17
+#MM;Yangon
+Htein Hnit Pin;16.967;95.991;54
+Kwa Hnee;16.551;96.382;22
+Hnget Pyaw San;16.648;95.946;18
+Hnget Aw San;16.561;95.969;16
+Hnget Gyi Daung;16.399;96.192;12
+#SK;Banská Bystrica Region
+Hnúšťa;48.573;19.954;66
+#SK;Košice Region
+Mníšek nad Hnilcom;48.804;20.805;18
+Hnilčík;48.859;20.575;5
+#UA;Donetsk
+Hnutove;47.211;37.753;8
+#UA;Kirovohrad
+Hnativka;48.270;31.187;6
+#UA;Kyiv Oblast
+Hnidyn;50.326;30.715;54
+#UA;Lviv
+Hnizdychiv;49.338;24.107;40
+#UA;Ternopil
+Hnizdychne;49.807;25.645;11
+#UA;Vinnytsia
+Hnivan;49.094;28.338;122
+
+hning paw;Ningbo;CN
+hna nthng;Nantong;CN
+hnan hning;Nanning;CN
+hnan cing;Nanjing;CN
+hngyang;Hengyang;CN
+hngshwy;Hengshui;CN
+hngang;Hegang;CN
+hnwbr;Hannover;DE
+hng kng;Hong Kong;HK
+hntsfyl;Huntsville;US
+hndrswn;Henderson;US

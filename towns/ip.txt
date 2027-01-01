@@ -1,0 +1,130 @@
+#AT;Upper Austria
+Ipfdorf;48.228;14.402;6
+#AU;Queensland
+North Ipswich;-27.603;152.761;45
+Ipswich;-27.623;152.761;30
+East Ipswich;-27.606;152.772;24
+#BF;Centre
+Komki-Ipala;12.183;-1.791;0
+#BR;Bahia
+Ipecaetá;-12.316;-39.307;137
+Ipupiara;-11.820;-42.614;99
+#BR;Ceará
+Ipaumirim;-6.790;-38.719;125
+Ipaporanga;-4.900;-40.759;116
+#BR;Goiás
+Ipiranga de Goiás;-15.173;-49.672;29
+#BR;Mato Grosso
+Ipiranga do Norte;-12.241;-56.153;84
+#BR;Minas Gerais
+Ipuiúna;-22.099;-46.190;91
+Conceição de Ipanema;-19.928;-41.694;44
+Ipiaçu;-18.692;-49.943;38
+#BR;Paraná
+Ipiranga;-25.024;-50.584;141
+#BR;Piauí
+Ipiranga do Piauí;-6.828;-41.741;94
+#BR;Rio Grande do Norte
+Ipanguaçu;-5.508;-36.859;141
+Ipueira;-6.814;-37.199;20
+#BR;Rio Grande do Sul
+Ipê;-28.820;-51.279;54
+Ipiranga do Sul;-27.937;-52.426;17
+#BR;Santa Catarina
+Ipumirim;-27.077;-52.136;78
+Ipuaçu;-26.631;-52.455;77
+Ipira;-27.404;-51.773;46
+Iporã do Oeste;-26.988;-53.535;0
+#BR;São Paulo
+Ipiranga;-23.600;-46.616;1163
+Ipuã;-20.438;-48.012;145
+Ipaussu;-23.057;-49.626;137
+Ipeúna;-22.436;-47.719;68
+Ipiguá;-20.657;-49.387;68
+Iporanga;-24.586;-48.593;40
+#BR;Tocantins
+Ipueiras;-11.239;-48.463;16
+#CI;Bas-Sassandra District
+Ipouagui;5.519;-6.836;101
+#CI;Montagnes
+Ipouata;7.030;-8.263;6
+#CR;San José
+Ipís;9.965;-84.018;267
+#DE;Bavaria
+Iphofen;49.702;10.260;44
+Ipsheim;49.528;10.482;22
+Ippesheim;49.602;10.226;11
+#DE;Lower Saxony
+Groß Ippener;52.959;8.619;11
+#DE;Rheinland-Pfalz
+Ippenschied;49.867;7.633;2
+#FR;Grand Est
+Ippling;49.106;7.005;7
+#GB;England
+Ipplepen;50.489;-3.639;21
+Ipstones;53.047;-1.970;9
+#GE;Abkhazia
+Ipnari;43.228;40.333;52
+#GT;Chiquimula
+Ipala;14.620;-89.619;53
+#GU;Talofofo
+Ipan;13.354;144.767;9
+#HU;Nógrád
+Ipolyvece;48.061;19.107;7
+Ipolyszög;48.052;19.232;6
+#ID;Bengkulu
+Ipuh;-3.007;101.484;0
+#ID;East Nusa Tenggara
+Ipiebang;-8.366;123.132;0
+#IT;Friuli Venezia Giulia
+Ipplis;46.043;13.410;5
+#IT;Lombardy
+Gazoldo degli Ippoliti;45.200;10.578;27
+#MX;Jalisco
+Ipazoltic;20.435;-103.988;5
+#MX;Oaxaca
+Ipalapa;16.639;-98.032;19
+#NG;Ogun State
+Ipokia;6.525;2.842;0
+#NG;Osun State
+Ipetumodu;7.522;4.445;0
+Iperindo;7.502;4.826;0
+#PA;Panamá
+Ipetí Chocó;8.970;-78.515;7
+#PE;Ucayali
+Iparia;-9.305;-74.441;0
+#PH;Caraga
+Ipil;9.791;125.439;33
+#PH;Eastern Visayas
+Ipil;10.975;124.636;39
+#PH;Mimaropa
+Ipilan;8.843;117.903;51
+Ipil;13.513;121.984;25
+#RO;Botoșani County
+Ipotești;47.766;26.558;6
+#RO;Iași County
+Ipatele;46.917;27.417;21
+#RO;Olt
+Ipotești;44.325;24.401;15
+#RO;Suceava
+Ipoteşti;47.617;26.283;45
+#RO;Sălaj County
+Ip;47.233;22.650;38
+#TR;Amasya
+İpekköy;40.593;35.803;6
+#TR;Edirne
+İpsala;40.921;26.383;81
+#US;Massachusetts
+Ipswich;42.679;-70.841;42
+#US;New Hampshire
+New Ipswich;42.748;-71.854;53
+#US;South Dakota
+Ipswich;45.444;-99.029;10
+#VE;Guárico
+Santa María de Ipire;8.816;-65.323;0
+
+ipachinga;Ipatinga;BR
+iphone city;Zhengzhou;CN
+ipokh;Ipoh;MY
+ippo;Ipoh;MY
+ipitoli;Pretoria;ZA

@@ -1,0 +1,248 @@
+#AT;Burgenland
+Eisenstadt;47.846;16.523;105
+Deutsch Schützen-Eisenberg;47.167;16.450;11
+#AT;Carinthia
+Bad Eisenkappel;46.488;14.591;9
+Eitweg;46.767;14.883;7
+#AT;Lower Austria
+Eibesthal;48.583;16.600;7
+Eisgarn;48.917;15.103;4
+Eichgraben;48.172;15.984;3
+#AT;Styria
+Eisenerz;47.543;14.887;33
+Eibiswald;46.687;15.247;13
+Eisbach;47.117;15.267;9
+Eichberg-Trautenburg;46.692;15.453;5
+Eichberg;47.382;15.974;4
+Eichfeld;46.725;15.768;3
+Sankt Oswald ob Eibiswald;46.708;15.147;3
+#AT;Tyrol
+Eichelwang;47.600;12.186;10
+#AT;Upper Austria
+Eidenberg;48.394;14.233;9
+Eitzing;48.238;13.430;9
+#AT;Vorarlberg
+Eichenberg;47.533;9.783;4
+#AU;Queensland
+Eight Mile Plains;-27.583;153.100;154
+Eimeo;-21.038;149.176;30
+Eidsvold;-25.372;151.121;6
+#AU;Victoria
+Eildon;-37.232;145.913;9
+#AU;Western Australia
+Eighty Mile Beach;-19.241;121.613;6
+#BE;Flanders
+Eisden;50.985;5.714;102
+Eindhout;51.104;5.000;33
+Appelterre-Eichem;50.816;3.978;30
+Eigenbilzen;50.875;5.576;23
+Eine;50.867;3.618;15
+#BS;West Grand Bahama
+Eight Mile Rock;26.517;-78.783;96
+#CH;Aargau
+Eiken;47.534;7.988;19
+#CH;Lucerne
+Eich;47.151;8.167;16
+#CH;Saint Gallen
+Eichberg;47.344;9.531;13
+#CH;Valais
+Eischoll;46.294;7.780;5
+#CH;Zurich
+Töss (Kreis 4) / Eichliacker;47.487;8.707;36
+Hegnau / Sunnebüel-Eich;47.392;8.679;32
+Dietlikon / Eichwiesen;47.419;8.621;14
+Wädenswil / Eichweid;47.218;8.674;13
+Hombrechtikon / Eichberg;47.250;8.772;6
+#CV;
+Eito;17.143;-25.024;9
+#DE;Baden-Wurttemberg
+Eisingen;48.950;8.667;44
+Eigeltingen;47.858;8.898;34
+Eichstetten;48.094;7.742;32
+Eisenbach;47.961;8.268;23
+Eimeldingen;47.633;7.600;22
+Eisenharz;47.689;9.958;17
+Eichelberg;49.114;9.408;7
+Eichstegen;47.933;9.500;5
+#DE;Bavaria
+Eichstätt;48.889;11.197;131
+Eichenau;48.167;11.317;116
+Eichendorf;48.633;12.856;66
+Eisingen;49.760;9.831;35
+Eiselfing;48.041;12.243;30
+Eibelstadt;49.724;10.000;29
+Eichenbühl;49.706;9.329;28
+Eitting;48.360;11.891;22
+Eichenried;48.277;11.782;20
+Eisenburg;48.014;10.209;15
+Bayerisch Eisenstein;49.117;13.200;13
+Markt Einersheim;49.687;10.292;12
+Eitensheim;48.817;11.317;0
+Eisenberg;47.614;10.607;0
+#DE;Brandenburg
+Eichwalde;52.367;13.617;58
+Eiche;52.405;12.988;46
+#DE;Hamburg
+Eimsbüttel;53.574;9.957;2691
+Eidelstedt;53.607;9.905;351
+Eißendorf;53.452;9.951;249
+Eilbek;53.568;10.047;222
+#DE;Hesse
+Eichenzell;50.495;9.697;110
+Eiterfeld;50.767;9.800;76
+Einhausen;49.677;8.548;59
+#DE;Lower Saxony
+Eicklingen;52.551;10.185;33
+Eime;52.074;9.721;29
+Bad Eilsen;52.242;9.098;23
+Eisdorf am Harz;51.762;10.176;18
+Eimen;51.883;9.783;12
+Altenhagen Eins;52.171;9.516;11
+Eimke;52.966;10.313;10
+Hanstedt Eins;53.046;10.374;10
+Eickeloh;52.729;9.607;8
+#DE;Mecklenburg-Vorpommern
+Mühlen Eichsen;53.758;11.250;11
+Eixen;54.161;12.724;9
+Hinrichshagen Hof Eins;54.071;13.339;8
+Eichhorst;53.595;13.498;6
+#DE;North Rhine-Westphalia
+Eil;50.894;7.080;88
+Eichlinghofen;51.479;7.409;82
+Einruhr;50.584;6.381;6
+#DE;Rheinland-Pfalz
+Eisenberg;49.559;8.072;100
+Eitelborn;50.378;7.723;26
+Einselthum;49.652;8.125;9
+Eimsheim;49.796;8.289;6
+Eichen;50.633;7.533;6
+Einöllen;49.609;7.639;5
+Eichelhardt;50.717;7.700;5
+Eisenschmitt;50.044;6.723;3
+Eisenach;49.850;6.517;3
+Eisighofen;50.233;8.017;2
+Einig;50.283;7.283;1
+Eichenbach;50.433;6.817;1
+Eilscheid;50.133;6.383;0
+Eich;49.750;8.399;0
+#DE;Saxony
+Eibenstock;50.494;12.600;67
+Eibau;50.983;14.662;51
+Eichigt;50.350;12.167;14
+#DE;Saxony-Anhalt
+Eilsleben;52.147;11.210;23
+Eickendorf;51.948;11.675;12
+Eichenbarleben;52.167;11.401;12
+Eimersleben;52.222;11.201;5
+Eichstedt;52.678;11.852;5
+#DE;Schleswig-Holstein
+Einfeld;54.121;9.989;61
+Einhaus;53.713;10.729;4
+Eisendorf;54.194;9.869;3
+Wakendorf Eins;53.866;10.360;0
+#DE;Thuringia
+Eisenberg;50.969;11.902;114
+Eisfeld;50.426;10.907;59
+Einhausen;50.528;10.462;5
+Eichenberg;50.800;11.533;5
+Eineborn;50.833;11.867;4
+Eichenberg;50.550;10.667;2
+Eichstruth;51.300;10.083;1
+#ES;Catalonia
+Eixample;41.389;2.162;2665
+#ES;Galicia
+Casanova de Eirís;43.345;-8.397;32
+#FI;Uusimaa
+Eira;60.156;24.937;10
+#FO;Eysturoy
+Eiði;62.299;-7.092;6
+#FR;Grand Est
+Einville-au-Jard;48.656;6.484;12
+#GB;England
+Eight Ash Green;51.896;0.823;11
+#GR;Central Macedonia
+Eirinoúpoli;40.678;22.193;35
+#ID;East Nusa Tenggara
+Eikapaka;-10.500;121.853;0
+Eilau;-10.545;121.951;0
+#IL;Central District
+Ein Vered;32.267;34.933;17
+Ein Sarid;32.274;34.934;15
+#IL;Jerusalem
+‘Ein Naqūbā;31.794;35.121;38
+‘Ein Rāfa;31.790;35.115;14
+#IL;Northern District
+‘Ein Māhil;32.723;35.353;140
+‘Eilabun;32.837;35.401;58
+‘Ein Qunīya;33.238;35.731;21
+‘Ein el Asad;32.940;35.400;10
+#IT;Emilia-Romagna
+Eia;44.834;10.266;5
+#JP;Tokyo
+Eifuku;35.675;139.640;157
+#KI;Gilbert Islands
+Eita Village;1.362;173.081;23
+Eita Village;-1.178;174.728;8
+#LT;Kaunas
+Eiguliai;54.931;23.932;405
+#LT;Telsiai
+Eigirdžiai;56.010;22.377;6
+#LT;Vilnius
+Eišiškės;54.174;24.999;34
+#LU;Capellen
+Eischen;49.686;5.879;22
+#LU;Luxembourg
+Eich;49.629;6.132;30
+#NL;Limburg
+Eijsden;50.780;5.718;118
+Einighausen;51.002;5.828;13
+#NL;North Brabant
+Someren-Eind;51.358;5.733;27
+Eikenheuvel;51.639;5.611;6
+#NL;North Holland
+Westelijke Eilanden;52.387;4.888;29
+#NO;Akershus
+Eidsvoll;60.331;11.263;0
+#NO;Innlandet
+Eina;60.629;10.599;7
+#NO;Møre og Romsdal
+Eide;62.917;7.447;12
+Eidsvåg;62.777;8.066;9
+#NO;Rogaland
+Eike;59.398;5.364;14
+#NO;Vestland
+Eidsvåg;60.437;5.310;31
+Eidfjord;60.468;7.072;6
+Eivindvik;60.981;5.075;0
+#PK;Gilgit-Baltistan
+Eidghah;35.347;74.856;0
+#PK;Punjab
+Chak One Hundred Thirty-eight Nine Left;30.560;72.967;131
+Chak Ninety-eight -Nine Left;30.595;73.113;95
+Chak One Hundred Eighty-six Nine Left;30.587;72.953;79
+Chak One Hundred Eighty-five A Nine Left;30.564;72.929;77
+Chak One Hundred Eighty-seven Nine Left;30.606;72.957;72
+Chak One Hundred Eight -Nine Left;30.560;73.093;67
+Chak One Hundred Eighteen Nine Left;30.478;73.056;63
+Chak Sixty-eight-Four Right;30.752;73.203;56
+Chak Eighty-eight -Six Right;30.717;73.082;53
+Chak One Hundred Eighty-eight Nine A Left;30.622;72.960;52
+Chak Eighty Three Twelve L;30.281;72.502;22
+#PT;Aveiro
+Eirol;40.611;-8.537;62
+Eixo;40.628;-8.569;60
+#US;Alaska
+Eielson Air Force Base;64.663;-147.054;26
+#US;Pennsylvania
+Eighty Four;40.182;-80.133;7
+#US;Texas
+Eidson Road;28.677;-100.487;90
+
+eireavan;Yerevan;AM
+eiko;Yingkou;CN
+eimbueddel;Eimsbüttel;DE
+eimbuddel;Eimsbüttel;DE
+eimsbuettel;Eimsbüttel;DE
+eindhove;Eindhoven;NL
+eindovia;Eindhoven;NL
+einteuhobeon;Eindhoven;NL

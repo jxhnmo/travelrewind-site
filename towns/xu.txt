@@ -1,0 +1,199 @@
+#AZ;Xaçmaz
+Xudat;41.631;48.682;136
+#BW;Central
+Xumo;-21.167;24.583;17
+#CN;Anhui
+Xuling;29.892;117.724;0
+Xuejin;31.576;118.643;0
+Xucun;29.998;118.316;0
+Xuzhen;31.063;118.404;0
+#CN;Chongqing
+Xujia;31.645;109.671;135
+Xumingsi;30.162;107.582;114
+#CN;Fujian
+Xushi;27.228;118.089;0
+Xuancheng;25.409;116.384;0
+Xunzhong;25.494;118.239;0
+Xuanhe;25.610;116.641;0
+Xubi;26.280;117.633;0
+#CN;Gansu
+Xuhujia;35.664;102.952;0
+Xuanma;36.077;107.891;0
+Xujiahe;36.343;107.593;0
+#CN;Guizhou
+Xujiaba;27.885;108.114;40
+Xuedong;27.011;108.854;7
+#CN;Heilongjiang
+Xunhe;49.344;128.072;0
+Xunke;49.563;128.471;0
+Xuanhua;46.269;125.664;0
+Xubao;46.163;126.679;0
+Xuri;47.727;128.900;0
+#CN;Henan
+Xun Xian;35.676;114.543;0
+Xuedian;34.012;113.087;0
+Xuanqiao;33.153;112.962;0
+#CN;Hubei
+Xunjian;31.386;111.612;0
+Xundian;31.162;113.634;0
+Xugu;30.951;114.968;0
+Xueping;31.636;111.667;0
+Xuanhuadian;31.696;114.491;0
+#CN;Hunan
+Xujiafang;29.244;110.655;0
+Xujiaqiao;28.914;111.585;0
+#CN;Inner Mongolia
+Xuetian;45.667;121.267;0
+Xuejiawan;39.867;111.221;0
+#CN;Jiangsu
+Xue’an;32.459;120.690;0
+Xuzhuang;32.356;119.907;0
+Xufeng;34.450;119.550;0
+Xuwei;34.526;119.538;0
+Xushuguan;31.380;120.498;0
+Xushe;31.396;119.651;0
+Xukou;31.234;120.477;0
+Xuhe;32.727;120.640;0
+Xueyan;31.510;120.095;0
+Xuejia;31.861;119.914;0
+Xuebu;31.719;119.370;0
+Xuanbao;32.291;119.992;0
+Xuebu;31.708;119.394;0
+Xujia Changzhuang;32.432;121.079;0
+Xuxiake;31.762;120.337;0
+#CN;Jiangxi
+Xujiadu;28.247;114.703;0
+Xubu;29.465;116.315;0
+Xujia;27.650;116.690;0
+Xucun;29.184;117.555;0
+Xuanfeng;27.696;114.120;0
+Xufang;27.653;116.219;0
+Xushangqiao;28.229;116.546;0
+Xuguang;28.268;117.425;0
+Xuri;28.436;117.914;0
+#CN;Liaoning
+Xutun;40.344;122.389;0
+Xutun;40.038;122.077;0
+#CN;Qinghai
+Xuji;37.349;97.833;0
+Xueshan;34.795;99.726;0
+#CN;Shaanxi
+Xuzhuang;34.865;109.940;0
+Xuyang;34.618;109.144;0
+Xunyi Chengguanzhen;35.117;108.313;0
+Xujiaping;33.405;106.058;0
+Xuezhen;34.955;109.297;0
+Xuelu;34.410;108.341;0
+Xumu;34.694;109.116;0
+Xujia;34.340;108.963;0
+#CN;Shandong
+Xujiadian;37.081;120.985;0
+Xujia;36.908;121.749;0
+Xufu;37.679;120.482;0
+#CN;Shanghai
+Xujing;31.176;121.271;0
+Xuhang;31.413;121.271;0
+#CN;Shanxi
+Xuekulue;39.408;112.797;0
+Xuejiawa;39.050;112.442;0
+Xuedian;35.470;111.199;0
+Xubu;40.028;113.745;0
+#CN;Sichuan
+Xuyang;29.459;104.419;0
+Xuanhan;31.363;107.708;0
+#CN;Tianjin
+Xuefu;39.112;117.160;0
+#CN;Tibet
+Xungmai;31.341;89.014;0
+Xumai;29.469;90.264;0
+#CN;Yunnan
+Xuelin;23.023;99.558;142
+Xuanwei;26.235;104.101;0
+#CN;Zhejiang
+Xunzhai;28.348;120.481;0
+Xunqiao;28.797;121.172;0
+Xucun;30.435;120.365;0
+Xuetian;29.005;120.562;0
+Xu’ao;28.199;120.569;0
+Xukou;29.984;119.667;0
+Xuexi;27.396;119.916;0
+#ES;Galicia
+As Xubias;43.344;-8.386;8
+#ES;Valencia
+Polinyà de Xúquer;39.200;-0.367;22
+Alcàntera de Xúquer;39.067;-0.550;14
+Benicull de Xúquer;39.183;-0.383;8
+#MX;Hidalgo
+Xuchitlán;20.395;-99.148;8
+Xuchitlán;21.064;-98.744;8
+Xuchiatipa;21.020;-98.952;6
+#MX;México
+San Pablo Xúchil;19.807;-98.765;7
+#MX;Puebla
+Xuchapa;18.526;-98.457;13
+#MX;Quintana Roo
+Xul-Ha;18.551;-88.464;20
+#MX;Veracruz
+Xuchiles;18.760;-96.821;9
+#MX;Yucatán
+Xul;20.102;-89.462;11
+#SO;Bakool
+Xuddur;4.121;43.889;125
+#VN;Can Tho City
+Mỹ Xuyên;9.560;105.990;0
+#VN;Cao Bằng Province
+Thị Trấn Xuân Hoà;22.902;106.077;45
+#VN;Da Nang City
+Duy Xuyên;15.829;108.260;0
+#VN;Dak Lak
+Đồng Xuân;13.377;109.108;0
+#VN;Hanoi
+Phú Xuyên;20.745;105.914;0
+#VN;Ho Chi Minh City (HCMC)
+Xuyên Mộc;10.567;107.417;98
+Ấp Xuân Sơn;10.650;107.350;91
+#VN;Hà Tĩnh Province
+Cẩm Xuyên;18.250;106.001;129
+Xuân Lộc;18.419;105.758;74
+Nghi Xuân;18.658;105.752;26
+#VN;Nghệ An Province
+Xuân Lạc;19.000;105.283;38
+#VN;Ninh Binh
+Xuân Trường;20.292;106.333;0
+#VN;Phu Tho
+Xuân Trùng;21.058;105.284;115
+#VN;Quang Tri
+Xuân Sơn;17.617;106.317;58
+#VN;Thanh Hóa Province
+Thường Xuân;19.903;105.347;0
+Thọ Xuân;19.931;105.522;0
+Quảng Xương;19.729;105.783;0
+#VN;Tuyen Quang
+Thị Trấn Vị Xuyên;22.668;104.982;0
+
+xue li;Sydney;AU
+xulna;Khulna;BD
+xu ber lang deiy;Uberlândia;BR
+xu rum chi;Ürümqi;CN
+xufu;Yibin;CN
+xuzhou cheng;Yibin;CN
+xu fu;Yibin;CN
+xu zhou cheng;Yibin;CN
+xuzhou;Tongshan;CN
+xu zhou;Tongshan;CN
+xuri;Shangrao;CN
+xu hui;Xuhui;CN
+xu chang shi;Xuchang;CN
+xuanzhou;Xuancheng;CN
+xuan cheng shi;Xuancheng;CN
+xu si;Wuxi;CN
+xu han;Wuhan;CN
+xushan;Cixi;CN
+xuyjo shehiri;Huizhou;CN
+xuan hua;Xuanhua;CN
+xu zhou;Xuzhou;CN
+xul has sna kha;Ulhasnagar;IN
+xuch chen;Ujjain;IN
+xu chuan;Asahikawa;JP
+xulanbatxr;Ulan Bator;MN
+xue bang;Sepang;MY

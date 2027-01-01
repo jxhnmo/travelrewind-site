@@ -1,0 +1,99 @@
+#CZ;Central Bohemia
+Květnice;50.057;14.684;21
+#CZ;Hradec Králové Region
+Kvasiny;50.212;16.263;13
+#CZ;Zlín
+Kvasice;49.242;17.470;23
+#DK;Capital Region
+Kvistgård;55.993;12.504;12
+#DK;South Denmark
+Kværndrup;55.178;10.525;17
+#FO;Streymoy
+Kvívík;62.117;-7.075;6
+#GE;Adjara
+Kveda Makhuntseti;41.566;41.834;4
+#GE;Kakheti
+Kvareli;41.955;45.817;102
+#GE;Samegrelo and Zemo Svaneti
+Kveda Chkhorots’q’u;42.492;42.111;44
+#GE;Shida Kartli
+Kvishkheti;41.968;43.502;17
+#IL;Northern District
+Kinneret Kvutsa;32.713;35.561;8
+#NO;Agder
+Kvinesdal;58.312;6.962;60
+#NO;Innlandet
+Kvam;61.665;9.688;8
+#NO;Telemark
+Kviteseid;59.402;8.493;6
+#NO;Vestfold
+Kvelde;59.192;9.969;9
+#RU;Dagestan
+Kvankhidatli;42.655;46.269;9
+#RU;Irkutsk Oblast
+Kvitok;56.072;98.481;32
+#RU;Karelia
+Kvartsitnyy;61.493;35.029;11
+#RU;Moscow Oblast
+Kvashenki;56.800;37.550;9
+#RU;Orenburg Oblast
+Kvarkeno;52.083;59.725;42
+#RU;Sverdlovsk Oblast
+Kvashninskoye;57.095;62.686;7
+#SE;Halland
+Kvibille;56.783;12.833;9
+#SE;Skåne
+Kvidinge;56.134;13.047;18
+#SE;Södermanland
+Kvicksund;59.451;16.321;22
+#SE;Västernorrland
+Kvissleby;62.294;17.375;88
+#SE;Västra Götaland
+Kvänum;58.300;13.183;13
+Kvisljungeby;57.750;11.833;6
+#SK;Trenčín Region
+Kvašov;49.070;18.227;6
+#SK;Trnava Region
+Kvetoslavov;48.055;17.338;22
+#UA;Kyiv Oblast
+Kvitneve;50.530;30.853;8
+#UA;Luhansk
+Skhidni Kvartaly;48.566;39.383;1025
+#UA;Poltava
+287-y Kvartal;49.129;33.443;30
+#UA;Rivne Oblast
+Kvasyliv;50.562;26.259;81
+#UA;Zakarpattia
+Kvartaly slovatskykh panelok;48.603;22.271;21
+Kvasy;48.157;24.281;12
+Kvasovo;48.188;22.769;9
+#UA;Zhytomyr Oblast
+Kvartsytne;51.393;28.871;24
+Kvitneve;49.992;29.517;6
+
+kvebek;Québec;CA
+kvangacau;Guangzhou;CN
+kvirrea;Quito;EC
+kvito;Quito;EC
+kvenka;Cuenca;EC
+kvai chung;Kwai Chung;HK
+kvilon;Kollam;IN
+kvsbullapur;Quthbullapur;IN
+kvartalo nakano;Nakano;JP
+kvandzhu;Gwangju;KR
+kvandzu;Gwangju;KR
+kvangdzsu;Gwangju;KR
+kvangdzu;Gwangju;KR
+kvanju;Gwangju;KR
+kvanzhe;Gwangju;KR
+kvala terenganu;Kuala Terengganu;MY
+kvala lumpuras;Kuala Lumpur;MY
+kvalalampura;Kuala Lumpur;MY
+kvantana;Kuantan;MY
+kveta;Quetta;PK
+kveto;Quetta;PK
+kvetta;Quetta;PK
+kverra;Quetta;PK
+kvino;Queens;US
+kvang ngaj;Quảng Ngãi;VN
+kvanga naga i;Quảng Ngãi;VN

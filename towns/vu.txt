@@ -1,0 +1,209 @@
+#AL;Shkodër County
+Vukatanë;42.028;19.548;11
+#AZ;Ağstafa
+Vurghun;41.095;45.471;32
+#AZ;Şǝmkir
+Samad Vurghun;40.919;46.191;11
+#BA;Federation of B&H
+Vukovije Donje;44.462;18.749;35
+#BE;Flanders
+Vucht;50.978;5.711;34
+Vurste;50.943;3.683;10
+#CA;Alberta
+Vulcan;50.400;-113.252;19
+#CH;Fribourg
+Bas-Vully;46.962;7.113;20
+Vuadens;46.615;7.017;18
+Vuisternens-devant-Romont;46.653;6.930;0
+#CH;Vaud
+Vufflens-le-Château;46.526;6.472;7
+Vuarrens;46.686;6.648;0
+#EC;Manabí
+Santa Ana de Vuelta Larga;-1.208;-80.371;128
+#FI;Kainuu
+Vuokatti;64.145;28.282;62
+Vuolijoki;64.185;26.995;26
+#FI;Pirkanmaa
+Vuores;61.431;23.812;74
+Vuohenoja;61.485;23.821;6
+#FI;Uusimaa
+Vuosaari;60.210;25.142;390
+#FR;Auvergne-Rhône-Alpes
+Vulbens;46.102;5.934;9
+Saint-Vulbas;45.831;5.290;9
+#FR;Bourgogne-Franche-Comté
+Vuillafans;47.065;6.215;7
+Vuillecin;46.939;6.322;6
+#FR;Pays de la Loire
+Vue;47.199;-1.881;13
+#FR;Île-de-France
+Vulaines-sur-Seine;48.432;2.765;23
+#HR;County of Osijek-Baranja
+Vuka;45.434;18.505;8
+Vukojevci;45.478;18.156;7
+#HR;Karlovac
+Cerovac Vukmanicki;45.427;15.606;8
+#HR;Međimurje
+Vučetinec;46.439;16.371;6
+#HR;Virovitica-Podravina
+Vukosavljevica;45.878;17.232;5
+#HR;Zagreb
+Vugrovec;45.884;16.105;9
+#HR;Zagreb County
+Vukovina;45.683;16.117;9
+Vučilčevo;45.957;15.720;1
+#IN;Tamil Nadu
+Vubatalai;11.360;76.765;109
+#IT;Basilicate
+Rionero in Vulture;40.923;15.671;127
+#MD;Gagauzia
+Vulcăneşti;45.685;28.406;108
+#MX;México
+Las Vueltas;18.903;-99.856;8
+#MX;Querétaro
+La Vuelta;21.285;-99.241;7
+#MX;Sinaloa
+La Vuelta;24.715;-107.706;6
+#NL;Gelderland
+Vuren;51.825;5.046;19
+#NL;North Brabant
+Hoge Vucht;51.608;4.792;160
+#NO;Finnmark
+Vuonnabahta;70.173;28.556;0
+#RO;Alba County
+Vurpăr;46.000;23.467;52
+#RO;Arges
+Vulturești;45.066;25.083;20
+Vulpești;44.597;24.942;10
+#RO;Bacău County
+Vultureni;46.367;27.283;22
+#RO;Brașov County
+Vulcan;45.633;25.417;55
+#RO;Brăila County
+Vultureni;44.940;27.365;7
+#RO;Cluj County
+Vultureni;46.967;23.567;16
+#RO;Constanța County
+Vulturu;44.650;28.267;7
+#RO;Dâmbovița County
+Vulcana Băi;45.080;25.382;30
+Vulcana-Pandele;45.016;25.393;25
+Vulcana de Sus;45.101;25.358;14
+Gura Vulcanei;45.024;25.396;13
+#RO;Iași County
+Vulturi;47.249;27.538;8
+#RO;Neamț County
+Vulpășești;46.970;27.060;8
+#RO;Olt
+Vultureşti;44.733;24.317;28
+Vulpeni;44.467;23.917;27
+#RO;Sibiu County
+Vurpăr;45.900;24.350;23
+#RO;Suceava
+Vultureşti;47.517;26.450;38
+#RO;Timiș County
+Traian Vuia;45.800;22.067;22
+#RO;Vaslui County
+Vutcani;46.467;27.967;24
+Vultureşti;46.817;27.533;23
+#RO;Vrancea
+Vulturu;45.617;27.417;33
+Vulcăneasa;45.774;26.910;11
+#RU;Chuvash Republic
+Vurnary;55.490;46.965;108
+#RU;Komi
+Vuktyl;63.848;57.310;137
+#SB;Honiara
+Vura;-9.442;159.989;188
+Vuhokesa;-9.436;159.963;13
+#SE;Norrbotten
+Vuollerim;66.430;20.624;7
+#SI;Municipality of Radlje ob Dravi
+Vuhred;46.595;15.238;8
+#SI;Municipality of Vuzenica
+Vuzenica;46.597;15.163;16
+#SI;Urban Municipality of Ptuj
+Krčevina pri Vurbergu;46.475;15.811;9
+#SZ;Lubombo Region
+Vuvulane;-26.074;31.877;42
+#UA;Donetsk
+Vuhledar;47.780;37.250;141
+Vuhlehirsk;48.315;38.272;73
+Vuhliar;48.016;38.059;12
+#UA;Kharkiv
+Kupyansk-Vuzlovyi;49.671;37.643;82
+#UA;Zakarpattia
+Vuchkove;48.444;23.553;8
+#VN;Da Nang City
+A Vương;15.965;107.549;18
+#VN;Hà Tĩnh Province
+Vượng Lộc;18.481;105.734;89
+Vũ Quang;18.384;105.506;24
+#VN;Hưng Yên Province
+Vũ Thư;20.437;106.291;0
+Vương;20.701;106.118;0
+#VN;Phu Tho
+Vụ Bản;20.464;105.443;95
+#VN;Vinh Long
+Vũng Liêm;10.096;106.185;0
+#ZA;Limpopo
+Vuwani;-23.135;30.421;33
+
+vulangang;Wollongong;AU
+vullongon;Wollongong;AU
+vulongong;Wollongong;AU
+vulamgamga;Wollongong;AU
+vuaruna;Varna;BG
+vuitsuepusuku;Viciebsk;BY
+vuon;Vaughan;CA
+vuikutoria;Victoria;CA
+vudzou;Wuzhou;CN
+vuhszi;Wuxi;CN
+vusi;Wuxi;CN
+vuzsiz;Wuxi;CN
+vukasi;Wuxi;CN
+vu ho;Wuhu;CN
+vuhu;Wuhu;CN
+vukhu;Wuhu;CN
+vu han;Wuhan;CN
+vu hon su;Wuhan;CN
+vuhan;Wuhan;CN
+vujhan;Wuhan;CN
+vukhan;Wuhan;CN
+vukan;Wuhan;CN
+vu hoi su;Wuhai;CN
+vuhajo;Wuhai;CN
+vun chu su;Wenzhou;CN
+vun sio;Wenchang;CN
+vu chu su;Fuzhou;CN
+vupertal;Wuppertal;DE
+vuppertal;Wuppertal;DE
+vupartala;Wuppertal;DE
+vuppataru;Wuppertal;DE
+vuisubaden;Wiesbaden;DE
+vuanta;Vantaa;FI
+vulvergempton;Wolverhampton;GB
+vulverhamptonas;Wolverhampton;GB
+vulverhempton;Wolverhampton;GB
+vulverkhempton;Wolverhampton;GB
+vuijayanagaramu;Vizianagaram;IN
+vuishakapatonamu;Visakhapatnam;IN
+vuijayawada;Vijayawada;IN
+vueruru;Vellore;IN
+vuadodara;Vadodara;IN
+vuerona;Verona;IT
+vu san su;Osan;KR
+vuienchan;Vientiane;LA
+vuirinyusu;Vilnius;LT
+vurotsuwafu;Wrocław;PL
+vutsa;Łódź;PL
+vuoroneji;Voronezh;RU
+vuoroguda;Vologda;RU
+vuorugogurado;Volgograd;RU
+vudlands;Woodlands;SG
+vuan;Van;TR
+vuin nuitsuya;Vinnytsya;UA
+vustehr;Worcester;US
+vuster;Worcester;US
+vungtau;Vũng Tàu;VN
+vuin;Vinh;VN

@@ -1,0 +1,47 @@
+#CZ;Central Bohemia
+Hvožďany;49.528;13.805;8
+#CZ;Olomouc Region
+Hvozd;49.636;16.910;7
+#CZ;South Moravian
+Hvězdlice;49.193;17.085;6
+#CZ;Zlín
+Hvozdná;49.248;17.752;11
+#DK;Central Jutland
+Hvide Sande;55.999;8.126;29
+#DK;North Denmark
+Hvalpsund;56.700;9.198;6
+#DK;Zealand
+Kirke Hvalsø;55.592;11.863;43
+#FO;Suðuroy
+Hvalba;61.602;-6.961;7
+#HR;Split-Dalmatia
+Hvar;43.172;16.443;35
+#IS;Northwest
+Hvammstangi;65.397;-20.943;5
+#IS;South
+Hveragerði;64.000;-21.186;27
+Hvolsvöllur;63.751;-20.225;11
+#KH;Ratanakiri
+Ban Hvang;13.976;106.818;10
+#NO;Buskerud
+Hvittingfoss;59.486;10.012;10
+#SK;Trnava Region
+Hviezdoslavov;48.068;17.348;40
+#SK;Žilina Region
+Hvozdnica;49.210;18.489;9
+#UA;Chernivtsi
+Hvizdivtsi;48.440;27.301;17
+#UA;Crimea
+Hvardiyske;45.117;34.022;126
+Hvardiiske;45.587;33.977;8
+#UA;Ivano-Frankivsk
+Hvizd;48.681;24.546;33
+Hvizdets;48.579;25.279;19
+#UA;Khmelnytskyi
+Hvardiiske;49.336;26.703;0
+#UA;Odesa
+Hvozdavka Druha;47.890;30.088;11
+Hvardiyske;46.606;30.960;8
+Hvozdavka Persha;47.896;30.075;6
+
+hvaz;Ahvaz;IR

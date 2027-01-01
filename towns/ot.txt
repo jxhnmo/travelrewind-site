@@ -1,0 +1,464 @@
+#AL;Berat County
+Otllak;40.744;19.935;92
+#AO;Cunene
+Otchindjau;-16.503;13.924;0
+#AR;Buenos Aires
+Comandante Nicanor Otamendi;-38.111;-57.841;70
+#AT;Lower Austria
+Ottenheim;48.176;15.976;10
+Ottenschlag;48.424;15.219;8
+Otterthal;47.617;15.933;5
+Ottenthal;48.761;16.579;4
+#AT;Styria
+Ottendorf an der Rittschein;47.048;15.897;9
+Sankt Peter am Ottersbach;46.798;15.759;8
+#AT;Tyrol
+Ötztal-Bahnhof;47.233;10.850;15
+#AT;Upper Austria
+Ottensheim;48.332;14.174;33
+Ottnang am Hausruck;48.096;13.658;10
+Ottenschlag im Mühlkreis;48.466;14.385;2
+#AT;Vienna
+Ottakring;48.217;16.300;1046
+#AU;South Australia
+Ottoway;-34.848;138.536;25
+#AU;Tasmania
+Otago;-42.809;147.298;5
+#BA;Federation of B&H
+Otoka;44.960;16.179;66
+#BE;Flanders
+Otegem;50.807;3.420;26
+Ottenburg;50.752;4.616;23
+Ottergem;50.934;3.947;5
+#BE;Wallonia
+Ottignies;50.665;4.567;96
+Othée;50.716;5.467;16
+Oteppe;50.580;5.126;8
+#BR;Minas Gerais
+Cristiano Otoni;-20.832;-43.806;47
+#BW;South-East
+Otse;-25.017;25.733;70
+#CA;Alberta
+Ottewell;53.528;-113.430;58
+#CA;Ontario
+Old Ottawa East;45.409;-75.678;85
+#CA;Quebec
+Otterburn Park;45.533;-73.216;85
+Otter Lake;45.850;-76.433;10
+#CH;Aargau
+Othmarsingen;47.401;8.214;23
+#CH;Zurich
+Ottenbach;47.282;8.404;20
+Otelfingen;47.461;8.391;18
+#CI;Bas-Sassandra District
+Ottawa;5.718;-6.275;106
+#CI;Goh-Djiboua
+Otéoa I;6.257;-6.361;30
+#CI;Lagunes District
+Ottopé;5.698;-4.317;36
+#CO;Boyacá
+Otanche;5.657;-74.182;70
+#CW;
+Otrabanda;12.109;-68.938;14
+#CZ;Carlsbad Region
+Otovice;50.255;12.872;6
+Otročín;50.032;12.892;5
+#CZ;Central Bohemia
+Otvovice;50.212;14.273;7
+#CZ;Moravian-Silesian Region
+Otice;49.917;17.870;15
+#CZ;Olomouc Region
+Otaslavice;49.388;17.071;13
+#CZ;South Moravian
+Otnice;49.086;16.814;14
+#CZ;Ústí nad Labem Region
+Otvice;50.481;13.451;6
+#DE;Baden-Wurttemberg
+Ottersweier;48.670;8.113;64
+Ötisheim;48.967;8.800;48
+Ötigheim;48.891;8.234;44
+Ottenhofen;48.736;8.130;33
+Ottenbach;48.736;9.748;25
+Ottenhöfen im Schwarzwald;48.567;8.150;0
+#DE;Bavaria
+Ottobeuren;47.941;10.300;81
+Otterfing;47.909;11.675;44
+Ottensoos;49.509;11.342;21
+Otzing;48.761;12.809;20
+Ottenhofen;48.217;11.883;17
+Otting;48.873;10.800;8
+#DE;Hamburg
+Ottensen;53.557;9.918;351
+Othmarschen;53.552;9.886;160
+#DE;Hesse
+Ottrau;50.806;9.386;25
+#DE;Lower Saxony
+Ottersberg;53.109;9.146;122
+Otterndorf;53.812;8.902;70
+Otter;53.240;9.742;14
+Ottenstein;51.947;9.407;13
+#DE;Rheinland-Pfalz
+Otterberg;49.503;7.770;52
+Otterbach;49.486;7.734;41
+Otterstadt;49.372;8.448;33
+Ottersheim;49.191;8.232;18
+Ötzingen;50.500;7.833;14
+Ottersheim;49.626;8.109;4
+Otzweiler;49.717;7.517;2
+#DE;Saarland
+Ottweiler;49.401;7.164;143
+#DE;Saxony
+Ottendorf-Okrilla;51.183;13.833;101
+Otterwisch;51.200;12.617;16
+#DE;Schleswig-Holstein
+Ottendorf;54.341;10.049;8
+Ottenbüttel;53.971;9.504;7
+#DE;Thuringia
+Ottendorf;50.827;11.825;4
+#DK;South Denmark
+Otterup;55.515;10.398;53
+#DO;La Altagracia Province
+Otra Banda;18.650;-68.663;61
+#EE;Valgamaa
+Otepää;58.058;26.497;22
+#ES;Andalusia
+Otura;37.088;-3.633;54
+Otívar;36.816;-3.680;10
+#ES;Basque Country
+Otxandio;43.033;-2.650;0
+#ES;Castille and León
+Otero de Herreros;40.820;-4.210;9
+Villaobispo de Otero;42.501;-6.058;6
+Pajares de los Oteros;42.330;-5.473;4
+Matadeón de los Oteros;42.338;-5.369;3
+Corbillos de los Oteros;42.408;-5.460;3
+Otero de Bodas;41.939;-6.150;2
+Cubillas de los Oteros;42.372;-5.509;2
+Gusendos de los Oteros;42.378;-5.431;2
+#ES;Castille-La Mancha
+Otero;40.001;-4.515;2
+#ES;Navarre
+Oteiza;42.619;-1.954;0
+#ES;Valencia
+Otos;38.854;-0.444;5
+#FI;Uusimaa
+Otaniemi;60.184;24.828;46
+#FR;Bourgogne-Franche-Comté
+Bussy-en-Othe;48.019;3.514;8
+#FR;Corsica
+Ota;42.258;8.746;6
+#FR;Grand Est
+Ottange;49.443;6.020;27
+Aix-en-Othe;48.224;3.734;22
+Ottmarsheim;47.788;7.508;20
+Ottrott;48.456;7.426;16
+Otterswiller;48.726;7.379;13
+Ottersthal;48.755;7.350;7
+Saint-Mards-en-Othe;48.173;3.799;5
+#FR;Île-de-France
+Othis;49.074;2.675;71
+#GB;England
+Otley;53.906;-1.694;147
+Otford;51.313;0.190;72
+Ottery St Mary;50.750;-3.267;49
+Ottershaw;51.363;-0.528;35
+Otley;52.151;1.220;7
+Otterton;50.660;-3.298;7
+Otterburn;55.233;-2.181;7
+Othery;51.081;-2.881;6
+Ottringham;53.701;-0.079;6
+Otterburn;54.016;-2.180;0
+#GE;Abkhazia
+P’irveli Ot’obaia;42.486;41.623;28
+Otradnoe;43.274;40.281;11
+#GR;Ionian Islands
+Othonoí;39.842;19.405;8
+#HN;Intibucá Department
+Jesús de Otoro;14.488;-87.982;70
+#HR;Dubrovnik-Neretva
+Otrić-Seoci;43.159;17.451;7
+#HR;Lika-Senj
+Otočac;44.869;15.238;39
+#HR;Split-Dalmatia
+Otok;43.686;16.733;28
+#HR;Virovitica-Podravina
+Otrovanec;45.923;17.206;5
+#HR;Vukovar-Srijem
+Otok;45.147;18.884;36
+#HR;Zagreb County
+Samoborski Otok;45.837;15.733;6
+#HU;Győr-Moson-Sopron
+Öttevény;47.719;17.485;27
+#HU;Somogy County
+Ötvöskónyi;46.287;17.360;9
+#ID;East Nusa Tenggara
+Otan;-10.173;123.389;0
+#IL;Southern District
+Otsem;31.637;34.704;7
+#IN;Tamil Nadu
+Ottaikkālmantapam;10.883;76.994;122
+Ottappārai;11.178;77.581;95
+Ottappatti;9.896;78.090;90
+#IR;Gilan Province
+Oţāqvar;37.109;50.114;19
+#IT;Apulia
+Otranto;40.148;18.487;49
+#IT;Campania
+Ottati;40.463;15.315;6
+#IT;Emilia-Romagna
+Ottone;44.623;9.333;2
+#IT;Lombardy
+Quartiere Otto;45.486;9.139;41
+Ottobiano;45.154;8.832;11
+#IT;Piedmont
+Ottiglio;45.054;8.340;4
+#IT;Sardinia
+Ottana;40.234;9.045;23
+Ottava;40.785;8.475;19
+#IT;Umbria
+Otricoli;42.421;12.477;10
+#IT;Veneto
+Monticello Conte Otto;45.598;11.572;74
+#JP;Chiba
+Ōtaki;35.288;140.244;90
+#JP;Fukushima
+Ōtera;37.558;139.988;33
+#JP;Gunma
+Otomo;36.085;138.774;11
+#JP;Hokkaido
+Otobe;41.968;140.138;39
+Otoineppu;44.733;142.261;8
+#JP;Iwate
+Ōtsuchi;39.367;141.900;116
+Ōta;39.432;140.751;51
+#JP;Nagano
+Ōtaki;35.800;137.550;8
+#JP;Tokyo
+Ōtsuka;35.724;139.729;191
+#KE;Nyeri County
+Othaya;-0.547;36.932;66
+#KH;Takeo
+Otdam Souriya;11.064;104.706;113
+#KZ;Mangystau
+Say-Otes;44.328;53.532;16
+#MA;Marrakesh-Safi
+Sidi Bou Othmane;31.902;-7.942;100
+#MD;Raionul Ocniţa
+Otaci;48.440;27.790;84
+#MK;Lipkovo
+Otlja;42.143;21.587;23
+#MX;Durango
+Otaéz;24.700;-105.996;0
+#MX;Guanajuato
+San Juan de Otates;21.112;-101.560;29
+Los Otates;20.400;-101.482;12
+Oteros;20.613;-101.171;10
+San José de Otates;20.783;-101.800;7
+#MX;Guerrero
+Otlatepec (Agua del Padre);18.509;-100.499;7
+#MX;Hidalgo
+Los Otates;21.150;-98.347;9
+#MX;Jalisco
+Otatlán;20.441;-102.804;13
+Barranca de Otates (Barranca de Otatán);20.268;-103.665;11
+#MX;Michoacán
+Los Otates;19.171;-101.827;6
+Río de Parras (Otzumatlán);19.774;-100.866;6
+#MX;México
+Otumba de Gómez Farías;19.699;-98.758;101
+Otzoloapan;19.117;-100.297;17
+San Blas Otzacatipan;19.378;-99.566;6
+Colonia Centro Ceremonial Otomí;19.522;-99.539;6
+#MX;Nayarit
+Los Otates;21.703;-105.376;10
+Otates y Cantarranas;21.332;-105.182;9
+#MX;Oaxaca
+San Juan Otzolotepec;17.288;-95.594;9
+#MX;Puebla
+San Felipe Otlaltepec;18.402;-97.908;19
+Santa Catarina Otzolotepec;18.577;-97.266;11
+Santa Cruz Otlatla;19.372;-98.623;11
+Otilio Montaño;18.880;-97.372;9
+#MX;Querétaro
+Otates;21.143;-99.213;6
+#MX;Quintana Roo
+Othón P. Blanco;19.620;-89.005;6
+#MX;San Luis Potosí
+Los Otates;21.991;-99.163;6
+#MX;Sinaloa
+Otameto;24.729;-107.740;7
+Otatillos;25.388;-107.336;5
+#MX;Sonora
+Sahuaral de Otero;26.884;-109.733;11
+#MX;Tabasco
+Blasillo 2da. Sección (Otates);18.065;-93.942;9
+#MX;Veracruz
+Oteapan;18.002;-94.666;149
+Otatitlán;18.177;-96.034;47
+Otilpan;19.557;-96.977;20
+Otatitlán;20.636;-98.140;17
+Otates;19.521;-96.716;11
+Vega de Otates;22.087;-98.101;9
+Otlamalacatl;20.833;-98.224;8
+El Otate;18.803;-96.895;7
+Otlatzintla;20.780;-98.249;6
+Mata de Otate;21.347;-97.985;5
+#NA;Erongo Region
+Otjimbingwe;-22.355;16.129;77
+#NA;Omaheke Region
+Otjinene;-21.139;18.784;25
+#NA;Otjozondjupa Region
+Otavi;-19.638;17.340;62
+Otjituuo;-19.641;18.595;6
+#NG;Anambra
+Otuocha;6.339;6.846;0
+#NG;Delta
+Otu-Jeremi;5.438;5.878;0
+Otor-Udu;5.453;5.869;0
+#NG;Ekiti State
+Otun-Ekiti;7.989;5.123;0
+#NG;Oyo State
+Otu;8.206;3.408;0
+#NL;Gelderland
+Otterlo;52.100;5.772;24
+#NL;Limburg
+Ottersum;51.703;5.983;16
+#NL;North Holland
+Oterleek;52.637;4.835;6
+#NL;Zeeland
+Othene;51.331;3.860;33
+#NO;Innlandet
+Otta;61.771;9.535;23
+#NZ;Auckland
+Oteha Valley;-36.720;174.718;58
+#NZ;Bay of Plenty
+Otumoetai;-37.672;176.139;86
+#NZ;Hawke's Bay Region
+Otane;-39.883;176.633;5
+#NZ;Northland
+Otangarei;-35.688;174.310;23
+#NZ;Southland
+Otatara;-46.433;168.300;35
+Otautau;-46.150;168.000;7
+#NZ;Waikato Region
+Otorohanga;-38.183;175.200;33
+#NZ;Wellington Region
+Otaki;-40.758;175.150;61
+Otaki Beach;-40.750;175.117;21
+#PE;Ayacucho
+Otoca;-14.490;-74.686;9
+#PE;Cajamarca Department
+Otuto;-7.516;-78.069;7
+#PE;La Libertad
+Otuzco;-7.900;-78.583;101
+#PE;Lambayeque
+La Otra Banda;-6.942;-79.580;6
+#PF;Tuamotu-Gambier Islands
+Otepa;-18.106;-140.906;10
+#PF;Îles du Vent
+Otutara;-17.772;-149.413;46
+#PH;Western Visayas
+Oton;10.693;122.474;144
+#PL;Lubusz
+Otyń;51.848;15.711;12
+#PL;Mazovia
+Otrębusy;52.128;20.761;20
+#PL;Opole Voivodeship
+Otmuchów;50.466;17.173;52
+#PS;West Bank
+Otniel;31.439;35.029;10
+#PT;Lisbon
+Ota;39.112;-8.991;13
+#PY;Itapúa
+Puerto Mayor Otaño;-26.400;-54.700;47
+#RO;Bihor County
+Otomani;47.438;22.238;8
+#RO;Caraș-Severin County
+Oţelu Roşu;45.533;22.367;115
+#RO;Iași County
+Oţeleni;47.083;27.033;38
+#RO;Ilfov
+Otopeni;44.550;26.067;103
+#RO;Timiș County
+Otelec;45.615;20.850;8
+#RO;Vaslui County
+Oțetoaia;46.581;28.177;8
+Oțeleni;46.540;27.982;7
+#RO;Vâlcea County
+Oteşani;45.067;24.033;30
+Otetelișu;44.638;23.959;12
+#RU;Kaliningrad Oblast
+Otradnoye;54.941;20.114;15
+Otradnoye;54.533;21.748;9
+#RU;Krasnodar Krai
+Otrado-Kubanskoye;45.244;40.841;37
+#RU;Lipetsk Oblast
+Kuz’minskiye Otverzhki;52.696;39.470;15
+#RU;Moscow
+Otradnoye;55.867;37.600;180
+#RU;Sakhalin Oblast
+Otrada;44.068;145.865;32
+#RU;Stavropol Kray
+Otkaznoye;44.326;43.861;41
+#RU;Tambov Oblast
+Tsentral'noe otdelenie sovkhoza imeni Lenina;52.189;40.850;8
+#SE;Västra Götaland
+Otterbäcken;58.950;14.033;7
+#SI;Municipality of Dravograd
+Otiški Vrh;46.574;15.033;9
+#SI;Municipality of Šmarješke Toplice
+Otočec;45.840;15.225;8
+#ST;São Tomé Island
+Ototó;0.318;6.663;7
+#TR;Bitlis
+Otluyazı;38.908;42.429;7
+#TR;Düzce
+Otluoğlu;40.820;31.128;20
+#TR;Erzincan
+Otlukbeli;39.970;40.019;37
+#UA;Crimea
+Otradnoye;44.861;33.731;8
+Otradnoye;44.505;34.211;7
+#UA;Ivano-Frankivsk
+Otyniia;48.738;24.861;54
+#UG;Northern Region
+Otuke;2.500;33.501;0
+#US;Indiana
+Otis;41.599;-86.906;97
+Otterbein;40.491;-87.096;13
+#US;Iowa
+Otho;42.425;-94.150;5
+#US;Kansas
+Ottawa;38.616;-95.268;124
+#US;Maine
+Otis;44.712;-68.453;6
+#US;Maryland
+Otterbein;39.282;-76.616;27
+#US;Massachusetts
+Otis;42.193;-73.092;14
+#US;Michigan
+Otsego;42.461;-85.696;40
+Otisville;43.166;-83.524;8
+#US;Minnesota
+Ottertail;46.426;-95.557;6
+#US;New York
+Otisville;41.473;-74.538;10
+Otego;42.397;-75.174;10
+#US;Ohio
+Ottawa Hills;41.664;-83.643;44
+Ottawa;41.019;-84.047;44
+Ottoville;40.932;-84.339;10
+#US;Washington
+Othello;46.826;-119.175;78
+Otis Orchards-East Farms;47.710;-117.080;62
+
+otava;Ottawa;CA
+otavo;Ottawa;CA
+otawa;Ottawa;CA
+ottaba;Ottawa;CA
+ottahua;Ottawa;CA
+ottava;Ottawa;CA
+otu chhi;Ōtsu;JP
+otta;Ota;NG
+otautahi;Christchurch;NZ
+otesa;Odesa;UA

@@ -1,0 +1,5 @@
+#AM;Gegharkunik
+Ttujur;40.646;45.316;10
+
+ttuplis;Tbilisi;GE
+ttwan;Tétouan;MA

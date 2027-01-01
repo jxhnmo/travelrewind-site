@@ -1,0 +1,1033 @@
+#AF;Paktika
+Stêr Giyān;32.977;69.373;0
+#AM;Ararat
+Ginevet;39.933;44.624;7
+#AR;Buenos Aires
+San Andrés de Giles;-34.447;-59.444;139
+#AR;Cordoba
+Villa Giardino;-31.050;-64.497;47
+#AR;Entre Rios
+Gilbert;-32.536;-58.934;9
+#AR;Mendoza
+Ingeniero Giagnoni;-33.124;-68.412;13
+#AT;Lower Austria
+Gießhübl;48.098;16.235;24
+#AT;Salzburg
+Sankt Gilgen;47.767;13.367;12
+#AU;Australian Capital Territory
+Giralang;-35.211;149.096;32
+Gilmore;-35.420;149.135;27
+#AU;New South Wales
+Girraween;-33.799;150.943;55
+Gillieston Heights;-32.762;151.529;31
+Gilgandra;-31.712;148.663;31
+Girards Hill;-28.817;153.278;13
+Gilgai;-29.853;151.118;7
+#AU;Northern Territory
+Gillen;-23.709;133.866;42
+Girraween;-12.525;131.096;16
+#AU;Queensland
+Gilston;-28.033;153.300;24
+Gin Gin;-24.994;151.958;11
+#AU;South Australia
+Gilles Plains;-34.850;138.650;36
+Gilberton;-34.901;138.613;14
+#AU;Victoria
+Gisborne;-37.489;144.594;87
+New Gisborne;-37.461;144.599;23
+Gisborne South;-37.541;144.605;8
+Girgarre;-36.400;144.950;6
+#AU;Western Australia
+Girrawheen;-31.841;115.840;87
+Gidgegannup;-31.754;116.187;27
+Gingin;-31.347;115.904;8
+#AZ;Goranboy District
+Gizilhajili;40.577;46.858;75
+#AZ;Goygol Rayon
+Gizilgaya;40.640;46.342;9
+#AZ;Nakhchivan
+Givrag;39.399;45.115;65
+#AZ;Siyǝzǝn
+Gilgilçay;41.139;49.090;11
+#AZ;Xızı
+Gilazi;40.874;49.344;34
+#BE;Flanders
+Sint-Gillis-bij-Dendermonde;51.019;4.111;130
+Gistel;51.156;2.964;111
+Gingelom;50.748;5.134;79
+Gierle;51.269;4.867;45
+Gits;50.997;3.096;41
+Gijzegem;50.986;4.049;34
+Gijzenzele;50.971;3.817;9
+#BE;Wallonia
+Chaumont-Gistoux;50.678;4.721;109
+Givry;50.378;4.029;15
+Gimnée;50.131;4.712;5
+#BI;Muyinga
+Giteranyi;-2.484;30.465;33
+#BR;Piauí
+Gilbués;-9.832;-45.344;112
+#BR;Rio Grande do Sul
+Giruá;-28.028;-54.350;160
+#CA;Alberta
+Gibbons;53.833;-113.335;28
+#CA;British Columbia
+Douglas-Gilpin;49.244;-122.982;102
+Gibsons;49.395;-123.506;68
+Daajing Giids;53.255;-132.088;10
+#CA;Manitoba
+Gimli;50.634;-96.991;22
+Gillam;56.347;-94.708;10
+#CH;Aargau
+Gipf-Oberfrick;47.499;8.005;31
+#CH;Fribourg
+Givisiez;46.812;7.126;30
+Giffers;46.762;7.208;16
+#CH;Obwalden
+Giswil;46.833;8.181;36
+#CH;Ticino
+Giubiasco;46.172;9.008;78
+Giornico;46.401;8.874;10
+#CH;Valais
+Saint-Gingolph;46.392;6.806;7
+#CH;Vaud
+Gimel;46.509;6.307;15
+Gingins;46.409;6.178;10
+Gilly;46.458;6.297;9
+#CH;Zurich
+Wädenswil / Boller-Giessen;47.221;8.684;15
+#CI;Goh-Djiboua
+Giléiri;5.748;-5.310;13
+#CI;Montagnes
+Giri;7.225;-7.346;11
+#CO;Antioquia
+Giraldo;6.680;-75.953;15
+Girardota;6.377;-75.449;0
+#CO;Valle del Cauca Department
+Ginebra;3.725;-76.267;61
+#CV;Santa Catarina
+Gil Bispo;15.109;-23.660;13
+#CY;Pafos
+Giólou;34.924;32.475;8
+#DE;Baden-Wurttemberg
+Gingen an der Fils;48.660;9.781;44
+#DE;Bavaria
+Giebelstadt;49.653;9.944;44
+#DE;Hesse
+Gilserberg;50.950;9.067;35
+#DE;Lower Saxony
+Giesen;52.197;9.899;99
+Gieboldehausen;51.610;10.216;41
+Gittelde;51.798;10.188;21
+Gilten;52.707;9.576;11
+Gielde;52.036;10.494;8
+Giften;52.214;9.834;7
+#DE;Mecklenburg-Vorpommern
+Gingst;54.457;13.257;16
+Gielow;53.698;12.745;15
+Groß Gievitz;53.580;12.782;6
+#DE;North Rhine-Westphalia
+Gimmersdorf;50.636;7.145;9
+Gilsbach;50.771;8.085;7
+#DE;Rheinland-Pfalz
+Gimbsheim;49.778;8.375;31
+Gillenfeld;50.128;6.904;15
+Girod;50.450;7.917;13
+Oberhonnefeld-Gierend;50.556;7.522;10
+Gieleroth;50.667;7.683;7
+Girkenroth;50.521;7.972;6
+Gimbweiler;49.583;7.200;4
+Gilzem;49.867;6.517;4
+Ginsweiler;49.650;7.650;3
+Giesenhausen;50.700;7.717;3
+Gindorf;50.017;6.650;3
+Gierschnach;50.267;7.350;3
+Gipperath;50.039;6.863;3
+Gillenbeuren;50.155;7.019;2
+Gielert;49.775;7.003;2
+Giesdorf;50.183;6.450;1
+Giershausen;50.681;7.546;0
+#DE;Saxony-Anhalt
+Giersleben;51.767;11.567;12
+#DE;Schleswig-Holstein
+Giekau;54.319;10.506;11
+Giesensdorf;53.688;10.713;1
+#DE;Thuringia
+Gierstädt;51.042;10.826;8
+#DK;Capital Region
+Gilleleje;56.122;12.311;66
+#DK;North Denmark
+Gistrup;56.994;9.991;37
+#DK;South Denmark
+Give;55.845;9.238;52
+#EC;Azuay
+Girón;-3.160;-79.148;0
+Gima;-3.191;-78.958;0
+#ES;Andalusia
+Gines;37.386;-6.077;135
+Gibraleón;37.376;-6.969;123
+Gilena;37.252;-4.914;38
+#ES;Aragon
+La Ginebrosa;40.870;-0.135;2
+Gistaín;42.591;0.335;2
+#ES;Canary Islands
+Los Gigantes;28.244;-16.842;27
+#ES;Castille and León
+Gimialcón;40.877;-5.123;1
+#ES;Castille-La Mancha
+La Gineta;39.115;-1.996;21
+Pineda de Gigüela;40.085;-2.544;1
+#ES;Catalonia
+Gironella;42.034;1.880;48
+Ginestar;41.042;0.633;10
+#ES;La Rioja
+Gimileo;42.550;-2.822;1
+#ES;Murcia
+San Ginés de la Jara;37.641;-0.823;51
+#ES;Valencia
+Gilet;39.679;-0.325;21
+#ET;Amhara
+Ginja Bet;10.850;36.893;248
+#FR;Auvergne-Rhône-Alpes
+Rive-de-Gier;45.528;4.616;149
+Gières;45.180;5.789;63
+Gilly-sur-Isère;45.659;6.351;27
+Gillonnay;45.393;5.294;10
+Giat;45.802;2.468;9
+La Valla-en-Gier;45.419;4.518;8
+Giou-de-Mamou;44.932;2.514;7
+Saint-Gingolph;46.392;6.796;6
+Saint-Romain-en-Gier;45.565;4.707;5
+La Giettaz;45.864;6.494;5
+#FR;Bourgogne-Franche-Comté
+Givry;46.782;4.743;37
+Giromagny;47.743;6.827;33
+Gilley;47.047;6.483;13
+Gibles;46.324;4.378;6
+Gilly-lès-Cîteaux;47.166;4.981;6
+Gilly-sur-Loire;46.538;3.780;5
+Gisy-les-Nobles;48.282;3.243;5
+Gimouille;46.942;3.086;5
+Gigny-sur-Saône;46.662;4.945;5
+#FR;Brittany
+Saint-Gilles;48.153;-1.826;38
+Saint-Gildas-de-Rhuys;47.501;-2.839;15
+#FR;Centre-Val de Loire
+Poilly-lez-Gien;47.677;2.597;24
+Gièvres;47.278;1.669;22
+Plaimpied-Givaudins;46.998;2.454;17
+Gidy;47.985;1.838;16
+Prunay-le-Gillon;48.364;1.635;9
+Girolles;48.061;2.715;6
+Gilles;48.912;1.515;6
+#FR;Corsica
+San-Giuliano;42.312;9.517;7
+#FR;Grand Est
+Givet;50.138;4.825;74
+Giraumont;49.171;5.914;12
+Givonne;49.721;4.988;10
+Girmont;48.259;6.439;10
+Gironcourt-sur-Vraine;48.311;5.933;10
+Girancourt;48.163;6.311;8
+Givry-en-Argonne;48.950;4.888;5
+#FR;Hauts-de-France
+Givenchy-en-Gohelle;50.391;2.773;21
+Courcelles-lès-Gisors;49.260;1.742;8
+Gizy;49.601;3.774;7
+Giraumont;49.472;2.820;6
+Gilocourt;49.292;2.879;6
+#FR;New Aquitaine
+Saint-Ciers-sur-Gironde;45.291;-0.611;34
+Meschers-sur-Gironde;45.559;-0.957;24
+Castres-Gironde;44.697;-0.445;16
+Vœuil-et-Giget;45.583;0.150;15
+Gironde-sur-Dropt;44.583;-0.083;11
+Vielle-Saint-Girons;43.950;-1.300;11
+Mortagne-sur-Gironde;45.481;-0.789;10
+Asnières-la-Giraud;45.890;-0.522;9
+Saint-Fort-sur-Gironde;45.461;-0.721;9
+Saint-Bonnet-sur-Gironde;45.355;-0.660;9
+Saint-Girons-d'Aiguevives;45.140;-0.542;9
+Ginestet;44.911;0.430;8
+Gimeux;45.636;-0.370;7
+Bayon-sur-Gironde;45.050;-0.583;7
+Gimel-les-Cascades;45.300;1.851;7
+#FR;Normandy
+Gisors;49.282;1.780;124
+Giberville;49.182;-0.284;48
+Saint-Gilles;49.105;-1.177;8
+Giéville;49.015;-0.978;6
+Saint-Gilles-de-la-Neuville;49.575;0.375;6
+Giverny;49.077;1.530;6
+#FR;Occitanie
+Saint-Gilles;43.677;4.430;132
+Saint-Girons;42.985;1.146;70
+La Salvetat-Saint-Gilles;43.576;1.272;63
+Gignac;43.652;3.551;50
+Gigean;43.500;3.712;40
+Gimont;43.626;0.876;29
+Ginestas;43.268;2.872;11
+Giroussens;43.762;1.776;11
+Gignac;45.005;1.458;6
+#FR;Pays de la Loire
+Saint-Gilles-Croix-de-Vie;46.700;-1.946;73
+Saint-Gildas-des-Bois;47.516;-2.037;32
+Givrand;46.671;-1.886;14
+La Chaize-Giraud;46.648;-1.818;7
+Le Girouard;46.568;-1.600;7
+Saint-Maurice-le-Girard;46.644;-0.805;6
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Giniez;43.269;5.386;136
+Gignac-la-Nerthe;43.393;5.236;91
+Gilette;43.850;7.163;13
+Ginasservis;43.671;5.849;11
+Gigondas;44.164;5.005;6
+#FR;Île-de-France
+Gironville-sur-Essonne;48.367;2.383;8
+#GB;England
+Gipsy Hill;51.427;-0.092;137
+Stoke Gifford;51.517;-2.541;136
+Gillingham;51.038;-2.276;88
+Chalfont St Giles;51.632;-0.570;80
+Rowlands Gill;54.919;-1.745;61
+Girton;52.233;0.083;38
+Gilberdyke;53.753;-0.739;34
+Witton Gilbert;54.806;-1.637;23
+Gillmoss;53.461;-2.895;23
+Gilmorton;52.487;-1.160;10
+Marsh Gibbon;51.903;-1.061;10
+Broughton Gifford;51.372;-2.175;9
+Gislingham;52.304;1.042;7
+Gisburn;53.935;-2.263;5
+Gimingham;52.876;1.392;5
+Gildersome;53.761;-1.631;0
+#GB;Northern Ireland
+Gilford;54.373;-6.361;16
+#GB;Scotland
+Giffnock;55.804;-4.295;121
+Girvan;55.243;-4.856;66
+Gifford;55.903;-2.746;8
+#GB;Wales
+Gilfach Goch;51.592;-3.473;25
+Gilwern;51.825;-3.094;23
+#GM;Upper River
+Giroba Kunda;13.300;-14.200;5
+#GR;Central Greece
+Giáltra;38.863;22.976;5
+#GR;Crete
+Makry-Gialos;35.037;25.972;26
+Gialós;35.239;23.635;9
+#GR;Ionian Islands
+Giannádes;39.631;19.763;6
+#GR;South Aegean
+Platýs Gialós;37.414;25.342;8
+#GR;Thessaly
+Giánnouli;39.667;22.396;123
+#ID;Bali
+Gitgit;-8.188;115.137;39
+Gilimanuk;-8.172;114.434;0
+Gianyar;-8.543;115.327;0
+#ID;Banten
+Bojongmanik Girang;-6.584;106.166;0
+Cidikit Girang;-6.878;106.317;0
+Gintung Utara;-6.730;105.978;0
+Ganjur Girang;-6.403;105.980;0
+Girihieum;-6.332;106.069;0
+Cidikit Girang;-6.644;106.283;0
+#ID;Central Java
+Gingsir;-6.742;111.268;0
+#ID;East Java
+Girsereng;-7.007;114.028;0
+Giri Krajan;-8.200;114.358;0
+Gintongan;-6.909;112.865;0
+Gilin;-6.896;113.313;0
+Giring Barat;-6.967;113.868;0
+Ginyang;-6.971;114.061;0
+Giliketapang Krajan;-7.680;113.254;0
+#ID;East Nusa Tenggara
+Gisiliba;-8.831;121.052;0
+#ID;West Java
+Cibangban Girang;-6.957;106.428;0
+Cihaur Girang;-7.117;106.563;0
+Cinagrog Girang;-7.253;106.685;0
+Paas Girang;-7.649;107.741;0
+Gintungsari;-7.154;107.036;0
+Giriawas;-7.364;107.821;0
+Cinunuk Girang;-7.179;107.975;0
+Bentar Girang;-7.212;107.911;0
+Gintung;-7.659;108.048;0
+Ciseuti Girang;-7.129;108.170;0
+Cimanggu Girang;-7.045;108.347;0
+Girikarya;-7.532;108.385;0
+Pakapasan Girang;-7.046;108.464;0
+Girijaya;-7.686;108.535;0
+Giriwaringin;-7.088;108.581;0
+Girang;-7.090;108.599;0
+Girijaya;-7.573;108.132;0
+Girang;-7.270;108.422;0
+#ID;West Nusa Tenggara
+Gili Air;-8.358;116.082;18
+Gili Trawangan;-8.349;116.037;15
+#IL;
+Giv'on HaHadasha;31.849;35.161;12
+#IL;Central District
+Giv‘at Brenner;31.867;34.801;25
+Giv‘at H̱ayyim Iẖud;32.400;34.933;13
+Gimzo;31.928;34.940;12
+Giv‘at H̱ayyim Me’uẖad;32.392;34.930;10
+Giv‘at Koaẖ;32.030;34.936;9
+Giv‘at HaShlosha;32.098;34.921;9
+#IL;Haifa
+Giv‘at Nili;32.548;35.041;7
+#IL;Jerusalem
+Giv`at H̱ananya;31.767;35.233;155
+Giv‘at Ye‘arim;31.787;35.092;13
+Giv‘at Yesha‘yahu;31.671;34.945;8
+Bar Giyyora;31.730;35.073;7
+#IL;Northern District
+Giv‘at Avni;32.775;35.438;20
+Giv‘at Ela;32.723;35.245;20
+Gilon;32.904;35.235;11
+Ginnosar;32.847;35.523;8
+Ginnegar;32.664;35.258;8
+Kfar Gil‘adi;33.242;35.575;7
+#IL;Southern District
+Gilat;31.328;34.652;17
+Giv'ot Bar;31.357;34.755;14
+Giv‘ati;31.733;34.680;13
+#IN;Chhattisgarh
+Gīdam;18.974;81.399;74
+#IN;Jharkhand
+Gidi;23.691;85.364;134
+#IR;Ardabil Province
+Gīvī;37.686;48.342;71
+#IR;East Azerbaijan
+Gīldīr;38.257;46.914;10
+#IR;Fars
+Gīkh;29.267;52.017;5
+#IR;Gilan Province
+Gīlāndeh;36.985;50.557;43
+Gīlovā;37.280;49.808;17
+Gīlākajān;37.091;50.355;6
+Gīleh Sarā;37.387;49.126;6
+#IR;Isfahan
+Qanāt-e Kīfteh Gīvsīn;31.059;51.642;6
+#IR;Māzandarān
+Gīlāpey;36.565;52.284;5
+#IR;Sistan and Baluchestan
+Gīmān;27.849;60.169;8
+#IR;Zanjan
+Bīd Gīneh;36.505;48.199;10
+#IT;Abruzzo
+Gioia dei Marsi;41.957;13.691;21
+Gissi;42.018;14.545;19
+Giuliano Teatino;42.312;14.281;9
+Campo di Giove;42.010;14.039;8
+Valle San Giovanni;42.621;13.618;8
+San Giovanni;42.654;13.986;8
+Roccaspinalveti-Santa Giusta;41.942;14.471;7
+Rocca San Giovanni;42.246;14.462;7
+San Giovanni;42.887;13.874;6
+Pettorano sul Gizio;41.973;13.960;5
+San Giovanni Lipioni;41.844;14.563;2
+#IT;Aosta Valley
+Gignod;45.780;7.296;4
+#IT;Apulia
+San Giorgio Ionico;40.458;17.380;146
+San Marzano di San Giuseppe;40.455;17.504;89
+Marina di Ginosa;40.428;16.880;50
+Giorgilorio;40.387;18.149;34
+San Giorgio;41.094;16.972;20
+Giurdignano;40.124;18.432;18
+Torre San Giovanni;39.890;18.112;13
+Giuggianello;40.094;18.369;12
+Giuliano;39.849;18.337;5
+#IT;Basilicate
+San Giorgio Lucano;40.111;16.389;12
+San Giorgio;40.771;15.798;7
+Ginestra;40.931;15.735;7
+#IT;Calabria
+Villa San Giovanni;38.220;15.637;137
+Girifalco;38.826;16.427;59
+Gioiosa Ionica;38.327;16.304;58
+Marina di Gioiosa Ionica;38.302;16.331;58
+Campora San Giovanni;39.068;16.096;30
+San Giorgio Morgeto;38.392;16.088;29
+Gimigliano;38.973;16.532;26
+Giffone;38.440;16.149;19
+Motta San Giovanni;38.010;15.713;19
+Cavoni-Ginestreto;39.452;16.263;16
+Gizzeria;38.980;16.207;14
+San Giorgio Albanese;39.582;16.453;7
+San Giacomo;39.525;16.464;7
+San Giacomo;39.500;16.114;6
+San Giacomo-Marinella;39.574;16.822;6
+San Giovanni di Gerace;38.365;16.278;5
+#IT;Campania
+Giffoni Valle Piana;40.718;14.942;110
+San Giorgio del Sannio;41.068;14.853;86
+Castel San Giorgio;40.782;14.701;70
+San Giuseppe;40.845;14.252;52
+San Giovanni A Piro;40.051;15.446;19
+Beltiglio-San Giovanni;41.062;14.753;17
+Monte San Giacomo;40.344;15.542;16
+San Giorgio;41.271;14.313;15
+San Giorgio la Molara;41.277;14.931;12
+Gioia Sannitica;41.300;14.444;8
+San Giovanni-Santa Caterina;40.741;14.929;8
+Giardoni;41.119;14.429;7
+Gioi;40.290;15.218;7
+Giano Vetusto;41.203;14.193;7
+San Giacomo;41.062;14.844;6
+Via S. Giovanni;41.213;14.511;6
+San Giovanni e Paolo;41.176;14.388;5
+Ginestra degli Schiavoni;41.280;15.044;5
+Giungano;40.395;15.108;4
+#IT;Emilia-Romagna
+Castel San Giovanni;45.060;9.438;113
+San Giorgio di Piano;44.647;11.374;58
+San Giovanni in Marignano;43.940;12.712;54
+San Giorgio Piacentino;44.952;9.738;44
+San Giuseppe;44.722;12.217;27
+Santa Giustina;44.068;12.485;19
+San Giovanni-San Bernardino;44.793;9.609;18
+Monte San Giovanni;44.420;11.172;14
+San Giovanni;44.727;12.049;8
+San Giacomo del Martignone;44.600;11.217;5
+San Giuliano;45.069;9.994;5
+#IT;Friuli Venezia Giulia
+San Giorgio di Nogaro;45.827;13.211;62
+San Giovanni al Natisone;45.971;13.402;41
+San Giacomo;46.173;12.983;19
+San Giovanni;46.021;12.516;14
+Giais;46.118;12.610;9
+San Giorgio della Richinvelda;46.048;12.869;7
+San Giovanni di Livenza;45.920;12.516;7
+#IT;Lazio
+Gianicolense;41.871;12.448;845
+Giardinetti-Tor Vergata;41.853;12.619;207
+Giulianello;41.686;12.879;25
+San Giorgio a Liri;41.406;13.760;21
+Sant'Angelo in Villa-Giglio;41.662;13.429;21
+San Giuseppe le Prata-Cotropagno;41.678;13.397;17
+Girardi-Bellavista-Terrazze;42.103;12.580;16
+San Giovanni Incarico;41.500;13.559;13
+Villa San Giovanni in Tuscia;42.279;12.053;13
+San Giovanni-Patoni;41.772;13.275;11
+Fosso di San Giuliano;41.908;12.709;10
+Giuliano di Roma;41.539;13.280;9
+Monte San Giovanni Campano;41.643;13.511;7
+Girate;41.635;13.538;5
+Monte San Giovanni in Sabina;42.327;12.779;1
+#IT;Liguria
+Tovo San Giacomo;44.176;8.270;14
+Giustenice;44.173;8.243;9
+San Giovanni;44.394;8.497;3
+Giusvalla;44.448;8.394;1
+#IT;Lombardy
+Giambellino;45.446;9.137;312
+San Giorgio Su Legnano;45.574;8.914;67
+Borgo San Giacomo;45.348;9.968;37
+Zibido San Giacomo;45.360;9.111;37
+Sotto il Monte Giovanni XXIII;45.706;9.503;33
+Fornovo San Giovanni;45.497;9.677;30
+San Giovanni Bianco;45.873;9.654;28
+Gianico;45.866;10.175;21
+Borgo San Giovanni;45.278;9.435;21
+San Giovanni in Croce;45.074;10.373;18
+Gironico al Piano;45.801;9.003;18
+Giussago;45.284;9.140;14
+Pieve San Giacomo;45.132;10.188;14
+Giovenzano;45.273;9.116;13
+Santa Giuletta;45.034;9.181;13
+San Giacomo delle Segnate;44.974;11.034;13
+San Giorgio di Lomellina;45.175;8.790;11
+San Giacomo;46.160;10.025;11
+Corno Giovine;45.134;9.758;10
+San Giacomo;45.594;10.477;10
+San Giovanni del Dosso;44.966;11.081;9
+Pietra de' Giorgi;45.021;9.230;3
+San Giacomo Filippo;46.338;9.371;2
+#IT;Molise
+San Giuliano di Puglia;41.688;14.962;10
+San Giacomo degli Schiavoni;41.962;14.945;9
+San Giuliano del Sannio;41.458;14.642;6
+San Giovanni in Galdo;41.591;14.752;4
+Gildone;41.509;14.740;4
+Castel del Giudice;41.855;14.232;3
+#IT;Piedmont
+Città Giardino;45.048;7.623;188
+Giaveno;45.044;7.347;115
+Givoletto;45.162;7.496;36
+San Giusto Canavese;45.315;7.810;34
+San Gillio;45.141;7.533;26
+San Giorgio Canavese;45.336;7.798;22
+San Giorgio Monferrato;45.107;8.416;13
+San Giuliano Vecchio;44.889;8.761;11
+San Giorio;45.128;7.177;8
+San Giuseppe;44.751;8.053;7
+Giarole;45.061;8.567;7
+Orta San Giulio;45.797;8.414;7
+Giardino-Botto;45.654;8.161;6
+San Giorgio;45.108;8.414;6
+San Giuliano Nuovo;44.906;8.761;6
+Torre San Giorgio;44.736;7.528;6
+Giaglione;45.139;7.015;6
+Colleretto Giacosa;45.433;7.799;5
+Gignese;45.864;8.509;5
+San Giuseppe;45.147;7.043;4
+San Giacomo Vercellese;45.498;8.327;3
+Sale San Giovanni;44.399;8.078;0
+San Giorgio Scarampi;44.611;8.242;0
+Gifflenga;45.493;8.232;0
+#IT;Sardinia
+Li Punti-San Giovanni;40.763;8.489;97
+Santa Giusta;39.881;8.609;45
+San Giovanni Suergiu;39.110;8.520;32
+Giba;39.072;8.636;16
+Girasole;39.952;9.661;7
+Giave;40.452;8.752;5
+#IT;Sicily
+San Giuseppe Jato;37.973;13.189;82
+San Giovanni Gemini;37.628;13.644;78
+Giardini-Naxos;37.828;15.267;68
+Nuova Gibellina;37.807;12.870;43
+Gioiosa Marea;38.174;14.899;32
+Giarratana;37.047;14.795;29
+Giammoro;38.204;15.307;24
+Città Giardino;37.104;15.212;21
+Villaggio del Pino-Le Ginestre;37.583;15.004;20
+San Giorgio;38.168;14.948;19
+San Giovanni;37.735;15.159;18
+Campanella-Gianforma;36.926;14.834;18
+Giuliana;37.673;13.237;17
+Giardinello;38.087;13.156;17
+Monforte San Giorgio;38.157;15.381;14
+Giacalone;38.033;13.237;13
+Giardina Gallotti;37.351;13.523;10
+Joppolo Giancaxio;37.387;13.556;10
+Giumarra;37.477;14.649;10
+Giampilieri;38.068;15.470;9
+San Giorgio;37.640;14.468;6
+#IT;The Marches
+Monte San Giusto;43.236;13.593;62
+Villa San Giuseppe;42.869;13.745;20
+San Ginesio;43.108;13.321;10
+San Giorgio di Pesaro;43.722;12.980;8
+Penna San Giovanni;43.056;13.425;6
+Monte Giberto;43.091;13.631;3
+Ripe San Ginesio;43.142;13.367;2
+#IT;Trentino-Alto Adige
+San Giacomo;46.456;11.334;34
+Giovo;46.156;11.153;24
+San Giovanni;46.980;11.942;8
+Giustino;46.151;10.768;7
+San Giorgio;45.902;10.864;7
+Gionghi-Cappella;45.937;11.275;5
+#IT;Tuscany
+San Gimignano;43.474;11.030;33
+San Giuliano Terme;43.764;10.439;24
+Giovi-Ponte alla Chiassa;43.526;11.866;17
+San Jacopo al Girone;43.770;11.340;15
+San Giustino Valdarno;43.553;11.705;15
+Ginestra Fiorentina;43.709;11.074;15
+Isola del Giglio;42.358;10.907;14
+San Giovanni;42.793;10.322;7
+Giglio Porto;42.360;10.919;6
+Giglio Castello;42.365;10.901;6
+San Giovanni d'Asso;43.153;11.589;3
+Giuncugnano;44.211;10.247;1
+#IT;Umbria
+San Giustino;43.547;12.175;49
+Giano dell'Umbria;42.834;12.578;34
+San Giacomo;42.794;12.752;21
+Castel Giorgio;42.707;11.977;17
+Giove;42.510;12.330;12
+#IT;Veneto
+San Zeno-San Giuseppe;45.757;11.762;93
+Carrara San Giorgio;45.293;11.818;81
+San Giorgio delle Pertiche;45.541;11.894;70
+Giudecca;45.425;12.329;61
+Santa Giustina;46.081;12.038;46
+Santa Giustina in Colle;45.575;11.900;41
+Giavera del Montello;45.794;12.167;35
+San Giovanni Ilarione;45.519;11.237;26
+Giacciano con Baruchella;45.067;11.450;23
+San Giorgio in Bosco;45.589;11.807;22
+San Giorgio al Tagliamento-Pozzi;45.796;12.964;18
+San Giorgio in Salici;45.427;10.789;14
+San Giorgio di Livenza;45.653;12.797;12
+Giavenale;45.700;11.400;10
+San Giacomo di Musestrelle;45.706;12.334;7
+San Giorgio in Brenta;45.613;11.772;6
+Giai;45.814;12.820;5
+Ponterotto-Giustizia;45.453;11.828;5
+#JP;Okinawa
+Ginoza;26.483;127.978;58
+#JP;Tokyo
+Ginza;35.672;139.767;36
+#KE;Kiambu County
+Githiga A;-1.087;36.734;56
+#KE;Wajir County
+Giriftu;2.000;39.752;79
+#LU;Diekirch
+Gilsdorf;49.865;6.180;11
+#MD;Cahul
+Giurgiuleşti;45.482;28.197;31
+#MT;Eastern
+San Ġiljan;35.918;14.490;138
+#MX;Aguascalientes
+El Gigante;22.208;-102.249;7
+#MX;Baja California
+Los Girasoles;32.471;-116.778;7
+#MX;Coahuila
+Gilita;25.394;-103.200;13
+#MX;Jalisco
+Valle de los Girasoles [Fraccionamiento];20.427;-103.199;15
+#MX;Michoacán
+Gildardo Magaña (Los Ángeles);19.549;-102.459;15
+Fraccionamiento Girasoles;19.051;-102.317;9
+El Gigante;19.971;-100.450;7
+El Gigante;19.850;-100.195;6
+Gildardo Magaña;20.235;-101.649;5
+#MX;México
+Barrio del Gigante;19.767;-100.095;5
+#MX;Puebla
+Gilberto Camacho;20.374;-97.885;16
+#MX;Tabasco
+Gilberto Flores Muñoz;17.682;-93.521;8
+Manuel Buendía Téllez Girón;18.024;-92.972;7
+#MX;Veracruz
+Gildardo Muñoz;20.395;-97.393;6
+#NA;Hardap Region
+Gibeon;-25.122;17.769;31
+#NG;Adamawa
+Girei;9.365;12.546;0
+#NG;Bauchi
+Giade;11.391;10.200;0
+#NG;Kaduna State
+Giwa;11.316;7.450;0
+#NG;Sokoto
+Gidan Madi;13.296;4.975;0
+#NG;Yobe State
+Babban Gida;12.155;11.771;0
+#NL;Drenthe
+Gieten;53.005;6.764;49
+Gieterveen;53.028;6.838;7
+#NL;Gelderland
+Giesbeek;51.993;6.067;27
+#NL;North Brabant
+Gilze;51.544;4.940;63
+Ginneken;51.566;4.793;54
+Giessen;51.790;5.031;16
+#NL;Overijssel
+Giethoorn;52.740;6.079;21
+#NL;South Holland
+Giessendam;51.833;4.836;52
+Giessenburg;51.851;4.890;48
+#NO;Møre og Romsdal
+Giskemo;62.483;6.867;5
+#NO;Nordland
+Ginnasluokta;68.405;17.308;5
+#PA;Colón
+El Giral;9.245;-79.693;15
+#PH;Bicol Region
+Gigmoto;13.780;124.390;33
+Gibgos;13.859;123.767;25
+#PH;Caraga
+Gigaquit;9.594;125.698;31
+#PH;Central Visayas
+Ginatilan;9.569;123.313;27
+Giawang;9.792;124.509;27
+#PH;Eastern Visayas
+Giporlos;11.120;125.449;53
+Ginabuyan;11.238;124.405;24
+#PH;Northern Mindanao
+Gitagum;8.597;124.406;31
+Gimampang;8.471;124.297;25
+#PH;Western Visayas
+Gibong;11.863;122.039;69
+Gines-Patay;10.936;122.493;25
+Gibato;11.225;122.814;24
+#PL;Greater Poland
+Gizałki;52.043;17.769;6
+#PL;Lesser Poland
+Gierałtowice;49.944;19.391;13
+Giebułtów;50.146;19.879;10
+Gierczyce;49.950;20.344;5
+#PL;Mazovia
+Gielniów;51.401;20.481;11
+#PL;Podlasie
+Giby;54.043;23.356;6
+#PL;Silesia
+Gilowice;49.713;19.310;43
+Gierałtowice;50.225;18.734;38
+Gilowice;49.995;19.096;12
+#PL;Subcarpathia
+Giedlarowa;50.227;22.406;41
+#PL;Warmia-Masuria
+Gietrzwałd;53.746;20.237;11
+Gierzwałd;53.541;20.089;6
+#PL;Łódź Voivodeship
+Gidle;50.962;19.472;15
+#PS;West Bank
+Givat Zeev;31.861;35.169;118
+Har Gillo;31.721;35.172;16
+#RO;Bacău County
+Gioseni;46.429;26.992;32
+#RO;Bihor County
+Girișu de Criș;47.064;21.761;15
+#RO;Bistrița-Năsăud County
+Ciceu-Giurgeşti;47.250;24.017;43
+#RO;Cluj County
+Gilău;46.732;23.362;77
+#RO;Dolj
+Giubega;44.127;23.408;42
+Gighera;43.850;23.800;36
+Giurgiţa;44.017;23.633;32
+#RO;Ialomița County
+Giurgeni;44.744;27.855;16
+#RO;Iași County
+Giurgești;47.250;26.909;5
+#RO;Maramureş
+Giuleşti;47.817;23.933;33
+#RO;Neamț County
+Girov;46.950;26.517;74
+Giurgeni;46.816;27.109;8
+#RO;Olt
+Giuvărăşti;43.800;24.700;27
+#RO;Satu Mare County
+Giurtelecu Hododului;47.417;23.093;9
+Giorocuta;47.432;22.798;8
+#RO;Suceava
+Giurgești;47.504;26.423;7
+Giulești;47.349;26.380;6
+#RO;Sălaj County
+Giurtelecu Șimleului;47.297;22.796;11
+#RO;Timiș County
+Giarmata;45.838;21.311;54
+Giroc;45.694;21.236;42
+Giulvăz;45.549;20.984;30
+Giarmata-Vii;45.800;21.300;14
+Giera;45.407;20.992;13
+#RO;Vaslui County
+Giurcani;46.283;27.982;6
+#RU;Dagestan
+Gimry;42.760;46.840;36
+#RU;Karelia
+Girvas;62.480;33.685;16
+Gimoly;63.040;32.316;6
+#RU;Krasnodar Krai
+Girey;45.401;40.659;67
+#RU;Moscow Oblast
+Gidrouzel;55.531;35.944;8
+#RU;Nizhny Novgorod Oblast
+Gidrotorf;56.476;43.538;74
+#RU;North Ossetia–Alania
+Gizel’;43.040;44.571;73
+#RU;Rostov
+Gigant;46.507;41.342;100
+#RW;Southern Province
+Eglise Catholique, Centrale GIKO;-1.937;29.806;30
+#SB;Western Province
+Gizo;-8.103;156.842;72
+#SD;Khartoum
+Al Giref Gharb;15.567;32.583;0
+#SE;Jönköping
+Gislaved;57.304;13.541;102
+#SE;Uppsala
+Gimo;60.173;18.185;27
+#SE;Västernorrland
+Gimåt;63.317;18.717;9
+#SK;Prešov Region
+Giraltovce;49.114;21.517;40
+#SL;Eastern Province
+Giehun;7.884;-11.049;34
+Giehun;8.555;-11.043;28
+#SM;Montegiardino
+Monte Giardino;43.909;12.482;9
+#TR;Mardin
+Girmeli;37.111;41.420;0
+#US;Alaska
+Girdwood;60.943;-149.166;22
+#US;Arizona
+Gila Bend;32.948;-112.717;20
+Gila Crossing;33.277;-112.167;6
+Gisela;34.102;-111.280;6
+#US;Arkansas
+Gibson;34.884;-92.236;35
+Gillett;34.117;-91.377;7
+#US;Colorado
+Gilcrest;40.282;-104.778;11
+#US;Florida
+Gibsonton;27.854;-82.383;142
+Gifford;27.675;-80.409;96
+Gibsonia;28.115;-81.974;46
+#US;Georgia
+Gibson;33.233;-82.595;7
+#US;Illinois
+Gilberts;42.103;-88.373;76
+Gibson City;40.458;-88.385;34
+Gillespie;39.130;-89.820;32
+Girard;39.446;-89.781;20
+Gilman;40.767;-87.992;18
+Gifford;40.306;-88.021;11
+#US;Iowa
+Gilbert;42.107;-93.650;11
+Gilbertville;42.416;-92.215;7
+Gilman;41.879;-92.789;5
+#US;Kansas
+Girard;37.511;-94.838;28
+#US;Louisiana
+Gibsland;32.544;-93.053;9
+Gillis;30.374;-93.201;7
+Gilbert;32.049;-91.658;6
+#US;Maryland
+Bellona-Gittings;39.369;-76.622;7
+#US;Massachusetts
+Gill;42.640;-72.500;14
+#US;Michigan
+Gibraltar;42.095;-83.190;45
+#US;Minnesota
+Gilbert;47.489;-92.465;18
+Gibbon;44.534;-94.526;8
+#US;Mississippi
+Port Gibson;31.961;-90.984;14
+#US;Missouri
+Gideon;36.452;-89.919;10
+#US;Nebraska
+Gibbon;40.748;-98.845;19
+#US;New Hampshire
+Gilford;43.548;-71.407;78
+Gilmanton;43.424;-71.415;33
+Gilsum;43.048;-72.263;8
+#US;New Jersey
+Gibbstown;39.825;-75.284;37
+Gibbsboro;39.838;-74.965;22
+Sea Girt;40.132;-74.035;18
+#US;North Carolina
+Gibsonville;36.106;-79.542;68
+Mount Gilead;35.215;-80.002;12
+Gibson;34.759;-79.611;5
+#US;Ohio
+Girard;41.154;-80.701;96
+Mount Gilead;40.549;-82.827;37
+Gibsonburg;41.385;-83.320;26
+#US;Oklahoma
+Fort Gibson;35.798;-95.251;41
+#US;Pennsylvania
+Girard Estate;39.923;-75.185;113
+Gilbertsville;40.320;-75.610;48
+Girard;42.000;-80.318;30
+Gibsonia;40.630;-79.969;27
+Girardville;40.791;-76.284;15
+Gilberton;40.800;-76.212;8
+Gibraltar;40.284;-75.872;7
+#US;South Carolina
+Gilbert;33.924;-81.394;6
+#US;Texas
+Gilmer;32.729;-94.942;52
+Giddings;30.183;-96.936;51
+#US;Washington
+Gig Harbor;47.329;-122.580;88
+#US;West Virginia
+Gilbert Creek;37.576;-81.895;11
+#US;Wisconsin
+Gillett;44.890;-88.307;14
+Gibbsville;43.652;-87.827;5
+#VN;An Giang
+Giồng Riềng;9.910;105.314;0
+#VN;Bac Ninh
+Gia Bình;21.059;106.175;0
+#VN;Dong Nai
+Gia Ray;10.926;107.402;0
+#VN;Hai Phong
+Ninh Giang;20.731;106.398;0
+Gia Lộc;20.868;106.300;0
+#VN;Hà Tĩnh Province
+Gia Hanh;18.424;105.687;58
+#VN;Hưng Yên Province
+Văn Giang;20.943;105.931;0
+#VN;Nghệ An Province
+Cầu Giát;19.146;105.631;0
+#VN;Ninh Binh
+Nam Giang;20.333;106.178;0
+#VN;Quang Tri
+Gio Linh;16.925;107.084;70
+Giáo Liêm;16.850;107.150;29
+Kiến Giang;17.223;106.790;0
+#VN;Vinh Long
+Giồng Trôm;10.150;106.506;0
+#VN;Điện Biên Province
+Tuần Giáo;21.583;103.417;85
+Thị Trấn Tuần Giáo;21.590;103.422;0
+
+gierevan;Yerevan;AM
+gilonga;Geelong;AU
+gint;Gent;BE
+ginebra;Geneva;CH
+ginevra;Geneva;CH
+giamoussoukro;Yamoussoukro;CI
+giaounte;Yaoundé;CM
+gia duc quan;Jiayuguan;CN
+giok lim chhi;Yulin;CN
+gin chhoan chhi;Yinchuan;CN
+gi chhun chhi;Yichun;CN
+gi chhiong chhi;Yichang;CN
+gi pin chhi;Yibin;CN
+giek iong;Jieyang;CN
+ginhcouh;Qinzhou;CN
+ging hua;Jinhua;CN
+ging ciu;Jingzhou;CN
+ging muong;Jingmen;CN
+ging chiong;Jinchang;CN
+ginano;Jinan;CN
+gioi huu;Jiexiu;CN
+gia hung;Jiaxing;CN
+giang mon;Jiangmen;CN
+gie sa;Jixi;CN
+ging ciu;Jinzhou;CN
+gilino;Jilin;CN
+girin;Jilin;CN
+giai moc tu;Jiamusi;CN
+gibuti;Djibouti;DJ
+gibuto;Djibouti;DJ
+gibutum;Djibouti;DJ
+gize;Giza;EG
+gizo;Giza;EG
+girnata;Granada;ES
+gigia;Gijón;ES
+gima;Jimma;ET
+gimma;Jimma;ET
+giggiga;Jijiga;ET
+giggigga;Jijiga;ET
+gigiga;Jijiga;ET
+gionkiakarta;Yogyakarta;ID
+giacarta;Jakarta;ID
+gierusalemme;Jerusalem;IL
+girusalemmi;Jerusalem;IL
+giaznt;Yazd;IR
+gitakyusyu si;Kitakyushu;JP
+gisiwada si;Kishiwada;JP
+gihu;Gifu;JP
+ginqsan si;Kōriyama;JP
+gikuyu;Kikuyu;KE
+gimpo;Gimpo-si;KR
+gimhae;Kimhae;KR
+gian nkon;Yangon;MM
+gizlungzpoh;Kuala Lumpur;MY
+gilagita;Gilgit;PK
+girugitto;Gilgit;PK
+giaroslavl;Yaroslavl;RU
+gijanzhi kuala;Makhachkala;RU
+gidda;Jeddah;SA
+gido;Jeddah;SA
+giashkuabad;Ashgabat;TM
+gie leng;Keelung;TW
+girljanda;Garland;US
+gilburt;Gilbert;US
+gilbarta;Gilbert;US
+gilbeoteu;Gilbert;US
+girubato;Gilbert;US
+gia gjinh;Ho Chi Minh City;VN
+giochanesmpournk;Johannesburg;ZA

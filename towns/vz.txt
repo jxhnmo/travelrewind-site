@@ -1,0 +1,6 @@
+#RU;Kaliningrad Oblast
+Vzmorye;54.696;20.236;20
+#RU;Sakhalin Oblast
+Vzmor’ye;47.850;142.516;8
+
+vzhodni jeruzalem;East Jerusalem;PS

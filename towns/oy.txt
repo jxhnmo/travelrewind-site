@@ -1,0 +1,109 @@
+#AU;New South Wales
+Oyster Bay;-34.004;151.076;54
+#CA;British Columbia
+Oyster River;49.867;-125.133;15
+North Oyster/Yellow Point;49.048;-123.834;13
+Oyama;50.117;-119.367;10
+#DE;Bavaria
+Oy-Mittelberg;47.633;10.433;45
+#DE;Saxony
+Kurort Oybin;50.841;14.741;16
+#EC;Napo
+Oyacachi;-0.213;-78.088;0
+#EC;Pichincha
+Oyambarillo;-0.195;-78.332;80
+#ES;Basque Country
+Oion / Oyón;42.506;-2.436;34
+#FR;Auvergne-Rhône-Alpes
+Oytier-Saint-Oblas;45.558;5.031;15
+Oyeu;45.422;5.474;8
+#FR;Bourgogne-Franche-Comté
+Oye-et-Pallet;46.849;6.330;6
+#FR;Hauts-de-France
+Oye-Plage;50.977;2.043;57
+#FR;New Aquitaine
+Oyré;46.873;0.628;10
+#IT;Aosta Valley
+Saint-Oyen;45.824;7.214;2
+Oyace;45.851;7.383;1
+#JP;Fukushima
+Ōyauchi;37.200;140.983;54
+#JP;Tokyo
+Ōyama-higashichō;35.750;139.706;58
+Ōyama-kanaichō;35.747;139.704;57
+Ōyama-nishichō;35.747;139.695;50
+#KZ;Aktobe
+Oyyl;49.072;54.663;65
+#KZ;Zhambyl
+Oytal;42.906;73.270;98
+#MF;
+Oyster Pond;18.059;-63.016;18
+#MN;Dzabkhan
+Oygon;48.986;96.543;0
+#MX;México
+San Lorenzo Oyamel;19.431;-99.576;58
+#MX;Puebla
+Oyameles de Hidalgo;19.697;-97.534;29
+Oyametepec;19.558;-97.762;7
+Oyamecalco el Cajón;19.114;-97.317;5
+#MX;Tamaulipas
+Oyama;24.127;-99.262;9
+#MX;Veracruz
+San Francisco (Oyozontle);18.329;-95.846;8
+#MY;Sarawak
+Oya;2.867;111.883;60
+#NG;Delta
+Owa-Oyibu;6.183;6.199;0
+#NG;Ekiti State
+Oye-Ekiti;7.800;5.332;0
+#NO;Vestland
+Øystese;60.388;6.193;16
+#PE;Ayacucho
+Oyolo;-15.179;-73.185;6
+#PE;Lambayeque
+Oyotún;-6.844;-79.301;63
+#PE;Lima region
+Oyón;-10.668;-76.772;63
+#RU;Chechnya
+Oyskhara;43.264;46.248;128
+#RU;Irkutsk Oblast
+Oyëk;52.586;104.456;34
+#RU;Novosibirsk Oblast
+Stantsionno-Oyashinskiy;55.466;83.825;47
+Bol’shoy Oyësh;55.286;82.707;7
+#RU;Sakha
+Oy;61.541;129.175;23
+Oymyakon;63.462;142.795;8
+#TR;Adıyaman Province
+Oyratlı;37.633;37.841;14
+#TR;Antalya
+Oymapınar;36.873;31.524;15
+#TR;Batman
+Oymataş;37.799;41.021;19
+Oyuktaş;38.044;41.508;6
+#TR;Diyarbakır Province
+Oyuklu;38.317;40.783;10
+Oyalı;38.137;40.037;6
+#TR;Gaziantep
+Oyumsöğüt;37.117;37.279;16
+#TR;Mardin
+Oyalı;37.221;41.739;23
+#TR;Samsun
+Oymaağaç;41.205;35.439;16
+#TR;Şanlıurfa
+Aşağı Oylum;36.864;38.545;8
+#TR;Şırnak
+Oymakaya;37.423;43.232;8
+Oymakı;37.252;41.863;8
+#UG;Northern Region
+Oyam;2.235;32.385;0
+#US;New York
+Oyster Bay;40.866;-73.532;67
+Oyster Bay Cove;40.871;-73.511;23
+#US;Texas
+Oyster Creek;29.003;-95.332;11
+
+oyaksaka;Oaxaca;MX
+oyeri;Owerri;NG
+oyelintana;Wellington;NZ
+oyada madani;Wad Medani;SD

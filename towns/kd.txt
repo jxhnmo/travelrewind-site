@@ -1,0 +1,7 @@
+#CZ;Plzeň Region
+Kdyně;49.391;13.040;50
+#KH;Kampong Chhnang
+Kdol;12.239;104.278;56
+
+kdyry;Kediri;ID
+kday sk;Gdańsk;PL

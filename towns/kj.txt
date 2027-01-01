@@ -1,0 +1,22 @@
+#DK;Central Jutland
+Kjellerup;56.286;9.435;45
+#NO;Akershus
+Kjenn;59.931;10.954;0
+#NO;Finnmark
+Kjøllefjord;70.946;27.346;9
+#NO;Nordland
+Kjøpsvik;68.097;16.374;10
+#SE;Södermanland
+Kjulaås;59.383;16.667;9
+
+kjunes;Xinyuan;CN
+kjol n;Köln;DE
+kjobenhavn;Copenhagen;DK
+kjopenhamn;Copenhagen;DK
+kj penhamn;Copenhagen;DK
+kjoto;Kyoto;JP
+kjonsan;Gyeongsan-si;KR
+kjondzhu;Gyeongju;KR
+kjong dschu;Gyeongju;KR
+kjustendzha;Constanţa;RO
+kjiv;Kyiv;UA

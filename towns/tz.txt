@@ -1,0 +1,93 @@
+#GR;Crete
+Tzermiádon;35.199;25.489;7
+#IL;Jerusalem
+Tzova;31.784;35.119;6
+#MX;Chiapas
+Tzimol;16.179;-92.185;64
+Tzajalá;17.136;-92.393;25
+Tzajalchén;16.842;-92.460;23
+Tz'Aquiviljok;16.855;-92.460;22
+Tzeltal;16.939;-92.478;21
+El Tzay;16.864;-92.312;16
+Tziscao;16.082;-91.666;16
+Tzoeptic;16.883;-92.568;13
+Tzopilja;16.740;-92.309;12
+Tzinil;16.258;-92.322;11
+Tzontehuitz;16.833;-92.580;10
+Tzobojitle Jotoaquil;17.008;-92.064;10
+Tzuluwitz;16.889;-92.401;9
+Tzajalchén;16.837;-92.646;6
+Tzametal;16.873;-92.418;6
+Tzunún;16.839;-92.375;6
+Tzajaltetic;16.813;-92.701;6
+Tzajalha;16.603;-92.467;6
+Tzunjok;16.948;-92.387;5
+Tzasibiltic;17.148;-92.289;5
+Tza'Quil;17.401;-92.474;5
+Tzeltal Mukul-Já;17.614;-92.103;5
+#MX;Hidalgo
+Santa Ana Tzacuala;20.197;-98.203;42
+Tzacuala;21.108;-98.229;6
+#MX;Michoacán
+Tzintzuntzan;19.628;-101.578;35
+Tzintzingareo;19.764;-100.485;27
+Tzintzimeo;19.870;-100.978;15
+Tziritzícuaro;19.958;-100.458;15
+Tzitzio;19.586;-100.925;11
+Zatzio (Tzatzio);19.221;-101.603;9
+Tziritzícuaro;18.496;-100.859;7
+Fraccionamiento Villa Tzipekua (Fraccionamiento Erandeni 3);19.749;-101.183;7
+#MX;Puebla
+Tzicatlán;18.451;-98.756;31
+Tzinacapan;20.029;-97.540;29
+Tzicatlacoyan;18.841;-98.048;12
+Tzinacantepec;19.815;-97.496;9
+Tzitzicazapa;20.203;-97.938;7
+Tzahuinco;20.202;-97.998;7
+Lázaro Cárdenas (Tzitla);19.816;-98.053;6
+#MX;San Luis Potosí
+Tzinejá Uno;21.567;-98.967;6
+#MX;Tlaxcala
+Tzompantepec;19.376;-98.090;19
+#MX;Veracruz
+Tzicatlán;20.675;-98.235;11
+Tzocohuite;20.817;-97.931;10
+Tzoncolco;18.774;-97.126;6
+#MX;Yucatán
+Tzucacab;20.072;-89.050;100
+San José Tzal;20.823;-89.661;35
+San Antonio Tzacalá;20.750;-89.654;6
+#NL;Friesland
+Tzummarum;53.237;5.546;14
+Tzum;53.159;5.563;11
+
+tzeyang;Ziyang;CN
+tzu yang;Ziyang;CN
+tzekung;Zigong;CN
+tzeliuching;Zigong;CN
+tzeliutsing;Zigong;CN
+tzu kung;Zigong;CN
+tzu liu ching;Zigong;CN
+tzuliutsing;Zigong;CN
+tzu po;Zibo;CN
+tzeyang;Yanzhou;CN
+tzu yang;Yanzhou;CN
+tzinan;Jinan;CN
+tz u ch i;Cixi;CN
+tz u hsi;Cixi;CN
+tzimpouti;Djibouti;DJ
+tzima;Jimma;ET
+tzortztaoun;Georgetown;GY
+tzakarta;Jakarta;ID
+tzalantar;Jalandhar;IN
+tzontchpour;Jodhpur;IN
+tzamsentpour;Jamshedpur;IN
+tzamnankar;Jamnagar;IN
+tzaipour;Jaipur;IN
+tzetzou;Jeju City;KR
+tzapopan;Zapopan;MX
+tzenta;Jeddah;SA
+tzamena;N'Djamena;TD
+tzirallum;Çorlu;TR
+tzurullum;Çorlu;TR
+tzaksonvil;Jacksonville;US

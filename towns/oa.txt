@@ -1,0 +1,269 @@
+#AE;Dubai
+Dubai Silicon Oasis;25.120;55.387;900
+#AU;New South Wales
+Oatley;-33.980;151.072;103
+Oakhurst;-33.739;150.838;70
+Oak Flats;-34.562;150.822;64
+Oatlands;-33.796;151.027;56
+The Oaks;-34.080;150.570;25
+Oakville;-33.616;150.880;19
+Oakdale;-34.079;150.513;18
+#AU;Queensland
+Oakey;-27.433;151.721;47
+Oakhurst;-25.513;152.636;14
+#AU;South Australia
+Oaklands Park;-35.007;138.545;38
+Oakden;-34.853;138.643;36
+Oakbank;-34.983;138.845;8
+#AU;Tasmania
+Oakdowns;-42.902;147.456;14
+Oatlands;-42.303;147.367;7
+#AU;Victoria
+Oakleigh South;-37.924;145.091;99
+Oakleigh;-37.898;145.088;84
+Oakleigh East;-37.900;145.117;63
+Oak Park;-37.718;144.919;61
+#AU;Western Australia
+Oakford;-32.201;115.934;26
+#CA;Alberta
+Oakridge;50.968;-114.129;56
+#CA;British Columbia
+Oak Bay;48.450;-123.303;180
+Oakridge;49.233;-123.117;130
+Oaklands;48.444;-123.341;76
+Oakalla;49.234;-122.978;16
+#CA;Manitoba
+Seven Oaks;49.954;-97.136;742
+Oakbank;49.944;-96.843;50
+#CA;Nova Scotia
+Oakmount;44.739;-63.652;11
+#CA;Ontario
+Oakwood Village;43.683;-79.438;212
+Oakridge;43.697;-79.280;138
+#GB;England
+Oakwood;52.943;-1.431;134
+Oakham;52.667;-0.733;109
+Oakwood;51.648;-0.132;91
+Oakengates;52.695;-2.450;85
+Oakley;52.169;-0.526;25
+Oakley;50.784;-1.968;24
+Oakington;52.260;0.068;15
+Oakley;51.804;-1.073;10
+Oakhill;51.224;-2.526;7
+Great Oakley;51.903;1.188;7
+Oaksey;51.641;-2.017;5
+Oakmere;53.220;-2.641;0
+#GB;Scotland
+Oakley;56.084;-3.563;23
+#HK;Sham Shui Po District
+Parc Oasis;22.333;114.175;50
+#MX;Guerrero
+San Agustín Oapan;17.953;-99.438;19
+Oaxaquillas;16.824;-99.657;10
+San Marcos Oacatzingo;17.934;-99.482;6
+#MX;Morelos
+Oaxtepec;18.909;-98.972;69
+Oacalco;18.922;-99.029;26
+#MX;Veracruz
+Oasis;19.202;-96.219;33
+#NZ;Otago
+Oamaru;-45.098;170.971;130
+#NZ;Taranaki Region
+Oakura;-39.117;173.950;17
+#PH;Ilocos
+Oaqui;16.858;120.412;23
+#RO;Alba County
+Oarda;46.033;23.567;22
+#RO;Arges
+Oarja Sat;44.764;24.971;29
+Oarja;44.761;24.976;23
+#RO;Galați County
+Oancea;45.917;28.100;16
+#RO;Maramureş
+Oarţa de Jos;47.458;23.127;14
+Oarța de Sus;47.468;23.078;7
+#RO;Neamț County
+Oanțu;46.910;26.199;10
+#RO;Satu Mare County
+Oar;47.806;22.731;15
+Remetea Oașului;47.876;23.318;7
+#US;Alabama
+Oakman;33.713;-87.389;8
+Oak Grove;33.192;-86.299;5
+#US;Arkansas
+Oak Grove Heights;36.121;-90.511;10
+#US;California
+Sherman Oaks;34.151;-118.449;527
+North Fair Oaks;37.474;-122.197;147
+Oak Park;34.179;-118.763;138
+Oak Creek;33.674;-117.771;100
+Oak Hills;34.383;-117.381;89
+Oasis;33.466;-116.099;69
+Oak View;34.400;-119.300;41
+Meiners Oaks;34.447;-119.279;36
+Oakhurst;37.328;-119.649;28
+East Oakdale;37.788;-120.804;28
+Clearlake Oaks;39.026;-122.672;24
+Del Rey Oaks;36.593;-121.835;17
+Oak Glen;34.049;-116.948;6
+#US;Colorado
+Oak Creek;40.275;-106.958;9
+#US;Connecticut
+Oakville;41.593;-73.085;90
+#US;Florida
+Three Oaks;26.470;-81.794;36
+Oakland;28.555;-81.633;28
+Meadow Oaks;28.346;-82.603;24
+Oak Hill;28.864;-80.855;18
+#US;Georgia
+Fair Oaks;33.916;-84.545;82
+Oakwood;34.228;-83.884;42
+Oakwood;33.548;-83.974;34
+#US;Idaho
+Oakley;42.243;-113.882;8
+#US;Illinois
+Oak Brook;41.833;-87.929;81
+Green Oaks;42.290;-87.903;38
+Oakbrook Terrace;41.850;-87.965;22
+Oakwood Hills;42.246;-88.243;21
+Oakwood;40.116;-87.778;15
+Oakland;39.654;-88.026;9
+Oak Grove;41.411;-90.571;6
+Oak Run;40.963;-90.145;5
+#US;Indiana
+Oak Park;38.306;-85.696;52
+Oakland City;38.339;-87.345;24
+Oaktown;38.871;-87.441;6
+#US;Iowa
+Oakland;41.309;-95.397;15
+Oakland;42.581;-93.443;14
+#US;Kansas
+Oakley;39.133;-100.864;20
+#US;Kentucky
+Oakbrook;39.000;-84.685;90
+Oak Grove;37.344;-86.755;80
+Oak Grove;36.665;-87.443;74
+#US;Louisiana
+Oak Hills Place;30.360;-91.088;82
+Oakdale;30.816;-92.660;77
+Oak Grove;32.861;-91.388;17
+#US;Maine
+Oakland;44.540;-69.722;26
+Oakfield;46.099;-68.150;8
+#US;Maryland
+Glen Oaks;39.365;-76.596;27
+Oakland;39.408;-79.407;19
+Garwyn Oaks;39.318;-76.679;13
+Oakenshawe;39.330;-76.612;10
+Oaklee;39.268;-76.685;8
+#US;Massachusetts
+Oak Hill Park;42.295;-71.186;70
+Oak Bluffs;41.456;-70.568;38
+Oakham;42.353;-72.045;17
+#US;Michigan
+Three Oaks;41.799;-86.611;16
+Oak Hill;44.224;-86.304;6
+#US;Minnesota
+Oak Grove;45.341;-93.327;84
+North Oaks;45.103;-93.079;50
+Oak Park Heights;45.031;-92.793;48
+Oakport;46.932;-96.779;14
+#US;Mississippi
+Oakland;34.056;-89.916;5
+#US;Missouri
+Oak Grove;39.005;-94.129;79
+Oakland;38.576;-90.386;14
+#US;Nebraska
+Oakland;41.836;-96.467;12
+#US;New Jersey
+Oakland;41.013;-74.264;132
+Oakhurst;40.271;-74.016;40
+Oaklyn;39.901;-75.085;40
+Oak Valley;39.801;-75.162;35
+#US;New York
+Oakwood;40.564;-74.116;111
+Oakdale;42.251;-73.780;81
+Oakdale;40.744;-73.139;80
+Glen Oaks;40.747;-73.712;67
+Red Oaks Mill;41.656;-73.875;36
+Oakfield;43.066;-78.270;18
+Malverne Park Oaks;40.633;-73.670;5
+#US;North Carolina
+Oak Island;33.917;-78.161;75
+Oak Ridge;36.173;-79.989;67
+Forest Oaks;35.988;-79.706;39
+Four Oaks;35.445;-78.427;20
+Oakboro;35.226;-80.329;19
+#US;North Dakota
+Oakes;46.139;-98.090;18
+#US;Ohio
+Oakwood;39.725;-84.174;91
+Oakwood;41.365;-81.508;37
+Oak Harbor;41.507;-83.147;27
+Oak Hill;40.414;-82.241;16
+Oak Hill;38.894;-82.573;15
+Oakwood;41.096;-84.380;6
+#US;Oklahoma
+Oakhurst;36.077;-96.061;22
+Oakland;34.100;-96.794;11
+#US;Oregon
+Oatfield;45.414;-122.600;134
+Oak Hills;45.541;-122.841;113
+Oakridge;43.747;-122.462;32
+Oakland;43.422;-123.298;9
+#US;Pennsylvania
+Ancient Oaks;40.547;-75.589;67
+Oakmont;40.522;-79.842;64
+Oak Hills;40.825;-79.913;23
+Oakwood;41.011;-80.380;23
+Oakland;40.306;-78.888;16
+Oakland;40.990;-80.370;16
+Oakdale;40.398;-80.186;15
+Oakdale;40.992;-75.920;15
+Oakland;41.950;-75.605;6
+#US;South Carolina
+Oak Grove;33.981;-81.143;103
+Oak Grove;33.778;-80.967;82
+Oakland;33.986;-80.498;12
+#US;Tennessee
+Oakland;35.229;-89.515;75
+Oak Hill;36.088;-86.783;47
+Oak Grove;36.412;-82.425;44
+#US;Texas
+River Oaks;32.777;-97.394;77
+Fair Oaks Ranch;29.746;-98.643;74
+Scenic Oaks;29.711;-98.676;50
+Oak Point;33.190;-96.992;33
+Oak Ridge North;30.160;-95.444;32
+Oak Trail Shores;32.489;-97.834;28
+Hudson Oaks;32.757;-97.707;22
+Oak Cliff Place;29.927;-95.627;18
+Oak Leaf;32.520;-96.855;14
+Bevil Oaks;30.150;-94.270;12
+Oak Grove;32.535;-96.319;7
+Oak Ridge;32.657;-96.262;6
+Oakwood;31.585;-95.849;5
+#US;Utah
+Oakley;40.715;-111.301;16
+Oak City;39.375;-112.335;6
+#US;Virginia
+Oak Grove;38.984;-77.418;18
+Oak Level;36.815;-79.936;9
+#US;Washington
+Oakville;46.840;-123.232;7
+#US;West Virginia
+Oak Hill;37.972;-81.149;81
+#US;Wisconsin
+Oakfield;43.686;-88.546;11
+#ZA;Mpumalanga
+Oakley;-24.927;31.229;121
+#ZA;Northern Cape
+Oakglen;-31.051;24.433;55
+
+oachaka;Oaxaca;MX
+oahaka;Oaxaca;MX
+oakhaka;Oaxaca;MX
+oaksaka de khuarez;Oaxaca;MX
+oaxaka de juarez;Oaxaca;MX
+oaxaka de xuares;Oaxaca;MX
+oagsaka;Oaxaca;MX

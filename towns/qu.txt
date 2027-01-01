@@ -1,0 +1,1285 @@
+#AE;Dubai
+Al Qusais 1;25.279;55.370;484
+Al Qusais Second;25.271;55.386;129
+#AF;Daykundi
+Quchanghī;34.062;66.278;0
+#AF;Faryab
+Qurghān;36.919;65.065;0
+#AI;The Quarter
+The Quarter;18.208;-63.042;0
+#AL;Elbasan County
+Qukës-Shkumbin;41.093;20.448;6
+Qukës-Skënderbe;41.084;20.438;0
+#AO;Bengo
+Quixico;-7.986;14.420;145
+Quicunzo;-8.182;14.451;138
+Quicabo;-8.309;13.832;109
+Quibaxe;-8.501;14.586;83
+Quiage;-8.507;14.950;56
+Quixinge;-9.961;14.424;0
+#AO;Cuanza Norte
+Quiquiemba;-8.338;14.907;0
+Quilombo quía Puto;-9.083;14.713;0
+Quilombo dos Dembos;-8.910;14.725;0
+São Pedro da Quilemba;-9.683;14.791;0
+Quiculungo;-8.519;15.312;0
+Quiangombe;-9.077;15.253;0
+#AO;Huambo
+Quipeio;-12.433;15.500;0
+#AO;Huíla
+Quilengues;-14.075;14.076;0
+Quihita;-15.380;13.964;0
+#AO;Kwanza Sul
+Quilenda;-11.467;14.133;137
+Quissongo;-10.043;15.080;0
+Quirimbo;-10.674;14.258;0
+Quenha;-10.146;15.454;0
+Quicombo;-11.319;13.817;0
+Quilenda;-10.641;14.336;0
+#AO;Luanda
+Quifangondo;-8.765;13.433;0
+#AO;Luanda Norte
+Quitapa;-10.301;18.199;0
+#AO;Lunda Sul
+Mona Quimbundo;-9.916;20.011;0
+#AO;Malanje
+Quinguengue;-7.640;16.958;0
+Quihuhu;-7.754;16.592;0
+Quêssua;-9.471;16.293;0
+Quela;-9.262;17.071;0
+Quirima;-10.895;18.084;0
+Quimbango;-10.964;17.575;0
+#AO;Uíge
+Quisseque;-7.879;15.216;0
+Quipedro;-6.896;15.879;0
+Quimbele;-6.523;16.216;0
+Quibocolo;-6.274;15.067;0
+Quitexe;-7.940;15.041;0
+Quivuenga;-7.092;14.854;0
+#AO;Zaire
+Quinzau;-6.869;12.757;0
+Quêlo;-6.445;12.741;0
+Quindeje;-7.156;13.637;0
+Quibala Norte;-7.187;13.860;0
+#AR;Catamarca
+Quirós;-28.786;-65.111;13
+Puerta de Corral Quemado;-27.228;-66.933;12
+#AR;Cordoba
+Quilino;-30.214;-64.499;45
+#AR;Jujuy
+La Quiaca;-22.104;-65.596;148
+#AR;La Pampa
+Quemú Quemú;-36.055;-63.566;41
+#AR;Salta
+Campo Quijano;-24.909;-65.640;134
+El Quebrachal;-25.283;-64.067;102
+El Quebachal;-25.333;-64.018;84
+#AR;Santiago del Estero
+Quimilí;-27.646;-62.417;110
+Monte Quemado;-25.804;-62.830;0
+#AU;New South Wales
+Quakers Hill;-33.733;150.883;269
+Queanbeyan;-35.355;149.232;63
+Queanbeyan East;-35.346;149.246;40
+Quirindi;-31.508;150.679;34
+Queenscliff;-33.783;151.285;33
+Queanbeyan West;-35.355;149.204;31
+Queens Park;-33.899;151.247;30
+#AU;Queensland
+Queenton;-20.075;146.282;13
+Qunaba;-24.834;152.421;8
+Quilpie;-26.613;144.269;6
+#AU;South Australia
+Queenstown;-34.861;138.510;19
+Quorn;-32.347;138.042;12
+#AU;Tasmania
+Queenstown;-42.081;145.556;18
+#AU;Victoria
+Quarry Hill;-36.776;144.280;23
+Queenscliff;-38.268;144.662;12
+#AU;Western Australia
+Quinns Rocks;-31.674;115.704;84
+Queens Park;-32.003;115.946;65
+Quindalup;-33.636;115.149;13
+Quairading;-32.012;117.396;6
+#AZ;Qubadlı
+Qubadlı;39.344;46.582;69
+#AZ;Shaki
+Qudula;41.151;47.042;9
+#AZ;Tovuz District
+Dondar Quşçu;40.954;45.619;35
+#BB;Saint Peter
+Mile and a Quarter;13.266;-59.622;14
+#BE;Wallonia
+Quévy-le-Petit;50.369;3.936;77
+Quiévrain;50.407;3.684;66
+Quevaucamps;50.519;3.681;33
+Quenast;50.670;4.157;32
+Queue-du-Bois;50.638;5.680;25
+Quévy-le-Grand;50.361;3.949;7
+Quartes;50.651;3.512;5
+#BO;La Paz Department
+Quime;-16.983;-67.217;24
+#BO;Santa Cruz Department
+Puerto Quijarro;-17.783;-57.767;104
+#BR;Alagoas
+Quebrangulo;-9.319;-36.471;112
+#BR;Bahia
+Presidente Jânio Quadros;-14.689;-41.678;122
+Sítio do Quinto;-10.366;-38.203;97
+Quixabeira;-11.412;-40.128;95
+#BR;Goiás
+Rio Quente;-17.774;-48.773;39
+São Miguel do Passa Quatro;-17.057;-48.664;0
+Rio Quente;-17.809;-48.761;0
+#BR;Mato Grosso do Sul
+Sete Quedas;-23.970;-55.036;110
+#BR;Minas Gerais
+Quartel Geral;-19.274;-45.557;32
+Quem-Quem;-16.004;-43.533;19
+Queluzito;-20.740;-43.884;18
+#BR;Paraná
+Querência do Norte;-23.084;-53.484;122
+Quatiguá;-23.567;-49.914;81
+Quinta do Sol;-23.852;-52.130;50
+Quatro Pontes;-24.575;-53.977;45
+Quarto Centenário;-24.279;-53.076;42
+#BR;Paraíba
+Quixaba;-7.031;-37.149;17
+Frei Vital - Porto do Capim - Quinze de Nov - Nassau e Nova II;-7.115;-34.892;9
+#BR;Pará
+Quatipuru;-0.897;-47.005;137
+#BR;Pernambuco
+Quixabá;-7.720;-37.848;66
+#BR;Piauí
+Queimada Nova;-8.579;-41.419;87
+#BR;Rio Grande do Norte
+Baixa do QuinQuim;-5.218;-35.617;12
+#BR;Rio Grande do Sul
+Barra do Quaraí;-30.207;-57.555;42
+Quinze de Novembro;-28.748;-53.094;39
+Quevedos;-29.352;-54.072;25
+Mato Queimado;-28.258;-54.615;18
+Quatro Irmãos;-27.828;-52.414;16
+#BR;Rio de Janeiro
+Quatis;-22.407;-44.258;142
+#BR;Santa Catarina
+Quilombo;-26.726;-52.721;110
+Rancho Queimado;-27.672;-49.022;33
+#BR;São Paulo
+Quatá;-22.247;-50.698;132
+Queluz;-22.539;-44.774;92
+Quintana;-22.073;-50.307;70
+Quadra;-23.299;-48.055;34
+Queiroz;-21.799;-50.240;33
+#CA;Alberta
+Queen Mary Park;53.555;-113.517;74
+Queen Alexandra;53.508;-113.508;47
+Queensland;50.939;-114.022;46
+Blue Quill;53.458;-113.527;46
+Blue Quill Estates;53.458;-113.540;13
+#CA;British Columbia
+Queensborough;49.183;-122.933;110
+Quesnel;52.978;-122.493;99
+Qualicum Beach;49.348;-124.442;93
+Hillside-Quadra;48.445;-123.356;79
+Quilchena;49.243;-123.151;57
+Queens Park;49.216;-122.907;28
+Norwood Queens;49.341;-123.078;28
+Quathiaski Cove;50.052;-125.220;5
+#CA;New Brunswick
+Saint-Quentin;47.513;-67.393;21
+Quinton Heights;45.252;-66.120;15
+Quarryville;46.833;-65.782;10
+Queen Square;45.956;-66.639;10
+#CA;Newfoundland and Labrador
+Quidi Vidi;47.580;-52.682;16
+#CA;Nova Scotia
+Quinpool District;44.643;-63.598;72
+#CA;Ontario
+Stonegate-Queensway;43.636;-79.501;251
+Queenswood Heights;45.471;-75.506;120
+Queen's;44.230;-76.496;15
+#CA;Quebec
+Lebel-sur-Quévillon;49.050;-76.983;33
+Venise-en-Québec;45.083;-73.132;15
+#CA;Saskatchewan
+Queen Elizabeth;52.105;-106.657;28
+Fort Qu'Appelle;50.767;-103.801;20
+#CH;Saint Gallen
+Quarten;47.107;9.242;27
+#CL;Biobio
+Quilaco;-37.684;-71.999;38
+Quilleco;-37.470;-71.982;20
+#CL;O'Higgins Region
+Quinta de Tilcoco;-34.355;-70.965;76
+#CL;Ñuble
+Quirihue;-36.280;-72.541;80
+#CN;Anhui
+Quedian;31.303;116.839;0
+#CN;Chongqing
+Qukou;31.138;108.479;144
+Quchi;31.036;109.749;127
+Qunli;30.301;105.838;110
+Qushui;30.683;108.021;104
+Quma;31.135;108.616;0
+#CN;Fujian
+Quxi;25.654;116.915;0
+Quanshang;26.419;116.962;0
+#CN;Gansu
+Qugaona;33.433;104.627;116
+Quwa;33.919;103.993;44
+Qu’ao;35.394;102.924;29
+Quzi;36.293;107.512;0
+Quanshui;33.850;104.787;0
+#CN;Guangdong
+Quxi;23.571;116.432;0
+Qujie;20.486;110.326;0
+Quan’an;25.130;114.259;0
+#CN;Guangxi
+Quzhang;21.850;109.567;124
+Quanzhou;25.935;111.068;0
+#CN;Guizhou
+Quanba;28.521;108.191;0
+Quankou;28.551;108.136;0
+#CN;Hainan
+Qunying;18.601;109.835;0
+#CN;Hebei
+Quzhou;36.774;114.950;0
+Quyangqiao;38.237;114.477;0
+#CN;Heilongjiang
+Qunsheng;46.649;130.150;0
+Qunshan;49.217;127.575;0
+Queren;44.133;90.135;0
+#CN;Henan
+Quanzhai;33.442;113.858;0
+Qutun;33.040;112.025;0
+#CN;Hubei
+Quanxi;32.035;109.690;0
+Qujiawan;29.968;113.189;0
+Quyuan;30.936;110.829;0
+#CN;Hunan
+Quyang;26.575;109.638;0
+#CN;Jiangsu
+Quxia;32.100;120.157;0
+Qutang;32.496;120.327;0
+#CN;Jiangxi
+Qulai;27.060;114.860;0
+Qujiang;28.247;115.791;0
+Quanjiang;26.310;114.513;0
+Quangang;28.156;115.597;0
+Quanling;28.378;116.072;0
+Quanbo;28.381;118.334;0
+Quanfeng;29.129;114.070;0
+Quankou;29.499;115.028;0
+#CN;Jilin
+Quanyang;42.352;127.545;0
+#CN;Liaoning
+Qujiadian;43.222;123.929;0
+Quantou;42.865;124.170;0
+Quangou;43.182;124.261;0
+#CN;Qinghai
+Qunke;36.049;101.982;0
+Quedantang;35.650;100.600;0
+Qukuhu;35.408;101.962;0
+Qushi’an;35.326;100.233;0
+#CN;Shaanxi
+Quzi;34.866;108.188;0
+Qujiang;34.193;108.988;0
+#CN;Shanxi
+Qucun;35.733;111.545;0
+Que’ershan;40.119;112.943;0
+#CN;Sichuan
+Qümong;32.978;98.098;0
+Qu;30.841;106.969;0
+Qujiang;30.842;106.968;0
+#CN;Tianjin
+Quanyechang;39.121;117.193;0
+#CN;Tibet
+Quxar;29.100;87.650;0
+Qum;29.635;89.016;0
+Qumudi;32.201;79.184;0
+Quchomo;28.257;91.765;0
+#CN;Xinjiang
+Qulukay;43.956;81.662;104
+#CN;Zhejiang
+Quanfu;29.104;120.220;0
+Qushan;30.450;122.284;0
+Quantang;30.682;121.224;0
+Qukou;28.265;120.721;0
+#CO;Boyacá
+Quípama;5.519;-74.178;36
+#CO;Cundinamarca
+Quipile;4.745;-74.534;19
+Quetame;4.332;-73.861;14
+Quebradanegra;5.117;-74.479;8
+#CR;Puntarenas Province
+Quepos;9.431;-84.162;78
+#CU;Mayabeque
+Quivicán;22.823;-82.356;129
+#CU;Villa Clara Province
+Quemado de Güines;22.788;-80.253;127
+#CV;Mosteiros
+Queimada Guincho;15.041;-24.334;12
+#CY;Pafos
+Geroskípou (quarter);34.756;32.449;0
+#DE;Lower Saxony
+Quakenbrück;52.674;7.949;127
+Querum -  Wabenkamp;52.295;10.568;40
+Querumer Forst;52.305;10.564;23
+Quendorf;52.337;7.185;6
+Querenhorst;52.333;10.967;6
+Quernheim;52.464;8.395;4
+#DE;North Rhine-Westphalia
+Querenburg;51.452;7.266;213
+Stift Quernheim;52.243;8.627;50
+#DE;Rheinland-Pfalz
+Offenbach an der Queich;49.195;8.198;61
+Queidersbach;49.367;7.633;28
+Quirnheim;49.584;8.126;7
+Quirnbach;49.475;7.420;5
+Quirnbach;50.521;7.797;5
+Quiddelbach;50.350;6.933;3
+#DE;Saarland
+Quierschied;49.317;7.050;145
+#DE;Saxony-Anhalt
+Querfurt;51.381;11.600;90
+Queis;51.476;12.135;15
+Groß Quenstedt;51.933;11.117;11
+Quellendorf;51.749;12.128;10
+Quenstedt;51.696;11.456;9
+#DE;Schleswig-Holstein
+Quarnbek;54.330;9.985;18
+Quern;54.759;9.721;13
+Quarnstedt;53.955;9.787;4
+Quickborn;54.011;9.209;2
+#DE;Thuringia
+Quirla;50.867;11.767;5
+Queienfeld;50.450;10.456;5
+Quaschwitz;50.683;11.700;1
+#EC;Chimborazo Province
+Quimiag;-1.658;-78.567;0
+#EC;Esmeraldas
+Quingue;0.718;-80.094;0
+#EC;Imbabura
+San José de Quichinche;0.237;-78.289;0
+Quiroga;0.283;-78.285;0
+#EC;Los Ríos
+Quinsaloma;-1.206;-79.314;0
+#EC;Pichincha
+Puerto Quito;0.121;-79.254;0
+El Quinche;-0.111;-78.297;0
+#EC;Tungurahua Province
+Quisapincha;-1.235;-78.685;0
+Quero;-1.381;-78.608;0
+#EG;Cairo
+Ḩadā’iq al Qubbah;30.088;31.284;3396
+#ER;Maekel
+Quandeba;15.509;38.878;10
+#ES;Andalusia
+Quesada;37.843;-3.066;60
+Quéntar;37.193;-3.467;10
+#ES;Aragon
+Quinto;41.424;-0.496;20
+Quicena;42.148;-0.360;3
+#ES;Castille and León
+Quintanar de la Sierra;41.983;-3.038;18
+Quintanilla de Onésimo;41.625;-4.363;11
+Quintana del Castillo;42.660;-6.050;10
+Quiruelas de Vidriales;42.018;-5.829;9
+Quintana y Congosto;42.256;-6.036;7
+Quintanilla-Vivar;42.416;-3.688;6
+Quintana Redonda;41.639;-2.614;6
+Quintana del Marco;42.207;-5.850;5
+Quemada;41.701;-3.575;3
+Quintana del Puente;42.085;-4.206;2
+Quintanilla de Arriba;41.620;-4.218;2
+Quintanilla de Onsoña;42.469;-4.664;2
+Uña de Quintana;42.087;-6.145;2
+Quintanas de Gormaz;41.509;-2.976;2
+Quintana del Pidio;41.759;-3.751;2
+Quintanavides;42.481;-3.424;2
+Quintanaortuño;42.450;-3.683;2
+Quintanilla de la Mata;41.989;-3.768;2
+Quintanilla de Urz;42.033;-5.849;1
+Quintanilla del Monte;41.868;-5.349;1
+Quintanilla de Trigueros;41.854;-4.659;1
+Quintanapalla;42.409;-3.533;1
+Quintanilla del Coco;41.983;-3.517;1
+Quintanilla del Molar;41.989;-5.449;1
+Quintanaélez;42.669;-3.299;1
+Quintanilla del Olmo;41.906;-5.407;0
+Quintanabureba;42.587;-3.367;0
+Jaramillo Quemado;42.086;-3.359;0
+#ES;Castille-La Mancha
+Quintanar de la Orden;39.594;-3.042;127
+Quintanar del Rey;39.333;-1.933;75
+Quismondo;40.105;-4.324;15
+Quero;39.511;-3.247;12
+Quer;40.605;-3.275;10
+#ES;Catalonia
+Quart d'Onyar;41.940;2.841;36
+Sant Maurici de la Quar;42.083;1.967;9
+Querol;41.423;1.397;3
+Santa Coloma de Queralt;41.533;1.383;0
+Sant Quirze Safaja;41.733;2.150;0
+#ES;Extremadura
+Quintana de la Serena;38.746;-5.672;52
+#ES;Galicia
+Quiroga;42.477;-7.275;41
+Quintela de Leirado;42.140;-8.101;8
+#ES;La Rioja
+Quel;42.230;-2.052;20
+Villarta-Quintana;42.430;-3.048;2
+#ES;Madrid
+Quintana;40.437;-3.645;255
+Quijorna;40.428;-4.057;21
+#ES;Valencia
+Ciudad Quesada;38.065;-0.717;116
+Quatretonda;38.950;-0.400;25
+Quartell;39.738;-0.265;14
+Quart de les Valls;39.733;-0.267;10
+Quesa;39.120;-0.740;7
+#FR;Auvergne-Rhône-Alpes
+Saint-Quentin-Fallavier;45.643;5.113;63
+Quincieux;45.914;4.777;28
+Quintenas;45.189;4.687;13
+Saint-Quentin-sur-Isère;45.278;5.545;13
+Quincié-en-Beaujolais;46.119;4.616;12
+Bouvesse-Quirieu;45.793;5.415;11
+Quinssaines;46.327;2.510;10
+Quintal;45.843;6.084;10
+Quaix-en-Chartreuse;45.250;5.717;8
+Queige;45.719;6.459;8
+#FR;Bourgogne-Franche-Comté
+Quetigny;47.317;5.117;104
+Quingey;47.102;5.883;11
+Quincey;47.612;6.186;11
+Beaujeu-Saint-Vallier-Pierrejux-et-Quitteur;47.500;5.683;8
+Quarré-les-Tombes;47.369;3.997;8
+Vellexon-Queutrey-et-Vaudey;47.567;5.800;5
+#FR;Brittany
+Quimperlé;47.872;-3.550;123
+Quéven;47.789;-3.416;93
+Questembert;47.661;-2.453;64
+Quiberon;47.484;-3.120;54
+Quessoy;48.421;-2.659;36
+Quévert;48.464;-2.087;33
+Saint-Quay-Portrieux;48.652;-2.832;30
+Quintin;48.403;-2.910;30
+Saint-Pierre-Quiberon;47.521;-3.133;23
+Querrien;47.959;-3.537;17
+Saint-Quay-Perros;48.792;-3.446;15
+Quistinic;47.905;-3.135;13
+Quéménéven;48.114;-4.122;12
+Québriac;48.345;-1.827;11
+Plounévez-Quintin;48.290;-3.231;11
+Quemper-Guézennec;48.704;-3.106;11
+Quédillac;48.250;-2.142;11
+Le Quillio;48.241;-2.883;6
+Quelneuc;47.824;-2.066;5
+#FR;Centre-Val de Loire
+Quiers-sur-Bézonde;47.996;2.441;10
+Quincy;47.133;2.157;8
+#FR;Grand Est
+Saint-Quirin;48.610;7.066;10
+Quatzenheim;48.627;7.574;7
+#FR;Hauts-de-France
+Quesnoy-sur-Deûle;50.714;3.000;65
+Quiévrechain;50.392;3.668;62
+Le Quesnoy;50.248;3.637;49
+Quarouble;50.386;3.623;34
+Écourt-Saint-Quentin;50.252;3.073;18
+Quiévy;50.168;3.428;18
+Quend;50.316;1.636;12
+Quaëdypre;50.935;2.454;11
+Quevauvillers;49.824;2.084;10
+Louvignies-Quesnoy;50.224;3.642;9
+Vauchelles-les-Quesnoy;50.100;1.883;9
+Quérénaing;50.286;3.513;8
+Quiéry-la-Motte;50.366;2.978;8
+Querrieu;49.939;2.431;7
+Le Quesnel;49.776;2.625;7
+Quiestède;50.681;2.333;7
+Quesques;50.704;1.933;6
+Quesnoy-le-Montant;50.111;1.689;6
+Quéant;50.179;2.982;6
+#FR;New Aquitaine
+Quinsac;44.755;-0.488;19
+Saint-Quentin-de-Baron;44.818;-0.287;10
+Marcillac-Saint-Quentin;44.950;1.214;7
+Queaux;46.327;0.667;6
+Queyssac;44.905;0.549;5
+#FR;Normandy
+Querqueville;49.663;-1.691;57
+Quincampoix;49.527;1.188;28
+Quettehou;49.593;-1.304;15
+Quettreville-sur-Sienne;48.968;-1.468;13
+Saint-Quentin-sur-le-Homme;48.648;-1.318;11
+Quillebeuf-sur-Seine;49.469;0.528;11
+Quévreville-la-Poterie;49.355;1.190;9
+Quibou;49.067;-1.200;8
+Quevillon;49.420;0.954;6
+Quettetot;49.487;-1.667;6
+Quittebeuf;49.110;1.016;6
+Soumont-Saint-Quentin;48.978;-0.234;5
+#FR;Occitanie
+Quillan;42.875;2.181;39
+Saint-Quentin-la-Poterie;44.045;4.441;30
+Quissac;43.911;4.001;25
+Montaigu-de-Quercy;44.340;1.018;15
+Quarante;43.347;2.963;15
+Montpezat-de-Quercy;44.239;1.477;15
+Monclar-de-Quercy;43.966;1.585;13
+Le Vigan-en-Quercy;44.741;1.439;13
+Limogne-en-Quercy;44.400;1.783;8
+Les Quatre-Routes-du-Lot;45.000;1.650;7
+Quins;44.233;2.374;7
+Sainte-Croix-de-Quintillargues;43.773;3.909;6
+Belfort-du-Quercy;44.268;1.544;5
+#FR;Pays de la Loire
+Brissac-Quincé;47.356;-0.449;25
+Quimiac;47.406;-2.481;20
+Quelaines-Saint-Gault;47.933;-0.800;18
+Saint-Quentin-en-Mauges;47.291;-0.912;10
+Quilly;47.462;-1.954;10
+La Quinte;48.059;0.038;7
+#FR;Provence-Alpes-Côte d'Azur
+Quartier du Port;43.700;7.285;145
+Quartier de Mont-Boron;43.694;7.303;19
+Saint-Martin-de-Queyrières;44.823;6.579;10
+#FR;Île-de-France
+La Queue-en-Brie;48.785;2.581;118
+Quincy-sous-Sénart;48.673;2.534;78
+Quincy-Voisins;48.901;2.876;50
+La Queue-les-Yvelines;48.800;1.767;19
+Quiers;48.607;2.970;6
+#GB;England
+Queenstown;51.478;-0.147;156
+Queen's Park;51.529;-0.209;128
+Queensbury;53.767;-1.849;89
+Quorndon;52.745;-1.173;51
+Queenborough;51.418;0.744;35
+Queniborough;52.706;-1.047;23
+Quadring;52.882;-0.183;10
+Quarndon;52.965;-1.504;9
+Quainton;51.874;-0.917;9
+Quenington;51.737;-1.791;6
+Queen Camel;51.019;-2.577;6
+Saint Andrews Quay;53.727;-0.376;1
+#GB;Scotland
+Queensferry;55.991;-3.398;90
+North Queensferry;56.009;-3.391;11
+Quarter;55.738;-4.032;8
+Quarrier's Village;55.866;-4.623;8
+Queenzieburn;55.973;-4.091;5
+#GB;Wales
+New Quay;52.215;-4.359;7
+Queensferry;53.200;-3.033;0
+#GT;Chiquimula
+Quezaltepeque;14.636;-89.442;41
+#GT;Jutiapa
+Quesada;14.270;-90.040;22
+#GT;San Marcos
+El Quetzal;14.769;-91.818;121
+#GW;Biombo
+Quinhámel;11.887;-15.856;66
+#GW;Tombali
+Quebo;11.333;-14.933;71
+#HK;Central and Western
+Queen's Terrace;22.287;114.147;26
+#HK;Eastern District
+Quarry Bay;22.288;114.213;112
+#HN;Colón Department
+Quebrada de Arena;15.767;-85.917;27
+#HN;Copán Department
+Quezailica;14.877;-88.727;11
+#HN;Cortés Department
+Casa Quemada;15.117;-88.083;30
+Quebrada Seca;15.661;-87.949;22
+#HN;El Paraíso Department
+Quebrada Larga;14.100;-86.367;12
+#HN;Francisco Morazán Department
+Quebradas;14.500;-87.350;14
+#HN;Santa Bárbara Department
+Casa Quemada;15.267;-88.550;10
+#HN;Yoro Department
+Quebrada de Yoro;15.433;-87.783;9
+#HT;Nord
+Quartier Morin;19.697;-72.157;13
+#IE;Munster
+Quin;52.819;-8.867;9
+#IL;Haifa
+Umm el Quṭūf;32.467;35.058;13
+#IL;Northern District
+‘Ein Qunīya;33.238;35.731;21
+#IN;Goa
+Quepem;15.213;74.077;148
+Queula;15.390;73.986;69
+#IN;Jammu and Kashmir
+Quimoh;33.722;75.086;131
+#IQ;Erbil
+Qushtepe;36.009;44.032;0
+#IR;East Azerbaijan
+Qūrūjān;37.173;46.130;24
+#IR;Golestan
+Ḩājjī Qūshān;37.428;55.361;45
+Tamer-e Qarah Qūzī;37.498;55.500;45
+#IR;Isfahan
+Qūdejān;33.282;50.316;15
+Qūdjānak;32.895;50.302;6
+#IR;Kurdistan Province
+Qūrūq;35.026;47.063;7
+#IR;Markazi
+Qūrchī Bāshī;33.675;49.878;14
+#IR;West Azerbaijan
+Qūlonjī;37.934;44.991;52
+Qūrūq;38.464;44.930;15
+#IT;Abruzzo
+Quadri;41.924;14.288;8
+Piane d'Archi-Quadroni;42.103;14.370;7
+Quadroni-Fontolfi-Impicciaturo-Maligni;42.109;14.376;7
+#IT;Aosta Valley
+Quart;45.741;7.415;31
+Quincod;45.715;7.735;3
+#IT;Apulia
+Quasano;40.967;16.574;3
+#IT;Campania
+Quartieri Spagnoli;40.841;14.246;140
+Quadrivio;40.625;15.104;61
+Quadrelle;40.949;14.639;19
+Quindici;40.865;14.647;17
+#IT;Emilia-Romagna
+Quattro Castella;44.635;10.474;28
+Quarto Inferiore;44.531;11.417;17
+Codemondo-Quaresimo;44.691;10.551;12
+Quarantoli;44.920;11.103;11
+Quartesana;44.805;11.739;11
+Quarto;44.997;9.664;9
+Querciagrossa;44.312;10.828;5
+#IT;Friuli Venezia Giulia
+San Quirino;46.034;12.678;22
+Enemonzo-Quinis;46.408;12.879;10
+Qualso;46.177;13.243;7
+#IT;Lazio
+Tor di Quinto;41.943;12.484;205
+Borgo Quinzio;42.163;12.713;9
+Quattro Strade;41.593;13.286;5
+#IT;Liguria
+Quiliano;44.292;8.414;28
+#IT;Lombardy
+Quarto Oggiaro;45.513;9.143;1821
+Quarto Cagnino;45.471;9.110;99
+Quinzano d'Oglio;45.314;10.008;61
+Quinto Romano;45.476;9.089;47
+Quartiere Otto;45.486;9.139;41
+Quistello;45.008;10.984;37
+Quattro Strade;45.696;9.377;19
+Quartiano;45.358;9.418;14
+Corvino San Quirico;45.011;9.162;11
+Quartiere Repubblica;45.467;8.916;10
+Quingentole;45.038;11.046;9
+Quintano;45.420;9.619;9
+Quartiere Sarmazzano;45.366;9.339;9
+Quinzanello;45.419;10.098;8
+#IT;Piedmont
+Quadrilatero;45.076;7.672;150
+Quarona;45.760;8.267;36
+Quarto Inferiore;44.908;8.285;20
+Torrion Quartara;45.418;8.615;18
+Quaregna;45.581;8.164;13
+Quattordio;44.899;8.405;12
+Quargnento;44.946;8.488;10
+Quincinetto;45.562;7.808;10
+Quarto;44.908;8.287;5
+Quarna Sotto;45.869;8.363;4
+Quinto Vercellese;45.379;8.362;4
+Quassolo;45.523;7.833;4
+Quarna Sopra;45.873;8.374;3
+Quagliuzzo;45.427;7.781;2
+Quaranti;44.751;8.449;1
+#IT;Sardinia
+Quartu Sant'Elena;39.229;9.250;666
+Quartucciu;39.253;9.178;113
+#IT;Sicily
+Santo Stefano Quisquina;37.626;13.490;41
+Quattropani;38.500;14.917;8
+#IT;The Marches
+Serra San Quirico;43.446;13.023;18
+#IT;Tuscany
+Ripa-Pozzi-Querceta-Ponterosso;43.978;10.204;99
+Quarrata;43.848;10.979;98
+Mercatale-San Quirico;44.044;11.152;39
+San Quirico d'Orcia;43.058;11.605;25
+Quattro Strade;43.709;10.658;13
+Quarata;43.499;11.827;13
+Quattro Strade;43.741;11.081;12
+Quercianella;43.460;10.368;10
+San Quirico in Collina;43.650;11.127;7
+Quattro Strade;43.605;10.570;7
+#IT;Veneto
+Torri di Quartesolo;45.519;11.625;85
+Quinto di Treviso;45.644;12.165;68
+Quarto d'Altino;45.579;12.373;59
+Quinto Vicentino;45.575;11.628;20
+Quero;45.921;11.932;18
+Quaderni;45.329;10.790;16
+San Quirico;45.677;11.273;11
+#JM;Trelawny Parish
+Quickstep;18.253;-77.704;0
+#JO;Amman
+Ḩayy al Quwaysimah;31.910;35.950;324
+#JO;Irbid
+Qumaym;32.572;35.735;51
+#JO;Ma’an
+Al Quwayrah;29.800;35.312;74
+#KZ;Kostanay
+Qusmuryn;52.451;64.617;80
+#MF;
+Quartier d’Orléans;18.069;-63.035;34
+#MU;Flacq
+Quatre Cocos;-20.202;57.774;57
+Quatre Soeurs;-20.299;57.771;35
+Queen Victoria;-20.220;57.708;30
+#MU;Moka
+Quartier Militaire;-20.248;57.597;64
+#MX;Baja California
+Quinta del Cedro;32.438;-117.066;57
+San Quintín;30.572;-115.946;48
+Ejido Quintana Roo;32.469;-115.084;23
+Artículo Ciento Quince;32.081;-116.575;8
+#MX;Campeche
+Quetzal Edzná;19.458;-90.105;8
+#MX;Chiapas
+Querétaro;15.838;-92.759;22
+San Quintín;16.407;-91.346;17
+Quintana Roo;16.607;-93.562;12
+Quiringüicharo;16.425;-90.712;9
+Quija;16.273;-92.147;9
+Cruz Quemada;16.824;-92.694;7
+Quistajito;16.232;-92.010;6
+Guadalupe Quistaj;16.214;-92.034;6
+#MX;Chihuahua
+Colonia Abraham González (La Quemada);28.207;-105.407;14
+Rodrigo M. Quevedo;29.921;-107.521;14
+La Quemada;28.846;-107.021;13
+#MX;Coahuila
+Laguna del Rey (Químicas del Rey);27.031;-103.367;27
+#MX;Colima
+Quesería;19.386;-103.574;86
+#MX;Durango
+El Quemado;25.710;-103.379;8
+#MX;Guanajuato
+Los Dolores (Las Quince Letras);21.318;-100.566;18
+San Felipe Quiriceo;20.443;-101.289;10
+La Quemada;20.279;-100.938;9
+Quesera de Cortés;20.398;-102.020;8
+La Quemada;21.320;-101.107;7
+Quiriceo;20.438;-101.312;7
+San Nicolás Quiriceo;20.453;-101.287;6
+San Diego Quiriceo;20.452;-101.294;6
+#MX;Guerrero
+Quechultenango;17.415;-99.242;57
+Cruz Quemada;16.997;-99.179;17
+Quetzalapa;16.786;-98.503;16
+Querendas;18.343;-100.634;15
+Quetzalapa;18.334;-99.188;8
+El Quemado;17.193;-100.289;8
+Colonia Mangos (El Quemado);16.928;-99.821;6
+El Quiza;16.523;-98.405;5
+#MX;Hidalgo
+Santa María Quelites;19.854;-99.348;21
+Tlaltegco (Venta Quemada);20.145;-98.192;7
+Privada Quinta Bonita;20.064;-98.771;5
+#MX;Jalisco
+San José del Quince;20.542;-103.284;177
+Quitupan;19.927;-102.873;16
+La Quemada;20.972;-104.048;12
+#MX;Michoacán
+Quiroga;19.665;-101.523;147
+Queréndaro;19.810;-100.885;91
+Quinceo;19.594;-101.999;27
+San Lorenzo Queréndaro;19.668;-100.489;25
+La Fundición (Quinta Manzana);19.455;-100.304;17
+La Barranca (Quinta Manzana Crescencio Morales);19.458;-100.264;9
+Puerto Azul (Quinta Manzana de San Felipe);19.479;-100.397;6
+#MX;Morelos
+Quebrantadero;18.524;-98.791;23
+Amatlán de Quetzalcóatl;18.979;-99.036;10
+Quilamula;18.510;-99.020;7
+#MX;México
+Quinto Barrio (Ejido Cahuacán);19.622;-99.418;58
+Manzana Quinta (La Cañada);19.542;-99.603;24
+Polvillos (San Bartolo Quinta Sección);19.236;-100.080;14
+Ahuacatitlán Cuarto y Quinto Cuartel;19.962;-99.987;13
+Quetzalapa;18.941;-99.597;11
+#MX;Nayarit
+Quimichis;22.361;-105.539;34
+San Miguel Número Dos (El Quemado);21.829;-105.391;7
+#MX;Oaxaca
+San Miguel Quetzaltepec;16.976;-95.762;39
+San Pedro Quiatoni;16.783;-96.031;28
+San Bartolomé Quialana;16.902;-96.501;24
+San Juan Quiahue;16.302;-97.317;21
+Santa Catarina Quiané;16.880;-96.740;18
+San Lucas Quiaviní;16.895;-96.469;17
+Santiago Quiavicuzas;16.863;-95.718;15
+San Juan Quiotepec;17.601;-96.588;13
+Cerro Quemado;18.154;-96.575;11
+Quinicuena;16.531;-97.524;11
+San Nicolás Quialana;16.843;-96.779;10
+Quelové;15.983;-96.679;10
+Santa Catalina Quierí;16.320;-96.267;9
+Santa María Quiegolani;16.277;-96.052;8
+San Pedro Mártir Quiechapa;16.415;-96.246;8
+Santo Tomás Quieri;16.348;-96.181;7
+Santiago Quetzalapa;17.836;-96.632;5
+Santa Catarina Quioquitani;16.315;-96.287;5
+#MX;Puebla
+Quecholac;18.955;-97.659;102
+Quechulac;19.373;-97.348;18
+Quamila;20.166;-97.919;11
+Emancipación Quetzalapa;19.173;-97.392;10
+El Capulo (La Quebradora);18.949;-98.269;10
+Antonio M. Quirazco;20.563;-97.601;7
+#MX;Querétaro
+Los Quiotes (San José los Quiotes);20.752;-100.051;8
+Quintanares;20.525;-100.139;7
+Pueblo Quieto;20.445;-99.969;5
+#MX;San Luis Potosí
+El Quelital;22.549;-100.194;9
+#MX;Sinaloa
+Quilá;24.423;-107.221;58
+El Quelite;23.559;-106.468;17
+Miguel Valdez Quintero (El Corazón);24.494;-107.318;15
+La Loma (La Loma de Quila);24.381;-107.226;14
+Las Quemazones;25.686;-108.452;13
+Ejido el Quemadito;24.698;-107.415;7
+El Quemado;23.534;-106.480;7
+#MX;Sonora
+Quetchehueca;27.264;-109.950;30
+Querobabi;30.051;-111.028;20
+Quiriego;27.519;-109.252;11
+#MX;Tabasco
+Quintín Arauz;18.367;-93.214;52
+Andrés Quintana Roo;17.708;-93.011;11
+El Rosario y el Quemado;17.893;-92.921;9
+Quetzalcóatl (Cuatro Poblados);17.829;-91.056;7
+#MX;Tamaulipas
+Quintero;22.663;-99.036;16
+#MX;Tlaxcala
+Santa Cruz Quilehtla;19.215;-98.222;45
+Los Reyes Quiahuixtlan;19.340;-98.252;23
+San Juan Quetzalcoapan;19.379;-98.071;13
+#MX;Veracruz
+Quiamoloapan;18.059;-94.995;16
+Casa Quemada;19.331;-97.016;6
+Quilate Nuevo;19.875;-96.984;5
+El Quechuleño;18.569;-96.446;5
+#MX;Yucatán
+Quintana Roo;20.869;-88.631;9
+#MX;Zacatecas
+La Quemada;22.423;-102.842;9
+La Quemada;23.511;-102.814;7
+#MZ;Inhambane Province
+Quissico;-24.720;34.742;121
+#NC;South Province
+Quartier Latin;-22.275;166.447;23
+Quatrième Kilomètre;-22.246;166.462;23
+#NI;León Department
+Quezalguaque;12.507;-86.903;20
+#NI;Nueva Segovia Department
+Quilalí;13.567;-86.026;56
+#NL;North Brabant
+Quirijnstok;51.584;5.098;40
+#NZ;Otago
+Queenstown;-45.030;168.663;104
+#NZ;Waikato Region
+Queenwood;-37.749;175.266;26
+#PA;Bocas del Toro Province
+Quebrada Pastor;9.208;-82.367;6
+#PA;Chiriquí Province
+El Quiteño;8.470;-82.394;13
+Alto Quiel;8.808;-82.471;10
+Querévalo;8.372;-82.520;9
+Alto Quiel;8.729;-82.888;6
+Quebrada de Piedra;8.095;-81.683;5
+#PA;Coclé
+Las Huacas del Quije;8.467;-80.751;5
+#PA;Colón
+Quebrada Bonita Adentro;9.296;-79.706;22
+#PA;Darién
+Quebrada Honda;8.636;-78.112;5
+#PA;Herrera Province
+Quebrada del Rosario;7.712;-80.742;1
+Quebrada del Rosario Arriba;7.718;-80.739;0
+#PA;Los Santos Province
+Tres Quebradas;7.840;-80.407;7
+#PA;Ngöbe-Buglé Comarca
+Quebrada Tula;8.840;-81.997;3
+Quebrada de Loro;8.354;-81.918;0
+#PA;Veraguas Province
+Quebro;7.439;-80.886;1
+Quebrada de Oro;8.035;-81.387;1
+#PE;Amazonas
+Quispe;-6.210;-78.286;7
+Quinjalca;-6.092;-77.678;1
+#PE;Ancash
+Quiches;-8.395;-77.491;6
+Quillo;-9.329;-78.042;6
+Quinuabamba;-8.697;-77.399;0
+#PE;Arequipa
+Quequeña;-16.557;-71.451;9
+Quicacha;-15.626;-73.798;3
+Quilca;-16.717;-72.425;2
+#PE;Ayacucho
+Quilcata;-15.246;-73.451;7
+San Salvador de Quije;-13.968;-73.735;4
+Tambo Quemado;-14.728;-74.670;3
+Quinua;-13.049;-74.139;0
+Querobamba;-14.013;-73.840;0
+#PE;Cajamarca Department
+Querocotillo;-6.274;-79.038;9
+Quilcate;-6.819;-78.724;5
+Querocoto;-6.359;-79.035;4
+#PE;Cuzco Department
+Queromarca;-14.184;-71.383;35
+Quiñota;-14.312;-72.139;7
+Quehue;-14.380;-71.455;3
+Quiquijana;-13.823;-71.542;0
+Quince Mil;-13.231;-70.754;0
+Quellouno;-12.637;-72.559;0
+Quebrada Honda;-12.682;-72.278;0
+#PE;Huancavelica
+Quishuar;-12.244;-74.777;9
+Quichuas;-12.469;-74.771;7
+Querco;-13.980;-74.977;5
+Santiago de Quirehuara;-14.056;-74.976;0
+Quito-Arma;-13.529;-75.328;0
+#PE;Huánuco Department
+Queropalca;-10.182;-76.803;9
+Quio;-10.216;-76.372;7
+Quipran;-9.496;-76.773;6
+Quivilla;-9.599;-76.725;0
+#PE;Junin
+San José de Quero;-12.085;-75.536;4
+Quilcas;-11.936;-75.260;0
+Quichuay;-11.890;-75.286;0
+#PE;La Libertad
+Quiruvilca;-7.967;-78.200;92
+Quillupampa;-8.188;-78.053;6
+Querobal;-7.841;-77.935;6
+#PE;Lambayeque
+Quemazon;-6.525;-79.975;6
+#PE;Lima region
+Quilmaná;-12.949;-76.381;64
+Quinches;-12.307;-76.143;8
+Quichas;-10.577;-76.767;7
+Quinocay;-12.367;-76.233;2
+San Lorenzo de Quinti;-12.145;-76.213;0
+#PE;Moquegua Department
+Quinistaquillas;-16.749;-70.880;5
+#PE;Pasco
+La Quinua;-10.617;-76.179;8
+#PE;Piura
+La Quebrada;-4.963;-80.583;9
+#PE;Puno
+Quiaca;-14.422;-69.345;4
+Quilcapuncu;-14.893;-69.730;0
+#PE;Tacna
+Quilahuani;-17.318;-70.258;32
+#PH;Bicol Region
+Quezon;12.600;123.950;22
+Quitang;13.551;123.053;21
+#PH;Cagayan Valley
+Quezon;17.313;121.607;95
+Quezon;16.500;121.267;51
+Quibal;17.716;121.811;24
+Quirino;17.133;121.700;0
+#PH;Calabarzon
+Quisao;14.435;121.334;110
+Quilo-quilo;13.864;121.221;71
+Quezon;14.006;122.184;68
+Quipot;13.956;121.319;36
+Quipot;13.779;121.397;28
+Guinayangan, Fourth District of Quezon;13.900;122.448;27
+#PH;Cordillera
+San Quintin;17.542;120.520;0
+#PH;Eastern Visayas
+Quinapundan;11.158;125.522;35
+#PH;Ilocos
+Quiling;18.068;120.544;36
+Quintong;15.956;120.322;32
+Quinarayan;17.444;120.472;26
+San Quintin;15.985;120.813;0
+Quirino;17.156;120.670;0
+#PH;Mimaropa
+Quezon;9.241;118.031;79
+Quinabigan;12.994;121.478;26
+#PH;National Capital Region
+Quiapo;14.600;120.983;322
+#PH;Soccsksargen
+President Quirino;6.704;124.737;46
+#PH;Western Visayas
+Quezon;10.436;123.260;117
+Quipot;11.283;123.000;29
+Quinagaringan;11.122;122.588;22
+#PH;Zamboanga Peninsula
+Quinipot;7.180;122.220;35
+#PR;Camuy
+Quebrada;18.357;-66.832;11
+#PR;Quebradillas
+Quebradillas;18.474;-66.939;56
+#PS;West Bank
+Quşrah;32.085;35.330;43
+Al Qubaybah;31.839;35.137;20
+Qūşīn;32.238;35.183;17
+#PT;Aveiro
+Quinta do Gato;40.630;-8.621;80
+#PT;Azores
+Ribeira Quente;37.735;-25.299;8
+#PT;Lisbon
+Queijas;38.719;-9.263;88
+#PT;Setúbal
+Quinta do Anjo;38.568;-8.942;91
+Quinta de Santo António;38.653;-9.235;52
+#PY;Paraguarí
+Quiindy;-25.976;-57.234;51
+Quyquyhó;-26.231;-56.987;8
+#SA;Eastern Province
+Al Qurayn;25.483;49.600;120
+#SX;
+Lower Prince’s Quarter;18.050;-63.038;80
+Upper Prince’s Quarter;18.033;-63.031;40
+#SY;Idlib
+Qūrqīnā;36.138;36.612;0
+#SY;Latakia
+Al Quţaylibīyah;35.292;36.016;0
+#SY;Suwayda
+Al Qurayyā;32.543;36.598;68
+#TJ;Khatlon Province
+Qubodiyon;37.410;68.186;0
+#TJ;Sughd
+Quruqsoy;40.576;69.380;34
+#UA;Kyiv Oblast
+Dobrynin Quarter;51.522;30.769;20
+Chernihiv Quarter;51.517;30.765;20
+Vilnius Quarter;51.529;30.754;18
+Kyiv Quarter;51.520;30.750;18
+Pechersk Quarter;51.528;30.767;15
+Polesian Quarter;51.522;30.761;15
+Tallinn Quarter;51.525;30.750;15
+Riga Quarter;51.528;30.753;15
+Dnipro Quarter;51.527;30.762;12
+Desna Quarter;51.525;30.761;12
+Baku Quarter;51.519;30.760;10
+Yerevan Quarter;51.516;30.759;10
+Tbilisi Quarter;51.520;30.761;10
+#US;Alaska
+Quinhagak;59.749;-161.916;7
+#US;Arizona
+Quartzsite;33.664;-114.230;36
+Queen Valley;33.299;-111.290;8
+#US;Arkansas
+De Queen;34.038;-94.341;67
+Quitman;35.384;-92.216;7
+#US;California
+Quartz Hill;34.645;-118.218;109
+Quail Hill;33.651;-117.776;77
+East Quincy;39.934;-120.898;25
+Quincy;39.937;-120.946;17
+Quail Valley;33.707;-117.245;15
+#US;Connecticut
+Quinebaug;42.024;-71.950;11
+#US;Florida
+Quincy;30.587;-84.583;78
+Cypress Quarters;27.252;-80.814;12
+Quail Ridge;28.349;-82.555;10
+#US;Georgia
+Quitman;30.785;-83.560;39
+#US;Illinois
+Du Quoin;38.011;-89.236;59
+#US;Iowa
+Quasqueton;42.394;-91.761;5
+#US;Kansas
+Quinter;39.069;-100.232;9
+Lake Quivira;39.040;-94.777;9
+#US;Maryland
+Bowleys Quarters;39.328;-76.394;68
+Queenland;38.805;-76.791;19
+Queen Anne;38.899;-76.678;13
+Queenstown;38.991;-76.158;7
+Queenstown;38.951;-76.965;6
+#US;Michigan
+Quincy;41.944;-84.884;16
+Quinnesec;45.806;-87.988;12
+#US;Mississippi
+Quitman;32.040;-88.728;22
+#US;Missouri
+Queen City;40.409;-92.568;6
+#US;New Jersey
+Quinton;39.546;-75.412;6
+#US;New Mexico
+Questa;36.704;-105.595;18
+#US;New York
+Queens Village;40.727;-73.742;519
+East Quogue;40.841;-72.581;48
+Quogue;40.823;-72.610;10
+Quiogue;40.820;-72.629;8
+#US;North Carolina
+Granite Quarry;35.612;-80.447;30
+#US;Ohio
+Quincy;40.299;-83.969;7
+#US;Oklahoma
+Quinton;35.123;-95.371;10
+Quapaw;36.955;-94.788;9
+#US;Pennsylvania
+Quakertown;40.442;-75.342;89
+Queen Village;39.934;-75.149;61
+Quarryville;39.897;-76.164;27
+Quentin;40.280;-76.440;6
+#US;South Carolina
+Quinby;34.237;-79.735;9
+#US;Texas
+Las Quintas Fronterizas;28.691;-100.469;33
+Las Quintas Fronterizas Colonia;28.691;-100.469;33
+Quanah;34.298;-99.740;24
+Quitman;32.796;-95.451;18
+Quail Creek;28.776;-97.082;16
+Queen City;33.149;-94.150;15
+Quinlan;32.910;-96.136;14
+#US;Vermont
+Quechee;43.646;-72.418;7
+#US;Virginia
+King and Queen Court House;37.670;-76.877;1
+#US;Washington
+Quincy;47.234;-119.853;74
+Quilcene;47.822;-122.876;6
+#UY;Artigas
+Ingeniero Agrónomo Alfredo Mones Quintela;-30.374;-57.664;5
+#UY;Paysandú Department
+Quebracho;-31.935;-57.901;29
+#VC;Saint Andrew Parish
+Questelles;13.176;-61.249;12
+#VE;Barinas
+Quebrada Seca;8.700;-70.319;0
+#VE;Monagas
+Quiriquire;9.979;-63.220;0
+#VE;Trujillo
+La Quebrada;9.155;-70.577;0
+#VE;Táchira
+Queniquea;7.918;-72.016;0
+#VN;An Giang
+Gò Quao;9.733;105.274;0
+#VN;Cao Bằng Province
+Thị Trấn Quảng Uyên;22.695;106.442;0
+Thị Trấn Hùng Quốc;22.829;106.323;0
+#VN;Da Nang City
+Đại Quang;15.867;108.050;107
+#VN;Dong Thap
+Quận Lấp Vò;10.356;105.581;0
+#VN;Hanoi
+Quỳnh Lôi;20.983;105.867;150
+Liên Quan;21.057;105.579;90
+Quốc Oai;20.990;105.641;0
+#VN;Ho Chi Minh City (HCMC)
+Quận Bảy;10.712;106.736;0
+Quận Hai;10.792;106.749;0
+Quận Chín;10.840;106.771;0
+Quận Một;10.781;106.699;0
+Quận Phú Nhuận;10.795;106.676;0
+Quận Tân Phú;10.784;106.637;0
+Quận Bình Thạnh;10.803;106.697;0
+#VN;Hà Tĩnh Province
+Quang Lộc;18.404;105.769;61
+Vũ Quang;18.384;105.506;24
+#VN;Hưng Yên Province
+Quỳnh Côi;20.662;106.327;0
+Như Quỳnh;20.982;105.985;0
+#VN;Lạng Sơn Province
+Văn Quan;21.865;106.539;0
+#VN;Nghệ An Province
+Quán Hành;18.779;105.646;51
+Quỳ Hợp;19.325;105.183;0
+Quỳ Châu;19.552;105.094;0
+#VN;Ninh Binh
+Nho Quan;20.323;105.752;0
+Quế;20.581;105.873;0
+#VN;Quang Tri
+Quy Đạt;17.805;105.970;0
+#VN;Quảng Ninh
+Quảng Yên;20.942;106.803;0
+Quảng Hà;21.451;107.756;0
+#VN;Thanh Hóa Province
+Quan Hóa;20.385;105.100;0
+Quảng Xương;19.729;105.783;0
+Quan Sơn;20.259;104.945;0
+Quán Lào;19.972;105.651;0
+#VN;Thừa Thiên Huế Province
+Quảng Nhâm;16.231;107.184;45
+#VN;Tuyen Quang
+Thị Trấn Vinh Quang;22.741;104.680;0
+#YE;Al Bayda
+Al Qurayshīyah;14.512;44.854;0
+#YE;Al Mahrah Governorate
+Al Qurḩ;16.733;51.483;0
+#ZA;Eastern Cape
+Qumbu;-31.163;28.871;59
+
+quicolo;Kikolo;AO
+quima quieza;Kima Kieza;AO
+quchapampa;Cochabamba;BO
+quinxassa;Kinshasa;CD
+qumul;Hami;CN
+quxian;Quzhou;CN
+qu zhou;Quzhou;CN
+qu jing;Qujing;CN
+quantsjou;Quanzhou;CN
+quan zhou;Quanzhou;CN
+quang nguyen;Guangyuan;CN
+queiyanga;Guiyang;CN
+quy duong;Guiyang;CN
+quyinq;Guiyang;CN
+que lam;Guilin;CN
+quy cang;Guigang;CN
+quancheum;Guangzhou;CN
+quancjou;Guangzhou;CN
+quang chau;Guangzhou;CN
+quilla;Barranquilla;CO
+quluniat;Köln;DE
+quitu;Quito;EC
+qubba garden city;Ḩadā’iq al Qubbah;EG
+qubba gardens;Ḩadā’iq al Qubbah;EG
+qubbah gardens;Ḩadā’iq al Qubbah;EG
+quan wan;Tsuen Wan;HK
+quddus;Jerusalem;IL
+qudus;Jerusalem;IL
+queds;Jerusalem;IL
+quds;Jerusalem;IL
+quilon;Kollam;IN
+qutubullapur;Quthbullapur;IN
+quioto;Kyoto;JP
+quansua;Gwangju;KR
+qun shan shi;Gunsan;KR
+quan zhou;Jeonju;KR
+queretaro;Santiago de Querétaro;MX
+queretarum;Santiago de Querétaro;MX
+qusqu;Cusco;PE
+quezon;Quezon City;PH
+qucranvala;Gujranwala;PK
+queen city;Cincinnati;US
+quequenakee;Philadelphia;US
+quercupolis;Oakland;US
+queen city of the plains;Denver;US
+quqon;Qo‘qon;UZ
+qui nhan;Qui Nhon;VN
+quinn yan;Qui Nhon;VN
+quinton;Qui Nhon;VN
+quy nhon;Qui Nhon;VN
+quang nam;Điện Bàn;VN
+quan long;Cà Mau;VN
+quang long;Cà Mau;VN
+quan;Quận Sáu;VN
+quan;Quận Mười Một;VN
+quan;Quận Mười;VN
+quan;Quận Ba;VN

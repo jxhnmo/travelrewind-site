@@ -1,0 +1,596 @@
+#AF;Oruzgan
+Uruzgān;32.928;66.633;134
+#AF;Paktika
+Urgun;32.952;69.183;0
+#AG;Saint Mary Parish
+Urlings;17.027;-61.876;7
+#AL;Berat County
+Ura Vajgurore;40.769;19.878;72
+#AM;Ararat
+Urtsadzor;39.919;44.825;33
+#AM;Lori
+Urut;41.068;44.396;8
+#AR;Buenos Aires
+Uribelarrea;-35.124;-58.892;17
+#AR;Entre Rios
+Urdinarrain;-32.691;-58.888;80
+Villa Urquiza;-31.648;-60.375;16
+#AR;La Pampa
+Uriburu;-36.507;-63.862;12
+#AR;Salta
+Urundel;-23.556;-64.398;36
+#AT;Styria
+Urgental;47.407;15.243;8
+Ursprung;47.133;15.433;6
+Urscha;47.089;15.712;5
+#AU;New South Wales
+Urunga;-30.497;153.014;31
+Uralla;-30.641;151.501;27
+Uranquinty;-35.194;147.246;9
+#AU;Queensland
+Urangan;-25.292;152.905;108
+Urraween;-25.295;152.822;70
+#AU;South Australia
+Urrbrae;-34.966;138.642;9
+Uraidla;-34.956;138.744;5
+#BE;Flanders
+Ursel;51.129;3.487;28
+#BO;Santa Cruz Department
+Urubichá;-15.393;-62.947;33
+#BR;Acre
+Manoel Urbano;-8.839;-69.260;96
+#BR;Ceará
+Uruoca;-3.314;-40.557;137
+#BR;Goiás
+Uruana;-15.504;-49.683;137
+Urutaí;-17.464;-48.202;36
+#BR;Minas Gerais
+Urucânia;-20.351;-42.739;106
+Uruana de Minas;-16.064;-46.254;33
+#BR;Paraná
+Uraí;-23.198;-50.796;113
+#BR;Rio Grande do Sul
+São João da Urtiga;-27.820;-51.828;45
+#BR;Rondônia
+Urupá;-11.126;-62.372;107
+#BR;Santa Catarina
+Urubici;-28.015;-49.592;108
+Urupema;-27.953;-49.873;27
+#BR;São Paulo
+Urupês;-21.202;-49.290;137
+Urânia;-20.246;-50.643;88
+Uru;-21.784;-49.281;14
+#BT;Bumthang District
+Ura;27.417;90.917;23
+#BY;Minsk
+Urechcha;52.948;27.893;33
+#CA;Quebec
+Sainte-Ursule;46.281;-73.024;14
+#CA;Saskatchewan
+Nutana Urban Centre;52.102;-106.608;30
+Lakewood Urban Centre;52.100;-106.566;30
+University Heights Urban Centre;52.151;-106.575;19
+Blairmore Urban Centre;52.128;-106.759;17
+Lawson Heights Urban Centre;52.170;-106.634;16
+Confederation Urban Centre;52.132;-106.723;11
+#CH;Appenzell Ausserrhoden
+Urnäsch;47.317;9.280;23
+#CH;Bern
+Urtenen;47.027;7.501;53
+Ursenbach;47.137;7.772;9
+#CH;Jura
+Saint-Ursanne;47.365;7.154;7
+#CH;Zurich
+Urdorf;47.385;8.426;92
+Urdorf / Bodenfeld;47.389;8.423;18
+Urdorf / Moos;47.390;8.429;13
+Urdorf / Oberurdorf;47.381;8.423;10
+Urdorf / Zentrum;47.386;8.424;9
+Urdorf / Baumgarten;47.379;8.421;9
+Urdorf / Fadmatt;47.382;8.428;9
+Urdorf / Nieder-Urdorf;47.393;8.420;7
+Urdorf / Heidenkeller;47.385;8.428;7
+Urdorf / Ob der Bahn;47.387;8.433;5
+#CO;Antioquia
+Uramita;6.899;-76.174;23
+#CO;La Guajira Department
+Urumita;10.561;-73.013;85
+Uribia;11.715;-72.266;75
+#CO;Meta Department
+Uribe;3.241;-74.355;0
+#CZ;Olomouc Region
+Určice;49.430;17.073;14
+#DE;Baden-Wurttemberg
+Bad Urach;48.491;9.400;128
+Urbach;48.817;9.577;86
+#DE;Bavaria
+Ursensollen;49.402;11.755;37
+Ursberg;48.264;10.446;36
+Urspringen;49.902;9.671;14
+#DE;Rheinland-Pfalz
+Urmitz;50.417;7.517;35
+Urbar;50.383;7.633;32
+Urbach-Überdorf;50.557;7.587;16
+Ürzig;49.979;7.006;9
+Urbar;50.133;7.717;8
+Urmersbach;50.250;7.133;5
+Urschmitt;50.117;7.067;3
+#DE;Thuringia
+Urbich;50.960;11.096;11
+Urbach;51.295;10.605;10
+Urnshausen;50.735;10.174;8
+Urleben;51.150;10.783;5
+Urbach;51.480;10.901;0
+#EC;Imbabura
+Urcuquí;0.418;-78.195;0
+#EC;Loja
+Urdaneta;-3.605;-79.211;0
+#ES;Andalusia
+Urrácal;37.397;-2.365;4
+#ES;Aragon
+Urrea de Jalón;41.667;-1.234;3
+Urriés;42.519;-1.130;1
+#ES;Basque Country
+Urnieta;43.247;-1.991;58
+Urduña / Orduña;42.994;-3.010;41
+Urretxu;43.091;-2.317;0
+#ES;Canary Islands
+Santa Úrsula;28.426;-16.489;140
+#ES;Castille and León
+Urdiales del Páramo;42.370;-5.773;6
+Urueña;41.727;-5.203;2
+Urones de Castroponce;42.099;-5.282;1
+Urueñas;41.356;-3.774;1
+Santa Cruz del Valle Urbión;42.306;-3.221;1
+Pozo de Urama;42.254;-4.894;0
+#ES;Castille-La Mancha
+Urda;39.412;-3.715;31
+Urbanizacion Casas Viejas;38.983;-1.941;0
+#ES;Catalonia
+Urús;42.351;1.853;0
+#ES;La Rioja
+Uruñuela;42.443;-2.707;8
+#ES;Murcia
+Urbanización Todosol;37.427;-1.537;13
+Los Urrutias;37.683;-0.831;10
+Urbanización Calabardina;37.435;-1.505;10
+Urbanización Collados Zieschang;37.427;-1.546;8
+#ES;Navarre
+Urdiáin;42.888;-2.137;6
+Urdazubi / Urdax;43.267;-1.504;4
+Urzainqui;42.830;-0.946;1
+#FI;Pirkanmaa
+Urjala;61.083;23.533;45
+#FI;Southwest Finland
+Urheilupuisto;60.443;22.263;11
+#FR;Auvergne-Rhône-Alpes
+Saint-Urcize;44.697;3.004;5
+#FR;Bourgogne-Franche-Comté
+Urzy;47.049;3.203;19
+#FR;Brittany
+Saint-Urbain;48.400;-4.227;13
+#FR;Centre-Val de Loire
+La Chapelle-Saint-Ursin;47.062;2.324;32
+#FR;Grand Est
+Urmatt;48.528;7.326;14
+Uriménil;48.101;6.400;14
+Urschenheim;48.087;7.484;7
+Saint-Urbain-Maconcourt;48.400;5.183;6
+#FR;Hauts-de-France
+Urvillers;49.790;3.310;6
+Urcel;49.492;3.557;6
+#FR;New Aquitaine
+Urrugne;43.362;-1.700;76
+Urcuit;43.485;-1.337;19
+Urt;43.494;-1.291;19
+#FR;Normandy
+Urville-Nacqueville;49.674;-1.737;23
+Urou-et-Crennes;48.753;0.018;7
+#FR;Pays de la Loire
+Saint-Urbain;46.877;-2.009;11
+#FR;Île-de-France
+Ury;48.344;2.603;8
+#GB;England
+Urchfont;51.312;-1.943;9
+#GE;Guria
+Ureki;41.996;41.779;12
+#HN;Francisco Morazán Department
+Urrutia;14.750;-87.033;8
+#HU;Pest County
+Üröm;47.597;19.016;48
+Úri;47.414;19.528;26
+#HU;Veszprém
+Úrkút;47.085;17.644;22
+#ID;East Java
+Urek-urek;-8.142;112.664;0
+#ID;East Nusa Tenggara
+Urungpigang;-8.603;122.188;0
+#ID;Riau Islands
+Urung;0.784;103.483;0
+#ID;West Java
+Urug;-7.255;107.832;0
+Urug Hilir;-7.236;108.364;0
+#IE;Leinster
+Urlingford;52.721;-7.582;10
+#IL;Southern District
+Urim;31.304;34.523;5
+#IN;Jammu and Kashmir
+Uri;34.086;74.032;94
+#IN;Jharkhand
+Urimāri;23.705;85.303;49
+#IN;Kerala
+Urakam;10.433;76.217;131
+#IN;Maharashtra
+Urjanagar;19.994;79.303;47
+#IT;Calabria
+Uria;38.913;16.727;7
+#IT;Campania
+Centro Urbano;40.820;15.320;5
+#IT;Liguria
+Urbe;44.487;8.586;9
+#IT;Lombardy
+Urgnano;45.599;9.695;79
+Urago d'Oglio;45.516;9.870;35
+Carate Urio;45.872;9.122;12
+#IT;Molise
+Ururi;41.815;15.016;26
+#IT;Sardinia
+Uri;40.638;8.489;30
+Uras;39.698;8.701;28
+Urzulei;40.093;9.508;13
+Is Urigus;39.135;8.495;6
+#IT;Sicily
+Nuovo Centro Urbano Poggioreale;37.764;13.036;15
+#IT;The Marches
+Monte Urano;43.190;13.662;65
+Urbino;43.726;12.636;59
+Urbania;43.668;12.521;55
+Urbisaglia;43.193;13.375;19
+#IT;Veneto
+Urbana;45.193;11.445;13
+#JP;Hokkaido
+Urakawa;42.156;142.784;128
+Uryū;43.639;141.888;25
+Urausunai;43.424;141.820;17
+#JP;Nagano
+Urugi;35.271;137.711;5
+#JP;Niigata
+Urasa;37.168;138.924;40
+#JP;Saga
+Ureshino;33.135;130.057;0
+#KZ;East Kazakhstan
+Urzhar;47.093;81.629;148
+#LK;Southern Province
+Urawatawangoda;6.053;80.843;12
+#MD;Cahul
+Ursoaia;45.852;28.315;13
+#MD;Căuşeni
+Ursoaia;46.705;29.446;25
+#MN;Hovd
+Urdgol;47.833;92.650;0
+#MN;Ömnögovĭ
+Urt;43.232;101.048;50
+#MX;Baja California
+Nuevo Uruapan;30.073;-115.708;9
+Uruapan;31.623;-116.440;5
+#MX;Chiapas
+Salvador Urbina;15.035;-92.208;26
+Salvador Urbina;16.635;-93.002;17
+Úrsulo Galván;16.280;-93.415;9
+Salvador Urbina;15.781;-92.817;6
+#MX;Chihuahua
+Uruachi;27.868;-108.215;12
+Urique;27.212;-107.916;11
+#MX;Durango
+Tomás Urbina;23.847;-104.479;7
+#MX;Guanajuato
+Urireo;20.214;-100.843;87
+Uruétaro;20.518;-101.181;8
+#MX;Hidalgo
+Parque Urbano Napateco;20.143;-98.341;62
+Santa Úrsula;20.421;-98.105;13
+#MX;Jalisco
+Castro Urdiales;20.597;-103.819;22
+#MX;Michoacán
+Uruétaro;19.791;-101.088;26
+San Francisco Uricho;19.571;-101.716;18
+Uripitio;19.953;-100.538;15
+Urén;19.845;-102.106;14
+Nuevo Urecho;19.166;-101.868;13
+Uringüitiro;19.290;-102.421;8
+Ururuta;20.044;-101.606;7
+Uruapilla;19.619;-101.278;7
+Urequío;19.977;-101.688;7
+Urapa;19.105;-101.679;7
+Urengüitiro (San Martín);19.750;-102.304;5
+#MX;Morelos
+Colonia Santa Úrsula;18.889;-99.276;6
+#MX;México
+Conjunto Urbano la Loma I;19.326;-99.732;62
+Villa URBI del Rey;19.841;-99.257;36
+#MX;Nayarit
+Ursulo Galván;20.952;-105.341;6
+#MX;Oaxaca
+Zona Urbana Ejidal;18.532;-96.589;17
+Santa Ursula;18.007;-96.235;8
+#MX;Querétaro
+Urecho;20.654;-100.074;19
+#MX;Quintana Roo
+Zona Urbana Ejido Isla Mujeres;21.225;-86.854;27
+#MX;Sonora
+Ures municipality;29.427;-110.388;39
+Ursulo Galván;28.080;-110.686;6
+#MX;Veracruz
+Úrsulo Galván;19.405;-96.361;53
+Colonia Úrsulo Galván;19.429;-96.978;17
+Úrsulo Galván;20.602;-97.440;15
+Ursulo Galván;18.393;-94.780;6
+Úrsulo Galván;19.086;-97.045;6
+#NG;Akwa Ibom State
+Urua Inyang;5.023;7.539;0
+Urue Offong;4.753;8.168;0
+#NG;Anambra
+Uruobo-Okija;5.900;6.843;139
+#NG;Imo State
+Urualla;5.854;7.099;0
+#NL;Friesland
+Ureterp;53.092;6.167;49
+#NL;Limburg
+Urmond;50.991;5.772;36
+#NL;North Holland
+Ursem;52.627;4.893;30
+#PE;Apurímac Department
+Uripa;-13.533;-73.677;0
+Uranmarca;-13.672;-73.670;0
+#PE;Arequipa
+Urasqui;-16.032;-73.174;2
+#PE;Cuzco Department
+Urubamba;-13.305;-72.116;75
+Urcos;-13.686;-71.623;55
+#PE;Huánuco Department
+Urpish;-9.276;-76.725;6
+#PE;La Libertad
+Urpay;-7.796;-78.079;8
+Urpay;-8.348;-77.392;6
+#PE;Lima region
+Urb. Santo Domingo;-11.877;-77.033;50
+#PG;Gulf Province
+Uritai;-8.206;146.143;21
+#PH;Ilocos
+Urbiztondo;15.823;120.329;127
+#PL;Lower Silesia
+Uraz;51.250;16.851;9
+#PL;Lublin
+Urszulin;51.394;23.195;10
+Urzędów;50.993;22.143;9
+#PL;Subcarpathia
+Urzejowice;50.012;22.462;18
+#PS;West Bank
+‘Ūrīf;32.159;35.222;29
+#PT;Azores
+Urzelina;38.650;-28.133;9
+#PT;Braga
+Urgeses;41.427;-8.298;55
+#PT;Portalegre
+Urra;39.228;-7.399;0
+#PY;Boquerón Department
+Villa Choferes del Chaco Sub-urbano;-22.472;-60.053;0
+#RO;Arges
+Urlueni;44.484;24.778;8
+Urlucea;44.867;25.032;8
+Valea Ursului;44.889;24.771;8
+Urechești;45.259;24.616;5
+#RO;Bacău County
+Urecheşti;46.133;27.083;40
+#RO;Bihor County
+Urvind;47.067;22.284;9
+Urviș de Beiuș;46.693;22.159;9
+#RO;Bistrița-Năsăud County
+Uriu;47.200;24.050;36
+Urmeniş;46.767;24.367;23
+#RO;Brăila County
+Urleasca;45.137;27.647;15
+#RO;Cluj County
+Urca;46.549;23.962;12
+Urișor;47.169;23.878;9
+#RO;Dolj
+Urzicuţa;44.017;23.550;31
+Urzica Mare;44.016;23.597;6
+Urdinița;44.389;23.427;5
+#RO;Dâmbovița County
+Urziceanca;44.631;25.842;11
+Urseiu;45.128;25.563;9
+#RO;Galați County
+Urlești;45.894;27.792;5
+#RO;Gorj County
+Urdari;44.800;23.300;32
+Urechești;44.961;23.274;9
+Ursoaia;44.813;23.210;8
+#RO;Hunedoara County
+Uricani;45.337;23.152;99
+#RO;Iași County
+Uricani;47.154;27.488;7
+Urșița;47.018;27.408;5
+#RO;Mehedinți County
+Valea Ursului;44.590;23.055;9
+#RO;Mureș County
+Urisiu de Sus;46.706;24.911;6
+#RO;Neamț County
+Urecheni;47.167;26.517;40
+Valea Ursului;46.817;27.083;39
+#RO;Olt
+Urzica;43.857;24.290;15
+Ursa;43.788;24.638;11
+Ursoaia;44.435;24.695;10
+#RO;Prahova
+Urlaţi;44.983;26.233;118
+Urleta;45.087;25.794;26
+#RO;Satu Mare County
+Urziceni;47.733;22.400;15
+#RO;Teleorman County
+Urluiu;43.955;25.054;8
+#RO;Timiș County
+Urseni;45.693;21.310;11
+#RO;Vrancea
+Urecheşti;45.600;27.067;59
+#RO;Vâlcea County
+Urși;44.994;24.089;11
+#RU;Amur Oblast
+Urusha;54.051;122.885;43
+#RU;Arkhangelskaya
+Urdoma;61.753;48.544;45
+#RU;Bashkortostan Republic
+Urman;54.883;56.874;25
+#RU;Belgorod Oblast
+Urazovo;50.084;38.039;70
+#RU;Chuvash Republic
+Urmary;55.679;47.944;63
+#RU;Dagestan
+Urkarakh;42.163;47.630;55
+Urma;42.539;47.286;35
+#RU;Irkutsk Oblast
+Urik;52.461;104.240;13
+#RU;Kabardino-Balkariya Republic
+Urvan’;43.489;43.764;55
+Urukh;43.293;44.026;44
+Staryy Urukh;43.340;44.019;38
+#RU;Khabarovsk
+Novyy Urgal;51.071;132.602;71
+#RU;Kirov Oblast
+Urzhum;57.114;49.999;113
+#RU;Krasnoyarsk Krai
+Ural;55.905;94.754;21
+#RU;Kuzbass
+Ursk;54.454;85.400;17
+#RU;Nizhny Novgorod Oblast
+Uren’;57.461;45.786;123
+Urazovka;55.401;45.616;19
+#RU;Perm Krai
+Ural’skiy;57.935;55.551;66
+#RU;St. Petersburg
+Uritsk;59.839;30.175;550
+#RU;Stavropol Kray
+Urozhaynoye;44.788;44.923;42
+#RU;Sverdlovsk Oblast
+Uralets;57.661;59.650;16
+Ural’skiy;56.676;61.082;0
+#RU;Tatarstan Republic
+Urussu;54.597;53.456;113
+#RU;Vladimir Oblast
+Urshel’skiy;55.678;40.217;47
+#RU;Voronezh Oblast
+Uryv-Pokrovka;51.116;39.164;51
+#RU;Yamalo-Nenets
+Urengoy;65.966;78.369;94
+#RU;Zabaykalskiy (Transbaikal) Kray
+Urtuyskiy;50.727;115.967;6
+#SE;Kronoberg
+Urshult;56.533;14.783;9
+#SE;Västerbotten
+Ursviken;64.713;21.166;39
+#SI;Urban Municipality of Novo Mesto
+Uršna Sela;45.719;15.126;6
+#TR;Ankara
+Uruş;40.249;32.138;3
+#TR;Antalya
+Urundu;36.959;31.104;8
+#TR;Ağrı
+Ürküt;39.107;42.948;6
+#UA;Crimea
+Urozhaynoye;45.045;34.135;34
+Urozhaynoye;45.336;35.069;11
+#UA;Donetsk
+Urzuf;46.915;37.104;29
+Urozhaine;47.751;36.819;10
+#UA;Luhansk
+Uralo-Kavkaz;48.321;39.801;25
+#UA;Sumy
+Uralove;52.186;33.553;6
+#US;Illinois
+Ursa;40.075;-91.367;6
+#US;Iowa
+Urbana;42.224;-91.874;15
+#US;Louisiana
+Urania;31.864;-92.296;13
+#US;Maryland
+Urbana;39.326;-77.351;92
+#US;Ohio
+Urbana;40.108;-83.752;115
+Urbancrest;39.898;-83.087;10
+#UZ;Tashkent Region
+Ŭrtaowul;41.187;69.145;140
+#VE;Anzoátegui
+Urica;9.714;-64.008;45
+#VE;Falcón
+Urumaco;11.200;-70.255;0
+#VE;Monagas
+Uracoa;8.994;-62.352;0
+#YE;Sanaa Governorate
+Al ‘Urrah;15.247;43.888;0
+
+urbs rosariensis;Rosario;AR
+urongon;Wollongong;AU
+uru uru;Oruro;BO
+ururu;Oruro;BO
+urbs paulistana;São Paulo;BR
+urbs carlopolitana;São Carlos;BR
+urbs sanctorum;Santos;BR
+urbs fluminensis;Rio de Janeiro;BR
+urbs pulchri horizontis;Belo Horizonte;BR
+urbs reginae;Regina;CA
+urumchi;Ürümqi;CN
+urumchy;Ürümqi;CN
+urumci;Ürümqi;CN
+urumczi;Ürümqi;CN
+urumi city;Ürümqi;CN
+urumptsi;Ürümqi;CN
+urumtschi;Ürümqi;CN
+urumtsi;Ürümqi;CN
+urumutsi;Ürümqi;CN
+urunchi;Ürümqi;CN
+urumaci;Ürümqi;CN
+urumaki;Ürümqi;CN
+urumucci;Ürümqi;CN
+urumuchi;Ürümqi;CN
+urumcsi;Ürümqi;CN
+urbs sancti iosephi in costarica;San José;CR
+urbo de la deka de ramadaanon;Al ‘Āshir min Ramaḑān;EG
+urgada;Hurghada;EG
+urselim;Jerusalem;IL
+urshalim;Jerusalem;IL
+urusalim;Jerusalem;IL
+uruhasunagaru;Ulhasnagar;IN
+urmia;Orūmīyeh;IR
+urmija;Orūmīyeh;IR
+urmiya;Orūmīyeh;IR
+urmiye;Orūmīyeh;IR
+urumija;Orūmīyeh;IR
+urumiyeh;Orūmīyeh;IR
+urbs;Rome;IT
+urusan;Ulsan;KR
+ural s k;Oral;KZ
+ural sk;Oral;KZ
+uralsk;Oral;KZ
+uranbatoru;Ulan Bator;MN
+urga;Ulan Bator;MN
+uruga;Ulan Bator;MN
+urbs taclobana;Tacloban;PH
+urbs sancti ferdinandi;San Fernando;PH
+urbs calamba;Calamba;PH
+urselime rocvetisi;East Jerusalem;PS
+urselime rocvet si;East Jerusalem;PS
+urajimiru;Vladimir;RU
+urajikafukasu;Vladikavkaz;RU
+uriyanofusuku;Ulyanovsk;RU
+urajiosutoku;Vladivostok;RU
+urbs libera;Freetown;SL
+urbs sancti salvatoris;San Salvador;SV
+ura tyube;Istaravshan;TJ
+uroteppa;Istaravshan;TJ
+urartu;Van;TR
+urfa;Şanlıurfa;TR
+urfeh;Şanlıurfa;TR
+urha;Şanlıurfa;TR
+urbs sancti ludovici;St. Louis;US
+urbs sancti pauli de minnesota;Saint Paul;US
+urbs montis videi;Montevideo;UY

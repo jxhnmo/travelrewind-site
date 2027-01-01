@@ -1,0 +1,46 @@
+#MM;Yangon
+Nwe Khway;17.023;96.146;142
+#NG;Imo State
+Nwaorieubi;5.582;7.017;0
+#UG;Northern Region
+Nwoya;2.634;32.001;0
+
+nwileunbeleukeu;Nuremberg;DE
+nwrnbrg;Nuremberg;DE
+nwrnbyrgh;Nuremberg;DE
+nwtnghham;Nottingham;GB
+nwrthambtwn;Northampton;GB
+nwrthhambtwn;Northampton;GB
+nwy mmbyy;Navi Mumbai;IN
+nwyda alkbry;Greater Noida;IN
+nwyda bzrg;Greater Noida;IN
+nwyda;Noida;IN
+nwr sltan;Astana;KZ
+nwrsltan;Astana;KZ
+nwrswltan;Astana;KZ
+nwaqcut;Nouakchott;MR
+nwakshwt;Nouakchott;MR
+nwyww lardw;Nuevo Laredo;MX
+nwyww larydw;Nuevo Laredo;MX
+nwgals swnwra;Nogales;MX
+nwgalys swnwra;Nogales;MX
+nwfy sad;Novi Sad;RS
+nwwy sad;Novi Sad;RS
+nwbgwrwd;Velikiy Novgorod;RU
+nwbwsybyrsq;Novosibirsk;RU
+nwfwsybyrsk;Novosibirsk;RU
+nwwsybrsk;Novosibirsk;RU
+nwwsybyrsk;Novosibirsk;RU
+nwwwsbrsk;Novosibirsk;RU
+nwbwqwznzq;Novokuznetsk;RU
+nwfwkwzntsk;Novokuznetsk;RU
+nwwkwzntsk;Novokuznetsk;RU
+nwrfwk wyrjynya;Norfolk;US
+nwrfwlk;Norfolk;US
+nwrpwq;Norfolk;US
+nwrk;Newark;US
+nwrth las fyghas;North Las Vegas;US
+nwkath;Nukus;UZ
+nwks;Nukus;UZ
+nwkys;Nukus;UZ
+nwqws;Nukus;UZ

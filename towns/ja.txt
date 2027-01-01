@@ -1,0 +1,2075 @@
+#AE;Ras Al Khaimah
+Al Jazīrah al Ḩamrā’;25.709;55.808;102
+#AF;Badghis
+Jawand;35.064;64.149;0
+#AF;Maidan Wardak Province
+Jalrēz;34.471;68.654;0
+#AF;Paktika
+Jānī Khēl;32.763;68.397;0
+#AF;Parwan
+Dahan-e Jarf;34.929;68.463;0
+#AG;Saint John Parish
+Jacks Hill;17.109;-61.863;12
+#AL;Vlorë County
+Janjar;39.703;20.260;6
+#AM;Armavir
+Janfida;40.044;44.028;34
+#AM;Shirak
+Jajur;40.852;43.953;6
+#AO;
+Jamba Cueio;-15.425;17.976;0
+#AO;Cuando Province
+Jamba;-17.500;22.667;120
+#AO;Huíla
+Jau;-15.223;13.515;0
+Jamba Mineira;-14.687;16.034;0
+#AR;Cordoba
+James Craik;-32.161;-63.468;46
+#AR;La Pampa
+Jacinto Aráuz;-38.085;-63.430;28
+#AR;Misiones
+San Javier;-27.874;-55.135;129
+#AR;Rio Negro
+Ingeniero Jacobacci;-41.329;-69.550;81
+#AR;San Juan
+San José de Jáchal;-30.242;-68.747;138
+#AT;Burgenland
+Jabing;47.239;16.277;7
+Deutsch Jahrndorf;48.011;17.106;6
+#AT;Carinthia
+Sankt Jakob;46.833;14.833;9
+Jakling;46.761;14.846;7
+Sankt Jakob;46.548;14.057;7
+#AT;Lower Austria
+Jaidhof;48.533;15.483;4
+Maria Laach am Jauerling;48.304;15.345;3
+Japons;48.792;15.568;2
+#AT;Salzburg
+Jadorf;47.638;13.148;6
+Sankt Jakob am Thurn;47.733;13.100;5
+#AT;Styria
+Jakomini;47.054;15.450;329
+Sankt Jakob-Breitenau;47.392;15.430;10
+Jaritzberg;47.078;15.262;6
+Jagerberg;46.854;15.738;3
+Sankt Jakob im Walde;47.467;15.783;0
+#AT;Tyrol
+Sankt Jakob in Haus;47.500;12.550;8
+Sankt Jakob;47.141;10.292;6
+Sankt Jakob in Defereggen;46.920;12.331;0
+#AT;Upper Austria
+Jainzen;47.717;13.617;7
+#AU;Australian Capital Territory
+Jacka;-35.157;149.129;7
+#AU;New South Wales
+Jannali;-34.016;151.061;61
+Jamisontown;-33.768;150.677;55
+Jamberoo;-34.647;150.775;16
+#AU;Northern Territory
+Jabiru;-12.670;132.836;15
+#AU;Queensland
+Jamboree Heights;-27.556;152.934;30
+Jacobs Well;-27.780;153.362;18
+Jandowae;-26.784;151.112;10
+#AU;South Australia
+Jamestown;-33.205;138.605;16
+#AU;Victoria
+Jan Juc;-38.345;144.295;36
+Jacana;-37.688;144.911;22
+Jackass Flat;-36.716;144.286;11
+#AU;Western Australia
+St James;-32.000;115.910;48
+Jane Brook;-31.864;116.050;34
+Jandakot;-32.102;115.871;26
+Jarrahdale;-32.336;116.060;12
+#AZ;Jabrayil
+Jabrayil;39.399;47.028;96
+#AZ;Nakhchivan
+Jahri;39.348;45.416;107
+#BA;Federation of B&H
+Jajce;44.342;17.271;98
+Jablanica;43.660;17.762;62
+#BA;Srpska
+Janja;44.666;19.247;55
+#BD;Dhaka Division
+Jaleshwar;23.850;90.267;141
+Jāmsing;23.865;90.260;99
+#BD;Khulna Division
+Jalkar;23.214;89.269;9
+#BD;Rangpur Division
+Jālgaon;25.791;88.467;21
+#BD;Sylhet Division
+Jahedpur;24.833;91.650;30
+#BE;Flanders
+Jabbeke;51.182;3.089;135
+#BE;Wallonia
+Jalhay;50.559;5.968;77
+Jauche;50.681;4.956;18
+Jamioulx;50.353;4.413;15
+Jamoigne;49.693;5.409;15
+Jandrain-Jandrenouille;50.672;4.978;12
+Jandrain;50.674;4.980;12
+#BN;Brunei-Muara District
+Kampung Tanah Jambu;4.992;114.998;117
+#BR;Alagoas
+Japaratinga;-9.088;-35.258;94
+Paulo Jacinto;-9.366;-36.370;67
+Jacuípe;-8.842;-35.460;54
+Jacaré dos Homens;-9.636;-37.205;52
+Jaramataia;-9.659;-37.002;51
+#BR;Amapá
+Vitória do Jari;-0.807;-52.453;113
+Vitória do Jari;-0.926;-52.424;0
+#BR;Amazonas
+Japurá;-1.826;-66.599;94
+#BR;Bahia
+Jacaraci;-14.850;-42.433;148
+Presidente Jânio Quadros;-14.689;-41.678;122
+São José do Jacuípe;-11.504;-40.022;102
+Jandaíra;-11.564;-37.784;93
+Jaborandi;-13.620;-44.470;93
+São José do Jacuípe;-11.423;-39.885;0
+#BR;Ceará
+Jaguaribara;-5.460;-38.463;115
+Jati;-7.689;-39.006;79
+Jardim;-3.464;-39.057;72
+São João do Jaguaribe;-5.271;-38.274;59
+#BR;Goiás
+Bom Jardim de Goiás;-16.210;-52.172;78
+Jandaia;-17.049;-50.146;63
+Professor Jamil;-17.249;-49.242;36
+Jaupaci;-16.178;-50.953;29
+#BR;Maranhão
+Bom Jardim;-7.017;-46.483;123
+Jatobá;-5.817;-44.223;75
+#BR;Mato Grosso
+Jauru;-15.342;-58.866;81
+Jangada;-15.236;-56.489;74
+#BR;Mato Grosso do Sul
+Japorã;-23.891;-54.404;81
+Jaraguari;-20.142;-54.399;71
+Jateí;-22.482;-54.303;36
+#BR;Minas Gerais
+Jacinto;-16.144;-40.293;110
+Santo Antônio do Jacinto;-16.534;-40.176;103
+Japonvar;-15.995;-44.270;81
+Jacuí;-21.017;-46.741;75
+Bom Jardim de Minas;-21.947;-44.191;68
+São José do Jacuri;-18.275;-42.670;62
+Santa Rita de Jacutinga;-22.149;-44.095;48
+Japaraíba;-20.141;-45.503;45
+Jampruca;-18.463;-41.804;43
+Santana do Jacaré;-20.898;-45.131;42
+Jaguaraçu;-19.649;-42.750;31
+#BR;Paraná
+Jaguapitã;-23.113;-51.532;137
+Jataizinho;-23.254;-50.980;120
+Jardim Alegre;-24.179;-51.692;112
+Japurá;-23.470;-52.553;91
+Janiópolis;-24.143;-52.778;59
+Jaboti;-23.743;-50.076;54
+Japira;-23.813;-50.139;50
+Barra do Jacaré;-23.115;-50.181;28
+Jardim Olinda;-22.550;-52.036;13
+#BR;Paraíba
+Jacaraú;-6.612;-35.293;144
+Algodão de Jandaíra;-6.904;-36.008;30
+#BR;Pernambuco
+Jatobá;-9.183;-38.269;145
+Jaqueira;-8.727;-35.793;102
+#BR;Piauí
+Jatobá do Piauí;-4.771;-41.818;45
+Jardim do Mulato;-6.099;-42.630;42
+Jacobina do Piauí;-7.936;-41.211;0
+#BR;Rio Grande do Norte
+Jardim de Piranhas;-6.379;-37.352;140
+Jardim do Seridó;-6.584;-36.774;117
+Jaçanã;-6.426;-36.205;78
+Jandaíra;-5.356;-36.128;66
+Japi;-6.465;-35.947;51
+Janduís;-6.016;-37.409;47
+Jardim de Angicos;-5.654;-35.969;24
+#BR;Rio Grande do Sul
+Jaguari;-29.497;-54.690;106
+Salto do Jacuí;-29.088;-53.212;102
+Jaboticaba;-27.631;-53.277;38
+Jaquirana;-28.885;-50.358;37
+Jari;-29.291;-54.224;33
+Jacutinga;-27.729;-52.535;33
+Jacuizinho;-29.032;-53.063;20
+#BR;Santa Catarina
+Jacinto Machado;-28.997;-49.764;106
+Jaborá;-27.176;-51.734;43
+Bom Jardim da Serra;-28.337;-49.625;40
+Jardinópolis;-26.722;-52.860;18
+#BR;Sergipe
+Japoatã;-10.347;-36.801;134
+#BR;São Paulo
+Jardim Angela;-23.716;-46.769;3114
+Jardim Sao Luis;-23.681;-46.739;2594
+Jabaquara;-23.651;-46.646;2150
+Jaraguá;-23.441;-46.738;2116
+Vila Jacui;-23.503;-46.462;1342
+Jardim Helena;-23.484;-46.413;1294
+Jaçanã;-23.460;-46.575;946
+Jardim Paulista;-23.567;-46.664;837
+Jaguare;-23.544;-46.749;554
+Jaguara;-23.511;-46.747;247
+Jaci;-20.882;-49.570;76
+Jambeiro;-23.254;-45.688;64
+Jaborandi;-20.688;-48.413;62
+Santo Antônio do Jardim;-22.115;-46.684;61
+#BR;Tocantins
+Jaú do Tocantins;-12.655;-48.593;34
+Novo Jardim;-11.820;-46.626;23
+#BT;Bumthang District
+Jakar;27.549;90.752;62
+#BZ;Toledo District
+Jalacte;16.158;-89.147;8
+#CA;Alberta
+Jasper;52.879;-118.080;39
+Jackson Heights;53.483;-113.408;39
+Jasper Park Lodge;52.886;-118.056;39
+Jamieson Place;53.490;-113.648;39
+West Jasper Place;53.536;-113.583;30
+Jasper Park;53.524;-113.584;18
+#CA;British Columbia
+James Bay;48.417;-123.383;131
+Fort St. James;54.456;-124.263;14
+Jaffray;49.383;-115.302;6
+#CA;Manitoba
+St. James-Assiniboia East;49.890;-97.227;278
+Jameswood;49.887;-97.247;13
+#CA;Newfoundland and Labrador
+St. Jacques-Coomb's Cove;47.467;-55.515;5
+#CA;Ontario
+Mount Olive-Silverstone-Jamestown;43.747;-79.587;330
+Glenfield-Jane Heights;43.746;-79.513;305
+St. Jacobs;43.532;-80.557;20
+Jarvis;42.886;-80.112;10
+#CA;Quebec
+Sainte Catherine de la Jacques Cartier;46.852;-71.621;50
+Saint-Jacques-le-Mineur;45.283;-73.416;17
+Saint-Janvier-de-Joly;46.484;-71.666;11
+Saint-Jacques-de-Leeds;46.282;-71.344;7
+Saint-Jacques;45.949;-73.570;0
+#CH;Fribourg
+Jaun;46.611;7.276;6
+#CI;Lagunes District
+Jacqueville;5.205;-4.415;144
+Grand-Jacques;5.197;-4.468;37
+#CM;North-West
+Jakiri;6.100;10.650;53
+#CN;Tibet
+Jangdam;29.338;89.246;0
+Jamda;31.483;94.386;0
+Jaggong;30.695;93.953;0
+Jangra;28.903;89.573;0
+#CN;Xinjiang
+Jagistay;43.578;81.224;0
+#CO;Antioquia
+Jardín;5.599;-75.820;77
+#CO;Bolívar
+San Jacinto del Cauca;8.250;-74.721;0
+#CO;Cauca Department
+Jambaló;2.778;-76.324;20
+#CO;La Guajira Department
+La Jagua del Pilar;10.510;-73.072;9
+#CR;Puntarenas Province
+Jacó;9.615;-84.630;41
+#CU;Mayabeque
+Jamaica;22.976;-82.169;150
+#CV;Paul
+Janela;17.120;-24.986;12
+#CZ;Carlsbad Region
+Jáchymov;50.358;12.935;22
+#CZ;Central Bohemia
+Uhlířské Janovice;49.880;15.065;31
+Jankov;49.653;14.731;9
+Vrchotovy Janovice;49.667;14.578;9
+Červené Janovice;49.835;15.253;7
+Nový Jáchymov;49.981;13.943;5
+#CZ;Hradec Králové Region
+Jaroměř;50.356;15.921;125
+Javornice;50.171;16.349;9
+Jasenná;50.318;15.991;7
+Janské Lázně;50.631;15.782;7
+#CZ;Liberec Region
+Jablonné v Podještědí;50.765;14.761;37
+Rychnov u Jablonce nad Nisou;50.683;15.151;29
+Jablonec nad Jizerou;50.703;15.430;20
+Janov nad Nisou;50.772;15.169;15
+#CZ;Moravian-Silesian Region
+Jablunkov;49.577;18.765;52
+Mosty u Jablunkova;49.527;18.754;37
+Janovice;49.621;18.406;21
+Jakartovice;49.915;17.684;11
+Jakubčovice nad Odrou;49.695;17.788;7
+#CZ;Olomouc Region
+Javorník;50.391;17.003;25
+#CZ;Pardubice Region
+Jablonné nad Orlicí;50.030;16.601;31
+Jaroměřice;49.626;16.752;12
+Janov;49.841;16.385;10
+Jamné nad Orlicí;50.040;16.633;7
+#CZ;Plzeň Region
+Janovice nad Úhlavou;49.345;13.218;25
+#CZ;South Bohemian Region
+Jarošov nad Nežárkou;49.190;15.067;11
+#CZ;South Moravian
+Jaroslavice;48.757;16.234;13
+Javorník;48.862;17.533;7
+#CZ;Vysocina
+Jaroměřice nad Rokytnou;49.094;15.893;41
+Jakubov u Moravských Budějovic;49.081;15.761;7
+Jámy;49.530;16.006;5
+#CZ;Zlín
+Jablůnka;49.384;17.950;20
+Jalubí;49.116;17.428;17
+Jasenná;49.253;17.894;9
+Jarcová;49.445;17.966;7
+Janová;49.312;18.020;7
+#DE;Baden-Wurttemberg
+Kirchberg an der Jagst;49.201;9.982;45
+Jagstfeld;49.236;9.195;41
+Jagstzell;49.031;10.098;25
+Jagsthausen;49.311;9.468;15
+#DE;Bavaria
+Jandelsbrunn;48.733;13.700;34
+Jachenau;47.606;11.434;9
+#DE;Brandenburg
+Jänschwalde;51.861;14.498;20
+Jacobsdorf;52.333;14.350;20
+Jägervorstadt;52.407;13.047;19
+Jahnberge;52.722;12.711;8
+Jamlitz;51.991;14.361;6
+#DE;Lower Saxony
+Jade;53.332;8.200;60
+Jameln;53.042;11.075;11
+#DE;Mecklenburg-Vorpommern
+Jarmen;53.924;13.340;32
+Jatznick;53.580;13.940;21
+Jabel;53.538;12.545;6
+Jakobsdorf;54.233;12.932;5
+#DE;Rheinland-Pfalz
+Jakobsweiler;49.617;7.950;2
+#DE;Saxony
+Jahnsdorf;50.745;12.854;61
+Jahnatal;51.200;13.163;48
+#DE;Saxony-Anhalt
+Jävenitz;52.524;11.499;12
+Jahrstedt;52.560;10.977;8
+Jarchau;52.655;11.896;6
+#DE;Schleswig-Holstein
+Jarplund-Weding;54.737;9.418;44
+Jagel;54.457;9.538;10
+Janneby;54.633;9.300;4
+Jardelund;54.833;9.200;4
+Jahrsdorf;54.065;9.632;2
+#DK;Capital Region
+Jægerspris;55.852;11.986;41
+#DK;South Denmark
+Janderup;55.625;8.373;8
+#DO;Baoruco Province
+Villa Jaragua;18.491;-71.484;92
+#DO;Barahona Province
+Jaquimeyes;18.312;-71.161;30
+#DO;Espaillat Province
+Jamao al Norte;19.636;-70.447;22
+#DO;Valverde Province
+Jaibón;19.612;-71.148;49
+#EC;Los Ríos
+San Jacinto de Buena Fé;-0.894;-79.490;0
+#EC;Manabí
+Jama;-0.202;-80.264;0
+#EC;Santo Domingo de los Tsáchilas
+San Jacinto de Bua;-0.148;-79.394;0
+#EC;Sucumbíos
+Jambelí;0.085;-77.076;0
+#EE;Harjumaa
+Järveküla;59.380;24.808;29
+#EE;Ida-Virumaa
+Järve;59.406;27.311;7
+#EE;Järvamaa
+Järva-Jaani;59.039;25.886;11
+#EE;Pärnumaa
+Pärnu-Jaagupi;58.611;24.507;13
+#EE;Raplamaa
+Järvakandi;58.779;24.826;15
+#EE;Viljandimaa
+Suure-Jaani;58.536;25.471;12
+#EG;
+Al Qāhirah al Jadīdah;30.042;31.444;3131
+Jam‘īyat Iskān aḑ Ḑubbāţ bi Akādīmīyat ash Shurţah;30.056;31.423;12
+#ES;Andalusia
+Valdepeñas de Jaén;37.589;-3.814;43
+La Guardia de Jaén;37.743;-3.693;41
+Jamilena;37.747;-3.914;34
+Martín de la Jara;37.109;-4.963;28
+Jabalquinto;38.019;-3.725;24
+Jabugo;37.916;-6.730;22
+Nueva Jarilla;36.758;-6.031;15
+Jayena;36.949;-3.823;12
+#ES;Aragon
+Jaca;42.569;-0.550;134
+Morata de Jalón;41.473;-1.476;14
+Jarque;41.556;-1.676;6
+Plasencia de Jalón;41.682;-1.230;4
+Urrea de Jalón;41.667;-1.234;3
+Salillas de Jalón;41.568;-1.323;3
+Jaulín;41.452;-0.993;3
+Jaraba;41.191;-1.884;3
+Puente la Reina de Jaca;42.559;-0.788;3
+Lucena de Jalón;41.553;-1.313;3
+Castiello de Jaca;42.630;-0.550;2
+Hinojosa de Jarque;40.690;-0.785;2
+Jasa;42.695;-0.666;1
+Mezquita de Jarque;40.721;-0.867;1
+Jarque de la Val;40.703;-0.801;1
+Jabaloyas;40.240;-1.409;1
+Hoz de Jaca;42.690;-0.306;1
+Jatiel;41.220;-0.382;1
+#ES;Castille and León
+Arcos de Jalón;41.216;-2.275;19
+Santa Elena de Jamuz;42.261;-5.888;13
+Jambrina;41.392;-5.664;2
+Jaramillo de la Fuente;42.115;-3.312;1
+Jaramillo Quemado;42.086;-3.359;0
+#ES;Castille-La Mancha
+Villanueva de la Jara;39.433;-1.933;22
+Belvis de la Jara;39.758;-4.949;18
+Jadraque;40.925;-2.925;14
+Sevilleja de la Jara;39.575;-4.964;10
+Mohedas de la Jara;39.604;-5.142;6
+Torrecilla de la Jara;39.704;-4.772;3
+Pinilla de Jadraque;41.020;-2.943;1
+Pálmaces de Jadraque;41.056;-2.911;1
+Villares de Jadraque;41.102;-3.026;1
+Zarzuela de Jadraque;41.068;-3.044;0
+Viana de Jadraque;41.026;-2.770;0
+Rebollosa de Jadraque;41.090;-2.842;0
+Torremocha de Jadraque;41.019;-2.899;0
+#ES;Catalonia
+Sant Jaume de Llierca;42.217;2.617;7
+Jafre;42.073;3.011;4
+Sant Jaume dels Domenys;41.300;1.567;0
+#ES;Extremadura
+Jaraíz de la Vera;40.060;-5.754;67
+Jarandilla de la Vera;40.129;-5.661;31
+Jaraicejo;39.666;-5.813;6
+Jarilla;40.172;-6.003;0
+#ES;La Rioja
+Jalón de Cameros;42.218;-2.490;0
+#ES;Madrid
+Ciudad Jardín;40.448;-3.673;185
+Paracuellos de Jarama;40.504;-3.528;143
+Valdetorres de Jarama;40.694;-3.512;50
+Talamanca de Jarama;40.743;-3.509;20
+Torremocha de Jarama;40.841;-3.497;5
+Robledillo de la Jara;40.951;-3.522;1
+#ES;Murcia
+San Ginés de la Jara;37.641;-0.823;51
+Javalí Nuevo;37.986;-1.217;32
+Javalí Viejo;37.988;-1.204;15
+#ES;Navarre
+Javier;42.591;-1.209;1
+#ES;Valencia
+Jalón;38.741;-0.011;27
+Jacarilla;38.062;-0.868;17
+Jalance;39.200;-1.067;10
+Jarafuel;39.140;-1.073;9
+#FI;Central Finland
+Jämsänkoski;61.919;25.170;74
+#FI;Kymenlaakso
+Jaala;61.053;26.481;19
+#FI;North Ostrobothnia
+Jääli;65.093;25.685;50
+#FI;Paijat-Hame
+Järvelä;60.867;25.283;0
+#FI;Pirkanmaa
+Järvensivu;61.489;23.802;14
+#FI;Satakunta
+Jämijärvi;61.817;22.700;17
+#FI;South Ostrobothnia
+Jalasjärvi;62.490;22.759;87
+#FI;South Savo
+Jäppilä;62.379;27.434;15
+#FI;Uusimaa
+Jätkäsaari;60.159;24.917;147
+Jakomäki;60.259;25.078;56
+Järvenperä;60.242;24.714;47
+#FR;Auvergne-Rhône-Alpes
+Saint-Priest-en-Jarez;45.474;4.377;59
+Jassans-Riottier;45.981;4.761;58
+Saint-Paul-en-Jarez;45.485;4.571;40
+Jarrie;45.117;5.760;39
+Jacob-Bellecombette;45.558;5.915;39
+Soucieu-en-Jarrest;45.678;4.704;34
+Saint-Romain-de-Jalionas;45.757;5.217;30
+Jardin;45.496;4.908;20
+Montboucher-sur-Jabron;44.550;4.802;15
+Saint-Christo-en-Jarez;45.545;4.488;14
+Jasseron;46.213;5.326;14
+Janneyrias;45.752;5.113;13
+La Tour-en-Jarez;45.483;4.391;12
+Jaujac;44.637;4.256;11
+Saint-Romain-en-Jarez;45.559;4.536;9
+Jarcieu;45.334;4.944;9
+Jayat;46.370;5.120;8
+Jaligny-sur-Besbre;46.383;3.583;7
+Ville-sur-Jarnioux;45.962;4.608;7
+Jaillans;45.029;5.174;6
+Jarnioux;45.965;4.627;6
+#FR;Brittany
+Saint-Jacques-de-la-Lande;48.065;-1.721;85
+Janzé;47.960;-1.499;59
+Javené;48.320;-1.216;17
+Saint-Jacut-les-Pins;47.685;-2.215;17
+La Chapelle-Janson;48.348;-1.102;13
+Pommerit-Jaudy;48.732;-3.244;12
+Saint-Jacut-de-la-Mer;48.597;-2.191;9
+Saint-Jacut-du-Mené;48.281;-2.484;7
+#FR;Centre-Val de Loire
+Jargeau;47.863;2.126;42
+Janville;48.203;1.880;18
+Jallans;48.074;1.369;8
+Saint-Aignan-le-Jaillard;47.743;2.437;6
+Jars;47.396;2.682;5
+#FR;Grand Est
+Jarville-la-Malgrange;48.667;6.203;102
+Jarny;49.159;5.876;87
+Conflans-en-Jarnisy;49.167;5.855;26
+Einville-au-Jard;48.656;6.484;12
+Jâlons;49.010;4.187;6
+#FR;Hauts-de-France
+Fitz-James;49.391;2.431;25
+Jaux;49.391;2.778;23
+Saint-Jans-Cappel;50.764;2.722;15
+Jaulzy;49.396;3.064;10
+Janville;49.455;2.861;6
+Jaulgonne;49.089;3.535;6
+#FR;New Aquitaine
+Martignas-sur-Jalle;44.845;-0.783;68
+Jaunay-Clan;46.685;0.372;61
+Jarnac;45.682;-0.173;45
+La Jarrie;46.129;-1.010;29
+La Jarne;46.128;-1.072;22
+Jardres;46.569;0.565;10
+Jatxou;43.389;-1.431;9
+Javerlhac;45.569;0.560;9
+Jazeneuil;46.465;0.068;8
+Jarnac-Champagne;45.559;-0.400;8
+Javrezac;45.701;-0.358;7
+Saint-Jammes;43.358;-0.250;6
+Jauldes;45.786;0.258;6
+Javerdat;45.955;0.985;5
+Jarnages;46.182;2.084;5
+#FR;Normandy
+Saint-James;48.522;-1.326;30
+Saint-Jacques-sur-Darnétal;49.440;1.204;25
+#FR;Occitanie
+Jacou;43.661;3.912;51
+Saint-Paul-de-Jarrat;42.914;1.660;13
+#FR;Pays de la Loire
+Jallais;47.197;-0.867;31
+Saint-Mars-la-Jaille;47.525;-1.185;24
+Jard-sur-Mer;46.416;-1.577;24
+Sainte-Jamme-sur-Sarthe;48.142;0.167;17
+Jarzé;47.555;-0.233;15
+Javron-les-Chapelles;48.418;-0.337;15
+Jans;47.621;-1.614;11
+Saint-Vincent-sur-Jard;46.415;-1.549;9
+La Jaudonnière;46.643;-0.963;6
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Marc-Jaumegarde;43.547;5.523;11
+Jausiers;44.417;6.729;10
+#FR;Île-de-France
+Varennes-Jarcy;48.679;2.562;20
+Janville-sur-Juine;48.514;2.271;20
+Jambville;49.046;1.853;7
+Ville-Saint-Jacques;48.343;2.899;7
+Jablines;48.918;2.763;6
+Janvry;48.648;2.153;6
+Montereau-sur-le-Jard;48.591;2.668;6
+#GB;England
+St James's;51.507;-0.140;104
+Jacobstow;50.733;-4.550;0
+#GB;Wales
+Jameston;51.656;-4.813;6
+#GE;Shida Kartli
+Java;42.390;43.924;4
+#GF;Guyane
+Javouhey;5.607;-53.819;10
+#GM;Central River
+Janjanbureh;13.540;-14.764;45
+Jarreng;13.617;-15.183;27
+Jakhaly;13.550;-14.967;18
+Jakaba;13.650;-14.883;8
+#GM;Lower River
+Jali;13.350;-15.967;10
+Janneh Kunda;13.380;-16.138;8
+Jassong;13.400;-15.317;7
+#GM;Upper River
+Jababa;13.367;-14.367;5
+#GM;Western
+Jamisa;13.417;-16.717;100
+Jambanjali;13.280;-16.729;63
+Jarrol;13.244;-15.845;8
+#GT;Chiquimula
+San Jacinto;14.677;-89.503;15
+#GW;
+Jabicunda;12.317;-14.550;124
+#HK;Eastern District
+New Jade Garden;22.264;114.237;44
+#HK;Sha Tin
+Jat Min Chuen;22.376;114.191;94
+#HK;Wan Chai
+Jardine's Lookout;22.269;114.193;145
+#HN;Comayagua Department
+Jamalteca;14.696;-87.579;11
+Jardines;14.700;-87.983;10
+#HN;El Paraíso Department
+Jacaleapa;14.017;-86.667;26
+#HN;Santa Bárbara Department
+Nueva Jalapa;14.917;-88.333;11
+#HR;Brod-Posavina
+Jaruge;45.116;18.420;5
+#HR;County of Osijek-Baranja
+Jagodnjak;45.699;18.577;10
+#HR;Dubrovnik-Neretva
+Janjina;42.925;17.428;2
+#HR;Istria
+Jadreški;44.869;13.916;5
+#HR;Požega-Slavonia
+Jakšić;45.358;17.764;16
+#HR;Primorje-Gorski Kotar
+Jadranovo;45.231;14.618;11
+#HR;Sisak-Moslavina
+Banova Jaruga;45.441;16.895;6
+Jasenovac;45.272;16.912;5
+#HR;Varaždin
+Jalkovec;46.281;16.320;13
+Jalžabet;46.261;16.475;10
+#HR;Vukovar-Srijem
+Jarmina;45.318;18.729;20
+Stari Jankovci;45.262;18.914;11
+Novi Jankovci;45.240;18.896;7
+#HR;Zadar
+Sveti Filip i Jakov;43.965;15.430;16
+#HR;Zagreb
+Jankomir;45.792;15.900;50
+#HR;Zagreb County
+Jastrebarsko;45.668;15.649;53
+Jakovlje;45.936;15.856;26
+Jablanovec;45.876;15.854;13
+Javorje;45.860;15.764;7
+Jagodno;45.705;16.140;5
+#HT;Sud-Est
+Cayes-Jacmel;18.231;-72.395;16
+#HU;Borsod-Abaúj-Zemplén
+Járdánháza;48.150;20.250;17
+#HU;Bács-Kiskun
+Jánoshalma;46.299;19.326;98
+Jakabszállás;46.760;19.607;26
+Jászszentlászló;46.567;19.761;26
+#HU;Győr-Moson-Sopron
+Jánossomorja;47.786;17.136;63
+#HU;Jász-Nagykun-Szolnok
+Jászapáti;47.517;20.150;98
+Jászárokszállás;47.642;19.980;81
+Jászladány;47.367;20.167;62
+Jászkisér;47.450;20.217;57
+Jászalsószentgyörgy;47.367;20.100;38
+Jászjákóhalma;47.520;19.991;31
+Jánoshida;47.383;20.067;27
+Jászszentandrás;47.583;20.183;26
+Jászdózsa;47.566;20.015;22
+Jászfelsőszentgyörgy;47.507;19.784;19
+#HU;Pest County
+Jászkarajenő;47.050;20.067;25
+#HU;Vas County
+Jánosháza;47.119;17.165;28
+Ják;47.142;16.581;23
+#ID;Aceh
+Jambi Baru;2.779;97.889;0
+Jagongjeget;4.387;96.793;0
+#ID;Bali
+Banjar Jabon;-8.539;115.415;0
+Banjar Jambe Baleran;-8.532;115.125;0
+Banjar Jabejero;-8.599;115.240;0
+Banjar Jagasatru;-8.561;115.139;0
+Jabajero;-8.728;115.175;0
+#ID;Banten
+Jatake;-6.873;106.256;0
+Janaka;-6.317;105.881;0
+Jambubol;-6.546;105.873;0
+Jalupang Dua;-6.542;105.996;0
+Jati;-6.515;106.196;0
+Jalanbaru;-6.261;106.120;0
+Jami;-6.368;105.883;0
+Jatiraya;-6.808;106.018;0
+Jaha;-6.587;106.411;0
+Jasugih Selatan;-6.435;106.001;0
+#ID;Central Java
+Japan;-6.673;110.915;38
+Jatilawang;-7.534;109.120;0
+Japah;-6.942;111.290;0
+Japerejo;-6.750;111.450;0
+Jakenan;-6.762;111.164;0
+Jaken;-6.780;111.243;0
+Jambuandap;-7.567;109.028;0
+Jambuluwuk;-7.314;108.870;0
+Jatiklampok;-7.091;111.396;0
+Jagong;-7.048;111.253;0
+Jadi;-6.777;111.272;0
+Japeledok;-6.744;111.441;0
+Jatisari;-6.633;111.508;0
+Jambeyan;-6.729;111.581;0
+Jatirejo;-6.920;111.471;0
+Jatirego;-6.840;111.520;0
+Jambean;-6.737;111.035;0
+#ID;Central Kalimantan
+Halimaung Jaya (F-3);-3.250;112.544;0
+#ID;East Java
+Japan;-7.499;112.420;92
+Jatiroto;-8.122;113.364;0
+Jatirogo;-6.886;111.659;0
+Jarurejo;-6.900;111.885;0
+Jarangan;-8.108;112.446;0
+Jabungsisir;-7.732;113.469;0
+Jangkar;-7.732;114.209;0
+Jatikerto;-8.137;112.538;0
+Jambangan;-8.162;112.738;0
+Jagirsidosermo;-7.307;112.755;0
+Jabon;-8.165;111.965;0
+Jatirejo;-8.182;111.880;0
+Jatidowo;-8.149;112.049;0
+Jatirejo;-8.127;112.489;0
+Jajar;-8.073;112.296;0
+Jambuwerkrajan;-8.093;112.463;0
+Jambekumbu;-8.101;113.067;0
+Jalinan;-8.254;113.819;0
+Jatimulyo;-8.514;114.257;0
+Jambesari;-8.016;113.384;0
+Jambearum;-8.049;113.924;0
+Jabung;-8.134;112.265;0
+Jatiarum;-8.244;113.222;0
+Jatisari;-8.318;113.635;0
+Jabalan;-8.082;111.967;0
+Jatisari Satu;-7.764;114.102;0
+Krajan Jamprong;-6.960;111.616;0
+Jahulu;-6.811;111.746;0
+Jatisari;-6.825;111.739;0
+Jamong;-6.802;111.855;0
+Jadi;-6.960;111.992;0
+Jadikrajan;-6.929;112.004;0
+Jabung;-6.996;112.230;0
+Jangkungkusumo;-6.987;112.285;0
+Jagran;-6.999;112.354;0
+Jambewangi;-8.131;112.306;0
+Jajar;-8.293;111.629;0
+Jatirejo;-8.125;111.704;0
+Jajarkrajan;-8.154;111.705;0
+Jatiprahu;-8.096;111.691;0
+Jati;-8.096;111.652;0
+Jatirejo;-8.097;111.633;0
+Jabon;-8.035;111.873;0
+Jajar;-8.109;111.819;0
+Jabung Wetan;-7.742;113.487;0
+Jabungcandi Krajan;-7.734;113.481;0
+Jambul;-7.219;113.531;0
+Jambumonyet;-7.036;113.736;0
+Jalgung;-6.997;113.281;0
+Jandir;-6.961;113.994;0
+Jambuir Timur;-7.153;114.330;0
+Jatian;-8.020;113.795;0
+Jati;-8.056;111.959;0
+Jambu;-8.034;111.638;0
+Jarakan;-8.060;111.852;0
+#ID;East Nusa Tenggara
+Jawa;-8.562;120.637;0
+Jawatiwa;-8.707;121.281;0
+Jalasenga;-8.530;121.805;0
+Jawakisa;-8.660;121.224;0
+Jadho;-8.843;121.051;0
+Jawagae;-8.768;121.237;0
+Jarada;-10.522;121.941;0
+#ID;Jakarta
+Pulau Untung Jawa;-5.978;106.707;17
+#ID;Jambi
+Jangkat;-2.507;102.054;0
+#ID;Lampung
+Jabung;-5.463;105.668;0
+#ID;North Maluku
+Jambula;0.758;127.318;0
+Jailolo;1.065;127.468;0
+#ID;Riau
+Lubuk Jambi;-0.652;101.468;0
+Kampung Jawa;2.177;100.817;0
+#ID;Riau Islands
+Harapan Jaya;3.875;108.303;0
+#ID;South Sulawesi
+Jalang;-4.038;120.322;0
+#ID;West Java
+Jatipamor;-7.003;108.329;0
+Jatinagara;-7.173;108.403;0
+Jampang Tengah;-7.057;106.801;0
+Jampang Kulon;-7.258;106.626;0
+Jalatrang;-7.237;108.348;0
+Jajawai;-7.568;108.478;0
+Jager;-7.177;107.945;0
+Jajaway;-7.265;106.758;0
+Jatisari;-7.410;107.016;0
+Jayabakti;-7.453;107.885;0
+Jayaraga Kaler;-7.204;107.900;0
+Jati;-7.196;107.967;0
+Jangkurang Kidul;-7.207;107.909;0
+Jati;-7.116;107.912;0
+Jayapura;-7.352;108.032;0
+Jatiwangi;-7.661;108.228;0
+Januti;-7.471;108.129;0
+Jati;-7.304;108.203;0
+Jamanis;-7.189;108.184;0
+Jantake;-7.247;108.156;0
+Jayasari;-7.538;108.349;0
+Jatiwangi;-7.378;108.258;0
+Jamupu;-7.493;108.252;0
+Jayawangi;-7.459;108.273;0
+Jaga;-7.045;108.269;0
+Jagasari;-7.006;108.368;0
+Jagara;-7.009;108.417;0
+Jagabaya Dua;-7.105;108.395;0
+Pahing Jalatrang;-7.131;108.567;0
+Janglapa;-7.144;108.505;0
+Jatisari;-7.153;108.549;0
+Jatinagara Kulon;-7.172;108.419;0
+Jamban;-7.420;108.695;0
+Jangraga;-7.487;108.671;0
+Jabranti;-7.120;108.678;0
+Jati;-7.188;107.892;0
+#ID;West Nusa Tenggara
+Janapria;-8.695;116.401;0
+#ID;West Papua
+Jagiro;-1.822;133.047;0
+#IL;Central District
+Jaljūlya;32.152;34.955;101
+#IL;Haifa
+Jatt;32.398;35.038;121
+#IL;Northern District
+Beit Jann;32.965;35.377;120
+#IL;Tel Aviv
+Jaffa;32.050;34.752;1000
+#IN;Andhra Pradesh
+Jarjapupeta;18.181;83.440;58
+#IN;Assam
+Jamunāmukh;26.101;92.743;74
+Jalah;26.238;91.720;65
+#IN;Bihar
+Jānpur;25.296;84.879;106
+Balari urf Jagdishpur Deal;25.812;85.808;100
+Jalālgarh;25.957;87.530;76
+#IN;Chandigarh
+Mauli Jagran;30.692;76.826;108
+#IN;Chhattisgarh
+Jaijepur;21.831;82.816;79
+Jarhi;23.359;83.045;72
+#IN;Delhi
+Jāfarābād;28.679;77.271;546
+Jāfarpur Kalān;28.590;76.920;66
+#IN;Gujarat
+Jarod;22.439;73.335;72
+Bhāgal Jagāna;24.126;72.386;62
+Jawaharnagar;22.358;73.134;34
+#IN;Haryana
+Jāndli;30.357;76.796;144
+Jākhal;29.796;75.824;74
+#IN;Himachal Pradesh
+Jawāla Mukhi;31.875;76.320;54
+Jākhri;31.490;77.697;47
+#IN;Jammu and Kashmir
+Jauriān;32.833;74.576;40
+#IN;Jharkhand
+Jangalpur;23.827;86.579;76
+Jagannāthpur;22.221;85.639;73
+Jainagar;23.657;85.320;53
+Jāmjuri;24.675;87.577;5
+#IN;Karnataka
+Jāli;13.990;74.531;108
+#IN;Madhya Pradesh
+Jaitwāri;24.724;80.861;97
+Jaithari;23.041;81.798;84
+Jaithāri;23.209;78.615;84
+Jaisinghnagar;23.686;81.391;82
+Vehicle Factory Area Jabalpur;23.227;79.977;81
+Jabera;23.558;79.678;68
+#IN;Maharashtra
+Jawhār;19.912;73.227;121
+Jasai;18.932;73.019;82
+Jalgaon;17.740;73.191;58
+Jaoli;17.948;73.622;0
+#IN;Nagaland
+Jalukie;25.647;93.661;87
+#IN;Odisha
+Jājang;21.938;85.442;75
+#IN;Punjab
+Kang Jāgīr;31.085;75.829;13
+Jājā Kalān;31.092;75.734;10
+Pandori Jāgīr;31.089;75.540;7
+#IN;Rajasthan
+Jasrāsar;27.707;73.813;80
+Jamwa Rāmgarh;27.020;76.011;77
+Jaswantpura;24.804;72.460;51
+#IN;Tamil Nadu
+Jaffrabad;12.691;78.608;81
+Jagadāpatnam;9.968;79.190;63
+#IN;Telangana
+Jallaram;18.724;79.571;93
+Jām;19.193;78.279;64
+#IN;Uttar Pradesh
+Jājmau;26.430;80.409;6528
+Jagdīshpur;26.750;80.545;310
+Jānsath;29.325;77.850;195
+Jahānābād;28.630;79.718;136
+Jainpur;26.154;83.335;117
+Jahāngīrpur;28.179;77.705;100
+Jagnair;26.864;77.602;100
+Jasrāna;27.236;78.652;99
+Jar;27.736;80.597;31
+#IN;West Bengal
+Jagatballabhpur;22.680;88.111;71
+#IQ;Dhi Qar
+Al Jabāyish;30.966;47.002;0
+#IQ;Nineveh
+Al Mawşil al Jadīdah;36.333;43.106;20656
+#IR;Alborz Province
+Jārū;35.695;50.536;8
+#IR;Ardabil Province
+Ja‘farābād;39.435;48.094;72
+#IR;Bushehr
+Jazīreh-ye Shīf;29.071;50.876;40
+Jā’īnak;28.788;51.069;24
+#IR;Chaharmahal and Bakhtiari
+Javānmardī;31.459;51.146;24
+Jaghdān;31.892;50.763;5
+#IR;East Azerbaijan
+Qāẕī Jahān;37.776;45.941;34
+Ākhī Jahān;37.789;45.944;24
+Jānqūr;38.150;46.900;22
+Jānān Lū;39.121;46.882;17
+Javāsh;38.403;45.840;8
+Javān Qal‘eh;37.497;45.973;7
+Jānbahān;37.908;46.821;7
+#IR;Fars
+Jannat Shahr;28.654;54.685;136
+Mo‘ezzābād-e Jāberī;29.482;53.368;58
+Jāydasht;28.805;52.634;55
+Jaresqān;29.511;52.546;15
+Jadval-e Torkī;29.270;51.908;15
+Jahādābād;28.870;52.477;12
+Jamālābād;29.512;52.493;8
+Maḩal-e Jadīd-e Zanjīrān;29.056;52.621;7
+#IR;Gilan Province
+Jamā Kūh;37.839;48.934;7
+#IR;Golestan
+Bālā Jāddeh;36.759;54.177;36
+#IR;Hamadan Province
+Jāmīshlū;35.246;48.976;10
+#IR;Hormozgan
+Sar Chāhān-e Janūbī;28.062;55.878;22
+Jakdān;26.430;57.746;12
+Jāsk-e Kohneh;25.743;57.773;12
+#IR;Ilam Province
+Jāber-e Ansār;32.958;47.435;8
+#IR;Isfahan
+Jalālābād;32.606;51.317;41
+Jahādābād;32.867;51.371;13
+#IR;Khuzestan
+Jannat Makān;32.185;48.815;54
+Jangīyeh;31.240;48.623;46
+Jāyezān;30.875;49.853;24
+Jāteh;32.374;48.349;12
+#IR;Kohgiluyeh and Boyer-Ahmad
+Jān Khānī;30.927;50.273;9
+#IR;Markazi
+Jāvarsīān;34.249;49.333;50
+Jāverseyān;34.257;49.323;50
+Jalāyer;34.012;49.138;14
+#IR;Māzandarān
+Jām Khāneh;36.589;53.256;52
+#IR;Qazvin Province
+Jahānābād;35.774;50.124;10
+#IR;Qom Province
+Ja‘farīyeh;34.775;50.517;94
+Jamkarān;34.586;50.907;84
+#IR;Razavi Khorasan
+Jābūz;35.234;58.083;36
+Jalīlābād;36.964;59.750;2
+#IR;Semnan
+Jazan;36.209;54.395;18
+#IR;Sistan and Baluchestan
+Chāh-e Jamāl;27.240;60.694;81
+Jahlīār;25.476;60.361;6
+#IR;Tehran
+Shahrak-e Ja‘farīyeh;35.663;50.997;95
+Javādīyeh;35.213;51.670;48
+Jābān;35.646;52.252;25
+Ja‘farābād-e Akhavān;35.370;51.638;18
+Ja‘farābād-e Jangal;35.224;51.646;7
+Javard;35.802;51.865;7
+Barg-e Jahān;35.843;51.734;6
+#IR;West Azerbaijan
+Khazīneh Anbār-e Jadīd;37.120;46.036;9
+Dīzaj-e Jamshīd Khān;38.648;44.950;4
+#IT;Calabria
+Jacurso;38.846;16.380;5
+#IT;Sicily
+San Giuseppe Jato;37.973;13.189;82
+#IT;Tuscany
+San Jacopo al Girone;43.770;11.340;15
+#JO;Ajloun
+‘Ayn Jannā;32.335;35.764;96
+#JO;Amman
+Jāwā;31.852;35.939;106
+#JO;Balqa
+Ash Shūnah al Janūbīyah;31.892;35.618;0
+#JO;Karak
+Al Mazār al Janūbī;31.067;35.695;94
+#JO;Mafraq
+Muthallath Jāmi‘at Āl al Bayt;32.346;36.234;0
+#JO;Ma’an
+Al Jafr;30.318;36.178;36
+#KR;Busan
+Jangan;35.313;129.242;0
+#KR;Chungcheongnam-do
+Jangpyeong;36.341;126.893;0
+#KR;Gyeonggi-do
+Jangheung;37.717;126.941;0
+#KY;
+Saint James;19.267;-81.289;87
+#LB;Bekaa
+Joubb Jannîne;33.627;35.784;0
+#LV;Aizkraukle Municipality
+Jaunjelgava;56.613;25.083;19
+#LV;Mārupe
+Jaunmārupe;56.875;23.939;34
+#LV;Preiļu novads
+Jaunaglona;56.161;27.007;11
+#LV;Riga
+Jaunciems;57.039;24.174;23
+#LV;Tukums Municipality
+Jaunpils;56.731;23.012;10
+#LY;Al Butnan
+Al Jaghbūb;29.743;24.517;28
+#LY;Al Marj
+Jardas al ‘Abīd;32.303;20.986;67
+#LY;Al Wahat
+Jālū;29.033;21.550;134
+#LY;Jabal al Gharbi
+Jādū;31.955;12.029;125
+#MA;Beni Mellal-Khenifra
+Foum Jam’a;31.962;-6.984;64
+Sidi Jaber;32.390;-6.421;51
+#MA;Fes-Meknes
+Sebt Jahjouh;33.716;-5.669;41
+#MA;Marrakesh-Safi
+Jamaat Shaim;32.347;-8.842;123
+#MC;Municipality of Monaco
+Jardin Exotique;43.730;7.414;51
+#MF;
+Saint-James;18.065;-63.086;17
+#MH;Jabat Island
+Jabat;7.750;168.975;1
+#MH;Jaluit Atoll
+Jabor;5.921;169.643;12
+#MK;Radovish
+Jargulica;41.588;22.562;8
+#MK;Resen
+Jankovec;41.110;21.011;13
+#MK;Vinica
+Jakimovo;41.900;22.512;11
+#MN;Arkhangai Province
+Jargalant;47.793;101.972;0
+Jargalant;47.533;100.217;0
+#MN;Bayan-Ölgii Province
+Jargalant;46.927;91.088;51
+#MN;Bayankhongor
+Jargalant;47.150;99.633;0
+#MN;Central Aimak
+Javhlant;48.802;105.924;0
+Jargalant;48.521;105.868;0
+#MN;East Aimak
+Javarthushuu;49.150;112.733;0
+#MN;Govi-Altai Province
+Jargalant;45.710;97.176;0
+#MN;Hentiy
+Javhlant;47.783;112.117;0
+#MN;Khövsgöl Province
+Jargalant;49.296;100.257;0
+#MN;Orhon
+Jargalant;49.057;104.402;34
+Jargalant;49.129;104.408;0
+#MN;Selenge Province
+Jargalant;50.068;105.881;0
+#MN;Uvs Province
+Jargalant;49.307;95.448;0
+#MX;Aguascalientes
+San Jacinto;22.349;-102.234;24
+Jaltomate;22.015;-102.146;23
+Jaltiche de Arriba;21.775;-102.788;11
+Jarillas;22.296;-102.063;10
+Las Jaulas;22.017;-102.307;6
+#MX;Baja California
+Ejido Javier Rojo Gómez;32.494;-116.822;24
+Ejido Jalapa;32.466;-115.198;7
+Poblado Janitzio;32.528;-114.854;6
+#MX;Chiapas
+Jaltenango de la Paz;15.872;-92.724;104
+Jardínes del Grijalva;16.728;-93.035;29
+Dolores Jaltenango;15.897;-92.777;21
+Jalisco;16.430;-91.975;19
+El Jardín;17.167;-92.599;16
+San Francisco Jaconá;17.263;-93.032;13
+Jalapa;15.354;-92.681;8
+Unión Jamaica;15.338;-92.526;8
+El Jardín;16.970;-91.531;7
+Jacinto Tirado;16.716;-93.776;7
+Jardín del Nuevo Edén;16.592;-92.514;6
+Jatón Chacaljemel;16.189;-92.103;6
+Francisco Javier Mina;16.819;-92.865;6
+#MX;Chihuahua
+Janos;30.889;-108.193;27
+#MX;Coahuila
+Jaboncillo;25.747;-103.267;12
+Jalisco;25.217;-103.441;7
+#MX;Colima
+Jalipa;19.121;-104.269;22
+#MX;Durango
+San Francisco Javier;23.726;-104.034;17
+San Jacinto;25.480;-103.738;17
+Jauja;25.929;-103.374;11
+#MX;Guanajuato
+Panales Jamaica (Cañones);20.296;-100.823;22
+Jalpilla;20.732;-100.720;21
+El Jaguey;20.915;-101.634;16
+San Javier;20.668;-101.429;15
+Jáuregui;20.593;-100.721;14
+Fraccionamiento Villa Jardín;20.992;-101.852;13
+Jamaica;21.143;-100.735;12
+San Juan Jaripeo;20.005;-100.761;12
+Colonia Francisco Javier Mina;20.979;-101.416;12
+Guadalupe de Jalpa;20.860;-101.979;9
+San Luis del Jánamo (El Morado);20.589;-101.454;8
+Jaralillo;20.666;-100.977;8
+Jaral del Refugio;20.115;-100.723;7
+Jalpa de Cánovas;20.881;-101.983;7
+San Carlos del Jagüey;20.910;-101.636;6
+#MX;Guerrero
+Jaleaca de Catalán;17.446;-99.860;25
+Jalapa;16.712;-99.056;17
+El Jagüey;17.490;-99.146;8
+Jaripo;18.334;-100.748;5
+Colonia Juárez (El Jabalí);18.280;-100.461;5
+#MX;Hidalgo
+Jaltepec;20.115;-98.418;64
+Jaltocán;21.134;-98.539;62
+Javier Rojo Gómez;20.070;-98.418;62
+Jacala;21.008;-99.192;44
+Jagüey de Téllez (Estación Téllez);19.981;-98.788;33
+Santiago Jaltepec;20.110;-98.711;18
+El Jagüey;20.241;-99.608;13
+Jalpa;21.110;-98.713;12
+Jagüey Blanco;20.276;-99.152;12
+Vicente Guerrero (San Javier);19.950;-98.901;11
+Privadas de San Javier;20.098;-98.720;7
+Jalapa;20.672;-98.516;5
+#MX;Jalisco
+Ojuelos de Jalisco;21.864;-101.593;119
+Galaxia Bonito Jalisco;20.505;-103.205;91
+Jardines de San Sebastián;20.519;-103.422;35
+Jaluco;19.230;-104.685;32
+Jardines del Edén;20.532;-103.363;18
+San Jacinto;20.397;-103.058;17
+El Jazmín;19.653;-103.710;11
+Residencias el Prado (Jardines del Prado);20.685;-103.219;8
+Jayamitla;20.591;-104.178;6
+#MX;Michoacán
+Jarácuaro;19.561;-101.678;28
+Janitzio;19.574;-101.652;25
+Janamuato;20.100;-101.585;20
+San Pedro Jácuaro;19.715;-100.644;19
+Jaripeo;19.680;-101.085;13
+Janambo;20.207;-101.526;12
+Jamaica;19.855;-101.135;11
+Estación Jácuaro (Colonia la Reunión);19.596;-101.291;8
+Temascales (El Jacal);20.054;-100.170;6
+El Jazmín;19.615;-100.501;5
+Heriberto Jara (La Presa);19.912;-100.601;5
+Jaripito (Jaripitio);19.564;-100.394;5
+#MX;Morelos
+Jantetelco;18.716;-98.777;46
+Jaloxtoc;18.719;-98.901;36
+#MX;México
+Jaltenco;19.752;-99.094;111
+Santa María Jajalpa;19.112;-99.536;68
+Jaltepec;19.729;-98.634;50
+San Miguel Jaltocan;19.723;-99.050;37
+Unidad San Miguel Jagüeyes;19.824;-99.289;29
+Jalpa de los Baños;19.678;-99.874;28
+San Juan Jalpa Centro;19.698;-99.930;27
+San Jerónimo de los Jarros;19.879;-99.923;26
+San Juan de los Jarros;19.862;-99.916;24
+San Jacinto;19.362;-99.324;23
+El Jacal;19.405;-100.089;19
+Rincón de Jaimes;18.898;-100.165;18
+Chosto de los Jarros;19.863;-99.910;18
+Jalmolonga (La Hacienda);18.918;-99.494;10
+Ejido los Jarros;19.591;-99.355;8
+Loma del Jacal (Loma de las Mangas);19.470;-99.875;8
+Jalpan (Jalpa);18.654;-99.986;8
+El Jaral;19.521;-99.627;8
+Las Jarillas;19.141;-99.660;7
+Jalpa de Dolores;19.652;-99.877;6
+Jalpan (Jalpan San Simón);18.926;-100.164;6
+Mesa de Jaimes;19.163;-100.105;6
+Ejido de San Juan Jalpa;19.692;-99.911;5
+#MX;Nayarit
+La Peñita de Jaltemba;21.038;-105.250;91
+Las Jarretaderas;20.692;-105.274;63
+Jala;21.105;-104.438;56
+Jalcocotán;21.480;-105.099;42
+Camichín de Jauja;21.465;-104.801;24
+Heriberto Jara;21.052;-104.518;8
+#MX;Nuevo León
+Fraccionamiento Misión de San Javier;25.746;-100.152;27
+Paseo de San Javier;25.740;-100.134;15
+#MX;Oaxaca
+San Jacinto Amilpas;17.102;-96.762;139
+Santiago Jamiltepec;16.281;-97.823;101
+Santa María Jalapa del Marqués;16.440;-95.444;90
+San Felipe Jalapa de Díaz;18.071;-96.536;62
+San Raymundo Jalpan;16.971;-96.756;19
+Jaltepec de Candoyoc;17.354;-95.414;18
+San Juan Bautista Jayacatlán;17.423;-96.823;15
+Santa María Jacatepec;17.861;-96.212;13
+Santo Domingo Jalieza;16.868;-96.629;12
+San Francisco Javier;17.029;-96.778;12
+Santo Tomás Jalieza;16.844;-96.671;11
+San Juan Jaltepec;17.353;-95.662;11
+Santa Cecilia Jalieza;16.884;-96.615;10
+San Francisco Jayacaxtepec;17.222;-95.975;8
+Paso de San Jacobo;17.651;-95.884;8
+Santiago Jalahui;17.455;-95.771;7
+Loma Bonita (Paraje Jagüey);17.064;-96.789;7
+San Jacinto Chilateca;16.840;-96.684;6
+San Jacinto Tlacotepec;16.521;-97.386;6
+Jalapa del Valle;17.068;-96.878;6
+Santa María Jaltianguis;17.363;-96.529;6
+Magdalena Jaltepec;17.323;-97.221;5
+San Pedro Jaltepetongo;17.688;-97.035;5
+San Francisco Jaltepetongo;17.386;-97.263;3
+#MX;Puebla
+Chipilo de Francisco Javier Mina;19.006;-98.331;35
+Jaltocan;20.620;-97.818;10
+San Jacinto;19.154;-98.249;8
+Ejido de Jalpan;20.459;-97.911;8
+Rubén Jaramillo;18.834;-97.754;7
+Jalapilla;20.368;-97.916;6
+Jalapexco;18.839;-98.300;6
+San Jacinto;19.056;-98.066;5
+#MX;Querétaro
+Jalpan de Serra;21.217;-99.472;110
+San Javier;20.752;-99.717;19
+El Jaral;20.408;-100.456;18
+San José del Jagüey;20.737;-99.924;17
+El Jazmín;20.344;-100.047;17
+El Jagüey Grande;20.729;-99.913;8
+San Javier;20.454;-100.062;6
+Jardines de Azucenas (La Floresta);20.633;-100.482;6
+#MX;Quintana Roo
+Javier Rojo Gómez;18.274;-88.681;29
+#MX;San Luis Potosí
+Jalpilla;21.396;-98.872;25
+El Jabalí;21.884;-100.053;20
+Cerrito de Jaral;22.224;-101.062;11
+El Jaralito;22.039;-100.821;11
+El Jaralito;22.200;-101.049;8
+Tanque el Jagüey;22.115;-100.856;6
+El Jabalí;21.892;-99.236;6
+Tan Jajnec;21.635;-98.894;6
+#MX;Sinaloa
+Javier Rojo Gómez;25.495;-108.377;14
+Jacola;24.189;-107.153;10
+San Javier;26.672;-108.460;8
+Jahuara Primero (Los Leyva);26.003;-108.913;5
+#MX;Sonora
+Francisco Javier Mina;27.461;-110.109;62
+San Javier;28.596;-109.740;5
+#MX;Tabasco
+Jalapa;17.722;-92.813;50
+Jalupa;18.137;-93.047;48
+Ceiba 1ra. Sección (Jahuactal);18.062;-93.113;19
+Jalapita;18.415;-92.995;11
+Jahuacapa;17.738;-92.832;6
+Rubén Jaramillo Lazo;18.091;-93.371;6
+Francisco Javier Mina (El Coco);17.678;-92.445;5
+#MX;Tamaulipas
+Jaumave;23.406;-99.376;56
+#MX;Veracruz
+Jalacingo;19.803;-97.308;133
+Jacarandas;19.496;-96.853;84
+Jalapilla;18.826;-97.089;82
+Jamapa;19.042;-96.241;39
+Jalcomulco;19.332;-96.763;30
+Juan Jacobo Torres [Bodega de Totontepec];18.336;-95.260;17
+San Leoncio Jamaya;20.313;-97.579;10
+Carbonero Jacales;20.421;-98.471;10
+El Jagüey;17.967;-94.566;8
+La Javilla;19.045;-96.259;7
+Jareros;19.446;-96.474;7
+Jardín Viejo;20.912;-97.652;6
+Las Jacarandas;18.003;-94.610;5
+Javier Rojo Gómez (Novara);20.026;-97.094;5
+#MX;Zacatecas
+Jalpa;21.632;-102.979;142
+Jaula de Abajo;22.029;-101.589;13
+Pozo de Jarillas;22.653;-102.198;12
+Jarillas;22.549;-102.202;7
+Jaula de Arriba;22.036;-101.558;6
+La Puerta de Jalisco;22.164;-101.787;6
+#MY;Johor
+Parit Jawa;1.958;102.640;100
+#MY;Kedah
+Alor Janggus;6.174;100.312;22
+#MY;Pahang
+Kampung Sri Jaya;3.830;101.928;18
+#MY;Penang
+Bukit Jambul;5.334;100.290;19
+#MY;Selangor
+Subang Jaya;3.044;101.581;7083
+Assam Jawa;3.301;101.288;34
+#MY;Terengganu
+Ketengah Jaya;4.572;103.319;100
+#NG;Adamawa
+Jada;8.757;12.155;0
+#NG;Bauchi
+Jama’are;11.670;9.928;0
+#NG;Jigawa State
+Jahun;12.076;9.628;0
+#NG;Yobe State
+Jakusko;12.371;10.774;0
+Jajimaji;12.899;10.807;0
+#NL;Friesland
+Sint Jacobiparochie;53.273;5.604;16
+#NL;Limburg
+Jabeek;50.981;5.942;7
+#NL;North Brabant
+Jagershoef;51.473;5.467;36
+#NL;Overijssel
+Sint Jansklooster;52.678;6.006;12
+#NO;Akershus
+Jar;59.917;10.617;73
+#NO;Innlandet
+Jaren;60.393;10.562;48
+#NZ;Otago
+Jack's Point;-45.074;168.748;43
+#OM;Musandam Governorate
+Madḩā’ al Jadīdah;25.283;56.333;23
+#PA;Chiriquí Province
+Jacú;8.484;-82.816;8
+Jaramillo Arriba;8.786;-82.423;0
+#PA;Darién
+Jaqué;7.518;-78.163;15
+#PE;Amazonas
+La Jalca;-6.486;-77.815;0
+Jamalca;-5.867;-78.262;0
+#PE;Ancash
+Jangas;-9.402;-77.576;0
+#PE;Arequipa
+Jatun Orcochiri;-15.750;-71.346;44
+Jayune;-15.563;-71.303;43
+San Jacinto;-16.591;-72.707;9
+Jaquí;-15.477;-74.442;0
+#PE;Ayacucho
+San Javier de Alpabamba;-15.057;-73.322;1
+Jardin;-13.162;-74.213;0
+#PE;Cuzco Department
+Jayobamba;-14.094;-71.339;36
+#PE;Huánuco Department
+San Cristobal de Jacas Chico;-9.886;-76.503;7
+Jacas Grande;-9.540;-76.736;5
+#PE;Junin
+Janjaillo;-11.765;-75.611;1
+Jarpa;-12.126;-75.436;0
+#PE;Lambayeque
+Jayanca;-6.391;-79.822;61
+#PE;Piura
+La Legua - San Jacinto;-5.236;-80.659;75
+Jambur;-4.608;-79.945;10
+Jacocha;-5.192;-79.530;6
+San Jacinto;-4.843;-80.876;0
+#PE;Tumbes
+San Jacinto;-3.642;-80.448;0
+#PH;Bicol Region
+San Jacinto;12.568;123.734;76
+#PH;Calabarzon
+Janopol;14.086;121.095;53
+Janagdong;13.903;121.513;52
+Javalera;14.258;120.916;34
+#PH;Caraga
+Jabonga;9.343;125.516;32
+Javier;8.489;126.085;23
+Jagupit;9.242;125.558;22
+#PH;Central Luzon
+San Jacinto;15.545;120.670;28
+#PH;Central Visayas
+Jaclupan;10.301;123.817;97
+Japitan;10.128;123.504;32
+Jantianon;9.444;123.166;23
+Jampang;9.908;123.600;22
+Jandayan Norte;10.169;124.181;10
+#PH;Eastern Visayas
+Jaro;11.184;124.783;79
+#PH;Ilocos
+San Jacinto;16.073;120.438;105
+#PH;Northern Mindanao
+Lopez Jaena;8.553;123.761;36
+#PH;Soccsksargen
+Lopez Jaena;6.476;124.698;54
+#PH;Western Visayas
+Janiuay;10.949;122.506;129
+Lopez Jaena;10.848;123.414;56
+Jaena;11.417;122.400;43
+Jayubó;11.050;122.383;36
+Jalaud;10.844;122.640;28
+Jamabalod;10.879;122.621;27
+Japitan;10.765;123.544;27
+Jaguimitan;11.140;122.724;25
+Jalaud;10.893;122.748;22
+Jamindan;11.400;122.498;22
+Jarigue;11.865;121.440;21
+#PK;Balochistan
+Chowki Jamali;28.019;67.921;20
+Jalaugir;30.423;66.933;7
+#PK;Punjab
+Jandiala Sher Khan;31.821;73.918;110
+Jamgah;33.896;72.290;100
+#PK;Sindh
+Jati;24.355;68.267;92
+Jām Sāhib;26.296;68.629;69
+Jamshoro;25.436;68.280;0
+#PL;Greater Poland
+Jastrowie;53.420;16.818;85
+Janków Przygodzki;51.598;17.788;17
+Jaraczewo;51.969;17.297;14
+Jabłonna;52.206;16.207;10
+#PL;Kujawsko-Pomorskie
+Janikowo;52.753;18.113;92
+Janowiec Wielkopolski;52.756;17.490;51
+Jabłonowo Pomorskie;53.391;19.155;37
+Janowo;53.142;19.579;8
+#PL;Lesser Poland
+Jadowniki;49.959;20.644;50
+Jabłonka;49.480;19.694;48
+Jasień;49.970;20.572;29
+Jawornik;49.856;19.893;28
+Jaroszowiec;50.336;19.602;17
+Jaroszowice;49.863;19.520;17
+Jastrzębia;49.797;20.881;16
+Jasienica;49.823;19.842;15
+Janowice;49.892;20.861;13
+Jadowniki Mokre;50.165;20.728;10
+Jachówka;49.758;19.695;10
+Jankowice;50.044;19.442;7
+Jaworsko;49.906;20.750;7
+Jastrzębia;49.847;19.757;6
+Jastrzębie;49.593;20.478;6
+#PL;Lower Silesia
+Jagodno;51.052;17.059;94
+Jaworzyna Śląska;50.913;16.432;52
+Jerzmanowo-Jarnołtów-Strachowice-Osiniec;51.123;16.863;22
+Janowice Wielkie;50.876;15.923;21
+Jarnołtów-Jerzmanowo;51.122;16.866;14
+Pracze Odrzańskie-Janówek;51.188;16.908;12
+Jaczków;50.806;16.094;5
+#PL;Lublin
+Janów Lubelski;50.707;22.410;118
+Janów Podlaski;52.194;23.212;27
+Jabłonna;51.089;22.594;20
+Jabłoń;51.725;23.087;13
+Janowiec;51.324;21.889;10
+Jarczów;50.424;23.586;9
+Jastków;51.304;22.435;7
+Jarosławiec;50.908;23.700;5
+Jakubowice Murowane;51.270;22.634;3
+#PL;Lubusz
+Jasień;51.751;15.014;44
+#PL;Mazovia
+Jabłonna;52.379;20.917;66
+Jasienica;52.414;21.412;20
+Jabłonna Lacka;52.477;22.442;15
+Jadów;52.478;21.632;12
+Jasieniec;51.821;20.941;11
+Jastrzębia;51.497;21.237;10
+Jaktorów;52.078;20.545;9
+Jasiorówka;52.548;21.705;9
+Jastrząb;51.247;20.948;9
+Jaworowa;52.145;20.958;8
+Jazgarzew;52.039;20.996;7
+Janików;51.571;21.582;6
+Jakubów;52.220;21.680;6
+#PL;Opole Voivodeship
+Januszkowice;50.392;18.137;11
+Jasienica Dolna;50.517;17.500;9
+#PL;Podlasie
+Jabłoń Dąbrowa;52.910;22.697;47
+Jasionówka;53.395;23.038;9
+Jaświły;53.480;22.949;6
+Janowo;53.352;21.918;5
+Janów;53.467;23.231;0
+#PL;Pomerania
+Jastarnia;54.698;18.677;39
+Jastrzębia Góra;54.831;18.313;11
+Jantar;54.336;19.033;9
+#PL;Silesia
+Jaworze;49.794;18.948;67
+Jasienica;49.813;18.922;49
+Jankowice Rybnickie;50.045;18.547;39
+Jaworzynka;49.540;18.870;31
+Jankowice;50.001;18.989;28
+Janowice;49.885;19.094;17
+Jastrząb;50.670;19.182;13
+Janów;50.723;19.433;10
+Jaworznik;50.609;19.408;8
+#PL;Subcarpathia
+Jasienica Rosielna;49.751;21.942;21
+Jasionów;49.658;21.977;13
+Jarocin;50.565;22.321;13
+Jawornik;49.846;21.894;12
+Jawornik Polski;49.891;22.289;11
+Jagiełła;50.095;22.573;11
+Jabłonka;49.694;22.116;11
+Jabłonica Polska;49.698;21.900;11
+Jankowice;49.963;22.647;8
+Osiek Jasielski;49.638;21.488;7
+Jabłonica;49.794;21.328;7
+Jaśliska;49.442;21.808;5
+#PL;Warmia-Masuria
+Janowo;53.316;20.671;10
+Jabłonka;53.497;20.559;8
+Janikowo;54.222;20.461;5
+#PL;West Pomerania
+Jasienica;53.592;14.542;30
+Jamno;54.246;16.169;5
+#PL;Świętokrzyskie
+Wola Jachowa;50.845;20.858;13
+#PR;Jayuya
+Jayuya;18.219;-66.592;36
+#PR;San Lorenzo
+Jagual;18.162;-65.995;14
+#PR;Santa Isabel
+Jauca;17.969;-66.366;18
+#PS;Gaza Strip
+‘Abasān al Jadīdah;31.342;34.346;60
+#PS;West Bank
+Jaba‘;32.324;35.221;84
+Jammā‘īn;32.132;35.204;62
+Jannātah;31.670;35.220;53
+Dayr Jarīr;31.966;35.293;42
+Jaba‘;31.857;35.259;32
+Jayyūs;32.201;35.034;32
+Kafr Jammāl;32.226;35.043;25
+Jalbūn;32.460;35.415;24
+Zaytā Jammā‘īn;32.137;35.186;21
+Al Jalamah;32.508;35.313;20
+Jalqamūs;32.425;35.364;20
+Jammālah;31.972;35.093;17
+Al Jāniyah;31.938;35.121;11
+Al Jārūshīyah;32.347;35.050;9
+‘Arab al Jahālīn;31.759;35.285;7
+#PT;Aveiro
+São Jacinto;40.663;-8.729;10
+#PT;Leiria
+Jardoeira;39.666;-8.832;6
+#QA;Baladiyat ad Dawhah
+As Sulţah al Jadīdah;25.260;51.514;274
+Ad Dawḩah al Jadīdah;25.277;51.533;150
+#RO;Buzău County
+Lunca Jariștei;45.482;26.255;12
+#RO;Mureș County
+Jabenița;46.784;24.797;11
+#RO;Sălaj County
+Jac;47.167;23.198;8
+#RO;Timiș County
+Jamu Mare;45.254;21.417;33
+#RO;Vrancea
+Jariştea;45.783;27.067;41
+#RS;Central Serbia
+Jakovo;44.754;20.260;47
+Jadranska Lešnica;44.586;19.347;24
+Jarebice;44.540;19.424;15
+Jajinci;44.741;20.486;11
+#RS;Vojvodina
+Jaša Tomić;45.447;20.855;36
+Jarkovac;45.270;20.761;23
+Jarak;44.918;19.755;21
+Janošik;45.171;21.007;14
+Jazovo;45.899;20.221;13
+Jankov Most;45.475;20.438;8
+Jablanka;45.075;21.391;5
+#SA;
+Badr al-Janūb;17.885;43.714;27
+#SA;Eastern Province
+Al Jafr;25.377;49.722;87
+#SA;Jazan Region
+Al Jarādīyah;16.579;42.912;74
+#SD;Sennar
+Jalqani;12.449;34.219;95
+#SE;Blekinge
+Jämjö;56.192;15.841;26
+Jämshög;56.233;14.517;16
+#SE;Dalarna
+Järna;60.533;14.367;17
+#SE;Gävleborg
+Järbo;60.717;16.600;18
+Järvsö;61.717;16.167;16
+#SE;Jämtland
+Järpen;63.346;13.466;15
+#SE;Kalmar
+Järnforsen;57.417;15.617;5
+#SE;Norrbotten
+Jävre;65.150;21.483;6
+#SE;Stockholm
+Järna;59.092;17.566;60
+#SE;Uppsala
+Järlåsa;59.883;17.200;5
+#SE;Västra Götaland
+Järpås;58.383;12.967;8
+#SG;
+Kampong Java Teban;1.333;103.733;105
+#SI;Municipality of Domžale
+Srednje Jarše;46.157;14.596;7
+Spodnje Jarše;46.150;14.600;6
+#SI;Municipality of Izola
+Jagodje;45.528;13.647;22
+#SI;Municipality of Jesenice
+Slovenski Javornik;46.426;14.087;20
+#SK;Banská Bystrica Region
+Gemerský Jablonec;48.194;19.976;7
+#SK;Bratislava Region
+Jarovce;48.065;17.113;31
+Jakubov;48.417;16.933;19
+Jablonové;48.348;17.099;13
+Jablonec;48.332;17.448;11
+#SK;Košice Region
+Jasov;48.683;20.976;37
+Jamník;48.944;20.663;11
+#SK;Nitra Region
+Jarok;48.275;17.959;20
+Veľké Janíkovce;48.285;18.139;17
+#SK;Prešov Region
+Jarovnice;49.058;21.058;72
+#SK;Trenčín Region
+Bzince pod Javorinou;48.788;17.774;20
+Trenčianske Jastrabie;48.801;18.109;12
+Jalovec;48.771;18.742;6
+#SK;Trnava Region
+Jaslovské Bohunice;48.476;17.647;25
+Jablonica;48.606;17.422;22
+Janíky;48.140;17.398;10
+#SN;Dakar
+Jaxaay Parcelle Niakoul Rap;14.775;-17.280;416
+#SO;Hiiraan
+Jalalaqsi;3.377;45.600;97
+#SR;Saramacca District
+Jarikaba;5.808;-55.327;60
+#SY;Al-Hasakah
+Al Jawādīyah;36.987;41.820;0
+#SY;Deir ez-Zor
+Al Jalā’;34.633;40.841;0
+#SY;Homs
+Jubb al Jarrāḩ;34.834;37.324;0
+#SY;Idlib
+Al Jānūdīyah;35.885;36.291;0
+#SY;Latakia
+Jawbat Burghāl;35.490;36.175;0
+#SY;Quneitra
+Jabā;33.163;35.926;53
+#SY;Raqqa
+Al Jarnīyah;36.161;38.233;0
+#TM;Balkan
+Janahyr;38.973;56.227;37
+#TN;Kairouan
+Ain Jaloulah;35.800;9.805;18
+#US;Alabama
+Jasper;33.831;-87.278;141
+Jacksonville;33.814;-85.761;122
+Jackson;31.509;-87.894;50
+Jack;31.574;-86.000;14
+Jacksons Gap;32.886;-85.812;8
+#US;Arkansas
+Jasper;36.008;-93.187;4
+#US;California
+Jamul;32.717;-116.876;62
+Jackson;38.349;-120.774;46
+Jamestown;37.953;-120.423;34
+Janesville;40.297;-120.524;14
+Jacumba Hot Springs;32.618;-116.190;6
+#US;Colorado
+La Jara;37.275;-105.960;8
+#US;Florida
+Jan-Phyl Village;28.018;-81.770;56
+Jasper;30.518;-82.948;42
+Saint James City;26.498;-82.078;38
+Jay;30.953;-87.151;6
+#US;Georgia
+Jackson;33.295;-83.966;50
+Jasper;34.468;-84.429;38
+#US;Illinois
+South Jacksonville;39.709;-90.228;33
+Saint Jacob;38.714;-89.768;11
+#US;Indiana
+Jasonville;39.163;-87.199;22
+Jamestown;39.927;-86.629;9
+#US;Iowa
+Janesville;42.646;-92.463;10
+#US;Kentucky
+Jackson;37.825;-84.871;24
+Jackson;37.553;-83.384;22
+Jamestown;36.985;-85.063;18
+#US;Louisiana
+Jackson;30.837;-91.218;38
+Saint James;29.982;-90.832;8
+#US;Maine
+Jay;44.504;-70.216;50
+Jackman;45.624;-70.255;7
+Jackson;44.615;-69.121;5
+#US;Maryland
+Saint James;39.563;-77.758;30
+Jarrettsville;39.605;-76.478;29
+#US;Massachusetts
+Jamaica Plain;42.310;-71.120;375
+#US;Minnesota
+Saint James;43.982;-94.627;46
+Jackson;43.621;-94.989;32
+Janesville;44.116;-93.708;23
+Jasper;43.850;-96.399;6
+#US;Missouri
+Jackson;37.382;-89.666;149
+Black Jack;38.793;-90.267;69
+Saint James;37.997;-91.614;42
+Lone Jack;38.871;-94.174;11
+Jasper;37.336;-94.301;9
+Jamesport;39.975;-93.801;5
+#US;Nevada
+Jackpot;41.983;-114.675;12
+#US;New Hampshire
+Jaffrey;42.814;-72.023;28
+Jackson;44.144;-71.181;9
+#US;New Jersey
+Jamesburg;40.353;-74.440;60
+#US;New Mexico
+Jarales;34.613;-106.764;25
+Jal;32.113;-103.194;22
+#US;New York
+Jamaica;40.691;-73.806;2169
+Jackson Heights;40.756;-73.885;671
+Saint James;40.879;-73.157;133
+Jamestown West;42.089;-79.281;24
+Jamesport;40.950;-72.581;17
+#US;North Carolina
+James City;35.089;-77.035;59
+Jamestown;35.994;-79.935;37
+Saint James;33.929;-78.116;32
+Jaars;34.864;-80.746;6
+Jackson;36.390;-77.421;5
+#US;Ohio
+Jackson;39.052;-82.637;62
+Jamestown;39.658;-83.735;20
+Jackson Center;40.439;-84.040;15
+#US;Oklahoma
+Jay;36.421;-94.797;25
+#US;Oregon
+Jacksonville;42.313;-122.967;29
+#US;Pennsylvania
+Jacksonwald;40.325;-75.850;34
+Jacobus;39.883;-76.711;18
+Jacksonville;40.541;-79.282;6
+Jamestown;41.485;-80.438;6
+#US;Rhode Island
+Jamestown;41.497;-71.367;58
+#US;South Carolina
+James Island;32.724;-79.963;60
+Jackson;33.325;-81.788;18
+#US;Tennessee
+Jasper;35.074;-85.626;33
+Jacksboro;36.330;-84.184;20
+Jamestown;36.428;-84.932;19
+#US;Texas
+Jacksonville;31.964;-95.270;149
+Jacinto City;29.767;-95.234;108
+Jasper;30.920;-93.997;76
+Jacksboro;33.218;-98.159;44
+Jarrell;30.825;-97.604;12
+Jamaica Beach;29.190;-94.980;10
+Jayton;33.248;-100.574;5
+#US;Vermont
+Jamaica;43.100;-72.778;10
+#US;Virginia
+Mount Jackson;38.746;-78.642;20
+Jarratt;36.814;-77.468;6
+#US;West Virginia
+Red Jacket;37.648;-82.140;6
+#US;Wisconsin
+Jackson;43.324;-88.167;69
+#US;Wyoming
+Jackson;43.480;-110.762;105
+James Town;41.555;-109.517;5
+#UY;Canelones
+San Jacinto;-34.545;-55.872;40
+#UY;Río Negro Department
+San Javier;-32.665;-58.133;18
+#VE;Falcón
+Jacura;11.074;-68.856;0
+#YE;Abyan Governorate
+Jawf al Maqbābah;13.838;45.835;142
+Ja‘ār;13.223;45.306;0
+Jayshān;14.252;46.179;0
+#YE;Al Hudaydah
+Al Jarrāḩī;14.133;43.388;0
+#YE;Amanat Alasimah
+Jadder Cemetery;15.467;44.178;100
+#YE;Aḑ Ḑāli‘
+Dhī Jalāl;13.624;44.708;0
+#YE;Ibb Governorate
+Najd al Jamā‘ī;13.916;44.324;0
+#YE;Laḩij
+Ḩabīl al Jabr;13.604;44.986;0
+#YE;Muhafazat Hadramaout
+Al Jawl;14.456;48.281;0
+#YE;Omran
+As Sūq al Jadīd;15.825;44.062;0
+#YE;Raymah
+Al Jabīn;14.704;43.599;0
+#YE;Shabwah
+Jawl al Majma‘;14.933;47.028;0
+#YE;Ḩajjah
+Al Jamīmah;16.018;43.596;0
+#ZA;Eastern Cape
+Jansenville;-32.943;24.672;67
+James Calata;-31.121;26.807;56
+#ZA;Free State
+Jacobsdal;-29.128;24.774;105
+Jagersfontein;-29.761;25.427;69
+#ZA;Limpopo
+Jane Furse;-24.760;29.870;0
+#ZA;North West
+Jan Kempdorp;-27.922;24.831;135
+
+jalakot;Jalālābād;AF
+jalal kut;Jalālābād;AF
+jalalkoat;Jalālābād;AF
+jalalkot;Jalālābād;AF
+jalolobod;Jalālābād;AF
+jararabado;Jalālābād;AF
+jalalabad;Sylhet;BD
+jaydebpur;Gazipur;BD
+jashore;Jessore;BD
+januaria de acaracu;Sobral;BR
+jaozeiro;Juazeiro do Norte;BR
+jaraaua;Jaraguá;BR
+jacarehy;Jacareí;BR
+jakare i;Jacareí;BR
+jaboatangduseugualalapeseu;Jaboatão dos Guararapes;BR
+jaboraata o dosa guraararapesa;Jaboatão dos Guararapes;BR
+jabwrwn;Gaborone;BW
+jadotstad;Likasi;CD
+jadotsville;Likasi;CD
+jadotville;Likasi;CD
+janeva;Geneva;CH
+jamusukra;Yamoussoukro;CI
+jamusukro;Yamoussoukro;CI
+jande;Yaoundé;CM
+jaunde;Yaoundé;CM
+jawigwan si;Jiayuguan;CN
+jaotung si;Zhaotong;CN
+jaoching si;Zhaoqing;CN
+jangjaw;Zhangzhou;CN
+jangjeou si;Zhangzhou;CN
+jang ye si;Zhangye;CN
+jan chzhou;Yanzhou;CN
+jan taj;Yantai;CN
+jantai;Yantai;CN
+jantaj;Yantai;CN
+janchzhou;Yangzhou;CN
+jancjou;Yangzhou;CN
+jandzhou;Yangzhou;CN
+jang cou;Yangzhou;CN
+jangdzou;Yangzhou;CN
+jangdzov;Yangzhou;CN
+jansho;Yangshuo;CN
+jancjuan;Yangquan;CN
+jang cchuean;Yangquan;CN
+jang cchuan;Yangquan;CN
+jangcuen;Yangquan;CN
+janpu;Yangpu;CN
+jangkhan;Yanghang;CN
+jan chehn;Yancheng;CN
+jancengo;Yancheng;CN
+jancheng;Yancheng;CN
+jan an;Yan’an;CN
+jaan;Ya'an;CN
+jasing si;Jiaxing;CN
+jaojjwo si;Jiaozuo;CN
+jangmeon si;Jiangmen;CN
+janczjan;Yangjiang;CN
+jang tiang;Yangjiang;CN
+jao p ing;Huanggang;CN
+jangjaje si;Zhangjiajie;CN
+jangjakeou si;Zhangjiakou;CN
+jangjyakw;Zhangjiakou;CN
+jan czi;Yanji;CN
+jang hu lu;Fendou;CN
+jamusseu si;Jiamusi;CN
+jamusu;Jiamusi;CN
+jangchun;Changchun;CN
+jarobrod;Erfurt;DE
+jabuuti;Djibouti;DJ
+jazoir;Algiers;DZ
+jagajigeu;Zagazig;EG
+jarez de la frontera;Jerez de la Frontera;ES
+jarajata una;Georgetown;GY
+jarjata una;Georgetown;GY
+jagareba;Zagreb;HR
+jageulebeu;Zagreb;HR
+jagriba;Zagreb;HR
+japara;Jepara;ID
+jambi;Jambi City;ID
+jamby;Jambi City;ID
+jacarta;Jakarta;ID
+jakarte;Jakarta;ID
+jayakarta;Jakarta;ID
+jakaleuta;Jakarta;ID
+jakarata;Jakarta;ID
+jakartta;Jakarta;ID
+jakaruta;Jakarta;ID
+jaya pura;Jayapura;ID
+japapwra;Jayapura;ID
+jayapula;Jayapura;ID
+jarusalen;Jerusalem;IL
+jamna nagar;Yamuna Nagar;IN
+jamunanagar;Yamuna Nagar;IN
+jagannath;Puri;IN
+jaladhara;Jalandhar;IN
+jalandar;Jalandhar;IN
+jalantar;Jalandhar;IN
+jallandaleu;Jalandhar;IN
+jarandaru;Jalandhar;IN
+jamsedpur;Jamshedpur;IN
+jamshidpur;Jamshedpur;IN
+jarnshedpur;Jamshedpur;IN
+jamasedapura;Jamshedpur;IN
+jamcetpur;Jamshedpur;IN
+jamsedapura;Jamshedpur;IN
+jamshyd pwr;Jamshedpur;IN
+jamsyedeupuleu;Jamshedpur;IN
+jamushedopuru;Jamshedpur;IN
+jamnogar;Jamnagar;IN
+jam ngr;Jamnagar;IN
+jam njr;Jamnagar;IN
+jamanagara;Jamnagar;IN
+jamnagaleu;Jamnagar;IN
+jamnakar;Jamnagar;IN
+jamngr;Jamnagar;IN
+jamunagaru;Jamnagar;IN
+jam mu;Jammu;IN
+jamu;Jammu;IN
+janmu;Jammu;IN
+jalagamo;Jalgaon;IN
+jalagamva;Jalgaon;IN
+jalaganva;Jalgaon;IN
+jalagava;Jalgaon;IN
+jalgaw;Jalgaon;IN
+jalkav;Jalgaon;IN
+jainagar;Jaipur;IN
+jayapur;Jaipur;IN
+jaypur;Jaipur;IN
+jaipuleu;Jaipur;IN
+jaybwr;Jaipur;IN
+jaypwr;Jaipur;IN
+jabalapura;Jabalpur;IN
+jabalpuleu;Jabalpur;IN
+jabarupuru;Jabalpur;IN
+japalpur;Jabalpur;IN
+jajesmow;Jājmau;IN
+jajama u;Jājmau;IN
+jaho;Zaxo;IQ
+jasd;Yazd;IR
+jazd;Yazd;IR
+jahedan;Zahedan;IR
+janov;Genoa;IT
+jaleuka;Zarqa;JO
+jakagama;Yokohama;JP
+jamagata;Yamagata;JP
+jamato;Yamato;JP
+jang amchon;Changam-ch’on;KP
+jangsan;Yangsan;KR
+jansan;Yangsan;KR
+jambul;Taraz;KZ
+jangon;Yangon;MM
+jangun;Yangon;MM
+jalapa;Xalapa de Enríquez;MX
+jahore bahru;Johor Bahru;MY
+jandeleu;Zinder;NE
+jalia;Zaria;NG
+jasa;Jos;NG
+jam sadara;Jhang Sadr;PK
+jang sadar;Jhang Sadr;PK
+jang seda;Jhang Sadr;PK
+jangh sdr;Jhang Sadr;PK
+jalalpur;Jalalpur Pirwala;PK
+jalalapura piravala;Jalalpur Pirwala;PK
+jacobadad;Jacobabad;PK
+jakobabada;Jacobabad;PK
+jasai;Iaşi;RO
+jash;Iaşi;RO
+jasi;Iaşi;RO
+jassenmarkt;Iaşi;RO
+jassi;Iaşi;RO
+jassy;Iaşi;RO
+jasy;Iaşi;RO
+jaszvasar;Iaşi;RO
+ja enmarkt;Iaşi;RO
+jaraslaul;Yaroslavl;RU
+jaroslav;Yaroslavl;RU
+jaroslaw;Yaroslavl;RU
+jaroszlavl;Yaroslavl;RU
+jaros aw;Yaroslavl;RU
+jar chally;Naberezhnyye Chelny;RU
+jakutsk;Yakutsk;RU
+jabarovsk;Khabarovsk;RU
+janbu;Yanbu;SA
+jaddah;Jeddah;SA
+jada;Jeddah;SA
+jartum norte;Khartoum North;SD
+jartum;Khartoum;SD
+janik;Samsun;TR
+janjibaleusiti;Zanzibar;TZ
+janjibara;Zanzibar;TZ
+jarporyaay;Zaporizhzhya;UA
+jarkov;Kharkiv;UA
+jaegseunbil;Jacksonville;US
+jaikasanavila;Jacksonville;US
+jaiksanavila;Jacksonville;US
+jakcanvil;Jacksonville;US
+jakswnfyl;Jacksonville;US
+jakusonbiru;Jacksonville;US
+jarland;Garland;US
+jajishiti;Jersey City;US
+jarsi siti;Jersey City;US
+jaimaica;Jamaica;US
+jamaick;Jamaica;US
+jamaico;Jamaica;US
+jamaika;Jamaica;US
+jamanica;Jamaica;US
+jameco;Jamaica;US
+jameika;Jamaica;US

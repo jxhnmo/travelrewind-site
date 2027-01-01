@@ -1,0 +1,17 @@
+#YT;Bouéni
+Mzouazia;-12.927;45.103;12
+
+mzar shryf;Mazār-e Sharīf;AF
+mzfr pwr;Muzaffarpur;IN
+mzfrbwr;Muzaffarpur;IN
+mzfrpwr;Muzaffarpur;IN
+mzfr ngr;Muzaffarnagar;IN
+mzfrngr;Muzaffarnagar;IN
+mzouzou;Mzuzu;MW
+mzuzo;Mzuzu;MW
+mzwzw;Mzuzu;MW
+mzatlan synalwa;Mazatlán;MX
+mzfr grh pakstan;Muzaffargarh;PK
+mzfr abad;Muzaffarābād;PK
+mzfrabad;Muzaffarābād;PK
+mzrh yrwslym;East Jerusalem;PS

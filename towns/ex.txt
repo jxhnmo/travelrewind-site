@@ -1,0 +1,117 @@
+#AU;New South Wales
+Exeter;-34.613;150.321;9
+#AU;South Australia
+Exeter;-34.840;138.489;10
+#AU;Tasmania
+Exeter;-41.297;146.951;6
+#AU;Western Australia
+Exmouth;-21.931;114.121;37
+#BR;Piauí
+Dom Expedito Lopes;-6.959;-41.641;63
+#BR;Rio Grande do Sul
+Santo Expedito do Sul;-27.908;-51.645;23
+#BR;Rondônia
+Extrema;-9.771;-66.356;62
+#BR;São Paulo
+Santo Expedito;-21.851;-51.392;30
+#CA;Ontario
+Exeter;43.344;-81.479;49
+#CA;Quebec
+Parc-Extension;45.530;-73.632;338
+#CA;Saskatchewan
+Exhibition;52.099;-106.676;26
+#DE;Thuringia
+Exdorf;50.457;10.542;6
+#ES;Castille-La Mancha
+Solanillos del Extremo;40.751;-2.698;1
+#FR;Auvergne-Rhône-Alpes
+Excenevex;46.353;6.352;8
+#FR;Bourgogne-Franche-Comté
+Exincourt;47.495;6.832;35
+#FR;New Aquitaine
+Excideuil;45.337;1.049;14
+Exireuil;46.433;-0.192;13
+Exideuil-sur-Vienne;45.886;0.674;11
+Exoudun;46.344;-0.082;6
+Saint-Exupéry-les-Roches;45.516;2.370;5
+#GB;England
+Exminster;50.681;-3.497;34
+Exhall;52.465;-1.481;23
+Exning;52.266;0.374;17
+Exton;52.691;-0.635;6
+#GR;Central Greece
+Éxarkhos;38.588;22.944;7
+#GR;Central Macedonia
+Exaplátanos;40.976;22.130;61
+Exochi;40.630;23.043;13
+#GR;Peloponnese
+Examília;37.897;22.928;27
+Káto Examília;37.908;22.940;8
+#IT;Piedmont
+Exilles;45.098;6.929;1
+#MC;Municipality of Monaco
+Jardin Exotique;43.730;7.414;51
+#MX;Aguascalientes
+Ex-Viñedos Guadalupe;21.959;-102.274;35
+#MX;Chihuahua
+Ex-Hacienda Delicias;28.186;-105.529;8
+#MX;Guanajuato
+Ex-Hacienda del Copal;20.741;-101.335;14
+Ex-Hacienda de Ortega (Ejido Ortega);21.275;-100.404;8
+#MX;Hidalgo
+Ex-Presidentes;19.855;-98.963;8
+Ex-Hacienda de Ocotza;20.425;-99.096;5
+#MX;Jalisco
+La Cuchilla (Extramuros de Tesistán);20.780;-103.462;17
+#MX;Michoacán
+Ex-Hacienda de Guadalupe;19.784;-101.215;11
+La Excusa;20.142;-101.493;8
+#MX;Morelos
+Ex-Hacienda el Hospital;18.831;-98.997;21
+#MX;México
+Ex-Hacienda de Xalpa;19.822;-99.183;91
+Ex-Rancho San Dimas;19.174;-99.565;84
+Ex-Hacienda Santa Inés;19.707;-99.073;50
+Ex-Hacienda de Guadalupe;19.809;-98.972;15
+Ex-Hacienda de Guadalupe;19.247;-98.845;10
+Ex-Hacienda Santiaguito;19.125;-99.576;5
+#MX;Querétaro
+Villa Emiliano Zapata (Extoraz);21.034;-99.777;8
+#MX;Veracruz
+Ex-hacienda la Concepción;18.849;-96.824;13
+Excola;19.139;-97.122;10
+#NL;Drenthe
+Tweede Exloërmond;52.909;6.933;24
+Exloo;52.883;6.864;15
+#SD;Khartoum
+Nasir Extension;15.594;32.565;0
+#US;Alabama
+Excel;31.428;-87.341;7
+#US;California
+Exeter;36.296;-119.142;105
+#US;Georgia
+Experiment;33.265;-84.282;29
+#US;Iowa
+Exira;41.591;-94.876;8
+#US;Minnesota
+Excelsior;44.903;-93.566;23
+#US;Missouri
+Excelsior Springs;39.339;-94.226;115
+Exeter;36.672;-93.941;8
+#US;Nebraska
+Exeter;40.644;-97.450;5
+#US;New Hampshire
+Exeter;42.981;-70.948;92
+#US;Pennsylvania
+Exeter;41.321;-75.819;56
+Exton;40.029;-75.621;48
+Export;40.418;-79.626;9
+Upper Exeter;41.407;-75.838;7
+#US;Rhode Island
+Exeter;41.578;-71.538;64
+#US;Virginia
+Exmore;37.532;-75.823;14
+#ZA;Free State
+Excelsior;-28.941;27.061;76
+
+exmetabad;Ahmedabad;IN

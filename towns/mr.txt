@@ -1,0 +1,98 @@
+#AM;Ararat
+Mrgavet;40.028;44.483;25
+Mrgavan;39.973;44.536;19
+Mrganush;40.026;44.560;11
+#AM;Armavir
+Mrgashat;40.123;44.066;60
+Mrgastan;40.200;44.278;11
+#AM;Kotayk
+Mrgashen;40.286;44.544;23
+#BA;Federation of B&H
+Mramor;44.592;18.565;39
+Mramor Novi;44.576;18.562;13
+#BA;Srpska
+Mrkonjić Grad;44.417;17.083;147
+#CZ;Central Bohemia
+Mratín;50.203;14.551;14
+Mrač;49.830;14.691;6
+#CZ;Olomouc Region
+Mrsklesy;49.603;17.402;6
+#CZ;Plzeň Region
+Mrákov;49.403;12.951;12
+#CZ;Vysocina
+Mrákotín;49.189;15.376;9
+#HR;County of Osijek-Baranja
+Mrzović;45.326;18.593;5
+#HR;Karlovac
+Mrežnički Varoš;45.442;15.512;9
+Gornje Mrzlo Polje;45.467;15.503;5
+Donje Mrzlo Polje;45.460;15.501;5
+Mrežničke Poljice;45.428;15.489;1
+#HR;Primorje-Gorski Kotar
+Mrkopalj;45.316;14.855;6
+#HR;Split-Dalmatia
+Mravince;43.533;16.522;17
+#HR;Zagreb County
+Mraclin;45.667;16.096;10
+#ID;Central Java
+Mrayun;-6.876;111.588;0
+Mrican;-6.594;111.041;0
+#ID;East Java
+Mronjo;-8.128;112.282;0
+Mriyunan;-6.990;112.566;0
+Krajan Mrayan;-8.085;111.385;0
+Mrongi Daja;-7.097;113.659;0
+#KM;Anjouan
+Mrémani;-12.308;44.499;55
+Mramani;-12.346;44.529;51
+#MA;Casablanca-Settat
+Oulad M'Rah;32.913;-7.264;95
+#ME;Tivat
+Mrčevac;42.420;18.718;8
+#PL;Kujawsko-Pomorskie
+Mrocza;53.243;17.604;43
+#PL;Lower Silesia
+Mrozów;51.188;16.788;11
+#PL;Mazovia
+Mrozy;52.166;21.803;34
+Mrozy;52.020;20.367;18
+#PL;Pomerania
+Mrzezino;54.654;18.430;23
+#PL;West Pomerania
+Mrzeżyno;54.144;15.291;17
+#PL;Łódź Voivodeship
+Mroczków Gościnny;51.380;20.391;8
+#RO;Vâlcea County
+Mrenești;44.710;24.184;8
+#RS;Central Serbia
+Mrovska;44.543;19.675;7
+#RU;Bashkortostan Republic
+Mrakovo;52.716;56.621;84
+#UA;Chernihiv Oblast
+Mryn;51.053;31.548;0
+#YT;Chirongui
+Mramadoudou;-12.928;45.153;14
+#YT;Kani-Kéli
+Mronabéja;-12.979;45.124;6
+#YT;Tsingoni
+Mrowalé;-12.789;45.128;8
+
+mrlw;Merlo;AR
+mrsyt;Murcia;ES
+mrsylya;Marseille;FR
+mrsylyt;Marseille;FR
+mrsyy;Marseille;FR
+mrya;Jerusalem;IL
+mraghh;Marāgheh;IR
+mraghh;Marāgheh;IR
+mraksh;Marrakesh;MA
+mryda ywkatan;Mérida;MX
+mrady;Maradi;NE
+mrydky;Muridke;PK
+mrdan;Mardan;PK
+mrmnsk;Murmansk;RU
+mrkh;Marka;SO
+mrogoro;Morogoro;TZ
+mrwpl;Mariupol;UA
+mryda;Mérida;VE
+mrydh;Mérida;VE

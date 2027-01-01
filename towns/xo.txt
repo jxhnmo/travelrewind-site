@@ -1,0 +1,149 @@
+#CN;Tibet
+Xomong;31.023;91.674;0
+Xoixar;27.903;91.903;0
+#CN;Xinjiang
+Xorbulak;43.450;82.959;0
+#ES;Galicia
+Xove;43.687;-7.511;0
+#FR;Grand Est
+Xonrupt-Longemer;48.082;6.929;15
+#MX;Chiapas
+Xochiltepec;15.128;-92.434;26
+Nuevo Xochimilco;17.454;-93.369;14
+Xochimilco (Reymundo Enríquez);17.389;-93.304;7
+#MX;Guanajuato
+El Recuerdo de Ancón (Xoconoxtle de Arriba);20.638;-101.127;24
+Xoconoxtle el Grande;20.939;-100.981;10
+Xoconoxtle;20.241;-101.290;8
+Los Miranda (El Xoconoxtle de Abajo);20.639;-101.138;6
+Xoconoxtlito del Llanito;21.133;-100.960;5
+#MX;Guerrero
+Xochihuehuetlán;17.906;-98.487;49
+Xochistlahuaca;16.794;-98.241;42
+Xochipala;17.812;-99.639;36
+Xocoyolzintla;17.713;-98.982;16
+Xochapa;17.383;-98.450;16
+Xochitepec;17.183;-99.226;14
+Xolapa;17.161;-99.614;10
+Xochitempa;17.528;-99.170;9
+Xonacatlán;17.502;-98.412;7
+#MX;Hidalgo
+Xochitlán;20.296;-99.187;19
+Xochiatipan;20.835;-98.286;15
+Xochicoatlán;20.777;-98.680;13
+Xoxolpa;20.876;-98.424;12
+Xolostitla de Morelos (Xolostitla);20.066;-98.639;12
+Xocotitla;21.127;-98.489;9
+Xochihuacán;19.988;-98.709;8
+Xochimilco;20.786;-98.513;8
+El Xothí;20.404;-99.173;8
+Xocotitla;20.813;-98.296;6
+Santa María Xoxoteco;20.516;-98.625;6
+San Pedro Xochicuaco;21.223;-98.992;6
+#MX;Morelos
+Xochitlán;18.884;-98.815;26
+Xochicalco (Cirenio Longares);18.787;-99.299;14
+#MX;México
+San Mateo Xoloc;19.703;-99.254;90
+San Sebastián Xolalpa;19.683;-98.837;54
+San Dieguito Xochimanca;19.491;-98.825;52
+Xocotlán;19.518;-98.846;51
+San Francisco Xochicuautla;19.373;-99.445;36
+San Juan Xochiaca;19.012;-99.540;35
+San Juan Xoconusco;19.312;-100.258;30
+La Concepción Xochicuautla;19.381;-99.442;22
+San Miguel Xooltepec;19.252;-100.087;14
+Barrio de Arriba de San Juan Xoconusco;19.320;-100.270;12
+San Isidro Xochitla;18.793;-100.019;8
+Mesas Altas de Xoconusco;19.335;-100.246;6
+#MX;Oaxaca
+Xochitonalco;18.094;-96.848;13
+San José Xochixtlán;17.203;-97.818;7
+#MX;Puebla
+Santa María Xonacatepec;19.089;-98.104;137
+San Miguel Xoxtla;19.168;-98.308;113
+Xochitlan Todos Santos;18.704;-97.776;51
+Xoloateno;19.831;-97.369;30
+Xolotla;20.258;-98.133;28
+Xonocuautla;19.789;-97.516;26
+Xochimilco;18.842;-97.726;26
+Xochinanacatlán;20.195;-97.898;24
+Xonalpu;20.128;-97.611;21
+Xoxonacatla;20.008;-97.941;20
+Xocotepéc;19.368;-97.171;17
+Xochicuautla;20.054;-97.889;15
+Xochitlaxco (San Baltazar);19.941;-97.864;14
+Xochiltepec;18.651;-98.344;14
+Xochitepec;18.228;-98.876;11
+San Cristóbal Xochimilpa;20.066;-97.907;11
+Xochiapulco;19.821;-97.659;11
+San Francisco Xochiteopan;18.805;-98.624;10
+Cuatexmola (Xonacatitla);19.503;-97.828;10
+Xochimilco;19.207;-97.104;9
+Xochitepec;19.921;-97.559;9
+El Rosario Xochitiopan;18.638;-97.957;9
+Xoyatla;18.753;-98.392;8
+Santa María Xoyatla;18.755;-98.390;8
+Xochimilco;20.308;-98.154;8
+Xopanapa;19.203;-97.109;8
+Xonotla;19.923;-97.902;8
+Xonotipan de Juárez;18.493;-96.897;7
+Xochitzinga;18.450;-97.129;6
+#MX;San Luis Potosí
+Xochicuatla;21.359;-98.735;8
+Xoconoxtle;22.098;-100.710;8
+Xoloco;21.469;-98.896;7
+Xochititla;21.312;-98.810;6
+#MX;Tlaxcala
+Xocoyucan;19.309;-98.375;36
+San Pedro Xochiteotla;19.308;-98.139;24
+San Miguel Xochitecatitla;19.239;-98.354;21
+Santiago Xochimilco;19.341;-98.327;6
+#MX;Veracruz
+Xocotla;19.015;-97.101;72
+Xoxocotla;18.647;-97.152;24
+Texcaltitán Xoteapan (Texcaltitán);18.447;-95.253;22
+Xoteapan;18.434;-95.266;20
+Xopilapa;18.505;-97.079;18
+San Antonio Xoquitla;19.341;-97.165;14
+Xochimilco;20.862;-98.070;13
+San Isidro Xoteapan (San Isidro Texcaltitán);18.468;-95.238;13
+Xococapa;20.809;-98.351;11
+Xoampolco;19.761;-97.230;10
+Xonotla;18.744;-97.151;9
+Xonotzintla;18.999;-97.043;8
+Xomotla;19.677;-96.724;8
+Xonotla;18.715;-96.821;7
+Xometla;18.975;-97.187;7
+Xochiojca;18.631;-96.918;7
+Xonacayojca;18.513;-97.094;6
+Xochiapa;17.664;-95.735;0
+#MX;Yucatán
+Xocchel;20.833;-89.183;32
+Xocen;20.598;-88.164;24
+Xohuayan;20.188;-89.383;14
+Xoy;20.123;-88.971;7
+Xocempich;20.771;-88.572;6
+#UZ;Xorazm Region
+Xonqa;41.478;60.781;0
+#VN;Nghệ An Province
+Xóm Mười Lăm;19.223;105.657;29
+#VN;Tay Ninh
+Xóm Bến Củi;11.267;106.350;52
+
+xo ling da;Olinda;BR
+xotan;Gujangbagh;CN
+xoten;Gujangbagh;CN
+xo beiy do;Oviedo;ES
+xow lu;Oulu;FI
+xo ldam;Oldham;GB
+xosu;Ōtsu;JP
+xo ta;Ōta;JP
+xo sa ka;Osaka;JP
+xoa ka saki;Okazaki;JP
+xo san;Osan;KR
+xokh l nd;Auckland;NZ
+xo re nburk;Orenburg;RU
+xo khla ho ma si ti;Oklahoma City;US
+xo ma ha;Omaha;US
+xohanesburgo;Johannesburg;ZA

@@ -1,0 +1,898 @@
+#AF;Badghis
+Sang Atesh;35.248;63.004;0
+#AF;Zabul
+‘Alāqahdārī Aṯghar;31.735;67.357;0
+#AO;Kwanza Sul
+Atóme;-11.748;14.498;0
+#AR;La Pampa
+Ataliva Roca;-37.031;-64.284;9
+#AR;Mendoza
+Villa Atuel;-34.830;-67.923;35
+#AR;Santiago del Estero
+Villa Atamisqui;-28.496;-63.817;27
+#AT;Lower Austria
+Atzenbrugg;48.291;15.906;7
+#AT;Salzburg
+Atzing;47.357;12.800;6
+#AT;Styria
+Attendorf;47.004;15.339;4
+#AT;Upper Austria
+Attnang-Puchheim;48.008;13.717;89
+Sankt Georgen im Attergau;47.936;13.483;34
+Attnang;48.017;13.717;33
+Unterach (Attersee);47.805;13.487;9
+Nussdorf am Attersee;47.883;13.517;5
+Atzbach;48.084;13.703;5
+Attersee;47.916;13.540;4
+Steinbach am Attersee;47.831;13.546;2
+Atzesberg;48.540;13.869;1
+Weißenkirchen im Attergau;47.950;13.418;0
+#AU;New South Wales
+Blair Athol;-34.062;150.801;29
+Blair Athol;-30.650;150.200;26
+Attunga;-30.930;150.847;6
+#AU;Queensland
+Atherton;-17.269;145.475;76
+#AU;South Australia
+Athelstone;-34.870;138.700;90
+Blair Athol;-34.859;138.597;46
+Athol Park;-34.856;138.543;21
+#AU;Victoria
+Attwood;-37.670;144.887;33
+#AU;Western Australia
+Atwell;-32.143;115.865;89
+Attadale;-32.025;115.802;62
+#BD;Rangpur Division
+Ātgāon;25.772;88.503;47
+#BE;Flanders
+Attenhoven;50.766;5.093;18
+Attenrode;50.878;4.924;11
+#BE;Wallonia
+Athus;49.565;5.837;80
+Attert;49.750;5.786;45
+Attre;50.607;3.839;8
+#BO;Potosí Department
+Atocha;-20.935;-66.221;18
+#BR;Espírito Santo
+Atilio Vivacqua;-20.914;-41.198;105
+#BR;Maranhão
+Atins;-2.570;-42.742;20
+#BR;Minas Gerais
+Ataléia;-18.044;-41.110;137
+#BR;Paraná
+Atalaia;-23.151;-52.054;40
+#BR;Santa Catarina
+Atalanta;-27.420;-49.781;32
+#BR;São Paulo
+Atibaia;-23.117;-46.550;1586
+#BY;Minsk
+Atolina;53.782;27.435;13
+#CA;Alberta
+Athlone;53.589;-113.549;31
+Athabasca;54.717;-113.285;30
+#CA;New Brunswick
+Atholville;47.989;-66.713;33
+#CA;Ontario
+Atikokan;48.757;-91.624;28
+Attawapiskat;52.928;-82.417;15
+Athens;44.633;-75.949;10
+#CH;Bern
+Attiswil;47.247;7.614;14
+#CH;Fribourg
+Attalens;46.506;6.850;24
+#CH;Uri
+Attinghausen;46.863;8.630;15
+#CI;Abidjan Autonomous District
+Attinguié;5.467;-4.185;95
+Attiékoi;5.536;-3.969;32
+#CI;Comoé District
+Brou-Attakro;6.677;-3.804;45
+Attobro;7.040;-3.381;16
+#CI;Goh-Djiboua
+Atonihio;6.089;-6.010;7
+#CI;Lacs District
+Atchegouakro;7.353;-4.743;33
+Atokro;7.833;-4.348;21
+Attien Kouassikro;7.099;-4.872;10
+Attanou;6.968;-4.304;10
+Atimabo;7.744;-3.841;8
+Atoukoukouakoukro;6.809;-4.435;8
+Attekro;7.166;-4.803;8
+Atchin;7.054;-5.016;6
+#CI;Lagunes District
+Yakassé-Attobrou;6.182;-3.651;149
+Atrobou;6.090;-4.059;111
+Attinguié;6.064;-4.548;96
+Mbasso-Atié;6.295;-3.483;26
+Yaffo-Attié;6.540;-3.934;18
+Attoutou;5.221;-4.572;14
+#CI;Sassandra-Marahoue
+Attossè;6.875;-5.868;47
+#CI;Vallée du Bandama District
+Atrokro;7.588;-4.816;7
+Atissa;8.311;-4.442;6
+Attienkonankro;7.594;-5.157;5
+#CI;Yamoussoukro
+Attiégouakro;6.774;-5.114;45
+#CI;Zanzan District
+Atokouadiokro;7.377;-3.099;33
+Atitiasso;7.555;-2.991;26
+Atakrou;7.216;-3.084;11
+Atokoum;7.497;-2.943;10
+Ataram;7.937;-3.007;6
+#CL;Antofagasta
+San Pedro de Atacama;-22.911;-68.201;110
+#CO;Chocó
+El Carmen de Atrato;5.899;-76.142;0
+#CO;Tolima Department
+Ataco;3.591;-75.382;135
+#CR;Alajuela Province
+Atenas;9.975;-84.379;70
+#CV;São Vicente
+Atrás do Cemitério;16.872;-24.988;25
+#CY;Larnaka
+Athíenou;35.062;33.542;52
+#DE;Baden-Wurttemberg
+Attenweiler;48.133;9.700;17
+#DE;Bavaria
+Attenkirchen;48.505;11.760;26
+Atting;48.894;12.488;17
+Attenhofen;48.651;11.848;14
+#DE;Rheinland-Pfalz
+Atzelgift;50.700;7.833;6
+Attenhausen;50.292;7.876;4
+#DE;Saxony-Anhalt
+Atzendorf;51.920;11.599;16
+Ateritz;51.739;12.632;5
+#DZ;Chlef
+Commune des Béni Bou Attab;35.995;1.618;0
+#EC;Esmeraldas
+Atacames;0.869;-79.848;0
+#EC;Tungurahua Province
+Atahualpa;-1.218;-78.611;0
+#ES;Andalusia
+Zahara de los Atunes;36.137;-5.846;12
+Atajate;36.640;-5.246;2
+#ES;Aragon
+Ateca;41.331;-1.794;21
+Atea;41.161;-1.555;2
+#ES;Basque Country
+Ataun;43.006;-2.177;15
+#ES;Castille and León
+Ataquines;41.182;-4.803;8
+Atapuerca;42.378;-3.508;2
+#ES;Castille-La Mancha
+Atienza;41.197;-2.871;4
+Atalaya del Cañavate;39.519;-2.252;1
+Miedes de Atienza;41.267;-2.964;1
+Romanillos de Atienza;41.267;-2.900;1
+Prádena de Atienza;41.172;-3.007;0
+Atanzón;40.667;-2.997;0
+#ES;Extremadura
+Atalaya;38.333;-6.467;3
+#ES;Madrid
+Atocha;40.403;-3.687;19
+Atalaya;40.464;-3.665;16
+#ES;Navarre
+Atarrabia;42.832;-1.607;103
+#ES;Valencia
+Atzeneta d'Albaida;38.833;-0.500;13
+#ET;Amhara
+Āt’aye;10.350;39.936;263
+#FI;Pirkanmaa
+Atala;61.503;23.907;47
+#FR;Auvergne-Rhône-Alpes
+Attignat;46.286;5.162;21
+Saint-Romain-les-Atheux;45.366;4.378;8
+Attignat-Oncin;45.508;5.777;5
+#FR;Bourgogne-Franche-Comté
+Athée;47.230;5.373;7
+Athesans-Étroitefontaine;47.600;6.517;6
+#FR;Centre-Val de Loire
+Athée-sur-Cher;47.320;0.917;21
+#FR;Grand Est
+Attigny;49.478;4.578;12
+Attenschwiller;47.567;7.463;9
+Athis;49.016;4.128;8
+Atton;48.891;6.089;7
+#FR;Hauts-de-France
+Attiches;50.522;3.062;23
+Athies-sous-Laon;49.574;3.684;22
+Attichy;49.411;3.049;20
+Les Attaques;50.910;1.930;19
+Athies;50.302;2.838;10
+Attin;50.487;1.746;7
+Athies;49.854;2.983;7
+#FR;New Aquitaine
+Atur;45.141;0.747;16
+#FR;Normandy
+Athis-de-l'Orne;48.817;-0.500;26
+#FR;Occitanie
+Massillargues-Attuech;44.015;4.024;7
+#FR;Pays de la Loire
+Athée;47.887;-0.951;5
+#FR;Île-de-France
+Attainville;49.058;2.345;18
+Férolles-Attilly;48.732;2.631;11
+#GB;England
+Atherstone;52.575;-1.547;113
+Attleborough;52.518;1.016;105
+Attleborough;52.513;-1.455;98
+Atworth;51.392;-2.193;19
+Atwick;53.940;-0.189;0
+#GE;Abkhazia
+At’idzt’a;43.222;40.362;18
+Akhali Atoni;43.084;40.819;15
+Atara;42.872;41.270;7
+#GR;Attica
+Ergatikés Katoikíes Attikís;37.717;24.036;8
+#GR;Central Greece
+Atalánti;38.651;22.999;50
+#GR;Central Macedonia
+Ágios Athanásios;40.716;22.728;130
+Áthyra;40.826;22.593;17
+#GR;Crete
+Atsipópoulo;35.353;24.434;54
+#GR;East Macedonia and Thrace
+Ágios Athanásios;41.075;24.245;34
+#GR;North Aegean
+Atsikí;39.946;25.224;22
+#GR;Peloponnese
+Athíkia;37.817;22.929;19
+#GT;Huehuetenango
+San Juan Atitán;15.429;-91.624;19
+#GT;Jutiapa
+Atescatempa;14.175;-89.742;115
+#HN;Atlántida Department
+Atenas de San Cristóbal;15.683;-87.317;18
+#HU;Budapest
+József Attila-lakótelep;47.464;19.117;121
+#HU;Heves County
+Átány;47.616;20.362;50
+Atkár;47.721;19.891;17
+#HU;Somogy County
+Attala;46.378;18.064;9
+#ID;Aceh
+Beutong Ateuh;4.251;96.437;0
+#ID;East Java
+Suger Lor Krajan Atas;-8.038;113.779;0
+Polay Atas;-7.066;113.596;0
+Batuputih Atas;-6.875;115.370;0
+#ID;East Nusa Tenggara
+Atawutung;-8.243;123.495;0
+Atengmelang;-8.226;124.671;0
+Atarodangwautu;-8.184;123.759;0
+Atarodangkedang;-8.199;123.745;0
+Atawolo;-8.513;123.523;0
+#ID;North Kalimantan
+Atap;3.857;117.047;0
+#ID;West Nusa Tenggara
+Seteluk Atas;-8.628;116.870;0
+Boal Atas;-8.791;117.963;0
+Sempe Atas;-8.655;117.363;0
+#IE;Connacht
+Athenry;53.296;-8.743;44
+#IE;Leinster
+Athy;52.991;-6.980;97
+Athboy;53.623;-6.914;24
+Athgarvan;53.152;-6.782;12
+#IL;Central District
+Bne ‘Atarot;32.024;34.913;9
+#IL;Haifa
+Atlit;32.689;34.942;116
+#IL;Northern District
+‘Atsmon Segev;32.866;35.252;13
+#IN;Assam
+Uttar Athiabari;26.523;90.962;61
+#IN;Gujarat
+Atul;20.544;72.941;35
+#IN;Haryana
+Ateli Mandi;28.101;76.260;76
+#IN;Madhya Pradesh
+Athner;21.624;77.915;119
+#IN;Odisha
+Athmallik;20.721;84.535;123
+#IN;Punjab
+Atti;31.087;75.810;16
+#IN;Rajasthan
+Atru;24.877;76.661;111
+#IN;Tamil Nadu
+Attayampatti;11.533;78.054;139
+Attūr;8.322;77.256;119
+Attippattu;13.263;80.291;110
+Attanūr;11.501;78.136;98
+Attāni;11.522;77.512;84
+Attippatti;9.494;78.127;84
+#IN;Telangana
+Atmākūr;16.338;77.809;123
+#IN;Uttar Pradesh
+Atraulia;26.333;82.947;118
+#IQ;Baghdad
+Aţ Ţārmīyah;33.674;44.396;0
+#IQ;Basra
+Nāḩiyat ‘Atbah;30.481;48.014;0
+#IR;Golestan
+‘Aţāābād;36.981;54.621;53
+#IR;Māzandarān
+Aţrab;36.714;53.323;16
+#IT;Abruzzo
+Atri;42.576;13.989;59
+Atessa;42.070;14.450;44
+Ateleta;41.854;14.198;6
+Cellino Attanasio;42.586;13.861;6
+Molina Aterno;42.149;13.735;4
+Gagliano Aterno;42.126;13.700;3
+#IT;Basilicate
+Atella;40.879;15.652;29
+#IT;Campania
+Atripalda;40.919;14.827;90
+Atena Lucana;40.455;15.556;11
+Atrani;40.636;14.609;9
+#IT;Friuli Venezia Giulia
+Attimis;46.190;13.311;10
+#IT;Lazio
+Atina Inferiore;41.627;13.793;14
+Atina;41.620;13.799;9
+#IT;Sardinia
+Atzara;39.992;9.076;12
+#IT;Trentino-Alto Adige
+San Genesio Atesino;46.535;11.330;13
+#IT;Umbria
+Attigliano;42.515;12.295;18
+#IT;Veneto
+Lozzo Atestino;45.294;11.605;21
+#JO;Irbid
+Aţ Ţurrah;32.640;35.989;146
+Aţ Ţayyibah;32.543;35.718;126
+#JO;Ma’an
+At-Taybeh;30.251;35.466;43
+#JP;Yamagata
+Aterazawa;38.384;140.212;76
+#KG;Naryn Region
+At-Bashi;41.170;75.801;147
+#KH;Kandal
+Khpob Ateav;11.063;105.190;54
+#KZ;Aqmola
+Atbasar;51.800;68.333;0
+#KZ;Turkistan
+Atakent;40.848;68.506;129
+#KZ;Zhetysu Region
+Atameken;44.213;80.206;51
+#LA;Attapu
+Attapeu;14.811;106.832;43
+#LU;Mersch
+Boevange-sur-Attert;49.773;6.015;6
+#LU;Redange
+Redange-sur-Attert;49.764;5.890;12
+#MT;Northern
+Attard;35.890;14.443;114
+#MX;Aguascalientes
+Guadalupe de Atlas;22.267;-102.032;23
+Bimbaletes Atlas;22.245;-102.035;7
+#MX;Campeche
+Atasta;18.619;-92.104;25
+#MX;Coahuila
+Atalaya;25.654;-103.261;7
+#MX;Durango
+San Atenógenes (La Villita);23.991;-104.017;18
+#MX;Guanajuato
+Nueva Colonia Copalillo (El Atorón);20.752;-101.375;9
+La Atarjea;20.315;-101.644;9
+Mandujano Atepehuacán;20.433;-100.579;6
+Rancho Nuevo de Atotonilquillo;20.676;-101.896;6
+Atarjea;21.267;-99.720;4
+#MX;Guerrero
+Atliaca;17.652;-99.375;60
+Atlixtac;17.564;-98.934;34
+Atenango del Río;18.104;-99.108;28
+Atzacoaloya;17.546;-99.137;23
+Atenxoxola;17.488;-99.143;18
+Atlamajac;17.555;-98.547;17
+San Pablo Atzompa;17.247;-98.370;13
+Atlamajalcingo del Río;17.527;-98.656;12
+Atlixtac;18.202;-99.676;10
+Atlamajalcingo del Monte;17.311;-98.604;9
+Atlixtac;17.644;-99.631;9
+Atzala;18.515;-99.661;9
+Atrixco;16.634;-98.935;9
+Atetetla;18.327;-99.374;7
+Atzcala;17.977;-99.663;6
+Reforma de Lázaro Cárdenas (El Aterrizaje);18.293;-100.286;6
+#MX;Hidalgo
+Atotonilco de Tula;20.007;-99.220;82
+Atotonilco el Grande;20.287;-98.669;73
+Atitalaquia;20.060;-99.222;63
+Atengo;20.173;-99.326;37
+San José Atlán;20.339;-99.671;36
+Atlapexco;21.020;-98.346;25
+San Francisco Atotonilco;20.195;-98.152;16
+Santa Ana Atzcapotzaltongo;19.945;-99.385;15
+Atopixco;20.602;-98.608;9
+Atengo;20.488;-99.722;8
+Atempa;20.883;-98.490;7
+Atecoxco;20.508;-98.588;6
+Atlalco;20.819;-98.286;5
+Atalco;21.091;-98.442;5
+#MX;Jalisco
+Atotonilquillo;20.392;-103.124;72
+Atequiza;20.395;-103.139;65
+Atemajac de Brizuela;20.141;-103.728;55
+Atoyac;20.009;-103.517;51
+Atotonilco el Bajo;20.352;-103.675;25
+Atengo;20.275;-104.238;16
+Atenguillo;20.415;-104.493;15
+Atacco;19.927;-103.743;12
+Atenquique;19.530;-103.440;8
+#MX;Mexico City
+San Pedro Atocpan;19.202;-99.050;83
+#MX;Michoacán
+Atecucario de la Constitución (Atecuario);20.064;-102.239;33
+Cherán Atzicuirín (Cheranástico);19.700;-102.016;24
+Atapan;19.650;-102.425;23
+Atapaneo;19.739;-101.116;20
+Atacheo de Regalado;20.062;-102.187;14
+Atotonilco;19.941;-100.223;14
+#MX;Morelos
+Atlatlahucan;18.936;-98.897;79
+Atlacholoaya;18.743;-99.226;41
+Atlacahualoya;18.541;-98.729;33
+Atotonilco;18.650;-98.831;32
+Ninguno [Centro de Readaptación Social de Atlacholoaya];18.758;-99.229;25
+#MX;México
+La Magdalena Atlicpac;19.370;-98.955;264
+Santa María Atarasquillo;19.327;-99.461;138
+San Pablo Atlazalpan;19.217;-98.908;112
+Atlautla;19.022;-98.779;110
+Santa Cruz Atizapán;19.177;-99.488;81
+Atizapán;19.250;-99.550;72
+San Bartolomé Atlatlahuca;19.069;-99.610;63
+San Mateo Atarasquillo;19.321;-99.462;53
+Atlatongo;19.666;-98.905;49
+San Pedro Atlapulco;19.243;-99.394;43
+Santo Tomás Atzingo;19.172;-98.779;22
+San Miguel Atlamajac;19.750;-98.934;21
+San Juan Atezcapan;19.168;-100.186;15
+San Pablo Atotonilco;19.795;-99.822;13
+San Miguel Atepoxco;19.746;-98.742;12
+Atenguillo;19.564;-98.876;10
+Ejido Atlatongo;19.673;-98.899;10
+San Juan Atzingo;19.010;-99.385;9
+Ejido de Atotonilco;19.700;-99.851;9
+Rinconada de Atotonilco;18.976;-99.594;9
+Ejido Atoyac;19.227;-98.849;7
+Atla (Tecuautitlán Atla);19.749;-98.689;6
+Atzumpa;18.769;-99.937;5
+San Antonio Atotonilco;19.464;-99.778;5
+#MX;Nayarit
+Atonalisco;21.665;-104.839;17
+Aticama;21.484;-105.197;14
+Atotonilco;22.388;-105.483;8
+#MX;Nuevo León
+Atongo de Abajo;25.359;-99.986;8
+#MX;Oaxaca
+Heroica Villa de San Blas Atempa;16.326;-95.227;120
+San Pedro Atoyac;16.490;-97.986;25
+San Juan Atepec;17.427;-96.539;15
+San Agustín Atenango;17.612;-98.011;14
+Asunción Atoyaquillo;16.805;-97.783;10
+Atatlahuaca;17.535;-96.829;7
+San José Atotonilco;16.106;-97.181;6
+Santiago Atitlán;17.104;-95.946;5
+San Esteban Atatlahuca;17.067;-97.678;5
+#MX;Puebla
+Atencingo;18.513;-98.605;109
+Atempan;19.839;-97.459;65
+Atoyatempan;18.819;-97.914;62
+Atoluca;19.855;-97.354;52
+San Gregorio Atzompa;19.023;-98.348;44
+San Antonio Atotonilco;19.375;-98.466;42
+San Simón Atzitzintla;19.263;-98.476;34
+Atzingo (La Cumbre);19.980;-97.969;33
+Atzitzintla;18.899;-97.324;32
+Santa María Atexcac;19.136;-98.497;30
+San Matías Atzala;19.251;-98.482;25
+San Lucas Atzala;19.104;-98.482;25
+Atla;20.275;-98.125;22
+San Juan Atzingo;18.299;-97.386;20
+San Agustín Atzompa;19.202;-98.514;20
+San Juan Atenco;19.087;-97.541;20
+San Pedro Atmatla;19.911;-97.968;18
+Atlequizayan;20.012;-97.624;16
+Atalpan;19.844;-97.560;15
+Atecax;19.699;-97.367;14
+Santo Domingo Atoyatempan;18.904;-98.373;14
+San Miguel Atlapulco;18.792;-98.195;14
+Atzalán;19.825;-97.444;14
+Atzala;18.546;-98.553;11
+San Baltazar Atlimeyaya;18.987;-98.481;11
+Calpanería Atezquilla;19.656;-97.995;10
+Santiago Atzitzihuacán;18.825;-98.582;10
+Atexcal;18.400;-97.735;10
+Atlantongo;20.265;-98.119;9
+San Juan Atzompa;18.745;-98.025;9
+Atequexquitla;20.265;-97.892;9
+Atlaxco;19.187;-97.090;8
+Atioyan;19.780;-97.469;8
+Resurgimiento Atotonilco;18.952;-98.206;8
+Atehuetzin;20.013;-97.254;7
+Atexacapa;18.516;-96.971;7
+Atotonilco;19.999;-98.133;6
+Atexcac;19.813;-97.924;6
+Atalpa;19.854;-97.504;6
+Atopoltitlán;18.267;-98.296;5
+Ciudad de Atlixco;18.904;-98.439;0
+#MX;Querétaro
+Atongo;20.771;-100.239;35
+#MX;San Luis Potosí
+Atlamaxátl;21.311;-98.825;9
+Estancia de Atotonilco;21.626;-100.774;7
+Atlajque;21.214;-98.804;7
+Atotonilco;21.993;-100.442;6
+#MX;Sonora
+Atotonilco;27.307;-110.174;6
+Átil;30.844;-111.584;6
+#MX;Tabasco
+Ignacio Zaragoza (Los Ateos);17.779;-92.585;7
+#MX;Tlaxcala
+Atexcatzingo;19.469;-98.147;45
+Atlzayanca;19.431;-97.796;38
+Belén Atzitzimititlán;19.347;-98.190;32
+Santa María Atlihuetzian;19.377;-98.178;27
+San Cosme Atlamaxac;19.238;-98.225;24
+San Buenaventura Atempan;19.327;-98.222;21
+San José Atoyatenco;19.251;-98.355;17
+Barrio de Atencingo;19.396;-98.172;5
+Atlangatepec;19.532;-98.209;5
+#MX;Veracruz
+Atzacan;18.907;-97.083;89
+Soledad Atzompa;18.726;-97.184;40
+Atoyac;18.912;-96.779;28
+Atzalan;19.789;-97.242;19
+San Marcos Atesquilapan;19.690;-96.885;16
+Atlahuilco;18.697;-97.092;11
+Nuevo Atoyac;17.657;-94.404;9
+Soledad Atzompa;18.755;-97.150;8
+La Atalaya;18.400;-96.306;8
+Atlanca;18.699;-97.056;7
+Atempa;20.756;-98.416;6
+Atexcalco;18.714;-97.183;6
+Atlapa Chico;19.679;-97.019;6
+Atlizacuapan;18.466;-96.762;5
+Ateopa;19.115;-97.106;5
+#MX;Zacatecas
+Atolinga;21.807;-103.465;16
+Atotonilco;23.287;-103.770;5
+#NG;Ogun State
+Atan;6.665;3.092;39
+Atan;6.895;4.007;0
+#NZ;Auckland
+Te Atatu South;-36.865;174.648;172
+Te Atatu Peninsula;-36.841;174.652;152
+#NZ;Bay of Plenty
+Athenree;-37.467;175.917;6
+#NZ;Nelson Region
+Atawhai;-41.233;173.317;29
+#PA;Veraguas Province
+Atalaya;8.044;-80.925;27
+#PE;Arequipa
+Atico;-16.209;-73.622;2
+Atiquipa;-15.796;-74.364;1
+#PE;Junin
+Ataura;-11.801;-75.440;0
+#PE;Loreto
+Atahualpa;-4.846;-77.482;6
+#PE;Pasco
+Atacocha;-10.573;-76.215;9
+#PE;Puno
+Atuncolla;-15.689;-70.144;127
+#PF;Marquesas Islands
+Atuona;-9.803;-139.042;18
+#PH;Cagayan Valley
+Atulayan;17.665;121.694;64
+#PH;Central Visayas
+Atop-atop;11.232;123.760;28
+#PH;Cordillera
+Atok;16.584;120.699;21
+Sao-Atan;17.574;120.620;12
+#PH;Western Visayas
+Atipuluhan;10.513;122.962;39
+Atabayan;10.683;122.417;24
+#PK;Azad Kashmir
+Athhmuqam;34.589;73.913;80
+Athmuqam;34.572;73.897;0
+#PS;West Bank
+‘Attīl;32.369;35.072;101
+‘Aţārah;32.001;35.205;22
+Rās ‘Aţīyah;32.158;34.991;21
+Aţ Ţaybah;32.515;35.186;21
+Azun Atme;32.122;35.020;17
+Aţ Ţaybah;31.954;35.300;14
+Aţ Ţīrah;31.870;35.127;13
+Al ‘Aţţārah;32.326;35.164;11
+Ath Thaghrah;32.330;35.390;5
+#PT;Leiria
+Atouguia da Baleia;39.338;-9.326;83
+#PT;Portalegre
+Atalaia;39.456;-7.873;17
+#PY;Cordillera Department
+Atyrá;-25.279;-57.173;48
+#QA;Baladiyat ad Dawhah
+Al Maţār al ‘Atīq;25.251;51.556;768
+Ath Thumāmah Sab‘ah wa Arba‘ūn;25.239;51.563;223
+Ath Thumāmah Sittah wa Arba‘ūn;25.234;51.541;223
+Ath Thumāmah Khamsūn;25.220;51.553;223
+Aţ Ţarfah;25.373;51.490;89
+#RO;Harghita County
+Atid;46.450;25.050;28
+#RO;Mureș County
+Aţintiş;46.433;24.100;16
+#RO;Sibiu County
+Aţel;46.150;24.467;36
+#RU;Chechnya
+Staryye Atagi;43.120;45.741;102
+Novyye Atagi;43.135;45.773;88
+#RU;Chuvash Republic
+Atlashevo;56.012;47.556;35
+#RU;Irkutsk Oblast
+Atagay;55.103;99.388;18
+#RU;Kamchatka
+Atlasovo;55.606;159.643;50
+#RU;Krasnodar Krai
+Atamanskaya;46.177;39.636;39
+#RU;Magadan Oblast
+Atka;60.834;151.790;6
+#RU;Mordoviya Republic
+Atyashevo;54.564;46.069;59
+Atemar;54.181;45.409;41
+Atyur’yevo;54.321;43.337;0
+Atyashevo;54.590;46.125;0
+#RU;Moscow Oblast
+Ateptsevo;55.324;36.750;34
+#RU;Sverdlovsk Oblast
+Atig;56.693;59.423;38
+#RU;Tatarstan Republic
+Bol’shaya Atnya;56.251;49.452;0
+#RU;Zabaykalskiy (Transbaikal) Kray
+Atamanovka;51.929;113.644;109
+#SA;Eastern Province
+At Tūbī;26.558;49.992;77
+#SE;Östergötland
+Åtvidaberg;58.202;15.998;70
+#SV;Ahuachapan
+Atiquizaya;13.977;-89.752;95
+Concepción de Ataco;13.870;-89.849;78
+#SY;Aleppo
+Al Atārib;36.139;36.825;0
+#SY;Deir ez-Zor
+At Tibnī;35.612;39.818;0
+#SY;Idlib
+At Tamāni‘ah;35.458;36.748;0
+#SY;Rif-dimashq
+Dayr ‘Aţīyah;34.095;36.768;0
+#SY;Tartus
+Aţ Ţawāḩīn;35.128;36.214;0
+#TH;Roi Et
+At Samat;15.843;103.878;0
+#TK;Atafu
+Atafu Village;-8.542;-172.516;5
+#TL;Dili Municipality
+Atauro;-8.267;125.601;93
+#TN;Gabès Governorate
+Bou Attouche;33.899;9.785;27
+#TR;Adıyaman Province
+Atmalı;37.708;37.982;17
+Atakent;37.600;38.200;7
+#TR;Afyonkarahisar Province
+Atlıhisar;38.449;30.584;14
+#TR;Ankara
+Ataköy;39.274;32.518;6
+#TR;Aydın
+Atça;37.889;28.215;76
+Atburgazı;37.636;27.246;18
+Ataeymir;37.705;28.772;11
+Ataköy;37.740;28.698;11
+#TR;Ağrı
+Atatürk;39.234;42.859;73
+Atatürk;39.547;43.694;44
+Atabakan;39.558;43.969;5
+#TR;Düzce
+Atatürk;40.964;31.452;11
+#TR;Gaziantep
+Atalar;37.175;37.022;26
+#TR;Hatay
+Atik;36.510;36.220;7
+Atayurdu;36.181;36.280;6
+#TR;Isparta
+Atabey;37.951;30.639;127
+#TR;Iğdır
+Atatürk Mahallesi;39.934;44.045;38
+#TR;Kars Province
+Atatürk;40.623;43.112;9
+#TR;Mardin
+Atlı;37.191;40.144;17
+#TR;Mersin
+Atakent;36.401;34.058;82
+Atayurt;36.384;34.022;69
+Atalar;36.850;34.850;16
+#TR;Samsun
+Ataköy;41.175;36.669;19
+#TR;Çankırı
+Atkaracalar;40.816;33.076;51
+#TR;İzmir Province
+Ataşehir;38.489;27.061;289
+Atakent;38.463;27.089;63
+#UA;Chernivtsi
+Ataky;48.542;26.482;6
+#UA;Zaporizhzhia
+Atmanai;46.376;35.182;10
+#US;Alabama
+Atmore;31.024;-87.494;100
+Attalla;34.022;-86.089;59
+#US;Arkansas
+Atkins;35.246;-92.937;31
+#US;California
+Atwater Village;34.116;-118.256;155
+West Athens;33.923;-118.303;87
+Atherton;37.461;-122.198;72
+#US;Florida
+Atlantic Beach;30.334;-81.399;132
+Atlantis;26.591;-80.101;21
+#US;Idaho
+Athol;47.948;-116.708;7
+#US;Illinois
+New Athens;38.326;-89.877;20
+Athens;39.961;-89.724;19
+Atlanta;40.259;-89.233;16
+Atwood;39.799;-88.462;12
+Atkinson;41.421;-90.015;9
+#US;Indiana
+Attica;40.294;-87.249;31
+Atlanta;40.215;-86.026;7
+#US;Iowa
+Atlantic;41.404;-95.014;68
+Atkins;41.997;-91.862;18
+#US;Kansas
+Atchison;39.563;-95.122;107
+Atwood;39.807;-101.042;12
+Attica;37.241;-98.227;6
+#US;Maine
+Athens;44.923;-69.673;9
+#US;Massachusetts
+Athol;42.596;-72.227;83
+#US;Michigan
+Atlantic Mine;47.097;-88.628;21
+Athens;42.089;-85.235;10
+Attica;43.030;-83.166;10
+Atlanta;45.005;-84.144;8
+#US;Minnesota
+Atwater;45.139;-94.778;11
+#US;Nebraska
+Atkinson;42.531;-98.978;12
+#US;New Hampshire
+Atkinson;42.838;-71.147;68
+#US;New Jersey
+Atco;39.770;-74.887;124
+Atlantic Highlands;40.408;-74.034;43
+#US;New Mexico
+Atoka;32.770;-104.389;11
+#US;New York
+Attica;42.864;-78.280;25
+East Atlantic Beach;40.790;-73.747;20
+Atlantic Beach;40.589;-73.729;19
+Athens;42.260;-73.810;16
+Athol;43.493;-73.843;7
+#US;North Carolina
+Atlantic Beach;34.699;-76.740;15
+Atlantic;34.885;-76.340;5
+#US;Ohio
+Attica;41.065;-82.888;9
+Atwater;41.024;-81.163;8
+#US;Oklahoma
+Atoka;34.386;-96.128;31
+#US;Oregon
+Athena;45.812;-118.491;11
+#US;Pennsylvania
+Athens;41.957;-76.518;33
+Atglen;39.949;-75.974;14
+Bryn Athyn;40.132;-75.067;14
+Atlas;40.800;-76.428;8
+#US;Tennessee
+Athens;35.443;-84.593;137
+Atoka;35.441;-89.778;91
+Atwood;35.973;-88.678;9
+#US;Texas
+Atascocita;29.999;-95.177;658
+Athens;32.205;-95.856;128
+Atlanta;33.114;-94.164;56
+#US;Virginia
+Atkins;36.867;-81.423;11
+Atlantic;37.901;-75.508;9
+#US;West Virginia
+Athens;37.422;-81.016;10
+#US;Wisconsin
+Fort Atkinson;42.929;-88.837;124
+Athens;45.033;-90.074;11
+#UY;Canelones
+Atlántida;-34.772;-55.758;56
+#VE;Amazonas
+San Fernando de Atabapo;4.046;-67.699;119
+#YE;Aden
+At Tawāhī;12.785;44.980;0
+#YE;Al Hudaydah
+At Tuḩaytā’;14.184;43.226;0
+#YE;Al Mahwit Governorate
+Aţ Ţawīlah;15.494;43.748;0
+#YE;Muhafazat Hadramaout
+At Taḩāluf;15.938;48.786;13
+Ath Thawrah;15.945;48.792;6
+#YE;Shabwah
+Aţ Ţalḩ;15.156;47.399;0
+#YE;Ta‘izz
+At Turbah;13.213;44.124;0
+#ZA;Western Cape
+Athlone;-33.967;18.502;2374
+
+atileyit;Adelaide;AU
+atava;Ottawa;CA
+atawa;Ottawa;CA
+atoya;Ottawa;CA
+attava;Ottawa;CA
+atophagasata;Antofagasta;CL
+atush;Artux;CN
+atux;Artux;CN
+atagwy;Itagüí;CO
+atis apapa;Addis Ababa;ET
+ateena;Athens;GR
+atehny;Athens;GR
+aten;Athens;GR
+athen;Athens;GR
+athina;Athens;GR
+athinia;Athens;GR
+atina;Athens;GR
+athyna;Athens;GR
+atsuki;Atsugi;JP
+atugi;Atsugi;JP
+atswghy;Atsugi;JP
+atswgy kanagawa;Atsugi;JP
+atsw shyga;Ōtsu;JP
+aterau;Atyrau;KZ
+atirau;Atyrau;KZ
+atirav;Atyrau;KZ
+atiraw;Atyrau;KZ
+atorau;Atyrau;KZ
+aturau;Atyrau;KZ
+atyraou;Atyrau;KZ
+atyraw;Atyrau;KZ
+atyroo;Atyrau;KZ
+at rau;Atyrau;KZ
+at rav;Atyrau;KZ
+at raw;Atyrau;KZ
+atilau;Atyrau;KZ
+atira u;Atyrau;KZ
+atyara u;Atyrau;KZ
+atyrayw qzaqstan;Atyrau;KZ
+atasirabe;Antsirabe;MG
+atananarivo;Antananarivo;MG
+atzapotzalco;Azcapotzalco;MX
+atzcapotzalco;Azcapotzalco;MX
+atizapan;Ciudad López Mateos;MX
+atemaxac;Guadalajara;MX
+at ta if;Ta’if;SA
+ath thuqbah;Thuqbah;SA
+atali;Antalya;TR
+attalea;Antalya;TR
+attaleia;Antalya;TR
+attalia;Antalya;TR
+ataki a;Antakya;TR
+atiyaman;Adıyaman;TR
+atana;Adana;TR
+atrabazandah;Trabzon;TR
+atabazar;Adapazarı;TR
+atapazar;Adapazarı;TR
+atasekhijr;Ataşehir;TR
+atlant;Atlanta;US
+atlonta;Atlanta;US
+atalanta;Atlanta;US
+ateullaenta;Atlanta;US
+ateullanta;Atlanta;US
+atoranta;Atlanta;US

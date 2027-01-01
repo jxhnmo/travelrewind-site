@@ -1,0 +1,11 @@
+#MT;Western
+Mqabba;35.848;14.468;33
+#ZA;Eastern Cape
+Mqanduli;-31.819;28.762;32
+
+mqlh;Mek'ele;ET
+mqns;Meknes;MA
+mqsyqw syty;Mexico City;MX
+mqsyqly;Mexicali;MX
+mqdyshw;Mogadishu;SO
+mqdyshyw;Mogadishu;SO

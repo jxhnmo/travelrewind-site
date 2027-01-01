@@ -1,0 +1,18 @@
+#HR;Zadar
+Tkon;43.921;15.418;7
+#RU;Moscow Oblast
+Krasnyy Tkach;55.472;39.080;32
+#RU;Yaroslavl Oblast
+Krasnyye Tkachi;57.493;39.756;41
+
+tkhiruvanantkhapuram;Thiruvananthapuram;IN
+tkhandzhavur;Thanjavur;IN
+tkhana;Thāne;IN
+tkhane;Thāne;IN
+tkhudyk;Thủ Đức;VN
+tkhu dau mot;Thủ Dầu Một;VN
+tkhuzaumot;Thủ Dầu Một;VN
+tkhan khoa;Thanh Hóa;VN
+tkhan khaa;Thanh Hóa;VN
+tkhaj nguen;Thái Nguyên;VN
+tkhan fo ba ria;Thành Phố Bà Rịa;VN

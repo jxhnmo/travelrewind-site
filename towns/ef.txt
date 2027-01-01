@@ -1,0 +1,86 @@
+#AT;Upper Austria
+Eferding;48.309;14.022;44
+#BR;Minas Gerais
+Santa Efigênia de Minas;-18.825;-42.438;40
+#CH;Aargau
+Effingen;47.489;8.103;6
+#CH;Zurich
+Effretikon;47.426;8.691;101
+Effretikon / Watt;47.428;8.698;26
+Effretikon / Rappenhalde-Bannhalde;47.424;8.697;18
+Effretikon / Rikon;47.431;8.686;11
+Effretikon / Brandenriet / Vogelsang;47.421;8.686;8
+Effretikon / Moosburg;47.421;8.692;8
+#CN;Jiangxi
+Efeng;28.112;114.452;0
+#DE;Baden-Wurttemberg
+Efringen-Kirchen;47.650;7.567;82
+#DE;Bavaria
+Effeltrich;49.659;11.093;28
+#DE;Saarland
+Eft;49.476;6.447;94
+#DE;Thuringia
+Effelder;51.239;10.248;14
+#FR;Auvergne-Rhône-Alpes
+Effiat;46.040;3.256;8
+#FR;Hauts-de-France
+Wierre-Effroy;50.778;1.737;8
+#GR;Attica
+Efédron Anagénnisi;38.102;23.850;7
+#GR;Central Greece
+Efpálio;38.419;21.929;55
+#GR;Central Macedonia
+Néa Éfesos;40.229;22.498;13
+Efkarpía;40.863;23.772;5
+Efkarpía;41.074;22.908;5
+#GR;Ionian Islands
+Agía Effimía;38.303;20.596;6
+#GR;North Aegean
+Ágios Efstrátios;39.539;24.992;0
+#IL;Central District
+Sha‘ar Efrayim;32.290;34.997;20
+#IR;Fars
+Efzar;28.347;52.967;27
+#MX;Chiapas
+Efraín A. Gutiérrez;16.344;-92.199;12
+Efraín A. Gutiérrez;15.106;-92.553;9
+Efraín A. Gutiérrez;14.812;-92.481;7
+Efraín A. Gutiérrez;16.882;-93.297;6
+#MX;Guanajuato
+Santa Efigenia;20.802;-101.678;8
+#MX;Zacatecas
+Efigenia;23.745;-101.874;6
+#NG;Cross River State
+Effraya;5.859;8.723;0
+#NG;Delta
+Effurun;5.556;5.785;0
+#PS;West Bank
+Efrata;31.653;35.150;101
+‘Ez Efrayim;32.120;35.047;23
+Ma‘ale Efrayim;32.071;35.399;12
+#RO;Caraș-Severin County
+Eftimie Murgu;44.900;22.093;18
+#RO;Constanța County
+Eforie;44.040;28.647;86
+Eforie Nord;44.065;28.632;49
+Eforie Sud;44.023;28.649;37
+#TR;Afyonkarahisar Province
+Efeköy;38.599;30.629;12
+#TR;Karabük Province
+Eflani;41.423;32.958;44
+#TR;İzmir Province
+Ahmet Efendi;38.521;27.039;20
+#US;Illinois
+Effingham;39.120;-88.543;126
+#US;Kansas
+Effingham;39.522;-95.401;5
+#US;New Hampshire
+Effingham;43.761;-70.996;14
+#US;North Carolina
+Efland;36.081;-79.169;7
+#US;Pennsylvania
+Effort;40.939;-75.435;23
+
+effon alaiye;Efon-Alaaye;NG
+efon;Efon-Alaaye;NG
+efrog newydd;New York City;US

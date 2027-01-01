@@ -1,0 +1,8 @@
+#FR;New Aquitaine
+Ychoux;44.328;-0.958;16
+#PY;San Pedro Department
+San Pedro de Ycuamandyyú;-24.085;-57.087;115
+San Pablo de Ycuámandyyú;-24.150;-57.067;7
+
+ychan;Yichun;CN
+ychng;Yichang;CN

@@ -1,0 +1,575 @@
+#AF;Paktika
+‘Alāqahdārī Yōsuf Khēl;33.052;68.650;0
+#AO;Cunene
+Tchimporo-Yonde;-16.321;16.696;0
+#AR;Corrientes
+Felipe Yofré;-29.103;-58.341;19
+#AU;New South Wales
+Young;-34.313;148.301;102
+Yowie Bay;-34.051;151.102;30
+Yoogali;-34.299;146.084;12
+#AU;Queensland
+Yorkeys Knob;-16.803;145.721;29
+#AU;South Australia
+Yorketown;-35.018;137.605;9
+#AU;Tasmania
+Youngtown;-41.483;147.171;39
+#AU;Western Australia
+Yokine;-31.901;115.853;127
+York;-31.888;116.768;25
+Youngs;-35.017;117.517;5
+#AX;Ålands landsbygd
+Yomala;60.167;19.933;58
+#BO;Chuquisaca Department
+Yotala;-19.159;-65.264;0
+#BZ;Orange Walk District
+Yo Creek;18.091;-88.646;19
+#CA;Alberta
+Britannia Youngstown;53.547;-113.600;47
+York;53.604;-113.428;38
+Yorkville;50.870;-114.077;7
+#CA;British Columbia
+Youbou;48.866;-124.203;13
+#CA;New Brunswick
+Sunbury-York South;45.838;-66.610;75
+Central York;46.005;-66.908;69
+Youngs Crossing;45.967;-66.599;15
+#CA;Ontario
+Church-Yonge Corridor;43.660;-79.379;313
+York University Heights;43.766;-79.489;276
+Danforth East York;43.689;-79.331;172
+Yorkdale-Glen Park;43.715;-79.457;148
+Yonge-St.Clair;43.688;-79.398;125
+Yonge-Eglinton;43.705;-79.404;118
+Bridle Path-Sunnybrook-York Mills;43.731;-79.379;93
+Old East York;43.697;-79.335;92
+#CI;Bas-Sassandra District
+Youwasso;4.705;-6.967;23
+Youkou;5.274;-7.312;20
+Yobouéagui;5.301;-6.649;17
+#CI;Goh-Djiboua
+Yokoboué;5.269;-5.107;65
+Yopohua;6.396;-5.830;52
+#CI;Lacs District
+Yobouessou;6.927;-4.045;30
+Yobouékro;6.521;-5.111;9
+Yoboua-Allanikro;6.964;-4.836;6
+Yoboué Ndolikro;7.226;-4.669;6
+#CI;Lagunes District
+Youhoulil;5.423;-4.488;39
+Yomidji;5.539;-4.533;28
+#CI;Montagnes
+Yorodougou;7.784;-7.880;60
+Yoya;6.580;-8.043;29
+Youampleu;6.800;-8.282;22
+Yoleu;7.195;-8.181;21
+Yotta;7.151;-8.185;10
+Yomipleu;6.688;-8.396;7
+Yorogoué;7.479;-7.391;6
+#CI;Sassandra-Marahoue
+Youorédoula;7.318;-6.713;44
+Yogonon;7.674;-6.433;37
+Yokoréa II;6.703;-6.646;37
+Yoho;6.923;-5.580;23
+#CI;Savanes District
+Yodolo;8.904;-4.235;14
+#CI;Vallée du Bandama District
+Yomian Kouadiokro;7.833;-5.165;19
+Yoboué-N'Zué;7.591;-5.480;13
+#CI;Woroba
+Yoman Kouahipla;7.922;-5.780;12
+#CI;Zanzan District
+Yorobodi;8.119;-3.682;58
+Youndouo;8.825;-2.957;47
+Yonango;7.440;-3.064;23
+Yomya;7.817;-2.933;14
+Yomakrou;7.516;-3.516;12
+Yoténéré;9.545;-3.325;11
+#CM;Centre
+Yoko;5.533;12.317;53
+#CN;Anhui
+Youhua;30.678;118.007;0
+Yongfeng;32.731;118.992;0
+#CN;Beijing
+Yongledian;39.709;116.777;0
+Yongning;40.525;116.157;0
+#CN;Chongqing
+Yongrong;29.339;105.658;143
+Yongping;30.151;107.435;103
+Yongdong;28.611;109.122;76
+Yongfeng;30.319;107.819;0
+#CN;Fujian
+Yongning;24.680;118.690;85
+Yongtai;25.871;118.928;0
+Youyang;25.625;118.807;0
+Youxikou;26.398;118.444;0
+Youxi;26.174;118.179;0
+Yongxing;27.929;118.369;0
+Yongping;25.282;116.114;0
+Yongfu;25.065;117.303;0
+Yongchun;25.325;118.290;0
+Yong’an;25.964;117.360;0
+#CN;Gansu
+Yongning;33.840;106.189;100
+Yonggu;38.381;100.951;0
+Yongdeng Chengguanzhen;36.734;103.259;0
+Yongchang Chengguanzhen;38.271;102.020;0
+Youlongchuan;33.889;105.882;0
+#CN;Guangdong
+Yongning;22.263;111.602;0
+Yonghe;24.617;112.033;0
+Yonghe;24.145;115.800;0
+Yonghan;23.571;113.971;0
+Yonggu;23.716;112.069;0
+Yongfeng;23.340;112.120;0
+Yong’an;23.179;112.689;0
+Yonghu;22.950;114.488;0
+Yonghe;23.182;113.585;0
+Youxi;24.218;114.686;0
+Youxi;24.957;113.360;0
+Youshan;25.360;114.540;0
+Yousheng;24.509;115.087;0
+Yongping;23.233;113.301;0
+#CN;Guangxi
+Yongfu;24.992;109.992;0
+Youjiang;23.904;106.616;0
+#CN;Guizhou
+Yongcong;26.042;109.131;137
+Youyupu;27.552;109.135;11
+Yongxi;27.012;108.331;9
+Yong’an;28.242;108.675;0
+Yong’an;28.203;106.425;0
+Yong’an;28.115;107.582;0
+#CN;Hainan
+Yongxing;19.894;110.263;0
+Yongfa;19.748;110.195;0
+#CN;Hebei
+Youfang;37.011;115.770;0
+Yongqing;39.311;116.492;0
+#CN;Heilongjiang
+Youyi;46.765;131.800;0
+Yongheng;46.042;130.165;0
+Yongfeng;46.878;126.019;0
+Yongfa;47.155;123.043;0
+Yong’an;46.550;126.655;0
+Yonghe;45.828;127.106;0
+Yongyuan;45.774;127.008;0
+Yonghe;45.840;127.087;0
+Yongxing;47.259;126.078;0
+Yongjiu;47.127;126.010;0
+Yongfu;47.046;126.423;0
+Yonghe;47.444;126.589;0
+Yongqin;47.541;125.798;0
+Yongfa;47.021;130.239;0
+#CN;Hubei
+Yongxing;30.965;113.231;0
+Yongjiahe;31.155;114.708;0
+Yong’an;30.462;113.929;0
+Yongfeng;30.565;114.220;0
+#CN;Hunan
+Youxian Chengguanzhen;26.992;113.361;0
+Yongxing Chengguanzhen;26.124;113.129;0
+Yongfeng;29.684;111.938;0
+Yongping;28.153;110.381;0
+Yongmao;29.015;110.275;0
+Yongjiang;25.894;111.588;0
+#CN;Inner Mongolia
+Yong’an;45.813;121.641;0
+#CN;Jiangsu
+Youfang;32.129;119.844;0
+Yongxing;31.923;120.920;0
+Yongning;32.136;118.567;0
+Yongyang;31.658;119.028;0
+Yongxing;31.776;121.454;0
+Yong’an;31.638;119.634;0
+#CN;Jiangxi
+Youtian;27.512;114.793;0
+Youshui;25.443;115.670;0
+Youlan;28.580;116.150;0
+Youdunjie;29.377;116.637;0
+Youcheng;29.236;116.831;0
+Yongtai;27.943;115.442;0
+Yongshan;29.150;117.315;0
+Yongping;28.216;117.778;0
+Yongning;28.524;114.366;0
+Yonglong;25.417;115.931;0
+Yongfeng;28.419;118.214;0
+Yongfeng;26.306;115.209;0
+Yonghe;27.031;115.015;0
+Yong’an;29.765;115.790;0
+Yongquan;29.617;115.669;0
+#CN;Liaoning
+Yongling;41.708;124.821;0
+Yongfeng;42.741;123.850;0
+Yong’an;40.571;122.492;0
+#CN;Qinghai
+Youganning;34.736;101.611;0
+Youyun;34.271;99.191;0
+#CN;Shaanxi
+Yongtai;34.889;108.150;0
+Yongle;34.533;108.938;0
+Yongfeng;34.999;109.859;0
+Yongping;34.811;108.041;0
+Youhuai;34.558;109.386;0
+Youfeng;34.391;108.044;0
+Yongchuan;34.366;107.637;0
+#CN;Shanghai
+Yongfeng;31.006;121.202;0
+#CN;Shanxi
+Youzai;39.951;113.889;0
+Yonggu;35.721;111.363;0
+Yong’an;39.696;113.687;0
+Yong’an;36.658;111.566;0
+Youwei;40.163;112.346;0
+#CN;Sichuan
+Yongle;33.265;104.233;0
+Yongchang;31.666;104.437;0
+#CN;Tianjin
+Youguzhuang;39.906;117.246;15
+Yonghe;39.075;117.476;13
+Youyilu;39.077;117.198;0
+#CN;Tibet
+Yoiqag;30.611;91.859;0
+#CN;Xinjiang
+Youludu Sibage;41.552;82.392;0
+#CN;Yunnan
+Youdian;24.829;99.592;0
+Youzha;24.466;103.275;0
+Yongding;26.041;101.686;0
+Yongding;25.199;102.462;0
+Yongshan;28.236;103.634;0
+#CN;Zhejiang
+Youxi;28.740;121.099;0
+Yongquan;28.763;121.318;0
+Yongchang;29.228;119.353;0
+Youxikou;29.124;118.197;0
+Yongchang;30.038;119.732;0
+Yongjiang;29.904;121.579;0
+Yongheshi;29.973;121.045;0
+Youchegang;30.829;120.748;0
+Yongfeng;28.896;121.068;0
+#CO;Antioquia
+Yolombó;6.598;-75.011;60
+#CO;Valle del Cauca Department
+Yotoco;3.860;-76.383;84
+#DJ;Dikhil
+Yoboki;11.511;42.106;31
+#FR;Auvergne-Rhône-Alpes
+Saint-Yorre;46.066;3.464;29
+Youx;46.145;2.799;10
+#FR;Bourgogne-Franche-Comté
+Villeneuve-sur-Yonne;48.082;3.297;56
+Pont-sur-Yonne;48.283;3.202;33
+Champs-sur-Yonne;47.733;3.600;16
+Courlon-sur-Yonne;48.339;3.167;10
+Chemilly-sur-Yonne;47.898;3.561;9
+Courtois-sur-Yonne;48.227;3.255;6
+Coulanges-sur-Yonne;47.527;3.540;5
+#FR;Île-de-France
+Misy-sur-Yonne;48.361;3.090;8
+#GB;England
+Yoxall;52.767;-1.791;16
+Youlgreave;53.174;-1.690;10
+Yoxford;52.268;1.507;7
+#GN;Boké Region
+Youkounkoun;12.531;-13.122;80
+#GN;Nzérékoré Region
+Yomou;7.567;-9.263;87
+#GU;Yona
+Yona Village;13.410;144.777;65
+#HN;Olancho Department
+Yocón;15.017;-86.700;122
+#HN;Yoro Department
+Quebrada de Yoro;15.433;-87.783;9
+#ID;East Java
+Yosowilangun;-8.239;113.314;0
+#IE;Munster
+Youghal;51.950;-7.851;80
+#IL;Central District
+Karmé Yosef;31.848;34.920;17
+Gan Yoshiya;32.349;34.994;10
+#IL;Haifa
+Ramat Yoẖanan;32.793;35.122;10
+#IL;Northern District
+Yoqneam;32.655;35.114;14
+Bar Yoẖay;32.998;35.448;12
+Tel Yosef;32.556;35.399;6
+#IL;Southern District
+Yotvata;29.895;35.061;7
+Sde Yo‘av;31.646;34.677;6
+#IN;Arunachal Pradesh
+Shi Yomi;28.530;94.373;133
+#IN;Himachal Pradesh
+Yol Cantonment;32.184;76.382;120
+Yol;32.164;76.196;113
+#IR;Golestan
+Yolmeh Sālīān;37.185;54.733;41
+Yolmeh Khandān;37.020;54.499;13
+#JP;Aomori
+Yokohama;41.083;141.250;44
+Yomogita;40.980;140.655;27
+#JP;Fukuoka
+Yoshitomi;33.602;131.176;69
+#JP;Hyōgo
+Yonedacho Sendo;34.776;134.826;60
+#JP;Kagoshima
+Yotsueda;32.014;130.736;10
+#JP;Kochi
+Yoshino;33.317;133.133;60
+#JP;Nara
+Yoshino-chō;34.396;135.858;88
+#JP;Okinawa
+Yonakuni;24.467;123.000;17
+#JP;Saitama
+Yokoze;35.984;139.095;80
+#JP;Tokushima
+Yokose;33.933;134.483;48
+Yorii;33.967;134.350;46
+#JP;Tokyo
+Yotsuya;35.690;139.716;748
+Yoyogi;35.679;139.691;241
+Yōga;35.625;139.639;158
+Yokokawa;35.705;139.816;87
+#JP;Yamanashi
+Fuji-yoshida;35.485;138.811;0
+#KH;Kratie
+Phumĭ Yoŭl Toŭng;12.883;105.861;14
+#KP;P'yŏngan-bukto
+Yŏngbyŏn;39.813;125.804;96
+Yŏmju;39.893;124.598;94
+#KR;Jeollabuk-do
+Yongan;36.120;126.953;0
+#KR;North Chungcheong
+Yonghwa;36.021;127.766;0
+Yongsan;36.260;127.829;0
+#KR;Seoul
+Yongsan-dong;37.544;126.984;126
+#ML;Mopti
+Youwarou;15.368;-4.263;0
+#MM;Yangon
+Yoe Gwa;16.958;95.964;10
+#MX;Campeche
+Yohaltún;19.013;-90.314;7
+#MX;Chiapas
+Yoshib;16.845;-92.446;37
+San José Yocnajab;16.254;-92.087;18
+Yocwitz;16.985;-92.386;7
+Yok Pokitiok;17.258;-92.444;7
+Yolonan;16.830;-92.617;5
+#MX;Chihuahua
+Yoquivo;27.019;-107.537;8
+#MX;Guerrero
+Yoloxóchitl;16.816;-98.686;32
+Yoloxóchitl (Santiago Yoloxóchitl);17.006;-98.222;6
+#MX;Hidalgo
+Yolotepec;20.390;-99.078;25
+Yonthe Chico;20.408;-99.328;7
+#MX;Michoacán
+Yoricostio (La Villita);19.340;-101.411;10
+#MX;México
+San Antonio Yondejé (Yondejé);19.833;-99.744;10
+San Ildefonso (San Ildefonso Yolotepec);19.937;-99.838;8
+#MX;Oaxaca
+San Mateo Yoloxochitlán;18.143;-96.869;26
+Santiago Yolomécatl;17.472;-97.570;19
+Yogana;16.462;-96.788;13
+Santiago Yosondúa;16.876;-97.576;13
+San Francisco Yovego;17.551;-96.224;9
+Magdalena Yodocono de Porfirio Díaz;17.385;-97.355;9
+Santo Domingo Yojovi;17.299;-96.210;9
+San Antonio Yodonduza Monteverde;17.502;-97.730;8
+Santa María Yosocani;16.430;-97.869;8
+Yosobee;17.244;-97.693;8
+San Francisco Yosocuta;17.746;-97.818;8
+San Pedro Yólox;17.589;-96.552;8
+Santo Domingo Yolotepec;17.812;-97.955;8
+San Miguel Yogovana;16.278;-96.631;6
+San Vicente Yogodoy;16.069;-96.617;6
+Yojuela;16.268;-96.411;6
+San Miguel Yotao;17.371;-96.337;5
+San Juan Yosocani;16.434;-97.900;5
+Santo Domingo Yodohino;17.617;-97.683;4
+#MX;Puebla
+Yopi;19.827;-97.380;10
+Yohualichan;20.062;-97.503;6
+#MX;Querétaro
+Yosphí;20.171;-99.952;14
+#MX;Tabasco
+Yoloxóchitl 2da. Sección (San Severo);18.069;-93.254;6
+#MX;Yucatán
+Yotholin;20.328;-89.454;23
+Yobain;21.234;-89.115;18
+Yokdzonot;20.710;-88.732;8
+#PE;San Martín Department
+Yorongos;-6.140;-77.144;0
+#PH;Mimaropa
+Yook;13.226;121.964;28
+#PK;Gilgit-Baltistan
+Yougu;35.184;76.159;60
+#SL;Northern Province
+Yonibana;8.443;-12.239;36
+#SN;Kolda
+Saré Yoba Diéga;12.766;-15.107;36
+Médina-Yorofoula;13.300;-14.717;30
+#TH;Trang
+Na Yong;7.562;99.695;0
+#TN;Kef Governorate
+Sakiet Sidi Youssef;36.223;8.355;64
+#TR;Adıyaman Province
+Yolaltı;37.898;38.633;6
+Yoldüzü;37.585;37.907;5
+#TR;Aydın
+Yöre;37.932;28.529;7
+Yolboyu;37.630;28.028;5
+#TR;Batman
+Yolağzı;37.525;41.353;26
+Yontukyazı;37.884;41.329;8
+#TR;Canakkale
+Yolindi;40.143;27.369;8
+#TR;Diyarbakır Province
+Yolbulan;38.230;39.626;7
+Yolboyu;37.898;40.001;0
+Yoğun;38.099;39.513;0
+#TR;Elazığ
+Yoğunbilek;38.505;40.189;8
+#TR;Gaziantep
+Yolbaşı;36.853;36.647;7
+#TR;Kırklareli
+Yoğuntaş;41.831;27.070;0
+#TR;Malatya
+Yoncalı;39.009;38.253;0
+#TR;Mardin
+Yolbaşı;37.387;41.317;54
+Yolbilen;37.090;41.339;6
+#TR;Van
+Yoldöndü;38.391;42.803;5
+#TR;Zonguldak Province
+Yolgeçen;41.452;32.153;6
+#TR;Şanlıurfa
+Yönlü;36.979;38.383;8
+Yolbaşı;36.917;39.476;6
+#UA;Chernivtsi
+Yordaneshty;48.105;25.810;23
+#UA;Donetsk
+Nyu-York;48.330;37.841;97
+#UA;Kirovohrad
+Yosypivka;48.359;30.212;16
+Yosypivka;48.251;30.795;6
+#UA;Odesa
+Yosypivka;46.407;30.436;14
+Yosypivka;47.327;29.604;9
+Yosypivka;48.043;29.918;6
+#US;Alabama
+York;32.486;-88.296;24
+#US;Arizona
+Youngtown;33.594;-112.303;66
+Young;34.101;-110.964;7
+York;32.911;-109.195;6
+#US;California
+Yosemite Lakes;37.191;-119.773;50
+Yokuts Valley;36.740;-119.247;32
+Yountville;38.402;-122.361;30
+Yosemite Valley;37.741;-119.578;10
+#US;Florida
+Youngstown;30.364;-85.438;43
+#US;Georgia
+Young Harris;34.933;-83.847;13
+Yonah;34.641;-83.754;5
+#US;Indiana
+Yorktown;40.174;-85.494;112
+#US;Louisiana
+Youngsville;30.100;-91.990;120
+#US;Maine
+York Beach;43.171;-70.609;129
+York Harbor;43.137;-70.646;30
+#US;Minnesota
+Norwood Young America;44.774;-93.922;37
+New York Mills;46.518;-95.376;12
+#US;Nebraska
+York;40.868;-97.592;79
+#US;New Jersey
+Yorketown;40.308;-74.338;65
+#US;New York
+East New York;40.667;-73.882;1732
+Jefferson Valley-Yorktown;41.318;-73.801;141
+New York Mills;43.105;-75.291;33
+Yorkville;43.113;-75.271;26
+Youngstown;43.247;-79.050;19
+Yorktown Heights;41.271;-73.778;18
+Yorkshire;42.530;-78.473;12
+York Hamlet;42.870;-77.887;5
+#US;North Carolina
+Youngsville;36.025;-78.474;12
+#US;Ohio
+Youngstown;41.100;-80.650;646
+Yorkville;40.155;-80.710;10
+#US;Oregon
+Yoncalla;43.598;-123.283;11
+#US;Pennsylvania
+East York;39.974;-76.686;88
+Yorktown;39.973;-75.153;59
+West York;39.953;-76.751;46
+Youngwood;40.240;-79.577;30
+North York;39.978;-76.733;20
+Yorklyn;39.992;-76.646;19
+Youngsville;40.781;-75.477;17
+Youngsville;41.852;-79.319;17
+Yoe;39.909;-76.637;10
+York Springs;40.009;-77.116;8
+York Haven;40.111;-76.716;7
+#US;South Carolina
+York;34.994;-81.242;80
+#US;Texas
+Yoakum;29.288;-97.152;60
+Yorktown;28.981;-97.503;21
+#US;Virginia
+Yorkshire;38.793;-77.448;75
+Yorktown;37.239;-76.509;2
+#UZ;Fergana
+Yozyovon;40.661;71.744;0
+
+yong ji;Yongji;CN
+yo ling;Yulin;CN
+yoglinz;Yulin;CN
+yong zhou;Yongzhou;CN
+yongjia;Wenzhou;CN
+yong kong su;Yangjiang;CN
+yongkang;Guli;CN
+yongding;Zhangjiajie;CN
+yong ding;Zhangjiajie;CN
+yochau;Yueyang;CN
+yochow;Yueyang;CN
+youchou;Yueyang;CN
+youchow;Yueyang;CN
+yog yakaleuta;Yogyakarta;ID
+yodapura;Jodhpur;IN
+yodhapura;Jodhpur;IN
+yoa koa suk a;Yokosuka;JP
+yokoseuka si;Yokosuka;JP
+yoa koa ha ma;Yokohama;JP
+yokkaiti;Yokkaichi;JP
+yokkaitsi;Yokkaichi;JP
+yoskaichi si;Yokkaichi;JP
+yoch on;Yeosu;KR
+yosu;Yeosu;KR
+yong zhen;Vientiane;LA
+yolla;Yola;NG
+yora;Yola;NG
+yosikaleuolla;Yoshkar-Ola;RU
+yorcholli;Naberezhnyye Chelny;RU
+yohateborya;Gothenburg;SE
+yotebori;Gothenburg;SE
+yong kang;Yongkang;TW
+youngs point;Newark;US
+york berri;New York City;US
+yonckers;Yonkers;US
+yongkeoseu;Yonkers;US
+yonkazu;Yonkers;US
+you dan he zhi;Kariega;ZA
+you tan hei ge;Kariega;ZA
+yohannesburg;Johannesburg;ZA
+yohannesburq;Johannesburg;ZA
+yok hon ni su pau;Johannesburg;ZA
+yoxannesburg;Johannesburg;ZA
+yohaneseubeogeu;Johannesburg;ZA
+yohanesuburugu;Johannesburg;ZA

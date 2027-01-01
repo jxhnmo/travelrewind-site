@@ -1,0 +1,51 @@
+#AL;Berat County
+Zgërbonjë;40.586;20.087;7
+#DZ;Adrar
+In Zghmir;27.097;-0.115;44
+#LB;North Lebanon
+Zghartā;34.397;35.895;0
+#MA;Souss-Massa
+Foum Zguid;30.088;-6.871;98
+#PL;Lower Silesia
+Zgorzelisko;51.138;17.134;120
+#PL;Subcarpathia
+Zgłobień;50.013;21.855;15
+#RO;Arges
+Zgripcești;44.938;25.077;6
+#SI;Gorje
+Zgornje Gorje;46.380;14.069;5
+#SI;Hajdina
+Zgornja Hajdina;46.406;15.838;9
+#SI;Municipality of Cerklje na Gorenjskem
+Zgornji Brnik;46.239;14.484;7
+#SI;Municipality of Duplek
+Zgornji Duplek;46.514;15.721;18
+Zgornja Voličina;46.533;15.783;6
+#SI;Municipality of Hoče–Slivnica
+Zgornje Hoče;46.492;15.623;7
+#SI;Municipality of Jezersko
+Zgornje Jezersko;46.394;14.507;6
+#SI;Municipality of Kungota
+Zgornja Kungota;46.639;15.615;5
+#SI;Municipality of Medvode
+Zgornje Pirniče;46.143;14.432;13
+#SI;Municipality of Naklo
+Zgornje Duplje;46.307;14.291;5
+#SI;Municipality of Poljčane
+Zgornje Poljčane;46.303;15.582;9
+#SI;Municipality of Slovenska Bistrica
+Zgornja Polskava;46.426;15.612;12
+Zgornja Bistrica;46.399;15.542;6
+#SI;Municipality of Sveta Ana
+Zgornja Ščavnica;46.657;15.841;5
+#SI;Municipality of Sveti Jurij v Slovenskih Goricah
+Zgornje Partinje;46.596;15.759;6
+#SI;Municipality of Šentilj
+Zgornja Velka;46.675;15.769;8
+#SI;Urban Municipality of Koper
+Zgornje Škofije;45.566;13.799;9
+#SI;Urban Municipality of Kranj
+Zgornje Bitnje;46.220;14.337;15
+Zgornja Besnica;46.267;14.283;8
+
+zghrb;Zagreb;HR

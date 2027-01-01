@@ -1,0 +1,2028 @@
+#AE;
+Abū Mūsá;25.867;55.024;42
+#AE;Abu Dhabi
+Muzayri‘;23.144;53.788;100
+#AE;Ajman
+Mushayrif;25.410;55.471;65
+#AE;Dubai
+Al Muteena;25.274;55.323;487
+Al Murar al Qadīm;25.276;55.307;198
+#AE;Sharjah
+Murbaḩ;25.276;56.363;20
+#AF;Badakhshan
+Kuran wa Munjan;36.029;70.773;0
+#AF;Badghis
+Bala Murghab;35.584;63.329;0
+#AF;Ghazni
+Muqêr;32.820;67.769;0
+#AF;Helmand
+Mūsá Qal‘ah;32.446;64.745;0
+#AF;Logar
+Muḩammad Āghah Wuluswālī;34.214;69.100;0
+#AF;Nangarhar
+Muhmand Dara;34.247;70.872;68
+#AF;Paktika
+Mutā Khān;33.240;68.866;0
+#AL;Dibër County
+Xibër-Murrizë;41.455;20.026;0
+Trebisht-Muçinë;41.411;20.536;0
+Fushë-Muhurr;41.680;20.331;0
+#AM;Aragatsotn
+Mughni;40.312;44.367;12
+#AM;Armavir
+Musaler;40.156;44.378;33
+#AM;Yerevan
+Mushavan;40.146;44.566;43
+#AO;Bengo
+Muxima;-9.520;13.958;82
+Mumbondo;-10.199;14.120;0
+#AO;Bíe
+Mutumbo;-13.181;17.397;0
+Munhango;-12.158;18.555;0
+Mumbué;-13.895;17.297;0
+Muinha;-11.864;17.514;0
+#AO;Cuando Province
+Mucusso;-18.021;21.426;0
+#AO;Cunene
+Mupa;-16.177;15.746;0
+Mucope;-16.386;14.888;0
+Ombala yo Mungu;-17.083;15.127;0
+#AO;Huambo
+Mundundo;-13.022;15.074;0
+#AO;Huíla
+Mulondo;-15.643;15.197;0
+#AO;Kwanza Sul
+Munenga;-10.023;14.637;0
+#AO;Luanda
+Mussulo;-8.945;13.075;0
+#AO;Luanda Norte
+Xá Muteba;-9.523;17.808;0
+Muvulege;-8.983;18.768;0
+Mussungue;-7.414;20.791;0
+#AO;Lunda Sul
+Muconda;-10.592;21.318;80
+Muriege;-9.907;21.215;0
+Muangueji;-9.606;20.416;0
+#AO;Malanje
+Muquixe;-9.500;16.650;0
+Mufuma;-9.107;17.049;0
+#AO;Moxico
+Mussuma Mitete;-14.201;21.911;0
+Muié;-14.356;20.412;0
+#AO;Uíge
+Mucaba;-7.262;15.078;0
+Uando Mucaba;-7.048;14.997;0
+#AO;Zaire
+Musserra;-7.615;13.035;0
+#AR;Catamarca
+Mutquin;-28.315;-66.148;11
+#AR;Santa Fe
+Villa Mugueta;-33.311;-61.055;28
+#AT;Burgenland
+Müllendorf;47.839;16.463;15
+Mühlgraben;46.887;16.039;4
+#AT;Carinthia
+Mühldorf;46.860;13.354;9
+#AT;Lower Austria
+Münchendorf;48.033;16.383;32
+Muckendorf an der Donau;48.332;16.155;12
+Münichsthal;48.383;16.467;7
+Mühling;48.102;15.132;7
+Mühlgang;48.141;15.615;6
+Muthmannsdorf;47.838;16.110;5
+Muggendorf;47.911;15.935;3
+Mühldorf;48.374;15.347;3
+#AT;Salzburg
+Mühlbach am Hochkönig;47.377;13.129;13
+Mühlbach;47.917;13.017;6
+Muntigl;47.853;13.014;5
+Muhr;47.099;13.498;0
+#AT;Styria
+Mürzzuschlag;47.607;15.672;54
+Sankt Lorenzen im Mürztal;47.483;15.367;26
+Murau;47.111;14.169;20
+Mühldorf bei Feldbach;46.939;15.908;20
+Mitterdorf im Mürztal;47.533;15.517;19
+Sankt Marein im Mürztal;47.467;15.367;15
+Mureck;46.708;15.775;15
+Mürzhofen;47.483;15.383;10
+Muttendorf;46.933;15.367;8
+Sankt Lorenzen ob Murau;47.097;14.095;6
+Sankt Georgen ob Murau;47.105;14.101;3
+Mühlen;47.031;14.508;3
+Mürzsteg;47.676;15.491;1
+Neuberg an der Mürz;47.664;15.572;0
+Allerheiligen im Mürztal;47.482;15.404;0
+#AT;Tyrol
+Mühlau;47.283;11.400;57
+Münster;47.422;11.834;36
+Mutters;47.233;11.383;17
+Mühlgraben;47.667;12.183;8
+Musau;47.532;10.673;4
+Mühlbachl;47.133;11.450;1
+#AT;Upper Austria
+Münzkirchen;48.483;13.567;19
+Hagenberg im Mühlkreis;48.368;14.517;19
+Aigen im Mühlkreis;48.646;13.971;19
+Haslach an der Mühl;48.576;14.040;18
+Mühldorf;47.897;13.950;16
+Munderfing;48.070;13.182;14
+Lembach im Mühlkreis;48.495;13.895;14
+Sankt Martin im Mühlkreis;48.416;14.038;13
+Neumarkt im Mühlkreis;48.428;14.484;13
+Münzbach;48.267;14.710;11
+Rainbach im Mühlkreis;48.558;14.474;10
+Schönau im Mühlkreis;48.395;14.730;9
+Reichenau im Mühlkreis;48.457;14.349;9
+Hofkirchen im Mühlkreis;48.483;13.810;8
+Sankt Veit im Mühlkreis;48.468;14.164;8
+Mühlbach;48.305;14.187;7
+Peilstein im Mühlviertel;48.617;13.895;6
+Neustift im Mühlkreis;48.529;13.756;5
+Allerheiligen im Mühlkreis;48.302;14.651;4
+Sankt Gotthard im Mühlkreis;48.380;14.132;3
+Ottenschlag im Mühlkreis;48.466;14.385;2
+Haibach im Mühlkreis;48.444;14.344;1
+Sonnberg im Mühlkreis;48.461;14.312;0
+#AT;Vorarlberg
+Muntlix;47.283;9.659;17
+#AU;New South Wales
+Mudgee;-32.594;149.587;115
+Murwillumbah;-28.327;153.393;71
+Lake Munmorah;-33.197;151.582;51
+Mullumbimby;-28.552;153.500;36
+Murrumbateman;-34.972;149.030;32
+Mulwala;-35.985;146.005;23
+Mulgoa;-33.838;150.650;18
+South Murwillumbah;-28.339;153.400;11
+Murrurundi;-31.764;150.836;10
+Murrays Beach;-33.117;151.621;6
+Mungindi;-28.977;148.988;6
+Mulbring;-32.905;151.485;6
+Mullaway;-30.080;153.196;6
+Mullion Creek;-33.125;149.128;5
+Mullumbimby Creek;-28.547;153.436;5
+#AU;Northern Territory
+Muirhead;-12.359;130.894;24
+#AU;Queensland
+Mudgeeraba;-28.083;153.367;135
+Murrumba Downs;-27.267;153.011;105
+Murarrie;-27.463;153.098;42
+Mundingburra;-19.299;146.794;36
+Munruben;-27.746;153.031;28
+Mudjimba;-26.615;153.099;27
+Murgon;-26.242;151.940;24
+Murray;-19.318;146.795;17
+Mundoolun;-27.899;153.071;15
+Mundubbera;-25.593;151.302;13
+Mulambin;-23.188;150.789;11
+Murphys Creek;-27.464;152.055;6
+#AU;South Australia
+Murray Bridge;-35.120;139.273;145
+Munno Para West;-34.657;138.671;58
+Munno Para;-34.668;138.701;37
+#AU;Victoria
+Mulgrave;-37.928;145.177;199
+Murrumbeena;-37.900;145.067;98
+Murchison;-36.619;145.217;9
+Murtoa;-36.620;142.467;9
+#AU;Western Australia
+Mullaloo;-31.779;115.737;58
+Murdoch;-32.070;115.838;44
+Munster;-32.142;115.798;43
+Mundaring;-31.902;116.168;30
+Mundijong;-32.292;115.986;12
+Muchea;-31.582;115.972;9
+Mullewa;-28.540;115.512;5
+#AZ;Hacıqabul
+Mughan;40.099;48.819;44
+#AZ;Şǝmkir
+Muxtariyyat;40.819;46.105;31
+#BD;Mymensingh Division
+Muslimpur;24.675;91.202;14
+Muradpur;24.647;91.200;10
+#BE;Flanders
+Muizen;51.011;4.514;54
+Munsterbilzen;50.889;5.526;45
+Munkzwalm;50.877;3.735;21
+Mullem;50.897;3.605;7
+Munte;50.944;3.743;6
+#BE;Wallonia
+Musson;49.558;5.705;42
+Mussy-la-Ville;49.570;5.662;17
+Muno;49.716;5.172;6
+#BI;Bubanza
+Muzinda;-3.262;29.421;0
+#BI;Bujumbura Rural
+Mugongomanga;-3.469;29.545;32
+#BI;Gitega
+Muramvya;-3.268;29.616;84
+#BI;Muyinga
+Muyinga;-2.845;30.341;149
+#BN;
+Kampong Mulaut;4.867;114.833;60
+#BN;Brunei-Muara District
+Muara;5.027;115.069;25
+#BR;Alagoas
+Santana do Mundaú;-9.168;-36.222;116
+#BR;Amapá
+Ressaca do Muca;0.009;-51.080;120
+#BR;Bahia
+Mucugê;-13.008;-41.372;121
+Mulungu do Morro;-11.966;-41.639;107
+Muquém do São Francisco;-12.066;-43.549;104
+Muniz Ferreira;-13.003;-39.110;72
+#BR;Ceará
+Mucambo;-3.909;-40.747;137
+Mulungu;-4.306;-38.996;106
+#BR;Espírito Santo
+Muqui;-20.952;-41.346;137
+Mucurici;-18.093;-40.516;55
+#BR;Goiás
+Mundo Novo;-13.776;-50.281;62
+Mutunópolis;-13.732;-49.275;36
+#BR;Mato Grosso
+Novo Mundo;-9.950;-55.198;64
+Novo Mundo;-9.976;-55.178;0
+#BR;Mato Grosso do Sul
+Porto Murtinho;-21.699;-57.883;129
+#BR;Minas Gerais
+Coronel Murta;-16.619;-42.182;82
+Munhoz;-22.613;-46.361;75
+Patrocínio do Muriaé;-21.152;-42.215;56
+#BR;Paraná
+Munhoz de Melo;-23.148;-51.774;40
+#BR;Paraíba
+Mulungu;-7.024;-35.462;88
+#BR;Piauí
+Jardim do Mulato;-6.099;-42.630;42
+Murici dos Portelas;-3.324;-42.090;0
+#BR;Rio Grande do Sul
+Muçum;-29.165;-51.868;46
+Muitos Capões;-28.314;-51.182;29
+Muliterno;-28.329;-51.767;17
+#BR;Rio de Janeiro
+Laje do Muriaé;-21.206;-42.123;76
+#BR;Santa Catarina
+Lauro Müller;-28.393;-49.397;144
+#BR;Sergipe
+Muribeca;-10.427;-36.959;78
+#BR;São Paulo
+Murutinga do Sul;-20.993;-51.278;37
+#BR;Tocantins
+Muricilândia;-7.146;-48.610;35
+#CA;British Columbia
+Murrayville;49.083;-122.617;114
+Musqueam;49.228;-123.193;16
+#CA;Newfoundland and Labrador
+Mundy Pond;47.549;-52.746;64
+Musgrave Harbour;49.450;-53.965;9
+Musgravetown;48.406;-53.888;6
+#CA;Nova Scotia
+Musquodoboit Harbour;44.783;-63.149;17
+Mulgrave Park;44.669;-63.601;7
+Mulgrave;45.612;-61.391;6
+#CA;Ontario
+Munster;45.165;-75.940;11
+#CA;Quebec
+Murdochville;48.958;-65.501;8
+#CH;Aargau
+Muri;47.274;8.339;65
+Muhen;47.336;8.055;34
+Murgenthal;47.271;7.839;30
+Mumpf;47.546;7.921;14
+Mühlau;47.229;8.389;10
+#CH;Basel-Landschaft
+Münchenstein;47.518;7.610;116
+#CH;Bern
+Muri;46.931;7.487;131
+Münsingen;46.873;7.561;109
+Münchenbuchsee;47.022;7.450;98
+Mühleberg;46.955;7.261;27
+Müntschemier;46.995;7.146;13
+Mühlethurnen;46.813;7.509;13
+Münchenwiler;46.913;7.126;0
+#CH;Fribourg
+Murten/Morat;46.928;7.117;58
+#CH;Grisons
+Müstair;46.627;10.446;8
+#CH;Saint Gallen
+Muolen;47.521;9.325;11
+#CH;Schwyz
+Muotathal;46.977;8.765;35
+#CH;Thurgau
+Münchwilen;47.477;8.997;56
+Müllheim;47.602;9.004;25
+Münsterlingen;47.632;9.233;25
+#CH;Ticino
+Muralto;46.173;8.802;28
+#CH;Valais
+Mund;46.315;7.941;6
+#CH;Zurich
+Zürich (Kreis 8) / Mühlebach;47.357;8.557;56
+Wädenswil / Leihof-Mühlebach;47.224;8.671;18
+Mühlehalde;47.283;8.534;12
+Greifensee / Müllerwis / Seilerwis;47.370;8.682;11
+Glattbrugg / Zentrum Müllacker;47.434;8.569;9
+#CL;Los Lagos Region
+Los Muermos;-41.396;-73.462;79
+#CM;South-West
+Mundemba;4.948;8.872;119
+#CN;Anhui
+Muta;29.776;117.050;0
+#CN;Beijing
+Mulin;40.243;116.782;0
+#CN;Chongqing
+Muliang;29.216;107.022;68
+Muye;29.256;108.988;53
+#CN;Fujian
+Muyang;27.061;119.521;0
+Muyun;27.061;119.541;0
+#CN;Gansu
+Mu’er;34.566;103.585;94
+Mu’er;34.257;104.342;57
+Muxihe;33.757;101.245;36
+Mubo;36.446;107.436;0
+#CN;Guangdong
+Muzhou;22.458;113.161;0
+Muge;23.518;112.171;0
+Mugang;23.068;112.415;0
+#CN;Guizhou
+Mulong;27.729;109.069;5
+Mushu;28.383;109.260;0
+Muhuang;28.088;108.690;0
+#CN;Hebei
+Mucun;38.410;114.683;0
+#CN;Heilongjiang
+Muleng;44.520;130.251;0
+Mulan;45.947;128.037;0
+Nuwen Muren;46.751;123.601;0
+#CN;Henan
+Mucheng;35.097;113.400;0
+Muzhijie;33.962;112.165;0
+Muye;35.323;113.883;0
+#CN;Hubei
+Muyu;31.472;110.387;91
+Muzidian;31.190;115.360;0
+Mugang;29.723;115.246;0
+Muzi;31.229;113.547;0
+Mulan;31.100;114.455;0
+#CN;Hunan
+Muxi;28.092;110.589;0
+Mujiangping;28.050;109.721;0
+Muyun;28.033;112.977;0
+Mutangyuan;29.016;111.550;0
+#CN;Inner Mongolia
+Muyuan;49.401;121.124;0
+Changhan Mutai;41.261;111.338;0
+#CN;Jiangsu
+Muxu;34.392;119.112;0
+Mudian;32.918;118.608;0
+Mufushan;32.114;118.773;0
+#CN;Jiangxi
+Mulan;26.496;116.390;0
+#CN;Liaoning
+Muyuzi;41.382;124.955;0
+Muqi;41.772;124.620;0
+Muniu;40.658;123.226;0
+Xiguantun Muguzu Manzuxiang;42.575;123.165;0
+#CN;Qinghai
+Muri;38.133;99.067;0
+#CN;Shaanxi
+Muhuguan;34.044;109.577;0
+Muzhai;34.366;109.368;0
+Muyi;34.388;107.439;0
+#CN;Shandong
+Muyudian;37.030;120.753;0
+Mudan;35.246;115.433;0
+#CN;Sichuan
+Muxi;28.960;103.901;0
+Muping;30.370;102.812;0
+Mumen;32.110;106.526;0
+#CN;Tibet
+Mu;29.287;89.766;0
+#CN;Xinjiang
+Muhur;43.200;82.633;0
+#CN;Yunnan
+Mugan;28.167;103.967;0
+Muzeng;26.052;102.479;0
+#CN;Zhejiang
+Muli;28.449;120.341;0
+#CO;Antioquia
+Mutatá;7.244;-76.436;126
+Murindó;6.981;-76.821;24
+#CO;Boyacá
+Muzo;5.535;-74.108;80
+#CO;Casanare Department
+Municipio Hato Corozal;6.157;-71.764;114
+#CO;Norte de Santander Department
+Mutiscua;7.301;-72.747;9
+#CO;Tolima Department
+Murillo;4.874;-75.172;19
+#CZ;Central Bohemia
+Mukařov;49.991;14.742;13
+Mutějovice;50.194;13.710;8
+#CZ;South Moravian
+Mutěnice;48.904;17.029;37
+#DE;Baden-Wurttemberg
+Stuttgart Mühlhausen;48.842;9.230;261
+Münsingen;48.411;9.497;145
+Murrhardt;48.982;9.570;143
+Steinheim an der Murr;48.968;9.277;114
+Mühlhausen;49.249;8.727;82
+Uhldingen-Mühlhofen;47.733;9.250;80
+Murg;47.555;8.022;68
+Mutlangen;48.826;9.797;64
+Muggensturm;48.867;8.283;62
+Murr;48.962;9.259;61
+Sulzbach an der Murr;49.003;9.500;55
+Münstertal/Schwarzwald;47.855;7.784;52
+Munderkingen;48.236;9.644;52
+Mudau;49.534;9.204;51
+Mulfingen;49.340;9.801;39
+Mühlhausen-Ehingen;47.811;8.812;37
+Mühlheim an der Donau;48.031;8.884;36
+Kirchberg an der Murr;48.943;9.341;36
+Mühlheim am Bach;48.379;8.697;35
+Mundelsheim;49.001;9.208;32
+Mühlingen;47.917;9.017;24
+Müllheim-Feldberg;47.774;7.641;19
+Ebersbach-Musbach;47.967;9.583;18
+Mühlenbach;48.250;8.117;17
+Mühlhausen;48.577;9.657;10
+#DE;Bavaria
+Grafing bei München;48.046;11.968;139
+Kirchheim bei München;48.177;11.756;121
+Murnau am Staffelsee;47.681;11.201;120
+Münchberg;50.190;11.788;116
+Münnerstadt;50.246;10.202;80
+Münsing;47.900;11.367;40
+Münchsmünster;48.767;11.683;29
+Muhr am See;49.154;10.718;22
+Münsterhausen;48.310;10.455;21
+Munningen;48.917;10.600;18
+Mühlhausen;49.754;10.776;17
+Münchsteinach;49.639;10.595;15
+Münster;48.229;10.636;11
+Münster;48.623;10.902;0
+Mühlhausen;49.169;11.447;0
+#DE;Brandenburg
+Müncheberg;52.507;14.137;72
+Mühlberg;51.435;13.222;48
+Müllrose;52.247;14.418;45
+Münchehofe;52.147;13.834;6
+#DE;Hesse
+Münster;49.923;8.868;140
+Münzenberg;50.453;8.774;56
+Münchhausen;50.961;8.718;36
+#DE;Lower Saxony
+Mühlenberg;52.343;9.691;74
+Müden;52.528;10.360;56
+Groß Munzel;52.366;9.478;12
+Mulsum;53.667;8.550;5
+#DE;Mecklenburg-Vorpommern
+Seeheilbad Graal-Müritz;54.251;12.251;42
+Mühl Rosin;53.764;12.214;12
+Mühlen Eichsen;53.758;11.250;11
+Murchin;53.907;13.742;9
+Mustin;53.695;11.973;5
+#DE;North Rhine-Westphalia
+Mülheim;50.966;7.004;417
+Bad Münstereifel;50.557;6.764;51
+#DE;Rheinland-Pfalz
+Mutterstadt;49.441;8.356;124
+Mülheim-Kärlich;50.385;7.499;105
+Mudersbach;50.825;7.943;64
+Bad Münster am Stein-Ebernburg;49.812;7.845;39
+Münstermaifeld;50.246;7.362;34
+Münchweiler an der Rodalb;49.218;7.703;30
+Münster-Sarmsheim;49.943;7.894;30
+Rieschweiler-Mühlbach;49.233;7.500;22
+Münchweiler an der Alsenz;49.550;7.883;13
+Glan-Münchweiler;49.472;7.442;12
+Müschenbach;50.683;7.783;11
+Mülheim;49.913;7.019;9
+Mudenbach;50.667;7.733;8
+Mündersbach;50.606;7.734;8
+Müllenbach;50.221;7.066;7
+Müden;50.185;7.339;7
+Mürlenbach;50.150;6.600;6
+Münsterappel;49.733;7.883;5
+Mudershausen;50.283;8.033;5
+Müllenbach;50.317;6.917;5
+Mutterschied;49.983;7.567;4
+Münchwald;49.900;7.683;3
+Münk;50.300;7.033;3
+Münchweiler am Klingbach;49.150;7.967;2
+Mückeln;50.083;6.917;2
+Mützenich;50.250;6.267;1
+Mülbach;49.969;6.405;1
+Mühlpfad;50.121;7.555;1
+Musweiler;50.010;6.801;1
+Muxerath;49.983;6.267;1
+Müsch;50.383;6.833;0
+#DE;Saxony
+Mülsen;50.750;12.567;125
+Mügeln;51.236;13.046;49
+Bad Muskau;51.551;14.712;40
+Mulda;50.808;13.415;29
+Mutzschen;51.262;12.891;24
+Mühlau;50.900;12.767;23
+Mühltroff;50.539;11.928;18
+Mücka;51.317;14.700;13
+Muldenhammer;50.450;12.483;0
+#DE;Saxony-Anhalt
+Mücheln;51.297;11.808;64
+Muldenstein;51.672;12.345;22
+Mühlanger;51.850;12.750;15
+Muschwitz;51.193;12.121;12
+Mühlbeck;51.639;12.381;10
+Mützel;52.379;12.175;6
+#DE;Schleswig-Holstein
+Münsterdorf;53.902;9.541;19
+Munkbrarup;54.803;9.565;11
+Müssen;53.492;10.564;10
+Mustin;53.688;10.882;7
+Mucheln;54.248;10.442;6
+Mühbrook;54.157;10.012;5
+Mühlenbarbek;53.958;9.667;4
+Mühlenrade;53.596;10.488;2
+#DE;State of Berlin
+Müggelheim;52.411;13.664;65
+#DE;Thuringia
+Münchenbernsdorf;50.821;11.932;34
+Mülverstedt;51.117;10.500;7
+Mumsdorf;51.063;12.267;5
+#DK;South Denmark
+Munkebo;55.456;10.554;55
+#EC;Cotopaxi
+Mulaló;-0.781;-78.575;0
+#EC;El Oro
+Muluncay;-3.636;-79.636;0
+#EC;Esmeraldas
+Muisne;0.610;-80.019;134
+#EE;Harjumaa
+Mustamäe;59.405;24.681;680
+Muraste;59.454;24.444;20
+Muuga;59.490;24.946;6
+#EE;Jõgevamaa
+Mustvee;58.849;26.940;17
+#EE;Pärnumaa
+Mustla;58.134;25.100;9
+#EE;Viljandimaa
+Mustla;58.233;25.867;8
+#EG;Cairo
+Masākin Shirkat Abū al Wafā lil Muqāwalāt wa al Istithmār al ‘Aqārī;30.033;31.296;26
+#EG;Kafr el-Sheikh
+Munshāt ‘Alī Āghā;31.158;30.702;38
+#ES;Andalusia
+Murtas;36.885;-3.109;7
+#ES;Aragon
+La Muela;41.580;-1.117;55
+Muel;41.466;-1.085;11
+Muniesa;41.033;-0.811;7
+Munébrega;41.252;-1.706;4
+Murero;41.160;-1.483;1
+#ES;Asturias
+Muros de Nalón;43.543;-6.103;18
+#ES;Balearic Islands
+Muro;39.737;3.056;66
+#ES;Basque Country
+Mutriku;43.306;-2.385;47
+Murgia;42.957;-2.819;23
+Mundaka;43.408;-2.699;19
+Mutiloa;43.023;-2.273;2
+San Julián de Muskiz;43.333;-3.100;0
+Muxika;43.289;-2.689;0
+#ES;Canary Islands
+Punta de Mujeres;29.147;-13.448;11
+#ES;Castille and León
+Mansilla de las Mulas;42.499;-5.417;18
+Muelas del Pan;41.521;-5.970;8
+Mucientes;41.743;-4.762;6
+Murias de Paredes;42.850;-6.192;6
+Muñana;40.590;-5.014;5
+Muga de Sayago;41.388;-6.198;5
+Muñogalindo;40.603;-4.899;4
+Martín Muñoz de las Posadas;40.995;-4.597;4
+Muñopedro;40.888;-4.472;4
+San Muñoz;40.783;-6.128;3
+Muelas de los Caballeros;42.128;-6.337;2
+Muñoveros;41.172;-3.952;2
+Martín Muñoz de la Dehesa;41.067;-4.687;2
+San Cebrián de Mudá;42.893;-4.387;2
+Avellanosa de Muñó;41.983;-3.826;1
+Muñosancho;40.921;-5.036;1
+Muñico;40.707;-5.027;1
+Muñomer del Peco;40.859;-4.880;1
+Gutierre-Muñoz;40.983;-4.638;1
+Muñotello;40.542;-5.042;1
+Muñopepe;40.634;-4.819;1
+Mudá;42.875;-4.394;1
+Muriel de la Fuente;41.723;-2.860;1
+Muñogrande;40.822;-4.922;1
+Muriel Viejo;41.783;-2.915;1
+Hoyos de Miguel Muñoz;40.392;-5.067;0
+Olmillos de Muñó;42.203;-3.939;0
+Barrio de Muñó;42.176;-4.007;0
+Palazuelos de Muñó;42.197;-3.990;0
+#ES;Castille-La Mancha
+Pedro Muñoz;39.403;-2.947;78
+Santa Cruz de Mudela;38.642;-3.466;48
+Munera;39.042;-2.481;40
+Muduex;40.829;-2.959;1
+Castellar de la Muela;40.819;-1.759;0
+#ES;Catalonia
+Arenys de Munt;41.614;2.540;88
+Mura;41.699;1.976;2
+Sant Llorenç de la Muga;42.320;2.789;0
+Muntanyola;41.883;2.183;0
+#ES;Galicia
+Muros;42.776;-9.060;100
+Mugardos;43.460;-8.255;55
+Mugia;43.104;-9.218;47
+San Pedro de Muiños;41.954;-7.978;20
+Muras;43.467;-7.724;9
+#ES;La Rioja
+Murillo de Río Leza;42.401;-2.325;12
+Munilla;42.189;-2.295;1
+Muro de Aguas;42.134;-2.112;1
+Muro en Cameros;42.225;-2.530;0
+#ES;Murcia
+Fuente-Álamo de Murcia;37.724;-1.170;95
+#ES;Navarre
+Murchante;42.032;-1.656;33
+Murillo el Fruto;42.393;-1.460;7
+Murillo el Cuende;42.396;-1.630;7
+Muruzábal;42.691;-1.769;3
+Murieta;42.656;-2.155;3
+#ES;Valencia
+Muro del Alcoy;38.781;-0.436;80
+Museros;39.567;-0.350;46
+Murla;38.760;-0.082;5
+#FI;Central Finland
+Muurame;62.133;25.667;107
+Multia;62.417;24.783;14
+#FI;Lapland
+Muonio;67.955;23.683;23
+#FI;North Ostrobothnia
+Muhos;64.808;25.993;82
+Muhos;64.767;26.100;0
+#FI;Pirkanmaa
+Multisilta;61.438;23.751;24
+Muotiala;61.477;23.820;18
+#FI;Southwest Finland
+Muurla;60.350;23.283;15
+#FI;Uusimaa
+Munkkiniemi;60.199;24.878;173
+Vanha munkkiniemi;60.198;24.876;93
+Munkkivuori;60.206;24.876;50
+Muurala;60.213;24.643;31
+Munkkisaari;60.157;24.928;12
+#FM;Chuuk
+Murilo;8.692;152.339;6
+Tonoas Municipal Building;7.376;151.884;0
+#FM;Pohnpei State
+Madolenihm Municipality Government;6.835;158.299;0
+#FR;Auvergne-Rhône-Alpes
+La Mulatière;45.728;4.812;72
+Saint-Bonnet-de-Mure;45.690;5.029;59
+La Mure;44.901;5.789;52
+Saint-Laurent-de-Mure;45.686;5.045;48
+Saint-Jean-de-Muzols;45.082;4.814;25
+Murat;45.110;2.869;23
+La Murette;45.379;5.542;18
+La Muraz;46.123;6.204;8
+Mûres;45.806;6.038;7
+Murianette;45.191;5.819;7
+Murol;45.573;2.943;6
+#FR;Brittany
+Muzillac;47.553;-2.482;43
+Mûr-de-Bretagne;48.201;-2.986;22
+Noyal-Muzillac;47.592;-2.457;21
+Muel;48.127;-2.159;7
+#FR;Centre-Val de Loire
+Mur-de-Sologne;47.412;1.608;12
+Muides-sur-Loire;47.670;1.527;12
+#FR;Corsica
+Murato;42.578;9.327;6
+#FR;Grand Est
+Mutzig;48.540;7.456;63
+Mundolsheim;48.642;7.714;56
+Munster;48.040;7.139;52
+Muizon;49.275;3.891;23
+Muttersholtz;48.268;7.536;18
+Munchhouse;47.869;7.452;15
+Mussy-sur-Seine;47.978;4.497;13
+Mussig;48.230;7.520;12
+Muntzenheim;48.101;7.476;10
+Muespach-le-Haut;47.547;7.402;8
+Luttenbach-près-Munster;48.032;7.117;8
+Muhlbach-sur-Munster;48.026;7.082;8
+Muhlbach-sur-Bruche;48.515;7.298;7
+#FR;Hauts-de-France
+Muille-Villette;49.728;3.068;8
+Acy-en-Multien;49.104;2.955;8
+Muirancourt;49.644;3.010;5
+Rouvres-en-Multien;49.117;3.033;5
+#FR;New Aquitaine
+Mussidan;45.035;0.365;30
+Saint-Médard-de-Mussidan;45.044;0.346;16
+Mugron;43.750;-0.752;15
+Muron;46.035;-0.829;11
+#FR;Normandy
+Muids;49.223;1.290;9
+Muzy;48.774;1.348;8
+Muneville-le-Bingard;49.121;-1.480;5
+#FR;Occitanie
+Murviel-lès-Béziers;43.433;3.133;28
+Mudaison;43.646;4.039;25
+Murviel-lès-Montpellier;43.605;3.737;14
+Mus;43.740;4.201;12
+Murat-sur-Vèbre;43.685;2.855;9
+Mur-de-Barrez;44.843;2.661;8
+Labastide-Murat;44.647;1.567;7
+#FR;Pays de la Loire
+Mûrs-Erigné;47.396;-0.553;54
+Mulsanne;47.912;0.248;48
+#FR;Île-de-France
+May-en-Multien;49.072;3.023;9
+#GB;England
+Kirby Muxloe;52.630;-1.228;97
+Murton;54.818;-1.390;74
+Mulbarton;52.559;1.233;33
+Mundesley;52.878;1.430;28
+Much Wenlock;52.596;-2.557;22
+Much Hadham;51.854;0.072;20
+Mullion;50.027;-5.242;20
+Mundford;52.509;0.650;18
+North Muskham;53.120;-0.811;10
+Murrow;52.643;0.027;8
+Mursley;51.950;-0.812;6
+Musbury;50.747;-3.032;5
+Murton;53.966;-1.011;4
+Muggleswick;54.833;-1.933;0
+Much Birch;51.971;-2.723;0
+Great Munden;51.900;-0.039;0
+Coatham Mundeville;54.580;-1.556;0
+#GB;Scotland
+Isle Of Mull;56.447;-5.774;27
+Muir of Ord;57.520;-4.459;26
+Head of Muir;56.006;-3.914;17
+Muirhead;56.500;-3.067;15
+Muirkirk;55.523;-4.066;15
+Muirhead;55.898;-4.106;14
+Muthill;56.332;-3.833;8
+Murthly;56.529;-3.467;5
+#GH;Central
+Mumford;5.262;-0.759;140
+#GT;Retalhuleu
+Santa Cruz Muluá;14.582;-91.624;27
+#HK;Islands
+Mui Wo Kau Tsuen;22.269;113.986;55
+#HR;Istria
+Murine;45.452;13.543;10
+#HR;Međimurje
+Mursko Središće;46.512;16.439;33
+Sveti Martin na Muri;46.525;16.363;5
+#HR;Zadar
+Murvica;44.147;15.324;9
+#HR;Šibenik-Knin
+Murter;43.820;15.590;19
+#HU;Borsod-Abaúj-Zemplén
+Múcsony;48.267;20.683;26
+#HU;Zala County
+Murakeresztúr;46.364;16.882;20
+#ID;
+Muarajawa;-0.633;117.300;132
+#ID;Bali
+Munduk;-8.269;115.079;62
+Banjar Mundeh;-8.580;115.139;0
+Banjar Mulung;-8.479;115.311;0
+Munduktemu Kelod;-8.344;114.969;0
+Banjar Mundukanggrek;-8.378;114.743;0
+Munduk;-8.370;114.678;0
+#ID;Banten
+Muruy;-6.366;105.900;0
+Munjul;-6.611;105.899;0
+Muncang;-6.544;106.291;0
+Munjul;-6.343;105.936;0
+Munturkaju;-6.511;106.024;0
+#ID;Bengkulu
+Mukomuko;-2.569;101.112;0
+#ID;Central Java
+Mungkid;-7.593;110.219;0
+Mulyorejo;-7.159;111.565;0
+Muraharjo;-7.046;111.266;0
+Mulyosari;-7.507;108.786;0
+Muktisari;-7.514;108.856;0
+Mulyadadi;-7.321;108.751;0
+Muara;-7.256;108.873;0
+#ID;East Java
+Munjungan;-8.303;111.579;0
+Mungli;-7.013;112.386;0
+Muktisari;-8.207;113.697;0
+Mulyorejo;-7.263;112.784;0
+Mujur Satu;-8.219;113.163;0
+Muruni;-6.913;111.675;0
+Mundri;-6.956;111.710;0
+Mulyoagung;-6.965;111.788;0
+Munung;-8.029;111.463;0
+Munengkrajan;-8.336;113.384;0
+Mulyosari;-8.560;114.090;0
+Mulyo;-8.171;111.798;0
+Murtajih;-7.167;113.509;0
+Mungging;-7.204;113.532;0
+Mursaba;-6.972;112.859;0
+#ID;East Kalimantan
+Muarakomam;-1.679;115.813;0
+Muarabadak;-0.351;117.435;0
+#ID;East Nusa Tenggara
+Mulankera;-8.516;123.485;0
+Mukusaki;-8.565;121.617;0
+Munde;-8.793;120.737;0
+Muting;-8.849;120.699;0
+Mukun;-8.658;120.696;0
+Mulakoli;-8.804;121.218;0
+Mukifeto;-10.316;123.620;0
+Muke;-10.121;124.098;0
+Muesanaik;-9.508;124.369;0
+Muyaka;-8.282;125.043;0
+Mulandoro;-8.538;123.510;0
+Muruona;-8.330;123.477;0
+Mulawato;-8.326;123.150;0
+#ID;Jambi
+Muara Tembesi;-1.711;103.118;0
+Muara Tebo;-1.476;102.444;0
+Muara Siau;-2.273;102.100;0
+Muara Sabak;-1.136;103.850;0
+Muara Limun;-2.397;102.639;0
+Muara Bulian;-1.713;103.259;0
+Siulak Deras Mudik;-1.895;101.300;0
+#ID;Lampung
+Wiralaga Mulya;-3.843;105.494;0
+#ID;North Sumatra
+Muara Soma;0.688;99.362;0
+Muara;2.337;98.905;0
+#ID;Riau
+Muara Lembu;-0.381;101.340;0
+#ID;South Kalimantan
+Muarauya;-1.887;115.595;0
+Mungkuruyam;-2.267;115.576;0
+#ID;South Papua
+Muting;-7.308;140.558;0
+#ID;South Sumatra
+Muararupit;-2.724;102.911;0
+Muarapinang;-3.850;103.053;0
+Muaralakitan;-2.859;103.304;0
+Muarakuang;-3.666;104.567;0
+Muara Enim;-3.649;103.771;0
+Muara Dua;-4.532;104.074;0
+Muara Beliti;-3.249;103.034;0
+#ID;Southeast Sulawesi
+Munse;-4.097;123.252;0
+#ID;West Java
+Muaratiga;-7.611;108.585;0
+Muaracikadu;-7.422;107.155;0
+Munjul;-7.281;106.599;0
+Mulyasari;-7.039;108.354;0
+Munggang;-7.023;108.479;0
+Mungkaldatar;-7.020;108.488;0
+Munjul;-7.249;107.881;0
+Muncang;-7.470;108.080;0
+#ID;West Nusa Tenggara
+Muraloka;-8.772;116.879;0
+Muer;-8.749;117.731;0
+Mungkin;-8.751;117.127;0
+Mujur;-8.762;116.355;0
+Muhajirin;-8.646;116.520;0
+Mujur;-8.604;116.401;0
+Muhajirin;-8.903;117.718;0
+#ID;West Sumatra
+Muara Sipongi;0.569;100.013;0
+Muara Siberut;-1.598;99.211;0
+Muaralabuh;-1.462;101.023;0
+Muaro;-0.664;100.958;0
+#IE;Leinster
+Mulhuddart;53.404;-6.401;39
+Mucklagh;53.251;-7.549;8
+Mucklagh;52.813;-6.393;8
+#IE;Ulster
+Muff;55.067;-7.267;12
+Mullagh;53.813;-6.951;11
+#IL;Haifa
+Muṣmuṣ;32.545;35.155;42
+#IL;Northern District
+Muqeibila;32.514;35.296;46
+#IN;Andhra Pradesh
+Muddanūru;14.687;78.393;98
+Mūlaguntapādu;15.264;80.020;71
+Murakambattu;13.246;79.119;68
+Mulakuddu;17.916;83.449;45
+#IN;Assam
+Mushalpur;26.579;91.426;0
+#IN;Bihar
+Muriāro;25.821;85.903;55
+Simli Murārpur;25.579;85.240;37
+#IN;Delhi
+Mustafābād;28.720;77.268;1272
+Mubārakpur Dobās;28.710;77.039;120
+Mukmelpur;28.792;77.163;49
+#IN;Goa
+Murda;15.480;73.854;75
+Salvador do Mundo;15.530;73.836;64
+#IN;Haryana
+Mustafābād;30.202;77.149;90
+#IN;Himachal Pradesh
+Jawāla Mukhi;31.875;76.320;54
+#IN;Jammu and Kashmir
+Drug Mulla;34.485;74.287;129
+#IN;Jharkhand
+Muraidih;23.810;86.239;64
+Mugma;23.770;86.727;32
+#IN;Karnataka
+Mudgere;13.134;75.642;97
+Munnūru;12.862;75.019;89
+Munirābād;15.309;76.338;87
+Mūdashedde;12.934;74.892;82
+Mutge;15.866;74.592;76
+Muduperar;12.973;74.938;57
+Mulur;12.940;74.928;54
+Mūdabettu;13.268;74.748;50
+#IN;Kerala
+Mullasshēri;10.533;76.086;122
+Mundathikōd;10.645;76.195;77
+Muringur Vadakummuri;10.289;76.339;50
+#IN;Madhya Pradesh
+Mundi;22.067;76.493;129
+#IN;Maharashtra
+Navi Mumbai;19.037;73.016;26000
+Murud;18.328;72.962;127
+Murgūd;16.396;74.191;112
+Murmāri;21.073;79.828;76
+#IN;Odisha
+Mukhiguda;19.440;82.851;62
+Mundamarai;19.639;84.601;43
+#IN;Punjab
+Mudki;30.780;74.881;104
+Mulānpur;30.800;76.744;62
+Mubārikpur;30.615;76.856;52
+Muhdal;31.686;74.951;39
+#IN;Tamil Nadu
+Muttayyāpuram;8.750;78.131;325
+Mukkūdal;8.743;77.522;150
+Mudukulathur;9.342;78.514;148
+Mukāsi Pidāriyūr;11.196;77.603;141
+Muttūr;11.046;77.736;132
+Mūlaikkaraippatti;8.545;77.768;111
+Muttukavundanpudūr;11.050;77.115;103
+Muzhucode;8.362;77.228;80
+Mullippattu;12.670;79.259;50
+Manakkudi Mukkuvartura;8.090;77.481;41
+#IN;Telangana
+Muttargi;17.541;78.227;88
+#IN;Tripura
+Murhāri;24.179;91.823;48
+#IN;Uttar Pradesh
+Mursān;27.578;77.941;123
+Mundāli;28.870;77.827;123
+Ganj Murādābād;26.957;80.184;100
+Musāfir-Khāna;26.378;81.796;81
+Mubārakpur Net;25.711;83.698;11
+#IN;West Bengal
+Muri;23.371;85.862;127
+Muragācha;23.536;88.394;103
+#IQ;Nineveh
+Al-Mūwaffaqiyah;36.356;43.330;109
+#IR;Chaharmahal and Bakhtiari
+Mūsáābād;32.094;50.903;6
+#IR;East Azerbaijan
+Mūlān;39.078;47.185;7
+#IR;Fars
+Mūrd-e Shahrak;28.869;52.462;8
+#IR;Hamadan Province
+Deh Mūsá;34.408;48.164;9
+#IR;Ilam Province
+Mūrmūrī;32.726;47.678;38
+#IR;Isfahan
+Mūsáābād;31.934;51.752;54
+Mūlenjān;32.719;51.797;6
+#IR;Kurdistan Province
+Mūchesh;35.057;47.152;34
+#IR;Māzandarān
+Mūsáābād;36.635;51.517;18
+#IR;Qazvin Province
+Qeshlāq-e Mūrānlū;35.925;50.072;6
+#IR;South Khorasan Province
+Mūd;32.708;59.523;35
+#IT;Abruzzo
+Mutignano;42.588;14.035;6
+#IT;Apulia
+Cassano delle Murge;40.891;16.765;123
+Minervino Murge;41.083;16.079;92
+Muro Leccese;40.103;18.337;49
+#IT;Basilicate
+Muro Lucano;40.754;15.488;36
+#IT;Campania
+Mugnano del Cardinale;40.942;14.636;53
+Musci;40.879;14.366;14
+Cusano Mutri;41.336;14.510;10
+#IT;Emilia-Romagna
+Mulino;44.493;11.047;21
+San Michele dei Mucchietti;44.508;10.747;16
+San Martino dei Mulini;44.032;12.464;12
+Mulazzano Ponte;44.602;10.269;5
+#IT;Friuli Venezia Giulia
+Muggia;45.604;13.768;109
+Muzzana del Turgnano;45.818;13.128;24
+Musil;45.969;12.696;10
+Castions delle Mura;45.847;13.300;10
+Muris;46.188;12.995;7
+Muscoli;45.838;13.334;6
+#IT;Liguria
+Murialdo;44.317;8.168;9
+#IT;Lombardy
+Mulazzano;45.372;9.398;31
+Muggiano;45.451;9.072;31
+Muzza di Cornegliano Laudense;45.285;9.472;26
+Muscoline;45.562;10.462;20
+Musso;46.113;9.274;10
+Colla-Muggiasca;45.983;9.623;5
+Mura;45.713;10.342;4
+#IT;Piedmont
+Mussotto;44.718;8.034;26
+Murisengo;45.082;8.136;8
+Murello;44.752;7.601;7
+Murazzano;44.473;8.019;6
+Muzzano;45.561;7.989;5
+#IT;Sardinia
+Muravera;39.420;9.575;44
+Musei;39.302;8.666;13
+Muros;40.679;8.618;8
+La Muddizza;40.910;8.801;7
+Murta Maria;40.890;9.588;5
+#IT;Sicily
+Mussomeli;37.581;13.752;98
+Sant'Angelo Muxaro;37.480;13.546;14
+#IT;The Marches
+Villa Musone;43.446;13.603;22
+Muccia;43.082;13.043;6
+Musone;43.444;13.592;5
+#IT;Trentino-Alto Adige
+Mühlen in Taufers;46.899;11.943;14
+San Valentino alla Muta;46.764;10.534;6
+#IT;Tuscany
+Barberino di Mugello;43.999;11.237;57
+Luco Mugello;44.000;11.396;14
+Pian di Mugnone;43.818;11.296;12
+Mulazzo;44.316;9.891;2
+Murlo;43.161;11.388;0
+#IT;Umbria
+Mugnano;43.055;12.220;9
+#IT;Veneto
+Musile di Piave;45.621;12.542;77
+Murano;45.459;12.357;45
+Mussolente;45.779;11.806;32
+Musano;45.726;12.118;18
+Musestre;45.589;12.372;12
+San Pietro Mussolino;45.584;11.259;10
+San Giacomo di Musestrelle;45.706;12.334;7
+Muliparte;45.816;11.985;6
+Mussolini;45.510;11.976;6
+Mure;45.734;11.611;6
+#JO;Amman
+Al Muwaqqar;31.815;36.109;0
+#JO;Karak
+Al Mughayyir;31.406;35.771;0
+#JO;Madaba
+Mulayḩ;31.585;35.807;0
+#JO;Mafraq
+Muthallath Şabḩā;32.260;36.468;0
+Muthallath Jāmi‘at Āl al Bayt;32.346;36.234;0
+#JO;Ma’an
+Wādī Mūsá;30.321;35.479;140
+Al Murayghah;30.095;35.523;0
+#JO;Zarqa
+Muthallath al Azraq;31.833;36.815;0
+#JP;Fukuoka
+Hatchō-muta;33.211;130.434;138
+#JP;Hokkaido
+Mukawa;42.572;141.926;77
+#JP;Kochi
+Muroto;33.333;134.142;0
+#JP;Miyazaki
+Murasho;32.233;131.150;10
+#JP;Nagano
+Mure;36.751;138.240;103
+#JP;Tokushima
+Mugiura;33.666;134.423;37
+#KE;Bomet County
+Mulot;-0.938;35.422;31
+#KE;Migori County
+Muhuru;-0.999;34.096;49
+#KE;Nakuru County
+Muchorwi;-0.330;35.688;22
+#KE;Nyeri County
+Mukurwe-ini;-0.561;37.048;65
+#KH;Kandal
+Mukh Kampul;11.736;104.977;0
+#KH;Koh Kong
+Phum Ti Muoy;11.527;102.987;12
+#KH;Phnom Penh
+Boeng Kak Muoy;11.579;104.898;139
+#KH;Preah Vihear
+Mlu Prey Muoy;13.810;105.276;33
+#KH;Ratanakiri
+Phum Muoy;13.572;106.735;7
+#KR;Gyeongsangbuk-do
+Mungyeong;36.735;128.108;0
+#KR;Jeollanam-do
+Mundeok;34.930;127.172;0
+#KW;Al Asimah
+Al Murqāb;29.366;47.978;37
+#KW;Mubārak al Kabīr
+Mubārak al Kabīr;29.190;48.087;0
+#KZ;Mangystau
+Munayshy;43.500;52.097;41
+#KZ;Zhetysu Region
+Mulaly;45.451;78.315;7
+#LA;Bolikhamsai
+Muang Khamkeut;18.226;104.731;0
+#LA;Champasak Province
+Muang Không;14.118;105.855;150
+#LA;Houaphan
+Muang Xon;20.461;103.347;49
+Ban Muang-Èt;20.815;104.004;19
+Ban Muanggnut;20.403;103.754;8
+#LA;Khammouane Province
+Muang Hinboun;17.591;104.604;0
+#LA;Loungnamtha
+Muang Long;20.965;100.821;0
+Muang Nalè;20.532;101.447;0
+#LA;Luang Prabang Province
+Ban Muang-Nan;19.498;101.880;111
+#LA;Savannakhet Province
+Muang Phin;16.534;106.024;0
+#LA;Vientiane
+Muang Phôn-Hông;18.495;102.415;101
+Muang Sanakham;17.910;101.673;0
+Muang Kasi;19.229;102.253;0
+#LA;Xiagnabouli
+Muang Hôngsa;19.703;101.340;60
+Muang Kènthao;17.733;101.398;0
+#LA;Xiangkhoang
+Muang Mok;18.910;104.006;0
+#LU;Luxembourg
+Muhlenbach;49.632;6.119;25
+Müllendorf;49.680;6.130;12
+Münsbach;49.633;6.265;8
+#LV;Valmiera
+Mūrmuiža;57.473;25.492;0
+#LY;Al Jabal al Akhdar
+Qaryat ‘Umar al Mukhtār;32.630;21.677;80
+#LY;Darnah
+Mukhaylá;32.160;22.278;18
+#ME;Kotor
+Muo;42.432;18.758;6
+#MK;Strumica
+Murtino;41.415;22.726;22
+#MT;Gozo
+Munxar;36.030;14.235;17
+#MV;Meemu Atholhu
+Muli;2.922;73.581;10
+#MX;Aguascalientes
+CERESO (Para Varones y Mujeres);21.881;-102.367;9
+Licenciado Jesús Terán (El Muerto);21.978;-102.064;8
+Puerta del Muerto;22.297;-102.248;6
+#MX;Baja California Sur
+Mulegé;26.891;-111.983;39
+#MX;Campeche
+General Francisco J. Mújica;18.224;-91.061;5
+#MX;Chiapas
+Muquén;16.806;-92.610;15
+Pugchén Mumuntic;16.864;-92.824;10
+Multajo;16.721;-92.873;8
+Murillo;14.816;-92.295;8
+Francisco J. Mújica;16.051;-92.218;7
+Tzeltal Mukul-Já;17.614;-92.103;5
+Muctahuitz;16.869;-92.756;5
+#MX;Durango
+San Isidro de Murillos;23.669;-104.046;7
+#MX;Guanajuato
+Munguía;20.538;-101.465;8
+El Murciélago;20.696;-100.981;7
+#MX;Guerrero
+Barrio Nuevo de los Muertos;16.893;-99.544;12
+Plan de los Muertos;16.756;-98.235;6
+#MX;Hidalgo
+Munitepec de Madero;20.129;-99.199;25
+#MX;Jalisco
+El Muey;20.503;-103.221;16
+#MX;Michoacán
+Cerrito del Muerto;19.487;-100.468;10
+#MX;Morelos
+Empleado Municipal;18.786;-98.907;6
+#MX;México
+Cerro del Murciélago;19.282;-99.755;11
+Luis Donaldo Colosio Murrieta;19.502;-99.579;8
+Pata de Mula de los Cedros (Patemula);19.736;-100.106;7
+#MX;Oaxaca
+Arroyo Murciélago;18.146;-96.547;6
+La Muralla;16.492;-97.841;6
+#MX;Quintana Roo
+Isla Mujeres;21.231;-86.731;126
+Zona Urbana Ejido Isla Mujeres;21.225;-86.854;27
+#MX;San Luis Potosí
+Múhuatl;21.552;-99.076;7
+#MX;Sinaloa
+Mulanjey;26.169;-108.730;6
+Mulanjey (Estación Vega);26.169;-108.730;6
+#MX;Sonora
+San Ignacio Río Muerto;27.416;-110.245;77
+Ures municipality;29.427;-110.388;39
+#MX;Tabasco
+Multé;17.688;-91.379;16
+Palo Mulato;18.021;-93.776;14
+Oriente 6ta. Sección (Los Mulatos);18.167;-93.236;14
+Gilberto Flores Muñoz;17.682;-93.521;8
+Luis Donaldo Colosio Murrieta;18.078;-93.342;6
+Colonia Municipal;17.592;-92.980;5
+#MX;Tlaxcala
+San Pedro Muñoztla;19.282;-98.167;34
+Muñoz;19.475;-98.210;20
+#MX;Veracruz
+Mundo Nuevo;18.088;-94.389;84
+Lealtad de Muñoz;17.875;-95.699;8
+Gildardo Muñoz;20.395;-97.393;6
+Paso Mulato;18.874;-96.694;5
+Loma Mulato;18.719;-96.608;5
+#MX;Yucatán
+Muna;20.488;-89.714;115
+Muxupip;21.043;-89.330;24
+#MX;Zacatecas
+Nuevo Mundo;22.734;-102.204;6
+Sauceda de Mulatos;22.456;-102.079;6
+#MY;Johor
+Mukim Tioman;2.783;104.170;19
+#MY;Kuala Lumpur
+Mutiara Damansara;3.157;101.608;100
+#MY;Pahang
+Muadzam Shah;3.063;103.089;150
+#MY;Penang
+Kampung Kuala Muda;5.574;100.340;46
+#MY;Sarawak
+Mulu;1.683;111.383;27
+#MY;Terengganu
+Bandar Al-Muktafi Billah Shah;4.611;103.209;59
+#NG;Katsina State
+Musawa;12.129;7.670;89
+Dan Musa;12.262;7.334;0
+#NG;Taraba State
+Mutum Biyu;8.641;10.774;117
+#NI;Matagalpa Department
+Muy Muy;12.762;-85.629;48
+#NI;North Caribbean Coast
+Mulukukú;13.176;-84.955;0
+#NI;Nueva Segovia Department
+Murra;13.758;-86.018;12
+#NI;South Caribbean Coast
+Muelle de los Bueyes;12.070;-84.535;36
+#NL;Friesland
+Mûnein;53.253;5.920;7
+Munnekezijl;53.304;6.272;5
+#NL;Groningen
+Musselkanaal;52.932;7.015;74
+Mussel;52.955;7.039;10
+#NL;Limburg
+Munstergeleen;50.975;5.864;46
+#NL;North Brabant
+Muschberg en Geestenberg;51.444;5.523;38
+#NL;North Holland
+Muiden;52.330;5.069;73
+Muiderberg;52.326;5.121;17
+#NP;Gandaki Pradesh
+Mustāng;29.183;83.956;19
+#NZ;Auckland
+Murrays Bay;-36.728;174.750;50
+Muriwai Beach;-36.837;174.433;11
+#NZ;Bay of Plenty
+Murupara;-38.467;176.700;19
+#NZ;Otago
+Musselburgh;-45.897;170.514;16
+#NZ;Tasman District
+Murchison;-41.800;172.333;6
+#PA;Guna Yala
+Mulatupo;8.947;-77.751;13
+#PA;Los Santos Province
+El Muñoz;7.676;-80.321;2
+#PE;Ancash
+Musga;-8.906;-77.339;0
+#PE;Arequipa
+Mungui;-15.183;-72.906;2
+#PE;Junin
+Muruhuay;-11.349;-75.653;8
+Mucllo;-11.619;-75.090;4
+Muquiyauyo;-11.814;-75.455;0
+Muqui;-11.834;-75.435;0
+#PE;Lambayeque
+Manuel Antonio Mesones Muro;-6.644;-79.738;0
+#PE;Puno
+Muñani;-14.768;-69.953;0
+#PH;Bicol Region
+Muladbucad;13.239;123.606;40
+#PH;Cagayan Valley
+Muñoz East;17.158;121.614;52
+Mungo;17.724;121.471;46
+#PH;Calabarzon
+Mulanay;13.522;122.404;76
+Mulauin;13.867;121.017;26
+#PH;Central Luzon
+Murcia;15.404;120.609;51
+#PH;Northern Mindanao
+Munai;7.976;124.064;21
+#PH;Zamboanga Peninsula
+Muti;7.276;122.280;23
+#PK;Balochistan
+Musa Khel Bazar;30.859;69.822;0
+#PK;Punjab
+Muhammad Pur;30.710;73.018;140
+Mirdad Muafi;30.677;72.929;99
+Mughalabad;33.897;73.425;50
+#PK;Sindh
+Muhammad Moryal Sahito Jo Goth;27.168;68.403;15
+#PL;Greater Poland
+Murowana Goślina;52.575;17.009;100
+#PL;Lesser Poland
+Muszyna;49.357;20.897;50
+Murzasichle;49.302;20.040;15
+Lipnica Murowana;49.859;20.526;9
+#PL;Lower Silesia
+Muchobór Wielki;51.097;16.945;131
+Muchobór Mały;51.109;16.969;76
+#PL;Lublin
+Jakubowice Murowane;51.270;22.634;3
+#PL;Opole Voivodeship
+Murów;50.863;17.946;16
+#PL;Silesia
+Murcki;50.200;19.044;58
+Mucharz;49.812;19.548;8
+#PR;Toa Alta
+Mucarabones;18.391;-66.216;17
+#PS;Gaza Strip
+Al Mughrāqah;31.466;34.412;64
+Al Muşaddar;31.411;34.378;18
+#PS;West Bank
+Al Mughayyir;32.019;35.348;23
+Al Mughayyir;32.422;35.385;22
+Badiw al Mu‘arrajāt;31.925;35.318;7
+#PT;Aveiro
+Murtosa;40.737;-8.638;83
+#PT;Vila Real
+Murça;41.406;-7.455;0
+#QA;Al Wakrah
+Musay‘īd;24.992;51.551;58
+#RO;Alba County
+Lunca Mureşului;46.433;23.900;26
+Cisteiu de Mureș;46.377;23.813;6
+Mușca;46.357;23.171;6
+#RO;Arad County
+Vărădia de Mureş;46.017;22.150;21
+Munar;46.103;21.020;5
+#RO;Arges
+Mușătești;45.217;24.779;42
+Mustățești;45.193;24.680;6
+#RO;Bacău County
+Mărgineni-Munteni;46.600;26.900;80
+#RO;Bihor County
+Sânnicolau de Munte;47.304;22.137;10
+Munteni;46.878;22.695;7
+Săldăbagiu de Munte;47.090;21.976;6
+Uileacu de Munte;47.118;21.998;6
+#RO;Buzău County
+Murgeşti;45.400;26.883;11
+Mucești-Dănulești;45.522;26.929;6
+Mușcelușa;45.476;26.272;6
+#RO;Caraș-Severin County
+Muntele Mic;45.383;22.333;35
+Eftimie Murgu;44.900;22.093;18
+#RO;Cluj County
+Muntele Rece;46.645;23.285;6
+#RO;Constanța County
+Murfatlar;44.183;28.417;109
+#RO;Dolj
+Murta;43.982;23.950;7
+Murgași;44.500;23.867;7
+#RO;Dâmbovița County
+Picior de Munte;44.782;25.390;30
+#RO;Galați County
+Munteni;45.933;27.433;98
+#RO;Gorj County
+Muşeteşti;45.150;23.467;23
+Murgești;44.711;23.364;8
+#RO;Harghita County
+Mugeni;46.250;25.217;58
+Izvoru Mureșului;46.627;25.683;8
+#RO;Hunedoara County
+Bretea Mureșană;45.937;22.711;7
+#RO;Ialomița County
+Munteni Buzău;44.633;26.983;38
+#RO;Iași County
+Muncelu de Sus;47.124;26.735;22
+Munteni;47.315;27.138;13
+#RO;Maramureş
+Poienile de sub Munte;47.817;24.433;99
+#RO;Mureș County
+Sângeorgiu de Mureş;46.570;24.595;78
+Sâncraiu de Mureş;46.551;24.527;62
+Ruşii Munţi;46.917;24.850;22
+Vălenii de Mureș;46.893;24.798;13
+Bistra Mureșului;46.961;24.906;11
+Lunca Mureșului;46.874;24.791;7
+Petrilaca de Mureș;46.690;24.753;7
+Șeulia de Mureș;46.416;24.247;7
+Sântana de Mureş;46.581;24.560;0
+#RO;Prahova
+Vălenii de Munte;45.183;26.033;120
+Albești-Muru;44.944;26.209;11
+#RO;Suceava
+Muşeniţa;47.967;26.000;22
+#RO;Timiș County
+Murani;45.925;21.305;5
+#RO;Tulcea County
+Murighiol;45.033;29.167;38
+#RO;Vaslui County
+Murgeni;46.204;28.020;77
+Muntenii de Jos;46.617;27.767;38
+Muntenii de Sus;46.690;27.778;14
+Mușata;46.432;28.103;5
+#RO;Vrancea
+Muncelu;45.952;27.031;10
+#RO;Vâlcea County
+Muereasca;45.187;24.316;26
+Muereasca de Sus;45.203;24.295;7
+#RU;Altai
+Mul’ta;50.172;85.958;7
+#RU;Astrakhan Oblast
+Mumra;45.773;47.654;24
+#RU;Bashkortostan Republic
+Mursalimkino;55.038;58.559;25
+#RU;Buryatiya Republic
+Mukhorshibir’;51.050;107.830;55
+#RU;Chelyabinsk
+Muslyumovo;55.613;61.626;45
+#RU;Dagestan
+Mutsalaul;43.275;46.731;62
+Mugi;42.299;47.421;34
+#RU;Irkutsk Oblast
+Mugun;54.471;100.248;13
+#RU;Ivanovo Oblast
+Mugreyevskiy;56.601;42.350;9
+#RU;Karelia
+Muyezerskiy;63.958;31.987;39
+#RU;Khabarovsk
+Mukhen;48.198;136.124;46
+#RU;Kirov Oblast
+Murygino;58.738;49.458;80
+Murashi;59.398;48.964;72
+#RU;Krasnoyarsk Krai
+Bol’shaya Murta;56.904;93.152;70
+#RU;Kuzbass
+Mundybash;53.211;87.298;59
+#RU;Leningradskaya Oblast'
+Murino;60.048;30.452;70
+#RU;Moscow Oblast
+Muranovo;56.183;37.900;65
+Mukhanovo;56.509;38.321;7
+#RU;Murmansk
+Murmashi;68.815;32.811;142
+#RU;Nizhny Novgorod Oblast
+Mulino;56.289;42.920;115
+Bol’shoye Murashkino;55.783;44.775;70
+Mukhtolovo;55.468;43.200;46
+#RU;Omsk Oblast
+Muromtsevo;56.369;75.250;111
+#RU;Republic of Tyva
+Mugur-Aksy;50.381;90.437;40
+#RU;Ryazan Oblast
+Murmino;54.604;40.055;35
+#RU;Tambov Oblast
+Muchkapskiy;51.851;42.476;78
+#RU;Tatarstan Republic
+Muslyumovo;55.307;53.189;74
+#RU;Ulyanovsk
+Mullovka;54.200;49.400;64
+#RU;Vladimir Oblast
+Muromtsevo;55.931;40.907;30
+#RU;Voronezh Oblast
+Muzhich’ye;50.748;41.072;9
+#RU;Yamalo-Nenets
+Muzhi;65.400;64.703;32
+#SA;Al-Qassim Region
+Al Mulaydā’;26.318;43.785;70
+#SA;Eastern Province
+Al Muţayrifī;25.479;49.558;60
+Mulayjah;27.271;48.424;52
+#SA;Mecca Region
+Al Muwayh;22.433;41.758;74
+#SB;Western Province
+Munda;-8.328;157.267;31
+#SE;Jönköping
+Mullsjö;57.917;13.878;56
+#SE;Skåne
+Munka-Ljungby;56.250;12.967;31
+#SE;Värmland
+Munkfors;59.839;13.544;28
+#SE;Västra Götaland
+Munkedal;58.466;11.673;39
+#SE;Örebro
+Mullhyttan;59.150;14.683;5
+#SI;Municipality of Muta
+Muta;46.612;15.166;23
+#SI;Municipality of Šentilj
+Selnica ob Muri;46.683;15.700;11
+#SI;Urban Municipality of Murska Sobota
+Murska Sobota;46.663;16.166;111
+#SK;Nitra Region
+Mužla;47.793;18.599;19
+#SK;Žilina Region
+Mútne;49.462;19.320;31
+#SM;San Marino
+Murata;43.920;12.451;16
+#SR;Paramaribo District
+Munder Buiten;5.841;-55.182;172
+#SY;Daraa
+Al Musayfirah;32.633;36.340;105
+Al Muzayrīb;32.711;36.028;0
+#SY;Deir ez-Zor
+Mūḩ Ḩasan;35.233;40.317;0
+#SY;Hama
+Mūrak;35.376;36.690;143
+#SY;Homs
+Mukharram al Fawqānī;34.815;37.087;91
+#SY;Idlib
+Muḩambal;35.787;36.472;0
+#SY;Latakia
+Al Muzayri‘ah;35.532;36.070;0
+Ḩarf al Musaytirah;35.388;36.134;0
+#SY;Rif-dimashq
+Al Mulayḩah;33.485;36.376;0
+#SY;Suwayda
+Al Mushannaf;32.744;36.776;0
+#TH;Bangkok
+Muban Thep Thani;13.699;100.694;76
+Don Mueang;13.913;100.590;0
+#TH;Buriram
+Khu Mueang;15.272;103.002;0
+#TH;Kalasin
+Kham Muang;16.929;103.635;0
+#TH;Lampang
+Mueang Pan;18.768;99.502;0
+#TH;Lopburi
+Nong Muang;15.246;100.652;0
+#TH;Mae Hong Son
+Ban Mueang Pon;18.742;97.928;15
+#TH;Nakhon Ratchasima
+Mueang Yang;15.421;102.893;0
+#TH;Nan
+Na Muen;18.189;100.660;0
+#TH;Phang Nga
+Thai Mueang;8.399;98.261;0
+#TH;Phayao
+Chiang Muan;18.890;100.306;0
+#TH;Phrae
+Nong Muang Khai;18.265;100.190;0
+#TH;Phuket
+Mueang Phuket;7.863;98.364;0
+#TH;Prachin Buri
+Khet Rop Mueang;14.062;101.361;61
+#TH;Roi Et
+Mueang Suang;15.822;103.729;0
+#TH;Sakon Nakhon
+Ban Muang;17.851;103.569;0
+#TH;Saraburi
+Wang Muang;14.842;101.125;0
+Muak Lek;14.653;101.200;0
+#TH;Si Sa Ket
+Mueang Chan;15.160;104.036;0
+#TH;Ubon Ratchathani
+Si Mueang Mai;15.493;105.276;0
+Muang Sam Sip;15.513;104.726;0
+#TH;Udon Thani
+Ban Na Muang;17.238;103.009;0
+#TJ;Gorno-Badakhshan
+Murghob;38.170;73.967;108
+#TJ;Khatlon Province
+Mŭ’minobod;38.107;70.032;120
+#TM;Mary
+Murgap;37.497;61.971;148
+#TO;Tongatapu
+Mu‘a;-21.182;-175.118;39
+#TR;Adana
+Mustafabeyli;37.079;36.072;15
+Mustafalar;37.114;35.511;13
+Mürseloğlu;36.811;35.164;6
+#TR;Afyonkarahisar Province
+Muratlar;39.060;30.364;7
+#TR;Artvin
+Murgul;41.280;41.564;51
+Muratlı;41.474;41.706;0
+#TR;Aydın
+Mutaflar;37.611;28.088;12
+Mursallı;37.852;27.565;10
+#TR;Ağrı
+Murat;39.712;43.058;32
+Müftüselim;39.794;42.679;18
+Murat;39.547;42.780;15
+Murat;39.543;43.668;14
+Mutlu;39.393;43.549;5
+Murat;39.678;43.247;5
+#TR;Bitlis
+Mutki;38.406;41.920;55
+#TR;Bolu
+Mudurnu;40.473;31.208;63
+#TR;Düzce
+Muncurlu;40.816;31.258;14
+Musababa;40.827;31.247;8
+Muradiyemengencik;40.783;31.233;5
+#TR;Istanbul
+Muratbey;41.096;28.492;13
+#TR;Iğdır
+Mürşitali;40.025;44.133;15
+#TR;Kilis
+Musabeyli;36.886;36.919;19
+#TR;Manisa
+Muradiye;38.660;27.338;0
+#TR;Ordu
+Mustafalı;40.930;38.072;5
+#TR;Sivas
+Mursal;39.168;37.957;0
+#TR;Tekirdağ
+Muratlı;41.172;27.499;0
+#TR;Van
+Muradiye;38.986;43.753;0
+#TR;Yozgat
+Musabeyli;39.833;34.623;0
+#TR;Zonguldak Province
+Muharremşah;41.364;32.196;11
+Muhsinler;41.379;32.139;8
+#TR;İzmir Province
+Uğur Mumcu;38.525;27.044;62
+#TR;Şanlıurfa
+Muratlı;36.962;40.101;21
+Mürşitpınar;36.903;38.347;0
+#TT;Port of Spain
+Mucurapo;10.663;-61.537;43
+#TZ;Kagera
+Muleba;-1.840;31.654;116
+#TZ;Mara
+Mugango;-1.683;33.700;106
+#UA;Crimea
+Muskatnoye;45.466;34.543;13
+Muromskoye;45.091;34.849;8
+#UA;Donetsk
+Mushketove;47.973;37.868;50
+#UA;Kharkiv
+Murafa;50.047;35.329;29
+#UA;Kherson
+Muzykivka;46.751;32.563;27
+#UA;Khmelnytskyi
+Muksha Kytaihorodska;48.670;26.616;22
+#UA;Lviv
+Murovane;49.521;22.937;43
+#UA;Mykolaiv
+Murakhivka;47.246;33.021;9
+#UA;Odesa
+Muravlivka;45.563;29.157;12
+#UA;Ternopil
+Muzhyliv;49.307;25.100;15
+#UA;Vinnytsia
+Murovani Kurylivtsi;48.718;27.531;59
+Murafa;48.770;28.214;27
+#UA;Zakarpattia
+Muzhiievo;48.179;22.702;21
+#UG;Western Region
+Muhororo;0.938;30.759;16
+#US;Alabama
+Muscle Shoals;34.745;-87.668;137
+Munford;33.530;-85.951;13
+Mulga;33.550;-86.974;8
+#US;Arizona
+Munds Park;34.946;-111.640;6
+#US;Arkansas
+Mulberry;35.501;-94.052;16
+Murfreesboro;34.062;-93.690;16
+#US;California
+Muscoy;34.154;-117.344;106
+Rancho Murieta;38.502;-121.095;55
+Murrieta Hot Springs;33.561;-117.158;36
+Murphys;38.138;-120.461;22
+#US;Florida
+Mulberry;27.895;-81.973;40
+#US;Idaho
+Mullan;47.470;-115.802;7
+Murphy;43.218;-116.552;1
+#US;Illinois
+Murphysboro;37.764;-89.335;78
+Mulberry Grove;38.925;-89.269;6
+Murrayville;39.586;-90.252;6
+#US;Indiana
+Mulberry;40.344;-86.665;12
+#US;Iowa
+Murray;41.042;-93.949;7
+#US;Kansas
+Mulvane;37.474;-97.244;63
+Mulberry;37.557;-94.622;5
+#US;Kentucky
+Munfordville;37.272;-85.891;16
+Muldraugh;37.937;-85.992;10
+Murray Hill;38.290;-85.588;6
+#US;Michigan
+Muskegon Heights;43.201;-86.239;108
+North Muskegon;43.256;-86.268;38
+Munising;46.411;-86.649;23
+Muir;42.996;-84.942;6
+Mulliken;42.762;-84.896;6
+#US;Missouri
+Murphy;38.490;-90.487;87
+#US;Montana
+Muddy;45.622;-106.760;6
+#US;Nebraska
+Mullen;42.043;-101.043;5
+#US;New Jersey
+Mullica Hill;39.739;-75.224;40
+#US;New York
+Muttontown;40.824;-73.548;37
+Munsons Corners;42.582;-76.209;27
+Munsey Park;40.799;-73.680;27
+#US;North Carolina
+Murraysville;34.296;-77.847;142
+Murfreesboro;36.442;-77.099;30
+Mulberry;36.240;-81.181;23
+Murphy;35.088;-84.035;16
+#US;Ohio
+Munroe Falls;41.145;-81.440;50
+Mulberry;39.193;-84.242;33
+#US;Oklahoma
+Muldrow;35.406;-94.599;33
+#US;Oregon
+Mulino;45.222;-122.582;21
+#US;Pennsylvania
+Munhall;40.392;-79.900;112
+Muse;40.293;-80.200;25
+Muncy;41.206;-76.786;24
+Mundys Corner;40.445;-78.841;17
+Muhlenberg Park;40.385;-75.941;14
+#US;South Carolina
+Murrells Inlet;33.551;-79.041;75
+Lake Murray of Richland;34.120;-81.264;55
+Mullins;34.206;-79.254;45
+Murphys Estates;33.601;-81.944;14
+Mulberry;33.952;-80.333;5
+#US;South Dakota
+Murdo;43.888;-100.713;5
+#US;Tennessee
+Munford;35.449;-89.815;61
+#US;Texas
+Murillo Colonia;26.256;-98.113;73
+Muleshoe;34.226;-102.724;52
+Muenster;33.652;-97.376;16
+Muniz;26.256;-98.089;14
+Munday;33.449;-99.623;13
+Mustang Ridge;30.057;-97.691;10
+Murchison;32.278;-95.750;6
+#US;West Virginia
+Mullens;37.583;-81.380;15
+#US;Wisconsin
+Mukwonago;42.867;-88.333;77
+Muscoda;43.185;-90.443;13
+#UY;Cerro Largo
+Fraile Muerto;-32.517;-54.533;32
+#UZ;Karakalpakstan
+Mŭynoq;43.768;59.021;135
+#UZ;Qashqadaryo
+Mug‘lon Shahar;38.919;65.412;0
+Muborak Shahri;39.258;65.157;0
+#VE;Barinas
+La Mula;8.571;-70.375;0
+#VE;Mérida
+Mucuchíes;8.749;-70.920;89
+#VE;Táchira
+Garcia de Hevia Municipality;8.317;-72.252;0
+#VN;An Giang
+Thứ Mười Một;9.611;104.947;0
+#VN;Lai Châu Province
+Thị Trấn Mường Tè;22.381;102.820;0
+#VN;Lao Cai
+Thị Trấn Mường Khương;22.761;104.122;97
+Mù Cang Chải;21.851;104.090;0
+#VN;Nghệ An Province
+Xóm Mười Lăm;19.223;105.657;29
+Mường Xén;19.398;104.152;0
+#VN;Phu Tho
+Mường Khến;20.614;105.279;0
+#VN;Sơn La Province
+Mường Chiên;21.842;103.566;0
+#VN;Thanh Hóa Province
+Mường Lát;20.529;104.601;0
+#VN;Điện Biên Province
+Mường Chà;21.762;103.098;139
+Mường Nhé;22.192;102.458;117
+Mường Pồn;21.541;103.013;104
+Mường Ảng;21.520;103.223;0
+#WS;Aiga-i-le-Tai
+Mulifanua;-13.832;-172.036;45
+#YE;Abyan Governorate
+Mūdīyah;13.928;46.083;0
+#YE;Al Bayda
+Mukayrās;13.944;45.671;0
+#YE;Al Hudaydah
+Al Munīrah;15.323;42.930;0
+#YE;Ibb Governorate
+Markaz Mudhaykirah;13.890;43.969;0
+#YE;Laḩij
+Al Musaymīr;13.444;44.615;0
+#YE;Ḩajjah
+Mustabā’;16.228;43.249;0
+#ZA;Gauteng
+Muldersdriseloop;-26.037;27.838;15
+#ZA;Limpopo
+Murchison;-23.902;30.691;15
+Mutale;-22.470;30.875;0
+#ZA;Western Cape
+Murraysburg;-31.960;23.762;61
+#ZM;Copperbelt
+Mufulira;-12.550;28.241;1691
+#ZM;Luapula Province
+Mununga;-9.049;29.043;91
+#ZM;North-Western
+Mufumbwe;-13.683;24.800;62
+#ZM;Northern Province
+Mungwi;-10.173;31.369;125
+#ZW;Mashonaland East Province
+Mutoko;-17.397;32.227;123
+Murewa;-17.643;31.784;118
+
+musaffa;Musaffah;AE
+mujib city;Dhaka;BD
+muhammadpur;Mohammadpur;BD
+mu bu ji ma yi;Mbuji-Mayi;CD
+mubujimai;Mbuji-Mayi;CD
+mu ban da ka;Mbandaka;CD
+mubandaka;Mbandaka;CD
+mui chiu chhi;Meizhou;CN
+mui ciu;Meizhou;CN
+muiluk;Wuchuan;CN
+mukden;Shenyang;CN
+mu dang geng;Mudanjiang;CN
+mu tan chiang;Mudanjiang;CN
+mu tan tiang;Mudanjiang;CN
+mudan czjan;Mudanjiang;CN
+mudancjan;Mudanjiang;CN
+mudandziangas;Mudanjiang;CN
+mudandzjan;Mudanjiang;CN
+mutankiang;Mudanjiang;CN
+mu dan jiang;Mudanjiang;CN
+mudanjang si;Mudanjiang;CN
+muenster;Münster;DE
+munistri;Münster;DE
+muenchen;Munich;DE
+muenegh;Munich;DE
+muenhen;Munich;DE
+muenih;Munich;DE
+munchen;Munich;DE
+munhen;Munich;DE
+munic;Munich;DE
+munih;Munich;DE
+munike;Munich;DE
+munique;Munich;DE
+munix;Munich;DE
+munkeno;Munich;DE
+munkhen;Munich;DE
+munegh;Munich;DE
+mu ni hei;Munich;DE
+muenchen gladbach;Mönchengladbach;DE
+murcie;Murcia;ES
+murcio;Murcia;ES
+murcja;Murcia;ES
+mursia;Murcia;ES
+mursija;Murcia;ES
+mu er xi ya;Murcia;ES
+murushia;Murcia;ES
+mulebbis;Petaẖ Tiqva;IL
+muzafarpur;Muzaffarpur;IN
+mu saffa phex;Muzaffarpur;IN
+mu zha fu fa er pu er;Muzaffarpur;IN
+mucaparpur;Muzaffarpur;IN
+mucapparpur;Muzaffarpur;IN
+mujapaleupuleu;Muzaffarpur;IN
+mujaphar pur;Muzaffarpur;IN
+mujapharpur;Muzaffarpur;IN
+mujaphpharapura;Muzaffarpur;IN
+mujhaphpharapura;Muzaffarpur;IN
+muphajjarapura;Muzaffarpur;IN
+muzaffarupuru;Muzaffarpur;IN
+muzafarnagar;Muzaffarnagar;IN
+mu zha fa er na jia er;Muzaffarnagar;IN
+mujapharanagara;Muzaffarnagar;IN
+mujaphpharanagara;Muzaffarnagar;IN
+mujhaphpharanagara;Muzaffarnagar;IN
+muzaffara nagara;Muzaffarnagar;IN
+muzaffarunagaru;Muzaffarnagar;IN
+muraina;Morena;IN
+muradabad;Morādābād;IN
+muttra;Mathura;IN
+mumbaj;Mumbai;IN
+mumbay;Mumbai;IN
+mu bai;Mumbai;IN
+muba i;Mumbai;IN
+mum bi;Mumbai;IN
+mumba i;Mumbai;IN
+mumpai;Mumbai;IN
+munbai;Mumbai;IN
+muntafik;Nasiriyah;IQ
+muntifik;Nasiriyah;IQ
+musil;Mosul;IQ
+musi;Mosul;IQ
+musul;Mosul;IQ
+mus l;Mosul;IQ
+muhammerah;Khorramshahr;IR
+mu hei;Meguro;JP
+munaemi;Paju;KR
+munemi;Paju;KR
+muhammediye;Mohammedia;MA
+mu han mo di ye;Mohammedia;MA
+mulmain;Mawlamyine;MM
+mulmejn;Mawlamyine;MM
+mu zu zu;Mzuzu;MW
+muzuzu;Mzuzu;MW
+municipio naucalpan de juarez;Naucalpan de Juárez;MX
+mukim;Paya Terubong;MY
+muskat;Muscat;OM
+museukateu;Muscat;OM
+muzafargarkh;Muzaffargarh;PK
+muzafargaro;Muzaffargarh;PK
+muzaffargar;Muzaffargarh;PK
+muzaffargharh;Muzaffargarh;PK
+mu zha fa er ge er xian;Muzaffargarh;PK
+muzaffaragarha;Muzaffargarh;PK
+musaffarabad;Muzaffarābād;PK
+muzafarabad;Muzaffarābād;PK
+muzaffarobod;Muzaffarābād;PK
+mujaphapharabada;Muzaffarābād;PK
+mujhaphpharabada;Muzaffarābād;PK
+muridike;Muridke;PK
+mu li de gai;Muridke;PK
+muridake;Muridke;PK
+muridouke cun;Muridke;PK
+mu er tan;Multan;PK
+murutan;Multan;PK
+muresh;Târgu Mureş;RO
+munteni;Iaşi;RO
+municipium aelium hadrianum napoca;Cluj-Napoca;RO
+murmans k;Murmansk;RU
+murmanszk;Murmansk;RU
+muurmanni;Murmansk;RU
+muurmanski;Murmansk;RU
+muleumanseukeu;Murmansk;RU
+muramansaka;Murmansk;RU
+muramanska;Murmansk;RU
+muramyanska;Murmansk;RU
+murimanisiki;Murmansk;RU
+murumansuku;Murmansk;RU
+muskav;Moscow;RU
+musko;Moscow;RU
+mugadiccu;Mogadishu;SO
+mugadishu;Mogadishu;SO
+mugadiss;Mogadishu;SO
+muqdisho;Mogadishu;SO
+muqdishu;Mogadishu;SO
+mu gu dou shu;Mogadishu;SO
+mueang samut prakan;Samut Prakan;TH
+mu enga nonthaburi;Mueang Nonthaburi;TH
+muan nontaburi;Mueang Nonthaburi;TH
+muyem nonathaburi;Mueang Nonthaburi;TH
+muang jol buri;Chon Buri;TH
+muang xonburi;Chon Buri;TH
+mueang chon buri;Chon Buri;TH
+muratpasha;Muratpaşa;TR
+muansa;Mwanza;TZ
+muanza;Mwanza;TZ
+muvanzo;Mwanza;TZ
+mu wan zha;Mwanza;TZ
+muwanza;Mwanza;TZ
+mupanda;Mpanda;TZ
+murogoro;Morogoro;TZ
+mu bei ya;Mbeya;TZ
+mubeya;Mbeya;TZ
+mubarara;Mbarara;UG
+mushauwomuk;Boston;US
+muntivideu;Montevideo;UY
+muntividew;Montevideo;UY
+muy fiel y reconquistadora ciudad de san felipe y santiago de montevideo;Montevideo;UY
+mukala;Mukalla;YE
+mukella;Mukalla;YE
+mukolla;Mukalla;YE
+muqadisho;Mukalla;YE
+mukarra;Mukalla;YE
+mu ta lei;Mutare;ZW
+mutale;Mutare;ZW

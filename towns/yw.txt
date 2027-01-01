@@ -1,0 +1,38 @@
+#MM;Yangon
+Ywar Ma West;16.897;96.092;307
+Ywar Ma East;16.899;96.103;164
+Ywar Ma Middle;16.895;96.097;109
+Khat Hti Ya Ywar Thit;16.885;95.846;46
+Kha Naung Ywar Ma;16.703;96.183;30
+Ywar Thit Ka Lay;16.597;96.409;26
+Ywar Thit Gyi;16.622;96.421;16
+Ywar Tan Shey;16.643;96.081;15
+
+ywmwswkrw;Yamoussoukro;CI
+ywnfw;Yunfu;CN
+ywnchyng;Yuncheng;CN
+ywlayn;Yulin;CN
+ywln;Yulin;CN
+ywgyakarta;Yogyakarta;ID
+ywjyakrta;Yogyakarta;ID
+ywkwska knagwa;Yokosuka;JP
+ywkwswka;Yokosuka;JP
+ywqwswqh;Yokosuka;JP
+ywkwhama;Yokohama;JP
+ywqwhmh;Yokohama;JP
+ywkaychy;Yokkaichi;JP
+ywkaytshy;Yokkaichi;JP
+ywkychy;Yokkaichi;JP
+ywsaka;Osaka;JP
+ywsw;Yeosu;KR
+ywla;Yola;NG
+ywtrkht;Utrecht;NL
+ywtrykht;Utrecht;NL
+ywslw;Oslo;NO
+ywtbry;Gothenburg;SE
+ywstwn;Houston;US
+ywnkrz;Yonkers;US
+ywnkyrs;Yonkers;US
+ywnqrs;Yonkers;US
+ywtynhagh;Kariega;ZA
+ywhnsbwrg;Johannesburg;ZA

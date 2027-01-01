@@ -1,0 +1,22 @@
+#DE;Saxony
+Zschopau;50.748;13.077;117
+Zschorlau;50.567;12.650;59
+Zschadrass;51.138;12.818;38
+Zschepplin;51.500;12.600;34
+Zschortau;51.479;12.359;24
+#DE;Saxony-Anhalt
+Zschornewitz;51.716;12.400;29
+Zscherndorf;51.611;12.268;19
+Zscherben;51.336;11.970;16
+Zscherben;51.467;11.871;16
+#HU;Bács-Kiskun
+Zsana;46.406;19.681;9
+#HU;Csongrád
+Zsombó;46.326;19.975;33
+#HU;Győr-Moson-Sopron
+Zsira;47.458;16.677;8
+#HU;Pest County
+Zsámbék;47.548;18.720;59
+Zsámbok;47.544;19.610;24
+
+zsitomir;Zhytomyr;UA

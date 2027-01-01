@@ -1,0 +1,782 @@
+#AR;Misiones
+Colonia Aurora;-27.474;-54.524;84
+#AS;Eastern District
+Aūa;-14.270;-170.665;21
+#AT;Carinthia
+Auen;46.600;13.844;66
+Auen;46.883;14.817;8
+#AT;Lower Austria
+Auersthal;48.374;16.636;21
+Au am Leithaberge;47.923;16.558;10
+Au am Anzbach;48.201;15.922;7
+#AT;Salzburg
+Au;47.700;13.067;14
+Aufhausen;47.297;12.762;5
+Au;47.557;13.340;5
+#AT;Styria
+Bad Aussee;47.610;13.782;10
+Bierbaum am Auersbach;46.829;15.792;4
+Auersbach;47.017;15.867;4
+#AT;Tyrol
+Aurach;47.412;12.427;11
+Ausserweg;47.133;11.483;10
+Auffach;47.400;12.033;9
+Außervillgraten;46.788;12.431;7
+Außerschmirn;47.083;11.533;7
+#AT;Upper Austria
+Au an der Traun;48.180;14.112;20
+Audorf;48.218;14.279;12
+Aurolzmünster;48.248;13.455;12
+Au an der Donau;48.229;14.583;9
+Aussertreffling;48.333;14.350;9
+Aurach am Hongar;47.952;13.673;4
+#AT;Vorarlberg
+Au;47.322;9.981;11
+Ausserbraz;47.149;9.901;10
+#AU;New South Wales
+Auburn;-33.850;151.033;372
+Mount Austin;-35.137;147.353;39
+Austral;-33.927;150.808;30
+Austinmer;-34.305;150.933;25
+#AU;Queensland
+Auchenflower;-27.474;152.992;62
+New Auckland;-23.884;151.236;50
+Augustine Heights;-27.660;152.879;48
+Aurukun;-13.356;141.727;13
+#AU;South Australia
+Port Augusta;-32.496;137.773;128
+Port Augusta West;-32.486;137.758;44
+Auburn;-34.027;138.685;7
+Auldana;-34.918;138.687;6
+#AU;Tasmania
+Austins Ferry;-42.767;147.250;22
+#AU;Western Australia
+Australind;-33.279;115.715;160
+Aubin Grove;-32.167;115.863;62
+Augusta;-34.316;115.159;14
+#BE;Wallonia
+Aubange;49.567;5.805;149
+Auvelais;50.450;4.632;85
+Aubel;50.702;5.858;41
+Autelbas;49.648;5.868;25
+Autre-Église;50.669;4.904;12
+Aulnois;50.340;3.904;11
+Audregnies;50.383;3.721;9
+Saint-Aubin;50.248;4.577;8
+#BR;Bahia
+Aurelino Leal;-14.317;-39.327;112
+#BR;Goiás
+Aurilândia;-16.682;-50.465;33
+Nova Aurora;-18.058;-48.254;21
+#BR;Minas Gerais
+Augusto de Lima;-18.109;-44.267;45
+#BR;Paraná
+Nova Aurora;-24.526;-53.257;138
+#BR;Rio Grande do Sul
+Santo Augusto;-27.851;-53.777;138
+Augusto Pestana;-28.515;-53.993;71
+São José dos Ausentes;-28.748;-50.064;42
+Áurea;-27.697;-52.049;34
+#BR;Santa Catarina
+Aurora;-27.315;-49.638;68
+#BR;São Paulo
+Auriflama;-20.686;-50.555;139
+#BR;Tocantins
+Augustinópolis;-5.469;-47.889;0
+Aurora do Tocantins;-12.712;-46.406;0
+#BT;Lhuntse
+Autsho;27.443;91.175;14
+#BZ;Orange Walk District
+August Pine Ridge;17.973;-88.725;22
+#CA;Alberta
+Auburn Bay;50.888;-113.959;181
+#CA;British Columbia
+Austin Heights;49.250;-122.867;33
+#CA;Ontario
+Auden Park;44.233;-76.585;52
+Auditorium;43.448;-80.470;23
+#CA;Quebec
+Saint-Augustin;51.226;-58.650;40
+Saint-Roch-des-Aulnaies;47.311;-70.177;10
+Notre-Dame-Auxiliatrice-de-Buckland;46.619;-70.545;8
+Aumond;46.500;-75.833;8
+#CH;Aargau
+Auw;47.211;8.366;16
+#CH;Basel-Landschaft
+Augst;47.536;7.715;9
+#CH;Bern
+Auswil;47.136;7.832;0
+#CH;Fribourg
+Autigny;46.737;7.020;6
+#CH;Neuchâtel
+Saint-Aubin-Sauges;46.894;6.773;25
+Auvernier;46.975;6.879;16
+#CH;Saint Gallen
+Au;47.431;9.634;67
+#CH;Vaud
+Aubonne;46.495;6.392;27
+#CH;Zurich
+Zürich (Kreis 4) / Aussersihl;47.378;8.521;273
+Au;47.242;8.644;48
+Au / Mittel-Dorf;47.243;8.646;26
+Wettswil / Ausser-Dorf;47.332;8.477;14
+Au / Unter-Dorf;47.247;8.633;12
+Männedorf / Ausserfeld;47.246;8.706;12
+Zürich (Kreis 12) / Auzelg;47.415;8.570;11
+Au / Ober-Ort/Gwad;47.239;8.657;10
+#CI;Abidjan Autonomous District
+Audoin Santé;5.290;-4.137;42
+#CI;Comoé District
+Auénou;7.160;-3.225;18
+#CU;Matanzas Province
+Australia;22.499;-81.136;52
+#DE;Baden-Wurttemberg
+Aulendorf;47.951;9.637;101
+Au am Rhein;48.950;8.233;34
+Auggen;47.783;7.600;24
+Au;47.950;7.833;13
+#DE;Bavaria
+Auerbach;49.692;11.633;91
+Au in der Hallertau;48.558;11.741;54
+Auerbach;48.804;13.100;22
+Stötten am Auerberg;47.739;10.689;19
+Aufhausen;48.872;12.282;18
+Aub;49.553;10.065;16
+Außernzell;48.724;13.203;14
+Aufseß;49.884;11.227;14
+Auhausen;49.008;10.622;11
+Aura im Sinngrund;50.178;9.575;11
+Aura an der Saale;50.164;10.007;9
+Aubstadt;50.333;10.433;8
+Aurach;49.250;10.417;0
+#DE;Hesse
+Aulhausen;49.994;7.892;12
+#DE;Lower Saxony
+Auf der Horst;52.419;9.602;70
+Auhagen;52.398;9.292;13
+#DE;North Rhine-Westphalia
+Augustdorf;51.909;8.732;99
+#DE;Rheinland-Pfalz
+Auw;50.301;6.339;7
+Auderath;50.183;7.000;6
+Aull;50.386;8.002;5
+Auen;49.833;7.600;2
+Auel;50.167;7.767;2
+#DE;Saxony
+Äußere Neustadt;51.069;13.756;181
+Augustusburg;50.812;13.102;52
+Auerbach;50.683;12.917;0
+#DE;Saxony-Anhalt
+Ausleben;52.090;11.112;20
+Augsdorf;51.601;11.570;6
+#DE;Schleswig-Holstein
+Schacht-Audorf;54.313;9.716;47
+Aukrug;54.083;9.783;38
+Ausacker;54.733;9.567;5
+Auufer;53.924;9.683;1
+#DE;Thuringia
+Auma;50.700;11.900;32
+Auleben;51.426;10.930;11
+#DK;Central Jutland
+Auning;56.431;10.378;34
+#DK;South Denmark
+Augustenborg;54.952;9.872;32
+#EE;Pärnumaa
+Audru;58.409;24.374;14
+#ES;Basque Country
+Aulesti;43.300;-2.567;0
+#ES;Castille and León
+Autilla del Pino;41.992;-4.634;2
+Autillo de Campos;42.087;-4.834;2
+Ausejo de la Sierra;41.895;-2.374;1
+#ES;Castille-La Mancha
+Auñón;40.518;-2.792;3
+#ES;La Rioja
+Autol;42.217;-2.005;40
+Ausejo;42.342;-2.167;9
+#FI;Paijat-Hame
+Auttoinen;61.299;25.089;13
+#FI;Southwest Finland
+Aura;60.647;22.588;40
+#FI;Uusimaa
+Aurinkolahti;60.203;25.153;80
+#FR;Auvergne-Rhône-Alpes
+Aubenas;44.620;4.390;131
+Aubière;45.751;3.111;111
+Aurec-sur-Loire;45.369;4.202;52
+Aulnat;45.799;3.167;47
+Auzat-la-Combelle;45.452;3.318;20
+Autrans;45.176;5.543;18
+Auberives-sur-Varèze;45.421;4.819;14
+Lachapelle-sous-Aubenas;44.564;4.364;14
+Saint-Aupre;45.403;5.667;11
+Augerolles;45.723;3.617;9
+Auzon;45.392;3.373;9
+Saint-Didier-sous-Aubenas;44.607;4.415;7
+Aussois;45.229;6.742;7
+Authezat;45.632;3.185;5
+#FR;Bourgogne-Franche-Comté
+Auxonne;47.193;5.387;80
+Semur-en-Auxois;47.483;4.333;51
+Saint-Aubin;47.033;5.327;16
+Pouilly-en-Auxois;47.262;4.556;14
+Augy;47.766;3.611;12
+Auxon-Dessous;47.300;5.950;11
+Auxy;46.949;4.404;11
+Authume;47.127;5.502;8
+Auxon-Dessus;47.297;5.956;8
+Autechaux-Roide;47.392;6.814;6
+#FR;Brittany
+Auray;47.667;-2.984;123
+Saint-Aubin-du-Cormier;48.260;-1.400;33
+Audierne;48.016;-4.538;26
+Augan;47.919;-2.279;14
+Saint-Aubin-des-Landes;48.095;-1.296;10
+Aucaleuc;48.456;-2.130;9
+Saint-Aubin-du-Pavail;48.044;-1.462;6
+#FR;Centre-Val de Loire
+La Ferté-Saint-Aubin;47.717;1.939;72
+Aubigny-sur-Nère;47.488;2.439;60
+Auneau;48.464;1.773;40
+Dun-sur-Auron;46.885;2.573;38
+Auzouer-en-Touraine;47.542;0.921;15
+Aunay-sous-Auneau;48.441;1.811;14
+Authon-du-Perche;48.196;0.892;13
+Autry-le-Châtel;47.599;2.602;11
+Saint-Aubin-des-Bois;48.465;1.358;10
+Auxy;48.118;2.474;9
+Autruy-sur-Juine;48.276;2.101;9
+Authon;47.645;0.896;7
+Marseilles-lès-Aubigny;47.067;3.012;7
+Aunay-sous-Crécy;48.670;1.303;7
+Beaumont-les-Autels;48.258;0.959;5
+Aulnay-la-Rivière;48.190;2.367;5
+#FR;Grand Est
+Audun-le-Tiche;49.472;5.955;59
+Bar-sur-Aube;48.233;4.706;54
+Arcis-sur-Aube;48.534;4.141;29
+Auboué;49.212;5.977;29
+Augny;49.061;6.118;26
+Aumetz;49.418;5.944;23
+Audun-le-Roman;49.370;5.895;21
+Aubrives;50.103;4.763;9
+Auxon;48.105;3.918;9
+Auvillers-les-Forges;49.864;4.359;8
+Auménancourt-le-Petit;49.376;4.060;7
+Vaux-sous-Aubigny;47.655;5.287;7
+Saint-Aubin;48.476;3.557;6
+Isle-Aumont;48.212;4.126;6
+Rouvroy-sur-Audry;49.788;4.493;5
+#FR;Hauts-de-France
+Auchel;50.503;2.473;114
+Aulnoye-Aymeries;50.201;3.838;92
+Aulnoy-lez-Valenciennes;50.333;3.533;82
+Auby;50.415;3.054;78
+Audruicq;50.878;2.080;47
+Auberchicourt;50.333;3.233;47
+Auchy-les-Mines;50.513;2.783;45
+Avesnes-les-Aubert;50.200;3.383;37
+Auxi-le-Château;50.231;2.116;30
+Auneuil;49.370;1.997;29
+Anzin-Saint-Aubin;50.313;2.747;26
+Ault;50.104;1.450;19
+Auchy-lès-Hesdin;50.401;2.101;18
+Couvron-et-Aumencourt;49.645;3.519;17
+Aubers;50.595;2.827;16
+Aubry-du-Hainaut;50.367;3.467;15
+Saint-Aubert;50.208;3.417;14
+Aubigny-en-Artois;50.350;2.583;14
+Aulnois-sous-Laon;49.614;3.605;13
+Saint-Aubin-en-Bray;49.421;1.878;11
+Coucy-le-Château-Auffrique;49.521;3.324;11
+Aubigny-au-Bac;50.264;3.164;10
+Autreville;49.585;3.241;8
+Aubin-Saint-Vaast;50.395;1.973;8
+Aux Marais;49.415;2.042;7
+Autrêches;49.445;3.125;7
+Audresselles;50.825;1.594;7
+Aubenton;49.837;4.204;7
+Villequier-Aumont;49.658;3.206;6
+Audincthun;50.583;2.133;6
+Auteuil;49.342;2.087;6
+Audinghen;50.852;1.613;6
+Aubigny;49.902;2.482;5
+Aumont-en-Halatte;49.233;2.550;5
+Aubencheul-au-Bac;50.257;3.158;5
+#FR;New Aquitaine
+Audenge;44.684;-1.013;55
+Saint-Aubin-de-Médoc;44.912;-0.725;54
+Nueil-les-Aubiers;46.933;-0.583;52
+Aubusson;45.955;2.167;49
+Saint-Aubin-le-Cloud;46.652;-0.354;20
+Aulnay;46.021;-0.347;16
+Saint-Aulaye;45.203;0.135;15
+Auzances;46.029;2.501;14
+Aubie;45.019;-0.406;10
+Aubiac;44.141;0.561;10
+Saint-Augustin;45.684;-1.110;9
+Saint-Auvent;45.805;0.932;9
+Augignac;45.592;0.701;8
+Augé;46.440;-0.288;8
+Aureil;45.806;1.392;8
+Saint-Aulaire;45.231;1.373;8
+Saint-Aubin-de-Blaye;45.268;-0.561;8
+Aubazine;45.175;1.673;8
+Auros;44.495;-0.146;7
+Aureilhan;44.218;-1.197;7
+Aurice;43.814;-0.604;7
+Aumagne;45.875;-0.404;7
+Aubertin;43.274;-0.484;6
+Saint-Aubin-du-Plain;46.924;-0.476;6
+Montagnac-sur-Auvignon;44.161;0.460;5
+Aubas;45.082;1.191;5
+Aussevielle;43.355;-0.482;5
+#FR;Normandy
+Pont-Audemer;49.350;0.517;97
+Saint-Aubin-lès-Elbeuf;49.304;1.011;85
+Aubevoye;49.171;1.335;40
+Aunay-sur-Odon;49.020;-0.632;30
+Aumale;49.770;1.756;27
+Saint-Aubin-sur-Mer;49.328;-0.387;19
+Auffay;49.719;1.099;18
+Aube-sur-Rîle;48.739;0.552;16
+Saint-Aubin-sur-Gaillon;49.147;1.329;15
+Saint-Aubin-sur-Scie;49.872;1.068;13
+Auzebosc;49.596;0.729;12
+Les Authieux-sur-le-Port-Saint-Ouen;49.341;1.135;12
+Saint-Aubin-Routot;49.523;0.326;12
+Saint-Aubin-d'Arquenay;49.263;-0.290;11
+Authie;49.206;-0.432;10
+Saint-Aubin-Épinay;49.417;1.167;10
+Saint-Aubin-Celloville;49.364;1.160;10
+Le Breuil-en-Auge;49.229;0.225;9
+Méry-Bissières-en-Auge;49.136;-0.083;9
+Saint-Aubin-le-Vertueux;49.051;0.607;9
+Audrieu;49.208;-0.594;8
+Autheuil-Authouillet;49.100;1.283;8
+Saint-Aubin-le-Cauf;49.867;1.185;8
+Tourville-sur-Pont-Audemer;49.328;0.514;7
+Pont-Authou;49.244;0.713;7
+Auppegard;49.829;1.028;6
+Autretot;49.651;0.731;6
+Aulnay-sur-Iton;48.996;1.059;6
+Sainte-Austreberthe;49.597;0.975;6
+Auvers;49.299;-1.321;6
+Auzouville-sur-Ry;49.442;1.311;6
+Saint-Aubin-de-Terregatte;48.576;-1.300;6
+Auberville-la-Campagne;49.533;0.600;6
+Beaumont-en-Auge;49.278;0.110;5
+Crevecoeur-en-Auge;49.117;0.017;5
+#FR;Occitanie
+Aureilhan;43.244;0.096;79
+Auterive;43.351;1.475;74
+Aussillon;43.499;2.363;73
+Aucamville;43.671;1.428;62
+Aussonne;43.684;1.319;47
+Aubin;44.528;2.244;47
+Saint-Aunès;43.641;3.966;32
+Auzeville-Tolosane;43.528;1.483;29
+Aubais;43.755;4.147;22
+Payrin-Augmontel;43.544;2.354;21
+Aubord;43.757;4.313;21
+Auzielle;43.542;1.566;18
+Saint-Marcel-sur-Aude;43.250;2.933;14
+Saint-Florent-sur-Auzonnet;44.242;4.112;12
+Aurignac;43.217;0.882;12
+Aumont-Aubrac;44.722;3.284;11
+Auriac-sur-Vendinelle;43.524;1.827;11
+Aubiet;43.646;0.784;10
+Auvillar;44.069;0.900;10
+Auzits;44.506;2.329;9
+Arpaillargues-et-Aureillac;44.001;4.372;9
+Lachapelle-Auzac;44.929;1.492;9
+Aucamville;43.803;1.215;8
+Autignac;43.499;3.169;8
+Aujargues;43.790;4.122;8
+Auzat;42.766;1.481;7
+Aurensan;43.306;0.086;7
+Bonrepos-sur-Aussonnelle;43.546;1.149;7
+Campagne-sur-Aude;42.916;2.207;6
+Ausson;43.083;0.595;6
+Aureville;43.482;1.452;6
+Auradé;43.566;1.058;5
+Auterive;43.583;0.614;5
+#FR;Pays de la Loire
+Aubigny;46.598;-1.454;25
+Aubigné-Racan;47.691;0.267;22
+La Chapelle-Saint-Aubin;48.036;0.160;22
+Saint-Melaine-sur-Aubance;47.370;-0.495;21
+Saint-Laurent-des-Autels;47.285;-1.189;16
+Auvers-le-Hamon;47.902;-0.352;14
+Saint-Aubin-des-Châteaux;47.720;-1.487;14
+Soulaines-sur-Aubance;47.364;-0.523;12
+Saint-Aubin-des-Ormeaux;46.992;-1.043;12
+La Salle-et-Chapelle-Aubry;47.250;-0.975;11
+Saint-Aubin-des-Coudrais;48.173;0.585;9
+Saint-Aubin-de-Luigné;47.327;-0.665;9
+Saint-Augustin-des-Bois;47.459;-0.796;9
+Saint-Aubin-de-Locquenay;48.269;0.023;7
+Charcé-Saint-Ellier-sur-Aubance;47.358;-0.412;7
+Auzay;46.442;-0.868;6
+#FR;Provence-Alpes-Côte d'Azur
+Auriol;43.372;5.634;99
+Auguste Raynaud;43.714;7.259;66
+Aubignan;44.100;5.025;43
+Auribeau-sur-Siagne;43.601;6.910;27
+Aups;43.628;6.225;21
+Aureille;43.708;4.947;14
+Villes-sur-Auzon;44.057;5.234;11
+Brue-Auriac;43.529;5.943;10
+Aubignosc;44.130;5.969;6
+Aurons;43.665;5.157;5
+#FR;Île-de-France
+Aubergenville;48.960;1.855;119
+Auvers-sur-Oise;49.072;2.170;70
+Auffargis;48.700;1.887;20
+Saint-Augustin;48.783;3.030;15
+Aulnay-sur-Mauldre;48.929;1.841;12
+Auvers-Saint-Georges;48.493;2.220;11
+Tessancourt-sur-Aubette;49.023;1.922;10
+Le Mesnil-Aubry;49.052;2.399;10
+Aubepierre-Ozouer-le-Repos;48.633;2.883;9
+Auteuil;48.841;1.818;9
+Saint-Aubin;48.713;2.141;7
+Villeneuve-sur-Auvers;48.475;2.248;6
+Auffreville-Brasseuil;48.954;1.710;6
+Sainte-Aulde;48.993;3.172;6
+#GB;England
+Audley;53.050;-2.300;56
+Audlem;52.990;-2.507;17
+Auckley;53.504;-1.022;14
+Austrey;52.657;-1.567;9
+#GB;Northern Ireland
+Aughnacloy;54.414;-6.976;10
+#GB;Scotland
+Auchterarder;56.296;-3.707;58
+Auchinleck;55.472;-4.293;38
+Auchtermuchty;56.292;-3.234;21
+Auchinloch;55.910;-4.148;8
+Fort Augustus;57.143;-4.682;7
+Auldearn;57.575;-3.804;7
+Auchenblae;56.900;-2.450;5
+#GQ;Annobon
+Aual;-1.446;5.627;63
+#HN;Gracias a Dios Department
+Auas;15.483;-84.333;15
+Auka;14.941;-83.832;13
+#ID;East Nusa Tenggara
+Auona;-8.287;123.259;0
+#IE;Connacht
+Aughrim;53.302;-8.312;6
+#IE;Leinster
+Aughrim;52.853;-6.327;14
+#IN;Maharashtra
+Audhan;20.848;74.766;47
+#IN;Punjab
+Aur;31.068;76.002;41
+Aujla;31.053;75.679;17
+Aujla Dhak;31.139;75.895;12
+#IN;Tamil Nadu
+Auroville;12.005;79.809;20
+#IN;Uttar Pradesh
+Aurās;26.914;80.508;66
+#IT;Apulia
+Auricarro;41.042;16.684;7
+#IT;Campania
+Sessa Aurunca;41.240;13.930;53
+Auletta;40.561;15.423;16
+#IT;Friuli Venezia Giulia
+Aurisina;45.750;13.673;22
+Aurisina Cave;45.754;13.659;0
+#IT;Lazio
+Coreno Ausonio;41.347;13.776;13
+Aurelia;42.139;11.787;12
+Ausonia;41.358;13.750;9
+#IT;Liguria
+Aurigo;43.983;7.923;3
+#IT;Lombardy
+Aurogna;46.171;9.355;2
+#IT;Piedmont
+Aurora;45.081;7.687;200
+Aurano;46.000;8.588;1
+#IT;Sardinia
+Austis;40.071;9.089;8
+#IT;The Marches
+Auditore;43.821;12.572;2
+#IT;Trentino-Alto Adige
+Valle Aurina - Ahrntal;46.996;11.980;55
+Auna di Sotto;46.512;11.441;6
+#IT;Tuscany
+Aulla;44.206;9.979;43
+#IT;Veneto
+Auronzo;46.559;12.425;33
+#KZ;Abai Region
+Auezov;49.710;81.580;42
+#KZ;Kostanay
+Äūlīeköl;52.358;64.134;0
+#LC;Dennery
+Au Leon;13.946;-60.908;14
+#LC;Vieux-Fort
+Augier;13.763;-60.979;18
+#LT;Siauliai
+Aukštelkai;55.848;23.633;5
+#LT;Vilnius
+Aukstadvaris;54.579;24.527;10
+#LV;Dobele Municipality
+Auce;56.460;22.902;22
+#MH;Aur Atoll
+Aur;8.150;171.169;4
+#MM;Sagaing Region
+Aung Myay;25.964;95.723;14
+#MM;Shan State
+Min Yan Aung;21.824;98.642;14
+#MM;Yangon
+Aung San;16.922;96.097;186
+Auk Kyaung;16.508;95.847;24
+#MU;Savanne
+Saint Aubin;-20.496;57.550;17
+#MX;Baja California
+Represa Aurelio Benansini (Carehey);32.567;-115.099;6
+#MX;Chiapas
+Aurora Esquipulas;17.117;-92.476;20
+Aurora Ermita;17.236;-92.874;11
+Aurora Grande;17.134;-92.355;10
+La Aurora;17.394;-91.938;6
+#MX;Coahuila
+San José de Aura;27.588;-101.373;12
+#MX;Colima
+Augusto Gómez Villanueva;19.021;-104.003;10
+#MX;Durango
+La Aurora;25.749;-103.595;9
+#MX;Guanajuato
+La Aurora;20.627;-100.757;26
+#MX;Hidalgo
+Santa Mónica Autempa;20.462;-98.715;5
+#MX;México
+Jicaltepec Autopan;19.372;-99.641;52
+Colonia Aviación Autopan;19.379;-99.693;14
+San Carlos Autopan;19.386;-99.687;12
+Ojo de Agua Autopan;19.361;-99.692;9
+Colonia Aurora;19.553;-99.428;7
+#MX;Nayarit
+Aután;21.690;-105.307;19
+#MX;San Luis Potosí
+Aurelio Manrique;22.288;-98.651;22
+#MX;Tabasco
+Tequila 1ra. Sección (La Aurora);17.880;-92.723;12
+#MX;Tlaxcala
+La Aurora;19.257;-98.223;12
+#MX;Zacatecas
+Miguel Auza;24.294;-103.451;136
+#MY;Johor
+Taman Mount Austin;1.561;103.782;41
+#MY;Perak
+Au Long;4.850;100.717;50
+#NA;Karas Region
+Aussenkehr;-28.363;17.413;54
+Aus;-26.666;16.261;13
+#NG;Jigawa State
+Auyo;12.333;9.939;0
+#NG;Kebbi
+Augie;12.890;4.600;0
+#NG;Niger State
+Auna;10.188;4.723;86
+#NL;Friesland
+Augustinusga;53.218;6.162;12
+#NL;Utrecht
+Austerlitz;52.080;5.315;14
+#NO;Akershus
+Auli;60.035;11.360;26
+Aursmoen;59.928;11.443;22
+#NO;Innlandet
+Aurdal;60.924;9.415;7
+#NO;Møre og Romsdal
+Aure;63.268;8.529;34
+Aukra;62.783;6.900;7
+#NO;Vestland
+Austevoll;60.110;5.162;53
+Austrheim;60.777;4.932;0
+Aurlandsvangen;60.906;7.187;0
+#PE;Ayacucho
+Aucara;-14.281;-73.976;0
+#PE;Huancavelica
+Aurahuá;-13.035;-75.570;5
+#PE;Huánuco Department
+Aucayacu;-8.931;-76.113;0
+#PE;Lima region
+Aucallama;-11.558;-77.181;0
+#PE;Loreto
+Aucayo;-3.861;-73.152;7
+#PH;Cagayan Valley
+Aurora;16.991;121.637;45
+#PH;Caraga
+Aurora;8.593;125.838;27
+#PH;Central Luzon
+Maria Aurora;15.797;121.474;68
+#PH;Mimaropa
+Aurora;13.232;121.120;35
+#PH;Northern Mindanao
+Aumbay;7.103;125.784;34
+#PH;Western Visayas
+Aurelliana;10.885;121.977;22
+#PH;Zamboanga Peninsula
+Aurora;7.951;123.583;92
+#PK;Punjab
+Basti Aukharvand;30.773;70.858;10
+#PL;Mazovia
+Augustówka;51.986;21.496;10
+#RO;Bihor County
+Auşeu;47.033;22.500;30
+#RO;Botoșani County
+Aurel Vlaicu;48.001;26.911;6
+#RO;Brașov County
+Augustin;46.046;25.553;12
+#RO;Caraș-Severin County
+23 August;45.523;22.399;7
+#RO;Constanța County
+23 August;43.917;28.583;28
+#RO;Hunedoara County
+Aurel Vlaicu;45.910;23.278;9
+#RO;Mehedinți County
+Aurora;44.193;22.939;9
+#RO;Satu Mare County
+Medieşu Aurit;47.783;23.150;71
+#RU;Kabardino-Balkariya Republic
+Aushiger;43.393;43.737;50
+#SB;Malaita Province
+Auki;-8.768;160.698;70
+#UA;Dnipropetrovsk
+Auly;48.555;34.458;42
+#US;Alabama
+Autaugaville;32.434;-86.655;9
+#US;Arkansas
+Austin;34.998;-91.984;34
+Augusta;35.282;-91.365;21
+#US;California
+Auburn;38.897;-121.077;138
+North Auburn;38.931;-121.082;130
+August;37.979;-121.262;84
+Auburn Lake Trails;38.914;-120.952;34
+Auberry;37.081;-119.485;24
+#US;Colorado
+Ault;40.582;-104.732;16
+#US;Florida
+Saint Augustine;29.895;-81.315;130
+Saint Augustine Shores;29.811;-81.310;74
+Saint Augustine Beach;29.851;-81.265;62
+Saint Augustine South;29.842;-81.314;50
+#US;Georgia
+Auburn;34.014;-83.828;75
+Austell;33.813;-84.634;71
+#US;Illinois
+Auburn Gresham;41.742;-87.653;458
+Auburn;39.592;-89.746;48
+Augusta;40.230;-90.950;6
+#US;Indiana
+Auburn;41.367;-85.059;130
+Austin;38.758;-85.808;43
+Aurora;39.057;-84.901;37
+#US;Iowa
+Audubon;41.718;-94.932;20
+Aurelia;42.713;-95.437;10
+#US;Kansas
+Augusta;37.687;-96.977;93
+Auburn;38.906;-95.816;12
+#US;Kentucky
+Audubon Park;38.204;-85.725;15
+Auburn;36.864;-86.710;14
+Augusta;38.772;-84.006;12
+Auxier;37.737;-82.758;7
+#US;Massachusetts
+Auburndale;42.347;-71.249;69
+#US;Michigan
+Auburn;43.603;-84.070;21
+Au Sable;44.411;-83.332;14
+Augusta;42.336;-85.352;9
+Au Gres;44.049;-83.696;9
+Port Austin;44.046;-82.994;6
+#US;Minnesota
+Saint Augusta;45.479;-94.154;33
+Saint Augusta;45.458;-94.198;33
+Aurora;47.530;-92.237;17
+Audubon;46.863;-95.982;5
+#US;Mississippi
+New Augusta;31.203;-89.037;6
+#US;Missouri
+Aurora;36.971;-93.718;75
+Auxvasse;39.018;-91.897;10
+#US;Nebraska
+Aurora;40.867;-98.004;45
+Auburn;40.393;-95.839;33
+#US;New Hampshire
+Auburn;43.005;-71.348;51
+#US;New Jersey
+Audubon;39.891;-75.073;87
+Audubon Park;39.897;-75.088;10
+#US;New York
+East Aurora;42.768;-78.613;62
+Augusta;42.975;-75.501;20
+Aurora;42.754;-76.702;7
+Au Sable Forks;44.442;-73.675;6
+#US;North Carolina
+Aulander;36.230;-77.114;8
+Aurora;35.305;-76.789;5
+#US;Ohio
+Austinburg;41.772;-80.855;5
+#US;Oregon
+Aumsville;44.841;-122.871;40
+Aurora;45.231;-122.756;10
+#US;Pennsylvania
+Audubon;40.128;-75.432;84
+Auburn;40.598;-76.093;7
+Austin;41.631;-78.091;6
+#US;South Dakota
+Aurora;44.284;-96.686;6
+#US;Texas
+Aubrey;33.304;-96.986;34
+San Augustine;31.530;-94.106;20
+Aurora;33.061;-97.503;13
+#US;Utah
+Aurora;38.922;-111.934;10
+#US;Washington
+Ault Field;48.338;-122.674;15
+#US;West Virginia
+Augusta;39.295;-78.638;57
+#US;Wisconsin
+Augusta;44.680;-91.120;15
+Auburndale;44.627;-90.008;7
+New Auburn;45.204;-91.558;6
+#WS;Vaisigano
+Auala;-13.517;-172.652;6
+#ZA;Northern Cape
+Augrabies;-28.633;20.350;36
+
+augusta ubiorum;Köln;DE
+augusta gambriviorum;Hamburg;DE
+augsberg;Augsburg;DE
+augsboerj;Augsburg;DE
+augsborg;Augsburg;DE
+augsbourg;Augsburg;DE
+augsborj;Augsburg;DE
+augschburg;Augsburg;DE
+augusta;Augsburg;DE
+augzburg;Augsburg;DE
+auqsburq;Augsburg;DE
+aucupurku;Augsburg;DE
+augusuburuku;Augsburg;DE
+aukeuseubuleukeu;Augsburg;DE
+aukusuburuku;Augsburg;DE
+aueda;Oviedo;ES
+auwrshalym;Jerusalem;IL
+aulapolai;Alappuzha;IN
+augusta taurinorum;Turin;IT
+aulie ata;Taraz;KZ
+auliye ata;Taraz;KZ
+au mun;Macau;MO
+aumwnz;Macau;MO
+aumyn;Macau;MO
+aucland;Auckland;NZ
+aucopolis;Auckland;NZ
+auklando;Auckland;NZ
+aust jerusalem;East Jerusalem;PS
+aukstutinis vestsaidas;Upper West Side;US

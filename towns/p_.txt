@@ -1,0 +1,33 @@
+#IN;Tamil Nadu
+P. J. Cholapuram;10.906;78.279;75
+
+p owdiw;Plovdiv;BG
+p ei hsien;Pizhou;CN
+p u chiang;Puyang;CN
+p u yang chen;Puyang;CN
+p u t o;Putuo;CN
+p u t ien;Putian;CN
+p u tung;Pudong;CN
+p ing yin hsien;Pingyin;CN
+p ing hsiang;Pingxiang;CN
+p ing liang hsien;Pingliang;CN
+p ing liang shih;Pingliang;CN
+p ing tu;Pingdu;CN
+p ing ting shan;Pingdingshan;CN
+p eng tse;Pengze;CN
+p u ning hsien;Puning;CN
+p an yu;Guangzhou;CN
+p an shun;Daliang;CN
+p u ting;Anshun;CN
+p an shan chen;Panshan;CN
+p an shan hsien;Panshan;CN
+p ing ti ch uan;Jining;CN
+p yongyang;Pyongyang;KP
+p hjong jang;Pyongyang;KP
+p yongt aek;Pyeongtaek;KR
+p yongt aeng ni;Pyeongtaek;KR
+p ohang;Pohang;KR
+p aju;Paju;KR
+p jura;Piura;PE
+p oskurow;Khmelnytskyi;UA
+p town;Portland;US

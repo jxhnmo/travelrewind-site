@@ -1,0 +1,81 @@
+#AT;Lower Austria
+Pfaffstätten;48.017;16.264;34
+Pfalzau;48.161;16.063;5
+#AT;Salzburg
+Pfarrwerfen;47.457;13.205;0
+#AT;Styria
+Pfaffendorf;47.180;14.734;5
+#AT;Tyrol
+Pfunds;46.967;10.550;26
+Pfaffenhofen;47.300;11.083;13
+Pflach;47.517;10.717;10
+Pfons;47.142;11.461;6
+#AT;Upper Austria
+Pfaffstätt;48.077;13.144;10
+Pfarrkirchen bei Bad Hall;48.030;14.199;9
+Pfaffing;48.018;13.475;1
+#CH;Basel-Landschaft
+Pfeffingen;47.460;7.590;22
+#CH;Lucerne
+Pfaffnau;47.228;7.897;20
+Pfeffikon;47.248;8.178;7
+#CH;Schwyz
+Pfäffikon;47.201;8.778;73
+#CH;Thurgau
+Pfyn;47.597;8.954;18
+#CH;Zurich
+Pfäffikon;47.365;8.792;119
+Pfäffikon / Pfäffikon (Dorfkern);47.369;8.783;56
+Pfungen;47.514;8.642;24
+Pfäffikon / Irgenhausen;47.362;8.793;20
+Pfaffhausen;47.365;8.624;17
+Greifensee / Pfisterhölzli;47.364;8.690;11
+Schlieren / Pflugstrasse;47.396;8.436;7
+#DE;Baden-Wurttemberg
+Pfullendorf;47.926;9.258;133
+Pfedelbach;49.178;9.505;89
+Pfalzgrafenweiler;48.526;8.566;70
+Pfaffenwald;48.750;9.103;34
+Pfaffenweiler;47.933;7.750;25
+Pfaffenhofen;49.064;8.976;23
+Pfronstetten;48.276;9.360;16
+#DE;Bavaria
+Pfarrkirchen;48.432;12.938;119
+Pfronten;47.582;10.550;79
+Pfaffenhofen an der Roth;48.355;10.162;72
+Mallersdorf-Pfaffenberg;48.766;12.231;67
+Pfreimd;49.491;12.181;56
+Pfeffenhausen;48.665;11.966;48
+Pfaffing;48.055;12.109;38
+Pfatter;48.963;12.383;31
+Pfaffenhausen;48.119;10.455;24
+Pforzen;47.930;10.614;21
+Pfaffenhofen;48.393;11.206;17
+Pfarrweisach;50.150;10.733;16
+Pfakofen;48.858;12.227;15
+Pfofeld;49.106;10.837;14
+#DE;North Rhine-Westphalia
+Pfalzdorf;51.708;6.164;51
+#DE;Rheinland-Pfalz
+Pfaffen-Schwabenheim;49.850;7.950;13
+Pfeffelbach;49.539;7.328;10
+Pfalzfeld;50.112;7.579;6
+#DE;Saxony
+Pfaffroda;50.861;12.515;32
+Pfaffroda;50.700;13.350;0
+#DE;Thuringia
+Pfiffelbach;51.061;11.442;7
+Pferdingsleben;50.967;10.817;4
+Pfaffschwende;51.250;10.100;4
+#FR;Grand Est
+Pfastatt;47.769;7.303;84
+Pfaffenhoffen;48.842;7.607;26
+Pfaffenheim;47.986;7.289;12
+Pfulgriesheim;48.644;7.671;12
+Pfetterhouse;47.501;7.166;10
+Pfettisheim;48.660;7.645;8
+#IN;Nagaland
+Pfutsero;25.570;94.298;104
+#LU;Luxembourg
+Pfaffenthal;49.617;6.133;13
+

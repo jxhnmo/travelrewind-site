@@ -1,0 +1,234 @@
+#AS;Eastern District
+Utulei;-14.287;-170.683;7
+#AT;Salzburg
+Uttendorf;47.283;12.567;18
+#AT;Styria
+Utschtal;47.400;15.200;11
+#AT;Upper Austria
+Uttendorf;48.159;13.122;14
+Utzenaich;48.276;13.461;8
+#AU;Western Australia
+Utakarra;-28.783;114.650;13
+#BD;Barisal Division
+Uttar Char Lakshmi;21.947;90.551;14
+#CH;Bern
+Utzenstorf;47.132;7.554;36
+Uttigen;46.794;7.578;17
+#CH;Thurgau
+Uttwil;47.584;9.341;15
+#CO;Cundinamarca
+Útica;5.187;-74.481;29
+#CZ;Carlsbad Region
+Útvina;50.071;12.955;6
+#CZ;Plzeň Region
+Útušice;49.678;13.382;5
+#CZ;South Moravian
+Útěchov;49.287;16.631;8
+#DE;Baden-Wurttemberg
+Uttenweiler;48.150;9.617;38
+Utzenfeld;47.800;7.917;7
+#DE;Bavaria
+Uttenreuth;49.597;11.072;45
+Utting am Ammersee;48.026;11.086;40
+#DE;Lower Saxony
+Uthlede;53.311;8.579;10
+Utarp;53.609;7.483;7
+#DE;Rheinland-Pfalz
+Utscheid;50.000;6.350;5
+Utzerath;50.217;6.933;2
+Utzenhain;50.133;7.633;1
+#DE;Schleswig-Holstein
+Utersum;54.714;8.406;4
+#DE;Thuringia
+Uthleben;51.449;10.838;12
+Utenbach;51.028;11.564;6
+Utendorf;50.617;10.433;5
+#ES;Aragon
+Utrillas;40.813;-0.845;32
+#ES;Castille-La Mancha
+Utande;40.848;-2.928;1
+#ES;Navarre
+Uterga;42.710;-1.760;2
+#ES;Valencia
+Utiel;39.567;-1.200;124
+#FI;Lapland
+Utsjoki;69.909;27.028;11
+#FI;North Ostrobothnia
+Utajärvi;64.763;26.419;24
+#FM;Kosrae
+Utwe;5.275;162.977;8
+#FR;Grand Est
+Uttenheim;48.410;7.597;6
+#FR;Provence-Alpes-Côte d'Azur
+Utelle;43.917;7.247;5
+#GB;England
+Uttoxeter;52.898;-1.865;140
+#GT;Sololá
+Santa Lucía Utatlán;14.771;-91.267;13
+#ID;Banten
+Gintung Utara;-6.730;105.978;0
+#ID;Central Java
+Tanjung Utara;-6.817;111.370;0
+#ID;Central Papua
+Uta;-4.554;136.034;0
+#ID;East Java
+Palang Utara;-6.902;112.140;0
+Boro Utara;-8.102;112.609;0
+Utara;-7.199;113.497;0
+Utara;-7.168;113.499;0
+Perante Utara;-7.755;114.217;0
+Tanjungpecinan Utara;-7.633;114.034;0
+Tokelan Utara;-7.684;114.046;0
+Kowang Utara;-6.944;112.086;0
+Bakung Utara;-8.254;112.070;0
+Cendoro Utara;-6.929;112.135;0
+Wonocoyo Utara;-8.251;111.454;0
+Dorbuk Utara;-7.193;113.504;0
+Utarapasar;-6.855;115.287;0
+#ID;East Nusa Tenggara
+Oehandi Utara;-10.852;122.954;0
+#ID;West Java
+Sumedang Utara;-6.850;107.917;1000
+Utama Wetan;-7.322;108.382;0
+#ID;West Nusa Tenggara
+Utan;-8.413;117.133;0
+Bengkel Utara;-8.616;116.148;0
+Rempungtimur Utara;-8.612;116.499;0
+Danger Utara;-8.612;116.459;0
+Paokmotong Utara;-8.626;116.459;0
+Terara Utara;-8.639;116.413;0
+Kabar Utara;-8.661;116.476;0
+Suwangi Utara;-8.693;116.444;0
+Sukarara Utara;-8.710;116.443;0
+#IN;Assam
+Uttar Krishnapur Part-I;24.791;92.793;70
+Uttar Athiabari;26.523;90.962;61
+Uttar Krishnapur Pt III;24.776;92.792;52
+#IN;Chhattisgarh
+Utai;21.117;81.383;88
+#IN;Gujarat
+Utrān;21.233;72.867;149
+#IN;Maharashtra
+Utekhol;18.244;73.287;114
+#IN;Rajasthan
+Utarlai;25.814;71.466;46
+#IN;Tamil Nadu
+Uthukkottai;13.336;79.890;127
+Ūttukkuli;11.169;77.454;101
+#IN;Tripura
+Uttar Champamura;23.831;91.340;114
+#IT;Sardinia
+Uta;39.292;8.952;68
+#IT;Trentino-Alto Adige
+Uttenheim;46.865;11.948;9
+#JP;Hokkaido
+Utashinai;43.517;142.050;52
+#KI;Gilbert Islands
+Utiroa;-1.213;174.757;6
+#MH;Utrik Atoll
+Utrik;11.228;169.847;4
+#MX;Chiapas
+Miguel Utrilla (Los Chorros);16.943;-92.480;11
+#MX;Sinaloa
+Utatave (Mautillos);25.614;-108.549;7
+#MY;Johor
+Kemajuan Tanah Inas Utara dan Selatan;1.773;103.610;12
+#MY;Pahang
+Kemajuan Tanah Sungai Pancing Utara;3.838;103.160;22
+#NG;Akwa Ibom State
+Utu Etim Ekpo;5.005;7.610;0
+#NL;North Holland
+Utrechtsebuurt-Zuid;52.362;4.899;12
+#NO;Rogaland
+Utsira;59.306;4.886;2
+#NZ;Bay of Plenty
+Utuhina;-38.144;176.231;16
+#PA;Veraguas Province
+Utirá;7.975;-81.217;3
+#PE;Cajamarca Department
+Uticyacu;-6.607;-78.794;2
+Utco;-6.896;-78.063;1
+#PE;Huánuco Department
+Utao;-9.761;-76.213;9
+#PE;San Martín Department
+Utcurarca;-6.663;-76.287;4
+#PF;Leeward Islands
+Uturoa;-16.730;-151.443;37
+#PH;Bicol Region
+Utabi;12.642;123.909;28
+#PR;Utuado
+Utuado;18.266;-66.700;98
+#RO;Timiș County
+Utvin;45.713;21.130;17
+#RU;Dagestan
+Utamysh;42.407;47.751;37
+Utsmiyurt;43.535;46.470;35
+#RU;Irkutsk Oblast
+Utulik;51.545;104.053;10
+#RU;Kalmykiya Republic
+Utta;46.365;46.007;8
+#RU;Novgorod Oblast
+Utorgosh;58.281;30.253;15
+#RU;Samara Oblast
+Utevka;52.904;50.950;46
+#RU;Sverdlovsk Oblast
+Visimo-Utkinsk;57.684;59.358;8
+#SK;Banská Bystrica Region
+Utekáč;48.605;19.804;9
+#TH;Nakhon Phanom
+Tha Uthen;17.576;104.599;0
+#TH;Phra Nakhon Si Ayutthaya
+Uthai;14.363;100.672;0
+#TH;Si Sa Ket
+Uthumphon Phisai;15.112;104.140;0
+#TO;Tongatapu
+'Utulau;-21.183;-175.267;6
+#TZ;Pwani
+Utete;-7.986;38.758;119
+#UA;Kharkiv
+Utkivka;49.794;36.019;13
+#UA;Odesa
+Utkonosivka;45.495;28.960;43
+#US;Alaska
+Utqiagvik;71.291;-156.789;44
+#US;Florida
+Utopia;27.290;-82.360;7
+#US;Illinois
+Utica;41.341;-89.010;10
+#US;Indiana
+Utica;38.334;-85.654;8
+#US;Michigan
+Utica;42.626;-83.034;49
+#US;Mississippi
+Utica;32.110;-90.623;9
+#US;Nebraska
+Utica;40.896;-97.345;8
+#US;Ohio
+Utica;40.234;-82.451;22
+#US;South Carolina
+Utica;34.678;-82.932;15
+#WF;Uvea
+Utufua;-13.343;-176.194;6
+#YE;Aden
+Ash Shaykh ‘Uthmān;12.877;44.993;0
+#ZA;KwaZulu-Natal
+Utrecht;-27.659;30.322;85
+#ZA;Mpumalanga
+Utlha A;-24.701;31.442;9
+Utlha B;-24.693;31.447;6
+
+utayappur;Udaipur;IN
+utakamand;Ooty;IN
+utakai;Ooty;IN
+utakamantalam;Ooty;IN
+utert;Utrecht;NL
+utrech;Utrecht;NL
+utrehkht;Utrecht;NL
+utreht;Utrecht;NL
+utrei;Utrecht;NL
+utrekht;Utrecht;NL
+utreque;Utrecht;NL
+utrext;Utrecht;NL
+utrekhata;Utrecht;NL
+utchi;Łódź;PL
+utienhage;Kariega;ZA

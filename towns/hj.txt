@@ -1,0 +1,18 @@
+#DK;Central Jutland
+Hjortshøj;56.248;10.265;36
+#DK;North Denmark
+Hjallerup;57.165;10.146;45
+#DK;South Denmark
+Hjordkær;55.027;9.305;16
+#NO;Møre og Romsdal
+Hjelset;62.781;7.493;10
+#NO;Rogaland
+Hjelmelandsvågen;59.237;6.179;0
+#SE;Skåne
+Hjärup;55.669;13.139;47
+Hjärnarp;56.317;12.917;11
+#SE;Västra Götaland
+Hjo;58.301;14.288;62
+Hjuvik;57.702;11.716;38
+
+hjuston;Houston;US

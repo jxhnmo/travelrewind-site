@@ -1,0 +1,854 @@
+#AE;Dubai
+Dubai International Financial Centre;25.211;55.278;360
+Al Mizhar First;25.248;55.441;175
+Al Twar First;25.271;55.362;121
+#AL;Elbasan County
+Fierzë;40.921;19.847;0
+#AL;Fier County
+Fier-Çifçi;40.717;19.567;610
+Fier-Shegan;40.867;19.785;0
+#AL;Shkodër County
+Fierzë;42.261;20.017;0
+#AL;Vlorë County
+Finiq;39.906;20.058;13
+#AM;Lori
+Fioletovo;40.724;44.717;12
+#AR;Catamarca
+Fiambalá;-27.672;-67.619;55
+#AT;Carinthia
+Finkenstein am Faaker See;46.561;13.871;84
+Finkenstein;46.562;13.871;15
+#AT;Lower Austria
+Fischamend;48.118;16.612;57
+Fischamend-Markt;48.117;16.600;47
+Mitterndorf an der Fischa;47.997;16.474;32
+Bad Fischau;47.831;16.167;23
+Enzersdorf an der Fischa;48.085;16.608;22
+#AT;Salzburg
+Filzmoos;47.433;13.517;8
+#AT;Styria
+Fischbach;47.442;15.650;9
+#AT;Tyrol
+Fieberbrunn;47.476;12.543;46
+Finkenberg;47.153;11.822;12
+Fiecht;47.350;11.700;11
+Fiss;47.057;10.617;10
+Finsing;47.327;11.860;10
+#AT;Upper Austria
+Fisching;48.223;14.428;19
+Sankt Georgen am Fillmannsbach;48.126;13.008;1
+#AU;Australian Capital Territory
+Fisher;-35.361;149.057;29
+#AU;New South Wales
+Macquarie Fields;-33.992;150.893;137
+Figtree;-28.456;152.892;123
+Figtree;-34.436;150.858;114
+Five Dock;-33.867;151.129;92
+Finley;-35.655;145.571;25
+Fingal Bay;-32.750;152.171;16
+Catherine Field;-34.004;150.773;16
+Fishing Point;-33.054;151.595;10
+Fingal Head;-28.202;153.565;7
+#AU;Queensland
+Fitzgibbon;-27.340;153.029;56
+Fig Tree Pocket;-27.528;152.962;40
+Finch Hatton;-21.140;148.629;5
+#AU;South Australia
+Findon;-34.900;138.533;62
+Firle;-34.905;138.653;14
+Fitzroy;-34.897;138.591;8
+#AU;Victoria
+Fitzroy North;-37.789;144.979;128
+Fitzroy;-37.798;144.978;104
+Fish Creek;-38.683;146.083;8
+Fingal;-38.414;144.850;5
+#AU;Western Australia
+Fitzroy Crossing;-18.197;125.567;18
+#AX;Ålands landsbygd
+Finström;60.267;19.933;24
+#AZ;Oğuz
+Filfili;41.117;47.595;7
+#BE;Wallonia
+Fize-Fontaine;50.585;5.284;8
+#BR;Bahia
+Firmino Alves;-14.985;-39.924;49
+#BR;Goiás
+Firminópolis;-16.582;-50.305;134
+#BR;Maranhão
+Ribamar Fiquene;-5.930;-47.384;74
+Santa Filomena do Maranhão;-5.498;-44.559;68
+#BR;Mato Grosso
+Figueirópolis dOeste;-15.445;-58.740;31
+#BR;Mato Grosso do Sul
+Figueirão;-18.679;-53.638;35
+#BR;Minas Gerais
+Porto Firme;-20.673;-43.084;106
+Senador Firmino;-20.912;-43.097;77
+#BR;Paraná
+Figueira;-23.849;-50.403;81
+Salgado Filho;-26.170;-53.361;41
+#BR;Pará
+Abel Figueiredo;-4.954;-48.393;61
+#BR;Pernambuco
+Santa Filomena;-8.162;-40.616;124
+#BR;Piauí
+Santa Filomena;-9.112;-45.922;61
+Campo Alegre do Fidalgo;-8.377;-41.837;46
+São Miguel do Fidalgo;-7.584;-42.371;28
+#BR;Rio Grande do Norte
+Passa e Fica;-6.436;-35.643;109
+#BR;Rio Grande do Sul
+Paim Filho;-27.711;-51.761;36
+Senador Salgado Filho;-28.027;-54.544;27
+#BR;Tocantins
+Filadélfia;-7.336;-47.490;78
+Figueirópolis;-12.131;-49.174;53
+#CA;New Brunswick
+Five Rivers;46.557;-64.905;34
+Elsipogtog First Nation;46.585;-64.986;27
+#CA;Ontario
+Fiddlesticks;43.395;-80.287;176
+#CA;Quebec
+Bois-des-Filion;45.667;-73.749;84
+#CH;Glarus
+Filzbach;47.119;9.132;5
+#CH;Grisons
+Fideris;46.916;9.741;6
+Filisur;46.673;9.686;5
+#CH;Thurgau
+Fischingen;47.414;8.969;25
+#CH;Valais
+Fiesch;46.400;8.135;10
+#CI;Comoé District
+Findimanou;6.832;-4.083;52
+#CI;Denguélé District
+Fiéla;9.952;-7.451;5
+#CI;Lacs District
+Fitalssou;7.478;-4.890;7
+#CI;Lagunes District
+Fiassé;6.164;-3.636;90
+#CI;Montagnes
+Finneu;6.997;-8.153;26
+Fiampleu;7.182;-8.004;26
+Fieupleu;7.134;-8.255;5
+#CI;Sassandra-Marahoue
+Fiékon;7.100;-6.845;54
+#CI;Savanes District
+Fia;8.879;-4.136;5
+#CI;Vallée du Bandama District
+Fitabro;7.790;-5.494;18
+Finésséguédougou;8.309;-4.567;7
+Findéné;8.658;-4.765;5
+#CI;Woroba
+Fizankoro;8.464;-6.199;42
+Fizanlouma;8.032;-6.085;22
+Fingolo;8.888;-6.746;18
+Filasso;8.382;-6.133;13
+Fila Faraba;8.918;-6.317;11
+Fimana;7.788;-6.416;8
+#CI;Zanzan District
+Fisa;8.012;-3.140;11
+Bakoutié-Yao-Fiéni;7.808;-3.109;7
+#CO;Boyacá
+Firavitoba;5.669;-72.993;21
+#CO;Caldas Department
+Filadelfia;5.297;-75.562;96
+#CO;Quindío Department
+Filandia;4.674;-75.658;69
+#CV;Praia
+São Filipe Praia;14.956;-23.516;77
+#CV;Ribeira Grande
+Figueiral;17.156;-25.099;5
+#CV;Santa Catarina
+Figueira das Naus;15.182;-23.732;12
+#CV;Santa Catarina do Fogo
+Cova Figueira;14.891;-24.293;11
+#CV;São Filipe
+São Filipe;14.896;-24.496;101
+Santa Filomena;14.896;-24.489;14
+Ribeira Filipe;14.987;-24.431;5
+#CV;São Vicente
+Fonte Filipe;16.888;-24.982;25
+#DE;Baden-Wurttemberg
+Neuhausen auf den Fildern;48.683;9.283;115
+Reichenbach an der Fils;48.710;9.464;80
+Gingen an der Fils;48.660;9.781;44
+Fichtenberg;48.986;9.712;29
+Fischerbach;48.287;8.110;16
+Fischingen;47.650;7.600;7
+#DE;Bavaria
+Fischbachau;47.720;11.951;55
+Fischach;48.290;10.656;47
+Bad Berneck im Fichtelgebirge;50.046;11.672;47
+Finsing;48.216;11.824;41
+Fichtelberg;50.003;11.854;21
+Zell im Fichtelgebirge;50.135;11.823;19
+Finningen;48.655;10.499;17
+Höchstädt im Fichtelgebirge;50.102;12.087;12
+#DE;Brandenburg
+Fichtenwalde;52.280;12.883;29
+Brieskow-Finkenheerd;52.254;14.573;25
+#DE;Hamburg
+Neugraben-Fischbek;53.466;9.843;321
+Finkenwerder;53.533;9.863;117
+#DE;Lower Saxony
+Fintel;53.172;9.670;30
+Filsum;53.242;7.628;21
+Firrel;53.330;7.660;8
+#DE;North Rhine-Westphalia
+Fischeln;51.304;6.588;260
+Finnentrop;51.174;7.966;36
+#DE;Rheinland-Pfalz
+Fischbach;49.088;7.712;17
+Fischbach;49.733;7.400;9
+Fischbach;49.450;7.917;9
+Filsen;50.240;7.585;6
+Finkenbach-Gersweiler;49.683;7.750;3
+Fisch;49.617;6.483;3
+Fiersbach;50.700;7.500;3
+Filz;50.167;6.983;1
+Fischbach-Oberraden;50.000;6.333;1
+#DE;Saxony-Anhalt
+Fischbeck;52.541;12.017;7
+#DE;Schleswig-Holstein
+Fiefbergen;54.379;10.343;6
+Fitzbek;54.002;9.770;4
+Fitzen;53.495;10.647;3
+#DE;Thuringia
+Finsterbergen;50.835;10.589;14
+#ES;Andalusia
+Fiñana;37.172;-2.840;24
+Fines;37.361;-2.258;20
+Castro de Filabres;37.185;-2.440;2
+#ES;Aragon
+Figueruelas;41.767;-1.175;11
+Fiscal;42.496;-0.121;3
+#ES;Asturias
+Figueras;43.539;-7.026;7
+#ES;Canary Islands
+Firgas;28.107;-15.563;71
+#ES;Castille and León
+Figueruela de Arriba;41.869;-6.445;5
+Aldeanueva de Figueroa;41.148;-5.524;3
+#ES;Catalonia
+Figaró;41.721;2.273;10
+Sant Aniol de Finestres;42.090;2.587;0
+#ES;Galicia
+Fisterra;42.905;-9.263;50
+#ES;Navarre
+Fitero;42.058;-1.858;22
+#ES;Valencia
+Finestrat;38.567;-0.212;39
+La Font de la Figuera;38.800;-0.883;20
+Figueroles;40.117;-0.233;5
+#FI;Pirkanmaa
+Finlayson;61.502;23.753;16
+#FR;Auvergne-Rhône-Alpes
+Fillinges;46.159;6.342;27
+Fitilieu;45.547;5.562;14
+Hauteville-sur-Fier;45.904;5.973;8
+#FR;Bourgogne-Franche-Comté
+Les Fins;47.078;6.630;28
+Fixin;47.245;4.973;8
+Saint-Firmin;46.829;4.469;8
+#FR;Centre-Val de Loire
+Saint-Firmin-des-Prés;47.841;1.114;9
+Sainte-Catherine-de-Fierbois;47.157;0.656;6
+Saint-Firmin-sur-Loire;47.626;2.733;6
+#FR;Corsica
+Prunelli-di-Fiumorbo;42.010;9.325;30
+Figari;41.488;9.130;14
+#FR;Grand Est
+Fismes;49.308;3.686;54
+Saint-Amand-sur-Fion;48.812;4.606;9
+Filstroff;49.323;6.541;8
+Bourg-Fidèle;49.892;4.541;8
+#FR;Hauts-de-France
+Fitz-James;49.391;2.431;25
+Vineuil-Saint-Firmin;49.200;2.496;15
+Fiennes;50.827;1.825;8
+Fienvillers;50.118;2.229;6
+Ficheux;50.226;2.738;5
+Fillièvres;50.317;2.158;5
+#FR;New Aquitaine
+Saint-Fiel;46.214;1.895;8
+Saint-Antoine-de-Ficalba;44.333;0.717;6
+#FR;Normandy
+Le Fidelaire;48.950;0.815;8
+Fiquefleur-Équainville;49.398;0.320;6
+#FR;Occitanie
+Figeac;44.609;2.032;115
+Firmi;44.541;2.308;27
+Finhan;43.913;1.221;10
+Fiac;43.702;1.907;7
+Fitou;42.893;2.977;7
+#FR;Pays de la Loire
+Le Fief-Sauvin;47.221;-1.042;14
+Fillé;47.899;0.125;11
+Saint-Fiacre-sur-Maine;47.142;-1.417;11
+#FR;Provence-Alpes-Côte d'Azur
+Figanières;43.569;6.497;24
+#GB;England
+Filey;54.210;-0.289;65
+Finedon;52.339;-0.650;43
+Fitzwilliam;53.633;-1.377;43
+Finningley;53.487;-0.991;35
+Fishburn;54.683;-1.436;26
+Fishbourne;50.836;-0.821;23
+Findon;50.868;-0.407;19
+Findern;52.870;-1.544;17
+Five Oak Green;51.183;0.355;15
+Fishtoft;52.961;0.027;11
+Finchampstead;51.361;-0.857;10
+Great Finborough;52.181;0.943;8
+Filby;52.660;1.643;8
+Finchingfield;51.968;0.451;7
+Fillongley;52.483;-1.587;7
+Fittleworth;50.964;-0.562;7
+Fivehead;51.002;-2.921;6
+Cheriton Fitzpaine;50.844;-3.606;6
+Fimber;54.035;-0.631;0
+#GB;Northern Ireland
+Fintona;54.500;-7.317;14
+Fivemiletown;54.383;-7.300;11
+#GB;Scotland
+Findochty;57.697;-2.901;12
+Findhorn;57.657;-3.608;9
+#GB;Wales
+Fishguard;51.994;-4.976;34
+#GN;Kankan Region
+Fidako;12.104;-9.175;0
+#GR;Attica
+Filothéi;38.025;23.783;74
+#GR;Central Greece
+Fílla;38.442;23.683;15
+#GR;Central Macedonia
+Fíliro;40.692;23.005;55
+Néa Filadélfeia;40.798;22.840;8
+Filóteia;41.034;22.152;5
+#GR;East Macedonia and Thrace
+Fillýra;41.117;25.633;10
+Fílippoi;41.025;24.339;9
+Fília;41.139;25.004;9
+#GR;Epirus
+Filippiáda;39.205;20.882;46
+Filiátes;39.601;20.312;21
+#GR;North Aegean
+Fília;39.262;26.140;7
+#GR;Peloponnese
+Filiatrá;37.156;21.585;54
+Fíkhtion;37.721;22.724;8
+#GR;South Aegean
+Firá;36.421;25.431;24
+Filótion;37.052;25.498;16
+#GR;Thessaly
+Fíki;39.516;21.656;11
+#GR;West Greece
+Káto Figália;37.441;21.774;10
+#GR;West Macedonia
+Filótas;40.625;21.709;18
+#HR;Zadar
+Sveti Filip i Jakov;43.965;15.430;16
+#IE;Leinster
+Firhouse;53.282;-6.339;69
+#IE;Munster
+Fieries;52.171;-9.596;6
+#IL;Northern District
+Fīq;32.779;35.700;0
+#IN;Chhattisgarh
+Fingeshwar;20.969;82.040;98
+#IR;Chaharmahal and Bakhtiari
+Fīlābād;32.303;50.497;47
+#IR;East Azerbaijan
+Fīrūz Sālār;37.789;45.933;26
+#IR;Fars
+Fīshvar;27.798;53.685;54
+Fīrūzī;30.442;53.275;26
+#IR;Hamadan Province
+Fīrūzān;34.361;48.115;52
+#IR;Razavi Khorasan
+Fīrūzeh;37.598;58.791;59
+Fīrūzeh;36.286;58.586;0
+#IR;Tehran
+Fīrūzābād;35.545;51.484;88
+Fīlestān;35.434;51.667;44
+Fīrūzbahrām;35.628;51.249;11
+#IR;West Azerbaijan
+Fīrūraq;38.580;44.836;92
+#IT;Abruzzo
+Fara Filiorum Petri;42.242;14.180;13
+Filetto;42.229;14.245;5
+#IT;Basilicate
+Filiano;40.810;15.710;7
+S.Maria Fiumicello;40.032;15.842;6
+#IT;Calabria
+Filadelfia;38.785;16.292;26
+Firmo;39.722;16.163;20
+Filogaso;38.683;16.226;14
+San Fili;39.340;16.144;13
+Fiumara;38.213;15.694;12
+Figline Vegliaturo;39.225;16.330;9
+San Filippo-Battendieri;39.505;15.971;8
+Fiumefreddo Bruzio;39.236;16.071;5
+San Martino di Finita;39.490;16.110;5
+Filandari;38.615;16.031;3
+#IT;Campania
+Pezzano-Filetta;40.698;14.870;24
+Fisciano;40.772;14.795;7
+#IT;Emilia-Romagna
+Fiorenzuola d'Arda;44.924;9.913;132
+Finale Emilia;44.834;11.294;90
+Massa Finalese;44.852;11.214;42
+Tresigallo-Final di Rero;44.816;11.895;39
+Massa Fiscaglia;44.810;12.007;38
+Fiumana;44.143;11.987;16
+Fiumalbo-Dogana;44.179;10.647;7
+#IT;Friuli Venezia Giulia
+Fiume Veneto;45.929;12.738;93
+Fiumicello;45.792;13.410;43
+#IT;Lazio
+Fiano Romano;42.155;12.595;114
+Fiuggi;41.798;13.224;93
+Sant'Elia Fiumerapido;41.533;13.863;42
+Piani Poggio Fidoni;42.393;12.795;9
+Posta Fibreno;41.692;13.680;8
+La Fiora;41.334;13.195;8
+Filettino;41.891;13.325;5
+Filacciano;42.254;12.599;5
+Fiamignano;42.265;13.124;2
+#IT;Liguria
+Finale Ligure;44.170;8.344;95
+Fiumaretta di Ameglia;44.053;9.989;8
+#IT;Lombardy
+Fino Mornasco;45.743;9.050;84
+Figino Serenza;45.710;9.131;46
+Fiorano al Serio;45.800;9.843;31
+Fizzonasco;45.372;9.191;30
+Filago;45.638;9.556;26
+Beregazzo con Figliaro;45.781;8.944;23
+San Fiorano;45.138;9.721;16
+Fiesse;45.232;10.324;16
+Figino;45.493;9.078;16
+Figliaro;45.780;8.945;15
+Pieve Fissiraga;45.263;9.458;11
+Fino del Monte;45.893;9.994;11
+Fiesco;45.337;9.778;11
+Filighera;45.175;9.316;8
+San Giacomo Filippo;46.338;9.371;2
+Campo dei Fiori;45.551;9.199;0
+#IT;Molise
+Filignano;41.546;14.058;2
+#IT;Piedmont
+Filadelfia;45.024;7.644;455
+Fiano;45.216;7.526;19
+Fiorano Canavese;45.468;7.834;8
+#IT;Sardinia
+Nuraxi Figus;39.223;8.433;6
+#IT;Sicily
+Ficarazzi;38.092;13.464;114
+Fiumefreddo Sicilia;37.791;15.209;95
+San Ciro-Ulmi-Filci;37.833;12.782;22
+San Filippo del Mela;38.170;15.273;20
+Finale;38.019;14.162;18
+Fiumedinisi;38.026;15.381;12
+San Filippo Superiore;38.165;15.501;9
+Ficarra;38.108;14.830;8
+Ficarazzelli-Bagni Italia;38.086;13.448;8
+San Salvatore di Fitalia;38.068;14.778;7
+Fiumara;38.153;14.853;6
+Campofelice di Fitalia;37.827;13.486;5
+Caucana-Finaiti-Casuzze-Finaiti N.;36.789;14.523;5
+#IT;The Marches
+Filottrano;43.436;13.351;56
+Villa San Filippo;43.260;13.593;10
+Camporotondo di Fiastrone;43.132;13.266;3
+#IT;Trentino-Alto Adige
+Ziano di Fiemme;46.286;11.565;17
+Fiè Allo Sciliar;46.517;11.501;13
+Castello Molina di Fiemme;46.282;11.433;11
+Fiavè;46.005;10.842;7
+Fiera di Primiero;46.176;11.829;5
+Fierozzo;46.111;11.318;4
+#IT;Tuscany
+Figline Valdarno;43.620;11.472;133
+Montelupo Fiorentino;43.730;11.010;112
+Castiglion Fiorentino;43.343;11.920;83
+Fiesole;43.805;11.295;27
+Castiglion Fibocchi;43.527;11.762;19
+Firenzuola;44.120;11.382;18
+Ginestra Fiorentina;43.709;11.074;15
+Filettole;43.813;10.402;14
+Santa Fiora;42.831;11.585;14
+Fivizzano;44.238;10.127;13
+Santa Fiora;43.560;12.113;10
+I filipponi;43.865;11.559;9
+Filattiera;44.330;9.933;8
+Filecchio;44.051;10.495;6
+Filare-Boschetto-Miniera;42.926;10.899;5
+Fiorino;43.322;10.538;5
+#IT;Umbria
+Ficulle;42.832;12.068;8
+Fighille;43.519;12.108;6
+Fiamenga;42.954;12.661;6
+#IT;Veneto
+Fiesso;45.420;12.034;74
+Fiesso d'Artico;45.421;12.029;58
+Fiesso Umbertiano;44.961;11.606;36
+San Fior di Sopra;45.922;12.361;29
+Ficarolo;44.954;11.437;20
+Megliadino San Fidenzio;45.217;11.516;18
+Calnova-Fiorentina;45.637;12.609;10
+Torre di Fine;45.566;12.750;9
+San Fior di Sotto;45.903;12.375;9
+San Fidenzio;45.216;11.518;6
+#KN;Saint John Figtree
+Fig Tree;17.126;-62.603;29
+#LR;River Gee County
+Fish Town;5.197;-7.876;54
+#LU;Capellen
+Fingig;49.604;5.901;5
+#LU;Mersch
+Fischbach;49.746;6.187;2
+#LU;Remich
+Filsdorf;49.532;6.248;6
+#MA;Oriental
+Figuig;32.109;-1.229;125
+#MA;Tanger-Tetouan-Al Hoceima
+Fifi;34.949;-5.248;0
+#ML;Bamako
+Figuira-Toma;11.917;-8.367;0
+#MX;Chiapas
+Rodulfo Figueroa;15.920;-91.904;23
+Doctor Rodulfo Figueroa (Tierra Blanca);15.851;-92.062;22
+Nuevo Rodulfo Figueroa;16.221;-91.262;5
+#MX;Coahuila
+Finisterre;25.986;-103.219;5
+#MX;Guanajuato
+Los Fierros;20.194;-100.760;16
+#MX;Guerrero
+Puerto General Nicolás Bravo (Filo de Caballos);17.648;-99.844;9
+#MX;Hidalgo
+Los Filtros;20.219;-99.089;7
+#MX;Jalisco
+General Andrés Figueroa;20.300;-103.607;22
+#MX;México
+La Finca;18.890;-99.640;17
+Ejido de la Finca;18.886;-99.627;16
+Las Fincas;19.174;-100.258;7
+La Finca;19.022;-100.210;7
+#MX;Nayarit
+El Filo;22.380;-105.459;9
+#MX;Oaxaca
+Acatlán de Pérez Figueroa;18.539;-96.605;60
+San Miguel Figueroa;15.786;-96.404;11
+#MX;Querétaro
+Santa Rosa Finca;20.669;-99.966;9
+#MX;Quintana Roo
+Las Fincas;20.498;-86.916;7
+Filomeno Mata;19.859;-88.395;6
+#MX;Sinaloa
+Ejido Figueroa;25.680;-108.656;9
+#MX;Veracruz
+Filomeno Mata;20.200;-97.704;133
+Loma Fina (Loma Pelona);19.263;-96.410;6
+#NG;Yobe State
+Fika;11.287;11.308;0
+#NL;North Brabant
+Fijnaart;51.638;4.469;49
+#NO;Møre og Romsdal
+Fiskå;62.101;5.558;0
+#NO;Troms
+Finnsnes;69.230;17.981;39
+#NO;Trøndelag
+Fillan;63.606;8.970;5
+#NO;Vestland
+Fitjar;59.918;5.317;18
+#NZ;Manawatu-Wanganui
+Fitzherbert;-40.378;175.630;44
+#NZ;Taranaki Region
+Fitzroy;-39.050;174.100;36
+#PA;Chiriquí Province
+Finca Blanco;8.383;-82.874;11
+Finca Corredor;8.346;-82.874;5
+Finca Balsa;8.429;-82.897;5
+#PF;Leeward Islands
+Fitii;-16.735;-151.033;12
+#PG;Morobe Province
+Finschhafen;-6.604;147.848;11
+#PH;Central Luzon
+San Roque Dau First;14.977;120.577;96
+Sinilian First;15.693;120.459;50
+Santa Teresa First;14.927;120.558;49
+#PH;Central Visayas
+Santa Filomena;9.752;123.345;29
+#PH;Ilocos
+San Gabriel First;15.767;120.457;30
+#PH;National Capital Region
+Banco Filipino Homes;14.434;121.022;928
+#PK;Punjab
+Chak Sixty-five A Gugera Distributary;30.819;73.227;94
+Chak One Hundred Eighty-five A Nine Left;30.564;72.929;77
+Chak One Hundred Twenty -Fifteen Left;30.370;72.404;62
+Chak Fifty-six -Four Right;30.740;73.093;55
+Chak One Hundred Fifty-three -Nine Left;30.445;72.992;53
+Chak Seventy-five - Five Right;30.726;73.250;21
+#PL;Lesser Poland
+Wola Filipowska;50.134;19.580;28
+Filipowice;50.156;19.566;21
+#PL;Lublin
+Firlej;51.559;22.508;10
+#PL;Podlasie
+Filipów;54.180;22.621;22
+#PT;Aveiro
+Fiães;40.994;-8.525;87
+#PT;Braga
+Vilar de Figos;41.476;-8.654;21
+#PT;Guarda
+Figueira de Castelo Rodrigo;40.893;-6.963;0
+#PT;Leiria
+Figueiró dos Vinhos;39.904;-8.275;16
+#PT;Porto
+Figueiró;41.299;-8.168;46
+#PT;Santarém
+Vale de Figueira;39.306;-8.629;20
+#RO;Arad County
+Fiscut;46.031;21.396;5
+#RO;Bacău County
+Filipeşti;46.750;26.883;47
+Filipeni;46.533;27.183;24
+Filipești;46.224;26.717;5
+#RO;Bihor County
+Finiş;46.633;22.317;36
+#RO;Brașov County
+Fișer;46.079;25.151;12
+#RO;Brăila County
+Filipești;45.113;27.348;9
+Târlele Filiu;45.046;27.500;8
+#RO;Buzău County
+Fințești;45.088;26.464;8
+#RO;Caraș-Severin County
+Fizeș;45.364;21.595;11
+Ocna de Fier;45.342;21.776;8
+#RO;Cluj County
+Fizeşu Gherlii;47.017;23.983;26
+Finișel;46.677;23.427;8
+#RO;Covasna County
+Filia;46.144;25.621;13
+#RO;Dâmbovița County
+Fieni;45.133;25.417;76
+Finta Mare;44.800;25.800;46
+Fierbinți;44.507;25.288;18
+#RO;Gorj County
+Baia de Fier;45.167;23.767;43
+#RO;Harghita County
+Filiaș;46.271;25.021;11
+#RO;Hunedoara County
+Fizești;45.542;23.086;5
+#RO;Ialomița County
+Fierbinții de Sus;44.690;26.396;23
+Fierbinții de Jos;44.695;26.396;14
+Fierbinţi-Târg;44.682;26.401;0
+#RO;Maramureş
+Finteușu Mic;47.568;23.454;8
+Finteușu Mare;47.540;23.465;7
+#RO;Mureș County
+Filpișu Mare;46.754;24.590;9
+Filea;46.942;24.885;8
+#RO;Neamț County
+Filioara;47.160;26.279;11
+#RO;Prahova
+Filipeştii de Pădure;45.000;25.750;102
+Filipeştii de Târg;44.983;25.783;78
+#RO;Sălaj County
+Fildu de Jos;46.933;23.067;14
+Fizeș;47.095;22.763;5
+Fildu de Sus;46.933;22.964;5
+Fildu de Mijloc;46.924;22.997;5
+#RO;Timiș County
+Fibiș;45.973;21.424;16
+#RO;Vrancea
+Fitioneşti;45.983;27.050;29
+#RS;Central Serbia
+Filmski Grad;44.757;20.438;60
+#RU;Altai Krai
+Firsovo;53.318;83.954;7
+#RU;Krasnoyarsk Krai
+Filimonovo;56.201;95.461;31
+#RU;Leningradskaya Oblast'
+Finlyandskiy;59.968;30.364;723
+#RU;Moscow
+Fili;55.745;37.488;800
+Filimonki;55.558;37.347;13
+#RU;Moscow Oblast
+Firsanovka;55.954;37.241;28
+#RU;North Ossetia–Alania
+Verkhniy Fiagdon;42.835;44.306;11
+#RU;Perm Krai
+Filippovka;57.437;57.019;20
+#RU;Tver Oblast
+Firovo;57.481;33.702;27
+#SE;Kalmar
+Figeholm;57.367;16.550;7
+#SE;Skåne
+Finja;56.167;13.683;6
+#SE;Stockholm
+Fisksätra;59.292;18.255;81
+Fittja;59.249;17.860;75
+#SE;Värmland
+Filipstad;59.712;14.168;61
+#SE;Västra Götaland
+Filsbäck;58.492;13.247;7
+#SE;Örebro
+Finnerödja;58.933;14.433;6
+#SE;Östergötland
+Finspång;58.706;15.767;128
+#SK;Banská Bystrica Region
+Fiľakovo;48.268;19.825;97
+Fiľakovské Kováče;48.292;19.776;9
+#SM;Fiorentino
+Fiorentino;43.910;12.457;25
+#SM;Serravalle
+Fiorina;43.958;12.477;9
+#ST;São Tomé Island
+Ponta Figo;0.346;6.544;6
+#SY;Rif-dimashq
+‘Ayn al Fījah;33.615;36.183;0
+#TC;
+Five Cays Settlement;21.757;-72.268;36
+#TN;Sousse Governorate
+Bou Ficha;36.300;10.455;99
+#TR;Antalya
+Finike;36.295;30.141;92
+#TR;Ağrı
+Fırat;39.715;43.034;290
+#TR;Kütahya
+Fırdan;38.939;29.373;11
+#TR;Mersin
+Fındıkpınarı;36.923;34.368;10
+#TR;Rize Province
+Fındıklı;41.269;41.140;0
+#TR;Zonguldak Province
+Filyos;41.554;32.024;0
+#TR;Şırnak
+Fındık;37.513;41.964;0
+#UA;Crimea
+Filatovka;46.082;33.785;5
+#UA;Khmelnytskyi
+Polski Filvarky;48.676;26.568;41
+Ruski Filvarky;48.665;26.572;19
+#US;Alaska
+Fishhook;61.744;-149.236;47
+#US;Arizona
+First Mesa;35.837;-110.382;16
+#US;California
+Firebaugh;36.859;-120.456;83
+Fieldbrook;40.966;-124.036;9
+#US;Colorado
+Firestone;40.112;-104.937;120
+#US;Florida
+Fish Hawk;27.851;-82.211;141
+Five Points;30.209;-82.637;13
+#US;Georgia
+Fitzgerald;31.715;-83.253;90
+Firing Range;33.438;-82.691;21
+#US;Hawaii
+Hickam Field;21.340;-157.960;69
+Financial District;21.309;-157.861;16
+#US;Idaho
+Filer;42.570;-114.608;27
+#US;Illinois
+Olympia Fields;41.513;-87.674;50
+Fisher;40.315;-88.350;20
+Findlay;39.523;-88.754;7
+#US;Indiana
+Fish Lake;41.567;-86.552;10
+Fillmore;39.668;-86.753;5
+#US;Kentucky
+Fincastle;38.308;-85.542;8
+Rolling Fields;38.268;-85.672;7
+#US;Louisiana
+Fifth Ward;31.130;-92.173;8
+#US;Maryland
+Chevy Chase Section Five;38.984;-77.074;7
+Finzel;39.715;-78.945;5
+#US;Massachusetts
+Fiskdale;42.116;-72.113;26
+#US;Nebraska
+Firth;40.532;-96.606;6
+#US;Nevada
+Fish Springs;38.954;-119.651;6
+#US;New Hampshire
+Fitzwilliam;42.781;-72.142;23
+#US;New Jersey
+Finderne;40.563;-74.578;56
+Fieldsboro;40.136;-74.729;5
+#US;New Mexico
+Angel Fire;36.393;-105.285;11
+#US;New York
+Financial District;40.708;-74.009;610
+Firthcliffe;41.439;-74.045;49
+Fishkill;41.536;-73.899;21
+Old Field;40.960;-73.130;9
+Fillmore;42.466;-78.115;6
+#US;North Carolina
+Five Points;35.017;-79.361;7
+#US;North Dakota
+Finley;47.514;-97.836;4
+#US;Ohio
+Findlay;41.044;-83.650;411
+Finneytown;39.218;-84.517;127
+Five Points;39.569;-84.193;18
+#US;Pennsylvania
+Fishtown;39.965;-75.135;163
+Seven Fields;40.692;-80.063;28
+Wickerham Manor-Fisher;40.177;-79.907;17
+Fivepointville;40.183;-76.051;12
+#US;South Carolina
+Five Forks;34.805;-82.230;141
+#US;Tennessee
+Fincastle;36.410;-84.048;16
+#US;Texas
+Fifth Street;29.598;-95.551;25
+#US;Utah
+Fillmore;38.969;-112.324;25
+#US;Virginia
+Fishersville;38.099;-78.969;75
+Fieldale;36.700;-79.939;9
+Fincastle;37.499;-79.877;3
+#US;Washington
+Fife;47.239;-122.357;100
+Fircrest;47.240;-122.516;67
+Finley;46.154;-119.034;60
+Fife Heights;47.259;-122.346;21
+Ault Field;48.338;-122.674;15
+#ZA;Western Cape
+Fisantekraal;-33.785;18.714;148
+#ZW;Matabeleland South Province
+Filabusi;-20.533;29.285;18
+
+fiena;Vienna;AT
+filiba;Plovdiv;BG
+filibe;Plovdiv;BG
+filipe;Plovdiv;BG
+filipopol;Plovdiv;BG
+filipopul;Plovdiv;BG
+filippopol;Plovdiv;BG
+figueira;Governador Valadares;BR
+fi chu su;Huizhou;CN
+finfinne;Addis Ababa;ET
+firenca;Florence;IT
+firence;Florence;IT
+firense;Florence;IT
+firenz;Florence;IT
+firentsue;Florence;IT
+fianarancua;Fianarantsoa;MG
+fianarantsuoa;Fianarantsoa;MG
+fi sang;Philadelphia;US
+filadehl fija;Philadelphia;US
+filadel fi;Philadelphia;US
+filadelfi;Philadelphia;US
+fi la delfeiy;Philadelphia;US
+filadailafi a;Philadelphia;US
+firaderufia;Philadelphia;US
+finiks;Phoenix;US
+finikasa;Phoenix;US

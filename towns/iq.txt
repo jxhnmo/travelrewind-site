@@ -1,0 +1,10 @@
+#CA;Nunavut
+Iqaluit;63.747;-68.517;74
+#CO;Huila Department
+Íquira;2.649;-75.635;91
+#MX;Tabasco
+Iquinuapa;18.196;-93.121;29
+#PE;Arequipa
+Iquipi;-15.940;-73.131;4
+
+iquitum;Iquitos;PE

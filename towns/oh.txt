@@ -1,0 +1,107 @@
+#AM;Aragatsotn
+Ohanavan;40.349;44.387;27
+#AT;Upper Austria
+Ohlsdorf;47.961;13.791;13
+Öhndorf;48.208;14.191;8
+#AU;South Australia
+O’Halloran Hill;-35.067;138.550;26
+#BE;Wallonia
+Ohain;50.699;4.470;60
+Ohey;50.436;5.124;43
+#CA;Ontario
+Ohsweken;43.067;-80.116;15
+#CH;Zurich
+Ober-Ohringen;47.527;8.714;7
+#CZ;Carlsbad Region
+Kynšperk nad Ohří;50.119;12.530;45
+Stráž nad Ohří;50.338;13.051;6
+#CZ;Central Bohemia
+Ohrobec;49.942;14.432;16
+#CZ;Liberec Region
+Ohrazenice;50.598;15.126;11
+#CZ;Ústí nad Labem Region
+Klášterec nad Ohří;50.389;13.183;140
+Bohušovice nad Ohří;50.493;14.150;25
+Budyně nad Ohří;50.404;14.126;20
+Brozany nad Ohří;50.454;14.145;13
+Ohníč;50.587;13.845;7
+#DE;Baden-Wurttemberg
+Öhningen;47.662;8.887;38
+Ohlsbach;48.432;7.994;32
+Ohmden;48.646;9.527;17
+#DE;Bavaria
+Ohlstadt;47.633;11.233;34
+Ohrenbach;49.471;10.210;7
+#DE;Hamburg
+Ohlsdorf;53.626;10.031;149
+Wohldorf-Ohlstedt;53.693;10.131;44
+#DE;Lower Saxony
+Ohrum;52.121;10.563;6
+Ohne;52.272;7.278;6
+#DE;North Rhine-Westphalia
+Ohligs;51.150;7.000;431
+#DE;Rheinland-Pfalz
+Kasbach-Ohlenberg;50.583;7.267;14
+Ohmbach;49.450;7.350;9
+Ohlweiler;49.967;7.500;3
+Ohlenhard;50.450;6.767;2
+#DE;Saxony
+Ohorn;51.172;14.047;25
+#DE;Schleswig-Holstein
+Wester-Ohrstedt;54.508;9.186;11
+Oster-Ohrstedt;54.515;9.222;7
+#ES;Andalusia
+Ohanes;37.039;-2.745;9
+#FR;Grand Est
+Ohlungen;48.814;7.702;13
+Ohnenheim;48.184;7.507;8
+#HU;Budapest
+Óhegy;47.478;19.148;258
+#ID;East Nusa Tenggara
+Ohe;-8.313;123.458;0
+#JP;Miyagi
+Ōhira;38.471;140.871;59
+#MM;Yangon
+Ohn Hne Kone;17.107;96.256;46
+#MX;Hidalgo
+Ohuatipa;20.893;-98.261;21
+#MX;Sinaloa
+Ejido Ohuira;25.717;-108.978;21
+#MX;Veracruz
+Ohuapan;19.252;-96.987;17
+Ohuilapam;18.402;-95.263;15
+#NG;Abia State
+Ebem Ohafia;5.631;7.830;0
+#NZ;Bay of Plenty
+Ohope Beach;-37.975;177.076;32
+Ohinemutu;-38.150;176.283;13
+#NZ;Manawatu-Wanganui
+Ohakune;-39.408;175.400;16
+#NZ;Northland
+Ohaeawai;-35.350;173.883;8
+#NZ;Wellington Region
+Ohariu;-41.200;174.767;9
+#RO;Alba County
+Ohaba;46.067;23.783;9
+#RO;Gorj County
+Ohaba Jiu;44.721;23.247;5
+#RO;Timiș County
+Ohaba-Forgaci;45.719;21.741;8
+Ohaba Lungă;45.907;21.985;4
+#SK;Prešov Region
+Ohradzany;48.995;21.845;6
+#SK;Trnava Region
+Ohrady;47.983;17.700;14
+#TO;ʻEua
+'Ohonua;-21.341;-174.957;15
+#US;Alabama
+Ohatchee;33.783;-86.002;11
+#US;New Mexico
+Ohkay Owingeh;36.051;-106.069;11
+#US;Ohio
+Ohio City;41.484;-81.711;7
+Ohio City;40.771;-84.616;7
+#US;Pennsylvania
+Ohioville;40.679;-80.495;35
+
+ohoro;Oslo;NO

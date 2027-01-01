@@ -1,0 +1,1512 @@
+#AO;Uíge
+Nova Esperança;-6.733;15.888;0
+#AR;Buenos Aires
+Costa del Este;-36.611;-56.693;69
+Estación Camet;-37.889;-57.606;52
+Belén de Escobar;-34.346;-58.794;0
+#AR;Chaco
+La Escondida;-27.106;-59.446;39
+#AR;Cordoba
+Wenceslao Escalante;-33.172;-62.769;15
+#AR;Formosa
+Estanislao del Campo;-25.054;-60.091;41
+Villa Escolar;-26.623;-58.670;13
+El Espinillo;-24.981;-58.553;0
+#AR;Jujuy
+La Esperanza;-24.225;-64.838;50
+#AR;Misiones
+Estación Apóstoles;-27.912;-55.809;28
+#AR;Salta
+Santa Victoria Este;-22.274;-62.713;31
+#AR;San Luis
+Buena Esperanza;-34.758;-65.254;25
+#AR;Santiago del Estero
+Nueva Esperanza;-26.199;-64.238;0
+#AT;Lower Austria
+Eschenau;48.048;15.567;6
+#AT;Salzburg
+Esch;47.840;13.092;16
+#AT;Upper Austria
+Esternberg;48.543;13.571;7
+#AT;Vienna
+Essling;48.213;16.524;212
+#AU;New South Wales
+Eschol Park;-34.030;150.810;26
+Estella;-35.073;147.357;22
+Morts Estate;-33.468;150.169;6
+#AU;Queensland
+Railway Estate;-19.276;146.820;28
+Esk;-27.239;152.422;17
+Innisfail Estate;-17.518;146.045;13
+#AU;Victoria
+Essendon;-37.750;144.911;212
+Essendon North;-37.742;144.905;30
+Essendon West;-37.755;144.883;14
+#AU;Western Australia
+Esperance;-33.859;121.892;139
+Karratha Industrial Estate;-20.772;116.869;6
+#BE;Flanders
+Essen;51.468;4.469;100
+Essene;50.902;4.137;34
+Esen;51.029;2.902;32
+Sint-Lievens-Esse;50.857;3.888;20
+#BE;Wallonia
+Esneux;50.536;5.568;135
+Estaimpuis;50.705;3.268;93
+Estinnes-au-Val;50.410;4.105;76
+Estinnes-au-Mont;50.397;4.097;20
+Estaimbourg;50.680;3.308;15
+Escanaffles;50.757;3.453;11
+Esplechin;50.574;3.304;9
+#BR;Amapá
+Ressaca Nova Esperança;0.028;-51.081;38
+#BR;Espírito Santo
+Boa Esperança;-18.540;-40.296;136
+#BR;Goiás
+Estrela do Norte;-13.868;-49.072;32
+#BR;Mato Grosso
+Porto Esperidião;-15.853;-58.460;102
+Boa Esperança do Norte;-13.508;-55.152;58
+Porto Estrela;-15.324;-57.227;32
+#BR;Minas Gerais
+Espera Feliz;-20.650;-41.907;241
+Mar de Espanha;-21.867;-43.010;127
+Estiva;-22.463;-46.017;115
+Estrela do Sul;-18.746;-47.693;68
+Espírito Santo do Dourado;-22.046;-45.951;66
+Rio Espera;-20.855;-43.474;54
+Santa Cruz do Escalvado;-20.236;-42.814;47
+Estrela do Indaiá;-19.522;-45.788;28
+Estrela Dalva;-21.742;-42.461;22
+#BR;Paraná
+Nova Esperança do Sudoeste;-25.907;-53.263;56
+Espigão Alto do Iguaçu;-25.425;-52.840;48
+Boa Esperança;-24.242;-52.789;46
+Boa Esperança do Iguaçu;-25.636;-53.212;25
+Esperança Nova;-23.724;-53.811;18
+#BR;Paraíba
+São José de Espinharas;-6.847;-37.326;41
+Duas Estradas;-6.689;-35.417;33
+#BR;Pernambuco
+Fernando de Noronha (Distrito Estadual);-3.840;-32.411;30
+#BR;Rio Grande do Norte
+Espírito Santo;-6.332;-35.309;106
+#BR;Rio Grande do Sul
+Espumoso;-28.725;-52.850;156
+Estação;-27.911;-52.260;56
+Nova Esperança do Sul;-29.410;-54.828;49
+Esperança do Sul;-27.363;-53.990;32
+Esmeralda;-28.054;-51.190;32
+Estrela Velha;-29.177;-53.159;31
+#BR;São Paulo
+Boa Esperança do Sul;-21.992;-48.391;130
+Estiva Gerbi;-22.271;-46.945;113
+Estrela d'Oeste;-20.288;-50.401;94
+Espírito Santo do Turvo;-22.692;-49.430;42
+Mira Estrela;-19.979;-50.137;31
+Estrela do Norte;-22.488;-51.660;27
+Santa Cruz da Esperança;-21.291;-47.430;21
+#BR;Tocantins
+Esperantina;-5.343;-48.511;75
+#BZ;Cayo District
+Esperanza;17.175;-89.044;12
+#BZ;Orange Walk District
+San Estevan;18.154;-88.511;21
+#CA;Alberta
+Henderson Estates;53.468;-113.599;19
+Blue Quill Estates;53.458;-113.540;13
+Westbrook Estates;53.469;-113.550;12
+#CA;British Columbia
+Aloha Estates;49.132;-122.686;31
+Essondale;49.230;-122.811;11
+#CA;New Brunswick
+Estey's Bridge;46.035;-66.714;19
+#CA;Newfoundland and Labrador
+Karwood Estates;47.531;-52.855;42
+King William Estates;47.612;-52.696;34
+Neils Pond Estates;47.528;-52.860;16
+Sheffield Estates;47.534;-52.743;10
+#CA;Nova Scotia
+Eskasoni 3;45.945;-60.616;35
+Portland Estates;44.664;-63.518;31
+#CA;Ontario
+Essex;42.175;-82.825;82
+Playter Estates-Danforth;43.680;-79.355;78
+Espanola;46.258;-81.766;47
+#CA;Quebec
+Saint-Esprit;45.900;-73.666;20
+Les Escoumins;48.352;-69.407;13
+#CA;Saskatchewan
+Estevan;49.133;-102.984;113
+Esterhazy;50.650;-102.084;22
+Eston;51.150;-108.751;10
+#CH;Fribourg
+Estavayer-le-Lac;46.849;6.846;51
+#CH;Lucerne
+Escholzmatt;46.913;7.934;32
+#CH;Saint Gallen
+Eschenbach;47.240;8.922;92
+#CH;Thurgau
+Eschlikon;47.464;8.964;34
+Eschenz;47.648;8.875;15
+#CH;Zurich
+Zürich (Kreis 5) / Escher-Wyss;47.391;8.513;18
+Esslingen;47.283;8.710;12
+#CI;Comoé District
+Essuikro;6.630;-4.300;13
+Essankro;5.181;-3.337;8
+#CI;Lacs District
+Katchré Essekro;7.024;-4.613;24
+Essan Kouakoukro;7.372;-4.701;15
+Esséyakro;6.796;-4.478;8
+Kodia-Essékro;7.348;-4.319;6
+#CI;Lagunes District
+Essegnon;5.995;-4.456;19
+#CI;Zanzan District
+Essientoa;7.709;-3.495;6
+#CM;Centre
+Essé;4.100;11.900;38
+#CN;Anhui
+Eshan;31.064;118.216;0
+#CN;Guangdong
+Baochuang Estate;22.605;113.825;51
+Huayu Estate;22.719;113.826;50
+#CN;Zhejiang
+Eshan;29.801;119.572;0
+#CO;Boyacá
+El Espino;6.483;-72.497;13
+#CO;Córdoba
+Puerto Escondido;9.018;-76.264;30
+#CO;Norte de Santander Department
+La Esperanza;8.210;-72.464;27
+La Esperanza;7.641;-73.328;0
+#CO;Tolima Department
+Tres Esquinas;3.865;-74.709;12
+#CR;Alajuela Province
+Esquipulas;10.057;-84.423;15
+#CR;San José
+Escazú;9.919;-84.140;121
+#CU;Pinar del Río
+Puerto Esperanza;22.769;-83.732;33
+#CU;Villa Clara Province
+Esperanza;22.446;-80.096;105
+#CV;Boa Vista
+Estância de Baixo;16.138;-22.875;6
+#CV;São Miguel
+Espinho Branco;15.208;-23.635;8
+#DE;Baden-Wurttemberg
+Essingen;48.809;10.028;64
+Eschelbronn;49.319;8.865;26
+Eschenau;49.138;9.401;24
+Eschenbach;48.653;9.670;23
+Eschach;48.888;9.870;19
+Eschbach;47.891;7.655;0
+#DE;Bavaria
+Essenbach;48.613;12.218;111
+Estenfeld;49.829;10.006;49
+Eschau;49.819;9.259;41
+Eschlkam;49.299;12.916;36
+Eslarn;49.583;12.522;31
+Wolframs-Eschenbach;49.227;10.728;29
+Esselbach;49.855;9.526;20
+Eschenlohe;48.017;12.030;16
+Essing;48.935;11.790;10
+Eschenlohe;47.600;11.183;0
+#DE;Hesse
+Espenau;51.397;9.470;49
+Eschollbrücken;49.811;8.567;30
+#DE;Lower Saxony
+Essen;52.723;7.937;82
+Esens;53.649;7.613;69
+Esterwegen;52.993;7.633;52
+Eschede;52.735;10.235;39
+Eschershausen;51.927;9.643;38
+Estorf;52.589;9.141;17
+Estorf;53.576;9.203;15
+Essel;52.691;9.641;11
+Esche;52.541;6.959;6
+#DE;North Rhine-Westphalia
+Eslohe;51.254;8.169;93
+#DE;Rheinland-Pfalz
+Essenheim;49.931;8.156;32
+Essingen;49.236;8.175;20
+Esthal;49.383;7.983;16
+Eschbach;49.174;8.019;7
+Esch;50.367;6.617;6
+Eßweiler;49.558;7.564;5
+Esch;49.900;6.850;4
+Hohenfels-Essingen;50.250;6.733;4
+Esselborn;49.715;8.119;3
+Eschbach;50.214;7.727;2
+Eschfeld;50.117;6.200;2
+#DE;Saxony
+Espenhain;51.189;12.479;28
+#DE;Saxony-Anhalt
+Esperstedt;51.424;11.679;7
+#DE;Schleswig-Holstein
+Escheburg;53.467;10.309;30
+Esgrus;54.724;9.781;9
+#DE;Thuringia
+Eschenbergen;51.027;10.759;8
+Esperstedt;51.347;11.179;6
+Eßbach;50.583;11.683;3
+#DK;Capital Region
+Espergærde;55.995;12.547;115
+Kirke-Esbønderup;56.050;12.346;12
+#DK;Zealand
+Eskilstrup;54.856;11.887;11
+Kirke Eskilstrup;55.575;11.767;7
+#DO;Azua Province
+Estebanía;18.458;-70.644;56
+#DO;Monte Plata Province
+Esperalvillo;18.815;-70.036;54
+#DO;Puerto Plata
+Estero Hondo;19.827;-71.174;16
+#DZ;Medea
+Draâ Esmar;36.274;2.717;75
+#EC;Imbabura
+La Esperanza;0.298;-78.119;0
+#EC;Los Ríos
+La Esperanza;-0.966;-79.423;0
+#EC;Santo Domingo de los Tsáchilas
+El Esfuerzo;-0.416;-79.276;0
+#EC;Tungurahua Province
+Marcos Espinel;-1.174;-78.524;0
+#ES;Andalusia
+Espartinas;37.382;-6.126;126
+Estepa;37.293;-4.879;126
+Estación de Cártama;36.733;-4.617;50
+Espera;36.874;-5.806;38
+Espejo;37.680;-4.554;38
+Espiel;38.200;-5.017;23
+Escacena del Campo;37.408;-6.389;22
+Escañuela;37.879;-4.034;9
+Lora de Estepa;37.269;-4.828;8
+Espelúy;38.032;-3.863;8
+Escúzar;37.062;-3.761;7
+#ES;Aragon
+Escatrón;41.291;-0.323;11
+Escucha;40.795;-0.810;11
+Estadilla;42.057;0.243;8
+Esplús;41.799;0.276;7
+San Esteban de Litera (Sant Esteve de Llitera);41.905;0.327;6
+Estercuel;40.855;-0.632;3
+Salvatierra de Esca;42.670;-1.005;3
+Escorihuela;40.544;-0.971;2
+Estada;42.072;0.232;2
+#ES;Asturias
+San Esteban de Pravia;43.554;-6.087;7
+#ES;Balearic Islands
+Es Molinar;39.561;2.675;84
+Es Castell;39.878;4.290;74
+Esporles;39.668;2.579;45
+Establiments;39.619;2.627;14
+Es Cubells;38.881;1.272;9
+Es Pujols;38.722;1.457;8
+Son Espanyol;39.630;2.639;7
+Estellencs;39.653;2.481;4
+Escorca;39.821;2.869;3
+Es Migjorn Gran;39.947;4.051;0
+#ES;Basque Country
+Eskoriatza;43.018;-2.526;40
+Eskuernaga / Villabuena de Álava;42.548;-2.666;3
+#ES;Canary Islands
+La Estrella;28.013;-16.654;10
+#ES;Cantabria
+Escalante;43.437;-3.513;8
+#ES;Castille and León
+Pedrajas de San Esteban;41.341;-4.582;33
+San Esteban de Gormaz;41.574;-3.204;33
+Vega de Espinareda;42.725;-6.654;26
+Espinosa de los Monteros;43.078;-3.554;20
+La Fuente de San Esteban;40.802;-6.259;15
+San Esteban del Valle;40.275;-4.982;9
+Estépar;42.277;-3.899;8
+Escalona del Prado;41.167;-4.123;6
+Villamor de los Escuderos;41.252;-5.575;6
+Tórtoles del Esgueva;41.816;-4.024;5
+Hoyos del Espino;40.356;-5.175;5
+Espirdo;40.998;-4.073;4
+San Esteban de la Sierra;40.507;-5.906;4
+Escarabajosa de Cabezas;41.105;-4.194;4
+San Esteban de Nogales;42.160;-5.931;4
+Piña de Esgueva;41.728;-4.428;3
+Castronuevo de Esgueva;41.682;-4.589;3
+Esguevillas de Esgueva;41.750;-4.381;3
+Encinas de Esgueva;41.757;-4.104;3
+Espino de la Orbada;41.107;-5.425;3
+Escurial de la Sierra;40.617;-5.955;3
+Espeja;40.566;-6.716;3
+Escobar de Polendos;41.091;-4.131;2
+Espeja de San Marcelino;41.802;-3.222;2
+Cabañes de Esgueva;41.830;-3.788;2
+Espinosa de Villagonzalo;42.479;-4.372;2
+Olmos de Esgueva;41.688;-4.523;2
+Espinosa de Cerrato;41.967;-3.953;2
+Espejón;41.830;-3.259;2
+Espadañedo;42.116;-6.394;2
+San Esteban del Molar;41.937;-5.552;2
+Terradillos de Esgueva;41.819;-3.843;1
+Villarmentero de Esgueva;41.685;-4.546;1
+Bahabón de Esgueva;41.862;-3.730;1
+Canillas de Esgueva;41.755;-4.125;1
+Torre de Esgueva;41.768;-4.200;1
+Espinosa de Cervera;41.897;-3.469;1
+Miño de San Esteban;41.536;-3.346;1
+Escobar de Campos;42.313;-4.966;1
+Espadaña;41.061;-6.285;0
+San Esteban de los Patos;40.747;-4.624;0
+Escobosa de Almazán;41.486;-2.371;0
+Espinosa del Camino;42.406;-3.280;0
+Estepa de San Juan;41.927;-2.333;0
+#ES;Castille-La Mancha
+Miguel Esteban;39.524;-3.076;52
+Esquivias;40.104;-3.767;46
+Escalona;40.167;-4.405;27
+La Torre de Esteban Hambrán;40.169;-4.215;17
+Escalonilla;39.926;-4.351;15
+El Casar de Escalona;40.046;-4.525;14
+Espinosa de Henares;40.901;-3.070;7
+Espinoso del Rey;39.653;-4.784;6
+Navas de Estena;39.495;-4.522;4
+Escariche;40.406;-3.053;2
+Alconchel de la Estrella;39.720;-2.574;2
+Paredes de Escalona;40.205;-4.431;1
+Escamilla;40.550;-2.563;1
+Escopete;40.413;-3.005;1
+Establés;41.008;-2.024;1
+Esplegares;40.856;-2.371;1
+Estriégana;41.058;-2.524;0
+Valdemanco del Esteras;38.939;-4.829;0
+#ES;Catalonia
+la Nova Esquerra de l'Eixample;41.383;2.149;577
+l'Antiga Esquerra de l'Eixample;41.389;2.155;419
+Sant Esteve d'en Bas;42.118;2.457;15
+Esponellà;42.167;2.800;4
+Espot;42.578;1.087;4
+Espolla;42.391;3.001;4
+#ES;Extremadura
+Esparragalejo;38.943;-6.435;15
+Esparragosa de la Serena;38.651;-5.607;11
+Esparragosa de Lares;38.975;-5.270;11
+Escurial;39.169;-5.885;9
+#ES;Galicia
+Esgos;42.325;-7.697;13
+#ES;La Rioja
+Estollo;42.330;-2.851;1
+#ES;Madrid
+Nueva España;40.463;-3.678;245
+Estrella;40.414;-3.666;226
+Camarma de Esteruelas;40.550;-3.373;50
+Estremera;40.183;-3.100;12
+#ES;Murcia
+Esparragal;38.033;-1.083;64
+El Estrecho;37.629;-0.830;7
+#ES;Navarre
+Estella-Lizarra;42.672;-2.032;142
+Espronceda;42.597;-2.305;2
+Eslava;42.565;-1.459;2
+#ES;Valencia
+Estivella;39.717;-0.350;12
+Eslida;39.883;-0.300;9
+Estubeny;39.018;-0.624;2
+Espadilla;40.033;-0.350;1
+#FI;Ostrobothnia
+Esse;63.594;23.057;9
+#FI;Uusimaa
+Espoonlahti;60.151;24.653;177
+Espoonlahden keskus;60.150;24.655;54
+Espoon Keskus;60.205;24.652;21
+#FR;Auvergne-Rhône-Alpes
+Reignier-Ésery;46.133;6.267;59
+Espaly-Saint-Marcel;45.048;3.866;40
+Estrablin;45.515;4.962;35
+Escoutoux;45.819;3.563;12
+Estivareilles;46.425;2.619;11
+Espinasse-Vozelle;46.126;3.324;8
+Espeluche;44.517;4.821;8
+Esserts-Blay;45.614;6.436;7
+Escurolles;46.143;3.265;7
+Essertines-en-Châtelneuf;45.619;3.997;6
+Estivareilles;45.417;4.009;5
+#FR;Bourgogne-Franche-Comté
+Essert;47.633;6.817;29
+Escamps;47.729;3.474;7
+Escolives-Sainte-Camille;47.718;3.608;7
+Esprels;47.536;6.373;7
+Esbarres;47.095;5.216;7
+#FR;Brittany
+Esquibien;48.025;-4.561;17
+Essé;47.957;-1.425;10
+#FR;Centre-Val de Loire
+Esvres;47.285;0.786;45
+Escrennes;48.133;2.188;7
+Briarres-sur-Essonne;48.233;2.417;6
+Estouy;48.187;2.330;5
+#FR;Grand Est
+Essey-lès-Nancy;48.705;6.227;81
+Eschau;48.489;7.716;46
+Estissac;48.269;3.805;17
+Esternay;48.732;3.562;16
+Eschentzwiller;47.713;7.398;13
+Eschbach;48.875;7.736;10
+Robert-Espagne;48.744;5.030;8
+Essoyes;48.057;4.535;7
+Essegney;48.368;6.317;6
+Escherange;49.416;6.073;6
+Esclavolles-Lurey;48.553;3.656;6
+Eschbourg;48.814;7.296;5
+#FR;Hauts-de-France
+Escaudain;50.333;3.344;95
+Fresnes-sur-Escaut;50.434;3.578;76
+Estaires;50.646;2.728;60
+Flers-en-Escrebieux;50.398;3.060;57
+Friville-Escarbotin;50.086;1.546;49
+Escautpont;50.419;3.553;43
+Estrées-Saint-Denis;49.426;2.643;38
+Escaudœuvres;50.200;3.267;34
+Neuville-sur-Escaut;50.300;3.350;27
+Essômes-sur-Marne;49.029;3.376;25
+Esquelbecq;50.887;2.432;22
+Estevelles;50.477;2.909;17
+Essars;50.549;2.666;17
+Esquerdes;50.704;2.189;15
+Esquéhéries;49.984;3.747;12
+Essigny-le-Grand;49.779;3.278;12
+Esches;49.221;2.166;11
+Estrées;50.301;3.070;10
+Estrée-Blanche;50.594;2.320;9
+Esquennoy;49.658;2.269;9
+Estreux;50.351;3.594;9
+Esmery-Hallon;49.717;3.013;8
+Honnecourt-sur-Escaut;50.033;3.200;8
+Esquerchin;50.376;3.014;7
+Noyelles-sur-Escaut;50.133;3.183;7
+Estrées-Mons;49.878;3.009;6
+Esnes;50.101;3.314;6
+#FR;New Aquitaine
+Roullet-Saint-Estèphe;45.583;0.050;36
+Espelette;43.341;-1.448;20
+Esnandes;46.250;-1.116;20
+Saint-Estèphe;45.265;-0.772;19
+Estillac;44.157;0.564;14
+Espoey;43.243;-0.166;9
+Escource;44.164;-1.033;7
+Saint-Estèphe;45.592;0.663;7
+Espiet;44.806;-0.264;6
+Escassefort;44.548;0.237;6
+Esquiule;43.194;-0.709;6
+Estibeaux;43.601;-0.908;5
+Les Essards;45.792;-0.759;5
+Espès-Undurein;43.267;-0.883;5
+Esse;46.032;0.721;5
+#FR;Normandy
+Le Mesnil-Esnard;49.413;1.145;64
+Eslettes;49.548;1.055;14
+Esquay-Notre-Dame;49.112;-0.472;9
+Escoville;49.210;-0.239;7
+Essay;48.541;0.247;5
+Estouteville-Écalles;49.590;1.315;5
+#FR;Occitanie
+Saint-Estève;42.713;2.842;104
+Pont-Saint-Esprit;44.257;4.648;100
+Escalquens;43.518;1.561;62
+Espalion;44.522;2.763;47
+Espéraza;42.935;2.221;22
+Estagel;42.773;2.698;21
+Espère;44.512;1.376;9
+Escatalens;43.985;1.189;8
+Espondeilhan;43.441;3.263;7
+Estang;43.866;-0.109;7
+Estaing;44.555;2.672;6
+Estancarbon;43.105;0.786;6
+Escoussens;43.501;2.213;6
+Escornebœuf;43.650;0.900;5
+#FR;Pays de la Loire
+Les Essarts;46.774;-1.230;45
+#FR;Provence-Alpes-Côte d'Azur
+Espinasses;44.466;6.230;6
+#FR;Île-de-France
+Ballancourt-sur-Essonne;48.525;2.386;70
+Les Essarts-le-Roi;48.717;1.901;62
+Esbly;48.905;2.812;56
+Boutigny-sur-Essonne;48.433;2.383;32
+Guigneville-sur-Essonne;48.475;2.355;10
+Vayres-sur-Essonne;48.433;2.350;9
+Esmans;48.346;2.976;9
+Gironville-sur-Essonne;48.367;2.383;8
+Saint-Escobille;48.433;1.967;5
+#GB;England
+Eston;54.559;-1.143;70
+Essington;52.629;-2.058;48
+Escrick;53.880;-1.043;9
+Essendon;51.763;-0.155;6
+Essendine;52.702;-0.453;4
+#GE;Abkhazia
+Eshera;43.041;40.936;21
+Zemo Eshera;43.075;40.879;11
+#GM;North Bank
+Essau;13.484;-16.535;118
+#GR;Central Macedonia
+Esóvalta;40.707;22.264;10
+#GT;San Marcos
+Esquipulas Palo Gordo;14.941;-91.826;15
+#GT;Zacapa
+Estanzuela;14.998;-89.573;89
+#HK;Eastern District
+Hing Wah Estate (I & II);22.263;114.235;143
+Wan Tsui Estate;22.261;114.237;95
+Oi Tung Estate;22.282;114.228;91
+Yue Wan Estate;22.266;114.241;80
+Tsui Wan Estate;22.268;114.240;63
+Hing Tung Estate;22.282;114.219;61
+Hing Man Estate;22.267;114.233;60
+Chai Wan Estate;22.264;114.242;36
+Fung Wah Estate;22.261;114.231;33
+#HK;Kowloon City
+Laguna Verde (Estate);22.308;114.193;127
+Ho Man Tin Estate;22.315;114.183;123
+Kai Ching Estate;22.333;114.203;119
+Hung Hom Estate;22.308;114.189;67
+Whampoa Estate;22.306;114.188;66
+Ma Tau Wai Estate;22.324;114.187;49
+#HK;Sham Shui Po District
+Lei Cheng Uk Estate;22.339;114.159;113
+Tai Hang Estate (East & West);22.332;114.171;73
+Nam Shan Estate;22.335;114.172;62
+Lai Kok Estate;22.332;114.157;62
+Nam Cheong Estate;22.326;114.157;47
+Fortune Estate;22.336;114.154;46
+Chak On Estate;22.340;114.165;39
+Wing Cheong Estate;22.329;114.155;36
+Lai On Estate;22.331;114.159;35
+Hoi Ying Estate;22.329;114.148;34
+Hoi Tat Estate;22.330;114.149;34
+Cheung Sha Wan Estate;22.335;114.156;32
+#HK;Southern District
+Shek Pai Wan Estate;22.249;114.158;149
+Ap Lei Chau Estate;22.245;114.151;120
+Wah Kwai Estate;22.250;114.140;93
+Tin Wan Estate;22.251;114.149;85
+#HK;Tai Po
+Tai Yuen Estate;22.456;114.170;136
+#HK;Wong Tai Sin District
+Chuk Yuen South Estate;22.345;114.193;141
+Upper Wong Tai Sin Estate;22.343;114.192;122
+Fung Tak Estate;22.344;114.201;121
+Lok Fu Estate;22.337;114.187;99
+Tsz Hong Estate;22.347;114.203;71
+Tsz Man Estate;22.348;114.203;59
+Fu Shan Estate;22.343;114.209;56
+Tung Wui Estate;22.332;114.194;53
+Mei Tung Estate;22.333;114.190;44
+Choi Fai Estate;22.335;114.218;39
+Sha Tin Pass Estate;22.350;114.195;31
+#HK;Yau Tsim Mong District
+Cosmopolitan Estate;22.322;114.162;50
+#HN;Colón Department
+La Esperanza;15.633;-85.767;20
+Río Esteban;15.833;-86.300;12
+#HN;Copán Department
+La Esperanza;15.051;-89.098;9
+#HN;Cortés Department
+La Esperanza;15.417;-88.183;10
+#HN;Francisco Morazán Department
+El Escanito;14.667;-87.100;12
+El Escaño de Tepale;14.750;-87.067;10
+#HN;Intibucá Department
+La Esperanza;14.302;-88.167;53
+#HN;Olancho Department
+Esquipulas del Norte;15.300;-86.533;108
+San Esteban;15.212;-85.770;34
+La Estancia;15.050;-86.350;15
+#HN;Yoro Department
+Nueva Esperanza;15.267;-87.600;21
+La Estancia;15.283;-87.550;17
+#ID;North Sulawesi
+Essang;4.458;126.732;0
+#IL;Jerusalem
+Eshta’ol;31.781;35.010;11
+#IL;Northern District
+Esh Sheikh Dannūn;32.994;35.148;30
+Eshẖar;32.886;35.301;10
+#IL;Southern District
+Eshbol;31.447;34.667;7
+#IR;Ardabil Province
+Eslāmābād;39.583;47.715;31
+#IR;East Azerbaijan
+Esfahlān;37.993;46.110;49
+Esfanjān;37.903;46.174;35
+Tappeh-ye Esmā‘īlābād;37.091;46.118;17
+#IR;Fars
+Eshkanān;27.229;53.608;91
+#IR;Gilan Province
+Khoshk Esţalkh;37.437;49.836;11
+Eshmenān Ţālem;37.320;49.708;7
+#IR;Hamadan Province
+Eslāmābād;34.299;48.854;40
+#IR;Hormozgan
+Eslāmābād;27.384;57.162;56
+#IR;Isfahan
+Eşfahānak;32.566;51.750;44
+Eshkāvand;32.579;51.759;26
+Jūsheqān-e Estark;34.045;51.223;20
+Esfarjān;31.666;51.916;19
+Estark;34.023;51.237;18
+Esfahrān;32.519;51.475;10
+#IR;Kerman
+Dowlatābād-e Esfandaqeh;28.716;57.142;49
+#IR;Khuzestan
+Eslāmābād;32.303;48.516;53
+#IR;Māzandarān
+Eshkārdasht;36.640;51.442;16
+Esbūzar;36.533;53.138;7
+Esterdīkolā;36.524;52.741;7
+#IR;Qazvin Province
+‘Eşmatābād;35.848;50.065;30
+#IR;Razavi Khorasan
+Esmā‘īlābād;36.674;57.475;7
+#IR;Sistan and Baluchestan
+Espakeh;26.840;60.173;47
+#IR;South Khorasan Province
+Eslāmīyeh;34.046;58.220;71
+‘Eshqābād;34.366;56.930;40
+Esfeden;33.646;59.777;36
+Esfeshād;33.759;59.277;29
+Mazra‘eh-ye Esfīān;33.981;58.704;6
+#IR;Tehran
+Eslāmābād;35.560;51.519;100
+Eslāmābād;35.626;51.299;48
+Esfandābād;35.638;50.938;33
+Eskamān;35.612;51.117;21
+Eslāmābād;35.663;52.081;9
+#IS;East
+Eskifjörður;65.073;-14.015;10
+#IT;Calabria
+Sant'Agata di Esaro;39.622;15.983;11
+#IT;Emilia-Romagna
+Lido degli Estensi;44.666;12.250;16
+#IT;Lazio
+Esquilino;41.899;12.514;213
+Esperia;41.382;13.685;9
+#IT;Lombardy
+Esine;45.925;10.251;33
+Esenta;45.417;10.480;8
+Esino Lario;45.994;9.334;7
+#IT;Sardinia
+Escalaplano;39.626;9.354;22
+Esterzili;39.780;9.284;7
+Escolca;39.699;9.121;6
+Esporlatu;40.385;8.990;4
+#IT;The Marches
+Esanatoglia;43.252;12.949;17
+#IT;Veneto
+Villa Estense;45.175;11.670;14
+#JP;Hokkaido
+Esashi;44.935;142.585;86
+Esashi;41.863;140.127;81
+#KG;Osh Region
+Kyzyl-Eshme;39.566;72.272;11
+#KY;
+North Sound Estates;19.293;-81.302;112
+Whitehall Estates;19.313;-81.382;108
+Belford Estates;19.285;-81.246;86
+Red Bay Estate;19.287;-81.341;75
+High Rock Estates;19.299;-81.147;55
+#KZ;Aqmola
+Esil;51.955;66.408;135
+#LC;Gros-Islet
+Cap Estate;14.100;-60.943;7
+#LI;Eschen
+Eschen;47.211;9.522;45
+#LU;Clervaux
+Eselborn;50.063;6.004;5
+#LU;Wiltz
+Eschdorf;49.886;5.934;10
+Esch-sur-Sûre;49.911;5.936;3
+#MA;Fes-Meknes
+Essekhinat;34.034;-4.862;38
+#ML;Kidal
+Ti-n-Essako;18.451;2.488;0
+#MQ;Martinique
+Saint-Esprit;14.550;-60.933;85
+#MU;Rivière du Rempart
+Espérance Trébuchet;-20.070;57.642;23
+#MX;Aguascalientes
+Pablo Escaleras;22.249;-102.333;28
+La Escondida;22.035;-102.257;13
+Estancia de Mosqueira;22.143;-102.352;5
+#MX;Baja California
+La Esperanza [Granjas Familiares];32.463;-117.105;12
+Estación Pescaderos;32.311;-115.138;11
+Colonia Esperanza (Cañón San Carlos);31.756;-116.550;7
+#MX;Chiapas
+Escuintla;15.319;-92.658;96
+Huehuetán Estación FFCC;15.011;-92.407;63
+Nueva Esperanza;17.247;-92.455;41
+La Esperanza;16.152;-91.869;25
+Aurora Esquipulas;17.117;-92.476;20
+Gabriel Esquinca;16.941;-93.176;20
+Luis Espinoza;17.150;-93.422;17
+Estación Tuzantán;15.105;-92.451;12
+Estrella de Belén;17.387;-91.959;12
+Jiquilpan (Estación Bonanza);15.342;-92.748;11
+Luis Espinoza;17.032;-93.027;11
+La Esperanza;15.451;-93.163;10
+La Esperanza (El Zapotal);15.449;-93.164;10
+Eshpuilho;16.711;-92.475;8
+Luis Espinoza;16.588;-91.622;8
+Las Mercedes Esperanza;17.113;-92.555;8
+Esperanza de los Pobres;17.310;-93.484;7
+Espíritu Santo;16.332;-91.970;7
+Josefa Ortiz de Domínguez (La Esmeralda);15.994;-93.723;7
+Allende Esquipulas;17.067;-92.954;7
+Espinal de Morelos;16.709;-93.428;7
+Nueva Coapa (Estación Echegaray);15.625;-93.166;6
+El Escalón;16.706;-92.518;6
+La Esperanza Mórrizon;17.254;-92.203;6
+Nueva Esperanza;16.213;-93.289;6
+Luis Espinoza;15.190;-92.691;6
+Nueva Esperanza Uno;15.442;-92.243;6
+Nueva Esperanza (La Esperanza);17.111;-91.677;6
+La Esperanza;17.313;-92.800;6
+La Esperanza del Porvenir;17.363;-92.341;5
+Luis Espinosa;16.465;-93.586;5
+#MX;Chihuahua
+Estación Consuelo;28.332;-105.594;20
+Estación Conchos;27.976;-105.289;17
+Las Varas (Estación Babícora);29.481;-108.026;14
+José Esteban Coronado;26.737;-105.158;11
+Estación Saucillo;28.025;-105.318;9
+Estación la Cruz;27.826;-105.188;7
+Colonia Esperanza;31.329;-105.962;7
+Escalón;26.751;-104.342;7
+Colonia Esperanza;28.447;-105.454;5
+#MX;Coahuila
+Las Esperanzas;27.742;-101.352;30
+La Esperanza;25.566;-103.280;14
+San Esteban de Abajo;25.708;-103.000;12
+La Esmeralda;27.287;-103.663;11
+Escuadrón Doscientos Uno;25.675;-103.349;11
+El Estribo;25.841;-103.102;10
+Tejabán del Esfuerzo (El Esfuerzo);25.291;-103.237;7
+San Esteban de Egipto;25.741;-103.333;7
+Escobedo;27.234;-101.413;5
+#MX;Colima
+La Esperanza;19.171;-103.864;6
+#MX;Durango
+Esmeralda;25.743;-103.431;22
+Esfuerzos Unidos;24.821;-104.990;11
+Estación Viñedo;25.662;-103.412;8
+General Escobedo;25.514;-105.242;8
+Estación Coyotes (José María Morelos);23.864;-105.315;7
+Estación Noé;25.717;-103.556;6
+Río Escondido (La Loma);23.887;-104.616;6
+#MX;Guanajuato
+Empalme Escobedo;20.672;-100.749;134
+Estación Pénjamo;20.394;-101.693;26
+La Estrella;20.391;-101.921;24
+La Escondida;21.689;-101.535;20
+Estación Joaquín;20.561;-101.520;20
+Estancia del Llano;20.511;-100.727;19
+Estrada;20.529;-100.866;17
+Loma de la Esperanza;20.659;-101.557;15
+Estanzuela de Romero;20.184;-100.504;15
+El Espejo;20.440;-100.556;12
+La Estancia de San José del Carmen;20.296;-100.861;12
+Estación de San Francisco;21.037;-101.825;11
+Estación la Piedad;20.367;-101.998;11
+San Isidro de la Estacada;21.147;-100.685;11
+El Salto de Espejo;20.450;-100.506;11
+Chirimoya (Estación Chirimoya);21.593;-101.091;10
+El Escoplo;20.910;-101.511;10
+Estación Corralejo;20.470;-101.616;10
+Lourdes (Estación de Lourdes);21.289;-100.705;10
+Estancia del Carmen de Maravatío;20.109;-100.919;10
+La Estancia del Cubo;21.389;-101.110;9
+Providencia de Guadalupe (Estancia);21.814;-101.409;8
+San Antonio Espinoza;20.652;-100.796;8
+Ojo de Agua de Espejo;20.460;-100.543;8
+La Estancia del Refugio;20.296;-101.932;8
+Laguna Escondida;20.930;-100.605;7
+El Espejo;20.889;-101.360;7
+Estanzuela de Razo;20.094;-100.528;7
+Estancia de San Francisco;21.666;-101.064;7
+La Esperanza del Refugio;21.012;-101.521;7
+La Luz de la Esquina;21.142;-100.496;7
+La Esmeralda;21.031;-101.703;6
+La Esperanza;20.215;-100.733;6
+La Escondidita;21.301;-100.625;6
+Aguaje de Espejo;20.430;-100.546;6
+Estancia de San Antonio;21.031;-100.602;6
+Españita;20.919;-100.430;6
+Estación Abasolo;20.504;-101.574;5
+Esperanza;20.923;-100.786;5
+#MX;Guerrero
+La Esperanza;17.760;-99.248;23
+La Estación;16.767;-99.666;14
+El Escondido;18.221;-100.312;13
+Escalerilla Lagunas;17.378;-98.847;12
+El Espinalillo;16.985;-100.127;11
+Estero Verde;16.675;-99.223;8
+La Esperanza;17.388;-99.608;6
+Escuchapa;18.309;-99.244;6
+#MX;Hidalgo
+Molango de Escamilla;20.788;-98.730;39
+Jagüey de Téllez (Estación Téllez);19.981;-98.788;33
+San Esteban;20.544;-98.060;19
+La Estanzuela;20.178;-98.758;18
+La Esquina;20.546;-99.707;15
+La Estancia;20.299;-98.689;15
+Estación de Apulco;20.286;-98.347;14
+La Estancia;20.315;-98.905;13
+La Estancia;20.390;-99.205;13
+El Espíritu;20.587;-99.166;8
+Barrio de Españita;20.146;-98.855;8
+La Estación;20.495;-99.169;6
+El Espíritu;20.427;-99.361;6
+El Espino;20.554;-99.179;5
+#MX;Jalisco
+Cuitzeo (La Estancia);20.343;-102.784;56
+San Juanito de Escobedo;20.798;-104.002;54
+Antonio Escobedo;20.800;-104.017;53
+San Esteban (San Miguel Tateposco);20.799;-103.374;37
+Estipac;20.362;-103.723;26
+La Estanzuela;20.669;-103.826;22
+San Juan Espanatica;19.497;-103.402;9
+La Estancia de Ayones;20.882;-104.085;8
+Los Espinos;19.986;-103.738;7
+La Estancita;20.737;-103.998;7
+La Estanzuela;20.478;-103.859;6
+La Esperanza;20.879;-103.022;6
+La Estrella;19.220;-103.459;6
+Pedrito [Estación];21.134;-101.914;5
+Agua Escondida;20.511;-103.087;5
+#MX;Michoacán
+Mariano Escobedo;19.965;-101.060;39
+La Estancia de Amezcua;20.007;-102.247;14
+La Esperanza;20.055;-102.411;12
+Cuto de la Esperanza;19.731;-101.340;10
+Manzana Rancho Escondido;19.586;-100.274;9
+La Estanzuela;20.119;-102.369;9
+La Estancia;19.213;-102.181;9
+La Estancia;19.977;-101.304;9
+Estación Jácuaro (Colonia la Reunión);19.596;-101.291;8
+Estación Nueva Italia;19.066;-102.087;8
+La Estancia;19.588;-101.307;8
+La Escondida;19.884;-101.774;7
+La Escondida;19.469;-101.853;7
+La Estancia del Río;20.070;-101.709;7
+Los Espinos;19.901;-101.776;6
+Las Estacas;19.911;-102.535;5
+Estanzuela (La Hacienda);19.774;-100.182;5
+#MX;Morelos
+El Estudiante;18.577;-99.297;16
+Colonia Loma Esmeralda;18.913;-99.153;9
+La Esperanza;18.809;-99.231;7
+#MX;México
+Puerto Escondido (Tepeolulco Puerto Escondido);19.552;-99.098;107
+Agua Escondida;19.977;-99.582;25
+Barrio de España;19.861;-99.082;20
+El Espinal;19.465;-100.060;19
+San Esteban Cuecuecuautitla;19.014;-98.844;19
+El Esclavo;19.677;-99.371;19
+Aculco de Espinoza;20.100;-99.827;18
+Tres Estrellas;19.587;-100.023;15
+La Esperanza;19.682;-99.515;15
+La Esperanza;19.825;-99.557;14
+La Estancia Sector Uno (La Estancia);19.871;-99.792;11
+La Esperanza;19.617;-100.157;10
+Loma de los Esquiveles;19.265;-99.451;9
+Barrio la Estrellita;19.813;-100.128;8
+El Progreso (Villa Esmeralda);19.687;-99.084;7
+El Estanco;18.902;-100.260;7
+Hospital Propiedad (Dos Estrellas);19.423;-99.948;6
+El Espino Peralta;19.375;-99.538;5
+Estancia Vieja (San José la Estancia);19.012;-100.039;5
+Estutempan;19.652;-99.985;5
+#MX;Nayarit
+Colonia Paraíso Escondido;21.053;-105.238;25
+Juan Escutia (Borbollón);21.167;-104.867;10
+Estación Nanchi (Peñasquillo);21.799;-105.064;7
+Vado del Cora (Estación Pani);21.737;-105.006;6
+#MX;Nuevo León
+La Escondida;24.907;-99.520;8
+General Tapia (Mariano Escobedo);25.826;-99.040;6
+#MX;Oaxaca
+El Espinal;16.486;-95.040;78
+El Espinal;16.369;-94.104;76
+Tamazulápam del Espíritu Santo;17.055;-96.065;28
+San Juan del Estado;17.274;-96.799;25
+Estación Mogoñé;16.995;-95.037;15
+Los Naranjos Esquipulas;15.982;-96.459;11
+Agua del Espino;16.591;-96.802;11
+San Esteban Amatlán;16.504;-96.550;10
+San José Estancia Grande;16.365;-98.251;10
+Cerro de la Esperanza;16.212;-97.979;9
+Arroyo Espuma;18.061;-96.549;9
+Santo Domingo del Estado;17.156;-97.848;9
+La Escalera;16.469;-96.605;8
+Santa Catarina Estancia;17.956;-98.012;8
+La Esperanza;17.104;-93.921;7
+La Esperanza;17.522;-95.765;7
+La Esmeralda;17.165;-94.788;6
+Paso Escaleras;17.920;-96.484;6
+Estancia de Morelos;17.051;-95.889;6
+Esperanza Arroyo la Gloria;17.965;-95.976;5
+La Estancia;17.793;-97.774;5
+San Esteban Atatlahuca;17.067;-97.678;5
+#MX;Puebla
+Esperanza;18.859;-97.376;78
+San Miguel Espejo;19.095;-98.067;23
+San Martín Esperilla;18.732;-97.547;11
+La Estación de Ahuazotepec;20.050;-98.151;7
+San Bartolo del Escobal;20.431;-97.663;7
+Agua Escondida (Santa Cruz Agua Escondida);18.560;-98.451;6
+Esperanza;18.493;-97.039;6
+Estrella Roja;20.440;-97.680;6
+Escatachuchut;20.055;-97.637;5
+#MX;Querétaro
+Pedro Escobedo;20.502;-100.145;99
+La Estancia;20.422;-100.068;60
+Esperanza;20.646;-100.111;25
+Escolásticas;20.428;-100.212;25
+La Estacada;20.822;-100.408;20
+Santa Cruz Escandón;20.416;-99.955;13
+Estancia de la Rochera;20.771;-100.508;7
+La Tinaja de la Estancia;20.714;-100.560;7
+La Estación;21.029;-99.743;5
+#MX;Quintana Roo
+La Esperanza;19.864;-88.585;6
+#MX;San Luis Potosí
+Tanquián de Escobedo;21.606;-98.663;101
+Escalerillas;22.112;-101.073;48
+La Esperanza;22.008;-100.765;21
+Enrique Estrada;22.240;-100.889;20
+Estanzuela;22.269;-101.008;14
+Estación Tamuín;22.078;-98.811;11
+Escoatitla;21.334;-98.703;8
+Estancia de Atotonilco;21.626;-100.774;7
+Estacion San Dieguito;22.009;-99.223;7
+La Escalera;21.513;-99.005;6
+Estación Velazco;22.192;-98.563;6
+Estación Ventura;22.387;-100.773;6
+Álvaro Obregón (Estación los Charcos);23.098;-101.034;6
+Estación Wadley;23.612;-100.989;6
+Estribo;23.097;-101.560;5
+#MX;Sinaloa
+Estación Bamoa;25.707;-108.313;67
+Estación Naranjo;25.806;-108.481;63
+Genaro Estrada;25.936;-108.396;34
+Estación Obispo;24.293;-107.159;16
+La Esperanza;25.348;-108.187;16
+Estación Capomas;25.601;-108.223;13
+Potrero de los Sánchez (Estación Techa);25.110;-107.901;12
+Estación Rosales;24.837;-107.580;11
+Escamillas;23.272;-106.247;11
+El Espinal;24.121;-106.893;9
+Gabriel Leyva Velázquez (La Escalera);25.449;-108.197;8
+Estación Acatita;25.306;-108.034;6
+Juan Escutia;24.941;-107.734;6
+Mulanjey (Estación Vega);26.169;-108.730;6
+Estación Hoyancos (Estación el Fuerte);26.367;-108.594;6
+Valle Escondido;24.520;-107.256;5
+La Escalera;25.633;-108.472;5
+Las Estacas;26.264;-108.763;5
+#MX;Sonora
+Esqueda;30.727;-109.588;67
+Estación Corral;27.629;-109.966;18
+Nuevo Michoacán (Estación Riíto);32.166;-114.962;14
+Estación Llano;30.362;-111.103;13
+La Estancia;29.793;-110.209;7
+La Estación;30.777;-110.872;7
+Último Esfuerzo;30.789;-112.845;6
+La Escalera;26.777;-109.651;6
+#MX;Tabasco
+La Escalera;17.844;-92.526;21
+El Escribano;18.410;-93.222;12
+Estapilla;17.545;-91.406;11
+La Estrella;18.604;-92.581;11
+Santana 5ta. Sección (El Espino);18.121;-93.438;8
+Nueva Esperanza;17.874;-92.544;7
+#MX;Tamaulipas
+Estación Manuel;22.729;-98.322;121
+Estación Santa Engracia;24.015;-99.202;66
+Esteros;22.520;-98.126;22
+#MX;Tlaxcala
+San Esteban Tizatlán;19.339;-98.214;61
+Españita;19.463;-98.424;24
+Espíritu Santo;19.338;-98.427;6
+#MX;Veracruz
+Estanzuela;19.461;-96.858;45
+Estero del Ídolo;20.890;-97.659;38
+Puerto Esmeralda;18.148;-94.518;38
+Estación Juanita;17.809;-95.218;38
+Mariano Escobedo;18.913;-97.130;32
+Espinal;20.258;-97.400;27
+El Espinal;19.624;-96.873;20
+Blanca Espuma;19.581;-96.688;17
+Bella Esperanza;19.433;-96.866;16
+Estero de Milpas;21.254;-97.450;15
+Estación Dobladero;18.115;-95.766;13
+El Escobillo;19.515;-97.198;11
+Escolín de Olarte;20.498;-97.423;11
+Estanzuela;19.695;-97.252;9
+Nueva Esperanza;17.497;-94.163;9
+Agua Escondida;18.975;-97.200;8
+El Escobillal;18.581;-95.424;8
+Reforma Escolín;20.487;-97.386;8
+Cruz de los Esteros;20.440;-97.021;8
+Cerro Colorado (Estación Apazapán);19.353;-96.707;8
+La Estribera;18.118;-94.888;7
+Esperanza Malota;18.016;-95.049;7
+La Esperanza;18.025;-94.605;7
+Nicanor Espejo;19.062;-97.047;7
+Carolino Anaya (Espina Blanca);19.556;-96.967;7
+El Escalanar;19.730;-96.726;7
+El Crucero (Estación Pedernales);22.178;-97.948;7
+La Esperanza;19.478;-96.560;6
+Salvador Esquer Apodaca [Unidad Habitacional];18.957;-96.720;6
+Cumbre del Español;18.972;-97.148;6
+La Estanzuela;21.411;-98.285;6
+Estación Chavarrillo;19.428;-96.808;6
+Agua Escondida (El Olvido);19.085;-96.821;6
+Mariano Escobedo;19.497;-96.944;6
+Estación Chapapote (Puerta Siete);20.947;-97.723;5
+#MX;Yucatán
+Espita;21.011;-88.307;116
+#MX;Zacatecas
+Monte Escobedo;22.303;-103.562;39
+General Enrique Estrada;22.997;-102.743;39
+Estación San José;23.190;-102.785;35
+Estancia de Ánimas;22.491;-101.993;26
+Las Esperanzas (El Ranchito);23.850;-103.131;24
+La Estanzuela;21.210;-103.465;23
+Moyahua de Estrada;21.266;-103.166;21
+Estancia de Guadalupe;22.282;-101.658;17
+Estación Camacho;24.440;-102.373;12
+Estación Gutiérrez;23.447;-102.787;10
+Espíritu Santo;22.603;-101.439;8
+Espíritu Santo;24.183;-103.251;8
+La Colorada [Estación de Ferrocarril];23.809;-102.472;8
+La Estrella;22.087;-101.482;8
+Esteban S. Castorena;22.461;-102.260;6
+La Estanzuela;23.937;-103.125;5
+#MY;Selangor
+Glenmarie Estate;3.083;101.583;73
+#NI;Matagalpa Department
+Esquipulas;12.664;-85.787;0
+#NL;Flevoland
+Espel;52.724;5.642;15
+#NL;North Brabant
+Esch;51.611;5.290;18
+Esbeek;51.462;5.138;8
+#NL;South Holland
+Essesteijn;52.085;4.373;49
+#NO;Vestland
+Espeland;60.382;5.466;18
+#PA;Chiriquí Province
+La Esperanza;8.406;-82.790;19
+La Estrella;8.518;-82.670;9
+#PA;Coclé
+Alto de La Estancia;8.592;-80.176;11
+#PA;Colón
+Puerto Escondido;9.194;-80.096;124
+Escobal;9.148;-79.964;18
+#PA;Los Santos Province
+La Espigadilla;7.888;-80.389;12
+El Espino Amarillo;7.676;-80.436;0
+El Espinal;7.867;-80.322;0
+#PA;Panamá
+Nueva Esperanza;9.105;-79.333;93
+La Esmeralda;8.268;-78.925;5
+#PA;Panamá Oeste Province
+Alto del Espino;8.847;-79.841;37
+El Espino;8.839;-79.847;24
+Espavé;8.663;-79.873;12
+El Espino;8.485;-80.021;0
+#PA;Veraguas Province
+El Espino de Santa Rosa;8.093;-80.824;11
+El Espino;8.195;-80.960;6
+San Pedro del Espino;8.139;-81.082;6
+#PE;Cajamarca Department
+La Esperanza;-6.593;-78.895;2
+#PE;Huancavelica
+La Esmeralda;-12.683;-74.587;0
+#PE;Junin
+La Nueva Esperanza;-11.834;-75.328;6
+#PE;La Libertad
+La Esperanza;-8.076;-79.044;0
+#PE;Lima region
+Esperanza Baja;-11.438;-77.224;8
+#PE;Loreto
+San Antonio del Estrecho;-2.450;-72.669;80
+#PE;Piura
+Espindola;-4.644;-79.492;7
+La Esmeralda;-5.009;-81.065;6
+#PE;Puno
+Esquena;-13.927;-69.953;6
+San Antonio de Esquilache;-16.102;-70.286;0
+Estación de Pucará;-15.034;-70.338;0
+#PE;Tacna
+Estique Pampa;-17.538;-70.032;4
+Estique;-17.542;-70.019;3
+La Esperanza;-17.995;-70.248;0
+#PE;Tumbes
+Nueva Esperanza;-3.642;-80.607;7
+#PH;Bicol Region
+Estancia;13.359;123.680;37
+#PH;Cagayan Valley
+Esperanza East;17.023;121.684;22
+Estefania;17.800;121.723;22
+#PH;Caraga
+Esperanza;8.677;125.647;62
+#PH;Central Luzon
+Estacion;15.699;120.608;45
+Estrella;15.750;121.033;45
+Estipona;15.590;120.638;44
+#PH;Central Visayas
+Esperanza;10.700;124.314;53
+Esperanza;10.703;124.414;33
+Estaca;9.693;124.272;27
+#PH;Davao Region
+Esperanza;7.492;125.728;27
+#PH;Ilocos
+Loqueb Este;15.945;120.446;61
+Espiritu;17.981;120.657;36
+Paitan Este;16.085;120.032;28
+Esmeralda;15.867;120.715;27
+San Esteban;17.330;120.445;0
+#PH;Mimaropa
+España;12.384;122.499;26
+Estrella;13.329;121.311;26
+#PH;Northern Mindanao
+Esperanza;8.181;124.007;21
+#PH;Soccsksargen
+Esperanza;6.723;124.520;60
+Esperanza;6.498;124.667;24
+#PR;Añasco
+Espino;18.276;-67.119;14
+#PR;Florida
+Estancias de Florida;18.367;-66.570;60
+#PR;Vieques
+Esperanza;18.097;-65.471;11
+#PT;Aveiro
+Esgueira;40.649;-8.629;134
+Esmoriz;40.958;-8.628;114
+Espargo;40.925;-8.575;13
+Estarreja;40.756;-8.572;0
+#PT;Braga
+Esporões;41.510;-8.417;17
+Espinho;41.548;-8.362;11
+#PT;Bragança
+Freixo de Espada à Cinta;41.090;-6.806;38
+#PT;Faro
+Estômbar;37.146;-8.485;86
+Estói;37.095;-7.894;83
+#PT;Madeira
+Estreito de Câmara de Lobos;32.661;-17.000;93
+Estreito da Calheta;32.737;-17.187;16
+#PT;Porto
+Silva Escura;41.258;-8.581;84
+Estela;41.449;-8.752;23
+#PT;Évora
+Estremoz;38.844;-7.586;94
+#PY;Canindeyú
+Nueva Esperanza;-24.508;-54.855;127
+La Paloma del Espíritu Santo;-24.130;-54.614;44
+#PY;Cordillera Department
+Arroyos y Esteros;-25.055;-57.097;25
+#RO;Covasna County
+Estelnic;46.104;26.213;8
+#RO;Mehedinți County
+Eşelniţa;44.699;22.362;30
+#RU;Kamchatka
+Esso;55.927;158.707;20
+#RU;Karelia
+Essoyla;61.870;33.149;33
+#RU;Krasnodar Krai
+Estosadok;43.676;40.267;7
+#SE;Västernorrland
+Essvik;62.316;17.393;8
+#SG;
+Tampines Estate;1.358;103.940;2653
+Bukit Merah Estate;1.284;103.823;1512
+Clementi Housing Estate;1.316;103.765;924
+Kaki Bukit Estate;1.337;103.909;372
+Brickworks Estate;1.287;103.808;198
+Tiong Bahru Estate;1.283;103.833;151
+Bukit Ho Swee Estate;1.288;103.830;144
+Alexandra Estate;1.294;103.820;135
+Henderson Estate;1.289;103.823;133
+Braddell Heights Estate;1.345;103.865;98
+Sennett Estate;1.332;103.872;72
+Sembawang Hills Estate;1.373;103.830;68
+#SN;Sédhiou
+Samine Escale;12.494;-15.631;48
+#SN;Ziguinchor
+Tionk Essil;12.786;-16.522;84
+#SV;La Union
+Nueva Esparta;13.784;-87.839;25
+#TM;Balkan
+Esenguly;37.468;53.980;129
+#TN;Nabeul Governorate
+Es Somaa;36.544;10.781;70
+#TN;Sidi Bouzid Governorate
+Es Souda;35.101;9.534;7
+#TR;Adana
+Esentepe;37.042;35.227;34
+Eskikabasakal;37.450;35.833;7
+Eskimantaş;37.539;35.915;5
+#TR;Aksaray
+Eskil;38.402;33.413;0
+#TR;Amasya
+Esençay;40.668;36.380;0
+#TR;Ankara
+Esenboğa;40.134;32.985;17
+#TR;Antalya
+Eskihisar;36.790;29.808;9
+Esenyurt;37.057;30.343;5
+#TR;Aydın
+Eskihisar;37.903;28.131;11
+Esentepe;37.687;27.632;8
+Esenköy;37.810;28.350;7
+Esençay;37.781;28.567;7
+Eskiçine;37.537;28.067;6
+#TR;Ağrı
+Esnemez;39.465;43.907;12
+Esentepe;39.793;42.674;10
+Eskikonak;39.209;42.871;9
+#TR;Bartın
+Esenyurt;41.550;32.247;9
+Eskihamidiye;41.486;32.351;8
+#TR;Diyarbakır Province
+Eşme;38.036;40.895;5
+#TR;Gaziantep
+Esentepe;37.400;37.712;8
+#TR;Hakkâri
+Esendere;37.711;44.601;0
+#TR;Karabük Province
+Eskipazar;40.943;32.531;0
+#TR;Kars Province
+Eşmeçayır;40.053;42.532;10
+Esenyayla;40.741;43.671;6
+Eşmeyazı;40.571;43.447;5
+#TR;Kocaeli
+Eskihisar;40.771;29.429;6
+#TR;Kütahya
+Eski Gediz;39.045;29.435;26
+#TR;Mardin
+Eşme;37.155;40.641;13
+Eskin;37.214;40.677;8
+#TR;Mersin
+Esenpınar;36.590;34.114;13
+#TR;Muğla
+Eşen;36.455;29.282;0
+#TR;Samsun
+Esentepe;41.005;36.140;38
+Esen;41.103;35.347;6
+#TR;Trabzon
+Esiroğlu;40.873;39.688;0
+#TR;Uşak
+Eşme;38.400;28.969;110
+#TR;İzmir Province
+Esentepe;38.512;27.062;62
+#TR;Şanlıurfa
+Eskiharran;36.931;39.060;6
+#UA;Kharkiv
+Eskhar;49.797;36.590;53
+#UA;Sumy
+Esman;51.770;34.065;18
+#UA;Zakarpattia
+Esen;48.392;22.273;17
+#US;Alaska
+Ester;64.847;-148.014;24
+#US;Arizona
+Tucson Estates;32.188;-111.091;122
+Donovan Estates;32.709;-114.678;15
+El Prado Estates;32.706;-114.521;5
+#US;California
+Palos Verdes Estates;33.801;-118.392;137
+San Diego Country Estates;33.007;-116.784;101
+Rolling Hills Estates;33.788;-118.358;83
+Escalon;37.798;-120.998;75
+Esparto;38.692;-122.017;31
+#US;Colorado
+Estes Park;40.377;-105.522;63
+Paragon Estates;39.982;-105.175;9
+Aetna Estates;39.738;-104.673;8
+Grand View Estates;39.544;-104.821;5
+#US;Connecticut
+Essex Village;41.355;-72.391;25
+#US;Florida
+Palmetto Estates;25.621;-80.362;135
+Gulf Gate Estates;27.252;-82.515;109
+Indian River Estates;27.364;-80.310;62
+Suncoast Estates;26.712;-81.869;44
+Mary Esther;30.410;-86.665;42
+Lochmoor Waterway Estates;26.644;-81.910;42
+Broward Estates;26.126;-80.193;38
+Lake Belvedere Estates;26.689;-80.133;33
+Flagler Estates;29.646;-81.457;32
+Royal Palm Estates;26.681;-80.133;30
+Estates of Fort Lauderdale (historical);26.052;-80.179;18
+Gun Club Estates;26.675;-80.107;8
+#US;Georgia
+Country Club Estates;31.213;-81.464;85
+Country Club Estates;33.989;-83.410;76
+Avondale Estates;33.771;-84.267;31
+Lakeview Estates;33.707;-84.032;27
+#US;Hawaii
+West Loch Estates;21.372;-158.024;55
+Orchidlands Estates;19.561;-155.015;28
+Leilani Estates;19.470;-154.918;16
+Nanawale Estates;19.506;-154.912;14
+#US;Illinois
+Essex;41.177;-88.186;8
+#US;Iowa
+Estherville;43.402;-94.833;60
+Essex;40.834;-95.308;8
+#US;Kansas
+Eskridge;38.859;-96.109;5
+#US;Kentucky
+Hebron Estates;38.050;-85.666;11
+#US;Louisiana
+Estherwood;30.181;-92.464;10
+#US;Maryland
+Chesapeake Ranch Estates-Drum Point;38.350;-76.419;115
+Chesapeake Ranch Estates;38.346;-76.418;105
+#US;Massachusetts
+Essex;42.632;-70.783;15
+#US;Michigan
+Escanaba;45.745;-87.065;123
+Essexville;43.615;-83.842;34
+#US;Minnesota
+Esko;46.706;-92.363;19
+#US;Mississippi
+Gulf Park Estates;30.392;-88.761;57
+Escatawpa;30.487;-88.552;37
+#US;Missouri
+Esther;37.850;-90.499;12
+#US;Nevada
+Topaz Ranch Estates;38.736;-119.501;15
+#US;New Jersey
+Kingston Estates;39.924;-74.988;57
+Country Lake Estates;39.943;-74.544;39
+Presidential Lakes Estates;39.914;-74.565;24
+Essex Fells;40.825;-74.285;22
+Estell Manor;39.412;-74.742;17
+#US;New Mexico
+Española;35.991;-106.081;102
+Estancia;34.758;-106.056;16
+#US;New York
+Great Neck Estates;40.787;-73.737;28
+Roslyn Estates;40.794;-73.660;13
+Baxter Estates;40.835;-73.695;10
+#US;Ohio
+Blacklick Estates;39.905;-82.864;87
+Eaton Estates;41.309;-82.006;12
+#US;Oregon
+Estacada;45.290;-122.334;32
+#US;Pennsylvania
+Girard Estate;39.923;-75.185;113
+Penn Estates;41.038;-75.240;45
+Espy;41.006;-76.410;16
+Wallenpaupack Lake Estates;41.399;-75.274;13
+Pocono Mountain Lake Estates;41.081;-75.696;8
+Pocono Mountain Lake Estates;41.155;-74.960;8
+Lake Arthur Estates;40.961;-80.154;6
+#US;South Carolina
+Estill;32.755;-81.242;20
+Murphys Estates;33.601;-81.944;14
+#US;South Dakota
+Estelline;44.575;-96.902;8
+#US;Tennessee
+Brentwood Estates;36.025;-86.779;313
+Estill Springs;35.271;-86.128;20
+#US;Texas
+Escobares;26.411;-98.963;25
+Circle D-KC Estates;30.161;-97.235;24
+Uvalde Estates;29.165;-99.832;22
+Pinewood Estates;30.164;-94.322;17
+Falcon Lake Estates;26.873;-99.255;10
+Arroyo Colorado Estates Colonia;26.189;-97.608;10
+#US;Utah
+Escalante;37.770;-111.602;8
+#US;Vermont
+Essex Junction;44.491;-73.111;101
+#US;Virginia
+Loudoun Valley Estates;38.981;-77.508;37
+Belmont Estates;38.453;-78.920;13
+Bull Run Mountain Estates;38.904;-77.662;13
+Skyland Estates;38.923;-78.082;8
+Esmont;37.831;-78.607;5
+#US;Washington
+Esperance;47.789;-122.355;36
+#UY;Maldonado
+Punta del Este;-34.947;-54.934;93
+#UY;Paysandú Department
+Estación Porvenir;-32.371;-57.854;11
+#UZ;Fergana
+Eskiarab;40.370;71.419;88
+#UZ;Jizzakh Region
+Eski Forish;40.554;66.901;10
+#VE;Amazonas
+La Esmeralda;3.175;-65.545;0
+#VE;Nueva Esparta
+El Valle del Espíritu Santo;10.983;-63.883;0
+#ZW;Matabeleland South Province
+Esigodini;-20.290;28.923;22
+
+estugarda;Stuttgart;DE
+esen;Essen;DE
+esse;Essen;DE
+estat de berlin;Berlin;DE
+esneh;Esna;EG
+es zaqiziq;Zagazig;EG
+es suan;Aswān;EG
+eswan;Aswān;EG
+es suweis;Suez;EG
+esample;Eixample;ES
+esbo;Espoo;FI
+espo;Espoo;FI
+esupo;Espoo;FI
+estrasborg;Strasbourg;FR
+estrasbou;Strasbourg;FR
+estrasburg;Strasbourg;FR
+essalonika;Thessaloníki;GR
+esfandabad;Varāmīn;IR
+esfahan;Isfahan;IR
+esfehan;Isfahan;IR
+espahan;Isfahan;IR
+esaphahana;Isfahan;IR
+esufahan;Isfahan;IR
+eslamchahr;Eslamshahr;IR
+eslamsaher;Eslamshahr;IR
+eslamschahr;Eslamshahr;IR
+escopia;Skopje;MK
+eshogbo;Osogbo;NG
+estetino;Szczecin;PL
+estettin;Szczecin;PL
+estalingrado;Volgograd;RU
+estocolm;Stockholm;SE
+estokolma;Stockholm;SE
+estokolmo;Stockholm;SE
+esh sham;Damascus;SY
+esmirna;İzmir;TR
+eski shahr;Eskişehir;TR
+eski shehir;Eskişehir;TR
+eski shehr;Eskişehir;TR
+eski chehir;Eskişehir;TR
+eskischehir;Eskişehir;TR
+eskisechir;Eskişehir;TR
+eskiseher;Eskişehir;TR
+eskisheher;Eskişehir;TR
+eskishekhir;Eskişehir;TR
+esakisehara;Eskişehir;TR
+eseukisyehileu;Eskişehir;TR
+eskishehiri;Eskişehir;TR
+esukishehiru;Eskişehir;TR
+estambul;Istanbul;TR
+esenjurt;Esenyurt;TR
+eskiyuz;Esenyurt;TR

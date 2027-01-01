@@ -1,0 +1,345 @@
+#AU;Northern Territory
+Yirrkala;-12.255;136.890;9
+#AU;Victoria
+Yinnar;-38.323;146.329;9
+Yinnar South;-38.383;146.383;7
+#CN;Anhui
+Yishan;30.828;118.817;0
+Yitai;31.276;118.486;0
+Yiqi;29.727;118.257;0
+Yijin;30.920;117.197;0
+Yintang;31.602;118.529;0
+Yijiang;30.907;118.486;0
+Yijiang;31.315;118.361;0
+Yingzhou;30.062;118.644;0
+#CN;Beijing
+Yinghai;39.759;116.434;0
+#CN;Chongqing
+Yiju;28.877;108.591;136
+Yipin;29.285;106.561;0
+Yinglong;29.520;106.715;0
+#CN;Fujian
+Yingdu;24.972;118.244;50
+Yinglin;24.632;118.581;42
+Yingqian;25.967;119.463;0
+Yidu;25.778;119.187;0
+Yidu;25.459;117.809;0
+Yinxi;25.733;119.359;0
+Yingshan;27.283;119.802;0
+Yingcun;24.602;118.104;0
+#CN;Gansu
+Yinxingshu;33.805;106.038;148
+Yiwa;34.137;103.169;47
+Yitiaoshan;37.153;104.062;0
+Yinjiacheng;36.189;106.941;0
+Yingtan;35.573;102.971;0
+#CN;Guangdong
+Yinfeng;22.603;113.836;9
+Yixi;23.699;116.641;0
+Yirong;23.523;114.831;0
+Yingzai;21.491;109.925;0
+Yingli;20.564;110.096;0
+Yingcheng;24.166;113.413;0
+Yihe;23.840;114.874;0
+Yinghong;24.299;113.407;0
+Yiliu;24.836;113.405;0
+Yingya;24.384;116.482;0
+Yinjiang;24.266;116.442;0
+Yidu;24.158;115.137;0
+Yinghua;24.226;113.663;0
+Yingcheng;24.218;113.350;0
+#CN;Guangxi
+Yinhai;21.451;109.136;0
+#CN;Hainan
+Yingzhou;18.421;109.849;0
+Yinggehai;18.511;108.689;0
+#CN;Hebei
+Yi Xian;39.354;115.496;0
+Yi’an;38.189;114.275;0
+Yingshouyingzi;40.548;117.654;0
+#CN;Heilongjiang
+Yinglan;46.341;129.544;0
+Yilong;47.471;125.359;0
+Yilaha;48.821;125.158;0
+Yi’an;47.891;125.300;0
+Yingchengzi;45.168;126.956;0
+Yinhe;47.953;123.651;0
+Yixin;46.810;124.392;0
+Yingchun;47.037;125.947;0
+Yingchun;47.145;129.234;0
+Yihantong;45.876;128.896;0
+#CN;Henan
+Yiyang;34.517;112.187;0
+Yinji;33.251;113.575;0
+Yingqiao;33.963;113.585;0
+Yichuan;34.420;112.426;0
+Yingyang;33.951;113.612;0
+Yindu;36.112;114.303;0
+Yicheng;32.989;114.025;0
+#CN;Hubei
+Yitang;31.096;113.704;0
+Yishui;32.268;110.090;0
+Yinzu;29.960;114.887;0
+Yinji;31.941;112.074;0
+Yindian;32.072;113.506;0
+Yingcheng;30.369;112.199;0
+Yinlianhu;30.243;113.773;0
+Yihe;30.756;113.505;0
+Yihe;30.938;113.195;0
+#CN;Hunan
+Yizhang Chengguanzhen;25.383;112.979;0
+Yisuhe;27.765;112.927;0
+Yingfengqiao;28.661;112.263;0
+Yichongqiao;29.331;110.861;0
+Yiyang;26.389;112.379;0
+Yinjiaxi;29.137;110.409;0
+Yiwan;29.867;111.681;0
+#CN;Inner Mongolia
+Yitulihe;50.635;121.568;0
+Yirshi;47.300;119.750;0
+Yinhao;41.120;110.306;0
+Yinhedahan’er;48.027;123.011;0
+Yili;49.560;124.209;0
+Yiminhe;48.587;119.773;0
+Yifaquan;41.623;112.527;0
+Yilongyong;42.640;120.648;0
+#CN;Jiangsu
+Yitao;34.083;119.100;0
+Yishan;34.299;119.254;0
+Yinyang;31.715;121.862;0
+Yiling;32.482;119.674;0
+Yigou;32.802;119.525;0
+#CN;Jiangxi
+Yinkeng;26.215;115.615;0
+Yining;29.030;114.540;0
+Yiyang;28.391;117.440;0
+Yingjiang;28.139;117.913;0
+Yiyang;28.405;117.432;0
+Yinbaohu;29.291;116.579;0
+Yinhe;27.700;114.118;0
+Yijiang;27.702;115.354;0
+Yicheng;27.985;115.174;0
+Yiqian;26.557;116.320;0
+#CN;Jilin
+Yitong;43.340;125.298;0
+Ying’ebu;41.730;125.556;0
+Ying’an;42.890;130.286;0
+#CN;Liaoning
+Yingluo;40.643;122.698;0
+Yingta;40.846;120.936;0
+Hongqi Yingzi;40.334;123.437;0
+#CN;Qinghai
+Yingde’er;36.406;100.189;0
+#CN;Shaanxi
+Yingge;34.096;107.649;0
+Yinzhen;34.083;109.098;0
+Yingtou;34.160;107.754;0
+Yijing;34.572;108.105;0
+Yidian;34.404;107.753;0
+#CN;Shandong
+Yinzi;37.215;122.313;0
+Yidao;37.231;120.161;0
+#CN;Shanghai
+Yingpu;31.155;121.106;0
+#CN;Shanxi
+Yishi;35.165;110.746;0
+Yinying;37.937;113.558;0
+Yingxian;39.559;113.186;0
+Yijing;39.639;113.214;0
+Yijing;39.064;112.000;0
+Yijing;37.836;113.602;0
+Yixing;37.338;113.539;0
+#CN;Sichuan
+Yingcui;32.482;106.451;0
+#CN;Tianjin
+Yinliu;39.983;117.396;10
+Yixingfu;39.199;117.211;0
+#CN;Tibet
+Yinla;29.577;94.483;0
+#CN;Xinjiang
+Yingye'er;37.373;79.777;115
+Yingwusitang;38.314;77.228;106
+Ying'airike;37.255;79.900;103
+Yingwusitangcun;38.179;85.415;62
+Yilkiqi;37.961;77.249;0
+Yining;43.978;81.518;0
+Yimamu;41.204;79.458;0
+Yingwusitang;39.165;77.620;0
+Yingmaili;39.511;76.801;0
+Yigezi Ye’er;38.643;76.195;0
+Yingye’er;38.973;76.291;0
+Yiwu;43.250;94.688;0
+Yizhou;42.824;93.516;0
+Yingbazha;41.165;80.263;0
+#CN;Yunnan
+Yisa;23.332;102.447;0
+Yilong;23.691;102.487;0
+#CN;Zhejiang
+Yiting;29.236;119.961;0
+Yishi;29.199;121.475;0
+Yiqiao;30.070;120.198;0
+Yinzhu;29.982;119.417;0
+Yinjiang;29.774;121.355;0
+Yingdianjie;29.817;120.114;0
+Yingchuan;27.853;119.315;0
+Yingkeng;28.394;120.502;0
+Yinkeng;29.199;118.399;0
+Yihe;29.960;119.355;0
+Yinong;30.197;120.586;0
+Yipeng;30.262;120.489;0
+#GR;Central Greece
+Yimnón;38.440;23.884;20
+#HK;Central and Western
+Sai Ying Pun;22.290;114.142;136
+#HK;Sham Shui Po District
+Hoi Ying Estate;22.329;114.148;34
+#IL;Central District
+Bet Yitsẖaq Sha’ar H̱efer;32.334;34.890;23
+Bet Yitsẖaq;32.328;34.891;17
+Tel Yitsẖaq;32.253;34.869;11
+#IL;Haifa
+Sde Yiẕẖaq;32.405;34.993;7
+#IL;Jerusalem
+Yish‘i;31.751;34.967;8
+#IL;Northern District
+Ramat Yishay;32.701;35.164;80
+Yif‘at;32.677;35.223;13
+Yizre‘el;32.563;35.320;6
+Yiftaẖ;33.129;35.552;6
+#IL;Southern District
+Yinnon;31.742;34.782;13
+Nir Yisra’el;31.688;34.638;9
+Massu’ot Yitsẖaq;31.703;34.691;7
+Nir Yitsẖaq;31.237;34.357;6
+#IN;Arunachal Pradesh
+Yingkiong;28.610;95.048;65
+#MX;Chiapas
+Yibeljoj;16.957;-92.504;13
+Yitic;16.857;-92.626;9
+#PS;West Bank
+Yiẕhar;32.167;35.239;16
+#SS;Lakes
+Yirol;6.553;30.498;116
+#TH;Narathiwat
+Yi-ngo;6.403;101.706;0
+#TR;Afyonkarahisar Province
+Yıprak;38.333;30.463;16
+#TR;Aydın
+Yılmazköy;37.858;27.890;10
+#TR;Ağrı
+Yılanlı;39.527;43.996;22
+#TR;Bursa Province
+Yıldırım;40.189;29.110;0
+#TR;Canakkale
+Yiğitler;39.867;26.611;1
+#TR;Diyarbakır Province
+Yiğitçavuş;37.944;40.296;23
+Yıllarca;37.738;40.144;12
+Yiğityolu;37.872;39.883;6
+#TR;Düzce
+Yığılca;40.960;31.444;0
+#TR;Gaziantep
+Yığınlı;37.219;37.244;14
+#TR;Hatay
+Yiğityolu;35.996;36.260;0
+#TR;Istanbul
+Yıldız;41.050;29.016;54
+#TR;Sivas
+Yıldızeli;39.866;36.599;64
+#TR;Trabzon
+Yıldızlı;41.001;39.607;134
+#TR;Şanlıurfa
+Yıldız;36.938;38.409;5
+#UA;Chernivtsi
+Yizhivtsi;48.025;25.646;60
+
+yiriwan;Yerevan;AM
+yin pei la te li si;Imperatriz;BR
+yi da gu yi;Itajaí;BR
+yi ta bo la yi;Itaboraí;BR
+yi pa ting jia;Ipatinga;BR
+yin da ya tu ba;Indaiatuba;BR
+yi gua su;Foz do Iguaçu;BR
+yili;Ghulja;CN
+yining;Ghulja;CN
+yi li;Ghulja;CN
+yi ning;Ghulja;CN
+yingzhong;Zhongxiang;CN
+yin tham su;Yingtan;CN
+ying t an chen;Yingtan;CN
+ying tan;Yingtan;CN
+ying ch eng hsien;Chengzhong;CN
+yingcheng;Chengzhong;CN
+ying cheng;Chengzhong;CN
+yin ch uan shih;Yinchuan;CN
+yinzconh;Yinchuan;CN
+yin chuan;Yinchuan;CN
+yinacu ana;Yinchuan;CN
+yinicuwani;Yinchuan;CN
+yidu;Qingzhou;CN
+yitu;Qingzhou;CN
+yi chun;Yichun;CN
+yicheng;Yixing;CN
+yi cheng;Yixing;CN
+yi xing shi;Yixing;CN
+yi chang;Yichang;CN
+yi bin;Yibin;CN
+yingtaihsien;Xingtai;CN
+yin hsien;Ningbo;CN
+yichow;Linyi;CN
+yiyang;Heshan;CN
+yi yang;Heshan;CN
+ying chou;Fuyang;CN
+yingchow;Fuyang;CN
+yi wu;Yiwu;CN
+yin ging;Beijing;CN
+ying k ou hsien;Yingkou;CN
+ying k ou shih;Yingkou;CN
+yingkow;Yingkou;CN
+ying kou;Yingkou;CN
+yi ta gui;Itagüí;CO
+yi wa ge;Ibagué;CO
+yibuti;Djibouti;DJ
+yi si mei li ya;Ismailia;EG
+yi si ling dun;Islington;GB
+yirushalayim;Jerusalem;IL
+yin duo er;Indore;IN
+yi qie er ge lun ji;Ichalkaranji;IN
+yi si fa han;Isfahan;IR
+yi er bi de;Irbid;JO
+yi shi qi;Isesaki;JP
+yi gong;Ichinomiya;JP
+yi shan shi;Iksan;KR
+yi si ta pa la pa;Iztapalapa;MX
+yi la pu a tuo;Irapuato;MX
+yi po su;Ipoh;MY
+yi bao;Ipoh;MY
+yisiganda;Iskandar Puteri;MY
+yi si gan da gong zhu cheng;Iskandar Puteri;MY
+yi luo lin;Ilorin;NG
+yi ba dan;Ibadan;NG
+yi ji tuo si;Iquitos;PE
+yi ka;Ica;PE
+yi li gan;Iligan;PH
+yi si lan bao;Islamabad;PK
+yi re fu si ke;Izhevsk;RU
+yizhevisiki;Izhevsk;RU
+yi wan nuo wo;Ivanovo;RU
+yi er ku ci ke;Irkutsk;RU
+yida;Jeddah;SA
+yidda;Jeddah;SA
+yid dah;Jeddah;SA
+yishun;Yishun New Town;SG
+yi shun;Yishun New Town;SG
+yicun putiya nakaram;Yishun New Town;SG
+yi si ta la fu shang;Istaravshan;TJ
+yi si fa la;Isfara;TJ
+yi zi mi er;İzmir;TR
+yi si ken de lun;İskenderun;TR
+yi si tan bao;Istanbul;TR
+yi si tan bu er;Istanbul;TR
+yi lin jia;Iringa;TZ
+yin di an na bo li si;Indianapolis;US
+yi bo;Ibb;YE
+yi li sha bai gang;Gqeberha;ZA
+yi wa dun;Evaton;ZA

@@ -1,0 +1,28 @@
+#KM;Grande Comore
+Mdjoyézi;-11.836;43.314;10
+#TN;Gafsa
+M’dhilla;34.251;8.747;128
+#VN;Dak Lak
+M’Đrăk;12.746;108.743;0
+
+mdynt alsharqt;Sharjah;AE
+mdynt kybk;Québec;CA
+mdynt ynshwan;Yinchuan;CN
+mdlyn;Medellín;CO
+mdyyn;Medellín;CO
+mdynt brymn;Bremen;DE
+mdynt aljzayr;Algiers;DZ
+mdryd;Madrid;ES
+mdynt ghwatymala;Guatemala City;GT
+mdan;Medan;ID
+mdynt alqds;Jerusalem;IL
+mdwray;Madurai;IN
+mdynt alsdr;Sadr City;IQ
+mdynt mksykw;Mexico City;MX
+mdynt sybw;Cebu City;PH
+mdynh;Madinah;SA
+mdynt hms;Homs;SY
+mdynt znjbar;Zanzibar;TZ
+mdysn wyskansyn;Madison;US
+mdyswn;Madison;US
+mdynt hw tshy mynh;Ho Chi Minh City;VN

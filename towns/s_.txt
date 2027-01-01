@@ -1,0 +1,41 @@
+#BE;Flanders
+'s-Gravenwezel;51.263;4.561;64
+'s-Gravenvoeren;50.759;5.761;15
+'s Herenelderen;50.809;5.501;6
+#IN;Andhra Pradesh
+S. Rayavaram;17.455;82.806;66
+#NL;Gelderland
+'s-Heerenberg;51.877;6.259;47
+#NL;North Brabant
+'s Gravenmoer;51.656;4.941;23
+#NL;North Holland
+`s-Graveland;52.238;5.122;14
+#NL;South Holland
+'s-Gravenland;51.923;4.553;100
+s-Gravendeel;51.780;4.617;90
+
+s jen;Shiyan;CN
+s tia cuang;Shijiazhuang;CN
+s pching;Siping;CN
+s judad lineal;Ciudad Lineal;ES
+s thra sbur;Strasbourg;FR
+s win dan;Swindon;GB
+s wxn si;Swansea;GB
+s mkent;Shymkent;KZ
+s ko peiy;Skopje;MK
+s judad viktorija;Ciudad Victoria;MX
+s judad lopes mateus;Ciudad López Mateos;MX
+s judad obregon;Ciudad Obregón;MX
+s judad khuarehs;Ciudad Juárez;MX
+s judad khuares;Ciudad Juárez;MX
+s judad akun ja;Ciudad Acuña;MX
+s gravenhage;The Hague;NL
+s judad del ehste;Ciudad del Este;PY
+s judad del este;Ciudad del Este;PY
+s kt vkar;Syktyvkar;RU
+s mo len skh;Smolensk;RU
+s fak s;Sfax;TN
+s judad okheda;Ciudad Ojeda;VE
+s judad guajana;Ciudad Guayana;VE
+s judad balivar;Ciudad Bolívar;VE
+s judad bolivar;Ciudad Bolívar;VE

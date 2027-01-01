@@ -1,0 +1,3413 @@
+#AF;Nangarhar
+Kōṯowāl;34.103;70.461;0
+#AL;Berat County
+Kozarë;40.831;19.901;56
+Konizbaltë;40.751;19.862;6
+#AL;Dibër County
+Kombësi;41.582;19.986;0
+#AL;Elbasan County
+Kodovjat;40.806;20.251;0
+#AL;Fier County
+Kolonjë;40.824;19.604;0
+#AL;Kukës County
+Kolsh;42.078;20.342;0
+Kokaj;41.878;20.505;0
+#AL;Lezhë County
+Kolç;41.787;19.676;0
+#AL;Shkodër County
+Koplik;42.214;19.436;41
+Kopliku i Siperm;42.228;19.467;13
+#AL;Tirana
+Kodër-Vorë;41.383;19.660;16
+#AL;Vlorë County
+Konispol;39.659;20.181;13
+Kotë;40.389;19.602;0
+#AM;Aragatsotn
+Kosh;40.300;44.153;31
+#AM;Kotayk
+Kotayk;40.278;44.664;18
+#AM;Syunik
+Kornidzor;39.548;46.530;11
+#AM;Tavush
+Koghb;41.182;44.976;46
+Koti;41.132;45.130;19
+#AT;Burgenland
+Kobersdorf;47.596;16.392;12
+Kohfidisch;47.175;16.357;9
+Königsdorf;47.002;16.168;8
+#AT;Carinthia
+Kötschach;46.682;13.007;15
+Köttmannsdorf;46.561;14.234;8
+#AT;Lower Austria
+Korneuburg;48.350;16.333;138
+Kottingbrunn;47.951;16.227;74
+Königstetten;48.302;16.145;25
+Königsbrunn im Weinviertel;48.348;16.409;8
+Kollmitzberg;48.178;14.865;7
+Konradsheim;47.950;14.717;6
+Königsberg;47.581;16.132;6
+#AT;Salzburg
+Köstendorf;47.950;13.200;12
+Koppl;47.808;13.156;5
+#AT;Styria
+Köflach;47.067;15.083;41
+Pichling bei Köflach;47.048;15.071;36
+Bairisch Kölldorf;46.867;15.933;10
+Kobenz;47.250;14.850;8
+Kothvogel;46.878;15.247;6
+Köppling;47.009;15.245;5
+Kohlberg;46.900;15.783;3
+Kohlschwarz;47.117;15.117;2
+#AT;Tyrol
+Kössen;47.670;12.405;46
+Kolsass;47.300;11.633;17
+Kolsassberg;47.282;11.653;9
+#AT;Upper Austria
+Königswiesen;48.405;14.838;12
+Kollerschlag;48.605;13.841;9
+Sankt Konrad;47.913;13.888;6
+Kopfing im Innkreis;48.440;13.658;6
+#AT;Vorarlberg
+Koblach;47.333;9.600;50
+#AU;New South Wales
+Kogarah;-33.968;151.136;164
+Kosciuszko National Park;-36.264;148.482;79
+Kooringal;-35.141;147.377;70
+Kotara;-32.943;151.696;38
+Koonawarra;-34.502;150.809;36
+Korora;-30.246;153.115;27
+Kootingal;-31.059;151.054;21
+Kogarah Bay;-33.980;151.121;20
+Kotara South;-32.953;151.691;11
+Koolewong;-33.465;151.316;9
+#AU;Queensland
+Koongal;-23.369;150.549;42
+Kin Kora;-23.877;151.247;25
+Kooralbyn;-28.080;152.840;17
+South Kolan;-24.932;152.168;11
+Kowanyama;-15.474;141.746;10
+Koumala;-21.617;149.250;8
+Koah;-16.886;145.552;6
+#AU;Victoria
+Korumburra;-38.432;145.824;43
+Koo-Wee-Rup;-38.199;145.491;31
+Koroit;-38.292;142.367;20
+Koondrook;-35.632;144.125;10
+Kooyong;-37.950;145.050;8
+Kooyong;-37.843;145.036;8
+#AU;Western Australia
+Koondoola;-31.841;115.867;40
+Kojonup;-33.831;117.159;12
+Koongamia;-31.907;116.042;10
+#AX;Ålands skärgård
+Kökar;59.921;20.909;4
+#AZ;Baki
+Korgöz;40.304;49.624;20
+#BA;Federation of B&H
+Kovači;44.449;18.205;64
+Gornja Koprivna;45.011;15.955;46
+Kobilja Glava;43.882;18.389;37
+Kočerin;43.390;17.486;35
+Kongora;43.366;17.352;9
+#BA;Srpska
+Kozarska Dubica;45.177;16.809;100
+Kotor Varoš;44.618;17.372;51
+Kostajnica;45.220;16.539;47
+Koran;43.810;18.570;34
+Koraće;45.067;17.935;12
+Bosanski Kobaš;45.096;17.726;9
+Kojčinovac;44.690;19.239;9
+Korenita;44.755;18.948;6
+Korovi;45.070;17.766;5
+Kopači;43.678;19.028;0
+#BD;Chittagong
+Kotrabad;23.194;90.653;22
+#BE;Flanders
+Kortemark;51.030;3.041;119
+Koekelare;51.090;2.978;83
+Kortessem;50.859;5.390;80
+Kortenaken;50.909;5.060;74
+Koningshooikt;51.096;4.610;43
+Korbeek-Lo;50.860;4.763;36
+Koolkerke;51.239;3.247;32
+Koolskamp;51.002;3.210;22
+Kortrijk-Dutsel;50.927;4.808;17
+Kozen;50.875;5.240;16
+Koninksem;50.765;5.439;13
+Kobbegem;50.908;4.253;9
+Korbeek-Dijle;50.838;4.638;8
+Kooigem;50.740;3.332;8
+Sint-Kornelis-Horebeke;50.834;3.698;5
+#BF;Centre
+Koubri;12.198;-1.407;0
+Komsilga;12.187;-1.634;0
+Komki-Ipala;12.183;-1.791;0
+#BG;Blagoevgrad
+Kolarovo;41.364;23.107;17
+#BG;Kardzhali
+Komuniga;41.800;25.233;12
+#BG;Kyustendil
+Kocherinovo;42.084;23.057;29
+#BG;Pleven
+Koynare;43.350;24.133;29
+#BG;Shumen
+Nikola-Kozlevo;43.567;27.233;10
+#BG;Sliven
+Kotel;42.883;26.450;64
+#BG;Sofia
+Kostinbrod;42.817;23.217;122
+Koprivshtitsa;42.633;24.350;29
+#BG;Stara Zagora
+Koprinka;42.633;25.333;23
+#BG;Vratsa
+Kozloduy;43.777;23.730;113
+#BN;
+Kota Batu;4.883;114.950;127
+#BQ;Bonaire
+Dorp Tera Kora;12.137;-68.260;12
+#BW;South-East
+Kopong;-24.483;25.883;138
+#BY;Brest
+Kosava;52.758;25.155;18
+#BY;Grodnenskaya
+Korelichi;53.565;26.141;55
+Korobchicy;53.612;23.748;9
+#BY;Homyel’ Voblasc’
+Korma;53.130;30.802;0
+#BY;Minsk
+Kopyl’;53.152;27.091;98
+Korolëv Stan;53.986;27.798;10
+#BY;Mogilev
+Kostyukovichi;53.355;32.051;148
+Komsyenichy;54.150;29.879;6
+#BY;Vitebsk
+Kokhanovo;54.461;29.999;43
+Konstantinovo;54.660;29.268;38
+Kopys’;54.321;30.288;9
+#CA;British Columbia
+Koksilah;48.767;-123.683;40
+#CA;Quebec
+Saint-Stanislas-de-Kostka;45.181;-74.131;19
+#CG;Lékoumou
+Komono;-3.277;13.226;92
+#CH;Aargau
+Kölliken;47.333;8.022;41
+Koblenz;47.610;8.238;17
+#CH;Bern
+Konolfingen;46.879;7.620;46
+Koppigen;47.131;7.605;20
+#CH;Zurich
+Kollbrunn;47.458;8.783;18
+Kollbrunn / Kollbrunn (Dorfkern);47.457;8.774;10
+#CI;
+Kobadukrom;7.291;-2.973;37
+#CI;Abidjan Autonomous District
+Abadjin-Kouté;5.330;-4.152;46
+Kossihouen;5.521;-4.281;34
+#CI;Bas-Sassandra District
+Konédougou;6.040;-6.666;134
+Koziayo II;5.924;-6.344;89
+Kodaya;5.995;-6.973;85
+Kosso;5.050;-5.779;69
+Koréguhé;6.189;-6.659;64
+Kokolopozo;5.137;-6.082;61
+Koréagui;5.543;-6.602;56
+Koudouyou;5.764;-6.512;46
+Koupéro;5.884;-6.846;43
+Kouakouagui;5.930;-6.802;26
+Kopéragui;5.792;-6.662;26
+Kotabliéoua;6.207;-6.517;24
+Koda-Centre;5.865;-6.513;21
+Kouaméagui;5.475;-6.473;21
+Koffiagui;5.443;-6.472;20
+Kossoyo;5.673;-6.055;15
+Koréyo;5.921;-6.590;15
+Koméayo;6.025;-6.395;14
+Kouadioagui;5.347;-6.629;10
+#CI;Comoé District
+Assié koumassi;6.770;-4.290;109
+Assaie-kouassikro;6.965;-3.903;92
+Kohourou;5.480;-3.329;91
+Kotobi;6.696;-4.129;88
+Kossonoukro;6.011;-3.389;67
+Kodjina;6.735;-3.597;65
+Kotouagnoa;5.216;-2.890;56
+Kotoka;5.543;-2.869;45
+Kouakro;5.444;-2.906;40
+Kouatchienkro;6.892;-3.612;30
+Assié-Kokore;6.775;-4.316;28
+Kokonou;7.132;-3.617;27
+Kotokosso;7.074;-3.126;24
+Kouakro;6.651;-4.438;19
+Kouadiotékro;6.561;-4.742;18
+Koubéba;6.263;-4.555;14
+Adjoumani-Kouassikro;6.652;-3.329;13
+Kongodjan;5.298;-3.435;12
+#CI;Denguélé District
+Kokoun;9.495;-7.038;35
+Koroumba;9.816;-7.106;26
+Kotoula;10.117;-7.395;17
+Kouroulingué;10.169;-7.291;17
+Kouban;10.244;-7.415;15
+Koma;10.085;-7.250;15
+Koba;9.869;-7.290;14
+Koliko;10.185;-7.443;11
+Kongolila;10.325;-7.402;11
+Korondougou;9.321;-7.628;10
+Konéla;10.296;-7.611;9
+Kogona;9.619;-7.920;8
+Sienso-Koroni;9.306;-7.103;7
+Kona;8.865;-7.416;6
+Kogwéna;9.501;-7.974;6
+Koriani;10.057;-7.742;6
+#CI;Goh-Djiboua
+Kouaméfra;6.592;-5.424;112
+Kouta;5.488;-5.232;103
+Kosséhoa;6.069;-6.295;41
+Kokolilié;5.575;-5.789;39
+Kokpa;5.671;-5.038;33
+Kouasililié;5.715;-5.560;29
+Konayo;6.123;-6.204;27
+Kobrényoa;6.041;-5.946;12
+Kokouezo;6.240;-5.946;12
+Kopidougou;5.551;-5.519;10
+#CI;Lacs District
+Kokoumbo;6.542;-5.259;105
+Kouassi-Kouassikro;7.341;-4.677;101
+Kouadioukro;7.255;-3.768;39
+Koffi Amoukro;7.468;-3.961;32
+Koidioblekro;6.934;-4.317;32
+Kofi Adoukro;7.111;-4.332;28
+Bondié Kouamanakro;7.204;-3.968;25
+Kodi;7.283;-4.001;25
+Komiékro;7.426;-4.063;24
+Koffi Ngonankro;6.999;-5.005;23
+Kouakoussekro;7.290;-4.154;22
+Konandikro;7.748;-4.021;22
+Kongoti;7.419;-4.075;21
+Kouakoudougou;7.770;-4.245;21
+Déki-Kouadiokro;7.173;-4.135;20
+Koffi Akakro;7.424;-3.823;19
+Yafi-Kouamékro;7.050;-4.296;19
+Konan n’drikro;7.231;-4.471;19
+Kouassidiotékro;7.134;-3.958;19
+Kotobo;7.731;-3.827;19
+Konossou;7.716;-4.506;18
+Kondé Yaokro;7.086;-5.231;18
+Kongotty;6.410;-4.443;18
+Koubi;7.128;-5.181;17
+Koffi-Kouassikro;7.177;-5.208;17
+Kofesso;7.921;-3.997;17
+Komoé-Noua;7.194;-3.608;16
+Komorossou;7.219;-5.365;16
+Kouadiokro;6.615;-3.819;16
+Kouamé-Lékro;7.316;-4.073;16
+Koumokro;7.014;-4.470;15
+Essan Kouakoukro;7.372;-4.701;15
+Kongonoua;6.826;-4.416;15
+Kouandi-Ndakro;7.579;-4.001;15
+Ngata Kokokro;7.140;-4.504;15
+Koutoukounou;7.146;-4.018;14
+Kouassikro;7.600;-4.350;14
+Kondrokro;6.980;-4.839;14
+Toto Kouassikro;6.578;-5.060;14
+Koffié-Kpri;7.579;-3.862;14
+Konékouamékro;7.219;-3.651;13
+Konan Kuikro;7.122;-5.330;13
+Koffidjèkro;6.710;-5.063;13
+Konguidougou;7.695;-4.256;13
+Assabli-Komenankro;7.293;-4.208;12
+Kouamé-Akaffoukro;7.118;-4.861;12
+Ahitou-Kongonou;7.319;-5.126;12
+Haali Kolie Nzikro;7.035;-4.390;12
+Koliakro;7.002;-4.385;12
+Assoumou-Kouassikro;7.586;-3.787;12
+Lengbé Kouassiblékro;7.324;-4.638;12
+Kodiakro;7.294;-4.057;12
+Kouassi-Ngatakro;7.384;-3.994;11
+Kouadio-Etienkro;6.795;-4.749;11
+Ndo Kouassikro;7.035;-4.734;11
+Konan-Kékrékro;6.967;-4.893;11
+Angan-Konankro;6.778;-4.891;11
+Kossou;6.959;-4.969;11
+Kofidougou;7.743;-4.322;11
+Koffi-Kouadiokro;7.242;-4.499;10
+Sika Kouménakro;7.318;-3.995;10
+Koklo Kouassikro;7.380;-4.931;10
+Agnéré Koffikro;6.805;-4.919;10
+Attien Kouassikro;7.099;-4.872;10
+Ayzan-Kouamikro;7.478;-3.918;10
+Kouadjo Ndrikro;7.418;-4.666;9
+Kouassikro;7.547;-3.957;9
+Ebini-Koidiokro;7.290;-4.168;9
+Léngué Kouadjokro;7.291;-4.622;9
+Kouakou Lékikro;6.826;-4.599;9
+Kokossou;7.331;-3.658;9
+Kora-Akissikro;7.491;-4.503;9
+Konan Lékikro;6.901;-4.629;9
+Abo Kouassikro;7.169;-4.704;9
+Kaungoli Kouamekro;7.386;-4.747;9
+Gblan Koffikro;7.222;-4.449;8
+Aloko Koffikro;7.275;-4.437;8
+Kouadro Gbangakro;7.445;-4.985;8
+Angan Koffikro;7.510;-4.894;8
+Koffi Yaokro;7.470;-4.455;8
+Koguinan;6.677;-4.571;8
+Kossandougou;7.714;-4.175;7
+Adi Koffikro;7.220;-4.635;7
+Anouan Kouamikro;7.232;-4.986;7
+Kouaminakro;7.785;-4.390;7
+Kodianikro;6.986;-4.408;7
+Yao Kouadiokro;6.477;-5.063;7
+Kouassi Nguessankro;7.064;-4.851;7
+Kongoué Kouadjokro;7.028;-4.843;6
+Kouami-Kofikro;7.524;-4.021;6
+Koi Kouassikro;6.976;-5.045;6
+Kodia-Essékro;7.348;-4.319;6
+Sagui-Konankro;7.425;-4.725;6
+Koffi Sébrégbékro;7.490;-3.703;6
+Koubikro;6.932;-4.638;6
+Dadié Kouassikro;6.713;-4.613;6
+Kouassikrokouri;7.564;-3.919;6
+Kouamé-Boussikro;7.484;-4.015;6
+Kondo-Koffikro;6.990;-4.447;6
+Koffi Ahoussoukro;6.732;-4.628;5
+Konan-Tchimoukro;7.020;-4.745;5
+Kouamé-Bonou;6.676;-5.122;5
+Kouadio-Amanikro;7.687;-4.353;5
+Komién Kouassikro;6.727;-4.848;5
+Kouakou Ebinikro;7.004;-4.748;5
+Kouami Konlankro;7.471;-4.790;5
+Langui Kouadiokro;7.141;-4.875;5
+#CI;Lagunes District
+Kong;6.114;-3.648;81
+Kodioussou;5.771;-3.756;80
+Koyékro;6.153;-4.746;71
+Kodiébouman;6.221;-4.541;69
+Kossandji;5.825;-3.616;54
+Koutoukro;5.617;-3.583;46
+Kotimpo;6.178;-4.244;38
+Kotiéssou;6.178;-5.061;29
+Kokou;5.120;-5.258;21
+Kodimasso;5.892;-4.695;18
+Kouamékro;6.192;-4.439;15
+Kouadjokro;6.004;-4.519;13
+Kodjan;6.434;-3.870;13
+Kouadio-Kouassikro;5.704;-3.423;9
+Koko;5.255;-4.395;8
+Kongofon;5.481;-3.851;8
+Kodogodji;5.424;-4.599;8
+#CI;Montagnes
+Koulaéoué;7.044;-7.886;87
+Koulouan;6.953;-7.699;78
+Kouan Houlé;7.393;-8.261;64
+Koulalé;7.958;-8.069;47
+Koulikoro;7.808;-7.157;43
+Kordrou;7.314;-7.338;30
+Koua;7.506;-7.270;24
+Koadguézon;6.482;-8.199;22
+Kokialo;8.013;-7.414;22
+Koulaéré;7.383;-7.206;19
+Koutiourou;7.433;-7.350;18
+Kouayaguiépleu;6.946;-8.298;17
+Kouitongouiné II;7.358;-7.644;16
+Kouépleu;7.203;-7.937;14
+Konyiba;7.348;-8.232;13
+Kouyatouo;7.055;-8.093;12
+Koulinlé;7.150;-7.521;12
+Kouisra;7.142;-7.454;12
+Kouléa;7.410;-7.399;11
+Kouyabli;6.540;-8.414;9
+Konédougou;6.800;-7.093;8
+#CI;Sassandra-Marahoue
+Kouétinfla;6.612;-6.060;109
+Koudougou;6.935;-5.666;69
+Koumoudji;6.644;-5.637;58
+Koukoguhé;6.911;-6.566;52
+Kouénoufla Don;7.355;-6.752;52
+Kouléyo;7.167;-6.672;37
+Koréa;6.825;-6.648;30
+Kouafla;7.607;-5.876;27
+Korébouo;6.476;-6.308;24
+Kouakou;6.998;-5.512;24
+Koupéla;7.061;-5.761;21
+Konéfla;6.817;-5.777;20
+Allangba-Konankro;6.948;-5.765;16
+Kouaïsséizra;7.559;-5.912;16
+Kongo;6.987;-5.695;14
+Kouablazra;7.280;-6.247;13
+Kouénoufla;7.455;-6.340;13
+Kouroudoufla;6.603;-6.045;12
+Korékipréa;6.564;-6.554;12
+Kouinfla;7.541;-5.967;12
+Kouréfla;7.522;-5.979;11
+Kouassi-Périta;6.936;-5.644;10
+Kouanzra;7.217;-6.177;8
+Korédidia;6.515;-6.599;7
+Nda Kofi Yabouékro;7.014;-5.567;7
+Kouyafla;7.486;-6.213;6
+Koubi;7.034;-5.636;5
+#CI;Savanes District
+Kouto;9.890;-6.409;142
+Korokaha;9.901;-5.628;108
+Komborodougou;9.326;-5.429;56
+Kassiongo-Koura;10.020;-5.572;40
+Kogotyèri;9.620;-5.622;39
+Kofiplé;10.003;-5.582;35
+Kolon;9.044;-4.215;34
+Koni;9.588;-5.687;34
+Kokaha;9.638;-5.736;33
+Konbolokoura;9.331;-5.886;33
+Kongolo;9.118;-4.490;24
+Kourou;8.833;-4.333;23
+Kouroundiala;9.098;-4.759;23
+Koumbala;9.521;-5.175;22
+Koro;9.895;-6.598;19
+Koussorokaha;9.637;-5.123;18
+Koulotyokaha;9.608;-5.419;18
+Koulopankaha;8.820;-5.741;16
+Koundé;10.019;-6.163;15
+Kokwo;9.121;-5.579;15
+Koulousson;10.694;-6.368;14
+Kouwovogo;9.629;-5.551;13
+Kofré;10.032;-6.247;13
+Komou;8.875;-4.120;13
+Koulokakaha;9.466;-5.574;12
+Kolokaha;9.048;-6.094;12
+Kolonza;10.649;-6.407;11
+Kopiémévogo;9.683;-5.543;11
+Kouloukorosso;9.474;-4.974;11
+Kounouman;9.419;-6.362;10
+Kogbala;9.103;-5.511;9
+Koronani;10.393;-5.632;9
+Korkana;9.588;-5.011;9
+Kotou;10.412;-6.354;9
+Kolia;10.095;-6.130;9
+Kognonkaha;8.973;-6.120;8
+Korogola;9.206;-4.820;6
+Kolo;9.302;-5.545;6
+Koumingékaha;9.440;-5.513;6
+Kolokpo;9.751;-5.988;6
+#CI;Vallée du Bandama District
+Kogbéra;8.014;-4.589;39
+Konsou;7.645;-5.612;28
+Kongonoussou;7.670;-5.597;27
+Bendé Kouassikro;7.667;-5.145;27
+Kongo;7.323;-5.541;26
+Kongonekro;7.622;-5.036;25
+Kokoumba;7.968;-4.423;25
+Kombara Mangorasso;7.998;-4.563;24
+Kolokaha;8.972;-5.193;24
+Koundoudougou;8.395;-4.664;23
+Kondorobo;7.833;-5.746;22
+Koffissiokaha;8.137;-4.901;22
+Kongola;7.773;-5.464;22
+Kouassiblékro;7.673;-4.946;20
+Yomian Kouadiokro;7.833;-5.165;19
+Kongodian;7.856;-5.553;18
+Kouroukono-Dioulasso;8.054;-4.446;18
+Kombara Bambarassou;7.996;-4.559;17
+Konankro-Mizron;7.834;-5.079;17
+Kongobanadougou;8.424;-4.483;16
+Kouarabo;7.805;-5.698;16
+Koulokaha;8.904;-5.035;16
+Konzo;7.462;-5.063;16
+Kongossou;7.645;-5.562;16
+Koudébo Dan;7.740;-5.527;15
+Kokoflé;7.803;-5.717;15
+Kouroukouna;9.289;-5.199;14
+Kouohara;8.455;-4.669;14
+Kouadjannikro;7.630;-4.750;14
+Kouassi Kouamékro;7.919;-5.709;14
+Kouadio-Sakassou;7.482;-5.576;13
+Kolongonoua;7.675;-5.162;13
+Kongossou;7.890;-5.506;13
+Konbalasso;8.062;-4.207;13
+Kongossou-Koidiokro;8.017;-5.487;13
+Kouakro-Mizron;7.834;-5.079;13
+Foto-Kouamékro;7.568;-5.131;12
+Kolikro Aouniénou;7.814;-5.445;12
+Kofikro;7.461;-5.104;12
+Kotolo;8.326;-4.412;11
+Konanmoukro;7.504;-5.410;11
+Kondoubo;7.751;-5.152;10
+Kouakro;7.797;-4.832;10
+Koukouritié;7.816;-5.318;10
+Kondéhinou;7.674;-5.245;10
+Kofila;8.377;-4.595;9
+Kongoti;7.989;-5.408;9
+Kokorénou;7.553;-5.173;9
+Badio Kouamikro;7.684;-4.848;9
+Kongodian;8.300;-4.500;9
+Konanblékro;7.874;-5.156;9
+Kouabo;7.506;-4.943;8
+Kotokoun;8.168;-4.416;8
+Kouadi Prikro;7.440;-5.120;8
+Konankro;7.388;-5.338;8
+Kolo;8.679;-4.772;8
+Kouakou Kouadjokro;7.556;-4.686;8
+Kouadiokro;7.753;-5.402;8
+Koulomia;8.044;-4.186;8
+Soh Kouamikro;7.665;-4.761;7
+Koumabo;7.605;-5.408;7
+Agoua-Kongokro;7.577;-4.901;7
+Mlan Kouassikro;7.516;-4.969;7
+Kouassi Golikro;7.760;-5.194;7
+Kouassi Kokro;7.381;-5.384;7
+Korlokaha;9.107;-5.252;7
+Kéklé Kouakoukro;7.662;-4.907;7
+Agba-Kouassikro;7.940;-5.478;7
+Souafouè-Kouékro;7.586;-5.385;7
+Kohara;8.148;-5.022;7
+Kouakou Krémékro;7.989;-5.292;7
+Kofi Kofikro;7.646;-4.853;7
+N'Gbédjo-Kongodja;7.536;-5.353;7
+Kouadio-Tanoukro;7.527;-5.075;7
+Kouassiblédiékro;7.452;-5.098;7
+Kouadiokro;7.945;-5.435;7
+Kouadjo Miankro;7.756;-5.012;7
+Kouakou Oussoukro;7.516;-5.095;7
+Kondoukro;7.461;-5.067;7
+Yapo Kouakoukro;7.733;-4.896;6
+Kouamé Yaokro;7.694;-5.217;6
+Koumabo;7.523;-5.061;6
+Kongokro;7.951;-5.403;6
+Boka Kouamikro;7.706;-4.720;6
+Kokotikro;7.959;-5.415;6
+Kouakoublékro;7.689;-5.308;6
+Kouébo-Kan;7.481;-5.575;5
+Koblékro;7.703;-4.924;5
+Ngata Kongouakro;7.960;-5.291;5
+Dila-Kouakoukro;7.877;-5.367;5
+#CI;Woroba
+Kounahiri;7.791;-5.835;71
+Koro;8.555;-7.463;62
+Kongaso;7.815;-6.077;61
+Korokopla;7.882;-5.966;45
+Kouego;8.043;-6.742;39
+Kologo;8.976;-6.887;34
+Kobadala;8.251;-5.912;31
+Kouata;7.893;-5.828;24
+Kodoum;8.405;-6.131;22
+Kominapla;7.812;-5.944;19
+Korosodougou;8.346;-5.896;16
+Koromabla;8.171;-5.802;16
+Kohimon;8.338;-6.886;16
+Kougbèré;8.415;-5.815;16
+Koffina;8.847;-7.877;15
+Korotou;8.067;-6.154;14
+Kodiodougou;8.761;-6.325;13
+Konima;8.334;-7.293;13
+Kokouna;8.211;-5.775;13
+Konan;8.347;-7.993;12
+Kogolo;8.048;-6.169;12
+Yoman Kouahipla;7.922;-5.780;12
+Komatou;8.539;-6.611;11
+Kountiguisso;8.517;-7.373;10
+Koumbara;8.730;-7.034;10
+Korotou;9.033;-6.573;9
+Konogo;8.533;-6.936;8
+Kouroukoro;7.949;-6.423;8
+Kosagi;8.215;-8.099;7
+Koningbélo;8.991;-7.882;7
+Kongwékoro;8.312;-7.869;6
+Kolon;8.268;-7.217;5
+#CI;Yamoussoukro
+Kossou;7.001;-5.481;50
+Konankofikro;6.971;-5.245;22
+Koriakro;7.029;-5.217;19
+#CI;Zanzan District
+Kouassi-Datékro;7.817;-3.526;80
+Koun-Fao;7.488;-3.252;71
+Kolia;7.499;-3.221;30
+Koboro;9.735;-3.797;29
+Kohodio;8.522;-2.607;29
+Kouakouamékrou;7.261;-3.054;28
+Kouassianiaguéné;7.389;-3.037;23
+Korobo;7.710;-3.102;22
+Koto-Ganda;7.587;-3.234;21
+Kouassi-Nawa;8.118;-2.911;21
+Kouakoukrakro;7.474;-3.251;21
+Kouakou-Kankrou;7.969;-3.628;20
+Kotokou-Ayéra;7.298;-3.168;19
+Kondorobango;8.104;-3.878;19
+Kouassissérénou;7.653;-2.907;16
+Koboko;7.969;-2.944;16
+Kouassidougou;8.026;-3.457;16
+Kouafo-Akidom;8.205;-2.849;15
+Koumouékro;7.851;-3.694;15
+Kotouba;8.689;-3.194;14
+Komabo;7.839;-3.419;13
+Kouadiokrou;7.095;-3.035;13
+Kofikokourokouro;7.228;-3.170;13
+Kouadiokoto;7.962;-3.469;13
+Kouassi-Badoukro;7.409;-3.206;11
+Kouadio-Kissikro;7.441;-3.022;10
+Kouatoutou;7.714;-3.070;10
+Koïtan;9.600;-3.767;10
+Kouadiodongokro;7.400;-3.033;10
+Kohui;8.408;-3.153;10
+Kouakro-Bovouanso;7.843;-3.455;9
+Kouassikouma;8.049;-3.099;8
+Kouadiokro;7.682;-3.495;8
+Kodo;9.692;-3.288;8
+Kodiéna;7.083;-3.052;8
+Kouamébonikro;7.711;-3.366;7
+Kopingué;8.947;-3.182;7
+Kouéro;9.785;-3.458;7
+Kobenagalé;8.040;-3.870;7
+Kourbini;9.263;-2.861;6
+Kouamé-Dari;7.671;-2.928;6
+Kokoyakro;7.687;-3.495;6
+Kouassibilédougou;7.736;-3.727;6
+Koflandé;9.089;-3.155;6
+Kouffouo;8.025;-2.952;5
+Korokobango;7.666;-3.134;5
+Kouloumitan;9.619;-4.208;5
+Kouakoutankrou;7.494;-3.000;5
+Konzié;9.469;-3.398;5
+#CM;Adamaoua
+Kontcha;7.967;12.233;80
+#CM;Far North
+Koza;10.868;13.882;37
+#CN;Gansu
+Koutouba;32.940;104.942;68
+Kocê;34.636;102.221;37
+#CN;Guangdong
+Kongjiang;25.282;114.617;0
+#CN;Guizhou
+Koujiang;26.043;108.862;75
+#CN;Hebei
+Koutou;38.604;114.384;0
+Kongjiazhuang;40.752;114.726;0
+#CN;Hubei
+Konglong;29.887;115.903;0
+Kongwan;31.571;112.266;0
+Kongjiafang;30.839;115.629;0
+#CN;Hunan
+Kongkeshu;29.440;110.344;0
+#CN;Jiangsu
+Kou’an;32.308;119.876;0
+#CN;Jiangxi
+Kongtian;24.924;115.305;0
+#CN;Jilin
+Kouqian;43.665;126.499;0
+#CN;Shaanxi
+Kouzhen;34.709;108.698;0
+Koujiahe;34.719;107.064;0
+#CN;Tibet
+Kormang;31.698;92.426;0
+Konggar;29.294;90.987;0
+#CN;Xinjiang
+Kokdala;43.783;90.941;84
+Koktokay;47.217;89.817;51
+Kostik;47.787;87.331;43
+Kokagax;47.017;87.688;0
+#CW;
+Tera Kora;12.224;-69.029;44
+#CY;Larnaka
+Kolossi;34.669;32.934;65
+Kórnos;34.922;33.396;19
+Kofínou;34.824;33.391;14
+#CY;Nicosia
+Kokkinotrimithiá;35.153;33.200;48
+Korákou;35.041;32.887;5
+#CY;Pafos
+Konia;34.785;32.459;22
+Kouklia;34.710;32.573;9
+Koloni;34.749;32.466;3
+#CZ;Carlsbad Region
+Kolová;50.187;12.903;9
+Nový Kostel;50.217;12.445;5
+#CZ;Central Bohemia
+Kostelec nad Labem;50.227;14.586;45
+Kostelec nad Černými lesy;49.994;14.859;42
+Kosmonosy;50.438;14.930;38
+Komárov;49.806;13.856;24
+Kostomlaty nad Labem;50.187;14.956;19
+Kouřim;50.003;14.977;18
+Starý Kolín;50.010;15.294;16
+Kosova Hora;49.654;14.472;14
+Kojetice;50.238;14.508;10
+Kounice;50.108;14.856;9
+Konopiště;49.783;14.660;9
+Kosoř;49.987;14.327;9
+Kolešovice;50.140;13.610;8
+Kostelní Lhota;50.129;15.024;7
+Kovanice;50.169;15.071;7
+Konárovice;50.041;15.284;7
+Kořenice;49.977;15.141;6
+Koleč;50.199;14.223;6
+Kozojedy;49.997;14.814;5
+Kostelní Hlavno;50.257;14.699;5
+#CZ;Hradec Králové Region
+Červený Kostelec;50.476;16.093;84
+Kostelec nad Orlicí;50.123;16.213;62
+Kopidlno;50.331;15.270;22
+Kocbeře;50.454;15.859;5
+#CZ;Liberec Region
+Košťálov;50.572;15.404;17
+Koberovy;50.625;15.228;10
+Kořenov;50.759;15.365;9
+Bílý Kostel nad Nisou;50.823;14.924;8
+#CZ;Moravian-Silesian Region
+Kobeřice;49.985;18.052;32
+Kozlovice;49.590;18.257;32
+Kozmice;49.913;18.156;18
+Komorní Lhotka;49.658;18.528;11
+Moravskoslezský Kočov;49.960;17.441;6
+#CZ;Olomouc Region
+Kojetín;49.352;17.302;64
+Kostelec na Hané;49.514;17.058;29
+Konice;49.590;16.889;26
+Čechy pod Kosířem;49.551;17.038;11
+Kokory;49.495;17.375;11
+Kožušany-Tážaly;49.536;17.254;9
+Brodek u Konice;49.549;16.833;8
+Kolšov;49.903;16.947;7
+#CZ;Pardubice Region
+Korouhev;49.671;16.246;7
+Koclířov;49.766;16.540;7
+Kočí;49.947;15.856;6
+#CZ;Plzeň Region
+Kolinec;49.299;13.439;14
+Kožlany;49.994;13.541;14
+Kout na Šumavě;49.403;13.002;11
+Koloveč;49.487;13.109;10
+Kozolupy;49.764;13.252;10
+Konstantinovy Lázně;49.881;12.978;9
+Kozojedy;49.931;13.542;6
+Kostelec;49.674;13.026;5
+#CZ;Prague
+Koloděje;50.063;14.643;16
+#CZ;South Bohemian Region
+Kovářov;49.518;14.278;15
+Košice;49.325;14.751;7
+Zlatá Koruna;48.855;14.370;7
+#CZ;South Moravian
+Kohoutovice;49.194;16.541;116
+Komín;49.220;16.552;72
+Dolní Kounice;49.070;16.465;24
+Kobylí;48.933;16.892;20
+Kostice;48.747;16.979;19
+Kotvrdovice;49.355;16.784;9
+Kobylnice;49.138;16.732;8
+Kostelec;49.027;17.153;8
+Komořany;49.216;16.907;8
+Kobeřice u Brna;49.087;16.883;7
+Kovalovice;49.205;16.819;7
+Kozojídky;48.919;17.400;6
+#CZ;Vysocina
+Kostelec;49.361;15.491;8
+Košetice;49.558;15.116;8
+Kožlí;49.670;15.253;7
+#CZ;Zlín
+Koryčany;49.106;17.164;27
+Kostelec u Holešova;49.375;17.512;10
+Korytná;48.941;17.665;10
+Kostelany nad Moravou;49.045;17.407;9
+Komňa;48.994;17.801;6
+#CZ;Ústí nad Labem Region
+Košťany;50.655;13.756;27
+Kovářská;50.438;13.054;13
+Kostomlaty pod Milešovkou;50.560;13.873;9
+Koštice;50.403;13.942;6
+#DE;Baden-Wurttemberg
+Korb;48.843;9.363;105
+Königsbach-Stein;48.966;8.606;99
+Köngen;48.683;9.367;95
+Neuenstadt am Kocher;49.235;9.332;93
+Kochendorf;49.223;9.220;88
+Königsbronn;48.743;10.112;74
+Königsfeld im Schwarzwald;48.138;8.420;62
+Königsbau;47.680;9.185;62
+Königheim;49.620;9.596;33
+Kork;48.568;7.870;25
+Kohlberg;48.558;9.336;23
+Kolbingen;48.052;8.890;13
+Königseggwald;47.933;9.417;6
+Königsheim;48.100;8.867;5
+#DE;Bavaria
+Kolbermoor;47.850;12.067;179
+Kötzting;49.176;12.855;75
+Bad Königshofen im Grabfeld;50.301;10.469;71
+Wernberg-Köblitz;49.539;12.161;58
+Kolitzheim;49.917;10.233;56
+Schönau am Königssee;47.601;12.987;53
+Kochel;47.659;11.368;42
+Konradsreuth;50.267;11.850;35
+Rieden an der Kötz;48.385;10.257;32
+Kollnburg;49.047;12.861;29
+Königsdorf;47.815;11.481;29
+Köditz;50.333;11.850;27
+Bad Kohlgrub;47.667;11.050;24
+Köfering;48.933;12.200;23
+Konradsreuth;49.742;12.296;19
+Kößlarn;48.371;13.121;19
+Konzell;49.072;12.711;18
+Königstein;49.609;11.631;18
+Ködnitz;50.100;11.533;17
+Kottgeisering;48.117;11.133;15
+Königsfeld;49.946;11.165;14
+Kohlberg;49.591;12.019;13
+#DE;Brandenburg
+Kolkwitz;51.750;14.250;102
+Groß Köris;52.166;13.659;22
+Kotzen;52.640;12.517;6
+Komptendorf;51.685;14.473;5
+#DE;Hesse
+Königstädten;49.963;8.450;102
+Bad König;49.743;9.008;97
+Körle;51.173;9.512;30
+#DE;Lower Saxony
+Köhlen;53.541;8.875;9
+Koldingen;52.273;9.796;6
+Königsmoor;53.226;9.680;6
+#DE;Mecklenburg-Vorpommern
+Koserow;54.052;14.002;18
+Körchow;53.444;11.062;9
+Neu Kosenow;53.793;13.752;7
+Kogel;53.498;10.950;6
+Korswandt;53.920;14.161;5
+#DE;North Rhine-Westphalia
+Königsdorf;50.939;6.773;119
+Kornharpen;51.490;7.265;79
+Neue Kolonie Westhausen;51.550;7.367;67
+#DE;Rheinland-Pfalz
+Kobern-Gondorf;50.302;7.456;33
+Kottenheim;50.350;7.250;28
+Kordel;49.833;6.633;22
+Kottweiler-Schwanden;49.483;7.533;14
+Köngernheim;49.846;8.247;14
+Kölbingen;50.550;7.933;11
+Körperich;49.924;6.260;11
+Konken;49.509;7.354;8
+Korlingen;49.727;6.725;8
+Kördorf;50.287;7.921;6
+Königsfeld;50.498;7.177;6
+Kollig;50.267;7.283;5
+Kollweiler;49.517;7.583;4
+Körborn;49.567;7.367;4
+Köwerich;49.833;6.883;3
+Kommen;49.883;7.133;3
+Ober Kostenz;49.950;7.350;3
+Nieder Kostenz;49.950;7.367;2
+Kopp;50.183;6.583;2
+Kottenborn;50.350;6.900;2
+Kolverath;50.267;6.967;1
+Kötterichen;50.240;6.984;1
+Koxhausen;49.983;6.233;1
+Korweiler;50.100;7.417;1
+Königsau;49.850;7.483;1
+#DE;Saxony
+Königsbrück;51.265;13.905;48
+Königswartha;51.310;14.328;38
+Königstein;50.916;14.072;30
+Kodersdorf;51.243;14.893;27
+Kossa;51.617;12.682;25
+Königswalde;50.550;13.050;25
+Königsfeld;51.067;12.750;18
+Königshain;51.183;14.867;13
+#DE;Saxony-Anhalt
+Bad Kösen;51.134;11.722;55
+Könnern;51.671;11.771;53
+Kötzschau;51.312;12.130;21
+Kötschlitz;51.355;12.171;9
+Königerode;51.602;11.202;8
+Königsborn;52.138;11.754;6
+Königshütte;51.743;10.765;6
+Königsmark;52.800;11.842;5
+Körbelitz;52.181;11.783;5
+#DE;Schleswig-Holstein
+Kölln-Reisiek;53.757;9.698;25
+Kollmar;53.729;9.479;18
+Kosel;54.506;9.757;13
+Koldenbüttel;54.383;9.067;9
+Köhn;54.344;10.456;9
+Koberg;53.634;10.524;7
+Kollow;53.464;10.461;7
+Köthel;53.610;10.508;3
+Kotzenbüll;54.333;8.905;3
+Friedrich-Wilhelm-Lübke-Koog;54.867;8.633;2
+Tümlauer Koog;54.350;8.683;1
+Kolkerheide;54.617;9.133;1
+Elisabeth-Sophien-Koog;54.517;8.883;0
+Kollmoor;53.920;9.594;0
+Königshügel;54.335;9.472;0
+#DE;State of Berlin
+Köpenick;52.446;13.575;671
+Berlin Köpenick;52.443;13.582;596
+Konradshöhe;52.585;13.228;60
+#DE;Thuringia
+Königsee;50.661;11.097;70
+Kölleda;51.187;11.245;58
+Bad Köstritz;50.930;12.010;39
+Körner;51.231;10.589;19
+Könitz;50.650;11.488;17
+Korbußen;50.890;12.172;5
+Kospoda;50.719;11.740;4
+Ködderitzsch;51.083;11.500;1
+#DJ;Dikhil
+Koûta Boûyya;11.016;41.962;12
+#DK;Capital Region
+Kongens Lyngby;55.770;12.504;106
+Kokkedal;55.912;12.500;0
+#DK;Central Jutland
+Kolt;56.108;10.070;51
+#DK;Zealand
+Korsør;55.330;11.139;143
+#EE;Harjumaa
+Kose;59.460;24.878;22
+Kose-Uuemõisa;59.200;25.105;10
+Kostivere;59.427;25.097;8
+Kose;59.179;25.173;0
+#EE;Ida-Virumaa
+Kohtla-Nõmme;59.352;27.175;11
+#EE;Järvamaa
+Koeru;58.963;26.031;12
+#EE;Raplamaa
+Kohila;59.168;24.758;34
+#EE;Tartu
+Kõrveküla;58.424;26.782;6
+Koosa;58.520;27.074;5
+#EE;Võrumaa
+Kose;57.813;27.037;5
+#ES;Basque Country
+Kortezubi;43.333;-2.650;0
+#ET;Amhara
+Kara K’orē;10.422;39.935;75
+#ET;South Ethiopia Regional State
+Konso;5.250;37.483;46
+#FI;Central Finland
+Korpilahti;62.017;25.550;50
+Konnevesi;62.617;26.317;24
+#FI;Kymenlaakso
+Koria;60.846;26.608;39
+#FI;Lapland
+Kolari;67.330;23.778;40
+#FI;North Ostrobothnia
+Korvensuora;65.039;25.577;36
+Koskela;65.045;25.445;34
+Kontinkangas;65.007;25.522;9
+#FI;Ostrobothnia
+Korsnäs;62.783;21.200;20
+#FI;Pirkanmaa
+Hervanta koillinen;61.456;23.861;46
+Koivistonkylä;61.471;23.791;35
+Korkinmäki;61.472;23.827;11
+#FI;Satakunta
+Kokemäki;61.256;22.356;67
+Köyliö;61.119;22.310;29
+Kodisjoki;61.029;21.700;5
+#FI;South Karelia
+Kourula;61.046;28.131;20
+Korvenkylä;61.181;28.700;15
+#FI;South Ostrobothnia
+Kortesjärvi;63.300;23.167;24
+#FI;Southwest Finland
+Koski Tl;60.650;23.150;22
+Koivula;60.424;22.312;18
+Kohmo;60.461;22.341;12
+Korpo;60.164;21.562;9
+#FI;Uusimaa
+Kontula;60.238;25.084;141
+Kotkavuori;60.163;24.884;77
+Korso;60.350;25.076;74
+Konala;60.237;24.845;64
+Koivukylä;60.322;25.059;57
+Koivuhaka;60.298;25.004;36
+Koskela;60.218;24.967;34
+Konepaja;60.194;24.945;25
+Koukkuniemi;60.153;24.765;10
+#FM;Pohnpei State
+Kolonia;6.964;158.206;61
+Kolonia Town;6.964;158.206;57
+#FO;Streymoy
+Kollafjørður;62.112;-6.911;8
+#FR;Grand Est
+Kœnigsmacker;49.394;6.277;20
+Kogenheim;48.337;7.543;9
+Kolbsheim;48.561;7.590;8
+Saint-Jean-Kourtzerode;48.757;7.193;7
+Kœtzingue;47.650;7.383;5
+#GE;Abkhazia
+K’olkhida;43.258;40.288;31
+#GE;Kvemo Kartli
+Kojori;41.659;44.700;12
+#GH;Bono East
+Kokoago;7.720;-2.056;50
+#GM;Central River
+Tuba Koto;13.633;-14.900;7
+#GM;Lower River
+Mansa Konko;13.443;-15.536;20
+#GM;North Bank
+Konti Kunda Niji;13.567;-15.783;8
+#GM;Upper River
+Koina;13.483;-13.867;75
+#GM;Western
+Kololi;13.450;-16.717;87
+#GN;Kankan Region
+Niandan Koro;11.083;-9.250;0
+Koumandjanbougou;11.447;-8.975;0
+#GN;Labé Region
+Koubia;11.586;-11.895;99
+#GR;Attica
+Kouvarás;37.827;23.967;19
+Kolonaki;37.979;23.741;8
+Ágios Konstantínos;37.726;24.013;7
+Néos Kouvarás;37.824;23.955;6
+#GR;Central Greece
+Áyios Konstandínos;38.756;22.858;30
+Kókkinon;38.475;23.239;7
+Kompotádes;38.868;22.348;5
+#GR;Central Macedonia
+Elefthério - Kordelió;40.664;22.897;271
+Koufália;40.778;22.572;78
+Korinós;40.317;22.588;45
+Kolindrós;40.479;22.483;29
+Kopanós;40.634;22.129;22
+Kolchikón;40.757;23.134;18
+Koryfí;40.603;22.507;16
+Kontariótissa;40.228;22.461;15
+Kormísta;40.980;24.056;14
+Koímisi;41.213;23.300;14
+Kouloúra;40.547;22.318;12
+Konstantía;40.999;22.174;5
+#GR;Crete
+Kolympári;35.541;23.780;41
+Kokkíni Cháni;35.328;25.258;18
+Koutsourás;35.033;25.947;8
+Koutsounári;35.015;25.829;6
+#GR;East Macedonia and Thrace
+Kokkinóchoma;40.927;24.308;15
+Kómara;41.594;26.229;9
+Koufóvouno;41.355;26.437;9
+#GR;Epirus
+Kónitsa;40.049;20.757;29
+Kompóti;39.103;21.084;22
+Kostakioí;39.137;20.958;21
+Koutselió;39.588;20.912;11
+Komméno;39.047;21.032;7
+Kosmirá;39.592;20.805;6
+#GR;Ionian Islands
+Kontokáli;39.644;19.852;17
+Káto Korakiána;39.690;19.828;10
+Áno Korakiána;39.706;19.792;9
+Kompítsion;39.605;19.867;7
+Kokkínion;39.609;19.815;6
+#GR;North Aegean
+Kokkári;37.779;26.892;9
+Kontakaíika;37.802;26.745;5
+#GR;Peloponnese
+Koróni;36.795;21.958;36
+Koutsopódi;37.684;22.714;33
+Arkhaía Kórinthos;37.910;22.884;19
+Koilás;37.412;23.126;12
+Kokkónion;37.971;22.780;11
+Kontovázaina;37.797;21.900;10
+Kopanáki;37.289;21.819;9
+Korakovoúni;37.350;22.747;7
+#GR;South Aegean
+Koskinoù;36.388;28.215;49
+Órmos Korthíou;37.774;24.950;9
+#GR;Thessaly
+Koiláda;39.574;22.304;33
+Kokkinopilós;40.096;22.253;5
+#GR;West Greece
+Áyios Konstandínos;38.633;21.399;65
+Kolíri;37.685;21.474;8
+Kourtési;37.978;21.320;6
+Koúmani;37.791;21.754;5
+#GR;West Macedonia
+Koíla;40.331;21.791;14
+Áno Kómi;40.227;21.828;13
+Korisós;40.505;21.377;10
+Néo Kostarázi;40.435;21.332;8
+Kolokynthoú;40.505;21.211;7
+Komniná;40.591;21.777;5
+#HK;
+Kowloon;22.317;114.183;22323
+Hong Kong Island;22.263;114.184;11955
+#HK;Eastern District
+Kornhill;22.282;114.216;131
+Kornhill Garden;22.285;114.216;56
+#HK;Kowloon City
+Kowloon City Centre;22.330;114.189;1943
+Kowloon West End;22.328;114.185;747
+#HK;Kwun Tong District
+Kowloon Bay;22.327;114.208;132
+#HR;Bjelovar-Bilogora
+Končanica;45.636;17.166;7
+#HR;Brod-Posavina
+Korenica;45.225;18.166;16
+Velika Kopanica;45.156;18.393;14
+Slavonski Kobaš;45.106;17.746;10
+Kovačevac;45.266;17.352;6
+#HR;County of Osijek-Baranja
+Koška;45.545;18.286;12
+Koritna;45.384;18.566;8
+Kozarac;45.719;18.676;6
+#HR;Dubrovnik-Neretva
+Korčula;42.960;17.135;27
+Komin;43.041;17.537;9
+#HR;Koprivnica-Križevci
+Koprivnički Bregi;46.139;16.906;11
+Koprivnički Ivanec;46.203;16.817;10
+#HR;Krapina-Zagorje
+Konjšćina;46.052;16.173;9
+#HR;Lika-Senj
+Korenica;44.744;15.710;16
+#HR;Međimurje
+Kotoriba;46.355;16.818;29
+#HR;Primorje-Gorski Kotar
+Kostrena;45.301;14.506;44
+Kosi;45.395;14.375;10
+#HR;Sisak-Moslavina
+Hrvatska Kostajnica;45.232;16.539;14
+#HR;Split-Dalmatia
+Košute;43.631;16.695;17
+Komiža;43.043;16.093;13
+Kostanje;43.441;16.833;6
+#HR;Virovitica-Podravina
+Korija;45.853;17.330;6
+#HR;Vukovar-Srijem
+Komletinci;45.150;18.949;13
+#HR;Zadar
+Kožino;44.171;15.196;8
+Kolan;44.494;14.961;3
+#HR;Zagreb County
+Kozinščak;45.812;16.258;13
+Kopčevec;45.804;16.213;11
+Velika Kosnica;45.761;16.081;7
+Kobilić;45.732;16.101;5
+#HR;Šibenik-Knin
+Kovačić;44.048;16.224;6
+#HT;Sud
+Koto;18.206;-74.040;21
+#HT;Sud-Est
+Kotdefè;18.189;-73.003;24
+#HU;Baranya
+Kozármisleny;46.030;18.292;41
+#HU;Bekes County
+Kondoros;46.767;20.800;58
+Körösladány;46.967;21.083;50
+Köröstarcsa;46.883;21.033;28
+#HU;Budapest
+Kőbánya;47.484;19.139;784
+Középső-Ferencváros;47.473;19.080;340
+Kossuth Ferenc-telep;47.406;19.176;45
+Kossuthfalva;47.439;19.123;38
+Kőbánya-Kertváros;47.483;19.202;19
+#HU;Bács-Kiskun
+Kömpöc;46.464;19.867;8
+#HU;Győr-Moson-Sopron
+Kóny;47.631;17.357;26
+#HU;Hajdú-Bihar
+Komádi;47.000;21.500;61
+Konyár;47.317;21.667;23
+#HU;Heves County
+Kompolt;47.742;20.242;18
+#HU;Komárom-Esztergom
+Környe;47.547;18.321;44
+Kocs;47.608;18.215;27
+#HU;Pest County
+Kóka;47.486;19.579;45
+Kosd;47.808;19.178;25
+Kocsér;47.002;19.921;18
+Kőröstetétlen;47.097;20.018;7
+Kóspallag;47.877;18.933;7
+#HU;Szabolcs-Szatmár-Bereg
+Kótaj;48.050;21.717;46
+Kocsord;47.939;22.383;31
+#HU;Vas County
+Körmend;47.011;16.606;124
+Kőszeg;47.389;16.541;115
+#ID;Aceh
+Kota Trieng;3.598;96.962;0
+Kota Binjai;5.047;97.609;0
+Kotabahagia;3.819;96.766;0
+#ID;Bangka–Belitung Islands
+Koba;-2.493;106.408;0
+#ID;Banten
+Kotadukuh;-6.597;105.904;0
+Perumahan Kopi;-6.677;105.961;0
+Kopibera;-6.155;105.873;0
+Kopibaru;-6.162;105.873;0
+Koncang;-6.403;106.013;0
+Kopi;-6.440;106.058;0
+#ID;Central Java
+Koro;-6.867;111.216;0
+Koroyo;-6.689;111.067;0
+Korowelang;-6.790;111.418;0
+#ID;Central Kalimantan
+Kotawaringin;-2.473;111.473;0
+Kotabesi;-2.372;113.002;0
+#ID;Central Sulawesi
+Kolonodale;-1.982;121.336;0
+#ID;East Java
+Kopral;-8.182;112.455;0
+Kotes;-8.056;112.285;0
+Kopen;-8.309;114.174;0
+Kopen;-8.362;114.149;0
+Kotakan Selatan;-7.745;114.010;0
+Kowang Utara;-6.944;112.086;0
+Kolor;-7.106;113.617;0
+Kool Tengah;-6.920;112.845;0
+Koronganayam;-6.978;112.941;0
+Korogan Timur;-6.932;113.028;0
+Korbukor;-6.923;113.193;0
+Kopok;-6.944;113.406;0
+Kombangan;-6.989;113.406;0
+Komes;-6.977;113.633;0
+Kokembang;-6.952;113.649;0
+Korbak;-6.895;113.818;0
+Kombang;-6.898;113.840;0
+Koatas Lao;-7.143;114.360;0
+Kolla;-6.883;115.349;0
+Konkokon;-7.036;113.685;0
+Kokop;-6.942;113.030;0
+#ID;East Nusa Tenggara
+Komodo;-8.589;119.491;20
+Komi;-9.430;119.303;0
+Konga;-8.451;122.776;0
+Kokar;-8.163;124.447;0
+Kolbano;-10.035;124.522;0
+Kombandaru;-8.787;121.603;0
+Kotabaru;-8.510;121.991;0
+Kotauneng;-8.616;122.216;0
+Kori;-9.508;119.035;0
+Kotingnatagete;-8.682;122.193;0
+Kojagete;-8.690;122.188;0
+Komerda;-9.632;119.410;0
+Kotawaikabubak;-9.638;119.423;0
+Kokang;-8.616;122.685;0
+Koanara;-8.748;121.852;0
+Kombapari;-9.786;119.938;0
+Kotafeuk;-10.786;122.950;0
+Kolobolon;-10.803;123.135;0
+Kolla;-10.658;123.158;0
+Koblain;-10.168;123.477;0
+Lai Lai Bisi Kopan;-10.163;123.578;0
+Kolhua;-10.214;123.642;0
+Kolomanu;-10.241;123.699;0
+Koa;-9.931;124.090;0
+Kotabaru;-9.857;124.287;0
+Kolo;-9.744;124.583;0
+Kotai;-10.048;124.408;0
+Koana;-9.829;124.691;0
+Kolirerek;-8.445;123.472;0
+Kotablolong;-8.299;123.266;0
+Kolibali;-8.289;123.249;0
+Kotakaya Dua;-8.241;123.139;0
+Koten;-8.099;122.833;0
+Koja Besar;-8.488;122.395;0
+Kowingir;-9.458;120.050;0
+#ID;Highland Papua
+Kobakma;-3.664;139.065;131
+#ID;Lampung
+Kotaagung;-5.494;104.622;0
+Kota Agung;-5.503;104.645;0
+#ID;Maluku
+Kota Ternate;0.783;127.367;0
+#ID;North Sulawesi
+Kotabunan;0.812;124.655;0
+#ID;North Sumatra
+Kotanopan;0.668;99.709;0
+Kota Pinang;1.891;100.092;0
+#ID;Papua
+Korem;-0.900;136.041;0
+Korido;-0.875;135.634;0
+#ID;Riau
+Kota Tengah;1.087;100.555;0
+Dumai Kota;1.678;101.444;0
+#ID;Riau Islands
+Ranai Kota;3.940;108.378;87
+#ID;South Kalimantan
+Kotabaru Hilir;-3.243;116.225;0
+#ID;South Sulawesi
+Kotabaru;-4.214;120.010;0
+#ID;South Sumatra
+Kotaagung;-4.069;103.432;0
+#ID;Southeast Sulawesi
+Kolaka;-4.060;121.606;0
+#ID;West Java
+Kompa Satu;-6.582;106.506;0
+Kondangrege;-7.272;107.890;0
+Kostarea Satu;-7.146;108.010;0
+Kosangka;-7.292;108.206;0
+Tanggeung Kolot;-7.276;107.133;0
+Kotabaru;-7.355;108.260;0
+#ID;West Nusa Tenggara
+Kore;-8.376;118.299;0
+Kolo;-8.372;118.719;0
+Kopang Satu;-8.633;116.352;0
+Kowo;-8.535;119.006;0
+Kore Barat;-8.375;118.295;0
+Konte;-8.545;118.234;0
+#ID;West Papua
+Kokas Kota;-2.701;132.438;0
+#ID;West Sumatra
+Kotabaru;-1.102;101.760;0
+Kotatua;-0.345;100.362;0
+Kototujuh;-0.636;100.889;0
+#IL;Central District
+Kokhav Ya’ir;32.226;35.001;87
+Giv‘at Koaẖ;32.030;34.936;9
+#IL;Jerusalem
+Kokhav HaShaẖar;31.960;35.349;21
+#IL;Southern District
+Kokhav Michael Sobell;31.628;34.669;11
+#IN;Andhra Pradesh
+Kottavalasa;17.890;83.191;143
+Korukollu;16.500;81.250;85
+Kolanukonda;16.454;80.610;19
+#IN;Arunachal Pradesh
+Koloriāng;27.910;93.355;23
+#IN;Assam
+Kochpara;26.089;91.532;75
+Bali Koria;26.439;91.422;64
+#IN;Bihar
+Rajopatti urf Kota Bazar;26.584;85.505;146
+#IN;Chhattisgarh
+Koora;21.432;81.665;89
+Koni;22.122;82.134;71
+Kotba;22.439;83.740;68
+#IN;Delhi
+Tilang Pur Kotla;28.650;77.027;136
+Kotla Mahigiran;28.537;77.281;74
+#IN;Gujarat
+Bharthana Kosad;21.267;72.871;57
+#IN;Himachal Pradesh
+Kotla;32.250;76.033;50
+Kotkhai;31.117;77.539;13
+#IN;Jammu and Kashmir
+Kokernag;33.578;75.318;66
+#IN;Jharkhand
+Konrā;24.310;85.422;83
+#IN;Karnataka
+Konaje;12.797;75.510;114
+Kōteshwar;13.589;74.696;102
+Konanūr;12.630;76.050;96
+Kodiyal;14.517;75.790;71
+Kodigenahalli;13.721;77.386;57
+Kolambe;12.965;74.909;56
+Koppa;13.530;75.363;51
+Korangarapādi;13.310;74.761;49
+Kodlipet;12.801;75.887;27
+#IN;Kerala
+Kozhukkallur;11.515;75.708;140
+Kozhancheri;9.350;76.700;120
+Kōlazhi;10.572;76.219;115
+Kozhukkully;10.521;76.278;99
+Koolimuttam;10.286;76.136;88
+Kodannur;10.466;76.184;77
+Kottapuram;10.680;76.194;67
+Kovalam;8.367;76.997;60
+#IN;Madhya Pradesh
+Kotwa;25.031;81.319;139
+Kothri Kalān;23.072;76.830;105
+Kosmī;21.804;80.207;90
+Kothi;24.753;80.778;88
+Kotār;24.698;80.981;75
+Kohka;21.714;79.362;8
+#IN;Maharashtra
+Kondalwādi;18.807;77.770;148
+Kondhi;20.015;79.286;105
+Kolki;17.979;74.450;81
+Korādi;21.248;79.106;63
+Koyali;20.029;76.491;11
+#IN;Odisha
+Kodala;19.624;84.941;140
+Koīra;21.905;85.242;68
+#IN;Punjab
+Kot Īsa Khān;30.947;75.138;128
+Kot Fatah;30.113;75.087;74
+Kot;32.400;75.722;54
+Kotla Nihang;30.953;76.538;47
+Kot Garewāl;31.152;75.840;10
+Bal Kohna;31.188;75.387;8
+#IN;Rajasthan
+Kolāyat;27.838;72.960;97
+Kolvi;23.942;75.599;86
+#IN;Tamil Nadu
+Kotivakkam;12.970;80.258;202
+Kottaiyūr;10.110;78.796;148
+Kodavasal;10.862;79.480;146
+Kodumudi;11.078;77.884;132
+Kodikkulam;9.649;77.586;127
+Kondūr;11.754;79.704;125
+Kovilpālaiyampūdur;11.508;77.363;120
+Kottāram;8.119;77.524;111
+Kondichettippatti;11.201;78.163;103
+Kolappalūr;11.379;77.429;96
+Konganāpuram;11.571;77.900;93
+Kollankoil;11.128;77.744;92
+Kodivalasa;13.255;79.425;90
+Kottaikavundanpatti;11.720;78.069;79
+Koonimedu;12.085;79.889;75
+Nachiyar Koil;10.920;79.446;75
+Kondamanāyakkanpatti;11.710;78.177;69
+Koradacheri;10.770;79.492;64
+Kovilpālaiyam;10.738;77.035;50
+Korampallam;8.775;78.092;32
+#IN;Telangana
+Kottapeta;17.306;78.491;127
+Kotūr;17.148;78.287;105
+Kottapalli;18.495;79.094;99
+Kondamallapally;16.718;79.002;97
+Konta;17.805;81.387;70
+Kothāpet;19.352;79.483;43
+#IN;Uttar Pradesh
+Kota;24.446;83.131;146
+Kotra;25.808;79.309;85
+#IR;Alborz Province
+Kordān;35.931;50.831;38
+#IR;Ardabil Province
+Kolūr;37.388;48.722;23
+Kordeh Deh;38.167;48.049;11
+Kolā Sar;38.343;48.538;9
+Kolālū;38.330;48.514;5
+#IR;Bushehr
+Sar Korreh;29.195;51.209;21
+Pahlavān Koshī;28.911;51.038;13
+#IR;Chaharmahal and Bakhtiari
+Kohyān;31.457;50.945;20
+Konarak-e ‘Olyā;31.799;51.149;11
+#IR;East Azerbaijan
+Koshksarāy;38.458;45.567;122
+Kolvānaq;38.100;46.989;75
+Kord Kandī;37.957;46.956;44
+Kordlar;37.959;45.989;28
+Kordeh Deh;37.511;46.431;17
+#IR;Fars
+Kord-e Shūl;30.183;53.192;10
+#IR;Gilan Province
+Kolkā Sarā;37.130;50.265;11
+Kofūd Mozhdeh;37.412;49.130;7
+#IR;Golestan
+Korand;37.959;55.517;56
+Kord;37.018;54.646;22
+#IR;Hamadan Province
+Konjīneh;34.792;48.630;8
+#IR;Hormozgan
+Kolāhī;27.061;56.873;57
+Kohūrestān;27.210;55.556;34
+Sardang-e Komīz;27.388;57.228;14
+Jāsk-e Kohneh;25.743;57.773;12
+Konārjū;26.741;57.105;9
+Kow’īk;25.794;57.777;6
+#IR;Ilam Province
+Kolm-e Bālā;33.358;46.914;7
+#IR;Isfahan
+Komeshcheh;32.905;51.810;51
+Kommeh;31.067;51.594;22
+Korūj;32.533;51.485;17
+Kord-e Soflá;32.896;50.787;8
+Kord-e ‘Olyā;32.915;50.757;7
+#IR;Kerman
+Kork-e ‘Olyā;29.156;58.489;6
+#IR;Khuzestan
+Koreyt-e Borūmī;31.281;48.820;16
+#IR;Markazi
+Komījān;34.721;49.327;74
+#IR;Māzandarān
+Rostam Kolā;36.678;53.429;117
+Kolāksar;36.496;52.344;88
+Kīā Kolā;36.686;51.314;80
+Kīā Kolā;36.580;52.813;80
+Chamāz Kotī;36.488;52.871;54
+Dārāb Kolā;36.561;53.252;53
+Ejbār Kolā;36.456;52.454;45
+Rasht Kolā;36.477;52.409;27
+Sārū Kolā;36.457;52.894;24
+Serāj Kolā;36.483;52.813;18
+Tāzehābād Kolā;36.773;53.272;18
+Ţūs Kolā;36.693;53.284;17
+Kamāngar Kolā;36.498;52.382;16
+Kordīchāl;36.530;51.229;16
+Hendū Kolā;36.467;52.434;14
+Shahr Kolā;36.548;51.998;14
+Shīr Kolā;36.517;52.218;13
+Tork Kolā;36.429;52.356;13
+Bālā Aḩmad Kolā;36.649;52.668;13
+Behzād Kolā;36.712;53.313;10
+Ţūleh Kolā;36.489;52.402;10
+Kolū Deh;36.554;52.305;9
+Karīm Kolā;36.679;52.750;9
+Kolet;36.675;53.383;9
+Darzī Kolā;36.628;51.536;9
+Konesī;36.438;52.368;9
+Marzī Kolā;36.365;52.734;9
+Darzī Kolā;36.502;52.411;8
+Sīār Kolā;36.593;52.274;8
+Kordī Kolā;36.638;51.480;8
+Kāshī Kolā;36.358;52.629;8
+Ḩowẕ Kotī;36.589;51.687;8
+Bālā Zarrīn Kolā;36.710;52.971;7
+Qaşşāb Kotī;36.549;52.301;7
+Bāzīār Kolā;36.546;51.919;7
+Dīv Kotī;36.600;53.054;7
+Kāz̧em Kolā;36.694;51.102;6
+Kohneh Dūn;36.525;52.413;6
+Bārī Kolā;36.454;52.202;6
+Zangī Kolā;36.574;52.341;6
+Zarrīn Kolā-ye Pā’īn;36.550;51.927;5
+#IR;Qazvin Province
+Kondor;36.263;49.725;14
+Amīrābād-e Kohneh;35.869;50.049;7
+#IR;Razavi Khorasan
+Kondor;35.212;58.152;65
+Kolā Kūb;36.433;59.627;13
+Korūzhadeh;36.697;57.450;7
+Komāyestān;36.684;57.338;6
+#IR;Semnan
+Kohanābād;35.222;52.521;12
+Korang;37.222;55.769;11
+#IR;Sistan and Baluchestan
+Komb-e Morādābād;25.284;60.698;129
+Kohak;30.827;61.758;32
+Kotīj;26.723;59.135;30
+#IR;West Azerbaijan
+Ūch Tappeh-ye Kord;37.035;46.050;14
+#JP;Aichi
+Kozakai-chō;34.800;137.359;221
+#JP;Akita
+Kosaka;40.379;140.731;48
+Kosawada;40.064;140.291;21
+#JP;Chiba
+Kōzaki;35.900;140.400;59
+#JP;Fukuoka
+Kotake;33.691;130.712;72
+Koishiwara;33.471;130.830;19
+#JP;Fukushima
+Koori;37.833;140.517;117
+#JP;Hiroshima
+Kobatake;34.706;133.250;82
+#JP;Hokkaido
+Kozawa;42.971;140.679;58
+Koshimizu;43.859;144.465;50
+#JP;Kagawa
+Kotohira;34.183;133.817;85
+#JP;Kagoshima
+Koseda;30.388;130.649;119
+Koshima;30.235;130.535;12
+#JP;Kanagawa
+Kōzu;35.282;139.209;79
+#JP;Kochi
+Kōnan;33.583;133.782;0
+#JP;Kumamoto
+Konoha;32.919;130.627;50
+#JP;Miyazaki
+Ko-bae;32.467;131.383;48
+#JP;Nagano
+Komaba;35.433;137.733;61
+Koumibara;36.056;138.478;44
+#JP;Nara
+Komori;33.983;135.783;31
+#JP;Shiga
+Kōra;35.204;136.261;64
+#JP;Shimane
+Kōri;36.014;133.041;6
+#JP;Shizuoka
+Kōchi;34.700;138.937;72
+#JP;Tokyo
+Komagome;35.739;139.741;175
+Kosuge;35.754;139.822;124
+Kōraku;35.707;139.745;23
+Kōzushima;34.200;139.133;19
+#JP;Toyama
+Koshi;36.906;137.571;111
+#JP;Wakayama
+Kōya;34.213;135.622;33
+#JP;Yamagata
+Komatsu;38.002;140.041;146
+#JP;Yamanashi
+Kotsubaki;35.526;139.053;16
+Kosuge;35.760;138.940;7
+#KE;Machakos County
+Konza;-1.739;37.132;20
+#KG;Batken
+Uch-Korgon;40.229;72.059;147
+Korgon;39.889;69.936;22
+Kyzyl-Korgon;40.152;71.080;9
+#KG;Naryn Region
+Kochkor;42.216;75.757;0
+#KG;Osh Region
+Daroot-Korgon;39.553;72.205;64
+#KH;Battambang
+Koas Krala;12.756;103.255;0
+#KH;Kampong Cham
+Kokor;11.941;105.372;42
+#KH;Kampot
+Koun Sat;10.601;104.280;93
+Sdach Kong Khang Cheung;10.606;104.553;52
+Sdach Kong Khang Lech;10.630;104.536;46
+#KH;Kandal
+Kouk Trab;11.405;104.846;55
+Koah Thum;11.124;105.057;0
+#KH;Kratie
+Kou Loab;12.541;106.062;40
+#KH;Phnom Penh
+Kong Noy;11.439;104.838;21
+#KH;Prey Veng
+Phumĭ Koŭk Kóng;11.729;105.583;67
+#KH;Ratanakiri
+Kong Thum;13.676;107.323;7
+Koun Mom;13.578;106.773;0
+#KH;Takeo
+Kouk Thlok;10.903;105.033;18
+#KM;Anjouan
+Koni-Djodjo;-12.230;44.482;81
+Koki;-12.171;44.442;49
+Koni-Ngani;-12.216;44.480;33
+#KM;Grande Comore
+Koimbani;-11.623;43.357;21
+Koua;-11.405;43.347;14
+Kové;-11.876;43.472;7
+#KP;North Hamgyong
+Komusan Il-tong;42.110;129.699;122
+Kogŏnwon;42.663;130.202;0
+#KP;North Hwanghae
+Koksan-ŭp;38.782;126.666;129
+#KZ;
+Kokpekty;48.750;82.400;52
+#KZ;Abai Region
+Kokpekty;48.755;82.386;37
+#KZ;Aqmola
+Koshi;50.971;71.353;0
+#KZ;Karaganda
+Koktal;49.650;73.517;14
+#KZ;Pavlodar Region
+Koktobe;51.530;77.471;36
+#KZ;Turkistan
+Kokterek;42.494;70.255;24
+#KZ;Zhambyl
+Korday;43.039;74.713;98
+#LK;Southern Province
+Koggala;5.989;80.329;30
+#LS;
+Kolonyama;-29.065;27.733;40
+#LS;Maseru District
+Kolo;-29.689;27.688;52
+#LU;Capellen
+Koerich;49.670;5.950;11
+Kopstal;49.664;6.073;7
+#LV;Aizkraukle Municipality
+Koknese;56.652;25.436;29
+#LV;Valmiera
+Kocēni;57.521;25.338;0
+#MA;Oriental
+Korouna;35.116;-3.642;28
+#MA;Rabat-Salé-Kénitra
+Had Kourt;34.616;-5.740;86
+#ME;Kotor
+Kotor;42.421;18.768;53
+#ME;Opština Kolašin
+Kolašin;42.822;19.517;30
+#ME;Podgorica
+Donji Kokoti;42.401;19.197;5
+#MG;Androy
+Kopoky;-25.200;45.200;150
+#MK;Gostivar
+Korito;41.806;21.027;9
+#MK;Grad Skopje
+Kondovo;42.012;21.314;117
+#MK;Konche
+Konče;41.495;22.385;35
+#MK;Novo Selo
+Staro Konjarevo;41.367;22.956;9
+#MK;Ohrid
+Kosel;41.174;20.836;13
+#MK;Petrovec
+Sredno Konjari;41.957;21.715;11
+Dolno Konjari;41.943;21.709;7
+#MK;Prilep
+Golemo Konjari;41.343;21.440;9
+Malo Konjari;41.336;21.464;8
+#MK;Studenichani
+Dolno Količani;41.886;21.486;13
+Gorno Količani;41.880;21.472;7
+#MK;Zhelino
+Kopačin Dol;41.959;21.139;7
+#ML;Bamako
+Kalaban-Koro;12.566;-8.018;1482
+#ML;Kayes
+Kokofata;12.883;-9.950;130
+#ML;Koulikoro
+Koula;13.114;-7.652;0
+#ML;Sikasso
+Kolondiéba;11.089;-6.893;100
+#MM;Kachin State
+Tha Yet Kone;24.828;96.365;22
+#MM;Kayin State
+Shwe Kokko;16.821;98.531;98
+#MM;Mandalay Region
+Thar Yar Kone;21.857;96.063;48
+#MM;Sagaing Region
+Zee Hpyu Kone;25.990;95.697;50
+#MM;Tanintharyi Region
+Pu Law Kone;13.014;98.680;32
+#MM;Yangon
+Pauk Kone;16.946;96.146;298
+Da Nyin Kone;16.933;96.093;227
+Kone Ta La Paung;17.008;96.150;227
+Saw Bwar Gyi Kone;16.886;96.128;208
+Taung Thu Kone;16.898;96.110;194
+Kyo Kone East;16.886;96.115;163
+Nant Thar Kone;16.893;96.111;123
+Kyo Kone West;16.873;96.113;123
+Min Kone;17.352;96.210;121
+Chit Tee Kone;16.932;96.159;116
+War Net Kone;17.130;96.269;97
+Zay Kone East;16.884;96.110;93
+Tha Pyay Kone;16.733;96.141;83
+Kyaung Kone;17.001;96.083;68
+Nat Sin Kone;16.597;96.051;63
+Ohn Hne Kone;17.107;96.256;46
+Ka Nyin Kone;16.337;96.125;38
+Kon Wet Chaung;16.689;95.921;33
+Yae Twin Kone;16.818;95.960;26
+Zwe Bar Kone Tan;16.532;96.358;26
+Kya Khat Kone Gyi;16.390;96.177;23
+Pein Hne Kone;16.638;96.030;23
+Taung Kone;16.457;96.315;22
+Min Ga Lun Kya Khat Kone Lay;16.359;96.125;22
+Zay Kone West;16.886;96.102;21
+Koe Taung;16.600;96.142;19
+Kyun Kone;17.075;96.264;19
+Yae Twin Kone;17.117;95.913;17
+Saing Di Kone;17.123;96.350;14
+Za Yat Kone;16.647;96.023;12
+Pay Kone;16.417;95.999;9
+Let Khoke Kone;16.339;96.162;8
+Mei Ya Kone;16.434;96.210;8
+Thea Kone Tan;16.461;96.205;8
+#MR;Hodh El Gharbi
+Kobenni;15.817;-9.365;90
+#MX;Campeche
+San Francisco Kobén;19.915;-90.415;10
+Komchén;19.594;-89.852;6
+#MX;Chiapas
+Kotolte;16.864;-92.461;25
+Kotolte;16.817;-92.554;9
+#MX;Yucatán
+Komchén;21.104;-89.661;43
+Kopomá;20.649;-89.900;20
+Kochol;20.619;-90.159;16
+Kopte;21.055;-89.231;6
+#MY;Kedah
+Kodiang;6.396;100.308;49
+Taman Kota Sarang Semut;5.979;100.400;45
+Kota Sarang Samut;5.946;100.365;45
+Kampung Kobah;5.967;100.433;13
+#MY;Pahang
+Sungai Koyan;4.219;101.802;134
+#MY;Sabah
+Kota Belud;6.351;116.430;128
+Kobang;4.442;118.693;117
+#MY;Sarawak
+Kota Samarahan;1.460;110.488;127
+#MY;Selangor
+Kota Warisan;2.824;101.694;40
+#NA;Karas Region
+Koës;-25.931;19.128;18
+#NC;North Province
+Koné;-21.060;164.866;46
+Koumac;-20.567;164.283;31
+#NE;Tahoua Region
+Birni N Konni;13.796;5.250;855
+#NG;Borno State
+Konduga;11.653;13.418;134
+#NG;Delta
+Koko;6.001;5.455;0
+#NG;Kano State
+Koguna;12.381;8.457;0
+#NG;Kogi State
+Koton-Karfe;8.088;6.799;107
+#NG;Kwara State
+Kosubosu;9.551;3.228;0
+#NG;Niger State
+Konkwesso;10.847;4.098;77
+#NG;Ogun State
+Koko;6.718;2.789;16
+#NL;Drenthe
+Koekange;52.699;6.317;11
+#NL;Friesland
+Kollum;53.277;6.153;55
+Kollumersweach;53.262;6.075;30
+Koudum;52.916;5.448;28
+Kootstertille;53.213;6.092;24
+#NL;Gelderland
+Kootwijkerbroek;52.151;5.669;17
+#NL;Groningen
+Korrewegwijk;53.232;6.568;167
+Kolham;53.182;6.744;8
+Kommerzijl;53.287;6.325;5
+Kornhorn;53.182;6.243;5
+#NL;Limburg
+Koningsbosch;51.052;5.958;15
+Koningslust;51.358;5.993;13
+#NL;North Brabant
+Korvel;51.550;5.071;125
+#NL;North Holland
+Koog aan de Zaan;52.460;4.805;113
+Kortenhoef;52.239;5.107;66
+Kop Zeedijk;52.376;4.900;12
+Kolhorn;52.794;4.889;11
+De Koog;53.097;4.761;10
+#NL;South Holland
+Kop van Zuid;51.906;4.487;22
+Korteraar;52.173;4.732;6
+#NL;Zeeland
+Koudekerke;51.482;3.554;29
+Koewacht;51.228;3.974;27
+#NO;Akershus
+Kolbotn;59.811;10.804;0
+#NO;Innlandet
+Kongsvinger;60.190;11.998;123
+Koppang;61.572;11.047;11
+Kolbu;60.650;10.745;6
+#NO;Nordland
+Korgen;66.077;13.822;9
+#NO;Rogaland
+Kopervik;59.284;5.307;116
+#NO;Trøndelag
+Kolvereid;64.865;11.605;15
+#NP;Bagmati Province
+Kodāri̇̄;27.962;85.952;16
+#NZ;Auckland
+Konini;-36.928;174.640;49
+Kohimarama;-36.858;174.840;44
+#NZ;Wellington Region
+Kopuaranga;-40.833;175.667;11
+#PG;Oro Province
+Kokoda;-8.878;147.736;62
+#PH;Autonomous Region in Muslim Mindanao
+Kolape;5.070;119.897;28
+#PH;Central Visayas
+Kotkot;10.425;124.001;41
+#PH;Northern Mindanao
+Kolambugan;8.114;123.897;24
+#PH;Soccsksargen
+Koronadal;6.245;124.987;44
+Kolumbug;6.524;124.608;25
+#PK;Balochistan
+Kot Malik Barkhurdar;30.204;66.987;694
+Kohlu;29.903;69.231;111
+#PK;Khyber Pakhtunkhwa
+Kotlai;34.787;72.235;148
+Landi Kotal;34.099;71.141;22
+Ashanagro Koto;34.108;72.245;13
+#PK;Punjab
+Kot Sultan;30.774;70.931;100
+Kot Rajkour;32.412;74.629;15
+#PL;Greater Poland
+Kostrzyn;52.398;17.228;90
+Kórnik;52.248;17.089;72
+Koźmin Wielkopolski;51.827;17.454;67
+Komorniki;52.339;16.811;51
+Kotlin;51.919;17.648;34
+Kobylin;51.716;17.227;31
+Kobyla Góra;51.379;17.838;20
+Koźminek;51.799;18.339;18
+Kobylnica;52.446;17.076;15
+Konary;51.657;17.042;11
+Kościelec;52.174;18.571;9
+Kołaczkowo;52.217;17.624;8
+Korytnica;51.770;17.710;7
+Kościelec;51.908;18.215;6
+#PL;Kujawsko-Pomorskie
+Koronowo;53.314;17.937;110
+Kowalewo Pomorskie;53.154;18.899;41
+Kowal;52.530;19.148;35
+Kołaczkowo;53.034;17.784;10
+Kościelec;52.793;18.159;7
+Koneck;52.783;18.719;6
+#PL;Lesser Poland
+Kościelisko;49.291;19.889;39
+Koszyce Wielkie;49.981;20.946;26
+Kobylanka;49.669;21.223;24
+Koszyce;49.972;20.942;18
+Korzenna;49.686;20.844;17
+Kokotów;50.013;20.078;14
+Kozłów;50.484;20.025;10
+Korczyna;49.712;21.251;10
+Kornatka;49.851;20.085;9
+Konary;49.945;19.922;9
+Koszyce;50.170;20.579;8
+Kocmyrzów;50.130;20.132;8
+Kobylany;50.150;19.761;8
+Kopanka;49.983;19.793;8
+Piła Kościelecka;50.132;19.463;6
+Kościelec;50.201;20.391;5
+#PL;Lower Silesia
+Osiedle Kosmonautów;51.128;16.962;190
+Kozanów;51.144;16.969;159
+Kowary;50.793;15.836;109
+Kowale;51.132;17.101;27
+Kowale-Popiele;51.131;17.102;23
+Kobierzyce;50.971;16.935;21
+Kotla;51.745;16.036;14
+Kostomłoty;51.046;16.611;8
+Nowe Żerniki-Kolonie Żernickie;51.135;16.923;8
+Kondratowice;50.773;16.935;8
+Konary;51.041;16.391;5
+#PL;Lublin
+Kock;51.640;22.444;35
+Końskowola;51.409;22.052;22
+Kodeń;51.912;23.603;19
+Konstantynów;52.207;23.085;14
+Komarówka Podlaska;51.803;22.944;13
+Komarów-Osada;50.629;23.477;10
+Kozłówka;51.449;22.497;8
+Kostomłoty;51.976;23.656;8
+Kozubszczyzna;51.223;22.427;8
+Konopnica;51.228;22.461;7
+Kosin;50.818;21.914;7
+Kostry;51.696;22.915;5
+#PL;Lubusz
+Kostrzyn nad Odrą;52.587;14.650;178
+Kożuchów;51.746;15.595;97
+Konotop;51.932;15.904;14
+Kolsko;51.961;15.960;10
+Konin Żagański;51.546;15.197;7
+#PL;Mazovia
+Komorów;52.146;20.816;51
+Kołbiel;52.064;21.482;30
+Kotuń;52.176;22.068;25
+Kosów Lacki;52.595;22.147;21
+Kolonia Opacz;52.179;20.901;12
+Stara Kornica;52.182;22.938;11
+Kowala;51.325;21.070;10
+Kozłów Biskupi;52.192;20.192;9
+Lipowiec Kościelny;53.105;20.176;9
+Korczew;52.353;22.613;8
+Korytnica;52.414;21.849;7
+Zaręby Kościelne;52.757;22.124;7
+Miastków Kościelny;51.884;21.825;6
+Kobylnica;51.646;21.577;5
+Wieczfnia Kościelna;53.195;20.476;3
+#PL;Opole Voivodeship
+Kędzierzyn-Koźle;50.350;18.226;656
+Koźle;50.336;18.143;148
+Kolonowskie;50.653;18.385;34
+Komprachcice;50.637;17.826;28
+Korfantów;50.489;17.599;19
+Kowale;51.080;18.474;10
+Kosorowice;50.571;18.046;8
+Kórnica;50.404;17.906;8
+Komorno;50.357;18.075;6
+#PL;Podlasie
+Kolno;53.411;21.929;107
+Rutki-Kossaki;53.089;22.440;13
+Bargłów Kościelny;53.774;22.823;8
+Turośń Kościelna;53.015;23.055;7
+Korycin;53.445;23.091;5
+#PL;Pomerania
+Kokoszki;54.356;18.491;102
+Kobylnica;54.440;16.998;45
+Kolbudy;54.270;18.466;30
+Koczała;53.904;17.065;21
+Koleczkowo;54.486;18.344;20
+Kowale;54.310;18.561;20
+Kołczygłowy;54.239;17.232;12
+Grabowo Kościerskie;54.168;18.147;12
+Kopytkowo;53.737;18.649;9
+Kosakowo;54.589;18.485;8
+Konarzyny;53.823;17.379;5
+#PL;Silesia
+Kozy;49.848;19.149;119
+Komorowice Krakowskie;49.868;19.051;82
+Koniecpol;50.775;19.689;63
+Kobiór;50.061;18.935;47
+Koszęcin;50.634;18.841;45
+Kopernika;49.818;19.014;41
+Koniaków;49.551;18.949;36
+Kobiernice;49.855;19.216;35
+Kończyce Małe;49.858;18.630;33
+Konopiska;50.727;19.008;29
+Koszarawa;49.645;19.401;25
+Koziegłowy;50.600;19.163;25
+Komorowice Śląskie;49.849;19.027;25
+Kochanowice;50.705;18.749;19
+Kończyce Wielkie;49.835;18.645;18
+Kościelec;50.897;19.216;17
+Korbielów;49.568;19.350;12
+Kobyła;50.092;18.304;10
+Kozłów;50.307;18.564;10
+Koziegłówki;50.587;19.184;9
+Kornowac;50.072;18.328;7
+Kowale;49.826;18.840;6
+Kostkowice;49.795;18.701;5
+#PL;Subcarpathia
+Kolbuszowa;50.244;21.776;104
+Korczyna;49.716;21.809;61
+Kosina;50.072;22.329;36
+Konieczkowa;49.842;21.928;15
+Kołaczyce;49.807;21.434;13
+Komańcza;49.339;22.062;9
+Kostarowce;49.586;22.114;7
+Korczowe;49.956;23.080;7
+Kończyce;50.426;22.154;4
+#PL;Warmia-Masuria
+Korsze;54.170;21.139;45
+Kozłowo;53.307;20.291;30
+Kowale Oleckie;54.164;22.417;22
+Kortowo;53.757;20.456;11
+Kolno;53.997;20.995;6
+#PL;West Pomerania
+Kołczewo;53.965;14.616;8
+Kobylanka;53.345;14.871;7
+Kołbaskowo;53.336;14.438;4
+Kozielice;53.107;14.822;0
+#PL;Łódź Voivodeship
+Koluszki;51.739;19.820;133
+Rokiciny-Kolonia;51.665;19.783;13
+Konopnica;51.354;18.824;8
+Kobiele Wielkie;51.038;19.623;8
+Kodrąb;51.100;19.629;7
+Kocierzew Południowy;52.217;20.018;4
+Kowiesy;51.889;20.419;2
+#PL;Świętokrzyskie
+Skarżysko Kościelne;51.138;20.912;27
+Koprzywnica;50.593;21.584;25
+Kostomłoty Pierwsze;50.923;20.595;16
+Kostomłoty Drugie;50.927;20.565;15
+Nowy Korczyn;50.301;20.808;10
+Korytnica;50.658;20.515;9
+Kozłów;50.827;20.161;7
+#PS;West Bank
+Kokhav Ya‘aqov;31.881;35.244;82
+#PW;Koror
+Koror;7.340;134.473;140
+Koror Town;7.343;134.479;127
+#RO;Constanța County
+Mihail Kogălniceanu;44.368;28.460;100
+#RO;Galați County
+Mihail Kogălniceanu;45.503;27.931;6
+#RO;Ialomița County
+Mihail Kogălniceanu;44.683;27.733;62
+#RO;Iași County
+Mihail Kogălniceanu;47.347;27.415;9
+#RO;Tulcea County
+Mihail Kogălniceanu;45.033;28.733;32
+#RS;Central Serbia
+Kozjak;44.587;19.284;12
+Kovilovo;44.908;20.423;8
+Lagja e Korbajve;42.387;21.743;7
+Donja Konjuša;43.223;21.414;5
+Kosjerić;43.996;19.907;0
+Koceljeva;44.474;19.812;0
+#RS;Vojvodina
+Kovin;44.748;20.976;142
+Kovačica;45.112;20.621;74
+Kovilj;45.234;20.023;53
+Novi Kozarci;45.782;20.623;27
+Kolut;45.893;18.928;19
+Konak;45.316;20.915;12
+Kozjak;45.183;20.864;12
+#RU;Adygeya Republic
+Koshekhabl’;44.900;40.503;73
+#RU;Altai
+Kosh-Agach;49.993;88.676;57
+Ust’-Koksa;50.272;85.626;40
+#RU;Altai Krai
+Kosikha;53.362;84.582;56
+Kokshi;52.382;85.537;9
+#RU;Amur Oblast
+Konstantinovka;49.620;127.990;57
+Koboldo;52.964;132.731;5
+#RU;Arkhangelskaya
+Konosha;60.973;40.263;124
+Konëvo;62.117;39.331;30
+Kodino;63.720;39.645;20
+#RU;Belgorod Oblast
+Korocha;50.811;37.196;59
+Kozinka;50.461;35.603;11
+#RU;Bryansk Oblast
+Komarichi;52.421;34.798;71
+Kokino;52.498;34.779;46
+Kokorevka;52.587;34.276;24
+Korzhovka-Golubovka;52.767;32.354;22
+#RU;Chelyabinsk
+Koyelga;54.652;60.905;41
+#RU;Chuvash Republic
+Kozlovka;55.843;48.249;117
+Komsomol'skoye;55.257;47.546;48
+#RU;Dagestan
+Kochubey;44.386;46.583;68
+Korkmaskala;43.025;47.290;64
+Kokrek;43.236;46.727;42
+Kostek;43.344;46.854;41
+Novyy Kostek;43.335;46.825;40
+Komsomol’skiy;43.978;46.699;28
+#RU;Irkutsk Oblast
+Kotik;54.651;100.454;15
+#RU;Ivanovo Oblast
+Komsomol’sk;57.029;40.376;90
+Kolobovo;56.702;41.342;29
+#RU;Kabardino-Balkariya Republic
+Kotlyarevskaya;43.573;44.061;39
+Kremenchug-Konstantinovskoye;43.794;43.648;16
+#RU;Kalmykiya Republic
+Komsomol’skiy;45.329;46.042;51
+#RU;Kaluga Oblast
+Kondrovo;54.806;35.931;145
+#RU;Kamchatka
+Kozyrevsk;56.049;159.871;12
+#RU;Khabarovsk
+Komsomolsk-on-Amur;50.550;137.010;2759
+Korfovskiy;48.222;135.071;57
+#RU;Khakasiya Republic
+Kommunar;54.348;89.283;27
+Kop’yëvo;54.993;89.823;0
+#RU;Khanty-Mansia
+Kondinskoye;59.648;67.410;42
+Kommunisticheskiy;61.679;64.482;27
+#RU;Kirov Oblast
+Kostino;58.910;53.269;35
+Kosino;58.413;51.278;23
+#RU;Komi
+Kortkeros;61.813;51.577;44
+Kozhva;65.107;57.046;34
+Koygorodok;60.444;51.003;29
+Koslan;63.460;48.897;25
+#RU;Kostroma Oblast
+Kologriv;58.827;44.318;36
+Kosmynino;57.582;40.764;17
+#RU;Krasnodar Krai
+Konokovo;44.862;41.327;75
+Konstantinovskaya;44.835;40.727;41
+Kopanskaya;46.279;38.480;40
+Korzhevskiy;45.194;37.719;39
+Kovalevskoye;45.194;40.976;31
+Kontenko;45.358;36.832;20
+#RU;Krasnoyarsk Krai
+Kozul’ka;56.165;91.391;63
+Koshurnikovo;54.167;93.300;37
+#RU;Kursk Oblast
+Korenevo;51.411;34.900;62
+Konyshëvka;51.842;35.294;40
+#RU;Leningradskaya Oblast'
+Koltushi;59.930;30.645;100
+Kolchanovo;60.016;32.588;28
+Kopor’ye;59.706;29.042;15
+Korobitsyno;60.515;29.724;12
+Kobrinskoye;59.422;30.124;12
+Kondrat’yevo;60.630;28.165;9
+#RU;Mordoviya Republic
+Komsomol’skiy;54.445;45.831;111
+Kochkurovo;54.038;45.435;32
+#RU;Moscow
+Kotlovka;55.659;37.604;640
+Kozhukhovo;55.706;37.676;500
+Kozeyevo;55.867;37.617;500
+Kolomenskoye;55.667;37.683;300
+Kokoshkino;55.599;37.171;98
+Kommunarka;55.569;37.490;47
+#RU;Moscow Oblast
+Konobeyevo;55.408;38.663;104
+Koptëvo;55.833;37.522;97
+Korenëvo;55.672;38.008;56
+Konstantinovo;56.550;38.033;36
+Kostino;56.033;37.917;30
+Kolyubakino;55.668;36.532;27
+Kostrovo;55.894;36.695;26
+#RU;Murmansk
+Kola;68.881;33.018;106
+Koashva;67.656;34.082;9
+#RU;Nizhny Novgorod Oblast
+Kovernino;57.128;43.815;70
+Bol’shoye Kozino;56.404;43.714;67
+Dal’neye Konstantinovo;55.808;44.089;45
+Pamyat’ Parizhskoy Kommuny;56.105;44.495;40
+Maloye Kozino;56.438;43.675;9
+#RU;Novgorod Oblast
+Konchanskoye-Suvorovskoye;58.656;34.069;6
+#RU;Novosibirsk Oblast
+Kolyvan’;55.309;82.742;108
+Kol’tsovo;54.942;83.192;100
+Kochki;54.332;80.493;41
+#RU;Omsk Oblast
+Kormilovka;55.003;74.103;102
+Kolosovka;56.469;73.617;58
+#RU;Orenburg Oblast
+Krasnyy Kommunar;51.964;55.367;42
+Koltubanovskiy;52.941;52.027;38
+Komarovskiy;51.032;59.866;0
+#RU;Oryol oblast
+Kolpna;52.223;37.031;71
+Korsakovo;53.268;37.358;15
+#RU;Penza Oblast
+Kolyshley;52.700;44.537;84
+Kondol’;52.819;45.058;36
+#RU;Perm Krai
+Kondratovo;57.980;56.107;56
+Kochëvo;59.600;54.315;33
+Yuzhnyy-Kospashskiy;58.972;57.759;23
+Severnyy-Kospashskiy;59.090;57.804;22
+Kosa;59.945;54.992;22
+Komarikhinskiy;58.098;57.116;15
+#RU;Rostov
+Koksovyy;48.197;40.643;85
+#RU;Ryazan Oblast
+Korablino;53.927;40.024;145
+#RU;Samara Oblast
+Koshki;54.209;50.467;81
+#RU;Saratov Oblast
+Kormëzhka;51.901;48.016;15
+#RU;St. Petersburg
+Komendantsky aerodrom;60.004;30.275;841
+Kolomyagi;60.024;30.285;399
+Komarovo;60.187;29.809;12
+#RU;Stavropol Kray
+Konstantinovskaya;44.046;43.158;71
+Konstantinovskoye;45.299;42.637;58
+Komsomolets;44.020;43.570;31
+#RU;Tambov Oblast
+Komsomolets;52.769;41.287;37
+#RU;Tomsk Oblast
+Kozhevnikovo;56.262;83.968;80
+#RU;Tula Oblast
+Kosaya Gora;54.119;37.545;178
+#RU;Tver Oblast
+Kozlovo;56.510;36.273;42
+#RU;Vladimir Oblast
+Kosterevo;55.930;39.614;93
+Kommunar;56.112;40.447;31
+#RU;Voronezh Oblast
+Kolodeznyy;51.333;39.183;59
+Yelan’-Koleno;51.152;41.231;53
+Yelan’-Kolenovskiy;51.163;41.151;41
+Kozlovka;50.862;40.452;33
+Korotoyak;50.988;39.184;19
+Kostenki;51.396;39.038;10
+#RU;Yamalo-Nenets
+Korotchaevo;65.910;78.209;70
+#RU;Yaroslavl Oblast
+Konstantinovskiy;57.830;39.590;57
+Kolenovo;56.954;39.192;6
+#RU;Zabaykalskiy (Transbaikal) Kray
+Kokuy;52.208;117.553;78
+#SB;Honiara
+Kola'a;-9.441;159.970;208
+#SE;Jönköping
+Korsberga;57.302;15.125;7
+Kortebo;57.817;14.150;5
+#SE;Kronoberg
+Kosta;56.843;15.396;10
+#SE;Norrbotten
+Koskullskulle;67.183;20.750;8
+Korpilombolo;66.852;23.055;5
+#SE;Skåne
+Köpingebro;55.455;13.935;13
+Gärds Köpinge;55.933;14.150;9
+#SE;Stockholm
+Kopparmora;59.333;18.583;23
+#SE;Värmland
+Koppom;59.703;12.154;7
+#SE;Västernorrland
+Köpmanholmen;63.167;18.567;12
+#SE;Västmanland
+Kolsva;59.600;15.833;24
+Kolbäck;59.565;16.230;20
+#SE;Västra Götaland
+Kode;57.943;11.851;16
+#SE;Örebro
+Kopparberg;59.876;14.994;31
+#SI;Komenda
+Komenda;46.205;14.538;9
+#SI;Municipality of Hrpelje–Kozina
+Kozina;45.610;13.936;5
+#SI;Municipality of Izola
+Korte;45.491;13.671;8
+#SI;Municipality of Jesenice
+Koroška Bela;46.449;14.111;22
+#SI;Municipality of Kobarid
+Kobarid;46.248;13.579;11
+#SI;Municipality of Kobilje
+Kobilje;46.685;16.394;5
+#SI;Municipality of Komen
+Komen;45.816;13.748;6
+#SI;Municipality of Kostanjevica na Krki
+Kostanjevica na Krki;45.846;15.420;7
+#SI;Municipality of Kostel
+Kostel;45.508;14.909;6
+#SI;Municipality of Kozje
+Kozje;46.073;15.560;6
+#SI;Municipality of Kočevje
+Kočevje;45.643;14.860;81
+#SI;Municipality of Kungota
+Kozjak nad Pesnico;46.610;15.634;6
+#SI;Municipality of Ravne na Koroškem
+Ravne na Koroškem;46.543;14.971;70
+Kotlje;46.521;14.987;10
+#SI;Municipality of Slovenska Bistrica
+Kovača Vas;46.411;15.559;6
+#SI;Municipality of Slovenske Konjice
+Slovenske Konjice;46.337;15.423;49
+#SI;Municipality of Tržič
+Kovor;46.350;14.283;8
+#SI;Municipality of Črna na Koroškem
+Črna na Koroškem;46.470;14.850;24
+#SI;Urban Municipality of Celje
+Košnica pri Celju;46.217;15.233;6
+#SI;Urban Municipality of Koper
+Kolomban;45.590;13.747;5
+#SI;Urban Municipality of Kranj
+Kokrica;46.270;14.361;16
+#SK;Banská Bystrica Region
+Kováčová;48.601;19.103;16
+Fiľakovské Kováče;48.292;19.776;9
+#SK;Bratislava Region
+Kostolište;48.450;16.983;24
+Kostolná pri Dunaji;48.185;17.436;9
+#SK;Košice Region
+Kolinovce;48.928;20.852;6
+#SK;Nitra Region
+Kolárovo;47.923;17.985;105
+Komjatice;48.157;18.170;42
+Bátorove Kosihy;47.829;18.420;33
+Kolíňany;48.361;18.197;15
+Kolta;48.017;18.412;13
+Jedľové Kostoľany;48.469;18.498;9
+#SK;Prešov Region
+Kobyly;49.215;21.298;9
+Kochanovce;48.953;21.942;7
+Koprivnica;49.157;21.394;7
+Košarovce;49.042;21.781;6
+Koškovce;49.047;21.955;6
+#SK;Trenčín Region
+Košeca;49.009;18.261;28
+Zemianske Kostoľany;48.688;18.527;17
+Dolné Kočkovce;49.094;18.325;12
+Košecké Podhradie;48.973;18.306;11
+Koš;48.741;18.586;10
+Adamovské Kochanovce;48.853;17.926;9
+Kostolná-Záriečie;48.877;17.969;7
+Kocurany;48.772;18.544;5
+#SK;Trnava Region
+Veľké Kostoľany;48.510;17.722;28
+Kopčany;48.787;17.113;25
+Biely Kostol;48.368;17.530;25
+Kostolné Kračany;47.983;17.576;14
+Košolná;48.425;17.465;9
+Koválov;48.704;17.282;7
+Kočín-Lančár;48.595;17.651;5
+#SK;Žilina Region
+Kotešová;49.241;18.599;21
+Komjatná;49.147;19.244;20
+Kolárovice;49.272;18.533;18
+#SL;Eastern Province
+Koyima;8.706;-11.022;27
+#SL;Northern Province
+Konakridee;8.698;-13.239;31
+#SL;Southern Province
+Koribundu;7.710;-11.694;46
+#SN;Kolda
+Kounkané;12.933;-14.083;108
+#SN;Tambacounda
+Kotiari;13.900;-13.450;42
+#SS;Upper Nile
+Kodok;9.889;32.109;77
+#SX;
+Koolbaai;18.040;-63.084;60
+#TG;Kara
+Guérin-Kouka;9.691;0.611;96
+#TG;Plateaux
+Kouniohou;7.667;0.800;60
+#TH;Chon Buri
+Ko Si Chang;13.164;100.805;50
+Ko Chan;13.416;101.335;0
+#TH;Kamphaeng Phet
+Kosamphi Nakhon;16.631;99.350;0
+#TH;Krabi
+Ko Lanta;7.534;99.086;61
+#TH;Lampang
+Ko Kha;18.192;99.394;0
+#TH;Maha Sarakham
+Kosum Phisai;16.249;103.067;107
+#TH;Phang Nga
+Ko Yao;8.110;98.592;0
+#TH;Phatthalung
+Kong Ra;7.403;99.950;0
+#TH;Sukhothai
+Kong Krailat;16.952;99.978;0
+#TH;Surat Thani
+Ko Pha Ngan;9.758;100.029;118
+Koh Tao;10.098;99.838;14
+Ko Pha Ngan;9.719;99.995;0
+#TH;Trat
+Ko Chang;12.045;102.300;123
+Ko Kood;11.656;102.541;29
+Ko Chang Tai;12.002;102.373;23
+Ko Kut;11.658;102.542;0
+Ko Chang;12.104;102.352;0
+#TJ;Sughd
+Konsoy;40.492;69.702;60
+#TM;Ahal
+Könegümmez;38.384;56.958;11
+#TM;Balkan
+Könekesir;38.220;56.925;28
+#TM;Lebap
+Köýtendag;37.516;66.013;87
+#TM;Mary
+Kommunizm;37.612;61.925;17
+#TN;Monastir Governorate
+Zaouiet Kountech;35.633;10.767;67
+#TN;Nabeul Governorate
+Korbous;36.817;10.569;35
+#TN;Sousse Governorate
+Kondhar;35.933;10.302;38
+#TO;Tongatapu
+Tofoa-Koloua;-21.156;-175.229;35
+Kolonga;-21.133;-175.067;12
+Kolovai;-21.101;-175.338;6
+#TR;Adana
+Koprulu;37.013;35.335;24
+Köklüce;36.940;35.423;11
+Kökez;37.581;35.287;10
+Kösreli;37.163;35.978;0
+#TR;Adıyaman Province
+Kömür;37.868;38.430;29
+Köseler;37.700;38.625;7
+Koçali;37.923;38.258;5
+#TR;Afyonkarahisar Province
+Koçhisar;38.460;30.196;5
+#TR;Ankara
+Koparan;39.727;32.668;5
+#TR;Antalya
+Köşkerler;36.281;30.001;23
+Aşağı Kocayatak;36.910;30.959;15
+Kovanlık;37.142;30.585;13
+Kozağacı;36.951;29.919;11
+Köprülü;36.732;32.185;0
+Konyaaltı;36.866;30.630;0
+#TR;Ardahan
+Koyunpınarı;41.242;42.782;8
+#TR;Artvin
+Koprucu;41.471;41.559;7
+#TR;Aydın
+Köşk;37.853;28.052;97
+Koçarlı;37.761;27.706;86
+Kocagür;37.840;27.906;9
+Konuklu;37.882;27.851;8
+Koyuncular;37.655;28.416;6
+#TR;Ağrı
+Koçkıran;39.540;44.065;47
+Konakbeyi;39.147;42.862;7
+Koçaklar;39.232;42.702;6
+#TR;Balıkesir
+Kocaeli;39.625;27.511;6
+Korucu;39.470;27.365;0
+Konakpınar;39.434;27.836;0
+#TR;Bartın
+Kocareis;41.651;32.305;6
+Kocaköy;41.694;32.479;5
+Kozcağız;41.483;32.333;0
+#TR;Batman
+Koçaklı;38.075;41.342;8
+Kösetarla;37.889;41.199;7
+Kozlu;37.637;41.369;6
+#TR;Bayburt Province
+Konursu;40.394;40.254;9
+#TR;Burdur
+Kocaaliler;37.317;30.740;22
+Kozluca;37.493;30.133;10
+#TR;Bursa Province
+Koşuboğazı;40.050;28.250;10
+Kozluören;40.126;29.353;8
+#TR;Canakkale
+Kozçeşme;40.266;27.031;8
+Kösedere;39.627;26.183;7
+Kocagür;40.355;27.185;6
+#TR;Denizli
+Kocabaş;37.812;29.330;9
+Kocayaka;38.250;29.655;7
+Kozlar;37.251;29.010;6
+#TR;Diyarbakır Province
+Kocaköy;38.289;40.498;65
+Köseli;37.839;40.608;12
+Kömürtaş;38.230;39.798;8
+Kopuzlu;37.953;40.959;7
+Kortaş;38.304;39.656;7
+Koyungüden;38.074;40.362;6
+#TR;Düzce
+Konuralp;40.905;31.146;0
+#TR;Edirne
+Kocahıdır;40.808;26.404;10
+Koyuntepe;40.767;26.346;10
+#TR;Elazığ
+Korucu;38.590;39.518;6
+#TR;Erzurum
+Koçyayla;39.510;41.400;9
+Koçkaya;40.394;41.962;6
+Köprüköy;39.966;41.868;0
+Kömürlü;40.735;42.288;0
+#TR;Gaziantep
+Kocatepe;37.042;37.692;12
+Köksalan;37.278;37.239;11
+Köklüce;37.469;37.621;11
+Kozluyazı;37.192;37.508;9
+Koçlu;37.307;37.428;7
+#TR;Giresun
+Kovanlık;40.755;38.112;0
+#TR;Gümüşhane Province
+Köse;40.207;39.646;87
+#TR;Hatay
+Koçören;36.180;36.096;20
+Konaklı;36.806;36.285;8
+#TR;Isparta
+Kozluçay;38.203;31.295;14
+Körküler;38.396;31.048;10
+Koruyaka;38.144;31.224;8
+#TR;Iğdır
+Konaklı Mahallesi;39.894;44.066;67
+Köprüler;39.878;44.516;11
+#TR;Kars Province
+Kocaköy;40.289;43.461;16
+Koçköy;40.865;43.516;7
+Koyunyurdu;40.413;42.916;6
+Köprübaşı Mahallesi;40.467;42.803;6
+Kötek;40.218;43.002;5
+#TR;Kayseri
+Kocasinan;38.750;35.471;0
+#TR;Kocaeli
+Köseköy;40.740;30.006;92
+Kocakaymaz;40.953;30.102;64
+#TR;Kütahya
+Köprüören;39.508;29.762;0
+#TR;Kırklareli
+Kofçaz;41.945;27.158;16
+#TR;Kırşehir
+Kösefakılı;39.594;34.136;0
+#TR;Manisa
+Köprübaşı;38.750;28.405;47
+#TR;Mardin
+Kovanlı;37.219;40.341;14
+Kovalı;37.191;40.254;13
+Koçyiğit;37.280;40.223;7
+Kocalar;37.266;40.643;7
+Körsu;37.006;40.299;6
+Kocatepe;37.229;40.161;0
+#TR;Mersin
+Kocahasanlı;36.584;34.274;57
+Köseçobanlı;36.444;33.136;22
+Kösbucağı;36.686;34.247;19
+Köprübaşı;36.109;32.843;13
+Kocayer;36.879;34.319;6
+#TR;Muğla
+Konacık;37.045;27.410;53
+#TR;Muş
+Korkut;38.734;41.784;81
+#TR;Nevşehir Province
+Kozaklı;39.221;34.851;0
+#TR;Samsun
+Köprübaşı;41.048;35.517;1
+Kolay;41.418;35.801;0
+#TR;Siirt
+Konakpınar;37.924;41.632;8
+#TR;Sivas
+Koyulhisar;40.302;37.823;55
+Konakpınar;38.906;37.297;0
+#TR;Tokat Province
+Kozlu;40.609;36.479;0
+#TR;Trabzon
+Köprübaşı;40.807;40.114;53
+#TR;Tunceli
+Kocakoç;39.117;39.659;0
+#TR;Van
+Konalga;37.872;43.051;24
+Kocapınar;39.096;43.196;0
+#TR;Yalova
+Koruköy;40.654;29.163;30
+Kocadere;40.630;29.030;11
+#TR;Zonguldak Province
+Koramanlar;41.414;32.191;13
+Kozlu;41.432;31.746;0
+#TR;Çankırı
+Korgun;40.735;33.518;77
+#TR;İzmir Province
+Körfez;38.488;27.138;55
+Köyiçi;38.497;27.062;39
+Konaklı;38.113;27.996;19
+Kozak;39.251;27.090;0
+#TR;Şanlıurfa
+Konuklu;37.126;38.849;78
+Koyunluca;36.823;39.343;10
+#TR;Şırnak
+Köyceğiz;37.179;41.878;7
+Koçtepe;37.543;41.866;6
+#TZ;Dodoma
+Kongwa;-6.200;36.417;118
+#TZ;Pemba North
+Konde;-4.950;39.750;95
+#TZ;Zanzibar Central/South
+Koani Ndogo;-6.133;39.283;23
+Koani;-6.133;39.283;22
+#UA;Cherkasy
+Kozatske;49.099;31.145;16
+Korobivka;49.616;31.957;12
+Staryi Kovrai;49.543;32.449;9
+Kovrai;49.812;31.934;9
+Kononivka;50.192;32.090;8
+Kolomytsi;50.071;32.176;7
+Kovalivka;50.171;32.058;6
+Kovtuny;49.760;32.065;5
+#UA;Chernihiv Oblast
+Koryukivka;51.775;32.247;142
+Kozelets;50.912;31.117;76
+Korop;51.567;32.952;51
+Kobyzhcha;50.829;31.504;43
+Mykhailo-Kotsiubynske;51.451;31.078;28
+Koty;51.530;31.265;17
+Kolychivka;51.416;31.303;15
+Komarivka;51.235;32.144;0
+#UA;Chernivtsi
+Kolinkivtsy;48.413;26.125;52
+Kostychany;48.226;26.515;34
+Koroviia;48.224;25.972;30
+Koteleve;48.283;26.358;30
+Kostryzhivka;48.655;25.709;26
+Korytne;48.335;25.389;24
+Kobolchyn;48.502;27.369;24
+Komariv;48.561;26.989;18
+Korchivtsi;48.011;25.772;17
+Komarivtsi;48.199;25.580;16
+Zrub-Komarivskyy;48.159;25.569;15
+Kostyntsi;48.280;25.636;12
+Koshulyany;48.248;26.558;11
+Sloboda-Komarivtsi;48.228;25.628;11
+Kozyryany;48.368;26.646;10
+Korman;48.565;27.168;10
+Konyatyn;48.042;24.938;7
+Konovka;48.509;26.720;6
+#UA;Crimea
+Koreyiz;44.431;34.084;55
+Komsomol’skoye;45.019;34.030;44
+Kol’chugino;44.944;33.789;40
+Koktebel;44.965;35.248;28
+Kotel’nikovo;45.366;34.026;14
+Kormovoye;45.500;33.612;14
+Konstantinovka;44.855;34.121;14
+Kolosky;45.271;33.300;11
+Kolodeznoye;45.227;34.337;10
+Kostochkovka;45.317;34.674;9
+Kondratyevo;45.631;34.474;8
+Kovyl’noye;45.690;33.528;8
+Kol’tsovo;45.328;33.450;7
+Komarovka;45.358;34.158;7
+Komsomol’skoye;45.776;34.395;6
+Kolodeznoye;45.022;33.832;5
+#UA;Dnipropetrovsk
+Novi Kodaky;48.487;34.956;150
+Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat;47.840;33.343;68
+Stari Kodaky;48.377;35.124;16
+Komisarivka;48.462;33.798;10
+Kolomiytsi;47.965;36.345;9
+Kozyrshchyna;49.029;35.296;5
+#UA;Donetsk
+Korsun;48.204;38.083;31
+Komar;47.978;36.746;17
+Kopani;47.760;38.338;11
+Kondytsioner;48.722;37.508;11
+Kostiantynopil;48.001;37.040;10
+Bilosarayska Kosa;46.903;37.345;9
+Komyshuvate;47.086;37.169;8
+Koroviy Yar;49.155;37.629;7
+Kolosnykove;48.051;38.056;6
+Novyi Komar;47.882;36.838;5
+Komyshuvakha;48.641;37.453;5
+#UA;Ivano-Frankivsk
+Kosiv;48.321;25.091;85
+Kosmach;48.331;24.814;61
+Kosmach;48.750;24.370;15
+Korshiv;48.659;25.018;0
+#UA;Kharkiv
+Korotych;49.947;36.037;49
+Bilyi Kolodiaz;50.204;37.113;37
+Kochetok;49.880;36.737;35
+Kolomak;49.841;35.300;27
+Koziyivka;50.147;35.222;23
+Kozacha Lopan;50.332;36.198;12
+Kolontayiv;49.980;34.960;12
+Novyi Korotych;49.956;36.009;8
+#UA;Kherson
+Komyshany;46.640;32.503;69
+Velyki Kopani;46.489;32.972;55
+Kozatske;46.786;33.350;37
+Kozachi Laheri;46.705;32.982;36
+Mali Kopani;46.436;32.725;22
+Kostohryzove;46.499;32.859;19
+Kozatska Sloboda;47.119;33.856;16
+Kostyantynivka;46.827;33.869;15
+Kozachi Laheri;46.943;34.048;5
+Kochubeivka;47.496;33.211;0
+#UA;Kirovohrad
+Kompaniyivka;48.250;32.201;44
+Kosivka;48.813;33.027;14
+Kozatske;48.337;33.462;11
+Korobchyne;48.765;31.493;10
+#UA;Kyiv City
+Korchuvate;50.363;30.555;78
+Koncha-Zaspa;50.300;30.575;18
+#UA;Kyiv Oblast
+Kozyn;50.222;30.653;35
+Kozhanka;49.972;29.764;18
+Kovalivka;49.982;30.013;16
+Kodra;50.595;29.559;14
+Kodaky;50.100;30.271;13
+Korniyivka;50.417;31.463;11
+Kolonshchyna;50.452;29.948;9
+#UA;Luhansk
+Koliadivka;49.083;39.195;9
+Kolomyichykha;49.448;37.972;5
+#UA;Lviv
+Komarno;49.627;23.696;37
+#UA;Mykolaiv
+Kobleve;46.665;31.208;24
+Kostyantynivka;47.831;31.152;21
+Kovalivka;47.268;31.736;20
+Kotlyareve;46.886;32.219;16
+Kozyrka;46.810;31.880;11
+Kobzartsi;47.144;32.766;11
+Kostychi;47.289;32.224;9
+Kostyantynivka;47.095;31.919;8
+Kozubivka;47.541;31.146;7
+Zeleni Koshary;47.881;30.840;7
+Komisarivka;47.024;31.309;7
+#UA;Odesa
+Kodyma;48.103;29.126;85
+Komyshivka;45.519;29.124;35
+Kotlovyna;45.507;28.574;26
+Korsuntsi;46.591;30.765;21
+Konoplyane;47.046;30.478;17
+Kozatske;46.349;30.045;16
+Krasna Kosa;46.333;30.100;10
+Kosy;47.679;29.498;10
+Koshary;46.966;30.168;9
+Korytne;47.992;29.690;8
+Kozatske;47.225;29.705;7
+Kozatske;47.994;29.647;6
+Kokhanivka;47.613;30.016;6
+Kochkuvate;45.803;29.876;5
+#UA;Poltava
+Kotelva;50.068;34.747;121
+Kobelyaky;49.149;34.202;98
+Kostroma;49.037;33.439;38
+Kozelshchyna;49.217;33.849;36
+Velyka Kokhnivka;49.117;33.480;27
+Kovalivka;49.611;34.708;21
+Komyshnya;50.186;33.683;21
+Koshmanivka;49.528;34.981;21
+Mala Kokhnivka;49.077;33.480;12
+Malyi Kobeliachok;49.344;34.218;11
+Kochubeivka;49.753;35.117;10
+Kochubeivka;49.234;34.489;10
+Kovalivka;50.022;34.057;9
+Kovali;50.256;32.951;9
+Korovai;50.156;32.347;9
+Kolomatske;49.609;34.768;8
+Kovali;49.817;33.449;8
+Velykyi Kobeliachok;49.366;34.116;7
+Konovalivka;49.201;34.795;6
+Kobeliachok;49.067;33.800;6
+Kozubivka;49.723;33.182;6
+Korniivka;50.090;32.446;5
+Nova Kochubeyivka;49.760;34.954;5
+Korsunivka;50.248;33.499;5
+Kozlivshchyna;49.779;34.750;5
+Koverdyna Balka;49.949;34.099;5
+Komendantivka;49.065;33.867;5
+#UA;Rivne Oblast
+Korets;50.619;27.158;69
+Koloniya Zastav’ye;50.817;27.033;36
+Kolodenka;50.586;26.316;31
+Novyi Korets;50.615;27.142;23
+Koryst;50.596;26.999;13
+Kozyn;50.268;25.461;0
+Kornyn;50.560;26.287;0
+#UA;Sevastopol City
+Korabelna Storona;44.609;33.543;667
+Komyshova Bukhta;44.584;33.441;102
+#UA;Sumy
+Kovpakivskyi;50.925;34.795;1424
+Korovyntsi;50.809;33.751;0
+Komyshi;50.311;34.476;0
+#UA;Ternopil
+Kozova;49.432;25.145;90
+Kopychyntsi;49.103;25.912;65
+Koropets;48.932;25.178;32
+Kozliv;49.554;25.346;18
+Kolyndiany;48.962;25.952;0
+#UA;Vinnytsia
+Kopaihorod;48.854;27.802;12
+#UA;Volyn
+Komarove;51.168;25.760;9
+Kopachivka;50.880;25.223;0
+Kolodiazhne;51.181;24.798;0
+Kolky;51.101;25.667;0
+#UA;Zakarpattia
+Korolevo;48.157;23.138;104
+Velyki Komiaty;48.237;22.977;68
+Kolochava;48.426;23.698;48
+Kolchyno;48.469;22.758;43
+Kosivska Poliana;48.005;24.111;42
+Kostylivka;47.993;24.201;40
+Kobyletska Polyana;48.061;24.072;35
+Velyka Kopanya;48.193;23.129;35
+Koshelovo;48.238;23.335;31
+Kopashnovo;48.218;23.484;30
+Koson;48.254;22.459;23
+Kolodne;48.165;23.600;21
+Korytniany;48.552;22.299;17
+Ruski Komarivtsi;48.521;22.438;16
+Verkhnii Koropets;48.432;22.787;14
+Kontsovo;48.571;22.248;13
+Mala Kopania;48.168;23.094;13
+Kosyno;48.513;22.793;10
+Kostryna;48.942;22.593;10
+Palad-Komarivtsi;48.526;22.175;8
+Nyzhnii Koropets;48.362;22.666;8
+Kopynivtsi;48.543;22.640;8
+Konoplivtsi;48.443;22.762;5
+Kostrynska Roztoka;48.932;22.628;5
+#UA;Zaporizhzhia
+Kosmichnyi;47.784;35.218;857
+Kostyantynivka;46.818;35.424;115
+Koloniya;46.751;36.814;98
+Komyshuvakha;47.715;35.524;52
+Komysh-Zorya;47.331;36.696;22
+Korniivka;47.079;34.617;9
+Koshove;46.718;34.803;6
+Berdyanska Kosa;46.665;36.801;5
+#UA;Zhytomyr Oblast
+Korolyov;50.245;28.700;1140
+Velyki Korovyntsi;49.982;28.295;22
+Kornyn;50.097;29.539;20
+Koshelivka;50.544;28.283;6
+#UG;Northern Region
+Kole;2.400;32.800;0
+#US;Alaska
+Kodiak;57.789;-152.405;63
+Kotzebue;66.898;-162.598;33
+Kodiak Station;57.766;-152.600;13
+Kotlik;63.033;-163.556;6
+#US;Arizona
+Komatke;33.314;-112.170;8
+#US;California
+Koreatown;34.058;-118.301;1243
+#US;Hawaii
+Kailua-Kona;19.640;-155.999;120
+Koloa-Poipu;21.894;-159.465;29
+Ko ʻOlina-Honokai Hale;21.337;-158.117;29
+Koloa;21.904;-159.467;21
+Ko Olina;21.340;-158.126;18
+#US;Idaho
+Kootenai;48.310;-116.514;8
+Kooskia;46.145;-115.978;6
+#US;Indiana
+Kouts;41.317;-87.026;20
+Koontz Lake;41.418;-86.486;16
+#US;Mississippi
+Kosciusko;33.058;-89.590;72
+#US;Oklahoma
+Konawa;34.960;-96.753;13
+#US;Pennsylvania
+Koppel;40.834;-80.322;7
+#US;Texas
+Kountze;30.372;-94.312;21
+#US;West Virginia
+Kopperston;37.748;-81.570;6
+#US;Wisconsin
+Kohler;43.739;-87.782;21
+Kohler;43.496;-88.023;20
+Lake Koshkonong;42.910;-88.920;12
+#UZ;Namangan
+Kosonsoy Shahri;41.263;71.542;0
+#UZ;Navoiy Region
+Konimex;40.276;65.145;0
+#UZ;Qashqadaryo
+Koson Shahri;39.045;65.591;0
+#VN;Gia Lai
+Kông Chro;13.775;108.526;0
+Kon Dơng;14.039;108.250;0
+#VN;Lam Dong
+Kon Pang;11.733;108.083;13
+#XK;Pec
+Kosuriq;42.570;20.465;12
+#YT;Koungou
+Majikavo Koropa;-12.747;45.221;117
+#ZA;Eastern Cape
+Komga;-32.577;27.892;97
+#ZA;Free State
+Koffiefontein;-29.407;25.003;125
+#ZA;Mpumalanga
+Komati;-26.095;29.461;22
+#ZA;Western Cape
+Koekenaap;-31.527;18.291;19
+Koringberg;-33.018;18.678;15
+
+kobul;Kabul;AF
+korientes;Corrientes;AR
+korijentes;Corrientes;AR
+korjentesas;Corrientes;AR
+korrientes;Corrientes;AR
+kolienteseu;Corrientes;AR
+kori aintasa;Corrientes;AR
+koriyentesa;Corrientes;AR
+kordava;Córdoba;AR
+kordoba;Córdoba;AR
+kordobo;Córdoba;AR
+kordov;Córdoba;AR
+koleudoba;Córdoba;AR
+koradoba;Córdoba;AR
+korudoba;Córdoba;AR
+komila;Comilla;BD
+komilla;Comilla;BD
+komille;Comilla;BD
+kotwali;Rangpur;BD
+koks bazar;Cox’s Bāzār;BD
+kota brusel;Brussels;BE
+kota antwerpen;Antwerp;BE
+kotonou;Cotonou;BJ
+kotonu;Cotonou;BJ
+kottonau;Cotonou;BJ
+kocabamb;Cochabamba;BO
+kochabamba;Cochabamba;BO
+ko cha bam ba;Cochabamba;BO
+kochabanba;Cochabamba;BO
+ko wer na dor wa la da ris;Governador Valadares;BR
+ko ya neiy;Goiânia;BR
+kouritiba;Curitiba;BR
+kouritimpa;Curitiba;BR
+kouiampa;Cuiabá;BR
+kotia;Cotia;BR
+kontazhen;Contagem;BR
+kong ta ren;Contagem;BR
+kontagema;Contagem;BR
+kontajen;Contagem;BR
+kolombo;Colombo;BR
+kolombu;Colombo;BR
+kollombu;Colombo;BR
+kolomabo;Colombo;BR
+koronbo;Colombo;BR
+komel;Homyel';BY
+kota quebec;Québec;CA
+kolvezi;Kolwezi;CD
+korhogas;Korhogo;CI
+korkhogo;Korhogo;CI
+korogo;Korhogo;CI
+kologo;Korhogo;CI
+korahogo;Korhogo;CI
+koncepciono;Concepción;CL
+koncepsion;Concepción;CL
+konsep sion;Concepción;CL
+konsepcion;Concepción;CL
+konseps jon;Concepción;CL
+konseps on;Concepción;CL
+konsepshon;Concepción;CL
+konsepsi;Concepción;CL
+konsepsjon;Concepción;CL
+konsepsjuons;Concepción;CL
+konsepsyon;Concepción;CL
+konsebsion;Concepción;CL
+konsepushion;Concepción;CL
+kona shahr;Kashgar;CN
+koria;Korla;CN
+kourla;Korla;CN
+korura;Korla;CN
+komul;Hami;CN
+koumoul;Hami;CN
+koyiu;Zhaoqing;CN
+koynihsien;Zhaoqing;CN
+kong ming;Kunming;CN
+kounmink;Kunming;CN
+kong mun su;Jiangmen;CN
+kongmoon;Jiangmen;CN
+kongmun;Jiangmen;CN
+kong goan chhi;Guangyuan;CN
+ko tse;Heze;CN
+kong chu su;Guangzhou;CN
+koshu;Guangzhou;CN
+kouan nktsoou;Guangzhou;CN
+kouang chou;Guangzhou;CN
+kochow;Gaozhou;CN
+kong chiu chhi;Ganzhou;CN
+kota jilin;Jilin;CN
+koroto;Huludao;CN
+koekxot shehiri;Hohhot;CN
+kokxot shehiri;Hohhot;CN
+koelle;Köln;DE
+koeln;Köln;DE
+kol n;Köln;DE
+kolin nad rynem;Köln;DE
+kolin nad rynom;Köln;DE
+koloin;Köln;DE
+kolon;Köln;DE
+kolle;Köln;DE
+kobenhamman;Copenhagen;DK
+kobenhaven;Copenhagen;DK
+kobenhavn;Copenhagen;DK
+kodan;Copenhagen;DK
+koebenhavn;Copenhagen;DK
+koeoepenhamina;Copenhagen;DK
+koepenhamn;Copenhagen;DK
+kopenage;Copenhagen;DK
+kopenchage;Copenhagen;DK
+kopengagen;Copenhagen;DK
+kopenhaagen;Copenhagen;DK
+kopenhag;Copenhagen;DK
+kopenkhagen;Copenhagen;DK
+koppenhaga;Copenhagen;DK
+kopenhamn;Copenhagen;DK
+koopenhamina;Copenhagen;DK
+kopanahagana;Copenhagen;DK
+kopenahagena;Copenhagen;DK
+kopenahegena;Copenhagen;DK
+konstantina;Constantine;DZ
+konstantini;Constantine;DZ
+konasatainta ina;Constantine;DZ
+konsutantinu;Constantine;DZ
+kolyvan;Tallinn;EE
+kota ramadan;Al ‘Āshir min Ramaḑān;EG
+kordava;Córdoba;ES
+kordoba;Córdoba;ES
+kordova;Córdoba;ES
+kordovo;Córdoba;ES
+kordowa;Córdoba;ES
+koleudoba;Córdoba;ES
+korudoba;Córdoba;ES
+koruna;A Coruña;ES
+korunjo;A Coruña;ES
+koventri;Coventry;GB
+koventry;Coventry;GB
+kovuntri;Coventry;GB
+kobeonteuli;Coventry;GB
+kovhentri;Coventry;GB
+kovuentori;Coventry;GB
+konakri;Conakry;GN
+konakry;Conakry;GN
+konakeuli;Conakry;GN
+konakuri;Conakry;GN
+kota athena;Athens;GR
+koban;Cobán;GT
+kovlun;Kowloon City;HK
+kowloon;Kowloon City;HK
+koulun;Kowloon;HK
+kota medan;Medan;ID
+kota lhokseumawe;Lhokseumawe;ID
+kota binjai;Binjai;ID
+koetaradja;Banda Aceh;ID
+kota banda aceh;Banda Aceh;ID
+kota yogyakarta;Yogyakarta;ID
+kota makassar;Makassar;ID
+kota ternate;Ternate;ID
+kota tegal;Tegal;ID
+kota tasikmalaya;Tasikmalaya;ID
+kota tarakan;Tarakan;ID
+kota tanjung pinang;Tanjung Pinang;ID
+kota tanjungpinang;Tanjung Pinang;ID
+kota bandar lampung;Bandar Lampung;ID
+kota tangerang;Tangerang;ID
+kota surakarta;Surakarta;ID
+kota surabaya;Surabaya;ID
+kota sukabumi;Sukabumi;ID
+kota sorong;Sorong;ID
+kota semarang;Semarang;ID
+kota samarinda;Samarinda;ID
+kota purwokerto;Purwokerto;ID
+kota probolinggo;Probolinggo;ID
+kota pontianak;Pontianak;ID
+kota pekanbaru;Pekanbaru;ID
+kota pekalongan;Pekalongan;ID
+kota pasuruan;Pasuruan;ID
+kota palu;Palu;ID
+kota palembang;Palembang;ID
+kota palangka raya;Palangkaraya;ID
+kota padang;Padang;ID
+kota mataram;Mataram;ID
+kota manado;Manado;ID
+kota malang;Malang;ID
+kota madiun;Madiun;ID
+kota lubuklinggau;Lubuklinggau;ID
+kota kendari;Kendari;ID
+kota kediri;Kediri;ID
+koningin van het oosten;Jakarta;ID
+kota dumai;Dumai;ID
+kota depok;Depok;ID
+kota denpasar;Denpasar;ID
+kota cirebon;Cirebon;ID
+kota cimahi;Cimahi;ID
+kota bogor;Bogor;ID
+kota bitung;Bitung;ID
+kota bengkulu;Bengkulu;ID
+kota bekasi;Bekasi;ID
+kota batu;Batu;ID
+kota bandung;Bandung;ID
+kota balikpapan;Balikpapan;ID
+kota ambon;Ambon;ID
+koepang;Kupang;ID
+kota kupang;Kupang;ID
+kota jayapura;Jayapura;ID
+kotabaru;Jayapura;ID
+kota batam;Batam;ID
+kork;Cork;IE
+kokeu;Cork;IE
+koku;Cork;IE
+kouds;Jerusalem;IL
+kolam;Kollam;IN
+kol lam;Kollam;IN
+korramu;Kollam;IN
+kodial;Mangaluru;IN
+kodiyal;Mangaluru;IN
+kojikode;Kozhikode;IN
+kolikod;Kozhikode;IN
+kozhikkot;Kozhikode;IN
+kozhikod;Kozhikode;IN
+kozikkot;Kozhikode;IN
+kozikode;Kozhikode;IN
+kozsikode;Kozhikode;IN
+kojhikora;Kozhikode;IN
+kolikkot;Kozhikode;IN
+kolikora;Kozhikode;IN
+kotta;Kota;IN
+koraba jila;Korba;IN
+korpa;Korba;IN
+kolkhapur;Kolhāpur;IN
+korakhpur;Gorakhpur;IN
+korakpur;Gorakhpur;IN
+koimbator;Coimbatore;IN
+koimbatur;Coimbatore;IN
+kojambuttur;Coimbatore;IN
+kovai;Coimbatore;IN
+koyambattur;Coimbatore;IN
+koyamuttur;Coimbatore;IN
+ko ibatura;Coimbatore;IN
+ko imabatore;Coimbatore;IN
+ko imbatora;Coimbatore;IN
+ko imbatura;Coimbatore;IN
+koimbatoleu;Coimbatore;IN
+koyambatura;Coimbatore;IN
+koyampattur;Coimbatore;IN
+koyamputtur;Coimbatore;IN
+koyanbuttouru;Coimbatore;IN
+koczin;Kochi;IN
+kocci;Kochi;IN
+koci;Kochi;IN
+kolkat;Kolkata;IN
+ko l ka ta;Kolkata;IN
+kolakata;Kolkata;IN
+korukata;Kolkata;IN
+koil;Alīgarh;IN
+koma;Qom;IR
+koramshar;Khorramshahr;IR
+koramsjar;Khorramshahr;IR
+kota isfahan;Isfahan;IR
+koromo;Toyota;JP
+koshigaja;Koshigaya;JP
+kosigaja;Koshigaya;JP
+kosigaya chhi;Koshigaya;JP
+kosyigaya;Koshigaya;JP
+koci;Kochi;JP
+koti;Kochi;JP
+kouchi;Kochi;JP
+kompe;Kobe;JP
+kope;Kobe;JP
+koubeshi;Kobe;JP
+korijama;Kōriyama;JP
+konan;Hŭngnam;KP
+kokai;Kanggye;KP
+koshu;Gwangju;KR
+kosyu;Gwangju;KR
+kojan;Goyang-si;KR
+koryo;Gangneung;KR
+kota jeju;Jeju City;KR
+kozolorda;Qyzylorda;KZ
+kostanai;Kostanay;KZ
+kostanaj;Kostanay;KZ
+kosatana e;Kostanay;KZ
+koseutanai;Kostanay;KZ
+kosutanai;Kostanay;KZ
+kolombas;Colombo;LK
+kolombo;Colombo;LK
+kolompo;Colombo;LK
+kolonbo;Colombo;LK
+kolabo;Colombo;LK
+kolambo;Colombo;LK
+kollombo;Colombo;LK
+kolumpu;Colombo;LK
+kolunbu;Colombo;LK
+koronbo;Colombo;LK
+kovno;Kaunas;LT
+kowno;Kaunas;LT
+konasa;Kaunas;LT
+kouriga;Khouribga;MA
+kourigha;Khouribga;MA
+kojoakan;Coyoacán;MX
+koyoakan;Coyoacán;MX
+kordoba;Córdoba;MX
+kordov;Córdoba;MX
+koacakoal kos;Coatzacoalcos;MX
+koacakoalkos;Coatzacoalcos;MX
+koateusakoalkoseu;Coatzacoalcos;MX
+koatsuakoarukosu;Coatzacoalcos;MX
+koakalko;San Francisco Coacalco;MX
+kopo can lukas;Cabo San Lucas;MX
+kolonia del val e;Colonia del Valle;MX
+kotakinaballu;Kota Kinabalu;MY
+kotakinabalu;Kota Kinabalu;MY
+kotakinabaru;Kota Kinabalu;MY
+kouala loumpou;Kuala Lumpur;MY
+kolalampur;Kuala Lumpur;MY
+koan tan su;Kuantan;MY
+kota setar;Alor Setar;MY
+ko ta hap lu su;Kota Bharu;MY
+kota baharu;Kota Bharu;MY
+kota bahru;Kota Bharu;MY
+kota baru;Kota Bharu;MY
+kotabalu;Kota Bharu;MY
+kotabaru;Kota Bharu;MY
+kota benin;Benin City;NG
+kommun trondheim;Trondheim;NO
+kousko;Cusco;PE
+kosko;Cusco;PE
+kota valencia;Valencia;PH
+kota tacloban;Tacloban;PH
+kota santa rosa;Santa Rosa;PH
+kota san jose del monte;San Jose del Monte;PH
+kota san fernando;San Fernando;PH
+kota puerto princesa;Puerto Princesa;PH
+kota ormoc;Ormoc;PH
+kota olongapo;Olongapo;PH
+kota meycauayan;Meycauayan;PH
+kota lucena;Lucena;PH
+kota koronadal;Koronadal;PH
+kolonadal;Koronadal;PH
+koronadaru;Koronadal;PH
+koronatal;Koronadal;PH
+kota general santos;General Santos;PH
+kota dasmarinas;Dasmariñas;PH
+kota bato;Cotabato;PH
+kotabato;Cotabato;PH
+kota cebu;Cebu City;PH
+kota calamba;Calamba;PH
+kota butuan;Butuan;PH
+kota binan;Biñan;PH
+kota baguio;Baguio;PH
+kommonvealt;Commonwealth;PH
+kotah;Quetta;PK
+ko ita;Quetta;PK
+koyeta;Quetta;PK
+kota del este;Ciudad del Este;PY
+koestence;Constanţa;RO
+konstanca;Constanţa;RO
+konstanco;Constanţa;RO
+konstansa;Constanţa;RO
+konstanta;Constanţa;RO
+konstantsa;Constanţa;RO
+konstantza;Constanţa;RO
+konstanza;Constanţa;RO
+kostence;Constanţa;RO
+konseutancha;Constanţa;RO
+konsutantsua;Constanţa;RO
+kolosvaru;Cluj-Napoca;RO
+koloszvar;Cluj-Napoca;RO
+kolozsvar;Cluj-Napoca;RO
+koersk;Kursk;RU
+koursk;Kursk;RU
+kostrom;Kostroma;RU
+kosztroma;Kostroma;RU
+kosataroma;Kostroma;RU
+koseuteuloma;Kostroma;RU
+kosutoroma;Kostroma;RU
+kozan;Kazan;RU
+koenigsbarg;Kaliningrad;RU
+koenigsberg;Kaliningrad;RU
+korigsberg;Kaliningrad;RU
+konigsbarg;Kaliningrad;RU
+konigsberg;Kaliningrad;RU
+koergan;Kurgan;RU
+kourgan;Kurgan;RU
+komsomol s k na amuri;Komsomolsk-on-Amur;RU
+komsomol sk;Komsomolsk-on-Amur;RU
+komsomoljsk na amuru;Komsomolsk-on-Amur;RU
+komsomolsk am amur;Komsomolsk-on-Amur;RU
+komsomolsk del amur;Komsomolsk-on-Amur;RU
+komsomolsk na amure;Komsomolsk-on-Amur;RU
+komsomolsk sur l amour;Komsomolsk-on-Amur;RU
+komsomolseukeunaamule;Komsomolsk-on-Amur;RU
+koesice;Košice;SK
+koshice;Košice;SK
+koshici;Košice;SK
+koshycy;Košice;SK
+kositse;Košice;SK
+koszyce;Košice;SK
+koshitsue;Košice;SK
+kosiche;Košice;SK
+kositsa;Košice;SK
+ko niya;Konya;TR
+kon ja;Konya;TR
+koni;Konya;TR
+konja;Konya;TR
+kon ya;Konya;TR
+kordelio;Karşıyaka;TR
+kotyora;Ordu;TR
+konstantinapoly;Istanbul;TR
+konstantinopel;Istanbul;TR
+konstantinopol;Istanbul;TR
+konstantinoupoli;Istanbul;TR
+kostandnupolis;Istanbul;TR
+koruma;Çorum;TR
+kota taipei;Taipei;TW
+kota tainan;Tainan;TW
+kota taichung;Taichung;TW
+kota hsinchu;Hsinchu;TW
+kota keelung;Keelung;TW
+kocjubiiv;Odesa;UA
+kolambus;Columbus;US
+kolumbas;Columbus;US
+kolumbus;Columbus;US
+kolambasa;Columbus;US
+kolleombeoseu;Columbus;US
+koronbasu;Columbus;US
+kota kansas;Kansas City;US
+kolambus;Columbus;US
+kolompous;Columbus;US
+kolumbas;Columbus;US
+kolumbo;Columbus;US
+kolumbs;Columbus;US
+kolumbu;Columbus;US
+kolambas;Columbus;US
+kolampas;Columbus;US
+kolleombeoseu;Columbus;US
+koronbasu;Columbus;US
+kota oklahoma;Oklahoma City;US
+korpous kristi;Corpus Christi;US
+korpus kristi;Corpus Christi;US
+korpus krysty;Corpus Christi;US
+korpuskristi;Corpus Christi;US
+kopasukurisuti;Corpus Christi;US
+kopeoseukeuliseuti;Corpus Christi;US
+korpasa kristi;Corpus Christi;US
+kota new york;New York City;US
+kolorado springs;Colorado Springs;US
+kolorado sprinqs;Colorado Springs;US
+kolorado springz;Colorado Springs;US
+koloradospringsa;Colorado Springs;US
+koloranto sprin nks;Colorado Springs;US
+kolloladoseupeulingseu;Colorado Springs;US
+kolorado springja;Colorado Springs;US
+kolorryado springas;Colorado Springs;US
+kororadosupuringusu;Colorado Springs;US
+kota salt lake;Salt Lake City;US
+kokand;Qo‘qon;UZ
+kokon;Qo‘qon;UZ
+kokanteu;Qo‘qon;UZ
+koro;Coro;VE
+kolo;Coro;VE
+kota ho chi minh;Ho Chi Minh City;VN
+kong ngi su;Quảng Ngãi;VN
+koyam enaga i;Quảng Ngãi;VN
+kontum;Kon Tum;VN
+koh trol;Phu Quoc;VN

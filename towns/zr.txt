@@ -1,0 +1,34 @@
+#CI;Bas-Sassandra District
+Zriglo;5.633;-7.367;34
+#CI;Montagnes
+Zro;6.303;-7.512;41
+#CI;Sassandra-Marahoue
+Zraluo;7.572;-5.889;56
+Zrabisséifla;7.468;-5.914;25
+Zroninfla;7.747;-7.002;11
+#CZ;Central Bohemia
+Zruč nad Sázavou;49.740;15.106;49
+#CZ;Plzeň Region
+Zruč-Senec;49.805;13.422;35
+#HR;Bjelovar-Bilogora
+Zrinski Topolovac;46.018;16.756;5
+#HR;Dubrovnik-Neretva
+Žrnovo;42.945;17.110;14
+#HR;Split-Dalmatia
+Žrnovnica;43.521;16.559;33
+#MK;Zrnovci
+Zrnovci;41.855;22.445;32
+#PL;Lesser Poland
+Zręczyce;49.887;20.218;6
+#SI;Municipality of Zreče
+Zreče;46.382;15.379;29
+#SI;Urban Municipality of Maribor
+Zrkovci;46.548;15.707;6
+#TN;Zaghouan Governorate
+Zriba-Village;36.343;10.249;118
+#UA;Chernivtsi
+Zrub-Komarivskyy;48.159;25.569;15
+#UA;Luhansk
+Zrazkove;48.560;39.221;18
+
+zrnwbyz;Chernivtsi;UA

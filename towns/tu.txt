@@ -1,0 +1,1657 @@
+#AF;Ghowr
+Tūlak;33.975;63.729;0
+#AF;Sar-e Pol Province
+Tukzār;35.948;66.421;120
+#AL;Elbasan County
+Tunjë;40.834;20.112;0
+#AM;Lori
+Tumanyan;41.002;44.649;15
+#AR;Buenos Aires
+San Clemente del Tuyú;-36.354;-56.726;112
+San Bernardo del Tuyú;-36.697;-56.683;70
+#AR;Cordoba
+Villa Tulumba;-30.395;-64.122;12
+#AR;Jujuy
+Tumbaya;-23.858;-65.467;0
+#AR;Mendoza
+Villa Tulumaya;-32.721;-68.596;124
+#AR;San Juan
+Tupelí;-31.836;-68.358;15
+#AR;Santa Cruz
+Yacimientos Río Turbio;-51.536;-72.338;66
+Río Turbio;-51.536;-72.337;66
+#AT;Lower Austria
+Tulln;48.328;16.059;124
+Tullnerbach-Lawies;48.189;16.091;17
+Türnitz;47.931;15.493;14
+Tulbing;48.293;16.122;11
+Baumgarten am Tullnerfeld;48.283;16.033;9
+#AT;Styria
+Turnau;47.558;15.337;9
+#AT;Tyrol
+Tux;47.156;11.729;19
+Tulfes;47.258;11.533;17
+Tumpen;47.167;10.900;7
+#AT;Upper Austria
+Tumeltsham;48.232;13.497;8
+Türkstetten;48.369;14.211;5
+#AU;Australian Capital Territory
+Turner;-35.269;149.125;40
+#AU;New South Wales
+Turramurra;-33.733;151.128;117
+Tuncurry;-32.174;152.499;63
+Tumut;-35.306;148.218;62
+Tumbi Vmbi;-33.367;151.450;50
+North Turramurra;-33.713;151.146;42
+Turvey Park;-35.128;147.363;34
+South Turramurra;-33.749;151.113;30
+Tura Beach;-36.864;149.930;30
+Turrella;-33.930;151.142;25
+Tuross Head;-36.053;150.133;22
+Tumbarumba;-35.778;148.012;18
+Tuggerawong;-33.280;151.480;12
+Tuggerah;-33.307;151.429;9
+Tullimbar;-34.579;150.739;5
+#AU;Queensland
+Tugun;-28.150;153.500;70
+Tully;-17.933;145.923;24
+#AU;South Australia
+Tumby Bay;-34.377;136.101;17
+Tusmore;-34.936;138.648;14
+#AU;Tasmania
+Turners Beach;-41.161;146.232;16
+#AU;Victoria
+Tullamarine;-37.701;144.881;67
+#AU;Western Australia
+Tuart Hill;-31.898;115.835;69
+#AZ;Baki
+Türkan;40.365;50.221;97
+#AZ;Shusha
+Turshsu;39.688;46.643;9
+#BA;Federation of B&H
+Turbe;44.244;17.575;48
+Gornja Tuzla;44.557;18.762;30
+#BA;Srpska
+Tutnjevac;44.719;18.939;10
+#BE;Flanders
+Oud-Turnhout;51.320;4.984;124
+#BG;Blagoevgrad
+Tuhovishta;41.499;24.044;7
+#BG;Silistra
+Tutrakan;44.049;26.612;92
+#BR;Goiás
+Turvelândia;-17.853;-50.302;50
+Turvânia;-16.614;-50.134;45
+#BR;Maranhão
+Tufilândia;-3.673;-45.635;55
+#BR;Minas Gerais
+Tumiritinga;-18.979;-41.645;59
+Dores do Turvo;-20.976;-43.189;50
+Santa Bárbara do Tugúrio;-21.246;-43.559;42
+Turvolândia;-21.876;-45.787;0
+#BR;Paraná
+Turvo;-25.043;-51.530;143
+Tupãssi;-24.588;-53.512;81
+Tuneiras do Oeste;-23.871;-52.876;81
+Tunas do Paraná;-24.974;-49.086;62
+#BR;Pernambuco
+Tuparetama;-7.602;-37.311;80
+#BR;Rio Grande do Sul
+Tuparendi;-27.756;-54.482;84
+Tucunduva;-27.657;-54.440;55
+Tupandi;-29.476;-51.421;50
+Tunas;-29.103;-52.956;37
+Turuçu;-31.422;-52.178;34
+Tupanci do Sul;-27.925;-51.536;14
+#BR;Santa Catarina
+Turvo;-28.926;-49.679;130
+Tunápolis;-26.969;-53.639;49
+#BR;São Paulo
+Tucuruvi;-23.475;-46.606;996
+São Pedro do Turvo;-22.747;-49.740;72
+Barra do Turvo;-24.756;-48.505;69
+Tuiuti;-22.816;-46.694;68
+Espírito Santo do Turvo;-22.692;-49.430;42
+Turiúba;-20.949;-50.108;18
+Turmalina;-20.052;-50.476;17
+#BR;Tocantins
+Tupirama;-8.973;-48.188;20
+Tupiratins;-8.394;-48.116;19
+#BY;Grodnenskaya
+Turets;53.526;26.312;6
+#BY;Homyel’ Voblasc’
+Turaŭ;52.068;27.735;31
+#BY;Minsk
+Turets-Bayary;54.379;26.658;16
+#CA;Alberta
+Tuscany;51.124;-114.245;197
+Tuxedo Park;51.075;-114.060;52
+Turner Valley;50.667;-114.285;26
+#CA;British Columbia
+Tumbler Ridge;55.130;-120.994;25
+#CA;Manitoba
+Old Tuxedo;49.871;-97.213;40
+South Tuxedo;49.852;-97.220;34
+Tuxedo;49.860;-97.219;21
+Tuxedo Industrial;49.841;-97.214;20
+#CA;Newfoundland and Labrador
+Bell's Turn;47.593;-52.730;10
+#CA;Northwest Territories
+Tuktoyaktuk;69.445;-133.034;10
+#CA;Nova Scotia
+Tufts Cove;44.682;-63.597;14
+#CA;Quebec
+La Tuque;47.433;-72.782;110
+#CH;Aargau
+Turgi;47.492;8.254;30
+#CH;Schwyz
+Tuggen;47.203;8.949;27
+#CH;Valais
+Turtmann;46.300;7.702;10
+#CH;Zurich
+Turbenthal;47.436;8.846;31
+#CI;Montagnes
+Tuambli;6.429;-8.170;19
+#CI;Sassandra-Marahoue
+Tuéifla;7.622;-5.912;7
+#CI;Woroba
+Tulé;7.935;-6.131;24
+#CL;Biobio
+Tucapel;-37.291;-71.949;134
+#CN;Anhui
+Tunguang;29.767;118.358;0
+#CN;Chongqing
+Tushi;28.917;108.867;148
+Tuqiao;29.770;106.013;135
+Tukan;29.375;107.684;81
+Tucheng;31.634;109.226;62
+Tudi;29.505;107.900;54
+Tuzhu;29.644;106.367;0
+Tuba;31.372;108.908;0
+Tujing;30.414;108.115;0
+#CN;Fujian
+Tuzhai;24.983;118.832;58
+Tuoxi;27.444;119.365;0
+Tufang;25.471;116.458;0
+#CN;Gansu
+Tumen;34.766;105.878;135
+Tunzhai;33.163;104.781;0
+Tuohe;33.014;105.859;0
+#CN;Guangdong
+Tuocheng;24.062;115.189;0
+Tuotang;23.419;116.587;0
+Tuopu;23.413;116.646;0
+#CN;Guizhou
+Tuxi;28.298;107.750;0
+Tuping;28.265;107.361;0
+Tudi’ao;28.461;108.213;0
+Tucheng;28.293;105.994;0
+#CN;Hainan
+Tuncheng;19.363;110.098;0
+#CN;Heilongjiang
+Tuoyaozi;46.238;130.778;0
+Tulongshan;46.349;130.216;0
+Tuanshanzi;46.315;129.905;0
+Tuanjie;47.484;130.871;0
+#CN;Hubei
+Tutai;32.588;111.260;0
+Tunbao;30.377;109.375;0
+Tucheng;32.264;110.689;0
+Tucheng;30.656;111.106;0
+Tuanshansi;29.605;112.317;0
+Tuanlinpu;30.877;112.176;0
+Tuanfeng;30.714;114.916;0
+Tuguanya;32.421;111.364;0
+Tuoshi;30.728;112.827;0
+Tuanbei;30.729;115.228;0
+Tuanchengshan;30.202;115.029;0
+Tuanshan;32.103;112.134;0
+#CN;Hunan
+Tuokou;27.125;109.625;24
+Tuojiang;27.955;109.568;0
+Tuojiang;25.187;111.572;0
+Tuanzhou;29.332;112.772;0
+Tuanjie;28.549;109.377;0
+Tuzha;28.582;109.693;0
+Tushi;25.533;112.294;0
+#CN;Inner Mongolia
+Tuquan;45.403;121.605;0
+Tuozaminnutuke;50.159;123.103;0
+Tulihe;50.484;121.674;0
+Tule Mod;45.550;120.867;0
+Tuchengzi;42.339;120.808;0
+Tumu’ertai;41.842;113.143;0
+Bayan Tuohai;49.133;119.733;0
+Tuchengzi;41.499;112.382;0
+Tumuji;46.272;122.976;0
+#CN;Jiangsu
+Tuhe;34.333;119.550;0
+Tuqiao;31.940;119.059;0
+Tuohua;37.081;100.684;0
+#CN;Jiangxi
+Tutang;29.362;116.418;0
+Tuochuan;28.153;115.661;0
+Tubu;29.045;115.813;0
+Tuanlin;29.072;116.703;0
+Tuochuan;29.519;117.816;0
+#CN;Jilin
+Tushan;42.628;129.034;0
+#CN;Liaoning
+Tuanshan;40.397;122.283;0
+Tuandian;40.433;122.467;0
+#CN;Qinghai
+Tumba;36.380;100.770;0
+Tuoyema;34.599;101.531;0
+#CN;Shaanxi
+Tuqiao;34.352;109.319;0
+Tuguanpu;33.130;106.550;0
+#CN;Shandong
+Tushan;37.055;119.675;0
+#CN;Shanxi
+Tuofeng;39.618;113.448;0
+#CN;Sichuan
+Tuanjie;32.288;106.740;0
+#CN;Tianjin
+Tuanpo;38.900;117.148;0
+#CN;Tibet
+Tunggar;29.009;93.192;0
+Tungdor;29.200;94.083;0
+#CN;Xinjiang
+Tuogerigaizi;36.848;81.471;146
+Turgun;46.979;89.843;141
+Turpanyüzi;43.999;81.479;136
+Bingtuan Sanshiliu Tuan;39.244;88.900;76
+Tumantale;39.151;77.788;0
+Tumxuk;41.369;79.963;0
+Bor Tungge;44.053;85.377;0
+Tuopu Luke;38.768;76.310;0
+Türgen;43.511;83.460;0
+#CN;Yunnan
+Tuodian;24.667;101.633;0
+Tuguan;24.945;102.200;0
+Tuoding;27.759;99.471;0
+#CN;Zhejiang
+Tudian;30.580;120.614;0
+Tuankou;30.042;119.153;0
+Tuci;29.557;121.934;0
+#CO;Atlántico
+Tubará;10.876;-74.979;82
+#CO;Bolívar
+Turbaná;10.272;-75.442;102
+#CO;Boyacá
+Turmequé;5.324;-73.491;29
+Tuta;5.690;-73.228;16
+Tutazá;6.032;-72.856;3
+Tununguá;5.730;-73.941;2
+#CO;Córdoba
+Tuchín;9.187;-75.555;0
+#CR;Cartago Province
+Tucurrique;9.853;-83.723;27
+#CZ;Central Bohemia
+Tuchlovice;50.138;13.991;21
+Tuchoměřice;50.135;14.282;17
+Tuklaty;50.085;14.770;11
+Tuhaň;50.295;14.517;5
+Tupadly;49.869;15.403;5
+Tursko;50.191;14.322;5
+#CZ;Liberec Region
+Turnov;50.584;15.152;145
+#CZ;Pardubice Region
+Tuněchody;49.979;15.841;6
+#CZ;South Bohemian Region
+Tučapy;49.291;14.803;8
+#CZ;South Moravian
+Tuřany;49.148;16.668;51
+Tučapy;49.233;16.918;7
+#CZ;Zlín
+Tupesy;49.084;17.370;11
+#CZ;Ústí nad Labem Region
+Tuchořice;50.285;13.663;7
+#DE;Baden-Wurttemberg
+Tuningen;48.033;8.600;30
+Tüllingen;47.602;7.644;14
+Tunau;47.786;7.924;2
+#DE;Bavaria
+Tutzing;47.909;11.280;95
+Tuntenhausen;47.935;12.015;66
+Türkheim;48.064;10.642;66
+Türkenfeld;48.105;11.083;34
+Tüßling;48.212;12.600;32
+Tussenhausen;48.102;10.561;29
+Tuchenbach;49.528;10.860;12
+#DE;Brandenburg
+Alt Tucheband;52.537;14.512;10
+#DE;Lower Saxony
+Tülau;52.576;10.878;15
+#DE;Mecklenburg-Vorpommern
+Tutow;53.916;13.248;13
+Tützpatz;53.724;13.144;7
+#DE;North Rhine-Westphalia
+Türnich;50.859;6.755;34
+#DE;Saxony-Anhalt
+Tucheim;52.289;12.184;14
+#DE;Schleswig-Holstein
+Tungendorf;54.099;9.997;99
+Tüttendorf;54.391;9.995;12
+Tümlauer Koog;54.350;8.683;1
+#DE;Thuringia
+Tüttleben;50.946;10.788;8
+#DK;Zealand
+Tune;55.593;12.170;57
+#EC;Imbabura
+Tumbabiro;0.461;-78.192;0
+#EC;Pichincha
+Tupigachi;0.077;-78.181;0
+Tumbaco;-0.215;-78.401;0
+#EC;Zamora Chinchipe
+Tutupali;-3.529;-78.951;0
+#EE;Harjumaa
+Turba;59.083;24.225;11
+#EE;Järvamaa
+Türi;58.809;25.433;51
+Türi-Alliku;58.816;25.454;5
+#ES;Andalusia
+Turre;37.152;-1.895;27
+Turrillas;37.029;-2.266;2
+#ES;Aragon
+Alberuela de Tubo;41.908;-0.214;4
+#ES;Canary Islands
+Tuineje;28.324;-14.047;136
+#ES;Castille and León
+Tudela de Duero;41.584;-4.581;63
+Turcia;42.534;-5.878;12
+Turégano;41.156;-4.007;12
+Tubilla del Agua;42.709;-3.801;2
+Tubilla del Lago;41.802;-3.586;2
+#ES;Castille-La Mancha
+Turleque;39.601;-3.614;9
+#ES;Catalonia
+el Turó de la Peira;41.432;2.169;156
+#ES;La Rioja
+Tudelilla;42.300;-2.117;4
+Canillas de Río Tuerto;42.400;-2.841;0
+#ES;Navarre
+Tulebras;41.977;-1.676;1
+#ES;Valencia
+Turís;39.383;-0.700;53
+Tuéjar;39.767;-1.033;12
+#ET;South Ethiopia Regional State
+Turmi;4.967;36.483;11
+#FI;Kanta-Häme
+Tuulos;61.150;24.800;15
+Turenki;60.917;24.633;0
+#FI;North Karelia
+Tuupovaara;62.484;30.627;21
+#FI;North Ostrobothnia
+Tuira;65.026;25.471;78
+#FI;North Savo
+Tuusniemi;62.817;28.500;23
+#FI;Pirkanmaa
+Tulli;61.497;23.780;13
+Turtola;61.478;23.836;10
+#FI;South Ostrobothnia
+Tuuri;62.604;23.741;8
+#FI;Southwest Finland
+Turun satama;60.435;22.223;16
+#FI;Uusimaa
+Tuomarinkylä;60.257;24.967;86
+Tullisaari;60.180;25.036;14
+#FJ;Eastern
+Tubou;-18.237;-178.812;0
+#FR;Auvergne-Rhône-Alpes
+Tullins;45.302;5.491;77
+Pontcharra-sur-Turdine;45.874;4.490;23
+Tulette;44.287;4.931;18
+#FR;Bourgogne-Franche-Comté
+Turny;48.035;3.746;8
+#FR;Brittany
+Île-Tudy;47.846;-4.168;7
+#FR;Grand Est
+Turckheim;48.087;7.277;38
+Tucquegnieux;49.310;5.894;28
+#FR;Hauts-de-France
+Tully;50.086;1.518;7
+#FR;New Aquitaine
+Turenne;45.054;1.582;8
+#FR;Normandy
+Turretot;49.609;0.234;14
+#FR;Occitanie
+Saint-Etienne-de-Tulmont;44.050;1.467;27
+Tuchan;42.889;2.720;9
+#FR;Pays de la Loire
+La Turballe;47.346;-2.507;44
+Tuffé;48.113;0.514;16
+#FR;Provence-Alpes-Côte d'Azur
+Sainte-Tulle;43.786;5.765;34
+La Turbie;43.745;7.400;32
+#GB;England
+Tunstall;53.058;-2.211;62
+Tuxford;53.230;-0.893;26
+Weston Turville;51.792;-0.758;21
+Turvey;52.163;-0.625;9
+Turners Hill;51.103;-0.085;9
+Turnastone;52.024;-2.948;0
+#GB;Scotland
+Tullibody;56.134;-3.838;87
+Turriff;57.538;-2.459;51
+#GB;Wales
+Tumble;51.784;-4.110;40
+#GM;Central River
+Madina Tunjang;13.433;-14.750;8
+Tuba Koto;13.633;-14.900;7
+Tuba;13.467;-14.683;6
+#GM;Upper River
+Tuba-Wuli;13.433;-14.250;7
+#GM;Western
+Tujering;13.319;-16.785;89
+#GT;Alta Verapaz
+Tucurú;15.294;-90.119;48
+#GT;San Marcos
+El Tumbador;14.864;-91.934;89
+Concepción Tutuapa;15.239;-91.845;60
+#GY;Essequibo Islands-West Demerara
+Tuschen;6.877;-58.343;83
+#HK;Eastern District
+Oi Tung Estate;22.282;114.228;91
+Tung Hei Court;22.280;114.219;63
+Hing Tung Estate;22.282;114.219;61
+Tung Yuk Court;22.282;114.227;51
+Tung Tao Court;22.282;114.225;35
+Tung Chun Court;22.278;114.222;32
+#HK;Wong Tai Sin District
+Tung Wui Estate;22.332;114.194;53
+Mei Tung Estate;22.333;114.190;44
+#HK;Yuen Long
+Tung Tau Tsuen;22.453;114.029;139
+#HN;La Paz Department
+San Pedro de Tutule;14.251;-87.854;72
+#HN;Valle Department
+El Tular;13.466;-87.515;19
+#HR;Karlovac
+Tušilović;45.397;15.617;5
+#HR;Krapina-Zagorje
+Tugonica;46.030;16.102;5
+Tuhelj;46.077;15.747;2
+#HR;Split-Dalmatia
+Tučepi;43.272;17.054;18
+Turjaci;43.650;16.669;10
+Tugare;43.473;16.651;9
+#HR;Varaždin
+Tužno;46.257;16.235;9
+Turčin;46.259;16.359;8
+Tuhovec;46.209;16.451;6
+#HR;Virovitica-Podravina
+Turanovac;45.894;17.396;6
+#HR;Zadar
+Turanj;43.971;15.411;11
+#HR;Zagreb
+Hrašće Turopoljsko;45.730;16.005;12
+#HR;Zagreb County
+Turopolje;45.648;16.140;8
+Petrovina Turopoljska;45.691;16.030;8
+#HU;Jász-Nagykun-Szolnok
+Túrkeve;47.100;20.750;100
+#HU;Pest County
+Tura;47.609;19.603;77
+#HU;Szabolcs-Szatmár-Bereg
+Tuzsér;48.344;22.118;33
+Tunyogmatolcs;47.967;22.467;26
+#HU;Zala County
+Türje;46.984;17.107;19
+#ID;Aceh
+Tualangcut;4.402;98.072;0
+Kuala Tuha;4.059;96.245;0
+#ID;Bali
+Tua;-8.411;115.181;0
+Tuka;-8.432;115.198;0
+Tunjuk Selatan;-8.476;115.152;0
+Tubanan;-8.552;115.408;0
+Tumbukebon;-8.445;115.624;0
+Banjar Tuakilangbaleran;-8.520;115.129;0
+#ID;Banten
+Turus;-6.409;106.056;0
+Tugu Hilir;-6.809;105.629;0
+Tunasbaru;-6.509;105.999;0
+Turus;-6.506;105.882;0
+#ID;Bengkulu
+Tubei;-3.119;102.200;0
+#ID;Central Java
+Tunjungan;-6.921;111.370;0
+Tugu;-7.515;109.138;0
+Tunggulsari;-6.554;111.059;0
+Tunjungrejo;-6.596;111.066;0
+Tunggulsari;-6.696;111.236;0
+Tulung;-6.745;111.454;0
+Tutup;-6.971;111.390;0
+Turirejo;-6.987;111.465;0
+#ID;Central Kalimantan
+Tumbang Jutuh;-1.282;113.576;9
+#ID;East Java
+Tuwiri Wetan;-6.874;111.977;0
+Turen;-8.173;112.686;0
+Tumpang;-8.006;112.764;0
+Tugu;-8.027;111.636;0
+Tumpangrejo;-8.066;112.515;0
+Tutut;-8.039;112.643;0
+Tumpukrenteng;-8.130;112.695;0
+Tunggangri;-8.149;111.966;0
+Tumpakjoho;-8.186;111.914;0
+Tugu;-8.141;112.031;0
+Tulungrejo;-8.112;112.349;0
+Tumpang;-8.123;112.254;0
+Turi;-7.080;112.382;0
+Tumenggungan;-7.115;112.415;0
+Tuliskriyo;-8.134;112.152;0
+Tumpang Satu;-8.006;112.761;0
+Tukangkayu Krajan Selatan;-8.223;114.370;0
+Tulusmulyo;-8.221;113.258;0
+Tuwiri Kulon;-6.873;111.972;0
+Tumpakoyot;-8.271;112.041;0
+Tumpakkepuh;-8.291;112.107;0
+Tulungrejo;-8.270;112.330;0
+Tugurejo Satu;-8.289;112.380;0
+Tulungrejo;-8.332;112.494;0
+Tunggul;-6.876;112.374;0
+Turi;-6.988;112.304;0
+Krajan Tugurejo;-8.036;111.389;0
+Tutul;-8.284;113.520;0
+Turi;-8.146;111.535;0
+Tumpuk;-8.055;111.647;0
+Turus;-8.207;111.773;0
+Tumpang;-8.074;111.751;0
+#ID;East Nusa Tenggara
+Tuatuka;-10.155;123.836;0
+Tuamese;-10.245;123.875;0
+Tungguwaneng;-8.447;121.136;0
+Tunggaoen Timur;-10.923;122.828;0
+Tuanai;-10.615;123.388;0
+Tuanak;-10.308;123.512;0
+Tualeu;-10.248;123.656;0
+Tuapukan;-10.109;123.774;0
+Tunmunih;-10.047;123.983;0
+Tubunain;-9.982;124.118;0
+Tubuhue;-9.885;124.246;0
+Tubunaen;-9.979;124.139;0
+Tuaneten;-9.998;124.274;0
+Tuanalepe;-9.940;124.315;0
+Tumu;-9.857;124.490;0
+Tutem;-9.655;124.265;0
+Tutnae;-10.096;124.401;0
+Tumu;-9.888;124.497;0
+Tubel;-9.962;124.533;0
+Tunis;-9.760;124.606;0
+Tuateta;-9.722;124.650;0
+Tukbur;-8.388;124.662;0
+Turubeang;-8.136;122.789;0
+Tuwa;-8.729;120.699;0
+#ID;Maluku
+Tulehu;-3.588;128.327;0
+#ID;North Sulawesi
+Tutuyan;0.765;124.614;0
+Tungoo;0.747;124.261;0
+#ID;North Sumatra
+Tuktuk Sonak;2.669;98.858;50
+#ID;West Java
+Tugu;-6.946;106.447;0
+Tugu;-7.260;107.055;0
+Tugu;-7.296;108.247;0
+Tugusirna;-7.344;108.216;0
+Tundagan;-7.065;108.433;0
+Tugusari;-7.464;108.611;0
+#ID;West Sumatra
+Tuapejat;-2.028;99.589;58
+#IE;Connacht
+Tuam;53.517;-8.850;96
+#IE;Leinster
+Tullow;52.800;-6.737;47
+Tullyallen;53.736;-6.423;15
+#IE;Munster
+Tulla;52.865;-8.761;7
+#IL;Northern District
+Tūbā Zangarīya;32.966;35.593;72
+#IL;Southern District
+Khirbat Abu Tulūl;31.142;34.914;20
+Tushiyya;31.433;34.541;10
+#IN;Andhra Pradesh
+Tummikāpalle;17.913;83.179;49
+#IN;Assam
+Tupkhana Pt I;24.856;92.761;46
+#IN;Chhattisgarh
+Tundra;21.677;82.609;82
+Tumgaon;21.191;82.123;74
+#IN;Delhi
+Tukhmir Pur;28.719;77.260;57
+#IN;Haryana
+Tūndla;30.380;76.857;57
+#IN;Jharkhand
+Tundhul;23.325;85.245;112
+#IN;Karnataka
+Turuvekere;13.164;76.666;142
+Tumbe;12.868;74.988;62
+#IN;Madhya Pradesh
+Turiya;21.736;79.368;20
+#IN;Maharashtra
+Ambivali T. Tungartan;18.898;73.173;65
+#IN;Mizoram
+Tuisentlang;22.119;92.680;7
+Tuichawngtlang;22.152;92.678;6
+#IN;Nagaland
+Tuli;26.664;94.642;79
+#IN;Odisha
+Tushara;20.490;83.484;48
+#IN;Punjab
+Tut;31.164;75.447;15
+#IN;Tamil Nadu
+Turaiyūr;11.150;78.599;321
+#IN;West Bengal
+Tungidighi;25.784;87.933;12
+#IR;
+Tunb-e Bozorg;26.263;55.319;7
+#IR;Ardabil Province
+Tūprāq Kandī;39.552;47.662;7
+#IR;Chaharmahal and Bakhtiari
+Tūmānak;32.503;50.672;6
+#IR;Gilan Province
+Tūtkābon;36.893;49.527;15
+#IR;Golestan
+Tūtlī-ye Kūchak;37.289;55.229;13
+Tūrang Tappeh;36.937;54.588;6
+#IR;Hormozgan
+Ţūlā;26.979;56.211;59
+Tūrān;26.873;56.017;23
+#IR;Kohgiluyeh and Boyer-Ahmad
+Tūt-e Nadeh;30.888;51.338;15
+#IR;Markazi
+Tūreh;34.045;49.288;23
+#IR;Māzandarān
+Ţūs Kolā;36.693;53.284;17
+Ţūleh Kolā;36.489;52.402;10
+#IR;Razavi Khorasan
+Tūs-e Soflá;36.484;59.519;31
+#IR;Sistan and Baluchestan
+Ţūrdān;27.188;60.433;20
+#IR;Tehran
+Ţūrqūzābād;35.504;51.291;23
+#IR;West Azerbaijan
+Tūrchī;36.983;46.200;16
+#IT;Abruzzo
+Tufillo;41.917;14.626;5
+Turrivalignani;42.263;14.029;2
+#IT;Apulia
+Turi;40.917;17.020;118
+Tuglie;40.073;18.099;51
+Tuturano;40.545;17.948;30
+#IT;Basilicate
+Tursi;40.247;16.471;44
+#IT;Campania
+Olevano sul Tusciano;40.657;15.023;64
+Tufino;40.956;14.566;25
+Tufo;41.013;14.818;7
+#IT;Friuli Venezia Giulia
+Turriaco;45.821;13.444;27
+Muzzana del Turgnano;45.818;13.128;24
+#IT;Lazio
+Tuscania;42.419;11.868;72
+Villa San Giovanni in Tuscia;42.279;12.053;13
+Tufo;41.267;13.765;9
+Tufano;41.730;13.207;7
+Turania;42.135;13.010;2
+#IT;Lombardy
+Turate;45.657;9.004;86
+Turbigo;45.531;8.737;73
+Turano Lodigiano;45.248;9.622;12
+Turago Bordone;45.293;9.168;6
+#IT;Molise
+Tufara;41.482;14.947;8
+#IT;Piedmont
+Cit Turin;45.074;7.659;125
+Tuninetti;44.856;7.774;6
+#IT;Sardinia
+Tula;40.732;8.984;15
+Villanova Tulo;39.780;9.214;11
+Tuili;39.715;8.960;11
+Turri;39.705;8.917;4
+#IT;Sicily
+Tusa;37.984;14.236;19
+Castel di Tusa;38.009;14.258;8
+#IT;Trentino-Alto Adige
+Tuenno;46.328;11.023;23
+Campo Tures;46.908;11.960;20
+Tubre;46.644;10.463;7
+#IT;Umbria
+Tuoro sul Trasimeno;43.207;12.075;23
+#JO;Irbid
+Aţ Ţurrah;32.640;35.989;146
+#KE;Uasin Gishu County
+Turbo;0.634;35.048;26
+#KH;Kampot
+Tuk Meas Khang Kaeut;10.665;104.609;43
+#KH;Koh Kong
+Andoung Tuek;11.184;103.464;17
+#KH;Phnom Penh
+Tuŏl Tumpung;11.551;104.906;76
+#KH;Preah Vihear
+Tuek Kraham;14.215;104.947;78
+#KY;
+Tibbetts Turn;19.733;-79.784;13
+#KZ;Almaty Region
+Turgen;43.401;77.593;130
+#KZ;East Kazakhstan
+Tughyl;47.725;84.206;67
+#LU;Mersch
+Tuntange;49.718;6.010;6
+#LY;Al Marj
+Tūkrah;32.534;20.579;126
+#MD;Călăraşi
+Tuzara;47.242;28.304;25
+#MD;Stefan-Voda
+Tudora;46.437;30.045;18
+#ME;Tuzi Municipality
+Tuzi;42.366;19.330;38
+#MK;Kichevo
+Tuin;41.619;21.045;13
+#MM;Yangon
+Tu Chaung Gyi;16.816;95.874;31
+#MN;Khövsgöl Province
+Turt;51.507;100.663;21
+#MX;Aguascalientes
+El Tule;22.084;-102.091;12
+#MX;Chiapas
+Tuxtla Chico;14.940;-92.167;70
+Tumbala;17.277;-92.317;32
+Tuzantán;15.147;-92.423;29
+San Jerónimo Tulijá;17.224;-91.790;19
+Estación Tuzantán;15.105;-92.451;12
+El Tumbo;17.078;-91.626;10
+San Juan Tulija (San Juan);17.241;-91.968;8
+Río Tulija;17.297;-92.046;5
+Jol Tulijá;17.172;-91.710;5
+#MX;Chihuahua
+Tutuaca;28.028;-106.537;8
+El Tule;27.054;-106.266;8
+#MX;Coahuila
+El Tunal;25.421;-100.636;6
+#MX;Durango
+Tuitán;24.031;-104.251;9
+#MX;Guanajuato
+Tupátaro;20.594;-101.646;14
+El Tunal;20.569;-100.621;14
+Tulillo de Abajo;21.086;-100.484;11
+El Tule;20.526;-101.597;10
+Tulillo de Arriba;21.068;-100.472;9
+Tuna Mansa;21.028;-101.406;8
+Las Tuzas;20.991;-100.293;6
+#MX;Guerrero
+Tulimán;18.030;-99.256;36
+Tuncingo;16.851;-99.789;26
+Tuxpan;18.349;-99.480;21
+Las Tunas;17.119;-100.482;13
+Tutepec;16.922;-99.156;11
+Tula del Río;17.925;-99.361;10
+Loma Tuza;17.353;-98.869;7
+Tuxtepec (Cofradía);16.970;-98.681;6
+#MX;Hidalgo
+Atotonilco de Tula;20.007;-99.220;82
+Los Tuzos;20.054;-98.756;51
+San Bartolo Tutotepec;20.398;-98.201;26
+Tunititlán;20.250;-99.245;24
+Tulipanes;20.060;-98.767;23
+Fraccionamiento del Magisterio Tulancinguense;20.076;-98.400;13
+Tuzanapa;20.578;-98.586;9
+El Tule;20.736;-99.358;8
+Tuzancoac;20.855;-98.554;6
+#MX;Jalisco
+Unión de Tula;19.956;-104.268;90
+El Tuito;20.320;-105.324;32
+Tuxcacuesco;19.698;-103.984;15
+El Tule;20.028;-105.244;15
+Tuxcueca;20.154;-103.186;13
+Tuxpan de Bolaños;21.875;-104.013;13
+Joconoxtle (La Tuna);20.452;-102.676;11
+El Pozo Santo (Crucero del Tule);19.326;-103.386;9
+El Tule;20.717;-102.441;6
+Santa Rosa (Real Tulipanes) [Fraccionamiento];20.573;-103.376;6
+Ferrería de Tula;20.065;-103.731;5
+#MX;Michoacán
+Tuxpan;19.568;-100.464;91
+Tungareo;19.908;-100.366;46
+Turícuaro;19.572;-101.939;34
+Tumbiscatío de Ruiz;18.525;-102.375;28
+Santa María Huiramangaro (San Juan Tumbio);19.513;-101.765;26
+Turicato;19.054;-101.420;21
+Tupátaro;19.814;-100.307;16
+Santa Clara del Tule;19.824;-100.827;13
+Turirán;19.355;-101.600;9
+San Nicolás Tumbastatiro (Cañada de Abajo);19.996;-101.343;7
+Tupátaro;19.502;-101.493;7
+Los Tumines;19.157;-101.722;7
+Turundeo;19.619;-100.479;6
+Turitzio;18.527;-100.947;6
+Tunguitiro;19.786;-101.611;6
+#MX;México
+San Pedro Tultepec;19.266;-99.510;136
+San Juan Tuxtepec;19.858;-99.632;43
+San Martín Tuchicuitlapilco;20.093;-99.646;19
+Ejido del Tunal Nenaxi;19.744;-99.909;19
+Colonia Tulteca Teopan;19.561;-98.844;19
+San José del Tunal;19.791;-99.840;16
+Barrio los Tules;19.429;-100.075;15
+Turcio Segunda Sección;19.366;-99.961;11
+Turcio Primera Sección;19.334;-99.967;9
+Tutuapan;19.237;-100.268;7
+Santa Cruz Tultepec;19.227;-99.471;6
+#MX;Oaxaca
+Santa María del Tule;17.047;-96.636;76
+San Sebastián Tutla;17.058;-96.676;45
+San Francisco Tutla;17.071;-96.668;33
+San Pedro Tulixtlahuaca;16.540;-98.035;17
+Santiago Tutla;17.194;-95.373;10
+San Francisco Tutepetongo;17.716;-96.881;7
+Santa Cruz Tutiahua;16.768;-97.911;6
+Santa Ana Tututepec;16.182;-97.531;6
+#MX;Puebla
+San Juan Tuxco;19.259;-98.452;62
+Tulcingo de Valle;18.044;-98.441;52
+Tuzuapan;18.901;-97.667;34
+San Pablo de las Tunas;18.996;-97.710;32
+Tuxtla;20.000;-97.655;25
+Tuzamapan;20.066;-97.575;17
+Tulcingo;18.837;-98.596;12
+Tulimanca;18.469;-97.140;12
+Tula;18.539;-97.909;11
+Tuzamapan Xiloxochico;20.057;-97.489;5
+#MX;Querétaro
+San Ildefonso Tultepec;20.144;-99.958;32
+Tunas Blancas;20.712;-99.876;9
+#MX;Quintana Roo
+Tuzik;19.915;-88.160;7
+#MX;San Luis Potosí
+Ildefonso Turrubiartes (La Boquilla);21.926;-99.869;5
+#MX;Sinaloa
+Tultita;25.444;-108.053;7
+#MX;Sonora
+Tubutama;30.885;-111.464;3
+#MX;Tabasco
+El Tular;18.150;-93.335;23
+Tucta;18.194;-92.995;20
+Transito Tular;18.338;-93.403;15
+#MX;Tamaulipas
+Ciudad Tula;22.997;-99.712;100
+#MX;Veracruz
+Tuzamapan;19.404;-96.863;75
+Tuxpanguillo;18.782;-97.012;36
+Tulapam;18.314;-95.226;22
+Tuxtilla;18.239;-95.895;21
+Tula;18.587;-95.377;14
+El Tulín;18.246;-94.954;13
+Tulapilla;20.314;-97.633;9
+Tuzantla;18.957;-97.156;9
+Tuzales;18.781;-96.099;9
+Tumbadero;20.941;-97.578;7
+Río de Tuxtla;18.282;-95.317;7
+Laja del Tubo;20.767;-97.383;5
+#MX;Yucatán
+Tunkás;20.902;-88.751;28
+#MX;Zacatecas
+El Tule;22.640;-102.038;14
+#MY;Kelantan
+Tumpat;6.198;102.171;123
+#NG;Kano State
+Tudun Wada;11.248;8.401;0
+#NG;Ogun State
+Tube;6.527;2.782;31
+#NG;Plateau State
+Tunkus;9.022;9.614;0
+#NG;Sokoto
+Tureta;12.594;5.544;0
+#NL;Groningen
+Tuikwerd;53.317;6.900;30
+#NL;Limburg
+Tungelroy;51.212;5.731;7
+#NL;North Holland
+Tuitjenhorn;52.737;4.750;39
+#NL;Overijssel
+Tuk;52.797;6.094;16
+#NL;South Holland
+Tuindorp;51.930;4.378;10
+#NZ;Canterbury
+Tuahiwi;-43.333;172.650;10
+#NZ;Southland
+Tuatapere;-46.133;167.683;6
+#NZ;Waikato Region
+Tuakau;-37.270;174.944;62
+Turangi;-38.990;175.808;40
+#PA;Coclé
+Turega;8.612;-80.195;6
+#PA;Darién
+Tucutí;7.960;-77.932;0
+#PA;Guna Yala
+San Ignacio de Tupile;9.295;-78.155;14
+Tubualá;9.510;-79.045;11
+Tubualá;8.921;-77.724;9
+#PA;Ngöbe-Buglé Comarca
+Quebrada Tula;8.840;-81.997;3
+Llano Tugrí;8.479;-81.712;0
+#PE;Amazonas
+Tutumberos;-5.342;-78.446;6
+#PE;Ancash
+Tumpa;-9.174;-77.666;9
+#PE;Apurímac Department
+Turpo;-13.786;-73.474;7
+Turpay;-14.228;-72.622;6
+#PE;Arequipa
+Tuti;-15.533;-71.550;7
+#PE;Cajamarca Department
+Tumbadén;-7.025;-78.740;0
+#PE;Cuzco Department
+Tungasuca;-14.164;-71.477;38
+#PE;Huancavelica
+Tucsipampa;-13.001;-74.788;6
+Santiago de Tucuma;-12.310;-74.892;0
+#PE;Ica
+Tupac Amaru;-13.711;-76.150;112
+Tulin;-14.645;-75.069;9
+#PE;Junin
+San Jeronimo De Tunan;-11.956;-75.284;88
+#PE;Lambayeque
+Túcume;-6.506;-79.857;70
+#PE;Lima region
+Santiago de Tuna;-11.984;-76.525;5
+Tupe;-12.741;-75.809;3
+Tupicocha;-12.001;-76.474;0
+#PE;Pasco
+Santa Ana de Tusi;-10.472;-76.355;0
+#PE;Piura
+Tunal;-5.213;-79.679;6
+#PF;Tuamotu-Gambier Islands
+Tukuhora;-17.346;-145.517;5
+#PH;Autonomous Region in Muslim Mindanao
+Tuburan;6.644;122.274;82
+Tungol;7.081;124.753;40
+Tunggol;5.845;121.154;30
+Tugaya;7.883;124.174;25
+Tumbagaan;5.366;120.314;23
+Tubaran;7.767;124.167;0
+#PH;Bicol Region
+Tulay na Lupa;14.093;122.786;57
+Tuburan;13.242;123.552;40
+Tugos;14.267;122.750;38
+Tubli;13.932;124.148;25
+Tumalaytay;12.276;123.232;23
+#PH;Cagayan Valley
+Tuao;16.588;121.258;38
+Tumauini;17.277;121.809;36
+Tupang;17.905;121.641;22
+Tuao;17.736;121.456;22
+#PH;Calabarzon
+Tuy;14.018;120.730;86
+Tumalim;14.080;120.723;37
+Tulay;14.270;120.769;33
+Tuhian;13.622;122.218;26
+#PH;Caraga
+Tungao;8.778;125.568;89
+Tubay;9.167;125.524;79
+Tubajon;10.332;125.562;29
+Tubod;9.562;125.571;0
+#PH;Central Visayas
+Tutay;10.246;123.581;78
+Maayong Tubig;9.167;123.247;49
+Tubigagmanoc;10.628;123.749;39
+Tubod-dugoan;10.044;123.499;31
+Tubod;9.996;123.573;23
+Tudela;10.638;124.473;0
+Tuburan;10.727;123.826;0
+#PH;Cordillera
+Tuding;16.411;120.642;75
+Tublay;16.543;120.610;37
+Tuba;16.317;120.549;0
+Tubo;17.267;120.736;0
+#PH;Davao Region
+Tubod;7.372;125.645;79
+Tuban;6.823;125.387;52
+Tubalan;6.495;125.566;42
+Tuganay;7.369;125.723;41
+Tuli;7.233;125.417;36
+#PH;Eastern Visayas
+Tunga;11.246;124.752;29
+Tugbong;11.017;124.600;26
+Tucdao;11.701;124.472;24
+Tutubigan;11.840;125.061;20
+#PH;Ilocos
+Tubao;16.348;120.412;0
+#PH;Mimaropa
+Rio Tuba;8.506;117.432;89
+Tumarbong;10.377;119.458;33
+Tuban;12.812;120.832;24
+Tugdan;12.313;122.085;24
+#PH;Northern Mindanao
+Tudela;8.247;123.842;31
+Tubao;8.334;123.855;30
+Tuod;8.343;124.354;28
+Tubigan;8.532;124.312;26
+Tupsan;9.199;124.777;24
+#PH;Soccsksargen
+Tulunan;6.834;124.877;96
+Tuyan;6.000;125.283;42
+Tuka;6.519;124.587;40
+#PH;Western Visayas
+Tuyum;9.977;122.558;111
+Tumcon Ilawod;10.917;122.667;51
+Tugas;11.613;122.382;21
+Tubungan;10.764;122.318;0
+#PH;Zamboanga Peninsula
+Tucuran;7.852;123.574;131
+Tungawan;7.508;122.371;36
+#PL;Greater Poland
+Tuliszków;52.077;18.295;34
+#PL;Kujawsko-Pomorskie
+Tuchola;53.588;17.859;137
+#PL;Lesser Poland
+Tuchów;49.895;21.054;67
+#PL;Lublin
+Turobin;50.824;22.743;10
+Tuczna;51.880;23.425;0
+#PL;Lubusz
+Tuplice;51.676;14.829;15
+#PL;Opole Voivodeship
+Tułowice;50.596;17.653;43
+Turawa;50.740;18.077;9
+#PL;Podlasie
+Turośń Kościelna;53.015;23.055;7
+#PL;Pomerania
+Tuchomie;54.115;17.336;14
+#PL;Silesia
+Turza Śląska;49.972;18.438;31
+Turze;50.194;18.265;8
+#PL;Subcarpathia
+Turze Pole;49.663;22.005;10
+Ostrowy Tuszowskie;50.318;21.652;9
+Tuszów Narodowy;50.373;21.459;9
+#PL;West Pomerania
+Tuczno;53.194;16.154;19
+#PL;Łódź Voivodeship
+Tuszyn;51.609;19.530;71
+#PL;Świętokrzyskie
+Tuczępy;50.517;20.992;6
+#PS;West Bank
+Turmus‘ayyā;32.035;35.286;37
+Ţūrah al Gharbīyah;32.469;35.152;9
+#PT;Faro
+Tunes;37.166;-8.259;68
+#PT;Leiria
+Turquel;39.464;-8.977;44
+#RO;Arad County
+Turnu;46.258;21.127;12
+#RO;Arges
+Tutana;45.043;24.651;17
+#RO;Bacău County
+Podu Turcului;46.200;27.383;51
+Tuta;46.256;26.691;19
+Turluianu;46.453;26.646;11
+Fundu Tutovei;46.696;27.188;5
+#RO;Bihor County
+Tulca;46.783;21.783;28
+#RO;Bistrița-Năsăud County
+Tureac;47.230;24.806;25
+#RO;Botoșani County
+Tudora;47.517;26.633;51
+Tudor Vladimirescu;47.686;27.172;14
+Tudor Vladimirescu;47.986;26.998;8
+#RO;Brașov County
+Tunelu-Teliu;45.700;25.850;36
+#RO;Brăila County
+Tufeşti;45.050;27.817;58
+Tudor Vladimirescu;45.217;27.800;53
+Salcia Tudor;45.367;27.517;30
+#RO;Caraș-Severin County
+Turnu Ruieni;45.391;22.336;16
+#RO;Cluj County
+Tureni;46.629;23.702;25
+Turea;46.851;23.353;6
+#RO;Constanța County
+Tuzla;44.000;28.633;63
+#RO;Covasna County
+Turia;46.033;26.050;38
+#RO;Călărași County
+Tudor Vladimirescu;44.436;27.464;8
+#RO;Dolj
+Ţuglui;44.183;23.817;30
+Tunarii Noi;43.930;23.136;7
+Domnu Tudor;44.140;23.319;5
+#RO;Dâmbovița County
+Odaia Turcului;44.698;25.451;13
+#RO;Galați County
+Tuluceşti;45.567;28.033;75
+Tudor Vladimirescu;45.567;27.650;55
+#RO;Gorj County
+Turceni;44.683;23.367;85
+Turburea;44.717;23.517;47
+Turcineşti;45.093;23.303;24
+#RO;Harghita County
+Tulgheş;46.950;25.767;35
+Tuşnad;46.200;25.900;21
+Băile Tuşnad;46.144;25.857;17
+Tușnadu Nou;46.194;25.888;10
+#RO;Hunedoara County
+Turdaş;45.850;23.117;19
+#RO;Iași County
+Ţuţora;47.133;27.783;21
+Tudor Vladimirescu;47.133;26.786;8
+Tungujei;46.925;27.366;6
+#RO;Ilfov
+Tunari;44.550;26.150;39
+#RO;Maramureş
+Tulghieș;47.501;23.371;8
+#RO;Mureș County
+Tușinu;46.733;24.228;7
+#RO;Neamț County
+Tupilaţi;47.067;26.633;24
+#RO;Olt
+Tufeni;44.367;24.783;33
+Tudor Vladimirescu;43.825;24.496;8
+Turia;44.447;24.478;8
+#RO;Prahova
+Tufeni;45.058;25.840;13
+#RO;Satu Mare County
+Turţ;47.983;23.217;67
+Turulung;47.933;23.083;38
+Tur;47.882;23.390;20
+#RO;Sibiu County
+Turnu Roşu;45.633;24.300;26
+#RO;Sălaj County
+Tusa;47.045;22.777;9
+#RO;Teleorman County
+Tudor Vladimirescu;43.948;24.906;11
+#RO;Timiș County
+Sacoşu Turcesc;45.652;21.429;31
+#RO;Tulcea County
+Turcoaia;45.109;28.188;36
+Turda;44.975;28.624;13
+#RO;Vaslui County
+Tutova;46.117;27.550;56
+Țuțcani;46.164;27.951;7
+#RO;Vrancea
+Tulnici;45.917;26.667;58
+#RO;Vâlcea County
+Turcești;45.040;23.866;14
+#RS;Central Serbia
+Turija;44.523;21.639;10
+Tulare;43.228;21.380;5
+Tutin;42.990;20.331;0
+#RU;Adygeya Republic
+Tul’skiy;44.517;40.177;0
+#RU;Altai
+Turochak;52.260;87.123;55
+#RU;Astrakhan Oblast
+Tumak;46.234;48.506;25
+#RU;Bashkortostan Republic
+Tukan;53.841;57.455;18
+Tubinskiy;52.889;58.222;14
+#RU;Buryatiya Republic
+Turuntayevo;52.202;107.643;63
+Turka;52.949;108.222;15
+#RU;Chelyabinsk
+Turgoyak;55.150;60.118;23
+#RU;Irkutsk Oblast
+Tulyushka;54.459;101.171;20
+#RU;Khakasiya Republic
+Tuim;54.339;89.946;47
+#RU;Kirov Oblast
+Tuzha;57.606;47.935;50
+#RU;Krasnoyarsk Krai
+Tura;64.278;100.218;54
+Turukhansk;65.797;87.968;48
+#RU;Mariy-El Republic
+Mari-Turek;56.790;49.622;59
+#RU;Mordoviya Republic
+Turgenevo;54.846;46.330;52
+#RU;Moscow Oblast
+Tugolesskiy Bor;55.551;39.824;22
+Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische";55.995;37.672;15
+Usovo-Tupik;55.730;37.220;12
+#RU;Murmansk
+Tumannyy;68.885;35.694;9
+#RU;Nizhny Novgorod Oblast
+Tumbotino;55.999;43.024;68
+#RU;Novosibirsk Oblast
+Verkh-Tula;54.884;82.776;56
+#RU;Republic of Tyva
+Turan;52.146;93.917;55
+#RU;Ryazan Oblast
+Tuma;55.148;40.554;64
+#RU;Sakhalin Oblast
+Tungor;53.389;142.955;13
+#RU;Saratov Oblast
+Turki;51.987;43.275;68
+#RU;Sverdlovsk Oblast
+Verkhnyaya Tura;58.361;59.807;106
+Tugulym;57.059;64.647;61
+Turinskaya Sloboda;57.621;64.383;60
+#RU;Tyumen Oblast
+Turtas;58.939;69.134;50
+Turayeva;57.153;65.804;7
+#RU;Yaroslavl Oblast
+Tunoshna;57.546;40.125;32
+#RU;Zabaykalskiy (Transbaikal) Kray
+Bol’shaya Tura;51.616;114.112;11
+Tupik;54.428;119.942;10
+#SA;Eastern Province
+At Tūbī;26.558;49.992;77
+#SA;Riyadh Region
+Tumayr;25.703;45.868;82
+#SB;Central Province
+Tulagi;-9.103;160.151;18
+#SE;Norrbotten
+Tuolluvaara;67.850;20.333;10
+#SE;Stockholm
+Tureholm;59.317;17.717;8
+#SE;Västra Götaland
+Tumlehed;57.732;11.738;6
+#SI;Municipality of Turnišče
+Turnišče;46.626;16.314;15
+#SK;Bratislava Region
+Tureň;48.191;17.389;13
+#SK;Košice Region
+Turňa nad Bodvou;48.600;20.881;37
+#SK;Trenčín Region
+Stará Turá;48.777;17.694;84
+Trenčianska Turná;48.851;18.020;35
+Tužina;48.895;18.616;12
+Tuchyňa;49.041;18.218;9
+#SK;Žilina Region
+Turzovka;49.404;18.623;70
+Turčianske Teplice;48.862;18.860;62
+Turany;49.118;19.040;41
+Turčianske Kľačany;49.116;18.949;10
+#SV;Ahuachapan
+Turín;13.966;-89.766;118
+#TL;Lautém
+Tutuala;-8.394;127.255;37
+#TM;Ahal
+Türkmenistan;38.199;57.950;77
+#TM;Balkan
+Türkmenbaşy;40.009;53.112;73
+Tutlygala;38.408;56.728;11
+#TO;Tongatapu
+Tukutonga;-21.151;-175.161;6
+#TR;Adana
+Tufanbeyli;38.263;36.221;52
+Tuzla;36.701;35.087;19
+Turgutlu;37.512;35.801;15
+#TR;Adıyaman Province
+Tut;37.795;37.916;76
+#TR;Antalya
+Turunçova;36.369;30.137;84
+Türkler;36.602;31.821;72
+#TR;Aydın
+Turanlar;37.834;27.621;10
+Tuzburgazı;37.624;27.212;7
+#TR;Ağrı
+Tutak;39.539;42.766;71
+Turgut Özal;39.221;42.836;10
+Tutak;39.722;43.773;7
+#TR;Balıkesir
+Tütüncü;40.067;27.720;0
+#TR;Bartın
+Tuzcular;41.567;32.310;32
+#TR;Batman
+Tuzlagözü;38.180;41.569;0
+#TR;Canakkale
+Tuzla;39.567;26.167;5
+#TR;Diyarbakır Province
+Türkmenhacı;37.807;40.611;9
+#TR;Edirne
+Turpçular;40.941;26.437;5
+#TR;Iğdır
+Tuzluca;40.039;43.652;99
+Turgut Özal Mahallesi;39.893;43.994;11
+#TR;Kahramanmaraş
+Türkoğlu;37.386;36.843;0
+#TR;Kars Province
+Türkmeşen;40.377;43.230;6
+#TR;Konya
+Tuzlukçu;38.478;31.626;60
+Turgut;38.627;31.811;0
+#TR;Muğla
+Türkbükü;37.133;27.374;26
+Turgut;37.375;28.031;21
+Turunç;36.774;28.248;19
+#TR;Ordu
+Turnasuyu;40.975;37.991;24
+#TR;Siirt
+Tütenocak;38.100;41.682;6
+#TR;Sinop
+Türkeli;41.948;34.339;83
+#TR;İzmir Province
+Turanlı;39.277;27.325;0
+#TR;Şanlıurfa
+Turluk;37.003;38.939;14
+#UA;Chernihiv Oblast
+Tupychiv;51.770;31.433;21
+#UA;Chernivtsi
+Turiatka;48.045;26.145;19
+#UA;Crimea
+Turgenevka;44.697;33.830;14
+Turgenevo;45.888;34.581;6
+#UA;Lviv
+Turka;49.154;23.029;74
+Tukhlia;48.916;23.474;18
+Nyzhnii Turiv;49.088;22.937;5
+#UA;Mykolaiv
+Tuzly;46.700;31.376;9
+#UA;Odesa
+Tuzly;45.865;30.098;19
+#UA;Vinnytsia
+Turbiv;49.341;28.718;62
+#UA;Volyn
+Turiisk;51.087;24.526;58
+#UA;Zakarpattia
+Tur'ya Pasika;48.685;22.684;33
+Tur'i Remety;48.715;22.591;33
+Turia Poliana;48.701;22.805;15
+Turia-Bystra;48.657;22.812;15
+Turytsia;48.727;22.639;11
+#US;Alabama
+Tuskegee;32.424;-85.691;88
+Tuscumbia;34.731;-87.703;85
+#US;Arizona
+Tucson Estates;32.188;-111.091;122
+Tuba City;36.135;-111.240;86
+South Tucson;32.200;-110.968;57
+Corona de Tucson;31.965;-110.776;57
+Tubac;31.613;-111.046;12
+Tusayan;35.974;-112.127;6
+#US;Arkansas
+Tuckerman;35.731;-91.198;18
+Tumbling Shoals;35.542;-91.967;10
+Turrell;35.380;-90.258;6
+#US;California
+Tujunga;34.252;-118.288;265
+Tustin Legacy;33.700;-117.826;214
+Turtle Rock;33.643;-117.810;123
+Tuolumne City;37.963;-120.241;18
+Tulelake;41.956;-121.477;10
+East Tulare Villa;36.204;-119.282;8
+Tuttletown;37.992;-120.460;7
+#US;Georgia
+Tunnel Hill;34.841;-85.043;9
+#US;Illinois
+Tuscola;39.799;-88.283;44
+#US;Maine
+Turner;44.256;-70.256;55
+#US;Maryland
+Tuscany-Canterbury;39.338;-76.621;43
+#US;Massachusetts
+Tufts University;42.407;-71.119;69
+Turners Falls;42.604;-72.556;45
+#US;Mississippi
+Tutwiler;34.015;-90.432;35
+Tunica Resorts;34.836;-90.347;19
+North Tunica;34.701;-90.378;10
+Tunica;34.685;-90.383;10
+Tucker;32.713;-89.054;7
+#US;Missouri
+Tuscumbia;38.233;-92.459;2
+#US;New Hampshire
+Tuftonboro;43.696;-71.222;23
+#US;New Jersey
+Turnersville;39.772;-75.053;37
+Tuckerton;39.603;-74.340;34
+#US;New Mexico
+Tucumcari;35.172;-103.727;50
+Tularosa;33.074;-106.019;29
+#US;New York
+Tuckahoe;40.950;-73.827;66
+Tupper Lake;44.224;-74.464;36
+Tuckahoe;40.899;-72.411;14
+Tully;42.798;-76.109;9
+Tuxedo Park;41.201;-74.210;6
+#US;North Dakota
+Turtle Lake;47.520;-100.890;6
+#US;Ohio
+Turpin Hills;39.110;-84.380;51
+Tuscarawas;40.395;-81.407;11
+#US;Oklahoma
+Tuttle;35.291;-97.812;68
+Turley;36.242;-95.976;28
+#US;Oregon
+Turner;44.843;-122.953;20
+#US;Pennsylvania
+Tulpehocken;40.038;-75.195;74
+Turtle Creek;40.406;-79.825;53
+Tullytown;40.139;-74.815;19
+Tunkhannock;41.539;-75.947;18
+Tuscarora;40.770;-76.037;10
+Turbotville;41.102;-76.771;7
+#US;South Carolina
+Turbeville;33.891;-80.018;8
+#US;Tennessee
+Tusculum;36.175;-82.759;27
+#US;Texas
+Tulia;34.536;-101.759;48
+Tuscola;32.210;-99.797;7
+#US;Washington
+Tulalip;48.068;-122.292;92
+Tulalip Bay;48.037;-122.310;16
+#US;Wisconsin
+Turtle Lake;45.394;-92.142;10
+#UY;Cerro Largo
+Tupambaé;-32.833;-54.767;11
+#UZ;Namangan
+Tŭragŭrghon Shahri;41.003;71.511;0
+#UZ;Qashqadaryo
+Nishon Tumani;38.694;65.675;106
+#VE;Sucre
+Tunapuy;10.575;-63.108;0
+#VI;Saint Thomas Island
+Tutu;18.339;-64.887;55
+#VN;Da Nang City
+Tư;16.017;107.910;13
+#VN;Gia Lai
+Tuy Phước;13.827;109.167;0
+#VN;Hai Phong
+Huyền Tụng;20.950;106.550;49
+Tứ Kỳ;20.819;106.407;0
+#VN;Hà Tĩnh Province
+Tùng Lộc;18.458;105.815;84
+#VN;Phu Tho
+Tú Trưng;21.199;105.533;75
+Vĩnh Tường;21.216;105.512;60
+#VN;Quang Ngai
+Tư Nghĩa;15.085;108.826;0
+#VN;Thai Nguyen
+Vân Tùng;22.431;105.997;83
+#VN;Điện Biên Province
+Tuần Giáo;21.583;103.417;85
+Thị Trấn Tuần Giáo;21.590;103.422;0
+#WS;
+Tufulele;-13.805;-171.916;9
+#WS;Tuamasaga
+Tuana‘i;-13.800;-171.862;14
+#YE;Al Hudaydah
+At Tuḩaytā’;14.184;43.226;0
+#YE;Ta‘izz
+At Turbah;13.213;44.124;0
+#ZA;KwaZulu-Natal
+Tugela;-29.179;31.417;36
+Tugela Ferry;-28.746;30.451;0
+#ZA;Limpopo
+Tukakgomo;-24.743;30.108;135
+#ZA;Mpumalanga
+Tutuka;-26.777;29.353;32
+#ZA;Western Cape
+Tulbagh;-33.286;19.141;107
+
+tupai;Dubai;AE
+tucuman;San Miguel de Tucumán;AR
+tukuman;San Miguel de Tucumán;AR
+turicum;Zürich;CH
+turitg;Zürich;CH
+tuu tuyen;Jiuquan;CN
+tufan;Turpan;CN
+tulupan;Turpan;CN
+turfan;Turpan;CN
+tu lu fan;Turpan;CN
+tuan nghia;Zunyi;CN
+tunnan;Zitong;CN
+tu cong;Zigong;CN
+tu ciu;Zhuzhou;CN
+tung an;Yunfu;CN
+tung hu;Yichang;CN
+tuong huong;Xiangxiang;CN
+tuong gjam;Xiangtan;CN
+tuong am;Xiangtan;CN
+tuong duong;Xiangyang;CN
+tun si;Huangshan;CN
+tunki;Huangshan;CN
+tunqi;Huangshan;CN
+tunxi;Huangshan;CN
+tun xi;Huangshan;CN
+tunlin;Tongling;CN
+tung ku;Tanggu;CN
+tuy chau;Suizhou;CN
+tunchuan;Tongchuanshi;CN
+tungchuan;Tongchuanshi;CN
+tungchwan si;Tongchuanshi;CN
+tuyen chau;Quanzhou;CN
+tunchow;Nantong;CN
+tungchow;Nantong;CN
+tung ch ang;Liaocheng;CN
+tungchangfu;Liaocheng;CN
+tung chen;Xinyi;CN
+tung jing;Dongying;CN
+tung ying;Dongying;CN
+tung t ai;Dongtai;CN
+tung sheng;Dongsheng;CN
+tung kon su;Dongguan;CN
+tung kuan;Dongguan;CN
+tungkuan;Dongguan;CN
+tungkun;Dongguan;CN
+tung ts un;Dongcun;CN
+tu chiu chhi;Chuzhou;CN
+tung fang;Basuo;CN
+tung lieu;Tongliao;CN
+tunglao;Tongliao;CN
+tungliaochen;Tongliao;CN
+tunljao;Tongliao;CN
+tunglyao si;Tongliao;CN
+tung hua;Tonghua;CN
+tunghwa;Tonghua;CN
+tunkhua;Tonghua;CN
+tuy hoa;Suihua;CN
+tu binh;Siping;CN
+tung liao;Longshan;CN
+tunchuan;Tongchuan;CN
+tu lu a;Tuluá;CO
+tunas;Las Tunas;CU
+tumipampa;Cuenca;EC
+tungga;Addis Ababa;ET
+turcu;Turku;FI
+turu;Turku;FI
+tu er ku;Turku;FI
+tu rku;Turku;FI
+tuleuku;Turku;FI
+tuluz;Toulouse;FR
+tu lu zi;Toulouse;FR
+tu lus;Toulouse;FR
+tullujeu;Toulouse;FR
+tulujha;Toulouse;FR
+tulus;Toulouse;FR
+tuenmen;Tuen Mun;HK
+tun men;Tuen Mun;HK
+tumakooru;Tumkūr;IN
+tumakuru;Tumkūr;IN
+turmeric city;Sāngli;IN
+tulu nadu;Mangaluru;IN
+turkapur;Durgapur;IN
+turk;Durg;IN
+tu lai;Dhule;IN
+tuticorin;Thoothukudi;IN
+tutikorin;Thoothukudi;IN
+tutukudi;Thoothukudi;IN
+tuttukkuti;Thoothukudi;IN
+tueri;Turin;IT
+turen;Turin;IT
+turijn;Turin;IT
+turim;Turin;IT
+turyn;Turin;IT
+turi;Turin;IT
+tu rin;Turin;IT
+tulin;Turin;IT
+tukuba chhi;Tsukuba;JP
+tuerkistan;Turkistan;KZ
+turkestan;Turkistan;KZ
+turkiston;Turkistan;KZ
+turquistao;Turkistan;KZ
+turakesatana;Turkistan;KZ
+turikisitani;Turkistan;KZ
+tuamasina;Toamasina;MG
+tu a ma xi na;Toamasina;MG
+tukstla gutijerez;Tuxtla;MX
+tustla;Tuxtla;MX
+tu si te la gu tie lei si;Tuxtla;MX
+tugseuteullagutieleseu;Tuxtla;MX
+tukisitila;Tuxtla;MX
+tus tla ku ti xerres;Tuxtla;MX
+tuo lu ka;Toluca;MX
+tuo lei weng;Torreón;MX
+tuo na la;Tonalá;MX
+turgalium;Trujillo;PE
+turgu muresh;Târgu Mureş;RO
+turgul mures;Târgu Mureş;RO
+tueria;Tver;RU
+tulo;Tula;RU
+tu a;Tula;RU
+tu la;Tula;RU
+tulla;Tula;RU
+tuban kama;Nizhnekamsk;RU
+tuebaen kama;Nizhnekamsk;RU
+tuebenkama;Nizhnekamsk;RU
+tubenkama;Nizhnekamsk;RU
+tuemen;Tyumen;RU
+tumen;Tyumen;RU
+tuo mu si ke;Tomsk;RU
+tukholma;Stockholm;SE
+tumasik;Singapore;SG
+tuba;Touba;SN
+tuubaa;Touba;SN
+tu ba;Touba;SN
+tuerkmenabat;Türkmenabat;TM
+turkmanobod;Türkmenabat;TM
+turkmenabad;Türkmenabat;TM
+tu ku man na ba de;Türkmenabat;TM
+tuleukeumenabateu;Türkmenabat;TM
+turakamenabata;Türkmenabat;TM
+turikimenabati;Türkmenabat;TM
+turkamenabata;Türkmenabat;TM
+tuenis;Tunis;TN
+tuinis;Tunis;TN
+tunes;Tunis;TN
+tunez;Tunis;TN
+tunixi;Tunis;TN
+tuniz;Tunis;TN
+tunus;Tunis;TN
+tu ni si;Tunis;TN
+tunapy;Tallahassee;US
+tu er sa;Tulsa;US
+tuo lai duo;Toledo;US
+tuczon;Tucson;US
+tugson;Tucson;US
+tuguison;Tucson;US
+tuison;Tucson;US
+tuksonas;Tucson;US
+tulquson;Tucson;US
+tuozon;Tucson;US
+tuquisson;Tucson;US
+tuqulson;Tucson;US
+tusan;Tucson;US
+tuson;Tucson;US
+tu sen;Tucson;US
+tuleburg;Stockton;US
+turmeras;Turmero;VE
+tu er mei luo;Turmero;VE
+tu long mu shi she;Thủ Dầu Một;VN
+tujeoumos;Thủ Dầu Một;VN
+turan;Da Nang;VN
+tuan an;Thuận An;VN
+tung lun tun;East London;ZA

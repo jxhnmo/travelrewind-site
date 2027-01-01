@@ -1,0 +1,3176 @@
+#AG;Saint John Parish
+Cedar Grove;17.162;-61.818;8
+Grays Hill;17.106;-61.847;5
+#AI;Sandy Ground
+Sandy Ground Village;18.201;-63.090;3
+#AI;Stoney Ground
+Stoney Ground;18.220;-63.046;0
+#AL;Elbasan County
+Gramsh;40.870;20.184;116
+Grekan;40.929;19.948;0
+Gracen;41.152;19.964;0
+#AL;Fier County
+Greshicë;40.552;19.778;0
+Gradishtë;40.888;19.586;0
+Grabjan;40.953;19.581;0
+#AL;Shkodër County
+Gruemirë;42.159;19.519;0
+Grudë-Fushë;42.162;19.497;0
+#AM;Armavir
+Griboyedov;40.113;44.272;22
+#AR;Chaco
+Coronel Du Graty;-27.682;-60.904;91
+#AR;Cordoba
+Huerta Grande;-31.075;-64.491;56
+La Granja;-31.009;-64.268;24
+#AR;Corrientes
+Palmar Grande;-27.941;-57.901;17
+#AR;Entre Rios
+María Grande;-31.665;-59.900;71
+#AR;Jujuy
+Valle Grande;-23.476;-64.948;0
+#AR;Misiones
+Campo Grande;-27.208;-54.980;92
+Mojón Grande;-27.712;-55.157;22
+#AR;Rio Negro
+Sierra Grande;-41.605;-65.357;70
+#AR;Santa Cruz
+Gobernador Gregores;-48.751;-70.247;53
+#AR;Santa Fe
+Gregoria Pérez de Denis;-28.227;-61.527;16
+#AR;Tucuman
+Graneros;-27.649;-65.440;53
+#AT;Burgenland
+Grosspetersdorf;47.239;16.318;27
+Grosshöflein;47.836;16.480;21
+Grafenschachen;47.363;16.066;10
+Grieselstein;46.950;16.120;7
+Grosswarasdorf;47.539;16.553;5
+#AT;Carinthia
+Großvassach;46.627;13.849;14
+Gries;46.832;14.851;12
+Grafenstein;46.614;14.467;11
+Greifenburg;46.750;13.180;10
+Griffen;46.704;14.733;8
+Grafendorf;46.658;13.114;5
+Deutsch Griffen;46.856;14.075;3
+Großkirchheim;46.973;12.896;0
+#AT;Lower Austria
+Groß-Enzersdorf;48.203;16.551;72
+Ober-Grafendorf;48.150;15.545;37
+Gramatneusiedl;48.030;16.489;36
+Großweikersdorf;48.471;15.983;19
+Groß-Siegharts;48.792;15.404;18
+Gresten;47.985;15.026;16
+Grafenwörth;48.408;15.778;15
+Groß-Engersdorf;48.359;16.566;15
+Grünbach am Schneeberg;47.797;15.988;15
+Groß-Schweinbarth;48.415;16.632;14
+Greinsfurth;48.108;14.844;12
+Groß-Gerungs;48.574;14.958;12
+Großebersdorf;48.364;16.471;11
+Großkrut;48.644;16.724;10
+Großrußbach;48.474;16.416;10
+Grimmenstein;47.616;16.127;10
+Grafenbach;47.680;16.007;9
+Gries bei Oberndorf;48.065;15.212;6
+Grub;48.079;16.112;6
+Groß Sierning;48.193;15.458;6
+Großkadolz;48.712;16.186;6
+Großmugl;48.499;16.231;6
+Grosspertholz;48.629;14.824;5
+Groß-Inzersdorf;48.526;16.760;5
+Großriedenthal;48.483;15.867;5
+Großharras;48.664;16.246;4
+Grafenschlag;48.500;15.167;4
+Großhofen;48.258;16.619;1
+Grafenegg;48.430;15.749;0
+#AT;Salzburg
+Bruck an der Großglocknerstraße;47.285;12.823;49
+Grossarl;47.233;13.200;38
+Grödig;47.738;13.037;36
+Grossgmain;47.724;12.909;27
+Neukirchen am Großvenediger;47.250;12.276;15
+#AT;Styria
+Gries;47.062;15.424;294
+Gratkorn;47.133;15.350;68
+Kalsdorf bei Graz;46.965;15.480;65
+Hart bei Graz;47.043;15.515;56
+Gratwein;47.117;15.317;37
+Gröbming;47.443;13.901;33
+Gralla;46.814;15.555;30
+Eggersdorf bei Graz;47.123;15.601;22
+Grambach;47.015;15.504;19
+Feldkirchen bei Graz;47.017;15.450;17
+Grosssulz;46.946;15.490;16
+Großlobming;47.183;14.800;13
+Grafendorf bei Hartberg;47.340;15.991;12
+Groß Sankt Florian;46.824;15.319;10
+Nestelbach bei Graz;47.061;15.611;9
+Grossveitsch;47.588;15.472;8
+Sankt Marein bei Graz-Umgebung;47.022;15.699;8
+Sankt Radegund bei Graz;47.182;15.492;8
+Grosssöding;47.000;15.300;8
+Grosswilfersdorf;47.083;15.983;7
+Graschuh;46.882;15.275;7
+Sankt Marein bei Graz-Markt;47.016;15.687;7
+Großklein;46.737;15.442;7
+Grosssteinbach;47.150;15.883;6
+Gradenberg;47.078;15.071;6
+Grosshart;47.167;15.950;5
+Großsölk;47.417;13.967;5
+Greisdorf;46.926;15.219;4
+Grabersdorf;46.843;15.825;3
+Gressenberg;46.800;15.117;3
+Sankt Martin am Grimming;47.489;13.981;2
+Sankt Marein bei Graz;47.016;15.684;0
+Langegg bei Graz;47.050;15.633;0
+#AT;Tyrol
+Grinzens;47.229;11.253;15
+Grins;47.140;10.514;14
+Gries am Brenner;47.038;11.481;13
+Grafenweg;47.450;12.107;9
+Gries im Sellrain;47.196;11.156;6
+Grän;47.500;10.550;4
+Gramais;47.267;10.533;0
+Kals am Großglockner;47.002;12.646;0
+#AT;Upper Austria
+Grieskirchen;48.233;13.833;48
+Grein;48.229;14.859;21
+Grünau im Almtal;47.855;13.956;20
+Gramastetten;48.380;14.192;16
+Grossraming;47.883;14.550;11
+Grünburg;47.972;14.265;10
+Grasberg;47.881;13.730;7
+Grünbach;48.538;14.536;6
+Großkufhaus;47.922;13.737;6
+Graben;48.100;13.900;6
+Grünbichl;48.349;14.523;5
+Perwang am Grabensee;48.007;13.083;4
+#AT;Vorarlberg
+Großdorf;47.434;9.915;11
+#AU;Australian Capital Territory
+Griffith;-35.325;149.137;49
+Greenway;-35.418;149.067;20
+#AU;New South Wales
+Greenacre;-33.900;151.056;244
+Greystanes;-33.823;150.946;235
+Granville;-33.841;151.007;167
+Green Valley;-33.903;150.867;125
+Wattle Grove;-33.954;150.944;89
+Green Point;-33.444;151.368;64
+South Grafton;-29.708;152.926;62
+Greenwich;-33.840;151.183;59
+South Granville;-33.859;151.011;55
+Middleton Grange;-33.917;150.842;52
+Greenfield Park;-33.875;150.892;51
+Gregory Hills;-34.027;150.771;50
+Hassall Grove;-33.733;150.835;45
+Grays Point;-34.059;151.086;31
+Greta;-32.678;151.389;28
+Hurstville Grove;-33.980;151.090;27
+Grenfell;-33.895;148.164;25
+Liberty Grove;-33.841;151.084;22
+Heddon Greta;-32.802;151.513;20
+Grasmere;-34.054;150.666;19
+Grose Vale;-33.583;150.674;12
+Greenwell Point;-34.908;150.731;12
+Clifton Grove;-33.255;149.156;8
+Greenhills Beach;-34.036;151.163;8
+Green Hill;-31.059;152.802;8
+Greenleigh;-35.367;149.253;7
+Grose Wold;-33.598;150.685;6
+Green Point;-32.249;152.518;5
+#AU;Northern Territory
+Gray;-12.490;130.982;33
+Coconut Grove;-12.396;130.852;30
+#AU;Queensland
+Gracemere;-23.438;150.457;120
+Mount Gravatt East;-27.541;153.082;117
+Greenslopes;-27.508;153.050;92
+Upper Mount Gravatt;-27.561;153.085;91
+Kelvin Grove;-27.448;153.013;78
+Greenbank;-27.717;152.983;76
+Griffin;-27.271;153.039;67
+Ferny Grove;-27.401;152.935;57
+Graceville;-27.522;152.982;45
+Grange;-27.423;153.015;42
+Mount Gravatt;-27.533;153.083;33
+Ellen Grove;-27.615;152.944;29
+Granville;-25.545;152.733;27
+Cedar Grove;-27.867;152.983;20
+Kensington Grove;-27.533;152.472;17
+Glenore Grove;-27.533;152.400;9
+Grasstree Beach;-21.364;149.306;7
+Greenmount;-27.786;151.901;7
+Grantham;-27.579;152.202;6
+#AU;South Australia
+Golden Grove;-34.783;138.733;100
+Greenwith;-34.766;138.714;88
+Grange;-34.902;138.490;58
+Greenacres;-34.869;138.628;28
+Elizabeth Grove;-34.735;138.669;24
+Greenock;-34.457;138.927;11
+#AU;Tasmania
+Park Grove;-41.055;145.882;23
+Granton;-42.751;147.228;17
+Grindelwald;-41.351;147.005;10
+Gravelly Beach;-41.286;146.975;6
+#AU;Victoria
+Greenvale;-37.633;144.867;213
+Greensborough;-37.705;145.103;211
+Grovedale;-38.200;144.350;149
+Ocean Grove;-38.258;144.519;142
+Kangaroo Ground;-37.689;145.232;11
+Gruyere;-37.733;145.450;9
+Grantville;-38.407;145.530;8
+Grahamvale;-36.348;145.436;6
+Greendale;-37.560;144.297;6
+Willow Grove;-38.083;146.200;6
+#AU;Western Australia
+Seville Grove;-32.136;115.989;101
+Greenfields;-32.524;115.763;96
+Greenwood;-31.827;115.802;93
+Banksia Grove;-31.696;115.805;92
+Aubin Grove;-32.167;115.863;62
+Wattle Grove;-32.007;116.000;59
+Greenmount;-31.901;116.049;26
+College Grove;-33.376;115.659;17
+Peppermint Grove;-31.999;115.768;16
+Grasmere;-35.018;117.756;15
+Little Grove;-35.068;117.872;14
+Lake Grace;-33.103;118.465;5
+Orange Grove;-32.033;116.022;5
+#BA;Federation of B&H
+Gromiljak;43.967;18.055;65
+Bosansko Grahovo;44.179;16.364;56
+Grude;43.372;17.414;46
+Gračanica;43.733;18.283;39
+Grabovica Donja;44.549;18.712;11
+#BA;Srpska
+Mrkonjić Grad;44.417;17.083;147
+Gradiška;45.145;17.255;133
+Novi Grad;45.046;16.378;89
+#BB;Saint Andrew
+Greenland;13.258;-59.578;6
+#BD;Dhaka Division
+Green Model Town;23.728;90.452;103
+#BE;Flanders
+Grobbendonk;51.190;4.736;107
+Groot-Bijgaarden;50.872;4.250;81
+Grembergen;51.054;4.105;71
+'s-Gravenwezel;51.263;4.561;64
+Gruitrode;51.089;5.588;37
+Grote-Brogel;51.153;5.506;28
+Grotenberge;50.873;3.823;18
+'s-Gravenvoeren;50.759;5.761;15
+Grote-Spouwen;50.833;5.554;14
+Grammene;50.978;3.467;10
+Grimminge;50.794;3.952;10
+Groot-Gelmen;50.784;5.264;6
+Grazen;50.874;5.131;6
+#BE;Wallonia
+Flémalle-Grande;50.609;5.477;137
+Grez-Doiceau;50.739;4.698;124
+Grâce-Berleur;50.640;5.503;108
+Orp-le-Grand;50.703;4.989;25
+Grand-Leez;50.584;4.775;23
+Corroy-le-Grand;50.663;4.674;19
+Grand-Hallet;50.695;5.036;16
+Grandhan;50.329;5.410;16
+Grand-Reng;50.331;4.075;15
+Grand-Rechain;50.608;5.811;14
+Tourinnes-la-Grosse;50.783;4.744;14
+Grand-Halleux;50.326;5.907;13
+Grand-Manil;50.557;4.675;9
+Graide;49.950;5.067;8
+Graty;50.632;3.996;8
+Grandmenil;50.292;5.659;8
+Quévy-le-Grand;50.361;3.949;7
+Grand-Rosière-Hottomont;50.632;4.866;7
+Grandmetz;50.626;3.631;7
+Grapfontaine;49.822;5.408;7
+Grandrieu;50.200;4.174;6
+#BG;Vidin
+Gramada;43.837;22.653;19
+#BJ;Mono
+Grand-Popo;6.280;1.823;98
+#BR;Alagoas
+Campo Grande;-10.233;-36.500;83
+Olho d'Água Grande;-10.058;-36.817;44
+#BR;Bahia
+Caldeirão Grande;-11.020;-40.303;131
+#BR;Ceará
+Graça;-4.046;-40.753;138
+Groaíras;-3.913;-40.383;109
+Granjeiro;-6.888;-39.218;48
+#BR;Maranhão
+Lagoa Grande do Maranhão;-4.991;-45.386;114
+Igarapé Grande;-4.663;-44.856;102
+Itaipava do Grajaú;-5.143;-45.789;0
+Cachoeira Grande;-2.930;-44.054;0
+#BR;Minas Gerais
+Grão Mogol;-16.566;-42.893;139
+Lagoa Grande;-17.835;-46.514;90
+Cabeceira Grande;-16.030;-47.091;66
+Vargem Grande do Rio Pardo;-15.403;-42.307;46
+Piedade do Rio Grande;-21.469;-44.196;46
+Volta Grande;-21.771;-42.539;44
+Santo Antônio do Grama;-20.314;-42.609;42
+Casa Grande;-20.793;-43.930;22
+Grupiara;-18.494;-47.722;14
+#BR;Paraná
+Grandes Rios;-24.146;-51.506;56
+Nossa Senhora das Graças;-22.914;-51.794;37
+#BR;Paraíba
+Serra Grande;-7.215;-38.370;29
+Mato Grosso;-6.543;-37.715;0
+#BR;Pará
+Brejo Grande do Araguaia;-5.699;-48.413;68
+#BR;Pernambuco
+Granito;-7.716;-39.615;72
+#BR;Piauí
+Baixa Grande do Ribeiro;-7.850;-45.214;133
+Ilha Grande;-2.852;-41.817;93
+Campo Grande do Piauí;-7.134;-41.038;60
+Rio Grande do Piauí;-7.776;-43.135;58
+Caldeirão Grande do Piauí;-7.332;-40.639;55
+Várzea Grande;-6.545;-42.246;45
+São Miguel da Baixa Grande;-5.865;-42.187;23
+#BR;Rio Grande do Norte
+Grossos;-4.980;-37.155;99
+Campo Grande;-5.864;-37.310;97
+Pedra Grande;-5.150;-35.879;36
+Taboleiro Grande;-5.930;-38.045;23
+#BR;Rio Grande do Sul
+Pantano Grande;-30.191;-52.374;102
+Cerro Grande do Sul;-30.597;-51.751;92
+Erval Grande;-27.391;-52.571;49
+Pinhal Grande;-29.346;-53.307;38
+Gramado Xavier;-29.268;-52.579;33
+Victor Graeff;-28.562;-52.747;28
+Cerro Grande;-27.606;-53.167;24
+Gramado dos Loureiros;-27.444;-52.917;20
+#BR;Santa Catarina
+Gravatal;-28.331;-49.035;124
+Praia Grande;-29.197;-49.950;83
+Timbó Grande;-26.615;-50.674;73
+Grão-Pará;-28.185;-49.215;63
+Corrego Grande;-27.601;-48.506;50
+Pedras Grandes;-28.436;-49.185;42
+Morro Grande;-28.801;-49.721;30
+Lajeado Grande;-26.858;-52.567;17
+#BR;Sergipe
+Brejo Grande;-10.429;-36.466;78
+Gracho Cardoso;-10.227;-37.198;58
+#BR;São Paulo
+Grajaú;-23.770;-46.671;3849
+Campo Grande;-23.675;-46.688;1159
+São Sebastião da Grama;-21.711;-46.821;104
+Salto Grande;-22.893;-49.986;90
+Ribeirão Grande;-24.099;-48.365;74
+#BS;Grand Cay
+Grand Cay;27.220;-78.328;4
+#BZ;Orange Walk District
+Guinea Grass;17.967;-88.598;38
+#BZ;Stann Creek
+Silk Grass;16.883;-88.333;26
+#CA;Alberta
+Grand Centre;54.416;-110.213;73
+Greenfield;53.472;-113.528;36
+Daly Grove;53.449;-113.397;35
+Grande Cache;53.883;-119.136;33
+Griesbach;53.607;-113.504;31
+Greenview;53.474;-113.425;29
+Suder Greens;53.525;-113.679;28
+Granville;53.505;-113.683;28
+Sweet Grass;53.462;-113.525;26
+Grimshaw;56.183;-117.603;26
+Grovenor;53.546;-113.572;23
+Greenview;51.096;-114.056;21
+Breckenridge Greens;53.516;-113.684;19
+Kelvin Grove;50.988;-114.088;18
+Garrison Green;51.003;-114.124;17
+Potter Greens;53.518;-113.672;15
+Grandview Heights;53.500;-113.550;10
+Greenwood-Greenbriar;51.092;-114.228;9
+Grassy Lake;49.817;-111.718;9
+Webber Greens;53.531;-113.676;5
+#CA;British Columbia
+Grandview-Woodlands;49.277;-123.071;292
+Walnut Grove;49.165;-122.640;257
+South Granville;49.260;-123.139;248
+West Point Grey;49.267;-123.200;131
+Greektown;49.264;-123.176;48
+Grand Forks;49.033;-118.436;40
+Greendale;49.117;-122.050;31
+Grindrod;50.633;-119.119;15
+Grousewoods;49.364;-123.097;13
+Grand Haven;56.233;-120.900;7
+Greenwood;49.100;-118.686;7
+#CA;Manitoba
+Grant Park;49.857;-97.164;30
+Grunthal;49.407;-96.859;17
+#CA;New Brunswick
+Grand Lake;46.113;-65.957;57
+Grand Falls;47.046;-67.742;52
+Grand Bay-Westfield;45.362;-66.242;52
+Grand Bay-Westfield;45.341;-66.253;50
+Grand Manan;44.698;-66.821;26
+Grand-Bouctouche;46.489;-64.710;25
+Grande-Digue;46.300;-64.565;23
+Greendale;45.253;-66.103;19
+Greater Lakeburn;46.077;-64.668;15
+Eel Ground;46.965;-65.629;11
+Grande-Anse;47.808;-65.195;7
+#CA;Newfoundland and Labrador
+Grand Falls-Windsor;48.933;-55.665;139
+Grand Bank;47.100;-55.765;46
+Harbour Grace;47.686;-53.233;28
+Port de Grave;47.587;-53.212;9
+Green's Harbour;47.633;-53.498;6
+St. Lunaire-Griquet;51.517;-55.465;6
+#CA;Nova Scotia
+Greenwood;44.974;-64.932;54
+Greenough;44.688;-63.510;18
+Green Acres;44.595;-63.599;11
+#CA;Ontario
+Greater Napanee;44.250;-76.949;159
+Greenwood-Coxwell;43.680;-79.327;144
+Greenway-Chaplin;43.384;-80.311;141
+Gravenhurst;44.917;-79.366;123
+Dufferin Grove;43.656;-79.430;118
+Grand River South;43.450;-80.404;96
+Greely;45.261;-75.561;90
+Beechborough-Greenbrook;43.693;-79.479;66
+Greenwood/St. Lawrence South;44.267;-76.445;65
+Grand River North;43.459;-80.432;48
+Greenstone;49.733;-87.167;46
+Grand Bend;43.317;-81.750;30
+Grenville Park;44.242;-76.534;16
+Greenbank;44.150;-79.016;6
+#CA;Quebec
+Notre-Dame-de-Grâce;45.477;-73.614;682
+Saint-Étienne-des-Grès;46.442;-72.776;45
+Saint-Germain-de-Grantham;45.833;-72.566;35
+Grande-Riviere;48.400;-64.501;34
+Saint-Alphonse-de-Granby;45.333;-72.816;31
+Mont-Saint-Grégoire;45.333;-73.166;31
+Gracefield;46.100;-76.049;24
+Deschambault-Grondines;46.648;-71.927;22
+Saint-Majorique-de-Grantham;45.932;-72.584;14
+Grande-Vallée;49.224;-65.133;11
+Saint-Léon-le-Grand;48.377;-67.508;10
+Saint-Léon-le-Grand;46.314;-72.935;9
+Saint-Edmond-de-Grantham;45.881;-72.675;8
+#CA;Saskatchewan
+Forest Grove;52.142;-106.591;60
+Greystone Heights;52.119;-106.612;30
+Grosvenor Park;52.118;-106.628;17
+Gravelbourg;49.883;-106.551;11
+Grenfell;50.417;-102.934;10
+#CF;Ouaka
+Grimari;5.739;20.056;149
+#CH;Aargau
+Gränichen;47.359;8.102;66
+#CH;Basel-Landschaft
+Grellingen;47.442;7.589;18
+#CH;Bern
+Grindelwald;46.624;8.036;37
+Grossaffoltern;47.065;7.357;28
+#CH;Fribourg
+Gruyères;46.583;7.082;16
+Grolley;46.834;7.071;16
+Grandvillard;46.539;7.086;6
+#CH;Geneva
+Le Grand-Saconnex;46.232;6.121;98
+#CH;Grisons
+Grüsch;46.980;9.646;12
+Grono;46.248;9.148;9
+#CH;Lucerne
+Grosswangen;47.133;8.050;29
+Greppen;47.054;8.430;9
+#CH;Neuchâtel
+Grand-Savagnier;47.051;6.955;11
+#CH;Saint Gallen
+Grabs;47.182;9.444;64
+#CH;Ticino
+Gravesano;46.042;8.918;11
+#CH;Valais
+Grimisuat;46.259;7.384;23
+Grône;46.253;7.459;20
+Grächen;46.195;7.837;14
+Saas-Grund;46.123;7.937;11
+#CH;Vaud
+Grandson;46.809;6.646;27
+Gryon;46.274;7.060;11
+Grandcour;46.872;6.928;8
+Granges;46.762;6.888;6
+Grancy;46.592;6.464;3
+#CH;Zurich
+Greifensee;47.367;8.681;50
+Hegnau / Dammboden-Grindel;47.387;8.667;28
+Grüt;47.312;8.783;16
+Greifensee / Pfisterhölzli;47.364;8.690;11
+Grossacker/Opfikon;47.427;8.579;11
+Greifensee / Müllerwis / Seilerwis;47.370;8.682;11
+Uetikon / Grossdorf;47.267;8.678;10
+Greifensee / Ocht;47.373;8.677;10
+Oberglatt / Bellen-Grafschaft;47.480;8.525;8
+Bülach / Grossstein;47.520;8.532;7
+Hombrechtikon / Grossacher;47.251;8.777;7
+Oberwinterthur (Kreis 2) / Grüze;47.498;8.757;6
+Dübendorf / Grüzenstrasse;47.393;8.620;5
+Niederglatt / Grafschaft;47.494;8.503;5
+Grafstal;47.443;8.700;5
+#CI;Bas-Sassandra District
+Grand Berebi;4.651;-6.924;121
+Grabo;4.920;-7.496;116
+Grébouo;5.667;-6.333;108
+Gribouo;6.195;-6.913;68
+Gréguibré;5.247;-6.254;48
+Gréléon;4.783;-6.913;41
+Gripazo;5.831;-6.594;29
+Grabazouo;5.697;-6.231;14
+Grand Djourou;4.729;-6.984;11
+Grand Dréwin;4.914;-6.149;10
+Grand Tabu;4.451;-7.308;6
+Grand-Djoro;4.631;-7.057;6
+#CI;Comoé District
+Gramessabo;6.455;-4.391;29
+#CI;Goh-Djiboua
+Grand-Zia;6.188;-6.249;41
+Grobia Souané;5.851;-5.489;40
+Grobako;5.582;-5.112;33
+Grobiakoko;5.855;-5.517;33
+Grand-Déboua;5.951;-5.707;29
+Grogouya;5.987;-5.736;17
+Gro;6.039;-5.312;13
+Grébié;6.192;-6.055;13
+Gragbalilié;5.919;-5.625;10
+#CI;Lacs District
+Grogro;7.214;-5.425;11
+Groumania;7.920;-4.000;8
+#CI;Lagunes District
+Grand Morié;5.983;-4.135;78
+Grand Alépé;5.475;-3.764;67
+Grand Yapo;5.826;-4.155;57
+Groguida;5.133;-5.086;51
+Grand-Jacques;5.197;-4.468;37
+Grand Motcho;5.956;-4.186;30
+#CI;Montagnes
+Gréikro;6.817;-7.059;50
+Grand;7.009;-7.408;36
+Grié II;6.444;-8.366;19
+Gaolé-Graba;7.580;-7.360;15
+Grépleu;6.635;-8.436;8
+#CI;Sassandra-Marahoue
+Grégbeu;6.807;-6.717;84
+Groanfla;7.569;-5.961;20
+Grazra;7.517;-5.931;12
+Grovéhio;6.521;-6.305;10
+#CI;Vallée du Bandama District
+Gro;7.786;-5.228;7
+#CI;Woroba
+Grahipla Bragbrusso;7.819;-5.895;10
+#CO;Antioquia
+Granada;6.144;-75.185;92
+#CO;Cundinamarca
+Granada;5.067;-74.567;11
+Granada;4.520;-74.353;0
+#CO;Norte de Santander Department
+Gramalote;7.888;-72.797;36
+#CR;San José
+Granadilla;9.932;-84.020;127
+#CU;Havana
+Puentes Grandes;23.100;-82.400;58
+#CV;Praia
+Achada Grande Trás;14.921;-23.487;41
+Achada Grande Frente;14.918;-23.501;40
+Palmarejo Grande;14.920;-23.540;24
+#CV;Ribeira Grande
+Ribeira Grande;17.183;-25.065;30
+#CV;Ribeira Grande de Santiago
+São Martinho Grande;14.925;-23.568;6
+#CV;Santa Catarina
+Cruz Grande;15.130;-23.672;9
+#CV;São Salvador do Mundo
+Leitão Grande;15.083;-23.630;7
+#CW;
+Grote Berg;12.192;-68.998;8
+#CZ;Olomouc Region
+Grygov;49.538;17.309;15
+#DE;Baden-Wurttemberg
+Grenzach-Wyhlen;47.550;7.683;138
+Graben-Neudorf;49.167;8.492;117
+Großbottwar;49.001;9.293;83
+Grafenau;48.714;8.912;64
+Kappel-Grafenhausen;48.284;7.766;49
+Großrinderfeld;49.665;9.734;42
+Großbettlingen;48.591;9.308;40
+Grünsfeld;49.609;9.747;38
+Grünkraut;47.744;9.656;31
+Bad Peterstal-Griesbach;48.433;8.217;30
+Großerlach;49.054;9.514;26
+Grafenhausen;48.284;7.767;23
+Gruibingen;48.595;9.644;23
+Grosselfingen;48.332;8.887;22
+Greffern;48.752;8.005;20
+Grabenstetten;48.524;9.462;16
+Griesingen;48.267;9.783;10
+Grundsheim;48.167;9.667;2
+Grömbach;48.573;8.545;0
+Grafenhausen;47.775;8.257;0
+#DE;Bavaria
+Grafing bei München;48.046;11.968;139
+Gräfelfing;48.119;11.429;130
+Grünwald;48.039;11.523;108
+Grafenau;48.858;13.397;89
+Bad Griesbach;48.452;13.193;84
+Greding;49.047;11.357;72
+Bad Königshofen im Grabfeld;50.301;10.469;71
+Großkarolinenfeld;47.891;12.081;69
+Grafenwöhr;49.717;11.906;68
+Grassau;47.781;12.454;63
+Grasbrunn;48.079;11.744;57
+Großheubach;49.728;9.223;51
+Großaitingen;48.228;10.779;47
+Großreuth bei Schweinau;49.434;11.023;43
+Großhabersdorf;49.400;10.783;43
+Grabenstätt;47.845;12.543;42
+Grettstadt;49.983;10.317;41
+Gräfenberg;49.644;11.250;41
+Großwallstadt;49.879;9.153;41
+Grainau;47.476;11.024;37
+Grafrath;48.117;11.167;36
+Grafenrheinfeld;50.000;10.200;33
+Graben;48.187;10.822;32
+Grub;50.103;11.929;31
+Großheirath;50.176;10.950;26
+Griesstätt;47.994;12.177;25
+Grainet;48.800;13.650;24
+Großenseebach;49.633;10.875;24
+Greifenberg;48.071;11.083;20
+Greußenheim;49.817;9.767;16
+Grafenwiesen;49.200;12.883;16
+Gremsdorf;49.695;10.832;15
+Großlangheim;49.756;10.241;15
+Gräfendorf;50.123;9.741;15
+Grattersdorf;48.804;13.154;14
+Großweil;47.676;11.301;14
+Greiling;47.767;11.617;14
+Grünenbach;47.629;10.008;14
+Großeibstadt;50.301;10.410;12
+Grafengehaig;50.203;11.594;10
+Großbardorf;50.267;10.367;10
+Großmehring;48.767;11.533;0
+Grafling;48.895;12.975;0
+#DE;Brandenburg
+Großräschen;51.588;14.011;115
+Groß Kreutz;52.403;12.782;85
+Grünheide;52.423;13.813;76
+Großbeeren;52.359;13.310;68
+Gransee;53.007;13.158;65
+Groß Pankow;53.120;12.051;47
+Groß Glienicke;52.463;13.103;42
+Groß Köris;52.166;13.659;22
+Gramzow;53.212;14.007;21
+Groß Lindow;52.233;14.533;18
+Gröden;51.400;13.567;16
+Großkmehlen;51.379;13.725;13
+Großthiemig;51.383;13.667;13
+Großwoltersdorf;53.070;13.096;10
+Gräben;52.233;12.433;8
+Grünewald;51.400;14.000;6
+Groß Oßnig;51.678;14.359;6
+Groß Döbbern;51.652;14.330;6
+Großderschau;52.791;12.368;5
+Grünow;53.316;13.948;0
+#DE;Hamburg
+Groß Flottbek;53.565;9.878;111
+Groß Borstel;53.614;9.983;96
+Kleiner Grasbrook;53.531;9.994;11
+#DE;Hesse
+Grünberg;50.594;8.959;142
+Groß-Zimmern;49.874;8.829;139
+Großauheim;50.103;8.948;131
+Großenlüder;50.593;9.542;88
+Greifenstein;50.617;8.300;75
+Großalmerode;51.259;9.784;74
+Großkrotzenburg;50.083;8.983;72
+Grebenstein;51.446;9.412;62
+Gräfenhausen;49.929;8.604;62
+Grävenwiesbach;50.390;8.457;52
+Grebenhain;50.489;9.339;52
+Groß-Bieberau;49.801;8.824;46
+Groß-Rohrheim;49.721;8.483;38
+Grebenau;50.742;9.473;27
+Mittel-Gründau;50.229;9.110;22
+Hain-Gründau;50.243;9.143;18
+Nieder-Gründau;50.211;9.108;17
+Großen Buseck;50.605;8.786;0
+#DE;Lower Saxony
+Großenkneten;52.944;8.253;137
+Grasberg;53.183;8.983;77
+Gronau;52.085;9.777;54
+Groß Twülpstedt;52.374;10.919;27
+Grasleben;52.306;11.015;27
+Bad Grund;51.810;10.237;24
+Grünendeich;53.570;9.612;21
+Groß Oesingen;52.648;10.464;20
+Großgoltern;52.333;9.501;13
+Greetsiel;53.500;7.094;12
+Groß Munzel;52.366;9.478;12
+Groß Ippener;52.959;8.619;11
+Grafhorst;52.445;10.945;10
+Grethem;52.727;9.573;7
+Groß Berßen;52.772;7.494;7
+Gross Meckelsen;53.287;9.448;5
+Großenwörden;53.680;9.259;5
+#DE;Mecklenburg-Vorpommern
+Grevesmühlen;53.861;11.191;110
+Grimmen;54.112;13.041;107
+Grabow;53.279;11.564;63
+Seeheilbad Graal-Müritz;54.251;12.251;42
+Groß Kiesow;54.013;13.479;16
+Groß Nemerow;53.473;13.225;14
+Groß Miltzow;53.536;13.594;13
+Groß Wokern;53.751;12.492;12
+Gramkow;53.921;11.317;11
+Groß Laasch;53.346;11.549;11
+Grabowhöfe;53.569;12.595;10
+Grambow;53.414;14.335;10
+Greven;53.484;11.976;8
+Groß Mohrdorf;54.388;12.948;8
+Groß Teetzleben;53.645;13.228;8
+Groß Plasten;53.546;12.851;8
+Groß Krankow;53.815;11.334;7
+Grambow;53.547;12.040;7
+Groß Roge;53.779;12.505;7
+Gransebieth;54.065;12.883;7
+Gresse;53.429;10.746;7
+Grammendorf;54.036;12.874;7
+Groß Wüstenfelde;53.874;12.552;7
+Groß Stieten;53.813;11.449;6
+Granzin;53.503;11.943;6
+Grebbin;53.515;11.863;6
+Groß Gievitz;53.580;12.782;6
+Groß Polzin;53.894;13.593;5
+#DE;North Rhine-Westphalia
+Grafenwald;51.570;6.912;54
+Gruiten;51.218;7.011;53
+Gremberghoven;50.905;7.055;29
+#DE;Rheinland-Pfalz
+Grünstadt;49.563;8.163;142
+Höhr-Grenzhausen;50.435;7.669;98
+Rödersheim-Gronau;49.430;8.261;29
+Großmaischeid;50.500;7.633;25
+Großniedesheim;49.575;8.312;14
+Großkarlbach;49.538;8.225;12
+Grolsheim;49.908;7.916;11
+Gries;49.417;7.400;10
+Großlittgen;50.028;6.799;10
+Greimerath;49.562;6.684;10
+Großholbach;50.450;7.883;10
+Greimersburg;50.183;7.133;7
+Graach;49.935;7.063;7
+Großfischlingen;49.269;8.176;7
+Großsteinhausen;49.183;7.450;6
+Großseifen;50.633;7.967;6
+Grünebach;50.783;7.900;6
+Grumbach;49.650;7.567;5
+Grimburg;49.617;6.883;5
+Grenderich;50.067;7.233;4
+Großbundenbach;49.300;7.417;4
+Gransdorf;50.017;6.683;3
+Greimerath;50.033;6.900;2
+Griebelschied;49.800;7.400;2
+Großkampenberg;50.150;6.200;2
+Großlangenfeld;50.217;6.250;2
+Gräfendhron;49.794;6.993;1
+#DE;Saarland
+Großrosseln;49.203;6.841;92
+#DE;Saxony
+Großzschocher;51.301;12.323;93
+Groitzsch;51.155;12.283;76
+Großröhrsdorf;51.145;14.019;73
+Großschönau;50.900;14.683;66
+Großschirma;50.966;13.286;62
+Großpösna;51.267;12.500;56
+Großdubrau;51.254;14.459;48
+Großrückerswalde;50.633;13.117;40
+Großbothen;51.188;12.751;36
+Großharthau;51.107;14.099;34
+Großweitzschen;51.158;13.045;34
+Großolbersdorf;50.700;13.083;32
+Großpostwitz;51.121;14.441;31
+Großhartmannsdorf;50.800;13.333;29
+Grünhain;50.580;12.807;26
+Großlehna;51.307;12.172;25
+Grünbach;50.450;12.362;19
+Großbardau;51.204;12.698;18
+Großhennersdorf;50.986;14.788;15
+Grünhainichen;50.767;13.154;14
+Großschweidnitz;51.069;14.643;14
+Groß Düben;51.567;14.567;13
+Großnaundorf;51.200;13.933;11
+#DE;Saxony-Anhalt
+Gräfenhainichen;51.729;12.457;112
+Gröningen;51.937;11.216;42
+Greppin;51.647;12.301;28
+Gröbzig;51.682;11.875;27
+Gröbers;51.431;12.116;25
+Großkugel;51.417;12.146;23
+Großörner;51.615;11.490;21
+Großkorbetha;51.260;12.030;21
+Groß Rosenburg;51.917;11.892;18
+Groß Börnecke;51.885;11.470;18
+Groß Ammensleben;52.233;11.522;14
+Granschütz;51.184;12.051;12
+Groß Santersleben;52.191;11.455;11
+Großkayna;51.291;11.933;11
+Groß Rodensleben;52.121;11.384;11
+Groß Quenstedt;51.933;11.117;11
+Großpaschleben;51.761;11.933;9
+Großgörschen;51.217;12.183;9
+Groß Garz;52.933;11.610;9
+Grieben;52.437;11.961;8
+Grana;51.054;12.105;8
+Grabow;52.249;11.962;7
+Gröben;51.124;12.042;7
+Großbadegast;51.731;12.027;7
+Gröbern;51.689;12.451;7
+Gröst;51.260;11.849;7
+Griebo;51.881;12.509;6
+Groß-Schierstedt;51.748;11.521;6
+Gröna;51.765;11.697;6
+Großzöberitz;51.619;12.179;5
+Gröbitz;51.135;11.924;5
+#DE;Schleswig-Holstein
+Großhansdorf;53.665;10.286;90
+Grömitz;54.151;10.960;78
+Groß Grönau;53.800;10.754;35
+Großenaspe;53.975;9.969;28
+Großenwiehe;54.700;9.250;28
+Grossenbrode;54.383;11.083;22
+Groß Kummerfeld;54.049;10.076;20
+Großsolt;54.700;9.517;19
+Großensee;53.613;10.340;17
+Gremersdorf;54.332;10.935;15
+Grönwohld;53.642;10.408;13
+Groß Rheide;54.442;9.435;11
+Grebin;54.197;10.496;11
+Grube;54.230;11.037;10
+Groß Wittensee;54.406;9.768;10
+Groß Vollstedt;54.234;9.869;10
+Grundhof;54.771;9.653;10
+Groß Sarau;53.772;10.737;9
+Grabau;53.802;10.276;8
+Groß Nordende;53.700;9.649;7
+Grande;53.582;10.386;7
+Groß Niendorf;53.846;10.243;6
+Groß Schenkenberg;53.794;10.567;6
+Großharrie;54.120;10.055;6
+Großenrade;54.021;9.222;6
+Groß Rönnau;53.972;10.312;5
+Gribbohm;54.028;9.347;5
+Groß Offenseth-Aspern;53.817;9.733;4
+Grambek;53.574;10.681;4
+Groß Buchwald;54.163;10.086;4
+Grevenkop;53.843;9.533;4
+Grevenkrug;54.214;10.012;3
+Grinau;53.775;10.549;3
+Grabau;53.514;10.520;3
+Grödersby;54.638;9.919;3
+Grauel;54.067;9.667;2
+Grove;53.528;10.495;2
+Groß Boden;53.751;10.450;2
+Großbarkau;54.225;10.168;2
+Groß Pampau;53.522;10.562;1
+Groven;54.300;8.988;1
+Groß Disnack;53.743;10.692;1
+Grothusenkoog;54.301;8.759;0
+Gröde;54.633;8.717;0
+#DE;State of Berlin
+Gropiusstadt;52.427;13.461;377
+Grunewald;52.483;13.266;116
+Grünau;52.416;13.580;72
+#DE;Thuringia
+Greußen;51.230;10.944;40
+Gräfenroda;50.748;10.811;36
+Großbreitenbach;50.583;11.010;30
+Großenehrich;51.248;10.835;25
+Großengottern;51.148;10.562;23
+Großrudestedt;51.093;11.100;21
+Gräfentonna;51.092;10.729;20
+Großbodungen;51.476;10.481;15
+Gräfenhain;50.817;10.700;15
+Großenstein;50.900;12.200;14
+Obermaßfeld-Grimmenthal;50.529;10.440;13
+Grabsleben;50.936;10.835;11
+Großbartloff;51.250;10.217;10
+Großmonra;51.213;11.296;9
+Großfahner;51.056;10.828;9
+Großschwabhausen;50.933;11.483;9
+Großobringen;51.033;11.333;9
+Großbrembach;51.117;11.317;8
+Großlöbichau;50.928;11.680;8
+Großneuhausen;51.161;11.286;8
+Großvargula;51.117;10.783;8
+Großkochberg;50.775;11.356;7
+Großheringen;51.103;11.669;7
+Großstöbnitz;50.922;12.388;5
+Großpürschütz;50.817;11.600;4
+Griefstedt;51.230;11.129;3
+Großeutersdorf;50.789;11.563;3
+Großmölsen;51.033;11.133;3
+Grobengereuth;50.669;11.669;2
+Grub;50.550;10.633;2
+Grimmelshausen;50.483;10.633;2
+Großbockedra;50.850;11.650;2
+#DK;Capital Region
+Græsted;56.066;12.285;36
+#DK;Central Jutland
+Grenaa;56.416;10.878;142
+#DK;South Denmark
+Grindsted;55.757;8.928;98
+Gråsten;54.919;9.595;43
+Gram;55.289;9.049;25
+Gredstedbro;55.397;8.745;11
+Grimstrup;55.527;8.659;6
+#DK;Zealand
+Greve;55.598;12.248;7
+#DO;San Cristóbal
+San Gregorio de Nigua;18.383;-70.052;115
+Sabana Grande de Palenque;18.263;-70.148;48
+#EC;El Oro
+Piñas Grande;-3.668;-79.696;0
+#EC;Esmeraldas
+San Gregorio;0.528;-79.970;0
+#EC;Tungurahua Province
+Pelileo Grande;-1.330;-78.528;0
+#ES;Andalusia
+Alhama de Granada;37.007;-3.990;61
+Grazalema;36.760;-5.368;22
+Beas de Granada;37.218;-3.481;11
+El Granado;37.520;-7.416;6
+#ES;Aragon
+Graus;42.189;0.337;34
+Grañén;41.941;-0.369;20
+El Grado;42.151;0.223;6
+Grisén;41.745;-1.163;5
+Santa Cruz de Grío;41.370;-1.430;2
+Griegos;40.427;-1.712;1
+Grisel;41.871;-1.728;1
+#ES;Asturias
+Grado;43.388;-6.074;98
+Grandas de Salime;43.216;-6.876;12
+#ES;Balearic Islands
+Es Migjorn Gran;39.947;4.051;0
+#ES;Canary Islands
+Valsequillo de Gran Canaria;27.986;-15.497;86
+#ES;Castille and León
+Gradefes;42.624;-5.227;12
+Grijota;42.053;-4.583;10
+Granja de Moreruela;41.810;-5.739;3
+Grajal de Campos;42.321;-5.019;3
+Granucillo;42.052;-5.928;2
+Grijalba;42.430;-4.119;1
+Grajera;41.373;-3.613;1
+Grisaleña;42.591;-3.264;0
+Navarredonda de Gredos;40.361;-5.133;0
+#ES;Castille-La Mancha
+Granátula de Calatrava;38.797;-3.743;10
+Graja de Iniesta;39.517;-1.667;4
+Graja de Campalbo;39.900;-1.267;1
+#ES;Catalonia
+Gràcia;41.402;2.156;1215
+la Vila de Gràcia;41.403;2.157;509
+el Camp d'en Grassot i Gràcia Nova;41.406;2.165;344
+La Granada;41.378;1.719;16
+la Granadella;41.350;0.667;8
+Granera;41.727;2.059;1
+Sant Gregori;41.983;2.733;0
+la Granja d'Escarp;41.417;0.367;0
+#ES;Extremadura
+Granja de Torrehermosa;38.317;-5.583;25
+Zarza de Granadilla;40.237;-6.048;17
+Guijo de Granadilla;40.194;-6.163;7
+#ES;Galicia
+O Grove;42.494;-8.865;107
+#ES;La Rioja
+Grañón;42.450;-3.028;4
+Grávalos;42.108;-1.999;2
+#ES;Madrid
+Peña Grande;40.475;-3.722;443
+Griñón;40.212;-3.855;75
+#ES;Valencia
+Granja de Rocamora;38.152;-0.892;21
+#FI;Uusimaa
+Grundbacka;60.289;24.727;27
+Grinddal;60.233;24.981;14
+#FR;Auvergne-Rhône-Alpes
+Guilherand-Granges;44.933;4.874;114
+Grigny-sur-Rhône;45.608;4.790;83
+Ville-la-Grand;46.203;6.250;70
+La Grand-Croix;45.504;4.559;50
+Grézieu-la-Varenne;45.747;4.690;44
+Grésy-sur-Aix;45.723;5.925;34
+Groisy;46.010;6.170;32
+Le Grand-Lemps;45.396;5.420;26
+Le Grand-Bornand;45.942;6.431;23
+Grignon;45.651;6.378;20
+Grièges;46.256;4.849;18
+Grane;44.733;4.922;17
+Grignan;44.420;4.908;14
+Gruffy;45.789;6.056;14
+Grenay;45.663;5.080;13
+Grésy-sur-Isère;45.599;6.254;11
+Grandris;46.038;4.475;11
+Virieu-le-Grand;45.848;5.651;10
+Groissiat;46.222;5.608;10
+La Gresle;46.077;4.285;8
+Le Grand-Serre;45.269;5.104;8
+Grézieu-le-Marché;45.656;4.421;8
+Grammond;45.566;4.442;8
+La Balme-les-Grottes;45.852;5.333;7
+Grilly;46.331;6.114;7
+Grospierres;44.401;4.289;7
+Les Granges-Gontardes;44.417;4.764;6
+Granges;46.239;5.498;5
+#FR;Bourgogne-Franche-Comté
+Gray;47.446;5.592;74
+Grand-Charmont;47.527;6.826;53
+Grandvillars;47.539;6.971;31
+Sennecey-le-Grand;46.641;4.867;30
+Arc-lès-Gray;47.457;5.585;30
+Varennes-le-Grand;46.719;4.869;21
+Saint-Laurent-en-Grandvaux;46.583;5.950;18
+Malay-le-Grand;48.176;3.342;16
+Grandfontaine;47.198;5.901;14
+Virey-le-Grand;46.833;4.867;14
+Gron;48.160;3.263;12
+Gray-la-Ville;47.439;5.573;11
+Sancey-le-Grand;47.295;6.583;11
+Neuvy-Grandchamp;46.589;3.935;8
+Chargey-lès-Gray;47.485;5.579;7
+Les Gras;46.995;6.545;7
+Granges-Narboz;46.882;6.319;7
+Grury;46.676;3.911;7
+Messey-sur-Grosne;46.644;4.743;6
+Naisey-les-Granges;47.217;6.250;6
+La Grande-Verrière;46.965;4.140;6
+Grosmagny;47.723;6.886;5
+#FR;Brittany
+Saint-Grégoire;48.151;-1.686;81
+Grand-Champ;47.759;-2.846;45
+Saint-Méen-le-Grand;48.190;-2.192;40
+Plestin-les-Grèves;48.658;-3.631;37
+Plélan-le-Grand;48.002;-2.099;32
+Grâces;48.556;-3.185;25
+Groix;47.639;-3.454;24
+Grand-Fougeray;47.724;-1.733;22
+Locmaria-Grand-Champ;47.757;-2.787;9
+Saint-Gravé;47.726;-2.281;7
+#FR;Centre-Val de Loire
+Graçay;47.144;1.847;16
+Le Grand-Pressigny;46.920;0.804;11
+Saint-Hilaire-la-Gravelle;47.921;1.199;7
+Griselles;48.083;2.830;7
+Vallières-les-Grandes;47.424;1.147;6
+Greneville-en-Beauce;48.182;2.111;6
+#FR;Corsica
+Grosseto-Prugna;41.871;8.964;26
+#FR;Grand Est
+Moyeuvre-Grande;49.253;6.045;91
+Hettange-Grande;49.407;6.152;69
+Mourmelon-le-Grand;49.133;4.364;58
+Grosbliederstroff;49.158;7.024;34
+Gries;48.754;7.814;28
+Villenauxe-la-Grande;48.583;3.550;27
+Granges-sur-Vologne;48.145;6.791;25
+Liffol-le-Grand;48.318;5.581;24
+Griesheim-près-Molsheim;48.503;7.530;18
+Maizières-la-Grande-Paroisse;48.510;3.786;15
+Gresswiller;48.535;7.433;14
+Grendelbruch;48.493;7.322;12
+Gros-Réderching;49.068;7.219;12
+Griesheim-sur-Souffel;48.636;7.669;11
+Fontaine-les-Grès;48.417;3.900;9
+Grussenheim;48.146;7.487;8
+Griesbach-au-Val;48.036;7.173;8
+Grandvillers;48.239;6.655;7
+La Grandville;49.780;4.795;7
+Gravelotte;49.110;6.030;7
+Grauves;48.974;3.964;6
+Cons-la-Grandville;49.485;5.704;6
+Thuilley-aux-Groseilles;48.574;5.973;6
+Colroy-la-Grande;48.317;7.110;6
+Grostenquin;48.980;6.739;6
+Grentzingen;47.564;7.300;6
+Grundviller;49.044;6.972;5
+Grandpré;49.341;4.871;5
+Grand;48.385;5.487;5
+#FR;Hauts-de-France
+Gravelines;50.987;2.128;131
+Cappelle-la-Grande;51.000;2.358;83
+Grenay;50.450;2.752;65
+Grand-Fort-Philippe;51.000;2.108;62
+Ferrière-la-Grande;50.255;3.993;58
+Crèvecœur-le-Grand;49.600;2.083;32
+Grandvilliers;49.665;1.941;30
+Fresnoy-le-Grand;49.948;3.418;30
+Grandfresnoy;49.372;2.652;15
+Bois-Grenier;50.650;2.874;15
+Groffliers;50.384;1.615;15
+Sacy-le-Grand;49.355;2.545;14
+Gruson;50.596;3.208;12
+Essigny-le-Grand;49.779;3.278;12
+Wargnies-le-Grand;50.308;3.660;11
+Achiet-le-Grand;50.131;2.781;10
+Grugies;49.812;3.268;9
+Dizy-le-Gros;49.629;4.023;8
+Seraucourt-le-Grand;49.783;3.217;7
+Gricourt;49.887;3.244;7
+Brancourt-le-Grand;49.976;3.382;6
+Graincourt-lès-Havrincourt;50.147;3.109;6
+#FR;New Aquitaine
+Sainte-Foy-la-Grande;44.841;0.217;32
+Grenade-sur-l'Adour;43.777;-0.430;25
+Jumilhac-le-Grand;45.495;1.064;13
+Le Grand-Bourg;46.160;1.645;13
+Grignols;44.388;-0.044;11
+Ayguemorte-les-Graves;44.711;-0.476;11
+Le Grand-Village-Plage;45.861;-1.237;10
+Granzay-Gript;46.217;-0.483;8
+Grézillac;44.818;-0.216;7
+Grézac;45.603;-0.842;6
+Groléjac;44.817;1.295;6
+Grignols;45.083;0.540;6
+Granges-sur-Lot;44.376;0.465;6
+Castelnaud-de-Gratecambe;44.497;0.668;5
+Grand-Brassac;45.294;0.478;5
+La Gripperie-Saint-Symphorien;45.800;-0.951;5
+#FR;Normandy
+Granville;48.838;-1.597;143
+Grand-Couronne;49.356;1.006;96
+Notre-Dame-de-Gravenchon;49.489;0.572;88
+Gravigny;49.053;1.170;40
+Saint-Georges-des-Groseillers;48.770;-0.568;34
+Gruchet-le-Valasse;49.555;0.487;28
+Saint-Vigor-le-Grand;49.282;-0.686;20
+Grandcamp-Maisy;49.383;-1.033;19
+Les Grandes-Ventes;49.785;1.229;19
+Bretteville-du-Grand-Caux;49.667;0.400;13
+Marcey-les-Grèves;48.697;-1.392;11
+Berneval-le-Grand;49.953;1.188;11
+Grainville-la-Teinturière;49.748;0.640;11
+Beuzeville-la-Grenier;49.592;0.427;11
+Grainville-sur-Odon;49.139;-0.530;10
+Grugny;49.623;1.106;10
+Le Gros-Theil;49.226;0.842;9
+Grentheville;49.148;-0.287;8
+Grèges;49.922;1.148;8
+Gréville-Hague;49.674;-1.801;7
+Torcy-le-Grand;49.799;1.175;7
+Le Plessis-Grohan;48.947;1.133;7
+Grand-Camp;49.550;0.583;7
+Grosville;49.509;-1.743;7
+Gruchet-Saint-Siméon;49.819;0.894;7
+Graignes-Mesnil-Angot;49.250;-1.200;7
+Gratot;49.069;-1.481;6
+Graye-sur-Mer;49.328;-0.474;6
+Truttemer-le-Grand;48.781;-0.818;6
+Fatouville-Grestain;49.405;0.327;6
+Grainville-Langannerie;49.011;-0.274;5
+Montmartin-en-Graignes;49.275;-1.148;5
+Grosley-sur-Risle;49.045;0.803;5
+Graimbouville;49.575;0.333;5
+Grainville;49.348;1.367;5
+Le Grand-Celland;48.681;-1.185;5
+#FR;Occitanie
+Graulhet;43.767;1.989;131
+La Grande-Motte;43.561;4.085;73
+Grenade;43.771;1.293;65
+Le Grau-du-Roi;43.539;4.136;64
+Grabels;43.648;3.801;61
+Gramat;44.779;1.725;39
+Gratentour;43.724;1.432;34
+Gruissan;43.108;3.087;33
+Grisolles;43.829;1.297;31
+Saint-Nicolas-de-la-Grave;44.064;1.023;21
+Gragnague;43.681;1.585;16
+Mas-Grenier;43.892;1.196;10
+Grépiac;43.405;1.448;9
+Grandrieu;44.784;3.633;8
+Graissessac;43.681;3.092;7
+#FR;Pays de la Loire
+Saint-Philbert-de-Grand-Lieu;47.036;-1.641;68
+Bécon-les-Granits;47.503;-0.802;25
+Le Plessis-Grammoire;47.499;-0.430;21
+Le Grand-Lucé;47.865;0.469;20
+Noyant-la-Gravoyère;47.703;-0.957;18
+Grez-Neuville;47.603;-0.682;14
+Grosbreuil;46.541;-1.615;13
+La Grigonnais;47.527;-1.667;13
+Saint-Vincent-sur-Graon;46.517;-1.390;11
+Grez-en-Bouère;47.874;-0.522;10
+Ruillé-le-Gravelais;48.056;-0.955;8
+Grues;46.399;-1.304;8
+La Gravelle;48.073;-1.016;6
+Grazay;48.291;-0.482;5
+Saint-Cyr-le-Gravelais;48.035;-1.027;5
+#FR;Provence-Alpes-Côte d'Azur
+Les Grands Carmes;43.300;5.373;76
+Grimaud;43.273;6.522;41
+Grans;43.609;5.063;40
+Gréasque;43.433;5.544;37
+Graveson;43.851;4.774;33
+Châteauneuf-Grasse;43.667;6.983;31
+Saint-Étienne-du-Grès;43.780;4.725;22
+Gréoux-les-Bains;43.758;5.884;20
+Grillon;44.395;4.930;18
+Grambois;43.762;5.589;12
+#FR;Île-de-France
+Noisy-le-Grand;48.850;2.563;624
+Groslay;48.986;2.347;79
+Gretz-Armainvilliers;48.741;2.731;78
+La Grande-Paroisse;48.387;2.902;25
+Grisy-Suisnes;48.685;2.668;22
+Vert-le-Grand;48.572;2.358;20
+Saint-Germain-de-la-Grange;48.834;1.899;18
+Grez-sur-Loing;48.318;2.688;13
+Thiverval-Grignon;48.850;1.917;11
+Les Granges-le-Roi;48.502;2.020;10
+Gressy;48.965;2.674;9
+Villiers-sous-Grez;48.319;2.648;8
+Grosrouvre;48.782;1.762;8
+Chalautre-la-Grande;48.542;3.460;7
+Grisy-les-Plâtres;49.132;2.050;6
+#GB;England
+Greenwich;51.478;-0.012;306
+Acocks Green;52.450;-1.817;266
+Norris Green;53.445;-2.921;196
+Bethnal Green;51.527;-0.061;176
+Kensal Green;51.531;-0.225;149
+Ingleby Greenhow;54.450;-1.107;146
+Croxley Green;51.633;-0.450;135
+Stroud Green;51.575;-0.111;118
+Great Harwood;53.785;-2.409;115
+Great Bookham;51.279;-0.374;114
+Greasby;53.373;-3.123;98
+Leverstock Green;51.748;-0.433;97
+Grappenhall;53.372;-2.547;94
+Greenhill;51.583;-0.339;93
+Haughton Green;53.441;-2.098;90
+Leavesden Green;51.695;-0.407;86
+Grove;51.610;-1.422;83
+Great Dunmow;51.872;0.363;77
+Grange Hill;51.612;0.086;76
+Pinkneys Green;51.533;-0.761;75
+Great Missenden;51.704;-0.708;72
+Langley Green;51.128;-0.198;70
+Groby;52.659;-1.224;68
+Furnace Green;51.107;-0.169;67
+Chiswell Green;51.728;-0.360;67
+Greenhithe;51.450;0.285;66
+Gossops Green;51.111;-0.217;60
+Great Gonerby;52.935;-0.667;59
+Frimley Green;51.306;-0.733;57
+Great Torrington;50.953;-4.144;57
+Great Wakering;51.552;0.804;54
+Barnt Green;52.359;-2.007;54
+Grange-over-Sands;54.185;-2.925;48
+Grimethorpe;53.577;-1.377;47
+Great Ayton;54.491;-1.136;45
+Wooburn Green;51.588;-0.679;44
+Borough Green;51.292;0.305;43
+Culverstone Green;51.341;0.347;40
+Holywell Green;53.674;-1.867;32
+Hemingford Grey;52.318;-0.100;32
+Welham Green;51.735;-0.221;30
+New Greens;51.772;-0.340;30
+Great Glen;52.575;-1.035;30
+Great Leighs;51.828;0.506;27
+Great Horkesley;51.938;0.876;25
+Great Houghton;53.554;-1.350;25
+Grayshott;51.111;-0.751;24
+Partridge Green;50.959;-0.308;23
+Seer Green;51.618;-0.606;22
+Great Corby;54.882;-2.825;22
+Grimston;52.773;0.548;21
+Great Barford;52.158;-0.352;20
+Grimston;52.790;-0.987;18
+Great Yeldham;52.013;0.565;18
+Great Haywood;52.808;-2.000;18
+Greenfield;52.003;-0.466;18
+Grassington;54.071;-1.998;18
+Great Eccleston;53.853;-2.870;17
+Grain;51.456;0.711;16
+Great Marton;53.812;-3.023;16
+Great Barton;52.273;0.767;16
+Great Bentley;51.853;1.064;15
+Griston;52.557;0.864;15
+Five Oak Green;51.183;0.355;15
+Great Chesterford;52.064;0.197;15
+Grundisburgh;52.112;1.246;14
+Wrea Green;53.777;-2.916;14
+Great Gransden;52.185;-0.146;13
+Trimdon Grange;54.714;-1.426;13
+Great Waldingfield;52.055;0.774;13
+Millhouse Green;53.525;-1.672;12
+Great Bardfield;51.948;0.436;12
+Great Bedwyn;51.380;-1.602;12
+Plumpton Green;50.934;-0.061;11
+Groombridge;51.115;0.183;11
+Eight Ash Green;51.896;0.823;11
+Great Amwell;51.790;-0.017;11
+Wivelsfield Green;50.963;-0.071;11
+Great Hanwood;52.683;-2.817;11
+Great Horwood;51.974;-0.881;10
+Great Paxton;52.261;-0.228;10
+George Green;51.522;-0.556;10
+Barns Green;51.033;-0.396;10
+Great Broughton;54.448;-1.157;9
+Greatham;54.642;-1.238;9
+Great Shefford;51.475;-1.450;9
+Great Chishill;52.030;0.072;9
+Great Massingham;52.775;0.664;9
+Great Staughton;52.268;-0.341;9
+Byers Green;54.700;-1.653;9
+Great Ellingham;52.537;0.974;9
+Great Waltham;51.794;0.457;8
+Wisborough Green;51.023;-0.506;8
+Great Longstone;53.242;-1.702;8
+Great Brickhill;51.966;-0.688;8
+Great Finborough;52.181;0.943;8
+Great Offley;51.928;-0.336;7
+Great Totham;51.786;0.711;7
+Great Stukeley;52.357;-0.211;7
+Greatworth;52.077;-1.196;7
+Great Oakley;51.903;1.188;7
+Gringley on the Hill;53.408;-0.893;7
+Great Kimble;51.747;-0.809;7
+Great Ryburgh;52.808;0.901;7
+Ashley Green;51.737;-0.587;7
+Green Hammerton;54.005;-1.301;7
+Greystoke;54.669;-2.873;7
+Great Wilbraham;52.193;0.267;7
+Greetham;52.721;-0.631;6
+Grendon Underwood;51.883;-1.017;6
+Great Tey;51.899;0.749;6
+Great Milton;51.720;-1.090;6
+Great Ouseburn;54.050;-1.317;6
+Upper Gravenhurst;52.011;-0.379;6
+Great Somerford;51.544;-2.052;6
+Rickling Green;51.947;0.195;6
+Great Sampford;51.992;0.391;6
+Great Barrow;53.211;-2.795;6
+Grainthorpe;53.453;0.080;6
+Great Dalby;52.723;-0.900;6
+Great Witley;52.293;-2.365;6
+Grendon;52.234;-0.714;5
+Grantchester;52.181;0.091;5
+Grampound;50.299;-4.901;5
+Weston on the Green;51.864;-1.229;5
+Graffham;50.950;-0.681;5
+Great Haseley;51.712;-1.074;5
+Great Rollright;51.976;-1.529;5
+Grindon;54.617;-1.383;0
+Grindale;54.125;-0.274;0
+Greenhead;54.967;-2.517;0
+Great Ness;52.764;-2.892;0
+Great Munden;51.900;-0.039;0
+Great Habton;54.178;-0.842;0
+Great Coates;53.571;-0.139;0
+Gravenhurst;52.008;-0.381;0
+Greenham;51.387;-1.311;0
+Angram Grange;54.186;-1.212;0
+Tidbury Green;52.381;-1.856;0
+Cheswick Green;52.380;-1.814;0
+#GB;Northern Ireland
+Greenisland;54.701;-5.875;51
+Greyabbey;54.535;-5.560;10
+#GB;Scotland
+Gretna;54.994;-3.066;31
+Grantown on Spey;57.331;-3.609;24
+Greenhill;55.992;-3.891;24
+Greenlaw;55.707;-2.462;6
+#GB;Wales
+Gresford;53.085;-2.971;50
+Greenfield;53.283;-3.217;24
+Gronant;53.337;-3.360;13
+Grovesend;51.685;-4.038;11
+Groeslon;53.079;-4.281;9
+Grosmont;51.917;-2.867;0
+#GD;Saint Andrew Parish
+Grenville;12.123;-61.625;25
+#GD;Saint John Parish
+Grand Roy;12.132;-61.745;24
+#GE;Abkhazia
+Gruzinskoye Ushchel’ye;43.291;40.277;5
+#GF;Guyane
+Grand-Santi;4.273;-54.381;97
+#GP;Guadeloupe
+Grand-Bourg;15.884;-61.315;59
+#GR;Attica
+Grammatikó;38.203;23.965;14
+#GR;Central Greece
+Graviá;38.672;22.431;18
+#GR;Central Macedonia
+Gríva;40.954;22.410;8
+#GR;Crete
+Gra Liyiá;35.015;25.691;15
+#GR;East Macedonia and Thrace
+Gravoúna;40.995;24.652;7
+#GR;Epirus
+Graikochóri;39.498;20.276;13
+Grammenítsa;39.184;20.979;13
+#GR;Thessaly
+Grizáno;39.632;22.053;12
+#GR;West Greece
+Grammatikoú;38.528;21.506;8
+#GR;West Macedonia
+Grevená;40.085;21.427;106
+#GT;Baja Verapaz
+Granados;14.916;-90.523;9
+#GT;Quiché
+Playa Grande;15.986;-90.773;0
+#HK;Eastern District
+Greenwood Terrace;22.267;114.235;61
+Grand Promenade;22.285;114.225;48
+#HK;Kowloon City
+Grand Waterfront;22.319;114.194;44
+#HK;Wong Tai Sin District
+Grand View Garden;22.341;114.208;66
+#HK;Yau Tsim Mong District
+Harbour Green;22.321;114.159;33
+#HN;Comayagua Department
+Rancho Grande;14.689;-87.495;15
+#HN;Cortés Department
+Nueva Granada;15.117;-88.100;9
+#HN;Francisco Morazán Department
+Cerro Grande;13.817;-87.250;11
+#HN;Lempira Department
+Gracias;14.591;-88.586;79
+#HN;Ocotepeque Department
+El Granzal;14.400;-88.867;9
+#HR;Bjelovar-Bilogora
+Grubišno Polje;45.702;17.173;26
+Veliki Grđevac;45.750;17.047;11
+#HR;Brod-Posavina
+Nova Gradiška;45.255;17.383;98
+Stara Gradiška;45.149;17.247;2
+#HR;County of Osijek-Baranja
+Grabovac;45.697;18.740;7
+#HR;Dubrovnik-Neretva
+Gruda;42.518;18.374;9
+#HR;Istria
+Gračišće;45.219;14.011;4
+Grožnjan;45.379;13.724;1
+#HR;Požega-Slavonia
+Gradac;45.310;17.810;8
+#HR;Primorje-Gorski Kotar
+Grižane;45.201;14.722;8
+#HR;Sisak-Moslavina
+Gornja Gračenica;45.513;16.696;9
+Donja Gračenica;45.506;16.674;8
+Greda;45.524;16.279;8
+#HR;Split-Dalmatia
+Stari Grad;43.184;16.598;19
+Grljevac;43.487;16.551;15
+Grabovci;43.493;17.201;15
+Greda;43.615;16.694;10
+Gradac;43.106;17.342;10
+Podstrana - Grbavac;43.482;16.559;8
+Grubine;43.430;17.163;8
+Grab;43.647;16.761;5
+Grohote;43.392;16.287;4
+#HR;Varaždin
+Greda Maruševečka;46.276;16.209;5
+#HR;Virovitica-Podravina
+Gradina;45.855;17.507;7
+Stari Gradac;45.924;17.291;5
+#HR;Vukovar-Srijem
+Babina Greda;45.117;18.537;28
+Gradište;45.148;18.707;22
+#HR;Zadar
+Gračac;44.299;15.848;21
+Stari Grad;44.430;15.062;19
+#HR;Zagreb County
+Ivanić-Grad;45.708;16.397;85
+Gradići;45.705;16.039;19
+Gračec;45.833;16.317;9
+Gornja Greda;45.812;16.322;6
+Graberje Ivanićko;45.710;16.474;5
+Gradna;45.823;15.733;5
+Gradec;45.911;16.483;4
+#HR;Šibenik-Knin
+Grebaštica;43.636;15.965;9
+#HT;Artibonite
+Gros Morne;19.671;-72.678;73
+Grande Saline;19.265;-72.769;18
+#HT;Nord
+Grande Rivière du Nord;19.577;-72.169;88
+#ID;Central Java
+Grawan;-6.767;111.291;0
+Krajan Grogolan;-6.485;111.023;0
+Growong Lor;-6.712;111.141;0
+Growong Kidul;-6.715;111.138;0
+#ID;East Java
+Grati Satu;-8.153;113.218;0
+Grugul;-8.101;113.792;0
+Grobokan;-8.205;114.379;0
+Grujugan;-7.778;114.006;0
+Grendenkrajan Satu;-8.334;113.473;0
+Grujugan;-7.128;113.538;0
+Grujugan;-7.029;113.616;0
+Grejeg Selatan;-5.754;112.667;0
+#IE;Connacht
+Grange;54.393;-8.525;6
+#IE;Leinster
+Greenhills;53.335;-6.303;69
+Graiguenamanagh;52.540;-6.955;15
+Granard;53.779;-7.494;8
+#IE;Munster
+Grenagh;52.015;-8.609;6
+#IE;Ulster
+Greencastle;55.200;-6.983;8
+#IN;Assam
+Borgolai Grant No.11;27.287;95.715;52
+Nakhula Grant;26.122;92.210;38
+#IN;Uttarakhand
+Manu Bans Grunt;29.990;77.935;20
+#IS;Capital Region
+Grundarhverfi;64.241;-21.837;5
+#IS;Southern Peninsula
+Grindavík;63.838;-22.439;29
+#IS;West
+Grundarfjörður;64.924;-23.263;9
+#IT;Abruzzo
+Isola del Gran Sasso d'Italia;42.503;13.657;22
+La Grancia;41.861;13.433;7
+Villa Grande;42.329;14.364;5
+#IT;Aosta Valley
+Gressan;45.721;7.293;29
+Gressoney-Saint-Jean;45.773;7.828;4
+Gressoney-La-Trinitè;45.830;7.823;2
+Grand Brissogne;45.726;7.393;1
+#IT;Apulia
+Grumo Appula;41.011;16.708;126
+Pezze di Greco;40.810;17.413;49
+Castrignano De' Greci;40.173;18.296;41
+#IT;Basilicate
+Grassano;40.635;16.278;54
+Grottole;40.603;16.378;22
+Grumento Nova;40.283;15.889;11
+#IT;Calabria
+Roggiano Gravina;39.618;16.162;57
+San Gregorio d'Ippona;38.645;16.104;23
+Grimaldi;39.141;16.235;15
+Grisolia;39.725;15.856;13
+Rota Greca;39.467;16.114;11
+Santa Maria le Grotte;39.477;16.142;5
+Roccaforte del Greco;38.048;15.892;5
+Grotteria;38.365;16.265;5
+#IT;Campania
+Gricignano di Aversa;40.980;14.231;106
+Grazzanise;41.090;14.099;54
+Grottaminarda;41.070;15.059;54
+San Gregorio Magno;40.660;15.399;34
+Grottola;41.317;14.041;10
+Grottolella;40.971;14.789;10
+Grotta dell'Olmo I;40.894;14.092;9
+San Gregorio Matese;41.386;14.372;9
+Greci;41.252;15.169;5
+#IT;Emilia-Romagna
+Granarolo dell'Emilia e Viadagola;44.553;11.443;56
+Osteria Grande;44.428;11.522;41
+Grizzana Morandi;44.258;11.153;37
+Gragnano Trebbiense;45.012;9.571;23
+Granarolo;44.359;11.935;12
+San Vitale Grande;44.548;11.291;10
+Gropparello;44.834;9.728;8
+La Grande;44.718;11.063;5
+Grizzana;44.258;11.156;3
+#IT;Friuli Venezia Giulia
+Grado;45.678;13.403;68
+Gradisca d'Isonzo;45.892;13.502;64
+Granvilla;46.568;12.689;11
+Treppo Grande;46.200;13.153;11
+Gradisca;46.001;12.963;7
+Grado-Pineta;45.681;13.430;7
+#IT;Lazio
+Grunuovo-Campomaggiore San Luca;41.272;13.807;39
+Grotte Santo Stefano;42.517;12.172;28
+Grotte di Castro;42.676;11.869;26
+Gradoli;42.645;11.856;13
+San Gregorio da Sassola;41.919;12.874;11
+Borgo Grappa;41.402;12.961;11
+Graffignano;42.575;12.201;9
+Limiti di Greccio;42.453;12.770;7
+Madonna delle Grazie Iacp;41.733;13.152;7
+Grotti;42.356;12.949;6
+#IT;Liguria
+Le Grazie;44.067;9.834;16
+#IT;Lombardy
+Greco;45.502;9.211;160
+Grumello del Monte;45.635;9.875;62
+Grassobbio;45.657;9.726;59
+Fontane-Zurane-Gresine;45.633;10.047;48
+Grosio;46.300;10.276;44
+Gropello Cairoli;45.177;8.994;44
+Gravedona-San Gregorio;46.146;9.301;37
+Grezzago;45.591;9.497;28
+Grandate;45.767;9.053;27
+Gravellona;45.328;8.764;24
+Graffignana;45.206;9.454;24
+Grignano;45.618;9.542;17
+Gratacasolo;45.829;10.129;17
+Grosotto;46.282;10.259;16
+Grumello Cremonese;45.194;9.864;14
+Gromlongo;45.729;9.541;14
+Grandola ed Uniti;46.025;9.213;14
+Grantola;45.949;8.774;13
+Grontardo;45.201;10.152;9
+Gromo;45.962;9.926;8
+Grole;45.375;10.528;7
+Grazie;45.154;10.694;6
+Griante;45.995;9.236;6
+Grone;45.727;9.909;6
+#IT;Piedmont
+Gravellona Toce;45.929;8.432;71
+Grignasco;45.680;8.344;40
+Drubiaglio-Grangia;45.096;7.419;20
+Grinzane Cavour;44.653;7.995;18
+Granozzo con Monticello;45.360;8.573;12
+San Michele e Grato;44.858;7.701;10
+Grosso;45.256;7.557;8
+Graglia;45.558;7.979;7
+Grangia;45.142;7.163;6
+Grana Monferrato;44.998;8.299;6
+Gravere;45.125;7.018;6
+Grazzano Badoglio;45.040;8.311;5
+Pozzol Groppo;44.878;9.030;4
+Rocca Grimalda;44.671;8.648;3
+Greggio;45.451;8.385;3
+Monterosso Grana;44.408;7.323;3
+Cerreto Grue;44.843;8.930;2
+Grondona;44.696;8.965;2
+Grognardo;44.630;8.493;1
+Gremiasco;44.796;9.107;1
+Odalengo Grande;45.109;8.167;0
+Groscavallo;45.368;7.258;0
+#IT;Sicily
+Grammichele;37.213;14.633;128
+Grotte;37.403;13.699;56
+San Gregorio di Catania;37.568;15.111;51
+Graniti;37.890;15.225;14
+Grisì;37.953;13.090;10
+Gratteri;37.966;13.973;8
+Secca Grande;37.435;13.241;7
+#IT;The Marches
+Grottammare;42.982;13.868;146
+Le Grazie di Ancona;43.601;13.515;64
+Grottazzolina;43.119;13.607;27
+Gradara;43.939;12.770;15
+Grottaccia;43.346;13.273;6
+Monte Grimano Terme;43.868;12.471;4
+#IT;Trentino-Alto Adige
+Grigno;46.016;11.636;8
+Grumes;46.221;11.293;3
+Grauno;46.230;11.298;1
+#IT;Tuscany
+Greve in Chianti;43.585;11.317;38
+Marina di Grosseto;42.719;10.981;21
+Gragnana;44.100;10.086;9
+Gracciano;43.132;11.829;6
+Gragnola;44.194;10.110;6
+#IT;Umbria
+Monte Grimano;43.467;12.467;12
+Grutti;42.849;12.477;6
+#IT;Veneto
+Grezzana;45.523;11.017;48
+Borso del Grappa;45.810;11.774;44
+Crespano del Grappa;45.828;11.834;43
+Grantorto;45.603;11.732;34
+Pove del Grappa;45.798;11.730;30
+Grisignano di Zocco;45.487;11.708;30
+Grignano Polesine;45.044;11.747;27
+Gruaro;45.835;12.841;27
+San Gregorio;45.343;11.299;23
+Grumolo delle Abbadesse;45.517;11.672;22
+Paderno del Grappa;45.829;11.858;20
+Seren del Grappa;45.996;11.856;16
+Granze;45.156;11.715;15
+Gruaro-Bagnara;45.842;12.851;15
+Pettorazza Grimani;45.136;11.988;12
+Grumolo Pedemonte;45.724;11.492;10
+Grezzano;45.317;10.859;7
+Poiana di Granfion;45.486;11.730;6
+Grossa;45.559;11.705;6
+Cismon del Grappa;45.920;11.728;6
+San Gregorio nelle Alpi;46.104;12.027;3
+Grancona;45.422;11.452;1
+#JM;Saint Thomas Parish
+Golden Grove;17.934;-76.273;31
+#JM;Westmoreland
+Grange Hill;18.311;-78.184;104
+#KN;Saint Thomas Lowland
+Cotton Ground;17.167;-62.617;4
+#KY;
+Further Ground;19.341;-81.199;120
+Water Ground;19.376;-81.400;39
+Battle Ground;19.377;-81.395;39
+Half Way Ground;19.721;-79.822;12
+Battle Ground;19.738;-79.761;10
+#KZ;Zhambyl
+Granitogorsk;42.744;73.468;20
+#LC;Gros-Islet
+Grande Rivière;14.033;-60.953;11
+#LT;Siauliai
+Grinkiškis;55.555;23.637;5
+#LT;Vilnius
+Grigiškės;54.683;25.083;116
+#LU;Grevenmacher
+Grevenmacher;49.678;6.440;51
+#LU;Luxembourg
+Grund;49.610;6.138;10
+#LU;Redange
+Grosbous;49.828;5.967;7
+#LU;Remich
+Greiveldange;49.584;6.359;10
+#LV;South Kurzeme Municipality
+Grobiņa;56.535;21.168;37
+#MD;Briceni
+Grimăncăuţi;48.393;27.089;29
+#MD;Chișinău Municipality
+Grătieşti;47.099;28.825;55
+#ME;Danilovgrad
+Grbe;42.500;19.196;5
+#MF;
+Grand-Case;18.105;-63.054;63
+Sandy Ground;18.059;-63.099;35
+#MK;Grad Skopje
+Grčec;41.988;21.330;13
+#MK;Gradsko
+Gradsko;41.579;21.943;37
+#MK;Novaci
+Gradešnica;41.084;21.763;7
+#MK;Prilep
+Markov Grad;41.357;21.532;32
+#MK;Resen
+Grnčari;41.017;21.053;12
+#MK;Vinica
+Gradec;41.851;22.511;12
+#MK;Vrapchishte
+Gradec;41.897;20.904;38
+#MK;Zhelino
+Grupčin;41.967;21.131;7
+#MQ;Martinique
+Le Gros-Morne;14.700;-61.000;110
+Grand'Rivière;14.874;-61.180;7
+#MU;Black River
+Gros Cailloux;-20.207;57.430;34
+Grande Rivière Noire;-20.361;57.373;24
+#MU;Flacq
+Grande Rivière Sud Est;-20.289;57.784;25
+#MU;Grand Port
+New Grove;-20.409;57.614;110
+Grand Sable;-20.314;57.764;22
+#MU;Rivière du Rempart
+Grand Baie;-20.018;57.580;122
+Grand Gaube;-20.006;57.661;77
+#MU;Savanne
+Chemin Grenier;-20.493;57.469;125
+Grand Bois;-20.419;57.544;78
+#MX;Aguascalientes
+San José de Gracia;22.147;-102.415;49
+Ciénega Grande;22.194;-102.019;33
+Mesa Grande;21.803;-102.721;11
+#MX;Baja California
+Islas Agrarias Grupo A;32.611;-115.331;20
+Alfonso Garzón [Granjas Familiares];32.547;-116.617;12
+La Esperanza [Granjas Familiares];32.463;-117.105;12
+Islas Agrarias Grupo B;32.600;-115.271;11
+#MX;Campeche
+Laguna Grande;18.820;-90.290;8
+#MX;Chiapas
+Jardínes del Grijalva;16.728;-93.035;29
+Julián Grajales;16.487;-92.969;24
+Paraíso del Grijalva;16.226;-92.643;19
+Roblada Grande;16.489;-93.195;17
+Nuevo Juan del Grijalva;17.427;-93.372;16
+Juan del Grijalva;16.728;-92.978;14
+Arroyo Granizo;17.037;-91.426;13
+Julián Grajales;16.429;-93.714;13
+Arroyo Grande;17.191;-92.872;12
+Morelia (Victórico Rodolfo Grajales);16.723;-91.968;12
+El Palmar Grande;15.501;-92.254;11
+Chapallal Grande;17.296;-92.945;11
+La Grandeza;15.511;-92.226;10
+Guadalupe Grijalva;15.700;-92.164;10
+Bajadas Grandes;17.701;-92.262;10
+Aurora Grande;17.134;-92.355;10
+San Gregorio de las Casas;16.688;-92.389;9
+Grandeza del Río Blanco;16.384;-92.501;9
+Río Grande;17.264;-92.417;9
+Jobchenón (La Granadilla);16.707;-92.837;8
+Río Grande;16.279;-92.124;8
+Nuevo Llano Grande;15.822;-91.921;8
+Victórico R. Grajales (Iglesia Vieja);16.899;-92.886;8
+Grecia;15.804;-92.408;8
+Cantón Playa Grande;15.115;-92.518;7
+Nueva Granada;14.983;-92.283;7
+Llano Grande;15.263;-92.315;7
+Monte Grande;16.938;-92.862;7
+Llano Grande;17.103;-93.125;7
+Bautista Grande;16.797;-92.728;7
+Granados Talcanaque;15.280;-92.210;7
+Toquián Grande;15.530;-92.354;7
+Río Grande el Grijalva;15.850;-92.011;6
+Ojo de Agua Grande;15.489;-92.162;6
+Julián Grajales (San Antonio);17.124;-93.262;6
+Juan de Grijalva;17.059;-93.517;6
+Llano Grande;17.033;-92.981;6
+Cañada Grande;16.818;-92.522;5
+Nuevo San Gregorio;15.845;-91.984;5
+Tientiul Grande 2da. Sección (Agua Potable);17.384;-92.253;5
+Santo Domingo de las Granadas;16.307;-92.117;5
+#MX;Chihuahua
+Casas Grandes;30.378;-107.952;53
+Granjas el Venado;28.754;-106.881;6
+#MX;Coahuila
+Granada;25.641;-103.268;13
+Gregorio García (El Taconazo);25.299;-103.252;5
+#MX;Durango
+Llano Grande;23.864;-105.206;19
+Villa Gregorio García;25.753;-103.352;14
+San José de Gracia;24.475;-104.741;13
+Graceros;23.739;-104.041;10
+Nuevo Graseros;25.258;-103.743;9
+Llano Grande;22.864;-104.525;7
+Ciénega Grande;24.760;-104.533;7
+Llano Grande de Milpillas Chico;23.410;-105.043;6
+#MX;Guanajuato
+El Carrizal Grande;20.706;-101.306;31
+Monte Grande;20.998;-101.863;20
+San Diego el Grande;20.888;-101.410;14
+San Gregorio;20.545;-101.629;10
+San Juan Grande;20.376;-101.527;10
+Xoconoxtle el Grande;20.939;-100.981;10
+San José de Gracia;20.898;-101.447;10
+San Francisco Puerta Grande;20.876;-101.484;8
+Galera de la Grulla;20.635;-101.633;8
+Purísima de Cerro Grande;21.266;-100.533;7
+Callejones y Granados;20.477;-101.231;7
+La Cal Grande;20.343;-101.944;7
+La Granja;21.441;-100.712;6
+La Granjena;20.394;-101.660;6
+La Grulla de Abajo;21.104;-100.725;6
+#MX;Guerrero
+Cruz Grande;16.723;-99.124;118
+Cochoapa el Grande;17.192;-98.455;26
+San Jerónimo el Grande;18.212;-100.502;15
+Llano Grande;16.939;-99.433;13
+San Miguel el Grande;17.245;-98.236;11
+San Gregorio;18.629;-99.593;11
+Lodo Grande;17.610;-99.212;10
+Sabana Grande;18.157;-99.549;10
+La Y Griega;17.165;-100.434;9
+Arroyo Grande;18.336;-100.884;8
+Arroyo Grande;18.679;-100.690;8
+Llano Grande de los Hilarios;16.760;-98.439;8
+Llano Grande;17.394;-99.100;7
+Llano Grande;16.737;-99.174;7
+Llano Grande de Juárez;16.898;-98.476;7
+Llano Grande;17.162;-98.883;5
+#MX;Hidalgo
+Atotonilco el Grande;20.287;-98.669;73
+San Antonio el Grande;20.457;-98.035;23
+San Gregorio;20.497;-98.018;14
+San Pablo el Grande;20.360;-98.160;11
+Cañada Grande;20.309;-99.001;9
+Árbol Grande;20.213;-99.175;8
+Zacate Grande;21.116;-99.004;6
+Sabina Grande;20.375;-99.625;6
+#MX;Jalisco
+San Sebastián el Grande;20.533;-103.429;281
+Puente Grande;20.568;-103.156;57
+San José de Gracia;20.675;-102.570;52
+Santa Cruz el Grande;20.375;-102.864;28
+Granadillas (La Colonia);21.380;-101.901;13
+San José de Gracia;20.097;-103.440;10
+Llano Grande;20.036;-104.874;9
+Coina Grande;20.524;-102.742;6
+Ninguno [Granja];21.891;-101.747;6
+Mezquite Grande;20.362;-102.206;5
+#MX;Michoacán
+San José de Gracia;19.990;-103.021;95
+San Gregorio;20.195;-102.550;21
+Río Grande;20.344;-102.006;20
+San Gregorio;19.403;-101.538;12
+El Cuitzillo Grande;19.780;-101.117;11
+Rincón Grande;20.218;-102.173;8
+Pinal Grande;19.101;-101.575;8
+Las Grutas;19.649;-100.495;8
+San José de Gracia (San José Ocumicho);19.822;-102.227;7
+Unión de Tabiqueros del Río Grande de Morelia;19.679;-101.246;7
+Llano Grande;19.848;-100.342;6
+Chehuayo Grande;19.897;-101.068;6
+San José Grande;19.223;-101.561;5
+#MX;Morelos
+Corral Grande;18.929;-98.970;9
+Palo Grande;18.594;-99.147;5
+#MX;México
+San Gregorio Cuautzingo;19.257;-98.858;131
+Granjas Ampliación Santa Rosa;19.593;-98.967;58
+San José Buenavista el Grande;19.411;-99.580;23
+Llano Grande;18.828;-99.767;13
+Colonia las Granjas;19.180;-99.451;9
+Barranca Grande;19.385;-99.476;9
+Almoloya de las Granadas;18.970;-100.132;9
+San Sebastián el Grande;19.296;-100.056;9
+Colonia Llano Grande (El Salitre);19.245;-99.564;8
+San Diego Cuentla (Llano Grande);18.966;-100.068;8
+Agua Grande;19.532;-100.022;8
+La Cañada (Cañada Grande);19.283;-99.781;8
+Colonia Llano Grande (Nuevo Ejido);19.601;-99.361;7
+Piedra Grande;19.351;-99.388;7
+Palmar Grande;18.582;-100.409;7
+Llano Grande;18.833;-100.102;6
+La Trampa Grande;19.568;-100.171;6
+Cerrillo Grande;19.522;-100.045;6
+San Gregorio Macapexco Barrio Segundo;19.775;-99.640;6
+Rincón Grande;18.447;-100.348;5
+#MX;Nayarit
+Palma Grande;21.993;-105.389;24
+San José de Gracia;22.481;-105.378;10
+Gavilán Grande;21.799;-105.293;9
+#MX;Oaxaca
+Río Grande;16.011;-97.436;129
+Santiago Llano Grande;16.488;-98.290;19
+Mazín Grande;18.116;-96.310;16
+Cerro Armadillo Grande;17.866;-96.309;13
+San Miguel el Grande;17.046;-97.621;10
+Rancho Grande;18.354;-96.349;10
+Piedra Grande;16.565;-97.536;10
+San José Estancia Grande;16.365;-98.251;10
+Llano Grande;16.303;-98.443;10
+San Sebastián de las Grutas;16.632;-96.957;9
+Arroyo Grande;18.099;-96.498;8
+Ampliación Barrio Grande y la Asunción;16.234;-97.295;7
+Laguna Arroyo Grande;18.086;-96.422;6
+San Pedro Acatlán Grande;17.050;-95.520;6
+San Gregorio Ozolotepec;16.131;-96.330;6
+La Gran Lucha;17.777;-96.313;6
+Cerro Grande;16.273;-94.534;5
+#MX;Puebla
+Grajales;19.228;-97.803;101
+San Lucas el Grande;19.306;-98.478;85
+San Gregorio Atzompa;19.023;-98.348;44
+San Gregorio Aztotoacan;19.264;-98.492;25
+Venta Grande;20.119;-98.099;15
+Juan de la Granja;19.221;-97.809;14
+San José de Gracia;18.643;-97.847;12
+Unidad Grajales INFONAVIT;19.241;-97.811;11
+Tlamaya Grande;20.147;-97.803;10
+San José Llano Grande;19.052;-97.354;8
+San Juan Llano Grande;18.066;-98.087;8
+Limontitán Grande;19.990;-97.279;5
+#MX;Querétaro
+La Griega;20.666;-100.240;42
+El Jagüey Grande;20.729;-99.913;8
+El Granjeno;20.422;-100.323;6
+#MX;San Luis Potosí
+Dulce Grande;23.002;-102.174;60
+Granjenal;22.393;-100.069;15
+Cañada Grande;21.973;-100.371;6
+#MX;Sinaloa
+Las Grullas Margen Izquierda;25.854;-109.329;26
+Llano Grande;25.752;-108.085;15
+Agua Caliente Grande (De Gastélum);26.538;-108.348;15
+Las Grullas Margen Derecha;25.878;-109.338;14
+Ejido Gregorio Vázquez Moreno (San Joachín);22.966;-106.136;9
+#MX;Sonora
+Plutarco Elías Calles (La Y Griega);30.802;-112.718;37
+Granados;29.862;-109.311;11
+Suaqui Grande;28.394;-109.888;11
+Zona de Granjas (Granjas Mica);27.523;-109.863;5
+#MX;Tabasco
+Gregorio Méndez;18.047;-93.083;24
+Monte Grande;17.936;-92.264;18
+Gregorio Méndez;18.196;-93.102;11
+Ramón Grande;17.816;-92.258;9
+Gregorio Méndez Magaña;18.416;-92.886;9
+El Bayo 1ra. Sección (Granada);17.836;-92.496;7
+Carlos Greene 1ra. Sección Tres (Colonia el Limón);18.220;-93.456;6
+#MX;Tamaulipas
+Graciano Sánchez;22.654;-98.555;44
+#MX;Veracruz
+Río Medio [Granja];19.210;-96.209;29
+Campo Grande;18.823;-97.012;29
+Loma Grande;18.922;-97.231;20
+Llano Grande;19.370;-96.884;14
+Cerro Grande;20.239;-97.682;12
+Palmar Grande;18.515;-96.779;11
+Rincón Grande;18.946;-97.098;10
+San Gregorio;20.819;-98.391;10
+El Grande;19.435;-96.918;10
+San José Loma Grande;18.995;-96.937;9
+Bajo Grande;18.738;-96.623;9
+La Grandeza;20.518;-97.384;9
+Monte Grande;19.398;-97.071;8
+El Sauce (Cerro Grande);18.712;-96.067;8
+Piedra Grande;20.780;-98.043;7
+La Granja;18.355;-96.259;7
+General A. Tejeda y su A. Graciano Sánchez;20.958;-97.706;7
+Macuilácatl Grande;18.957;-97.127;6
+Monte Grande;18.049;-94.894;6
+Piedras Grandes;19.701;-96.916;6
+Graciano Sánchez;17.503;-93.903;6
+Sombrerete Grande;20.891;-97.810;5
+La Granadilla;20.834;-97.570;5
+#MX;Yucatán
+San Francisco Grande;20.701;-88.473;16
+#MX;Zacatecas
+Lázaro Cárdenas (Rancho Grande);23.451;-102.963;39
+Granadas;22.102;-101.864;12
+Laguna Grande;22.442;-103.504;10
+Los Griegos;22.449;-102.219;7
+San Pablo de Rancho Grande;23.552;-102.914;6
+#NA;Karas Region
+Grünau;-27.734;18.380;5
+#NA;Khomas Region
+Groot Aub;-22.939;17.195;35
+#NI;Matagalpa Department
+Rancho Grande;13.237;-85.558;0
+#NI;Río San Juan Department
+Grey Town;10.947;-83.735;6
+#NI;South Caribbean Coast
+La Cruz de Río Grande;13.113;-84.186;17
+#NL;Drenthe
+Grolloo;52.935;6.672;6
+#NL;Friesland
+De Greiden;52.950;5.914;75
+Grou;53.095;5.837;57
+#NL;Gelderland
+Groenlo;52.042;6.611;100
+Groessen;51.932;6.026;20
+#NL;Groningen
+Grootegast;53.212;6.274;34
+Grijpskerk;53.263;6.308;25
+#NL;Limburg
+Grubbenvorst;51.420;6.146;49
+Gronsveld;50.811;5.731;24
+Grevenbicht;51.038;5.775;24
+Gracht;50.852;6.028;21
+Grashoek;51.361;5.943;14
+Groenstraat;50.910;6.049;10
+#NL;North Brabant
+Grave;51.759;5.739;130
+Groenewoud;51.539;5.090;77
+Grasrijk;51.439;5.415;54
+'s Gravenmoer;51.656;4.941;23
+Groeseind;51.576;5.086;8
+#NL;North Holland
+Grootebroek;52.697;5.217;99
+Grachtengordel West;52.376;4.888;65
+Groet;52.722;4.668;15
+`s-Graveland;52.238;5.122;14
+Graft;52.561;4.831;9
+West-Graftdijk;52.554;4.796;8
+Grootschermer;52.583;4.850;7
+#NL;Overijssel
+Grafhorst;52.583;5.933;10
+#NL;South Holland
+Groot IJsselmonde;51.883;4.549;281
+'s-Gravenland;51.923;4.553;100
+s-Gravendeel;51.780;4.617;90
+Groenswaard;52.052;4.645;52
+Groot-Ammers;51.923;4.824;33
+#NL;Utrecht
+Grauwaart;52.097;5.058;17
+Groenekan;52.123;5.153;16
+Graaf;51.981;4.979;6
+#NL;Zeeland
+Griffioen;51.505;3.596;30
+Grijpskerke;51.534;3.561;10
+Groede;51.378;3.507;7
+#NO;Akershus
+Greverud;59.773;10.804;45
+Grua;60.257;10.662;16
+#NO;Møre og Romsdal
+Grøa;62.644;8.725;5
+#NO;Nordland
+Gravdal;68.118;13.553;17
+#NO;Troms
+Gratangen;68.650;17.683;0
+#NO;Trøndelag
+Grong;64.465;12.316;11
+#NO;Vestland
+Granvin;60.524;6.719;5
+#NZ;Auckland
+Grey Lynn;-36.865;174.737;119
+Greenhithe;-36.771;174.687;88
+Green Bay;-36.931;174.675;50
+Grafton;-36.860;174.766;31
+#NZ;Bay of Plenty
+Greerton;-37.725;176.133;46
+#NZ;Manawatu-Wanganui
+Kelvin Grove;-40.329;175.645;82
+#NZ;Otago
+Green Island;-45.888;170.430;24
+#NZ;Southland
+Grasmere;-46.378;168.330;32
+#NZ;Wellington Region
+Greytown;-41.078;175.460;29
+Grenada North;-41.190;174.841;24
+Grenada Village;-41.208;174.820;19
+#NZ;West Coast
+Greymouth;-42.467;171.200;94
+#PA;Bocas del Toro Province
+Chiriquí Grande;8.949;-82.117;15
+#PA;Chiriquí Province
+Palo Grande;8.352;-82.606;0
+#PA;Coclé
+Churuquita Grande;8.599;-80.271;15
+Río Grande;8.432;-80.487;11
+Llano Grande;8.635;-80.440;4
+Llano Grande;8.455;-80.230;0
+#PA;Herrera Province
+Sabana Grande;7.881;-80.638;6
+Llano Grande;7.974;-80.709;2
+#PA;Los Santos Province
+Sabana Grande;7.839;-80.366;5
+#PA;Ngöbe-Buglé Comarca
+Río Grande;8.617;-81.303;0
+#PA;Panamá
+Llano Grande;8.628;-79.931;6
+#PA;Panamá Oeste Province
+Potrero Grande;8.883;-79.830;40
+#PA;Veraguas Province
+Llano Grande;8.076;-81.135;3
+Río Grande;7.719;-81.334;1
+#PE;Amazonas
+Granada;-6.099;-77.627;1
+Lonya Grande;-6.095;-78.421;0
+#PE;Ancash
+Pampas Grande;-9.655;-77.827;0
+#PE;Arequipa
+San Gregorio;-16.573;-72.716;0
+#PE;Cajamarca Department
+La Grama;-7.464;-78.129;5
+San Gregorio;-7.057;-79.095;2
+San Luis Grande;-7.157;-78.868;0
+#PE;Huancavelica
+Huayllay Grande;-12.942;-74.702;0
+#PE;Huánuco Department
+Castillo Grande;-9.278;-76.009;124
+Jacas Grande;-9.540;-76.736;5
+#PE;Ica
+Río Grande;-14.516;-75.199;47
+#PE;La Libertad
+Chafán Grande;-7.316;-79.380;5
+Casa Grande;-7.744;-79.186;0
+#PE;Tacna
+Sama Grande;-17.791;-70.500;8
+#PH;Cagayan Valley
+Bitag Grande;17.902;121.850;40
+#PH;Calabarzon
+San Gregorio;14.030;121.264;31
+#PH;Ilocos
+Gregorio del Pilar;17.130;120.612;0
+#PH;Western Visayas
+La Granja;10.408;122.990;53
+Carmen Grande;10.379;122.916;49
+Granada;11.633;123.350;23
+#PL;Greater Poland
+Grodzisk Wielkopolski;52.228;16.365;138
+Granowo;52.222;16.529;20
+Grabów nad Prosną;51.506;18.119;20
+Grzegorzew;52.202;18.734;16
+Grodziec;52.039;18.060;14
+Grabowo Królewskie;52.241;17.621;6
+#PL;Kujawsko-Pomorskie
+Gruta;53.453;18.957;16
+Gródek;53.503;18.356;12
+#PL;Lesser Poland
+Grybów;49.624;20.948;60
+Gromnik;49.838;20.961;33
+Grojec;49.981;19.238;29
+Grzechynia;49.714;19.646;25
+Grojec;50.090;19.557;13
+Gruszów Wielki;50.192;21.031;12
+Grobla;50.126;20.426;10
+Gródek Nad Dunajcem;49.747;20.732;9
+Graboszyce;49.945;19.449;7
+Gręboszów;50.245;20.777;4
+#PL;Lower Silesia
+Rejon placu Grunwaldzkiego;51.117;17.061;270
+Plac Grunwaldzki;51.112;17.060;132
+Grabiszyn-Grabiszynek;51.094;16.982;132
+Grabiszynek;51.087;16.986;111
+Gryfów Śląski;51.031;15.420;69
+Grabiszyn;51.094;16.978;22
+Gromadka;51.361;15.765;22
+Grębocice;51.599;16.167;15
+#PL;Lublin
+Grabowiec;50.821;23.551;9
+#PL;Lubusz
+Gralewo;52.750;15.385;8
+#PL;Mazovia
+Grójec;51.863;20.868;149
+Grudusk;53.058;20.625;15
+Granica;52.134;20.803;11
+Nowe Grocholice;52.159;20.911;11
+Stare Grabie;52.370;21.319;5
+Grębków;52.269;21.910;3
+#PL;Opole Voivodeship
+Grodków;50.698;17.384;87
+#PL;Podlasie
+Grudki;53.095;23.668;58
+Grabowo;53.466;22.154;8
+Grodzisk;52.584;22.738;6
+#PL;Pomerania
+Smętowo Graniczne;53.746;18.686;30
+Grabowo Kościerskie;54.168;18.147;12
+#PL;Silesia
+Grunwaldzkie;49.816;19.056;39
+Grodziec;49.803;18.869;12
+Gródków;50.363;19.106;9
+#PL;Subcarpathia
+Grębów;50.565;21.874;30
+Grabownica Starzeńska;49.659;22.078;30
+Grodzisko Górne;50.187;22.438;22
+Grzęska;50.083;22.454;19
+Grodzisko Dolne;50.162;22.463;17
+Wólka Grodziska;50.189;22.402;8
+#PL;Warmia-Masuria
+Gronowo Elbląskie;54.086;19.306;16
+Gronowo Górne;54.139;19.460;13
+Grodziczno;53.413;19.761;9
+Grunwald;53.484;20.094;8
+Grabowo;54.226;22.241;6
+Grabowo;53.562;19.819;6
+#PL;West Pomerania
+Drzetowo-Grabowo;53.449;14.579;227
+Grzmiąca;53.837;16.435;13
+Grzybowo;54.159;15.486;13
+#PL;Łódź Voivodeship
+Grabów;52.127;19.003;13
+Grabica;51.480;19.531;4
+#PL;Świętokrzyskie
+Grzybowa Góra;51.133;20.962;11
+Grójec;50.898;21.474;6
+#PR;Cabo Rojo
+Monte Grande;18.087;-67.107;18
+#PR;Río Grande
+Río Grande;18.380;-65.831;135
+#PR;Sabana Grande
+Sabana Grande;18.078;-66.960;90
+#PT;Azores
+Ribeira Grande;38.517;-28.700;52
+Ribeira Grande;37.822;-25.521;40
+Santa Cruz da Graciosa;39.086;-28.006;18
+#PT;Beja
+Senhora da Graça dos Padrões;37.565;-7.971;0
+#PT;Castelo Branco
+Barroca Grande;40.154;-7.749;6
+#PT;Faro
+Mexilhoeira Grande;37.159;-8.615;40
+#PT;Leiria
+Pedrógão Grande;39.918;-8.146;39
+#PT;Lisbon
+Graça;38.718;-9.129;140
+#PT;Porto
+Grijó;41.028;-8.580;109
+Granja;41.150;-8.567;10
+#PT;Santarém
+Pinheiro Grande;39.392;-8.434;11
+#PT;Setúbal
+Grândola;38.177;-8.567;107
+#RO;Alba County
+Bucerdea-Grânoasă;46.200;23.833;0
+#RO;Arad County
+Grăniceri;46.517;21.300;25
+Groșeni;46.498;22.118;10
+#RO;Arges
+Groșani;45.228;25.034;8
+Gruiu;44.735;25.070;7
+#RO;Bacău County
+Grigoreni;46.597;26.682;7
+#RO;Bihor County
+Groși;47.045;22.480;10
+#RO;Brașov County
+Grânari;46.040;24.974;5
+#RO;Brăila County
+Gropeni;45.075;27.880;33
+Grădiştea;45.267;27.383;26
+Surdila-Greci;45.067;27.267;16
+#RO;Buzău County
+Grunji;45.500;26.650;30
+Grebănu;45.383;26.967;22
+Greceanca;45.079;26.545;12
+Grăjdana;45.209;26.631;10
+#RO;Caraș-Severin County
+Grădinari;45.119;21.599;21
+Greoni;45.089;21.617;11
+#RO;Constanța County
+Grădina;44.555;28.432;9
+#RO;Călărași County
+Grădiştea;44.233;27.217;52
+Gruiu;44.233;26.418;9
+#RO;Dolj
+Greceşti;44.450;23.283;20
+#RO;Dâmbovița County
+Grozăvești;44.569;25.454;19
+Greci;44.661;25.343;12
+Puntea de Greci;44.648;25.309;9
+#RO;Galați County
+Griviţa;45.717;27.650;37
+#RO;Giurgiu County
+Grădinari;44.392;25.816;37
+Greaca;44.109;26.339;28
+Grădiștea;44.211;26.165;17
+#RO;Gorj County
+Groșerea;44.720;23.481;8
+#RO;Ialomița County
+Griviţa;44.733;27.283;70
+Grindu;44.767;26.917;24
+Grindași;44.727;26.840;6
+#RO;Iași County
+Gropniţa;47.350;27.250;34
+Grajduri;46.973;27.540;33
+Grozeşti;46.991;28.051;19
+#RO;Ilfov
+Gruiu;44.733;26.233;72
+Grădiştea;44.667;26.283;29
+#RO;Maramureş
+Groşi;47.617;23.617;25
+Groșii Țibleșului;47.490;24.064;23
+#RO;Mehedinți County
+Gruia;44.267;22.705;31
+Grozeşti;44.650;23.317;22
+Greci;44.550;23.117;15
+#RO;Mureș County
+Grebenişu de Câmpie;46.600;24.300;16
+Grindeni;46.501;23.998;6
+#RO;Neamț County
+Grumăzeşti;47.133;26.367;54
+Grinţieş;47.050;25.867;26
+#RO;Olt
+Grojdibodu;43.750;24.267;33
+Grădinari;44.567;24.267;25
+Greci;44.330;24.559;12
+Gropșani;44.441;23.970;11
+Greci;44.281;24.352;10
+Grozăvești;44.131;24.237;7
+Grădinile;43.947;24.392;6
+#RO;Prahova
+Groșani;45.248;25.948;22
+Gradiștea;44.888;26.515;11
+Cocorăștii Grind;44.847;25.877;8
+#RO;Suceava
+Grăniceşti;47.817;26.067;49
+Grămeşti;47.917;26.150;31
+#RO;Teleorman County
+Gratia;44.433;25.450;30
+#RO;Timiș County
+Grabăț;45.879;20.742;19
+#RO;Tulcea County
+Greci;45.183;28.233;54
+Grindu;45.400;28.217;16
+#RO;Vaslui County
+Griviţa;46.150;27.650;54
+Valea Grecului;46.720;28.101;15
+Moara Grecilor;46.671;27.746;12
+Grăjdeni;46.190;27.778;7
+Grumezoaia;46.557;28.038;7
+#RO;Vâlcea County
+Grădiştea;44.878;23.827;31
+Greblești;45.475;24.312;11
+Greci;45.094;23.848;6
+#RS;Central Serbia
+Filmski Grad;44.757;20.438;60
+Grabovac;44.600;20.085;31
+Grnčara;44.535;19.300;6
+Veliko Gradište;44.763;21.516;0
+Grocka;44.672;20.716;0
+Stari Grad;44.818;20.462;0
+#RS;Vojvodina
+Bačko Gradište;45.533;20.031;58
+Velika Greda;45.244;21.035;16
+Grabovci;44.765;19.845;15
+#RU;Altai Krai
+Grishkovka;53.149;78.751;16
+#RU;Belgorod Oblast
+Grayvoron;50.479;35.681;62
+#RU;Chechnya
+Grebenskaya;43.531;46.372;51
+#RU;Krasnodar Krai
+Grivenskaya;45.647;38.176;52
+#RU;Kuzbass
+Gramoteino;54.537;86.384;140
+#RU;Leningradskaya Oblast'
+Borisova Griva;60.089;30.977;10
+#RU;Moscow Oblast
+Bol’shoye Gryzlovo;54.800;37.639;13
+Grebnevo;55.951;38.080;12
+#RU;Nizhny Novgorod Oblast
+Gremyachevo;55.392;43.027;51
+#RU;Orenburg Oblast
+Grachëvka;52.920;52.870;0
+#RU;Penza Oblast
+Grabovo;53.388;45.064;73
+#RU;Perm Krai
+Gremyachinsk;58.560;57.851;121
+#RU;Primorye
+Grazhdanka;44.214;133.175;14
+Grigor’yevka;44.163;132.001;10
+#RU;Rostov
+Grushevskaya;47.441;39.951;40
+#RU;St. Petersburg
+Grazhdanka;60.017;30.417;711
+#RU;Stavropol Kray
+Grigoropolisskaya;45.297;41.057;93
+Grazhdanskoye;44.230;42.770;31
+Grecheskoye;44.431;43.008;11
+#RU;Sverdlovsk Oblast
+Gryaznovskoye;56.782;61.705;15
+#RU;Tula Oblast
+Gritsovskiy;54.138;38.160;66
+#RU;Tver Oblast
+Gruziny;56.936;35.045;10
+#RU;Udmurtiya Republic
+Grakhovo;56.050;51.968;34
+#RU;Yaroslavl Oblast
+Greshnevo;57.707;40.211;6
+#SC;Grand Anse Mahe
+Grand'Anse;-4.667;55.467;41
+#SC;Grand Anse Praslin
+Grand'Anse;-4.331;55.722;43
+#SE;Dalarna
+Grängesberg;60.075;15.008;21
+Grycksbo;60.688;15.485;19
+#SE;Jönköping
+Gränna;58.017;14.467;27
+#SE;Kronoberg
+Grimslöv;56.733;14.533;6
+#SE;Skåne
+Grevie;56.392;12.783;9
+Grevie;56.367;12.800;8
+Östra Grevie;55.467;13.133;8
+#SE;Stockholm
+Gräddö;59.767;19.033;6
+Grödby;59.050;17.883;6
+#SE;Uppsala
+Grillby;59.626;17.258;10
+#SE;Värmland
+Grums;59.351;13.111;50
+#SE;Västra Götaland
+Gråbo;57.836;12.300;60
+Grästorp;58.332;12.681;29
+Grebbestad;58.702;11.257;19
+Grimsås;57.484;13.550;7
+Grundsund;58.212;11.419;6
+#SE;Örebro
+Grythyttan;59.706;14.535;9
+#SE;Östergötland
+Grebo;58.301;15.871;10
+#SI;Grad
+Grad;46.798;16.098;7
+#SI;Municipality of Dobrova–Polhov Gradec
+Polhov Gradec;46.067;14.316;6
+#SI;Municipality of Gornji Grad
+Gornji Grad;46.295;14.808;10
+#SI;Municipality of Grosuplje
+Grosuplje;45.956;14.659;71
+Brezje pri Grosupljem;45.950;14.642;9
+#SI;Municipality of Kungota
+Gradiška;46.617;15.648;9
+#SI;Municipality of Vrhnika
+Drenov Grič;45.998;14.333;9
+#SI;Municipality of Škofljica
+Gradišče;45.922;14.587;8
+#SI;Municipality of Žalec
+Griže;46.229;15.151;7
+#SI;Urban Municipality of Nova Gorica
+Grgar;45.999;13.674;8
+Gradišče nad Prvačino;45.889;13.702;5
+#SI;Urban Municipality of Ptuj
+Grajenščak;46.483;15.817;5
+#SI;Urban Municipality of Slovenj Gradec
+Slovenj Gradec;46.511;15.084;72
+Šmartno pri Slovenj Gradcu;46.489;15.107;12
+#SK;Banská Bystrica Region
+Gregorovce;48.452;20.188;9
+#SK;Bratislava Region
+Chorvátsky Grob;48.228;17.291;80
+Chorvátsky Grob - Čierna Voda;48.225;17.232;79
+Slovenský Grob;48.258;17.274;63
+#SK;Prešov Region
+Granč-Petrovce;48.996;20.805;7
+#SR;Saramacca District
+Groningen;5.800;-55.467;32
+#TC;
+Palm Grove;21.452;-71.144;7
+#UA;Crimea
+Grishino;45.642;33.831;18
+#US;Alabama
+Pleasant Grove;33.491;-86.970;103
+Greenville;31.830;-86.618;78
+Grayson Valley;33.648;-86.639;57
+Valley Grande;32.509;-86.987;38
+Grand Bay;30.476;-88.342;37
+Hazel Green;34.932;-86.572;36
+Greensboro;32.704;-87.596;24
+Graysville;33.621;-86.971;21
+Grove Hill;31.709;-87.777;15
+Grant;34.529;-86.253;9
+Walnut Grove;34.066;-86.306;7
+Grimes;31.305;-85.448;5
+Oak Grove;33.192;-86.299;5
+#US;Alaska
+Fort Greely;63.970;-145.735;5
+#US;Arizona
+Grand Canyon Village;36.046;-112.154;16
+Grand Canyon;36.054;-112.139;15
+Orange Grove Mobile Manor;32.598;-114.661;6
+Greasewood;35.523;-109.857;5
+#US;Arkansas
+Greenwood;35.216;-94.256;93
+Greenbrier;35.234;-92.388;53
+Prairie Grove;35.976;-94.318;52
+Gravette;36.422;-94.454;32
+Gravel Ridge;34.868;-92.191;29
+Green Forest;36.335;-93.436;28
+Greenland;35.994;-94.175;14
+Oak Grove Heights;36.121;-90.511;10
+Greers Ferry;35.577;-92.177;9
+Grannis;34.241;-94.335;6
+Holly Grove;34.596;-91.200;5
+#US;California
+Grover Beach;35.122;-120.621;136
+Grass Valley;39.219;-121.061;129
+Grand Terrace;34.034;-117.314;125
+Longwood - Winton Grove;37.659;-122.109;67
+Gridley;39.364;-121.694;66
+Greenacres;35.383;-119.110;56
+El Granada;37.503;-122.469;55
+Greenfield;35.269;-119.003;40
+Granite Hills;32.803;-116.905;30
+Pine Grove;38.413;-120.659;22
+Green Acres;33.738;-117.076;18
+Graton;38.436;-122.870;17
+Le Grand;37.229;-120.248;17
+Green Valley;38.253;-122.162;16
+Walnut Grove;38.242;-121.512;15
+Black Point-Green Point;38.115;-122.513;13
+Greenville;40.140;-120.951;11
+Grizzly Flats;38.636;-120.527;11
+Green Valley;34.622;-118.414;10
+Grayson;37.564;-121.179;10
+Greeley Hill;37.745;-120.130;9
+Diablo Grande;37.400;-121.263;8
+Graeagle;39.766;-120.619;7
+Groveland;37.838;-120.233;6
+#US;Colorado
+Acres Green;39.557;-104.896;30
+Granby;40.086;-105.939;19
+Green Mountain Falls;38.935;-105.017;7
+Grand View Estates;39.544;-104.821;5
+#US;Connecticut
+Greenwich;41.026;-73.628;129
+Groton;41.350;-72.078;92
+Old Greenwich;41.023;-73.565;66
+North Granby;41.996;-72.830;19
+North Grosvenor Dale;41.986;-71.899;15
+Groton Long Point;41.315;-72.008;5
+#US;Delaware
+Greenville;39.779;-75.598;23
+Greenwood;38.807;-75.591;11
+#US;Florida
+Upper Grand Lagoon;30.163;-85.741;140
+Groveland;28.558;-81.851;115
+Green Cove Springs;29.992;-81.678;73
+Grant-Valkaria;27.940;-80.571;41
+Lower Grand Lagoon;30.144;-85.751;39
+Cedar Grove;30.171;-85.625;34
+Loxahatchee Groves;26.684;-80.280;34
+Kendall Green;26.254;-80.124;30
+Bowling Green;27.638;-81.824;29
+Greenbriar;28.011;-82.753;25
+Graceville;30.957;-85.517;22
+Grove City;26.914;-82.327;18
+Gretna;30.617;-84.660;14
+Grand Ridge;30.713;-85.023;9
+Greenville;30.469;-83.630;8
+Garden Grove;28.480;-82.435;7
+Greenwood;30.870;-85.162;7
+Lemon Grove;27.558;-81.678;7
+Greensboro;30.570;-84.745;6
+#US;Georgia
+Grovetown;33.450;-82.198;131
+Gresham Park;33.703;-84.314;74
+Locust Grove;33.346;-84.109;58
+Greensboro;33.576;-83.182;34
+Gray;33.010;-83.534;33
+Grantville;33.235;-84.836;32
+Grayson;33.894;-83.956;31
+Ball Ground;34.338;-84.377;17
+East Griffin;33.244;-84.229;15
+Walnut Grove;33.743;-83.852;14
+Greenville;33.029;-84.713;9
+#US;Idaho
+Grangeville;45.927;-116.122;32
+Grace;42.576;-111.731;9
+Greenleaf;43.671;-116.816;9
+Groveland;43.220;-112.372;9
+#US;Illinois
+Auburn Gresham;41.742;-87.653;458
+Greater Grand Crossing;41.761;-87.615;323
+Grand Boulevard;41.814;-87.617;224
+Mount Greenwood;41.698;-87.709;188
+La Grange Park;41.835;-87.862;136
+River Grove;41.926;-87.836;102
+Sugar Grove;41.761;-88.444;95
+Long Grove;42.178;-87.998;82
+Greenville;38.892;-89.413;67
+Pingree Grove;42.069;-88.413;66
+Spring Grove;42.444;-88.236;57
+Grandwood Park;42.393;-87.987;52
+Poplar Grove;42.368;-88.822;51
+Fox River Grove;42.201;-88.215;47
+Green Oaks;42.290;-87.903;38
+Green Rock;41.473;-90.358;30
+Villa Grove;39.863;-88.162;25
+Prairie Grove;42.279;-88.261;19
+Grayville;38.258;-87.994;16
+Twin Grove;40.493;-89.080;16
+Leland Grove;39.777;-89.679;15
+Greenup;39.248;-88.163;15
+Gridley;40.743;-88.881;14
+Grandview;39.816;-89.619;14
+Granville;41.261;-89.228;13
+Grant Park;41.241;-87.646;13
+Griggsville;39.709;-90.725;12
+Greenfield;39.344;-90.213;10
+Franklin Grove;41.842;-89.300;10
+Greenview;40.083;-89.738;7
+Green Valley;40.408;-89.643;7
+Grafton;38.970;-90.431;7
+Mulberry Grove;38.925;-89.269;6
+Grand Tower;37.626;-89.498;6
+Oak Grove;41.411;-90.571;6
+Grand Ridge;41.237;-88.831;5
+#US;Indiana
+Beech Grove;39.722;-86.090;145
+Greensburg;39.337;-85.484;118
+Greencastle;39.644;-86.865;104
+Grissom Air Force Base;40.658;-86.148;55
+Greendale;39.113;-84.864;44
+Greentown;40.478;-85.967;24
+Battle Ground;40.508;-86.842;15
+Grabill;41.211;-84.967;11
+Greenville;38.373;-85.986;7
+Grandview;37.934;-86.981;7
+Etna Green;41.279;-86.046;6
+Greenville;39.141;-87.302;6
+#US;Iowa
+Grimes;41.688;-93.791;107
+Grinnell;41.743;-92.722;91
+Eagle Grove;42.664;-93.904;34
+Grundy Center;42.362;-92.769;27
+Ida Grove;42.345;-95.472;21
+Greenfield;41.305;-94.461;19
+Blue Grass;41.509;-90.766;17
+Granger;41.761;-93.824;14
+Greene;42.896;-92.802;11
+Griswold;41.235;-95.137;10
+Le Grand;42.007;-92.775;9
+Long Grove;41.698;-90.583;8
+Graettinger;43.238;-94.751;8
+Grand Junction;42.032;-94.241;8
+Grand Mound;41.824;-90.648;6
+Grandview;41.276;-91.188;5
+#US;Kansas
+Council Grove;38.661;-96.492;21
+Grandview Plaza;39.029;-96.789;17
+Greensburg;37.603;-99.293;8
+#US;Kentucky
+La Grange;38.408;-85.379;86
+Oak Grove;37.344;-86.755;80
+Oak Grove;36.665;-87.443;74
+Vine Grove;37.810;-85.981;58
+Greenville;37.201;-87.179;44
+Grayson;38.333;-82.948;41
+Graymoor-Devondale;38.273;-85.623;30
+Greensburg;37.261;-85.499;21
+Orchard Grass Hills;38.324;-85.521;17
+Greenup;38.573;-82.830;12
+Silver Grove;39.035;-84.390;11
+Green Spring;38.316;-85.614;7
+Smiths Grove;37.053;-86.208;7
+Stamping Ground;38.272;-84.686;7
+#US;Louisiana
+Grand Bayou Mobile Home Park;29.908;-90.777;142
+Gray;29.698;-90.786;56
+Grambling;32.528;-92.714;52
+Gramercy;30.047;-90.690;35
+Greenwood;32.443;-93.973;32
+Greenwood;30.545;-91.107;25
+Grand Point;30.061;-90.753;25
+Oak Grove;32.861;-91.388;17
+Grand Isle;29.237;-89.987;14
+Grand Coteau;30.420;-92.047;9
+Greensburg;30.831;-90.672;7
+Grosse Tete;30.411;-91.434;6
+Grayson;32.050;-92.109;5
+#US;Maine
+Greene Village;44.190;-70.140;42
+Greenbush;45.080;-68.651;15
+Greenville;45.459;-69.591;13
+Gray;43.886;-70.332;9
+Greenwood;44.318;-70.651;8
+Grand Isle;47.305;-68.152;5
+#US;Maryland
+Havre de Grace;39.549;-76.092;135
+Green Valley;39.309;-77.297;123
+Greektown;39.285;-76.554;48
+Grasonville;38.958;-76.210;34
+Greenspring;39.337;-76.660;27
+Graceland Park;39.281;-76.533;22
+Aberdeen Proving Ground;39.467;-76.131;21
+Greensboro;38.974;-75.805;19
+Grove Park;39.340;-76.703;18
+Greenmount West;39.309;-76.612;17
+Bridgeview/Greenlawn;39.302;-76.655;17
+Bowling Green;39.624;-78.804;11
+Towanda-Grantley;39.336;-76.669;10
+Grantsville;39.695;-79.151;8
+Washington Grove;39.140;-77.175;6
+#US;Massachusetts
+Great Barrington;42.196;-73.362;72
+Groveland;42.760;-71.031;61
+Grove Hall;42.311;-71.075;52
+Ocean Grove;41.729;-71.209;28
+Green Harbor-Cedar Crest;42.075;-70.658;26
+Granville;42.067;-72.861;15
+Granby;42.256;-72.516;14
+Groton;42.611;-71.575;11
+#US;Michigan
+Grosse Ile;42.129;-83.144;114
+East Grand Rapids;42.941;-85.610;113
+Grosse Pointe Park;42.376;-82.937;112
+Grand Haven;43.063;-86.228;111
+Grosse Pointe Farms;42.409;-82.892;92
+Greenville;43.178;-85.253;84
+Grand Blanc;42.928;-83.630;80
+Grand Ledge;42.753;-84.746;78
+Grosse Pointe;42.386;-82.912;52
+Grosse Pointe Shores;42.437;-82.877;27
+Grayling;44.661;-84.715;18
+Greilickville;44.783;-85.639;15
+Grass Lake;42.251;-84.213;12
+Grant;43.336;-85.811;9
+Au Gres;44.049;-83.696;9
+Grawn;44.663;-85.694;8
+#US;Minnesota
+Grand Rapids;47.237;-93.530;111
+East Grand Forks;47.930;-97.025;86
+Oak Grove;45.341;-93.327;84
+Grant;45.084;-92.910;41
+Greenfield;45.103;-93.691;29
+Granite Falls;44.810;-95.546;27
+Grand Marais;47.750;-90.334;13
+Spring Grove;43.561;-91.636;13
+Grand Meadow;43.706;-92.572;11
+Walnut Grove;44.223;-95.469;8
+Greenbush;48.701;-96.182;7
+Greenwood;44.915;-93.553;7
+Clarks Grove;43.764;-93.329;7
+Grove City;45.151;-94.683;6
+Graceville;45.569;-96.435;6
+Green Isle;44.679;-94.008;5
+#US;Mississippi
+Grenada;33.769;-89.808;129
+Walnut Grove;32.590;-89.458;16
+#US;Missouri
+Grain Valley;39.015;-94.199;134
+Oak Grove;39.005;-94.129;79
+Greenwood;38.852;-94.344;56
+Bowling Green;39.342;-91.195;54
+Mountain Grove;37.131;-92.263;47
+Gray Summit;38.490;-90.817;27
+Green Park;38.524;-90.338;26
+Granby;36.919;-94.255;21
+Ash Grove;37.315;-93.585;15
+Fair Grove;37.384;-93.151;15
+Greenfield;37.415;-93.841;13
+La Grange;40.043;-91.498;9
+Grantwood Village;38.550;-90.355;9
+Grant City;40.487;-94.411;8
+Walnut Grove;37.411;-93.550;8
+Pilot Grove;38.875;-92.912;8
+Greendale;38.695;-90.313;7
+Green City;40.269;-92.953;6
+Greenville;37.127;-90.450;5
+#US;Nebraska
+Gretna;41.141;-96.240;50
+Grant;40.842;-101.725;11
+Newman Grove;41.750;-97.775;7
+Greenwood;40.963;-96.441;6
+Greeley;41.549;-98.531;5
+#US;New Hampshire
+Greenland;43.036;-70.833;34
+Grantham;43.490;-72.138;23
+Greenfield;42.951;-71.872;18
+Grafton;43.559;-71.944;12
+Groveton;44.599;-71.511;11
+Greenville;42.767;-71.812;11
+#US;New Jersey
+Cedar Grove;40.852;-74.229;125
+Greentree;39.897;-74.956;114
+Green Knoll;40.600;-74.612;62
+Penns Grove;39.730;-75.468;49
+Ocean Grove;40.212;-74.007;33
+Groveville;40.170;-74.672;29
+Rio Grande;39.015;-74.882;27
+Griggstown;40.438;-74.613;8
+#US;New Mexico
+Grants;35.148;-107.853;92
+Cedar Grove;35.171;-106.190;7
+#US;New York
+Gravesend;40.598;-73.965;1122
+Greenpoint;40.724;-73.951;347
+Gramercy Park;40.737;-73.986;280
+Great Kills;40.554;-74.152;220
+Graniteville;40.625;-74.148;153
+Greece;43.210;-77.693;145
+Greenlawn;40.869;-73.365;137
+Lake Grove;40.853;-73.115;112
+Great Neck;40.801;-73.728;101
+Greenville;40.993;-73.820;71
+Great Neck Plaza;40.787;-73.727;69
+Grymes Hill;40.619;-74.093;50
+Grandyle Village;42.996;-78.955;46
+Grant City;40.582;-74.105;46
+East Greenbush;42.591;-73.702;45
+North Great River;40.759;-73.172;40
+Village Green;43.133;-76.313;39
+South Blooming Grove;41.373;-74.178;32
+Greenwood Lake;41.223;-74.294;31
+Great Neck Estates;40.787;-73.737;28
+Green Island;42.744;-73.692;26
+Granville;43.408;-73.260;25
+Groton;42.588;-76.367;24
+Greenport;41.103;-72.359;22
+Greenport West;41.102;-72.372;21
+Greenwich;43.091;-73.499;17
+Greene;42.329;-75.770;15
+Great River;40.721;-73.158;15
+Great Neck Gardens;40.797;-73.724;12
+Greenvale;40.811;-73.628;11
+Great Bend;44.034;-75.719;8
+Greenville;42.415;-74.022;7
+#US;North Carolina
+Graham;36.069;-79.401;146
+Piney Green;34.718;-77.313;133
+Myrtle Grove;34.135;-77.882;89
+Kings Grant;34.263;-77.864;83
+Granite Falls;35.797;-81.431;47
+China Grove;35.569;-80.582;42
+Granite Quarry;35.612;-80.447;30
+La Grange;35.307;-77.788;28
+Grifton;35.373;-77.437;27
+Green Level;36.121;-79.344;22
+Green Level;35.782;-78.904;22
+Grover;35.175;-81.450;7
+Grantsboro;35.140;-76.842;7
+Greenevers;34.822;-77.927;7
+Newton Grove;35.245;-78.354;6
+#US;North Dakota
+Grafton;48.412;-97.411;42
+Grand Forks Air Force Base;47.955;-97.387;24
+Green Acres;48.838;-99.690;6
+#US;Ohio
+Greenville;40.103;-84.633;130
+Grandview Heights;39.980;-83.041;73
+Groesbeck;39.223;-84.587;68
+Grafton;41.273;-82.055;62
+Granville;40.068;-82.520;57
+Groveport;39.878;-82.884;57
+Greenfield;39.352;-83.383;46
+Cherry Grove;39.073;-84.322;44
+Greentown;40.928;-81.403;38
+Greenhills;39.268;-84.523;36
+Greensburg;40.932;-81.465;33
+Green Meadows;39.869;-83.944;23
+Coal Grove;38.503;-82.647;21
+Columbus Grove;40.919;-84.057;21
+Pleasant Grove;39.952;-81.959;17
+Grandview;39.194;-84.724;15
+Greenwich;41.030;-82.516;14
+Granville South;40.052;-82.542;14
+Green Springs;41.256;-83.052;13
+De Graff;40.312;-83.916;13
+Grand Rapids;41.412;-83.864;10
+Gratis;39.648;-84.527;9
+Rio Grande;38.880;-82.380;9
+#US;Oklahoma
+Grove;36.594;-94.769;68
+Lone Grove;34.175;-97.263;52
+Granite;34.962;-99.381;20
+Locust Grove;36.200;-95.168;14
+Grandfield;34.228;-98.685;10
+Shady Grove;35.944;-95.095;6
+#US;Oregon
+La Grande;45.325;-118.088;131
+Cottage Grove;43.798;-123.060;100
+Green;43.160;-123.368;75
+Grand Ronde;45.060;-123.609;17
+#US;Pennsylvania
+Grays Ferry;39.935;-75.192;148
+Greensburg;40.301;-79.539;145
+Grove City;41.158;-80.089;82
+Village Green-Green Ridge;39.864;-75.425;78
+Blue Grass;40.066;-75.027;64
+Greenville;41.404;-80.391;58
+Green Tree;40.412;-80.046;50
+Greencastle;39.790;-77.728;40
+Level Green;40.393;-79.720;40
+Grantley;39.940;-76.729;36
+Newtown Grant;40.260;-74.955;36
+Valley Green;40.157;-76.793;34
+East Greenville;40.406;-75.502;30
+West Grove;39.822;-75.827;29
+Greenwood;40.536;-78.358;25
+Greenock;40.312;-79.807;22
+Spring Grove;39.875;-76.866;22
+Pine Grove;40.548;-76.385;21
+Southwest Greensburg;40.291;-79.547;21
+South Greensburg;40.278;-79.545;21
+Pine Grove Mills;40.734;-77.886;15
+Clarks Green;41.499;-75.696;15
+Grill;40.299;-75.940;15
+Greenfields;40.360;-75.952;12
+Gratz;40.612;-76.719;8
+Great Bend;41.972;-75.743;7
+Grazierville;40.654;-78.265;7
+Sugar Grove;41.983;-79.339;6
+Grapeville;40.325;-79.606;5
+Grassflat;41.003;-78.114;5
+#US;Rhode Island
+East Greenwich;41.660;-71.456;137
+Greenville;41.871;-71.552;87
+West Greenwich;41.637;-71.660;61
+Greene;41.691;-71.746;9
+#US;South Carolina
+Oak Grove;33.981;-81.143;103
+Oak Grove;33.778;-80.967;82
+Graniteville;33.564;-81.808;26
+Golden Grove;34.734;-82.444;25
+Great Falls;34.575;-80.902;19
+Gray Court;34.608;-82.113;8
+#US;South Dakota
+Groton;45.447;-98.099;15
+Gregory;43.232;-99.430;13
+Green Valley;44.036;-103.111;9
+#US;Tennessee
+Greenbrier;36.428;-86.805;67
+Green Hill;36.223;-86.549;66
+Oak Grove;36.412;-82.425;44
+Greenfield;36.153;-88.801;21
+Gruetli-Laager;35.372;-85.618;18
+Graysville;35.447;-85.084;15
+Gray;36.420;-82.477;12
+Grimsley;36.267;-84.984;12
+Greenback;35.661;-84.172;11
+Walnut Grove;36.484;-86.613;9
+#US;Texas
+Rio Grande City;26.380;-98.820;144
+Greatwood;29.554;-95.676;115
+Granbury;32.442;-97.794;94
+Graham;33.107;-98.590;89
+Granite Shoals;30.589;-98.384;51
+La Grange;29.905;-96.877;47
+Groesbeck;31.524;-96.534;43
+Grape Creek;31.579;-100.548;32
+Grand Saline;32.673;-95.709;31
+Llano Grande;26.130;-97.968;30
+Gregory;27.922;-97.290;20
+La Grulla;26.270;-98.647;17
+Honey Grove;33.583;-95.910;17
+Grandview;32.270;-97.179;16
+Granger;30.718;-97.443;15
+Grapeland;31.492;-95.479;14
+Orange Grove;27.957;-97.937;13
+China Grove;29.389;-98.349;13
+Green Valley Farms;26.122;-97.561;13
+Gruver;36.265;-101.406;12
+Plum Grove;32.196;-96.989;10
+Groveton;31.055;-95.126;10
+Blooming Grove;32.092;-96.716;8
+Oak Grove;32.535;-96.319;7
+Plum Grove;30.215;-95.095;6
+Graford;32.938;-98.247;6
+Groom;35.204;-101.107;6
+Grey Forest;29.616;-98.681;5
+#US;Utah
+Grantsville;40.600;-112.464;100
+Mountain Green;41.143;-111.792;23
+Granite;40.577;-111.807;19
+Fountain Green;39.630;-111.635;11
+Green River;38.995;-110.162;10
+#US;Vermont
+Graniteville;44.151;-72.493;8
+#US;Virginia
+Groveton;38.767;-77.085;146
+Greenbriar;38.873;-77.401;82
+Grottoes;38.267;-78.826;28
+Oak Grove;38.984;-77.418;18
+Gretna;36.954;-79.359;12
+Bowling Green;38.050;-77.347;12
+Grundy;37.278;-82.099;10
+Gratton;37.135;-81.414;9
+Greenville;38.003;-79.156;8
+Sugar Grove;36.776;-81.412;8
+#US;Washington
+Greenwood;47.694;-122.355;124
+Grandview;46.251;-119.902;112
+Walnut Grove;45.668;-122.599;98
+Granger;46.342;-120.187;37
+Granite Falls;48.084;-121.969;35
+Grand Mound;46.788;-123.011;30
+Granite Falls;47.890;-120.214;29
+Grand Coulee;47.942;-119.003;10
+Grapeview;47.332;-122.835;10
+Grayland;46.810;-124.093;10
+Green Bluff;47.827;-117.272;8
+Cherry Grove;45.795;-122.579;5
+#US;West Virginia
+Grafton;39.341;-80.019;51
+Granville;39.646;-79.987;26
+Cedar Grove;38.221;-81.428;10
+Grant Town;39.558;-80.182;6
+Grantsville;38.923;-81.096;5
+Pine Grove;39.566;-80.679;5
+#US;Wisconsin
+Greendale;42.941;-87.996;143
+Grafton;43.320;-87.953;115
+Cottage Grove;43.076;-89.200;69
+Elm Grove;43.043;-88.079;62
+Union Grove;42.688;-88.051;49
+Howards Grove;43.834;-87.820;33
+Cedar Grove;43.570;-87.823;21
+Spring Green;43.175;-90.068;16
+Grantsburg;45.776;-92.683;13
+Hazel Green;42.533;-90.435;12
+Greenwood;44.770;-90.599;10
+Green Lake;43.844;-88.960;10
+Maple Grove;44.189;-87.924;10
+Greenwood;43.564;-90.418;6
+Greenleaf;44.313;-88.096;6
+Gresham;44.853;-88.788;6
+Soldiers Grove;43.395;-90.774;6
+#US;Wyoming
+Green River;41.529;-109.466;125
+South Greeley;41.097;-104.806;42
+Greybull;44.489;-108.056;19
+#UY;Florida
+Sarandí Grande;-33.733;-56.333;61
+#UY;Tacuarembó Department
+San Gregorio de Polanco;-32.617;-55.833;34
+#VC;Charlotte Parish
+Greiggs;13.211;-61.163;15
+#VE;Trujillo
+Sabana Grande;9.402;-70.798;0
+#XK;
+Gropa e Erenikut;42.522;20.169;40
+#XK;Pristina
+Gračanica;42.601;21.196;10
+#ZA;Eastern Cape
+Lady Grey;-30.711;27.216;84
+#ZA;Gauteng
+Groenpunt;-26.826;28.038;45
+#ZA;KwaZulu-Natal
+Greylands;-29.528;31.154;26
+#ZA;Limpopo
+Gravelotte;-23.953;30.619;13
+#ZA;Mpumalanga
+Grootvlei;-26.762;28.484;65
+Groblersdal;-25.168;29.394;49
+Graskop;-24.931;30.842;48
+Graigieburn;-24.670;30.996;14
+#ZA;North West
+Groot-Marico;-25.597;26.417;41
+#ZA;Northern Cape
+Grootdrink;-28.564;21.747;32
+Groblershoop;-28.895;21.984;0
+#ZA;Western Cape
+Greyton;-34.050;19.609;33
+Graafwater;-32.155;18.603;27
+
+gregorio de laferrere;Laferrere;AR
+grac;Graz;AT
+gradac;Graz;AT
+gradec;Graz;AT
+graecia;Graz;AT
+gratz;Graz;AT
+graja;Graz;AT
+grats;Graz;AT
+greater melbourne;Melbourne;AU
+gruro;Oruro;BO
+gravatahy;Gravataí;BR
+grabhata i;Gravataí;BR
+grodna;Hrodna;BY
+grodno;Hrodna;BY
+grodano;Hrodna;BY
+grwdna;Hrodna;BY
+grwdnw;Hrodna;BY
+gragnoa;Gagnoa;CI
+grana;Granada;ES
+grenada;Granada;ES
+grenade;Granada;ES
+grenado;Granada;ES
+grenayd;Granada;ES
+grndh;Granada;ES
+gretara mumba i;Mumbai;IN
+granda noida;Greater Noida;IN
+gretar noyida;Greater Noida;IN
+gretara no eda;Greater Noida;IN
+gretara no ida;Greater Noida;IN
+grgan;Gorgān;IR
+grad mexico;Mexico City;MX
+gral escobedo;Ciudad General Escobedo;MX
+greunienge;Groningen;NL
+grins;Groningen;NL
+groninga;Groningen;NL
+groninge;Groningen;NL
+groningue;Groningen;NL
+grunneng;Groningen;NL
+grwningn;Groningen;NL
+gradska opshtina novi beograd;Novi Beograd;RS
+grosni;Grozny;RU
+grosny;Grozny;RU
+grozna;Grozny;RU
+grozni;Grozny;RU
+grozno;Grozny;RU
+grozn y;Grozny;RU
+grojani;Grozny;RU
+grozani;Grozny;RU
+grwzny;Grozny;RU
+greenwood;Kansas City;US
+grijnsburo;Greensboro;US
+grinsboras;Greensboro;US
+grinsboro;Greensboro;US
+grynsbara;Greensboro;US
+grinsaboro;Greensboro;US
+grynsbwrw;Greensboro;US
+grynzbwrw karwlynay shmaly;Greensboro;US
+grynzbwrw shmaly kyrwlayna;Greensboro;US
+grlnd;Garland;US
+grafton gore;Worcester;US
+grzy syty;Jersey City;US
+graytown;San Diego;US

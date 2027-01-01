@@ -1,0 +1,140 @@
+#AL;Korçë County
+Udënisht;40.963;20.639;0
+#AT;Tyrol
+Uderns;47.317;11.867;9
+#CA;British Columbia
+UDistrict;49.031;-122.294;38
+#CH;Lucerne
+Udligenswil;47.090;8.403;23
+#CZ;Carlsbad Region
+Libavské Údolí;50.129;12.552;6
+#CZ;Ústí nad Labem Region
+Údlice;50.441;13.457;10
+#DE;Hesse
+Udenhausen;51.464;9.463;12
+#DE;Rheinland-Pfalz
+Udenheim;49.865;8.172;13
+Üdersdorf;50.150;6.800;12
+Udler;50.133;6.883;3
+#DE;Thuringia
+Uder;51.362;10.072;25
+Udestedt;51.050;11.133;8
+#GB;Scotland
+Uddingston;55.820;-4.084;56
+#HR;Lika-Senj
+Udbina;44.531;15.766;7
+#IL;Central District
+Udim;32.265;34.845;14
+#IN;Assam
+Udiana;26.461;91.606;46
+#IN;Chhattisgarh
+Udidgaon;19.702;81.438;6
+#IN;Gujarat
+Vithal Udyognagar INA;22.534;72.925;50
+#IN;Karnataka
+Udiyāvara;13.302;74.739;119
+#IN;Kerala
+Uduma;12.436;75.018;81
+#IN;Maharashtra
+Udanapur;20.051;76.491;10
+#IN;Odisha
+Udala;21.578;86.567;132
+Udayagiri;20.124;84.369;113
+Rāmagiri Udayagiri;19.160;84.143;49
+#IN;Rajasthan
+Udpura;24.734;75.975;101
+#IN;Tamil Nadu
+Udayendram;12.696;78.623;138
+Udaiyārpālaiyam;11.187;79.293;127
+#IT;Friuli Venezia Giulia
+Moggio Udinese;46.411;13.201;21
+Pavia di Udine;45.995;13.304;10
+Trivignano Udinese;45.946;13.340;9
+#JP;Mie
+Udono;33.737;136.011;103
+#MN;Hovd
+Bor-Üdzüür;45.800;92.283;0
+#MY;Penang
+Kampung Sungai Udang Besar;5.161;100.427;34
+#NG;Akwa Ibom State
+Nung Udoe;4.917;7.963;0
+#NG;Enugu State
+Udi;6.316;7.421;150
+#NL;Gelderland
+Uddel;52.259;5.781;19
+#NL;North Brabant
+Udenhout;51.609;5.143;76
+#PH;Cagayan Valley
+Uddiawan;16.559;121.151;31
+#PL;Lower Silesia
+Udanin;51.037;16.455;10
+#PS;West Bank
+Ūdalah;32.154;35.276;11
+#RO;Arges
+Uda;44.917;24.567;26
+Udeni-Zăvoi;44.829;24.999;6
+#RO;Iași County
+Uda;47.336;26.572;16
+#RO;Suceava
+Udeşti;47.567;26.417;72
+#RO;Teleorman County
+Udupu;44.397;25.145;19
+Uda-Paciurea;43.880;24.724;13
+Uda-Clocociov;43.888;24.714;11
+Udeni;44.464;25.430;7
+#RU;Arkhangelskaya
+Udimskiy;61.142;45.914;26
+#RU;Karachayevo-Cherkesiya Republic
+Udarnyy;44.349;42.505;11
+#RU;Krasnodar Krai
+Udobnaya;44.193;41.553;55
+#RU;Leningradskaya Oblast'
+Udel’naya;60.016;30.318;50
+#RU;Mordoviya Republic
+Udarnyy;54.341;42.861;36
+#RU;Moscow Oblast
+Udel’naya;55.636;38.045;134
+#RU;Sakhalin Oblast
+Udarnyy;49.115;142.139;5
+#SA;Eastern Province
+Udhailiyah;25.141;49.300;14
+#SE;Värmland
+Uddeholm;60.017;13.617;6
+#SK;Prešov Region
+Udavské;48.976;21.965;12
+#TH;Ubon Ratchathani
+Thung Si Udom;14.733;104.909;0
+#UA;Crimea
+Udachnoye;45.389;34.282;9
+#UA;Donetsk
+Udachne;48.241;36.992;17
+#UA;Kharkiv
+Udy;50.391;36.055;14
+#UA;Odesa
+Udobne;46.378;30.045;19
+#UA;Poltava
+Udovychenky;50.328;34.367;5
+#US;Kansas
+Udall;37.388;-97.114;7
+#YE;Ibb Governorate
+Al ‘Udayn;13.969;43.997;0
+Ḩazm al ‘Udayn;14.027;44.005;0
+
+udjung pandang;Makassar;ID
+uddzhajn;Ujjain;IN
+uddzsain;Ujjain;IN
+udzaina;Ujjain;IN
+udzajin;Ujjain;IN
+udzdzain;Ujjain;IN
+udzhdzhajn;Ujjain;IN
+udajpur;Udaipur;IN
+udaipuleu;Udaipur;IN
+udayapur;Udaipur;IN
+udagamandalam;Ooty;IN
+udakamandalam;Ooty;IN
+udhagai;Ooty;IN
+udhagamandalam;Ooty;IN
+udakamandaramu;Ooty;IN
+udzda;Oujda;MA
+udzhda;Oujda;MA
+udessa;Odesa;UA

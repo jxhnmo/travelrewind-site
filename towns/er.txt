@@ -1,0 +1,656 @@
+#AD;La Massana
+Erts;42.562;1.497;6
+#AL;Korçë County
+Ersekë;40.338;20.679;79
+#AM;Yerevan
+Erebuni;40.133;44.530;1297
+#AT;Lower Austria
+Bad Erlach;47.727;16.214;27
+Ernsthofen;48.129;14.481;23
+Ernstbrunn;48.528;16.362;17
+Erpersdorf;48.342;15.917;15
+Ertl;47.977;14.631;12
+Erlauf;48.183;15.183;10
+Erla;48.199;14.571;8
+Mitterbach am Erlaufsee;47.814;15.295;0
+#AT;Tyrol
+Erpfendorf;47.583;12.467;13
+Erl;47.683;12.183;6
+#AU;New South Wales
+Ermington;-33.815;151.055;106
+Erskineville;-33.903;151.186;79
+Erskine Park;-33.813;150.798;64
+Erina;-33.432;151.390;47
+Old Erowal Bay;-35.085;150.646;10
+Erowal Bay;-35.100;150.650;6
+#AU;Queensland
+Erakala;-21.128;149.117;5
+#AU;South Australia
+Erindale;-34.928;138.663;12
+#AU;Western Australia
+Erskine;-32.557;115.707;44
+#BE;Flanders
+Erembodegem;50.919;4.050;122
+Ertvelde;51.179;3.747;107
+Erps-Kwerps;50.901;4.560;62
+Erpe;50.936;3.972;51
+Erwetegem;50.855;3.814;31
+Erondegem;50.941;3.956;17
+Sint-Jan-in-Eremo;51.272;3.581;11
+#BE;Wallonia
+Erquelinnes;50.307;4.111;94
+Érezée;50.293;5.558;29
+Erpent;50.451;4.906;28
+Erbisoeul;50.515;3.896;20
+Ernage;50.595;4.676;12
+Ermeton-sur-Biert;50.298;4.719;7
+#BR;Bahia
+Érico Cardoso;-13.418;-42.140;106
+#BR;Ceará
+Ereré;-6.032;-38.349;65
+#BR;Rio Grande do Sul
+Erval Seco;-27.549;-53.504;68
+Erval Grande;-27.391;-52.571;49
+Erebango;-27.855;-52.302;31
+Ernestina;-28.499;-52.573;30
+#BR;Santa Catarina
+Nova Erechim;-26.902;-52.906;52
+Erval Velho;-27.276;-51.442;49
+Ermo;-28.983;-49.644;23
+#BR;São Paulo
+Ermelino Matarazzo;-23.495;-46.474;1123
+Santa Ernestina;-21.463;-48.391;61
+#CA;Alberta
+Erin Woods;51.021;-113.970;68
+Ermineskin;53.458;-113.504;50
+Erlton;51.028;-114.062;13
+#CA;Manitoba
+Eric Coy;49.853;-97.276;22
+#CA;New Brunswick
+Notre-Dame-des-Érables;47.638;-65.240;8
+#CA;Ontario
+Eringate-Centennial-West Deane;43.658;-79.580;186
+Erin;43.773;-80.064;120
+#CA;Saskatchewan
+Erindale;52.141;-106.570;44
+#CH;Bern
+Erlenbach im Simmental;46.660;7.554;17
+Ersigen;47.094;7.595;15
+Eriswil;47.078;7.851;14
+Erlach;47.042;7.097;11
+Eriz;46.788;7.771;5
+#CH;Solothurn
+Erlinsbach;47.398;8.008;23
+Erschwil;47.374;7.541;9
+#CH;Thurgau
+Erlen;47.548;9.234;31
+Ermatingen;47.671;9.086;25
+#CH;Uri
+Erstfeld;46.819;8.651;39
+#CH;Zurich
+Erlenbach;47.303;8.597;45
+Erlenbach / links des Dorfbachs oberhalb Bahnlinie;47.300;8.602;17
+Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie;47.307;8.603;15
+Erlenbach / links des Dorfbachs unterhalb Bahnlinie;47.301;8.595;7
+Erlenbach / rechts des Dorfbachs unterhalb Bahnlinie;47.305;8.590;6
+#CI;Lacs District
+Erakro;7.429;-4.342;9
+#CI;Lagunes District
+Ery-Makouguié II;5.905;-4.171;43
+#CI;Woroba
+Erémankono;9.085;-6.737;16
+#CL;Araucania
+Ercilla;-38.063;-72.374;85
+#CN;Anhui
+Erlangkou;31.970;118.128;0
+Erba;31.345;118.331;0
+#CN;Chongqing
+Erping;29.899;106.157;78
+#CN;Gansu
+Erlang;33.839;105.588;50
+#CN;Hebei
+Ershilipu;38.033;114.574;0
+#CN;Heilongjiang
+Erzhan;49.673;126.954;0
+Erhe;45.081;127.311;0
+Erdaohezi;45.108;129.738;0
+Erdaowan;47.959;124.533;0
+Erba;46.113;127.030;0
+Erjing;48.331;126.414;0
+#CN;Henan
+Erlong;33.220;112.185;0
+#CN;Hubei
+Eryan;32.622;110.776;0
+Ercheng;31.293;114.498;0
+#CN;Hunan
+Erfangping;29.288;111.194;0
+Erdu;29.591;111.404;0
+#CN;Inner Mongolia
+Hoh Ereg;41.096;111.441;0
+Erfenzi;41.365;110.727;0
+Eren Gobi;46.183;118.300;0
+Hangu Erhe;48.260;124.462;0
+Kunmi Erdi;48.860;124.123;0
+Erhaodi;41.281;112.453;0
+#CN;Jiangsu
+Erling;31.880;119.596;0
+Erjia;32.023;121.186;0
+#CN;Jiangxi
+Erkou;27.958;117.146;0
+Erdu;27.456;116.172;0
+#CN;Jilin
+Erdaocha;42.867;127.488;0
+Ermi;41.788;125.830;0
+Erdaodianzi;43.142;127.143;0
+Erdaobaihe;42.425;128.110;0
+Erdao;42.698;129.093;0
+Erdaopaozi;42.638;130.472;0
+Erdao;43.864;125.370;0
+#CN;Liaoning
+Erniusuokou;42.766;123.155;0
+Erdao;40.596;122.267;0
+Erjiegou;40.850;122.080;0
+Ertaizi;42.873;124.052;0
+#CN;Qinghai
+Ershilipu;36.709;101.754;0
+#CN;Shaanxi
+Erqu;34.153;108.206;0
+Erdaohe;33.251;106.830;0
+#CN;Tianjin
+Erwangzhuang;39.392;117.354;13
+Erhaoqiao;39.096;117.291;0
+#CN;Xinjiang
+Ertai;46.057;90.151;0
+Erdaoqiao;46.394;83.557;0
+Ergong;43.850;87.567;0
+Erliugong;44.053;87.170;0
+Ershilidian;44.158;86.966;0
+#CN;Zhejiang
+Erjieling;30.948;119.614;0
+#CY;Limassol
+Erími;34.678;32.918;15
+#CY;Nicosia
+Ergátes;35.054;33.243;17
+#DE;Baden-Wurttemberg
+Erbach;48.328;9.888;133
+Dettingen an der Erms;48.531;9.345;93
+Ertingen;48.100;9.467;55
+Erlenbach;49.172;9.268;49
+Erdmannhausen;48.943;9.296;48
+Eriskirch;47.625;9.542;43
+Erolzheim;48.090;10.073;31
+Erligheim;49.023;9.097;27
+Erkenbrechtsweiler;48.557;9.432;21
+Erlenmoos;48.065;9.976;16
+Ersingen;48.293;9.855;12
+#DE;Bavaria
+Ergolding;48.577;12.171;114
+Erlenbach am Main;49.803;9.163;97
+Ergoldsbach;48.693;12.204;75
+Markt Erlbach;49.494;10.653;57
+Erdweg;48.332;11.303;56
+Erbendorf;49.840;12.046;54
+Erkheim;48.037;10.336;30
+Erlenbach;49.979;9.645;24
+Ering;48.299;13.150;19
+Eresing;48.087;11.024;17
+Erlabrunn;49.860;9.844;16
+Ernsgaden;48.733;11.583;14
+Erlbach;48.300;12.783;12
+Ergersheim;49.517;10.333;12
+Erharting;48.283;12.583;9
+Ermershausen;50.208;10.626;6
+#DE;Brandenburg
+Erkner;52.420;13.754;117
+#DE;Hesse
+Erbach;49.661;8.994;138
+Erlensee;50.163;8.978;127
+Erzhausen;49.955;8.648;73
+Erfelden;49.836;8.468;47
+#DE;Lower Saxony
+Erkerode;52.205;10.710;11
+#DE;North Rhine-Westphalia
+Erndtebrück;50.989;8.253;77
+#DE;Rheinland-Pfalz
+Erpel;50.583;7.233;26
+Erbes-Büdesheim;49.754;8.031;14
+Erfweiler;49.157;7.812;12
+Erpolzheim;49.489;8.225;12
+Erzenhausen;49.500;7.617;7
+Erlenbach;49.111;8.187;7
+Erdesbach;49.574;7.442;7
+Ernst;50.150;7.233;6
+Ernzen;49.843;6.424;4
+Erden;49.983;7.017;4
+Erbach;50.033;7.683;2
+Ergeshausen;50.272;7.943;1
+Ersfeld;50.700;7.517;1
+#DE;Saxony
+Brand-Erbisdorf;50.866;13.323;113
+Erlau;51.009;12.945;36
+Erlbach;50.317;12.367;19
+Erlabrunn;50.473;12.707;10
+#DE;Saxony-Anhalt
+Ermlitz;51.392;12.159;15
+Erxleben;52.218;11.242;13
+Erdeborn;51.476;11.635;11
+Erxleben;52.751;11.765;5
+#DE;Schleswig-Holstein
+Erfde;54.309;9.319;21
+#DE;Thuringia
+Ernstroda;50.865;10.621;10
+Erbenhausen;50.567;10.150;6
+Ernsee;50.878;12.039;6
+Ershausen;51.257;10.161;0
+#ES;Aragon
+Erla;42.117;-0.950;4
+#ES;Basque Country
+Erandiogoikoa;43.308;-2.954;10
+Errigoiti;43.317;-2.717;0
+Errezil;43.165;-2.174;0
+#ES;Castille and León
+Palazuelos de Eresma;40.931;-4.061;28
+La Ercina;42.813;-5.218;7
+Hontanares de Eresma;40.983;-4.204;3
+Yanguas de Eresma;41.072;-4.239;2
+Roda de Eresma;41.029;-4.181;1
+#ES;Castille-La Mancha
+Erustes;39.957;-4.497;2
+#ES;Navarre
+Ermitagaña;42.811;-1.664;172
+Olite-Erriberri;42.480;-1.652;34
+Erroibar;42.950;-1.450;7
+Eratsun;43.083;-1.800;0
+#FR;Auvergne-Rhône-Alpes
+Érôme;45.121;4.820;7
+#FR;Brittany
+Ergué-Gabéric;47.997;-4.024;73
+Erquy;48.631;-2.465;37
+Erdeven;47.642;-3.157;27
+Saint-Erblon;48.020;-1.652;24
+Erbrée;48.098;-1.125;17
+Ercé-près-Liffré;48.256;-1.517;15
+Ercé-en-Lamée;47.830;-1.560;13
+Éréac;48.275;-2.347;6
+#FR;Grand Est
+Erstein;48.424;7.663;96
+Serémange-Erzange;49.321;6.091;40
+Ernolsheim-Bruche;48.565;7.565;18
+Ervy-le-Châtel;48.041;3.910;12
+Ergersheim;48.570;7.528;10
+Errouville;49.416;5.903;7
+Ernolsheim-lès-Saverne;48.792;7.381;6
+Ernestviller;49.068;6.965;5
+#FR;Hauts-de-France
+Erquinghem-Lys;50.676;2.845;46
+Saint-Erme-Outre-et-Ramecourt;49.515;3.841;19
+Ercuis;49.235;2.304;15
+Erre;50.363;3.316;14
+Ermenonville;49.126;2.698;9
+Erchin;50.317;3.167;7
+Ercheu;49.702;2.941;7
+Erquery;49.409;2.457;6
+Éragny-sur-Epte;49.315;1.775;6
+#FR;Normandy
+Saint-Hilaire-sur-Erre;48.312;0.739;5
+#FR;Occitanie
+Err;42.442;2.033;6
+Ercé;42.850;1.289;5
+#FR;Pays de la Loire
+Nort-sur-Erdre;47.440;-1.499;65
+Sucé-sur-Erdre;47.333;-1.533;63
+Ernée;48.297;-0.933;61
+Mûrs-Erigné;47.396;-0.553;54
+Erbray;47.656;-1.318;26
+Bourg de Joué-sur-Erdre;47.496;-1.420;18
+Trans-sur-Erdre;47.477;-1.374;7
+#GB;England
+Erith;51.483;0.175;98
+Milton Ernest;52.193;-0.511;8
+High Ercall;52.754;-2.602;7
+Erlestoke;51.285;-2.054;0
+#GB;Scotland
+Port Erroll;57.414;-1.846;16
+Errol;56.392;-3.213;14
+#GR;Attica
+Erythrés;38.217;23.322;26
+Ergatikés Katoikíes Attikís;37.717;24.036;8
+#GR;Central Greece
+Erétria;38.401;23.802;42
+Erateiní;38.362;22.228;8
+#GR;East Macedonia and Thrace
+Erateinó;40.950;24.640;6
+#GR;North Aegean
+Eresós;39.170;25.934;13
+#GR;Peloponnese
+Ermióni;37.385;23.247;39
+#GR;South Aegean
+Ermoúpolis;37.445;24.943;114
+#GR;West Macedonia
+Erátyra;40.343;21.513;7
+#GT;Chiquimula
+San Juan Ermita;14.765;-89.430;16
+#HN;Francisco Morazán Department
+La Ermita;14.467;-87.067;25
+#HN;Santa Bárbara Department
+El Ermitano;15.250;-88.683;9
+#HR;County of Osijek-Baranja
+Ernestinovo;45.452;18.659;10
+Erdut;45.526;19.060;6
+#HR;Krapina-Zagorje
+Mala Erpenja;46.096;15.785;5
+#HR;Šibenik-Knin
+Ervenik;44.109;15.941;2
+#HU;Budapest
+Erzsébetváros;47.502;19.072;620
+Csepel-Erdősor;47.407;19.076;100
+Erzsébettelep;47.460;19.183;43
+Erdőskert;47.399;19.205;22
+#HU;Bács-Kiskun
+Érsekcsanád;46.254;18.985;29
+Érsekhalma;46.349;19.122;5
+#HU;Fejér
+Ercsi;47.252;18.896;84
+#HU;Heves County
+Erdőtelek;47.683;20.317;33
+Erdőkövesd;48.033;20.100;6
+#HU;Nógrád
+Érsekvadkert;47.996;19.202;34
+Erdőtarcsa;47.764;19.539;5
+#HU;Pest County
+Erdőkertes;47.673;19.308;101
+#HU;Tolna County
+Értény;46.611;18.133;7
+#ID;East Nusa Tenggara
+Era;-8.326;123.111;0
+#IL;Southern District
+Erez;31.560;34.567;7
+#IM;Port Erin
+Port Erin;54.085;-4.751;35
+#IN;Kerala
+Eravu;10.490;76.135;44
+#IN;Odisha
+Erei;21.087;86.527;79
+#IN;Rajasthan
+Era;25.023;74.582;12
+#IN;Tamil Nadu
+Erumaippatti;11.147;78.290;121
+Eraniel;8.206;77.317;104
+Erumāpālaiyam;11.632;78.170;102
+Eral;8.626;78.023;95
+Eriyodu;10.517;78.063;89
+Eranāpuram;11.558;77.989;89
+#IR;East Azerbaijan
+Ersī;38.474;45.517;9
+#IT;Apulia
+Erchie;40.436;17.736;85
+#IT;Campania
+Ercolano;40.808;14.350;536
+Varco Notar Ercole;40.347;15.597;9
+#IT;Friuli Venezia Giulia
+Erto;46.276;12.371;3
+#IT;Lazio
+Boville Ernica;41.643;13.473;9
+#IT;Liguria
+Erli;44.137;8.104;2
+#IT;Lombardy
+Eremo;45.131;10.743;52
+Erbusco;45.599;9.972;29
+Ferrera Erbognone;45.115;8.865;10
+Era;46.244;9.395;9
+Erve;45.822;9.453;7
+#IT;Sardinia
+Erula;40.792;8.944;5
+#IT;Sicily
+Cattolica Eraclea;37.441;13.393;39
+Erice;38.038;12.588;6
+#IT;Tuscany
+Porto Ercole;42.402;11.205;27
+#IT;Veneto
+Eraclea;45.578;12.673;41
+Erbè;45.242;10.971;15
+Erbezzo;45.640;11.001;2
+#JP;Hokkaido
+Erimo;42.016;143.149;44
+#KZ;Atyrau Oblisi
+Xamït Erğalïyev awılı;47.353;51.201;35
+#LU;Diekirch
+Erpeldange;49.865;6.115;8
+#LU;Remich
+Erpeldange;49.544;6.327;7
+#LV;Madonas novads
+Ērgļi;56.898;25.637;22
+#MA;Oriental
+Ain Erreggada;34.933;-2.230;29
+#MK;Prilep
+Erekovci;41.213;21.483;7
+#MN;Bayankhongor
+Erdenetsogt;46.418;100.822;0
+#MN;Bulgan
+Erhet;48.274;102.981;0
+#MN;East Aimak
+Ereencav;49.881;115.725;0
+#MN;East Gobi Aymag
+Ergel;43.150;109.133;29
+#MN;Hentiy
+Ulaan-Ereg;46.900;109.750;0
+#MN;Khövsgöl Province
+Erdenet;48.949;99.537;0
+#MN;Ömnögovĭ
+Erdenetsogt;42.972;106.119;0
+#MX;Chiapas
+Aurora Ermita;17.236;-92.874;11
+#MX;Guanajuato
+La Ermita;20.415;-101.991;8
+La Erre;21.100;-100.915;6
+San Ernesto;21.141;-100.545;6
+#MX;Michoacán
+Erongarícuaro;19.589;-101.721;26
+La Ermita (Nueva Jerusalén);19.074;-101.507;25
+Fraccionamiento Laureles Eréndira;19.772;-101.131;13
+Colonia Eréndira;19.820;-101.873;9
+Villa Eréndira;19.174;-101.891;7
+Fraccionamiento Villa Tzipekua (Fraccionamiento Erandeni 3);19.749;-101.183;7
+Campestre Erandeni [Club];19.754;-101.188;5
+#MX;México
+Colonia Ermita;19.943;-99.196;8
+#MX;Oaxaca
+La Erradura;15.834;-96.335;11
+#MX;Puebla
+Eréndira;19.153;-97.766;7
+La Ermita;19.119;-97.787;6
+#MX;Veracruz
+El Ermitaño;20.207;-97.511;6
+#MX;Zacatecas
+Ermita de Guadalupe;22.587;-103.032;24
+Ermita de los Correas;22.907;-103.016;10
+#NL;Drenthe
+Emmer-Erfscheidenveen;52.807;6.989;19
+#NL;Gelderland
+Ermelo;52.298;5.622;103
+#NL;North Brabant
+Erp;51.600;5.607;36
+#PA;Panamá Oeste Province
+La Ermita;8.461;-80.071;4
+#PH;Eastern Visayas
+Erenas;12.425;124.324;22
+#PH;Mimaropa
+Eraan;9.063;117.702;53
+#PH;Western Visayas
+Ermita;10.900;122.717;23
+#PT;Lisbon
+Ericeira;38.963;-9.416;75
+#PT;Setúbal
+Ermidas;38.000;-8.380;20
+#PT;Viseu
+Ervedosa do Douro;41.166;-7.473;13
+#RO;Iași County
+Erbiceni;47.267;27.233;57
+#RO;Mureș County
+Ernei;46.605;24.641;51
+Eremitu;46.667;24.933;38
+#RO;Satu Mare County
+Eriu-Sâncrai;47.583;22.667;7
+#RS;Vojvodina
+Erdevik;45.117;19.409;27
+#RU;Dagestan
+Erpeli;42.806;46.977;36
+#RU;Karachayevo-Cherkesiya Republic
+Erken-Shakhar;44.378;41.958;0
+#RU;Republic of Tyva
+Erzin;50.260;95.162;30
+#RU;Vladimir Oblast
+Erleks;55.602;40.385;7
+#RU;Voronezh Oblast
+Ertil’;51.838;40.802;126
+#SE;Stockholm
+Eriksberg;59.242;17.816;32
+#SE;Västerbotten
+Ersmark;63.883;20.317;16
+Ersmark;64.848;20.896;9
+#SE;Västra Götaland
+Eriksbo;57.771;12.042;26
+#TN;Medenine Governorate
+Erriadh;33.821;10.854;144
+#TN;Sidi Bouzid Governorate
+Er Regueb;34.859;9.787;114
+#TR;Adıyaman Province
+Erikli;37.868;38.804;17
+#TR;Antalya
+Erentepe;36.416;30.362;6
+#TR;Aydın
+Erbeyli;37.866;27.679;11
+#TR;Ağrı
+Mehmet Akif Ersoy;39.714;43.073;76
+Ergeçli;39.033;42.823;11
+Ergözü;39.743;42.794;8
+#TR;Balıkesir
+Ertuğrul;39.576;27.707;0
+#TR;Batman
+Erköklü;37.862;41.144;11
+#TR;Bitlis
+Erler;38.484;41.728;9
+#TR;Gaziantep
+Erikli;37.203;37.285;11
+#TR;Iğdır
+Ergenekon;39.970;44.182;17
+Mehmet Akif Ersoy Mahallesi;39.947;44.093;13
+#TR;Kars Province
+Erenler;40.337;42.585;7
+#TR;Kayseri
+Erkilet;38.820;35.440;0
+#TR;Kütahya
+Erdoğmuş;38.953;29.409;13
+#TR;Mardin
+Eryeri;37.293;40.746;9
+#TR;Muş
+Erentepe;39.009;42.044;0
+#TR;Sakarya
+Erenler;40.755;30.393;0
+#TR;Siirt
+Eruh;37.749;42.180;79
+Erdurağı;37.901;41.577;9
+Erenkaya;37.635;42.063;6
+#TR;Sinop
+Erfelek;41.879;34.918;36
+#TR;Tekirdağ
+Marmara Ereğlisi;40.969;27.955;110
+#TR;Van
+Erçek;38.651;43.644;0
+#TW;Taiwan
+Ershui;23.810;120.617;141
+#US;Colorado
+Erie;40.050;-105.050;214
+#US;Illinois
+Erie;41.656;-90.079;16
+#US;Kansas
+Erie;37.568;-95.243;11
+#US;Louisiana
+Erwinville;30.531;-91.408;22
+Erath;29.958;-92.036;21
+#US;Massachusetts
+Erving;42.600;-72.398;15
+#US;New Jersey
+Erma;38.988;-74.902;21
+#US;New York
+Lake Erie Beach;42.624;-79.067;39
+#US;North Carolina
+Erwin;35.327;-78.676;47
+#US;Oklahoma
+Erick;35.215;-99.866;11
+#US;Tennessee
+Erwin;36.145;-82.417;60
+Erin;36.318;-87.695;13
+#US;Utah
+Erda;40.613;-112.304;46
+#US;Washington
+Erlands Point-Kitsap Lake;47.597;-122.702;29
+#VU;Shefa
+Eratap;-17.786;168.363;76
+#XK;
+Gropa e Erenikut;42.522;20.169;40
+
+ereban;Yerevan;AM
+erebuni;Yerevan;AM
+erehvan;Yerevan;AM
+ereun;Yerevan;AM
+erevan;Yerevan;AM
+erewan;Yerevan;AM
+erivan;Yerevan;AM
+eriwan;Yerevan;AM
+eruandawan;Yerevan;AM
+ervandavan;Yerevan;AM
+erywan;Yerevan;AM
+erika;Arica;CL
+erdos;Ordos;CN
+ermenistan;Armenia;CO
+erfesfurt a;Erfurt;DE
+erfordia;Erfurt;DE
+erpesforth a;Erfurt;DE
+erphesfurt a;Erfurt;DE
+erphord a;Erfurt;DE
+erphourte;Erfurt;DE
+erpisfurt;Erfurt;DE
+erpsfordia a;Erfurt;DE
+erpsfurd a;Erfurt;DE
+erapharta;Erfurt;DE
+eraphurta;Erfurt;DE
+er rashid;Rosetta;EG
+eruche;Elche;ES
+erusagem;Jerusalem;IL
+erusalim;Jerusalem;IL
+erucalem;Jerusalem;IL
+erusaremu;Jerusalem;IL
+eroda;Erode;IN
+eruru;Eluru;IN
+ernakulam;Kochi;IN
+ermpil;Erbil;IQ
+er ramadi;Ramadi;IQ
+erdebil;Ardabīl;IR
+ertepil;Ardabīl;IR
+erroma;Rome;IT
+er russajfa;Russeifa;JO
+erudoretto;Eldoret;KE
+ermosijo;Hermosillo;MX
+ermosil o;Hermosillo;MX
+ermosilo;Hermosillo;MX
+ermosilio;Hermosillo;MX
+erumoshijo;Hermosillo;MX
+er rijad;Riyadh;SA
+er riyad;Riyadh;SA
+er riadi;Riyadh;SA
+eruobeido;El Obeid;SD
+erufasha;El Fasher;SD
+erudain;El Daein;SD
+erserum;Erzurum;TR
+erzeroum;Erzurum;TR
+erzerum;Erzurum;TR
+erzirom;Erzurum;TR
+erzirum;Erzurum;TR
+erajuruma;Erzurum;TR
+eruzurumu;Erzurum;TR
+erazu;Elazığ;TR
+eractum;Rivne;UA
+erving;Irving;US
+ervajn;Irvine;US
+er wan;Irvine;US

@@ -1,0 +1,255 @@
+#AL;Korçë County
+Vreshtas;40.797;20.777;0
+#AL;Tirana
+Vrap;41.148;19.788;30
+#AL;Vlorë County
+Vranisht;40.210;19.691;0
+#BA;Federation of B&H
+Vrnograč;45.164;15.954;69
+#BA;Srpska
+Krupa na Vrbasu;44.619;17.144;13
+#BE;Flanders
+Onze-Lieve-Vrouw-Waver;51.063;4.579;56
+Vrasene;51.221;4.191;41
+Vremde;51.175;4.523;26
+Vreren;50.752;5.496;21
+Vroenhoven;50.826;5.640;16
+Onze-Lieve-Vrouw-Lombeek;50.820;4.110;9
+#CZ;Carlsbad Region
+Vřesová;50.259;12.696;5
+#CZ;Central Bohemia
+Vrdy;49.922;15.472;30
+Vrané nad Vltavou;49.936;14.377;27
+Vraňany;50.317;14.362;10
+Kropáčova Vrutice;50.331;14.717;9
+Vrchotovy Janovice;49.667;14.578;9
+Vráž;49.983;14.129;9
+Vraný;50.327;14.017;7
+#CZ;Hradec Králové Region
+Vrchlabí;50.627;15.609;120
+#CZ;Moravian-Silesian Region
+Vratimov;49.770;18.310;75
+Vrbno pod Pradědem;50.121;17.383;46
+Vřesina;49.824;18.126;28
+Vřesina;49.946;18.190;17
+Vrbice;49.883;18.317;15
+Vražné;49.628;17.866;8
+Vršovice;49.885;17.935;5
+#CZ;Olomouc Region
+Vrahovice;49.485;17.151;34
+Vrbátky;49.508;17.200;17
+Vranovice-Kelčice;49.403;17.106;6
+Vrchoslavice;49.333;17.218;6
+Vřesovice;49.402;17.139;6
+#CZ;Pardubice Region
+Vraclav;49.968;16.090;8
+#CZ;Plzeň Region
+Vrhaveč;49.346;13.296;8
+#CZ;South Bohemian Region
+Vráto;48.987;14.527;5
+#CZ;South Moravian
+Vracov;48.975;17.211;45
+Vranovice;48.966;16.607;25
+Vrbovec;48.800;16.101;11
+Vrbice;48.915;16.898;11
+Vranov nad Dyjí;48.895;15.813;9
+Vřesovice;49.059;17.215;6
+Vranov;49.309;16.614;6
+Hrubá Vrbka;48.872;17.477;6
+#CZ;Ústí nad Labem Region
+Vroutek;50.180;13.380;19
+Vrchoslav;50.678;13.847;7
+#DE;Lower Saxony
+Vrees;52.886;7.772;16
+#DK;North Denmark
+Vrå;57.354;9.942;27
+#FR;Brittany
+La Vraie-Croix;47.690;-2.544;11
+Saint-Vran;48.238;-2.442;7
+#FR;Centre-Val de Loire
+Vrigny;48.080;2.250;6
+#FR;Grand Est
+Vrigne-aux-Bois;49.737;4.856;36
+Gironcourt-sur-Vraine;48.311;5.933;10
+#FR;Hauts-de-France
+Vred;50.395;3.230;15
+Vaulx-Vraucourt;50.149;2.908;11
+Vron;50.315;1.755;7
+#FR;Normandy
+Le Vrétot;49.452;-1.710;5
+#FR;Pays de la Loire
+Vritz;47.581;-1.070;9
+#FR;Île-de-France
+Saint-Vrain;48.543;2.333;28
+#GR;Attica
+Vraná;38.125;23.952;11
+#GR;Central Greece
+Megáli Vrísi;38.894;22.475;10
+#GR;Central Macedonia
+Krýa Vrýsi;40.687;22.305;73
+Néa Vrasná;40.706;23.698;18
+Vrontoú;40.194;22.432;18
+Vrysáki;40.620;22.404;7
+Vrástama;40.372;23.536;7
+Vrachiá;40.663;22.641;6
+#GR;Crete
+Vrýses;35.204;24.636;9
+Vrýses;35.376;24.201;7
+#GR;East Macedonia and Thrace
+Kalí Vrýsi;41.147;23.907;12
+#GR;North Aegean
+Vrontádos;38.409;26.129;53
+Vrísa;39.040;26.201;6
+#GR;Peloponnese
+Vrakháti;37.959;22.806;36
+Kyrás Vrýsi;37.913;22.987;11
+#GR;Thessaly
+Krýa Vrýsi;39.324;21.874;5
+#GR;West Greece
+Vrachnaíika;38.107;21.479;48
+Vrachnaíika;38.163;21.667;26
+Vrína;37.569;21.638;9
+#GY;Essequibo Islands-West Demerara
+Vreed-en-Hoop;6.811;-58.194;31
+#HR;Bjelovar-Bilogora
+Vrbovac Podborski;45.592;17.252;5
+#HR;Brod-Posavina
+Gornja Vrba;45.155;18.066;17
+Vrpolje;45.211;18.406;14
+Vrbova;45.219;17.578;7
+Vranovci;45.184;18.091;6
+Donja Vrba;45.166;18.107;5
+Vrbje;45.188;17.419;4
+#HR;County of Osijek-Baranja
+Vrbica;45.306;18.558;6
+#HR;Istria
+Vrsar;45.149;13.605;15
+Vrvari;45.224;13.635;10
+#HR;Lika-Senj
+Vrhovine;44.852;15.419;2
+#HR;Međimurje
+Vratišinec;46.478;16.458;12
+#HR;Primorje-Gorski Kotar
+Vrbovsko;45.369;15.078;13
+Vrh;45.050;14.530;9
+Vrbnik;45.076;14.672;9
+#HR;Sisak-Moslavina
+Vrginmost;45.353;15.866;9
+#HR;Split-Dalmatia
+Vrgorac;43.206;17.371;21
+Vranjic;43.533;16.467;11
+Seget Vranjica;43.510;16.187;10
+Vrlika;43.908;16.398;7
+Vrboska;43.182;16.671;5
+#HR;Varaždin
+Gornje Vratno;46.358;16.146;13
+Vrbanovec;46.265;16.520;6
+#HR;Vukovar-Srijem
+Vrbanja;44.981;18.927;16
+#HR;Zadar
+Vrsi;44.265;15.232;16
+Vrana;43.956;15.562;8
+#HR;Zagreb County
+Vrbovec;45.883;16.422;46
+Luka Vrbovečka;45.878;16.382;7
+#HR;Šibenik-Knin
+Vrpolje;43.676;16.012;7
+#IL;Northern District
+Kfar Vradim;32.994;35.278;55
+#ME;Tuzi Municipality
+Vranj;42.326;19.298;9
+#MK;Gostivar
+Vrutok;41.769;20.839;60
+#MK;Jegunovce
+Vratnica;42.143;21.117;37
+#MK;Kichevo
+Vraneštica;41.445;21.027;13
+#MK;Vrapchishte
+Vrapčište;41.835;20.886;87
+#NL;Drenthe
+Vries;53.074;6.578;39
+#NL;Friesland
+Vrouwenparochie;53.279;5.700;7
+#NL;Gelderland
+Vredenburg;51.954;5.903;44
+#NL;Limburg
+Vrieheide;50.922;5.967;15
+#NL;Overijssel
+Vriezenveen;52.408;6.622;123
+Vroomshoop;52.461;6.565;85
+Westerhaar-Vriezenveensewijk;52.456;6.624;45
+#NL;South Holland
+Vreewijk;51.884;4.520;137
+#NL;Utrecht
+Vreeswijk;52.011;5.093;35
+Vreeland;52.230;5.032;16
+#NL;Zeeland
+Vrouwenpolder;51.577;3.615;8
+#RO;Arges
+Vrănești;44.846;25.007;12
+#RO;Caraș-Severin County
+Vrani;45.038;21.492;12
+Vrăniuț;45.001;21.550;5
+#RO;Mehedinți County
+Vrata;44.192;22.849;19
+#RO;Vrancea
+Vrâncioaia;45.850;26.733;30
+#RS;Central Serbia
+Vrnjačka Banja;43.627;20.896;102
+Vrčin;44.668;20.593;91
+Vranić;44.602;20.329;30
+Vranjska Banja;42.555;21.992;0
+Vračar;44.793;20.475;0
+#RS;Vojvodina
+Vrdnik;45.122;19.792;37
+Vrbica;46.006;20.313;7
+#SE;Jönköping
+Vrigstad;57.350;14.467;15
+#SE;Södermanland
+Vrena;58.861;16.699;6
+#SE;Örebro
+Vretstorp;59.033;14.867;9
+#SI;Municipality of Horjul
+Vrzdenec;46.020;14.271;5
+#SI;Municipality of Kamnik
+Vrhpolje pri Kamniku;46.233;14.633;7
+#SI;Municipality of Vipava
+Vrhpolje;45.864;13.961;5
+#SI;Municipality of Vransko
+Vransko;46.244;14.951;8
+#SI;Municipality of Vrhnika
+Vrhnika;45.964;14.295;84
+Stara Vrhnika;45.974;14.281;7
+#SI;Municipality of Šempeter–Vrtojba
+Vrtojba;45.913;13.634;26
+#SI;Municipality of Žalec
+Vrbje;46.250;15.150;6
+#SK;Nitra Region
+Vráble;48.244;18.308;84
+#SK;Prešov Region
+Vrbov;49.088;20.425;15
+#SK;Trenčín Region
+Vrbovce;48.799;17.469;14
+#SK;Trnava Region
+Vrbové;48.620;17.723;56
+Vrakúň;47.943;17.601;28
+Vrádište;48.824;17.191;9
+Hradište pod Vrátnom;48.627;17.488;7
+#SK;Žilina Region
+Vrútky;49.113;18.917;74
+#UA;Luhansk
+Vrubivskyi;48.436;39.106;13
+Vrubivka;48.764;38.383;9
+#UA;Mykolaiv
+Vradiyivka;47.864;30.589;80
+
+vrh bosna;Sarajevo;BA
+vratislav;Wrocław;PL
+vroclau;Wrocław;PL
+vroclav;Wrocław;PL
+vrocuav;Wrocław;PL
+vroklave;Wrocław;PL
+vroslav;Wrocław;PL
+vrotslav;Wrocław;PL
+vruoclavs;Wrocław;PL
+vrotsavapha;Wrocław;PL

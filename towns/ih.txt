@@ -1,0 +1,57 @@
+#BG;Sofia
+Ihtiman;42.438;23.816;142
+#DE;Baden-Wurttemberg
+Ihringen;48.043;7.648;58
+#DE;Bavaria
+Ihrlerstein;48.933;11.867;44
+#DE;Brandenburg
+Ihlow;51.867;13.338;8
+#DE;Hesse
+Ihringshausen;51.352;9.527;63
+#DE;Lower Saxony
+Ihlienworth;53.740;8.919;18
+#IL;Central District
+Giv‘at H̱ayyim Iẖud;32.400;34.933;13
+#IL;Northern District
+Ashdot Ya‘aqov Iẖud;32.658;35.581;10
+#JP;Okinawa
+Iheya;27.019;127.974;12
+#MA;Oriental
+Bouizazarene Ihaddadene;35.158;-2.974;143
+#MN;Central Aimak
+Ihsüüj;48.226;106.292;0
+#MN;Ömnögovĭ
+Ihbulag;43.200;107.200;0
+#MX;Michoacán
+Ihuatzio;19.566;-101.618;36
+#MX;Oaxaca
+San Juan Ihualtepec;17.740;-98.289;4
+#NG;Imo State
+Iho;5.582;7.099;78
+#PE;Lima region
+Ihuari;-11.189;-76.951;4
+#PG;Gulf Province
+Ihu;-7.896;145.394;7
+#SI;Municipality of Domžale
+Ihan;46.121;14.620;8
+#SK;Prešov Region
+Ihľany;49.181;20.541;16
+#SY;Idlib
+Iḩsim;35.721;36.556;0
+#TR;Afyonkarahisar Province
+İhsaniye;39.029;30.416;58
+#TR;Düzce
+İhsaniye;40.847;31.083;8
+#TR;Istanbul
+İhsaniye;41.251;28.360;17
+#TR;Kastamonu
+İhsangazi;41.204;33.555;30
+#TR;Kocaeli
+İhsaniye;40.691;29.835;92
+#TR;Zonguldak Province
+İhsanoğlu;41.532;32.193;7
+#UA;Dnipropetrovsk
+Ihren;48.476;35.158;221
+
+ihing;Yixing;CN
+ihanoveri;Hannover;DE

@@ -1,0 +1,1308 @@
+#AI;The Quarter
+The Quarter;18.208;-63.042;0
+#AL;Durrës County
+Thumanë;41.547;19.678;107
+#AT;Lower Austria
+Laa an der Thaya;48.717;16.383;48
+Theresienfeld;47.850;16.233;43
+Waidhofen an der Thaya;48.817;15.283;41
+Raabs an der Thaya;48.850;15.500;8
+Thaya;48.855;15.289;7
+Thernberg;47.650;16.183;7
+Thenneberg;48.017;15.966;6
+Theiss;48.398;15.691;6
+Waldkirchen an der Thaya;48.933;15.350;5
+Thomasberg;47.567;16.133;4
+#AT;Salzburg
+Thalgau;47.841;13.253;26
+Thumersbach;47.330;12.817;11
+Sankt Jakob am Thurn;47.733;13.100;5
+Thor;47.422;12.843;5
+Thomatal;47.067;13.750;3
+#AT;Styria
+Thal;47.076;15.361;26
+Thörl;47.520;15.223;2
+#AT;Tyrol
+Thaur;47.295;11.475;44
+Brixen im Thale;47.450;12.250;27
+Thurn;46.851;12.769;3
+Thiersee;47.594;12.118;0
+#AT;Upper Austria
+Thalheim bei Wels;48.150;14.033;46
+Thaling;48.175;14.471;9
+Thening;48.255;14.168;8
+#AT;Vorarlberg
+Thüringen;47.200;9.767;23
+Thüringerberg;47.214;9.785;7
+#AU;Australian Capital Territory
+Theodore;-35.450;149.120;37
+#AU;New South Wales
+The Ponds;-33.702;150.911;116
+Thornleigh;-33.732;151.079;84
+Thurgoona;-36.036;146.996;84
+Thornton;-32.783;151.633;79
+Thirroul;-34.316;150.921;59
+The Entrance;-33.339;151.498;40
+Thirlmere;-34.205;150.568;40
+The Oaks;-34.080;150.570;25
+The Rocks;-33.859;151.208;21
+The Hill;-32.931;151.778;18
+Mount Saint Thomas;-34.443;150.872;15
+The Entrance North;-33.336;151.503;14
+The Rock;-35.273;147.114;12
+The Junction;-32.938;151.759;10
+Theresa Park;-34.007;150.635;5
+Tharbogang;-34.266;145.993;5
+#AU;Northern Territory
+The Gap;-23.713;133.874;23
+The Gardens;-12.449;130.837;9
+The Narrows;-12.426;130.860;6
+#AU;Queensland
+The Gap;-27.442;152.939;164
+Thornlands;-27.558;153.265;145
+The Range;-23.392;150.496;56
+Thorneside;-27.488;153.198;37
+Thabeban;-24.900;152.350;30
+Thursday Island;-10.583;142.219;28
+The Gemfields;-23.530;147.797;19
+The Palms;-26.205;152.586;10
+Thagoona;-27.633;152.633;10
+Thangool;-24.486;150.574;8
+The Caves;-23.183;150.467;7
+The Leap;-21.083;149.017;6
+Theodore;-24.946;150.074;5
+The Dawn;-26.242;152.679;5
+#AU;South Australia
+Thebarton;-34.915;138.572;14
+Thevenard;-32.146;133.649;5
+#AU;Victoria
+Thomastown;-37.683;145.017;202
+Thornbury;-37.758;145.006;190
+The Basin;-37.850;145.317;45
+Thomson;-38.170;144.379;16
+The Patch;-37.892;145.402;10
+#AU;Western Australia
+Thornlie;-32.060;115.955;237
+The Vines;-31.755;116.002;48
+#BD;Dhaka Division
+Mirpur Model Thana;23.809;90.361;5465
+#BE;Wallonia
+Thuin;50.339;4.286;147
+Theux;50.533;5.812;116
+Thimister;50.655;5.864;33
+Thulin;50.430;3.740;26
+Thy-le-Château;50.282;4.430;24
+Thommen;50.219;6.074;23
+Thiméon;50.490;4.429;21
+Thieu;50.474;4.093;20
+Thuillies;50.299;4.333;20
+Thorembais-Saint-Trond;50.635;4.784;17
+Thisnes;50.666;5.044;15
+Thiaumont;49.715;5.731;11
+Thieusies;50.515;4.049;10
+Thorembais-les-Béguines;50.658;4.818;9
+Thon;50.464;5.014;8
+Oignies-en-Thiérache;50.023;4.639;8
+Thieulain;50.618;3.605;8
+Thirimont;50.260;4.236;7
+Petit-Thier;50.307;5.968;6
+Thines;50.597;4.369;6
+Biesme-sous-Thuin;50.322;4.309;6
+Vyle-et-Tharoul;50.445;5.262;5
+Thoricourt;50.611;3.950;5
+#BQ;Saba
+The Bottom;17.627;-63.250;5
+#BR;Minas Gerais
+São Thomé das Letras;-21.722;-44.985;69
+#BR;Rondônia
+Theobroma;-10.239;-62.358;81
+#CA;Alberta
+The Hamptons;53.488;-113.676;94
+Thorncliffe;51.103;-114.067;87
+Thorncliff;53.515;-113.624;35
+Three Hills;51.700;-113.269;31
+Thorsby;53.233;-114.052;10
+#CA;British Columbia
+Thompson;49.167;-123.167;150
+#CA;Manitoba
+Thompson;55.743;-97.856;137
+The Pas;53.822;-101.245;55
+#CA;New Brunswick
+Three Rivers;45.912;-65.152;40
+#CA;Newfoundland and Labrador
+The Park;47.519;-52.792;24
+#CA;Nova Scotia
+Thornhill;44.603;-63.611;22
+#CA;Ontario
+Thunder Bay;48.382;-89.250;1088
+The Beaches;43.674;-79.295;216
+Thorncliffe Park;43.708;-79.350;211
+The Glebe;45.404;-75.690;131
+Thistletown-Beaumond Heights;43.738;-79.563;104
+The Blue Mountains;44.558;-80.458;94
+Thamesford;43.057;-80.999;26
+Thessalon;46.250;-83.567;12
+#CA;Prince Edward Island
+Three Rivers;46.184;-62.568;79
+#CA;Quebec
+Saint-Thomas;46.017;-73.349;32
+Thurso;45.600;-75.249;25
+Sainte-Thècle;46.817;-72.499;13
+Saint-Théophile;45.933;-70.482;7
+Thorne;45.741;-76.390;5
+#CA;Saskatchewan
+The Willows;52.077;-106.650;8
+#CH;Aargau
+Thalheim;47.435;8.100;8
+#CH;Basel-Landschaft
+Therwil;47.499;7.557;96
+#CH;Bern
+Thierachern;46.753;7.574;20
+#CH;Geneva
+Thônex;46.188;6.199;131
+#CH;Grisons
+Thusis;46.697;9.439;26
+#CH;Saint Gallen
+Thal;47.467;9.566;64
+#CH;Schaffhausen
+Thayngen;47.747;8.707;41
+#CH;Thurgau
+Thundorf;47.546;8.964;12
+#CH;Vaud
+Thierrens;46.704;6.755;6
+#CH;Zurich
+Thalwil;47.292;8.564;133
+Thalwil / Dorfkern;47.290;8.566;68
+Thalwil / See;47.294;8.569;19
+Thalwil / Nord;47.297;8.556;18
+Thalwil / Berg;47.292;8.556;16
+Thalwil / Süd;47.285;8.570;13
+#CO;San Andres y Providencia
+The Mountain;13.374;-81.361;24
+#DE;Bavaria
+Thannhausen;48.283;10.469;63
+Thalmässing;49.088;11.222;54
+Thurnau;50.025;11.393;45
+Thyrnau;48.617;13.533;41
+Thierhaupten;48.565;10.909;38
+Thalmassing;48.912;12.155;33
+Thüngersheim;49.878;9.849;27
+Thurmansbang;48.766;13.316;25
+Theilheim;49.754;10.031;23
+Thiersheim;50.076;12.127;21
+Thüngen;49.941;9.859;14
+Thierstein;50.106;12.102;13
+Theisseil;49.690;12.227;13
+Thundorf in Unterfranken;50.201;10.319;12
+Thanstein;49.383;12.467;10
+Thaining;47.973;10.958;9
+#DE;Lower Saxony
+Thedinghausen;52.962;9.021;47
+Thuine;52.498;7.490;20
+Thune;52.333;10.510;15
+Thomasburg;53.232;10.658;13
+#DE;Mecklenburg-Vorpommern
+Thulendorf;54.095;12.303;5
+Thelkow;54.036;12.560;5
+#DE;Rheinland-Pfalz
+Thaleischweiler-Fröschen;49.267;7.583;35
+Thalfang;49.750;7.000;18
+Thür;50.357;7.277;14
+Thomm;49.741;6.805;10
+Thalhausen;50.500;7.583;7
+Theisbergstegen;49.518;7.449;7
+Thallichtenberg;49.558;7.351;6
+Sankt Thomas;50.067;6.600;3
+Thörnich;49.834;6.838;2
+Thörlingen;50.133;7.533;1
+#DE;Saarland
+Tholey;49.484;7.037;132
+#DE;Saxony
+Thalheim;50.701;12.850;60
+Thum;50.671;12.951;59
+Tharandt;50.985;13.580;56
+Thallwitz;51.433;12.683;39
+Demitz-Thumitz;51.141;14.247;31
+Thiendorf;51.294;13.741;23
+Theuma;50.470;12.222;11
+Thermalbad Wiesenbad;50.617;13.050;0
+#DE;Saxony-Anhalt
+Thale;51.749;11.041;134
+Theißen;51.087;12.107;20
+Thalheim;51.653;12.228;16
+Thießen;51.956;12.299;7
+Theeßen;52.240;12.049;5
+#DE;Schleswig-Holstein
+Schnarup-Thumby;54.650;9.650;6
+Thumby;54.586;9.910;5
+Thaden;54.101;9.425;3
+#DE;Thuringia
+Themar;50.505;10.615;31
+Thal;50.917;10.392;20
+Thonhausen;50.833;12.317;7
+Thalwenden;51.350;10.050;4
+Thierschneck;51.033;11.767;1
+#DK;Central Jutland
+Them;56.094;9.549;25
+Thorsø;56.300;9.789;18
+Thyborøn;56.698;8.212;17
+#DK;North Denmark
+Thisted;56.955;8.695;135
+#DK;South Denmark
+Thurø By;55.047;10.664;34
+#FR;Auvergne-Rhône-Alpes
+Thiers;45.857;3.548;137
+Thônes;45.881;6.326;60
+Thyez;46.082;6.538;54
+Thoiry;46.238;5.981;44
+Bourg-de-Thizy;46.034;4.299;29
+Thorens-Glières;45.995;6.246;28
+Thizy-les-Bourgs;46.030;4.313;27
+Thurins;45.682;4.641;26
+Val Thorens;45.298;6.584;25
+Theys;45.301;5.998;17
+Thuellin;45.640;5.508;16
+Thoissey;46.172;4.803;15
+Theizé;45.940;4.616;11
+Thueyts;44.676;4.221;11
+Thil;45.814;5.023;10
+Salins-les-Thermes;45.472;6.531;10
+Les Villards-sur-Thônes;45.914;6.375;10
+Thiel-sur-Acolin;46.523;3.582;9
+Thusy;45.946;5.954;9
+Saint-Jean-de-Tholome;46.113;6.395;8
+Saint-Thibaud-de-Couz;45.501;5.845;8
+Thollon-les-Mémises;46.390;6.714;7
+Thuret;45.969;3.259;7
+Thodure;45.317;5.169;6
+Thiézac;45.015;2.665;6
+Saint-Jean-de-Thurigneux;45.952;4.883;6
+Saint-Thomas-la-Garde;45.567;4.080;5
+Saint-Thomas-en-Royans;45.049;5.295;5
+#FR;Bourgogne-Franche-Comté
+Thise;47.285;6.081;32
+Romanèche-Thorins;46.184;4.742;17
+Aillant-sur-Tholon;47.874;3.350;15
+Thorigny-sur-Oreuse;48.293;3.401;13
+Thorey-en-Plaine;47.216;5.133;9
+Précy-sous-Thil;47.390;4.308;7
+Poilly-sur-Tholon;47.865;3.394;6
+Theil-sur-Vanne;48.167;3.426;6
+Thoirette;46.270;5.529;6
+#FR;Brittany
+Theix;47.629;-2.651;54
+Saint-Thégonnec;48.520;-3.946;24
+La Chapelle-Thouarault;48.124;-1.866;21
+Saint-Thuriau;48.017;-2.950;20
+Saint-Thurial;48.029;-1.932;18
+Saint-Thonan;48.480;-4.337;12
+Le Theil-de-Bretagne;47.920;-1.430;12
+Saint-Thurien;47.959;-3.625;9
+Saint-Thois;48.165;-3.884;7
+Le Cloître-Saint-Thégonnec;48.480;-3.795;6
+Saint-Thual;48.337;-1.934;6
+Thourie;47.855;-1.481;6
+Théhillac;47.568;-2.116;6
+#FR;Centre-Val de Loire
+Châteauneuf-en-Thymerais;48.581;1.241;25
+Theillay;47.314;2.040;13
+Thésée;47.323;1.309;12
+Thilouze;47.224;0.580;12
+Thiron Gardais;48.317;0.983;12
+Chaumont-sur-Tharonne;47.610;1.905;11
+Thivars;48.379;1.452;10
+Thoré-la-Rochette;47.787;0.964;9
+Thenay;46.631;1.427;9
+Thenay;47.388;1.291;8
+Thénioux;47.256;1.936;6
+Thimory;47.923;2.601;5
+#FR;Grand Est
+Thann;47.808;7.103;84
+Thaon-les-Vosges;48.250;6.417;80
+Le Thillot;47.879;6.763;40
+Thierville-sur-Meuse;49.170;5.353;35
+Vieux-Thann;47.804;7.121;31
+Bitschwiller-lès-Thann;47.830;7.079;22
+Théding;49.128;6.892;21
+Rurange-lès-Thionville;49.276;6.232;17
+Thil;49.473;5.908;16
+Le Tholy;48.082;6.744;16
+Thilay;49.873;4.808;11
+Thonnance-lès-Joinville;48.455;5.173;8
+Puttelange-lès-Thionville;49.485;6.265;8
+Thal-Marmoutier;48.702;7.353;8
+Schweighouse-Thann;47.753;7.166;7
+Thuilley-aux-Groseilles;48.574;5.973;6
+Thiéblemont-Farémont;48.690;4.730;6
+Thiéfosse;47.970;6.731;6
+Saint-Thierry;49.305;3.966;6
+#FR;Hauts-de-France
+Thourotte;49.476;2.882;56
+Thumeries;50.477;3.055;35
+Neuilly-en-Thelle;49.224;2.285;32
+Le Nouvion-en-Thiérache;50.016;3.785;30
+Thiant;50.305;3.448;26
+Le Mesnil-en-Thelle;49.178;2.286;22
+Bailleul-sur-Thérain;49.385;2.223;20
+Milly-sur-Thérain;49.502;1.996;16
+Balagny-sur-Thérain;49.296;2.336;15
+Origny-en-Thiérache;49.893;4.016;15
+Laboissière-en-Thelle;49.293;2.162;13
+Thiverny;49.252;2.436;11
+Thérouanne;50.637;2.258;11
+Thun-Saint-Amand;50.473;3.451;11
+Thélus;50.354;2.801;10
+Crouy-en-Thelle;49.215;2.321;10
+Thiers-sur-Thève;49.153;2.571;10
+Thiennes;50.651;2.467;9
+Fresnoy-en-Thelle;49.200;2.270;9
+Jouy-sous-Thelle;49.334;1.976;9
+Thivencelle;50.440;3.634;9
+Therdonne;49.418;2.158;8
+Mortefontaine-en-Thelle;49.264;2.188;8
+Le Mesnil-Théribus;49.301;1.987;7
+Thiescourt;49.567;2.883;7
+Thury-sous-Clermont;49.358;2.329;6
+Thiembronne;50.621;2.059;6
+Thenelles;49.830;3.466;6
+Ligny-Thilloy;50.085;2.822;5
+Taisnières-en-Thiérache;50.148;3.815;5
+Le Coudray-sur-Thelle;49.306;2.124;5
+#FR;New Aquitaine
+Thouars;46.981;-0.212;115
+Thiviers;45.418;0.921;38
+Châtillon-sur-Thouet;46.663;-0.239;29
+Thuré;46.832;0.459;28
+Mauzé-Thouarsais;46.976;-0.278;21
+Thénezay;46.720;-0.028;15
+Saint-Jean-de-Thouars;46.964;-0.212;14
+Thairé;46.074;-1.003;13
+Thenon;45.137;1.071;13
+Le Thou;46.084;-0.917;12
+Thénac;45.668;-0.654;12
+Thorigné;46.291;-0.251;10
+Azay-sur-Thouet;46.625;-0.351;10
+Thèze;43.476;-0.349;8
+Thurageau;46.769;0.242;7
+Brion-près-Thouet;47.053;-0.187;7
+#FR;Normandy
+Le Theil-Bocage;48.883;-0.717;20
+Thury-Harcourt;48.984;-0.475;19
+Le Thuit-Signol;49.265;0.939;19
+Saint-Ouen-de-Thouberville;49.357;0.888;18
+Thiberville;49.138;0.455;17
+Thaon;49.258;-0.456;14
+Le Gros-Theil;49.226;0.842;9
+Le Thuit-Anger;49.274;0.969;6
+Le Theil;49.610;-1.470;6
+Les Thilliers-en-Vexin;49.237;1.606;5
+Saint-Denis-le-Thiboult;49.459;1.364;5
+#FR;Occitanie
+Thuir;42.632;2.756;79
+Saint-Pons-de-Thomières;43.483;2.767;28
+Saint-Thibéry;43.396;3.418;25
+Thézan-lès-Béziers;43.422;3.169;24
+Cransac-les-Thermes;44.524;2.284;17
+Ax-les-Thermes;42.720;1.839;15
+Théza;42.639;2.951;14
+Théziers;43.900;4.621;10
+Thil;43.712;1.160;9
+Thézan-des-Corbières;43.100;2.767;6
+Saint-Thomas;43.515;1.082;5
+#FR;Pays de la Loire
+Thouaré-sur-Loire;47.270;-1.444;72
+Thouarcé;47.267;-0.501;18
+Thorigné-sur-Dué;48.039;0.536;16
+Thorigny;46.613;-1.241;9
+Thorée-les-Pins;47.687;0.042;7
+Thouarsais-Bouildroux;46.620;-0.880;7
+#FR;Provence-Alpes-Côte d'Azur
+Thiers;43.701;7.260;86
+Le Thor;43.929;4.995;71
+Thiers;43.297;5.382;53
+Le Tholonet;43.522;5.511;24
+Saint-Vallier-de-Thiey;43.698;6.848;24
+Puget-Théniers;43.956;6.894;19
+Le Thoronet;43.452;6.304;16
+Théoule-sur-Mer;43.508;6.941;13
+Thoard;44.150;6.148;7
+#FR;Île-de-France
+Thorigny-sur-Marne;48.887;2.718;99
+Saint-Thibault-des-Vignes;48.871;2.680;65
+Le Thillay;49.007;2.472;39
+Thomery;48.407;2.789;33
+Congis-sur-Thérouanne;49.000;2.983;20
+Thiverval-Grignon;48.850;1.917;11
+Thoiry;48.867;1.798;10
+Thieux;49.008;2.672;8
+Thoury-Férottes;48.294;2.942;7
+#GB;England
+Thornton Heath;51.399;-0.099;147
+The Boldons;54.943;-1.453;136
+Thornbury;51.609;-2.520;117
+Henley-on-Thames;51.533;-0.900;115
+Thame;51.748;-0.976;113
+Kingston upon Thames;51.413;-0.297;100
+Thirsk;54.233;-1.344;100
+Thorpe Hamlet;52.628;1.312;81
+West Thurrock;51.478;0.277;78
+Thrapston;52.397;-0.539;71
+Thames Ditton;51.390;-0.339;63
+Purfleet-on-Thames;51.484;0.242;59
+Thornton;53.790;-1.852;59
+Thorpe;51.406;-0.536;55
+Theydon Bois;51.674;0.098;38
+Thorngumbald;53.721;-0.172;30
+Thurston;52.252;0.807;30
+Theale;51.437;-1.077;28
+Thaxted;51.953;0.345;25
+Thornley;54.750;-1.433;25
+Thurlby;52.739;-0.379;22
+Thornton Dale;54.235;-0.720;18
+Thorney;52.621;-0.108;17
+Thorp Arch;53.916;-1.320;15
+Three Legged Cross;50.850;-1.883;15
+Thorner;53.861;-1.427;14
+Thorpe le Soken;51.856;1.166;14
+Appleton Thorn;53.350;-2.545;13
+Thurlton;52.529;1.556;11
+North Thoresby;53.467;-0.056;11
+Dorchester on Thames;51.647;-1.167;10
+Thornton;52.665;-1.313;10
+Thurton;52.557;1.433;9
+Thurcaston;52.692;-1.159;9
+Thursby;54.843;-3.051;8
+Thurlaston;52.587;-1.259;8
+Kirkby Thore;54.625;-2.562;8
+Thundridge;51.836;-0.035;7
+Thurleigh;52.215;-0.464;7
+Childer Thornton;53.293;-2.974;7
+Thorverton;50.808;-3.528;7
+Thorndon;52.283;1.133;6
+Thornborough;51.997;-0.918;6
+Thurlestone;50.269;-3.863;6
+Thrussington;52.736;-1.041;6
+Thwing;54.115;-0.390;0
+Thruxton;52.000;-2.817;0
+Thornton;53.900;-0.850;0
+Thornton;53.500;-3.000;0
+Thornhaugh;52.593;-0.424;0
+Thornbury;52.233;-2.550;0
+Thixendale;54.043;-0.718;0
+Thimbleby;53.213;-0.144;0
+Thorpe Bassett;54.149;-0.686;0
+#GB;Scotland
+Thurso;58.593;-3.526;74
+Thornliebank;55.805;-4.317;42
+Thornton;56.167;-3.150;21
+Thornhill;55.233;-3.767;16
+Thorntonhall;55.769;-4.246;6
+Thornhill;56.173;-4.151;5
+Thankerton;55.626;-3.633;5
+#GB;Wales
+Thornhill;51.542;-3.193;66
+Three Crosses;51.629;-4.063;16
+#GR;Attica
+Kalývia Thorikoú;37.839;23.925;144
+Thrakomakedónes;38.130;23.758;73
+Thymári;37.696;23.945;7
+#GR;Central Greece
+Thespiés;38.303;23.150;14
+Áyios Thomás;38.277;23.589;11
+#GR;Central Macedonia
+Thérmi;40.547;23.020;144
+Tholós;41.000;23.782;8
+Theodorákeio;40.950;22.192;6
+#GR;Crete
+Thrapsanón;35.188;25.281;16
+Ágioi Theódoroi;35.319;25.093;8
+#GR;East Macedonia and Thrace
+Thásos;40.778;24.709;32
+Theológos;40.659;24.693;6
+#GR;Epirus
+Thesprotikó;39.251;20.785;33
+Theodóriana;39.435;21.210;10
+#GR;North Aegean
+Loutrópoli Thermís;39.180;26.486;28
+Thymianá;38.314;26.133;16
+Tholopotámi;38.295;26.073;6
+#GR;Peloponnese
+Ágioi Theódoroi;37.927;23.142;49
+Thouría;37.084;22.049;27
+#GR;South Aegean
+Theologòs;36.381;28.032;8
+#GR;Thessaly
+Theópetra;39.674;21.684;7
+#GR;West Greece
+Thérmo;38.574;21.666;20
+Thýrio;38.856;20.982;8
+#HK;Central and Western
+The Belcher's;22.285;114.133;73
+The Merton;22.283;114.126;25
+#HK;Sham Shui Po District
+The Pacifica;22.334;114.150;56
+#HK;Wong Tai Sin District
+The Latitude;22.333;114.197;33
+#HK;Yau Tsim Mong District
+The Long Beach;22.319;114.156;45
+The Waterfront;22.305;114.163;40
+The Central Park;22.317;114.162;39
+#HT;Centre
+Thomassique;19.082;-71.839;49
+Thomonde;19.017;-71.962;37
+#HT;Sud-Est
+Thiotte;18.244;-71.842;25
+#IE;Leinster
+Thomastown;52.527;-7.137;24
+The Ballagh;52.480;-6.421;6
+#IE;Munster
+Thurles;52.682;-7.802;79
+#IN;Andhra Pradesh
+Thummalamenta;15.028;78.023;124
+#IN;Assam
+Thekashu Pt.-II;25.982;90.788;56
+Thekashu Pt-I;25.984;90.779;44
+#IN;Chhattisgarh
+Than-Khamharia;21.800;81.338;84
+#IN;Himachal Pradesh
+Theog;31.122;77.358;44
+#IN;Jammu and Kashmir
+Thanna Mandi;33.542;74.381;55
+#IN;Karnataka
+Thegur;13.294;75.770;20
+#IN;Kerala
+Thazhakara;9.250;76.567;146
+Thurayur;11.528;75.671;142
+Thirumittacode-II;10.732;76.161;129
+Thanniyam;10.417;76.133;97
+Thaikattussery;10.460;76.244;77
+Tholur;10.572;76.129;75
+Thanganellūr;10.624;76.186;46
+#IN;Ladakh
+Thang;34.927;76.793;16
+#IN;Manipur
+Thongju;24.758;93.937;108
+#IN;Mizoram
+Thenzawl;23.317;92.750;73
+#IN;Punjab
+Tharīke;30.867;75.782;123
+Budha Thēh;31.518;75.301;110
+Thariāl;32.354;75.607;51
+Thalla;31.053;75.863;23
+Thammānwāl;31.024;75.674;6
+#IN;Rajasthan
+Manohar Thāna;24.240;76.802;113
+#IN;Tamil Nadu
+Thottiyam;10.990;78.334;149
+Thiruvidaimaruthur;10.999;79.452;148
+Thirukattupalli;10.844;78.956;130
+Thondamuthur;10.991;76.842;115
+Thevūr;11.524;77.754;85
+#IT;Aosta Valley
+La Thuile;45.714;6.951;8
+#IT;Sardinia
+Thiesi;40.524;8.720;30
+#KH;Banteay Meanchey
+Thma Puok;13.940;103.053;0
+#KH;Kampong Speu Province
+Thpong;11.754;104.427;0
+#KH;Kandal
+Koah Thum;11.124;105.057;0
+#KH;Koh Kong
+Thma Bang;11.629;103.530;0
+#KH;Phnom Penh
+Spean Thma;11.467;104.891;36
+#KH;Preah Sihanouk
+Andoung Thma;10.670;103.797;68
+#KH;Preah Vihear
+Sangkom Thmei;13.581;104.913;0
+#KH;Pursat
+Anlong Thnaot;12.528;104.200;95
+#KH;Ratanakiri
+Pak Thum;13.743;107.436;10
+Pa Chon Thum;13.746;107.066;8
+Kong Thum;13.676;107.323;7
+Thmei;13.459;107.013;6
+Tharang Chong;13.793;106.994;5
+#KH;Siem Reap
+Kampong Thkov;13.600;103.417;58
+Angkor Thum;13.483;103.874;0
+#KH;Takeo
+Kouk Thlok;10.903;105.033;18
+#KY;
+The Mountain;19.331;-81.199;120
+The Common;19.379;-81.401;39
+#KY;Sister Island
+The Moorings;19.733;-79.783;13
+#LA;Savannakhet Province
+Ban Thakham;16.900;104.787;23
+Ban Thakho;16.883;104.760;6
+#LA;Xékong
+Ban Thatèng;15.433;106.383;140
+#LS;
+Thabana Morena;-29.960;27.420;60
+#MM;Kachin State
+Tha Yet Kone;24.828;96.365;22
+#MM;Mandalay Region
+Thar Yar Kone;21.857;96.063;48
+In Gyin Thay Taw;21.042;95.453;12
+#MM;Sagaing Region
+Sin Thay;26.023;95.663;26
+#MM;Yangon
+Myo Thit Ka;16.874;96.097;185
+Nant Thar Kone;16.893;96.111;123
+Pyi Taw Thar;16.936;96.127;104
+Tha Pyay Kone;16.733;96.141;83
+Myo Thit Ga;16.865;96.099;79
+Tha Wun Taw;16.761;95.936;74
+Khat Hti Ya Ywar Thit;16.885;95.846;46
+War Ba Lauk Thauk;16.517;96.171;40
+Tha Khut Pin;16.606;96.229;34
+Tha Nat Pyin;17.080;96.316;31
+Than Pu Yar Khon;16.941;95.956;30
+Tha Yet Pin Chaung;16.913;96.339;29
+Nyaung Pin Thar;16.487;96.124;27
+Ywar Thit Ka Lay;16.597;96.409;26
+Kwet Thit;16.887;96.098;24
+Wa Thin Kha;16.498;95.905;23
+Than Man Chaung;16.669;96.135;23
+Thon Gwa;16.420;95.993;21
+Thakutpin;17.016;96.346;20
+Tha Meit;16.464;95.870;17
+Tha Yaw Tan;16.652;96.093;17
+Ywar Thit Gyi;16.622;96.421;16
+Tha Byu San;16.521;95.994;16
+Tha Bawt Chaung;17.085;95.932;16
+Tha Nat Pin Chin;16.604;96.298;14
+Tha Yet Taw;16.506;96.263;13
+Tha Min Chan;16.488;96.238;10
+Tet Thit;16.870;95.980;10
+Kan Thone Kan;16.580;96.138;9
+Thaung Gyi;16.636;96.367;8
+Thea Kone Tan;16.461;96.205;8
+Yae Paw Thaung;17.233;95.850;5
+#MU;Moka
+Camp Thorel;-20.215;57.616;23
+#MU;Rivière du Rempart
+The Vale;-20.030;57.602;37
+#MV;Gaafu Dhaalu Atoll
+Thinadhoo;0.531;73.000;64
+#MV;Kaafu Atoll
+Thulusdhoo;4.374;73.653;18
+#MW;Southern Region
+Thyolo;-16.068;35.140;88
+#NC;South Province
+Thio;-21.617;166.217;27
+#NL;Limburg
+Thorn;51.162;5.842;23
+#NL;North Brabant
+Theereheide;51.638;5.337;40
+#NL;Zeeland
+Tholen;51.532;4.221;75
+#NZ;Auckland
+Three Kings;-36.898;174.750;42
+#NZ;Waikato Region
+Thames;-37.138;175.540;71
+#NZ;Wellington Region
+Thorndon;-41.276;174.778;41
+#OM;Dhofar
+Thamarīt;17.670;54.033;106
+#PK;Punjab
+Chak One Hundred Thirty-eight Nine Left;30.560;72.967;131
+Thamewali;32.784;71.781;73
+Chak One Hundred Three Seven Right;30.617;72.845;65
+Chak One Hundred Thirty-nine Nine Left;30.530;72.989;64
+Chak Three Ten Left;30.582;72.881;56
+Chak One Hundred Fifty-three -Nine Left;30.445;72.992;53
+Chak One Hundred Forty-three Nine Left;30.530;72.940;52
+Chak One Hundred Thirty-two -Nine Left;30.623;73.013;52
+Chak Eighty Three Twelve L;30.281;72.502;22
+#PS;West Bank
+Kafr Thulth;32.153;35.047;42
+Ath Thaghrah;32.330;35.390;5
+#QA;Baladiyat ad Dawhah
+Ath Thumāmah Sab‘ah wa Arba‘ūn;25.239;51.563;223
+Ath Thumāmah Sittah wa Arba‘ūn;25.234;51.541;223
+Ath Thumāmah Khamsūn;25.220;51.553;223
+#SA;Eastern Province
+Thuqbah;26.260;50.205;2489
+#SG;
+Thomson;1.349;103.844;294
+#SZ;Lubombo Region
+Thunzini;-25.958;31.727;19
+#TC;
+The Bight Settlements;21.780;-72.204;23
+#TH;Ang Thong
+Ban Thai Tan;14.622;100.487;144
+Ang Thong;14.588;100.453;137
+Pho Thong;14.666;100.409;122
+#TH;Bangkok
+Tha Raeng;13.868;100.645;977
+Muban Thep Thani;13.699;100.694;76
+#TH;Chachoengsao
+Tha Takiap;13.445;101.610;0
+#TH;Chaiyaphum
+Thep Sathit;15.392;101.451;0
+Ban Thaen;16.405;102.342;0
+#TH;Chiang Mai
+Chom Thong;18.417;98.674;125
+Ban Mae Thalop;19.722;99.181;79
+#TH;Chiang Rai
+Thoeng;19.685;100.195;0
+#TH;Chon Buri
+Bo Thong;13.279;101.442;0
+#TH;Chumphon
+Thung Tako;10.110;99.083;0
+Tha Sae;10.665;99.173;0
+#TH;Kalasin
+Tha Khantho;16.940;103.246;0
+#TH;Kamphaeng Phet
+Thung Sai;16.315;99.833;0
+Pang Sila Thong;16.096;99.489;0
+#TH;Kanchanaburi
+Phanom Thuan;14.130;99.699;125
+Ban Lin Thin;14.568;98.805;15
+Thong Pha Phum;14.743;98.631;0
+#TH;Krabi
+Lam Thap;8.072;99.292;0
+Khlong Thom;7.938;99.145;0
+#TH;Lamphun
+Thung Hua Chang;18.003;99.028;0
+#TH;Loei
+Tha Li;17.624;101.421;0
+#TH;Lopburi
+Tha Wung;14.812;100.503;0
+Tha Luang;15.071;101.098;0
+#TH;Nakhon Phanom
+That Phanom;16.936;104.710;144
+Tha Uthen;17.576;104.599;0
+Na Thom;17.785;104.091;0
+#TH;Nakhon Ratchasima
+Non Thai;15.196;102.071;120
+Thepharak;15.309;101.550;0
+Pak Thong Chai;14.723;102.025;0
+Kham Thale So;14.961;101.948;0
+Huai Thalaeng;14.997;102.647;0
+Lam Thamen Chai;15.354;102.918;0
+Phra Thong Kham;15.306;101.983;0
+#TH;Nakhon Sawan
+Tha Tako;15.642;100.478;0
+#TH;Nakhon Si Thammarat
+Tham Phannara;8.420;99.395;71
+Thung Yai;8.301;99.366;0
+Tha Sala;8.667;99.931;0
+#TH;Nan
+Ban Thung Klang;19.020;100.935;79
+Tha Wang Pha;19.122;100.811;0
+Thung Chang;19.388;100.876;0
+#TH;Pathum Thani
+Thanyaburi;14.021;100.734;0
+#TH;Pattani
+Thung Yang Daeng;6.618;101.427;0
+#TH;Phang Nga
+Thap Put;8.516;98.640;0
+Thai Mueang;8.399;98.261;0
+Takua Thung;8.384;98.451;0
+#TH;Phetchabun
+Si Thep;15.452;101.067;0
+#TH;Phichit
+Pho Thale;16.093;100.261;0
+#TH;Phitsanulok
+Nakhon Thai;17.101;100.837;123
+Wang Thong;16.825;100.429;0
+#TH;Phuket
+Thalang;8.032;98.334;0
+#TH;Prachuap Khiri Khan
+Thap Sakae;11.500;99.622;0
+#TH;Roi Et
+Thawat Buri;16.038;103.746;0
+Thung Khao Luang;15.994;103.863;0
+#TH;Samut Prakan
+Bang Sao Thong;13.595;100.831;0
+#TH;Satun
+Tha Phae;6.790;99.970;0
+Thung Wa;7.110;99.756;0
+#TH;Si Sa Ket
+Huai Thap Than;15.053;104.028;0
+#TH;Sing Buri
+Tha Chang;14.761;100.390;0
+#TH;Songkhla
+Thepha;6.829;100.964;0
+Na Thawi;6.742;100.691;0
+#TH;Sukhothai
+Thung Saliam;17.321;99.561;0
+#TH;Suphan Buri
+U Thong;14.375;99.892;0
+#TH;Surat Thani
+Tha Khanon;9.030;98.953;73
+Tha Chang;9.264;99.192;0
+Tha Chana;9.572;99.166;0
+#TH;Surin
+Tha Tum;15.319;103.675;0
+Samrong Thap;15.023;103.936;0
+#TH;Tak
+Tha Song Yang;17.227;98.226;0
+#TH;Ubon Ratchathani
+Thung Si Udom;14.733;104.909;0
+#TH;Udon Thani
+Thung Fon;17.472;103.260;0
+Si That;16.974;103.216;0
+#TH;Uttaradit
+Tha Pla;17.791;100.376;0
+Thong Saen Khan;17.471;100.331;0
+#TH;Yala
+Than To;6.167;101.180;0
+#TH;Yasothon
+Thai Charoen;16.066;104.440;0
+#TN;Kasserine Governorate
+Thelepte;34.978;8.593;69
+#US;Alabama
+Theodore;30.548;-88.175;61
+Thomasville;31.913;-87.736;41
+Thorsby;32.916;-86.716;20
+#US;Arizona
+Three Points;32.077;-111.314;56
+Thatcher;32.849;-109.759;50
+#US;California
+Thousand Palms;33.820;-116.390;77
+Thermalito;39.511;-121.587;66
+Thermal;33.640;-116.139;29
+Three Rivers;36.439;-118.905;22
+Thornton;38.226;-121.425;11
+#US;Colorado
+The Pinery;39.455;-104.734;105
+#US;Connecticut
+Thompson;41.959;-71.863;94
+Thompsonville;41.997;-72.599;86
+Thomaston;41.674;-73.073;19
+#US;District of Columbia
+The Wharf;38.879;-77.025;113
+The Parks At Walter Reed;38.974;-77.030;83
+#US;Florida
+Thonotosassa;28.061;-82.302;130
+The Meadows;27.362;-82.469;40
+Three Oaks;26.470;-81.794;36
+#US;Georgia
+Thomaston;32.888;-84.327;90
+Thomson;33.471;-82.505;67
+Thunderbolt;32.034;-81.050;26
+#US;Illinois
+Thornton;41.568;-87.608;25
+Third Lake;42.374;-88.011;12
+Thomasboro;40.242;-88.184;11
+The Galena Territory;42.393;-90.326;11
+Thayer;39.538;-89.763;7
+Thomson;41.959;-90.099;6
+Thompsonville;37.918;-88.762;5
+#US;Indiana
+Thorntown;40.129;-86.607;15
+#US;Louisiana
+Thibodaux;29.796;-90.823;146
+#US;Maine
+Thomaston;44.079;-69.182;19
+South Thomaston;44.051;-69.128;15
+Thorndike;44.578;-69.276;7
+#US;Maryland
+Thurmont;39.624;-77.411;65
+Chevy Chase Section Three;38.979;-77.074;8
+The Orchards;39.368;-76.629;6
+#US;Massachusetts
+Thompsonville;42.315;-71.184;36
+Three Rivers;42.181;-72.361;29
+The Pinehills;41.888;-70.600;10
+#US;Michigan
+Three Rivers;41.944;-85.632;78
+Three Oaks;41.799;-86.611;16
+#US;Minnesota
+Thief River Falls;48.119;-96.181;88
+The Lakes;44.138;-95.665;7
+Good Thunder;44.005;-94.066;6
+#US;Mississippi
+Thaxton;34.308;-89.178;7
+#US;Missouri
+Thayer;36.525;-91.538;22
+#US;Montana
+Three Forks;45.892;-111.552;19
+Thompson Falls;47.595;-115.338;13
+The Silos;46.389;-111.586;5
+#US;Nebraska
+Thedford;41.978;-100.576;2
+#US;New Hampshire
+Thornton;43.893;-71.676;20
+#US;New Mexico
+Thoreau;35.403;-108.223;19
+#US;New York
+The Bronx;40.850;-73.866;13851
+Throgs Neck;40.823;-73.820;337
+Thiells;41.211;-74.018;50
+Thornwood;41.123;-73.779;38
+Thomaston;40.786;-73.714;26
+Theresa;44.215;-75.797;8
+#US;North Carolina
+Thurmond;36.367;-80.928;16
+#US;North Dakota
+Thompson;47.774;-97.110;10
+#US;Ohio
+The Village of Indian Hill;39.179;-84.335;58
+The Plains;39.369;-82.132;31
+Thornport;39.913;-82.411;10
+Thornville;39.896;-82.420;10
+Thurston;39.840;-82.546;6
+#US;Oklahoma
+The Village;35.561;-97.551;94
+Thomas;35.744;-98.748;12
+#US;Oregon
+Three Rivers;43.820;-121.469;30
+#US;Pennsylvania
+Jim Thorpe;40.876;-75.732;46
+Throop;41.451;-75.612;40
+Thompsonville;40.291;-80.108;35
+Thorndale;39.993;-75.745;34
+The Hideout;41.427;-75.353;30
+Thompsontown;40.565;-77.237;7
+#US;South Dakota
+Fort Thompson;44.069;-99.438;13
+#US;Tennessee
+Thompson's Station;35.802;-86.911;38
+Three Way;35.776;-88.859;17
+#US;Texas
+The Hills;30.348;-97.985;26
+Three Rivers;28.460;-98.183;20
+Thorndale;30.614;-97.206;13
+Thrall;30.590;-97.297;9
+Throckmorton;33.179;-99.178;8
+Thornton;31.411;-96.572;5
+Thorntonville;31.583;-102.921;5
+#US;Utah
+Thatcher;41.694;-112.294;8
+#US;Washington
+Tanglewilde-Thompson Place;47.051;-122.781;59
+Three Lakes;47.945;-122.012;32
+#US;West Virginia
+Thomas;39.149;-79.498;6
+#US;Wisconsin
+Thiensville;43.238;-87.979;32
+Thorp;44.961;-90.800;16
+Theresa;43.517;-88.451;12
+Three Lakes;45.798;-89.163;6
+#US;Wyoming
+Thermopolis;43.646;-108.212;30
+#VN;
+Thổ Châu;9.303;103.475;18
+#VN;An Giang
+An Thới;10.019;104.015;20
+Vĩnh Thuận;9.508;105.257;0
+Thứ Mười Một;9.611;104.947;0
+#VN;Bac Ninh
+Cao Thượng;21.387;106.129;61
+Thứa;21.019;106.200;0
+Thắng;21.355;105.983;0
+#VN;Ca Mau
+Thị Trấn Gành Hào;9.032;105.421;0
+Thị Trấn Ngan Dừa;9.567;105.450;0
+Thị Trấn Phước Long;9.438;105.462;0
+Thị Trấn Giá Rai;9.238;105.455;0
+Thị Trấn Hòa Bình;9.285;105.629;0
+#VN;Can Tho City
+Châu Thành;9.701;105.902;0
+#VN;Cao Bằng Province
+Thị Trấn Đông Khê;22.429;106.432;91
+Thị Trấn Nguyên Bình;22.650;105.960;66
+Thị Trấn Tĩnh Túc;22.654;105.885;58
+Thị Trấn Bảo Lạc;22.949;105.680;48
+Thị Trấn Xuân Hoà;22.902;106.077;45
+Thị Trấn Tà Lùng;22.498;106.567;0
+Thị Trấn Quảng Uyên;22.695;106.442;0
+Thị Trấn Thanh Nhật;22.687;106.670;0
+Thị Trấn Thông Nông;22.784;105.983;0
+Thị Trấn Hùng Quốc;22.829;106.323;0
+#VN;Da Nang City
+Thạnh Mỹ;15.749;107.837;0
+#VN;Dak Lak
+Chí Thạnh;13.308;109.215;0
+#VN;Dong Nai
+Thống Nhất;10.951;107.146;0
+#VN;Dong Thap
+Thanh Bình;10.562;105.484;0
+#VN;Gia Lai
+Vĩnh Thạnh;14.109;108.784;0
+#VN;Hai Phong
+Thanh Miện;20.787;106.246;0
+Thanh Hà;20.898;106.426;0
+Phú Thái;20.963;106.510;0
+#VN;Hanoi
+Thụy Phương;21.083;105.783;137
+Thường Tín;20.869;105.861;0
+#VN;Ho Chi Minh City (HCMC)
+Bình Thạnh;10.811;106.706;5522
+Lái Thiêu;10.905;106.699;0
+Thị Trấn Long Điền;10.486;107.212;0
+Thị Trấn Phú Mỹ;10.604;107.054;0
+Quận Bình Thạnh;10.803;106.697;0
+#VN;Hà Tĩnh Province
+Thạch Hà;18.368;105.861;136
+Thuần Thiện;18.474;105.787;79
+Thiên Lộc;18.504;105.769;66
+Thượng Lộc;18.391;105.700;50
+Thường Nga;18.450;105.667;48
+Thiên Cầm;18.278;106.079;48
+Thanh Lộc;18.478;105.712;47
+#VN;Hưng Yên Province
+Thanh Nê;20.388;106.438;0
+#VN;Khanh Hoa
+Vạn Thạnh;12.671;109.404;45
+#VN;Lai Châu Province
+Thị Trấn Sìn Hồ;22.366;103.234;56
+Than Uyên;21.959;103.880;55
+Thị Trấn Mường Tè;22.381;102.820;0
+#VN;Lam Dong
+Ấp Hòa Thanh;11.033;108.167;15
+Thạnh Mỹ;11.762;108.495;0
+Lộc Thắng;11.628;107.835;0
+Thuận Nam;10.850;107.879;0
+Thôn Phúc Hưng;11.772;108.186;0
+Thôn Phúc Thanh;11.787;108.173;0
+Thôn Phúc Tân;11.792;108.156;0
+Xã Tân Thanh;11.752;108.070;0
+#VN;Lao Cai
+Thị Trấn Yên Bình;21.726;104.963;123
+Thị Trấn Mường Khương;22.761;104.122;97
+Thị Trấn Phố Ràng;22.234;104.476;89
+Thị Trấn Khánh Yên;22.089;104.251;66
+Thị Trấn Trạm Tấu;21.467;104.380;29
+Sơn Thịnh;21.563;104.595;0
+Thị Trấn Yên Thế;22.111;104.767;0
+#VN;Lạng Sơn Province
+Thị Trấn Na Sầm;22.056;106.615;141
+Thị Trấn Đồng Đăng;21.951;106.698;89
+Thị Trấn Cao Lộc;21.866;106.768;87
+#VN;Nghệ An Province
+Yên Thượng;18.883;105.283;13
+Yên Thành;18.999;105.471;0
+Thanh Chương;18.779;105.334;0
+#VN;Ninh Binh
+Thị Trấn Bình Minh;19.991;106.063;90
+Thanh Nguyên;20.415;105.926;63
+Thiên Tồn;20.299;105.952;0
+Yên Thịnh;20.162;106.007;0
+Thanh Lưu;20.474;105.953;0
+#VN;Phu Tho
+Thổ Tăng;21.255;105.489;140
+Thị Trấn Thanh Hà;20.595;105.679;72
+Thanh Sơn;21.199;105.179;0
+Thanh Ba;21.499;105.141;0
+Sông Thao;21.421;105.134;0
+Lập Thạch;21.415;105.461;0
+Thanh Thủy;21.175;105.284;0
+Lâm Thao;21.320;105.292;0
+#VN;Quang Ngai
+Sa Thầy;14.414;107.793;0
+#VN;Quang Tri
+Thôn La Vang Chinh;16.717;107.233;40
+#VN;Quảng Ninh
+Thị Trấn Bình Liêu;21.524;107.398;133
+Thị Trấn Cái Rồng;21.071;107.421;66
+#VN;Tay Ninh
+Thủ Thừa;10.602;106.402;0
+Châu Thành;11.312;106.029;0
+Tân Thạnh;10.607;106.047;0
+Thạnh Hóa;10.657;106.181;0
+Đông Thành;10.892;106.306;0
+#VN;Thai Nguyen
+Thị Trấn Ba Hàng;21.415;105.873;130
+Thị Trấn Đình Cả;21.752;106.075;38
+Phủ Thông;22.273;105.879;0
+#VN;Thanh Hóa Province
+Thường Xuân;19.903;105.347;0
+Thọ Xuân;19.931;105.522;0
+Cẩm Thủy;20.209;105.469;0
+Rừng Thông;19.819;105.733;0
+#VN;Thừa Thiên Huế Province
+Sơn Thủy;16.253;107.273;24
+Hồng Thượng;16.186;107.261;17
+Hồng Thái;16.184;107.207;11
+#VN;Tuyen Quang
+Thị Trấn Na Hang;22.349;105.382;109
+Thị Trấn Tân Yên;22.066;105.034;88
+Thị Trấn Yên Minh;23.118;105.142;81
+Thị Trấn Đồng Văn;23.278;105.363;79
+Thị Trấn Mèo Vạc;23.164;105.410;68
+Thị Trấn Vĩnh Tuy;22.274;104.891;56
+Thị Trấn Phố Bảng;23.254;105.184;28
+Thị Trấn Tam Sơn;23.067;104.989;0
+Thị Trấn Vị Xuyên;22.668;104.982;0
+Thị Trấn Việt Lâm;22.625;104.960;0
+Thị Trấn Vinh Quang;22.741;104.680;0
+Thị Trấn Vĩnh Lộc;22.144;105.272;0
+#VN;Vinh Long
+Thạnh Phú;9.948;106.516;103
+Châu Thành;9.870;106.349;0
+Châu Thành;10.301;106.357;0
+#VN;Điện Biên Province
+Thị Trấn Tủa Chùa;21.858;103.343;0
+Thị Trấn Điện Biên;21.260;103.034;0
+Thị Trấn Tuần Giáo;21.590;103.422;0
+#YE;Laḩij
+Najd Al Tha'ub;13.222;44.412;10
+#YE;Muhafazat Hadramaout
+Ath Thawrah;15.945;48.792;6
+Thamūd;17.292;49.919;0
+#ZA;Eastern Cape
+Thornhill;-33.895;25.139;50
+#ZA;Gauteng
+Thembisile;-25.604;28.888;22
+#ZA;KwaZulu-Natal
+Thembalethu;-27.617;32.028;15
+#ZA;Limpopo
+Thabo Mbeki;-23.341;28.014;27
+Thulani;-24.638;31.412;16
+Thusang;-24.621;29.041;13
+#ZA;Mpumalanga
+Thulamahashe;-24.725;31.212;133
+Thabakgolo;-24.800;31.032;59
+Thuli;-26.371;28.915;20
+Thorndale;-24.648;31.447;5
+
+theranda;Tirana;AL
+thaka;Dhaka;BD
+theresina;Teresina;BR
+therezina;Teresina;BR
+tho rxn to;Toronto;CA
+thanh pho quebec;Québec;CA
+thanh pho ngan xuyen;Yinchuan;CN
+thuong nhieu;Shangrao;CN
+thuong gjuc;Changde;CN
+thien tan;Tianjin;CN
+thien tsin;Tianjin;CN
+theiyn cin;Tianjin;CN
+thai chau;Taizhou;CN
+thai chiu chhi;Taizhou;CN
+thai nguyen;Taiyuan;CN
+thai goan chhi;Taiyuan;CN
+thayyu ana;Taiyuan;CN
+thi hywn;Taiyuan;CN
+thap yen;Shiyan;CN
+thach gia trang;Shijiazhuang;CN
+tham quyen;Shenzhen;CN
+thieu hung;Shaoxing;CN
+thieu quan;Shaoguan;CN
+thuong hai;Shanghai;CN
+thanh gjao;Qingdao;CN
+thanh vien;Qingyuan;CN
+thap ha;Luohe;CN
+that chu su;Dazhou;CN
+thanh do;Chengdu;CN
+thanh o;Chengdu;CN
+thuong chau;Changzhou;CN
+thuong chau;Cangzhou;CN
+thieu duong;Shaoyang;CN
+thong lieu;Tongliao;CN
+thong liau chhi;Tongliao;CN
+thung liau su;Tongliao;CN
+thong hoa;Tonghua;CN
+tham duong;Shenyang;CN
+thua gjuc;Chengde;CN
+thai chau;Taizhou;CN
+thoi chu su;Taizhou;CN
+thuiscoburgum;Duisburg;DE
+throtmenni;Dortmund;DE
+thallin n;Tallinn;EE
+th of ramadan;Al ‘Āshir min Ramaḑān;EG
+thanh pho th of ramadan;Al ‘Āshir min Ramaḑān;EG
+the groyne;A Coruña;ES
+the potteries;Stoke-on-Trent;GB
+thbilisi;Tbilisi;GE
+thbi li si;Tbilisi;GE
+thessalonika;Thessaloníki;GR
+thessalonica;Thessaloníki;GR
+thessalonike;Thessaloníki;GR
+thessalonique;Thessaloníki;GR
+thel xa wif;Tel Aviv;IL
+thyrwfananthabwram;Thiruvananthapuram;IN
+thandzavur;Thanjavur;IN
+than cawu r;Thanjavur;IN
+thanajabura;Thanjavur;IN
+thanjabara;Thanjavur;IN
+thnjfwr;Thanjavur;IN
+thana;Thāne;IN
+thyn;Thāne;IN
+thr phangkh a;Darbhanga;IN
+thoothukkudi;Thoothukudi;IN
+thothukkuri;Thoothukudi;IN
+thran;Tehran;IR
+thrn;Tehran;IR
+thrwn;Tehran;IR
+three castles;Khomeynī Shahr;IR
+thoa yoa ta;Toyota;JP
+thoa yoa ha chi;Toyohashi;JP
+thoa koa roa sa wa;Tokorozawa;JP
+tha ka saki;Takasaki;JP
+tha ka ra suk a;Takarazuka;JP
+tha ka masu;Takamatsu;JP
+thai tyen;Daejeon;KR
+thien on su;Cheonan;KR
+thyen an;Cheonan;KR
+thwakan;Tehuacán;MX
+thai;Alor Setar;MY
+thanh pho benin;Benin City;NG
+thi lburk;Tilburg;NL
+thrandheimur;Trondheim;NO
+thrx nd hem;Trondheim;NO
+thaka m;Magugpo Poblacion;PH
+the city of saint john;San Juan;PR
+thuqba;Thuqbah;SA
+thesbal nkhr nnthburi;Mueang Nonthaburi;TH
+the city of angels;Bangkok;TH
+thaenae;Sfax;TN
+thospia;Van;TR
+theodosiopolis;Erzurum;TR
+theodosioupoli;Erzurum;TR
+thipe;Taipei;TW
+thoi nam su;Tainan;TW
+thi hnan;Tainan;TW
+thoi chung su;Taichung;TW
+the big easy;New Orleans;US
+the windy city;Chicago;US
+the d;Detroit;US
+thanh pho jersey;Jersey City;US
+thanh pho new york;New York City;US
+the big apple;New York City;US
+the manor of pittsburgh;Pittsburgh;US
+thu sxn;Tucson;US
+the mexican diggings;Denver;US
+the spanish diggings;Denver;US
+the duke city;Albuquerque;US
+the city of roses;Portland;US
+thanh pho salt lake;Salt Lake City;US
+than hiong san;Honolulu;US
+the big pineapple;Honolulu;US
+thach khen t;Tashkent;UZ
+thu duc;Thủ Đức;VN
+thu da u mata;Thủ Dầu Một;VN
+thu da u mota;Thủ Dầu Một;VN
+thu seiwhmt;Thủ Dầu Một;VN
+thw daw mwt;Thủ Dầu Một;VN
+thanh pho ho chi minh;Ho Chi Minh City;VN
+than hoa;Thanh Hóa;VN
+thanha ho a;Thanh Hóa;VN
+thantha hoya;Thanh Hóa;VN
+thanh pho thai nguyen;Thái Nguyên;VN
+tha i n guyena;Thái Nguyên;VN
+tha i naguyena;Thái Nguyên;VN
+thanh pho quang ngai;Quảng Ngãi;VN
+thanh pho ninh binh;Hoa Lư;VN
+thanh pho nam dinh;Nam Định;VN
+thanh pho lang son;Lạng Sơn;VN
+thanh pho hue;Huế;VN
+thanh pho ha long;Hạ Long;VN
+thanh sen;Hà Tĩnh;VN
+thang long;Hanoi;VN
+thanh pho hai duong;Hải Dương;VN
+thi tran dong trieu;Thị Trấn Đông Triều;VN
+thanh thai phien;Da Nang;VN
+thuong;Bắc Giang;VN
+than fw ba rya;Thành Phố Bà Rịa;VN
+thana pho ba ri a;Thành Phố Bà Rịa;VN
+thanh fw ba rya;Thành Phố Bà Rịa;VN
+thanha pho ba riya;Thành Phố Bà Rịa;VN
+thekong;Durban;ZA

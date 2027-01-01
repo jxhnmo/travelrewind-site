@@ -1,0 +1,26 @@
+#IL;Central District
+Sde Warburg;32.204;34.907;13
+Sde H̱emed;32.160;34.943;10
+#IL;Haifa
+Sdot Yam;32.492;34.892;11
+Sde Yiẕẖaq;32.405;34.993;7
+#IL;Northern District
+Sde Neẖemya;33.188;35.624;11
+Sde Ya‘aqov;32.698;35.142;11
+Sde Eli‘ezer;33.046;35.565;8
+Sde Naẖum;32.527;35.482;8
+Sde Eliyyahu;32.439;35.513;7
+Sde Ilan;32.749;35.422;6
+#IL;Southern District
+Sde ‘Uziyyahu;31.757;34.679;16
+Sde Moshe;31.611;34.802;8
+Sde Ẕevi;31.449;34.713;7
+Sde Dawid;31.576;34.684;6
+Sde Yo‘av;31.646;34.677;6
+#KH;Kampot
+Sdach Kong Khang Cheung;10.606;104.553;52
+Sdach Kong Khang Lech;10.630;104.536;46
+#KH;Prey Veng
+Preah Sdach;11.095;105.384;0
+
+sdh lbn;Bila Tserkva;UA

@@ -1,0 +1,111 @@
+#AO;Luanda Norte
+Iongo;-9.206;17.749;0
+#AO;Namibe
+Iona;-16.883;12.570;0
+#BR;Maranhão
+Nova Iorque;-6.734;-44.044;43
+#BR;Santa Catarina
+Iomerê;-27.004;-51.242;29
+#CA;Ontario
+Ionview;43.737;-79.273;136
+#GR;Central Greece
+Áyios Ioánnis;38.448;24.005;10
+#GR;Central Macedonia
+Ágios Ioánnis;41.100;23.580;7
+Áno Ágios Ioánnis;40.320;22.494;5
+#GR;Epirus
+Ágios Ioánnis;39.697;20.813;8
+#GR;Ionian Islands
+Ágios Ioánnis;39.616;19.848;6
+#GR;South Aegean
+Íos;36.723;25.282;20
+#GR;West Greece
+Ágios Ioánnis;37.679;21.385;5
+#IT;Apulia
+San Giorgio Ionico;40.458;17.380;146
+#IT;Calabria
+Roccella Ionica;38.321;16.397;60
+Gioiosa Ionica;38.327;16.304;58
+Marina di Gioiosa Ionica;38.302;16.331;58
+Saline Ioniche;37.940;15.719;25
+San Vito Sullo Ionio;38.707;16.409;16
+Santa Caterina dello Ionio Marina;38.527;16.571;13
+Sant'Andrea Ionio Marina;38.620;16.549;11
+Fossato Ionico-Fossatello-San Luca Marcelluzzo;38.011;15.763;11
+Sant'Andrea Apostolo dello Ionio;38.622;16.530;8
+Santa Caterina dello Ionio;38.533;16.522;7
+Marina di Sant'Ilario dello Ionio;38.198;16.226;5
+Isca sullo Ionio;38.601;16.520;4
+Sant'Ilario dello Ionio;38.219;16.195;3
+#IT;Molise
+Iontapede;41.598;14.659;7
+#MD;Gagauzia
+Alexandru Ioan Cuza;45.597;28.450;17
+#RO;Arges
+Ionești;44.612;24.902;8
+#RO;Bihor County
+Ioaniș;46.671;22.276;7
+#RO;Botoșani County
+Ionășeni;47.730;26.993;11
+Ionășeni;47.813;26.389;10
+#RO;Constanța County
+Ion Corvin;44.117;27.800;21
+#RO;Dâmbovița County
+Ionești;44.694;25.278;20
+#RO;Galați County
+Ionășești;45.911;27.284;7
+#RO;Gorj County
+Ioneşti;44.617;23.433;25
+#RO;Ialomița County
+Ion Roată;44.667;26.767;37
+#RO;Iași County
+Iorcani;47.353;26.525;9
+Ion Neculce;47.203;27.053;2
+#RO;Neamț County
+Ion Creangă;46.870;26.980;23
+#RO;Prahova
+Iordăcheanu;45.044;26.239;6
+#RO;Satu Mare County
+Iojib;47.816;23.156;11
+#RO;Teleorman County
+Ionașcu;44.043;24.817;5
+#RO;Timiș County
+Iohanisfeld;45.567;20.863;8
+Iosifalău;45.782;21.681;5
+#RO;Vâlcea County
+Ioneşti;44.850;24.233;44
+#RU;Altai
+Iogach;51.782;87.263;13
+#US;California
+Ione;38.353;-120.933;70
+#US;Idaho
+Iona;43.526;-111.933;21
+#US;Iowa
+Iowa Falls;42.522;-93.251;52
+#US;Kansas
+Iola;37.924;-95.400;55
+#US;Louisiana
+Iowa;30.237;-93.014;32
+Iota;30.331;-92.496;15
+#US;Michigan
+Ionia;42.987;-85.071;114
+#US;Texas
+Iowa Park;33.951;-98.669;63
+Iowa Colony;29.482;-95.415;12
+#US;Wisconsin
+Iola;44.508;-89.131;13
+
+iong chiu chhi;Yangzhou;CN
+iong ciu;Yangzhou;CN
+iong choan chhi;Yangquan;CN
+iong ciong;Yangquan;CN
+iong gong;Yangjiang;CN
+iong kang chhi;Yangjiang;CN
+iokogama;Yokohama;JP
+iosu;Yeosu;KR
+iochkar ola;Yoshkar-Ola;RU
+ioshkar ola;Yoshkar-Ola;RU
+ionkers;Yonkers;US
+iosephopolis;San Jose;US
+ioannesburgum;Johannesburg;ZA
+iohanesburgi;Johannesburg;ZA

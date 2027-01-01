@@ -1,0 +1,368 @@
+#AL;Berat County
+Syzës;40.823;19.820;7
+#AL;Tirana
+Synej;41.180;19.543;0
+#AM;Syunik
+Syunik;39.202;46.472;6
+#AR;Chaco
+Santa Sylvina;-27.832;-61.136;90
+#AU;Australian Capital Territory
+Symonston;-35.352;149.159;6
+#AU;New South Wales
+Sydney Central Business District;-33.865;151.208;257
+Sylvania;-34.012;151.097;104
+North Sydney;-33.839;151.207;81
+Sylvania Waters;-34.019;151.109;31
+Sydney Olympic Park;-33.850;151.068;23
+Sydenham;-33.917;151.168;11
+#AU;Victoria
+Sydenham;-37.700;144.767;106
+#BE;Wallonia
+Saint-Symphorien;50.439;4.007;34
+#BY;Brest
+Syalyets;52.587;24.868;8
+#BY;Minsk
+Syenitsa;53.831;27.534;50
+Syomkava;54.010;27.441;15
+#CA;Nova Scotia
+Sydney Mines;46.237;-60.218;124
+North Sydney;46.208;-60.255;57
+Sydney Forks;46.060;-60.304;11
+#CA;Ontario
+Sydenham;44.227;-76.488;36
+Sydenham;44.567;-80.800;32
+#CA;Quebec
+Saint-Sylvestre;46.363;-71.227;10
+#CH;Zurich
+Dällikon / Sytenacher;47.438;8.445;9
+#CI;Zanzan District
+Sypaldouo;9.159;-2.951;10
+#CZ;South Moravian
+Syrovice;49.080;16.546;21
+#CZ;Vysocina
+Nové Syrovice;49.018;15.773;9
+#DE;North Rhine-Westphalia
+Syburg;51.425;7.489;14
+#DE;Saxony
+Syrau;50.543;12.079;18
+#DE;Saxony-Anhalt
+Sylda;51.679;11.426;5
+#FI;Paijat-Hame
+Sysmä;61.500;25.683;34
+#FR;Auvergne-Rhône-Alpes
+Saint-Symphorien-sur-Coise;45.632;4.457;33
+Saint-Symphorien-de-Lay;45.948;4.213;14
+Saint-Symphorien-sous-Chomérac;44.719;4.704;7
+Saint-Sylvestre;45.837;6.019;6
+#FR;Bourgogne-Franche-Comté
+Saint-Symphorien-de-Marmagne;46.839;4.331;9
+#FR;Centre-Val de Loire
+Saint-Symphorien-le-Château;48.517;1.761;9
+#FR;Grand Est
+Le Syndicat;48.017;6.684;18
+#FR;Hauts-de-France
+Saint-Sylvestre-Cappel;50.776;2.556;11
+#FR;New Aquitaine
+Saint-Sylvestre-sur-Lot;44.399;0.805;22
+Saint-Symphorien;46.264;-0.492;16
+Saint-Symphorien;44.428;-0.490;15
+Saint-Sylvestre;45.996;1.377;8
+La Gripperie-Saint-Symphorien;45.800;-0.951;5
+#FR;Normandy
+Saint-Sylvain;49.056;-0.218;12
+Saint-Symphorien-le-Valois;49.294;-1.555;7
+Saint-Symphorien-des-Bruyères;48.788;0.582;5
+#FR;Occitanie
+Saint-Bauzille-de-la-Sylve;43.617;3.546;8
+#FR;Pays de la Loire
+Saint-Symphorien;48.072;-0.114;5
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Sylvestre;43.723;7.250;147
+#GB;England
+Syston;52.683;-1.067;115
+Sywell;52.299;-0.797;11
+Syresham;52.068;-1.082;7
+#GB;Scotland
+Symington;55.552;-4.558;10
+Symbister;60.342;-1.025;8
+Symington;55.598;-3.595;8
+#GR;Attica
+Sykámino;38.302;23.730;9
+#GR;Central Macedonia
+Sykiá;40.039;23.940;23
+#GR;Epirus
+Sývota;39.407;20.248;10
+#GR;North Aegean
+Ágios Geórgios Sykoúsis;38.319;26.057;6
+Sykiáda;38.464;26.124;6
+#GR;Peloponnese
+Sykiá;36.764;22.943;8
+#GR;South Aegean
+Sými;36.615;27.836;24
+Áno Sýros;37.450;24.936;11
+#GR;Thessaly
+Sykoúrio;39.759;22.580;23
+#GR;West Greece
+Synoikismós Chavaríou;37.856;21.388;15
+Sylivainiótika;38.161;22.332;10
+#LU;Grevenmacher
+Roodt-sur-Syre;49.666;6.303;20
+#LU;Luxembourg
+Syren;49.562;6.222;7
+#NO;Buskerud
+Sylling;59.893;10.291;5
+#NO;Møre og Romsdal
+Syvik;62.550;6.300;6
+Sykkylven;62.396;6.588;0
+#NO;Vestland
+Syfteland;60.238;5.453;12
+#NZ;Canterbury
+Sydenham;-43.547;172.636;62
+#PL;Greater Poland
+Sypniewo;53.468;16.606;13
+#PL;Kujawsko-Pomorskie
+Sypniewo;53.370;17.327;13
+#PL;Lower Silesia
+Syców;51.308;17.720;108
+#PL;Mazovia
+Sypniewo;53.006;21.307;5
+#PL;Silesia
+Syrynia;50.020;18.346;31
+#RU;Altai Krai
+Sychëvka;52.051;84.779;22
+#RU;Chelyabinsk
+Syrostan;55.063;59.900;12
+#RU;Dagestan
+Syrtych;41.834;48.229;42
+#RU;Karelia
+Syapsya;61.922;33.387;7
+#RU;Komi
+Synya;65.372;58.039;10
+#RU;Leningradskaya Oblast'
+Syas’stroy;60.137;32.569;133
+#RU;Lipetsk Oblast
+Syrskoye;52.571;39.531;35
+#RU;Moscow Oblast
+Sychëvo;55.062;38.714;30
+Sychëvo;55.958;36.228;29
+#RU;Nizhny Novgorod Oblast
+Syava;58.015;46.322;38
+#RU;Perm Krai
+Sylva;58.033;56.771;77
+#RU;Ryazan Oblast
+Syntul;55.003;41.297;18
+#RU;Smolensk Oblast
+Sychëvka;55.830;34.277;85
+#RU;Sverdlovsk Oblast
+Sylva;57.309;58.773;13
+Verkhnyaya Sysert’;56.440;60.756;11
+#RU;Udmurtiya Republic
+Syumsi;57.111;51.615;56
+#RU;Ulyanovsk
+Bazarnyy Syzgan;53.750;46.759;60
+#RU;Vologda Oblast
+Syamzha;60.016;41.061;39
+#SE;Stockholm
+Sylta;59.480;17.716;8
+#SE;Västmanland
+Sylta;59.533;15.983;8
+#UA;Cherkasy
+Synookivka;49.730;32.221;7
+#UA;Chernivtsi
+Nyzhni Synivtsi;48.007;26.132;10
+#UA;Donetsk
+Syeverne;48.096;38.684;113
+#UA;Kherson
+Syvaske;46.385;34.547;42
+#UA;Khmelnytskyi
+Stara Synyava;49.597;27.615;53
+#UA;Kyiv City
+Syrets;50.480;30.445;456
+Synyoozernyi Masyv;50.511;30.405;63
+#UA;Luhansk
+Syrotyne;48.916;38.515;16
+Syrotyne;50.053;38.295;6
+#UA;Lviv
+Sykhiv;49.794;24.063;1511
+Verkhnie Synevydne;49.103;23.591;36
+Sykhiv;49.213;24.031;7
+#UA;Mykolaiv
+Syniukhyn Brid;48.145;30.819;17
+Syrove;47.896;30.457;16
+#UA;Odesa
+Sychavka;46.642;31.105;17
+#UA;Rivne Oblast
+Symoniv;50.574;26.630;18
+#UA;Sumy
+Verkhnya Syrovatka;50.829;34.959;37
+Nyzhnya Syrovatka;50.775;34.829;35
+Synivka;50.542;34.101;0
+#UA;Vinnytsia
+Sytkivtsi;48.909;29.199;22
+#UA;Zakarpattia
+Synevyr;48.493;23.621;46
+Synevyrska Poliana;48.585;23.689;14
+#US;Alabama
+Sylacauga;33.173;-86.252;127
+Sylvania;34.562;-85.812;19
+Sylvan Springs;33.516;-87.015;15
+#US;California
+Sylmar;34.308;-118.449;796
+#US;Georgia
+Sylvester;31.531;-83.837;60
+Sylvania;32.750;-81.637;25
+Sycamore;31.674;-83.637;7
+#US;Indiana
+Syracuse;41.428;-85.752;29
+#US;Kansas
+Syracuse;37.981;-101.754;17
+#US;Kentucky
+Symsonia;36.920;-88.520;6
+#US;Maryland
+Sykesville;39.374;-76.968;44
+#US;Massachusetts
+VA Boston Healthcare System, Brockton Campus;42.366;-71.059;55
+#US;Michigan
+Sylvan Lake;42.611;-83.329;18
+#US;Missouri
+Sycamore Hills;38.701;-90.350;7
+#US;Nebraska
+Syracuse;40.657;-96.186;20
+#US;New York
+North Syracuse;43.135;-76.130;69
+East Syracuse;43.065;-76.079;30
+Sylvan Beach;42.465;-77.108;11
+Sylvan Beach;43.196;-75.730;9
+#US;North Carolina
+Sylva;35.374;-83.226;26
+#US;Ohio
+Sycamore;40.950;-83.171;8
+Syracuse;38.998;-81.974;8
+#US;Oregon
+West Haven-Sylvan;45.516;-122.768;80
+#US;Pennsylvania
+Sykesville;41.050;-78.822;11
+#US;Virginia
+Hampden Sydney;37.242;-78.460;14
+#US;Wisconsin
+Sylvan;43.422;-90.628;5
+
+syaleuja;Sharjah;AE
+sydneium;Sydney;AU
+sydny;Sydney;AU
+sylht;Sylhet;BD
+sylt;Sylhet;BD
+syaleullua;Charleroi;BE
+syurix;Zürich;CH
+syuychan;Xuchang;CN
+synyng;Xining;CN
+syaogan si;Xiaogan;CN
+syanyan;Xianyang;CN
+syen yang si;Xianyang;CN
+syangsyang si;Xiangxiang;CN
+syangtan si;Xiangtan;CN
+syang yangsi;Xiangyang;CN
+syan;Xi’an;CN
+syameon si;Xiamen;CN
+syshuj;Sishui;CN
+symao;Pu'er;CN
+sypin;Siping;CN
+sypyng;Siping;CN
+synslkhw;Sincelejo;CO
+synsylykhw;Sincelejo;CO
+syana hose;San José;CR
+syututeugaleuteu;Stuttgart;DE
+syudad han djibouti;Djibouti;DJ
+syena;Aswān;EG
+syene;Aswān;EG
+syeue;Aswān;EG
+sybyya;Sevilla;ES
+syudad lineal;Ciudad Lineal;ES
+syepildeu;Sheffield;GB
+syrykwnda;Serekunda;GM
+symarang;Semarang;ID
+symaranj;Semarang;ID
+syrybwn;Cirebon;ID
+syamnagar;Shyamnagar;IN
+syngrawly;Singrauli;IN
+sypwrw;Sapporo;JP
+syariin;Sariwŏn-si;KP
+synwyjw;Sinŭiju;KP
+sye ul;Seoul;KR
+syou ouen;Seoul;KR
+sywl;Seoul;KR
+syunsen;Chuncheon;KR
+syjwng;Sejong;KR
+symkent;Shymkent;KZ
+symqnt;Shymkent;KZ
+symay;Semey;KZ
+symy;Semey;KZ
+sykasw;Sikasso;ML
+syghw;Ségou;ML
+sygw;Ségou;ML
+syjw;Ségou;ML
+sywdad fyktwrya;Ciudad Victoria;MX
+sywdad wyktwrya;Ciudad Victoria;MX
+sywdd wyqtwryh;Ciudad Victoria;MX
+sywdad awbrgn;Ciudad Obregón;MX
+sywdad awbrygwn;Ciudad Obregón;MX
+syudat xuares;Ciudad Juárez;MX
+sywdad khwars chyywaywa;Ciudad Juárez;MX
+sywdad khwaryz;Ciudad Juárez;MX
+sylaya;Celaya;MX
+sylayya;Celaya;MX
+syaallam;Shah Alam;MY
+sybas;Seeb;OM
+syudad han zamboanga;Zamboanga;PH
+syudad han tacloban;Tacloban;PH
+syudad nin tacloban;Tacloban;PH
+syan pablo;San Pablo;PH
+syudad han puerto princesa;Puerto Princesa;PH
+syudad nin puerto princesa;Puerto Princesa;PH
+syudad han ormoc;Ormoc;PH
+syodad nin olongapo;Olongapo;PH
+syudad nin malolos;Malolos;PH
+syudad han davao;Davao;PH
+syudad nin butuan;Butuan;PH
+syudad nin baguio;Baguio;PH
+syudad han bacolod;Bacolod City;PH
+syalkwt pakstan;Sialkot;PK
+syuchechin;Szczecin;PL
+syudad del este;Ciudad del Este;PY
+sywdad dl asth;Ciudad del Este;PY
+sywdad dyl asth;Ciudad del Este;PY
+syktyukar;Syktyvkar;RU
+syktywkar;Syktyvkar;RU
+syktyfkar;Syktyvkar;RU
+syqtybqr;Syktyvkar;RU
+syaheuti;Shakhty;RU
+synga;Singa;SD
+syonan to;Singapore;SG
+syngpwr;Singapore;SG
+sywas;Sivas;TR
+sywws;Sivas;TR
+symsn;Samsun;TR
+syn shw;Hsinchu;TW
+syngyda;Singida;TZ
+synjyda;Singida;TZ
+symferopol;Simferopol;UA
+sympheropolis;Simferopol;UA
+symfrbwl;Simferopol;UA
+symfrwbwl;Simferopol;UA
+symfrwpwl;Simferopol;UA
+symprwpwl;Simferopol;UA
+syfastwbwl;Sevastopol;UA
+syalleos;Charlotte;US
+syallos;Charlotte;US
+synsynaty;Cincinnati;US
+synsynty;Cincinnati;US
+syqgw;Chicago;US
+syynt pwl;Saint Paul;US
+syana di ego;San Diego;US
+syana phransisko;San Francisco;US
+syana hose;San Jose;US
+syanta ena;Santa Ana;US
+syatl;Seattle;US
+syudad bolivar;Ciudad Bolívar;VE
+sywdad bwlyfar;Ciudad Bolívar;VE
+sywdad bwlywar;Ciudad Bolívar;VE

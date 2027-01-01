@@ -1,0 +1,11 @@
+#FR;Auvergne-Rhône-Alpes
+Ygrande;46.552;2.944;7
+#FR;New Aquitaine
+Ygos-Saint-Saturnin;43.977;-0.738;12
+#PY;Alto Paraná Department
+Yguazú;-25.461;-55.005;34
+#PY;Canindeyú
+Villa Ygatimí;-24.124;-55.644;28
+#US;Texas
+San Ygnacio;27.043;-99.440;7
+

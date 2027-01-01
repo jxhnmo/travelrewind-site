@@ -1,0 +1,9 @@
+#CZ;South Bohemian Region
+Lnáře;49.458;13.784;7
+#PL;Kujawsko-Pomorskie
+Lniano;53.528;18.213;12
+
+lndn;London;CA
+lnyy;Linyi;CN
+lndn;London;GB
+lnkn;Lincoln;US

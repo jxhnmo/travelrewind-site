@@ -1,0 +1,36 @@
+#IL;Northern District
+Gvat;32.676;35.212;9
+#MD;Floreşti
+Gvozdova;47.905;28.350;7
+#NO;Telemark
+Gvarv;59.388;9.172;9
+#RO;Mehedinți County
+Gvardinița;44.395;23.146;17
+#RU;Kaliningrad Oblast
+Gvardeysk;54.648;21.065;131
+Gvardeyskoye;54.486;20.636;6
+
+gvaruzha;Guarujá;BR
+gvwnhmingz;Kunming;CN
+gveiyangz;Guiyang;CN
+gveilinz;Guilin;CN
+gveigangj;Guigang;CN
+gvangjcouh;Guangzhou;CN
+gvangajho u;Guangzhou;CN
+gvanjea;Guangzhou;CN
+gvantanamo;Guantánamo;CU
+gvajakil;Guayaquil;EC
+gvayakila;Guayaquil;EC
+gvatemala;Guatemala City;GT
+gvatemalurbo;Guatemala City;GT
+gvalijar;Gwalior;IN
+gvalijor;Gwalior;IN
+gvalior;Gwalior;IN
+gvaliyara;Gwalior;IN
+gvangaju;Gwangju;KR
+gvangmeong;Gwangmyeong;KR
+gvadalupe;Guadalupe;MX
+gvadalachara;Guadalajara;MX
+gvadalahara;Guadalajara;MX
+gvadalaharo;Guadalajara;MX
+gvadalakhara;Guadalajara;MX

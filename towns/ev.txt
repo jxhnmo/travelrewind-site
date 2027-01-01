@@ -1,0 +1,218 @@
+#AO;Cunene
+Evale;-16.553;15.740;0
+#AU;Australian Capital Territory
+Evatt;-35.212;149.069;52
+#AU;New South Wales
+Evans Head;-29.118;153.431;33
+Eveleigh;-33.896;151.192;7
+#AU;Queensland
+Everton Park;-27.407;152.988;88
+Everton Hills;-27.389;152.971;58
+#AU;South Australia
+Evanston Park;-34.623;138.741;42
+Evanston;-34.617;138.734;22
+Evanston Gardens;-34.623;138.722;18
+Evandale;-34.906;138.635;14
+Everard Park;-34.952;138.575;11
+#AU;Tasmania
+Evandale;-41.569;147.253;13
+#AU;Victoria
+Mount Evelyn;-37.783;145.383;95
+#BE;Flanders
+Everberg;50.877;4.570;41
+Everbeek;50.763;3.809;21
+#BE;Wallonia
+Evrehailles;50.320;4.913;19
+Evregnies;50.713;3.287;11
+Évegnée-Tignée;50.646;5.708;9
+Evelette;50.412;5.174;8
+#CA;Alberta
+Evergreen;50.929;-114.100;208
+Evanston;51.164;-114.123;187
+Evansdale;53.610;-113.481;56
+Evergreen;53.632;-113.351;15
+#CA;New Brunswick
+Evergreen Park;46.113;-64.864;7
+#CA;Newfoundland and Labrador
+Evergreen Village;47.539;-52.834;46
+#CA;Ontario
+Evanturel;47.768;-79.825;5
+#CA;Saskatchewan
+Evergreen;52.167;-106.567;105
+#CH;Bern
+Evilard;47.150;7.239;23
+#CH;Valais
+Evolène;46.114;7.494;16
+Evionnaz;46.181;7.022;10
+#CM;Centre
+Évodoula;4.093;11.198;15
+#CV;São Vicente
+Cruz João Évora;16.890;-24.980;20
+#CY;Nicosia
+Evrýchou;35.041;32.902;9
+#DE;Lower Saxony
+Deutsch Evern;53.201;10.433;37
+Wendisch Evern;53.216;10.471;16
+Evessen;52.189;10.711;14
+Eversmeer;53.560;7.433;9
+Everode;51.950;9.917;5
+#DE;North Rhine-Westphalia
+Eving;51.552;7.481;224
+Everswinkel;51.926;7.847;96
+#FI;South Ostrobothnia
+Evijärvi;63.367;23.483;23
+#FR;Auvergne-Rhône-Alpes
+Évian-les-Bains;46.401;6.588;82
+Pont-Évêque;45.532;4.909;55
+Évires;46.038;6.225;13
+Éveux;45.827;4.623;9
+#FR;Bourgogne-Franche-Comté
+Évans;47.179;5.768;6
+#FR;Brittany
+Saint-Évarzec;47.937;-4.021;31
+Évran;48.382;-1.981;16
+#FR;Hauts-de-France
+Évin-Malmaison;50.439;3.031;48
+Évergnicourt;49.443;4.041;6
+#FR;New Aquitaine
+Évaux-les-Bains;46.175;2.485;16
+#FR;Normandy
+Évrecy;49.099;-0.504;14
+Le Vieil-Évreux;49.005;1.238;8
+#FR;Pays de la Loire
+Évron;48.156;-0.402;78
+Le May-sur-Èvre;47.137;-0.893;41
+#FR;Provence-Alpes-Côte d'Azur
+Évenos;43.164;5.846;21
+#FR;Île-de-France
+Évecquemont;49.014;1.944;7
+Everly;48.467;3.250;6
+#GB;England
+Papworth Everard;52.249;-0.118;29
+Eversley;51.354;-0.889;26
+Evercreech;51.148;-2.506;18
+Evenwood;54.622;-1.761;16
+Church End, Eversholt;51.982;-0.570;7
+Evenley;52.005;-1.145;6
+Everton;52.146;-0.246;5
+Eversholt;51.987;-0.560;4
+Evesbatch;52.133;-2.450;0
+#GB;Scotland
+Evanton;57.664;-4.340;14
+#GQ;Centro Sur
+Evinayong;1.437;10.551;85
+#GR;Central Macedonia
+Evropós;40.897;22.553;38
+Évzonoi;41.104;22.557;8
+#GR;East Macedonia and Thrace
+Évlalo;40.983;24.800;0
+#GR;Peloponnese
+Evrostína;38.072;22.394;35
+#GR;Thessaly
+Evxinoúpolis;39.184;22.738;21
+#IL;Jerusalem
+Even Sappir;31.763;35.134;7
+#IL;Northern District
+‘Evron;32.993;35.100;8
+#IL;Southern District
+Even Shemu’el;31.576;34.763;18
+#IN;Rajasthan
+Evri;25.032;73.918;48
+#IT;Campania
+San Marco Evangelista;41.037;14.340;63
+#IT;Sicily
+Evangelisti-Rubino;37.984;15.173;5
+#MX;Jalisco
+San Lucas Evangelista;20.408;-103.362;25
+#MX;Oaxaca
+San Pedro Evangelista;17.183;-95.261;6
+#MX;Veracruz
+San Juan Evangelista;17.886;-95.140;40
+#NL;Utrecht
+Everdingen;51.965;5.156;12
+#NO;Agder
+Evje;58.586;7.804;0
+#NO;Nordland
+Evjen;68.267;13.733;21
+#NO;Troms
+Evenskjer;68.583;16.572;6
+#PH;Mimaropa
+Evangelista;13.334;121.097;26
+#PT;Leiria
+Évora;39.516;-8.971;6
+#PT;Évora
+Évora Monte;38.765;-7.717;5
+#RU;Magadan Oblast
+Evensk;61.917;159.233;20
+#SE;Skåne
+Everöd;55.900;14.100;10
+#TR;Afyonkarahisar Province
+Evciler;38.041;29.887;49
+#TR;Ankara
+Evren;39.024;33.806;0
+#TR;Antalya
+Evrenseki;36.839;31.356;26
+#TR;Aydın
+Evciler;37.598;28.062;25
+#TR;Canakkale
+Evciler;39.776;26.772;13
+Evreşe;40.666;26.884;0
+#TR;Gümüşhane Province
+Evren;40.245;39.175;46
+#TR;Iğdır
+Evci;40.030;44.144;13
+#TR;Mardin
+Evkuran;37.660;40.964;5
+#TR;Mersin
+Evciler;36.158;32.905;6
+#TR;İzmir Province
+Evka-Üç;38.471;27.251;206
+Evka-Beş;38.517;27.053;127
+Evka-İki;38.501;27.088;41
+Evka-Altı;38.503;27.089;23
+#US;Alabama
+Evergreen;31.433;-86.957;38
+Eva;34.332;-86.759;5
+#US;Colorado
+Evergreen;39.633;-105.317;90
+#US;Illinois
+Evansville;38.090;-89.938;7
+#US;Iowa
+Evansdale;42.469;-92.281;48
+Everly;43.160;-95.328;6
+#US;Kentucky
+Evarts;36.866;-83.190;10
+#US;Maryland
+Lake Evesham;39.366;-76.614;5
+#US;Michigan
+Evart;43.901;-85.258;19
+#US;Minnesota
+Eveleth;47.462;-92.540;37
+Evansville;46.004;-95.683;6
+#US;Montana
+Evergreen;48.226;-114.276;76
+#US;New York
+Evans Mills;44.088;-75.807;6
+#US;Ohio
+Evendale;39.256;-84.418;28
+#US;Pennsylvania
+Evansburg;40.181;-75.429;21
+Evans City;40.769;-80.063;18
+Everett;40.011;-78.373;18
+Everson;40.091;-79.588;8
+#US;Texas
+Everman;32.631;-97.289;64
+Evadale;30.355;-94.073;15
+#US;Washington
+Everson;48.920;-122.343;26
+#US;Wisconsin
+Evansville;42.780;-89.299;52
+Evergreen;44.842;-89.638;37
+#US;Wyoming
+Evanston;41.268;-110.963;121
+Evansville;42.860;-106.268;29
+#ZA;Mpumalanga
+Evander;-26.471;29.110;122
+
+evelaneda;Avellaneda;AR
+evrek nowydh;New York City;US

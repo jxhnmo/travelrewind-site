@@ -1,0 +1,7 @@
+#GR;Central Greece
+Ftéri;38.900;22.046;5
+#GR;East Macedonia and Thrace
+Fteliá;41.083;24.190;6
+
+ftohomana;Thessaloníki;GR
+fth tkw;Petaẖ Tiqva;IL

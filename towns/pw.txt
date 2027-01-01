@@ -1,0 +1,61 @@
+#GB;Wales
+Pwllheli;52.890;-4.415;41
+
+pwsadas;Posadas;AR
+pwsads;Posadas;AR
+pwrmwsh;Formosa;AR
+pwrtw nwbw;Porto-Novo;BJ
+pwrtw nwww;Porto-Novo;BJ
+pwrtlzh;Fortaleza;BR
+pwrtw algrh;Porto Alegre;BR
+pwrtw alygry;Porto Alegre;BR
+pwnta grwsa;Ponta Grossa;BR
+pwrtw wlyw;Porto Velho;BR
+pwant nwar;Pointe-Noire;CG
+pwyrtw mwnt;Puerto Montt;CL
+pwtyan;Putian;CN
+pwnyng;Puning;CN
+pwswn;Fushun;CN
+pwyang;Puyang;CN
+pwpayan;Popayán;CO
+pwrtw wyyjw;Portoviejo;EC
+pwrtwbykhw;Portoviejo;EC
+pwrtwwyjw;Portoviejo;EC
+pwrtsmwt;Portsmouth;GB
+pwrtw prns;Port-au-Prince;HT
+pwrtwprns;Port-au-Prince;HT
+pwntyanak;Pontianak;ID
+pwrnya;Purnia;IN
+pwrnyh;Purnia;IN
+pwry;Puri;IN
+pwna;Pune;IN
+pwnh;Pune;IN
+pwny;Pune;IN
+pwdgwrytsa;Podgorica;ME
+pwdgwryzh;Podgorica;ME
+pwybla;Puebla;MX
+pwrtw bayarta khalyskw;Puerto Vallarta;MX
+pwrtw wyyyarta;Puerto Vallarta;MX
+pwrt harkwrt;Port Harcourt;NG
+pwrt hrqwrt;Port Harcourt;NG
+pwkhara;Pokhara;NP
+pwkaaypa;Pucallpa;PE
+pwkalpa;Pucallpa;PE
+pwkaypa;Pucallpa;PE
+pwrt mwrsby;Port Moresby;PG
+pwrtwprnss;Puerto Princesa;PH
+pwyrtw prnsysa;Puerto Princesa;PH
+pwyzn;Poznań;PL
+pwznan;Poznań;PL
+pwznn;Poznań;PL
+pwrtw;Porto;PT
+pwrt swdan;Port Sudan;SD
+pwngl;Punggol;SG
+pwltawa;Poltava;UA
+pwltbh;Poltava;UA
+pwrt wwrt;Fort Worth;US
+pwrt wyyn;Fort Wayne;US
+pwrtlnd;Portland;US
+pwrt alyzabt;Gqeberha;ZA
+pwlwkwanh;Polokwane;ZA
+pwlwkwyn;Polokwane;ZA

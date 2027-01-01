@@ -1,0 +1,64 @@
+#DK;Zealand
+Nykøbing Sjælland;55.925;11.671;50
+#FO;Eysturoy
+Við Sjógv;62.120;-6.750;12
+#NO;Møre og Romsdal
+Sjøholt;62.483;6.814;16
+#NO;Oslo
+Sjølyststranda;59.921;10.680;15
+#NO;Troms
+Sjøvegan;68.874;17.847;8
+#RS;Central Serbia
+Sjenica;43.273;19.999;0
+#SE;Dalarna
+Sjövik;60.150;16.317;9
+#SE;Skåne
+Sjöbo;55.631;13.706;79
+Sjörröd;56.283;13.917;7
+#SE;Värmland
+Sjötorp;59.483;14.250;6
+#SE;Västra Götaland
+Sjömarken;57.715;12.835;26
+Sjuntorp;58.200;12.217;22
+Sjövik;57.917;12.367;9
+
+sjcampos;São José dos Campos;BR
+sjujchzhou;Tongshan;CN
+sjangrao;Shangrao;CN
+sjujchan;Xuchang;CN
+sjuin;Xiuying;CN
+sjaogan;Xiaogan;CN
+sjan jan;Xianyang;CN
+sjanjang;Xianyang;CN
+sjan tao;Xiantao;CN
+sjan nin;Xianning;CN
+sjansjan;Xiangxiang;CN
+sjangtan;Xiangtan;CN
+sjantan;Xiangtan;CN
+sjan jan;Xiangyang;CN
+sjangjang;Xiangyang;CN
+sjanujan;Xiangyang;CN
+sjan;Xi’an;CN
+sjamehn;Xiamen;CN
+sjamen;Xiamen;CN
+sjamun;Xiamen;CN
+sjamyn;Xiamen;CN
+sjaoxing;Shaoxing;CN
+sjantou;Shantou;CN
+sjanghae;Shanghai;CN
+sjanghai;Shanghai;CN
+sjangh;Shanghai;CN
+sjaoyang;Shaoyang;CN
+sjenyang;Shenyang;CN
+sjudzou;Xuzhou;CN
+sjujchzhou;Xuzhou;CN
+sjtraasburg;Strasbourg;FR
+sjiraz;Shiraz;IR
+sjimkent;Shymkent;KZ
+sjymkent;Shymkent;KZ
+sjudad khvarez;Ciudad Juárez;MX
+sjudad del este;Ciudad del Este;PY
+sjachty;Shakhty;RU
+sjakhty;Shakhty;RU
+sjeverni kartum;Khartoum North;SD
+sjudad guajan;Ciudad Guayana;VE

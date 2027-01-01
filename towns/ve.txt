@@ -1,0 +1,2439 @@
+#AG;Saint Peter Parish
+Vernons;17.092;-61.771;6
+#AL;Berat County
+Velabisht;40.702;19.932;85
+Vërtop;40.629;20.054;49
+Veterrik;40.736;19.910;8
+Velagosht;40.837;19.968;8
+Veleshnjë;40.629;19.938;5
+Vendresha e Vogël;40.507;20.135;1
+#AL;Korçë County
+Velçan;40.955;20.462;0
+#AL;Shkodër County
+Velipojë;41.878;19.406;0
+#AL;Vlorë County
+Vergo;40.007;20.009;0
+#AM;Ararat
+Vedi;39.913;44.721;121
+Verin Artashat;39.999;44.582;40
+Pokr Vedi;39.903;44.603;35
+Verin Dvin;40.024;44.592;19
+#AM;Gegharkunik
+Verin Getashen;40.131;45.253;45
+#AM;Kotayk
+Verin Ptghni;40.244;44.574;11
+#AM;Syunik
+Verishen;39.531;46.318;22
+#AM;Tavush
+Verin Karmiraghbyur;40.880;45.442;15
+Verin Tsaghkavan;40.941;45.331;7
+#AM;Vayots Dzor
+Vernashen;39.792;45.364;12
+#AR;Buenos Aires
+Vedia;-34.498;-61.542;96
+Sierra de la Ventana;-38.138;-61.795;18
+Verónica;-35.387;-57.338;0
+#AR;Chaco
+General Vedia;-26.932;-58.659;35
+La Verde;-27.129;-59.375;30
+#AR;Cordoba
+Isla Verde;-33.239;-62.403;42
+Dalmacio Vélez;-32.609;-63.583;13
+#AR;Entre Rios
+Oro Verde;-31.825;-60.516;25
+#AR;La Pampa
+Veinticinco de Mayo;-37.775;-67.714;102
+#AR;Mendoza
+Veinticinco de Mayo;-34.584;-68.545;21
+#AR;Misiones
+Veinticinco de Mayo;-27.378;-54.745;55
+#AR;Santa Fe
+Monte Vera;-31.518;-60.678;67
+#AT;Carinthia
+Sankt Veit an der Glan;46.768;14.360;105
+St. Veiter Vorstadt;46.632;14.306;37
+Velden am Wörther See;46.613;14.041;24
+Lind ob Velden;46.602;14.003;10
+#AT;Lower Austria
+Velm;48.033;16.433;18
+Sankt Veit an der Gölsen;48.043;15.669;7
+#AT;Salzburg
+Sankt Veit im Pongau;47.333;13.150;40
+#AT;Styria
+Sankt Veit am Vogau;46.747;15.626;8
+Veitsch;47.578;15.495;3
+#AT;Tyrol
+Sankt Veit in Defereggen;46.927;12.430;0
+#AT;Upper Austria
+Sankt Veit im Mühlkreis;48.468;14.164;8
+Veichter;48.373;14.523;5
+#AU;New South Wales
+Mount Vernon;-33.860;150.810;12
+#AU;Queensland
+Point Vernon;-25.257;152.817;57
+Veteran;-26.159;152.690;9
+Verrierdale;-26.482;152.999;8
+#AU;Victoria
+Vermont South;-37.857;145.183;120
+Vermont;-37.836;145.194;110
+Venus Bay;-38.700;145.822;10
+Ventnor;-38.468;145.174;10
+#BA;Federation of B&H
+Velagići;44.556;16.733;50
+#BA;Srpska
+Velika Obarska;44.805;19.162;35
+Velika Sočanica;44.885;17.923;15
+#BE;Flanders
+Veurne;51.073;2.668;120
+Veerle;51.070;4.988;57
+Veldegem;51.105;3.159;52
+Veltem-Beisem;50.908;4.619;47
+Veldwezelt;50.868;5.631;39
+Velzeke-Ruddershove;50.883;3.783;34
+Velm;50.779;5.131;26
+Vertrijk;50.829;4.835;21
+Verrebroek;51.255;4.189;20
+Vechmaal;50.762;5.375;6
+#BE;Wallonia
+Vedrin;50.503;4.876;73
+Verlaine;50.607;5.317;36
+Velaine;50.478;4.610;35
+Vezin;50.496;5.009;23
+Vezon;50.569;3.505;14
+Velaines;50.668;3.487;11
+Vellereille-les-Brayeux;50.380;4.151;11
+Wez-Velvain;50.546;3.389;10
+Fays-les-Veneurs;49.866;5.161;5
+Vergnies;50.199;4.303;5
+Vesqueville;50.006;5.397;5
+#BG;Ruse
+Vetovo;43.700;26.267;52
+#BG;Shumen
+Veliki Preslav;43.167;26.817;94
+Venets;43.550;26.933;14
+#BG;Varna
+Vetrino;43.317;27.433;14
+#BR;Alagoas
+Mar Vermelho;-9.447;-36.388;32
+#BR;Bahia
+Tabocas do Brejo Velho;-12.704;-44.010;120
+Vereda;-17.223;-40.085;60
+#BR;Espírito Santo
+Venda Nova do Imigrante;-20.327;-41.134;0
+#BR;Goiás
+Carmo do Rio Verde;-15.354;-49.708;97
+Nova Veneza;-16.371;-49.323;95
+Ouro Verde de Goiás;-16.220;-49.193;41
+Campos Verdes;-14.258;-49.657;40
+#BR;Maranhão
+Lago Verde;-4.042;-44.933;148
+#BR;Mato Grosso
+Vera;-12.306;-55.317;134
+Nova Monte Verde;-9.982;-57.535;85
+Nova Monte Verde;-9.980;-57.467;0
+Vera;-12.286;-55.297;0
+#BR;Minas Gerais
+Águas Vermelhas;-15.747;-41.460;140
+Rio Vermelho;-18.294;-43.009;126
+Conceição do Rio Verde;-21.881;-45.085;125
+Mato Verde;-15.397;-42.866;120
+Cabo Verde;-21.472;-46.396;114
+Mata Verde;-15.686;-40.741;91
+Verdelândia;-15.589;-43.603;77
+Ouro Verde de Minas;-18.071;-41.270;58
+Cana Verde;-21.021;-45.182;53
+Veredinha;-17.399;-42.736;52
+Vermelho Novo;-20.036;-42.267;49
+Monte Verde;-22.864;-46.035;41
+Ribeirão Vermelho;-21.191;-45.062;41
+Veríssimo;-19.663;-48.308;34
+Santa Bárbara do Monte Verde;-21.959;-43.702;31
+São Sebastião do Rio Verde;-22.218;-44.976;23
+#BR;Paraná
+Ventania;-24.246;-50.243;97
+Vera Cruz do Oeste;-25.058;-53.877;82
+Verê;-25.881;-52.908;79
+Ouro Verde do Oeste;-24.773;-53.904;68
+Boa Ventura de São Roque;-24.881;-51.545;64
+#BR;Paraíba
+Boa Ventura;-7.414;-38.216;52
+Ouro Velho;-7.623;-37.149;29
+Curral Velho;-7.581;-38.198;23
+#BR;Pernambuco
+Santa Cruz da Baixa Verde;-7.821;-38.153;116
+Verdejante;-7.926;-38.972;92
+Vertente do Lério;-7.771;-35.850;76
+#BR;Piauí
+Elesbão Veloso;-6.202;-42.140;136
+Vera Mendes;-7.603;-41.483;32
+#BR;Rio Grande do Norte
+Pedro Velho;-6.439;-35.221;138
+Vera Cruz;-6.044;-35.428;107
+Caiçara do Rio do Vento;-5.760;-35.998;33
+Venha-Ver;-6.326;-38.484;30
+Lagoa de Velhos;-6.004;-35.872;26
+#BR;Rio Grande do Sul
+Vale Verde;-29.784;-52.184;32
+Estrela Velha;-29.177;-53.159;31
+São Vendelino;-29.369;-51.377;23
+Nicolau Vergueiro;-28.536;-52.464;19
+Vespasiano Corrêa;-29.067;-51.859;18
+Porto Vera Cruz;-27.736;-54.901;16
+Engenho Velho;-27.708;-52.913;13
+#BR;Santa Catarina
+Nova Veneza;-28.637;-49.498;137
+Erval Velho;-27.276;-51.442;49
+Salto Veloso;-26.907;-51.406;44
+Ouro Verde;-26.694;-52.312;22
+#BR;São Paulo
+Casa Verde;-23.501;-46.657;805
+Vera Cruz;-22.220;-49.819;102
+Ouro Verde;-21.489;-51.700;78
+Onda Verde;-20.608;-49.295;48
+#BY;Mogilev
+Veyno;53.833;30.383;17
+#BY;Vitebsk
+Verkhnedvinsk;55.777;27.937;68
+#CA;Alberta
+Vegreville;53.500;-112.052;57
+Vermilion;53.354;-110.858;41
+Fort Vermilion;58.392;-116.007;8
+#CA;British Columbia
+Vedder Crossing;49.100;-121.967;226
+#CA;New Brunswick
+Pointe-Verte;47.854;-65.766;9
+Rivière-Verte;47.320;-68.143;7
+#CA;Newfoundland and Labrador
+Baie Verte;49.933;-56.182;13
+#CA;Ontario
+Vermilion Bay;49.860;-93.388;12
+#CA;Quebec
+Verdun;45.460;-73.571;692
+Verchères;45.783;-73.349;40
+Venise-en-Québec;45.083;-73.132;15
+L'Isle-Verte;48.013;-69.341;14
+Saint-Pierre-de-Véronne-à-Pike-River;45.117;-73.066;5
+#CH;Aargau
+Veltheim;47.438;8.147;14
+#CH;Bern
+Vechigen;46.946;7.561;46
+#CH;Geneva
+Versoix;46.284;6.162;115
+Veyrier;46.167;6.184;98
+#CH;Jura
+Vendlincourt;47.453;7.151;6
+#CH;Neuchâtel
+Les Verrières;46.904;6.480;7
+#CH;Ticino
+Verscio;46.185;8.732;10
+#CH;Valais
+Vétroz;46.222;7.279;41
+Verbier;46.100;7.227;20
+Vernayaz;46.137;7.039;16
+Vex;46.212;7.398;14
+Veyras;46.302;7.536;0
+#CH;Vaud
+Veytaux;46.421;6.930;7
+Chavannes-le-Veyron;46.607;6.451;0
+#CH;Zurich
+Veltheim (Kreis 5);47.514;8.717;89
+Veltheim (Kreis 5) / Rosenberg;47.514;8.716;48
+Veltheim (Kreis 5) / Blumenau;47.506;8.716;41
+#CI;Montagnes
+Vétouo;6.963;-8.116;28
+Véguien;7.141;-8.015;17
+#CI;Savanes District
+Vénisiguévogo;9.585;-6.018;9
+#CL;Aysén
+Lago Verde;-44.240;-71.850;9
+#CO;Antioquia
+Venecia;5.963;-75.738;103
+Vegachí;6.761;-74.795;96
+#CO;Boyacá
+Ventaquemada;5.368;-73.521;17
+#CO;Cauca Department
+La Vega;2.002;-76.779;35
+#CO;Cundinamarca
+La Vega;5.002;-74.342;57
+Vergara;5.118;-74.345;23
+Venecia;4.088;-74.477;13
+#CO;Santander Department
+Vetas;7.309;-72.871;12
+#CO;Tolima Department
+Venadillo;4.719;-74.929;113
+#CO;Valle del Cauca Department
+Versalles;4.575;-76.199;35
+#CU;Havana
+Vedado;23.138;-82.393;1084
+Vedado del Cotorro;23.050;-82.250;746
+#CU;Villa Clara Province
+Rancho Veloz;22.881;-80.391;45
+Vega Alta;22.550;-79.819;11
+#CV;Ribeira Grande de Santiago
+Cidade Velha;14.915;-23.605;33
+#CV;São Filipe
+Ponta Verde;15.199;-23.600;11
+Ponta Verde;14.982;-24.460;11
+#CV;São Miguel
+Veneza;15.193;-23.597;12
+#CZ;Carlsbad Region
+Velká Hleďsebe;49.962;12.668;22
+Velichov;50.284;13.010;5
+#CZ;Central Bohemia
+Velké Přílepy;50.160;14.314;36
+Vestec;49.980;14.505;33
+Velvary;50.282;14.236;31
+Veltrusy;50.270;14.329;23
+Velim;50.060;15.107;22
+Velký Osek;50.099;15.186;22
+Veleň;50.173;14.554;21
+Velké Popovice;49.923;14.639;19
+Veltruby;50.071;15.185;13
+Velká Dobrá;50.110;14.070;13
+Velký Borek;50.345;14.515;8
+Velké Přítočno;50.116;14.128;8
+Větrušice;50.191;14.383;7
+Věšín;49.615;13.824;6
+#CZ;Hradec Králové Region
+Velké Poříčí;50.462;16.189;23
+Velké Svatoňovice;50.532;16.029;11
+Vysoké Veselí;50.331;15.436;9
+Velichovky;50.357;15.842;8
+Velká Jesenice;50.361;16.038;7
+#CZ;Liberec Region
+Velké Hamry;50.714;15.315;28
+#CZ;Moravian-Silesian Region
+Vendryně;49.667;18.713;45
+Velká Polom;49.864;18.093;22
+Veřovice;49.539;18.114;20
+Velké Hoštice;49.936;17.974;18
+Velké Heraltice;49.975;17.729;16
+Velké Albrechtice;49.750;18.044;12
+Větřkovice;49.781;17.820;8
+#CZ;Olomouc Region
+Velká Bystřice;49.595;17.365;37
+Velký Týnec;49.550;17.334;32
+Velké Losiny;50.032;17.041;29
+Velký Újezd;49.579;17.483;14
+Věrovany;49.461;17.288;13
+Veselíčko;49.530;17.503;8
+Velká Kraš;50.363;17.146;7
+Velké Kunětice;50.322;17.263;5
+#CZ;Pardubice Region
+Vendolí;49.740;16.413;9
+Verměřovice;50.005;16.563;8
+#CZ;Plzeň Region
+Vejprnice;49.730;13.276;26
+Velhartice;49.265;13.390;9
+Velký Bor;49.365;13.701;6
+#CZ;Prague
+Veleslavín;50.092;14.358;66
+Velká Chuchle;50.012;14.387;24
+#CZ;South Bohemian Region
+Veselí nad Lužnicí;49.184;14.697;65
+Velešín;48.829;14.463;40
+Větřní;48.774;14.286;39
+České Velenice;48.769;14.964;35
+#CZ;South Moravian
+Veselí nad Moravou;48.954;17.376;106
+Velké Bílovice;48.849;16.892;39
+Velké Opatovice;49.612;16.679;34
+Velké Pavlovice;48.905;16.816;31
+Veverská Bítýška;49.276;16.437;28
+Velká nad Veličkou;48.883;17.521;28
+Velké Němčice;48.992;16.672;19
+Velešovice;49.179;16.849;12
+Veverské Knínice;49.237;16.402;8
+Vedrovice;49.021;16.378;8
+Velatice;49.197;16.754;8
+Vémyslice;49.022;16.257;7
+Horní Věstonice;48.875;16.626;5
+Věteřov;49.029;17.056;5
+#CZ;Vysocina
+Velké Meziříčí;49.355;16.012;117
+Velká Bíteš;49.288;16.227;55
+Velký Beranov;49.405;15.667;13
+Nové Veselí;49.520;15.909;12
+Velká Losenice;49.581;15.837;12
+Věž;49.564;15.459;8
+Věcov;49.616;16.170;7
+Větrný Jeníkov;49.476;15.479;6
+#CZ;Zlín
+Velké Karlovice;49.361;18.284;23
+Velehrad;49.105;17.394;13
+Veselá;49.237;17.775;7
+Velký Ořechov;49.109;17.668;7
+Veletiny;49.037;17.562;6
+#CZ;Ústí nad Labem Region
+Vejprty;50.492;13.032;28
+Velký Šenov;50.991;14.374;20
+Velké Březno;50.663;14.142;20
+Velemín;50.539;13.977;14
+Verneřice;50.661;14.301;11
+Velké Chvojno;50.732;14.037;7
+Vědomice;50.434;14.254;7
+#DE;Baden-Wurttemberg
+Vellberg;49.084;9.879;43
+Veringenstadt;48.185;9.211;23
+Hausen ob Verena;48.054;8.725;0
+#DE;Bavaria
+Veitshöchheim;49.833;9.882;103
+Velden;48.366;12.256;65
+Neumarkt-Sankt Veit;48.361;12.507;62
+Veitsbronn;49.512;10.888;62
+Velburg;49.232;11.672;54
+Velden;49.614;11.510;19
+Vestenbergsgreuth;49.688;10.652;16
+#DE;Brandenburg
+Velten;52.689;13.177;115
+Vetschau;51.786;14.079;99
+#DE;Bremen
+Vegesack;53.179;8.622;348
+#DE;Hamburg
+Veddel;53.520;10.037;44
+#DE;Lower Saxony
+Velpke;52.408;10.936;45
+Veenhusen;53.290;7.492;42
+Veltenhof;52.308;10.489;27
+Veltheim;52.219;10.683;10
+#DE;Mecklenburg-Vorpommern
+Velgast;54.272;12.811;20
+Vellahn;53.401;10.967;9
+Ventschow;53.788;11.580;8
+Veelböken;53.749;11.183;8
+#DE;North Rhine-Westphalia
+Velen;51.894;6.988;131
+Vettweiß;50.733;6.600;91
+#DE;Rheinland-Pfalz
+Vettelschoß;50.617;7.350;35
+Venningen;49.282;8.174;10
+Veldenz;49.889;7.022;9
+Veitsrodt;49.756;7.301;7
+Vendersheim;49.866;8.069;6
+#DE;Saxony
+Venusberg;50.699;13.019;24
+#DE;Saxony-Anhalt
+Veckenstedt;51.901;10.732;14
+#DE;Thuringia
+Veilsdorf;50.409;10.809;32
+Kloster Veßra;50.500;10.650;4
+#DK;Capital Region
+Veksø;55.755;12.238;18
+#DK;Central Jutland
+Vemb;56.342;8.337;12
+#DK;North Denmark
+Vestbjerg;57.132;9.959;31
+Vester Hassing;57.068;10.126;26
+Vestervig;56.763;8.319;6
+Vester Hornum;56.832;9.360;5
+#DK;South Denmark
+Vejen;55.481;9.138;85
+Vester-Skerninge;55.073;10.455;13
+Øster Vedsted;55.315;8.736;8
+Nørre Vejrup;55.522;8.783;8
+#DK;Zealand
+Ruds-Vedby;55.541;11.380;17
+#DO;Espaillat Province
+Veragua Arriba;19.583;-70.333;59
+#DO;La Vega
+Río Verde Arriba;19.316;-70.566;36
+#EC;Bolívar
+Facundo Vela;-1.206;-79.065;0
+#EC;Canar
+Ventura;-2.248;-79.124;0
+#EC;Esmeraldas
+Río Verde;1.073;-79.413;0
+#EC;Guayas
+General Vernaza;-1.763;-79.791;0
+#EC;Tungurahua Province
+Juan Benigno Vela;-1.302;-78.694;0
+#EC;Zamora Chinchipe
+Veintiocho de Mayo;-3.636;-78.927;0
+San Francisco del Vergel;-4.678;-79.046;0
+#EE;Põlvamaa
+Veriora;58.004;27.352;5
+#ES;Andalusia
+Vera;37.243;-1.859;140
+Vejer de la Frontera;36.252;-5.967;130
+Churriana de la Vega;37.145;-3.646;120
+Huétor Vega;37.145;-3.570;113
+Velez Rubio;37.648;-2.077;66
+Cenes de la Vega;37.160;-3.535;63
+Cúllar-Vega;37.154;-3.671;55
+Vélez de Benaudalla;36.832;-3.515;26
+Vélez-Blanco;37.692;-2.096;20
+Venta Nueva;37.186;-4.037;8
+Ventas de Huelma;37.068;-3.820;7
+Velefique;37.194;-2.402;2
+#ES;Aragon
+Vera de Moncayo;41.824;-1.688;4
+Velilla de Ebro;41.374;-0.435;3
+Pozán de Vero;42.082;0.031;2
+Velilla de Jiloca;41.275;-1.604;1
+Cañada Vellida;40.708;-0.915;0
+Veguillas de la Sierra;40.150;-1.400;0
+#ES;Asturias
+Vegadeo;43.468;-7.054;44
+#ES;Balearic Islands
+Cami Vell de Sant Mateu;39.014;1.374;0
+#ES;Canary Islands
+Vecindario;27.846;-15.445;149
+Vega de San Mateo;28.009;-15.533;77
+#ES;Cantabria
+Vega de Pas;43.157;-3.783;9
+#ES;Castille and León
+Venta de Baños;41.921;-4.491;59
+Vega de Espinareda;42.725;-6.654;26
+San Justo de la Vega;42.457;-6.018;21
+Soto de la Vega;42.332;-5.882;19
+Velilla del Río Carrión;42.826;-4.846;16
+Riego de la Vega;42.391;-5.981;10
+Vega de Infanzones;42.481;-5.533;8
+Vega de Valcarce;42.661;-6.938;8
+Villaluenga de la Vega;42.524;-4.765;7
+Fresno de la Vega;42.345;-5.536;6
+Vezdemarbán;41.655;-5.366;6
+Cimanes de la Vega;42.116;-5.599;6
+Castrillo de la Vega;41.652;-3.781;6
+Santervás de la Vega;42.507;-4.800;5
+Venialbo;41.390;-5.536;5
+Santa María de la Vega;42.085;-5.809;5
+Vegaquemada;42.819;-5.332;5
+Villademor de la Vega;42.270;-5.568;5
+Vega de Tera;41.998;-6.125;5
+Pedrosa de la Vega;42.482;-4.747;4
+Bustillo de la Vega;42.456;-4.741;4
+Vegacervera;42.888;-5.535;3
+Vecinos;40.779;-5.878;3
+Veganzones;41.193;-3.993;3
+Vega de Tirados;41.025;-5.887;3
+Velayos;40.842;-4.623;3
+Poza de la Vega;42.578;-4.798;3
+Vegas de Matute;40.795;-4.278;3
+Renedo de la Vega;42.453;-4.703;3
+San Martín de la Vega del Alberche;40.431;-5.155;2
+Palazuelo de Vedija;41.930;-5.145;2
+Vertavillo;41.833;-4.327;2
+Itero de la Vega;42.288;-4.257;2
+Velascálvaro;41.230;-4.972;2
+Montejo de la Vega de la Serrezuela;41.550;-3.654;2
+Vega de Valdetronco;41.594;-5.113;2
+Vega de Villalobos;41.971;-5.463;2
+Vegalatrave;41.700;-6.107;1
+Velliza;41.579;-4.947;1
+San Cristóbal de la Vega;41.112;-4.644;1
+Vega de Ruiponce;42.188;-5.115;1
+Velilla;41.559;-5.005;1
+Ventosa de la Cuesta;41.411;-4.829;1
+Ventosa del Río Almar;40.927;-5.348;1
+Vega de Santa María;40.836;-4.643;1
+Velamazán;41.449;-2.699;1
+Valdearcos de la Vega;41.643;-4.048;1
+Monasterio de Vega;42.230;-5.181;1
+Castil de Vela;41.985;-4.959;1
+Velilla de los Ajos;41.491;-2.256;0
+#ES;Castille-La Mancha
+Velada;39.977;-4.976;24
+Las Ventas de Retamosa;40.155;-4.115;14
+Ventas con Peña Aguilera;39.610;-4.231;14
+Osa de la Vega;39.660;-2.760;7
+Vellisca;40.130;-2.814;2
+Alcalá de la Vega;40.033;-1.517;2
+Vega del Codorno;40.425;-1.913;0
+#ES;Catalonia
+Ciutat Vella;41.380;2.173;1023
+la Verneda i la Pau;41.424;2.203;292
+Verdun;41.443;2.176;123
+la Trinitat Vella;41.452;2.193;103
+Verges;42.063;3.046;12
+la Marina del Prat Vermell;41.339;2.143;11
+Verdú;41.611;1.143;11
+Ventalló;42.149;3.026;7
+Sant Martí Vell;42.017;2.933;0
+#ES;Extremadura
+Jaraíz de la Vera;40.060;-5.754;67
+Losar de la Vera;40.122;-5.605;31
+Jarandilla de la Vera;40.129;-5.661;31
+Aldeanueva de la Vera;40.127;-5.702;24
+Valencia del Ventoso;38.267;-6.467;22
+Villanueva de la Vera;40.130;-5.463;20
+Madrigal de la Vera;40.148;-5.368;17
+Valverde de la Vera;40.123;-5.495;7
+Arroyomolinos de la Vera;40.053;-5.851;6
+Robledillo de la Vera;40.101;-5.589;3
+Viandar de la Vera;40.122;-5.536;3
+#ES;Galicia
+Verín;41.941;-7.438;138
+Vedra;42.778;-8.476;51
+Rairiz de Veiga;42.084;-7.835;18
+Verea;42.107;-8.001;14
+A Veiga;42.250;-7.026;0
+#ES;La Rioja
+Ventosa;42.405;-2.627;1
+Ventrosa;42.157;-2.850;1
+#ES;Madrid
+Ventas;40.422;-3.647;502
+Velilla de San Antonio;40.365;-3.485;116
+Torrejón de Velasco;40.187;-3.777;32
+El Vellón;40.765;-3.580;19
+Venturada;40.797;-3.620;12
+#ES;Murcia
+Sangonera la Verde;37.929;-1.208;96
+#ES;Valencia
+Vergel;38.847;0.010;45
+Venta del Moro;39.483;-1.350;15
+#FI;Central Ostrobothnia
+Veteli;63.478;23.783;29
+#FI;North Savo
+Vehmersalmi;62.761;28.029;19
+Vesanto;62.933;26.417;18
+#FI;Pirkanmaa
+Vesilahti;61.317;23.617;46
+Vehmainen;61.477;23.918;21
+Veisu;61.470;23.809;15
+#FI;Southwest Finland
+Vehmaa;60.683;21.667;23
+Velkua;60.467;21.667;2
+#FI;Uusimaa
+Vesala;60.240;25.103;75
+Veikkari;60.610;24.812;38
+Veräjämäki;60.227;24.975;30
+Veromies;60.298;24.963;20
+#FO;Streymoy
+Vestmanna;62.154;-7.173;13
+#FR;Auvergne-Rhône-Alpes
+Veauche;45.563;4.292;82
+La Verpillière;45.634;5.146;62
+Vétraz-Monthoux;46.174;6.259;60
+Vernaison;45.648;4.811;42
+Le Versoud;45.220;5.865;41
+Veyre-Monton;45.669;3.171;36
+Saint-Didier-en-Velay;45.303;4.275;31
+Veigy;46.268;6.263;30
+Vertaizon;45.770;3.287;24
+Lans-en-Vercors;45.129;5.586;24
+Veyrier-du-Lac;45.882;6.177;23
+Vendat;46.164;3.354;21
+Versonnex;45.929;5.926;20
+Nivolas-Vermelle;45.559;5.306;20
+Vernoux-en-Vivarais;44.896;4.645;19
+Mercurol-Veaunes;45.074;4.893;18
+Vernosc-lès-Annonay;45.216;4.713;18
+Vergongheon;45.371;3.320;18
+Pont-de-Veyle;46.262;4.886;17
+Veyras;44.735;4.563;16
+Saint-Vérand;45.173;5.333;16
+Veurey-Voroize;45.273;5.614;14
+Vesseaux;44.652;4.440;14
+Montfaucon-en-Velay;45.186;4.314;11
+Broût-Vernet;46.188;3.273;11
+Vernioz;45.427;4.883;11
+Saint-Jean-sur-Veyle;46.259;4.917;11
+Dompierre-sur-Veyle;46.071;5.202;11
+Saint-Vérand;45.919;4.528;10
+Arsac-en-Velay;44.991;3.943;10
+Vénosc;44.990;6.116;9
+Beauregard-Vendon;45.960;3.110;9
+La Chapelle-en-Vercors;44.967;5.418;8
+Veauchette;45.562;4.263;8
+Vernet-la-Varenne;45.475;3.452;7
+Venon;45.176;5.808;7
+Vérin;45.454;4.753;7
+Verrières-en-Forez;45.572;3.996;7
+Venterol;44.389;5.101;7
+Vertolaye;45.650;3.707;7
+Verrens;45.655;6.318;6
+Venthon;45.686;6.410;6
+Le Veurdre;46.756;3.040;6
+Verchaix;46.098;6.682;6
+Véranne;45.369;4.663;6
+Verneix;46.397;2.670;6
+Saint-Igny-de-Vers;46.241;4.436;6
+Vers;46.089;6.031;6
+Saint-Julien-sur-Veyle;46.201;4.956;6
+Lafeuillade-en-Vézie;44.789;2.460;5
+Vertrieu;45.875;5.361;5
+#FR;Bourgogne-Franche-Comté
+Venarey-les-Laumes;47.542;4.460;34
+Noidans-lès-Vesoul;47.613;6.126;22
+Venoy;47.805;3.637;19
+Véron;48.129;3.308;17
+Orchamps-Vennes;47.130;6.525;17
+Velars-sur-Ouche;47.320;4.906;16
+Vergigny;47.971;3.719;16
+Vercel-Villedieu-le-Camp;47.183;6.401;13
+Frotey-lès-Vesoul;47.621;6.188;13
+Vermenton;47.665;3.735;13
+Verdun-sur-le-Doubs;46.897;5.021;12
+Magny-Vernois;47.670;6.475;11
+Venizy;48.035;3.710;8
+Vescemont;47.744;6.844;8
+Vézelois;47.608;6.915;7
+Vendenesse-lès-Charolles;46.443;4.337;7
+Verzé;46.377;4.736;6
+Fretigney-et-Velloreille;47.483;5.933;6
+Vendenesse-sur-Arroux;46.628;4.065;6
+Guyans-Vennes;47.157;6.571;6
+La Grande-Verrière;46.965;4.140;6
+Verosvres;46.400;4.433;6
+Montigny-lès-Vesoul;47.638;6.072;6
+Vézelay;47.466;3.746;5
+Verjux;46.879;4.963;5
+Vellexon-Queutrey-et-Vaudey;47.567;5.800;5
+#FR;Brittany
+Vern-sur-Seiche;48.046;-1.602;81
+Vezin-le-Coquet;48.119;-1.756;44
+Châtillon-en-Vendelais;48.225;-1.179;17
+Vergéal;48.036;-1.266;6
+#FR;Centre-Val de Loire
+Vernouillet;48.721;1.370;118
+Veigné;47.286;0.741;58
+Véretz;47.357;0.806;32
+Beaumont-en-Véron;47.194;0.184;29
+Nogent-sur-Vernisson;47.846;2.743;26
+Vernou-sur-Brenne;47.419;0.848;25
+Vennecy;47.955;2.055;14
+Savigny-en-Véron;47.201;0.145;13
+Vert-en-Drouais;48.760;1.295;11
+Vendœuvres;46.800;1.350;10
+Champigny-sur-Veude;47.065;0.329;9
+Velles;46.689;1.649;8
+Saint-Lubin-en-Vergonnois;47.614;1.234;8
+La Chapelle-Vendômoise;47.671;1.239;8
+Venesmes;46.839;2.312;8
+Berchères-sur-Vesgre;48.843;1.544;7
+La Vernelle;47.249;1.543;7
+Vesdun;46.539;2.429;6
+Veaugues;47.257;2.757;6
+Vernou-en-Sologne;47.501;1.680;5
+Verneuil-sur-Indre;47.056;1.040;5
+#FR;Corsica
+Porto-Vecchio;41.591;9.279;118
+Ventiseri;41.944;9.333;27
+Vescovato;42.493;9.439;26
+Venaco;42.232;9.173;8
+Poggio-di-Venaco;42.258;9.186;7
+#FR;Grand Est
+Saint-André-les-Vergers;48.285;4.052;112
+Vendenheim;48.669;7.710;58
+Vendeuvre-sur-Barse;48.238;4.469;27
+Vertus;48.906;4.002;26
+Fains-Véel;48.783;5.133;24
+Jonchery-sur-Vesle;49.290;3.813;19
+Verny;49.007;6.204;18
+Verrières;48.233;4.149;18
+Cirey-sur-Vezouze;48.581;6.946;17
+Velaine-en-Haye;48.700;6.028;15
+Vézelise;48.487;6.088;14
+Vecoux;47.978;6.637;11
+Verzenay;49.159;4.145;11
+Verzy;49.146;4.164;11
+Velaines;48.699;5.305;10
+Norroy-le-Veneur;49.182;6.104;9
+Ventron;47.940;6.871;9
+Verneuil;49.097;3.674;8
+Beaumont-sur-Vesle;49.174;4.187;8
+Veckring;49.338;6.377;7
+Vecqueville;48.458;5.142;7
+Vernéville;49.146;6.005;6
+Ville-en-Vermois;48.615;6.254;6
+Vergaville;48.838;6.745;6
+Venteuil;49.082;3.841;6
+Launois-sur-Vence;49.653;4.540;5
+La Veuve;49.030;4.317;5
+Bergères-lès-Vertus;48.880;4.006;5
+#FR;Hauts-de-France
+Vendin-le-Vieil;50.474;2.867;67
+Bohain-en-Vermandois;49.987;3.453;63
+Vermelles;50.489;2.747;46
+Verneuil-en-Halatte;49.279;2.524;43
+Verberie;49.311;2.732;34
+Saint-Venant;50.620;2.539;34
+Verquin;50.502;2.639;32
+Chaumont-en-Vexin;49.266;1.886;31
+Breuil-le-Vert;49.362;2.436;31
+Pont-à-Vendin;50.474;2.889;29
+Venette;49.417;2.803;29
+Vervins;49.835;3.909;28
+Vendin-lès-Béthune;50.540;2.600;26
+Verlinghem;50.683;2.999;24
+Verton;50.402;1.648;22
+Noyelles-lès-Vermelles;50.490;2.726;20
+Venizel;49.366;3.393;15
+Vendeville;50.577;3.079;15
+Oisy-le-Verger;50.250;3.123;13
+Ver-sur-Launette;49.105;2.684;11
+Vermand;49.876;3.150;11
+Vendegies-sur-Écaillon;50.262;3.513;11
+Verchain-Maugré;50.268;3.477;10
+Fontaine-lès-Vervins;49.853;3.900;9
+Vendeuil;49.715;3.352;9
+Gauchin-Verloingt;50.396;2.312;9
+Verderel-lès-Sauqueuse;49.500;2.100;8
+Vers-sur-Selles;49.833;2.233;8
+Villeneuve-sur-Verberie;49.275;2.690;7
+Montagny-en-Vexin;49.196;1.800;6
+Vecquemont;49.900;2.451;6
+Verderonne;49.330;2.498;6
+Verchocq;50.564;2.041;5
+Vertain;50.212;3.525;5
+#FR;New Aquitaine
+Verneuil-sur-Vienne;45.849;1.127;36
+Vendeuvre-du-Poitou;46.736;0.309;26
+Vendays-Montalivet;45.356;-1.061;23
+Veyrac;45.897;1.106;19
+Vérines;46.194;-0.967;17
+Vergt;45.027;0.718;16
+Sainte-Verge;47.008;-0.211;14
+Le Verdon-sur-Mer;45.546;-1.062;13
+Vélines;44.859;0.107;12
+Vertheuil;45.250;-0.834;12
+Saint-Agnant-de-Versillat;46.279;1.510;11
+Verruyes;46.517;-0.290;9
+Condat-sur-Vézère;45.118;1.230;9
+Saint-Germain-les-Vergnes;45.274;1.635;9
+Verdelais;44.588;-0.252;9
+Verrières;46.413;0.592;8
+Vergeroux;45.967;-0.983;8
+Vérac;44.991;-0.340;8
+Verteuil-sur-Charente;45.982;0.231;7
+Verteillac;45.347;0.366;7
+Vernoux-en-Gâtine;46.636;-0.513;7
+La Vergne;45.963;-0.564;6
+Vénérand;45.794;-0.559;6
+Vernon;46.440;0.476;6
+Vézac;44.834;1.164;6
+Manzac-sur-Vern;45.087;0.586;5
+#FR;Normandy
+Verneuil-sur-Avre;48.739;0.927;72
+Verson;49.154;-0.456;38
+Les Grandes-Ventes;49.785;1.229;19
+Ver-sur-Mer;49.330;-0.531;14
+La Vespière;49.020;0.412;10
+Saint-Aubin-le-Vertueux;49.051;0.607;9
+Vendeuvre;48.991;-0.075;8
+Venables;49.199;1.295;8
+Veauville-lès-Baons;49.650;0.767;7
+Veules-les-Roses;49.873;0.800;7
+Saint-Paul-du-Vernay;49.188;-0.762;7
+Vesly;49.243;1.653;6
+Mézières-en-Vexin;49.172;1.504;6
+Saint-Denis-le-Vêtu;48.986;-1.404;6
+Vesly;49.252;-1.505;5
+Vengeons;48.754;-0.917;5
+Les Thilliers-en-Vexin;49.237;1.606;5
+#FR;Occitanie
+Saint-Jean-de-Védas;43.578;3.826;91
+Vendargues;43.658;3.970;58
+Vergèze;43.744;4.220;40
+Verdun-sur-Garonne;43.854;1.234;33
+Verfeil;43.658;1.663;28
+Venerque;43.434;1.443;26
+Vernet;43.433;1.417;22
+Verniolle;43.082;1.648;21
+Vendres;43.270;3.224;17
+Vers-Pont-du-Gard;43.967;4.533;17
+Corneilla-del-Vercol;42.625;2.952;16
+Vézénobres;44.053;4.136;16
+Vernet-les-Bains;42.549;2.387;15
+Vestric-et-Candiac;43.741;4.259;14
+Alignan-du-Vent;43.470;3.341;13
+Vénéjan;44.197;4.657;11
+Cahuzac-sur-Vère;43.983;1.910;11
+Auriac-sur-Vendinelle;43.524;1.827;11
+Verdalle;43.511;2.161;10
+Vendémian;43.582;3.561;9
+Saint-Jean-de-Verges;43.014;1.611;9
+Castéra-Verduzan;43.806;0.431;9
+Murat-sur-Vèbre;43.685;2.855;9
+Ventenac-Cabardès;43.268;2.285;8
+Vernajoul;42.987;1.606;7
+Vézins-de-Lévézou;44.279;2.953;7
+Saint-Laurent-la-Vernède;44.106;4.458;6
+Causses-et-Veyran;43.474;3.086;6
+Vénès;43.728;2.192;6
+Vérargues;43.716;4.100;6
+Le Vernet;43.185;1.602;6
+Ventenac-en-Minervois;43.249;2.859;5
+#FR;Pays de la Loire
+Venansault;46.686;-1.514;40
+La Verrie;46.961;-0.995;36
+Vern-d'Anjou;47.601;-0.835;21
+Vernantes;47.393;0.052;20
+Vezins;47.121;-0.712;17
+Vernoil-le-Fourrier;47.387;0.079;13
+Vendrennes;46.826;-1.123;12
+Treize-Vents;46.920;-0.849;10
+Les Verchers-sur-Layon;47.155;-0.296;9
+Le Poiré-sur-Velluire;46.411;-0.896;7
+Poillé-sur-Vègre;47.919;-0.266;7
+Verneil-le-Chétif;47.733;0.295;7
+Saint-Sulpice-le-Verdon;46.894;-1.418;7
+Velluire;46.405;-0.894;5
+Le Gué-de-Velluire;46.373;-0.922;5
+#FR;Provence-Alpes-Côte d'Azur
+Vernier;43.707;7.259;104
+Vedène;43.977;4.904;95
+Verduron;43.371;5.345;88
+Velaux;43.528;5.257;80
+Venelles;43.599;5.480;79
+Ventabren;43.538;5.295;48
+Vinon-sur-Verdon;43.725;5.812;33
+Veynes;44.534;5.823;32
+Velleron;43.957;5.029;30
+Saint-Paul-de-Vence;43.700;7.117;30
+Beaumes-de-Venise;44.122;5.031;22
+Saint-Martin-Vésubie;44.069;7.256;13
+Vernègues;43.686;5.172;13
+Venasque;43.996;5.147;10
+La Verdière;43.639;5.935;8
+Verquières;43.840;4.919;8
+Ventavon;44.371;5.906;6
+#FR;Île-de-France
+Vernouillet;48.971;1.981;100
+Vert-Saint-Denis;48.568;2.620;83
+La Verrière;48.752;1.946;64
+Magny-en-Vexin;49.155;1.787;54
+Veneux-les-Sablons;48.379;2.795;51
+Vernou-la-Celle-sur-Seine;48.388;2.847;27
+Vert-le-Petit;48.552;2.365;26
+Vémars;49.069;2.566;22
+Vert-le-Grand;48.572;2.358;20
+Condé-sur-Vesgre;48.742;1.661;11
+Cormeilles-en-Vexin;49.116;2.019;9
+Vétheuil;49.062;1.704;8
+Lainville-en-Vexin;49.067;1.817;8
+Vert;48.943;1.692;8
+Verdelot;48.875;3.366;7
+Vendrest;49.046;3.094;7
+Brueil-en-Vexin;49.033;1.817;6
+#GB;England
+Verwood;50.876;-1.870;134
+Little Venice;51.524;-0.181;104
+Ventnor;50.594;-1.207;60
+Newbold Verdon;52.630;-1.342;28
+Sutton Veny;51.178;-2.150;7
+Vernham Dean;51.307;-1.512;6
+#GR;Central Macedonia
+Vergína;40.487;22.317;20
+Vérgi;40.954;23.398;7
+#GR;Crete
+Veneráton;35.197;25.040;9
+#GR;Epirus
+Velissários;39.650;20.839;7
+#GR;Peloponnese
+Vélo;37.976;22.760;31
+Paralía Vérgas;37.007;22.157;20
+#GR;Thessaly
+Velestíno;39.382;22.746;30
+Verdikoússa;39.782;21.977;14
+#GR;West Macedonia
+Velventós;40.255;22.075;34
+#GT;Alta Verapaz
+Santa Cruz Verapaz;15.373;-90.429;58
+#HK;Kowloon City
+Laguna Verde (Estate);22.308;114.193;127
+#HN;Copán Department
+Veracruz;14.917;-88.783;10
+#HN;Santa Bárbara Department
+Las Vegas, Santa Barbara;14.876;-88.075;75
+Laguna Verde;15.200;-88.167;15
+#HN;Yoro Department
+Las Vegas;15.017;-87.450;13
+#HR;Bjelovar-Bilogora
+Veliko Trojstvo;45.936;16.934;11
+Veliki Grđevac;45.750;17.047;11
+Velika Pisanica;45.802;17.066;8
+Veliki Zdenci;45.665;17.091;7
+Veliki Bastaji;45.645;17.328;5
+Velika Trnovitica;45.682;16.954;5
+Veliki Prokop;45.635;16.841;0
+#HR;Brod-Posavina
+Velika Kopanica;45.156;18.393;14
+#HR;County of Osijek-Baranja
+Velimirovac;45.524;18.109;9
+Veliškovci;45.691;18.322;6
+#HR;Dubrovnik-Neretva
+Vela Luka;42.963;16.723;38
+#HR;Krapina-Zagorje
+Veliko Trgovišće;46.000;15.850;12
+Velika Ves;46.126;15.893;7
+#HR;Požega-Slavonia
+Velika;45.454;17.661;16
+Vetovo;45.416;17.794;8
+#HR;Primorje-Gorski Kotar
+Veprinac;45.336;14.276;10
+Veli Lošinj;44.517;14.505;9
+Veli Brgud;45.422;14.271;5
+Veliko Selce;45.429;14.914;1
+#HR;Sisak-Moslavina
+Velika Ludina;45.607;16.589;7
+#HR;Split-Dalmatia
+Vedrine;43.623;16.744;8
+#HR;Varaždin
+Veliki Bukovec;46.294;16.713;7
+#HR;Zagreb
+Veliko Polje;45.737;16.016;21
+#HR;Zagreb County
+Velika Mlaka;45.736;16.031;34
+Velika Ostrna;45.788;16.281;11
+Velika Buna;45.634;16.058;8
+Velika Kosnica;45.761;16.081;7
+Velika Rakovica;45.783;15.724;5
+#HT;Grand'Anse
+Anse-à-Veau;18.501;-73.345;17
+#HT;Ouest
+Fonds Verrettes;18.396;-71.856;28
+#HU;Bekes County
+Vésztő;46.917;21.267;75
+#HU;Fejér
+Velence;47.239;18.655;48
+#HU;Heves County
+Verpelét;47.850;20.233;36
+Vécs;47.817;20.167;5
+#HU;Komárom-Esztergom
+Vértesszőlős;47.621;18.381;27
+#HU;Pest County
+Verőce;47.825;19.035;41
+Verseg;47.722;19.548;12
+#HU;Vas County
+Vép;47.230;16.722;35
+#IL;Central District
+Ein Vered;32.267;34.933;17
+#IN;Andhra Pradesh
+Veparāla;14.857;78.348;67
+Venkatādri Appārāopuram;16.767;81.474;10
+#IN;Goa
+Verna;15.355;73.925;66
+Goa Velha;15.444;73.886;57
+#IN;Karnataka
+Venkatapura;14.032;74.533;69
+#IN;Kerala
+Veluthūr;10.540;76.224;116
+Velloorkunnam;10.005;76.547;116
+Venkidanga;10.519;76.086;113
+Vellookkara;10.323;76.216;81
+Vellanikkara;10.547;76.258;62
+Venginissery;10.468;76.201;55
+#IN;Madhya Pradesh
+Vehicle Factory Area Jabalpur;23.227;79.977;81
+#IN;Maharashtra
+Vengurla;15.861;73.632;125
+#IN;Odisha
+Venkatraipur;19.259;84.888;44
+#IN;Tamil Nadu
+Vennandur;11.515;78.091;146
+Vengavasal;12.899;80.169;137
+Veillyāchi;8.152;77.337;132
+Vedasandūr;10.531;77.950;125
+Vedappatti;10.999;76.896;117
+Veeraganur;11.477;78.735;116
+Velankanni;10.683;79.833;111
+Venkatachalapuram;9.375;77.910;95
+Vegarai;11.090;77.968;93
+Velāppākkam;12.853;79.296;82
+Veppathur;11.016;79.442;79
+Vellavādanparappu;11.185;77.842;76
+Vengambūr;11.105;77.878;74
+Venkatāpuram;12.534;78.202;74
+Vembadithalam;11.567;78.011;73
+Vellānūr;13.158;80.106;61
+Vellakkalpatty;11.703;78.103;55
+Vellarivalli;11.267;77.455;51
+#IR;Alborz Province
+Velāyat Rūd;36.080;51.381;14
+#IR;Fars
+Abū ol Verdī;30.216;53.158;26
+#IR;Isfahan
+Venhar;32.440;51.520;10
+#IR;Māzandarān
+Veresk;35.904;52.988;8
+#IR;West Azerbaijan
+Allāh Verdī Kandī;38.842;45.092;5
+#IR;Zanjan
+Veyar;36.351;48.843;35
+#IS;South
+Vestmannaeyjar;63.443;-20.273;46
+#IT;Abruzzo
+San Demetrio Ne' Vestini;42.290;13.555;17
+Venere;41.991;13.645;8
+#IT;Aosta Valley
+Verres;45.667;7.689;25
+Verrayes;45.763;7.535;2
+#IT;Apulia
+Veglie;40.335;17.962;140
+San Pietro Vernotico;40.489;17.998;137
+Vernole;40.288;18.302;28
+#IT;Basilicate
+Venosa;40.963;15.813;113
+#IT;Calabria
+Casino Vecchiarello;39.517;16.833;43
+Verbicaro;39.761;15.907;29
+Verzino;39.313;16.856;18
+Figline Vegliaturo;39.225;16.330;9
+Vena di Maida;38.887;16.409;9
+#IT;Campania
+San Gennaro Vesuviano;40.862;14.524;107
+San Sebastiano al Vesuvio;40.843;14.364;92
+Starza Vecchia;40.890;14.401;31
+Venticano;41.047;14.912;25
+Novi Velia;40.223;15.286;20
+Piana di Monte Verna;41.167;14.334;14
+Marina di Casal Velino;40.177;15.122;13
+Masseria Vecchia Ovest;40.890;14.066;12
+Pago Veiano;41.242;14.865;12
+Velina;40.202;15.160;9
+Santa Venere;40.411;15.012;7
+Casal Velino;40.190;15.111;7
+Giano Vetusto;41.203;14.193;7
+Cuccaro Vetere;40.164;15.307;5
+Magliano Vetere;40.347;15.237;2
+Apice Vecchio;41.120;14.931;0
+#IT;Emilia-Romagna
+Villa Verucchio;44.005;12.436;66
+Veggia-Villalunga;44.561;10.756;61
+Vergato;44.282;11.110;47
+Vezzano sul Crostolo;44.602;10.545;24
+Ventoso;44.586;10.688;18
+San Venanzio;44.745;11.437;16
+Venezzano;44.683;11.333;15
+Ponte della Venturina;44.130;10.991;14
+Pian di Venola;44.333;11.188;10
+Verucchio;43.982;12.423;9
+Romea Vecchia;44.389;12.233;9
+La Vecchia;44.566;10.529;8
+Vetto;44.484;10.339;7
+Vedrana;44.557;11.573;7
+Vernasca;44.799;9.831;5
+San Venanzio;44.499;10.857;5
+Verghereto;43.794;12.005;2
+#IT;Friuli Venezia Giulia
+Fiume Veneto;45.929;12.738;93
+Venzone;46.330;13.138;13
+Vendoglio-Carvacco;46.179;13.153;5
+#IT;Lazio
+Giardinetti-Tor Vergata;41.853;12.619;207
+Vetralla;42.318;12.073;112
+Colle Verde;41.977;12.619;48
+Veroli;41.694;13.417;24
+Borgo Sabotino-Foce Verde;41.417;12.833;20
+Vejano;42.219;12.094;19
+Tor Vergata;41.847;12.619;17
+Borgo Velino;42.405;13.056;9
+Ventosa;41.258;13.813;5
+Ventotene;40.794;13.428;5
+Colli sul Velino;42.498;12.782;5
+#IT;Liguria
+Vezzano Ligure;44.141;9.887;14
+Vezzi Portio;44.229;8.365;7
+Vernazza;44.135;9.683;5
+Vendone;44.077;8.071;4
+Vessalico;44.046;7.960;2
+Molino Vecchio-Scapitola-Baio;44.556;9.068;1
+#IT;Lombardy
+Buenos Aires - Venezia;45.476;9.215;623
+Usmate-Velate;45.648;9.362;91
+Verano Brianza;45.689;9.225;90
+Verdellino;45.601;9.608;76
+Vedano al Lambro;45.609;9.268;74
+Verdello;45.604;9.629;74
+Lodi Vecchio;45.304;9.418;72
+Vedano Olona;45.776;8.888;68
+Verolanuova;45.328;10.079;67
+Venegono Superiore;45.752;8.897;64
+Venegono Inferiore;45.736;8.895;61
+Vergiate;45.722;8.695;58
+Vertova;45.810;9.849;47
+Veduggio Con Colzano;45.734;9.270;43
+Vestone;45.708;10.396;43
+Vertemate Con Minoprio;45.725;9.073;39
+Vescovato;45.174;10.165;38
+Vermezzo;45.396;8.979;37
+Verolavecchia;45.329;10.055;35
+Veniano;45.716;8.985;29
+Vercurago;45.809;9.422;28
+Verderio Inferiore;45.666;9.433;27
+Verderio Superiore;45.668;9.440;25
+Zoccorino-Vergo;45.697;9.254;21
+Velasca;45.632;9.355;17
+Vellezzo Bellini;45.269;9.101;16
+Santa Maria della Versa;44.988;9.300;15
+Verrua Po;45.107;9.175;13
+Vezza d'Oglio;46.239;10.398;13
+Vergano-Villa;45.794;9.375;11
+Verceia;46.199;9.455;11
+Zinasco Vecchio;45.128;9.030;10
+Vercana;46.159;9.335;7
+Montecalvo Versiggia;44.972;9.285;6
+Pieve Vecchia;45.566;10.547;5
+Vernate;45.316;9.060;4
+Torricella Verzate;45.020;9.174;3
+Veddasca;46.071;8.799;3
+Verretto;45.040;9.113;3
+Ramponio Verna;45.997;9.066;3
+Vestreno;46.083;9.325;2
+Veleso;45.909;9.181;2
+Vedeseta;45.891;9.539;2
+Vendrogno;46.034;9.329;1
+Vervio;46.253;10.241;1
+Velezzo Lomellina;45.163;8.737;1
+#IT;Molise
+Venafro;41.483;14.048;94
+Mimosa-Poggio Verde-Nuova Comunità;41.539;14.669;13
+#IT;Piedmont
+Verzuolo;44.593;7.482;49
+Tronzano Vercellese;45.342;8.174;30
+Verolengo;45.190;7.971;26
+Borgo Vercelli;45.357;8.465;21
+Vespolate;45.350;8.669;20
+Pieve Vergonte;46.013;8.261;19
+Vergnasco;45.488;8.086;16
+San Germano Vercellese;45.351;8.247;16
+Verrua Savoia;45.157;8.092;15
+Vezza d'Alba;44.763;8.008;14
+Asigliano Vercellese;45.261;8.409;14
+Palazzolo Vercellese;45.186;8.233;13
+Venasca;44.561;7.397;12
+Verrone;45.508;8.115;12
+San Bernardino Verbano;45.956;8.519;12
+San Giuliano Vecchio;44.889;8.761;11
+Vernante;44.244;7.535;11
+Veruno;45.689;8.529;10
+Venaus;45.157;7.011;9
+Veglio;45.641;8.114;7
+Vestignè;45.387;7.953;5
+Verduno;44.666;7.931;4
+Quinto Vercellese;45.379;8.362;4
+Albano Vercellese;45.426;8.381;3
+Vesime;44.635;8.227;3
+San Giacomo Vercellese;45.498;8.327;3
+Sali Vercellese;45.310;8.329;1
+Costa Vescovato;44.816;8.927;1
+#IT;Sardinia
+San Vero Milis;40.014;8.598;21
+Villa Verde;39.796;8.821;3
+#IT;Sicily
+Santa Venerina;37.691;15.139;50
+Venetico Marina;38.219;15.366;33
+Ventimiglia di Sicilia;37.924;13.568;20
+Santa Venera-Portosalvo;37.779;15.172;5
+Venetico Superiore;38.193;15.381;3
+#IT;The Marches
+Ostra Vetere;43.603;13.062;19
+Casette Verdini;43.251;13.402;17
+Venarotta;42.883;13.492;11
+Bivio Strada Vecchia;43.250;13.743;9
+Venagrande;42.891;13.543;6
+Mercato Vecchio;43.804;12.377;3
+#IT;Trentino-Alto Adige
+Malles Venosta;46.688;10.547;19
+Vermiglio;46.297;10.691;19
+Velturno;46.667;11.597;13
+Vezzano;46.079;10.997;12
+Vela;46.082;11.102;10
+Verano - Voeran;46.605;11.226;9
+Verla;46.158;11.153;8
+Vervò;46.310;11.120;4
+Verano;46.604;11.226;4
+Curon Venosta;46.808;10.543;3
+#IT;Tuscany
+Venturina;43.029;10.601;90
+Vecchiano-Nodica;43.783;10.384;63
+Vernio;44.048;11.151;55
+Vescovado;43.170;11.392;8
+Chiusi della Verna;43.697;11.935;5
+#IT;Umbria
+San Venanzo;42.869;12.269;10
+Verna;43.354;12.238;7
+#IT;Veneto
+Favaro Veneto;45.504;12.279;105
+San Vendemiano;45.887;12.352;88
+Rossano Veneto;45.703;11.804;76
+Galliera Veneta;45.667;11.822;67
+Povegliano Veronese;45.347;10.881;61
+San Vendemiano-Fossamerlo;45.892;12.330;60
+Cologna Veneta;45.308;11.380;48
+Vedelago;45.687;12.019;39
+Caprino Veronese;45.605;10.795;36
+Cavajon Veronese;45.540;10.770;35
+Veternigo;45.518;12.058;34
+Anguillara Veneta;45.142;11.885;29
+Annone Veneto;45.790;12.686;27
+San Martino di Venezze;45.125;11.870;26
+Velo d'Astico;45.788;11.368;24
+Veggiano;45.447;11.713;21
+Cerro Veronese;45.574;11.042;20
+Teglio Veneto;45.816;12.884;17
+Venegazzù;45.779;12.091;16
+Veronella;45.324;11.326;14
+Guarda Veneta;44.982;11.802;8
+Vetrego;45.457;12.102;8
+Velo;45.790;11.367;7
+Vestenanova;45.574;11.229;7
+Vescovana;45.134;11.713;6
+Borgo Verde;45.600;12.260;6
+Rivoli Veronese;45.572;10.812;6
+Venas;46.410;12.298;6
+Velo;45.774;11.566;5
+Asigliano Veneto;45.305;11.446;4
+Roverè Veronese;45.593;11.070;3
+Velo Veronese;45.607;11.095;2
+#KH;Phnom Penh
+Veal Sbov;11.535;104.976;145
+#KH;Prey Veng
+Prey Veaeng;11.571;105.421;0
+#KH;Pursat
+Veal Veaeng;12.305;103.102;0
+#KH;Ratanakiri
+Phumĭ Ta Vêng;14.053;107.112;6
+Veun Sai;13.976;106.811;5
+#KZ;Karaganda
+Verkhniye Kayrakty;48.683;73.283;12
+#LT;Alytus
+Veisiejai;54.101;23.696;17
+#LT;Siauliai
+Venta;56.192;22.695;33
+#LT;Vilnius
+Vepriai;55.151;24.574;5
+#LU;Luxembourg
+Bonnevoie-Nord-Verlorenkost;49.604;6.142;46
+#LV;Bauska Municipality
+Vecumnieki;56.606;24.522;21
+#LV;Cēsis Municipality
+Vecpiebalga;57.061;25.816;6
+#LV;Riga
+Vecrīga;56.950;24.104;21
+#MD;Briceni
+Caracuşenii Vechi;48.271;27.073;26
+#MD;Cahul
+Crihana Veche;45.847;28.195;37
+#MK;Struga
+Velesta;41.241;20.644;86
+#MK;Strumica
+Veljusa;41.476;22.567;17
+#MK;Vevchani
+Vevčani;41.240;20.593;24
+#MT;Southern
+Santa Venera;35.890;14.473;76
+#MU;Flacq
+Brisée Verdière;-20.164;57.647;77
+#MU;Moka
+Verdun;-20.234;57.555;22
+#MV;Thaa Atholhu
+Veymandoo;2.188;73.096;11
+#MX;Baja California
+Colonia Venustiano Carranza;32.230;-115.168;61
+Rancho Verde;31.916;-116.588;28
+Poblado Lázaro Cárdenas (La Veintiocho);32.373;-115.065;24
+Luis Rodríguez (El Vergel);30.407;-115.887;23
+Venustiano Carranza;30.402;-115.892;8
+Venustiano Carranza;32.167;-116.898;5
+#MX;Baja California Sur
+Las Veredas;23.150;-109.706;105
+#MX;Campeche
+Venustiano Carranza;18.146;-91.028;6
+#MX;Chiapas
+Venustiano Carranza;16.190;-91.927;51
+Veinte de Noviembre;14.977;-92.265;43
+Verapaz;15.711;-92.062;22
+Veinte de Noviembre;16.620;-92.082;22
+El Porvenir de Velasco Suárez;15.458;-92.281;14
+Venustiano Carranza;16.896;-93.005;13
+Libertad Ventanas;15.539;-92.276;13
+El Vergel;16.580;-92.081;12
+Veracruz;16.404;-91.999;11
+Vega del Rosario;15.521;-92.307;10
+Veinte de Noviembre;15.562;-92.079;10
+Veinticuatro de Febrero;15.712;-92.184;9
+Venustiano Carranza;17.302;-92.173;8
+Veintinueve de Diciembre;15.144;-92.451;8
+Nuevo Veracruz;16.086;-90.682;8
+Cumbre Ventanas;15.551;-92.300;8
+Venustiano Carranza;16.961;-92.930;7
+Santa Rita el Vergel;16.255;-91.726;7
+Juan Sabines Verapaz;17.077;-92.312;7
+Miguel Hidalgo Número Dos (Veinte de Noviembre);15.951;-93.810;7
+Doctor Manuel Velasco Suárez;16.325;-92.888;6
+Veinte de Abril;15.854;-91.975;6
+La Ventana;16.766;-92.695;6
+Veinte de Abril;15.277;-92.794;5
+Veinte de Noviembre;16.541;-92.896;0
+#MX;Chihuahua
+Ejido el Vergel;26.476;-106.388;20
+Monte Verde;30.913;-108.714;11
+Granjas el Venado;28.754;-106.881;6
+#MX;Coahuila
+Colonia Venustiano Carranza;28.639;-100.557;49
+Venustiano Carranza;25.352;-102.957;43
+La Ventana;25.327;-103.478;20
+Veinte de Noviembre;25.712;-103.329;14
+Veinte de Noviembre (Santa Lucía);25.789;-103.151;11
+Veintiocho de Agosto;25.645;-102.111;6
+Vega Larga;25.883;-103.200;5
+#MX;Colima
+Venustiano Carranza;19.011;-104.110;15
+#MX;Durango
+Velardeña;25.064;-103.736;24
+El Vergel;25.638;-103.520;23
+Venecia;25.780;-103.353;19
+Venustiano Carranza;24.472;-104.626;13
+El Vergelito;25.716;-103.437;10
+Vencedores;24.428;-105.711;9
+Veracruz;24.020;-103.923;9
+Veintidós de Febrero;25.841;-103.623;8
+Francisco Primo Verdad;24.904;-104.456;7
+Pedro Vélez;24.241;-103.807;6
+#MX;Guanajuato
+San Juan de la Vega;20.624;-100.761;96
+Fraccionamiento Praderas de la Venta;20.536;-101.000;14
+La Venta;21.119;-100.788;10
+La Ventilla;21.115;-100.934;6
+Veredas;20.258;-101.851;6
+Vergel de Guadalupe;21.451;-100.668;6
+Velarde;20.999;-101.398;5
+Palo Verde;20.324;-101.849;5
+Barranca de Venaderos;21.115;-101.741;5
+#MX;Guerrero
+Terrero Venado;16.941;-98.338;8
+Estero Verde;16.675;-99.223;8
+El Veladero (Veladero Morelos);16.931;-99.886;7
+Colonia Veinte de Noviembre (El Veinte);17.216;-100.789;7
+Alto de Ventura;16.714;-99.256;7
+Cruz Verde II;16.698;-98.294;6
+Poza Verde;16.804;-98.908;5
+Venta de Palula;18.110;-99.550;5
+La Venta;17.810;-99.906;5
+#MX;Hidalgo
+El Venado;20.065;-98.759;16
+Ventoquipa;20.034;-98.338;12
+Rinconadas del Venado I;20.064;-98.763;11
+Cerro Verde;20.053;-98.300;10
+Venta de Guadalupe;20.218;-98.639;8
+Tlaltegco (Venta Quemada);20.145;-98.192;7
+Valle Verde;20.401;-98.196;7
+Colonia Veinte de Noviembre;20.239;-98.929;7
+La Vega;20.486;-99.334;6
+Velasco;20.179;-98.644;6
+#MX;Jalisco
+San José el Verde;20.555;-103.278;76
+La Venta del Astillero;20.727;-103.546;56
+La Vega;20.584;-103.859;17
+Colonia Veintitrés de Mayo;21.010;-102.198;16
+Banus Vallarta (Verde Vallarta);20.716;-105.223;13
+Francisco Primo de Verdad (Ciénega de Mata);21.745;-101.826;13
+Santiaguito (Santiaguito de Velázquez);20.725;-102.237;11
+San Antonio Puerta de la Vega;20.591;-103.898;11
+Verdía;20.159;-103.509;8
+Pinar de la Venta;20.719;-103.524;8
+La Venta de Mochitiltic;21.018;-104.146;6
+Las Juntas y los Veranos;20.480;-105.295;6
+El Llano de los Vela;21.000;-103.915;5
+#MX;Mexico City
+Venustiano Carranza;19.444;-99.105;4310
+Colonia La Venta;19.335;-99.311;5
+#MX;Michoacán
+Valle Verde;19.473;-100.355;16
+Venta de Bravo;19.864;-100.173;16
+Veinte de Noviembre;19.068;-102.248;7
+Colonia Veinte de Noviembre (El Camalote);18.767;-103.632;7
+Colonia Verónica López;19.763;-101.146;6
+Razo del Órgano (Veintiuno de Mayo);19.041;-102.514;5
+#MX;Morelos
+Peña Flores (Palo Verde);18.867;-98.968;39
+El Vergel;18.590;-99.035;8
+#MX;México
+Tlalmanalco de Velázquez;19.205;-98.802;148
+Veintidós de Febrero;19.611;-99.347;130
+Temascalcingo de José María Velasco;19.916;-100.004;127
+Venta de Ocotillos;19.471;-99.959;13
+Concepción la Venta;19.691;-100.151;12
+Rincón Verde;19.496;-99.291;12
+El Salto la Venta (Barrio el Salto);19.701;-100.139;9
+La Venta (Barrio la Venta);19.923;-99.777;6
+Barrio la Venta;19.241;-99.636;6
+Venta del Aire;19.836;-100.047;6
+Ejido la Venta Cuautlalpan;19.419;-98.874;5
+#MX;Nayarit
+El Venado;21.944;-105.002;14
+El Verde;21.452;-104.829;8
+Valle Verde;21.120;-104.621;7
+#MX;Nuevo León
+Río Verde;24.901;-99.544;11
+#MX;Oaxaca
+San Antonino Castillo Velasco;16.801;-96.683;54
+La Ventosa;16.552;-94.948;49
+San Pedro Mixtepec Distrito Veintiséis;16.272;-96.284;38
+La Venta;16.571;-94.818;22
+Villa Sola de Vega;16.518;-96.978;18
+Vega del Sol;17.810;-96.217;13
+Santa María Velato;16.504;-96.645;12
+El Vergel;17.207;-96.793;9
+El Vergel;16.641;-96.751;7
+San José Río Verde (La Boquilla);16.137;-97.753;7
+Ventanilla;15.813;-96.972;6
+Llano Verde;16.549;-97.681;5
+Arroyo Venado (Sección Tercera);18.080;-96.529;5
+San Pablo Cuatro Venados;16.982;-96.891;3
+San Pedro Mixtepec Distrito Veintidós;15.983;-97.083;0
+San Juan Mixtepec Distrito Veintiséis;16.277;-96.300;0
+#MX;Puebla
+Venustiano Carranza;20.507;-97.668;63
+San Salvador el Verde;19.270;-98.516;28
+Ocotlán de Venustiano Carranza;18.791;-97.669;16
+Venta Grande;20.119;-98.099;15
+El Veladero;18.964;-97.483;12
+Cerro Verde;20.340;-97.752;8
+Lomas Verdes;20.262;-97.949;8
+Veracrucito;18.852;-97.796;7
+Venustiano Carranza;19.226;-97.478;7
+Cerro Verde (Ejecatepeco);19.926;-97.794;7
+Llano Verde;19.759;-98.122;5
+#MX;Querétaro
+El Vegil;20.431;-100.350;25
+La Versolilla;20.873;-100.379;19
+Guadalupe la Venta;20.645;-100.221;9
+Valle Verde;21.514;-99.172;6
+#MX;San Luis Potosí
+Venado;22.930;-101.095;57
+La Ventilla;21.774;-101.030;17
+Colonia Veinte de Noviembre;21.979;-100.050;13
+La Ventana;23.010;-100.264;8
+Veinte de Noviembre;22.415;-100.635;7
+Vega Larga;21.256;-98.839;7
+Cañada Verde;23.076;-101.104;7
+Estación Velazco;22.192;-98.563;6
+Estación Ventura;22.387;-100.773;6
+Coyol (Vega Larga);21.267;-98.853;6
+#MX;Sinaloa
+Ejido la Ventana;24.014;-106.852;49
+Agua Verde;22.892;-105.974;41
+Gabriel Leyva Velázquez;25.791;-108.563;25
+Palmito del Verde;22.659;-105.771;15
+Palos Verdes;25.379;-108.458;14
+El Verde;23.364;-106.135;13
+Higuera de los Vega;25.655;-107.958;13
+El Vergel;24.717;-107.799;9
+Gabriel Leyva Velázquez (La Escalera);25.449;-108.197;8
+Colonia Michoacana (Luis Vélez);24.666;-107.610;6
+Mulanjey (Estación Vega);26.169;-108.730;6
+Palo Verde;26.313;-108.931;6
+#MX;Sonora
+Venustiano Carranza;26.423;-109.030;6
+#MX;Tabasco
+La Venta;18.098;-94.045;88
+Habanero 1ra. Sección (Venustiano Carranza);17.968;-93.328;16
+Veinte de Noviembre;17.847;-92.589;10
+Constancia y Venecia;18.435;-92.825;9
+La Vencedora;18.050;-93.840;7
+Venustiano Carranza;17.776;-92.243;6
+#MX;Tamaulipas
+Venustiano Carranza Dos;22.850;-98.732;6
+La Venada;25.790;-97.593;6
+#MX;Tlaxcala
+Colonia Venustiano Carranza;19.400;-98.058;27
+Colonia Velazco;19.430;-98.014;9
+#MX;Veracruz
+Vega de Alatorre;20.028;-96.648;77
+Lomas Verdes;19.504;-96.889;66
+Veintiuno de Agosto;19.725;-97.272;14
+Veinte de Noviembre;18.865;-96.955;14
+Vegas de la Soledad y Soledad Dos;20.945;-97.833;13
+Venustiano Carranza (Peña Blanca);17.642;-94.754;11
+Monte Verde Chivería;19.703;-96.696;11
+Cruz Verde;19.137;-97.109;10
+Gonzalo Vázquez Vela;19.057;-97.052;9
+Cabo Verde;19.173;-96.301;9
+Vega de Otates;22.087;-98.101;9
+Venustiano Carranza;19.905;-96.809;8
+Arroyo Colorado (Cruz Verde);17.539;-95.693;8
+El Veinticinco;18.022;-94.338;8
+Poza Verde;20.572;-97.253;8
+Ejido Vega de San Marcos;20.200;-96.939;7
+Primo Verdad;20.821;-98.216;7
+Totolapa (Cruz Verde);19.202;-96.964;7
+Plan de la Vega;19.957;-96.800;6
+Cruz Verde;20.288;-97.660;6
+Veinticuatro;17.242;-94.821;6
+Venustiano Carranza;20.826;-97.728;6
+Venustiano Carranza;18.388;-95.720;5
+Venta Parada;18.852;-96.850;5
+Ejido Monte Verde;17.669;-95.140;5
+#MX;Yucatán
+Tekal de Venegas;21.016;-88.947;26
+#MX;Zacatecas
+Vetagrande;22.834;-102.556;11
+Colonia Veinte de Noviembre;22.502;-102.282;9
+Santo Tomás Venaditos (Venaditos);22.521;-102.106;9
+Ramón López Velarde;23.270;-102.912;5
+Colonia Río Verde;22.474;-102.431;5
+#NL;Drenthe
+Veenoord;52.711;6.849;22
+Veenhuizen;53.032;6.396;10
+#NL;Gelderland
+Veldhuizen;52.044;5.642;146
+Velddriel;51.769;5.303;8
+Veessen;52.377;6.090;7
+#NL;Groningen
+Veelerveen;53.056;7.128;6
+#NL;Limburg
+Velden;51.412;6.168;55
+Veltum;51.520;5.960;38
+Ven-Zelderheide;51.712;6.024;6
+Veulen;51.483;5.953;5
+#NL;North Brabant
+Veldhoven;51.418;5.403;53
+Ven;51.640;5.550;44
+Veen;51.778;5.108;30
+Vessem;51.421;5.289;22
+Venhorst;51.608;5.737;10
+#NL;North Holland
+Nieuw-Vennep - Getsewoud;52.267;4.612;165
+Venhuizen;52.663;5.203;43
+Velsen-Zuid;52.460;4.650;39
+t Veld;52.740;4.857;23
+#NL;South Holland
+Woerdense Verlaat;52.155;4.864;7
+#NL;Utrecht
+Veldhuizen;52.075;5.012;95
+Loenen aan de Vecht;52.210;5.022;82
+#NL;Zeeland
+Veere;51.548;3.667;16
+#NO;Agder
+Vennesla;58.269;7.973;128
+Vestbygd;58.100;6.587;11
+#NO;Akershus
+Vestby;59.605;10.752;53
+#NO;Møre og Romsdal
+Vestnes;62.625;7.087;21
+#NO;Nordland
+Vevelstad;65.698;12.437;0
+#NO;Rogaland
+Vedavågen;59.295;5.219;27
+#NO;Trøndelag
+Verdal;63.793;11.482;83
+Løkken Verk;63.126;9.705;9
+#PA;Chiriquí Province
+Veladero;8.235;-81.652;9
+Veladero;8.428;-82.567;5
+Monte Verde;8.276;-82.871;5
+#PA;Coclé
+Palo Verde;8.388;-80.197;6
+#PA;Ngöbe-Buglé Comarca
+Cerro Venado;8.228;-81.574;0
+#PE;Arequipa
+Cerro Verde;-16.450;-71.616;36
+Velinga;-15.274;-73.022;1
+#PE;Cajamarca Department
+Venecia;-7.252;-78.037;0
+#PE;Callao
+Ventanilla;-11.875;-77.118;0
+#PE;Cuzco Department
+Velille;-14.509;-71.885;0
+#PE;Lambayeque
+El Verde;-6.438;-79.736;6
+#PE;Lima region
+Végueta;-11.023;-77.644;62
+#PE;Tumbes
+Aguas Verdes;-3.481;-80.245;91
+#PE;Ucayali
+Campo Verde;-8.476;-74.806;89
+#PH;Cagayan Valley
+Villa Verde;16.599;121.188;0
+#PH;Eastern Visayas
+Lope de Vega;12.298;124.624;25
+#PR;Vega Alta
+Vega Alta;18.412;-66.331;120
+#PT;Aveiro
+Albergaria-a-Velha;40.693;-8.480;80
+#PT;Azores
+Velas;38.682;-28.209;20
+#PT;Beja
+Castro Verde;37.698;-8.086;49
+#PT;Braga
+Vila Verde;41.647;-8.437;44
+#PT;Castelo Branco
+Vila Velha de Ródão;39.656;-7.677;35
+#PT;Coimbra
+Montemor-o-Velho;40.173;-8.686;32
+Unhais-o-Velho;40.131;-7.810;6
+#PT;Leiria
+Vestiaria;39.553;-8.998;13
+#PT;Lisbon
+Venda do Pinheiro;38.924;-9.232;100
+Prior Velho;38.792;-9.121;65
+Ventosa;39.127;-9.084;52
+Santos-o-Velho;38.707;-9.156;40
+Vila Verde dos Francos;39.155;-9.115;12
+#PT;Santarém
+Moitas Venda;39.493;-8.660;9
+#PT;Setúbal
+Alhos Vedros;38.655;-9.024;134
+#PT;Évora
+Vendas Novas;38.677;-8.458;112
+#PY;Itapúa
+Alto Verá;-26.753;-55.768;6
+#PY;San Pedro Department
+Veinticinco de Diciembre;-24.700;-56.550;8
+#RO;Alba County
+Veza;46.167;23.925;16
+Veseuș;46.275;24.143;10
+#RO;Arges
+Vedea;44.783;24.617;42
+Vernești;45.200;24.607;7
+#RO;Bacău County
+Letea Veche;46.550;26.950;49
+Vermești;46.422;26.477;20
+Verșești;46.449;26.702;10
+#RO;Bistrița-Năsăud County
+Vermeș;47.000;24.317;9
+#RO;Brașov County
+Şinca Veche;45.767;25.167;34
+Ticuşu Vechi;45.933;25.100;8
+Veneția de Jos;45.875;25.213;7
+#RO;Brăila County
+Bordei Verde;45.083;27.567;30
+Scorțaru Vechi;45.219;27.755;11
+#RO;Buzău County
+Verneşti;45.217;26.733;86
+#RO;Caraș-Severin County
+Verendin;45.078;22.239;20
+Vermeş;45.521;21.660;17
+Șopotu Vechi;44.858;21.995;9
+Borlovenii Vechi;44.955;22.109;6
+#RO;Cluj County
+Vechea;46.890;23.492;6
+#RO;Constanța County
+Movila Verde;43.964;28.140;6
+#RO;Călărași County
+Cetatea Veche;44.134;26.766;9
+Călărașii Vechi;44.271;27.291;8
+#RO;Dolj
+Piscu Vechi;43.900;23.167;54
+Ciupercenii Vechi;43.945;22.895;26
+Vela;44.283;23.417;22
+Verbiţa;44.300;23.167;16
+Veleni;44.382;23.306;7
+Verbicioara;44.284;23.188;6
+Velesti;44.600;23.789;5
+#RO;Galați County
+Șerbeștii Vechi;45.421;27.878;8
+#RO;Giurgiu County
+Vedea;43.783;25.783;58
+Letca Veche;44.199;25.687;14
+#RO;Hunedoara County
+Veţel;45.900;22.817;27
+#RO;Iași County
+Verșeni;47.113;26.643;12
+Hărmăneștii Vechi;47.277;26.814;11
+#RO;Mehedinți County
+Jiana Veche;44.391;22.669;50
+Balta Verde;44.344;22.599;14
+#RO;Mureș County
+Veţca;46.350;24.783;8
+#RO;Olt
+Verguleasa;44.650;24.317;34
+Bărăștii de Vede;44.716;24.659;4
+#RO;Prahova
+Târgşoru Vechi;44.867;25.917;85
+Podenii Vechi;45.089;26.116;19
+Olarii Vechi;44.792;26.203;9
+#RO;Satu Mare County
+Vetiş;47.800;22.767;44
+Vezendiu;47.574;22.433;5
+#RO;Sibiu County
+Veștem;45.718;24.240;17
+Velț;46.239;24.281;6
+#RO;Suceava
+Vereşti;47.600;26.433;71
+Frătăuţii Vechi;47.900;25.883;46
+#RO;Teleorman County
+Vedea;44.092;25.065;31
+Drăgăneşti de Vede;44.133;25.050;22
+#RO;Timiș County
+Dudeştii Vechi;46.050;20.483;57
+Beba Veche;46.133;20.317;16
+Moșnița Veche;45.735;21.334;12
+#RO;Tulcea County
+Chilia Veche;45.417;29.283;36
+#RO;Vaslui County
+Vetrişoaia;46.430;28.208;35
+#RO;Vrancea
+Bordeasca Veche;45.544;27.317;20
+Adjudu Vechi;46.135;27.189;15
+Călienii Vechi;45.600;27.509;9
+Verdea;46.012;26.894;8
+#RO;Vâlcea County
+Jiblea Veche;45.244;24.352;22
+Casa Veche;44.868;24.317;9
+Verdea;44.691;24.228;7
+Vețelu;44.973;23.981;6
+#RS;Central Serbia
+Velika Moštanica;44.665;20.354;28
+Velika Ivanča;44.426;20.580;16
+Veliko Gradište;44.763;21.516;0
+Velika Plana;44.334;21.077;0
+Savski Venac;44.779;20.454;0
+#RS;Vojvodina
+Veternik;45.254;19.759;102
+Banatsko Veliko Selo;45.820;20.608;33
+Veliko Središte;45.179;21.404;17
+Velika Greda;45.244;21.035;16
+Veliki Gaj;45.288;21.171;10
+#RU;Altai
+Verkh-Uymon;50.213;85.739;6
+Verkhniy Uymon;50.213;85.739;6
+#RU;Altai Krai
+Veseloyarsk;51.287;81.107;52
+Verkh-Suyetka;53.304;80.048;26
+Verkh-Katunskoye;52.450;85.432;20
+Verkhniy Bekhtemir;52.766;85.910;12
+Verkh-Obskiy;52.417;85.018;10
+Verkh-Marushka;52.917;85.628;6
+#RU;Amur Oblast
+Verkhneblagoveshchenskoye;50.288;127.397;8
+#RU;Arkhangelskaya
+Verkhnyaya Toyma;62.237;45.004;38
+#RU;Astrakhan Oblast
+Verkhniy Baskunchak;48.226;46.722;87
+#RU;Bashkortostan Republic
+Verkhneyarkeyevo;55.451;54.306;94
+Verkhniye Kigi;55.408;58.601;69
+Verkhniye Tatyshly;56.289;55.860;63
+Verkhniy Avzyan;53.529;57.537;26
+#RU;Belgorod Oblast
+Veydelevka;50.151;38.449;73
+#RU;Bryansk Oblast
+Vereshchaki;52.733;31.661;7
+#RU;Buryatiya Republic
+Verkhnyaya Ivolga;51.752;107.196;10
+#RU;Chechnya
+Dyshne-Vedeno;42.964;46.116;33
+Vedeno;42.971;46.097;15
+#RU;Chelyabinsk
+Verkhneural’sk;53.879;59.217;103
+Velikopetrovka;53.250;60.486;12
+#RU;Dagestan
+Verkhneye Kazanishche;42.735;47.138;64
+Velikent;42.188;48.064;40
+#RU;Ingushetiya Republic
+Verkhniye Achaluki;43.347;44.697;94
+#RU;Ivanovo Oblast
+Verkhniy Landekh;56.840;42.597;20
+#RU;Kabardino-Balkariya Republic
+Verkhnyaya Balkariya;43.125;43.457;41
+Verkhniy Kurkuzhin;43.696;43.275;31
+#RU;Karelia
+Veshkelitsa;61.921;32.812;5
+#RU;Khakasiya Republic
+Vershina Tei;53.269;89.560;44
+#RU;Kirov Oblast
+Verkhoshizhem’ye;58.008;49.107;48
+#RU;Komi
+Verkhnyaya Maksakovka;61.635;50.967;38
+Verkhnyaya Inta;65.981;60.309;20
+#RU;Kostroma Oblast
+Vetluzhskiy;58.390;45.465;132
+#RU;Krasnodar Krai
+Verkhnebakanskiy;44.849;37.657;67
+Velikovechnoye;44.934;39.755;58
+Ventsy;45.376;40.836;42
+#RU;Kuzbass
+Verkh-Chebula;56.031;87.620;52
+#RU;Leningradskaya Oblast'
+Maloye Verevo;59.614;30.173;41
+Veshchevo;60.731;29.183;33
+Verkhniye Osel’ki;60.249;30.449;10
+#RU;Moscow
+Veshnyaki;55.724;37.820;1220
+#RU;Moscow Oblast
+Verbilki;56.533;37.600;67
+Vereya;55.345;36.172;49
+Vereya;55.615;38.039;39
+Vereya;55.774;39.098;20
+#RU;Murmansk
+Verkhnetulomskiy;68.607;31.796;19
+#RU;Nizhny Novgorod Oblast
+Vetluga;57.855;45.778;85
+Vetluzhskiy;57.174;45.123;53
+Velet’ma;55.335;42.421;10
+#RU;North Ossetia–Alania
+Verkhniy Fiagdon;42.835;44.306;11
+#RU;Novosibirsk Oblast
+Vengerovo;55.683;76.745;71
+Verkh-Tula;54.884;82.776;56
+#RU;Oryol oblast
+Verkhov’ye;52.810;37.242;81
+#RU;Penza Oblast
+Verkhniy Lomov;53.468;43.551;44
+Verkhozim;52.712;45.418;18
+#RU;Perm Krai
+Verkhnechusovskiye Gorodki;58.167;57.109;24
+#RU;Pskov Oblast
+Vel’ye;56.970;28.579;0
+#RU;Rostov
+Vëshenskaya;49.631;41.725;93
+Vesëlyy;47.092;40.742;88
+Verkhnetemernitzkiy;47.311;39.737;6
+#RU;Sakha
+Verkhnevilyuysk;63.446;120.308;63
+Verkhoyansk;67.554;133.390;14
+#RU;Samara Oblast
+Chelno-Vershiny;54.415;51.086;60
+#RU;Smolensk Oblast
+Verkhnedneprovskiy;54.981;33.346;139
+Velizh;55.604;31.199;81
+#RU;Sverdlovsk Oblast
+Verkhniy Tagil;57.374;59.954;124
+Verkhnyaya Sinyachikha;57.976;61.667;110
+Verkhnyaya Tura;58.361;59.807;106
+Verkhotur’ye;58.863;60.806;85
+Verkhniye Sergi;56.647;59.556;65
+Verkh-Neyvinskiy;57.270;60.138;52
+Verkhneye Dubrovo;56.757;61.053;46
+Verkhnyaya Sysert’;56.440;60.756;11
+#RU;Tatarstan Republic
+Verkhniy Uslon;55.768;48.978;43
+#RU;Tver Oblast
+Ves’yegonsk;58.668;37.264;82
+Velikooktyabr’skiy;57.433;33.816;25
+#RU;Ulyanovsk
+Veshkayma;54.050;47.122;71
+#RU;Vladimir Oblast
+Velikodvorskiy;55.250;40.668;22
+#RU;Vologda Oblast
+Verkhovazh’ye;60.747;42.047;52
+#RU;Voronezh Oblast
+Verkhniy Mamon;50.164;40.389;83
+Verkhnyaya Khava;51.842;39.938;79
+Verkhnyaya Tishanka;51.325;40.530;36
+#RU;Zabaykalskiy (Transbaikal) Kray
+Vershino-Darasunskiy;52.366;115.530;65
+Verkh-Usugli;52.700;115.167;26
+Vershino-Shakhtaminskiy;51.299;117.888;16
+Verkh-Usugli;52.687;115.187;0
+#SE;Halland
+Veddige;57.266;12.332;23
+Veinge;56.550;13.067;14
+Vessigebro;56.983;12.650;8
+#SE;Jämtland
+Vemdalen;62.450;13.867;5
+#SE;Jönköping
+Vetlanda;57.429;15.078;134
+#SE;Skåne
+Vellinge;55.471;13.020;65
+Veberöd;55.633;13.483;48
+Vejbystrand;56.318;12.767;28
+#SE;Västra Götaland
+Vedum;58.167;12.983;10
+Velanda;58.229;12.310;6
+Vegby;57.683;13.383;6
+#SE;Örebro
+Vedevåg;59.527;15.293;8
+Velanda;59.200;15.067;6
+#SG;
+Mount Vernon;1.336;103.897;12
+#SI;Municipality of Grosuplje
+Veliko Mlačevo;45.937;14.682;5
+#SI;Municipality of Medvode
+Verje;46.147;14.419;5
+#SI;Municipality of Velika Polana
+Velika Polana;46.572;16.347;9
+#SI;Municipality of Velike Lašče
+Velike Lašče;45.834;14.636;7
+#SI;Municipality of Veržej
+Veržej;46.583;16.164;9
+#SI;Municipality of Vrhnika
+Verd;45.957;14.306;19
+#SI;Municipality of Šentilj
+Zgornja Velka;46.675;15.769;8
+#SI;Urban Municipality of Novo Mesto
+Velike Brusnice;45.804;15.258;5
+#SI;Urban Municipality of Velenje
+Podkraj pri Velenju;46.352;15.089;8
+#SK;Banská Bystrica Region
+Veľký Krtíš;48.211;19.350;106
+#SK;Bratislava Region
+Veľké Leváre;48.504;17.004;38
+Veľký Biel;48.213;17.361;31
+#SK;Košice Region
+Veľké Kapušany;48.552;22.080;85
+Veľká Ida;48.596;21.168;39
+Veľké Revištia;48.733;22.100;5
+#SK;Nitra Region
+Veľké Zálužie;48.308;17.939;43
+Veľký Kýr;48.182;18.157;30
+Veľký Lapáš;48.291;18.181;18
+Veľké Janíkovce;48.285;18.139;17
+Veľký Cetín;48.220;18.191;15
+Veľké Ludince;47.963;18.511;15
+Velčice;48.414;18.304;8
+Veľká Dolina;48.185;18.030;7
+#SK;Prešov Region
+Veľký Šariš;49.041;21.199;70
+Veľká Lomnica;49.113;20.360;56
+Vechec;48.873;21.630;30
+#SK;Trenčín Region
+Dolné Vestenice;48.703;18.397;23
+Chocholná-Velčice;48.871;17.948;16
+Veľká Lehôtka;48.755;18.667;9
+Veľká Hradná;48.768;18.142;8
+Veľké Bierovce;48.852;17.983;7
+Veľká Čausa;48.778;18.696;6
+#SK;Trnava Region
+Veľký Meder;47.858;17.769;83
+Veľké Úľany;48.166;17.575;51
+Veľké Kostoľany;48.510;17.722;28
+Veľká Mača;48.241;17.690;26
+Veľké Blahovo;48.004;17.576;16
+Veľké Dvorníky;48.001;17.656;14
+Veselé;48.550;17.734;12
+Veľké Orvište;48.619;17.788;11
+#SK;Žilina Region
+Veľké Rovné;49.291;18.584;37
+Oravské Veselé;49.466;19.383;30
+#TO;Tongatapu
+Veitongo;-21.185;-175.213;14
+#TR;Ankara
+Velihimmetli;39.689;32.655;6
+#TR;Artvin
+Veliköy;41.315;42.432;2
+#TR;Bilecik
+Vezirhan;40.245;30.020;31
+#TR;Tekirdağ
+Velimeşe;41.254;27.878;79
+#TR;Zonguldak Province
+Veliköy;41.445;32.068;6
+#UA;Cherkasy
+Verkhnyachka;48.828;30.037;36
+Velyka Burimka;49.611;32.641;24
+Velykyi Khutir;49.857;32.100;19
+Velyki Kanivtsi;49.605;32.346;14
+Vershatsi;49.009;32.613;7
+Veselyi Khutir;49.657;32.465;7
+#UA;Chernihiv Oblast
+Vertiyivka;51.166;31.860;38
+#UA;Chernivtsi
+Verenchanka;48.546;25.741;37
+Verkhni Stanivtsi;48.288;25.590;18
+Verkhni Petrivtsi;48.067;25.705;16
+Velykyy Kuchuriv;48.190;25.896;14
+Velyka Buda;48.148;26.097;13
+Velykosillya;48.157;26.300;10
+Verbivtsi;48.493;25.921;7
+Velyke;48.158;25.414;6
+#UA;Crimea
+Veresayevo;45.306;33.500;17
+Vesele;44.855;34.880;17
+Veselovka;45.377;33.214;14
+Verkhorechye;44.697;33.987;11
+Verkhnyaya Kutuzovka;44.722;34.370;8
+Verkhnekurgannoye;45.091;34.242;6
+#UA;Dnipropetrovsk
+Verkhivtseve;48.481;34.240;103
+Verbky;48.587;35.899;38
+Velyka Dolyna;47.534;33.720;28
+Veseli Terny;48.102;33.558;20
+Velykomykhaylivka;47.967;36.471;20
+#UA;Donetsk
+Verstatobud;48.764;37.591;61
+Velyka Novosilka;47.843;36.836;52
+Vesele;48.705;37.587;29
+Verkhnotoretske;48.224;37.873;28
+Velyke Mishkove;47.874;38.560;9
+Velyke Orikhove;48.086;38.133;8
+Velyka Shyshivka;47.977;38.517;7
+Vesela Hora;48.621;37.119;7
+Vesele;48.063;37.725;6
+Verkhnia Krynka;48.162;38.147;6
+#UA;Ivano-Frankivsk
+Verkhovyna;48.155;24.830;58
+Velykyi Kliuchiv;48.464;24.942;33
+Nyzhnii Verbizh;48.507;25.001;28
+Verkhniy Yasenov;48.162;24.945;12
+Verbivka;48.898;24.261;10
+Verkhnia;49.098;24.312;0
+#UA;Kharkiv
+Velyka Danylivka;50.045;36.334;50
+Velykyi Burluk;50.061;37.384;48
+Verbivka;49.487;36.830;35
+Verbivka;49.417;35.533;34
+Velyki Prokhody;50.202;36.333;10
+Veterynarne;50.393;36.191;6
+#UA;Kherson
+Velyka Lepetykha;47.171;33.931;80
+Velyka Oleksandrivka;47.319;33.291;67
+Velyki Kopani;46.489;32.972;55
+Verkhniy Rohachyk;47.252;34.336;54
+Velyka Kardashynka;46.509;32.659;14
+#UA;Kirovohrad
+Velyka Vyska;48.561;31.853;25
+Velyka Andrusivka;49.058;32.947;16
+Velyka Skelova;48.957;33.196;5
+Velyka Severynka;48.609;32.230;0
+#UA;Kyiv City
+Verkhnya Telychka;50.404;30.573;150
+#UA;Kyiv Oblast
+Velyka Dymerka;50.591;30.901;96
+Veselynivka;50.242;31.274;14
+Velyka Ofirna;50.129;29.955;8
+#UA;Luhansk
+Verhunskyi;48.586;39.372;1856
+Velyka Verhunka;48.610;39.380;60
+Mala Verhunka;48.584;39.384;56
+Verhunskyi Rozyizd;48.640;39.404;40
+Vedmezhe;48.125;39.592;27
+Velykotsk;49.348;40.033;15
+Velyka Chernihivka;48.962;39.420;15
+Vesela Tarasivka;48.514;39.079;14
+Vesela Tarasivka;48.528;39.093;14
+Verhulivka;48.396;38.492;13
+Vesela Hora;48.710;39.255;12
+Verkhnia Krasnianka;48.270;39.506;6
+Velykyi Loh;48.260;39.554;6
+#UA;Lviv
+Velyki Mosty;50.243;24.140;63
+Velykyi Liubin;49.722;23.734;45
+Verkhnie Synevydne;49.103;23.591;36
+Verblyany;50.047;23.422;20
+Verkhnia Bilka;49.816;24.303;15
+Verchnia Rozhanka;48.781;23.515;11
+Vereshitsa;49.988;23.632;5
+#UA;Mykolaiv
+Veselynove;47.357;31.232;58
+Vesnyane;46.978;31.887;14
+Velyka Mechetnya;48.087;30.590;14
+Velyka Solona;47.636;31.710;10
+Velykoserbulivka;47.703;31.675;8
+Velykooleksandrivka;47.783;32.683;7
+#UA;Odesa
+Velykodolynske;46.346;30.579;139
+Velykyi Dalnyk;46.472;30.563;77
+Velyka Mykhaylivka;47.078;29.853;53
+Velykoploske;47.014;29.669;33
+Veselyy Kut;46.054;29.289;18
+Velykyi Buialyk;46.939;30.650;17
+Velykokomarivka;47.086;29.648;13
+Velyka Balka;46.561;30.609;12
+Vesela Dolyna;46.232;29.324;12
+Velykomaryanivka;46.031;30.064;8
+Vesternychany;47.722;29.540;8
+#UA;Poltava
+Velyka Bahachka;49.798;33.720;55
+Velyki Sorochyntsi;50.024;33.943;40
+Vepryk;50.370;34.176;29
+Velyka Kokhnivka;49.117;33.480;27
+Velyki Krynky;49.457;33.486;23
+Velyka Krucha;50.193;32.565;19
+Velyka Pavlivka;50.239;34.269;18
+Velyka Rublivka;49.896;34.801;15
+Velbivka;50.349;34.033;14
+Veselyi Podil;49.596;33.259;12
+Velykyi Trostianets;49.498;34.537;11
+Velyki Budyshcha;49.857;34.578;11
+Velyki Budyshcha;50.463;34.147;11
+Veremiivka;49.637;33.254;10
+Velykyi Pereviz;49.914;34.012;9
+Vesela Dolyna;49.404;33.482;8
+Verkhnia Lanna;49.409;35.291;8
+Velykoseletske;49.810;32.804;7
+Velyka Obukhivka;50.144;33.943;7
+Velykyi Kobeliachok;49.366;34.116;7
+Verkhnia Manuilivka;49.348;33.727;6
+Velyka Rudka;49.749;34.462;6
+Verhuny;49.862;33.348;6
+Verbky;49.475;33.231;6
+Velykyi Bairak;50.046;33.847;6
+Velyka Buzova;49.784;34.018;5
+#UA;Rivne Oblast
+Velyki Mezhyrichi;50.654;26.866;22
+Velbivno;50.356;26.570;18
+Velyki Ozera;51.564;26.906;9
+Verba;50.280;25.602;0
+#UA;Sevastopol City
+Verkhnosadove;44.689;33.702;23
+#UA;Sumy
+Velyka Pysarivka;50.423;35.483;52
+Verkhnya Syrovatka;50.829;34.959;37
+#UA;Ternopil
+Velyka Berezovytsya;49.499;25.612;84
+Velyki Birky;49.525;25.755;34
+Velyka Luka;49.448;25.591;12
+Velyki Hai;49.521;25.652;0
+Velyki Dederkaly;50.026;26.124;0
+#UA;Vinnytsia
+Vendychany;48.615;27.794;38
+#UA;Volyn
+Vetly;51.886;25.131;18
+Velyka Hlusha;51.816;25.052;16
+Velyka Yablunka;51.219;25.544;8
+Velykyi Kurin;51.791;25.421;8
+Velykyi Obzyr;51.454;25.217;7
+Verkhy;51.463;25.103;6
+Velytsk;51.122;25.204;0
+Velymche;51.580;24.741;0
+#UA;Zakarpattia
+Velyki Luchky;48.417;22.573;96
+Velykyy Bychkiv;47.968;24.011;93
+Velykyy Bereznyy;48.893;22.461;77
+Velyki Komiaty;48.237;22.977;68
+Velyka Dobron;48.420;22.389;56
+Verkhnye Vodyane;48.004;23.960;53
+Velykyi Rakovets;48.274;23.149;45
+Velyka Kopanya;48.193;23.129;35
+Velyki Berehy;48.232;22.746;28
+Verkhni Vorota;48.746;23.143;23
+Velyka Uholka;48.197;23.655;21
+Veriatsia;48.168;23.158;20
+Velyka Byihan;48.248;22.576;19
+Velyka Palad;48.000;22.881;18
+Velyatyno;48.108;23.315;16
+Verkhnia Vyznytsia;48.545;22.745;14
+Velyki Lazy;48.558;22.392;14
+Verkhnii Koropets;48.432;22.787;14
+Verkhnii Bystryi;48.629;23.520;12
+Verbovets;48.170;22.900;12
+Velyki Heyivtsi;48.509;22.331;11
+Velyka Bakta;48.162;22.663;10
+Verbiazh;48.803;23.143;9
+Verkhniy Studenyi;48.725;23.359;8
+Verkhovyna-Bystra;49.011;22.776;6
+Velyka Roztoka;48.287;23.087;6
+#UA;Zaporizhzhia
+Vesele;47.010;34.918;97
+Velyka Znamianka;47.445;34.351;90
+Velyka Bilozerka;47.276;34.685;62
+Verkhnia Krynytsia;47.483;35.282;15
+Verbove;47.427;35.993;12
+Verkhnii Tokmak;47.201;36.374;10
+Veselianka;47.683;35.368;9
+Velyka Ternivka;46.676;35.003;7
+Vesele;46.981;35.114;6
+#UA;Zhytomyr Oblast
+Velyki Korovyntsi;49.982;28.295;22
+Velyki Nyzghirtsi;49.890;28.694;9
+#US;Alabama
+Vernon;33.757;-88.109;19
+Mount Vernon;31.085;-88.013;15
+Mount Vernon;34.293;-85.788;8
+#US;Arizona
+Verde Village;34.711;-112.012;116
+Camp Verde;34.564;-111.854;112
+Rio Verde;33.723;-111.676;18
+Rancho Mesa Verde;32.594;-114.655;6
+#US;California
+Vermont Square;34.002;-118.299;476
+Venice;33.991;-118.460;409
+Palos Verdes Estates;33.801;-118.392;137
+Santa Venetia;37.999;-122.525;43
+El Verano;38.298;-122.492;41
+Val Verde;34.445;-118.658;25
+Mesa Verde;33.606;-114.731;10
+#US;Colorado
+La Veta;37.505;-105.008;8
+#US;Florida
+South Venice;27.053;-82.424;139
+West Vero Corridor;27.638;-80.486;71
+Venice Gardens;27.073;-82.408;71
+Tierra Verde;27.692;-82.723;37
+Verona Walk;26.084;-81.680;18
+Vernon;30.623;-85.712;7
+#US;Georgia
+Mount Vernon;32.179;-82.595;23
+#US;Illinois
+Venetian Village;42.399;-88.053;28
+Venice;38.672;-90.170;19
+Vermont;40.294;-90.428;6
+#US;Indiana
+Mount Vernon;40.669;-85.824;72
+North Vernon;39.006;-85.624;66
+Mount Vernon;37.932;-87.895;66
+Versailles;39.072;-85.252;21
+Veedersburg;40.113;-87.263;21
+Vevay;38.748;-85.067;17
+#US;Iowa
+Mount Vernon;41.922;-91.417;45
+Maharishi Vedic City;41.053;-91.995;13
+Ventura;43.126;-93.478;7
+#US;Kentucky
+Versailles;38.053;-84.730;91
+Mount Vernon;38.026;-84.495;26
+Mount Vernon;37.353;-84.340;25
+Verona;38.818;-84.661;15
+#US;Louisiana
+Ventress;30.682;-91.408;9
+#US;Maine
+Veazie;44.839;-68.705;18
+Mount Vernon;44.501;-69.988;16
+Verona;44.565;-68.790;6
+#US;Maryland
+Mount Vernon;39.298;-76.616;55
+Mount Vernon;38.245;-75.822;8
+#US;Michigan
+Vermontville;42.629;-85.024;8
+Vernon;42.939;-84.029;8
+#US;Minnesota
+Verndale;46.398;-95.015;6
+#US;Mississippi
+Verona;34.194;-88.720;31
+#US;Missouri
+Mount Vernon;37.104;-93.819;45
+Versailles;38.431;-92.841;24
+Velda Village;38.690;-90.294;14
+Velda Village Hills;38.691;-90.287;11
+Verona;36.964;-93.796;6
+#US;Nebraska
+Verdigre;42.597;-98.034;6
+#US;Nevada
+Verdi;39.518;-119.989;14
+#US;New Hampshire
+Mont Vernon;42.895;-71.674;22
+#US;New Jersey
+Verona;40.830;-74.240;135
+Ventnor City;39.340;-74.477;105
+Vernon Center;41.189;-74.504;17
+Vernon Valley;41.237;-74.487;16
+#US;New Mexico
+Las Vegas;35.594;-105.224;134
+Velarde;36.159;-105.975;5
+#US;New York
+Verplanck;41.253;-73.960;17
+Vernon;43.080;-75.539;12
+Verona;43.138;-75.571;9
+#US;North Dakota
+Velva;48.056;-100.929;13
+#US;Ohio
+Vermilion-on-the-Lake;41.428;-82.324;110
+Vermilion;41.422;-82.365;104
+Versailles;40.223;-84.484;26
+#US;Oklahoma
+Verdigris;36.235;-95.691;44
+Velma;34.460;-97.674;6
+Verden;35.083;-98.088;5
+#US;Oregon
+Veneta;44.049;-123.351;48
+Vernonia;45.859;-123.193;21
+Mount Vernon;44.418;-119.114;5
+#US;Pennsylvania
+North Versailles;40.380;-79.809;106
+Verona;40.506;-79.843;24
+North Belle Vernon;40.129;-79.868;19
+Versailles;40.316;-79.831;15
+Belle Vernon;40.125;-79.866;11
+#US;South Dakota
+Vermillion;42.779;-96.929;107
+Veblen;45.863;-97.288;5
+#US;Texas
+Vernon;34.155;-99.266;106
+Venus;32.433;-97.103;33
+Mount Vernon;33.189;-95.221;28
+Val Verde Park;29.375;-100.832;24
+La Vernia;29.356;-98.116;13
+Point Venture;30.379;-97.996;9
+Vega;35.243;-102.428;9
+Villa Verde;26.132;-97.998;9
+#US;Utah
+Vernal;40.456;-109.529;112
+#US;Vermont
+Vergennes;44.167;-73.254;26
+#US;Virginia
+Mount Vernon;38.714;-77.101;124
+Verona;38.202;-79.008;42
+#US;Washington
+Veradale;47.650;-117.207;100
+Venersborg;45.774;-122.425;37
+#US;West Virginia
+Verdunville;37.845;-82.055;7
+#US;Wisconsin
+Verona;42.991;-89.533;125
+Vermont;43.072;-89.786;9
+Vesper;44.482;-89.964;6
+#UY;Rocha Department
+Velázquez;-34.036;-54.281;10
+#UY;Treinta y Tres Department
+Vergara;-32.944;-53.938;38
+#VC;Saint Andrew Parish
+Vermont;13.204;-61.225;6
+#VE;Barinas
+Las Casitas del Vegon de Nutrias;8.237;-69.418;0
+Veguitas;8.824;-69.996;0
+#VN;Da Nang City
+Tra Que Vegetable Village;15.902;108.339;100
+#ZA;Eastern Cape
+Venterstad;-30.776;25.799;60
+#ZA;Free State
+Ventersburg;-28.086;27.138;135
+Verkeerdevlei;-28.833;26.778;26
+#ZA;Western Cape
+Velddrif;-32.785;18.179;132
+Victor Verster;-33.841;18.999;34
+
+veen;Vienna;AT
+vena;Vienna;AT
+vele;Belém;BR
+velho;Porto Velho;BR
+venkuver;Vancouver;CA
+vehn chzhou;Wenzhou;CN
+ven chzhou;Wenzhou;CN
+vencsou;Wenzhou;CN
+vendzou;Wenzhou;CN
+vengou;Wenzhou;CN
+vehn chan;Wenchang;CN
+vehjnan;Weinan;CN
+veinan;Weinan;CN
+vejnan;Weinan;CN
+veynan;Weinan;CN
+vehjkhaj;Weihai;CN
+veihai;Weihai;CN
+vehjfan;Weifang;CN
+vejfan;Weifang;CN
+venshan;Wenshan City;CN
+veledupara;Valledupar;CO
+vestminster;City of Westminster;GB
+vest jerusalem;West Jerusalem;IL
+vestjerusalem;West Jerusalem;IL
+vellor;Vellore;IN
+velluru;Vellore;IN
+velur;Vellore;IN
+vellura;Vellore;IN
+velika nojda;Greater Noida;IN
+veramin;Varāmīn;IR
+verone;Verona;IT
+vernyj;Almaty;KZ
+vernyy;Almaty;KZ
+venc jan;Vientiane;LA
+vent jan;Vientiane;LA
+ventjan;Vientiane;LA
+ventyan;Vientiane;LA
+verakrus;Veracruz;MX
+verakruz;Veracruz;MX
+verakurucu;Veracruz;MX
+venustiano karransa;Venustiano Carranza;MX
+velai;Mukim Pulai;MY
+velingtan;Wellington;NZ
+velington;Wellington;NZ
+vellington;Wellington;NZ
+vellinqton;Wellington;NZ
+velingatana;Wellington;NZ
+velintan;Wellington;NZ
+vellingtan;Wellington;NZ
+veliki novgorod;Velikiy Novgorod;RU
+velikij novgorod;Velikiy Novgorod;RU
+veliky novgorod;Velikiy Novgorod;RU
+veliki novagoroda;Velikiy Novgorod;RU
+veliki novigorodi;Velikiy Novgorod;RU
+velikiya novagoroda;Velikiy Novgorod;RU
+verkhne udinsk;Ulan-Ude;RU
+verkhneudinsk;Ulan-Ude;RU
+veroia;Aleppo;SY
+vernoleninsk;Mykolayiv;UA
+vest raleigkh;West Raleigh;US
+verdzhinija bich;Virginia Beach;US
+verkhnij vest sajd;Upper West Side;US
+vegas;Las Vegas;US
+vegas verdes;North Las Vegas;US
+vegas verdi;North Las Vegas;US
+ves dnaghildeqt;Anchorage;US
+velensiya;Valencia;VE
+velkom;Welkom;ZA
+vereniging;Vereeniging;ZA
+verwoerdburg;Centurion;ZA

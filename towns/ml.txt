@@ -1,0 +1,92 @@
+#CI;Lacs District
+Mlonoublé;7.407;-4.983;25
+#CI;Montagnes
+Mlongouiné;7.289;-7.635;18
+#CI;Vallée du Bandama District
+Mlan Kouassikro;7.516;-4.969;7
+#CZ;Hradec Králové Region
+Mladé Buky;50.606;15.833;23
+Špindlerův Mlýn;50.726;15.609;11
+Mlázovice;50.412;15.522;6
+#CZ;Olomouc Region
+Mladeč;49.706;17.020;7
+Mladějovice;49.752;17.231;6
+#CZ;Pardubice Region
+Mladkov;50.097;16.627;6
+#CZ;Plzeň Region
+Mladý Smolivec;49.506;13.735;7
+Mladotice;49.985;13.364;6
+#CZ;South Bohemian Region
+Mladá Vožice;49.533;14.809;27
+#HR;Dubrovnik-Neretva
+Mlini;42.623;18.207;9
+Mlinište;42.992;17.616;3
+#HR;Primorje-Gorski Kotar
+Mladenići;45.383;14.396;14
+#HR;Zagreb
+Mala Mlaka;45.729;15.976;6
+#HR;Zagreb County
+Velika Mlaka;45.736;16.031;34
+Čista Mlaka;45.770;16.178;6
+#ID;Central Java
+Mlatirejo;-6.846;111.305;0
+Mlawat;-6.775;111.418;0
+Mlagen;-6.783;111.424;0
+Mlangsen;-6.974;111.415;0
+#ID;East Java
+Mlawe;-7.051;112.423;0
+Mlanggeng;-7.075;112.430;0
+Mliwang;-6.834;111.891;0
+Krajan Timur Mlokorejo;-8.308;113.459;0
+Mlangi;-6.999;112.183;0
+Mloko;-8.168;111.578;0
+#KH;Preah Vihear
+Mlu Prey Muoy;13.810;105.276;33
+Mlu Prey Pir;13.777;105.269;25
+#PL;Mazovia
+Młodzieszyn;52.299;20.200;13
+Młynarze;52.954;21.411;2
+#PL;Pomerania
+Zaspa-Młyniec;54.391;18.598;124
+Młyniska;54.377;18.634;23
+#PL;Silesia
+Krupski Młyn;50.573;18.623;26
+#PL;Warmia-Masuria
+Młynary;54.187;19.721;18
+#RO;Botoșani County
+Mlenăuți;48.127;26.490;14
+#RO;Buzău County
+Mlăjet;45.377;26.334;9
+#RO;Dolj
+Mlecănești;44.377;23.873;6
+#RO;Vâlcea County
+Mlăceni;45.385;24.436;8
+#RS;Central Serbia
+Mladenovac;44.439;20.699;0
+#SI;Municipality of Grosuplje
+Veliko Mlačevo;45.937;14.682;5
+#SI;Urban Municipality of Kranj
+Mlaka pri Kranju;46.283;14.350;16
+#SK;Košice Region
+Mlynky;48.852;20.430;6
+#SK;Nitra Region
+Tesárske Mlyňany;48.334;18.354;18
+#UA;Cherkasy
+Mliiv;49.337;31.517;42
+#UA;Kirovohrad
+Mlynok;48.869;33.660;8
+#UA;Poltava
+Nyzhni Mlyny;49.546;34.579;7
+Mlyny;50.385;33.311;6
+#UA;Rivne Oblast
+Mlyniv;50.510;25.617;82
+
+mlbwrn;Melbourne;AU
+mlwy;Mallawī;EG
+mlqt;Málaga;ES
+mlaka;Malacca;MY
+mlqa;Malacca;MY
+mltyh;Malatya;TR
+mltyt;Malatya;TR
+mlya;Mbeya;TZ
+mlwaky;Milwaukee;US

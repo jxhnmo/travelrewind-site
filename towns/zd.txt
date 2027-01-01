@@ -1,0 +1,83 @@
+#CZ;Central Bohemia
+Zdiby;50.168;14.451;41
+Zdice;49.912;13.977;40
+Žďár;50.544;15.080;12
+Zdislavice;49.686;14.974;5
+#CZ;Hradec Králové Region
+Slatina nad Zdobnicí;50.136;16.387;9
+Žďár nad Metují;50.540;16.214;7
+Žďárky;50.468;16.227;6
+#CZ;Pardubice Region
+Zdechovice;49.910;15.687;7
+Zdechovice;50.013;15.469;7
+Staré Ždánice;50.124;15.721;6
+#CZ;Plzeň Region
+Zdemyslice;49.607;13.520;5
+#CZ;South Bohemian Region
+Zdíkov;49.085;13.697;16
+Pluhův Žd'ár;49.217;14.900;6
+#CZ;South Moravian
+Ždánice;49.067;17.028;25
+Žďárná;49.469;16.759;8
+#CZ;Vysocina
+Ždírec nad Doubravou;49.697;15.813;31
+#CZ;Zlín
+Zdounky;49.228;17.319;21
+Zděchov;49.261;18.078;5
+#HR;Bjelovar-Bilogora
+Ždralovi;45.884;16.883;13
+Veliki Zdenci;45.665;17.091;7
+#HR;Virovitica-Podravina
+Zdenci;45.589;17.950;7
+#HR;Zagreb County
+Zdenci Brdovečki;45.867;15.750;12
+Donja Zdenčina;45.667;15.767;9
+#PL;Greater Poland
+Zduny;51.646;17.377;45
+#PL;Lesser Poland
+Rabka-Zdrój;49.609;19.967;131
+Krynica-Zdrój;49.422;20.959;123
+Piwniczna-Zdrój;49.441;20.714;58
+#PL;Lower Silesia
+Cieplice Śląskie Zdrój;50.865;15.684;150
+Kudowa-Zdrój;50.443;16.244;102
+Polanica-Zdrój;50.404;16.513;70
+Lądek-Zdrój;50.344;16.879;61
+Szczawno-Zdrój;50.804;16.257;56
+Jedlina-Zdrój;50.720;16.346;51
+Duszniki-Zdrój;50.403;16.391;49
+Świeradów-Zdrój;50.909;15.343;45
+#PL;Opole Voivodeship
+Zdzieszowice;50.425;18.123;134
+Zdziechowice;51.096;18.390;8
+#PL;Pomerania
+Zduny;54.012;18.626;6
+#PL;Silesia
+Goczałkowice Zdrój;49.945;18.969;63
+Zdów;50.604;19.528;5
+#PL;Subcarpathia
+Horyniec-Zdrój;50.192;23.363;27
+Iwonicz-Zdrój;49.563;21.790;19
+Zdziechowice Drugie;50.785;22.110;11
+Zdziechowice Pierwsze;50.793;22.106;7
+#PL;West Pomerania
+Połczyn-Zdrój;53.764;16.096;87
+Trzcińsko Zdrój;52.965;14.607;25
+#PL;Łódź Voivodeship
+Zduny;52.156;19.816;7
+Nowe Zduny;52.144;19.808;5
+#PL;Świętokrzyskie
+Solec-Zdrój;50.366;20.890;9
+#RO;Hunedoara County
+Zdrapți;46.156;22.870;13
+#RU;Moscow Oblast
+Zdravnitsa;55.960;37.733;7
+#RU;Novosibirsk Oblast
+Zdvinsk;54.705;78.670;55
+#SK;Prešov Region
+Ždiar;49.271;20.262;14
+#UA;Kyiv Oblast
+Zdorivka;50.199;30.253;13
+#UA;Rivne Oblast
+Zdovbytsia;50.499;26.247;49
+

@@ -1,0 +1,940 @@
+#AG;Saint Philip Parish
+Jennings;17.078;-61.866;6
+#AM;Vayots Dzor
+Jermuk;39.839;45.671;41
+#AO;Bengo
+Bom Jesus;-9.167;13.567;0
+#AT;Burgenland
+Jennersdorf;46.938;16.142;24
+#AT;Lower Austria
+Jedenspeigen;48.498;16.872;7
+#AT;Salzburg
+Jesdorf;47.283;12.654;5
+#AT;Tyrol
+Jenbach;47.392;11.772;77
+Jerzens;47.151;10.747;9
+#AU;Australian Capital Territory
+Jervis Bay Village;-35.128;150.704;5
+#AU;New South Wales
+Jerrabomberra;-35.384;149.202;92
+Long Jetty;-33.359;151.488;64
+Jesmond;-32.903;151.691;31
+Jewells;-33.014;151.683;23
+Jerilderie;-35.358;145.730;10
+#AU;Queensland
+Jensen;-19.246;146.653;14
+#AU;South Australia
+Whyalla Jenkins;-33.022;137.513;18
+#AU;Victoria
+Jeeralang Junction;-38.348;146.413;5
+#AZ;Abşeron
+Jeyranbatan;40.542;49.661;96
+#BA;Federation of B&H
+Jelah;44.654;17.959;53
+Jezerski;44.982;16.094;44
+#BA;Srpska
+Jezero;44.865;17.394;11
+Jezero;44.350;17.169;6
+#BE;Brussels Capital
+Molenbeek-Saint-Jean;50.850;4.312;970
+#BE;Flanders
+Jeuk;50.735;5.210;15
+Jesseren;50.806;5.392;7
+#BE;Wallonia
+Jemeppe-sur-Meuse;50.617;5.498;113
+Jemappes;50.449;3.891;108
+Jemeppe-sur-Sambre;50.465;4.665;61
+Masnuy-Saint-Jean;50.532;3.940;27
+Jemelle;50.163;5.267;20
+Jehay;50.573;5.324;14
+Saint-Jean-Geest;50.740;4.896;10
+Jeneffe;50.651;5.354;8
+Jehonville;49.907;5.200;7
+#BN;Brunei-Muara District
+Kampung Jerudong;4.929;114.835;36
+#BR;Alagoas
+Jequiá da Praia;-10.011;-36.025;96
+#BR;Bahia
+Bom Jesus da Serra;-14.374;-40.505;97
+#BR;Espírito Santo
+Jerônimo Monteiro;-20.789;-41.395;116
+Bom Jesus do Norte;-21.132;-41.677;103
+Jetibá;-20.021;-40.681;59
+#BR;Goiás
+Jesúpolis;-15.951;-49.374;21
+#BR;Mato Grosso
+Bom Jesus do Araguaia;-12.174;-51.508;77
+#BR;Minas Gerais
+Bom Jesus do Galho;-19.829;-42.316;145
+Jequeri;-20.456;-42.666;124
+Alto Jequitibá;-20.428;-41.965;84
+Jequitaí;-17.236;-44.446;65
+Jeceaba;-20.534;-43.992;62
+Jenipapo de Minas;-17.083;-42.258;61
+Jequitibá;-19.236;-44.028;59
+Bom Jesus do Amparo;-19.704;-43.474;56
+Jesuânia;-21.998;-45.291;51
+Bom Jesus da Penha;-21.017;-46.523;45
+Córrego do Bom Jesus;-22.630;-46.020;43
+#BR;Paraná
+São Jerônimo da Serra;-23.716;-50.741;108
+Jesuítas;-24.385;-53.388;83
+Bom Jesus do Sul;-26.193;-53.600;40
+#BR;Paraíba
+Jericó;-6.554;-37.809;75
+Bom Jesus;-6.816;-38.654;23
+#BR;Piauí
+Jerumenha;-7.088;-43.510;45
+#BR;Rio Grande do Norte
+Bom Jesus;-5.984;-35.581;100
+#BR;Rio Grande do Sul
+Bom Jesus;-28.668;-50.417;112
+#BR;Santa Catarina
+Bom Jesus;-26.734;-52.394;28
+Bom Jesus do Oeste;-26.690;-53.098;22
+#BR;São Paulo
+Jeriquara;-20.311;-47.589;39
+#BR;Tocantins
+Ponte Alta do Bom Jesus;-12.091;-46.479;43
+Bom Jesus do Tocantins;-8.965;-48.166;42
+#CA;Manitoba
+St. Jean Baptiste;49.266;-97.340;6
+#CA;Quebec
+Saint-Jean-de-Matha;46.231;-73.534;48
+St-Jean-Port-Joli;47.214;-70.270;33
+Saint-Jean-Baptiste;45.381;-74.012;17
+Sainte-Jeanne-d'Arc;48.867;-72.082;11
+Sainte-Jeanne-d'Arc;48.496;-67.960;11
+#CH;Bern
+Jegenstorf;47.048;7.508;40
+#CH;Fribourg
+Jeuss;46.904;7.163;5
+#CH;Grisons
+Jenaz;46.929;9.713;11
+Jenins;47.001;9.557;7
+#CN;Xinjiang
+Jeminay;47.500;85.618;0
+Jelagax;46.601;83.920;0
+Jetaral;47.098;87.445;0
+#CO;Antioquia
+San Jerónimo;6.443;-75.728;132
+Jericó;5.792;-75.786;78
+#CO;Boyacá
+Jenesano;5.385;-73.364;12
+Jericó;6.146;-72.571;9
+#CO;Cundinamarca
+Jerusalén;4.563;-74.695;7
+#CO;Santander Department
+Jesús María;5.877;-73.781;8
+#CR;Alajuela Province
+Barrio Jesús;9.974;-84.422;0
+#CR;San José
+Dulce Nombre de Jesus;10.151;-83.977;0
+#CZ;Central Bohemia
+Jesenice;49.968;14.514;106
+Jenštejn;50.153;14.612;18
+Jesenice;50.097;13.469;16
+Jeneč;50.087;14.215;14
+Jesenice;49.608;14.478;5
+Hrubý Jeseník;50.251;15.094;5
+#CZ;Hradec Králové Region
+Velká Jesenice;50.361;16.038;7
+#CZ;Liberec Region
+Světlá pod Ještědem;50.711;14.986;10
+Jenišovice;50.628;15.137;8
+Jestřebí;50.609;14.585;8
+Jesenný;50.660;15.338;5
+#CZ;Moravian-Silesian Region
+Jeseník nad Odrou;49.612;17.905;19
+#CZ;Olomouc Region
+Jeseník;50.229;17.205;103
+Jedlí;49.931;16.795;7
+Jezernice;49.548;17.625;7
+Jestřebí;49.852;16.869;6
+#CZ;Pardubice Region
+Jevíčko;49.632;16.711;28
+Horní Jelení;50.049;16.084;18
+Jedlová;49.661;16.306;10
+#CZ;South Moravian
+Rájec-Jestřebí;49.411;16.639;37
+Hrušovany nad Jevišovkou;48.830;16.403;33
+Jedovnice;49.345;16.756;29
+Jevišovice;48.987;15.990;12
+Jehnice;49.272;16.595;11
+Jezeřany-Maršovice;49.031;16.434;8
+Ježov;49.027;17.210;7
+Jevišovka;48.829;16.466;6
+#CZ;Vysocina
+Jemnice;49.019;15.570;43
+Golčův Jeníkov;49.816;15.477;28
+Větrný Jeníkov;49.476;15.479;6
+#CZ;Ústí nad Labem Region
+Jeníkov;50.629;13.749;8
+Jiřetín pod Jedlovou;50.874;14.575;6
+#DE;Baden-Wurttemberg
+Jestetten;47.650;8.567;52
+#DE;Bavaria
+Jettingen-Scheppach;48.390;10.438;69
+Jetzendorf;48.433;11.417;29
+Jengen;47.999;10.726;24
+Jesenwang;48.167;11.133;15
+Jettenbach;48.167;12.383;8
+#DE;Hesse
+Jesberg;51.000;9.150;27
+#DE;Lower Saxony
+Jever;53.573;7.900;139
+Jesteburg;53.310;9.953;71
+Jemgum;53.269;7.385;37
+Jembke;52.500;10.765;19
+Jerxheim;52.082;10.898;13
+Jeinsen;52.217;9.793;12
+Jelmstorf;53.101;10.522;9
+#DE;Mecklenburg-Vorpommern
+Kirch Jesar;53.441;11.279;7
+Jennewitz;54.093;11.789;5
+Jesendorf;53.804;11.600;5
+#DE;Rheinland-Pfalz
+Jettenbach;49.535;7.557;9
+Jeckenbach;49.717;7.600;3
+#DE;Saxony
+Jesewitz;51.423;12.563;32
+#DE;Saxony-Anhalt
+Jessen;51.793;12.958;111
+Jeßnitz;51.683;12.300;37
+Jerichow;52.500;12.030;23
+Jeber-Bergfrieden;51.984;12.350;6
+Jersleben;52.244;11.580;6
+#DE;Schleswig-Holstein
+Jevenstedt;54.235;9.664;33
+Jersbek;53.741;10.224;18
+Jerrishoe;54.657;9.369;10
+#DE;Thuringia
+Jenalöbnitz;50.950;11.700;2
+#DK;North Denmark
+Jerup;57.534;10.417;5
+#DK;South Denmark
+Jelling;55.756;9.426;40
+#DK;Zealand
+Jersie;55.525;12.164;5
+#EC;El Oro
+Puerto Jelí;-3.414;-79.995;0
+#EC;Guayas
+Jesús María;-2.568;-79.546;0
+#ES;Andalusia
+Jérez del Marquesado;37.184;-3.160;11
+Jete;36.797;-3.667;0
+#ES;Extremadura
+Jerez de los Caballeros;38.321;-6.773;102
+Jerte;40.223;-5.750;13
+#ES;Madrid
+Niño Jesús;40.412;-3.673;151
+Jerónimos;40.414;-3.685;68
+#ES;Valencia
+Jérica;39.917;-0.567;15
+Llocnou de Sant Jeroni;38.917;-0.283;6
+#FR;Auvergne-Rhône-Alpes
+Saint-Jean-de-Maurienne;45.275;6.353;95
+Saint-Jean-Bonnefonds;45.456;4.442;61
+Saint-Jean-de-Bournay;45.501;5.138;42
+Saint-Jean-en-Royans;45.020;5.292;31
+Saint-Jeoire;46.137;6.462;30
+Saint-Jean-de-Moirans;45.345;5.585;29
+Saint-Jean-de-Muzols;45.082;4.814;25
+Saint-Jean-le-Vieux;46.030;5.388;15
+Saint-Jean-de-Niost;45.833;5.217;14
+Saint-Jean-de-Gonville;46.213;5.950;13
+Saint-Jean-d'Aulps;46.234;6.653;12
+Saint-Jean-de-Sixt;45.923;6.412;11
+Saint-Jean-de-Soudain;45.568;5.429;11
+Saint-Jean-sur-Veyle;46.259;4.917;11
+Châtillon-Saint-Jean;45.087;5.130;9
+Saint-Jean-de-la-Porte;45.556;6.129;9
+Saint-Jeoire-Prieuré;45.530;5.990;9
+Saint-Jean-la-Bussière;46.000;4.323;9
+Saint-Jeures;45.096;4.205;8
+Saint-Jean-de-Tholome;46.113;6.395;8
+Saint-Paul-le-Jeune;44.340;4.154;8
+Saint-Jean-Soleymieux;45.501;4.039;7
+Saint-Jean-de-Touslas;45.577;4.660;7
+Saint-Jean-sur-Reyssouze;46.396;5.062;6
+Saint-Jean-de-Chevelu;45.697;5.830;6
+Saint-Jean-le-Centenier;44.591;4.535;6
+Saint-Jean-de-Thurigneux;45.952;4.883;6
+Colombier-le-Jeune;45.010;4.703;5
+#FR;Bourgogne-Franche-Comté
+Saint-Jean-de-Losne;47.102;5.266;13
+La Motte-Saint-Jean;46.496;3.964;12
+#FR;Brittany
+Saint-Jean-Brévelay;47.845;-2.723;26
+Saint-Jean-la-Poterie;47.636;-2.126;15
+Saint-Jean-sur-Couesnon;48.290;-1.369;10
+Saint-Jean-sur-Vilaine;48.117;-1.361;10
+Saint-Jean-Trolimon;47.865;-4.280;9
+Saint-Jean-du-Doigt;48.695;-3.772;7
+#FR;Centre-Val de Loire
+Saint-Jean-le-Blanc;47.893;1.915;90
+Saint-Jean-Saint-Germain;47.083;1.035;6
+#FR;Grand Est
+Jeanménil;48.336;6.688;12
+Jebsheim;48.124;7.476;11
+Saint-Jean-Rohrbach;49.026;6.884;10
+Jezainville;48.872;6.041;9
+Saint-Jean-Kourtzerode;48.757;7.193;7
+Jeuxey;48.202;6.488;7
+Jeandelaincourt;48.843;6.245;7
+Saint-Jean-Saverne;48.770;7.362;6
+Jettingen;47.599;7.373;5
+#FR;Hauts-de-France
+Jeumont;50.297;4.101;110
+Jenlain;50.312;3.629;12
+#FR;New Aquitaine
+Saint-Jean-de-Luz;43.389;-1.663;145
+Saint-Jean-d'Angély;45.944;-0.521;71
+Saint-Jean-d'Illac;44.810;-0.784;68
+Saint-Jean-de-Liversay;46.269;-0.875;18
+Saint-Jean-Pied-de-Port;43.165;-1.237;18
+Saint-Jean-de-Sauves;46.841;0.092;14
+Saint-Jean-de-Thouars;46.964;-0.212;14
+Saint-Jean-de-Marsacq;43.626;-1.257;10
+Saint-Jean-le-Vieux;43.165;-1.194;10
+#FR;Normandy
+Saint-Jean-du-Cardonnay;49.505;1.011;13
+Saint-Jean-des-Champs;48.828;-1.465;11
+Saint-Jean-des-Baisants;49.094;-0.973;10
+Saint-Jean-de-Folleville;49.522;0.506;8
+Bois-Jérôme-Saint-Ouen;49.104;1.535;7
+Saint-Jean-de-Daye;49.228;-1.136;6
+#FR;Occitanie
+Saint-Jean;43.665;1.505;91
+Saint-Jean-de-Védas;43.578;3.826;91
+Saint-Jean-du-Gard;44.105;3.886;29
+Saint-Jean-du-Falga;43.086;1.628;24
+St. Jean-Pla-de-Corts;42.511;2.791;19
+Saint-Jean-de-Fos;43.701;3.551;13
+Jegun;43.757;0.459;11
+Saint-Jean-de-Verges;43.014;1.611;9
+Saint-Jean-de-Maruéjols-et-Avéjan;44.257;4.293;8
+Saint-Jean-de-Valériscle;44.233;4.142;8
+Saint-Jean-du-Bruel;44.023;3.360;7
+Saint-Jean-Lasseille;42.581;2.867;6
+Saint-Jean-de-Cornies;43.745;4.002;5
+#FR;Pays de la Loire
+Saint-Jean-de-Monts;46.793;-2.061;74
+Saint-Jean-de-Boiseau;47.194;-1.725;49
+Saint-Jean-des-Mauvrets;47.399;-0.449;15
+Saint-Jean;47.246;-0.384;15
+Saint-Jean-sur-Mayenne;48.133;-0.753;13
+Saint-Jean-de-la-Motte;47.742;0.057;9
+Mont-Saint-Jean;48.246;-0.107;6
+Saint-Jean-du-Bois;47.873;-0.039;5
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Jérôme;43.334;5.417;101
+Jean-Médecin;43.700;7.267;75
+Saint-Jean du Désert;43.293;5.421;38
+Saint-Jeannet;43.747;7.143;38
+Saint-Jean-Cap-Ferrat;43.688;7.334;21
+Saint-Jean;44.670;6.217;9
+#FR;Île-de-France
+Saint-Jean-les-Deux-Jumeaux;48.951;3.020;13
+#GB;England
+Jersey Farm;51.770;-0.296;35
+Moreton Jeffries;52.136;-2.580;0
+#GB;Scotland
+Jedburgh;55.480;-2.552;39
+#GB;Wales
+Jeffreyston;51.725;-4.768;0
+#GM;Banjul
+Old Jeswang;13.459;-16.663;91
+#GM;Lower River
+Jenoi;13.483;-15.567;13
+#GM;North Bank
+Jeriko;13.583;-15.667;6
+#GT;Baja Verapaz
+San Jerónimo;15.060;-90.240;81
+#GT;Jutiapa
+Jerez;14.091;-89.751;44
+#HN;Choluteca Department
+San Jerónimo;13.177;-87.136;24
+#HN;Colón Department
+Jericó;15.950;-85.967;24
+#HN;Comayagua Department
+San Jerónimo;14.627;-87.607;18
+#HN;Copán Department
+San Jerónimo;14.967;-88.867;10
+#HN;Intibucá Department
+Jesús de Otoro;14.488;-87.982;70
+#HN;Yoro Department
+Nombre de Jesús;15.350;-86.683;12
+#HR;County of Osijek-Baranja
+Jelisavac;45.529;18.156;10
+#HR;Krapina-Zagorje
+Gornje Jesenje;46.206;15.912;7
+Jertovec;46.040;16.187;6
+#HR;Primorje-Gorski Kotar
+Jelenje;45.386;14.451;4
+#HR;Sisak-Moslavina
+Gornja Jelenska;45.596;16.689;6
+#HR;Split-Dalmatia
+Jesenice;43.462;16.602;20
+Jelsa;43.161;16.693;18
+#HR;Varaždin
+Jerovec;46.239;16.109;8
+#HR;Zadar
+Jesenice;44.230;15.578;2
+#HR;Zagreb
+Ježdovec;45.773;15.852;18
+#HR;Šibenik-Knin
+Jezera;43.788;15.641;8
+#HT;Nord-Ouest
+Jean-Rabel;19.854;-73.191;54
+#HT;Sud
+Saint-Jean du Sud;18.076;-73.813;5
+#ID;Bali
+Banjar Jehem Kaja;-8.438;115.376;0
+Jembrana Subdistrict;-8.315;114.576;0
+#ID;Bangka–Belitung Islands
+Jebus;-1.743;105.455;0
+#ID;Central Java
+Jeruklegi;-7.624;109.019;0
+Jepon;-6.973;111.480;0
+Jembul Kulon;-6.547;110.998;0
+Jetis;-7.214;111.518;0
+Jepang Satu;-7.014;111.421;0
+Jetak;-7.032;111.264;0
+Jepang;-7.024;111.257;0
+Jepat Kidul;-6.557;111.052;0
+Jetak Kulon;-6.674;111.091;0
+Jetak;-6.673;111.098;0
+Jembangan;-6.711;111.211;0
+Jepuro;-6.728;111.145;0
+Jemblem;-6.750;111.240;0
+Jeruk;-6.735;111.441;0
+Jembangan;-6.954;111.380;0
+Jejerukrajan;-6.975;111.449;0
+Jeponkrajan;-6.979;111.479;0
+Jetis;-6.976;111.410;0
+Jeruk;-6.939;111.507;0
+Jenang Selatan;-7.300;108.760;0
+Jetak;-6.814;111.130;0
+#ID;Central Kalimantan
+Jenamas;-2.446;114.908;0
+#ID;East Java
+Jenggawah;-8.266;113.648;0
+Jelbuk;-8.082;113.759;0
+Jeru;-8.162;112.675;0
+Jengglungharjo;-8.241;111.896;0
+Jeblog Satu;-8.119;112.263;0
+Jetis;-7.120;112.420;0
+Jegu;-8.151;112.235;0
+Krajan Jember Lor;-8.159;113.705;0
+Jelun Krajan;-8.215;114.279;0
+Jeding;-7.917;114.145;0
+Krajan Barat Jelbuk;-8.086;113.758;0
+Jepun;-8.075;111.911;0
+Jetis;-6.912;111.626;0
+Jetak;-6.956;111.907;0
+Jetis;-6.978;112.432;0
+Jetis;-8.201;113.565;0
+Jedung;-8.117;111.730;0
+Jeratmaling;-6.897;112.996;0
+Jeleuk;-6.893;112.964;0
+Jepon;-6.912;113.629;0
+Jerukporot;-6.940;114.001;0
+#ID;East Nusa Tenggara
+Jeong;-8.585;120.230;0
+Jembayan Hitam;-8.221;124.543;0
+#ID;Lampung
+Jepara;-5.169;105.704;0
+#ID;South Sulawesi
+Jeneponto;-5.676;119.748;0
+#ID;South Sumatra
+Suban Jeriji;-3.746;103.964;0
+#ID;West Java
+Jelat;-7.284;108.385;0
+Jembatandua;-7.136;107.988;0
+#ID;West Nusa Tenggara
+Jejelok;-8.612;116.166;0
+Jembe Timur;-8.715;116.411;0
+Jelateng Timur;-8.755;116.085;0
+#IL;Jerusalem
+West Jerusalem;31.782;35.220;4000
+#IN;Gujarat
+Jetalsar;21.709;70.577;148
+Jetpur;22.345;73.841;84
+#IN;Jharkhand
+Jena;23.676;86.018;81
+#IN;Maharashtra
+Jejūri;18.277;74.160;145
+#IN;Uttar Pradesh
+Jeti;26.344;80.874;21
+#IR;Ardabil Province
+Jenāqerd;38.297;48.124;23
+Jeyd;38.480;48.483;8
+#IR;Bushehr
+Jetūţ;29.357;51.147;11
+#IR;Fars
+Jezzeh;28.956;53.216;16
+Jereh;29.246;51.978;16
+#IR;Gilan Province
+Jefrūd-e Pā’īn;37.449;49.678;9
+#IR;Golestan
+Jelīn;36.854;54.538;74
+#IR;Hamadan Province
+Jerā;34.413;48.295;6
+#IR;Hormozgan
+Jenāḩ;27.020;54.284;69
+#IT;Aosta Valley
+Gressoney-Saint-Jean;45.773;7.828;4
+#IT;Lazio
+Campo Jemini;41.627;12.513;12
+Jenne;41.889;13.170;4
+#IT;Lombardy
+Jerago Con Orago;45.705;8.796;49
+#IT;Molise
+Jelsi;41.517;14.798;13
+#IT;Sardinia
+Jerzu;39.793;9.518;29
+#IT;The Marches
+San Paolo di Jesi;43.455;13.173;4
+#IT;Veneto
+Lido di Jesolo;45.507;12.647;105
+#KE;Nyamira county
+Jebilat;-0.694;35.071;54
+#KR;Gyeonggi-do
+Jeongok;38.026;127.070;0
+#KR;Gyeongsangnam-do
+Jeongnyang;35.083;127.777;0
+#LB;South Governorate
+Jezzine;33.542;35.584;0
+#MA;Casablanca-Settat
+Jem’at Oulad ’Abbou;33.115;-7.934;123
+#MA;Drâa-Tafilalet
+Jebel Tiskaouine;31.027;-5.116;12
+#MA;Fes-Meknes
+Aïn Jemaa;34.026;-5.794;27
+#MA;Tanger-Tetouan-Al Hoceima
+Jebha;35.205;-4.665;41
+#MK;Jegunovce
+Jegunovce;42.072;21.123;73
+#MX;Aguascalientes
+Jesús Gómez Portugal (Margaritas);21.999;-102.291;116
+Jesús Gómez Portugal;21.999;-102.291;86
+Villa Licenciado Jesús Terán (Calvillito);21.825;-102.188;45
+Licenciado Jesús Terán (El Muerto);21.978;-102.064;8
+#MX;Baja California
+Jesús Sansón Flores;32.442;-115.373;6
+#MX;Campeche
+Ingeniero Ricardo Payro Jene (Polo Norte);18.318;-89.446;6
+#MX;Chiapas
+Jesús María Garza;16.397;-93.294;67
+Jericó;16.288;-92.967;25
+San Jerónimo Tulijá;17.224;-91.790;19
+Jerusalén;17.368;-92.061;12
+Jech Chentic;16.730;-92.738;9
+Jesús Carranza;17.412;-92.655;8
+Jesús;14.640;-92.175;8
+Miguel Alemán Valdez (Jericó);15.542;-93.017;8
+Jerusalén;16.180;-91.380;8
+San Jerónimo;15.041;-92.137;7
+Embarcadero de Jericó (El Siglo);16.201;-92.936;7
+Arroyo Jerusalén;17.102;-91.263;6
+Jechtoch;16.725;-92.719;5
+Nuevo Jerusalén;16.896;-92.026;5
+Jerusalén;16.841;-92.468;5
+Nuevo Jericó;17.132;-91.543;5
+#MX;Chihuahua
+Jesús Carranza (La Colorada);31.492;-106.236;5
+#MX;Durango
+San Jerónimo;23.813;-105.547;9
+#MX;Guanajuato
+Jerécuaro;20.151;-100.511;77
+San Jerónimo de Araceo;20.326;-101.182;20
+Ejido Jesús María;21.142;-100.912;13
+Jesús del Monte;20.915;-101.741;12
+San Jerónimo;20.991;-101.875;6
+#MX;Guerrero
+San Jerónimo de Juárez;17.137;-100.469;72
+San Jeronimito;17.567;-101.345;68
+San Jerónimo el Grande;18.212;-100.502;15
+San Jerónimo;16.878;-98.361;8
+San Jerónimo Palantla;17.528;-99.088;6
+San Vicente de Jesús;17.278;-100.270;5
+#MX;Hidalgo
+San Jerónimo;20.235;-98.847;6
+#MX;Jalisco
+Jesús María;20.607;-102.220;82
+San Jerónimo;20.399;-102.339;6
+José de Jesús Aguirre;21.522;-102.471;5
+#MX;Michoacán
+Jesús del Monte;19.652;-101.152;42
+La Ermita (Nueva Jerusalén);19.074;-101.507;25
+San Jerónimo Purenchécuaro;19.679;-101.612;18
+San Jerónimo;18.533;-101.326;9
+Jeruco;19.970;-101.170;8
+San Jerónimo;18.381;-100.672;8
+Jesús de Nazareno (La Hacienda);19.624;-100.328;7
+#MX;México
+San Jerónimo Chicahualco;19.281;-99.594;263
+San Jerónimo Amanalco;19.518;-98.762;65
+San Jerónimo Acazulco;19.265;-99.415;48
+San Jerónimo Ixtapantongo;19.540;-99.769;34
+San Jerónimo Bonchete;19.631;-99.949;26
+San Jerónimo de los Jarros;19.879;-99.923;26
+San Jerónimo;19.243;-100.022;25
+Barrio de Jesús Fracción Primera;19.368;-99.687;22
+Jesús María;19.418;-99.997;18
+San Jerónimo Totoltepec;19.315;-100.203;14
+Jesús Carranza (Rancho de Jesús);18.945;-99.631;14
+Zacatones (San Felipe de Jesús);18.966;-99.785;9
+San Jerónimo Mavatí;19.604;-99.945;9
+San Felipe de Jesús;19.628;-100.199;7
+Mesas de San Jerónimo;19.327;-100.203;6
+Jesús Carranza;19.704;-100.100;5
+#MX;Nayarit
+Jesús María;22.251;-104.518;26
+Jesús María Corte;21.723;-104.883;6
+#MX;Oaxaca
+San Jerónimo Tlacochahuaya;17.008;-96.582;23
+San Jerónimo Yahuiche;17.109;-96.770;18
+San Jerónimo Taviche;16.714;-96.594;17
+Fraccionamiento Riberas de San Jerónimo;17.113;-96.777;12
+San Jerónimo Coatlán;16.232;-96.869;10
+San Jerónimo Silacayoapilla;17.811;-97.845;9
+San Jerónimo Tecóatl;18.167;-96.913;9
+San Jerónimo Zegache;16.851;-96.750;5
+Colonia de Jesús (La Cucaracha);16.642;-97.481;5
+San Jerónimo Nuchita;17.644;-98.094;5
+San Jerónimo Sosola;17.367;-97.033;1
+#MX;Puebla
+San Jerónimo Coyula;18.894;-98.517;66
+San Jerónimo Ocotitla;19.031;-97.964;48
+Jesús Nazareno;18.877;-97.623;28
+San Jerónimo Almoloya;18.941;-98.011;25
+San Jerónimo Coaltepec;20.004;-97.866;14
+San Jerónimo Xayacatlán;18.220;-97.913;12
+San Jerónimo Axochitlán;18.278;-97.263;11
+Jesús María Acatla;19.190;-97.133;7
+Jesús Nazareno (Rancho Nuevo);18.906;-97.458;7
+San Jerónimo Caleras;18.845;-98.342;6
+Jerusalén;18.901;-98.586;6
+El Jericó;20.353;-98.002;5
+#MX;Querétaro
+Jesús María;20.622;-100.256;30
+#MX;Quintana Roo
+Jesús González Ortega;18.487;-88.669;6
+#MX;San Luis Potosí
+Jesús María;23.155;-102.193;20
+#MX;Sinaloa
+Jesús María;25.089;-107.452;23
+Lo de Jesús (Campo Romero);24.680;-107.546;11
+#MX;Sonora
+Jecopaco;27.198;-109.770;12
+Altos de Jecopaco;27.170;-109.894;10
+Jécori;29.937;-109.736;6
+San Felipe de Jesús;29.863;-110.239;4
+#MX;Tabasco
+Jesús Carranza;18.240;-93.170;8
+Boca de San Jerónimo;17.904;-91.913;6
+#MX;Tlaxcala
+San Jerónimo Zacualpan;19.241;-98.261;35
+Jesús Huitznahuac;19.343;-98.128;12
+Jesús Tepactepec;19.229;-98.314;10
+#MX;Veracruz
+Jesús Carranza;17.435;-95.026;40
+Corazón de Jesús (Piña);19.066;-96.824;9
+San Jerónimo;17.985;-95.701;6
+#MX;Zacatecas
+San Jerónimo;22.654;-102.493;31
+J. Jesús González Ortega (San Mateo);22.887;-103.485;11
+Melchor Ocampo (San Jerónimo);23.145;-103.156;8
+#MY;Kedah
+Kampung Jerlun;6.214;100.266;111
+#MY;Kelantan
+Kampung Bukit Jering;5.477;101.908;24
+#MY;Perak
+Kampung Cangkat Jering;4.783;100.717;69
+#MY;Terengganu
+Jertih;5.734;102.490;135
+#NG;Delta
+Otu-Jeremi;5.438;5.878;0
+#NO;Akershus
+Jessheim;60.142;11.175;124
+Jevnaker;60.240;10.387;43
+#NZ;Manawatu-Wanganui
+Jerusalem;-39.550;175.067;12
+#PA;Veraguas Province
+Río de Jesús;7.984;-81.161;11
+Alto de Jesús;8.262;-81.484;4
+#PE;Apurímac Department
+San Jerónimo;-13.651;-73.364;56
+#PE;Cajamarca Department
+Jesús;-7.250;-78.380;0
+#PE;Junin
+San Jeronimo De Tunan;-11.956;-75.284;88
+#PE;Lima region
+Jecuán;-11.469;-77.271;7
+#PE;Loreto
+Jeberos;-5.283;-76.283;0
+#PE;San Martín Department
+Jepelacio;-6.117;-76.950;72
+Segunda Jerusalén - Azunguillo;-5.989;-77.277;64
+#PL;Kujawsko-Pomorskie
+Jeżewo;53.511;18.494;18
+Jeziora Wielkie;52.530;18.268;6
+#PL;Lesser Poland
+Jerzmanowice;50.213;19.747;22
+Jeziorzany;49.995;19.776;9
+#PL;Lower Silesia
+Jelcz;51.021;17.321;153
+Jedlina-Zdrój;50.720;16.346;51
+Jerzmanowo-Jarnołtów-Strachowice-Osiniec;51.123;16.863;22
+Jeżów Sudecki;50.935;15.743;18
+Jarnołtów-Jerzmanowo;51.122;16.866;14
+Jędrzychowice;51.185;15.016;6
+Jerzmanowa;51.596;16.045;6
+Jemielno;51.524;16.543;0
+#PL;Lublin
+Jeziorzany;51.602;22.277;8
+#PL;Lubusz
+Jenin;52.696;15.098;11
+#PL;Mazovia
+Jedlnia-Letnisko;51.431;21.335;37
+Jednorożec;53.141;21.052;18
+Jedlińsk;51.514;21.116;17
+Sobienie Jeziory;51.933;21.303;7
+Jesionka;52.024;20.354;7
+#PL;Opole Voivodeship
+Jemielnica;50.546;18.378;35
+#PL;Podlasie
+Jedwabne;53.286;22.304;22
+Jeleniewo;54.206;22.912;6
+#PL;Pomerania
+Żabianka-Wejhera-Jelitkowo-Tysiąclecia;54.423;18.574;145
+#PL;Silesia
+Jeleśnia;49.642;19.327;41
+Jejkowice;50.108;18.468;38
+#PL;Subcarpathia
+Jedlicze;49.717;21.649;56
+Jeżowe;50.375;22.127;54
+#PL;Warmia-Masuria
+Jeziorany;53.976;20.746;34
+Jedwabno;53.530;20.727;11
+#PL;Łódź Voivodeship
+Jeżów;51.814;19.969;14
+#PS;West Bank
+East Jerusalem;31.783;35.234;4283
+#PY;Itapúa
+Jesús;-27.056;-55.741;25
+#RO;Bistrița-Năsăud County
+Jelna;47.110;24.556;7
+#RO;Călărași County
+Jegălia;44.300;27.633;48
+#RO;Timiș County
+Jebel;45.556;21.214;53
+Jena;45.603;22.075;5
+#RS;Central Serbia
+Jelenča;44.727;19.735;20
+Jevremovac;44.722;19.664;19
+#RS;Vojvodina
+Jermenovci;45.186;21.046;15
+#SG;
+Jelebu;1.380;103.763;300
+#SI;Municipality of Brezovica
+Jezero;45.970;14.433;8
+#SI;Municipality of Jesenice
+Jesenice;46.432;14.062;133
+#SI;Municipality of Jezersko
+Zgornje Jezersko;46.394;14.507;6
+#SI;Municipality of Šmarje pri Jelšah
+Šmarje pri Jelšah;46.227;15.519;18
+#SK;Banská Bystrica Region
+Jelšava;48.629;20.241;32
+#SK;Nitra Region
+Jelenec;48.378;18.224;21
+Jelšovce;48.382;18.058;10
+Jedľové Kostoľany;48.469;18.498;9
+#SK;Trnava Region
+Jelka;48.145;17.511;40
+#TN;Kasserine Governorate
+Jedelienne;35.593;9.060;44
+#TN;Kebili Governorate
+Jemna;33.578;9.015;72
+#TN;Kef Governorate
+Jerissa;35.845;8.630;98
+#US;Alabama
+Jemison;32.960;-86.747;26
+#US;Colorado
+El Jebel;39.395;-107.090;38
+#US;Connecticut
+Jewett City;41.607;-71.981;34
+#US;Florida
+Jensen Beach;27.254;-80.230;117
+Jennings;30.604;-83.098;9
+#US;Georgia
+Jefferson;34.117;-83.572;102
+Jesup;31.608;-81.886;96
+Jefferson;33.449;-83.312;44
+Jeffersonville;32.688;-83.347;10
+Jekyll Island;31.070;-81.423;9
+#US;Idaho
+Jerome;42.724;-114.519;112
+#US;Illinois
+Jerseyville;39.120;-90.328;85
+Jerome;39.768;-89.681;17
+#US;Iowa
+Jefferson;42.015;-94.377;42
+Jesup;42.476;-92.064;27
+Jewell;42.307;-93.640;12
+#US;Kansas
+Jetmore;38.084;-99.893;9
+#US;Kentucky
+Jenkins;37.173;-82.631;21
+Jeffersonville;37.974;-83.842;17
+#US;Louisiana
+Jefferson;29.966;-90.153;112
+Jennings;30.222;-92.657;102
+Old Jefferson;30.383;-91.017;70
+Jeanerette;29.911;-91.663;55
+Jena;31.683;-92.134;34
+Jean Lafitte;29.736;-90.127;20
+Fort Jesup;31.613;-93.403;5
+#US;Maine
+Jefferson;44.207;-69.453;25
+#US;Maryland
+Jessup;39.149;-76.775;71
+Jefferson;39.362;-77.532;21
+#US;Massachusetts
+Jeffries Point;42.365;-71.033;88
+#US;Missouri
+Jennings;38.719;-90.260;148
+#US;New Hampshire
+Jefferson;44.419;-71.475;11
+#US;New Mexico
+Jemez Pueblo;35.614;-106.728;18
+#US;New York
+Jefferson Valley-Yorktown;41.318;-73.801;141
+Jericho;40.792;-73.540;136
+Port Jervis;41.375;-74.693;86
+Port Jefferson;40.946;-73.069;78
+Port Jefferson Station;40.925;-73.047;78
+Jefferson Heights;42.234;-73.882;11
+#US;North Carolina
+Jefferson;36.420;-81.473;16
+West Jefferson;36.404;-81.493;13
+#US;Ohio
+West Jefferson;39.945;-83.269;43
+Jefferson;41.739;-80.770;30
+Jeffersonville;39.654;-83.564;12
+Jewett;40.368;-81.005;7
+Jeromesville;40.804;-82.196;6
+#US;Oregon
+Jennings Lodge;45.391;-122.613;73
+Jefferson;44.720;-123.010;32
+#US;Pennsylvania
+Jefferson Hills;40.291;-79.932;114
+Jeannette;40.328;-79.615;93
+Jessup;41.469;-75.562;45
+Jenkintown;40.096;-75.125;44
+Jersey Shore;41.202;-77.264;43
+Jermyn;41.531;-75.545;21
+Jerome;40.209;-78.984;10
+Mount Jewett;41.726;-78.638;9
+Jefferson;39.817;-76.842;7
+Jennerstown;40.160;-79.066;7
+New Jerusalem;40.448;-75.747;6
+#US;South Carolina
+Jefferson;34.650;-80.389;7
+#US;South Dakota
+Jefferson;42.602;-96.559;5
+#US;Tennessee
+Jefferson City;36.122;-83.492;85
+Jellico;36.588;-84.127;23
+#US;Texas
+Jersey Village;29.888;-95.563;79
+Jefferson;32.757;-94.345;20
+Jewett;31.362;-96.144;12
+#US;Vermont
+Jericho;44.504;-72.998;13
+Jeffersonville;44.644;-72.829;8
+#US;West Virginia
+Jefferson;38.375;-81.780;7
+#US;Wisconsin
+Jefferson;43.006;-88.807;79
+
+jelalabad;Jalālābād;AF
+jerevan;Yerevan;AM
+jerewan;Yerevan;AM
+jerjewan;Yerevan;AM
+jelongo;Geelong;AU
+jeollong;Geelong;AU
+jenta;Gent;BE
+jenewa;Geneva;CH
+jenwe;Geneva;CH
+jeneba;Geneva;CH
+jenebha;Geneva;CH
+jeneva;Geneva;CH
+jeoukeou si;Zhoukou;CN
+jenjya o;Zhengzhou;CN
+jeongjeou si;Zhengzhou;CN
+jen tchaj;Yantai;CN
+jen ccheng;Yancheng;CN
+jenchun;Yancheng;CN
+jesyu si;Jiexiu;CN
+je ho;Chengde;CN
+jehoi;Chengde;CN
+jehol;Chengde;CN
+jelfa;Djelfa;DZ
+jelapha;Djelfa;DZ
+jerufa;Djelfa;DZ
+jerez;Jerez de la Frontera;ES
+jeswang;Serekunda;GM
+jeriwsalem;Jerusalem;IL
+jerozale;Jerusalem;IL
+jerozolema;Jerusalem;IL
+jerozolima;Jerusalem;IL
+jerusalen;Jerusalem;IL
+jerusalim;Jerusalem;IL
+jeruusalemm;Jerusalem;IL
+jeruzale;Jerusalem;IL
+jeruzalim;Jerusalem;IL
+jeruzsalem;Jerusalem;IL
+jerusalama;Jerusalem;IL
+jeruselama;Jerusalem;IL
+jerusalem west;West Jerusalem;IL
+jeypore;Jaipur;IN
+jezd;Yazd;IR
+jenova;Genoa;IT
+jeno a;Genoa;IT
+jenoba;Genoa;IT
+jenovua;Genoa;IT
+jenchu;Jeonju;KR
+jeon ju;Jeonju;KR
+je onaju;Jeonju;KR
+jeju;Jeju City;KR
+jeulliten;Zliten;LY
+jesselton;Kota Kinabalu;MY
+jenagoa;Yenagoa;NG
+jeneoleolsantoseu;General Santos;PH
+jerusalem east;East Jerusalem;PS
+jerusalem est;East Jerusalem;PS
+jerusalem oriental;East Jerusalem;PS
+jerusalen este;East Jerusalem;PS
+jeleujinseukeu;Dzerzhinsk;RU
+jerujinsuku;Dzerzhinsk;RU
+jekaterinburg;Yekaterinburg;RU
+jekaterinenburg;Yekaterinburg;RU
+jekaterynburg;Yekaterinburg;RU
+jekatyerinburg;Yekaterinburg;RU
+jedda;Jeddah;SA
+jeda;Jeddah;SA
+jejus;Yei;SS
+jelisawetgrad;Kropyvnytskyi;UA
+jelizawietgrad;Kropyvnytskyi;UA
+jeksanavhila;Jacksonville;US
+jeksonvili;Jacksonville;US
+jersey ceety;Jersey City;US
+jeojisiti;Jersey City;US
+jemaica;Jamaica;US
+jemaico;Jamaica;US
+jemecah;Jamaica;US
+jericho heights;Henderson;US

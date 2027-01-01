@@ -1,0 +1,77 @@
+#DE;Baden-Wurttemberg
+Owingen;47.810;9.172;42
+Owen;48.587;9.450;36
+#DE;Schleswig-Holstein
+Owschlag;54.393;9.592;36
+#GB;England
+Owston Ferry;53.494;-0.780;12
+Owslebury;51.009;-1.267;8
+#IR;Ardabil Province
+Owltān;39.607;47.770;36
+#IR;East Azerbaijan
+Owghān;37.905;47.495;16
+#IR;Gilan Province
+Owlom;37.456;49.089;7
+#IR;Māzandarān
+Owmāl;36.619;53.281;12
+Owsa;36.544;53.257;7
+#IR;Tehran
+Owchūnak;35.566;52.235;6
+#IR;West Azerbaijan
+Owlaq;38.152;44.746;7
+#JP;Aomori
+Ōwani;40.520;140.569;93
+#JP;Niigata
+Ōwarino;37.012;138.655;90
+#MN;East Aimak
+Tsagaan-Owoo;48.400;113.433;0
+#NG;Delta
+Owa-Oyibu;6.183;6.199;0
+#NG;Kwara State
+Owu-Isin;8.281;5.019;0
+#NG;Ogun State
+Owode;6.949;3.506;85
+#NZ;Auckland
+Owairaka;-36.888;174.710;60
+#NZ;Wellington Region
+Owhiro Bay;-41.338;174.750;20
+#PH;Central Visayas
+Owak;10.550;123.700;32
+#PL;Mazovia
+Owczarnia;52.111;20.705;17
+#US;Alabama
+Owens Cross Roads;34.588;-86.459;18
+#US;Indiana
+Owensville;38.272;-87.688;13
+#US;Kentucky
+Owingsville;38.145;-83.764;16
+Owenton;38.537;-84.843;16
+#US;Maine
+Owls Head;44.082;-69.057;17
+#US;Maryland
+Owings;38.718;-76.601;21
+#US;Michigan
+Owosso;42.998;-84.177;147
+#US;Missouri
+Owensville;38.346;-91.502;26
+#US;Nevada
+Owyhee;41.948;-116.099;10
+#US;New Mexico
+Ohkay Owingeh;36.051;-106.069;11
+#US;New York
+Owego;42.103;-76.262;37
+#US;Ohio
+Owensville;39.123;-84.136;8
+#US;Wisconsin
+Owen;44.949;-90.564;9
+
+owagadugu;Ouagadougou;BF
+owhan;Wuhan;CN
+owari ichinomiya;Ichinomiya;JP
+owerre;Owerri;NG
+oweli;Owerri;NG
+owtrext;Utrecht;NL
+owlyanovsk;Ulyanovsk;RU
+owfa;Ufa;RU
+owrfa;Şanlıurfa;TR
+owrha;Şanlıurfa;TR

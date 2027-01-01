@@ -1,0 +1,8 @@
+
+
+rsystnsyh;Resistencia;AR
+rsyph;Recife;BR
+rshyd;Rosetta;EG
+rsyd;Rosetta;EG
+rsht;Rasht;IR
+rstnbwrg;Rustenburg;ZA

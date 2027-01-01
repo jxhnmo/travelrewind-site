@@ -1,0 +1,2746 @@
+#AF;Herat
+Guz̄arah;34.212;62.212;0
+#AL;Berat County
+Guri i Bardhë;40.765;19.849;5
+#AL;Dibër County
+Gurra e Vogël;41.536;19.991;0
+#AL;Shkodër County
+Guri i Zi;42.045;19.575;0
+#AM;Lori
+Gugark;40.805;44.540;58
+#AM;Shirak
+Gusanagyugh;40.664;43.793;7
+#AO;Huíla
+Gungue;-13.734;15.409;0
+#AO;Kwanza Sul
+Gungo;-11.813;14.149;0
+#AR;Buenos Aires
+Guaminí;-37.014;-62.419;30
+General Guido;-36.642;-57.792;16
+Guernica;-34.916;-58.381;0
+#AR;Cordoba
+Guatimozín;-33.464;-62.438;25
+#AR;Corrientes
+Guaviraví;-29.368;-56.829;6
+#AR;Entre Rios
+San Gustavo;-30.690;-59.399;13
+#AR;Formosa
+Ingeniero Guillermo N. Juárez;-23.899;-61.855;104
+Villa General Guemes;-24.755;-59.489;40
+#AR;La Pampa
+Guatraché;-37.671;-63.536;53
+#AR;Misiones
+Guaraní;-27.523;-55.161;45
+#AR;Rio Negro
+Guardia Mitre;-40.428;-63.674;7
+#AR;Salta
+Guachipas;-25.522;-65.509;26
+#AR;Santa Fe
+San Guillermo;-30.359;-61.917;87
+#AR;Santiago del Estero
+Pampa de los Guanacos;-26.230;-61.838;44
+San Pedro de Guasayán;-27.954;-65.167;17
+#AT;Burgenland
+Güssing;47.059;16.324;26
+Güttenbach;47.157;16.292;8
+Neustift bei Güssing;47.025;16.260;4
+#AT;Carinthia
+Guttaring;46.885;14.511;9
+Gurk;46.874;14.292;8
+#AT;Lower Austria
+Guntramsdorf;48.047;16.314;94
+Neu-Guntramsdorf;48.064;16.316;91
+Gumpoldskirchen;48.045;16.277;41
+Günselsdorf;47.944;16.261;17
+Gugging;48.314;16.249;12
+Guntersdorf;48.650;16.050;8
+Gutenbrunn;48.365;15.119;4
+Gutenstein;47.876;15.889;3
+#AT;Salzburg
+Guggenthal;47.817;13.100;5
+#AT;Styria
+Gusswerk;47.742;15.305;8
+Gundersdorf;46.950;15.233;3
+#AT;Upper Austria
+Gunskirchen;48.133;13.950;42
+Sankt Georgen an der Gusen;48.272;14.450;41
+Gutau;48.417;14.613;12
+Gusen;48.258;14.462;9
+Gurten;48.241;13.344;7
+Guggenberg;47.883;13.333;7
+#AU;Australian Capital Territory
+Gungahlin;-35.187;149.136;61
+#AU;New South Wales
+Gunnedah;-30.981;150.258;98
+Guildford West;-33.849;150.965;49
+Old Guildford;-33.864;150.984;27
+Gulgong;-32.363;149.532;25
+Guyra;-30.217;151.668;20
+Gundagai;-35.064;148.104;17
+Gulmarrad;-29.487;153.233;17
+Gundaroo;-35.033;149.250;11
+South Gundagai;-35.082;148.099;8
+Gunning;-34.783;149.266;7
+Gulargambone;-31.335;148.473;6
+#AU;Northern Territory
+Gunn;-12.488;130.993;26
+Gunbalanya;-12.325;133.051;11
+#AU;Queensland
+Gulliver;-19.288;146.777;28
+Gumdale;-27.492;153.153;21
+Guanaba;-27.938;153.239;8
+#AU;South Australia
+Gulfview Heights;-34.795;138.669;36
+Tea Tree Gully;-34.817;138.733;32
+Gumeracha;-34.824;138.885;8
+#AU;Victoria
+Ferntree Gully;-37.885;145.295;274
+Maiden Gully;-36.754;144.208;49
+California Gully;-36.729;144.261;43
+Long Gully;-36.743;144.258;34
+Sailors Gully;-36.710;144.237;7
+Gunbower;-35.956;144.369;5
+#AU;Western Australia
+South Guildford;-31.912;115.968;32
+Guildford;-31.900;115.967;20
+#AZ;Abşeron
+Ashaghi Guzdak;40.481;49.666;79
+Guzdak;40.374;49.682;34
+#AZ;Ağdam
+Guzanli;40.159;47.165;32
+Birinci Guzanli;40.163;47.224;10
+#BE;Flanders
+Gullegem;50.843;3.205;89
+Guigoven;50.839;5.400;10
+Orsmaal-Gussenhoven;50.805;5.062;9
+#BE;Wallonia
+Mont-Saint-Guibert;50.634;4.611;66
+Guignies;50.548;3.370;8
+#BG;Pleven
+Gulyantsi;43.641;24.694;36
+#BG;Stara Zagora
+Gŭlŭbovo;42.133;25.850;84
+Gurkovo;42.667;25.800;29
+#BJ;Atakora
+Guilmaro;10.566;1.724;65
+#BO;La Paz Department
+Guanay;-15.498;-67.883;0
+#BR;Acre
+Senador Guiomard;-10.150;-67.737;232
+#BR;Amazonas
+Guajará;-2.967;-57.667;98
+#BR;Bahia
+Guajeru;-14.547;-41.940;80
+#BR;Ceará
+Guaramiranga;-4.263;-38.933;57
+#BR;Goiás
+Guapó;-16.831;-49.532;142
+Guarani de Goiás;-13.936;-46.480;41
+Guaraíta;-15.614;-50.024;22
+Guarinos;-14.732;-49.702;22
+#BR;Maranhão
+Centro do Guilherme;-2.451;-46.039;123
+Guimarães;-2.133;-44.601;120
+Boa Vista do Gurupi;-1.788;-46.303;76
+#BR;Mato Grosso
+Chapada dos Guimarães;-15.461;-55.750;194
+Guiratinga;-16.345;-53.762;105
+Nova Guarita;-10.313;-55.408;46
+#BR;Mato Grosso do Sul
+Guia Lopes da Laguna;-21.458;-56.114;99
+#BR;Minas Gerais
+Guapé;-20.762;-45.917;138
+Guaraciaba;-20.571;-43.008;98
+Guimarânia;-18.844;-46.793;85
+Guiricema;-21.008;-42.718;78
+Guarani;-21.352;-43.047;77
+Guidoval;-21.152;-42.797;71
+Guarda-Mor;-17.771;-47.098;65
+Gurinhatã;-19.213;-49.786;52
+Guaraciama;-17.014;-43.673;51
+Dores de Guanhães;-19.058;-42.929;50
+Guarará;-21.732;-43.038;31
+#BR;Paraná
+Guaraniaçu;-25.101;-52.878;122
+Guamiranga;-25.191;-50.805;79
+Guaraqueçaba;-25.307;-48.329;74
+Guairaçá;-22.934;-52.686;66
+Guaraci;-22.973;-51.650;47
+Guapirama;-23.516;-50.040;46
+Guaporema;-23.343;-52.779;22
+#BR;Paraíba
+Gurinhém;-7.124;-35.424;141
+Gurjão;-7.249;-36.494;32
+#BR;Pernambuco
+Barra de Guabiraba;-8.416;-35.663;126
+#BR;Piauí
+Redenção do Gurguéia;-9.489;-44.582;84
+Colônia do Gurguéia;-8.182;-43.792;62
+Alvorada do Gurguéia;-8.448;-43.867;53
+Guaribas;-9.395;-43.693;43
+São Gonçalo do Gurguéia;-10.030;-45.303;29
+Guadalupe;-6.791;-43.571;0
+#BR;Rio Grande do Norte
+Felipe Guerra;-5.597;-37.698;59
+#BR;Rio Grande do Sul
+Guarani das Missões;-28.141;-54.558;74
+Barra do Guarita;-27.192;-53.710;32
+Guabiju;-28.541;-51.690;14
+#BR;Rondônia
+São Domingos do Guaporé;-12.075;-64.027;0
+#BR;Santa Catarina
+Faxinal dos Guedes;-26.853;-52.260;112
+Guaraciaba;-26.599;-53.518;108
+Guatambú;-27.132;-52.787;84
+Guarujá do Sul;-26.385;-53.526;0
+#BR;São Paulo
+Guaianases;-23.543;-46.411;1093
+Vila Guilherme;-23.509;-46.606;526
+Guaiçara;-21.622;-49.799;112
+Guaraci;-20.499;-48.945;104
+Guaraçaí;-21.028;-51.207;74
+Guatapará;-21.496;-48.035;73
+Guarantã;-21.895;-49.590;64
+Guaimbê;-21.910;-49.897;55
+Guzolândia;-20.650;-50.662;42
+Nova Guataporanga;-21.334;-51.644;22
+Guarani d'Oeste;-20.075;-50.339;20
+#BW;North-West
+Gumare;-19.369;22.162;116
+#BZ;Orange Walk District
+Guinea Grass;17.967;-88.598;38
+#CA;British Columbia
+Guildford;49.192;-122.800;650
+#CA;New Brunswick
+Gunningsville;46.074;-64.773;95
+#CA;Newfoundland and Labrador
+Upper Gullies;47.484;-53.045;35
+#CA;Ontario
+Guildwood;43.753;-79.195;99
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde;45.200;-78.417;72
+#CA;Quebec
+Saint-Bruno-de-Guigues;47.467;-79.433;11
+La Guadeloupe;45.961;-70.940;0
+#CA;Saskatchewan
+Gull Lake;50.100;-108.485;9
+#CH;Bern
+Guggisberg;46.768;7.329;16
+#CH;Lucerne
+Gunzwil;47.211;8.179;19
+#CH;Solothurn
+Gunzgen;47.314;7.831;16
+#CH;Thurgau
+Güttingen;47.603;9.287;13
+#CH;Uri
+Gurtnellen;46.738;8.628;7
+#CH;Zurich
+Oberwinterthur (Kreis 2) / Guggenbühl;47.513;8.760;54
+Mattenbach (Kreis 7) / Gutschick;47.491;8.753;29
+Dietikon / Guggenbühl;47.400;8.408;13
+Gutenswil;47.384;8.718;12
+Hettlingen / Gübel;47.548;8.716;7
+#CI;Bas-Sassandra District
+Guiméyo;5.831;-6.309;43
+Guiré;5.516;-6.590;16
+#CI;Denguélé District
+Guenzou;10.107;-7.838;12
+#CI;Goh-Djiboua
+Guitry;5.520;-5.240;148
+Guessihio;6.107;-6.007;47
+Guéménédou;6.214;-6.022;38
+Guiguidou;5.771;-5.054;30
+Guéhou;5.970;-5.322;24
+Guézem;6.265;-6.191;24
+Guiguia;5.977;-5.927;23
+#CI;Lacs District
+Guimbo;6.893;-4.347;24
+Guimbo Ndolikro;7.224;-4.559;17
+#CI;Lagunes District
+Guéssiguié Un;5.739;-4.236;62
+#CI;Montagnes
+Toulépleu Gueré;6.574;-8.426;141
+Guézon-Tahouaké;7.076;-7.187;114
+Guitrozon;6.750;-7.371;93
+Guinkin;6.567;-7.723;77
+Guéhiébli;6.895;-7.431;65
+Gunglo Zia;6.821;-7.244;63
+Guéoulé;7.599;-7.901;55
+Guéya;6.554;-7.957;46
+Guinglo;6.891;-7.488;33
+Guin Houyé;7.246;-8.240;32
+Guiamapleu;6.654;-8.327;31
+Guizreu;7.659;-8.141;29
+Séhoun-Guiglo;6.896;-7.537;25
+Petit-Guiglo;6.352;-8.218;23
+Guéidepleu;6.726;-8.236;23
+Guézon-Gbéan;7.293;-7.306;20
+Guinglo-Gbéan;7.271;-7.323;19
+Guianlé;7.338;-7.598;18
+Zagoué-Guiané;7.868;-7.431;15
+Guibobli;6.611;-8.212;15
+Guékpé;7.202;-7.394;15
+Guingleu;7.037;-8.264;14
+Guéyédé;6.554;-8.543;13
+Guéhouyé;6.805;-8.277;13
+Guinglo-Ville;7.188;-7.409;12
+Guiapleu;7.294;-7.675;12
+Yabli-Guinglo;7.029;-7.452;11
+Guiaguien;7.167;-8.045;10
+Guiellé;6.590;-8.375;10
+Guétouo;6.952;-8.031;10
+Guinglo-Zagna;6.988;-7.485;9
+Guian Houyé;7.438;-8.371;9
+Gueukpopleu;7.423;-8.294;8
+Gueupleu;7.498;-7.615;8
+Guéiyaopleu;6.848;-8.268;8
+Guédoloupleu;7.141;-8.288;7
+Gueutiagbeupleu;7.309;-8.254;7
+Guétta;7.288;-8.263;7
+Gueidépleu;6.675;-8.416;7
+Guézon-Kirou;7.193;-7.431;7
+#CI;Sassandra-Marahoue
+Guétuzon II;6.751;-6.923;44
+Guériafla;7.423;-5.829;36
+Guibouo;6.513;-6.691;18
+Guédiboua;6.735;-6.528;17
+Guedjigbeu I;6.788;-6.773;17
+Guéyéguhé;6.605;-6.852;14
+Guézanénoufla;6.821;-5.777;14
+Guédékipréa;6.728;-6.541;9
+Guédéguhé;6.756;-6.428;8
+Guéfra;6.649;-6.547;7
+#CI;Savanes District
+Guiembé;9.233;-5.713;68
+Guinguerini;9.533;-6.600;17
+Guémou;9.429;-6.560;15
+#CI;Vallée du Bandama District
+Guienzoukro;7.922;-5.498;13
+#CI;Woroba
+Guintéguéla;8.290;-7.309;55
+#CI;Zanzan District
+Guenndé;7.855;-3.092;20
+#CN;
+Guanglu;39.175;122.378;124
+#CN;Anhui
+Gufeng;30.762;118.365;0
+Guquan;31.032;118.647;0
+Guandou;31.378;118.398;0
+Guxi;29.948;117.576;0
+Guoziyuan;31.342;115.610;0
+Guxi;30.678;118.708;0
+Guzhen Chengguanzhen;33.311;117.311;0
+Guoyang Chengguanzhen;33.505;116.231;0
+Guilin;29.922;118.468;0
+Gudian;32.883;116.533;0
+Guangang;29.912;116.929;0
+#CN;Beijing
+Gubeikou;40.690;117.158;0
+Guangning;39.927;116.137;0
+Gulou;40.370;116.834;0
+#CN;Chongqing
+Guanyang;31.342;109.905;148
+Guansheng;29.578;105.438;131
+Guoliang;29.766;105.922;114
+Guangxing;29.056;106.555;112
+Guanqing;28.619;108.687;84
+Guhua;28.890;107.336;72
+Guanmian;31.552;108.670;71
+Guanzhou;28.416;109.018;70
+Gulong;29.705;106.004;64
+Guling;30.941;109.080;0
+Guanba;30.489;107.882;0
+Guangyang;29.584;106.752;0
+#CN;Fujian
+Gufeng;26.908;118.982;94
+Guantou;26.136;119.562;58
+Gutian;26.587;118.736;0
+Guangze;27.543;117.332;0
+Gutian;25.696;116.966;0
+Gutian;25.228;116.818;0
+Guhuai;25.884;119.538;0
+Gucheng;25.864;116.168;0
+Guanzhuang;25.309;116.345;0
+Guantian;25.052;117.483;0
+Guanqiao;25.023;118.087;0
+Guanqian;26.180;117.961;0
+Guanqian;25.937;116.543;0
+Guankou;24.612;117.991;0
+Guangping;26.091;117.819;0
+Guangming;26.795;117.390;0
+Guanban;26.312;119.670;0
+Guling;26.092;119.391;0
+Guzhu;24.702;116.986;0
+Guiyang;25.772;118.228;0
+Guobao;25.610;118.178;0
+Guohuan;25.477;119.111;0
+Guxi;26.090;119.284;0
+Gudong;26.093;119.296;0
+Gushan;26.074;119.344;0
+#CN;Gansu
+Guohe;33.351;105.149;126
+Gucheng;34.481;105.165;111
+Guanting;33.817;104.532;101
+Guoye;33.647;104.436;91
+Gupo;34.625;105.279;87
+Guzhan;34.695;103.297;47
+Guazhou;40.464;95.671;0
+Guanghe Chengguanzhen;35.482;103.576;0
+Gulang;37.467;102.894;0
+Guan’e;34.011;104.395;0
+Guangjin;33.657;106.491;0
+Guogan;35.652;102.992;0
+Guanjiachuan;35.765;102.933;0
+Gucheng;40.138;98.861;0
+Guojiabao;40.196;94.765;0
+Guangzhoulu;38.499;102.168;0
+#CN;Guangdong
+Gushu;22.594;113.839;125
+Guangming;22.562;113.905;96
+Guzhu;23.516;114.706;0
+Guzhen;22.615;113.175;0
+Guxiang;23.654;116.572;0
+Gushui;23.687;112.301;0
+Gulao;22.835;112.934;0
+Gujing;22.355;113.109;0
+Guizi;22.636;111.113;0
+Guiyu;23.322;116.343;0
+Guitou;24.933;113.417;0
+Guigang;22.357;111.731;0
+Guanzhu;21.691;111.173;0
+Guanyinge;23.398;114.578;0
+Guanxu;23.256;111.794;0
+Guanqiao;21.735;110.495;0
+Guanlan;22.721;114.052;0
+Guangli;23.188;112.611;0
+Guanghai;21.962;112.793;0
+Guang’ao;23.231;116.776;0
+Guandu;24.283;113.883;0
+Guanbu;23.434;116.464;0
+Guding;22.152;111.196;0
+Guandu;21.384;110.438;0
+Guangming;22.772;113.930;0
+Gushi;25.056;114.248;0
+Guangfu;24.830;116.180;0
+Guye;24.194;116.623;0
+Guqian;24.182;115.425;0
+Guangde;24.144;116.732;0
+Guotian;23.833;115.929;0
+Guihu;23.768;116.584;0
+Guantang;23.622;116.727;0
+Guiling;23.588;116.237;0
+Gurao;23.347;116.411;0
+Guangyi;23.474;116.767;0
+Guangtai;23.473;116.281;0
+Guandu;21.680;110.919;0
+Guicheng;23.036;113.186;0
+Guixu;23.152;111.460;0
+Guicheng;23.192;112.570;0
+Guzhai;24.391;115.148;0
+#CN;Guangxi
+Guanyang;25.492;111.155;0
+#CN;Guizhou
+Guandu;28.568;106.103;21
+Guandian;28.294;106.611;5
+Guanzhou;28.555;108.342;0
+Guancang;28.036;106.714;0
+#CN;Hainan
+Guangcun;19.818;109.477;0
+Guangpo;18.551;110.052;0
+#CN;Hebei
+Guantao;36.541;115.281;0
+Guozhuang;38.211;114.865;0
+Guangzong;37.074;115.139;0
+Guangping;36.479;114.943;0
+Gu’an;39.437;116.303;0
+Guangyang;39.521;116.702;0
+#CN;Heilongjiang
+Gulian;52.952;122.341;15
+Gucheng;45.353;130.285;0
+Gucheng;47.962;125.669;0
+Guang’en;45.648;127.816;0
+Guanghou;47.081;123.388;0
+Guangrong;47.317;126.319;0
+Guofu;47.649;126.395;0
+Guangdongdi;44.350;86.243;0
+#CN;Henan
+Gushi Chengguanzhen;32.162;115.670;0
+Guoji;32.978;113.122;0
+Guanzhuang;32.887;113.295;0
+Guangshan;32.011;114.900;0
+Guangyang;33.284;112.701;0
+Guanyinsi;33.867;112.728;0
+Gunziying;33.670;113.103;0
+Guxiang;33.873;113.920;0
+Guangkuotiandi;33.967;113.166;0
+Guancheng;34.741;113.676;0
+Gulou;34.793;114.341;0
+#CN;Hubei
+Guanshang;30.657;114.553;0
+Guojiaba;30.922;110.729;0
+Gulaobei;30.519;111.427;0
+Guishan;31.076;115.182;0
+Guanyin;32.901;110.368;0
+Guantangyi;29.776;114.086;0
+Guankou;30.550;115.333;0
+Guandukou;31.039;110.309;0
+Guandu;31.998;110.079;0
+Guanbuqiao;29.901;114.319;0
+Guyi;32.262;112.230;0
+Gujiadian;30.331;111.577;0
+Guanmiao;31.705;113.705;0
+Gufu;31.362;110.729;0
+Guanghua;30.444;112.684;0
+Guihua;29.718;114.345;0
+Guanyao;30.150;115.278;0
+Guanshan;30.507;114.403;0
+Guanshan;32.373;110.862;0
+Guoduwan;31.994;111.258;0
+Guandao;29.217;113.900;0
+Guihuaquan;29.559;113.873;0
+Guanqiao;29.922;113.942;0
+Guohe;30.246;113.290;0
+Guangchang;30.925;113.913;0
+Guandian;30.240;110.044;0
+Guizhou;30.997;110.690;0
+Guanfang;33.108;109.762;0
+Gulou;31.178;115.035;0
+#CN;Hunan
+Guanxia Miaozuxiang;26.572;110.276;10
+Guangping;26.787;109.623;9
+Guyang;28.614;109.933;0
+Gulou;28.167;111.100;0
+Guiyang Chengguanzhen;25.733;112.746;0
+Guidong Chengguanzhen;26.079;113.941;0
+Guanzhuang;28.533;110.900;0
+Guanyuan;29.559;112.010;0
+Guanyinge;27.999;110.617;0
+Guangfuqiao;29.477;111.298;0
+Guandiping;29.592;110.436;0
+Guantouzui;29.053;112.002;0
+Guitangba;29.109;109.259;0
+Guancangping;29.182;109.919;0
+Guanxi;29.112;111.616;0
+Guanyinsi;28.916;111.085;0
+Guniushan;28.546;111.261;0
+Guanba;29.295;109.966;0
+Guluoshan;29.588;110.192;0
+Guanting;29.711;111.545;0
+Guitang;28.140;113.042;0
+#CN;Inner Mongolia
+Guyuan;50.937;124.312;0
+Guji;46.067;121.483;0
+Guangyilong;41.566;112.282;0
+Gushan;48.331;123.768;0
+Guli;50.067;124.912;0
+Amu Gulang Baolige;48.359;118.141;0
+Guanmenshan;47.390;122.331;0
+Gurinai;40.654;101.400;0
+Guangchanglong;41.433;112.350;0
+#CN;Jiangsu
+Guanyinsi;33.088;120.180;0
+Guoji;32.698;119.327;0
+Guiwu;32.869;118.509;0
+Gusang;32.958;118.505;0
+Guxi;32.346;120.335;0
+Gushan;32.067;120.300;0
+Guoyuan;32.167;120.595;0
+Guocun;32.537;119.786;0
+Guochuan;32.149;119.927;0
+Guli;31.883;118.683;0
+Guli;31.632;120.835;0
+Gugao;32.365;120.163;0
+Gucheng;31.305;118.967;0
+Guazhou;32.253;119.383;0
+Guanlin;31.504;119.712;0
+Guangling;32.104;120.236;0
+Guangfu;31.288;120.389;0
+Guabu;32.249;118.884;0
+Gushan;31.733;120.549;0
+Guoxiang;31.254;120.672;0
+Guanyinshan;32.010;120.934;0
+Guangshan;32.805;120.210;0
+Guyang;32.105;119.439;0
+Guyang;32.135;119.442;0
+#CN;Jiangxi
+Guxian;27.154;115.515;0
+Gutang;29.622;116.118;0
+Gutan;29.453;117.680;0
+Gushi;29.061;114.148;0
+Gulonggang;26.448;115.697;0
+Guling;29.569;115.976;0
+Gujiang;27.188;114.788;0
+Gucun;26.242;116.148;0
+Gubu;28.717;116.802;0
+Gubei;25.335;115.099;0
+Guantian;27.065;114.667;0
+Guanshan;27.100;115.446;0
+Guanchao;27.886;114.864;0
+Guanxi;26.753;115.122;0
+Gugang;27.384;116.001;0
+Guizhumao;24.923;115.530;0
+Guifeng;28.326;117.374;0
+Guancun;28.476;118.424;0
+Guashe;27.413;114.720;0
+Guanlian;29.375;115.313;0
+Guanxi;24.841;114.942;0
+Guhou;26.346;116.110;0
+Guoxu;27.704;116.111;0
+#CN;Jilin
+Guanghua;41.946;125.986;0
+#CN;Liaoning
+Guta;40.191;120.098;0
+Guzhuyingzi;40.938;120.267;0
+Gushan;40.586;122.965;0
+Guantun;40.686;122.560;0
+Guangyudian;40.471;119.978;0
+Guyushu;42.627;123.704;0
+Gulou;40.399;122.362;0
+Guoyuan;40.180;122.139;0
+Guanyinge;41.313;124.115;0
+#CN;Ningxia
+Gucheng;35.857;106.458;0
+Guanting;36.163;106.415;0
+#CN;Qinghai
+Guanting;35.875;102.800;0
+Guomaying;35.811;101.111;0
+Gucheng;36.357;101.995;0
+#CN;Shaanxi
+Gushi;34.642;109.584;0
+Guozhen;33.328;105.825;0
+Guodu;34.155;108.864;0
+Guapo;34.477;109.706;0
+Guanzhuang;34.957;108.866;0
+Guanzhuang;34.899;108.411;0
+Guanyinsi;33.367;106.455;0
+Guantou;34.657;108.074;0
+Guanshan;34.693;109.376;0
+Guanlu;34.738;109.722;0
+Guangji;34.118;108.148;0
+Guandi;34.713;109.443;0
+Guandao;34.630;109.483;0
+Guanchi;34.703;109.940;0
+Guxian;34.839;108.757;0
+Gudu;34.346;108.693;0
+Guowang;34.384;107.526;0
+Gujun;34.439;107.689;0
+Guodian;34.456;107.425;0
+Guotan;33.039;106.934;0
+#CN;Shandong
+Guxian;37.572;121.122;0
+Guojiadian;37.082;120.157;0
+Guancheng;36.480;115.435;0
+Guanshui;37.216;121.264;0
+Guanli;37.185;120.692;0
+Guangrao;37.053;118.399;0
+Gushan;37.408;122.239;0
+Guandao;37.211;120.621;0
+Gulou;36.444;115.964;0
+Guangrao;37.260;118.463;0
+#CN;Shanxi
+Guhan;36.535;113.025;0
+Guwei;34.710;110.657;0
+Guanshan;37.808;113.597;0
+Gujiang;35.494;111.553;0
+Guojiazhuang;35.304;111.163;0
+Gucheng;35.912;111.319;0
+Guangyubao;39.189;113.411;0
+Guan’er;39.516;113.635;0
+Guayuan;40.021;113.652;0
+Guanjiabao;40.180;112.887;0
+Gucheng;39.440;112.934;0
+#CN;Sichuan
+Guohua;32.480;106.292;0
+Guangming;28.310;102.412;0
+Guangsheng;30.737;103.669;0
+Guanba;32.597;106.959;0
+Guanlu;32.336;106.975;0
+#CN;Tianjin
+Guangkai;39.135;117.162;0
+Gulou;39.139;117.178;0
+Guangfudao;39.146;117.201;0
+Guajiasi;39.091;117.226;0
+Guoyuan Xincun;39.222;117.130;0
+#CN;Xinjiang
+Guma;37.599;78.275;0
+Guleluke;39.773;76.973;0
+Gumudi;43.955;87.673;0
+Gumudi;43.963;87.626;0
+#CN;Yunnan
+Guishan;24.050;102.000;0
+Guji;27.170;103.284;0
+#CN;Zhejiang
+Gushan;28.983;120.164;0
+Guocun;29.557;118.633;0
+Gulai;29.691;120.643;0
+Guishan;30.650;119.550;0
+Guanlu;28.833;120.659;0
+Guangchen;30.752;121.126;0
+Guanhaiwei;30.170;121.402;0
+Guali;30.187;120.454;0
+Gui’ao;28.174;120.353;0
+Guihu;27.323;119.804;0
+Guantang;27.675;119.449;0
+Guozhai;29.221;120.395;0
+Gudang;30.278;120.118;0
+Guangdu;28.952;120.743;0
+Gucheng;28.849;121.116;0
+#CO;Antioquia
+Guarne;6.280;-75.444;143
+Guatapé;6.234;-75.163;54
+Guadalupe;6.814;-75.241;17
+#CO;Bolívar
+El Guamo;10.032;-74.976;47
+#CO;Boyacá
+Guateque;5.006;-73.473;71
+Guayatá;4.964;-73.487;29
+Güicán;6.466;-72.415;21
+Guacamayas;6.462;-72.505;8
+#CO;Cauca Department
+Guapí;2.571;-77.885;139
+Guachené;3.133;-76.393;0
+#CO;Cundinamarca
+Guachetá;5.384;-73.686;42
+Guasca;4.866;-73.877;35
+Guayabetal;4.215;-73.817;20
+Guatavita;4.937;-73.833;19
+Guataquí;4.516;-74.789;11
+Guayabal de Síquima;4.877;-74.467;11
+Gutiérrez;4.255;-74.002;8
+#CO;Meta Department
+Guamal;3.880;-73.766;139
+San Carlos de Guaroa;3.712;-73.243;115
+#CO;Nariño
+Guaitarilla;1.131;-77.548;63
+Guachucal;0.961;-77.732;40
+Gualmatán;0.920;-77.567;25
+Guachavés;1.222;-77.678;0
+#CO;Putumayo Department
+Valle del Guamuez;0.453;-76.919;100
+Puerto Guzmán;0.970;-76.586;41
+Puerto Guzmán;0.965;-76.408;0
+#CO;Risaralda Department
+Guática;5.316;-75.798;44
+#CO;Santander Department
+Güepsa;6.025;-73.573;25
+Guadalupe;6.246;-73.418;22
+Guaca;6.876;-72.856;16
+Guavatá;5.955;-73.700;9
+Guapotá;6.308;-73.320;6
+El Guacamayo;6.245;-73.497;4
+#CO;Sucre Department
+Guaranda;8.467;-74.536;0
+#CO;Tolima Department
+Armero-Guyabal;4.967;-74.903;117
+Guayabal;5.031;-74.887;53
+#CR;Limón Province
+Guácimo;10.213;-83.688;70
+#CU;Guantánamo Province
+Naval Station Guantanamo Bay;19.916;-75.144;61
+#CU;Havana
+Guanabo;23.168;-82.137;51
+#CU;Mayabeque
+Guara;22.810;-82.203;0
+#CU;Sancti Spíritus Province
+Guayos;22.049;-79.461;150
+#CU;Villa Clara Province
+Quemado de Güines;22.788;-80.253;127
+#CV;Mosteiros
+Queimada Guincho;15.041;-24.334;12
+#CV;Ribeira Grande
+Lugar de Guene;17.169;-25.070;5
+#DE;Baden-Wurttemberg
+Gundelfingen;48.042;7.866;116
+Gundelsheim;49.283;9.160;76
+Güglingen;49.066;9.002;62
+Gutach im Breisgau;48.116;7.988;44
+Gutach;48.248;8.213;22
+Gutenzell-Hürbel;48.117;9.983;19
+Gütenbach;48.050;8.150;13
+Gunningen;48.050;8.700;7
+Guggenhausen;47.900;9.450;2
+#DE;Bavaria
+Gundelfingen;48.553;10.372;79
+Güntersleben;49.870;9.905;45
+Gundelsheim;49.937;10.920;33
+Günzach;47.825;10.435;15
+Gundremmingen;48.500;10.400;15
+Gutenstetten;49.617;10.633;14
+Guteneck;49.450;12.283;9
+Guttenberg;50.155;11.565;6
+#DE;Brandenburg
+Guben;51.950;14.706;216
+Gumtow;52.980;12.254;41
+Guteborn;51.417;13.933;6
+Guhrow;51.812;14.229;6
+#DE;Hesse
+Gudensberg;51.177;9.367;90
+Guxhagen;51.200;9.483;54
+#DE;Lower Saxony
+Klein Gusborn;53.083;11.193;13
+Guderhandviertel;53.549;9.610;12
+Gusborn;53.081;11.204;0
+#DE;Mecklenburg-Vorpommern
+Gützkow;53.724;13.108;26
+Gülzow;53.820;12.067;10
+Neu Gülze;53.380;10.788;8
+Gutow;53.760;12.135;7
+Gültz;53.750;13.187;7
+Güstow;54.011;11.553;6
+#DE;Rheinland-Pfalz
+Guntersblum;49.797;8.346;37
+Gusterath;49.700;6.717;19
+Gundersheim;49.696;8.203;17
+Gusenburg;49.633;6.900;12
+Gückingen;50.391;8.007;10
+Gutenberg;49.883;7.800;10
+Gundheim;49.676;8.238;10
+Guckheim;50.533;7.950;9
+Gutweiler;49.717;6.733;7
+Güllesheim;50.598;7.529;7
+Gundersweiler;49.600;7.783;6
+Gumbsheim;49.817;7.983;5
+Gutenacker;50.320;7.922;4
+Gunderath;50.255;6.978;1
+#DE;Saxony
+Guttau;51.259;14.561;17
+#DE;Saxony-Anhalt
+Güsten;51.796;11.612;42
+Gutenberg;51.547;11.972;12
+Günthersdorf;51.346;12.172;12
+Güntersberge;51.645;10.981;9
+Güterglück;51.988;11.991;7
+Gutenswegen;52.230;11.492;7
+#DE;Schleswig-Holstein
+Gudow;53.556;10.770;17
+Gülzow;53.442;10.491;13
+Güster;53.539;10.676;12
+Güby;54.483;9.667;9
+Gudendorf;54.024;9.108;4
+#DE;Thuringia
+Günthersleben-Wechmar;50.894;10.770;30
+Guthmannshausen;51.133;11.367;9
+Günstedt;51.222;11.080;8
+Gumperda;50.810;11.524;4
+#DJ;
+Guelile;11.095;42.648;9
+#DK;Capital Region
+Gudhjem;55.210;14.971;7
+#DK;South Denmark
+Guderup;54.990;9.872;24
+Guldager;55.532;8.401;9
+Gudme;55.150;10.708;9
+#DK;Zealand
+Gundsømagle;55.736;12.152;29
+#DO;Azua Province
+El Guayabal;18.750;-70.837;28
+#DO;Duarte Province
+Las Guáranas;19.193;-70.208;96
+#DO;Hato Mayor Province
+Guayabo Dulce;18.650;-69.283;39
+#DO;Independencia
+Guayabal;18.598;-71.642;15
+#DO;La Romana
+Guaymate;18.588;-68.979;62
+#DO;Puerto Plata
+Guananico;19.727;-70.923;26
+#DO;Santo Domingo Province
+Guerra;18.559;-69.701;0
+#DO;Valverde Province
+Guatapanal;19.507;-70.917;17
+#DZ;In Guezzam
+In Guezzam;19.574;5.768;70
+#EC;Bolívar
+Guanujo;-1.560;-79.009;0
+#EC;Chimborazo Province
+Guano;-1.607;-78.637;127
+Guasuntos;-2.232;-78.813;0
+Guanando;-1.546;-78.544;0
+Guamote;-1.935;-78.710;0
+#EC;Cotopaxi
+Guaytacama;-0.825;-78.642;0
+Guasaganda Centro;-0.803;-79.160;0
+#EC;El Oro
+Guizhaguiña;-3.693;-79.552;0
+Guanazán;-3.459;-79.492;0
+#EC;Loja
+Guayquichuma;-3.823;-79.574;0
+Gualel;-3.770;-79.376;0
+#EC;Manabí
+Guale;-1.630;-80.239;0
+Leonidas Plaza Gutiérrez;-0.628;-80.425;0
+#EC;Morona-Santiago Province
+Gualaquiza;-3.404;-78.581;46
+General Leonidas Plaza Gutiérrez;-2.967;-78.432;0
+#EC;Tungurahua Province
+Guambaló;-1.388;-78.532;0
+#EC;Zamora Chinchipe
+El Güismi;-3.557;-78.564;0
+Guadalupe;-3.847;-78.889;0
+#EH;
+Hasi Gueleita;24.995;-12.337;5
+#ES;Andalusia
+Guillena;37.543;-6.056;111
+La Guardia de Jaén;37.743;-3.693;41
+Benalúa de Guadix;37.352;-3.164;32
+Puebla de Guzmán;37.614;-7.249;31
+Guarromán;38.183;-3.687;30
+Güéjar-Sierra;37.160;-3.439;28
+Gualchos;36.745;-3.391;26
+Castilleja de Guzmán;37.410;-6.055;24
+Guaro;36.656;-4.834;21
+Guadahortuna;37.557;-3.399;20
+Güevéjar;37.258;-3.597;19
+El Castillo de las Guardas;37.693;-6.315;16
+Guadalcázar;37.757;-4.944;12
+Sorihuela del Guadalimar;38.241;-3.054;12
+Guadacorte;36.193;-5.431;11
+San Enrique de Guadiaro;36.305;-5.291;11
+Cogollos de Guadix;37.225;-3.161;7
+San Silvestre de Guzmán;37.388;-7.349;6
+Guazamara;37.350;-1.783;6
+Dehesas de Guadix;37.589;-3.103;6
+Beas de Guadix;37.279;-3.206;4
+Sanlúcar de Guadiana;37.473;-7.465;4
+Guadalcanal;38.100;-5.817;0
+#ES;Aragon
+Gurrea de Gállego;42.015;-0.761;17
+Alcalá de Gurrea;42.067;-0.685;3
+Guadalaviar;40.388;-1.718;3
+Gúdar;40.441;-0.720;1
+#ES;Basque Country
+Güeñes;43.213;-3.095;67
+#ES;Canary Islands
+Guia;28.140;-15.633;140
+La Guancha;28.373;-16.652;54
+Guatiza;29.074;-13.479;8
+#ES;Castille and León
+Guardo;42.790;-4.848;79
+Guijuelo;40.558;-5.671;52
+Gumiel de Izán;41.773;-3.688;7
+Toral de los Guzmanes;42.243;-5.568;6
+Guisando;40.222;-5.139;6
+Tarazona de Guareña;41.172;-5.250;4
+Vadillo de la Guareña;41.282;-5.353;4
+Villanueva de Gumiel;41.738;-3.627;3
+Villalba de Guardo;42.722;-4.823;2
+Villaverde de Guareña;41.064;-5.525;2
+Guadramiro;41.017;-6.494;2
+Dios le Guarde;40.643;-6.315;2
+Gusendos de los Oteros;42.378;-5.431;2
+Vallesa de la Guareña;41.135;-5.326;2
+San Pelayo de Guareña;41.116;-5.857;1
+Castrillo de la Guareña;41.230;-5.325;1
+Prado de la Guzpeña;42.783;-5.026;1
+Villalbilla de Gumiel;41.806;-3.626;1
+Gutierre-Muñoz;40.983;-4.638;1
+Guijo de Ávila;40.531;-5.640;1
+Guaza de Campos;42.134;-4.909;1
+#ES;Castille-La Mancha
+La Guardia;39.788;-3.476;23
+Guadamur;39.812;-4.149;17
+Carboneras de Guadazaón;39.883;-1.800;9
+Pozo de Guadalajara;40.495;-3.181;8
+Villaverde de Guadalimar;38.455;-2.518;4
+Casas de Guijarro;39.350;-2.167;1
+Aldeanueva de Guadalajara;40.680;-3.044;1
+Guadalmez;38.727;-4.971;0
+#ES;Catalonia
+Horta-Guinardó;41.418;2.168;1681
+el Guinardó;41.419;2.174;362
+el Baix Guinardó;41.412;2.168;256
+la Guineueta;41.439;2.169;151
+la Font de la Guatlla;41.370;2.145;105
+Guissona;41.783;1.300;74
+Sant Salvador de Guardiola;41.683;1.767;31
+Gurb;41.954;2.235;22
+Gualba de Dalt;41.733;2.500;10
+Guimerà;41.565;1.185;4
+Gualta;42.030;3.103;3
+Guils de Cerdanya;42.447;1.880;0
+Guardiola de Berguedà;42.235;1.877;0
+Sant Guim de Freixenet;41.656;1.420;0
+#ES;Extremadura
+Guareña;38.860;-6.100;70
+Guadalupe;39.451;-5.326;23
+Guijo de Galisteo;40.094;-6.410;15
+Guijo de Granadilla;40.194;-6.163;7
+Guijo de Santa Bárbara;40.154;-5.654;4
+Guijo de Coria;40.101;-6.464;3
+#ES;Galicia
+Guitiriz;43.182;-7.897;60
+A Guarda;41.901;-8.874;0
+Guntín;42.887;-7.693;0
+#ES;Madrid
+Guindalera;40.436;-3.667;420
+Guadarrama;40.673;-4.089;148
+San Agustín del Guadalix;40.679;-3.616;133
+Guadalix de la Sierra;40.785;-3.693;68
+#ES;Navarre
+Guirguillano;42.717;-1.878;1
+#ES;Valencia
+Guadassuar;39.187;-0.479;56
+Guadasequies;38.925;-0.486;4
+#FI;Uusimaa
+Gumböle;60.219;24.617;12
+#FR;Auvergne-Rhône-Alpes
+Guilherand-Granges;44.933;4.874;114
+Châtel-Guyon;45.923;3.064;57
+Puy-Guillaume;45.960;3.474;28
+Saint-Genix-sur-Guiers;45.599;5.636;20
+Entre-Deux-Guiers;45.431;5.752;16
+Guéreins;46.103;4.773;12
+Saint-Christophe-sur-Guiers;45.439;5.774;8
+Gubby Town;44.367;4.156;6
+#FR;Bourgogne-Franche-Comté
+Gueugnon;46.604;4.063;85
+Villeneuve-la-Guyard;48.341;3.062;27
+La Chapelle-de-Guinchay;46.208;4.762;26
+Guérigny;47.087;3.202;25
+Gurgy;47.867;3.563;17
+Salornay-sur-Guye;46.520;4.597;7
+La Guiche;46.545;4.452;6
+Guyans-Vennes;47.157;6.571;6
+Guerchy;47.891;3.439;5
+#FR;Brittany
+Guipavas;48.434;-4.402;138
+Guidel-Plage;47.768;-3.522;98
+Guingamp;48.563;-3.153;90
+Perros-Guirec;48.814;-3.444;81
+Guilers;48.427;-4.560;73
+Guichen;47.968;-1.796;71
+Guer;47.904;-2.120;63
+La Guerche-de-Bretagne;47.942;-1.231;46
+Saint-Cast-le-Guildo;48.630;-2.259;34
+Guipry;47.825;-1.842;33
+Guilvinec;47.797;-4.285;32
+Saint-Jouan-des-Guérets;48.599;-1.974;27
+Guignen;47.921;-1.863;26
+Guégon;47.938;-2.565;26
+Guiscriff;48.050;-3.645;26
+Guiclan;48.551;-3.962;21
+Lampaul-Guimiliau;48.493;-4.041;21
+Guissény;48.634;-4.409;19
+Guengat;48.042;-4.205;17
+Guipel;48.298;-1.721;16
+Guern;48.030;-3.092;15
+Guilliers;48.043;-2.405;15
+Guerlesquin;48.517;-3.589;15
+Guénin;47.907;-2.980;13
+Guémené-sur-Scorff;48.068;-3.205;13
+Guillac;47.911;-2.467;12
+Quemper-Guézennec;48.704;-3.106;11
+Plouégat-Guérand;48.621;-3.676;10
+Vildé-Guingalan;48.438;-2.159;9
+Guimaëc;48.667;-3.709;9
+Guimiliau;48.488;-3.998;9
+Saint-Guyomard;47.781;-2.513;9
+Saint-Guinoux;48.576;-1.884;8
+Guéhenno;47.893;-2.640;8
+Guipronvel;48.490;-4.574;7
+Le Guerno;47.583;-2.408;6
+Gueltas;48.095;-2.796;6
+Guitté;48.297;-2.095;5
+#FR;Centre-Val de Loire
+Fontaine-la-Guyon;48.473;1.314;11
+Belhomert-Guéhouville;48.505;1.059;8
+Guilly;47.804;2.276;6
+Guainville;48.917;1.491;6
+#FR;Grand Est
+Guebwiller;47.917;7.200;125
+Guénange;49.299;6.205;74
+Gundershoffen;48.906;7.661;37
+Gueux;49.250;3.910;15
+Guémar;48.189;7.397;14
+Gumbrechtshoffen;48.906;7.629;13
+Guewenheim;47.753;7.093;12
+Le Val-de-Guéblange;48.981;6.963;9
+Guessling-Hémering;49.025;6.659;9
+Guerting;49.188;6.623;9
+Gueberschwihr;48.004;7.276;8
+Gunsbach;48.048;7.176;8
+Gunstett;48.914;7.763;7
+Blies-Guersviller;49.149;7.083;7
+Guenviller;49.106;6.799;6
+Gundolsheim;47.930;7.295;6
+#FR;Hauts-de-France
+Guise;49.901;3.628;60
+Guînes;50.867;1.870;53
+Guesnain;50.350;3.150;50
+Guignicourt;49.437;3.968;22
+Guiscard;49.657;3.051;18
+Guarbecque;50.612;2.489;13
+Guemps;50.916;1.998;9
+Villers-Guislain;50.041;3.155;7
+#FR;New Aquitaine
+Miramont-de-Guyenne;44.602;0.361;32
+Saint-Médard-de-Guizières;45.016;-0.059;22
+Saint-Sulpice-le-Guérétois;46.200;1.829;19
+Sauveterre-de-Guyenne;44.693;-0.086;17
+Guîtres;45.041;-0.186;16
+Guéthary;43.424;-1.609;14
+Gurmençon;43.156;-0.595;8
+Saint-Méard-de-Gurçon;44.909;0.183;8
+Castelnau-sur-Gupie;44.559;0.134;8
+Guiche;43.512;-1.204;8
+Monts-sur-Guesnes;46.919;0.211;7
+Lévignac-de-Guyenne;44.629;0.199;7
+Guimps;45.466;-0.247;5
+#FR;Normandy
+Bois-Guillaume;49.460;1.122;137
+Guichainville;49.001;1.193;25
+Guilberville;48.989;-0.944;9
+Bosc-Guérard-Saint-Adrien;49.541;1.117;8
+La Guéroulde;48.813;0.889;7
+Honguemare-Guenouville;49.370;0.811;6
+Gueures;49.844;0.962;5
+Le Mesnil-Guillaume;49.105;0.288;5
+#FR;Occitanie
+la Guingueta d'Ix;42.434;1.944;12
+Castelnau-de-Guers;43.435;3.438;10
+#FR;Pays de la Loire
+Guémené-Penfao;47.630;-1.833;50
+Saint-Malo-de-Guersac;47.351;-2.180;34
+Sillé-le-Guillaume;48.183;-0.129;27
+Guécélard;47.876;0.129;27
+La Guyonnière;46.965;-1.251;26
+Guenrouet;47.519;-1.957;26
+La Guérinière;46.967;-2.233;16
+Château-Guibert;46.580;-1.236;12
+La Guierche;48.114;0.194;10
+Fontaine-Guérin;47.487;-0.189;8
+#FR;Provence-Alpes-Côte d'Azur
+Guillestre;44.660;6.649;24
+Guillaumes;44.090;6.853;6
+#FR;Île-de-France
+Guignes;48.633;2.800;26
+Guérard;48.821;2.960;21
+Guerville;48.944;1.734;20
+Guermantes;48.853;2.705;15
+Guigneville-sur-Essonne;48.475;2.355;10
+Guernes;49.011;1.637;9
+Guillerval;48.365;2.101;8
+Guibeville;48.570;2.271;7
+Guitrancourt;49.009;1.776;6
+La Roche-Guyon;49.081;1.630;6
+Bazoches-sur-Guyonne;48.778;1.855;5
+#GB;England
+Gunnislake;50.524;-4.213;40
+Gunness;53.591;-0.728;23
+Guilden Sutton;53.208;-2.830;15
+Guilden Morden;52.081;-0.133;10
+Farrington Gurney;51.298;-2.529;9
+Guilsborough;52.351;-1.010;7
+Gurnard;50.761;-1.324;0
+Aspley Guise;52.012;-0.633;0
+#GB;Scotland
+Gullane;56.037;-2.828;26
+Guardbridge;56.366;-2.888;7
+#GB;Wales
+Guilsfield;52.696;-3.157;12
+#GE;Abkhazia
+Gudauta;43.102;40.622;88
+Gulripshi;42.931;41.103;38
+Zemo Gulripshi;42.949;41.137;11
+#GE;Kakheti
+Gurjaani;41.744;45.802;72
+#GE;Mtskheta-Mtianeti
+Gudauri;42.478;44.476;100
+#GM;North Bank
+Gunjur;13.523;-16.028;13
+#GM;Upper River
+Gunjur Kuta;13.533;-14.117;16
+#GT;Escuintla
+Guanagazapa;14.226;-90.643;28
+#HN;Bay Islands
+Guanaja;16.442;-85.887;55
+#HN;Comayagua Department
+Concepción de Guasistagua;14.608;-87.655;15
+#HN;Cortés Department
+La Guama;14.886;-87.937;12
+#HN;El Paraíso Department
+Güinope;13.883;-86.933;88
+#HN;Francisco Morazán Department
+Guaimaca;14.533;-86.817;129
+El Guapinol;13.767;-87.467;18
+El Guantillo;14.600;-87.300;12
+El Guante;14.550;-87.100;11
+#HN;La Paz Department
+Guajiquiro;14.117;-87.833;150
+#HN;Lempira Department
+Gualcince;14.117;-88.550;116
+Guarita;14.183;-88.817;85
+San Juan Guarita;14.183;-88.817;27
+Guatemalita;14.117;-88.617;10
+#HN;Olancho Department
+Guayape;14.717;-86.833;129
+La Guata;15.083;-86.383;121
+El Guayabito;14.833;-86.033;14
+Guarizama;14.917;-86.333;13
+#HN;Santa Bárbara Department
+Gualjoco;14.960;-88.237;14
+Guacamaya;15.020;-88.150;12
+#HN;Valle Department
+El Guayabo;13.489;-87.444;9
+#HN;Yoro Department
+La Guacamaya;15.250;-87.800;25
+Guaimitas;15.500;-87.717;23
+#HR;Bjelovar-Bilogora
+Gudovac;45.880;16.781;9
+#HR;Brod-Posavina
+Gundinci;45.158;18.491;16
+#HR;Vukovar-Srijem
+Gunja;44.888;18.826;26
+#HU;Budapest
+Gubacsipuszta;47.431;19.141;102
+Gubacs;47.431;19.095;17
+Gubacsidűlő;47.449;19.094;11
+#ID;Bali
+Banjar Gunungbau;-8.259;115.279;0
+Banjar Gunungpande;-8.616;115.145;0
+#ID;Banten
+Gunungsari;-6.163;106.061;0
+Gunungkendeng;-6.671;106.055;0
+Gunungkencana;-6.572;106.074;0
+Gunungkendeng;-6.679;105.704;0
+Gunungjulang;-6.632;106.416;0
+Gunungsari;-6.307;106.021;0
+Gunungputri;-6.361;106.094;0
+Guradog;-6.696;106.338;0
+Guradog;-6.506;106.392;0
+#ID;Central Java
+Kebon Gunung;-7.651;110.046;22
+Gunung Kendil;-7.332;110.404;13
+Guyangan;-6.660;111.099;0
+Gunungwungkal;-6.566;110.989;0
+Gunem;-6.807;111.466;0
+Gununglaban;-7.589;109.231;0
+Guyangan;-6.864;111.120;0
+Gumiring;-7.036;111.381;0
+Guwo;-6.730;111.106;0
+Gunungsari;-6.731;111.234;0
+Gunungjaya;-7.183;108.742;0
+Gunungwilis;-7.420;108.803;0
+Gununglarang;-7.197;108.831;0
+#ID;East Java
+Gumuk Tengah;-7.639;114.005;0
+Gulukguluk;-7.055;113.675;0
+Gubugklakah Barat;-8.023;112.834;0
+Gununganyar;-7.341;112.782;0
+Gubengairlangga;-7.273;112.757;0
+Gununganyartambak Tengah;-7.338;112.802;0
+Gunungsari;-8.046;112.694;0
+Gumirih Krajan;-8.315;114.230;0
+Gumuk Krajan;-8.223;114.281;0
+Gunungmalang Satu;-8.097;113.901;0
+Guwoterus;-6.954;111.828;0
+Gununggede;-8.254;112.170;0
+Gupakan;-7.000;112.509;0
+Gununglincingkrajan;-8.256;113.430;0
+Krajan Lor Gumelar;-8.255;113.552;0
+Gunungsari;-8.262;113.566;0
+Gugut;-8.184;113.612;0
+Gumawang;-8.240;113.569;0
+Gunung;-7.015;113.582;0
+Gungguh;-7.035;113.560;0
+Gunungtengah;-6.965;113.552;0
+Gunungtunggal;-6.919;113.730;0
+Gunong;-6.929;113.781;0
+Gununglajang;-6.947;113.833;0
+Gunungpapan;-6.883;113.956;0
+Gunung Timur;-6.884;113.891;0
+Guder Lao;-7.140;114.327;0
+#ID;East Nusa Tenggara
+Gurung;-8.771;120.638;0
+Gurusina;-8.896;120.991;0
+Guluhawu;-10.495;121.977;0
+#ID;Lampung
+Gunung Sugih;-4.975;105.214;0
+#ID;North Maluku
+Guruafin;0.101;127.434;0
+#ID;North Sumatra
+Gunung Tua;1.513;99.626;0
+#ID;Papua
+Guay;-2.503;139.810;0
+#ID;South Kalimantan
+Gunungbatubesar;-2.621;116.293;0
+#ID;South Sumatra
+Gunungmenang;-3.180;104.033;0
+Gunungmegang Dalam;-3.450;103.870;0
+#ID;West Java
+Guranteng;-7.099;108.193;0
+Gunungwaru Satu;-7.241;107.050;0
+Desa Kaler Gunungcupu;-7.295;108.230;0
+Gunungbitung;-7.315;107.092;0
+Gunungkalong;-6.996;106.798;0
+Gunungempuk;-6.911;106.440;0
+Gunungbatu;-7.334;106.437;0
+Gunungsulah;-7.607;107.652;0
+Gunungbatu;-7.410;107.287;0
+Gudang;-7.307;107.797;0
+Gudang;-7.261;107.855;0
+Gunungsatria;-7.226;107.906;0
+Gugunungan;-7.235;107.912;0
+Gununglimbangan;-7.102;107.984;0
+Gununggoong;-7.676;108.218;0
+Gunungbatara;-7.319;108.141;0
+Gunungbatu;-7.312;108.204;0
+Gunungkawung;-7.339;108.149;0
+Gunungangka;-7.343;108.164;0
+Gunungsubang;-7.372;108.195;0
+Gunungkoneng;-7.329;108.210;0
+Gunungmuncang;-7.351;108.238;0
+Gunungbatu;-7.252;107.164;0
+Desa Gunungsari;-7.256;108.311;0
+Gunungpeundeuy;-7.323;108.251;0
+Gunajaya;-7.372;108.276;0
+Gunungmanik;-7.087;108.505;0
+Gunungaci;-7.103;108.536;0
+#ID;West Nusa Tenggara
+Gubuk Timuk;-8.633;116.504;0
+Gubuk Daya;-8.525;116.573;0
+Gubuk Daya;-8.569;116.624;0
+Gubuk Leuk;-8.618;116.608;0
+Gubukjero Timuk;-8.560;116.479;0
+Gunungrajak;-8.707;116.463;0
+Gubuk Lauk;-8.632;116.451;0
+Gubuk Lauk;-8.648;116.486;0
+#ID;West Sumatra
+Guguk;-0.139;100.553;0
+Gunung Talang;-0.906;100.627;0
+#IL;Southern District
+Midreshet Ben-Gurion;30.852;34.783;20
+Bet Guvrin;31.613;34.896;5
+#IN;Andhra Pradesh
+Guntupalle;16.568;80.548;112
+Gudlavalleru;16.350;81.050;109
+#IN;Assam
+Gutlong Gaon;26.653;92.816;109
+#IN;Chhattisgarh
+Gundardehi;20.946;81.289;86
+Gurur;20.681;81.401;38
+#IN;Goa
+Guirim;15.576;73.807;71
+#IN;Jammu and Kashmir
+Gulgam;34.550;74.217;156
+Gulmarg;34.054;74.382;20
+Faqir Gujri;34.195;74.915;19
+#IN;Jharkhand
+Gua;22.214;85.388;126
+Gunghasa;23.862;86.178;68
+#IN;Karnataka
+Gūdūr;15.939;75.914;120
+Gudibanda;13.671;77.704;94
+#IN;Madhya Pradesh
+Gurh;24.503;81.500;146
+#IN;Maharashtra
+Guhāgar;17.484;73.193;34
+#IN;Odisha
+Gudāri;19.348;83.781;69
+#IN;Punjab
+Gumtāli;31.069;75.637;13
+#IN;Rajasthan
+Guhāla;27.691;75.636;63
+#IN;Telangana
+Guntur;17.996;79.644;132
+Gūdūr;17.492;78.823;56
+Gunpuram;18.611;78.194;52
+#IR;Alborz Province
+‘Alīābād Gūneh;35.757;50.879;33
+#IR;Ardabil Province
+Gūk Tappeh;39.335;48.229;13
+#IR;Bushehr
+Gūrak Sādāt;28.946;51.053;11
+#IR;Chaharmahal and Bakhtiari
+Gūjān;32.246;50.542;62
+#IR;East Azerbaijan
+Gūgān;37.783;45.904;117
+Gūrchīn;37.917;46.890;7
+#IR;Fars
+Gūyom;29.823;52.395;73
+#IR;Gilan Province
+Gūrāb Zarmīkh;37.293;49.238;48
+Bāz Kīā Gūrāb;37.221;49.960;42
+Pardeh Gūsheh;37.709;48.892;28
+Aḩmad Sar Gūrāb;37.131;49.365;21
+Gūrābjīr-e Şaḩrā;37.446;49.631;15
+Ţāher Gūrāb;37.383;49.227;12
+#IR;Golestan
+Gūkjeh;37.510;55.538;14
+#IR;Hormozgan
+Gūrzang;27.096;57.026;31
+Gūrband;27.326;56.980;27
+Gūharān;26.595;57.897;12
+#IR;Isfahan
+Gūged;33.476;50.352;60
+#IR;Kurdistan Province
+Gūshkhānī;35.288;46.431;10
+#IR;West Azerbaijan
+Gūg Tappeh;37.002;46.004;25
+#IT;Abruzzo
+Guardiagrele;42.194;14.219;48
+Guilmi;41.997;14.479;4
+#IT;Apulia
+Guagnano;40.401;17.949;49
+Madonna Pozzo Guacito;40.808;17.451;9
+Parco di Guerra;40.577;17.150;5
+#IT;Basilicate
+Guardia Perticara;40.362;16.098;6
+#IT;Calabria
+Guardavalle Marina;38.480;16.577;23
+Guardavalle;38.505;16.507;20
+San Pietro in Guarano;39.342;16.313;14
+Guardia Piemontese;39.466;16.000;4
+#IT;Campania
+Guardia Sanframondi;41.256;14.599;47
+Guardia Lombardi;40.952;15.209;4
+#IT;Emilia-Romagna
+Guastalla;44.912;10.662;117
+Gualtieri;44.897;10.629;35
+Castel Guelfo di Bologna;44.432;11.676;25
+Guiglia;44.424;10.961;16
+Gualdo;44.023;12.205;7
+#IT;Lazio
+Guarcino;41.799;13.314;12
+Scopeto Madonna Gulia;41.424;12.963;5
+#IT;Lombardy
+Gussago;45.584;10.157;145
+Villa Guardia;45.775;9.023;75
+Guanzate;45.728;9.020;55
+Guidizzolo;45.321;10.578;48
+Gussola;45.012;10.349;28
+Guardamiglio;45.107;9.685;24
+Gudo Visconti;45.374;9.000;16
+Guinzano;45.257;9.159;13
+Gualdrasco;45.280;9.204;9
+Ripalta Guerina;45.306;9.704;5
+#IT;Molise
+Guglionesi;41.921;14.916;48
+Guardialfiera;41.804;14.793;11
+Guardiaregia;41.434;14.543;5
+#IT;Piedmont
+Guarene;44.740;8.035;8
+Castellar Guidobono;44.905;8.948;4
+Guazzora;45.014;8.848;3
+Guardabosone;45.702;8.249;3
+Gurro;46.085;8.568;2
+#IT;Sardinia
+Guspini;39.540;8.635;117
+Guasila;39.560;9.044;27
+Guamaggiore;39.568;9.074;9
+#IT;Sicily
+Chiaramonte Gulfi;37.031;14.703;47
+Guidomandri Marina;38.045;15.463;17
+Gualtieri Sicaminò;38.163;15.317;15
+Guarrato;37.933;12.548;9
+Villaggio Gulfi;37.038;14.682;7
+#IT;The Marches
+Gualdo;43.066;13.343;4
+#IT;Tuscany
+Cerreto Guidi;43.759;10.882;26
+Guasticce;43.598;10.409;13
+Guazzino;43.213;11.782;10
+Guardistallo;43.314;10.629;9
+#IT;Umbria
+Gubbio;43.350;12.573;144
+Gualdo Tadino;43.229;12.779;97
+Guardea;42.624;12.299;12
+Gualdo Cattaneo;42.912;12.557;4
+#IT;Veneto
+Guarda Veneta;44.982;11.802;8
+Guia;45.910;12.057;8
+#KG;Osh Region
+Gul’cha;40.314;73.444;138
+#KR;Chungcheongnam-do
+Gunbuk;36.168;127.527;0
+#KR;Gangwon-do
+Gujeong;37.719;128.880;0
+#KR;Gyeongsangbuk-do
+Guryongpo;35.990;129.554;0
+#KR;Jeollabuk-do
+Gurim;35.454;127.102;0
+#KR;Jeollanam-do
+Gunnam;35.240;126.453;0
+Gunseo;35.259;126.475;0
+#KR;North Chungcheong
+Gunbuk;36.331;127.534;0
+Gunseo;36.279;127.527;0
+#KY;
+Gun Bay;19.311;-81.092;65
+#KZ;Karaganda
+Gülshat;46.630;74.356;9
+#LV;Gulbene Municipality
+Gulbene;57.178;26.753;67
+#MA;Casablanca-Settat
+Guisser;32.766;-7.498;27
+#MA;Fes-Meknes
+Almis du Guigou;33.387;-4.829;111
+#MA;Laayoune-Sakia El Hamra
+Gueltat Zemmour;25.143;-12.372;67
+#MA;Oriental
+Guenfouda;34.484;-2.046;0
+#MA;Rabat-Salé-Kénitra
+Douar el Caïd el Gueddari;34.421;-6.091;73
+#MA;Souss-Massa
+El Guerdane;30.378;-9.020;134
+#MD;Anenii Noi
+Gura Bîcului;46.930;29.460;34
+#MD;Floreşti
+Gura Camencii;47.891;28.355;10
+#ME;Gusinje Municipality
+Gusinje;42.562;19.834;17
+#MK;Brvenica
+Gurgurnica;41.845;21.105;12
+#MT;Southern
+Gudja;35.851;14.506;32
+#MV;Kaafu Atoll
+Guraidhoo;3.900;73.466;18
+#MV;Thaa Atholhu
+Guraidhoo;2.325;73.318;18
+#MX;Aguascalientes
+Ex-Viñedos Guadalupe;21.959;-102.274;35
+Guadalupe de Atlas;22.267;-102.032;23
+Ejido la Guayana (Rancho Seco);21.980;-102.273;10
+#MX;Baja California
+Vicente Guerrero;30.731;-115.989;115
+Ejido Vicente Guerrero;32.396;-115.141;15
+Licenciado Gustavo Díaz Ordaz;30.975;-116.156;14
+Ejido Guanajuato;32.518;-115.338;10
+Ricardo Mazón Guerrero (Colonia Baja California el Polvorín);32.241;-115.104;8
+Playas de la Vicente Guerrero;30.683;-115.983;6
+Ejido Guadalajara;32.546;-114.866;6
+#MX;Baja California Sur
+Guerrero Negro;27.960;-114.056;131
+#MX;Campeche
+Vicente Guerrero;19.579;-89.602;32
+Licenciado Gustavo Díaz Ordaz (18 de Marzo);18.632;-91.003;12
+Ignacio Gutiérrez;18.899;-90.943;6
+#MX;Chiapas
+Nuevo Vicente Guerrero;16.039;-92.976;29
+Guaquitepec;16.980;-92.288;29
+Montecristo de Guerrero;15.693;-92.620;25
+Nuevo Vicente Guerrero (El Chichonal);16.485;-92.871;21
+Vicente Guerrero;16.680;-93.261;20
+Vicente Guerrero;16.439;-92.712;20
+Guadalupe Victoria;16.627;-93.335;19
+Guadalupe Victoria;16.405;-92.552;18
+Joaquín Miguel Gutiérrez;15.814;-91.949;17
+Guadalupe;14.981;-92.339;17
+Joaquín Miguel Gutiérrez;16.370;-93.366;17
+Joaquín Miguel Gutiérrez (Margaritas);15.550;-93.093;16
+Guadalupe Victoria;15.607;-92.063;15
+Ángel Albino Corzo (Guadalupe);17.126;-93.275;15
+Vicente Guerrero;16.660;-93.583;14
+Guadalupe Victoria;14.804;-92.251;13
+Efraín A. Gutiérrez;16.344;-92.199;12
+Guadalupe Grijalva;15.700;-92.164;10
+Guanacastal 1ra. Sección;14.834;-92.469;10
+Guadalupe Victoria Dos;17.165;-92.764;10
+Río Guerrero;15.584;-92.156;9
+Efraín A. Gutiérrez;15.106;-92.553;9
+Juan Sabines Gutiérrez (Poste Rojo);14.919;-92.349;9
+Guadalupe Victoria;16.013;-92.896;9
+Guadalupe Palmira;16.448;-92.305;8
+Vicente Guerrero;16.004;-91.820;8
+Vicente Guerrero;14.857;-92.206;8
+Guadalupe Victoria;15.163;-92.406;8
+Vicente Guerrero;15.262;-92.555;8
+Guachipilín;14.984;-92.431;8
+Juan Sabines Gutiérrez;17.236;-93.418;7
+Vicente Guerrero;17.310;-92.051;7
+Guatimoc;15.046;-92.154;7
+Guanajuato;15.648;-93.157;7
+Guadalupe Bacja;16.713;-92.253;7
+Guadalupe Victoria;17.369;-92.872;7
+Vicente Guerrero;16.001;-93.749;7
+Vicente Guerrero;17.291;-93.209;7
+Efraín A. Gutiérrez;14.812;-92.481;7
+Vicente Guerrero;16.852;-93.218;7
+Guadalupe Paxiljá;17.120;-92.032;6
+Joaquín Miguel Gutiérrez (El Manzano);14.762;-92.301;6
+Vicente Guerrero;16.385;-91.675;6
+Vicente Guerrero;17.132;-93.060;6
+Guadalupe Victoria;15.506;-92.879;6
+Juan Sabines Gutiérrez;15.852;-91.983;6
+Vicente Guerrero;17.886;-93.139;6
+Francisco Guerrero;17.130;-91.487;6
+Efraín A. Gutiérrez;16.882;-93.297;6
+Guadalupe Quistaj;16.214;-92.034;6
+Joaquín Miguel Gutiérrez;16.818;-92.034;6
+San Luis (Guadalupe);16.936;-91.631;6
+Guadalupe Victoria;17.322;-93.161;6
+Guayabal;16.947;-92.484;6
+Guadalupe Miramar;16.158;-91.280;5
+Guadalupe Maravillas;15.950;-92.456;5
+#MX;Chihuahua
+Guachochi;26.820;-107.071;145
+Ciudad Guerrero;28.549;-107.484;78
+Guadalupe y Calvo;26.094;-106.964;58
+Praxédis Guerrero;31.367;-106.017;38
+Guadalupe;31.389;-106.105;30
+Praxedis G. Guerrero;31.370;-106.006;21
+Guadalupe Victoria;31.534;-107.738;14
+Guadalupe Victoria;28.333;-105.428;10
+Colonia Vicente Guerrero;28.034;-105.315;10
+San Guillermo;28.586;-105.931;10
+Colonia Vicente Guerrero;28.198;-105.429;6
+Guadalupe Victoria (Santa Lucía);28.393;-106.791;6
+Guapalayna;27.178;-107.894;5
+#MX;Coahuila
+Guerrero;28.309;-100.379;10
+#MX;Colima
+Las Guásimas (Las Borregas);19.116;-103.725;5
+#MX;Durango
+León Guzmán;25.501;-103.659;33
+Guanaceví;25.932;-105.955;29
+El Huarache (El Guarache);25.520;-103.487;27
+Villa de Guadalupe;25.514;-103.489;24
+Ciénega de Nuestra Señora de Guadalupe;25.063;-106.329;17
+José Guadalupe Aguilera (Santa Lucía);24.454;-104.709;17
+San Juan de Guadalupe;24.632;-102.781;17
+José Guadalupe Rodríguez;24.319;-104.080;14
+Guatimapé;24.807;-104.920;11
+Santa Cruz de Guadalupe;23.852;-104.178;10
+Donato Guerra;24.615;-104.638;8
+Labor de Guadalupe;24.164;-104.595;7
+Praxedis G. Guerrero Nuevo (La Loma);23.941;-104.566;7
+#MX;Guanajuato
+Laguna de Guadalupe;21.799;-101.357;37
+San José de Guanajuato;20.556;-100.893;25
+Plan Guanajuato (La Sandía);20.922;-101.697;21
+Potrerillos (Guanajal);21.082;-101.870;20
+Guadalupe;21.717;-100.977;15
+Guadalupe de Rivera;20.606;-101.468;14
+San José de Bernalejo (El Guayabo);20.640;-101.401;12
+Colonia Morelos de Guadalupe de Rivera;20.596;-101.448;11
+Fraccionamiento Villas de Guanajuato;20.960;-101.298;11
+Guadalupe del Monte;20.557;-100.641;11
+Barrio de Guadalupe del Mezquitillo;20.944;-101.801;11
+Guadalupe de Paso Blanco;20.754;-101.403;11
+Guadalupe de Támbula;20.866;-100.576;11
+Rancho de Guadalupe;21.216;-101.010;10
+Guayabo de Santa Rita;20.697;-101.906;10
+Rivera de Guadalupe;20.612;-101.461;10
+Fracción de Guadalupe;21.130;-100.152;10
+Guadalupe Villa Cárdenas;20.835;-101.351;9
+Guadalupe de Ramales;20.926;-101.485;9
+Rancho Seco de Guantes;20.452;-101.205;9
+Guadalupe de Jalpa;20.860;-101.979;9
+Providencia de Guadalupe (Estancia);21.814;-101.409;8
+Rancho de Guadalupe (El Gato);20.344;-101.559;8
+Hacienda Guadalupe;20.840;-101.327;8
+San Miguel del Guaricho;20.841;-101.537;8
+Guadalupe;20.278;-100.951;7
+Guarapo;20.383;-101.411;7
+Guangüitiro;20.443;-101.774;6
+Villas de Guadalupe;20.949;-101.404;6
+Villa de Guadalupe;20.566;-101.382;6
+El Guamúchil;21.325;-99.947;6
+Vergel de Guadalupe;21.451;-100.668;6
+Guadalupe Victoria;21.019;-101.579;5
+Guayabito de Pedroza;20.376;-101.969;5
+Guadalupe;20.654;-100.748;5
+San Guillermo;20.503;-101.364;5
+#MX;Guerrero
+Alcozauca de Guerrero;17.463;-98.384;25
+Guadalupe Victoria;16.756;-98.182;23
+Guayameo;18.304;-101.262;16
+Coahuayutla de Guerrero;18.315;-101.736;15
+Nuevo Guerrero;18.226;-100.526;14
+Colombia de Guadalupe;17.089;-98.759;12
+La Guadalupe;16.688;-98.262;11
+Colonia Guerrero (Los Guajes);17.040;-99.613;9
+Cantón de Guerrero;18.231;-100.542;9
+Santa Elena Guerrero;16.867;-99.335;8
+El Platanar (Santa María Guadalupe el Platanar);17.488;-98.506;7
+El Ejido (Ejido Guerrero);18.504;-99.604;7
+Guadalupe Nogales;17.480;-98.308;7
+El Guayabo;16.939;-99.207;7
+Villa de Guadalupe;17.396;-98.836;6
+Guadalupe Mano de León;16.892;-98.172;6
+El Limón Guadalupe;17.142;-98.239;6
+Rincón del Gallo (San José Guadalupe);18.274;-100.508;6
+El Guayabo;18.159;-100.278;6
+Tecoyame de Guadalupe;17.624;-98.452;6
+Guadalupe Victoria;17.977;-98.386;5
+#MX;Hidalgo
+Guadalupe Victoria;20.033;-98.267;22
+Guadalupe Minerva;20.126;-98.714;20
+Vicente Guerrero;20.171;-99.056;16
+Colonia Guadalupe;19.939;-98.766;12
+Vicente Guerrero (San Javier);19.950;-98.901;11
+Tepehuacán de Guerrero;21.014;-98.841;11
+Colonia Guadalupe los Manantiales;19.983;-99.059;9
+Venta de Guadalupe;20.218;-98.639;8
+San Guillermo la Reforma;20.120;-98.699;8
+Vicente Guerrero;20.204;-98.395;7
+Guerrero;20.367;-99.007;7
+Vicente Guerrero;21.052;-99.312;6
+#MX;Jalisco
+Capilla de Guadalupe;20.827;-102.591;133
+Valle de Guadalupe;21.011;-102.617;45
+Villa Guerrero;21.983;-103.595;39
+Guachinango;20.576;-104.382;18
+Colonia Guadalupana;20.567;-103.219;12
+Guadalupe de Lerma;20.341;-102.361;11
+Ciudad Guzmán [CERESO];19.652;-103.500;11
+Guadalupe Victoria;21.701;-101.618;11
+Unión de Guadalupe;19.910;-103.451;9
+Los Guerrero;20.442;-103.898;7
+Los Guajes;20.086;-104.025;7
+Teocaltitán de Guadalupe;21.142;-102.397;7
+Las Güeras;21.719;-102.110;6
+Los Guayabos;20.401;-102.597;6
+La Puerta de Guamúchil;20.327;-102.542;5
+#MX;Michoacán
+Tanhuato de Guerrero;20.285;-102.328;95
+Caurio de Guadalupe;19.924;-101.861;19
+San Antonio Guaracha;19.946;-102.557;16
+Los Guajes;20.260;-102.143;13
+Romero de Guzmán;20.030;-102.258;12
+Santa Ana de Guerrero (El Cascabel);19.276;-100.441;12
+Colonia de Guadalupe;19.801;-100.916;12
+Ex-Hacienda de Guadalupe;19.784;-101.215;11
+Guándaro;20.193;-101.874;11
+Doctor Miguel Silva (San Guillermo);19.966;-101.174;10
+Vicente Guerrero;19.074;-102.542;9
+Valle de Guadalupe;19.910;-102.138;6
+Guadalupe Victoria;19.778;-100.261;6
+Guanajuatillo;20.336;-101.999;6
+Susupuato de Guerrero;19.215;-100.408;5
+El Guayabito;19.950;-102.444;0
+#MX;México
+Villa Guerrero;18.961;-99.641;95
+Santo Domingo de Guzmán;19.593;-99.780;80
+San Nicolás Guadalupe;19.615;-100.031;59
+Zaragoza de Guadalupe;19.148;-99.646;54
+El Pedregal de Guadalupe Hidalgo;19.253;-99.465;45
+Santa María de Guadalupe;19.821;-99.128;42
+Joquicingo de León Guzmán;19.049;-99.531;40
+Guadalupe Cachi;19.601;-99.825;38
+Colonia Gustavo Baz Prada;19.421;-99.014;33
+Colonia Guadalupe Victoria (La Capilla);19.402;-99.454;23
+Gunyo Poniente (San José Gunyo);20.111;-99.839;21
+Barrio de Guadalupe;19.231;-98.931;21
+Sierra de Guadalupe;19.593;-99.159;20
+Guadalupe Totoltepec;19.348;-99.564;18
+Bobashi de Guadalupe;19.876;-99.912;17
+Colonia Guadalupe Victoria;19.499;-98.919;17
+Guadalupe Coté;19.611;-99.985;16
+San Francisco de Guzmán;19.620;-99.775;16
+Colonia Doctor Gustavo Baz;19.411;-99.922;15
+Ex-Hacienda de Guadalupe;19.809;-98.972;15
+Cañada de Guadarrama;19.313;-99.790;14
+Ejido de Guadalupe;19.637;-99.271;13
+Loma de Guadalupe (La Biznaga);19.652;-99.369;13
+Colonia Guadalupe;19.713;-99.250;12
+La Guadalupana;19.561;-99.895;11
+Colonia Doctor Gustavo Baz;19.013;-99.397;11
+San Simón de Guerrero;19.023;-100.008;10
+Guadalupe Buenavista;19.612;-100.128;10
+Rincón de Guadalupe;19.273;-99.997;10
+Guadalupe Tlapizalco;18.879;-99.611;10
+Ex-Hacienda de Guadalupe;19.247;-98.845;10
+San Mateo (San Mateo Guayatenco);18.633;-100.151;10
+Barrio de Guadalupe;19.601;-99.421;9
+Colonia San Juan de Guadalupe;19.812;-98.993;9
+Guadalupe Victoria;19.232;-99.424;9
+San Antonio Guadalupe;18.904;-99.604;8
+Guadalupe Chico;19.598;-100.134;8
+Colonia Guadalupe Hidalgo;18.969;-98.815;8
+Guarda de Guadalupe;19.741;-100.075;8
+Guadalupe Relinas;19.875;-98.777;7
+Colonia Guadalupe;19.219;-99.688;7
+Barrio de Guadalupe;19.206;-100.117;7
+Loma de Guadalupe;19.297;-99.802;6
+Palmar de Guadalupe;18.905;-99.535;6
+Colonia Guadalupe Victoria;18.760;-99.475;6
+Guadalupe del Río;19.715;-99.888;6
+Gunyo Oriente;20.117;-99.815;6
+Loma de Guadalupe;19.509;-100.001;6
+Puente Caporal (La Guancha);18.902;-99.455;6
+Loma Vicente Guerrero;19.583;-99.653;6
+Barrio de Guadalupe;19.681;-99.815;5
+Guadalupe del Pedregal la Palma;19.677;-100.112;5
+#MX;Nayarit
+Guadalupe Victoria;21.680;-105.328;29
+Rincón de Guayabitos;21.024;-105.268;20
+La Guásima;22.406;-105.388;10
+Vicente Guerrero (El Mogote);22.003;-105.379;6
+#MX;Nuevo León
+Guadalupe;24.894;-99.472;14
+Las Torres de Guadalupe;25.806;-100.623;10
+Centro Habitacional Burócratas de Guadalupe;25.637;-100.153;7
+#MX;Oaxaca
+Vicente Guerrero;16.933;-96.701;138
+Cuilápam de Guerrero;16.996;-96.780;124
+Putla Villa de Guerrero;17.026;-97.928;109
+San Pablo Guilá;16.803;-96.440;43
+San Juan Guichicovi;16.962;-95.094;43
+San Baltazar Guelavila;16.797;-96.303;34
+San Juan Guelavía;16.955;-96.544;30
+Guadalupe Etla;17.173;-96.810;19
+Praxedis de Guerrero;16.720;-96.640;16
+Santa María Guenagati;16.739;-95.354;15
+Guadalupe Hidalgo;17.149;-96.811;12
+Yutanduchi de Guerrero;17.040;-97.298;11
+Guadalupe Victoria;16.896;-95.850;11
+Guixé;16.470;-96.703;10
+Guadalupe Victoria;16.016;-95.888;9
+San Pedro Guegorexe;16.872;-96.673;9
+Guadalupe Ramírez;17.758;-98.165;9
+San Juan Bautista Guelache;17.230;-96.778;9
+Guigubá;16.798;-95.090;8
+Santa María Guelacé;17.001;-96.603;7
+Guadalupe Monteverde;17.505;-97.711;7
+San Juan Guivini;16.100;-96.194;7
+Villa de Guadalupe Victoria;17.070;-97.611;7
+La Guadalupe;16.676;-98.077;7
+Guadalupe del Recreo;17.800;-98.333;6
+Barrio la Guadalupe;16.919;-96.779;6
+Cañada de Guadalupe;16.159;-97.159;6
+La Laguna Guadalupe;17.183;-97.850;6
+Llano de Guadalupe;17.168;-97.623;6
+Plan de Guadalupe;17.216;-97.792;6
+Guigovelaga;16.880;-95.456;5
+Guadalupe Nuevo Centro;16.797;-97.902;5
+Guadalupe de Morelos;17.676;-98.111;5
+San Francisco Guichina;16.473;-96.106;5
+Guelatao de Juárez;17.317;-96.495;5
+Guelaguechi;16.120;-95.296;5
+Guadalupe;16.740;-95.543;5
+Guadalupe Victoria;17.070;-96.034;5
+San José Guelatová de Díaz;16.789;-96.785;5
+#MX;Puebla
+Guadalupe Victoria;19.291;-97.343;100
+Ayotoxco de Guerrero;20.096;-97.410;29
+Guadalupe Zaragoza;19.358;-98.537;28
+Guadalupe Santa Ana;18.091;-98.121;22
+Zozocolco de Guerrero;20.104;-97.569;19
+Guadalupe Enríquez;18.894;-97.588;18
+Guadalupe Sarabia;19.531;-97.428;15
+Guadalupe Victoria;19.560;-97.660;15
+Vicente Guerrero;20.123;-97.654;15
+Guadalupe Libertad;19.188;-97.387;15
+Santa María Guadalupe Tecola;18.906;-98.196;14
+Guadalupe Calderón;18.966;-97.858;11
+Guadalupe Victoria;19.104;-97.606;11
+Guadalupe Morelos;19.026;-97.804;11
+Zoyatla de Guerrero;20.301;-98.129;10
+Fuerte de Guadalupe;19.080;-98.291;10
+Plan de Guadalupe;19.806;-97.551;9
+Vincente Guerrero;19.059;-97.817;9
+Totoltepec de Guerrero;18.226;-97.855;9
+Guadalupe Victoria;18.670;-97.710;9
+Guadalupe Victoria;18.537;-97.845;9
+Guadalupito las Dalias;19.416;-98.526;8
+Mazatzongo de Guerrero;18.287;-96.835;8
+Vicente Guerrero;19.261;-97.230;7
+Guerrero;19.433;-97.688;7
+San José Guerrero;18.994;-97.538;6
+Guadalupe Fresnal;18.770;-97.354;6
+Guadalupe;18.957;-98.155;6
+Guadalupe Piletas;18.818;-97.416;5
+Guadalupe Victoria;19.642;-97.535;5
+#MX;Querétaro
+Guadalupe Septién;20.527;-100.114;26
+Ahuacatlán de Guadalupe;21.215;-99.541;18
+Villa Guerrero;20.697;-99.761;17
+Guadalupe la Venta;20.645;-100.221;9
+Valle de Guadalupe;21.373;-99.200;8
+Guadalupe Primero;20.483;-100.304;7
+Guadalupe el Terrero;20.119;-100.148;7
+Sauz de Guadalupe;21.237;-99.609;6
+Gudiños;20.883;-100.018;5
+#MX;Quintana Roo
+Tixcacal Guardia;19.859;-88.175;7
+Laguna Guerrero;18.690;-88.267;7
+Vicente Guerrero;20.983;-87.492;6
+#MX;San Luis Potosí
+Guadalcázar;22.618;-100.399;12
+Guadalupe Victoria;22.163;-101.070;12
+Villa de Guadalupe;23.374;-100.757;10
+Barrio de Guadalupe;21.233;-98.883;10
+Ranchería de Guadalupe;22.319;-101.201;9
+Guadiana;21.786;-101.002;9
+Barrio de Guadalupe;21.977;-100.046;7
+Las Guapas;21.927;-99.460;7
+El Puente (Ejido Guayabos);21.700;-99.475;6
+Guanajuatito (Cerrito de la Cruz);21.810;-100.760;6
+Guaxcuaco;21.204;-98.879;5
+#MX;Sinaloa
+Guadalupe Victoria;24.299;-107.271;24
+El Guayabo;25.941;-109.140;21
+Heriberto Valdez Romero (El Guayabo);25.941;-109.137;21
+Guasavito;25.553;-108.435;17
+San Pedro Guasave;25.537;-108.456;17
+Gustavo Díaz Ordaz;25.267;-108.096;12
+Las Puentes (Guadalupe Victoria);24.532;-107.541;10
+Vicente Guerrero;25.482;-108.370;8
+La Guásima;22.940;-106.118;7
+Guadalupe;26.621;-108.321;6
+#MX;Sonora
+Guásimas (De Belem);27.886;-110.582;18
+Santa María de Guaymas;28.140;-110.693;15
+Vicente Guerrero;27.538;-109.977;13
+Guaymitas;27.110;-109.438;13
+Loma de Guamúchil;27.611;-109.988;11
+San José de Guaymas;27.987;-110.880;11
+Guadalupe;29.384;-110.449;10
+Guayparín;26.967;-109.647;8
+San Fernando de Guaymas;27.973;-110.712;7
+Las Guayabas;26.898;-109.689;6
+#MX;Tabasco
+Vicente Guerrero;18.389;-92.895;82
+C-32 (Licenciado Francisco Trujillo Gurría);17.968;-93.501;39
+Guatacalca;18.167;-92.978;36
+Guaytalpa;18.215;-93.032;25
+Nueva División del Bayo (Guatemala);17.840;-92.489;16
+Vicente Guerrero;17.513;-92.922;16
+Ignacio Gutiérrez Gómez;18.247;-93.398;13
+Banderas (Guatacalca 2da. Sección);18.152;-92.899;13
+Guayal;17.536;-92.600;10
+Vicente Guerrero;17.767;-91.636;8
+La Guayaba (Alto Amatitán);17.900;-91.818;7
+Francisco Trujillo Gurría;18.214;-93.191;7
+Isla Guadalupe;18.216;-92.943;7
+Guayo 3ra. Sección;18.317;-93.456;5
+#MX;Tamaulipas
+Ciudad Gustavo Díaz Ordaz;26.232;-98.596;115
+Guillermo Zúñiga;24.020;-99.193;70
+Los Guerra;26.391;-99.079;46
+Nueva Ciudad Guerrero;26.564;-99.226;43
+Guadalupe Victoria;24.082;-98.233;23
+Güémez;23.919;-99.006;19
+Guadalupe Victoria;24.075;-99.143;9
+Guadalupe Victoria (El Norteño);25.297;-97.975;9
+Guadalupe;25.926;-97.584;7
+Praxedis Guerrero;22.608;-99.055;5
+#MX;Tlaxcala
+Amaxac de Guerrero;19.347;-98.171;91
+Guadalupe Tlachco;19.329;-98.110;34
+Toluca de Guadalupe;19.469;-97.956;31
+San Marcos Guaquilpan;19.599;-98.629;18
+Guadalupe Hidalgo;19.226;-98.188;13
+Guadalupe Texcalac;19.438;-98.078;12
+Guadalupe Victoria;19.443;-97.946;10
+Guadalupe Victoria;19.233;-98.335;9
+Guadalupe Victoria;19.280;-98.386;9
+Vicente Guerrero;19.422;-98.490;7
+Guadalupe Cuauhtémoc;19.518;-98.239;6
+#MX;Veracruz
+Gutiérrez Zamora;20.453;-97.086;137
+Guadalupe Victoria;19.555;-96.961;61
+Guadalupe;18.817;-96.925;36
+Mesa de Guadalupe;19.563;-96.700;31
+Guayalejo;22.383;-98.483;27
+Guadalupe Victoria;20.167;-96.915;25
+Gutiérrez Zamora;19.724;-97.215;18
+José F. Gutiérrez;18.023;-94.612;14
+Cerro Guzmán;19.236;-96.378;14
+La Colonia Guadalupe;20.344;-97.622;14
+La Guadalupe;20.373;-96.919;13
+La Guadalupe;20.698;-97.640;12
+Vicente Guerrero;17.496;-94.719;12
+Guillermo Prieto;18.160;-94.277;12
+La Guadalupe;18.231;-96.159;11
+Gutiérrez Zamora;21.368;-97.799;10
+Guadalupe Victoria;19.542;-97.278;10
+La Guásima;20.540;-97.251;10
+Gustavo Díaz Ordaz;17.684;-94.330;10
+Vicente Guerrero (Tepetates);19.611;-96.807;9
+La Guadalupana;18.134;-94.521;9
+Vicente Guerrero (El Aguacate);18.227;-95.687;9
+Guzmantla;19.014;-96.923;9
+Puente de Guadalupe;18.742;-97.250;9
+Vicente Guerrero;19.865;-96.902;9
+Guadalupe Victoria;20.262;-97.373;8
+Guadalupe Victoria;20.379;-97.563;8
+Praxedis Guerrero (Kilómetro 18);20.800;-97.312;7
+La Loma de Guadalupe;18.814;-96.821;7
+Donato Guerra;18.828;-97.106;6
+José Guadalupe Rodríguez (Despoblado);19.422;-96.415;6
+Vicente Guerrero;19.918;-97.267;6
+El Guayabal;20.171;-96.874;6
+Manuel Gutiérrez Nájera;19.793;-96.861;6
+Barrio Guadalupe;18.787;-96.873;6
+La Guásima;21.113;-97.838;6
+Ejido Guadalupe Victoria;17.644;-95.089;6
+#MX;Zacatecas
+Ermita de Guadalupe;22.587;-103.032;24
+Estancia de Guadalupe;22.282;-101.658;17
+Rancho Nuevo de Morelos (De Guadalupe);22.341;-101.785;14
+Guanajuatillo;22.714;-102.143;11
+Estación Gutiérrez;23.447;-102.787;10
+Guadalupe Victoria;21.714;-103.011;9
+Norias de Guadalupe;22.270;-102.012;9
+Gualterio;23.586;-103.860;9
+Guadalupe de las Corrientes;23.699;-102.503;7
+Guadalupe de Trujillo;23.070;-103.198;6
+Guadalupe de los Sauces;22.359;-101.445;5
+#MY;Johor
+Felda Gugusan Adela;1.479;104.177;67
+#MY;Kedah
+Guar Chempedak;5.858;100.459;138
+Gunong;6.190;100.341;92
+#MY;Kelantan
+Kampong Gunong;5.717;101.750;58
+#MY;Perak
+Kampung Gula;4.933;100.467;18
+#NG;Adamawa
+Guyuk;9.907;11.928;0
+Gulak;10.805;13.458;0
+#NG;Borno State
+Gudumbali;12.943;13.178;0
+Gubio;12.497;12.781;0
+#NG;Jigawa State
+Guri;12.728;10.420;0
+#NG;Kebbi
+Gulma;12.642;4.355;67
+#NG;Yobe State
+Gujba;11.500;11.934;114
+#NL;Gelderland
+Gulden Bodem;51.994;5.891;12
+#NL;Limburg
+Gulpen;50.816;5.889;36
+Guttecoven;51.015;5.818;13
+#NO;Vestfold
+Gullhaug;59.501;10.252;26
+#PA;Bocas del Toro Province
+Guabito;9.494;-82.612;20
+#PA;Chiriquí Province
+Gualaca;8.530;-82.300;35
+Guarumal;8.348;-82.530;16
+Barrio Guadalupe;8.870;-82.562;10
+Guacá Arriba;8.540;-82.494;8
+Guayabal;8.460;-82.351;6
+Guayabal;8.618;-82.579;2
+Guabal;8.575;-82.537;1
+#PA;Coclé
+Las Guabas;8.388;-80.448;6
+Guabas Arriba;8.468;-80.262;5
+Guzmán;8.523;-80.586;2
+#PA;Colón
+El Guabo;9.085;-80.084;4
+La Boca del Guásimo;9.058;-80.331;0
+#PA;Herrera Province
+Las Guabas;7.911;-80.805;2
+#PA;Los Santos Province
+Guararé;7.820;-80.281;32
+Guararé Arriba;7.808;-80.359;4
+Las Guabas;7.815;-80.502;2
+El Guásimo;7.809;-80.527;2
+Bajos de Güera;7.544;-80.626;0
+Altos de Güera;7.531;-80.621;0
+#PA;Ngöbe-Buglé Comarca
+Guayabito;8.540;-81.482;4
+Güibale;8.514;-81.359;0
+#PA;Panamá
+La Guinea;8.343;-78.930;1
+#PA;Panamá Oeste Province
+Guadalupe;8.861;-79.812;66
+Nuevo Guararé;8.944;-79.719;9
+Guayabito;8.550;-80.013;1
+#PA;Veraguas Province
+Guarumal;7.799;-81.258;5
+Las Guías Abajo;8.198;-80.757;4
+#PE;Cajamarca Department
+Guzmango;-7.385;-78.896;2
+#PE;Ica
+Guadalupe;-13.986;-75.773;0
+#PE;La Libertad
+Guadalupito;-8.950;-78.623;0
+#PE;San Martín Department
+Juan Guerra;-6.583;-76.330;0
+#PH;Autonomous Region in Muslim Mindanao
+Guiong;6.419;122.026;25
+#PH;Bicol Region
+Guinacotan;14.157;122.868;29
+Guruyan;12.739;123.939;27
+Guijalo;13.737;123.868;26
+Gumaus;14.310;122.723;23
+Guinobatan;13.191;123.599;0
+#PH;Cagayan Valley
+San Guillermo;16.725;121.810;39
+Guiddam;18.335;121.466;28
+#PH;Calabarzon
+Gulod;14.345;121.218;58
+Guisguis;13.874;121.519;57
+Gumian;14.710;121.619;37
+Guyam Malaki;14.152;120.861;30
+Guinayangan, Fourth District of Quezon;13.900;122.448;27
+Gulod;13.875;120.634;27
+#PH;Caraga
+Guinabsan;8.898;125.416;44
+Guadalupe;8.583;125.708;34
+#PH;Central Luzon
+Guagua;14.965;120.632;95
+Pulong Gubat;14.859;120.906;47
+Guisguis;15.793;119.977;31
+Gutad;14.927;120.489;26
+Gueset;15.950;120.633;21
+#PH;Central Visayas
+Guadalupe;10.117;123.607;111
+Guindulman;9.763;124.488;47
+Guadalupe;11.004;124.014;41
+Guadalupe;9.724;123.402;30
+Guindarohan;10.261;123.766;26
+Guiwanon;11.197;123.708;24
+Guibodangan;10.115;123.494;22
+Guba;10.313;123.267;22
+#PH;Cordillera
+Guinsadan;16.964;120.868;41
+#PH;Davao Region
+Guihing Proper;6.684;125.353;125
+Gupitan;7.776;125.641;82
+Gumalang;7.208;125.404;43
+#PH;Eastern Visayas
+Guiuan;11.031;125.723;110
+Guirang;11.350;125.117;25
+Guindapunan;11.303;124.706;23
+#PH;Ilocos
+Guiling;15.843;120.615;29
+#PH;Mimaropa
+Guinlo;10.801;119.438;37
+#PH;Northern Mindanao
+Guinisiliban;9.096;124.783;21
+#PH;Soccsksargen
+Guinsang-an;6.465;124.685;38
+#PH;Western Visayas
+Guiljungan;9.980;122.674;149
+Guadalupe;10.454;123.373;111
+Guinticgan;11.564;123.124;75
+Guimbal;10.663;122.323;72
+Guinoaliuan;11.658;122.385;25
+Guintubhan;10.207;122.963;23
+Guisijan;11.093;122.046;22
+#PH;Zamboanga Peninsula
+Gubaan;7.975;123.564;49
+Guipos;7.716;123.322;40
+Guiniculalay;7.656;123.391;21
+Gutalac;7.982;122.405;0
+#PK;Punjab
+Chak Sixty-five A Gugera Distributary;30.819;73.227;94
+#PL;Lubusz
+Gubin;51.950;14.728;166
+#PL;Mazovia
+Guzów;52.116;20.337;11
+#PR;Guayanilla
+Guayanilla;18.019;-66.792;52
+#PR;Gurabo
+Gurabo;18.254;-65.973;90
+#PR;Guánica
+Guánica;17.972;-66.908;92
+#PR;Juana Díaz
+Guayabal;18.081;-66.501;24
+#PT;Braga
+Gualtar;41.565;-8.385;68
+Gueral;41.459;-8.629;26
+Guisande;41.483;-8.446;11
+#PT;Faro
+Guia;37.130;-8.300;42
+#PT;Porto
+Gueifães;41.217;-8.600;120
+Gulpilhares;41.076;-8.637;107
+Guifões;41.197;-8.669;92
+#PY;Alto Paraguay
+Puerto Guaraní;-21.283;-57.925;7
+#PY;Canindeyú
+Salto del Guairá;-24.063;-54.308;74
+#PY;Central Department
+Guarambaré;-25.491;-57.456;91
+#PY;San Pedro Department
+Guajayvi;-24.533;-56.404;22
+#RO;Alba County
+Gura Arieșului;46.430;23.957;5
+#RO;Arad County
+Gurahonţ;46.267;22.350;44
+Gurba;46.468;21.788;14
+#RO;Arges
+Gura Pravăț;45.325;25.129;7
+#RO;Bacău County
+Gura Văii;46.333;26.733;61
+Gura Văii;46.685;26.796;7
+Gutinaș;46.205;26.822;6
+Gura Văii;46.272;26.826;0
+#RO;Bihor County
+Gurbediu;46.794;21.865;12
+Gurani;46.595;22.546;8
+#RO;Botoșani County
+Guranda;47.777;27.068;9
+#RO;Brăila County
+Gulianca;45.431;27.523;5
+#RO;Buzău County
+Gura Teghii;45.483;26.417;38
+Gura Dimienii;45.404;26.759;8
+#RO;Călărași County
+Gurbăneşti;44.383;26.700;16
+#RO;Dolj
+Gubaucea;44.281;23.344;8
+#RO;Dâmbovița County
+Gura Şuţii;44.750;25.517;54
+Gura Ocniței;44.942;25.568;31
+Gura Foii;44.750;25.283;23
+Gura Vulcanei;45.024;25.396;13
+Gulia;44.547;25.873;11
+Gușoiu;45.017;25.450;9
+Gura Bărbulețului;45.121;25.301;6
+#RO;Gorj County
+Gureni;45.112;23.040;5
+#RO;Hunedoara County
+Gurasada;45.955;22.595;4
+#RO;Ialomița County
+Gura Ialomiței;44.716;27.753;14
+#RO;Iași County
+Gura Bâdiliței;47.300;26.750;6
+#RO;Mehedinți County
+Gura Văii;44.667;22.556;16
+#RO;Mureș County
+Gurghiu;46.767;24.850;63
+#RO;Neamț County
+Gura Văii;46.957;26.450;6
+#RO;Olt
+Gura Padinii;43.757;24.316;16
+Gura Căluiu;44.459;24.035;11
+#RO;Prahova
+Gura Viţioarei;45.150;26.033;59
+Gura Vadului;45.050;26.467;25
+Gura Beliei;45.211;25.649;10
+#RO;Sibiu County
+Gura Râului;45.733;23.983;35
+#RO;Suceava
+Gulia;47.412;26.609;18
+Gura Putnei;47.900;25.595;12
+Gura Haitii;47.197;25.264;6
+Gura Solcii;47.741;26.050;5
+#RO;Sălaj County
+Guruslău;47.278;22.983;6
+Someș Guruslău;47.311;23.297;5
+#RO;Teleorman County
+Siliștea Gumești;44.383;25.000;26
+Guruieni;44.058;25.397;12
+#RO;Vaslui County
+Gugești;46.763;27.901;12
+Gușiței;46.459;28.028;9
+Gura Idrici;46.414;27.883;5
+#RO;Vrancea
+Gugeşti;45.567;27.133;65
+Gura Caliţei;45.583;27.017;31
+#RO;Vâlcea County
+Guşoeni;44.733;24.117;19
+Gura Suhașului;45.088;24.299;15
+Gura Văii;45.180;24.366;10
+Gurișoara;45.076;24.221;5
+#RS;Vojvodina
+Gudurica;45.168;21.443;14
+#RU;Arkhangelskaya
+Belush’ya Guba;71.540;52.333;20
+#RU;Bryansk Oblast
+Gulëvka;52.610;32.227;8
+#RU;Buryatiya Republic
+Gusinoye Ozero;51.114;106.261;32
+#RU;Dagestan
+Gubden;42.568;47.566;80
+Gurbuki;42.611;47.601;46
+Gunib;42.387;46.961;26
+#RU;Irkutsk Oblast
+Guran;54.761;100.644;15
+#RU;Kabardino-Balkariya Republic
+Gundelen;43.597;43.172;64
+#RU;Kaliningrad Oblast
+Gur’yevsk;54.773;20.605;115
+#RU;Khabarovsk
+Gurskoye;50.312;138.092;8
+#RU;Krasnodar Krai
+Gubskaya;44.316;40.636;32
+#RU;Kursk Oblast
+Guyevo;51.092;35.269;9
+#RU;Rostov
+Gundorovskiy;46.780;41.897;52
+#RU;Ryazan Oblast
+Gus’-Zheleznyy;55.058;41.166;24
+#RU;Ulyanovsk
+Krasnyy Gulyay;54.028;48.333;31
+#RU;Vladimir Oblast
+Gus’-Khrustal’nyy;55.612;40.650;627
+Gusevskiy;55.662;40.563;35
+#RU;Volgograd Oblast
+Gumrak;48.783;44.382;52
+#RU;Zabaykalskiy (Transbaikal) Kray
+Guney;50.514;114.556;9
+#SE;Halland
+Gullbrandstorp;56.700;12.733;16
+Gullbranna;56.592;12.950;7
+#SE;Kalmar
+Gunnebo;57.717;16.533;10
+Gullringen;57.800;15.700;5
+#SE;Norrbotten
+Guojkkasuoluoj;65.648;18.099;6
+#SE;Skåne
+Gustav Adolf;56.017;14.250;12
+Gualöv;56.050;14.417;5
+#SE;Uppsala
+Gunsta;59.850;17.833;6
+#SE;Västra Götaland
+Gullspång;58.986;14.096;16
+#SE;Östergötland
+Gusum;58.269;16.499;11
+#SN;Dakar
+Bargny Guèdj;14.687;-17.228;512
+#SN;Louga
+Guéoul;15.483;-16.350;80
+#SN;Saint-Louis
+Guédé;16.538;-14.804;56
+#ST;São Tomé Island
+Guadalupe;0.379;6.638;0
+#SV;Ahuachapan
+Guaymango;13.750;-89.842;15
+#SV;Morazan
+Guatajiagua;13.667;-88.200;53
+#SV;San Miguel Department
+Nueva Guadalupe;13.533;-88.350;58
+#SV;San Salvador Department
+Guazapa;13.877;-89.173;110
+#TD;Wadi Fira
+Guéréda;14.517;22.083;66
+#TG;Kara
+Guérin-Kouka;9.691;0.611;96
+#TM;Ahal
+Gulangyrlan;37.932;58.909;9
+#TM;Balkan
+Gulmaç;39.058;55.936;20
+Guwlymaýak;40.247;52.741;19
+#TM;Dasoguz
+Gubadag;42.079;59.950;171
+#TN;Gafsa
+El Guetar;34.336;8.950;141
+#TR;Adana
+Güneri;37.449;35.771;21
+Gürümze;37.987;35.804;6
+#TR;Adıyaman Province
+Gümüşkaya;37.423;38.174;18
+Güzelsu;37.878;38.919;11
+Gürgenli;37.979;38.835;5
+#TR;Afyonkarahisar Province
+Güveççi;38.907;31.298;6
+#TR;Aksaray
+Güzelyurt;38.277;34.372;37
+Güneşli;38.145;33.502;16
+Gücünkaya;38.385;34.133;12
+Gülağaç;38.396;34.346;0
+#TR;Amasya
+Gümüşhacıköy;40.873;35.215;147
+Gümüş;40.840;35.172;0
+#TR;Ankara
+Güdül;40.211;32.246;59
+Güzelhisar;40.063;33.010;10
+Güldarbı;40.158;33.009;6
+Güvem;40.591;32.661;2
+#TR;Antalya
+Gündoğmuş;36.811;32.000;58
+Gültepe;36.817;31.378;22
+Gündoğdu;36.929;30.710;21
+Güzelbağ;36.873;30.788;8
+Günçalı;36.459;29.876;7
+Gümüşkavak;36.546;32.248;6
+Güzören;36.463;30.312;5
+Güzelsu;36.896;31.855;1
+Güzelbağ;36.734;31.898;0
+#TR;Artvin
+Gürgencik;41.288;41.337;10
+#TR;Aydın
+Güzelçamlı;37.713;27.228;80
+Güllübahçe;37.666;27.320;13
+Guduslu;37.763;27.628;6
+#TR;Ağrı
+Gürbulak;39.417;44.354;19
+Güngören;39.588;44.332;8
+Günbuldu;39.487;43.569;6
+Güllüce;39.717;43.767;5
+#TR;Balıkesir
+Gündoğan;40.170;27.631;13
+#TR;Bartın
+Güzelcehisar;41.647;32.204;8
+#TR;Batman
+Gürpınar;38.084;41.427;6
+#TR;Bilecik
+Gülümbe;40.198;29.972;6
+#TR;Bingöl
+Güveçli;38.847;40.524;13
+#TR;Bitlis
+Güzelsu;38.759;42.192;19
+Gümüşdüven;38.980;43.011;5
+#TR;Burdur
+Güney;37.497;29.555;11
+#TR;Bursa Province
+Güllüce;40.032;28.313;8
+#TR;Canakkale
+Güzelyalı;40.042;26.343;16
+Gülpınar;39.533;26.121;12
+Güvemalanı;40.284;27.475;6
+Gündoğdu;40.264;27.093;3
+Gümüşçay;40.282;27.282;0
+#TR;Denizli
+Güney;38.154;29.068;8
+Güzelyurt;37.191;29.386;7
+Gümüşsu;38.239;29.987;0
+#TR;Diyarbakır Province
+Gürbüz;38.379;40.362;56
+Gürpınar;38.199;41.084;8
+Güngeçti;37.904;40.915;8
+#TR;Düzce
+Günbaşı;40.842;31.244;9
+Gümüşpınar;40.821;31.219;9
+Gümüşova;40.847;30.941;0
+#TR;Erzincan
+Gümüşakar;39.794;38.673;0
+#TR;Erzurum
+Güzelhisar;39.829;41.981;10
+#TR;Eskişehir
+Günyüzü;39.383;31.810;0
+#TR;Gaziantep
+Güngürge;37.215;37.469;48
+Gürbaşak;37.251;37.773;6
+Gündoğan;36.877;37.547;5
+#TR;Giresun
+Güce;40.893;38.798;0
+#TR;Hakkâri
+Günyazı;37.290;44.598;15
+Gündeş;37.307;43.447;13
+#TR;Hatay
+Gümüşgöze;36.148;36.133;39
+Günyazı;36.233;36.117;22
+Güneysöğüt;36.174;36.112;7
+Güvenç;36.685;36.423;0
+#TR;Istanbul
+Güngören Merter;41.007;28.888;500
+Gümüşpınar;41.316;28.285;9
+#TR;Iğdır
+Hoca İbrahim Güneş Mahallesi;39.910;43.981;10
+Güllüce;39.896;43.664;9
+Gülpınar;39.787;44.013;9
+#TR;Kahramanmaraş
+Gücük;38.194;37.481;0
+#TR;Kars Province
+Günindi;40.205;43.258;13
+#TR;Kayseri
+Güneşli;38.903;35.627;0
+#TR;Kilis
+Gülbaba;36.835;36.795;9
+Güldüzü;36.868;37.117;8
+#TR;Konya
+Güneysınır;37.269;32.729;0
+#TR;Kütahya
+Gümele;38.961;29.454;8
+#TR;Mardin
+Gülveren;37.488;41.494;22
+Günlüce;37.127;40.562;9
+#TR;Mersin
+Gülnar;36.341;33.399;124
+Günyurdu;37.000;35.100;24
+Güneybahşiş;36.191;32.849;7
+Güzeloluk;36.794;34.083;6
+Güleç;36.106;32.790;6
+#TR;Muğla
+Güvercinlik;37.137;27.582;14
+Güllük;37.240;27.600;0
+#TR;Nevşehir Province
+Gülşehir;38.746;34.625;97
+Gümüşkent;38.826;34.532;0
+#TR;Ordu
+Gülyalı;40.962;38.049;0
+#TR;Rize Province
+Güneysu;40.981;40.605;60
+Güneyce;40.821;40.470;0
+Gündoğdu;41.053;40.607;0
+#TR;Siirt
+Güleçler;37.953;42.539;11
+Gümüşören;37.996;42.713;8
+Gündoğdu;38.091;41.801;5
+#TR;Sinop
+Güzelkent;41.948;34.395;0
+#TR;Sivas
+Gürün;38.722;37.271;127
+#TR;Uşak
+Güllü;38.271;29.105;20
+Güre;38.651;29.167;0
+#TR;Van
+Güzelsu;38.310;43.799;0
+Gürpınar;38.324;43.410;0
+#TR;Zonguldak Province
+Güzelyaka;41.431;32.033;6
+#TR;İzmir Province
+Guzeltepe;38.503;27.073;64
+#TR;Şanlıurfa
+Güneren;36.734;39.089;32
+Gündaş;36.733;38.812;9
+#TR;Şırnak
+Güçlükonak;37.470;41.906;45
+Gülyazı;37.390;42.989;34
+#TW;Taiwan
+Guanshan;23.048;121.163;82
+#US;Alabama
+Gulf Shores;30.246;-87.701;111
+Guntersville;34.358;-86.294;84
+Guin;33.966;-87.915;23
+Gurley;33.776;-86.638;9
+Gurley;34.702;-86.376;8
+#US;Arizona
+Guadalupe;33.371;-111.963;62
+#US;Arkansas
+Gurdon;33.921;-93.154;21
+Guy;35.325;-92.334;7
+#US;California
+Guadalupe;34.972;-120.572;73
+Gustine;37.258;-120.999;58
+Guerneville;38.502;-122.996;45
+#US;Colorado
+Gunbarrel;40.063;-105.171;93
+Gunnison;38.546;-106.925;61
+#US;Connecticut
+Guilford Center;41.282;-72.676;26
+#US;Florida
+Gulfport;27.748;-82.703;123
+Gulf Gate Estates;27.252;-82.515;109
+Gulf Breeze;30.357;-87.164;63
+Gulf Stream;26.494;-80.055;8
+Gun Club Estates;26.675;-80.107;8
+#US;Georgia
+Gumlog;34.492;-83.097;21
+Guyton;32.336;-81.391;19
+#US;Indiana
+Gulivoire Park;41.613;-86.245;30
+#US;Iowa
+Guttenberg;42.786;-91.100;19
+Guthrie Center;41.677;-94.503;15
+#US;Kentucky
+Guthrie;36.648;-87.166;14
+#US;Louisiana
+Gueydan;30.026;-92.508;14
+#US;Maine
+Guilford;45.169;-69.384;9
+#US;Maryland
+Guilford;39.335;-76.618;20
+#US;Michigan
+South Gull Lake;42.388;-85.397;12
+#US;Minnesota
+East Gull Lake;46.408;-94.356;10
+#US;Mississippi
+Gulf Hills;30.430;-88.842;71
+Gulf Park Estates;30.392;-88.761;57
+Guntown;34.443;-88.660;26
+#US;New Jersey
+Guttenberg;40.792;-74.004;117
+#US;Oklahoma
+Guymon;36.683;-101.482;119
+Guthrie;35.879;-97.425;113
+#US;Pennsylvania
+Guilford;39.915;-77.601;21
+Guilford Siding;39.865;-77.612;19
+#US;Texas
+Gun Barrel City;32.335;-96.151;60
+Gunter;32.869;-95.630;17
+Gunter;33.448;-96.747;14
+Guthrie;33.621;-100.323;2
+#US;Utah
+Gunnison;39.155;-111.818;32
+#US;Vermont
+Guildhall;44.565;-71.560;3
+#US;Wyoming
+Guernsey;42.270;-104.742;12
+#UY;Paysandú Department
+Guichón;-32.358;-57.198;51
+#UZ;Qashqadaryo
+G‘uzor Shahri;38.626;66.245;0
+#VE;Anzoátegui
+Valle de Guanape;9.910;-65.674;150
+Guanta;10.235;-64.597;0
+#VE;Barinas
+Santa Cruz de Guacas;7.443;-71.301;0
+Los Guasimitos;8.664;-70.232;0
+Guadarrama;8.535;-68.049;0
+#VE;Carabobo
+Los Guayos;10.189;-67.938;0
+#VE;Guárico
+Guayabal;8.001;-67.397;0
+San José de Guaribe;9.860;-65.813;0
+#VE;Mérida
+Guaraque;8.154;-71.736;0
+
+guratsu;Graz;AT
+guarul jus;Guarulhos;BR
+guaruzha;Guarujá;BR
+guyrajara;Guarujá;BR
+gua lu ya;Guarujá;BR
+guraaruja;Guarujá;BR
+gu li ti ba;Curitiba;BR
+gujiangbage;Gujangbagh;CN
+gu jiang ba ge;Gujangbagh;CN
+guangminglu;Artux;CN
+gunji;Zunyi;CN
+gugou;Zhuzhou;CN
+guhaj;Zhuhai;CN
+guangji;Wuxue;CN
+gu ciu;Quzhou;CN
+guanuan;Guang’an;CN
+guan kou;Guankou;CN
+guanghua;Laohekou;CN
+guangjuen;Guangyuan;CN
+guanujuan;Guangyuan;CN
+guong nguong;Guangyuan;CN
+guang yuan;Guangyuan;CN
+gujuan;Guyuan;CN
+gu yuan;Guyuan;CN
+guwian si;Guyuan;CN
+gu nan;Gunan;CN
+guejang;Guiyang;CN
+guejjan;Guiyang;CN
+guijang;Guiyang;CN
+gujjan;Guiyang;CN
+guyan;Guiyang;CN
+guyyan;Guiyang;CN
+gu iyam;Guiyang;CN
+gu iyanga;Guiyang;CN
+gu iyang si;Guiyang;CN
+gui yang;Guiyang;CN
+guejlin;Guilin;CN
+gujlin;Guilin;CN
+gu ilina;Guilin;CN
+gu ilin si;Guilin;CN
+gui lin;Guilin;CN
+guicheng;Guigang;CN
+guixian;Guigang;CN
+gujgan;Guigang;CN
+gu igang si;Guigang;CN
+gui gang;Guigang;CN
+gukun;Gucun;CN
+gu cun;Gucun;CN
+guanchjou;Guangzhou;CN
+guanchzhou;Guangzhou;CN
+guanczou;Guangzhou;CN
+guand ou;Guangzhou;CN
+guandzhou;Guangzhou;CN
+guandzou;Guangzhou;CN
+guangdzou;Guangzhou;CN
+guangdzov;Guangzhou;CN
+guangjow;Guangzhou;CN
+guangsu;Guangzhou;CN
+guanzhou;Guangzhou;CN
+guong ciu;Guangzhou;CN
+gu angazu;Guangzhou;CN
+guang zhou;Guangzhou;CN
+guanjou;Guangzhou;CN
+guyanjho;Guangzhou;CN
+guichi;Chizhou;CN
+gunkhejong;Gongheyong;CN
+guantanama;Guantánamo;CU
+guatanamo;Guantánamo;CU
+gu antanamo;Guantánamo;CU
+guyantanamo;Guantánamo;CU
+gu long;Köln;DE
+guaiaquil;Guayaquil;EC
+guajakil;Guayaquil;EC
+gu a i akila;Guayaquil;EC
+gua ya ji er;Guayaquil;EC
+guayakiru;Guayaquil;EC
+guiza;Giza;EG
+gurdaka;Hurghada;EG
+guranada;Granada;ES
+gurenada;Granada;ES
+gurasugo;Glasgow;GB
+guate;Guatemala City;GT
+gua de ma la shi;Guatemala City;GT
+gu bang;Kupang;ID
+gu lang da er;Jalandhar;IN
+gu mu xie de bu er;Jamshedpur;IN
+gu mu ne ge er;Jamnagar;IN
+gu mu mu;Jammu;IN
+gu ba er pu er;Jabalpur;IN
+gua liao er;Gwalior;IN
+guragaona;Gurugram;IN
+gurgaon;Gurugram;IN
+gu er gang;Gurugram;IN
+gudaganva;Gurugram;IN
+guleugaon;Gurugram;IN
+guragamo;Gurugram;IN
+guragamva;Gurugram;IN
+guraganv;Gurugram;IN
+guragavam;Gurugram;IN
+guruguramu;Gurugram;IN
+guntouru;Guntur;IN
+guntuleu;Guntur;IN
+gutura;Guntur;IN
+gul barga;Kalaburagi;IN
+gulbarga;Kalaburagi;IN
+gulburga;Kalaburagi;IN
+gu er bo jia;Kalaburagi;IN
+gulabarga;Kalaburagi;IN
+gulbaleuga;Kalaburagi;IN
+gurubaruga;Kalaburagi;IN
+guvahati;Guwahati;IN
+guvakhati;Guwahati;IN
+gu wa ha ti;Guwahati;IN
+gu ahati;Guwahati;IN
+guhati;Guwahati;IN
+guraahati;Guwahati;IN
+guvahatti;Guwahati;IN
+guyahati;Guwahati;IN
+gundupalaijam;Gundupālaiyam;IN
+gurgan;Gorgān;IR
+gurgon;Gorgān;IR
+gumrun;Bandar Abbas;IR
+gumbrun;Bandar Abbas;IR
+gulume si;Kurume;JP
+gule si;Kure;JP
+gulasiki si;Kurashiki;JP
+gumamoto si;Kumamoto;JP
+guang dao;Hiroshima;JP
+gu angaju;Gwangju;KR
+guang zhou;Gwangju;KR
+gunzan;Gunsan;KR
+gui wei shi;Gumi;KR
+guang ming shi;Gwangmyeong;KR
+gur yev;Atyrau;KZ
+gurev;Atyrau;KZ
+guriev;Atyrau;KZ
+guadalupe;Gustavo Adolfo Madero;MX
+gustavo a madero;Gustavo Adolfo Madero;MX
+gutierrez;Tuxtla;MX
+guaxaca;Oaxaca;MX
+guadalakhara;Guadalajara;MX
+guadalaxara;Guadalajara;MX
+gu adalahara;Guadalajara;MX
+gua da la ha la;Guadalajara;MX
+guadarahara;Guadalajara;MX
+guyadalahara;Guadalajara;MX
+gua la deng jia lou;Kuala Terengganu;MY
+guan dan;Kuantan;MY
+gu jin;Kuching;MY
+gusa u;Gusau;NG
+guankajo;Huancayo;PE
+gudzharat;Gujrat;PK
+gudzhrat;Gujrat;PK
+gudzrat;Gujrat;PK
+gujarata pakistana;Gujrat;PK
+gudzhranvala;Gujranwala;PK
+gudzranvala;Gujranwala;PK
+gudzranwala;Gujranwala;PK
+gujranvala;Gujranwala;PK
+gu jie lan wa la;Gujranwala;PK
+gujaranvala;Gujranwala;PK
+gudinya;Gdynia;PL
+gudan sku;Gdańsk;PL
+gudanisuku;Gdańsk;PL
+gunung berapi asuncion;Asunción;PY
+gurozunui;Grozny;RU
+guthenabaraga;Gothenburg;SE
+gurgum;Kahramanmaraş;TR
+guaziantep;Gaziantep;TR
+guebze;Gebze;TR
+gurinzuboro;Greensboro;US
+gurenderu;Glendale;US
+gurenderu;Glendale;US
+gua di lei;Guatire;VE
+guayana;Ciudad Guayana;VE
+gui ya na cheng;Ciudad Guayana;VE
+gui ren shi;Qui Nhon;VN
+guang yi shi;Quảng Ngãi;VN

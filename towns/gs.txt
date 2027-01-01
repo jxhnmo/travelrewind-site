@@ -1,0 +1,25 @@
+#AT;Salzburg
+Gschwandt;47.740;13.402;9
+#AT;Styria
+Gschwendt;47.178;15.572;10
+Gschaid bei Birkfeld;47.352;15.702;8
+#AT;Tyrol
+Gschnitz;47.045;11.351;5
+#AT;Upper Austria
+Gschwandt;47.935;13.846;19
+Gschwandt;47.632;13.617;6
+#CH;Bern
+Gstaad;46.472;7.287;92
+Gsteig;46.665;7.873;9
+#CH;Zurich
+Bülach / Gstückt;47.523;8.549;19
+Uster / Gschwader;47.360;8.714;18
+#DE;Baden-Wurttemberg
+Gschwend;48.933;9.744;51
+#DE;Bavaria
+Gstadt am Chiemsee;47.885;12.418;14
+#IN;Gujarat
+GSFC Complex INA;22.373;73.155;22
+#IT;Trentino-Alto Adige
+Valle di Casies - Gsies;46.768;12.179;21
+

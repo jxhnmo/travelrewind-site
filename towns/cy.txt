@@ -1,0 +1,62 @@
+#AU;Tasmania
+Cygnet;-43.153;147.073;15
+#CA;Quebec
+Saint-Cyrille-de-Wendover;45.933;-72.432;13
+Saint-Cyprien;47.896;-69.020;11
+Saint-Cyrille-de-Lessard;47.018;-70.247;8
+#FR;Auvergne-Rhône-Alpes
+Saint-Cyprien;45.535;4.234;22
+#FR;Bourgogne-Franche-Comté
+Laroche-Saint-Cydroine;47.968;3.485;14
+#FR;Hauts-de-France
+Cysoing;50.569;3.216;43
+#FR;New Aquitaine
+Saint-Cyprien;44.869;1.042;16
+Montmoreau-Saint-Cybard;45.400;0.133;12
+Saint-Cybardeaux;45.768;-0.029;8
+#FR;Occitanie
+Saint-Cyprien-Plage;42.632;3.033;94
+Saint-Cyprien-sur-Dourdou;44.547;2.413;8
+#GB;England
+Newton St Cyres;50.770;-3.591;6
+#GB;Scotland
+Saint Cyrus;56.775;-2.416;11
+#GB;Wales
+Pont Rhyd-y-cyff;51.587;-3.636;15
+Cynwyd;52.959;-3.407;5
+#PL;Lublin
+Cyców;51.299;23.141;12
+#PL;Lubusz
+Cybinka;52.194;14.796;27
+#PL;Silesia
+Cynków;50.562;19.120;12
+#PL;West Pomerania
+Cychry;52.693;14.705;10
+#US;California
+Cypress Village;33.688;-117.759;96
+#US;Florida
+Cypress Lake;26.538;-81.899;118
+Cypress Gardens;27.994;-81.690;89
+Cypress Quarters;27.252;-80.814;12
+#US;Indiana
+Cynthiana;38.188;-87.710;5
+#US;Kansas
+La Cygne;38.350;-94.761;11
+#US;Kentucky
+Cynthiana;38.390;-84.294;64
+#US;Maryland
+Cylburn;39.348;-76.664;22
+#US;New York
+Cypress Hills;40.677;-73.891;549
+#US;Ohio
+Cygnet;41.240;-83.643;6
+#US;Oklahoma
+Cyril;34.896;-98.201;10
+#US;Pennsylvania
+Bala Cynwyd;40.008;-75.234;93
+
+cyu cou;Zhuzhou;CN
+cysi;Cixi;CN
+cyncynaci;Cincinnati;US
+cyandalara;Chandler;US
+cyandlara;Chandler;US

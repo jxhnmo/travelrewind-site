@@ -1,0 +1,11 @@
+#PL;Lower Silesia
+Powstańców Śląskich Wschód;51.092;17.025;115
+#PL;Lublin
+Kąkolewnica Wschodnia;51.905;22.707;7
+#PL;Lubusz
+Wschowa;51.807;16.317;145
+#PL;Silesia
+Biała Wschód;49.834;19.057;29
+
+wshakapatnm;Visakhapatnam;IN
+wschodnia jerozolima;East Jerusalem;PS

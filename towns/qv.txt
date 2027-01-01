@@ -1,0 +1,4 @@
+#IL;Central District
+Qvutsat Yavne;31.816;34.721;10
+
+qvadalaxara;Guadalajara;MX

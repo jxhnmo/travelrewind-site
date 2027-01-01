@@ -1,0 +1,391 @@
+#AF;Paktia
+Zurmat;33.438;69.028;0
+#AM;Shirak
+Zuygaghbyur;41.032;43.874;8
+#AT;Burgenland
+Zurndorf;47.983;17.003;23
+#AU;Northern Territory
+Zuccoli;-12.507;131.007;11
+#BE;Flanders
+Zulte;50.920;3.449;147
+Zutendaal;50.933;5.575;70
+Zuun;50.790;4.277;47
+Zichen-Zussen-Bolder;50.794;5.625;32
+Zuienkerke;51.265;3.155;27
+Zulzeke;50.792;3.571;6
+#BR;Rio de Janeiro
+Zumbi;-22.822;-43.176;20
+#CH;Aargau
+Bad Zurzach;47.588;8.294;43
+Zuzgen;47.525;7.900;9
+#CH;Basel-Landschaft
+Zunzgen;47.449;7.808;26
+#CH;Grisons
+Zuoz;46.602;9.960;12
+#CH;Saint Gallen
+Zuzwil;47.475;9.112;42
+#CH;Solothurn
+Zuchwil;47.202;7.566;93
+Zullwil;47.391;7.600;6
+#CH;Zurich
+Zürich (Kreis 11);47.423;8.522;543
+Zürich (Kreis 3);47.358;8.503;460
+Zürich (Kreis 9);47.382;8.480;449
+Zürich (Kreis 10);47.408;8.501;362
+Zürich (Kreis 7);47.373;8.580;338
+Zürich (Kreis 6);47.392;8.544;300
+Zürich (Kreis 2);47.338;8.521;292
+Zürich (Kreis 9) / Altstetten;47.389;8.485;283
+Zürich (Kreis 12);47.404;8.576;282
+Zürich (Kreis 4) / Aussersihl;47.378;8.521;273
+Zürich (Kreis 3) / Sihlfeld;47.374;8.512;210
+Zürich (Kreis 6) / Unterstrass;47.395;8.537;200
+Zürich (Kreis 11) / Oerlikon;47.408;8.543;179
+Zürich (Kreis 11) / Seebach;47.422;8.548;179
+Zürich (Kreis 11) / Affoltern;47.418;8.512;172
+Zürich (Kreis 10) / Höngg;47.403;8.497;171
+Zürich (Kreis 9) / Albisrieden;47.374;8.490;165
+Zürich (Kreis 2) / Wollishofen;47.340;8.531;161
+Zürich (Kreis 10) / Wipkingen;47.395;8.525;157
+Zürich (Kreis 8);47.355;8.561;155
+Zürich (Kreis 3) / Alt-Wiedikon;47.362;8.515;149
+Zürich (Kreis 4) / Hard;47.383;8.509;130
+Zürich (Kreis 5);47.388;8.522;117
+Zürich (Kreis 12) / Hirzenbach;47.402;8.586;113
+Zürich (Kreis 12) / Schwamendingen-Mitte;47.406;8.572;105
+Zürich (Kreis 4) / Langstrasse;47.378;8.529;104
+Zürich (Kreis 7) / Hottingen;47.370;8.563;99
+Zürich (Kreis 3) / Friesenberg;47.364;8.504;99
+Zürich (Kreis 6) / Oberstrass;47.389;8.550;99
+Zürich (Kreis 5) / Gewerbeschule;47.385;8.530;99
+Zürich (Kreis 7) / Witikon;47.358;8.591;91
+Zürich (Kreis 2) / Enge;47.361;8.531;83
+Zürich (Kreis 7) / Fluntern;47.380;8.561;70
+Zürich (Kreis 7) / Hirslanden;47.362;8.568;68
+Zürich (Kreis 1);47.371;8.542;62
+Zürich (Kreis 8) / Mühlebach;47.357;8.557;56
+Zürich (Kreis 12) / Saatlen;47.411;8.565;52
+Zürich (Kreis 8) / Seefeld;47.355;8.555;50
+Zürich (Kreis 8) / Weinegg;47.352;8.570;50
+Zumikon;47.332;8.623;44
+Zürich (Kreis 4) / Werd;47.372;8.526;39
+Zürich (Kreis 10) / Rütihof;47.414;8.479;33
+Zürich (Kreis 1) / Rathaus;47.372;8.545;31
+Zürich (Kreis 2) / Unter-Leimbach;47.334;8.514;28
+Zürich (Kreis 2) / Mittel-Leimbach;47.325;8.514;19
+Zürich (Kreis 5) / Escher-Wyss;47.391;8.513;18
+Zürich (Kreis 1) / Lindenhof;47.372;8.540;13
+Zürich (Kreis 11) / Schwandenholz;47.425;8.521;11
+Zürich (Kreis 12) / Auzelg;47.415;8.570;11
+Zürich (Kreis 1) / City;47.373;8.536;11
+Buchs / Zürcherstrasse;47.457;8.442;8
+Zürich (Kreis 1) / Hochschulen;47.366;8.546;7
+Zumikon / Fröschgüllen;47.336;8.615;5
+Zürich (Kreis 7) / Looren;47.364;8.594;5
+#CI;Comoé District
+Zuékokoré;6.568;-4.289;47
+#CI;Sassandra-Marahoue
+Zuzua;6.624;-6.478;8
+#CI;Vallée du Bandama District
+Ando-Zumé;7.273;-5.347;15
+Zuenda;7.699;-5.591;11
+#CN;Chongqing
+Zuolan;32.148;108.451;50
+#CN;Fujian
+Zudun;27.652;118.689;0
+#CN;Gansu
+Zuogaimanma;34.997;103.049;59
+Zuogaiduoma;35.056;103.126;39
+Zuojia;33.968;106.405;0
+#CN;Guangdong
+Zumiao;23.025;113.130;0
+#CN;Hainan
+Zuntan;19.814;110.299;0
+#CN;Hebei
+Zunhua;40.186;117.959;0
+#CN;Henan
+Zunhuadian;33.706;113.401;0
+#CN;Hubei
+Zuoling;30.533;114.600;0
+#CN;Jiangxi
+Zuofang;27.823;116.751;0
+Zuoli;29.424;116.197;0
+Zuolong;27.314;115.409;0
+#CN;Shaanxi
+Zuitou;34.062;107.313;0
+Zu’an;34.096;108.484;0
+#CN;Shandong
+Zuocun;37.060;119.942;0
+#CN;Shanxi
+Zuhu;39.732;112.031;0
+#CN;Tibet
+Zuobude;28.003;86.303;0
+#CN;Zhejiang
+Zuoxi;27.630;119.379;0
+Zuocun;29.326;120.498;0
+Zuokou;29.731;119.045;0
+#CZ;Olomouc Region
+Žulová;50.309;17.099;11
+#CZ;Zlín
+Zubří;49.466;18.092;56
+#DE;Baden-Wurttemberg
+Zuzenhausen;49.296;8.823;21
+#DE;Bavaria
+Zusmarshausen;48.400;10.599;64
+Zusamaltheim;48.531;10.636;13
+#DE;Lower Saxony
+Zuckerberg;52.241;10.533;10
+#DE;Mecklenburg-Vorpommern
+Zurow;53.864;11.614;14
+Züssow;53.977;13.549;13
+#DE;North Rhine-Westphalia
+Zündorf;50.868;7.047;117
+#DE;Rheinland-Pfalz
+Züsch;49.650;7.000;7
+#EC;Cotopaxi
+Zumbahua;-0.961;-78.898;0
+#EC;Morona-Santiago Province
+Zuña;-2.188;-78.359;0
+#EH;
+Zug;21.565;-14.104;8
+#ES;Andalusia
+Zújar;37.543;-2.842;26
+Zurgena;37.342;-2.040;23
+Zuheros;37.543;-4.315;8
+Zufre;37.833;-6.333;0
+#ES;Aragon
+Zuera;41.868;-0.790;61
+#ES;Basque Country
+Zumarraga;43.089;-2.314;98
+Zumaia;43.295;-2.253;88
+#ES;Cantabria
+Zurita;43.343;-3.995;10
+#ES;Castille and León
+Zuñeda;42.605;-3.226;1
+#ES;Navarre
+Zudaire;42.773;-2.134;8
+Zubieta;43.125;-1.742;3
+Zugarramurdi;43.270;-1.541;2
+Zúñiga;42.692;-2.300;2
+#ES;Valencia
+Zucaina;40.117;-0.417;2
+#FR;Grand Est
+Obermodern-Zutzendorf;48.850;7.533;15
+#FR;Hauts-de-France
+Zutkerque;50.853;2.068;17
+Zuydcoote;51.061;2.493;17
+Zudausques;50.749;2.148;6
+#GT;Quetzaltenango
+Zunil;14.785;-91.483;141
+#GT;Suchitepeque
+Zunilito;14.613;-91.510;27
+#HN;Copán Department
+La Zumbadora;15.014;-88.901;11
+#HR;Vukovar-Srijem
+Županja;45.078;18.698;92
+#HR;Zagreb County
+Žumberak;45.767;15.415;0
+#HU;Budapest
+Zugló;47.518;19.105;1300
+#HU;Pest County
+Zugliget;47.510;18.971;14
+#IL;Southern District
+‘En Ẕurim;31.695;34.719;9
+#IR;Isfahan
+Zūdān;32.441;51.579;11
+#IR;Razavi Khorasan
+Zūrābād;36.735;57.342;19
+#IR;South Khorasan Province
+Zūl;33.612;59.117;8
+#IT;Calabria
+Zungri;38.657;15.984;17
+Zumpano;39.311;16.293;3
+#IT;Campania
+Zuni;41.217;14.131;59
+Zungoli;41.128;15.203;8
+#IT;Friuli Venezia Giulia
+Zugliano-Terenzano-Cargnacco;46.008;13.217;37
+Zuglio;46.458;13.026;5
+#IT;Liguria
+Zuccarello;44.110;8.118;3
+#IT;Lombardy
+Fontane-Zurane-Gresine;45.633;10.047;48
+#IT;Molise
+Largo Zullo-Sterparo;41.519;14.591;5
+#IT;Piedmont
+Gerbole-Zucche;44.986;7.517;26
+Zumaglia;45.594;8.089;7
+Zubiena;45.493;7.996;3
+#IT;Trentino-Alto Adige
+Zuclo;46.034;10.751;3
+#IT;Veneto
+Zugliano;45.730;11.524;32
+#MK;Demir Hisar
+Žurče;41.283;21.234;5
+#MT;Western
+Żurrieq;35.830;14.476;110
+#MX;Guerrero
+Zumpango;17.934;-98.683;11
+#MX;Jalisco
+San Martín de Zula;20.409;-102.728;24
+Santa Clara de Zula;20.407;-102.719;5
+#MX;Michoacán
+Zurumbeneo;19.700;-101.011;31
+#MX;México
+Zumpahuacán;18.916;-99.566;44
+Zumpahuacán;18.841;-99.586;41
+Santiago Zula;19.219;-98.890;23
+#MX;Nuevo León
+General Zuazua;25.896;-100.108;99
+#MX;Tabasco
+Zunú y Patastal;17.473;-92.813;7
+#MX;Tamaulipas
+Guillermo Zúñiga;24.020;-99.193;70
+#MX;Tlaxcala
+Zumpango;19.558;-98.224;13
+#NG;Zamfara State
+Zurmi;12.777;6.784;0
+#NL;Drenthe
+Zuidlaren;53.094;6.682;39
+#NL;Friesland
+Zuiderburen;53.173;5.843;58
+#NL;Gelderland
+Zuilichem;51.809;5.136;12
+#NL;Groningen
+Zuidhorn;53.247;6.403;71
+Zuidbroek;53.163;6.861;23
+Zuidwolde;53.263;6.592;9
+#NL;North Brabant
+Zundert;51.472;4.656;68
+Klein-Zundert;51.481;4.654;13
+#NL;North Holland
+Amsterdam-Zuid;52.347;4.877;1444
+Amsterdam-Zuidoost;52.307;4.972;879
+Zuid-Scharwoude;52.687;4.808;69
+Zuidoostbeemster;52.517;4.946;45
+Velsen-Zuid;52.460;4.650;39
+Santpoort-Zuid;52.421;4.631;34
+Anjeliersbuurt-Zuid;52.377;4.882;29
+Zuiderkerkbuurt;52.369;4.899;16
+Utrechtsebuurt-Zuid;52.362;4.899;12
+Spuistraat-Zuid;52.372;4.889;8
+Leidsegracht-Zuid;52.367;4.886;7
+Marnixbuurt-Zuid;52.367;4.879;7
+Zuidschermer;52.585;4.779;7
+Zuidermeer;52.664;4.983;6
+#NL;Overijssel
+Zuid-Berghuizen;52.301;6.933;40
+Zuidveen;52.778;6.107;6
+#NL;South Holland
+Zuidwijk;51.875;4.485;125
+Zuid-Beijerland;51.751;4.368;27
+Kop van Zuid;51.906;4.487;22
+Zuidhoven;51.796;4.671;10
+Zuidbuurt;52.108;4.504;7
+Zuidzijde;52.080;4.772;7
+#NL;Utrecht
+Leusden-Zuid;52.117;5.406;52
+Oud-Zuilen;52.127;5.068;6
+#NL;Zeeland
+Zuiddorpe;51.235;3.904;10
+#PE;Cuzco Department
+Zurite;-13.455;-72.256;0
+#PE;Loreto
+Zúngaro Cocha;-3.830;-73.356;8
+#PL;Lesser Poland
+Zubrzyca Górna;49.562;19.650;30
+Żurowa;49.826;21.169;23
+Zubrzyca Dolna;49.527;19.673;17
+#PL;Lower Silesia
+Żukowice;51.673;15.983;9
+#PL;Mazovia
+Żuromin;53.066;19.909;90
+#PL;Pomerania
+Żukowo;54.342;18.365;65
+#PL;Subcarpathia
+Żurawica;49.823;22.789;47
+Żurawiczki;50.014;22.499;12
+#PS;West Bank
+Zubūbah;32.543;35.223;21
+Az Zubaydāt;32.173;35.530;14
+Rosh Ẕurim;31.668;35.126;11
+#RO;Ilfov
+Zurbaua;44.490;25.914;9
+#RS;Central Serbia
+Zuce;44.698;20.555;20
+Žujince;42.316;21.702;13
+#RU;Altai Krai
+Zudilovo;53.493;83.894;31
+#RU;Dagestan
+Zubutli-Miatli;43.202;46.809;49
+#RU;Kirov Oblast
+Zuyevka;58.402;51.132;120
+#RU;Mordoviya Republic
+Zubova Polyana;54.078;42.836;101
+#RU;Tver Oblast
+Zubtsov;56.175;34.589;74
+#RU;Vologda Oblast
+Zubovo;60.318;36.971;22
+#SI;Municipality of Žužemberk
+Žužemberk;45.834;14.928;11
+#SK;Banská Bystrica Region
+Župkov;48.525;18.630;8
+#SK;Prešov Region
+Župčany;49.012;21.159;18
+#SK;Trenčín Region
+Zubák;49.150;18.216;8
+#SK;Žilina Region
+Zubrohlava;49.445;19.512;24
+Zuberec;49.262;19.615;19
+#SY;Idlib
+Abū az̧ Z̧uhūr;35.741;37.045;0
+#TR;Antalya
+Zümrütova;36.603;29.808;8
+#TR;Kars Province
+Zuvar;40.157;43.131;9
+#UA;Crimea
+Zuya;45.054;34.322;62
+#UA;Donetsk
+Zuhres-2;48.020;38.298;80
+Zuyivka;48.060;38.249;33
+#UA;Lviv
+Zubra;49.764;24.051;40
+#UA;Poltava
+Zuivtsi;50.177;33.753;13
+Zubivka;50.016;33.699;11
+#UA;Ternopil
+Zubrets;48.989;25.291;16
+#UA;Zhytomyr Oblast
+Mala Zubivshchyna;50.939;28.838;6
+Zubrynka;50.612;28.305;6
+#US;Minnesota
+Zumbrota;44.294;-92.669;34
+#US;New Mexico
+Zuni Pueblo;35.073;-108.851;63
+#XK;Mitrovica
+Zubin Potok;42.914;20.690;149
+#YE;Al Hudaydah
+Az Zuhrah;15.724;42.996;0
+
+zuazeiro do norte;Juazeiro do Norte;BR
+zundiajus;Jundiaí;BR
+zuis de fora;Juiz de Fora;BR
+zuerich;Zürich;CH
+zuerigh;Zürich;CH
+zuerih;Zürich;CH
+zuric;Zürich;CH
+zurigh;Zürich;CH
+zurigo;Zürich;CH
+zuriko;Zürich;CH
+zurique;Zürich;CH
+zurych;Zürich;CH
+zurih;Zürich;CH
+zunji;Zunyi;CN
+zun yi;Zunyi;CN
+zuo zhi cheng;Georgetown;GY
+zuo shi bao;Sasebo;JP
+zuo he;Saga;JP
+zu li;Adachi;JP
+zuriten;Zliten;LY
+zumbawanga;Sumbawanga;TZ
+zumbayanga;Sumbawanga;TZ

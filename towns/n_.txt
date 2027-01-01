@@ -1,0 +1,30 @@
+#CI;Vallée du Bandama District
+N Gotran;7.666;-5.533;7
+
+n yukvina;Neuquén;AR
+n jukasl;Newcastle;AU
+n yukaisala;Newcastle;AU
+n yukesala;Newcastle;AU
+n tamo;Brazzaville;CG
+n ingchi;Nyingchi;CN
+n yingaci;Nyingchi;CN
+n yurnabarga;Nuremberg;DE
+n jukasl;Newcastle upon Tyne;GB
+n yukesala apona ta ina;Newcastle upon Tyne;GB
+n ju deli;New Delhi;IN
+n jala;Nyala;SD
+n yala;Nyala;SD
+n dj amena;N'Djamena;TD
+n ju orlean;New Orleans;US
+n yu orlins;New Orleans;US
+n yu orliyansa;New Orleans;US
+n yasabhila;Nashville;US
+n yasbhila;Nashville;US
+n yasbhilla;Nashville;US
+n ju saut memfis;New South Memphis;US
+n juark;Newark;US
+n yu arka;Newark;US
+n yurka;Newark;US
+n ju jork;New York City;US
+n yuyorka;New York City;US
+n jukasl;Newcastle;ZA

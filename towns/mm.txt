@@ -1,0 +1,23 @@
+#BW;Central
+Mmadinare;-21.877;27.752;132
+#BW;Kgatleng
+Mmathubudukwane;-24.600;26.433;22
+#BW;Kweneng
+Mmankgodi;-24.726;25.650;74
+Mmokolodi;-24.701;25.819;6
+#BW;Ngwaketsi
+Mmathete;-25.322;25.269;54
+#CM;North-West
+Mme-Bafumen;6.333;10.233;61
+#ID;East Nusa Tenggara
+Mmaaf;-9.677;124.700;0
+#ZA;Mpumalanga
+Mmametlhake;-25.112;28.553;94
+#ZA;North West
+Mmabatho;-25.850;25.633;768
+
+mmbay;Mumbai;IN
+mmbyy;Mumbai;IN
+mmbasa;Mombasa;KE
+mmfys;Memphis;US
+mmpys;Memphis;US

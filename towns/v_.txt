@@ -1,0 +1,6 @@
+
+
+v redonda;Volta Redonda;BR
+v ent jan;Vientiane;LA
+v etjen;Việt Yên;VN
+v et tri;Việt Trì;VN

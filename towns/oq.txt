@@ -1,0 +1,20 @@
+#ES;Castille and León
+Oquillas;41.831;-3.706;1
+#MX;Chiapas
+Oquem;16.724;-92.479;8
+#MX;Sonora
+Oquitoa;30.742;-111.734;4
+#US;Illinois
+Oquawka;40.932;-90.947;13
+#US;Utah
+Oquirrh;40.630;-112.034;117
+#UZ;Andijan Region
+Oqoltin;40.746;71.700;0
+#UZ;Karakalpakstan
+Oqmang‘it;42.599;59.534;0
+#UZ;Samarqand Region
+Oqtosh Shahri;39.927;65.930;0
+#UZ;Tashkent Region
+Oqqo‘rg‘on;40.877;69.046;119
+
+oqmasjid;Simferopol;UA

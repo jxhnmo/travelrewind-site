@@ -1,0 +1,104 @@
+#AM;Kotayk
+Nor Gyugh;40.265;44.655;18
+#AM;Lori
+Gyulagarak;40.965;44.471;16
+#AU;New South Wales
+Gymea;-34.036;151.085;75
+Gymea Bay;-34.052;151.088;67
+#AZ;Baki
+Gyurgyan;40.397;50.337;7
+#BG;Smolyan
+Gyovren;41.663;24.376;10
+#CN;Qinghai
+Gyobrag;32.567;96.155;0
+Gyairong;33.270;96.422;0
+Gyimkar;32.818;100.280;0
+Gyangqai;34.167;100.400;0
+#CN;Tibet
+Gyigang;28.667;97.517;0
+Gyangkar;28.400;87.800;0
+Gyamotang;31.533;95.433;0
+Gyamco;29.847;89.186;0
+#DE;Lower Saxony
+Gyhum;53.220;9.310;25
+#FR;Bourgogne-Franche-Comté
+Gy;47.406;5.812;10
+#FR;Centre-Val de Loire
+Gy-les-Nonains;47.947;2.851;6
+Gy-en-Sologne;47.344;1.582;5
+#FR;Grand Est
+Gyé-sur-Seine;48.030;4.429;5
+#GR;Central Macedonia
+Néo Gynaikókastro;40.921;22.747;8
+#GR;Epirus
+Gymnótopos;39.290;20.904;6
+#GR;Peloponnese
+Gýtheio;36.755;22.564;43
+#HU;Budapest
+Gyárdűlő;47.476;19.120;75
+#HU;Győr-Moson-Sopron
+Győrújbarát;47.606;17.649;46
+Győrszemere;47.553;17.564;30
+#HU;Heves County
+Gyöngyössolymos;47.817;19.936;32
+Gyöngyöspata;47.815;19.789;27
+Gyöngyöshalász;47.742;19.929;26
+Gyöngyöstarján;47.814;19.867;25
+#HU;Szabolcs-Szatmár-Bereg
+Gyulaháza;48.133;22.117;21
+#HU;Tolna County
+Gyönk;46.556;18.477;21
+#HU;Zala County
+Gyenesdiás;46.771;17.287;28
+#IN;Bihar
+Gyan Chak;25.550;85.242;34
+#IN;Sikkim
+Gyalshing;27.290;88.258;40
+#KR;Chungcheongnam-do
+Gyuam;36.275;126.884;0
+#KR;Incheon
+Gyodong;37.783;126.281;0
+#KR;Jeollanam-do
+Gyeombaek;34.830;127.152;0
+#MM;Mandalay Region
+In Gyin Thay Taw;21.042;95.453;12
+#MM;Yangon
+Shwe Hle Gyaung;16.661;95.861;48
+Ale Gyaung;16.589;95.868;32
+Gyaung Waing Gyi;16.785;96.093;23
+#NL;Friesland
+Gytsjerk;53.243;5.895;22
+#SE;Örebro
+Gyttorp;59.505;14.967;7
+#SK;Košice Region
+Gyňov;48.589;21.304;7
+#TM;
+Gyzylgaýa;40.621;55.467;10
+#TM;Balkan
+Gyzylbaýyr;38.220;55.653;35
+Gyzylymam;38.147;56.040;14
+Gyzylsuw;39.798;53.012;9
+#TM;Lebap
+Gyzylgaýa;38.796;63.917;43
+#TR;Mardin
+Gyundyukoru;37.142;40.501;15
+#US;Colorado
+Gypsum;39.647;-106.952;69
+
+gylang;Geelong;AU
+gylwng;Geelong;AU
+gyandzha;Ganja;AZ
+gyanja;Ganja;AZ
+gytynw;Gatineau;CA
+gynyng;Jining;CN
+gylyn;Jilin;CN
+gybwty;Djibouti;DJ
+gyjwn;Gijón;ES
+gygygh;Jijiga;ET
+gyoto si;Kyoto;JP
+gyeongseong;Seoul;KR
+gyeongsan;Gyeongsan-si;KR
+gylgyt;Gilgit;PK
+gydanysg;Gdańsk;PL
+gyta;Geita;TZ
+gylbrt;Gilbert;US

@@ -1,0 +1,16 @@
+#HU;Budapest
+Budapest XXII. kerület;47.427;19.040;505
+Budapest XXIII. kerület;47.398;19.115;204
+#IT;Lombardy
+Sotto il Monte Giovanni XXIII;45.706;9.503;33
+
+xxttawa;Ottawa;CA
+xx ran;Oran;DZ
+xxl lex rum;Eluru;IN
+xxch;Osh;KG
+xxslo;Oslo;NO
+xxm skh;Omsk;RU
+xxm de xr man;Omdurman;SD
+xxstin;Austin;US
+xxk s nard;Oxnard;US
+xxy then ha ke;Kariega;ZA

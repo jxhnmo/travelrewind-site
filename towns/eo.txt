@@ -1,0 +1,9 @@
+#FR;Provence-Alpes-Côte d'Azur
+Éoures;43.300;5.522;15
+#US;Missouri
+Eolia;39.236;-91.008;5
+
+eoeoldwosseu si;Ordos;CN
+eobing;Irving;US
+eopeoweseuteusaideu;Upper West Side;US
+eobain;Irvine;US

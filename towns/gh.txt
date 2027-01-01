@@ -1,0 +1,354 @@
+#AF;Badakhshan
+Ghurayd Gharamē;36.522;70.791;0
+#AF;Baghlan
+Ḩukūmatī Dahanah-ye Ghōrī;35.906;68.489;33
+#AF;Herat
+Ghōriyān;34.345;61.493;0
+#AF;Parwan
+Ghulām ‘Alī;34.951;69.229;0
+#AF;Takhar
+Khwājah Ghār;37.066;69.421;0
+#AM;Aragatsotn
+Ghazaravan;40.346;44.333;6
+#AM;Ararat
+Ghukasavan;40.124;44.416;23
+#AM;Shirak
+Gharibjanyan;40.740;43.804;9
+Ghazanchi;41.073;43.840;8
+#BD;Khulna Division
+Ghona;23.227;89.181;13
+#BE;Wallonia
+Ghlin;50.473;3.903;85
+Ghoy;50.728;3.810;11
+Ghislenghien;50.657;3.878;8
+Villers-Saint-Ghislain;50.430;4.040;7
+#CI;Lacs District
+Ghegbessou;7.105;-4.935;13
+#EH;
+Bir Ghandouz;22.053;-16.748;46
+Agti el Ghazi;26.416;-14.184;6
+#FR;Corsica
+Ghisonaccia;42.016;9.405;35
+#FR;Hauts-de-France
+Ghyvelde;51.053;2.526;31
+#GM;Western
+Ghana Town;13.384;-16.766;15
+#ID;East Java
+Buduan Ghejeh;-7.739;113.727;0
+#IL;Jerusalem
+Abū Ghaush;31.806;35.109;88
+#IL;Northern District
+Shibli–Umm al-Ghanam;32.691;35.401;60
+Ghajar;33.271;35.623;27
+#IN;Bihar
+Ghāzīpur;25.098;86.660;113
+Ghoga;25.217;87.157;38
+Chak Abdul Ghani;25.856;85.737;26
+#IN;Chhattisgarh
+Gharghoda;22.174;83.352;95
+#IN;Delhi
+Ghitorni;28.495;77.144;149
+Gheora;28.694;77.002;69
+#IN;Gujarat
+Ghogha;21.688;72.276;122
+Ghanteshvar;22.336;70.753;59
+#IN;Haryana
+Ghatal Mahaniawas;28.221;76.841;60
+Bir Ghaghar;30.709;76.889;49
+#IN;Himachal Pradesh
+Ghumārwīn;31.442;76.715;79
+Sarka Ghāt;31.699;76.735;47
+#IN;Jammu and Kashmir
+Gho Brāhmanān de;32.556;74.954;40
+Ghomanhasan;32.722;74.735;39
+#IN;Jharkhand
+Ghāghrā;23.267;84.553;86
+#IN;Madhya Pradesh
+Ghaura;24.506;79.078;133
+Ghogaon;21.916;75.747;111
+Ghoradongri;22.124;78.000;97
+Ghansor;22.660;79.950;71
+#IN;Punjab
+Bhulath Gharbi;31.543;75.508;107
+Ghagga;30.020;76.104;102
+Ghanaur;30.331;76.612;70
+Ghoh;32.330;75.675;69
+Ghanaula;31.025;76.603;49
+#IN;Telangana
+Ghanpur;17.850;79.367;127
+#IN;Uttar Pradesh
+Ghiror;27.189;78.793;140
+Ghorāwal;24.755;82.780;75
+Aam Ghat;26.478;83.885;10
+#IR;East Azerbaijan
+Ghelmānsarāy;38.303;45.118;5
+#IR;Fars
+Gheyb-e Elahī;27.599;53.035;7
+#IR;Golestan
+Gaz-e Gharbī;36.741;53.959;19
+#IR;Isfahan
+Gharghan;32.905;50.367;7
+#IR;Kermanshah Province
+Kerend-e Gharb;34.284;46.242;78
+#IR;Khuzestan
+Gheyzānīyeh;31.222;49.177;28
+#IR;Markazi
+Gharqābād;35.109;49.832;54
+#IR;Māzandarān
+Sorkhrūd-e Gharbī;36.679;52.452;67
+#IR;Tehran
+Chenār-e Gharb;35.698;51.962;6
+#IT;Emilia-Romagna
+Fosso Ghiaia;44.355;12.254;13
+Ghiardo;44.666;10.505;6
+#IT;Friuli Venezia Giulia
+Ghirano;45.845;12.565;9
+#IT;Lombardy
+Ghisalba;45.594;9.758;58
+Ghiaie;45.682;9.581;16
+Ghirla;45.925;8.822;8
+#IT;Piedmont
+Ghemme;45.599;8.420;35
+Ghiffa;45.953;8.604;22
+Ghiare-Madonna;44.808;8.374;13
+Ghislarengo;45.529;8.385;8
+Ghevio;45.782;8.503;5
+#IT;Sardinia
+Ghilarza;40.121;8.836;45
+#IT;The Marches
+Ghetto di Trebbiantico;43.876;12.949;5
+#IT;Tuscany
+Piano di Coreglia-Ghivizzano;44.033;10.517;34
+#IT;Veneto
+Villanova del Ghebbo Canton;45.059;11.643;16
+#JO;Amman
+Rujm ash Shāmī al Gharbī;31.837;36.005;0
+#JO;Karak
+Ghawr al Mazra‘ah;31.266;35.517;0
+#LY;Az Zawiyah
+Bi’r al Ghanam;32.309;12.569;42
+#LY;Ghat
+Ghat;24.963;10.180;146
+#LY;Nalut
+Ghadames;30.134;9.501;121
+#MA;Fes-Meknes
+Ghafsaï;34.628;-4.913;69
+Ghouazi;34.477;-5.302;0
+#MA;Marrakesh-Safi
+Sidi Abdallah Ghiat;31.523;-7.833;0
+#MD;Chișinău Municipality
+Ghidighici;47.094;28.773;52
+#MD;Floreşti
+Ghindești;47.855;28.377;21
+#MD;Orhei
+Ghetlova;47.375;28.531;9
+#MR;Tagant
+El Ghayra;17.198;-12.240;72
+El Ghediya;17.828;-11.579;17
+#MR;Trarza
+Ghouba;16.628;-15.955;6
+#MT;Eastern
+Hal Gharghur;35.924;14.451;29
+#NP;Lumbini Province
+Ghorahi;28.043;82.486;0
+#PK;Balochistan
+Alik Ghund;30.490;67.522;76
+#PK;Sindh
+Kario Ghanwar;24.808;68.605;57
+#PS;West Bank
+Dayr al Ghuşūn;32.352;35.077;92
+Al Lubban al Gharbī;32.035;35.039;15
+An Nazlah al Gharbīyah;32.403;35.085;9
+Ţūrah al Gharbīyah;32.469;35.152;9
+Dayr Ghazālah;32.496;35.351;9
+#QA;Al Khor
+Al Ghuwayrīyah;25.829;51.246;23
+#QA;Baladiyat ad Dawhah
+Al Ghānim;25.280;51.540;190
+Al Hilāl al Gharbīyah;25.259;51.531;155
+#RO;Alba County
+Ghirbom;46.035;23.723;7
+#RO;Arad County
+Ghioroc;46.150;21.583;40
+#RO;Bacău County
+Ghimeş-Făget;46.583;26.067;52
+Ghimeș;46.568;26.089;13
+Gheorghe Doja;46.378;26.962;11
+#RO;Bihor County
+Ghiorac;46.713;21.683;19
+Ghighișeni;46.551;22.431;10
+Ghenetea;47.389;22.398;8
+#RO;Bistrița-Năsăud County
+Ghinda;47.136;24.574;6
+#RO;Botoșani County
+Ghireni;48.152;26.887;7
+#RO;Brașov County
+Ghimbav;45.667;25.500;50
+#RO;Buzău County
+Gherăseni;45.026;26.791;32
+Ghergheasa;45.267;27.200;27
+#RO;Caraș-Severin County
+Gherteniș;45.433;21.581;11
+#RO;Cluj County
+Mintiu Gherlii;47.050;23.950;38
+Fizeşu Gherlii;47.017;23.983;26
+Gheorghieni;46.714;23.689;12
+Ghirolt;47.039;23.785;5
+#RO;Constanța County
+Ghindăreşti;44.650;28.033;27
+#RO;Covasna County
+Ghelinţa;45.950;26.233;47
+Ghidfalău;45.900;25.850;26
+#RO;Dolj
+Ghindeni;44.212;23.923;19
+Ghizdăvești;44.058;24.108;11
+Ghercești;44.356;23.897;9
+Ghidici;43.891;23.195;0
+#RO;Dâmbovița County
+Ghirdoveni;44.941;25.674;33
+Gheboaia;44.802;25.749;23
+Gheboieni;44.987;25.307;16
+Ghinești;44.748;25.553;11
+Ghimpați;44.655;25.794;10
+Ghergani;44.636;25.723;8
+Gherghești;44.681;25.309;6
+#RO;Galați County
+Ghidigeni;46.050;27.500;63
+#RO;Giurgiu County
+Ghimpați;44.196;25.783;27
+Ghizdaru;43.931;25.882;7
+Ghionea;44.483;25.803;5
+#RO;Hunedoara County
+Ghelari;45.717;22.783;17
+#RO;Ialomița County
+Gheorghe Doja;44.616;27.187;26
+Gheorghe Lazăr;44.633;27.450;25
+Sfântu Gheorghe;44.650;26.833;22
+#RO;Ilfov
+Ghermănești;44.688;26.150;18
+#RO;Mureș County
+Ghindari;46.500;24.917;50
+Gheorghe Doja;46.467;24.500;28
+Gheja;46.447;24.065;14
+#RO;Neamț County
+Gherăeşti;47.017;26.817;64
+Ghindăoani;47.110;26.339;25
+Ghigoiești;46.983;26.577;6
+Gherăeștii Noi;47.017;26.817;5
+#RO;Olt
+Ghioca;44.317;24.733;38
+Ghimpețeni;44.281;24.775;12
+Ghimpați;44.154;24.427;10
+Ghimpețenii Noi;44.299;24.791;6
+#RO;Prahova
+Gherghiţa;44.800;26.267;40
+Ghioșești;45.242;25.627;35
+Gheaba;45.309;26.006;29
+Ghighiu;44.898;26.082;8
+#RO;Satu Mare County
+Gherţa Mică;47.933;23.233;32
+Gherța Mare;47.969;23.209;16
+Ghirișa;47.596;22.793;8
+#RO;Timiș County
+Ghiroda;45.764;21.300;49
+Ghilad;45.465;21.138;18
+Ghizela;45.824;21.737;13
+#RO;Tulcea County
+Sfântu Gheorghe;44.896;29.593;10
+#RO;Vaslui County
+Ghergheşti;46.500;27.517;28
+Ghermănești;46.830;28.081;22
+Ghermănești;46.324;27.839;6
+#RO;Vâlcea County
+Ghioroiu;44.700;23.833;21
+#SD;Khartoum
+Al Giref Gharb;15.567;32.583;0
+#SD;White Nile
+Um Jar Al Gharbiyya;13.801;32.408;90
+#SG;
+Ghim Moh;1.311;103.788;132
+#SY;Aleppo
+Al Ghandūrah;36.669;37.733;0
+#SY;Daraa
+Ghaşam;32.546;36.375;37
+Khirbat Ghazālah;32.734;36.205;0
+Ghabāghib;33.182;36.225;0
+#SY;Homs
+Al Ghanţū;34.822;36.696;94
+#SY;Rif-dimashq
+Al Ghizlānīyah;33.397;36.455;0
+#SY;Suwayda
+Al Ghāriyah;32.393;36.651;0
+#TJ;Khatlon Province
+Gharavŭtí;37.567;68.447;85
+#TJ;Sughd
+Ghonchí;39.962;69.130;0
+Ghafurov;40.216;69.729;0
+#TN;Sfax Governorate
+Ghraiba;34.496;10.211;33
+#TN;Tataouine
+Ghomrassen;33.059;10.337;96
+#US;New York
+Ghent;42.329;-73.616;6
+#US;Ohio
+Montrose-Ghent;41.154;-81.644;52
+#US;Texas
+Gholson;31.701;-97.216;11
+#YE;Al Bayda
+Al Ghaylah;14.596;45.583;0
+#YE;Al Jawf
+Al Ghayl;16.108;44.680;0
+#YE;Al Mahrah Governorate
+Al Ghayz̧ah;16.208;52.176;109
+#YE;Omran
+Shahārat al Ghīs;16.184;43.702;0
+
+ghrats;Graz;AT
+ghylwngh;Geelong;AU
+ghazy pwr;Gazipur;BD
+ghazybwr;Gazipur;BD
+ghent;Gent;BE
+ghnt;Gent;BE
+ghwyanya;Goiânia;BR
+ghrwdnw;Hrodna;BY
+ghwmyl;Homyel';BY
+ghatynw;Gatineau;CA
+ghanywa;Gagnoa;CI
+ghwyyangh;Guiyang;CN
+ghwanzw;Guangzhou;CN
+ghwantanamw;Guantánamo;CU
+ghylsnkyrshn;Gelsenkirchen;DE
+ghwayakyl;Guayaquil;EC
+ghizeh;Giza;EG
+ghrdqh;Hurghada;EG
+ghrnatt;Granada;ES
+ghlaskw;Glasgow;GB
+ghntwr;Guntur;IN
+ghwrakhbwr;Gorakhpur;IN
+ghazibad;Ghāziābād;IN
+ghaji abada;Ghāziābād;IN
+ghajiyabad;Ghāziābād;IN
+ghazy;Ghāziābād;IN
+ghandhinagar;Gandhinagar;IN
+ghandinagar;Gandhinagar;IN
+ghom;Qom;IR
+ghwanghjw;Gwangju;KR
+ghwadalakhara;Guadalajara;MX
+ghrwnynghn;Groningen;NL
+ghwjra;Gojra;PK
+ghdynya;Gdynia;PL
+ghdansk;Gdańsk;PL
+ghazah;Gaza;PS
+ghazza;Gaza;PS
+ghazze;Gaza;PS
+ghazzi;Gaza;PS
+ghuzze;Gaza;PS
+ghzh;Gaza;PS
+ghzt;Gaza;PS
+ghalats;Galaţi;RO
+ghrwzny;Grozny;RU
+ghwtnbrgh;Gothenburg;SE
+ghrynzbwrw;Greensboro;US
+gharland;Garland;US
+ghlandyl;Glendale;US
+ghlyndyl;Glendale;US

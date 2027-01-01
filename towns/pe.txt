@@ -1,0 +1,3582 @@
+#AG;Saint Philip Parish
+St. Peter Parish;17.085;-61.712;53
+#AL;Berat County
+Perondi;40.779;19.923;90
+#AL;Dibër County
+Peshkopi;41.685;20.429;147
+#AL;Elbasan County
+Përrenjas;41.073;20.549;58
+Përrenjas-Fshat;41.067;20.535;40
+Përparim;41.050;19.799;0
+#AL;Gjirokastër County
+Përmet;40.234;20.352;80
+Petran;40.209;20.418;0
+#AL;Tirana
+Petrelë;41.253;19.853;55
+Peza e Madhe;41.218;19.696;0
+#AM;Shirak
+Pemzashen;40.586;43.943;31
+#AO;Cuanza Norte
+São Pedro da Quilemba;-9.683;14.791;0
+#AO;Zaire
+Pedra do Feitiço;-5.919;12.963;0
+#AR;Buenos Aires
+Roque Pérez;-35.401;-59.335;123
+Pedro Luro;-39.501;-62.680;111
+Pellegrini;-36.267;-63.165;62
+Pérez Millán;-33.770;-60.094;51
+#AR;Chaco
+Ciervo Petiso;-26.580;-59.630;11
+#AR;Cordoba
+Las Perdices;-32.699;-63.705;46
+#AR;Corrientes
+Perugorría;-29.341;-58.608;57
+Pedro R. Fernández;-28.751;-58.655;21
+Colonia Carlos Pellegrini;-28.536;-57.173;9
+#AR;Mendoza
+Rodríguez Peña;-33.120;-68.595;17
+#AR;Rio Negro
+Las Perlas;-38.986;-68.142;42
+#AR;Santa Cruz
+Perito Moreno;-46.590;-70.926;78
+#AR;Santa Fe
+Gregoria Pérez de Denis;-28.227;-61.527;16
+#AR;Santiago del Estero
+San Pedro de Guasayán;-27.954;-65.167;17
+#AT;Carinthia
+Sankt Peter;46.630;14.340;203
+St. Agathen und Perau;46.606;13.856;32
+Sankt Peter;46.667;14.183;6
+#AT;Lower Austria
+Perchtoldsdorf;48.119;16.266;149
+Pernitz;47.898;15.960;24
+Penz;48.033;14.483;20
+Sankt Peter in der Au Markt;48.044;14.622;20
+Petzenkirchen;48.147;15.155;16
+Persenbeug;48.187;15.088;13
+Petronell-Carnuntum;48.113;16.866;13
+Sankt Peter in der Au Dorf;48.054;14.641;7
+Peisching;47.726;16.113;7
+Pellendorf;48.098;16.453;7
+Pernersdorf;48.700;16.017;3
+Pernegg;48.737;15.629;2
+#AT;Styria
+Sankt Peter;47.050;15.467;152
+Peggau;47.200;15.350;23
+Sankt Peter-Freienstein;47.396;15.032;10
+Penzendorf;47.300;15.967;9
+Petersdorf II;46.996;15.681;9
+Pertlstein;46.941;15.962;8
+Sankt Peter am Ottersbach;46.798;15.759;8
+Pernegg an der Mur;47.360;15.342;7
+Sankt Peter am Kammersberg;47.187;14.185;6
+Sankt Peter im Sulmtal;46.756;15.252;5
+Sankt Peter ob Judenburg;47.184;14.586;4
+Perlsdorf;46.914;15.814;3
+Perchau am Sattel;47.100;14.450;3
+#AT;Tyrol
+Pettneu;47.146;10.337;11
+Pettnau;47.292;11.160;11
+Penningberg;47.422;12.125;10
+Pertisau;47.441;11.692;7
+#AT;Upper Austria
+Perg;48.250;14.633;68
+Peuerbach;48.345;13.772;17
+Pettenbach;47.960;14.017;15
+Pernau;48.170;14.044;11
+Sankt Peter am Wimberg;48.502;14.078;10
+Windhaag bei Perg;48.286;14.681;7
+Peilstein im Mühlviertel;48.617;13.895;6
+Sankt Peter am Hart;48.253;13.096;5
+Perwang am Grabensee;48.007;13.083;4
+Zell am Pettenfirst;48.080;13.599;2
+Pennewang;48.133;13.850;2
+#AT;Vienna
+Penzing;48.200;16.267;982
+#AU;Australian Capital Territory
+Pearce;-35.362;149.083;25
+#AU;New South Wales
+West Pennant Hills;-33.746;151.048;162
+Penrith;-33.750;150.700;133
+Penshurst;-33.967;151.083;127
+South Penrith;-33.773;150.695;117
+Peakhurst;-33.963;151.052;104
+Petersham;-33.895;151.155;80
+Pennant Hills;-33.738;151.072;72
+Pendle Hill;-33.804;150.955;72
+Pemulwuy;-33.823;150.924;50
+Saint Peters;-33.917;151.183;32
+Peakhurst Heights;-33.977;151.056;23
+Pelaw Main;-32.838;151.482;10
+Pelican;-33.072;151.645;8
+Peak Hill;-32.724;148.191;8
+Perthville;-33.487;149.546;6
+Pearl Beach;-33.544;151.303;5
+#AU;Northern Territory
+Petermann;-24.290;131.518;5
+#AU;Queensland
+Petrie;-27.267;152.983;85
+Peregian Springs;-26.488;153.076;69
+Pelican Waters;-26.834;153.100;62
+Peregian Beach;-26.481;153.096;39
+Peachester;-26.846;152.884;14
+Petrie Terrace;-27.463;153.013;11
+Peak Crossing;-27.784;152.726;9
+Peeramon;-17.310;145.611;6
+Mount Perry;-25.179;151.647;6
+#AU;South Australia
+Pennington;-34.858;138.532;36
+St Peters;-34.905;138.623;31
+Coober Pedy;-29.014;134.755;21
+Peterborough;-32.972;138.841;15
+Penola;-37.375;140.837;14
+Peterhead;-34.831;138.499;11
+Penfield;-34.695;138.640;8
+#AU;Tasmania
+Penguin;-41.123;146.073;37
+Perth;-41.572;147.171;29
+#AU;Victoria
+Pearcedale;-38.203;145.235;39
+Penshurst;-37.875;142.291;6
+#AU;Western Australia
+Perth city centre;-31.953;115.852;137
+South Perth;-31.983;115.867;126
+East Perth;-31.959;115.871;117
+North Perth;-31.927;115.853;85
+West Perth;-31.949;115.842;58
+Pearsall;-31.781;115.818;37
+Pearce;-31.667;116.017;25
+Pegs Creek;-20.738;116.833;20
+Peppermint Grove;-31.999;115.768;16
+Dampier Peninsula;-16.932;122.866;15
+Pemberton;-34.443;116.037;10
+Pelican Point;-33.318;115.693;9
+#BA;Federation of B&H
+Pećigrad;45.054;15.897;65
+Peći;44.631;16.782;36
+Bosanski Petrovac;44.555;16.369;0
+#BA;Srpska
+Petkovci;44.468;19.075;22
+Pečeneg Ilova;44.968;17.701;13
+Pelagićevo;44.901;18.592;0
+Petrovo;44.628;18.353;0
+#BE;Flanders
+Petegem-aan-de-Leie;50.967;3.533;103
+Perre;50.889;3.861;30
+Perk;50.936;4.496;28
+Peutie;50.928;4.454;27
+Pellenberg;50.872;4.794;23
+Petegem;50.833;3.550;21
+Petegem-aan-de-Schelde;50.833;3.556;21
+Pervijze;51.073;2.794;8
+Pepingen;50.759;4.160;6
+#BE;Wallonia
+Pepinster;50.566;5.804;95
+Quévy-le-Petit;50.369;3.936;77
+Péronnes;50.438;4.149;49
+Petit-Rechain;50.615;5.834;35
+Perwez;50.624;4.814;26
+Geest-Gérompont-Petit-Rosière;50.640;4.859;15
+Pecq;50.686;3.338;15
+Villers-Perwin;50.528;4.480;13
+Péronnes;50.552;3.454;13
+Petigny;50.057;4.533;10
+Pesche;50.043;4.459;9
+Villers-le-Peuplier;50.657;5.094;8
+Pessoux;50.283;5.170;7
+Petit-Roeulx-lez-Braine;50.626;4.094;7
+Petit-Roeulx-lez-Nivelles;50.554;4.314;6
+Peissant;50.351;4.120;6
+Petit-Thier;50.307;5.968;6
+Pellaines;50.727;5.007;5
+#BG;Plovdiv
+Perushtitsa;42.050;24.550;54
+#BG;Sofia
+Elin Pelin;42.667;23.600;74
+#BM;Pembroke
+Pembroke Parish;32.300;-64.792;112
+#BN;
+Perumahan Negara Panchor;4.967;115.017;134
+Pengkalan Batu;4.783;114.833;116
+#BN;Brunei-Muara District
+Kampung Peninjau;4.937;114.842;42
+#BN;Tutong
+Penanjong;4.838;114.680;19
+#BO;Chuquisaca Department
+San Pedro;-19.617;-64.500;0
+#BO;La Paz Department
+San Pedro;-16.237;-68.851;50
+#BO;Santa Cruz Department
+San Pedro;-18.287;-59.817;30
+#BR;Alagoas
+Porto de Pedras;-9.158;-35.295;95
+#BR;Bahia
+Nilo Peçanha;-13.599;-39.107;141
+Pedro Alexandre;-10.013;-37.895;140
+Pé de Serra;-11.834;-39.612;132
+Malhada de Pedras;-14.388;-41.879;87
+Pedrão;-12.146;-38.643;62
+#BR;Ceará
+Penaforte;-7.829;-39.075;0
+#BR;Espírito Santo
+Pedro Canário;-18.297;-39.953;0
+#BR;Goiás
+Petrolina de Goiás;-16.095;-49.338;96
+Perolândia;-17.529;-52.064;30
+#BR;Maranhão
+São Pedro da Água Branca;-5.085;-48.429;143
+Peri Mirim;-2.578;-44.854;111
+São Pedro dos Crentes;-6.826;-46.532;58
+#BR;Mato Grosso
+São Pedro da Cipa;-16.001;-54.921;42
+#BR;Mato Grosso do Sul
+Pedro Gomes;-18.101;-54.552;69
+#BR;Minas Gerais
+Perdigão;-19.953;-45.084;123
+Pedralva;-22.243;-45.466;108
+Pedras de Maria da Cruz;-15.607;-44.391;104
+Pedra Bonita;-20.521;-42.330;73
+São Pedro dos Ferros;-20.170;-42.524;72
+Periquito;-19.155;-42.241;66
+Pai Pedro;-15.517;-43.065;56
+São Pedro do Suaçuí;-18.366;-42.602;51
+São Pedro da União;-21.127;-46.615;49
+Bom Jesus da Penha;-21.017;-46.523;45
+Pequi;-19.633;-44.659;42
+Pedra do Indaiá;-20.258;-45.209;41
+Pescador;-18.357;-41.598;36
+Pequeri;-21.834;-43.121;34
+Pedrinópolis;-19.228;-47.462;33
+Pedra do Anta;-20.597;-42.714;33
+Simão Pereira;-21.964;-43.312;29
+Conceição das Pedras;-22.160;-45.455;28
+Pedra Dourada;-20.830;-42.154;28
+Sem-Peixe;-20.109;-42.839;24
+Pedro Teixeira;-21.706;-43.746;18
+#BR;Paraná
+Peabiru;-23.913;-52.343;140
+Pérola;-23.805;-53.684;113
+São Pedro do Ivaí;-23.865;-51.856;87
+Perobal;-23.896;-53.410;72
+Pérola d'Oeste;-25.825;-53.741;62
+São Pedro do Iguaçu;-24.936;-53.855;58
+São Pedro do Paraná;-22.824;-53.220;27
+#BR;Paraíba
+Pedra Lavrada;-6.758;-36.471;69
+Pedro Régis;-6.640;-35.276;58
+Pedra Branca;-7.427;-38.068;37
+#BR;Pará
+Peixe-Boi;-1.192;-47.312;83
+#BR;Pernambuco
+Carnaubeira da Penha;-8.319;-38.744;127
+#BR;Piauí
+São Pedro do Piauí;-5.929;-42.719;143
+São José do Peixe;-7.494;-42.564;33
+Pedro Laurentino;-8.068;-42.285;25
+#BR;Rio Grande do Norte
+Pedro Velho;-6.439;-35.221;138
+Pendências;-5.260;-36.722;123
+Lagoa de Pedras;-6.149;-35.438;73
+Pedro Avelino;-5.522;-36.388;62
+José da Penha;-6.317;-38.281;58
+São Pedro;-5.898;-35.634;58
+Coronel João Pessoa;-6.260;-38.444;42
+Pedra Grande;-5.150;-35.879;36
+Fernando Pedroza;-5.697;-36.531;29
+Pedra Preta;-5.582;-36.105;24
+Perobas;-5.253;-35.395;8
+#BR;Rio Grande do Sul
+Pedro Osório;-31.866;-52.827;75
+Augusto Pestana;-28.515;-53.993;71
+Pejuçara;-28.423;-53.656;37
+São Pedro da Serra;-29.421;-51.513;35
+São Pedro do Butiá;-28.124;-54.887;31
+Dom Pedro de Alcântara;-29.369;-49.850;26
+Pedras Altas;-31.717;-53.588;21
+São Pedro das Missões;-27.772;-53.255;18
+Floriano Peixoto;-27.861;-52.084;17
+#BR;Santa Catarina
+Pescaria Brava;-28.374;-48.883;102
+Petrolândia;-27.535;-49.698;67
+São Pedro de Alcântara;-27.566;-48.805;58
+Pedras Grandes;-28.436;-49.185;42
+Doutor Pedrinho;-26.714;-49.483;36
+Peritiba;-27.373;-51.904;30
+#BR;Sergipe
+Pedrinhas;-11.192;-37.674;74
+Pedra Mole;-10.617;-37.687;28
+#BR;São Paulo
+Pedreira;-23.707;-46.650;1636
+Rio Pequeno;-23.571;-46.759;1316
+Bairro da Penha;-23.368;-46.311;1177
+Perdizes;-23.539;-46.681;1024
+Perus;-23.405;-46.755;878
+Pedro de Toledo;-24.275;-47.233;113
+Pereiras;-23.076;-47.976;87
+São Pedro do Turvo;-22.747;-49.740;72
+Pedra Bela;-22.793;-46.443;66
+Gavião Peixoto;-21.839;-48.495;47
+Águas de São Pedro;-22.599;-47.876;28
+Pedrinhas Paulista;-22.815;-50.792;28
+Pedranópolis;-20.247;-50.110;28
+Torre de Pedra;-23.244;-48.195;20
+Santana da Ponte Pensa;-20.253;-50.797;17
+#BR;Tocantins
+Pedro Afonso;-8.967;-48.175;147
+Peixe;-12.025;-48.539;94
+Pequizeiro;-8.594;-48.934;50
+#BT;Pemagatshel
+Pemagatshel;27.038;91.403;139
+#BY;Homyel’ Voblasc’
+Petrikov;52.130;28.496;103
+Peramoga;52.397;31.071;14
+#BZ;Cayo District
+Valley of Peace;17.335;-88.835;32
+#BZ;Corozal District
+San Pedro;18.338;-88.495;6
+#BZ;Toledo District
+San Pedro;16.272;-88.954;15
+#CA;Alberta
+Penbrooke Meadows;51.046;-113.950;82
+Peace River;56.237;-117.292;68
+La Perle;53.536;-113.640;51
+Penhold;52.133;-113.869;33
+Pembina;53.601;-113.551;5
+#CA;British Columbia
+Peachland;49.769;-119.746;50
+Pemberton;50.316;-122.803;26
+Pemberton Heights;49.331;-123.108;21
+Sun Peaks;50.876;-119.911;14
+South Pender Harbour;49.622;-124.025;12
+#CA;Manitoba
+Peguis;49.906;-97.044;68
+Pembina Strip;49.824;-97.152;38
+St. Vital Perimeter South;49.782;-97.094;18
+#CA;New Brunswick
+Cap-Pele;46.213;-64.278;24
+Pennfield;45.102;-66.739;22
+Petit-Rocher;47.783;-65.717;20
+Perth-Andover;46.736;-67.704;16
+Penobsquis;45.776;-65.381;15
+Petitcodiac;45.939;-65.180;15
+Pepper Creek;45.953;-66.590;8
+Petit-Rocher-Nord;47.809;-65.732;6
+#CA;Newfoundland and Labrador
+Pearlgate;47.502;-52.803;66
+Pearl View;47.529;-52.812;21
+Peachytown;47.507;-52.994;17
+Petty Harbour-Maddox Cove;47.469;-52.705;9
+Old Pennywell Road;47.557;-52.750;8
+Peterview;49.117;-55.348;7
+Old Perlican;48.080;-53.007;6
+#CA;Nova Scotia
+St. Peter's;45.657;-60.874;26
+#CA;Ontario
+Pembroke;45.817;-77.116;139
+North Perth;43.725;-80.967;131
+Weston-Pellam Park;43.674;-79.460;111
+Pelmo Park-Humberlea;43.713;-79.528;107
+Penetanguishene;44.783;-79.916;101
+Port Perry;44.107;-78.944;96
+Petrolia;42.882;-82.152;56
+Perth;44.900;-76.249;56
+#CA;Quebec
+Petite-Bourgogne;45.489;-73.568;100
+L'Île-Perrot;45.383;-73.949;99
+Notre-Dame-de-l'Île-Perrot;45.367;-73.933;99
+Perce;48.488;-64.299;31
+Sainte-Anne-de-la-Pérade;46.583;-72.199;20
+Sainte-Perpétue;47.064;-69.929;17
+Sainte-Pétronille;46.852;-71.134;11
+Sainte-Perpétue;46.081;-72.465;9
+#CA;Saskatchewan
+Pelican Narrows;55.167;-102.934;19
+#CH;Bern
+Péry;47.194;7.249;13
+Perrefitte;47.276;7.342;5
+#CH;Neuchâtel
+Peseux;46.987;6.889;57
+#CH;Saint Gallen
+Sankt Peterzell;47.318;9.176;12
+#CH;Vaud
+La Tour-de-Peilz;46.453;6.859;105
+Penthalaz;46.611;6.525;22
+Perroy;46.467;6.353;13
+Penthéréaz;46.682;6.604;0
+#CI;Bas-Sassandra District
+Petit-Bondoukou;5.604;-6.648;49
+Petit-Pédro;4.773;-6.552;35
+Péhiri;5.781;-6.621;32
+Petit-Nado;4.762;-6.808;13
+#CI;Goh-Djiboua
+Petit;5.669;-5.343;35
+Pétimpé;5.719;-5.211;23
+#CI;Lacs District
+Péré;7.733;-3.933;8
+#CI;Lagunes District
+Petit Badien;5.257;-4.640;90
+Petit Yapo;5.795;-4.136;19
+#CI;Montagnes
+Péhê-Zarabaon;6.929;-7.763;46
+Péhé;6.563;-8.304;33
+Pépleu II;6.854;-8.198;29
+Petit-Guiglo;6.352;-8.218;23
+Petit;7.025;-7.434;15
+Péhé Kanhouébli;6.475;-8.474;10
+Gnonleu-Peusseutouo;6.933;-8.290;8
+Péhai-Zagna;7.052;-7.473;8
+#CI;Sassandra-Marahoue
+Pézoan;6.459;-6.571;27
+Kouassi-Périta;6.936;-5.644;10
+#CI;Savanes District
+Pelouo;10.035;-5.284;31
+Péyétonkaya;8.927;-5.659;5
+#CI;Vallée du Bandama District
+Pétyonara;8.431;-5.114;52
+Pétonkaha;8.808;-5.394;19
+Péténou;7.842;-5.414;15
+Pékaha;8.583;-5.303;10
+Pétessou;7.556;-5.068;7
+Pétébonou;7.470;-5.345;7
+Pessondougou;8.475;-4.624;6
+#CI;Zanzan District
+Pélégodi;8.304;-2.727;19
+Pétéyé;8.394;-3.093;18
+Pengakro;7.330;-3.261;13
+Petronou;7.787;-3.693;10
+Petit-Abidjan;7.428;-3.188;8
+#CL;Antofagasta
+San Pedro de Atacama;-22.911;-68.201;110
+#CL;Araucania
+Perquenco;-38.422;-72.377;37
+#CL;Maule Region
+Pencahue;-35.393;-71.801;79
+Pelarco;-35.384;-71.445;76
+#CL;O'Higgins Region
+Peumo;-34.387;-71.176;87
+Peralillo;-34.478;-71.480;50
+Peor Es Nada;-34.782;-71.040;14
+#CL;Valparaiso
+Petorca;-32.252;-70.935;25
+#CL;Ñuble
+Pemuco;-36.978;-72.096;83
+#CN;Chongqing
+Peixing;30.126;107.518;106
+Peishi;31.007;110.095;65
+Pengdong;29.386;108.823;61
+#CN;Fujian
+Penglai;25.132;118.091;0
+Pengkou;25.531;116.684;0
+Penghu;25.383;118.152;0
+Peifeng;24.907;116.939;0
+Penghua;25.195;118.194;0
+#CN;Guangdong
+Pengzhai;24.365;115.081;0
+#CN;Hainan
+Penglai;19.538;110.536;0
+#CN;Henan
+Peicheng;33.707;113.789;0
+Pengjiazhuang;38.372;114.753;0
+#CN;Hubei
+Pengsi;30.273;115.272;0
+Pengshi;30.453;113.183;0
+Pengchang;30.251;113.513;0
+Pengxing;30.966;113.912;0
+Pengdian;31.534;114.364;0
+#CN;Inner Mongolia
+Pendiqing;39.942;112.004;0
+#CN;Jiangxi
+Pengwan;28.096;117.124;0
+Pengzhou;27.492;115.724;0
+Pengfang;27.234;114.317;0
+Peimei;28.640;117.104;0
+#CN;Ningxia
+Pengbao;36.092;106.146;0
+#CN;Shanxi
+Peishe;35.297;111.319;0
+#CN;Sichuan
+Penglai;30.582;105.251;0
+#CN;Tianjin
+Penguanzhuang;39.484;117.813;13
+#CN;Yunnan
+Pengjia Zhaizi;27.608;103.527;0
+#CN;Zhejiang
+Pengjie;28.555;121.481;0
+Pengbu;30.291;120.220;0
+#CO;Amazonas Department
+La Pedrera;-1.324;-69.574;9
+#CO;Antioquia
+San Pedro;6.461;-75.558;88
+Peque;7.021;-75.909;72
+#CO;Bolívar
+El Peñón;8.989;-73.949;72
+#CO;Boyacá
+Pesca;5.550;-73.050;51
+#CO;Caldas Department
+Pensilvania;5.383;-75.161;82
+#CO;Cesar Department
+Pelaya;8.688;-73.665;113
+#CO;Cundinamarca
+La Peña;5.198;-74.394;17
+El Peñón;5.253;-74.291;7
+#CO;Córdoba
+San Pelayo;8.958;-75.836;56
+#CO;Magdalena Department
+Pedraza;10.187;-74.915;37
+#CO;Nariño
+El Peñol;1.454;-77.440;23
+#CO;Santander Department
+El Peñón;6.550;-72.833;8
+El Peñón;6.055;-73.815;0
+#CO;Sucre Department
+San Pedro;9.396;-75.065;115
+#CO;Tolima Department
+Santiago Pérez;3.398;-75.605;31
+#CO;Valle del Cauca Department
+San Pedro;3.994;-76.229;55
+#CR;Cartago Province
+Pejivalle;9.813;-83.704;16
+#CV;Praia
+São Pedro Latada;14.938;-23.524;46
+Pensamento;14.934;-23.520;23
+São Martinho Pequeno;14.945;-23.563;22
+#CV;Ribeira Grande
+Chã de Pedras;17.126;-25.114;13
+#CV;Santa Catarina
+Pedra Barro;15.099;-23.673;5
+#CV;Santa Cruz
+Pedra Badejo;15.137;-23.531;100
+#CV;São Vicente
+Pedra Rolada;16.882;-24.969;21
+São Pedro;16.829;-25.066;11
+#CY;Larnaka
+Pérgamos;35.042;33.708;150
+Perivólia;34.829;33.583;19
+#CY;Limassol
+Peléndri;34.896;32.968;12
+#CY;Nicosia
+Peristeróna;35.129;33.079;22
+Péra;35.033;33.254;11
+#CY;Pafos
+Pégeia;34.884;32.382;25
+#CZ;Carlsbad Region
+Pernink;50.366;12.784;10
+#CZ;Central Bohemia
+Pečky;50.090;15.030;49
+Červené Pečky;49.978;15.209;16
+Petrovice;49.554;14.337;14
+#CZ;Hradec Králové Region
+Pecka;50.480;15.608;13
+Pec pod Sněžkou;50.693;15.733;7
+#CZ;Liberec Region
+Pěnčín;50.688;15.236;18
+Pěnčín;50.595;15.076;6
+#CZ;Moravian-Silesian Region
+Petřvald;49.831;18.389;74
+Petrovice u Karviné;49.896;18.548;50
+Petřvald;49.709;18.157;17
+#CZ;Olomouc Region
+Petrov nad Desnou;50.006;17.044;12
+Pěnčín;49.567;17.013;8
+#CZ;Plzeň Region
+Pernarec;49.841;13.101;8
+Petrovice u Sušice;49.219;13.442;6
+#CZ;Prague
+Petrovice;50.034;14.547;58
+#CZ;South Moravian
+Petrov;48.882;17.278;13
+Perná;48.852;16.624;8
+Petrovice;49.412;16.700;6
+#CZ;Vysocina
+Bystřice nad Pernštejnem;49.523;16.261;90
+#CZ;Ústí nad Labem Region
+Peruc;50.343;13.960;21
+Perštejn;50.382;13.110;10
+Petrohrad;50.128;13.446;7
+Petrovice;50.789;13.976;7
+#DE;Baden-Wurttemberg
+Petershausen-West;47.674;9.178;160
+Petershausen-Ost;47.672;9.191;72
+Bad Peterstal-Griesbach;48.433;8.217;30
+Sankt Peter;48.015;8.033;25
+St. Peter;48.016;8.033;0
+#DE;Bavaria
+Pegnitz;49.752;11.542;143
+Peißenberg;47.805;11.070;131
+Röthenbach an der Pegnitz;49.483;11.241;122
+Peiting;47.795;10.930;121
+Petershausen;48.410;11.471;60
+Pentling;48.983;12.059;55
+Petersaurach;49.300;10.750;51
+Penzing;48.075;10.927;37
+Pettendorf;49.355;12.359;33
+Neuhaus an der Pegnitz;49.628;11.551;30
+Perlesreut;48.782;13.438;30
+Petting;47.912;12.815;23
+Pemfling;49.267;12.617;23
+Pettstadt;49.830;10.928;19
+Petersdorf;48.517;11.033;17
+Pechbrunn;49.967;12.167;15
+Perkam;48.855;12.440;14
+Perach;48.267;12.767;12
+Perasdorf;48.950;12.800;6
+Pettendorf;49.061;12.008;0
+#DE;Brandenburg
+Perleberg;53.075;11.857;131
+Petershagen;52.521;13.787;129
+Peitz;51.858;14.411;52
+Pessin;52.642;12.667;7
+#DE;Lower Saxony
+Petritor - Ost;52.268;10.507;96
+Petritor - Nord;52.277;10.502;59
+Petritor - West;52.266;10.494;35
+Pewsum;53.433;7.095;34
+Pennigsehl;52.642;9.026;14
+Petkum;53.334;7.276;10
+Pegestorf;51.928;9.497;5
+#DE;Mecklenburg-Vorpommern
+Penzlin;53.504;13.085;25
+Penkun;53.298;14.237;21
+#DE;North Rhine-Westphalia
+Düsseldorf-Pempelfort;51.238;6.787;289
+Pech;50.653;7.112;27
+#DE;Rheinland-Pfalz
+Herschweiler-Pettersheim;49.483;7.350;14
+Pelm;50.232;6.691;10
+Pellingen;49.676;6.671;10
+Peterswald-Löffelscheid;50.000;7.300;8
+Perscheid;50.067;7.700;4
+Peterslahr;50.613;7.483;3
+Peffingen;49.900;6.400;2
+Petersberg;49.233;7.567;0
+#DE;Saarland
+Perl;49.472;6.381;94
+#DE;Saxony
+Penig;50.933;12.704;106
+Pegau;51.167;12.251;48
+#DE;Saxony-Anhalt
+Peißen;51.743;11.758;13
+Peißen;51.503;12.057;11
+Petersberg;51.597;11.953;7
+Petersroda;51.570;12.289;6
+#DE;Schleswig-Holstein
+Sankt Peter-Ording;54.304;8.641;41
+Pellworm;54.516;8.645;12
+Peissen;54.026;9.608;3
+#DE;Thuringia
+Pennewitz;50.659;11.054;6
+Peuschen;50.659;11.645;5
+Petriroda;50.867;10.700;4
+Petersberg;50.983;11.833;3
+#DO;Azua Province
+Peralta;18.582;-70.770;72
+#DO;Barahona Province
+El Peñón;18.296;-71.184;41
+Pescadería;18.268;-71.166;21
+#DO;Duarte Province
+La Peña;19.277;-70.172;10
+#DO;El Seíbo
+Pedro Sánchez;18.864;-69.109;16
+#DO;Elías Piña
+Pedro Santana;19.105;-71.695;12
+#DO;Monte Cristi Province
+Pepillo Salcedo;19.698;-71.745;39
+#DO;Pedernales Province
+Pedernales;18.036;-71.747;111
+#DO;San Juan Province
+Pedro Corto;18.849;-71.410;21
+#DO;Santiago Province
+Pedro García;19.592;-70.653;15
+#EC;Chimborazo Province
+Penipe;-1.566;-78.532;0
+#EC;Loja
+San Pedro de La Bendita;-3.943;-79.435;0
+San Pedro de Vilcabamba;-4.243;-79.222;0
+#EC;Los Ríos
+Puerto Pechiche;-1.426;-79.560;0
+#EC;Manabí
+Pedernales;0.072;-80.052;60
+Pedro Pablo Gómez;-1.627;-80.561;0
+San Pedro de Suma;-0.218;-79.541;0
+#EC;Pichincha
+Perucho;0.110;-78.424;0
+Pedro Vicente Maldonado;0.085;-79.051;0
+#EC;Sucumbíos
+San Pedro de Los Cofanes;-0.138;-76.853;0
+#EC;Tungurahua Province
+Pelileo Grande;-1.330;-78.528;0
+#EE;Harjumaa
+Peetri;59.395;24.815;64
+#ES;Andalusia
+Peñarroya-Pueblonuevo;38.300;-5.267;119
+Peligros;37.232;-3.629;109
+Peal de Becerro;37.913;-3.121;53
+Pedrera;37.226;-4.894;50
+Peñaflor;37.709;-5.345;37
+Periana;36.929;-4.192;34
+Pegalajar;37.740;-3.649;31
+Pedro Abad;37.967;-4.456;29
+Pedroche;38.428;-4.763;17
+Pedro Martínez;37.503;-3.231;12
+Pechina;36.916;-2.437;0
+Domingo Pérez;37.496;-3.509;0
+#ES;Aragon
+Pedrola;41.791;-1.214;29
+Peñalba;41.501;-0.038;7
+Peralta de Alcofea;41.932;-0.068;7
+Perdiguera;41.755;-0.631;6
+Peñarroya de Tastavíns;40.756;0.040;5
+Perales del Alfambra;40.634;-1.002;3
+Peraltilla;42.054;-0.018;2
+Villalba de Perejil;41.327;-1.548;1
+Pertusa;42.002;-0.127;1
+Peracense;40.641;-1.471;1
+Peralejos;40.484;-1.034;1
+#ES;Asturias
+Pesoz;43.250;-6.867;2
+#ES;Balearic Islands
+Peguera;39.538;2.448;40
+Sant Carles de Peralta;39.035;1.565;32
+Petra;39.614;3.113;27
+#ES;Basque Country
+San Pedro Galdames;43.250;-3.100;8
+#ES;Cantabria
+Penagos;43.352;-3.814;17
+San Pedro del Romeral;43.115;-3.819;6
+Pesquera;43.082;-4.079;1
+#ES;Castille and León
+Arenas de San Pedro;40.210;-5.087;65
+Peñaranda de Bracamonte;40.901;-5.200;63
+Peñafiel;41.602;-4.114;55
+Pedrajas de San Esteban;41.341;-4.582;33
+Santibáñez de la Peña;42.809;-4.730;14
+Pedro Bernardo;40.242;-4.910;12
+Villagonzalo-Pedernales;42.301;-3.735;11
+La Pedraja de Portillo;41.471;-4.646;10
+Pelabravo;40.937;-5.579;9
+El Perdigón;41.413;-5.753;8
+Pereruela;41.416;-5.878;7
+San Pedro de Ceque;42.043;-6.072;6
+San Pedro de Latarce;41.736;-5.326;6
+Peñaranda de Duero;41.688;-3.479;6
+Castrejón de la Peña;42.808;-4.599;6
+Galindo y Perahuy;40.944;-5.874;5
+San Pedro Manrique;42.029;-2.231;5
+Pesquera de Duero;41.642;-4.156;5
+Pobladura de Pelayo García;42.306;-5.686;5
+San Pedro del Arroyo;40.802;-4.871;5
+Pedrosa de Duero;41.713;-3.988;5
+Pedraza;41.131;-3.811;5
+Peñausende;41.287;-5.868;5
+Peñaparda;40.321;-6.669;4
+Peñaflor de Hornija;41.712;-4.983;4
+Pedrosillo de los Aires;40.715;-5.705;4
+Peleagonzalo;41.482;-5.483;4
+San Pedro de Gaíllos;41.227;-3.809;4
+Pedrosa de la Vega;42.482;-4.747;4
+Campo de San Pedro;41.430;-3.546;4
+Peguerinos;40.626;-4.232;3
+San Pedro de Rozados;40.790;-5.737;3
+San Pedro Bercianos;42.391;-5.713;3
+Peranzanes;42.877;-6.634;3
+Villar de Peralonso;41.032;-6.223;3
+Canalejas de Peñafiel;41.525;-4.115;3
+Pedraza de Alba;40.755;-5.375;3
+Peñarandilla;40.883;-5.394;3
+Peleas de Abajo;41.393;-5.690;3
+Respenda de la Peña;42.765;-4.685;2
+Perilla de Castro;41.725;-5.876;2
+Peral de Arlanza;42.076;-4.077;2
+Pedrosa del Rey;41.556;-5.205;2
+Pedrosillo de Alba;40.823;-5.395;2
+Pedrosa del Príncipe;42.249;-4.198;2
+Torre Val de San Pedro;41.075;-3.871;2
+Pelarrodríguez;40.887;-6.213;2
+Peralejos de Abajo;41.005;-6.362;2
+Peñacaballera;40.344;-5.861;2
+Peque;42.073;-6.275;2
+Villanueva de las Peras;41.935;-5.979;2
+San Pelayo de Guareña;41.116;-5.857;1
+Peromingo;40.464;-5.772;1
+Pelayos;40.650;-5.576;1
+Peñalba de Ávila;40.773;-4.746;1
+Cerezal de Peñahorcada;41.131;-6.654;1
+San Pedro del Valle;41.033;-5.860;1
+Pedrosillo el Ralo;41.063;-5.548;1
+Muñomer del Peco;40.859;-4.880;1
+Pedraza de Campos;41.984;-4.735;1
+Ortigosa de Pestaño;41.087;-4.395;1
+Perales;42.194;-4.581;1
+Pedrosa del Páramo;42.442;-3.972;1
+Puebla de Pedraza;41.206;-3.914;1
+Olmos de Peñafiel;41.571;-4.043;1
+Alcubilla de las Peñas;41.251;-2.527;1
+Valleruela de Pedraza;41.179;-3.807;1
+Pelayos del Arroyo;41.051;-3.941;1
+Peralejos de Arriba;41.004;-6.334;1
+Torre de Peñafiel;41.536;-4.088;1
+San Pelayo;41.680;-5.034;0
+Castil de Peones;42.483;-3.385;0
+Perosillo;41.393;-4.141;0
+#ES;Castille-La Mancha
+Pedro Muñoz;39.403;-2.947;78
+Las Pedroñeras;39.450;-2.674;70
+Ventas con Peña Aguilera;39.610;-4.231;14
+El Pedernoso;39.486;-2.746;13
+Fuente de Pedro Naharro;39.924;-3.009;13
+San Pedro;38.825;-2.183;13
+Peñas de San Pedro;38.729;-2.005;13
+Pétrola;38.826;-1.557;9
+El Peral;39.500;-1.900;7
+Villarejo-Periesteban;39.872;-2.441;5
+Domingo Pérez;39.977;-4.506;5
+Pelahustán;40.176;-4.598;4
+Peñalver;40.581;-2.889;2
+Peralejos de las Truchas;40.593;-1.910;2
+Peñalén;40.666;-2.070;1
+Peralveche;40.611;-2.450;1
+San Pedro Palmiches;40.430;-2.406;1
+Bascuñana de San Pedro;40.213;-2.228;0
+Villarejo de la Peñuela;40.087;-2.410;0
+Alcolea de las Peñas;41.210;-2.785;0
+Anquela del Pedregal;40.743;-1.737;0
+#ES;Catalonia
+Sant Pere, Santa Caterina i La Ribera;41.385;2.182;229
+el Turó de la Peira;41.432;2.169;156
+Pedralbes;41.390;2.110;118
+El Perelló;40.874;0.711;29
+Can Peguera;41.435;2.166;23
+Sant Pere de Torelló;42.076;2.295;23
+Sant Pere de Riudebitlles;41.450;1.700;21
+Perafort;41.192;1.256;8
+Sant Pere Molanta;41.348;1.740;6
+Mollet de Peralada;42.360;3.000;2
+Vilobí del Penedès;41.383;1.650;0
+Sant Pere Pescador;42.188;3.082;0
+Sant Pere de Vilamajor;41.683;2.383;0
+el Pla del Penedès;41.417;1.717;0
+Peralada;42.308;3.009;0
+Penelles;41.750;0.967;0
+la Bisbal del Penedès;41.283;1.483;0
+Avinyonet del Penedès;41.350;1.783;0
+#ES;Extremadura
+Navalvillar de Pela;39.094;-5.468;47
+Puebla de Sancho Pérez;38.400;-6.400;29
+Casas de Don Pedro;39.108;-5.331;17
+Peraleda de la Mata;39.853;-5.461;15
+Peñalsordo;38.820;-5.114;14
+Corte de Peleas;38.726;-6.670;13
+La Pesga;40.326;-6.176;11
+Perales del Puerto;40.156;-6.682;10
+San Pedro de Mérida;38.950;-6.186;8
+Villar del Pedroso;39.706;-5.196;7
+Hernán-Pérez;40.212;-6.465;5
+Peraleda de San Román;39.741;-5.387;3
+Pescueza;39.918;-6.646;2
+Pedroso de Acim;39.825;-6.413;1
+#ES;Galicia
+Pereiro de Aguiar;42.345;-7.800;54
+San Pedro de Muiños;41.954;-7.978;20
+Petín;42.382;-7.129;11
+#ES;La Rioja
+Pedroso;42.300;-2.719;1
+#ES;Madrid
+Peña Grande;40.475;-3.722;443
+Pedrezuela;40.743;-3.600;64
+Perales de Tajuña;40.231;-3.350;25
+Pelayos de la Presa;40.361;-4.335;22
+Villanueva de Perales;40.345;-4.099;10
+Pezuela de las Torres;40.416;-3.174;5
+#ES;Navarre
+Peralta;42.338;-1.800;57
+Petilla de Aragón;42.450;-1.117;0
+#ES;Valencia
+Pego;38.843;-0.117;111
+Peníscola;40.357;0.407;74
+Pedreguer;38.793;0.034;65
+Alquerías del Niño Perdido;39.895;-0.129;39
+El Perelló;39.277;-0.276;29
+Pedralba;39.600;-0.717;24
+Petrés;39.683;-0.300;9
+#FI;Central Finland
+Petäjävesi;62.250;25.200;35
+#FI;Central Ostrobothnia
+Perho;63.217;24.417;26
+#FI;Lapland
+Pello;66.774;23.963;32
+Pelkosenniemi;67.111;27.511;9
+#FI;North Ostrobothnia
+Peltola;65.013;25.514;17
+#FI;Ostrobothnia
+Pedersöre;63.650;22.683;113
+#FI;Pirkanmaa
+Petsamo;61.507;23.797;35
+Peltolammi;61.454;23.748;34
+#FI;South Karelia
+Peltola;61.055;28.195;22
+#FI;South Savo
+Pertunmaa;61.500;26.483;21
+#FI;Southwest Finland
+Perniö;60.200;23.133;58
+Pertteli;60.433;23.267;37
+Peltola;60.424;22.301;7
+#FI;Uusimaa
+Pernå;60.449;26.032;39
+#FR;Auvergne-Rhône-Alpes
+Bourg-de-Péage;45.032;5.050;101
+Saint-Péray;44.949;4.845;69
+Le Péage-de-Roussillon;45.374;4.797;69
+Péronnas;46.183;5.211;64
+Pélussin;45.420;4.684;34
+Peyrins;45.093;5.045;25
+Perreux;46.040;4.127;24
+Pers-Jussy;46.106;6.270;24
+Pérignat-lès-Sarliève;45.737;3.140;23
+Peschadoires;45.826;3.493;21
+Peaugres;45.287;4.728;18
+Péron;46.191;5.925;17
+Perrignier;46.306;6.439;15
+Saint-Just-la-Pendue;45.894;4.241;14
+Pérignat-sur-Allier;45.728;3.232;13
+Périgneux;45.441;4.156;12
+Pérouges;45.904;5.177;12
+Peillonnex;46.129;6.377;12
+Le Perréon;46.063;4.600;11
+Le Petit-Bornand-les-Glières;46.001;6.396;10
+Perrier;45.546;3.196;8
+Perrex;46.245;4.977;8
+Peisey-Nancroix;45.546;6.756;7
+Peyrus;44.912;5.104;5
+#FR;Bourgogne-Franche-Comté
+Perrigny;46.667;5.585;18
+Perrecy-les-Forges;46.615;4.214;17
+Perrigny-lès-Dijon;47.266;5.006;17
+Pelousey;47.275;5.923;13
+Pesmes;47.280;5.567;11
+Petit-Noir;46.933;5.333;10
+Pérouse;47.637;6.892;9
+#FR;Brittany
+Perros-Guirec;48.814;-3.444;81
+Penvénan;48.812;-3.296;25
+Péaule;47.581;-2.357;24
+Saint-Père-Marc-en-Poulet;48.588;-1.924;20
+Saint-Nicolas-du-Pélem;48.313;-3.166;20
+Bazouges-la-Pérouse;48.426;-1.574;18
+Peillac;47.713;-2.220;18
+Pédernec;48.597;-3.270;17
+Pénestin;47.482;-2.476;16
+Plélan-le-Petit;48.434;-2.219;16
+Saint-Quay-Perros;48.792;-3.446;15
+Le Pertre;48.034;-1.037;14
+Pencran;48.438;-4.234;13
+Saint-Perreux;47.669;-2.108;11
+Montreuil-sous-Pérouse;48.152;-1.237;10
+Saint-Pern;48.288;-1.987;8
+Peumerit;47.940;-4.309;7
+Le Petit-Fougeray;47.928;-1.609;6
+#FR;Centre-Val de Loire
+Le Pêchereau;46.577;1.547;19
+Perrusson;47.099;1.014;15
+Authon-du-Perche;48.196;0.892;13
+Saint-Père-sur-Loire;47.767;2.367;11
+Pezou;47.867;1.143;10
+Pellevoisin;46.983;1.417;9
+Pernay;47.443;0.500;9
+Boisville-la-Saint-Père;48.329;1.693;7
+Saint-Péravy-la-Colombe;47.999;1.701;6
+Boissy-lès-Perche;48.685;0.889;6
+Souancé-au-Perche;48.267;0.855;5
+#FR;Corsica
+Penta-di-Casinca;42.466;9.459;27
+Peri;42.003;8.921;12
+Petreto;41.783;8.981;6
+#FR;Grand Est
+Petite-Rosselle;49.212;6.856;70
+Peltre;49.075;6.227;17
+Petit-Réderching;49.055;7.306;15
+Signy-le-Petit;49.903;4.280;13
+La Petite-Raon;48.406;6.995;9
+Merkwiller-Pechelbronn;48.938;7.829;9
+Vitry-en-Perthois;48.748;4.627;8
+Mourmelon-le-Petit;49.130;4.313;8
+Auménancourt-le-Petit;49.376;4.060;7
+Petersbach;48.871;7.266;7
+Longeau-Percey;47.767;5.300;7
+La Petite-Pierre;48.859;7.321;6
+Petit-Landau;47.731;7.519;6
+Perthes;48.656;4.823;6
+Moyeuvre-Petite;49.270;6.026;5
+#FR;Hauts-de-France
+Péronne;49.932;2.936;90
+Pérenchies;50.670;2.970;78
+Pecquencourt;50.379;3.213;67
+Templeuve-en-Pévèle;50.523;3.178;59
+Petite-Forêt;50.367;3.483;50
+Mons-en-Pévèle;50.479;3.098;21
+Cappelle-en-Pévèle;50.510;3.171;20
+Pernes;50.484;2.413;17
+Camphin-en-Pévèle;50.596;3.261;16
+Péroy-les-Gombries;49.162;2.846;10
+Pendé;50.161;1.585;10
+Aix-en-Pévèle;50.490;3.295;10
+Péronne-en-Mélantois;50.568;3.169;9
+Wargnies-le-Petit;50.293;3.673;8
+Pelves;50.291;2.914;7
+Pernois;50.053;2.187;7
+Pernant;49.381;3.240;6
+Peuplingues;50.914;1.765;6
+Sacy-le-Petit;49.361;2.629;6
+Mont-Saint-Père;49.075;3.487;5
+Campigneulles-les-Petites;50.444;1.735;5
+#FR;New Aquitaine
+Saint-Yrieix-la-Perche;45.514;1.203;79
+Périgny;46.154;-1.097;65
+Peyrehorade;43.545;-1.101;34
+Peujard;45.037;-0.440;16
+Les Peintures;45.069;-0.098;13
+Beaumont-du-Périgord;44.770;0.767;12
+La Peyratte;46.675;-0.149;12
+Peyrat-de-Bellac;46.142;1.037;12
+Peyrat-le-Château;45.814;1.773;11
+Peyrilhac;45.951;1.134;11
+Saint-Perdon;43.866;-0.591;11
+Pellegrue;44.743;0.075;11
+Pérignac;45.624;-0.465;10
+Périssac;45.019;-0.324;10
+Siorac-en-Périgord;44.821;0.987;9
+Persac;46.345;0.706;9
+Périgné;46.187;-0.255;9
+Perpezac-le-Noir;45.326;1.552;9
+Villefranche-du-Périgord;44.631;1.076;8
+Saint-Hilaire-Peyroux;45.214;1.649;8
+Peyrelevade;45.704;2.054;8
+Pessines;45.729;-0.718;7
+La Petite-Boissière;46.884;-0.742;6
+Petit Palais;44.981;-0.064;6
+Pey;43.631;-1.202;6
+Les Touches-de-Périgny;45.908;-0.268;5
+#FR;Normandy
+Petit-Couronne;49.383;1.017;88
+Mortagne-au-Perche;48.520;0.547;49
+Périers;49.187;-1.408;26
+Percy;48.917;-1.189;22
+Perriers-sur-Andelle;49.415;1.371;19
+Le Val-Saint-Père;48.662;-1.377;17
+Longny-au-Perche;48.530;0.752;16
+Saint-Hilaire-Petitville;49.303;-1.220;14
+La Haye-Pesnel;48.796;-1.397;14
+Petiville;49.461;0.587;10
+Fontenay-le-Pesnel;49.171;-0.579;10
+Préaux-du-Perche;48.333;0.717;5
+Moutiers-au-Perche;48.477;0.846;5
+#FR;Occitanie
+Pérols;43.565;3.950;88
+Pézenas;43.460;3.423;86
+Pechbonnieu;43.704;1.467;34
+Pézilla-la-Rivière;42.695;2.770;30
+Pennautier;43.246;2.319;24
+Sainte-Foy-de-Peyrolières;43.493;1.146;16
+Peyrestortes;42.754;2.851;16
+Péchabou;43.501;1.508;15
+Pezens;43.254;2.269;14
+Saint-Julien-de-Peyrolas;44.288;4.565;12
+La Salvetat-Peyralès;44.220;2.203;11
+Pépieux;43.298;2.678;11
+Peyriac-Minervois;43.291;2.566;11
+Peyriac-de-Mer;43.087;2.957;10
+Rieux-de-Pelleport;43.058;1.610;9
+Pexiora;43.268;2.036;9
+Pechbusque;43.528;1.459;8
+Pessan;43.621;0.648;7
+Opoul-Périllos;42.867;2.883;6
+Péret;43.575;3.398;6
+Cases-de-Pène;42.779;2.786;6
+Saint-Nazaire-de-Pézan;43.644;4.120;6
+el Pertús;42.465;2.862;6
+Penne;44.077;1.730;5
+Boisse-Penchot;44.592;2.207;5
+#FR;Pays de la Loire
+Guémené-Penfao;47.630;-1.833;50
+Le Pellerin;47.199;-1.755;41
+Saint-Père-en-Retz;47.207;-2.045;39
+Petit-Mars;47.394;-1.455;26
+Pellouailles-les-Vignes;47.522;-0.440;23
+Port-Saint-Père;47.134;-1.749;23
+Le Perrier;46.820;-1.993;16
+Le Champ-Saint-Père;46.508;-1.346;14
+Saint-Philbert-du-Peuple;47.393;-0.044;12
+Oisseau-le-Petit;48.348;0.086;7
+Petosse;46.481;-0.909;5
+Saint-Paul-Mont-Penit;46.797;-1.662;5
+Marigné-Peuton;47.870;-0.813;5
+Péault;46.502;-1.221;5
+#FR;Provence-Alpes-Côte d'Azur
+Périer;43.278;5.379;129
+Pernes-les-Fontaines;43.998;5.059;109
+Pélissanne;43.633;5.152;91
+Peymeinade;43.642;6.876;75
+La Penne-sur-Huveaune;43.282;5.516;63
+Pégomas;43.597;6.932;61
+Peypin;43.385;5.578;51
+Peyrolles-en-Provence;43.645;5.585;41
+Peynier;43.448;5.641;31
+Peyruis;44.029;5.940;24
+Peille;43.803;7.402;21
+Peillon;43.779;7.383;13
+Peipin;44.138;5.957;11
+Beaumont-de-Pertuis;43.737;5.690;10
+Péone;44.117;6.906;7
+#FR;Île-de-France
+Vaux-le-Pénil;48.528;2.692;118
+Persan;49.153;2.272;93
+Le Perray-en-Yvelines;48.694;1.856;62
+Saint-Pierre-du-Perray;48.611;2.494;61
+Vert-le-Petit;48.552;2.365;26
+Perthes;48.478;2.555;21
+Périgny;48.697;2.555;21
+Fontenay-Saint-Père;49.025;1.758;10
+Penchard;48.987;2.861;9
+Pécy;48.656;3.082;7
+Chalautre-la-Petite;48.529;3.312;6
+Pecqueuse;48.647;2.048;6
+Perdreauville;48.797;1.681;6
+Le Perchay;49.111;1.933;5
+#GB;England
+Peckham;51.474;-0.070;716
+Perry Vale;51.436;-0.044;156
+Petersfield;51.005;-0.934;150
+Pelsall;52.629;-1.967;114
+Penistone;53.526;-1.630;110
+Penkridge;52.726;-2.116;78
+Pershore;52.112;-2.076;76
+Penryn;50.168;-5.104;73
+Peasedown Saint John;51.317;-2.424;63
+Pembury;51.143;0.322;61
+Pelton;54.873;-1.609;54
+Hatfield Peverel;51.776;0.595;40
+Pewsey;51.339;-1.765;36
+Pegswood;55.179;-1.645;33
+Perranporth;50.344;-5.156;32
+Pevensey;50.820;0.340;32
+North Petherton;51.092;-3.015;31
+South Petherton;50.948;-2.807;31
+Pevensey Bay;50.812;0.349;29
+Peaslake;51.192;-0.447;27
+Petworth;50.987;-0.610;25
+East Peckham;51.212;0.386;25
+Pensilva;50.503;-4.415;17
+Rotherfield Peppard;51.531;-0.978;15
+Sampford Peverell;50.919;-3.381;13
+Perranwell;50.213;-5.121;12
+Pensford;51.371;-2.547;9
+Pebworth;52.120;-1.812;8
+Pelynt;50.366;-4.523;8
+Peterchurch;52.042;-2.956;7
+Penshurst;51.173;0.183;7
+West Pennard;51.141;-2.647;7
+Weston under Penyard;51.908;-2.537;7
+Peopleton;52.153;-2.091;6
+Peldon;51.813;0.886;6
+Furneux Pelham;51.931;0.081;6
+Peasenhall;52.271;1.451;5
+Petton;52.833;-2.833;0
+Pertenhall;52.279;-0.414;0
+Peover Superior;53.250;-2.350;0
+Pencoyd;51.933;-2.700;0
+Peakirk;52.646;-0.273;0
+Perranarworthal;50.206;-5.120;0
+#GB;Scotland
+Peebles;55.652;-3.189;84
+Peterculter;57.099;-2.266;46
+Pencaitland;55.907;-2.895;15
+#GB;Wales
+Pembroke Dock;51.692;-4.940;97
+Pencoed;51.524;-3.500;92
+Pembroke;51.675;-4.913;76
+Pentre;51.654;-3.491;54
+Penyffordd;53.148;-3.046;36
+Penparcau;52.403;-4.074;31
+Penmaenmawr;53.267;-3.933;25
+Pentyrch;51.529;-3.295;23
+Pen-clawdd;51.640;-4.099;19
+Penygroes;53.055;-4.285;18
+Penrhyndeudraeth;52.933;-4.067;15
+Pencader;52.001;-4.266;11
+Penally;51.660;-4.724;8
+Penley;52.953;-2.870;6
+Penysarn;53.390;-4.317;6
+Pentraeth;53.284;-4.218;6
+Penybont;52.267;-3.300;0
+Penllyn;51.474;-3.479;0
+Pengam;51.665;-3.227;0
+Pennard;51.576;-4.087;0
+#GM;Upper River
+Perai;13.383;-14.033;10
+#GP;Guadeloupe
+Petit-Canal;16.379;-61.487;86
+Petites Anses;15.850;-61.645;13
+#GR;Attica
+Néa Péramos;38.006;23.423;73
+Néa Pentéli;38.061;23.859;69
+Pentéli;38.050;23.867;49
+Pérdhika;37.692;23.453;7
+#GR;Central Greece
+Pelasgía;38.948;22.840;24
+#GR;Central Macedonia
+Péfka;40.658;22.994;134
+Pélla;40.762;22.526;25
+Perístasi;40.274;22.542;24
+Pefkochóri;39.988;23.612;22
+Néo Petrítsi;41.275;23.294;19
+Pentálofos;40.743;22.853;19
+Néa Pélla;40.765;22.492;16
+Ágios Pétros;40.867;22.583;15
+Perivolákion;40.744;23.036;13
+Pentaplátano;40.819;22.419;10
+Petraía;40.720;22.144;9
+Pentápoli;41.050;23.689;8
+Peristerá;40.549;23.165;8
+Pedinó;40.910;22.873;7
+Pefkodásos;41.038;22.576;6
+#GR;Crete
+Perivólia;35.485;23.994;33
+Pérama;35.370;24.703;17
+#GR;East Macedonia and Thrace
+Néa Péramos;40.839;24.301;35
+Petrochóri;41.087;24.841;27
+Petroússa;41.195;24.017;20
+Péplos;40.958;26.266;10
+Peteinós;41.101;24.898;10
+Pérni;41.001;24.636;9
+Petropigí;40.987;24.615;5
+#GR;Epirus
+Pediní;39.600;20.843;29
+Péta;39.167;21.035;20
+Pérama;39.693;20.847;18
+Pérdika;39.370;20.304;15
+Pentéli;39.665;20.837;6
+Pétra;39.166;21.113;5
+Pétra;39.157;20.819;5
+#GR;Ionian Islands
+Perivóli;39.419;20.015;13
+Perama;39.583;19.912;10
+Peratáta;38.136;20.564;8
+Perouládes;39.786;19.673;7
+Petrití;39.453;19.998;7
+#GR;North Aegean
+Pétra;39.327;26.176;30
+Pérama;39.043;26.505;7
+#GR;Peloponnese
+Petrítsi;37.007;21.837;39
+Petalídi;36.958;21.927;26
+Pellána;37.206;22.321;19
+Periyiáli;37.940;22.839;15
+Perachóra;38.030;22.949;11
+Ágios Pétros;37.328;22.547;9
+#GR;South Aegean
+Péran Triovasálos;36.741;24.436;6
+#GR;Thessaly
+Petrotó;39.586;21.964;8
+Pedinó;39.518;21.952;8
+Petróporo;39.562;21.928;6
+#GR;West Greece
+Pelópi;37.674;21.593;11
+Pendálofon;38.485;21.247;9
+Petrotó;38.162;21.807;5
+#GR;West Macedonia
+Pérasma;40.753;21.468;35
+Perdíkkas;40.560;21.698;14
+Pentávryso;40.454;21.142;6
+#GT;Guatemala
+San Pedro Sacatepéquez;14.686;-90.643;143
+#GT;Huehuetenango
+San Pedro Necta;15.491;-91.766;36
+San Rafael Petzal;15.405;-91.665;15
+#GT;Jalapa
+San Pedro Pinula;14.663;-89.846;33
+#GT;Quiché
+San Pédro Jocopilas;15.095;-91.151;10
+#GT;Sololá
+San Pedro La Laguna;14.693;-91.272;97
+#GW;
+Pefiné;11.872;-15.595;148
+#HK;Islands
+Peng Chau;22.283;114.033;78
+#HK;Kowloon City
+Royal Peninsula;22.305;114.185;44
+#HN;Choluteca Department
+Pespire;13.592;-87.362;32
+El Perico;13.139;-87.032;10
+#HN;Cortés Department
+Peña Blanca;15.533;-88.050;36
+El Perico;15.083;-88.100;11
+#HN;El Paraíso Department
+El Pescadero;13.933;-86.550;9
+#HN;Francisco Morazán Department
+El Pedernal;14.700;-87.117;16
+#HN;La Paz Department
+San Pedro de Tutule;14.251;-87.854;72
+#HN;Lempira Department
+La Laguna del Pedernal;14.817;-88.567;9
+#HN;Santa Bárbara Department
+Petoa;15.269;-88.289;121
+San Pedro Zacapa;14.757;-88.114;105
+#HR;Brod-Posavina
+Staro Petrovo Selo;45.231;17.520;13
+Stari Perkovci;45.218;18.349;9
+#HR;County of Osijek-Baranja
+Petrijevci;45.613;18.535;19
+Petlovac;45.758;18.528;5
+#HR;Dubrovnik-Neretva
+Petrača;42.633;18.193;10
+#HR;Istria
+Sveti Petar u Šumi;45.184;13.868;11
+Peroj;44.952;13.797;9
+#HR;Karlovac
+Sveti Petar;45.268;15.206;6
+#HR;Koprivnica-Križevci
+Peteranec;46.192;16.892;12
+Sveti Petar Orehovec;46.079;16.454;2
+#HR;Krapina-Zagorje
+Petrovsko;46.168;15.841;2
+#HR;Lika-Senj
+Perušić;44.649;15.383;8
+#HR;Međimurje
+Peklenica;46.497;16.473;11
+#HR;Sisak-Moslavina
+Petrinja;45.438;16.290;130
+Peščenica;45.604;16.169;8
+#HR;Varaždin
+Petrijanec;46.349;16.225;13
+Sveti Petar Ludbreški;46.251;16.692;5
+#HR;Vukovar-Srijem
+Petrovcy;45.289;18.944;6
+#HR;Zadar
+Petrcane;44.186;15.166;6
+#HR;Zagreb County
+Petrovina Turopoljska;45.691;16.030;8
+#HT;Nippes
+Petit Trou de Nippes;18.525;-73.508;21
+Petite Rivière de Nippes;18.476;-73.235;18
+#HT;Nord-Est
+Perches;19.522;-71.923;19
+#HT;Nord-Ouest
+Petite Anse;19.630;-73.155;15
+#HT;Sud
+Camp Perrin;18.326;-73.867;10
+#HU;Baranya
+Pécsvárad;46.160;18.423;40
+Pellérd;46.034;18.154;19
+#HU;Borsod-Abaúj-Zemplén
+Perkupa;48.467;20.700;8
+#HU;Budapest
+Pest;47.500;19.083;10017
+Pestlőrinc;47.430;19.216;587
+Pesterzsébet;47.433;19.117;360
+Pestújhely;47.540;19.134;106
+Pesthidegkút;47.558;18.964;91
+#HU;Bács-Kiskun
+Petőfiszállás;46.622;19.862;15
+#HU;Fejér
+Perkáta;47.047;18.787;42
+#HU;Győr-Moson-Sopron
+Pér;47.612;17.806;24
+#HU;Heves County
+Petőfibánya;47.770;19.700;31
+Pétervására;48.017;20.100;21
+Pély;47.483;20.350;14
+#HU;Pest County
+Péteri;47.391;19.410;27
+Perbál;47.590;18.761;22
+Penc;47.803;19.249;16
+#HU;Szabolcs-Szatmár-Bereg
+Petneháza;48.061;22.075;20
+Penészlek;47.633;22.150;9
+Penyige;47.996;22.564;7
+#HU;Veszprém
+Pétfürdő;47.167;18.117;49
+#ID;Aceh
+Peureulak;4.810;97.890;0
+Penaron;4.641;97.684;0
+Peuleumat;3.527;97.031;0
+Pegasing;4.577;96.776;0
+Peukanbada;5.536;95.228;0
+#ID;Bali
+Banjar Pelaga;-8.293;115.225;0
+Penebel;-8.421;115.145;0
+Pecatu;-8.832;115.125;0
+Peneng;-8.380;115.194;0
+Pergan;-8.427;115.195;0
+Petiga;-8.436;115.177;0
+Penatahan Kaja;-8.436;115.126;0
+Pemijian;-8.450;115.219;0
+Pegongan;-8.486;115.227;0
+Pengembunan;-8.495;115.154;0
+Petang;-8.396;115.219;0
+Banjar Pempatan;-8.380;115.418;0
+Banjar Penida Kaja;-8.433;115.386;0
+Banjar Pesaban Kawan;-8.470;115.403;0
+Banjar Pengotan;-8.326;115.362;0
+Banjar Pekandelan;-8.538;115.399;0
+Banjar Pekandelan;-8.516;115.401;0
+Banjar Pegatepan;-8.554;115.407;0
+Banjar Peken;-8.556;115.421;0
+Pegayaman;-8.184;114.987;0
+Banjar Pegeringsingan;-8.476;115.567;0
+Banjar Penyalin;-8.533;115.109;0
+Banjar Pekandelan;-8.548;115.080;0
+Banjar Pejaten;-8.576;115.107;0
+Banjar Pemangkalan;-8.624;115.200;0
+Banjar Pekenjelodan;-8.575;115.178;0
+Banjar Dauh Peken;-8.591;115.143;0
+Banjar Pedawa;-8.237;115.026;0
+Banjar Petak;-8.445;115.320;0
+Banjar Petuludesa;-8.487;115.274;0
+Banjar Pesalakan;-8.481;115.302;0
+Pelapuan;-8.267;114.989;0
+Banjar Peguyangan;-8.119;115.093;0
+Penggakrajeng;-8.324;115.618;0
+Pekutatan;-8.421;114.823;0
+Penyabangan;-8.165;114.728;0
+Ped;-8.674;115.506;0
+Pejukutan;-8.749;115.586;0
+#ID;Banten
+Perdana;-6.528;105.840;0
+Pekijing;-6.123;106.103;0
+Peusar;-6.633;105.718;0
+Pematangluhur;-6.771;105.646;0
+Perumahan Kopi;-6.677;105.961;0
+Perintis;-6.528;105.803;0
+Pematang;-6.508;105.937;0
+Peuteuy;-6.261;106.003;0
+Penikebon;-6.342;106.088;0
+Peucangpari;-6.712;106.111;0
+#ID;Central Java
+Penanggapan;-7.063;108.787;0
+Pesawahan;-7.524;109.168;0
+Penisihan;-7.587;109.159;0
+Pekuncen;-7.560;109.119;0
+Peting;-7.181;111.460;0
+Pecaren;-7.007;111.300;0
+Pecinan;-6.532;111.055;0
+Pesagen;-6.603;111.013;0
+Pengilon;-6.818;111.156;0
+Pentungan;-6.691;111.110;0
+Pencil;-6.741;111.115;0
+Pekuwon;-6.724;111.161;0
+Pengkol;-6.734;111.292;0
+Pentil;-6.750;111.308;0
+Pelemsari;-6.832;111.312;0
+Pengkolrejo;-6.960;111.324;0
+Pelem;-6.982;111.258;0
+Pendok;-6.631;111.528;0
+Pesucen;-6.854;111.483;0
+Pelem;-6.998;111.433;0
+Pesahangan;-7.279;108.828;0
+#ID;Central Kalimantan
+Petakbehandang;-2.078;113.436;0
+Pembuanghulu;-2.509;112.151;0
+Kuala Pembuang;-3.392;112.550;0
+#ID;Central Sulawesi
+Pendolo;-2.075;120.685;19
+#ID;East Java
+Petung;-8.207;113.582;0
+Penanggal;-8.142;113.043;0
+Petaunan;-8.004;113.977;0
+Pesanggaran;-8.570;114.100;0
+Pelem Satu;-8.044;111.458;0
+Pepe;-7.402;112.769;0
+Permanu;-8.064;112.579;0
+Penarukan;-8.135;112.579;0
+Pelem;-8.158;111.882;0
+Pengkok;-7.167;111.610;0
+Pengkol;-7.235;111.593;0
+Pelem;-7.241;111.707;0
+Persen;-8.531;114.325;0
+Penataban Krajan Satu;-8.207;114.356;0
+Penganjuran Krajan;-8.219;114.371;0
+Perjuangan;-8.138;113.182;0
+Peji Satu;-8.264;113.706;0
+Pengotaan;-8.016;113.779;0
+Pekauman Krajan Satu;-8.001;113.793;0
+Perante Utara;-7.755;114.217;0
+Perante Tengah;-7.759;114.220;0
+Pesantren;-6.815;111.844;0
+Pelang;-6.896;111.993;0
+Pericik;-6.923;112.052;0
+Penambangan;-6.938;112.061;0
+Pelangwot;-6.986;112.279;0
+Petung;-6.973;112.478;0
+Pengulu;-6.987;112.563;0
+Penitik;-8.325;113.504;0
+Pecoro;-8.209;113.591;0
+Krajan Petung;-8.196;111.562;0
+Pecuk;-8.146;111.831;0
+Pesisir;-7.115;113.751;0
+Penatu;-7.038;113.899;0
+Pesisir;-6.889;112.966;0
+Pedaringan;-6.902;113.027;0
+Pedatar Timur;-6.942;113.739;0
+Perreng;-6.876;113.969;0
+Petong;-6.973;114.025;0
+Penanggungan;-8.019;113.778;0
+Pesisir;-7.109;113.672;0
+Pesisir;-7.110;113.691;0
+#ID;East Kalimantan
+Penajam;-1.249;116.770;0
+#ID;East Nusa Tenggara
+Peuara;-8.244;123.751;0
+Pesek;-8.706;120.618;0
+Pejek;-8.646;120.722;0
+Pedak;-8.671;120.693;0
+Penang;-9.845;120.246;0
+Pering;-8.323;120.396;0
+Penfui;-10.177;123.658;0
+Peuhaq;-8.177;123.797;0
+Pedat;-8.712;122.462;0
+Pemana;-8.350;122.321;0
+#ID;Jambi
+Pelabuhan Dagang;-1.146;103.085;0
+#ID;Lampung
+Pekalongan;-5.083;105.359;0
+Penengahan;-5.771;105.697;0
+#ID;Maluku
+Pelau;-3.520;128.468;0
+#ID;North Kalimantan
+Long Peso;2.690;116.785;0
+#ID;North Maluku
+Petani;0.329;128.653;0
+#ID;North Sumatra
+Pematang Raya;2.966;98.847;0
+#ID;Riau
+Peranap;-0.545;101.984;0
+Pasir Pengaraian;0.865;100.295;0
+#ID;South Kalimantan
+Pelaihari;-3.799;114.779;0
+Pendawanbaru;-2.530;115.242;0
+#ID;South Sumatra
+Peninjawan;-3.869;104.382;0
+Pengandonan;-4.054;103.877;0
+Pedamaran;-3.488;104.838;0
+#ID;West Java
+VILLA PERMATA HIJAU;-6.042;106.085;10
+Perum;-7.170;107.897;0
+Peer;-7.203;107.977;0
+Peujeuh;-7.015;107.978;0
+Peundeuy;-7.304;108.101;0
+Pepayan;-7.367;108.022;0
+Pesantren;-7.371;108.049;0
+Petakan;-7.691;108.128;0
+Pengkolan;-7.304;108.244;0
+Pegadungan;-7.593;108.371;0
+Pende;-7.330;108.401;0
+#ID;West Nusa Tenggara
+Pemenang;-8.404;116.103;10
+Penyaring Bawah;-8.470;117.466;0
+Penaraga;-8.466;118.757;0
+Penanae;-8.460;118.764;0
+Pengembur Dua;-8.807;116.263;0
+Peresak Barat;-8.658;116.552;0
+Pemongkong;-8.845;116.482;0
+Penimbung Barat;-8.547;116.135;0
+Pediti;-8.588;116.330;0
+Peseng;-8.580;116.374;0
+Pendaleman;-8.684;116.240;0
+Permas;-8.738;116.208;0
+Perian Selatan;-8.564;116.393;0
+Penunjak;-8.745;116.240;0
+Pengkelakmas;-8.734;116.499;0
+#ID;West Sulawesi
+Petoosang;-3.428;118.991;0
+#IL;Southern District
+Peduyim;31.327;34.612;5
+#IM;Peel
+Peel;54.222;-4.691;54
+#IN;Andhra Pradesh
+Peddaboddepalle;17.661;82.630;128
+Perur;13.619;79.383;111
+Pedda bhogili;18.661;83.378;67
+pedda nakkalapalem;15.867;80.162;25
+#IN;Chhattisgarh
+Pendra;22.775;81.960;141
+#IN;Goa
+Pernem;15.723;73.795;56
+#IN;Gujarat
+Petro-Chemical Complex INA;22.375;73.118;20
+#IN;Jharkhand
+Pelāwāl;24.016;85.338;148
+#IN;Kerala
+Perole;12.257;75.139;150
+Peramangalam;10.573;76.169;133
+Perya;11.833;75.854;127
+Pēragam;10.599;76.024;121
+Peringandūr;10.625;76.199;56
+#IN;Tamil Nadu
+Perungudi;12.961;80.241;431
+Pedappai;12.885;80.022;141
+Pennāthur;12.247;79.226;137
+Periyakoduveri;11.478;77.299;123
+Periyapatti;10.758;77.271;106
+Peraiyur;9.736;77.790;104
+Periyapattinam;9.273;78.902;97
+Pennathur;12.847;79.111;94
+Perumpāndi;10.969;79.374;86
+Perūr;10.975;76.913;83
+Peddikuppam;13.441;80.122;80
+Periyanegamam;10.743;77.103;79
+Periyākkurichchi;11.540;79.489;76
+Perumānallūr;11.205;77.359;74
+Perungulam;8.641;77.998;72
+Pettāmpālaiyam;11.350;77.571;72
+Perumbākkam;13.039;79.813;65
+Peralam;10.963;79.661;61
+Peruvila;8.185;77.396;61
+Sarkār Periyapālaiyam;11.131;77.404;60
+Peranamallūr;12.571;79.433;58
+Perumagalur;10.198;79.192;56
+Periyagaram;12.489;78.518;49
+#IR;Golestan
+Panj Peykar;36.949;54.160;25
+#IR;Hormozgan
+Pey Posht;26.880;55.927;18
+#IR;Isfahan
+Pelārat;32.465;51.579;13
+#IR;Māzandarān
+Dānyāl Peyghambar;36.680;51.186;12
+Peţrūd;36.708;52.869;10
+#IR;Tehran
+Peyghambar;35.541;51.044;20
+#IT;Abruzzo
+Pratola Peligna;42.097;13.875;70
+Penne;42.455;13.928;60
+Pescina;42.024;13.651;35
+Pescasseroli;41.803;13.787;22
+Fara Filiorum Petri;42.242;14.180;13
+Lama dei Peligni;42.042;14.187;12
+Pescocostanzo;41.887;14.066;11
+Torricella Peligna;42.024;14.259;10
+Petriccione;42.698;13.839;10
+Zona P.E.E.P.;42.607;14.058;8
+Pereto;42.058;13.102;7
+Pettorano sul Gizio;41.973;13.960;5
+Perano;42.105;14.396;5
+Taranta Peligna;42.021;14.171;4
+Pennapiedimonte;42.156;14.194;4
+Penna Sant'Andrea;42.594;13.772;3
+Pennadomo;42.004;14.323;3
+Pescosansonesco Nuovo;42.255;13.885;2
+San Benedetto in Perillis;42.184;13.770;1
+#IT;Aosta Valley
+Perloz;45.614;7.808;1
+Petit Fenis;45.751;7.464;1
+#IT;Apulia
+Pezze di Greco;40.810;17.413;49
+Peschici;41.945;16.016;34
+#IT;Basilicate
+Corleto Perticara;40.382;16.039;25
+Pescopagano;40.835;15.399;19
+Pedali;39.995;16.060;8
+Craco Peschiera;40.359;16.496;6
+Guardia Perticara;40.362;16.098;6
+#IT;Calabria
+Pellaro;38.017;15.650;130
+Petilia Policastro;39.113;16.782;57
+Petronà;39.044;16.758;24
+Pedace-Perito;39.276;16.336;19
+Pernocari-Presinaci;38.612;16.005;16
+Ceramida-Pellegrina;38.297;15.826;14
+Pentone;38.986;16.582;12
+Serra Pedace;39.279;16.346;10
+Petrizzi;38.702;16.472;9
+Pertina;39.516;16.441;6
+Pedivigliano;39.110;16.305;4
+#IT;Campania
+Pendino;40.847;14.263;168
+Lancusi-Penta-Bolano;40.761;14.785;58
+Piazza-Tralia-Pendolo;40.674;14.505;44
+Prato Perillo;40.397;15.525;33
+Pezzano-Filetta;40.698;14.870;24
+Moio della Civitella-Pellare;40.247;15.269;16
+Pellezzano;40.725;14.757;12
+Petina;40.532;15.373;12
+Pesco Sannita;41.233;14.811;11
+Maccoli-Perrillo;41.088;14.806;10
+Iannassi-Bosco Perrotta;41.091;14.834;9
+Petruro;40.867;14.753;9
+Pezzalunga;40.980;14.436;6
+Pescopagano;41.056;13.927;6
+Perito;40.299;15.147;5
+Pertosa;40.543;15.450;4
+Perdifumo;40.267;15.017;4
+Petruro Irpino;41.032;14.798;2
+#IT;Emilia-Romagna
+Castiglione dei Pepoli;44.143;11.160;28
+Pennabilli;43.817;12.267;10
+Pegola;44.691;11.500;9
+Perticara;43.906;12.242;6
+Palata Pepoli;44.792;11.233;6
+Pellegrino Parmense;44.730;9.932;4
+Pecorara;44.876;9.384;1
+#IT;Friuli Venezia Giulia
+Pertegada;45.722;13.044;19
+Percoto;45.975;13.323;15
+Perteole;45.852;13.383;7
+#IT;Lazio
+Penitro;41.273;13.693;21
+Pescia Romana;42.400;11.497;10
+Pescosolido;41.749;13.657;7
+Pescorocchiano;42.206;13.147;6
+Landi-Pedica;41.641;12.716;6
+Percile;42.095;12.910;3
+Petrella Salto;42.294;13.068;3
+#IT;Liguria
+Pedemonte;44.503;8.926;58
+Pero;44.388;8.549;7
+Perinaldo;43.867;7.672;5
+Molino-Pera;44.488;8.309;2
+#IT;Lombardy
+Cassina de' Pecchi;45.516;9.360;110
+Pero;45.510;9.087;96
+Pessano Con Bornago;45.549;9.381;85
+Zelo Buon Persico;45.412;9.432;61
+Pedrengo;45.696;9.735;58
+Pegognaga;44.995;10.860;47
+Bolladello-Peveranza;45.686;8.845;39
+San Pellegrino Terme;45.834;9.668;38
+Pescarenico;45.845;9.399;30
+Persico Dosimo;45.186;10.105;27
+Villa Pedergnano;45.585;9.994;24
+Pescate;45.833;9.394;22
+Peia;45.799;9.899;19
+Pezzaze;45.776;10.236;16
+Perego;45.738;9.363;13
+Pescarolo;45.194;10.186;12
+Pellio Intelvi;45.980;9.059;10
+Calcinate del Pesce;45.816;8.763;10
+Penzano;45.810;9.258;7
+Pertica Bassa;45.753;10.372;7
+Pertica Alta;45.742;10.344;6
+Perledo;46.015;9.296;6
+Pessina Cremonese;45.185;10.248;3
+Peglio;46.160;9.295;2
+Pedesina;46.082;9.549;0
+#IT;Molise
+San Martino in Pensilis;41.878;15.018;43
+Petacciato;42.008;14.860;29
+Pesche;41.606;14.276;14
+Petrella Tifernina;41.691;14.698;11
+Pescolanciano;41.680;14.337;9
+Sant'Angelo del Pesco;41.882;14.254;4
+Pettoranello del Molise;41.573;14.278;4
+Pescopennataro;41.878;14.294;3
+#IT;Piedmont
+Torre Pellice;44.821;7.217;40
+Villar Perosa;44.918;7.248;39
+Pernate;45.460;8.678;34
+Perosa Argentina;44.959;7.192;29
+Sommariva Perno;44.746;7.901;26
+Peveragno;44.321;7.619;26
+Chiusa di Pesio;44.326;7.674;24
+Pecetto;45.018;7.751;23
+Pettinengo;45.613;8.104;16
+Pessione;44.965;7.841;13
+Pezzana;45.262;8.484;13
+Pettenasco;45.817;8.407;11
+Villar Pellice;44.809;7.160;8
+Torreratti-Persi;44.733;8.967;6
+Pertusio;45.356;7.642;5
+Pella;45.797;8.384;5
+Perosa Canavese;45.397;7.831;5
+Pecetto di Valenza;44.989;8.670;5
+Pessinetto;45.287;7.415;5
+Bobbio Pellice;44.809;7.117;4
+Pertengo;45.236;8.417;3
+Perrero;44.938;7.113;2
+Pecco;45.452;7.777;2
+Penango;45.033;8.252;2
+Perlo;44.332;8.086;1
+Perletto;44.599;8.213;1
+Pezzolo Valle Uzzone;44.539;8.194;1
+#IT;Sardinia
+Perfugas;40.832;8.884;21
+Perdasdefogu;39.680;9.441;20
+Perdaxius;39.160;8.611;8
+#IT;Sicily
+Pedara;37.624;15.057;121
+Petrosino;37.713;12.500;68
+Petralia Sottana;37.809;14.093;27
+Pedagaggi;37.192;14.937;21
+Pedalino;37.023;14.581;21
+Pettineo;37.968;14.291;14
+Petrosino;37.884;14.799;12
+Pennisi;37.649;15.124;11
+Petralia Soprana;37.801;14.108;11
+Pergusa;37.524;14.306;10
+#IT;The Marches
+Pergola;43.555;12.836;41
+Pedaso;43.098;13.841;18
+Orciano di Pesaro;43.689;12.972;14
+Petriolo;43.221;13.462;13
+San Giorgio di Pesaro;43.722;12.980;8
+Petritoli;43.068;13.664;8
+Bellaria-Pole-Petriccio;43.614;12.631;8
+Penna San Giovanni;43.056;13.425;6
+Peglio;43.696;12.498;5
+Petriano;43.779;12.732;3
+#IT;Trentino-Alto Adige
+Pergine Valsugana;46.064;11.238;115
+Pedersano;45.920;11.021;9
+Alba-Penia;46.458;11.797;9
+Perca;46.793;11.983;6
+Pellizzano;46.310;10.758;6
+Pera;46.441;11.693;5
+Pelugo;46.089;10.724;4
+#IT;Tuscany
+Pescia;43.887;10.688;116
+Tavarnelle Val di Pesa;43.562;11.172;72
+San Casciano in Val di Pesa;43.660;11.185;62
+Castiglione della Pescaia;42.769;10.877;39
+Le Casine-Perignano-Spinelli;43.600;10.583;33
+Peccioli;43.550;10.717;27
+Pelago;43.773;11.501;11
+Palazzo del Pero;43.421;11.976;6
+Pergine Valdarno;43.470;11.686;6
+Penna;43.567;11.610;6
+Pescaglia;43.965;10.413;2
+#IT;Umbria
+Petrignano;43.103;12.532;32
+Penna in Teverina;42.493;12.358;9
+#IT;Veneto
+Pescantina;45.485;10.868;117
+Peschiera del Garda;45.439;10.686;77
+San Giorgio delle Pertiche;45.541;11.894;70
+Peseggia-Gardigiano;45.562;12.179;48
+Pedavena;46.040;11.883;32
+Pedemonte;45.503;10.919;31
+Pellestrina;45.277;12.302;27
+Pernumia;45.259;11.787;23
+Pederobba;45.876;11.950;19
+Pegolotte;45.192;12.038;13
+Lama Pezzoli;45.044;11.909;13
+Pettorazza Grimani;45.136;11.988;12
+Pezzan;45.693;12.096;11
+Pero;45.706;12.349;11
+Grumolo Pedemonte;45.724;11.492;10
+Perzacco;45.364;11.186;9
+Pezzan;45.698;12.292;9
+Pellegrina;45.229;11.020;9
+Arquà Petrarca;45.269;11.720;9
+Pedemonte;45.908;11.309;8
+Pederiva;45.423;11.466;8
+Pesine Bisse;45.599;10.752;7
+Pesina Spezie;45.602;10.771;7
+Perarolo di Cadore;46.394;12.356;1
+#JM;Saint Andrew Parish
+Penwood;18.010;-76.833;116
+#JM;Westmoreland
+Petersfield;18.262;-78.071;35
+#KH;Mondolkiri
+Pechreada;12.553;107.424;0
+#KH;Prey Veng
+Peam Ro;11.309;105.284;0
+Peam Chor;11.099;105.221;0
+#KH;Ratanakiri
+Kaoh Peak;14.029;106.908;8
+#KY;
+Pedro;19.276;-81.275;104
+Pease Bay;19.288;-81.242;86
+#KZ;Almaty
+Pervomayka;43.374;76.940;79
+#KZ;East Kazakhstan
+Pervorossiyskoye;49.717;83.849;26
+#KZ;West Kazakhstan
+Peremetnoe;51.198;50.853;40
+#LS;Leribe
+Peka;-28.969;27.763;59
+#LT;Klaipėda County
+Pervalka;55.415;21.098;31
+#LU;Esch-sur-Alzette
+Pétange;49.558;5.881;72
+Peppange;49.524;6.130;9
+#LU;Redange
+Perlé;49.812;5.766;6
+#MD;Briceni
+Pereriţa;48.208;26.918;9
+#MD;Cahul
+Pelinei;45.828;28.321;14
+#MD;Căuşeni
+Pervomaisc;46.699;29.091;13
+#MD;Orhei
+Peresecina;47.255;28.769;61
+Pelivan;47.404;28.776;14
+#MD;Transnistria
+Pervomaisc;46.733;29.962;73
+#ME;Berane
+Pešca;42.829;19.865;18
+#ME;Budva
+Petrovac na Moru;42.206;18.942;15
+#ME;Kotor
+Perast;42.487;18.699;6
+#ME;Petnjica Municipality
+Petnjica;42.910;19.964;0
+#MK;Grad Skopje
+Gjorče Petro;42.008;21.353;410
+#MK;Pehchevo
+Pehčevo;41.763;22.890;24
+#MK;Sopište
+Sveta Petka;41.941;21.334;6
+#MM;Yangon
+Dar Pein South;17.030;96.366;114
+Peinnegon;16.882;96.103;82
+Dar Pein North;17.037;96.366;39
+Peik Swei;16.726;96.069;25
+Pein Hne Kone;16.638;96.030;23
+Pet Inn Ka Lay;16.982;95.930;9
+#MS;Saint Peter
+Saint Peters;16.773;-62.217;0
+#MT;Eastern
+Pembroke;35.930;14.478;38
+#MU;Black River
+Petite Rivière;-20.196;57.446;53
+Petite Case Noyale;-20.404;57.371;15
+#MU;Grand Port
+Petit Bel Air;-20.400;57.695;10
+#MU;Rivière du Rempart
+Petit Raffray;-20.020;57.623;94
+Péreybère;-19.999;57.589;50
+#MX;Aguascalientes
+San Antonio de Peñuelas;21.675;-102.297;21
+Peñuelas (El Cienegal);21.723;-102.276;17
+El Refugio de Peñuelas;21.717;-102.289;16
+Buenavista de Peñuelas;21.718;-102.296;9
+#MX;Baja California
+Estación Pescaderos;32.311;-115.138;11
+Lomas del Pedregal;32.489;-116.794;9
+Tres M (Pérez);32.502;-116.791;9
+Poblado Francisco Santana Peralta;32.469;-115.068;8
+Ladrillera Pescador;32.250;-116.936;6
+Colonia Francisco Santana Peralta;32.681;-114.754;6
+#MX;Baja California Sur
+El Pescadero;23.364;-110.168;23
+San Pedro;23.926;-110.263;6
+#MX;Campeche
+Pejelagarto;18.189;-90.996;8
+#MX;Chiapas
+San Pedro Buenavista;16.083;-93.117;84
+Petalcingo;17.227;-92.415;68
+San Pedro Nichtalucum;17.034;-92.727;19
+Perla de Acapulco;16.796;-91.478;15
+San Pedro Yutniotic;16.087;-91.387;10
+Peña Limonar;17.121;-91.707;10
+San Pedro Pedernal;16.663;-92.323;9
+Laguna Petej;16.790;-92.668;8
+San Pedro la Tejería;16.729;-92.510;7
+Natividad Pechuag;17.108;-92.618;7
+San Pedro el Achiote (San Pedro Mártir);17.000;-92.931;5
+San Pedro;17.396;-92.214;5
+#MX;Chihuahua
+Peña Blanca;29.290;-107.711;11
+La Perla;28.307;-104.550;9
+San Pedro de Chinatú (Ranchería San Pedro);26.186;-106.621;5
+Pedernales;28.412;-107.108;5
+#MX;Coahuila
+El Perú;25.603;-103.343;18
+Boquilla de las Perlas;25.328;-103.289;17
+La Perla;25.499;-103.358;16
+#MX;Colima
+Benito Juárez de Peña Colorada (El Poblado);19.362;-104.092;9
+#MX;Durango
+Peñón Blanco;24.792;-104.034;53
+Pedriceña;25.116;-103.788;18
+La Perla;25.285;-104.050;8
+Mesa de San Pedro;23.392;-105.596;8
+San Pedro del Gallo;25.565;-104.293;6
+Pedro Vélez;24.241;-103.807;6
+La Peña;23.570;-105.376;6
+#MX;Guanajuato
+San Pedro de los Naranjos;20.226;-100.938;45
+Loma Pelada;20.572;-101.294;43
+San Pedro Tenango;20.507;-100.633;37
+San Pedro Tenango el Nuevo;20.531;-100.672;27
+Estación Pénjamo;20.394;-101.693;26
+Colonia Pedro María Anaya;20.526;-100.878;15
+Peñuelas;20.717;-101.297;14
+Labor de Peralta;20.409;-101.409;14
+Zapote de Peralta;20.451;-101.395;13
+Peñuelas;20.880;-101.854;12
+San Bernardo Peña Blanca;20.462;-101.483;12
+San Pablo Pejo;20.034;-100.937;12
+La Cuesta de Peñones;21.083;-100.235;12
+San Pedro de Ibarra;21.484;-101.542;12
+Peralta;20.474;-101.408;11
+Providencia de Pérez;20.606;-101.426;10
+El Perico;20.357;-101.137;10
+Salto de Peña;20.305;-100.615;10
+San Pedro del Monte (La Huizachera);21.031;-101.715;9
+Peñuelas;21.386;-100.790;8
+El Peñón;20.628;-100.643;8
+El Pedregal de Arriba;20.400;-101.706;7
+San Pedro de los Agustinos;20.227;-100.568;6
+Rústico San Pedro;21.033;-101.706;6
+El Penitente;21.181;-101.637;5
+Guayabito de Pedroza;20.376;-101.969;5
+#MX;Guerrero
+Petaquillas;17.486;-99.456;98
+San Pedro las Playas;16.823;-99.731;43
+San Luis San Pedro;17.266;-100.880;42
+Peras;17.359;-98.237;35
+Petacalco;17.981;-102.109;27
+El Pericón;16.980;-99.324;18
+Colonia el Pedregal;18.350;-99.856;16
+San Pedro Cacahuatepec;16.815;-99.668;14
+San Pedro Huitzapula Norte (Huitzapula Norte);17.426;-98.806;13
+San Pedro Cuitlapan;16.973;-98.252;12
+Petatlán;17.581;-98.990;9
+San Pedro y las Garzas;18.089;-100.520;8
+Las Peñas;16.633;-99.059;8
+San Pedro Petlacala;17.580;-98.672;8
+San Pedro Aytec;17.698;-98.526;8
+San Miguel Peras;17.324;-98.239;6
+Pénjamo;17.015;-100.115;6
+Tecomate Pesquería;16.696;-99.364;6
+Pericotepec;17.956;-100.217;5
+Arroyo San Pedro;17.037;-98.724;5
+#MX;Hidalgo
+San Pedro Huaquilpan;19.991;-98.868;45
+El Pedregal de San José;20.066;-98.410;28
+San Pedro Tlaquilpan;19.944;-98.753;21
+San Pedro Tlachichilco;20.161;-98.263;19
+General Pedro María Anaya;20.155;-99.348;15
+Lomas del Pedregal;19.746;-98.492;10
+Pepeyocatitla;20.914;-98.396;10
+Pedregoso;20.332;-99.643;9
+La Peña;20.269;-98.921;9
+San Pedro Nextlalpan;20.152;-99.387;8
+El Pedregal;19.936;-99.235;7
+Congreso Permanente Agrario;21.135;-98.298;6
+Pedregal de San Francisco;20.066;-98.403;6
+San Pedro Xochicuaco;21.223;-98.992;6
+San Pedro;20.611;-99.519;5
+San Pedro Capula;20.513;-99.156;5
+Peyula;21.039;-98.572;5
+#MX;Jalisco
+San Pedro Itzicán;20.317;-102.954;52
+Pegueros;20.953;-102.668;41
+Mismaloya (Fraccionamiento Pedregal de Santa Martha);20.607;-103.171;24
+Piedra Pesada;19.550;-104.477;13
+San Pedro Tesistán;20.228;-103.414;12
+San Pedro;20.818;-104.062;10
+San Pedro de Ruíz;20.287;-102.571;9
+Pérula;19.590;-105.124;8
+Epeche Chico (Penche Chico);19.939;-103.020;7
+San Pedro Toxín;19.590;-103.968;6
+Pedrito [Estación];21.134;-101.914;5
+#MX;Mexico City
+San Pedro Atocpan;19.202;-99.050;83
+#MX;Michoacán
+San Pedro Cahro;20.115;-102.653;120
+Conjunto Habitacional Villas del Pedregal;19.684;-101.304;109
+Pedernales;19.141;-101.470;61
+Penjamillo de Degollado;20.104;-101.933;34
+Colonia Vista Bella (Lomas del Peaje);19.491;-101.594;30
+Bocaneo (San Pedro);19.839;-100.817;21
+Francisco Sarabia (Cerrito Pelón);20.031;-102.702;21
+San Francisco Peribán;19.556;-102.399;21
+San Pedro de los Sauces;19.786;-101.138;19
+San Pedro Jácuaro;19.715;-100.644;19
+San Pedro Tarímbaro;19.805;-100.223;14
+El Pedregal;19.511;-101.449;12
+Tierras Coloradas (San Pedro);19.719;-100.646;11
+Peña del Panal;19.773;-101.189;11
+Canindo y Pedregal;20.119;-100.294;7
+San Pedro Pareo;19.533;-101.670;7
+San Pedro Naranjestil;18.299;-103.133;6
+Rancho Nuevo (Joyas del Pedregal);19.969;-102.354;6
+Petembo;19.122;-101.492;5
+San Pedro (San Pedro Carano);20.129;-101.513;5
+#MX;Morelos
+San Pedro Apatlaco;18.793;-98.960;126
+Pedro Amaro;18.596;-99.173;56
+Peña Flores (Palo Verde);18.867;-98.968;39
+Lomas del Pedregal;18.914;-99.151;10
+El Pedregal;19.006;-98.984;5
+#MX;México
+San Pedro Tultepec;19.266;-99.510;136
+San Pedro de los Baños;19.670;-99.836;121
+San Pedro Los Baños;19.625;-99.822;119
+San Pedro Tlaltizapan;19.199;-99.499;115
+San Pedro Cholula;19.264;-99.486;89
+San Pedro Arriba;19.484;-99.564;70
+San Pedro Abajo;19.485;-99.581;56
+San Pedro Zictepec;19.037;-99.578;56
+San Pedro Tlanixco;19.063;-99.652;53
+San Pedro el Alto;19.584;-99.880;47
+San Pedro Nexapa;19.083;-98.736;46
+San Nicolás Peralta;19.360;-99.485;46
+El Pedregal de Guadalupe Hidalgo;19.253;-99.465;45
+San Pedro Atlapulco;19.243;-99.394;43
+San Pedro del Rosal;19.778;-99.812;43
+San Pedro Xalpa;19.826;-99.185;42
+Sultepec de Pedro Ascencio de Alquisiras;18.859;-99.966;36
+Barrio de San Pedro la Cabecera;19.565;-99.750;29
+San Pedro Tepetitlán;19.628;-98.889;28
+San Pedro Limón;18.583;-100.306;27
+San Pedro Huitzizilapan;19.402;-99.475;27
+San Pedro Chiautzingo;19.571;-98.789;26
+San Pedro de la Hortaliza (Ejido Almoloyán);19.388;-99.818;25
+San Pedro el Alto;19.911;-99.964;21
+San Andrés del Pedregal;19.581;-99.868;21
+San Pedro de los Metates;19.899;-99.858;20
+San Pedro Tejalpa;19.256;-99.792;19
+Pérez de Galeana;19.979;-99.141;18
+San Pedro Tenayac;19.047;-100.177;18
+San Pedro Arriba 3ra. Sección;19.501;-99.557;18
+San Martín Obispo (San Martín San Pedro);19.319;-100.075;15
+Las Peñas;19.450;-99.999;15
+Paraje la Pera;19.381;-99.345;14
+San Pedro del Rincón;19.435;-100.014;13
+San Andrés de las Peras;19.556;-98.791;12
+El Rincón de los Perales;19.542;-99.828;11
+San Pedro Denxhi Centro;20.250;-99.967;11
+San Ignacio del Pedregal;19.607;-99.853;10
+Monte de Peña;19.732;-99.548;9
+San Pedro Hueyahualco;18.681;-99.978;9
+La Loma de Puente San Pedro;19.415;-99.584;9
+San Pedro Arriba 4ta. Sección (Cinco Reales);19.487;-99.567;9
+Reforma Agraria (El Pedregal);18.995;-99.437;8
+San Pedro el Chico;19.621;-99.910;8
+San Pedro la Gloria;19.986;-99.002;8
+San Pedro Denxhi Segundo Cuartel;20.226;-99.960;7
+La Peñuela;19.161;-99.855;7
+El Espino Peralta;19.375;-99.538;5
+El Peñón;19.047;-100.113;5
+Guadalupe del Pedregal la Palma;19.677;-100.112;5
+#MX;Nayarit
+La Peñita de Jaltemba;21.038;-105.250;91
+San Pedro Lagunillas;21.222;-104.751;38
+Pericos;22.049;-105.354;22
+Vado de San Pedro;21.947;-105.180;10
+Pescadero;22.188;-105.326;9
+Estación Nanchi (Peñasquillo);21.799;-105.064;7
+San Pedro Ixcatán;22.039;-104.935;6
+#MX;Nuevo León
+Pesquería;25.786;-100.051;55
+Hacienda San Pedro;25.915;-100.163;37
+Ladrillera (Entronque Pesquería);25.803;-100.101;21
+Bosques de San Pedro;25.601;-100.180;18
+#MX;Oaxaca
+San Pedro Pochutla;15.746;-96.466;137
+San Pedro Tapanatepec;16.371;-94.193;74
+Acatlán de Pérez Figueroa;18.539;-96.605;60
+Santo Domingo Petapa;16.818;-95.140;54
+San Pedro Amuzgos;16.654;-98.092;49
+San Pedro Jicayán;16.451;-98.014;47
+San Pedro Comitancillo;16.491;-95.158;39
+San Pedro Mixtepec Distrito Veintiséis;16.272;-96.284;38
+San Pedro Ixcatlán;18.146;-96.510;35
+San Pedro Huilotepec;16.245;-95.151;28
+San Pedro Quiatoni;16.783;-96.031;28
+San Pedro Ixtlahuaca;17.064;-96.818;28
+San Pedro Atoyac;16.490;-97.986;25
+Santa María Petapa;16.820;-95.119;23
+San Pedro Huamelula;16.029;-95.668;22
+San Pedro y San Pablo Ayutla;17.027;-96.076;21
+San Pedro Sochiápam;17.825;-96.664;18
+San Pedro Ozumacín;17.679;-96.226;18
+San Pedro Tulixtlahuaca;16.540;-98.035;17
+San Pedro Mártir;16.744;-96.711;17
+San Pedro Totolápam;16.667;-96.302;16
+San Pedro Apóstol;16.737;-96.725;14
+San Pedro Juchaltengo;16.345;-97.090;14
+San Pedro Ocotepec;16.956;-95.847;12
+San Miguel Peras;16.939;-97.011;12
+San Pedro Cajonos;17.169;-96.262;11
+San Pedro Taviche;16.638;-96.537;11
+Teococuilco de Marcos Pérez;17.352;-96.615;10
+Peña Colorada;17.478;-97.794;10
+Santiago Petlacala;17.299;-98.289;10
+San Pedro Chimaltepec;16.996;-95.660;9
+San Pedro Guegorexe;16.872;-96.673;9
+Nuevo Pescadito de Abajo;18.238;-96.354;9
+Nuevo Pescadito de Abajo Dos;18.147;-96.401;9
+San Pedro Chicozapotes;17.769;-96.958;9
+San Pedro Ocopetatillo;18.185;-96.913;9
+San Juan Petlapa;17.469;-96.036;9
+Nuevo Pescadito de Málzaga (La Breña);18.353;-96.381;9
+San Pedro el Alto;17.150;-97.461;8
+Rodeo Arroyo Pepesca;17.962;-96.079;8
+Agua de Pescadito;17.891;-96.326;8
+San Pedro Tidaá;17.340;-97.377;8
+San Pedro el Alto;16.809;-97.053;8
+San José del Peñasco;16.320;-96.504;8
+San Mateo Peñasco;17.151;-97.533;8
+San Pedro Jocotipac;17.769;-97.079;8
+San Pedro Yólox;17.589;-96.552;8
+San Pedro Mártir Quiechapa;16.415;-96.246;8
+San Pedro el Alto;16.035;-96.474;7
+La Permuta;18.095;-96.489;7
+San Matías Petacaltepec;16.174;-95.888;7
+San Pedro Coatlán;16.254;-96.745;7
+San Pedro Ñumí;17.377;-97.669;7
+San Pedro Cuyaltepec;17.770;-96.790;7
+Nuevo Pescadito de Enmedio;18.271;-96.379;7
+Santa María Peñoles;17.080;-97.002;6
+San Pedro Evangelista;17.183;-95.261;6
+San Pedro del Río;16.510;-97.481;6
+San Pedro Amatlán;16.327;-96.449;6
+Santa María Petatengo;15.969;-96.021;6
+San Pedro Acatlán Grande;17.050;-95.520;6
+Arroyo Peña Amarilla;17.539;-95.260;6
+San Pedro Ayacaxtepec;17.119;-95.880;6
+Pesquería Rancho Salinas;16.206;-94.257;6
+San Pedro Yaneri;17.420;-96.355;6
+Soledad Peras;16.964;-96.941;6
+Peñas Negras;16.226;-97.489;5
+Las Peñas;16.997;-96.027;5
+Pensamiento Liberal Mexicano;16.925;-97.045;5
+San Pedro Leapi;16.334;-96.128;5
+San Pedro Siniyuvi;16.984;-97.841;5
+San Pedro y San Pablo Tequixtepec;18.061;-97.718;5
+San Pedro Jaltepetongo;17.688;-97.035;5
+San Pedro Mártir Yucuxaco;17.432;-97.610;3
+San Pedro Coxcaltepec Cántaros;17.500;-97.138;2
+San Pedro Topiltepec;17.437;-97.343;2
+San Pedro Mixtepec Distrito Veintidós;15.983;-97.083;0
+#MX;Puebla
+San Pedro Zacachimalpa;18.943;-98.156;39
+San Pedro Benito Juárez;18.947;-98.551;32
+San Pedro Yancuitlalpan;19.078;-98.483;27
+Petlalcingo;18.085;-97.918;26
+San Pedro Atmatla;19.911;-97.968;18
+San Pedro la Joya;19.065;-97.838;17
+Pericotepec;18.607;-97.631;15
+San Pedro Petlacotla;20.412;-97.914;14
+Pezmatlán;19.847;-97.485;14
+San Pedro Cuayuca;18.482;-98.183;13
+San Pedro Matamoros;19.370;-98.555;13
+San Pedro Temamatla;18.926;-97.512;13
+San Pedro Tetitlán;18.260;-97.323;12
+San Pedro Itztla;20.275;-97.934;11
+San Pedro Tlaolantongo;20.231;-97.802;10
+San Pedro Teyuca;18.755;-98.450;9
+Pepexta;20.040;-97.461;9
+Hacienda Nueva (San Pedro el Águila);19.334;-97.412;9
+San Pedro Yeloixtlahuacan;18.117;-98.077;8
+San Isidro Petlácatl;18.966;-98.300;8
+Alpatláhuac (San Pedro Alpatláhuac);18.934;-98.042;7
+San Pedro Ixhuatepec;18.795;-98.636;7
+Santa María el Aserradero (Peones Acasillados);19.071;-97.384;6
+San Pedro Calantla;18.596;-98.396;5
+Pueblo Nuevo (Peñuelas);19.956;-98.111;5
+#MX;Querétaro
+San Pedro Mártir;20.618;-100.470;116
+Pedro Escobedo;20.502;-100.145;99
+Paseos del Pedregal;20.664;-100.398;24
+Ignacio Pérez;20.520;-100.112;18
+Peñamiller;21.054;-99.815;12
+San Pedro;20.321;-100.285;12
+Alfredo V. Bonfil (Los Pérez);20.693;-99.878;9
+Peña Blanca;21.040;-99.731;5
+#MX;Quintana Roo
+Pedro Joaquín Coldwell;18.256;-88.661;8
+San Pedro Peralta;18.701;-88.856;8
+#MX;San Luis Potosí
+Palma Pegada;22.710;-101.792;15
+Peotillos;22.494;-100.611;12
+Pemucho;21.197;-98.830;12
+El Peñasco;22.325;-100.950;11
+Pemoxco;21.362;-98.939;9
+San Pedro Huitzquilico;21.457;-99.012;8
+Peña Blanca;21.429;-98.981;7
+San José Pequetzén;21.629;-98.959;7
+San Pedro Ojo Zarco;22.328;-101.023;7
+El Pescadito;21.875;-100.094;5
+Peyote;22.655;-100.605;5
+Pedrera del Tanquito;22.391;-100.757;5
+Cerro de San Pedro;22.218;-100.800;1
+#MX;Sinaloa
+Pericos;25.081;-107.700;63
+San Pedro Guasave;25.537;-108.456;17
+La Bebelama de San Pedro;24.793;-107.573;9
+La Petaca;23.427;-105.804;9
+Cofradía de San Pedro;24.797;-107.603;9
+San Pedro Paredes;25.532;-108.440;9
+Península de Villamoros;24.167;-107.223;8
+La Curva (La Curva de San Pedro);24.726;-107.596;7
+Los Arredondo (Los Arredondo de San Pedro);24.784;-107.591;5
+San Pedro;26.523;-108.474;5
+#MX;Sonora
+Pesqueira;29.380;-110.896;57
+San Pedro Nuevo;27.021;-109.632;15
+San Pedro de la Cueva;29.288;-109.742;11
+San Pedro Viejo;27.018;-109.623;9
+Villa Pesqueira;29.118;-109.967;6
+#MX;Tabasco
+Luis Gil Pérez;17.876;-93.072;61
+Pemex;17.883;-92.479;58
+Pejelagartero 1ra. Sección (Plataforma);18.055;-93.825;18
+Capitán Felipe Castellanos Díaz (San Pedro);17.773;-91.147;17
+Pénjamo;18.434;-93.093;17
+La Península;17.943;-93.361;15
+Pechucalco 2da. Sección (Las Cruces);18.127;-93.191;12
+Pechucalco;18.094;-93.166;11
+Bajío 1ra. Sección A (Perifércio Sur);17.985;-93.355;7
+Tierras Peleadas (Tierras Amigas);18.146;-93.037;6
+La Pera;18.164;-93.121;5
+Pejelagartero 1ra. Sección (El Arroyito);18.027;-93.784;5
+Pedregal Moctezuma 2da. Sección (Leyva);17.635;-93.627;5
+#MX;Tamaulipas
+La Pesca;23.787;-97.777;18
+La Pedrera;22.393;-97.881;11
+El Pensil;22.705;-99.401;8
+La Peña;23.558;-99.688;7
+General Pedro José Méndez;23.322;-98.943;6
+#MX;Tlaxcala
+San Pedro Tlacotepec;19.396;-98.046;35
+San Pedro Muñoztla;19.282;-98.167;34
+San Pedro Xochiteotla;19.308;-98.139;24
+Acopinalco del Peñón;19.659;-98.163;24
+San Pedro Xalcaltzinco;19.228;-98.228;20
+San Pedro Ecatepec;19.522;-98.155;13
+#MX;Veracruz
+Santiago de la Peña;20.945;-97.407;87
+Peñuela;18.864;-96.894;54
+San Pedro Mártir;17.979;-94.609;49
+La Perla;18.928;-97.134;39
+Colonias Pedernales;20.046;-97.051;28
+La Victoria (La Peñita);20.937;-97.373;17
+Los Pescados;19.561;-97.149;16
+San Pedro Coyutla;21.223;-98.430;11
+Venustiano Carranza (Peña Blanca);17.642;-94.754;11
+San Pedro Tlapacoyan;20.058;-97.098;10
+Colonia la Perseverancia;19.495;-96.869;8
+Las Peñitas;18.139;-96.139;7
+Paso del Perro;20.845;-97.792;7
+El Crucero (Estación Pedernales);22.178;-97.948;7
+Pemuxtitla;20.909;-98.153;6
+Loma Fina (Loma Pelona);19.263;-96.410;6
+Peña de Afuera;20.835;-97.366;6
+La Peña;21.422;-98.309;6
+El Pericón;20.642;-98.254;5
+#MX;Yucatán
+Uayalceh de Peón;20.693;-89.595;23
+Pencuyut;20.293;-89.289;15
+San Pedro Chimay;20.866;-89.579;12
+Yaxché de Peón;21.044;-89.755;8
+San Pedro Chacabal;21.135;-89.193;8
+Petectunich;20.843;-89.476;6
+#MX;Zacatecas
+San Pedro Piedra Gorda;22.450;-102.346;83
+Cañitas de Felipe Pescador;23.607;-102.726;62
+Pedregoso;22.253;-101.759;26
+Tapias de Santa Cruz (Pedro Ruiz González);23.189;-103.131;15
+La Pendencia;22.438;-101.576;11
+San Pedro Ocotlán;21.533;-103.308;8
+Perales;22.543;-102.554;5
+Adjuntas del Peñasco (El Peñasco);22.991;-102.841;5
+#MY;Johor
+Kawasan Penempatan Ulu Benut Tiga;1.750;103.277;322
+Tongkang Pechah;1.920;102.956;130
+Bandar Penawar;1.551;104.226;100
+Pekan Serkat;1.303;103.489;87
+Penyabong;1.631;104.147;12
+#MY;Kedah
+Kampung Pering;6.376;100.336;72
+Pengkalan Kundor;6.078;100.360;53
+Kampung Pengkalan Gelong;6.193;100.383;26
+Kuala Pegang;5.636;100.809;25
+#MY;Kelantan
+Pengkalan Chepa;6.175;102.288;140
+#MY;Kuala Lumpur
+Taman Petaling;3.199;101.650;4231
+Kampung Sungai Penchala;3.162;101.627;50
+#MY;Melaka
+Kawasan Perindustrian Cheng;2.262;102.232;192
+#MY;Negeri Sembilan
+Simpang Pertang;2.943;102.259;19
+#MY;Penang
+Penaga;5.527;100.384;101
+Permatang Pasir;5.416;100.439;24
+Kampung Permatang Pasir;5.372;100.211;24
+#MY;Perak
+Gelung Pepuyu;4.368;100.820;23
+#MY;Perlis
+Kuala Perlis;6.400;100.133;139
+#MY;Selangor
+Sungai Pelek New Village;2.650;101.700;138
+Laman Permai;3.174;101.542;88
+#MY;Terengganu
+Bandar Permaisuri;5.522;102.749;29
+#NI;Chinandega Department
+San Pedro del Norte;13.276;-86.878;0
+#NI;Chontales Department
+San Pedro de Lóvago;12.129;-85.115;0
+#NI;León Department
+Santa Rosa del Peñón;12.801;-86.370;29
+#NI;South Caribbean Coast
+Pearl City;12.343;-83.671;68
+#NL;Drenthe
+Peelo;53.017;6.562;66
+Peize;53.147;6.497;43
+Pesse;52.773;6.454;18
+#NL;Groningen
+Oude Pekela;53.104;7.010;76
+Nieuwe Pekela;53.079;6.965;39
+#NL;Limburg
+Peij;51.094;5.896;29
+#NL;North Holland
+Petten;52.767;4.661;16
+#NL;South Holland
+Pendrecht;51.872;4.469;119
+Pernis;51.888;4.389;48
+De Peulen;51.824;4.822;27
+#NZ;Auckland
+Te Atatu Peninsula;-36.841;174.652;152
+Penrose;-36.917;174.817;10
+#NZ;Canterbury
+Pegasus;-43.308;172.690;42
+#NZ;Wellington Region
+Petone;-41.228;174.870;84
+#PA;Bocas del Toro Province
+Punta Peña;8.917;-82.185;12
+#PA;Chiriquí Province
+Loma de San Pedro;8.432;-82.552;7
+#PA;Coclé
+San Pedro;8.726;-80.222;7
+#PA;Herrera Province
+Pesé;7.909;-80.614;26
+El Pedregoso;7.940;-80.638;5
+Peñas Chatas;8.018;-80.802;4
+#PA;Los Santos Province
+Pedasí;7.530;-80.027;19
+Peña Blanca;7.720;-80.284;8
+El Pedregoso;7.695;-80.327;3
+Perales;7.777;-80.321;2
+#PA;Ngöbe-Buglé Comarca
+Peña Prieta;8.369;-81.720;6
+Peña Blanca;8.470;-81.688;0
+Cerro Pelado;8.162;-81.539;0
+#PA;Panamá
+Pedregal;9.066;-79.426;516
+San Pedro;8.795;-79.555;7
+#PA;Panamá Oeste Province
+La Pesa;8.854;-79.825;78
+#PA;Veraguas Province
+La Peña;8.134;-81.028;22
+Pedernal;8.145;-80.784;7
+San Pedro del Espino;8.139;-81.082;6
+El Peñón;8.351;-80.974;3
+#PE;Amazonas
+Pedro Ruiz Gallo;-5.945;-77.980;56
+San Pedro;-5.596;-78.574;5
+#PE;Ancash
+Alto Perú;-8.948;-78.580;8
+#PE;Apurímac Department
+San Pedro de Chuparo;-13.524;-73.684;6
+San Pedro Huamburque;-13.397;-73.594;0
+San Pedro De Cachora;-13.633;-72.883;0
+#PE;Ayacucho
+San Pedro de Larcay;-14.169;-73.573;6
+San Pedro;-14.767;-74.098;5
+San Pedro de Cachi;-13.085;-74.393;1
+#PE;Cuzco Department
+San Pedro;-14.187;-71.342;0
+#PE;Huancavelica
+San Pedro de Coris;-12.579;-74.410;9
+#PE;Huánuco Department
+San Pedro de Chonta;-8.656;-76.875;6
+#PE;Ica
+San Pedro;-13.399;-76.159;0
+San Pedro;-13.048;-75.648;0
+#PE;Junin
+Perené;-10.949;-75.226;68
+San Pedro de Cajas;-11.251;-75.861;58
+San Pedro de Chunan;-11.726;-75.486;6
+#PE;Lambayeque
+Penachi;-6.169;-79.475;5
+#PE;Lima region
+San Pedro;-12.130;-76.216;2
+#PE;Loreto
+Alto Perillo;-7.079;-75.143;6
+Pebas;-3.329;-71.855;0
+#PE;Pasco
+San Pedro de Pillao;-10.437;-76.497;0
+#PE;Piura
+Pedregal Chico;-5.301;-80.695;8
+San Pedro;-5.088;-80.035;6
+San Pedrillo;-4.905;-80.289;6
+Pedregal;-5.242;-79.985;6
+#PE;San Martín Department
+Alto Perú;-6.299;-77.098;8
+Pelejo;-6.217;-75.817;0
+#PE;Tumbes
+La Peña;-3.669;-80.454;6
+#PH;Bicol Region
+Peña;12.089;123.938;25
+San Pedro;12.017;124.000;23
+#PH;Cagayan Valley
+San Pedro;17.200;121.883;30
+Peñablanca;17.633;121.781;30
+#PH;Calabarzon
+Perez;14.195;121.926;48
+San Pedro One;14.053;121.145;40
+#PH;Central Visayas
+Perrelos;10.117;123.674;110
+#PH;Cordillera
+Peñarrubia;17.565;120.652;0
+#PH;Davao Region
+San Pedro;7.342;126.517;41
+#PH;Eastern Visayas
+San Pedro;10.961;124.820;36
+#PH;Ilocos
+San Pedro Apartado;15.837;120.565;33
+Don Pedro;15.885;120.430;29
+#PH;Mimaropa
+San Pedro;12.461;121.010;27
+#PH;National Capital Region
+Sambayanihan People's Village;14.456;120.998;25
+#PH;Soccsksargen
+Lun Pequeño;6.038;125.284;115
+Glan Peidu;5.855;125.219;37
+Pedtad;7.161;124.814;23
+#PH;Western Visayas
+San Pedro;10.802;121.950;50
+#PL;Greater Poland
+Pecna;52.183;16.800;18
+Pępowo;51.766;17.127;18
+Perzów;51.276;17.810;8
+#PL;Podlasie
+Perlejewo;52.567;22.565;0
+#PL;Pomerania
+Pelplin;53.928;18.698;83
+Pępowo;54.372;18.387;10
+#PL;Silesia
+Pewel Ślemieńska;49.690;19.334;16
+Pewel Wielka;49.675;19.375;15
+#PL;Subcarpathia
+Wólka Pełkińska;50.096;22.623;15
+#PL;West Pomerania
+Pełczyce;53.044;15.304;28
+#PL;Łódź Voivodeship
+Pęczniew;51.804;18.723;39
+#PR;Naguabo
+Peña Pobre;18.216;-65.822;10
+#PR;Peñuelas
+Peñuelas;18.056;-66.722;68
+#PR;Santa Isabel
+Parcelas Peñuelas;17.999;-66.341;11
+#PS;West Bank
+Pedu’el;32.062;35.053;19
+Pesagot;31.899;35.224;19
+#PT;Azores
+Rabo de Peixe;37.810;-25.583;77
+#PT;Beja
+Penedo Gordo;37.985;-7.917;12
+#PT;Braga
+Perelhal;41.531;-8.690;17
+#PT;Castelo Branco
+Penamacor;40.169;-7.170;0
+#PT;Coimbra
+Penacova;40.269;-8.282;33
+São Pedro de Alva;40.300;-8.166;18
+Penela;40.033;-8.383;0
+#PT;Faro
+Armação de Pêra;37.103;-8.357;60
+Pêra;37.123;-8.341;20
+#PT;Leiria
+Pedrógão Grande;39.918;-8.146;39
+Castanheira de Pera;40.007;-8.210;33
+#PT;Lisbon
+Campo Pequeno;38.743;-9.144;90
+São Sebastião da Pedreira;38.734;-9.154;64
+Pero Pinheiro;38.858;-9.324;48
+São Pedro da Cadeira;39.070;-9.372;45
+Pereiro da Palhacana;39.043;-9.111;6
+#PT;Madeira
+Água de Pena;32.701;-16.779;24
+#PT;Porto
+Pedrouços;41.189;-8.586;126
+Perafita;41.183;-8.255;125
+Penafiel;41.208;-8.283;81
+Pereiro;41.174;-8.655;65
+Pedras Rubras;41.244;-8.667;63
+Perozinho;41.065;-8.585;63
+#PT;Santarém
+Pego;39.461;-8.150;24
+Pedrógão;39.522;-8.592;7
+#PT;Setúbal
+Sarilhos Pequenos;38.682;-8.982;20
+#PT;Vila Real
+Ribeira de Pena;41.521;-7.802;59
+Peso da Régua;41.163;-7.789;50
+Santa Marta de Penaguião;41.210;-7.784;0
+#PT;Viseu
+São João da Pesqueira;41.148;-7.405;79
+São Pedro do Sul;40.755;-8.073;55
+Penedono;40.989;-7.394;30
+#PY;Alto Paraguay
+Carmelo Peralta;-21.680;-57.907;44
+#PY;Guairá
+Félix Pérez Cardozo;-25.742;-56.523;5
+#PY;Itapúa
+San Pedro del Paraná;-26.834;-56.207;57
+Tomás Romero Pereira;-26.531;-55.260;55
+#PY;San Pedro Department
+San Pedro de Ycuamandyyú;-24.085;-57.087;115
+#RE;Reunion
+Petite-Île;-21.353;55.564;126
+#RO;Alba County
+Petrești;45.921;23.561;41
+#RO;Arad County
+Pecica;46.167;21.067;128
+Petriş;46.050;22.383;18
+Peregu Mare;46.233;20.900;18
+Peregu Mic;46.250;20.949;10
+#RO;Arges
+Petrești;45.044;24.890;10
+Valea Pechii;45.191;25.013;6
+#RO;Bacău County
+Petrești;46.387;27.114;7
+#RO;Bihor County
+Petreu;47.337;22.296;15
+Peștiș;47.073;22.412;15
+Peștere;47.026;22.379;8
+Petid;46.718;22.077;7
+Petrileni;46.555;22.448;6
+#RO;Bistrița-Năsăud County
+Petriș;47.103;24.623;11
+Perișor;47.314;24.227;8
+#RO;Botoșani County
+Petricani;47.957;26.843;7
+#RO;Brașov County
+Perșani;45.782;25.213;11
+Peștera;45.508;25.280;7
+#RO;Brăila County
+Perișoru;45.113;27.498;11
+#RO;Buzău County
+Petrișoru;45.331;26.896;5
+#RO;Caraș-Severin County
+Petroșnița;45.324;22.259;10
+Petnic;44.978;22.291;9
+Pecinișca;44.860;22.405;6
+#RO;Cluj County
+Petreştii de Jos;46.583;23.650;19
+#RO;Constanța County
+Peştera;44.183;28.133;35
+Pecineaga;43.900;28.500;30
+Petroșani;44.015;28.052;6
+#RO;Covasna County
+Petriceni;46.068;26.087;10
+#RO;Călărași County
+Perişoru;44.450;27.550;55
+#RO;Dolj
+Perișor;44.143;23.475;17
+#RO;Dâmbovița County
+Petreşti;44.650;25.333;60
+Perșinari;44.802;25.499;29
+Petrești;44.558;25.448;8
+#RO;Galați County
+Pechea;45.633;27.800;113
+#RO;Gorj County
+Peştişani;45.067;23.033;42
+Peșteana Jiu;44.847;23.304;22
+Peșteana de Jos;44.833;23.270;12
+Petrești;44.849;23.509;5
+#RO;Hunedoara County
+Peștișu Mare;45.802;22.927;13
+Peştişu Mic;45.800;22.883;13
+Petros;45.478;23.185;9
+Peșteana;45.550;22.824;5
+Petreni;45.793;23.027;5
+#RO;Ialomița County
+Perieţi;44.550;27.217;36
+#RO;Iași County
+Perieni;47.385;27.475;16
+#RO;Ilfov
+Periş;44.685;26.014;72
+Petrăchioaia;44.581;26.313;29
+Merii Petchii;44.735;26.301;12
+#RO;Maramureş
+Petrova;47.830;24.215;27
+#RO;Mureș County
+Petelea;46.729;24.707;27
+Petrilaca de Mureș;46.690;24.753;7
+Petrilaca;46.411;24.147;7
+#RO;Neamț County
+Petricani;47.167;26.467;56
+Petru Vodă;47.119;26.001;10
+#RO;Olt
+Perieţi;44.400;24.550;40
+Petculești;44.597;24.267;10
+Pestra;44.123;24.530;7
+Pescărești;44.447;23.939;5
+#RO;Prahova
+Perșunari;45.057;26.448;10
+#RO;Satu Mare County
+Petreşti;47.600;22.367;16
+Peleș;47.885;22.822;8
+Petin;47.772;22.967;6
+#RO;Suceava
+Petia;47.510;26.319;8
+#RO;Sălaj County
+Pericei;47.233;22.883;28
+Peceiu;47.124;22.862;12
+Petrindu;46.920;23.185;6
+#RO;Teleorman County
+Peretu;44.050;25.083;78
+Perii Broșteni;44.203;25.264;14
+#RO;Timiș County
+Periam;46.050;20.867;66
+Peciu Nou;45.606;21.058;49
+Pesac;45.996;20.835;20
+Petroman;45.542;21.114;7
+Petroasa Mare;45.618;21.846;7
+#RO;Tulcea County
+Peceneaga;45.017;28.133;20
+#RO;Vaslui County
+Perieni;46.300;27.617;53
+Peicani;46.306;27.988;5
+#RO;Vrancea
+Petrești;45.731;27.227;9
+#RO;Vâlcea County
+Perişani;45.383;24.400;38
+Pesceana;44.873;24.134;20
+#RS;Central Serbia
+Petkovica;44.666;19.439;12
+Petrovac;44.377;21.419;0
+#RS;Vojvodina
+Petrovaradin;45.247;19.879;139
+Bačko Petrovo Selo;45.707;20.079;90
+Bački Petrovac;45.361;19.592;72
+Perlez;45.208;20.382;43
+Pećinci;44.909;19.966;22
+#RU;Altai Krai
+Pervomayskoye;52.599;85.258;65
+Pervomayskiy;52.917;81.662;52
+Pervomayskoye;53.721;84.018;51
+Petropavlovskoye;52.073;84.109;28
+#RU;Buryatiya Republic
+Petropavlovka;50.612;105.324;76
+#RU;Chechnya
+Pervomayskaya;43.403;45.523;50
+Petropavlovskaya;43.380;45.828;37
+#RU;Chelyabinsk
+Pervomayskiy;54.866;61.170;95
+#RU;Chukotka
+Pevek;69.703;170.307;48
+#RU;Dagestan
+Pervomayskoye;43.919;46.710;91
+Pervomayskoye;42.496;47.896;89
+#RU;Irkutsk Oblast
+Tyret’ Pervaya;53.670;102.311;41
+Perfilovo;54.411;100.485;13
+#RU;Ivanovo Oblast
+Pestyaki;56.709;42.670;42
+Petrovskiy;56.642;40.320;29
+#RU;Kabardino-Balkariya Republic
+Kyzburun Pervyy;43.652;43.395;58
+#RU;Kaluga Oblast
+Peremyshl’;54.264;36.160;32
+#RU;Karachayevo-Cherkesiya Republic
+Pervomayskoye;43.938;42.476;53
+#RU;Khabarovsk
+Pereyaslavka;47.965;135.064;78
+#RU;Kirov Oblast
+Peskovka;59.045;52.361;67
+Pervomayskiy;59.064;49.288;51
+#RU;Komi
+Troitsko-Pechorsk;62.719;56.172;84
+#RU;Krasnodar Krai
+Petrovskaya;45.431;37.955;133
+Pereyaslovskaya;45.841;39.024;85
+Petropavlovskaya;45.082;40.451;66
+Peredovaya;44.117;41.476;42
+Perepravnaya;44.337;40.785;32
+#RU;Kurgan Oblast
+Petukhovo;55.069;67.902;124
+#RU;Kursk Oblast
+Pervoavgustovskiy;52.226;35.055;17
+#RU;Leningradskaya Oblast'
+Pervomayskoye;60.359;29.742;45
+#RU;Lipetsk Oblast
+Petrovskiy;52.242;40.650;13
+#RU;Moscow Oblast
+Peresvet;56.423;38.176;150
+Peski;55.216;38.763;37
+Petrovo-Dal’neye;55.747;37.173;28
+Pervomayskiy;55.067;38.665;11
+Peshki;56.133;37.067;11
+#RU;Murmansk
+Pechenga;69.526;31.170;28
+#RU;Nizhny Novgorod Oblast
+Pervomaysk;54.869;43.803;148
+Perevoz;55.596;44.545;92
+Blizhne-Pesochnoye;55.346;42.102;32
+Pervoye Maya;56.416;43.652;22
+Pervoye Maya;56.164;44.720;22
+Pervomayskiy;56.615;43.358;15
+Petryayevka;56.229;43.632;8
+#RU;Orenburg Oblast
+Perevolotskiy;51.878;54.190;97
+Pervomayskiy;51.905;51.646;0
+#RU;Perm Krai
+Perm;58.010;56.250;9824
+#RU;Pskov Oblast
+Pechory;57.816;27.612;132
+Petrovskoye;56.698;28.645;0
+#RU;Rostov
+Peschanokopskoye;46.194;41.081;113
+Peshkovo;47.017;39.392;36
+#RU;Sakha
+Peleduy;59.629;112.741;46
+#RU;Samara Oblast
+Petrova Dubrava;53.300;50.367;67
+Petra-Dubrava;53.296;50.366;67
+Pestravka;52.403;49.958;66
+Perevoloki;53.246;49.179;11
+#RU;Saratov Oblast
+Perelyub;51.863;50.354;55
+#RU;Smolensk Oblast
+Pechersk;54.854;32.032;40
+#RU;St. Petersburg
+Petrogradka;59.966;30.312;1305
+Pesochnyy;60.123;30.164;81
+Petro-Slavyanka;59.802;30.507;13
+#RU;Stavropol Kray
+Pelagiada;45.206;42.024;69
+#RU;Sverdlovsk Oblast
+Petrokamenskoye;57.716;60.648;37
+Pelym;61.016;61.988;36
+#RU;Tambov Oblast
+Pervomayskiy;53.246;40.289;132
+Petrovskoye;52.630;40.248;0
+#RU;Tatarstan Republic
+Pestretsy;55.754;49.651;73
+#RU;Tomsk Oblast
+Pervomayskoye;57.075;86.241;58
+#RU;Tula Oblast
+Pervomayskiy;54.045;37.509;109
+Pesochenskiy;54.174;36.110;5
+#RU;Tver Oblast
+Peno;56.925;32.744;52
+#RU;Volgograd Oblast
+Petrov Val;50.143;45.210;149
+Peschanka;48.678;44.590;5
+#RU;Voronezh Oblast
+Pervoye Maya;50.891;39.593;45
+Perelëshino;51.738;40.138;38
+Perelëshinskiy;51.718;40.196;33
+Petropavlovka;50.100;40.882;0
+#RU;Yaroslavl Oblast
+Petrovsk;57.010;39.269;53
+Pesochnoye;58.006;39.177;30
+#RU;Zabaykalskiy (Transbaikal) Kray
+Pervomayskiy;51.663;115.624;131
+#SC;
+Perseverance;-4.604;55.464;62
+#SE;Skåne
+Perstorp;56.138;13.395;58
+#SE;Stockholm
+Pershagen;59.155;17.653;22
+#SG;
+Peng Siang;1.380;103.741;339
+#SI;Municipality of Gornji Petrovci
+Gornji Petrovci;46.804;16.219;4
+#SI;Municipality of Kungota
+Kozjak nad Pesnico;46.610;15.634;6
+#SI;Municipality of Lendava
+Petišovci;46.527;16.461;8
+#SI;Municipality of Tišina
+Petanjci;46.653;16.066;7
+#SI;Municipality of Žalec
+Petrovče;46.242;15.190;10
+Pernovo;46.291;15.186;5
+#SI;Pesnica
+Pesnica;46.607;15.677;9
+#SI;Urban Municipality of Maribor
+Pekre;46.547;15.596;15
+#SK;Bratislava Region
+Pernek;48.367;17.144;9
+#SK;Nitra Region
+Svätý Peter;47.842;18.254;27
+#SK;Prešov Region
+Petrova;49.388;21.120;9
+Granč-Petrovce;48.996;20.805;7
+#SK;Trnava Region
+Petrova Ves;48.719;17.162;11
+Plavecký Svätý Peter;48.536;17.325;6
+Pečeňady;48.485;17.720;6
+#SK;Žilina Region
+Petrovice;49.258;18.523;16
+#SL;Eastern Province
+Pendembu;8.098;-10.694;88
+#SL;Northern Province
+Pepel;8.586;-13.054;45
+#SN;Saint-Louis
+Pété;16.108;-13.950;42
+#SR;Nickerie District
+Van Pettenpolder;5.928;-56.993;10
+#ST;São Tomé Island
+Praia Morro Peixe;0.406;6.638;7
+Pété-Pété;0.301;6.740;6
+Ribeira Peixe;0.090;6.616;6
+#SV;La Paz Department
+San Pedro Masahuat;13.544;-89.039;27
+#SZ;Hhohho Region
+Piggs Peak;-25.961;31.247;58
+#TO;Tongatapu
+Pea;-21.172;-175.235;20
+#TO;Vavau
+Pelehake;-21.213;-175.143;9
+#TR;Adana
+Pekmezli;38.147;36.054;9
+#TR;Ankara
+Peçenek;40.419;32.308;0
+#TR;Diyarbakır Province
+Petekkaya;38.095;39.436;13
+#TR;Istanbul
+Pendik;40.877;29.273;0
+#TR;Kırklareli
+Pehlivanköy;41.348;26.925;32
+#TR;Manisa
+Pelitalan;38.852;27.329;10
+#TR;Muğla
+Peksimet;37.041;27.275;26
+#TR;Ordu
+Perşembe;41.066;37.771;118
+#TR;Siirt
+Pervari;37.936;42.549;60
+#TR;Tunceli
+Pertek;38.866;39.323;68
+#TR;Zonguldak Province
+Perşembe;41.419;32.160;0
+#TR;Şanlıurfa
+Pekmezli;36.754;39.450;43
+#TT;Diego Martin Regional Corporation
+Petit Valley;10.700;-61.547;81
+#TT;Penal/Debe
+Peñal;10.167;-61.467;123
+#UA;Cherkasy
+Perervyntsi;50.005;32.303;6
+#UA;Chernivtsi
+Nyzhni Petrivtsi;48.031;25.725;30
+Perebykivtsi;48.587;26.138;23
+Petrashivka;48.100;26.100;20
+Verkhni Petrivtsi;48.067;25.705;16
+Perkivtsi;48.447;26.651;14
+Petrichanka;48.054;25.883;6
+#UA;Crimea
+Pervomayske;45.717;33.856;85
+Petrovka;45.498;34.288;67
+Perovo;44.925;34.058;39
+Perevalne;44.848;34.313;34
+Pervomayskoye;45.062;35.164;29
+Pervomayskoye;45.112;34.065;22
+Perekop;46.161;33.693;9
+Peschanoye;44.843;33.609;8
+Perevalovka;44.977;34.983;8
+#UA;Dnipropetrovsk
+Pereshchepyne;49.025;35.369;97
+Petropavlivka;48.464;36.431;69
+Petrykivka;48.726;34.619;49
+#UA;Donetsk
+Pervomayskyi;47.973;38.790;30
+Petrivka;48.724;37.558;10
+Pervomayske;47.993;38.785;6
+#UA;Ivano-Frankivsk
+Perehinske;48.811;24.192;127
+Pechenizhyn;48.517;24.883;52
+Petranka;48.905;24.306;29
+Pererisl;48.696;24.636;0
+#UA;Kharkiv
+Peresichna;50.025;35.979;69
+Pechenihy;49.869;36.939;51
+Petrivske;49.174;36.895;33
+Petropavlivka;49.721;37.709;25
+Perekip;49.882;35.500;6
+#UA;Khmelnytskyi
+Pesets;48.777;27.191;10
+Peremyshel;50.350;26.922;8
+#UA;Kirovohrad
+Petrove;48.338;33.265;72
+Perehonivka;48.532;30.522;34
+Petroostriv;48.746;31.303;7
+Pelageivka;48.150;32.798;5
+#UA;Kyiv City
+Pechersk;50.444;30.523;1009
+Peremoha;50.439;30.392;15
+#UA;Kyiv Oblast
+Novi Petrivtsi;50.627;30.443;77
+Petropavlivska Borshchahivka;50.434;30.329;65
+Pechersk Quarter;51.528;30.767;15
+#UA;Luhansk
+Petrovo-Krasnosillya;48.297;38.879;126
+Pershozvanivka;48.338;39.426;11
+Peremozhne;48.395;39.387;7
+#UA;Lviv
+Peremyshliany;49.669;24.558;73
+Peretoky;50.577;24.390;9
+Penyaky;49.898;25.181;5
+#UA;Mykolaiv
+Peresadivka;47.114;32.191;31
+Pervomayske;47.043;32.440;28
+Petrivka;46.998;31.764;12
+Petropavlivka;47.680;30.908;8
+Petrovo-Solonykha;47.072;31.860;7
+Petropavlivka;47.734;31.499;7
+#UA;Odesa
+Peresyp;46.535;30.727;80
+Petrodolynske;46.434;30.404;31
+Bobryk Pershyy;47.917;30.179;30
+Petrovirivka;47.238;30.327;30
+Petrivsk;46.447;28.970;14
+Petropavlivka;46.342;29.560;11
+Voznesenka Persha;46.132;29.479;10
+Perekhrestove;47.435;29.798;10
+Petrivka;46.313;29.953;10
+Petrivka;46.505;29.171;10
+Pereloty;47.915;29.756;9
+Petrove;46.587;30.371;9
+Pereima;48.070;29.499;8
+Hvozdavka Persha;47.896;30.075;6
+Poznanka Persha;47.925;29.938;6
+Maloyaroslavets Pershyy;46.087;29.004;6
+Yasenove Pershe;47.911;30.014;6
+Peremoha;46.190;29.340;6
+Petrivka;47.987;29.265;6
+Petrivka;47.001;31.141;5
+#UA;Poltava
+Petrivka-Romenska;50.370;33.747;30
+Pershyi Zanasyp;49.065;33.433;22
+Mala Pereshchepyna;49.388;34.580;22
+Petrivtsi;49.878;33.516;17
+Petrivka;49.743;34.984;16
+Velykyi Pereviz;49.914;34.012;9
+Slobodo-Petrivka;50.117;32.384;8
+Petrivka;49.482;33.564;7
+#UA;Sevastopol City
+Pervomayske;44.539;33.619;9
+Peredove;44.509;33.829;6
+Pershe viddilennya Zolotoyi Balky;44.532;33.594;6
+#UA;Ternopil
+Petrykiv;49.528;25.581;30
+Peremyliv;49.257;25.929;12
+#UA;Volyn
+Peremyl;50.394;25.157;10
+#UA;Zakarpattia
+Perechyn;48.735;22.477;67
+Petrushiv;48.076;23.779;27
+Perekhrestia;48.138;22.836;9
+#UA;Zaporizhzhia
+Stepanivka Persha;46.476;35.548;12
+Bilenke Pershe;47.634;35.068;8
+Petro-Mykhailivka;48.059;35.231;0
+#UA;Zhytomyr Oblast
+Brovky Pershi;49.931;29.198;10
+#US;Alabama
+Pell City;33.586;-86.286;136
+Underwood-Petersville;34.877;-87.697;32
+Perdido Beach;30.341;-87.505;6
+#US;Alaska
+Petersburg;56.812;-132.956;29
+#US;Arizona
+Peridot;33.310;-110.455;14
+Peach Springs;35.529;-113.425;11
+#US;Arkansas
+Pea Ridge;36.454;-94.115;52
+Pea Ridge;33.921;-91.337;29
+Perryville;35.005;-92.803;14
+Pelsor;35.794;-93.042;6
+#US;California
+San Pedro;33.736;-118.292;836
+Rancho Penasquitos;32.959;-117.115;600
+Pedley;33.975;-117.476;127
+Camp Pendleton South;33.228;-117.379;106
+Camp Pendleton North;33.315;-117.316;52
+Penngrove;38.300;-122.667;25
+Penn Valley;39.196;-121.191;16
+Penryn;38.852;-121.169;8
+Peters;37.981;-121.048;7
+Pescadero;37.255;-122.381;6
+#US;Colorado
+Penrose;38.425;-105.023;36
+Perry Park;39.257;-104.992;16
+#US;Connecticut
+Pemberwick;41.026;-73.661;37
+#US;District of Columbia
+Pennsylvania Avenue SE;38.868;-76.958;52
+#US;Florida
+West Perrine;25.606;-80.363;106
+Saint Pete Beach;27.725;-82.741;93
+Pebble Creek;28.148;-82.346;76
+East Perrine;25.609;-80.339;72
+Perry;30.118;-83.583;71
+Pelican Bay;26.231;-81.806;63
+Pembroke Park;25.988;-80.175;63
+Penney Farms;29.980;-81.810;8
+#US;Georgia
+Pelham;31.128;-84.153;37
+Pembroke;32.136;-81.623;24
+Pearson;31.298;-82.852;21
+#US;Hawaii
+Lower Pearl City;21.403;-157.958;20
+Pepeekeo;19.834;-155.107;18
+#US;Illinois
+Peru;41.328;-89.129;100
+Peoria Heights;40.747;-89.574;60
+West Peoria;40.693;-89.628;44
+Peotone;41.332;-87.785;41
+Petersburg;40.012;-89.848;22
+Pecatonica;42.314;-89.359;21
+North Pekin;40.615;-89.622;16
+South Pekin;40.494;-89.652;11
+Percy;38.016;-89.619;9
+Pearl City;42.265;-89.826;8
+Lake Petersburg;39.984;-89.862;7
+Pesotum;39.915;-88.273;5
+#US;Indiana
+Peru;40.754;-86.069;111
+Pendleton;39.998;-85.747;42
+Petersburg;38.492;-87.279;23
+New Pekin;38.505;-86.017;14
+Pennville;40.494;-85.148;7
+#US;Iowa
+Pella;41.408;-92.916;104
+Perry;41.839;-94.107;81
+Peosta;42.451;-90.850;16
+#US;Kansas
+Peabody;38.169;-97.107;11
+Perry;39.076;-95.393;9
+#US;Kentucky
+Pewee Valley;38.311;-85.487;15
+Pembroke;36.776;-87.356;9
+Perryville;37.650;-84.952;8
+Petersburg;39.069;-84.868;6
+#US;Louisiana
+Pearl River;30.376;-89.748;25
+#US;Maine
+Peru;44.507;-70.405;16
+Penobscot;44.465;-68.711;14
+Pembroke;44.954;-67.162;9
+Perry;44.975;-67.076;9
+#US;Maryland
+Peppermill Village;38.895;-76.887;49
+Perryville;39.560;-76.071;44
+Perring Loch;39.353;-76.585;28
+Pen Lucy;39.340;-76.605;27
+Penn-Fallsway;39.298;-76.609;26
+Penrose/Fayette Street Outreach;39.291;-76.657;25
+Perryman;39.470;-76.204;23
+Penn North;39.312;-76.643;16
+Perkins Homes;39.288;-76.597;9
+Stonewood-Pentwood-Winston;39.348;-76.589;8
+#US;Massachusetts
+North Pembroke;42.093;-70.793;33
+Pepperell;42.666;-71.588;25
+East Pepperell;42.665;-71.573;21
+Pelham;42.393;-72.404;14
+Peru;42.438;-73.046;8
+#US;Michigan
+Petoskey;45.373;-84.955;57
+Pearl Beach;42.627;-82.598;28
+Perry;42.826;-84.219;21
+Petersburg;41.901;-83.715;11
+Pentwater;43.782;-86.433;8
+Pellston;45.553;-84.785;8
+Peck;43.259;-82.817;6
+#US;Minnesota
+Saint Peter;44.324;-93.958;112
+Perham;46.594;-95.573;33
+Pelican Rapids;46.571;-96.083;25
+Pequot Lakes;46.603;-94.309;22
+Pennock;45.149;-95.176;5
+#US;Mississippi
+Petal;31.347;-89.260;107
+Pearl River;32.783;-89.228;36
+Pelahatchie;32.313;-89.798;14
+Pearlington;30.247;-89.611;13
+#US;Missouri
+Des Peres;38.601;-90.433;86
+Perryville;37.724;-89.861;84
+Pevely;38.283;-90.395;57
+Peculiar;38.719;-94.459;49
+Perry;39.431;-91.675;7
+#US;Nebraska
+Pender;42.114;-96.707;11
+Peru;40.474;-95.734;8
+#US;New Hampshire
+Pelham;42.735;-71.325;127
+Pembroke;43.147;-71.458;75
+Peterborough;42.871;-71.952;31
+#US;New Jersey
+Pennsville;39.653;-75.517;119
+Penns Grove;39.730;-75.468;49
+Pennington;40.328;-74.791;26
+Pemberton Heights;39.963;-74.679;24
+Peapack;40.717;-74.657;21
+Pemberton;39.972;-74.683;14
+Pedricktown;39.759;-75.406;5
+#US;New Mexico
+Peralta;34.837;-106.691;36
+Pecos;35.574;-105.675;13
+East Pecos;35.574;-105.664;8
+Peña Blanca;35.571;-106.338;7
+Peñasco;36.169;-105.686;6
+#US;New York
+Pelham;40.910;-73.808;70
+Pelham Manor;40.895;-73.807;56
+Penn Yan;42.661;-77.054;50
+Perth;43.018;-74.194;36
+Perry;42.716;-78.006;35
+Peach Lake;41.368;-73.578;16
+Peru;44.578;-73.527;16
+Peru;43.082;-76.408;15
+Peconic;41.048;-72.463;7
+#US;North Carolina
+Pembroke;34.680;-79.195;30
+Peletier;34.730;-77.084;7
+#US;North Dakota
+Pembina;48.966;-97.244;6
+#US;Ohio
+Perry Heights;40.795;-81.473;84
+Pepper Pike;41.478;-81.464;62
+Peebles;38.949;-83.406;18
+Perry;41.760;-81.141;16
+Pemberville;41.411;-83.461;14
+North Perry;41.809;-81.119;9
+Perrysville;40.658;-82.312;7
+Peninsula;41.241;-81.553;6
+#US;Oklahoma
+Perry;36.289;-97.288;51
+Perkins;35.974;-97.034;29
+Pettit;35.765;-94.966;10
+Peggs;36.081;-95.099;8
+#US;Pennsylvania
+Penn Hills;40.501;-79.839;446
+Pennsport;39.928;-75.150;260
+Pennypack;40.067;-75.045;99
+Perkasie;40.372;-75.293;85
+Penn Wynne;39.986;-75.275;57
+East Petersburg;40.100;-76.354;45
+Penn Estates;41.038;-75.240;45
+Pennypack Woods;40.054;-75.016;43
+Pennside;40.337;-75.879;42
+Pennsburg;40.391;-75.492;39
+Pen Argyl;40.869;-75.255;35
+Mount Penn;40.328;-75.891;32
+Penbrook;40.275;-76.848;30
+Penndel;40.152;-74.917;22
+Pennville;39.790;-76.998;19
+Perryopolis;40.087;-79.751;17
+Penryn;40.205;-76.368;10
+Pen Mar;39.720;-77.507;9
+Pennwyn;40.294;-75.977;8
+Penns Creek;40.860;-77.055;7
+Pennsbury Village;40.428;-80.101;7
+#US;Rhode Island
+Wakefield-Peacedale;41.446;-71.500;85
+#US;South Carolina
+Pendleton;34.652;-82.784;32
+West Pelzer;34.645;-82.470;9
+Pelion;33.763;-81.245;7
+#US;Tennessee
+Pegram;36.101;-87.051;21
+Petros;36.096;-84.442;6
+Petersburg;35.320;-86.638;5
+#US;Texas
+Pearsall;28.892;-99.095;100
+Pecos;31.423;-103.493;95
+Perryton;36.400;-100.803;93
+Perezville;26.225;-98.401;54
+Pecan Plantation;32.360;-97.676;53
+Penitas;26.231;-98.445;47
+Pecan Acres;32.970;-97.475;41
+Wild Peach Village;29.084;-95.634;25
+Bolivar Peninsula;29.478;-94.580;24
+Pelican Bay;32.921;-97.518;16
+Petersburg;33.870;-101.597;11
+North San Pedro;27.803;-97.683;9
+San Pedro;31.476;-95.378;7
+Petrolia;34.013;-98.232;7
+Pecan Hill;32.487;-96.786;6
+North Pearsall;28.915;-99.096;6
+Ranchos Penitas West;27.674;-99.611;6
+Ranchos Penitas West Colonia;27.675;-99.603;6
+San Perlita;26.501;-97.640;6
+Pettus;28.618;-97.802;6
+San Pedro;25.982;-97.596;5
+#US;Utah
+Perry;41.465;-112.032;47
+#US;Virginia
+Pearisburg;37.327;-80.737;27
+Pennington Gap;36.758;-83.027;18
+Pembroke;37.320;-80.639;11
+Penhook;36.982;-79.628;8
+#US;Washington
+Peaceful Valley;48.938;-122.147;33
+Pe Ell;46.570;-123.297;6
+#US;West Virginia
+Pea Ridge;38.414;-82.320;66
+Petersburg;38.993;-79.124;25
+Pennsboro;39.285;-80.968;11
+Peterstown;37.397;-80.799;6
+#US;Wisconsin
+Pewaukee;43.081;-88.261;82
+Pell Lake;42.538;-88.351;37
+Peshtigo;45.054;-87.749;34
+Saint Peter;43.836;-88.341;15
+Pepin;44.441;-92.148;8
+#UY;Lavalleja
+José Pedro Varela;-33.455;-54.536;51
+#UY;San José Department
+Rafael Perazza;-34.523;-56.797;13
+#VC;Charlotte Parish
+Peruvian Vale;13.177;-61.144;11
+#VC;Saint David Parish
+Petit Bordel;13.287;-61.245;11
+#VE;Barinas
+Pedraza La Vieja;7.917;-71.059;0
+#VE;Delta Amacuro
+Pedernales;9.971;-62.252;0
+#VE;Falcón
+Pedregal;11.021;-70.121;0
+#VE;Nueva Esparta
+San Pedro de Coche;10.782;-63.996;67
+#XK;Prizren
+Peqan;42.384;20.822;19
+#ZA;Eastern Cape
+Peddie;-33.201;27.114;56
+Pearston;-32.582;25.138;54
+#ZA;Free State
+Petrusburg;-29.116;25.414;101
+#ZA;KwaZulu-Natal
+Pennington;-30.368;30.703;33
+#ZA;Limpopo
+Merry Pebble Stream;-24.766;31.219;69
+Penge;-24.387;30.288;34
+#ZA;Mpumalanga
+Perdekop;-27.166;29.624;61
+Pelindaba;-24.608;31.012;18
+#ZA;Northern Cape
+Petrusville;-30.081;24.659;0
+#ZA;Western Cape
+Pella WC;-33.540;18.521;20
+Pearly Beach;-34.663;19.496;12
+#ZW;Manicaland
+Penhalonga;-18.891;32.698;77
+
+peairt;Perth;AU
+pert;Perth;AU
+peoseu;Perth;AU
+peullobeudipeu;Plovdiv;BG
+pernambuco;Recife;BR
+per sideng chi pru deng chi;Presidente Prudente;BR
+peng ta ge luo sa;Ponta Grossa;BR
+peteulopolliseu;Petrópolis;BR
+petoroporisu;Petrópolis;BR
+pei luo ta si;Pelotas;BR
+pellotaseu;Pelotas;BR
+peullolianopolliseu;Florianópolis;BR
+peilajisantana;Feira de Santana;BR
+pelo aricanc;Belo Horizonte;BR
+penapolis;Rio Branco;BR
+pen jalolen;Peñalolén;CL
+pei ni ya luo lun;Peñalolén;CL
+penyallollen;Peñalolén;CL
+pea san;Baoshan;CN
+peixian;Pizhou;CN
+peng liang chhi;Pingliang;CN
+peng teng san chhi;Pingdingshan;CN
+pehnczeh;Pengze;CN
+pengtsch;Pengze;CN
+pengtseh;Pengze;CN
+pei ling;Fuling;CN
+pei chen;Binzhou;CN
+peng pu;Bengbu;CN
+pechin;Beijing;CN
+pecinum;Beijing;CN
+pei ching;Beijing;CN
+pei p ing;Beijing;CN
+peken;Beijing;CN
+pekin;Beijing;CN
+peping;Beijing;CN
+pequim;Beijing;CN
+pequin;Beijing;CN
+pet kin;Beijing;CN
+peycing;Beijing;CN
+peyjin;Beijing;CN
+pei hai;Beihai;CN
+pej chaj;Beihai;CN
+pet hoi su;Beihai;CN
+pehpei;Beibei;CN
+pei p ei ch ang;Beibei;CN
+pei p ei kuan li chu;Beibei;CN
+pei p ei shih;Beibei;CN
+pea ting;Baoding;CN
+peh gin chhi;Baiyin;CN
+pekwan;Shangyu;CN
+pei tzu fu;Xilin Hot;CN
+pei tzu miao;Xilin Hot;CN
+peitzemiao;Xilin Hot;CN
+pei lin tzu;Suihua;CN
+pei t uan lin tzu;Suihua;CN
+pei feng;Longshan;CN
+pen shi;Benxi;CN
+pen ch i;Benxi;CN
+pen hsi;Benxi;CN
+pen si;Benxi;CN
+penki;Benxi;CN
+pehanchen;Bei’an;CN
+pei an;Bei’an;CN
+pengcheng;Xuzhou;CN
+perejra;Pereira;CO
+pere ira;Pereira;CO
+perera;Pereira;CO
+perira;Pereira;CO
+peulaha;Prague;CZ
+peulangkeupuleuteu;Frankfurt am Main;DE
+perlin;Berlin;DE
+perisa;Paris;FR
+peuleseuteon;Preston;GB
+peullimeoseu;Plymouth;GB
+penbedw;Birkenhead;GB
+pelpast;Belfast;GB
+petyon vil;Pétionville;HT
+peshha;Pest;HU
+pesht;Pest;HU
+peszt;Pest;HU
+pei si;Pest;HU
+peshuto;Pest;HU
+pesyuteu;Pest;HU
+pest;Budapest;HU
+perkut;Percut;ID
+pertjoet;Percut;ID
+pertjut;Percut;ID
+pematangsieantar;Pematangsiantar;ID
+pekanbaroe;Pekanbaru;ID
+pekanbalu;Pekanbaru;ID
+pelembang;Palembang;ID
+pehtakh tikva;Petaẖ Tiqva;IL
+petach tikva;Petaẖ Tiqva;IL
+petach tikwa;Petaẖ Tiqva;IL
+petah tikva;Petaẖ Tiqva;IL
+petah tikwah;Petaẖ Tiqva;IL
+petah tiqwa;Petaẖ Tiqva;IL
+petahtiqva;Petaẖ Tiqva;IL
+petaj tikva;Petaẖ Tiqva;IL
+petakh tikva;Petaẖ Tiqva;IL
+petakh tykva;Petaẖ Tiqva;IL
+pethah tiqva;Petaẖ Tiqva;IL
+pei ta ti ke wa;Petaẖ Tiqva;IL
+perra tikva;Petaẖ Tiqva;IL
+pet ah tik wa;Petaẖ Tiqva;IL
+peta thikabha;Petaẖ Tiqva;IL
+peta tikva;Petaẖ Tiqva;IL
+petaha tikava;Petaẖ Tiqva;IL
+petaha tikva;Petaẖ Tiqva;IL
+petatikeuba;Petaẖ Tiqva;IL
+pech morena;Morena;IN
+periyar;Erode;IN
+pellari;Ballari;IN
+pelkam;Belagavi;IN
+pekucaray;Begusarai;IN
+penkalur;Bengaluru;IN
+peullolenseu;Florence;IT
+peunompen;Phnom Penh;KH
+peiyngyang;Pyongyang;KP
+peongtaek;Pyeongtaek;KR
+perovsk;Qyzylorda;KZ
+petropavel;Petropavl;KZ
+petropawl;Petropavl;KZ
+petropaw;Petropavl;KZ
+petaropavala;Petropavl;KZ
+peteulopabeul;Petropavl;KZ
+petoropaburu;Petropavl;KZ
+petropabhala;Petropavl;KZ
+petropavala;Petropavl;KZ
+peyrut;Beirut;LB
+pegou;Bago;MM
+pegu;Bago;MM
+peku;Bago;MM
+pelentung;Pelentong;MY
+petaling dzhaja;Petaling Jaya;MY
+petalin jeya;Petaling Jaya;MY
+peutallingjaya;Petaling Jaya;MY
+peshhery batu;Batu Caves;MY
+pempa;Pemba;MZ
+penba;Pemba;MZ
+peng ba;Pemba;MZ
+perkan;Bergen;NO
+penabo;Panabo;PH
+pesabar;Peshawar;PK
+pesavar;Peshawar;PK
+pesaver;Peshawar;PK
+peschawar;Peshawar;PK
+peshavar;Peshawar;PK
+peshovar;Peshawar;PK
+pesjawar;Peshawar;PK
+peszawar;Peshawar;PK
+pexauar;Peshawar;PK
+pecavar;Peshawar;PK
+pes war;Peshawar;PK
+pesa oyara;Peshawar;PK
+pesyawaleu;Peshawar;PK
+pechs;Karachi;PK
+pelkiret;Belgrade;RS
+petervarad;Novi Sad;RS
+peterburg;Saint Petersburg;RU
+peterburi;Saint Petersburg;RU
+petersburg;Saint Petersburg;RU
+petrapilis;Saint Petersburg;RU
+petrograd;Saint Petersburg;RU
+petrohrad;Saint Petersburg;RU
+petropolis;Saint Petersburg;RU
+petursborg;Saint Petersburg;RU
+peuseukopeu;Pskov;RU
+petrazavodsk;Petrozavodsk;RU
+petrosavodsk;Petrozavodsk;RU
+petrosawodsk;Petrozavodsk;RU
+petroskoi;Petrozavodsk;RU
+petroskoj;Petrozavodsk;RU
+petrozavods k;Petrozavodsk;RU
+petrozavodszk;Petrozavodsk;RU
+petrozavontsk;Petrozavodsk;RU
+petrozawodsk;Petrozavodsk;RU
+petrozawodzk;Petrozavodsk;RU
+peteulojabocheukeu;Petrozavodsk;RU
+petorozavuotsuku;Petrozavodsk;RU
+petrojabhodaska;Petrozavodsk;RU
+petrozavodasaka;Petrozavodsk;RU
+perem;Perm;RU
+perym;Perm;RU
+peiy rm;Perm;RU
+peleum;Perm;RU
+perumi;Perm;RU
+pensa;Penza;RU
+penz;Penza;RU
+penaja;Penza;RU
+penaza;Penza;RU
+penja;Penza;RU
+petrovsk;Makhachkala;RU
+permskoye;Komsomolsk-on-Amur;RU
+peulitaun;Freetown;SL
+penkak;Bangkok;TH
+pera;Adıyaman;TR
+perre;Adıyaman;TR
+peongsan gu;Fengshan;TW
+perlina chornogo morja;Odesa;UA
+petit roche;Little Rock;US
+peiesbil;Fayetteville;US
+peulleino;Plano;US
+peniki;Phoenix;US
+peulimonteu;Fremont;US
+peulejeuno;Fresno;US
+peleugana;Fergana;UZ
+pei ta lei;Petare;VE
+petale;Petare;VE
+pet kong;Bắc Giang;VN
+peulisyutina;Pristina;XK
+peleinihing;Vereeniging;ZA
+peulitolia;Pretoria;ZA
+petriburgum;Polokwane;ZA
+petromaritzburgum;Pietermaritzburg;ZA

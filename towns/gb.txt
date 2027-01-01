@@ -1,0 +1,144 @@
+#CI;Bas-Sassandra District
+Gbliglo;6.135;-7.026;135
+Gblétia;5.634;-6.630;111
+Gbalébouo;5.737;-6.346;72
+Gbily;6.230;-6.969;52
+Gbazoa;6.230;-6.626;41
+Gbatina;5.894;-6.866;33
+Gbaléville;6.144;-6.453;33
+Gbisso;6.235;-6.544;27
+Gbaléyo;5.762;-6.547;25
+Gbogbo;5.394;-6.465;22
+Gbaléguhé;6.244;-6.512;15
+Gbarou;5.339;-7.289;12
+Gbahiro;4.818;-7.560;10
+Gbéléto;5.292;-7.370;9
+#CI;Denguélé District
+Gbeya;10.311;-6.935;80
+Gbonkaha;9.117;-6.897;51
+Gbéléban;9.585;-8.132;30
+Gbouiso;9.084;-7.592;10
+Gbaga;9.717;-7.552;8
+Gbéléla;9.655;-7.705;7
+#CI;Goh-Djiboua
+Gbeugréhoa;6.205;-6.338;54
+Gbigbikou;6.392;-5.960;18
+Gbadjié;6.046;-5.905;17
+Gboménéda;6.318;-5.659;11
+Gbobléko;5.236;-5.355;10
+Gbagrélilié;5.878;-5.792;6
+#CI;Lacs District
+Gbangbossou;7.540;-4.818;43
+Gbrakro;7.744;-4.041;40
+Gbonou;7.148;-4.404;28
+Gbanhan Yaokro;7.521;-4.606;24
+Gbanhan Ngatakro;7.408;-4.702;11
+Gbonou-Carrefour;7.156;-4.395;10
+Gblan Koffikro;7.222;-4.449;8
+Kouadro Gbangakro;7.445;-4.985;8
+Gbogbobo;6.384;-5.258;6
+#CI;Lagunes District
+Gbédjénou;5.574;-4.903;30
+Gbougbo;5.302;-4.377;28
+Gbéssé;5.839;-4.293;24
+Gbalekro;5.950;-4.279;19
+#CI;Montagnes
+Gbonné;7.531;-7.413;43
+Gbablasso;7.763;-7.694;42
+Gbombélo I;7.591;-7.645;41
+Gbanleu;7.611;-8.056;30
+Gbangbégouiné;7.331;-7.674;26
+Gblépleu;7.131;-7.960;25
+Gban Houyé;7.332;-8.355;20
+Guézon-Gbéan;7.293;-7.306;20
+Guinglo-Gbéan;7.271;-7.323;19
+Gblaleu;7.047;-8.180;18
+Gbouagleu;7.006;-8.264;18
+Gbatongouen;7.523;-7.624;14
+Gbaleu;7.193;-8.265;14
+Gbézio;7.398;-7.326;13
+Gbadrou;7.361;-7.468;13
+Gbétontigouiné;7.213;-7.584;13
+Gbangbégouiné;7.675;-7.473;12
+Gbon Houyé;7.424;-8.340;12
+Gbéta;7.421;-8.378;12
+Gblonlé;7.115;-7.580;12
+Gbata;6.940;-8.236;12
+Gbéné;7.516;-7.718;10
+Gbampleu;6.706;-8.389;10
+Gbéibly;7.314;-7.219;10
+Gbatéagbeupleu;6.960;-8.193;10
+Gbagompleu;7.744;-7.946;10
+Gbéapieu;7.011;-8.110;9
+Gbonleu;7.107;-8.028;9
+Gbétondié;7.810;-7.285;9
+Gbantopleu;7.467;-8.401;9
+Gbohirou;7.375;-7.379;8
+Gbontépleu;6.971;-8.233;7
+#CI;Sassandra-Marahoue
+Gbabo;7.121;-6.764;104
+Gbéhigbly;7.256;-7.060;73
+Gboguhé;6.757;-6.584;43
+Gbélibli;6.894;-7.025;20
+Gbokora;6.907;-6.451;14
+Gbétitapéa;6.790;-6.451;12
+Gbalagoua;6.773;-6.447;11
+#CI;Savanes District
+Gbon;9.832;-6.447;125
+Gbinzo;10.220;-5.485;38
+Gbondougou;8.633;-5.847;30
+Gbodonon;9.579;-5.665;21
+Gbambalanyougokaha;9.614;-5.445;21
+Gbalo;9.844;-6.297;19
+Gbapolkaha;9.240;-5.668;14
+Gbamga;9.552;-4.938;13
+Gbambiasso;9.771;-6.369;9
+Gboton;9.426;-4.592;6
+Gbonkaha;9.537;-5.637;6
+Gbini;10.211;-6.272;5
+Gbaloho;9.495;-5.705;5
+#CI;Vallée du Bandama District
+Gbambélédougou;8.082;-4.459;17
+Gbérékoro-Noumousso;8.273;-4.299;13
+Gboly;8.182;-4.761;13
+Karo-Gblobo;7.797;-4.962;12
+Gbamakro;7.876;-4.584;10
+Aklou Gbangbokro;7.672;-4.842;8
+Gbangaoukan;7.706;-5.324;7
+Gbadougou;8.321;-4.335;6
+Gbangaoupri;7.739;-5.288;6
+#CI;Woroba
+Gbétogo;8.126;-6.944;118
+Gbimanan;8.234;-6.800;55
+Gbominaso;8.934;-6.376;38
+Gbatosso;8.973;-6.276;27
+Gbanvyélou;8.006;-6.157;20
+Gbédéguéla;8.457;-6.651;20
+Gbémazo;8.513;-6.940;18
+Gbèlo;7.921;-6.983;14
+Gbihana;7.815;-6.468;14
+Gbonniellé;9.123;-6.524;13
+Gbalo;8.017;-6.417;10
+Gbélo;8.148;-7.759;8
+Gbénimanso;8.205;-7.607;6
+#CI;Zanzan District
+Gbango;8.053;-3.537;12
+Gbandé;8.054;-3.141;6
+Gbadjoudouo;9.196;-2.825;5
+#LR;River Gee County
+River Gbeh;5.212;-7.668;73
+#NG;Benue State
+Gbajimba;7.820;8.860;0
+#SK;Nitra Region
+Gbelce;47.852;18.513;20
+#SK;Trnava Region
+Gbely;48.718;17.116;49
+#SK;Žilina Region
+Gbelany;49.212;18.845;16
+#SL;Northern Province
+Gberia Fotombu;9.879;-11.165;30
+#SL;Southern Province
+Gbewebu;7.551;-11.607;41
+
+gbrwn;Gaborone;BW
+gbzh;Gebze;TR

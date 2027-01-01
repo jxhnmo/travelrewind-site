@@ -1,0 +1,1721 @@
+#AF;Kandahar
+Zamtō Kêlay;32.373;66.177;0
+Dê Nārkhēl Kêlay;32.432;65.635;0
+#AF;Khowst
+Shaykh Amīr Kêlay;33.287;69.913;0
+#AF;Paktika
+Gōmal Kêlay;32.510;68.856;0
+#AL;Gjirokastër County
+Këlcyrë;40.313;20.189;49
+#AM;Armavir
+Nor Kesaria;40.059;43.907;15
+#AM;Shirak
+Keti;40.874;43.848;9
+#AM;Vayots Dzor
+Kechut;39.804;45.671;9
+#AM;Yerevan
+Kentron;40.178;44.513;1330
+#AT;Burgenland
+Kemeten;47.249;16.152;16
+#AT;Carinthia
+Keutschach am See;46.593;14.189;4
+#AT;Lower Austria
+Kematen an der Ybbs;48.025;14.765;26
+Kettlasbrunn;48.550;16.650;5
+#AT;Salzburg
+Kellau;47.608;13.179;8
+Kehlhof;47.574;13.347;5
+#AT;Tyrol
+Kematen in Tirol;47.250;11.267;32
+Kelchsau;47.383;12.133;8
+#AT;Upper Austria
+Kematen an der Krems;48.111;14.194;19
+Keuschen;47.833;13.300;9
+Kefermarkt;48.443;14.539;9
+Kematen am Innbach;48.176;13.859;6
+#AT;Vorarlberg
+Kennelbach;47.483;9.767;18
+#AU;New South Wales
+Kellyville;-33.710;150.951;277
+Kensington;-33.920;151.222;150
+Kempsey;-31.079;152.831;111
+Kellyville Ridge;-33.702;150.918;104
+Kelso;-33.417;149.600;88
+Port Kembla;-34.482;150.901;50
+Kenthurst;-33.655;151.005;50
+West Kempsey;-31.058;152.828;49
+Keiraville;-34.417;150.867;36
+Kearns;-34.022;150.801;27
+South Kempsey;-31.123;152.833;23
+Kemps Creek;-33.881;150.788;23
+Mount Keira;-34.397;150.853;16
+East Kempsey;-31.082;152.853;13
+Kendall;-31.633;152.704;11
+Kew;-31.636;152.727;10
+Mount Kembla;-34.429;150.822;10
+Kearsley;-32.854;151.399;8
+Kentlyn;-34.060;150.865;7
+Kempsey city centre;-31.078;152.836;5
+#AU;Queensland
+Kelso;-19.389;146.719;103
+Kedron;-27.403;153.030;91
+Kenmore;-27.508;152.939;88
+Kearneys Spring;-27.605;151.941;85
+Kelvin Grove;-27.448;153.013;78
+Keperra;-27.414;152.947;67
+Kewarra Beach;-16.782;145.685;57
+Kepnock;-24.876;152.375;44
+Upper Kedron;-27.419;152.918;41
+Kenmore Hills;-27.504;152.932;24
+Kensington Grove;-27.533;152.472;17
+Kensington;-24.917;152.318;6
+Kenilworth;-26.597;152.728;6
+#AU;South Australia
+Kensington Park;-34.920;138.654;25
+Kensington Gardens;-34.926;138.661;24
+Keith;-36.099;140.353;13
+Kent Town;-34.922;138.620;13
+Kersbrook;-34.783;138.851;11
+Keswick;-34.942;138.575;7
+#AU;Tasmania
+Kettering;-43.126;147.246;8
+#AU;Victoria
+Keysborough;-37.991;145.174;300
+Kew;-37.806;145.031;245
+Keilor East;-37.733;144.865;151
+Keilor Downs;-37.723;144.808;99
+Kensington;-37.792;144.931;97
+Kew East;-37.798;145.054;66
+Keilor;-37.717;144.833;57
+Kennington;-36.771;144.303;55
+Kerang;-35.735;143.920;38
+Kealba;-37.737;144.828;32
+Keilor Park;-37.720;144.854;27
+Keilor Lodge;-37.700;144.803;17
+#AU;Western Australia
+Port Kennedy;-32.373;115.751;132
+Kelmscott;-32.124;116.026;106
+Kewdale;-31.979;115.952;67
+Kenwick;-32.033;115.967;56
+Kellerberrin;-31.632;117.720;10
+Kendenup;-34.482;117.625;9
+Keysbrook;-32.433;115.967;6
+#BE;Flanders
+Kessel;51.139;4.630;76
+Kermt;50.948;5.248;45
+Kemzeke;51.210;4.074;36
+Kerksken;50.890;3.991;27
+Keerbergen;51.003;4.634;24
+Kessenich;51.151;5.823;19
+Kester;50.764;4.121;18
+Keiem;51.081;2.882;13
+Kersbeek-Miskom;50.885;4.996;13
+Kerkom;50.856;4.874;12
+Kemmel;50.783;2.827;12
+Kerkhove;50.799;3.503;10
+Maarke-Kerkem;50.820;3.665;10
+Kerniel;50.817;5.365;7
+Kerkom-bij-Sint-Truiden;50.774;5.178;6
+#BE;Wallonia
+Kettenis;50.648;6.047;41
+Keumiée;50.462;4.591;9
+Kemexhe;50.698;5.409;6
+#BG;Sliven
+Kermen;42.500;26.250;22
+#BN;Brunei-Muara District
+Kampung Sungai Kelugos;4.808;114.764;8
+#BN;Tutong
+Keriam;4.816;114.694;86
+Kampong Kebia;4.771;114.745;7
+#BR;Espírito Santo
+Presidente Kennedy;-21.099;-41.047;137
+#BR;Tocantins
+Presidente Kennedy;-8.539;-48.506;31
+#BS;South Andros
+Kemps Bay;24.027;-77.533;3
+#CA;Alberta
+Hollick-Kenyon;53.622;-113.425;52
+Kensington;53.596;-113.528;35
+Kernohan;53.592;-113.381;31
+Keheewin;53.449;-113.503;29
+Kenilworth;53.521;-113.432;25
+Kelvin Grove;50.988;-114.088;18
+#CA;British Columbia
+Kensington-Cedar Cottage;49.250;-123.067;492
+Kerrisdale;49.234;-123.155;140
+Keith-Lynn;49.317;-123.067;26
+Kelvin;49.217;-122.933;19
+Keremeos;49.200;-119.836;18
+Keating;48.567;-123.400;14
+#CA;Manitoba
+Kern Park;49.897;-96.995;18
+#CA;New Brunswick
+Kedgwick;47.645;-67.343;20
+Keswick Ridge;46.000;-66.882;17
+Saint-Louis de Kent;46.740;-64.970;10
+#CA;Newfoundland and Labrador
+Kelligrews;47.500;-53.015;46
+Kenmount Terrace;47.550;-52.791;35
+Kenmount Park;47.529;-52.801;19
+Kents Pond;47.591;-52.724;5
+#CA;Nova Scotia
+Kentville;45.077;-64.496;126
+Kearney Lake;44.687;-63.685;32
+Keystone Village;44.705;-63.537;12
+#CA;Ontario
+Keswick;44.250;-79.466;210
+Kensington-Chinatown;43.654;-79.397;179
+Kennedy Park;43.723;-79.261;171
+Keelesdale-Eglinton West;43.686;-79.471;111
+#CA;Prince Edward Island
+Kensington;46.433;-63.649;16
+#CA;Saskatchewan
+Kensington;52.134;-106.760;55
+Kerrobert;51.917;-109.135;11
+Kelvington;52.167;-103.534;9
+Kelsey-Woodlawn;52.152;-106.665;9
+#CF;Basse-Kotto
+Kembé;4.623;21.886;73
+#CG;Cuvette-Ouest
+Kellé;-0.065;14.500;91
+#CH;Bern
+Kehrsatz;46.910;7.471;36
+#CH;Fribourg
+Kerzers;46.976;7.196;45
+#CH;Obwalden
+Kerns;46.901;8.275;52
+#CH;Thurgau
+Kesswil;47.593;9.317;9
+#CH;Zurich
+Wetzikon / Kempten;47.333;8.810;44
+Embrach / Kellersacker;47.515;8.591;15
+Kehlhof;47.235;8.739;6
+#CI;Bas-Sassandra District
+Kédigbo;5.291;-5.926;10
+#CI;Comoé District
+Kétésso;5.878;-3.174;107
+#CI;Denguélé District
+Kérébadougou;9.950;-7.621;19
+Kéré;9.784;-7.710;9
+Késédougou;9.303;-7.872;7
+Kehi;10.237;-7.560;7
+#CI;Goh-Djiboua
+Kétasso;5.759;-5.034;54
+Dahiépa-Kéhi;6.213;-5.846;24
+Keifa;6.385;-5.444;17
+#CI;Lacs District
+Konan-Kékrékro;6.967;-4.893;11
+Abbo-Kénégny;7.161;-4.163;7
+#CI;Montagnes
+Kéibly;5.996;-7.473;77
+Kéiténably;7.260;-7.337;53
+Kenneu;7.201;-8.104;18
+Késabli;7.314;-7.302;15
+Kébouébo;6.626;-8.195;11
+Kébli;7.425;-7.423;9
+Kéatouo;6.699;-8.248;9
+Kéklobly;7.315;-7.303;8
+Kétongouiné;7.147;-7.562;5
+#CI;Sassandra-Marahoue
+Kétro;7.183;-6.643;103
+Kéréguhé;6.429;-6.672;34
+Keibla;6.849;-6.579;33
+Kéraoréguhé;6.519;-6.739;21
+Kékégoza;6.764;-6.551;19
+Kéliéguhé;6.565;-6.848;15
+#CI;Savanes District
+Kélégbala;10.032;-6.760;54
+Kébi;9.306;-6.618;36
+#CI;Vallée du Bandama District
+Kékrénou;7.528;-5.597;43
+Kendè-Dan;7.881;-5.673;12
+Kénéfoué;7.467;-5.590;12
+Kétiébou;7.857;-4.449;8
+Kéklé Kouakoukro;7.662;-4.907;7
+#CI;Woroba
+Kenbé;8.036;-7.006;18
+Kénegbé;8.130;-6.682;9
+Kénégbè-Sud;7.852;-6.591;8
+Booro-Kessienko;8.942;-7.878;6
+Kèsianko;8.893;-7.820;6
+#CI;Zanzan District
+Kekirini;7.769;-2.961;23
+Kémédi;8.061;-3.279;15
+Krébio-Kessié;7.818;-2.855;7
+#CN;Chongqing
+Keda;29.029;109.241;102
+#CN;Fujian
+Kerencun;24.582;118.660;48
+Kengyuan;26.340;119.765;36
+Kengzikou;25.422;118.017;0
+Kengdi;27.588;119.515;0
+Kefang;26.717;116.587;0
+#CN;Guangdong
+Keji yuan;22.541;113.948;82
+Kelu;21.087;110.017;0
+Kengkou;23.788;112.400;0
+Kengzi;22.752;114.370;0
+Ketang;22.937;115.462;0
+Kengkou;23.154;112.558;0
+#CN;Guizhou
+Ketian;28.891;108.251;0
+#CN;Heilongjiang
+Keshan;48.032;125.867;0
+Kertai;46.896;124.203;0
+Keluo;49.268;125.760;0
+Keli;46.503;123.439;0
+Keyinhe;47.320;127.167;0
+Kelin;48.716;128.942;0
+#CN;Hubei
+Kedian;31.361;112.867;0
+#CN;Hunan
+Kesha;29.096;109.948;0
+#CN;Inner Mongolia
+Keyihe;50.639;122.497;0
+Ke’erlun;48.164;115.857;0
+#CN;Jiangxi
+Kengtian;27.345;115.379;0
+#CN;Qinghai
+Kequ;33.969;99.901;0
+Keluke;37.321;97.135;0
+Kesheng;34.209;101.553;0
+Kekeli;38.383;99.312;0
+#CN;Sichuan
+Kehe;32.592;101.388;0
+#CN;Xinjiang
+Kezilexilike;46.178;89.927;111
+Kezilei;38.651;76.468;0
+Keyi;42.161;82.635;0
+Kelpin;40.502;79.047;0
+Kezileboyi;39.385;76.547;0
+Kekeya’er Ke’erkezizu;38.035;75.073;0
+#CO;Bogota D.C.
+Kennedy;4.617;-74.146;9799
+#CZ;Olomouc Region
+Vranovice-Kelčice;49.403;17.106;6
+#CZ;South Bohemian Region
+Kestřany;49.269;14.071;7
+#CZ;South Moravian
+Ketkovice;49.159;16.263;6
+#CZ;Zlín
+Kelč;49.478;17.815;27
+#DE;Baden-Wurttemberg
+Ketsch;49.368;8.531;131
+Kenzingen;48.196;7.770;91
+#DE;Bavaria
+Kemnath;49.870;11.891;53
+Kemmern;49.955;10.878;26
+Kettershausen;48.183;10.267;18
+Kellmünz;48.122;10.128;14
+#DE;Brandenburg
+Ketzin;52.478;12.844;67
+#DE;Hesse
+Kelkheim;50.137;8.450;282
+Kelsterbach;50.061;8.529;138
+Kelkheim-Mitte;50.136;8.451;89
+Kefenrod;50.345;9.211;31
+#DE;Lower Saxony
+Kettenkamp;52.585;7.828;18
+#DE;Mecklenburg-Vorpommern
+Kessin;53.729;13.307;15
+Kemnitz;54.077;13.535;13
+#DE;North Rhine-Westphalia
+Kessenich;50.712;7.111;130
+#DE;Rheinland-Pfalz
+Kettig;50.400;7.467;33
+Kenn;49.800;6.717;26
+Kerzenheim;49.576;8.060;23
+Kelberg;50.292;6.920;20
+Kell;49.634;6.824;20
+Kempenich;50.420;7.117;19
+Kehrig;50.283;7.217;11
+Kempfeld;49.790;7.246;8
+Kestert;50.183;7.650;7
+Kesseling;50.483;7.017;6
+Kemmenau;50.350;7.750;5
+Kerben;50.317;7.367;4
+Kesten;49.900;6.950;3
+Keidelheim;49.983;7.500;3
+Kettenheim;49.722;8.113;3
+Kellenbach;49.850;7.483;3
+Kettenhausen;50.709;7.627;2
+Kerschenbach;50.350;6.500;2
+Kehlbach;50.259;7.759;2
+Kescheid;50.667;7.483;1
+Kesfeld;50.150;6.233;1
+Keppeshausen;49.967;6.167;0
+Kell am See;49.633;6.822;0
+#DE;Saxony-Anhalt
+Kelbra;51.435;11.041;31
+Kemberg;51.772;12.632;26
+#DE;Schleswig-Holstein
+Kellinghusen;53.952;9.720;79
+Keitum;54.893;8.371;12
+Kellenhusen;54.192;11.060;11
+#DE;Thuringia
+Kerspleben;51.008;11.101;18
+Kefferhausen;51.317;10.283;8
+Kella;51.233;10.083;6
+Kehmstedt;51.473;10.611;5
+Keila;50.637;11.662;1
+#DK;South Denmark
+Kerteminde;55.449;10.658;57
+#DK;Zealand
+Kettinge;54.697;11.728;5
+#EE;Harjumaa
+Kesklinn;59.435;24.757;678
+Keila;59.304;24.413;101
+Kehra;59.336;25.321;27
+#EE;Raplamaa
+Kehtna;58.930;24.878;16
+#ER;Debub
+Adi Keyh;14.844;39.377;131
+#ER;Northern Red Sea
+Dehalak’ Kebīr;15.683;40.017;25
+#FI;Central Finland
+Keuruu;62.267;24.700;91
+#FI;Lapland
+Keminmaa;65.802;24.545;76
+Kemijärvi;66.713;27.431;69
+#FI;North Karelia
+Kesälahti;61.898;29.835;27
+#FI;North Ostrobothnia
+Kempele;64.913;25.503;143
+Kello;65.129;25.357;60
+Kestilä;64.350;26.279;16
+#FI;North Savo
+Keitele;63.183;26.367;20
+#FI;South Savo
+Kerimäki;61.911;29.282;58
+#FI;Uusimaa
+Espoonlahden keskus;60.150;24.655;54
+Kellokoski;60.533;25.109;43
+Keimola;60.326;24.808;24
+Espoon Keskus;60.205;24.652;21
+#FR;Brittany
+Le Relecq-Kerhuon;48.408;-4.397;119
+Kervignac;47.764;-3.239;45
+Kerlouan;48.645;-4.366;24
+Kernilis;48.571;-4.420;12
+Kersaint-Plabennec;48.473;-4.374;12
+Kerlaz;48.093;-4.273;9
+Kergloff;48.275;-3.620;8
+Kermaria-Sulard;48.772;-3.372;8
+Kerfourn;48.043;-2.834;8
+Kergrist-Moëlou;48.310;-3.318;7
+Kergrist;48.147;-2.955;7
+Kernouës;48.590;-4.349;6
+Kerfot;48.737;-3.028;6
+#FR;Grand Est
+Kembs;47.689;7.503;39
+Keskastel;48.971;7.044;15
+Kertzfeld;48.380;7.568;12
+Kédange-sur-Canner;49.309;6.338;11
+Kerbach;49.167;6.965;10
+#FR;Hauts-de-France
+Sainte-Marie-Kerque;50.899;2.137;14
+#GB;England
+Kenilworth;52.350;-1.583;224
+Kensington;53.409;-2.953;165
+Kenley;51.326;-0.101;150
+Kensal Green;51.531;-0.225;149
+Kew;51.482;-0.287;114
+Kesgrave;52.062;1.236;110
+Kearsley;53.533;-2.383;101
+Kemsing;51.306;0.229;69
+Keyworth;52.871;-1.090;67
+Kelvedon;51.840;0.706;53
+Keswick;54.599;-3.133;47
+Kessingland;52.420;1.709;43
+Kennington;51.167;0.885;42
+Kennington;51.488;-0.106;40
+Keele;53.004;-2.287;40
+Kegworth;52.835;-1.280;36
+Kelsall;53.208;-2.712;27
+Kempsey;52.139;-2.218;26
+Keresley;52.452;-1.533;24
+Kelvedon Hatch;51.667;0.268;24
+Keyingham;53.710;-0.113;23
+Keadby;53.593;-0.740;22
+Keelby;53.576;-0.247;21
+Ketton;52.628;-0.555;19
+Kedington;52.093;0.487;18
+Kelloe;54.719;-1.475;15
+Kensworth;51.852;-0.504;15
+Ashton Keynes;51.645;-1.932;14
+East Keswick;53.894;-1.452;12
+Horsted Keynes;51.037;-0.028;12
+Kenton;50.640;-3.472;10
+Kellington;53.718;-1.166;10
+Kennford;50.667;-3.536;10
+Yatton Keynell;51.486;-2.193;8
+Kemble;51.675;-2.020;8
+North Kelsey;53.503;-0.425;8
+Kenninghall;52.435;0.997;7
+Kelbrook;53.898;-2.151;7
+Nether Kellet;54.107;-2.758;7
+South Kelsey;53.470;-0.431;6
+Kentisbeare;50.865;-3.325;6
+Over Kellet;54.123;-2.732;6
+Croxton Kerrial;52.855;-0.761;5
+Kensington;51.501;-0.192;0
+Kenn;51.417;-2.850;0
+Kenley;52.600;-2.633;0
+Kewstoke;51.365;-2.959;0
+#GB;Northern Ireland
+Keady;54.250;-6.700;32
+#GB;Scotland
+Kelso;55.598;-2.434;69
+Kelty;56.134;-3.387;66
+Keith;57.536;-2.948;47
+Kennoway;56.211;-3.049;46
+Kemnay;57.236;-2.444;38
+North Kessock;57.503;-4.248;10
+#GB;Wales
+Kerry;52.502;-3.259;8
+#GE;Abkhazia
+Kelasuri;42.979;41.071;14
+#GE;Adjara
+Keda;41.599;41.939;17
+#GH;Oti
+Kete Krachi;7.794;-0.050;110
+#GM;Lower River
+Keneba;13.329;-16.015;18
+#GM;North Bank
+Kerewan;13.490;-16.089;55
+#GM;Upper River
+Kerewan;13.367;-14.217;6
+#GM;Western
+Kerr Serign;13.432;-16.720;115
+#GR;Attica
+Keratéa;37.806;23.977;145
+#GR;Central Greece
+Kerasochóri;39.006;21.638;3
+#GR;Central Macedonia
+Néa Kerasiá;40.475;22.869;19
+Kerkíni;41.219;23.085;10
+Palaió Keramídi;40.314;22.464;8
+Kefalochóri;40.569;22.366;8
+Néa Kerdýlia;40.794;23.842;5
+#GR;Crete
+Kentrí;35.033;25.753;10
+#GR;East Macedonia and Thrace
+Keramotí;40.856;24.706;44
+#GR;Epirus
+Néa Kerasoúnta;39.157;20.857;9
+Kefalóvryso;40.012;20.558;8
+#GR;North Aegean
+Kerámion;39.216;26.207;6
+#GR;Peloponnese
+Kefalári;37.599;22.691;7
+#GR;South Aegean
+Kéfalos;36.745;26.960;27
+Kéa;37.633;24.350;0
+#GR;Thessaly
+Kefalóvryso;39.581;21.693;10
+Méga Kefalóvryso;39.589;21.728;8
+#GR;West Macedonia
+Kélli;40.787;21.689;6
+#HK;Kwai Tsing District
+Kau Wa Keng;22.346;114.137;143
+#HK;Wong Tai Sin District
+Fu Keung Court;22.340;114.185;36
+#HR;County of Osijek-Baranja
+Kešinci;45.351;18.559;6
+#HR;Varaždin
+Kelemen;46.257;16.435;5
+#HR;Zagreb County
+Kerestinec;45.770;15.809;15
+#HU;Bekes County
+Kétegyháza;46.533;21.183;43
+Kevermes;46.417;21.183;24
+#HU;Borsod-Abaúj-Zemplén
+Martin Kertváros;48.092;20.814;61
+#HU;Budapest
+Budapest XI. kerület;47.476;19.036;1390
+Budapest III. kerület;47.542;19.045;1237
+Budapest XIII. kerület;47.530;19.081;1135
+Budapest IV. kerület;47.562;19.089;984
+Budapest XVIII. kerület;47.444;19.176;932
+Budapest II. kerület;47.520;19.022;887
+Budapest VIII. kerület;47.489;19.070;822
+Budapest XV. kerület;47.563;19.117;802
+Budapest XVII. kerület;47.480;19.254;782
+Budapest XXI. kerület;47.422;19.066;763
+Budapest XVI. kerület;47.515;19.170;685
+Budapest XX. kerület;47.437;19.101;634
+Budapest XIX. kerület;47.453;19.149;616
+Budapest XII. kerület;47.492;19.015;565
+Kelenföld;47.466;19.031;533
+Budapest XXII. kerület;47.427;19.040;505
+Budapest VI. kerület;47.504;19.066;421
+Budapest V. kerület;47.500;19.051;263
+Budapest I. kerület;47.497;19.040;247
+Budapest XXIII. kerület;47.398;19.115;204
+Szent Imre-kertváros;47.430;19.207;70
+Csepel-Kertváros;47.420;19.085;57
+Kőbánya-Kertváros;47.483;19.202;19
+Keresztúridűlő;47.473;19.191;18
+Kerepesdűlő;47.494;19.096;8
+#HU;Bács-Kiskun
+Kecel;46.525;19.252;92
+Kerekegyháza;46.937;19.478;60
+Kelebia;46.197;19.617;30
+#HU;Heves County
+Kerecsend;47.800;20.350;21
+#HU;Jász-Nagykun-Szolnok
+Kenderes;47.250;20.683;52
+Kengyel;47.083;20.333;43
+#HU;Komárom-Esztergom
+Kesztölc;47.713;18.802;26
+Kecskéd;47.523;18.309;19
+#HU;Nógrád
+Keszeg;47.839;19.246;7
+#HU;Pest County
+Kerepes;47.560;19.283;113
+Kelenvölgy;47.450;19.024;34
+Kemence;48.018;18.892;9
+#HU;Somogy County
+Kéthely;46.646;17.394;24
+#HU;Szabolcs-Szatmár-Bereg
+Kemecse;48.075;21.806;50
+Kék;48.117;21.883;20
+#ID;Aceh
+Kenyaran;4.154;97.195;0
+Kebayakan;4.641;96.854;0
+Keumala;5.249;95.924;0
+Kemil;4.621;96.757;0
+Keudee Aron;4.215;96.179;0
+#ID;Bali
+Kekeran;-8.491;115.178;0
+Banjar Kerta;-8.338;115.287;0
+Banjar Tojan Kelod;-8.556;115.402;0
+Kelodan;-8.203;114.954;0
+Kertanadi;-8.234;114.950;0
+Banjar Kedisan;-8.280;115.381;0
+Banjar Kelodan;-8.469;115.549;0
+Tiyingtali Kelod;-8.411;115.615;0
+Banjar Kebon;-8.540;115.053;0
+Banjar Kedua;-8.518;115.186;0
+Banjar Kertasari;-8.622;115.210;0
+Banjar Keraman;-8.528;115.212;0
+Banjar Kerobokan;-8.618;115.128;0
+Banjar Kembangsari;-8.510;115.211;0
+Megati Kelod;-8.498;115.056;0
+Kesiutkawan Kaja;-8.480;115.109;0
+Selemadeg Kelod;-8.496;115.041;0
+Banjar Kertajiwa;-8.640;115.262;0
+Banjar Taro Kelod;-8.385;115.279;0
+Banjar Kedisan Kelod;-8.422;115.292;0
+Munduktemu Kelod;-8.344;114.969;0
+Banjar Kelodan;-8.342;115.597;0
+Kelanabian;-8.752;115.177;0
+Pondokkaha Kelod;-8.736;115.495;0
+Banjar Kelodan;-8.499;115.368;0
+Kelod;-8.277;114.998;0
+#ID;Bangka–Belitung Islands
+Kepoh;-2.945;106.557;0
+Kelapa;-1.878;105.677;0
+#ID;Banten
+Keboncau;-6.628;106.210;0
+Kebonjaya;-6.445;105.853;0
+Kebonjeruk;-6.389;105.922;0
+Kebon;-6.473;105.878;0
+Kemancing;-6.556;106.226;0
+Keboncau;-6.307;106.105;0
+Keboncau;-6.522;106.102;0
+Kebonkalapa;-6.590;106.027;0
+#ID;Bengkulu
+Ketahun;-3.390;101.835;0
+Kepahiang;-3.646;102.571;0
+#ID;Central Java
+Kebon Gunung;-7.651;110.046;22
+Gunung Kendil;-7.332;110.404;13
+Kesugihan;-7.617;109.121;0
+Kendal;-6.921;110.202;0
+Kedungtuban;-7.164;111.494;0
+Kedungreja;-7.505;108.780;0
+Kedung;-6.599;111.044;0
+Kebumen;-7.669;109.654;0
+Kebasen;-7.533;109.200;0
+Ketanggung;-7.602;109.199;0
+Keleng;-7.595;109.112;0
+Kentongan;-7.165;111.561;0
+Kemantren;-7.210;111.519;0
+Ketuwan;-7.232;111.510;0
+Ketanggi;-7.016;111.316;0
+Kendayakan;-7.053;111.310;0
+Kedungbakung;-7.505;108.773;0
+Kemantren Satu;-7.527;108.862;0
+Kedungbulu;-7.538;108.784;0
+Kedungsalam;-7.610;108.756;0
+Krajan Keboromo;-6.544;111.052;0
+Kedungbang;-6.543;111.020;0
+Ketapang;-6.559;111.038;0
+Krajan Kedungsari;-6.573;111.040;0
+Kebonturi;-6.759;111.184;0
+Kemiri;-6.768;111.163;0
+Kemangi;-6.784;111.195;0
+Kedungbacin;-6.867;111.226;0
+Ketanen;-6.654;111.064;0
+Kepoh;-6.675;111.104;0
+Kebonagung;-6.712;111.067;0
+Krajan Satu Kembang;-6.452;111.022;0
+Ketitang Wetan;-6.711;111.190;0
+Kembang;-6.713;111.163;0
+Kebonsawahan;-6.711;111.146;0
+Kedalon;-6.722;111.227;0
+Ketip;-6.732;111.166;0
+Kedungpancing;-6.725;111.146;0
+Kedungdoro;-6.717;111.346;0
+Ketanggi;-6.732;111.340;0
+Kebon;-6.750;111.351;0
+Kebonagung;-6.752;111.345;0
+Kedungtulup;-6.824;111.271;0
+Kedungringin;-6.988;111.356;0
+Kembang;-6.998;111.352;0
+Kedung;-6.729;111.493;0
+Kedungringin;-6.739;111.584;0
+Kendalagung;-6.709;111.604;0
+Kerep Wetan;-6.756;111.390;0
+Kepohagung;-6.770;111.421;0
+Kembang;-6.771;111.431;0
+Kemadu;-6.816;111.382;0
+Kebon;-6.860;111.429;0
+Kemiren;-6.899;111.469;0
+Kedungjenar;-6.976;111.421;0
+Kemiri;-6.991;111.488;0
+Kedungdowo;-6.763;111.576;0
+Ketringan;-6.962;111.560;0
+Kedungwringin;-7.477;108.768;0
+Kebloran;-6.707;111.635;0
+Kertasari;-7.069;108.829;0
+Ketangi;-6.748;111.408;0
+#ID;East Java
+Ketupat;-7.146;114.497;0
+Ketowan;-7.783;114.131;0
+Ketapang;-6.896;113.281;0
+Kesamben;-8.146;112.366;0
+Kertosari;-7.754;114.202;0
+Kerek;-6.895;111.887;0
+Kemiri;-8.227;111.911;0
+Kembang;-8.011;113.963;0
+Kedungpeluk;-7.482;112.755;0
+Kedunglo;-7.786;114.220;0
+Kedewan;-7.036;111.638;0
+Kedungdowo;-7.752;114.149;0
+Kebonsari;-8.018;112.619;0
+Kesamben;-8.064;112.567;0
+Keden;-8.035;112.742;0
+Ketawang;-8.141;112.644;0
+Kedok;-8.149;112.695;0
+Kemulan;-8.222;112.657;0
+Kedungasem;-7.322;112.779;0
+Kedungdowo;-8.203;111.975;0
+Kebonsari;-8.200;112.069;0
+Kedungbanteng;-8.238;112.093;0
+Kemiri Gede;-8.076;112.410;0
+Kertorejo;-8.108;112.472;0
+Kepel;-8.116;112.429;0
+Ketawang;-7.212;111.563;0
+Kembangan;-7.148;111.690;0
+Ketawang;-7.166;111.626;0
+Kemendung;-7.046;112.378;0
+Kemlagigede;-7.061;112.391;0
+Kebon;-7.040;112.472;0
+Kendaruan;-7.119;112.422;0
+Keset;-7.106;112.428;0
+Keputran;-7.091;112.447;0
+Kebon Tengah;-7.094;112.467;0
+Kenongo;-8.009;112.539;0
+Kepuh;-8.006;112.619;0
+Kedungrejo;-8.514;114.173;0
+Kendalrejo;-8.551;114.320;0
+Kembangarum;-8.159;112.217;0
+Kedungbunder;-8.178;112.208;0
+Kedampul;-8.010;112.813;0
+Kebonwaru Satu;-8.153;113.672;0
+Kepatihan;-8.175;113.703;0
+Kertosari;-8.186;113.762;0
+Kelir Krajan;-8.167;114.332;0
+Kemiren Krajan;-8.205;114.320;0
+Kenjo Krajan;-8.209;114.298;0
+Kebalenan Krajan Satu;-8.231;114.359;0
+Kepuh Wetan;-8.249;114.357;0
+Kertosari;-8.240;114.324;0
+Kedungwringin Satu;-8.454;114.335;0
+Kedungsumur;-8.498;114.320;0
+Kedungrejo;-8.440;114.320;0
+Kebonsari;-8.246;113.314;0
+Kebonsari;-8.211;113.170;0
+Kebonan;-8.216;113.228;0
+Ketangi;-8.223;113.221;0
+Kebonan;-8.226;113.132;0
+Kedungkrajan;-8.148;112.583;0
+Kembangpasar;-8.012;113.864;0
+Kemirian;-8.024;113.834;0
+Kebunjeruk;-8.198;114.378;0
+Kedungtaman;-8.055;111.911;0
+Kedungdoro;-8.058;111.950;0
+Kepatihan;-8.063;111.913;0
+Kedungsinggil;-8.099;111.916;0
+Kepeg Satu;-7.838;114.071;0
+Kebonharjo;-6.864;111.625;0
+Kelabang;-6.780;111.727;0
+Ketodan;-6.850;111.642;0
+Kedungmulyo;-6.957;111.719;0
+Kejuron;-6.971;111.686;0
+Kedungharjo;-6.978;111.723;0
+Kenanti;-6.802;111.849;0
+Kebonsari;-6.904;112.064;0
+Kembangbilo;-6.903;112.028;0
+Kebondempet;-6.941;112.100;0
+Kedunggajul;-8.285;112.076;0
+Krajan Kedungsalam;-8.325;112.450;0
+Kediren;-6.995;112.406;0
+Ketanen;-6.925;112.442;0
+Kemantren;-6.875;112.403;0
+Kertosonopilang;-6.986;112.521;0
+Kemeduran;-6.916;112.558;0
+Kebonagung;-6.944;112.532;0
+Ketapang;-6.959;112.555;0
+Ketanggung;-8.195;111.382;0
+Kertosono;-8.218;111.450;0
+Kebonagung;-8.236;111.457;0
+Kebonsari;-8.215;111.458;0
+Kedungbanteng Krajan;-8.367;112.713;0
+Ringin Kembar;-8.278;112.728;0
+Krajan Dua Keting;-8.262;113.327;0
+Kepanjen;-8.344;113.373;0
+Kebonsari;-8.264;113.448;0
+Kebonsari Kidul;-8.277;113.452;0
+Kesambilerenkrajan;-8.279;113.407;0
+Kedungsumurkrajan;-8.287;113.487;0
+Kebonan;-8.312;113.408;0
+Kemuning;-8.292;113.623;0
+Krajan Kertonegoro;-8.308;113.615;0
+Kebonsari;-8.319;113.527;0
+Kesilirkrajan;-8.344;113.582;0
+Kemuningsari;-8.174;113.603;0
+Kedungwungu;-8.171;112.303;0
+Ketawang;-8.280;111.726;0
+Kembang;-8.065;111.503;0
+Kebon;-8.043;111.655;0
+Kelutan;-8.066;111.704;0
+Krajan Kerjo;-8.061;111.664;0
+Kedungbuntung;-8.171;111.767;0
+Keboireng;-8.212;111.769;0
+Kedungcangkring;-8.037;111.808;0
+Kendal;-8.110;111.848;0
+Kebonagung Krajan;-7.748;113.449;0
+Kebon;-7.185;113.502;0
+Kendal;-7.044;113.587;0
+Ketapang Daja;-7.113;113.653;0
+Kebunan;-7.054;113.708;0
+Kebunkelapa;-7.044;113.928;0
+Ketampak;-6.988;112.787;0
+Kerbuyan;-6.966;113.029;0
+Kendung Timur;-6.918;113.368;0
+Kemereh;-6.942;113.358;0
+Kemiri Daya;-6.970;113.272;0
+Keles Timur;-6.932;113.774;0
+Keleleng;-6.989;113.819;0
+Kemuning;-7.093;114.335;0
+Kengkang;-7.137;114.343;0
+Kettep;-6.861;115.284;0
+Kebonan;-8.209;113.117;0
+#ID;East Kalimantan
+Kerang;-2.233;116.072;0
+#ID;East Nusa Tenggara
+Kelapalima;-10.150;123.619;0
+Keoen Satu;-10.613;123.294;0
+Kembo;-8.397;120.881;0
+Kengga;-8.760;121.714;0
+Kenari;-8.618;119.840;0
+Keka;-8.820;120.350;0
+Kenca;-8.473;120.559;0
+Kenamoen;-10.541;123.287;0
+Kemang;-8.166;124.755;0
+Kenarilang;-8.221;124.502;0
+Kereta;-8.289;123.223;0
+#ID;Highland Papua
+Kenyam;-4.600;138.384;64
+#ID;Jakarta
+Pulau Kelapa;-5.654;106.569;56
+#ID;Jambi
+Kenali Asam;-1.665;103.620;0
+#ID;Lampung
+Ketapang;-4.713;104.800;0
+Kenali;-4.992;104.193;0
+Kedaton;-5.384;105.260;0
+Kedondong;-5.463;105.001;0
+#ID;North Kalimantan
+Kerangagung;3.001;117.217;0
+#ID;North Sulawesi
+Kendahe;3.687;125.402;0
+Kema;1.366;125.075;0
+#ID;Riau
+Pangkalan Kerinci;0.396;101.857;0
+#ID;Riau Islands
+Kelarik;4.008;107.999;0
+#ID;South Kalimantan
+Kelua;-2.205;115.399;0
+#ID;South Papua
+Kepi;-6.525;139.322;84
+#ID;Southwest Papua
+Kebar;-0.847;133.146;0
+#ID;West Java
+Kertabumi;-7.335;108.438;0
+Kedungwuluh;-7.536;108.687;0
+Kendalngupuk;-7.444;107.255;0
+Kebonkopi;-7.486;107.256;0
+Kertajadi;-7.488;107.347;0
+Kebonkaret;-7.242;107.072;0
+Kebonkai;-7.503;107.967;0
+Kertanegla;-7.513;107.957;0
+Kertasari;-7.329;108.078;0
+Kertamukti;-7.196;108.122;0
+Kertapura;-7.234;108.018;0
+Kebonbencoy;-7.253;108.187;0
+Kebontiwu;-7.330;108.227;0
+Kebonkaret;-7.056;107.159;0
+Kelurahan Kertasari;-7.327;108.369;0
+Kertasari;-7.346;108.281;0
+Kertanagara;-7.188;108.346;0
+Kertaharja;-7.181;108.324;0
+Kepel;-7.338;108.486;0
+Kertayuga;-7.030;108.438;0
+Kaliwon Kertawirama;-7.011;108.427;0
+Kertahayu;-7.459;108.558;0
+Kedawung;-7.230;108.377;0
+Kedatuan;-7.041;108.588;0
+Kertaharja;-7.311;108.395;0
+#ID;West Kalimantan
+Ketapang;-1.839;109.977;0
+Kenyau;-0.895;110.504;0
+#ID;West Nusa Tenggara
+Kediri;-8.634;116.151;0
+Kesi;-8.534;118.192;0
+Kempo;-8.543;118.248;0
+Keli;-8.390;118.799;0
+Kendo Satu;-8.469;118.780;0
+Ketara;-8.789;116.281;0
+Kembangkerang Lauk Timur;-8.558;116.538;0
+Kekeri;-8.557;116.128;0
+Kembangkerang Satu;-8.597;116.298;0
+Keroak;-8.570;116.498;0
+Kelungkung;-8.552;117.337;0
+Kembansari;-8.481;117.410;0
+#IE;Leinster
+Kells;53.726;-6.879;48
+Kentstown;53.628;-6.527;12
+Keenagh;53.623;-7.815;6
+#IE;Munster
+Kenmare;51.883;-9.583;22
+#IL;Central District
+Kefar Vitqin;32.380;34.875;20
+#IL;Northern District
+Kelil;32.985;35.201;7
+Kerem Ben Zimra;33.038;35.468;5
+#IN;Bihar
+Kesariyā;26.350;84.871;190
+Kewas Nizamat;25.826;85.861;66
+#IN;Chhattisgarh
+Keskāl;20.084;81.587;111
+#IN;Gujarat
+Kevadiya;21.886;73.702;68
+#IN;Jammu and Kashmir
+Keran;34.654;73.953;38
+#IN;Jharkhand
+Kenduadīh;23.736;86.374;90
+#IN;Karnataka
+Kenjāru;12.963;74.859;53
+#IN;Kerala
+Keerikkad;9.177;76.486;105
+#IN;Madhya Pradesh
+Keolāri;22.370;79.906;97
+Kelhauri;23.187;81.631;88
+#IN;Maharashtra
+Kegaon;18.896;72.913;75
+#IN;Odisha
+Ketakipatana;19.893;85.816;47
+#IN;Rajasthan
+Kekri;25.971;75.150;419
+Kesrisinghpur;29.948;73.621;140
+Kelwa;25.152;73.843;117
+#IN;Tamil Nadu
+Kelamangalam;12.603;77.852;133
+Kempanāyakkanpālaiyam;11.531;77.301;111
+Keeramangalam;10.286;79.099;94
+#IN;Uttarakhand
+Kedārnāth;30.720;79.068;5
+#IN;West Bengal
+Kesabpur;22.968;88.263;109
+#IR;Ardabil Province
+Kerīq;38.189;48.564;13
+#IR;Fars
+Kelestān;29.885;52.307;17
+#IR;Gilan Province
+Zībā Kenār;37.434;49.875;15
+Kenār Sar-e Bozorg;37.309;49.791;14
+Rāsteh Kenār;37.334;49.557;6
+#IR;Golestan
+Bāghū Kenāreh;36.793;54.031;12
+‘Alīābād-e Kenār Shahr;36.898;54.521;12
+Kesr Pīshkamar;37.520;55.622;8
+#IR;Hormozgan
+Keshār-e Bālā;27.266;55.955;26
+Keshār-e Chamardān;27.246;55.977;5
+#IR;Isfahan
+Kesheh;33.386;51.772;7
+#IR;Kermanshah Province
+Kerend-e Gharb;34.284;46.242;78
+#IR;Khuzestan
+Arvand Kenār;29.978;48.518;112
+#IR;Māzandarān
+Kelārābād;36.700;51.256;63
+Daryā Kenār;36.698;52.592;22
+Kheyr Rūd Kenār;36.613;51.560;20
+Boneh Kenār;36.653;52.505;13
+Kelīkān;36.517;52.367;5
+#IR;North Khorasan
+Kerīk;37.577;56.950;11
+#IR;Razavi Khorasan
+Kenevīst;36.293;59.823;37
+Aliabad-e Keshmar;35.292;58.100;6
+#IR;Tehran
+Keshār-e ‘Olyā;35.814;51.233;8
+#IR;West Azerbaijan
+Keshāvarz;36.836;46.356;41
+Keshmesh Tappeh;39.339;44.395;40
+#JM;Clarendon
+Kellits;18.173;-77.231;26
+#JP;Chiba
+Kemigawa;35.650;140.067;115
+#KE;Homa Bay County
+Kendu Bay;-0.362;34.653;61
+#KE;Kisii County
+Kenyenya;-0.888;34.732;27
+#KE;Nakuru County
+Keringet;-0.468;35.682;48
+#KE;Nyamira county
+Keroka;-0.776;34.947;109
+Kebirigo;-0.603;34.961;47
+#KE;Uasin Gishu County
+Kesses;0.302;35.314;23
+#KG;Chuy Region
+Kemin;42.786;75.692;104
+#KG;Jalal-Abad Region
+Kerben;41.494;71.758;141
+#KZ;Almaty Region
+Kegen;43.015;79.226;100
+#KZ;Ulytau Region
+Kengir;47.840;67.615;24
+#LA;Xiagnabouli
+Muang Kènthao;17.733;101.398;0
+#LK;Northern Province
+Keppapularu;9.275;80.755;84
+#LS;Mohale's Hoek District
+Ketane;-30.073;27.859;19
+#LT;Siauliai
+Kelmė;55.630;22.935;82
+#LU;Capellen
+Kehlen;49.668;6.036;17
+Keispelt;49.694;6.068;8
+#LV;Ogre
+Ķegums;56.745;24.724;21
+#LV;Ķekava
+Ķekava;56.827;24.230;54
+#MA;Beni Mellal-Khenifra
+Kerrouchen;32.796;-5.319;22
+#MA;Oriental
+Ras Kebdana;35.141;-2.425;83
+Dar Kebdani;35.122;-3.331;39
+#ML;Koulikoro
+Kènènkoun;13.106;-7.243;0
+#MR;Trarza
+KeurMassène;16.538;-16.215;25
+#MT;Gozo
+Kerċem;36.042;14.227;16
+#MX;Campeche
+Santo Domingo Kesté;19.500;-90.511;38
+#MY;Johor
+Kelapa Sawit;1.670;103.533;132
+Kemajuan Tanah Lok Heng Barat;1.722;104.091;63
+Kemajuan Tanah Chemplak;2.380;102.944;32
+Kemajuan Tanah Ulu Tebrau;1.636;103.756;27
+Kemajuan Tanah Bukit Aping Timur;1.835;104.021;23
+Kemajuan Tanah Bukit Besar;1.770;103.706;20
+Kemajuan Tanah Bukit Easter;1.749;104.078;19
+Pontian Kechil;1.487;103.390;18
+Kemajuan Tanah Simpang Waha;1.762;104.074;16
+Kemajuan Tanah Chemplak Barat;2.388;102.934;16
+Kemajuan Tanah Pasir Raja;1.758;103.674;15
+Kemajuan Tanah Bukit Aping Barat;1.829;103.990;14
+Kemajuan Tanah Inas Utara dan Selatan;1.773;103.610;12
+Kemajuan Tanah Bukit Ramon;1.753;103.726;11
+Kangkar Sedili Kecil;1.750;104.150;11
+#MY;Kedah
+Kepala Batas;6.204;100.408;124
+Sala Kechik;5.984;100.349;40
+Selama Kedah;5.232;100.683;29
+Kampong Sungai Kechil Ulu;5.110;100.544;14
+#MY;Kelantan
+Ketereh;5.957;102.248;0
+#MY;Kuala Lumpur
+Kampong Datuk Keramat;3.167;101.733;131
+#MY;Melaka
+Kampung Tanjung Keling;2.227;102.172;106
+Kampung Ramuan China Kechil;2.430;102.075;27
+#MY;Pahang
+Kemajuan Tanah Bukit Goh;3.913;103.257;61
+Kemayan;3.136;102.362;60
+Kemajuan Tanah Rentam;3.268;102.623;51
+Kemajuan Tanah Tembangau;3.032;102.523;46
+Kemajuan Tanah Tementi;3.271;102.608;45
+Kemajuan Tanah Sebertak;3.256;102.597;30
+Kemajuan Tanah Sungai Pancing Utara;3.838;103.160;22
+Kemajuan Tanah Sungai Pancing Timur;3.818;103.199;20
+Kemajuan Tanah Bukit Kepayang;3.323;102.579;20
+Kemajuan Tanah Sungai Pancing Selatan;3.787;103.168;18
+FELDA Kemansul;3.286;102.226;16
+#MY;Perak
+Keruh;5.717;101.000;147
+Kampung Cangkat Keruing;4.378;100.689;12
+#MY;Selangor
+Kerling;3.591;101.602;33
+Bagan Pulau Ketam;3.017;101.267;20
+Taman Desa Kemandol;2.940;101.566;9
+#MY;Terengganu
+Kemasik;4.426;103.454;102
+Ketengah Jaya;4.572;103.319;100
+#NE;Tahoua Region
+Keïta;14.755;5.775;140
+#NG;Kebbi
+Kende;11.520;4.260;74
+#NG;Nasarawa State
+Keana;8.147;8.796;0
+#NG;Sokoto
+Kebbe;12.129;4.734;0
+#NL;Drenthe
+Kerkenveld;52.668;6.500;5
+#NL;Flevoland
+Ketelhaven;52.577;5.764;6
+#NL;Gelderland
+Kerkdriel;51.772;5.335;66
+Kesteren;51.935;5.569;45
+Kerschoten;52.233;5.967;35
+Keijenborg;52.029;6.294;10
+#NL;Limburg
+Keent;51.242;5.701;45
+Kessel;51.292;6.054;30
+Kerensheide;50.972;5.777;27
+Kelpen-Oler;51.218;5.826;12
+Kesseleik;51.278;6.024;7
+#NL;North Brabant
+Keldonk;51.587;5.585;7
+Maren-Kessel;51.796;5.393;6
+#NL;North Holland
+Kerkelanden;52.218;5.136;57
+Nieuwe Kerk en omgeving;52.375;4.894;8
+Oude Kerk en omgeving;52.373;4.896;8
+#NL;South Holland
+Kerkehout;52.110;4.380;10
+#NL;Utrecht
+Kerckebosch;52.078;5.266;26
+Kedichem;51.860;5.050;10
+#NL;Zeeland
+Kerkwerve;51.687;3.899;6
+#NZ;Auckland
+Kelston;-36.898;174.660;58
+#NZ;Canterbury
+Kensington;-44.412;171.247;16
+Kennedys Bush;-43.603;172.582;11
+#NZ;Manawatu-Wanganui
+Kelvin Grove;-40.329;175.645;82
+#NZ;Northland
+Kerikeri;-35.227;173.947;84
+#NZ;Otago
+Kenmure;-45.878;170.460;19
+#NZ;Southland
+Kew;-46.428;168.350;21
+#NZ;Waikato Region
+Kerepehi;-37.300;175.533;5
+#NZ;Wellington Region
+Kelburn;-41.283;174.767;49
+Kelson;-41.178;174.930;31
+#PE;Puno
+Kelluyo;-16.727;-69.250;0
+#PG;Gulf Province
+Kerema;-7.960;145.773;56
+#PK;Punjab
+Keshupur;32.260;72.500;15
+#PK;Sindh
+Keti Bandar;24.144;67.451;29
+#PL;Greater Poland
+Kępno;51.278;17.989;148
+Słupia pod Kępnem;51.239;18.043;14
+#PL;Kujawsko-Pomorskie
+Kęsowo;53.559;17.716;8
+#PL;Lesser Poland
+Kępie;50.459;19.937;6
+#PL;Opole Voivodeship
+Kędzierzyn-Koźle;50.350;18.226;656
+#PL;Pomerania
+Kępice;54.241;16.890;38
+#PL;Subcarpathia
+Kępie Żaleszańskie;50.640;21.881;13
+#PS;West Bank
+Kefar Adummim;31.826;35.336;45
+Kefar ‘Eẕyon;31.650;35.117;12
+#RU;Chechnya
+Kenkhi;42.640;45.949;16
+#RU;Kabardino-Balkariya Republic
+Kenzhe;43.499;43.554;106
+#RU;Kalmykiya Republic
+Ketchenery;47.308;44.524;38
+#RU;Karelia
+Kem’;64.957;34.592;138
+#RU;Krasnoyarsk Krai
+Kedrovyy;56.282;91.538;51
+Kedrovyy;56.236;92.330;0
+#RU;Kurgan Oblast
+Ketovo;55.348;65.331;70
+#RU;Mordoviya Republic
+Kemlya;54.693;45.259;48
+#RU;Moscow Oblast
+Kerva;55.612;39.577;28
+#RU;Nizhny Novgorod Oblast
+Kerzhenets;56.467;44.423;7
+#RU;Perm Krai
+Kerchevskiy;59.946;56.296;30
+#RU;Stavropol Kray
+Kevsala;45.798;42.690;35
+#RU;Sverdlovsk Oblast
+Kedrovoye;57.158;60.570;22
+#RU;Tomsk Oblast
+Kedrovyy;57.562;79.569;31
+#RU;Tver Oblast
+Kesova Gora;57.584;37.296;39
+#RU;Udmurtiya Republic
+Kez;57.896;53.713;108
+#SG;
+Kembangan;1.322;103.911;1303
+Kent Ridge;1.293;103.784;22
+Chia Keng;1.360;103.892;5
+#SK;Košice Region
+Kecerovce;48.825;21.415;37
+#SK;Nitra Region
+Poľný Kesov;48.165;18.067;7
+#SL;Western Area
+Kent;8.333;-13.067;18
+#SN;Fatick
+Keur Babakar Toumbou;14.109;-16.719;9
+#SN;Kaolack
+Keur Madiabel;13.847;-16.058;105
+#TC;
+Kew;21.913;-71.993;15
+#TD;Ennedi-Ouest
+Ounianga Kébir;19.053;20.489;100
+#TG;Maritime
+Kévé;6.433;0.933;44
+#TM;Ahal
+Kelejar;38.099;58.050;73
+#TM;Lebap
+Kerkiçi;37.851;65.243;150
+#TN;Mahdia Governorate
+Kerker;35.482;10.642;75
+#TN;Monastir Governorate
+Hamadet el Kebalou;35.500;10.867;44
+#TN;Siliana Governorate
+Kesra;35.814;9.364;27
+#TR;Adıyaman Province
+Kesmetepe;37.546;37.842;16
+Kesecik;37.578;38.048;6
+Kemolar;37.770;38.001;5
+#TR;Afyonkarahisar Province
+Kemerkaya;38.889;31.066;17
+#TR;Ankara
+Kerpiçköy;39.072;32.577;7
+Kesikköprü;39.394;33.404;7
+Keklicek;40.183;33.403;7
+#TR;Antalya
+Kemerağzı;37.106;30.399;60
+Keşaflı;36.400;32.188;7
+Kemerköy;36.357;29.713;6
+Kepez;36.916;30.708;0
+#TR;Artvin
+Kemalpaşa;41.483;41.528;63
+#TR;Ağrı
+Ketenpınar;39.538;43.683;16
+#TR;Balıkesir
+Kepsut;39.689;28.152;55
+#TR;Batman
+Kesmeköprü;37.717;41.413;9
+#TR;Burdur
+Kemer;37.352;30.063;22
+#TR;Bursa Province
+Keles;39.914;29.229;38
+#TR;Canakkale
+Kemer;40.418;27.066;7
+#TR;Denizli
+Kelleci;37.806;28.903;15
+Kelekçi;37.241;29.304;0
+#TR;Diyarbakır Province
+Keklikdere;38.236;40.943;6
+#TR;Düzce
+Kemerkasım;40.923;31.202;6
+#TR;Edirne
+Kemalköy;41.736;26.396;8
+#TR;Elazığ
+Keban;38.794;38.735;58
+#TR;Erzincan
+Kemah;39.596;39.023;25
+Kemaliye;39.263;38.497;21
+#TR;Gaziantep
+Kelekli;36.915;37.991;8
+#TR;Giresun
+Keşap;40.910;38.501;100
+#TR;Isparta
+Keçiborlu;37.943;30.302;111
+#TR;Istanbul
+Merter Keresteciler;41.013;28.886;500
+Kestanelik;41.235;28.495;24
+Kemerburgaz;41.159;28.916;0
+#TR;Iğdır
+Kerimbeyli;39.991;44.379;14
+Namık Kemal Mahallesi;39.942;44.090;9
+#TR;Kocaeli
+Kefken;41.170;30.227;17
+#TR;Mersin
+Keben;36.429;33.734;6
+#TR;Muğla
+Kemer;36.648;29.359;0
+#TR;Niğde Province
+Kemerhisar;37.824;34.571;0
+#TR;Ordu
+Kestane;40.913;38.061;6
+#TR;Samsun
+Kerpiçli;41.131;36.535;5
+#TR;Zonguldak Province
+Kerimler;41.378;32.168;13
+#TR;Şanlıurfa
+Keçikıran;36.966;38.985;8
+Kepezli;36.679;39.253;5
+#UA;Chernivtsi
+Kelmentsi;48.466;26.833;72
+Kerstentsi;48.375;26.347;13
+#UA;Donetsk
+Kermenchyk;47.710;36.940;11
+#UA;Kharkiv
+Kehychivka;49.287;35.762;56
+#UA;Kirovohrad
+Ketrysanivka;47.909;32.173;0
+#UA;Mykolaiv
+Ivano-Kepyne;47.042;32.853;8
+#UA;Zakarpattia
+Keretsky;48.479;23.221;43
+Kelechyn;48.628;23.387;7
+#UG;Western Region
+Kebisoni;-0.921;30.037;150
+#US;Alaska
+Ketchikan;55.342;-131.648;82
+Kenai;60.554;-151.258;77
+#US;Arizona
+Kearny;33.057;-110.911;20
+#US;Arkansas
+Kensett;35.232;-91.668;17
+Keiser;35.675;-90.100;7
+#US;California
+Kerman;36.724;-120.060;145
+Kentfield;37.952;-122.557;65
+Keyes;37.557;-120.915;56
+Kensington;37.910;-122.280;51
+Kelseyville;38.978;-122.839;34
+Kennedy;37.930;-121.253;33
+Kettleman City;36.008;-119.962;14
+Kernville;35.755;-118.425;14
+Kenwood;38.414;-122.546;10
+#US;Colorado
+Kersey;40.387;-104.562;16
+Keenesburg;40.108;-104.520;12
+Keystone;39.599;-105.976;11
+#US;Connecticut
+Kensington;41.635;-72.769;85
+Kent;41.725;-73.477;29
+#US;Delaware
+Kent Acres;39.132;-75.525;19
+#US;District of Columbia
+Kenilworth;38.910;-76.939;77
+#US;Florida
+Key Biscayne;25.694;-80.163;130
+Key Largo;25.087;-80.447;104
+Kenneth City;27.816;-82.720;51
+Kensington Park;27.359;-82.496;39
+Kendall Green;26.254;-80.124;30
+Key Vista;28.195;-82.770;18
+Keystone Heights;29.786;-82.031;14
+Key Colony Beach;24.721;-81.019;9
+#US;Hawaii
+Keolu Hills;21.376;-157.725;61
+Kekaha-Waimea;21.972;-159.693;60
+Kahaluu-Keauhou;19.572;-155.962;35
+Kekaha;21.967;-159.712;35
+Kea‘au;19.623;-155.037;23
+Kealakekua;19.521;-155.923;20
+Kēōkea;20.707;-156.354;16
+#US;Idaho
+Ketchum;43.681;-114.364;27
+Kellogg;47.538;-116.119;21
+#US;Illinois
+Kenwood;41.809;-87.598;176
+Kewanee;41.246;-89.925;125
+Kenilworth;42.086;-87.718;26
+Keithsburg;41.099;-90.943;6
+#US;Indiana
+Kendallville;41.441;-85.265;99
+Kentland;40.770;-87.445;17
+Kewanna;41.019;-86.413;6
+#US;Iowa
+Keokuk;40.397;-91.385;106
+Keota;41.364;-91.954;10
+Keosauqua;40.730;-91.962;9
+Keystone;41.998;-92.197;6
+Kellogg;41.718;-92.907;6
+#US;Kansas
+Kechi;37.796;-97.279;20
+#US;Kentucky
+Kevil;37.085;-88.887;6
+#US;Louisiana
+Kentwood;30.938;-90.509;23
+#US;Maine
+Kennebunk;43.384;-70.545;52
+Fort Kent;47.259;-68.589;25
+Kennebunkport;43.362;-70.477;12
+Kenduskeag;44.920;-68.932;12
+West Kennebunk;43.409;-70.581;12
+#US;Maryland
+Kettering;38.885;-76.815;128
+Kemp Mill;39.039;-77.019;126
+North Kensington;39.039;-77.071;95
+South Kensington;39.013;-77.071;85
+Kensington;39.026;-77.076;23
+Kenilworth Park;39.354;-76.598;12
+Keedysville;39.486;-77.700;12
+Village of Cross Keys;39.357;-76.647;9
+Keswick;39.343;-76.630;7
+Kent Narrows;38.969;-76.239;6
+#US;Massachusetts
+Fenway/Kenmore;42.345;-71.100;377
+Kendall Square;42.365;-71.086;99
+#US;Michigan
+Keego Harbor;42.608;-83.344;30
+Kent City;43.220;-85.751;11
+#US;Minnesota
+Kenyon;44.272;-92.985;18
+Keewatin;47.400;-93.072;10
+Kerkhoven;45.193;-95.321;7
+#US;Mississippi
+Kearney Park;32.589;-90.315;11
+#US;Missouri
+Kennett;36.236;-90.056;107
+Kearney;39.368;-94.362;94
+Kelso;37.191;-89.550;6
+Keytesville;39.434;-92.938;5
+#US;Nebraska
+Kenesaw;40.621;-98.658;9
+#US;New Hampshire
+Kensington;42.927;-70.944;20
+#US;New Jersey
+Keansburg;40.442;-74.130;99
+Kendall Park;40.421;-74.561;93
+Kenilworth;40.676;-74.291;82
+Keyport;40.433;-74.200;71
+Kenvil;40.880;-74.618;30
+#US;New Mexico
+Keeler Farm;32.316;-107.760;13
+#US;New York
+Kensington;40.646;-73.971;391
+Kew Gardens Hills;40.730;-73.823;375
+Kew Gardens;40.714;-73.831;190
+Keeseville;44.505;-73.480;18
+Kerhonkson;41.775;-74.298;17
+Kensington;40.793;-73.722;12
+Keuka Park;42.615;-77.092;11
+#US;North Carolina
+Kenly;35.596;-78.124;14
+Kenansville;34.962;-77.962;9
+Keener;35.107;-78.319;6
+Kelly;34.466;-78.324;5
+#US;North Dakota
+Kenmare;48.675;-102.083;11
+#US;Ohio
+Kenton;40.647;-83.610;82
+Kenwood;39.211;-84.367;70
+#US;Oklahoma
+Kenwood;36.315;-94.986;12
+Kellyville;35.944;-96.214;11
+Keys;35.798;-94.968;6
+Keota;35.256;-94.922;6
+#US;Oregon
+Kenton;45.582;-122.681;70
+Kerby;42.194;-123.652;6
+#US;Pennsylvania
+New Kensington;40.570;-79.765;127
+West Kensington;39.986;-75.139;115
+Kennedy Township;40.478;-80.103;87
+Kennett Square;39.847;-75.712;62
+Kensington;39.986;-75.132;56
+Kenmar;41.253;-76.959;41
+Kenhorst;40.311;-75.939;29
+Kenilworth;40.231;-75.634;19
+Kersey;41.362;-78.596;9
+Kelayres;40.901;-76.004;5
+#US;South Carolina
+Kershaw;34.552;-80.584;21
+#US;South Dakota
+Kennebec;43.904;-99.862;3
+#US;Tennessee
+Kenton;36.202;-89.012;12
+#US;Texas
+Kennedale;32.647;-97.226;77
+Kermit;31.858;-103.093;64
+Keene;32.397;-97.324;62
+Kenedy;28.819;-97.849;34
+Kemah;29.543;-95.020;20
+Kerens;32.133;-96.228;16
+Kemp;32.443;-96.230;13
+Kempner;31.081;-98.003;11
+Kenefick;30.109;-94.858;6
+#US;Virginia
+Kenbridge;36.962;-78.125;12
+Keysville;37.040;-78.483;8
+New Kent;37.518;-76.979;2
+#US;Washington
+Kelso;46.147;-122.908;119
+Key Center;47.341;-122.745;37
+Kettle Falls;48.611;-118.056;16
+Lake Ketchum;48.285;-122.344;9
+Keyport;47.702;-122.621;6
+#US;West Virginia
+Keyser;39.441;-78.974;52
+Kenova;38.399;-82.578;31
+#US;Wisconsin
+Kenosha Streetcar;42.587;-87.810;56
+Kewaskum;43.521;-88.229;41
+Kewaunee;44.458;-87.503;29
+Keshena;44.884;-88.634;13
+#US;Wyoming
+Kemmerer;41.792;-110.538;27
+#UZ;Karakalpakstan
+Kegeyli Shahar;42.777;59.608;124
+#VN;Bac Ninh
+Kép;21.400;106.267;118
+#VN;Can Tho City
+Kế Sách;9.767;105.986;0
+#VN;Hai Phong
+Kẻ Sặt;20.910;106.148;0
+#YT;Kani-Kéli
+Kani-Kéli;-12.954;45.103;49
+#ZA;Eastern Cape
+Kenton;-33.667;26.650;135
+Keiskammahoek;-32.682;27.150;33
+Kei Mouth;-32.682;28.376;24
+Kei Road;-32.705;27.547;16
+#ZA;Free State
+Kestell;-28.311;28.704;99
+#ZA;North West
+Jan Kempdorp;-27.922;24.831;135
+#ZA;Northern Cape
+Kenhardt;-29.346;21.158;48
+
+ke bu er;Kabul;AF
+ke lian te si;Corrientes;AR
+ke er duo wa;Córdoba;AR
+kenabera;Canberra;AU
+ken t;Gent;BE
+ke tuo nu;Cotonou;BJ
+ke qia ban ba;Cochabamba;BO
+ke li xi wu ma;Criciúma;BR
+kelgery;Calgary;CA
+kelgari;Calgary;CA
+kettinov;Gatineau;CA
+kebec vile;Québec;CA
+kebek;Québec;CA
+kempek;Québec;CA
+kevek tava;Québec;CA
+kebaika sahira;Québec;CA
+ke huo ge;Korhogo;CI
+kelamayi;Karamay;CN
+ke la ma yi;Karamay;CN
+keolamai si;Karamay;CN
+kenghung;Yunjinghong;CN
+kei tai shi;Xingtai;CN
+keyfeng shehiri;Kaifeng;CN
+keng chiu chhi;Jingzhou;CN
+keng bun chhi;Jingmen;CN
+ke erqin qu;Tongliao;CN
+ke er qin qu;Tongliao;CN
+ke tay;Jixi;CN
+ke se chhi;Jixi;CN
+kennedij;Kennedy;CO
+ke lei fei er de;Krefeld;DE
+keulepelteu;Krefeld;DE
+kel n;Köln;DE
+keln;Köln;DE
+keulen;Köln;DE
+ke long;Köln;DE
+kerun;Köln;DE
+kel sen kheiyr khein;Gelsenkirchen;DE
+kemnic;Chemnitz;DE
+kemnits;Chemnitz;DE
+kemunittsu;Chemnitz;DE
+keypmannahavn;Copenhagen;DK
+kevedas;Quevedo;EC
+kevedo;Quevedo;EC
+ke wei duo;Quevedo;EC
+ke wng ka;Cuenca;EC
+kena;Qina;EG
+keneh;Qina;EG
+keyro;Cairo;EG
+ke er duo wa;Córdoba;ES
+kerdiz;Cardiff;GB
+keip kostas;Cape Coast;GH
+kejp kost;Cape Coast;GH
+keipeukoseuteu;Cape Coast;GH
+ke na ke li;Conakry;GN
+ke wan;Cobán;GT
+ken da li;Kendari;ID
+ken da ri;Kendari;ID
+keundali;Kendari;ID
+ke ke;Cork;IE
+keallam;Kollam;IN
+ke ze ke de;Kozhikode;IN
+kealikkeat;Kozhikode;IN
+ke ta;Kota;IN
+ke lei ge bu er;Kharagpur;IN
+ke ta ke;Cuttack;IN
+ke zhi;Kochi;IN
+keacci;Kochi;IN
+kerkouk;Kirkuk;IQ
+kerkuek;Kirkuk;IQ
+kerkuk;Kirkuk;IQ
+kerbala;Karbala;IQ
+kerbela;Karbala;IQ
+kermaansjaah;Kermanshah;IR
+kermansah;Kermanshah;IR
+kermanschah;Kermanshah;IR
+kermanshakh;Kermanshah;IR
+ke er man sha he;Kermanshah;IR
+kerumansha;Kermanshah;IR
+kermon;Kerman;IR
+ke er man;Kerman;IR
+keleuman;Kerman;IR
+keruman;Kerman;IR
+kerec;Karaj;IR
+keredi;Karaj;IR
+keredzas;Karaj;IR
+keredzh;Karaj;IR
+kerezh;Karaj;IR
+keravil;Ardabīl;IR
+kejuots;Kyoto;JP
+kehson;Kaesŏng;KP
+kesongas;Kaesŏng;KP
+kehchkhon;Kaech’ŏn;KP
+keishu;Gyeongju;KR
+keisyu;Gyeongju;KR
+ke zi lei ao er da;Qyzylorda;KZ
+kereku;Pavlodar;KZ
+ke lun po;Colombo;LK
+kealambea;Colombo;LK
+kenitre;Kenitra;MA
+kenitro;Kenitra;MA
+keniteula;Kenitra;MA
+kenitira;Kenitra;MA
+kenitora;Kenitra;MA
+ke er duo wa;Córdoba;MX
+kebo sena lukasa;Cabo San Lucas;MX
+kepetapo;Santiago de Querétaro;MX
+keretaro;Santiago de Querétaro;MX
+ke lei ta luo;Santiago de Querétaro;MX
+keletalo;Santiago de Querétaro;MX
+kere ta ro;Santiago de Querétaro;MX
+keluang;Kluang;MY
+kelang;Klang;MY
+keullang;Klang;MY
+kelimane;Quelimane;MZ
+ke li ma nei;Quelimane;MZ
+kelimena;Quelimane;MZ
+kellimaneu;Quelimane;MZ
+kerimane;Quelimane;MZ
+ke lai si te che qi;Christchurch;NZ
+keulaiseuteucheochi;Christchurch;NZ
+keson siti;Quezon City;PH
+kezon siti;Quezon City;PH
+kezonurbo;Quezon City;PH
+ke luo na da er;Koronadal;PH
+ketta;Quetta;PK
+keraci;Karachi;PK
+ke la chi;Karachi;PK
+ke la ke fu;Kraków;PL
+keulakupeu;Kraków;PL
+ketovis;Katowice;PL
+kendetelep;Timişoara;RO
+ke la yue wa;Craiova;RO
+keulaioba;Craiova;RO
+ke lu ri na bo ka;Cluj-Napoca;RO
+keullujinapoka;Cluj-Napoca;RO
+ke la si nuo da er;Krasnodar;RU
+keulaseunodaleu;Krasnodar;RU
+ke si te luo ma;Kostroma;RU
+kenigzberg;Kaliningrad;RU
+kenisberg;Kaliningrad;RU
+keulaseunoyaleuseukeu;Krasnoyarsk;RU
+kemer;Kemerovo;RU
+ke mai luo wo;Kemerovo;RU
+kemelobo;Kemerovo;RU
+kesela;Kassala;SD
+ke tu mu;Khartoum;SD
+ke xi ce;Košice;SK
+keneme;Kenema;SL
+ke ni bo duo mu;Konibodom;TJ
+ke ni ya;Konya;TR
+kean ya;Konya;TR
+kesaria;Kayseri;TR
+keb se;Gebze;TR
+ke lang chhi;Keelung;TW
+keju;Kyiv;UA
+ke lei wei li ge;Kryvyy Rih;UA
+ke li wo luo ge;Kryvyy Rih;UA
+keulibiliheu;Kryvyy Rih;UA
+kermenchuk;Kremenchuk;UA
+ke lie mian qiu ge;Kremenchuk;UA
+keulemenchukeu;Kremenchuk;UA
+ke luo pei fu ni ci ji;Kropyvnytskyi;UA
+kengera;Kyengera;UG
+kencas nakaram;Kansas City;US
+kensasa siti;Kansas City;US
+ke shi dian;Austin;US
+ke po si ke li si di;Corpus Christi;US
+kekionga;Fort Wayne;US
+ke li fu lan;Cleveland;US
+keullibeullaendeu;Cleveland;US
+kern island;Bakersfield;US
+ke luo la duo si pu lin si;Colorado Springs;US
+ke cho;Hanoi;VN
+kecho;Hanoi;VN
+keicho;Hanoi;VN
+kescio;Hanoi;VN
+ke lu ge si duo pu;Krugersdorp;ZA
+ke lai ke si duo pu;Klerksdorp;ZA
+keip taoun;Cape Town;ZA
+keiptaun;Cape Town;ZA
+kejptaun;Cape Town;ZA
+kep taun;Cape Town;ZA
+keyptaun;Cape Town;ZA
+keyptawn;Cape Town;ZA
+keipeutaun;Cape Town;ZA
+kep tavun;Cape Town;ZA
+kepa ta una;Cape Town;ZA
+kepata una;Cape Town;ZA
+keputaun;Cape Town;ZA

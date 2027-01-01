@@ -1,0 +1,91 @@
+#BE;Flanders
+Aartselaar;51.134;4.387;142
+Aartrijke;51.119;3.091;48
+Aarsele;50.997;3.420;30
+Aalbeke;50.778;3.230;29
+Aaigem;50.889;3.937;21
+Maria Aalter;51.095;3.369;20
+Mielen-boven-Aalst;50.756;5.214;10
+Aalterbrug;51.109;3.434;10
+Aalst;50.782;5.209;7
+#CH;Aargau
+Aarburg;47.321;7.900;68
+#CH;Bern
+Aarwangen;47.238;7.769;42
+Aarberg;47.044;7.276;39
+Wangen an der Aare;47.232;7.653;19
+Büren an der Aare;47.140;7.372;10
+#CH;Thurgau
+Aadorf;47.492;8.901;76
+#DE;Baden-Wurttemberg
+Aach;47.842;8.854;22
+#DE;Rheinland-Pfalz
+Aach;49.783;6.600;12
+#DE;Schleswig-Holstein
+Aasbüttel;54.067;9.442;1
+#DK;North Denmark
+Aars;56.804;9.514;85
+#EE;Harjumaa
+Ääsmäe;59.240;24.516;6
+#EH;
+El Aargub;23.609;-15.867;50
+#FI;Pirkanmaa
+Aakkula;61.483;23.838;5
+#GE;Abkhazia
+Aats’i;43.136;40.732;11
+#GL;Qeqertalik
+Aasiaat;68.709;-52.864;30
+#IN;Chhattisgarh
+Aamadi;20.771;81.490;66
+#IN;Rajasthan
+Aar;24.508;73.577;10
+#IN;Uttar Pradesh
+Aam Ghat;26.478;83.885;10
+#KH;Kampong Thom
+Aachar Leak;12.726;104.894;58
+#LB;Bekaa
+Aaïtanît;33.561;35.670;68
+Aanjar;33.728;35.931;24
+#LB;Mount Lebanon
+Aajaltoûn;33.965;35.683;100
+#LB;South Governorate
+Aalma ech Chaab;33.105;35.182;11
+#NL;Drenthe
+Aalden;52.790;6.718;16
+#NL;Gelderland
+Aalst;51.782;5.128;16
+#NL;North Brabant
+Aalburg;51.755;5.132;66
+Aarle-Rixtel;51.510;5.638;51
+Aalst;51.397;5.478;35
+#NL;North Holland
+Aalsmeer;52.259;4.760;137
+Aalsmeerderbrug;52.274;4.750;5
+Aagtdorp;52.690;4.704;5
+#NL;Overijssel
+Aalanden;52.533;6.101;134
+#NL;Zeeland
+Aardenburg;51.273;3.447;20
+Aagtekerke;51.547;3.510;12
+#NO;Trøndelag
+Aas;63.050;11.650;0
+#PH;Bicol Region
+Aanislag;13.075;123.703;41
+#US;Hawaii
+'A'ala;21.315;-157.863;43
+#US;Pennsylvania
+Aaronsburg;40.900;-77.453;6
+
+aakhen;Aachen;DE
+aaxen;Aachen;DE
+aahusium aarhusia aarhusiensis aarhusium aarhusum ahusa ahusia archusia archusziensis arhusa arhusia arhusiensis arhusium arhuszia arhusziensis arosa arosia arosiensis arusa arusensis arusia arusiensis arusium arusius arussiensis arusuensis arusziensis harusa;Århus;DK
+aarhus;Århus;DK
+aanavaen;Annaba;DZ
+aakra;Accra;GH
+aamritsar;Amritsar;IN
+aastir abad;Gorgān;IR
+aardibyl;Ardabīl;IR
+aalaahmadi;Al Aḩmadī;KW
+aaldawhat;Doha;QA
+aanislinna;Petrozavodsk;RU
+aaalkhrtwm;Khartoum;SD

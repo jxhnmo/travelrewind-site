@@ -1,0 +1,1660 @@
+#AG;Saint John Parish
+Saint Johnston Village;17.119;-61.827;5
+#AG;Saint Mary Parish
+Jolly Harbour;17.066;-61.886;9
+#AR;Catamarca
+San José;-28.388;-65.701;127
+San José;-26.802;-66.067;39
+Puerta de San José;-27.548;-67.006;11
+#AR;Chubut
+José de San Martín;-44.051;-70.470;15
+#AR;Cordoba
+San José de la Dormida;-30.356;-63.950;57
+Jovita;-34.519;-63.944;41
+#AR;Entre Rios
+San José de Feliciano;-30.385;-58.750;111
+#AR;Mendoza
+Jocolí;-32.584;-68.666;16
+#AR;Misiones
+San José;-27.769;-55.780;65
+#AR;San Juan
+San José de Jáchal;-30.242;-68.747;138
+#AR;Santa Fe
+San José del Rincón;-31.604;-60.568;140
+#AT;Burgenland
+Jois;47.962;16.796;17
+Jormannsdorf;47.347;16.222;7
+#AT;Carinthia
+Sankt Johann;46.817;14.867;11
+#AT;Lower Austria
+Sankt Johann in Engstetten;48.074;14.617;6
+#AT;Salzburg
+Sankt Johann im Pongau;47.350;13.200;49
+#AT;Styria
+Sankt Johann in der Haide;47.281;16.026;10
+Sankt Josef (Weststeiermark);46.909;15.336;7
+Sankt Johann im Saggautal;46.701;15.399;4
+Sankt Johann bei Herberstein;47.200;15.800;3
+Johnsbach;47.533;14.583;1
+Sankt Johann am Tauern;47.350;14.467;0
+#AT;Tyrol
+Sankt Johann in Tirol;47.523;12.423;99
+Jochberg;47.379;12.418;15
+#AT;Upper Austria
+Sankt Johann am Wimberg;48.488;14.130;6
+#AT;Vienna
+Josefstadt;48.212;16.345;245
+#AU;New South Wales
+St Johns Park;-33.883;150.902;61
+Jordan Springs;-33.721;150.729;51
+#AU;Northern Territory
+Johnston;-12.488;131.012;20
+Mount Johns;-23.723;133.913;6
+#AU;Queensland
+Joyner;-27.276;152.945;28
+Jones Hill;-26.229;152.669;9
+#AU;South Australia
+Joslin;-34.900;138.627;11
+#AU;Victoria
+Jolimont;-37.817;144.985;15
+#AU;Western Australia
+Joondalup;-31.744;115.768;93
+Joondanna;-31.908;115.842;47
+Jolimont;-31.946;115.809;13
+#AX;Ålands landsbygd
+Jomala;60.149;19.951;37
+#BE;Flanders
+Sint-Joris-Winge;50.904;4.875;29
+Sint-Joris;50.871;5.272;24
+Sint-Joris-Weert;50.802;4.653;19
+Sint-Joris;51.127;3.365;19
+#BE;Wallonia
+Jodoigne;50.724;4.869;119
+Jodoigne-Souveraine;50.709;4.838;8
+Joncret;50.354;4.513;7
+Jollain-Merlin;50.539;3.404;6
+#BO;Santa Cruz Department
+Jorochito;-18.056;-63.428;40
+#BR;Acre
+Jordão;-9.434;-71.884;92
+Jordão;-9.192;-71.949;0
+#BR;Bahia
+São José do Jacuípe;-11.504;-40.022;102
+São José da Vitória;-15.081;-39.338;53
+São José do Jacuípe;-11.423;-39.885;0
+#BR;Ceará
+São João do Jaguaribe;-5.271;-38.274;59
+#BR;Espírito Santo
+João Neiva;-19.758;-40.386;141
+São José do Calçado;-21.025;-41.654;109
+#BR;Goiás
+São João d'Aliança;-14.706;-47.525;141
+Joviânia;-17.806;-49.613;72
+São João da Paraúna;-16.815;-50.410;18
+#BR;Maranhão
+Joselândia;-4.988;-44.695;149
+São João do Carú;-3.554;-46.256;123
+São João do Paraíso;-6.461;-47.057;99
+São José dos Basílios;-5.051;-44.584;70
+#BR;Mato Grosso
+São José do Rio Claro;-13.447;-56.721;147
+Novo São Joaquim;-14.906;-53.018;72
+São José do Xingu;-10.804;-52.744;62
+São José do Povo;-16.465;-54.255;28
+#BR;Mato Grosso do Sul
+Antônio João;-22.191;-55.947;93
+#BR;Minas Gerais
+Joaíma;-16.654;-41.031;139
+São João do Manhuaçu;-20.394;-42.151;112
+Jordânia;-15.900;-40.178;103
+São José da Barra;-20.718;-46.311;78
+São João Batista do Glória;-20.641;-46.506;77
+São João do Oriente;-19.339;-42.158;71
+São José do Jacuri;-18.275;-42.670;62
+São José do Goiabal;-19.929;-42.705;54
+São João do Manteninha;-18.721;-41.160;53
+Dom Joaquim;-18.967;-43.256;49
+São João da Lagoa;-16.853;-44.352;48
+São José da Varginha;-19.710;-44.557;45
+Joanésia;-19.172;-42.679;43
+José Raydan;-18.219;-42.499;43
+São José do Alegre;-22.329;-45.526;41
+São João do Pacuí;-16.542;-44.516;40
+José Gonçalves de Minas;-16.907;-42.604;40
+Joaquim Felício;-17.758;-44.172;39
+São José da Safira;-18.324;-42.143;38
+Josenópolis;-16.547;-42.515;36
+São José do Divino;-18.479;-41.389;35
+São João da Mata;-21.930;-45.929;29
+São José do Mantimento;-20.005;-41.745;28
+Senador José Bento;-22.164;-46.179;21
+São João das Missões;-14.883;-44.083;0
+#BR;Paraná
+São João do Triunfo;-25.683;-50.297;150
+Joaquim Távora;-23.499;-49.926;120
+São João do Ivaí;-23.994;-51.819;107
+São João;-25.828;-52.725;102
+São Jorge d'Oeste;-25.706;-52.918;94
+São Jorge do Patrocínio;-23.762;-53.879;65
+São José da Boa Vista;-23.916;-49.652;60
+São João do Caiuá;-22.852;-52.337;56
+São Jorge do Ivaí;-23.433;-52.293;52
+Foz do Jordão;-25.737;-52.118;49
+São José das Palmeiras;-24.837;-54.064;40
+#BR;Paraíba
+São José da Lagoa Tapada;-6.941;-38.162;71
+São José dos Ramos;-7.249;-35.379;59
+São José de Caiana;-7.249;-38.301;50
+São João do Tigre;-8.079;-36.848;43
+São João do Cariri;-7.391;-36.533;42
+São José do Sabugi;-6.776;-36.799;41
+São José de Espinharas;-6.847;-37.326;41
+Poço de José de Moura;-6.575;-38.512;40
+São José de Princesa;-7.742;-38.099;34
+São José dos Cordeiros;-7.391;-36.808;34
+São José do Bonfim;-7.162;-37.309;32
+São José do Brejo do Cruz;-6.213;-37.352;17
+#BR;Pará
+São João do Araguaia;-5.358;-48.791;141
+Senador José Porfírio;-2.591;-51.954;115
+São João da Ponta;-0.850;-47.920;44
+#BR;Pernambuco
+Joaquim Nabuco;-8.624;-35.533;134
+#BR;Piauí
+Joaquim Pires;-3.508;-42.198;139
+São João do Arraial;-3.815;-42.452;82
+São José do Piauí;-6.872;-41.475;66
+São João da Serra;-5.514;-41.899;61
+São João da Fronteira;-3.956;-41.258;55
+Joca Marques;-3.498;-42.433;54
+São João da Varjota;-6.915;-41.864;44
+Coronel José Dias;-8.826;-42.479;42
+São José do Peixe;-7.494;-42.564;33
+João Costa;-8.490;-42.417;30
+São José do Divino;-3.810;-41.833;0
+São João da Canabrava;-6.817;-41.346;0
+#BR;Rio Grande do Norte
+São José do Campestre;-6.316;-35.714;111
+São João do Sabugi;-6.718;-37.201;60
+José da Penha;-6.317;-38.281;58
+São José do Seridó;-6.449;-36.878;46
+Coronel João Pessoa;-6.260;-38.444;42
+João Dias;-6.274;-37.796;21
+#BR;Rio Grande do Sul
+Jóia;-28.647;-54.122;72
+São José do Ouro;-27.769;-51.594;68
+São João da Urtiga;-27.820;-51.828;45
+São José do Hortêncio;-29.531;-51.248;44
+São José dos Ausentes;-28.748;-50.064;42
+São Jorge;-28.501;-51.704;29
+São João do Polêsine;-29.614;-53.446;26
+São José do Inhacorá;-27.725;-54.129;24
+São José do Sul;-29.539;-51.485;24
+São José das Missões;-27.777;-53.117;24
+São José do Herval;-29.044;-52.295;19
+#BR;Rio de Janeiro
+São José de Ubá;-21.358;-41.943;73
+#BR;Rondônia
+Governador Jorge Teixeira;-10.525;-62.644;80
+Governador Jorge Teixeira;-10.613;-62.735;0
+#BR;Roraima
+São João da Baliza;0.950;-59.912;89
+#BR;Santa Catarina
+São José do Cedro;-26.455;-53.494;142
+São José do Cerrito;-27.663;-50.580;87
+São João do Sul;-29.223;-49.810;87
+São João do Oeste;-27.099;-53.592;63
+José Boiteux;-26.958;-49.628;60
+São João do Itaperiú;-26.618;-48.768;45
+#BR;Sergipe
+Cedro de São João;-10.252;-36.884;54
+#BR;São Paulo
+Jose Bonifacio;-23.567;-46.433;1282
+Joanópolis;-22.930;-46.276;128
+São José da Bela Vista;-20.593;-47.640;76
+João Ramalho;-22.250;-50.768;44
+São José do Barreiro;-22.645;-44.578;39
+São João das Duas Pontes;-20.389;-50.378;26
+Joaquim Egídio;-22.888;-46.943;23
+São João do Pau d'Alho;-21.268;-51.666;22
+São João de Iracema;-20.513;-50.352;18
+#BT;Samdrup Jongkhar
+Samdrup Jongkhar;26.801;91.505;93
+#BZ;Cayo District
+San Jose Soccoths;17.085;-89.130;24
+#BZ;Corozal District
+San Joaquin;18.353;-88.442;15
+#BZ;Orange Walk District
+San Jose;18.196;-88.571;35
+San Jose Palmar;18.062;-88.564;21
+#BZ;Toledo District
+San Jose;16.267;-89.094;9
+#CA;Manitoba
+Sir John Franklin;49.870;-97.200;26
+St-Pierre-Jolys;49.440;-96.985;13
+#CA;New Brunswick
+Saint John East;45.288;-66.041;146
+Uptown Saint John;45.273;-66.059;82
+Bois-Joli;47.991;-66.512;39
+#CA;Newfoundland and Labrador
+Central St. John's;47.573;-52.719;218
+Downtown St. John's;47.561;-52.711;94
+Joe Batt's Arm-Barr'd Islands-Shoal Bay;49.717;-54.181;8
+#CA;Nova Scotia
+River John;45.750;-63.049;24
+#CA;Ontario
+Blake-Jones;43.675;-79.340;77
+#CA;Quebec
+Jonquière;48.416;-71.249;548
+Mont-Joli;48.584;-68.192;66
+Saint-Joseph-du-Lac;45.533;-73.999;62
+Saint-Joseph-de-Beauce;46.300;-70.867;50
+St-Jean-Port-Joli;47.214;-70.270;33
+Saint-Joseph;45.958;-73.220;26
+Vallée-Jonction;46.374;-70.919;19
+Saint-Joseph-de-Sorel;46.033;-73.116;16
+Tring-Jonction;46.273;-70.995;15
+Saint-Joachim;47.056;-70.856;14
+Saint-Joseph-de-Coleraine;45.967;-71.366;13
+Saint-Janvier-de-Joly;46.484;-71.666;11
+Saint-Joseph-de-Lepage;48.573;-68.166;6
+#CH;Aargau
+Jonen;47.297;8.393;17
+#CH;Saint Gallen
+Jonschwil;47.424;9.087;32
+#CH;Vaud
+Jongny;46.479;6.841;14
+Corcelles-le-Jorat;46.606;6.743;0
+#CI;Bas-Sassandra District
+Johin;5.805;-6.784;113
+#CL;Los Ríos Region
+San José de la Mariquina;-39.536;-72.966;100
+#CL;Santiago Metropolitan
+San José de Maipo;-33.639;-70.353;57
+#CN;Tibet
+Jomda;31.496;98.212;0
+#CO;Antioquia
+San José de la Montaña;6.850;-75.683;28
+#CO;Boyacá
+San José de Pare;6.017;-73.547;9
+#CO;Caldas Department
+San José;5.081;-75.792;17
+#CO;Caquetá
+San José del Fragua;1.332;-75.974;0
+#CO;Chocó
+San José del Palmar;4.896;-76.234;24
+#CO;Córdoba
+San José de Uré;7.786;-75.534;0
+#CO;Nariño
+San José;1.697;-78.245;18
+San José;1.474;-77.081;0
+#CO;Santander Department
+Valle de San José;6.447;-73.144;25
+San José de Miranda;6.659;-72.733;11
+San Joaquín;6.430;-72.868;8
+Jordán;6.733;-73.096;1
+#CR;Heredia Province
+San Josecito;10.013;-84.108;122
+#CV;Sal
+São João;16.760;-22.948;7
+#CV;Santa Catarina
+João Dias;15.151;-23.668;6
+#CV;São Filipe
+São Jorge;15.013;-24.429;6
+#CV;São Lourenço dos Órgãos
+João Teves;15.067;-23.589;6
+#CV;São Vicente
+Cruz João Évora;16.890;-24.980;20
+#CZ;Liberec Region
+Josefův Důl;50.782;15.231;10
+#CZ;Prague
+Josefov;50.090;14.417;10
+#DE;Baden-Wurttemberg
+Jöhlingen;49.032;8.573;53
+Sankt Johann;48.454;9.344;52
+#DE;Bavaria
+Johannesberg;50.032;9.143;39
+Johanniskirchen;48.533;12.950;25
+#DE;Brandenburg
+Joachimsthal;52.979;13.745;35
+#DE;Hesse
+Jossa;50.239;9.594;6
+#DE;Lower Saxony
+Jork;53.532;9.681;120
+#DE;Mecklenburg-Vorpommern
+Jördenstorf;53.878;12.616;12
+#DE;Rheinland-Pfalz
+Jockgrim;49.093;8.275;70
+Sankt Johann;50.350;7.200;9
+Sankt Johann;49.867;8.014;8
+#DE;Saxony
+Johanngeorgenstadt;50.433;12.711;56
+Jöhstadt;50.512;13.095;24
+Kurort Jonsdorf;50.858;14.709;19
+#DE;Schleswig-Holstein
+Jörl;54.600;9.300;9
+Joldelund;54.650;9.133;7
+#DE;State of Berlin
+Johannisthal;52.447;13.507;200
+#DE;Thuringia
+Johannesvorstadt;50.992;11.035;75
+Jonaswalde;50.833;12.300;3
+#DM;Saint Joseph Parish
+Saint Joseph;15.406;-61.424;22
+#DO;Espaillat Province
+Joba Arriba;19.567;-70.267;15
+José Contreras;19.470;-70.453;7
+#DO;Santiago Province
+San José de Las Matas;19.339;-70.938;99
+#EC;Bolívar
+San José del Tambo;-1.956;-79.236;0
+#EC;Chimborazo Province
+San José de Chazo;-1.530;-78.553;0
+#EC;Cotopaxi
+Joséguango Bajo;-0.818;-78.595;0
+Antonio José de Holguín;-1.098;-78.604;0
+#EC;El Oro
+San José;-3.628;-79.655;0
+#EC;Imbabura
+San José de Quichinche;0.237;-78.289;0
+San José de Chaltura;0.354;-78.195;0
+#EC;Orellana Province
+La Joya de Los Sachas;-0.294;-76.856;0
+#EC;Santa Elena
+San José de Ancón;-1.760;-80.769;0
+#EE;Ida-Virumaa
+Jõhvi;59.359;27.421;101
+Narva-Jõesuu;59.459;28.041;27
+#EE;Jõgevamaa
+Jõgeva;58.747;26.394;64
+#ES;Andalusia
+Jódar;37.841;-3.353;122
+San José;36.760;-2.109;10
+San José del Valle;36.606;-5.799;0
+#ES;Aragon
+Jorcas;40.543;-0.753;0
+Josa;40.956;-0.767;0
+#ES;Balearic Islands
+Sant Joan de Labritja;39.079;1.514;48
+Colònia de Sant Jordi;39.318;2.992;29
+Sant Jordi;39.555;2.779;26
+Sant Josep de sa Talaia;38.922;1.294;23
+Sant Joan;39.596;3.039;0
+#ES;Castille and León
+Joarilla de las Matas;42.288;-5.179;4
+#ES;Castille-La Mancha
+Navas de Jorquera;39.283;-1.717;5
+Jorquera;39.167;-1.517;5
+#ES;Catalonia
+Sant Joan de Vilatorrada;41.745;1.805;108
+Sant Joan de les Abadesses;42.233;2.285;36
+Sant Joan les Fonts;42.212;2.513;26
+Sant Joan de Mediona;41.479;1.612;19
+Jorba;41.602;1.548;7
+Sant Joan de Mollet;42.050;2.950;0
+Sant Jordi Desvalls;42.067;2.950;0
+la Jonquera;42.417;2.874;0
+Horta de Sant Joan;40.950;0.317;0
+#ES;Murcia
+Barrio de San José Obrero;38.028;-1.049;2
+#ES;Valencia
+Sant Jordi;40.510;0.332;6
+#FI;Central Finland
+Joutsa;61.733;26.117;41
+#FI;Kanta-Häme
+Jokioinen;60.802;23.480;48
+#FI;North Savo
+Joroinen;62.178;27.832;45
+#FI;Pirkanmaa
+Jokipohja;61.479;23.808;22
+#FI;South Karelia
+Joutseno;61.118;28.508;106
+#FI;Uusimaa
+Jokela;60.554;24.963;65
+Jokiniemi;60.566;26.458;64
+Jollas;60.163;25.074;31
+Jokiniemi;60.298;25.057;14
+#FR;Auvergne-Rhône-Alpes
+Jonage;45.796;5.047;58
+Saint-Jorioz;45.831;6.158;56
+Saint-Joseph;45.558;4.621;18
+Joyeuse;44.480;4.238;16
+Jonzieux;45.314;4.362;13
+Jons;45.808;5.081;12
+Saint-Joseph-de-Rivière;45.376;5.696;11
+Saint-André-sur-Vieux-Jonc;46.159;5.148;11
+Job;45.616;3.745;11
+Joze;45.863;3.302;10
+Saint-Jodard;45.880;4.130;6
+Joux;45.887;4.372;6
+Jonzier;46.071;5.992;6
+Saint-Germain-de-Joux;46.179;5.738;5
+#FR;Bourgogne-Franche-Comté
+Joigny;47.983;3.401;115
+Joncherey;47.529;7.003;14
+Jougne;46.763;6.388;12
+Joux-la-Ville;47.622;3.862;11
+Saint-Bonnet-de-Joux;46.482;4.438;9
+#FR;Brittany
+Josselin;47.956;-2.548;28
+Saint-Jouan-des-Guérets;48.599;-1.974;27
+#FR;Centre-Val de Loire
+Saint-Lubin-des-Joncherets;48.767;1.217;45
+Jouy;48.510;1.545;19
+Jouet-sur-l'Aubois;47.046;2.987;15
+Jouy-le-Potier;47.746;1.811;14
+Josnes;47.794;1.526;10
+#FR;Grand Est
+Jœuf;49.233;6.017;71
+Joinville;48.444;5.141;44
+Jonchery-sur-Vesle;49.290;3.813;19
+Jouy-aux-Arches;49.061;6.079;16
+Joudreville;49.291;5.779;11
+Jolivet;48.606;6.504;9
+Thonnance-lès-Joinville;48.455;5.173;8
+Jonchery;48.137;5.086;8
+Joigny-sur-Meuse;49.837;4.761;6
+Humes-Jorquenay;47.900;5.283;6
+#FR;Hauts-de-France
+Saint-Josse;50.468;1.662;11
+Jolimetz;50.228;3.677;9
+Jouy-sous-Thelle;49.334;1.976;9
+Jonquières;49.389;2.732;6
+#FR;New Aquitaine
+Jonzac;45.446;-0.435;45
+Saint-Jouvent;45.957;1.205;14
+La Jonchère-Saint-Maurice;45.999;1.467;8
+Josse;43.642;-1.222;8
+Jourgnac;45.719;1.213;8
+Saint-Jory-de-Chalais;45.499;0.899;7
+Saint-Jouin-de-Marnes;46.881;-0.055;6
+Beyrie-sur-Joyeuse;43.317;-1.067;5
+#FR;Normandy
+Saint-Jouin-Bruneval;49.643;0.164;16
+Fontaine-sous-Jouy;49.067;1.292;8
+Saint-Joseph;49.534;-1.531;8
+Jouy-sur-Eure;49.052;1.302;6
+#FR;Occitanie
+L'Isle-Jourdain;43.612;1.087;87
+Saint-Jory;43.741;1.371;46
+Jonquières-Saint-Vincent;43.828;4.563;29
+Saint-Paul-Cap-de-Joux;43.647;1.975;10
+#FR;Pays de la Loire
+Saint-Joachim;47.382;-2.201;41
+Bourg de Joué-sur-Erdre;47.496;-1.420;18
+Joué-en-Charnie;48.018;-0.191;6
+#FR;Provence-Alpes-Côte d'Azur
+La Joliette;43.305;5.366;86
+Saint-Joseph;43.346;5.380;52
+Jonquières;44.116;4.900;42
+Jouques;43.637;5.637;35
+Jonquerettes;43.947;4.933;13
+La Bastide-des-Jourdans;43.785;5.634;11
+#FR;Île-de-France
+La Ferté-sous-Jouarre;48.951;3.127;94
+Jouy-en-Josas;48.759;2.170;84
+Jouars-Pontchartrain;48.789;1.899;50
+Jouarre;48.927;3.132;37
+Jouy-sur-Morin;48.795;3.272;21
+Les Loges-en-Josas;48.764;2.140;15
+Jouy-le-Châtel;48.667;3.130;15
+Jossigny;48.838;2.754;6
+Jouy-Mauvoisin;48.976;1.648;5
+#GB;England
+Peasedown Saint John;51.317;-2.424;63
+Burton Joyce;52.988;-1.034;38
+Terrington Saint John;52.705;0.274;17
+Sherborne St John;51.297;-1.114;12
+Jordans;51.615;-0.592;7
+#GB;Northern Ireland
+Jordanstown;54.683;-5.900;55
+#GB;Scotland
+Johnshaven;56.794;-2.336;7
+#GB;Wales
+Johnston;51.756;-4.997;19
+#GT;Chimaltenango
+San José Poaquil;14.818;-90.912;60
+#GT;Chiquimula
+Jocotán;14.821;-89.390;84
+San José La Arada;14.723;-89.586;24
+#GT;Guatemala
+San José del Golfo;14.764;-90.372;49
+#GT;Jutiapa
+San José Acatempa;14.265;-90.127;64
+#GT;Petén
+San José;16.983;-89.900;12
+#GT;Quiché
+Joyabaj;14.993;-90.802;132
+San Bartolomé Jocotenango;15.192;-91.078;16
+San Pédro Jocopilas;15.095;-91.151;10
+#GT;San Marcos
+San José Ojetenán;15.217;-91.967;13
+San José Ojetenam;15.234;-91.973;0
+#GT;Sololá
+San José Chacayá;14.771;-91.216;8
+#GT;Suchitepeque
+San José El Ídolo;14.450;-91.422;24
+#GT;Zacapa
+San Jorge;14.926;-89.589;0
+#HN;Choluteca Department
+San José de Las Conchas;13.325;-87.396;11
+#HN;Comayagua Department
+San José de Comayagua;14.733;-88.033;79
+San José del Potrero;14.840;-87.284;11
+San José de Pane;14.483;-87.833;10
+#HN;Copán Department
+San José;14.902;-88.721;18
+San Joaquín;15.061;-88.912;11
+#HN;Cortés Department
+San José del Boquerón;15.519;-87.898;14
+#HN;La Paz Department
+San José;14.248;-87.960;15
+#HN;Olancho Department
+San José de Río Tinto;14.933;-85.700;11
+#HN;Santa Bárbara Department
+San José de Tarros;15.300;-88.700;16
+Joconal;15.355;-88.633;12
+San José de Oriente;15.033;-88.117;9
+#HN;Yoro Department
+Jocón;15.283;-86.967;97
+San José;15.317;-87.167;19
+#HR;County of Osijek-Baranja
+Josipovac;45.583;18.581;36
+Josipovac Punitovački;45.424;18.418;7
+#HR;Karlovac
+Josipdol;45.194;15.289;10
+#HU;Budapest
+Józsefváros;47.489;19.073;770
+József Attila-lakótelep;47.464;19.117;121
+#HU;Nógrád
+Jobbágyi;47.832;19.678;18
+#ID;Central Java
+Jomblang;-7.018;111.440;0
+Jontro;-6.692;111.071;0
+Jolotundo;-6.704;111.447;0
+Johogunung;-6.718;111.502;0
+Joho;-6.866;111.586;0
+#ID;East Java
+Jojogan;-6.971;111.788;0
+Jombang;-8.233;113.303;0
+Jombok;-6.882;111.646;0
+Krajan Joho;-8.157;111.526;0
+Jombang;-8.257;113.342;0
+#ID;South Kalimantan
+Jorong;-3.986;114.952;0
+#ID;West Java
+Jongorsari;-7.101;108.280;0
+#ID;West Nusa Tenggara
+Jorong Lauk;-8.567;116.575;0
+Jorowaru Daya;-8.787;116.481;0
+Jorok Dalam;-8.411;117.135;0
+#IE;Leinster
+Jobstown;53.279;-6.408;108
+Johnstown;53.238;-6.622;10
+Johnstown Bridge;53.404;-6.859;6
+#IE;Ulster
+St Johnston;54.936;-7.461;5
+#IN;Assam
+Jonai Bazar;27.829;95.219;45
+Jogīghopa;26.226;90.572;24
+#IN;Chhattisgarh
+Job;21.003;80.527;11
+#IN;Delhi
+Jona Pur;28.466;77.154;106
+#IN;Goa
+São José de Areal;15.255;74.015;102
+#IN;Himachal Pradesh
+Jogindarnagar;31.987;76.789;53
+#IN;Madhya Pradesh
+Jobat;22.416;74.568;120
+#IN;Odisha
+Joshipur;21.963;86.075;51
+Jorada;20.917;85.123;44
+Joka;22.084;86.472;15
+Joka;22.246;86.518;9
+#IN;Punjab
+Jodhan;30.796;75.756;38
+#IN;Rajasthan
+Jobner;26.973;75.388;114
+#IN;Sikkim
+Jorethang;27.107;88.323;90
+#IN;Uttarakhand
+Joshīmath;30.555;79.564;139
+#IN;West Bengal
+Joka;22.453;88.302;93
+Joka;22.487;87.969;41
+Jonka;22.690;87.988;25
+#IR;Bushehr
+Samal-e Jonūbī;29.101;51.227;12
+Chāh Talkh-e Jonūbī;28.837;51.048;6
+#IR;Fars
+Jowkān;29.039;52.571;4
+#IR;Gilan Province
+Bāzār Jom‘eh-ye Shānderman;37.405;49.119;57
+#IR;Hamadan Province
+Jowkār;34.433;48.685;23
+#IR;Isfahan
+Jowzdān;32.556;51.373;70
+Jowlarestān;32.576;51.550;25
+Jowharestān;32.400;51.618;9
+#IR;Khuzestan
+Jongīyeh;31.256;48.617;42
+#IR;Razavi Khorasan
+Joghtāy;36.636;57.073;93
+#IR;West Azerbaijan
+Mollā Jonūd;38.391;44.922;7
+#IT;Aosta Valley
+Jovencan;45.715;7.273;6
+#IT;Basilicate
+Montalbano Jonico;40.286;16.570;74
+Scanzano Jonico;40.251;16.698;42
+#IT;Calabria
+Jonadi;38.630;16.061;18
+Joppolo;38.583;15.897;8
+Montebello Jonico;37.983;15.758;3
+#IT;Emilia-Romagna
+Jolanda di Savoia;44.883;11.979;16
+#IT;Sicily
+Joppolo Giancaxio;37.387;13.556;10
+#JE;St John
+Saint John;49.246;-2.139;31
+#JP;Tokushima
+Kamojimachō-jōgejima;34.068;134.350;244
+#KE;Nyandarua County
+Ol Joro Orok;-0.075;36.363;21
+#KR;Jeollanam-do
+Joseong;34.809;127.248;0
+#KZ;Almaty Region
+Jıbek joly;43.375;76.624;136
+#LB;Bekaa
+Joubb Jannîne;33.627;35.784;0
+#LT;Siauliai
+Joniškis;56.239;23.615;111
+#MA;Drâa-Tafilalet
+Jorf;31.494;-4.406;134
+#MD;Dubăsari District
+Jora de Jos;47.466;29.107;10
+#MD;Gagauzia
+Joltai;46.179;28.873;11
+#MD;Orhei
+Jora de Mijloc;47.476;29.094;5
+#MP;Tinian
+San Jose Village;14.968;145.620;150
+#MX;Aguascalientes
+San José de Gracia;22.147;-102.415;49
+San José del Río;22.124;-102.061;10
+#MX;Campeche
+La Joya;19.480;-90.673;10
+José María Morelos y Pavón;19.093;-90.722;7
+José de la Cruz Blanco;18.622;-90.785;6
+#MX;Chiapas
+El Jobo;16.704;-93.106;46
+Joshil;17.247;-92.363;31
+José María Morelos;16.042;-91.832;26
+Hidalgo Joshil;17.227;-92.347;25
+José María Pino Suárez;16.506;-93.739;21
+San José Chapayal;17.301;-92.890;21
+San José Yocnajab;16.254;-92.087;18
+Joaquín Miguel Gutiérrez;15.814;-91.949;17
+Joaquín Miguel Gutiérrez;16.370;-93.366;17
+Joaquín Miguel Gutiérrez (Margaritas);15.550;-93.093;16
+Joljá;17.205;-92.499;13
+Patria Nueva (San José el Contento);16.928;-92.114;13
+Río Jordán;17.246;-91.933;12
+José María Morelos y Pavón;17.241;-92.702;11
+Jomanichim;16.901;-92.472;11
+San José Yashitinín;16.655;-92.445;11
+Jolsibaquil;17.260;-92.482;11
+San José las Chicharras;15.643;-92.207;11
+Joltealal;17.077;-92.622;10
+Tzobojitle Jotoaquil;17.008;-92.064;10
+Jol Sacún;17.114;-91.859;10
+San José el Amate;14.995;-92.437;9
+Joltzemén;16.807;-92.621;9
+Jomalho;16.839;-92.717;9
+José María Morelos y Pavón;17.074;-93.132;9
+Jolitontic;17.048;-92.639;9
+Jobchenón (La Granadilla);16.707;-92.837;8
+Jol Hic'Batil;17.135;-92.011;8
+José Castillo Tielemans;17.145;-92.529;8
+Libertad Jolnishtie 2da. Sección;17.429;-92.510;8
+San José de los Llanos;14.886;-92.454;8
+José María Morelos y Pavón Centro;17.681;-91.812;8
+San José las Palmas;16.334;-92.014;8
+San José Maspac;17.296;-93.311;8
+San José el Hueyate (Barra de San José);14.919;-92.623;8
+Jolpokitioc;17.273;-92.450;8
+Jocosic;16.764;-92.457;7
+Joybé;17.019;-92.154;7
+La Joya;14.864;-92.256;7
+Josefa Ortiz de Domínguez (La Esmeralda);15.994;-93.723;7
+San José Buenavista;16.622;-92.731;6
+San José Ixtepec;15.352;-92.377;6
+Joaquín Miguel Gutiérrez (El Manzano);14.762;-92.301;6
+José María Morelos y Pavón;17.274;-92.214;6
+Jolnachoj;16.915;-92.777;6
+San José;16.711;-91.397;6
+Joloniel;17.359;-92.318;6
+San José Pathuitz;17.188;-91.662;6
+Yalentay (San Joaquín);16.736;-92.756;6
+San Rafael Jocom;16.297;-92.127;6
+Joaquín Miguel Gutiérrez;16.818;-92.034;6
+Joljamil;17.262;-92.322;5
+Nuevo San Joaquín;17.278;-91.758;5
+Jol Tulijá;17.172;-91.710;5
+Jochinteol;17.506;-92.398;5
+#MX;Chihuahua
+José Mariano Jiménez;27.131;-104.924;343
+José Esteban Coronado;26.737;-105.158;11
+San José Babícora;29.251;-107.748;7
+Colonia San José;28.385;-105.441;5
+#MX;Coahuila
+San José de Aura;27.588;-101.373;12
+San José de la Niña;25.873;-103.218;8
+#MX;Durango
+José María Pino Suárez;23.877;-104.491;20
+San José de Viñedo;25.649;-103.401;20
+La Joya;23.837;-103.999;18
+José Guadalupe Aguilera (Santa Lucía);24.454;-104.709;17
+José Guadalupe Rodríguez;24.319;-104.080;14
+José María Morelos;25.013;-105.209;13
+San José de Zaragoza;25.227;-103.468;13
+José Refugio Salcido;23.964;-104.518;13
+San José de Gracia;24.475;-104.741;13
+San Jose de Reyes;24.440;-103.130;9
+San José de Avino;24.524;-104.297;8
+José Isabel Robles;24.642;-103.293;7
+Estación Coyotes (José María Morelos);23.864;-105.315;7
+San José de Bellavista;25.869;-103.714;6
+José María Pino Suárez (Providencia);24.389;-104.071;6
+José María Patoni;24.878;-104.447;5
+Juan José Rojas;25.512;-103.650;5
+#MX;Guanajuato
+San José Temascatío;20.692;-101.260;58
+San José Agua Azul;20.486;-100.656;51
+San José de Llanos;20.855;-101.310;37
+Jocoqui;20.582;-100.699;31
+Rizos de la Joya (Rizos del Saucillo);21.149;-101.762;27
+San José de Guanajuato;20.556;-100.893;25
+San José de Mendoza;20.689;-101.214;24
+San José del Cerrito de Camargo;20.419;-101.042;20
+Estación Joaquín;20.561;-101.520;20
+San José de Cervera;20.968;-101.302;16
+Ejido la Joya;21.143;-101.739;16
+San José del Potrero;21.128;-101.598;16
+San José de Ayala;20.387;-101.442;14
+San José Viborillas;20.568;-100.634;13
+San José el Nuevo;20.444;-100.772;12
+San Ignacio de San José Parangueo;20.414;-101.298;12
+San José de la Montaña;20.600;-101.073;12
+La Estancia de San José del Carmen;20.296;-100.861;12
+La Joya de Calvillo;20.748;-101.608;12
+El Salvador (Ranchito San José del Carmen);20.288;-100.877;12
+San José de Bernalejo (El Guayabo);20.640;-101.401;12
+San José de Durán (Los Troncoso);21.063;-101.674;12
+San José de Rancho Nuevo (Los Arrieros);21.596;-101.004;12
+San José del Torreón;21.474;-101.471;11
+San José del Rodeo;20.921;-101.216;11
+Molino de San José;21.571;-101.264;11
+San José de las Pilas;20.652;-101.045;10
+San José de Gracia;20.898;-101.447;10
+San José de Jorge López;20.670;-101.399;9
+San José de Allende;20.857;-101.034;9
+San José de la Presa;20.611;-100.752;9
+San José de Manantiales;20.597;-100.912;9
+San José del Carmen;20.274;-100.893;9
+San José Cuaracurio;20.101;-101.159;9
+San José de González;20.504;-101.521;9
+Joroches (Joroches Nuevo);20.330;-101.509;8
+San José de la Palma;21.094;-100.948;7
+Mogotes de San José Parangueo;20.415;-101.301;7
+San José de Tránsito;20.931;-101.332;7
+San José de Araceo;20.378;-101.165;7
+San José de Ojo Zarco;20.324;-101.023;7
+San José de Otates;20.783;-101.800;7
+San José de los Barcos;21.309;-101.249;6
+Jofre;20.473;-100.841;6
+Real de la Joya;21.152;-101.759;6
+San José de la Calera;20.976;-101.764;6
+Lomas de San José;20.954;-100.769;6
+Noria de Septién (San José de San Juan);21.062;-101.642;5
+#MX;Guerrero
+San José Ixtapa (Barrio Viejo);17.702;-101.619;87
+San José Poliutla;18.273;-100.391;31
+San José la Hacienda;16.979;-99.067;17
+Jolotichán;16.752;-98.731;16
+San José Buenavista;17.673;-98.526;10
+Jocotitlán;18.692;-99.753;9
+San José Vista Hermosa;16.992;-98.681;9
+Joluta;17.983;-101.925;8
+Jocutla;17.343;-99.138;8
+San José de las Flores;16.914;-98.046;8
+San Juan (Las Joyas);17.821;-99.067;8
+Joya Real;17.083;-98.387;7
+San José el Potrero;18.646;-99.472;7
+Santa Catarina (Santa Catarina las Joyas);17.750;-99.091;7
+San José Buenavista;16.852;-98.496;6
+Rincón del Gallo (San José Guadalupe);18.274;-100.508;6
+San José;17.276;-99.114;6
+San Martín Jolalpan;17.722;-98.668;5
+#MX;Hidalgo
+San José Atlán;20.339;-99.671;36
+El Pedregal de San José;20.066;-98.410;28
+José María Morelos (San José);19.683;-98.576;13
+San Joaquín;20.506;-99.775;12
+Jonacapa;20.437;-99.533;12
+San José;21.069;-98.594;11
+José María Pino Suárez;20.247;-99.421;11
+San José Ocotillos;20.208;-98.614;10
+San José Boxay;20.262;-99.101;10
+Colonia San José;20.337;-98.230;8
+San José Piedra Gorda;19.804;-99.361;8
+San José Jiquilpan;19.627;-98.387;8
+San José Acoculco;19.969;-99.301;7
+La Joya;20.042;-98.378;7
+San José Palma Gorda;20.022;-98.751;6
+#MX;Jalisco
+San José del Quince;20.542;-103.284;177
+San José el Verde;20.555;-103.278;76
+San José de Gracia;20.675;-102.570;52
+Bajío de San José;21.675;-102.116;42
+José María Morelos;19.678;-105.185;30
+José María Pino Suárez (Nuevo Nahuapa);19.949;-105.328;26
+San José Casas Caídas;20.421;-102.441;21
+San José de los Reynoso;21.073;-102.285;12
+San José de las Flores;20.648;-102.967;12
+San José del Caliche (El Caliche);21.125;-101.930;11
+San José de la Paz;20.550;-102.059;11
+Joconoxtle (La Tuna);20.452;-102.676;11
+San Joaquín Zorrillos;20.621;-103.017;10
+San José de Gracia;20.097;-103.440;10
+La Joya;20.847;-103.979;10
+San José de los Pozos;20.350;-103.570;8
+San José del Carmen;19.464;-103.765;8
+San José del Valle;20.469;-102.592;7
+San Joaquín;20.483;-102.500;6
+San José del Rincón;19.766;-103.858;5
+José de Jesús Aguirre;21.522;-102.471;5
+#MX;Michoacán
+San José de Gracia;19.990;-103.021;95
+San José Huipana;20.279;-101.469;34
+José María Morelos (La Yegüería);19.864;-100.879;18
+San José Cuaro;19.988;-101.252;15
+San José de Magallanes;19.688;-100.502;9
+San José del Reparo;20.208;-101.520;9
+José María Morelos;19.790;-100.368;8
+San José Soto;19.782;-100.335;8
+Las Joyas (El Poblado);19.206;-101.432;8
+San José del Maluco;20.146;-101.686;8
+San José de Rábago;20.163;-101.895;8
+San José Corrales;19.724;-100.257;7
+San José de las Torres;19.657;-101.119;7
+San José de Gracia (San José Ocumicho);19.822;-102.227;7
+Tafolla (José María Tafolla);20.250;-101.552;7
+Joya de los Molinos;19.491;-101.602;7
+San José de los Laureles;19.337;-101.461;6
+San José de Chuén;19.275;-101.760;6
+San José Coapa;19.558;-101.386;6
+Colonia José Vasconcelos;19.761;-101.109;6
+Rancho Nuevo (Joyas del Pedregal);19.969;-102.354;6
+José María Morelos;19.580;-100.677;5
+San José Grande;19.223;-101.561;5
+San José de la Trinidad;19.773;-101.158;5
+La Joya de Manzanillo (Segunda Manzana);19.442;-100.302;5
+Cofradía de San José;19.585;-100.454;5
+#MX;Morelos
+La Joya;18.891;-99.125;137
+La Joya;18.667;-99.467;132
+Unidad Habitacional José María Morelos y Pavón;18.820;-99.262;106
+Jonacatepec de Leandro Valle;18.681;-98.804;81
+San José Vista Hermosa;18.655;-99.266;44
+Unidad Habitacional José María Morelos y Pavón;18.620;-99.219;37
+Colonia Josefa Ortiz de Domínguez;18.906;-99.150;7
+Los Ranchos de San José;19.043;-99.665;6
+Colonia la Joya;19.228;-99.658;6
+#MX;México
+Temascalcingo de José María Velasco;19.916;-100.004;127
+Jorge Jiménez Cantú;19.310;-98.847;95
+San José las Palmas;19.368;-98.934;82
+Ciudad de Jocotitlán;19.711;-99.786;76
+San Joaquín Coapango;19.541;-98.830;68
+Concepción Jolalpan;19.585;-98.846;58
+San José el Vidrio;19.653;-99.384;52
+San José el Cuartel;18.960;-99.577;49
+Joquicingo de León Guzmán;19.049;-99.531;40
+La Joya;19.276;-99.759;38
+Barrio San Joaquín el Junco;19.564;-99.773;30
+San José Tejamanil;19.431;-99.359;26
+Loma de San José;19.642;-99.328;25
+Jorobas;19.824;-99.248;24
+San José Tenería (Tenería);18.950;-99.543;24
+San José Buenavista el Grande;19.411;-99.580;23
+Emiliano Zapata (San José Bata);19.911;-99.007;22
+Gunyo Poniente (San José Gunyo);20.111;-99.839;21
+San José;19.008;-99.663;20
+San José Comalco;19.469;-99.626;20
+San José del Puente;19.721;-99.197;18
+San José Toxi;19.868;-99.934;17
+San José del Rincón Centro;19.661;-100.152;16
+San José del Tunal;19.791;-99.840;16
+San Joaquín del Monte;19.417;-99.904;15
+San José Tlacotitlán;18.986;-98.806;15
+San José Pathé;19.435;-99.631;15
+San José las Lomas;19.479;-99.671;14
+La Joya;18.973;-99.653;14
+San José del Sitio;19.603;-99.669;14
+San José Villa de Allende;19.375;-100.149;14
+San José el Llanito;19.302;-99.479;13
+Barrio la Joya;19.420;-100.100;13
+San José Boqui;19.702;-99.729;12
+San José Solís;20.000;-100.054;12
+San José Chalmita;18.859;-99.548;12
+San José del Progreso;18.934;-99.791;10
+El Recodo de San José Axalco;19.203;-98.903;10
+San José Mezapa Sección I;19.163;-99.455;10
+San José Barbabosa;19.276;-99.720;10
+Huiloteapan (San José Huiloteapan);19.385;-99.347;9
+San José la Costa;19.432;-99.643;9
+Dolores la Joya (La Joya);19.814;-99.832;9
+La Jordana;19.796;-99.996;9
+Barrio San Joaquín Lamillas (San José Lamillas);19.560;-100.147;9
+San José la Epifania;19.717;-99.642;8
+San José del Arenal;18.866;-99.708;8
+San José Deguedó;20.075;-99.554;8
+San José de la Laguna;18.947;-100.171;8
+La Joya;19.393;-99.576;7
+Joya del Tejocote;19.641;-99.350;7
+San José del Río;19.631;-99.819;7
+San José los Barbechos (Los Barbechos);19.644;-99.420;7
+Agostadero (San José Agostadero);20.040;-100.002;6
+Barrio San José (Barrio Tecolote);19.024;-99.997;6
+Barrio de San Joaquín;19.673;-99.809;6
+San José Tizates;18.838;-99.811;6
+San José;19.659;-98.910;6
+Colonia San José;19.208;-98.899;6
+Estancia Vieja (San José la Estancia);19.012;-100.039;5
+#MX;Nayarit
+Jomulco;21.103;-104.425;39
+San José de Mojarras;21.425;-104.609;15
+San José de Gracia;22.481;-105.378;10
+#MX;Nuevo León
+San José de Raíces;24.570;-100.240;24
+#MX;Oaxaca
+San José del Progreso;16.096;-97.697;41
+San José Chiltepec;17.947;-96.169;35
+San José del Progreso;16.687;-96.685;28
+José María Morelos;16.202;-97.929;23
+San José Chacalapa;15.830;-96.464;20
+San José Río Manzo;17.670;-95.879;19
+San Jorge Nuchita;17.657;-98.103;19
+Santiago Jocotepec;16.128;-97.438;18
+San José la Garzona;16.680;-96.639;16
+San José Lachiguiri;16.378;-96.336;15
+Colonia Jordán;16.389;-95.202;12
+San José Piedras Negras;15.836;-96.591;11
+San José Tenango;18.151;-96.717;11
+San José de las Flores;17.350;-95.399;10
+San José de las Flores;16.402;-97.743;10
+San José Llano Cieneguilla;16.029;-96.908;10
+San José Estancia Grande;16.365;-98.251;10
+San José Ayuquila;17.942;-97.969;10
+San José Manialtepec;15.975;-97.244;9
+San José del Peñasco;16.320;-96.504;8
+San José Independencia;18.239;-96.646;8
+San Pedro Jocotipac;17.769;-97.079;8
+Joliette;18.414;-96.376;7
+San José Monteverde;17.494;-97.724;7
+San José Xochixtlán;17.203;-97.818;7
+San José del Chilar;17.711;-96.937;7
+San José Río Verde (La Boquilla);16.137;-97.753;7
+San Jorge el Zapote;17.913;-97.997;7
+Santiago Jocotepec;17.536;-95.944;6
+San José Atotonilco;16.106;-97.181;6
+La Josefina;17.657;-96.142;6
+San José Lagunas;18.114;-96.384;6
+San José;16.509;-97.458;6
+San José Yutatuyaa;16.449;-98.043;6
+San José del Pacífico;16.171;-96.502;6
+San José Guelatová de Díaz;16.789;-96.785;5
+#MX;Puebla
+Jolalpan;18.325;-98.845;70
+San José Chiapa;19.241;-97.766;48
+San José Acateno;20.131;-97.210;34
+Bellavista de Victoria (San José Bellavista);18.876;-97.544;25
+Tlacotepec de José Manzo;19.272;-98.485;24
+San José Carpinteros;18.995;-97.912;23
+San José Buenavista;18.660;-97.579;22
+San José Monte Chiquito;18.496;-97.438;21
+San José Tilapa;18.164;-97.101;21
+Zahuatlán de Morelos (San José);18.983;-97.868;20
+San José;19.803;-97.334;20
+Colonia Agrícola de Ocotepec (Colonia San José);18.930;-98.544;19
+Jopala;20.164;-97.693;18
+Cuautotolapan (San José);18.433;-97.121;17
+San Pedro la Joya;19.065;-97.838;17
+San Lorenzo Joya de Rodríguez;19.054;-97.853;16
+San José Ozumba;19.233;-97.728;15
+Teacalco de Dorantes (San José Teacalco);18.804;-98.507;15
+José María Morelos;19.141;-97.468;14
+San José de Gracia;18.643;-97.847;12
+San José Cuyachapa;18.855;-97.314;11
+San José Corral Blanco;19.909;-98.178;11
+San José Manzanitos;19.261;-97.215;11
+Jonotla;20.030;-97.575;11
+San José Buena Vista;18.405;-97.268;11
+San José Tlacuitlapan;18.708;-97.625;10
+San José el Rincón;18.886;-98.199;9
+Joloapan;20.239;-97.278;8
+San José Xacxamayo;18.862;-98.166;8
+San José Llano Grande;19.052;-97.354;8
+San José Texaluca;18.898;-98.132;8
+Jojupango (San Miguel Jojupango);20.096;-97.772;8
+San José;20.564;-97.701;8
+San José las Bocas;18.606;-98.416;7
+Mártir Cuauhtémoc (San José Cuauhtémoc);18.800;-98.461;7
+San José la Capilla;19.224;-97.379;6
+San José Acatla;19.191;-97.120;6
+José María Pino Suárez;18.862;-97.735;6
+San José Guerrero;18.994;-97.538;6
+San José la Libertad;19.485;-97.702;6
+San José Zetina;18.921;-98.274;6
+San José Buenavista;19.774;-97.565;5
+San José Barroso;19.189;-97.622;5
+Villa Hermosa (San José);19.259;-97.080;5
+#MX;Querétaro
+San José el Alto;20.653;-100.382;141
+San José de la Laja;20.618;-99.976;22
+San Joaquín;20.916;-99.565;20
+Jofrito;20.861;-100.419;17
+San José del Jagüey;20.737;-99.924;17
+San José Ithó;20.164;-100.127;16
+San José Buenavista;20.735;-100.410;16
+San José Tepuzas;20.354;-100.375;10
+Jofre;20.851;-100.420;8
+Los Quiotes (San José los Quiotes);20.752;-100.051;8
+Huertas la Joya [Fraccionamiento Campestre];20.623;-100.502;8
+#MX;Quintana Roo
+José María Morelos;19.749;-88.709;118
+Jose Narciso Rovirosa;18.106;-88.726;11
+Pedro Joaquín Coldwell;18.256;-88.661;8
+#MX;San Luis Potosí
+San José del Tapanco;21.771;-99.908;17
+Ejido San José Xilatzén;21.675;-98.927;13
+San José de Gómez;22.123;-100.709;10
+Jol Mom;21.542;-99.051;7
+San José Pequetzén;21.629;-98.959;7
+Noria San José;22.060;-100.870;7
+Rincón de San José;22.283;-101.163;6
+San José del Arbolito;22.679;-100.844;6
+Joya de Luna;22.435;-100.422;6
+#MX;Sinaloa
+Ejido Gregorio Vázquez Moreno (San Joachín);22.966;-106.136;9
+San José de la Brecha;25.340;-108.439;8
+San José de Conitaca (Nuevo Conitaca);24.121;-106.883;8
+San José del Llano;25.787;-107.338;7
+#MX;Sonora
+San José de Bácum;27.515;-110.144;43
+José María Morelos y Pavón;28.097;-110.690;21
+San José de Guaymas;27.987;-110.880;11
+San José Masiaca;26.746;-109.246;6
+Jopopaco;26.738;-109.273;6
+#MX;Tabasco
+Jonuta;18.090;-92.138;69
+Poblado C-11 José María Morelos y Pavón;18.174;-93.624;25
+Jolochero 2da. Sección;18.120;-92.798;13
+La Manga 2da. Sección (El Jobal);18.019;-92.869;13
+José Colomo;17.947;-92.467;10
+José María Pino Suárez;18.304;-92.218;10
+José María Morelos y Pavón (Las Delicias);17.637;-92.934;8
+San José;18.246;-92.308;8
+Jolochero;17.524;-91.077;7
+Sargento López 3ra. Sección (San Jorge);18.212;-93.259;7
+José María Morelos y Pavón;18.415;-92.849;6
+José María Morelos y Pavón;17.571;-93.523;6
+José María Pino Suárez 1ra. Sección;17.748;-93.651;6
+San José del Carmen;18.421;-92.789;5
+#MX;Tamaulipas
+José María Luis Mora;22.606;-98.042;7
+General Pedro José Méndez;23.322;-98.943;6
+San José del Llano;23.535;-99.935;6
+San José de las Flores;23.903;-99.117;5
+#MX;Tlaxcala
+San José Tetel;19.433;-98.159;59
+San José Xicohténcatl;19.354;-97.831;58
+San José Teacalco;19.336;-98.065;54
+San Jorge Tezoquipan;19.321;-98.313;44
+San José Aztatla;19.310;-98.127;26
+San José Atoyatenco;19.251;-98.355;17
+San José Villarreal;19.533;-97.897;14
+San José Cuamantzingo;19.516;-98.254;12
+José María Morelos;19.317;-97.978;12
+José María Morelos;19.466;-98.159;11
+San José Tepeyahualco;19.599;-98.269;11
+Colonia José López Portillo;19.429;-98.053;8
+José María Morelos y Pavón;19.493;-98.053;7
+San José Tepoxtla;19.382;-98.157;6
+Colonia José María Morelos;19.362;-97.699;6
+#MX;Veracruz
+Juan Marcos (San José Buenavista);19.729;-97.197;28
+Joachín;18.638;-96.235;26
+San José Tenejapa;19.016;-96.843;20
+El Jobo;20.015;-97.164;19
+San José de Tapia;18.847;-96.954;17
+San José Neria;18.993;-96.999;17
+San José Súchil;18.888;-97.237;17
+José F. Gutiérrez;18.023;-94.612;14
+San José de Abajo;18.776;-96.777;14
+La Joya;19.610;-97.026;14
+San José de Abajo [Unidad Habitacional];18.920;-96.964;12
+Nuevo San José Independencia;18.389;-96.061;12
+General Juan José Baz (San José del Corral);18.822;-96.818;11
+General Alatriste (San Joaquín);18.840;-96.794;11
+San José Independencia;18.756;-96.945;11
+José María Morelos;20.216;-97.545;9
+José María Morelos y Pavón;18.413;-95.224;9
+San José Loma Grande;18.995;-96.937;9
+Adolfo López Mateos (San José de Enmedio);18.812;-96.792;9
+José María Pino Suárez;20.739;-98.393;9
+Jonotal Azteca;20.672;-98.106;8
+San José del Carmen;17.869;-94.085;8
+San José Balsa Camarón;18.935;-96.705;8
+Las Josefinas;18.493;-96.693;7
+José María Morelos;20.322;-97.417;6
+El Jobo;19.132;-96.724;6
+José Guadalupe Rodríguez (Despoblado);19.422;-96.415;6
+San José Pastorías;19.564;-96.571;6
+El Jobo Aquiche;21.390;-98.301;6
+Jorge L. Tamayo (Poblado Dos);17.246;-94.651;6
+Joya Chica;20.711;-97.999;6
+San José Teacalco;19.112;-97.099;6
+Joya Chica;19.592;-97.021;5
+Mata de Jobo;19.230;-96.754;5
+Colonia San José;19.249;-96.864;5
+El Jobo;18.727;-96.777;5
+#MX;Yucatán
+San José Tzal;20.823;-89.661;35
+San José Oriente;20.861;-89.103;10
+San José Tipceh;20.462;-89.670;5
+#MX;Zacatecas
+San Jose de Lourdes;23.276;-103.010;53
+Estación San José;23.190;-102.785;35
+San José el Saladillo (El Saladillo);22.685;-102.038;27
+José María Morelos y Pavón;23.861;-103.140;17
+San José de Castellanos;22.110;-101.553;17
+San José de la Era;22.851;-102.422;13
+José María Morelos (Santa Mónica);23.606;-103.110;12
+Colonia José María Morelos;22.368;-101.794;12
+José María Morelos;23.323;-103.014;12
+General Juan José Ríos;24.326;-103.406;12
+San José de Félix;23.722;-103.746;10
+José María Morelos;23.395;-103.899;9
+San José del Carmen;22.766;-102.275;9
+José María Morelos;22.138;-101.526;8
+San José de Ranchos;23.476;-103.780;8
+José Santos Bañuelos;23.993;-103.459;8
+San José del Río;23.202;-103.271;7
+José Santos Bañuelos (Bañuelos Viejo);23.997;-103.484;7
+José María Morelos;23.772;-103.591;7
+San José del Alamito;23.141;-103.040;6
+San José (San José de los Meléndez);21.421;-103.125;6
+San José de Morteros;24.346;-102.946;6
+El Plateado de Joaquín Amaro;21.936;-103.092;5
+#NG;Oyo State
+Jobele;7.764;3.920;0
+#NI;Boaco Department
+San José de los Remates;12.598;-85.762;21
+#NI;Jinotega Department
+San José de Bocay;13.542;-85.539;24
+#NI;Madriz Department
+San José de Cusmapa;13.288;-86.655;14
+#NI;Rivas Department
+San Jorge;11.456;-85.803;72
+#NL;Friesland
+Joure;52.966;5.803;131
+#NL;Limburg
+Sint Joost;51.117;5.899;13
+#NL;North Holland
+Jordaan;52.374;4.881;195
+#NL;Zeeland
+Nieuw- en Sint Joosland;51.483;3.657;11
+#NO;Agder
+Jordtveit;58.272;8.507;7
+#NO;Rogaland
+Jørpeland;59.023;6.041;72
+#NO;Vestland
+Jondal;60.276;6.252;0
+#NP;Gandaki Pradesh
+Jomsom;28.784;83.735;0
+#NZ;Auckland
+Saint Johns;-36.868;174.840;63
+#NZ;Wellington Region
+Johnsonville;-41.221;174.803;122
+#PA;Herrera Province
+San José;7.955;-80.848;6
+#PA;Los Santos Province
+San José;7.677;-80.243;5
+#PA;Ngöbe-Buglé Comarca
+Hato Jobo;8.410;-81.892;0
+#PA;Panamá Oeste Province
+San José;8.927;-79.734;40
+San José;8.535;-79.924;14
+#PA;Veraguas Province
+San José;8.466;-80.804;1
+San José;8.371;-81.415;0
+#PE;Amazonas
+Jorobamba;-5.853;-78.614;5
+#PE;Arequipa
+San José;-16.618;-72.737;0
+La Joya;-16.424;-71.818;0
+#PE;Ayacucho
+San José de Secce;-12.766;-74.253;6
+San José de Huarcaya;-13.827;-74.385;6
+San José de Tomate;-14.338;-74.777;5
+San José de Ushua;-15.225;-73.227;1
+#PE;Cajamarca Department
+San José;-6.295;-78.479;5
+San José de Lourdes;-5.105;-78.914;0
+San José del Alto;-5.465;-79.018;0
+#PE;Junin
+San José de Andaychagua;-11.751;-76.012;7
+San José de Quero;-12.085;-75.536;4
+#PE;Lambayeque
+San José;-6.738;-79.828;74
+José Leonardo Ortiz;-6.743;-79.851;0
+#PE;Lima region
+San Joaquín;-12.284;-76.146;3
+#PE;Loreto
+San José de Saramuro;-4.718;-74.922;9
+San Joaquín de Omaguas;-4.271;-73.412;6
+#PE;Madre de Dios
+La Joya;-12.616;-69.226;5
+#PE;Pasco
+Paragsha- San Andres - Jose Carlos Mariategui;-10.671;-76.271;63
+#PE;Puno
+San José;-14.682;-70.159;0
+#PE;San Martín Department
+San Jose De Sisa;-6.614;-76.693;65
+#PE;Ucayali
+San José;-8.335;-74.596;19
+#PH;Bicol Region
+Jovellar;13.069;123.600;39
+San Jose;13.246;123.371;28
+Joroan;13.489;123.619;26
+San Jose;13.699;123.518;0
+#PH;Cagayan Valley
+San Jose;17.150;121.600;59
+Jones;16.557;121.703;52
+San Jose;17.893;121.871;45
+#PH;Calabarzon
+San Joaquin;14.047;121.219;35
+San Jose;13.852;120.950;23
+San Jose;13.878;121.105;0
+#PH;Caraga
+Santa Josefa;7.991;126.030;42
+#PH;Central Luzon
+San Jose;15.033;120.783;75
+#PH;Central Visayas
+San Jose;9.412;123.238;0
+#PH;Davao Region
+Jovellar;7.064;126.456;24
+#PH;Eastern Visayas
+San Joaquin;12.167;124.430;45
+San Jose;10.989;125.035;37
+San Jose de Buan;12.053;125.025;28
+San Jose;12.530;124.487;0
+San Jorge;11.981;124.824;0
+#PH;Mimaropa
+San Jose;9.801;118.757;61
+#PH;Northern Mindanao
+San Jose;7.737;125.070;63
+#PH;Western Visayas
+Jordan;10.658;122.596;83
+San Joaquin;10.588;122.140;49
+San Jose;10.770;122.534;38
+San Jose;10.745;121.942;0
+#PH;Zamboanga Peninsula
+Josefina;8.200;123.533;32
+#PL;Lesser Poland
+Jordanów;49.649;19.830;52
+Jodłówka;49.993;20.548;14
+Jodłówka-Wałki;50.050;21.133;11
+Jodłownik;49.775;20.236;10
+#PL;Lower Silesia
+Jordanów Śląski;50.864;16.869;10
+Jodłownik;50.645;16.613;6
+#PL;Lublin
+Józefów;50.481;23.054;24
+Józefów nad Wisłą;51.042;21.830;10
+#PL;Mazovia
+Józefosław;52.100;21.046;45
+Józefów;52.194;20.696;18
+Joniec;52.601;20.582;3
+#PL;Subcarpathia
+Jodłowa;49.872;21.279;41
+Jodłówka;49.894;22.467;18
+#PL;Warmia-Masuria
+Jonkowo;53.828;20.311;15
+#PR;Guayama
+Jobos;17.955;-66.165;35
+#PR;Toa Baja
+San José;18.398;-66.256;33
+#PT;Aveiro
+São João de Ver;40.955;-8.551;96
+São João;40.868;-8.607;68
+#PT;Braga
+Joane;41.439;-8.408;79
+#PT;Castelo Branco
+Aldeia de Joanes;40.139;-7.517;13
+São Jorge da Beira;40.170;-7.763;7
+#PT;Faro
+Barão de São João;37.139;-8.778;9
+#PT;Leiria
+São Jorge;39.635;-8.847;6
+#PT;Lisbon
+São Jorge de Arroios;38.729;-9.138;230
+São João das Lampas;38.874;-9.398;105
+São João dos Montes;38.939;-9.019;48
+#PT;Madeira
+São Jorge;32.817;-16.900;15
+#PT;Porto
+Jovim;41.111;-8.519;71
+#PT;Viseu
+São João da Pesqueira;41.148;-7.405;79
+São João de Areias;40.387;-8.068;19
+#PY;Caaguazú Department
+San José de los Arroyos;-25.533;-56.732;51
+San Joaquín;-25.029;-56.043;17
+#PY;Guairá
+Colonia Mauricio José Troche;-25.567;-56.283;24
+#PY;Itapúa
+General José María Delgado;-27.090;-56.525;15
+#PY;Ñeembucú Department
+General José Eduvigis Díaz;-27.202;-58.369;13
+#RO;Bistrița-Năsăud County
+Josenii Bârgăului;47.217;24.683;50
+#RO;Botoșani County
+Joldești;47.560;26.577;12
+#RO;Buzău County
+Joseni;45.313;26.656;10
+#RO;Galați County
+Jorăşti;45.983;27.867;19
+#RO;Giurgiu County
+Joiţa;44.494;25.854;86
+#RO;Harghita County
+Joseni;46.700;25.500;56
+Jolotca;46.864;25.528;7
+#RO;Vrancea
+Jorăști;45.715;27.263;13
+#RS;Central Serbia
+Joševa;44.588;19.410;12
+#SE;Blekinge
+Johannishus;56.217;15.417;8
+#SE;Norrbotten
+Jokkmokk;66.607;19.823;28
+#SE;Skåne
+Jonstorp;56.234;12.672;20
+#SE;Stockholm
+Jordbro;59.150;18.117;108
+#SE;Södermanland
+Jönåker;58.744;16.719;6
+#SE;Värmland
+Jössefors;59.673;12.503;7
+#SE;Västerbotten
+Jörn;65.059;20.039;8
+#SE;Västernorrland
+Johannedal;62.434;17.373;26
+#SE;Västra Götaland
+Jonstorp;58.000;12.717;18
+Jörlanda;57.986;11.829;15
+Jonsered;57.746;12.174;9
+#SL;Eastern Province
+Jojoima;7.878;-10.790;31
+#SL;Southern Province
+Mattru Jong;7.600;-12.167;82
+#ST;São Tomé Island
+São João dos Angolares;0.134;6.649;0
+#SV;Morazan
+Jocoro;13.617;-88.017;43
+#TJ;Khatlon Province
+Abdurahmoni Jomí;37.946;68.809;99
+#US;Alabama
+Joppa;34.298;-86.556;5
+Joquin;31.787;-86.164;5
+#US;Arizona
+Saint Johns;34.506;-109.361;35
+Joseph City;34.956;-110.334;14
+San Jose;32.820;-109.592;5
+#US;Arkansas
+Johnson;36.133;-94.165;36
+Joiner;35.508;-90.147;5
+#US;California
+La Jolla;32.847;-117.274;428
+Joshua Tree;34.135;-116.313;74
+San Joaquin;36.607;-120.189;40
+San Joaquin Hills;33.612;-117.837;32
+Johnstonville;40.384;-120.587;10
+Fort Jones;41.608;-122.840;7
+Fort Jones;38.257;-120.420;6
+#US;Colorado
+Johnstown;40.337;-104.912;149
+#US;Florida
+St. Johns;30.081;-81.548;400
+Port Saint John;28.477;-80.789;123
+#US;Georgia
+Jonesboro;33.522;-84.354;47
+#US;Illinois
+Johnsburg;42.380;-88.242;63
+Saint Joseph;40.112;-88.042;40
+Johnston City;37.821;-88.928;35
+Jonesboro;37.452;-89.268;18
+San Jose;40.306;-89.603;6
+#US;Indiana
+Saint John;41.450;-87.470;148
+Jonesboro;40.480;-85.628;17
+#US;Kansas
+Johnson;37.571;-101.751;13
+Saint John;38.002;-98.760;13
+#US;Louisiana
+Jonesboro;32.241;-92.716;46
+Jonesville;31.627;-91.818;22
+Saint Joseph;31.918;-91.233;12
+#US;Maine
+Jonesport;44.533;-67.598;15
+Jonesboro;44.663;-67.572;6
+#US;Maryland
+Joppatowne;39.414;-76.358;126
+Cabin John;38.975;-77.158;23
+Johnston Square;39.303;-76.606;20
+Saint Josephs;39.285;-76.675;16
+Jonestown;39.291;-76.604;13
+Johns Hopkins Homewood;39.329;-76.621;7
+#US;Michigan
+Saint Joseph;42.110;-86.480;84
+Saint Johns;43.001;-84.559;79
+East Jordan;45.158;-85.124;24
+Jonesville;41.984;-84.662;22
+#US;Minnesota
+Saint Joseph;45.565;-94.318;65
+Jordan;44.667;-93.627;61
+#US;Mississippi
+Jonestown;34.320;-90.456;12
+#US;Missouri
+Saint Johns;38.713;-90.343;77
+Saint John;38.715;-90.346;66
+Jonesburg;38.853;-91.306;7
+#US;Montana
+Joliet;45.485;-108.970;6
+Jordan;47.321;-106.910;4
+#US;Nevada
+Johnson Lane;39.048;-119.722;65
+#US;New Mexico
+San Jose;36.039;-106.098;7
+#US;New York
+Johnson City;42.116;-75.959;148
+Johnstown;43.007;-74.368;83
+Saint Johnsville;42.998;-74.683;17
+Jordan;43.065;-76.473;13
+#US;North Carolina
+Jonesville;36.239;-80.845;23
+#US;Ohio
+Johnstown;40.154;-82.685;49
+#US;Oklahoma
+Jones;35.566;-97.287;29
+#US;Oregon
+John Day;44.416;-118.953;17
+Joseph;45.354;-117.230;11
+Johnson City;45.405;-122.579;6
+#US;Pennsylvania
+Johnsonburg;40.886;-78.878;28
+Johnsonburg;41.491;-78.675;24
+Jonestown;40.414;-76.478;20
+Joffre;40.379;-80.360;5
+#US;South Carolina
+Johnston;33.832;-81.801;23
+Joanna;34.415;-81.812;15
+Johnsonville;33.818;-79.449;15
+Jonesville;34.836;-81.681;9
+#US;South Dakota
+Johnson Siding;44.085;-103.438;7
+#US;Tennessee
+Jonesborough;36.294;-82.473;53
+New Johnsonville;36.021;-87.967;19
+Johnsonville;36.060;-87.953;17
+Saint Joseph;35.036;-87.507;8
+#US;Texas
+Jollyville;30.443;-97.775;162
+Joshua;32.462;-97.388;61
+La Joya;26.247;-98.481;43
+Jourdanton;28.918;-98.546;43
+Jones Creek;28.969;-95.455;21
+Jonestown;30.495;-97.923;20
+Johnson City;30.277;-98.412;20
+Josephine;33.061;-96.307;11
+Joaquin;31.966;-94.055;8
+#US;Utah
+South Jordan Heights;40.564;-111.949;371
+#US;Vermont
+St Johnsbury;44.425;-72.015;76
+Saint Johnsbury;44.419;-72.015;62
+Johnson;44.636;-72.680;15
+#US;Virginia
+Jolivue;38.110;-79.073;11
+Jonesville;36.689;-83.111;10
+#US;Washington
+Joint Base Lewis McChord;47.108;-122.577;110
+John Sam Lake;48.109;-122.246;10
+Saint John;47.092;-117.582;5
+#US;Wisconsin
+Johnson Creek;43.076;-88.774;29
+Joel;45.361;-92.235;10
+Saint Joseph;43.786;-91.042;5
+#UY;Canelones
+Joaquín Suárez;-34.735;-56.035;66
+#UY;Lavalleja
+José Pedro Varela;-33.455;-54.536;51
+José Batlle y Ordóñez;-33.474;-55.146;22
+#UY;Soriano
+José Enrique Rodó;-33.696;-57.532;21
+#UZ;Bukhara
+Jondor Shaharchasi;39.742;64.180;0
+#UZ;Samarqand Region
+Jomboy Shahri;39.699;67.093;144
+#VE;Guárico
+San José de Guaribe;9.860;-65.813;0
+#VE;Sucre
+San José de Aerocuar;10.600;-63.329;0
+#VE;Táchira
+San José de Bolívar;7.912;-71.973;0
+#VN;Da Nang City
+Jơ Ngây;15.929;107.773;21
+#ZA;Eastern Cape
+Joubertina;-33.825;23.856;75
+Port Saint John’s;-31.623;29.545;59
+#ZA;KwaZulu-Natal
+Jozini;-27.430;32.067;0
+#ZA;Mpumalanga
+Ga-Josepha;-24.668;31.026;43
+
+jose si paja;José C. Paz;AR
+jose si paza;José C. Paz;AR
+joydebpur;Gazipur;BD
+joydeypur;Gazipur;BD
+joazeiro;Juazeiro do Norte;BR
+joazeiro;Juazeiro;BR
+joan pesoo;João Pessoa;BR
+jo a o peso a;João Pessoa;BR
+joanpesoa;João Pessoa;BR
+joya o pesasoya;João Pessoa;BR
+joya o pesoya;João Pessoa;BR
+jo inabhilale;Joinville;BR
+join vuire;Joinville;BR
+joinbilli;Joinville;BR
+jo zhou shi;Chuzhou;CN
+jo ho;Chengde;CN
+jongshen shehiri;Zhongshan;CN
+jojton;Georgetown;GY
+jojitaun;Georgetown;GY
+jorjata una;Georgetown;GY
+jorjtavun;Georgetown;GY
+jozsa;Debrecen;HU
+jogjakarta;Yogyakarta;ID
+jogjakarto;Yogyakarta;ID
+jogyakarta;Yogyakarta;ID
+jokjakarta;Yogyakarta;ID
+jokyakarta;Yogyakarta;ID
+jogujakaruta shi;Yogyakarta;ID
+jogkarta;Jakarta;ID
+jorsala;Jerusalem;IL
+jorsalir;Jerusalem;IL
+jodeupuleu;Jodhpur;IN
+jodhapura;Jodhpur;IN
+jodopuru;Jodhpur;IN
+jorramchar;Khorramshahr;IR
+jokosuka;Yokosuka;JP
+jokohama;Yokohama;JP
+jokohamo;Yokohama;JP
+jokokhama;Yokohama;JP
+jokaichi;Yokkaichi;JP
+jokaici;Yokkaichi;JP
+jokkaichi;Yokkaichi;JP
+jokkaiti;Yokkaichi;JP
+jonju;Jeonju;KR
+josu;Yeosu;KR
+johor;Johor Bahru;MY
+johara baharu;Johor Bahru;MY
+joholeubalu;Johor Bahru;MY
+jokur paru;Johor Bahru;MY
+jola;Yola;NG
+josefvarosa;Timişoara;RO
+josephs stadt;Timişoara;RO
+jozsefvaros;Timişoara;RO
+joschkar ola;Yoshkar-Ola;RU
+joshkar ola;Yoshkar-Ola;RU
+josjkar ola;Yoshkar-Ola;RU
+joskar ola;Yoshkar-Ola;RU
+joszkar ola;Yoshkar-Ola;RU
+joszkar o a;Yoshkar-Ola;RU
+jongkang;Yongkang;TW
+jonas town;Baltimore;US
+jones town;Baltimore;US
+jonestown;Baltimore;US
+jonkers;Yonkers;US
+jonkurs;Yonkers;US
+jo anna;Johannesburg;ZA
+joanesburgo;Johannesburg;ZA
+joburg;Johannesburg;ZA
+jog annesburg;Johannesburg;ZA
+joganesburg;Johannesburg;ZA
+jogannesburg;Johannesburg;ZA
+johanesburgas;Johannesburg;ZA
+johanesburgo;Johannesburg;ZA
+johannesarborg;Johannesburg;ZA
+johannesbourg;Johannesburg;ZA
+jokhanesburg;Johannesburg;ZA
+jokhanezburg;Johannesburg;ZA
+jokhannesburg;Johannesburg;ZA
+johanesabarga;Johannesburg;ZA
+johanisabaraga;Johannesburg;ZA
+johannesbarga;Johannesburg;ZA
+johansabarga;Johannesburg;ZA
+jokanasperk;Johannesburg;ZA

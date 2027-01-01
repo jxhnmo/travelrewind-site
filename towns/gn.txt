@@ -1,0 +1,111 @@
+#AM;Vayots Dzor
+Gndevaz;39.761;45.622;8
+#AT;Carinthia
+Gnesau;46.775;13.963;4
+#AT;Lower Austria
+Gneixendorf;48.438;15.618;13
+Gnadendorf;48.617;16.400;2
+#AT;Styria
+Gniebing;46.963;15.856;10
+Gnas;46.873;15.825;8
+Gnies;47.100;15.850;8
+Dietersdorf am Gnasbach;46.809;15.812;4
+Baumgarten bei Gnas;46.917;15.767;2
+#AT;Tyrol
+Gnadenwald;47.317;11.567;9
+#AU;Western Australia
+Gnangara;-31.776;115.866;11
+Gnowangerup;-33.937;118.009;6
+Gnarabup;-33.993;114.996;6
+#BA;Federation of B&H
+Gnojnica;44.621;18.447;40
+#CH;Ticino
+Gnosca;46.234;9.022;6
+#CI;Abidjan Autonomous District
+Gnansohmun;5.436;-3.923;11
+#CI;Bas-Sassandra District
+Gnato;4.433;-7.540;128
+Gnouboyo;5.878;-6.401;126
+Gnititoigui;5.344;-6.482;101
+Gnagboya;6.079;-6.931;93
+Gnipi;5.669;-6.644;75
+Gnanké;5.299;-6.529;61
+Djiro-Gnépahio;4.847;-6.627;46
+Gnanmangui;5.814;-6.724;36
+Gnakoragui;5.717;-6.631;23
+Gnénaholoké;4.610;-7.384;11
+#CI;Comoé District
+Kadja-Gnanzoukro;5.166;-2.746;12
+Gnamiendissou;5.273;-3.310;9
+#CI;Denguélé District
+Gniénésso;9.360;-7.614;10
+#CI;Goh-Djiboua
+Gnama;5.739;-5.483;49
+Gnagbodougnoa;5.966;-5.843;48
+Gnahouahué;5.678;-5.869;31
+Gnandi-Boménéda;6.239;-5.586;26
+Gnalégribouo;5.940;-5.939;22
+Gnamagnoa;5.936;-5.850;21
+Gnéhiri;5.964;-5.414;16
+Gniguédougou;5.730;-5.430;12
+Gnambouasso;5.598;-5.245;10
+#CI;Lagunes District
+N'Da-Gnamien;6.167;-4.935;49
+Gnankan-Gnankanso;6.013;-4.970;19
+Gnanzombly;5.930;-4.980;17
+#CI;Montagnes
+Gninglé;7.599;-7.276;22
+Gnoahé;7.269;-7.305;20
+Gnonleu-Peusseutouo;6.933;-8.290;8
+#CI;Savanes District
+Gnénégnerkaha;8.957;-6.057;9
+#CI;Vallée du Bandama District
+Gninlnafolokaha;8.621;-5.645;12
+#CI;Zanzan District
+Gnonssiéra;9.607;-3.073;7
+#DE;Bavaria
+Gnotzheim;49.060;10.713;9
+#DE;Lower Saxony
+Gnarrenburg;53.386;9.005;95
+#DE;Mecklenburg-Vorpommern
+Gnoien;53.969;12.711;34
+#DE;Saxony-Anhalt
+Gnadau;51.977;11.779;6
+#DE;Schleswig-Holstein
+Gnutz;54.133;9.822;12
+#DE;Thuringia
+Gneus;50.817;11.683;2
+#GB;England
+Gnosall;52.786;-2.255;39
+#LA;Attapu
+Ban Inthi-Gnai;14.742;106.671;8
+#PL;Kujawsko-Pomorskie
+Gniewkowo;52.895;18.408;72
+#PL;Lesser Poland
+Gnojnik;49.894;20.609;23
+#PL;Lower Silesia
+Gniechowice;50.988;16.834;20
+#PL;Mazovia
+Gniewoszów;51.474;21.813;7
+#PL;Pomerania
+Gniew;53.836;18.823;68
+Gniewino;54.717;18.017;19
+Gnieżdżewo;54.747;18.379;11
+#PL;Silesia
+Gniazdów;50.596;19.111;11
+#PL;Subcarpathia
+Nowosielce-Gniewosz;49.568;22.069;12
+#PL;Świętokrzyskie
+Gnojno;50.603;20.849;7
+#SE;Gävleborg
+Gnarp;62.049;17.259;12
+#SE;Jönköping
+Gnosjö;57.358;13.737;45
+#SE;Södermanland
+Gnesta;59.048;17.312;58
+#US;Ohio
+Gnadenhutten;40.358;-81.434;13
+
+gngh;Ganja;AZ
+gnjh;Ganja;AZ
+gntwr;Guntur;IN

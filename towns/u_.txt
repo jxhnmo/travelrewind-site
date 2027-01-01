@@ -1,0 +1,22 @@
+#CA;Saskatchewan
+U of S Lands South Management Area;52.127;-106.620;11
+#MM;Yangon
+U Yin;16.614;96.415;15
+#TH;Suphan Buri
+U Thong;14.375;99.892;0
+#VN;Ca Mau
+U Minh;9.413;104.974;87
+
+u ige;Uíge;AO
+u indasara;Windsor;CA
+u inipega;Winnipeg;CA
+u sek;Wuxi;CN
+u hu;Wuhu;CN
+u hang;Wuhan;CN
+u hai;Wuhai;CN
+u ciu;Fuzhou;CN
+u song;Fushun;CN
+u an bator;Ulan Bator;MN
+u adzivastok;Vladivostok;RU
+u an ude;Ulan-Ude;RU
+u orlean;New Orleans;US

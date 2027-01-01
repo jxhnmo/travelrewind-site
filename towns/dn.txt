@@ -1,0 +1,50 @@
+#CZ;Plzeň Region
+Dněsice;49.605;13.265;7
+#MD;Transnistria
+Dnestrovsc;46.624;29.906;104
+#RU;Krasnodar Krai
+Dneprovskaya;45.624;38.808;32
+#RU;Pskov Oblast
+Dno;57.829;29.969;96
+#UA;Chernivtsi
+Dnistrivka;48.537;26.927;12
+#UA;Crimea
+Dniprovka;45.714;34.363;21
+#UA;Dnipropetrovsk
+Dniprovske;48.590;34.414;56
+Dniprovokamianka;48.795;34.015;6
+#UA;Kherson
+Dnipryany;46.748;33.266;42
+#UA;Kyiv City
+Dniprovskyi;50.454;30.601;3579
+#UA;Kyiv Oblast
+Dnipro Quarter;51.527;30.762;12
+#UA;Zaporizhzhia
+Kamyanka-Dniprovska;47.496;34.410;121
+Dniprovka;47.428;34.618;39
+
+dnpasar;Denpasar;ID
+dnbad;Dhanbad;IN
+dnyzly;Denizli;TR
+dnepr;Dnipro;UA
+dniepr;Dnipro;UA
+dnjepropetrovsk;Dnipro;UA
+dnjipro;Dnipro;UA
+dnyipro;Dnipro;UA
+dnybrw;Dnipro;UA
+dnyprwptrwbsq;Dnipro;UA
+dnyprwptrwfsk;Dnipro;UA
+dnyprwptrwwsk;Dnipro;UA
+dneprojerzinsk;Kamyanske;UA
+dnieprodzierzynsk;Kamyanske;UA
+dniprodzerzhins k;Kamyanske;UA
+dniprodzerzhynsk;Kamyanske;UA
+dniprodzerzyns k;Kamyanske;UA
+dnyiprodzerzsinszk;Kamyanske;UA
+dniprovs kij rajon;Dniprovskyi;UA
+dniprovskij;Dniprovskyi;UA
+dnyiprovszkij keruelet;Dniprovskyi;UA
+dnyiprovszkij kerulet;Dniprovskyi;UA
+dnfr;Denver;US
+dnwr;Denver;US
+dnwwr;Denver;US

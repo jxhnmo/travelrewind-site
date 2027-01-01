@@ -1,0 +1,5 @@
+#AM;Gegharkunik
+Lchashen;40.519;44.930;43
+Lchap;40.456;45.075;11
+Lchavan;40.149;45.611;5
+

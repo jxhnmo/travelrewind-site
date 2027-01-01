@@ -1,0 +1,634 @@
+#AL;Dibër County
+Klos;41.507;20.087;79
+#AL;Elbasan County
+Klos;40.946;20.010;33
+#AT;Burgenland
+Kleinhöflein im Burgenland;47.842;16.504;31
+Klingenbach;47.752;16.541;12
+Neuhaus am Klausenbach;46.867;16.033;5
+Kleinmürbisch;47.033;16.324;2
+#AT;Carinthia
+Kleinedling;46.814;14.828;18
+Klein Sankt Paul;46.836;14.541;10
+Kleinvassach;46.631;13.853;7
+Kliening;46.950;14.767;6
+Bad Kleinkirchheim;46.816;13.781;0
+#AT;Lower Austria
+Klausen-Leopoldsdorf;48.088;16.017;17
+Klein-Pöchlarn;48.217;15.217;11
+Klein-Neusiedl;48.094;16.607;9
+Kledering;48.133;16.437;8
+Kleinwolkersdorf;47.749;16.250;8
+Kleinzell;47.980;15.736;7
+Klein-Engersdorf;48.333;16.383;7
+Sankt Georgen in der Klaus;47.983;14.700;5
+#AT;Salzburg
+Kleinarl;47.277;13.320;8
+#AT;Styria
+Kleinsöding;47.000;15.283;12
+Obere Klaus;47.392;13.650;10
+Kleingaisfeld;47.025;15.210;8
+Kleinstübing;47.183;15.317;8
+Kleinsemmering;47.190;15.575;8
+Kleinsölk;47.394;13.939;5
+Klöch;46.765;15.966;4
+Kleinlobming;47.150;14.849;3
+Kloster;46.883;15.083;1
+Klaffenegg;47.518;15.760;0
+Klausner;47.576;14.350;0
+#AT;Tyrol
+Kleinsöll;47.485;11.992;5
+#AT;Upper Austria
+Kleinreifling;47.817;14.633;7
+Kleinraming;48.000;14.483;6
+Klaus an der Pyhrnbahn;47.831;14.157;5
+Kleinreith;47.941;13.795;5
+Klaffer am Hochficht;48.695;13.881;4
+#AT;Vorarlberg
+Klaus;47.363;9.878;31
+Klaus;47.309;9.647;31
+Klösterle;47.133;10.083;6
+#AU;Queensland
+Kleinton;-27.433;151.950;16
+#AU;South Australia
+Klemzig;-34.879;138.636;60
+#BA;Federation of B&H
+Ključ;44.533;16.777;72
+Kladanj;44.227;18.693;68
+Mala Kladuša;45.134;15.852;60
+Klokotnica;44.733;18.189;0
+#BE;Flanders
+Klemskerke;51.242;3.024;64
+De Klinge;51.256;4.090;38
+Klerken;50.996;2.908;20
+Kleine-Brogel;51.173;5.451;18
+Kleine-Spouwen;50.838;5.550;10
+Kluizen;51.158;3.732;7
+Klein-Gelmen;50.771;5.276;5
+#BG;Plovdiv
+Klisura;42.693;24.450;15
+#BG;Veliko Tarnovo
+Klimentovo;43.367;25.600;9
+#BY;Minsk
+Kletsk;53.064;26.639;111
+#BY;Mogilev
+Klimovichi;53.605;31.956;149
+Kličaŭ;53.492;29.336;72
+#CA;Alberta
+Klarvatten;53.635;-113.473;48
+#CH;Aargau
+Klingnau;47.584;8.249;31
+#CH;Bern
+Kleindietwil;47.146;7.790;5
+#CH;Fribourg
+Kleinbösingen;46.894;7.205;0
+#CH;Grisons
+Klosters Serneus;46.889;9.838;40
+#CH;Solothurn
+Kleinlützel;47.425;7.416;13
+#CH;Zurich
+Kloten / Rütlen;47.447;8.588;25
+Kloten / Holberg;47.446;8.577;22
+Kloten / Geissberg;47.454;8.591;19
+Kloten / Kloten (Zentrum);47.451;8.587;17
+Kloten / Freienberg (Chanzler-Chlini Chaseren);47.466;8.581;16
+Kloten / Horainli;47.454;8.583;14
+Kloten / Balsberg;47.442;8.575;14
+Kloten / Spitz;47.445;8.587;12
+Kleinandelfingen;47.601;8.684;11
+Kloten / Hostrass;47.453;8.595;10
+Kloten / Bramen;47.443;8.579;10
+#CI;Bas-Sassandra District
+Klotou;4.551;-7.186;6
+#CI;Lacs District
+Klimankro Ndénou;7.507;-4.567;10
+Klomikro;7.199;-4.464;8
+Nandé Klokro;7.449;-4.576;7
+#CI;Montagnes
+Klapleu;7.569;-7.756;27
+Klangbolabli;7.533;-7.238;20
+Kloplou;7.374;-7.274;18
+Klaon;6.585;-8.528;12
+Klobli;6.502;-8.497;7
+#CI;Vallée du Bandama District
+Klémékro;7.759;-5.296;19
+#CY;Nicosia
+Klírou;35.020;33.178;16
+#CZ;Carlsbad Region
+Klášter;49.968;12.876;30
+#CZ;Central Bohemia
+Klecany;50.176;14.411;40
+Klobuky;50.294;13.987;10
+Kly;50.309;14.501;9
+Klučov;50.095;14.910;8
+Klášter Hradiště nad Jizerou;50.523;14.945;7
+#CZ;Moravian-Silesian Region
+Klimkovice;49.788;18.126;44
+#CZ;Olomouc Region
+Klenovice na Hané;49.403;17.211;8
+Klopina;49.819;17.019;6
+#CZ;Pardubice Region
+Klášterec nad Orlicí;50.112;16.554;9
+Kladruby nad Labem;50.058;15.487;6
+#CZ;Plzeň Region
+Kladruby;49.715;12.982;14
+Klenčí pod Čerchovem;49.435;12.815;13
+#CZ;South Bohemian Region
+Kluky;49.317;14.245;5
+#CZ;South Moravian
+Klobouky u Brna;48.996;16.863;25
+#CZ;Zlín
+Valašské Klobouky;49.141;18.008;49
+#CZ;Ústí nad Labem Region
+Klášterec nad Ohří;50.389;13.183;140
+Klapý;50.431;14.006;5
+#DE;Bavaria
+Kleinostheim;50.000;9.067;84
+Klingenberg am Main;49.785;9.180;63
+Kleinschwabhausen;48.402;11.357;59
+Kleinwallstadt;49.875;9.169;58
+Kleinheubach;49.721;9.213;34
+Klosterlechfeld;48.156;10.830;24
+Kleinrinderfeld;49.700;9.845;21
+Kleinkahl;50.107;9.279;18
+Kleinlangheim;49.771;10.284;17
+Kleinsendelbach;49.596;11.158;15
+Kleinaitingen;48.218;10.869;14
+#DE;Brandenburg
+Klein Glienicke;52.411;13.109;6
+#DE;Hamburg
+Kleiner Grasbrook;53.531;9.994;11
+#DE;Hesse
+Klarenthal;50.088;8.202;107
+Klein-Gerau;49.920;8.522;38
+Kloppenheim;50.094;8.305;23
+#DE;Lower Saxony
+Kleefeld;52.374;9.791;127
+Klein Schwülper;52.342;10.429;66
+Kluse;52.936;7.341;15
+Klein Gusborn;53.083;11.193;13
+Klein Berßen;52.768;7.462;12
+Klein Meckelsen;53.305;9.451;9
+#DE;Mecklenburg-Vorpommern
+Bad Kleinen;53.771;11.472;38
+Klütz;53.965;11.164;32
+Klein Rogahn;53.605;11.346;13
+Klink;53.478;12.621;12
+Klein Belitz;53.938;11.966;9
+Klein Bünzow;53.927;13.626;9
+Klein Trebbow;53.711;11.372;8
+Klein Vielen;53.452;13.028;8
+Klein Kussewitz;54.134;12.243;8
+Klausdorf;54.404;13.013;7
+#DE;North Rhine-Westphalia
+Kley;51.486;7.362;34
+Klein Reken;51.787;7.044;26
+#DE;Rheinland-Pfalz
+Klein-Winternheim;49.938;8.212;35
+Klingenmünster;49.141;8.019;24
+Klotten;50.167;7.200;14
+Klausen;49.900;6.883;13
+Kleinmaischeid;50.513;7.608;13
+Klüsserath;49.845;6.851;11
+Kleinniedesheim;49.587;8.322;9
+Heuchelheim-Klingen;49.145;8.055;9
+Kleinkarlbach;49.539;8.150;9
+Kleinsteinhausen;49.200;7.467;9
+Klingelbach;50.276;7.970;8
+Kleinich;49.900;7.183;7
+Kleinbundenbach;49.317;7.433;4
+Kleinfischlingen;49.263;8.187;3
+Klosterkumbd;50.033;7.533;3
+Münchweiler am Klingbach;49.150;7.967;2
+Kliding;50.117;7.050;2
+Kleinlangenfeld;50.267;6.483;2
+Kludenbach;49.983;7.367;1
+#DE;Saarland
+Kleinblittersdorf;49.158;7.037;129
+#DE;Saxony
+Kleinzschocher;51.316;12.320;110
+Klingenthal;50.360;12.465;91
+Klipphausen;51.068;13.514;62
+Klitten;51.351;14.605;15
+#DE;Saxony-Anhalt
+Klötze;52.628;11.167;54
+Klostermansfeld;51.583;11.500;28
+Klein Wanzleben;52.070;11.366;25
+Klietz;52.668;12.068;16
+Klieken;51.888;12.371;11
+Kleinpaschleben;51.784;11.885;10
+Kleinwittenberg;51.866;12.615;9
+Klosterhäseler;51.164;11.612;8
+Kläden;52.633;11.660;8
+Klein Ammensleben;52.218;11.520;8
+Kleinau;52.800;11.512;7
+Klöden;51.762;12.832;6
+Kleinmühlingen;51.947;11.745;6
+Klein Rodensleben;52.116;11.439;6
+Klobikau;51.350;11.833;6
+Kloster Neuendorf;52.526;11.462;5
+Kloschwitz;51.585;11.756;5
+#DE;Schleswig-Holstein
+Klausdorf;54.309;10.214;60
+Klein Nordende;53.722;9.654;30
+Klein Offenseth-Sparrieshoop;53.797;9.687;27
+Klein Rönnau;53.963;10.323;15
+Klixbüll;54.803;8.896;10
+Klanxbüll;54.864;8.677;10
+Klein Wesenberg;53.813;10.551;8
+Klamp;54.282;10.548;8
+Klein Pampau;53.512;10.589;6
+Kleve (Steinburg);53.965;9.407;6
+Klempau;53.763;10.661;6
+Klein Gladebrügge;53.918;10.321;6
+Klein Bennebek;54.401;9.450;6
+Klinkrade;53.716;10.551;5
+Klappholz;54.622;9.535;5
+Kleinschretstaken;53.586;10.571;5
+Klein Rheide;54.450;9.476;4
+Klein Barkau;54.222;10.134;3
+Klein Zecher;53.577;10.873;2
+Klein Wittensee;54.391;9.733;2
+Kletkamp;54.250;10.633;2
+Kleve (Dithmarschen);54.295;9.124;0
+#DE;State of Berlin
+Kladow;52.454;13.144;164
+#DE;Thuringia
+Bad Klosterlausnitz;50.917;11.867;35
+Kleinschmalkalden;50.796;10.475;15
+Klettbach;50.917;11.150;13
+Kleinfurra;51.416;10.765;12
+Kleinwenden;51.416;10.659;10
+Kleinaga;50.960;12.092;10
+Klings;50.650;10.117;5
+Kleinbartloff;51.350;10.383;5
+Kleinneuhausen;51.150;11.283;4
+Kleineutersdorf;50.783;11.583;4
+Kleinmölsen;51.033;11.117;4
+Kloster Veßra;50.500;10.650;4
+Kleinschwabhausen;50.932;11.461;3
+Klettstedt;51.150;10.750;2
+Kleinebersdorf;50.817;11.833;2
+Kleinbockedra;50.842;11.647;0
+#DK;Capital Region
+Klemensker;55.173;14.810;6
+#DK;Central Jutland
+Kloster;56.125;8.177;6
+#DK;North Denmark
+Klarup;57.012;10.056;57
+Klitmøller;57.041;8.491;13
+#DZ;Batna
+Draa Klalouche;35.792;5.977;50
+#EE;Harjumaa
+Klooga;59.320;24.211;10
+#FI;Uusimaa
+Kluuvi;60.170;24.948;7
+#FO;Norðoyar
+Klaksvík;62.227;-6.589;50
+#GR;Central Macedonia
+Kleidí;40.566;22.590;14
+#GR;Peloponnese
+Klénia;37.788;22.862;8
+ArchaÍes Kleonés;37.823;22.751;6
+#GR;South Aegean
+Klouvás;37.453;25.349;10
+#GR;West Greece
+Kleitoría;37.897;22.122;20
+#GR;West Macedonia
+Káto Kleinés;40.849;21.397;21
+#HR;Bjelovar-Bilogora
+Klokočevac;45.911;16.774;9
+#HR;Brod-Posavina
+Klakar;45.099;18.132;2
+#HR;Koprivnica-Križevci
+Kloštar Podravski;45.981;17.156;13
+#HR;Krapina-Zagorje
+Klokovec;46.087;15.831;7
+Klanjec;46.050;15.744;5
+#HR;Primorje-Gorski Kotar
+Klana;45.447;14.377;11
+Klepeće Selo;45.494;14.950;0
+#HR;Split-Dalmatia
+Klis;43.559;16.519;35
+#HR;Varaždin
+Klenovnik;46.270;16.070;9
+Ključ;46.169;16.359;8
+#HR;Zagreb County
+Kloštar Ivanić;45.741;16.424;33
+Klinča Sela;45.690;15.741;18
+Kladje;45.779;15.732;9
+Ključ Brdovečki;45.883;15.692;5
+#ID;Bali
+Klau;-8.336;114.988;0
+Klumbu;-8.718;115.523;0
+#ID;Central Java
+Klapagada;-7.623;109.149;0
+Klapagading;-7.519;109.069;0
+Klagen;-7.213;111.529;0
+Klampok;-7.001;111.497;0
+Klopoduwur;-7.027;111.409;0
+Klumpit;-6.780;111.165;0
+Kletek;-6.834;111.223;0
+Klayusiwalan;-6.721;111.200;0
+#ID;East Java
+Klakah;-7.996;113.253;76
+Klepu Krajan;-8.263;112.733;0
+Klampis;-6.894;112.904;0
+Klemunan;-8.098;112.334;0
+Klempun;-7.229;111.584;0
+Kliteh;-7.127;111.703;0
+Klampok;-8.130;112.162;0
+Klampok;-8.182;112.195;0
+Kloncing;-8.185;113.727;0
+Klompangan;-8.234;113.654;0
+Klayu Wetan;-8.184;113.801;0
+Kluncing;-8.190;114.230;0
+Kloposawit Krajan;-8.153;113.082;0
+Klatakan;-8.189;113.489;0
+Klole;-8.084;113.824;0
+Klanceng;-8.102;113.751;0
+Klatakan;-8.176;114.383;0
+Klampokan Krajan Satu;-7.755;114.052;0
+Kladi;-7.816;114.086;0
+Klakeh;-6.978;111.685;0
+Klutuk;-6.818;111.839;0
+Klagen;-6.999;112.351;0
+Klatakan;-8.007;111.462;0
+Kleben;-8.051;111.840;0
+Kleker;-6.967;113.824;0
+Klebu;-7.137;114.305;0
+#ID;East Nusa Tenggara
+Kloangrotat;-8.679;122.335;0
+Kloangpopot;-8.711;122.352;0
+Klamik;-10.320;123.494;0
+Klubagolit;-8.298;123.228;0
+Klukeng;-8.396;123.086;0
+#ID;West Java
+Kliwon Cibingbin;-7.058;108.759;0
+#KH;Ratanakiri
+Saom Klueng;13.705;107.376;9
+#LU;Capellen
+Kleinbettingen;49.646;5.916;12
+#LU;Remich
+Bech-Kleinmacher;49.531;6.355;7
+#MK;Kumanovo
+Klečevce;42.116;21.854;6
+#MM;Kayin State
+Klonhtoug;15.954;98.433;20
+#MY;Negeri Sembilan
+Kuala Klawang;2.939;102.070;33
+#NL;Drenthe
+Klazienaveen;52.724;6.990;119
+Klijndijk;52.832;6.860;7
+#NL;Gelderland
+De Klomp;52.047;5.572;6
+Klarenbeek;52.167;6.062;6
+#NL;Groningen
+Kloosterburen;53.387;6.392;6
+#NL;Limburg
+Klimmen;50.876;5.881;18
+#NL;North Brabant
+Klundert;51.665;4.535;54
+Klein-Zundert;51.481;4.654;13
+#NL;Overijssel
+Klein Driene;52.269;6.816;15
+#NL;South Holland
+Klaaswaal;51.770;4.446;35
+#NL;Zeeland
+Klarenbeek;51.510;3.611;34
+Kloetinge;51.498;3.915;16
+#NO;Akershus
+Kløfta;60.074;11.138;59
+#NO;Rogaland
+Kleppe;58.774;5.629;101
+#NO;Trøndelag
+Klæbu;63.298;10.483;0
+#NO;Vestland
+Klokkarvik;60.225;5.151;6
+Kleppestø;60.408;5.228;0
+#PH;Soccsksargen
+Upper Klinan;6.227;125.121;38
+Klinan;6.187;125.137;30
+Kling;5.938;124.725;8
+#PL;Greater Poland
+Kłodawa;52.254;18.914;67
+Kleczew;52.371;18.177;42
+Kłecko;52.632;17.431;26
+Kleszczewo;52.334;17.172;6
+#PL;Lesser Poland
+Klucze;50.336;19.562;59
+Kłaj;49.992;20.299;35
+Klecza Dolna;49.883;19.538;22
+Kluszkowce;49.451;20.302;18
+Klikuszowa;49.519;19.985;15
+Klimontów;50.228;20.320;14
+Klecza Górna;49.864;19.557;7
+#PL;Lower Silesia
+Bystrzyca Kłodzka;50.302;16.642;104
+Kleczków;51.128;17.028;74
+Rejon ulicy Klęczkowskiej;51.130;17.034;62
+Pawłowice-Kłokoczyce;51.165;17.098;26
+Ludwikowice Kłodzkie;50.625;16.461;25
+Lewin Kłodzki;50.406;16.291;12
+Dziadowa Kłoda;51.235;17.709;12
+Kłobuczyn;51.616;15.931;5
+#PL;Lublin
+Kłoczew;51.721;21.965;9
+Dębowa Kłoda;51.594;23.006;5
+#PL;Lubusz
+Kłodawa;52.786;15.215;18
+Klenica;51.992;15.784;14
+#PL;Mazovia
+Klembów;52.407;21.332;9
+Klwów;51.534;20.636;5
+#PL;Podlasie
+Kleszczele;52.573;23.325;14
+Klukowo;52.777;22.507;6
+#PL;Silesia
+Kłobuck;50.901;18.937;129
+Kłomnice;50.922;19.357;28
+Kleszczów;50.348;18.527;8
+#PL;Łódź Voivodeship
+Kleszczów;51.224;19.304;20
+Klonowa;51.419;18.418;10
+Kluki;51.342;19.239;8
+#PL;Świętokrzyskie
+Klimontów;50.656;21.456;20
+Kluczewsko;50.928;19.919;8
+#PW;Peleliu
+Kloulklubed;7.042;134.256;7
+#RS;Central Serbia
+Klenje;44.808;19.435;37
+Kladovo;44.611;22.610;0
+#RS;Vojvodina
+Klenak;44.788;19.710;34
+Klek;45.423;20.480;23
+#RU;Altai Krai
+Klyuchi;52.253;79.169;92
+Bayunovskiye Klyuchi;53.328;84.182;15
+#RU;Bashkortostan Republic
+Krasnyy Klyuch;55.386;56.653;23
+#RU;Bryansk Oblast
+Klimovo;52.379;32.196;145
+Kletnya;53.390;33.217;137
+#RU;Buryatiya Republic
+Okino-Klyuchi;50.598;107.107;11
+#RU;Irkutsk Oblast
+Chistyye Klyuchi;52.177;103.947;10
+#RU;Kamchatka
+Klyuchi;56.320;160.845;100
+#RU;Moscow Oblast
+Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische";55.995;37.672;15
+#RU;Penza Oblast
+Klyuchi;53.598;42.897;7
+#RU;Primorye
+Gornyye Klyuchi;45.245;133.500;51
+#RU;Ryazan Oblast
+Spas-Klepiki;55.138;40.180;59
+#RU;Samara Oblast
+Klyavlino;54.265;52.027;63
+#RU;Sverdlovsk Oblast
+Klyuchevsk;57.122;60.941;20
+#RU;Volgograd Oblast
+Kletskaya;49.314;43.063;54
+#RU;Zabaykalskiy (Transbaikal) Kray
+Klichka;50.443;117.996;25
+Klyuchevskiy;53.533;119.458;16
+#SE;Gotland
+Klintehamn;57.387;18.204;15
+#SE;Halland
+Kläppa;57.360;12.158;6
+#SE;Skåne
+Klippan;56.136;13.131;84
+Klågerup;55.594;13.246;19
+Klagstorp;55.393;13.375;5
+#SE;Västernorrland
+Klingsta;62.327;17.218;5
+#SE;Västra Götaland
+Klövedal;58.033;11.583;6
+#SK;Banská Bystrica Region
+Klenovec;48.596;19.891;31
+#SK;Košice Region
+Klokočov;48.814;22.030;23
+#SK;Nitra Region
+Klasov;48.276;18.259;14
+Čierne Kľačany;48.352;18.418;12
+#SK;Prešov Region
+Kľušov;49.245;21.259;11
+#SK;Trenčín Region
+Kľačno;48.916;18.659;11
+#SK;Trnava Region
+Zlaté Klasy;48.117;17.417;36
+Dunajský Klátov;48.033;17.696;7
+#SK;Žilina Region
+Turčianske Kľačany;49.116;18.949;10
+Klubina;49.354;18.894;5
+#TH;Chon Buri
+Na Kluea;12.962;100.897;0
+#TH;Nakhon Si Thammarat
+Chang Klang;8.371;99.562;0
+#TH;Nan
+Chiang Klang;19.294;100.862;132
+Ban Thung Klang;19.020;100.935;79
+Bo Kluea;19.150;101.156;0
+#TH;Si Sa Ket
+Nam Kliang;14.927;104.513;0
+#TH;Songkhla
+Bang Klam;7.090;100.411;0
+#UA;Cherkasy
+Klishchyntsi;49.432;32.629;10
+#UA;Chernivtsi
+Klishkivtsi;48.423;26.252;63
+Klivodyn;48.477;25.752;17
+#UA;Crimea
+Klepinino;45.528;34.183;20
+Klyonovka;45.124;34.195;9
+Klimovo;45.496;34.475;6
+#UA;Donetsk
+Klenivka;47.762;38.232;7
+Andriyivka-Klevtsove;48.049;36.590;7
+#UA;Ivano-Frankivsk
+Velykyi Kliuchiv;48.464;24.942;33
+#UA;Kyiv City
+Klov;50.435;30.538;180
+#UA;Kyiv Oblast
+Klavdiievo-Tarasove;50.584;30.011;47
+#UA;Luhansk
+Klenovyi;48.119;39.459;23
+#UA;Poltava
+Klymivka;49.321;35.125;9
+Klepachi;50.075;32.969;8
+Klepachi;49.871;33.307;6
+Kliusivka;49.340;34.364;6
+Kliushnykivka;50.132;33.429;5
+#UA;Rivne Oblast
+Klesiv;51.315;26.895;46
+Klevan;50.749;26.013;15
+#UA;Vinnytsia
+Klembivka;48.387;28.410;37
+#UA;Zakarpattia
+Kliucharky;48.419;22.643;26
+Klyachanovo;48.475;22.500;19
+Kliachanovo;48.466;22.669;19
+Klenovets’;48.507;22.762;12
+#US;Alaska
+Klawock;55.552;-133.096;8
+#US;California
+Klamath;41.527;-124.038;8
+#US;Washington
+Klahanie;47.571;-122.008;107
+#VN;Quang Tri
+Krông Klang;16.689;106.887;47
+#XK;Gjilan
+Klokot;42.371;21.374;26
+#XK;Pec
+Klina;42.622;20.578;80
+#ZA;Eastern Cape
+Klipplaat;-33.019;24.341;36
+#ZA;Western Cape
+Klapmuts;-33.811;18.864;92
+Kleinmond;-34.339;19.034;79
+Klawer;-31.776;18.625;75
+Klipheuwel;-33.701;18.699;27
+
+klgry;Calgary;CA
+klwn;Köln;DE
+klysma;Suez;EG
+klas kow;Glasgow;GB
+kloengkoeng;Klungkung;ID
+klbrkt;Kalaburagi;IN
+klkta;Kolkata;IN
+klkth;Kolkata;IN
+klkwth;Kolkata;IN
+klar;Kelar;IQ
+klmbw;Colombo;LK
+klanq;Klang;MY
+klagh;Klang;MY
+klaj;Klang;MY
+klam;Klang;MY
+klyman;Quelimane;MZ
+klaw;Callao;PE
+klkt;Gilgit;PK
+klausenburg;Cluj-Napoca;RO
+kloiznburg;Cluj-Napoca;RO
+klouz napoka;Cluj-Napoca;RO
+klujo;Cluj-Napoca;RO
+kluz;Cluj-Napoca;RO
+kluja napoka;Cluj-Napoca;RO
+klwj nabwka;Cluj-Napoca;RO
+klwj napwka;Cluj-Napoca;RO
+klwzh napwka;Cluj-Napoca;RO
+klwzh npwka;Cluj-Napoca;RO
+klwga;Kaluga;RU
+klmbws jwrjya;Columbus;US
+klmbws awhayw;Columbus;US
+klevalehnd;Cleveland;US
+kliulend;Cleveland;US
+klivelant;Cleveland;US
+klivland;Cleveland;US
+klivlend;Cleveland;US
+klebhilyanda;Cleveland;US
+klivhalanda;Cleveland;US
+klyfland;Cleveland;US
+klywlnd;Cleveland;US
+klradw aspryngz;Colorado Springs;US

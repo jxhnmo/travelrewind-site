@@ -1,0 +1,55 @@
+#CZ;Central Bohemia
+Mnichovo Hradiště;50.527;14.971;91
+Mníšek pod Brdy;49.867;14.262;64
+Mnichovice;49.936;14.709;23
+#CZ;Liberec Region
+Mníšek;50.832;15.056;18
+#ID;East Nusa Tenggara
+Mnelalete;-9.886;124.311;0
+Mnelabano;-9.713;124.669;0
+#KM;Grande Comore
+Mnoungou;-11.518;43.374;10
+#MA;Marrakesh-Safi
+M'Nabha;31.867;-8.182;13
+#PL;Lesser Poland
+Mników;50.060;19.726;12
+#PL;Silesia
+Mnich;49.889;18.807;35
+#PL;Łódź Voivodeship
+Mniszków;51.370;20.039;5
+#PL;Świętokrzyskie
+Mniów;51.012;20.484;19
+#RU;Khabarovsk
+Mnogovershinnyy;53.934;139.930;27
+#RU;Moscow
+Khoroshëvo-Mnevniki;55.784;37.471;1590
+#RU;Primorye
+Mnogoudobnoye;43.468;132.466;13
+#SK;Košice Region
+Mníšek nad Hnilcom;48.804;20.805;18
+#SK;Trenčín Region
+Mnichova Lehota;48.836;18.061;12
+#ZA;Eastern Cape
+Khaya Mnandi;-33.826;25.454;55
+
+mnngw angwla;Menongue;AO
+mnwngh;Menongue;AO
+mnaws;Manaus;BR
+mnsk;Minsk;BY
+mnyzals;Manizales;CO
+mnichov;Munich;DE
+mnichow;Munich;DE
+mnsngldbk;Mönchengladbach;DE
+mnhyym;Mannheim;DE
+mnswrh;Al Mansurah;EG
+mnswrt;Al Mansurah;EG
+mngpex liye;Montpellier;FR
+mnchstr;Manchester;GB
+mnchystyr;Manchester;GB
+mnz str;Manchester;GB
+mnglwr;Mangaluru;IN
+mnila;Manila;PH
+mnylh;Manila;PH
+mngwra;Mingora;PK
+mnyapwls;Minneapolis;US
+mnhtn;Manhattan;US

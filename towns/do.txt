@@ -1,0 +1,3283 @@
+#AE;Dubai
+Downtown Dubai;25.194;55.278;132
+#AF;Baghlan
+Dōshī;35.609;68.685;0
+#AF;Balkh
+Dowlatābād;36.988;66.821;0
+#AF;Faryab
+Dowlatābād;36.433;64.921;0
+#AF;Ghowr
+Dowlatyār;34.551;65.793;0
+#AF;Kunduz
+Dowr-e Rabāţ;36.691;68.791;0
+#AF;Laghman
+Dowlat Shāh;34.950;70.071;0
+#AL;Berat County
+Donofrosë;40.743;19.789;7
+#AM;Armavir
+Doghs;40.222;44.272;15
+#AM;Tavush
+Dovegh;41.184;45.028;5
+#AO;Huíla
+Dongo;-14.595;15.719;0
+#AO;Malanje
+Dombo wa Zanga;-8.556;15.886;0
+#AR;Buenos Aires
+Coronel Dorrego;-38.719;-61.288;118
+Open Door;-34.491;-59.075;50
+Domselaar;-35.072;-58.288;48
+#AR;Chubut
+Dolavón;-43.307;-65.707;29
+#AR;Cordoba
+San José de la Dormida;-30.356;-63.950;57
+#AR;Entre Rios
+Villa Domínguez;-31.986;-58.962;19
+#AR;La Pampa
+Doblas;-37.150;-64.012;19
+#AR;Mendoza
+La Dormida;-33.347;-67.917;35
+#AR;Misiones
+Dos de Mayo;-27.020;-54.685;145
+Dos Arroyos;-27.699;-55.252;31
+Dos Hermanas;-26.293;-53.756;29
+#AR;Santiago del Estero
+Colonia Dora;-28.600;-62.952;24
+#AT;Burgenland
+Donnerskirchen;47.894;16.646;19
+Dörfl im Burgenland;47.483;16.483;5
+#AT;Carinthia
+Döbriach;46.780;13.657;13
+#AT;Lower Austria
+Hainburg an der Donau;48.146;16.945;71
+Ybbs an der Donau;48.167;15.083;44
+Orth an der Donau;48.145;16.701;23
+Stein an der Donau;48.402;15.581;20
+Muckendorf an der Donau;48.332;16.155;12
+Haslau an der Donau;48.117;16.717;9
+Höflein an der Donau;48.350;16.275;8
+Emmersdorf an der Donau;48.241;15.337;8
+Dobermannsdorf;48.604;16.821;7
+Sankt Peter in der Au Dorf;48.054;14.641;7
+Dobersberg;48.915;15.322;7
+Dorf Au;48.067;15.464;7
+Krummnußbaum an der Donauuferbahn;48.216;15.166;6
+Dörfl;48.017;15.597;5
+Mannsdorf an der Donau;48.152;16.665;3
+Marbach an der Donau;48.217;15.150;3
+Dorfstetten;48.326;14.982;0
+#AT;Salzburg
+Dorfgastein;47.242;13.102;10
+Dorfwerfen;47.459;13.206;9
+Dorfheim;47.434;12.836;8
+Dorfbeuern;48.017;13.017;3
+#AT;Styria
+Donawitz;47.380;15.065;33
+Dörfla;47.000;15.467;10
+Dobl;46.947;15.376;9
+Dobldorf;46.950;15.367;8
+Gleichenberg Dorf;46.883;15.900;6
+Donnersbach;47.461;14.130;3
+#AT;Tyrol
+Dölsach;46.828;12.845;10
+#AT;Upper Austria
+Doppl;48.248;14.254;31
+Aschach an der Donau;48.365;14.020;19
+Luftenberg an der Donau;48.275;14.413;16
+Dörfl;48.012;13.655;12
+Feldkirchen an der Donau;48.345;14.051;11
+Au an der Donau;48.229;14.583;9
+Dorf;47.902;13.945;7
+Dörnbach;48.282;14.204;7
+Kirchberg ob der Donau;48.444;13.938;4
+Doppl;48.282;14.569;1
+#AT;Vienna
+Donaustadt;48.233;16.460;1870
+Döbling;48.250;16.333;754
+#AT;Vorarlberg
+Doren;47.493;9.880;10
+#AU;Australian Capital Territory
+Downer;-35.245;149.145;36
+#AU;New South Wales
+Doonside;-33.767;150.867;134
+Five Dock;-33.867;151.129;92
+Kiama Downs;-34.633;150.855;49
+Double Bay;-33.878;151.244;47
+Dover Heights;-33.871;151.279;38
+Werrington Downs;-33.742;150.728;32
+Dolls Point;-33.993;151.145;16
+Dora Creek;-33.081;151.497;16
+Douglas Park;-34.185;150.714;13
+Windsor Downs;-33.659;150.811;12
+Dorrigo;-30.341;152.714;12
+Dondingalong;-31.133;152.751;7
+Dolans Bay;-34.067;151.128;6
+#AU;Northern Territory
+Douglas-Daly;-13.800;131.352;5
+#AU;Queensland
+Murrumba Downs;-27.267;153.011;105
+Sippy Downs;-26.718;153.055;102
+Douglas;-19.324;146.752;85
+Bridgeman Downs;-27.355;152.994;83
+Doolandella;-27.613;152.985;48
+Karana Downs;-27.549;152.807;38
+Port Douglas;-16.484;145.467;36
+Doonan;-26.440;152.992;34
+Regency Downs;-27.534;152.440;23
+Doomadgee;-17.944;138.827;15
+Alton Downs;-23.300;150.350;12
+Donnybrook;-27.005;153.067;6
+#AU;South Australia
+Salisbury Downs;-34.768;138.622;59
+Christie Downs;-35.130;138.496;52
+Elizabeth Downs;-34.700;138.691;50
+Roxby Downs;-30.563;136.895;46
+Noarlunga Downs;-35.150;138.504;38
+Surrey Downs;-34.800;138.712;32
+Dover Gardens;-35.024;138.537;28
+Seaview Downs;-35.037;138.538;26
+#AU;Tasmania
+Dodges Ferry;-42.853;147.623;24
+Dover;-43.314;147.015;8
+Don;-41.175;146.319;6
+#AU;Victoria
+Doncaster East;-37.788;145.149;309
+Doreen;-37.600;145.150;271
+Doncaster;-37.788;145.124;250
+Carrum Downs;-38.100;145.172;220
+Docklands;-37.815;144.951;155
+Donvale;-37.789;145.175;126
+Keilor Downs;-37.723;144.808;99
+Doveton;-37.993;145.239;96
+Donald;-36.369;142.981;15
+Don Valley;-37.736;145.592;6
+Bonnie Doon;-37.017;145.867;5
+#AU;Western Australia
+Doubleview;-31.896;115.782;82
+Wembley Downs;-31.912;115.774;62
+Donnybrook;-33.571;115.824;27
+Dongara;-29.238;114.927;14
+Darling Downs;-32.194;115.992;12
+#AZ;Fuzuli District
+Dordunju Zobujug;39.570;47.402;16
+#AZ;Tovuz District
+Dondar Quşçu;40.954;45.619;35
+#AZ;Şǝmkir
+Dollyar-Dzhagir;40.882;46.037;50
+#BA;Federation of B&H
+Donji Vakuf;44.144;17.400;80
+Orahovica Donja;44.653;18.370;56
+Donja Mahala;45.043;18.670;56
+Dobrinje;44.050;18.120;40
+Dubrave Donje;44.481;18.697;38
+Donja Međiđa;44.802;18.405;38
+Vukovije Donje;44.462;18.749;35
+Donja Dubica;45.076;18.410;35
+Dobrnja;44.580;18.579;20
+Pasci Donji;44.503;18.655;11
+Grabovica Donja;44.549;18.712;11
+Obodnica Donja;44.612;18.640;10
+Dokanj;44.597;18.693;10
+Domaljevac;45.061;18.586;0
+Dobratići;44.378;17.414;0
+#BA;Srpska
+Dobrljin;45.151;16.479;36
+Donji Žabar;44.943;18.647;12
+Donja Trnova;44.658;19.102;12
+Donja Lupljanica;44.912;17.861;7
+Donji Smrtići;44.967;17.762;7
+Donji Dubovik;44.890;16.325;0
+#BE;Flanders
+Donk;50.939;5.137;18
+Dormaal;50.808;5.099;8
+#BE;Wallonia
+Grez-Doiceau;50.739;4.698;124
+Dottignies;50.733;3.300;83
+Doische;50.134;4.735;27
+Donceel;50.648;5.320;27
+Dolembreux;50.538;5.626;16
+Dongelberg;50.703;4.820;6
+Dochamps;50.234;5.623;6
+Dorinne;50.315;4.976;5
+#BG;Pleven
+Dolni Dabnik;43.400;24.433;53
+Dolna Mitropolia;43.467;24.533;35
+#BG;Smolyan
+Dospat;41.645;24.159;28
+#BG;Sofia
+Dolna Banya;42.311;23.765;50
+#BG;Varna
+Dolni Chiflik;42.993;27.716;72
+#BG;Vratsa
+Dolna Kremena;43.167;23.733;5
+#BQ;Bonaire
+Dorp Antriol;12.166;-68.270;38
+Dorp Nikiboko;12.144;-68.261;35
+Dorp Rincon;12.238;-68.331;19
+Dorp Tera Kora;12.137;-68.260;12
+#BR;Alagoas
+Dois Riachos;-9.393;-37.101;99
+#BR;Bahia
+Serra Dourada;-12.761;-43.950;171
+Dom Basílio;-13.760;-41.771;119
+São Domingos;-11.466;-39.526;84
+Dom Macedo Costa;-12.905;-39.193;44
+#BR;Espírito Santo
+Água Doce do Norte;-18.547;-40.979;120
+São Domingos do Norte;-19.145;-40.622;86
+Dores do Rio Preto;-20.689;-41.845;69
+#BR;Goiás
+São Domingos;-13.398;-46.318;97
+Cachoeira Dourada;-18.492;-49.475;78
+Doverlândia;-16.720;-52.319;70
+Aparecida do Rio Doce;-18.299;-51.145;29
+#BR;Maranhão
+Água Doce do Maranhão;-2.841;-42.112;121
+São Domingos do Azeitão;-6.813;-44.644;80
+Luís Domingues;-1.327;-45.898;72
+São Raimundo do Doca Bezerra;-5.105;-45.077;56
+#BR;Mato Grosso
+Dom Aquino;-15.810;-54.921;79
+Conquista d'Oeste;-14.541;-59.541;39
+Figueirópolis dOeste;-15.445;-58.740;31
+Vale de São Domingos;-15.298;-59.067;29
+Glória d’Oeste;-15.769;-58.310;29
+Serra Nova Dourada;-12.091;-51.400;19
+#BR;Mato Grosso do Sul
+Dois Irmãos do Buriti;-20.680;-55.296;111
+Douradina;-22.040;-54.613;56
+Glória de Dourados;-22.416;-54.230;0
+#BR;Minas Gerais
+Lagoa Dourada;-20.914;-44.078;128
+Dores do Indaiá;-19.463;-45.602;126
+Alto Rio Doce;-21.026;-43.411;109
+Dores de Campos;-21.109;-44.023;100
+Espírito Santo do Dourado;-22.046;-45.951;66
+Abadia dos Dourados;-18.486;-47.403;63
+Dona Euzébia;-21.316;-42.811;61
+São Domingos das Dores;-19.527;-42.011;56
+Dom Silvério;-20.160;-42.968;52
+Dores de Guanhães;-19.058;-42.929;50
+Dores do Turvo;-20.976;-43.189;50
+Dom Cavati;-19.374;-42.106;49
+Dom Joaquim;-18.967;-43.256;49
+Dom Bosco;-16.652;-46.271;37
+Dom Viçoso;-22.254;-45.161;31
+Pedra Dourada;-20.830;-42.154;28
+Rio Doce;-20.245;-42.896;25
+Cachoeira Dourada;-18.515;-49.501;23
+Douradoquara;-18.431;-47.609;18
+Doresópolis;-20.287;-45.903;15
+#BR;Paraná
+Itapejara d’Oeste;-25.966;-52.816;123
+São Jorge d'Oeste;-25.706;-52.918;94
+Douradina;-23.381;-53.292;92
+Doutor Camargo;-23.556;-52.218;63
+Pérola d'Oeste;-25.825;-53.741;62
+Doutor Ulysses;-24.568;-49.420;57
+Coronel Domingos Soares;-26.228;-52.032;56
+Diamante d’Oeste;-24.945;-54.104;46
+Rancho Alegre d'Oeste;-24.307;-52.954;26
+#BR;Paraíba
+Dona Inês;-6.604;-35.627;104
+São Domingos;-6.816;-37.942;26
+São Domingos do Cariri;-7.636;-36.433;26
+#BR;Pará
+Dom Eliseu;-4.297;-47.552;0
+#BR;Piauí
+Dom Inocêncio;-9.005;-41.975;92
+Dom Expedito Lopes;-6.959;-41.641;63
+Domingos Mourão;-4.254;-41.270;41
+#BR;Rio Grande do Norte
+Doutor Severiano;-6.094;-38.375;70
+#BR;Rio Grande do Sul
+Cacique Doble;-27.770;-51.660;46
+Doutor Maurício Cardoso;-27.506;-54.361;45
+Dois Lajeados;-28.983;-51.843;31
+Dona Francisca;-29.622;-53.357;31
+São Domingos do Sul;-28.531;-51.888;28
+Dom Pedro de Alcântara;-29.369;-49.850;26
+Dois Irmãos das Missões;-27.659;-53.531;21
+Doutor Ricardo;-29.086;-51.992;19
+#BR;Rondônia
+Alvorada d'Oeste;-11.341;-62.286;131
+Santa Luzia d'Oeste;-11.908;-61.779;74
+São Felipe d'Oeste;-11.902;-61.502;53
+Alta Floresta d'Oeste;-11.929;-61.994;0
+São Domingos do Guaporé;-12.075;-64.027;0
+Machadinho d’Oeste;-9.425;-61.998;0
+#BR;Santa Catarina
+São Domingos;-26.558;-52.532;92
+Água Doce;-26.998;-51.556;65
+Dona Emma;-26.987;-49.723;42
+Doutor Pedrinho;-26.714;-49.483;36
+Mirim Doce;-27.196;-50.077;25
+Herval d’Oeste;-27.175;-51.492;0
+#BR;Sergipe
+São Domingos;-10.791;-37.568;103
+#BR;São Paulo
+Sao Domingos;-23.493;-46.748;889
+Estrela d'Oeste;-20.288;-50.401;94
+Palmeira d'Oeste;-20.416;-50.762;89
+Dobrada;-21.517;-48.394;88
+Dourado;-22.100;-48.318;81
+Aparecida d'Oeste;-20.449;-50.880;41
+Santa Rita d'Oeste;-20.144;-50.830;27
+Santa Clara d'Oeste;-20.094;-50.926;26
+Dolcinópolis;-20.123;-50.513;22
+Guarani d'Oeste;-20.075;-50.339;20
+#BR;Tocantins
+Dois Irmãos do Tocantins;-9.258;-49.064;64
+#BY;Homyel’ Voblasc’
+Dowsk;53.157;30.460;18
+#BY;Minsk
+Staryye Dorogi;53.040;28.267;107
+#BY;Vitebsk
+Dokshytsy;54.891;27.767;66
+#BZ;Belize District
+Double Head Cabbage;17.544;-88.558;6
+#BZ;Orange Walk District
+Douglas;18.235;-88.601;6
+#BZ;Toledo District
+Dolores;15.989;-89.211;7
+#CA;Alberta
+Douglasdale;50.939;-113.993;129
+Downtown;53.540;-113.499;124
+Dover;51.020;-113.993;108
+Downtown Commercial Core;51.047;-114.070;82
+Bonnie Doon;53.524;-113.466;44
+Downtown West End;51.047;-114.088;28
+Dovercourt;53.574;-113.559;20
+Donsdale;53.485;-113.635;12
+Bonavista Downs;50.942;-114.031;8
+#CA;British Columbia
+Downtown Vancouver;49.283;-123.119;620
+Victoria-Downtown;48.428;-123.361;463
+Chilliwack-Downtown;49.164;-121.959;314
+Downtown Eastside;49.282;-123.094;185
+Douglas-Gilpin;49.244;-122.982;102
+Historic Downtown;49.051;-122.293;99
+Douglas;49.102;-122.651;79
+Douglas;49.003;-122.736;39
+Dollarton;49.317;-122.950;27
+#CA;Manitoba
+Downtown Winnipeg;49.892;-97.149;684
+Point Douglas;49.913;-97.145;413
+Assiniboia Downs;49.881;-97.332;5
+#CA;New Brunswick
+Downtown Moncton;46.092;-64.785;78
+Downtown Dieppe;46.095;-64.744;67
+Douglas;45.994;-66.765;59
+Downtown Fredericton;45.962;-66.640;52
+Dorchester;45.902;-64.508;9
+Doaktown;46.557;-66.126;8
+#CA;Newfoundland and Labrador
+Downtown St. John's;47.561;-52.711;94
+Donovans;47.522;-52.836;53
+Donovan Terrace;47.535;-52.855;17
+Dover;48.867;-53.965;6
+#CA;Nova Scotia
+Downtown Halifax;44.648;-63.578;256
+Downtown Dartmouth;44.667;-63.566;63
+Dominion;46.217;-60.015;20
+Donkin;46.183;-59.865;5
+#CA;Ontario
+Dovercourt-Wallace Emerson-Junction;43.666;-79.439;366
+Downsview-Roding-CFB;43.733;-79.490;351
+Parkwoods-Donalda;43.755;-79.330;348
+Don Valley Village;43.783;-79.354;271
+Dorset Park;43.754;-79.282;250
+Doon South;43.378;-80.431;115
+Dorchester;42.983;-81.066;93
+University Downs;43.485;-80.495;40
+Downtown Cambridge;43.362;-80.313;31
+Napanee Downtown;44.248;-76.951;15
+Dowling;46.591;-81.339;15
+Lower Doon;43.393;-80.407;13
+#CA;Prince Edward Island
+Downtown Charlottetown;46.233;-63.127;55
+#CA;Quebec
+Dolbeau-Mistassini;48.879;-72.231;129
+Donnacona;46.680;-71.724;72
+Saint-Laurent-de-l'Île-d'Orléans;46.861;-71.005;15
+Saint-Donat-de-Montcalm;46.319;-74.222;12
+Sainte-Famille-de-l'Île-d'Orléans;46.967;-70.967;8
+Saint-Donat;48.496;-68.254;8
+#CA;Saskatchewan
+Downtown;52.126;-106.664;35
+#CG;Likouala
+Dongou;2.048;18.055;102
+#CH;Aargau
+Dottikon;47.384;8.240;31
+Schinznach Dorf;47.447;8.141;17
+#CH;Fribourg
+Domdidier;46.867;7.013;24
+Dompierre;46.852;6.991;7
+#CH;Grisons
+Domat;46.835;9.451;68
+Sils im Domleschg;46.700;9.454;8
+Donat;46.628;9.430;0
+#CH;Lucerne
+Doppleschwand;47.018;8.055;7
+#CH;Neuchâtel
+Dombresson;47.072;6.959;17
+#CH;Schaffhausen
+Dörflingen;47.706;8.722;9
+#CH;Solothurn
+Dornach;47.480;7.616;64
+#CH;Thurgau
+Märstetten-Dorf;47.593;9.069;26
+#CH;Valais
+Dorénaz;46.149;7.043;6
+#CH;Vaud
+Château-d'Oex;46.475;7.132;30
+#CH;Zurich
+Thalwil / Dorfkern;47.290;8.566;68
+Dietlikon / Dietlikon (Dorf);47.418;8.619;61
+Horgen / Horgen (Dorfkern);47.256;8.602;61
+Pfäffikon / Pfäffikon (Dorfkern);47.369;8.783;56
+Männedorf / Dorfkern;47.256;8.692;49
+Langnau / Langnau (Dorf);47.286;8.536;47
+Seuzach Dorf;47.536;8.732;40
+Rüti / Dorfzentrum, Südl. Teil;47.254;8.857;36
+Wettswil / Wettswil (Dorf);47.342;8.471;36
+Rümlang / Rümlang (Dorfkern);47.449;8.533;35
+Richterswil / Richterswil (Dorfkern);47.203;8.705;33
+Hausen am Albis / Hausen (Dorf);47.245;8.533;33
+Neftenbach / Dorf Neftenbach;47.528;8.665;32
+Rüti / Westlicher Dorfteil;47.255;8.845;31
+Embrach / Embrach (Dorfkern);47.504;8.595;30
+Volketswil / Volketswil (Dorf);47.390;8.691;27
+Au / Mittel-Dorf;47.243;8.646;26
+Wädenswil / Dorf (Wädenswil);47.229;8.672;26
+Kilchberg / Kilchberg (Dorfkern);47.320;8.543;22
+Tann / Tann (Dorfkern);47.265;8.850;21
+Erlenbach / links des Dorfbachs oberhalb Bahnlinie;47.300;8.602;17
+Wiesendangen / Wiesendangen (Dorf);47.522;8.790;16
+Dällikon / Dällikon (Dorf);47.440;8.438;16
+Küsnacht / Dorf;47.318;8.583;16
+Hittnau / Hittnau (Dorf);47.363;8.824;15
+Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie;47.307;8.603;15
+Wettswil / Ausser-Dorf;47.332;8.477;14
+Seuzach / Seuzach (Dorf);47.535;8.737;14
+Oberglatt / Oberglatt (Dorfkern);47.476;8.519;14
+Au / Unter-Dorf;47.247;8.633;12
+Dorf;47.239;8.736;12
+Richterswil / Dorfkern;47.207;8.706;12
+Nänikon / Nänikon (Dorfkern);47.371;8.693;12
+Niederglatt / Niederglatt (Dorfkern);47.491;8.500;11
+Kindhausen / Kindhausen (Dorf);47.406;8.683;11
+Mönchaltorf / Dorf;47.304;8.722;11
+Kollbrunn / Kollbrunn (Dorfkern);47.457;8.774;10
+Seuzach Dorf / Breite-Weid;47.533;8.734;10
+Seuzach Dorf / Hochgrüt-Scheidweg;47.530;8.731;10
+Aeugst / Aeugst (Dorf);47.269;8.485;10
+Rikon / Rikon (Dorfkern);47.446;8.798;8
+Weiach / Weiach (Dorfkern);47.556;8.439;8
+Hettlingen / Dorfkern;47.547;8.707;8
+Seuzach Dorf / Brandbüel;47.537;8.742;8
+Erlenbach / links des Dorfbachs unterhalb Bahnlinie;47.301;8.595;7
+Uitikon / Uitikon (Dorfkern);47.371;8.453;6
+Erlenbach / rechts des Dorfbachs unterhalb Bahnlinie;47.305;8.590;6
+Marthalen / Dorfkern;47.626;8.650;6
+Bückler-Dörnler;47.508;8.515;6
+Dorf;47.573;8.648;5
+Seuzach Dorf / Pünten-Ifang;47.537;8.729;5
+#CI;Abidjan Autonomous District
+Abadjin-Doumé;5.310;-4.147;19
+#CI;Bas-Sassandra District
+Dotou;4.826;-6.925;40
+Doulayéko;4.814;-6.427;25
+Doboko;5.697;-6.231;16
+#CI;Comoé District
+Doudoukro;5.338;-3.328;5
+#CI;Goh-Djiboua
+Dougodou;5.301;-5.351;83
+Donsohouo;6.450;-5.696;53
+Dogozo;5.693;-5.052;48
+Dougbafra;6.345;-5.401;45
+Doukouyo;5.842;-5.971;45
+Dodianyoa;6.033;-5.971;38
+Douaville;6.118;-5.300;36
+Dondi;6.315;-5.665;34
+Donhio;5.895;-5.917;26
+Brabodougou Douzarékro;5.798;-5.298;24
+Doumbaro;5.758;-5.420;22
+Dousséba;6.114;-5.677;19
+Doubo;6.029;-5.340;14
+Dodougnoa;6.019;-5.801;14
+Dobrépa;6.209;-5.881;12
+#CI;Lacs District
+Ngata Dorikro;7.288;-5.152;38
+Donguikro;7.527;-4.003;11
+Dondoni;7.663;-4.208;10
+#CI;Lagunes District
+Dokpodon;5.190;-5.451;147
+Dongbo;5.408;-4.832;29
+Dodokoi;6.212;-4.008;20
+Aké-Douanier;6.097;-4.431;8
+Donkoi;5.616;-3.953;6
+#CI;Montagnes
+Douagué;7.479;-7.133;120
+Doumbiadougou;6.603;-7.319;86
+Doké;6.593;-8.112;71
+Domobly;6.532;-7.574;66
+Douékpé;7.136;-7.328;55
+Dompleu;7.348;-7.538;34
+Douandrou;6.534;-7.915;31
+Douleu;7.176;-7.804;29
+Douongopleu;7.638;-8.030;28
+Douapleu;7.489;-8.061;24
+Douatouo;7.165;-8.259;24
+Douédy;7.359;-7.310;22
+Doué;7.812;-7.649;21
+Douélé;7.212;-7.580;20
+Dohouba;6.800;-8.325;15
+Bofésso Douma;7.555;-7.532;15
+Douéné;7.542;-7.319;13
+Dohoupleu;6.647;-8.347;13
+Dopleu;6.824;-8.314;13
+Douéleu;6.960;-8.306;11
+Douagéré;7.688;-7.321;10
+Nata Dosseupleu;6.910;-8.294;10
+Doyagouiné;7.229;-7.519;9
+Dougouéleu;7.306;-8.158;9
+Dopleu I;7.097;-8.206;8
+Douéleu;6.679;-8.391;7
+Doualéba;7.816;-7.558;7
+Doho;6.618;-8.402;7
+Doualeu;7.340;-8.369;7
+Douéleu;6.879;-8.204;6
+Douhozon;6.532;-8.334;6
+Doyagouen;7.429;-7.434;6
+Dozéré;7.525;-7.449;5
+#CI;Sassandra-Marahoue
+Domangbeu;6.985;-7.019;44
+Doufla;7.457;-6.741;43
+Dorifla;7.525;-5.888;23
+Douanzra;7.403;-6.219;23
+Doboua;6.863;-6.532;20
+Dobia;6.501;-6.668;8
+Dohouan;6.554;-6.585;5
+#CI;Savanes District
+Douasso;10.089;-6.664;41
+Donakakaha;9.632;-5.469;31
+Dohiriguékaha;9.464;-5.403;25
+Dougba;10.273;-6.409;21
+Doulourovogo;9.654;-5.483;12
+Doubasso;10.694;-6.251;8
+Doforonvogo;9.411;-5.803;8
+#CI;Vallée du Bandama District
+Dousoulékana;8.907;-5.137;11
+Douadori;8.183;-4.100;7
+Ando-Dougba;7.267;-5.344;7
+Douakankro;7.606;-4.949;6
+Dori Sakassou;7.701;-5.561;5
+#CI;Woroba
+Dô;8.192;-7.270;16
+Dolla;7.954;-7.567;15
+Dobadougou;8.067;-6.158;13
+Sagoura-Dougoula;7.827;-7.021;13
+Dourougbé;8.439;-6.968;11
+Dougbé;8.891;-7.786;6
+Douna;8.095;-6.545;5
+#CI;Yamoussoukro
+Dougounoukouadiokro;6.834;-5.346;24
+#CI;Zanzan District
+Donvagne;8.202;-3.239;29
+Dougoutiguidougou;7.983;-3.397;23
+Doumorossi;7.590;-3.500;14
+Dokanou;7.583;-3.305;14
+Dorodioro;7.895;-3.718;13
+Krébio-Domiambra;7.780;-2.865;7
+#CL;O'Higgins Region
+Doñihue;-34.226;-70.965;75
+#CL;Valparaiso
+Santo Domingo;-33.636;-71.627;67
+#CM;East
+Doumé;4.233;13.450;56
+Abong Doum;3.983;13.150;6
+#CN;Anhui
+Donghe;30.979;118.456;0
+Dongchong;31.020;119.377;0
+Dongjiang Matoukou;31.598;118.453;0
+Dougou;31.358;118.014;0
+Dongxia;31.168;119.090;0
+Dongting;30.872;119.520;0
+Donglinxi;29.676;118.292;0
+#CN;Beijing
+Dongba;39.962;116.553;0
+Dongfeng;39.937;116.499;0
+Dongxiaokou;40.057;116.403;0
+Dongshaoqu;40.289;116.957;0
+Donggaocun;40.107;117.112;0
+#CN;Chongqing
+Dōngxī Zhèn;30.272;108.068;93
+Dong’an;31.778;109.086;68
+Donglu;31.089;109.040;0
+Dongcheng;29.848;106.073;0
+#CN;Fujian
+Dongdai;26.244;119.616;82
+Dongyuan;24.917;118.752;61
+Dongling;24.983;118.898;40
+Donghu;26.235;119.514;34
+Dongchongcun;26.540;119.833;24
+Dongzhang;25.712;119.246;0
+Dongyou;27.163;118.631;0
+Dongxiao;25.029;117.008;0
+Dongshi;24.665;118.456;0
+Dongqiao;26.371;118.891;0
+Dongping;27.429;118.638;0
+Dongliu;25.144;115.989;0
+Dongfeng;27.102;118.496;0
+Donghan;25.432;119.606;0
+Dongyingcun;23.689;117.386;0
+Dongpu;23.886;117.116;0
+Dongkeng;23.950;117.383;0
+Dongyang;25.914;118.641;0
+Dongping;25.306;118.333;0
+Donglin;23.838;117.615;0
+Dongyuan;27.213;119.896;0
+Dongxiang;25.595;119.882;0
+Dongjie;26.088;119.294;0
+Dongjiao;25.268;119.167;0
+Donghai;25.276;118.917;0
+Dongguan;25.295;118.359;0
+#CN;Gansu
+Douping;33.517;105.465;128
+Dongshan;33.761;104.434;106
+Douba;33.257;105.468;57
+Dongdong;39.500;98.667;0
+Dongbatu;40.063;95.706;0
+Dongba;40.173;99.003;0
+Dongle;38.827;100.798;0
+Donghua;35.215;106.653;0
+Dongtan;37.861;101.806;0
+Dongdajie;37.927;102.634;0
+#CN;Guangdong
+Dongchong;22.524;114.030;63
+Doushan;22.063;112.832;0
+Doumen;22.234;113.191;0
+Dongyuan;23.512;116.130;0
+Dongtang;25.081;113.631;0
+Dongshui;24.256;115.173;0
+Dongshi;24.679;115.948;0
+Dongshan;21.035;110.392;0
+Dongping;21.739;112.217;0
+Dongli;23.561;116.812;0
+Dongli;20.792;110.361;0
+Dongjian;21.037;110.495;0
+Dongbei;24.992;112.296;0
+Dong’an;22.130;110.951;0
+Dongcheng;22.686;112.319;0
+Dongfeng;22.690;113.245;0
+Dongyong;22.887;113.456;0
+Dongkeng;22.989;113.941;0
+Dongcheng;21.882;112.010;0
+Dongcheng;22.246;112.381;0
+Dongba;22.940;111.752;0
+Dongshan;21.667;110.645;0
+Dongsheng;22.622;113.289;0
+Dongyong;22.796;115.426;0
+Donggang;22.987;115.934;0
+Dongjiao;23.082;113.218;0
+Dongping;24.744;113.188;0
+Dongshan;23.909;116.929;0
+Dongfeng;23.541;116.682;0
+Dongkeng;23.276;115.712;0
+Donglong;23.009;116.283;0
+Dongzhen;22.380;110.939;0
+Dongcheng;23.335;112.722;0
+Dongcheng;23.732;113.058;0
+Dongzhou;22.713;115.527;0
+Dongpu;23.752;114.693;0
+Dongsha;23.068;113.250;0
+Dongcheng;23.045;113.785;0
+Donghuan;22.945;113.368;0
+Donghua;24.231;113.665;0
+Dongqu;22.517;113.404;0
+#CN;Guangxi
+Donglan;24.514;107.373;0
+#CN;Guizhou
+Donghua;28.080;108.088;0
+Donghuang;28.333;106.216;0
+#CN;Hainan
+Dongshan;19.752;110.233;0
+Dongjiao;19.577;110.856;0
+Dong’ao;18.716;110.396;0
+Dongying;20.053;110.413;0
+Donglu;19.739;110.678;0
+Dongge;19.660;110.845;0
+Dongyin;19.961;109.643;0
+Donghe;19.051;108.938;0
+#CN;Hebei
+Donghuishe;38.253;114.089;0
+Dongguang;37.887;116.535;0
+Dongwangpo;38.448;114.128;0
+Donghoufang;38.182;114.898;0
+Dongluqiao;36.681;115.341;0
+#CN;Heilongjiang
+Dongyang;48.012;124.247;0
+Dongxing;47.268;125.030;0
+Dongxing;46.380;127.865;0
+Dongsheng;48.233;126.660;0
+Dongjingcheng;44.114;129.210;0
+Dongfeng;47.410;127.105;0
+Donglin;47.505;127.020;0
+Dongsheng;47.004;126.885;0
+Dongfu;46.662;127.011;0
+Dongjin;46.740;127.209;0
+Dongfeng;46.820;130.395;0
+Dongshan;47.336;130.309;0
+Dongfanghong;47.332;130.331;0
+Dongming;47.575;130.841;0
+Dong’an;44.579;129.619;0
+Dongpaizi;44.912;84.474;0
+#CN;Henan
+Donggaohuang;33.758;113.364;0
+Dongzhou;33.784;112.807;0
+Dongwang;38.587;114.849;0
+#CN;Hubei
+Douhudi;30.061;112.224;0
+Dongshi;30.409;111.704;0
+Dongqiao;31.193;112.831;0
+Dongjin;32.025;112.225;0
+Donggong;31.326;111.831;0
+Dougang;31.040;113.851;0
+Doushan;31.202;114.003;0
+Dongcheng;30.351;112.188;0
+Dongshan;30.776;114.014;0
+Dongfenglu;30.093;114.964;0
+Dongsheng;29.717;112.523;0
+Dongchengyuan;30.347;113.909;0
+Dongzhong;30.774;113.431;0
+Dongmafang;30.919;113.696;0
+Dongxiang;32.121;112.484;0
+Dongxin;31.703;114.208;0
+#CN;Hunan
+Zhaishi Miaozu Dongzuxiang;26.501;110.044;38
+Dongshan Dongzuxiang;26.595;109.897;14
+Doumuhu;28.949;111.629;0
+Dongyueguan;29.560;111.036;0
+Dongxi;29.142;110.825;0
+Dongping;28.377;111.208;0
+Dongkou;27.053;110.536;0
+Dongjing;28.087;113.029;0
+Dongtang;28.777;112.969;0
+Dongmaku;28.432;109.566;0
+Dongmen;25.524;111.609;0
+Dongtian;25.149;111.649;0
+Dongjiao;29.021;111.710;0
+Dongjiang;29.034;111.747;0
+Dongtundu;28.184;113.032;0
+#CN;Inner Mongolia
+Donghe;40.566;110.020;4842
+Dolod;44.500;121.450;0
+Dongtucheng;41.119;111.261;0
+Dongmugou;39.857;111.476;0
+Donghongsheng;41.332;110.884;0
+#CN;Jiangsu
+Dougou;34.283;119.117;0
+Dongzhu;31.335;120.401;0
+Dongxing;31.982;120.161;0
+Dongshan;31.083;120.403;0
+Dongshe;32.097;121.181;0
+Dongshan;31.956;118.833;0
+Donggou;32.272;118.990;0
+Dongchen;32.402;120.640;0
+Dongbeitang;31.634;120.354;0
+Dongbang;31.648;120.926;0
+Dongba;31.298;119.054;0
+Donghai;31.768;121.871;0
+Dongyuan;31.980;121.728;0
+Dongjiao;32.503;119.934;0
+Dongzaogang;32.090;121.487;0
+#CN;Jiangxi
+Dongshanba;26.741;116.060;0
+Dongshan;25.794;114.543;0
+Dongping;27.310;116.683;0
+Dongjia;28.274;115.510;0
+Dongguan;27.827;116.460;0
+Donggu;26.725;115.391;0
+Donggang;28.937;114.226;0
+Dongcun;26.363;115.552;0
+Dongbei;27.210;116.131;0
+Dongtou;25.307;115.910;0
+Dongtuan;28.391;117.849;0
+Dongxin;28.589;115.828;0
+Dongyuan;28.770;116.449;0
+Dongyangzhen;28.871;115.637;0
+Dongsheng;29.830;116.696;0
+Dongxi;29.136;117.013;0
+Dongbian;27.777;115.126;0
+Dongcun;28.014;114.815;0
+Donglin;29.234;114.538;0
+Dongshao;26.940;116.004;0
+#CN;Jilin
+Dongjiang;42.649;128.100;0
+Dongshengyong;42.809;129.500;0
+Dongping;46.089;123.276;0
+Dongguang;43.291;129.807;0
+Donggang;42.162;127.486;0
+Dongbeicha;41.737;127.288;0
+Donglai;41.652;126.144;0
+Dongchang;41.698;125.922;0
+Dongji;42.900;125.129;0
+Dongliao;42.924;124.986;0
+#CN;Liaoning
+Dongshangen;40.376;119.772;0
+Dongfeng;40.975;122.266;0
+Dongsi;40.897;122.630;0
+Dongyingfang;41.220;124.523;0
+Dongzhou;41.864;124.038;0
+Dongsheng;42.652;123.131;0
+Dongguantun;42.692;123.349;0
+Dongcheng;40.405;122.372;0
+#CN;Ningxia
+Dongjiao;36.005;106.289;0
+#CN;Qinghai
+Domba;32.311;95.585;0
+Donggou;35.904;101.509;0
+Dongxia;37.038;101.789;0
+Dogarmo;35.067;101.813;0
+Dongke;36.335;99.667;0
+Dongqinggou;34.524;99.968;0
+Dongfeng;34.090;96.227;0
+Dongxia;36.682;101.326;0
+#CN;Shaanxi
+Doucun;34.748;109.180;0
+Doumen;34.217;108.753;0
+Doujia;34.797;108.300;0
+Dongwu;34.799;108.529;0
+Dongjiahe;34.962;108.997;0
+Dongchen;35.001;109.807;0
+Dongda;34.044;108.768;0
+Dongyang;34.384;109.628;0
+Dongshangguan;34.730;109.216;0
+Dongyang;34.928;109.630;0
+Dongjiahe;34.586;107.359;0
+Zhongshan Donglu;34.380;107.146;0
+Dongguan;33.780;106.106;0
+Donghuanggou;33.104;106.228;0
+#CN;Shandong
+Donglai;37.647;120.523;0
+Dongping;35.935;116.444;0
+Dongming Chengguanzhen;35.291;115.090;0
+Dongshan;36.963;122.440;0
+Dongjiang;37.625;120.512;0
+Dongping;36.499;117.996;0
+#CN;Shanghai
+Dongjing;31.087;121.263;0
+#CN;Shanxi
+Dongshentou;39.387;112.580;0
+Dongzhao;37.694;112.848;0
+Dongzhai;38.809;112.098;0
+Dongmafang;38.681;112.324;0
+Donghu;39.094;112.113;0
+Donghenan;39.382;114.044;0
+Dongguan;39.017;111.127;0
+Dongcun;38.294;111.704;0
+Donggaocun;35.602;111.292;0
+Dongqu;37.920;112.200;0
+#CN;Sichuan
+Dongxi;32.066;106.248;40
+Dongsheng;30.574;103.921;0
+Dongyu;32.312;106.820;0
+#CN;Tianjin
+Dongditou;39.266;117.373;59
+Dongnigu;39.017;117.444;44
+Dong’erying;39.958;117.279;26
+Dongzhaogezhuang;39.949;117.370;16
+Dongtazhuang;39.894;117.337;14
+Dongjituo;39.422;117.574;14
+Dongshigu;39.879;117.330;9
+Dongxin;39.142;117.271;0
+Donghai;39.052;117.247;0
+#CN;Tibet
+Dongxi;28.649;89.120;0
+Domartang;30.939;94.689;0
+Dobjoi;29.533;89.061;0
+Douyu;28.407;92.985;0
+Dopozhang;29.317;91.685;0
+Dongla;29.075;90.746;0
+#CN;Xinjiang
+Dongmazar;43.831;81.851;119
+Dolati;46.011;83.656;0
+Dongwan;44.064;85.803;0
+Donggong Cilao;41.200;110.432;0
+Dongshengyong;41.042;110.107;0
+#CN;Yunnan
+Donghe;22.924;100.069;148
+Dongchuan;25.477;101.285;0
+Dongwang;28.561;99.744;0
+Doushaguan;28.048;104.127;0
+#CN;Zhejiang
+Doumen;30.098;120.593;0
+Dongzha;30.761;120.786;0
+Dongsha;30.314;122.141;0
+Dongpu;30.056;120.531;0
+Dongkengkou;29.056;118.143;0
+Dongkeng;27.796;119.711;0
+Donghu;30.026;120.608;0
+Dongguan;30.012;120.814;0
+Dongcheng;28.929;121.270;0
+Dongshan;29.303;118.543;0
+Donggao;28.381;120.805;0
+Doumen;28.201;120.832;0
+Dongwu;29.809;121.722;0
+Donghui;29.850;119.278;0
+Donglu;29.025;118.534;0
+Dongwu;29.234;118.548;0
+Dong’an;28.983;118.657;0
+Dongxi;27.424;119.960;0
+Dongshandi;29.125;118.649;0
+Dongqianhu;29.791;121.632;0
+Dongjiao;29.875;121.587;0
+Dongqiao;29.781;121.403;0
+Dongqiao;30.076;119.583;0
+Dongzhou;30.078;119.985;0
+Dongji;30.196;122.681;0
+Dongcheng;28.894;120.040;0
+Dongdu;28.620;120.054;0
+Dongfang;28.754;120.165;0
+Dongcheng;28.647;121.271;0
+Dongyuan;28.319;120.232;0
+#CO;Antioquia
+Donmatías;6.486;-75.395;142
+Santo Domingo;6.473;-75.165;124
+#CO;Chocó
+Santa Genoveva de Docordó;4.258;-77.365;14
+#CO;Meta Department
+El Dorado;2.774;-72.868;10
+El Dorado;3.739;-73.835;0
+#CO;Putumayo Department
+La Dorada;0.343;-76.911;72
+#CO;Tolima Department
+Doima;4.427;-74.975;28
+Dolores;3.539;-74.898;0
+#CO;Valle del Cauca Department
+El Dovio;4.508;-76.236;79
+#CR;Heredia Province
+Santo Domingo;10.064;-84.155;57
+#CV;Ribeira Grande
+Fajã de Domingas Bento;17.153;-25.071;6
+#CV;São Domingos
+São Domingos;15.024;-23.562;30
+#CW;
+Dorp Soto;12.277;-69.112;22
+#CY;Nicosia
+Ágios Dométios;35.173;33.340;129
+#CZ;Carlsbad Region
+Dolní Rychnov;50.165;12.645;13
+Dolní Žandov;50.018;12.551;12
+#CZ;Central Bohemia
+Dobříš;49.781;14.167;88
+Dolní Břežany;49.963;14.459;48
+Dobřichovice;49.927;14.275;38
+Dobrovice;50.369;14.962;30
+Dolní Bousov;50.438;15.128;23
+Dolní Beřkovice;50.393;14.450;15
+Dobřejovice;49.982;14.578;13
+Velká Dobrá;50.110;14.070;13
+Doksy;50.119;14.048;12
+Dolní Kralovice;49.645;15.179;9
+Dolní Hbity;49.657;14.170;8
+Dobřichov;50.080;15.032;7
+Dolany;50.222;14.350;7
+Dobrovíz;50.113;14.218;6
+#CZ;Hradec Králové Region
+Dobruška;50.292;16.160;71
+Dolní Černilov;50.261;15.961;23
+Doudleby nad Orlicí;50.107;16.261;18
+Dolní Branná;50.593;15.594;9
+Dobré;50.270;16.264;8
+Dolní Radechová;50.438;16.151;7
+Dolní Lánov;50.587;15.664;7
+Dolany;50.380;15.961;6
+Dolní Kalná;50.539;15.639;6
+Dobrá Voda u Hořic;50.348;15.603;6
+Dobřenice;50.148;15.641;6
+Dolní Přím;50.240;15.709;5
+#CZ;Liberec Region
+Doksy;50.565;14.656;50
+Dolní Řasnice;50.946;15.169;6
+#CZ;Moravian-Silesian Region
+Dolní Lutyně;49.899;18.428;54
+Dolní Benešov;49.921;18.108;43
+Dobrá;49.674;18.414;33
+Dolní Lhota;49.842;18.092;13
+Dolní Životice;49.897;17.780;11
+Doubrava;49.859;18.480;11
+Dobratice;49.660;18.492;10
+Dolní Domaslavice;49.710;18.477;10
+Dolní Lomná;49.547;18.694;9
+Dobroslavice;49.880;18.141;7
+Horní Domaslavice;49.696;18.459;6
+#CZ;Olomouc Region
+Dolany;49.650;17.322;30
+Dolní Studénky;49.935;16.971;13
+Doloplazy;49.569;17.414;12
+Dolní Újezd;49.546;17.535;11
+Domamyslice;49.467;17.067;11
+Dobromilice;49.358;17.142;8
+Doloplazy;49.350;17.160;5
+#CZ;Pardubice Region
+Dolní Dobrouč;49.993;16.498;26
+Dolní Újezd;49.826;16.255;20
+Dolní Roveň;50.029;15.968;19
+Dolní Sloupnice;49.927;16.294;17
+Ronov nad Doubravou;49.888;15.531;17
+Dolní Čermná;49.980;16.565;13
+Dolní Ředice;50.078;15.924;8
+Dolní Holetín;49.802;15.927;7
+#CZ;Plzeň Region
+Domažlice;49.440;12.930;110
+Dobřany;49.655;13.293;58
+Dobřív;49.716;13.687;14
+Dolní Lukavice;49.602;13.344;8
+Dolany;49.443;13.248;8
+#CZ;Prague
+Dolní Chabry;50.146;14.448;34
+Dolní Počernice;50.088;14.572;22
+#CZ;South Bohemian Region
+Dobrá Voda u Českých Budějovic;48.972;14.533;27
+Dolní Bukovsko;49.171;14.581;15
+Dolní Dvořiště;48.656;14.452;12
+Dolní Třebonín;48.855;14.410;8
+Dolní Hořice;49.435;14.851;8
+Dolní Záhoří;49.350;14.214;7
+#CZ;South Moravian
+Dolní Bojanovice;48.859;17.029;31
+Dolní Kounice;49.070;16.465;24
+Dobšice;48.848;16.082;22
+Dolní Dunajovice;48.854;16.593;17
+Doubravice nad Svitavou;49.437;16.629;13
+Dolní Loućky;49.361;16.359;11
+Domanín;49.002;17.285;10
+Doubravník;49.424;16.353;8
+Domašov;49.245;16.344;6
+#CZ;Vysocina
+Ždírec nad Doubravou;49.697;15.813;31
+Dobronín;49.478;15.650;19
+Dolní Cerekev;49.344;15.457;12
+Libice nad Doubravou;49.745;15.704;9
+Dolní Město;49.628;15.382;8
+Dolní Rožínka;49.477;16.210;7
+#CZ;Zlín
+Dolní Němčí;48.968;17.586;29
+Dolní Bečva;49.455;18.194;19
+Dolní Lhota;49.137;17.812;6
+#CZ;Ústí nad Labem Region
+Dolní Poustevna;50.983;14.287;19
+Dobroměřice;50.370;13.795;13
+Dolní Podluží;50.880;14.595;12
+Dobkovice;50.715;14.193;6
+Domoušíce;50.234;13.730;6
+Dolní Habartice;50.747;14.333;6
+Dolní Zálezly;50.597;14.043;5
+#DE;Baden-Wurttemberg
+Dossenheim;49.450;8.675;116
+Donzdorf;48.685;9.811;111
+Dornstadt;48.467;9.944;85
+Dornstetten;48.472;8.498;82
+Dornhan;48.350;8.509;62
+Mühlheim an der Donau;48.031;8.884;36
+Fridingen an der Donau;48.020;8.923;33
+Dörzbach;49.384;9.707;25
+Dogern;47.610;8.167;23
+Dobel;48.800;8.500;23
+Dotternhausen;48.228;8.792;18
+Dormettingen;48.237;8.773;11
+#DE;Bavaria
+Neustadt an der Donau;48.807;11.770;148
+Dorfen;48.270;12.161;135
+Vohburg an der Donau;48.770;11.618;71
+Höchstädt an der Donau;48.611;10.568;68
+Wörth an der Donau;49.001;12.405;45
+Döhlau;50.283;11.950;42
+Donaustauf;49.033;12.205;37
+Dormitz;49.598;11.118;20
+Donnersdorf;49.967;10.417;19
+Dorfprozelten;49.781;9.380;19
+Dombühl;49.253;10.285;17
+Dornach;48.150;11.684;16
+#DE;Brandenburg
+Doberlug-Kirchhain;51.626;13.562;102
+Dallgow-Döberitz;52.543;13.058;74
+Groß Döbbern;51.652;14.330;6
+#DE;Hesse
+Dotzheim;50.074;8.195;276
+Dornheim;49.878;8.484;52
+#DE;Lower Saxony
+Döhren;52.338;9.763;136
+Döse;53.884;8.674;128
+Dörverden;52.848;9.237;97
+Dötlingen;52.936;8.382;61
+Dörpen;52.965;7.323;49
+Dornum;53.646;7.430;48
+Dorum;53.688;8.567;37
+Dollbergen;52.407;10.181;23
+Dollern;53.541;9.550;17
+Dohren;52.650;7.583;11
+Dohren;53.305;9.703;10
+Dorstadt;52.100;10.567;7
+#DE;Mecklenburg-Vorpommern
+Bad Doberan;54.107;11.901;116
+Dorf Mecklenburg;53.843;11.463;31
+Dömitz;53.141;11.250;25
+Dobbertin;53.623;12.075;13
+Domsühl;53.487;11.771;12
+Dolgen;53.954;12.262;8
+#DE;North Rhine-Westphalia
+Dörentrup;52.041;9.003;87
+Dössel;51.522;9.166;7
+#DE;Rheinland-Pfalz
+Dommershausen;50.150;7.400;12
+Dörrenbach;49.090;7.961;10
+Donsieders;49.265;7.642;10
+Dolgesheim;49.794;8.257;10
+Dorn-Dürkheim;49.769;8.270;9
+Steinbach am Donnersberg;49.600;7.950;8
+Dörrebach;49.945;7.720;8
+Döttesfeld;50.623;7.549;7
+Dorsheim;49.925;7.873;7
+Dohr;50.129;7.122;7
+Dockweiler;50.250;6.783;6
+Dörnberg;50.326;7.883;6
+Dörth;50.150;7.583;5
+Dörscheid;50.100;7.750;5
+Dörsdorf;50.246;8.010;4
+Dornholzhausen;50.270;7.790;2
+Dorsel;50.383;6.800;2
+Dockendorf;49.917;6.467;2
+Dohm-Lammersdorf;50.267;6.667;2
+Dörrmoschel;49.617;7.750;2
+Dodenburg;49.917;6.783;1
+#DE;Saxony
+Dohna;50.956;13.858;61
+Doberschütz;51.499;12.748;46
+Dommitzsch;51.641;12.879;32
+Döbernitz;51.512;12.348;29
+Dohma;50.917;13.933;22
+Dorfchemnitz;50.664;12.837;18
+Dorfhain;50.933;13.567;13
+Doberschau;51.152;14.396;12
+Dorfchemnitz;50.767;13.450;0
+#DE;Saxony-Anhalt
+Döllnitz;51.408;12.028;14
+Dobien;51.905;12.611;13
+Dölbau;51.467;12.057;12
+Domersleben;52.092;11.438;12
+Döschwitz;51.063;12.057;9
+Dornstedt;51.411;11.746;8
+Domnitz;51.631;11.839;8
+Dolle;52.409;11.625;6
+#DE;Schleswig-Holstein
+Dobersdorf;54.319;10.280;13
+Dollerup;54.778;9.680;10
+Dörphof;54.610;9.987;8
+Dörpling;54.259;9.305;6
+Dörpstedt;54.124;9.619;6
+Wahlstorf (Dorf);54.178;10.295;5
+Dörnick;54.164;10.360;3
+Dollrottfeld;54.633;9.817;2
+Dörpstedt;54.435;9.362;0
+#DE;Thuringia
+Dorndorf;50.835;10.089;30
+Dorndorf-Steudnitz;51.008;11.681;26
+Döllstädt;51.083;10.817;12
+Dornburg;51.007;11.663;9
+Donndorf;51.294;11.373;8
+Dobitschen;50.957;12.281;6
+Dornheim;50.835;10.994;6
+Döschnitz;50.617;11.233;3
+Döbritschen;50.919;11.476;2
+Döbritz;50.694;11.640;2
+#DJ;Tadjourah
+Dorra;12.150;42.476;19
+#DO;Monte Plata Province
+Don Juan;18.828;-69.946;24
+#EC;Esmeraldas
+Santo Domingo de Onzole;0.799;-79.070;0
+#EC;Imbabura
+Doctor Miguel Egas Cabezas;0.250;-78.244;0
+La Dolorasa del Priorato;0.385;-78.109;0
+#ES;Andalusia
+Doña Mencía;37.553;-4.356;50
+Dos Torres;38.450;-4.900;26
+Dólar;37.180;-2.991;6
+Domingo Pérez;37.496;-3.509;0
+#ES;Aragon
+La Almunia de Doña Godina;41.477;-1.375;78
+#ES;Castille and León
+Puente de Domingo Flórez;42.412;-6.821;18
+Doñinos de Salamanca;40.960;-5.743;8
+Santo Domingo de Silos;41.964;-3.417;3
+Donjimeno;40.960;-4.846;1
+Doñinos de Ledesma;41.013;-6.034;1
+Santo Domingo de las Posadas;40.812;-4.634;1
+Donhierro;41.116;-4.697;1
+Donvidas;41.090;-4.806;1
+Santo Domingo de Pirón;41.041;-3.989;1
+Domingo García;41.115;-4.379;0
+#ES;Castille-La Mancha
+Dosbarrios;39.882;-3.484;22
+Domingo Pérez;39.977;-4.506;5
+Villar de Domingo García;40.237;-2.291;3
+#ES;Catalonia
+Dosrius;41.583;2.417;53
+Quart d'Onyar;41.940;2.841;36
+Santa Maria d'Oló;41.867;2.033;10
+Vilobí d'Onyar;41.883;2.750;0
+Sant Jaume dels Domenys;41.300;1.567;0
+#ES;Extremadura
+Don Álvaro;38.848;-6.275;6
+#ES;Galicia
+Dozón;42.583;-8.017;20
+#ES;La Rioja
+Santo Domingo de la Calzada;42.440;-2.954;62
+#ES;Murcia
+Los Dolores;37.640;-1.005;54
+#ES;Navarre
+Doneztebe-Santesteban;43.133;-1.667;15
+#ES;Valencia
+Dolores;38.140;-0.771;71
+Domeño;39.661;-0.671;6
+Dos Aguas;39.283;-0.800;4
+#FR;Auvergne-Rhône-Alpes
+Domérat;46.360;2.535;90
+Domène;45.203;5.833;69
+Donzère;44.442;4.711;47
+Villars-les-Dombes;46.002;5.032;46
+Douvaine;46.305;6.304;43
+Dompierre-sur-Besbre;46.522;3.681;36
+Le Bourg-d'Oisans;45.055;6.034;34
+Doussard;45.775;6.226;31
+Dolomieu;45.605;5.486;26
+Dortan;46.320;5.660;24
+Le Bois-d'Oingt;45.917;4.583;22
+Domancy;45.912;6.653;19
+Mont-Dore;45.576;2.809;18
+Domarin;45.587;5.246;16
+Ambérieux-en-Dombes;45.999;4.901;15
+Domessin;45.547;5.705;15
+Rozier-en-Donzy;45.801;4.277;13
+Le Donjon;46.351;3.793;12
+Doyet;46.336;2.797;12
+Dompierre-sur-Veyle;46.071;5.202;11
+Saint-Christophe-sur-Dolaizon;44.996;3.820;10
+Saint-Laurent-d'Oingt;45.944;4.563;8
+Douvres;45.989;5.373;7
+Villard-sur-Doron;45.726;6.540;7
+Doissin;45.503;5.417;7
+La Terrasse-sur-Dorlay;45.451;4.583;7
+Doizieux;45.427;4.584;7
+Moissieu-sur-Dolon;45.386;4.990;7
+Dommartin;45.835;4.711;7
+Dorat;45.893;3.481;6
+#FR;Bourgogne-Franche-Comté
+Doubs;46.928;6.351;24
+Donzy;47.371;3.125;17
+Dornes;46.716;3.353;12
+Verdun-sur-le-Doubs;46.897;5.021;12
+Domblans;46.764;5.597;9
+Dompierre-les-Ormes;46.360;4.483;8
+Dommartin-lès-Cuiseaux;46.499;5.299;7
+Byans-sur-Doubs;47.115;5.855;7
+Villette-lès-Dole;47.046;5.497;7
+Longevelle-sur-Doubs;47.453;6.652;6
+Domats;48.114;3.067;6
+Dornecy;47.436;3.585;6
+Dorans;47.589;6.838;6
+La Chaux-du-Dombief;46.602;5.900;5
+Dommartin;46.923;6.307;5
+Dampierre-sur-le-Doubs;47.475;6.731;5
+Longwy-sur-le-Doubs;46.957;5.375;5
+#FR;Brittany
+Dol-de-Bretagne;48.550;-1.751;54
+Saint-Dolay;47.545;-2.155;21
+Domagné;48.071;-1.392;18
+Domalain;47.996;-1.241;16
+Saint-Domineuc;48.373;-1.876;16
+Saint-Donan;48.470;-2.885;14
+La Dominelais;47.762;-1.688;11
+Dourdain;48.194;-1.371;8
+Saint-Jean-du-Doigt;48.695;-3.772;7
+Dompierre-du-Chemin;48.267;-1.143;5
+#FR;Centre-Val de Loire
+Saint-Doulchard;47.104;2.352;94
+Dordives;48.143;2.768;27
+Donnery;47.915;2.103;22
+Douchy;47.943;3.054;10
+Donnemain-Saint-Mamès;48.106;1.369;6
+Dolus-le-Sec;47.165;0.894;6
+#FR;Grand Est
+Dombasle-sur-Meurthe;48.619;6.355;93
+Dormans;49.074;3.638;32
+Donchery;49.696;4.874;24
+Dorlisheim;48.525;7.486;23
+Dommartin-lès-Remiremont;47.999;6.640;19
+Dommartin-lès-Toul;48.669;5.910;17
+Dogneville;48.223;6.459;16
+Douzy;49.671;5.042;15
+Doncourt-lès-Conflans;49.142;5.934;12
+Dossenheim-sur-Zinsel;48.806;7.403;11
+Domgermain;48.643;5.830;11
+Doulaincourt-Saucourt;48.317;5.200;11
+Dom-le-Mesnil;49.690;4.804;10
+Docelles;48.145;6.613;10
+Dompaire;48.224;6.219;10
+Dounoux;48.105;6.445;8
+Dommary-Baroncourt;49.283;5.705;7
+Dommartemont;48.713;6.215;6
+#FR;Hauts-de-France
+Douchy-les-Mines;50.301;3.393;103
+Doullens;50.157;2.340;63
+Dourges;50.436;2.986;58
+Douvrin;50.509;2.831;52
+Lambres-lez-Douai;50.360;3.065;51
+Saint-Léger-lès-Domart;50.052;2.141;18
+Doingt;49.921;2.968;15
+Le Doulieu;50.682;2.717;13
+Don;50.549;2.918;12
+Domart-en-Ponthieu;50.074;2.126;11
+Dompierre-sur-Helpe;50.142;3.864;9
+Fresnicourt-le-Dolmen;50.419;2.600;9
+Dohem;50.639;2.186;7
+Domptin;49.016;3.278;5
+#FR;New Aquitaine
+Saint-Pierre-d'Oléron;45.944;-1.306;68
+Dompierre-sur-Mer;46.188;-1.064;53
+Dolus-d'Oléron;45.917;-1.267;31
+Donzenac;45.227;1.524;23
+Le Dorat;46.215;1.082;21
+Beaulieu-sur-Dordogne;44.978;1.838;13
+Castets-en-Dorthe;44.562;-0.153;12
+Saint-Denis-d'Oléron;46.034;-1.378;12
+Domme;44.802;1.215;10
+La Douze;45.062;0.863;9
+Doazit;43.691;-0.646;9
+Donnezac;45.248;-0.444;8
+Douzillac;45.085;0.417;7
+Dournazac;45.625;0.916;7
+Le Douhet;45.819;-0.569;7
+Monceaux-sur-Dordogne;45.082;1.908;7
+Doussay;46.843;0.275;6
+Dolmayrac;44.362;0.590;5
+#FR;Normandy
+Douvres-la-Délivrande;49.295;-0.380;52
+Domfront;48.592;-0.646;44
+Donville-les-Bains;48.846;-1.583;35
+Doudeville;49.723;0.785;26
+Dozulé;49.231;-0.045;17
+Pont-d'Ouilly;48.876;-0.402;10
+La Lucerne-d'Outremer;48.783;-1.427;9
+Domjean;48.987;-1.032;8
+#FR;Occitanie
+Laroque-d'Olmes;42.970;1.871;27
+Saint-Geniez-d'Olt;44.466;2.974;21
+L'Isle-en-Dodon;43.382;0.835;20
+Le Bousquet-d'Orb;43.693;3.166;16
+Dourgne;43.485;2.138;13
+Villeneuve-d'Olmes;42.908;1.821;12
+Donneville;43.472;1.549;9
+Donzac;44.111;0.819;9
+Domazan;43.930;4.650;8
+Saint-Cyprien-sur-Dourdou;44.547;2.413;8
+Douelle;44.470;1.360;8
+Domessargues;43.977;4.169;7
+Douzens;43.186;2.598;6
+#FR;Pays de la Loire
+Château-d'Olonne;46.504;-1.741;134
+Doué-la-Fontaine;47.193;-0.276;81
+Donges;47.318;-2.075;67
+Dompierre-sur-Yon;46.739;-1.388;34
+Saint-Mars-d'Outillé;47.871;0.332;22
+Nieul-le-Dolent;46.575;-1.510;20
+Dollon;48.040;0.587;13
+Domfront-en-Champagne;48.105;0.027;10
+Le Puiset-Doré;47.231;-1.115;10
+Doix;46.392;-0.806;8
+#FR;Provence-Alpes-Côte d'Azur
+Don Bosco;43.708;7.280;69
+#FR;Île-de-France
+Dourdan;48.528;2.011;103
+Donnemarie-Dontilly;48.477;3.132;29
+Doue;48.866;3.163;10
+Saint-Cyr-sous-Dourdan;48.567;2.033;10
+Dormelles;48.315;2.899;9
+#GB;England
+Downham Market;52.607;0.384;109
+Dorridge;52.373;-1.753;78
+Downside;51.310;-0.412;66
+Castle Donington;52.843;-1.342;64
+Dodworth;53.543;-1.528;59
+Donington le Heath;52.708;-1.378;50
+Donnington;51.951;-1.721;45
+Crawley Down;51.121;-0.077;43
+Doddington;52.497;0.060;32
+Donington;52.905;-0.205;28
+Downton;50.994;-1.751;27
+Dormansland;51.160;0.006;26
+Donisthorpe;52.724;-1.538;19
+Doveridge;52.905;-1.825;16
+Dobcross;53.556;-2.013;16
+Dobwalls;50.458;-4.517;14
+Dove Holes;53.298;-1.888;11
+Dovercourt;51.936;1.278;10
+Dorchester on Thames;51.647;-1.167;10
+Docking;52.901;0.626;9
+Dousland;50.500;-4.063;8
+Small Dole;50.900;-0.278;8
+Dodleston;53.145;-2.956;7
+Dolton;50.892;-4.031;7
+Down Ampney;51.673;-1.857;6
+Dorrington;52.622;-2.774;6
+Chilthorne Domer;50.971;-2.679;6
+Dorstone;52.067;-3.000;4
+Downton;52.367;-2.833;0
+Donnington;52.000;-2.417;0
+Doddington;55.585;-2.004;0
+Abbey Dore;51.967;-2.900;0
+#GB;Northern Ireland
+Downpatrick;54.328;-5.715;105
+Donaghadee;54.641;-5.536;74
+Donaghcloney;54.419;-6.258;20
+Doagh;54.750;-6.083;12
+#GB;Scotland
+Castle Douglas;54.941;-3.928;41
+Dollar;56.162;-3.671;27
+Doune;56.190;-4.053;18
+Douglas;55.550;-3.850;16
+Dornoch;57.880;-4.029;14
+#GB;Wales
+Pembroke Dock;51.692;-4.940;97
+Dolgellau;52.742;-3.886;27
+#GE;Adjara
+Dologani;41.549;41.784;4
+#GM;Central River
+Dobbo;13.467;-14.633;7
+#GM;Lower River
+Dongoro Ba;13.383;-15.283;6
+#GM;North Bank
+Dobo;13.550;-15.967;5
+#GN;Kankan Region
+Doko;11.783;-8.967;0
+#GR;Central Greece
+Domokós;39.127;22.300;15
+Domvraína;38.253;22.982;11
+#GR;Central Macedonia
+Doïráni;41.178;22.761;10
+Dorothéa;40.995;22.057;6
+#GR;Epirus
+Dodóni;39.543;20.773;72
+#GR;Ionian Islands
+Doukádes;39.690;19.741;6
+#GR;Peloponnese
+Dório;37.288;21.856;18
+#GR;West Greece
+Dounaíika;37.742;21.331;7
+#GT;Petén
+Dolores;16.512;-89.417;106
+#GT;Sacatepéquez
+Santo Domingo Xenacoj;14.681;-90.700;88
+#GT;Suchitepeque
+Santo Domingo Suchitepéquez;14.479;-91.483;63
+#GW;Cacheu
+São Domingos;12.402;-16.201;60
+#HN;Copán Department
+Dolores;14.875;-88.816;67
+#HN;Ocotepeque Department
+Dolores;14.533;-89.117;40
+#HR;Bjelovar-Bilogora
+Doljani;45.568;17.225;6
+Donji Daruvar;45.614;17.231;6
+#HR;Brod-Posavina
+Donji Andrijevci;45.188;18.300;21
+Donja Vrba;45.166;18.107;5
+#HR;County of Osijek-Baranja
+Donji Miholjac;45.761;18.167;53
+Donja Motičina;45.495;18.024;10
+#HR;Karlovac
+Donje Mrzlo Polje;45.460;15.501;5
+#HR;Krapina-Zagorje
+Donja Stubica;45.983;15.967;21
+Donja Šemnica;46.119;15.927;8
+Donja Pačetina;46.091;15.882;7
+Donji Macelj;46.226;15.841;5
+#HR;Lika-Senj
+Donji Lapac;44.553;15.962;7
+#HR;Međimurje
+Donja Dubrava;46.315;16.812;17
+Domašinec;46.432;16.600;15
+Donji Kraljevec;46.367;16.649;14
+Donji Vidovec;46.329;16.787;12
+Donji Mihaljevec;46.335;16.714;6
+#HR;Primorje-Gorski Kotar
+Dobrinj;45.130;14.604;1
+Doluš;45.501;14.914;0
+#HR;Sisak-Moslavina
+Donja Gračenica;45.506;16.674;8
+Donji Kukuruzari;45.266;16.483;2
+#HR;Split-Dalmatia
+Donji Seget;43.517;16.233;25
+Donji Vinjani;43.446;17.241;17
+Strožanac - Donji;43.499;16.537;17
+Glavina Donja;43.445;17.199;16
+Donji Proložac;43.470;17.156;13
+Primorski Dolac;43.641;16.165;7
+Donji Muć;43.694;16.462;5
+#HR;Varaždin
+Donje Ladanje;46.303;16.169;10
+Donja Voća;46.301;16.105;10
+Donji Kućan;46.280;16.394;7
+Donji Kneginec;46.259;16.384;6
+Donja Višnjica;46.293;16.011;5
+#HR;Zadar
+Zemunik Donji;44.107;15.381;16
+#HR;Zagreb
+Dobrodol;45.861;16.097;12
+Donji Dragonožec;45.662;15.947;6
+Glavnica Donja;45.941;16.145;5
+#HR;Zagreb County
+Donja Lomnica;45.712;16.021;16
+Donja Bistra;45.908;15.854;15
+Donji Stupnik;45.740;15.860;14
+Donja Zdenčina;45.667;15.767;9
+Domaslovec;45.808;15.753;9
+Donja Kupčina;45.541;15.805;9
+Donja Pušća;45.917;15.778;8
+Donji Laduč;45.883;15.733;8
+Donja Zelina;45.910;16.230;8
+Donji Desinec;45.682;15.709;7
+#HT;Nord
+Dondon;19.527;-72.243;50
+#HU;Bekes County
+Doboz;46.733;21.250;45
+Dombegyház;46.333;21.133;24
+#HU;Borsod-Abaúj-Zemplén
+Domaháza;48.183;20.117;8
+#HU;Csongrád
+Domaszék;46.249;20.011;42
+Dóc;46.438;20.137;7
+#HU;Győr-Moson-Sopron
+Dör;47.599;17.300;6
+#HU;Heves County
+Domoszló;47.833;20.117;20
+Dormánd;47.717;20.417;9
+#HU;Komárom-Esztergom
+Dorog;47.721;18.736;127
+Dömös;47.762;18.913;12
+#HU;Nógrád
+Dorogháza;47.987;19.902;9
+#HU;Pest County
+Dömsöd;47.090;19.011;59
+Domony;47.656;19.432;22
+#HU;Szabolcs-Szatmár-Bereg
+Dombrád;48.233;21.933;43
+Döge;48.262;22.063;22
+#HU;Tolna County
+Döbrököz;46.422;18.240;21
+#ID;Central Java
+Dopang;-6.827;111.135;0
+Doyok;-6.787;111.249;0
+Dodol;-6.683;111.103;0
+Doropayung;-6.720;111.144;0
+Doropayung;-6.725;111.435;0
+Dowan;-6.840;111.504;0
+#ID;Central Sulawesi
+Donggala;-0.672;119.740;0
+#ID;East Java
+Donomulyo;-8.287;112.427;0
+Dongko;-8.188;111.575;0
+Domasan;-8.145;111.976;0
+Doko;-8.082;112.373;0
+Donan;-7.207;111.637;0
+Dompyong;-8.216;113.143;0
+Doropayung;-8.107;111.940;0
+Doudo;-6.956;112.499;0
+Donorejo;-8.281;112.742;0
+Krajan Dongko;-8.187;111.581;0
+Dorbuk Utara;-7.193;113.504;0
+Doroagung;-6.964;112.876;0
+#ID;East Nusa Tenggara
+Doma;-8.685;121.328;0
+Dona;-8.901;121.026;0
+Dorupare;-8.823;121.053;0
+Doya;-8.823;121.163;0
+Doibang;-8.196;124.501;0
+Dolulolong;-8.212;123.726;0
+Doka;-8.851;121.055;0
+#ID;North Maluku
+Dofa;-1.795;125.365;0
+#ID;North Sumatra
+Dolok Sanggul;2.259;98.750;0
+#ID;Southwest Papua
+Doom;-0.887;131.236;0
+#ID;West Nusa Tenggara
+Dodu Dua;-8.489;118.796;0
+Doro Oo;-8.686;118.763;0
+Donggo;-8.425;118.595;0
+Doropeti;-8.347;117.822;0
+#IE;Connacht
+Dooagh;53.975;-10.126;6
+#IE;Leinster
+Donaghmede;53.398;-6.162;153
+Donnybrook;53.314;-6.223;106
+Donnycarney;53.373;-6.210;77
+Donabate;53.487;-6.152;74
+Dollymount;53.365;-6.180;51
+Donore;53.693;-6.420;8
+#IE;Munster
+Doneraile;52.217;-8.583;8
+Doon;52.604;-8.244;5
+#IE;Ulster
+Donegal;54.654;-8.111;26
+#IL;
+Dolev;31.926;35.134;16
+#IL;Southern District
+Dorot;31.506;34.646;8
+#IN;Andhra Pradesh
+Dommaranandyāla;14.864;78.364;83
+#IN;Assam
+Doboka;26.116;92.864;131
+Donkamokam;25.933;92.707;91
+Dokmoka;26.210;93.052;55
+#IN;Chhattisgarh
+Dongargaon;20.972;80.851;147
+Dondi;20.488;81.087;80
+Dornapal;18.155;81.509;72
+#IN;Delhi
+Mubārakpur Dobās;28.710;77.039;120
+#IN;Haryana
+Doha;27.678;76.936;76
+#IN;Karnataka
+Dommasandra;12.878;77.753;126
+Donimalai Township;15.060;76.592;67
+Dobbaspet;13.228;77.243;43
+#IN;Madhya Pradesh
+Dola;23.221;82.133;93
+#IN;Maharashtra
+Doptāla;19.802;79.342;49
+#IN;Punjab
+Dosanjh Kalān;31.173;75.842;39
+#IN;Uttar Pradesh
+Dostpur;26.275;82.471;127
+Dohrighāt;26.272;83.509;112
+Doha;25.482;80.478;10
+#IN;Uttarakhand
+Doiwāla;30.177;78.117;82
+#IO;
+Downtown;-7.262;72.377;30
+#IQ;Duhok
+Taxe Nerwa Doskiya;37.025;43.794;6
+#IR;Alborz Province
+Ājīn Dojīn;35.992;50.836;10
+Dowlatābād;35.831;50.617;6
+#IR;Ardabil Province
+Doshtūr;38.564;47.497;10
+#IR;Bushehr
+Dowrāhak;27.947;51.961;49
+Doveyreh;29.073;51.070;41
+Dorūdgāh;29.335;51.112;28
+#IR;East Azerbaijan
+Dowlatābād;38.454;45.828;39
+#IR;Fars
+Do Kūhak;29.792;52.416;45
+Do Borjī;28.307;55.193;29
+Dowdej;29.543;52.976;11
+Dowlatābād;29.120;52.839;6
+#IR;Gilan Province
+Dowgūr;37.285;49.347;10
+#IR;Golestan
+Dowzeyn;37.126;55.579;57
+Gerī Dowjī;37.080;54.726;28
+#IR;Hamadan Province
+Do Cheshmeh;34.225;48.364;7
+#IR;Hormozgan
+Dom Shahr;27.270;57.013;18
+#IR;Isfahan
+Dowlatābād;32.915;50.756;18
+Do Shakhkharāţ;33.149;50.446;15
+#IR;Kerman
+Dowlatābād-e Esfandaqeh;28.716;57.142;49
+Dowlatābād;28.601;57.808;42
+Do Boneh;28.574;57.792;32
+Dowlatābād;28.319;56.640;31
+Dowlatābād-e Anşārī;28.931;58.458;28
+#IR;Khuzestan
+Dobb-e Hardān;31.304;48.514;6
+#IR;Lorestan Province
+Domrūstān;33.474;47.223;11
+#IR;Markazi
+Do Dehak;34.139;50.572;9
+#IR;Razavi Khorasan
+Dorūneh;35.178;57.415;16
+Dowlatābād;35.282;59.520;0
+#IR;Zanjan
+Do Asb;36.709;48.566;27
+#IT;Abruzzo
+Dogliola;41.942;14.635;4
+Morro d'Oro;42.663;13.921;3
+San Panfilo d'Ocre;42.286;13.475;3
+#IT;Aosta Valley
+Donnas;45.603;7.775;21
+Doues;45.819;7.306;1
+#IT;Apulia
+San Donaci;40.449;17.923;68
+Corigliano d'Otranto;40.159;18.256;53
+San Donato di Lecce;40.267;18.183;45
+#IT;Calabria
+Santa Domenica;38.662;15.863;15
+Donnici Inferiore;39.250;16.293;12
+Doria;39.730;16.356;12
+Santa Domenica Talao;39.819;15.854;10
+Domanico;39.217;16.207;6
+Donnici Superiore;39.248;16.304;6
+San Donato di Ninea;39.712;16.047;6
+#IT;Campania
+Chiusano di San Domenico;40.933;14.916;14
+Domicella;40.880;14.587;10
+#IT;Emilia-Romagna
+Monticelli d'Ongina;45.089;9.934;34
+Dodici Morelli;44.792;11.291;23
+Dosso;44.768;11.339;14
+Dovadola;44.122;11.887;12
+Dozza;44.362;11.635;11
+Dogato;44.749;11.889;9
+Fiumalbo-Dogana;44.179;10.647;7
+San Donnino;44.583;10.967;6
+#IT;Friuli Venezia Giulia
+Rauscedo-Domanins;46.041;12.825;22
+Dolina;45.601;13.859;19
+Domio;45.610;13.831;19
+Doberdò del Lago;45.844;13.539;9
+Dolegnano;45.983;13.427;6
+Dogna;46.448;13.315;1
+Dolegna del Collio;46.031;13.479;0
+#IT;Lazio
+San Donato Val di Comino;41.707;13.812;13
+San Donato;41.391;12.999;9
+#IT;Liguria
+Casano-Dogana-Isola;44.076;10.034;67
+Dolceacqua;43.850;7.624;16
+Dolcedo;43.907;7.949;6
+San Pietro d'Olba;44.488;8.590;2
+#IT;Lombardy
+Quinzano d'Oglio;45.314;10.008;61
+Dorno;45.154;8.951;45
+Dovera;45.364;9.544;37
+Urago d'Oglio;45.516;9.870;35
+Dongo;46.130;9.282;34
+Persico Dosimo;45.186;10.105;27
+Dolzago;45.767;9.339;23
+Robecco d'Oglio;45.259;10.077;21
+Villa d'Ogna;45.905;9.931;19
+Dosolo;44.953;10.636;17
+Domaso;46.153;9.332;14
+Vezza d'Oglio;46.239;10.398;13
+Isola Dovarese;45.173;10.309;12
+Pieve d'Olmi;45.090;10.124;9
+San Giovanni del Dosso;44.966;11.081;9
+Dosimo;45.185;10.104;8
+Scandolara Ripa d'Oglio;45.222;10.157;6
+Dosso-Ville;45.753;10.274;5
+Dossena;45.880;9.697;5
+Dorio;46.100;9.319;3
+Villa d'Oneta;45.871;9.819;3
+Dosso del Liro;46.164;9.273;3
+Bastida de' Dossi;45.040;8.922;2
+#IT;Piedmont
+San Donato;45.082;7.665;326
+Dogliani;44.533;7.945;34
+Montalto Dora;45.490;7.863;34
+San Maurizio D'Opaglio;45.773;8.396;27
+Dormelletto;45.736;8.567;26
+Villar Dora;45.115;7.384;23
+Silvano d'Orba;44.686;8.672;15
+Castelletto d'Orba;44.685;8.704;13
+Capriata d'Orba;44.728;8.691;12
+Sauze d'Oulx;45.027;6.861;11
+Anzola d'Ossola;45.989;8.345;4
+Dorzano;45.426;8.099;4
+Donato;45.526;7.910;4
+#IT;Sardinia
+Dolianova;39.378;9.177;88
+Dorgali;40.292;9.587;65
+Domusnovas;39.324;8.649;62
+Siurgus Donigala;39.600;9.187;20
+Donorì;39.432;9.127;17
+Donigala Fenugheddu;39.935;8.573;13
+Domus de Maria;38.945;8.863;10
+Monteleone Rocca Doria;40.472;8.561;1
+#IT;Sicily
+Capo d'Orlando;38.143;14.733;120
+Donnalucata;36.761;14.640;32
+Santa Domenica Vittoria;37.916;14.963;10
+#IT;Trentino-Alto Adige
+Dobbiaco;46.729;12.222;24
+San Lorenzo in Dorsino;46.077;10.908;11
+Dorsino;46.073;10.897;3
+Don;46.389;11.136;2
+#IT;Tuscany
+San Donnino;43.795;11.147;58
+Donoratico;43.169;10.567;50
+San Quirico d'Orcia;43.058;11.605;25
+San Donato;43.703;10.788;18
+Istia D'Ombrone-Le Stiacciole;42.782;11.188;15
+Donnini;43.732;11.501;9
+San Donato;43.537;11.235;8
+Ponte d'Oro;43.761;10.364;7
+San Donato;43.676;10.690;7
+Castiglione d'Orcia;43.005;11.615;6
+Dogana;43.616;10.951;6
+Vivo d'Orcia;42.932;11.642;5
+#IT;Umbria
+Monteleone d'Orvieto;42.922;12.053;6
+#IT;Veneto
+Dolo;45.425;12.084;84
+Dossobuono;45.393;10.911;61
+Dosson;45.636;12.254;58
+Massanzago-Ca' Baglioni-San Dono;45.556;12.007;34
+Domegge di Cadore;46.457;12.407;25
+Donzella;44.930;12.331;11
+Case Dosa;45.500;12.201;6
+Madonna di Dossobuono;45.410;10.930;6
+Dogaletto;45.415;12.191;5
+Dolcè;45.601;10.852;5
+Don;46.221;11.956;2
+#JP;Nagano
+Dorosaki;36.770;137.904;26
+#JP;Saitama
+Dōjō;35.856;139.613;52
+#JP;Tokyo
+Dōgenzaka;35.658;139.698;6
+#KE;Machakos County
+Ol Donyo;-1.084;37.253;34
+#KH;Kampot
+Doun Yay;10.780;104.444;58
+Daeum Doung;10.703;104.649;26
+#KM;Anjouan
+Domoni;-12.260;44.530;123
+Adda-Douéni;-12.293;44.497;109
+#KM;Grande Comore
+Bandamadji-Domba;-11.788;43.454;19
+Douniani;-11.421;43.289;18
+#KP;Chagang
+Ŭijin-dong;40.975;126.496;0
+Hŭngju-dong;40.996;126.548;0
+#KP;North Hamgyong
+Hahoe-dong;42.504;130.495;0
+#KP;P'yŏngan-bukto
+Panghyŏn-dong;39.887;125.241;110
+#KR;Busan
+Dongnae;35.202;129.085;0
+#KR;Gangwon-do
+Dongnae;37.847;127.762;0
+Dongmyeon;38.201;128.043;0
+#KR;Gyeonggi-do
+Su-dong;37.704;127.326;0
+#KR;Gyeongsangbuk-do
+Dodong-ri;37.495;130.904;92
+#KR;Jeju-do
+Ido-dong;33.498;126.527;486
+Ponggae-dong;33.491;126.594;52
+#KR;Jeollabuk-do
+Donggye;35.442;127.243;0
+#KR;Jeollanam-do
+Dongbok;35.070;127.130;0
+Dopo;34.846;126.644;0
+Donggang;34.780;127.334;0
+Dongmyeon;35.031;127.038;0
+#KR;North Chungcheong
+Dongi;36.284;127.620;0
+#KR;Seoul
+Yongsan-dong;37.544;126.984;126
+#KY;
+Dog City;19.308;-81.382;63
+#KZ;Atyrau Oblisi
+Dossor;47.532;52.971;95
+#KZ;Karaganda
+Dolinka;49.677;72.678;45
+#LA;Bokeo
+Donethat;20.258;100.163;17
+Ban Donsavan;20.270;100.095;9
+#LA;Savannakhet Province
+Ban Dônghén;16.703;105.282;0
+#LA;Vientiane
+Donesayoudoom;18.622;102.642;5
+#LC;Castries
+Morne Doudon;14.010;-60.972;12
+#LT;Kaunas
+Domeikava;54.968;23.916;52
+Dotnuva;55.368;23.884;7
+#LU;Luxembourg
+Dommeldange;49.634;6.139;30
+#LV;Dobele Municipality
+Dobele;56.624;23.275;85
+#MA;Rabat-Salé-Kénitra
+Douar el Caïd el Gueddari;34.421;-6.091;73
+#MA;Tanger-Tetouan-Al Hoceima
+Ain Dourij;34.614;-5.287;37
+Douar Sidi Bouafif;35.172;-3.867;37
+#MD;Cantemir
+Doina;46.112;28.329;8
+#MD;Chișinău Municipality
+Dobrogea;46.884;28.988;30
+#MD;Donduşeni
+Donduşeni;48.243;27.610;94
+#MD;Orhei
+Donici;47.286;28.669;5
+#MD;Strășeni
+Dolna;47.122;28.270;12
+#ME;Bar
+Dobra Voda;42.049;19.144;10
+#ME;Kotor
+Dobrota;42.454;18.768;54
+#ME;Podgorica
+Donji Kokoti;42.401;19.197;5
+#ME;Tivat
+Donja Lastva;42.443;18.689;7
+#MF;
+Quartier d’Orléans;18.069;-63.035;34
+#MK;Bitola
+Dolno Orizari;41.050;21.379;12
+#MK;Bogovinje
+Dolno Palčište;41.969;20.929;24
+#MK;Dojran
+Star Dojran;41.187;22.719;33
+#MK;Dolneni
+Dolneni;41.425;21.455;115
+#MK;Gostivar
+Dolna Banjica;41.786;20.906;101
+#MK;Lozovo
+Dorfulija;41.765;21.893;9
+#MK;Mogila
+Dobruševo;41.169;21.483;21
+Dolno Srpci;41.175;21.365;14
+Dolna Čarlija;41.141;21.438;5
+#MK;Novaci
+Dobromiri;41.069;21.456;6
+#MK;Petrovec
+Dolno Konjari;41.943;21.709;7
+#MK;Resen
+Dolno Dupeni;40.876;21.120;6
+#MK;Sopište
+Dolno Sonje;41.941;21.379;6
+#MK;Studenichani
+Dolno Količani;41.886;21.486;13
+#MK;Tetovo
+Dobrošte;42.103;21.078;33
+#MK;Vrapchishte
+Dobri Dol;41.865;20.890;41
+#MK;Zhelino
+Dobarce;41.955;21.089;13
+Dolna Lešnica;41.957;21.060;5
+#ML;Koulikoro
+Doumba;13.104;-7.611;0
+#MM;Mon
+Don Wun;17.142;97.274;78
+#MN;Ömnögovĭ
+Doloon;44.424;105.321;0
+#MW;Central Region
+Dowa;-13.654;33.938;80
+#MX;Baja California
+Doctor Alberto Oviedo Mota;32.228;-115.168;81
+Ejido Doctor Alberto Oviedo Mota (El Indiviso);32.024;-114.984;10
+#MX;Baja California Sur
+Melitón Albáñez Domínguez;23.661;-110.421;16
+General Juan Domínguez Cota;23.973;-109.951;8
+Valle Santo Domingo;25.490;-111.920;7
+#MX;Campeche
+Santo Domingo Kesté;19.500;-90.511;38
+Don Samuel;18.360;-90.857;11
+Santo Domingo;17.999;-89.377;5
+#MX;Chiapas
+Santo Domingo;15.031;-92.104;38
+Doctor Domingo Chanona;16.346;-93.417;30
+Metapa de Domínguez;14.836;-92.191;26
+Doctor Rodulfo Figueroa (Tierra Blanca);15.851;-92.062;22
+Dolores Jaltenango;15.897;-92.777;21
+Belisario Domínguez;15.299;-92.381;20
+Santo Domingo;17.028;-91.417;16
+Belisario Domínguez;16.892;-92.661;15
+Belisario Domínguez;17.406;-91.984;14
+Doctor Samuel León Brindis;17.435;-91.932;13
+Santo Domingo de las Palmas;16.137;-91.322;12
+Doctor Belisario Domínguez (La Barra);15.889;-93.704;10
+Belisario Domínguez;16.646;-91.743;8
+Dorado Nuevo;14.674;-92.211;8
+Belisario Domínguez;16.406;-91.878;8
+Doctor Belisario Domínguez;17.604;-93.150;7
+Dolores;16.604;-92.515;7
+Josefa Ortiz de Domínguez (La Esmeralda);15.994;-93.723;7
+Doctor Samuel León Brindis;15.507;-92.971;6
+Dos de Mayo;15.022;-92.149;6
+Belisario Domínguez;16.406;-92.763;6
+Doctor Manuel Velasco Suárez;16.325;-92.888;6
+Dos Lagunas (San Isidro);16.599;-92.432;6
+Santo Domingo (La Cascada);15.486;-92.405;6
+Santo Domingo de las Granadas;16.307;-92.117;5
+#MX;Chihuahua
+Dolores;25.982;-107.170;5
+#MX;Coahuila
+Escuadrón Doscientos Uno;25.675;-103.349;11
+Valle Dorado;27.647;-101.272;8
+#MX;Durango
+Donato Guerra;24.615;-104.638;8
+Dolores Hidalgo;24.001;-104.573;7
+Doctor Castillo del Valle;25.006;-104.942;7
+Dolores;25.722;-103.567;7
+Dolores (La Borrega);25.593;-103.549;6
+Dos de Abril;24.265;-103.932;5
+#MX;Guanajuato
+Ciudad Manuel Doblado;20.728;-101.953;140
+Doctor Mora;21.142;-100.321;51
+Los Dolores (Las Quince Letras);21.318;-100.566;18
+El Tejocote (El Domingo);21.676;-100.915;13
+Don Diego;20.698;-100.902;10
+Don Francisco;20.904;-100.919;10
+San Diego de los Dolores;20.726;-101.029;9
+Dolores;20.950;-101.902;9
+Ejido Dolores;21.166;-100.939;8
+Don Sebastián;21.165;-100.890;7
+Colonia Luis Donaldo Colosio;20.567;-100.765;6
+Rancho Nuevo de Dolores (El Cuero);20.627;-101.415;6
+Don Juan Xido de Abajo (Cabras de Begoña);20.851;-100.779;5
+Santo Domingo;20.516;-101.228;5
+#MX;Guerrero
+Dos Arroyos;17.022;-99.650;18
+Santo Domingo;18.401;-100.728;9
+Dolores;18.515;-99.616;6
+Santo Domingo;17.452;-100.353;5
+#MX;Hidalgo
+Doxey;20.091;-99.242;71
+Tenango de Doria;20.339;-98.227;24
+Río Seco Puente de Doria;20.211;-98.501;12
+Dongoteay;20.359;-99.680;8
+Santo Domingo Agua Zarca;20.152;-98.499;7
+El Dontzhí (Colonia Álamos);20.339;-99.237;6
+#MX;Jalisco
+Valle Dorado Inn;20.524;-103.362;100
+Jilotlán de los Dolores;19.371;-103.019;15
+Los Dolores;20.804;-102.531;9
+Villa Doctor Gómez (Las Lomas);19.430;-102.660;8
+#MX;Michoacán
+Rincón de Cedeños (Rincón de Dolores);19.678;-100.576;15
+Donaciano Ojeda;19.491;-100.284;12
+Los Dolores;20.058;-100.321;11
+Belisario Domínguez;19.872;-100.973;11
+Doctor Miguel Silva (San Guillermo);19.966;-101.174;10
+Doctor Miguel Silva Macías;19.165;-101.727;10
+Chimusdá (Cuarta Manzana de Donaciano Ojeda);19.473;-100.299;8
+Dos Aguas;18.808;-102.926;7
+Dolores (Ex-Hacienda de Dolores);19.241;-100.346;6
+Ejido de Pomas (Poblado de Dolores);19.837;-100.443;5
+#MX;Morelos
+Santo Domingo Ocotitlán;19.014;-99.061;15
+Colonia Josefa Ortiz de Domínguez;18.906;-99.150;7
+#MX;México
+Santo Domingo de Guzmán;19.593;-99.780;80
+Emiliano Zapata (Santo Domingo);19.580;-99.788;73
+Dos Ríos;19.374;-99.344;42
+Dolores Hidalgo;19.655;-99.926;34
+Santo Domingo Aztacameca;19.782;-98.769;30
+Dongu;19.844;-99.587;30
+Ejido de Dolores;19.431;-99.613;24
+Doxhicho;19.900;-99.557;20
+Barrio San Miguel Dorami;19.446;-99.343;16
+Colonia Doctor Gustavo Baz;19.411;-99.922;15
+Cuadrilla de Dolores;19.140;-100.069;12
+Santo Domingo Shomege (Shomege);19.845;-99.902;12
+Dotegiare;19.707;-100.044;11
+Doxtejé Centro;19.972;-99.952;11
+Doxteje Centro;19.975;-99.955;11
+Colonia Doctor Gustavo Baz;19.013;-99.397;11
+Doxteje Barrio Primero;19.960;-99.959;10
+Dolores Vaquerías;19.412;-100.047;10
+Dolores la Joya (La Joya);19.814;-99.832;9
+Dolores Amarillas;19.627;-99.708;8
+Colonia Luis Donaldo Colosio (Piedra de Alesna);19.431;-99.365;8
+Luis Donaldo Colosio Murrieta;19.502;-99.579;8
+Jalpa de Dolores;19.652;-99.877;6
+Dolores Enyege;19.569;-99.848;5
+#MX;Nuevo León
+Doctor Arroyo;23.672;-100.182;103
+Doctor González;25.858;-99.942;21
+Doctor Coss;25.926;-99.183;8
+Santa Isabel y Dolores;25.535;-99.777;5
+#MX;Oaxaca
+Santo Domingo Zanatepec;16.483;-94.348;72
+Santo Domingo Petapa;16.818;-95.140;54
+Santo Domingo Tonalá;17.675;-97.964;27
+Santo Domingo Armenta;16.332;-98.378;26
+Santo Domingo Tomaltepec;17.061;-96.623;25
+Donaji;17.230;-95.053;24
+Santo Domingo Teojomulco;16.590;-97.226;21
+Santo Domingo Tepuxtepec;16.956;-96.056;18
+Santo Domingo de Morelos;15.834;-96.667;16
+Santo Domingo Chihuitán;16.592;-95.163;13
+Santo Domingo Jalieza;16.868;-96.629;12
+Santo Domingo Xagacía;17.155;-96.268;10
+Santo Domingo Yanhuitlán;17.529;-97.343;10
+Santo Domingo del Río;18.037;-96.548;10
+Santo Domingo del Estado;17.156;-97.848;9
+Santo Domingo Barrio Alto;17.197;-96.790;9
+Santo Domingo Yojovi;17.299;-96.210;9
+Santo Domingo Ozolotepec;16.150;-96.310;8
+Santo Domingo Albarradas;17.068;-96.201;8
+Santo Domingo Yolotepec;17.812;-97.955;8
+Cubitán de Dolores;16.360;-97.891;6
+Bajos de Santo Domingo;15.829;-96.686;6
+Santo Domingo Roayaga;17.338;-96.115;6
+Dolores Hidalgo;17.486;-95.485;6
+Santo Domingo Latani;17.372;-95.901;5
+Santo Domingo Yodohino;17.617;-97.683;4
+Santo Domingo Tlatayápam;17.408;-97.347;1
+#MX;Puebla
+Domingo Arenas;19.140;-98.457;59
+Santo Domingo Huehuetlán;18.739;-98.164;25
+Teacalco de Dorantes (San José Teacalco);18.804;-98.507;15
+Santo Domingo Atoyatempan;18.904;-98.373;14
+Dolores Hidalgo;18.757;-97.861;11
+Santo Domingo Tonahuíxtla;18.203;-97.890;8
+Santo Domingo Ayotlicha;18.721;-98.577;8
+Chapultepec (Santo Domingo);18.487;-97.991;6
+Dos Ríos;19.184;-97.076;6
+Don Roque;18.479;-98.627;6
+#MX;Querétaro
+Dolores Cuadrilla de Enmedio;20.352;-100.079;16
+Valle Dorado Dos Mil;20.529;-100.471;9
+Donicá;20.043;-100.071;8
+Segundo Barrio de Dolores;20.607;-100.319;7
+#MX;San Luis Potosí
+Ejido la Pitahaya (Santo Domingo);21.606;-100.761;12
+Santo Domingo;22.283;-100.170;10
+Santo Domingo;22.865;-100.283;8
+Santo Domingo;23.327;-101.736;7
+#MX;Sinaloa
+Dos de Abril;25.912;-108.940;17
+#MX;Tabasco
+Dos Montes;17.986;-92.828;19
+Dos Ceibas;18.041;-93.036;13
+Oriente 1ra. Sección (Santo Domingo);18.264;-93.203;12
+General Luis Felipe Domínguez Suárez;17.656;-91.537;10
+El Dorado;17.883;-93.368;10
+Luis Donaldo Colosio Murrieta;18.078;-93.342;6
+#MX;Tlaxcala
+Domingo Arenas (La Calera);19.517;-98.475;5
+#MX;Veracruz
+Soledad de Doblado;19.046;-96.421;124
+Dos Ríos;18.946;-97.029;48
+Fraccionamiento Costa Dorada;19.208;-96.216;37
+Fraccionamiento Valle Dorado;18.869;-97.122;32
+La Horqueta (Poblado Doce);17.210;-94.202;15
+Dos Ríos;19.484;-96.799;13
+Estación Dobladero;18.115;-95.766;13
+Doctor Montes de Oca;20.935;-97.556;12
+Dos Bocas;18.411;-95.708;11
+Dos Lomas;19.147;-96.239;10
+Colonia Luis Donaldo Colosio;17.993;-94.611;8
+Dos Arroyos;19.867;-96.708;8
+Belisario Domínguez;20.212;-97.304;7
+Condado del Valle Dorado (Segunda Sección);19.221;-96.212;7
+Dos Amates;18.492;-95.060;7
+Paso de Doña Juana;19.477;-96.357;7
+Lomas del Dorado;20.809;-97.979;6
+Donato Guerra;18.828;-97.106;6
+Belisario Domínguez;19.171;-96.337;6
+Donato Márquez Azuara;20.525;-97.364;5
+#MX;Yucatán
+Santo Domingo;20.600;-90.117;12
+#MX;Zacatecas
+Martínez Domínguez;22.748;-102.481;16
+#MY;Pahang
+Kampung Dong;3.896;101.895;15
+#MZ;Maputo Province
+Ponta d'Ouro;-26.848;32.888;27
+#NG;Taraba State
+Donga;7.722;10.045;0
+#NI;Carazo Department
+Dolores;11.856;-86.216;71
+#NI;Chontales Department
+Santo Domingo;12.264;-85.082;58
+#NL;Drenthe
+Nieuw-Dordrecht;52.748;6.968;14
+#NL;Friesland
+Dokkum;53.322;5.997;127
+De Domp;53.031;5.677;19
+Donkerbroek;53.017;6.239;11
+#NL;Gelderland
+Doesburg;52.013;6.139;115
+Doornsteeg;52.230;5.454;54
+Dodewaard;51.913;5.656;45
+Doorwerth;51.979;5.797;44
+Doornenburg;51.890;6.000;21
+Doornspijk;52.418;5.818;16
+Doesburg;52.067;5.617;10
+#NL;Groningen
+Doezum;53.201;6.249;7
+#NL;Limburg
+Doenrade;50.968;5.907;11
+#NL;North Brabant
+De Doornakkers;51.438;5.509;63
+Donk;51.538;5.629;36
+Dorst;51.590;4.857;20
+Budel-Dorplein;51.237;5.588;15
+Dommelen;51.346;5.434;12
+Doonheide;51.567;5.694;10
+#NL;Overijssel
+Dolphia;52.219;6.946;6
+#NL;South Holland
+Zoeterwoude-Dorp;52.120;4.496;42
+#NL;Utrecht
+Doorn;52.033;5.346;103
+Den Dolder;52.139;5.239;44
+#NL;Zeeland
+Domburg;51.563;3.496;14
+#NO;Innlandet
+Dokka;60.835;10.074;29
+Dombås;62.076;9.128;12
+Dovre;61.987;9.256;4
+#NP;Bagmati Province
+kankrabari Dovan;27.629;85.459;100
+#NZ;Auckland
+Wattle Downs;-37.038;174.890;98
+Botany Downs;-36.906;174.918;58
+#NZ;Wellington Region
+Crofton Downs;-41.257;174.762;17
+#NZ;West Coast
+Dobson;-42.450;171.350;8
+#PA;Chiriquí Province
+Dolega District;8.567;-82.414;17
+Santo Domingo;8.510;-82.714;12
+Dos Ríos Arriba;8.552;-82.398;8
+Dos Ríos;8.533;-82.385;0
+#PA;Los Santos Province
+Santo Domingo;7.749;-80.241;18
+#PE;Amazonas
+Dos de Mayo;-6.717;-77.801;8
+#PE;Cajamarca Department
+Santo Domingo de Capilla;-6.245;-78.855;0
+#PE;Huancavelica
+Santo Domingo de Capillas;-13.737;-75.243;2
+#PE;Ica
+Dos Palmas;-13.721;-75.962;9
+Santa Dominguita;-14.272;-75.672;7
+#PE;Junin
+Santo Domingo del Prado;-11.898;-75.318;0
+#PE;La Libertad
+Santo Domingo;-8.105;-78.911;7
+#PE;Lambayeque
+Dos Palos;-6.577;-80.033;5
+#PE;Lima region
+Urb. Santo Domingo;-11.877;-77.033;50
+Santo Domingo de Los Olleros;-12.215;-76.512;1
+#PE;Piura
+Santo Domingo;-5.029;-79.876;0
+Dos Pueblos;-5.450;-80.767;0
+#PE;San Martín Department
+Dos de Mayo;-7.184;-77.057;8
+Dos Unidos;-7.179;-76.513;6
+#PH;Bicol Region
+Donsol;12.905;123.595;62
+Santo Domingo;13.420;123.449;50
+Santo Domingo;14.134;122.888;35
+Santo Domingo;13.700;123.167;27
+Santo Domingo;13.235;123.777;0
+#PH;Cagayan Valley
+Dodan;17.641;121.794;30
+Santo Domingo;17.160;121.752;26
+#PH;Calabarzon
+Dolores;14.023;121.410;76
+#PH;Central Luzon
+Santo Domingo;14.991;120.743;50
+Dolores;15.095;120.529;45
+Doña Remedios Trinidad;15.000;121.083;35
+Santo Domingo;14.965;120.557;28
+Santo Domingo;15.073;120.757;22
+Santo Domingo;15.587;120.877;0
+#PH;Central Visayas
+Doljo;9.587;123.730;28
+Doong;11.079;123.639;26
+#PH;Cordillera
+Dolores;17.648;120.709;24
+#PH;Davao Region
+Dolo;6.810;125.192;40
+#PH;Eastern Visayas
+Dolores;12.037;125.483;93
+Doos;10.465;124.729;27
+Dolores;11.061;124.613;23
+#PH;Ilocos
+Domampot;16.000;120.650;53
+Dorongan Punta;15.815;120.323;53
+Doyong;15.972;120.354;34
+Don Pedro;15.885;120.430;29
+Santo Domingo;17.635;120.411;0
+#PH;Mimaropa
+Dobdoban;12.575;122.114;23
+#PH;Northern Mindanao
+Dorsalanam;8.307;124.586;36
+#PH;Western Visayas
+Dos Hermanas;10.742;123.038;93
+#PK;Khyber Pakhtunkhwa
+Doaba;33.425;70.737;89
+#PK;Punjab
+Basti Dosa;30.788;70.869;20
+#PL;Greater Poland
+Dobrzyca;51.867;17.603;33
+Dopiewo;52.357;16.676;28
+Doruchów;51.417;18.077;24
+Dolsk;51.982;17.063;15
+Dobra;51.917;18.616;14
+Dobieszczyzna;52.027;17.673;7
+Dominowo;52.292;17.358;5
+#PL;Kujawsko-Pomorskie
+Golub-Dobrzyń;53.111;19.054;129
+Lubicz Dolny;53.032;18.746;27
+Dobre;52.684;18.578;25
+Dobrzyń nad Wisłą;52.638;19.319;23
+Dobrcz;53.265;18.148;9
+#PL;Lesser Poland
+Mszana Dolna;49.674;20.080;75
+Dobczyce;49.881;20.089;62
+Łososina Dolna;49.750;20.631;34
+Dobra;49.718;20.253;31
+Klecza Dolna;49.883;19.538;22
+Stanisław Dolny;49.905;19.653;21
+Ochotnica Dolna;49.527;20.343;21
+Zubrzyca Dolna;49.527;19.673;17
+Tarnawa Dolna;49.780;19.565;15
+Barwałd Dolny;49.867;19.571;7
+Dojazdów;50.122;20.112;7
+#PL;Lower Silesia
+Brzeg Dolny;51.273;16.708;125
+Dobroszyce;51.268;17.342;24
+Dobromierz;50.911;16.242;8
+Dobrocin;50.734;16.707;8
+Dobrzykowice;51.094;17.192;8
+Domaniów;50.894;17.130;8
+Domasław;51.011;16.956;7
+#PL;Lublin
+Kazimierz Dolny;51.319;21.955;35
+Dołhobyczów;50.586;24.036;15
+Dorohusk-Osada;51.171;23.793;9
+Dorohusk;51.155;23.803;5
+#PL;Lubusz
+Dobiegniew;52.969;15.754;32
+#PL;Mazovia
+Dobre;52.321;21.679;16
+Domanice;52.037;22.176;3
+#PL;Opole Voivodeship
+Dobrzeń Wielki;50.768;17.847;45
+Dobrodzień;50.729;18.445;40
+Domecko;50.617;17.862;12
+Domaszowice;51.043;17.889;11
+Domaradz;50.948;17.865;10
+Jasienica Dolna;50.517;17.500;9
+Dobra;50.452;17.907;8
+Dobieszowice;50.363;18.026;6
+#PL;Podlasie
+Dobrzyniewo Duże;53.200;23.011;12
+#PL;Pomerania
+Wrzeszcz Dolny;54.385;18.613;216
+Rekowo Dolne;54.631;18.363;15
+#PL;Silesia
+Dolne Przedmieście;49.833;19.041;35
+Świerklany Dolne;50.018;18.577;34
+Dobieszowice;50.397;19.013;19
+Rycerka Dolna;49.478;19.062;15
+Międzyrzecze Dolne;49.855;18.954;11
+Biała Dolna;50.865;19.062;8
+#PL;Subcarpathia
+Ustrzyki Dolne;49.430;22.594;96
+Domaradz;49.787;21.946;31
+Grodzisko Dolne;50.162;22.463;17
+Łęki Dolne;49.974;21.247;15
+Tarnawa Dolna;49.477;22.258;9
+Lipnica Dolna;49.783;21.384;6
+#PL;Warmia-Masuria
+Dobre Miasto;53.987;20.397;105
+#PL;West Pomerania
+Dobrzany;53.359;15.429;24
+Dobra;53.586;15.310;23
+Dolice;53.191;15.203;20
+Dobra;53.488;14.386;10
+#PL;Łódź Voivodeship
+Dobroń;51.639;19.245;12
+Dobroszyce;51.145;19.411;10
+Domaniewice;52.006;19.803;9
+Dobra;51.870;19.562;5
+#PL;Świętokrzyskie
+Domaszowice;50.875;20.683;10
+#PR;Dorado
+Dorado;18.459;-66.268;131
+#PR;Peñuelas
+Santo Domingo;18.063;-66.752;36
+#PR;Río Grande
+La Dolores;18.375;-65.856;35
+#PT;Beja
+Minas de São Domingos;37.673;-7.498;25
+#PT;Bragança
+Miranda do Douro;41.497;-6.273;75
+#PT;Porto
+Foz do Douro;41.151;-8.671;110
+#PT;Viseu
+Ervedosa do Douro;41.166;-7.473;13
+#PY;Alto Paraná Department
+Doctor Juan León Mallorquín;-25.431;-55.254;75
+#PY;Caaguazú Department
+Doctor Juan Manuel Frutos;-25.384;-55.832;48
+Doctor Cecilio Báez;-25.069;-56.243;20
+#RO;Alba County
+Dobra;45.769;23.642;11
+Doştat;45.967;23.850;10
+#RO;Arad County
+Dorobanți;46.350;21.244;18
+Dorgoş;46.050;21.833;14
+#RO;Arges
+Domneşti;45.200;24.833;32
+Dobreşti;44.967;25.133;18
+Dobrotu;45.206;24.659;10
+Dobrogostea;44.929;24.784;8
+#RO;Bacău County
+Dofteana;46.317;26.517;108
+Gheorghe Doja;46.378;26.962;11
+#RO;Bihor County
+Dobreşti;46.850;22.300;56
+Dobricionești;46.995;22.478;6
+#RO;Bistrița-Năsăud County
+Dobric;47.247;24.128;11
+Dobricel;47.297;24.113;7
+Domnești;47.037;24.477;7
+Dorolea;47.173;24.638;7
+#RO;Botoșani County
+Dobârceni;47.817;27.067;29
+Dorobanți;47.882;26.647;15
+Doina;47.542;27.196;6
+Dolina;47.828;26.459;6
+#RO;Brașov County
+Dopca;45.984;25.385;5
+#RO;Caraș-Severin County
+Dognecea;45.274;21.757;20
+Doclin;45.297;21.654;20
+Domaşnea;45.083;22.317;14
+Doman;45.265;21.916;8
+#RO;Cluj County
+Aşchileu Dorna;46.983;23.483;18
+#RO;Constanța County
+Dobromir;44.017;27.783;26
+Dorobanțu;44.410;28.327;17
+#RO;Covasna County
+Dobârlău;45.733;25.883;23
+Doboșeni;46.124;25.593;14
+Dobolii de Jos;45.782;25.757;6
+#RO;Călărași County
+Dor Mărunt;44.450;26.917;68
+Dorobanţu;44.217;26.950;34
+Dorobanțu;44.354;26.393;13
+#RO;Dolj
+Dobreşti;43.967;23.950;28
+Dobrotești;43.961;24.124;14
+Dobridor;44.119;23.170;10
+Domnu Tudor;44.140;23.319;5
+#RO;Dâmbovița County
+Doiceşti;44.983;25.400;47
+Dobra;44.783;25.717;38
+#RO;Giurgiu County
+Dobreni;44.254;26.213;23
+Podu Doamnei;44.308;25.745;6
+#RO;Gorj County
+Dobrița;45.135;23.174;13
+#RO;Harghita County
+Dobeni;46.288;25.188;6
+#RO;Hunedoara County
+Dobra;45.917;22.567;35
+#RO;Ialomița County
+Gheorghe Doja;44.616;27.187;26
+#RO;Iași County
+Dolheşti;46.867;27.900;28
+Dobrovăţ;46.950;27.700;26
+Domnița;47.021;27.335;10
+Dorobanț;47.227;27.594;10
+Doroșcani;47.146;27.267;6
+#RO;Ilfov
+Dobroeşti;44.450;26.183;66
+Domneşti-Sârbi;44.383;25.917;64
+Domnești;44.399;25.916;54
+Moara Domnească;44.494;26.258;6
+#RO;Mehedinți County
+Dobra;44.391;23.090;7
+#RO;Mureș County
+Gheorghe Doja;46.467;24.500;28
+#RO;Neamț County
+Doljeşti;47.033;26.983;74
+Dobreni;46.983;26.417;36
+Dochia;46.907;26.568;21
+Dodeni;46.926;26.093;21
+Dolhești;47.212;26.067;14
+#RO;Olt
+Dobrosloveni;44.183;24.367;38
+Dobrun;44.267;24.217;34
+Dobroteasa;44.783;24.383;21
+Dobreţu;44.500;23.950;15
+Doanca;43.849;24.649;14
+Dobrotinet;44.480;24.347;12
+Dobriceni;44.525;24.012;9
+Doba;44.487;24.244;6
+#RO;Prahova
+Doftana;45.150;25.800;68
+Balta Doamnei;44.758;26.174;27
+Moara Domnească;44.857;26.151;9
+#RO;Satu Mare County
+Dorolţ;47.850;22.817;34
+Doba;47.733;22.717;27
+Dobra;47.495;22.828;13
+Domănești;47.711;22.590;11
+#RO;Suceava
+Dolhasca;47.433;26.600;110
+Dorna Cândrenilor;47.350;25.250;46
+Dorneşti;47.872;26.004;44
+Şaru Dornei;47.283;25.350;43
+Dolheștii-Mari;47.450;26.513;20
+Dolheștii Mici;47.436;26.552;13
+Dorna-Arini;47.338;25.407;12
+Prisaca Dornei;47.542;25.658;9
+Doroteia;47.500;25.798;9
+#RO;Sălaj County
+Dobrin;47.283;23.133;17
+Doba;47.291;23.096;7
+#RO;Teleorman County
+Dobroteşti;44.283;24.883;51
+Dobreni;44.417;25.117;33
+Dorobanțu;43.992;24.826;6
+#RO;Timiș County
+Dolaț;45.430;21.066;5
+#RO;Tulcea County
+Dorobanţu;44.950;28.267;18
+#RO;Vaslui County
+Dodești;46.355;27.893;16
+Moara Domnească;46.714;27.759;12
+Doagele;46.671;27.332;9
+Docani;46.141;27.752;7
+#RO;Vrancea
+Domnești-Târg;46.017;27.183;12
+#RO;Vâlcea County
+Dobrușa;44.626;24.208;16
+Dozești;44.796;23.961;5
+#RS;Central Serbia
+Dobanovci;44.826;20.225;76
+Donji Milanovac;44.466;22.152;24
+Donji Dobrić;44.612;19.331;17
+Dobrić;44.702;19.579;14
+Donja Dubona;44.521;20.727;10
+Donja Gorevnica;43.877;20.500;10
+Gornji Dobrić;44.583;19.309;9
+Dolac naselje;43.295;22.206;9
+Donja Badanja;44.506;19.475;8
+Donja Konjuša;43.223;21.414;5
+Doljevac;43.198;21.833;0
+#RS;Vojvodina
+Doroslovo;45.607;19.189;21
+Dobrica;45.213;20.850;20
+#RU;Adygeya Republic
+Dondukovskaya;44.882;40.363;66
+#RU;Bryansk Oblast
+Dobrun’;53.187;34.240;41
+#RU;Chelyabinsk
+Dolgoderevenskoye;55.350;61.342;70
+#RU;Dagestan
+Dorgeli;42.667;47.294;52
+#RU;Kaliningrad Oblast
+Donskoye;54.938;19.968;32
+#RU;Krasnodar Krai
+Dolzhanskaya;46.634;37.802;72
+#RU;Lipetsk Oblast
+Dobrinka;52.165;40.473;101
+Dolgorukovo;52.323;38.354;56
+Dobroye;52.863;39.805;56
+Donskoye;52.617;38.974;39
+#RU;Moscow
+Dorogomilovo;55.742;37.547;680
+#RU;Moscow Oblast
+Dolgoprudnyy;55.950;37.502;683
+Dorokhovo;55.551;36.374;43
+Dolgoye Lëdovo;55.861;37.974;9
+Dor;55.798;35.521;8
+#RU;Nizhny Novgorod Oblast
+Doschatoye;55.389;42.103;51
+#RU;Novosibirsk Oblast
+Dovol’noye;54.495;79.668;68
+Dorogino;54.360;83.320;38
+#RU;Orenburg Oblast
+Dombarovskiy;50.758;59.539;96
+#RU;Oryol oblast
+Vyshneye Dolgoye;52.063;37.405;50
+Dolgoye;52.058;37.525;0
+#RU;Primorye
+Dostoyevka;44.326;133.481;17
+#RU;Republic of Tyva
+Ak-Dovurak;51.175;90.598;126
+#RU;Rostov
+Donskoy;47.414;40.257;136
+Ust’-Donetskiy;47.644;40.872;114
+#RU;Sakhalin Oblast
+Dolinsk;47.328;142.796;120
+#RU;Smolensk Oblast
+Dorogobuzh;54.915;33.299;123
+#RU;Tambov Oblast
+Donskoye;52.775;41.478;43
+#RU;Vladimir Oblast
+Dobryatino;55.505;41.319;19
+#RU;Zabaykalskiy (Transbaikal) Kray
+Domna;51.894;113.152;66
+#SE;Skåne
+Dösjebro;55.821;13.029;9
+Domsten;56.119;12.607;6
+#SE;Västerbotten
+Dorotea;64.262;16.413;15
+#SE;Västra Götaland
+Donsö;57.600;11.799;14
+#SG;
+Dover;1.305;103.780;113
+#SI;Dobrna
+Dobrna;46.337;15.226;5
+#SI;Dol pri Ljubljani
+Dolsko;46.092;14.677;6
+Dol pri Ljubljani;46.089;14.601;2
+#SI;Dolenjske Toplice
+Dolenjske Toplice;45.757;15.059;9
+#SI;Lukovica
+Lukovica pri Domžalah;46.170;14.692;4
+#SI;Municipality of Beltinci
+Dokležovje;46.603;16.178;9
+#SI;Municipality of Bled
+Blejska Dobrava;46.400;14.100;10
+#SI;Municipality of Brda
+Dobrovo;45.997;13.527;3
+#SI;Municipality of Brežice
+Dobova;45.897;15.664;7
+Sela pri Dobovi;45.917;15.633;6
+#SI;Municipality of Dobje
+Dobje pri Planini;46.137;15.394;1
+#SI;Municipality of Dobrova–Polhov Gradec
+Dobrova;46.046;14.392;9
+#SI;Municipality of Dobrovnik
+Dobrovnik;46.651;16.352;10
+#SI;Municipality of Domžale
+Domžale;46.138;14.594;132
+Dob;46.152;14.629;16
+#SI;Municipality of Dornava
+Dornava;46.436;15.953;13
+#SI;Municipality of Hrastnik
+Dol pri Hrastniku;46.142;15.113;15
+#SI;Municipality of Ilirska Bistrica
+Dolnji Zemon;45.548;14.266;5
+#SI;Municipality of Kočevje
+Dolga Vas;45.617;14.885;8
+#SI;Municipality of Kranjska Gora
+Dovje;46.469;13.972;6
+#SI;Municipality of Lendava
+Dolga Vas;46.588;16.442;6
+#SI;Municipality of Loška Dolina
+Leskova Dolina;45.621;14.461;5
+#SI;Municipality of Miklavž na Dravskem Polju
+Dobrovce;46.480;15.703;8
+#SI;Municipality of Mislinja
+Gornji Dolič;46.423;15.184;5
+#SI;Municipality of Ravne na Koroškem
+Dobja Vas;46.543;14.943;7
+#SI;Municipality of Ribnica
+Dolenja Vas;45.706;14.754;7
+#SI;Municipality of Sevnica
+Dolenji Boštanj;46.009;15.291;7
+#SI;Municipality of Črenšovci
+Dolnja Bistrica;46.540;16.289;6
+#SI;Municipality of Šempeter–Vrtojba
+Rožna Dolina;45.942;13.668;11
+#SI;Municipality of Šentrupert
+Šentrupert na Dolenjskem;45.978;15.093;3
+#SI;Municipality of Žalec
+Šempeter v Savinjski Dolini;46.256;15.122;20
+#SI;Prebold
+Dolenja Vas;46.241;15.095;6
+#SI;Urban Municipality of Maribor
+Dogoše;46.523;15.707;8
+#SI;Urban Municipality of Nova Gorica
+Dornberk;45.890;13.737;8
+#SI;Urban Municipality of Slovenj Gradec
+Mislinjska Dobrava;46.465;15.124;7
+#SK;Bratislava Region
+Doľany;48.416;17.376;11
+#SK;Košice Region
+Dobšiná;48.821;20.370;51
+#SK;Nitra Region
+Domaša;48.006;18.659;14
+Dolné Obdokovce;48.313;18.210;12
+Dolné Lefantovce;48.425;18.125;7
+Veľká Dolina;48.185;18.030;7
+#SK;Trenčín Region
+Dolná Súča;48.961;18.032;30
+Dolné Vestenice;48.703;18.397;23
+Dohňany;49.149;18.286;19
+Dolné Kočkovce;49.094;18.325;12
+Dolná Breznica;49.081;18.261;10
+Dolné Srnie;48.802;17.821;10
+Dolná Poruba;48.912;18.297;8
+#SK;Trnava Region
+Dolná Krupá;48.483;17.551;24
+Dolný Štál;47.933;17.717;19
+Dolné Orešany;48.440;17.429;14
+Dolná Streda;48.269;17.750;14
+Dojč;48.678;17.254;14
+Dolný Lopašov;48.574;17.646;10
+Dobrá Voda;48.597;17.538;8
+#SK;Žilina Region
+Dolný Vadičov;49.270;18.846;5
+#SM;Domagnano
+Domagnano;43.950;12.468;32
+#SM;Serravalle
+Dogana;43.980;12.491;70
+#ST;São Tomé Island
+Dona Eugénia;0.140;6.611;36
+#TH;Bangkok
+Don Mueang;13.913;100.590;0
+#TH;Buriram
+Khaen Dong;15.325;103.133;0
+#TH;Chiang Mai
+Doi Tao;17.953;98.685;0
+Doi Lo;18.461;98.778;0
+#TH;Chiang Rai
+Doi Luang;20.118;100.099;0
+#TH;Kalasin
+Don Chan;16.457;103.696;0
+#TH;Mukdahan
+Don Tan;16.317;104.920;0
+Dong Luang;16.816;104.538;0
+#TH;Nakhon Pathom
+Don Tum;13.961;100.079;0
+#TH;Phichit
+Dong Charoen;16.021;100.663;0
+#TH;Prachin Buri
+Ban Dong Phra Ram;14.067;101.400;127
+Dong Khilek;14.084;101.427;96
+#TH;Saraburi
+Don Phut;14.591;100.628;0
+#TH;Suphan Buri
+Doembang Nangbuat;14.833;100.100;147
+Don Chedi;14.635;100.021;0
+Doem Bang Nang Buat;14.854;100.098;0
+#TH;Surat Thani
+Don Sak;9.317;99.692;124
+Ban Na Doem;8.884;99.310;0
+#TH;Surin
+Phanom Dong Rak;14.446;103.305;0
+#TH;Ubon Ratchathani
+Don Mot Daeng;15.379;105.028;0
+#TM;Lebap
+Dostluk;37.745;65.338;137
+Döwletli;38.011;65.568;49
+#TR;Adana
+Doğankent;36.844;35.344;51
+Dörtler;37.096;35.248;9
+Doğanbeyli;38.131;36.136;7
+Doğanlı;38.246;36.130;6
+Dölekli;37.588;35.304;6
+#TR;Adıyaman Province
+Doyran;37.668;38.148;6
+Dolunca;37.907;38.592;6
+#TR;Afyonkarahisar Province
+Doğanlı;38.284;30.437;8
+Dombay;38.154;30.209;1
+#TR;Amasya
+Doğantepe;40.598;35.604;9
+#TR;Antalya
+Doğançam;36.763;31.527;7
+Doğantaş;36.446;29.837;6
+Dolbazlar;36.843;31.418;6
+Döşemealtı;37.023;30.602;0
+#TR;Ardahan
+Doğruyol;41.062;43.334;0
+#TR;Aydın
+Donduran;37.834;28.243;10
+Doğanbey;37.617;27.183;7
+#TR;Ağrı
+Doğansu;39.132;42.732;49
+Dorukdibi;39.387;42.777;9
+#TR;Balıkesir
+Doğa;40.154;28.113;6
+#TR;Batman
+Doğankavak;37.963;41.227;21
+Dörtbölük;38.452;41.409;5
+#TR;Bilecik
+Dodurga;39.800;29.917;24
+#TR;Bolu
+Dörtdivan;40.721;32.063;36
+Doğancı;40.771;32.059;11
+#TR;Diyarbakır Province
+Doruk;37.703;40.792;6
+Doluçanak;38.015;40.726;5
+#TR;Düzce
+Doğanlı;40.801;31.237;21
+Döngeli;41.076;31.178;6
+#TR;Edirne
+Doyran;41.485;26.605;6
+#TR;Erzincan
+Doğanbeyli;39.695;39.035;0
+#TR;Eskişehir
+Doğançayır;39.534;30.833;8
+#TR;Gaziantep
+Doğrular;36.956;37.762;19
+Doğanpınar;36.843;37.618;9
+#TR;Giresun
+Doğankent;40.807;38.917;37
+#TR;Hakkâri
+Doski Vadisi;37.416;44.111;7
+#TR;Hatay
+Doğanköy;36.233;36.109;7
+#TR;Istanbul
+Doğancılı;41.194;29.440;8
+#TR;Kars Province
+Doğruyol;40.980;43.471;7
+#TR;Kastamonu
+Doğanyurt;42.005;33.460;16
+#TR;Konya
+Doğanhisar;38.146;31.676;99
+Doğanbey;37.800;31.891;0
+#TR;Kütahya
+Domaniç;39.802;29.609;50
+#TR;Malatya
+Doğanşehir;38.086;37.871;148
+Doğanyol;38.307;39.034;63
+#TR;Mardin
+Doyuran;37.122;40.637;7
+#TR;Mersin
+Doğlu;36.747;34.425;6
+#TR;Sakarya
+Dokurcun;40.573;30.868;0
+Doğançay;40.626;30.336;0
+#TR;Siirt
+Doğanköy;37.762;42.790;20
+Doğanca;37.800;42.331;20
+Doluharman;37.986;41.916;8
+#TR;Sivas
+Doğanşar;40.208;37.531;38
+#TR;Tokat Province
+Dökmetepe;40.312;36.292;0
+Doğanyurt;40.688;36.716;0
+#TR;Van
+Dorutay;38.799;44.067;0
+#TR;Çorum
+Dodurga;40.855;34.807;0
+#TR;Şanlıurfa
+Dorumali;36.805;38.853;12
+#TW;Taiwan
+Dongshi;23.457;120.150;150
+#UA;Cherkasy
+Domantove;49.673;31.914;22
+Dobrovody;48.769;30.391;10
+#UA;Chernihiv Oblast
+Dobrianka;52.062;31.183;32
+#UA;Chernivtsi
+Doroshivtsi;48.590;25.886;15
+Dobrynivtsi;48.483;26.020;15
+Dolynyany;48.407;26.430;14
+Dolishniy Shepit;48.004;25.281;13
+Dovhopillya;48.072;24.980;12
+Dovzhok;48.342;26.331;10
+#UA;Crimea
+Dobroye;44.866;34.227;30
+Donske;45.045;34.214;20
+Dolinnoye;44.753;33.778;16
+Sonyachna Dolyna;44.872;35.106;15
+Dobrushino;45.374;33.365;12
+Dolinka;45.242;33.664;9
+Dolynivka;45.138;34.381;7
+Dolossy;44.534;34.187;7
+Dolinka;45.862;33.941;6
+#UA;Dnipropetrovsk
+Velyka Dolyna;47.534;33.720;28
+Doslidne;48.385;35.031;21
+Dobra Nadiya;47.594;34.700;6
+#UA;Donetsk
+Novyi Donbas;48.067;38.783;126
+Donske;47.514;37.537;54
+Dobropillia;48.421;37.049;11
+Dolyna;48.995;37.432;6
+Novyi Donbas;48.450;37.180;5
+#UA;Ivano-Frankivsk
+Hody-Dobrovidka;48.603;25.077;10
+Dovhe-Kaluske;48.989;24.309;9
+#UA;Kharkiv
+Donets;49.508;36.566;89
+Dokuchayevske;49.892;36.452;73
+Domakha;48.862;36.298;9
+#UA;Kherson
+Dolmativka;46.215;32.465;14
+Dobropillia;46.235;32.581;11
+#UA;Kirovohrad
+Dobrovelychkivka;48.389;31.180;56
+Dokuchayeve;47.830;32.630;12
+Dolynivka;48.382;29.918;11
+Dorozhynka;48.292;30.749;7
+Dobronadiivka;48.593;33.393;5
+#UA;Kyiv City
+Dobryi Shlyakh;50.395;30.520;39
+#UA;Kyiv Oblast
+Dobrynin Quarter;51.522;30.769;20
+#UA;Luhansk
+Donetskyi;48.700;38.676;35
+Dovzhanskyi;47.858;39.748;7
+#UA;Lviv
+Dobrotvir;50.205;24.384;64
+Dobromyl;49.572;22.785;45
+Staryi Dobrotvir;50.232;24.377;12
+Dobrivliany;49.441;23.567;11
+Dobrosyn;50.132;23.842;0
+#UA;Mykolaiv
+Domanivka;47.629;30.986;60
+Doroshivka;47.478;31.463;21
+Dobre;47.310;32.449;17
+Dobra Prystan;48.134;30.618;10
+Chervona Dolyna;47.148;32.663;8
+Dobra Krynytsia;47.240;32.321;7
+#UA;Odesa
+Dobroslav;46.821;30.945;68
+Dolynske;47.529;29.929;40
+Dolyns’ke;45.469;28.326;27
+Dobrooleksandrivka;46.337;30.488;19
+Nova Dofinivka;46.580;30.906;13
+Nova Dolyna;46.401;30.583;13
+Vesela Dolyna;46.232;29.324;12
+Dolynka;45.934;29.647;9
+Dovzhanka;47.483;29.397;9
+Dolynivka;45.993;29.524;8
+Dolynivka;46.039;30.121;7
+Doslidne;46.592;30.396;7
+#UA;Poltava
+Vesela Dolyna;49.404;33.482;8
+#UA;Sumy
+Lypova Dolyna;50.563;33.792;52
+#UA;Volyn
+Dobre;51.692;24.784;13
+Dolsk;51.899;25.513;8
+Dorosyni;50.947;25.010;0
+#UA;Zakarpattia
+Dovhe;48.367;23.281;65
+Velyka Dobron;48.420;22.389;56
+Dobrianske;48.066;23.715;27
+Mala Dobron;48.438;22.357;19
+Dorobratovo;48.353;22.903;18
+Dobrik;48.013;23.901;11
+Dovhe Pole;48.524;22.342;6
+Domashyn;48.969;22.550;6
+#UA;Zaporizhzhia
+Dolynske;46.787;35.208;8
+Dolynske;47.787;34.943;7
+#UA;Zhytomyr Oblast
+Dovbysh;50.371;27.988;41
+#US;Alabama
+Dora;33.729;-87.090;20
+Double Springs;34.146;-87.402;11
+Douglas;34.174;-86.324;8
+Dodge City;34.041;-86.886;6
+#US;Arizona
+Dolan Springs;35.592;-114.273;20
+Donovan Estates;32.709;-114.678;15
+#US;Arkansas
+Dover;35.401;-93.114;14
+#US;California
+West Rancho Dominguez;33.894;-118.271;57
+Dos Palos;36.986;-120.627;51
+Bonny Doon;37.042;-122.151;27
+Dogtown;38.214;-121.089;25
+Dollar Point;39.188;-120.100;12
+Dorris;41.967;-121.918;9
+Douglas City;40.652;-122.945;7
+Doyle;40.028;-120.104;7
+Dobbins;39.372;-121.206;6
+Dorrington;38.301;-120.277;6
+Downieville;39.559;-120.827;3
+#US;Colorado
+Dove Valley;39.577;-104.836;52
+Dolores;37.474;-108.505;10
+Dotsero;39.650;-107.060;7
+Dove Creek;37.766;-108.906;7
+Downieville-Lawson-Dumont;39.765;-105.618;6
+#US;Delaware
+Dover Base Housing;39.118;-75.484;34
+#US;Florida
+Mount Dora;28.802;-81.645;135
+Doctor Phillips;28.449;-81.492;110
+Dover;27.994;-82.220;37
+#US;Georgia
+Douglas;31.509;-82.850;117
+Doraville;33.898;-84.283;109
+Dock Junction;31.202;-81.517;77
+Donalsonville;31.040;-84.879;27
+Doerun;31.320;-83.917;8
+#US;Hawaii
+Downtown;21.302;-157.858;124
+Dowsett Highlands;21.337;-157.834;54
+#US;Idaho
+Dover;48.252;-116.611;7
+Downey;42.429;-112.124;6
+#US;Illinois
+Douglas;41.835;-87.618;203
+Downs;40.397;-88.871;10
+Dongola;37.361;-89.166;7
+#US;Iowa
+Donnellson;40.643;-91.565;9
+Doon;43.279;-96.233;6
+Dows;42.657;-93.501;5
+#US;Kansas
+El Dorado;37.817;-96.862;129
+Douglass;37.519;-97.013;17
+Downs;39.499;-98.542;9
+#US;Kentucky
+Douglass Hills;38.238;-85.553;57
+Doe Valley;37.957;-86.117;19
+#US;Louisiana
+Donaldsonville;30.101;-90.994;78
+Doyline;32.536;-93.411;8
+#US;Maine
+Dover-Foxcroft;45.183;-69.227;25
+#US;Maryland
+Downtown;39.291;-76.615;72
+Dolfield;39.338;-76.680;18
+Dorchester;39.332;-76.686;16
+#US;Massachusetts
+Suffolk Downs Station;42.390;-70.998;150
+Douglas;42.054;-71.740;72
+East Douglas;42.072;-71.713;26
+Dover;42.246;-71.283;23
+#US;Michigan
+Dowagiac;41.984;-86.109;59
+Douglas;42.643;-86.201;13
+Dollar Bay;47.120;-88.512;11
+#US;Minnesota
+Dodge Center;44.028;-92.855;27
+Dover;43.974;-92.139;7
+#US;Missouri
+El Dorado Springs;37.877;-94.021;36
+Doniphan;36.621;-90.823;20
+Doe Run;37.743;-90.498;9
+Doolittle;37.940;-91.881;6
+#US;Nebraska
+Doniphan;40.772;-98.370;8
+Dodge;41.721;-96.883;6
+Dorchester;40.647;-97.113;6
+#US;New Jersey
+Springfield Downtown;40.705;-74.317;15
+Dover Beaches North;39.991;-74.064;12
+Dover Beaches South;39.956;-74.074;12
+#US;New Mexico
+Ruidoso Downs;33.329;-105.604;26
+Santo Domingo Pueblo;35.515;-106.366;25
+Doña Ana;32.390;-106.814;12
+#US;New York
+Douglaston;40.769;-73.747;148
+Dobbs Ferry;41.015;-73.873;111
+Dongan Hills;40.588;-74.096;95
+New Dorp;40.574;-74.116;73
+Downtown Brooklyn;40.694;-73.986;71
+New Dorp Beach;40.565;-74.103;62
+Dolgeville;43.101;-74.773;21
+Dover Plains;41.741;-73.577;13
+Downsville;42.081;-74.996;6
+#US;North Carolina
+Dobson;36.396;-80.723;16
+Dortches;36.011;-77.857;9
+Dobbins Heights;34.905;-79.692;8
+#US;Ohio
+Dover;40.521;-81.474;129
+Doylestown;40.970;-81.697;31
+#US;Oregon
+Donald;45.222;-122.839;10
+#US;Pennsylvania
+Dormont;40.396;-80.033;85
+Doylestown;40.310;-75.130;83
+Downingtown;40.007;-75.703;79
+Donora;40.173;-79.858;47
+Dorneyville;40.575;-75.520;44
+Dover;40.002;-76.850;20
+#US;Tennessee
+Dover;36.488;-87.838;15
+Dodson Branch;36.313;-85.532;11
+Doyle;35.853;-85.512;5
+#US;Texas
+Mila Doce;26.226;-97.959;62
+Doffing;26.275;-98.386;51
+Double Oak;33.065;-97.111;31
+Doolittle;26.353;-98.117;28
+#US;Vermont
+Dover;42.944;-72.804;14
+#US;Virginia
+Dooms;38.109;-78.858;13
+#US;Washington
+Dollar Corner;45.780;-122.600;11
+#US;Wisconsin
+Dodgeville;42.960;-90.130;47
+Dousman;43.014;-88.473;23
+Dorchester;45.003;-90.336;9
+Camp Douglas;43.922;-90.272;6
+#US;Wyoming
+Douglas;42.760;-105.382;65
+#VC;Grenadines Parish
+Dovers;12.892;-61.185;5
+#VE;Barinas
+Dolores;8.286;-69.566;0
+#VE;Miranda
+La Dolorita;10.488;-66.786;568
+#VE;Mérida
+Santo Domingo;8.861;-70.695;0
+#VN;An Giang
+Dương Đông;10.217;103.959;150
+#VN;Bac Ninh
+Đồi Ngô;21.306;106.387;0
+Bích Động;21.274;106.101;0
+#VN;Cao Bằng Province
+Thị Trấn Đông Khê;22.429;106.432;91
+#VN;Da Nang City
+Đại Đồng;15.874;108.021;107
+#VN;Dak Lak
+Đồng Xuân;13.377;109.108;0
+#VN;Gia Lai
+Kon Dơng;14.039;108.250;0
+#VN;Hanoi
+Đông Anh;21.140;105.849;0
+#VN;Hà Tĩnh Province
+Đồng Lộc;18.376;105.717;61
+#VN;Hưng Yên Province
+Đông Hưng;20.557;106.355;0
+#VN;Lam Dong
+Đồng Nai;11.580;107.365;0
+#VN;Lạng Sơn Province
+Thị Trấn Đồng Đăng;21.951;106.698;89
+Đồng Mỏ;21.657;106.578;0
+#VN;Ninh Binh
+Ngô Đồng;20.283;106.443;0
+#VN;Phu Tho
+Đoan Hùng;21.623;105.185;0
+#VN;Quang Tri
+Đồng Lê;17.884;106.025;0
+#VN;Tay Ninh
+Đông Thành;10.892;106.306;0
+#VN;Thừa Thiên Huế Province
+Đông Sơn;16.113;107.320;11
+#VN;Tuyen Quang
+Thị Trấn Đồng Văn;23.278;105.363;79
+#VN;Điện Biên Province
+Điện Biên Đông;21.297;103.220;0
+#XK;Gjilan
+Donja Budriga;42.410;21.455;8
+#ZA;Eastern Cape
+Dordrecht;-31.372;27.049;123
+#ZA;Mpumalanga
+Doornkop;-25.608;29.431;60
+#ZA;Northern Cape
+Douglas;-29.055;23.774;0
+#ZA;Western Cape
+De Doorns;-33.477;19.666;127
+Doringbaai;-31.817;18.237;15
+#ZW;Manicaland
+Dorowa Mining Lease;-19.067;31.750;17
+
+doubayi;Dubai;AE
+dobai;Dubai;AE
+doradus;Dourados;BR
+dovrados;Dourados;BR
+do uradosa;Dourados;BR
+doula;Douala;CM
+douara;Douala;CM
+dongzhen;Xinyi;CN
+dong ying;Dongying;CN
+dong tai;Dongtai;CN
+dong sheng;Dongsheng;CN
+dong hai;Donghai;CN
+dongwen shehiri;Dongguan;CN
+dong guan;Dongguan;CN
+dong wan shi;Dongguan;CN
+donggu ana;Dongguan;CN
+dongfang;Basuo;CN
+dong fang shi;Basuo;CN
+dongliao;Longshan;CN
+dong he;Donghe;CN
+dongcheng;Nanchuan;CN
+dong cheng;Nanchuan;CN
+dos quebradas;Dosquebradas;CO
+doskebradas;Dosquebradas;CO
+doresuden;Dresden;DE
+doleuteumunteu;Dortmund;DE
+dortamunda;Dortmund;DE
+dorutomunto;Dortmund;DE
+doemjat;Damietta;EG
+doon edin;Edinburgh;GB
+doemai;Dumai;ID
+doublino;Dublin;IE
+dou bai lin;Dublin;IE
+dourugapuru;Durgapur;IN
+dourugu;Durg;IN
+dombivli;Dombivali;IN
+dombibali;Dombivali;IN
+dong bi fu li;Dombivali;IN
+dohuk;Dihok;IQ
+dowzdab;Zahedan;IR
+dou ling;Turin;IT
+doyota si;Toyota;JP
+doyohasi si;Toyohashi;JP
+dokyo;Tokyo;JP
+dong jing;Tokyo;JP
+dong gyeong;Tokyo;JP
+dokusima si;Tokushima;JP
+dokolojawa si;Tokorozawa;JP
+dong da ban;Higashiosaka;JP
+dourango;Victoria de Durango;MX
+dou hu;Tawau;MY
+dogu kudues;East Jerusalem;PS
+dogu kudus;East Jerusalem;PS
+dong ye lu sa leng;East Jerusalem;PS
+dong yelusallem;East Jerusalem;PS
+dongerusaremu;East Jerusalem;PS
+dong fang shi;Ciudad del Este;PY
+do ha;Doha;QA
+doho;Doha;QA
+dokha;Doha;QA
+dokho;Doha;QA
+dooxa;Doha;QA
+don umbalne rostov;Rostov-on-Don;RU
+dondaguy rostov;Rostov-on-Don;RU
+dondagy rostov;Rostov-on-Don;RU
+dondokhi rostov;Rostov-on-Don;RU
+doni rostov;Rostov-on-Don;RU
+donyn rostov;Rostov-on-Don;RU
+domas;Damascus;SY
+doesjanbe;Dushanbe;TJ
+douchanbe;Dushanbe;TJ
+doushanbe;Dushanbe;TJ
+dorylaeum;Eskişehir;TR
+dodom;Dodoma;TZ
+do do ma;Dodoma;TZ
+donbas city;Donetsk;UA
+donbas siti;Donetsk;UA
+donec k;Donetsk;UA
+doneck;Donetsk;UA
+donesk;Donetsk;UA
+donetk;Donetsk;UA
+donezk;Donetsk;UA
+donieck;Donetsk;UA
+donietsk;Donetsk;UA
+donjeck;Donetsk;UA
+do net skh;Donetsk;UA
+donaatit;Donetsk;UA
+donecheukeu;Donetsk;UA
+donetsuiku;Donetsk;UA
+donipuro;Dnipro;UA
+donipurozerujinshiku;Kamyanske;UA
+donipuro de qu;Dniprovskyi;UA
+doo dah;Wichita;US
+doodah;Wichita;US
+dorchester heights;South Boston;US
+dong trieu;Thị Trấn Đông Triều;VN
+dong da;Đống Đa;VN
+dongda;Đống Đa;VN
+dong lun dui;East London;ZA

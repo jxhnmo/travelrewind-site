@@ -1,0 +1,146 @@
+#AO;Uíge
+Icoca;-6.199;16.196;0
+#AR;Catamarca
+Icaño;-28.919;-65.330;32
+#BD;Khulna Division
+Ichhāli;23.229;89.241;19
+#BE;Flanders
+Ichtegem;51.096;3.015;136
+#BR;Bahia
+Ichu;-11.749;-39.192;62
+#BR;Espírito Santo
+Iconha;-20.793;-40.811;123
+#BR;Minas Gerais
+Icaraí de Minas;-16.218;-44.903;107
+#BR;Paraná
+Icaraíma;-23.396;-53.614;90
+#BR;São Paulo
+Icém;-20.342;-49.195;78
+#CO;Tolima Department
+Icononzo;4.177;-74.533;108
+#DE;Baden-Wurttemberg
+Ichenheim;48.433;7.811;30
+#DE;Bavaria
+Ichenhausen;48.371;10.307;85
+Icking;47.950;11.433;36
+#DE;Thuringia
+Ichtershausen;50.876;10.970;39
+Ichstedt;51.383;11.200;7
+#GB;England
+Ickenham;51.564;-0.444;136
+Icklesham;50.916;0.668;9
+Ickleton;52.072;0.177;7
+Ickford;51.761;-1.061;7
+#HR;Primorje-Gorski Kotar
+Ičići;45.307;14.280;8
+#IN;Gujarat
+Ichchhapor;21.193;72.737;121
+#IN;Telangana
+Ichora;19.430;78.453;124
+#IN;West Bengal
+Ichhanagari;22.687;88.100;45
+Ichhapur;22.632;88.117;30
+#IR;Zanjan
+Īch;36.453;48.212;21
+#JP;Chiba
+Ichikawa;35.734;139.906;4967
+Ichinomiya;35.372;140.380;125
+Ichikawa-minami;35.726;139.904;0
+#JP;Iwate
+Ichinohe;40.220;141.290;121
+#JP;Mie
+Shimo-ichigi;33.831;136.051;81
+#JP;Nagano
+Ichiba;35.550;137.900;64
+Ichiba;35.550;138.050;10
+#JP;Tochigi
+Ichikai;36.543;140.102;113
+#JP;Tokyo
+Ichinoe;35.691;139.883;209
+Ichigaya-honmurachō;35.694;139.729;27
+#JP;Yamanashi
+Ichikawadaimon;35.567;138.500;147
+#MX;Campeche
+Ich-Ek;19.733;-89.967;10
+#MX;Chiapas
+Icalumtic;16.864;-92.658;6
+Ichintón;16.762;-92.682;5
+#MX;Michoacán
+Ichán;19.858;-102.054;39
+Ichamio;18.952;-101.824;7
+#MX;Puebla
+Icxotitla;20.243;-98.101;14
+#MX;Veracruz
+Ictzictic;19.788;-97.202;5
+#MX;Yucatán
+Ichmul;20.163;-88.608;9
+#NG;Delta
+Ichemidiara Commuity;5.665;5.766;50
+#NG;Kogi State
+Icheu;7.707;6.772;147
+#PA;Panamá
+Icantí;9.214;-78.683;6
+#PE;Ancash
+Ichic Huaylas;-9.037;-77.815;5
+#PE;Arequipa
+Ichupampa;-15.650;-71.687;7
+#PE;Cajamarca Department
+Ichocán;-7.368;-78.130;6
+#PE;Moquegua Department
+Ichuña;-16.141;-70.538;0
+#PH;Eastern Visayas
+Ichon;10.095;124.902;38
+#RO;Botoșani County
+Icușeni;47.593;26.596;14
+#RO;Cluj County
+Iclod;46.983;23.800;44
+#RO;Giurgiu County
+Icoana;44.493;25.746;10
+#RO;Iași County
+Icușeni;47.278;27.634;6
+#RO;Mureș County
+Iclănzel;46.533;24.283;23
+Iclandu Mare;46.528;24.265;7
+#RO;Neamț County
+Icuseşti;46.800;26.933;46
+#RO;Olt
+Icoana;44.417;24.717;23
+#TR;Elazığ
+İçme;38.613;39.551;0
+#TR;Istanbul
+İçmeler;40.846;29.309;14
+#TR;Mardin
+İçören;37.557;41.096;17
+#TR;Muğla
+İçmeler;36.799;28.226;96
+#TR;Nevşehir Province
+İcik;38.504;34.602;16
+#UA;Chernihiv Oblast
+Ichnia;50.859;32.391;104
+#UA;Crimea
+Ichki;45.343;34.925;104
+#US;North Carolina
+Icard;35.727;-81.471;27
+#VN;Hà Tĩnh Province
+Ich Hau;18.450;105.850;75
+
+ichun;Yichun;CN
+ican;Yichang;CN
+ichan;Yichang;CN
+ichow;Linyi;CN
+icututkart;Stuttgart;DE
+icosium;Algiers;DZ
+icalkarandzi;Ichalkaranji;IN
+ichokarejndzhi;Ichalkaranji;IN
+icalakaranaji;Ichalkaranji;IN
+icalakaranji;Ichalkaranji;IN
+icalkaranji;Ichalkaranji;IN
+icupakan;Isfahan;IR
+ichinomija;Ichinomiya;JP
+ichikhara;Ichihara;JP
+icihara;Ichihara;JP
+ichihala si;Ichihara;JP
+ichikava;Ichikawa;JP
+icel;Mersin;TR
+iconio;Konya;TR
+iconium;Konya;TR

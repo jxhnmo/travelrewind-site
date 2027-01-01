@@ -1,0 +1,43 @@
+#AL;Vlorë County
+Ksamil;39.769;20.000;30
+#DZ;Timimoun
+Ksar Kaddour;29.589;0.374;10
+#GR;Central Greece
+Ksyróvrisi;38.464;23.572;9
+#PL;Greater Poland
+Książ Wielkopolski;52.062;17.240;27
+#PL;Kujawsko-Pomorskie
+Książki;53.330;19.070;0
+#PL;Lesser Poland
+Książ Wielki;50.444;20.140;8
+Książnice;49.950;20.295;7
+#PL;Lower Silesia
+Księże;51.075;17.086;64
+Księże Małe-Księże Wielkie;51.073;17.089;55
+#PL;Lublin
+Księżomierz;50.909;21.990;12
+Księżpol;50.423;22.735;11
+#PL;Mazovia
+Książenice;52.078;20.697;6
+#PL;Silesia
+Książenice;50.155;18.599;25
+#PL;Łódź Voivodeship
+Ksawerów;51.683;19.403;63
+#RU;Kursk Oblast
+Kshenskiy;51.841;37.714;65
+#TN;Gafsa
+El Ksar;34.399;8.804;337
+#TN;Kef Governorate
+El Ksour;35.896;8.885;56
+#TN;Monastir Governorate
+Ksibet el Mediouni;35.686;10.843;145
+#TN;Nabeul Governorate
+Hennchir Ksar Rhaleb;36.983;11.050;45
+#TN;Sousse Governorate
+Ksiba;35.770;10.628;113
+
+ksngany;Kisangani;CD
+kskw;Cusco;PE
+ksla;Kassala;SD
+ksmayw;Kismayo;SO
+ksuan lok;Xuân Lộc;VN

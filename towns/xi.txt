@@ -1,0 +1,1439 @@
+#AL;Dibër County
+Xibër-Murrizë;41.455;20.026;0
+#AO;Cuando Province
+Xipundo;-16.671;22.221;0
+#AO;Luanda Norte
+Xinge;-9.776;19.136;0
+#AZ;Neftçala
+Xıllı;39.430;49.102;39
+#BR;Mato Grosso
+São José do Xingu;-10.804;-52.744;62
+Santa Cruz Do Xingu;-10.156;-52.394;28
+#BR;Rio Grande do Sul
+Novo Xingu;-27.747;-53.057;16
+#CN;Anhui
+Xiangyang;30.896;118.867;0
+Xiadu;30.924;118.778;0
+Xinhang;31.071;119.560;0
+Xianbao;31.275;118.529;0
+Xiaojiangba;31.285;118.062;0
+Xinfeng;31.489;118.689;0
+Xinxikou;29.778;118.702;0
+Xiaochuan;29.810;118.654;0
+Xintan;29.736;118.281;0
+Xiongcun;29.817;118.437;0
+Xiaxi;30.500;118.933;0
+Xinming;30.336;118.244;0
+Xinhua;30.448;118.039;0
+Xinfeng;30.504;118.078;0
+Xiyang;30.533;118.514;0
+Xiwu;29.906;117.885;0
+Xitou;30.011;118.467;0
+Xintian;30.755;118.769;0
+Xinshi;31.578;118.733;0
+Xinqiao;31.512;118.452;0
+Xinjie;32.632;118.845;0
+Xinglong;30.357;118.341;0
+Xinfeng;31.135;118.679;0
+Xin’an;29.888;117.280;0
+Xin’an;32.438;118.409;0
+Xikou;29.686;118.010;0
+Xihe;30.992;118.475;0
+Xidi;29.907;117.992;0
+Xibu;31.778;118.285;0
+Xiaozhou;29.772;118.579;0
+Xiaolukou;29.861;117.608;0
+Xianzong;31.801;118.008;0
+Xianyuan;30.305;118.200;0
+Xiangshan;31.661;118.587;0
+Xiangquan;31.871;118.318;0
+Xiakeng;29.959;118.663;0
+Xinmen;29.752;118.724;0
+Xiexiang;31.825;118.045;0
+Xiheshan;31.443;118.349;0
+Xiancun;30.137;118.015;0
+#CN;Beijing
+Xiji;39.814;116.877;0
+Xihongmen;39.791;116.345;0
+Xiayunling;39.724;115.736;0
+Xiangshan;39.993;116.201;0
+Xiangyang;39.742;115.957;0
+Xiwengzhuang;40.470;116.839;0
+Xitiangezhuang;40.404;116.766;0
+Xiong’erzhai;40.278;117.124;0
+Xingshou;40.220;116.406;0
+Xinchengzi;40.638;117.323;0
+Ximapo;40.167;116.648;0
+Xibeiwang;40.046;116.254;0
+Xiaotangshan;40.177;116.385;0
+Xiangying;40.568;116.147;0
+Xingfeng;39.730;116.337;0
+Xincun;39.839;116.303;0
+#CN;Chongqing
+Xiabao;31.575;109.521;145
+Xiuqi;31.877;108.782;139
+Xinsheng;29.105;106.633;139
+Xiannüshan;29.422;107.761;138
+Xikou;28.601;108.919;131
+Xihe;29.574;105.923;126
+Xinglong;29.258;109.037;115
+Xiaohe;28.659;108.637;111
+Xiaoxi;28.380;108.911;94
+Xiaozhou;30.910;108.513;91
+Xianyi;31.689;108.654;72
+Xinhua;29.324;108.604;71
+Xiaochang;29.343;108.512;69
+Xiaolin;29.788;105.852;68
+Xinxiang;30.500;108.273;67
+Xiaonanhai;29.661;108.763;67
+Xikou;30.610;108.339;57
+Xixin;29.919;108.395;35
+Xinle;29.927;108.468;33
+Xinsheng;30.210;107.946;0
+Xinli;30.281;107.645;0
+Xiangkou;29.328;107.764;0
+Xinshancun;29.486;106.479;0
+Xipeng;29.294;106.321;0
+Xinzheng;31.237;109.111;0
+Xingfeng;30.465;107.946;0
+Xixi;28.213;120.523;0
+Xi’ao;28.423;120.392;0
+Xincun;29.407;107.065;0
+#CN;Fujian
+Xiabaishi;26.815;119.679;83
+Xindian;24.610;118.241;81
+Xiahu;26.611;119.948;51
+Xibing;26.981;119.725;50
+Xinan;26.720;119.856;37
+Xiling;26.814;119.047;31
+Xindian;26.122;119.302;29
+Xiancun;26.939;119.360;22
+Xiangyun;24.971;118.160;18
+Xingongcun;25.380;116.155;9
+Xiyang;25.814;117.434;0
+Xiwei;26.190;118.374;0
+Xiuzhuan;24.104;116.964;0
+Xitianwei;25.490;119.041;0
+Xitan;27.010;119.617;0
+Xiqin;26.572;118.110;0
+Xiping;25.025;117.940;0
+Xiongshan;27.364;118.857;0
+Xiongjiang;26.335;118.742;0
+Xinxu;24.738;118.253;0
+Xinxian;25.656;119.053;0
+Xinquan;25.355;116.612;0
+Xinqiao;25.881;116.452;0
+Xinqiao;25.592;117.506;0
+Xingtian;27.500;118.067;0
+Xinglin;24.566;118.038;0
+Xinan;25.400;117.574;0
+Xikou;26.846;116.832;0
+Xietan;27.324;119.531;0
+Xipu;23.699;117.425;0
+Xiazhu;26.493;118.990;0
+Xiayang;26.774;117.993;0
+Xiayang;26.429;117.454;0
+Xiayang;25.496;117.998;0
+Xiayang;24.602;116.833;0
+Xiaqu;26.824;117.157;0
+Xiaoxi;24.352;117.291;0
+Xiaotao;25.731;117.123;0
+Xiaosong;27.170;118.386;0
+Xiaoqiao;26.954;118.466;0
+Xiaohu;27.333;118.267;0
+Xiaochi;25.144;116.885;0
+Xiaocheng;26.294;119.785;0
+Xiao’ao;26.221;119.649;0
+Xianyang;28.046;118.518;0
+Xiangxi;25.560;118.697;0
+Xiangqian;25.942;119.386;0
+Xianghua;25.188;117.735;0
+Xianghu;25.421;117.629;0
+Xiandu;25.023;117.648;0
+Xiamao;26.576;117.666;0
+Xiahe;24.016;117.273;0
+Xiadao;26.575;118.269;0
+Xiaba;25.928;118.689;0
+Xiaba;24.880;116.037;0
+Xinji;26.338;116.555;0
+Xiaoxi;25.951;116.713;0
+Xinggongxia;26.112;116.734;0
+Xiagong;26.384;119.795;0
+Xingxi;23.705;117.191;0
+Xinzhai;23.720;117.149;0
+Xiage;23.994;117.011;0
+Xiufeng;24.330;116.982;0
+Xixi;24.781;116.732;0
+Xiadu;24.819;116.463;0
+Xiangdong;24.924;116.327;0
+Xinluoqu;25.102;117.030;0
+Xieyang;25.554;117.756;0
+Xianjia;25.263;118.213;0
+Xike;24.673;118.150;0
+Xiangdian;25.444;116.210;0
+Xikou;25.064;116.675;0
+Xincuo;25.514;119.251;0
+Xiuyu;25.256;119.035;0
+Xidong;27.750;118.780;0
+Xiadang;27.408;119.305;0
+Xingxi;27.368;118.858;0
+Xiaoyang;27.188;119.451;0
+Xibin;26.368;118.375;0
+Xicheng;26.163;118.142;0
+Xinyang;26.051;117.945;0
+Xiaochi;26.234;117.018;0
+Xinshi;26.249;116.514;0
+Xiafang;26.572;116.934;0
+Xinmin;24.715;118.130;0
+Xindu;25.399;119.038;0
+Xipi;25.092;117.011;0
+Xiyuan;25.334;117.362;0
+Xibin;24.799;118.620;0
+Xianan;26.267;116.659;0
+Xingbin;24.569;118.035;0
+Xiamei;24.939;118.479;0
+Xiaoruo;26.278;118.873;0
+Xilan;26.466;119.387;0
+#CN;Gansu
+Xinzhai;33.644;104.684;112
+Xincheng;34.856;106.221;104
+Xinghua;34.080;104.584;103
+Xiaoliang;33.759;105.086;72
+Xinchengzi;34.017;104.442;69
+Xipo;33.848;106.430;51
+Xianlong;33.814;106.245;33
+Oula Xiuma;34.243;101.120;32
+Xicang;34.569;102.563;29
+Xinghua;33.862;106.362;21
+Xinba;39.158;99.407;0
+Xidong;39.600;98.400;0
+Xiaheqing;39.567;98.967;0
+Xihu;40.538;94.991;0
+Xiaxihao;40.319;97.118;0
+Xinhua;39.200;100.000;0
+Xinchengzi;38.183;101.600;0
+Xinbao;34.574;103.615;0
+Xihuachi;35.816;108.013;0
+Xiaonangou;36.624;106.818;0
+Xiacheng;34.996;103.803;0
+Xinning;35.495;107.920;0
+Xindian;35.352;105.518;0
+Xizhai;34.494;103.802;0
+Xiji;33.782;105.276;0
+Xizhi;33.077;105.356;0
+Xiongchi;33.406;105.330;0
+Xiaoguan;35.584;102.892;0
+Xiaoling;35.895;102.996;0
+Xijiang;34.566;104.003;0
+Xiaozhai;34.639;104.013;0
+Xinsi Zhen;34.650;104.630;0
+Xichuan;36.496;107.150;0
+Xiba;40.165;98.752;0
+Xishui;38.636;100.178;0
+Xintian;38.531;100.547;0
+Anning Xilu;36.103;103.719;0
+Xihu;36.067;103.777;0
+Xingpinglu;36.728;104.814;0
+#CN;Guangdong
+Xinwucun;22.570;113.967;72
+Xiasha;22.654;113.817;58
+Xintian;22.558;113.940;39
+Xin’an;22.573;113.916;32
+Xiasha;22.529;114.021;23
+Xinzhou;22.524;114.048;19
+Xitou;21.655;111.752;0
+Xiqiao;22.946;112.967;0
+Xinzhou;21.858;112.280;0
+Xinzao;23.043;113.416;0
+Xinxu;24.056;115.865;0
+Xinxu;22.855;114.323;0
+Xincheng;22.702;112.225;0
+Xintang;23.115;113.608;0
+Xinqiao;22.954;112.410;0
+Xinlong;25.198;114.623;0
+Xinjiang;24.469;113.830;0
+Xiniu;24.163;113.112;0
+Xinhua;23.381;113.207;0
+Xinheng;23.640;116.287;0
+Xingzi;25.000;112.550;0
+Xingtan;22.784;113.145;0
+Xinghua;23.400;111.717;0
+Xinfeng;24.051;116.856;0
+Xinbu;24.512;116.125;0
+Xin’an;23.121;115.191;0
+Xin’an;21.649;110.431;0
+Xilian;20.380;109.945;0
+Xijiang;24.755;112.584;0
+Xieji;21.917;110.983;0
+Xiayong;22.788;114.648;0
+Xiashan;23.250;116.427;0
+Xiaqiao;20.448;110.133;0
+Xiaosanjiang;24.272;112.129;0
+Xiaolou;23.387;113.826;0
+Xiaolan;22.678;113.231;0
+Xiaokeng;24.717;113.814;0
+Xi’ao;24.691;115.262;0
+Xiantang;23.825;114.768;0
+Xiangshui;23.269;114.219;0
+Xiangang;23.044;112.668;0
+Xi’an;24.921;112.288;0
+Xiadong;21.733;111.110;0
+Xian’an;23.075;116.517;0
+Xiachuan;21.651;112.581;0
+Xinxu;21.705;111.447;0
+Xindong;21.908;111.063;0
+Xiangang;22.284;112.533;0
+Xinbao;22.381;111.462;0
+Xiamao;23.419;112.660;0
+Xiaoxiang;23.138;112.386;0
+Xinliao;20.620;110.463;0
+Xiaoliang;21.493;110.891;0
+Xinpo;21.662;110.893;0
+Xixi;22.977;116.175;0
+Xiaojinkou;23.202;114.392;0
+Xinshi;23.201;113.253;0
+Xinhuilong;23.757;114.383;0
+Xingang;23.782;114.638;0
+Xichang;23.927;114.453;0
+Xiaozhen;23.985;114.026;0
+Xiuduan;24.270;114.855;0
+Xishan;24.265;114.422;0
+Xilian;24.761;113.535;0
+Xiushui;25.171;112.996;0
+Xiache;24.653;115.116;0
+Xingfu;24.650;116.172;0
+Xihe;24.485;116.748;0
+Xintian;24.457;115.519;0
+Xiyang;24.279;116.198;0
+Xinbei;24.158;115.689;0
+Xinqiao;24.153;115.568;0
+Xintang;23.944;116.777;0
+Xinxu;23.816;116.940;0
+Xianqiao;23.497;116.348;0
+Xinxi;23.402;116.769;0
+Xilu;23.385;116.505;0
+Xiajiashan;23.246;116.250;0
+Xiancheng;23.237;116.317;0
+Xintian;23.184;115.550;0
+Xinan;23.062;115.551;0
+Xinxu;23.169;111.763;0
+Xiashuai;24.224;112.076;0
+Xiangping;24.589;112.124;0
+Xiaojiang;24.615;112.595;0
+Xichang;23.613;116.326;0
+Xiayang;20.513;110.503;0
+Xinan;23.547;116.808;0
+Xiaosheng;24.067;116.455;0
+Xinan;23.154;112.893;0
+Xiegang;22.961;114.141;0
+Xiaomo;22.777;115.034;0
+Xintang;23.163;113.407;0
+Xianggui;24.079;113.761;0
+Xinshao;24.822;113.606;0
+Xiaguo;21.639;110.632;0
+Xinmin;21.525;110.195;0
+Xiaoguwei;23.039;113.363;0
+Xiashitai;24.020;113.422;0
+Xihe;24.803;113.561;0
+Xiqu;22.521;113.357;0
+Xijiao;24.315;116.101;0
+Xinan;23.167;112.829;0
+#CN;Guangxi
+Xinzhou;24.872;105.351;0
+Xing’an;25.614;110.669;0
+Xincheng;24.086;108.653;0
+Xiaojiang;22.273;109.552;0
+Xiangzhou;23.975;109.701;0
+Xingye Xian;22.743;109.875;0
+Xilin;24.499;105.094;0
+Xixiangtang;22.838;108.312;0
+Xingning;22.876;108.420;0
+Xingbin;23.708;109.182;0
+Xiangshan;25.263;110.276;0
+Xiufeng;25.276;110.259;0
+#CN;Guizhou
+Xinzhan;28.388;106.857;24
+Xishan;25.685;108.964;15
+Xiajiang;25.756;108.692;12
+Xinglong;26.907;109.445;7
+Xinye;28.040;108.694;0
+Xinjing;28.887;108.299;0
+Xinjian;28.190;107.673;0
+Xihe;28.152;107.531;0
+Xinzhou;28.810;107.353;0
+Xieba;28.211;107.567;0
+Xiaoya;28.489;107.218;0
+Xiaojing;28.431;108.576;0
+Xianyuan;28.383;106.600;0
+#CN;Hainan
+Xinzheng;18.543;109.624;0
+Xinying;19.893;109.525;0
+Xinxing;19.511;110.176;0
+Xincun;18.416;109.964;0
+Xiangshui;18.593;109.612;0
+Xinpo;19.772;110.365;0
+Xinzhu;19.622;110.207;0
+Xinwu;19.649;110.187;0
+Xishui;19.211;109.560;0
+#CN;Hebei
+Yi Xian;39.354;115.496;0
+Xizhaotong;38.072;114.597;0
+Xiongzhou;38.992;116.101;0
+Xinhe;37.524;115.243;0
+Xing’an;38.016;114.915;0
+Xinchengpu;38.268;114.683;0
+Xin’an;38.225;114.607;0
+Xiaolin;38.573;114.632;0
+Xianghe;39.758;116.999;0
+Xiahe;38.699;114.746;0
+Wei Xian;36.357;114.930;0
+She Xian;36.568;113.662;0
+Xinmatou;36.815;115.171;0
+Xidawu;38.308;114.094;0
+Xiaozuo;38.119;114.016;0
+Xinglong;40.419;117.490;0
+Xicheng;40.113;114.155;0
+Xibali;40.454;115.347;0
+Xiahuayuan;40.501;115.281;0
+Xiying;36.449;115.294;0
+Xinhua;38.303;116.870;0
+Xiangdu;37.070;114.500;0
+Xindu;37.082;114.468;0
+Xinhua;38.068;114.458;0
+Ci Xian;36.365;114.373;0
+#CN;Heilongjiang
+Xinxing;49.368;129.001;0
+Xintun;47.844;125.060;0
+Xinsheng Elunchunzu;50.510;126.791;0
+Xinlin;51.700;124.333;0
+Xinhua;47.113;130.296;0
+Xingshu;45.921;130.562;0
+Xingren;47.175;126.142;0
+Xingnong;47.800;125.957;0
+Xingnong;45.501;130.946;0
+Xinglongquan;46.219;124.616;0
+Xinglong;48.032;123.657;0
+Xinglong;45.300;126.900;0
+Xinghua;52.131;126.016;0
+Xinghua;47.037;126.181;0
+Xingguo;47.540;126.182;0
+Xin’e;49.149;127.975;0
+Xindian;45.918;127.826;0
+Xincun;46.873;125.622;0
+Xin’an;44.421;129.119;0
+Xilin;47.476;129.304;0
+Xiji;46.149;127.171;0
+Xigangzi;49.897;127.339;0
+Xiaoyangqi;50.800;124.283;0
+Xiaowuzhan;45.726;130.763;0
+Xiaoling;45.336;127.305;0
+Xiangyang;44.621;127.422;0
+Xianglan;46.649;129.750;0
+Xiangfu;47.276;126.782;0
+Xiachengzi;44.686;130.451;0
+Oroin Xibe;46.323;124.253;0
+Xichangfa;46.423;126.692;0
+Xifengshan;50.565;126.965;0
+Xiaoshanzi;44.907;127.602;0
+Xiangyang;45.753;126.923;0
+Xinfa;47.838;125.470;0
+Xinxing;47.735;125.013;0
+Xingshugang;46.320;124.892;0
+Xianyuan;46.487;125.446;0
+Xinghuo;46.464;125.771;0
+Xiangrong;47.512;126.814;0
+Xiangbai;46.937;126.623;0
+Xingfu;46.679;127.117;0
+Xinhua;46.643;126.841;0
+Xinghe;46.885;127.100;0
+Xinsheng;47.439;126.157;0
+Xingquan;47.371;125.959;0
+Xinjian;47.802;125.662;0
+Xinghua;47.696;126.054;0
+Xinglong;46.441;127.101;0
+Xigemu;46.748;130.265;0
+Xiangyang;46.806;130.357;0
+Xing’an;47.251;130.232;0
+Xiangyang;47.340;130.286;0
+Xingshan;47.356;130.296;0
+Xinghuo;46.911;130.603;0
+Xiangshun;46.065;129.125;0
+Xinmin;46.319;127.816;0
+Xinsheng;46.759;127.706;0
+Xinxing;45.814;130.925;0
+Xijiao;45.320;130.947;0
+Xingyuan;44.593;130.327;0
+Xiangyang;49.181;129.757;0
+Xinghua;44.221;129.163;0
+Xi’an;44.576;129.609;0
+Xinglong;44.540;129.602;0
+Xixing;49.410;127.271;0
+Xinfu;50.238;127.490;0
+Xiangfang;45.712;126.660;0
+#CN;Henan
+Ye Xian;33.624;113.360;0
+Xun Xian;35.676;114.543;0
+Xi Xian;32.348;114.745;0
+Xixia;33.308;111.479;0
+Xiuwu;35.229;113.440;0
+Xiping;33.381;114.014;0
+Xinzheng;34.397;113.742;0
+Xin Xian;31.633;114.874;0
+Xinji;33.789;113.000;0
+Xingyang;34.788;113.393;0
+Xindian;33.414;113.372;0
+Xincai;32.756;114.963;0
+Xin’an;34.727;112.133;0
+Xiayi Chengguanzhen;34.237;116.116;0
+Xiatang;33.720;112.680;0
+Xiaoshidian;33.155;113.320;0
+Xianghe;33.109;113.425;0
+Xiali;33.531;113.212;0
+Sui Xian Chengguanzhen;34.448;115.044;0
+Song Xian;34.132;112.080;0
+Qi Xian;34.555;114.770;0
+Xiguan;33.867;115.467;0
+Xichuan;33.139;111.479;0
+Xiangcheng;33.447;114.896;0
+Xiantai;33.530;113.451;0
+Xindian;33.618;113.850;0
+Xiezhuang;33.150;112.436;0
+Xiongbei;33.662;112.812;0
+Xiabeisi;33.028;113.567;0
+Xin’an;33.446;113.679;0
+Xiaoqi;33.916;113.061;0
+Xipingle;38.273;114.640;0
+Xiguan;38.274;114.796;0
+Xizhong;38.310;114.939;0
+Xieshen;38.354;114.554;0
+Xiaoyoucun;38.471;114.847;0
+Xiaomu;38.679;114.647;0
+Fan Xian;35.857;115.502;0
+Xigong;34.671;112.430;0
+Xinhua;33.749;113.288;0
+#CN;Hubei
+Xiongkou;30.306;112.775;0
+Xionghe;30.084;112.443;0
+Xiongji;31.956;112.655;0
+Xinzhou;32.179;109.966;0
+Xintang;30.273;109.752;0
+Xinshi;32.334;112.965;0
+Xinling;31.044;110.332;0
+Xingou;30.132;112.953;0
+Xinglong;32.049;112.903;0
+Xinglong;31.714;113.611;0
+Xingguo;29.923;115.302;0
+Xindian;29.646;113.677;0
+Xinchong;30.775;114.815;0
+Xincheng;32.349;113.196;0
+Xincheng;31.487;114.266;0
+Xinchang;29.891;112.427;0
+Xima;30.471;115.474;0
+Xiliuhe;30.309;113.690;0
+Xijiadian;32.752;111.179;0
+Xiema;31.618;111.172;0
+Xiapu;29.514;114.464;0
+Xiaoyan;31.488;111.766;0
+Xiaoxita;30.771;111.321;0
+Xiaogang;31.077;113.934;0
+Xiaohe;31.804;112.152;0
+Xiaoguan;29.876;109.319;0
+Xiaocun;29.912;108.957;0
+Xiaochi;29.754;115.990;0
+Xiaoban;30.611;113.218;0
+Xianrendu;32.257;111.714;0
+Xianju;31.400;112.034;0
+Xiadian;31.417;114.294;0
+Xiabaoping;31.033;111.160;0
+Xiangfeng;29.508;109.403;0
+Xiaolin;32.315;113.722;0
+Xiejiaping;30.040;111.366;0
+Xiling;30.716;111.284;0
+Xiaxin;29.990;116.007;0
+Xinkai;29.812;115.810;0
+Xinzha;31.117;113.629;0
+Xinjie;31.819;113.212;0
+Xihe;31.008;114.010;0
+Xicheng;30.359;112.180;0
+Xiannü;30.527;111.740;0
+Xiangyanghu;29.906;114.164;0
+Xingguo;29.834;115.209;0
+Xinmiao;30.388;114.926;0
+Xisaishan;30.210;115.169;0
+Xiangcheng;31.937;111.918;0
+Xiaoling;29.350;113.805;0
+Xiaohekou;29.779;112.621;0
+Xintan;30.169;113.889;0
+Xingfu;30.188;113.014;0
+Xiaosi;30.317;113.773;0
+Xijiang;30.481;113.667;0
+Xiannüshan;30.643;113.829;0
+Xinhe;30.689;113.933;0
+Xinyan;30.711;113.514;0
+Xin’andu;30.744;113.927;0
+Xiaxindian;30.834;113.836;0
+Xinhua;30.915;113.909;0
+Xinpu;30.982;113.980;0
+Xiaoduchuan;30.291;109.476;0
+Xiqiuwan;31.144;110.443;0
+Xietan;31.011;110.618;0
+Xiakou;31.121;110.780;0
+Xinjie;30.014;113.991;0
+Xingou;30.638;113.982;0
+Xiangba;31.707;109.923;0
+Xianhe;32.237;109.903;0
+Xigou;32.613;110.618;0
+Xiangqiao;30.335;115.753;0
+Xiyang;31.196;114.860;0
+Xinghua;31.281;114.625;0
+Xiaowu;31.297;114.114;0
+Xiaohe;31.347;114.054;0
+#CN;Hunan
+Xiyan;26.616;110.474;31
+Xianxi;26.335;109.643;29
+Xixi;27.694;110.953;22
+Xiaoshajiang;27.521;110.748;22
+Xiaohenglong;27.605;110.517;15
+Xiaolongmen;27.802;110.161;11
+Xianrenwan;27.754;110.330;10
+Xiuxi;27.977;110.295;10
+Xiaojiangkou;27.880;110.447;8
+Xiaoping;27.364;109.711;7
+Xiushan;28.594;112.035;0
+Xinzhou;29.555;111.881;0
+Xinshidu;28.490;112.280;0
+Xinquansi;28.628;112.698;0
+Xinqiaohe;28.609;112.186;0
+Xinqiao;29.189;110.506;0
+Xinpu;29.681;111.378;0
+Xinhuang;27.374;109.134;0
+Xinglongchang;28.051;109.850;0
+Xin’an;29.650;111.500;0
+Xikou;29.226;110.758;0
+Xiejiaya;28.983;110.667;0
+Xiejiapu;28.833;111.800;0
+Xidu;26.956;112.368;0
+Xichehe;29.071;109.533;0
+Xianxi;28.244;111.705;0
+Xianren;28.619;109.745;0
+Xiangzikou;28.103;111.954;0
+Xiangshi;29.517;110.837;0
+Xi’an;28.467;111.050;0
+Xiumei;29.514;111.626;0
+Xiayang;26.489;113.768;0
+Xiaopu;25.239;111.317;0
+Xingsha;28.240;113.088;0
+Xinhe;29.427;112.520;0
+Xintang;29.000;113.034;0
+Xincheng;29.462;109.458;0
+Xiluo;29.409;109.466;0
+Xinzhaipo;29.285;109.422;0
+Xinchang;29.258;109.730;0
+Xishaping;29.143;109.528;0
+Xianchiyu;29.464;110.471;0
+Xiaodukou;29.628;111.912;0
+Xinguan;29.620;111.307;0
+Xiqi;28.982;109.666;0
+Xiaozhang;28.127;109.885;0
+Xinxing;28.957;111.823;0
+Xiaotian;26.856;113.837;0
+Xinglongjie;29.455;109.530;0
+Xinzhaiping;29.134;109.892;0
+Xiyangjiang;27.190;110.829;0
+Xinlong;25.787;112.351;0
+Xinxu;25.803;112.270;0
+Xinxu;25.422;112.373;0
+Xinche;25.414;111.493;0
+Xiaopu;25.281;111.344;0
+Xiangjiang;25.069;111.819;0
+Xilian;29.679;110.729;0
+Xiaobutou;29.461;110.098;0
+Xiangjiazhai;29.207;110.005;0
+Ximi;28.912;110.007;0
+Xiadong;26.774;113.531;0
+#CN;Inner Mongolia
+Xinli;39.844;108.735;0
+Altan Xiret;39.577;109.753;0
+Xiaomiaozi;39.918;111.654;0
+Xishanzui;40.708;108.644;0
+Xintian;51.204;124.209;0
+Xiniqi;50.385;121.698;0
+Xinhui;42.284;119.898;0
+Xinghe Chengguanzhen;40.876;113.884;0
+Xin Bulag;42.237;113.836;0
+Xidoupu;41.225;109.798;0
+Xiawa;42.586;120.539;0
+Xiwulan Bulang;41.119;110.969;0
+Xingong;49.290;120.706;0
+Xinghua;48.014;122.698;0
+Xie’ertala;49.301;119.909;0
+Xiwa’ertu;48.665;124.269;0
+Xinbaoli Gedong;48.722;118.781;0
+Xinbaoli Gexi;48.324;118.548;0
+Xihong Shanzi;41.195;110.681;0
+Xilei;41.284;112.921;0
+Xinlin;47.255;122.441;0
+#CN;Jiangsu
+Xiaohai;33.030;120.476;0
+Xindu;33.340;120.146;0
+Xizhu;31.289;119.567;0
+Xinzhuang;31.354;119.908;0
+Xinjie;31.369;119.749;0
+Xinjian;31.562;119.657;0
+Xilin;31.769;119.886;0
+Xinqiao;32.004;120.067;0
+Xichang;32.525;120.592;0
+Xingtai;32.686;120.075;0
+Xinqiao;32.074;119.806;0
+Xiangshan;32.194;119.529;0
+Xihu;32.426;119.394;0
+Xiejia;32.762;119.593;0
+Xiaoshi;32.097;118.782;0
+Xinhuang;32.375;118.940;0
+Xixiashu;31.951;119.820;0
+Xituan;33.110;120.418;0
+Xiting;32.119;121.005;0
+Xishiqiao;31.869;120.088;0
+Xinzha;31.818;119.890;0
+Xinnong;32.750;120.758;0
+Xinkai;31.914;120.935;0
+Xinji;32.328;119.293;0
+Xinji;32.308;118.715;0
+Xinhe;31.984;121.347;0
+Xingren;32.065;120.940;0
+Xinglong;32.178;119.847;0
+Xingdian;32.040;118.435;0
+Xinfeng;33.268;120.454;0
+Xinfeng;32.114;119.566;0
+Xindian;32.272;120.924;0
+Xincheng;32.288;119.233;0
+Xinba;34.440;119.131;0
+Xinba;32.264;119.754;0
+Xin’an;31.798;121.781;0
+Xilai;32.118;120.428;0
+Xilaiqiao;32.037;119.913;0
+Xieqiao;32.062;120.384;0
+Xieji;32.426;119.131;0
+Xiashu;32.173;119.186;0
+Xiaojian;34.133;119.650;0
+Xiaoji;32.626;119.764;0
+Xiaohai;31.954;120.967;0
+Xiangyang;31.872;121.788;0
+Xiayuan;32.231;120.633;0
+Xiagang;31.897;120.210;0
+Xiache;34.350;119.317;0
+Xiasanhe;31.982;121.419;0
+Xinjie;32.337;120.110;0
+Xingdong;32.083;120.968;0
+Xincao;32.884;120.762;0
+Xinjie;32.680;120.773;0
+Xianfeng;32.010;120.979;0
+Xinba;32.279;119.607;0
+Xinzhuang;31.537;120.689;0
+Xinqiao;31.803;120.505;0
+Xiamazhuang;32.532;120.948;0
+Xichangmen;32.224;118.758;0
+Xiejiadian;32.211;118.742;0
+Xiqiao;32.226;120.182;0
+Xinqiao;31.864;119.954;0
+Xinqiao;32.946;120.793;0
+Xingang;31.725;120.920;0
+Xijiao;32.963;119.737;0
+Meiyuan Xincun;32.054;118.793;0
+Xiongzhou;32.344;118.850;0
+Xiangshan;31.232;120.398;0
+Xingfu;32.089;120.836;0
+Xinfa;31.203;119.104;0
+Xibei;31.658;120.432;0
+Xishan;31.135;120.305;0
+#CN;Jiangxi
+Xiushi;28.001;115.927;0
+Xitou;29.454;118.079;0
+Xishan;28.552;115.625;0
+Xinzhi;27.695;114.682;0
+Xinxu;26.906;115.134;0
+Xintian;27.825;114.258;0
+Xintian;25.362;115.246;0
+Xintang;29.619;115.714;0
+Xinshan;25.138;115.386;0
+Xinning;29.239;115.097;0
+Xinjie;28.233;115.408;0
+Xinjian;29.125;117.935;0
+Xingang;29.754;116.097;0
+Xinfengjie;27.427;116.589;0
+Xinfeng;27.109;116.213;0
+Xinfang;27.700;114.470;0
+Xikou;29.163;114.376;0
+Xijiang;25.837;115.781;0
+Xihu;29.849;117.179;0
+Xigang;29.092;114.402;0
+Xiejiatan;29.488;116.712;0
+Xiefang;25.707;115.866;0
+Xicun;27.755;114.218;0
+Xiazhen;28.646;118.402;0
+Xiapu;27.796;114.443;0
+Xiaoxi;25.770;115.330;0
+Xiaotian;27.042;116.093;0
+Xiaosong;26.442;116.305;0
+Xiaolong;26.682;115.255;0
+Xiaolong;25.541;115.545;0
+Xiaogang;28.247;115.863;0
+Xiaobu;26.786;115.831;0
+Xianyuan;28.299;114.258;0
+Xianxia;26.113;115.563;0
+Xiangtang;28.426;115.963;0
+Xiangshuitang;29.475;116.550;0
+Xianghu;29.325;117.316;0
+Xianghu;25.800;116.000;0
+Xiangfu;28.475;115.430;0
+Xiangdong;27.652;113.724;0
+Xiangcheng;28.199;115.162;0
+Xiacun;27.923;114.949;0
+Xiabuji;28.309;116.382;0
+Xinjiebu;28.226;115.057;0
+Xiangtun;29.008;117.540;0
+Xinbei;25.874;115.348;0
+Xiaomi;25.877;115.706;0
+Xiaping;26.731;114.270;0
+Xin’anbu;28.267;117.594;0
+Xianyan;28.573;118.394;0
+Xiangshan;28.953;115.981;0
+Xiangshan;27.557;116.030;0
+Xiaohuang;28.312;116.710;0
+Xiaotang;28.209;115.912;0
+Xixia;28.859;115.843;0
+Xinhuang;28.714;117.601;0
+Xintan;28.333;117.679;0
+Xiatang;28.615;118.099;0
+Xiaxi;28.460;118.187;0
+Xinminxiang;28.933;115.558;0
+Xinjiezhen;28.233;115.408;0
+Xingjiang;26.491;115.772;0
+Xiangxi;29.241;116.548;0
+Xiyuan;29.216;116.423;0
+Xiafan;29.767;115.542;0
+Xinhe;29.620;115.769;0
+Xiangshan;24.939;115.809;0
+Xinlong;25.145;115.327;0
+Xingangshan;29.105;117.943;0
+Xingqiao;27.140;114.874;0
+Xiangxing;27.130;114.226;0
+Xinquan;27.522;114.069;0
+Xinxi;27.869;115.327;0
+Xiwang;27.894;115.703;0
+Xidajie;27.997;116.353;0
+Xinwan;29.193;114.454;0
+Xinzhuang;28.459;115.080;0
+#CN;Jilin
+Xingcan;42.478;127.220;0
+Xinfa;44.583;122.450;0
+Xin’an;44.266;127.365;0
+Xilinhe;42.836;129.158;0
+Xianrenqiao;42.172;127.232;0
+Xianghai;45.033;122.350;0
+Xi Ail;44.900;122.800;0
+Xinhua;44.583;122.867;0
+Xitumenzi;43.195;131.073;0
+Xiaoshahe;42.639;128.294;0
+Xinfangzi;41.555;127.360;0
+Xinxigang;42.065;127.356;0
+Xinglong;42.262;127.386;0
+Xianpudong;42.450;129.403;0
+Xiaoying;42.912;129.521;0
+#CN;Liaoning
+Xinxing;39.867;124.123;0
+Xisi;40.966;122.449;0
+Xipingpo;40.448;120.171;0
+Xiongyue;40.177;122.123;0
+Xintaimen;40.835;120.418;0
+Xindian;40.107;123.113;0
+Ximu;40.700;122.907;0
+Xiliu;40.849;122.624;0
+Xihai;40.434;122.313;0
+Xiayingzi;41.723;124.552;0
+Xiaozhuangzi;40.271;120.430;0
+Xiaochengzi;42.890;123.205;0
+Xiangrong;40.141;123.117;0
+Xilanqi;40.223;122.145;0
+Xi’an;40.923;122.235;0
+Xiangtang;40.833;122.769;0
+Xidianzi;40.088;119.936;0
+Xia’ertai;42.950;124.292;0
+Xiguantun Muguzu Manzuxiang;42.575;123.165;0
+Xizhahaqi;42.676;122.886;0
+Xinglong;40.306;123.285;0
+Xinxing;40.718;122.256;0
+Xinghai;40.862;122.728;0
+Xinjian;40.850;122.359;0
+Xiadahe;40.998;123.275;0
+#CN;Ningxia
+Xingsheng;35.450;106.333;0
+Xingping;35.841;105.660;0
+Xinglong;35.704;105.810;0
+Xitan;35.884;105.742;0
+Xijiao;36.010;106.276;0
+Xiaocha;36.152;106.760;0
+Xiawangwa;36.106;106.636;0
+Xiangshui;35.477;106.331;0
+Xinshan;36.355;106.379;0
+#CN;Qinghai
+Xihai;36.875;100.961;132
+Xihai Town;36.955;100.900;71
+Xiwu;33.130;97.347;0
+Xitieshan;37.297;95.515;0
+Xireg;36.919;98.445;0
+Xinyuan;37.300;99.000;0
+Xiao Surmang;32.350;97.233;0
+Xiangride;35.993;97.886;0
+Xialaxiu;32.667;96.611;0
+Xia Dawo;35.004;99.260;0
+Xia Boingor;32.800;99.700;0
+Xinzhuang;37.062;101.561;0
+Xinjie;35.717;101.373;0
+Xia Zanggor;34.068;100.699;0
+Xiagongma;33.796;100.168;0
+Xiagulei;35.653;102.646;0
+Xiuma;35.055;100.333;0
+Xiazhuang;35.852;102.296;0
+Xinjia;35.877;102.840;0
+Xiangjia;35.939;97.929;0
+Xibusha;35.030;101.699;0
+Sai’erlong Xiang;34.486;102.136;0
+Xiaoxia;36.531;101.967;0
+Xishan;36.776;101.849;0
+#CN;Shaanxi
+Xizhai;34.685;110.050;0
+Xiyang;34.660;109.009;0
+Xiwu;34.297;108.566;0
+Xishenba;32.805;106.920;0
+Xinzhu;34.385;109.055;0
+Xinzhai;36.943;107.948;0
+Xinyi;34.570;109.600;0
+Xinxing;34.776;108.885;0
+Xinshi;34.573;109.525;0
+Xinpu;33.100;106.450;0
+Xinji;33.008;106.821;0
+Xingzhen;34.932;109.449;0
+Xinglin;34.344;107.990;0
+Xinfeng;34.427;109.264;0
+Xinbuzi;34.986;108.086;0
+Xihuaiba;33.526;105.919;0
+Xiekou;34.361;109.153;0
+Xiehu;34.204;109.246;0
+Xiazhai;34.715;109.765;0
+Xiaozhai;34.046;109.287;0
+Xiaoyi;34.618;109.703;0
+Xiaoqiu;34.909;108.771;0
+Xiaohemiao;32.959;106.665;0
+Xiaocun;34.264;108.261;0
+Xiantaiba;33.393;106.368;0
+Xiangshui;32.942;107.080;0
+Xiangqiao;34.615;109.366;0
+Xiangong;34.527;107.068;0
+Xiangmiao;34.993;108.226;0
+Xiamiao;34.576;109.771;0
+Xiakouyi;33.211;106.408;0
+Xiaji;34.726;109.507;0
+Xiaofayi;34.170;107.821;0
+Xiliu;34.150;108.791;0
+Xizhangbao;34.505;108.566;0
+Xinglong;34.648;108.693;0
+Xinshi;34.538;109.180;0
+Xijing;34.049;109.818;0
+Xinxing;34.667;109.274;0
+Xiaojin;34.340;109.413;0
+Xiquan;34.408;109.139;0
+Xinhe;34.419;109.100;0
+Xinglong;34.125;108.817;0
+Xinyang;34.483;108.141;0
+Xiaohui;34.909;109.271;0
+Xingzhe;34.405;109.197;0
+Xiwang;34.288;109.057;0
+Xinglin;34.494;109.761;0
+Xinjiamiao;34.306;108.988;0
+Xicheng;34.308;108.442;0
+Xincheng;34.263;108.950;0
+Xiashixiang;34.380;107.068;0
+Xiangcunxiang;35.007;109.586;0
+Xieshui;33.004;106.909;0
+Xinjiezi;33.161;106.825;0
+Xiaobianhe;33.233;106.490;0
+Xinyuan;33.125;106.981;0
+#CN;Shandong
+Xiliguantun;37.078;115.941;16
+Xinzhuang;37.501;120.225;0
+Xiaqiu;37.008;119.902;0
+Xiaoguan;36.976;121.871;0
+Xiajin;36.959;116.000;0
+Xiadingjia;37.538;120.495;0
+Xiazhuang;37.232;122.453;0
+Xiyuan;37.412;122.147;0
+Xiachu;37.033;121.608;0
+Xiangyang;37.532;121.394;0
+Xinfu;37.568;121.344;0
+Xingang;37.794;120.872;0
+Xiaomenjia;37.627;120.797;0
+Xicheng;37.315;120.753;0
+Xinjia;37.657;120.485;0
+Xiadian;37.189;120.377;0
+#CN;Shanghai
+Xinbang;30.935;121.061;0
+Xianghuaqiao;31.175;121.117;0
+Xinchenglu;31.389;121.263;0
+#CN;Shanxi
+Xicun;39.151;113.115;0
+Xiushui;38.104;113.389;0
+Xishuijie;39.664;112.233;0
+Xinpeicun;39.618;113.529;0
+Xinjiayuan;39.753;112.986;0
+Xingao;39.026;112.962;0
+Xincheng;35.300;111.664;0
+Xinbu;38.605;111.939;0
+Ximafang;38.664;112.017;0
+Xiliu;39.683;113.541;0
+Xijia;35.809;111.325;0
+Xifangcheng;39.612;113.481;0
+Xiedian;35.428;110.812;0
+Xiatuanpu;39.360;112.377;0
+Xiashuitou;39.528;112.082;0
+Xiashe;39.514;113.293;0
+Xiaruyue;39.212;113.357;0
+Xiaopingyi;39.385;112.481;0
+Xiaojingzhuang;39.886;112.652;0
+Xiaodian;37.736;112.556;0
+Xiangyangpu;39.607;112.351;0
+Xiangling;36.027;111.400;0
+Xiamujiao;39.464;112.080;0
+Xiamiangao;39.498;112.512;0
+Xiamayu;39.396;113.108;0
+Xialaba;39.592;112.657;0
+Xiahan;39.725;113.614;0
+Xincheng;35.875;111.435;0
+Xinguan;39.455;111.530;0
+Xincheng;39.987;112.461;0
+Xintian;35.614;111.357;0
+Xinshui;36.478;110.755;0
+Xiping;40.040;113.605;0
+Xihanling;40.015;113.240;0
+Xingyuan;39.169;113.269;0
+#CN;Sichuan
+Xialiang;32.077;106.772;15
+Xiantan;28.819;106.193;11
+Xianshui;30.991;101.127;0
+Xipu;30.757;103.970;0
+Xinzheng;31.275;106.287;0
+Xinshiba;28.971;102.771;0
+Xinmian;29.240;102.372;0
+Xindu;30.822;104.157;0
+Xindou;31.396;100.678;0
+Xincheng;28.015;102.842;0
+Xiqu;26.606;101.598;0
+Xinfa;28.831;104.321;0
+Xiwai;31.217;107.475;0
+Xia’er;29.006;101.514;0
+Xingma;32.248;106.971;0
+Xiamengxiang;31.607;103.213;0
+#CN;Tianjin
+Xitangtuo;39.322;117.488;57
+Xiditou;39.254;117.348;54
+Xinzhuang;39.025;117.344;52
+Xiaodian;39.254;117.227;51
+Xiaodongzhuang;39.060;117.415;38
+Xiacang;39.786;117.417;35
+Xinli;39.085;117.336;22
+Xinkaikou;39.679;117.190;21
+Xiawuqi;39.614;117.053;17
+Xin’anzhen;39.752;117.533;7
+Xizhaizhuang;38.770;117.002;0
+Xinhe;39.040;117.621;0
+Xincheng;38.983;117.556;0
+Xiaozhan;38.910;117.427;0
+Xiaowangzhuang;38.751;117.154;0
+Xinkou;39.103;116.980;0
+Xiangyanglu;39.135;117.125;0
+Xingnan;39.125;117.171;0
+Xinxing;39.104;117.181;0
+Xigu;39.165;117.169;0
+Xinkaihe;39.175;117.178;0
+Xianyang Beilu;39.184;117.140;0
+Xiyuzhuang;39.166;117.157;0
+Xiangyanglou;39.135;117.241;0
+Xiaobailou;39.118;117.206;0
+Guoyuan Xincun;39.222;117.130;0
+#CN;Tibet
+Xiexiong;31.410;95.620;0
+Xinji;30.598;89.832;0
+Xiongzhang;28.618;89.362;0
+Ma Xiang;28.985;89.106;0
+#CN;Xinjiang
+Xiwule;36.982;81.365;43
+Xirikxiy;47.356;88.018;0
+Xinhe;41.547;82.610;0
+Xidi;44.066;89.739;0
+Xiaoguai;45.129;85.045;0
+Xihu;44.534;84.627;0
+Xidagou;44.335;84.579;0
+Xigebi;44.055;85.517;0
+Xibeiwan;44.073;89.562;0
+Xiaputule;39.468;76.618;0
+Xiashihao;40.898;110.603;0
+Xinjiang;40.919;110.383;0
+Huoche Xizhan;43.871;87.420;0
+Xingfulu;43.785;87.635;0
+#CN;Yunnan
+Xiping;25.598;103.796;0
+Xiushan;24.110;102.762;0
+Xisa;23.450;104.708;0
+Xinhua;26.888;102.933;0
+Xinhua;23.643;105.653;0
+Xiaqiaotou;27.185;100.043;0
+Xiaojiezi;24.345;102.864;0
+Xiaruo;27.809;99.358;0
+Suijiang Xian;28.595;103.966;0
+Xiaojie;24.865;102.135;0
+Xiyang;24.464;102.291;0
+Xiaojie;24.158;102.461;0
+Xinjiezi;24.617;102.182;0
+Shangfang Xinjie;24.554;102.552;0
+Xinjie;24.744;102.721;0
+Xianjie;24.858;102.422;0
+Xiongguan;24.225;102.801;0
+Xiaojie;24.644;102.931;0
+Xiaobanqiao;24.979;102.774;0
+Xiaowangjiaying;24.913;102.792;0
+Xilong;24.421;103.177;0
+Beidacun Xiaozhai;24.858;103.360;0
+Xiaoshiqiao;24.447;102.618;0
+Xinglongchang;28.266;104.389;0
+Xishaqiao;28.303;103.985;0
+Xincun;27.672;103.870;0
+Xiaohebian;27.728;103.995;0
+Xiangyang;26.760;103.254;0
+Xiaotiechang;26.284;103.639;0
+Xiaopingba;25.495;102.512;0
+#CN;Zhejiang
+Xizhou;29.479;121.673;0
+Xixing;30.189;120.227;0
+Xiwu;29.683;121.484;0
+Xitang;30.947;120.888;0
+Xitangqiao;30.609;120.983;0
+Xinwo;28.948;120.374;0
+Xinshi;30.617;120.284;0
+Xinqiao;28.521;121.412;0
+Xinpu;30.244;121.364;0
+Xinjian;28.724;120.019;0
+Xinhuang;30.621;120.915;0
+Xinhe;29.697;119.907;0
+Xinhe;28.481;121.451;0
+Xingkou;29.082;118.301;0
+Xinfeng;30.709;120.918;0
+Xindeng;29.971;119.729;0
+Xindai;30.823;121.082;0
+Xinchang Chengguanzhen;29.505;120.900;0
+Xincang;30.732;121.176;0
+Xin’anjiang;29.475;119.271;0
+Xikou;29.685;121.274;0
+Xikeng;27.847;119.921;0
+Xietang;30.122;120.901;0
+Xieqiao;30.489;120.568;0
+Xiepu;30.025;121.594;0
+Xidian;29.491;121.433;0
+Xiashan;29.465;121.531;0
+Xiaoyue;30.071;120.928;0
+Xiaowangmiao;29.701;121.356;0
+Xiaoshun;29.180;119.870;0
+Xiaopu;31.030;119.831;0
+Xiaomei;27.826;118.972;0
+Xiaolin;30.173;121.306;0
+Xiaojiang;29.383;121.115;0
+Xiaogang;29.950;121.743;0
+Xiaodong;30.033;121.100;0
+Xiaocun;27.567;119.909;0
+Xianyan;29.675;120.813;0
+Xianxiang;29.690;121.779;0
+Xianxi;28.418;121.066;0
+Xianlin;30.226;119.981;0
+Xianliang;27.652;119.224;0
+Xianren;27.589;119.753;0
+Xiangzhu;28.990;120.082;0
+Xiangxi;29.287;119.532;0
+Xiakou;29.144;118.987;0
+Xiahong;27.515;119.869;0
+Xiaguan;29.844;121.031;0
+Xiage;28.860;120.846;0
+Xiabao;29.689;119.489;0
+Xinshichang;29.280;120.807;0
+Xiazhi;29.756;122.236;0
+Xiaosha;30.108;122.058;0
+Xinwan;30.279;120.539;0
+Xiaozhoushan;28.207;120.384;0
+Xiyuan;28.415;120.838;0
+Xialiao;28.218;120.688;0
+Xiangyang;28.034;120.929;0
+Xiaying;29.805;121.591;0
+Xinqiao;29.318;121.862;0
+Xianxiang;29.588;121.843;0
+Xiapu;29.889;121.880;0
+Xiaozhi;28.854;121.453;0
+Xiachen;28.589;121.450;0
+Xiushan;30.189;122.169;0
+Xiaren;29.570;121.027;0
+Xiachen;29.410;119.690;0
+Xianqiao;29.150;119.694;0
+Xiacaoqiao;29.184;118.839;0
+Xinchang;29.074;118.591;0
+Xiashan;29.332;118.406;0
+Xintangbian;28.622;118.452;0
+Xichou;29.244;120.438;0
+Xiachengli;29.373;120.454;0
+Xinqiao;30.251;118.932;0
+Ximu;30.742;119.585;0
+Xinpu;27.628;119.932;0
+Xibian;27.765;118.938;0
+Xiayang;27.878;119.805;0
+Xiyang;27.436;119.873;0
+Xikou;29.146;118.497;0
+Xitianmu;30.266;119.472;0
+Xintong;29.907;119.815;0
+Xin’an;30.534;120.219;0
+Xialu;30.066;120.356;0
+Xiaohe;30.310;120.135;0
+Xiangfu;30.330;120.099;0
+Xindong;30.306;120.173;0
+Xinjie;30.192;120.333;0
+Xiasha;30.310;120.317;0
+Xintang;30.151;120.304;0
+Xihu;30.242;120.119;0
+Xicheng;28.896;120.021;0
+Xinbi;28.756;120.088;0
+Xinqian;28.658;121.208;0
+Xicheng;28.643;121.257;0
+Xikou;28.432;120.717;0
+Xixia;28.499;120.485;0
+#ES;Galicia
+Xinzo de Limia;42.063;-7.725;102
+#ES;Valencia
+Xixona;38.541;-0.503;69
+Alcalà de Xivert;40.300;0.233;66
+#GH;Volta
+Hikpo / Xikpo;6.049;0.730;50
+#GR;Central Greece
+Xiniás;39.042;22.314;23
+Xironomí;38.249;23.074;6
+#GR;Central Macedonia
+Xifianí;40.930;22.081;8
+Xilópolis;40.927;23.179;6
+Xirochóri;40.803;22.779;6
+#GR;Crete
+Xirókambos;35.206;25.701;5
+#GR;East Macedonia and Thrace
+Xiropótamos;41.192;24.104;27
+#GR;Peloponnese
+Xirokámbion;36.959;22.452;10
+Xilokériza;37.882;22.942;8
+Xinos;37.057;22.006;0
+#GR;South Aegean
+Xirókampos;37.111;26.867;9
+#GR;Thessaly
+Xinonéri;39.318;21.860;6
+#GR;West Macedonia
+Xinó Neró;40.690;21.623;9
+#HU;Budapest
+Budapest XIII. kerület;47.530;19.081;1135
+#LA;Luang Prabang Province
+Ban Xiang-Ngeun;19.759;102.182;0
+#MX;Guanajuato
+Xichú;21.299;-100.058;16
+Don Juan Xido de Abajo (Cabras de Begoña);20.851;-100.779;5
+#MX;Guerrero
+Xilotepec (Jilotepec Chiquito);17.405;-98.552;9
+Xitopontla;17.712;-98.843;8
+Xilocintla;18.169;-99.384;8
+Xiloxuchicán;17.473;-99.158;7
+#MX;Hidalgo
+Xiquila;21.079;-98.443;20
+Santa María Xigui;20.461;-99.345;11
+Xiteje de Zapata;20.099;-99.381;10
+Xilitla;21.071;-98.807;8
+Xitzo;20.372;-98.946;7
+Xiteje de la Reforma;20.143;-99.485;7
+#MX;Mexico City
+San Bartolome Xicomulco;19.206;-99.068;43
+#MX;Oaxaca
+Santa Cruz Xitla;16.322;-96.673;39
+San Marcos Xinicuesta;17.293;-98.119;7
+Sitio de Xitlapehua;16.351;-96.533;5
+#MX;Puebla
+San Juan Xiutetelco;19.796;-97.326;83
+Xitlama;18.303;-97.017;32
+Xilocuautla;20.139;-98.023;14
+Xiloxochico de Rafael Ávila Camacho;20.046;-97.491;11
+Xixingo de los Reyes;17.894;-98.406;10
+Xilita;19.921;-97.585;9
+Xicotlán;18.059;-98.525;7
+Tuzamapan Xiloxochico;20.057;-97.489;5
+#MX;San Luis Potosí
+Xilitla;21.387;-98.990;66
+Ejido San José Xilatzén;21.675;-98.927;13
+#MX;Tabasco
+Xicoténcatl;17.517;-92.704;15
+#MX;Tamaulipas
+Xicoténcatl;22.998;-98.941;96
+Segunda Unidad Xicoténcatl;23.015;-98.874;9
+#MX;Tlaxcala
+Xicohtzinco;19.174;-98.234;123
+San José Xicohténcatl;19.354;-97.831;58
+Santa Isabel Xiloxoxtla;19.268;-98.214;44
+San Simeón Xipetzingo;19.480;-98.293;29
+#MX;Veracruz
+Xiquila;18.710;-97.194;7
+Xiujtempa;18.525;-97.058;7
+Xilomichi;19.134;-97.140;7
+Xiquila;18.955;-97.195;6
+Xibtla;18.675;-97.073;6
+Xiloxúchitl;21.346;-98.271;6
+#MZ;Maputo Province
+Xinavane;-25.160;32.800;115
+#TW;Fujian
+Xikou Village;24.443;118.236;26
+#TW;Taipei
+Xindian;24.960;121.539;0
+#ZA;Limpopo
+Ka-Xihosana;-23.164;30.582;30
+#ZA;Mpumalanga
+Xikhusese;-24.602;31.135;133
+
+xia er jia;Sharjah;AE
+xi ni;Sydney;AU
+xin jin shan;Melbourne;AU
+xi er he te shi;Sylhet;BD
+xin gang;Porto-Novo;BJ
+xin han bao;Novo Hamburgo;BR
+xin yi gua su;Nova Iguaçu;BR
+xin yuan;Xinyuan;CN
+xiu ying;Xiuying;CN
+xinfu qu;Xinzhou;CN
+xinxian;Xinzhou;CN
+xin fu qu;Xinzhou;CN
+xin zhou;Xinzhou;CN
+xin yu;Xinyu;CN
+xin yang;Xinyang;CN
+xin xiang shi;Xinxiang;CN
+xi ning;Xining;CN
+xing tai;Xingtai;CN
+xing an;Ankang;CN
+xincheng;Feicheng;CN
+xin an;Xinyi;CN
+xin yi;Xinyi;CN
+xi chang;Xichang;CN
+xiao gan;Xiaogan;CN
+xian yang;Xianyang;CN
+xian ning shi;Xianning;CN
+xiangzhou;Zhuhai;CN
+xiang xiang;Xiangxiang;CN
+xiang tan;Xiangtan;CN
+xiangfan;Xiangyang;CN
+xiang fan;Xiangyang;CN
+xiang yang;Xiangyang;CN
+xian;Xi’an;CN
+xin an;Shenzhen;CN
+xing yi;Xingyi;CN
+xin yi;Xinyi;CN
+xiaguan;Dali;CN
+xilinhaote shi;Xilin Hot;CN
+xilinhot;Xilin Hot;CN
+xi lin hao te;Xilin Hot;CN
+xich phong;Chifeng;CN
+xiangshan;Zhongshan;CN
+xilin hot;Xilinhot;CN
+xilinhaote shi;Xilinhot;CN
+xiritala;Xilinhot;CN
+xi lin hao te;Xilinhot;CN
+xi ri ta la;Xilinhot;CN
+xingcheng;Xingning;CN
+xing cheng;Xingning;CN
+xing ning;Xingning;CN
+xin sai lai huo;Sincelejo;CO
+xia wan na;Havana;CU
+xibuti;Djibouti;DJ
+xi di bei lei a ba si;Sidi Bel Abbes;DZ
+xis me xi li xa;Ismailia;EG
+xixon;Gijón;ES
+xi hong;Gijón;ES
+xiu da li nei ya er qu;Ciudad Lineal;ES
+xie fei er de;Sheffield;GB
+xianggang;Hong Kong;HK
+xiang gang;Hong Kong;HK
+xinjie;New Territories;HK
+xin jie;New Territories;HK
+xianggangdao;Hong Kong Island;HK
+xiang gang dao;Hong Kong Island;HK
+xi wa ka xi;Sivakasi;IN
+xi mo jia;Shivamogga;IN
+xi li gu li;Siliguri;IN
+xin de li;New Delhi;IN
+xi sa er;Hisar;IN
+xin meng mai;Navi Mumbai;IN
+xin ge lao li;Singrauli;IN
+xi la;Al Hillah;IQ
+xiraz;Shiraz;IR
+xis fa han;Isfahan;IR
+xi dong jing;Nishi-Tokyo-shi;JP
+xia guan shi;Shimonoseki;JP
+xi gong;Nishinomiya;JP
+xin xi;Niigata;JP
+xiong ben;Kumamoto;JP
+xi sea saki;Isesaki;JP
+xi chi noa mi ya;Ichinomiya;JP
+xiba raki;Ibaraki;JP
+xiang yuan;Aihara;JP
+xian tai;Sendai;JP
+xi waki;Iwaki;JP
+xi chi ha ra;Ichihara;JP
+xiang mo yuan;Sagamihara;JP
+xin su;Shinjuku;JP
+xian xing shi;Hamhŭng;KP
+xin yi zhou;Sinŭiju;KP
+xin chxn;Incheon;KR
+ximkent;Shymkent;KZ
+xi ka suo;Sikasso;ML
+xin la lei duo;Nuevo Laredo;MX
+xiutepec;Jiutepec;MX
+xin shan;Johor Bahru;MY
+xi poh;Ipoh;MY
+xi mo you;Chimoio;MZ
+xind ho wen;Eindhoven;NL
+xi bo;Seeb;OM
+xiki tos;Iquitos;PE
+xi ya er ke te;Sialkot;PK
+xie hu bu er;Shekhupura;PK
+xislamabad;Islamabad;PK
+xin bei er ge lai de;Novi Beograd;RS
+xia ka mu si ke;Nizhnekamsk;RU
+ximki;Khimki;RU
+xi mu ji;Khimki;RU
+xi wa no wo;Ivanovo;RU
+xin xi bo li ya;Novosibirsk;RU
+xin ku ci nie ci ke;Novokuznetsk;RU
+xia wa er tuo fu si ke;Nizhnevartovsk;RU
+xir khut skh;Irkutsk;RU
+xin jia po;Singapore;SG
+xing jia po;Singapore;SG
+xi lan ni;Sousse;TN
+xi wa si;Sivas;TR
+xinzhu;Hsinchu;TW
+xin zhu;Hsinchu;TW
+xi zhi;Xizhi;TW
+xinbei city;New Taipei City;TW
+xin bei;New Taipei City;TW
+xin fei luo bo er;Simferopol;UA
+xiao shi cheng;Little Rock;US
+xiao yan cheng;Little Rock;US
+xin deiy n pho lis;Indianapolis;US
+xin ao er liang;New Orleans;US
+xia luo te;Charlotte;US
+xin xin na ti;Cincinnati;US
+xiu si dun;Houston;US
+xi ya tu;Seattle;US
+xia long shi;Hạ Long;VN
+xian gang;Da Nang;VN

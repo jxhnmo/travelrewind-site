@@ -1,0 +1,7 @@
+#FR;Centre-Val de Loire
+Ymeray;48.510;1.700;6
+#FR;Normandy
+Ymare;49.351;1.179;11
+#GR;Attica
+Ymittos;37.953;23.749;110
+

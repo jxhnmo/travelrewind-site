@@ -1,0 +1,60 @@
+#AF;Khowst
+Dwah Manḏay;33.282;69.585;0
+#AU;Western Australia
+Dwellingup;-32.714;116.062;6
+#BE;Flanders
+Dworp;50.730;4.301;55
+#GB;Wales
+Dwyran;53.167;-4.322;6
+#IN;Andhra Pradesh
+Dwāraka Tirumala;16.954;81.256;55
+#IN;Uttarakhand
+Dwārāhāt;29.778;79.427;24
+#NL;Drenthe
+Dwingeloo;52.834;6.369;24
+#PL;Lower Silesia
+Nowy Dwór;51.115;16.956;148
+#PL;Podlasie
+Nowy Dwór;53.632;23.544;8
+#PL;Pomerania
+Nowy Dwór Gdański;54.213;19.118;98
+VII Dwór;54.393;18.574;38
+#PL;Świętokrzyskie
+Dwikozy;50.736;21.789;17
+#US;Illinois
+Dwight;41.094;-88.425;41
+
+dwbyy;Dubai;AE
+dwky dy kashys ryw dw zhanyrw;Duque de Caxias;BR
+dwq dy kaksyas;Duque de Caxias;BR
+dwradws;Dourados;BR
+dwala;Douala;CM
+dwnghqwan;Dongguan;CN
+dwngwan;Dongguan;CN
+dwiseldoleupeu;Düsseldorf;DE
+dwsldwrf;Düsseldorf;DE
+dwiseubuleukeu;Duisburg;DE
+dwysbwrg;Duisburg;DE
+dwrtmwnd;Dortmund;DE
+dwblyn;Dublin;IE
+dwrgapwr;Durgapur;IN
+dwrg;Durg;IN
+dwrj;Durg;IN
+dwrq;Durg;IN
+dwmbywly;Dombivali;IN
+dwlh;Dhule;IN
+dwas;Dewas;IN
+dwghar;Deoghar;IN
+dwhwk;Dihok;IQ
+dwrangw dwrangw;Victoria de Durango;MX
+dwrngw;Victoria de Durango;MX
+dwhh;Doha;QA
+dwshnbh;Dushanbe;TJ
+dwsnbh;Dushanbe;TJ
+dwdwma;Dodoma;TZ
+dwdwmh;Dodoma;TZ
+dwntsk;Donetsk;UA
+dwnytsk;Donetsk;UA
+dwnzq;Donetsk;UA
+dwrham;Durham;US
+dwrban;Durban;ZA

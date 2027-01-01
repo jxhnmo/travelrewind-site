@@ -1,0 +1,34 @@
+#AO;Luanda Norte
+Nzaji;-7.689;21.362;0
+#AO;Malanje
+Kiwaba Nzoji;-8.946;16.508;0
+#CG;Pointe-Noire
+Nzassi;-4.981;12.040;86
+#CI;Bas-Sassandra District
+N'Ziagui;5.546;-6.922;33
+#CI;Comoé District
+Nzabénou;5.124;-2.979;14
+N'Zorékro;7.108;-3.208;8
+#CI;Lacs District
+Haali Kolie Nzikro;7.035;-4.390;12
+Nzi-Nzi-Blékro;7.379;-4.000;11
+Goli-Nzikro;7.340;-4.360;10
+Nzi-Alakro;7.263;-4.029;10
+Djé Nzoukre;7.223;-4.989;7
+Nzué Foufoué;7.723;-3.852;6
+#CI;Lagunes District
+Nzodji;5.594;-3.851;70
+N'Zérékou;5.647;-3.417;35
+#CI;Vallée du Bandama District
+Yoboué-N'Zué;7.591;-5.480;13
+N'Zokossou-Alloukro;7.447;-5.302;8
+#CI;Yamoussoukro
+Nzéré;6.938;-5.172;34
+#CI;Zanzan District
+N'Zuassé;7.446;-3.101;36
+#MA;Fes-Meknes
+N'zalat;34.123;-5.431;12
+#NG;Anambra
+Nzam;6.453;6.729;0
+
+nzr abad;Naz̧arābād;IR

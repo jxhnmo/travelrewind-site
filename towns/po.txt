@@ -1,0 +1,4292 @@
+#AG;Saint John Parish
+Potters Village;17.113;-61.820;14
+#AI;Blowing Point
+Blowing Point Village;18.176;-63.094;9
+#AL;Berat County
+Poshnjë;40.780;19.844;74
+Poliçan;40.612;20.098;43
+Pobrat;40.767;19.786;15
+Potom;40.488;20.373;9
+#AL;Elbasan County
+Poroçan;40.942;20.299;0
+Polis-Gostimë;41.133;20.258;0
+#AL;Fier County
+Portëz;40.699;19.574;0
+Krutja e Poshtme;40.872;19.681;0
+#AL;Korçë County
+Pojan;40.726;20.837;0
+#AM;Ararat
+Pokr Vedi;39.903;44.603;35
+#AM;Gegharkunik
+Pokr Masrik;40.257;45.722;7
+#AM;Shirak
+Pokr Mantash;40.640;44.047;21
+#AO;Uíge
+Cuilo Pombo;-7.203;15.723;0
+#AR;Catamarca
+Pomán;-28.395;-66.218;32
+#AR;Chaco
+Taco Pozo;-25.616;-63.267;85
+#AR;Cordoba
+Justiniano Posse;-32.883;-62.680;74
+Pozo del Molle;-32.021;-62.919;54
+Porteña;-31.014;-62.062;46
+#AR;Formosa
+Pozo del Tigre;-24.898;-60.324;39
+#AR;Misiones
+Alba Posse;-27.569;-54.684;67
+Pozo Azul;-26.346;-54.152;35
+#AR;Salta
+La Poma;-24.723;-66.201;0
+#AR;Santa Cruz
+Lago Posadas;-47.511;-71.772;7
+#AR;Santiago del Estero
+Pozo Hondo;-27.167;-64.491;0
+Brea Pozo;-28.244;-63.953;0
+#AT;Burgenland
+Pöttsching;47.804;16.371;30
+Podersdorf am See;47.854;16.837;21
+Pöttelsdorf;47.754;16.439;8
+Potzneusiedl;48.045;16.948;7
+#AT;Carinthia
+Pörtschach am Wörthersee;46.636;14.146;28
+Poggersdorf;46.650;14.450;9
+Pöckau;46.550;13.744;8
+#AT;Lower Austria
+Pottendorf;47.900;16.383;51
+Pottschach;47.699;16.007;48
+Pöchlarn;48.210;15.213;36
+Poysdorf;48.667;16.633;27
+Pottenbrunn;48.233;15.700;27
+Pottenstein;47.958;16.095;26
+Klein-Pöchlarn;48.217;15.217;11
+Pöggstall;48.317;15.204;9
+#AT;Salzburg
+Sankt Johann im Pongau;47.350;13.200;49
+Altenmarkt im Pongau;47.383;13.417;47
+Sankt Veit im Pongau;47.333;13.150;40
+Schwarzach im Pongau;47.320;13.152;35
+Eben im Pongau;47.400;13.400;24
+Pöllach;47.783;13.350;7
+#AT;Styria
+Pöllau;47.300;15.833;20
+Pöls;47.217;14.583;13
+Pöllau bei Gleisdorf;47.067;15.800;8
+Zeil-Pöllau;47.324;15.838;7
+Poppendorf;46.856;15.856;3
+Pongrazen bei Hartberg;47.342;15.910;2
+Pöllauberg;47.317;15.850;0
+#AT;Tyrol
+Polling in Tirol;47.283;11.150;12
+#AT;Upper Austria
+Sankt Marienkirchen an der Polsenz;48.265;13.932;8
+Pötting;48.283;13.771;3
+#AU;New South Wales
+Banora Point;-28.213;153.536;159
+Potts Point;-33.867;151.226;122
+The Ponds;-33.702;150.911;116
+Sanctuary Point;-35.104;150.627;70
+Wentworth Point;-33.831;151.074;69
+Pottsville;-28.387;153.559;67
+Green Point;-33.444;151.368;64
+Picnic Point;-33.981;150.997;61
+Port Kembla;-34.482;150.901;50
+Darling Point;-33.871;151.239;42
+Breakfast Point;-33.843;151.111;41
+Point Clare;-33.444;151.327;37
+Buff Point;-33.223;151.531;34
+Pottsville Beach;-28.389;153.566;33
+Speers Point;-32.964;151.626;32
+Alfords Point;-33.987;151.025;31
+Grays Point;-34.059;151.086;31
+Connells Point;-33.988;151.091;28
+Summerland Point;-33.141;151.566;24
+Cremorne Point;-33.840;151.227;24
+Portland;-33.357;149.981;23
+McMahons Point;-33.845;151.203;23
+Milsons Point;-33.846;151.212;22
+Bolton Point;-33.002;151.610;21
+Point Frederick;-33.440;151.343;18
+Marks Point;-33.056;151.650;18
+Taren Point;-34.019;151.118;17
+Voyager Point;-33.959;150.974;17
+Dolls Point;-33.993;151.145;16
+Coal Point;-33.042;151.612;16
+Millers Point;-33.860;151.204;16
+Kurraba Point;-33.842;151.223;15
+Soldiers Point;-32.711;152.070;14
+Point Piper;-33.867;151.250;14
+Rodd Point;-33.867;151.140;14
+Pokolbin;-32.800;151.283;13
+Tennyson Point;-33.832;151.117;12
+Greenwell Point;-34.908;150.731;12
+Darlington Point;-34.569;145.999;12
+Wattle Ponds;-32.520;151.194;11
+Port Hacking;-34.068;151.126;11
+Wyee Point;-33.146;151.508;11
+Church Point;-33.645;151.284;10
+Fishing Point;-33.054;151.595;10
+Chittaway Point;-33.324;151.442;9
+Potts Hill;-33.893;151.034;9
+Hastings Point;-28.364;153.575;9
+Stuarts Point;-30.821;152.993;8
+Marmong Point;-32.981;151.618;7
+Daleys Point;-33.497;151.355;7
+Wallabi Point;-31.995;152.568;7
+Bawley Point;-35.516;150.394;7
+Barrack Point;-34.563;150.871;7
+Orient Point;-34.909;150.750;6
+Telegraph Point;-31.325;152.801;6
+Lower Portland;-33.450;150.883;6
+Kangaroo Point;-34.003;151.096;6
+Kings Point;-35.370;150.434;5
+Hallidays Point;-32.066;152.501;5
+Pleasure Point;-33.970;150.984;5
+Mossy Point;-35.840;150.180;5
+Green Point;-32.249;152.518;5
+#AU;Queensland
+Victoria Point;-27.583;153.312;147
+Wellington Point;-27.483;153.250;121
+Kangaroo Point;-27.477;153.037;84
+Paradise Point;-27.887;153.393;65
+Point Vernon;-25.257;152.817;57
+Woody Point;-27.256;153.104;44
+Fig Tree Pocket;-27.528;152.962;40
+Sandstone Point;-27.084;153.132;38
+Port Douglas;-16.484;145.467;36
+Slade Point;-21.075;149.225;32
+Pomona;-26.367;152.856;28
+Jubilee Pocket;-20.288;148.729;20
+Hay Point;-21.296;149.274;13
+Barellan Point;-27.572;152.844;11
+Barney Point;-23.848;151.266;11
+Point Lookout;-27.427;153.537;10
+Shoal Point;-21.005;149.153;9
+Basin Pocket;-27.600;152.771;9
+Pormpuraaw;-14.899;141.621;8
+Moores Pocket;-27.598;152.777;7
+Poona;-25.715;152.910;5
+#AU;South Australia
+Port Pirie;-33.192;138.017;139
+Port Lincoln;-34.726;135.874;138
+Port Augusta;-32.496;137.773;128
+Pooraka;-34.825;138.626;72
+Port Augusta West;-32.486;137.758;44
+Port Pirie South;-33.198;138.014;38
+Port Noarlunga;-35.148;138.471;29
+Port Noarlunga South;-35.174;138.469;27
+Port Pirie West;-33.178;137.999;26
+Port Elliot;-35.530;138.679;21
+Port Willunga;-35.262;138.464;16
+Port Broughton;-33.601;137.936;12
+Port Adelaide;-34.846;138.503;12
+Port MacDonnell;-38.053;140.700;8
+New Port;-34.844;138.494;7
+Port Wakefield;-34.185;138.145;7
+Port Hughes;-34.083;137.550;6
+#AU;Tasmania
+Midway Point;-42.795;147.529;28
+Battery Point;-42.890;147.333;21
+Port Sorell;-41.167;146.553;19
+Beauty Point;-41.162;146.821;12
+Pontville;-42.687;147.269;6
+#AU;Victoria
+City of Port Phillip;-37.834;144.938;1127
+Point Cook;-37.915;144.751;668
+Port Melbourne;-37.840;144.942;176
+Moonee Ponds;-37.767;144.917;162
+Portland;-38.346;141.603;94
+Waurn Ponds;-38.217;144.283;52
+Bell Post Hill;-38.096;144.320;48
+Portarlington;-38.115;144.656;35
+Port Fairy;-38.385;142.237;33
+Crib Point;-38.350;145.200;31
+Point Lonsdale;-38.282;144.611;25
+Golden Point;-37.575;143.869;22
+Nichols Point;-34.210;142.211;17
+Eagle Point;-37.900;147.683;10
+Porepunkah;-36.696;146.910;10
+Poowong;-38.343;145.764;6
+Portland North;-38.309;141.571;6
+Portland West;-38.354;141.574;6
+Port Campbell;-38.619;142.996;6
+#AU;Western Australia
+Port Kennedy;-32.373;115.751;132
+Salter Point;-32.024;115.866;28
+Port Denison;-29.274;114.921;15
+Bluff Point;-28.737;114.623;13
+Pelican Point;-33.318;115.693;9
+#AW;
+Pos Chiquito;12.465;-69.962;53
+#AZ;Ağstafa
+Poylu;41.228;45.443;18
+#BA;Federation of B&H
+Potoci;43.410;17.879;83
+Podzvizd;45.174;15.874;67
+Posušje;43.473;17.326;63
+Podhum;43.723;16.999;58
+Željezno Polje;44.399;17.941;58
+Stjepan-Polje;44.716;18.258;43
+Pajić Polje;43.976;17.527;40
+Polje;43.880;18.075;38
+Polje-Bijela;43.633;17.972;11
+Roško Polje;43.580;17.168;10
+Počitelj;43.134;17.733;8
+#BA;Srpska
+Podbrdo;44.442;17.015;40
+Suho Polje;44.691;19.110;15
+Podnovlje;44.948;18.117;12
+Popovi;44.765;19.287;11
+Polje;44.987;17.958;11
+Pojezna;44.838;17.840;8
+Ravno Polje;44.690;19.066;6
+Potoci;44.393;16.620;0
+#BE;Flanders
+Poppel;51.446;5.043;40
+Poederlee;51.228;4.840;28
+Poelkapelle;50.918;2.957;22
+Pollare;50.817;4.006;14
+Pollinkhove;50.971;2.733;7
+Poeke;51.039;3.445;6
+#BE;Wallonia
+Comblain-au-Pont;50.475;5.577;53
+Pont-de-Loup;50.417;4.546;29
+Polleur;50.539;5.881;25
+Trois-Ponts;50.371;5.871;25
+Pommeroeul;50.462;3.713;25
+Poulseur;50.509;5.579;18
+Pottes;50.733;3.407;13
+Villers-Poterie;50.354;4.549;13
+Pondrôme;50.099;5.010;11
+Pousset;50.695;5.304;9
+Pontillas;50.549;5.021;6
+#BG;Blagoevgrad
+Polenitsa;41.567;23.300;13
+#BG;Burgas
+Pomorie;42.563;27.630;137
+#BG;Kardzhali
+Polkovnik Zhelyazovo;41.462;25.675;6
+#BG;Kyustendil
+Porominovo;42.076;23.086;5
+#BG;Pleven
+Pordim;43.383;24.850;22
+#BG;Ruse
+Slivo Pole;43.942;26.205;33
+#BG;Sofia-Capital
+Podgumer;42.803;23.403;9
+#BG;Veliko Tarnovo
+Polski Trambesh;43.372;25.635;57
+#BJ;Mono
+Grand-Popo;6.280;1.823;98
+#BO;Chuquisaca Department
+Potolo;-19.006;-65.529;0
+Pocpo;-18.833;-65.367;0
+#BO;Oruro
+Poopó;-18.380;-66.969;17
+#BO;Potosí Department
+Porco;-21.053;-66.430;60
+#BO;Santa Cruz Department
+Portachuelo;-17.354;-63.396;115
+#BR;Acre
+Porto Walter;-8.269;-72.744;122
+#BR;Alagoas
+Poço das Trincheiras;-9.312;-37.286;125
+Porto de Pedras;-9.158;-35.295;95
+#BR;Amapá
+Portuário do Igarapé da Fortaleza;0.051;-51.126;55
+#BR;Bahia
+Ponto Novo;-10.863;-40.134;148
+Várzea do Poço;-11.529;-40.320;81
+Potiraguá;-15.595;-39.877;69
+#BR;Ceará
+Poranga;-4.745;-40.926;121
+Potengi;-7.091;-40.027;88
+Potiretama;-5.724;-38.156;61
+#BR;Espírito Santo
+Ponto Belo;-18.124;-40.541;65
+#BR;Federal District
+Pôr do Sol;-15.855;-48.124;1019
+#BR;Goiás
+Porteirão;-17.815;-50.164;41
+Portelândia;-17.354;-52.679;33
+#BR;Maranhão
+Porto Rico do Maranhão;-1.860;-44.586;60
+#BR;Mato Grosso
+Porto Alegre do Norte;-10.877;-51.633;125
+Porto Esperidião;-15.853;-58.460;102
+Pontal do Araguaia;-15.907;-52.257;73
+Porto dos Gaúchos;-11.535;-57.414;57
+Porto Estrela;-15.324;-57.227;32
+São José do Povo;-16.465;-54.255;28
+Ponte Branca;-16.764;-52.833;21
+#BR;Mato Grosso do Sul
+Pôrto Barra do Ivinheima;-22.967;-53.667;145
+Porto Murtinho;-21.699;-57.883;129
+#BR;Minas Gerais
+Nova Ponte;-19.152;-47.675;146
+Poté;-17.807;-41.786;137
+Ponto dos Volantes;-16.753;-41.504;109
+Porto Firme;-20.673;-43.084;106
+Pocrane;-19.620;-41.637;84
+Claro dos Poções;-17.080;-44.209;72
+Nova Porteirinha;-15.803;-43.301;67
+Pouso Alto;-22.194;-44.972;66
+Piedade de Ponte Nova;-20.245;-42.734;40
+Ponto Chique;-16.631;-45.066;37
+Senhora do Porto;-18.892;-43.084;31
+Pompéu;-19.224;-44.998;0
+#BR;Paraná
+Porecatu;-22.756;-51.379;116
+Quatro Pontes;-24.575;-53.977;45
+Porto Amazonas;-25.545;-49.890;41
+Porto Vitória;-26.161;-51.232;36
+Porto Rico;-22.772;-53.267;32
+Porto Barreiro;-25.547;-52.408;31
+#BR;Paraíba
+Riachão do Poço;-7.152;-35.264;47
+Poço de José de Moura;-6.575;-38.512;40
+Poço Dantas;-6.405;-38.497;38
+Frei Vital - Porto do Capim - Quinze de Nov - Nassau e Nova II;-7.115;-34.892;9
+#BR;Pará
+Senador José Porfírio;-2.591;-51.954;115
+São João da Ponta;-0.850;-47.920;44
+#BR;Pernambuco
+Poção;-8.186;-36.705;105
+#BR;Piauí
+Porto;-3.893;-42.710;121
+Porto Alegre do Piauí;-6.971;-44.198;24
+Murici dos Portelas;-3.324;-42.090;0
+#BR;Rio Grande do Norte
+Poço Branco;-5.623;-35.663;124
+Portalegre;-6.024;-37.988;76
+Porto do Mangue;-5.068;-36.782;52
+Triunfo Potiguar;-5.867;-37.189;34
+#BR;Rio Grande do Sul
+Tenente Portela;-27.371;-53.758;145
+Porto Xavier;-27.906;-55.138;99
+Porto Lucena;-27.856;-55.016;44
+Pontão;-28.059;-52.678;33
+São João do Polêsine;-29.614;-53.446;26
+Poço das Antas;-29.449;-51.671;22
+Porto Mauá;-27.575;-54.668;21
+Pouso Novo;-29.171;-52.208;17
+Ponte Preta;-27.654;-52.488;16
+Porto Vera Cruz;-27.736;-54.901;16
+#BR;Santa Catarina
+Cunha Porã;-26.894;-53.168;110
+Ponte Serrada;-26.872;-52.016;106
+Ponte Alta;-27.484;-50.380;44
+Ponte Alta do Norte;-27.158;-50.464;32
+#BR;São Paulo
+Ponte Rasa;-23.516;-46.494;899
+Porangaba;-23.176;-48.125;105
+Poloni;-20.785;-49.824;56
+Populina;-19.933;-50.538;41
+Pontalinda;-20.441;-50.523;41
+Pongaí;-21.736;-49.367;34
+São João das Duas Pontes;-20.389;-50.378;26
+Pontes Gestal;-20.167;-49.703;24
+Santana da Ponte Pensa;-20.253;-50.797;17
+#BR;Tocantins
+Ponte Alta do Tocantins;-10.744;-47.536;78
+Ponte Alta do Bom Jesus;-12.091;-46.479;43
+Porto Alegre do Tocantins;-11.609;-47.049;30
+#BS;Black Point
+Black Point;24.090;-76.391;4
+#BS;Rum Cay
+Port Nelson;23.650;-74.842;1
+#BS;South Abaco
+Sandy Point;26.021;-77.390;5
+#BY;Grodnenskaya
+Porazava;52.937;24.366;6
+#BY;Mogilev
+Posëlok Voskhod;53.777;30.350;20
+#BZ;Stann Creek
+Pomona;16.995;-88.374;21
+#CA;Alberta
+Ponoka;52.677;-113.581;67
+Pollard Meadows;53.449;-113.412;46
+Heritage Pointe;50.842;-114.005;21
+Potter Greens;53.518;-113.672;15
+Elk Point;53.900;-110.902;14
+Point McKay;51.058;-114.147;13
+#CA;British Columbia
+Powell River;49.833;-124.524;132
+West Point Grey;49.267;-123.200;131
+Port Haney;49.212;-122.605;66
+Port Hardy;50.721;-127.492;39
+Kits Point;49.275;-123.147;26
+Port McNeill;50.590;-127.086;22
+Popkum;49.204;-121.738;17
+North Oyster/Yellow Point;49.048;-123.834;13
+Pouce Coupe;55.717;-120.136;8
+Port Alice;50.384;-127.451;7
+Cherry Point;48.712;-123.559;6
+Myrtle Point;49.798;-124.482;5
+#CA;Manitoba
+Point Douglas;49.913;-97.145;413
+Portage la Prairie;49.973;-98.293;133
+South Pointe;49.779;-97.180;75
+Prairie Pointe;49.778;-97.196;23
+Point Road;49.848;-97.148;19
+Cranberry Portage;54.586;-101.378;8
+Powerview;50.566;-96.199;7
+#CA;New Brunswick
+Barkers Point;45.952;-66.623;16
+Pointe-Verte;47.854;-65.766;9
+Pointe-du-Chêne;46.236;-64.517;8
+Point de Bute;45.901;-64.242;6
+#CA;Newfoundland and Labrador
+Portugal Cove-St. Phillip’s;47.629;-52.848;84
+Mundy Pond;47.549;-52.746;64
+Channel-Port aux Basques;47.573;-59.138;35
+Long Pond;47.513;-52.965;30
+Branscombe Pond;47.524;-52.782;24
+Powers Pond;47.518;-52.827;21
+Pouch Cove;47.767;-52.765;21
+Neils Pond Estates;47.528;-52.860;16
+Port de Grave;47.587;-53.212;9
+Port au Choix;50.717;-57.365;7
+Port Saunders;50.650;-57.298;7
+King's Point;49.583;-56.181;7
+Norris Point;49.527;-57.885;6
+Point Leamington;49.334;-55.400;6
+Kents Pond;47.591;-52.724;5
+Port Blandford;48.350;-54.165;5
+#CA;Nova Scotia
+Port Wallace;44.699;-63.548;70
+Porters Lake;44.738;-63.313;37
+Portland Hills;44.664;-63.505;34
+Port Hawkesbury;45.617;-61.356;32
+Portland Estates;44.664;-63.518;31
+Port Hood;46.017;-61.532;13
+Port Williams;45.100;-64.415;11
+Boutiliers Point;44.666;-63.951;8
+Port Morien;46.134;-59.874;7
+#CA;Nunavut
+Pond Inlet;72.699;-77.960;16
+#CA;Ontario
+Little Portugal;43.647;-79.430;156
+Port Hope;44.017;-78.400;126
+Port Perry;44.107;-78.944;96
+Lambton Baby Point;43.657;-79.496;80
+Popcorn House;43.420;-80.299;79
+Port Elgin;44.436;-81.390;79
+Polson Park;44.232;-76.530;30
+Port Stanley;42.667;-81.216;21
+Stoney Point/Pointe-aux-Roches;42.305;-82.549;14
+Lemoine Point;44.232;-76.599;13
+Powassan;46.033;-79.350;12
+Port Rowan;42.617;-80.466;11
+Stoney Point;44.267;-79.533;11
+#CA;Prince Edward Island
+Lewis Point;46.252;-63.161;11
+#CA;Quebec
+Pont-Viau;45.572;-73.686;142
+Pointe-Saint-Charles;45.481;-73.555;137
+Pont-Rouge;46.755;-71.696;87
+Pont Rouge;48.883;-72.082;75
+Pointe-du-Lac;48.500;-71.782;71
+Port-Cartier;50.033;-66.865;65
+Pointe-Calumet;45.500;-73.966;64
+La Pocatière;47.367;-70.035;46
+Roxton Pond;45.483;-72.666;42
+St-Jean-Port-Joli;47.214;-70.270;33
+Portneuf;46.691;-71.890;31
+Pohénégamook;47.463;-69.227;28
+Pointe-à-la-Croix;48.016;-66.682;13
+Notre-Dame-du-Portage;47.768;-69.607;13
+Portneuf-sur-Mer;48.668;-69.188;6
+Saint-Polycarpe;45.300;-74.299;0
+#CH;Fribourg
+Ponthaux;46.815;7.041;5
+Pont-la-Ville;46.698;7.111;0
+#CH;Grisons
+Poschiavo;46.324;10.058;34
+Pontresina;46.495;9.901;19
+#CH;Jura
+Porrentruy;47.417;7.076;67
+#CH;Neuchâtel
+Les Ponts-de-Martel;46.997;6.731;13
+#CH;Vaud
+Pompaples;46.667;6.510;0
+#CI;Bas-Sassandra District
+Pont-Brimé;4.842;-6.565;45
+Robert-Porte;5.622;-6.619;44
+Pokouagui;5.736;-6.727;38
+Pont-Néro;4.750;-6.935;36
+Popogo;4.780;-6.509;31
+Podio;4.876;-6.496;20
+Podoué;4.823;-7.551;17
+Polo;5.399;-6.506;15
+Poro;4.776;-6.632;12
+Pont-Bascule;4.872;-6.611;12
+Pounié;4.538;-7.380;12
+#CI;Goh-Djiboua
+Pourgo;6.003;-5.566;13
+#CI;Lacs District
+Pouébo;7.289;-4.719;44
+Potossou;7.289;-4.418;16
+Pongokofikro;7.783;-4.433;6
+Aman-Pokoukro;6.941;-4.771;5
+#CI;Lagunes District
+Poguié;6.061;-4.090;19
+#CI;Montagnes
+Poumbly;7.359;-7.205;91
+Pona-Vahi;6.947;-7.161;63
+Ponan;5.903;-7.477;59
+Podiagouiné;7.150;-7.746;28
+Pona-Ouinlo;6.741;-7.060;28
+Pona;6.411;-7.548;26
+Pouzigui;7.161;-7.896;23
+Port-Gentil;5.756;-7.395;13
+Pohan;6.588;-8.093;11
+Pohan;6.553;-7.936;8
+Poyably;6.504;-8.389;6
+#CI;Sassandra-Marahoue
+Porabénéfla;6.559;-5.791;25
+Pohizra;7.645;-5.916;19
+Pouézra;7.434;-6.221;11
+Pouezra;7.450;-6.064;10
+Poabénéfla;6.571;-5.820;9
+#CI;Savanes District
+Pogo;10.437;-5.631;101
+Pourou;10.402;-6.303;37
+Popo;10.314;-6.320;29
+Poulo;9.657;-5.071;28
+Ponondougou;9.519;-6.324;27
+Pouniakélé;10.133;-6.517;26
+Poungbè;9.900;-5.776;24
+Pokaha;9.409;-5.464;22
+Pongala;10.357;-5.594;19
+Pofoun;10.388;-5.709;11
+Poundiou;9.467;-6.317;10
+Pongafré;9.848;-6.159;9
+#CI;Vallée du Bandama District
+Ponon;8.458;-4.762;16
+#CI;Woroba
+Poho;8.298;-8.086;28
+Pokoutou;8.172;-5.813;12
+Pokoundougou;8.280;-5.866;8
+#CI;Zanzan District
+Poko;7.501;-2.960;35
+Poukoubé;8.403;-2.690;27
+Poum;8.416;-3.498;8
+Pougouvagné;8.086;-2.965;6
+#CL;Region of Magallanes
+Porvenir;-53.296;-70.366;68
+#CM;North
+Poli;8.476;13.241;57
+#CN;Guangdong
+Potou;21.268;110.435;0
+Poxin;21.642;111.004;0
+#CN;Guizhou
+Podu;28.754;106.826;0
+#CN;Hainan
+Poxin;19.302;110.084;0
+#CN;Hunan
+Pojiao;28.890;109.532;0
+#CN;Jiangsu
+Poxi;32.296;119.315;0
+#CN;Jiangxi
+Pogan;28.327;116.783;0
+#CN;Shaanxi
+Potou;34.853;108.895;0
+Potou;34.971;109.446;0
+#CN;Tibet
+Pozhang;29.114;91.834;0
+#CN;Zhejiang
+Potan;28.744;120.536;0
+#CO;Casanare Department
+Pore;5.728;-71.993;41
+#CO;Nariño
+Potosí;0.807;-77.572;102
+Policarpa;1.628;-77.460;81
+#CR;Alajuela Province
+Poco Sol;10.355;-84.653;29
+#CR;Limón Province
+Pocora;10.172;-83.603;52
+#CV;Paul
+Pombas;17.150;-25.020;14
+#CV;Porto Novo
+Porto Novo;17.020;-25.065;111
+#CV;Praia
+Ponta de Água;14.936;-23.511;87
+#CV;Ribeira Grande
+Ponta do Sol;17.202;-25.092;33
+#CV;Ribeira Grande de Santiago
+Porto Mosquito;14.951;-23.685;9
+#CV;Santa Cruz
+Ponta da Achada;15.133;-23.540;8
+Porto Baixo;15.140;-23.529;7
+#CV;São Filipe
+Ponta Verde;15.199;-23.600;11
+Ponta Verde;14.982;-24.460;11
+#CY;Limassol
+Páno Polemídia;34.706;32.993;38
+#CY;Nicosia
+Potámi;35.104;33.030;6
+#CY;Pafos
+Pólis;35.034;32.425;20
+Polémi;34.886;32.507;8
+Pomós;35.160;32.546;6
+#CZ;Carlsbad Region
+Královské Poříčí;50.194;12.680;7
+#CZ;Central Bohemia
+Velké Popovice;49.923;14.639;19
+Poříčany;50.108;14.918;16
+Poříčí nad Sázavou;49.839;14.674;14
+Postupice;49.728;14.777;14
+Horní Počaply;50.424;14.390;11
+Podlesí;49.690;13.982;9
+Polerady;50.201;14.593;9
+Potěhy;49.869;15.420;6
+Podolanka;50.163;14.605;6
+Podluhy;49.816;13.914;6
+Bílé Podolí;49.956;15.491;6
+Polepy;50.005;15.206;6
+Počepice;49.596;14.381;5
+#CZ;Hradec Králové Region
+Police nad Metují;50.537;16.233;43
+Rtyně v Podkrkonoší;50.505;16.072;28
+Velké Poříčí;50.462;16.189;23
+Potštejn;50.082;16.309;10
+Podhorní Újezd a Vojice;50.391;15.514;6
+Pohoří;50.292;16.099;6
+#CZ;Liberec Region
+Lomnice nad Popelkou;50.531;15.373;60
+Jablonné v Podještědí;50.765;14.761;37
+Poniklá;50.662;15.463;11
+Bílý Potok;50.874;15.222;7
+Horní Police;50.704;14.404;7
+Nová Ves nad Popelkou;50.520;15.412;7
+#CZ;Moravian-Silesian Region
+Velká Polom;49.864;18.093;22
+Pustá Polom;49.849;17.998;13
+#CZ;Olomouc Region
+Postřelmov;49.908;16.912;29
+Potštát;49.637;17.652;12
+#CZ;Pardubice Region
+Polička;49.715;16.265;90
+Pomezí;49.710;16.317;13
+Orlické Podhůří;50.003;16.351;7
+Poříčí u Litomyšle;49.798;16.194;5
+Kamenec u Poličky;49.708;16.234;5
+#CZ;Plzeň Region
+Spálené Poříčí;49.614;13.606;30
+Poběžovice;49.510;12.803;15
+Postřekov;49.458;12.807;11
+Pocinovice;49.343;13.133;5
+#CZ;Prague
+Horní Počernice;50.112;14.610;143
+Podolí;50.055;14.420;136
+Dolní Počernice;50.088;14.572;22
+#CZ;South Bohemian Region
+Černá v Pošumaví;48.738;14.111;9
+#CZ;South Moravian
+Pohořelice;48.981;16.524;61
+Podivín;48.826;16.848;29
+Pozořice;49.210;16.791;24
+Podolí;49.190;16.721;14
+Popice;48.927;16.667;10
+Starý Poddvorov;48.875;16.988;9
+Pouzdřany;48.934;16.625;8
+Podolí;49.050;17.200;8
+Popůvky;49.177;16.488;6
+Vysoké Popovice;49.183;16.285;6
+#CZ;Vysocina
+Polná;49.487;15.719;53
+Počátky;49.260;15.240;25
+Pohled;49.604;15.648;8
+Polnička;49.608;15.916;6
+#CZ;Zlín
+Štítná nad Vláří-Popov;49.069;17.983;25
+Polešovice;49.034;17.341;19
+Poličná;49.466;17.940;18
+Valašská Polanka;49.262;17.997;13
+Pozlovice;49.129;17.769;12
+Popovice;49.053;17.527;10
+Podolí;49.041;17.529;9
+Pohořelice;49.177;17.538;8
+Vysoké Pole;49.177;17.937;8
+Poteč;49.154;18.035;7
+Počenice-Tetětice;49.273;17.236;7
+Pozděchov;49.233;17.955;6
+Police;49.457;17.868;5
+#CZ;Ústí nad Labem Region
+Podbořany;50.229;13.412;63
+Postoloprty;50.360;13.703;49
+Povrly;50.673;14.160;23
+Dolní Poustevna;50.983;14.287;19
+Dolní Podluží;50.880;14.595;12
+Polepy;50.506;14.264;12
+Horní Podluží;50.881;14.546;7
+Podsedice;50.472;13.948;6
+#DE;Bavaria
+Pocking;48.401;13.313;146
+Poing;48.170;11.819;116
+Postbauer-Heng;49.305;11.357;74
+Pöttmes;48.584;11.088;63
+Pöcking;47.967;11.300;57
+Pottenstein;49.771;11.408;55
+Pommelsbrunn;49.504;11.511;54
+Poppenhausen;50.100;10.142;41
+Polling;48.217;12.567;35
+Poppenricht;49.476;11.798;33
+Polling;47.811;11.132;32
+Pommersfelden;49.767;10.817;29
+Postmünster;48.417;12.900;24
+Polsingen;48.921;10.711;20
+Pörnbach;48.617;11.467;20
+Postau;48.650;12.333;16
+Poxdorf;49.936;11.122;15
+Pösing;49.233;12.550;10
+Poxdorf;49.663;11.071;0
+Pollenfeld;48.950;11.200;0
+#DE;Brandenburg
+Potsdam West;52.388;13.023;75
+Podelzig;52.472;14.535;10
+#DE;Hamburg
+Poppenbüttel;53.659;10.085;241
+#DE;Hesse
+Poppenhausen;50.488;9.868;27
+#DE;Lower Saxony
+Pollhagen;52.385;9.188;12
+Polle;51.899;9.404;12
+Pohle;52.266;9.344;10
+#DE;Mecklenburg-Vorpommern
+Poseritz;54.299;13.275;12
+Pokrent;53.649;11.146;8
+Neu Poserin;53.553;12.165;6
+Pötenitz;53.949;10.924;5
+Groß Polzin;53.894;13.593;5
+Pölchow;54.009;12.100;0
+#DE;North Rhine-Westphalia
+Porz am Rhein;50.886;7.058;1134
+Poll;50.913;6.991;113
+#DE;Rheinland-Pfalz
+Polch;50.300;7.313;66
+Pottum;50.600;8.000;10
+Ellenz-Poltersdorf;50.100;7.233;9
+Neunkirchen am Potzberg;49.500;7.483;5
+Pommern;50.167;7.283;5
+Pölich;49.800;6.850;4
+Pohl;50.250;7.867;4
+Hinzert-Pölert;49.700;6.900;3
+Pomster;50.353;6.843;2
+#DE;Saxony
+Pockau;50.700;13.233;43
+Pobershau;50.641;13.218;20
+Porschdorf;50.942;14.127;13
+Pöhla;50.511;12.819;13
+Pöhl;50.550;12.183;0
+#DE;Saxony-Anhalt
+Pouch;51.623;12.401;17
+Polleben;51.580;11.599;11
+Pömmelte;51.994;11.836;7
+Poley;51.775;11.821;7
+#DE;Schleswig-Holstein
+Pölitz;53.773;10.383;12
+Pohnsdorf;54.240;10.249;5
+Postfeld;54.210;10.213;5
+Pogeez;53.751;10.729;4
+Poyenberg;54.041;9.690;4
+Poggensee;53.642;10.578;4
+Pöschendorf;54.037;9.488;3
+Poppenbüll;54.361;8.761;2
+Pommerby;54.758;9.939;0
+#DE;Thuringia
+Pößneck;50.694;11.592;120
+Pohlitz;50.665;12.223;31
+Ponitz;50.858;12.423;18
+Pölzig;50.950;12.200;14
+Pohlitz;50.939;12.025;7
+Pöllwitz;50.624;12.038;6
+Posterstein;50.867;12.267;5
+Pörmitz;50.617;11.817;2
+Poxdorf;50.967;11.750;1
+Pottiga;50.415;11.741;0
+#DM;Saint John Parish
+Portsmouth;15.583;-61.456;36
+#DM;Saint Luke Parish
+Pointe Michel;15.260;-61.375;12
+#DM;Saint Paul Parish
+Pont Cassé;15.367;-61.350;7
+#DO;Barahona Province
+Polo;18.079;-71.287;21
+#DO;Independencia
+Postrer Río;18.544;-71.636;31
+#EC;El Oro
+Portovelo;-3.716;-79.619;97
+#EC;Guayas
+Tres Postes;-1.987;-79.605;70
+#EC;Zamora Chinchipe
+El Porvenir del Carmen;-4.547;-79.035;0
+#EE;Harjumaa
+Põhja-Tallinn;59.449;24.698;632
+#EE;Jõgevamaa
+Põltsamaa;58.653;25.971;39
+#EE;Põlvamaa
+Põlva;58.060;27.069;51
+#ES;Andalusia
+Posadas;37.802;-5.107;74
+Porcuna;37.871;-4.185;70
+Pozo Alcón;37.703;-2.934;54
+Polopos;36.795;-3.298;16
+Pórtugos;36.942;-3.311;4
+Polícar;37.258;-3.234;2
+#ES;Aragon
+Pozuelo de Aragón;41.764;-1.423;3
+Poleñino;41.870;-0.310;2
+Pozán de Vero;42.082;0.031;2
+Pozuel del Campo;40.771;-1.506;1
+Pozondón;40.561;-1.470;1
+Pomer;41.638;-1.841;0
+Pozuel de Ariza;41.350;-2.150;0
+#ES;Asturias
+Pola de Siero;43.392;-5.663;126
+Pola de Lena;43.161;-5.829;111
+Pola de Laviana;43.245;-5.563;91
+Pola de Allande;43.273;-6.622;22
+Posada;43.424;-4.863;16
+Pola de Somiedo;43.093;-6.256;15
+#ES;Balearic Islands
+sa Pobla;39.769;3.024;128
+Santa Ponsa;39.509;2.477;107
+Porto Cristo;39.540;3.333;74
+Port de Pollença;39.907;3.081;59
+Port d'Alcúdia;39.842;3.133;51
+Porreres;39.514;3.022;50
+Portocolom;39.416;3.257;46
+Port de Sóller;39.797;2.696;29
+Portopetro;39.362;3.208;8
+Cala de Portinatx;39.108;1.517;6
+#ES;Cantabria
+Potes;43.155;-4.621;15
+Polanco;43.385;-4.016;10
+#ES;Castille and León
+Medina de Pomar;42.929;-3.488;55
+La Pola de Gordón;42.857;-5.668;42
+Portillo;41.479;-4.590;26
+Santa Cristina de la Polvorosa;42.000;-5.714;12
+La Pedraja de Portillo;41.471;-4.646;10
+San Cristóbal de la Polantera;42.390;-5.907;9
+Manganeses de la Polvorosa;42.036;-5.747;8
+Pollos;41.444;-5.125;8
+Poyales del Hoyo;40.173;-5.166;6
+Pozuelo del Páramo;42.171;-5.768;5
+Pobladura de Pelayo García;42.306;-5.686;5
+Pomar de Valdivia;42.774;-4.168;5
+Pozal de Gallinas;41.318;-4.839;5
+Posada de Valdeón;43.152;-4.921;5
+Martín Muñoz de las Posadas;40.995;-4.597;4
+Poza de la Sal;42.665;-3.501;4
+Pobladura del Valle;42.103;-5.733;3
+Poveda de las Cintas;41.046;-5.260;3
+Pozoantiguo;41.597;-5.437;3
+Arcos de la Polvorosa;41.944;-5.697;3
+Poza de la Vega;42.578;-4.798;3
+Milles de la Polvorosa;41.923;-5.733;3
+Escobar de Polendos;41.091;-4.131;2
+Pozuelo de Tábara;41.785;-5.895;2
+San Agustín del Pozo;41.886;-5.594;2
+Fresno de la Polvorosa;42.083;-5.770;2
+Población de Campos;42.270;-4.447;2
+Población de Cerrato;41.793;-4.429;1
+Cabañas de Polendos;41.067;-4.110;1
+Cabezas del Pozo;41.001;-4.955;1
+Pozalmuro;41.774;-2.102;1
+Santo Domingo de las Posadas;40.812;-4.634;1
+Lastras del Pozo;40.879;-4.347;1
+Población de Arroyo;42.337;-4.874;1
+Poveda;40.568;-5.079;1
+Pozuelo de la Orden;41.821;-5.259;1
+Polentinos;42.939;-4.529;1
+Pozos de Hinojo;40.913;-6.411;1
+Pobladura de Valderaduey;41.700;-5.542;1
+Pozanco;40.801;-4.668;1
+Pozo de Urama;42.254;-4.894;0
+Portillo de Soria;41.635;-2.121;0
+Porto;42.167;-6.899;0
+#ES;Castille-La Mancha
+Porzuna;39.146;-4.154;40
+Polán;39.788;-4.168;35
+Poblete;38.935;-3.981;30
+Pozuelo de Calatrava;38.583;-3.833;28
+Pozo-Cañada;38.803;-1.735;27
+Portillo de Toledo;40.064;-4.228;22
+Pozohondo;38.721;-1.912;18
+Pozo de Guadalajara;40.495;-3.181;8
+Pozuelo;38.810;-2.101;7
+Povedilla;38.700;-2.602;6
+Pozo Lorente;39.076;-1.507;6
+Pozorrubio;39.816;-2.949;4
+Pozoamargo;39.366;-2.196;4
+Poveda de la Sierra;40.643;-2.029;2
+Pozo de Almoguera;40.340;-3.026;2
+Villar del Pozo;38.850;-3.964;1
+Portilla;40.290;-2.082;1
+La Poblachuela;38.964;-3.951;0
+#ES;Catalonia
+Poble Sec;41.375;2.163;409
+el Poblenou;41.404;2.204;342
+la Marina de Port;41.360;2.140;304
+Porta;41.435;2.179;246
+Provenals del Poblenou;41.411;2.203;203
+el Parc i la Llacuna del Poblenou;41.399;2.190;150
+la Vila Olímpica del Poblenou;41.391;2.197;94
+Polinyà;41.550;2.150;62
+Ponts;41.916;1.185;24
+el Pont de Suert;42.408;0.742;22
+La Pobla de Claramunt;41.554;1.677;22
+la Pobla de Mafumet;41.183;1.217;14
+Portbou;42.426;3.158;11
+el Port de la Selva;42.337;3.205;10
+Porrera;41.189;0.856;5
+Pont de Molins;42.314;2.930;4
+Pontós;42.187;2.917;2
+Porqueres;42.117;2.741;0
+Pontils;41.477;1.388;0
+la Pobla de Massaluca;41.183;0.350;0
+el Poal;41.683;0.867;0
+el Pont de Bar;42.371;1.605;0
+#ES;Extremadura
+Pozuelo de Zarzón;40.148;-6.415;6
+Portaje;39.918;-6.562;4
+Portezuelo;39.812;-6.474;3
+#ES;Galicia
+As Pontes de García Rodríguez;43.453;-7.852;114
+Porto do Son;42.725;-9.005;96
+A Pobra do Caramiñal;42.603;-8.938;94
+Portas;42.585;-8.656;32
+A Pobra do Brollon;42.556;-7.391;24
+Portonovo;42.394;-8.826;22
+Pobra de Trives;42.339;-7.253;22
+Portosin;42.758;-8.949;6
+Portomarín;42.806;-7.616;0
+Ponte Caldelas;42.389;-8.502;0
+Porqueira;42.017;-7.850;0
+Pol;43.149;-7.330;0
+#ES;Madrid
+Portazgo;40.391;-3.648;288
+La Poveda;40.300;-3.467;52
+Pozuelo del Rey;40.365;-3.317;3
+#ES;Valencia
+La Pobla de Farnals;39.566;-0.284;71
+La Pobla Llarga;39.083;-0.467;45
+els Poblets;38.854;0.021;37
+Polop;38.623;-0.131;34
+Polinyà de Xúquer;39.200;-0.367;22
+Potríes;38.916;-0.196;9
+Portell de Morella;40.533;-0.262;2
+#FI;Lapland
+Posio;66.109;28.172;29
+#FI;North Karelia
+Polvijärvi;62.850;29.367;40
+#FI;North Ostrobothnia
+Pokkinen;65.013;25.473;25
+#FI;Pirkanmaa
+Pohjois-Hervanta;61.453;23.847;161
+Pohjois-Kyttälä;61.500;23.769;17
+Pohtola;61.537;23.676;14
+#FI;Satakunta
+Pomarkku;61.693;22.009;19
+#FI;Southwest Finland
+Pöytyä;60.767;22.667;80
+Port Arthur;60.447;22.242;64
+Pohjola;60.458;22.253;16
+#FI;Uusimaa
+Pohjois-Haaga;60.227;24.896;97
+Pohjois-Tapiola;60.187;24.797;70
+Pojo;60.096;23.528;53
+Pornainen;60.476;25.375;50
+#FM;Chuuk
+Polowat;7.357;149.199;0
+#FO;Suðuroy
+Porkeri;61.481;-6.745;4
+#FR;Auvergne-Rhône-Alpes
+Le Pont-de-Claix;45.123;5.698;120
+Pont-du-Château;45.798;3.248;95
+Portes-lès-Valence;44.876;4.874;87
+Saint-Genis-Pouilly;46.244;6.021;74
+Pontcharra;45.436;6.018;69
+Poisy;45.921;6.064;64
+Saint-Pourçain-sur-Sioule;46.307;3.289;55
+Pont-Évêque;45.532;4.909;55
+Pont-de-Chéruy;45.753;5.172;46
+Saint-Laurent-du-Pont;45.392;5.733;46
+Pont-d'Ain;46.056;5.340;29
+Le Pouzin;44.752;4.748;28
+Le Pont-de-Beauvoisin;45.537;5.673;28
+Pouilly-sous-Charlieu;46.146;4.113;28
+Polignac;45.071;3.860;28
+Vallon-Pont-d'Arc;44.407;4.394;23
+Pontcharra-sur-Turdine;45.874;4.490;23
+Polliat;46.248;5.127;22
+Poisat;45.159;5.761;21
+Pont-de-Vaux;46.433;4.945;21
+Pommiers;45.955;4.693;19
+Pont-Salomon;45.338;4.248;17
+Pont-de-Veyle;46.262;4.886;17
+Pollionnay;45.765;4.661;17
+Pouilly-les-Nonains;46.045;3.982;17
+Poncin;46.085;5.411;16
+Porcieu;45.834;5.402;14
+Saint-Romain-de-Popey;45.847;4.531;13
+Arthaz-Pont-Notre-Dame;46.159;6.266;13
+Polminhac;44.952;2.578;12
+Pont-en-Royans;45.062;5.341;10
+Pouilly-lès-Feurs;45.798;4.233;10
+Poliénas;45.252;5.475;10
+Pomeys;45.650;4.444;9
+Saint-Jean-de-la-Porte;45.556;6.129;9
+Pontaumur;45.869;2.675;9
+Bellegarde-Poussieu;45.376;4.952;9
+Poule-les-Écharmeaux;46.149;4.457;9
+Port;46.164;5.568;9
+Le Poët-Laval;44.537;5.015;9
+Pontgibaud;45.832;2.851;9
+Habère-Poche;46.250;6.473;8
+Poncins;45.725;4.170;8
+Pouilly-le-Monial;45.957;4.647;8
+Pougny;46.140;5.949;7
+Saint-Martin-de-la-Porte;45.239;6.447;7
+Pommiers-la-Placette;45.319;5.656;6
+Pommier-de-Beaurepaire;45.398;5.118;6
+Pont-Trambouze;46.072;4.314;5
+Pont-de-Labeaume;44.667;4.290;5
+#FR;Bourgogne-Franche-Comté
+Pont-de-Roide;47.387;6.768;50
+Poligny;46.837;5.705;43
+Pont-sur-Yonne;48.283;3.202;33
+Port-sur-Saône;47.688;6.050;28
+Pougues-les-Eaux;47.075;3.102;25
+Pouilley-les-Vignes;47.258;5.936;19
+Pouilly-sur-Loire;47.284;2.954;18
+Pouilly-en-Auxois;47.262;4.556;14
+Pontailler-sur-Saône;47.305;5.415;14
+Pourrain;47.756;3.412;14
+Villers-les-Pots;47.217;5.350;9
+Polaincourt-et-Clairefontaine;47.882;6.070;9
+Pouilloux;46.608;4.360;8
+Pontigny;47.905;3.712;8
+Pont-de-Poitte;46.587;5.691;6
+Poilly-sur-Tholon;47.865;3.394;6
+Pouilly-sur-Saône;47.016;5.121;6
+Pouilley-Français;47.206;5.845;6
+Poisson;46.385;4.129;6
+Pouillenay;47.507;4.468;6
+Pommard;47.010;4.795;6
+#FR;Brittany
+Pont-l'Abbé;47.867;-4.224;68
+Pordic;48.571;-2.817;54
+Noyal-Pontivy;48.067;-2.883;35
+Pont-Aven;47.855;-3.748;31
+Saint-Quay-Portrieux;48.652;-2.832;30
+Port-Louis;47.706;-3.353;30
+Pont-Scorff;47.834;-3.403;28
+Saint-Père-Marc-en-Poulet;48.588;-1.924;20
+Pouldreuzic;47.955;-4.360;19
+Pont-Croix;48.041;-4.487;18
+Pommerit-le-Vicomte;48.620;-3.089;18
+Pommeret;48.463;-2.627;18
+Poullan-sur-Mer;48.081;-4.414;18
+Porspoder;48.509;-4.765;17
+Saint-Jean-la-Poterie;47.636;-2.126;15
+Poullaouen;48.340;-3.642;14
+Pouldergat;48.043;-4.327;13
+Pontrieux;48.698;-3.159;13
+Pommerit-Jaudy;48.732;-3.244;12
+Cléden-Poher;48.236;-3.669;11
+Pocé-les-Bois;48.116;-1.250;11
+La Trinité-Porhoët;48.097;-2.547;9
+Poligné;47.888;-1.686;8
+Saint-Pôtan;48.558;-2.291;8
+Pont-Melvez;48.461;-3.307;7
+Porcaro;47.910;-2.199;5
+#FR;Centre-Val de Loire
+Le Poinçonnet;46.764;1.718;51
+Poilly-lez-Gien;47.677;2.597;24
+Saint-Sulpice-de-Pommeray;47.600;1.267;20
+Neuillé-Pont-Pierre;47.548;0.550;18
+Saint-Denis-les-Ponts;48.067;1.298;16
+Pontlevoy;47.390;1.255;16
+Pocé-sur-Cisse;47.443;0.991;15
+Jouy-le-Potier;47.746;1.811;14
+Pouligny-Saint-Pierre;46.681;1.039;10
+Pontgouin;48.482;1.160;10
+Poulaines;47.152;1.663;8
+Pouillé;47.317;1.290;8
+Pouzay;47.082;0.533;8
+Pont-de-Ruan;47.262;0.575;6
+Pouligny-Notre-Dame;46.483;2.017;6
+#FR;Corsica
+Porto-Vecchio;41.591;9.279;118
+Poggio-di-Venaco;42.258;9.186;7
+Santa-Maria-Poggio;42.345;9.495;7
+#FR;Grand Est
+Saint-Nicolas-de-Port;48.629;6.297;77
+Pompey;48.769;6.126;53
+Pont-Sainte-Marie;48.318;4.094;52
+Blénod-lès-Pont-à-Mousson;48.885;6.048;50
+Porcelette;49.157;6.655;26
+Pont-Saint-Vincent;48.605;6.098;21
+Pouxeux;48.106;6.573;19
+Pontfaverger-Moronvilliers;49.297;4.317;14
+Mareuil-le-Port;49.082;3.760;13
+Portieux;48.345;6.345;13
+Château-Porcien;49.527;4.245;13
+Port à Binson;49.082;3.760;12
+Pouru-Saint-Remy;49.683;5.083;12
+Saint-Pouange;48.227;4.040;11
+Norroy-lès-Pont-à-Mousson;48.935;6.031;11
+Pont-sur-Seine;48.518;3.596;10
+Poix-Terron;49.650;4.641;8
+Pontpierre;49.044;6.640;8
+Poussay;48.320;6.124;8
+Pouilly;49.050;6.186;7
+Noyers-Pont-Maugis;49.662;4.937;7
+Pournoy-la-Chétive;49.019;6.154;7
+Pogny;48.858;4.484;7
+Pommérieux;48.997;6.174;5
+#FR;Hauts-de-France
+Pont-Sainte-Maxence;49.302;2.605;137
+Le Portel;50.706;1.576;111
+Pont-à-Vendin;50.474;2.889;29
+Pontpoint;49.300;2.650;29
+Pont-sur-Sambre;50.222;3.847;26
+Poix-de-Picardie;49.783;1.983;23
+Pont-à-Marcq;50.522;3.114;23
+Poix-du-Nord;50.189;3.610;21
+Pont-de-Metz;49.878;2.243;17
+Lachapelle-aux-Pots;49.449;1.902;16
+Crécy-en-Ponthieu;50.252;1.881;15
+Pont-Remy;50.050;1.917;15
+Sars-Poteries;50.169;4.027;15
+Poulainville;49.947;2.314;14
+Domart-en-Ponthieu;50.074;2.126;11
+Ponchon;49.347;2.197;11
+Pont-Noyelles;49.941;2.444;7
+Pommereuil;50.112;3.596;7
+Chéry-lès-Pouilly;49.657;3.604;7
+Conchy-les-Pots;49.603;2.725;6
+Pommiers;49.393;3.273;6
+Pontarmé;49.153;2.550;6
+Polincove;50.848;2.091;6
+Tavaux-et-Pontséricourt;49.730;3.906;6
+Pouilly-sur-Serre;49.681;3.590;6
+Ponthoile;50.214;1.711;6
+#FR;New Aquitaine
+Gond-Pontouvre;45.683;0.167;62
+Pons;45.580;-0.548;51
+Pont-du-Casse;44.230;0.677;44
+Neuville-de-Poitou;46.685;0.245;43
+Chasseneuil-du-Poitou;46.651;0.372;43
+Pouillon;43.605;-0.996;29
+Pontacq;43.186;-0.115;28
+Pompignac;44.851;-0.437;27
+Podensac;44.651;-0.356;26
+Port-Sainte-Foy-et-Ponchapt;44.844;0.210;26
+Vendeuvre-du-Poitou;46.736;0.309;26
+Pontonx-sur-l'Adour;43.788;-0.925;25
+Portets;44.697;-0.425;22
+Cubzac-les-Ponts;44.971;-0.454;19
+Port-Sainte-Marie;44.251;0.393;19
+Pompaire;46.608;-0.234;19
+Saint-Jean-Pied-de-Port;43.165;-1.237;18
+Pont-l'Abbé-d'Arnoult;45.828;-0.875;17
+Port-des-Barques;45.948;-1.078;16
+Le Porge;44.873;-1.093;16
+Poey-de-Lescar;43.351;-0.470;16
+Pomarez;43.630;-0.830;16
+La Roche-Posay;46.786;0.812;16
+Usson-du-Poitou;46.278;0.528;15
+Saint-Porchaire;45.821;-0.784;14
+Arnac-Pompadour;45.410;1.370;13
+Pontenx-les-Forges;44.241;-1.121;12
+Arnac-la-Poste;46.266;1.373;10
+Bussière-Poitevine;46.235;0.905;10
+La Chapelle-des-Pots;45.760;-0.541;9
+Pomerol;44.933;-0.200;9
+Blanzac-Porcheresse;45.483;0.033;8
+Saint-Pompain;46.441;-0.600;8
+Porchères;45.030;0.010;8
+Port-de-Lanne;43.565;-1.179;8
+Pomport;44.780;0.418;7
+Pouydesseaux;43.969;-0.325;7
+La Porcherie;45.581;1.544;6
+Poyartin;43.685;-0.868;6
+Carcen-Ponson;43.882;-0.807;6
+Les Portes-en-Ré;46.250;-1.500;6
+Poyanne;43.756;-0.817;6
+Pouant;47.006;0.271;5
+Port-de-Piles;47.003;0.600;5
+Naujan-et-Postiac;44.789;-0.182;5
+Pouillé;46.537;0.577;5
+#FR;Normandy
+Pont-Audemer;49.350;0.517;97
+Pont-l'Évêque;49.289;0.192;47
+Pontorson;48.553;-1.508;41
+Villedieu-les-Poêles;48.833;-1.217;39
+Port-en-Bessin-Huppain;49.345;-0.756;20
+Pont-Hébert;49.167;-1.134;18
+Potigny;48.969;-0.242;17
+Portbail;49.336;-1.696;17
+Pissy-Pôville;49.530;0.993;13
+Les Authieux-sur-le-Port-Saint-Ouen;49.341;1.135;12
+Poses;49.305;1.244;12
+Pont-Saint-Pierre;49.336;1.276;11
+Pont-Écrepin;48.764;-0.245;10
+Putanges-Pont-Écrepin;48.766;-0.245;10
+Pont-d'Ouilly;48.876;-0.402;10
+Quévreville-la-Poterie;49.355;1.190;9
+Morgny-la-Pommeraye;49.511;1.256;9
+Port-Mort;49.165;1.415;9
+Saint-Pierre-en-Port;49.806;0.497;8
+Chef-du-Pont;49.385;-1.344;8
+Tourville-sur-Pont-Audemer;49.328;0.514;7
+Pont-Authou;49.244;0.713;7
+Poilley;48.618;-1.310;7
+Saint-Pois;48.750;-1.067;5
+#FR;Occitanie
+Pont-Saint-Esprit;44.257;4.648;100
+Portet-sur-Garonne;43.523;1.405;98
+Saint-Sulpice-la-Pointe;43.775;1.685;67
+Port-La Nouvelle;43.018;3.050;60
+Poussan;43.489;3.671;46
+Portvendres;42.518;3.106;45
+Pollestres;42.638;2.867;40
+Poulx;43.909;4.417;40
+Saint-Quentin-la-Poterie;44.045;4.441;30
+Pont-de-Larn;43.504;2.406;29
+Saint-Pons-de-Thomières;43.483;2.767;28
+Portiragnes;43.305;3.335;26
+Ponteilla;42.627;2.814;20
+Pomérols;43.391;3.499;19
+Gourdan-Polignan;43.071;0.575;18
+Vers-Pont-du-Gard;43.967;4.533;17
+Le Pouget;43.592;3.525;15
+Pont-de-Salars;44.281;2.727;15
+Pompertuzat;43.491;1.517;14
+Bout-du-Pont-de-Larn;43.501;2.404;11
+Pouzac;43.086;0.134;11
+Portel-des-Corbières;43.050;2.917;11
+Saint-Porquier;44.005;1.177;11
+Pompignan;43.818;1.312;11
+Le Poujol-sur-Orb;43.580;3.060;10
+Pointis-de-Rivière;43.087;0.617;9
+Pouzolles;43.484;3.280;9
+Poueyferré;43.120;-0.078;8
+Pointis-Inard;43.086;0.811;8
+Poucharramet;43.417;1.173;8
+Pompignan;43.895;3.856;7
+Pouzols;43.618;3.513;7
+Pomas;43.112;2.292;7
+Lamarque-Pontacq;43.177;-0.115;7
+Flaujac-Poujols;44.406;1.499;6
+Pouyastruc;43.268;0.171;6
+Saint-Pons-de-Mauchiens;43.513;3.514;6
+Ponlat-Taillebourg;43.111;0.600;5
+#FR;Pays de la Loire
+Les Ponts-de-Cé;47.423;-0.525;129
+Pornic;47.116;-2.103;129
+Pornichet;47.267;-2.338;106
+Pontchâteau;47.439;-2.094;85
+Le Poiré-sur-Vie;46.769;-1.509;63
+Pouzauges;46.782;-0.838;59
+Le Pouliguen;47.272;-2.433;54
+Pont-Saint-Martin;47.124;-1.585;51
+La Pommeraye;47.355;-0.860;40
+Pouancé;47.740;-1.176;36
+Saint-Lambert-la-Potherie;47.483;-0.678;24
+Port-Saint-Père;47.134;-1.749;23
+La Possonnière;47.374;-0.688;23
+Port-Brillet;48.113;-0.972;19
+Yvré-le-Pôlin;47.820;0.153;17
+La Pouëze;47.554;-0.809;15
+Pontvallain;47.751;0.192;14
+Saint-Georges-de-Pointindoux;46.645;-1.623;12
+Parigné-le-Pôlin;47.850;0.108;10
+La Pommeraie-sur-Sèvre;46.835;-0.778;10
+Pontmain;48.439;-1.059;9
+Challain-la-Potherie;47.635;-1.046;8
+Pouillé-les-Côteaux;47.456;-1.162;8
+Le Poiré-sur-Velluire;46.411;-0.896;7
+Poillé-sur-Vègre;47.919;-0.266;7
+Pommerieux;47.824;-0.898;6
+Pouillé;46.507;-0.950;6
+#FR;Provence-Alpes-Côte d'Azur
+La Pomme;43.290;5.442;178
+Quartier du Port;43.700;7.285;145
+Solliès-Pont;43.190;6.041;121
+Port-Saint-Louis-du-Rhône;43.388;4.804;85
+La Pointe Rouge;43.239;5.377;82
+Pourrières;43.506;5.735;43
+Pont de Vivaux;43.276;5.416;41
+Pourcieux;43.471;5.785;10
+Pontevès;43.554;6.029;6
+#FR;Île-de-France
+Porte Saint-Martin;48.872;2.360;212
+Carrières-sous-Poissy;48.950;2.041;155
+Porte Saint-Denis;48.874;2.352;151
+Ponthierry;48.534;2.544;122
+Saint-Fargeau-Ponthierry;48.557;2.528;121
+Paray-Vieille-Poste;48.714;2.363;76
+Jouars-Pontchartrain;48.789;1.899;50
+Le Port-Marly;48.890;2.111;46
+Pomponne;48.881;2.682;33
+Pommeuse;48.817;3.017;27
+Porcheville;48.973;1.780;26
+Couilly-Pont-aux-Dames;48.885;2.857;20
+Pontcarré;48.798;2.705;20
+Seine-Port;48.557;2.553;19
+Poigny-la-Forêt;48.680;1.756;9
+Fontaine-le-Port;48.486;2.765;9
+Poligny;48.224;2.745;9
+Poincy;48.970;2.936;7
+Ponthévrard;48.552;1.910;5
+#GB;England
+Portswood;50.927;-1.390;148
+Poynton;53.350;-2.117;144
+Portland;50.567;-2.445;127
+Ponteland;55.050;-1.745;101
+Polesworth;52.620;-1.610;96
+Pocklington;53.933;-0.781;83
+Poplar;51.511;-0.016;81
+Poringland;52.568;1.350;51
+Potton;52.129;-0.216;49
+Stoke Poges;51.544;-0.589;42
+Nether Poppleton;53.988;-1.151;35
+Upper Poppleton;53.979;-1.152;35
+Porthleven;50.086;-5.315;31
+Milborne Port;50.966;-2.462;28
+Pool;53.900;-1.617;19
+Pontesbury;52.648;-2.890;19
+Newton Poppleford;50.700;-3.296;17
+Potterne;51.329;-2.005;16
+Portscatho;50.173;-4.974;15
+Potterspury;52.083;-0.897;15
+Polzeath;50.570;-4.918;14
+Porlock;51.209;-3.596;12
+Polperro;50.331;-4.522;12
+Ponsanooth;50.199;-5.144;10
+Portreath;50.261;-5.289;10
+Pollington;53.671;-1.072;8
+Potter Heigham;52.718;1.575;8
+Port Isaac;50.593;-4.829;7
+Poughill;50.843;-4.527;7
+Polruan;50.327;-4.631;6
+Portesham;50.671;-2.564;6
+Portinscale;54.601;-3.162;6
+Pointon;52.872;-0.343;5
+Podington;52.254;-0.625;4
+Poundstock;50.767;-4.550;0
+Pott Shrigley;53.310;-2.084;0
+Potsgrove;51.959;-0.618;0
+Poyntington;50.979;-2.499;0
+#GB;Northern Ireland
+Portstewart;55.181;-6.714;84
+Portrush;55.196;-6.649;67
+Portaferry;54.381;-5.546;25
+Portavogie;54.459;-5.443;16
+Portglenone;54.871;-6.471;12
+#GB;Scotland
+Port Glasgow;55.935;-4.689;142
+Portlethen;57.069;-2.132;82
+Polmont;55.990;-3.707;50
+Polbeth;55.861;-3.549;24
+Portree;57.413;-6.194;23
+Portsoy;57.681;-2.690;17
+Port Erroll;57.414;-1.846;16
+Portknockie;57.702;-2.860;13
+Port Bannatyne;55.857;-5.065;12
+Potterton;57.231;-2.091;9
+Portgordon;57.664;-3.014;8
+Port Ellen;55.633;-6.183;8
+Portpatrick;54.841;-5.117;6
+#GB;Wales
+Pontarddulais;51.714;-4.039;91
+Burry Port;51.684;-4.247;83
+Dinas Powys;51.435;-3.214;77
+Pontyclun;51.522;-3.391;58
+Pontycymer;51.611;-3.584;43
+Porthmadog;52.929;-4.131;30
+Pontyberem;51.778;-4.169;17
+Pontlliw;51.691;-4.011;16
+Pont Rhyd-y-cyff;51.587;-3.636;15
+Pontyates;51.752;-4.217;14
+Pont Henri;51.761;-4.208;10
+Pontrhydyfen;51.634;-3.745;8
+Pontrhydfendigaid;52.283;-3.863;7
+Port Talbot;51.592;-3.780;0
+Porth;51.613;-3.404;0
+Ponthir;51.632;-2.976;0
+#GE;Tbilisi
+Ponich’ala;41.637;44.916;45
+#GP;Guadeloupe
+Pointe-Noire;16.232;-61.789;77
+Port-Louis;16.417;-61.530;55
+#GR;Attica
+Póros;37.499;23.454;37
+Polydéndri;38.216;23.868;12
+Néa Politeía;38.302;23.786;6
+#GR;Central Greece
+Politiká;38.597;23.545;15
+Polídhrosos;38.640;22.532;10
+#GR;Central Macedonia
+Polýgyros;40.377;23.441;100
+Polýkastro;40.994;22.569;71
+Pontisméno;41.209;23.283;17
+Néa Potídhaia;40.194;23.329;16
+Néa Poteídaia;40.194;23.328;15
+Kalýves Polygýrou;40.287;23.390;13
+Políkhronon;40.017;23.528;12
+Portariá;40.284;23.295;12
+Polykárpi;40.926;22.016;10
+Polyplátanos;40.683;22.191;9
+Áno Poróïa;41.286;23.037;8
+Pontoirákleia;41.104;22.622;7
+Néoi Póroi;39.977;22.650;6
+#GR;Crete
+Pómpia;35.009;24.867;10
+#GR;East Macedonia and Thrace
+Potamiá;40.716;24.729;13
+Potós;40.612;24.608;8
+Podhokhóri;40.831;24.025;6
+#GR;Ionian Islands
+Potamós;39.624;19.878;38
+Póros;38.154;20.771;11
+#GR;North Aegean
+Polichnítos;39.079;26.182;34
+#GR;Peloponnese
+Pórto Chéli;37.328;23.144;26
+Poullítsa;37.959;22.771;7
+Poullakídha;37.649;22.814;6
+Poúlithra;37.109;22.886;6
+#GR;Thessaly
+Portariá;39.389;22.999;18
+Pournári;39.776;22.576;6
+#GR;West Macedonia
+Polykárpi;40.522;21.321;7
+Polýmylos;40.371;22.067;7
+Poreiá;40.489;21.212;5
+#GT;Chimaltenango
+San José Poaquil;14.818;-90.912;60
+Pochuta;14.544;-91.089;39
+#HK;Southern District
+Pokfulam Gardens;22.258;114.138;30
+#HK;Wong Tai Sin District
+Lung Poon Court;22.342;114.200;66
+#HN;Atlántida Department
+El Porvenir;15.750;-86.933;23
+#HN;Comayagua Department
+El Porvenir;14.588;-87.893;13
+Potrerillos;14.551;-87.877;13
+San José del Potrero;14.840;-87.284;11
+#HN;Cortés Department
+El Porvenir;15.833;-87.933;29
+Potrerillos;15.633;-88.300;11
+#HN;Francisco Morazán Department
+El Porvenir;13.762;-87.346;32
+#HN;Santa Bárbara Department
+Potrerillos;15.267;-88.433;9
+#HN;Yoro Department
+El Portillo de González;15.283;-87.600;10
+#HR;Bjelovar-Bilogora
+Grubišno Polje;45.702;17.173;26
+Vrbovac Podborski;45.592;17.252;5
+#HR;Brod-Posavina
+Podvinje;45.190;18.027;31
+Podcrkavlje;45.224;18.010;4
+#HR;County of Osijek-Baranja
+Široko Polje;45.405;18.473;8
+Podgorač;45.459;18.223;8
+Popovac;45.809;18.658;7
+Podravska Moslavina;45.786;17.983;7
+Podgajci Podravski;45.729;18.271;5
+#HR;Dubrovnik-Neretva
+Babino Polje;42.735;17.551;3
+#HR;Istria
+Poreč;45.226;13.595;88
+#HR;Karlovac
+Belajske Poljice;45.438;15.553;6
+Gornje Mrzlo Polje;45.467;15.503;5
+Donje Mrzlo Polje;45.460;15.501;5
+Mrežničke Poljice;45.428;15.489;1
+Podrebar;45.398;15.288;0
+#HR;Koprivnica-Križevci
+Novigrad Podravski;46.078;16.954;16
+Podravske Sesvete;46.005;17.212;14
+Kloštar Podravski;45.981;17.156;13
+#HR;Krapina-Zagorje
+Poznanovec;46.051;16.028;9
+Podgorje;45.992;16.125;8
+Polje Krapinsko;46.141;15.882;6
+Lug Poznanovečki;46.053;16.015;6
+Podgora Krapinska;46.181;15.863;5
+#HR;Međimurje
+Podturen;46.465;16.543;13
+Podbrest;46.330;16.547;6
+#HR;Primorje-Gorski Kotar
+Podhum;45.387;14.479;14
+Pobri;45.354;14.313;11
+Poljane;45.317;14.268;5
+#HR;Sisak-Moslavina
+Popovača;45.570;16.625;36
+Potok;45.549;16.591;7
+#HR;Split-Dalmatia
+Podstrana;43.487;16.550;91
+Podstrana - Sita;43.504;16.537;21
+Postira;43.376;16.631;14
+Podgora;43.243;17.077;12
+Podstrana - Miljevac;43.492;16.543;11
+Postranje;43.473;17.141;11
+Podstrana - Žminjača;43.509;16.539;10
+Podstrana – Sveti Martin;43.477;16.570;10
+Podstrana - Grbavac;43.482;16.559;8
+Poljica;43.521;16.135;7
+Poljica;43.420;17.115;7
+Podstrana - Strožanac Gornji;43.500;16.546;6
+Potravlje;43.785;16.561;5
+Podbablje Gornje;43.393;17.180;5
+#HR;Varaždin
+Svibovec Podravski;46.356;16.282;9
+Završje Podbelsko;46.215;16.267;8
+Podevčevo;46.210;16.294;7
+Poljanec;46.267;16.574;6
+Strmec Podravski;46.363;16.183;6
+#HR;Virovitica-Podravina
+Podgorje;45.825;17.347;7
+#HR;Vukovar-Srijem
+Podgajci Posavski;44.951;18.831;9
+#HR;Zadar
+Posedarje;44.214;15.477;13
+Poličnik;44.178;15.376;10
+Polača;44.018;15.518;10
+Povljana;44.347;15.116;7
+Podgradina;44.184;15.488;6
+#HR;Zagreb
+Veliko Polje;45.737;16.016;21
+Popovec;45.850;16.140;10
+#HR;Zagreb County
+Poljanica Bistranska;45.901;15.876;13
+Pojatno;45.905;15.801;12
+Rakov Potok;45.738;15.797;11
+Posavski Bregi;45.680;16.354;7
+Poljana Čička;45.683;16.180;6
+Podvrh;45.834;15.686;5
+Pokupsko;45.487;15.993;2
+#HR;Šibenik-Knin
+Kninsko Polje;44.060;16.215;8
+#HT;Nord
+Port-Margot;19.752;-72.430;31
+#HT;Sud
+Port-à-Piment;18.250;-74.097;38
+#HU;Fejér
+Polgárdi;47.061;18.302;66
+#HU;Hajdú-Bihar
+Polgár;47.867;21.117;83
+Pocsaj;47.283;21.817;27
+#HU;Heves County
+Poroszló;47.650;20.667;30
+#HU;Pest County
+Pócsmegyer;47.715;19.096;29
+#HU;Szabolcs-Szatmár-Bereg
+Porcsalma;47.883;22.567;28
+#ID;Bali
+Pohgending Kangin;-8.432;115.145;0
+Pohgending Kawan;-8.436;115.143;0
+Banjar Pondok;-8.140;115.125;0
+Banjar Ponggang;-8.389;115.260;0
+Pondokkaha Kelod;-8.736;115.495;0
+#ID;Banten
+Polos;-6.700;105.649;0
+Pondokwaru;-6.197;105.839;0
+#ID;Central Java
+Pokak;-7.687;110.662;30
+Pohbango;-6.643;111.062;0
+Pondokwungu;-7.556;108.796;0
+Pohijo;-6.627;111.072;0
+Pondohan;-6.730;111.084;0
+Pondokrejo Wetan;-6.837;111.324;0
+Pohlandak;-6.714;111.452;0
+Pomahan;-6.814;111.413;0
+Ponjen;-6.837;111.386;0
+Potlot;-6.975;111.407;0
+#ID;East Java
+Pondokdalem;-8.147;113.430;0
+Poncokusumo;-8.052;112.810;0
+Pohgajih;-8.155;112.420;0
+Pogalankrajan;-8.054;111.738;0
+Pocokan Satu;-6.974;112.805;0
+Pojok;-8.177;112.721;0
+Pojok;-8.142;111.893;0
+Pompongan;-7.062;112.471;0
+Pondoktelo;-8.105;113.283;0
+Pondokrejo;-8.207;113.310;0
+Pontang Tengah;-8.346;113.638;0
+Pocangan Krajan;-8.030;113.853;0
+Possumur;-8.042;114.420;0
+Pongpongan;-6.872;111.946;0
+Pojok;-8.161;111.683;0
+Ponggok;-8.238;111.686;0
+Polagan Tengah;-7.139;113.561;0
+Polay Atas;-7.066;113.596;0
+Pogag;-7.064;113.519;0
+Pordapor Barat;-7.050;113.636;0
+Polongan Daja;-6.941;112.865;0
+Poja;-6.962;114.035;0
+Polay;-6.996;114.001;0
+Pocok;-7.098;114.364;0
+Poteran;-7.152;114.600;0
+#ID;East Nusa Tenggara
+Pota;-8.341;120.761;0
+Popnam;-9.625;124.531;0
+Potulando;-8.847;121.652;0
+Pora;-8.709;120.384;0
+Pongkor;-8.714;120.388;0
+Ponggeok;-8.723;120.415;0
+Pogo;-8.796;121.109;0
+Potet;-8.683;122.308;0
+Pomasule;-8.909;120.905;0
+Potikosin;-10.725;123.098;0
+Potibaun;-10.276;123.739;0
+Ponain;-10.207;123.852;0
+Polo Satu;-9.794;124.355;0
+Polen;-9.687;124.480;0
+Polo;-10.065;124.229;0
+Poto;-9.905;124.577;0
+Poli;-9.768;124.703;0
+Postoh;-8.339;122.990;0
+Pohonsirih;-8.344;122.982;0
+#ID;North Sulawesi
+Poigar;1.021;124.309;0
+Poigar;0.996;124.283;0
+#ID;South Sulawesi
+Pompanua;-4.225;120.148;0
+#ID;West Java
+Pondokaso;-7.356;106.542;0
+Potongan;-7.437;107.835;0
+Poponcol;-7.427;108.297;0
+Pondokunyur;-7.389;108.676;0
+#ID;West Kalimantan
+Pontianak Barat;-0.019;109.319;0
+#ID;West Nusa Tenggara
+Pototano;-8.413;117.481;50
+Poto;-8.499;117.478;0
+Poja Nae;-8.502;119.039;0
+#IE;Connacht
+Portumna;53.089;-8.219;14
+Rosses Point;54.309;-8.566;8
+#IE;Leinster
+Portmarnock;53.423;-6.138;93
+Portarlington;53.162;-7.191;78
+Portraine;53.497;-6.111;14
+#IE;Munster
+Portlaw;52.288;-7.321;17
+#IL;Northern District
+Poriyya;32.744;35.539;16
+Poria Illit;32.732;35.546;14
+#IM;Port Erin
+Port Erin;54.085;-4.751;35
+#IM;Port St Mary
+Port Saint Mary;54.074;-4.739;0
+#IN;Andhra Pradesh
+Pondūru;18.350;83.756;126
+#IN;Jammu and Kashmir
+Mehmood Pora;33.687;74.995;109
+Takan Wari Pora;34.159;74.711;19
+#IN;Jharkhand
+Pondarkanali;23.770;86.352;66
+#IN;Karnataka
+Ponnampet;12.145;75.945;61
+#IN;Kerala
+Poomangalam;10.311;76.193;111
+Poyya;10.210;76.255;105
+Pottōr;10.579;76.203;78
+Porkolam;10.677;76.069;65
+#IN;Madhya Pradesh
+Polāia Kalān;23.212;76.553;123
+#IN;Maharashtra
+Poladpur;17.984;73.464;59
+#IN;Tamil Nadu
+Ponnamarāvati;10.280;78.536;127
+Ponnampatti;10.367;78.396;122
+#IN;Telangana
+Pochampalli;17.349;78.823;130
+Potreddipalli;17.588;78.080;115
+#IR;Gilan Province
+Sūrā Posht;37.800;48.930;15
+Poshteh;37.858;48.945;12
+Chapar Pord;37.446;49.709;10
+Chapar Pord-e Zamānī;37.441;49.726;9
+Rūd Posht;37.374;49.806;7
+#IR;Golestan
+Polī Ḩājjī;37.267;55.190;31
+#IR;Hormozgan
+Pol-e Sharqī;27.009;55.739;59
+Poshteh Īsīn;27.307;56.294;30
+Pey Posht;26.880;55.927;18
+#IR;Khuzestan
+Posht-e Pīān;31.966;49.776;23
+#IR;Māzandarān
+Pol-e Sefīd;36.118;53.055;83
+Pol-e Gardan;36.544;53.080;28
+Polak-e Soflá;36.448;52.378;7
+Polak-e ‘Olyā;36.450;52.370;6
+#IR;Sistan and Baluchestan
+Pozm-e Tīāb;25.357;60.316;29
+Poshot;25.093;61.357;9
+#IT;Abruzzo
+Popoli;42.169;13.830;54
+Poggio Picenze;42.321;13.540;10
+Poggio di Roio;42.332;13.377;10
+Pollutri;42.138;14.592;8
+Poggiofiorito;42.254;14.321;7
+#IT;Aosta Valley
+Pont-Saint-Martin;45.595;7.795;38
+Pollein;45.728;7.351;12
+Pontey;45.739;7.588;7
+Pont Suaz-Ampaillant;45.727;7.319;7
+Porossan;45.756;7.327;6
+Pont-Bozet;45.607;7.686;1
+#IT;Apulia
+Polignano a Mare;40.992;17.221;134
+Poggiardo;40.053;18.378;59
+Porto Cesareo;40.262;17.899;43
+Poggio Imperiale;41.825;15.367;28
+Poggiorsini;40.914;16.256;14
+Madonna Pozzo Guacito;40.808;17.451;9
+#IT;Basilicate
+Policoro;40.213;16.678;118
+Pomarico;40.528;16.527;39
+Vietri di Potenza;40.600;15.508;19
+Terranova di Pollino;39.978;16.296;11
+Possidente;40.782;15.774;7
+#IT;Calabria
+Polistena;38.405;16.073;97
+Melito di Porto Salvo;37.926;15.750;97
+Petilia Policastro;39.113;16.782;57
+Portigliola;38.227;16.203;4
+Polia;38.751;16.312;3
+#IT;Campania
+Pollena Trocchia;40.851;14.379;119
+Pontecagnano;40.644;14.876;112
+Portico di Caserta;41.056;14.280;74
+Polla;40.514;15.497;52
+Porto;40.844;14.257;47
+Casali-San Potito;40.764;14.675;28
+Positano;40.628;14.484;23
+Ponte;41.216;14.698;17
+Policastro Bussentino;40.075;15.522;16
+San Potito Sannitico;41.337;14.392;11
+Postiglione;40.559;15.232;11
+San Potito Ultra;40.928;14.871;11
+Pontelandolfo;41.292;14.690;10
+Ponte di Ferro;40.885;14.394;10
+Pollastri;40.901;14.529;9
+Bivio Acquavella-Ponte;40.202;15.145;9
+Ponte San Michele;40.829;14.592;8
+Poderia;40.094;15.383;7
+Pozzillo;41.203;14.195;6
+Ponte Barizzo;40.493;15.018;5
+Pollica;40.191;15.057;4
+Polvica;40.695;14.640;3
+Pontelatone;41.195;14.248;3
+#IT;Emilia-Romagna
+Portomaggiore;44.698;11.808;74
+Podenzano;44.955;9.683;59
+Pontenure;44.998;9.791;54
+Poggio Renatico;44.766;11.487;53
+Porto Garibaldi;44.681;12.237;47
+Poviglio;44.842;10.539;47
+Porotto-Cassama;44.850;11.550;46
+San Polo d'Enza;44.627;10.427;42
+Ponte dell'Olio;44.868;9.644;40
+San Polo;44.890;10.357;38
+Porretta Terme;44.163;10.974;36
+Porto Fuori;44.406;12.252;34
+San Possidonio;44.874;10.981;31
+Ponticella;44.454;11.379;29
+Pozza;44.526;10.892;29
+Ponte Taro;44.829;10.210;24
+Ponte Ronca;44.502;11.190;20
+Pontegradella;44.838;11.663;16
+Porto Corsini;44.494;12.279;15
+Ponte della Venturina;44.130;10.991;14
+Lido di Pomposa-Lido degli Scacchi;44.707;12.236;14
+San Polo;44.979;9.741;11
+Porporano;44.753;10.351;11
+Pontelangorino;44.861;12.149;10
+Portile;44.581;10.938;10
+Ponticelli;44.321;11.653;9
+Portico e San Benedetto;44.026;11.782;9
+Pontemaodino;44.833;12.150;7
+Polesine Parmense;45.017;10.090;7
+San Potito;44.432;11.940;7
+Ponte Rizzoli;44.465;11.510;6
+Polinago;44.345;10.726;6
+Mulazzano Ponte;44.602;10.269;5
+Portico di Romagna;44.027;11.781;3
+Poggio Berni;44.026;12.409;2
+#IT;Friuli Venezia Giulia
+Porcia;45.963;12.616;130
+Prata di Pordenone;45.894;12.588;46
+Povoletto;46.116;13.292;20
+Pozzuolo del Friuli;45.985;13.197;17
+Porpetto;45.857;13.217;16
+Polcenigo;46.038;12.503;15
+Pocenia;45.836;13.101;15
+Pontebba;46.505;13.306;11
+Pozzo;45.851;12.612;7
+Poggio Terzarmata;45.888;13.519;6
+Polazzo;45.857;13.487;6
+Pozzecco;45.958;13.091;5
+#IT;Lazio
+Portuense;41.869;12.441;762
+Pontecorvo;41.459;13.666;80
+Monte Porzio Catone;41.816;12.714;68
+Pontinia;41.411;13.043;64
+Ponte Galeria-La Pisana;41.846;12.339;43
+Castelnuovo di Porto;42.123;12.510;38
+Ponte;41.900;12.467;34
+Poggio Mirteto;42.268;12.688;33
+Poggio Moiano;42.204;12.881;23
+Carrara-Pontenuovo;41.540;12.955;22
+Poli;41.889;12.890;20
+San Polo dei Cavalieri;42.010;12.840;20
+Ponza;40.895;12.959;18
+Ponton dell'Elce;42.023;12.235;17
+Borgo Podgora;41.515;12.854;16
+Bivio San Polo;41.974;12.830;12
+Poggio Ellera;42.114;12.372;11
+Piani Poggio Fidoni;42.393;12.795;9
+Ponzano Romano;42.257;12.570;9
+Pofi;41.565;13.415;9
+Poggio Bustone;42.503;12.885;8
+Posta Fibreno;41.692;13.680;8
+Poggio Mirteto Scalo;42.254;12.640;8
+Poggio Nativo;42.218;12.797;8
+Tre Pontoni;42.104;12.565;8
+Poggio Catino;42.294;12.698;6
+Porrino;41.673;13.511;6
+Poggio San Lorenzo;42.252;12.843;4
+Posta;42.526;13.097;2
+Pozzaglia Sabina;42.159;12.964;2
+#IT;Liguria
+Pontedassio;43.938;8.015;14
+Portovenere;44.051;9.834;10
+Pompeiana;43.853;7.888;8
+Poggi Inferiore Poggi Superiore;43.870;7.984;7
+Vezzi Portio;44.229;8.365;7
+Ferriera-Pontasso;44.512;8.877;7
+Pornassio;44.071;7.870;7
+Poggio Favaro-San Bernardo;44.383;9.079;6
+Portofino;44.303;9.209;4
+Pontinvrea;44.442;8.436;4
+#IT;Lombardy
+Porta Romana;45.450;9.205;167
+Ponte San Pietro;45.706;9.591;113
+Lonate Pozzolo;45.592;8.752;110
+Pogliano Milanese;45.538;8.994;81
+Ponte Cingoli;45.598;10.107;79
+Pontevico;45.273;10.092;69
+Ponteranica;45.732;9.652;65
+Pontoglio;45.569;9.853;62
+Rovello Porro;45.652;9.039;60
+Poggio Rusco;44.967;11.104;58
+Lavena Ponte Tresa;45.967;8.857;53
+Parco Monlue' - Ponte Lambro;45.449;9.262;52
+Pozzuolo Martesana;45.514;9.456;50
+Poncarale;45.461;10.180;48
+Pontirolo Nuovo;45.569;9.569;44
+Porlezza;46.037;9.129;43
+Ponte Lambro;45.825;9.225;43
+Pompiano;45.431;9.989;33
+Porto Ceresio;45.913;8.897;29
+San Rocco al Porto;45.082;9.697;29
+Pozzo d'Adda;45.573;9.503;28
+Pontida;45.731;9.511;25
+Poasco-Sorigherio;45.403;9.231;25
+Pozzolengo;45.405;10.630;25
+Ponte San Marco;45.477;10.413;24
+Porto Valtravaglia;45.961;8.681;23
+Pieve Porto Morone;45.110;9.440;22
+Capo di Ponte;46.030;10.343;21
+Polaveno;45.661;10.124;20
+Ponte Nossa;45.866;9.884;19
+Ponte in Valtellina;46.175;9.978;17
+Villa Poma;45.002;11.114;16
+Ponte Caffaro;45.821;10.527;15
+Pognano;45.586;9.640;15
+Portalbera;45.098;9.318;15
+Polpenazze del Garda;45.551;10.505;14
+Pomponesco;44.931;10.594;14
+Ponte di Legno;46.259;10.510;13
+Ponti sul Mincio;45.412;10.685;12
+Pozzaglio ed Uniti;45.200;10.051;12
+Poggiridenti Piano;46.170;9.927;11
+Porto d'Adda;45.662;9.476;11
+Porzano;45.401;10.196;10
+Pozzolo;45.303;10.717;9
+Pozzaglio;45.200;10.053;9
+Paderno Ponchielli;45.238;9.929;9
+Poppino;46.014;8.765;8
+Pognana Lario;45.880;9.158;8
+Dal Pozzo;45.631;9.055;7
+Ponchiera;46.181;9.872;7
+Polesine;44.986;10.804;7
+Poggiridenti Alto;46.175;9.926;6
+Ponteterra;44.995;10.465;6
+Poscante;45.784;9.688;6
+Postalesio;46.174;9.777;3
+Pometo;44.928;9.273;3
+Ponte Nizza;44.852;9.097;3
+Ponna Superiore;45.990;9.094;2
+Casa Ponte;44.878;9.165;2
+#IT;Molise
+Portocannone;41.914;15.008;25
+Pozzilli;41.511;14.063;18
+Mimosa-Poggio Verde-Nuova Comunità;41.539;14.669;13
+Poggio Sannita;41.779;14.415;5
+San Polo Matese;41.459;14.493;2
+#IT;Piedmont
+Pozzo Strada;45.068;7.625;548
+Porta Palazzo;45.077;7.684;190
+Polo Nord;45.055;7.649;170
+Poirino;44.920;7.845;67
+Varallo Pombia;45.668;8.629;45
+Pozzolo Formigaro;44.799;8.784;41
+Trivero-Prativero-Ponzone;45.660;8.174;40
+Pontecurone;44.959;8.933;38
+Ponderano;45.538;8.056;36
+Pont Canavese;45.421;7.600;33
+Pomaretto;45.152;8.047;20
+Pombia;45.656;8.628;19
+Pollone;45.580;8.006;17
+Pogno;45.758;8.386;14
+Polonghera;44.802;7.596;11
+Pomaretto;44.956;7.181;10
+Portacomaro;44.957;8.258;9
+Pontestura;45.142;8.333;8
+Pontepietra;45.043;7.319;8
+Pollenzo;44.687;7.895;8
+Pontetto-Roldo;46.152;8.321;8
+Pocapaglia;44.715;7.883;7
+Porte;44.887;7.270;6
+Portula;45.675;8.172;6
+Bioglio-Portula-Andrè;45.615;8.136;5
+Postua;45.714;8.229;4
+Pozzol Groppo;44.878;9.030;4
+Ponti;44.628;8.365;3
+Pomaro Monferrato;45.062;8.596;3
+San Ponso;45.351;7.671;2
+Pontechianale;44.621;7.030;2
+Ponzano Monferrato;45.085;8.266;2
+Ponzone;44.588;8.459;2
+#IT;Sardinia
+Portoscuso;39.207;8.381;44
+Pozzomaggiore;40.398;8.659;27
+Poggio dei Pini;39.147;8.971;24
+Loiri Porto San Paolo;40.843;9.498;22
+Porto Cervo;41.141;9.533;20
+Posada;40.632;9.719;20
+Porto San Paolo;40.875;9.627;10
+Pompu;39.725;8.796;3
+#IT;Sicily
+Portella di Mare;38.073;13.462;47
+Polizzi Generosa;37.812;14.003;35
+Portopalo di Capo Passero;36.682;15.134;34
+Nuovo Centro Urbano Poggioreale;37.764;13.036;15
+Pollina;37.993;14.146;9
+C.da Ponticello;37.972;13.713;8
+Santa Venera-Portosalvo;37.779;15.172;5
+#IT;The Marches
+Porto Recanati;43.433;13.662;103
+Porto Potenza Picena;43.358;13.697;76
+Ponte Sasso;43.799;13.095;61
+Potenza Picena;43.366;13.622;43
+Polverigi;43.529;13.383;29
+Posatora;43.599;13.490;23
+Villa Potenza;43.321;13.426;21
+Pollenza;43.266;13.348;18
+Monte Porzio;43.691;13.047;12
+Bellaria-Pole-Petriccio;43.614;12.631;8
+Ponte Ete-Caldarette;43.139;13.717;6
+Ponte Armellina Zona Residenziale;43.781;12.712;5
+Ponte dell'Aspio;43.529;13.499;5
+Sant'Angelo in Pontano;43.098;13.397;4
+Poggio San Marcello;43.511;13.074;4
+Ponzano di Fermo;43.104;13.660;4
+Poggio San Vicino;43.375;13.080;1
+#IT;Trentino-Alto Adige
+Povo;46.067;11.155;47
+Pomarolo;45.928;11.043;20
+Postal;46.609;11.193;16
+Nova Ponente;46.414;11.425;15
+Pozza di Fassa;46.428;11.687;15
+Ponte Arche;46.035;10.873;8
+Ponte Gardena;46.597;11.531;2
+#IT;Tuscany
+Ponsacco;43.623;10.627;137
+Pontassieve;43.775;11.431;99
+Ripa-Pozzi-Querceta-Ponterosso;43.978;10.204;99
+Porto Santo Stefano;42.438;11.115;89
+Ponte a Ema;43.740;11.298;84
+Portoferraio;42.812;10.313;83
+Poggio A Caiano;43.814;11.052;79
+Porcari;43.842;10.616;67
+Pontasserchio;43.780;10.417;61
+Pontremoli;44.375;9.879;52
+Ponte Buggianese;43.846;10.748;48
+Porto Azzurro;42.768;10.397;31
+Pomarance;43.296;10.872;31
+Porto Ercole;42.402;11.205;27
+Battifolle-Ruscello-Poggiola;43.450;11.800;27
+Ponte a Poppi;43.732;11.767;26
+Podenzana;44.206;9.942;18
+Giovi-Ponte alla Chiassa;43.526;11.866;17
+Pozzale-Case Nuove;43.696;10.957;17
+Poggetto;43.828;11.038;16
+Ponticino;43.480;11.716;15
+Ponte A Tressa;43.252;11.395;14
+Ponte A Elsa;43.689;10.893;11
+San Polo in Chianti;43.672;11.359;10
+Ponzano;43.965;10.964;10
+Poppi;43.721;11.766;9
+Ponte di Serravalle;43.896;10.822;9
+Ponte A Bozzone;43.349;11.373;9
+Pozzo della Chiana;43.293;11.800;8
+Pozzarello;43.857;10.833;7
+Ponte d'Oro;43.761;10.364;7
+Ponte All'Ania;44.042;10.494;6
+Giglio Porto;42.360;10.919;6
+Portiglioni;42.880;10.779;5
+Pontestazzemese;43.997;10.294;2
+#IT;Umbria
+Ponte Felcino;43.130;12.449;50
+Ponte Pattoli;43.178;12.428;19
+Porano;42.681;12.103;16
+Ponterio-Pian di Porto;42.808;12.410;15
+Pozzuolo;43.122;11.956;10
+Po' Bandino;43.002;11.971;10
+Ponte San Lorenzo;42.536;12.580;7
+Ponticelli;42.931;11.975;6
+Ponte Nuovo;43.004;12.428;6
+Ponte d'Assi;43.310;12.576;6
+Polino;42.584;12.844;2
+Poggiodomo;42.712;12.933;1
+#IT;Veneto
+Porto Viro;45.027;12.218;136
+Ponte San Nicolò;45.367;11.923;122
+Porto Tolle;44.950;12.325;107
+Ponzano;45.715;12.204;102
+Ponte nelle Alpi;46.181;12.283;79
+Badia Polesine;45.095;11.494;69
+Povegliano Veronese;45.347;10.881;61
+Ponte nelle Alpi-Polpet;46.188;12.278;51
+Cazzago-Ex Polo;45.442;12.074;42
+Ponte di Piave;45.719;12.462;35
+Polesella;44.965;11.749;34
+Pontelongo;45.246;12.026;33
+Pove del Grappa;45.798;11.730;30
+San Polo di Piave;45.790;12.393;29
+Pozzonovo;45.196;11.792;29
+Fossalta di Portogruaro;45.793;12.910;28
+Grignano Polesine;45.044;11.747;27
+Postioma;45.718;12.152;25
+Poiana Maggiore;45.290;11.502;23
+Polverara;45.309;11.955;23
+Ponte di Barbarano;45.392;11.578;22
+Possagno;45.848;11.885;21
+Fratta Polesine;45.028;11.643;19
+Poiano;45.470;11.019;18
+San Giorgio al Tagliamento-Pozzi;45.796;12.964;18
+Arquà Polesine;45.010;11.740;17
+Pontecchio Polesine;45.020;11.813;16
+Ponte di Nanto;45.424;11.594;14
+Poianella;45.630;11.629;14
+Porcellengo;45.706;12.142;13
+Pozzoleone;45.650;11.671;12
+Povegliano;45.759;12.209;12
+Ponso;45.182;11.579;11
+Porto Santa Margherita;45.589;12.858;8
+Rodeghieri-Rigoni-Podestà-Costa;45.890;11.515;8
+Poggiana;45.719;11.882;6
+Portobuffolè;45.857;12.538;6
+Poiana di Granfion;45.486;11.730;6
+Ponte di Castegnero;45.437;11.601;6
+Pozzale;46.436;12.365;6
+Ponterotto-Giustizia;45.453;11.828;5
+Frassinelle Polesine;44.995;11.699;4
+Posina;45.791;11.262;2
+#JM;Clarendon
+Rocky Point;17.774;-77.261;32
+#JM;Kingston
+Port Royal;17.937;-76.841;33
+#JM;Manchester
+Porus;18.035;-77.412;59
+Alligator Pond;17.869;-77.568;18
+#JM;Portland Parish
+Port Antonio;18.179;-76.452;144
+#JM;Saint Catherine Parish
+Point Hill;18.090;-77.108;53
+#JM;Saint Mary Parish
+Port Maria;18.368;-76.889;79
+#KE;Busia County
+Port Victoria;0.098;33.972;122
+#KE;Samburu County
+Archers Post;0.640;37.666;46
+#KG;Talas Region
+Pokrovka;42.736;71.610;85
+#KH;Kratie
+Pongro;12.257;105.922;77
+#KH;Phnom Penh
+Krang Pongro;11.447;104.803;43
+Ponhea Lueu;11.656;104.867;0
+#KH;Ratanakiri
+Ban Pong;13.970;106.840;8
+#KH;Svay Rieng
+Phumĭ Ândong Poŭthĭ;11.360;105.808;50
+#KN;Saint Anne Sandy Point
+Sandy Point Town;17.359;-62.849;31
+#KR;Jeju-do
+Ponggae-dong;33.491;126.594;52
+#KY;
+Half Way Pond;19.287;-81.372;59
+Rum Point;19.364;-81.261;11
+#LA;Savannakhet Province
+Ban Pông;16.940;104.748;5
+#LC;Micoud
+La Pointe;13.846;-60.902;13
+#LK;North Central Province
+Polonnaruwa;7.940;81.003;139
+#LU;Esch-sur-Alzette
+Pontpierre;49.536;6.029;11
+#LV;Ventspils Municipality
+Pope;57.398;21.852;5
+#MD;Drochia
+Popeştii de Sus;48.088;28.026;15
+#MD;Hînceşti
+Pogăneşti;46.692;28.232;15
+#MD;Orhei
+Pohrebeni;47.556;28.909;14
+Pohorniceni;47.373;28.883;8
+#MD;Rezina
+Podgoreni;47.561;28.779;6
+#MD;Transnistria
+Podoimiţa;48.005;28.756;18
+#ME;Podgorica
+Bijelo Polje;42.303;19.198;8
+#MF;
+Oyster Pond;18.059;-63.016;18
+#MK;Radovish
+Podareš;41.614;22.542;38
+#MK;Resen
+Podmočani;41.024;21.051;9
+#MK;Tetovo
+Poroj;42.029;20.993;24
+#MM;Yangon
+Pokthinnyo;17.322;96.136;27
+Pok Pa;16.470;95.895;18
+#MQ;Martinique
+Basse-Pointe;14.869;-61.115;40
+#MU;Flacq
+Poste de Flacq;-20.163;57.731;87
+#MU;Pamplemousses
+Pointe aux Piments;-20.065;57.523;76
+#MU;Rivière du Rempart
+Poudre d’Or;-20.060;57.677;24
+#MU;Rodrigues
+Port Mathurin;-19.683;63.417;84
+#MU;Savanne
+Rivière du Poste;-20.424;57.567;22
+#MX;Aguascalientes
+Jesús Gómez Portugal (Margaritas);21.999;-102.291;116
+Jesús Gómez Portugal;21.999;-102.291;86
+Pocitos;21.922;-102.335;52
+Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento];21.831;-102.750;20
+El Polvo;22.133;-102.108;8
+Viudas de Poniente;22.104;-102.085;7
+El Porvenir;22.241;-102.235;6
+#MX;Baja California
+Poblado Lázaro Cárdenas (La Veintiocho);32.373;-115.065;24
+Poblado Chulavista (El Chorizo);30.747;-116.003;14
+El Porvenir;32.077;-116.625;14
+Ejido San Luis Potosí;32.509;-115.129;8
+Poblado Francisco Santana Peralta;32.469;-115.068;8
+Ricardo Mazón Guerrero (Colonia Baja California el Polvorín);32.241;-115.104;8
+Colonia Pólvora;32.549;-115.191;6
+Poblado Janitzio;32.528;-114.854;6
+Poblado Puente Treviño;32.595;-114.985;6
+Poblado Alfredo V. Bonfil;32.342;-115.069;6
+#MX;Campeche
+Pomuch;20.137;-90.174;87
+Pocboc;20.237;-90.103;16
+Ingeniero Ricardo Payro Jene (Polo Norte);18.318;-89.446;6
+Pocyaxum;19.729;-90.351;5
+#MX;Chiapas
+El Porvenir Agrarista;16.165;-91.836;25
+Potrerillo;15.631;-92.021;21
+Manuel Ávila Camacho (Ponte Duro);15.810;-93.589;18
+El Pozo;16.920;-92.412;18
+Pomposo Castellanos;16.590;-93.867;15
+El Porvenir de Velasco Suárez;15.458;-92.281;14
+Los Pozos;16.648;-92.407;14
+Sibaniljá Pocolum;16.876;-92.461;14
+Señor del Pozo;16.296;-92.112;14
+El Ramal (Porvenir);15.866;-92.946;11
+El Portal;15.677;-92.096;10
+Santiago Pojcol;16.991;-91.981;10
+La Polka;15.957;-93.663;10
+Chuchiltón Anexo Potobtic Dos;16.974;-92.849;9
+Nuevo Poza Rica;16.164;-91.409;9
+Juan Sabines Gutiérrez (Poste Rojo);14.919;-92.349;9
+Ponciano Arriaga;16.488;-92.626;8
+El Pozo;16.852;-92.572;8
+Poblado Francisco I. Madero;14.749;-92.199;7
+Esperanza de los Pobres;17.310;-93.484;7
+Yok Pokitiok;17.258;-92.444;7
+San Luis Potosí;16.604;-91.646;6
+San Juan del Pozo;16.426;-91.711;6
+El Porvenir Tres Picos;17.340;-92.868;6
+El Portillo;16.869;-93.222;6
+El Porvenir;17.181;-93.392;5
+La Esperanza del Porvenir;17.363;-92.341;5
+Tientiul Grande 2da. Sección (Agua Potable);17.384;-92.253;5
+San Antonio Porvenir;16.224;-91.691;5
+San Antonio Poyono;17.216;-93.201;5
+El Portillo;16.458;-93.260;5
+#MX;Chihuahua
+El Porvenir;31.239;-105.879;13
+Polanco (Ranchería Mineral Polanco);26.834;-107.636;5
+#MX;Coahuila
+El Porvenir (El Porvenir de Arriba);25.774;-103.325;17
+#MX;Colima
+Benito Juárez de Peña Colorada (El Poblado);19.362;-104.092;9
+#MX;Durango
+La Popular;25.679;-103.466;34
+El Potosí;23.948;-104.102;7
+El Nuevo Porvenir;24.855;-104.970;6
+#MX;Guanajuato
+Pozos;20.620;-100.896;27
+Potrerillos (Guanajal);21.082;-101.870;20
+San José del Potrero;21.128;-101.598;16
+Potreros;20.254;-101.657;15
+El Potrero;20.264;-100.946;10
+Pozo de Aróstegui (Las Correas);20.355;-101.142;9
+Ojo de Agua del Potrero;20.775;-100.664;8
+Porullo;20.168;-101.097;8
+Pocitos de Corrales;20.720;-100.944;8
+Pozo Hondo;21.406;-100.608;8
+El Pocito (El Pocito de la Virgen);20.401;-100.625;7
+Potrerillos del Río;20.220;-101.795;6
+Pozo Blanco;21.282;-100.649;5
+El Potrero;21.631;-101.409;5
+#MX;Guerrero
+Pochahuizco;17.665;-99.223;31
+San José Poliutla;18.273;-100.391;31
+Pololcingo;18.281;-99.393;18
+Villa Hermosa (Las Pozas);17.634;-101.466;15
+El Potrerillo (Potrerillo del Rincón);16.958;-98.731;15
+El Polvorín;16.578;-98.801;14
+Pochotillo;17.021;-99.427;14
+San Andrés Playa Encantada (El Podrido);16.692;-99.634;13
+Pochutla;17.660;-98.898;12
+Pozolapa;16.878;-99.104;9
+Barranca Pobre;17.250;-98.882;7
+San José el Potrero;18.646;-99.472;7
+Potrerillo Coapinole;16.966;-98.706;7
+El Posquelite;17.675;-101.566;6
+El Potrero Oriental;17.162;-99.497;6
+Popoyatlajco;17.501;-99.269;6
+El Porvenir;16.776;-99.195;6
+Potoichán;17.423;-98.719;6
+Poza Verde;16.804;-98.908;5
+Nuevo Poblado el Caracol;17.959;-100.022;5
+Popocatzin;17.377;-99.021;5
+#MX;Hidalgo
+Portezuelo;20.487;-99.306;18
+Parque de Poblamiento Solidaridad;21.152;-98.386;17
+Nuevo Centro de Población Agrícola el Chacón;20.070;-98.739;17
+Praderas del Potrero;19.885;-99.230;11
+Pozuelos;20.494;-99.060;11
+Poxindeje de Morelos;20.269;-98.996;10
+Polintotla;20.765;-98.507;9
+Pocantla;20.843;-98.313;7
+Pohuantitla;20.869;-98.312;5
+Potejámel;21.258;-98.596;5
+#MX;Jalisco
+Poncitlán;20.381;-102.924;136
+Portezuelo;20.414;-102.518;28
+Portes Gil;20.658;-103.938;24
+Potrerillos;20.338;-103.378;15
+Los Pocitos;20.538;-103.938;10
+El Pozo Santo (Crucero del Tule);19.326;-103.386;9
+San José de los Pozos;20.350;-103.570;8
+El Portezuelo;20.600;-104.046;6
+#MX;Mexico City
+Polanco;19.433;-99.199;500
+#MX;Michoacán
+Cuitzeo del Porvenir;19.969;-101.141;102
+Cuto del Porvenir;19.871;-101.144;41
+Pomacuarán;19.621;-102.103;16
+Poturo;18.826;-101.613;12
+El Porvenir;19.668;-100.634;8
+Las Joyas (El Poblado);19.206;-101.432;8
+Pomoquita;19.887;-100.367;8
+Los Pozos;18.905;-102.200;6
+Ejido de Pomas (Poblado de Dolores);19.837;-100.443;5
+#MX;Morelos
+Popotlán (Barrio Santo Tomás);18.765;-98.766;9
+#MX;México
+Emilio Portes Gil;19.644;-99.917;37
+Polotitlán de la Ilustración;20.224;-99.815;29
+Polígonos;19.416;-98.991;25
+Gunyo Poniente (San José Gunyo);20.111;-99.839;21
+Pothé;19.474;-99.603;17
+El Porvenir I;19.317;-99.729;15
+Polvillos (San Bartolo Quinta Sección);19.236;-100.080;14
+Porfirio Díaz;18.928;-99.727;14
+Popo Park;19.061;-98.780;12
+El Potrero;19.306;-99.994;10
+Barrio Tepetitlán Emilio Portes Gil;19.653;-99.887;10
+Potrero de San Diego;19.486;-100.082;10
+Poxtla;19.138;-98.798;9
+Potrero de Tenayac;19.042;-100.212;9
+Portezuelo;19.526;-99.659;8
+Colonia Pozos y Vías (Fracción Diecisiete A);19.703;-99.077;8
+Potrero Nuevo;18.899;-99.629;7
+Colonia la Poza;19.199;-99.479;6
+Ampliación los Potros (Tres Piedras);19.734;-99.238;6
+El Potrerito (El Potrero);18.972;-99.772;6
+El Potrero;19.184;-99.403;6
+Potzontepec;18.738;-99.893;6
+El Potrero (Ejido Purificación);19.675;-98.873;5
+#MX;Nayarit
+El Porvenir;20.754;-105.242;60
+Pozo de Ibarra;21.866;-105.280;32
+Santiago de Pochotitán;21.583;-104.699;17
+Pozo de Villa;21.832;-105.303;6
+#MX;Nuevo León
+Portal de las Salinas;25.982;-100.143;27
+El Potrero;26.404;-100.430;6
+#MX;Oaxaca
+San Pedro Pochutla;15.746;-96.466;137
+Merced del Potrero;16.047;-96.070;22
+El Porvenir;17.474;-95.256;16
+El Capulín (La Nueva Pochota);18.230;-96.278;11
+El Porvenir;18.155;-96.216;9
+El Porvenir;18.508;-96.478;9
+Magdalena Yodocono de Porfirio Díaz;17.385;-97.355;9
+El Porvenir;16.649;-94.785;7
+Poblado Morelos;17.152;-96.775;6
+El Portillo;16.517;-97.416;6
+El Porvenir;17.530;-96.808;5
+#MX;Puebla
+San Antonio Portezuelo;18.999;-97.714;35
+Emilio Portes Gil;19.308;-97.510;30
+Analco de Ponciano Arriaga (Santa Cruz Analco);19.264;-98.500;25
+San Antonio la Portilla;18.796;-97.763;19
+Gómez Poniente;19.773;-97.487;16
+Pochálcatl;20.003;-97.854;12
+Candelaria Portezuelo;19.042;-97.701;10
+Poxcuatzingo;19.959;-97.978;9
+Nuevo Centro de Población Tlachichuca;19.282;-97.569;8
+El Pozo;20.515;-97.973;8
+Pueblo Nuevo de Porfirio Díaz;18.512;-98.556;8
+Pocitos;19.268;-97.284;6
+San Juan Portezuelo;18.921;-98.357;6
+Emilio Portes Gil;18.924;-98.350;6
+#MX;Querétaro
+Los Pocitos;20.800;-100.315;23
+El Pozo;20.637;-100.333;12
+San Pablo Potrerillos;20.310;-100.078;7
+Portezuelo;20.595;-99.739;5
+El Poleo;20.867;-100.050;5
+#MX;Quintana Roo
+Polyuc;19.609;-88.561;12
+Naranjal Poniente;19.362;-88.460;8
+Santa María Poniente;19.368;-88.407;8
+El Porvenir;21.078;-87.001;5
+#MX;San Luis Potosí
+Ponciano Arriaga;22.262;-98.590;67
+Portezuelo;22.170;-100.826;14
+Rincón del Porvenir;22.323;-101.176;12
+Pozuelos;22.089;-101.115;11
+Pozas de Santa Ana;22.809;-100.455;9
+La Pólvora;22.930;-100.338;7
+Polocote de Arriba;22.959;-101.131;6
+Potrerillos;21.310;-99.074;6
+#MX;Sinaloa
+Alfonso G. Calderón (Poblado Siete);26.065;-109.020;35
+Cubiri de Portelas;25.787;-108.260;21
+El Pozole;22.915;-105.913;20
+Portugués de Gálvez;25.727;-108.396;20
+Potrerillo del Norote;24.021;-106.974;15
+Portaceli;24.347;-107.307;15
+El Potrero de Sataya;24.690;-107.709;14
+El Pochotal;25.995;-108.844;13
+Potrero de los Sánchez (Estación Techa);25.110;-107.901;12
+Los Pozos;23.009;-106.153;11
+Vallejo (Porvenir Vallejo);25.883;-109.074;11
+Potrerillos;23.028;-105.945;10
+El Porvenir;25.932;-109.097;8
+Nuevo Centro de Población Ejidal el 30;24.610;-107.389;8
+El Pozo;24.911;-107.254;7
+Potrerillos;23.453;-105.828;5
+#MX;Sonora
+Pótam;27.626;-110.418;70
+Pozo Dulce;26.845;-109.753;13
+Poblado San Felipe;30.837;-112.820;8
+#MX;Tabasco
+Pomoca;18.050;-92.931;109
+Poblado C-33 20 de Noviembre;17.968;-93.565;28
+Poblado C-11 José María Morelos y Pavón;18.174;-93.624;25
+Poblado C-21 Licenciado Benito Juárez García;18.068;-93.561;23
+Potrerillo;18.255;-93.135;13
+Potreritos;18.310;-93.282;12
+Quetzalcóatl (Cuatro Poblados);17.829;-91.056;7
+Pochitocal 1ra. Sección (La Palma);17.629;-92.744;7
+El Porvenir;18.116;-93.767;6
+Potrerillo;18.350;-92.838;5
+#MX;Tlaxcala
+Santa Cruz el Porvenir;19.332;-98.348;14
+Santa Cruz Pocitos;19.379;-97.761;14
+Ranchería de Pocitos;19.394;-97.759;13
+Colonia José López Portillo;19.429;-98.053;8
+Santa Ana Portales;19.200;-98.302;8
+#MX;Veracruz
+Potrero del Llano;21.073;-97.733;45
+Poblado 10;17.277;-94.452;33
+Poblado Dos;18.319;-96.040;24
+Poblado Tres;18.290;-96.092;23
+Potrero Viejo;18.877;-96.843;22
+Santa Lucía Potrerillo;18.969;-97.024;16
+La Horqueta (Poblado Doce);17.210;-94.202;15
+Arroyo del Potrero;20.145;-97.066;14
+Poblado Cinco;17.273;-94.551;13
+El Potrero;18.678;-97.256;13
+El Porvenir;18.921;-96.926;12
+Polutla;20.528;-97.259;12
+Poza Larga Zapotal;20.326;-97.476;10
+Poza Azul de los Reyes;20.620;-97.686;10
+Pompeya;20.026;-97.064;9
+General Francisco Paz (El Poblado);18.843;-96.806;9
+El Porvenir;18.666;-95.352;9
+El Popotal;18.246;-95.304;9
+Troncones y Potrerillos;20.477;-97.472;8
+Poblado Cinco (Nuevo Villa Ojitlán);18.433;-96.064;8
+Poblado Tierra y Libertad (Paso Piedra);21.855;-98.061;8
+Poza Verde;20.572;-97.253;8
+El Porvenir Chopopo;21.369;-98.173;7
+Potrero Horcón;21.606;-98.289;7
+El Porvenir;18.628;-96.898;7
+Poxcautla;18.743;-96.978;7
+Pozolapan (Cartagena);18.362;-95.094;7
+Pocitos;18.701;-96.787;7
+Las Flores Cinco Poblados;20.933;-97.780;6
+Pánuco (La Pitahaya) [Nuevo Centro de Población];21.946;-98.137;6
+El Potrerillo;19.059;-97.164;6
+Jorge L. Tamayo (Poblado Dos);17.246;-94.651;6
+Pozuelo;18.828;-96.076;6
+Potrero del Bordo (Santa María);19.538;-96.974;6
+Nuevo Poblado el Hato;17.937;-94.969;6
+Nuevo Potrero;18.105;-95.608;6
+El Porvenir Número Dos;20.191;-97.156;5
+Popoctepetl;18.513;-95.316;5
+El Polvorín;18.439;-95.264;5
+El Pochote;19.220;-96.402;5
+El Porvenir Número Uno;20.390;-97.298;5
+Potrero Segundo;21.354;-98.269;5
+#MX;Yucatán
+Popola;20.733;-88.237;42
+Popolnah;20.994;-87.563;33
+Poxilá;20.818;-89.805;9
+Pocoboch;20.975;-88.116;8
+#MX;Zacatecas
+Pozo de Gamboa;22.949;-102.571;52
+Pozo de Jarillas;22.653;-102.198;12
+El Porvenir;22.819;-102.226;8
+Los Pozos;22.997;-102.490;6
+#MY;Johor
+Pontian Kechil;1.487;103.390;18
+#MY;Penang
+Kampung Pondok Upih;5.337;100.232;77
+#MY;Perak
+Alur Pongsu;5.033;100.583;29
+#MZ;Maputo Province
+Ponta d'Ouro;-26.848;32.888;27
+#NC;North Province
+Poindimié;-20.937;165.331;50
+Ponérihouen;-21.083;165.400;27
+Poya;-21.350;165.150;26
+Pouébo;-20.392;164.579;24
+Pouembout;-21.133;164.900;15
+Poum;-20.233;164.017;14
+#NC;South Province
+Portes de Fer;-22.258;166.461;41
+#NI;Chinandega Department
+Posoltega;12.544;-86.980;64
+#NI;León Department
+Poneloya;12.378;-87.042;42
+#NI;Rivas Department
+Potosí;11.494;-85.857;52
+#NL;Gelderland
+Poederoijen;51.787;5.081;6
+#NL;Groningen
+Ten Post;53.297;6.728;7
+#NL;Limburg
+Posterholt;51.123;6.035;35
+Pottenberg;50.851;5.657;24
+#NL;South Holland
+Poeldijk;52.024;4.219;58
+#NL;Zeeland
+Poortvliet;51.544;4.143;12
+#NZ;Auckland
+Point Chevalier;-36.863;174.705;90
+Ponsonby;-36.850;174.733;56
+#NZ;Canterbury
+Pleasant Point;-44.267;171.133;15
+#NZ;Otago
+Jack's Point;-45.074;168.748;43
+Port Chalmers;-45.817;170.620;15
+Arthurs Point;-44.983;168.667;13
+Portobello;-45.850;170.650;12
+#NZ;Waikato Region
+Pokeno;-37.245;175.020;51
+Port Waikato;-37.390;174.728;8
+#PA;Chiriquí Province
+Potrerillos Abajo;8.645;-82.486;12
+Potrerillos Arriba;8.688;-82.492;11
+Portachuelo;8.477;-82.421;7
+Portón;8.565;-82.786;7
+El Porvenir;8.232;-81.834;7
+#PA;Coclé
+Pocrí;8.256;-80.546;123
+Los Pollos;8.407;-80.157;14
+El Potrero;8.522;-80.521;6
+#PA;Colón
+Portobelo;9.553;-79.657;14
+#PA;Guna Yala
+El Porvenir;9.553;-78.952;0
+#PA;Herrera Province
+Potuga;8.066;-80.621;8
+Los Pozos;7.788;-80.646;5
+Portobelillo;8.017;-80.598;5
+#PA;Los Santos Province
+Pocrí;7.660;-80.119;5
+#PA;Ngöbe-Buglé Comarca
+Potrero de Caña;8.291;-81.697;0
+#PA;Panamá Oeste Province
+Potrero Grande;8.883;-79.830;40
+Río Potrero;8.959;-79.695;6
+#PA;Veraguas Province
+Ponuga;7.883;-80.977;5
+El Potrero;8.385;-80.801;2
+#PE;Amazonas
+Florida ( Pomacochas);-5.826;-77.970;36
+Pona Alta;-5.898;-78.364;7
+#PE;Ancash
+Pomabamba;-8.833;-77.467;45
+Ponto;-9.326;-77.004;0
+#PE;Apurímac Department
+Pomacocha;-14.084;-73.591;7
+Pocohuanca;-14.218;-73.087;3
+#PE;Arequipa
+Pocsi;-16.518;-71.390;2
+Polobaya;-16.566;-71.368;0
+#PE;Ayacucho
+Pomabamba;-13.604;-74.235;4
+#PE;Cajamarca Department
+Pomahuaca;-5.932;-79.230;0
+#PE;Cuzco Department
+Poroy;-13.497;-72.043;10
+Poyentimari;-12.327;-72.886;6
+Pongobamba;-13.424;-72.038;5
+Pomacanchi;-14.027;-71.567;0
+#PE;Huancavelica
+Pomacocha;-12.874;-74.532;4
+#PE;Huánuco Department
+Codo del Pozuzo;-9.673;-75.462;9
+#PE;Junin
+Pomachaca;-11.384;-75.688;5
+Pomacancha;-11.739;-75.624;1
+#PE;La Libertad
+Poroto;-8.011;-78.768;8
+La Portada de la Sierra;-7.338;-79.384;7
+El Porvenir;-8.083;-79.000;0
+#PE;Lambayeque
+Pomalca;-6.768;-79.777;0
+#PE;Pasco
+Pozuzo;-10.067;-75.533;0
+#PE;Piura
+Potrerillo;-4.700;-80.102;6
+#PE;Puno
+Potoni;-14.390;-70.105;4
+Pomata;-16.273;-69.292;0
+#PE;San Martín Department
+Pólvora;-7.908;-76.671;8
+Tingo de Ponasa;-6.932;-76.252;4
+Posic;-6.014;-77.164;0
+Pongo de Caynarachi;-6.331;-76.284;0
+#PE;Tacna
+Pocollay;-17.996;-70.220;0
+#PG;Enga Province
+Porgera;-5.463;143.148;16
+#PG;Gulf Province
+Popo;-8.183;146.283;17
+#PH;Autonomous Region in Muslim Mindanao
+Polloc;7.353;124.221;31
+#PH;Bicol Region
+Ponso;13.291;123.517;46
+Potot;12.203;123.432;25
+#PH;Calabarzon
+Polillo;14.717;121.949;55
+Poctol;13.821;121.442;22
+#PH;Central Luzon
+Poblacion, San Felipe;15.062;120.070;150
+Porais;15.755;121.043;31
+#PH;Central Visayas
+Polo;9.482;123.180;40
+Poro;10.629;124.409;26
+Santander Poblacion;9.425;123.339;25
+#PH;Cordillera
+Poitan;16.904;121.081;15
+Potia;16.850;121.483;0
+#PH;Davao Region
+Pondaguitan;6.361;126.178;21
+#PH;Eastern Visayas
+San Policarpio;12.069;124.570;56
+San Policarpo;12.179;125.507;36
+Polahongon;10.529;124.969;27
+Polañge;12.397;124.631;26
+#PH;Ilocos
+Polong Norte;15.903;120.421;31
+Polong;15.977;120.201;28
+Polo;16.196;119.949;23
+Pogonsili;15.820;120.260;22
+Pozorrubio;16.111;120.544;0
+#PH;Mimaropa
+Port Barton;10.476;119.247;48
+Pola;13.144;121.442;0
+Barangay of Poblacion;13.318;122.079;0
+#PH;National Capital Region
+Port Area;14.589;120.967;726
+#PH;Northern Mindanao
+Pongol;8.279;124.748;34
+Pontian;8.281;124.900;23
+Poona-Piagapo;8.083;124.117;0
+#PH;Soccsksargen
+Polonoling;6.285;124.969;66
+Polo;6.265;125.112;26
+#PH;Western Visayas
+Pototan;10.944;122.635;102
+Pontevedra;10.375;122.868;79
+Tabuc Pontevedra;11.483;122.817;53
+Pontevedra;11.481;122.832;31
+Polopina;11.207;123.166;31
+Ponong;11.083;122.626;25
+Polo;11.584;122.312;21
+#PH;Zamboanga Peninsula
+Ponot;8.452;123.022;66
+Polanco;8.533;123.362;38
+Leon Postigo;8.155;122.931;38
+#PL;Greater Poland
+Pobiedziska;52.478;17.288;87
+Tarnowo Podgórne;52.466;16.663;42
+Poniec;51.763;16.809;28
+Połajewo;52.799;16.733;22
+Pogorzela;51.822;17.230;20
+Powidz;52.414;17.919;10
+Dębno Polskie;51.586;16.880;6
+Police;52.365;18.470;5
+#PL;Kujawsko-Pomorskie
+Kowalewo Pomorskie;53.154;18.899;41
+Jabłonowo Pomorskie;53.391;19.155;37
+#PL;Lesser Poland
+Maków Podhalański;49.730;19.677;57
+Polanka Wielka;49.985;19.326;38
+Poronin;49.338;20.003;35
+Pogórska Wola;50.019;21.158;27
+Poręba Spytkowska;49.940;20.554;25
+Podwilk;49.548;19.739;24
+Podłęże;50.015;20.168;20
+Podegrodzie;49.577;20.589;19
+Poręba Wielka;50.011;19.284;19
+Pogorzyce;50.102;19.422;14
+Porąbka Uszewska;49.943;20.691;13
+Ponikiew;49.833;19.466;12
+Poręba;49.796;20.017;12
+Podsarnie;49.553;19.790;8
+Polanka;49.862;19.939;8
+Świnna Poręba;49.836;19.521;7
+Pozowice;49.974;19.698;6
+Poręba Górna;50.354;19.791;5
+#PL;Lower Silesia
+Psie Pole;51.146;17.035;956
+Różanka-Polanka;51.143;17.020;157
+Powstańców Śląskich Zachód-Centrum Południow;51.096;17.018;121
+Powstańców Śląskich Wschód;51.092;17.025;115
+Szklarska Poręba;50.826;15.523;70
+Polanica-Zdrój;50.404;16.513;70
+Polanowice-Poświętne-Ligota;51.160;17.039;62
+Psie Pole Południe-Kiełczów;51.148;17.127;53
+Widawa-Lipa Piotrowska-Polanowice;51.171;17.022;40
+Poświętne;51.157;17.029;30
+Rejon ulicy Borowskiej-Południe;51.077;17.026;27
+Kowale-Popiele;51.131;17.102;23
+Podgórzyn;50.833;15.682;17
+Legnickie Pole;51.144;16.242;13
+Psie Pole Północ;51.153;17.109;6
+#PL;Lublin
+Poniatowa;51.180;22.131;101
+Janów Podlaski;52.194;23.212;27
+Pokrówka;51.095;23.463;16
+Potok Górny;50.385;22.562;13
+Komarówka Podlaska;51.803;22.944;13
+Leśna Podlaska;52.133;23.028;9
+Potok Wielki;50.791;22.216;5
+Podedwórze;51.688;23.200;5
+#PL;Lubusz
+Stare Polichno;52.719;15.430;7
+#PL;Mazovia
+Podkowa Leśna;52.122;20.727;38
+Policzna;51.455;21.627;15
+Podebłocie;51.640;21.744;10
+Potworów;51.509;20.722;10
+Pomiechówek;52.471;20.729;9
+Podlesie Duże;51.629;21.154;7
+Pogorzel;52.114;21.587;6
+Pokrzywnica;52.621;21.019;5
+Poświętne;52.330;21.421;3
+#PL;Opole Voivodeship
+Popielów;50.826;17.744;24
+Polska Cerekiew;50.228;18.127;14
+Pokój;50.903;17.838;14
+Pokrzywnica;50.333;18.062;10
+Pogorzela;50.787;17.494;6
+Poborszów;50.375;18.083;6
+#PL;Pomerania
+Orunia Górna-Gdańsk Południe;54.325;18.616;198
+Nowy Port;54.402;18.668;85
+Stare Pole;54.057;19.209;18
+Potęgowo;54.483;17.486;14
+Mikołajki Pomorskie;53.851;19.166;14
+Pogórze;54.564;18.482;11
+Kalisz Pomorski;54.044;17.798;9
+#PL;Silesia
+Poręba;50.488;19.339;87
+Bielsko Południe;49.806;19.035;46
+Poraj;50.678;19.215;44
+Wojska Polskiego;49.814;19.007;42
+Porąbka;49.817;19.218;39
+Pogwizdów;49.804;18.601;34
+Polskich Skrzydeł;49.812;18.999;28
+Biała Północ;49.841;19.057;25
+Połomia;49.992;18.551;25
+Pogórze;49.800;18.843;19
+Kamienica Polska;50.671;19.123;15
+Pogrzebień;50.067;18.299;12
+Potok Złoty;50.707;19.431;11
+Poczesna;50.714;19.133;8
+Popów;51.040;18.931;0
+#PL;Subcarpathia
+Połomia;49.905;21.892;18
+Wólka Podleśna;50.118;22.112;15
+Poraż;49.486;22.225;14
+Jawornik Polski;49.891;22.289;11
+Jabłonica Polska;49.698;21.900;11
+Turze Pole;49.663;22.005;10
+Polańczyk;49.370;22.421;8
+#PL;Warmia-Masuria
+Pozezdrze;54.141;21.860;13
+#PL;West Pomerania
+Drawsko Pomorskie;53.531;15.810;113
+Kamień Pomorski;53.968;14.773;90
+Połczyn-Zdrój;53.764;16.096;87
+Podjuchy;53.362;14.600;86
+Kalisz Pomorski;53.299;15.906;41
+Polanów;54.119;16.685;30
+Pobierowo;54.061;14.933;11
+Postomino;54.494;16.714;6
+Nowogródek Pomorski;52.911;15.029;4
+#PL;Łódź Voivodeship
+Poddębice;51.893;18.957;78
+Poświętne;51.532;20.365;4
+Kocierzew Południowy;52.217;20.018;4
+#PL;Świętokrzyskie
+Połaniec;50.433;21.281;82
+Potok Wielki;50.601;20.227;6
+#PR;Cabo Rojo
+Pole Ojea;17.975;-67.185;18
+#PR;Juana Díaz
+Potala Pastillo;17.991;-66.497;38
+#PR;Manatí
+Tierras Nuevas Poniente;18.462;-66.489;24
+#PR;Naguabo
+Peña Pobre;18.216;-65.822;10
+#PT;Aveiro
+Sol Posto;40.633;-8.618;80
+Milheirós de Poiares;40.922;-8.468;43
+#PT;Azores
+Ponta Garça;37.717;-25.367;35
+Porto Judeu;38.648;-27.119;25
+Povoação;37.750;-25.250;22
+Porto Martins;38.681;-27.058;10
+#PT;Braga
+Ponte;41.471;-8.330;70
+Póvoa de Lanhoso;41.576;-8.270;50
+#PT;Coimbra
+Poiares;40.210;-8.257;55
+#PT;Faro
+Porches;37.127;-8.402;20
+#PT;Leiria
+Porto de Mós;39.602;-8.818;60
+São Martinho do Porto;39.514;-9.131;29
+Salir do Porto;39.495;-9.156;8
+Porto Carro;39.644;-8.894;7
+#PT;Lisbon
+Póvoa de Santo Adrião;38.800;-9.167;149
+Porto Salvo;38.723;-9.305;139
+#PT;Madeira
+Ponta do Sol;32.680;-17.100;42
+Porto Moniz;32.867;-17.167;28
+Porto da Cruz;32.767;-16.833;26
+Ponta do Pargo;32.811;-17.249;8
+#PT;Portalegre
+Ponte de Sôr;39.250;-8.010;111
+Póvoa e Meadas;39.510;-7.518;0
+#PT;Porto
+Senhora do Porto;41.167;-8.633;110
+#PT;Santarém
+Pontével;39.149;-8.839;44
+Poceirão;38.831;-8.794;42
+#PT;Setúbal
+Porto Covo;37.853;-8.790;14
+#PT;Viana do Castelo
+Ponte da Barca;41.805;-8.416;44
+#PT;Vila Real
+Vila Pouca de Aguiar;41.500;-7.644;0
+#PT;Évora
+Portel;38.307;-7.702;0
+#PY;Alto Paraná Department
+Minga Porá;-24.875;-54.934;18
+#PY;Itapúa
+Itapúa Poty;-26.630;-55.520;6
+#RO;Alba County
+Poşaga de Sus;46.467;23.383;14
+Poiana Vadului;46.400;22.883;13
+Poienile-Mogoş;46.283;23.283;11
+Ponor;46.333;23.417;7
+Poșaga de Jos;46.431;23.440;5
+Poiana Aiudului;46.365;23.606;5
+#RO;Arges
+Poiana Lacului;44.817;24.733;67
+Popeşti;44.767;25.067;41
+Poienari;45.217;25.050;36
+Valea Mare-Podgoria;44.885;24.906;31
+Valea Popii;45.093;25.022;11
+Văleni-Podgoria;44.858;24.989;11
+Poienița;45.112;24.928;9
+Podu Broșteni;44.743;24.857;6
+Poienari;45.070;24.531;5
+Valea Popii;44.867;25.087;5
+Poienari;45.317;24.650;5
+Popeşti;44.442;25.100;0
+#RO;Bacău County
+Poduri;46.467;26.533;79
+Podu Turcului;46.200;27.383;51
+Poiana;46.698;27.018;16
+Poiana;46.380;26.712;9
+Popoiu;46.542;26.117;8
+Poieni;46.283;26.567;7
+Popeni;46.172;26.935;7
+Podei;46.409;26.443;6
+Poiana;46.275;27.423;5
+#RO;Bihor County
+Popeşti;47.233;22.417;84
+Pomezeu;46.783;22.283;33
+Câmpani de Pomezeu;46.800;22.318;26
+Pocola;46.683;22.283;16
+Ponoară;46.886;22.658;8
+Poienii de Sus;46.608;22.517;8
+Vălani de Pomezeu;46.787;22.325;7
+Poienii de Jos;46.608;22.501;7
+Poiana;46.448;22.580;7
+#RO;Bistrița-Năsăud County
+Poiana Ilvei;47.357;24.741;16
+Ciceu-Poieni;47.300;24.089;10
+Poienile Zagrei;47.387;24.257;9
+Posmuș;46.983;24.583;7
+#RO;Botoșani County
+Pomârla;48.067;26.317;30
+Poiana;47.564;26.864;19
+Poiana;47.601;26.608;15
+Podriga;48.005;26.834;10
+Poiana;47.845;26.424;5
+#RO;Brașov County
+Poiana Mărului;45.600;25.300;33
+Podu Oltului;45.760;25.723;5
+#RO;Buzău County
+Pogoanele;44.917;27.000;78
+Poşta Câlnău;45.233;26.850;60
+Podgoria;45.418;27.030;33
+Potoceni;45.197;26.776;16
+Pogonele;45.086;26.865;15
+Policiori;45.338;26.657;7
+#RO;Caraș-Severin County
+Pojejena;44.774;21.579;32
+Poiana;45.353;22.178;8
+#RO;Cluj County
+Poieni;46.919;22.858;11
+Podeni;46.427;23.642;9
+Popești;46.824;23.535;6
+#RO;Constanța County
+Poarta Albă;44.217;28.400;47
+Poiana;44.222;28.500;7
+#RO;Covasna County
+Poian;46.067;26.150;29
+#RO;Călărași County
+Potcoava;44.263;27.132;10
+Valea Popii;44.162;26.547;8
+Postăvari;44.330;26.276;6
+Podu Pitarului;44.340;26.379;5
+#RO;Dolj
+Poiana Mare;43.917;23.067;126
+Podari;44.250;23.783;63
+Popoveni;44.288;23.782;10
+Potmelțu;44.410;23.651;5
+#RO;Dâmbovița County
+Potlogi;44.550;25.583;83
+Poiana;44.567;25.683;39
+Poroinica;44.663;25.447;9
+Postârnacu;44.817;25.883;9
+Potocelu;44.892;25.247;9
+Podu Rizii;44.707;25.583;8
+#RO;Galați County
+Poiana;45.992;27.256;15
+Podoleni;45.748;27.447;12
+#RO;Giurgiu County
+Popești;44.304;25.964;13
+Poenari;44.470;25.771;9
+Poiana lui Stângă;44.511;25.586;7
+Podișor;44.390;25.714;6
+Podu Doamnei;44.308;25.745;6
+#RO;Gorj County
+Polovragi;45.183;23.800;29
+Poiana;44.652;23.531;16
+Pociovaliștea;45.153;23.644;15
+Pojogeni;44.991;23.484;11
+Pocruia;45.045;22.925;11
+Poiana Seciuri;44.992;23.725;9
+Poienari;45.139;23.737;8
+Valea Pojarului;44.932;23.727;5
+#RO;Harghita County
+Porumbenii Mari;46.275;25.136;12
+#RO;Ialomița County
+Poiana;44.549;27.258;9
+#RO;Iași County
+Podu Iloaiei;47.217;27.267;98
+Popricani;47.300;27.517;68
+Poienile;46.933;27.183;49
+Popeşti;47.150;27.233;41
+Poiana;47.493;26.864;12
+Poiana Mărului;47.380;26.892;11
+Podolenii de Sus;46.857;28.015;10
+Potângeni;47.330;27.337;9
+Poieni;47.049;27.711;9
+Podu Hagiului;46.861;28.078;6
+Pocreaca;46.963;27.785;6
+#RO;Ilfov
+Poșta;44.378;26.312;6
+#RO;Maramureş
+Poienile de sub Munte;47.817;24.433;99
+Poienile Izei;47.700;24.117;10
+#RO;Mehedinți County
+Ponoarele;44.974;22.764;29
+Poroina Mare;44.495;22.936;14
+Podeni;44.881;22.543;11
+#RO;Mureș County
+Poduri;46.617;24.067;33
+Pogăceaua;46.683;24.300;20
+#RO;Neamț County
+Podoleni;46.800;26.617;55
+Poiana Teiului;47.100;25.967;51
+Poiana Crăcăoani;47.067;26.317;45
+Poienari;46.888;27.128;33
+Poloboc;46.761;26.550;14
+Poieni;46.833;26.350;12
+Poiana;47.298;26.361;8
+Poiana Largului;47.095;25.978;8
+Poiana;47.029;25.880;6
+Popești;47.151;25.870;5
+#RO;Olt
+Potcoava;44.483;24.650;60
+Poboru;44.667;24.500;24
+Potlogeni;43.880;24.631;18
+Potelu;43.766;24.205;16
+Potcoava Fălcoeni;44.495;24.616;11
+Poganu;44.661;24.319;8
+Potopinu;44.194;24.353;7
+#RO;Prahova
+Poiana Câmpina;45.127;25.711;53
+Podenii Noi;45.117;26.167;46
+Poiana;45.245;25.663;38
+Poiana Țapului;45.393;25.541;28
+Podenii Vechi;45.089;26.116;19
+Popești;44.861;25.996;17
+Poienarii Apostoli;44.772;26.054;16
+Posada;45.287;25.619;15
+Potigrafu;44.785;26.100;15
+Poienarii Burchii;44.750;26.017;13
+Poiana Copăceni;45.164;26.069;10
+Poienarii-Rali;44.750;26.033;10
+Valea Popii;44.964;26.131;9
+Popești;45.107;26.234;7
+Podu Lung;45.235;25.647;7
+Podgoria;45.108;26.310;6
+Poseștii-Pământeni;45.267;26.150;2
+#RO;Satu Mare County
+Pomi;47.700;23.317;23
+Poiana Codrului;47.627;23.251;16
+Porumbești;47.983;22.981;16
+Potău;47.757;23.121;11
+#RO;Sibiu County
+Porumbacu de Jos;45.750;24.450;32
+Poiana Sibiului;45.800;23.733;27
+Poplaca;45.717;24.050;17
+Porumbacu de Sus;45.715;24.473;9
+#RO;Suceava
+Ciprian Porumbescu;47.567;26.067;64
+Pojorâta;47.517;25.450;31
+Poiana Stampei;47.317;25.133;23
+Poieni-Solca;47.686;25.894;20
+Poiana Mărului;47.412;26.041;12
+Poiana Negrii;47.322;25.221;10
+Poiana Micului;47.658;25.770;9
+Poiana;47.796;26.276;6
+#RO;Sălaj County
+Poiana Blenchii;47.300;23.750;13
+Popeni;47.251;23.174;8
+Moigrad-Porolissum;47.197;23.144;5
+#RO;Teleorman County
+Poroschia;43.933;25.367;45
+Poporogi;44.367;25.183;42
+Poeni;44.400;25.333;33
+Poiana;43.742;24.952;10
+Schitu Poienari;43.989;25.478;6
+#RO;Tulcea County
+Poșta;45.116;28.625;7
+#RO;Vaslui County
+Pogana;46.317;27.567;34
+Poieneşti;46.617;27.533;31
+Popeni;46.247;27.805;26
+Pogonești;46.152;27.532;12
+Pogănești;46.692;28.168;11
+Portari;46.738;27.700;7
+Pochidia;46.043;27.587;2
+#RO;Vrancea
+Poiana Cristei;45.650;26.983;28
+Popești;45.595;27.079;26
+Podu Lacului;45.643;26.990;8
+Poiana;45.876;26.759;8
+#RO;Vâlcea County
+Popeşti;45.006;24.077;32
+Popești;45.095;24.476;6
+Poenari;45.103;24.335;5
+#RS;Central Serbia
+Pocerski Pričinović;44.722;19.707;40
+Banovo Polje;44.910;19.449;17
+Mali Požarevac;44.563;20.654;14
+Lagja e Poshtme;42.389;21.730;12
+Žitni Potok;43.090;21.575;8
+Požega;43.849;20.036;0
+#RU;Adygeya Republic
+Ponezhukay;44.888;39.386;34
+#RU;Altai Krai
+Pospelikha;51.950;81.767;136
+Podsosnovo;53.372;78.918;22
+#RU;Amur Oblast
+Poyarkovo;49.625;128.650;70
+Niznyaya Poltavka;49.713;128.244;12
+Polyana;51.065;128.408;8
+#RU;Arkhangelskaya
+Podyuga;61.095;40.865;30
+Il’insko-Podomskoye;61.120;47.976;30
+#RU;Astrakhan Oblast
+Poldnëvoye;45.856;47.952;11
+#RU;Bashkortostan Republic
+Bedeyeva Polyana;55.323;56.389;18
+#RU;Bryansk Oblast
+Pogar;52.553;33.260;112
+Bol’shoye Polpino;53.244;34.505;58
+#RU;Buryatiya Republic
+Posol’skoye;52.021;106.176;8
+#RU;Chelyabinsk
+Potanino;55.179;61.622;87
+Poletayevo;55.034;61.114;65
+#RU;Chuvash Republic
+Mariinskiy Posad;56.115;47.718;102
+Poretskoye;55.197;46.329;64
+#RU;Dagestan
+Pokrovskoye;43.289;46.665;38
+#RU;Irkutsk Oblast
+Pokosnoye;55.526;101.054;31
+#RU;Ivanovo Oblast
+Gavrilov Posad;56.559;40.120;69
+#RU;Kaliningrad Oblast
+Polessk;54.862;21.103;78
+Yasnaya Polyana;54.569;22.446;10
+#RU;Kaluga Oblast
+Polotnyany Zavod;54.721;35.966;46
+Podborki;54.181;35.931;10
+Polyana village;53.856;35.542;10
+#RU;Karelia
+Porosozero;62.719;32.727;34
+Povenets;62.849;34.826;25
+#RU;Khabarovsk
+Imeni Poliny Osipenko;52.424;136.487;25
+#RU;Khakasiya Republic
+Podsineye;53.666;91.536;32
+#RU;Kirov Oblast
+Krasnaya Polyana;56.242;51.144;78
+Podosinovets;60.276;47.072;41
+Lesnyye Polyany;59.003;52.418;17
+#RU;Kostroma Oblast
+Ponazyrevo;58.358;46.316;46
+#RU;Krasnodar Krai
+Poputnaya;44.513;41.439;63
+Krasnaya Polyana;43.680;40.204;40
+Krasnaya Polyana;45.055;41.103;31
+#RU;Krasnoyarsk Krai
+Nizhnyaya Poyma;56.164;97.207;96
+Podgornyy;53.848;92.850;54
+Pokanayevka;56.516;97.661;7
+#RU;Kurgan Oblast
+Polovinnoye;54.791;65.990;51
+#RU;Kursk Oblast
+Ponyri Vtoryye;52.280;36.225;46
+Popovo-Lezhachi;51.301;34.339;12
+Ponyri;52.318;36.298;0
+#RU;Mariy-El Republic
+Pomary;55.968;48.351;15
+#RU;Mordoviya Republic
+Zubova Polyana;54.078;42.836;101
+#RU;Moscow
+Pokrovskoye-Streshnëvo;55.808;37.458;550
+#RU;Moscow Oblast
+Pavlovskiy Posad;55.782;38.650;601
+Povarovo;56.067;37.050;75
+Il’inskiy Pogost;55.478;38.909;40
+Lesnyye Polyany;55.967;37.867;37
+Im. Telmana Posyolok;55.564;38.039;37
+Krasnaya Poyma;55.001;39.080;31
+Povedniki;55.970;37.600;22
+Dmitrovskiy Pogost;55.313;39.834;21
+Popovo;55.075;37.667;20
+Podosinki;56.208;37.547;16
+Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische";55.995;37.672;15
+Posëlok Mar’ino;55.550;37.320;15
+Podyachevo;56.263;37.249;9
+#RU;Murmansk
+Poyakonda;66.594;32.821;31
+#RU;Nizhny Novgorod Oblast
+Pochinki;54.701;44.858;117
+Podnov’ye;56.306;44.092;12
+Berëzovaya Poyma;56.338;43.617;10
+#RU;Novgorod Oblast
+Opechenskiy Posad;58.275;34.117;19
+Poddor’ye;57.469;31.111;19
+#RU;Novosibirsk Oblast
+Polovinnoye;53.757;79.243;35
+#RU;Omsk Oblast
+Poltavka;54.363;71.762;71
+Russkaya Polyana;53.780;73.884;65
+#RU;Orenburg Oblast
+Podgorodnyaya Pokrovka;51.828;54.987;31
+Ponomarëvka;53.315;54.121;0
+#RU;Oryol oblast
+Pokrovskoye;52.607;36.868;46
+#RU;Penza Oblast
+Poim;53.026;43.187;31
+Poselki;53.132;46.503;31
+#RU;Perm Krai
+Polazna;58.292;56.416;130
+Pozhva;59.091;56.090;37
+#RU;Primorye
+Pogranichnyy;44.410;131.378;119
+Pokrovka;43.951;131.638;106
+Pos’yet;42.654;130.805;15
+Popova;42.961;131.725;13
+#RU;Pskov Oblast
+Porkhov;57.765;29.556;119
+Polyane;56.881;28.885;0
+Pokrovskoye;56.690;28.255;0
+#RU;Rostov
+Pokrovskoye;47.414;38.899;126
+Krasnaya Polyana;46.113;41.502;37
+Port-Katon;46.879;38.756;20
+#RU;Ryazan Oblast
+Polyany;54.718;39.829;62
+Poplevinskiy;53.685;39.544;7
+#RU;Sakha
+Pokrovsk;61.479;129.139;98
+#RU;Samara Oblast
+Povolzhskiy;53.585;49.763;90
+Podstepki;53.515;49.136;31
+Podsolnechnoye;53.150;52.019;11
+#RU;Saratov Oblast
+Podlesnoye;51.816;47.009;41
+#RU;Smolensk Oblast
+Pochinok;54.405;32.439;93
+#RU;St. Petersburg
+Sosnovaya Polyana;59.839;30.122;483
+Pontonnyy;59.787;30.615;90
+#RU;Stavropol Kray
+Pokoynoye;44.810;44.252;92
+Podgornaya;44.203;43.430;53
+Yasnaya Polyana;44.023;42.754;51
+Podkumskiy;44.076;43.210;37
+#RU;Sverdlovsk Oblast
+Pokrovskoye;56.470;61.609;36
+Polunochnoye;60.870;60.415;28
+#RU;Tambov Oblast
+Pokrovo-Prigorodnoye;52.683;41.423;50
+Posëlok Zelënyy Gay;52.955;40.396;11
+#RU;Tatarstan Republic
+Kamskiye Polyany;55.431;51.417;138
+#RU;Tomsk Oblast
+Podgornoye;57.788;82.652;50
+#RU;Tula Oblast
+Podlesnyy;53.940;38.269;17
+Yasnaya Polyana;54.069;37.524;8
+#RU;Volgograd Oblast
+Staraya Poltavka;50.477;46.483;41
+#RU;Voronezh Oblast
+Podgornoye;51.736;39.148;77
+Podgorenskiy;50.410;39.642;67
+Uryv-Pokrovka;51.116;39.164;51
+Podgornoye;50.430;39.634;38
+Podkletnoye;51.587;39.460;31
+#RU;Yaroslavl Oblast
+Poshekhon’ye;58.499;39.135;69
+Porech’ye-Rybnoye;57.098;39.384;19
+#SC;Pointe La Rue
+Pointe La Rue;-4.673;55.513;38
+#SC;Port Glaud
+Port Glaud;-4.663;55.418;32
+#SG;
+Kampong Potong Pasir;1.333;103.867;117
+#SI;Municipality of Brezovica
+Podpeč;45.970;14.418;5
+#SI;Municipality of Dobrova–Polhov Gradec
+Polhov Gradec;46.067;14.316;6
+#SI;Municipality of Grosuplje
+Polica;45.982;14.705;7
+Ponova Vas;45.938;14.633;6
+#SI;Municipality of Ilirska Bistrica
+Podgrad;45.522;14.146;6
+#SI;Municipality of Kamnik
+Podgorje;46.217;14.583;10
+#SI;Municipality of Kidričevo
+Lovrenc na Dravskem Polju;46.374;15.779;7
+#SI;Municipality of Lovrenc na Pohorju
+Lovrenc na Pohorju;46.541;15.392;20
+#SI;Municipality of Loški Potok
+Hrib-Loški Potok;45.707;14.617;4
+#SI;Municipality of Miklavž na Dravskem Polju
+Miklavž na Dravskem Polju;46.506;15.697;39
+#SI;Municipality of Naklo
+Podbrezje;46.300;14.283;8
+#SI;Municipality of Ormož
+Podgorci;46.429;16.064;5
+#SI;Municipality of Piran
+Portorož;45.514;13.592;29
+#SI;Municipality of Podlehnik
+Podlehnik;46.335;15.879;4
+#SI;Municipality of Podvelka
+Podvelka;46.588;15.328;3
+#SI;Municipality of Podčetrtek
+Podčetrtek;46.157;15.597;6
+#SI;Municipality of Poljčane
+Poljčane;46.314;15.578;12
+Zgornje Poljčane;46.303;15.582;9
+Spodnje Poljčane;46.315;15.590;6
+#SI;Municipality of Polzela
+Polzela;46.284;15.065;24
+Breg pri Polzeli;46.270;15.088;10
+Andraž nad Polzelo;46.325;15.092;8
+#SI;Municipality of Postojna
+Postojna;45.774;14.215;96
+#SI;Municipality of Ribnica na Pohorju
+Ribnica na Pohorju;46.535;15.273;4
+#SI;Municipality of Slovenska Bistrica
+Zgornja Polskava;46.426;15.612;12
+Spodnja Polskava;46.411;15.639;9
+#SI;Municipality of Tolmin
+Podbrdo;46.210;13.964;7
+#SI;Municipality of Tržič
+Podljubelj;46.412;14.275;8
+#SI;Municipality of Velika Polana
+Velika Polana;46.572;16.347;9
+#SI;Municipality of Videm
+Pobrežje;46.385;15.879;9
+#SI;Municipality of Žalec
+Pongrac;46.217;15.133;9
+#SI;Urban Municipality of Koper
+Pobegi;45.539;13.796;12
+#SI;Urban Municipality of Kranj
+Podreča;46.173;14.413;5
+#SI;Urban Municipality of Ptuj
+Podvinci;46.432;15.917;9
+#SI;Urban Municipality of Slovenj Gradec
+Podgorje;46.472;15.084;9
+#SI;Urban Municipality of Velenje
+Podkraj pri Velenju;46.352;15.089;8
+#SK;Banská Bystrica Region
+Poltár;48.431;19.794;52
+Podbrezová;48.809;19.526;38
+Polomka;48.852;19.852;30
+Poniky;48.712;19.293;16
+Podkonice;48.800;19.258;9
+#SK;Bratislava Region
+Plavecké Podhradie;48.486;17.257;7
+#SK;Košice Region
+Krásnohorské Podhradie;48.653;20.599;28
+Poproč;48.712;20.975;26
+Gemerská Poloma;48.717;20.483;19
+Poráč;48.884;20.724;10
+Poruba pod Vihorlátom;48.826;22.137;6
+#SK;Nitra Region
+Pohronský Ruskov;47.974;18.656;12
+Pohranice;48.331;18.179;11
+Poľný Kesov;48.165;18.067;7
+#SK;Prešov Region
+Spišské Podhradie;49.001;20.753;38
+Podhorany;49.240;20.480;31
+Podolínec;49.259;20.536;31
+#SK;Trenčín Region
+Horná Poruba;48.941;18.305;34
+Poruba;48.832;18.591;14
+Pobedim;48.650;17.801;11
+Košecké Podhradie;48.973;18.306;11
+Dolná Poruba;48.912;18.297;8
+Zemianske Podhradie;48.840;17.833;8
+#SK;Trnava Region
+Horná Potôň;48.039;17.490;21
+Orechová Potôň;48.017;17.538;17
+Popudinské Močidľany;48.779;17.216;10
+#SK;Žilina Region
+Oravská Polhora;49.527;19.441;40
+Oravský Podzámok;49.259;19.357;14
+Podvysoká;49.413;18.665;12
+Povina;49.312;18.810;11
+#SL;Southern Province
+Potoru;7.506;-11.479;49
+#SM;Chiesanuova
+Poggio di Chiesanuova;43.905;12.421;10
+#SN;Fatick
+Karang Poste;13.607;-16.424;146
+#SN;Saint-Louis
+Podor;16.649;-14.961;116
+Polel Diaoubé;15.267;-13.000;30
+#SN;Thies
+Poponguine;14.557;-17.114;87
+#SR;Para District
+Powakka;5.445;-55.080;19
+#SR;Wanica District
+Pontbuiten;5.788;-55.209;232
+#ST;São Tomé Island
+Agua Porca;0.331;6.711;20
+Porto Alegre;0.034;6.534;8
+Ponta Figo;0.346;6.544;6
+#TH;Chanthaburi
+Pong Nam Ron;12.905;102.264;89
+#TH;Mae Hong Son
+Sop Pong;19.519;98.260;0
+#TH;Nakhon Sawan
+Mae Poen;15.658;99.470;0
+#TH;Phayao
+Pong;19.149;100.275;144
+#TH;Phetchabun
+Wang Pong;16.341;100.793;0
+#TJ;Khatlon Province
+Panji Poyon;37.194;68.577;53
+#TN;Sousse Governorate
+Port el Kantaoui;35.892;10.594;60
+#TO;Tongatapu
+Popua;-21.153;-175.179;23
+#TR;Adana
+Pozantı;37.428;34.872;105
+Postkabasakal;37.488;35.666;5
+#TR;Ardahan
+Posof;41.511;42.729;29
+#TR;Elazığ
+Poyraz;38.686;39.023;2
+#TR;Istanbul
+Poyraz;41.206;29.134;9
+#TR;Kilis
+Polateli;36.841;37.144;0
+#TR;İzmir Province
+Poyracık;39.087;27.351;60
+#TZ;Arusha
+Poli;-3.361;36.818;96
+#UA;Cherkasy
+Ruska Poliana;49.417;31.920;78
+Polyanetske;48.702;30.211;13
+Pohreby;50.092;32.190;11
+Podilske;49.744;31.971;8
+#UA;Chernihiv Oblast
+Ponornytsia;51.726;32.853;23
+#UA;Chernivtsi
+Podvirne;48.298;26.620;24
+Podviryvka;48.320;26.786;23
+Pohorilivka;48.547;25.964;16
+Poliana;48.486;26.235;12
+Chotnyy Potik;48.557;26.035;10
+#UA;Crimea
+Yarkoye Pole;45.206;35.198;49
+Pobednoye;45.701;34.448;31
+Poshtove;44.835;33.962;31
+Zolotoye Pole;45.128;34.991;25
+Poltavka;45.351;34.184;19
+Pozharskoye;44.936;33.871;14
+Pochetnoye;45.995;33.766;12
+Krasnaya Polyana;45.482;32.938;10
+Yarkoye Pole;45.613;34.318;9
+Krasnaya Polyana;45.474;34.129;8
+#UA;Dnipropetrovsk
+Pokrovske;47.981;36.234;99
+Pokrovske;47.552;34.152;28
+Hrechani Pody;47.785;33.462;6
+Pokrovka;48.235;34.068;5
+#UA;Donetsk
+Yasna Polyana;48.744;37.528;22
+Popova Balka;47.809;38.291;21
+Pokrovske;47.050;37.467;18
+Pokrovske;48.624;38.143;13
+Svyato-Pokrovske;47.165;37.170;11
+Zelene Pole;47.827;36.623;6
+Pobyeda;47.979;38.809;6
+#UA;Ivano-Frankivsk
+Porohy;48.685;24.252;30
+Polianytsia;48.351;24.431;6
+#UA;Kharkiv
+Pokotylivka;49.913;36.175;100
+Podvirky;49.980;36.092;79
+Podoly;49.691;37.678;24
+#UA;Kherson
+Zaliznyi Port;46.123;32.299;15
+Podivka;46.656;33.816;5
+#UA;Khmelnytskyi
+Poninka;50.184;27.528;71
+Polski Filvarky;48.676;26.568;41
+#UA;Kirovohrad
+Podilskyi;48.504;32.280;867
+Pomichna;48.240;31.409;88
+Pobuzke;48.160;30.592;59
+Podorozhnie;49.049;33.067;17
+Pomichna;48.217;31.438;13
+Popelnaste;48.661;33.706;9
+Pokrovske;48.279;29.816;7
+Popivka;48.912;33.517;6
+#UA;Kyiv City
+Pozniaky;50.403;30.624;1044
+Podil;50.469;30.516;259
+Bilyche Pole;50.493;30.439;77
+Post-Volynskyi;50.417;30.428;59
+Pochayna;50.488;30.499;50
+#UA;Kyiv Oblast
+Pohreby;50.555;30.645;21
+Vita-Poshtova;50.319;30.381;16
+Polesian Quarter;51.522;30.761;15
+Polohy-Yanenky;49.956;31.729;7
+#UA;Luhansk
+Pokrovske;49.738;38.225;20
+#UA;Lviv
+Potelych;50.208;23.547;25
+Pomoriany;49.642;24.935;13
+Poltva;49.870;24.496;9
+#UA;Mykolaiv
+Mishkovo-Pohorilove;46.995;32.110;55
+Polihon;46.978;32.129;28
+Pokrovka;47.353;31.524;10
+Podillya;47.300;31.133;8
+Porichchya;47.386;31.117;7
+Poltavka;47.533;32.514;6
+Poltavka;47.879;30.756;5
+#UA;Odesa
+Podilsk;47.750;29.531;392
+Polyanetske;48.073;30.122;16
+Poniativka;46.904;30.170;9
+Nova Pokrovka;45.635;29.082;9
+Polezne;47.104;29.839;7
+Hanno-Pokrovka;47.137;30.479;7
+Pokrovka;47.582;30.367;6
+Poznanka Persha;47.925;29.938;6
+#UA;Poltava
+Podil;49.604;34.594;319
+Kamiani Potoky;48.979;33.527;37
+Popivka;49.452;35.178;33
+Pokrovske;49.644;34.133;24
+Pohreby;49.252;33.319;20
+Potoky;49.100;33.579;18
+Popivka;50.099;33.630;17
+Pokrovska Bahachka;49.861;33.149;14
+Veselyi Podil;49.596;33.259;12
+Pochaivka;50.132;32.559;9
+Popivka;49.972;34.578;9
+Poharshchyna;50.451;33.582;8
+Pohrebniaky;49.585;32.796;7
+Podil;49.670;33.882;7
+Povstyn;50.170;32.631;6
+Pokrovske;50.050;34.377;6
+Polohy;49.396;34.620;5
+Pokrovske;49.979;34.039;5
+#UA;Rivne Oblast
+Poznan;51.593;27.472;14
+Povcha;50.374;25.509;10
+Polytsi;51.266;26.060;0
+#UA;Sevastopol City
+Polyushko;44.742;33.589;20
+#UA;Sumy
+Popivka;51.234;33.114;43
+Popivka;50.500;35.451;11
+Pokrovka;50.802;35.382;8
+#UA;Ternopil
+Pochayiv;50.004;25.509;77
+Skala-Podilska;48.850;26.201;42
+Melnytsya-Podilska;48.608;26.167;37
+Zolotyi Potik;48.907;25.342;24
+#UA;Vinnytsia
+Pohrebyshche;49.485;29.260;96
+#UA;Volyn
+Hirka Polonka;50.683;25.267;30
+Polytsi;51.568;25.131;9
+Poromiv;50.752;24.084;8
+Pohulianka;51.821;25.117;6
+Povorsk;51.268;25.134;0
+#UA;Zakarpattia
+Ruske Pole;48.057;23.535;61
+Hlybokyi Potik;48.058;23.896;55
+Kosivska Poliana;48.005;24.111;42
+Poroshkovo;48.668;22.753;36
+Kobyletska Polyana;48.061;24.072;35
+Lypetska Poliana;48.331;23.359;30
+Poliana;48.621;22.967;27
+Turia Poliana;48.701;22.805;15
+Synevyrska Poliana;48.585;23.689;14
+Podishor;48.043;23.867;12
+Chornyi Potik;48.183;22.902;11
+Chornyi Potik;48.403;22.997;10
+Popovo;48.270;22.425;9
+Potochok;48.304;23.422;9
+Dovhe Pole;48.524;22.342;6
+#UA;Zaporizhzhia
+Poltavka;47.718;36.483;11
+Polianivka;46.742;35.083;6
+#UA;Zhytomyr Oblast
+Popilnia;49.953;29.453;61
+Polianka;50.258;27.688;17
+Poliske;50.904;28.538;9
+Potiivka;50.620;28.975;0
+#UG;Western Region
+Masindi Port;1.696;32.086;78
+#US;Alabama
+Point Clear;30.474;-87.919;21
+Powell;34.532;-85.895;10
+Holly Pond;34.174;-86.616;8
+West Point;34.239;-86.959;6
+#US;Alaska
+North Pole;64.751;-147.349;22
+Anchor Point;59.777;-151.831;19
+Sand Point;55.336;-160.501;11
+Point Hope;68.349;-166.735;7
+Point MacKenzie;61.360;-149.978;5
+#US;Arizona
+Three Points;32.077;-111.314;56
+Rock Point;36.718;-109.626;6
+#US;Arkansas
+Pocahontas;36.261;-90.971;64
+Pottsville;35.248;-93.049;31
+#US;California
+Portola Hills;33.679;-117.631;91
+Pollock Pines;38.762;-120.586;69
+East Porterville;36.057;-118.976;68
+Fruitridge Pocket;38.533;-121.456;58
+Portola Valley;37.384;-122.235;46
+Poplar-Cotton Center;36.056;-119.149;25
+Portola;39.810;-120.469;19
+Black Point-Green Point;38.115;-122.513;13
+Dollar Point;39.188;-120.100;12
+Point Reyes Station;38.069;-122.807;8
+West Point;38.399;-120.527;7
+Potrero;32.605;-116.613;7
+Potter Valley;39.322;-123.113;6
+#US;Colorado
+Ponderosa Park;39.408;-104.651;32
+Poncha Springs;38.513;-106.077;8
+#US;Connecticut
+Portland;41.573;-72.641;59
+Lake Pocotopaug;41.598;-72.510;34
+Poquonock Bridge;41.345;-72.025;17
+Groton Long Point;41.315;-72.008;5
+#US;Florida
+Port Saint Lucie;27.294;-80.350;1646
+Port Saint John;28.477;-80.789;123
+Kings Point;26.445;-80.140;122
+Lighthouse Point;26.276;-80.087;111
+Port Salerno;27.144;-80.201;101
+New Port Richey East;28.260;-82.693;100
+Pompano Beach Highlands;26.283;-80.107;72
+Boca Pointe;26.333;-80.159;41
+High Point;28.547;-82.525;37
+Port LaBelle;26.756;-81.405;35
+Port Saint Joe;29.812;-85.303;34
+Ponce Inlet;29.096;-80.937;32
+Tiger Point;30.379;-87.056;31
+Point Baker;30.690;-87.054;30
+Port Richey;28.272;-82.720;28
+El Portal;25.855;-80.193;25
+Sewall's Point;27.199;-80.202;21
+Polk City;28.183;-81.824;19
+Five Points;30.209;-82.637;13
+Pomona Park;29.500;-81.591;9
+Ponce de Leon;30.723;-85.937;5
+#US;Georgia
+Powder Springs;33.860;-84.684;148
+Port Wentworth;32.149;-81.163;76
+West Point;32.878;-85.183;37
+West Point;32.793;-83.807;32
+Union Point;33.616;-83.075;17
+Porterdale;33.575;-83.894;15
+Poulan;31.513;-83.788;8
+Portal;32.538;-81.932;6
+#US;Hawaii
+Ocean Pointe;21.311;-158.036;84
+Iroquois Point;21.328;-157.983;46
+Koloa-Poipu;21.894;-159.465;29
+Barbers Point Housing;21.321;-158.081;24
+Portlock;21.271;-157.707;17
+Po‘ipū;21.873;-159.449;13
+Pōhākupu;21.381;-157.752;9
+#US;Idaho
+Ponderay;48.305;-116.534;11
+Potlatch;46.922;-116.898;8
+#US;Illinois
+Portage Park;41.958;-87.765;648
+Pontiac;40.881;-88.630;118
+Posen;41.632;-87.681;60
+Pontoon Beach;38.732;-90.080;56
+Poplar Grove;42.368;-88.822;51
+Polo;41.986;-89.579;23
+Port Byron;41.606;-90.335;16
+Port Barrington;42.243;-88.202;15
+Camp Point;40.039;-91.069;11
+Pocahontas;38.828;-89.540;7
+Potomac;40.305;-87.801;7
+#US;Indiana
+Portland;40.434;-84.978;62
+Porter;41.616;-87.074;49
+Poseyville;38.170;-87.783;10
+#US;Iowa
+Polk City;41.771;-93.713;43
+Center Point;42.191;-91.785;25
+La Porte City;42.315;-92.192;23
+Postville;43.085;-91.568;21
+Pocahontas;42.736;-94.669;17
+Strawberry Point;42.684;-91.534;12
+West Point;40.717;-91.450;10
+Pomeroy;42.551;-94.684;6
+#US;Kansas
+Pomona;38.596;-95.454;10
+Pomona;38.608;-95.452;8
+#US;Kentucky
+West Point;38.000;-85.944;9
+Powderly;37.237;-87.159;7
+#US;Louisiana
+Fort Polk South;31.051;-93.216;90
+Ponchatoula;30.439;-90.441;71
+Port Allen;30.452;-91.210;51
+Church Point;30.403;-92.215;45
+Fort Polk North;31.103;-93.179;29
+Grand Point;30.061;-90.753;25
+Poydras;29.869;-89.889;24
+Port Barre;30.560;-91.954;21
+Port Sulphur;29.480;-89.694;18
+Port Vincent;30.334;-90.850;7
+#US;Maine
+Poland;44.061;-70.394;53
+Porter;43.796;-70.933;15
+Kittery Point;43.083;-70.710;10
+New Portland;44.884;-70.097;8
+#US;Maryland
+Chesapeake Ranch Estates-Drum Point;38.350;-76.419;115
+Poolesville;39.146;-77.417;52
+Fells Point;39.283;-76.593;51
+Pocomoke City;38.076;-75.568;41
+Upper Fells Point;39.288;-76.589;40
+Poppleton;39.291;-76.633;29
+Locust Point;39.269;-76.592;29
+Drum Point;38.327;-76.426;27
+Potomac Park;39.612;-78.806;25
+Point of Rocks;39.276;-77.539;15
+North Roland Park/Poplar Hill;39.367;-76.640;14
+Potomac Heights;38.609;-77.141;11
+Locust Point Industrial Area;39.268;-76.592;10
+Piney Point;38.142;-76.507;9
+Port Deposit;39.605;-76.115;7
+Pomfret;38.577;-77.031;5
+#US;Massachusetts
+Jeffries Point;42.365;-71.033;88
+Yarmouth Port;41.702;-70.249;53
+Dennis Port;41.658;-70.129;32
+Pocasset;41.686;-70.616;29
+Harwich Port;41.667;-70.079;16
+#US;Michigan
+Grosse Pointe Park;42.376;-82.937;112
+Grosse Pointe Farms;42.409;-82.892;92
+Grosse Pointe;42.386;-82.912;52
+Portland;42.869;-84.903;39
+Grosse Pointe Shores;42.437;-82.877;27
+Potterville;42.629;-84.739;26
+Stony Point;42.497;-85.427;18
+Stony Point;41.941;-83.265;17
+Port Austin;44.046;-82.994;6
+Port Sanilac;43.431;-82.542;6
+#US;Minnesota
+Breezy Point;46.590;-94.220;24
+Ponemah;48.021;-94.914;7
+#US;Mississippi
+Moss Point;30.412;-88.534;137
+West Point;33.608;-88.650;110
+Pontotoc;34.248;-88.999;59
+Poplarville;30.840;-89.534;30
+Port Gibson;31.961;-90.984;14
+Friars Point;34.371;-90.638;11
+Polkville;32.194;-89.693;8
+Big Point;30.587;-88.482;6
+#US;Missouri
+Castle Point;38.758;-90.248;40
+Portageville;36.425;-89.700;31
+Potosi;37.936;-90.788;26
+Rock Port;40.411;-95.517;12
+Hawk Point;38.971;-91.131;7
+Polo;39.552;-94.041;5
+Camden Point;39.453;-94.742;5
+Indian Point;36.628;-93.344;5
+Pomona;36.867;-91.914;5
+#US;Montana
+Polson;47.694;-114.163;47
+Wolf Point;48.091;-105.641;28
+Poplar;48.113;-105.198;9
+#US;Nebraska
+West Point;41.842;-96.709;34
+Ponca;42.562;-96.706;9
+#US;New Jersey
+Pompton Lakes;41.005;-74.291;112
+Somers Point;39.318;-74.595;107
+Carneys Point;39.711;-75.470;74
+Pomona;39.478;-74.575;71
+Point Pleasant Beach;40.091;-74.048;46
+Port Monmouth;40.430;-74.098;38
+Port Reading;40.565;-74.260;37
+Upper Pohatcong;40.677;-75.156;18
+Port Norris;39.246;-75.035;14
+Port Republic;39.521;-74.486;11
+#US;New Mexico
+Portales;34.186;-103.334;120
+Pojoaque;35.893;-106.023;19
+Ponderosa Pine;34.977;-106.324;12
+#US;New York
+College Point;40.788;-73.846;273
+Hunts Point;40.813;-73.884;272
+Port Richmond;40.633;-74.137;155
+Rocky Point;40.953;-72.925;140
+Stony Point;41.230;-73.987;121
+Potsdam;44.670;-74.981;97
+Port Jervis;41.375;-74.693;86
+Port Jefferson;40.946;-73.069;78
+Port Jefferson Station;40.925;-73.047;78
+West Point;41.391;-73.956;68
+Kings Point;40.820;-73.735;51
+Pound Ridge;41.209;-73.575;51
+Blue Point;40.744;-73.035;48
+Portland;42.380;-79.468;47
+Rockaway Point;40.561;-73.915;41
+Port Ewen;41.905;-73.976;35
+Port Washington North;40.845;-73.702;32
+Pomona;41.167;-74.043;31
+Sands Point;40.852;-73.719;28
+Rouses Point;44.994;-73.365;22
+Painted Post;42.162;-77.094;20
+Port Morris;40.801;-73.910;20
+Crown Point;43.950;-73.437;19
+Port Dickinson;42.133;-75.896;16
+Port Byron;43.035;-76.624;12
+Point Lookout;40.592;-73.581;12
+Port Henry;44.048;-73.460;11
+Poestenkill;42.690;-73.565;11
+Portville;42.039;-78.341;10
+Poquott;40.951;-73.084;9
+Whitney Point;42.329;-75.968;9
+Sodus Point;43.272;-76.989;9
+Port Leyden;43.583;-75.345;7
+#US;North Carolina
+Pope Air Force Base (historical);35.171;-79.010;77
+Polkton;35.008;-80.201;35
+Rocky Point;34.435;-77.888;16
+Stony Point;35.863;-81.047;13
+Cedar Point;34.688;-77.072;13
+Five Points;35.017;-79.361;7
+Polkville;35.418;-81.643;5
+#US;North Dakota
+Portland;47.498;-97.370;6
+#US;Ohio
+Powell;40.158;-83.075;130
+Portage Lakes;41.007;-81.527;70
+Port Clinton;41.512;-82.938;60
+South Point;38.418;-82.586;39
+West Portsmouth;38.758;-83.029;31
+Poland;41.024;-80.615;25
+Sugarcreek Police Dept;40.503;-81.642;22
+Five Points;39.569;-84.193;18
+Pomeroy;39.028;-82.034;18
+Commercial Point;39.768;-83.057;16
+Powhatan Point;39.860;-80.815;16
+Russells Point;40.471;-83.893;14
+Rocky Fork Point;39.191;-83.491;6
+Port Washington;40.328;-81.521;6
+Middle Point;40.856;-84.447;6
+#US;Oklahoma
+Poteau;35.054;-94.624;87
+Pocola;35.231;-94.478;40
+Shady Point;35.130;-94.659;10
+Pond Creek;36.669;-97.801;9
+Porum;35.356;-95.266;7
+Porter;35.871;-95.522;6
+#US;Oregon
+Eagle Point;42.473;-122.803;89
+North Portland;45.610;-122.703;70
+Myrtle Point;43.065;-124.139;25
+Port Orford;42.746;-124.497;11
+Powers;42.883;-124.073;7
+#US;Pennsylvania
+Port Richmond;39.993;-75.100;276
+Pottstown;40.245;-75.650;227
+Point Breeze;39.933;-75.178;170
+Pottsville;40.686;-76.195;138
+Poplar;39.965;-75.154;44
+Port Vue;40.336;-79.870;37
+Pottsgrove;40.265;-75.612;35
+Mount Pocono;41.122;-75.365;31
+Portage;40.389;-78.672;25
+Port Allegany;41.811;-78.280;21
+South Pottstown;40.240;-75.651;21
+Port Carbon;40.696;-76.169;18
+Pocono Pines;41.107;-75.454;14
+Point Marion;39.739;-79.899;11
+Pocono Ranch Lands;41.165;-74.952;11
+Pocono Springs;41.275;-75.411;9
+Port Royal;40.533;-77.386;9
+Pocono Mountain Lake Estates;41.081;-75.696;8
+Pocono Mountain Lake Estates;41.155;-74.960;8
+Polk;41.367;-79.929;8
+Port Trevorton;40.707;-76.866;8
+Port Matilda;40.800;-78.054;6
+Portland;40.923;-75.097;5
+#US;Rhode Island
+Portsmouth;41.602;-71.250;178
+#US;South Carolina
+Port Royal;32.379;-80.693;121
+Powdersville;34.792;-82.493;76
+Shell Point;32.789;-80.107;28
+Shell Point;32.373;-80.750;23
+#US;South Dakota
+Elk Point;42.683;-96.684;21
+Porcupine;43.240;-102.331;11
+#US;Tennessee
+Portland;36.582;-86.516;123
+Powells Crossroads;35.190;-85.486;13
+#US;Texas
+Port Neches;29.991;-93.959;128
+Port Lavaca;28.615;-96.626;124
+Post;33.191;-101.379;53
+Port Isabel;26.073;-97.209;50
+Morgans Point Resort;31.148;-97.463;42
+Pilot Point;33.397;-96.961;41
+Port Aransas;27.834;-97.061;40
+Wills Point;32.709;-96.008;35
+Poteet;29.041;-98.568;34
+Piney Point Village;29.760;-95.517;34
+Oak Point;33.190;-96.992;33
+Potosi;32.329;-99.656;30
+Pottsboro;33.759;-96.669;22
+Poth;29.070;-98.082;22
+Porter Heights;30.152;-95.322;17
+Ponder;33.183;-97.287;15
+Seven Points;32.320;-96.213;14
+South Point;25.869;-97.384;14
+Port O'Connor;28.448;-96.406;13
+Powderly;33.811;-95.524;12
+Point Venture;30.379;-97.996;9
+Point;32.932;-95.871;8
+Point Comfort;28.680;-96.560;7
+Post Oak Bend City;32.632;-96.314;7
+Pointblank;30.746;-95.213;6
+#US;Utah
+West Point;41.118;-112.084;103
+#US;Vermont
+Pownal;42.766;-73.236;35
+Poultney;43.517;-73.236;16
+Island Pond;44.815;-71.880;8
+#US;Virginia
+Poquoson;37.122;-76.346;121
+Gloucester Point;37.254;-76.497;94
+Potomac Mills;38.646;-77.294;56
+West Point;37.532;-76.796;33
+Pound;37.124;-82.601;10
+Powhatan;37.542;-77.919;0
+#US;Washington
+Port Orchard;47.540;-122.636;136
+Poulsbo;47.736;-122.647;100
+Port Townsend;48.117;-122.761;93
+Picnic Point;47.881;-122.328;88
+East Port Orchard;47.523;-122.624;59
+Port Hadlock-Irondale;48.033;-122.785;36
+Port Angeles East;48.107;-123.372;30
+Erlands Point-Kitsap Lake;47.597;-122.702;29
+Port Ludlow;47.925;-122.683;26
+Smokey Point;48.152;-122.183;16
+Rocky Point;47.593;-122.668;16
+Pomeroy;46.475;-117.603;14
+Point Roberts;48.985;-123.078;13
+Browns Point;47.300;-122.441;12
+Yarrow Point;47.646;-122.217;11
+Dash Point;47.319;-122.427;9
+Priest Point;48.037;-122.251;8
+#US;West Virginia
+Point Pleasant;38.845;-82.137;43
+Poca;38.472;-81.814;10
+Powellton;38.099;-81.324;6
+#US;Wisconsin
+Port Washington;43.387;-87.876;116
+Portage;43.539;-89.463;104
+Fox Point;43.158;-87.902;68
+Mineral Point;42.860;-90.180;25
+Poynette;43.390;-89.403;25
+Port Edwards;44.351;-89.865;17
+Wind Point;42.784;-87.766;17
+Powers Lake;42.554;-88.295;16
+Potter Lake;42.822;-88.349;11
+Portland;43.769;-90.858;11
+Potosi;42.689;-90.712;7
+Poplar;46.584;-91.799;6
+Polonia;44.570;-89.413;5
+#US;Wyoming
+Powell;44.754;-108.757;65
+#UY;Paysandú Department
+Porvenir;-32.393;-57.970;12
+Estación Porvenir;-32.371;-57.854;11
+#UY;Tacuarembó Department
+San Gregorio de Polanco;-32.617;-55.833;34
+#UZ;Namangan
+Pop Shahri;40.876;71.102;0
+#UZ;Qashqadaryo
+Po‘loti;39.034;65.729;73
+#VC;Grenadines Parish
+Port Elizabeth;13.011;-61.235;8
+#VU;Sanma
+Port-Olry;-15.042;167.073;13
+#XK;Gjakova
+Pozhar;42.537;20.351;7
+Lluka e Poshtme;42.546;20.336;7
+#XK;Mitrovica
+Zubin Potok;42.914;20.690;149
+#YT;Chirongui
+Poroani;-12.892;45.141;23
+#ZA;Eastern Cape
+Port Saint John’s;-31.623;29.545;59
+#ZA;Gauteng
+Poortje;-26.460;27.767;134
+#ZA;KwaZulu-Natal
+Port Edward;-31.051;30.228;69
+Pongola;-27.378;31.619;17
+#ZA;Mpumalanga
+Kriel Power Station;-26.275;29.172;19
+#ZA;North West
+Pomfret;-25.816;23.524;23
+#ZA;Northern Cape
+Pofadder;-29.128;19.395;33
+Port Nolloth;-29.252;16.870;0
+#ZA;Western Cape
+Porterville;-33.018;18.993;85
+
+poleumosa;Formosa;AR
+pormosa;Formosa;AR
+po si;Perth;AU
+poberezh e solnechnogo berega;Sunshine Coast;AU
+poulpoudeva;Plovdiv;BG
+porta nova;Porto-Novo;BJ
+porto neuvo;Porto-Novo;BJ
+porto nobo;Porto-Novo;BJ
+porto novas;Porto-Novo;BJ
+portonovo;Porto-Novo;BJ
+portus novus;Porto-Novo;BJ
+poto novo;Porto-Novo;BJ
+poleutonobo;Porto-Novo;BJ
+porato novo;Porto-Novo;BJ
+porto novho;Porto-Novo;BJ
+porutonobo;Porto-Novo;BJ
+poti;Teresina;BR
+poleutalleja;Fortaleza;BR
+porto alegri;Porto Alegre;BR
+porto alenkre;Porto Alegre;BR
+porto de sao francisco dos casaes;Porto Alegre;BR
+porto alegro;Porto Alegre;BR
+portu alegre;Porto Alegre;BR
+portu alegri;Porto Alegre;BR
+portu alegry;Porto Alegre;BR
+portualegri;Porto Alegre;BR
+portus alacer;Porto Alegre;BR
+poleutuallegeuli;Porto Alegre;BR
+porato alegare;Porto Alegre;BR
+ponta grosa;Ponta Grossa;BR
+pon ta krx s sa;Ponta Grossa;BR
+potiguara;Novo Hamburgo;BR
+poseudu iguasu;Foz do Iguaçu;BR
+porto vel o;Porto Velho;BR
+porto veljas;Porto Velho;BR
+porto velo;Porto Velho;BR
+porto velyo;Porto Velho;BR
+portu vel ju;Porto Velho;BR
+portu velju;Porto Velho;BR
+poleutubellyu;Porto Velho;BR
+por tu wel yu;Porto Velho;BR
+porato velo;Porto Velho;BR
+porto bhel ho;Porto Velho;BR
+porto vel ho;Porto Velho;BR
+port de kindu;Kindu;CD
+port empain;Kindu;CD
+poma;Boma;CD
+po inta noyara;Pointe-Noire;CG
+ponta nu ara;Pointe-Noire;CG
+powantonowaru;Pointe-Noire;CG
+poyenta noyara;Pointe-Noire;CG
+port montt;Puerto Montt;CL
+portus monttii;Puerto Montt;CL
+pouerto mont;Puerto Montt;CL
+porato monta;Puerto Montt;CL
+po san chhi;Baoshan;CN
+pootung;Pudong;CN
+pocan;Foshan;CN
+posan si;Foshan;CN
+po cou;Bozhou;CN
+po hsien;Bozhou;CN
+pochow;Bozhou;CN
+pok chiu chhi;Bozhou;CN
+po se;Baise;CN
+poseh;Baise;CN
+po teng chhi;Baoding;CN
+pokwan;Shangyu;CN
+popajan;Popayán;CO
+pokotta;Bogotá;CO
+ponce;Arroyo Naranjo;CU
+portov ekho;Portoviejo;EC
+portovjechas;Portoviejo;EC
+poleutobieho;Portoviejo;EC
+poratovi ejo;Portoviejo;EC
+portobhiyejo;Portoviejo;EC
+portovi ejo;Portoviejo;EC
+porutobieho;Portoviejo;EC
+poli is ramantan;Al ‘Āshir min Ramaḑān;EG
+portsaint;Port Said;EG
+porto said;Port Said;EG
+ponto de valjeko;Puente de Vallecas;ES
+pompaelo;Pamplona;ES
+portus namnetus;Nantes;FR
+porto;Bordeaux;FR
+porchemue;Portsmouth;GB
+portsmut;Portsmouth;GB
+portus ostium;Portsmouth;GB
+pocheumeoseu;Portsmouth;GB
+portasmatha;Portsmouth;GB
+potsumasu;Portsmouth;GB
+poll a ghruthain;Liverpool;GB
+pole tes gouatemalas;Guatemala City;GT
+podepe;Port-de-Paix;HT
+podpe;Port-de-Paix;HT
+por de pe;Port-de-Paix;HT
+port paix;Port-de-Paix;HT
+porto da paz;Port-de-Paix;HT
+poleudeupe;Port-de-Paix;HT
+porudope;Port-de-Paix;HT
+port o prens;Port-au-Prince;HT
+port o prehns;Port-au-Prince;HT
+port o prins;Port-au-Prince;HT
+porto principe;Port-au-Prince;HT
+portoprensa;Port-au-Prince;HT
+portoprinco;Port-au-Prince;HT
+portus principis;Port-au-Prince;HT
+potoprens;Port-au-Prince;HT
+poleutopeulaengseu;Port-au-Prince;HT
+porata o prainsa;Port-au-Prince;HT
+port o pirins;Port-au-Prince;HT
+porta a prinsa;Port-au-Prince;HT
+porta au prinsa;Port-au-Prince;HT
+porta o prinsa;Port-au-Prince;HT
+porutopuransu;Port-au-Prince;HT
+poerwakerta;Purwokerto;ID
+poerwokerto;Purwokerto;ID
+pontijanak;Pontianak;ID
+pontianag;Pontianak;ID
+port numbay;Jayapura;ID
+port numbaj;Jayapura;ID
+pournia;Purnia;IN
+poona;Pune;IN
+poune;Pune;IN
+pondicero;Puducherry;IN
+pondicheri;Puducherry;IN
+pondicherri;Puducherry;IN
+pondicherry;Puducherry;IN
+pondichery;Puducherry;IN
+pondiseri;Puducherry;IN
+pondisheri;Puducherry;IN
+ponducherry;Puducherry;IN
+pondy;Puducherry;IN
+poudhucherry;Puducherry;IN
+pondiceri;Puducherry;IN
+porivali;Borivli;IN
+popal;Bhopal;IN
+po luo duo bu er;Bharatpur;IN
+port comorao;Bandar Abbas;IR
+po bi;Kasukabe;JP
+port florence;Kisumu;KE
+port laoti;Kenitra;MA
+port lyautey;Kenitra;MA
+podgairitse;Podgorica;ME
+podgoricja;Podgorica;ME
+podgorico;Podgorica;ME
+podgorika;Podgorica;ME
+podgoritsa;Podgorica;ME
+podgoritza;Podgorica;ME
+podgorytsa;Podgorica;ME
+podqoritsa;Podgorica;ME
+podugorica;Podgorica;ME
+pontnkoritsa;Podgorica;ME
+podagorika;Podgorica;ME
+podeugolicha;Podgorica;ME
+podogoritsua;Podgorica;ME
+potkorikka;Podgorica;ME
+pouempla;Puebla;MX
+port of mexico;Coatzacoalcos;MX
+pole tou mexikou;Mexico City;MX
+pouerto valarta;Puerto Vallarta;MX
+porto vallarta;Puerto Vallarta;MX
+port kelang;Klang;MY
+porto amelia;Pemba;MZ
+port harkortas;Port Harcourt;NG
+port harkurt;Port Harcourt;NG
+port kharkurt;Port Harcourt;NG
+port xarcourt;Port Harcourt;NG
+port kharkort;Port Harcourt;NG
+porata harakorata;Port Harcourt;NG
+porta harakorta;Port Harcourt;NG
+poteuhakeoteu;Port Harcourt;NG
+potohakoto;Port Harcourt;NG
+pokara;Pokhara;NP
+pokhar;Pokhara;NP
+pokhra;Pokhara;NP
+pokkhara;Pokhara;NP
+pokala;Pokhara;NP
+pokh ra;Pokhara;NP
+pokkara;Pokhara;NP
+po luo duo bu er;Bharatpur;NP
+pole tou panama;Panama City;PA
+po moresbi;Port Moresby;PG
+port moresmpi;Port Moresby;PG
+port morsbi;Port Moresby;PG
+port moresbo;Port Moresby;PG
+portmorsbi;Port Moresby;PG
+portus moresbiensis;Port Moresby;PG
+pot mosbi;Port Moresby;PG
+porata moraisabi;Port Moresby;PG
+porta moresbi;Port Moresby;PG
+poteumoleujeubi;Port Moresby;PG
+potomoresubi;Port Moresby;PG
+po tsu nam;Poznań;PL
+posen;Poznań;PL
+posnania;Poznań;PL
+possen;Poznań;PL
+poznon;Poznań;PL
+po en;Poznań;PL
+pocunan;Poznań;PL
+pojeunan;Poznań;PL
+pojhnana;Poznań;PL
+pozanana;Poznań;PL
+pozunan;Poznań;PL
+portorico;San Juan;PR
+portu;Porto;PT
+porato;Porto;PT
+poruto;Porto;PT
+podgoria;Iaşi;RO
+port sodan;Port Sudan;SD
+port szudan;Port Sudan;SD
+port soudan;Port Sudan;SD
+porto sudan;Port Sudan;SD
+porto sudao;Port Sudan;SD
+porata sudana;Port Sudan;SD
+porta sudana;Port Sudan;SD
+poteusudan;Port Sudan;SD
+potosudan;Port Sudan;SD
+ponggol;Punggol;SG
+ponkol;Punggol;SG
+posonium;Bratislava;SK
+pozsony;Bratislava;SK
+poltoratsk;Ashgabat;TM
+pordonnium;Adıyaman;TR
+poli tis zanzivaris;Zanzibar;TZ
+pol tova;Poltava;UA
+poltav;Poltava;UA
+poltawa;Poltava;UA
+po tawa;Poltava;UA
+poltaba;Poltava;UA
+poltarbar;Poltava;UA
+porutavua;Poltava;UA
+porkopolis;Cincinnati;US
+poteuwoseu;Fort Worth;US
+post miami;Fort Wayne;US
+poteuwein;Fort Wayne;US
+po su tun;Boston;US
+pokekona;Boston;US
+powles hook;Jersey City;US
+port lawrence;Toledo;US
+pontaena;Fontana;US
+poyci;Boise;US
+portlant;Portland;US
+portlend;Portland;US
+port land;Portland;US
+portalainda;Portland;US
+portalanda;Portland;US
+poteullaendeu;Portland;US
+potorando;Portland;US
+port woodrow;Anchorage;US
+port elisabeth;Gqeberha;ZA
+port elizabet;Gqeberha;ZA
+port elizampeth;Gqeberha;ZA
+port ehlizabet;Gqeberha;ZA
+portelizabeta;Gqeberha;ZA
+porto elizabeth;Gqeberha;ZA
+portus elisabethae;Gqeberha;ZA
+porta elijhabetha;Gqeberha;ZA
+porta elizabetha;Gqeberha;ZA
+poteuellijabeseu;Gqeberha;ZA
+polokouane;Polokwane;ZA
+polokvane;Polokwane;ZA
+polakvani;Polokwane;ZA
+pollokwane;Polokwane;ZA
+polokavane;Polokwane;ZA
+polokoyane;Polokwane;ZA
+porokuwane;Polokwane;ZA
+port natal;Durban;ZA

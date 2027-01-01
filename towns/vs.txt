@@ -1,0 +1,22 @@
+#BY;Grodnenskaya
+Vselyub;53.721;25.799;6
+#CZ;Central Bohemia
+Všetaty;50.282;14.593;25
+Všenory;49.929;14.304;17
+Všechlapy;50.221;15.028;6
+Všejany;50.255;14.954;6
+#CZ;Hradec Králové Region
+Všestary;50.257;15.760;15
+#CZ;Liberec Region
+Všelibice;50.646;14.951;5
+#CZ;Olomouc Region
+Všechovice;49.463;17.758;9
+#CZ;Plzeň Region
+Všeruby;49.842;13.229;10
+Všeruby;49.341;12.983;9
+#CZ;South Bohemian Region
+Všemyslice;49.217;14.358;10
+#CZ;Zlín
+Všemina;49.281;17.877;11
+Lhota u Vsetína;49.305;17.958;7
+

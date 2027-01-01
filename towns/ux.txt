@@ -1,0 +1,17 @@
+#DE;Rheinland-Pfalz
+Üxheim;50.350;6.750;14
+#FR;Bourgogne-Franche-Comté
+Uxeau;46.663;4.025;6
+Luthenay-Uxeloup;46.851;3.266;6
+#FR;Grand Est
+Uxegney;48.197;6.370;19
+#FR;Hauts-de-France
+Uxem;51.022;2.484;11
+#MX;Hidalgo
+Uxdejhé;20.581;-99.666;8
+#MX;San Luis Potosí
+Uxtuapan;21.363;-98.975;6
+#US;Massachusetts
+Uxbridge;42.077;-71.630;126
+
+uxan;Wuhan;CN

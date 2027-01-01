@@ -1,0 +1,54 @@
+#AM;Kotayk
+Bjni;40.454;44.648;29
+#DK;Central Jutland
+Bjerringbro;56.378;9.661;74
+#DK;South Denmark
+Sønder Bjert;55.453;9.567;23
+#DK;Zealand
+Bjæverskov;55.458;12.037;33
+#NO;Akershus
+Bjørkelangen;59.884;11.564;23
+#NO;Finnmark
+Bjørnevatn;69.667;29.987;25
+#NO;Nordland
+Bjerkvik;68.549;17.557;11
+#SE;Dalarna
+Bjursås;60.737;15.453;20
+Björbo;60.459;14.716;7
+#SE;Gävleborg
+Björke;60.767;17.200;7
+#SE;Jämtland
+Björnänge;63.383;13.133;6
+#SE;Norrbotten
+Björkskatan;65.614;22.177;44
+#SE;Skåne
+Bjuv;56.084;12.919;106
+Bjärred;55.717;13.017;98
+Bjärnum;56.290;13.711;28
+Björnås;56.125;12.965;8
+#SE;Södermanland
+Björnlunda;59.065;17.159;8
+#SE;Uppsala
+Björklinge;60.030;17.552;32
+#SE;Värmland
+Björneborg;59.241;14.249;12
+#SE;Västerbotten
+Bjurholm;63.930;19.214;10
+Björkvik;65.500;15.567;5
+#SE;Västernorrland
+Bjästa;63.200;18.500;18
+#SE;Västra Götaland
+Björkö;57.732;11.679;15
+Björboholm;57.871;12.325;10
+Björketorp;57.426;12.525;5
+
+bjornabi;Burnaby;CA
+bjsaray;Begusarai;IN
+bjoergvin;Bergen;NO
+bjorgvin;Bergen;NO
+bjalistok;Białystok;PL
+bjelostock;Białystok;PL
+bjolystok;Białystok;PL
+bjo ystok;Białystok;PL
+bjalgrad;Belgrade;RS
+bjelgorod;Belgorod;RU

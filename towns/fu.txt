@@ -1,0 +1,930 @@
+#AE;Dubai
+Al Furjan;25.027;55.146;260
+#AL;Dibër County
+Fushë-Muhurr;41.680;20.331;0
+Fushë-Lurë;41.806;20.232;0
+Fushë-Çidhnë;41.761;20.341;0
+Fushë-Bulqizë;41.522;20.282;0
+#AL;Elbasan County
+Labinot-Fushë;41.141;20.146;0
+Funarë;41.196;20.060;0
+#AL;Lezhë County
+Fushëkuqe;41.650;19.620;0
+#AL;Shkodër County
+Fushë-Arrëz;42.062;20.017;24
+Grudë-Fushë;42.162;19.497;0
+#AO;Bengo
+Funda;-8.844;13.548;0
+#AO;Uíge
+Cuilo Futa;-6.425;15.729;0
+#AR;Santa Fe
+Funes;-32.916;-60.810;148
+#AS;Western District
+Futiga;-14.353;-170.754;7
+#AT;Carinthia
+Fürnitz;46.562;13.817;15
+#AT;Lower Austria
+Furth bei Göttweig;48.374;15.614;17
+Furth an der Triesting;47.973;15.973;3
+#AT;Salzburg
+Fuschl am See;47.800;13.300;17
+Zeller-Fusch;47.228;12.825;5
+#AT;Styria
+Fürstenfeld;47.050;16.083;67
+Fünfing bei Sankt Ruprecht an der Raab;47.138;15.660;9
+Loipersdorf bei Fürstenfeld;47.000;16.100;7
+Altenmarkt bei Fürstenfeld;47.066;16.048;6
+Dietersdorf bei Fürstenfeld;47.022;16.099;5
+#AT;Tyrol
+Fulpmes;47.152;11.349;32
+Fügen;47.347;11.849;27
+Fügenberg;47.352;11.842;8
+#AT;Vienna
+Fünfhaus;48.196;16.318;764
+#AT;Vorarlberg
+Fußach;47.479;9.663;41
+#AU;New South Wales
+Fullerton Cove;-32.840;151.838;6
+#AU;South Australia
+Fulham Gardens;-34.915;138.513;61
+Fullarton;-34.951;138.629;43
+Fulham;-34.927;138.514;26
+#AU;Victoria
+Fulham;-38.100;146.983;10
+#AU;Western Australia
+Furnissdale;-32.559;115.760;10
+#AZ;Şǝmkir
+Fuzuli;40.821;46.132;8
+#BE;Wallonia
+Fumal;50.587;5.183;6
+#BR;Minas Gerais
+Córrego Fundo;-20.449;-45.555;61
+Funilândia;-19.367;-44.056;47
+#BR;Pará
+Furo das Marinhas;-1.170;-48.335;7
+#BR;Rio Grande do Sul
+Barra Funda;-27.923;-53.039;25
+#BR;Santa Catarina
+Residência Fuck;-26.710;-50.288;7
+#BR;São Paulo
+Barra Funda;-23.521;-46.674;334
+#CA;Alberta
+Fulton Place;53.546;-113.425;22
+#CA;New Brunswick
+Fundy Albert;45.803;-64.660;61
+Fundy-St. Martins;45.408;-65.439;52
+Fundy Heights;45.252;-66.072;23
+Fundy Shores;45.167;-66.392;20
+Fundy Bay;44.741;-66.760;12
+#CA;Quebec
+Saint-Fulgence;48.450;-70.899;21
+#CH;Basel-Landschaft
+Füllinsdorf;47.507;7.731;44
+#CH;Solothurn
+Fulenbach;47.271;7.831;15
+#CH;Valais
+Fully;46.139;7.115;59
+#CH;Zurich
+Wädenswil / Untermosen-Fuhr;47.228;8.663;20
+#CL;Los Lagos Region
+Futaleufú;-43.185;-71.867;23
+#CL;Los Ríos Region
+Futrono;-40.130;-72.385;137
+#CN;Anhui
+Fuxi;30.002;118.214;0
+Funan Chengguanzhen;32.637;115.615;0
+Fuyu;30.150;116.117;0
+Fuxing;29.906;116.414;0
+Fuling;30.139;118.728;0
+Fu’e;29.907;118.374;0
+Fengyang Fuchengzhen;32.880;117.545;0
+#CN;Chongqing
+Fulu;29.608;106.135;136
+Fuguo;29.699;106.047;122
+Fushou;29.272;107.074;80
+Fuping;30.772;107.880;56
+Fusheng;29.647;106.792;0
+#CN;Fujian
+Fuxi;27.190;119.824;0
+Fushi;24.837;116.919;0
+Fuling;27.895;118.641;0
+Fukou;26.449;117.690;0
+Fukou;25.763;118.468;0
+Futian;25.265;117.613;0
+Fuquan;25.841;118.883;0
+#CN;Gansu
+Fucheng;35.373;103.706;0
+Fulilu;36.102;103.616;0
+#CN;Guangdong
+Futian;22.522;114.056;110
+Futian Residential District;22.525;114.065;79
+Fuhua;22.588;113.891;71
+Fubao;22.519;114.048;67
+Fuyongzhen;22.668;113.814;40
+Fuxing;24.127;115.720;0
+Fuyang;23.575;116.585;0
+Fuxi;25.218;113.858;0
+Futian;23.217;113.956;0
+Futang;24.400;112.097;0
+Fushan;23.854;116.885;0
+Fusha;22.662;113.345;0
+Fulin;22.662;111.896;0
+Fucheng;24.100;115.232;0
+Fubin;23.845;116.857;0
+Fucheng;20.923;110.095;0
+Fucheng;23.644;115.162;0
+Fucheng;22.783;111.570;0
+#CN;Guangxi
+Fusui;22.639;107.907;0
+Fuchuan;24.814;111.291;0
+#CN;Guizhou
+Fuyang;28.533;107.743;0
+Fuxing;27.996;107.611;0
+Fuxing;28.093;107.887;0
+#CN;Hainan
+Fushan;19.836;109.926;0
+Fulong;19.324;109.455;0
+Fuwen;19.551;110.255;0
+#CN;Hebei
+Fuping;38.850;114.193;0
+Funing;39.884;119.236;0
+Fucheng;37.868;116.160;0
+Fuxing;36.629;114.456;0
+#CN;Heilongjiang
+Furao;47.414;125.545;0
+Fuqiang;47.475;125.792;0
+Fulu;47.643;124.677;0
+Fuhai;47.870;124.855;0
+Fula’erji;47.209;123.629;0
+Fujiang;46.033;127.456;0
+Fumin;47.154;126.713;0
+Fulu;44.936;130.581;0
+#CN;Henan
+Fugou;34.060;114.395;0
+Fudian;33.932;112.356;0
+Fuzhuang;32.959;113.479;0
+#CN;Hubei
+Futianhe;31.477;115.094;0
+Fushui;31.336;113.692;0
+Fujiayan;30.310;110.479;0
+Fuchang;30.101;113.153;0
+Fuhe;31.510;113.566;0
+Fushan;29.866;114.311;0
+Futu;29.905;115.082;0
+Fuchi;29.855;115.438;0
+Fuzihe;30.958;115.025;0
+Futiansi;29.899;113.079;0
+Fujia;32.140;113.253;0
+#CN;Hunan
+Fuxing;28.637;109.564;0
+Fuxingchang;29.834;111.846;0
+Fuzhiping;28.896;109.923;0
+Furongqiao;29.514;110.300;0
+Futang;25.559;111.599;0
+Furong Beilu;28.237;112.981;0
+#CN;Inner Mongolia
+Fuxing;48.199;123.257;0
+#CN;Jiangsu
+Fudong;32.719;120.558;0
+Fuqiao;31.604;121.207;0
+Fu’an;32.678;120.474;0
+#CN;Jiangxi
+Futian;29.268;114.959;0
+Futian;27.429;114.927;0
+Futian;26.822;115.249;0
+Fushan;28.515;115.853;0
+Furong;26.450;114.767;0
+Fuliang;29.376;117.247;0
+Fufang;26.973;116.594;0
+Fuchun;29.324;117.543;0
+Fucheng;25.536;115.887;0
+Futan;26.991;115.150;0
+Fubei;28.007;116.293;0
+Fulong;29.660;116.338;0
+Furongdun;29.859;116.493;0
+Fucha;25.541;115.432;0
+Fumin;27.573;115.211;0
+Fuyuan;28.738;114.326;0
+#CN;Jilin
+Fuyu;44.983;126.034;0
+Fusong;42.325;127.274;0
+Fudong;42.574;129.148;0
+#CN;Liaoning
+Fu’an;41.075;122.831;0
+Fujia;43.284;123.811;0
+Futun;41.630;121.782;0
+#CN;Shaanxi
+Fushui;34.547;109.954;0
+Fufeng;34.361;107.873;0
+Fuchuan;33.002;106.690;0
+Fuzhai;34.254;108.522;0
+#CN;Shandong
+Fuxin;37.529;121.198;0
+Fushan;37.398;120.558;0
+#CN;Shanxi
+Fushanzhuang;39.247;112.626;0
+Fucheng;36.147;112.234;0
+#CN;Sichuan
+Fubao;28.769;106.077;35
+Fushi;29.184;105.001;0
+Fujia;32.117;106.690;0
+#CN;Tianjin
+Fuzhuang;39.266;117.934;15
+Fuminlu;39.088;117.251;0
+#CN;Xinjiang
+Fuhai;47.109;87.488;0
+#CN;Yunnan
+Fuliangpengjie;24.315;102.089;0
+#CN;Zhejiang
+Furong;28.299;121.032;0
+Fuchunjiang;29.713;119.646;0
+Fushan;28.532;120.886;0
+Fuming;29.873;121.602;0
+Fucun;29.240;119.893;0
+Furong;29.122;118.637;0
+Fu’ao;27.807;119.965;0
+Fusheng;29.963;120.720;0
+Fushan;29.998;120.559;0
+Fuying;28.863;120.719;0
+Fuxi;28.465;121.018;0
+#CO;Antioquia
+Vigía del Fuerte;6.589;-76.896;56
+#CO;Cundinamarca
+Fúquene;5.404;-73.796;6
+#CO;Meta Department
+Fuente de Oro;3.463;-73.622;36
+#CO;Nariño
+Funes;1.001;-77.449;25
+#CV;Brava
+Furna;14.887;-24.681;6
+#CV;Praia
+Achada da Água Funda;14.948;-23.490;25
+#CV;Sal
+Ribeira Funda;16.762;-22.946;14
+Imobiliária Fundiária e Habitat;16.753;-22.944;13
+#CV;Santa Catarina
+Fundura;15.168;-23.696;11
+#CZ;Moravian-Silesian Region
+Fulnek;49.712;17.903;55
+#DE;Baden-Wurttemberg
+Furtwangen;48.052;8.207;97
+Fürstenberg;47.685;9.156;23
+#DE;Bavaria
+Furth im Wald;49.310;12.842;95
+Fürstenzell;48.522;13.317;77
+Bad Füssing;48.351;13.312;67
+Fürstenstein;48.717;13.333;35
+Furth;48.406;12.381;32
+Fuchsstadt;50.108;9.934;18
+Fuchsmühl;49.923;12.146;18
+Fünfstetten;48.832;10.765;14
+Fürsteneck;48.717;13.467;11
+Furth;48.591;12.021;0
+#DE;Brandenburg
+Fürstenberg;53.185;13.146;68
+#DE;Hamburg
+Fuhlsbüttel;53.635;10.016;133
+#DE;Hesse
+Rotenburg an der Fulda;50.996;9.728;129
+Fuldatal;51.383;9.567;122
+Fürth;49.651;8.785;112
+Fuldabrück;51.267;9.483;0
+#DE;Lower Saxony
+Fürstenau;52.517;7.677;99
+Fürstenberg;51.733;9.400;10
+#DE;Mecklenburg-Vorpommern
+Fuhlendorf;54.360;12.602;10
+#DE;Rheinland-Pfalz
+Fußgönheim;49.461;8.292;24
+Fürfeld;49.777;7.893;16
+Fürthen;50.783;7.667;13
+Fuchshofen;50.428;6.851;1
+#DE;Saarland
+Fürstenhausen;49.241;6.868;22
+#DE;Schleswig-Holstein
+Fuhlendorf;53.944;9.887;4
+Fuhlenhagen;53.573;10.528;3
+#DK;Zealand
+Fuglebjerg;55.306;11.548;23
+#DO;Barahona Province
+Fundación;18.287;-71.181;25
+#ES;Andalusia
+Fuente Palmera;37.705;-5.100;108
+Fuentes de Andalucía;37.464;-5.346;73
+Fuente Obejuna;38.267;-5.417;55
+Fuente Vaqueros;37.220;-3.783;40
+Fuensanta de Martos;37.648;-3.908;32
+Fuente de Piedra;37.135;-4.730;21
+Fuerte del Rey;37.875;-3.884;12
+Fuente-Tójar;37.511;-4.146;8
+Fuente la Lancha;38.417;-5.033;4
+Fuenteheridos;37.905;-6.661;0
+#ES;Aragon
+Fuentes de Ebro;41.513;-0.632;42
+Fuendejalón;41.761;-1.472;8
+Fuentes Claras;40.864;-1.323;6
+Fuentespalda;40.807;0.065;4
+Fuentes de Jiloca;41.229;-1.536;3
+Fuendetodos;41.342;-0.960;2
+Fuentes Calientes;40.700;-0.967;1
+Fuentes de Rubielos;40.167;-0.617;1
+Fuenferrada;40.869;-1.012;0
+#ES;Canary Islands
+Fuencaliente de la Palma;28.492;-17.845;19
+#ES;Castille and León
+Fuentesaúco;41.230;-5.497;19
+Fuentes de Oñoro;40.591;-6.811;15
+La Fuente de San Esteban;40.802;-6.259;15
+Fuensaldaña;41.706;-4.765;12
+Fuentepelayo;41.222;-4.176;10
+Fuentelapeña;41.251;-5.383;9
+Fuenteguinaldo;40.429;-6.675;9
+Fuentes de Nava;42.083;-4.783;8
+Fuentespina;41.631;-3.685;7
+Fuentes de Ropel;42.004;-5.545;6
+Fuentespreadas;41.326;-5.628;4
+Fuentesaúco de Fuentidueña;41.424;-4.062;3
+Fuentecén;41.629;-3.869;3
+Fuentes de Béjar;40.508;-5.693;3
+Fuentearmegil;41.715;-3.184;3
+Fuente el Sol;41.176;-4.934;3
+Fuenterroble de Salvatierra;40.565;-5.734;3
+Fuentes de Valdepero;42.075;-4.500;2
+Fuentelcésped;41.592;-3.641;2
+Fuentes de Año;41.018;-4.899;2
+Fuentesoto;41.457;-3.918;2
+Fuentenebro;41.529;-3.754;2
+Cozuelos de Fuentidueña;41.391;-4.096;2
+Fuente de Santa Cruz;41.210;-4.635;2
+Fuentidueña;41.442;-3.979;2
+Fuentepinilla;41.567;-2.763;1
+Fuentepiñel;41.399;-4.043;1
+Fuente Encalada;42.110;-5.996;1
+Fuente el Olmo de Fuentidueña;41.379;-4.001;1
+Fuentemolinos;41.605;-3.850;1
+Fuentelisendo;41.623;-3.901;1
+Muriel de la Fuente;41.723;-2.860;1
+Fuentestrún;41.875;-2.083;1
+Fresno de la Fuente;41.392;-3.645;1
+Fuentesecas;41.631;-5.473;1
+Fuentes de Magaña;41.935;-2.179;1
+Fuentebureba;42.634;-3.235;1
+Castro de Fuentidueña;41.420;-3.855;1
+Fuentecantos;41.849;-2.428;1
+Cobos de Fuentidueña;41.383;-3.927;1
+Fuentecambrón;41.506;-3.329;1
+Jaramillo de la Fuente;42.115;-3.312;1
+Fuentelsaz de Soria;41.866;-2.415;0
+Fuentes de Carbajal;42.178;-5.446;0
+#ES;Castille-La Mancha
+Fuensalida;40.053;-4.207;110
+Fuente el Fresno;39.228;-3.775;35
+Fuente-Álamo;38.693;-1.432;27
+Villanueva de la Fuente;38.695;-2.696;26
+Fuentealbilla;39.267;-1.550;19
+Fuente de Pedro Naharro;39.924;-3.009;13
+Fuencaliente;39.186;-4.026;12
+Villarejo de Fuentes;39.788;-2.697;7
+Fuentes;39.967;-2.017;5
+Fuentenovilla;40.362;-3.091;4
+Fuensanta;39.233;-2.067;3
+Fuentelespino de Haro;39.689;-2.669;3
+Fuenllana;38.756;-2.958;3
+Fuentelencina;40.518;-2.882;2
+Fuentelahiguera de Albatages;40.783;-3.305;2
+Fuentelespino de Moya;39.917;-1.467;2
+Fuertescusa;40.476;-2.176;1
+Fuentelsaz;41.074;-1.831;1
+Fuencemillán;40.921;-3.098;1
+Fuentelviejo;40.526;-2.984;1
+Valhermoso de la Fuente;39.567;-2.017;0
+Fuembellida;40.756;-1.999;0
+Fuencaliente;38.406;-4.305;0
+#ES;Catalonia
+La Fuliola;41.714;1.017;12
+Fulleda;41.463;1.024;1
+#ES;Extremadura
+Fuente del Maestre;38.527;-6.448;67
+Fuente de Cantos;38.250;-6.300;50
+Fuentes de León;38.069;-6.539;27
+Sierra de Fuentes;39.440;-6.272;20
+Fuenlabrada de los Montes;39.133;-4.935;19
+Fuente del Arco;38.150;-5.900;7
+#ES;La Rioja
+Fuenmayor;42.467;-2.562;28
+#ES;Madrid
+Fuencarral;40.500;-3.683;2388
+Fuencarral-El Pardo;40.498;-3.731;2201
+Fuente del Berro;40.425;-3.664;209
+Fuente el Saz;40.632;-3.511;55
+Fuentidueña de Tajo;40.116;-3.157;17
+#ES;Murcia
+Fuente-Álamo de Murcia;37.724;-1.170;95
+#ES;Navarre
+Fustiñana;42.021;-1.485;26
+Funes;42.316;-1.800;24
+#ES;Valencia
+Caudete de las Fuentes;39.560;-1.279;8
+Fuenterrobles;39.583;-1.350;7
+Fuentes de Ayódar;40.033;-0.417;1
+Fuente la Reina;40.067;-0.600;0
+#FO;Eysturoy
+Fuglafjørður;62.244;-6.814;15
+#FR;Centre-Val de Loire
+Nouan-le-Fuzelier;47.536;2.036;25
+Fussy;47.144;2.430;20
+#FR;Corsica
+Furiani;42.658;9.414;43
+#FR;Grand Est
+Fumay;49.991;4.708;46
+Furdenheim;48.611;7.561;11
+#FR;Hauts-de-France
+Saint-Fuscien;49.837;2.313;9
+Catillon-Fumechon;49.517;2.367;5
+#FR;New Aquitaine
+Fumel;44.499;0.967;58
+Saint-Étienne-de-Fursac;46.144;1.514;8
+Saint-Pierre-de-Fursac;46.147;1.513;8
+#FR;Occitanie
+Allègre-les-Fumades;44.200;4.245;7
+#FR;Pays de la Loire
+Saint-Fulgent;46.853;-1.178;33
+Le Fuilet;47.283;-1.113;19
+Saint-Mars-sur-la-Futaie;48.432;-1.015;6
+#FR;Provence-Alpes-Côte d'Azur
+Fuveau;43.456;5.561;78
+#FR;Île-de-France
+Fublaines;48.938;2.937;11
+#GB;England
+Furzedown;51.425;-0.147;155
+Dalton in Furness;54.158;-3.180;78
+Furze Platt;51.540;-0.737;78
+Furnace Green;51.107;-0.169;67
+Fulbourn;52.183;0.220;37
+Askam in Furness;54.187;-3.205;33
+Full Sutton;53.989;-0.868;11
+Lindal in Furness;54.173;-3.150;8
+Fulford;52.938;-2.072;6
+Kirkby-in-Furness;54.232;-3.187;6
+Furneux Pelham;51.931;0.081;6
+Broughton in Furness;54.277;-3.211;5
+Fulstow;53.456;-0.004;5
+Fulford;53.933;-1.067;0
+Fulking;50.890;-0.227;0
+#GW;Quinara
+Fulacunda;11.777;-15.172;18
+#HK;Eastern District
+Fullview Garden;22.263;114.252;92
+Nam Fung Sun Chuen;22.282;114.215;69
+Fung Wah Estate;22.261;114.231;33
+#HK;Tsuen Wan
+Fuk Loi;22.374;114.114;135
+#HK;Wong Tai Sin District
+Fung Tak Estate;22.344;114.201;121
+Fu Shan Estate;22.343;114.209;56
+Fu Keung Court;22.340;114.185;36
+#HR;Istria
+Funtana;45.175;13.605;9
+#HR;Primorje-Gorski Kotar
+Fužine;45.305;14.716;6
+#HU;Bekes County
+Füzesgyarmat;47.100;21.217;64
+#HU;Bács-Kiskun
+Fülöpszállás;46.821;19.237;25
+Fülöpjakab;46.742;19.721;12
+Fülöpháza;46.883;19.417;8
+#HU;Heves County
+Füzesabony;47.750;20.417;70
+#ID;East Nusa Tenggara
+Funga;-8.669;121.988;0
+Fukadale;-10.682;123.354;0
+Fuan;-10.208;123.775;0
+Fuskou;-10.210;123.997;0
+#IL;Haifa
+Furaydis;32.597;34.953;135
+#IN;Maharashtra
+Fulchur;21.437;80.204;55
+#IN;Tripura
+Fulkumari;23.523;91.505;112
+#IT;Abruzzo
+Furci;42.007;14.588;9
+#IT;Calabria
+Marina di Fuscaldo;39.424;16.007;31
+Fuscaldo;39.414;16.028;11
+#IT;Campania
+Fuorni;40.641;14.849;12
+Futani;40.152;15.324;9
+Furore;40.621;14.549;8
+#IT;Emilia-Romagna
+Fusignano;44.467;11.956;62
+Porto Fuori;44.406;12.252;34
+Ca' Fusino;43.903;12.290;5
+#IT;Lazio
+Colle di Fuori;41.801;12.807;17
+Castel Fusano;41.747;12.312;16
+Fumone;41.735;13.270;13
+Lido di Castel Fusano;41.715;12.318;12
+#IT;Lombardy
+Furato;45.515;8.881;12
+Fumo;45.023;9.153;7
+Fusine;46.149;9.750;6
+Fuipiano Valle Imagna;45.854;9.528;2
+#IT;Piedmont
+Fubine;44.963;8.428;12
+Cavalleri-Fumeri;44.832;7.743;6
+#IT;Sardinia
+Furtei;39.563;8.948;16
+#IT;Sicily
+Furci Siculo;37.962;15.378;30
+Alcara Li Fusi;38.021;14.701;20
+Furnari;38.104;15.124;19
+Castanea delle Furie;38.262;15.522;19
+Fulgatore-Torretta;37.950;12.693;11
+#IT;Trentino-Alto Adige
+Funes - Villnoess;46.643;11.678;24
+Fundres;46.889;11.706;5
+#IT;Tuscany
+Fucecchio;43.733;10.797;145
+#IT;Veneto
+Fumane;45.542;10.885;26
+Fusine;46.376;12.125;3
+#JO;Karak
+Fuqū‘;31.368;35.702;0
+#JP;Akita
+Futatsuimachi;40.208;140.227;35
+Fujikoto;40.281;140.263;29
+#JP;Aomori
+Fujisaki;40.653;140.500;149
+Fukaura;40.641;139.932;79
+Furukamaya;41.511;140.963;16
+Furudate;40.529;141.306;0
+#JP;Chiba
+Funabashi;35.720;140.011;0
+#JP;Fukushima
+Fujita;37.878;140.553;86
+#JP;Hokkaido
+Kami-furano;43.456;142.469;103
+Naka-furano;43.403;142.423;47
+Fukushima;41.480;140.253;44
+Furubira;43.273;140.637;33
+Funama;43.290;140.601;18
+#JP;Ibaraki
+Fuyugi;36.096;139.745;81
+#JP;Iwate
+Fudai;40.000;141.883;25
+#JP;Kochi
+Fudaba;33.450;133.200;53
+Funagatōge;32.917;132.833;14
+#JP;Mie
+Sekichō-furumaya;34.850;136.400;73
+Fujisato;35.056;136.745;60
+#JP;Nagano
+Fujimi;35.901;138.250;145
+#JP;Nagasaki
+Furukawamen;33.243;129.650;139
+#JP;Osaka
+Fuke;34.316;135.147;147
+#JP;Saitama
+Furuya-hongō;35.905;139.540;24
+Fujimi;35.848;139.555;0
+Fukaya;36.177;139.260;0
+#JP;Shimane
+Funagoshi;36.105;133.009;28
+#JP;Tokyo
+Funabori;35.682;139.866;268
+Futaba;35.605;139.722;118
+Funado;35.794;139.681;96
+#JP;Toyama
+Funabashi;36.705;137.311;31
+#JP;Yamagata
+Funagata;38.689;140.319;51
+Furukuchi;38.736;140.138;42
+#JP;Yamanashi
+Fuji-yoshida;35.485;138.811;0
+#KE;Busia County
+Funyula;0.279;34.119;36
+#KE;Kwale County
+Funzi;-4.579;39.438;11
+#KW;Mubārak al Kabīr
+Al Funayţīs;29.225;48.102;19
+#KY;
+Further Ground;19.341;-81.199;120
+#MD;Orhei
+Furceni;47.337;28.925;8
+#MV;Gnyaviyani Atoll
+Fuvahmulah;-0.299;73.424;111
+#MV;Shaviyani Atholhu
+Funadhoo;6.151;73.290;29
+#MX;Baja California
+Fuentes del Sol;32.430;-117.038;5
+#MX;Durango
+Parras de la Fuente;23.997;-104.532;7
+#MX;Guanajuato
+Valencia de Fuentes;20.444;-100.966;8
+Fuerte Viejo;21.572;-101.341;6
+#MX;Guerrero
+Zapotitlán de la Fuente (El Zapote);16.728;-98.623;6
+#MX;Michoacán
+La Fundición (Quinta Manzana);19.455;-100.304;17
+Bellas Fuentes;19.821;-101.680;11
+Bellas Fuentes (Nuevo Centro);18.743;-102.006;7
+Las Fuentes;20.159;-102.219;6
+#MX;Morelos
+Ampliación las Fuentes;18.875;-99.161;5
+#MX;Puebla
+El Fuerte de la Unión;19.431;-97.561;24
+Fuerte de Guadalupe;19.080;-98.291;10
+#MX;Querétaro
+La Fuente;20.552;-100.036;43
+Fuentezuelas;20.556;-99.982;29
+Villas Fundadores [Fraccionamiento];20.378;-99.909;20
+#MX;San Luis Potosí
+El Fuerte;21.713;-100.664;17
+#MX;Sinaloa
+El Fuerte;26.417;-108.618;126
+Estación Hoyancos (Estación el Fuerte);26.367;-108.594;6
+#MX;Sonora
+Fundición;27.329;-109.737;9
+#MX;Tamaulipas
+El Fuerte;22.425;-98.087;6
+#MX;Veracruz
+Fraccionamiento las Fuentes;19.496;-96.886;30
+Fuerte de Anaya;20.297;-96.967;7
+Zontecomatlán de López y Fuentes;20.762;-98.343;7
+#MX;Zacatecas
+El Fuerte;23.854;-103.121;15
+El Fuerte;22.652;-102.741;7
+#NG;Adamawa
+Fufore;9.222;12.650;0
+#NG;Edo State
+Fugar;7.091;6.498;0
+#NG;Kwara State
+Fufu;8.448;4.721;0
+#PH;Cagayan Valley
+Furao;17.035;121.797;23
+#PH;Central Visayas
+Nueva Fuerza;9.846;124.167;22
+#PH;Ilocos
+Fuerte;17.534;120.370;26
+#PR;Guánica
+Fuig;17.988;-66.916;12
+#PS;Gaza Strip
+Al Fukhkhārī;31.293;34.331;55
+#PS;West Bank
+Bayt Fūrīk;32.177;35.335;101
+Wādī Fūkīn;31.707;35.104;12
+Al Funduq;32.191;35.137;7
+‘Arab al Furayjāt;31.356;34.921;6
+#PT;Azores
+Furnas;37.776;-25.310;16
+#PT;Castelo Branco
+Fundão;40.140;-7.501;97
+#PT;Faro
+Fuzeta;37.054;-7.747;93
+#PT;Santarém
+Lagoa do Furadouro;39.617;-8.551;7
+#PY;Alto Paraguay
+Fuerte Olimpo;-21.042;-57.874;25
+#PY;Caazapá
+Fulgencio Yegros;-26.456;-56.404;11
+#QA;Madinat ash Shamal
+Fuwayriţ;26.026;51.370;13
+#RO;Arges
+Furești;44.933;25.109;8
+Furnicoși;45.143;25.002;8
+Furduești;44.724;25.106;6
+#RO;Bacău County
+Fundu Răcăciuni;46.359;26.890;19
+Fundoaia;46.310;27.203;6
+Fundu Tutovei;46.696;27.188;5
+Furnicari;46.508;26.998;5
+#RO;Bihor County
+Fughiu;47.057;22.046;9
+#RO;Botoșani County
+Fundu Herții;48.113;26.314;7
+#RO;Brașov County
+Fundata;45.450;25.300;10
+#RO;Buzău County
+Fundeni;45.291;26.880;24
+Furtunești;45.459;26.398;11
+#RO;Cluj County
+Fundătura;46.956;23.781;7
+#RO;Călărași County
+Fundulea;44.467;26.517;67
+Fundeni;44.383;26.350;54
+#RO;Dâmbovița County
+Fusea;44.662;25.534;6
+#RO;Galați County
+Fundeni;45.541;27.541;40
+Furcenii Noi;45.811;27.340;15
+Fundeanu;45.985;27.733;9
+Fundenii Noi;45.575;27.550;8
+#RO;Harghita County
+Fundoaia;46.885;25.466;7
+#RO;Ilfov
+Fundeni;44.459;26.166;27
+#RO;Prahova
+Fulga de Sus;44.898;26.448;38
+Fulga de Jos;44.882;26.443;18
+Fundeni;45.117;26.024;8
+#RO;Suceava
+Fundu Moldovei;47.533;25.400;41
+#RO;Teleorman County
+Furculești;43.872;25.143;14
+#RO;Vaslui County
+Fundătura;46.686;27.531;6
+Fundătura;46.795;28.022;5
+#RO;Vâlcea County
+Fumureni;44.617;24.158;10
+#SA;Al-Qassim Region
+Ayn Ibn Fuhayd;26.772;44.207;65
+Al Fuwayliq;26.444;43.252;52
+#SD;West Kordofan
+Al-Fulah;11.712;28.346;0
+#SE;Gävleborg
+Furuvik;60.650;17.333;7
+#SE;Jämtland
+Funäsdalen;62.546;12.543;10
+#SE;Skåne
+Furulund;55.774;13.090;44
+#SE;Västra Götaland
+Furulund;57.717;12.133;39
+#SI;Municipality of Bohinj
+Stara Fužina;46.288;13.893;6
+#SY;Homs
+Al Furqlus;34.606;37.087;0
+#TO;Tongatapu
+Fua'amotu;-21.264;-175.139;17
+#UA;Kyiv Oblast
+Fursy;49.800;30.001;42
+#UA;Odesa
+Furmanivka;45.636;29.235;15
+#US;Alabama
+Fultondale;33.605;-86.794;90
+#US;Alaska
+Funny River;60.502;-150.762;11
+#US;California
+Fuller Acres;35.300;-118.912;10
+Fulton;38.496;-122.770;5
+#US;Florida
+Fuller Heights;27.909;-81.998;88
+Fussels Corner;28.054;-81.861;56
+#US;Illinois
+Fulton;41.867;-90.160;34
+#US;Kentucky
+Fulton;36.504;-88.874;22
+#US;Maryland
+Fulton;39.151;-76.923;20
+Funkstown;39.609;-77.704;9
+#US;Minnesota
+Fulda;43.871;-95.600;12
+#US;Mississippi
+Fulton;34.274;-88.409;41
+#US;Missouri
+Fulton;38.847;-91.948;129
+#US;Nebraska
+Fullerton;41.363;-97.969;13
+#US;New York
+Fulton;43.323;-76.417;116
+Fultonville;42.948;-74.370;8
+#US;Ohio
+Canal Fulton;40.890;-81.598;55
+Franklin Furnace;38.626;-82.847;17
+#US;Pennsylvania
+Fullerton;40.632;-75.473;149
+Lemont Furnace;39.914;-79.670;8
+#US;Tennessee
+South Fulton;36.501;-88.875;23
+#US;Texas
+Fulshear;29.690;-95.900;59
+Fulton;28.061;-97.041;15
+#WS;
+Fusi;-13.886;-171.622;8
+#ZA;Limpopo
+Jane Furse;-24.760;29.870;0
+
+fu mo sa;Formosa;AR
+fu ta lei sa;Fortaleza;BR
+fu lang ka;Franca;BR
+furanka;Franca;BR
+fu luo li ya nuo bo li si;Florianópolis;BR
+furorianoporisu;Florianópolis;BR
+furodona;Hrodna;BY
+fu shih;Yan’an;CN
+fushi;Yan’an;CN
+fu hsien;Wafangdian;CN
+fuxian;Wafangdian;CN
+fu hsing chen;Pu'er;CN
+fu chou;Fuzhou;CN
+fu chow fu;Fuzhou;CN
+fu cou;Fuzhou;CN
+fuchow;Fuzhou;CN
+fuchzhou;Fuzhou;CN
+fu zhou;Fuzhou;CN
+fu chou;Fuzhou;CN
+fu cou;Fuzhou;CN
+fuchau;Fuzhou;CN
+fucheu;Fuzhou;CN
+fuchzhou;Fuzhou;CN
+fucjou;Fuzhou;CN
+fucsou;Fuzhou;CN
+fudzhou;Fuzhou;CN
+fudzou;Fuzhou;CN
+fugouo;Fuzhou;CN
+fuk chu su;Fuzhou;CN
+futsjou;Fuzhou;CN
+fuzcouh;Fuzhou;CN
+fuzov;Fuzhou;CN
+fu zhou;Fuzhou;CN
+fuco;Fuzhou;CN
+fujho u;Fuzhou;CN
+fu jang;Fuyang;CN
+fu yang shih;Fuyang;CN
+fujan;Fuyang;CN
+fuyan;Fuyang;CN
+fu yang;Fuyang;CN
+fuchou;Fuling;CN
+fuchow;Fuling;CN
+fulin;Fuling;CN
+fu ling;Fuling;CN
+fu shan chen;Foshan;CN
+fuk shan;Foshan;CN
+fut shan;Foshan;CN
+fut san su;Foshan;CN
+fu shan;Foshan;CN
+fu erh la chi;Hulan Ergi;CN
+fu la erh chi;Hulan Ergi;CN
+fulaehrczi;Hulan Ergi;CN
+fularki;Hulan Ergi;CN
+fufuhoto;Hohhot;CN
+fu hsin;Fuxin;CN
+fu sin;Fuxin;CN
+fusin;Fuxin;CN
+fu xin;Fuxin;CN
+fu shan;Fushun;CN
+fu shun hsien;Fushun;CN
+fu shun shih;Fushun;CN
+fu sun;Fushun;CN
+fusjun;Fushun;CN
+fusun;Fushun;CN
+fu shun;Fushun;CN
+fu lai bao;Freiburg;DE
+furaiburuku;Freiburg;DE
+furugada;Hurghada;EG
+fuenkarral;Fuencarral;ES
+fu luo lun sa;Florence;IT
+fu shan;Toyama;JP
+fukase;Matsumoto;JP
+fukashi;Matsumoto;JP
+funabashi;Honchō;JP
+funabasi;Honchō;JP
+furabeshi;Honchō;JP
+fu naba chi;Honchō;JP
+fukujama;Fukuyama;JP
+fu ku ya ma;Fukuyama;JP
+fu shan;Fukuyama;JP
+fucuoca;Fukuoka;JP
+fukuoko;Fukuoka;JP
+fu gang;Fukuoka;JP
+fukui;Fukui-shi;JP
+fukuj;Fukui-shi;JP
+fu jing;Fukui-shi;JP
+fudzhisava;Fujisawa;JP
+fudzisava;Fujisawa;JP
+fujisava;Fujisawa;JP
+fu ci sa wa;Fujisawa;JP
+fudzhi;Fuji;JP
+fudzi;Fuji;JP
+fu ci;Fuji;JP
+fu shi;Fuji;JP
+fukusima;Fukushima;JP
+furukawa;Fukushima;JP
+fu dao;Fukushima;JP
+fu zhong;Fuchū;JP
+fusan;Busan;KR
+fuzan;Busan;KR
+fu shan;Busan;KR
+fumusu;Al Khums;LY
+fu yung su;Seremban;MY
+fu rong shi;Seremban;MY
+furoningen;Groningen;NL
+furiaka;Juliaca;PE
+fu luo ci wa fu;Wrocław;PL
+fu er jia ge lei;Volgograd;RU
+fu la ji mi er;Vladimir;RU
+fu la ji gao jia suo;Vladikavkaz;RU
+fu la di wo si tuo ke;Vladivostok;RU
+fu li dun;Freetown;SL
+furitaun;Freetown;SL
+fung san khi;Fengshan;TW
+fumerinitsuki;Khmelnytskyi;UA
+fucson;Tucson;US
+furimonto;Fremont;US
+fu lei si nuo;Fresno;US
+furezuno;Fresno;US
+fullers crossing;Reno;US
+fu mij;Phú Mỹ;VN
+fukuok;Phu Quoc;VN
+fu guo dao;Phu Quoc;VN
+fukokku dao;Phu Quoc;VN
+fu li ni xin;Vereeniging;ZA

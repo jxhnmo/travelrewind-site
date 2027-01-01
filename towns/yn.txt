@@ -1,0 +1,14 @@
+#GB;Wales
+Ynysybwl;51.639;-3.360;35
+#SE;Skåne
+Yngsjö;55.881;14.242;6
+#US;California
+Santa Ynez;34.614;-120.080;44
+
+ynfw;Yunfu;CN
+yngtan;Yingtan;CN
+yn chwan;Yinchuan;CN
+ynchwan;Yinchuan;CN
+ynchyng;Yancheng;CN
+yngjyang;Yangjiang;CN
+ynagwa;Yenagoa;NG

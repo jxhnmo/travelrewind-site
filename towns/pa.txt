@@ -1,0 +1,6458 @@
+#AD;Encamp
+Pas de la Casa;42.543;1.734;30
+#AE;Dubai
+Dubai Investments Park;25.008;55.157;1600
+#AF;Badakhshan
+Pas Pul;37.474;70.616;0
+#AF;Bamyan
+Panjāb;34.388;67.023;135
+#AF;Ghowr
+Pasāband;33.690;64.853;0
+#AF;Herat
+Rabāţ-e Sangī-ye Pā’īn;34.800;62.139;0
+#AF;Kandahar
+Pāshmūl;31.557;65.434;0
+#AF;Nangarhar
+Pachīr wa Āgām;34.200;70.278;0
+#AF;Nuristan
+Pārūn;35.421;70.923;10
+#AF;Sar-e Pol Province
+Pasnay;35.767;65.765;0
+#AG;Barbuda
+Barbuda Parish;17.624;-61.777;16
+#AG;Saint George Parish
+St. George Parish;17.117;-61.796;81
+#AG;Saint Mary Parish
+St. Mary Parish;17.072;-61.874;73
+#AG;Saint Paul Parish
+St. Paul Parish;17.023;-61.769;81
+#AG;Saint Peter Parish
+Parham;17.097;-61.770;10
+Pares;17.085;-61.754;6
+#AG;Saint Philip Parish
+St. Peter Parish;17.085;-61.712;53
+St. Philip Parish;17.054;-61.727;33
+#AL;Berat County
+Pashalli;40.770;19.861;7
+#AL;Elbasan County
+Papër;41.052;19.961;63
+Pajovë;41.055;19.837;0
+#AL;Tirana
+Paskuqan;41.354;19.807;0
+#AM;Aragatsotn
+Parpi;40.322;44.311;22
+#AM;Ararat
+Paruyr Sevak;39.769;44.915;6
+#AM;Armavir
+Parakar;40.164;44.406;71
+#AM;Lori
+Mets Parni;40.835;44.111;20
+#AM;Shirak
+Panik;40.664;43.971;29
+#AM;Tavush
+Paravakar;40.982;45.367;15
+#AO;Bengo
+Paredes;-8.607;14.667;63
+#AO;Huíla
+Palanca;-15.044;13.451;0
+#AO;Kwanza Sul
+Pambangala;-11.707;15.249;0
+#AO;Malanje
+Cunga Palanga;-10.367;17.042;0
+#AR;Buenos Aires
+Pavón;-36.711;-56.754;16
+Mar de las Pampas;-37.325;-57.022;10
+#AR;Buenos Aires F.D.
+Palermo;-34.589;-58.431;2490
+#AR;Catamarca
+Palo Blanco;-27.335;-67.755;11
+#AR;Chaco
+Pampa del Indio;-26.050;-59.937;116
+Pampa del Infierno;-26.504;-61.177;82
+Pampa Almirón;-26.700;-59.123;17
+#AR;Chubut
+Paso de Indios;-43.864;-69.047;11
+#AR;Cordoba
+La Para;-30.892;-62.999;30
+Pascanas;-33.125;-63.040;26
+Pasco;-32.747;-63.342;11
+Arroyo de Los Patos;-31.756;-65.004;10
+#AR;Corrientes
+Paso de la Patria;-27.317;-58.573;58
+Palmar Grande;-27.941;-57.901;17
+Ramada Paso;-27.363;-58.300;9
+#AR;Entre Rios
+Villa Paranacito;-33.714;-58.658;40
+#AR;Formosa
+Palo Santo;-25.565;-59.338;53
+#AR;Jujuy
+Abra Pampa;-22.723;-65.697;94
+Palma Sola;-23.978;-64.303;53
+#AR;La Pampa
+Parera;-35.147;-64.502;37
+#AR;La Rioja
+Patquía;-30.047;-66.880;0
+#AR;Mendoza
+Real del Padre;-34.840;-67.763;40
+#AR;Misiones
+Panambí;-27.722;-54.915;60
+#AR;Rio Negro
+Paraje Arroyón;-38.726;-68.041;8
+Paso Córdova;-39.107;-67.627;6
+#AR;Santa Fe
+Laguna Paiva;-31.307;-60.661;122
+Las Parejas;-32.685;-61.516;113
+#AR;Santiago del Estero
+Pampa de los Guanacos;-26.230;-61.838;44
+#AT;Burgenland
+Parndorf;48.000;16.860;53
+Pamhagen;47.701;16.908;15
+Pama;48.047;17.033;13
+Neudorf bei Parndorf;48.017;16.933;7
+#AT;Carinthia
+Sankt Paul im Lavanttal;46.701;14.876;17
+Klein Sankt Paul;46.836;14.541;10
+Paternion;46.714;13.636;7
+#AT;Lower Austria
+Sankt Pantaleon;48.211;14.568;19
+Payerbach;47.692;15.863;11
+Paudorf;48.354;15.619;9
+Paasdorf;48.533;16.533;7
+Palt;48.385;15.614;7
+Pachfurth;48.050;16.817;7
+Palterndorf;48.583;16.817;6
+Parbasdorf;48.283;16.600;2
+#AT;Styria
+Passail;47.283;15.517;15
+Parschlug;47.481;15.286;11
+Paldau;46.942;15.796;10
+Palbersdorf;47.525;15.236;6
+Pack;46.979;14.984;4
+Palfau;47.700;14.800;4
+#AT;Tyrol
+Patsch;47.205;11.415;12
+Panzendorf;46.755;12.467;8
+Pankrazberg;47.317;11.817;7
+#AT;Upper Austria
+Pasching;48.259;14.204;28
+Sankt Pantaleon;48.008;12.894;10
+Pattigham;48.155;13.484;6
+Pabneukirchen;48.324;14.817;4
+Palting;48.015;13.127;1
+Stadl-Paura;48.083;13.867;0
+#AU;Australian Capital Territory
+Palmerston;-35.194;149.119;54
+Page;-35.239;149.050;30
+#AU;New South Wales
+Glenmore Park;-33.791;150.669;229
+Bossley Park;-33.862;150.884;145
+North Parramatta;-33.794;151.001;134
+Padstow;-33.957;151.032;132
+Albion Park;-34.571;150.776;130
+Paddington;-33.884;151.232;127
+Panania;-33.954;150.997;124
+Kingswood Park;-33.767;150.714;118
+Condell Park;-33.925;151.011;115
+Harrington Park;-34.024;150.735;106
+Wiley Park;-33.924;151.067;101
+Parkes;-33.137;148.176;98
+Edensor Park;-33.880;150.878;97
+Macquarie Park;-33.781;151.128;91
+Kosciuszko National Park;-36.264;148.482;79
+Cameron Park;-32.907;151.605;78
+Lalor Park;-33.761;150.931;76
+Albion Park Rail;-34.566;150.792;68
+Cambridge Park;-33.748;150.722;66
+St Helens Park;-34.105;150.814;66
+Erskine Park;-33.813;150.798;64
+Bligh Park;-33.640;150.802;63
+St Johns Park;-33.883;150.902;61
+Wetherill Park;-33.843;150.901;61
+Harris Park;-33.823;151.008;57
+Glenfield Park;-35.137;147.333;51
+Greenfield Park;-33.875;150.892;51
+Regents Park;-33.883;151.017;49
+Lethbridge Park;-33.737;150.800;48
+Oran Park;-34.006;150.740;47
+Hurlstone Park;-33.910;151.129;46
+Hoxton Park;-33.931;150.854;43
+Suffolk Park;-28.688;153.610;38
+Pagewood;-33.941;151.211;38
+Horningsea Park;-33.943;150.845;37
+Padstow Heights;-33.967;151.040;35
+Parklea;-33.724;150.918;35
+Kings Park;-33.743;150.908;34
+Turvey Park;-35.128;147.363;34
+Dean Park;-33.735;150.860;32
+Oxley Park;-33.771;150.795;31
+Queens Park;-33.899;151.247;30
+Niagara Park;-33.376;151.349;27
+Blackalls Park;-32.999;151.580;27
+Eschol Park;-34.030;150.810;26
+Lemon Tree Passage;-32.730;152.039;26
+Mannering Park;-33.158;151.535;24
+Beverley Park;-33.977;151.134;24
+Rankin Park;-32.925;151.680;24
+Centennial Park;-33.898;151.234;23
+Sydney Olympic Park;-33.850;151.068;23
+Edmondson Park;-33.957;150.861;23
+Bardwell Park;-33.935;151.126;22
+Berkshire Park;-33.673;150.775;21
+Horsley Park;-33.843;150.849;18
+Clemton Park;-33.926;151.104;17
+Melrose Park;-33.815;151.072;16
+Palm Beach;-33.597;151.324;14
+Stanwell Park;-34.226;150.986;14
+Douglas Park;-34.185;150.714;13
+Carss Park;-33.987;151.117;13
+Marsden Park;-33.692;150.837;10
+Pambula;-36.930;149.875;10
+Paxton;-32.906;151.285;9
+Paterson;-32.606;151.616;9
+Bray Park;-28.341;153.376;8
+Cecil Park;-33.874;150.842;8
+Morisset Park;-33.120;151.537;7
+Windermere Park;-33.121;151.531;7
+Pambula Beach;-36.942;149.903;7
+Louth Park;-32.771;151.548;6
+Coomba Park;-32.238;152.457;6
+Belimbla Park;-34.084;150.540;6
+Palmers Island;-29.420;153.288;6
+Theresa Park;-34.007;150.635;5
+#AU;Northern Territory
+Stuart Park;-12.449;130.842;42
+Parap;-12.431;130.841;29
+#AU;Queensland
+Surfers Paradise;-28.003;153.430;311
+Pacific Pines;-27.940;153.314;166
+Palm Beach;-28.117;153.466;152
+Shailer Park;-27.650;153.178;115
+Regents Park;-27.677;153.042;109
+Parkinson;-27.643;153.030;107
+Bray Park;-27.292;152.968;101
+Everton Park;-27.407;152.988;88
+Parkwood;-27.955;153.363;87
+Paddington;-27.459;152.995;83
+Holland Park;-27.517;153.067;80
+Bentley Park;-17.004;145.738;79
+Collingwood Park;-27.613;152.860;70
+Bellbird Park;-27.637;152.887;66
+Paradise Point;-27.887;153.393;65
+Highland Park;-28.014;153.333;64
+Sinnamon Park;-27.544;152.949;63
+Holland Park West;-27.526;153.060;63
+Norman Park;-27.479;153.062;61
+Mount Warren Park;-27.731;153.205;57
+Palmwoods;-26.686;152.961;56
+Park Avenue;-23.353;150.519;50
+Heritage Park;-27.683;153.061;49
+Parrearra;-26.712;153.122;44
+Gordon Park;-27.419;153.025;41
+Middle Park;-27.556;152.922;39
+Palm Cove;-16.750;145.667;37
+Parramatta Park;-16.926;145.766;36
+Hermit Park;-19.287;146.800;34
+Trinity Park;-16.807;145.705;31
+Moore Park Beach;-24.711;152.209;27
+Parkhurst;-23.300;150.517;26
+Palm Island;-18.736;146.578;25
+Park Ridge;-27.717;153.033;25
+Emu Park;-23.257;150.827;23
+Innes Park;-24.868;152.480;22
+Pacific Paradise;-26.618;153.078;22
+Dutton Park;-27.497;153.028;20
+Park Ridge South;-27.727;153.033;17
+Parkside;-20.738;139.489;15
+Hyde Park;-19.277;146.797;14
+The Palms;-26.205;152.586;10
+Bluewater Park;-19.205;146.513;10
+Pacific Heights;-23.098;150.739;9
+Palmview;-26.746;153.060;9
+Pallarenda;-19.201;146.773;8
+Pacific Haven;-25.266;152.552;7
+Belli Park;-26.508;152.821;6
+#AU;South Australia
+Parafield Gardens;-34.783;138.611;169
+Paralowie;-34.757;138.608;165
+Aberfoyle Park;-35.077;138.592;108
+Paradise;-34.874;138.669;67
+Sheidow Park;-35.079;138.527;65
+Para Hills;-34.812;138.658;65
+Davoren Park;-34.691;138.669;64
+Munno Para West;-34.657;138.671;58
+Mitchell Park;-35.010;138.563;54
+Somerton Park;-34.997;138.522;54
+Redwood Park;-34.812;138.707;52
+Flinders Park;-34.910;138.543;48
+Brooklyn Park;-34.928;138.536;48
+Parkside;-34.945;138.613;47
+Semaphore Park;-34.851;138.479;43
+Evanston Park;-34.623;138.741;42
+Ferryden Park;-34.866;138.562;41
+Mansfield Park;-34.857;138.552;41
+Croydon Park;-34.880;138.568;39
+Elizabeth Park;-34.710;138.686;39
+Oaklands Park;-35.007;138.545;38
+Munno Para;-34.668;138.701;37
+Risdon Park;-33.197;137.994;37
+Fairview Park;-34.800;138.729;35
+Kidman Park;-34.912;138.527;33
+Ascot Park;-34.992;138.558;32
+Plympton Park;-34.981;138.549;32
+Banksia Park;-34.810;138.736;32
+Clovelly Park;-35.000;138.571;32
+Para Hills West;-34.805;138.643;31
+Camden Park;-34.969;138.540;31
+Trott Park;-35.076;138.542;30
+Royal Park;-34.874;138.512;30
+Pasadena;-35.003;138.589;29
+Para Vista;-34.824;138.664;29
+Daw Park;-34.990;138.584;28
+Park Holme;-34.994;138.553;28
+Kurralta Park;-34.951;138.567;28
+Bedford Park;-35.022;138.568;27
+Torrens Park;-34.976;138.610;26
+Kensington Park;-34.920;138.654;25
+Westbourne Park;-34.972;138.595;25
+Clarence Park;-34.964;138.581;25
+Cumberland Park;-34.972;138.587;24
+Seacliff Park;-35.041;138.531;24
+Panorama;-34.991;138.599;23
+Payneham;-34.897;138.641;23
+Vale Park;-34.886;138.627;22
+Melrose Park;-34.983;138.575;22
+Salisbury Park;-34.762;138.670;21
+Risdon Park South;-33.211;137.995;21
+Athol Park;-34.856;138.543;21
+Linden Park;-34.943;138.647;20
+Hazelwood Park;-34.939;138.659;18
+Wattle Park;-34.925;138.675;18
+Woodville Park;-34.887;138.546;17
+Albert Park;-34.872;138.520;17
+Renown Park;-34.892;138.577;17
+Hyde Park;-34.955;138.601;16
+Payneham South;-34.905;138.644;16
+Beulah Park;-34.918;138.645;16
+Angle Park;-34.860;138.558;16
+Rosslyn Park;-34.922;138.676;14
+Unley Park;-34.964;138.608;14
+Rose Park;-34.930;138.628;14
+Sefton Park;-34.874;138.603;12
+Royston Park;-34.898;138.631;12
+Paringa;-34.176;140.786;11
+Everard Park;-34.952;138.575;11
+Devon Park;-34.886;138.582;9
+College Park;-34.912;138.620;8
+Dudley Park;-34.876;138.577;7
+Kings Park;-34.964;138.591;5
+Kingston Park;-35.038;138.516;5
+MacDonald Park;-34.658;138.644;5
+#AU;Tasmania
+Park Grove;-41.055;145.882;23
+Shorewell Park;-41.070;145.877;20
+Acton Park;-42.879;147.485;20
+Derwent Park;-42.835;147.295;7
+#AU;Victoria
+Pakenham;-38.070;145.474;541
+Noble Park;-37.967;145.167;309
+Mill Park;-37.667;145.067;287
+Hampton Park;-38.033;145.250;261
+Roxburgh Park;-37.626;144.926;241
+Pascoe Vale;-37.733;144.933;182
+Deer Park;-37.767;144.767;181
+Parkdale;-37.992;145.081;123
+Pascoe Vale South;-37.740;144.946;99
+Chirnside Park;-37.739;145.314;96
+Gladstone Park;-37.687;144.887;83
+Kings Park;-37.734;144.778;81
+Patterson Lakes;-38.069;145.143;78
+Noble Park North;-37.950;145.193;74
+Parkville;-37.783;144.950;71
+Oak Park;-37.718;144.919;61
+Albert Park;-37.841;144.952;60
+Bell Park;-38.108;144.338;50
+St Albans Park;-38.188;144.392;48
+Middle Park;-37.851;144.962;40
+Park Orchards;-37.777;145.215;37
+Wonga Park;-37.733;145.267;37
+Paynesville;-37.919;147.719;33
+Keilor Park;-37.720;144.854;27
+Invermay Park;-37.531;143.858;17
+Eden Park;-37.483;145.083;12
+Pakenham Upper;-38.017;145.517;11
+Panton Hill;-37.641;145.240;10
+The Patch;-37.892;145.402;10
+Cape Paterson;-38.671;145.621;8
+Mitchell Park;-37.507;143.780;8
+Hopetoun Park;-37.693;144.501;8
+#AU;Western Australia
+East Victoria Park;-31.989;115.904;99
+Mosman Park;-32.005;115.764;86
+Victoria Park;-31.976;115.905;85
+Padbury;-31.806;115.769;79
+Palmyra;-32.045;115.786;67
+Queens Park;-32.003;115.946;65
+Dudley Park;-32.552;115.731;60
+Parmelia;-32.258;115.822;59
+Parkwood;-32.049;115.918;59
+Carey Park;-33.349;115.649;50
+Hammond Park;-32.169;115.850;48
+Shenton Park;-31.956;115.798;45
+Osborne Park;-31.901;115.811;40
+Spencer Park;-35.005;117.900;34
+Parkerville;-31.875;116.138;22
+Paraburdoo;-23.204;117.670;17
+Pannawonica;-21.639;116.322;10
+Centennial Park;-35.015;117.881;8
+Parklands;-32.496;115.773;6
+#AW;
+Paradera;12.535;-70.007;138
+Palm Beach;12.568;-70.039;56
+#BA;Federation of B&H
+Pazarić;43.789;18.160;48
+Pajić Polje;43.976;17.527;40
+Pasci Donji;44.503;18.655;11
+#BA;Srpska
+Pale;43.817;18.569;75
+Patkovača;44.727;19.231;27
+#BD;Barisal Division
+Bara Pātār Char;22.950;90.391;10
+#BD;Chittagong
+Natun Pallānpāra;20.865;92.292;71
+#BD;Dhaka Division
+Pallabi;23.825;90.370;5976
+Pābur;24.088;90.542;47
+#BD;Khulna Division
+Char Para;23.766;89.106;15
+#BD;Rajshahi Division
+Paharpur;25.027;88.976;10
+#BD;Rangpur Division
+Pariālpur;25.801;88.427;15
+#BE;Flanders
+Paal;51.040;5.172;119
+De Panne;51.098;2.594;98
+Pamel;50.845;4.071;92
+Sint-Pauwels;51.194;4.096;46
+Passendale;50.900;3.021;31
+Zoerle-Parwijs;51.090;4.871;23
+Parike;50.785;3.798;7
+#BE;Wallonia
+Pâturages;50.407;3.855;81
+Haine-Saint-Paul;50.455;4.189;73
+Walhain-Saint-Paul;50.626;4.698;60
+Paliseul;49.904;5.135;50
+Papignies;50.686;3.818;13
+Paifve;50.728;5.523;5
+#BF;Centre
+Pabré;12.521;-1.586;0
+#BF;Est
+Pama;11.250;0.708;136
+#BG;Shumen
+Novi Pazar;43.350;27.200;133
+#BG;Stara Zagora
+Pavel Banya;42.600;25.200;32
+#BG;Veliko Tarnovo
+Pavlikeni;43.243;25.322;112
+Parvomaytsi;43.150;25.650;29
+#BJ;Atlantique
+Pahou;6.388;2.214;0
+#BM;Devonshire
+Devonshire Parish;32.306;-64.757;73
+#BM;Hamilton
+Hamilton Parish;32.342;-64.730;59
+#BM;Paget
+Paget Parish;32.280;-64.783;57
+#BM;Pembroke
+Pembroke Parish;32.300;-64.792;112
+#BM;Saint Georgeʼs
+St George's Parish;32.372;-64.698;57
+#BM;Sandys
+Sandys Parish;32.296;-64.869;77
+#BM;Smithʼs
+Smith's Parish;32.314;-64.739;54
+#BM;Southampton
+Southampton Parish;32.252;-64.855;66
+#BM;Warwick
+Warwick Parish;32.266;-64.809;86
+#BN;
+Perumahan Negara Panchor;4.967;115.017;134
+#BN;Belait
+Kampung Panaga;4.608;114.296;103
+#BN;Brunei-Muara District
+Kampung Pangkalan Gadong;4.912;114.913;34
+#BN;Tutong
+Bukit Panggal;4.828;114.726;8
+Pad Nunok;4.717;114.728;8
+Kampong Pangkalan Mau;4.758;114.740;6
+#BO;Chuquisaca Department
+Padilla;-19.309;-64.303;29
+#BO;La Paz Department
+Patacamaya;-17.236;-67.914;123
+San Pablo de Tiquina;-16.218;-68.843;32
+#BO;Santa Cruz Department
+Pailón;-17.664;-62.718;93
+Puerto Pailas;-17.668;-62.790;27
+Paurito;-17.881;-62.941;22
+Puearto Pailas;-17.663;-62.812;0
+#BR;Alagoas
+Paripueira;-9.465;-35.552;142
+Passo de Camaragibe;-9.238;-35.493;141
+Pariconha;-9.253;-38.005;108
+Paulo Jacinto;-9.366;-36.370;67
+Palestina;-9.672;-37.329;44
+Senador Rui Palmeira;-9.467;-37.457;0
+#BR;Amapá
+Ressaca Pacoval;0.054;-51.062;117
+#BR;Bahia
+Pau Brasil;-15.464;-39.651;94
+Palmeiras;-12.529;-41.559;91
+#BR;Ceará
+Palmácia;-4.150;-38.846;134
+Paramoti;-4.097;-39.239;123
+Pacoti;-4.225;-38.923;112
+Palhano;-4.745;-37.959;97
+Pacujá;-3.980;-40.698;62
+#BR;Espírito Santo
+Vila Pavão;-18.615;-40.611;89
+#BR;Goiás
+Paraúna;-16.948;-50.449;110
+Alto Paraíso de Goiás;-14.136;-47.522;103
+Paranaiguara;-18.916;-50.654;76
+Palminópolis;-16.796;-50.165;39
+Palestina de Goiás;-16.733;-51.532;31
+Panamá;-18.177;-49.354;25
+Palmelo;-17.324;-48.423;23
+São Patrício;-15.350;-49.818;21
+São João da Paraúna;-16.815;-50.410;18
+São Miguel do Passa Quatro;-17.057;-48.664;0
+#BR;Maranhão
+Alto Parnaíba;-9.111;-45.930;111
+São João do Paraíso;-6.461;-47.057;99
+#BR;Mato Grosso
+Paranaíta;-9.665;-56.477;120
+Alto Paraguai;-14.514;-56.483;77
+#BR;Mato Grosso do Sul
+Paranhos;-23.893;-55.431;129
+Paraíso das Águas;-19.017;-53.012;55
+Santa Rita do Pardo;-21.302;-52.829;0
+#BR;Minas Gerais
+Rio Paranaíba;-19.194;-46.247;145
+Papagaios;-19.449;-44.748;139
+São Gonçalo do Pará;-19.983;-44.859;118
+Cachoeira de Pajeú;-15.967;-41.496;91
+Paula Cândido;-20.874;-42.980;87
+Passa Tempo;-20.651;-44.496;85
+Monsenhor Paulo;-21.758;-45.541;83
+Pains;-20.371;-45.661;81
+Pavão;-17.428;-40.999;80
+Palmópolis;-16.735;-40.420;63
+São Francisco de Paula;-20.710;-44.985;62
+Palma;-21.375;-42.314;57
+Patrocínio do Muriaé;-21.152;-42.215;56
+Pai Pedro;-15.517;-43.065;56
+Conceição do Pará;-19.753;-44.897;54
+Padre Carvalho;-16.364;-42.515;51
+Patis;-16.076;-44.082;48
+Vargem Grande do Rio Pardo;-15.403;-42.307;46
+Paulistas;-18.427;-42.868;44
+Paineiras;-18.900;-45.534;42
+São João do Pacuí;-16.542;-44.516;40
+Lagoa dos Patos;-16.983;-44.582;33
+Coronel Pacheco;-21.588;-43.266;28
+Passa Vinte;-22.209;-44.234;22
+Passabém;-19.353;-43.136;16
+Paiva;-21.289;-43.416;15
+#BR;Paraná
+Alto Paraná;-23.129;-52.319;149
+Paraíso do Norte;-23.281;-52.602;140
+Palmital;-24.893;-52.203;130
+Três Barras do Paraná;-25.422;-53.183;112
+Paranacity;-22.930;-52.151;96
+São Jorge do Patrocínio;-23.762;-53.879;65
+Paulo Frontin;-26.040;-50.836;63
+Tunas do Paraná;-24.974;-49.086;62
+Pato Bragado;-24.626;-54.225;57
+Paula Freitas;-26.208;-50.938;57
+Planaltina do Paraná;-23.023;-52.916;41
+São José das Palmeiras;-24.837;-54.064;40
+Altamira do Paraná;-24.797;-52.713;36
+Santa Cecília do Pavão;-23.517;-50.784;34
+Alto Paraíso;-23.508;-53.728;31
+São Pedro do Paraná;-22.824;-53.220;27
+Paranapoema;-22.655;-52.086;24
+São Manoel do Paraná;-23.396;-52.647;21
+Santo Antônio do Paraíso;-23.494;-50.646;21
+#BR;Paraíba
+Paulista;-6.594;-37.624;118
+Nova Palmeira;-6.678;-36.421;43
+Passagem;-7.138;-37.049;25
+Parari;-7.321;-36.656;17
+#BR;Pará
+Concórdia do Pará;-2.002;-47.950;338
+São Francisco do Pará;-1.169;-47.795;149
+Pau d'Arco;-7.833;-50.044;69
+Palestina do Pará;-5.742;-48.317;69
+Itingá do Pará;-4.437;-47.539;0
+#BR;Pernambuco
+Paranatama;-8.921;-36.658;128
+Palmeirina;-9.004;-36.326;70
+#BR;Piauí
+Palmeirais;-5.978;-43.063;146
+Parnaguá;-10.227;-44.639;101
+Sigefredo Pacheco;-4.914;-41.732;95
+Padre Marcos;-7.355;-40.904;64
+Patos do Piauí;-7.679;-41.245;54
+Palmeira do Piauí;-8.726;-44.237;50
+Marcos Parente;-7.121;-43.891;47
+Passagem Franca do Piauí;-5.858;-42.440;41
+Paes Landim;-7.778;-42.256;41
+Pau d’Arco do Piauí;-5.254;-42.388;39
+Paquetá;-7.104;-41.704;38
+Pavussu;-7.966;-43.222;36
+Pajeú do Piauí;-7.856;-42.821;0
+#BR;Rio Grande do Norte
+Paraú;-5.774;-37.101;136
+Patu;-6.110;-37.637;110
+Passa e Fica;-6.436;-35.643;109
+Parazinho;-5.223;-35.838;48
+Paraná;-6.486;-38.313;39
+Passagem;-6.279;-35.377;31
+#BR;Rio Grande do Sul
+Palmares do Sul;-30.258;-50.510;113
+Pantano Grande;-30.191;-52.374;102
+Paverama;-29.552;-51.730;80
+Palmitinho;-27.355;-53.555;78
+Paraí;-28.597;-51.791;72
+Paraíso do Sul;-29.669;-53.149;65
+Passo do Sobrado;-29.748;-52.275;60
+São Paulo das Missões;-28.021;-54.936;58
+Nova Palma;-29.472;-53.469;56
+Três Palmeiras;-27.615;-52.844;47
+Pareci Novo;-29.638;-51.398;43
+Passa Sete;-29.453;-52.961;40
+Paim Filho;-27.711;-51.761;36
+Arroio do Padre;-31.441;-52.424;26
+Nova Pádua;-29.029;-51.307;23
+Paulo Bento;-27.702;-52.422;21
+Santo Antônio do Palma;-28.497;-52.025;21
+#BR;Rio de Janeiro
+Engenheiro Paulo de Frontin;-22.550;-43.678;126
+#BR;Rondônia
+Alto Alegre dos Parecis;-12.128;-61.851;115
+Vale do Paraíso;-10.448;-62.134;65
+Parecis;-12.196;-61.601;41
+#BR;Roraima
+Pacaraima;4.482;-61.140;0
+#BR;Santa Catarina
+Passo de Torres;-29.321;-49.724;129
+Paulo Lopes;-27.962;-48.684;91
+Palma Sola;-26.348;-53.278;76
+Grão-Pará;-28.185;-49.215;63
+Pantanal;-27.610;-48.516;47
+Paraíso;-26.614;-53.672;43
+Passos Maia;-26.780;-52.061;40
+Palmeira;-27.583;-50.159;26
+Pantano do Sul;-27.780;-48.509;23
+Painel;-27.929;-50.105;22
+Paial;-27.252;-52.498;19
+#BR;Sergipe
+Frei Paulo;-10.549;-37.534;145
+Pacatuba;-10.453;-36.651;125
+Divina Pastora;-10.689;-37.148;43
+#BR;São Paulo
+Itaim Paulista;-23.503;-46.386;2053
+Parelheiros;-23.828;-46.727;1537
+Jardim Paulista;-23.567;-46.664;837
+Parque Do Carmo;-23.576;-46.463;747
+Bairro Parque Nossa Senhora do Carmo;-23.406;-46.316;696
+Laranjal Paulista;-23.050;-47.837;263
+Pari;-23.527;-46.618;174
+Panorama;-21.356;-51.860;150
+Pacaembu;-21.562;-51.261;149
+Patrocínio Paulista;-20.639;-47.282;145
+Flórida Paulista;-21.615;-51.172;130
+Palestina;-20.390;-49.433;115
+Parapuã;-21.783;-50.791;106
+São Luís do Paraitinga;-23.222;-45.310;103
+Neves Paulista;-20.846;-49.630;97
+Palmares Paulista;-21.083;-48.801;96
+Cristais Paulista;-20.405;-47.418;93
+Palmeira d'Oeste;-20.416;-50.762;89
+Paulicéia;-21.318;-51.831;80
+Euclides da Cunha Paulista;-22.557;-52.590;79
+Paulo de Faria;-20.032;-49.406;74
+Pardinho;-23.081;-48.374;72
+Paraíso;-23.576;-46.651;63
+Paraíso;-21.016;-48.774;61
+Campos Novos Paulista;-22.603;-50.002;49
+Marabá Paulista;-22.108;-51.962;46
+Itapirapuã Paulista;-24.574;-49.171;43
+Cabrália Paulista;-22.456;-49.337;43
+Paranapuã;-20.104;-50.587;40
+Inúbia Paulista;-21.770;-50.962;36
+Parisi;-20.304;-50.015;29
+Pedrinhas Paulista;-22.815;-50.792;28
+Paulistânia;-22.578;-49.403;21
+Nova Canaã Paulista;-20.386;-50.949;20
+União Paulista;-20.888;-49.898;16
+#BR;Tocantins
+Paranã;-12.615;-47.883;104
+Palmeirópolis;-13.044;-48.402;71
+Palmeirante;-7.860;-47.926;49
+Palmeiras do Tocantins;-6.612;-47.546;49
+Pau d'Arco;-7.540;-49.372;41
+#BT;Paro
+Paro;27.430;89.413;114
+#BT;Punakha
+Pajo;27.533;89.883;30
+#BT;Zhemgang District
+Panbang;26.867;90.983;14
+#BW;North-West
+Pandamatenga;-18.528;25.627;17
+#BY;Homyel’ Voblasc’
+Parychy;52.804;29.418;23
+#BY;Minsk
+Pahost;53.848;29.149;7
+Paplavy;53.807;28.870;6
+#BY;Mogilev
+Palykavichy Pyershyya;53.985;30.360;16
+Novoye Pashkovo;53.957;30.250;7
+#BZ;Belize District
+Western Paradise;17.471;-88.295;14
+#BZ;Corozal District
+Patchchacan;18.401;-88.472;15
+Paraiso;18.408;-88.394;13
+#BZ;Orange Walk District
+San Jose Palmar;18.062;-88.564;21
+San Pablo;18.211;-88.566;12
+#BZ;Toledo District
+San Pablo;16.612;-88.580;6
+#CA;Alberta
+Panorama Hills;51.153;-114.081;255
+Monterey Park;51.082;-113.929;105
+Marlborough Park;51.058;-113.944;83
+Queen Mary Park;53.555;-113.517;74
+Applewood Park;51.043;-113.925;68
+Albert Park/Radisson Heights;51.043;-113.996;67
+St. Paul;53.983;-111.285;57
+Empire Park;53.485;-113.501;52
+Tuxedo Park;51.075;-114.060;52
+Willow Park;50.956;-114.056;50
+Windsor Park;51.005;-114.076;44
+King Edward Park;53.516;-113.458;42
+Patterson;51.062;-114.175;41
+Highland Park;51.083;-114.067;41
+Jasper Park Lodge;52.886;-118.056;39
+Parkland;50.915;-114.019;34
+West Meadowlark Park;53.525;-113.608;33
+Parkview;53.524;-113.569;33
+Elbow Park;51.020;-114.084;33
+Palliser;50.964;-114.111;33
+Parkdale;53.567;-113.474;32
+Windsor Park;53.525;-113.535;29
+Meadowlark Park;53.526;-113.597;26
+Parkdale;51.060;-114.137;23
+Sifton Park;53.594;-113.408;23
+Parkallen;53.500;-113.517;22
+Michaels Park;53.478;-113.449;22
+Rutland Park;51.020;-114.136;21
+Strathcona Park;51.047;-114.175;20
+Rideau Park;53.479;-113.505;19
+Christie Park;51.038;-114.175;19
+Jasper Park;53.524;-113.584;18
+Parkhill;51.017;-114.070;18
+Patricia Heights;53.510;-113.596;17
+Lincoln Park;51.009;-114.129;16
+Chinook Park;50.983;-114.088;15
+High Park;53.554;-113.585;14
+Elmwood Park;53.580;-113.462;11
+Virginia Park;53.562;-113.452;8
+Rideau Park;51.023;-114.074;7
+Meadowlark Park;50.998;-114.081;6
+Paddle Prairie;57.950;-117.486;5
+#CA;British Columbia
+Parksville;49.319;-124.316;120
+Brentwood Park;49.275;-122.992;105
+Ranch Park;49.260;-122.809;79
+College Park;49.282;-122.879;74
+Lincoln Park;49.283;-122.750;40
+North Park;48.434;-123.354;37
+Madeira Park;49.620;-124.023;30
+Queens Park;49.216;-122.907;28
+Saint Helen's Park;49.188;-122.872;26
+Windsor Park;49.312;-122.994;17
+Parkway;49.315;-122.975;16
+Coronation Park;49.280;-122.819;15
+Park Ridge;49.295;-122.765;7
+#CA;Manitoba
+River Park South;49.811;-97.106;135
+Windsor Park;49.861;-97.074;98
+Canterbury Park;49.898;-96.968;82
+West St. Paul;50.010;-97.142;67
+Sargent Park;49.900;-97.183;60
+Heritage Park;49.890;-97.283;56
+Fairfield Park;49.798;-97.166;33
+Grant Park;49.857;-97.164;30
+Crescent Park;49.838;-97.142;26
+Parc La Salle;49.765;-97.160;24
+Normand Park;49.805;-97.120;21
+Bruce Park;49.877;-97.217;21
+Kern Park;49.897;-96.995;18
+Elm Park;49.855;-97.118;14
+River West Park;49.867;-97.318;14
+Southland Park;49.850;-97.042;11
+Niakwa Park;49.860;-97.091;10
+Roblin Park;49.854;-97.290;10
+#CA;New Brunswick
+Parkton;46.086;-64.795;137
+Southwood Park;45.925;-66.626;27
+Paquetville;47.668;-65.104;7
+Evergreen Park;46.113;-64.864;7
+#CA;Newfoundland and Labrador
+Churchill Park;47.577;-52.721;51
+Pasadena;49.017;-57.598;36
+Sesame Park;47.519;-52.762;29
+Wedgewood Park;47.607;-52.712;27
+The Park;47.519;-52.792;24
+Wishingwell Park;47.561;-52.734;20
+Kenmount Park;47.529;-52.801;19
+Virginia Park;47.598;-52.692;17
+Annjennete Park;47.613;-52.727;7
+#CA;Nova Scotia
+Clayton Park West;44.658;-63.669;166
+Eastern Passage;44.617;-63.482;117
+Manor Park;44.672;-63.549;77
+Clayton Park;44.660;-63.647;52
+Highfield Park;44.686;-63.589;27
+Crichton Park;44.681;-63.567;26
+Commodore Park;44.680;-63.531;20
+Paper Mill Lake;44.710;-63.680;20
+Parrsboro;45.406;-64.326;15
+Bel Ayr Park;44.675;-63.506;13
+Mulgrave Park;44.669;-63.601;7
+#CA;Nunavut
+Pangnirtung;66.146;-65.700;15
+#CA;Ontario
+Parkwoods-Donalda;43.755;-79.330;348
+Dorset Park;43.754;-79.282;250
+High Park-Swansea;43.645;-79.468;239
+Bedford Park-Nortown;43.731;-79.420;232
+High Park North;43.656;-79.475;222
+Flemingdon Park;43.718;-79.332;219
+South Parkdale;43.637;-79.439;218
+Thorncliffe Park;43.708;-79.350;211
+Rosedale-Moore Park;43.683;-79.380;209
+Moss Park;43.655;-79.372;205
+O'Connor-Parkview;43.707;-79.312;187
+Kennedy Park;43.723;-79.261;171
+Clanton Park;43.742;-79.446;165
+Lawrence Park South;43.717;-79.406;152
+Yorkdale-Glen Park;43.715;-79.457;148
+Lawrence Park North;43.730;-79.404;146
+Blossom Park;45.349;-75.627;142
+Palmerston-Little Italy;43.659;-79.418;138
+Paris;43.200;-80.383;123
+Weston-Pellam Park;43.674;-79.460;111
+Regent Park;43.660;-79.362;108
+Pelmo Park-Humberlea;43.713;-79.528;107
+Bridle Path-Sunnybrook-York Mills;43.731;-79.379;93
+Pioneer Park;43.393;-80.441;91
+Heritage Park;43.456;-80.444;73
+Stanley Park;43.446;-80.444;72
+Huron Park;43.402;-80.479;66
+Parry Sound;45.347;-80.035;63
+Viscount Alexander Park;45.453;-75.631;54
+Auden Park;44.233;-76.585;52
+Mount Hope Huron Park;43.459;-80.496;50
+Vickers Park;48.375;-89.261;43
+College Park;48.394;-89.290;41
+Calvin Park;44.233;-76.524;37
+Mill Courtland Woodside Park;43.438;-80.484;36
+County Park;48.458;-89.247;34
+Strathcona Park;44.255;-76.524;31
+Polson Park;44.232;-76.530;30
+Rockcliffe Park;45.450;-75.683;19
+Parkhill;43.160;-81.685;17
+Grenville Park;44.242;-76.534;16
+Parkdale;48.386;-89.307;14
+Paisley;44.306;-81.273;10
+Patrick Fogarty Catholic Secondary School;44.626;-79.431;10
+#CA;Prince Edward Island
+Spring Park;46.250;-63.144;43
+Parkdale;46.252;-63.118;27
+Hillsborough Park;46.267;-63.106;12
+#CA;Quebec
+Parc-Extension;45.530;-73.632;338
+Milton-Parc;45.510;-73.575;110
+Otterburn Park;45.533;-73.216;85
+Baie-Saint-Paul;47.441;-70.499;71
+Saint-Pascal;47.518;-69.803;35
+Saint-Paul-d'Abbotsford;45.435;-72.883;29
+Saint-Pamphile;46.958;-69.781;23
+Saint-Paul-de-l'Île-aux-Noix;45.129;-73.279;21
+Papineauville;45.617;-75.016;16
+Parc-Boutin;45.292;-73.262;11
+Saint-Pacôme;47.405;-69.950;11
+Saint-Fabien-de-Panet;46.654;-70.147;9
+Notre-Dame-de-la-Paix;45.808;-74.965;6
+Sainte-Apolline-de-Patton;46.807;-70.195;5
+#CA;Saskatchewan
+Albert Park;50.407;-104.631;125
+Confederation Park;52.140;-106.737;76
+Coronation Park;50.476;-104.623;72
+Whitmore Park;50.404;-104.607;66
+College Park;52.121;-106.595;62
+Argyle Park;50.490;-104.628;61
+Parkridge;52.124;-106.751;54
+College Park East;52.119;-106.576;50
+City Park;52.138;-106.654;49
+Pacific Heights;52.135;-106.742;46
+Brevoort Park;52.110;-106.610;42
+Nutana Park;52.094;-106.630;31
+Regent Park;50.473;-104.646;29
+Hudson Bay Park;52.145;-106.689;22
+North Park;52.147;-106.645;21
+Gladmer Park;50.436;-104.602;20
+Grosvenor Park;52.118;-106.628;17
+Holiday Park;52.108;-106.698;17
+#CH;Vaud
+Payerne;46.822;6.938;99
+Paudex;46.505;6.668;14
+Palézieux;46.542;6.840;12
+Pampigny;46.581;6.429;8
+Pailly;46.701;6.675;4
+#CI;Abidjan Autonomous District
+Pamafrique;5.317;-3.800;30
+#CI;Bas-Sassandra District
+Pauli-Brousse;4.963;-6.190;85
+Pata;4.617;-7.241;9
+Pauly-Chantier;4.999;-6.280;8
+#CI;Comoé District
+Padiégnan;6.978;-3.423;44
+#CI;Goh-Djiboua
+Payopa;6.195;-5.757;33
+#CI;Lacs District
+Panigokro;7.441;-4.013;21
+#CI;Lagunes District
+Palmindustrie Tamabo;5.441;-4.795;52
+Palmci;5.278;-4.988;37
+Pacobo;6.167;-4.937;22
+Pandah;5.279;-4.530;16
+#CI;Montagnes
+Pagnébly;7.248;-7.132;52
+Pahoubli;6.397;-8.375;47
+Paris Léona;6.351;-7.528;31
+Pauléoula;5.821;-7.401;23
+Pantrokin;6.556;-8.336;11
+Pané;7.294;-7.464;7
+#CI;Sassandra-Marahoue
+Pakouabo;7.157;-5.793;74
+Pahoufla;7.530;-5.974;37
+Pahoubigrofla;7.538;-5.968;22
+Patizia;6.974;-5.536;18
+Pakogui;6.999;-5.631;11
+#CI;Savanes District
+Papara;10.624;-6.253;29
+Paatogo;9.093;-6.595;24
+Parawalakaha;9.589;-5.162;14
+Paraka;9.315;-4.615;7
+Patarakaha;9.403;-5.627;5
+#CI;Vallée du Bandama District
+Pangbabo;7.781;-5.079;24
+Pataparidougou;8.145;-4.293;9
+Patanou;7.431;-5.303;9
+Pambassou;7.523;-5.482;8
+Pato;7.331;-5.337;7
+Paraladougou;8.409;-4.711;7
+Panakalo;8.199;-4.341;6
+Panangana;8.511;-4.401;5
+#CI;Woroba
+Paniko;8.520;-5.980;31
+#CI;Zanzan District
+Pana;8.228;-3.341;43
+Parhadi;8.460;-3.537;37
+Pala;8.136;-3.560;21
+Pambasso;7.612;-3.137;19
+Panzarai;9.423;-3.105;19
+Pambariba;7.402;-3.286;10
+Panayo;8.252;-3.261;8
+#CL;Araucania
+Capitán Pastene;-38.194;-72.993;26
+#CL;Coquimbo Region
+Monte Patria;-30.695;-70.958;139
+Paiguano;-30.029;-70.517;43
+#CL;Los Lagos Region
+San Pablo;-40.413;-73.011;53
+Palena;-43.619;-71.804;18
+#CL;O'Higgins Region
+Palmilla;-34.593;-71.364;23
+Paredones;-34.648;-71.899;18
+#CL;Valparaiso
+Panquehue;-32.771;-70.836;68
+Papudo;-32.508;-71.444;40
+#CN;
+Shenzhen Bay Park;22.499;113.952;10
+#CN;Chongqing
+Panlong;30.635;107.850;186
+Panlong;30.907;108.710;0
+Pankeng;28.453;120.586;0
+#CN;Fujian
+Pandu;26.236;119.450;36
+Panyang;26.549;118.831;9
+Panjing;25.053;116.528;0
+Pangu;25.978;118.802;0
+#CN;Gansu
+Pangjia;34.287;104.281;80
+Pandi;33.016;105.184;0
+#CN;Guangdong
+College Park;22.653;113.838;50
+Haihua Park (Southwest gate);22.564;113.887;10
+Paotai;23.522;116.496;0
+Paitan;23.486;113.771;0
+Paisha;23.537;112.528;0
+Pantian;23.919;116.323;0
+Panzhou;21.926;110.849;0
+#CN;Guizhou
+Panxin;28.022;109.236;0
+Panshi;28.221;109.295;0
+#CN;Hebei
+Pangcun;38.615;114.967;0
+#CN;Heilongjiang
+Pangu;52.717;123.817;63
+#CN;Henan
+Panlong;32.807;114.024;0
+#CN;Hubei
+Pantang;30.998;114.888;0
+Panjiawan;30.221;111.199;0
+Paizhou;30.216;113.935;0
+Paishi;29.722;115.055;0
+Pailou;31.054;112.282;0
+#CN;Hunan
+Pailou’ao;27.341;109.918;8
+Pantang;29.215;111.506;0
+Paibi;28.383;109.533;0
+Pailou;29.550;109.857;0
+Paiwu;28.365;109.409;0
+Pailiao;28.376;109.604;0
+#CN;Jiangsu
+Pancheng;32.212;118.708;0
+#CN;Jiangxi
+Pangushan;25.643;115.422;0
+Paibu;28.434;114.248;0
+Paishan;28.460;118.279;0
+Pangu;27.432;115.007;0
+#CN;Liaoning
+Pailou;40.733;122.817;0
+#CN;Shaanxi
+Pangguang;34.029;108.662;0
+Panlong;34.418;107.198;0
+Panxi;34.323;107.403;0
+#CN;Sichuan
+Panlian;26.888;102.108;0
+#CN;Tianjin
+Panzhuang;39.339;117.468;49
+Panggezhuang;39.805;117.166;32
+#CN;Tibet
+Paingar;31.198;94.035;0
+Pagri;27.750;89.167;0
+Pagnag;32.270;91.681;0
+Partang;29.284;90.251;0
+Paicun;29.508;94.848;0
+#CN;Xinjiang
+Paikeqi;38.550;77.208;198
+Payxambabazar;41.451;82.577;0
+#CN;Yunnan
+Panjiang;24.020;103.125;0
+#CN;Zhejiang
+Panfeng;28.939;120.540;0
+Paitou;29.606;120.151;0
+Panbanqiao;30.385;119.871;0
+Pan’an;29.054;120.438;0
+#CO;Amazonas Department
+Pacoa;0.055;-71.222;5
+#CO;Bolívar
+San Pablo;7.478;-73.923;0
+#CO;Boyacá
+Paipa;5.780;-73.117;136
+Pauna;5.659;-73.983;64
+San Pablo de Borbur;5.651;-74.070;58
+Pajarito;5.293;-72.703;13
+Páez;5.101;-73.051;12
+Pachavita;5.140;-73.397;10
+San José de Pare;6.017;-73.547;9
+Panqueba;6.445;-72.463;7
+Paya;5.625;-72.423;3
+Paz de Río;5.985;-72.751;0
+#CO;Caldas Department
+Palestina;5.021;-75.622;136
+Pácora;5.527;-75.459;132
+#CO;Caquetá
+El Paujíl;1.570;-75.329;76
+#CO;Casanare Department
+San Luis de Palenque;5.421;-71.732;20
+#CO;Cauca Department
+Padilla;3.224;-76.313;45
+Paispamba;2.255;-76.611;14
+#CO;Cesar Department
+El Paso;9.657;-73.747;64
+#CO;Chocó
+El Cantón de San Pablo;5.339;-76.731;33
+Pie de Pató;5.516;-76.974;32
+San José del Palmar;4.896;-76.234;24
+Paimandó;5.483;-76.740;0
+#CO;Cundinamarca
+Pasca;4.307;-74.301;32
+Paratebueno;4.376;-73.215;20
+Pandi;4.191;-74.487;13
+Paime;5.371;-74.152;8
+La Palma;5.359;-74.390;0
+#CO;Huila Department
+Palestina;1.724;-76.134;105
+Palermo;2.889;-75.435;99
+Paicol;2.450;-75.775;17
+#CO;Nariño
+San Pablo;1.673;-77.014;65
+Payán;1.766;-78.183;29
+#CO;Norte de Santander Department
+Pamplonita;7.436;-72.638;9
+#CO;Santander Department
+Puerto Parra;6.651;-74.057;14
+Páramo;6.416;-73.170;8
+Palmas del Socorro;6.408;-73.288;7
+Palmar;6.538;-73.292;4
+#CO;Sucre Department
+Los Palmitos;9.379;-75.268;144
+Palmito;9.332;-75.542;53
+#CO;Tolima Department
+Palocabildo;5.117;-75.017;91
+#CR;Cartago Province
+Pacayas;9.807;-84.048;16
+#CR;Limón Province
+Pacuarito;10.102;-83.470;0
+#CR;Puntarenas Province
+Parrita;9.522;-84.323;37
+Paquera;9.820;-84.935;15
+#CR;San José
+Palmichal;9.838;-84.204;15
+San Pablo;9.683;-84.040;0
+#CU;Guantánamo Province
+Palenque;20.365;-74.970;0
+#CU;Havana
+Víbora Park;23.081;-82.354;230
+San Francisco de Paula;23.063;-82.296;14
+#CU;Pinar del Río
+La Palma;22.748;-83.555;0
+#CV;Praia
+Palmarejo;14.910;-23.531;134
+Palmarejo Grande;14.920;-23.540;24
+Vale Palmarejo;14.922;-23.545;17
+Paiol;14.927;-23.505;17
+#CV;Sal
+São Paulo;16.602;-22.903;32
+Palmeira;16.758;-22.983;23
+#CV;Santa Catarina
+Palha Carga;15.072;-23.698;8
+#CV;São Filipe
+Patim;14.873;-24.426;8
+#CV;São Vicente
+Ribeira de Passarão;16.868;-24.975;9
+#CY;Ammochostos
+Paralímni;35.039;33.982;118
+#CY;Larnaka
+Páno Léfkara;34.817;33.283;10
+#CY;Limassol
+Páno Polemídia;34.706;32.993;38
+Parekklisha;34.746;33.158;14
+Páchna;34.779;32.794;10
+Palodeia;34.745;33.006;8
+Páno Kivídes;34.757;32.857;7
+#CY;Nicosia
+Páno Defterá;35.078;33.266;20
+#CY;Pafos
+Pano Panagia;34.920;32.632;6
+#CZ;Central Bohemia
+Pavlíkov;50.056;13.736;10
+Panenské Břežany;50.214;14.440;7
+Pátek;50.166;15.158;5
+#CZ;Hradec Králové Region
+Nová Paka;50.494;15.515;92
+Stará Paka;50.510;15.494;20
+#CZ;Moravian-Silesian Region
+Paskov;49.732;18.290;39
+Palkovice;49.635;18.315;35
+#CZ;Olomouc Region
+Paseka;49.796;17.223;13
+Pavlovice u Přerova;49.469;17.548;8
+Pavlov;49.743;16.879;7
+Partutovice;49.631;17.708;5
+#CZ;Plzeň Region
+Pačejov;49.388;13.625;8
+#CZ;South Moravian
+Velké Pavlovice;48.905;16.816;31
+Bohdalice-Pavlovice;49.220;17.035;10
+Pasohlávky;48.903;16.544;7
+Pavlov;48.874;16.672;6
+Pavlice;48.971;15.899;5
+#CZ;Vysocina
+Pacov;49.471;15.002;48
+#CZ;Zlín
+Pačlavice;49.260;17.169;9
+Pašovice;49.080;17.644;7
+#DE;Baden-Wurttemberg
+Paradies;47.666;9.164;61
+Pappelau;48.368;9.806;7
+#DE;Bavaria
+Pasing;48.141;11.456;357
+Parsberg;49.161;11.718;68
+Pappenheim;48.934;10.974;45
+Palling;48.002;12.637;34
+Parkstetten;48.917;12.600;30
+Partenstein;50.042;9.520;28
+Pähl;47.900;11.183;24
+Parkstein;49.729;12.068;23
+Pastetten;48.199;11.944;23
+Painten;48.997;11.819;23
+Patersdorf;49.017;12.983;18
+Paunzhausen;48.475;11.565;15
+#DE;Brandenburg
+Groß Pankow;53.120;12.051;47
+Paulinenaue;52.677;12.711;13
+Päwesin;52.511;12.715;6
+Passow;53.143;14.114;0
+#DE;Hamburg
+St. Pauli;53.557;9.964;219
+#DE;Hesse
+Panrod;50.256;8.132;6
+#DE;Lower Saxony
+Pattensen;52.264;9.764;139
+Pappelberg;52.285;10.574;27
+Parsau;52.535;10.890;20
+Padingbüttel;53.700;8.533;5
+#DE;Mecklenburg-Vorpommern
+Pasewalk;53.506;13.990;121
+Paulsstadt;53.633;11.404;83
+Pampow;53.754;12.607;30
+Papendorf;54.035;12.133;25
+Bartenshagen-Parkentin;54.081;11.978;13
+Parchtitz;54.438;13.399;8
+Passow;53.507;12.053;8
+Pantelitz;54.301;12.969;8
+Patzig;54.465;13.396;5
+#DE;North Rhine-Westphalia
+Neu-Pattern;50.889;6.277;12
+#DE;Rheinland-Pfalz
+Partenheim;49.884;8.082;16
+Palzem;49.567;6.367;13
+Patersberg;50.150;7.733;4
+Panzweiler;50.017;7.300;3
+Paschel;49.633;6.683;3
+Pantenburg;50.083;6.833;3
+#DE;Saxony
+Pausa;50.582;11.997;39
+Panschwitz-Kuckau;51.234;14.198;22
+#DE;Schleswig-Holstein
+Panker;54.333;10.567;16
+Padenstedt;54.049;9.920;13
+Pahlen;54.268;9.296;12
+Panten;53.664;10.619;7
+Klein Pampau;53.512;10.589;6
+Passade;54.366;10.320;3
+Groß Pampau;53.522;10.562;1
+#DE;State of Berlin
+Pankow;52.569;13.402;654
+#DE;Thuringia
+Paitzdorf;50.850;12.217;4
+Paska;50.620;11.629;1
+#DK;North Denmark
+Pandrup;57.221;9.676;28
+#DK;South Denmark
+Padborg;54.827;9.362;43
+#DO;Azua Province
+Padre Las Casas;18.732;-70.939;85
+Palmar de Ocoa;18.297;-70.586;20
+#DO;Baoruco Province
+El Palmar;18.411;-71.246;24
+#DO;Barahona Province
+Paraíso;17.992;-71.165;65
+#DO;Dajabón
+Partido;19.484;-71.547;22
+#DO;Monte Cristi Province
+Hatillo Palma;19.663;-71.194;36
+#DO;Peravia
+Paya;18.262;-70.296;69
+#DO;San Cristóbal
+Sabana Grande de Palenque;18.263;-70.148;48
+#DO;Santiago Province
+Palmar Arriba;19.540;-70.738;37
+#EC;Azuay
+Paute;-2.780;-78.762;0
+Paccha;-2.899;-78.935;0
+#EC;Bolívar
+San Luis de Pambil;-1.234;-79.240;0
+#EC;Chimborazo Province
+San Isidro de Patulú;-1.586;-78.690;0
+San Gerardo de Pacaicaguán;-1.639;-78.616;0
+Palmira;-2.082;-78.731;0
+Pallatanga;-1.999;-78.966;0
+#EC;Cotopaxi
+San Juan de Pastocalle;-0.727;-78.635;0
+#EC;El Oro
+Paccha;-3.588;-79.666;0
+#EC;Esmeraldas
+Pampanal de Bolívar;1.353;-78.894;11
+#EC;Guayas
+Palestina;-1.937;-79.714;94
+Palestina;-1.628;-79.979;0
+Padre Juan Bautista Aguirre;-1.877;-79.862;0
+#EC;Imbabura
+Pablo Arenas;0.501;-78.192;0
+#EC;Loja
+San Pablo de Tenta;-3.598;-79.288;0
+El Paraíso de Celén;-3.601;-79.339;0
+#EC;Los Ríos
+Palenque;-1.438;-79.757;91
+#EC;Manabí
+Paján;-1.553;-80.428;92
+Pedro Pablo Gómez;-1.627;-80.561;0
+#EC;Morona-Santiago Province
+Palora;-1.701;-77.966;65
+#EC;Napo
+Papallacta;-0.377;-78.142;0
+#EC;Orellana Province
+El Paraíso;-0.226;-76.848;0
+#EC;Pichincha
+Pacto;0.142;-78.767;0
+#EC;Sucumbíos
+Pacayacu;-0.041;-76.586;0
+Pañacocha;-0.451;-76.069;0
+#EC;Zamora Chinchipe
+Palanda;-4.650;-79.132;0
+El Pangui;-3.626;-78.588;0
+#EE;Harjumaa
+Paldiski;59.357;24.053;35
+Pärnamäe;59.502;24.859;20
+#EE;Järvamaa
+Paide;58.888;25.540;78
+#EE;Jõgevamaa
+Palamuse;58.685;26.579;5
+#EE;Lääne
+Palivere;58.970;23.903;7
+#EE;Lääne-Virumaa
+Pajusti;59.274;26.423;8
+#EE;Pärnumaa
+Paikuse;58.379;24.634;20
+Pärnu-Jaagupi;58.611;24.507;13
+#EE;Viljandimaa
+Abja-Paluoja;58.125;25.350;11
+#EE;Võrumaa
+Parksepa;57.910;26.983;7
+#ES;Andalusia
+Palos de la Frontera;37.235;-6.895;111
+Fuente Palmera;37.705;-5.100;108
+La Palma del Condado;37.386;-6.552;108
+Padul;37.025;-3.627;73
+Paradas;37.290;-5.497;71
+Paterna de Rivera;36.522;-5.866;53
+Palomares del Río;37.322;-6.059;48
+Paterna del Campo;37.419;-6.402;36
+Palenciana;37.249;-4.583;16
+Paymogo;37.740;-7.345;13
+Partaloa;37.408;-2.225;6
+Padules;36.998;-2.774;5
+Paterna del Río;37.022;-2.953;4
+Pampaneira;36.940;-3.361;3
+Parauta;36.656;-5.129;2
+#ES;Aragon
+Panticosa;42.724;-0.282;8
+Paniza;41.284;-1.212;7
+Paracuellos de Jiloca;41.314;-1.640;5
+Paracuellos de la Ribera;41.423;-1.562;2
+Palomar de Arroyos;40.779;-0.751;2
+Pancrudo;40.762;-1.030;1
+Palo;42.323;0.244;0
+#ES;Asturias
+Parres;43.350;-5.150;57
+#ES;Balearic Islands
+Palma;39.569;2.650;4382
+Palmanova;39.525;2.539;70
+Can Pastilla;39.536;2.718;54
+#ES;Canary Islands
+El Paso;28.650;-17.883;75
+Fuencaliente de la Palma;28.492;-17.845;19
+#ES;Castille and León
+Santa María del Páramo;42.355;-5.752;31
+Palazuelos de Eresma;40.931;-4.061;28
+Paredes de Nava;42.154;-4.692;23
+Bustillo del Páramo;42.441;-5.793;16
+Palacios del Sil;42.876;-6.431;13
+Villadangos del Páramo;42.517;-5.767;10
+Palacios de la Sierra;41.964;-3.128;9
+Páramo del Sil;42.821;-6.487;8
+Bercianos del Páramo;42.380;-5.708;7
+Roperuelos del Páramo;42.238;-5.782;7
+La Parrilla;41.536;-4.534;6
+Urdiales del Páramo;42.370;-5.773;6
+Zotes del Páramo;42.273;-5.736;6
+Paradinas de San Juan;40.983;-5.154;6
+Murias de Paredes;42.850;-6.192;6
+Pozuelo del Páramo;42.171;-5.768;5
+Pajares de la Lampreana;41.716;-5.694;5
+Palaciosrubios;41.052;-5.195;5
+Palacios de la Valduerna;42.328;-5.938;5
+Pancorbo;42.634;-3.112;5
+Palacios de Goda;41.118;-4.785;4
+Pajares de los Oteros;42.330;-5.473;4
+Pampliega;42.206;-3.987;4
+Villota del Páramo;42.552;-4.849;4
+Valdefuentes del Páramo;42.324;-5.831;4
+Palacios de Sanabria;42.059;-6.524;3
+Parada de Rubiales;41.148;-5.436;3
+Papatrigo;40.868;-4.834;3
+Palenzuela;42.095;-4.130;3
+Parada de Arriba;40.987;-5.793;2
+Palazuelo de Vedija;41.930;-5.145;2
+San Vicente del Palacio;41.219;-4.852;2
+Palacios del Pan;41.602;-5.878;2
+Padiernos;40.622;-4.845;2
+Palacios del Arzobispo;41.167;-5.889;2
+Pajares de Adaja;40.924;-4.640;2
+San Pablo de la Moraleja;41.161;-4.778;2
+Pajares de la Laguna;41.088;-5.509;1
+Pardilla;41.552;-3.711;1
+Susinos del Páramo;42.471;-3.926;1
+Negrilla de Palencia;41.092;-5.592;1
+Páramo de Boedo;42.578;-4.400;1
+Padilla de Arriba;42.438;-4.191;1
+Padilla de Abajo;42.408;-4.177;1
+Valles de Palenzuela;42.120;-4.077;1
+Pedrosa del Páramo;42.442;-3.972;1
+Payo de Ojeda;42.719;-4.478;1
+Bustillo del Páramo de Carrión;42.355;-4.740;1
+Palazuelos de la Sierra;42.212;-3.460;1
+Padrones de Bureba;42.706;-3.533;1
+San Pascual;40.881;-4.756;0
+Pastores;40.515;-6.510;0
+Pajarejos;41.390;-3.590;0
+San Esteban de los Patos;40.747;-4.624;0
+Moraleja de las Panaderas;41.276;-4.825;0
+Pascualcobo;40.656;-5.277;0
+Palencia de Negrilla;41.094;-5.602;0
+Palazuelos de Muñó;42.197;-3.990;0
+#ES;Castille-La Mancha
+Motilla del Palancar;39.567;-1.883;56
+Pantoja;40.043;-3.833;31
+San Lorenzo de la Parrilla;39.851;-2.361;13
+Pastrana;40.419;-2.923;11
+Palomares del Campo;39.947;-2.598;9
+Palomeque;40.120;-3.964;8
+Pareja;40.556;-2.649;5
+Paterna del Madera;38.598;-2.344;5
+Villaverde y Pasaconsol;39.771;-2.266;4
+Parrillas;40.062;-5.064;4
+Sotillo de las Palomas;40.104;-4.827;2
+Paracuellos;39.717;-1.783;2
+Campillos-Paravientos;39.983;-1.550;1
+Pajarón;39.950;-1.783;1
+Paredes de Escalona;40.205;-4.431;1
+Pajaroncillo;39.950;-1.733;1
+San Pedro Palmiches;40.430;-2.406;1
+Paredes;40.066;-2.854;1
+Pálmaces de Jadraque;41.056;-2.911;1
+Paredes de Sigüenza;41.243;-2.734;0
+Pardos;40.948;-1.926;0
+#ES;Catalonia
+el Parc i la Llacuna del Poblenou;41.399;2.190;150
+el Bon Pastor;41.437;2.202;128
+Pallejà;41.424;1.995;111
+Santa Maria de Palautordera;41.694;2.446;77
+els Pallaresos;41.175;1.271;40
+Pals;41.971;3.148;24
+Calella de Palafrugell;41.892;3.187;7
+Paüls;40.917;0.400;6
+Pau;42.316;3.116;4
+Palau-sator;41.989;3.110;3
+Sant Feliu de Pallerols;42.077;2.509;0
+Parlavà;42.022;3.032;0
+Palol de Revardit;42.067;2.800;0
+Palafolls;41.667;2.750;0
+#ES;Extremadura
+La Parra;38.521;-6.623;14
+Casar de Palomero;40.295;-6.257;13
+Palomas;38.693;-6.135;7
+Palomero;40.247;-6.277;5
+Santa Cruz de Paniagua;40.192;-6.340;4
+#ES;Galicia
+Padrón;42.739;-8.661;90
+Pastoriza;43.333;-8.467;34
+Pantón;42.517;-7.600;32
+Padrenda;42.133;-8.150;24
+Paradela;42.767;-7.567;24
+Palmeira;42.583;-8.950;19
+O Páramo;42.947;-7.296;19
+Paderne;43.286;-8.174;0
+#ES;La Rioja
+Pazuengos;42.318;-2.925;0
+#ES;Madrid
+Fuencarral-El Pardo;40.498;-3.731;2201
+Palomeras Sureste;40.385;-3.637;432
+Palomeras Bajas;40.385;-3.659;405
+Pacífico;40.404;-3.679;330
+Palos de Moguer;40.404;-3.695;251
+Palacio;40.415;-3.714;235
+San Pascual;40.443;-3.653;183
+Paracuellos de Jarama;40.504;-3.528;143
+Pavones;40.399;-3.632;88
+Palomas;40.453;-3.616;69
+El Pardo;40.515;-3.773;37
+Patones;40.856;-3.485;4
+#ES;Murcia
+Lo Pagán;37.818;-0.788;30
+Las Palas;37.663;-1.190;14
+Cabo de Palos;37.633;-0.692;11
+#ES;Valencia
+Alfara del Patriarca;39.550;-0.383;28
+Palma de Gandía;38.927;-0.220;17
+Cortes de Pallás;39.250;-0.933;10
+Parcent;38.745;-0.064;9
+Palmera;38.939;-0.154;6
+Palomar;38.854;-0.502;5
+Pavías;39.967;-0.483;1
+Palanques;40.718;-0.179;0
+#ET;South Ethiopia Regional State
+Paracho;6.662;37.838;0
+#FI;Kainuu
+Paltamo;64.417;27.833;30
+#FI;Kanta-Häme
+Parola;61.046;24.355;0
+#FI;North Ostrobothnia
+Pateniemi;65.079;25.409;45
+#FI;Paijat-Hame
+Padasjoki;61.350;25.283;27
+#FI;Pirkanmaa
+Pälkäne;61.334;24.272;62
+Parkano;62.017;23.017;61
+Pappila;61.496;23.869;38
+#FI;South Karelia
+Parikkala;61.550;29.500;43
+Pallo;61.065;28.168;21
+#FI;Southwest Finland
+Pargas;60.307;22.301;120
+Paimio;60.457;22.687;112
+Pääskyvuori;60.446;22.335;45
+Pahaniemi;60.454;22.201;44
+Pansio;60.447;22.164;28
+Paattinen;60.601;22.390;24
+#FI;Uusimaa
+Pasila;60.199;24.932;129
+Pakila;60.243;24.949;107
+Patola;60.233;24.954;104
+Pakkala;60.286;24.957;102
+Länsi-Pakila;60.242;24.927;70
+Paloheinä;60.254;24.928;59
+Länsi-Pasila;60.199;24.923;54
+Päiväkumpu;60.327;25.105;39
+Itä-Pasila;60.199;24.940;37
+Itä-Pakila;60.248;24.958;34
+Pajamäki;60.218;24.859;19
+Painiitty;60.234;24.834;10
+#FR;Auvergne-Rhône-Alpes
+Seyssinet-Pariset;45.177;5.694;135
+Passy;45.923;6.696;116
+Saint-Paul-Trois-Châteaux;44.346;4.764;80
+Saint-Paul-en-Jarez;45.485;4.571;40
+Panissières;45.792;4.342;28
+Saint-Paulien;45.136;3.813;22
+Saint-Pierre-la-Palud;45.791;4.612;21
+Saint-Paul-de-Varces;45.072;5.642;20
+Saint-Paul-en-Chablais;46.380;6.625;19
+Saint-Paul-lès-Romans;45.067;5.132;16
+Paslières;45.929;3.497;14
+Châtillon-la-Palud;45.972;5.253;14
+Saint-Laurent-du-Pape;44.823;4.767;14
+Saint-Paul;45.398;4.226;14
+Saint-Paul-de-Varax;46.097;5.130;13
+La Pacaudière;46.179;3.863;12
+Saint-Paul-des-Landes;44.944;2.314;11
+Paulhaguet;45.208;3.513;10
+Parcieux;45.917;4.824;10
+Nâves-Parmelan;45.935;6.192;10
+Paladru;45.476;5.556;9
+Pajay;45.363;5.135;9
+Saint-Paul-le-Jeune;44.340;4.154;8
+Passins;45.688;5.430;8
+Le Passage;45.534;5.512;7
+Pact;45.352;4.989;7
+Parent;45.624;3.230;7
+Paulhac;45.301;3.348;7
+Pallud;45.684;6.389;7
+Saint-Paul-sur-Isère;45.598;6.439;6
+Épercieux-Saint-Paul;45.790;4.210;6
+Paray-sous-Briailles;46.290;3.365;5
+Parmilieu;45.840;5.356;5
+Parigny;45.992;4.102;5
+Parentignat;45.534;3.291;5
+Panossas;45.677;5.204;5
+Palladuc;45.905;3.628;5
+Parnans;45.110;5.143;5
+#FR;Bourgogne-Franche-Comté
+Paray-le-Monial;46.455;4.116;98
+Paron;48.179;3.251;45
+Palinges;46.554;4.220;15
+Saint-Parize-le-Châtel;46.854;3.183;13
+Parcey;47.022;5.487;9
+Parigny-les-Vaux;47.091;3.149;9
+Passavant-la-Rochère;47.968;6.036;8
+Parly;47.765;3.348;7
+Oye-et-Pallet;46.849;6.330;6
+Pagny-le-Château;47.047;5.195;5
+#FR;Brittany
+Pacé;48.149;-1.774;86
+Paimpol;48.778;-3.047;86
+Pabu;48.587;-3.137;28
+Le Palais;47.346;-3.156;26
+Saint-Pabu;48.565;-4.600;16
+Paimpont;48.018;-2.170;15
+Parigné;48.428;-1.193;12
+Pancé;47.881;-1.659;10
+Le Tour-du-Parc;47.526;-2.646;9
+Paule;48.236;-3.445;7
+Parcé;48.273;-1.201;7
+Saint-Aubin-du-Pavail;48.044;-1.462;6
+Parthenay-de-Bretagne;48.192;-1.829;6
+#FR;Centre-Val de Loire
+Pannes;48.019;2.668;31
+Parçay-Meslay;47.442;0.748;23
+Patay;48.048;1.695;21
+Saint-Paterne-Racan;47.602;0.485;16
+Neuvy-Pailloux;46.885;1.862;13
+Paucourt;48.038;2.795;9
+Palluau-sur-Indre;46.943;1.313;8
+Saint-Patrice;47.284;0.294;7
+Saint-Palais;47.233;2.420;6
+Panzoult;47.146;0.401;6
+Parnac;46.454;1.443;6
+Parçay-sur-Vienne;47.106;0.477;6
+#FR;Corsica
+Patrimonio;42.698;9.363;7
+#FR;Grand Est
+Pagny-sur-Moselle;48.984;6.021;41
+Saint-Parres-aux-Tertres;48.298;4.118;27
+Pargny-sur-Saulx;48.769;4.838;22
+Maizières-la-Grande-Paroisse;48.510;3.786;15
+Payns;48.383;3.978;11
+Saint-Parres-lès-Vaudes;48.171;4.217;10
+Pagny-sur-Meuse;48.688;5.718;9
+Pange;49.086;6.354;8
+Pars-lès-Romilly;48.486;3.730;7
+Pagney-derrière-Barine;48.693;5.846;6
+Palis;48.283;3.700;6
+#FR;Hauts-de-France
+Villers-Saint-Paul;49.289;2.490;62
+Le Touquet-Paris-Plage;50.524;1.586;57
+Saint-Paul;49.430;2.008;15
+Pasly;49.402;3.296;10
+Paillencourt;50.247;3.274;10
+Pas-en-Artois;50.153;2.490;10
+Pavant;48.954;3.286;8
+Le Parcq;50.379;2.098;7
+Paillart;49.667;2.325;6
+Palluel;50.261;3.093;5
+Febvin-Palfart;50.538;2.315;5
+#FR;New Aquitaine
+Saint-Paul-lès-Dax;43.726;-1.053;118
+Parthenay;46.648;-0.247;116
+Panazol;45.839;1.310;101
+Le Passage;44.201;0.603;94
+Parempuyre;44.951;-0.606;71
+Le Palais-sur-Vienne;45.864;1.323;59
+Pauillac;45.200;-0.749;58
+Parentis-en-Born;44.352;-1.072;50
+Saint-Pantaléon-de-Larche;45.141;1.447;39
+Saint-Palais-sur-Mer;45.643;-1.088;37
+Saint-Vincent-de-Paul;43.744;-1.007;26
+Saint-Palais;43.328;-1.034;20
+Gensac-la-Pallue;45.651;-0.253;17
+Pamproux;46.396;-0.054;17
+Saint-Hilaire-la-Palud;46.264;-0.713;14
+Saint-Pardoux;46.571;-0.306;13
+Saint-Pardoux-Isaac;44.612;0.373;13
+Saint-Paul;45.751;1.432;12
+Saint-Pardoux-la-Rivière;45.494;0.746;11
+Saint-Vincent-de-Paul;44.954;-0.469;11
+Dun-le-Palestel;46.306;1.665;11
+Payzac;45.401;1.217;11
+Paillet;44.686;-0.365;11
+Payré;46.341;0.211;10
+Pardies;43.366;-0.586;10
+Saint-Paul;45.148;-0.605;9
+Saint-Pandelon;43.670;-1.039;8
+La Ferrière-en-Parthenay;46.657;-0.077;8
+Trois-Palis;45.641;0.056;7
+Beaulieu-sous-Parthenay;46.576;-0.235;7
+Pageas;45.678;1.000;6
+Saint-Pardoux-du-Breuil;44.477;0.193;6
+Pazayac;45.122;1.379;6
+Petit Palais;44.981;-0.064;6
+Parsac;46.202;2.152;6
+Saint-Paul-la-Roche;45.478;0.998;6
+Parleboscq;43.933;0.000;6
+Uchacq-et-Parentis;43.927;-0.560;5
+Payroux;46.214;0.484;5
+Saint-Paul-en-Gâtine;46.633;-0.616;5
+#FR;Normandy
+Pavilly;49.567;0.954;63
+Pacy-sur-Eure;49.017;1.383;52
+Saint-Pair-sur-Mer;48.815;-1.568;37
+La Lande-Patry;48.762;-0.599;18
+Parigny;48.594;-1.079;18
+Saint-Paër;49.515;0.879;12
+Passais;48.517;-0.767;8
+Saint-Paul-du-Vernay;49.188;-0.762;7
+Saint-Paul;48.742;-0.633;6
+Saint-Aquilin-de-Pacy;49.012;1.361;6
+Mesnil-Panneville;49.590;0.892;5
+Bernières-le-Patry;48.814;-0.737;5
+#FR;Occitanie
+Palavas-les-Flots;43.530;3.930;61
+Paulhan;43.540;3.460;32
+Pavie;43.610;0.589;24
+Palau-del-Vidre;42.572;2.961;23
+Payrin-Augmontel;43.544;2.354;21
+Saint-Paul-de-Fenouillet;42.811;2.504;20
+Palaja;43.173;2.388;20
+Saint-Paulet-de-Caisson;44.263;4.597;17
+Saint-Pargoire;43.528;3.520;15
+Saint-Paul-de-Jarrat;42.914;1.660;13
+Paulhac;43.756;1.557;10
+Saint-Paul-Cap-de-Joux;43.647;1.975;10
+Saint-Paul-et-Valmalle;43.627;3.676;8
+Saint-Papoul;43.331;2.037;8
+Villefranche-de-Panat;44.089;2.705;8
+Palaminy;43.203;1.070;7
+Pampelonne;44.123;2.244;7
+Saint-Paul-les-Fonts;44.082;4.614;7
+Payrignac;44.756;1.351;6
+Passa;42.579;2.812;6
+Payrac;44.796;1.472;6
+Parignargues;43.873;4.208;6
+Paulinet;43.849;2.432;6
+Parisot;43.800;1.829;6
+Villeneuve-du-Paréage;43.154;1.637;6
+Paziols;42.859;2.719;6
+Pauilhac;43.876;0.613;5
+Pailhès;43.431;3.186;5
+Palau-de-Cerdagne;42.415;1.968;5
+#FR;Pays de la Loire
+Sainte-Pazanne;47.104;-1.810;37
+Chavagnes-en-Paillers;46.892;-1.252;32
+Paimboeuf;47.287;-2.030;30
+Le Pallet;47.138;-1.336;26
+Pré-en-Pail;48.460;-0.198;21
+Parcé-sur-Sarthe;47.844;-0.201;19
+Saint-Paterne;48.417;0.111;17
+Paulx;46.963;-1.755;15
+Mouilleron-en-Pareds;46.676;-0.849;13
+Foussais-Payré;46.533;-0.683;13
+Bazoges-en-Pareds;46.657;-0.918;11
+Parçay-les-Pins;47.437;0.163;11
+Parigné-le-Pôlin;47.850;0.108;10
+Pannecé;47.485;-1.240;10
+Saint-Paul-en-Pareds;46.824;-0.986;10
+Parné-sur-Roc;48.007;-0.669;10
+Bazoges-en-Paillers;46.909;-1.137;9
+La Chapelle-Palluau;46.783;-1.623;7
+Palluau;46.805;-1.619;7
+Parigné-sur-Braye;48.316;-0.653;7
+Saint-Paul-du-Bois;47.081;-0.545;6
+Saint-Paul-Mont-Penit;46.797;-1.662;5
+Parennes;48.119;-0.185;5
+#FR;Provence-Alpes-Côte d'Azur
+Pasteur;43.721;7.283;134
+Saint-Pancrace;43.744;7.240;102
+Palais de Justice;43.289;5.375;55
+La Panouse;43.256;5.430;55
+Saint-Paul-de-Vence;43.700;7.117;30
+Palama;43.366;5.444;25
+Châteauneuf-du-Pape;44.056;4.832;22
+Althen-des-Paluds;44.004;4.959;21
+Villar-Saint-Pancrace;44.873;6.627;15
+Saint-Paul-en-Forêt;43.567;6.692;12
+Paradou;43.717;4.786;12
+Saint-Paul-lès-Durance;43.685;5.708;8
+#FR;Île-de-France
+Paris 13e Arrondissement;48.826;2.360;1778
+Paris 11e Arrondissement;48.858;2.380;1443
+Paris 12e Arrondissement;48.835;2.435;1403
+Paris 10e Arrondissement;48.877;2.359;835
+Saint-Vincent de Paul;48.881;2.355;203
+Paray-Vieille-Poste;48.714;2.363;76
+Parmain;49.112;2.215;56
+Saint-Pathus;49.071;2.799;53
+Le Plessis-Pâté;48.611;2.323;40
+La Grande-Paroisse;48.387;2.902;25
+Fontenay-en-Parisis;49.054;2.452;18
+Pamfou;48.461;2.870;9
+#GA;Ogooué-Lolo
+Pana;-1.672;12.630;19
+#GB;England
+Parsloes;51.550;0.135;153
+Crofton Park;51.451;-0.034;149
+Northumberland Park;51.604;-0.060;144
+Queen's Park;51.529;-0.209;128
+Crystal Palace;51.419;-0.079;123
+Elm Park;51.543;0.195;120
+Emerson Park;51.575;0.232;120
+Regent's Park;51.530;-0.162;116
+Belsize Park;51.548;-0.172;116
+Highams Park;51.608;-0.006;114
+Padiham;53.802;-2.315;113
+Wimbledon Park;51.435;-0.199;112
+Hyde Park;51.516;-0.173;103
+Parkstone;50.730;-1.945;96
+Par;50.351;-4.703;95
+Kiveton Park;53.341;-1.255;87
+Newbury Park;51.578;0.093;86
+Partington;53.419;-2.428;79
+Paddock Wood;51.182;0.382;78
+Carpenders Park;51.629;-0.383;70
+Moor Park;51.630;-0.434;59
+Paulton;51.305;-2.500;49
+Langley Park;54.800;-1.670;45
+Brookmans Park;51.720;-0.202;40
+Parbold;53.591;-2.770;39
+Pangbourne;51.484;-1.085;38
+Little Paxton;52.250;-0.258;32
+Trafford Park;53.469;-2.312;31
+Park Street;51.717;-0.333;29
+Papworth Everard;52.249;-0.118;29
+Partridge Green;50.959;-0.308;23
+Padstow;50.539;-4.937;23
+Pannal;53.960;-1.536;22
+Pant;52.790;-3.080;20
+Painswick;51.786;-2.196;18
+Pattingham;52.589;-2.265;17
+Patrington;53.684;-0.013;15
+Napsbury Park;51.722;-0.313;15
+Pateley Bridge;54.086;-1.760;14
+Great Paxton;52.261;-0.228;10
+Pawlett;51.180;-3.002;9
+Panfield;51.899;0.521;8
+Parson Drove;52.657;0.024;8
+Padbury;51.971;-0.953;8
+Packington;52.729;-1.466;7
+Pattishall;52.183;-1.021;7
+Paulerspury;52.103;-0.950;6
+Drayton Parslow;51.949;-0.780;6
+Pakenham;52.271;0.821;6
+Pavenham;52.189;-0.552;5
+Pailton;52.433;-1.309;5
+Paull;53.720;-0.233;0
+#GB;Scotland
+Patna;55.364;-4.506;22
+Pathhead;55.867;-2.967;10
+#GB;Wales
+Parc Seymour;51.622;-2.857;7
+#GE;Abkhazia
+Parnauti;42.943;41.166;7
+#GE;Mtskheta-Mtianeti
+Pasanauri;42.351;44.689;11
+#GE;Tbilisi
+P’at’ara Lilo;41.745;44.907;7
+#GG;
+Vale Parish;49.494;-2.518;96
+#GG;Forest
+Forest Parish;49.430;-2.602;16
+#GG;St Pierre du Bois
+Saint Pierre du Bois Parish;49.454;-2.638;20
+#GL;Sermersooq
+Paamiut;61.994;-49.668;13
+#GM;Central River
+Pateh Sam;13.617;-15.067;12
+#GM;Lower River
+Pakali Nding;13.467;-15.550;25
+#GQ;Annobon
+San Antonio de Palé;-1.407;5.632;44
+#GR;Attica
+Pallíni;38.005;23.883;148
+Paianía;37.955;23.854;146
+Papágou;37.986;23.793;140
+Néa Palátia;38.319;23.796;37
+Aghios Panteleímon;38.116;23.982;16
+Palaiá Fókaia;37.720;23.948;13
+Páchi;37.975;23.362;5
+#GR;Central Greece
+Paralía Avlídhos;38.380;23.628;31
+Agía Paraskeví Lamiéon;38.901;22.490;9
+Kalochóri - Panteíchi;38.388;23.596;8
+Paralía Vathéos;38.415;23.614;6
+Paralía Rachón;38.882;22.777;5
+#GR;Central Macedonia
+Ágios Pávlos;40.641;22.960;69
+Paralía;40.267;22.596;62
+Megáli Panagía;40.445;23.680;31
+Agía Paraskeví;40.481;23.049;22
+Palaífyto;40.783;22.274;15
+Patrída;40.561;22.185;13
+Palaiochóri;40.492;23.649;13
+Palaiokómi;40.871;23.901;12
+Palatítsia;40.484;22.343;9
+Paralímni;40.751;22.454;9
+Palaió Agionéri;40.815;22.727;9
+Palioúri;39.942;23.663;8
+Palaiós Mylótopos;40.803;22.326;8
+Palaiochóra;40.501;23.451;8
+Palaió Keramídi;40.314;22.464;8
+Palaiókastro;41.156;23.413;7
+Palaió Eleftherochóri;40.437;22.575;7
+Paralía Dionysíou;40.250;23.250;7
+Palaió Skyllítsi;40.606;22.329;6
+Palaiostáni;40.419;22.463;6
+Agía Paraskeví;40.949;23.457;6
+Paralímnio;40.985;23.670;5
+Parthéni;40.700;22.607;5
+#GR;Crete
+Palaióchora;35.231;23.682;24
+Palekastro;35.198;26.254;13
+Pánormos;35.418;24.691;12
+Áyiai Paraskiaí;35.209;25.205;9
+Pacheía Ámmos;35.109;25.809;8
+#GR;East Macedonia and Thrace
+Palaió Tsiflíki;40.905;24.351;22
+Palaiochóri;40.943;24.177;14
+Paralía Ofryníou;40.767;23.900;11
+Páchni;41.305;24.894;11
+Pagoúria;41.028;25.318;8
+Panayía;40.731;24.728;7
+Panagiá;40.898;24.242;7
+Paranésti;41.267;24.500;0
+#GR;Epirus
+Párga;39.286;20.400;108
+Paramythiá;39.471;20.511;26
+Pappadátes;39.314;20.793;13
+Parapótamos;39.549;20.324;11
+Parakálamos;39.863;20.565;7
+Agía Paraskeví;39.099;20.991;7
+Pachykálamos;39.083;21.014;6
+#GR;Ionian Islands
+Pantokrátor;37.732;20.828;9
+#GR;North Aegean
+Agía Paraskeví;39.248;26.272;22
+Pappádos;39.039;26.456;15
+Pámfila;39.157;26.522;13
+Palaiókipos;39.056;26.451;12
+Panagioúda;39.147;26.529;10
+Parákoila;39.169;26.141;9
+Pagóndas;37.672;26.831;5
+Palaiókastro;37.738;27.000;5
+#GR;Peloponnese
+Paralía Vérgas;37.007;22.157;20
+Palaiá Epídavros;37.638;23.156;17
+Pásion;38.013;22.728;13
+Parálio Ástros;37.417;22.766;11
+Paralía Tyroú;37.248;22.858;8
+Panarítis;37.631;22.823;6
+#GR;South Aegean
+Páros;37.083;25.150;53
+Paradeísi;36.400;28.084;26
+Pánormos;36.972;26.937;21
+Pátmos;37.309;26.547;5
+#GR;Thessaly
+Palamás;39.467;22.083;57
+Patitírion;39.147;23.865;16
+Palaiomonástiro;39.463;21.658;12
+Palaiópyrgos;39.608;21.817;10
+Palaiokklísi;39.377;21.864;9
+Panagía;39.796;21.330;7
+Palaiochóri;39.470;21.825;6
+Patouliá;39.535;21.865;5
+Palioúri;39.220;21.982;5
+#GR;West Greece
+Paralía;38.198;21.703;89
+Pálairos;38.783;20.882;38
+Paravóla;38.615;21.520;31
+Panaitólion;38.583;21.447;29
+Paliámpela;38.911;20.952;10
+Palaiománina;38.552;21.241;9
+Pappadhátai;38.528;21.450;8
+Káto Panagía;37.930;21.147;7
+Pandánassa;38.602;21.556;5
+#GR;West Macedonia
+Ágios Panteleímonas;40.724;21.748;10
+#GT;Chimaltenango
+Parramos;14.609;-90.803;96
+#GT;Escuintla
+San Vicente Pacaya;14.415;-90.636;72
+#GT;Jutiapa
+Pasaco;13.977;-90.206;19
+#GT;Quetzaltenango
+Palestina de los Altos;14.933;-91.694;17
+#GT;Quiché
+Pachalum;14.925;-90.663;23
+Patzité;14.964;-91.208;10
+#GT;Sacatepéquez
+Pastores;14.594;-90.755;126
+#GT;San Marcos
+San Pablo;14.933;-92.004;137
+Pajapita;14.722;-92.035;82
+Esquipulas Palo Gordo;14.941;-91.826;15
+#GT;Sololá
+Panajachel;14.742;-91.157;111
+San Pablo La Laguna;14.721;-91.272;62
+San Antonio Palopó;14.692;-91.116;36
+Santa Catarina Palopó;14.723;-91.134;29
+#GT;Suchitepeque
+San Miguel Panán;14.529;-91.367;20
+#GU;Chalan Pago-Ordot
+Chalan Pago-Ordot Village;13.447;144.759;68
+#GY;Demerara-Mahaica
+Paradise;6.763;-58.000;20
+#GY;Essequibo Islands-West Demerara
+Parika;6.837;-58.429;41
+#HK;Eastern District
+Victoria Park;22.285;114.191;135
+Mount Parker;22.266;114.218;123
+#HK;Sha Tin
+Pak Shek Kok;22.427;114.204;120
+#HK;Sham Shui Po District
+The Pacifica;22.334;114.150;56
+Parc Oasis;22.333;114.175;50
+#HK;Wong Tai Sin District
+Sha Tin Pass Estate;22.350;114.195;31
+#HK;Yau Tsim Mong District
+Park Avenue;22.316;114.163;47
+The Central Park;22.317;114.162;39
+#HN;Comayagua Department
+Aguas del Padre;14.581;-87.879;11
+San José de Pane;14.483;-87.833;10
+El Buen Pastor;14.867;-87.783;9
+Palo Pintado;14.517;-87.683;9
+#HN;Gracias a Dios Department
+Barra Patuca;15.800;-84.283;28
+Paptalaya;15.500;-84.317;12
+Palkaka;15.317;-83.867;9
+#HN;Yoro Department
+Ocote Paulino;15.417;-87.600;17
+Paujiles;15.100;-87.350;12
+#HR;Istria
+Pazin;45.239;13.939;40
+#HR;Krapina-Zagorje
+Donja Pačetina;46.091;15.882;7
+Pavlovec-Zabočki;46.020;15.882;6
+#HR;Međimurje
+Parag;46.378;16.310;14
+Palovec;46.389;16.548;9
+Palinovec;46.395;16.595;6
+#HR;Požega-Slavonia
+Pakrac;45.436;17.189;42
+#HR;Primorje-Gorski Kotar
+Palit;44.765;14.756;16
+#HR;Zadar
+Pag;44.445;15.057;23
+Pakoštane;43.912;15.509;22
+Pašman;43.958;15.385;3
+#HR;Zagreb
+Paruževina;45.888;16.127;7
+#HR;Zagreb County
+Pavučnjak;45.712;15.764;5
+#HU;Borsod-Abaúj-Zemplén
+Pácin;48.335;21.836;14
+Parasznya;48.167;20.650;11
+Pálháza;48.467;21.517;10
+#HU;Budapest
+Pacsirtatelep;47.422;19.122;118
+Palotanegyed;47.493;19.065;97
+#HU;Bács-Kiskun
+Pálmonostora;46.624;19.952;21
+Páhi;46.713;19.387;12
+#HU;Fejér
+Pákozd;47.214;18.533;27
+Pázmánd;47.288;18.654;20
+#HU;Győr-Moson-Sopron
+Pannonhalma;47.549;17.755;41
+#HU;Heves County
+Parád;47.923;20.030;21
+#HU;Nógrád
+Pásztó;47.920;19.698;83
+Palotás;47.795;19.596;15
+Patak;48.023;19.145;9
+Patvarc;48.065;19.347;7
+#HU;Pest County
+Páty;47.517;18.829;88
+Pánd;47.353;19.636;19
+#HU;Szabolcs-Szatmár-Bereg
+Pátroha;48.167;22.000;30
+Pap;48.216;22.145;17
+Paszab;48.150;21.683;12
+Papos;47.983;22.250;7
+Pátyod;47.869;22.619;6
+#HU;Zala County
+Pacsa;46.720;17.014;19
+#ID;Aceh
+Padangtiji;5.374;95.844;0
+Paya Dapur;3.210;97.418;0
+Rantau Panjang;4.727;97.757;0
+Kute Panang;4.651;96.734;0
+Pantai Ceuremen;4.369;96.196;0
+Kalde Panga;4.556;95.715;0
+Pante Raja;5.245;96.146;0
+Pasir Panjang;2.675;98.001;0
+#ID;Bali
+Pabean;-8.650;115.239;62
+Padangbai;-8.532;115.507;10
+Pangsan;-8.415;115.221;0
+Payangan Tengah;-8.436;115.167;0
+Banjar Pasek;-8.509;115.382;0
+Banjar Pancingan;-8.560;115.451;0
+Pangkungparuk;-8.215;114.887;0
+Banjar Pangkungkarung Kangin;-8.544;115.104;0
+Banjar Pangkungtibah Selatan;-8.594;115.091;0
+Banjar Paangkelod;-8.624;115.240;0
+Banjar Parekan;-8.576;115.216;0
+Banjar Pasekan;-8.633;115.284;0
+Banjar Padangbulia;-8.158;115.125;0
+Delod Pangkung;-8.381;114.635;0
+Banjar Dangin Pangkung;-8.427;114.839;0
+Pamedilan;-8.365;114.643;0
+Banjar Pande;-8.513;115.240;0
+#ID;Banten
+Patia Kidul;-6.486;105.859;0
+Pasirnangka;-6.830;106.095;0
+Pasirnangka;-6.789;105.629;0
+Pasirgadung Satu;-6.492;105.900;0
+Pasauran;-6.231;105.832;0
+Parungrasa;-6.732;105.924;0
+Parakanbeusi;-6.594;106.191;0
+Pangarengan;-5.957;106.073;0
+Panacaran;-6.661;105.924;0
+Pakis;-6.560;105.961;0
+Pagelaran;-6.816;106.040;0
+Pagelaran;-6.433;105.857;0
+Padarincang;-6.214;105.951;0
+Pabuaran;-6.204;106.071;0
+Pakuncen;-5.954;106.071;0
+Pasirbungur;-6.932;106.380;0
+Pasirgembong;-6.897;106.284;0
+Pagenggang Selatan;-6.748;105.987;0
+Pasirkadu;-6.515;105.853;0
+Pangkalan;-6.558;105.757;0
+Parigi;-6.654;106.196;0
+Pasirloa;-6.541;105.888;0
+Pasanggrahan;-6.605;105.904;0
+Pasarbaru;-6.521;105.937;0
+Pangampoan;-6.399;105.852;0
+Panimbang;-6.494;105.796;0
+Paojan;-6.497;105.816;0
+Parigi;-6.382;105.876;0
+Pasirtundun;-6.414;105.950;0
+Pasirwaringin;-6.410;105.941;0
+Pamatang;-6.423;105.988;0
+Pasirpanjang;-6.479;105.927;0
+Palopat;-6.537;106.229;0
+Pajagan;-6.606;106.167;0
+Pamatang;-6.330;105.834;0
+Padahayu;-6.372;105.861;0
+Panday;-6.350;106.046;0
+Pasarnangka;-6.330;106.034;0
+Pasireurih;-6.656;106.308;0
+Panghadangan;-6.305;105.897;0
+Pamarayan;-6.355;105.899;0
+Pasargunung;-6.364;105.952;0
+Pandat;-6.314;105.960;0
+Padukan;-6.149;106.104;0
+Pasagipasir;-6.182;106.121;0
+Pancanagara;-6.192;106.088;0
+Panyirapan;-6.234;106.123;0
+Parapatan;-6.229;106.059;0
+Parakanlima;-6.632;106.108;0
+Pamundayan Kaler;-6.697;106.025;0
+Pasirgeleng;-6.803;106.013;0
+Pasirhaur;-6.777;106.017;0
+Padurung;-6.587;106.390;0
+Parumasan Timur;-6.388;106.028;0
+Parag;-6.477;106.027;0
+Parakan;-6.419;106.008;0
+Pasirjambu;-6.445;106.013;0
+Panyaungan Timur;-6.901;106.154;0
+Panggarangandesa;-6.901;106.221;0
+Parigi;-6.350;106.025;0
+Parigi;-6.366;105.992;0
+Panenjoan;-6.129;106.004;0
+Pasirawi;-6.387;106.048;0
+#ID;Bengkulu
+Padangulaktanding;-3.375;102.800;0
+Padangguci;-4.589;103.144;0
+#ID;Central Java
+Pahonjean;-7.325;108.738;0
+Patimuan;-7.598;108.755;0
+Pasarbanggi;-6.699;111.394;0
+Panulisan;-7.308;108.579;0
+Panolan;-7.225;111.533;0
+Pangkalan;-6.628;111.490;0
+Pandan;-6.734;111.451;0
+Pancur;-6.721;111.468;0
+Pamotan;-6.761;111.490;0
+Papringan;-7.504;109.248;0
+Palon;-7.006;111.486;0
+Pangkalan;-6.618;111.078;0
+Pagak Kulon;-6.758;111.215;0
+Palemgede;-6.831;111.179;0
+Pasucen;-6.658;111.052;0
+Pagerharjo;-6.679;111.085;0
+Payang;-6.728;111.060;0
+Parenggan;-6.747;111.043;0
+Pasirmanggu;-7.237;108.592;0
+Pacangaan;-6.697;111.234;0
+Pajeksan;-6.714;111.145;0
+Pandean;-6.704;111.348;0
+Pabean;-6.702;111.334;0
+Pandansili;-6.837;111.291;0
+Padaan;-6.944;111.299;0
+Pandeyan;-6.701;111.451;0
+Padaran;-6.722;111.400;0
+Pandangan Kulon;-6.667;111.589;0
+Pandangan Wetan;-6.670;111.590;0
+Pasirgaru;-7.456;108.731;0
+Panohan;-6.815;111.437;0
+Pasedan Dua;-6.863;111.382;0
+Patalan;-6.944;111.445;0
+Pacing;-6.766;111.533;0
+Palugon;-7.232;108.674;0
+Pakis;-6.824;111.509;0
+Pasanggrahan;-7.384;108.871;0
+Pangawaren;-7.388;108.870;0
+Padangsari;-7.334;108.779;0
+Pamedaran;-7.068;108.865;0
+Padas;-6.861;111.176;0
+#ID;Central Kalimantan
+Pagatan;-3.170;113.288;0
+#ID;Central Sulawesi
+Parigi;-0.816;120.177;0
+Pagimana;-0.796;122.651;0
+#ID;East Java
+Patemon;-8.152;113.454;0
+Pasongsongan;-6.889;113.657;0
+Pasirian;-8.214;113.115;0
+Pasean;-6.893;113.581;0
+Panti;-8.168;113.626;0
+Panjerrejo;-8.138;112.018;0
+Krajan Pangkah Kulon;-6.916;112.554;0
+Panggungrejo;-8.251;112.279;0
+Panggul;-8.249;111.455;0
+Palang Utara;-6.902;112.140;0
+Pakuniran;-7.809;113.508;0
+Pakong;-7.031;113.550;0
+Pakel;-8.154;111.826;0
+Pagelaran;-8.197;112.620;0
+Pagak;-8.226;112.528;0
+Pademawu;-7.186;113.526;0
+Padangan;-7.154;111.615;0
+Pacitan;-8.194;111.103;0
+Panjangjiwo;-7.313;112.764;0
+Panji Kidul Krajan;-7.709;114.042;0
+Pariyaan;-7.773;114.175;0
+Pandansari;-8.007;112.562;0
+Palaan;-8.105;112.548;0
+Pajaran;-8.035;112.717;0
+Panggungrejo;-8.146;112.561;0
+Panggungrejo;-8.146;112.601;0
+Pagedangan;-8.159;112.715;0
+Pamotan;-8.200;112.735;0
+Pabyongan;-7.993;111.809;0
+Pandansari;-8.127;111.983;0
+Pagersari;-8.163;111.924;0
+Padangan;-8.129;112.028;0
+Pakisrejo;-8.129;112.078;0
+Panggungduwet;-8.204;112.032;0
+Panggunguni;-8.203;112.002;0
+Pakisaji;-8.216;112.056;0
+Pandean;-8.093;112.328;0
+Pakel;-8.109;112.411;0
+Pandan;-7.239;111.564;0
+Palangan;-7.005;112.445;0
+Pagerwojo;-7.120;112.402;0
+Pasrukrajan Satu;-8.119;113.058;0
+Pakel;-8.064;113.128;0
+Pasembon;-8.508;114.157;0
+Parangharjo Krajan;-8.253;114.206;0
+Padang Krajan;-8.292;114.242;0
+Pasinan Barat;-8.315;114.237;0
+Payaman;-8.356;114.250;0
+Pasiraman;-8.244;112.129;0
+Pandansari;-8.070;112.804;0
+Krajan Patemon;-8.130;113.742;0
+Patrang;-8.145;113.720;0
+Pakusari;-8.180;113.777;0
+Pacarkeling;-7.258;112.758;0
+Pakel Krajan;-8.197;114.229;0
+Paspan Krajan;-8.222;114.304;0
+Pakis Krajan;-8.243;114.355;0
+Pandansari;-8.150;113.251;0
+Krajan Dua Padomasan;-8.231;113.319;0
+Panggungasri;-8.210;112.296;0
+Panggungwinong;-8.239;112.288;0
+Pandanwangi;-8.151;113.248;0
+Pandean;-8.230;113.216;0
+Paleran;-8.224;113.495;0
+Krajan Dua Patempuran;-8.108;113.799;0
+Panji Lor Krajan Satu;-7.696;114.042;0
+Pacet;-8.079;111.882;0
+Paseyan;-6.875;111.641;0
+Pasatan;-6.823;111.815;0
+Pandayan Dua;-6.997;111.787;0
+Padasan;-6.904;111.904;0
+Pakel;-6.957;111.897;0
+Paloh;-6.889;112.054;0
+Panyuran;-6.898;112.088;0
+Payaman;-6.917;112.353;0
+Parengan;-6.982;112.286;0
+Pangkatrejo;-6.981;112.292;0
+Pandanrejokrajan;-8.305;112.504;0
+Paloh;-6.878;112.448;0
+Pangansalan;-6.992;112.385;0
+Pantenan;-6.920;112.438;0
+Panggungsari;-8.268;112.808;0
+Krajan Pakel;-8.139;111.546;0
+Pandean;-8.239;111.535;0
+Parakan;-8.041;111.735;0
+Payaman;-8.124;111.807;0
+Pandean;-8.120;111.808;0
+Pakis;-8.115;111.805;0
+Parseh;-7.749;113.461;0
+Pandiyan;-7.132;113.558;0
+Pakel;-8.002;111.906;0
+Parengan Laok;-7.033;113.592;0
+Patapan;-7.028;113.508;0
+Pancoran;-7.104;113.520;0
+Panggulan;-7.119;113.612;0
+Palalang;-7.033;113.573;0
+Panggungdaja;-7.053;113.693;0
+Pagarbatu;-7.133;113.861;0
+Padusan;-7.000;113.875;0
+Patenongan;-7.001;113.881;0
+Pasarkayu;-7.027;113.882;0
+Palebunan;-7.056;113.879;0
+Padurekso;-7.048;113.942;0
+Paobulan;-6.997;112.842;0
+Panjun;-6.994;112.826;0
+Palenggihan;-6.962;112.928;0
+Pakes;-6.965;112.985;0
+Pangalangan;-6.891;113.062;0
+Pakpak;-6.912;113.024;0
+Pajung;-6.898;113.246;0
+Pandian;-6.916;113.145;0
+Palecenan;-6.956;113.403;0
+Pangtangis Dajah;-6.920;113.426;0
+Pandeyan;-6.899;113.479;0
+Paolasen;-6.999;113.532;0
+Pakis;-6.949;113.698;0
+Pandan;-6.889;113.728;0
+Palampal;-6.967;113.752;0
+Pandaringan Barat;-6.999;113.891;0
+Panjeran;-6.912;113.939;0
+Pangtinggi;-6.957;113.879;0
+Panggung;-6.998;113.945;0
+Partikan;-6.907;114.017;0
+Pandian;-6.930;114.059;0
+Patandun;-6.997;114.052;0
+Pabungkon Daja;-7.155;114.393;0
+Parse;-6.860;115.271;0
+Pasarbaru;-6.860;115.317;0
+Pasar;-6.859;115.319;0
+Pajannangger;-6.980;115.397;0
+Pakel;-8.068;111.989;0
+Pakong Laok;-7.042;113.557;0
+Pamolokan;-7.001;113.870;0
+#ID;East Kalimantan
+Tana Paser;-1.905;116.191;0
+Palaran;-0.571;117.196;0
+#ID;East Nusa Tenggara
+Patawang;-9.811;120.623;0
+Papilawe;-8.315;123.161;0
+Pamakayo;-8.437;122.983;0
+Palla;-9.527;119.355;0
+Paitoko;-8.363;124.894;0
+Paga;-8.777;122.046;0
+Pacar;-8.482;120.201;0
+Pariti;-10.015;123.745;0
+Pahomba;-9.624;119.800;0
+Pamakoe;-8.759;121.250;0
+Pau;-8.855;121.299;0
+Pau;-8.440;120.193;0
+Paupanda Bawah;-8.856;121.643;0
+Palamadu;-10.040;120.754;0
+Paka;-8.779;120.419;0
+Padedewatu;-9.748;119.401;0
+Palue;-8.469;122.707;0
+Panenggoede;-9.670;119.051;0
+Pasonobenu;-9.550;119.171;0
+Paukate;-8.813;120.854;0
+Panjir;-10.025;120.407;0
+Padhahegha;-8.773;121.137;0
+Pajoreja;-8.845;121.196;0
+Pasolapida;-9.640;119.163;0
+Padedemanu;-9.451;119.103;0
+Pahenya;-10.205;120.534;0
+Palindi;-9.710;120.326;0
+Para;-10.597;121.730;0
+Padadue;-10.499;121.935;0
+Parajara;-10.597;121.889;0
+Pasirpanjang;-10.156;123.602;0
+Pakaebena;-9.574;124.493;0
+Panite;-10.070;124.228;0
+Padangalang;-8.379;124.714;0
+Pantaimakasar;-8.269;124.410;0
+Pandai;-8.189;124.261;0
+Paulolong;-8.489;123.500;0
+Paobokol;-8.486;123.405;0
+Pasirputih;-8.543;123.263;0
+Pantaibesar;-8.349;122.969;0
+Parumaan;-8.455;122.443;0
+#ID;Gorontalo
+Payunga;0.563;122.952;0
+#ID;Jakarta
+Pulau Panggang;-5.738;106.601;51
+#ID;Jambi
+Rantau Panjang;-2.496;102.251;0
+Rantau Panjang;-1.845;102.308;0
+Pauh;-2.139;102.819;0
+Nipah Panjang;-1.075;104.194;0
+#ID;Lampung
+Panjang;-5.476;105.320;0
+Panaragan;-4.478;105.081;0
+Pakuan Agung;-4.665;104.963;0
+Padangcermin;-5.601;105.139;0
+Palas;-5.652;105.680;0
+Pasuruan;-5.746;105.677;0
+Pasar Banjit;-4.799;104.483;0
+#ID;Maluku
+Passo;-3.630;128.252;0
+#ID;North Kalimantan
+Tideng Pale;3.608;116.907;0
+Tanjung Palas;2.830;117.343;0
+#ID;North Sulawesi
+Passi;0.765;124.298;0
+#ID;North Sumatra
+Parmonangan;2.397;99.052;130
+Parapat;2.663;98.935;100
+Parmonangan;2.105;98.764;0
+Parlilitan;2.324;98.457;0
+Panyambungan;0.865;99.553;0
+Pakkat;2.152;98.475;0
+Lubuk Pakam;3.559;98.873;0
+Pandan;1.684;98.822;0
+Pane Tongah;2.906;98.972;0
+Pasarujungbatu;1.036;99.948;0
+#ID;Riau
+Selat Panjang;0.994;102.708;0
+Pasir Pengaraian;0.865;100.295;0
+Pangkalan Kasai;-0.589;102.390;0
+Pangkalan Bunut;0.298;102.146;0
+Pangkalan Kerinci;0.396;101.857;0
+Batu Panjang;1.712;101.514;0
+Tanjung Palas;1.679;101.470;0
+Parit Kali Patopah;2.020;100.645;0
+Rantau Panjang Kiri;2.050;100.632;0
+Simpang Pasir;2.083;100.592;0
+Parit Junus;2.068;100.591;0
+Pasir;2.140;100.807;0
+Parit Aman;2.200;100.813;0
+Pajak;2.108;101.641;0
+#ID;Riau Islands
+Pancur Biru Lestari II;1.031;104.055;10
+Pasirpanjang;1.126;103.350;0
+#ID;South Kalimantan
+Pangaron;-3.310;115.196;0
+Paringin;-2.336;115.475;0
+Pantaihambawang;-2.647;115.331;0
+Pantai;-3.131;116.135;0
+Pagatan;-3.607;115.938;0
+Pagat;-2.624;115.434;0
+Padangbatung;-2.838;115.291;0
+Pasararba;-2.259;115.317;0
+Pasingkan;-2.686;115.210;0
+#ID;South Sulawesi
+Pangkajene;-4.837;119.547;0
+Palattae;-4.971;120.113;0
+Palakka;-4.531;120.289;0
+Padangsappa;-3.235;120.300;0
+Cempa Pasar;-3.749;119.584;0
+#ID;South Sumatra
+Pangkalan Balai;-2.881;104.394;0
+Padangtepung;-3.754;102.794;0
+#ID;Southeast Sulawesi
+Pasar Wajo;-5.496;122.845;0
+#ID;West Java
+Pasirpanjang;-7.304;106.527;0
+Pasirmadang;-6.598;106.478;0
+Pasirawi;-7.097;106.952;0
+Pasanggrahan;-7.264;107.912;0
+Parungponteng;-7.495;108.152;0
+Parumasan;-7.523;108.047;0
+Parigi;-7.702;108.496;0
+Papayan;-7.465;108.202;0
+Panyingkiran;-7.191;108.019;0
+Panyindangan;-7.574;107.759;0
+Panyindangan;-7.396;107.094;0
+Panjalu;-7.131;108.266;0
+Pangauban;-7.263;107.778;0
+Pangasinan;-7.407;108.529;0
+Panawangan;-7.118;108.382;0
+Pamoyanan;-7.307;107.180;0
+Pamoyanan;-7.125;108.154;0
+Pameungpeuk;-7.641;107.733;0
+Pameungpeuk;-7.380;106.815;0
+Pamarican;-7.458;108.524;0
+Palumbungan;-7.633;108.416;0
+Pakenjeng;-7.412;107.690;0
+Pakembangan;-7.022;108.527;0
+Pagerageung;-7.112;108.167;0
+Padaherang;-7.550;108.696;0
+Padabeunghar;-7.015;106.805;0
+Pahing Margamukti;-7.013;108.688;0
+Pamotan;-7.656;108.767;0
+Pangradin Satu;-6.508;106.477;0
+Pasirmalang;-7.256;106.614;0
+Pasirsongket Dua;-7.311;106.595;0
+Pamoyanan;-7.348;106.576;0
+Pasirbitung;-7.264;106.641;0
+Pasirangin Tiga;-7.267;106.651;0
+Pasirdalem;-7.218;106.604;0
+Paas Girang;-7.649;107.741;0
+Pasireunteung;-7.503;107.579;0
+Pasirlaja;-7.538;107.870;0
+Pangligaran;-7.600;107.770;0
+Pasirporong;-7.255;106.938;0
+Pagadungan;-7.363;106.952;0
+Pasirbenda;-7.129;106.728;0
+Pamoyanan;-7.140;106.778;0
+Pamungguan;-7.477;107.618;0
+Pasirlaja;-7.052;106.860;0
+Pasirgaru;-7.410;107.679;0
+Pasirwangi;-7.461;107.664;0
+Pasirhuni;-7.026;106.989;0
+Pasirangin Satu;-7.280;107.548;0
+Pasirjambu;-7.334;107.539;0
+Pasirmanggu;-7.268;107.108;0
+Pancalan;-7.316;107.314;0
+Parabon;-7.139;107.116;0
+Pasirreungit;-7.010;107.010;0
+Pawitra;-7.396;107.871;0
+Pasanggrahan;-7.499;107.860;0
+Panyingkiran;-7.354;107.780;0
+Paledang;-7.310;107.791;0
+Pasar Kidul;-7.311;107.794;0
+Pangauban;-7.274;107.803;0
+Padasono;-7.356;107.803;0
+Parabon;-7.535;107.921;0
+Pangrumasan;-7.566;107.897;0
+Pasirirnem;-7.565;107.924;0
+Padahurip;-7.413;107.916;0
+Parungjawa;-7.420;107.903;0
+Pancasura;-7.464;107.934;0
+Pasirlimus;-7.278;107.900;0
+Pasirhuni;-7.298;107.930;0
+Pangalengan;-7.347;107.966;0
+Pawitan;-7.365;107.997;0
+Pasirjengkol;-7.127;107.990;0
+Pangeureunan;-7.138;107.932;0
+Panunggangan;-7.227;107.887;0
+Panawuan;-7.215;107.884;0
+Pangkalan;-7.177;107.884;0
+Pataruman;-7.197;107.991;0
+Pangatikan;-7.155;107.988;0
+Parigi;-7.157;107.951;0
+Pakuwon;-7.215;107.904;0
+Pasantrentengah;-7.076;107.968;0
+Pasirluhur;-7.104;107.955;0
+Pasar;-7.101;107.958;0
+Pasar Kulon;-7.111;107.897;0
+Pasirsalam;-7.119;107.895;0
+Pasirtujuhpuluh;-7.627;108.103;0
+Pasirsalam;-7.396;108.078;0
+Pangeureunan;-7.429;108.007;0
+Pakalongan;-7.473;108.108;0
+Pasiripis;-7.299;108.113;0
+Pacihayan;-7.322;108.034;0
+Parawan;-7.356;108.052;0
+Parakanpanjang;-7.349;108.082;0
+Padakarya;-7.336;108.082;0
+Panugeran;-7.365;108.103;0
+Panayagan;-7.354;108.110;0
+Pasarkolot;-7.056;108.090;0
+Padaimut;-7.073;108.026;0
+Pasirbaros;-7.076;108.095;0
+Pasar;-7.095;108.100;0
+Patrol;-7.110;108.107;0
+Palumbungan;-7.126;108.113;0
+Pasanggrahan;-7.163;108.008;0
+Pasanggrahan;-7.387;108.204;0
+Parakantiga;-7.455;108.191;0
+Pasir;-7.474;108.184;0
+Pagaden;-7.321;108.157;0
+Pasirangin;-7.316;108.172;0
+Pagendingan;-7.266;108.186;0
+Parakanhonje Wetan;-7.280;108.194;0
+Pakemitan;-7.292;108.200;0
+Pasiripis;-7.346;108.166;0
+Panyarang;-7.347;108.187;0
+Panututan;-7.341;108.209;0
+Panoongan;-7.138;108.205;0
+Pakemitan;-7.157;108.149;0
+Pasireurih;-7.176;108.198;0
+Kampungdesa Pamokolan;-7.197;108.200;0
+Padamulya;-7.203;108.202;0
+Pasirtamiang;-7.211;108.210;0
+Pasarlama;-7.223;108.190;0
+Pamekaran;-7.109;108.244;0
+Pagerageung Tengah;-7.110;108.166;0
+Payungsari;-7.121;108.240;0
+Pamadangan;-7.333;107.174;0
+Panineungan;-7.272;107.196;0
+Pakemitan Dua;-7.622;108.256;0
+Panuusan;-7.409;108.312;0
+Pasirmukti;-7.441;108.342;0
+Pasar Sabtu;-7.310;108.267;0
+Pasirjaya;-7.325;108.268;0
+Pasirbatang;-7.363;108.358;0
+Pabuaran;-7.134;108.272;0
+Pajagan;-7.092;108.344;0
+Parakan;-7.654;108.472;0
+Pasirnangka;-7.365;108.437;0
+Paninggaran;-7.021;108.402;0
+Parung;-7.005;108.398;0
+Pasiragung;-7.064;108.471;0
+Pakapasan Ilir;-7.061;108.475;0
+Pakapasan Girang;-7.046;108.464;0
+Panglanjan;-7.641;108.512;0
+Pajaten;-7.655;108.611;0
+Pahing Jalatrang;-7.131;108.567;0
+Pahing Pamulihan;-7.147;108.547;0
+Pabuaran;-7.167;108.437;0
+Pasiramis;-7.166;108.399;0
+Pangrumasan;-7.205;108.408;0
+Parapat;-7.689;108.657;0
+Pananjung;-7.683;108.650;0
+Parakan;-7.031;108.557;0
+Pamupukan;-7.047;108.530;0
+Patala;-7.110;108.581;0
+Pasirgeulis;-7.510;108.674;0
+Patingen Dua;-7.542;108.697;0
+Pangarengan;-7.462;108.646;0
+Pakusari;-7.004;108.711;0
+Parenca Wetan;-7.044;108.729;0
+Panyingkiran;-7.261;107.811;0
+Pataruman;-7.199;107.893;0
+Pangkalan;-7.021;108.071;0
+Panyingkiran;-7.296;108.265;0
+Pabuaran;-7.051;108.604;0
+#ID;West Kalimantan
+Padangtikar;-0.691;109.263;0
+#ID;West Nusa Tenggara
+Pai;-8.432;119.025;0
+Pagutan;-8.627;116.284;0
+Paoqpampang;-8.697;116.570;0
+Palama;-8.475;118.537;0
+Paokmotong Utara;-8.626;116.459;0
+Pancoran;-8.664;116.488;0
+Pali;-8.377;118.309;0
+Pataha;-8.530;119.010;0
+Parang;-8.744;117.981;0
+Padasuka;-8.993;117.207;0
+#ID;West Papua
+Patipi Pasir;-2.712;132.128;0
+#ID;West Sumatra
+Pasarkuok;-1.441;100.622;0
+Pasarbaru;-1.305;100.510;0
+Parit Malintang;-0.620;100.279;0
+Panti;0.362;100.055;0
+Palembaian;-0.183;100.233;0
+Painan;-1.352;100.574;0
+Pauhambar;-0.655;100.213;0
+Padang Aro;-1.527;101.264;0
+#IE;Leinster
+Palmerstown;53.350;-6.378;111
+Paulstown;52.681;-7.022;8
+#IE;Munster
+Passage West;51.871;-8.335;58
+Patrickswell;52.597;-8.709;8
+Passage East;52.231;-6.974;8
+Pallaskenry;52.643;-8.869;7
+Pallasgreen;52.568;-8.338;6
+#IL;Central District
+Pardesiya;32.307;34.911;80
+Palmaẖim;31.933;34.706;8
+#IL;Northern District
+Parod;32.932;35.433;6
+#IL;Southern District
+Pattish;31.328;34.559;9
+Pa‘amé Tashaz;31.439;34.695;6
+#IM;Patrick
+Patrick;54.204;-4.694;0
+#IN;Andhra Pradesh
+Pāpampeta;14.686;77.578;138
+Pavuluru;15.853;80.165;105
+Pātrapur;19.132;84.570;61
+Pallevāda;16.578;81.295;30
+#IN;Arunachal Pradesh
+Pangin;28.210;94.989;0
+#IN;Assam
+Ambikapur Part-X;24.799;92.792;143
+Pathsala;26.511;91.180;112
+Kanakpur Part-II;24.800;92.804;95
+Durga Nagar Part-V;24.881;92.882;91
+Uttar Krishnapur Part-I;24.791;92.793;70
+Padmabīl;26.436;89.963;69
+Takhlibilar Pathar;26.500;90.935;66
+Silchar Part-X;24.817;92.814;63
+Pub - Dhaniram Pather;26.014;92.872;63
+Parlli Part;26.099;91.540;58
+Palāsbāri;26.124;91.540;49
+Damara Patpara;25.939;90.787;49
+Hindustan Paper Corporation Ltd. Township;24.861;92.601;27
+#IN;Bihar
+Pataili;25.787;85.832;123
+Pareo;25.558;84.802;84
+Chain Singh Patti;26.150;86.621;80
+Padri;26.164;85.912;76
+Tola Pairamatihana;24.676;86.347;59
+Paria;25.281;86.581;49
+Pataliputra Housing Colony;25.627;85.107;35
+Pahārpur;24.759;84.968;19
+#IN;Chhattisgarh
+Pāndātarai;22.187;81.328;110
+Pākhanjur;20.033;80.621;102
+Pātan;21.033;81.533;101
+Pāparhāhāndi;19.333;82.517;94
+Palāri;21.536;82.159;86
+Patharia;22.018;81.835;63
+Parasgaon;19.862;81.640;63
+Partābpur;23.485;83.210;56
+Pāli;22.378;82.326;55
+Parpori;21.587;81.208;37
+#IN;Delhi
+Paprawat;28.588;76.979;44
+#IN;Goa
+Palle;15.467;74.083;60
+Parxem;15.675;73.780;46
+#IN;Gujarat
+Palej;21.915;73.079;123
+Parnera;20.561;72.948;123
+Pāliyād;22.258;71.560;109
+Paddhari;22.437;70.602;105
+Pardi Kanade;21.094;72.877;92
+Pardi Sondhpur;20.620;72.940;78
+Palod;21.385;72.958;77
+Parabada;23.598;72.949;63
+Pardi Parnera;20.571;72.951;55
+Palaj;23.221;72.701;26
+Pāl;22.212;70.759;22
+Panoli;21.531;72.964;8
+#IN;Haryana
+Panchkula;30.695;76.850;2114
+Pāsaur;28.573;76.776;13
+#IN;Himachal Pradesh
+Parwanoo;30.837;76.961;88
+Pāndoh;31.669;77.054;44
+Pālampur;32.115;76.557;41
+#IN;Jammu and Kashmir
+Patha Deōsar;33.634;75.072;98
+Pahalgam;34.016;75.319;93
+Parol;32.346;75.434;78
+Pariswani;34.060;74.486;11
+#IN;Jharkhand
+patamda;24.300;85.417;107
+Panrra;23.800;86.723;96
+Patra;24.970;87.842;95
+Paratdiha;24.164;86.307;89
+Panchet;23.688;86.757;73
+Patrodih;24.158;86.317;53
+Patpāt;22.841;85.810;12
+#IN;Karnataka
+Pāngāla;13.250;74.750;19
+#IN;Kerala
+Pallikere;12.406;75.040;143
+Pazhanji;10.688;76.053;141
+Pāvaratti;10.565;76.062;123
+Parappukkara;10.401;76.249;119
+Panamaram;11.740;76.074;117
+Padiyam;10.453;76.103;116
+Paralam;10.459;76.194;92
+Paluvai;10.578;76.055;91
+Parakād;10.500;76.154;91
+Palackattumala;9.744;76.629;12
+#IN;Madhya Pradesh
+Pātan;23.286;79.690;146
+Pawai;24.266;80.162;145
+Pandhāna;21.698;76.225;137
+Pānsemāl;21.660;74.699;122
+Pachmarhi;22.468;78.433;121
+Partābpur;21.834;75.637;118
+Pankhedi;23.347;76.836;117
+Palsud;21.826;74.969;101
+Pālāchaurai;22.200;78.659;71
+Panara;22.206;78.551;41
+Pāy;24.900;79.888;37
+Pat;23.541;75.917;18
+Pār;24.207;78.150;16
+Patalpani;23.841;77.354;5
+#IN;Maharashtra
+Pānchgani;17.924;73.801;149
+Pātan;17.375;73.901;138
+Palidevad;19.001;73.134;92
+Pāli;18.538;73.222;92
+Pāl;21.362;75.901;70
+Borlai Panchaitan;18.170;73.004;70
+Padghe;19.367;73.176;66
+Padoli;20.000;79.262;53
+Pāl;20.138;75.455;43
+Panhāla;16.812;74.110;36
+Mav Patoda;19.460;76.192;14
+#IN;Manipur
+Patsoi;24.786;93.880;55
+#IN;Mizoram
+Parva I;22.086;92.647;15
+#IN;Odisha
+Pathar;19.642;85.167;61
+Pāl Laharā;21.434;85.192;57
+Pālūru;19.467;85.133;50
+#IN;Punjab
+Pakhi Khanauri;29.843;76.114;141
+Pail;30.721;76.060;79
+Pāsla;31.102;75.685;29
+Partābpura;31.044;75.711;28
+Pandori Khās;31.100;75.443;20
+Paddi Khālsa;31.172;75.786;14
+Pabwān;31.122;75.616;11
+Pandori Jāgīr;31.089;75.540;7
+#IN;Rajasthan
+Pākhar;27.117;76.911;120
+Partāpur;23.593;74.174;108
+#IN;Tamil Nadu
+Pammal;12.975;80.135;759
+Palani;10.450;77.521;705
+Palavakkam;12.954;80.257;268
+Pandavarmangalam;9.153;77.882;150
+Palanisettipatti;10.000;77.464;149
+Papparapatti;12.221;78.059;122
+Paramati;11.154;78.021;120
+Pallappālaiyam;10.995;77.084;119
+Panapākkam;12.921;79.566;115
+Pālamedu;10.105;78.113;105
+Padaivedu;11.440;77.809;105
+Pallattūr;10.146;78.803;96
+Pāpireddippatti;11.918;78.369;94
+Panamarattuppatti;11.562;78.165;94
+Pannaipuram;9.866;77.284;93
+Panpuli;9.021;77.250;93
+Pattanam;10.981;77.054;92
+Pallipattu;13.339;79.445;89
+Pattanam;11.473;78.211;89
+Pannaikadu;10.279;77.628;87
+Pārtibanūr;9.585;78.455;82
+Pavali;9.602;77.921;76
+Paiyūr;12.671;79.302;76
+Pāndamangalam;11.103;77.967;73
+Panaikulam;9.376;78.954;70
+Mel Pattāmbākkam;11.788;79.628;69
+Paloor;8.243;77.236;68
+Pallippadai;11.410;79.707;64
+Ovari Paravarnattam;8.277;77.891;57
+Pallippattu;12.479;78.546;50
+Pāsūr;11.230;77.861;37
+#IN;Telangana
+Palakurthy;18.717;79.381;74
+#IN;Tripura
+Panisagar;24.255;92.149;148
+#IN;Uttar Pradesh
+Patiāli;27.691;78.998;135
+Parshādepur;26.074;81.492;107
+Patti;25.922;82.200;97
+Pāli;24.492;78.416;91
+Pārīchha;25.508;78.760;74
+Parsia;26.418;83.744;11
+Nagla Panchi;27.113;79.121;10
+Balli Patti;26.762;82.788;6
+#IN;West Bengal
+Pātrasāer;23.197;87.533;115
+Parbatipur;22.663;88.222;87
+Pātuli;23.553;88.265;47
+Paikpara;24.771;87.923;20
+Harina Pashdal Bar;21.902;87.706;15
+#IR;Alborz Province
+Palangābād;35.734;50.621;10
+#IR;Ardabil Province
+Pareh Vānlū;39.623;47.793;7
+#IR;Bushehr
+Parak;27.651;52.416;36
+Pahlavān Koshī;28.911;51.038;13
+#IR;Chaharmahal and Bakhtiari
+Pardanjān;32.253;50.599;87
+#IR;East Azerbaijan
+Alvār-e Pā’īn;38.145;46.147;69
+Payām;38.356;45.813;11
+Dīzaj-e Parvāneh;37.320;46.131;9
+Pārām;38.235;46.988;9
+#IR;Fars
+Pāskhan;28.790;54.322;15
+Pā Qalāt;27.276;53.721;10
+#IR;Gilan Province
+Pareh Sar;37.600;49.071;80
+Pardeh Gūsheh;37.709;48.892;28
+Pahmadān;37.275;50.048;17
+Bībālān-e Pā’īn;37.051;50.390;10
+Jefrūd-e Pā’īn;37.449;49.678;9
+Pālāsī;38.196;48.873;6
+Pā’īn-e Bāzār-e Rūdbār;36.821;49.426;0
+#IR;Golestan
+Īgder-e Pā’īn;37.272;55.285;28
+Panj Peykar;36.949;54.160;25
+#IR;Hormozgan
+Pāhtek;26.586;57.871;5
+#IR;Ilam Province
+Pahleh;33.010;46.884;39
+#IR;Kerman
+Pārīz;29.872;55.750;80
+Shahrak-e Pābedānā;31.134;56.398;65
+#IR;Kermanshah Province
+Deh Pahn;34.346;47.138;65
+#IR;Khuzestan
+‘Abdol Khān-e Pā'īn;31.874;48.342;31
+#IR;Kohgiluyeh and Boyer-Ahmad
+Pātāveh;30.955;51.269;23
+#IR;Kurdistan Province
+Palangān;35.068;46.603;8
+Pāshābādī;34.968;46.747;6
+#IR;Markazi
+Parandak;35.362;50.682;69
+#IR;Māzandarān
+Pā’īn Dezā;36.530;53.080;19
+Pā’īn Maḩalleh-ye ‘Alīābād;36.678;52.644;15
+Panbeh Chūleh-ye Bālā;36.718;53.123;8
+Marzbāl-e Pā’īn;36.550;52.584;6
+Pā’īn Kūlā;36.490;53.127;6
+Zarrīn Kolā-ye Pā’īn;36.550;51.927;5
+#IR;Qazvin Province
+Ārāsanj-e Pā’īn;35.711;50.079;11
+Parsbānej;35.474;49.388;9
+#IR;Razavi Khorasan
+Pā’īn Deh;36.523;59.364;17
+#IR;Sistan and Baluchestan
+Pārūd;26.370;61.290;30
+Pasābandar;25.067;61.412;11
+Hīdūch-e Pā’īn;27.009;62.124;9
+#IR;Tehran
+Qeshlāq-e Pā’īn;35.397;51.579;62
+Parandak;35.512;51.053;50
+#IR;West Azerbaijan
+Pasak-e Soflá;38.561;44.802;21
+Patah Vīr;38.151;44.705;8
+Zangelān-e Pā’īn;38.858;45.133;6
+#IR;Zanjan
+Paskūhān;36.078;48.535;12
+#IS;Westfjords
+Patreksfjörður;65.598;-23.996;7
+#IT;Abruzzo
+Paganica-Tempera;42.357;13.471;42
+Torre de' Passeri;42.243;13.933;32
+Paglieta;42.161;14.503;28
+Pagliare;42.644;13.952;16
+Palena;41.984;14.137;13
+Pacentro;42.050;13.992;11
+Silvi Paese;42.563;14.088;8
+Parco;42.413;14.187;7
+Palmoli;41.939;14.581;7
+Cologna Paese;42.694;13.949;7
+Palombaro;42.123;14.230;5
+San Panfilo d'Ocre;42.286;13.475;3
+#IT;Aosta Valley
+Paquier;45.879;7.626;10
+#IT;Apulia
+Palese;41.150;16.767;147
+San Pancrazio Salentino;40.418;17.834;102
+Parabita;40.051;18.127;87
+Palagianello;40.609;16.978;72
+San Paolo di Civitate;41.739;15.261;59
+Parco Scizzo-Parchitello;41.075;16.993;37
+Palombaio;41.070;16.610;24
+Palmariggi;40.131;18.379;16
+Patù;39.841;18.338;15
+Panni;41.221;15.276;9
+Pantano;41.436;15.554;7
+Parco Principi;40.980;16.908;6
+Parco di Guerra;40.577;17.150;5
+#IT;Basilicate
+Palazzo San Gervasio;40.932;15.981;49
+Paterno;40.375;15.735;28
+Madonna del Pantano;40.567;15.770;7
+San Paolo Albanese;40.036;16.335;3
+#IT;Calabria
+Paola;39.363;16.037;126
+Tivolille Pasquali-Merenzata;39.280;16.207;44
+Papanice;39.071;17.027;27
+Paravati;38.590;16.058;24
+Palizzi Marina;37.920;15.979;16
+Parenti;39.161;16.411;15
+Pannaconi;38.693;16.044;13
+Pallagorio;39.308;16.908;13
+Pagliarelle;39.140;16.751;13
+Palermiti;38.749;16.452;12
+Paludi;39.529;16.680;11
+Pavigliana;38.107;15.721;11
+Parghelia;38.682;15.921;11
+Palla Palla;39.270;16.708;10
+Paterno Calabro;39.228;16.265;8
+Pazzano;38.476;16.451;6
+Padula;39.339;16.270;6
+San Pantaleone;37.989;15.842;6
+Papasidero;39.872;15.906;5
+Panettieri;39.060;16.454;3
+Palizzi;37.967;15.987;3
+#IT;Campania
+San Pietro a Patierno;40.886;14.290;173
+Palma Campania;40.866;14.552;127
+Parete;40.959;14.162;110
+San Paolo Bel Sito;40.914;14.549;34
+Vairano-Patenora;41.337;14.131;30
+Pascarola;40.976;14.305;29
+Licinella-Torre di Paestum;40.407;14.998;27
+Padula;40.339;15.656;27
+Pastorano;41.181;14.198;26
+Passo di Mirabella-Pianopantano;41.055;15.016;23
+Paduli;41.168;14.887;19
+Pagliarone;40.630;14.913;17
+Paternopoli;40.973;15.032;17
+Pannarano;41.011;14.703;17
+Pago del Vallo di Lauro;40.897;14.608;15
+Paolisi;41.037;14.579;15
+Piazza di Pandola;40.807;14.772;15
+Country Park;40.882;14.078;15
+Pago Veiano;41.242;14.865;12
+Palinuro;40.037;15.288;11
+Paupisi;41.197;14.665;7
+Pagliara;40.997;15.126;7
+Pastene;41.082;14.813;7
+Santa Paolina;41.022;14.846;6
+Patierno;40.658;14.452;6
+Parco Mazzola;40.936;14.046;6
+Parolise;40.930;14.882;5
+San Giovanni e Paolo;41.176;14.388;5
+Palomonte;40.663;15.292;2
+#IT;Emilia-Romagna
+Pablo;44.806;10.308;157
+Pavullo nel Frignano;44.334;10.835;91
+San Mauro Pascoli;44.109;12.420;84
+San Felice sul Panaro;44.837;11.138;72
+San Secondo Parmense;44.922;10.230;42
+Marano sul Panaro;44.459;10.969;33
+San Cesario sul Panaro;44.564;11.035;32
+Savignano sul Panaro;44.480;11.035;27
+Padulle;44.629;11.277;24
+San Pancrazio;44.358;12.079;19
+Roncofreddo-Santa Paola;44.043;12.315;12
+Panighina;44.172;12.163;12
+San Patrizio;44.492;11.825;9
+Polesine Parmense;45.017;10.090;7
+Palagano;44.322;10.647;7
+Pannocchia;44.677;10.309;7
+Palata Pepoli;44.792;11.233;6
+Pellegrino Parmense;44.730;9.932;4
+Tizzano Val Parma;44.519;10.198;4
+Palanzano;44.436;10.194;3
+Molino del Pallone;44.100;10.961;1
+#IT;Friuli Venezia Giulia
+Pasian di Prato;46.047;13.188;54
+Panzano;45.796;13.533;50
+Pagnacco;46.115;13.184;45
+Passons;46.069;13.189;26
+Palazzolo dello Stella;45.798;13.088;25
+Palmanova;45.905;13.310;25
+Pasiano;45.850;12.627;25
+Paularo;46.531;13.119;15
+Paluzza;46.532;13.016;12
+Pavia di Udine;45.995;13.304;10
+Papariano;45.806;13.416;9
+Padriciano;45.658;13.839;8
+Palse;45.947;12.606;7
+Pantianicco;46.023;13.036;5
+Paludea;46.200;12.903;2
+#IT;Lazio
+Casal Palocco;41.748;12.347;327
+Casal de' Pazzi;41.929;12.566;272
+Palestrina;41.833;12.882;149
+Parioli;41.926;12.488;125
+Palombara Sabina;42.069;12.767;60
+Paliano;41.780;13.077;57
+Pavona;41.726;12.616;48
+Parco Leonardo;41.800;12.300;42
+Passoscuro;41.902;12.157;42
+Parione;41.899;12.474;23
+Case Campoli-Panetta;41.673;13.472;16
+Civitella San Paolo;42.199;12.575;12
+San Giovanni-Patoni;41.772;13.275;11
+Pallone;42.445;12.174;10
+Stazione di Pavona-Palazzo Margana;41.719;12.590;10
+Palidoro;41.929;12.179;10
+Cancelliera-Massimetta-Pantanelle;41.703;12.610;9
+Paparano;42.455;12.159;9
+Pastenelle-Pacitti-Sprumaro;41.487;13.883;9
+Castelnuovo Parano;41.379;13.756;9
+Santa Palomba-Roma II;41.703;12.571;6
+Pantano Cosa;41.592;13.319;5
+Patrica;41.591;13.244;5
+Pastena;41.468;13.491;4
+Paganico Sabino;42.190;12.997;2
+#IT;Liguria
+Pallare;44.328;8.279;7
+Padivarma;44.196;9.768;2
+#IT;Lombardy
+Padova;45.501;9.235;374
+Parco Lambro - Cimiano;45.498;9.252;196
+Pagano;45.473;9.163;179
+Paullo;45.418;9.400;109
+Pandino;45.406;9.552;73
+Azzano San Paolo;45.658;9.673;71
+Pantigliate;45.435;9.352;58
+Passirano;45.597;10.070;55
+Palosco;45.589;9.836;52
+Parco Monlue' - Ponte Lambro;45.449;9.262;52
+San Paolo d'Argon;45.688;9.802;48
+Paratico;45.659;9.958;44
+Paladina;45.731;9.606;40
+Padenghe sul Garda;45.508;10.519;38
+Paderno d'Adda;45.679;9.445;38
+San Paolo;45.372;10.024;36
+Paderno Franciacorta;45.587;10.080;34
+Parmezzana Calzana;45.633;10.095;33
+Certosa di Pavia;45.254;9.133;33
+Bosisio Parini;45.801;9.290;32
+Pavone del Mella;45.301;10.210;27
+Passirana;45.548;9.044;27
+Parre;45.875;9.891;27
+Pagazzano;45.534;9.671;20
+Palazzago;45.753;9.534;19
+Pasturo;45.952;9.444;19
+Paitone;45.552;10.402;19
+Palestro;45.303;8.533;18
+Parona;45.282;8.751;18
+Anzano del Parco;45.770;9.198;16
+Parè;45.811;9.009;15
+Canneto Pavese;45.050;9.279;13
+Bosco Ex Parmigiano;45.107;10.039;12
+Palazzo Pignano;45.390;9.570;12
+Torre Pallavicina;45.446;9.877;11
+Palidano;44.972;10.779;10
+Bastida Pancarana;45.086;9.085;10
+Paderno Ponchielli;45.238;9.929;9
+Pairana;45.320;9.287;8
+Terraverde-Corte Palasio;45.316;9.562;7
+Terranova dei Passerini;45.215;9.662;7
+Pasturago;45.327;9.077;7
+Villa Pasquali;44.999;10.515;6
+Paspardo;46.032;10.369;6
+Parco Bosco in Citta;45.484;9.086;6
+Case Manzoni-Pascolo-Coroldo;45.789;9.307;6
+Patuzza;45.513;10.379;6
+Monticelli Pavese;45.111;9.513;5
+Pagnona;46.060;9.403;4
+Badia Pavese;45.121;9.469;3
+Montalto Pavese;44.978;9.212;3
+Pancarana;45.075;9.051;3
+Paisco Loveno;46.079;10.293;3
+Robecco Pavese;45.048;9.150;3
+Parzanica;45.739;10.035;2
+Parlasco;46.018;9.345;1
+#IT;Molise
+Palata;41.888;14.788;16
+#IT;Piedmont
+Parella;45.080;7.626;468
+Borgo San Paolo;45.060;7.645;334
+Porta Palazzo;45.077;7.684;190
+Borgata Paradiso;45.076;7.602;120
+Regio Parco;45.098;7.709;91
+Pavone Canavese;45.442;7.853;34
+Paruzzaro;45.748;8.515;20
+Pasta;45.011;7.552;20
+Paesana;44.683;7.276;19
+Pancalieri;44.833;7.586;19
+Litta Parodi-Cascinagrossa;44.873;8.712;18
+Palazzolo Vercellese;45.186;8.233;13
+Pallanzeno;46.042;8.259;12
+Pasturana;44.751;8.749;9
+San Paolo Solbrito;44.951;7.971;8
+Passatore;44.432;7.507;8
+Palazzo Canavese;45.460;7.978;7
+Pavarolo;45.067;7.839;7
+Passerano Marmorito;45.056;8.019;4
+Parella;45.430;7.791;4
+Pagno;44.612;7.426;4
+Paderna;44.821;8.891;2
+Pamparato;44.277;7.914;2
+Rocchetta Palafea;44.707;8.345;1
+Parodi Ligure;44.670;8.759;1
+Pareto;44.516;8.382;1
+Paroldo;44.432;8.072;1
+#IT;Sardinia
+Tempio Pausania;40.901;9.105;127
+Pattada;40.581;9.111;31
+Palau;41.179;9.382;29
+Pabillonis;39.592;8.721;28
+Paulilatino;40.085;8.764;23
+Loiri Porto San Paolo;40.843;9.498;22
+Palmas Arborea;39.877;8.644;11
+Padru;40.766;9.521;11
+Porto San Paolo;40.875;9.627;10
+Padria;40.396;8.630;7
+San Pantaleo;41.046;9.468;7
+Pauli Arbarei;39.662;8.922;6
+Paringianu;39.174;8.430;6
+Pau;39.792;8.802;3
+#IT;Sicily
+Partanna;37.727;12.889;102
+Paceco;37.980;12.558;94
+Patti;38.147;14.964;93
+Palazzolo Acreide;37.063;14.906;84
+Pantelleria;36.828;11.946;60
+Portopalo di Capo Passero;36.682;15.134;34
+Pace del Mela;38.180;15.306;34
+Buseto Palizzolo;38.003;12.709;26
+Chianchitta-Pallio;37.821;15.253;23
+Palazzo Adriano;37.681;13.379;21
+San Piero Patti;38.052;14.968;21
+Paradiso degli Aranci;37.430;15.086;20
+Palazzolo;37.562;14.930;16
+Agliandroni-Paternella;38.133;13.069;15
+Pasteria-Lapide;37.810;15.228;11
+Piano Pantaleo;38.043;13.435;7
+San Paolo-Cannistrà;38.133;15.233;7
+Palma;37.954;12.515;7
+Pagliara;37.985;15.360;5
+#IT;The Marches
+Pagliare;42.869;13.769;48
+Passo di Treia;43.286;13.332;24
+Padiglione;43.852;12.721;18
+Torre San Patrizio;43.183;13.611;15
+Passo Ripe;43.656;13.122;14
+Padiglione;43.469;13.463;11
+Paggese-Santa Maria;42.778;13.418;9
+Passo del Bidollo;43.249;13.423;9
+Marina Palmense;43.147;13.812;8
+San Paolo di Jesi;43.455;13.173;4
+Borgo Pace;43.658;12.293;3
+Palmiano;42.899;13.459;1
+#IT;Trentino-Alto Adige
+San Martino in Passiria;46.784;11.227;18
+San Leonardo in Passiria;46.813;11.246;17
+San Paolo;46.472;11.260;15
+Parcines;46.684;11.073;12
+Fai della Paganella;46.178;11.069;9
+Panchià;46.286;11.541;8
+Padergnone;46.060;10.985;7
+Palù;46.158;11.142;5
+San Pancrazio;46.586;11.086;3
+Moso in Passiria;46.832;11.167;3
+Palù del Fersina;46.130;11.351;2
+#IT;Tuscany
+S.P. in Palazzi;43.328;10.509;31
+Uggia-Pazzera-Bizzarrino;43.834;10.832;14
+Panzano in Chianti;43.544;11.314;12
+Pallerone;44.205;10.003;10
+Paganico;42.935;11.270;10
+Palazzuolo sul Senio;44.113;11.543;9
+Palaia;43.606;10.770;7
+Palazzo del Pero;43.421;11.976;6
+San Martino alla Palma;43.749;11.144;6
+Castelvecchio Pascoli;44.083;10.463;6
+Panicaglia;43.985;11.408;6
+Partina;43.749;11.822;6
+Patigno;44.353;9.763;2
+#IT;Umbria
+Passignano sul Trasimeno;43.190;12.135;45
+Padule-San Marco;43.329;12.609;24
+Ponte Pattoli;43.178;12.428;19
+Palazzo;43.097;12.564;18
+Pantalla;42.873;12.399;14
+Passaggio;43.022;12.508;11
+Stazione di Padule;43.308;12.616;10
+Stazione di Parlesca e Solfagnano;43.219;12.413;8
+Panicarola;43.069;12.086;7
+Palazzo Mancinelli-Vaccara;43.259;12.763;7
+Paciano;43.023;12.068;5
+Panicale;43.028;12.100;5
+Parrano;42.866;12.110;3
+#IT;Veneto
+Paese;45.674;12.164;94
+Maserà di Padova;45.318;11.865;54
+Villafranca Padovana;45.492;11.793;35
+Parona;45.479;10.944;31
+Padernello;45.682;12.127;24
+Paderno del Grappa;45.829;11.858;20
+Pastrengo;45.496;10.799;20
+Papozze;44.986;12.031;17
+Papozze;44.983;12.167;17
+Soccher-Paiane-Casan-Arsie;46.181;12.310;14
+Terrassa Padovana;45.244;11.903;13
+Passarella;45.594;12.605;11
+Brigo-Paluello;45.411;12.051;10
+Via Pastrengo;45.476;10.829;10
+Padola;46.603;12.479;9
+Valli del Pasubio;45.740;11.264;9
+Palù;45.325;11.156;9
+San Pancrazio;45.425;11.023;8
+Paderno;45.828;11.856;8
+Pagnano;45.809;11.889;7
+#JM;Saint Andrew Parish
+Torrington Park;17.989;-76.794;119
+#KH;Kratie
+Phum Pakhlé;12.957;106.350;6
+#KH;Preah Vihear
+Pal Hal;13.792;104.979;0
+#KH;Ratanakiri
+Pak Thum;13.743;107.436;10
+Pa Tang;13.535;106.977;9
+Pa Chon Thum;13.746;107.066;8
+Pa Kalan;13.949;106.759;6
+#KH;Stung Treng
+Siem Pang;14.117;106.388;0
+#KM;Anjouan
+Pajé;-12.170;44.388;19
+Patsi;-12.156;44.437;15
+#KM;Grande Comore
+Panda;-11.875;43.393;9
+#KN;Saint Paul Capesterre
+Saint Paul’s;17.406;-62.836;25
+#KP;P'yŏngan-bukto
+Panghyŏn-dong;39.887;125.241;110
+#KR;Jeollanam-do
+Palgeum;34.786;126.143;0
+#KY;
+Cayman Palms;19.278;-81.270;90
+Prospect Park;19.281;-81.330;79
+#LA;Bolikhamsai
+Pakkading;18.325;103.994;22
+#LA;Champasak Province
+Pakxong;15.182;106.230;50
+#LA;Houaphan
+Ban Pahang;20.723;104.487;6
+#LA;Oudômxai
+Ban Pakla;20.869;102.112;0
+#LC;Castries
+Pavée;14.004;-60.991;10
+#LK;
+Padaviya Divisional Secretariat;8.845;80.763;0
+#LT;Panevėžys
+Pasvalys;56.063;24.400;64
+Pandėlys;56.026;25.226;10
+#LT;Siauliai
+Pakruojis;55.979;23.855;44
+Papilė;56.151;22.795;10
+#LT;Tauragė County
+Pagėgiai;55.138;21.914;16
+#LT;Vilnius
+Pašilaičiai;54.734;25.219;331
+Pabradė;54.981;25.761;64
+Paluknys;54.501;24.985;7
+#LV;South Kurzeme Municipality
+Pāvilosta;56.888;21.186;9
+#MD;Cahul
+Paşcani;45.825;28.183;7
+Paicu;46.038;28.155;5
+#MD;Stefan-Voda
+Palanca;46.409;30.096;20
+#MK;Bogovinje
+Dolno Palčište;41.969;20.929;24
+#MK;Krivogashtani
+Pašino Ruvci;41.274;21.370;10
+#MK;Sopište
+Patiška Reka;41.800;21.317;6
+#MM;Kayin State
+Papun;18.062;97.442;30
+#MM;Sagaing Region
+Pa Du Mone;26.007;95.865;80
+Paw Maing;25.997;95.651;34
+Pan Set;23.049;94.715;31
+Payo;25.999;95.400;10
+Pāchaung;26.044;95.560;7
+#MM;Shan State
+Möng Pawk;22.006;99.311;21
+#MM;Yangon
+Pazundaung;16.796;96.175;407
+Pauk Kone;16.946;96.146;298
+Kone Ta La Paung;17.008;96.150;227
+Pauktaw;16.883;96.095;49
+Pan Taw;16.627;96.346;41
+Par Da Gyi;16.657;96.324;35
+Pa Thi;16.677;95.875;33
+Yangon Pauk;16.712;96.046;25
+Pauk Taw;16.689;96.014;15
+Pa Kauk;16.457;96.252;13
+Ka Tha Paung;16.912;95.895;9
+Pay Kone;16.417;95.999;9
+Pa-San Pya;17.048;96.133;6
+#MT;Port
+Paola;35.873;14.499;87
+#MU;Moka
+Pailles;-20.193;57.488;106
+#MU;Pamplemousses
+Pamplemousses;-20.104;57.570;97
+Plaine des Papayes;-20.065;57.572;79
+#MX;Aguascalientes
+Palo Alto;21.917;-101.963;54
+Pabellón de Hidalgo;22.177;-102.340;43
+Arboledas Paso Blanco [Fraccionamiento];21.964;-102.302;33
+Pablo Escaleras;22.249;-102.333;28
+Norias del Paso Hondo;21.862;-102.207;25
+Paseos de la Providencia [Fraccionamiento];22.024;-102.277;19
+Paso Blanco;21.974;-102.317;17
+Paseos de las Haciendas [Fraccionamiento];21.992;-102.344;16
+La Panadera;21.866;-102.693;12
+Paredes;22.150;-102.483;10
+CERESO (Para Varones y Mujeres);21.881;-102.367;9
+#MX;Baja California
+Ejido Pátzcuaro;32.351;-115.066;15
+Partido del Trabajo;32.477;-116.796;8
+#MX;Baja California Sur
+Las Palmas;22.937;-109.942;116
+#MX;Campeche
+Palizada;18.255;-92.091;31
+San Pablo Pixtún;19.134;-90.732;15
+Pablo García;18.619;-90.141;7
+José María Morelos y Pavón;19.093;-90.722;7
+Miguel de la Madrid (El Pañuelo);17.994;-90.408;7
+Ingeniero Ricardo Payro Jene (Polo Norte);18.318;-89.446;6
+Pablo García;18.077;-90.925;6
+#MX;Chiapas
+El Parral;16.371;-93.004;109
+Nueva Palestina;16.817;-91.260;106
+Pantelhó;17.005;-92.471;69
+Paredón;16.051;-93.867;61
+Pasté;16.704;-92.741;38
+Paso Hondo;15.684;-92.019;37
+Nueva Palestina;15.805;-92.752;35
+Pablo L. Sidar;15.830;-92.279;31
+El Pacayal;15.599;-92.043;30
+Pacú;16.636;-93.134;24
+Paraíso del Grijalva;16.226;-92.643;19
+Pantepec;17.188;-93.050;18
+La Patria;16.230;-91.911;16
+El Palmar (San Gabriel);16.846;-93.016;15
+Patosil;16.752;-92.741;15
+San Pablo Huacano;17.196;-93.207;14
+Patria Nueva (San José el Contento);16.928;-92.114;13
+Santo Domingo de las Palmas;16.137;-91.322;12
+Los Palacios;14.857;-92.258;12
+José María Morelos y Pavón;17.241;-92.702;11
+Arroyo Palenque;17.392;-92.104;11
+El Palmarcito;15.497;-93.214;11
+Rafael Pascacio Gamboa;17.918;-93.268;11
+El Palmar Grande;15.501;-92.254;11
+Nueva Palestina;16.493;-93.634;11
+El Paraíso;17.246;-92.557;11
+Pavencul;15.203;-92.180;10
+Nuevo Pacayal;15.661;-92.315;10
+Pajaltón Alto;16.829;-92.572;10
+Las Palmeras;14.867;-92.276;9
+Nueva Palestina (Nandayacuti);16.663;-92.973;9
+José María Morelos y Pavón;17.074;-93.132;9
+San Antonio las Delicias (Pamala);16.885;-91.875;9
+Patihuitz;16.739;-91.737;9
+Guadalupe Palmira;16.448;-92.305;8
+Pajaltón Bajo;16.839;-92.552;8
+Pactiún;17.265;-92.228;8
+José María Morelos y Pavón Centro;17.681;-91.812;8
+San José las Palmas;16.334;-92.014;8
+El Prado Pacayal;16.679;-91.668;8
+Pactetón;16.904;-92.481;7
+Pacayalito;15.596;-92.093;7
+Pajaltón;16.835;-92.531;7
+Nuevo Paraíso;16.889;-92.071;7
+La Palma;15.173;-92.837;7
+Amaquil (Patio Amplio);16.921;-92.453;7
+Palomar 2;16.825;-92.205;7
+Guadalupe Paxiljá;17.120;-92.032;6
+Pacayalito Dos;14.906;-92.325;6
+El Paraíso;17.764;-93.231;6
+José María Morelos y Pavón;17.274;-92.214;6
+La Palma;16.517;-93.117;6
+Buenavista Pachán;16.314;-91.799;6
+San José Pathuitz;17.188;-91.662;6
+Libertad del Pajal;15.779;-92.659;6
+Patelná;17.239;-92.174;6
+Paso Chinal;17.496;-92.513;6
+Pamal Navil;17.084;-91.802;6
+Patatehel;17.172;-92.168;6
+Palenque de los Pinos;16.484;-93.104;5
+El Paraíso;17.792;-92.043;5
+El Palmarcito;15.519;-92.261;5
+La Palma Uno;16.975;-92.371;5
+Fracción las Palmas;15.045;-92.234;5
+El Paraíso;16.277;-91.742;5
+Pablo Galeana;15.571;-92.540;5
+Agua de Pajarito;16.736;-92.567;5
+Piedra Parada;16.828;-93.437;5
+#MX;Chihuahua
+Puerto Palomas de Villa;31.778;-107.635;57
+Pancho Villa;30.802;-108.645;8
+Pachera;28.282;-107.401;8
+Parritas;27.990;-105.234;6
+Páramo de Morelos;28.432;-107.186;5
+#MX;Coahuila
+La Partida;25.591;-103.300;40
+La Palma;25.609;-103.321;12
+Paredón;25.946;-100.935;12
+Paso del Águila;25.623;-103.372;8
+San Pablo;25.729;-103.075;7
+Las Palomas;25.372;-103.336;7
+Paso del Tío Pío;28.479;-100.903;5
+#MX;Colima
+Palmillas;19.352;-103.551;8
+Paticajo;19.302;-104.153;7
+#MX;Durango
+Pastor Rovaix;25.682;-103.510;27
+Pasaje;24.928;-103.807;15
+Paso Nacional;25.264;-104.019;14
+Pánuco de Coronado;24.539;-104.328;13
+Colonia Anáhuac (Palo Blanco);24.410;-104.611;9
+Pamplona;26.103;-103.400;8
+Parras de la Fuente;23.997;-104.532;7
+Palo Blanco;25.717;-103.522;6
+José María Patoni;24.878;-104.447;5
+#MX;Guanajuato
+Santa Ana Pacueco;20.347;-102.016;101
+Parácuaro;20.144;-100.763;41
+Loza de los Padres;21.071;-101.546;29
+Rincón de Parangueo;20.422;-101.252;26
+La Palma;20.516;-100.698;24
+Parangarico;20.191;-101.168;23
+Panales Jamaica (Cañones);20.296;-100.823;22
+Fraccionamiento Paseo de las Torres;21.168;-101.758;19
+Charco de Pantoja;20.390;-101.354;18
+San Nicolás Parangueo;20.394;-101.254;16
+Palmillas de San Juan;20.770;-100.864;15
+Galera de Panales;20.295;-100.815;14
+San Ignacio de San José Parangueo;20.414;-101.298;12
+San Pablo Pejo;20.034;-100.937;12
+Colonia Patria Nueva;20.528;-100.879;12
+Paso de Pirules;20.950;-101.300;12
+Palo Colorado;21.008;-100.730;12
+La Palmita (La Palmita de San Gabriel);20.498;-100.878;12
+Fraccionamiento Paraíso Real;21.113;-101.581;12
+Colonia Padre Hidalgo;21.171;-100.936;11
+De Parral;20.456;-101.008;11
+Zapote de Palomas;20.584;-101.115;11
+Paxtle;21.059;-101.404;11
+Guadalupe de Paso Blanco;20.754;-101.403;11
+La Cruz del Palmar;20.968;-100.844;10
+Palo Alto de Abajo;20.367;-101.807;10
+El Paraíso;21.027;-101.390;10
+Parritas;21.516;-100.780;10
+Palma Prieta;21.258;-100.708;10
+Tinaja de Pastores;20.199;-101.061;9
+La Cruz del Padre Razo (Las Crucitas);21.185;-100.924;9
+San Isidro de los Palominos;20.853;-101.804;8
+La Patiña;21.196;-101.705;8
+La Palma;21.024;-100.780;8
+La Palma de Eménguaro;20.142;-100.895;8
+San Pablo;20.205;-100.535;8
+Palmita de Landeta;20.917;-100.703;8
+San Pablo;20.786;-100.812;8
+Palo Blanco;20.508;-101.207;7
+San José de la Palma;21.094;-100.948;7
+Mogotes de San José Parangueo;20.415;-101.301;7
+San Nicolás del Palenque;20.986;-101.903;6
+Pabileros;20.988;-101.398;6
+Trojes de Paúl;20.322;-101.769;6
+San Pablo;21.176;-100.694;6
+Palo Alto;20.246;-101.301;6
+Palmillas;21.237;-100.229;5
+Palo Verde;20.324;-101.849;5
+#MX;Guerrero
+Tres Palos;16.830;-99.778;50
+Pantla;17.739;-101.636;39
+El Paraíso;17.344;-100.228;37
+Papanoa;17.324;-101.041;35
+Palo Blanco;17.404;-99.466;27
+Pantitlán;17.640;-99.110;24
+Paso de Arena;18.303;-100.846;23
+El Papayo;17.037;-100.250;22
+Paintla;18.503;-99.655;17
+Palos Blancos;17.557;-101.331;16
+La Palma;17.082;-99.510;16
+Arenal de Álvarez (Arenal de Paco);17.126;-100.455;13
+San Pablo Atzompa;17.247;-98.370;13
+Patlicha;17.439;-98.722;12
+Pascala del Oro;17.055;-98.810;12
+San Miguel de las Palmas;18.252;-99.201;12
+Paraje Montero (Paraje Montero de Zaragoza);17.163;-98.704;11
+San Martín Pachivia (Pachivia);18.409;-99.788;11
+San Vicente Palapa;18.324;-99.410;11
+Patambo;18.224;-100.874;11
+Paso Morelos;18.221;-99.210;11
+Palmillas;18.523;-99.426;11
+Parota Seca;16.940;-99.259;10
+El Pabellón;16.676;-99.017;9
+Palo Gordo;17.155;-99.548;8
+Palula;18.096;-99.539;8
+El Palmar;17.650;-99.603;8
+Otlatepec (Agua del Padre);18.509;-100.499;7
+Islaltepec (Las Parotas);16.578;-98.840;7
+Pablo Galeana;17.143;-99.696;6
+Bella Vista Papagayo;16.774;-99.601;6
+San Jerónimo Palantla;17.528;-99.088;6
+El Paraíso;16.932;-99.001;6
+Venta de Palula;18.110;-99.550;5
+#MX;Hidalgo
+Parque Urbano Napateco;20.143;-98.341;62
+Pachuquilla;20.073;-98.697;61
+Panuaya;20.195;-99.271;44
+Forjadores de Pachuca;20.055;-98.763;37
+Panales;20.469;-99.267;30
+Papatlatla;20.902;-98.452;28
+Santa Elena Paliseca;19.998;-98.244;26
+Pañhé;20.522;-99.697;22
+Dios Padre;20.464;-99.200;20
+Pahuatlán;21.070;-98.476;20
+Palmillas;20.218;-99.198;19
+Patria Nueva;20.370;-99.053;18
+Parque de Poblamiento Solidaridad;21.152;-98.386;17
+Pahactla;20.974;-98.359;16
+San Antonio el Paso;20.147;-98.616;13
+Paxtepec;20.053;-98.431;13
+Pachiquitla;20.846;-98.334;12
+Paseos de la Pradera;19.891;-99.238;11
+San Pablo el Grande;20.360;-98.160;11
+La Palma;20.216;-99.256;10
+Paseo de las Reynas;20.086;-98.710;9
+Panacaxtlán;21.149;-98.455;9
+Palo Gordo;20.213;-98.296;8
+San José Palma Gorda;20.022;-98.751;6
+San Pablo Oxtotipan;20.339;-99.374;6
+Pacheco de Allende;20.268;-99.048;6
+La Palma;20.877;-99.064;6
+El Paraíso;20.062;-98.742;5
+Pacula;21.051;-99.296;5
+Pahuayo;21.174;-98.706;5
+Palo Semita;21.105;-99.001;5
+#MX;Jalisco
+Real del Valle (El Paraíso) [Fraccionamiento];20.546;-103.370;139
+San Patricio;19.225;-104.704;76
+Palomar;20.593;-103.461;48
+Paseo del Prado;20.564;-103.389;47
+Campestre las Palomas [Fraccionamiento];20.818;-103.452;45
+Paso de Cuarenta;21.504;-101.752;37
+Paseo Puente Viejo;20.569;-103.191;27
+Paseo de las Cañadas;20.621;-103.198;20
+Paseos del Valle [Fraccionamiento];20.522;-103.333;11
+Palos Altos;20.872;-103.153;11
+Las Paredes;19.772;-104.247;8
+Las Palmas;20.562;-102.484;7
+La Palma (La Angostura);20.570;-102.423;7
+El Paso Real;19.605;-103.959;6
+Paso de Ganado;19.720;-103.210;6
+Paso de Piedra;19.977;-102.954;5
+#MX;Mexico City
+El Paraíso (Mecoxtla);19.324;-98.976;6
+#MX;Michoacán
+Nuevo San Juan Parangaricutiro;19.418;-102.131;148
+Pajacuarán;20.117;-102.564;100
+Pastor Ortiz;20.303;-101.597;66
+Panindícuaro;19.984;-101.761;56
+Parácuaro;19.147;-102.219;39
+La Palma;20.148;-102.762;38
+Paso de Hidalgo (Paso de Álamos);20.273;-102.545;33
+Pamatácuaro;19.692;-102.345;31
+Parícuaro;19.261;-100.458;23
+Pareo;19.333;-102.452;20
+Patuán;19.391;-101.915;14
+Paso de Núñez (Buenavista);18.895;-100.947;12
+Paramuén;19.351;-101.692;12
+Peña del Panal;19.773;-101.189;11
+El Paracho;20.108;-102.523;11
+La Palma (Las Palmas);19.771;-101.141;11
+Pablo Cuin;19.221;-101.661;9
+La Palma;19.398;-100.380;8
+Palo Alto;20.164;-102.925;8
+El Paso;19.557;-100.356;7
+El Palmito;20.212;-101.946;7
+Francisco I. Madero (El Pantano);19.700;-101.029;7
+San Pedro Pareo;19.533;-101.670;7
+Paredones;20.258;-102.065;7
+Palma de Huaro;18.725;-101.749;6
+Cuartel las Palmas;19.579;-100.275;6
+Los Palillos;19.541;-102.537;6
+Río de Parras (Otzumatlán);19.774;-100.866;6
+Plan de las Palmas;19.826;-100.991;6
+Zapote de Parras;20.239;-101.642;6
+La Palma;19.603;-102.338;6
+Patambarillo;20.133;-101.855;6
+San Antonio Parangare;19.646;-101.293;6
+Las Palomas;19.823;-100.570;5
+La Parota;18.666;-100.888;5
+La Palma;20.092;-101.740;5
+#MX;Morelos
+Unidad Habitacional José María Morelos y Pavón;18.820;-99.262;106
+Peña Flores (Palo Verde);18.867;-98.968;39
+Unidad Habitacional José María Morelos y Pavón;18.620;-99.219;37
+San Gabriel las Palmas;18.614;-99.347;30
+Constancio Farfán (La Pascuala);18.742;-98.954;20
+Colonia Palo Prieto (Chipitongo);18.704;-99.113;10
+Palpan de Baranda;18.872;-99.428;8
+San Pablo Hidalgo;18.582;-99.044;5
+Colonia Puente Pantitlán;18.921;-98.990;5
+Palo Grande;18.594;-99.147;5
+#MX;México
+San Pablo Atlazalpan;19.217;-98.908;112
+Paseos de San Juan;19.782;-99.017;100
+San José las Palmas;19.368;-98.934;82
+San Pablo Tecalco;19.672;-98.958;53
+La Pastoría;19.543;-98.911;51
+Papalotla;19.563;-98.858;41
+San Agustín de las Palmas;19.323;-100.151;36
+San Pablo Huantepec;19.968;-99.492;35
+San Diego los Padres Cuexcontitlán Sección 5 B;19.376;-99.612;32
+Palmar Chico;18.696;-100.369;31
+Fraccionamiento Real de San Pablo;19.389;-99.649;30
+Paraje el Mirador;19.399;-99.327;26
+San Pablo Ixayoc;19.473;-98.795;26
+Palos Amarillos (Palos Amarillos Yebuciví);19.539;-99.917;20
+San Pablo Ixquitlán;19.709;-98.788;19
+Palmillas;19.694;-99.950;19
+Santa María Palapa;19.736;-98.850;18
+San Pablo Tejalpa;18.867;-99.591;18
+Manzana Sexta Parte Centro;19.527;-99.605;18
+Palmillas;19.347;-99.683;17
+San Pablo de los Remedios;19.641;-99.838;16
+Colonia Palma;19.564;-99.424;15
+San José Pathé;19.435;-99.631;15
+Paraje la Pera;19.381;-99.345;14
+San Pablo de los Gallos;19.677;-99.246;14
+San Antonio de las Palmas;19.718;-98.856;14
+Lomas de San Pablo;19.203;-98.918;14
+Ejido Palma (Ejido San Francisco);19.569;-99.409;14
+El Palmito;19.918;-99.682;13
+San Pablo Atotonilco;19.795;-99.822;13
+El Palacio;19.351;-99.357;13
+Popo Park;19.061;-98.780;12
+Palizada;19.505;-100.102;11
+Pathé;19.927;-99.839;11
+Dios Padre;19.615;-100.065;11
+Paraje Trejo (El Chaparral);19.406;-99.312;11
+La Paja;19.417;-99.571;10
+Manzana Sexta Parte Alta;19.524;-99.586;9
+Pantoja;18.876;-100.018;9
+Barrio las Palomas, Santa Ana Nichi;19.585;-100.002;8
+Pahuacán;19.107;-98.806;8
+Paredón Ejido;19.381;-99.838;8
+Ejido la Palma (La Palma);19.824;-99.869;8
+San Pablo Malacatepec;19.372;-100.156;8
+Palos Altos;18.371;-100.274;7
+Manzana Sexta Parte Baja;19.535;-99.598;7
+La Palma;20.011;-99.911;7
+Barrio Santa Cruz de San Pablo Tlalchichilpa;19.709;-99.982;7
+Cerrito del Panal;19.500;-99.612;7
+Manzana Primera Parte Alta;19.561;-99.591;7
+Loma de San Pablo;19.394;-100.177;7
+San Pablo Xúchil;19.807;-98.765;7
+Los Pastores (Pastores Segundo Barrio);19.856;-99.982;7
+Pastores Primer Barrio;19.856;-99.988;7
+Pata de Mula de los Cedros (Patemula);19.736;-100.106;7
+Palmar Grande;18.582;-100.409;7
+Palmar de Guadalupe;18.905;-99.535;6
+Palmillas;18.967;-99.884;6
+Ejido San Pablito (Paraje San Pablito);19.669;-99.119;6
+San Antonio Pachuquilla;18.884;-99.839;6
+Palo Amarillo;19.661;-100.225;6
+Piedra Parada;18.779;-99.735;6
+Barrio San Francisco Ejido de San Pablo Tlalchichilpa;19.736;-100.010;6
+Paraje Trigo Tenco;19.675;-99.119;5
+Guadalupe del Pedregal la Palma;19.677;-100.112;5
+#MX;Nayarit
+Pantanal;21.428;-104.861;32
+Colonia Paraíso Escondido;21.053;-105.238;25
+Palma Grande;21.993;-105.389;24
+Palmar de Cuautla;22.220;-105.647;14
+La Palma;21.491;-105.177;11
+Paramita;22.139;-105.192;9
+Puerta de Palapares;22.103;-105.631;9
+Pajaritos;22.457;-105.529;8
+Paso Real del Bejuco;22.020;-105.187;6
+Vado del Cora (Estación Pani);21.737;-105.006;6
+Paredones (La Punta de la Laguna);21.872;-105.208;6
+Paso Hondo;22.396;-105.561;6
+El Papalote;21.776;-105.173;5
+El Paranal (Arocha);21.275;-105.081;5
+#MX;Nuevo León
+Misión San Pablo;25.740;-100.144;82
+Los Parques;25.791;-100.470;17
+Paseo de San Javier;25.740;-100.134;15
+Pablillo;24.591;-99.996;9
+Paseos del Roble;25.906;-100.200;8
+Paso Hondo;25.282;-99.968;8
+Parás;26.499;-99.523;8
+Palmitos;25.463;-99.970;7
+Las Palomas (Lajillas);23.546;-100.181;6
+#MX;Oaxaca
+San Pablo Huixtepec;16.822;-96.781;88
+San Pablo Villa de Mitla;16.922;-96.363;82
+San Miguel Panixtlahuaca;16.260;-97.377;57
+San Pablo Huitzo;17.277;-96.885;55
+San Pablo Guilá;16.803;-96.440;43
+Palomares;17.138;-95.062;38
+San Pablo Etla;17.144;-96.748;37
+Papaloapan;18.160;-96.094;23
+Santos Reyes Pápalo;17.805;-96.861;22
+Nuevo Paso Nazareno (Chichicazapa);18.297;-96.347;22
+San Pedro y San Pablo Ayutla;17.027;-96.076;21
+Santa Cruz Papalutla;16.957;-96.584;18
+San Antonio las Palmas;17.672;-96.091;16
+Santa María Pápalo;17.784;-96.797;16
+Río Pachiñe;16.969;-95.065;13
+Zapotitlán Palmas;17.890;-97.818;12
+San Andrés Paxtlán;16.216;-96.508;12
+Paso Canoa;18.013;-96.238;12
+San Pablo Yaganiza;17.145;-96.230;11
+General Pascual Fentes;16.435;-94.263;11
+Paso Real de Sarabia;17.074;-95.047;10
+San Isidro del Palmar;15.721;-96.610;8
+Patria Nueva;16.180;-97.797;8
+Paso Nuevo la Hamaca;17.760;-96.226;8
+Paso de San Jacobo;17.651;-95.884;8
+San Pablo Coatlán;16.224;-96.783;7
+Paso del Jiote;16.216;-97.959;7
+La Palma;18.468;-96.433;7
+San Lorenzo Pápalo;17.885;-96.880;7
+Nueva Patria;18.313;-96.427;7
+Loma Bonita (Paraje Jagüey);17.064;-96.789;7
+Paso Ancho;15.843;-96.316;7
+Concepción Pápalo;17.842;-96.882;7
+Las Palmas;16.139;-97.049;6
+Nuevo Paso Nacional;18.243;-96.397;6
+Paso del Águila;17.546;-95.639;6
+El Paraíso;17.027;-96.776;6
+San Pablo Lachiriega;16.841;-96.011;6
+Paso Rincón;18.266;-96.290;6
+Paso Escaleras;17.920;-96.484;6
+Palma Sola;18.620;-96.625;6
+San José del Pacífico;16.171;-96.502;6
+Paso de la Reina;16.251;-97.596;5
+San Pablo Topiltepec;16.179;-96.023;5
+Cerro Palmera;18.154;-96.699;5
+Rancho Pastor;17.252;-98.246;5
+San Pedro y San Pablo Tequixtepec;18.061;-97.718;5
+San Pablo Macuiltianguis;17.534;-96.553;4
+San Pablo Cuatro Venados;16.982;-96.891;3
+#MX;Puebla
+Palmar de Bravo;18.836;-97.547;49
+Pahuatlán de Valle;20.278;-98.150;35
+San Andrés Payuca;19.526;-97.618;34
+San Pablito;20.301;-98.162;32
+San Pablo de las Tunas;18.996;-97.710;32
+El Paredón;19.867;-98.252;24
+San Mateo Parra;18.991;-97.862;23
+San Pablo Ahuatempa;18.981;-98.359;21
+Papatlazolco;20.177;-97.992;20
+Pantepec;20.522;-97.939;20
+San Pablo Anicano;18.124;-98.085;19
+Papaloctipan;20.424;-97.955;17
+El Palmar;19.140;-97.053;16
+San Miguel Papaxtla;19.063;-98.390;15
+San Juan Pancoac;19.149;-98.442;15
+La Pahua;20.612;-97.854;12
+Paso Nacional;19.144;-97.358;12
+Paso Carretas;18.920;-97.252;11
+Patla;20.248;-97.853;11
+Patoltecoya;20.208;-98.031;10
+Pahuatla;19.940;-97.670;9
+Concepción Pardiñas;18.960;-97.978;8
+Palmillas;19.319;-98.508;8
+Patlanoaya;18.499;-98.285;8
+Palzoquitla;20.116;-97.976;7
+Pazoltepec;18.626;-97.574;7
+Papalotla;19.213;-97.141;7
+Las Palmas;18.932;-97.509;6
+Papaloapan;18.537;-96.935;6
+Colonia las Palmas;18.696;-98.550;6
+San Pablo Soyatitlanapan;18.655;-98.149;6
+Pablogco;19.801;-97.486;6
+Palma Real de Adentro;20.798;-97.729;6
+Paciotla;20.296;-98.142;6
+Pahpatapán;20.006;-97.536;5
+Pajasco Limonar;20.263;-97.355;5
+#MX;Querétaro
+Paso de Mata;20.342;-99.927;46
+San Pablo Tolimán;20.857;-99.900;37
+El Palmar;20.693;-99.708;29
+Paseos del Pedregal;20.664;-100.398;24
+Palo Alto;20.541;-100.221;24
+Puerta de Palmillas;20.313;-99.919;22
+La Palma;20.522;-100.174;21
+San Francisco de la Palma;20.660;-100.515;18
+Palo Alto;20.867;-100.401;14
+Palmillas;20.336;-99.941;14
+Paseos del Marqués;20.604;-100.240;13
+El Paraíso;20.564;-100.216;12
+Patria Nueva;20.632;-100.477;12
+Ejido Patria;20.870;-100.170;9
+Panales;20.876;-99.997;8
+El Paraíso;20.532;-100.395;7
+San Pablo Potrerillos;20.310;-100.078;7
+Pathé;20.600;-99.701;7
+La Palma;20.886;-100.391;7
+Ejido San Pablo;20.666;-100.413;6
+Palmas;20.693;-100.086;6
+San Pablo;20.089;-99.978;6
+San Miguel Palmas;21.099;-99.965;6
+El Cerrito Parado;20.920;-99.959;5
+Fraccionamiento del Parque Residencial;20.584;-100.337;5
+#MX;Quintana Roo
+Palmar;18.448;-88.530;10
+La Pantera;19.141;-88.493;9
+#MX;San Luis Potosí
+Palomas;22.481;-99.849;27
+Pardo;21.884;-100.856;22
+Las Palmas;22.033;-98.874;16
+Palma Pegada;22.710;-101.792;15
+Paisanos;22.204;-101.036;14
+Palo Seco (El Gato);22.354;-100.192;13
+Paso Bonito;22.325;-101.262;13
+Paso Blanco;22.206;-101.071;10
+Palmar Primero;22.371;-101.098;10
+Pastora;22.136;-100.057;10
+El Palmito;21.249;-98.709;9
+Papatlaco Santiago;21.226;-98.843;8
+Palma de la Cruz;22.228;-100.871;7
+Panalillo;22.148;-100.815;6
+La Parada;21.517;-99.464;6
+La Parada del Zarcido;22.080;-100.700;6
+Papatlas;21.367;-98.799;5
+Pahuayo Primero;21.320;-98.895;5
+El Pajarito;21.727;-99.676;5
+#MX;Sinaloa
+General Ángel Flores (La Palma);24.819;-107.657;98
+Ojo de Agua de Palmillas;22.620;-105.604;28
+Colonia Agrícola México (Palmitas);25.110;-107.945;27
+Palmito del Verde;22.659;-105.771;15
+Palos Verdes;25.379;-108.458;14
+La Palmita y Anexos (La Presita);24.909;-107.452;12
+La Palma;25.383;-108.159;10
+El Palmito;23.562;-105.837;9
+San Pedro Paredes;25.532;-108.440;9
+Kilómetro 26 (Las Panguitas);25.884;-108.798;8
+La Palma;26.033;-108.860;8
+Las Parritas;25.619;-108.623;7
+San Pablo;26.052;-109.278;7
+Palo Verde;26.313;-108.931;6
+Ejido la Paloma;24.841;-107.655;6
+Las Playas (La Palma);25.396;-108.423;6
+#MX;Sonora
+Paredón Colorado;27.080;-109.932;27
+Paredoncito;27.059;-109.912;23
+José María Morelos y Pavón;28.097;-110.690;21
+Mi Patria es Primero;28.051;-110.678;15
+La Palma;28.050;-110.701;12
+El Pañuelito;29.207;-111.793;9
+Las Parras;26.839;-109.717;7
+#MX;Tabasco
+Parrilla II;17.877;-92.925;110
+Parrilla;17.913;-92.918;97
+Poblado C-11 José María Morelos y Pavón;18.174;-93.624;25
+Santana 2da. Sección B (La Palma);18.175;-93.432;17
+Palomas;17.655;-92.478;15
+La Palma;17.980;-92.804;14
+Palo Mulato;18.021;-93.776;14
+Paso de la Mina 2da. Sección (Barrial);17.953;-93.691;14
+Pablo L. Sidar;17.900;-93.029;13
+Oriente 2da. Sección (Palma Huaca);18.329;-93.185;12
+Paso de la Mina 3ra. Sección;17.963;-93.666;11
+Marín (Rampa de Panuncio);17.989;-93.205;9
+Paso de la Mina 1ra. Sección;17.920;-93.736;9
+Pajonal;17.994;-92.796;8
+José María Morelos y Pavón (Las Delicias);17.637;-92.934;8
+Paredón 3ra. Sección;17.694;-93.375;8
+Zunú y Patastal;17.473;-92.813;7
+Paso Real de la Victoria;18.137;-92.875;7
+Aztlán 5ta. Sección (Palomillal);18.124;-92.644;7
+El Palmar;17.447;-91.038;7
+Pochitocal 1ra. Sección (La Palma);17.629;-92.744;7
+El Palmar;18.104;-93.194;6
+José María Morelos y Pavón;18.415;-92.849;6
+José María Morelos y Pavón;17.571;-93.523;6
+El Parnaso;18.005;-93.469;5
+Los Pájaros;17.909;-92.078;5
+Paraíso (El Tinto);17.587;-91.143;5
+#MX;Tamaulipas
+Nueva Villa de Padilla;24.048;-98.901;55
+Palmillas;23.302;-99.550;11
+#MX;Tlaxcala
+Panotla;19.316;-98.270;74
+José María Morelos y Pavón;19.493;-98.053;7
+#MX;Veracruz
+Palmira;18.883;-97.111;143
+Paso del Macho;18.971;-96.724;134
+Pajapan;18.263;-94.692;84
+Paso de Ovejas;19.285;-96.440;75
+Paso del Toro;19.031;-96.136;52
+Pacho Viejo;19.481;-96.918;50
+Paraje Nuevo;18.879;-96.863;45
+La Palmilla;20.019;-97.146;39
+Palma Sola;19.772;-96.432;31
+Pacho Nuevo;19.475;-96.878;27
+Paraiso Novillero;18.253;-95.936;25
+Palmillas;18.815;-96.771;21
+Paso Nacional;18.766;-95.749;19
+Calichar Palma Sola;20.442;-97.551;17
+Piedra Parada;19.347;-96.960;15
+La Palma;20.180;-97.068;14
+Palo Gacho;19.391;-96.636;14
+La Palma;19.045;-96.828;14
+El Panorama;20.289;-97.635;12
+Palo Bendito;20.456;-98.499;12
+Paso del Correo;20.315;-97.272;12
+Rancho del Padre;19.058;-96.177;12
+Pahua Hueca;19.962;-97.056;12
+Paso de Valencia;20.271;-97.335;12
+San Agustín del Palmar;18.516;-96.721;12
+Palmar Grande;18.515;-96.779;11
+El Paraíso (La Charca);19.429;-96.355;11
+Nicolás Blanco (San Pancho);19.352;-96.338;11
+El Palmar;18.804;-96.672;11
+San Isidro Palotal;18.944;-96.966;11
+El Palmar;19.388;-96.431;11
+El Paraíso;17.516;-95.143;11
+La Unión Paso Largo;20.143;-96.999;10
+Palmas de Abajo;19.590;-96.436;10
+El Pacífico;20.274;-97.571;10
+Paso del Cedro;19.504;-96.388;10
+Palo Blanco;20.915;-97.756;10
+Paso Real;22.061;-98.174;9
+Colina de los Pájaros;19.139;-96.231;9
+Paso del Pital;20.629;-97.418;9
+Salinas Roca Partida;18.703;-95.241;9
+José María Morelos y Pavón;18.413;-95.224;9
+San Pablo;20.463;-97.191;9
+San Pablo Mitecatlán;20.707;-98.522;9
+El Paisano;19.574;-97.099;9
+Paso Colorado;19.066;-96.137;9
+Palmaritos;19.221;-96.411;9
+Palma Cuata;18.692;-96.018;9
+Paseo Nuevo;18.793;-97.199;8
+Rancho de Pala;18.883;-97.138;8
+Palo Blanco;21.302;-97.436;8
+Infonavit el Pando I;19.399;-96.383;8
+Paso Real;21.803;-98.105;8
+Poblado Tierra y Libertad (Paso Piedra);21.855;-98.061;8
+Paso Blanco;19.868;-96.873;8
+Paso Amapa;18.649;-96.650;7
+El Pando;19.196;-96.288;7
+Cruz de Palma;21.525;-98.283;7
+Cerro de la Palma;18.164;-94.836;7
+Paso de la Milpa;19.427;-96.613;7
+Pastoría;21.088;-98.140;7
+El Palenque Palotal;18.968;-96.979;7
+Palma Alta;21.433;-98.221;7
+El Paraíso;18.030;-95.514;7
+Kilómetro Treinta y Tres (Paso Real);20.903;-97.594;7
+Cinco Palos;19.499;-96.990;7
+Papalotla;18.970;-97.187;7
+Paso San Juan;19.202;-96.324;7
+Paso del Perro;20.845;-97.792;7
+La Palma;18.558;-95.064;7
+Pachuca;18.413;-95.849;7
+Paso del Progreso;20.335;-97.138;7
+Plan del Palmar;20.407;-97.456;7
+Paso de Doña Juana;19.477;-96.357;7
+Las Palomas (Bajo Paloma);18.147;-94.901;6
+Adolfo Ruiz Cortines (La Pastoría);19.145;-97.000;6
+Paloma Sola;18.865;-96.070;6
+La Pagua;20.975;-97.990;6
+Paso del Ingenio;18.603;-95.363;6
+Palpoala Ixcán;20.070;-96.951;6
+La Palma (Tercera Manzana del Barreal);18.941;-96.984;6
+Pánuco (La Pitahaya) [Nuevo Centro de Población];21.946;-98.137;6
+Palma Real;20.806;-98.135;6
+San José Pastorías;19.564;-96.571;6
+Pachuquilla;19.238;-96.612;6
+Paso del Rosario;18.735;-96.711;6
+Colonia Pastoría Cuatro;19.150;-96.984;6
+Las Paredes;19.793;-96.838;6
+Paso Coyote;18.622;-96.327;6
+El Palmar;20.448;-97.245;6
+Palma Sola;18.417;-96.337;6
+Loma de la Palma;18.245;-94.988;6
+El Palmar;20.606;-97.430;6
+El Paso;18.979;-97.190;6
+Paso Pimienta;19.124;-96.699;6
+Cuautitlán del Parral;19.844;-96.732;6
+Paso de Coyutla;20.437;-97.701;6
+Barra de Palmas;20.161;-96.728;6
+Paso Nuevo;18.606;-96.576;6
+La Palma;20.411;-97.752;6
+Palo Gacho;19.027;-96.808;5
+Venta Parada;18.852;-96.850;5
+San Antonio Paso del Toro;19.583;-96.838;5
+Panatlán;18.659;-95.364;5
+Paso Mulato;18.874;-96.694;5
+Palo Hueco;20.438;-98.456;5
+Paredón Viejo;18.835;-97.136;5
+Palo Dulce;17.436;-95.080;5
+Brazo de la Palma (El Rincón Caliente);18.624;-95.396;5
+Palmar Aquiche Primero;21.398;-98.290;5
+Paso Real;19.183;-96.362;5
+Paso del Moral;17.236;-94.599;5
+Paso Lagarto;19.101;-96.506;5
+Paso Carretas;18.684;-96.138;5
+#MX;Yucatán
+Panabá;21.297;-88.270;52
+Paseos de Itzincab;20.916;-89.698;50
+Texan de Palomeque;20.938;-89.833;33
+Sierra Papacal;21.124;-89.730;11
+Santa Cruz Palomeque;20.881;-89.655;8
+Paraíso;20.676;-90.117;7
+#MX;Zacatecas
+General Pánfilo Natera;22.665;-102.110;46
+José María Morelos y Pavón;23.861;-103.140;17
+San Pablo;22.560;-102.100;16
+Pastelera;23.745;-103.098;11
+Pastoría;22.483;-102.081;11
+Pánuco;22.876;-102.541;10
+Paso de Méndez;22.516;-102.468;10
+Agua Gorda de los Patos;21.880;-101.469;9
+San Antonio de Padua;22.572;-103.848;9
+Palmillas;22.650;-102.352;8
+Ojo de Agua de la Palma;22.004;-101.727;7
+La Pachona;22.227;-101.739;6
+San Pablo de Rancho Grande;23.552;-102.914;6
+Nueva Pastoría;23.587;-101.912;5
+#MY;Johor
+Padang Endau;2.656;103.615;145
+Paloh;2.190;103.196;127
+Parit Jawa;1.958;102.640;100
+Kemajuan Tanah Pasir Raja;1.758;103.674;15
+Kampung Parit Belahan Tampok;1.661;103.194;11
+#MY;Kedah
+Pantai Cenang;6.294;99.728;150
+Padang Mat Sirat;6.354;99.734;100
+Kampung Padang Lalang;6.164;100.310;52
+Padang Hang;6.206;100.302;45
+Kampung Padang Cina;5.438;100.579;23
+Padang Sira;6.362;100.340;20
+Kampung Parit Panjang;5.706;100.746;14
+#MY;Kelantan
+Rantau Panjang;6.022;101.977;24
+#MY;Melaka
+Pantai Belimbing;2.344;102.257;81
+Ujong Pasir;2.189;102.273;32
+#MY;Negeri Sembilan
+Pasir Panjang;2.432;101.935;82
+Kampung Baharu Paroi;2.724;102.001;38
+#MY;Pahang
+Kuala Pahang;3.532;103.462;125
+Padang Tengku;4.232;101.990;24
+Kemajuan Tanah Sungai Pancing Utara;3.838;103.160;22
+Kemajuan Tanah Sungai Pancing Timur;3.818;103.199;20
+Kemajuan Tanah Sungai Pancing Selatan;3.787;103.168;18
+#MY;Penang
+Kampung Pantai Aceh;5.416;100.196;43
+Permatang Pasir;5.416;100.439;24
+Kampung Permatang Pasir;5.372;100.211;24
+Kampung Pasir Panjang;5.298;100.185;14
+#MY;Perak
+Pangkor;4.213;100.575;100
+Redang Panjang;5.117;100.783;24
+#MY;Sarawak
+Pantu;1.140;111.118;99
+#MY;Selangor
+Bandar Parklands;2.975;101.457;90
+#MY;Terengganu
+Kampung Telaga Papan;5.763;102.639;14
+#NC;South Province
+Païta;-22.131;166.357;126
+#NG;Delta
+Patani;5.229;6.191;73
+#NG;Niger State
+Sarkin Pawa;10.021;7.112;0
+Paiko;9.437;6.634;0
+#NG;Plateau State
+Panyam;9.408;9.215;107
+#NG;Taraba State
+Pantisawa;8.945;11.512;0
+#NI;Jinotega Department
+Santa Maía de Pantasma;13.348;-85.945;0
+Pantasma;13.357;-85.942;0
+#NI;Madriz Department
+Palacagüina;13.456;-86.406;37
+#NI;South Caribbean Coast
+Bocana de Paiwas;12.786;-85.123;79
+#NL;Drenthe
+Paterswolde;53.145;6.565;37
+#NL;Gelderland
+Pannerden;51.891;6.039;21
+#NL;Limburg
+Panningen;51.327;5.979;67
+Passart;50.924;5.947;20
+Papenhoven;51.041;5.784;7
+Palemig;50.904;5.983;7
+#NL;North Holland
+Anna Paulowna;52.861;4.836;88
+Sint Pancras;52.660;4.783;59
+Passeerdersgrachtbuurt;52.367;4.881;9
+#NL;Overijssel
+Pathmos;52.214;6.876;21
+#NL;South Holland
+Palenstein;52.056;4.509;60
+Papenveer;52.185;4.725;11
+#NZ;Auckland
+Pakuranga;-36.883;174.917;100
+Pakuranga Heights;-36.908;174.880;99
+Parnell;-36.867;174.783;77
+Panmure;-36.883;174.867;44
+Highland Park;-36.898;174.900;40
+Windsor Park;-36.740;174.742;40
+McLaren Park;-36.888;174.610;37
+Te Papapa;-36.918;174.800;35
+Paremoremo;-36.767;174.667;34
+Shelly Park;-36.907;174.946;28
+Patumahoe;-37.183;174.833;14
+Parakai;-36.650;174.433;11
+Woodlands Park;-36.948;174.620;11
+#NZ;Bay of Plenty
+Paengaroa;-37.817;176.417;9
+#NZ;Canterbury
+Parklands;-43.478;172.690;108
+Papanui;-43.500;172.617;79
+Parkside;-44.403;171.255;25
+Arthur’s Pass;-42.950;171.567;9
+#NZ;Manawatu-Wanganui
+Pahiatua;-40.453;175.841;29
+#NZ;Northland
+Paihia;-35.281;174.091;17
+#NZ;Otago
+Papatowai;-46.561;169.471;66
+Palmerston;-45.478;170.720;10
+#NZ;Taranaki Region
+Frankleigh Park;-39.078;174.060;36
+Patea;-39.758;174.483;13
+#NZ;Waikato Region
+Paeroa;-37.367;175.667;40
+Pauanui;-37.017;175.867;11
+#NZ;Wellington Region
+Churton Park;-41.207;174.807;83
+Parkway;-41.248;174.920;40
+Strathmore Park;-41.329;174.820;39
+Ascot Park;-41.118;174.870;30
+Totara Park;-41.108;175.070;29
+Paparangi;-41.216;174.818;28
+Paremata;-41.117;174.867;25
+Papakowhai;-41.113;174.866;23
+Paekakariki;-40.985;174.954;17
+Pauatahanui;-41.100;174.917;10
+#PA;Bocas del Toro Province
+Nuevo Paraíso;9.286;-82.411;7
+Quebrada Pastor;9.208;-82.367;6
+#PA;Chiriquí Province
+San Pablo Viejo Abajo;8.455;-82.505;60
+El Palmar;8.306;-82.851;45
+Palmira;8.734;-82.459;11
+Paso Canoas Arriba;8.565;-82.822;11
+Palmira Centro;8.742;-82.451;9
+Palmarito;8.824;-82.823;8
+San Pablo Viejo Arriba;8.483;-82.504;7
+San Pablo Nuevo;8.428;-82.500;4
+Paraíso;8.663;-82.591;2
+Paja de Sombrero;8.686;-82.322;2
+Palo Grande;8.352;-82.606;0
+#PA;Coclé
+Rincón de Las Palmas;8.555;-80.254;8
+Pajonal Abajo;8.585;-80.264;7
+Palo Verde;8.388;-80.197;6
+#PA;Colón
+Palmas Bellas;9.228;-80.085;13
+Palenque;9.209;-79.677;6
+Palenque;9.574;-79.358;4
+Palmira;9.547;-79.215;3
+#PA;Darién
+La Palma;8.405;-78.140;17
+Paya;7.906;-77.404;0
+#PA;Herrera Province
+Parita;7.996;-80.520;29
+Boca de Parita;8.011;-80.451;14
+París;8.053;-80.554;9
+Los Cerros de Paja;7.721;-80.671;1
+El Pájaro;7.947;-80.574;0
+#PA;Los Santos Province
+La Palma;7.729;-80.382;13
+La Palma;7.692;-80.192;11
+Las Palmitas;7.767;-80.290;8
+Paritilla;7.629;-80.174;6
+La Pasera;7.798;-80.304;6
+Paraíso;7.687;-80.159;2
+Palmira;7.663;-80.357;1
+Las Palmas;7.683;-80.497;0
+#PA;Ngöbe-Buglé Comarca
+Paredón Arriba;8.455;-81.194;2
+#PA;Panamá
+Parque Lefevre;9.023;-79.479;370
+Pacora;9.083;-79.290;69
+Paso Blanco;9.128;-79.245;9
+Paraíso;9.033;-79.627;8
+Pásiga;8.941;-78.909;1
+#PA;Veraguas Province
+Las Palmas;8.136;-81.454;13
+El Pájaro;7.957;-81.118;1
+El Pantano;8.535;-81.069;1
+#PE;Amazonas
+Paclas;-6.062;-77.977;4
+El Parco District;-5.624;-78.476;0
+#PE;Ancash
+Pacllón;-10.234;-77.072;9
+Paucas;-9.152;-76.898;9
+La Pampa;-8.662;-77.901;9
+Pariacolca;-9.322;-77.993;6
+Parobamba;-8.696;-77.430;5
+Pariahuanca;-9.365;-77.581;5
+Pampas;-9.667;-77.833;4
+Pamparomas;-9.073;-77.982;4
+Pararín;-10.050;-77.654;4
+Pampas Chico;-10.115;-77.398;2
+Pariacoto;-9.559;-77.891;0
+Pampas;-8.195;-77.896;0
+Pallasca;-8.253;-77.999;0
+Pampas Grande;-9.655;-77.827;0
+Pampachacra;-8.902;-77.246;0
+#PE;Apurímac Department
+Pachaconas;-14.223;-73.016;7
+Pampachiri;-14.187;-73.545;7
+Pampamarca;-14.427;-73.207;5
+Palpacachi;-13.872;-72.508;4
+Pacobamba;-13.616;-73.086;4
+Pataypampa;-14.177;-72.672;2
+Pacucha;-13.609;-73.344;0
+#PE;Arequipa
+La Pampa;-16.486;-71.524;7
+Paucarpata;-16.433;-71.497;0
+Pampacolca;-15.713;-72.574;0
+La Pampa;-16.614;-72.699;0
+#PE;Ayacucho
+Paras;-13.552;-74.628;6
+Pacapausa;-14.949;-73.368;5
+Paico;-14.038;-73.642;5
+Pacaycasa;-13.057;-74.214;5
+Santiago de Paucaray;-14.045;-73.639;3
+Pampas;-13.229;-73.894;1
+Paccha Huallhua;-13.852;-73.877;1
+Pausa;-15.280;-73.346;0
+Pampa Cangallo;-13.559;-74.195;0
+Palco;-14.412;-74.651;0
+Palmapampa;-12.768;-73.656;0
+Pararca;-15.217;-73.464;0
+#PE;Cajamarca Department
+Paric;-6.284;-79.134;6
+Pacopampa;-6.337;-79.021;5
+Pay Pay;-7.253;-79.235;5
+San Pablo;-7.117;-78.833;0
+San Miguel de Pallaques;-7.000;-78.851;0
+Paccha;-6.497;-78.424;0
+La Libertad de Pallán;-6.724;-78.282;0
+Paucamarca;-7.274;-78.160;0
+#PE;Cuzco Department
+Pangoa;-12.117;-73.000;66
+Pampamarca;-14.146;-71.459;38
+Lima Pampa;-14.090;-71.337;36
+San Pablo;-14.203;-71.316;35
+Paccaritambo;-13.756;-71.956;7
+Pampaconga;-13.444;-72.387;6
+Paucartambo;-13.315;-71.594;0
+Paruro;-13.763;-71.849;0
+#PE;Huancavelica
+Pampas;-12.399;-74.868;55
+Paucarbamba;-12.554;-74.532;8
+Pampachacra;-12.804;-74.921;6
+Santo Tomás de Pata;-13.113;-74.419;6
+Pazos;-12.259;-75.070;0
+Paucarbambilla;-12.727;-74.481;0
+Pallca;-12.657;-74.981;0
+Pachamarca;-12.515;-74.526;0
+#PE;Huánuco Department
+San Pablo de Pillao;-9.787;-75.999;12
+Chavin de Pariarca;-9.423;-76.771;10
+Pacayhua;-9.990;-76.529;9
+Pachachupan;-9.789;-76.102;9
+Pampas del Carmen;-9.579;-76.796;7
+Cruz Pampa;-9.712;-76.773;6
+Pampamarca;-9.705;-76.703;5
+Panao;-9.898;-75.993;0
+Pachas;-9.707;-76.771;0
+Las Palmas;-9.384;-76.005;0
+Paucarbamba;-9.945;-76.223;0
+#PE;Ica
+Palpa;-14.534;-75.186;59
+Pampa de Tate;-14.145;-75.692;52
+Paracas;-13.867;-76.267;12
+Dos Palmas;-13.721;-75.962;9
+Pampahuasi;-14.101;-75.477;1
+Parcona;-14.042;-75.698;0
+#PE;Junin
+Palianñuñas;-12.040;-75.191;40
+Paccha;-11.996;-75.209;8
+Paca;-11.709;-75.518;8
+Pancan;-11.749;-75.486;7
+Paccha;-11.854;-75.507;7
+Panti;-12.036;-74.774;6
+Patay;-11.310;-75.570;6
+Pachascucho;-11.755;-75.535;6
+Paratushiali;-11.290;-74.699;6
+Parco;-11.801;-75.543;5
+Palo Seco;-11.905;-75.327;5
+Palcamayo;-11.295;-75.774;0
+Palca;-11.346;-75.569;0
+Paccha;-11.474;-75.960;0
+#PE;La Libertad
+Pacanga;-7.167;-79.500;88
+San Vicente de Paúl;-7.005;-77.923;10
+Parcoy;-8.035;-77.482;9
+Pallar Alto;-7.756;-77.906;7
+Parrapos;-7.779;-78.769;6
+Pachin Bajo;-7.886;-78.626;5
+Pallar Bajo;-7.757;-77.899;5
+Paranshique;-7.831;-78.019;5
+#PE;Lambayeque
+Pativilca;-6.457;-79.666;8
+Pacherrez;-6.778;-79.526;7
+Dos Palos;-6.577;-80.033;5
+La Pared;-6.558;-79.806;5
+Pacora;-6.429;-79.839;0
+#PE;Lima region
+Pativilca;-10.700;-77.783;136
+Ricardo Palma;-11.920;-76.656;48
+Pacarán;-12.866;-76.055;9
+Palo;-13.128;-76.303;7
+Pariamarca;-11.493;-76.629;5
+Pacaraos;-11.186;-76.647;4
+Paccho;-10.957;-76.932;4
+#PE;Loreto
+Pantoja;-0.964;-75.181;6
+Parinari;-4.567;-74.433;0
+Pampa Hermosa;-7.200;-75.300;0
+#PE;Moquegua Department
+Pacocha;-17.646;-71.345;76
+#PE;Pasco
+Paragsha- San Andres - Jose Carlos Mariategui;-10.671;-76.271;63
+Paucartambo;-10.773;-75.811;44
+Paucar;-10.370;-76.445;7
+Pallanchacra;-10.415;-76.236;0
+#PE;Piura
+El Papayo;-4.997;-80.316;10
+La Pareja;-5.310;-79.735;10
+Pampa Elera Alta;-4.706;-80.120;7
+Pampa Elera Baja;-4.697;-80.148;7
+Palo Blanco;-5.402;-79.806;6
+Santa Paula;-4.956;-80.529;5
+Palo Blanco;-5.054;-80.088;5
+Paltashaco;-5.103;-79.887;3
+Paimas;-4.627;-79.945;0
+Pacaipampa;-4.995;-79.668;0
+#PE;Puno
+Palca;-15.237;-70.598;10
+Paucarcolla;-15.745;-70.056;6
+Pampa Yanamayo;-14.002;-69.276;6
+Patambuco;-14.360;-69.619;5
+Paratia;-15.454;-70.599;0
+#PE;San Martín Department
+Papaplaya;-6.209;-75.782;13
+San Pablo;-6.808;-76.573;10
+Las Palmas;-6.527;-76.343;9
+Pajarillo;-7.179;-76.688;9
+Pachiza;-7.297;-76.772;0
+Pasaraya;-6.765;-76.815;0
+#PE;Tacna
+Estique Pampa;-17.538;-70.032;4
+Pachía;-17.897;-70.155;4
+Palca;-17.778;-69.960;2
+Los Palos;-18.286;-70.439;0
+#PE;Tumbes
+Papayal;-4.078;-80.737;55
+Papayal;-3.571;-80.235;0
+#PE;Ucayali
+Junín Pablo;-8.852;-74.201;7
+#PF;Îles du Vent
+Paea;-17.683;-149.583;121
+Papao;-17.750;-149.550;104
+Paopao;-17.519;-149.822;42
+Papetoai;-17.495;-149.874;20
+#PG;Bougainville
+Panguna;-6.316;155.485;29
+#PH;Autonomous Region in Muslim Mindanao
+Parang;5.914;120.906;97
+Pagalungan;7.057;124.701;59
+Payuhan;5.942;120.901;45
+Parian Dakula;5.557;120.772;40
+Datu Paglas;6.767;124.850;39
+Paitan;6.660;124.872;33
+Pandan Niog;6.228;120.563;32
+Pandakan;5.989;121.166;32
+Pagatin;6.973;124.475;31
+Pang;5.948;121.288;26
+Pawak;8.016;124.256;26
+Panabuan;5.962;120.963;25
+Parangan;5.084;119.938;24
+Panadtaban;6.901;124.643;23
+Patikul;6.089;121.105;0
+Pananaw;5.981;121.215;0
+New Panamao;5.950;121.200;0
+#PH;Bicol Region
+Pasacao;13.512;123.043;105
+Paracale;14.280;122.788;83
+Pantao;13.194;123.327;69
+San Pascual;13.129;122.977;59
+Pandan;14.045;124.169;51
+Pamplona;13.592;123.082;49
+Palali;14.306;122.486;47
+Palsong;13.425;123.296;46
+Parabcan;13.709;123.745;45
+Palestina;13.612;123.249;44
+Paniqui;12.453;123.382;44
+Panganiban;13.900;124.298;38
+Pawa;13.177;123.730;35
+Paulba;13.714;123.250;34
+Pawican;12.074;123.971;32
+Panguiranan;12.070;123.319;27
+Palanas;12.146;123.922;27
+Pambuhan;13.974;123.084;25
+Paulba;13.179;123.463;25
+Pandan;13.742;123.082;23
+Pawili;13.517;123.283;22
+Padang;13.220;123.766;22
+Pawa;13.133;123.891;21
+#PH;Cagayan Valley
+Paddaya;18.324;121.739;44
+Paddaya;18.313;121.768;32
+Pattao;18.247;121.815;32
+Palagao Norte;18.044;121.719;30
+Pangal Sur;16.600;121.670;27
+Pata;17.715;121.502;22
+Pamplona;18.466;121.341;21
+#PH;Calabarzon
+Pagsañgahan;13.216;122.543;136
+Pakil;14.383;121.479;107
+Palangue;14.284;120.811;96
+Paradahan;14.321;120.861;90
+Pamayanang University of Philippines Employment Housing Cooperative Subdivision;14.346;120.976;72
+Pasong Kawayan Primero;14.343;120.882;70
+Patnanungan;14.783;122.183;69
+Pansol;13.887;121.243;64
+Pantay Na Matanda;14.117;121.121;58
+Pansoy;13.182;122.600;57
+Pantijan No 2;14.233;120.801;52
+Payapa;13.998;120.892;44
+Padre Garcia;13.879;121.214;43
+Pagsanjan;14.273;121.455;43
+Paiisa;13.926;121.354;43
+Paagahan;14.445;121.401;36
+Palahanan Uno;13.831;121.356;34
+Patabog;13.443;122.456;31
+Talahib Payap;13.661;121.136;31
+Padre Burgos;13.923;121.812;31
+Panukulan;14.934;121.817;28
+Mahabang Parang;13.983;121.083;28
+Pangil;14.201;120.908;25
+Panikihan;13.908;122.131;24
+Pangao;13.917;121.126;23
+#PH;Caraga
+Patin-ay;8.551;125.937;73
+Parang;9.281;125.942;35
+Panikian;9.329;125.934;21
+#PH;Central Luzon
+Bahay Pare;15.032;120.881;97
+Pantabangan;15.811;121.144;60
+Pance;15.688;120.620;41
+San Patricio;15.098;120.729;36
+Parista;15.854;120.928;35
+Padapada;15.552;120.516;30
+Palauig;15.435;119.904;29
+Pamatawan;14.928;120.214;28
+Paco Roman;15.660;121.088;28
+Parang;14.633;120.449;27
+Panabingan;15.377;120.765;27
+Paitan Norte;15.833;120.741;26
+Pando;15.394;120.685;26
+Panlinlang;15.183;120.700;25
+San Pascual;15.502;120.667;25
+Palusapis;15.683;120.863;24
+Pau;15.028;120.724;24
+Vizal San Pablo;15.062;120.900;23
+Panan;15.213;120.027;23
+#PH;Central Visayas
+Pamplona;9.472;123.119;118
+Panglao;9.578;123.746;69
+Patao;11.220;123.692;60
+Pangdan;10.231;123.738;41
+Payabon;9.759;123.141;36
+San Pascual;9.954;124.429;34
+Pajo;11.241;124.011;31
+El Pardo;9.660;123.494;28
+Paypay;11.215;123.976;28
+Panalipan;10.648;124.022;27
+Panaytayon;9.950;123.983;26
+Padre Zamora;10.067;123.250;23
+Panognawan;11.162;124.005;22
+#PH;Cordillera
+Pasil;17.383;121.133;101
+Paracelis;17.267;121.467;42
+Patucannay;17.607;120.626;14
+Pagala;17.570;120.711;11
+Pakiling;17.516;120.707;8
+Patoc;17.460;120.706;7
+#PH;Davao Region
+Padada;6.641;125.345;114
+Pandasan;7.284;125.853;53
+Palma Gil;7.642;125.629;49
+Pasian;7.928;126.067;43
+Pagsabangan;7.481;125.749;43
+Pangian;6.463;125.545;40
+Pag-asa;7.576;125.684;35
+Pung-Pang;6.497;125.463;29
+Panikian;7.011;126.024;29
+Pantukan;7.163;125.899;0
+#PH;Eastern Visayas
+Palompon;11.051;124.384;121
+Pambujan;12.564;124.928;108
+Palapag;12.546;125.115;83
+Pagsanghan;11.966;124.721;80
+Palanit;12.321;124.343;34
+Pawing;11.180;125.003;33
+Pastrana;11.137;124.886;27
+Pangdan;11.744;124.917;26
+Patong;12.336;125.285;25
+Palaroo;11.406;124.483;24
+Palhi;10.650;124.806;22
+Pangpang;12.569;125.074;20
+Pasay;10.114;124.896;9
+Padre Burgos;10.037;125.019;0
+Paranas;11.850;125.115;0
+#PH;Ilocos
+Payocpoc Sur;16.494;120.328;131
+Paringao;16.572;120.324;66
+Pasuquin;18.333;120.618;58
+Pagudpud;18.562;120.787;49
+Paldit;16.167;120.533;37
+Padong;18.054;120.754;34
+Paoay;18.062;120.522;33
+Palguyod;16.123;120.520;32
+Pasibi West;15.859;120.379;32
+Palacpalac;16.131;120.531;30
+Paitan Este;16.085;120.032;28
+Parioc Segundo;17.175;120.466;27
+Panganiban;16.008;120.775;27
+Pangascasan;16.117;120.087;26
+Pangapisan;16.216;119.957;26
+Pangpang;15.939;120.309;26
+Patpata Segundo;17.183;120.433;26
+Patayac;15.963;120.423;25
+Pagsanahan Norte;17.919;120.446;21
+#PH;Mimaropa
+Panacan;9.246;118.408;105
+Panitian;9.097;118.086;73
+Pañgobilian;8.801;117.859;72
+Paluan;13.416;120.462;45
+Panalingaan;8.784;117.423;30
+Pato-o;12.430;122.066;29
+Pambisan;13.014;121.413;28
+Pangulayan;13.040;121.448;27
+Panique;12.480;122.015;27
+Panlaitan;12.119;119.849;26
+Paclolo;12.377;121.174;23
+Pancol;10.871;119.416;23
+#PH;National Capital Region
+Paco;14.588;120.993;798
+#PH;Northern Mindanao
+Patrocinio;8.613;124.846;33
+Pandan;9.239;124.724;23
+Pan-an;8.219;123.840;22
+Panalo-on;7.917;123.750;21
+Pangabuan;8.057;123.696;21
+Pantar;8.066;124.258;0
+Pantao-Ragat;8.083;124.133;0
+Pangantocan;7.847;124.812;0
+#PH;Soccsksargen
+Sapu Padidu;5.917;125.267;98
+Pangyan;5.701;125.281;53
+Palimbang;6.210;124.189;49
+Paatan;7.120;124.924;45
+Paraiso;6.476;124.810;42
+Panay;6.497;124.638;41
+Palkan;6.296;125.032;36
+Bukay Pait;6.562;124.767;34
+New Panay;6.742;124.560;32
+Pagalungan;6.266;125.013;29
+Palian;6.374;124.911;29
+Pamantingan;6.714;124.381;28
+Pagangan;7.114;124.595;26
+Patindeguen;7.220;124.498;21
+#PH;Western Visayas
+Payao;10.178;122.924;91
+Palampas;10.525;123.421;90
+San Pablo;10.912;123.142;80
+Pavia;10.776;122.546;59
+Patnongon;10.913;121.994;58
+Panitan;11.466;122.772;52
+Panay;11.558;122.794;30
+Parion;11.475;122.697;29
+Patique;10.237;122.899;27
+Pakiad;10.713;122.524;27
+Patonan;10.568;123.472;25
+Gines-Patay;10.936;122.493;25
+Patria;11.740;122.017;25
+Panayacan;11.760;122.224;23
+Pasil;10.838;122.610;23
+New Pandanon;10.557;123.147;22
+Pawa;11.563;122.817;21
+Moises Padilla;10.270;123.078;0
+#PH;Zamboanga Peninsula
+Rancheria Payau;7.854;123.160;65
+Payao;7.587;122.803;47
+San Pablo;7.656;123.461;33
+Patawag;8.106;122.621;23
+Palomoc;7.915;122.583;21
+Panubigan;7.428;123.347;21
+#PK;Balochistan
+Panjgur;26.972;64.095;0
+#PK;Khyber Pakhtunkhwa
+Patan;35.110;73.008;0
+Parachinar;33.900;70.100;0
+#PK;Punjab
+Daira Din Panah;30.571;70.937;149
+#PK;Sindh
+Pakistan Employees Cooperative Housing Society;24.874;67.064;195
+#PL;Greater Poland
+Pamiątkowo;52.553;16.681;12
+Pakosław;51.614;17.058;11
+Pakosław;52.435;16.247;10
+Paprotnia;52.175;18.421;6
+#PL;Kujawsko-Pomorskie
+Pakość;52.802;18.085;58
+Papowo Biskupie;53.248;18.566;7
+#PL;Lesser Poland
+Pawlikowice;49.953;20.055;12
+Palcza;49.805;19.744;11
+Paszkówka;49.939;19.678;9
+Pałecznica;50.290;20.303;5
+#PL;Lower Silesia
+Pawłowice-Kłokoczyce;51.165;17.098;26
+Partynice;51.068;17.014;20
+Paszowice;51.011;16.153;14
+Pasiecznik;50.957;15.572;6
+#PL;Lublin
+Parczew;51.640;22.901;102
+Pawłów;51.147;23.212;10
+Pałecznica;51.483;22.673;9
+Paprotnia;51.631;21.662;6
+#PL;Mazovia
+Brody-Parcele;52.478;20.750;16
+Paprotnia;52.205;20.423;15
+Parysów;51.976;21.680;11
+Pakosław;51.192;21.176;10
+Pawłów;51.254;20.815;8
+Czerwonka-Parcel;52.216;20.265;5
+Pacyna;52.303;19.710;2
+Paprotnia;52.301;22.468;2
+#PL;Opole Voivodeship
+Paczków;50.464;17.007;81
+Pawłowiczki;50.247;18.049;13
+Pakosławice;50.545;17.366;5
+#PL;Pomerania
+Parchowo;54.207;17.668;10
+#PL;Silesia
+Pawłowice;49.961;18.718;99
+Paniówki;50.231;18.781;23
+Panki;50.883;18.752;17
+Pawonków;50.695;18.581;15
+Pawłów;50.111;18.129;7
+#PL;Subcarpathia
+Padew Narodowa;50.439;21.501;23
+Pawłosiów;49.995;22.648;18
+Pantalowice;49.952;22.436;12
+Pakoszówka;49.623;22.105;9
+Pawłokoma;49.815;22.283;5
+#PL;Warmia-Masuria
+Pasłęk;54.062;19.659;123
+Pasym;53.651;20.792;25
+#PL;Łódź Voivodeship
+Pajęczno;51.144;18.996;67
+Pątnów;51.144;18.617;14
+Parzęczew;51.949;19.206;7
+Paradyż;51.306;20.114;5
+#PL;Świętokrzyskie
+Pacanów;50.400;21.041;11
+Pawłów;50.962;21.121;11
+#PR;Aibonito
+Pastos;18.118;-66.259;15
+#PR;Arroyo
+Palmas;17.987;-66.025;28
+#PR;Cidra
+Parcelas Nuevas;18.140;-66.172;16
+Parcelas La Milagrosa;18.171;-66.188;13
+#PR;Coamo
+Palmarejo;18.068;-66.325;11
+#PR;Comerío
+Palomas;18.232;-66.256;17
+#PR;Florida
+Pajonal;18.382;-66.556;8
+#PR;Juana Díaz
+Potala Pastillo;17.991;-66.497;38
+#PR;Lajas
+Palmarejo;18.040;-67.077;12
+La Parguera;17.975;-67.047;11
+#PR;Maunabo
+Palo Seco;18.007;-65.937;12
+#PR;Patillas
+Patillas;18.006;-66.016;42
+#PR;Río Grande
+Palmer;18.371;-65.774;12
+#PR;Santa Isabel
+Parcelas Peñuelas;17.999;-66.341;11
+#PR;Toa Alta
+Pájaros;18.369;-66.217;95
+#PR;Yauco
+Palomas;18.014;-66.873;23
+#PT;Aveiro
+Paços de Brandão;40.975;-8.584;46
+Pampilhosa;40.336;-8.427;45
+Pardilhó;40.799;-8.626;42
+Palhaça;40.526;-8.600;27
+Castelo de Paiva;41.063;-8.265;0
+#PT;Beja
+Senhora da Graça dos Padrões;37.565;-7.971;0
+#PT;Braga
+Palmeira;41.591;-8.428;57
+Paradela;41.462;-8.680;8
+#PT;Coimbra
+Pampilhosa da Serra;40.046;-7.952;14
+#PT;Faro
+Parchal;37.138;-8.517;50
+Paderne;37.179;-8.201;33
+#PT;Leiria
+Pataias;39.670;-8.996;55
+#PT;Lisbon
+São Paulo;38.712;-9.143;27
+Vale do Paraíso;39.115;-8.886;10
+Pereiro da Palhacana;39.043;-9.111;6
+#PT;Madeira
+Paul do Mar;32.759;-17.230;9
+Ponta do Pargo;32.811;-17.249;8
+#PT;Porto
+Vilar do Paraíso;41.090;-8.621;147
+Paços de Ferreira;41.277;-8.376;68
+Paços;41.162;-8.671;50
+#PT;Santarém
+São Vicente do Paul;39.349;-8.622;29
+Paialvo;39.562;-8.467;26
+#PT;Setúbal
+Aldeia de Paio Pires;38.617;-9.083;122
+#PT;Viana do Castelo
+Paredes de Coura;41.910;-8.561;0
+#PT;Viseu
+Vila Nova de Paiva;40.853;-7.728;52
+Parada de Gonta;40.584;-7.994;8
+#PY;Alto Paraguay
+Capitán Pablo Lagerenza;-19.917;-60.783;12
+#PY;Canindeyú
+La Paloma del Espíritu Santo;-24.130;-54.614;44
+#PY;Itapúa
+San Pedro del Paraná;-26.834;-56.207;57
+Carmen del Paraná;-27.222;-56.152;42
+San Juan del Paraná;-27.303;-55.964;15
+#PY;Misiones Department
+San Patricio;-26.976;-56.827;15
+#PY;Paraguarí
+Paraguarí;-25.621;-57.147;101
+#PY;San Pedro Department
+San Pablo de Ycuámandyyú;-24.150;-57.067;7
+#PY;Ñeembucú Department
+Paso de Patria;-27.243;-58.544;9
+#RE;Reunion
+Bras-Panon;-20.997;55.678;133
+La Plaine-des-Palmistes;-21.134;55.628;68
+#RO;Alba County
+Pâclișa;46.050;23.517;9
+Pănade;46.225;23.959;7
+#RO;Arad County
+Pâncota;46.333;21.700;71
+Păuliş;46.117;21.583;40
+Păiușeni;46.249;22.094;6
+#RO;Arges
+Albeştii Pământeni;45.207;24.668;58
+Oeștii Pământeni;45.252;24.657;14
+Pătuleni;44.732;25.165;11
+Păduroiu din Deal;44.794;24.721;9
+Paraschivești;44.880;25.091;8
+Păduroiu din Vale;44.783;24.699;8
+Păcioiu;45.082;24.865;7
+Păuleasca;45.006;24.844;7
+Pârvu Roșu;44.733;24.900;6
+Păuleasca;45.015;24.835;6
+Căpățânenii Pământeni;45.317;24.650;6
+Ceparii Pământeni;45.217;24.567;6
+#RO;Bacău County
+Pârjol;46.583;26.600;67
+Pârgăreşti;46.250;26.650;48
+Pânceşti;46.333;27.083;43
+Parincea;46.483;27.100;38
+Parava;46.300;27.000;34
+Palanca;46.533;26.117;31
+Păncești;46.211;27.068;30
+Pârvulești;46.150;26.717;7
+Păltiniș;46.543;26.357;7
+Păltinata;46.284;26.885;6
+#RO;Bihor County
+Pădurea Neagră;47.166;22.413;10
+Păgaia;47.407;22.502;7
+Parhida;47.234;21.872;5
+Paleu;47.115;21.959;5
+#RO;Bistrița-Năsăud County
+Parva;47.400;24.550;26
+#RO;Botoșani County
+Păltiniş;48.217;26.650;33
+Pădureni;47.974;26.317;11
+Pârâu Negru;47.963;26.176;9
+Pădureni;47.616;26.772;6
+#RO;Brașov County
+Pârâu;45.850;25.183;0
+#RO;Buzău County
+Vadu Paşii;45.167;26.900;90
+Pârscov;45.283;26.550;60
+Padina;44.833;27.117;48
+Pătârlagele;45.321;26.361;27
+Păltineni;45.396;26.323;13
+Valea Părului;45.364;26.777;13
+Păltiniș;45.463;26.373;8
+Pănătău;45.321;26.394;8
+Pardoşi;45.457;26.878;6
+Pălici;45.248;26.470;5
+#RO;Caraș-Severin County
+Păltiniş;45.433;22.150;26
+Padina Matei;44.758;21.751;10
+Pătaș;44.951;22.101;8
+Pârvova;45.015;22.206;7
+#RO;Cluj County
+Panticeu;47.033;23.567;20
+Pădureni;46.593;24.027;14
+Pălatca;46.850;23.983;14
+Pata;46.727;23.747;6
+#RO;Constanța County
+Palazu Mare;44.229;28.601;37
+Pantelimon de Jos;44.573;28.386;19
+Pantelimon;44.546;28.331;7
+#RO;Covasna County
+Păpăuți;45.783;26.133;13
+#RO;Călărași County
+Pasărea;44.284;26.330;9
+Pădurișu;44.316;26.305;8
+#RO;Dolj
+Padea;44.021;23.868;12
+Valea lui Pătru;44.472;23.521;10
+Botoşeşti-Paia;44.400;23.267;10
+Palilula;44.269;23.721;9
+Panaghia;44.174;23.704;8
+Seaca de Pădure;44.366;23.306;7
+#RO;Dâmbovița County
+Vulcana-Pandele;45.016;25.393;25
+Pătroaia Vale;44.727;25.231;9
+#RO;Giurgiu County
+Palanca;44.476;25.726;28
+Pădureni;44.346;25.805;16
+#RO;Gorj County
+Padeş;45.017;22.850;51
+#RO;Harghita County
+Păuleni-Ciuc;46.400;25.833;17
+Păltiniș-Ciuc;46.544;25.969;6
+#RO;Hunedoara County
+Jiu-Paroșeni;45.362;23.260;22
+Păclișa;45.562;22.881;5
+#RO;Ialomița County
+Patru Frați;44.737;26.471;12
+Păltinișu;44.566;27.301;6
+#RO;Iași County
+Pârcovaci;47.436;26.851;32
+Păușești;47.158;27.326;15
+Păun;47.101;27.663;7
+#RO;Ilfov
+Pasărea;44.473;26.320;8
+#RO;Mehedinți County
+Pătulele;44.345;22.773;44
+Padina Mică;44.427;22.992;19
+Pârlagele;44.766;22.691;6
+#RO;Mureș County
+Pănet;46.555;24.470;59
+Sângeorgiu de Pădure;46.431;24.843;48
+Păsăreni;46.483;24.700;19
+Papiu Ilarian;46.560;24.199;10
+Păingeni;46.680;24.562;5
+Ibănești-Pădure;46.759;24.987;5
+#RO;Neamț County
+Păstrăveni;47.167;26.567;38
+Pângărăcior;46.933;26.217;14
+Pârâul Cârjei;47.200;25.767;7
+Pârâul Pântei;47.167;25.817;5
+Pângăraţi;46.933;26.150;0
+Pânceşti;46.903;27.153;0
+#RO;Olt
+Gura Padinii;43.757;24.316;16
+Câmpu Părului;43.900;24.292;5
+Pârşcoveni;44.300;24.233;0
+#RO;Prahova
+Filipeştii de Pădure;45.000;25.750;102
+Albeşti-Paleologu;44.950;26.217;57
+Păuleşti;45.001;25.960;51
+Păcureţi;45.150;26.133;23
+Vadu Părului;44.931;26.209;22
+Parepa-Rușani;44.906;26.355;13
+Pantazi;44.935;26.140;12
+Palanca;44.816;26.200;12
+Poseștii-Pământeni;45.267;26.150;2
+#RO;Satu Mare County
+Păuleşti;47.783;22.917;43
+#RO;Sibiu County
+Păuca;46.017;23.900;22
+Păucea;46.218;24.359;5
+#RO;Suceava
+Păltinoasa;47.550;25.950;56
+Pătrăuţi;47.717;26.200;43
+Părteştii de Jos;47.633;25.967;30
+Panaci;47.267;25.383;23
+Pâraie;47.463;26.066;17
+Părhăuți;47.711;26.090;12
+Păiseni;47.430;26.110;7
+Pădureni;47.950;26.106;5
+#RO;Sălaj County
+Panic;47.205;22.993;9
+Păușa;47.086;23.148;5
+#RO;Teleorman County
+Uda-Paciurea;43.880;24.724;13
+Valea Părului;43.917;25.466;11
+Păuleasca;43.813;25.457;8
+Păru Rotund;44.042;25.170;7
+#RO;Timiș County
+Pădureni;45.600;21.218;16
+Parța;45.629;21.139;14
+#RO;Tulcea County
+Parcheș;45.212;28.592;8
+Pardina;45.300;28.967;7
+#RO;Vaslui County
+Pădureni;46.622;28.083;13
+Pâhnești;46.780;28.038;5
+Parpanița;46.832;27.489;5
+#RO;Vrancea
+Panciu;45.900;27.083;88
+Păuneşti;46.033;27.100;68
+Paltin;45.783;26.717;37
+Păulești;45.892;26.689;13
+Pădureni;45.525;27.061;7
+Pădureni;45.793;27.036;6
+Pădureni;45.937;27.232;5
+#RO;Vâlcea County
+Păuşeşti-Măglaşi;45.133;24.250;38
+Păuşeşti;45.074;24.135;0
+#RS;Central Serbia
+Padinska Skela;44.943;20.425;85
+Paraćin;43.861;21.408;60
+Bela Palanka;43.218;22.311;0
+Palilula;44.812;20.516;0
+#RS;Vojvodina
+Padina;45.120;20.729;64
+Palić;46.106;19.756;55
+Padej;45.828;20.163;35
+Pavliš;45.106;21.240;21
+#RU;Altai Krai
+Pavlovsk;53.320;82.990;148
+Pankrushikha;53.829;80.349;52
+Pautovo;52.216;84.269;10
+#RU;Amur Oblast
+Yerofey Pavlovich;53.961;121.958;54
+#RU;Bashkortostan Republic
+Pavlovka;55.421;56.554;43
+#RU;Chelyabinsk
+Parizh;53.297;60.100;22
+#RU;Dagestan
+Paraul;42.742;47.355;43
+#RU;Irkutsk Oblast
+Pad’ Mel’nichnaya;52.161;104.380;12
+#RU;Ivanovo Oblast
+Palekh;56.801;41.857;56
+#RU;Kaluga Oblast
+Panskoye;55.031;36.392;7
+#RU;Kamchatka
+Palana;59.084;159.956;37
+Paratunka;52.962;158.257;18
+#RU;Kirov Oblast
+Pasegovo;58.506;49.514;28
+#RU;Komi
+Parma;66.000;57.700;13
+#RU;Kostroma Oblast
+Parfen’yevo;58.483;43.406;32
+Pavino;59.115;46.144;29
+#RU;Krasnodar Krai
+Pashkovskiy;45.024;39.104;436
+Parkovyy;45.833;40.146;45
+#RU;Krasnoyarsk Krai
+Partizanskoye;55.497;94.396;39
+#RU;Leningradskaya Oblast'
+Parnas;60.070;30.349;667
+Pasha;60.395;33.043;37
+Pavlovo;59.809;30.897;33
+Sista-Palkino;59.800;28.910;20
+#RU;Magadan Oblast
+Palatka;60.101;150.934;45
+#RU;Mariy-El Republic
+Paran’ga;56.704;49.404;66
+#RU;Mordoviya Republic
+Partsa;54.365;42.862;31
+#RU;Moscow
+Krasnaya Pahra;55.432;37.270;24
+#RU;Moscow Oblast
+Pavlovskiy Posad;55.782;38.650;601
+Pavlovskaya Sloboda;55.815;37.082;59
+Poselok Turisticheskogo pansionata "Klyazminskoe vodohranilische";55.995;37.672;15
+Pavshino;55.817;37.350;10
+Pavlovichi;56.567;37.700;10
+#RU;Nizhny Novgorod Oblast
+Pamyat’ Parizhskoy Kommuny;56.105;44.495;40
+#RU;North Ossetia–Alania
+Pavlodol’skaya;43.719;44.478;57
+#RU;Novgorod Oblast
+Pankovka;58.500;31.200;98
+Parfino;57.973;31.648;83
+#RU;Omsk Oblast
+Pavlogradka;54.201;73.564;61
+#RU;Penza Oblast
+Pachelma;53.244;43.352;86
+#RU;Perm Krai
+Pashiya;58.432;58.256;41
+Pavlovskiy;57.842;54.844;33
+#RU;Pskov Oblast
+Palkino;57.541;28.013;31
+#RU;Ryazan Oblast
+Pavelets;53.788;39.246;22
+#RU;St. Petersburg
+Pargolovo;60.081;30.276;120
+#RU;Sverdlovsk Oblast
+Nikolo-Pavlovskoye;57.783;60.058;47
+Pavda;59.246;59.516;7
+#RU;Tomsk Oblast
+Parabel’;58.696;81.493;62
+#RU;Tula Oblast
+Partizan;53.950;38.098;25
+#RU;Ulyanovsk
+Pavlovka;52.690;47.141;59
+Pavlovka;53.596;46.766;59
+#RU;Voronezh Oblast
+Panino;51.654;40.131;72
+#RU;Yamalo-Nenets
+Pangody;65.850;74.486;109
+#SC;La Digue and Inner Islands
+La Passe;-4.348;55.833;0
+#SE;Kalmar
+Påskallavik;57.167;16.450;11
+Påryd;56.567;15.917;7
+#SE;Norrbotten
+Pajala;67.213;23.366;20
+#SE;Skåne
+Påarp;56.033;12.817;29
+#SE;Stockholm
+Parksidan;59.281;17.848;9
+#SE;Örebro
+Pålsboda;59.066;15.337;16
+#SG;
+Toa Payoh New Town;1.336;103.850;1206
+Pasir Ris New Town;1.372;103.948;544
+Outram Park;1.282;103.838;183
+Paya Lebar;1.354;103.891;169
+Kampong Potong Pasir;1.333;103.867;117
+Kampong Ulu Pandan;1.346;103.745;110
+Pandan Valley;1.318;103.776;110
+Hillcrest Park;1.335;103.809;95
+Leedon Park;1.317;103.794;64
+Pasir Panjang;1.293;103.771;45
+Farrer Park;1.313;103.854;26
+Mount Emily Park;1.305;103.847;16
+Tanjong Pagar;1.283;103.833;7
+Tyersall Park;1.311;103.814;5
+#SH;Saint Helena
+St. Paul's;-15.945;-5.725;9
+#SI;Municipality of Braslovče
+Parižlje;46.280;15.057;7
+#SI;Municipality of Piran
+Parecag;45.482;13.613;10
+#SI;Municipality of Sveti Jurij v Slovenskih Goricah
+Zgornje Partinje;46.596;15.759;6
+#SI;Municipality of Šmartno ob Paki
+Šmartno ob Paki;46.333;15.033;6
+#SI;Urban Municipality of Slovenj Gradec
+Pameče;46.534;15.079;13
+#SK;Košice Region
+Pavlovce nad Uhom;48.611;22.069;47
+Gemerská Panica;48.473;20.350;6
+#SK;Nitra Region
+Palárikovo;48.044;18.072;42
+#SK;Prešov Region
+Papín;49.094;22.060;9
+#SK;Trenčín Region
+Papradno;49.230;18.412;24
+#SK;Trnava Region
+Pata;48.277;17.823;32
+Suchá nad Parnou;48.411;17.487;23
+Hrnčiarovce nad Parnou;48.343;17.568;22
+Pataš;47.875;17.652;8
+Pavlice;48.258;17.577;5
+#SK;Žilina Region
+Párnica;49.194;19.198;8
+#SL;Eastern Province
+Panguma;8.185;-11.133;80
+#SL;Southern Province
+Palima;8.120;-11.507;41
+#SN;Dakar
+Jaxaay Parcelle Niakoul Rap;14.775;-17.280;416
+#SN;Fatick
+Passy;13.986;-16.262;126
+#SN;Kolda
+Pata;13.433;-14.950;31
+#SN;Saint-Louis
+Pal;15.914;-16.260;81
+#SR;Nickerie District
+Paradijs;5.898;-56.904;10
+#ST;São Tomé Island
+Pantufo;0.315;6.743;40
+#SV;La Libertad Department
+San Pablo Tacachico;13.976;-89.340;30
+#SV;La Union
+Pasaquina;13.584;-87.841;21
+#SV;San Salvador Department
+Panchimalco;13.613;-89.180;68
+El Paisnal;13.974;-89.219;16
+#TC;
+Palm Grove;21.452;-71.144;7
+#TG;Kara
+Pagouda;9.752;1.328;77
+#TH;Amnat Charoen
+Pathum Ratchawongsa;15.892;104.906;0
+#TH;Ang Thong
+Pa Mok;14.490;100.448;0
+#TH;Bueng Kan
+Pak Khat;18.306;103.304;0
+#TH;Buriram
+Pakham;14.438;102.726;0
+Pa Kham;14.438;102.726;0
+#TH;Chiang Mai
+Pai;19.362;98.440;23
+#TH;Chiang Rai
+Pa Daet;19.505;99.992;136
+#TH;Chumphon
+Pathio;10.709;99.318;0
+#TH;Kamphaeng Phet
+Pang Sila Thong;16.096;99.489;0
+#TH;Loei
+Pak Chom;18.021;101.898;0
+#TH;Maha Sarakham
+Wapi Pathum;15.845;103.377;102
+#TH;Nakhon Nayok
+Pak Phli;14.163;101.269;0
+#TH;Nakhon Ratchasima
+Pak Thong Chai;14.723;102.025;0
+#TH;Narathiwat
+Su-ngai Padi;6.086;101.880;0
+#TH;Nong Khai
+Pakkhat;18.298;103.307;0
+#TH;Pattani
+Pattani;6.868;101.250;437
+Panare;6.862;101.491;0
+#TH;Phatthalung
+Pa Bon;7.269;100.170;0
+Pak Phayun;7.342;100.317;0
+Pa Phayom;7.840;99.918;0
+#TH;Phra Nakhon Si Ayutthaya
+Bang Pahan;14.463;100.545;0
+#TH;Phuket
+Patong;7.896;98.297;148
+#TH;Ratchaburi
+Pak Tho;13.373;99.839;0
+#TH;Roi Et
+Pathum Rat;15.634;103.343;0
+#TH;Satun
+Pante Malakar;6.684;99.644;9
+#TH;Trang
+Palian;7.172;99.686;0
+#TH;Yasothon
+Pa Tio;15.833;104.387;0
+#TJ;Khatlon Province
+Panj;37.236;69.099;80
+Panji Poyon;37.194;68.577;53
+#TJ;Sughd
+Pakhtakoron;40.157;68.747;82
+Palos;40.316;69.737;33
+#TL;Oecusse
+Pante Makasar;-9.200;124.383;47
+#TM;Ahal
+Parahat;37.834;59.038;46
+#TM;Balkan
+Paraw;39.032;56.061;11
+#TM;Mary
+Parahat;37.512;61.038;25
+#TO;Haapai
+Pangai;-19.815;-174.354;17
+#TO;Vavau
+Pangaimotu;-18.686;-173.997;7
+#TR;Adana
+Paşalı;37.766;35.986;10
+#TR;Ankara
+Pazar;40.330;32.748;2
+#TR;Antalya
+Payallar;36.602;31.851;54
+#TR;Artvin
+Pamukçular;40.787;41.835;5
+#TR;Aydın
+Pamukören;37.923;28.542;26
+#TR;Bilecik
+Pazaryeri;39.994;29.904;67
+#TR;Bolu
+Pazarköy;40.926;32.181;5
+#TR;Bursa Province
+Paşalar;39.974;28.304;6
+#TR;Canakkale
+Pazarköy;39.802;26.425;13
+Pazarköy;39.853;27.403;2
+#TR;Denizli
+Pamukkale;37.916;29.117;100
+Pamukkale;37.791;29.101;0
+#TR;Düzce
+Paşaormanı;40.798;31.201;6
+#TR;Elazığ
+Palu;38.691;39.920;113
+#TR;Erzurum
+Pazaryolu;40.411;40.768;59
+Parmaksız;39.574;40.897;8
+Palandöken;39.889;41.281;0
+#TR;Hatay
+Payas;36.756;36.214;0
+#TR;Istanbul
+Paşabahçe;41.112;29.097;37
+Mahmut Şevket Paşa;41.153;29.190;18
+Paşamandıra;41.185;29.249;13
+#TR;Iğdır
+Panik;39.983;44.054;24
+#TR;Kars Province
+Paşaçayırı;40.590;43.047;22
+#TR;Kayseri
+Pazarören;38.674;36.159;0
+#TR;Kütahya
+Pazarlar;38.995;29.126;64
+#TR;Mersin
+Parmakkurdu;36.973;34.665;10
+#TR;Rize Province
+Pazar;41.180;40.887;0
+#TR;Sakarya
+Pamukova;40.508;30.167;149
+#TR;Samsun
+Paşaköy;41.094;35.401;6
+#TR;Siirt
+Palamutlu;37.898;42.202;14
+#TR;Tokat Province
+Pazar;40.277;36.283;51
+#TR;İzmir Province
+Payamlı;38.101;26.947;15
+#TR;Şanlıurfa
+Parapara;36.947;38.946;7
+Payamlı;37.037;38.613;0
+#TZ;Tanga
+Pangani;-5.425;38.975;83
+#UA;Cherkasy
+Palanka;48.732;30.105;16
+Palmira;49.769;32.174;10
+#UA;Chernihiv Oblast
+Parafiivka;50.878;32.648;22
+Pakul;51.408;30.803;8
+#UA;Chernivtsi
+Panka;48.174;25.648;25
+Pashkivtsi;48.394;26.482;10
+Parkulyna;47.990;25.114;7
+#UA;Crimea
+Partenit;44.578;34.345;62
+Partizanskoye;44.834;34.085;21
+Partyzany;45.144;35.155;15
+Pakharevka;45.835;34.161;12
+Krasny Partizan;45.404;34.222;7
+Pavlovka;45.178;34.716;6
+#UA;Donetsk
+Panteleymonivka;48.202;37.974;77
+Partyzanskyi;48.712;37.548;9
+Pavlopil;47.260;37.781;6
+#UA;Ivano-Frankivsk
+Pasichna;48.943;24.700;330
+Pasichna;48.570;24.415;45
+#UA;Kharkiv
+Parkhomivka;50.123;35.006;37
+#UA;Kherson
+Pamiatne;46.367;32.217;13
+#UA;Kirovohrad
+Pavlysh;48.923;33.361;46
+Pantayivka;48.677;32.898;26
+Pavlivka;48.989;33.269;20
+Pancheve;48.741;31.854;18
+Pantaziivka;48.648;32.822;6
+#UA;Kyiv Oblast
+Parkhomivka;49.553;30.046;8
+Pashkivka;50.308;29.876;7
+#UA;Luhansk
+Pavlivka;49.610;38.701;11
+#UA;Mykolaiv
+Parutyne;46.705;31.897;20
+Pavlivka;47.064;32.851;11
+Partyzanske;47.069;32.534;6
+Pavlo-Maryanivka;47.100;32.887;6
+#UA;Odesa
+Pavlivka;45.961;29.489;26
+Pasytsely;47.830;29.684;14
+Pavlivka;47.242;29.569;10
+Pavlivka;46.760;29.987;9
+Pasat;47.972;29.804;7
+Pavlynka;46.813;30.675;5
+#UA;Poltava
+Velyka Pavlivka;50.239;34.269;18
+Panivanivka;49.588;33.233;9
+Palchykivka;49.625;34.261;7
+#UA;Vinnytsia
+Pavlivka;49.443;28.465;36
+#UA;Volyn
+Pavlivka;50.626;24.459;8
+#UA;Zakarpattia
+Tur'ya Pasika;48.685;22.684;33
+Kvartaly slovatskykh panelok;48.603;22.271;21
+Velyka Palad;48.000;22.881;18
+Pasika;48.530;22.906;12
+Patskanyovo;48.585;22.609;11
+Patskanovo;48.588;22.610;11
+Pavshyno;48.414;22.691;8
+Palad-Komarivtsi;48.526;22.175;8
+Pavlovo;48.646;22.911;8
+#UA;Zaporizhzhia
+Pavlivske;47.945;35.460;0
+#UA;Zhytomyr Oblast
+Mikrorayon Fabryky Banknotnoho Paperu;50.756;29.227;26
+Pavoloch;49.867;29.455;14
+#UG;Northern Region
+Pader;2.880;33.087;148
+Pader;3.050;33.217;116
+Pader Palwo;2.801;33.135;112
+#US;Alabama
+Fort Payne;34.444;-85.720;142
+Parrish;33.731;-87.284;10
+#US;Alaska
+Palmer;61.599;-149.115;68
+#US;Arizona
+Paradise Valley;33.531;-111.943;139
+Page;36.915;-111.456;75
+Big Park;34.780;-111.763;67
+Village of Oak Creek (Big Park);34.781;-111.762;61
+Litchfield Park;33.493;-112.358;55
+Paulden;34.886;-112.468;52
+Citrus Park;33.549;-112.444;40
+Parker;34.150;-114.289;30
+Centennial Park;36.954;-112.981;13
+Parks;35.261;-111.949;12
+Patagonia;31.540;-110.756;9
+Parker Strip;34.219;-114.198;7
+Munds Park;34.946;-111.640;6
+#US;Arkansas
+Paris;35.292;-93.730;34
+Parkin;35.263;-90.571;11
+Palestine;34.972;-90.903;6
+Pangburn;35.427;-91.837;6
+#US;California
+Canoga Park;34.201;-118.598;606
+Echo Park;34.078;-118.261;438
+Pacific Palisades;34.048;-118.526;231
+Parkside;37.742;-122.486;169
+Parkway;38.496;-121.459;147
+Oak Park;34.179;-118.763;138
+Palos Verdes Estates;33.801;-118.392;137
+View Park-Windsor Hills;33.996;-118.348;111
+Alondra Park;33.889;-118.331;86
+University Park;33.662;-117.810;79
+Thousand Palms;33.820;-116.390;77
+East Pasadena;34.138;-118.074;61
+Villa Park;33.814;-117.813;60
+Palermo;39.435;-121.538;54
+Dos Palos;36.986;-120.627;51
+Highlands-Baywood Park;37.523;-122.345;40
+Pacheco;37.984;-122.075;37
+West Menlo Park;37.434;-122.203;37
+Cambrian Park;37.257;-121.931;33
+Pajaro;36.904;-121.749;31
+Frazier Park;34.823;-118.945;27
+Parksdale;36.947;-120.023;26
+Parkwood;36.927;-120.045;23
+San Pasqual;33.092;-116.954;20
+Patterson Tract;36.380;-119.296;18
+South Dos Palos;36.964;-120.653;16
+Deer Park;38.682;-120.823;14
+Palo Cedro;40.564;-122.239;13
+Deer Park;38.533;-122.470;13
+West Park;36.710;-119.851;12
+Riverdale Park;37.610;-121.041;11
+Pasatiempo;37.004;-122.026;10
+University Research Park;33.643;-117.856;10
+McClellan Park;38.662;-121.402;7
+Patton Village;40.141;-120.155;7
+#US;Colorado
+Roxborough Park;39.474;-105.085;91
+Woodland Park;38.994;-105.057;72
+Estes Park;40.377;-105.522;63
+Lincoln Park;38.429;-105.220;35
+Ponderosa Park;39.408;-104.651;32
+Palisade;39.110;-108.351;27
+Palmer Lake;39.122;-104.917;26
+Pagosa Springs;37.269;-107.010;18
+Cascade-Chipita Park;38.944;-105.002;17
+Perry Park;39.257;-104.992;16
+Paonia;38.868;-107.592;14
+Parachute;39.452;-108.053;11
+Winter Park;39.892;-105.763;10
+Paragon Estates;39.982;-105.175;9
+Aspen Park;39.539;-105.295;9
+#US;Connecticut
+Conning Towers-Nautilus Park;41.385;-72.069;88
+Pawcatuck;41.377;-71.834;56
+#US;District of Columbia
+Woodley Park;38.929;-77.056;99
+Cleveland Park;38.936;-77.066;98
+Riggs Park;38.954;-76.994;91
+The Parks At Walter Reed;38.974;-77.030;83
+Glover Park;38.921;-77.077;81
+#US;Florida
+Palmetto Estates;25.621;-80.362;135
+Palmetto;27.521;-82.572;132
+Panama City Beach;30.177;-85.805;126
+Azalea Park;28.541;-81.301;126
+North Palm Beach;26.818;-80.082;120
+Lakewood Park;27.543;-80.402;113
+Palatka;29.649;-81.638;104
+Avon Park;27.596;-81.506;101
+Union Park;28.568;-81.286;98
+Orange Park;30.166;-81.706;87
+Palm Beach;26.706;-80.036;86
+Lake Park;26.800;-80.066;85
+Fern Park;28.649;-81.351;77
+Pasadena Hills;28.280;-82.224;76
+Melrose Park;26.113;-80.193;75
+Broadview Park;26.100;-80.209;71
+Pembroke Park;25.988;-80.175;63
+Pahokee;26.820;-80.665;61
+Naples Park;26.262;-81.809;60
+South Patrick Shores;28.202;-80.609;59
+Palm Springs North;25.935;-80.334;53
+River Park;27.314;-80.347;52
+South Pasadena;27.755;-82.738;51
+Parker;30.131;-85.603;46
+Fruitland Park;28.861;-81.906;45
+June Park;28.072;-80.680;41
+Bunche Park;25.921;-80.237;41
+Kensington Park;27.359;-82.496;39
+Lake Panasoffkee;28.777;-82.120;36
+Biscayne Park;25.883;-80.181;32
+Royal Palm Estates;26.681;-80.133;30
+Charlotte Park;26.910;-82.054;23
+Tangelo Park;28.456;-81.446;22
+Mangonia Park;26.760;-80.074;20
+Crooked Lake Park;27.829;-81.584;17
+Palm Aire;26.206;-80.192;17
+Washington Park;26.133;-80.181;17
+East Palatka;29.658;-81.598;17
+South Palm Beach;26.589;-80.039;14
+Babson Park;27.832;-81.522;14
+Plantation Mobile Home Park;26.703;-80.132;13
+Paradise Heights;28.624;-81.544;12
+Palm Beach Shores;26.778;-80.036;12
+Palmona Park;26.686;-81.896;11
+Hiland Park;30.201;-85.627;11
+Palm Shores;28.184;-80.653;9
+Pomona Park;29.500;-81.591;9
+Franklin Park;26.134;-80.176;9
+Paisley;28.984;-81.542;8
+Panacea;30.037;-84.388;8
+Paxton;30.982;-86.309;7
+Page Park;26.579;-81.862;5
+#US;Georgia
+College Park;33.653;-84.449;146
+Mountain Park;33.844;-84.129;116
+Panthersville;33.707;-84.272;97
+Gresham Park;33.703;-84.314;74
+Palmetto;33.518;-84.670;47
+Norman Park;31.269;-83.687;10
+Lincoln Park;32.868;-84.330;8
+Patterson;31.387;-82.140;8
+Lake Park;30.682;-83.180;7
+Pavo;30.960;-83.738;6
+Mountain Park;34.081;-84.411;6
+#US;Hawaii
+Waiau-Pacific Palisades;21.400;-157.954;476
+Kalihi-Palama;21.326;-157.876;438
+Palolo;21.313;-157.780;126
+Hawaiian Paradise Park;19.593;-154.973;114
+Village Park;21.398;-158.030;111
+Haiku-Pauwela;20.922;-156.305;92
+Pacific Palisades;21.426;-157.953;70
+Pauoa;21.321;-157.838;52
+Lower Pawaa;21.298;-157.840;39
+Lower Palolo;21.293;-157.802;33
+Upper Palolo;21.312;-157.787;31
+Kalaeloa-Campbell Industrial Park;21.314;-158.088;30
+Paia;20.903;-156.369;27
+Upper Pauoa;21.317;-157.839;26
+Palama;21.323;-157.864;22
+Pāhala;19.203;-155.479;14
+Pāpa‘ikou;19.787;-155.093;13
+Pāhoa;19.494;-154.944;9
+Pa‘auilo;20.040;-155.368;6
+#US;Idaho
+Payette;44.078;-116.934;74
+Parma;43.785;-116.943;21
+Paul;42.608;-113.783;12
+Paris;42.227;-111.401;5
+#US;Illinois
+Lincoln Park;41.922;-87.648;670
+Portage Park;41.958;-87.765;648
+Irving Park;41.953;-87.736;565
+Rogers Park;42.009;-87.667;544
+Albany Park;41.968;-87.723;521
+Brighton Park;41.819;-87.699;442
+Gage Park;41.795;-87.696;412
+Hyde Park;41.794;-87.594;269
+Morgan Park;41.690;-87.667;229
+East Garfield Park;41.881;-87.703;207
+West Garfield Park;41.881;-87.729;177
+McKinley Park;41.832;-87.674;156
+Forest Park;41.879;-87.814;141
+Beach Park;42.422;-87.857;140
+Richton Park;41.484;-87.703;137
+La Grange Park;41.835;-87.862;136
+Palos Heights;41.668;-87.796;125
+Schiller Park;41.956;-87.871;118
+Paris;39.611;-87.696;84
+Calumet Park;41.663;-87.661;79
+Round Lake Park;42.357;-88.077;74
+Park City;42.348;-87.884;74
+University Park;41.443;-87.684;71
+Pana;39.389;-89.080;56
+Grandwood Park;42.393;-87.987;52
+Stone Park;41.906;-87.884;49
+Palos Park;41.667;-87.830;49
+Paxton;40.460;-88.095;44
+Washington Park;38.635;-90.093;40
+Indian Head Park;41.770;-87.902;38
+Deer Park;42.161;-88.081;38
+Ingalls Park;41.523;-88.043;33
+Deer Park;41.295;-89.036;32
+El Paso;40.739;-89.016;28
+Pawnee;39.592;-89.580;27
+Parkway Garden Homes;41.778;-87.617;20
+Merrionette Park;41.684;-87.700;19
+Palestine;39.004;-87.613;13
+Maple Park;41.908;-88.599;13
+Grant Park;41.241;-87.646;13
+Payson;39.817;-91.242;10
+Paw Paw;41.689;-88.981;8
+Cissna Park;40.565;-87.893;8
+Palmyra;41.852;-89.578;7
+Aroma Park;41.080;-87.811;7
+Palmyra;39.435;-89.996;7
+Hopkins Park;41.063;-87.625;6
+Bedford Park;41.763;-87.800;6
+Patoka;38.755;-89.095;6
+#US;Indiana
+Oak Park;38.306;-85.696;52
+Paoli;38.556;-86.468;36
+Gulivoire Park;41.613;-86.245;30
+New Palestine;39.722;-85.889;22
+Warren Park;39.782;-86.050;15
+New Paris;41.500;-85.828;15
+Fairview Park;39.680;-87.418;14
+Parker City;40.189;-85.204;14
+Saint Paul;39.428;-85.628;10
+Palmyra;38.408;-86.110;9
+Patoka;38.407;-87.586;7
+Parkers Settlement;38.047;-87.716;7
+Painted Hills;39.396;-86.346;7
+Paragon;39.395;-86.562;7
+#US;Iowa
+Park View;41.694;-90.546;24
+Parkersburg;42.577;-92.787;20
+Lake Panorama;41.711;-94.391;13
+Arnolds Park;43.373;-95.124;12
+Lake Park;43.456;-95.321;11
+Panora;41.692;-94.363;11
+Palo;42.066;-91.795;11
+Paullina;42.979;-95.688;10
+#US;Kansas
+Parsons;37.340;-95.261;101
+Park City;37.800;-97.318;76
+Roeland Park;39.038;-94.632;68
+Paola;38.572;-94.879;55
+Saint Paul;37.519;-95.173;6
+#US;Kentucky
+Pleasure Ridge Park;38.145;-85.858;258
+Paris;38.210;-84.253;99
+Paintsville;37.815;-82.807;42
+Park Hills;39.071;-84.532;30
+Lakeside Park;39.036;-84.569;28
+Audubon Park;38.204;-85.725;15
+Saint Regis Park;38.227;-85.617;15
+Watterson Park;38.192;-85.683;10
+Woodlawn Park;38.261;-85.629;10
+Parkway Village;38.213;-85.740;7
+Pippa Passes;37.335;-82.874;6
+Park Lake;38.345;-85.473;6
+Park City;37.094;-86.046;6
+#US;Louisiana
+Grand Bayou Mobile Home Park;29.908;-90.777;142
+Patterson;29.693;-91.302;61
+Pierre Part;29.965;-91.203;32
+Paradis;29.880;-90.434;13
+Paulina;30.026;-90.713;12
+Paincourtville;29.990;-91.055;9
+Parks;30.214;-91.832;7
+#US;Maine
+Paris;44.260;-70.501;51
+South Paris;44.224;-70.513;23
+Palmyra;44.846;-69.359;20
+West Paris;44.324;-70.574;18
+Parsonsfield;43.727;-70.929;16
+Palermo;44.408;-69.472;13
+Patten;45.996;-68.446;12
+Parkman;45.134;-69.433;8
+#US;Maryland
+Brooklyn Park;39.228;-76.616;144
+Lexington Park;38.267;-76.454;116
+Riverdale Park;38.963;-76.932;73
+Patterson Park Neighborhood;39.293;-76.575;54
+Howard Park;39.331;-76.695;51
+Central Park Heights;39.344;-76.671;43
+Roland Park;39.355;-76.634;43
+Morrell Park;39.265;-76.661;40
+McElderry Park;39.297;-76.580;37
+Ellwood Park/Monument;39.297;-76.572;31
+University Park;38.970;-76.942;27
+Harlem Park;39.296;-76.640;26
+Paramount-Long Meadow;39.680;-77.693;26
+Potomac Park;39.612;-78.806;25
+Park Circle;39.329;-76.660;24
+West Forest Park;39.320;-76.692;22
+Graceland Park;39.281;-76.533;22
+Mountain Lake Park;39.398;-79.382;21
+Madison Park;39.304;-76.627;19
+Parklane;39.343;-76.662;18
+Grove Park;39.340;-76.703;18
+Parkview/Woodbrook;39.317;-76.648;16
+North Roland Park/Poplar Hill;39.367;-76.640;14
+Panway/Braddish Avenue;39.313;-76.663;13
+Forest Park;39.326;-76.682;13
+Chinquapin Park;39.363;-76.602;12
+Patterson Place;39.294;-76.583;12
+Kenilworth Park;39.354;-76.598;12
+Concerned Citizens Of Forest Park;39.323;-76.684;11
+Central Forest Park;39.327;-76.688;11
+Garrett Park;39.038;-77.093;10
+Darley Park;39.315;-76.594;9
+Wilson Park;39.343;-76.605;7
+South Clifton Park;39.313;-76.590;6
+#US;Massachusetts
+Oak Hill Park;42.295;-71.186;70
+Paxton;42.311;-71.928;45
+#US;Michigan
+Grosse Pointe Park;42.376;-82.937;112
+Highland Park;42.406;-83.097;109
+Comstock Park;43.039;-85.670;101
+Roosevelt Park;43.196;-86.272;38
+Paw Paw Lake;42.212;-86.272;35
+Paw Paw;42.218;-85.891;35
+Level Park-Oak Park;42.364;-85.266;34
+Edgemont Park;42.747;-84.594;24
+Trowbridge Park;46.557;-87.437;22
+Brownlee Park;42.319;-85.142;21
+Parchment;42.328;-85.570;18
+Parma;42.258;-84.600;8
+Parkdale;44.267;-86.303;7
+#US;Minnesota
+North Saint Paul;45.012;-92.992;115
+Waite Park;45.557;-94.224;75
+Spring Lake Park;45.108;-93.238;65
+Saint Paul Park;44.842;-92.991;53
+Oak Park Heights;45.031;-92.793;48
+Park Rapids;46.922;-95.059;39
+Parkville;47.531;-92.579;25
+Paynesville;45.381;-94.712;24
+Spring Park;44.935;-93.632;17
+Parkers Prairie;46.153;-95.329;10
+Lake Park;46.886;-96.094;8
+#US;Mississippi
+Gulf Park Estates;30.392;-88.761;57
+Pass Christian;30.316;-89.248;55
+Kearney Park;32.589;-90.315;11
+#US;Missouri
+Park Hills;37.854;-90.518;87
+Pacific;38.482;-90.742;72
+Valley Park;38.549;-90.493;70
+Parkville;39.195;-94.682;63
+Palmyra;39.794;-91.523;36
+Pagedale;38.683;-90.308;33
+Green Park;38.524;-90.338;26
+Vinita Park;38.690;-90.343;19
+Saint Paul;38.861;-90.742;18
+Calverton Park;38.765;-90.314;13
+Paris;39.481;-92.001;12
+Pasadena Hills;38.708;-90.293;9
+Parma;36.614;-89.816;7
+#US;Montana
+Pablo;47.600;-114.119;23
+Park City;45.633;-108.918;10
+King Arthur Park;45.667;-111.123;7
+#US;Nebraska
+Saint Paul;41.215;-98.458;23
+Pawnee City;40.108;-96.154;8
+Palmyra;40.704;-96.388;6
+#US;Nevada
+Panaca;37.791;-114.389;10
+#US;New Jersey
+Highland Park;40.496;-74.424;143
+Roselle Park;40.665;-74.264;137
+Franklin Park;40.436;-74.555;133
+Ridgefield Park;40.857;-74.022;131
+Woodland Park;40.890;-74.195;125
+Florham Park;40.788;-74.388;118
+Lincoln Park;40.924;-74.302;104
+Kendall Park;40.421;-74.561;93
+Park Ridge;41.038;-74.041;89
+Pine Lake Park;40.003;-74.257;87
+Edgewater Park;40.068;-74.901;74
+Midland Park;40.989;-74.141;73
+Palmyra;40.007;-75.028;73
+Madison Park;40.452;-74.308;71
+Paulsboro;39.830;-75.240;60
+Prospect Park;40.937;-74.174;60
+Prospect Park;40.240;-74.766;58
+Rochelle Park;40.907;-74.075;55
+Harrington Park;40.984;-73.980;48
+Leisure Village West-Pine Lake Park;40.004;-74.266;35
+National Park;39.866;-75.179;30
+Clearbrook Park;40.310;-74.465;27
+Seaside Park;39.927;-74.077;16
+Audubon Park;39.897;-75.088;10
+#US;New Mexico
+Paradise Hills;35.201;-106.701;43
+University Park;32.283;-106.753;42
+Monterey Park;34.754;-106.643;16
+San Pablo;32.250;-106.773;8
+Paraje;35.055;-107.476;8
+Pajarito Mesa;34.979;-106.798;6
+#US;New York
+Borough Park;40.634;-73.997;1492
+Sunset Park;40.645;-74.012;1260
+South Ozone Park;40.670;-73.819;759
+Parkchester;40.839;-73.860;659
+Park Slope;40.670;-73.986;650
+Ozone Park;40.677;-73.844;540
+Rego Park;40.726;-73.853;439
+Gramercy Park;40.737;-73.986;280
+North New Hyde Park;40.743;-73.693;149
+Patchogue;40.766;-73.015;125
+Morris Park;40.852;-73.853;103
+New Hyde Park;40.735;-73.688;98
+Garden City Park;40.741;-73.663;78
+Battery Park City;40.711;-74.016;74
+Williston Park;40.756;-73.645;73
+North Patchogue;40.782;-73.019;72
+New Paltz;41.748;-74.087;71
+Island Park;40.604;-73.655;48
+Palmyra;43.064;-77.233;34
+Orchard Park;42.768;-78.744;32
+Munsey Park;40.799;-73.680;27
+Walton Park;41.310;-74.229;27
+Lincoln Park;41.951;-73.994;24
+Pawling;41.562;-73.603;23
+Melrose Park;42.909;-76.540;23
+Bay Park;40.633;-73.670;22
+Lorenz Park;42.264;-73.768;21
+Painted Post;42.162;-77.094;20
+Hyde Park;41.785;-73.933;19
+South Floral Park;40.714;-73.700;18
+Averill Park;42.634;-73.554;17
+Mountain Lodge Park;41.388;-74.142;16
+Merritt Park;41.538;-73.872;13
+Keuka Park;42.615;-77.092;11
+Palenville;42.175;-74.020;10
+Palatine Bridge;42.911;-74.574;8
+Davis Park;40.684;-73.005;7
+Paul Smiths;44.439;-74.253;7
+Parishville;44.629;-74.814;6
+Pavilion;42.876;-78.023;6
+Tuxedo Park;41.201;-74.210;6
+Glen Park;44.001;-75.966;5
+Malverne Park Oaks;40.633;-73.670;5
+#US;North Carolina
+Lake Park;35.086;-80.635;38
+Laurel Park;35.314;-82.493;23
+Saint Pauls;34.807;-78.971;20
+Patterson Springs;35.235;-81.515;6
+#US;North Dakota
+Park River;48.399;-97.741;14
+Parshall;47.953;-102.135;13
+#US;Ohio
+Deer Park;39.205;-84.395;57
+East Palestine;40.834;-80.540;46
+Park Layne;39.886;-84.040;43
+Paulding;41.138;-84.581;35
+Terrace Park;39.159;-84.307;22
+Saint Paris;40.128;-83.960;21
+Wright-Patterson AFB;39.811;-84.057;18
+New Paris;39.857;-84.793;16
+Loveland Park;39.300;-84.263;15
+Minerva Park;40.076;-82.944;13
+Payne;41.078;-84.727;12
+Pandora;40.948;-83.961;11
+Chippewa Park;40.516;-83.889;9
+Wayne Lakes Park;40.023;-84.662;7
+#US;Oklahoma
+Pauls Valley;34.740;-97.222;62
+Park Hill;35.861;-94.959;39
+Pawhuska;36.668;-96.337;36
+Nicoma Park;35.491;-97.323;25
+Pawnee;36.338;-96.804;22
+Panama;35.167;-94.672;14
+Hall Park;35.237;-97.406;11
+Forest Park;35.504;-97.446;11
+Paoli;34.827;-97.259;6
+#US;Oregon
+Pacific City;45.202;-123.963;10
+Maywood Park;45.553;-122.560;8
+#US;Pennsylvania
+Hunting Park;40.017;-75.144;177
+Juniata Park;40.008;-75.109;176
+Parkwood Manor;40.093;-74.968;168
+Franklin Park;40.583;-80.088;144
+South Park Township;40.299;-79.994;134
+Colonial Park;40.301;-76.810;132
+Paschall;39.924;-75.239;124
+Carroll Park;39.971;-75.237;118
+Modena Park;40.078;-74.988;109
+Park Forest Village;40.807;-77.917;97
+Morrell Park;40.073;-74.989;96
+Cedar Park;39.950;-75.227;87
+Palmyra;40.309;-76.593;75
+Ridley Park;39.881;-75.324;70
+Elkins Park;40.077;-75.127;69
+Parkville;39.781;-76.963;67
+Prospect Park;39.888;-75.308;65
+Paoli;40.042;-75.485;56
+Paxtonia;40.317;-76.794;54
+Palmerton;40.801;-75.612;53
+Lexington Park;40.053;-75.046;42
+Lawrence Park;42.152;-80.023;40
+Lawrence Park;40.346;-76.801;39
+Palmer Heights;40.687;-75.262;38
+Parkesburg;39.959;-75.919;37
+River View Park;40.393;-75.959;34
+Hyde Park;40.377;-75.925;25
+Parkside;39.864;-75.379;23
+Parkside;41.101;-75.250;22
+Winchester Park;40.055;-75.030;19
+Patton;40.634;-78.650;17
+Lincoln Park;40.315;-75.985;16
+Paxtang;40.259;-76.832;15
+Muhlenberg Park;40.385;-75.941;14
+Highland Park;40.621;-77.568;14
+Palmdale;40.298;-76.619;13
+Paradise;40.010;-76.129;11
+Colony Park;40.347;-75.982;11
+Palo Alto;40.687;-76.172;10
+Paint;40.244;-78.849;10
+Parker;41.096;-79.683;8
+Paris;40.404;-80.513;7
+Patterson Heights;40.740;-80.329;6
+Pardeesville;41.002;-75.966;6
+Park Crest;40.817;-76.047;5
+Parryville;40.818;-75.673;5
+#US;Rhode Island
+Pascoag;41.956;-71.702;46
+#US;South Carolina
+Parker;34.851;-82.453;114
+Homeland Park;34.471;-82.671;63
+Isle of Palms;32.787;-79.795;41
+Honea Path;34.447;-82.392;37
+Pageland;34.773;-80.392;27
+Pacolet;34.899;-81.762;24
+Pamplico;33.996;-79.570;12
+Pacolet Mills;34.923;-81.743;10
+#US;South Dakota
+Parkston;43.399;-97.984;15
+Parker;43.397;-97.136;10
+Parmelee;43.323;-101.027;6
+#US;Tennessee
+Paris;36.302;-88.327;102
+Park City;35.082;-86.571;24
+Parsons;35.650;-88.127;23
+Lakewood Park;35.649;-86.135;10
+Palmer;35.351;-85.568;7
+#US;Texas
+University Park;32.850;-96.800;248
+Timberwood Park;29.694;-98.497;134
+Galena Park;29.734;-95.230;112
+Highland Park;32.833;-96.792;92
+Aransas Pass;27.909;-97.150;85
+Cameron Park;25.965;-97.477;70
+Cameron Park Colonia;25.971;-97.478;70
+Iowa Park;33.951;-98.669;63
+Palmview;26.233;-98.371;57
+Palmview South;26.212;-98.379;56
+Willow Park;32.763;-97.651;49
+Sansom Park;32.806;-97.403;49
+Palacios;28.708;-96.217;46
+Parker;33.055;-96.622;44
+Shavano Park;29.585;-98.553;35
+Hollywood Park;29.601;-98.487;33
+La Paloma;26.046;-97.667;29
+South Padre Island;26.104;-97.165;29
+Paloma Creek South;33.211;-96.936;28
+Palmhurst;26.258;-98.318;27
+Pantego;32.714;-97.156;25
+Paloma Creek;33.225;-96.937;25
+Olmos Park;29.479;-98.488;24
+Val Verde Park;29.375;-100.832;24
+Panhandle;35.346;-101.380;23
+Panorama Village;30.381;-95.494;23
+Palmer;32.431;-96.668;21
+Patton Village;30.193;-95.169;16
+Las Palmas II;26.202;-97.738;16
+Palm Valley;26.202;-97.754;13
+Laguna Park;31.859;-97.380;13
+Paducah;34.012;-100.302;11
+Saint Paul;33.041;-96.550;11
+Villa Pancho;25.884;-97.416;8
+Payne Springs;32.278;-96.067;8
+Saint Paul;28.099;-97.556;6
+Pattison;29.825;-95.995;5
+Palo Pinto;32.767;-98.299;3
+Paint Rock;31.508;-99.920;3
+#US;Utah
+Park City;40.646;-111.498;81
+Summit Park;40.746;-111.612;78
+Stansbury park;40.638;-112.296;51
+Hyde Park;41.799;-111.819;44
+Parowan;37.842;-112.828;29
+Panguitch;37.823;-112.436;15
+Paradise;41.569;-111.838;9
+Paragonah;37.886;-112.775;5
+#US;Vermont
+Pawlet;43.347;-73.176;14
+West Pawlet;43.354;-73.252;5
+Hyde Park;44.594;-72.617;5
+#US;Virginia
+East Highland Park;37.581;-77.407;148
+Kings Park West;38.814;-77.296;134
+Kings Park;38.806;-77.243;43
+Pannill Fork;36.709;-80.013;30
+Pantops;38.034;-78.455;30
+Horse Pasture;36.628;-79.951;22
+Patrick Springs;36.642;-80.195;18
+Passapatanzy;38.297;-77.314;13
+Saint Paul;36.905;-82.311;10
+Laurel Park;37.643;-77.499;8
+Parksley;37.782;-75.654;8
+Laurel Park;36.682;-79.793;7
+Pastoria;37.750;-75.630;6
+Palmyra;37.861;-78.263;1
+#US;Washington
+Lake Forest Park;47.757;-122.281;132
+Parkwood;47.532;-122.599;71
+Pacific;47.265;-122.250;71
+Normandy Park;47.436;-122.341;67
+Boulevard Park;47.513;-122.317;53
+Deer Park;47.954;-117.477;39
+West Pasco;46.245;-119.183;37
+Central Park;46.973;-123.692;27
+Ocean Park;46.492;-124.052;16
+Palouse;46.910;-117.076;10
+Pateros;48.051;-119.903;7
+#US;West Virginia
+Paden City;39.603;-80.937;25
+Parsons;39.096;-79.681;14
+Paw Paw;39.549;-80.153;5
+#US;Wisconsin
+Paddock Lake;42.578;-88.105;30
+Park Falls;45.934;-90.442;23
+Pardeeville;43.538;-89.300;21
+Palmyra;42.878;-88.586;18
+El Paso;44.770;-92.344;7
+Park Ridge;44.519;-89.546;5
+#US;Wyoming
+South Park;43.422;-110.793;17
+#UY;Colonia
+Nueva Palmira;-33.870;-58.412;99
+#UY;Durazno Department
+La Paloma;-32.727;-55.583;16
+#UY;Maldonado
+Pan de Azúcar;-34.779;-55.236;66
+#UY;Montevideo Department
+Pajas Blancas;-34.802;-56.334;20
+#UY;Rocha Department
+La Paloma;-34.663;-54.165;35
+#UY;San José Department
+Ecilda Paullier;-34.358;-57.049;26
+#UY;Soriano
+Palmitas;-33.507;-57.801;21
+#UY;Tacuarembó Department
+Paso de los Toros;-32.817;-56.517;130
+Paso Bonilla;-31.808;-55.979;5
+#UZ;Samarqand Region
+Payariq Shahri;39.992;66.850;123
+#VE;Apure
+San Juan de Payara;7.646;-67.607;0
+#VE;Bolívar
+El Palmer;8.033;-61.883;0
+El Palmar;8.011;-61.907;0
+#VE;Falcón
+Palmasola;10.594;-68.544;0
+#VE;Guárico
+Palmasola;9.233;-66.717;0
+#VE;Nueva Esparta
+La Plaza Paraguachi;11.108;-63.855;0
+#VE;Portuguesa
+Paraíso de Chabasquén;9.433;-69.947;0
+Papelón;8.941;-69.460;0
+#VE;Trujillo
+El Paradero;9.773;-70.615;0
+#VE;Yaracuy
+San Pablo;10.249;-68.844;0
+#VN;Cao Bằng Province
+Pác Miầu;22.830;105.493;48
+#VN;Lam Dong
+Kon Pang;11.733;108.083;13
+#VU;Shefa
+Pango;-17.783;168.283;25
+#WS;
+Palauli;-13.759;-172.299;93
+#WS;Gaga'emauga
+Patamea;-13.525;-172.307;6
+#XK;Gjakova
+Papraqan;42.553;20.331;13
+#XK;Gjilan
+Partesh;42.402;21.434;18
+Pasjane;42.407;21.496;10
+#XK;Prizren
+Pagaruša;42.420;20.742;14
+#YT;Mamoudzou
+Passamainty;-12.802;45.208;84
+#YT;Pamandzi
+Pamandzi;-12.797;45.279;114
+#ZA;Eastern Cape
+Paterson;-33.441;25.974;67
+Patensie;-33.760;24.814;63
+#ZA;Free State
+Paul Roux;-28.297;27.950;74
+#ZA;Gauteng
+Ivory Park;-26.002;28.190;1844
+#ZA;KwaZulu-Natal
+Paulpietersburg;-27.424;30.817;131
+#ZA;Mpumalanga
+Palmietfontein;-27.106;29.941;17
+Marloth Park;-25.365;31.785;12
+#ZA;Western Cape
+Paternoster;-32.810;17.891;24
+
+pasadas mysywns;Posadas;AR
+pasadasa;Posadas;AR
+palermas;Palermo;AR
+palleleumo dong;Palermo;AR
+parerumo;Palermo;AR
+palana;Paraná;AR
+paratha;Perth;AU
+part;Perth;AU
+pasu;Perth;AU
+pakku;Baku;AZ
+paraku;Parakou;BJ
+pa la ku;Parakou;BJ
+palaku;Parakou;BJ
+parakw;Parakou;BJ
+parnamirin;Parnamirim;BR
+parahiba;João Pessoa;BR
+parahyba;João Pessoa;BR
+paraiba;João Pessoa;BR
+para;Belém;BR
+parto alegre;Porto Alegre;BR
+pasu fundu;Passo Fundo;BR
+pa su feng du;Passo Fundo;BR
+pas su fun du;Passo Fundo;BR
+pasaso phunado;Passo Fundo;BR
+pal osa;Palhoça;BR
+pa e sa;Palhoça;BR
+palahoka;Palhoça;BR
+palamasa;Palmas;BR
+parumasu;Palmas;BR
+parto bhelaho;Porto Velho;BR
+paravapebas;Parauapebas;BR
+para ta icukka;Barra da Tijuca;BR
+paulis;Isiro;CD
+pao san;Baoshan;CN
+pao shan;Baoshan;CN
+pan na ching hung;Yunjinghong;CN
+pan na yun ching hung;Yunjinghong;CN
+pao an;Shenzhen;CN
+pang tsis hien;Pengze;CN
+pakhai;Jiangmen;CN
+paiu iong;Fuyang;CN
+pa hsien;Chongqing;CN
+pai se;Baise;CN
+pang fou;Bengbu;CN
+pang po chhi;Bengbu;CN
+pang pu;Bengbu;CN
+paung buo;Bengbu;CN
+pakking;Beijing;CN
+pak hai chhi;Beihai;CN
+pakhoi;Beihai;CN
+paipei;Beibei;CN
+pa so;Basuo;CN
+pasuo;Basuo;CN
+pao shan;Baoshan;CN
+pao ch ing;Shaoyang;CN
+pao king fu;Shaoyang;CN
+paoking;Shaoyang;CN
+pao ting;Baoding;CN
+pai yin;Baiyin;CN
+paj jin;Baiyin;CN
+pai kuan;Shangyu;CN
+pa lin ai hsin;Tongliao;CN
+pai an ta la;Tongliao;CN
+pai yin t ai lai;Tongliao;CN
+payintala;Tongliao;CN
+paiu sing;Fuxin;CN
+pao t ou;Baotou;CN
+pao tchou;Baotou;CN
+pao tow;Baotou;CN
+paotou;Baotou;CN
+pau thau chhi;Baotou;CN
+pau theu su;Baotou;CN
+pai ch eng;Baicheng;CN
+paichengtze;Baicheng;CN
+paj ccheng;Baicheng;CN
+pan chzhikhua;Panzhihua;CN
+pan zhi hua;Panzhihua;CN
+pan czin;Panjin;CN
+pan jin shi;Panjin;CN
+papayana;Popayán;CO
+pastas;Pasto;CO
+pasato;Pasto;CO
+pastw;Pasto;CO
+pasuto;Pasto;CO
+partauekha;Portoviejo;EC
+pa lun si a;Valencia;ES
+pal ma;Palma;ES
+pa er ma;Palma;ES
+palmas;Las Palmas de Gran Canaria;ES
+pampalona;Pamplona;ES
+pampeluna;Pamplona;ES
+pampelune;Pamplona;ES
+pamplono;Pamplona;ES
+pam po lna;Pamplona;ES
+pampeullona;Pamplona;ES
+pamplwna;Pamplona;ES
+pan pu luo na;Pamplona;ES
+panpurona;Pamplona;ES
+parselona;Barcelona;ES
+parcelona;Barcelona;ES
+paris e;Paris 15 Vaugirard;FR
+parizh vozhirar;Paris 15 Vaugirard;FR
+pa ri;Paris;FR
+paarys;Paris;FR
+palika;Paris;FR
+paname;Paris;FR
+pantruche;Paris;FR
+paraeis;Paris;FR
+paras;Paris;FR
+pari;Paris;FR
+parys;Paris;FR
+paryz;Paris;FR
+parais;Paris;FR
+pairisa;Paris;FR
+pali;Paris;FR
+parminkam;Birmingham;GB
+padangsidimpoean;Padangsidempuan;ID
+padangsidimpuan;Padangsidempuan;ID
+pakanbahru;Pekanbaru;ID
+pakanbaroe;Pekanbaru;ID
+pakanbaru;Pekanbaru;ID
+pasoeroean;Pasuruan;ID
+pankal pinang;Pangkalpinang;ID
+pankalpinang;Pangkalpinang;ID
+paloe;Palu;ID
+palembanq;Palembang;ID
+palempan nk;Palembang;ID
+palimbao;Palembang;ID
+pa lem bang;Palembang;ID
+pallembang;Palembang;ID
+palmbang;Palembang;ID
+palymbang;Palembang;ID
+parenban;Palembang;ID
+pahandoet;Palangkaraya;ID
+pahandut;Palangkaraya;ID
+palangka raya;Palangkaraya;ID
+palangkaraja;Palangkaraya;ID
+palankaraja;Palangkaraya;ID
+pa lang ka la ya;Palangkaraya;ID
+pa dang;Padang;ID
+padan;Padang;ID
+padng andwnzy;Padang;ID
+pantun;Bandung;ID
+pandiceri;Puducherry;IN
+panticceri;Puducherry;IN
+pat na;Patna;IN
+patana;Patna;IN
+pateuna;Patna;IN
+patona;Patna;IN
+pat jala;Patiāla;IN
+parbaini;Parbhani;IN
+parbani;Parbhani;IN
+parbkhani;Parbhani;IN
+pa er ba ni;Parbhani;IN
+parabhani;Parbhani;IN
+panikhati;Pānihāti;IN
+payantar;Bhayandar;IN
+pavanakar;Bhavnagar;IN
+pattinta;Bathinda;IN
+paretpur;Bharatpur;IN
+pakalpur;Bhāgalpur;IN
+pareli;Bareilly;IN
+pancakula;Panchkula;IN
+paktat;Baghdad;IQ
+pakdsht;Pākdasht;IR
+palerm;Palermo;IT
+panormus;Palermo;IT
+pa ermo;Palermo;IT
+palleleumo;Palermo;IT
+palrmw;Palermo;IT
+palyrmw;Palermo;IT
+parerumo;Palermo;IT
+padoa;Padua;IT
+padoue;Padua;IT
+padova;Padua;IT
+padovo;Padua;IT
+paduja;Padua;IT
+padwa;Padua;IT
+patavium;Padua;IT
+pa duo wa;Padua;IT
+padoba;Padua;IT
+padovua;Padua;IT
+parthenope;Naples;IT
+pak kiu chiu chhi;Kitakyushu;JP
+pan cheng;Iwaki;JP
+panoma pena;Phnom Penh;KH
+pauladar;Pavlodar;KZ
+pavlontar;Pavlodar;KZ
+pawlodar;Pavlodar;KZ
+paw odar;Pavlodar;KZ
+pabeullodaleu;Pavlodar;KZ
+pabhalodara;Pavlodar;KZ
+paf lod ar;Pavlodar;KZ
+pavalodara;Pavlodar;KZ
+pavurodaru;Pavlodar;KZ
+pawlwdar;Pavlodar;KZ
+pawlwdr;Pavlodar;KZ
+palemonas;Kaunas;LT
+pankaci;Benghazi;LY
+padgoryca;Podgorica;ME
+padagoritasa;Podgorica;ME
+pantejn;Pathein;MM
+patein;Pathein;MM
+patejn;Pathein;MM
+patha ina;Pathein;MM
+pathe ina;Pathein;MM
+pathina;Pathein;MM
+patyn;Pathein;MM
+pachuca;Pachuca de Soto;MX
+pachuka;Pachuca de Soto;MX
+pachyohcan soto;Pachuca de Soto;MX
+pacuka;Pachuca de Soto;MX
+pasuca sotoensis;Pachuca de Soto;MX
+pa qiu ka;Pachuca de Soto;MX
+pachwka dy swtw;Pachuca de Soto;MX
+pachwka aydalgw;Pachuca de Soto;MX
+paso del norte;Ciudad Juárez;MX
+pasyr gwdang;Pasir Gudang;MY
+paja terubong;Paya Terubong;MY
+paya terupon;Paya Terubong;MY
+paba;Pemba;MZ
+pakhra;Pokhara;NP
+paretpur;Bharatpur;NP
+panama;Panama City;PA
+panamurbo;Panama City;PA
+pasaj;Pasay;PH
+paranakue;Paranaque City;PH
+paranaque;Paranaque City;PH
+panabas;Panabo;PH
+panampo;Panabo;PH
+pa na bo;Panabo;PH
+panabw;Panabo;PH
+panopa;Panabo;PH
+pagadi ana;Pagadian;PH
+pagadiyana;Pagadian;PH
+pagadyan;Pagadian;PH
+pakiyo;Baguio;PH
+pasig;Pasig City;PH
+pavana;Bhawana;PK
+paris of the north;Warsaw;PL
+pajanana;Poznań;PL
+paraguay;Asunción;PY
+pacurari;Iaşi;RO
+pacuret;Iaşi;RO
+pas khxf;Pskov;RU
+pasakabha;Pskov;RU
+pasakova;Pskov;RU
+paskova;Pskov;RU
+parama;Perm;RU
+parma;Perm;RU
+paramaribas;Paramaribo;SR
+paramarimpo;Paramaribo;SR
+paramaryba;Paramaribo;SR
+pa la ma li bo;Paramaribo;SR
+pa rama ri bo;Paramaribo;SR
+palamalibo;Paramaribo;SR
+paramaripo;Paramaribo;SR
+paramarybw;Paramaribo;SR
+paakunamu;Samut Prakan;TH
+pakham;Samut Prakan;TH
+paknam;Samut Prakan;TH
+pan kiao;Taipei;TW
+pan ch iao;Taipei;TW
+pan ch iao;Banqiao;TW
+panchiao;Banqiao;TW
+pa k uai;Bade;TW
+pa te;Bade;TW
+pat tek khu;Bade;TW
+pat tet khi;Bade;TW
+pasua;Changhua;TW
+paltava;Poltava;UA
+patan ruj;Baton Rouge;US
+palttimor;Baltimore;US
+pain court;St. Louis;US
+pancore;St. Louis;US
+pastan;Boston;US
+pakachoog;Worcester;US
+paulus hook;Jersey City;US
+paulus s hook;Jersey City;US
+pahpalo;Buffalo;US
+pacific beach;Huntington Beach;US
+pacific city;Huntington Beach;US
+paradajs;Paradise;US
+paradajz;Paradise;US
+paeleodaiseu;Paradise;US
+paradaisu;Paradise;US
+paradays nwada;Paradise;US
+passus;El Paso;US
+pan qie;Phan Thiết;VN
+palakvaneh;Polokwane;ZA
+pa a er;Paarl;ZA
+paru;Paarl;ZA

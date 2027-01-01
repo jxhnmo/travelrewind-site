@@ -1,0 +1,68 @@
+#BA;Federation of B&H
+Ljubuški;43.197;17.545;100
+#BA;Srpska
+Ljubinje;42.951;18.087;42
+#HR;Brod-Posavina
+Ljupina;45.218;17.383;8
+#HR;Varaždin
+Ljubešćica;46.174;16.390;12
+#MK;Grad Skopje
+Ljubin;42.001;21.309;12
+#MK;Resen
+Ljubojno;40.894;21.141;10
+#RS;Central Serbia
+Ljig;44.230;20.238;30
+Ljubovija;44.189;19.377;27
+#RS;Vojvodina
+Ljukovo;45.026;20.027;12
+#SE;Gävleborg
+Ljusdal;61.829;16.091;73
+Ljusne;61.212;17.128;19
+#SE;Kalmar
+Ljungbyholm;56.633;16.167;17
+#SE;Skåne
+Munka-Ljungby;56.250;12.967;31
+Ljunghusen;55.398;12.925;24
+Ljungbyhed;56.074;13.240;21
+Östra Ljungby;56.196;13.092;17
+#SE;Västernorrland
+Ljungaverk;62.489;16.043;9
+#SE;Västra Götaland
+Ljungskile;58.225;11.920;37
+Ljung;57.987;13.056;7
+#SE;Östergötland
+Ljungsbro;58.517;15.500;68
+Ljunga;58.517;16.350;7
+#SI;Dol pri Ljubljani
+Dol pri Ljubljani;46.089;14.601;2
+#SI;Ljutomer
+Ljutomer;46.518;16.198;35
+#SI;Municipality of Brezovica
+Brezovica pri Ljubljani;46.023;14.415;32
+#SI;Municipality of Križevci
+Križevci pri Ljutomeru;46.568;16.139;5
+#SI;Municipality of Ljubno
+Ljubno ob Savinji;46.344;14.834;11
+#SI;Urban Municipality of Celje
+Ljubečna;46.256;15.324;11
+#XK;Mitrovica
+Ljušta;42.852;20.829;6
+
+ljuchzhou;Liuzhou;CN
+ljudzou;Liuzhou;CN
+ljaochehn;Liaocheng;CN
+ljaocheng;Liaocheng;CN
+ljan czjan;Lianjiang;CN
+ljaochzhun;Liaozhong;CN
+ljaojuan;Longshan;CN
+ljaojuen;Longshan;CN
+ljaojan;Liaoyang;CN
+ljan shan;Lianshan;CN
+ljupan shuj;Liupanshui;CN
+ljan jun gan;Lianyungang;CN
+ljujljan;Lüliang;CN
+ljubek;Lübeck;DE
+ljondan;London;GB
+ljublin;Lublin;PL
+ljubljan;Ljubljana;SI
+ljviv;Lviv;UA

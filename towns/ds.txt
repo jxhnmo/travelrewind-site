@@ -1,0 +1,11 @@
+#AM;Lori
+Dsegh;40.962;44.650;21
+#CV;São Vicente
+Dji d'Sal;16.879;-24.992;7
+
+dschalalabad;Jalālābād;AF
+dschibuti;Djibouti;DJ
+dschidschiga;Jijiga;ET
+dserschinsk;Dzerzhinsk;RU
+dschidda;Jeddah;SA
+dschuba;Juba;SS

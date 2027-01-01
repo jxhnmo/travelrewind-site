@@ -1,0 +1,16 @@
+#CI;Comoé District
+M'Gbasso;5.446;-2.887;22
+#MT;Gozo
+Mġarr;36.025;14.295;29
+#NG;Imo State
+Mgbidi;5.732;6.889;0
+#RU;Bryansk Oblast
+Mglin;53.060;32.848;84
+#RU;Leningradskaya Oblast'
+Mga;59.750;31.067;96
+#RU;Sakhalin Oblast
+Mgachi;51.048;142.273;16
+
+mgdbwrg;Magdeburg;DE
+mghnytaghwrsk;Magnitogorsk;RU
+mgnytwgwrsq;Magnitogorsk;RU

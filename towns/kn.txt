@@ -1,0 +1,209 @@
+#AE;Dubai
+Knowledge Village;25.102;55.164;150
+#AT;Styria
+Knittelfeld;47.217;14.817;117
+Spielberg bei Knittelfeld;47.217;14.783;42
+Sankt Margarethen bei Knittelfeld;47.217;14.867;9
+Feistritz bei Knittelfeld;47.268;14.893;7
+Sankt Lorenzen bei Knittelfeld;47.251;14.895;5
+Sankt Marein bei Knittelfeld;47.274;14.861;3
+#AU;Queensland
+Yorkeys Knob;-16.803;145.721;29
+#AU;Victoria
+Knoxfield;-37.890;145.250;76
+#BA;Srpska
+Kneževo;44.491;17.382;69
+Knežica;45.105;16.677;48
+#BE;Flanders
+Knokke;51.351;3.287;144
+Knesselare;51.139;3.413;79
+#BG;Pleven
+Knezha;43.500;24.083;69
+#BY;Mogilev
+Knyazhytsy;53.975;30.151;8
+#CA;British Columbia
+Forest Knolls;49.150;-122.583;10
+#CH;Lucerne
+Knutwil;47.200;8.073;17
+#CH;Zurich
+Knonau;47.224;8.462;11
+#CZ;Central Bohemia
+Kněžmost;50.489;15.038;23
+Nový Knín;49.788;14.294;18
+Kněževes;50.147;13.637;10
+Kněževes;50.120;14.260;6
+Knovíz;50.213;14.137;5
+#CZ;Hradec Králové Region
+Rychnov nad Kněžnou;50.163;16.275;117
+#CZ;South Moravian
+Kníničky;49.236;16.527;11
+Kněždub;48.887;17.395;10
+Knínice;49.540;16.695;10
+Veverské Knínice;49.237;16.402;8
+Moravské Knínice;49.293;16.502;8
+#CZ;Vysocina
+Kněžice;49.271;15.672;12
+#CZ;Zlín
+Kněžpole;49.099;17.517;11
+#DE;Baden-Wurttemberg
+Knittlingen;49.025;8.756;75
+#DE;Bavaria
+Knetzgau;49.983;10.550;66
+#DE;Lower Saxony
+Kneitlingen;52.175;10.762;9
+#DE;Mecklenburg-Vorpommern
+Knorrendorf;53.631;13.066;7
+#DE;Rheinland-Pfalz
+Knittelsheim;49.192;8.251;10
+Knöringen;49.238;8.144;5
+Knopp-Labach;49.333;7.500;5
+#DE;Saxony
+Knappenrode;51.403;14.320;7
+#DE;Saxony-Anhalt
+Knapendorf;51.376;11.938;5
+#DE;Thuringia
+Knau;50.650;11.720;7
+#DK;Central Jutland
+Knebel;56.214;10.489;7
+#DK;Zealand
+Knabstrup;55.664;11.551;11
+#FR;Grand Est
+Knutange;49.339;6.039;38
+#GB;England
+Knaresborough;54.009;-1.469;147
+Knotty Ash;53.416;-2.896;144
+Knottingley;53.708;-1.256;138
+Knutsford;53.303;-2.375;132
+Knightsbridge and Belgravia;51.504;-0.167;110
+Knowle;52.383;-1.733;108
+Knaphill;51.320;-0.616;86
+Knebworth;51.867;-0.184;42
+Brent Knoll;51.252;-2.957;13
+Chudleigh Knighton;50.585;-3.632;11
+Tolleshunt Knights;51.799;0.777;10
+Knowl Hill;51.507;-0.818;9
+Knowsley;53.454;-2.854;0
+#GB;Wales
+Knighton;52.343;-3.047;37
+#HR;County of Osijek-Baranja
+Kneževi Vinogradi;45.750;18.733;13
+#HR;Varaždin
+Gornji Kneginec;46.251;16.376;14
+Donji Kneginec;46.259;16.384;6
+#HR;Šibenik-Knin
+Knin;44.041;16.197;83
+Kninsko Polje;44.060;16.215;8
+#IE;Connacht
+Knock;53.791;-8.921;10
+Knocknalower;54.241;-9.822;6
+#IE;Leinster
+Knocklyon;53.280;-6.331;146
+Knockbridge;53.973;-6.486;7
+#IE;Munster
+Knockaderry;52.466;-8.965;5
+#NL;Friesland
+De Knipe;52.968;5.971;14
+#NL;North Brabant
+Knegsel;51.399;5.346;14
+#NO;Vestland
+Knarvik;60.545;5.282;59
+Knappskog;60.379;5.056;16
+#NO;Østfold
+Knappstad;59.624;11.033;11
+#PL;Podlasie
+Knyszyn;53.314;22.920;28
+#RS;Central Serbia
+Knić;43.927;20.719;0
+#RS;Vojvodina
+Novi Kneževac;46.050;20.100;82
+Knićanin;45.187;20.319;22
+#RU;Khabarovsk
+Knyaze-Volkonskoye;48.465;135.455;89
+#RU;Nizhny Novgorod Oblast
+Knyaginino;55.822;45.035;69
+#RU;Primorye
+Knevichi;43.402;132.187;46
+#RU;Tver Oblast
+Knyazh’i Gory;56.078;35.233;10
+#SE;Halland
+Knäred;56.519;13.324;12
+#SE;Skåne
+Knislinge;56.183;14.083;31
+#SE;Uppsala
+Knivsta;59.726;17.788;80
+Knutby;59.909;18.266;7
+#TH;Kanchanaburi
+Ban Wang Khun Knachen;14.467;99.083;9
+#UA;Ivano-Frankivsk
+Knyahynyn;48.936;24.713;166
+Knyazhdvir;48.559;24.924;19
+#UA;Kyiv Oblast
+Knyazhichi;50.463;30.784;52
+Kniazhychi;50.328;30.141;13
+#UA;Poltava
+Knyshivka;50.405;34.119;8
+#US;Alaska
+Knik-Fairview;61.513;-149.600;149
+Knik River;61.460;-148.912;7
+#US;Arkansas
+Bald Knob;35.310;-91.568;29
+Knoxville;35.382;-93.364;7
+#US;California
+Lagunitas-Forest Knolls;38.018;-122.691;18
+Knightsen;37.969;-121.668;16
+Knights Landing;38.800;-121.718;10
+#US;Georgia
+Knoxville;32.724;-83.998;1
+#US;Illinois
+Knoxville;40.908;-90.285;28
+Knollwood;42.286;-87.886;17
+#US;Indiana
+Knox;41.296;-86.625;36
+Knightstown;39.796;-85.526;21
+Knightsville;39.526;-87.113;9
+#US;Iowa
+Knoxville;41.321;-93.109;72
+#US;Kentucky
+Fort Knox;37.891;-85.964;101
+Knottsville;37.772;-86.904;63
+Pine Knot;36.651;-84.439;16
+#US;Missouri
+Knob Noster;38.767;-93.559;28
+Shell Knob;36.635;-93.634;14
+Pilot Knob;37.621;-90.640;7
+#US;New Jersey
+Green Knoll;40.600;-74.612;62
+Cedar Knolls;40.822;-74.449;40
+Leisure Knoll;40.019;-74.292;25
+#US;New Mexico
+Sandia Knolls;35.164;-106.311;12
+#US;New York
+Country Knolls;42.915;-73.805;22
+Seneca Knolls;43.120;-76.286;20
+#US;North Carolina
+Knightdale;35.788;-78.481;143
+Pine Knoll Shores;34.697;-76.813;14
+#US;Ohio
+New Knoxville;40.494;-84.315;9
+#US;Pennsylvania
+Knox;41.235;-79.537;11
+Knoxville;41.957;-77.439;6
+#US;Texas
+Knox City;33.418;-99.819;12
+Knippa;29.295;-99.637;7
+#VN;Lam Dong
+Xã Đạ K'Nàng;11.894;108.135;0
+
+kndhar;Kandahār;AF
+knjh;Ganja;AZ
+kndw;Kindu;CD
+knanga;Kananga;CD
+knanja;Kananga;CD
+knshasa;Kinshasa;CD
+knspsywn shyly;Concepción;CL
+kn ming;Kunming;CN
+kng chiu chhi;Guangzhou;CN
+kndary;Kendari;ID
+kndry andwnzy;Kendari;ID
+knytra;Kenitra;MA
+knma;Kenema;SL

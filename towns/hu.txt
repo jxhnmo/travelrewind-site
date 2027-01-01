@@ -1,0 +1,2205 @@
+#AE;Dubai
+Nadd al Ḩumr;25.201;55.384;136
+Al Hudaiba;25.242;55.278;77
+#AF;Baghlan
+Ḩukūmatī Dahanah-ye Ghōrī;35.906;68.489;33
+#AF;Farah
+Markaz-e Ḩukūmat-e Sulţān-e Bakwāh;32.241;62.949;0
+#AF;Helmand
+Markaz-e Ḩukūmat-e Darwēshān;31.132;64.193;90
+Ḩukūmat-e Nād ‘Alī;31.643;64.240;0
+#AF;Logar
+Ḩukūmatī Azrah;34.174;69.646;125
+#AF;Zabul
+Ḩukūmat-e Shīnkaī;31.983;67.336;0
+#AM;Armavir
+Hushakert;40.083;43.930;10
+#AO;Huíla
+Humpata;-15.010;13.377;0
+Huila;-15.050;13.544;0
+#AR;Catamarca
+Huillapima;-28.726;-65.979;28
+Hualfín;-27.225;-66.833;11
+#AR;Cordoba
+Huinca Renancó;-34.841;-64.375;86
+Huerta Grande;-31.075;-64.491;56
+Villa Huidobro;-34.838;-64.587;52
+Huanchillas;-33.667;-63.636;10
+#AR;Jujuy
+Humahuaca;-23.206;-65.347;114
+#AR;La Pampa
+La Humada;-36.349;-68.014;10
+#AR;Neuquen
+Plaza Huincul;-38.930;-69.208;123
+El Huecú;-37.645;-70.581;14
+#AR;Rio Negro
+Ingeniero Luis A. Huergo;-39.071;-67.238;65
+Dina Huapi;-41.073;-71.165;55
+#AT;Carinthia
+Hüttenberg;46.941;14.550;3
+#AT;Lower Austria
+Hutten;48.179;15.986;15
+Hürm;48.156;15.413;9
+Hundsheim;48.117;16.936;7
+Hüttendorf;48.564;16.539;5
+#AT;Salzburg
+Hüttschlag;47.176;13.232;6
+Hüttau;47.416;13.308;4
+#AT;Styria
+Hub;47.150;15.417;6
+#AU;Australian Capital Territory
+Hughes;-35.333;149.095;29
+#AU;New South Wales
+Hurstville;-33.968;151.101;297
+Hunters Hill;-33.834;151.146;94
+South Hurstville;-33.978;151.106;51
+Hurlstone Park;-33.910;151.129;46
+Mount Hutton;-32.983;151.670;35
+Hunterview;-32.543;151.177;29
+Hurstville Grove;-33.980;151.090;27
+St Huberts Island;-33.496;151.346;11
+Huskisson;-35.040;150.668;9
+Huntleys Cove;-33.838;151.138;8
+Mount Hunter;-34.072;150.638;7
+#AU;Northern Territory
+Humpty Doo;-12.575;131.103;44
+Hugh;-24.294;133.561;9
+#AU;Queensland
+Hughenden;-20.844;144.200;13
+Hunchy;-26.680;152.911;5
+#AU;South Australia
+Huntfield Heights;-35.155;138.514;40
+Port Hughes;-34.083;137.550;6
+#AU;Tasmania
+Huonville;-43.031;147.048;27
+Glen Huon;-43.033;146.967;7
+#AU;Victoria
+Hughesdale;-37.900;145.083;76
+Glen Huntly;-37.892;145.041;49
+Hurstbridge;-37.642;145.194;34
+Huntly;-36.665;144.334;23
+Huntingdale;-37.908;145.108;18
+#AU;Western Australia
+Huntingdale;-32.083;115.966;85
+#BE;Flanders
+Huldenberg;50.789;4.583;91
+Humbeek;50.968;4.380;45
+Hulshout;51.075;4.791;34
+Sint-Huibrechts-Lille;51.223;5.494;34
+Hulste;50.882;3.295;33
+Huizingen;50.746;4.274;32
+Huise;50.901;3.591;18
+Sint-Huibrechts-Hern;50.830;5.449;9
+Hundelgem;50.889;3.751;6
+#BE;Wallonia
+La Hulpe;50.731;4.486;74
+Saint-Hubert;50.027;5.374;55
+Huissignies;50.566;3.756;13
+Huppaye;50.694;4.894;11
+Huccorgne;50.567;5.160;10
+#BO;Chuquisaca Department
+Huayllas;-19.170;-65.326;0
+Huata;-19.017;-65.250;0
+Huajlaya;-20.600;-64.550;0
+#BO;La Paz Department
+Huatajata;-16.209;-68.700;37
+Huarina;-16.191;-68.601;16
+#BO;Oruro
+Huachacalla;-18.793;-68.262;0
+#BR;Piauí
+Hugo Napoleão;-5.989;-42.556;35
+#BR;Rio Grande do Sul
+Hulha Negra;-31.404;-53.869;60
+Humaitá;-27.563;-53.974;47
+Tio Hugo;-28.580;-52.599;33
+#BW;Kgalagadi
+Hukuntsi;-23.999;21.780;52
+#BY;Homyel’ Voblasc’
+Novaya Huta;52.103;30.984;22
+#CA;Alberta
+Huntington Hills;51.117;-114.067;131
+Hudson;53.606;-113.551;20
+#CA;British Columbia
+Huntingdon;49.008;-122.265;12
+Hudson's Hope;56.032;-121.910;8
+#CA;New Brunswick
+Humphrey;46.120;-64.778;82
+Humphreys Mills;46.112;-64.759;48
+#CA;Newfoundland and Labrador
+Humber Arm South;49.009;-58.135;15
+#CA;Nova Scotia
+Hubley;44.673;-63.822;10
+Hubbards;44.642;-64.054;7
+#CA;Ontario
+West Humber-Clairville;43.716;-79.596;333
+Humbermede;43.752;-79.544;155
+Edenbridge-Humber Valley;43.671;-79.522;155
+Humewood-Cedarvale;43.691;-79.428;144
+Humber Summit;43.758;-79.575;124
+Humber Heights-Westmount;43.692;-79.522;109
+Pelmo Park-Humberlea;43.713;-79.528;107
+South Huron;43.317;-81.516;100
+Huron East;43.617;-81.300;93
+Huron Park;43.402;-80.479;66
+Mount Hope Huron Park;43.459;-80.496;50
+#CA;Quebec
+Saint-Hubert;45.500;-73.416;825
+Hull;45.428;-75.711;637
+Hudson;45.450;-74.149;51
+Huntingdon;45.083;-74.166;29
+Huberdeau;45.975;-74.634;9
+#CA;Saskatchewan
+Humboldt;52.200;-105.126;48
+Hudson Bay Park;52.145;-106.689;22
+Hudson Bay;52.850;-102.384;15
+#CH;Appenzell Ausserrhoden
+Hundwil;47.365;9.318;10
+#CH;Bern
+Huttwil;47.115;7.862;46
+#CH;Thurgau
+Hüttwilen;47.607;8.873;14
+Hüttlingen;47.578;8.981;8
+#CH;Zug
+Hünenberg;47.175;8.425;90
+#CH;Zurich
+Adliswil / Hündli-Zopf;47.316;8.519;16
+Geroldswil / Huebwiesen;47.423;8.409;10
+Regensdorf / Hubacher;47.429;8.461;7
+Rümlang / Huebacher;47.446;8.526;7
+Hüntwangen;47.596;8.491;7
+#CI;Sassandra-Marahoue
+Huafla;6.564;-5.800;68
+#CL;Atacama
+Huasco;-28.466;-71.223;90
+#CL;Biobio
+Huepil;-37.239;-71.942;91
+#CL;Coquimbo Region
+Huentelauquén;-31.584;-71.534;13
+#CL;Maule Region
+Hualañe;-34.975;-71.803;56
+#CL;Tarapacá
+Huara;-19.996;-69.772;29
+#CN;
+Hudi;22.482;113.910;19
+#CN;Anhui
+Huaqiao;31.187;118.692;0
+Huolonggang;31.249;118.394;0
+Huangwei;29.689;118.640;0
+Huangtian;29.720;118.644;0
+Huatan;30.329;118.538;0
+Huangcun;30.015;118.404;0
+Huayuanli;29.965;117.015;0
+Huyang;31.386;118.823;0
+Huoli;31.694;118.577;0
+Hule;30.353;118.773;0
+Huhe;31.511;118.590;0
+Huikou;29.818;116.245;0
+Huayang;30.071;118.590;0
+Huangmu;31.077;118.359;0
+Huangcun;30.609;118.327;0
+Huangchi;31.302;118.600;0
+Huanfeng;31.717;118.100;0
+Huagu;30.915;119.295;0
+#CN;Beijing
+Huoxian;39.775;116.784;0
+Huilongguan;40.077;116.335;0
+Huaibei;40.392;116.695;0
+Huaxiang;39.831;116.325;0
+#CN;Chongqing
+Huangsha;30.264;107.376;141
+Huangshui;30.245;108.390;136
+Huilong;29.729;105.863;130
+Huangjia;29.124;108.057;119
+Huangbai;30.913;108.582;109
+Huangxi;29.768;108.600;99
+Huaxing;29.600;106.070;93
+Huangying;29.214;107.685;80
+Huatian;28.954;108.705;64
+Huayan;30.257;105.642;60
+Huatai;31.305;109.652;50
+Huanghe;29.840;108.365;37
+Huxi;29.599;106.306;0
+Huilongba;29.705;106.376;0
+Huangshi;31.000;108.719;0
+Huangjin;30.379;108.002;0
+Huaqiao;30.360;107.695;0
+Huimin;29.616;107.233;0
+#CN;Fujian
+Huotong;26.850;119.418;84
+Huangtian;26.439;118.624;28
+Huai’an Shequ;26.082;119.245;14
+Huokou;26.449;119.272;7
+Hutou;25.230;118.048;0
+Huyuan;26.129;117.770;0
+Huyang;25.406;118.423;0
+Huyang;25.043;116.320;0
+Hushi;25.318;119.088;0
+Hushan;24.470;116.874;0
+Huqiu;25.004;117.989;0
+Hulei;24.795;116.815;0
+Hukeng;24.649;116.946;0
+Huilong;27.481;118.408;0
+Hufang;26.218;117.229;0
+Hucun;26.350;116.846;0
+Huating;25.382;118.888;0
+Huaqiao;27.595;118.717;0
+Huangtan;26.677;117.320;0
+Huangshi;25.378;119.072;0
+Huangqi;26.324;119.884;0
+Huangli;25.912;117.376;0
+Huangfang;26.980;116.879;0
+Huaitu;26.192;116.470;0
+Huainan;25.989;117.729;0
+Huafeng;25.002;117.528;0
+Huanxi;26.174;119.354;0
+Hugang;24.997;116.793;0
+Hulin;25.117;117.549;0
+Hushang;25.247;117.963;0
+Humei;25.795;117.934;0
+Hunan;25.971;119.646;0
+Huangbai;27.187;119.784;0
+Huangbu;26.742;116.653;0
+Huaxing;25.693;117.886;0
+Huada;26.101;119.287;0
+#CN;Gansu
+Huchuan;34.926;106.147;150
+Huangmen;34.845;106.177;122
+Huangchen;33.583;105.602;106
+Huangzhu;33.968;105.683;92
+Huangping;33.322;105.332;89
+Huangqu;40.278;94.703;0
+Huahai;40.303;97.736;0
+Huocheng;38.403;101.055;0
+Huishi;35.692;105.049;0
+Hudong;36.549;106.972;0
+Huazhai;38.622;100.358;0
+Huazhaizi;38.500;101.217;0
+Huazangsi;36.977;103.135;0
+Huancheng;36.576;107.296;0
+Huajialing;35.379;105.009;0
+Huama;33.737;104.540;0
+Huai’an;36.584;107.818;0
+Huaya;33.657;105.653;0
+Hulinjia;35.725;102.938;0
+Huayuan;33.966;103.768;0
+Huangzhawan;40.384;97.063;0
+Huancheng;40.528;95.766;0
+Huangnibao;39.718;98.820;0
+#CN;Guangdong
+Huangtian;22.629;113.839;78
+Huanggang;22.518;114.058;50
+Huangpu;22.715;113.839;50
+Huayu Estate;22.719;113.826;50
+Huaqingbei;22.547;114.087;30
+Huafu;22.555;114.065;21
+Huangmapu;22.670;113.860;21
+Huzhen;23.247;114.150;0
+Huliao;24.358;116.687;0
+Hukou;25.173;114.401;0
+Huilong;24.151;113.927;0
+Hudong;22.818;115.951;0
+Huangtian;23.876;114.987;0
+Huangtian;23.446;112.532;0
+Huangtang;23.692;114.991;0
+Huangqiang;23.151;115.419;0
+Huangpu;22.717;113.337;0
+Huangpo;21.317;110.588;0
+Huangkeng;25.224;114.505;0
+Huangjin;23.994;116.374;0
+Huanghuai;24.468;115.775;0
+Huangge;22.829;113.506;0
+Huangcun;23.835;115.226;0
+Huangbei;24.411;115.738;0
+Huangjiang;22.916;114.004;0
+Huangling;21.834;111.154;0
+Huashi;22.766;111.685;0
+Huodao;22.866;112.410;0
+Huilong;22.929;112.629;0
+Huangbu;22.754;114.957;0
+Huangpu;23.109;113.457;0
+Huadong;23.436;113.323;0
+Huashan;23.450;113.268;0
+Huanggang;24.133;113.499;0
+Huangqi;24.168;114.222;0
+Huangsha;24.171;114.844;0
+Huangkeng;25.058;113.819;0
+Huangpu;25.432;113.174;0
+Huangshe;24.807;115.837;0
+Huilong;24.370;115.526;0
+Huangshi;24.340;115.262;0
+Huangbu;23.980;115.300;0
+Huizhai;23.487;116.003;0
+Huahu;23.032;116.352;0
+Huilong;23.187;111.690;0
+Huangben;24.693;112.685;0
+Huguang;21.126;110.289;0
+Huanshi;22.594;113.067;0
+Huicheng;22.526;113.030;0
+Huanggang;23.075;112.510;0
+Huihuan;23.033;114.367;0
+Huaping;25.013;113.573;0
+Huangshi;23.210;113.263;0
+Huadi;23.098;113.222;0
+Huangcun;23.129;113.408;0
+Huangca;24.172;114.224;0
+Huanghua;24.209;112.901;0
+Hualong;23.045;113.449;0
+Huancheng;22.472;113.373;0
+#CN;Guizhou
+Huaqiu;28.117;106.602;12
+Huanglian;28.488;107.008;0
+Huaping;28.039;107.793;0
+Huangtu;28.704;108.264;0
+Huangdu;28.403;107.744;0
+Huangban;28.254;109.160;0
+Huangyang;28.297;107.075;0
+#CN;Hainan
+Huiwen;19.463;110.725;0
+Huangzhu;19.479;110.439;0
+Huangliu;18.503;108.789;0
+Huishan;19.069;110.261;0
+Huangtong;19.835;109.844;0
+#CN;Hebei
+Huolu;38.083;114.323;0
+Huangbizhuang;38.250;114.313;0
+Huapi;38.312;114.556;0
+Huailai;40.404;115.519;0
+Huai’an;40.680;114.377;0
+Huanghua;38.372;117.348;0
+#CN;Heilongjiang
+Huachuan;47.022;130.711;0
+Huyuan;51.752;123.566;0
+Huoshishan;46.500;125.675;0
+Huolongmen;49.802;125.778;0
+Huma;51.727;126.651;0
+Hujil Tohom;46.448;124.133;0
+Huifa;45.791;128.664;0
+Huamin;47.123;123.453;0
+Hualin;44.683;129.675;0
+Huayuan;46.977;124.910;0
+Huiqi;47.059;126.670;0
+Huojian;46.754;126.502;0
+Huaguang;47.523;126.421;0
+Huanshan;47.724;130.646;0
+Huashan;46.227;127.366;0
+Huansheng;46.812;127.321;0
+Hujia;49.094;129.453;0
+Huochezhan;44.404;84.896;0
+Hulin;45.765;132.960;0
+#CN;Henan
+Huaibin;32.467;115.412;0
+Huojia;35.265;113.651;0
+Huixian;35.458;113.797;0
+Huangludian;33.256;112.636;0
+Huangdao;34.068;113.159;0
+Huaiyang;33.750;114.879;0
+Huaihelu;34.711;113.630;0
+Huangshankou;33.041;113.317;0
+Huaishu;33.251;113.725;0
+Huangdimiao;33.768;113.986;0
+Huancheng;33.015;112.539;0
+Huayuan;32.722;113.320;0
+Huanghou;33.480;112.757;0
+Hubin;34.783;111.194;0
+Huiji;34.868;113.633;0
+#CN;Hubei
+Huoshaoping;30.507;110.727;0
+Huolongping;29.837;108.724;0
+Hujiaying;32.780;110.256;0
+Hujiagou;29.574;109.323;0
+Huji;31.433;112.315;0
+Huilongshan;30.618;114.977;0
+Huchang;30.377;113.301;0
+Huayuan;31.314;114.018;0
+Huarong;30.533;114.733;0
+Huaqiao;30.013;115.717;0
+Huaping;30.443;109.988;0
+Huangzhan;31.579;114.498;0
+Huangtugang;31.384;115.076;0
+Huangtan;30.904;113.571;0
+Huangtan;30.661;113.085;0
+Huangshapu;29.742;114.680;0
+Huangsangkou;30.014;115.328;0
+Huanglong;31.974;112.456;0
+Huangjindong;29.952;109.077;0
+Huangji;32.311;112.133;0
+Huanghua;30.860;111.378;0
+Huandiqiao;30.209;114.823;0
+Hualongyan;32.063;110.544;0
+Huaihe;32.346;113.588;0
+Huaguo;32.643;110.674;0
+Huiwan;32.141;109.816;0
+Huopai;32.163;112.127;0
+Hujindian;31.072;113.658;0
+Huaxi;31.199;113.859;0
+Huangxiekou;30.033;112.853;0
+Hualinsi;31.004;111.610;0
+Huya;30.571;111.395;0
+Huashan;30.543;114.514;0
+Huangbao;31.827;111.340;0
+Huangjiakou;30.069;113.550;0
+Huilong;30.509;113.512;0
+Hushi;30.776;113.385;0
+Huzhen;30.890;113.767;0
+Huangliang;31.264;110.826;0
+Huanglong;32.683;110.565;0
+Hubeikou;33.201;109.568;0
+Huangmei;30.079;115.939;0
+Huajiahe;31.462;114.529;0
+#CN;Hunan
+Huangqiao;27.022;110.841;26
+Huaqiao;27.708;110.142;22
+Huangtukuang;26.915;110.408;20
+Huomachong;27.883;110.230;19
+Huanglong;26.541;110.934;19
+Huangmaoyuan;27.404;110.475;19
+Huangxikou;27.719;110.385;18
+Huangjinjing;27.586;110.891;17
+Huayuan;26.914;110.536;15
+Huangjin Yaozuxiang;26.420;110.555;8
+Huangjin’ao;27.653;109.949;8
+Huochang;28.929;110.545;0
+Hulu;28.543;109.758;0
+Hukou;26.606;113.652;0
+Huitang;27.990;112.330;0
+Huishangang;28.289;112.239;0
+Huayuan;28.588;109.476;0
+Huangtudian;28.733;111.681;0
+Huangshi;29.182;111.195;0
+Huangrangping;28.683;111.000;0
+Huangjindong;28.652;114.055;0
+Huangcai;28.157;112.121;0
+Huaminglou;28.053;112.614;0
+Huage;29.298;112.658;0
+Huangzhuzhou;29.117;112.085;0
+Huolianpo;29.884;111.453;0
+Huangjiapu;29.113;111.288;0
+Huilongan;28.889;110.182;0
+Huxingshan;27.549;110.697;0
+Huanxi;26.564;113.601;0
+Huju;26.916;113.390;0
+Huiyuan;25.378;112.094;0
+Huangtang;26.039;112.035;0
+Huochiyu;29.463;110.472;0
+Hucheng;29.042;111.686;0
+Hucheng;29.045;111.659;0
+Huoluping;28.143;109.511;0
+#CN;Inner Mongolia
+Suqin Huimin;50.456;119.772;0
+Hujigou;40.843;110.069;0
+Har Huxu;40.974;110.918;0
+Bayart Huxu;45.100;120.350;0
+Bayan Huxu;45.150;121.400;0
+Bayan Huxu;44.883;117.483;0
+Huo’erqi;48.338;123.326;0
+Hulun;48.649;116.945;0
+Jibu Hulangtu;48.966;117.760;0
+Huangyangcheng;41.432;112.384;0
+Huashanzi;41.627;112.272;0
+Danglang Hudong;41.675;112.911;0
+Hayan Hudong;41.446;113.303;0
+Huanghuatala;42.657;120.777;0
+#CN;Jiangsu
+Huayuan;34.075;119.450;0
+Huaguoshan;34.642;119.233;0
+Huzhuang;32.352;120.021;0
+Huji;32.517;120.383;0
+Huifeng;31.785;121.633;0
+Hudai;31.549;120.119;0
+Huazhuang;31.483;120.343;0
+Huashi;31.834;120.463;0
+Huaqiao;31.302;121.085;0
+Huangtu;31.874;120.036;0
+Huangtang;31.784;119.689;0
+Huangqiao;32.241;120.233;0
+Huangli;31.636;119.712;0
+Huangjing;31.652;121.105;0
+Huolong;32.056;121.271;0
+Huiping;31.764;121.778;0
+Huangdai;31.436;120.556;0
+Huying;33.072;119.445;0
+Huagang;32.610;119.863;0
+Huayang;31.952;119.163;0
+Hutang;31.716;119.945;0
+Huanghuatang;32.913;118.780;0
+#CN;Jiangxi
+Hukou;29.743;116.224;0
+Hushan;28.068;115.004;0
+Huping;27.193;115.748;0
+Hukeng;27.473;114.308;0
+Huibu;28.726;115.182;0
+Huibu;28.294;115.252;0
+Hufang;28.162;117.550;0
+Huaqiao;28.516;117.043;0
+Huaqiao;28.535;114.959;0
+Huangling;29.800;116.565;0
+Huangtugang;27.895;115.228;0
+Huangtan;29.522;117.078;0
+Huangshi;26.242;115.934;0
+Huangsha;28.923;114.671;0
+Huanggang;28.861;114.764;0
+Huangshagang;28.316;115.368;0
+Huangmao;28.108;114.073;0
+Huangjinbu;28.479;116.803;0
+Huanggang;28.483;114.544;0
+Huanggang;29.156;117.003;0
+Huangbei;27.302;116.124;0
+Huangbei;26.692;115.849;0
+Huang’ao;28.980;114.806;0
+Huaizhong;27.088;114.360;0
+Huating;28.434;117.442;0
+Huqiao;28.548;118.158;0
+Hufeng;28.590;118.191;0
+Hualingang;28.706;116.693;0
+Huangcheng;28.360;115.562;0
+Huangma;28.352;116.012;0
+Huangxi;28.334;116.877;0
+Huangzhuang;28.477;116.952;0
+Hutang;28.324;115.612;0
+Huxu;28.177;116.574;0
+Huatanshan;28.711;117.815;0
+Huanggu;28.581;117.981;0
+Huangshaling;28.244;117.953;0
+Huacun;28.588;118.295;0
+Huanggangshan;28.011;117.741;0
+Huyunxiang;28.793;116.810;0
+Huanghua;29.863;116.595;0
+Huangcun;29.771;116.320;0
+Huangbai;25.955;116.006;0
+Hualin;29.369;115.951;0
+Huanglin;25.918;115.621;0
+Hushan;25.067;115.109;0
+Hushang;27.265;114.048;0
+Huze;27.866;114.751;0
+Huayun;27.576;114.135;0
+Hutian;27.823;114.347;0
+Huwan;27.921;116.548;0
+Huanglong;29.028;114.032;0
+Huangjin;29.777;115.482;0
+Huayuan;29.596;115.321;0
+Huitong;26.528;116.103;0
+Huichang;25.601;115.778;0
+Huangqiao;27.317;115.044;0
+#CN;Jilin
+Hulitu;45.950;121.867;0
+Huayuankou;42.287;127.063;0
+Huashu;41.991;127.217;0
+Huashan;41.884;126.866;0
+Huadian;41.299;125.777;0
+Huangni;42.556;127.296;0
+Hulutao;41.793;125.940;0
+#CN;Liaoning
+Huzhuang;40.716;122.540;0
+Huangtuling;40.413;122.791;0
+Huangdi;40.235;120.266;0
+#CN;Ningxia
+Huangyangtan;38.250;105.983;40
+Huamachi;37.785;107.403;0
+Huangduobu;36.307;106.066;0
+#CN;Qinghai
+Huashixia;35.117;98.800;0
+Huanghe;34.567;98.317;0
+Huangyuan Chengguanzhen;36.687;101.271;0
+Huangnaihai;35.616;102.005;0
+Huangjiazhai;36.868;101.713;0
+Huangcheng;37.609;101.201;0
+#CN;Shaanxi
+Huoshaodian;33.542;106.920;0
+Hujiaba;32.978;106.469;0
+Huayang;34.416;109.994;0
+Huazhou;34.515;109.758;0
+Huangsha;33.133;106.787;0
+Huangbayi;32.755;106.127;0
+Huaiya;34.208;107.873;0
+Huangliang;34.093;108.895;0
+Hujiamiao;34.958;108.419;0
+Huaxu;34.225;109.182;0
+Huazhu;34.786;109.196;0
+Hujiaying;33.024;107.024;0
+Huangbao;35.004;109.025;0
+#CN;Shandong
+Huili;37.333;121.318;0
+Huangshanguan;37.544;120.276;0
+Hushan;36.953;122.235;0
+Huancuilou;37.500;122.114;0
+Huangguan;37.443;122.147;0
+#CN;Shanghai
+Huating;31.462;121.237;0
+Huangdu;31.277;121.208;0
+Huamu;31.211;121.544;0
+Huacao;31.207;121.287;0
+Huaxin;31.247;121.218;0
+#CN;Shanxi
+Huyu;39.201;113.103;0
+Hubei;38.998;112.011;0
+Huangzhai;38.075;112.659;0
+Huanghuatan;39.654;113.842;0
+Huaidao;38.678;112.241;0
+Huabeitun;38.699;112.101;0
+Huquan;39.795;114.183;0
+#CN;Sichuan
+Huili Chengguanzhen;26.663;102.244;0
+Huidong;26.637;102.576;0
+Huagai;31.546;104.555;0
+Huohua;30.759;106.059;0
+Huangmao;32.092;106.397;0
+Huangyang;32.239;106.369;0
+Hualong;32.129;106.463;0
+#CN;Tianjin
+Huantuo;39.226;117.324;66
+Huangcaotuo;39.179;117.322;32
+Huangzhuang;39.482;117.514;31
+Huangzhuang;39.343;117.055;29
+Huangzhuang;39.315;117.053;29
+Huozhuangzi;39.291;117.314;24
+Huogezhuang;39.744;117.368;15
+Huayuandao;39.148;117.142;0
+Huaming;39.162;117.312;0
+#CN;Xinjiang
+Hutubi;44.190;86.900;0
+Huiyuan;43.957;80.850;0
+Huanggong;44.583;84.770;0
+Hujirti Mongolzuxiang;46.370;83.837;0
+Huoche Xizhan;43.871;87.420;0
+Hujirti;43.227;81.892;0
+#CN;Yunnan
+Huize;26.416;103.293;0
+Huiyi;28.617;104.217;0
+Huaxijie;24.075;103.014;0
+Huacheng;24.789;102.806;0
+Huichang;24.741;102.595;0
+Huayue;24.621;102.752;0
+Huakoulongtan;24.501;103.413;0
+Huanggexi;27.854;103.861;0
+Huangjingba;28.014;103.999;0
+#CN;Zhejiang
+Huzhen;29.065;119.292;0
+Huzhen;28.808;120.253;0
+Huxiaoqiao;30.670;121.157;0
+Huxi;29.179;120.391;0
+Huaqiao;28.923;121.477;0
+Huangze;29.579;120.924;0
+Huangwan;30.367;120.795;0
+Huangtan;29.296;121.358;0
+Huangshan;29.573;120.325;0
+Huangnan;28.529;120.681;0
+Huanghu;30.450;119.807;0
+Huangcun;28.511;120.049;0
+Huabu;29.018;118.348;0
+Huangyang;28.296;120.351;0
+Huatan;28.263;120.816;0
+Huwu;28.398;121.204;0
+Huaniao;30.850;122.691;0
+Huangwu;29.085;121.166;0
+Huangzhai;29.449;119.996;0
+Huyuan;29.814;119.944;0
+Huanshan;29.931;119.925;0
+Huipinggeng;29.250;118.854;0
+Huangliao;27.946;119.886;0
+Huangqiao;27.779;119.797;0
+Huangtian;27.766;118.933;0
+Huangtianfan;29.167;120.136;0
+Huaxi;29.195;120.159;0
+Huailu;29.343;120.382;0
+Huaikan;31.071;119.681;0
+Huanggu;29.281;118.561;0
+Huajie;28.923;119.968;0
+Huangjiabu;30.144;120.956;0
+Huashe;30.113;120.482;0
+Hutang;30.075;120.421;0
+Huimin;30.839;120.970;0
+Huyuan;28.606;120.202;0
+Huixi;28.960;121.211;0
+#CZ;Central Bohemia
+Husinec;50.174;14.375;16
+Hudlice;49.961;13.971;12
+#CZ;Moravian-Silesian Region
+Hukvaldy;49.624;18.222;19
+#CZ;Olomouc Region
+Hustopeče Nad Bečvou;49.531;17.870;17
+Huzová;49.820;17.298;6
+#CZ;South Bohemian Region
+Husinec;49.055;13.987;13
+#CZ;South Moravian
+Hustopeče;48.941;16.738;64
+#CZ;Vysocina
+Humpolec;49.542;15.359;115
+#CZ;Zlín
+Hulín;49.317;17.464;64
+Huslenky;49.303;18.091;22
+Hutisko-Solanec;49.429;18.218;20
+Huštěnovice;49.108;17.464;10
+#CZ;Ústí nad Labem Region
+Huntířov;50.789;14.303;7
+#DE;Baden-Wurttemberg
+Hüfingen;47.925;8.488;77
+Hüttlingen;48.893;10.101;57
+Hügelsheim;48.800;8.117;47
+Hülben;48.520;9.408;29
+Hüffenhardt;49.292;9.082;21
+Gutenzell-Hürbel;48.117;9.983;19
+Hüttisheim;48.280;9.942;14
+#DE;Bavaria
+Hutthurm;48.673;13.471;60
+Hunderdorf;48.892;12.674;34
+Huglfing;47.767;11.167;25
+Huisheim;48.825;10.703;17
+Hurlach;48.118;10.811;16
+Hunding;48.842;13.177;12
+Hunderdorf;48.950;12.733;0
+#DE;Hamburg
+Hummelsbüttel;53.648;10.041;174
+#DE;Hesse
+Hungen;50.474;8.893;46
+#DE;Lower Saxony
+Husum;52.567;9.250;23
+Hüpede;52.244;9.734;13
+Hülsede;52.250;9.361;11
+Hüde;52.495;8.360;11
+Hüven;52.786;7.552;6
+#DE;Mecklenburg-Vorpommern
+Nossentiner Hütte;53.534;12.424;7
+#DE;North Rhine-Westphalia
+Huckarde;51.532;7.415;168
+Humboldtkolonie;50.932;6.995;151
+Hüllhorst;52.275;8.669;138
+Hünxe;51.634;6.697;137
+Kurl-Husen;51.556;7.595;72
+Hücheln;50.927;6.804;40
+Hülsten;51.810;7.092;7
+#DE;Rheinland-Pfalz
+Hütschenhausen;49.417;7.483;40
+Hundsangen;50.450;7.983;21
+Offenbach-Hundheim;49.617;7.551;13
+Hüffelsheim;49.817;7.800;13
+Hupperath;50.000;6.833;6
+Hüffler;49.500;7.383;6
+Hümmel;50.467;6.783;6
+Hübingen;50.359;7.846;6
+Hundsdorf;50.470;7.702;4
+Hundsbach;49.717;7.550;4
+Hüblingen;50.567;8.083;3
+Wilzenberg-Hußweiler;49.700;7.217;3
+Hunzel;50.249;7.837;3
+Hungenroth;50.133;7.600;3
+Hütterscheid;50.000;6.383;2
+Hütten;50.017;6.250;1
+#DE;Saxony
+Huska;51.135;14.313;6
+#DE;Saxony-Anhalt
+Hüttenrode;51.769;10.904;12
+#DE;Schleswig-Holstein
+Hürup;54.750;9.533;12
+Humptrup;54.867;8.867;8
+Hüttblek;53.839;10.072;4
+Huje;53.977;9.434;3
+Hummelfeld;54.462;9.718;3
+Hütten;54.437;9.720;2
+Hude;54.383;9.217;2
+Husby;54.767;9.583;0
+Hüsby;54.498;9.485;0
+#DE;Thuringia
+Hundeshagen;51.433;10.283;13
+Hummelshain;50.767;11.633;6
+Hümpfershausen;50.667;10.233;5
+Hundhaupten;50.833;11.983;4
+#DK;Capital Region
+Humlebæk;55.962;12.534;90
+Hundested;55.964;11.850;86
+#DK;North Denmark
+Hurup;56.749;8.420;28
+#DK;South Denmark
+Humble;54.830;10.700;6
+#EC;El Oro
+Huertas;-3.607;-79.632;0
+#EC;Morona-Santiago Province
+Huambi;-2.537;-78.163;0
+Huamboya;-1.946;-77.991;0
+#EE;Lääne
+Hullo;58.990;23.244;1
+#EE;Lääne-Virumaa
+Hulja;59.352;26.214;6
+#ES;Andalusia
+Huércal de Almería;36.885;-2.438;149
+Huétor Vega;37.145;-3.570;113
+Huétor-Tájar;37.198;-4.047;91
+Huéscar;37.811;-2.541;74
+Huelma;37.648;-3.460;62
+Huévar del Aljarafe;37.355;-6.277;34
+Humilladero;37.114;-4.703;28
+Huesa;37.764;-3.076;25
+Huerta Nueva;36.753;-4.418;20
+Huétor Santillán;37.221;-3.516;17
+Huéneja;37.177;-2.950;12
+Ventas de Huelma;37.068;-3.820;7
+Huécija;36.968;-2.609;6
+Huélago;37.420;-3.262;5
+#ES;Aragon
+Cuarte de Huerva;41.595;-0.933;29
+María de Huerva;41.539;-0.996;26
+Villanueva del Huerva;41.353;-1.036;6
+Casbas de Huesca;42.156;-0.140;3
+Huerto;41.931;-0.167;3
+Villarreal de Huerva;41.190;-1.290;2
+Huesa del Común;41.011;-0.919;1
+Ferreruela de Huerva;41.063;-1.234;1
+#ES;Castille and León
+Huerta del Rey;41.839;-3.348;12
+Boca de Huérgano;42.973;-4.924;6
+Santa María de Huerta;41.267;-2.167;4
+Husillos;42.091;-4.527;2
+Humada;42.667;-4.083;2
+Huerta de Arriba;42.117;-3.082;2
+Huérmeces;42.523;-3.771;1
+Berrocal de Huebra;40.719;-6.001;1
+Hurtumpascual;40.692;-5.114;1
+Hurones;42.406;-3.616;1
+Nogal de las Huertas;42.393;-4.642;1
+Huerta;40.968;-5.468;0
+#ES;Castille-La Mancha
+Huete;40.145;-2.690;21
+Huerta de Valdecarábanos;39.863;-3.613;17
+Humanes;40.826;-3.153;13
+Huecas;40.012;-4.195;5
+Villar del Humo;39.867;-1.633;4
+Huerta del Marquesado;40.150;-1.683;2
+Huerta de la Obispalía;39.989;-2.479;2
+Hueva;40.462;-2.960;1
+Huélamo;40.277;-1.810;1
+Huérguina;40.033;-1.600;1
+Huertahernando;40.823;-2.287;1
+Huelves;40.043;-2.884;1
+Huérmeces del Cerro;41.053;-2.797;1
+#ES;Extremadura
+Casares de las Hurdes;40.433;-6.283;6
+Huélaga;40.056;-6.616;2
+#ES;La Rioja
+Huércanos;42.428;-2.696;9
+#ES;Madrid
+Humanes de Madrid;40.250;-3.831;181
+Los Hueros;40.444;-3.350;22
+Los Santos de la Humosa;40.500;-3.253;15
+#ES;Navarre
+Huarte;42.830;-1.591;39
+#FI;Kanta-Häme
+Humppila;60.933;23.367;21
+#FI;Pirkanmaa
+Huikas;61.498;23.838;12
+#FI;Satakunta
+Huittinen;61.183;22.700;96
+#FI;Southwest Finland
+Huhkola;60.428;22.337;10
+#FI;Uusimaa
+Pikku-Huopalahti;60.205;24.895;67
+#FR;Auvergne-Rhône-Alpes
+Huriel;46.373;2.477;24
+Huez;45.082;6.059;18
+#FR;Bourgogne-Franche-Comté
+Hurigny;46.347;4.797;15
+#FR;Brittany
+Huelgoat;48.364;-3.746;18
+#FR;Centre-Val de Loire
+Huisseau-sur-Cosson;47.593;1.453;20
+Huisseau-sur-Mauves;47.893;1.703;17
+Huismes;47.233;0.251;15
+Chevillon-sur-Huillard;47.962;2.626;12
+#FR;Grand Est
+Huningue;47.605;7.578;64
+Hussigny-Godbrange;49.494;5.867;32
+Huttenheim;48.359;7.578;22
+Hundling;49.109;6.980;14
+Husseren-Wesserling;47.884;6.990;10
+Humbécourt;48.583;4.903;6
+Humes-Jorquenay;47.900;5.283;6
+Hunting;49.415;6.326;6
+Hunawihr;48.180;7.311;5
+#FR;Hauts-de-France
+Hulluch;50.490;2.812;30
+Huby-Saint-Leu;50.382;2.038;10
+Huppy;50.025;1.764;7
+Huchenneville;50.051;1.800;7
+Monchy-Humières;49.471;2.749;6
+Hucqueliers;50.568;1.906;6
+#FR;Normandy
+Port-en-Bessin-Huppain;49.345;-0.756;20
+Condé-sur-Huisne;48.381;0.851;12
+Huest;49.039;1.205;8
+Hudimesnil;48.863;-1.493;7
+Mauves-sur-Huisne;48.451;0.620;7
+#FR;Pays de la Loire
+La Chapelle-Huon;47.857;0.744;6
+Sceaux-sur-Huisne;48.105;0.584;6
+#FR;Provence-Alpes-Côte d'Azur
+La Penne-sur-Huveaune;43.282;5.516;63
+#FR;Île-de-France
+Marolles-en-Hurepoix;48.562;2.299;49
+#GB;England
+Hunts Cross;53.356;-2.866;157
+Little Hulton;53.533;-2.417;135
+Chafford Hundred;51.489;0.294;135
+Hurstpierpoint;50.934;-0.180;127
+Barton upon Humber;53.689;-0.444;111
+Hunstanton;52.950;0.500;93
+Hulme;53.466;-2.249;89
+Humberston;53.530;-0.025;82
+Hungerford;51.415;-1.516;51
+Hunmanby;54.180;-0.320;31
+Barrow upon Humber;53.675;-0.381;28
+Huncote;52.573;-1.236;18
+Hurst;51.458;-0.852;14
+Hunwick;54.688;-1.705;12
+Huntspill;51.206;-2.987;11
+Huntley;51.872;-2.401;11
+Hugh Town;49.914;-6.311;11
+Husbands Bosworth;52.452;-1.056;10
+Sheriff Hutton;54.089;-1.006;10
+Hullavington;51.538;-2.152;9
+East Huntspill;51.202;-2.940;8
+Hundon;52.110;0.536;8
+Hurstbourne Tarrant;51.276;-1.453;7
+Humshaugh;55.038;-2.128;6
+Huttoft;53.267;0.268;6
+Hutton;53.967;-0.433;6
+Husthwaite;54.170;-1.209;4
+Husborne Crawley;52.016;-0.611;2
+Hutton Magna;54.510;-1.806;0
+Hutton;51.324;-2.930;0
+Hurworth;54.490;-1.533;0
+Hurley;51.546;-0.809;0
+Huntington;54.000;-1.050;0
+Humbleton;53.783;-0.150;0
+Humber;52.200;-2.667;0
+Huish;51.371;-1.793;0
+Huttons Ambo;54.103;-0.847;0
+#GB;Scotland
+Huntly;57.447;-2.786;46
+#GB;Wales
+Hundleton;51.667;-4.949;4
+#GT;Huehuetenango
+Concepción Huista;15.624;-91.665;89
+San Antonio Huista;15.650;-91.772;57
+Santa Ana Huista;15.681;-91.820;20
+San Sebastián Huehuetenango;15.388;-91.615;13
+#GT;Quetzaltenango
+Huitán;15.049;-91.639;100
+#GT;Zacapa
+Huité;14.928;-89.716;27
+#HK;Kowloon City
+Hung Hom;22.307;114.185;138
+Hung Hom Estate;22.308;114.189;67
+#HK;Wong Tai Sin District
+Choi Hung;22.335;114.206;148
+#HK;Yuen Long
+Hung Shui Kiu;22.432;113.988;119
+#HN;Comayagua Department
+Humuya;14.250;-87.667;13
+#HR;Krapina-Zagorje
+Hum na Sutli;46.211;15.691;10
+#HR;Sisak-Moslavina
+Husain;45.474;16.813;8
+#HU;Nógrád
+Hugyag;48.089;19.431;9
+#ID;East Nusa Tenggara
+Huilelot;-10.190;123.442;0
+Hueknutu;-9.858;124.022;0
+Huelkail;-9.624;124.002;0
+Huineno;-9.737;124.220;0
+#ID;North Kalimantan
+Kayan Hulu;3.826;115.867;0
+#ID;Riau
+Bagan Hulu Baru;2.149;100.807;0
+#ID;West Java
+Hujungtiwu;-7.096;108.274;0
+#IL;Central District
+H̱ulda;31.832;34.882;13
+#IL;Northern District
+Ḥurfeish;33.018;35.348;69
+Ḥuseinīya;32.900;35.321;8
+H̱ulata;33.051;35.609;7
+Hukok;32.879;35.496;6
+#IN;Haryana
+Hui;28.540;75.981;16
+#IN;Karnataka
+Huliyār;13.584;76.542;143
+Hunasamaranahalli;13.144;77.617;134
+#IN;Punjab
+Bal Hukmi;31.123;75.439;5
+#IN;Tamil Nadu
+Hulikal;11.321;76.773;130
+#IR;Ardabil Province
+Ḩūr;38.202;48.653;32
+#IR;Chaharmahal and Bakhtiari
+Hūreh;32.561;50.853;25
+#IR;East Azerbaijan
+Ḩūrī;37.544;46.051;7
+#IR;Isfahan
+Hūyeh;32.584;51.523;27
+#IR;Kerman
+Hūtak;30.578;56.930;34
+#IR;Sistan and Baluchestan
+Hūshak;27.403;62.301;36
+#JO;Karak
+Al Ḩusaynīyah;31.026;35.723;0
+#JO;Ma’an
+Al Ḩusaynīyah;30.595;35.797;0
+#JP;Tokyo
+Hutami;27.083;142.201;9
+#KP;Chagang
+Hŭngju-dong;40.996;126.548;0
+#KY;
+Hutland;19.349;-81.213;100
+#LA;Houaphan
+Huameung;20.149;103.859;0
+#LU;Esch-sur-Alzette
+Huncherange;49.517;6.065;7
+#LU;Mersch
+Hunsdorf;49.697;6.132;6
+#MD;Cahul
+Huluboaia;46.066;28.333;6
+#MD;Chișinău Municipality
+Hulboaca;47.119;28.798;18
+#MD;Transnistria
+Blijnii Hutor;46.888;29.647;73
+#MN;Arkhangai Province
+Hunt;47.867;99.467;0
+Hujirt;48.882;101.240;0
+#MN;Bulgan
+Hutag;49.395;102.693;46
+Hüremt;48.663;102.623;0
+#MN;Central Aimak
+Hujirt;46.600;104.583;0
+#MN;Dzabkhan
+Hungiy;48.517;94.294;0
+#MN;East Aimak
+Hulstay;48.433;114.867;0
+#MN;Selenge Province
+Huurch;50.104;105.420;0
+Hushaat;49.500;105.617;0
+#MN;Övörhangay
+Hüremt;46.302;102.446;0
+#MU;Grand Port
+Saint Hubert;-20.364;57.638;42
+#MU;Rodrigues
+Baie aux Huîtres;-19.694;63.408;25
+#MV;Kaafu Atoll
+Hulhumale;4.212;73.540;50
+#MX;Aguascalientes
+Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento];21.831;-102.750;20
+Santa Rosa (El Huizache);21.935;-102.022;10
+#MX;Chiapas
+Huehuetán;15.020;-92.383;78
+Huehuetán Estación FFCC;15.011;-92.407;63
+Huitiupán;17.172;-92.685;29
+Huixtán;16.711;-92.454;17
+San Pablo Huacano;17.196;-93.207;14
+Huizachal;16.051;-93.800;14
+Nuevo Huixtán;16.156;-91.413;9
+Huanal;17.306;-92.723;9
+San José el Hueyate (Barra de San José);14.919;-92.623;8
+Huanacastal;16.145;-93.833;6
+Huapaque 1ra. Sección (Huapacón);17.747;-93.258;6
+Asunción Huitiupan;17.228;-92.573;6
+Los Hules;14.850;-92.191;5
+#MX;Chihuahua
+Mesa del Huracán;29.668;-108.251;11
+Huejotitán;27.056;-106.178;2
+#MX;Coahuila
+Huachichil;25.211;-100.826;16
+#MX;Durango
+El Huarache (El Guarache);25.520;-103.487;27
+Huitrón;25.857;-103.348;15
+Huazamota;22.525;-104.497;9
+#MX;Guanajuato
+Huanímaro;20.368;-101.499;55
+Santo Tomás Huatzindeo;20.222;-100.921;20
+Huitzatarito;20.498;-101.567;19
+El Huizache;20.419;-100.960;19
+Las Huertas Tercera Sección;20.653;-101.393;13
+La Huerta;20.822;-100.830;9
+San Pedro del Monte (La Huizachera);21.031;-101.715;9
+La Huerta;21.424;-101.192;8
+La Huerta;20.481;-100.932;7
+Huapango;20.365;-100.683;6
+El Huizache;21.586;-101.154;6
+La Huerta;20.982;-100.404;6
+La Huerta;20.196;-100.403;5
+#MX;Guerrero
+Huamuxtitlán;17.802;-98.564;61
+Huitziltepec;17.756;-99.479;45
+Huixtepec;16.655;-98.305;34
+Huamuchapa;16.945;-99.317;28
+Huehuetán;16.636;-98.559;19
+San Antonio de las Huertas;18.282;-100.518;18
+Hueycantenango;17.449;-99.024;18
+Hueyitlalpan;17.675;-99.296;16
+San Pedro Huitzapula Norte (Huitzapula Norte);17.426;-98.806;13
+Huajojutla (El Azul);18.579;-99.573;9
+Huexoapa (San Juan Huexoapa);17.250;-98.414;9
+Huixtac;18.460;-99.658;8
+Huiztlatzala;17.393;-98.770;8
+Huerta Vieja;17.680;-99.944;7
+Huautla;17.853;-100.103;6
+Huamuchititán (El Huamuchito);16.747;-98.956;6
+Huehuetepec;17.268;-98.591;5
+Huixolotepec (Huitzolotepec);17.368;-98.908;5
+Huitzacotla;17.559;-98.906;5
+#MX;Hidalgo
+Huichapan;20.376;-99.649;91
+Santa Ana Hueytlalpan;20.171;-98.310;57
+Huitel;20.165;-99.274;54
+Huitzila;19.812;-98.956;52
+San Pedro Huaquilpan;19.991;-98.868;45
+Huitzitzilingo;21.173;-98.656;39
+Huautla;21.031;-98.287;38
+Huehuetla;20.461;-98.077;28
+El Huaxtho;20.234;-98.962;28
+El Huixmí;20.076;-98.820;26
+Hueyapa;21.085;-98.689;15
+Huitepec;21.055;-98.723;14
+San Juan Hueyapan;20.030;-98.282;13
+Hualula;20.709;-98.836;10
+Hueyapita;20.071;-98.242;9
+Colonia Huitexcalco;20.264;-99.277;9
+Huazalingo;20.981;-98.508;8
+La Huapilla;20.422;-99.373;6
+Huitzotlaco;21.041;-98.377;6
+Huazalinguillo;20.991;-98.247;5
+Huasca de Ocampo;20.204;-98.576;5
+Hueynali;21.148;-98.456;5
+#MX;Jalisco
+La Huerta;19.484;-104.642;79
+Huejuquilla el Alto;22.628;-103.893;48
+Huejúcar;22.359;-103.211;36
+Huaxtla;20.732;-103.662;20
+Huáscato;20.480;-102.247;16
+Huejotitán;20.354;-103.489;11
+Huejotitlán;21.391;-102.637;9
+Huisquilco;21.136;-102.981;9
+San Miguel (San Miguel Huaixtita);22.070;-104.321;5
+Colonia Cuisillos (Huaxtla de Orendain);20.724;-103.655;5
+#MX;Michoacán
+La Huacana;18.962;-101.808;94
+Huandacareo;19.989;-101.276;67
+Huáncito;19.849;-102.068;37
+San José Huipana;20.279;-101.469;34
+Huiramba;19.546;-101.437;30
+Santa María Huiramangaro (San Juan Tumbio);19.513;-101.765;26
+Huaniqueo de Morales;19.899;-101.505;26
+Huajúmbaro;19.681;-100.741;20
+San Isidro Alta Huerta;19.725;-100.639;18
+San Lucas Huarirapeo (La Mesa de San Lucas);19.679;-100.624;13
+Huajúmbaro;19.870;-100.605;13
+Epitacio Huerta;20.135;-100.293;12
+El Huaco;19.067;-102.057;12
+Los Hucuares;19.898;-102.496;11
+Huanguitío;19.397;-100.487;11
+Huacao;20.044;-101.023;9
+San Juan Huerta;19.796;-100.406;9
+Huecorio;19.538;-101.633;8
+Huecato;19.750;-102.142;8
+Huatajo;20.179;-101.471;7
+Palma de Huaro;18.725;-101.749;6
+La Huerta;19.868;-100.281;6
+La Huerta;19.099;-101.513;6
+La Huerta;19.099;-102.287;5
+Colonia Huandishi (Las Chinches);19.911;-100.356;5
+El Huérfano (Emiliano Zapata);19.774;-100.304;5
+#MX;Morelos
+Huitzilac;19.029;-99.268;46
+Huazulco;18.753;-98.775;38
+Huatecalco;18.679;-99.144;33
+Huitzililla;18.695;-98.897;25
+Huitchila;18.639;-98.925;19
+Huajintlán;18.610;-99.424;18
+Huecahuasco;18.937;-98.782;18
+Huepalcalco (San Miguel);18.909;-98.750;11
+Huejotengo (San Marcos);18.899;-98.754;10
+Huexca;18.805;-98.869;10
+Fraccionamiento Huertas de Cuautla;18.764;-98.912;9
+Huautla;18.440;-99.025;9
+Colonia Huilotepec;18.969;-99.071;8
+#MX;México
+Huixquilucan;19.360;-99.350;1248
+Santa María Huexoculco;19.257;-98.818;125
+San Juan de las Huertas;19.246;-99.757;123
+San Marcos Huixtoco;19.295;-98.864;122
+Huehuetoca;19.828;-99.204;119
+Huixquilucan de Degollado;19.360;-99.352;96
+Hueypoxtla;19.911;-99.076;40
+Las Huertas;19.972;-99.556;39
+San Antonio de las Huertas;19.562;-99.971;35
+San Pablo Huantepec;19.968;-99.492;35
+Santa María Huecatitla;19.725;-99.169;33
+San Pedro Huitzizilapan;19.402;-99.475;27
+San Diego la Huerta;19.145;-99.633;25
+San Lucas Huitzilhuacán;19.587;-98.883;23
+San Lorenzo Huehuetitlán;19.134;-99.482;21
+San Diego Huehuecalco;19.092;-98.764;18
+Santiago Huitlapaltepec;19.282;-100.209;18
+Santa Cruz Huitzizilapan;19.397;-99.448;16
+San Agustín Huitzizilapan;19.420;-99.463;14
+La Huánica;19.457;-99.503;12
+Huemetla;19.715;-99.736;12
+La Unidad Huitzizilapan;19.425;-99.395;11
+Llano de las Flores (Barrio del Hueso);19.436;-99.323;10
+Huitzoltepec;18.768;-99.801;10
+Huiloteapan (San José Huiloteapan);19.385;-99.347;9
+El Huizache;19.593;-100.169;9
+San Pedro Hueyahualco;18.681;-99.978;9
+Hueyatenco;18.887;-99.968;7
+El Huisache (Tercera Manzana de Dexcani Alto);19.947;-99.488;7
+Las Mesas Huitzizilapan;19.424;-99.448;6
+La Huerta;19.915;-100.029;5
+Huapango;19.976;-99.685;5
+#MX;Nayarit
+Cruz de Huanacaxtle;20.754;-105.377;32
+Huajicori;22.637;-105.320;30
+Huajimic;21.683;-104.316;10
+Huaristemba;21.661;-105.157;8
+Huaynamota;21.922;-104.513;5
+#MX;Nuevo León
+Hualahuises;24.885;-99.674;57
+#MX;Oaxaca
+San Pablo Huixtepec;16.822;-96.781;88
+Santa María Huatulco;15.833;-96.321;74
+San Pablo Huitzo;17.277;-96.885;55
+Santa María Huazolotitlán;16.303;-97.913;48
+San Andrés Huayápam;17.103;-96.665;43
+San Andrés Huaxpaltepec;16.330;-97.916;41
+San Pedro Huilotepec;16.245;-95.151;28
+Huajintepec;16.610;-98.230;26
+San Pedro Huamelula;16.029;-95.668;22
+Santiago Huajolotitlán;17.827;-97.732;20
+Huamúchil;16.369;-94.669;18
+Huautepec;18.102;-96.797;16
+San Antonio Huitepec;16.929;-97.147;16
+Huazantlán del Río;16.218;-95.129;15
+La Humedad;16.582;-97.667;14
+Santiago Huaxolotipac;16.974;-97.086;11
+Margarita Huitepec;16.939;-95.669;10
+Huanacastal;16.474;-94.467;8
+Huehuetlán Segunda Sección;18.194;-96.944;6
+El Cerro de las Huertas;16.566;-96.701;6
+Río Humo;16.723;-97.240;5
+San Miguel Huautla;17.740;-97.143;5
+El Huarumbo;15.992;-97.086;5
+San Francisco Huehuetlán;18.197;-96.948;2
+Santiago Huauclilla;17.451;-97.071;2
+San Martín Huamelúlpam;17.397;-97.602;1
+#MX;Puebla
+Huixcolotla;18.921;-97.772;121
+Huautla de Jiménez;18.131;-96.841;105
+Hueyapán;19.883;-97.445;62
+Hueytamalco;19.940;-97.288;53
+Hueyotlipan;18.891;-97.866;52
+Huehuetlan el Chico;18.373;-98.690;47
+San Andrés Hueyacatitla;19.256;-98.536;45
+Huitzilan;19.968;-97.694;36
+Huaquechula;18.771;-98.545;30
+Santa Clara Huitziltepec;18.769;-97.881;27
+Santo Domingo Huehuetlán;18.739;-98.164;25
+Huahuaxtla;19.916;-97.637;25
+Huaxcaleca;19.234;-97.077;21
+Hueytlalpan;20.027;-97.697;20
+Huajoyuca;18.512;-97.937;19
+San Bartolomé Hueyapan;19.025;-97.931;19
+Huehuetla;20.106;-97.625;18
+Huejonapan;18.470;-97.921;18
+Santa Cruz Huitziltepec;18.733;-97.876;16
+Huilacapixtla;20.212;-98.082;16
+Huachinantla;18.282;-98.968;15
+San Isidro Huilotepec;18.881;-98.383;14
+Huitzmaloc;18.456;-96.941;14
+San Juan Huiluco;18.789;-98.449;14
+Huitzilac;20.607;-97.742;12
+San Agustín Huixaxtla;18.918;-98.397;11
+Hueytentan;19.880;-97.823;9
+Huilango;18.843;-98.582;9
+Huehueymico;19.841;-97.332;9
+La Huerta;18.257;-98.012;9
+Huatlatlauca;18.681;-98.050;9
+Huacaltzingo;18.799;-97.861;7
+Huaxtla;19.846;-97.504;6
+Huapalegcan;19.953;-97.668;6
+Ejido Hueytamalco;19.874;-97.313;5
+Huehuetecpan;19.320;-97.001;5
+San Juan Huiloapan;18.895;-97.281;5
+Huitzitzilapan;19.703;-97.581;5
+#MX;Querétaro
+Huimilpan;20.372;-100.277;15
+Huertas la Joya [Fraccionamiento Campestre];20.623;-100.502;8
+Huitrón;20.375;-100.361;6
+El Humo;21.232;-99.104;5
+#MX;Quintana Roo
+Huay-Pix;18.517;-88.426;16
+Huay Max;20.042;-88.526;14
+#MX;San Luis Potosí
+Huichihuayan;21.484;-98.968;21
+Entronque de Matehuala (El Huizache);22.925;-100.459;15
+Ejido los Huastecos;21.959;-98.650;14
+El Huexco;21.341;-98.754;10
+El Huayal;21.482;-98.599;9
+San Antonio Huichimal;21.939;-99.106;8
+San Pedro Huitzquilico;21.457;-99.012;8
+Hulero;21.440;-98.803;8
+San Antonio Huitzquilico (Barrio Centro);21.477;-98.999;6
+Huazalingo;21.245;-98.847;6
+Huehuetlán;21.546;-98.968;6
+El Huisache;22.916;-100.397;5
+#MX;Sinaloa
+El Huitusi;25.510;-108.779;23
+Huepaco;25.984;-108.861;14
+El Huajote;23.129;-106.059;11
+El Huitussi y Anexos (El Huitussito);25.644;-108.692;9
+El Huinacaxtle;24.384;-107.292;7
+#MX;Sonora
+Huachinera;30.210;-108.959;9
+Huásabas;29.908;-109.301;9
+Huépac;29.913;-110.212;7
+El Huitchaca;26.881;-109.693;6
+#MX;Tabasco
+Huapinol;17.923;-92.911;58
+Huacapa y Amestoy;18.053;-93.198;21
+Huapacal 2da. Sección (Punta Brava);18.197;-93.172;18
+Oriente 2da. Sección (Palma Huaca);18.329;-93.185;12
+Huapacal 1ra. Sección;17.927;-93.766;12
+La Hulería;17.994;-91.387;9
+Plutarco Elías Calles (Cura Hueso);17.965;-92.920;9
+Huapacal 2da. Sección;17.901;-93.772;8
+Hueso de Puerco;17.789;-92.896;6
+Huimango 3ra. Sección (Los Cerros);18.139;-93.190;6
+Huimango 1ra. Sección (El Dren);18.118;-93.153;6
+#MX;Tlaxcala
+Santa Anita Huiloac;19.388;-98.144;72
+San Juan Huactzinco;19.233;-98.253;67
+Hueyotlipan;19.471;-98.348;49
+Huiloapan;19.387;-98.270;29
+Hualcaltzinco;19.401;-98.160;26
+Jesús Huitznahuac;19.343;-98.128;12
+#MX;Veracruz
+Huayacocotla;20.537;-98.481;52
+Huiloapan de Cuauhtémoc;18.817;-97.154;41
+Hueyapan de Ocampo;18.145;-95.149;36
+Huazuntlán;18.157;-94.793;32
+Hueytepec;20.327;-97.027;24
+El Humo;21.175;-97.941;18
+El Huérfano;19.740;-96.745;15
+Huayacanes;17.916;-95.279;13
+Huixcolotla;18.666;-96.498;13
+Pahua Hueca;19.962;-97.056;12
+Huitzila;18.719;-97.170;12
+Huexotitla;20.769;-98.089;11
+El Huidero;18.387;-95.179;10
+Hueycuatitla;20.867;-98.175;10
+Huitztipan;20.837;-98.363;9
+Huipiltepec;20.170;-97.113;8
+Huichila;19.668;-97.043;7
+San Antonio de la Huerta;18.379;-95.432;7
+Huilotla;19.026;-97.088;7
+Huixtitla;18.751;-97.194;7
+Huizache Achichipic;20.961;-98.139;7
+El Hule Nuevo;21.636;-98.556;7
+Huizotate;20.587;-97.528;6
+Loma de Hujuapan;18.012;-95.213;5
+Palo Hueco;20.438;-98.456;5
+#MX;Yucatán
+Huhi;20.726;-89.161;47
+Hunuku;20.852;-88.089;30
+#MX;Zacatecas
+Huanusco;21.772;-102.972;17
+Huitzila;21.222;-103.607;7
+Huiscolco;21.893;-102.944;6
+#NG;Kaduna State
+Hunkuyi;11.267;7.649;85
+#NG;Rivers State
+Degema Hulk;4.761;6.750;192
+#NL;Friesland
+Huizum;53.192;5.811;90
+Hurdegaryp;53.213;5.941;52
+#NL;Gelderland
+Hunnerberg;51.842;5.879;38
+Hummelo;52.004;6.233;10
+Hulshorst;52.363;5.732;8
+Hurwenen;51.811;5.317;7
+#NL;Limburg
+Hulsberg;50.889;5.856;32
+Husken;50.896;5.956;14
+#NL;North Brabant
+Huijbergen;51.432;4.376;17
+Sint Hubert;51.678;5.808;10
+Hulsdonk;51.525;4.443;10
+Hulsel;51.388;5.178;6
+#NL;North Holland
+Huisduinen;52.953;4.726;6
+#NL;Overijssel
+Hulsen;52.379;6.474;7
+#NL;Utrecht
+Huis ter Heide;52.112;5.256;13
+#NL;Zeeland
+Hulst;51.280;4.053;14
+#NO;Akershus
+Hurdal;60.435;11.067;0
+#NO;Innlandet
+Hundorp;61.555;9.941;6
+#NO;Nordland
+Husøya;66.502;12.096;0
+#NZ;Auckland
+Huia;-36.998;174.567;6
+#NZ;Canterbury
+Huntsbury;-43.568;172.652;25
+#NZ;Taranaki Region
+Hurdon;-39.078;174.040;26
+#NZ;Waikato Region
+Huntly;-37.558;175.160;88
+#PA;Coclé
+Las Huacas del Quije;8.467;-80.751;5
+#PA;Veraguas Province
+Las Huacas;7.903;-81.140;2
+#PE;Amazonas
+Huancas;-6.174;-77.865;8
+Huambo;-6.429;-77.538;7
+#PE;Ancash
+Huari;-9.347;-77.171;44
+Huántar;-9.452;-77.175;9
+Huacachi;-9.316;-76.936;8
+Puerto Huarmey;-10.100;-78.170;8
+Huachis;-9.410;-77.100;7
+Huandoval;-8.331;-77.975;7
+Huanchuy;-9.361;-78.154;7
+Huasta;-10.124;-77.146;7
+Huayllapampa;-10.055;-77.535;7
+Hualcán;-9.256;-77.614;6
+Huaylas;-8.872;-77.893;6
+Huacho;-9.306;-77.950;6
+Huancayoc;-9.505;-76.998;5
+Ichic Huaylas;-9.037;-77.815;5
+Huacchis;-9.200;-76.788;5
+Huayán;-9.875;-77.708;4
+Huallanca;-8.818;-77.862;4
+Huanchay;-9.733;-77.833;4
+Huacllán;-9.798;-77.675;3
+Huaripampa;-8.952;-77.815;3
+Huayllacayán;-10.245;-77.435;3
+Huacaschuque;-8.307;-78.005;2
+Huata;-9.016;-77.861;2
+Huanchay;-10.531;-77.422;1
+Huayllabamba;-8.536;-77.568;0
+Huallanca;-9.898;-76.941;0
+Huayllán;-8.858;-77.436;0
+#PE;Apurímac Department
+Huaquirca;-14.340;-72.895;10
+Huanipaca;-13.492;-72.934;9
+Huaccana;-13.388;-73.690;9
+Huancas;-13.477;-73.372;6
+Huayana;-14.051;-73.609;5
+Huayllati;-13.929;-72.485;5
+Huancaray;-13.759;-73.528;4
+Huayllo;-14.133;-73.269;2
+Huancarama;-13.645;-73.086;0
+Huancabamba;-13.734;-73.350;0
+San Pedro Huamburque;-13.397;-73.594;0
+#PE;Arequipa
+Huarancante;-15.768;-71.460;46
+Huarichancara;-15.640;-71.061;44
+Huanca;-16.033;-71.878;9
+Huaynacotas;-15.127;-72.810;8
+Huambo;-15.730;-72.108;5
+Huancarqui;-16.096;-72.473;0
+#PE;Ayacucho
+Santa Ana de Huaycahuacho;-14.227;-73.957;7
+Huancaraylla;-13.719;-74.102;6
+Huambo;-13.679;-74.192;6
+San José de Huarcaya;-13.827;-74.385;6
+Huamanquiquia;-13.728;-74.273;5
+Huambalpa;-13.750;-73.931;4
+Huacaña;-14.174;-73.886;4
+Paccha Huallhua;-13.852;-73.877;1
+Huancapi;-13.757;-74.067;0
+Huamanguilla;-13.011;-74.173;0
+Huac Huas;-14.131;-74.942;0
+Huallhua;-12.420;-74.489;0
+#PE;Cajamarca Department
+Huacapampa;-6.925;-78.133;9
+Huabal;-5.613;-78.900;7
+Huangashanga;-6.865;-78.287;6
+Huayllapampa;-7.217;-78.535;5
+Huasmín;-6.838;-78.245;2
+Huambos;-6.453;-78.961;0
+Hualgayoc;-6.764;-78.607;0
+Huarango;-5.273;-78.776;0
+#PE;Cuzco Department
+Huayna Alcalde;-14.270;-71.096;43
+Huarán;-13.313;-72.028;6
+Huyro;-13.007;-72.554;0
+Huayllabamba;-13.338;-72.065;0
+Huarocondo;-13.413;-72.206;0
+Huaro;-13.688;-71.636;0
+Huanoquite;-13.683;-72.017;0
+Huancarane;-13.505;-71.654;0
+#PE;Huancavelica
+Huachocolpa;-13.032;-74.947;9
+Huanca Huanca;-12.917;-74.611;9
+Huaytará;-13.604;-75.353;8
+Huaribamba;-12.280;-74.938;8
+Huachos;-13.220;-75.534;8
+San Juan de Huirpacancha;-13.956;-75.239;6
+Huayllahuara;-12.409;-75.178;6
+Huayacundo Arma;-13.534;-75.315;2
+Huamatambo;-13.095;-75.677;2
+Huando;-12.564;-74.947;0
+Huayllay Grande;-12.942;-74.702;0
+Huachocolpa;-12.048;-74.595;0
+#PE;Huánuco Department
+Huarapa;-9.770;-76.207;6
+Huiyán;-9.847;-76.001;5
+Huanchán;-9.943;-76.492;5
+Huaylla;-10.149;-76.190;5
+Huacrachuco;-8.650;-77.083;0
+Huacaybamba;-9.038;-76.953;0
+Huacar;-10.160;-76.237;0
+Huancapallac;-9.894;-76.415;0
+#PE;Ica
+Humay;-13.723;-75.887;7
+Huarango Mocho;-14.193;-75.696;6
+Huamanguilla;-14.074;-75.689;6
+Las Huacas;-13.490;-76.113;6
+Huancano;-13.600;-75.617;4
+#PE;Junin
+Huayucachi;-12.138;-75.223;58
+Huasahuasi;-11.265;-75.647;51
+Huamancaca Chico;-12.080;-75.245;40
+Huaracayo;-11.352;-75.627;8
+Huasicancha;-12.332;-75.282;7
+Huertas;-11.760;-75.469;7
+Huanchar;-11.874;-75.319;6
+Huantashiri;-11.207;-74.523;6
+Huayhuay;-11.723;-75.905;0
+Huaripampa;-11.808;-75.471;0
+Huancaní;-11.864;-75.414;0
+Huancán;-12.106;-75.217;0
+Huamali;-11.807;-75.424;0
+Huacrapuquio;-12.174;-75.219;0
+Huachac;-12.020;-75.341;0
+Huaricolca;-11.512;-75.652;0
+Hualhuas;-11.971;-75.251;0
+#PE;La Libertad
+Huanchaquito Alto;-8.088;-79.097;73
+Huaylillas;-8.187;-77.345;6
+Huaso;-8.225;-78.414;3
+Huaranchal;-7.683;-78.450;0
+Huanchaco;-8.081;-79.119;0
+Huancaspata;-8.457;-77.298;0
+#PE;Lambayeque
+Huasicaj;-6.220;-79.295;7
+Huaca Rajada;-6.800;-79.602;6
+#PE;Lima region
+Asentamiento Humano Nicolas de Pierola;-11.936;-76.706;58
+La Huaca;-11.527;-77.199;7
+Huancaya;-12.203;-75.799;6
+Huamantanga;-11.500;-76.749;6
+San Agustin de Huayopampa;-11.353;-76.824;6
+Huantán;-12.457;-75.812;5
+Huacoy;-11.856;-77.008;5
+Huaros;-11.407;-76.575;3
+Huangascar;-12.900;-75.831;3
+Huampara;-12.350;-76.183;2
+Huanza;-11.657;-76.503;0
+San Lorenzo de Huachupama;-11.718;-76.585;0
+#PE;Loreto
+Huanta;-3.488;-72.052;8
+#PE;Madre de Dios
+Huepetuhe;-12.995;-70.525;41
+#PE;Pasco
+Huayo;-10.490;-76.372;6
+Huayllay;-11.004;-76.365;0
+Huariaca;-10.442;-76.190;0
+Huancabamba;-10.350;-75.533;0
+Huachón;-10.636;-75.949;0
+#PE;Piura
+Huancabamba;-5.239;-79.451;86
+La Huaca;-4.912;-80.960;85
+Huangala;-4.841;-80.599;37
+Huasimal;-5.152;-80.167;8
+Huaypira;-4.645;-80.538;7
+Huancacarpa Alto;-5.134;-79.524;6
+Huarmaca;-5.566;-79.522;0
+#PE;Puno
+Hacienda Huancane;-15.822;-70.886;78
+Huancané;-15.201;-69.763;75
+Huancullani;-16.630;-69.322;25
+Huatasani;-15.060;-69.802;14
+Huata;-15.615;-69.971;8
+Huayrapata;-15.321;-69.341;0
+#PE;San Martín Department
+Huicungo;-7.319;-76.776;68
+Huaja;-6.599;-76.738;9
+#PE;Tacna
+Huanuara;-17.314;-70.322;8
+#PE;Ucayali
+Alexander von Humboldt;-8.828;-75.051;0
+Huipoca;-8.978;-75.447;0
+#PH;Calabarzon
+Hukay;13.845;120.703;22
+#PH;Cordillera
+Hungduan;16.836;121.005;89
+#PK;Punjab
+Chak One Hundred Thirty-eight Nine Left;30.560;72.967;131
+Chak One Hundred Twelve -Nine Left;30.536;73.139;95
+Chak One Hundred Ninety Nine A Left;30.626;72.925;83
+Chak One Hundred Eighty-six Nine Left;30.587;72.953;79
+Chak One Hundred Eighty-five A Nine Left;30.564;72.929;77
+Chak One Hundred Eighty-seven Nine Left;30.606;72.957;72
+Chak One Hundred Twenty-nine -Nine Left;30.568;73.013;72
+Chak One Hundred Eight -Nine Left;30.560;73.093;67
+Chak One Hundred Three Seven Right;30.617;72.845;65
+Chak One Hundred Forty-two Nine Left;30.552;72.948;65
+Chak One Hundred Thirty-nine Nine Left;30.530;72.989;64
+Chak One Hundred Eighteen Nine Left;30.478;73.056;63
+Chak One Hundred Twenty -Fifteen Left;30.370;72.404;62
+Chak One Hundred -Nine Left;30.594;73.090;61
+Chak One Hundred Ten -Nine Left;30.564;73.139;57
+Chak One Hundred Forty Nine Left;30.498;72.985;56
+Chak Hundred One;30.644;72.926;55
+Chak One Hundred Four -Nine Left;30.595;73.030;54
+Chak One Hundred Twenty-one Nine Left;30.429;73.008;54
+Chak One Hundred Fifty-three -Nine Left;30.445;72.992;53
+Chak One Hundred Seventeen Nine Left;30.498;73.080;52
+Chak One Hundred Forty-three Nine Left;30.530;72.940;52
+Chak One Hundred Thirty-two -Nine Left;30.623;73.013;52
+Chak One Hundred Eighty-eight Nine A Left;30.622;72.960;52
+Chak One Hundred Forty-one Nine Left;30.516;72.964;51
+Chak One Hundred Six -Nine Left;30.569;73.051;50
+Chak One Hundred Four Seven Right;30.619;72.824;48
+#PL;Lublin
+Ruda-Huta;51.237;23.595;11
+Huszlew;52.138;22.834;5
+#PL;Silesia
+Huta Stara B;50.738;19.133;19
+#PL;Subcarpathia
+Humniska;49.675;22.054;43
+Husów;49.980;22.286;20
+Hucisko;50.277;22.299;7
+Hucisko Nienadowskie;49.877;22.418;6
+#PS;West Bank
+Ḩuwwārah;32.152;35.257;56
+Huwara;32.152;35.257;56
+Ḩūsān;31.709;35.135;55
+#RO;Arges
+Humele;44.526;24.977;11
+#RO;Bacău County
+Huruiești;46.267;27.250;8
+#RO;Bihor County
+Husasău de Tinca;46.817;21.917;23
+Husasău de Criș;47.086;22.064;9
+#RO;Botoșani County
+Hudeşti;48.150;26.500;64
+Hulub;47.826;26.965;7
+Huțani;47.710;26.486;5
+#RO;Cluj County
+Huedin;46.867;23.050;94
+#RO;Dolj
+Hunia;44.055;23.099;19
+#RO;Dâmbovița County
+Hulubeşti;44.833;25.233;34
+#RO;Giurgiu County
+Hulubești;44.167;25.941;18
+#RO;Gorj County
+Hurezani;44.800;23.650;18
+#RO;Iași County
+Humosu;47.457;26.734;8
+#RO;Mehedinți County
+Husnicioara;44.678;22.843;17
+#RO;Neamț County
+Humulești;47.198;26.353;34
+Huisurez;46.745;25.913;7
+#RO;Satu Mare County
+Huta Certeze;47.926;23.487;12
+Hurezu Mare;47.465;22.838;6
+#RO;Suceava
+Mănăstirea Humorului;47.600;25.867;36
+Hurjuieni;47.917;25.817;10
+Humoreni;47.652;25.992;10
+Huși;47.447;26.388;6
+#RO;Sălaj County
+Huseni;47.183;22.804;5
+#RO;Vaslui County
+Hurdugi;46.508;28.055;7
+Huc;46.829;27.407;5
+#SA;Riyadh Region
+Al Ḩulwah;23.439;46.788;50
+#SE;Kalmar
+Hultsfred;57.488;15.844;55
+#SE;Uppsala
+Hummelsta;59.627;16.944;10
+#SE;Västernorrland
+Husum;63.333;19.167;16
+#SE;Västra Götaland
+Hunnebostrand;58.441;11.303;21
+#SE;Östergötland
+Östra Husby;58.583;16.550;9
+#SK;Bratislava Region
+Hurbanova Ves;48.153;17.441;7
+#SK;Nitra Region
+Hurbanovo;47.870;18.192;75
+#SK;Prešov Region
+Huncovce;49.115;20.377;33
+#SK;Trnava Region
+Šajdíkove Humence;48.654;17.268;11
+#SY;Al-Hasakah
+Bi’r al Ḩulw al Wardīyah;36.697;41.035;0
+#SY;Aleppo
+Ḩuraytān;36.289;37.085;0
+#SY;Tartus
+Mashtá al Ḩulw;34.875;36.251;0
+#TH;Amnat Charoen
+Hua Taphan;15.697;104.492;0
+#TH;Bangkok
+Huamak;13.758;100.647;678
+Inner Huai Khwang;13.782;100.584;259
+#TH;Buriram
+Huai Rat;14.960;103.189;0
+#TH;Kalasin
+Huai Mek;16.590;103.235;124
+Huai Phueng;16.650;103.910;0
+#TH;Kanchanaburi
+Ban Huai Malai;15.153;98.352;12
+Huai Krachao;14.328;99.668;0
+#TH;Mae Hong Son
+Ban Huai I Huak;18.079;98.035;0
+#TH;Nakhon Ratchasima
+Huai Thalaeng;14.997;102.647;0
+#TH;Nakhon Si Thammarat
+Hua Sai;8.044;100.306;112
+#TH;Si Sa Ket
+Huai Thap Than;15.053;104.028;0
+#TH;Uthai Thani
+Huai Khot;15.291;99.617;59
+#TM;Ahal
+Hurmantgökje;38.073;58.017;93
+#TM;Balkan
+Hudaýberdi;39.942;54.782;6
+#TR;Adıyaman Province
+Hüseyinli;38.057;38.463;8
+#TR;Ağrı
+Hürriyet;39.557;44.071;50
+Hürriyet;39.724;43.057;43
+Hürriyet;39.637;43.370;17
+Hürriyet;39.804;42.678;15
+#TR;Isparta
+Huyuklu;38.238;31.125;20
+#TR;Konya
+Hüyük;37.954;31.596;115
+#TR;Mersin
+Hüseyinler;36.529;34.057;6
+Hüsametli;36.664;34.157;5
+#TR;Samsun
+Hürriyet;41.325;36.639;8
+#UA;Crimea
+Hurzuf;44.551;34.291;89
+#UA;Dnipropetrovsk
+Hubynykha;48.808;35.258;55
+Hupalivka;49.105;34.737;13
+Hulyaypole;48.119;34.149;12
+Khutoro-Hubynykha;48.715;35.083;8
+#UA;Donetsk
+Huhlyne;47.157;37.578;34
+#UA;Ivano-Frankivsk
+Huta;48.653;24.215;12
+#UA;Kharkiv
+Huty;50.133;35.343;20
+Husarivka;49.360;36.819;14
+Husarivka;48.880;37.148;6
+#UA;Khmelnytskyi
+Humentsi;48.764;26.630;0
+Hukiv;48.846;26.237;0
+#UA;Kirovohrad
+Hurivka;48.099;33.099;0
+#UA;Luhansk
+Huziyivka;49.128;38.605;21
+#UA;Mykolaiv
+Huryivka;47.125;31.863;13
+Mykolo-Hulak;47.936;32.894;8
+#UA;Odesa
+Hulianka;47.400;29.391;7
+Hudevycheve;46.990;30.671;5
+#UA;Poltava
+Hubske;50.095;32.828;6
+#UA;Rivne Oblast
+Hubkiv;50.828;27.046;8
+#UA;Ternopil
+Husiatyn;49.071;26.205;71
+Husiatyn;49.070;26.223;13
+#UA;Volyn
+Huta;51.629;24.126;17
+Huta-Borovenska;51.576;25.218;8
+Huta-Kaminska;51.586;25.037;5
+#UA;Zakarpattia
+Huklyvyi;48.709;23.246;21
+Hut;48.311;22.585;14
+Hudia;48.115;23.126;6
+#UA;Zaporizhzhia
+Hulyaypole;47.667;36.256;134
+Husarka;47.360;36.523;12
+#US;Alabama
+Huguley;32.835;-85.230;25
+Hurtsboro;32.242;-85.416;6
+#US;Arizona
+Dewey-Humboldt;34.530;-112.242;39
+Huachuca City;31.628;-110.334;18
+#US;Arkansas
+Huntsville;36.086;-93.741;24
+Hughes;34.949;-90.471;13
+Huntington;35.082;-94.263;6
+Huttig;33.040;-92.183;6
+Humphrey;34.422;-91.706;5
+#US;California
+Hughson;37.597;-120.866;74
+Huron;36.203;-120.103;68
+Humboldt Hill;40.726;-124.190;34
+Lake Hughes;34.677;-118.445;6
+#US;Colorado
+Hudson;40.074;-104.643;16
+Hugo;39.136;-103.470;7
+#US;Florida
+Hunters Creek;28.361;-81.422;143
+Hudson;28.364;-82.693;122
+Hutchinson Island South;27.299;-80.220;52
+#US;Hawaii
+Huelo;20.905;-156.225;23
+#US;Illinois
+Hudson;40.606;-88.987;18
+Hurst;37.833;-89.143;8
+Hutsonville;39.109;-87.656;5
+#US;Indiana
+Huntingburg;38.299;-86.955;60
+Huntertown;41.228;-85.172;54
+Hudson Lake;41.710;-86.534;13
+Hudson;41.533;-85.081;5
+#US;Iowa
+Humboldt;42.721;-94.215;46
+Huxley;41.895;-93.601;35
+Hudson;42.407;-92.455;24
+Hull;43.189;-96.134;22
+Hubbard;42.306;-93.300;8
+#US;Kansas
+Hugoton;37.175;-101.350;40
+South Hutchinson;38.028;-97.940;26
+Humboldt;37.811;-95.437;19
+#US;Kentucky
+Hurstbourne;38.238;-85.588;44
+Hurstbourne Acres;38.221;-85.589;19
+#US;Maine
+Hudson;45.001;-68.881;14
+#US;Maryland
+Huntingtown Town Center;38.621;-76.616;33
+Huntingtown;38.616;-76.613;26
+Hughesville;38.533;-76.784;22
+Hurlock;38.624;-75.854;21
+Hunting Ridge;39.293;-76.702;13
+Langston Hughes;39.344;-76.680;7
+#US;Massachusetts
+Hudson;42.392;-71.566;149
+Hull;42.302;-70.908;103
+Hubbardston;42.474;-72.006;40
+Huntington;42.236;-72.876;9
+#US;Michigan
+Hudsonville;42.871;-85.865;73
+Huntington Woods;42.481;-83.167;63
+Hudson;41.855;-84.354;22
+Hubbard Lake;44.760;-83.544;10
+Hubbell;47.173;-88.429;9
+#US;Minnesota
+Hugo;45.160;-92.993;144
+Hutchinson;44.888;-94.370;139
+#US;Mississippi
+Hurley;30.661;-88.494;16
+#US;Missouri
+Huntsville;39.441;-92.545;15
+Humansville;37.794;-93.578;10
+#US;Montana
+Hungry Horse;48.386;-114.061;8
+#US;Nebraska
+Humboldt;40.164;-95.945;8
+Humphrey;41.692;-97.484;8
+#US;New Hampshire
+Hudson;42.765;-71.440;73
+#US;New Mexico
+Hurley;32.699;-108.132;13
+La Huerta;32.443;-104.221;12
+#US;New York
+Hunts Point;40.813;-73.884;272
+Huguenot;40.537;-74.195;100
+South Huntington;40.824;-73.399;94
+Croton-on-Hudson;41.208;-73.891;83
+Hastings-on-Hudson;40.995;-73.879;80
+Hudson Falls;43.301;-73.586;72
+Hudson;42.253;-73.791;64
+Hurley;41.925;-74.061;35
+West Hurley;41.997;-74.105;19
+Castleton-on-Hudson;42.518;-73.751;15
+Huntington Bay;40.900;-73.415;14
+#US;North Carolina
+Hudson;35.848;-81.496;37
+#US;Ohio
+Hubbard;41.156;-80.569;76
+Huron;41.395;-82.555;70
+Huber Ridge;40.089;-82.917;46
+Hunter;39.493;-84.290;21
+Hunting Valley;41.489;-81.402;7
+#US;Oklahoma
+Hugo;34.011;-95.510;52
+Hulbert;35.933;-95.141;6
+#US;Oregon
+Hubbard;45.182;-122.808;33
+#US;Pennsylvania
+Hunting Park;40.017;-75.144;177
+Huntingdon;40.485;-78.010;70
+Hummelstown;40.265;-76.708;46
+Hughesville;41.241;-76.724;21
+Hudson;41.275;-75.836;14
+Hughestown;41.327;-75.773;14
+Hummels Wharf;40.832;-76.836;14
+Hulmeville;40.143;-74.911;10
+Hunterstown;39.882;-77.160;5
+#US;South Dakota
+Huron;44.363;-98.214;133
+Humboldt;43.645;-97.074;6
+#US;Tennessee
+Humboldt;35.820;-88.916;83
+Huntingdon;36.001;-88.428;39
+Hunter;36.372;-82.159;19
+Hunter;36.362;-84.140;17
+Huntsville;36.410;-84.490;12
+Huntsville;35.777;-84.282;10
+Huntland;35.051;-86.270;9
+#US;Texas
+Hutchins;32.649;-96.713;57
+Hudson;31.323;-94.778;48
+Hunters Creek Village;29.771;-95.496;48
+Hudson;29.902;-95.502;41
+Hudson Bend;30.417;-97.929;30
+Hudson Oaks;32.757;-97.707;22
+Huntington;31.278;-94.577;21
+Hughes Springs;32.998;-94.631;18
+Hubbard;31.848;-96.797;14
+Hull;30.146;-94.642;7
+#US;Utah
+Huntington;39.327;-110.965;20
+Huntsville;41.261;-111.770;6
+#US;Virginia
+Huntington;38.792;-77.071;113
+Hurt;37.093;-79.296;13
+#US;West Virginia
+Hurricane;38.433;-82.020;65
+#US;Wisconsin
+Hudson;44.975;-92.757;136
+North Hudson;44.993;-92.757;38
+Hurley;46.450;-90.187;15
+Hustisford;43.346;-88.601;11
+#VN;Can Tho City
+Huỳnh Hữu Nghĩa;9.635;105.812;0
+#VN;Cao Bằng Province
+Thị Trấn Hùng Quốc;22.829;106.323;0
+#VN;Da Nang City
+Za Hung;15.892;107.677;10
+#VN;Hai Phong
+Huyền Tụng;20.950;106.550;49
+#VN;Hà Tĩnh Province
+Hương Khê;18.177;105.700;108
+#VN;Hưng Yên Province
+Hưng Hà;20.590;106.224;0
+Đông Hưng;20.557;106.355;0
+#VN;Lam Dong
+Liên Hương;11.228;108.724;0
+Huyện Bảo Lâm;11.700;107.763;0
+Thôn Phúc Hưng;11.772;108.186;0
+#VN;Lạng Sơn Province
+Hữu Lũng;21.506;106.345;0
+#VN;Nghệ An Province
+Hưng Nguyên;18.672;105.629;0
+#VN;Phu Tho
+Hương Canh;21.279;105.647;0
+Đoan Hùng;21.623;105.185;0
+Hưng Hóa;21.255;105.295;0
+#VN;Tay Ninh
+Tân Hưng;10.835;105.661;0
+Vĩnh Hưng;10.891;105.785;0
+#VN;Thai Nguyen
+Hương Sơn;21.460;105.978;0
+#VN;Thừa Thiên Huế Province
+Hương Nguyên;16.239;107.441;9
+#YE;Al Jawf
+Al Ḩumaydāt;16.484;44.429;0
+#YE;Al Mahwit Governorate
+Banī Ḩujjāj;15.417;43.319;0
+#YE;Aḑ Ḑāli‘
+Al Ḩusayn;13.792;44.769;0
+#YE;Ma’rib
+Al Ḩuşūn;15.474;45.367;0
+#YE;Muhafazat Hadramaout
+Ḩurayḑah;15.599;48.183;0
+#YE;Omran
+Ḩūth;16.231;43.969;0
+#ZA;Limpopo
+Hundzukani;-24.919;31.415;29
+#ZA;Mpumalanga
+Humulani;-24.710;31.347;27
+#ZA;Western Cape
+Hugenote;-33.907;19.118;13
+
+huambas;Huambo;AO
+huamdo;Huambo;AO
+hu ambo;Huambo;AO
+huyambo;Huambo;AO
+huo ba te;Hobart;AU
+huang jin hai an;Gold Coast;AU
+hulna;Khulna;BD
+huagadugu;Ouagadougou;BF
+hun phu chhi;Yunfu;CN
+hung pu;Yunfu;CN
+hung ciu;Xinzhou;CN
+huengchow;Zhuhai;CN
+huang shan;Huangshan;CN
+hui hsing;Sanmenxia;CN
+huai yin;Huai'an;CN
+huaiyin;Huai'an;CN
+hu chou;Huzhou;CN
+huchow;Huzhou;CN
+huhinghsien;Huzhou;CN
+hu zhou;Huzhou;CN
+hu shan chen;Cixi;CN
+hu shan so ch eng;Cixi;CN
+hushan;Cixi;CN
+hu shan;Cixi;CN
+hue chau;Huizhou;CN
+hui chiu chhi;Huizhou;CN
+hui chou;Huizhou;CN
+hui yang;Huizhou;CN
+huichou fu;Huizhou;CN
+huitsjou;Huizhou;CN
+hujdzov;Huizhou;CN
+hu ijeou si;Huizhou;CN
+hui zhou;Huizhou;CN
+hua yin hsien;Huayin;CN
+huan shi;Huangshi;CN
+huang shih;Huangshi;CN
+huangsi;Huangshi;CN
+huangsji;Huangshi;CN
+huang shi;Huangshi;CN
+huang kang;Huanggang;CN
+huang gang;Huanggang;CN
+huang ts ao pa;Xingyi;CN
+huangcaoba;Xingyi;CN
+huai nan shi;Huainan;CN
+huai hua;Huaihua;CN
+huai baek;Huaibei;CN
+huai pei;Huaibei;CN
+huaibejus;Huaibei;CN
+huajbej;Huaibei;CN
+huaybey;Huaibei;CN
+huai bei;Huaibei;CN
+hung k ou;Hongkou;CN
+hung chiang;Hongjiang;CN
+hungkiang;Hongjiang;CN
+hu iong chhi;Fuyang;CN
+huk sang;Foshan;CN
+hut san chhi;Foshan;CN
+huazhou;Dengzhou;CN
+hua zhou;Dengzhou;CN
+hua yang;Chengdu;CN
+hui min;Binzhou;CN
+huai ning;Anqing;CN
+huai yuan chen;Ulanhot;CN
+hua ch uan hsien;Jiamusi;CN
+hua chuan;Jiamusi;CN
+hu lu tao;Huludao;CN
+hu lu dao;Huludao;CN
+huai jen;Huanren;CN
+huan jen;Huanren;CN
+hu ho hao t e;Hohhot;CN
+huhe hoter;Hohhot;CN
+huhehaote;Hohhot;CN
+huhehot;Hohhot;CN
+huhhot;Hohhot;CN
+hu he hao te;Hohhot;CN
+hu hxt;Hohhot;CN
+hu shi;Hohhot;CN
+huheohaoteo si;Hohhot;CN
+hu lun;Hailar;CN
+hu sin chhi;Fuxin;CN
+huang pu;Huangpu;CN
+huang gang;Huanggang;CN
+huo cheng;Huocheng;CN
+hu lun bei er;Hulunbuir;CN
+hulwan;Ḩalwān;EG
+hurgada;Hurghada;EG
+huleugada;Hurghada;EG
+hua lun xi ya;Valencia;ES
+hull;Kingston upon Hull;GB
+hulo;Kingston upon Hull;GB
+huang da xian;Wong Tai Sin;HK
+huang zhi;Kanchipuram;IN
+hubli;Hubballi;IN
+huo si pei te;Hosapete;IN
+huerremsehr;Khorramshahr;IR
+hurremsehr;Khorramshahr;IR
+huo la mu sha he er;Khorramshahr;IR
+hunabasi;Honchō;JP
+hukuyama;Fukuyama;JP
+hukuoka;Fukuoka;JP
+huzisawa chhi;Fujisawa;JP
+hujisawa si;Fujisawa;JP
+huzi chhi;Fuji;JP
+huji si;Fuji;JP
+hukusima;Fukushima;JP
+huang chuan;Arakawa;JP
+hu dong;Kotō;JP
+hungbong ni;Hŭngnam;KP
+hungdogi dong;Hŭngnam;KP
+hungdogil tong;Hŭngnam;KP
+hungdok dong;Hŭngnam;KP
+hungdok tong;Hŭngnam;KP
+hungdoki dong;Hŭngnam;KP
+hungdong ni;Hŭngnam;KP
+hungyam;Hŭngnam;KP
+hua cheng shi;Hwaseong-si;KR
+humsas;Al Khums;LY
+hu mu si;Al Khums;LY
+humseu;Al Khums;LY
+huo suo;Nouakchott;MR
+huaxyacac juarez;Oaxaca;MX
+huilonco;Córdoba;MX
+huaresa;Ciudad Juárez;MX
+hua lei si cheng;Ciudad Juárez;MX
+hua cheng;Seremban;MY
+hui ling dun;Wellington;NZ
+hullaqa;Juliaca;PE
+hu li ya ka;Juliaca;PE
+hulliaka;Juliaca;PE
+huancaya;Huancayo;PE
+huankajus;Huancayo;PE
+hu anka o;Huancayo;PE
+hu ankayo;Huancayo;PE
+huyankayo;Huancayo;PE
+hua sha;Warsaw;PL
+huefuf;Al Hufūf;SA
+hufuf;Al Hufūf;SA
+huems;Homs;SY
+hums;Homs;SY
+humus;Homs;SY
+huo mu si;Homs;SY
+hustinianupolis;Şanlıurfa;TR
+husnimansur;Adıyaman;TR
+husnumansur;Adıyaman;TR
+hung mao;Zhubei;TW
+hughesovka;Donetsk;UA
+hunts spring;Huntsville;US
+hua sheng dun te qu;Washington;US
+hustonia;Houston;US
+hustono;Houston;US
+husatana;Houston;US
+hudson;Jersey City;US
+hu zhi ming shi;Ho Chi Minh City;VN
+huje;Huế;VN
+hudaida;Al Ḩudaydah;YE
+hudaydah;Al Ḩudaydah;YE

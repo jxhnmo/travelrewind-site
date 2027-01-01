@@ -1,0 +1,11 @@
+#PL;Lesser Poland
+Lgota;50.207;19.555;9
+#PL;Silesia
+Lgota Górna;50.600;19.242;8
+#PL;Łódź Voivodeship
+Lgota Wielka;51.149;19.327;6
+#RU;Kursk Oblast
+L’gov;51.689;35.284;0
+#UA;Crimea
+L’govskoye;45.098;34.958;16
+

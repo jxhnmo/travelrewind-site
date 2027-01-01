@@ -1,0 +1,248 @@
+#AT;Lower Austria
+Echsenbach;48.717;15.217;8
+Eckartsau;48.145;16.797;5
+#AT;Salzburg
+Eching;47.973;12.888;15
+#AT;Upper Austria
+Eck;47.916;13.775;6
+#AU;South Australia
+Echunga;-35.104;138.796;11
+#AU;Victoria
+Echuca Village;-36.133;144.817;5
+#AX;Ålands landsbygd
+Eckerö;60.212;19.614;10
+#BE;Wallonia
+Écaussinnes-d'Enghien;50.568;4.166;98
+Marche-lez-Écaussinnes;50.546;4.182;25
+Écaussinnes-Lalaing;50.569;4.184;11
+#BR;São Paulo
+Echaporã;-22.429;-50.201;62
+#CA;Alberta
+Eckville;52.363;-114.370;10
+#CA;Newfoundland and Labrador
+Ecclesiastical District;47.568;-52.712;10
+#CA;Nova Scotia
+Lake Echo;44.733;-63.382;24
+Lower Economy;45.401;-63.986;11
+#CH;Fribourg
+Ecuvillens;46.758;7.083;8
+#CH;Vaud
+Ecublens;46.529;6.563;103
+Echallens;46.641;6.633;57
+#CN;Chongqing
+Echi;29.138;108.590;86
+#CN;Shanxi
+Echeng;38.374;111.972;0
+#DE;Bavaria
+Eching;48.300;11.617;128
+Eckersdorf;50.029;11.396;51
+Eching;48.500;12.067;35
+Eching;48.080;11.113;16
+Eckersdorf;49.935;11.496;0
+#DE;Hesse
+Echzell;50.389;8.886;60
+#DE;Lower Saxony
+Echem;53.337;10.536;10
+#DE;Rheinland-Pfalz
+Eckelsheim;49.800;7.983;5
+Echternacherbrück;49.817;6.433;5
+Eckfeld;50.117;6.850;4
+Eckenroth;49.917;7.783;2
+Eckersweiler;49.567;7.283;2
+Echtershausen;50.017;6.417;1
+#DE;Saxony
+Eckartsberg;50.925;14.803;8
+#DE;Saxony-Anhalt
+Eckartsberga;51.124;11.560;19
+#DE;Schleswig-Holstein
+Ecklak;53.950;9.258;3
+#DE;Thuringia
+Eckolstädt;51.036;11.641;9
+Ecklingerode;51.500;10.317;8
+Eckstedt;51.071;11.146;6
+#EC;Bolívar
+Echeandía;-1.432;-79.280;0
+#ES;Aragon
+Echo;42.738;-0.750;10
+#ES;Castille and León
+Santibáñez de Ecla;42.708;-4.373;1
+#ES;Navarre
+Echarri-Aranaz;42.908;-2.065;24
+Echarri;42.780;-1.825;0
+#FR;Auvergne-Rhône-Alpes
+Miribel-les-Échelles;45.432;5.708;18
+Les Échelles;45.441;5.749;13
+Échenevex;46.309;6.040;13
+Échalas;45.552;4.715;12
+Poule-les-Écharmeaux;46.149;4.457;9
+Eclassan;45.158;4.761;7
+Eclose;45.499;5.299;6
+#FR;Bourgogne-Franche-Comté
+Échenoz-la-Méline;47.601;6.135;28
+École-Valentin;47.267;5.983;23
+Écuisses;46.756;4.538;17
+Ruffey-lès-Echirey;47.367;5.083;11
+Rogny-les-Sept-Écluses;47.750;2.883;8
+Échenon;47.117;5.283;7
+Les Écorces;47.216;6.797;5
+Flagey-Echézeaux;47.167;4.983;5
+#FR;Centre-Val de Loire
+Écueillé;47.085;1.347;13
+Écrosnes;48.546;1.729;8
+#FR;Grand Est
+Eckbolsheim;48.581;7.688;63
+Écrouves;48.680;5.843;44
+Eckwersheim;48.682;7.697;13
+Écouviez;49.529;5.460;5
+#FR;Hauts-de-France
+Écaillon;50.350;3.217;20
+Ecques;50.670;2.286;18
+Écourt-Saint-Quentin;50.252;3.073;18
+Vendegies-sur-Écaillon;50.262;3.513;11
+Écuires;50.449;1.763;9
+Ecquemicourt;50.402;1.950;8
+Monchaux-sur-Écaillon;50.286;3.456;6
+#FR;New Aquitaine
+Échillais;45.899;-0.953;30
+Échiré;46.390;-0.416;30
+Saint-Pierre-des-Échaubrognes;46.989;-0.744;13
+Écoyeux;45.822;-0.506;10
+Corme-Écluse;45.631;-0.856;8
+Écuras;45.684;0.567;6
+#FR;Normandy
+Villers-Écalles;49.541;0.919;18
+Écouché;48.718;-0.124;14
+Pont-Écrepin;48.764;-0.245;10
+Putanges-Pont-Écrepin;48.766;-0.245;10
+Écrainville;49.649;0.325;10
+Écos;49.167;1.650;9
+Échauffour;48.740;0.388;8
+Écouis;49.311;1.432;8
+Écardenville-sur-Eure;49.102;1.270;6
+Écalles-Alix;49.617;0.823;5
+Estouteville-Écalles;49.590;1.315;5
+#FR;Pays de la Loire
+Écommoy;47.828;0.273;45
+Écouflant;47.531;-0.528;39
+#FR;Île-de-France
+Écouen;49.021;2.383;76
+Ecquevilly;48.952;1.923;42
+Cannes-Écluse;48.363;2.987;28
+Écuelles;48.356;2.823;28
+Noisy-sur-École;48.367;2.508;19
+Soisy-sur-École;48.476;2.493;14
+Moigny-sur-École;48.433;2.458;14
+Saint-Sauveur-sur-École;48.498;2.547;12
+Oncy-sur-École;48.383;2.467;9
+La Boissière-École;48.680;1.651;8
+Les Écrennes;48.505;2.858;7
+Écharcon;48.573;2.410;6
+Échouboulains;48.464;2.945;5
+#GB;England
+Eccleston;53.642;-2.722;46
+Eccleshall;52.858;-2.250;27
+Great Eccleston;53.853;-2.870;17
+Eckington;52.067;-2.117;12
+Eccleston;53.450;-2.783;0
+Eccleston;53.150;-2.883;0
+#GB;Scotland
+Ecclefechan;55.059;-3.267;8
+#GR;East Macedonia and Thrace
+Echínos;41.276;24.972;28
+#HU;Heves County
+Ecséd;47.733;19.767;35
+#HU;Nógrád
+Ecseg;47.898;19.606;11
+#HU;Pest County
+Ecser;47.444;19.325;41
+#ID;South Papua
+Eci;-6.124;139.154;0
+#IT;Campania
+Mirabella Eclano;41.045;15.000;24
+#LU;Echternach
+Echternach;49.812;6.418;48
+#MU;Flacq
+Ecroignard;-20.229;57.743;60
+#MX;Chiapas
+Presidente Echeverría (Laja Tendida);16.336;-92.669;31
+El Ámbar (El Ámbar de Echeverría);16.096;-92.833;26
+El Diamante de Echeverría;16.112;-92.879;22
+Zacualpa Ecatepec;16.707;-92.697;9
+Luis Echeverría Álvarez;16.420;-92.794;7
+Nueva Coapa (Estación Echegaray);15.625;-93.166;6
+#MX;Michoacán
+Ecuandureo;20.162;-102.195;47
+Colonia Ecológica Asociación de Lucha Social (Lucha Social);19.688;-100.609;13
+#MX;México
+Ecatzingo de Hidalgo;18.955;-98.752;71
+Conjunto Habitacional Ecológico SUTEYM;19.369;-99.779;27
+#MX;Oaxaca
+San Miguel Ecatepec;16.260;-95.755;8
+Santa María Ecatepec;16.285;-95.881;5
+#MX;Puebla
+Ecatlán (Santiago Ecatlán);20.053;-97.557;7
+#MX;Quintana Roo
+Luis Echeverría Álvarez;18.657;-88.218;9
+#MX;Sinaloa
+Pueblo Nuevo Luis Echeverría;25.812;-108.862;6
+Abuya y Ceuta Segunda (Ejido Echeverría);24.246;-107.144;6
+#MX;Tabasco
+Economía;17.628;-93.600;6
+#MX;Tlaxcala
+Santa Justina Ecatepec;19.311;-98.355;46
+San Pedro Ecatepec;19.522;-98.155;13
+#MX;Veracruz
+Luis Echeverría;20.059;-97.094;8
+Licenciado Luis Echeverría Álvarez (Playa Santa);17.316;-93.662;7
+#MY;Selangor
+Eco Sanctuary;2.937;101.535;58
+#NG;Ebonyi State
+Onuebonyi Echara;6.095;8.152;0
+#NL;Friesland
+Echtenerbrug;52.871;5.821;10
+#NL;Gelderland
+Eck en Wiel;51.969;5.457;10
+Echteld;51.910;5.496;5
+#NL;Limburg
+Echt;51.106;5.874;78
+Eckelrade;50.807;5.765;6
+#NL;North Brabant
+Eckart;51.473;5.494;43
+#PE;Cuzco Department
+Echarate;-12.735;-72.616;0
+#PH;Cagayan Valley
+Echague;16.705;121.676;81
+#RS;Vojvodina
+Ečka;45.323;20.443;53
+#TR;Bartın
+Ecikler;41.427;32.308;9
+#TR;Canakkale
+Eceabat;40.184;26.357;51
+#TR;Zonguldak Province
+Eceler;41.332;32.011;5
+#US;Alabama
+Eclectic;32.635;-86.034;10
+#US;California
+Echo Park;34.078;-118.261;438
+#US;Maryland
+Eckhart Mines;39.653;-78.897;9
+#US;Michigan
+Ecorse;42.244;-83.146;93
+#US;Mississippi
+Ecru;34.353;-89.023;10
+#US;New Jersey
+Echelon;39.848;-74.996;107
+#US;Oregon
+Echo;45.742;-119.196;7
+#US;Pennsylvania
+Economy;40.600;-80.225;94
+#US;Texas
+Ector;33.577;-96.273;7
+#US;Washington
+Echo Lake;47.784;-122.047;8
+#UY;San José Department
+Ecilda Paullier;-34.358;-57.049;26
+
+ecan;Essen;DE
+ecbatana;Hamadān;IR
+ecatepec;Ecatepec de Morelos;MX

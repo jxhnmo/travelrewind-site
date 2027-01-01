@@ -1,0 +1,15 @@
+#CZ;South Moravian
+Bzenec;48.973;17.267;43
+#CZ;Ústí nad Labem Region
+Bžany;50.589;13.879;7
+#GE;Abkhazia
+Bzibta;43.247;40.358;48
+Bzipi;43.233;40.377;48
+#MA;Beni Mellal-Khenifra
+Bzou;32.092;-7.048;46
+#SK;Trenčín Region
+Bzince pod Javorinou;48.788;17.774;20
+#UA;Kyiv Oblast
+Bziv;50.317;31.214;8
+
+bzrh;Basrah;IQ

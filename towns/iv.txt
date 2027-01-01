@@ -1,0 +1,276 @@
+#AL;Shkodër County
+Ivanaj;42.285;19.438;8
+#AU;New South Wales
+Saint Ives;-33.730;151.160;184
+St Ives Chase;-33.704;151.165;31
+#AU;Victoria
+Ivanhoe;-37.769;145.043;122
+Ivanhoe East;-37.773;145.062;38
+#BE;Wallonia
+Ivoz-Ramet;50.588;5.466;57
+#BG;Haskovo
+Ivaylovgrad;41.527;26.125;40
+#BG;Ruse
+Ivanovo;43.686;25.956;10
+#BR;Goiás
+Ivolândia;-16.602;-50.794;27
+#BR;Mato Grosso do Sul
+Pôrto Barra do Ivinheima;-22.967;-53.667;145
+Ivinhema;-22.301;-53.829;0
+#BR;Paraná
+Ivaí;-25.011;-50.859;140
+São João do Ivaí;-23.994;-51.819;107
+Santa Isabel do Ivaí;-23.003;-53.197;89
+São Pedro do Ivaí;-23.865;-51.856;87
+Ivaté;-23.409;-53.369;68
+São Carlos do Ivaí;-23.315;-52.476;66
+Rosário do Ivaí;-24.256;-51.249;54
+São Jorge do Ivaí;-23.433;-52.293;52
+Rio Branco do Ivaí;-24.324;-51.312;38
+Ivatuba;-23.619;-52.221;27
+Ariranha do Ivaí;-24.386;-51.585;23
+Nova Aliança do Ivaí;-23.177;-52.602;13
+#BR;Rio Grande do Sul
+Ivorá;-29.520;-53.581;19
+#BY;Minsk
+Ivyanyets;53.886;26.743;42
+#CZ;South Moravian
+Ivančice;49.101;16.378;99
+Ivanovice na Hané;49.305;17.093;30
+Ivanovice;49.264;16.565;19
+Ivaň;48.930;16.576;7
+#DE;Mecklenburg-Vorpommern
+Ivenack;53.711;12.969;10
+#DE;Saxony-Anhalt
+Ivenrode;52.273;11.231;5
+#ES;Catalonia
+Ivorra;41.767;1.400;0
+Ivars d'Urgell;41.680;0.987;0
+#FI;Lapland
+Ivalo;68.660;27.539;40
+#FR;Centre-Val de Loire
+Ivoy-le-Pré;47.345;2.486;9
+#FR;Hauts-de-France
+Ivry-le-Temple;49.229;2.031;6
+#FR;Normandy
+Ivry-la-Bataille;48.883;1.459;27
+#FR;Île-de-France
+Iverny;49.001;2.789;5
+#GB;England
+Ivybridge;50.390;-3.919;119
+Iver Heath;51.536;-0.518;81
+Iver;51.500;-0.500;75
+St Ives;50.209;-5.487;54
+Ivington;52.205;-2.773;31
+Ivinghoe;51.836;-0.630;29
+Ivychurch;51.013;0.889;0
+#GR;Central Macedonia
+Ívira;40.895;23.699;6
+#HR;Bjelovar-Bilogora
+Ivanska;45.779;16.812;6
+#HR;County of Osijek-Baranja
+Ivanovac;45.486;18.637;14
+Ivanovci Gorjanski;45.366;18.417;6
+Ivanovci Đakovački;45.370;18.409;5
+#HR;Koprivnica-Križevci
+Sveti Ivan Žabno;45.946;16.613;10
+Koprivnički Ivanec;46.203;16.817;10
+#HR;Međimurje
+Ivanovec;46.368;16.477;19
+#HR;Varaždin
+Ivanec;46.223;16.120;50
+#HR;Vukovar-Srijem
+Ivankovo;45.289;18.684;51
+#HR;Zagreb
+Ivanja Reka;45.802;16.119;18
+#HR;Zagreb County
+Ivanić-Grad;45.708;16.397;85
+Kloštar Ivanić;45.741;16.424;33
+Sveti Ivan Zelina;45.960;16.243;26
+Ivanec Bistranski;45.847;15.831;9
+Graberje Ivanićko;45.710;16.474;5
+#HU;Fejér
+Iváncsa;47.157;18.820;28
+#HU;Győr-Moson-Sopron
+Iván;47.444;16.906;12
+#HU;Vas County
+Ivánc;46.944;16.502;6
+#IR;East Azerbaijan
+Īvand;38.349;46.117;10
+#IR;West Azerbaijan
+Īvāowghlī;38.715;45.206;33
+#KG;Talas Region
+Ivanovo-Alekseyevka;42.547;72.209;0
+#KM;Grande Comore
+Ivouani;-11.392;43.395;13
+#MD;Orhei
+Ivancea;47.286;28.857;13
+#MG;Atsimo-Atsinanana
+Ivato;-22.417;47.267;80
+#MK;Mogila
+Ivanjevci;41.206;21.359;10
+#MK;Veles
+Ivankovci;41.849;21.820;10
+#NO;Troms
+Ivgobahta;69.391;20.267;5
+#PH;Cagayan Valley
+Ivana;20.370;121.915;14
+#PH;Western Visayas
+Ivisan;11.522;122.691;50
+#RO;Bistrița-Năsăud County
+Ivăneasa;47.339;24.909;6
+#RO;Buzău County
+Ivănețu;45.459;26.492;7
+#RO;Constanța County
+Ivrinezu Mare;44.230;28.066;5
+#RO;Galați County
+Iveşti;45.683;27.517;97
+#RO;Neamț County
+Ivaneș;46.825;25.901;9
+#RO;Timiș County
+Ivanda;45.566;20.942;5
+#RO;Vaslui County
+Iveşti;46.183;27.533;46
+Ivănești;46.635;27.460;13
+Ivănești;46.563;28.118;5
+#RS;Central Serbia
+Velika Ivanča;44.426;20.580;16
+Mala Ivanča;44.590;20.616;12
+Ivanjica;43.580;20.231;0
+#RU;Amur Oblast
+Ivanovka;50.361;127.997;0
+#RU;Belgorod Oblast
+Ivnya;51.058;36.148;78
+#RU;Bryansk Oblast
+Ivot;53.675;34.189;63
+Ivanovka;53.347;34.219;12
+#RU;Buryatiya Republic
+Ivolginsk;51.745;107.284;71
+Verkhnyaya Ivolga;51.752;107.196;10
+#RU;Krasnodar Krai
+Ivanovskaya;45.276;38.464;97
+#RU;Kursk Oblast
+Ivanino;51.645;35.575;23
+#RU;Leningradskaya Oblast'
+Ivangorod;59.372;28.216;111
+#RU;Moscow
+Ivanovskoye;55.767;37.833;1280
+#RU;Primorye
+Ivanovka;43.968;132.482;22
+#RU;Saratov Oblast
+Ivanteyevka;52.268;49.105;61
+#RU;Stavropol Kray
+Ivanovskoye;44.580;41.876;70
+#RU;Vladimir Oblast
+Ivanishchi;55.774;40.427;21
+#RU;Yaroslavl Oblast
+Ivanovskoye;56.868;39.031;8
+#SI;Municipality of Ivančna Gorica
+Ivančna Gorica;45.937;14.805;22
+#SK;Bratislava Region
+Ivanka pri Dunaji;48.187;17.255;72
+#SK;Nitra Region
+Ivanka pri Nitre;48.243;18.116;28
+#SK;Trenčín Region
+Ivanovce;48.830;17.907;11
+#TR;Balıkesir
+İvrindi;39.584;27.486;61
+#UA;Cherkasy
+Ivanky;48.991;30.448;0
+#UA;Chernihiv Oblast
+Ivanivka;51.376;31.290;15
+#UA;Chernivtsi
+Ivanivtsi;48.489;27.034;33
+Ivankivtsi;48.453;25.673;14
+#UA;Crimea
+Ivanovka;45.072;33.661;21
+Ivanovka;44.938;34.252;9
+Ivanovka;45.374;34.720;4
+#UA;Dnipropetrovsk
+Ivanivka;48.725;34.577;20
+Ivanivka;48.100;36.635;10
+#UA;Donetsk
+Ivanivka;48.704;37.517;39
+Ivanivs'ke;48.572;37.917;17
+Ivanopillya;48.473;37.763;15
+Iverske;48.640;36.959;14
+#UA;Kherson
+Ivanivka;46.713;34.550;44
+#UA;Kirovohrad
+Marto-Ivanivka;48.642;33.099;11
+Ivanivka;48.869;32.901;6
+#UA;Kyiv Oblast
+Ivankiv;50.940;29.902;100
+#UA;Luhansk
+Ivanivka;48.243;38.945;73
+Ivanivske;48.529;38.918;31
+#UA;Lviv
+Ivano-Frankove;49.922;23.725;62
+#UA;Mykolaiv
+Ivanivka;46.654;31.665;13
+Ivano-Kepyne;47.042;32.853;8
+Ivanivka;47.891;31.127;7
+Ivanivka;46.901;31.626;6
+Ivanivka;47.796;31.666;5
+#UA;Odesa
+Ivanivka;46.975;30.469;24
+Nova Ivanivka;45.916;29.081;20
+Andriyevo-Ivanivka;47.503;30.462;17
+Ivanove;46.677;30.885;16
+Ivashkiv;48.126;29.204;13
+Ivanchanka;46.343;29.133;6
+#UA;Poltava
+Ivanivka;49.139;34.369;11
+Ivanivka;49.534;32.850;8
+Ivashky;49.595;34.406;7
+Sliporid-Ivanivka;50.209;32.377;6
+Ivanove Selyshche;49.518;33.553;6
+#UA;Sumy
+Ivot;51.984;33.490;9
+#UA;Ternopil
+Ivanivka;49.278;25.824;0
+Ivane-Puste;48.642;26.188;0
+#UA;Vinnytsia
+Ivaniv;49.488;28.345;41
+Ivanopil;49.478;28.203;8
+#UA;Volyn
+Ivanychi;50.636;24.356;0
+#UA;Zakarpattia
+Ivanivtsi;48.471;22.647;12
+#UA;Zaporizhzhia
+Ivanivka;47.478;34.760;23
+Danylo-Ivanivka;46.753;35.280;7
+#UA;Zhytomyr Oblast
+Ivanopil;49.861;28.216;29
+Ivanopil;50.917;28.212;20
+#US;Alabama
+Ivalee;34.035;-86.145;9
+#US;California
+Ivanhoe;36.387;-119.218;45
+#US;District of Columbia
+Ivy City;38.911;-76.988;53
+#US;Georgia
+Ivey;32.907;-83.291;9
+#US;Minnesota
+Ivanhoe;44.463;-96.247;6
+#US;Pennsylvania
+Ivyland;40.208;-75.073;11
+#US;South Carolina
+Iva;34.306;-82.664;13
+#US;Utah
+Ivins;37.169;-113.679;79
+#US;Virginia
+Ivy;38.057;-78.597;9
+Ivanhoe;36.840;-80.967;6
+#ZA;Gauteng
+Ivory Park;-26.002;28.190;1844
+
+ivaki;Iwaki;JP
+ivilnyusi;Vilnius;LT
+ivanava;Ivanovo;RU
+ivanov;Ivanovo;RU
+ivuanovuo;Ivanovo;RU
+ivano frankivs k;Ivano-Frankivsk;UA
+ivano frankivszk;Ivano-Frankivsk;UA
+ivano frankovsk;Ivano-Frankivsk;UA
+ivuano furankiushiku;Ivano-Frankivsk;UA

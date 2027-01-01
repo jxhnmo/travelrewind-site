@@ -1,0 +1,489 @@
+#AR;Corrientes
+Empedrado;-27.952;-58.806;0
+#AR;La Pampa
+Embajador Martini;-35.387;-64.283;13
+#AT;Lower Austria
+Emmersdorf an der Donau;48.241;15.337;8
+#AT;Styria
+Empersdorf;46.999;15.600;5
+#AU;New South Wales
+Emu Plains;-33.750;150.667;84
+Emu Heights;-33.735;150.649;33
+Empire Bay;-33.494;151.363;24
+Emerald Beach;-30.164;153.182;23
+Emerton;-33.744;150.806;22
+Emmaville;-29.444;151.598;5
+#AU;Queensland
+Emerald;-23.523;148.158;149
+Emu Park;-23.257;150.827;23
+#AU;Victoria
+Emerald;-37.932;145.441;59
+#AU;Western Australia
+Embleton;-31.904;115.909;31
+#BE;Flanders
+Emblem;51.162;4.605;38
+#BE;Wallonia
+Embourg;50.590;5.607;61
+Eben-Emael;50.794;5.667;17
+Émines;50.513;4.844;16
+Emptinne;50.325;5.121;10
+#BR;Paraíba
+Emas;-7.108;-37.716;30
+#BR;Piauí
+Manoel Emídio;-8.013;-43.872;52
+#BR;Santa Catarina
+Dona Emma;-26.987;-49.723;42
+#BR;São Paulo
+Emilianópolis;-21.833;-51.483;30
+Embaúba;-20.983;-48.836;23
+#CA;Alberta
+Empire Park;53.485;-113.501;52
+#CA;Newfoundland and Labrador
+Embree;49.303;-55.043;7
+#CA;Ontario
+Dovercourt-Wallace Emerson-Junction;43.666;-79.439;366
+Embrun;45.276;-75.273;87
+Emo;48.633;-93.834;12
+#CA;Quebec
+Ville-Émard;45.450;-73.602;304
+Saint-Émile-de-Suffolk;45.933;-74.916;6
+#CH;Nidwalden
+Emmetten;46.957;8.515;12
+#CH;Zurich
+Embrach;47.506;8.594;71
+Embrach / Embrach (Dorfkern);47.504;8.595;30
+Embrach / Kellersacker;47.515;8.591;15
+Embrach / Bächli;47.512;8.595;7
+Embrach / Ebnet;47.516;8.587;6
+Embrach / Wildbach;47.512;8.591;5
+#CI;Comoé District
+Emanzoukro;6.885;-3.268;14
+#CI;Lagunes District
+Emangbo;5.466;-4.578;13
+#CL;Maule Region
+Empedrado;-35.592;-72.278;43
+#CN;Xinjiang
+Emil;46.647;83.074;0
+Emalgolin Mongolzuxiang;46.671;84.007;0
+#CY;Pafos
+Emba;34.807;32.424;55
+#DE;Baden-Wurttemberg
+Emmingen-Liptingen;47.933;8.883;46
+Empfingen;48.393;8.710;41
+Emerkingen;48.212;9.656;8
+Emeringen;48.234;9.518;1
+#DE;Bavaria
+Emskirchen;49.553;10.713;62
+Emmering;48.183;11.283;61
+Emersacker;48.490;10.674;14
+Emmering;47.998;12.056;14
+Emtmannsberg;49.892;11.645;11
+#DE;Lower Saxony
+Emstek;52.834;8.157;113
+Emsbüren;52.394;7.304;96
+Emlichheim;52.611;6.851;68
+Embsen;53.176;10.346;25
+Emtinghausen;52.933;8.967;17
+Emmendorf;53.020;10.565;8
+#DE;Rheinland-Pfalz
+Emmelshausen;50.155;7.552;49
+Emmerzhausen;50.700;8.035;8
+Emmelbaum;50.050;6.267;1
+#DE;Saxony-Anhalt
+Emseloh;51.502;11.392;6
+#DE;Schleswig-Holstein
+Emkendorf;54.263;9.847;15
+Emmelsbüll-Horsbüll;54.817;8.700;10
+Embühren;54.171;9.591;2
+#DE;Thuringia
+Emleben;50.894;10.703;8
+Empfertshausen;50.667;10.100;7
+#EC;Tungurahua Province
+Emilio María Terán;-1.223;-78.513;0
+#ES;Aragon
+Embid de Ariza;41.378;-1.974;1
+#ES;Castille and León
+San Emiliano;42.972;-6.001;8
+Modúbar de la Emparedada;42.261;-3.660;4
+#ES;Castille-La Mancha
+Embid;40.973;-1.712;1
+#ES;Catalonia
+Empuriabrava;42.247;3.121;80
+#ES;Madrid
+Embajadores;40.409;-3.702;462
+#ES;Valencia
+Emperador;39.550;-0.333;3
+#FR;Auvergne-Rhône-Alpes
+Empurany;45.024;4.609;5
+#FR;Bourgogne-Franche-Comté
+Émagny;47.312;5.869;6
+#FR;Hauts-de-France
+Emmerin;50.595;3.001;31
+Émerchicourt;50.308;3.245;10
+Embreville;50.029;1.542;6
+#FR;New Aquitaine
+Saint-Émilion;44.893;-0.156;26
+#FR;Normandy
+Émanville;49.622;0.960;6
+Émalleville;49.098;1.160;5
+#FR;Provence-Alpes-Côte d'Azur
+Embrun;44.564;6.495;71
+#FR;Île-de-France
+Émerainville;48.813;2.621;70
+Émancé;48.591;1.731;8
+#GB;England
+Emerson Park;51.575;0.232;120
+Emneth;52.642;0.209;23
+Embsay;53.977;-1.993;17
+Emley;53.614;-1.631;15
+Empingham;52.667;-0.596;9
+Embleton;55.496;-1.636;4
+Emberton;52.137;-0.707;3
+#GB;Wales
+Newcastle Emlyn;52.041;-4.467;19
+#GR;North Aegean
+Emporeiós;38.188;26.029;37
+#GR;South Aegean
+Emporeío;36.358;25.446;37
+Émponas;36.227;27.856;12
+#GR;West Greece
+Empesós;39.024;21.320;6
+#GR;West Macedonia
+Empório;40.489;21.558;7
+#GW;
+Empada;11.550;-15.233;27
+#HN;Olancho Department
+La Empalizada;14.650;-86.133;9
+#HR;Požega-Slavonia
+Eminovci;45.357;17.731;6
+#HU;Borsod-Abaúj-Zemplén
+Emőd;47.933;20.817;54
+#ID;Bali
+Empalan;-8.395;115.151;0
+#ID;West Java
+Emblegan;-7.133;108.421;0
+Emplak;-7.661;108.730;0
+#ID;West Sumatra
+Simpang Empat;0.097;99.823;0
+#IE;Ulster
+Emyvale;54.341;-6.959;7
+#IL;Southern District
+Emunim;31.744;34.675;11
+#IR;Alborz Province
+Yengī Emām;35.939;50.722;50
+#IR;Bushehr
+Emām Ḩasan;29.843;50.263;27
+#IR;Chaharmahal and Bakhtiari
+Dastgerd-e Emāmzādeh;32.100;50.987;28
+Emām Qeys;31.750;51.305;28
+#IR;Fars
+Emām Shahr;28.447;53.153;58
+Shahrak-e Emam;28.853;55.016;38
+#IR;Khuzestan
+Shahr-e Emām;32.228;48.426;114
+#IR;Māzandarān
+Emāmzādeh ‘Abdollāh;36.406;52.309;58
+Emāmrūd;36.687;51.364;7
+#IR;Tehran
+Shahrak-e Emām Ḩasan;35.488;51.346;54
+#IT;Aosta Valley
+Emarese;45.725;7.690;0
+#IT;Emilia-Romagna
+Castelfranco Emilia;44.594;11.050;173
+Finale Emilia;44.834;11.294;90
+Montecchio Emilia;44.699;10.452;85
+Campagnola Emilia;44.839;10.765;45
+#IT;Lazio
+Arci-Empolitana;41.948;12.825;10
+#IT;Lombardy
+Pieve Emanuele;45.351;9.203;117
+#KZ;Aktobe
+Embi;48.830;58.150;188
+#MA;Beni Mellal-Khenifra
+Oulad Embarek;32.272;-6.450;118
+#MX;Aguascalientes
+Emiliano Zapata;22.106;-102.300;30
+#MX;Baja California
+Emiliano Zapata;30.754;-116.003;58
+#MX;Campeche
+Colonia Emiliano Zapata;18.665;-92.311;13
+#MX;Chiapas
+Emiliano Zapata;16.172;-94.064;34
+Emiliano Zapata;16.727;-93.810;15
+Emiliano Zapata;16.162;-93.262;15
+Emiliano Zapata;16.182;-91.968;12
+Emiliano Zapata;15.669;-92.239;12
+Emiliano Zapata;16.289;-90.621;11
+Emiliano Zapata;17.338;-92.290;9
+Emilio Rabasa;17.697;-92.169;9
+Emiliano Zapata;17.218;-93.343;9
+Emiliano Zapata;16.683;-93.221;9
+Emiliano Zapata;16.397;-91.342;8
+Campamento General Emiliano Zapata;17.293;-93.563;8
+Embarcadero de Jericó (El Siglo);16.201;-92.936;7
+Nicolás Bravo Dos Anexo Emiliano Zapata;15.335;-92.846;7
+Emiliano Zapata;16.183;-92.416;7
+General Emiliano Zapata Dos;16.665;-92.949;6
+Emiliano Zapata;17.254;-92.639;6
+Emiliano Zapata;17.146;-92.419;6
+Emiliano Zapata;17.459;-93.100;5
+Emiliano Zapata;15.132;-92.574;5
+#MX;Chihuahua
+Colonia Emiliano Zapata;28.371;-105.612;82
+#MX;Coahuila
+Emiliano Zapata;25.489;-102.944;8
+Emiliano Zapata (Albia);25.855;-103.177;7
+#MX;Durango
+Emiliano Zapata;24.443;-103.889;20
+Emilio Carranza;25.259;-103.945;8
+#MX;Guanajuato
+Empalme Escobedo;20.672;-100.749;134
+San Miguel Eménguaro;20.164;-100.886;17
+San Antonio Eménguaro;20.140;-100.879;11
+La Palma de Eménguaro;20.142;-100.895;8
+Colonia Emiliano Zapata;20.506;-100.981;7
+Colonia Emiliano Zapata (El Cerrito);20.984;-101.459;6
+Emiliano Zapata;20.618;-101.043;6
+Emiliano Zapata;21.632;-100.962;5
+#MX;Guerrero
+El Embarcadero;16.964;-100.002;14
+Colonia Emperador Cuauhtémoc;18.294;-100.294;5
+#MX;Hidalgo
+Emiliano Zapata;19.654;-98.544;87
+Emiliano Zapata;20.078;-98.407;9
+#MX;Jalisco
+Villa Emiliano Zapata;20.166;-102.992;29
+Emiliano Zapata (El Ranchito);19.244;-104.719;18
+Emiliano Zapata;19.385;-104.966;13
+#MX;Michoacán
+Emiliano Zapata;19.992;-102.614;37
+Colonia Emiliano Zapata (San Juan Zitácuaro);19.448;-100.306;19
+Emiliano Zapata;19.338;-101.935;14
+Chincua (Colonia Emiliano Zapata);19.760;-100.290;7
+Las Tortugas (Emiliano Zapata);20.140;-101.414;6
+Emiliano Zapata;19.877;-101.073;6
+El Huérfano (Emiliano Zapata);19.774;-100.304;5
+#MX;Morelos
+Lázaro Cárdenas (El Empalme);18.932;-99.025;15
+Emiliano Zapata (Casahuates);18.931;-98.959;11
+Empleado Municipal;18.786;-98.907;6
+#MX;México
+Emiliano Zapata (Santo Domingo);19.580;-99.788;73
+Emilio Portes Gil;19.644;-99.917;37
+Colonia Emiliano Zapata;19.391;-99.525;32
+Colonia Emiliano Zapata Ejido de Tenancingo;18.954;-99.559;25
+Emiliano Zapata (San José Bata);19.911;-99.007;22
+Colonia Emiliano Zapata;19.124;-99.581;13
+Barrio Tepetitlán Emilio Portes Gil;19.653;-99.887;10
+Colonia Ejidal Emiliano Zapata;19.300;-99.457;6
+Colonia Emiliano Zapata;19.686;-99.656;5
+#MX;Nayarit
+Emiliano Zapata;21.365;-104.914;17
+Colonia Emiliano Zapata;21.829;-105.220;17
+#MX;Nuevo León
+Emiliano Zapata;25.910;-100.281;62
+#MX;Oaxaca
+Emiliano Zapata;17.485;-95.209;6
+Emiliano Zapata;16.935;-96.716;6
+Emiliano Zapata;16.761;-96.834;5
+#MX;Puebla
+Emilio Portes Gil;19.308;-97.510;30
+Emilio Carranza (Santa Cruz);19.713;-97.653;16
+Emancipación Quetzalapa;19.173;-97.392;10
+Emiliano Zapata Nexatengo;18.882;-98.410;8
+Emiliano Zapata los Molinos;18.948;-98.394;6
+Emilio Portes Gil;18.924;-98.350;6
+#MX;Querétaro
+Villa Emiliano Zapata (Extoraz);21.034;-99.777;8
+#MX;San Luis Potosí
+Emiliano Zapata;21.921;-100.914;15
+Emiliano Zapata;22.172;-98.829;7
+Colonia Emiliano Zapata (El Chamizal);22.402;-101.107;6
+Colonia Emiliano Zapata;21.939;-101.264;5
+#MX;Sinaloa
+Empaque Tarriba;23.900;-106.931;13
+Colonia Emancipación;24.270;-107.205;9
+Emiliano Zapata;24.063;-106.924;9
+Campo Cinco Hermanos (Emiliano Zapata);24.809;-107.859;5
+Emigdio Ruiz;26.375;-109.010;5
+#MX;Tabasco
+Emiliano Zapata;17.995;-92.963;26
+Ingeniero Emilio López Zamora;17.828;-91.061;7
+Emiliano Zapata;17.773;-92.850;7
+Emiliano Zapata 2da. Sección;17.852;-92.594;6
+#MX;Tamaulipas
+Emiliano Zapata;23.025;-98.884;9
+Emiliano Zapata;23.281;-98.926;8
+Empalme;25.898;-97.806;8
+Emiliano Zapata (Ampliación San Germán);25.089;-98.054;8
+Emiliano Zapata;22.720;-98.916;6
+Emiliano Zapata;22.761;-99.980;5
+#MX;Tlaxcala
+Emiliano Zapata;19.559;-97.917;28
+#MX;Veracruz
+Villa Emilio Carranza;19.970;-96.612;57
+Villa Emiliano Zapata;19.364;-96.658;45
+Emiliano Zapata;20.548;-97.525;20
+Emiliano Zapata;20.379;-97.184;15
+Emiliano Zapata;20.863;-97.721;14
+Emiliano Zapata;19.299;-96.975;10
+Emiliano Zapata;20.240;-96.960;7
+Emiliano Zapata;18.710;-96.740;5
+Emilio Carranza (Salinas);17.805;-94.557;5
+Emiliano Zapata;22.179;-98.013;5
+Emiliano Zapata;18.750;-96.938;5
+#MX;Yucatán
+Emiliano Zapata;20.227;-89.467;14
+#MX;Zacatecas
+Emiliano Zapata;23.716;-103.194;21
+Emilio Carranza;24.103;-103.667;18
+Emiliano Zapata;23.573;-103.301;18
+Emiliano Zapata (San Antonio del Burro);23.579;-102.161;5
+Emilio Carranza;22.182;-101.835;5
+#MY;Kedah
+Simpang Empat;6.027;100.396;91
+#MY;Kuala Lumpur
+Taman Ikan Emas;3.116;101.720;100
+Taman Naga Emas;3.078;101.698;24
+#MY;Penang
+Simpang Empat;5.282;100.478;91
+#MY;Sarawak
+Empaong;1.417;111.533;10
+#NG;Rivers State
+Emuoha;4.884;6.860;0
+#NL;Drenthe
+Emmer-Compascuum;52.812;7.047;81
+Emmerhout;52.788;6.939;74
+Emmermeer;52.801;6.893;60
+Emmer-Erfscheidenveen;52.807;6.989;19
+Emmerschans;52.801;6.939;10
+#NL;Gelderland
+Emst;52.316;5.974;13
+Empe;52.156;6.139;7
+#PA;Bocas del Toro Province
+El Empalme;9.415;-82.522;110
+#PA;Panamá Oeste Province
+Nuevo Emperador;9.003;-79.730;20
+#PH;Calabarzon
+Pamayanang University of Philippines Employment Housing Cooperative Subdivision;14.346;120.976;72
+#PH;Ilocos
+San Emilio;17.226;120.612;0
+#PK;Sindh
+Karachi University Employees Co-operative Housing Society;24.963;67.119;410
+Pakistan Employees Cooperative Housing Society;24.874;67.064;195
+#PR;Maunabo
+Emajagua;18.001;-65.883;31
+#PY;Cordillera Department
+Emboscada;-25.124;-57.348;59
+#RO;Vaslui County
+Emil Racoviță;46.871;27.679;11
+#RU;Primorye
+Emar;43.204;132.156;30
+#RU;Tver Oblast
+Emmaus;56.775;36.126;34
+#SE;Kalmar
+Emmaboda;56.633;15.536;48
+#SG;
+Mount Emily Park;1.305;103.847;16
+#TR;Ankara
+Emirler;39.050;32.341;7
+#TR;Antalya
+Emişbeleni;36.618;31.876;15
+Eminciler;36.902;31.065;6
+#TR;Ardahan
+Eminbey;41.548;42.782;1
+#TR;Aydın
+Emirdoğan;37.863;27.945;13
+Malgaç Emir;37.945;28.167;6
+#TR;Balıkesir
+Emirler;39.461;28.228;5
+#TR;Istanbul
+Eminönü;41.018;28.971;555
+#TR;Iğdır
+Emek;39.921;44.026;100
+Yunus Emre Mahallesi;39.884;43.992;22
+#TR;Konya
+Emirgazi;37.902;33.837;85
+#TR;Mersin
+Emirşah;36.084;32.790;7
+#TR;İzmir Province
+Emiralem;38.622;27.148;0
+#TW;Taiwan
+Emei;24.689;121.020;53
+#US;Alabama
+Emerald Mountain;32.448;-86.094;26
+#US;Alaska
+Emmonak;62.778;-164.523;8
+#US;California
+Emeryville;37.831;-122.285;117
+Emerald Lake Hills;37.465;-122.268;43
+Empire;37.638;-120.902;42
+#US;Georgia
+Emerson;34.127;-84.755;15
+#US;Idaho
+Emmett;43.873;-116.499;66
+#US;Iowa
+Emmetsburg;43.113;-94.683;38
+#US;Kentucky
+Eminence;38.370;-85.181;25
+#US;Louisiana
+Empire;29.388;-89.597;10
+#US;Maine
+Embden;44.918;-69.867;9
+#US;Maryland
+Emmitsburg;39.705;-77.327;30
+#US;Minnesota
+Emily;46.731;-93.958;8
+#US;Missouri
+Eminence;37.151;-91.358;6
+#US;Nebraska
+Emerson;42.279;-96.727;8
+#US;New Jersey
+Emerson;40.976;-74.026;77
+#US;New York
+Emerson Hill;40.609;-74.096;154
+#US;North Carolina
+Emerald Isle;34.678;-76.951;37
+#US;Oklahoma
+Empire City;34.420;-98.027;9
+#US;Pennsylvania
+Emmaus;40.540;-75.497;114
+Emerald Lakes;41.088;-75.420;29
+Emigsville;40.008;-76.733;27
+Emsworth;40.510;-80.094;24
+Emporium;41.511;-78.235;19
+Emlenton;41.177;-79.708;6
+#US;Texas
+Emory;32.875;-95.766;13
+#US;Virginia
+Emporia;36.686;-77.542;55
+Emory;36.773;-81.836;13
+#UY;Canelones
+Empalme Olmos;-34.698;-55.893;42
+#ZA;KwaZulu-Natal
+eManzimtoti;-30.052;30.885;138
+eMkhuze;-27.621;32.034;53
+Emaqeleni;-28.926;31.707;27
+Emona;-29.554;31.097;26
+eMdloti;-29.663;31.121;21
+#ZA;Mpumalanga
+Embhojeni;-25.718;31.479;126
+Emtfuntini;-25.684;31.637;113
+eManzana;-25.954;30.563;83
+eMvelo;-26.625;30.662;81
+Emgwenya;-25.637;30.324;74
+eMakhazeni B;-24.951;31.372;61
+eMbangweni;-26.140;30.783;34
+
+embu arte;Embu das Artes;BR
+emabuji mayi;Mbuji-Mayi;CD
+emabandaka;Mbandaka;CD
+eme arr;Paris 15 Vaugirard;FR
+embra;Edinburgh;GB
+emerita;Mérida;MX
+emstaradyama;Amsterdam;NL
+emesa;Homs;SY
+emapanda;Mpanda;TZ
+embree;Garland;US
+emerita;Mérida;VE
+emonti;East London;ZA

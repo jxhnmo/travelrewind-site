@@ -1,0 +1,2538 @@
+#AE;Dubai
+Ar Riqqah;25.268;55.313;82
+#AM;Vayots Dzor
+Rind;39.761;45.178;15
+#AO;Bíe
+Ringoma;-12.399;17.544;0
+#AO;Cuando Province
+Rivungo;-16.334;22.036;0
+#AO;Cubango
+Rito;-16.692;19.088;0
+#AR;Buenos Aires
+Norberto de la Riestra;-35.273;-59.776;52
+#AR;Buenos Aires F.D.
+Villa Santa Rita;-34.611;-58.481;340
+#AR;Chubut
+Río Mayo;-45.686;-70.257;29
+Río Pico;-44.179;-71.368;14
+#AR;Cordoba
+Río Segundo;-31.650;-63.912;222
+Río Ceballos;-31.170;-64.317;166
+Río Primero;-31.334;-63.619;116
+#AR;Corrientes
+Riachuelo;-27.582;-58.745;37
+#AR;Formosa
+Riacho He-He;-25.361;-58.277;36
+#AR;Jujuy
+Rinconada;-22.441;-66.167;0
+#AR;La Pampa
+Miguel Riglos;-36.854;-63.689;24
+#AR;Misiones
+Santa Rita;-27.519;-54.729;23
+#AR;Neuquen
+Rincón de Los Sauces;-37.398;-68.929;0
+#AR;Salta
+Río Piedras;-25.314;-64.910;19
+Rivadavia;-24.186;-62.885;0
+#AR;San Juan
+Rivadavia;-31.532;-68.597;0
+#AR;Santa Cruz
+Río Turbio;-51.536;-72.337;66
+#AR;Santa Fe
+San José del Rincón;-31.604;-60.568;140
+#AT;Burgenland
+Riedlingsdorf;47.350;16.133;17
+Ritzing;47.613;16.495;9
+#AT;Carinthia
+Ritzing;46.848;14.843;5
+Riegersdorf;46.550;13.781;5
+#AT;Lower Austria
+Riederberg;48.250;16.098;9
+Ringelsdorf;48.560;16.873;7
+Rien;47.968;14.748;6
+#AT;Styria
+Ries;47.083;15.485;58
+Ottendorf an der Rittschein;47.048;15.897;9
+Ring;47.287;15.965;9
+Riegersbach;47.417;15.900;7
+Riegersburg;47.000;15.930;7
+Rinnegg;47.162;15.488;5
+Breitenfeld an der Rittschein;47.030;15.958;4
+#AT;Tyrol
+Rietz;47.286;11.031;26
+Rinn;47.250;11.500;19
+Ried im Oberinntal;47.050;10.650;14
+Ried im Zillertal;47.300;11.867;12
+#AT;Upper Austria
+Ried im Innkreis;48.211;13.489;130
+Ried im Traunkreis;48.026;14.075;15
+Ried in der Riedmark;48.271;14.528;14
+Riedersbach;48.024;12.848;9
+Alberndorf in der Riedmark;48.406;14.414;8
+Rindbach;47.806;13.792;5
+#AT;Vorarlberg
+Riezlern;47.358;10.188;21
+Riefensberg;47.501;9.958;11
+#AU;Australian Capital Territory
+Rivett;-35.347;149.038;31
+Richardson;-35.428;149.114;30
+#AU;New South Wales
+Riverwood;-33.947;151.050;121
+Kellyville Ridge;-33.702;150.918;104
+Riverstone;-33.683;150.867;72
+Richmond;-33.600;150.751;54
+North Richmond;-33.581;150.719;49
+Barden Ridge;-34.034;151.012;42
+Riverview;-33.825;151.162;34
+Mount Riverview;-33.731;150.635;30
+Lightning Ridge;-29.427;147.979;26
+McLeans Ridges;-28.800;153.383;5
+#AU;Northern Territory
+Darwin River;-12.819;130.970;7
+#AU;Queensland
+Bracken Ridge;-27.317;153.031;167
+Kippa-Ring;-27.226;153.083;97
+Acacia Ridge;-27.583;153.033;74
+Middle Ridge;-27.607;151.967;69
+Riverhills;-27.559;152.911;40
+Richlands;-27.596;152.953;35
+Riverview;-27.600;152.850;30
+Park Ridge;-27.717;153.033;25
+Alice River;-19.334;146.614;24
+Park Ridge South;-27.727;153.033;17
+River Heads;-25.416;152.913;15
+Black River;-19.225;146.618;15
+Maroochy River;-26.578;153.019;15
+Mission River;-12.595;141.958;12
+Ripley;-27.717;152.833;9
+Lockhart River;-12.787;143.344;8
+Richmond;-20.732;143.144;8
+South Ripley;-27.717;152.816;7
+#AU;South Australia
+Seaford Rise;-35.193;138.482;60
+Ridgehaven;-34.821;138.705;39
+Risdon Park;-33.197;137.994;37
+Richmond;-34.942;138.563;32
+Risdon Park South;-33.211;137.995;21
+Ridleyton;-34.893;138.572;11
+Riverton;-34.155;138.748;10
+Riverglades;-35.099;139.302;8
+#AU;Tasmania
+Riverside;-41.421;147.051;63
+Risdon Vale;-42.812;147.357;29
+Richmond;-42.736;147.438;15
+Stony Rise;-41.196;146.330;6
+Ridgley;-41.148;145.833;6
+Mountain River;-42.949;147.133;5
+#AU;Victoria
+Richmond;-37.818;145.002;286
+Ringwood;-37.817;145.233;191
+Ringwood East;-37.817;145.250;108
+Ringwood North;-37.800;145.233;96
+Botanic Ridge;-38.144;145.268;67
+Ripponlea;-37.878;144.995;15
+Little River;-37.967;144.500;14
+Rippleside;-38.126;144.355;9
+#AU;Western Australia
+Southern River;-32.107;115.959;129
+Rivervale;-31.955;115.913;109
+Margaret River;-33.955;115.076;76
+Riverton;-32.035;115.899;55
+Ridgewood;-31.662;115.723;45
+Mount Richon;-32.173;116.021;19
+#BA;Federation of B&H
+Varoška Rijeka;45.089;16.019;66
+#BA;Srpska
+Gornji Ribnik;44.418;16.817;0
+#BE;Flanders
+Rijkevorsel;51.348;4.761;106
+Rijmenam;51.002;4.584;58
+Rillaar;50.974;4.892;55
+Rijkhoven;50.833;5.515;13
+Riksingen;50.804;5.463;10
+Rijkel;50.809;5.261;8
+#BE;Wallonia
+Rotheux-Rimière;50.534;5.481;29
+Richelle;50.714;5.696;16
+Rienne;49.993;4.885;7
+Rivière;50.357;4.874;6
+#BG;Kyustendil
+Rila;42.126;23.133;30
+#BN;Brunei-Muara District
+Kampung Rimba;4.941;114.906;53
+#BO;Santa Cruz Department
+Santa Rita;-17.980;-63.371;24
+#BO;Tarija Department
+Entre Ríos;-21.527;-64.173;27
+#BQ;Bonaire
+Dorp Rincon;12.238;-68.331;19
+#BR;Alagoas
+Dois Riachos;-9.393;-37.101;99
+#BR;Bahia
+Ribeira do Amparo;-11.047;-38.433;146
+Rio de Contas;-13.585;-41.816;129
+Rio do Pires;-13.128;-42.292;117
+Ribeirão do Largo;-15.459;-40.741;97
+#BR;Espírito Santo
+Rio Novo do Sul;-20.863;-40.936;111
+#BR;Goiás
+Rialma;-15.315;-49.584;122
+Santa Rita do Araguaia;-17.326;-53.205;59
+Rianápolis;-15.447;-49.510;40
+Rio Quente;-17.774;-48.773;39
+Santa Rita do Novo Destino;-15.135;-49.120;27
+Rio Quente;-17.809;-48.761;0
+#BR;Maranhão
+Santa Rita;-3.864;-43.860;132
+Ribamar Fiquene;-5.930;-47.384;74
+Porto Rico do Maranhão;-1.860;-44.586;60
+Sucupira do Riachão;-6.411;-43.546;50
+#BR;Mato Grosso
+Ribeirão Cascalheira;-12.942;-51.824;104
+Rio Branco;-15.241;-58.116;45
+Santa Rita do Trivelato;-13.815;-55.276;35
+Ribeirãozinho;-16.489;-52.694;27
+#BR;Mato Grosso do Sul
+Costa Rica;-23.417;-54.650;129
+Rio Negro;-19.449;-54.987;48
+Santa Rita do Pardo;-21.302;-52.829;0
+#BR;Minas Gerais
+Entre Rios de Minas;-20.671;-44.066;147
+Rio Piracicaba;-19.929;-43.174;146
+Rio Paranaíba;-19.194;-46.247;145
+Rio Casca;-20.226;-42.651;128
+Rio Vermelho;-18.294;-43.009;126
+Rio Acima;-20.087;-43.789;103
+Riacho dos Machados;-16.006;-43.049;88
+Rio Novo;-21.477;-43.126;85
+Santa Rita de Caldas;-22.029;-46.337;85
+Desterro de Entre Rios;-20.660;-44.333;77
+Riachinho;-16.230;-45.992;69
+Santa Rita de Minas;-19.874;-42.132;68
+Santa Rita do Itueto;-19.360;-41.380;58
+Rio Manso;-20.265;-44.308;56
+Rio Espera;-20.855;-43.474;54
+Santana do Riacho;-19.169;-43.714;53
+Rio Preto;-22.089;-43.828;51
+Ritápolis;-21.026;-44.324;50
+Santa Rita de Jacutinga;-22.149;-44.095;48
+Rio do Prado;-16.608;-40.570;46
+Ribeirão Vermelho;-21.191;-45.062;41
+Santa Rita de Ibitipoca;-21.563;-43.915;33
+Cascalho Rico;-18.576;-47.877;27
+Rio Doce;-20.245;-42.896;25
+#BR;Paraná
+Manoel Ribas;-24.516;-51.668;142
+Rio Bonito do Iguaçu;-25.491;-52.526;139
+Ribeirão do Pinhal;-23.407;-50.357;129
+Ribeirão Claro;-23.194;-49.758;106
+Grandes Rios;-24.146;-51.506;56
+Entre Rios do Oeste;-24.706;-54.245;46
+Rio Branco do Ivaí;-24.324;-51.312;38
+Mato Rico;-24.705;-52.146;33
+Rio Bom;-23.762;-51.411;32
+Porto Rico;-22.772;-53.267;32
+#BR;Paraíba
+Riacho dos Cavalos;-6.438;-37.651;85
+Riachão do Poço;-7.152;-35.264;47
+Riachão do Bacamarte;-7.248;-35.663;47
+Riachão;-6.543;-35.629;29
+Riacho de Santo Antônio;-7.693;-36.157;20
+Riachão;-6.541;-35.661;0
+#BR;Piauí
+Baixa Grande do Ribeiro;-7.850;-45.214;133
+Ribeiro Gonçalves;-7.558;-45.242;62
+Rio Grande do Piauí;-7.776;-43.135;58
+Riacho Frio;-10.125;-44.953;42
+Nova Santa Rita;-8.074;-42.050;41
+Ribeira do Piauí;-7.692;-42.713;41
+#BR;Rio Grande do Norte
+Rio do Fogo;-5.273;-35.383;107
+Riachuelo;-5.815;-35.825;74
+Riacho de Santana;-6.263;-38.316;41
+Riacho da Cruz;-5.936;-37.946;27
+#BR;Rio Grande do Sul
+Barra do Ribeiro;-30.291;-51.301;122
+Riozinho;-29.641;-50.453;45
+Rio dos Índios;-27.300;-52.841;28
+Entre Rios do Sul;-27.528;-52.733;27
+Doutor Ricardo;-29.086;-51.992;19
+#BR;Rio de Janeiro
+Rio das Flores;-22.168;-43.586;93
+#BR;Rondônia
+Rio Crespo;-9.705;-62.900;35
+#BR;Santa Catarina
+Rio dos Cedros;-26.738;-49.274;109
+Rio do Oeste;-27.192;-49.797;77
+Rio do Campo;-26.949;-50.141;65
+Rio das Antas;-26.899;-51.074;63
+Rio Fortuna;-28.131;-49.105;48
+Riqueza;-27.067;-53.322;48
+Entre Rios;-26.724;-52.561;34
+Rio Tavares;-27.645;-48.475;26
+Rio Rufino;-27.861;-49.779;24
+#BR;Sergipe
+Riachuelo;-10.728;-37.187;87
+#BR;São Paulo
+Rio Pequeno;-23.571;-46.759;1316
+Ribeirão Bonito;-22.067;-48.176;110
+Riolândia;-19.981;-49.682;106
+Rinópolis;-21.726;-50.722;93
+Rincão;-21.587;-48.071;91
+Ribeirão Grande;-24.099;-48.365;74
+Riversul;-23.829;-49.433;56
+Ribeirão do Sul;-22.784;-49.934;47
+Ribeirão Corrente;-20.457;-47.590;46
+Rifaina;-20.081;-47.421;40
+Ribeira;-24.657;-49.009;31
+Santa Rita d'Oeste;-20.144;-50.830;27
+Ribeirão dos Índios;-21.838;-51.602;20
+Flora Rica;-21.676;-51.384;15
+#BR;Tocantins
+Rio Sono;-9.344;-47.902;48
+Riachinho;-6.438;-48.138;40
+Rio dos Bois;-9.345;-48.535;28
+Rio da Conceição;-11.400;-46.883;18
+Santa Rita do Tocantins;-10.865;-48.908;0
+#BZ;Orange Walk District
+August Pine Ridge;17.973;-88.725;22
+Chan Pine Ridge;18.037;-88.583;6
+#CA;Alberta
+Saddle Ridge;51.133;-113.947;244
+High River;50.583;-113.869;143
+Riverbend;50.975;-114.014;92
+Rocky Ridge;51.145;-114.245;82
+Cougar Ridge;51.071;-114.208;72
+Peace River;56.237;-117.292;68
+Valley Ridge;51.097;-114.257;54
+Richmond;51.031;-114.114;52
+Discovery Ridge;51.016;-114.213;43
+Ritchie;53.513;-113.480;42
+Belle Rive;53.623;-113.476;40
+Deer Ridge;50.926;-114.014;38
+Richfield;53.468;-113.458;33
+Rhatigan Ridge;53.475;-113.588;33
+Lee Ridge;53.469;-113.446;27
+Rimbey;52.633;-114.235;26
+Canon Ridge;53.579;-113.379;20
+Riverdale;53.544;-113.470;20
+Rideau Park;53.479;-113.505;19
+Maple Ridge;50.956;-114.037;18
+Maple Ridge;53.502;-113.363;17
+Rio Terrace;53.508;-113.588;13
+Spirit River;55.783;-118.836;12
+Ogilvie Ridge;53.464;-113.564;10
+Rideau Park;51.023;-114.074;7
+Richford;53.427;-113.508;5
+#CA;British Columbia
+Arbutus Ridge;49.250;-123.169;153
+Powell River;49.833;-124.524;132
+Eagle Ridge;49.288;-122.822;110
+Riverwood;49.256;-122.736;90
+East Richmond-Fraser Lands;49.160;-123.030;46
+Juniper Ridge;50.667;-120.250;42
+Indian River;49.323;-122.961;37
+Chase River;49.133;-123.917;29
+Tumbler Ridge;55.130;-120.994;25
+River Springs;49.283;-122.767;23
+Oyster River;49.867;-125.133;15
+Gold River;49.781;-126.050;12
+Riverside East;49.322;-123.012;8
+Englishman River South;49.282;-124.282;7
+Park Ridge;49.295;-122.765;7
+Riverside West;49.316;-123.014;7
+#CA;Manitoba
+River East;49.936;-97.067;879
+River Heights;49.867;-97.160;576
+River Park South;49.811;-97.106;135
+Fort Richmond;49.792;-97.144;123
+Richmond West;49.783;-97.166;82
+Whyte Ridge;49.811;-97.208;73
+North River Heights;49.869;-97.184;54
+River-Osborne;49.880;-97.139;50
+Riverview;49.865;-97.125;43
+Swan River;52.106;-101.268;42
+Central River Heights;49.860;-97.185;32
+South River Heights;49.853;-97.187;26
+Ridgewood South;49.845;-97.303;17
+Richmond Lakes;49.770;-97.166;16
+Linden Ridge;49.822;-97.189;16
+River West Park;49.867;-97.318;14
+Rivers;50.031;-100.240;13
+Ridgedale;49.866;-97.276;7
+Gods River;54.842;-94.090;6
+#CA;New Brunswick
+Vallée-des-Rivières;47.215;-67.961;42
+Three Rivers;45.912;-65.152;40
+Rivière-du-Nord;47.723;-65.184;35
+Five Rivers;46.557;-64.905;34
+Lakeland Ridges;45.971;-67.490;24
+Miramichi River Valley;46.615;-65.902;20
+Eel River Crossing;48.016;-66.422;18
+Keswick Ridge;46.000;-66.882;17
+Richibucto;46.681;-64.880;14
+Shediac Bridge-Shediac River;46.269;-64.600;12
+Black River-Hardwicke;47.021;-65.208;11
+Cap-de-Richibucto;46.595;-64.779;11
+Big River;47.579;-65.674;8
+Rivière-Verte;47.320;-68.143;7
+#CA;Newfoundland and Labrador
+South River;47.523;-53.279;7
+North River;47.544;-53.310;6
+North West River;53.527;-60.144;6
+Trout River;49.483;-58.132;5
+#CA;Northwest Territories
+Hay River;60.816;-115.800;35
+#CA;Nova Scotia
+Fall River;44.817;-63.615;115
+Tam O'Shanter Ridge;44.689;-63.527;25
+River John;45.750;-63.049;24
+Lancaster Ridge;44.689;-63.569;12
+Georges River;46.213;-60.315;7
+Clyde River;43.633;-65.482;6
+#CA;Nunavut
+Clyde River;70.472;-68.590;12
+#CA;Ontario
+South Riverdale;43.649;-79.336;279
+Willowridge-Martingrove-Richview;43.684;-79.554;222
+North Riverdale;43.672;-79.351;119
+Belle River;42.293;-82.712;96
+Grand River South;43.450;-80.404;96
+Rideau Heights;44.258;-76.486;66
+Grand River North;43.459;-80.432;48
+Current River;48.469;-89.187;47
+Deep River;46.100;-77.499;43
+Richmond;45.183;-75.833;41
+Blind River;46.183;-82.958;34
+Cataraqui River East;44.254;-76.458;33
+Ridgetown;42.435;-81.887;30
+South River;45.833;-79.383;11
+Chalk River;46.017;-77.449;10
+White River;48.592;-85.278;6
+#CA;Prince Edward Island
+Three Rivers;46.184;-62.568;79
+Clyde River;46.217;-63.265;6
+#CA;Quebec
+Les Rivières;46.818;-71.272;770
+Richelieu;45.443;-73.246;52
+Rivière-Rouge;46.417;-74.866;46
+New-Richmond;48.161;-65.858;37
+Rigaud;45.479;-74.302;36
+Château-Richer;46.960;-71.032;36
+Grande-Riviere;48.400;-64.501;34
+Richmond;45.658;-72.142;32
+Ripon;45.783;-75.099;17
+Saint-François-de-la-Rivière-du-Sud;46.887;-70.715;16
+Rivière-Héva;48.233;-78.216;15
+Riviere-Bleue;47.434;-69.043;13
+Saint-Denis-sur-Richelieu;45.783;-73.149;11
+Rivière-Ouelle;47.433;-70.017;10
+Longue-Rive;48.535;-69.260;9
+Saint-Pierre-de-la-Rivière-du-Sud;46.920;-70.630;8
+Saint-Mathieu-de-Rioux;48.183;-68.987;7
+Saint-Pierre-de-Véronne-à-Pike-River;45.117;-73.066;5
+#CA;Saskatchewan
+Walsh Acres-Lakeridge-Garden Ridge;50.497;-104.657;131
+Al Ritchie;50.442;-104.585;79
+River Heights;52.163;-106.634;46
+Riversdale;52.125;-106.679;27
+Aspen Ridge;52.178;-106.552;23
+Richmond Heights;52.153;-106.645;10
+Carrot River;53.283;-103.584;10
+Big River;53.833;-107.018;7
+#CH;Bern
+Ringgenberg;46.701;7.894;25
+Riggisberg;46.810;7.480;20
+#CH;Fribourg
+Riaz;46.642;7.062;19
+#CH;Lucerne
+Richenthal;47.218;7.945;8
+#CH;Solothurn
+Riedholz;47.232;7.568;16
+#CH;Thurgau
+Rickenbach bei Wil;47.449;9.049;27
+#CH;Ticino
+Riviera;46.131;8.717;43
+Riva San Vitale;45.901;8.972;24
+#CH;Valais
+Riddes;46.173;7.224;22
+#CH;Zurich
+Richterswil;47.206;8.697;102
+Richterswil / Richterswil (Dorfkern);47.203;8.705;33
+Wallisellen / Rieden;47.417;8.600;23
+Richterswil / Dorfkern;47.207;8.706;12
+Richterswil / Burghalde;47.210;8.691;11
+Regensdorf / Feldblumen-Riedthofstrasse;47.436;8.467;11
+Effretikon / Rikon;47.431;8.686;11
+Rikon / Rikon (Dorfkern);47.446;8.798;8
+Riedt;47.501;8.471;8
+Rietgrabenhang;47.424;8.577;8
+Rickenbach;47.552;8.797;7
+Buchs / Ringstrasse;47.455;8.440;6
+Rifferswil;47.244;8.497;6
+Riedikon;47.332;8.713;5
+#CL;Los Lagos Region
+Río Negro;-40.796;-73.215;38
+#CL;O'Higgins Region
+Rinconada de Malloa;-34.440;-70.942;25
+#CL;Valparaiso
+Rinconada de Los Andes;-32.833;-70.688;88
+#CN;Fujian
+Rixi;26.350;119.272;0
+#CN;Jiangsu
+Rixinhe;31.922;121.680;0
+#CN;Jiangxi
+Rifeng;27.297;116.911;0
+Ridong;25.984;116.270;0
+#CN;Qinghai
+Riyue;36.538;101.154;0
+#CN;Tibet
+Rinbung;29.267;89.809;0
+Rinang;29.008;92.608;0
+Rixing;28.902;89.275;0
+Ritu;33.384;79.730;0
+#CO;Bolívar
+Río Viejo;8.589;-73.840;81
+#CO;Caldas Department
+Risaralda;5.164;-75.767;54
+#CO;Cauca Department
+Villa Rica;3.175;-76.462;0
+#CO;Cesar Department
+Río de Oro;8.292;-73.385;144
+#CO;Chocó
+Riosucio;7.443;-77.120;72
+Santa Rita;5.186;-76.472;0
+#CO;Cundinamarca
+Ricaurte;4.281;-74.765;108
+San Juan de Rioseco;4.848;-74.621;0
+#CO;Nariño
+Ricaurte;1.215;-77.998;26
+#CO;Risaralda Department
+Pueblo Rico;5.222;-76.030;144
+#CO;Santander Department
+Rionegro;7.265;-73.150;0
+#CO;Valle del Cauca Department
+Riofrío;4.158;-76.288;92
+#CR;Alajuela Province
+Río Segundo;10.240;-84.317;99
+#CR;Cartago Province
+Tres Ríos;9.907;-83.988;104
+#CV;Mosteiros
+Ribeira Ilhéu;15.037;-24.377;6
+#CV;Paul
+Cabo da Ribeira;17.122;-25.050;6
+#CV;Praia
+Simão Ribeiro;14.936;-23.528;13
+#CV;Ribeira Brava
+Ribeira Brava;16.616;-24.298;29
+#CV;Ribeira Grande
+Ribeira Grande;17.183;-25.065;30
+#CV;Sal
+Ribeira Funda;16.762;-22.946;14
+#CV;Santa Catarina
+Ribeira da Barca;15.137;-23.759;20
+Achada Riba;15.092;-23.666;20
+Rincão;15.061;-23.765;12
+Ribeirao Manuel;15.108;-23.705;11
+#CV;Santa Cruz
+Ribeira Seca;15.102;-23.533;6
+#CV;São Domingos
+Ribeirão Chiqueiro;15.006;-23.524;11
+#CV;São Filipe
+Ribeira Filipe;14.987;-24.431;5
+#CV;São Vicente
+Ribeirinha;16.888;-24.976;82
+Ribeira Bote;16.884;-24.984;33
+Ribeira de Craquinha;16.870;-24.980;27
+Ribeira de Julião;16.863;-24.984;23
+Ribeira de Passarão;16.868;-24.975;9
+Ribeira Julião;16.856;-24.987;8
+Ribeira da Vinha;16.862;-25.000;5
+#CV;Tarrafal
+Ribeira da Prata;15.229;-23.745;10
+#CY;Ammochostos
+Rizokárpaso;35.597;34.379;52
+#CZ;Central Bohemia
+Řitka;49.895;14.299;14
+#CZ;South Bohemian Region
+Římov;48.856;14.487;7
+#CZ;South Moravian
+Říčany;49.215;16.394;21
+Řícmanice;49.257;16.694;8
+#CZ;Vysocina
+Nová Říše;49.139;15.564;8
+Stará Říše;49.180;15.595;7
+#CZ;Ústí nad Labem Region
+Libkovice pod Řípem;50.392;14.342;5
+#DE;Baden-Wurttemberg
+Rielasingen-Worblingen;47.735;8.840;120
+Riedlingen;48.155;9.476;104
+Riedenberg;48.737;9.214;63
+Riederich;48.560;9.269;44
+Rickenbach;47.619;7.979;39
+Riegel;48.151;7.749;35
+Rietheim-Weilheim;48.017;8.767;26
+Bad Rippoldsau-Schapbach;48.429;8.326;23
+Kirchheim am Ries;48.879;10.400;21
+Ringsheim;48.248;7.778;21
+Riedhausen;47.909;9.429;6
+Weilen unter den Rinnen;48.190;8.765;6
+#DE;Bavaria
+Rimpar;49.857;9.957;77
+Riedenburg;48.964;11.689;57
+Riedering;47.839;12.208;53
+Rimsting;47.881;12.337;35
+Rinchnach;48.950;13.201;33
+Rieden an der Kötz;48.385;10.257;32
+Ried;48.477;11.261;30
+Rieden;49.324;11.942;30
+Ringelai;48.813;13.471;22
+Rieneck;50.093;9.648;21
+Rimbach;49.233;12.883;20
+Rieden;47.950;10.650;12
+Riegsee;47.699;11.234;12
+Riedenberg;50.320;9.861;11
+Rimbach;48.467;12.650;9
+Riekofen;48.917;12.350;8
+Riedenheim;49.557;9.978;8
+Ried;48.290;11.044;0
+#DE;Brandenburg
+Rietz Neuendorf;52.228;14.175;45
+Wendisch Rietz;52.216;14.008;15
+#DE;Hamburg
+Rissen;53.583;9.757;161
+#DE;Hesse
+Rimbach;49.625;8.763;85
+Riebelsdorf;50.878;9.308;8
+#DE;Lower Saxony
+Ritterhude;53.183;8.736;142
+Ricklingen;52.346;9.726;129
+Rieste;52.485;8.011;32
+Riede;52.967;8.950;27
+Ribbesbüttel;52.434;10.510;22
+Ringstedt;53.561;8.849;9
+Riddagshausen;52.269;10.572;6
+Ringe;52.600;6.918;0
+#DE;Mecklenburg-Vorpommern
+Richtenberg;54.201;12.894;14
+Ritzerow;53.661;12.965;5
+#DE;North Rhine-Westphalia
+Riehl;50.967;6.976;112
+#DE;Rheinland-Pfalz
+Rieschweiler-Mühlbach;49.233;7.500;22
+Rimschweiler;49.219;7.376;19
+Rittersdorf;50.000;6.500;13
+Rieden;50.400;7.183;13
+Riol;49.793;6.792;11
+Rhodt unter Rietburg;49.270;8.108;11
+Fehl-Ritzhausen;50.645;8.003;9
+Rivenich;49.876;6.845;7
+Riesweiler;49.959;7.557;7
+Rinnthal;49.217;7.917;7
+Riedelberg;49.183;7.450;5
+Riveris;49.717;6.767;4
+Rinzenberg;49.683;7.133;3
+Rittersheim;49.665;8.058;2
+Riegenroth;50.050;7.583;2
+Rimsberg;49.650;7.217;1
+#DE;Saxony
+Rietschen;51.400;14.783;31
+Rittersgrün;50.480;12.793;19
+Ringenhain;51.079;14.334;9
+#DE;Saxony-Anhalt
+Rieder;51.733;11.167;20
+Riestedt;51.495;11.360;15
+Rippach;51.227;12.063;7
+Riethnordhausen;51.421;11.237;6
+#DE;Schleswig-Holstein
+Risum-Lindholm;54.758;8.869;36
+Rickling;54.005;10.170;33
+Rieseby;54.541;9.817;26
+Lohe-Rickelshof;54.188;9.071;20
+Rickert;54.332;9.665;11
+Riepsdorf;54.226;10.972;11
+Ringsberg;54.807;9.598;5
+Ritzerau;53.662;10.566;3
+#DE;Thuringia
+Riethnordhausen;51.083;11.000;11
+Ringleben;51.367;11.217;10
+Rippershausen;50.600;10.350;10
+Ringleben;51.100;10.950;6
+Ritschenhausen;50.510;10.432;4
+Rittersdorf;50.817;11.233;3
+Riethgen;51.250;11.117;3
+#DK;Central Jutland
+Ringkøbing;56.090;8.244;99
+#DK;South Denmark
+Ribe;55.331;8.770;84
+Ringe;55.238;10.479;65
+#DO;Baoruco Province
+Los Ríos;18.521;-71.591;44
+#DO;Duarte Province
+Villa Riva;19.181;-69.913;57
+#DO;Elías Piña
+Río Limpio;19.245;-71.531;14
+#DO;La Vega
+Rincón;19.119;-70.406;59
+Río Verde Arriba;19.316;-70.566;36
+#DO;María Trinidad Sánchez
+Río San Juan;19.644;-70.076;90
+#DZ;Aïn Defla
+Hammam Righa;36.380;2.399;85
+#EC;Azuay
+Ricaurte;-2.862;-78.964;0
+#EC;Esmeraldas
+Río Verde;1.073;-79.413;0
+#EC;Los Ríos
+Ricaurte;-1.571;-79.468;0
+#EC;Manabí
+Ríochico;-0.995;-80.417;0
+Ricaurte;-0.583;-80.041;0
+#EE;Harjumaa
+Riisipere;59.114;24.311;11
+#EE;Lääne
+Ridala;58.877;23.615;32
+Risti;59.000;24.060;6
+#EE;Pärnumaa
+Risti;58.561;23.839;6
+#ES;Andalusia
+Paterna de Rivera;36.522;-5.866;53
+Ríogordo;36.917;-4.293;27
+Rioja;36.945;-2.463;13
+#ES;Aragon
+Ricla;41.506;-1.405;26
+Paracuellos de la Ribera;41.423;-1.562;2
+Riodeva;40.117;-1.150;2
+Torralba de Ribota;41.418;-1.684;2
+Rillo;40.722;-0.996;1
+Clarés de Ribota;41.530;-1.838;1
+#ES;Asturias
+Ribadesella;43.461;-5.060;57
+Riañu;43.328;-5.718;56
+#ES;Canary Islands
+Puerto Rico;27.789;-15.710;110
+#ES;Castille and León
+Medina de Ríoseco;41.883;-5.044;51
+Carrizo de la Ribera;42.584;-5.829;26
+Riaza;41.278;-3.478;21
+Aldeadávila de la Ribera;41.218;-6.618;15
+Folgoso de la Ribera;42.647;-6.320;13
+Llamas de la Ribera;42.635;-5.825;11
+Linares de Riofrío;40.583;-5.921;10
+Ríofrío de Aliste;41.817;-6.177;10
+Riego de la Vega;42.391;-5.981;10
+Sotillo de la Ribera;41.777;-3.825;6
+Riaño;42.977;-5.004;5
+Fresno de la Ribera;41.529;-5.567;4
+San Miguel de la Ribera;41.333;-5.577;4
+Navarredonda de la Rinconada;40.607;-6.012;3
+Sotillo del Rincón;41.932;-2.603;2
+Ribas de Campos;42.152;-4.516;2
+Villardiegua de la Ribera;41.535;-6.183;2
+Zapardiel de la Ribera;40.356;-5.328;1
+Sanchón de la Ribera;41.088;-6.413;1
+Riberos de la Cueza;42.279;-4.725;1
+Riaguas de San Bartolomé;41.426;-3.489;1
+Riocavado de la Sierra;42.152;-3.198;1
+Vallejera de Riofrío;40.409;-5.719;1
+Viloria de Rioja;42.426;-3.101;1
+Ribota;41.365;-3.430;0
+Rivilla de Barajas;40.902;-4.988;0
+#ES;Castille-La Mancha
+Riópar;38.500;-2.450;15
+La Nava de Ricomalillo;39.650;-4.991;6
+Rielves;39.962;-4.193;6
+Riba de Saelices;40.911;-2.297;2
+Rillo de Gallo;40.866;-1.937;1
+#ES;Catalonia
+Sant Pere, Santa Caterina i La Ribera;41.385;2.182;229
+Ripoll;42.201;2.190;111
+Bigues i Riells;41.683;2.233;72
+Riudoms;41.133;1.050;57
+Sant Pere de Riudebitlles;41.450;1.700;21
+Ribes de Freser;42.304;2.168;20
+Riudellots de la Selva;41.893;2.805;18
+Torà de Riubregós;41.817;1.400;12
+Riudecols;41.169;0.976;11
+Santa Eulàlia de Riuprimer;41.911;2.189;9
+La Riba;41.320;1.175;7
+Riumors;42.227;3.042;2
+Vallfogona de Riucorb;41.563;1.237;0
+Riudecanyes;41.133;0.967;0
+Riudarenes;41.817;2.717;0
+Riells i Viabrea;41.783;2.517;0
+Castellfollit de Riubregós;41.767;1.433;0
+Riu de Cerdanya;42.345;1.826;0
+#ES;Extremadura
+Ribera del Fresno;38.552;-6.238;33
+Ríolobos;39.921;-6.304;12
+#ES;Galicia
+Rianxo;42.650;-8.818;118
+Ribadeo;43.537;-7.041;93
+Ribadumia;42.517;-8.750;51
+Ribadavia;42.288;-8.144;50
+Riós;41.975;-7.282;21
+Ríotorto;43.343;-7.261;17
+#ES;La Rioja
+Rincón de Soto;42.235;-1.852;35
+Ribafrecha;42.355;-2.390;10
+Castañares de Rioja;42.512;-2.931;4
+Villalba de Rioja;42.610;-2.887;2
+Manzanares de Rioja;42.396;-2.896;1
+Baños de Rioja;42.512;-2.946;1
+Villalobar de Rioja;42.491;-2.964;1
+Villaverde de Rioja;42.321;-2.814;1
+Daroca de Rioja;42.371;-2.582;0
+#ES;Madrid
+Rios Rosas;40.442;-3.698;272
+Ribatejada;40.664;-3.390;4
+Prádena del Rincón;41.044;-3.541;1
+#ES;Murcia
+Santiago de la Ribera;37.797;-0.805;81
+Ricote;38.153;-1.366;15
+#ES;Navarre
+Ribaforada;41.998;-1.513;34
+#ES;Valencia
+Albalat de la Ribera;39.200;-0.383;34
+Riola;39.200;-0.333;17
+Ribesalbes;40.017;-0.267;13
+#FI;Kainuu
+Ristijärvi;64.500;28.217;12
+#FI;Ostrobothnia
+Ristinummi;63.092;21.723;15
+#FI;Pirkanmaa
+Ristinarkku;61.490;23.850;33
+Ristimäki;61.504;23.642;25
+#FI;South Savo
+Ristiina;61.506;27.246;52
+#FR;Auvergne-Rhône-Alpes
+Rive-de-Gier;45.528;4.616;149
+Riorges;46.044;4.043;108
+La Ricamarie;45.405;4.369;80
+Allières-et-Risset;45.099;5.679;68
+Rives;45.353;5.501;61
+Jassans-Riottier;45.981;4.761;58
+Riom-ès-Montagnes;45.282;2.660;29
+Saint-Bonnet-près-Riom;45.930;3.113;17
+Haute-Rivoire;45.716;4.396;12
+Saint-Didier-sous-Riverie;45.596;4.606;12
+Riotord;45.232;4.402;12
+Saint-Joseph-de-Rivière;45.376;5.696;11
+Rignieux-le-Franc;45.940;5.186;9
+Bohas-Meyriat-Rignat;46.160;5.389;8
+Ris;45.999;3.506;7
+Massignieu-de-Rives;45.755;5.766;5
+Rivolet;46.006;4.602;5
+La Rivière;45.236;5.506;5
+#FR;Bourgogne-Franche-Comté
+Rioz;47.425;6.066;16
+La Rivière-Drugeon;46.868;6.218;7
+Rigny-sur-Arroux;46.533;4.028;6
+Rigny;47.472;5.631;6
+#FR;Brittany
+Riantec;47.712;-3.310;49
+Riec-sur-Belon;47.833;-3.700;42
+Rieux;47.598;-2.109;27
+La Richardais;48.607;-2.036;22
+#FR;Centre-Val de Loire
+La Riche;47.390;0.671;89
+Azay-le-Rideau;47.264;0.471;33
+Richelieu;47.014;0.324;23
+Ligny-le-Ribault;47.684;1.782;12
+Rians;47.179;2.614;10
+Rivarennes;47.267;0.353;8
+Rivière;47.146;0.278;7
+Fléré-la-Rivière;47.020;1.108;6
+Rivarennes;46.636;1.387;6
+Aulnay-la-Rivière;48.190;2.367;5
+Rigny-Ussé;47.252;0.300;5
+#FR;Grand Est
+Rixheim;47.750;7.402;136
+Riedisheim;47.748;7.367;127
+Ribeauvillé;48.195;7.319;50
+Richwiller;47.780;7.281;34
+La Rivière-de-Corps;48.288;4.019;31
+Richardménil;48.593;6.169;30
+Richemont;49.277;6.164;20
+Les Hautes-Rivières;49.886;4.842;19
+Rimogne;49.841;4.539;14
+Les Riceys;47.994;4.370;14
+Riquewihr;48.167;7.297;13
+Rilly-la-Montagne;49.166;4.046;11
+Rimaucourt;48.253;5.333;7
+Riespach;47.540;7.287;7
+Lisle-en-Rigault;48.717;5.048;5
+Rimbach-près-Masevaux;47.828;6.952;5
+Fleury-la-Rivière;49.097;3.884;5
+Rimling;49.097;7.266;5
+#FR;Hauts-de-France
+Calonne-Ricouart;50.485;2.473;61
+Rivery;49.903;2.322;35
+Rinxent;50.807;1.729;28
+Richebourg-l'Avoué;50.570;2.749;26
+Richebourg;50.583;2.733;24
+Ribemont;49.795;3.459;21
+Cambronne-lès-Ribécourt;49.507;2.898;21
+Rieux;49.300;2.517;17
+Rieulay;50.379;3.253;15
+Rieux-en-Cambrésis;50.201;3.352;14
+Saint-Riquier;50.132;1.948;12
+Rivière;50.233;2.692;12
+Sains-Richaumont;49.823;3.710;10
+Fresnoy-la-Rivière;49.285;2.917;7
+Ribemont-sur-Ancre;49.950;2.567;6
+Berny-Rivière;49.408;3.141;6
+Any-Martin-Rieux;49.882;4.222;5
+Rivecourt;49.348;2.735;5
+#FR;New Aquitaine
+Ribérac;45.248;0.338;43
+Rilhac-Rancon;45.898;1.318;38
+Cherves-Richemont;45.743;-0.351;24
+Rion-des-Landes;43.934;-0.924;24
+Rivières;45.753;0.361;19
+Rivedoux-Plage;46.159;-1.271;19
+Rions;44.664;-0.352;16
+Saint-Pardoux-la-Rivière;45.494;0.746;11
+Rivière;43.680;-1.152;10
+Rioux;45.637;-0.711;8
+Saint-Martin-de-Ribérac;45.230;0.359;7
+Bersac-sur-Rivalier;46.081;1.426;6
+Champagnac-la-Rivière;45.711;0.913;6
+Saint-Michel-de-Rieufret;44.622;-0.433;5
+Saint-Front-la-Rivière;45.472;0.727;5
+#FR;Normandy
+Tourville-la-Rivière;49.328;1.106;23
+La Rivière-Saint-Sauveur;49.408;0.270;17
+Aube-sur-Rîle;48.739;0.552;16
+Saint-Sulpice-sur-Risle;48.781;0.657;16
+Corneville-sur-Risle;49.341;0.586;12
+Manneville-sur-Risle;49.352;0.545;11
+Montfort-sur-Risle;49.296;0.663;9
+Saint-Philbert-sur-Risle;49.296;0.649;8
+Rieux;49.936;1.582;7
+Saint-Riquier-ès-Plains;49.823;0.666;6
+Ouville-la-Rivière;49.874;0.960;6
+Grosley-sur-Risle;49.045;0.803;5
+Bailly-en-Rivière;49.912;1.337;5
+#FR;Occitanie
+Rivesaltes;42.769;2.874;88
+Saint-Clément-de-Rivière;43.683;3.833;52
+Pézilla-la-Rivière;42.695;2.770;30
+Rieumes;43.412;1.118;30
+Rieux-Minervois;43.282;2.587;22
+Rieux-Volvestre;43.258;1.196;21
+Rieupeyroux;44.308;2.236;20
+Rignac;44.409;2.290;19
+Riscle;43.657;-0.088;18
+Villeneuve-de-Rivière;43.121;0.666;16
+Corneilla-la-Rivière;42.697;2.730;15
+Ribaute-les-Tavernes;44.037;4.080;14
+Labarthe-Rivière;43.080;0.672;12
+Ria-Sirach;42.617;2.400;12
+Villeneuve-la-Rivière;42.694;2.801;12
+Rivière-sur-Tarn;44.188;3.130;10
+Saint-Clar-de-Rivière;43.466;1.215;10
+Rieux-de-Pelleport;43.058;1.610;9
+Pointis-de-Rivière;43.087;0.617;9
+Riols;43.506;2.793;8
+Rivières;43.914;1.963;8
+Castelnau-Rivière-Basse;43.581;-0.029;7
+Rieutort-de-Randon;44.634;3.478;7
+Saint-Pierre-de-Rivière;42.963;1.556;6
+Rimeize;44.765;3.324;5
+Rimont;42.995;1.281;5
+#FR;Pays de la Loire
+Saint-Hilaire-de-Riez;46.721;-1.946;94
+Riaillé;47.519;-1.296;19
+Moisdon-la-Rivière;47.621;-1.373;18
+Notre-Dame-de-Riez;46.745;-1.908;18
+#FR;Provence-Alpes-Côte d'Azur
+Riquier;43.705;7.287;115
+Rimiez;43.741;7.274;71
+Rians;43.607;5.757;39
+Riez;43.818;6.093;18
+Ribiers;44.231;5.857;7
+Richerenches;44.360;4.912;7
+Risoul;44.648;6.639;7
+Les Riaux;43.362;5.294;6
+#FR;Île-de-France
+Ormoy-la-Rivière;48.405;2.150;9
+#GB;England
+Ringwood;50.845;-1.789;141
+Barking Riverside;51.520;0.116;100
+Richmond;54.404;-1.734;84
+Princes Risborough;51.725;-0.831;82
+Rishton;53.768;-2.414;66
+Ripponden;53.674;-1.942;47
+Hamble-le-Rice;50.860;-1.324;39
+Istead Rise;51.406;0.351;34
+Ringmer;50.893;0.055;32
+Riccall;53.833;-1.057;22
+Rickinghall;52.336;0.993;21
+Curry Rivel;51.023;-2.868;18
+Ringstead;52.365;-0.555;15
+Ripley;51.299;-0.492;13
+Riseley;52.252;-0.479;13
+Rillington;54.158;-0.695;11
+Long Riston;53.865;-0.289;10
+Riding Mill;54.949;-1.973;10
+Rippingale;52.839;-0.370;9
+Ribchester;53.814;-2.532;9
+Risby;52.264;0.633;9
+Ridge;51.689;-0.244;8
+Rickling Green;51.947;0.195;6
+Ridgewell;52.039;0.532;5
+Ridgmont;52.015;-0.579;4
+Ringway;53.350;-2.283;0
+Rimswell;53.741;-0.017;0
+Ridlington;52.613;-0.756;0
+Askham Richard;53.925;-1.185;0
+#GB;Scotland
+Rigside;55.597;-3.781;8
+#GM;North Bank
+Daru Rilwan;13.550;-15.983;10
+#GP;Guadeloupe
+Trois-Rivières;15.976;-61.645;88
+#GQ;Bioko Sur
+Riaba;3.383;8.762;10
+#GQ;Litoral
+Río Campo;2.338;9.822;11
+#GR;Central Macedonia
+Rizómata;40.351;22.211;12
+Rizó;40.733;22.137;11
+Rizári;40.784;22.088;9
+Ritíni;40.288;22.284;9
+#GR;East Macedonia and Thrace
+Rízia;41.625;26.428;10
+#GR;Epirus
+Rizovoúni;39.259;20.811;8
+#GR;Thessaly
+Rizómylos;39.428;22.747;15
+Rizarió;39.539;21.801;8
+Rízoma;39.664;21.735;8
+Rizovoúni;39.439;21.867;5
+#GR;West Greece
+Río;38.296;21.785;142
+#GT;San Marcos
+Río Blanco;15.038;-91.685;8
+#GT;Suchitepeque
+Río Bravo;14.400;-91.317;76
+#GT;Zacapa
+Río Hondo;15.045;-89.585;60
+#GU;Santa Rita
+Santa Rita Village;13.386;144.672;75
+#HN;Colón Department
+Río Esteban;15.833;-86.300;12
+#HN;Comayagua Department
+El Rincón;14.578;-87.928;15
+Río Bonito;14.767;-87.883;11
+#HN;Copán Department
+Santa Rita, Copan;14.867;-89.100;27
+Río Amarillo;14.967;-89.133;10
+#HN;Cortés Department
+Río Lindo;15.046;-87.986;35
+Río Blanquito;15.728;-87.902;25
+Río Chiquito;15.634;-88.241;14
+#HN;Francisco Morazán Department
+Río Abajo;14.169;-87.205;21
+#HN;Santa Bárbara Department
+Santa Rita;14.917;-88.217;17
+#HN;Yoro Department
+Santa Rita;15.167;-87.283;129
+#HR;Karlovac
+Ribnik;45.577;15.350;1
+#HR;Koprivnica-Križevci
+Gornja Rijeka;46.111;16.392;3
+#HR;Zagreb County
+Ribnica;45.714;16.151;8
+#HT;Nippes
+Petite Rivière de Nippes;18.476;-73.235;18
+#HT;Nord
+Grande Rivière du Nord;19.577;-72.169;88
+#HU;Borsod-Abaúj-Zemplén
+Ricse;48.326;21.971;19
+#HU;Nógrád
+Rimóc;48.037;19.530;15
+#ID;Aceh
+Rikitgaib;4.145;97.057;0
+Rimo;2.359;97.961;0
+#ID;Bali
+Riang Tengah;-8.493;115.124;0
+#ID;Central Java
+Ringin;-6.755;111.464;0
+#ID;East Java
+Ringinrejo;-8.020;112.254;0
+Ringinrejo;-8.083;112.387;0
+Ringintunggal;-7.170;111.712;0
+Ringinagung;-8.061;111.932;0
+Ringinrejo;-8.277;112.348;0
+Ringinsari Krajan;-8.277;112.675;0
+Ringin Kembar;-8.278;112.728;0
+#ID;East Nusa Tenggara
+Riung;-8.421;121.026;0
+Riangbao;-8.301;123.452;0
+Riangderi;-8.363;123.303;0
+Riipua;-8.711;122.092;0
+Riit;-8.655;122.127;0
+Ritapiret;-8.672;122.175;0
+Riangbao;-8.244;123.781;0
+Riangblolong;-8.314;123.252;0
+Riangwale;-8.384;123.242;0
+Riangpao;-8.331;123.152;0
+Riangwerang;-8.343;123.203;0
+Ritaebang Satu;-8.527;122.885;0
+Ritaebang;-8.531;122.884;0
+Rianglaka;-8.471;122.955;0
+Riangpedang;-8.290;122.880;0
+Riangkoli;-8.188;122.930;0
+Riangpuho;-8.197;122.805;0
+Riangkroko;-8.154;122.789;0
+Riangkaha;-8.547;122.842;0
+Riangbaring;-8.608;122.779;0
+#ID;Riau
+Rimba Sekampung;1.676;101.437;0
+#ID;South Sulawesi
+Rindingallo;-2.898;119.814;0
+#ID;West Java
+Rimpakgede;-7.276;108.356;0
+#IE;Leinster
+Ringsend;53.342;-6.226;82
+Rialto;53.336;-6.297;37
+Rivermeade;53.453;-6.291;5
+#IE;Munster
+Riverstick;51.772;-8.494;6
+Ringaskiddy;51.834;-8.317;6
+#IL;Central District
+Rishpon;32.201;34.824;15
+Rinnatya;32.044;34.928;12
+#IL;Northern District
+Riẖaniya;33.049;35.488;12
+Bet Rimmon;32.781;35.328;9
+#IN;Gujarat
+Rib;22.121;70.746;14
+#IN;Jammu and Kashmir
+Riāsi;33.081;74.832;81
+#IN;Maharashtra
+Risāmā;21.365;80.371;69
+#IN;Rajasthan
+Rid;26.701;74.539;31
+#IQ;Dhi Qar
+Ar Rifā‘ī;31.721;46.108;0
+#IQ;Kirkuk
+Ar Riyāḑ;35.270;43.911;0
+#IR;Bushehr
+Rīz;28.052;52.072;33
+#IR;Fars
+Tall-e Rīgī;28.554;54.392;9
+#IR;Māzandarān
+Rīneh;35.882;52.170;10
+#IR;Razavi Khorasan
+Mashhad Rīzeh;34.792;60.505;101
+#IT;Abruzzo
+Ripa Teatina;42.366;14.244;19
+Tordinia-Villa Ripa;42.633;13.657;10
+Rivisondoli;41.870;14.067;6
+Ridotti;41.787;13.606;6
+#IT;Apulia
+Rignano Garganico;41.679;15.588;20
+Riesci;40.346;18.093;10
+#IT;Basilicate
+Rionero in Vulture;40.923;15.671;127
+Ripacandida;40.913;15.726;15
+Rivello;40.078;15.758;7
+#IT;Calabria
+Isola di Capo Rizzuto;38.958;17.092;110
+Rizziconi;38.410;15.960;41
+Riace Marina;38.392;16.530;11
+Capo Rizzuto;38.904;17.099;10
+Cucco-Riviere;39.701;15.816;7
+Riace;38.418;16.481;6
+Ricadi;38.625;15.867;6
+#IT;Campania
+Calvi Risorta;41.216;14.131;55
+Riardo;41.262;14.150;17
+Ricigliano;40.668;15.478;12
+#IT;Emilia-Romagna
+Rio Saliceto;44.811;10.804;52
+Riolo Terme;44.276;11.727;43
+Rivergaro;44.915;9.604;38
+Riale;44.483;11.233;29
+Riccò;44.700;10.121;14
+Riola;44.230;11.057;9
+Rivarolo;44.904;10.316;9
+Rivara;44.841;11.169;8
+Rioveggio;44.274;11.199;8
+Rivazzurra;44.042;12.609;7
+Ripapersico;44.688;11.785;7
+Ponte Rizzoli;44.465;11.510;6
+Salita-Riola;44.675;10.097;5
+Riolunato;44.231;10.653;4
+#IT;Friuli Venezia Giulia
+Rivignano;45.876;13.042;35
+Magnano in Riviera;46.224;13.195;18
+Rivolto-Lonca;45.946;13.024;10
+San Giorgio della Richinvelda;46.048;12.869;7
+Risano;45.974;13.255;7
+Rive d'Arcano;46.127;13.032;6
+Rivarotta;45.821;13.081;5
+Rigolato;46.554;12.846;4
+#IT;Lazio
+Rignano Flaminio;42.206;12.481;68
+Riano;42.093;12.515;68
+Ripa;41.881;12.481;25
+Ripi;41.614;13.424;18
+Riofreddo;42.059;12.997;7
+Rivodutri;42.517;12.856;2
+#IT;Liguria
+Serra Riccò;44.511;8.938;79
+Riva Ligure;43.839;7.879;25
+Riccò del Golfo;44.154;9.764;11
+Riomaggiore;44.100;9.739;11
+Rivarola;44.343;9.355;8
+Rialto;44.227;8.261;1
+#IT;Lombardy
+Rivolta d'Adda;45.470;9.513;72
+Rivanazzano;44.929;9.014;47
+Rogoredo-Valaperta-Rimoldo;45.677;9.333;43
+Cassina Rizzardi;45.752;9.025;26
+Riozzo;45.346;9.322;25
+Rivarolo Mantovano;45.073;10.437;21
+Gardone Riviera;45.624;10.567;21
+Ripalta Nuova;45.332;9.692;18
+Rivarolo del Re;45.031;10.473;13
+Gavarno Rinnovata;45.725;9.763;12
+Carzago Riviera;45.524;10.461;12
+Ricengo;45.406;9.724;11
+Ripalta Arpina;45.302;9.729;10
+Riva di Solto;45.774;10.039;7
+Calvagese della Riviera;45.539;10.446;7
+Scandolara Ripa d'Oglio;45.222;10.157;6
+Ripalta Guerina;45.306;9.704;5
+#IT;Molise
+Riccia;41.483;14.832;38
+Ripalimosani;41.611;14.663;17
+Rionero Sannitico;41.712;14.139;9
+Ripabottoni;41.690;14.809;4
+#IT;Piedmont
+Santa Rita;45.046;7.645;297
+Rivarolo Canavese;45.328;7.721;110
+Rivalta di Torino;45.033;7.520;104
+Almese-Rivera;45.119;7.401;50
+Riva Presso Chieri;44.983;7.873;33
+Rivara;45.330;7.649;21
+Riva;44.893;7.382;15
+Ricca;44.661;8.045;12
+Rivalta Bormida;44.710;8.552;12
+Rivarossa;45.250;7.720;9
+Cannero Riviera;46.022;8.679;9
+Rifreddo;44.651;7.346;8
+Rivoira;44.320;7.571;5
+Rive;45.214;8.417;5
+Ricaldone;44.732;8.468;4
+Rivarone;44.977;8.716;4
+Rivalba;45.117;7.888;3
+Rittana;44.351;7.398;1
+Riva Valdobbia;45.831;7.957;1
+Rimasco;45.860;8.064;1
+Rima;45.885;7.999;0
+Rimella;45.908;8.182;0
+Ribordone;45.433;7.502;0
+#IT;Sardinia
+Riola Sardo;39.994;8.541;20
+Riomurtas;39.180;8.706;7
+#IT;Sicily
+Riposto;37.732;15.206;117
+Riesi;37.281;14.083;115
+Santa Teresa di Riva;37.946;15.367;80
+Rilievo;37.916;12.541;26
+Rigaletta;38.013;12.582;8
+Rina;37.943;15.334;6
+#IT;The Marches
+Ripatransone;43.000;13.762;17
+Rio Salso-Case Bernardi;43.834;12.690;14
+Passo Ripe;43.656;13.122;14
+Ripe;43.669;13.106;13
+Ripaberarda;42.920;13.605;5
+Monte Rinaldo;43.028;13.582;4
+Ripe San Ginesio;43.142;13.367;2
+#IT;Trentino-Alto Adige
+Riscone;46.777;11.951;16
+Ried;46.930;11.524;14
+Rio di Pusteria;46.797;11.668;12
+Rifiano;46.703;11.181;10
+Rizzolaga-Campolongo;46.149;11.272;5
+#IT;Tuscany
+Ripa-Pozzi-Querceta-Ponterosso;43.978;10.204;99
+Bagno a Ripoli;43.751;11.323;51
+Rignano sull'Arno;43.721;11.452;33
+Ribolla;42.971;11.036;24
+Vignale Riotorto;42.980;10.685;14
+Rio Marina;42.814;10.426;12
+Riparbella;43.364;10.598;8
+Rio nell'Elba;42.812;10.401;8
+Rispescia;42.707;11.136;8
+Rimaggio;43.757;11.332;7
+Ripafratta-Farneta;43.817;10.417;7
+#IT;Umbria
+Rivotorto;43.044;12.621;14
+Ripabianca;42.940;12.403;6
+Castel Ritaldi;42.822;12.674;6
+Il Rigo;43.104;12.300;6
+#IT;Veneto
+Riese Pio X;45.729;11.918;34
+Isola Rizza;45.292;11.199;24
+Rio San Martino;45.592;12.112;9
+Rodeghieri-Rigoni-Podestà-Costa;45.890;11.515;8
+Rivà;44.931;12.228;8
+Rivoli Veronese;45.572;10.812;6
+Rivadolmo;45.249;11.644;6
+Rivalta;45.657;10.893;5
+Rivamonte Agordino;46.252;12.023;4
+#JM;Saint Catherine Parish
+Riversdale;18.166;-76.964;41
+#JM;Saint Mary Parish
+Richmond;18.255;-76.888;20
+#JM;St. Elizabeth
+Black River;18.026;-77.849;42
+#JO;Aqaba
+Ar Rīshah;30.224;35.217;0
+#JP;Hokkaido
+Rishiri Town;45.159;141.196;27
+Rikubetsu;43.471;143.746;25
+#JP;Iwate
+Rikuzentakata;39.038;141.600;0
+#JP;Kanagawa
+Rinkan;35.498;139.449;65
+#KE;Kiambu County
+Rironi;-1.151;36.636;55
+#LC;Gros-Islet
+Grande Rivière;14.033;-60.953;11
+#LR;River Cess County
+River Cess;5.457;-9.582;36
+#LR;River Gee County
+River Gbeh;5.212;-7.668;73
+#LT;Telsiai
+Rietavas;55.727;21.923;32
+#LV;Preiļu novads
+Riebiņi;56.343;26.800;0
+#LY;Darnah
+Umm ar Rizam;32.533;23.009;87
+#MA;Casablanca-Settat
+Riah;33.151;-7.375;0
+#MA;Oriental
+Rislane;34.770;-2.460;0
+#MD;Chișinău Municipality
+Rîşcani;47.053;28.864;1398
+#MD;Rîşcani
+Rîşcani;47.948;27.567;129
+#ME;Kotor
+Risan;42.515;18.696;21
+#MQ;Martinique
+Rivière-Pilote;14.487;-60.903;134
+#MU;Black River
+Richelieu;-20.193;57.460;92
+Petite Rivière;-20.196;57.446;53
+Grande Rivière Noire;-20.361;57.373;24
+#MU;Flacq
+Bel Air Rivière Sèche;-20.258;57.750;180
+Grande Rivière Sud Est;-20.289;57.784;25
+#MU;Rivière du Rempart
+Rivière du Rempart;-20.103;57.685;108
+#MU;Savanne
+Rivière des Anguilles;-20.493;57.563;99
+Rivière du Poste;-20.424;57.567;22
+#MX;Aguascalientes
+San Antonio de los Ríos;22.161;-102.471;10
+Viñedos Rivier;21.978;-102.286;6
+La Rinconada;21.789;-102.798;5
+#MX;Baja California
+Ricardo Mazón Guerrero (Colonia Baja California el Polvorín);32.241;-115.104;8
+#MX;Baja California Sur
+La Ribera;23.596;-109.586;20
+#MX;Campeche
+Ingeniero Ricardo Payro Jene (Polo Norte);18.318;-89.446;6
+Puerto Rico;18.621;-91.939;5
+#MX;Chiapas
+Rincón Chamula;17.208;-92.939;56
+Ricardo Flores Magón;16.394;-92.696;35
+Río Chancalá;17.335;-91.684;22
+Los Riegos;16.305;-92.124;17
+Nueva Tenochtitlán (Rizo de Oro);16.476;-94.081;16
+Rizo de Oro;15.971;-92.483;14
+Río Blanco;16.205;-91.634;14
+Santa Rita;16.132;-91.975;14
+Río Jordán;17.246;-91.933;12
+La Rinconada;15.593;-92.268;11
+Ribera de Monte Rico (Nacamucuyi);16.679;-92.991;10
+Río Guerrero;15.584;-92.156;9
+Nuevo Poza Rica;16.164;-91.409;9
+San Andrés Puerto Rico;16.699;-92.403;9
+Costa Rica;15.751;-92.150;9
+Río Grande;17.264;-92.417;9
+Ribera Cupía (La Mesa);16.669;-93.017;9
+Río Grande;16.279;-92.124;8
+Santa Rita Sonora;16.519;-92.018;8
+Puerto Rico;15.935;-92.255;8
+Río Florido;14.855;-92.341;8
+Rivera Galeana;17.126;-92.783;8
+Santa Rita;15.683;-92.042;8
+Santa Rita Invernadero;16.414;-91.528;7
+Santa Rita el Vergel;16.255;-91.726;7
+Río Negro;17.334;-93.101;7
+Saturnino Ríos;17.626;-92.193;7
+Rivera el Viejo Carmen;17.285;-93.274;7
+Río Grande el Grijalva;15.850;-92.011;6
+San Francisco el Rincón;16.281;-92.133;6
+Santa Rita;16.919;-91.460;6
+Nueva Costa Rica;15.468;-92.813;6
+Río Arriba Salvación;15.147;-92.701;5
+Río Tulija;17.297;-92.046;5
+Ribera la Unión (Castaño);16.601;-92.994;5
+Río Corozal;16.492;-91.590;5
+#MX;Chihuahua
+Rinconada del Mimbre;31.347;-106.051;5
+#MX;Coahuila
+Colonia Diana Laura Riojas de Colosio;26.977;-101.481;19
+Río Bravo;28.312;-100.917;13
+Ricardo Flores Magón;25.623;-103.354;5
+#MX;Colima
+Rincón de López;19.054;-103.933;28
+Santa Rita;19.012;-104.094;6
+Río Marabasco;19.229;-104.529;6
+#MX;Durango
+Ricardo Flores Magón;24.463;-104.530;15
+Río Escondido (La Loma);23.887;-104.616;6
+#MX;Guanajuato
+Rincón de Tamayo;20.423;-100.756;103
+Rizos de la Joya (Rizos del Saucillo);21.149;-101.762;27
+Rincón de Centeno;20.661;-100.885;26
+Rincón de Parangueo;20.422;-101.252;26
+Río Laja;21.203;-100.923;24
+San Antonio el Rico;20.823;-101.373;24
+Gavia de Rionda;20.833;-101.617;16
+Guadalupe de Rivera;20.606;-101.468;14
+Santa Rosa de Rivas;20.781;-101.537;14
+Rincón del Cano;21.059;-100.241;13
+Colonia Morelos de Guadalupe de Rivera;20.596;-101.448;11
+Rinconadas del Bosque;20.085;-101.198;10
+San Ignacio de Rivera (Ojo de Agua);20.559;-101.461;10
+Guayabo de Santa Rita;20.697;-101.906;10
+Rivera de Guadalupe;20.612;-101.461;10
+Rincones de la Pradera;21.052;-101.812;9
+Rivera del Carmen (Divina Infantita);21.183;-101.639;7
+Santa Rita;20.597;-101.090;7
+Rincón de Alonso Sánchez;20.477;-101.389;7
+Santa Rita de Casia;20.198;-100.987;6
+Rincón de Martínez;20.328;-101.580;6
+Rinconcillo (Rinconcillo de los Remedios);20.789;-100.804;6
+#MX;Guerrero
+El Rincón (Santa Cruz del Rincón);16.996;-98.735;24
+El Potrerillo (Potrerillo del Rincón);16.958;-98.731;15
+Río Santiago;17.254;-100.317;9
+Rincón de Cucharatepec;18.046;-101.867;8
+Río Iguapa;16.972;-98.557;8
+Rincón de la Cocina;18.243;-99.467;8
+Río Florido (Las Ánimas);18.383;-100.702;7
+Río Encajonado;17.042;-98.315;7
+Rincón del Gallo (San José Guadalupe);18.274;-100.508;6
+Rincón de Cozahuapa;17.829;-98.949;6
+Colonia Miguel Terrazas Rivera;16.887;-99.812;6
+#MX;Hidalgo
+Rincones de la Hacienda;20.120;-98.402;30
+Rinconada de los Ángeles;20.026;-98.711;27
+Rio de la Soledad;20.115;-98.712;14
+Río Seco Puente de Doria;20.211;-98.501;12
+Rinconadas del Venado I;20.064;-98.763;11
+El Rincón;20.273;-98.905;10
+Rinconadas de San Francisco;20.066;-98.768;10
+El Riíto;20.577;-99.630;8
+#MX;Jalisco
+La Ribera;20.348;-102.279;78
+Santa Rita;20.442;-102.390;26
+El Rincón;19.667;-103.402;26
+Rinconada la Loma [Fraccionamiento];20.454;-103.219;25
+San Antonio de Rivas;20.350;-102.428;23
+San Francisco de Rivas;20.341;-102.572;14
+Rinconada de los Vázquez [Fraccionamiento];20.713;-102.372;8
+San José del Rincón;19.766;-103.858;5
+#MX;Michoacán
+Rincón de Nicolás Romero (Cedros Tercera Manzana);19.414;-100.297;62
+La Rinconada;20.043;-102.288;42
+Río Grande;20.344;-102.006;20
+El Rincón de San Felipe (Tercera Manzana San Felipe);19.506;-100.373;19
+Rincón de Cedeños (Rincón de Dolores);19.678;-100.576;15
+Rincón de Curungueo;19.487;-100.349;13
+Santa Rita;19.905;-101.262;10
+Rincón Grande;20.218;-102.173;8
+Rincón de Rubios;19.732;-100.630;7
+Rincón de San Andrés;20.066;-102.749;7
+Río de Parras (Otzumatlán);19.774;-100.866;6
+Rincón del Mezquite;20.094;-102.419;6
+Rincón de Corucha;19.541;-100.433;5
+Caurio de la Rinconada;19.917;-101.852;5
+#MX;Morelos
+Unidad Habitacional Rinconada Acolapa;18.897;-99.131;32
+#MX;México
+Río Frío de Juárez;19.354;-98.671;58
+Dos Ríos;19.374;-99.344;42
+Fraccionamiento Rinconada del Valle;19.411;-99.574;26
+Colonia Ricardo Flores Magón;19.268;-99.758;23
+Rincón de Jaimes;18.898;-100.165;18
+San José del Rincón Centro;19.661;-100.152;16
+El Rincón de la Candelaria;19.790;-99.843;16
+San Pedro del Rincón;19.435;-100.014;13
+Rincón Verde;19.496;-99.291;12
+El Rincón de los Perales;19.542;-99.828;11
+Colonia Rincón Villa del Valle;19.210;-100.119;11
+Rincón de Aguirre;18.899;-100.137;11
+Rincón de los Pirules;19.736;-100.033;10
+Rincón de Guadalupe;19.273;-99.997;10
+Barrio la Mesa, Rioyos Buenavista;19.705;-100.058;9
+Rincón de San Andrés;19.032;-99.964;9
+Rinconada de Atotonilco;18.976;-99.594;9
+Rincón de Lijadero;19.583;-100.183;8
+Primera Manzana del Pueblo de Rincón de Bucio;19.876;-99.689;8
+Río Frío (Río Frío Yebuciví);19.511;-99.929;8
+Rincón de Ugarte;18.927;-100.151;7
+Río Hondito;19.289;-99.438;7
+El Rincón;19.957;-99.651;7
+Santa Cruz del Rincón;19.667;-100.113;7
+Rincón del Carmen;18.902;-100.121;7
+Barrio la Manzana (La Rinconada);19.425;-99.337;7
+Barrio el Rincón;19.874;-99.081;6
+Rincón Chico;19.167;-100.219;5
+Santa Rita de la Cuesta;19.748;-100.071;5
+Rincón Grande;18.447;-100.348;5
+#MX;Nayarit
+Corral del Risco (Punta de Mita);20.774;-105.517;23
+Rincón de Guayabitos;21.024;-105.268;20
+Río Viejo;22.393;-105.535;10
+El Rincón;21.564;-104.932;6
+#MX;Nuevo León
+Río Verde;24.901;-99.544;11
+#MX;Oaxaca
+Río Grande;16.011;-97.436;129
+Colonia Rincón Viejo;16.887;-95.047;85
+Río Chiquito;17.620;-95.937;19
+Río Pachiñe;16.969;-95.065;13
+Fraccionamiento Riberas de San Jerónimo;17.113;-96.777;12
+Rincón Moreno;16.229;-95.314;10
+Rincón de Juárez;16.281;-94.355;9
+Río Santiago;18.123;-96.760;8
+La Rinconada;17.758;-96.199;8
+Río Lodo;18.297;-96.682;7
+Río Sapo;18.272;-96.719;7
+Río Seco;15.936;-95.752;7
+Paso Rincón;18.266;-96.290;6
+Santa Rita (Santa Rita del Mar);16.282;-94.524;5
+Río Humo;16.723;-97.240;5
+Río Metates;17.121;-97.985;5
+#MX;Puebla
+Santa Rita Tlahuapan;19.332;-98.577;84
+El Rincón Citlaltépetl;19.156;-97.894;53
+Ricardo Flores Magón;20.192;-97.620;16
+Santa Rita;20.364;-97.817;15
+San Félix Rijo;18.620;-98.550;11
+Rincón de los Reyes;19.194;-97.161;11
+San José el Rincón;18.886;-98.199;9
+Rinconada;19.714;-98.188;9
+San Martín Rinconada;19.122;-97.666;8
+Los Ricardos;18.899;-97.432;8
+El Rincón;20.435;-98.006;6
+Los Ranchos (Rinconada);19.721;-98.195;6
+Dos Ríos;19.184;-97.076;6
+#MX;Querétaro
+El Rincón;20.741;-99.785;12
+La Alameda del Rincón;20.283;-100.220;7
+El Rincón;20.262;-100.206;6
+#MX;San Luis Potosí
+Laguna de Santa Rita;22.114;-100.847;26
+Rinconada;22.253;-100.950;14
+Santa Rita;21.982;-99.844;12
+Rincón del Porvenir;22.323;-101.176;12
+Rincón de San José;22.283;-101.163;6
+Santa Rita;22.945;-101.033;5
+#MX;Sinaloa
+Ricardo Flores Magón;25.741;-108.996;20
+#MX;Sonora
+Nuevo Michoacán (Estación Riíto);32.166;-114.962;14
+Mesa Tres Ríos;29.841;-108.712;6
+El Riíto de Mazaray;26.749;-109.647;6
+El Riíto;26.778;-109.632;5
+#MX;Tabasco
+Río Viejo Primera Sección;17.939;-92.980;67
+Río Seco 2da. Sección (Santiaguito);18.137;-93.276;11
+Río Seco 1ra. Sección;18.109;-93.313;9
+Río Seco 2da. Sección C;18.084;-93.376;7
+Río Seco 3ra. Sección (La Playita);18.164;-93.259;6
+Ribera Alta 1ra. Sección;18.342;-92.541;6
+Ribera Alta 2da. Sección (Salsipuedes);18.357;-92.509;6
+#MX;Tamaulipas
+Ricardo Flores Magón;22.453;-97.907;16
+Ricardo Flores Magón;22.725;-99.413;8
+Juan Rincón;23.929;-99.199;6
+#MX;Veracruz
+Rinconada;19.357;-96.568;82
+Dos Ríos;18.946;-97.029;48
+Río Medio [Granja];19.210;-96.209;29
+Ricardo Flores Magón;20.514;-97.495;25
+Dos Ríos;19.484;-96.799;13
+Rincón de Barrabás;19.006;-96.536;11
+Santa Rita;19.167;-96.260;11
+Rincón de Buena Vista;18.756;-96.869;10
+Cañada Rica;20.316;-97.101;10
+Rincón Grande;18.946;-97.098;10
+Ricardo Flores Magón;20.359;-96.906;10
+Rincón de Maravillas;18.784;-96.998;9
+Cañada Rica;20.823;-97.476;9
+Rincón de Zapatero;18.366;-95.363;8
+Rincón Pintor;18.996;-97.059;8
+La Ribera;22.106;-97.782;8
+Río de Tuxtla;18.282;-95.317;7
+Colonia Agrícola Rincón de las Flores;18.719;-96.848;7
+El Rincón;21.440;-98.302;7
+El Rincón;21.318;-98.055;6
+Río Moreno;18.677;-96.647;6
+Ceiba Rica;20.890;-97.438;6
+Río Vasco;19.763;-97.120;5
+Coatepec de Abajo (Rincón Lobo);18.707;-97.257;5
+Brazo de la Palma (El Rincón Caliente);18.624;-95.396;5
+Modelo Dos Ríos;17.396;-94.765;5
+#MX;Yucatán
+Río Lagartos;21.594;-88.158;22
+#MX;Zacatecas
+Río Florido;23.345;-102.991;40
+Río de Medina;23.501;-103.017;21
+Santa Rita;22.912;-102.418;13
+General Juan José Ríos;24.326;-103.406;12
+Santa Rita;23.944;-102.917;11
+Santa Rita (Luis Moya);22.730;-102.942;8
+Río Frío;22.924;-102.804;6
+#MY;Pahang
+Ringlet;4.415;101.384;82
+#MY;Perak
+Slim River;3.833;101.400;63
+#NC;South Province
+Rivière-Salée;-22.231;166.464;69
+#NG;Enugu State
+Oji River;6.256;7.270;0
+#NG;Jigawa State
+Ringim;12.151;9.162;145
+#NG;Kano State
+Ririwai;10.740;8.741;0
+Rimin Gado;11.967;8.248;0
+#NG;Katsina State
+Rimi;12.850;7.710;0
+#NG;Kebbi
+Ribah;11.396;5.486;0
+#NG;Plateau State
+Riyom;9.637;8.757;0
+#NG;Taraba State
+Riti;7.908;9.617;69
+#NL;Friesland
+Rinsumageast;53.297;5.949;11
+#NL;Gelderland
+Rivierenkwartier;52.189;5.977;29
+Rietmolen;52.141;6.662;5
+#NL;Limburg
+Rijckholt;50.799;5.732;7
+Rimburg;50.916;6.085;6
+#NL;North Brabant
+Aarle-Rixtel;51.510;5.638;51
+Rijsbergen;51.517;4.697;41
+Riethoven;51.354;5.388;25
+Rijswijk;51.797;5.025;19
+De Rips;51.550;5.810;9
+#NL;North Holland
+Rijsenhout;52.258;4.714;44
+De Rijp;52.557;4.846;42
+#NL;South Holland
+Rijnsburg;52.190;4.442;80
+Katwijk aan den Rijn;52.194;4.422;59
+Rijsoord;51.851;4.596;30
+Nieuwerbrug aan den Rijn;52.078;4.814;18
+Rijpwetering;52.193;4.583;16
+Rijnsaterwoude;52.196;4.671;11
+#NL;Utrecht
+Leidsche Rijn;52.095;5.046;493
+#NO;Agder
+Risør;58.721;9.234;46
+#NO;Innlandet
+Ringebu;61.530;10.139;0
+#NO;Trøndelag
+Rindal;63.055;9.212;6
+Rissa;63.584;9.960;0
+#NZ;Auckland
+Riverhead;-36.750;174.600;37
+#NZ;Canterbury
+Riccarton;-43.528;172.590;116
+Upper Riccarton;-43.528;172.570;80
+Richmond;-43.508;172.650;46
+#NZ;Southland
+Richmond;-46.408;168.360;29
+Riverton;-46.350;168.017;17
+#NZ;Tasman District
+Riwaka;-41.083;173.000;10
+#NZ;Wellington Region
+Riverstone Terraces;-41.108;175.040;19
+#PA;Bocas del Toro Province
+Valle de Riscó;9.231;-82.430;12
+#PA;Chiriquí Province
+Río Sereno;8.820;-82.860;14
+Rincón Largo;8.524;-82.409;10
+Dos Ríos Arriba;8.552;-82.398;8
+Rincón;8.466;-82.281;7
+Dos Ríos;8.533;-82.385;0
+#PA;Coclé
+Río Hato;8.379;-80.166;56
+Río Grande;8.432;-80.487;11
+Rincón de Las Palmas;8.555;-80.254;8
+Santa Rita;8.496;-80.190;0
+#PA;Colón
+Río Alejandro;9.373;-79.789;31
+Santa Rita Arriba;9.333;-79.792;20
+Río Duque;9.261;-79.679;14
+Río Rita;9.309;-79.791;12
+#PA;Herrera Province
+El Rincón;8.120;-80.615;13
+Rincón Hondo;7.842;-80.603;4
+#PA;Los Santos Province
+Valle Rico;7.620;-80.351;2
+Río Hondo;7.714;-80.357;1
+#PA;Ngöbe-Buglé Comarca
+Río Grande;8.617;-81.303;0
+#PA;Panamá
+Río Abajo;9.024;-79.494;266
+#PA;Panamá Oeste Province
+Santa Rita;8.860;-79.880;10
+Río Congo;8.967;-79.760;9
+Río Potrero;8.959;-79.695;6
+#PA;Veraguas Province
+Río de Jesús;7.984;-81.161;11
+Rincón Largo;7.946;-81.064;8
+El Rincón;8.184;-81.432;3
+Río Grande;7.719;-81.334;1
+Río Luís;8.683;-81.219;0
+#PE;Apurímac Department
+Río Blanco;-13.435;-73.822;3
+#PE;Arequipa
+Santa Rita de Siguas;-16.496;-72.087;40
+#PE;Ica
+Río Grande;-14.516;-75.199;47
+#PE;Junin
+Río Chari Alto;-11.089;-74.652;8
+Ricrán;-11.543;-75.523;7
+Río Seco;-10.910;-75.293;5
+Río Negro;-11.209;-74.659;0
+#PE;Lima region
+Ricardo Palma;-11.920;-76.656;48
+#PE;Pasco
+Villa Rica;-10.739;-75.270;74
+#PE;Piura
+Riecito;-4.718;-80.510;5
+#PE;Puno
+La Rinconada Ana Maria (La Rinconada);-14.634;-69.447;122
+#PE;San Martín Department
+Costa Rica;-7.271;-76.673;7
+Puerto Rico;-6.992;-76.419;0
+#PF;Tuamotu-Gambier Islands
+Rikitea;-23.123;-134.969;11
+#PH;Autonomous Region in Muslim Mindanao
+Rimpeso;7.024;124.100;35
+#PH;Bicol Region
+Rizal;12.977;123.914;76
+Rizal;12.886;124.134;28
+#PH;Cagayan Valley
+Rizal;16.719;121.555;28
+Rizal;17.849;121.347;0
+#PH;Calabarzon
+Santa Rita Aplaya;13.772;121.035;97
+Rizal;14.109;121.394;50
+Rizal;13.950;122.283;29
+Rizal;13.877;121.159;28
+#PH;Caraga
+Rizal;8.929;125.399;28
+Rizal;9.780;125.464;27
+#PH;Central Luzon
+Santa Rita;14.999;120.612;50
+Santa Rita;15.619;120.870;32
+San Ricardo;15.596;120.973;25
+#PH;Eastern Visayas
+Santa Rita;11.450;124.942;43
+Rizal;11.176;124.579;38
+San Ricardo;9.913;125.277;0
+#PH;Ilocos
+Rimus;16.876;120.397;67
+Rissing;16.875;120.434;21
+#PH;Mimaropa
+Rio Tuba;8.506;117.432;89
+Rizal;12.467;120.967;0
+#PH;Western Visayas
+Rizal;10.881;123.418;38
+Rizal;10.683;122.633;24
+Rizal;11.445;122.861;22
+#PK;Punjab
+Chak One Hundred Three Seven Right;30.617;72.845;65
+Chak Sixty-eight-Four Right;30.752;73.203;56
+Chak Fifty-six -Four Right;30.740;73.093;55
+Chak Eighty-eight -Six Right;30.717;73.082;53
+Chak Ninety-nine -Six Right;30.636;73.002;51
+Chak One Hundred Four Seven Right;30.619;72.824;48
+Chak Seventy-five - Five Right;30.726;73.250;21
+#PR;Canóvanas
+Campo Rico;18.337;-65.898;32
+#PR;Dorado
+Río Lajas;18.395;-66.268;23
+#PR;Juana Díaz
+Río Cañas Abajo;18.038;-66.468;12
+#PR;Naguabo
+Río Blanco;18.218;-65.788;14
+#PR;Rincón
+Rincón;18.340;-67.250;15
+#PR;Río Grande
+Río Grande;18.380;-65.831;135
+#PR;Toa Alta
+H. Rivera Colon;18.348;-66.274;24
+#PS;West Bank
+Ar Rīḩīyah;31.470;35.078;34
+#PT;Aveiro
+Rio Meão;40.958;-8.578;48
+#PT;Azores
+Ribeira Grande;38.517;-28.700;52
+Ribeira Grande;37.822;-25.521;40
+Ribeira Seca;37.817;-25.533;30
+Ribeirinha;38.662;-27.181;27
+Ribeira Seca;37.722;-25.418;11
+Ribeira Seca;38.600;-27.983;10
+Ribeira Quente;37.735;-25.299;8
+Ribeira das Tainhas;37.718;-25.406;7
+#PT;Braga
+Ribeirão;41.361;-8.568;87
+Riba de Ave;41.396;-8.387;34
+#PT;Lisbon
+Castanheira do Ribatejo;38.993;-8.973;77
+#PT;Madeira
+Ribeira Brava;32.675;-17.063;59
+#PT;Porto
+Rio Mau;41.404;-8.680;27
+Rio Mau;41.055;-8.369;14
+#PT;Santarém
+Rio Maior;39.337;-8.939;121
+Riachos;39.445;-8.514;55
+Praia do Ribatejo;39.467;-8.350;17
+#PT;Vila Real
+Ribeira de Pena;41.521;-7.802;59
+#PT;Viseu
+Rio de Loba;40.666;-7.878;95
+#PY;Alto Paraná Department
+Santa Rita;-25.796;-55.088;118
+#RO;Alba County
+Rimetea;46.450;23.567;12
+#RO;Bihor County
+Rieni;46.575;22.446;31
+#RO;Botoșani County
+Ripiceni;47.950;27.133;23
+#RO;Dâmbovița County
+Podu Rizii;44.707;25.583;8
+#RO;Hunedoara County
+Ribiţa;46.183;22.767;16
+Rișculița;46.227;22.722;6
+#RO;Sibiu County
+Richiș;46.098;24.482;7
+#RS;Central Serbia
+Ripanj;44.639;20.521;110
+Ritopek;44.738;20.655;26
+Ribari;44.710;19.425;22
+#RS;Vojvodina
+Riđica;45.991;19.106;32
+Ritiševo;45.065;21.228;10
+#SC;La Rivière Anglaise
+English River;-4.614;55.455;42
+#SD;Khartoum
+Riyadh;15.583;32.568;0
+#SE;Kalmar
+Rinkabyholm;56.650;16.267;16
+#SE;Norrbotten
+Risögrund;65.811;23.245;6
+#SE;Skåne
+Rinkaby;55.983;14.267;8
+#SE;Stockholm
+Rimbo;59.750;18.367;49
+Rindö;59.397;18.394;11
+#SE;Örebro
+Rinkaby;59.467;15.583;7
+#SE;Östergötland
+Rimforsa;58.136;15.687;23
+Ringarum;58.333;16.450;6
+#SG;
+River Valley;1.296;103.836;101
+Kent Ridge;1.293;103.784;22
+#SI;Municipality of Bled
+Ribno;46.327;14.110;6
+#SI;Municipality of Laško
+Rimske Toplice;46.123;15.192;8
+#SI;Municipality of Ribnica
+Ribnica;45.739;14.727;36
+#SI;Municipality of Ribnica na Pohorju
+Ribnica na Pohorju;46.535;15.273;4
+#SK;Banská Bystrica Region
+Riečka;48.756;19.077;8
+#SK;Košice Region
+Richnava;48.927;20.921;32
+#SK;Nitra Region
+Rišňovce;48.369;17.893;20
+#SK;Prešov Region
+Richvald;49.276;21.191;10
+#ST;São Tomé Island
+Riboque;0.335;6.723;46
+Ribeira Afonso;0.196;6.701;13
+Riboque Santana;0.247;6.737;10
+Ribeira Peixe;0.090;6.616;6
+#SY;Homs
+Ar Riqāmā;34.539;36.919;0
+#TD;Kanem
+Rig-Rig;14.265;14.352;6
+#TH;Bangkok
+Bangkok Riverside;13.755;100.517;482
+#UA;Chernihiv Oblast
+Ripky;51.802;31.086;66
+#UA;Chernivtsi
+Ridkivtsi;48.339;26.073;44
+#UA;Crimea
+Rivnopillya;44.930;33.716;9
+Risovoye;46.027;33.693;5
+#UA;Donetsk
+Riznykivka;48.836;37.987;6
+#UA;Kirovohrad
+Rivne;48.243;31.758;53
+Riadove;48.233;33.534;5
+#UA;Kyiv Oblast
+Riga Quarter;51.528;30.753;15
+#UA;Lviv
+Richky;50.277;23.647;13
+#UA;Mykolaiv
+Rivne;46.767;31.578;9
+#UA;Odesa
+Rivne;46.018;29.140;15
+#UA;Poltava
+Riaske;49.183;34.912;12
+#UA;Sevastopol City
+Ridne;44.554;33.739;7
+#UA;Sumy
+Richky;51.122;34.494;21
+#UA;Vinnytsia
+Riv;49.083;28.059;7
+#UA;Volyn
+Rivne;51.236;23.816;0
+#UA;Zakarpattia
+Richka;48.591;23.375;8
+#UA;Zaporizhzhia
+Rizdvyanka;47.800;36.046;8
+#US;Alabama
+Riverside;33.606;-86.204;23
+Smoke Rise;33.892;-86.820;18
+Blue Ridge;32.493;-86.191;13
+River Falls;31.353;-86.541;5
+#US;Alaska
+Ridgeway;60.532;-151.085;20
+Diamond Ridge;59.676;-151.558;12
+Funny River;60.502;-150.762;11
+Knik River;61.460;-148.912;7
+Two Rivers;64.872;-147.038;7
+Fox River;59.858;-150.958;7
+#US;Arizona
+New River;33.916;-112.136;150
+Rio Verde;33.723;-111.676;18
+#US;Arkansas
+Pea Ridge;36.454;-94.115;52
+Walnut Ridge;36.068;-90.956;47
+Gravel Ridge;34.868;-92.191;29
+Pea Ridge;33.921;-91.337;29
+Rison;33.958;-92.190;13
+#US;California
+La Riviera;38.567;-121.357;108
+Rio Del Mar;36.968;-121.900;92
+Rio Vista;38.164;-121.696;83
+Gold River;38.626;-121.247;79
+North Richmond;37.959;-122.367;37
+Rio Dell;40.499;-124.106;34
+East Richmond Heights;37.945;-122.314;33
+Riverdale;36.431;-119.860;32
+Clear Lake Riviera;38.954;-122.721;31
+Ridgemark;36.812;-121.366;30
+Richgrove;35.797;-119.108;29
+Loma Rica;39.312;-121.418;24
+Three Rivers;36.439;-118.905;22
+Big River;34.140;-114.361;13
+Acalanes Ridge;37.905;-122.079;11
+Cedar Ridge;38.066;-120.277;11
+Riverdale Park;37.610;-121.041;11
+Smith River;41.928;-124.147;9
+Ripley;33.525;-114.656;7
+Fall River Mills;41.005;-121.438;6
+#US;Colorado
+Rifle;39.535;-107.783;96
+Ridgway;38.153;-107.762;10
+Blue River;39.430;-106.044;9
+#US;Connecticut
+Riverside;41.034;-73.578;84
+Ridgefield;41.281;-73.498;76
+Oxoboxo River;41.444;-72.125;32
+Deep River Center;41.382;-72.439;25
+#US;Delaware
+Rising Sun-Lebanon;39.100;-75.505;34
+Riverview;39.026;-75.511;25
+#US;District of Columbia
+Riggs Park;38.954;-76.994;91
+#US;Florida
+Citrus Ridge;28.334;-81.642;133
+New Port Richey East;28.260;-82.693;100
+Bee Ridge;27.284;-82.481;96
+Pine Ridge;28.938;-82.473;96
+Richmond Heights;25.631;-80.369;85
+Indian River Estates;27.364;-80.310;62
+South Gate Ridge;27.286;-82.497;57
+River Park;27.314;-80.347;52
+Pine Island Ridge;26.095;-80.274;52
+Ridge Wood Heights;27.287;-82.513;48
+Ridge Manor;28.508;-82.170;45
+Indian River Shores;27.717;-80.384;42
+Crystal River;28.902;-82.593;31
+North River Shores;27.218;-80.270;31
+Port Richey;28.272;-82.720;28
+Ridgecrest;27.898;-82.805;26
+Pine Ridge;26.231;-81.796;19
+Ocean Ridge;26.527;-80.048;19
+Buckhead Ridge;27.130;-80.894;14
+Quail Ridge;28.349;-82.555;10
+Rio;27.219;-80.239;10
+Grand Ridge;30.713;-85.023;9
+Juno Ridge;26.848;-80.062;7
+#US;Georgia
+Villa Rica;33.732;-84.919;149
+Richmond Hill;31.938;-81.303;119
+Rincon;32.296;-81.235;98
+Ringgold;34.916;-85.109;37
+Richland;32.088;-84.667;15
+Blue Ridge;34.864;-84.324;13
+Blue Ridge Manor;33.860;-84.600;11
+Riceboro;31.735;-81.433;8
+#US;Hawaii
+Aina Haina-Hawaii Loa Ridge;21.291;-157.756;36
+Waialae Nui Ridge-Ainakoa;21.281;-157.780;28
+Mariner's Ridge;21.288;-157.704;15
+#US;Idaho
+Rigby;43.672;-111.915;40
+Priest River;48.181;-116.912;18
+Riverside;43.197;-112.435;8
+Ririe;43.632;-111.774;6
+#US;Illinois
+West Ridge;42.000;-87.693;722
+Chicago Ridge;41.701;-87.779;144
+Richton Park;41.484;-87.703;137
+Riverdale;41.633;-87.633;135
+River Forest;41.898;-87.814;112
+Burr Ridge;41.749;-87.918;108
+Wood River;38.861;-90.098;103
+River Grove;41.926;-87.836;102
+Riverside;41.835;-87.823;88
+North Riverside;41.843;-87.823;67
+Fox River Grove;42.201;-88.215;47
+Riverwoods;42.168;-87.897;36
+Riverton;39.844;-89.540;35
+Richmond;42.476;-88.306;19
+Richmond;40.361;-89.369;16
+Ridge Farm;39.896;-87.652;9
+Ringwood;42.392;-88.297;8
+Ridgway;37.799;-88.261;8
+Grand Ridge;41.237;-88.831;5
+Sun River Terrace;41.127;-87.736;5
+#US;Indiana
+Rising Sun;38.950;-84.854;22
+Ridgeville;40.289;-85.029;8
+Rocky Ripple;39.848;-86.172;6
+#US;Iowa
+Riverside;41.480;-91.581;10
+Riceville;43.364;-92.554;8
+Richland;41.186;-91.993;6
+#US;Kansas
+Fort Riley North;39.111;-96.814;78
+Riley;39.299;-96.831;10
+Riverton;37.075;-94.705;9
+Little River;38.398;-98.012;5
+#US;Kentucky
+Pleasure Ridge Park;38.145;-85.858;258
+Dry Ridge;38.682;-84.590;22
+Blue Ridge Manor;38.243;-85.563;8
+#US;Louisiana
+River Ridge;29.960;-90.216;135
+Richwood;32.449;-92.085;35
+Pearl River;30.376;-89.748;25
+Ringgold;32.328;-93.280;14
+Wallace Ridge;31.710;-91.827;7
+Ridgecrest;31.603;-91.528;7
+Richmond;32.388;-91.182;5
+#US;Maine
+Richmond;44.087;-69.799;18
+#US;Maryland
+Riviera Beach;39.167;-76.508;127
+Riverdale Park;38.963;-76.932;73
+Riverside;39.273;-76.607;65
+Riverside;39.173;-76.885;65
+Riverside;39.474;-76.241;64
+Spring Ridge;39.401;-77.352;58
+Riva;38.952;-76.578;41
+Rising Sun;39.698;-76.063;29
+Carrollton Ridge;39.282;-76.649;23
+Ridgely;38.948;-75.884;16
+Hunting Ridge;39.293;-76.702;13
+Orchard Ridge;39.313;-76.558;10
+Ridgely's Delight;39.284;-76.625;8
+Richnor Springs;39.347;-76.607;7
+#US;Massachusetts
+Three Rivers;42.181;-72.361;29
+Richmond;42.373;-73.368;16
+#US;Michigan
+Riverview;42.174;-83.179;122
+Three Rivers;41.944;-85.632;78
+River Rouge;42.273;-83.134;75
+Richmond;42.809;-82.756;59
+Iron River;46.093;-88.642;29
+Pleasant Ridge;42.471;-83.142;26
+Indian River;45.413;-84.613;20
+Stambaugh, Iron River;46.081;-88.627;12
+Richland;42.376;-85.455;8
+Eagle River;47.414;-88.296;1
+#US;Minnesota
+Thief River Falls;48.119;-96.181;88
+Richmond;45.454;-94.518;14
+Rice;45.752;-94.220;14
+New Richland;43.894;-93.494;12
+Deer River;47.333;-93.793;9
+Pine River;46.718;-94.404;9
+#US;Mississippi
+Richland;32.239;-90.158;71
+Ripley;34.730;-88.951;54
+Pearl River;32.783;-89.228;36
+Richton;31.349;-88.940;11
+#US;Missouri
+Richmond Heights;38.629;-90.320;85
+Richmond;39.279;-93.977;56
+Flat River;37.850;-90.517;52
+High Ridge;38.459;-90.537;43
+Riverside;39.178;-94.613;32
+Riverview;38.276;-93.070;30
+Riverside;38.287;-90.380;29
+Riverview;38.748;-90.212;28
+Bel-Ridge;38.709;-90.325;27
+Villa Ridge;38.473;-90.887;26
+Richland;37.857;-92.404;18
+Rich Hill;38.096;-94.361;13
+#US;Montana
+Bonner-West Riverside;46.877;-113.887;17
+#US;Nebraska
+Wood River;40.821;-98.600;14
+#US;New Hampshire
+Rindge;42.751;-72.010;60
+Richmond;42.755;-72.272;11
+#US;New Jersey
+Ridgefield Park;40.857;-74.022;131
+Ringwood;41.113;-74.245;124
+River Edge;40.929;-74.040;117
+Ridgefield;40.834;-74.009;114
+River Vale;40.995;-74.012;95
+Park Ridge;41.038;-74.041;89
+Upper Saddle River;41.058;-74.098;84
+Wood-Ridge;40.846;-74.088;82
+Glen Ridge;40.805;-74.204;77
+Twin Rivers;40.264;-74.491;74
+Forked River;39.840;-74.190;52
+Riverdale;40.994;-74.303;43
+South Toms River;39.942;-74.204;37
+Shark River Hills;40.194;-74.049;37
+Richwood;39.723;-75.165;35
+Saddle River;41.032;-74.102;33
+Riverton;40.011;-75.015;27
+Rio Grande;39.015;-74.882;27
+Pine Ridge at Crestwood;39.955;-74.315;24
+Silver Ridge;39.963;-74.238;11
+#US;New Mexico
+Rio Communities;34.650;-106.734;47
+El Rito;36.343;-106.189;8
+#US;New York
+Richmond Hill;40.700;-73.831;990
+Ridgewood;40.700;-73.906;693
+Port Richmond;40.633;-74.137;155
+Ridge;40.894;-72.896;133
+Riverhead;40.917;-72.662;133
+Riverdale;40.901;-73.906;92
+Chestnut Ridge;41.084;-74.056;82
+Wading River;40.950;-72.843;77
+Richland;43.570;-76.048;57
+Pound Ridge;41.209;-73.575;51
+North Great River;40.759;-73.172;40
+Riverside;40.911;-72.655;29
+Great River;40.721;-73.158;15
+Black River;44.013;-75.794;13
+Richfield Springs;42.853;-74.985;12
+Stone Ridge;41.853;-74.139;12
+Ripley;42.267;-79.711;9
+Richmondville;42.634;-74.564;9
+Sand Ridge;43.256;-76.230;8
+#US;North Carolina
+Mills River;35.388;-82.567;72
+Oak Ridge;36.173;-79.989;67
+River Road;35.507;-76.991;44
+River Bend;35.069;-77.147;31
+Haw River;36.092;-79.364;24
+Holly Ridge;34.495;-77.555;21
+Richlands;34.899;-77.547;17
+Rich Square;36.274;-77.284;9
+Richfield;35.470;-80.258;6
+Riegelwood;34.340;-78.225;6
+#US;North Dakota
+Park River;48.399;-97.741;14
+Richardton;46.884;-102.316;6
+#US;Ohio
+Richmond Heights;41.553;-81.510;105
+Beckett Ridge;39.347;-84.435;92
+Rittman;40.978;-81.782;66
+Huber Ridge;40.089;-82.917;46
+Mineral Ridge;41.140;-80.769;39
+Richfield;41.240;-81.638;37
+Richville;40.751;-81.478;33
+Dry Ridge;39.259;-84.619;28
+New Richmond;38.949;-84.280;26
+Richwood;40.426;-83.297;23
+Ripley;38.746;-83.845;17
+Rio Grande;38.880;-82.380;9
+Maple Ridge;40.923;-81.051;8
+Risingsun;41.270;-83.425;6
+Riverlea;40.082;-83.025;6
+#US;Oklahoma
+Ringling;34.178;-97.593;10
+Ringwood;36.379;-98.245;5
+#US;Oregon
+Hood River;45.705;-121.521;76
+Deschutes River Woods;43.992;-121.358;51
+Three Rivers;43.820;-121.469;30
+Rogue River;42.436;-123.172;22
+Riddle;42.951;-123.364;12
+#US;Pennsylvania
+Port Richmond;39.993;-75.100;276
+Rittenhouse;39.948;-75.172;216
+Village Green-Green Ridge;39.864;-75.425;78
+Ridley Park;39.881;-75.324;70
+Richboro;40.215;-75.011;66
+Ridgway;41.420;-78.729;39
+River View Park;40.393;-75.959;34
+Pine Ridge;41.146;-74.991;27
+Riverside;40.955;-76.629;19
+Richland;40.359;-76.258;16
+Richlandtown;40.470;-75.320;13
+Spring Ridge;40.353;-75.990;10
+Rimersburg;41.041;-79.503;9
+Blue Ridge Summit;39.724;-77.471;9
+Lime Ridge;41.028;-76.339;9
+Riegelsville;40.594;-75.195;9
+Ringtown;40.859;-76.230;8
+Richfield;40.689;-77.113;5
+#US;South Carolina
+Little River;33.873;-78.614;90
+Lake Murray of Richland;34.120;-81.264;55
+Ridgeland;32.481;-80.980;40
+Ridgeville;33.096;-80.315;18
+Ridge Spring;33.845;-81.662;7
+Riverview;35.003;-80.980;7
+#US;South Dakota
+Pine Ridge;43.026;-102.556;33
+White River;43.568;-100.745;6
+#US;Tennessee
+Ripley;35.745;-89.530;82
+Ridgetop;36.395;-86.779;20
+Ridgely;36.263;-89.488;17
+Tennessee Ridge;36.312;-87.773;13
+Riceville;35.385;-84.693;7
+#US;Texas
+Rio Grande City;26.380;-98.820;144
+Richmond;29.582;-95.761;121
+Richland Hills;32.816;-97.228;81
+River Oaks;32.777;-97.394;77
+Rio Bravo;27.364;-99.480;48
+Garden Ridge;29.635;-98.305;38
+Richwood;29.056;-95.410;38
+Oak Ridge North;30.160;-95.444;32
+Rio Hondo;26.235;-97.582;24
+Three Rivers;28.460;-98.183;20
+Little River-Academy;30.986;-97.359;20
+Old River-Winfree;29.868;-94.833;13
+Ricardo;27.421;-97.851;10
+Riesel;31.475;-96.923;10
+Mustang Ridge;30.057;-97.691;10
+Rice;32.244;-96.499;10
+Rio Vista;32.233;-97.374;9
+Blue Ridge;31.276;-96.741;9
+Blue Ridge;33.298;-96.402;8
+Rising Star;32.096;-98.964;8
+Riviera;27.299;-97.815;7
+Oak Ridge;32.657;-96.262;6
+Riverside;30.853;-95.404;5
+#US;Utah
+Riverdale;41.177;-112.004;87
+Richfield;38.772;-112.084;76
+Elk Ridge;40.011;-111.677;32
+Richmond;41.923;-111.814;26
+River Heights;41.722;-111.821;19
+Green River;38.995;-110.162;10
+Bear River City;41.615;-112.127;9
+Rocky Ridge;39.925;-111.827;8
+Riverside;41.789;-112.149;8
+#US;Vermont
+White River Junction;43.649;-72.319;23
+White River Junction VA Medical Center;42.830;-72.568;23
+Richford;44.997;-72.671;14
+Richmond;44.405;-72.993;7
+Ripton;43.974;-73.034;6
+Saxtons River;43.138;-72.510;6
+#US;Virginia
+Richlands;37.093;-81.794;55
+Blue Ridge;37.378;-79.807;31
+Riverdale;36.687;-78.900;10
+Riner;37.067;-80.441;9
+Blue Ridge Shores;38.105;-78.025;8
+Ridgeway;36.989;-79.483;8
+Riverview;36.935;-82.482;8
+Rich Creek;37.382;-80.823;7
+Ridgeway;36.577;-79.858;7
+#US;Washington
+West Richland;46.304;-119.361;137
+Prairie Ridge;47.138;-122.149;115
+Ridgefield;45.815;-122.743;65
+Riverton;47.484;-122.295;64
+Riverbend;47.466;-121.750;21
+Ritzville;47.128;-118.380;17
+#US;West Virginia
+Pea Ridge;38.414;-82.320;66
+Ripley;38.819;-81.711;33
+Richwood;38.225;-80.533;20
+Rivesville;39.530;-80.117;9
+Ridgeley;39.641;-78.774;6
+#US;Wisconsin
+Richfield;43.256;-88.194;115
+Two Rivers;44.154;-87.569;113
+New Richmond;45.123;-92.537;88
+Rice Lake;45.506;-91.738;84
+Ripon;43.842;-88.836;77
+Rib Mountain;44.913;-89.675;57
+Richland Center;43.335;-90.387;50
+Black River Falls;44.295;-90.852;36
+Richmond;42.715;-88.749;34
+Lake Ripley;43.006;-88.986;18
+Fall River;43.384;-89.045;17
+River Hills;43.174;-87.924;16
+Eagle River;45.917;-89.244;14
+Rio;43.448;-89.240;10
+Iron Ridge;43.400;-88.533;9
+Rib Lake;45.317;-90.208;9
+Iron River;46.564;-91.408;8
+Ridgeway;43.002;-89.990;6
+Park Ridge;44.519;-89.546;5
+#US;Wyoming
+Green River;41.529;-109.466;125
+Riverton;43.025;-108.380;109
+Bear River;41.384;-111.026;5
+#UY;Cerro Largo
+Río Branco;-32.598;-53.386;146
+#VE;Aragua
+Santa Rita;10.205;-67.559;0
+#VE;Sucre
+Río Caribe;10.698;-63.109;0
+#VN;An Giang
+Giồng Riềng;9.910;105.314;0
+#VN;Dak Lak
+Hai Riêng;12.979;108.897;0
+#YE;Al Hudaydah
+Riqāb;14.886;43.465;0
+#YE;Ibb Governorate
+Riḩāb;14.228;44.188;0
+Ar Riḑā’ī;14.017;44.394;0
+#ZA;Eastern Cape
+Rietvlei;-30.511;29.826;30
+Rietbron;-32.902;23.151;14
+#ZA;KwaZulu-Natal
+Cato Ridge;-29.733;30.583;52
+#ZA;Mpumalanga
+Rietkuil;-25.934;29.812;44
+Rivoni;-24.738;31.030;14
+#ZA;Northern Cape
+Ritchie;-29.038;24.603;100
+#ZA;Western Cape
+Riviersonderend;-34.150;19.914;63
+Riebeek-Kasteel;-33.384;18.900;57
+Riebeek West;-33.350;18.870;52
+
+rintsu;Linz;AT
+ribamar;São José de Ribamar;BR
+risifi;Recife;BR
+rio preto;São José do Rio Preto;BR
+riu verdi;Rio Verde;BR
+ri o bherde;Rio Verde;BR
+rio d janeiro;Rio de Janeiro;BR
+rio de janeiru;Rio de Janeiro;BR
+rio de janero;Rio de Janeiro;BR
+rio de janeyro;Rio de Janeiro;BR
+rio de zaneiras;Rio de Janeiro;BR
+rio de zaneiros;Rio de Janeiro;BR
+rio de zaneyro;Rio de Janeiro;BR
+rio de zhaneiro;Rio de Janeiro;BR
+rio de zhanejro;Rio de Janeiro;BR
+rio nte tzaneiro;Rio de Janeiro;BR
+rio de janejro;Rio de Janeiro;BR
+rio de zaneiro;Rio de Janeiro;BR
+rio de zanejro;Rio de Janeiro;BR
+riodezaneiro;Rio de Janeiro;BR
+riu de janeiro;Rio de Janeiro;BR
+riu de janeiru;Rio de Janeiro;BR
+riviethe de janvyi;Rio de Janeiro;BR
+ri xode ca ne ro;Rio de Janeiro;BR
+ri o di janero;Rio de Janeiro;BR
+ri o di jeneri o;Rio de Janeiro;BR
+ri o di jeniro;Rio de Janeiro;BR
+riodejaneiro;Rio de Janeiro;BR
+rios dis djaneiros;Rio de Janeiro;BR
+riyea di janirea;Rio de Janeiro;BR
+riyo di janairo;Rio de Janeiro;BR
+riyo di janero;Rio de Janeiro;BR
+riyo di jeneriyo;Rio de Janeiro;BR
+riyo di jenero;Rio de Janeiro;BR
+riyo di jyaneriyo;Rio de Janeiro;BR
+rio klaro;Rio Claro;BR
+ribeiran pretas;Ribeirão Preto;BR
+ribeirao;Ribeirão Preto;BR
+ribejran pretu;Ribeirão Preto;BR
+ribejrao preto;Ribeirão Preto;BR
+ribe ira o preto;Ribeirão Preto;BR
+rio bran ko;Rio Branco;BR
+rio brankas;Rio Branco;BR
+rio branko;Rio Branco;BR
+rio branku;Rio Branco;BR
+riu branco;Rio Branco;BR
+riu branku;Rio Branco;BR
+riubranku;Rio Branco;BR
+ri xu brang ku;Rio Branco;BR
+ri o branko;Rio Branco;BR
+ri o bryanko;Rio Branco;BR
+rioburanko;Rio Branco;BR
+riyo biranikwe;Rio Branco;BR
+riyo branko;Rio Branco;BR
+ridzaina;Regina;CA
+ridzhajna;Regina;CA
+rija ina;Regina;CA
+richmund;Richmond;CA
+ricmondas;Richmond;CA
+ricamada;Richmond;CA
+ritchimondo;Richmond;CA
+richmond khil;Richmond Hill;CA
+richmond gill;Richmond Hill;CA
+ritchimondohiru;Richmond Hill;CA
+rikashi;Likasi;CD
+ri nei wa;Geneva;CH
+ri zhao;Rizhao;CN
+rispampa;Riobamba;EC
+ri xoba m ba;Riobamba;EC
+ri obamba;Riobamba;EC
+riobanba;Riobamba;EC
+riyon;Lyon;FR
+rijsel;Lille;FR
+risel;Lille;FR
+riru;Lille;FR
+riburuvuiru;Libreville;GA
+rivuapuru;Liverpool;GB
+ritis;Leeds;GB
+rizu;Leeds;GB
+ri re;Yogyakarta;ID
+richon le sion;Rishon LeTsiyyon;IL
+rischon lezion;Rishon LeTsiyyon;IL
+rishon le zion;Rishon LeTsiyyon;IL
+rishon lezion;Rishon LeTsiyyon;IL
+rishon leziyyon;Rishon LeTsiyyon;IL
+rishon letsiyon;Rishon LeTsiyyon;IL
+rishon lsiyon;Rishon LeTsiyyon;IL
+rishon le siyon;Rishon LeTsiyyon;IL
+rishon le ziyon;Rishon LeTsiyyon;IL
+rishon le cion;Rishon LeTsiyyon;IL
+risjon letsion;Rishon LeTsiyyon;IL
+rison le ciono;Rishon LeTsiyyon;IL
+riszon le cijjon;Rishon LeTsiyyon;IL
+riva;Rewa;IN
+riwa;Rewa;IN
+rizaiyeh;Orūmīyeh;IR
+riri;Iksan;KR
+rige;Riga;LV
+rigg a;Riga;LV
+rigo;Riga;LV
+riia;Riga;LV
+riigaa;Riga;LV
+riika;Riga;LV
+rija;Riga;LV
+riqa;Riga;LV
+ri ka;Riga;LV
+rika;Riga;LV
+rironguue;Lilongwe;MW
+rishinga;Lichinga;MZ
+rima;Lima;PE
+risubon;Lisbon;PT
+ribins k;Rybinsk;RU
+ribinsk;Rybinsk;RU
+riazan;Ryazan’;RU
+ri azana;Ryazan’;RU
+riyajana;Ryazan’;RU
+riyazani;Ryazan’;RU
+ripetsuku;Lipetsk;RU
+riaad;Riyadh;SA
+riad;Riyadh;SA
+riant;Riyadh;SA
+rihad;Riyadh;SA
+rijad;Riyadh;SA
+riyad;Riyadh;SA
+ri ada;Riyadh;SA
+ri adha;Riyadh;SA
+riyat;Riyadh;SA
+rifisk;Rufisque;SN
+riufiska;Rufisque;SN
+riha;Şanlıurfa;TR
+ri tuo mi er;Zhytomyr;UA
+rivno;Rivne;UA
+riwne;Rivne;UA
+riune;Rivne;UA
+ri ben yu;Mariupol;UA
+rivuiu;Lviv;UA
+ritorurokku;Little Rock;US
+richmund;Richmond;US
+ricmonda;Richmond;US
+ricmondia;Richmond;US
+ricmondo;Richmond;US
+ricmonds;Richmond;US
+ritsmont;Richmond;US
+ricamada;Richmond;US
+ricamanda;Richmond;US
+ricimonidi;Richmond;US
+ricmand;Richmond;US
+ricmant;Richmond;US
+ritchimondo;Richmond;US
+rinkan;Lincoln;US
+riverdale;Glendale;US
+riversaida;Riverside;US
+riversaint;Riverside;US
+riversajd;Riverside;US
+riversayd;Riverside;US
+rivursajd;Riverside;US
+ribasaido;Riverside;US
+ribharasa ida;Riverside;US
+riversaidi;Riverside;US
+rino;Reno;US
+rip city;Portland;US
+river city;Portland;US
+ricardusbaia;Richards Bay;ZA
+richards bej;Richards Bay;ZA
+richardsbaai;Richards Bay;ZA

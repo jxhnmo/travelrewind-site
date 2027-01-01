@@ -1,0 +1,457 @@
+#AF;Kunar
+Wuṯahpūr;34.919;71.099;0
+#AF;Laghman
+Wuluswālī ‘Alīngār;34.835;70.359;0
+#AF;Logar
+Muḩammad Āghah Wuluswālī;34.214;69.100;0
+#AF;Maidan Wardak Province
+Wulêswālī Bihsūd;34.344;67.906;0
+#AF;Paktia
+Wulêswālī Sayyid Karam;33.691;69.369;0
+#AT;Burgenland
+Trausdorf an der Wulka;47.813;16.558;21
+Wulkaprodersdorf;47.798;16.504;19
+#AT;Carinthia
+Wudmath;46.596;13.981;1
+#AT;Lower Austria
+Würflach;47.776;16.055;11
+Würnitz;48.431;16.423;10
+Wullersdorf;48.628;16.101;8
+Würmla;48.255;15.860;8
+#AT;Styria
+Wünschendorf;47.096;15.723;9
+Wundschuh;46.926;15.451;8
+#AU;New South Wales
+Wuuluman;-32.550;149.083;8
+#AU;Northern Territory
+Wulagi;-12.383;130.895;24
+Wurrumiyanga;-11.761;130.626;16
+#AU;Queensland
+Wurtulla;-26.756;153.128;59
+Wulguru;-19.328;146.818;46
+Wulkuraka;-27.614;152.722;12
+#AU;South Australia
+Wudinna;-33.050;135.464;7
+#AU;Victoria
+Wurruk;-38.117;147.033;11
+#AU;Western Australia
+Wundowie;-31.762;116.380;13
+#BE;Flanders
+Wuustwezel;51.392;4.595;150
+#CH;Aargau
+Würenlos;47.442;8.363;55
+Würenlingen;47.534;8.257;37
+#CH;Thurgau
+Wuppenau;47.496;9.109;10
+#CH;Zurich
+Wülflingen (Kreis 6);47.510;8.683;126
+Wülflingen (Kreis 6) / Oberfeld;47.499;8.699;43
+Wülflingen (Kreis 6) / Härti;47.513;8.684;26
+Wülflingen (Kreis 6) / Lindenplatz;47.511;8.693;26
+Wülflingen (Kreis 6) / Niederfeld;47.509;8.680;12
+Wülflingen (Kreis 6) / Weinberg;47.511;8.701;10
+#CN;Anhui
+Wuxing;31.009;118.782;0
+Wuyang;29.847;118.652;0
+Wuxi;31.309;118.656;0
+Wujiang;31.866;118.461;0
+Wuhe Chengguanzhen;33.139;117.866;0
+Wucheng;31.284;117.902;0
+Wuhu;31.146;118.565;0
+#CN;Chongqing
+Wuping;29.796;108.085;108
+Wufu;29.122;109.117;84
+Wugui;29.819;105.756;83
+Wuli;29.359;108.875;80
+Wulingshan;29.530;107.560;64
+Wulong;31.654;109.431;60
+Wutong;30.890;108.057;55
+Wuyang;30.204;107.998;0
+Wubao;29.632;106.830;0
+#CN;Fujian
+Wubao;24.596;118.554;38
+Wuyucun;24.336;118.145;31
+Wutong;25.729;118.743;0
+Wutang;25.494;119.078;0
+Wuqu;27.234;119.566;0
+Wuling;25.631;117.716;0
+Wufu;27.612;118.205;0
+Wuci;25.597;117.644;0
+Wuping;25.098;116.095;0
+Wu’an;24.604;117.745;0
+Wushan;25.537;117.898;0
+Wulijie;25.331;118.271;0
+Wufeng;25.392;118.241;0
+Wuxian;24.743;118.162;0
+Wudong;25.109;116.246;0
+Wufeng;26.105;119.278;0
+#CN;Gansu
+Wujiahe;34.672;105.244;147
+Wuku;33.029;105.014;112
+Wuma;33.063;105.443;67
+Wuping;33.629;104.336;57
+Wudun;40.170;94.805;0
+Wujiao;36.450;107.805;0
+Wujiang;39.017;100.467;0
+Wulan;36.565;104.684;0
+Wulong;34.752;105.522;0
+Wuchengzi;36.099;107.265;0
+#CN;Guangdong
+Wuwu;22.545;113.957;56
+Wuyang;21.348;110.688;0
+Wushi;24.575;113.596;0
+Wushi;20.553;109.866;0
+Wujingfu;23.567;116.070;0
+Wujing;25.253;114.611;0
+Wuhe;23.448;112.345;0
+Wulong;23.323;112.188;0
+Wutang;21.263;110.001;0
+Wuguishan;22.405;113.429;0
+Wushan;25.251;113.480;0
+Wuyun;23.396;115.780;0
+Wushi;23.626;115.194;0
+Wushan;23.159;113.347;0
+#CN;Guangxi
+Wuxuan;23.597;109.659;0
+Wuming;23.161;108.273;0
+Wuzhi;24.322;111.233;0
+#CN;Guizhou
+Wuluo;28.093;108.793;0
+#CN;Hainan
+Wupo;19.184;110.067;0
+Wulie;19.286;108.784;0
+#CN;Hebei
+Wuyi;37.800;115.891;0
+Wuwangkou;39.045;114.019;0
+Wuji;38.177;114.968;0
+Wu’an;36.697;114.191;0
+Wuqiang;38.035;115.957;0
+#CN;Heilongjiang
+Wuyapao;45.976;128.847;0
+Wumahe;47.723;128.793;0
+Wulin;44.819;129.792;0
+Wujimi;45.219;127.836;0
+Wudalianchi;48.514;126.199;0
+Wuying;46.938;127.228;0
+Wuyun;49.278;129.638;0
+Wulaga;48.400;130.136;0
+Wuxuete;46.091;83.961;0
+#CN;Henan
+Wuyang;33.439;113.610;0
+Wugong;33.334;113.570;0
+Wugang;33.295;113.524;0
+Wucheng;33.450;113.754;0
+#CN;Hubei
+Wuchang;30.543;114.301;11022
+Wushan;32.137;113.071;0
+Wuluo;30.983;113.807;0
+Wulipu;30.737;112.201;0
+Wuli;29.896;110.345;0
+Wulijie;30.339;114.392;0
+Wujiashan;30.617;114.132;0
+Wudian;31.928;113.642;0
+Wujia;30.646;111.347;0
+Wufeng;30.200;110.691;0
+Wuduhe;31.109;111.206;0
+Wudian;31.983;112.771;0
+Wuxue Shi;29.915;115.414;0
+Wudangshan;32.514;111.077;0
+Wufeng;32.827;110.369;0
+Wuyanquan;30.355;111.322;0
+Wupu;31.040;113.801;0
+Wutongkou;30.693;114.403;0
+Wudong;30.582;114.455;0
+Wushan;32.308;111.356;0
+Wuli;29.220;113.781;0
+Wulin;29.913;113.595;0
+Wufu;30.928;113.264;0
+Wuyangba;30.274;109.489;0
+Wuyang;30.183;110.162;0
+Wudanglu;32.592;110.798;0
+Wuzu;30.173;115.936;0
+Wushengguan;31.677;114.040;0
+#CN;Hunan
+Wuyang;26.743;110.328;26
+Wutan;28.519;111.756;0
+Wuxihe;29.023;111.414;0
+Wuqishan;28.639;111.940;0
+Wuyahe;29.577;109.712;0
+Wulipai;29.369;113.118;0
+#CN;Inner Mongolia
+Wulu Butie;49.892;124.346;0
+Wuchagou;46.741;120.308;0
+Wulan Hada;41.630;113.186;0
+Wuliangtai;40.047;111.782;0
+Wu’erke;48.536;124.293;0
+E’erdun Wula;48.927;116.766;0
+Baogede Wula;48.456;117.248;0
+Wu’erbu Baolige;48.067;119.044;0
+Wu’erqihan;49.578;121.389;0
+Wunu’er;48.864;121.240;0
+Wusutu;41.652;112.742;0
+Wuhao;41.533;112.296;0
+Wulan Haye;41.181;112.376;0
+#CN;Jiangsu
+Wujian;32.755;119.779;0
+Wuqiao;32.435;119.755;0
+Wuji;34.201;119.043;0
+Wudui;34.317;119.700;0
+Wujia;32.146;121.199;0
+Wujie;32.087;120.681;0
+Wuyao;32.205;120.544;0
+Wulie;32.859;120.242;0
+Wulaocun;32.034;118.796;0
+#CN;Jiangxi
+Wuyuan;29.250;117.855;0
+Wuyang;25.769;115.918;0
+Wuqiao;28.585;115.242;0
+Wujiang;27.214;115.265;0
+Wucheng;29.184;116.005;0
+Wudang;24.640;114.752;0
+Wucun;28.499;118.277;0
+Wukou;28.981;117.239;0
+Wuyang;28.519;116.010;0
+Wufushan;28.143;118.047;0
+Wuyishan;28.005;117.811;0
+Wuleixiang;28.582;116.841;0
+Wushan;29.583;116.331;0
+Wujiao;29.769;115.622;0
+Wushan;29.452;115.656;0
+#CN;Jilin
+Wukeshu;46.073;123.710;0
+#CN;Liaoning
+Wujia;41.459;121.999;0
+#CN;Qinghai
+Wutumeiren;36.909;93.161;0
+Wufeng;36.872;101.850;0
+#CN;Shaanxi
+Wuxing;34.066;108.791;0
+Wuxiang;33.186;107.049;0
+Wuqi;36.926;108.172;0
+Wujing;34.316;107.825;0
+Wugong;34.258;108.207;0
+Wugong;34.328;108.108;0
+Wuzhangyuan;34.284;107.613;0
+Wutun;34.638;109.295;0
+Wutai;34.034;108.971;0
+Wuzhu;34.113;108.658;0
+Wujiabao;34.348;108.699;0
+Wuquan;34.300;107.993;0
+Wuhou;33.150;106.615;0
+Wuguanyi;33.552;106.978;0
+#CN;Shandong
+Wuning;37.368;121.556;0
+Wucheng;37.211;116.088;0
+Wuji;37.066;121.484;0
+#CN;Shanxi
+Wumaying;39.645;112.486;0
+Wujiayao;39.785;112.857;0
+Wucheng;39.835;113.624;0
+Wuling;39.468;114.148;0
+#CN;Sichuan
+Wujin;30.411;103.813;0
+Wuquan;32.332;106.643;0
+#CN;Tianjin
+Wuxia;39.036;117.507;0
+#CN;Xinjiang
+Wutamu;39.022;88.133;44
+Wuqia;39.718;75.256;0
+Wushi;41.215;79.232;0
+Wuluquele;40.451;80.484;0
+Wugongtai;44.192;86.796;0
+Wusitang Boyi;39.471;75.983;0
+#CN;Yunnan
+Wufeng;27.435;104.869;0
+Wujing;27.702;99.537;0
+Wujiaying;24.875;102.845;0
+#CN;Zhejiang
+Wuyun;28.654;120.067;0
+Wuyuan;30.515;120.949;0
+Wuniu;28.039;120.791;0
+Wukang;30.542;119.959;0
+Wudabao;27.608;119.169;0
+Wukeng;28.242;120.402;0
+Wugen;28.325;121.268;0
+Wulong;30.707;122.518;0
+Wucun;28.660;118.454;0
+Wutong;27.890;119.510;0
+Wuxiang;29.846;121.687;0
+Wuning;29.259;120.231;0
+Wuma;28.017;120.666;0
+#DE;Baden-Wurttemberg
+Bad Wurzach;47.908;9.897;143
+Wüstenrot;49.081;9.461;68
+Wutöschingen;47.660;8.368;67
+Wurmlingen;48.000;8.783;38
+Wurmberg;48.867;8.817;29
+#DE;Bavaria
+Wunsiedel;50.039;12.003;103
+Wurmannsquick;48.353;12.786;37
+Wülfershausen;50.332;10.341;15
+Wurmsham;48.350;12.333;14
+#DE;Brandenburg
+Wustermark;52.545;12.945;77
+Wusterhausen;52.891;12.460;66
+Wusterwitz;52.367;12.385;32
+#DE;Lower Saxony
+Wülfel;52.329;9.775;44
+Wustrow;52.924;11.128;31
+Wulften;51.660;10.174;21
+Wulsbüttel;53.317;8.667;20
+Wulfsen;53.302;10.143;16
+Wülferode;52.329;9.850;10
+#DE;Mecklenburg-Vorpommern
+Wulkenzin;53.544;13.169;16
+Wusterhusen;54.113;13.616;14
+Wustrow;53.477;13.156;13
+Groß Wüstenfelde;53.874;12.552;7
+#DE;North Rhine-Westphalia
+Bad Wünnenberg;51.520;8.699;124
+Würgendorf;50.760;8.127;16
+#DE;Rheinland-Pfalz
+Wüschheim;50.017;7.417;3
+Würzweiler;49.650;7.867;2
+Würrich;49.983;7.300;2
+#DE;Saxony
+Wülknitz;51.367;13.400;19
+#DE;Saxony-Anhalt
+Wulfen;51.819;11.931;12
+Wulferstedt;52.020;11.131;9
+Wust;52.551;12.116;9
+Würchwitz;51.019;12.227;6
+Wülperode;51.981;10.599;6
+#DE;Schleswig-Holstein
+Wulfsmoor;53.912;9.724;4
+#DE;Thuringia
+Wurzbach;50.464;11.538;39
+Wünschendorf;50.797;12.098;33
+Wundersleben;51.154;11.039;8
+Bösleben-Wüllersleben;50.833;11.067;7
+Wüstheuterode;51.323;10.059;7
+Osthausen-Wülfershausen;50.850;11.083;6
+#FR;Grand Est
+Wuenheim;47.874;7.206;9
+#GM;Lower River
+Wurokang;13.383;-15.817;5
+#GM;Upper River
+Tuba-Wuli;13.433;-14.250;7
+#HK;Tuen Mun
+Wu King;22.376;113.965;131
+#ID;Central Java
+Wulung;-7.193;111.397;0
+Wungwung;-6.800;111.221;0
+Krajan Wuwur;-6.721;111.483;0
+#ID;East Java
+Wuluhan;-8.338;113.550;0
+#ID;East Nusa Tenggara
+Wureh;-8.306;123.042;0
+Wunat;-8.526;120.221;0
+Wudu;-8.774;121.203;0
+Wuaona;-8.304;123.235;0
+Wulublolong;-8.439;123.042;0
+#ID;Highland Papua
+Wurigelebur;-3.763;138.809;0
+#KE;Taita Taveta
+Wundanyi;-3.396;38.357;125
+#NG;Borno State
+Wuyo;10.385;11.697;92
+#NG;Niger State
+Wushishi;9.730;6.073;0
+Sabon Wuse;9.334;7.261;0
+#NG;Sokoto
+Wurno;13.290;5.424;131
+#QA;Al Wakrah
+Al Wukayr;25.151;51.537;51
+#TH;Lopburi
+Tha Wung;14.812;100.503;0
+#TW;Taipei
+Wulai;24.864;121.551;62
+#US;Kentucky
+Wurtland;38.550;-82.778;10
+#US;New York
+Wurtsboro;41.577;-74.487;12
+#YE;Abyan Governorate
+Al Wuday‘;13.772;46.018;0
+
+wu bei lan di ya;Uberlândia;BR
+wu bei la ba;Uberaba;BR
+wu lu mu ch i;Ürümqi;CN
+wulumuqi;Ürümqi;CN
+wurumch ih;Ürümqi;CN
+wu lu mu qi;Ürümqi;CN
+wu chou;Wuzhou;CN
+wu cou;Wuzhou;CN
+wuchow;Wuzhou;CN
+wu zhou;Wuzhou;CN
+wu chung;Wuzhong;CN
+wu zhong;Wuzhong;CN
+wu hsueh;Wuxue;CN
+wuhiutsun;Wuxue;CN
+wusueh;Wuxue;CN
+wu xue;Wuxue;CN
+wu hsi;Wuxi;CN
+wu si;Wuxi;CN
+wusih;Wuxi;CN
+wu xi;Wuxi;CN
+wuling;Changde;CN
+wu chu;Wuhu;CN
+wu hu hsien;Wuhu;CN
+wu hu shih;Wuhu;CN
+wu hu;Wuhu;CN
+wu chan;Wuhan;CN
+wu han shih;Wuhan;CN
+wu han;Wuhan;CN
+wu chaj;Wuhai;CN
+wu hai shih;Wuhai;CN
+wu hai;Wuhai;CN
+wu ch ang sheng;Wuchang;CN
+wu ch ang shih;Wuchang;CN
+wusong;Tongling;CN
+wu song;Tongling;CN
+wu chuan;Wuchuan;CN
+wu wei hsien;Wuwei;CN
+wu wei;Wuwei;CN
+wu hsing;Huzhou;CN
+wuhing;Huzhou;CN
+wuxing;Huzhou;CN
+wu xing;Huzhou;CN
+wu chin;Changzhou;CN
+wujin;Changzhou;CN
+wutsin;Changzhou;CN
+wu hsien;Suzhou;CN
+wu lan hao t e;Ulanhot;CN
+wulanhaote shi;Ulanhot;CN
+wu lan hao te;Ulanhot;CN
+wu lan ha ta;Chifeng;CN
+wuchang;E’zhou;CN
+wu lan cha bu shi;Ulanqab;CN
+wukuta;Bogotá;CO
+wupperdaal;Wuppertal;DE
+wu po ta er;Wuppertal;DE
+wuph phe xrthal;Wuppertal;DE
+wulfrunehantona;Wolverhampton;GB
+wu er fu han pu dun;Wolverhampton;GB
+wu jiao wei;Jakarta;ID
+wu jia si;Bekasi;ID
+wu er ha si ne ge er;Ulhasnagar;IN
+wu du yan na;Ujjain;IN
+wu gu yin;Ujjain;IN
+wu dai pu;Udaipur;IN
+wu shi;Kure;JP
+wu shan shi;Osan;KR
+wu la er;Oral;KZ
+wu ji da;Oujda;MA
+wu lan ba tuo;Ulan Bator;MN
+wu lu a pan;Uruapan;MX
+wu mu a xi ya;Umuahia;NG
+wu de lei zhi;Utrecht;NL
+wu duan shi;Butuan;PH
+wuch;Łódź;PL
+wu li yang nuo fu si ke;Ulyanovsk;RU
+wu fa;Ufa;RU
+wu lan wu de;Ulan-Ude;RU
+wulan;Woodlands;SG
+wu lan;Woodlands;SG
+wu luo;Bedok New Town;SG
+wu sha ke;Uşak;TR
+wu si te;Worcester;US

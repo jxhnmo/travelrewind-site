@@ -1,0 +1,2543 @@
+#AF;Nangarhar
+Gōshtah;34.358;70.763;0
+#AF;Paktika
+Gōmal Kêlay;32.510;68.856;0
+#AL;Berat County
+Goraj;40.812;19.948;17
+Goriçan;40.817;19.982;8
+#AL;Elbasan County
+Polis-Gostimë;41.133;20.258;0
+Gostimë;41.146;20.240;0
+#AL;Fier County
+Golem;40.968;19.685;70
+#AL;Kukës County
+Golaj;42.248;20.380;0
+#AL;Tirana
+Gosë e Madhe;41.091;19.625;0
+Golem;41.246;19.535;0
+#AM;Ararat
+Goravan;39.905;44.731;27
+#AM;Kotayk
+Goght;40.135;44.783;21
+#AM;Lori
+Gogaran;40.893;44.199;13
+#AM;Tavush
+Gosh;40.731;45.000;11
+#AR;Buenos Aires
+Adolfo Gonzáles Chaves;-38.032;-60.099;0
+#AR;Chubut
+Gobernador Costa;-44.050;-70.598;22
+#AR;Corrientes
+Gobernador Juan E. Martínez;-28.912;-58.936;35
+#AR;Entre Rios
+Lucas González;-32.384;-59.531;45
+Gobernador Mansilla;-32.545;-59.357;23
+#AR;Mendoza
+Godoy Cruz;-32.925;-68.844;0
+#AR;Misiones
+Gobernador Roca;-27.191;-55.469;63
+Gobernador López;-27.666;-55.214;23
+#AR;Rio Negro
+General Enrique Godoy;-39.079;-67.158;38
+#AR;Santa Cruz
+Gobernador Gregores;-48.751;-70.247;53
+#AT;Burgenland
+Gols;47.897;16.911;39
+#AT;Carinthia
+Gösselsdorf;46.573;14.635;6
+Goritschach;46.612;13.809;6
+#AT;Lower Austria
+Furth bei Göttweig;48.374;15.614;17
+Götzendorf an der Leitha;48.017;16.583;17
+Göllersdorf;48.494;16.119;15
+Rohrbach an der Gölsen;48.047;15.742;12
+Göttlesbrunn;48.050;16.733;10
+Gölsen;48.042;15.744;8
+Gobelsburg;48.461;15.700;8
+Göpfritz an der Wild;48.725;15.402;8
+Sankt Veit an der Gölsen;48.043;15.669;7
+Gottsdorf;48.190;15.108;7
+Golling;48.200;15.183;7
+Goldgeben;48.394;16.118;6
+Göstling an der Ybbs;47.807;14.938;6
+Göttsbach;48.167;15.067;5
+#AT;Salzburg
+Golling an der Salzach;47.600;13.167;21
+Gois;47.774;12.970;6
+Goldegg;47.319;13.099;0
+#AT;Styria
+Gösting;47.098;15.398;113
+Göss;47.359;15.100;38
+Gössendorf;46.998;15.486;29
+Göttelsberg;47.217;15.600;13
+Gossendorf;46.911;15.930;6
+Göritz;47.486;15.332;6
+Gosdorf;46.728;15.793;5
+Deutsch Goritz;46.751;15.829;4
+Gössenberg;47.417;13.817;0
+#AT;Tyrol
+Götzens;47.236;11.312;42
+Going;47.513;12.332;4
+#AT;Upper Austria
+Bad Goisern;47.643;13.616;21
+Gosau;47.584;13.534;19
+Goldwörth;48.327;14.101;7
+Sankt Gotthard im Mühlkreis;48.380;14.132;3
+#AT;Vorarlberg
+Götzis;47.333;9.633;124
+Göfis;47.234;9.635;33
+Gortipohl;47.011;9.999;7
+#AU;Australian Capital Territory
+Gordon;-35.457;149.085;75
+Gowrie;-35.412;149.109;30
+#AU;New South Wales
+Goonellabah;-28.817;153.317;134
+Gorokan;-33.258;151.510;82
+Gordon;-33.755;151.151;76
+Gosford;-33.424;151.344;49
+East Gosford;-33.439;151.353;42
+North Gosford;-33.414;151.352;37
+Googong;-35.439;149.213;26
+Gol Gol;-34.179;142.221;20
+West Gosford;-33.426;151.317;14
+South Golden Beach;-28.498;153.547;8
+Gormans Hill;-33.467;149.595;8
+#AU;Queensland
+Goodna;-27.610;152.899;104
+Gordonvale;-17.100;145.780;69
+Goondiwindi;-28.547;150.305;66
+Golden Beach;-26.822;153.120;61
+Gordon Park;-27.419;153.025;41
+Gowrie Junction;-27.483;151.883;21
+Gooburrum;-24.823;152.332;15
+Goombungee;-27.307;151.851;10
+Goldsborough;-17.155;145.737;9
+Goomeri;-26.184;152.069;7
+Goondi Bend;-17.517;146.011;6
+Goondi Hill;-17.528;146.017;5
+#AU;South Australia
+Golden Grove;-34.783;138.733;100
+Goodwood;-34.951;138.592;29
+Goolwa;-35.502;138.782;22
+Goolwa Beach;-35.517;138.767;20
+Goolwa South;-35.515;138.781;10
+Goolwa North;-35.491;138.813;10
+#AU;Tasmania
+Goodwood;-42.828;147.293;10
+#AU;Victoria
+Golden Square;-36.773;144.253;87
+Gowanbrae;-37.708;144.891;27
+Golden Point;-37.575;143.869;22
+Gordon;-37.582;144.109;11
+Nar Nar Goon;-38.082;145.570;10
+Nar Nar Goon North;-38.017;145.567;7
+Goornong;-36.616;144.507;6
+#AU;Western Australia
+Gosnells;-32.081;116.005;211
+Golden Bay;-32.425;115.761;36
+Gooseberry Hill;-31.954;116.049;32
+Goomalling;-31.302;116.825;6
+#AX;Ålands landsbygd
+Godby;60.230;19.988;14
+#AZ;Abşeron
+Goradil;40.549;49.830;20
+#AZ;Goranboy District
+Goranboy;40.610;46.790;92
+#AZ;Qobustan
+Gobustan;40.534;48.928;101
+#AZ;Shaki
+Baş Göynük;41.326;47.114;17
+#BA;Federation of B&H
+Gornji Vakuf;43.938;17.588;70
+Gostovići;44.411;18.170;58
+Dubrave Gornje;44.472;18.727;48
+Gornje Živinice;44.429;18.617;47
+Gornja Koprivna;45.011;15.955;46
+Gornje Moštre;44.019;18.155;40
+Gornja Breza;44.038;18.246;37
+Gornja Tuzla;44.557;18.762;30
+Ćaklovici Gornji;44.519;18.758;15
+Lipnica Gornja;44.595;18.623;13
+Gorica;43.418;17.285;12
+#BA;Srpska
+Gornji Smrtići;44.991;17.741;14
+Brodac-Gornji;44.864;19.264;10
+Gornji Detlak;44.913;17.822;6
+Gornji Ribnik;44.418;16.817;0
+#BD;Chittagong
+Godārbīl;20.859;92.284;58
+#BE;Flanders
+Gooik;50.794;4.114;90
+Sint-Job-in-'t-Goor;51.299;4.573;85
+Goeferdinge;50.766;3.840;31
+Goetsenhoven;50.769;4.952;15
+Godveerdegem;50.859;3.821;12
+Gontrode;50.984;3.798;10
+Sint-Goriks-Oudenhove;50.853;3.786;9
+Gottem;50.964;3.464;6
+#BE;Wallonia
+Houdeng-Goegnies;50.490;4.175;143
+Gosselies;50.469;4.433;110
+Gouvy;50.186;5.939;47
+Gozée;50.335;4.353;41
+Gouy-lez-Piéton;50.491;4.329;34
+Frasnes-lez-Gosselies;50.538;4.452;34
+Goutroux;50.413;4.362;29
+Bossut-Gottechain;50.758;4.695;24
+Godarville;50.495;4.287;24
+Godinne;50.348;4.874;24
+Gottignies;50.495;4.060;22
+Yves-Gomezée;50.239;4.493;17
+Gougnies;50.355;4.576;10
+Goé;50.607;5.956;10
+Gourdinne;50.291;4.454;10
+Voroux-Goreux;50.655;5.429;9
+Gomzé-Andoumont;50.544;5.689;9
+Gonrieux;50.037;4.426;6
+#BF;Boucle du Mouhoun
+Gousi;12.656;-2.795;5
+#BF;Centre-Ouest
+Goulouré;12.235;-1.934;67
+#BF;Nord
+Gonna;13.606;-2.866;8
+#BF;Sahel
+Gorom-Gorom;14.443;-0.235;98
+#BG;Razgrad
+Gorichevo;43.850;26.450;0
+#BG;Sofia
+Godech;43.017;23.049;52
+Gorna Malina;42.693;23.707;15
+#BJ;Alibori
+Gogounou;10.840;2.832;142
+Goumori;11.181;2.293;0
+#BQ;Sint Eustatius
+Golden Rock;17.491;-62.981;8
+#BR;Amapá
+Ferreira Gomes;0.858;-51.180;71
+#BR;Bahia
+Antônio Gonçalves;-10.572;-40.276;109
+Gongogi;-14.325;-39.468;56
+#BR;Espírito Santo
+Governador Lindenberg;-19.253;-40.460;111
+#BR;Goiás
+Flores de Goiás;-14.457;-47.040;137
+Goianápolis;-16.511;-49.024;112
+Corumbá de Goiás;-15.924;-48.809;112
+Alto Paraíso de Goiás;-14.136;-47.522;103
+Petrolina de Goiás;-16.095;-49.338;96
+Montes Claros de Goiás;-16.008;-51.397;88
+Campo Limpo de Goiás;-16.293;-49.091;81
+Terezópolis de Goias;-16.481;-49.092;79
+Bom Jardim de Goiás;-16.210;-52.172;78
+Campo Alegre de Goiás;-17.633;-47.778;74
+Santo Antônio de Goiás;-16.484;-49.311;74
+Monte Alegre de Goiás;-13.260;-46.888;67
+São Francisco de Goiás;-15.931;-49.261;64
+Santa Bárbara de Goiás;-16.578;-49.698;61
+Goiandira;-18.132;-48.085;50
+Água Fria de Goiás;-14.979;-47.782;50
+Santa Fé de Goiás;-15.769;-51.106;50
+Gouvelândia;-18.440;-50.135;44
+Guarani de Goiás;-13.936;-46.480;41
+Ouro Verde de Goiás;-16.220;-49.193;41
+Taquaral de Goiás;-16.054;-49.603;40
+Campestre de Goiás;-16.762;-49.694;38
+Gameleira de Goiás;-16.487;-48.646;35
+Santa Tereza de Goiás;-13.718;-49.016;33
+Palestina de Goiás;-16.733;-51.532;31
+Nova Iguaçu de Goiás;-14.288;-49.388;30
+Santa Cruz de Goiás;-17.316;-48.482;30
+Ipiranga de Goiás;-15.173;-49.672;29
+Santa Rosa de Goiás;-16.085;-49.494;28
+Buriti de Goiás;-16.181;-50.431;27
+Teresina de Goiás;-13.777;-47.263;27
+Morro Agudo de Goiás;-15.321;-50.057;25
+Pilar de Goiás;-14.764;-49.578;23
+Cachoeira de Goiás;-16.668;-50.647;14
+Santa Terezinha de Goiás;-14.438;-49.707;0
+Mimoso de Goiás;-15.059;-48.162;0
+Divinópolis de Goiás;-13.290;-46.397;0
+#BR;Maranhão
+Governador Eugênio Barros;-5.323;-44.247;139
+Governador Newton Bello;-3.426;-45.676;107
+Governador Archer;-5.022;-44.271;102
+Godofredo Viana;-1.415;-45.772;102
+Governador Luiz Rocha;-5.469;-44.074;70
+Gonçalves Dias;-5.153;-44.300;0
+#BR;Mato Grosso do Sul
+Pedro Gomes;-18.101;-54.552;69
+#BR;Minas Gerais
+São Gonçalo do Rio Abaixo;-19.826;-43.362;118
+São Gonçalo do Pará;-19.983;-44.859;118
+Gouveia;-18.454;-43.741;113
+São Gonçalo do Abaeté;-18.338;-45.833;74
+São José do Goiabal;-19.929;-42.705;54
+Gonzaga;-18.822;-42.479;52
+Gonçalves;-22.659;-45.856;47
+Goianá;-21.537;-43.202;41
+Senador Modestino Gonçalves;-17.948;-43.223;40
+José Gonçalves de Minas;-16.907;-42.604;40
+São Gonçalo do Rio Preto;-18.003;-43.380;30
+Goiabeira;-18.982;-41.222;28
+Comendador Gomes;-19.698;-49.081;28
+#BR;Paraná
+Goioxim;-25.195;-51.992;66
+Godoy Moreira;-24.193;-51.923;30
+#BR;Piauí
+Ribeiro Gonçalves;-7.558;-45.242;62
+São Gonçalo do Piauí;-5.993;-42.703;48
+São Gonçalo do Gurguéia;-10.030;-45.303;29
+#BR;Rio Grande do Norte
+Governador Dix-Sept Rosado;-5.459;-37.521;119
+São Miguel do Gostoso;-5.123;-35.637;102
+Luís Gomes;-6.414;-38.389;91
+Frutuoso Gomes;-6.160;-37.842;41
+Rafael Godeiro;-6.076;-37.717;29
+Golandim;-5.328;-35.509;8
+#BR;Rio Grande do Sul
+Roque Gonzales;-28.131;-55.026;66
+Cândido Godói;-27.952;-54.752;63
+Anta Gorda;-28.970;-52.005;60
+Carlos Gomes;-27.718;-51.914;14
+#BR;Rondônia
+Governador Jorge Teixeira;-10.525;-62.644;80
+Governador Jorge Teixeira;-10.613;-62.735;0
+#BR;Tocantins
+Goiatins;-7.710;-47.314;131
+Goianorte;-8.776;-48.932;48
+#BS;Central Eleuthera
+Governor’s Harbour;25.167;-76.233;0
+#BW;Central
+Gobojango;-21.833;28.729;18
+#BW;Ngwaketsi
+Good Hope;-25.467;25.439;57
+#BY;Brest
+Gorodishche;53.325;26.008;26
+#BY;Minsk
+Gorodeya;53.312;26.540;36
+Gorodishche;53.983;27.838;9
+#BY;Mogilev
+Gorodishche;54.190;30.619;7
+#BY;Vitebsk
+Gorodok;55.462;29.985;113
+#BZ;Toledo District
+Punta Gorda;16.098;-88.810;54
+#CA;Alberta
+Gold Bar;53.546;-113.410;28
+#CA;British Columbia
+Gordon Head;48.483;-123.317;213
+Burnside-Gorge;48.443;-123.376;69
+Gonzales;48.416;-123.330;43
+Golden;51.300;-116.969;40
+Golden Village;49.188;-123.128;29
+Government Road;49.252;-122.944;23
+Gold River;49.781;-126.050;12
+#CA;Manitoba
+Gods River;54.842;-94.090;6
+#CA;New Brunswick
+Le Goulet;47.706;-64.713;7
+#CA;Newfoundland and Labrador
+Happy Valley-Goose Bay;53.304;-60.326;76
+Goulds;47.455;-52.776;44
+#CA;Northwest Territories
+Fort Good Hope;66.257;-128.637;5
+#CA;Ontario
+Goderich;43.742;-81.713;76
+Golden;51.059;-93.736;12
+Gore Bay;45.913;-82.462;8
+Goodwood;44.033;-79.200;7
+#CA;Quebec
+Gore;45.767;-74.249;23
+Saint-Louis-de-Gonzague;45.214;-74.000;20
+Godefroy;51.750;-68.082;14
+Godmanchester;45.126;-74.172;14
+Côte-Nord-du-Golfe-du-Saint-Laurent;50.480;-59.616;8
+#CH;Aargau
+Gontenschwil;47.272;8.144;21
+#CH;Appenzell Innerrhoden
+Gonten;47.327;9.347;14
+#CH;Bern
+Gondiswil;47.147;7.871;8
+#CH;Neuchâtel
+Gorgier;46.901;6.780;18
+#CH;Saint Gallen
+Goldach;47.474;9.467;91
+Gommiswald;47.231;9.024;28
+Goldingen;47.265;8.962;10
+#CH;Schwyz
+Goldau;47.048;8.546;53
+#CH;Thurgau
+Gottlieben;47.664;9.134;3
+#CH;Ticino
+Gordola;46.183;8.867;40
+Gordevio;46.226;8.743;8
+Gorduno;46.216;9.031;7
+#CH;Vaud
+Gollion;46.585;6.510;7
+Goumoens-la-Ville;46.659;6.604;6
+#CH;Zurich
+Gossau;47.305;8.758;43
+Küsnacht / Goldbach;47.327;8.581;26
+Gockhausen;47.381;8.600;14
+Affoltern / Goldiger Berg;47.279;8.445;9
+Gockhausen / Meisenrain;47.384;8.596;6
+#CI;Bas-Sassandra District
+Goménébéri;5.379;-5.518;131
+Goh;5.232;-6.636;122
+Gobroko;5.406;-5.905;60
+Gouabouo II;6.219;-6.519;24
+Goréké;4.796;-6.703;11
+Godayo;5.750;-6.100;6
+#CI;Denguélé District
+Goulia;10.019;-7.201;40
+Gouéguéni;10.343;-6.795;12
+#CI;Goh-Djiboua
+Goudi;6.124;-5.104;123
+Godélilié;6.046;-5.843;82
+Goudouko;5.737;-5.616;78
+Goulikao;6.507;-5.524;62
+Gogobro;6.155;-5.321;56
+Gouéda;6.214;-5.691;51
+Gobéry;5.676;-5.793;30
+Gobia;6.599;-5.419;30
+Godou;6.114;-5.622;27
+Gogné;6.019;-5.763;23
+Tabléguikou Gopli;5.746;-5.304;17
+Goply;5.743;-5.306;15
+Goboué;5.766;-5.774;15
+Gogoko;5.999;-5.694;12
+Godiabré;6.097;-5.885;9
+Gouan;5.778;-5.334;8
+Godéléhéri;5.809;-5.311;6
+#CI;Lacs District
+Goli-Nzikro;7.340;-4.360;10
+Gouabo;6.978;-3.919;8
+Golikro;6.917;-4.484;8
+Kroué Golikro;7.164;-4.671;6
+Goli;7.060;-4.446;6
+Golikro-Molonou;7.445;-4.985;5
+#CI;Lagunes District
+Gomon;5.724;-4.441;128
+Godesso;5.603;-4.911;33
+Gouabo;5.997;-4.321;29
+#CI;Montagnes
+Gourané;7.612;-7.299;100
+Gonié-Tahouaké;7.132;-7.300;83
+Gotongouiné;7.174;-7.750;62
+Gohouo-Zarabaon;7.004;-7.750;62
+Gozon;6.893;-7.469;46
+Gouékangouiné;7.241;-7.654;42
+Gouétilé;7.012;-7.709;42
+Gouélégui Béoué;6.102;-7.489;38
+Gouiné;7.716;-7.414;31
+Nionlé Gouépleu;7.161;-7.790;27
+Goulaleu;6.703;-8.362;26
+Gopoupleu;7.435;-8.285;25
+Gongouiné I;7.259;-7.619;24
+Goueupouta;7.490;-8.199;22
+Béon-Gohouo;6.986;-7.569;21
+Gouédié;7.532;-7.750;19
+Goziogouiné I;7.146;-7.563;19
+Gouané;7.816;-7.420;17
+Gouétimba;7.500;-7.461;16
+Golé;7.250;-7.633;15
+Gontepleu;6.759;-8.259;15
+Gouakatouo;6.976;-8.084;15
+Gouégolé;7.235;-7.692;15
+Goénié;7.105;-7.471;14
+Gouéleu;7.467;-8.303;14
+Gouagonoplé;7.299;-7.718;13
+Gouimpleu I;7.464;-7.632;13
+Gohouo-Zibiao;7.230;-7.359;12
+Gouléako Dioula;5.840;-7.412;12
+Gouessesso;7.761;-7.653;11
+Gouégouiné;7.187;-7.689;11
+Goutro;7.238;-8.289;11
+Gouézépleu;7.166;-7.940;10
+Goualé;7.475;-7.923;10
+Gouréné;7.672;-7.386;10
+Gogouin;7.718;-7.619;10
+Gopleu;7.494;-8.124;9
+Goleu;7.262;-8.287;9
+Gouantouo;6.709;-8.320;9
+Gouinhouyé;6.920;-8.246;9
+Gohoutouo;6.943;-8.022;9
+Gouopleu;6.678;-8.335;8
+Gouapoloulé;7.455;-7.503;8
+Godégouin;7.429;-7.520;7
+Gouakpalé;7.371;-7.606;7
+Goba;7.246;-7.833;5
+#CI;Sassandra-Marahoue
+Gohitafla;7.491;-5.880;125
+Gouriniani;7.204;-6.184;63
+Gouriela;7.531;-6.514;57
+Gouabafla;7.321;-6.561;56
+Godoua;6.519;-6.303;56
+Goazra;6.944;-5.969;52
+Gorodi;6.705;-6.912;46
+Goliahio;6.322;-6.375;43
+Gohifla;7.305;-6.001;33
+Gooua;6.699;-5.489;32
+Gouénoufla;7.241;-6.198;31
+Gouétifla;7.607;-6.290;29
+Gokra;6.686;-6.579;28
+Trafla-Gottron;7.504;-6.377;25
+Gounga;7.736;-5.999;25
+Gogoguhé;6.660;-6.421;25
+Goulaonfla;7.677;-6.543;24
+Golikro;7.145;-6.194;19
+Goézra;7.264;-6.254;19
+Gonazofla;6.636;-6.116;18
+Gozi;7.456;-6.343;17
+Goda;6.454;-6.604;15
+Gosséa;6.857;-6.554;14
+Goétifla;7.382;-6.032;12
+Zegata-Gouro;6.792;-6.057;12
+Goafla;7.603;-5.877;11
+Gouzanfla;7.558;-5.761;11
+Gonoula;7.476;-6.022;10
+Gohizra;7.376;-6.622;10
+Gohounfla;7.612;-5.833;10
+Gouevoufla;7.393;-6.039;9
+Gouédéfla;7.710;-6.001;9
+Goretta;7.579;-6.091;9
+Gogouaguhé;6.570;-6.602;8
+Gouanfla;7.416;-5.970;7
+#CI;Savanes District
+Gozanvogo;9.490;-5.697;7
+#CI;Vallée du Bandama District
+Golikro;7.670;-5.436;30
+Myan-Gokro;8.009;-5.419;23
+Goli-Kpangbassou;7.961;-5.507;19
+Goli-Maya;8.095;-5.457;18
+Gori Blénou;7.499;-5.322;9
+Gonbodougou;8.510;-4.148;7
+Kouassi Golikro;7.760;-5.194;7
+Gomo;7.423;-5.072;7
+N Gotran;7.666;-5.533;7
+#CI;Woroba
+Golipla;7.820;-5.835;24
+Gouéma;7.729;-6.053;21
+Gona;8.279;-6.099;11
+Massala-Gouran;7.922;-7.025;11
+Gouékan;8.034;-7.841;9
+Gô;8.031;-7.690;9
+Oualou-Gouékan;8.007;-7.791;7
+Gouramba;8.033;-6.980;7
+Gondodougou;8.194;-8.132;7
+Godoufouma;8.194;-7.677;5
+#CI;Yamoussoukro
+Gofabo;6.824;-5.090;16
+#CI;Zanzan District
+Gouméré;7.896;-2.980;68
+Gondia;7.921;-3.377;28
+Gohondo;8.324;-3.096;23
+Gogo;9.771;-3.531;13
+Gorongui;8.297;-3.243;12
+Gogo-Saga;9.682;-3.647;7
+Gounpar;9.450;-2.917;7
+Gouiméré;7.872;-3.328;6
+Govitan;9.867;-3.726;6
+Goli;8.067;-2.839;6
+#CL;Antofagasta
+Sierra Gorda;-22.891;-69.320;11
+#CL;Araucania
+Gorbea;-39.102;-72.676;144
+#CN;Anhui
+Gongshan;30.936;118.250;0
+Gongqiao;31.571;118.184;0
+#CN;Beijing
+Laba Goumen;40.898;116.616;0
+Gongchen;39.728;116.138;0
+#CN;Fujian
+Gongqiao;25.250;117.320;0
+Gongchuan;26.092;117.437;0
+#CN;Gansu
+Gongba;33.485;104.529;56
+Gongzishi;33.758;104.434;0
+Gongji;33.450;105.526;0
+Gongchang Zhen;34.999;104.640;0
+#CN;Guangdong
+Gold tai;22.578;113.896;92
+Gongle Gongye;22.585;113.872;50
+Bengshan Gongye;22.588;113.870;30
+Gongyiyong;22.713;113.780;10
+Gongping;23.061;115.394;0
+Gongming;22.787;113.882;0
+Gongguan;21.683;110.837;0
+Gonghe;22.581;112.877;0
+Gongzhuang;23.532;114.380;0
+Gongbai;24.279;114.954;0
+Gongnong;21.193;110.395;0
+#CN;Guangxi
+Gongcheng;24.834;110.824;0
+#CN;Guizhou
+Gouping;28.988;108.143;0
+Gonghe;28.200;108.215;0
+#CN;Hainan
+Gongpo;19.792;110.804;0
+#CN;Heilongjiang
+Gonghe;47.447;123.683;0
+Gonghe;47.341;126.627;0
+Gonghe;44.111;130.205;0
+Gongrong;47.165;126.852;0
+Gongliu;47.100;126.862;0
+Gongnong;47.316;130.267;0
+Gongnong;46.988;127.991;0
+#CN;Henan
+Gongdian;33.663;113.435;0
+Goutai;38.330;114.319;0
+#CN;Hubei
+Gongchang;30.055;113.096;0
+#CN;Hunan
+Gongxi;27.113;109.162;10
+#CN;Inner Mongolia
+Eren Gobi;46.183;118.300;0
+Gongyimin;40.992;110.043;0
+#CN;Jiangsu
+Gongdao;32.589;119.348;0
+#CN;Jiangxi
+Gongxi;27.661;115.904;0
+Gongjiang;25.957;115.410;0
+Gongfang;27.592;115.753;0
+#CN;Jilin
+Gongyi;41.509;126.280;0
+Gongji;42.995;126.887;0
+#CN;Liaoning
+Goubangzi;41.368;121.773;0
+Gouyan;40.819;122.245;0
+#CN;Ningxia
+Gongyi;35.691;105.722;0
+Gongbailiang;36.375;106.308;0
+Gonghe;36.070;106.367;0
+#CN;Qinghai
+Golmud;36.407;94.901;0
+Gomang;35.182;100.495;0
+#CN;Shaanxi
+Gongli;34.831;109.144;0
+Gongjiahe;33.113;106.185;0
+#CN;Sichuan
+Gongjing;29.347;104.712;0
+#CN;Tianjin
+Goutou;39.805;117.199;47
+#CN;Tibet
+Golug;30.830;91.621;0
+Goqung;30.843;93.377;0
+Gongbuxue;28.851;91.012;0
+#CN;Xinjiang
+Gongliu;43.480;82.225;0
+#CN;Yunnan
+Goujie;24.789;103.142;0
+Gonghe;25.256;101.519;0
+#CN;Zhejiang
+Gongchenqiao;30.317;120.132;0
+Goushan;29.978;122.266;0
+Gongqian;29.833;122.276;0
+Gouqi;30.712;122.769;0
+#CO;Antioquia
+Gómez Plata;6.682;-75.219;82
+#CO;Cesar Department
+González;8.390;-73.380;56
+#CR;Puntarenas Province
+Golfito;8.603;-83.113;68
+#CV;Santa Catarina
+Achada Gomes;15.102;-23.680;6
+#CV;São Miguel
+Cutelo Gomes;15.163;-23.647;5
+#CZ;Vysocina
+Golčův Jeníkov;49.816;15.477;28
+#DE;Baden-Wurttemberg
+Gottmadingen;47.735;8.777;105
+Gomaringen;48.453;9.096;84
+Görwihl;47.643;8.075;46
+Gosheim;48.134;8.754;39
+Gondelsheim;49.059;8.658;32
+Göggingen;48.861;9.884;25
+Gottenheim;48.050;7.733;25
+Gomadingen;48.400;9.391;22
+#DE;Bavaria
+Goldbach;50.000;9.184;100
+Gochsheim;50.017;10.283;65
+Gößweinstein;49.769;11.338;41
+Goldkronach;50.011;11.688;37
+Gottfrieding;48.637;12.536;22
+Gössenheim;50.017;9.783;13
+Görisried;47.707;10.510;13
+Gotteszell;48.967;12.967;13
+Gollhofen;49.569;10.192;9
+#DE;Brandenburg
+Golßen;51.972;13.601;28
+Golm;52.406;12.967;28
+Görzke;52.172;12.375;15
+Golzow;52.276;12.601;14
+Golzow;52.911;13.809;9
+Golzow;52.574;14.493;9
+Göritz;53.406;13.916;9
+Kasel-Golzig;51.933;13.700;8
+Gorgast;52.568;14.548;8
+#DE;Hesse
+Goddelau;49.834;8.498;70
+#DE;Lower Saxony
+Goldenstedt;52.788;8.432;91
+Golmbach;51.900;9.550;10
+Gödenstorf;53.229;10.123;10
+Gölenkamp;52.510;6.916;6
+Gorleben;53.048;11.357;6
+Göhrde;53.115;10.855;0
+#DE;Mecklenburg-Vorpommern
+Goldberg;53.589;12.088;38
+Ostseebad Göhren;54.341;13.738;13
+Görmin;53.991;13.271;10
+Gottesgabe;53.631;11.249;8
+Goldenstädt;53.468;11.499;7
+Göhren-Lebbin;53.479;12.511;6
+#DE;Rheinland-Pfalz
+Gonsenheim;50.002;8.197;250
+Göllheim;49.595;8.051;38
+Kobern-Gondorf;50.302;7.456;33
+Sankt Goar;50.149;7.707;31
+Sankt Goarshausen;50.158;7.714;15
+Gönnheim;49.448;8.239;15
+Gossersweiler-Stein;49.150;7.933;14
+Gondershausen;50.150;7.500;13
+Gommersheim;49.291;8.266;13
+Ruppach-Goldhausen;50.467;7.883;12
+Göcklingen;49.162;8.041;10
+Görgeshausen;50.417;7.950;8
+Gönnersdorf;50.483;7.267;6
+Gönnersdorf;50.333;6.600;5
+Gonbach;49.550;7.900;5
+Gondenbrett;50.233;6.417;5
+Gödenroth;50.083;7.483;5
+Goddert;50.549;7.747;4
+Gösenroth;49.883;7.333;3
+Gondorf;49.967;6.617;3
+Gornhausen;49.867;7.050;2
+Gollenberg;49.667;7.167;1
+#DE;Saxony
+Gohlis;51.366;12.367;459
+Gornau;50.759;13.037;37
+Göda;51.178;14.320;35
+Gornsdorf;50.700;12.883;23
+Kurort Gohrisch;50.912;14.107;22
+#DE;Saxony-Anhalt
+Gommern;52.074;11.823;60
+Weißandt-Gölzau;51.671;12.073;14
+Goldbeck;52.717;11.861;13
+Görzig;51.664;11.998;13
+Goseck;51.200;11.867;11
+Nemsdorf-Göhrendorf;51.350;11.650;10
+Gossa;51.669;12.444;9
+Gonna;51.509;11.324;7
+Görschen;51.112;11.902;5
+#DE;Schleswig-Holstein
+Göhl;54.284;10.941;12
+Goosefeld;54.430;9.816;8
+Gokels;54.111;9.469;6
+Gönnebek;54.049;10.197;5
+Goldelund;54.683;9.100;4
+Goldebek;54.683;9.150;4
+Goltoft;54.550;9.717;2
+Göldenitz;53.723;10.632;2
+Göttin;53.531;10.703;1
+#DE;Thuringia
+Gorndorf;50.655;11.394;70
+Gößnitz;50.889;12.433;41
+Goldlauter;50.629;10.743;24
+Goldbach;51.046;11.433;18
+Goßwitz;50.635;11.477;14
+Görsbach;51.462;10.937;12
+Göllingen;51.344;11.014;8
+Gorma;51.023;12.376;7
+Golmsdorf;50.967;11.667;7
+Gorsleben;51.275;11.184;6
+Gompertshausen;50.298;10.625;6
+Göschwitz;50.879;11.593;6
+Gossel;50.800;10.850;5
+Göhren;50.967;12.367;5
+Goldisthal;50.521;11.005;4
+Göllnitz;50.948;12.321;4
+Gössitz;50.622;11.586;4
+Görkwitz;50.583;11.783;3
+Göschitz;50.633;11.867;3
+Gösen;50.993;11.877;2
+Göpfersdorf;50.913;12.597;2
+Goldbach;50.992;10.658;0
+#DJ;Ali Sabieh
+Goubétto;11.424;43.000;14
+#DJ;Dikhil
+Gorabous;11.304;42.217;9
+#DK;South Denmark
+Gørding;55.475;8.797;18
+#DK;Zealand
+Gørlev;55.539;11.227;24
+#DO;Monte Plata Province
+Gonzalo;18.951;-69.751;20
+#DO;Santiago Province
+Villa González;19.541;-70.789;102
+#EC;Chimborazo Province
+Gonzol;-2.262;-78.847;0
+#EC;Loja
+Gonzanamá;-4.231;-79.435;0
+#EC;Manabí
+Pedro Pablo Gómez;-1.627;-80.561;0
+#EC;Sucumbíos
+Gonzalo Pizarro;0.017;-77.379;0
+#EG;Red Sea
+El Gouna;27.394;33.678;150
+#ES;Andalusia
+Gójar;37.105;-3.606;50
+Gor;37.369;-2.970;10
+Gorafe;37.480;-3.042;5
+Gobernador;37.478;-3.321;3
+#ES;Aragon
+La Almunia de Doña Godina;41.477;-1.375;78
+Gotor;41.546;-1.649;4
+Godojos;41.268;-1.864;1
+#ES;Basque Country
+Gordexola;43.179;-3.076;0
+#ES;Canary Islands
+San Sebastián de la Gomera;28.092;-17.113;90
+#ES;Castille and León
+La Pola de Gordón;42.857;-5.668;42
+San Esteban de Gormaz;41.574;-3.204;33
+Golmayo;41.766;-2.523;14
+Gómezserracín;41.290;-4.326;7
+Gordoncillo;42.136;-5.402;6
+Gomecello;41.043;-5.536;5
+Palacios de Goda;41.118;-4.785;4
+Gómara;41.623;-2.225;4
+Gordaliza del Pino;42.344;-5.157;3
+Quintanas de Gormaz;41.509;-2.976;2
+Gotarrendura;40.827;-4.741;2
+Golpejas;41.000;-5.907;2
+Villanueva de Gómez;40.883;-4.716;1
+Villanueva de Gormaz;41.467;-3.062;0
+Gormaz;41.492;-3.005;0
+#ES;Castille-La Mancha
+Hoya-Gonzalo;38.958;-1.557;9
+Nuño Gómez;40.114;-4.620;2
+Golosalvo;39.233;-1.633;1
+#ES;Catalonia
+Barri Gòtic;41.384;2.176;245
+Golmés;41.634;0.931;15
+Godall;40.655;0.469;7
+Gósol;42.237;1.660;2
+#ES;Extremadura
+Casas de Don Gómez;40.009;-6.601;4
+#ES;Galicia
+Gondomar;42.112;-8.750;138
+#ES;Madrid
+Goya;40.425;-3.674;295
+#ES;Navarre
+Goizueta;43.172;-1.864;8
+Goñi;42.852;-1.904;2
+#ES;Valencia
+Godella;39.533;-0.417;132
+Gata de Gorgos;38.774;0.085;53
+Godelleta;39.417;-0.683;26
+Gorga;38.719;-0.356;3
+#ET;Oromiya
+Gorē;8.150;35.533;127
+#FM;Pohnpei State
+Madolenihm Municipality Government;6.835;158.299;0
+#FR;Auvergne-Rhône-Alpes
+Chatuzange-le-Goubet;45.004;5.091;43
+Saint-Maurice-de-Gourdans;45.822;5.194;21
+Goncelin;45.344;5.979;21
+Saint-Jean-de-Gonville;46.213;5.950;13
+Saint-Maurice-en-Gourgois;45.401;4.183;13
+La Goutelle;45.841;2.759;6
+Les Granges-Gontardes;44.417;4.764;6
+Gorrevod;46.419;4.945;6
+Cognin-les-Gorges;45.171;5.411;6
+#FR;Bourgogne-Franche-Comté
+Gourdon;46.642;4.446;9
+Goux-les-Usiers;46.973;6.277;6
+#FR;Brittany
+Gouesnou;48.453;-4.465;64
+Gourin;48.139;-3.608;50
+Goven;48.006;-1.847;33
+Gouesnach;47.911;-4.115;24
+Goudelin;48.604;-3.019;15
+Gosné;48.247;-1.465;15
+La Gouesnière;48.604;-1.895;12
+Gouarec;48.227;-3.180;11
+Gouézec;48.169;-3.973;10
+Saint-Gonnery;48.124;-2.820;10
+Le Gouray;48.328;-2.488;10
+Gourlizon;48.020;-4.267;9
+Saint-Goazec;48.164;-3.783;8
+Saint-Gouéno;48.268;-2.567;7
+Saint-Gondran;48.267;-1.836;5
+#FR;Centre-Val de Loire
+La Bazoche-Gouet;48.140;0.982;13
+Saint-Gondon;47.698;2.542;10
+Goussainville;48.777;1.555;8
+#FR;Grand Est
+Golbey;48.198;6.440;86
+Hussigny-Godbrange;49.494;5.867;32
+Gondreville;48.694;5.965;23
+Gorcy;49.535;5.685;22
+Goetzenbruck;48.978;7.380;18
+Gorze;49.052;6.001;14
+Gondrecourt-le-Château;48.514;5.511;14
+Gœrsdorf;48.950;7.767;11
+Goxwiller;48.432;7.485;8
+Gosselming;48.792;7.002;6
+#FR;Hauts-de-France
+Montigny-en-Gohelle;50.425;2.939;107
+Gouvieux;49.187;2.414;95
+Loos-en-Gohelle;50.458;2.792;72
+Sains-en-Gohelle;50.445;2.683;62
+Noyelles-Godault;50.418;2.993;56
+La Gorgue;50.638;2.715;53
+Gondecourt;50.545;2.984;40
+Saint-Gobain;49.596;3.377;23
+Gonnehem;50.561;2.573;23
+Givenchy-en-Gohelle;50.391;2.773;21
+Gommegnies;50.272;3.706;21
+Godewaersvelde;50.794;2.645;20
+Gouy-sous-Bellonne;50.311;3.057;13
+Gouzeaucourt;50.056;3.124;13
+Gosnay;50.506;2.589;12
+Goincourt;49.426;2.036;12
+Gœulzin;50.317;3.100;11
+Péroy-les-Gombries;49.162;2.846;10
+Arleux-en-Gohelle;50.363;2.872;7
+Gouy;50.001;3.256;7
+Gournay-sur-Aronde;49.492;2.675;6
+Gouy-Saint-André;50.375;1.899;6
+#FR;New Aquitaine
+Gond-Pontouvre;45.683;0.167;62
+Les Gonds;45.715;-0.617;18
+Gontaud-de-Nogaret;44.450;0.300;16
+Saint-Laurent-sur-Gorre;45.770;0.958;15
+Gouzon;46.192;2.239;14
+Sainte-Marie-de-Gosse;43.550;-0.233;10
+Gourgé;46.728;-0.168;9
+La Chapelle-Gonaguet;45.231;0.613;9
+Gourville;45.830;-0.015;6
+Gournay-Loizé;46.150;-0.050;6
+Goès;43.199;-0.592;6
+Gouex;46.366;0.690;5
+Gondeville;45.671;-0.150;5
+Saint-Laurent-de-Gosse;43.534;-1.268;5
+Gotein;43.191;-0.902;5
+#FR;Normandy
+Gournay-en-Bray;49.483;1.725;64
+Goderville;49.646;0.366;23
+Gouville-sur-Mer;49.096;-1.579;17
+Gonneville-la-Mallet;49.639;0.222;12
+Manneville-la-Goupil;49.610;0.355;10
+Gonneville;49.640;-1.465;9
+Gouvix;49.035;-0.304;9
+Gouy;49.354;1.149;8
+Gonneville-sur-Honfleur;49.384;0.245;8
+Goupillières;49.127;0.762;7
+Gommerville;49.556;0.368;7
+Gonneville-sur-Mer;49.280;-0.041;6
+Gouville;48.851;0.991;6
+#FR;Occitanie
+Gourdon;44.736;1.381;53
+Gourdan-Polignan;43.071;0.575;18
+Gondrin;43.885;0.237;10
+Goudargues;44.215;4.466;10
+Goyrans;43.481;1.432;9
+Goudourville;44.115;0.928;9
+Golfech;44.114;0.851;8
+#FR;Pays de la Loire
+Château-Gontier;47.827;-0.705;123
+Basse-Goulaine;47.215;-1.466;82
+Haute-Goulaine;47.199;-1.430;53
+Gorges;47.101;-1.303;31
+Gorron;48.412;-0.813;30
+Blaison-Gohier;47.400;-0.377;10
+#FR;Provence-Alpes-Côte d'Azur
+Gorbella;43.723;7.255;73
+Gonfaron;43.320;6.289;36
+Gordes;43.913;5.199;22
+Goult;43.863;5.244;14
+Gorbio;43.787;7.444;12
+#FR;Île-de-France
+Dammartin-en-Goële;49.054;2.678;86
+Gournay-sur-Marne;48.862;2.585;61
+Gometz-le-Châtel;48.678;2.138;20
+Conches-sur-Gondoire;48.856;2.718;19
+Gouaix;48.485;3.293;16
+Gouvernes;48.860;2.691;11
+Gometz-la-Ville;48.672;2.129;11
+Montgé-en-Goële;49.033;2.750;7
+Gommecourt;49.083;1.600;6
+Goussonville;48.920;1.764;6
+#GB;England
+Goresbrook;51.536;0.136;131
+Goodmayes;51.563;0.111;131
+Godmanchester;52.319;-0.175;65
+Gossops Green;51.111;-0.217;60
+Gorleston-on-Sea;52.573;1.731;59
+Great Gonerby;52.935;-0.667;59
+Easton-in-Gordano;51.476;-2.700;48
+Goring;51.523;-1.133;41
+Gobowen;52.896;-3.037;33
+Godstone;51.248;-0.069;26
+Goxhill;53.676;-0.338;23
+Goostrey;53.227;-2.339;20
+Gosberton;52.869;-0.161;18
+Stoke Golding;52.571;-1.411;17
+Gotham;52.868;-1.206;16
+Godshill;50.633;-1.255;15
+Goosnargh;53.822;-2.670;14
+Goudhurst;51.113;0.456;11
+Gosfield;51.937;0.592;11
+Goring-by-Sea;50.812;-0.422;10
+Gotherington;51.965;-2.055;10
+Gosforth;54.417;-3.434;10
+Gorran Haven;50.241;-4.790;9
+Goldhanger;51.748;0.752;7
+Stoke Goldington;52.131;-0.778;6
+Goodworth Clatford;51.178;-1.484;6
+#GB;Scotland
+Gourock;55.962;-4.818;102
+Gorebridge;55.846;-3.046;63
+Golspie;57.973;-3.978;14
+Gourdon;56.830;-2.286;8
+#GB;Wales
+Gilfach Goch;51.592;-3.473;25
+Goodwick;52.005;-4.995;17
+Govilon;51.819;-3.063;14
+Goldcliff;51.542;-2.918;0
+#GD;Saint John Parish
+Gouyave;12.165;-61.730;34
+#GE;Samtskhe-Javakheti
+Gorelovk’a;41.217;43.693;7
+#GP;Guadeloupe
+Gourbeyre;15.995;-61.692;86
+#GR;Central Macedonia
+Gouménissa;40.946;22.450;52
+Gorgópi;40.961;22.524;9
+Gomáti;40.396;23.795;5
+#GR;Crete
+Káto Goúves;35.329;25.314;22
+Goúrnes;35.326;25.277;16
+Goniá;35.323;24.418;6
+Goúves;35.310;25.313;5
+#GR;Ionian Islands
+Gouviá;39.653;19.843;8
+#GR;Thessaly
+Gómfoi;39.464;21.693;41
+Gónnoi;39.862;22.476;21
+Gorgogýri;39.548;21.588;6
+#GR;West Greece
+Gouriá;38.473;21.261;9
+Goúmero;37.762;21.619;6
+#GT;Guatemala
+San José del Golfo;14.764;-90.372;49
+#GT;San Marcos
+Esquipulas Palo Gordo;14.941;-91.826;15
+#HN;Valle Department
+Goascorán;13.583;-87.617;143
+#HN;Yoro Department
+El Portillo de González;15.283;-87.600;10
+#HR;Bjelovar-Bilogora
+Gornje Plavnice;45.941;16.855;6
+#HR;Brod-Posavina
+Gornja Vrba;45.155;18.066;17
+Godinjak;45.237;17.496;6
+Gornji Bogičevci;45.259;17.236;5
+#HR;County of Osijek-Baranja
+Gorjani;45.399;18.372;8
+Ivanovci Gorjanski;45.366;18.417;6
+#HR;Istria
+Gorica;45.142;14.015;9
+#HR;Karlovac
+Gornje Mrzlo Polje;45.467;15.503;5
+#HR;Koprivnica-Križevci
+Gola;46.196;17.058;8
+Gornja Rijeka;46.111;16.392;3
+#HR;Krapina-Zagorje
+Gornja Stubica;45.975;16.019;7
+Gornje Jesenje;46.206;15.912;7
+Gornja Šemnica;46.156;15.941;6
+Novi Golubovec;46.173;15.981;2
+Gornjaki;46.112;16.241;1
+#HR;Lika-Senj
+Gospić;44.546;15.375;64
+Gornji Prozor;44.843;15.271;9
+#HR;Međimurje
+Goričan;46.384;16.681;23
+Gornji Kuršanec;46.330;16.363;8
+Gornji Hrašćan;46.378;16.349;8
+Gornji Kraljevec;46.463;16.470;5
+Gornji Mihaljevec;46.430;16.326;2
+#HR;Primorje-Gorski Kotar
+Ravna Gora;45.373;14.935;15
+#HR;Sisak-Moslavina
+Gornja Gračenica;45.513;16.696;9
+Gornja Jelenska;45.596;16.689;6
+#HR;Split-Dalmatia
+Kaštel Gomilica;43.550;16.400;47
+Okrug Gornji;43.495;16.265;28
+Gornji Vinjani;43.484;17.236;12
+Podstrana - Strožanac Gornji;43.500;16.546;6
+Podbablje Gornje;43.393;17.180;5
+#HR;Varaždin
+Gornji Kneginec;46.251;16.376;14
+Gornje Vratno;46.358;16.146;13
+Kućan Gornji;46.278;16.385;10
+Gornje Ladanje;46.316;16.158;9
+Gojanec;46.288;16.303;6
+#HR;Zadar
+Gornji Karin;44.136;15.634;8
+Gorica;44.041;15.413;6
+#HR;Zagreb County
+Gornji Stupnik;45.753;15.843;21
+Gornja Bistra;45.917;15.900;17
+Gornji Laduč;45.884;15.713;8
+Mala Gorica;45.765;15.782;6
+Gornji Desinec;45.693;15.692;6
+Gornja Greda;45.812;16.322;6
+Gornja Pušća;45.929;15.772;5
+Marija Gorica;45.911;15.728;2
+#HR;Šibenik-Knin
+Golubić;44.096;16.218;7
+#HU;Baranya
+Gödre;46.286;17.973;10
+#HU;Borsod-Abaúj-Zemplén
+Görömböly;48.050;20.783;42
+Gönc;48.467;21.283;22
+#HU;Hajdú-Bihar
+Görbeháza;47.833;21.233;26
+#HU;Pest County
+Gomba;47.371;19.531;32
+#ID;Aceh
+Gosong Telaga;2.279;97.927;0
+#ID;Banten
+Gonggong;-6.388;105.898;0
+Gobang;-6.372;106.007;0
+#ID;Central Java
+Gondel;-7.229;111.495;0
+Gondang;-7.011;111.319;0
+Gondosari;-6.524;111.021;0
+Golong;-6.557;111.016;0
+Goge;-6.845;111.272;0
+Gotputuk;-6.989;111.306;0
+Gondang;-6.758;111.428;0
+Gombang;-6.941;111.486;0
+Gondang;-6.963;111.463;0
+Gobreh;-6.756;111.594;0
+Gonggang;-6.736;111.630;0
+#ID;East Java
+Gondanglegi Wetan;-8.180;112.641;0
+Gondang;-8.073;111.847;0
+Golokan;-6.978;112.539;0
+Golek;-8.064;112.612;0
+Gopaan;-7.001;112.511;0
+Gogolatar;-8.079;112.304;0
+Gogosuket;-8.090;112.294;0
+Gotak;-7.109;111.742;0
+Gowa;-7.049;112.405;0
+Gogosan;-8.227;113.252;0
+Godog;-6.963;112.349;0
+Gombangan;-8.352;112.588;0
+Gosari;-6.939;112.510;0
+Gombang;-8.158;111.804;0
+Gondosuli;-8.095;111.860;0
+Gondang;-8.031;111.561;0
+Gondang;-8.046;111.657;0
+#ID;East Nusa Tenggara
+Golondalas;-8.594;120.018;0
+Golopau;-8.410;120.550;0
+Golomunta;-8.464;120.513;0
+Golokutu;-8.427;121.026;0
+Gorang;-8.429;123.131;0
+#ID;West Java
+Gombong;-7.191;108.136;0
+Golacir;-7.330;108.126;0
+Godong;-7.004;108.541;0
+#ID;West Nusa Tenggara
+Godo;-8.561;118.666;0
+Gontar;-8.511;116.978;0
+#IE;Connacht
+Gort;53.066;-8.817;30
+#IE;Leinster
+Gorey;52.675;-6.293;98
+Gowran;52.629;-7.073;8
+#IL;Northern District
+Mārom Golan;33.132;35.777;7
+#IN;Andhra Pradesh
+Akkupalle Gokavaram;16.838;81.349;47
+Govindapuram;16.155;80.103;30
+Gopinādhapatnam;16.841;81.390;18
+#IN;Assam
+Goshaingaon;26.439;89.963;139
+Gohpur;26.882;93.616;122
+Gobindapur;26.163;90.593;119
+Golaghatia Basti;25.992;92.864;98
+Golakganj;26.102;89.823;82
+No.2 Goreswar;26.531;91.725;56
+Naubaisa Goan;26.796;94.216;50
+#IN;Chhattisgarh
+Govindpur;23.245;82.969;44
+#IN;Delhi
+Gokalpur;28.703;77.290;1219
+#IN;Goa
+Goa Velha;15.444;73.886;57
+#IN;Haryana
+Gorakhpur;29.448;75.672;131
+#IN;Himachal Pradesh
+Dera Gopipur;31.879;76.219;48
+#IN;Jammu and Kashmir
+Gorah Salathian;32.605;75.042;46
+#IN;Jharkhand
+Gobindpur;23.836;86.519;113
+Gopināthpur;22.663;86.075;53
+Gore;23.415;85.083;14
+#IN;Karnataka
+Gonikoppal;12.183;75.929;83
+Gokak Falls;16.188;74.778;81
+Gogipeth;16.735;76.744;75
+Gorūr;12.823;76.065;62
+#IN;Madhya Pradesh
+Govindgarh;24.378;81.296;105
+Gogāpur;23.557;75.517;76
+Golkhera;22.438;75.660;54
+#IN;Maharashtra
+Gokunda;19.607;78.201;116
+Gokul Shirgaon;16.643;74.274;86
+Gond Pīpri;19.715;79.686;85
+Goregaon;18.155;73.291;72
+#IN;Odisha
+Gotamara;20.858;85.203;74
+Gopālpur;19.259;84.905;72
+Godiputamatiapara;20.139;85.703;60
+#IN;Punjab
+Gorsiān Nihāl;31.026;75.580;7
+#IN;Rajasthan
+Govindgarh;27.504;76.999;116
+Gogūnda;24.758;73.530;88
+Goyali;24.899;72.830;57
+#IN;Tamil Nadu
+Gopālasamudram;8.675;77.638;107
+#IN;Telangana
+Gorrakunta;17.976;79.645;132
+Gopālur;16.612;77.807;33
+#IN;Uttar Pradesh
+Gopāmau;27.535;80.285;136
+Goshāinganj;26.571;82.381;132
+Gola Bāzār;26.345;83.353;109
+Goshāīnganj;26.768;81.108;95
+Gohānd;25.699;79.546;73
+Got;28.851;78.836;66
+Gokul;27.439;77.720;44
+Gobindpur;28.856;77.772;26
+#IN;West Bengal
+Gobindapur;22.593;88.091;117
+Gopālpur;22.618;88.751;69
+Godaria;22.671;88.128;17
+Goalpota;22.679;88.105;17
+#IR;Alborz Province
+Qāsemābād-e Gorjī;35.831;50.742;19
+Golestānak;35.776;50.902;18
+#IR;Bushehr
+Gol Angūn;29.098;51.209;6
+#IR;East Azerbaijan
+Gowravān;37.450;45.904;12
+Āq Gonbad;37.816;45.423;6
+#IR;Fars
+Kateh Gonbad;29.270;53.143;11
+Gowrī;28.181;52.329;6
+#IR;Gilan Province
+Golshan;37.453;49.651;9
+#IR;Golestan
+Gonbad-e Kāvūs;37.250;55.167;1519
+#IR;Hamadan Province
+Gol Tappeh;35.219;48.206;22
+Gonbadān;35.070;48.382;12
+#IR;Ilam Province
+Golān;33.418;46.264;10
+#IR;Isfahan
+Golshahr;33.507;50.463;99
+Gorgāb;32.866;51.597;97
+#IR;Kerman
+Golbāf;29.885;57.730;92
+Gonjān;29.343;56.940;14
+#IR;Khuzestan
+Cham Golak;32.445;48.442;54
+#IR;Kurdistan Province
+Govāz;35.110;46.656;7
+#IR;Lorestan Province
+Darb-e Gonbad;33.689;47.151;21
+#IR;Māzandarān
+Gorjī Maḩalleh;36.678;53.445;61
+Gorjīābād;36.522;52.723;22
+Gol Chīnī;36.540;53.058;10
+Gorjī Sarā;36.700;51.185;6
+#IR;North Khorasan
+Golīān;37.236;57.899;6
+#IR;Razavi Khorasan
+Golmakān;36.481;59.159;84
+Gorjī-ye 'Olyā;36.365;59.645;24
+Gonbadlī;36.385;60.860;19
+Govāreshk;36.572;59.504;10
+Gonbad-e Vāz;36.456;59.589;10
+#IR;Sistan and Baluchestan
+Gosht;27.787;61.955;50
+#IR;Tehran
+Golsār;35.910;50.775;137
+Gol Tappeh Kabīr;35.487;51.565;108
+Shahrak-e Goldasteh;35.604;51.271;76
+Golzār;35.452;51.711;59
+Gol ‘Abbās;35.365;51.661;14
+Kabūd Gonbad;35.469;51.747;8
+#IR;West Azerbaijan
+Gol Soleymānābād;36.950;46.253;34
+Gowharān;38.573;45.021;26
+Gond-e Vīlā;37.037;45.201;7
+#IT;Abruzzo
+Goriano Sicoli;42.080;13.775;6
+#IT;Apulia
+Gorgofreddo;40.886;17.263;7
+#IT;Basilicate
+Gorgoglione;40.395;16.145;10
+#IT;Campania
+Sant'Agata sui Due Golfi;40.606;14.374;30
+#IT;Emilia-Romagna
+Gossolengo;45.002;9.618;35
+Goro;44.852;12.297;31
+Godo;44.392;12.075;16
+Gorzano;44.516;10.880;15
+Gorino;44.823;12.348;6
+Gorghetto;44.770;11.072;5
+#IT;Friuli Venezia Giulia
+Gonars;45.897;13.244;39
+Gorgo;45.747;13.024;10
+#IT;Lazio
+Gorga;41.655;13.107;5
+#IT;Liguria
+Riccò del Golfo;44.154;9.764;11
+Sesta Godano;44.294;9.675;7
+Gorra;44.183;8.298;5
+Gorreto;44.605;9.291;1
+#IT;Lombardy
+Castel Goffredo;45.294;10.473;99
+Gonzaga;44.952;10.819;86
+Gorla Minore;45.641;8.903;83
+Gorle;45.701;9.714;64
+Goito;45.251;10.661;55
+Gorla Maggiore;45.664;8.895;50
+Gorlago;45.674;9.823;49
+Gottolengo;45.293;10.269;45
+Golasecca;45.698;8.661;24
+Gorno;45.862;9.842;18
+Gornate Olona;45.742;8.860;16
+Gordona;46.292;9.367;14
+Godiasco Salice Terme;44.896;9.057;10
+Gozzolina;45.359;10.486;8
+Gornate Superiore;45.754;8.861;6
+Gombito;45.262;9.729;6
+Corteno Golgi;46.166;10.243;5
+Golferenzo;44.961;9.306;1
+#IT;Piedmont
+Gozzano;45.743;8.437;46
+Govone;44.804;8.094;8
+Gonte;45.995;8.650;5
+Gorzegno;44.512;8.135;2
+Gottasecca;44.460;8.168;1
+#IT;Sardinia
+Gonnosfanadiga;39.494;8.662;64
+Gonnesa;39.265;8.470;42
+Golfo Aranci;40.983;9.633;20
+Golfo Aranci;41.006;9.615;20
+Cala Gonone;40.281;9.630;16
+Gonnostramatza;39.683;8.833;9
+Gonnosnò;39.761;8.871;8
+Gonnoscodina;39.700;8.836;5
+Goni;39.579;9.285;5
+#IT;Sicily
+Castellammare del Golfo;38.027;12.882;131
+Godrano;37.903;13.428;11
+#IT;Tuscany
+Gorfigliano;44.146;10.248;6
+San Godenzo;43.925;11.620;5
+#IT;Veneto
+Gorgo al Monticano;45.791;12.550;40
+Godega;45.929;12.397;35
+Castello di Godego;45.693;11.880;33
+Gorgo della Chiesa;45.787;12.563;16
+Gosaldo;46.221;11.956;9
+#JM;Saint Andrew Parish
+Gordon Town;18.036;-76.718;11
+#JM;Saint Thomas Parish
+Golden Grove;17.934;-76.273;31
+#JP;Akita
+Gojōnome;39.933;140.117;90
+#JP;Tokyo
+Gōtokuji;35.650;139.647;66
+#KE;Kilifi County
+Gongoni;-3.037;40.137;110
+#KR;Jeollabuk-do
+Gongeum;35.378;126.511;0
+#LU;Capellen
+Goeblange;49.670;5.965;7
+Goetzingen;49.660;5.982;6
+#LU;Grevenmacher
+Gonderange;49.695;6.246;20
+Godbrange;49.734;6.232;6
+Gostingen;49.619;6.354;5
+#LU;Mersch
+Gosseldange;49.726;6.117;7
+#LU;Wiltz
+Goesdorf;49.921;5.966;3
+#MA;Drâa-Tafilalet
+Gourrama;32.340;-4.073;61
+#MD;Chișinău Municipality
+Goianul Nou;47.117;28.900;6
+#ME;Podgorica
+Goričani;42.332;19.212;12
+#ME;Zeta
+Golubovci;42.335;19.231;31
+#MK;Bitola
+Gorno Orizari;41.052;21.345;21
+#MK;Kichevo
+Gorno Strogomište;41.606;20.966;9
+Gorni Dlapkin Dol;41.559;20.935;6
+#MK;Prilep
+Golemo Konjari;41.343;21.440;9
+#MK;Resen
+Gorna Bela Crkva;41.050;21.028;6
+#MK;Studenichani
+Gorno Količani;41.880;21.472;7
+#MK;Sveti Nikole
+Gorobinci;41.875;21.876;11
+#MK;Tetovo
+Golema Rečica;41.988;20.945;30
+#MK;Veles
+Gorno Orizari;41.686;21.735;20
+#ML;Tombouctou
+Gourma Rharous;16.878;-1.923;0
+#MX;Aguascalientes
+Jesús Gómez Portugal (Margaritas);21.999;-102.291;116
+Jesús Gómez Portugal;21.999;-102.291;86
+Macario J. Gómez [Colonia];21.981;-102.251;21
+#MX;Baja California
+Ejido Javier Rojo Gómez;32.494;-116.822;24
+Colonia Gómez Morín;31.882;-116.544;14
+#MX;Campeche
+Las Golondrinas;17.888;-90.813;7
+#MX;Chiapas
+Marte R. Gómez;14.927;-92.444;13
+González de León;16.506;-92.057;10
+Golonchán Viejo;17.032;-92.385;9
+Abraham González;15.366;-92.900;7
+#MX;Chihuahua
+Valentín Gómez Farías;29.358;-107.739;53
+Colonia Abraham González (La Quemada);28.207;-105.407;14
+Batopilas de Manuel Gómez Morín;27.027;-107.739;12
+Abraham González;28.977;-107.429;6
+#MX;Coahuila
+Alejo González (Bilbao);25.822;-103.195;12
+#MX;Colima
+Augusto Gómez Villanueva;19.021;-104.003;10
+#MX;Durango
+La Goma;25.485;-103.688;15
+Abraham González;24.212;-104.531;9
+#MX;Guanajuato
+Cerro Gordo;20.593;-101.127;55
+Mezquite Gordo;20.816;-101.492;17
+Valencia de Cerro Gordo;20.601;-101.082;16
+San José de González;20.504;-101.521;9
+Godoy;20.559;-101.090;8
+María Gómez;20.697;-101.098;7
+San Gonzalo;20.887;-101.571;6
+Agustín González;20.860;-100.853;5
+#MX;Guerrero
+Arenal de Gómez (Primer Arenal);17.139;-100.458;10
+Palo Gordo;17.155;-99.548;8
+#MX;Hidalgo
+Javier Rojo Gómez;20.070;-98.418;62
+Fraccionamiento Carlos Salinas de Gortari;20.110;-98.430;10
+Palo Gordo;20.213;-98.296;8
+San José Piedra Gorda;19.804;-99.361;8
+San José Palma Gorda;20.022;-98.751;6
+González Ortega;20.369;-98.986;6
+#MX;Jalisco
+Yahualica de González Gallo;21.180;-102.886;137
+San Ignacio Cerro Gordo;20.743;-102.537;98
+Las Golondrinas [Fraccionamiento];22.105;-103.254;11
+El Gobernador;20.390;-102.456;9
+Villa Doctor Gómez (Las Lomas);19.430;-102.660;8
+#MX;Michoacán
+La Goleta;19.739;-101.083;18
+La Ibérica (La Gotera);19.165;-101.916;13
+Gómez Farías;19.921;-102.162;9
+Santa Cruz de Villa Gómez;18.374;-100.631;6
+#MX;Morelos
+El Golán;18.941;-99.009;7
+#MX;México
+Calimaya de Díaz González;19.163;-99.618;112
+Profesor Carlos Hank González;19.372;-98.939;104
+Otumba de Gómez Farías;19.699;-98.758;101
+Temascaltepec de González;19.043;-100.041;25
+Fraccionamiento y Club de Golf los Encinos;19.289;-99.480;18
+Cerro Gordo;19.131;-100.148;5
+#MX;Nayarit
+La Goma;21.717;-105.275;5
+Laureles y Góngora (El Limón);21.655;-105.386;5
+#MX;Nuevo León
+Doctor González;25.858;-99.942;21
+#MX;Puebla
+González Ortega;19.343;-97.270;20
+Gómez Poniente;19.773;-97.487;16
+Gómez Oriente;19.778;-97.481;8
+Cerro Gordo;18.729;-97.394;5
+#MX;Querétaro
+La Gotera;20.865;-100.376;35
+Epigmenio González;20.551;-100.165;32
+Cerro Gordo;20.373;-99.914;20
+Los González;20.937;-99.969;5
+#MX;Quintana Roo
+Javier Rojo Gómez;18.274;-88.681;29
+Jesús González Ortega;18.487;-88.669;6
+Macario Gómez;20.351;-87.576;5
+#MX;San Luis Potosí
+Cerro Gordo;21.974;-100.807;21
+Ejido Gogorrón (Ex-Hacienda de Gogorrón);21.840;-100.911;15
+San José de Gómez;22.123;-100.709;10
+Los Gómez;22.154;-100.882;8
+San Luis Gonzaga;22.069;-101.293;8
+González;22.630;-100.932;6
+#MX;Sinaloa
+Javier Rojo Gómez;25.495;-108.377;14
+Las Tres Gotas de Agua;24.421;-107.329;7
+Goros Pueblo;25.954;-109.078;7
+#MX;Sonora
+Marte R. Gómez (Tobarito);27.368;-109.886;87
+Golfo de Santa Clara;31.689;-114.495;40
+#MX;Tabasco
+Gobernadores;18.247;-93.185;16
+Gobernador Cruz;18.434;-92.873;16
+Benito González;17.870;-92.708;15
+Ignacio Gutiérrez Gómez;18.247;-93.398;13
+Amado Gómez;18.148;-93.356;12
+Carlos Alberto Wilson Gómez;18.015;-93.330;8
+El Golpe;18.330;-93.534;7
+González 1ra. Sección (Punta Brava);17.977;-93.028;6
+Celia González de Rovirosa;18.059;-93.367;6
+#MX;Tamaulipas
+González;22.828;-98.427;112
+Gómez Farías;23.047;-99.155;9
+#MX;Veracruz
+Chinampa de Gorostiza;21.360;-97.735;53
+Cerro Gordo;19.434;-96.700;16
+Cerro Gordo;19.569;-96.649;13
+Colonia Manuel González;19.115;-96.859;10
+Gonzalo Vázquez Vela;19.057;-97.052;9
+Salvador Gonzalo García;18.630;-96.418;7
+Monte Gordo;20.293;-96.839;7
+Los Planes (Cerro Gordo);19.663;-96.927;6
+Javier Rojo Gómez (Novara);20.026;-97.094;5
+#MX;Yucatán
+Dzilam González;21.281;-88.930;59
+#MX;Zacatecas
+San Pedro Piedra Gorda;22.450;-102.346;83
+Villa González Ortega;22.513;-101.914;62
+Gonzales Ortega;23.181;-102.476;41
+Teúl de González Ortega;21.464;-103.461;34
+Tapias de Santa Cruz (Pedro Ruiz González);23.189;-103.131;15
+J. Jesús González Ortega (San Mateo);22.887;-103.485;11
+Agua Gorda;22.107;-101.922;10
+Piedra Gorda;22.509;-102.332;10
+González Ortega (Machines);22.668;-102.719;9
+Agua Gordita;22.134;-101.970;9
+Agua Gorda de los Patos;21.880;-101.469;9
+#MY;Perak
+Gopeng;4.471;101.166;13
+#NA;Hardap Region
+Gochas;-24.858;18.801;14
+#NC;North Province
+Kaala-Gomén;-20.667;164.400;19
+#NE;Diffa
+Goudoumaria;13.711;11.188;63
+#NE;Tillabéri Region
+Gothèye;13.856;1.567;102
+#NG;Kano State
+Dan Gora;11.535;8.152;79
+#NG;Katsina State
+Gora;11.913;7.665;59
+#NG;Sokoto
+Goronyo;13.442;5.672;105
+#NG;Yobe State
+Gorgoram;12.640;10.704;125
+Goniri;11.485;12.313;117
+#NL;Friesland
+Gorredijk;53.007;6.064;75
+Goutum;53.177;5.804;34
+#NL;Gelderland
+Gorssel;52.202;6.201;35
+#NL;North Holland
+De Goorn;52.626;4.947;39
+#NL;Overijssel
+Goor;52.233;6.586;115
+#NL;South Holland
+Goedereede;51.818;3.981;116
+Gouderak;51.984;4.678;26
+Goudswaard;51.794;4.276;15
+Gouwsluis;52.119;4.669;15
+#NO;Buskerud
+Gol;60.701;8.946;25
+#NZ;Canterbury
+Governors Bay;-43.623;172.647;9
+#NZ;Southland
+Gore;-46.103;168.944;130
+East Gore;-46.088;168.950;83
+#PA;Chiriquí Province
+Gómez;8.565;-82.740;13
+Cañas Gordas;8.747;-82.917;4
+#PA;Coclé
+Piedras Gordas;8.639;-80.511;5
+#PA;Colón
+Gobea;9.168;-80.254;0
+#PA;Panamá
+Gonzalillo;9.098;-79.513;78
+Gonzalo Vásquez;8.420;-78.452;0
+#PA;Panamá Oeste Province
+Nueva Gorgona;8.555;-79.874;35
+#PA;Veraguas Province
+Piedras Gordas;8.526;-80.910;1
+Gobernadora;7.559;-81.186;0
+#PE;Ancash
+Gorgorillo;-10.335;-77.126;5
+#PE;Lima region
+Gorgor;-10.583;-77.033;0
+#PE;Pasco
+Goyllarisquizga;-10.474;-76.409;0
+#PH;Cagayan Valley
+Gonzaga;18.259;121.995;72
+#PH;Cordillera
+Gohang;16.925;121.052;8
+#PH;Davao Region
+Goma;6.792;125.321;43
+#PH;Soccsksargen
+Gocoton;7.156;124.691;29
+#PK;Sindh
+Mirwah Gorchani;25.310;69.050;121
+Goth Phulji;26.881;67.682;79
+Goth Garelo;27.435;68.076;69
+Goth Shams Pir;24.844;66.922;50
+Goth Faridabad;27.458;68.230;50
+Goth Lashkar Khan Lashari;27.317;67.709;18
+Muhammad Moryal Sahito Jo Goth;27.168;68.403;15
+#PL;Greater Poland
+Murowana Goślina;52.575;17.009;100
+Golina;52.243;18.093;44
+Gołańcz;52.943;17.300;34
+Miejska Górka;51.656;16.958;32
+Gorzyce Wielkie;51.637;17.730;21
+Kobyla Góra;51.379;17.838;20
+Gołuchów;51.850;17.931;20
+Golina;51.915;17.483;19
+Golina Wielka;51.700;16.784;8
+Godziesze Wielkie;51.645;18.173;7
+#PL;Kujawsko-Pomorskie
+Golub-Dobrzyń;53.111;19.054;129
+Lubicz Górny;53.027;18.771;35
+Szpetal Górny;52.681;19.100;19
+Gostycyn;53.490;17.810;18
+Górzno;53.198;19.643;14
+#PL;Lesser Poland
+Lisia Góra;50.080;21.044;30
+Zubrzyca Górna;49.562;19.650;30
+Mszana Górna;49.662;20.097;26
+Świątniki Górne;49.934;19.954;21
+Ochotnica Górna;49.509;20.243;21
+Nowa Góra;50.173;19.591;16
+Czarna Góra;49.377;20.130;15
+Gorenice;50.208;19.620;14
+Barwałd Górny;49.862;19.617;12
+Uście Gorlickie;49.522;21.138;12
+Stanisław Górny;49.912;19.629;10
+Gorzyce;50.184;20.861;8
+Klecza Górna;49.864;19.557;7
+Poręba Górna;50.354;19.791;5
+#PL;Lower Silesia
+Góra;51.666;16.535;127
+Piława Górna;50.684;16.744;67
+Głuszyca Górna;50.666;16.376;13
+#PL;Lublin
+Godziszów;50.749;22.498;22
+Potok Górny;50.385;22.562;13
+Godziszów Pierwszy;50.758;22.484;11
+Goraj;50.722;22.667;10
+Gościeradów;50.869;22.005;10
+Godziszów Trzeci;50.744;22.515;6
+Łopiennik Górny;51.041;23.018;6
+Godziszów Drugi;50.738;22.508;6
+Gorzków;50.948;23.013;3
+#PL;Lubusz
+Gozdnica;51.436;15.099;34
+Górzyca;52.494;14.655;15
+#PL;Mazovia
+Góra Kalwaria;51.977;21.215;108
+Małkinia Górna;52.692;22.028;52
+Zalesie Górne;52.028;21.037;31
+Gozdowo;52.725;19.685;14
+Sulbiny Górne;51.873;21.632;10
+Gołków;52.042;20.971;10
+Goszczyn;51.732;20.852;9
+Gózd;51.378;21.379;9
+Goworowo;52.901;21.556;8
+Gołotczyzna;52.789;20.691;7
+Gołymin-Ośrodek;52.808;20.873;7
+Górzno;51.847;21.709;6
+Opinogóra Górna;52.906;20.718;6
+#PL;Opole Voivodeship
+Gogolin;50.492;18.020;61
+Gorzów Śląski;51.029;18.423;23
+Górażdże;50.529;18.010;11
+#PL;Podlasie
+Goniądz;53.490;22.736;20
+#PL;Pomerania
+Wrzeszcz Górny;54.380;18.595;208
+Orunia Górna-Gdańsk Południe;54.325;18.616;198
+Gościcino;54.605;18.155;53
+Krakowiec-Górki Zachodnie;54.361;18.751;17
+Jastrzębia Góra;54.831;18.313;11
+Górki;53.729;18.962;9
+Góra;54.632;18.116;6
+#PL;Silesia
+Goczałkowice Zdrój;49.945;18.969;63
+Górne Przedmieście;49.820;19.030;58
+Węgierska Górka;49.608;19.116;42
+Goleszów;49.736;18.737;40
+Świerklany Górne;50.028;18.590;39
+Gołkowice;49.914;18.514;36
+Górki Wielkie;49.780;18.831;36
+Gostyń;50.105;18.882;33
+Góra;49.980;19.105;26
+Gorzyce;49.959;18.399;24
+Międzyrzecze Górne;49.844;18.942;23
+Godziszka;49.713;19.076;22
+Gorzyczki;49.949;18.403;21
+Godów;49.925;18.478;19
+Rycerka Górna;49.444;19.016;16
+Gogołowa;49.987;18.590;10
+Górki Śląskie;50.141;18.388;9
+Lgota Górna;50.600;19.242;8
+Goleniowy;50.634;19.877;8
+Górki Małe;49.765;18.857;8
+Góra Włodowska;50.577;19.448;6
+#PL;Subcarpathia
+Gorzyce;50.667;21.840;80
+Grodzisko Górne;50.187;22.438;22
+Golcowa;49.772;22.025;22
+Górno;50.282;22.145;19
+Gorliczyna;50.092;22.488;19
+Górki;49.644;22.043;18
+Łęki Górne;49.974;21.174;17
+Gwoźnica Górna;49.828;21.998;15
+Gorzyce;50.128;22.579;13
+Wadowice Górne;50.263;21.302;11
+Cholewiana Góra;50.350;22.075;9
+Tarnawa Górna;49.457;22.256;9
+#PL;Warmia-Masuria
+Gołdap;54.306;22.304;138
+Górowo Iławeckie;54.286;20.489;49
+Gronowo Górne;54.139;19.460;13
+#PL;West Pomerania
+Golczewo;53.824;14.978;27
+Gościno;54.051;15.653;26
+Gostyń;54.028;14.947;7
+#PL;Łódź Voivodeship
+Gorzkowice;51.215;19.596;33
+Gomunice;51.169;19.493;19
+Starowa Góra;51.691;19.484;13
+Godzianów;51.897;20.036;9
+Goszczanów;51.792;18.506;8
+Mroczków Gościnny;51.380;20.391;8
+Góra Świętej Małgorzaty;52.057;19.320;4
+#PL;Świętokrzyskie
+Miedziana Góra;50.937;20.551;23
+Górno;50.848;20.825;15
+Gowarczów;51.278;20.438;14
+Grzybowa Góra;51.133;20.962;11
+Gózd;50.984;20.766;6
+Godów;50.968;21.187;5
+#PR;Camuy
+Piedra Gorda;18.430;-66.888;19
+#PR;Hatillo
+Rafael Gonzalez;18.427;-66.787;23
+#PT;Beja
+Cabeça Gorda;37.924;-7.793;14
+Penedo Gordo;37.985;-7.917;12
+#PT;Braga
+Gondizalves;41.542;-8.456;91
+Goães;41.659;-8.309;6
+#PT;Coimbra
+Góis;40.157;-8.110;22
+#PT;Faro
+Monte Gordo;37.182;-7.452;43
+#PT;Leiria
+Golpilheira;39.692;-8.820;6
+#PT;Madeira
+São Gonçalo;32.658;-16.871;58
+#PT;Porto
+Godim;41.155;-8.589;47
+#PT;Santarém
+Golegã;39.405;-8.486;38
+#PT;Vila Real
+Godim;41.171;-7.803;49
+#PT;Viseu
+Parada de Gonta;40.584;-7.994;8
+#RO;Arges
+Schitu-Goleşti;45.200;25.000;49
+Godeni;45.233;24.983;33
+Gorganu;44.842;25.038;11
+Golești;44.840;24.965;11
+#RO;Bacău County
+Goioasa;46.447;26.298;9
+#RO;Botoșani County
+Gorbăneşti;47.783;26.850;36
+#RO;Caraș-Severin County
+Goruia;45.187;21.779;9
+Gornea;44.681;21.857;7
+Goleț;45.283;22.257;7
+#RO;Călărași County
+Gostilele;44.503;26.497;8
+#RO;Dolj
+Goicea;43.917;23.617;47
+Goiești;44.483;23.767;11
+Gogoşu;44.417;23.367;10
+Golfin;44.291;24.021;9
+Golenți;44.013;23.057;7
+Golumbu;44.634;23.754;6
+#RO;Dâmbovița County
+Gorgota;44.976;25.508;14
+Valea Lungă Gorgota;45.065;25.559;8
+#RO;Galați County
+Gohor;46.067;27.400;39
+#RO;Giurgiu County
+Goştinari-Văcăreşti;44.183;26.217;27
+Gostinu;44.000;26.117;24
+Gogoşari;43.867;25.700;22
+Gostinari;44.186;26.228;20
+Goleasca;44.357;25.590;6
+Gorneni;44.282;25.865;6
+#RO;Gorj County
+Godineşti;45.000;22.967;24
+Iași-Gorj;44.993;23.248;9
+Gornăcel;45.173;23.348;7
+Gornovița;45.073;22.968;5
+#RO;Harghita County
+Goagiu;46.365;25.030;6
+#RO;Iași County
+Gorban;46.876;28.079;30
+Golăiești;47.233;27.700;18
+Goești;47.157;27.137;12
+Goruni;47.104;27.719;11
+#RO;Mehedinți County
+Gogoşu;44.374;22.593;53
+Godeanu;44.801;22.609;8
+Goanța;44.233;22.962;7
+#RO;Mureș County
+Gorneşti;46.671;24.648;58
+Goreni;46.855;24.656;10
+Gogan;46.305;24.517;7
+#RO;Neamț County
+Goșmani;46.836;26.715;12
+#RO;Olt
+Gostavăţu;44.083;24.533;34
+#RO;Prahova
+Gorgota;44.783;26.083;55
+Gornet;45.117;26.067;31
+Gornet-Cricov;45.083;26.267;27
+Goruna;45.087;25.942;12
+Goga;44.887;26.141;5
+#RO;Sălaj County
+Gostila;47.324;23.804;6
+#RO;Timiș County
+Gottlob;45.936;20.712;18
+#RO;Vrancea
+Goleşti;45.667;27.165;34
+Gologanu;45.610;27.271;34
+#RO;Vâlcea County
+Băile Govora;45.083;24.183;29
+Goranu;45.105;24.384;27
+Gorunești;44.567;23.961;9
+Gorunești;45.099;23.892;6
+#RS;Central Serbia
+Golubac;44.653;21.632;17
+Gornja Bukovica;44.342;19.786;15
+Donja Gorevnica;43.877;20.500;10
+Gornji Dobrić;44.583;19.309;9
+Gornje Nedeljice;44.516;19.339;8
+Mokra Gora;43.789;19.500;6
+#RS;Vojvodina
+Golubinci;44.985;20.063;45
+Gornji Breg;45.920;20.018;25
+#RU;Altai Krai
+Nauchnyy Gorodok;53.420;83.521;27
+Gon’ba;53.417;83.575;20
+#RU;Bashkortostan Republic
+Krasnaya Gorka;55.193;56.674;41
+#RU;Belgorod Oblast
+Golovchino;50.535;35.806;54
+#RU;Bryansk Oblast
+Krasnaya Gora;52.999;31.602;65
+Gordeyevka;52.957;31.970;30
+Korzhovka-Golubovka;52.767;32.354;22
+#RU;Chechnya
+Goyty;43.164;45.623;132
+Goy-Chu;43.056;45.607;56
+Goragorskiy;43.500;45.086;48
+#RU;Chelyabinsk
+Gornyak;55.134;61.683;139
+#RU;Dagestan
+Godoberi;42.627;46.119;30
+#RU;Irkutsk Oblast
+Gorno-Chuyskiy;57.643;111.722;6
+Bol’shoye Goloustnoye;52.042;105.410;6
+#RU;Ivanovo Oblast
+Novyye Gorki;56.725;41.060;29
+#RU;Kalmykiya Republic
+Gorodoviki;46.135;41.966;107
+Gorodovikovsk;46.088;41.933;98
+#RU;Khabarovsk
+Gorin;51.199;136.662;37
+Gornyy;50.763;136.450;16
+#RU;Khanty-Mansia
+Gornopravdinsk;60.050;69.900;50
+#RU;Krasnodar Krai
+Gostagayevskaya;45.023;37.505;90
+Golubitskaya;45.326;37.270;41
+Gornoye Loo;43.713;39.605;32
+#RU;Krasnoyarsk Krai
+Gorodok;53.926;91.794;21
+Goryachegorsk;55.402;88.916;9
+#RU;Kursk Oblast
+Gorshechnoye;51.524;38.038;68
+#RU;Kuzbass
+Novyy Gorodok;54.307;86.293;145
+Gorskino;54.467;85.628;8
+#RU;Leningradskaya Oblast'
+Gorbunki;59.813;29.985;76
+Druzhnaya Gorka;59.280;30.127;37
+Gostilitsy;59.748;29.622;36
+#RU;Moscow
+Gol’yanovo;55.823;37.813;1580
+Golovinskiy;55.854;37.496;100
+#RU;Moscow Oblast
+Leninskiye Gory;55.700;37.567;300
+Nikolina Gora;55.734;37.044;70
+Zvëzdnyy Gorodok;55.878;38.113;56
+Lesnoy Gorodok;55.639;37.208;51
+Gorki Vtoryye;55.726;37.163;30
+Gorshkovo;56.376;37.412;24
+Gorki-Leninskiye;55.509;37.776;17
+#RU;Nizhny Novgorod Oblast
+Gorbatovka;56.257;43.746;35
+Krasnaya Gorka;55.387;46.109;25
+Zelyony Gorod;56.178;44.074;20
+Gorbatov;56.131;43.064;19
+#RU;Novosibirsk Oblast
+Gornyy;55.115;83.906;98
+#RU;Omsk Oblast
+Krutaya Gorka;55.365;73.223;68
+Gor’kovskoye;55.369;74.367;0
+#RU;Penza Oblast
+Gorodishche;53.278;45.702;83
+#RU;Perm Krai
+Gornozavodsk;58.373;58.326;128
+Tëplaya Gora;58.524;59.073;44
+Verkhnechusovskiye Gorodki;58.167;57.109;24
+#RU;Primorye
+Gornyye Klyuchi;45.245;133.500;51
+Gornorechenskiy;44.264;135.114;34
+#RU;Pskov Oblast
+Pushkinskiye Gory;57.017;28.925;59
+#RU;Rostov
+Gornyatskiy;48.296;40.924;93
+Gornyy;47.816;40.204;27
+#RU;Sakha
+Belaya Gora;68.538;146.185;24
+#RU;Sakhalin Oblast
+Gornozavodsk;46.561;141.842;56
+#RU;Saratov Oblast
+Lysyye Gory;51.551;44.840;75
+Gornyy;51.757;48.537;70
+#RU;Smolensk Oblast
+Golynki;54.870;31.386;38
+#RU;St. Petersburg
+Gorelovo;59.772;30.135;225
+Gorskaya;60.040;29.989;38
+#RU;Stavropol Kray
+Gofitskoye;45.079;43.046;55
+#RU;Sverdlovsk Oblast
+Gornyy Shchit;56.688;60.519;46
+#RU;Tambov Oblast
+Goreloye;52.937;41.504;39
+#RU;Tatarstan Republic
+Vysokaya Gora;55.910;49.313;80
+#RU;Tula Oblast
+Kosaya Gora;54.119;37.545;178
+Gorelki;54.256;37.611;77
+#RU;Tver Oblast
+Gorodnya;56.706;36.318;50
+Kesova Gora;57.584;37.296;39
+Belyy Gorodok;56.965;37.513;27
+Knyazh’i Gory;56.078;35.233;10
+#RU;Tyumen Oblast
+Golyshmanovo;56.399;68.376;134
+#RU;Ulyanovsk
+Krestovo-Gorodishche;54.184;48.623;24
+#RU;Vladimir Oblast
+Gorokhovets;56.200;42.689;142
+Krasnaya Gorbatka;55.877;41.755;92
+Golovino;55.961;40.425;30
+#RU;Volgograd Oblast
+Gornyy Balykley;49.550;45.068;27
+#RU;Vologda Oblast
+Kichmengskiy Gorodok;59.982;45.785;66
+Tarnogskiy Gorodok;60.500;43.576;54
+Goritsy;59.869;38.260;14
+#RU;Zabaykalskiy (Transbaikal) Kray
+Sherlovaya Gora;50.534;116.318;101
+Gornyi;51.548;113.039;74
+#SE;Västra Götaland
+Götene;58.528;13.495;50
+Göta;58.106;12.153;10
+#SI;Gorje
+Spodnje Gorje;46.414;14.035;10
+Zgornje Gorje;46.380;14.069;5
+#SI;Municipality of Brezovica
+Vnanje Gorice;46.007;14.422;22
+Notranje Gorice;45.987;14.399;20
+#SI;Municipality of Cerklje na Gorenjskem
+Cerklje na Gorenjskem;46.250;14.486;17
+#SI;Municipality of Gorenja Vas–Poljane
+Gorenja Vas;46.107;14.148;12
+#SI;Municipality of Gorišnica
+Gorišnica;46.415;16.014;8
+#SI;Municipality of Gornja Radgona
+Gornja Radgona;46.673;15.992;32
+#SI;Municipality of Gornji Grad
+Gornji Grad;46.295;14.808;10
+#SI;Municipality of Gornji Petrovci
+Gornji Petrovci;46.804;16.219;4
+#SI;Municipality of Idrija
+Godovič;45.958;14.094;7
+#SI;Municipality of Ivančna Gorica
+Ivančna Gorica;45.937;14.805;22
+Višnja Gora;45.954;14.745;10
+#SI;Municipality of Kamnik
+Godič;46.257;14.610;7
+#SI;Municipality of Kranjska Gora
+Kranjska Gora;46.457;13.778;14
+Gozd–Martuljek;46.475;13.864;6
+#SI;Municipality of Lenart
+Lenart v Slovenskih Goricah;46.577;15.832;33
+Hrastovec v Slovenskih Goricah;46.565;15.789;5
+#SI;Municipality of Lendava
+Lendavske Gorice;46.562;16.467;6
+#SI;Municipality of Medvode
+Goričane;46.139;14.394;5
+#SI;Municipality of Mislinja
+Gornji Dolič;46.423;15.184;5
+#SI;Municipality of Muta
+Gortina;46.606;15.126;6
+#SI;Municipality of Sveta Ana
+Sv. Ana v Slov. Goricah;46.649;15.844;2
+#SI;Municipality of Sveta Trojica v Slovenskih Goricah
+Sv. Trojica v Slov. Goricah;46.577;15.877;8
+#SI;Municipality of Turnišče
+Gomilica;46.603;16.312;7
+#SI;Municipality of Vrhnika
+Sinja Gorica;45.976;14.318;5
+#SI;Municipality of Črenšovci
+Gornja Bistrica;46.567;16.267;7
+#SI;Municipality of Šempeter–Vrtojba
+Šempeter pri Gorici;45.929;13.641;37
+#SI;Municipality of Šentilj
+Šentilj v Slov. Goricah;46.682;15.648;85
+#SI;Municipality of Škofljica
+Pijava Gorica;45.951;14.572;8
+#SI;Municipality of Žalec
+Gotovlje;46.274;15.152;12
+#SI;Radovljica
+Begunje na Gorenjskem;46.383;14.217;10
+Kamna Gorica;46.317;14.200;6
+#SI;Sentjur
+Gorica pri Slivnici;46.187;15.432;6
+#SI;Urban Municipality of Celje
+Gorica pri Šmartnem;46.274;15.231;6
+#SI;Urban Municipality of Kranj
+Golnik;46.333;14.333;11
+#SI;Urban Municipality of Nova Gorica
+Nova Gorica;45.956;13.648;130
+#SI;Škofja Loka
+Godešič;46.167;14.354;6
+#SK;Nitra Region
+Golianovo;48.272;18.192;20
+#SK;Žilina Region
+Gôtovany;49.060;19.504;5
+#SL;Eastern Province
+Gorahun;7.464;-11.240;41
+#SL;Western Area
+Goderich;8.428;-13.286;192
+#SN;Saint-Louis
+Goléré;16.256;-14.102;64
+#SN;Tambacounda
+Goudiry;14.181;-12.718;69
+#SO;Awdal
+Gorayacowl;9.869;43.227;26
+#TD;Mandoul
+Goundi;9.363;17.366;106
+#TD;Ouadaï
+Goz Béïda;13.946;20.547;15
+#TH;Bangkok
+Godown;13.717;100.500;50
+#TM;Ahal
+Gökdepe obasy;38.235;57.970;92
+#TM;Balkan
+Gögerendag;38.883;54.332;17
+#TM;Dasoguz
+Görogly;41.650;59.916;268
+Gökçäge;42.017;59.855;76
+#TM;Mary
+Gökdepe;37.515;62.023;68
+#TN;Béja Governorate
+Goubellat;36.542;9.663;41
+#TN;Kebili Governorate
+El Golaa;33.485;9.007;79
+#TR;Adana
+Gökçeler;36.968;35.110;12
+Gökbez;37.440;34.880;10
+Gölbaşı;36.939;35.221;8
+Gölovası;36.877;35.893;6
+#TR;Afyonkarahisar Province
+Gökçek;38.012;29.957;17
+Göçerli;38.297;30.450;11
+#TR;Aksaray
+Gözlükuyu;38.185;34.109;13
+Gökkaya;38.664;33.995;10
+Gökçe;38.418;34.170;5
+#TR;Amasya
+Göynücek;40.399;35.525;60
+#TR;Antalya
+Göynük;36.660;30.550;79
+Gökdere;37.033;30.900;18
+Gökçeören;36.239;29.542;15
+Gömbe;36.553;29.669;13
+Gökpınar;36.750;29.955;12
+Gölova;36.799;30.039;6
+#TR;Ardahan
+Göle;40.787;42.606;119
+#TR;Aydın
+Gölhisar;37.797;27.925;7
+Gökkiriş;37.979;28.075;7
+#TR;Ağrı
+Göl;39.557;43.670;23
+Goncalı;39.865;42.870;7
+Gökoğlu;39.268;42.821;6
+#TR;Balıkesir
+Gömeç;39.390;26.841;44
+Gökköy;39.746;28.346;14
+Gökçeören;39.765;28.096;6
+Gölcük;39.313;27.983;0
+Gökçeyazı;39.627;27.631;0
+Gökçedağ;39.558;28.919;0
+Göbel;40.020;28.146;0
+#TR;Bartın
+Gökçekıran;41.535;32.428;7
+Gözpınar;41.591;32.205;5
+#TR;Batman
+Gökçepınar;37.589;41.521;8
+#TR;Bilecik
+Gölpazarı;40.285;30.317;74
+#TR;Bingöl
+Göltepesi;38.960;40.592;11
+Gözer;38.947;40.560;6
+Göynük;39.139;40.874;0
+#TR;Bitlis
+Göllü;38.447;42.613;6
+Göldüzü;38.813;43.019;0
+#TR;Bolu
+Göynük;40.400;30.788;56
+Gölköy;40.699;31.510;31
+Göynükören;40.750;32.125;7
+Gökçesu;40.894;31.960;0
+#TR;Burdur
+Gölhisar;37.146;29.509;127
+Gökçebağ;37.781;30.379;12
+#TR;Bursa Province
+Göllüce;40.374;29.590;11
+Gölcük;40.276;29.378;6
+#TR;Canakkale
+Gökçeada;40.201;25.909;78
+#TR;Denizli
+Gözler;38.107;29.154;21
+Gökçeyaka;37.066;29.297;7
+#TR;Diyarbakır Province
+Gözekaya;38.294;39.867;10
+Göksu;37.831;40.555;7
+Görece;37.612;40.069;6
+#TR;Düzce
+Gölormanı;40.761;31.084;20
+Gökçe;40.817;31.200;7
+Gölyaka;40.777;30.996;0
+#TR;Elazığ
+Gözeli;38.425;39.057;0
+Gökdere;38.743;40.208;0
+#TR;Erzurum
+Göksu;39.489;42.151;0
+#TR;Gaziantep
+Göksüncük;37.200;37.365;25
+Gökçedere;37.166;36.709;5
+Gökçeli;36.880;37.704;5
+#TR;Hatay
+Gözene;36.065;36.009;9
+#TR;Isparta
+Gönen;37.956;30.511;141
+#TR;Istanbul
+Gökçeali;41.201;28.445;20
+Göçbeyli;40.976;29.459;14
+Göçe;41.107;29.854;11
+#TR;Iğdır
+Gödekli;39.820;44.598;20
+#TR;Karabük Province
+Gözyeri;40.866;32.542;83
+#TR;Karaman
+Gökçekent;36.538;32.858;8
+Görmeli;36.544;32.978;5
+Göktepe;36.628;32.625;0
+#TR;Kastamonu
+Gölköy;41.455;33.735;5
+#TR;Konya
+Gölören;37.849;33.860;0
+#TR;Kütahya
+Gökler;39.012;29.545;20
+Göynükören;38.849;29.329;6
+#TR;Kırşehir
+Göllü;39.450;34.300;0
+#TR;Manisa
+Gölmarmara;38.714;27.914;129
+Gördes;38.933;28.289;112
+Gökçeören;38.575;28.489;0
+#TR;Mardin
+Gökçe;37.204;40.696;47
+Göktaş;37.486;40.167;12
+Göllü;37.251;40.715;9
+#TR;Mersin
+Gökkuşağı;36.920;34.722;7
+Gözne;36.995;34.573;0
+#TR;Muğla
+Göcek;36.753;28.946;45
+Göktepe;37.419;28.559;0
+#TR;Nevşehir Province
+Göreme;38.643;34.829;64
+Göre;38.589;34.716;24
+Göynük;38.793;34.880;10
+#TR;Niğde Province
+Gösterli;38.333;34.496;9
+Gölcük;38.231;34.777;0
+#TR;Ordu
+Gölköy;40.687;37.615;0
+#TR;Samsun
+Gökçe;41.169;36.489;9
+#TR;Siirt
+Gölgelikonak;37.768;42.128;49
+Gözpınar;37.977;41.458;36
+Gökçebağ;37.903;41.877;26
+Gökbudak;37.903;42.649;11
+Gökçekoru;37.956;42.449;10
+Gökdoğan;37.953;41.405;6
+#TR;Sivas
+Gölova;40.062;38.607;48
+Gökçekent;40.286;38.118;0
+#TR;Tokat Province
+Gökdere;40.473;36.752;0
+Gökçeli;40.583;36.733;0
+#TR;Zonguldak Province
+Gökçebey;41.306;32.142;90
+#TR;İzmir Province
+Gökçen;38.114;27.871;25
+Göçbeyli;39.223;27.404;15
+Gökçealan;37.839;27.389;10
+#TR;Şanlıurfa
+Gölcük;37.481;39.047;0
+#UA;Crimea
+Gornostayevka;45.278;36.186;21
+Golubinka;44.594;33.915;14
+Goluboy Zaliv;44.411;33.986;6
+Golovanovka;44.975;34.631;5
+#UA;Zhytomyr Oblast
+Golubivka;49.681;29.161;8
+#UG;Central Region
+Gombe;0.487;32.479;0
+#US;Alabama
+Good Hope;34.116;-86.864;23
+Gordo;33.320;-87.903;17
+Goodwater;33.066;-86.053;13
+#US;Arizona
+Gold Camp;33.294;-111.304;102
+Gold Canyon;33.371;-111.437;102
+Golden Valley;35.223;-114.223;84
+Golden Shores;34.782;-114.478;20
+#US;Arkansas
+Gosnell;35.960;-89.972;27
+Goshen;36.101;-93.991;16
+Gould;33.985;-91.561;8
+#US;California
+Good Hope;33.765;-117.267;92
+Golden Hills;35.142;-118.490;87
+Gonzales;36.507;-121.444;85
+Gold River;38.626;-121.247;79
+Goshen;36.351;-119.420;30
+#US;Florida
+Gonzalez;30.582;-87.291;133
+Goldenrod;28.610;-81.289;120
+Goulds;25.563;-80.382;114
+Goulding;30.443;-87.222;41
+Gotha;28.528;-81.523;19
+Golden Beach;25.965;-80.122;10
+#US;Georgia
+Gordon;32.882;-83.332;20
+#US;Idaho
+Gooding;42.939;-114.713;35
+#US;Illinois
+Cerro Gordo;39.891;-88.728;14
+Goreville;37.554;-88.972;11
+Goodfield;40.630;-89.275;9
+Godley;41.237;-88.244;7
+Golden;40.109;-91.018;6
+Golconda;37.367;-88.486;6
+Golf;42.059;-87.793;5
+#US;Indiana
+Goodland;40.763;-87.294;10
+Gosport;39.351;-86.667;8
+#US;Iowa
+Gowrie;42.281;-94.291;10
+Goldfield;42.736;-93.921;6
+#US;Kansas
+Goddard;37.660;-97.575;47
+Goodland;39.351;-101.710;45
+Goessel;38.246;-97.349;5
+Gove;38.958;-100.489;1
+#US;Kentucky
+Goshen;38.403;-85.574;9
+#US;Louisiana
+Gonzales;30.239;-90.920;107
+Golden Meadow;29.379;-90.260;21
+Bayou Goula;30.210;-91.169;6
+#US;Maine
+Gorham;43.680;-70.444;69
+Gouldsboro;44.478;-68.038;20
+#US;Maryland
+Goddard;38.990;-76.853;62
+Golden Beach;38.490;-76.682;38
+Mid-Govans;39.357;-76.606;13
+Pimlico Good Neighbors;39.353;-76.675;9
+#US;Massachusetts
+Goshen;42.440;-72.800;9
+#US;Michigan
+Goodrich;42.917;-83.506;18
+Gobles;42.361;-85.879;8
+#US;Minnesota
+Goodview;44.062;-91.696;41
+Goodhue;44.401;-92.624;12
+Good Thunder;44.005;-94.066;6
+#US;Mississippi
+Goodman;32.970;-89.912;13
+#US;Missouri
+Gower;39.611;-94.599;15
+Goodman;36.742;-94.399;12
+Golden City;37.393;-94.094;7
+#US;Nebraska
+Gothenburg;40.929;-100.161;35
+Gordon;42.805;-102.203;15
+#US;Nevada
+Golden Valley;39.615;-119.827;16
+Goldfield;37.709;-117.236;3
+#US;New Hampshire
+Goffstown;43.020;-71.600;32
+Gorham;44.388;-71.173;16
+Goshen;43.301;-72.148;8
+#US;New Jersey
+Golden Triangle;39.928;-75.039;41
+#US;New York
+Goshen;41.402;-74.324;54
+Gordon Heights;40.859;-72.971;40
+Gouverneur;44.337;-75.463;38
+Gowanda;42.463;-78.936;26
+Goldens Bridge;41.293;-73.677;16
+Gorham;42.799;-77.132;6
+#US;North Carolina
+Gorman;36.037;-78.823;10
+#US;Ohio
+Goshen;39.233;-84.161;116
+Golf Manor;39.187;-84.446;36
+#US;Oklahoma
+Goldsby;35.141;-97.477;21
+Goodwell;36.595;-101.637;13
+Gore;35.529;-95.117;9
+#US;Oregon
+Gold Beach;42.407;-124.422;23
+Gold Hill;42.432;-123.051;13
+#US;Pennsylvania
+Gold Key Lake;41.306;-74.939;18
+Goldsboro;40.153;-76.750;9
+Gouldsboro;41.245;-75.456;9
+Gordon;40.752;-76.336;7
+Gouglersville;40.274;-76.019;5
+Gordonville;40.020;-76.134;5
+#US;South Carolina
+Golden Grove;34.734;-82.444;25
+#US;South Dakota
+Goodwill;45.567;-97.070;5
+#US;Tennessee
+Gordonsville;36.173;-85.930;12
+#US;Texas
+Gonzales;29.502;-97.452;75
+Goliad;28.668;-97.388;20
+Goldthwaite;31.450;-98.571;19
+Godley;32.449;-97.527;11
+Gorman;32.214;-98.671;11
+Golinda;31.378;-97.083;6
+#US;Utah
+Goshen;39.953;-111.901;9
+#US;Virginia
+Gordonsville;38.137;-78.188;16
+Goochland;37.684;-77.885;9
+#US;Washington
+Goldendale;45.821;-120.822;34
+Gold Bar;47.857;-121.697;21
+Gorst;47.525;-122.705;6
+#UY;Artigas
+Tomás Gomensoro;-30.429;-57.436;29
+#UZ;Jizzakh Region
+G’oliblar Qishlog’i;40.495;67.876;123
+#UZ;Navoiy Region
+G‘ozg‘on;40.591;65.495;88
+#VC;Saint George Parish
+Gomea;13.167;-61.195;6
+#VE;Sucre
+San Antonio del Golfo;10.442;-63.789;0
+#VE;Zulia
+Punta Gorda;10.334;-71.414;149
+#VN;An Giang
+Gò Quao;9.733;105.274;0
+#VN;Ninh Binh
+Gôi;20.333;106.078;63
+#VN;Tay Ninh
+Gò Dầu;11.088;106.263;0
+#ZA;Gauteng
+Elsburg Gold Mine;-26.410;27.681;21
+#ZA;Mpumalanga
+Godide;-24.729;31.237;63
+Betty's Goed;-26.254;30.912;18
+#ZA;Western Cape
+Gouda;-33.300;19.040;41
+Goedverwag;-32.868;18.694;24
+
+gobart;Hobart;AU
+gold;Gold Coast;AU
+gorudokosuto;Gold Coast;AU
+gov valadares;Governador Valadares;BR
+governador valadaris;Governador Valadares;BR
+gobeleunadoleuballadaleseu;Governador Valadares;BR
+gobhernador bhaladaresa;Governador Valadares;BR
+goiana;Goiânia;BR
+gojani;Goiânia;BR
+gojas;Goiânia;BR
+goyania;Goiânia;BR
+goyaniya;Goiânia;BR
+go anni a;Goiânia;BR
+go iyaniya;Goiânia;BR
+goborni;Gaborone;BW
+goradnia;Hrodna;BY
+gomel;Homyel';BY
+gouinipenk;Winnipeg;CA
+gobolka bandundu;Bandundu Province;CD
+gouchan;Wuhan;CN
+goi iong;Guiyang;CN
+goi geng;Guigang;CN
+gong zhou;Ganzhou;CN
+gong he yong;Gongheyong;CN
+gouagiakil;Guayaquil;EC
+gorod im oktjabrja;6th of October City;EG
+gondar;Gonder;ET
+gondehr;Gonder;ET
+gondaleu;Gonder;ET
+gong de er;Gonder;ET
+goulverchampton;Wolverhampton;GB
+gorgtauno;Georgetown;GY
+gon kong;Hong Kong;HK
+gonkong;Hong Kong;HK
+godavari;Kākināda;IN
+godhpur;Jodhpur;IN
+gong tu er;Guntur;IN
+gorakkhpur;Gorakhpur;IN
+gorakpur;Gorakhpur;IN
+goruckpur;Gorakhpur;IN
+golakeupuleu;Gorakhpur;IN
+gorakhapura;Gorakhpur;IN
+goraksapura;Gorakhpur;IN
+gorakupuru;Gorakhpur;IN
+gouriganji;Gauriganj;IN
+goyman;Qom;IR
+gomu;Qom;IR
+gods;Qods;IR
+gombroon;Bandar Abbas;IR
+gong qi;Miyazaki;JP
+gosigaya si;Koshigaya;JP
+gobe si;Kobe;JP
+goliyama si;Kōriyama;JP
+gouanjou;Gwangju;KR
+goyanju;Gwangju;KR
+goyang;Goyang-si;KR
+gouadalachara;Guadalajara;MX
+gomes palasio;Gómez Palacio;MX
+gorod de nakala;Nacala;MZ
+gouintchouk;Windhoek;NA
+gomabe;Gombe;NG
+gonbe;Gombe;NG
+godzhra;Gojra;PK
+godzra;Gojra;PK
+gogra;Gojra;PK
+goira;Gojra;PK
+gorja;Gojra;PK
+gojara;Gojra;PK
+gojila;Gojra;PK
+gojura;Gojra;PK
+gotenhafen;Gdynia;PL
+gothenhafen;Gdynia;PL
+gothiscandza;Gdańsk;PL
+gor kij;Nizhniy Novgorod;RU
+gor kiy;Nizhniy Novgorod;RU
+gorkey;Nizhniy Novgorod;RU
+gorki;Nizhniy Novgorod;RU
+gorky;Nizhniy Novgorod;RU
+gorod murmansk;Murmansk;RU
+goeteborg;Gothenburg;SE
+goeteborq;Gothenburg;SE
+goteborg;Gothenburg;SE
+goteburg;Gothenburg;SE
+gotemburgo;Gothenburg;SE
+gotenburg;Gothenburg;SE
+gothembourg;Gothenburg;SE
+gothoburgum;Gothenburg;SE
+gotnburg;Gothenburg;SE
+gottenborg;Gothenburg;SE
+goteborq;Gothenburg;SE
+gothenabarga;Gothenburg;SE
+goba;Juba;SS
+gonea;Konya;TR
+gonia;Konya;TR
+gorlauka;Horlivka;UA
+gorlivka;Horlivka;UA
+gorlovk;Horlivka;UA
+gorlowka;Horlivka;UA
+gor owka;Horlivka;UA
+gorofuka;Horlivka;UA
+gorod milliona roz;Donetsk;UA
+gonolulu;Honolulu;US

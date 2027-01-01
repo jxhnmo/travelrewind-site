@@ -1,0 +1,29 @@
+#AT;Upper Austria
+Ufer;48.248;14.500;15
+#CH;Lucerne
+Ufhusen;47.117;7.896;9
+Uffikon;47.211;8.018;7
+#DE;Bavaria
+Uffenheim;49.544;10.233;65
+Uffing;47.714;11.150;30
+#DE;Saxony-Anhalt
+Uftrungen;51.499;10.981;11
+#FR;Grand Est
+Uffholtz;47.821;7.178;15
+Uffheim;47.650;7.442;9
+#GB;England
+Uffculme;50.906;-3.327;20
+Uffington;51.603;-1.560;8
+Ufford;52.624;-0.384;0
+#IT;Calabria
+Montalto Uffugo;39.403;16.155;28
+#NL;Drenthe
+Uffelte;52.790;6.281;12
+#RU;Chelyabinsk
+Nizhniy Ufaley;55.915;59.984;28
+#RU;Sverdlovsk Oblast
+Ufimskiy;56.708;58.052;33
+#TR;Kahramanmaraş
+Ufacıklı;37.411;37.330;15
+
+uffa;Ufa;RU

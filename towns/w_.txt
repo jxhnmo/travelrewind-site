@@ -1,0 +1,9 @@
+
+
+w wa;Warsaw;PL
+w rxtswaf;Wrocław;PL
+w adymir;Vladimir;RU
+w odzimierz;Vladimir;RU
+w adykaukaz;Vladikavkaz;RU
+w adywostok;Vladivostok;RU
+w la di wx s txkh;Vladivostok;RU

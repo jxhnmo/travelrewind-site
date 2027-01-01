@@ -1,0 +1,422 @@
+#AM;Aragatsotn
+Irind;40.389;43.973;8
+#AR;Buenos Aires
+Villa Iris;-38.172;-63.236;18
+#AR;Misiones
+Bernardo de Irigoyen;-26.255;-53.647;109
+#AR;Salta
+Iruya;-22.792;-65.217;20
+#AT;Carinthia
+Irschen;46.757;13.025;4
+#AT;Lower Austria
+Irenental;48.205;16.098;9
+Irnfritz;48.741;15.556;5
+#AT;Salzburg
+Irrsdorf;47.967;13.283;12
+#AT;Styria
+Irdning;47.505;14.102;9
+#AT;Upper Austria
+Oberhofen am Irrsee;47.950;13.300;2
+#AU;Queensland
+Ironbark;-27.556;152.672;6
+#AU;South Australia
+Ironbank;-35.050;138.683;5
+#AU;Victoria
+Glen Iris;-37.867;145.067;261
+Irymple;-34.235;142.171;77
+Ironbark;-36.755;144.264;11
+#AU;Western Australia
+Glen Iris;-33.337;115.674;29
+#BE;Wallonia
+Irchonwelz;50.621;3.751;11
+#BO;Cochabamba
+Irpa Irpa;-17.717;-66.267;30
+#BR;Bahia
+Iramaia;-13.286;-40.951;82
+Irajuba;-13.251;-40.084;61
+#BR;Ceará
+Iracema;-5.812;-38.306;143
+Deputado Irapuan Pinheiro;-5.917;-39.268;89
+#BR;Espírito Santo
+Irupi;-20.345;-41.641;137
+#BR;Mato Grosso do Sul
+Dois Irmãos do Buriti;-20.680;-55.296;111
+#BR;Minas Gerais
+Iraí de Minas;-18.984;-47.461;72
+#BR;Paraná
+Iretama;-24.424;-52.106;101
+Iracema do Oeste;-24.428;-53.355;23
+#BR;Rio Grande do Sul
+Iraí;-27.194;-53.251;75
+Dois Irmãos das Missões;-27.659;-53.531;21
+Quatro Irmãos;-27.828;-52.414;16
+#BR;Roraima
+Iracema;2.182;-61.041;100
+#BR;Santa Catarina
+Irineópolis;-26.239;-50.800;103
+Irani;-27.025;-51.902;102
+Iraceminha;-26.823;-53.274;40
+Irati;-26.656;-52.892;21
+#BR;São Paulo
+Irapuru;-21.571;-51.345;71
+Irapuã;-21.279;-49.409;69
+Arco-Íris;-21.773;-50.465;20
+São João de Iracema;-20.513;-50.352;18
+#BR;Tocantins
+Dois Irmãos do Tocantins;-9.258;-49.064;64
+#CA;Alberta
+Irricana;51.324;-113.605;12
+#CA;British Columbia
+Ironwood;49.126;-123.095;62
+#CA;New Brunswick
+Irishtown;46.188;-64.792;10
+Saint Irénée and Alderwood;47.499;-64.987;8
+#CA;Newfoundland and Labrador
+Irishtown-Summerside;48.983;-57.982;13
+#CA;Ontario
+Iroquois Falls;48.767;-80.683;42
+#CH;Ticino
+Iragna;46.326;8.967;5
+#CH;Zurich
+Pfäffikon / Irgenhausen;47.362;8.793;20
+#CI;Abidjan Autonomous District
+Irho La;5.456;-3.848;28
+#CI;Bas-Sassandra District
+Iratéké;4.708;-7.259;33
+Iroutou;4.677;-7.519;7
+Iraté;4.757;-7.562;5
+#CI;Denguélé District
+Iradougou;9.704;-7.796;9
+#CI;Lacs District
+Irianikro;6.851;-4.807;13
+#CI;Lagunes District
+Irobo;5.294;-4.796;60
+Ira;5.354;-4.659;56
+#CI;Sassandra-Marahoue
+Iriéfla;7.686;-5.850;39
+Irogogoua;6.412;-6.576;24
+Iribafla;6.730;-6.118;22
+#CI;Savanes District
+Irindékoro;9.463;-4.625;20
+Iribasso;10.608;-6.339;7
+#CI;Vallée du Bandama District
+Irassuénou;7.715;-5.309;10
+#DE;Baden-Wurttemberg
+Irndorf;48.067;8.967;8
+#DE;Bavaria
+Irschenberg;47.833;11.917;31
+Irsee;47.908;10.572;13
+Irlbach;48.841;12.751;12
+Irchenrieth;49.623;12.225;11
+#DE;Rheinland-Pfalz
+Irsch;49.726;6.698;24
+Irsch;49.605;6.595;15
+Irrel;49.845;6.457;13
+Irmtraut;50.550;8.067;8
+Irmenach;49.924;7.189;7
+Irrhausen;50.067;6.200;2
+#DE;Saxony-Anhalt
+Irxleben;52.167;11.481;25
+#DE;Thuringia
+Irchwitz;50.646;12.218;23
+#ES;Andalusia
+La Iruela;37.920;-2.997;19
+#ES;Basque Country
+Irura;43.167;-2.067;11
+#ES;Castille and León
+Iruelos;41.141;-6.328;1
+#ES;Castille-La Mancha
+Irueste;40.612;-2.891;1
+#ES;Galicia
+Irixoa;43.285;-8.059;0
+#ES;La Rioja
+Villamediana de Iregua;42.427;-2.419;38
+Albelda de Iregua;42.358;-2.473;26
+#ES;Navarre
+Irurita;43.131;-1.548;8
+Irañeta;42.923;-1.946;2
+Irurtzun;42.917;-1.833;0
+#FR;Auvergne-Rhône-Alpes
+Irigny;45.673;4.822;89
+#FR;Brittany
+Irodouër;48.249;-1.950;15
+Irvillac;48.370;-4.213;11
+#FR;Grand Est
+Irmstett;48.588;7.478;11
+#FR;New Aquitaine
+Irissarry;43.257;-1.233;8
+#GB;England
+Irthlingborough;52.327;-0.611;75
+Irchester;52.281;-0.645;44
+Ironbridge;52.628;-2.485;16
+Kirk Ireton;53.048;-1.603;5
+Iron Acton;51.549;-2.461;5
+#GB;Northern Ireland
+Irvinestown;54.467;-7.633;18
+#GF;Guyane
+Iracoubo;5.480;-53.205;15
+#GR;Central Macedonia
+Irákleia;41.182;23.282;38
+Iráklion;40.757;23.036;13
+Néa Irákleia;40.348;23.015;8
+#GR;East Macedonia and Thrace
+Néa Iraklítsa;40.864;24.317;16
+#GR;North Aegean
+Iraío;37.665;26.881;8
+#HN;Gracias a Dios Department
+Iralaya;15.000;-83.233;15
+#HT;Grand'Anse
+Les Irois;18.405;-74.453;23
+#HU;Tolna County
+Iregszemcse;46.693;18.186;28
+#ID;East Java
+Irongganan;-8.051;111.871;0
+#ID;West Papua
+Irarututiga;-2.537;133.442;0
+#IL;Haifa
+‘En ‘Iron;32.484;35.009;5
+#IN;Assam
+Irongmara;24.689;92.742;77
+#IN;Jharkhand
+Irbā;23.455;85.440;52
+#IN;Kerala
+Irikkūr;11.987;75.550;138
+Iringappuram;10.610;76.052;123
+#IR;Ardabil Province
+Īrānābād;39.584;47.959;21
+#IR;Fars
+Dūst-e Īrān;29.785;51.784;24
+#IR;Isfahan
+Īrāj;33.458;54.869;7
+#IR;North Khorasan
+Īraj;37.124;57.406;14
+#IR;Sistan and Baluchestan
+Īrafshān;26.687;61.932;8
+#IR;Tehran
+Īrīn;35.578;51.214;18
+#IT;Basilicate
+Irsina;40.750;16.238;49
+#IT;Campania
+Ariano Irpino-Martiri;41.160;15.106;98
+Monteforte Irpino;40.902;14.744;92
+Altavilla Irpina;41.006;14.781;33
+Volturara Irpina;40.883;14.918;31
+Bagnoli Irpino;40.831;15.072;30
+Capriglia Irpina;40.960;14.777;23
+Montecalvo Irpino;41.196;15.034;22
+Bellizzi Irpino;40.890;14.798;10
+Melito Irpino;41.103;15.052;9
+Savignano Irpino;41.227;15.179;8
+Sant'Elena Irpina;41.037;14.889;8
+Salza Irpina;40.919;14.890;7
+Cassano Irpino;40.870;15.026;5
+Petruro Irpino;41.032;14.798;2
+#IT;Lombardy
+Irma;45.771;10.285;1
+#IT;Sardinia
+Irgoli;40.410;9.631;23
+#JO;Ajloun
+‘Irjān;32.394;35.733;0
+#JP;Kochi
+Irino;33.017;133.000;103
+#JP;Tokyo
+Iriya;35.721;139.787;62
+#KZ;Pavlodar Region
+Irtyshsk;53.334;75.458;92
+#MX;Baja California
+Ejido Irapuato;32.594;-115.125;6
+#MX;Guanajuato
+Irámuco;19.962;-100.924;60
+Villas de Irapuato;20.687;-101.405;52
+#MX;Hidalgo
+Irolo;19.735;-98.598;18
+#MX;Michoacán
+Irimbo;19.700;-100.479;30
+Irapeo;19.692;-101.057;18
+Iratzio;19.646;-101.412;10
+Unión de Progreso (Lomas de Irapeo);19.677;-101.047;9
+#MX;Sinaloa
+Iraguato;24.625;-107.665;5
+#NG;Edo State
+Irrua;6.736;6.220;0
+#NG;Ondo State
+Ode-Irele;6.494;4.870;0
+#NG;Osun State
+Iragbiji;7.904;4.687;0
+#NG;Oyo State
+Iresa-Adu;8.087;4.393;0
+#PA;Colón
+Arco Iris;9.338;-79.892;0
+#PE;Arequipa
+Iray;-15.854;-72.630;3
+#PE;Lima region
+San Juan de Iris;-11.683;-76.525;10
+#PH;Bicol Region
+Iraya;13.250;123.517;27
+#PH;Cagayan Valley
+Iraga;17.701;121.655;39
+#PH;Mimaropa
+Irahuan;9.808;118.692;41
+Irirum;12.616;120.931;39
+Iraray;8.994;118.051;28
+#PH;Zamboanga Peninsula
+Irasan;8.526;123.206;22
+#PL;Silesia
+Irządze;50.627;19.685;6
+#PS;West Bank
+‘Irāq Būrīn;32.201;35.242;8
+#RO;Arad County
+Iratoşu;46.317;21.200;23
+#RO;Satu Mare County
+Irina;47.553;22.403;6
+#RO;Vrancea
+Irești;45.930;26.944;11
+#RS;Vojvodina
+Irig;45.052;19.844;48
+Irig;45.101;19.858;0
+#RU;Chechnya
+Khambi-Irze;43.235;45.453;31
+#RU;Dagestan
+Irganay;42.647;46.912;23
+#RU;Krasnodar Krai
+Irkliyevskaya;45.856;39.654;31
+#RU;Krasnoyarsk Krai
+Irbeyskoye;55.650;95.462;47
+Irsha;55.927;94.800;14
+#RU;Omsk Oblast
+Irtyshskiy;54.814;73.587;33
+#RU;Stavropol Kray
+Irgakly;44.361;44.756;40
+#RU;Sverdlovsk Oblast
+Nizhnyaya Irga;56.867;57.422;12
+#RU;Tyumen Oblast
+Irtyshskiy;58.333;68.133;44
+#SA;Riyadh Region
+‘Irqah;24.680;46.611;422
+#SE;Uppsala
+Irsta;59.700;16.933;25
+#SE;Västmanland
+Irsta;59.600;16.700;28
+#TL;Viqueque
+Irabin de Baixo;-8.749;126.697;25
+#TR;Samsun
+Irmaksırtı;41.229;36.592;10
+#UA;Cherkasy
+Irkliiv;49.519;32.334;19
+Irdyn;49.375;31.692;8
+#UA;Crimea
+Irade;45.549;34.222;6
+#UA;Luhansk
+Irmino;48.599;38.588;93
+#UA;Poltava
+Staryi Irzhavets;49.745;32.611;7
+#UA;Zakarpattia
+Irshava;48.312;23.041;92
+#UA;Zhytomyr Oblast
+Irshansk;50.753;28.721;63
+#US;Alabama
+Irondale;33.538;-86.707;124
+#US;California
+UC Irvine;33.640;-117.842;158
+Fort Irwin;35.263;-116.685;88
+Irvine Health and Science Complex;33.658;-117.765;86
+Hilmar-Irwin;37.405;-120.850;52
+Irwindale;34.107;-117.935;14
+#US;Georgia
+Irondale;33.481;-84.359;74
+Irwinton;32.811;-83.173;6
+#US;Hawaii
+Iroquois Point;21.328;-157.983;46
+#US;Illinois
+Irving Park;41.953;-87.736;565
+Irvington;38.439;-89.163;6
+#US;Iowa
+Ireton;42.975;-96.318;6
+#US;Kentucky
+Irvine;37.701;-83.974;24
+Irvington;37.880;-86.284;12
+#US;Maryland
+Irvington;39.283;-76.686;45
+#US;Michigan
+Iron Mountain;45.820;-88.066;75
+Ironwood;46.455;-90.171;50
+Iron River;46.093;-88.642;29
+Stambaugh, Iron River;46.081;-88.627;12
+#US;Minnesota
+Mountain Iron;47.532;-92.624;29
+Ironton;46.477;-93.978;6
+#US;Missouri
+Ironton;37.597;-90.627;14
+Iron Mountain Lake;37.693;-90.623;7
+#US;New York
+Irvington;41.039;-73.868;66
+Ira;43.221;-76.556;21
+#US;North Carolina
+Iron Station;35.442;-81.156;8
+#US;Ohio
+Ironton;38.537;-82.683;109
+#US;Oregon
+Irrigon;45.896;-119.491;18
+#US;Pennsylvania
+Irwin;40.325;-79.701;39
+North Irwin;40.338;-79.713;8
+Irvona;40.775;-78.553;6
+#US;South Carolina
+Irmo;34.086;-81.183;121
+Irwin;34.694;-80.822;14
+#US;Texas
+Iraan;30.914;-101.898;13
+#US;Washington
+Port Hadlock-Irondale;48.033;-122.785;36
+#US;Wisconsin
+Iron Ridge;43.400;-88.533;9
+Iron River;46.564;-91.408;8
+#VE;Sucre
+Irapa;10.570;-62.582;0
+#XK;Gjakova
+Irzniq;42.520;20.347;22
+
+iravan;Yerevan;AM
+iriyo ti ceniro;Rio de Janeiro;BR
+iruinea;Pamplona;ES
+iruna;Pamplona;ES
+irunea;Pamplona;ES
+iruniya;Pamplona;ES
+ir david;Jerusalem;IL
+ir ha qdoosha;Jerusalem;IL
+ir ha qodesh;Jerusalem;IL
+irodu;Erode;IN
+iread;Erode;IN
+iroda;Erode;IN
+irodou;Erode;IN
+irotu;Erode;IN
+irahabado;Prayagraj;IN
+irbil;Erbil;IQ
+iraq;Arāk;IR
+irubido;Irbid;JO
+irhir;Agadir;MA
+irapuatas;Irapuato;MX
+iraputa;Irapuato;MX
+irorin;Ilorin;NG
+irigan;Iligan;PH
+iravalpinti;Rawalpindi;PK
+ircutia;Irkutsk;RU
+irkoetsk;Irkutsk;RU
+irkotsk;Irkutsk;RU
+irkoutsk;Irkutsk;RU
+irkuck;Irkutsk;RU
+irkutk;Irkutsk;RU
+irkuts k;Irkutsk;RU
+irkutsc;Irkutsk;RU
+irkutszk;Irkutsk;RU
+irakutasaka;Irkutsk;RU
+irakutaska;Irkutsk;RU
+irakutska;Irkutsk;RU
+irukutsuku;Irkutsk;RU
+irin nka;Iringa;TZ
+irvin nk;Irving;US
+iravinga;Irving;US
+irvin;Irving;US
+irvington;Fremont;US
+irvajn;Irvine;US
+irvin;Irvine;US

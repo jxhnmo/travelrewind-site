@@ -1,0 +1,48 @@
+#MK;Petrovec
+’Ržaničino;41.927;21.631;8
+#PL;Greater Poland
+Rzgów Pierwszy;52.151;18.050;6
+#PL;Lesser Poland
+Rzyki;49.811;19.396;31
+Rzeszotary;49.946;19.973;27
+Rzezawa;49.990;20.515;25
+Rząska;50.097;19.845;21
+Rzozów;49.954;19.797;16
+Rzepiennik Strzyżewski;49.805;21.036;13
+Rzepiennik Marciszewski;49.831;21.004;7
+#PL;Lublin
+Rzeczyca;51.962;22.749;15
+Rzeczyca Ziemiańska;50.844;22.185;10
+#PL;Lubusz
+Rzepin;52.346;14.832;65
+#PL;Mazovia
+Rzekuń;53.048;21.621;18
+Rząśnik;52.713;21.368;16
+Rzeczniów;51.128;21.440;7
+Rzeczków;51.267;21.060;6
+Rzewnie;52.835;21.337;3
+#PL;Pomerania
+Rzeczenica;53.758;17.108;16
+#PL;Subcarpathia
+Rzepedź;49.370;22.112;14
+#PL;Łódź Voivodeship
+Rzgów;51.663;19.492;34
+Rzeczyca;51.598;20.295;16
+Rząśnia;51.220;19.044;7
+#PL;Świętokrzyskie
+Rzepin Drugi;50.980;21.118;10
+Rzepin Pierwszy;50.983;21.076;6
+#RU;Bryansk Oblast
+Rzhanitsa;53.428;33.923;53
+#RU;Moscow Oblast
+Rzhavki;56.016;37.227;41
+#RU;Tambov Oblast
+Rzhaksa;52.139;42.028;57
+#UA;Chernivtsi
+Rzhavyntsi;48.507;26.077;31
+#UA;Kyiv Oblast
+Rzhyshchiv;49.969;31.042;80
+
+rzystnsya;Resistencia;AR
+rzym;Rome;IT
+rzurum;Erzurum;TR

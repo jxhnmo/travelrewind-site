@@ -1,0 +1,132 @@
+#AU;Western Australia
+Djugun;-17.954;122.228;29
+#CF;Vakaga
+Ouanda Djallé;8.900;22.803;28
+#CI;Bas-Sassandra District
+Djigbagui;5.614;-6.874;94
+Djiroutou;5.368;-7.284;50
+Djiro-Gnépahio;4.847;-6.627;46
+Djagnadou;5.500;-6.033;36
+Djahio;4.868;-6.757;26
+Djéka;5.238;-7.326;20
+Djamandioké;4.430;-7.470;17
+Djihimbo;4.652;-7.220;12
+Grand Djourou;4.729;-6.984;11
+Djoutou;4.417;-7.509;10
+Grand-Djoro;4.631;-7.057;6
+#CI;Comoé District
+Djiminikoffikro;5.287;-3.454;38
+#CI;Denguélé District
+Djavahana;9.212;-7.880;5
+#CI;Goh-Djiboua
+Djidji;6.154;-5.693;51
+Djékouamékro;5.919;-5.079;34
+Djimon;5.823;-5.600;27
+Djétéoa;6.194;-6.269;17
+Djagoboua;5.974;-5.728;13
+Djédjédigbeupa;6.210;-5.867;10
+Djidjiri;5.825;-5.622;7
+Djéléboué;5.866;-5.734;6
+#CI;Lacs District
+Djékanou;6.484;-5.116;52
+Djénzoukro;7.130;-4.568;23
+Glo Djekro;7.199;-4.834;21
+Djanhankro;7.409;-4.754;14
+Djonan Yakro;7.208;-4.602;8
+Djé Nzoukre;7.223;-4.989;7
+Kpato-Djamalabo;7.108;-5.289;6
+#CI;Lagunes District
+Djidjikro;5.310;-4.877;57
+Djougbosso;6.060;-3.816;12
+#CI;Montagnes
+Djidoubaye;6.086;-7.486;66
+#CI;Savanes District
+Djélisso;10.195;-5.391;81
+Djédana;9.210;-4.879;40
+Djélébélé;9.568;-4.981;17
+Djegbé;9.210;-6.390;16
+Djinbala;9.496;-4.969;14
+Djégnéné;9.184;-4.480;12
+Ouayéri-Djélisso;9.408;-5.979;12
+Djéyénin;9.573;-4.993;5
+Djongo;9.418;-5.048;5
+#CI;Vallée du Bandama District
+Djébonoua;7.516;-5.074;47
+Sokala-Djélisso;8.352;-4.545;13
+Souafouè-Djahan;7.589;-5.372;10
+Souafoué-Djéhou;7.599;-5.378;8
+Agbanou-Djoukoukro;7.920;-5.528;8
+Djamalakro;7.606;-4.821;8
+Souafoué-Djacohou;7.587;-5.356;7
+#CI;Woroba
+Djibrosso;8.770;-6.999;54
+Djembé;9.083;-6.383;7
+#CI;Zanzan District
+Djimprédouo;8.565;-3.026;35
+Djom;7.961;-3.056;8
+Djandoubango;7.884;-3.213;6
+Djobri;8.190;-3.094;5
+#CM;Adamaoua
+Djohong;6.833;14.700;48
+#CV;São Vicente
+Dji d'Sal;16.879;-24.992;7
+#DZ;Adrar
+Kasbate El Djena;27.020;1.045;80
+#DZ;Djanet
+Djanet;24.555;9.485;0
+#DZ;Tiaret
+Djebilet Rosfa;34.864;0.835;49
+#GM;Western
+Djalabango;13.281;-16.679;81
+#KM;Anjouan
+Koni-Djodjo;-12.230;44.482;81
+#KM;Mohéli
+Djoyézi;-12.306;43.774;21
+#MR;Gorgol
+Wali Djantang;15.333;-12.875;77
+Djowol;16.064;-13.373;76
+#MR;Hodh Ech Chargi
+Djiguenni;15.732;-8.666;83
+#SE;Dalarna
+Djurås;60.561;15.133;21
+Djurmo;60.550;15.184;7
+#SE;Stockholm
+Djursholm;59.399;18.056;89
+Djurö;59.327;18.712;14
+#TN;Béja Governorate
+Djebel Abiod;36.976;9.078;73
+#TN;Nabeul Governorate
+Zaouiat Djedidi;36.644;10.574;79
+#TN;Sfax Governorate
+Djebeniana;35.035;10.908;72
+#TN;Tozeur Governorate
+El-Hamma-Djerid;34.012;8.153;65
+#TN;Zaghouan Governorate
+Djebibina;36.117;10.100;76
+
+djelalabad;Jalālābād;AF
+djerevan;Yerevan;AM
+djuseldorf;Düsseldorf;DE
+djussel dorf;Düsseldorf;DE
+djiboeti;Djibouti;DJ
+djibuti;Djibouti;DJ
+djimma;Jimma;ET
+djidjiga;Jijiga;ET
+djigdjiga;Jijiga;ET
+djogjakarta;Yogyakarta;ID
+djokja;Yogyakarta;ID
+djumpandang;Makassar;ID
+djapara;Jepara;ID
+djepara;Jepara;ID
+djember;Jember;ID
+djambi;Jambi City;ID
+djakarta;Jakarta;ID
+djogkarta;Jakarta;ID
+djajapoera;Jayapura;ID
+djajapura;Jayapura;ID
+djeruzalem;Jerusalem;IL
+djedda;Jeddah;SA
+djidda;Jeddah;SA
+djouba;Juba;SS
+djuschambe;Dushanbe;TJ
+djanik;Samsun;TR

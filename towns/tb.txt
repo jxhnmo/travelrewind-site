@@ -1,0 +1,20 @@
+#GE;Shida Kartli
+Tbeti;42.230;43.913;5
+#KH;Kampot
+Voat Angk Khang Tboung;10.721;104.530;54
+#KH;Preah Vihear
+Rovieng Tboung;13.347;105.115;6
+#PH;Soccsksargen
+T'boli;6.200;124.833;0
+#UA;Kyiv Oblast
+Tbilisi Quarter;51.520;30.761;10
+
+tbatent;Batna;DZ
+tbilis;Tbilisi;GE
+tbilsi;Tbilisi;GE
+tblisi;Tbilisi;GE
+tblys;Tbilisi;GE
+tbylysy;Tbilisi;GE
+tbryz;Tabriz;IR
+tbrau;Kampung Kangkar Teberau;MY
+tbwk;Tabuk;SA

@@ -1,0 +1,687 @@
+#AD;Encamp
+Encamp;42.535;1.580;112
+#AG;Saint Paul Parish
+English Harbour Town;17.016;-61.767;8
+#AO;Kwanza Sul
+Boa Entrada;-10.865;14.330;0
+#AR;Misiones
+Salto Encantado;-27.087;-54.833;45
+#AR;Rio Negro
+General Enrique Godoy;-39.079;-67.158;38
+#AT;Lower Austria
+Maria Enzersdorf;48.100;16.283;89
+Groß-Enzersdorf;48.203;16.551;72
+Ennsdorf;48.212;14.503;33
+Enzersdorf an der Fischa;48.085;16.608;22
+Groß-Engersdorf;48.359;16.566;15
+Enzersfeld;48.363;16.424;11
+Engelhartstetten;48.182;16.884;10
+Enzenreith;47.668;15.952;7
+Klein-Engersdorf;48.333;16.383;7
+Engabrunn;48.450;15.763;6
+Sankt Johann in Engstetten;48.074;14.617;6
+#AT;Salzburg
+Enzersberg;47.850;13.200;7
+#AT;Styria
+Haus im Ennstal;47.411;13.768;24
+Entschendorf bei Gleisdorf;47.050;15.700;5
+Aigen im Ennstal;47.521;14.142;4
+#AT;Tyrol
+Endach;47.568;12.156;24
+#AT;Upper Austria
+Enns;48.213;14.476;96
+Engerwitzdorf;48.345;14.442;7
+Enzenkirchen;48.388;13.648;7
+#AU;New South Wales
+Engadine;-34.066;151.013;171
+The Entrance;-33.339;151.498;40
+Enmore;-33.901;151.173;39
+Enfield;-33.891;151.093;28
+The Entrance North;-33.336;151.503;14
+#AU;Queensland
+Enoggera;-27.428;152.975;51
+#AU;South Australia
+Enfield;-34.853;138.603;53
+Encounter Bay;-35.574;138.601;47
+#AU;Victoria
+Endeavour Hills;-37.977;145.259;245
+Lakes Entrance;-37.867;148.002;48
+Enfield;-37.728;143.794;5
+#BD;Dhaka Division
+Enayetnagar;23.621;90.479;33
+#BE;Flanders
+Ename;50.858;3.637;6
+#BE;Wallonia
+Enghien;50.694;4.038;114
+Engis;50.582;5.399;57
+Ensival;50.581;5.849;47
+Énines;50.694;4.927;7
+#BG;Stara Zagora
+Enina;42.667;25.400;23
+#BO;Tarija Department
+Entre Ríos;-21.527;-64.173;27
+#BR;Amazonas
+Envira;-7.437;-70.023;100
+#BR;Minas Gerais
+Entre Rios de Minas;-20.671;-44.066;147
+Capitão Enéas;-16.324;-43.711;141
+Engenheiro Caldas;-19.200;-42.047;136
+Desterro de Entre Rios;-20.660;-44.333;77
+Engenheiro Navarro;-17.280;-43.950;64
+Entre Folhas;-19.625;-42.231;52
+#BR;Paraná
+Engenheiro Beltrão;-23.797;-52.269;140
+Enéas Marques;-25.942;-53.164;60
+Entre Rios do Oeste;-24.706;-54.245;46
+#BR;Rio Grande do Norte
+Encanto;-6.111;-38.305;60
+#BR;Rio Grande do Sul
+Entre-Ijuís;-28.359;-54.268;92
+Entre Rios do Sul;-27.528;-52.733;27
+Engenho Velho;-27.708;-52.913;13
+#BR;Rio de Janeiro
+Engenheiro Paulo de Frontin;-22.550;-43.678;126
+#BR;Santa Catarina
+Entre Rios;-26.724;-52.561;34
+#BY;Minsk
+Enyerhyetykaw;53.587;27.053;24
+#CA;British Columbia
+University Endowment Lands;49.264;-123.239;169
+English Bay;49.285;-123.143;142
+Enderby;50.550;-119.152;30
+Englishman River South;49.282;-124.282;7
+#CA;Nova Scotia
+Enfield;44.943;-63.536;66
+English Corner;44.733;-63.782;11
+#CA;Ontario
+Englemount-Lawrence;43.720;-79.437;224
+Englehart;47.824;-79.874;15
+#CG;Likouala
+Enyellé;2.808;18.012;87
+#CH;Aargau
+Endingen;47.537;8.290;19
+#CH;Fribourg
+Enney;46.567;7.084;5
+#CH;Glarus
+Ennenda;47.034;9.079;27
+Engi;46.982;9.153;7
+#CH;Lucerne
+Entlebuch;46.996;8.064;33
+#CH;Nidwalden
+Ennetbürgen;46.984;8.410;42
+#CH;Obwalden
+Engelberg;46.821;8.401;42
+#CH;Zurich
+Zürich (Kreis 2) / Enge;47.361;8.531;83
+Mattenbach (Kreis 7) / Endliker;47.488;8.749;22
+Schlieren / Engstringerquartier;47.403;8.444;19
+#CL;Los Lagos Region
+La Ensenada;-41.207;-72.538;13
+#CN;Inner Mongolia
+Enhe Hada;53.319;121.434;0
+#CN;Jiangxi
+Enjiang;27.322;115.429;0
+#CN;Yunnan
+Enle;23.960;101.083;0
+#CO;Antioquia
+Entrerríos;6.565;-75.517;88
+#CO;Santander Department
+Enciso;6.668;-72.700;7
+Encino;6.137;-73.098;4
+#CV;Santa Catarina
+Boa Entrada;15.115;-23.668;11
+Pinha de Engenho;15.079;-23.664;6
+#DE;Baden-Wurttemberg
+Eningen unter Achalm;48.487;9.259;107
+Endingen;48.142;7.700;90
+Engen;47.855;8.773;68
+Engelsbrand;48.833;8.650;44
+Ennetach;48.052;9.320;16
+Enzklösterle;48.666;8.471;13
+#DE;Bavaria
+Bad Endorf;47.909;12.298;75
+Engelsberg;48.116;12.543;28
+Ensdorf;49.341;11.936;23
+Sankt Englmar;49.003;12.827;16
+Engelthal;49.472;11.399;11
+#DE;Hesse
+Bad Endbach;50.750;8.500;87
+#DE;Lower Saxony
+Engeln;52.794;8.918;12
+Engelschoff;53.663;9.327;7
+Engden;52.392;7.179;5
+#DE;North Rhine-Westphalia
+Endenich;50.724;7.073;126
+#DE;Rheinland-Pfalz
+Enkenbach-Alsenborn;49.483;7.900;72
+Enkirch;49.984;7.130;17
+Engelstadt;49.904;8.065;7
+Ensch;49.827;6.833;5
+Ensheim;49.806;8.116;4
+Enspel;50.617;7.883;3
+Endlichhofen;50.202;7.818;1
+Enzen;49.917;6.367;0
+#DE;Saarland
+Ensdorf;49.300;6.783;66
+#DE;Saxony-Anhalt
+Engersen;52.620;11.341;5
+#DE;Schleswig-Holstein
+Engelbrechtsche Wildnis;53.782;9.462;8
+#DE;Thuringia
+Endschütz;50.787;12.136;4
+#DO;Barahona Province
+Enriquillo;17.900;-71.233;54
+#DO;María Trinidad Sánchez
+La Entrada;19.554;-69.908;11
+#DO;Nacional
+Ensanche Luperón;18.500;-69.900;86
+#EC;Zamora Chinchipe
+Los Encuentros;-3.760;-78.648;0
+#ES;Andalusia
+Baños de la Encina;38.174;-3.775;26
+Encinas Reales;37.274;-4.488;24
+San Enrique de Guadiaro;36.305;-5.291;11
+Enix;36.877;-2.602;3
+Encinasola;38.134;-6.867;0
+#ES;Aragon
+Encinacorba;41.285;-1.275;3
+#ES;Asturias
+L'Entregu/El Entrego;43.288;-5.638;74
+#ES;Cantabria
+Entrambasaguas;43.378;-3.681;0
+#ES;Castille and León
+Arroyo de la Encomienda;41.610;-4.797;117
+San Cristóbal de Entreviñas;42.046;-5.635;16
+Encinedo;42.270;-6.594;9
+Encinas de Abajo;40.935;-5.470;6
+Encinas de Esgueva;41.757;-4.104;3
+Endrinal;40.591;-5.804;3
+Encinas de Arriba;40.771;-5.557;3
+Encinasola de los Comendadores;41.031;-6.533;3
+Valverde-Enrique;42.305;-5.300;2
+Entrala;41.430;-5.756;2
+Navares de Enmedio;41.381;-3.723;1
+Fuente Encalada;42.110;-5.996;1
+Encina de San Silvestre;41.014;-6.093;1
+San Juan de la Encinilla;40.830;-4.840;1
+Encinillas;41.018;-4.158;1
+Encinas;41.375;-3.668;1
+Encío;42.671;-3.087;0
+#ES;Castille-La Mancha
+Enguídanos;39.667;-1.600;5
+Villar de la Encina;39.637;-2.522;2
+#ES;Extremadura
+Entrín Bajo;38.719;-6.713;6
+#ES;Galicia
+Entrimo;41.933;-8.117;14
+#ES;La Rioja
+Entrena;42.388;-2.531;15
+Enciso;42.149;-2.270;2
+#ES;Madrid
+Entrevías;40.378;-3.674;354
+Moraleja de Enmedio;40.261;-3.860;55
+#ES;Navarre
+Primer Ensanche;42.815;-1.649;225
+Segundo Ensanche;42.814;-1.643;225
+Enériz;42.671;-1.728;2
+#ES;Valencia
+Enguera;38.980;-0.687;55
+Sierra-Engarcerán;40.269;-0.019;11
+San Juan de Énova;39.071;-0.487;4
+#FI;Lapland
+Enontekiö;68.386;23.632;18
+#FI;North Karelia
+Eno;62.805;30.154;69
+#FI;South Savo
+Enonkoski;62.083;28.933;13
+#FR;Auvergne-Rhône-Alpes
+Ennezat;45.898;3.223;22
+Entre-Deux-Guiers;45.431;5.752;16
+Enval;45.899;3.050;14
+Garnat-sur-Engièvre;46.634;3.663;7
+Saint-Ennemond;46.676;3.422;6
+Entraigues;45.890;3.261;6
+Entremont-le-Vieux;45.433;5.883;6
+Entremont;45.956;6.389;5
+#FR;Bourgogne-Franche-Comté
+Moulins-Engilbert;46.988;3.811;16
+Entrains-sur-Nohain;47.464;3.257;10
+#FR;Grand Est
+Ensisheim;47.866;7.351;69
+Entzheim;48.534;7.638;20
+Ennery;49.226;6.218;18
+Entrange;49.413;6.105;13
+Wangenbourg-Engenthal;48.628;7.305;13
+Enchenberg;49.014;7.339;12
+#FR;Hauts-de-France
+Ennevelin;50.541;3.130;20
+Englefontaine;50.191;3.644;14
+Ennetières-en-Weppes;50.635;2.940;12
+Enquin-les-Mines;50.587;2.283;9
+Bréxent-Énocq;50.510;1.731;6
+Englos;50.627;2.957;5
+#FR;New Aquitaine
+Bon-Encontre;44.186;0.671;61
+Neuvic-Entier;45.723;1.612;11
+Lagarde-Enval;45.187;1.807;8
+#FR;Normandy
+Envermeu;49.896;1.265;22
+Saint-Martin-des-Entrées;49.267;-0.672;5
+#FR;Occitanie
+Nissan-lez-Enserune;43.288;3.128;33
+Entraygues-sur-Truyère;44.646;2.567;14
+Enveig;42.461;1.913;7
+Sainte-Enimie;44.366;3.411;6
+Endoufielle;43.551;1.023;5
+#FR;Pays de la Loire
+Entrammes;47.999;-0.715;20
+#FR;Provence-Alpes-Côte d'Azur
+Entraigues-sur-la-Sorgue;44.003;4.927;72
+Marseille Endoume;43.283;5.352;50
+Ensuès-la-Redonne;43.355;5.204;47
+Entrecasteaux;43.516;6.242;9
+Entrechaux;44.218;5.138;9
+Entrevaux;43.950;6.810;9
+Enchastrayes;44.367;6.695;5
+#FR;Île-de-France
+Enghien-les-Bains;48.967;2.317;110
+Ennery;49.075;2.106;22
+#GB;England
+Enderby;52.588;-1.206;81
+Endon;53.077;-2.113;32
+Enstone;51.915;-1.454;8
+#GB;Northern Ireland
+Enniskillen;54.346;-7.641;145
+#HN;Copán Department
+La Entrada;15.064;-88.746;147
+#HN;Ocotepeque Department
+La Encarnación;14.667;-89.088;15
+#HT;Artibonite
+Ennery;19.483;-72.485;15
+#HU;Borsod-Abaúj-Zemplén
+Encs;48.331;21.112;69
+#HU;Fejér
+Enying;46.930;18.242;72
+#HU;Nógrád
+Endrefalva;48.127;19.577;11
+#HU;Szabolcs-Szatmár-Bereg
+Encsencs;47.733;22.117;21
+#ID;Central Papua
+Enarotali;-3.930;136.377;0
+#ID;North Sulawesi
+Enemawira;3.656;125.561;0
+#ID;Riau
+Enok;-0.515;103.198;0
+#ID;South Sulawesi
+Enrekang;-3.565;119.770;0
+#ID;South Sumatra
+Muara Enim;-3.649;103.771;0
+#IE;Leinster
+Enniscorthy;52.501;-6.558;97
+Enfield;53.414;-6.832;32
+Enniskerry;53.193;-6.169;19
+#IE;Munster
+Ennistimon;52.945;-9.292;10
+Enniskeane;51.738;-8.932;7
+#IL;Central District
+‘En HaH̱oresh;32.386;34.940;8
+‘Enat;32.083;34.938;8
+#IL;Haifa
+‘En Ayyala;32.629;34.945;13
+‘En Karmel;32.677;34.953;9
+‘En Hod;32.700;34.983;6
+‘En ‘Iron;32.484;35.009;5
+#IL;Northern District
+‘En Dor;32.657;35.416;12
+‘En Ya‘aqov;33.010;35.231;11
+‘En HaMifrats;32.903;35.096;9
+‘En HaShofet;32.595;35.100;9
+‘En Ha‘Emeq;32.630;35.084;8
+‘En HaNetsiv;32.471;35.500;7
+‘En Gev;32.783;35.639;7
+#IL;Southern District
+‘En Boqeq;31.199;35.363;14
+‘En Ẕurim;31.695;34.719;9
+‘En Yahav;30.658;35.237;7
+‘En Gedi;31.452;35.384;7
+#IN;Kerala
+Enkakād;10.658;76.256;96
+#IT;Friuli Venezia Giulia
+Enemonzo-Quinis;46.408;12.879;10
+#IT;Lazio
+Colli di Enea;41.656;12.490;20
+#IT;Lombardy
+Entratico;45.708;9.873;17
+Endine;45.790;9.976;14
+#IT;Piedmont
+Envie;44.682;7.372;8
+Entracque;44.240;7.398;7
+Celle Enomondo;44.857;8.124;3
+#IT;Sicily
+Contessa Entellina;37.730;13.184;18
+#IT;Veneto
+Enego;45.942;11.706;12
+#JP;Kanagawa
+Enokichō;35.430;139.614;16
+#JP;Tokyo
+Enokichō;35.705;139.729;7
+#KE;Narok County
+Nairagi Enkare;-1.044;36.163;50
+#KE;Nyandarua County
+Engineer;-0.605;36.576;53
+#KE;Nyeri County
+Endarasha;-0.305;36.796;27
+#LC;Castries
+Entrepôt;14.003;-60.976;10
+#LV;Tukums Municipality
+Engure;57.161;23.225;16
+#MH;Enewetak Atoll
+Enewetak;11.347;162.337;0
+#MN;Selenge Province
+Enhtal;49.248;105.374;0
+#MX;Chiapas
+Raymundo Enríquez;14.867;-92.314;30
+El Encanto;14.731;-92.410;17
+El Encanto;16.340;-91.949;10
+Villahermosa (Reymundo Enríquez);16.721;-93.257;9
+Los Encinos;14.883;-92.238;7
+Xochimilco (Reymundo Enríquez);17.389;-93.304;7
+#MX;Chihuahua
+Entronque (Ley Seis de Enero);31.468;-107.609;7
+#MX;Coahuila
+Ocho de Enero;26.997;-101.496;17
+#MX;Durango
+Seis de Enero;25.520;-103.602;14
+#MX;Guanajuato
+Maravatío del Encinal;20.205;-100.965;34
+San Andrés Enguaro;20.195;-101.236;14
+La Encarnación;20.073;-100.636;8
+La Enmarañada;20.414;-101.110;6
+#MX;Guerrero
+San Andrés Playa Encantada (El Podrido);16.692;-99.634;13
+Río Encajonado;17.042;-98.315;7
+#MX;Hidalgo
+Encinillos;20.198;-98.433;8
+#MX;Jalisco
+Santa María de Enmedio;21.419;-102.222;10
+La Loma (Loma de Enmedio);20.798;-102.739;7
+#MX;Michoacán
+La Encarnación;19.412;-100.392;17
+Enandio;19.333;-100.430;6
+El Encino;19.913;-100.169;6
+#MX;México
+Jilotepec de Molina Enríquez;19.952;-99.533;118
+San Antonio Enchisi;19.755;-99.817;49
+Enthavi;19.505;-99.574;47
+San Miguel Enyege;19.574;-99.859;24
+La Concepción Enyege;19.565;-99.841;22
+Fraccionamiento y Club de Golf los Encinos;19.289;-99.480;18
+Santa María Endare;19.726;-99.816;17
+Barrio de Ensido;19.494;-99.374;13
+Endeje;19.961;-99.837;10
+Hacienda los Encinos;19.804;-99.040;8
+La Loma de Endare;19.732;-99.826;8
+Endotejiare;19.785;-100.031;6
+Dolores Enyege;19.569;-99.848;5
+#MX;Nuevo León
+Entronque Laredo-Salinas Victoria;25.855;-100.247;28
+Ladrillera (Entronque Pesquería);25.803;-100.101;21
+#MX;Oaxaca
+Arroyo de Enmedio;18.497;-96.547;15
+Encinal Colorado;17.010;-95.107;11
+San Benito Encinal;17.987;-95.911;11
+Fraccionamiento 25 de Enero;16.256;-95.182;8
+Nuevo Pescadito de Enmedio;18.271;-96.379;7
+El Encajonado;18.241;-96.387;6
+#MX;Puebla
+El Encanto del Cerril;18.932;-98.426;22
+Guadalupe Enríquez;18.894;-97.588;18
+Los Encinos;19.179;-98.398;13
+El Encinal;20.222;-97.849;6
+#MX;Querétaro
+Dolores Cuadrilla de Enmedio;20.352;-100.079;16
+Puerta de Enmedio;20.763;-100.149;9
+Encino Solo;21.254;-99.266;5
+#MX;San Luis Potosí
+Enrique Estrada;22.240;-100.889;20
+Entronque de Matehuala (El Huizache);22.925;-100.459;15
+Enramadas;21.883;-100.782;14
+Enramaditas;21.202;-98.807;6
+Ensenada (Chalco);21.389;-98.801;6
+Encarnación;22.395;-101.314;5
+#MX;Tabasco
+Encrucijada 3ra. Sección (Las Calzadas);18.255;-93.556;15
+La Ensenada;18.227;-93.089;5
+Encrucijada 4ta. Sección B (La Lucha);18.211;-93.543;5
+#MX;Tamaulipas
+Estación Santa Engracia;24.015;-99.202;66
+El Nuevo Encino (El Encino);23.139;-99.114;7
+Ensenada;25.870;-97.868;6
+#MX;Veracruz
+Entabladero;20.276;-97.549;33
+Llano de Enmedio;20.783;-98.014;14
+Enrique Rodríguez Cano (Zapotalillo);20.660;-97.549;10
+Adolfo López Mateos (San José de Enmedio);18.812;-96.792;9
+Enríquez;19.679;-96.744;8
+Seis de Enero;19.568;-96.833;8
+El Encanto;17.994;-94.122;8
+Encino Amarillo;18.289;-94.793;6
+La Encantada;20.731;-97.264;5
+#MX;Zacatecas
+General Enrique Estrada;22.997;-102.743;39
+Seis de Enero;23.367;-103.075;24
+La Encantada;23.464;-102.874;7
+La Encarnación;22.246;-102.926;6
+#MY;Johor
+Padang Endau;2.656;103.615;145
+#MY;Negeri Sembilan
+Bandar Baru Enstek;2.751;101.765;116
+#MY;Perak
+Kampung Enggor;4.826;100.970;23
+#NG;Akwa Ibom State
+Mkpat Enin;4.735;7.749;0
+Enwang;4.656;8.252;0
+#NG;Niger State
+Enagi;9.127;5.544;0
+#NL;Flevoland
+Ens;52.637;5.828;32
+#NL;Friesland
+Engwierum;53.321;6.136;5
+#NL;Groningen
+Engelbert;53.208;6.647;9
+#NL;North Brabant
+Enschot;51.578;5.139;39
+#NL;Overijssel
+Enter;52.294;6.578;75
+#NL;South Holland
+De Engel;52.242;4.537;6
+#NO;Innlandet
+Engerdal;61.759;11.959;0
+#NO;Oslo
+Ensjø;59.914;10.787;100
+#NZ;Nelson Region
+Enner Glynn;-41.305;173.254;31
+#PA;Coclé
+Entradero;8.567;-80.213;10
+#PA;Colón
+La Encantada;9.097;-80.193;0
+#PA;Los Santos Province
+La Enea;7.832;-80.273;11
+#PA;Panamá
+La Ensenada;8.366;-78.846;1
+#PE;Cajamarca Department
+Encañada;-7.085;-78.343;0
+#PE;Loreto
+Puerto Enrique;-5.920;-74.841;7
+#PE;Pasco
+San Miguel de Eneñas;-10.748;-75.217;9
+#PH;Cagayan Valley
+Enrile;17.560;121.697;96
+#PH;Central Luzon
+Entablado;15.287;120.863;52
+#PH;Central Visayas
+Enrique Villanueva;9.276;123.647;61
+#PH;Western Visayas
+San Enrique;10.416;122.850;98
+San Enrique;11.071;122.656;26
+San Enrique;10.654;122.717;0
+#PR;San Germán
+Sabana Eneas;18.086;-67.081;18
+#PT;Aveiro
+Gafanha da Encarnação;40.618;-8.733;49
+#RE;Reunion
+Entre-Deux;-21.233;55.467;71
+#RO;Arges
+Valea lui Enache;45.083;24.645;7
+Enculești;44.905;24.948;5
+#RO;Bacău County
+Enăchești;46.489;26.706;8
+#RO;Botoșani County
+George Enescu;48.033;26.483;37
+#RO;Tulcea County
+Enisala;44.880;28.819;13
+#RU;Chechnya
+Engel’-Yurt;43.326;46.360;55
+#RU;Dagestan
+Endirey;43.163;46.654;69
+#RU;Karelia
+Engozero;65.788;33.937;7
+#RU;Orenburg Oblast
+Energetik;51.745;58.793;91
+#SC;La Rivière Anglaise
+English River;-4.614;55.455;42
+#SE;Dalarna
+Enbacka;60.410;15.596;19
+Enviken;60.800;15.783;8
+#SE;Gävleborg
+Enånger;61.546;17.011;6
+#SE;Stockholm
+Enebyberg;59.433;18.050;50
+#SE;Västmanland
+Enhagen-Ekbacken;59.565;16.530;11
+#ST;São Tomé Island
+Boa Entrada;0.352;6.663;7
+#TN;Monastir Governorate
+Menzel Ennour;35.669;10.781;118
+#TN;Sousse Governorate
+Enfidha;36.135;10.381;111
+#TR;Ağrı
+Şehit Engin;39.748;42.741;6
+#TR;Edirne
+Enez;40.725;26.082;41
+#TR;Iğdır
+Enginalan;39.961;44.031;31
+#TZ;Manyara
+Endasak;-4.417;35.517;146
+#UA;Luhansk
+Enerhetykiv;48.743;39.228;23
+#US;Arizona
+Encanto;33.479;-112.078;546
+#US;Arkansas
+England;34.544;-91.969;28
+#US;California
+Encino;34.159;-118.501;446
+#US;Florida
+Englewood;26.962;-82.353;149
+#US;Georgia
+Enigma;31.413;-83.329;13
+#US;Hawaii
+Enchanted Lake;21.381;-157.736;51
+#US;Illinois
+West Englewood;41.778;-87.667;322
+Englewood;41.780;-87.646;261
+Energy;37.774;-89.026;11
+Enfield;38.099;-88.338;6
+#US;Indiana
+English;38.334;-86.464;6
+#US;Iowa
+North English;41.514;-92.076;10
+#US;Kansas
+Enterprise;38.903;-97.117;8
+#US;Maine
+Enfield;45.249;-68.568;17
+#US;Mississippi
+Enterprise;32.174;-88.831;5
+#US;Montana
+Ennis;45.349;-111.730;9
+#US;New Hampshire
+Enfield;43.641;-72.144;15
+#US;New Jersey
+Englewood Cliffs;40.885;-73.952;54
+Englishtown;40.297;-74.358;20
+#US;New York
+Endicott;42.098;-76.049;130
+Endwell;42.113;-76.021;114
+#US;North Carolina
+Enochville;35.530;-80.668;29
+Enfield;36.181;-77.667;24
+#US;North Dakota
+Enderlin;46.623;-97.601;9
+New England;46.539;-102.868;7
+#US;Ohio
+Englewood;39.878;-84.302;135
+Enon;39.878;-83.937;24
+#US;Oklahoma
+North Enid;36.436;-97.869;9
+#US;Oregon
+Enterprise;45.426;-117.279;19
+#US;Pennsylvania
+Enola;40.290;-76.934;61
+Enlow;40.454;-80.233;10
+Enhaut;40.232;-76.827;10
+Englewood;40.784;-76.242;5
+#US;South Carolina
+Enoree;34.657;-81.965;7
+#US;Tennessee
+Englewood;36.367;-89.155;16
+Englewood;35.425;-84.487;15
+#US;Texas
+Encantada-Ranchito-El Calaboz;26.033;-97.633;23
+Encinal;28.041;-99.354;6
+#US;Utah
+Enoch;37.773;-113.024;63
+Enterprise;37.574;-113.719;18
+Enterprise;41.100;-111.736;6
+#US;Vermont
+Enosburg Falls;44.907;-72.807;13
+#US;Virginia
+Enon;37.331;-77.323;35
+#US;Washington
+Enumclaw;47.204;-121.992;116
+Enetai;47.585;-122.599;23
+Entiat;47.676;-120.208;12
+#US;West Virginia
+Enterprise;39.421;-80.278;10
+#UY;Rocha Department
+General Enrique Martínez;-33.204;-53.805;14
+#UY;Soriano
+José Enrique Rodó;-33.696;-57.532;21
+#ZA;Eastern Cape
+Enon;-33.396;25.547;26
+#ZA;Western Cape
+eNduli;-33.356;19.341;112
+
+entre rios;Ribeirão Preto;BR
+entmonton;Edmonton;CA
+entofagasta;Antofagasta;CL
+en gang dai lei;Ngaoundéré;CM
+en an;Zhaotong;CN
+eng tham chhi;Yingtan;CN
+en shih;Enshi;CN
+en shi;Enshi;CN
+ende ramadan by;Al ‘Āshir min Ramaḑān;EG
+en sen na da;Ensenada;MX
+enuga;Enugu;NG
+enugwu;Enugu;NG
+en tu man;Omdurman;SD
+en jia mei na;N'Djamena;TD
+enguri;Ankara;TR
+enkiwriw;Ankara;TR
+enqere;Ankara;TR
+eng khong khu;Yongkang;TW
+enaha ima;Anaheim;US
+enkoridz;Anchorage;US
+enkarej;Anchorage;US
+enkoreja;Anchorage;US
+en duo la;Ndola;ZM
+enadola;Ndola;ZM

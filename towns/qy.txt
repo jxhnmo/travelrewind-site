@@ -1,0 +1,18 @@
+
+
+qylms;Quilmes;AR
+qyznr;Kitchener;CA
+qyqbyt;Kikwit;CD
+qytw;Quito;EC
+qywtw;Kyoto;JP
+qysylorda;Qyzylorda;KZ
+qyzyl arda;Qyzylorda;KZ
+qyzylwrda;Qyzylorda;KZ
+qyzyljar;Petropavl;KZ
+qysynb;Chisinau;MD
+qyrwb;Kirov;RU
+qysry;Kayseri;TR
+qyysry;Kayseri;TR
+qygwmh;Kigoma;TZ
+qyyb;Kyiv;UA
+qyrwbw;Kropyvnytskyi;UA

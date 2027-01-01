@@ -1,0 +1,57 @@
+#GE;Kvemo Kartli
+Dmanisi;41.332;44.203;31
+#PL;Łódź Voivodeship
+Dmosin;51.924;19.759;15
+#RU;Altai
+Dmitriyevka;52.442;86.913;6
+#RU;Bashkortostan Republic
+Dmitriyevka;54.750;55.333;38
+#RU;Krasnodar Krai
+Dmitriyevskaya;45.656;40.765;34
+#RU;Kursk Oblast
+Dmitriyev;52.126;35.075;62
+#RU;Moscow Oblast
+Dmitrovskiy Pogost;55.313;39.834;21
+Dmitrovskoye;55.755;37.123;6
+#RU;Oryol oblast
+Dmitrovsk;52.505;35.146;52
+#RU;Stavropol Kray
+Dmitriyevskoye;45.805;41.897;34
+Soluno-Dmitriyevskoye;44.407;42.724;33
+#RU;Tambov Oblast
+Dmitriyevka;52.881;40.790;67
+#UA;Cherkasy
+Nova Dmytrivka;49.691;32.010;23
+Dmytrivka;49.672;31.853;14
+Dmytrushky;48.797;30.286;0
+#UA;Chernihiv Oblast
+Dmytrivka;50.936;32.947;0
+#UA;Crimea
+Dmitrovka;45.484;35.059;9
+Dmitriyevka;45.698;34.358;6
+#UA;Donetsk
+Dmytrivka;47.936;38.937;32
+Dmytrivka;48.754;37.387;10
+#UA;Kirovohrad
+Dmytrivka;48.787;32.718;41
+#UA;Kyiv Oblast
+Dmytrivka;50.459;30.170;0
+#UA;Mykolaiv
+Dmytrivka;46.632;31.739;12
+Dmytrivka;47.429;31.483;6
+Dmytrivka;46.955;31.330;5
+#UA;Odesa
+Dmytrivka;45.969;28.988;48
+Dmytrivka;45.642;29.372;31
+Dmytrivka;46.794;31.030;5
+#UA;Poltava
+Dmytrivka;49.110;33.610;16
+Dmytrivka;49.389;34.961;7
+
+dmyat;Damietta;EG
+dmnhwr;Damanhur;EG
+dmam;Dammam;SA
+dmshq;Damascus;SY
+dmsq;Damascus;SY
+dmitriyevsk;Makiyivka;UA
+dmwyn aywwa;Des Moines;US

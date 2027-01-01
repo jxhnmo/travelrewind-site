@@ -1,0 +1,58 @@
+#CH;Aargau
+Uerkheim;47.304;8.023;13
+#CH;Bern
+Uetendorf;46.774;7.573;57
+Uebeschi;46.738;7.556;0
+#CH;Fribourg
+Ueberstorf;46.866;7.310;21
+#CH;Zurich
+Uetikon;47.264;8.679;34
+Uerikon;47.237;8.757;18
+Uetikon / Grossdorf;47.267;8.678;10
+Uetikon / Chlidorf;47.264;8.683;8
+#DE;Bavaria
+Uehlfeld;49.671;10.720;29
+Uettingen;49.795;9.731;19
+#DE;Brandenburg
+Uebigau;51.594;13.300;23
+#DE;Hesse
+Uebernthal;50.721;8.426;6
+#DE;Lower Saxony
+Uetze;52.465;10.205;75
+Uelsen;52.494;6.883;52
+Uehrde;52.099;10.765;10
+#DE;Mecklenburg-Vorpommern
+Ueckermünde;53.738;14.045;110
+Hammer an der Uecker;53.601;13.980;5
+#DE;North Rhine-Westphalia
+Uerdingen;51.355;6.639;179
+Uedem;51.665;6.274;86
+#DE;Rheinland-Pfalz
+Uelversheim;49.810;8.289;12
+Uersfeld;50.250;7.017;7
+Ueß;50.250;6.933;0
+#DE;Saxony-Anhalt
+Uenglingen;52.618;11.812;11
+#DE;Schleswig-Holstein
+Uelvesbüll;54.415;8.924;3
+#JP;Kumamoto
+Uejima;32.741;130.747;95
+#JP;Saitama
+Uetake;36.214;139.099;134
+#JP;Tokyo
+Ueno;35.705;139.774;37
+#LU;Luxembourg
+Uebersyren;49.632;6.277;8
+#RU;Chukotka
+Uelen;66.160;-169.810;7
+
+ueruemchi su;Ürümqi;CN
+ueruemci;Ürümqi;CN
+ueruemcsi;Ürümqi;CN
+ueruemqi;Ürümqi;CN
+ueskuep;Skopje;MK
+ueligitone;Wellington;NZ
+uelingtun;Wellington;NZ
+uerinton;Wellington;NZ
+ueskuedar;Üsküdar;TR
+uerukomu;Welkom;ZA

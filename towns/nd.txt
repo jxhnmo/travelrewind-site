@@ -1,0 +1,143 @@
+#AL;Tirana
+Ndroq;41.264;19.656;50
+#AO;Malanje
+Pungo a Ndongo;-9.670;15.589;0
+#CI;Abidjan Autonomous District
+Ndjemin;5.270;-4.239;67
+#CI;Bas-Sassandra District
+N'Driagui;5.658;-6.613;42
+#CI;Comoé District
+Ebikro-Ndakro;5.725;-3.111;70
+Ndorikro;6.647;-4.340;30
+N'Djorekro;7.175;-3.601;30
+N'Drikro;7.113;-3.466;21
+#CI;Denguélé District
+Ndoniégé;9.563;-7.272;10
+Ndola;9.728;-7.652;6
+#CI;Lacs District
+Tié-N'Diékro;7.428;-4.766;32
+Konan n’drikro;7.231;-4.471;19
+Akoye Ndénou;7.238;-5.071;18
+Guimbo Ndolikro;7.224;-4.559;17
+Ndjuakro;7.314;-4.992;16
+Ndoukakro;6.666;-5.152;16
+Ndayakro;6.729;-4.553;16
+Nda Bloukro;7.053;-4.433;15
+N'Dakro;6.429;-5.238;15
+Kouandi-Ndakro;7.579;-4.001;15
+Nda Akissikro;7.120;-4.806;14
+Ndo Kouassikro;7.035;-4.734;11
+Ndiorékro;7.495;-4.287;10
+Klimankro Ndénou;7.507;-4.567;10
+Ndrikro;7.462;-4.938;10
+N'Dénou;7.219;-5.448;10
+Kouadjo Ndrikro;7.418;-4.666;9
+N'Drossou;6.357;-4.540;6
+Yoboué Ndolikro;7.226;-4.669;6
+Ndolé-Yébouékro;7.163;-4.576;6
+Ndodougou;7.663;-4.207;6
+Akafou-Ndrikro;7.641;-4.390;5
+#CI;Lagunes District
+N'Da-Gnamien;6.167;-4.935;49
+Ndénou;6.170;-5.030;32
+N’Doumikro;5.468;-4.502;12
+#CI;Sassandra-Marahoue
+N'Douffoukankro;6.862;-5.821;80
+N'Dénoukro;6.901;-5.846;37
+Ndrikro;6.576;-5.846;19
+Nda Kofi Yabouékro;7.014;-5.567;7
+#CI;Savanes District
+N’deou;9.970;-6.618;81
+Ndara;9.458;-6.399;12
+Ndiékan;10.070;-6.109;9
+N'Djanhon;9.408;-5.898;5
+#CI;Vallée du Bandama District
+N'Doumou;7.647;-4.773;12
+Ndébo;7.696;-5.579;12
+Zédé-N'Drébo;7.509;-5.508;11
+Ndri-Kwakoukro;8.000;-5.567;10
+Ndakro;7.862;-5.557;7
+Ndouakro;7.796;-5.283;6
+Ndana;8.184;-5.042;6
+#CI;Yamoussoukro
+Ndébo;6.989;-5.279;26
+N'Da;6.761;-5.223;13
+Ndénou;6.970;-5.257;11
+#CI;Zanzan District
+N'Détiesso-Sokoura;7.474;-2.944;10
+Ndoumassi;7.852;-2.817;8
+#CM;Centre
+Ndikiniméki;4.767;10.833;82
+#CM;East
+Ndelele;4.041;14.925;50
+#CM;Littoral
+Ndom;4.498;9.563;55
+#GA;Moyen-Ogooué
+Ndjolé;-0.178;10.765;83
+#GA;Ngouni
+Ndendé;-2.401;11.358;72
+Ndindi;-1.761;12.020;13
+#GM;Central River
+Brikama Nding;13.533;-14.933;11
+Bati Ndar;13.700;-15.200;8
+#GM;Lower River
+Pakali Nding;13.467;-15.550;25
+#GM;Upper River
+Banto Nding;13.467;-14.083;10
+#GM;Western
+Kaimbujae NDing;13.285;-16.621;92
+Banjul NDing;13.373;-16.657;71
+#ID;East Nusa Tenggara
+Ndona;-8.834;121.686;0
+Ndewel;-8.584;120.049;0
+Nduaria;-8.712;121.828;0
+#ID;West Nusa Tenggara
+Ndano;-8.496;118.541;0
+#KE;Homa Bay County
+Ndhiwa;-0.731;34.368;48
+#KE;Nyandarua County
+Ndunyu Njeru;-0.546;36.562;44
+#KE;Siaya County
+Ndori;-0.079;34.363;38
+#ML;Ségou
+N'Débougou;14.374;-5.978;0
+#MR;Trarza
+Ndiago;16.168;-16.510;84
+#MX;Guerrero
+Ahuacachahue (Ndog'yo Itún Tichi);16.829;-98.986;13
+#MX;Oaxaca
+Charco Nduayoo;16.170;-97.753;7
+Santa María Nduayaco;17.411;-97.497;1
+#NG;Enugu State
+Ndeaboh;6.034;7.568;0
+#SN;Fatick
+Mbos Ndiamb;14.468;-16.067;43
+#SN;Kaolack
+Ndofane;13.917;-15.933;129
+#SN;Louga
+Ndiagne;15.409;-16.071;75
+#SN;Saint-Louis
+Ndiandane;16.592;-14.992;48
+#SN;Sédhiou
+Ndiamakouta;13.317;-15.633;72
+#TZ;Kilimanjaro
+Ndungu;-4.367;38.050;145
+#TZ;Singida
+Ndago;-4.600;34.350;130
+#TZ;Zanzibar Central/South
+Koani Ndogo;-6.133;39.283;23
+#ZA;KwaZulu-Natal
+Ndwedwe;-29.517;30.927;0
+
+ndua;Oaxaca;MX
+ndar;Saint-Louis;SN
+ndakaaru;Dakar;SN
+ndamako;Damascus;SY
+ndjamena;N'Djamena;TD
+ndjemena;N'Djamena;TD
+ndzamena;N'Djamena;TD
+ndzhamena;N'Djamena;TD
+ndzheru;Njeru;UG
+ndican;Andijon;UZ
+ndora;Ndola;ZM
+ndwla;Ndola;ZM

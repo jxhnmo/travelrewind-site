@@ -1,0 +1,15 @@
+#FR;Auvergne-Rhône-Alpes
+Yzeure;46.566;3.354;134
+#FR;Centre-Val de Loire
+Yzeures-sur-Creuse;46.786;0.872;16
+#FR;Hauts-de-France
+Yzengremer;50.061;1.522;6
+#FR;New Aquitaine
+Saint-Yzan-de-Soudiac;45.141;-0.411;17
+#FR;Pays de la Loire
+Yzernay;47.021;-0.704;16
+#TM;Ahal
+Yzgant;38.182;58.113;65
+#ZA;Western Cape
+Yzerfontein;-33.344;18.162;14
+

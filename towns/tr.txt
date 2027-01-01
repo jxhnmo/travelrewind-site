@@ -1,0 +1,2147 @@
+#AL;Dibër County
+Trebisht-Muçinë;41.411;20.536;0
+#AL;Elbasan County
+Tregan;41.025;20.078;0
+#AL;Korçë County
+Trebinjë;40.913;20.553;0
+#AR;Buenos Aires
+Tres Lomas;-36.459;-62.862;84
+Tres Algarrobos;-35.196;-62.774;30
+#AR;Chubut
+Trevelin;-43.086;-71.464;64
+#AR;Cordoba
+Obispo Trejo;-30.781;-63.410;19
+#AR;La Pampa
+Trenel;-35.698;-64.133;34
+#AR;Mendoza
+Tres de Mayo;-32.680;-68.639;14
+#AR;Misiones
+Tres Capones;-28.004;-55.609;12
+#AR;Santa Fe
+El Trébol;-32.199;-61.702;109
+Villa Trinidad;-30.215;-61.876;29
+#AR;Tucuman
+Trancas;-26.231;-65.281;67
+#AT;Burgenland
+Trausdorf an der Wulka;47.813;16.558;21
+#AT;Carinthia
+Treibach;46.867;14.467;10
+Treffen;46.670;13.859;8
+Trebesing;46.886;13.510;2
+#AT;Lower Austria
+Traiskirchen;48.015;16.293;66
+Trumau;47.993;16.343;37
+Tribuswinkel;48.006;16.271;37
+Traisen;48.040;15.609;34
+Traismauer;48.350;15.733;30
+Ratzersdorf an der Traisen;48.226;15.666;17
+Schönau an der Triesting;47.935;16.254;15
+Trautmannsdorf an der Leitha;48.024;16.633;9
+Weissenbach an der Triesting;47.982;16.039;9
+Tresdorf;48.383;16.350;7
+Wagram ob der Traisen;48.362;15.712;7
+Trasdorf;48.313;15.878;6
+Sankt Andrä an der Traisen;48.297;15.717;6
+Altenmarkt an der Triesting;48.016;15.997;6
+Nussdorf ob der Traisen;48.353;15.696;5
+Trattenbach;47.600;15.867;5
+Bad Traunstein;48.438;15.117;3
+Furth an der Triesting;47.973;15.973;3
+#AT;Styria
+Trofaiach;47.425;15.007;76
+Trieben;47.486;14.487;24
+Trautmannsdorf in Oststeiermark;46.875;15.885;8
+Pirching am Traubenberg;46.950;15.600;6
+Eichberg-Trautenburg;46.692;15.453;5
+Traboch;47.377;14.986;5
+Treglwang;47.475;14.591;3
+Trössing;46.817;15.817;3
+Trahütten;46.825;15.157;2
+Triebendorf;47.117;14.233;1
+#AT;Tyrol
+Tristach;46.816;12.790;15
+Trins;47.083;11.417;14
+#AT;Upper Austria
+Traun;48.221;14.238;119
+Stadl-Traun;48.080;13.861;40
+Wallern an der Trattnach;48.233;13.946;20
+Au an der Traun;48.180;14.112;20
+Traunkirchen;47.845;13.789;17
+Tragwein;48.333;14.622;16
+Ried im Traunkreis;48.026;14.075;15
+Hofkirchen im Traunkreis;48.143;14.378;13
+Weisskirchen an der Traun;48.162;14.124;11
+Puchkirchen am Trattberg;48.045;13.572;10
+Steinerkirchen an der Traun;48.079;13.958;9
+Hofkirchen an der Trattnach;48.220;13.739;8
+Eggendorf im Traunkreis;48.131;14.144;7
+Treubach;48.196;13.211;7
+Taufkirchen an der Trattnach;48.247;13.748;4
+#AU;New South Wales
+Tregear;-33.746;150.793;39
+Lemon Tree Passage;-32.730;152.039;26
+Trangie;-32.031;147.983;12
+Trundle;-32.925;147.711;7
+#AU;Queensland
+Trinity Beach;-16.789;145.697;61
+Fig Tree Pocket;-27.528;152.962;40
+Trinity Park;-16.807;145.705;31
+Trunding;-12.634;141.870;10
+Apple Tree Creek;-25.217;152.233;6
+#AU;South Australia
+Tranmere;-34.906;138.662;37
+Tea Tree Gully;-34.817;138.733;32
+Trott Park;-35.076;138.542;30
+Trinity Gardens;-34.914;138.641;12
+One Tree Hill;-34.700;138.767;11
+Truro;-34.409;139.127;5
+#AU;Tasmania
+Trevallyn;-41.442;147.105;44
+Tranmere;-42.922;147.417;16
+Triabunna;-42.508;147.911;8
+Fern Tree;-42.921;147.263;7
+#AU;Victoria
+Truganina;-37.817;144.750;363
+Trafalgar;-38.209;146.153;38
+Travancore;-37.781;144.935;21
+Trentham;-37.389;144.322;11
+Traralgon South;-38.290;146.546;5
+#AU;Western Australia
+Trigg;-31.869;115.757;27
+#BA;Federation of B&H
+Novi Travnik;44.171;17.658;100
+Tržačka Raštela;44.976;15.785;66
+#BA;Srpska
+Trn;44.858;17.236;76
+Donja Trnova;44.658;19.102;12
+Trstenci;45.049;17.797;9
+Srednja Trnova;44.638;19.070;6
+Trnovo;43.666;18.446;0
+#BE;Flanders
+Tremelo;50.992;4.708;137
+Niel-bij-Sint-Truiden;50.740;5.142;8
+Kerkom-bij-Sint-Truiden;50.774;5.178;6
+#BE;Wallonia
+Trooz;50.570;5.695;76
+Trazegnies;50.464;4.333;68
+Leval-Trahegnies;50.421;4.226;65
+Trivières;50.448;4.145;40
+Trembleur;50.695;5.726;35
+Trois-Ponts;50.371;5.871;25
+Thorembais-Saint-Trond;50.635;4.784;17
+Treignes;50.092;4.670;6
+#BG;Gabrovo
+Tryavna;42.867;25.500;138
+#BG;Pernik
+Tran;42.835;22.652;31
+#BG;Veliko Tarnovo
+Polski Trambesh;43.372;25.635;57
+#BR;Alagoas
+Poço das Trincheiras;-9.312;-37.286;125
+#BR;Bahia
+Novo Triunfo;-10.335;-38.420;107
+#BR;Goiás
+Trombas;-13.509;-48.740;31
+Três Ranchos;-18.354;-47.782;29
+#BR;Mato Grosso
+Santa Rita do Trivelato;-13.815;-55.276;35
+#BR;Paraná
+São João do Triunfo;-25.683;-50.297;150
+Três Barras do Paraná;-25.422;-53.183;112
+#BR;Paraíba
+Triunfo;-6.567;-38.600;99
+Baía da Traição;-6.688;-34.936;92
+#BR;Pará
+Trairão;-4.700;-55.995;0
+#BR;Pernambuco
+Tracunhaém;-7.805;-35.240;144
+#BR;Rio Grande do Norte
+São Bento do Trairi;-6.342;-36.087;38
+Triunfo Potiguar;-5.867;-37.189;34
+#BR;Rio Grande do Sul
+Três Cachoeiras;-29.456;-49.924;111
+Barão do Triunfo;-30.388;-51.734;59
+Três Palmeiras;-27.615;-52.844;47
+Três Forquilhas;-29.537;-50.064;28
+Três Arroios;-27.498;-52.149;26
+Travesseiro;-29.294;-52.055;22
+Lagoa dos Três Cantos;-28.571;-52.858;17
+Trindade do Sul;-27.521;-52.895;0
+Travesseiro;-29.320;-52.065;0
+#BR;Rio de Janeiro
+Trajano de Morais;-22.063;-42.066;107
+#BR;Santa Catarina
+Nova Trento;-27.286;-48.930;137
+Treze Tílias;-27.002;-51.406;88
+Treze de Maio;-28.559;-49.148;74
+Trombudo Central;-27.299;-49.790;73
+Braço do Trombudo;-27.358;-49.886;40
+Treviso;-28.516;-49.458;38
+Arroio Trinta;-26.933;-51.339;36
+#BR;São Paulo
+Três Fronteiras;-20.235;-50.890;68
+Tremembé;-23.459;-46.627;66
+Trabiju;-22.042;-48.336;17
+#BS;North Abaco
+Treasure Cay;26.677;-77.286;12
+#BT;Tongsa
+Trongsa;27.503;90.507;28
+#BT;Trashi Yangste
+Trashi Yangtse;27.612;91.498;30
+#BT;Trashigang District
+Trashigang;27.333;91.554;9
+#BY;Grodnenskaya
+Traby;54.159;25.907;8
+#BY;Minsk
+Vyaliki Trastsyanets;53.851;27.714;21
+#BZ;Belize District
+Crooked Tree;17.776;-88.542;9
+#BZ;Cayo District
+Bullet Tree Falls;17.168;-89.111;39
+Cotton Tree;17.274;-88.714;23
+#BZ;Orange Walk District
+Trial Farm;18.101;-88.566;58
+Trinidad;18.024;-88.687;6
+#BZ;Toledo District
+Trio Village;16.515;-88.636;17
+#CA;Alberta
+Banff Trail;51.074;-114.112;38
+Trumpeter Area;53.591;-113.675;5
+#CA;British Columbia
+Trail;49.100;-117.702;79
+Denman Island Trust Area;49.552;-124.799;12
+Traders Cove;49.941;-119.507;7
+Baker Trails;49.087;-121.937;6
+#CA;Manitoba
+Transcona;49.896;-97.006;430
+Bridgwater Trails;49.788;-97.204;41
+Transcona South;49.879;-97.004;6
+#CA;New Brunswick
+Tracadie-Sheila;47.514;-64.918;32
+Tracy;45.677;-66.684;6
+#CA;Newfoundland and Labrador
+Clovelly Trails;47.616;-52.710;20
+Trinity Bay North;48.522;-53.071;16
+Centreville-Wareham-Trinity;49.011;-53.889;11
+Triton;49.517;-55.615;9
+Trout River;49.483;-58.132;5
+#CA;Nova Scotia
+Truro;45.367;-63.265;130
+Trenton;45.615;-62.637;24
+#CA;Ontario
+Trinity-Bellwoods;43.648;-79.408;166
+#CA;Quebec
+Mont-Tremblant;46.213;-74.584;89
+Trois Pistoles;48.117;-69.167;31
+Tring-Jonction;46.273;-70.995;15
+Trécesson;48.652;-78.301;12
+Très-Saint-Rédempteur;45.433;-74.383;9
+#CH;Appenzell Ausserrhoden
+Trogen;47.408;9.465;16
+#CH;Bern
+Tramelan;47.223;7.103;42
+Trubschachen;46.922;7.845;15
+Trub;46.942;7.880;15
+Trachselwald;47.017;7.736;11
+#CH;Fribourg
+La Tour-de-Trême;46.611;7.065;37
+Treyvaux;46.728;7.138;13
+#CH;Geneva
+Troinex;46.163;6.147;22
+#CH;Grisons
+Trimmis;46.901;9.561;28
+Trun;46.743;8.987;12
+#CH;Lucerne
+Triengen;47.236;8.077;42
+#CH;Neuchâtel
+Travers;46.940;6.676;12
+#CH;Schaffhausen
+Trasadingen;47.669;8.430;6
+#CH;Solothurn
+Trimbach;47.366;7.887;62
+#CH;Valais
+Troistorrents;46.229;6.916;39
+#CH;Vaud
+Trélex;46.415;6.208;11
+#CH;Zurich
+Trüllikon;47.635;8.689;6
+#CI;Bas-Sassandra District
+Trahé;4.716;-7.176;104
+Trawaininkro;6.063;-6.881;85
+#CI;Lacs District
+Tromabo;6.721;-4.708;19
+#CI;Lagunes District
+Trochu;6.032;-4.735;38
+Tranou;6.230;-4.415;16
+#CI;Montagnes
+Troya;6.252;-7.495;90
+Trokpadrou;7.322;-7.471;31
+Trokolimpleu;7.369;-8.126;31
+Trogleu;7.074;-8.282;25
+Trodrou;7.264;-7.283;20
+Trohempleu;7.233;-8.187;13
+Trogui;7.178;-8.014;11
+Trinlé;7.207;-7.617;11
+Trodelepleu;7.290;-8.179;8
+Tron Hounien;7.113;-8.156;8
+Trozandepleu;7.220;-8.178;6
+#CI;Sassandra-Marahoue
+Trafla-Gottron;7.504;-6.377;25
+Trafla;7.633;-6.517;14
+Traonfla;7.461;-6.177;9
+#CI;Savanes District
+Troupoungo;9.306;-5.741;5
+#CI;Woroba
+Trafessou;7.753;-5.882;24
+#CI;Zanzan District
+Transua;7.550;-3.014;53
+#CO;Casanare Department
+Trinidad;5.408;-71.662;117
+#CO;Tolima Department
+Tres Esquinas;3.865;-74.709;12
+#CO;Valle del Cauca Department
+Trujillo;4.213;-76.319;59
+#CR;Cartago Province
+Tres Ríos;9.907;-83.988;104
+#CV;Porto Novo
+Tarrafal de Monte Trigo;16.959;-25.310;7
+#CV;Praia
+Achada Grande Trás;14.921;-23.487;41
+#CY;
+Trachóni;34.658;32.965;41
+#CY;Ammochostos
+Tríkomo;35.286;33.892;45
+#CY;Larnaka
+Troúlloi;35.033;33.616;11
+#CY;Limassol
+Tróodos;34.923;32.880;0
+#CY;Pafos
+Tsada - Tremithousa - Tala (Borders);34.834;32.454;0
+#CZ;Carlsbad Region
+Tři Sekery;49.942;12.617;11
+#CZ;Central Bohemia
+Rožmitál pod Třemšínem;49.602;13.864;42
+Třebotov;49.972;14.291;15
+Trhový Štěpánov;49.711;15.014;13
+Tři Dvory;50.032;15.256;9
+Třebestovice;50.125;14.958;8
+Zadní Třebaň;49.918;14.208;6
+Třebichovice;50.190;14.079;6
+Hlásná Třebaň;49.922;14.199;5
+#CZ;Hradec Králové Region
+Třebechovice pod Orebem;50.201;15.992;56
+Bílá Třemešná;50.445;15.741;13
+Trnov;50.245;16.164;6
+#CZ;Liberec Region
+Rovensko pod Troskami;50.535;15.259;14
+#CZ;Moravian-Silesian Region
+Trojanovice;49.520;18.238;27
+Třanovice;49.712;18.529;11
+Třemešná;50.205;17.575;10
+Trnávka;49.685;18.178;7
+#CZ;Olomouc Region
+Troubky;49.432;17.349;20
+Troubelice;49.817;17.081;18
+Tršice;49.542;17.425;16
+#CZ;Pardubice Region
+Česká Třebová;49.904;16.444;150
+Moravská Třebová;49.758;16.664;94
+Třemošnice;49.869;15.580;33
+Městečko Trnávka;49.709;16.727;14
+Dlouhá Třebová;49.940;16.423;13
+Třebařov;49.830;16.703;9
+Trhová Kamenice;49.787;15.816;9
+Třebovice;49.859;16.502;8
+Horní Třešňovec;49.939;16.603;6
+#CZ;Plzeň Region
+Třemošná;49.816;13.395;51
+Trnová;49.861;13.324;8
+Trhanov;49.420;12.846;6
+#CZ;Prague
+Troja;50.117;14.425;143
+#CZ;South Bohemian Region
+Třeboň;49.004;14.771;82
+Trhové Sviny;48.842;14.639;47
+Chlum u Třeboně;48.962;14.928;22
+Dolní Třebonín;48.855;14.410;8
+#CZ;South Moravian
+Troubsko;49.170;16.511;18
+Třebětín;49.559;16.589;9
+Troskotovice;48.919;16.438;6
+Trstěnice;48.987;16.195;6
+#CZ;Vysocina
+Třešť;49.291;15.482;58
+Trnava;49.255;15.927;6
+#CZ;Zlín
+Traplice;49.131;17.436;11
+Trnava;49.296;17.842;11
+#CZ;Ústí nad Labem Region
+Trmice;50.643;13.994;29
+Třebenice;50.476;13.990;17
+Třebívlice;50.458;13.899;8
+Travčice;50.503;14.190;6
+#DE;Baden-Wurttemberg
+Trochtelfingen;48.308;9.245;66
+Triberg;48.132;8.233;53
+#DE;Bavaria
+Treuchtlingen;48.955;10.908;131
+Trostberg an der Alz;48.028;12.558;117
+Triftern;48.395;13.006;54
+Traitsching;49.150;12.650;41
+Viereth-Trunstadt;49.922;10.777;37
+Tröstau;50.017;11.950;26
+Trunkelsberg;48.000;10.217;18
+Train;48.733;11.833;18
+Trebgast;50.067;11.550;17
+Trogen;50.367;11.950;16
+Trabitz;49.800;11.900;14
+Trautskirchen;49.458;10.594;13
+Trappstadt;50.319;10.570;10
+Treffelstein;49.422;12.616;10
+Trausnitz;49.521;12.262;10
+#DE;Brandenburg
+Trebbin;52.217;13.225;92
+Treuenbrietzen;52.098;12.873;87
+Tröbitz;51.600;13.433;8
+Triglitz;53.211;12.102;6
+Treplin;52.400;14.400;4
+#DE;Hesse
+Trebur;49.926;8.407;129
+Trendelburg;51.574;9.421;57
+Trohe;50.610;8.753;8
+#DE;Lower Saxony
+Trebel;52.995;11.317;10
+#DE;Mecklenburg-Vorpommern
+Tribsees;54.096;12.757;29
+Trinwillershagen;54.250;12.623;14
+Trollenhagen;53.607;13.291;11
+Trassenheide;54.085;13.865;10
+Trent;54.521;13.256;9
+Klein Trebbow;53.711;11.372;8
+Tramm;53.522;11.648;6
+#DE;North Rhine-Westphalia
+Troisdorf;50.809;7.150;747
+#DE;Rheinland-Pfalz
+Annweiler am Trifels;49.206;7.975;73
+Traben-Trarbach;49.951;7.116;60
+Trierweiler;49.762;6.560;34
+Trippstadt;49.359;7.775;31
+Treis-Karden;50.172;7.302;23
+Trulben;49.139;7.544;13
+Trassem;49.578;6.525;12
+Trittenheim;49.825;6.899;11
+Trechtingshausen;50.010;7.847;11
+Trimbs;50.317;7.300;7
+Traisen;49.821;7.820;6
+Trimport;49.917;6.583;3
+Trierscheid;50.350;6.817;1
+#DE;Saxony
+Treuen;50.542;12.303;92
+Trebsen;51.289;12.755;42
+Triebel;50.372;12.121;17
+Trossin;51.617;12.817;15
+Trebendorf;51.528;14.573;11
+#DE;Saxony-Anhalt
+Trebitz;51.586;11.920;14
+Trebnitz;51.094;12.066;9
+Trebitz;51.752;12.751;8
+#DE;Schleswig-Holstein
+Travemünde;53.963;10.871;139
+Trittau;53.610;10.406;77
+Trappenkamp;54.040;10.215;51
+Tremsbüttel;53.744;10.310;19
+Treia;54.516;9.316;15
+Traventhal;53.898;10.319;6
+Tröndel;54.333;10.517;4
+Tramm;53.564;10.612;3
+Trennewurth;54.000;9.029;3
+Travenhorst;54.019;10.458;2
+#DE;State of Berlin
+Treptow;52.494;13.445;500
+Alt-Treptow;52.489;13.459;132
+#DE;Thuringia
+Zeulenroda-Triebes;50.650;11.984;157
+Treffurt;51.137;10.234;62
+Trusetal;50.783;10.417;42
+Triptis;50.736;11.870;41
+Triebes;50.685;12.020;41
+Tröbsdorf;50.983;11.279;11
+Treben;51.050;12.417;10
+Trockenborn-Wolfersdorf;50.783;11.700;7
+Tröbnitz;50.833;11.733;5
+Trebra;51.283;10.983;3
+Tröchtelborn;51.000;10.817;3
+Troistedt;50.933;11.250;2
+#DK;Capital Region
+Trørød;55.839;12.544;86
+#DK;Central Jutland
+Tranbjerg;56.095;10.136;73
+Trige;56.253;10.148;35
+Tranebjerg;55.833;10.597;8
+#DK;South Denmark
+Tranekær;54.998;10.844;118
+Troense;55.033;10.644;14
+#EC;Guayas
+Tres Postes;-1.987;-79.605;70
+El Triunfo;-2.333;-79.400;0
+#EC;Tungurahua Province
+El Triunfo;-1.305;-78.404;0
+#ES;Andalusia
+Trigueros;37.386;-6.827;72
+Trebujena;36.871;-6.176;68
+Villanueva del Trabuco;37.028;-4.339;51
+Trevélez;37.000;-3.265;8
+#ES;Aragon
+Orihuela del Tremedal;40.550;-1.650;6
+Trasobares;41.643;-1.642;2
+Tramacastilla;40.431;-1.575;1
+Tramaced;41.973;-0.298;1
+Tramacastiel;40.188;-1.241;1
+Tronchón;40.621;-0.398;1
+Trasmoz;41.826;-1.723;1
+#ES;Cantabria
+Tresviso;43.258;-4.668;0
+#ES;Castille and León
+Trespaderne;42.802;-3.390;11
+Traspinedo;41.575;-4.476;9
+Truchas;42.261;-6.436;6
+Siete Iglesias de Trabancos;41.352;-5.185;5
+Trigueros del Valle;41.830;-4.652;3
+Trescasas;40.964;-4.036;3
+Trabanca;41.233;-6.385;3
+Trefacio;42.122;-6.654;3
+Quintanilla de Trigueros;41.854;-4.659;1
+Villamayor de Treviño;42.460;-4.119;1
+Triollo;42.925;-4.681;1
+Tremedal de Tormes;41.074;-6.182;0
+Trabazos;41.748;-6.491;0
+Trabadelo;42.649;-6.880;0
+#ES;Castille-La Mancha
+Trillo;40.701;-2.593;14
+Trijueque;40.774;-2.993;11
+Villaconejos de Trabaque;40.401;-2.320;5
+Tresjuncos;39.701;-2.755;4
+Peralejos de las Truchas;40.593;-1.910;2
+Tribaldos;39.973;-2.898;1
+Saceda-Trasierra;40.155;-2.854;1
+#ES;Catalonia
+Las Tres Torres;41.400;2.129;165
+la Trinitat Vella;41.452;2.193;103
+la Trinitat Nova;41.451;2.185;75
+Tremp;42.167;0.895;56
+#ES;Extremadura
+Trujillo;39.458;-5.882;93
+Trujillanos;38.952;-6.258;13
+San Martín de Trevejo;40.212;-6.795;10
+Robledillo de Trujillo;39.270;-5.980;5
+Trasierra;38.183;-6.000;0
+#ES;Galicia
+Trazo;43.017;-8.533;36
+Pobra de Trives;42.339;-7.253;22
+Trasmiras;42.025;-7.617;18
+Trabada;43.445;-7.195;15
+Tríacastela;42.756;-7.241;8
+#ES;La Rioja
+Tricio;42.402;-2.719;4
+Treviana;42.559;-3.050;2
+#ES;Madrid
+Trafalgar;40.433;-3.701;246
+#ES;Valencia
+Traiguera;40.525;0.290;15
+#FO;Suðuroy
+Trongisvágur;61.563;-6.848;5
+#FR;Auvergne-Rhône-Alpes
+Saint-Paul-Trois-Châteaux;44.346;4.764;80
+La Tronche;45.205;5.746;71
+Trévoux;45.943;4.771;70
+Tresserve;45.676;5.899;33
+Treffort-Cuisiat;46.267;5.367;23
+Saint-Trivier-sur-Moignans;46.072;4.897;17
+Trept;45.687;5.318;17
+Tramoyes;45.876;4.965;17
+Trévol;46.629;3.306;14
+Saint-Trivier-de-Courtes;46.460;5.078;10
+Tronget;46.423;3.068;10
+La Baume-de-Transit;44.337;4.866;8
+Saint-Bonnet-Tronçais;46.660;2.693;8
+Trévignin;45.706;5.955;7
+Trizac;45.253;2.539;7
+Trèves;45.539;4.676;6
+Trelins;45.728;4.007;5
+Treteau;46.367;3.526;5
+Pont-Trambouze;46.072;4.314;5
+Tramolé;45.518;5.269;5
+#FR;Bourgogne-Franche-Comté
+Tracy-sur-Loire;47.320;2.888;9
+Tramayes;46.305;4.603;9
+Treigny;47.550;3.183;9
+Trouhans;47.149;5.275;6
+#FR;Brittany
+Trégunc;47.856;-3.853;68
+Trébeurden;48.769;-3.568;36
+Pleslin-Trigavou;48.533;-2.067;31
+Tréguier;48.785;-3.232;30
+Treffiagat;47.804;-4.264;24
+Trégastel;48.817;-3.500;23
+Trélivan;48.434;-2.117;23
+Tréméven;47.898;-3.532;21
+Trémuson;48.524;-2.850;18
+La Trinité-sur-Mer;47.586;-3.030;16
+Tremblay;48.422;-1.476;16
+Treffléan;47.682;-2.614;15
+Trédrez-Locquémeau;48.700;-3.567;15
+Trévou-Tréguignec;48.814;-3.359;14
+Trévé;48.212;-2.794;14
+Trélévern;48.809;-3.372;14
+Le Trévoux;47.895;-3.642;14
+Plounéour-Trez;48.651;-4.318;12
+Plouëc-du-Trieux;48.683;-3.200;11
+Minihy-Tréguier;48.775;-3.229;11
+Trédarzec;48.787;-3.201;11
+Tresbœuf;47.883;-1.547;10
+Trégourez;48.107;-3.863;10
+Trédion;47.793;-2.593;10
+Trémorel;48.200;-2.288;10
+Le Tronchet;48.486;-1.839;9
+Trédaniel;48.358;-2.619;9
+Saint-Jean-Trolimon;47.865;-4.280;9
+Tréméoc;47.906;-4.213;9
+Tréglamus;48.557;-3.275;9
+La Trinité-Porhoët;48.097;-2.547;9
+Treffendel;48.040;-2.006;8
+Tréflez;48.623;-4.261;8
+Trégomeur;48.566;-2.883;8
+Trébry;48.356;-2.552;7
+Tréal;47.839;-2.224;7
+Trébrivan;48.308;-3.475;7
+Trévron;48.392;-2.063;7
+Trémeur;48.348;-2.264;7
+Trans-la-Forêt;48.500;-1.600;6
+Tréveneuc;48.664;-2.871;6
+Treffrin;48.299;-3.517;6
+La Trinité-Surzur;47.605;-2.594;6
+Trévérien;48.371;-1.928;6
+Tressignaux;48.617;-2.984;6
+Tréguidel;48.602;-2.943;6
+Tréméreuc;48.558;-2.064;6
+Tramain;48.401;-2.402;5
+Saint-Malo-des-Trois-Fontaines;48.014;-2.472;5
+Tréglonou;48.551;-4.541;5
+#FR;Centre-Val de Loire
+Trouy;47.012;2.360;30
+Traînou;47.974;2.104;30
+Truyes;47.273;0.852;18
+Tréon;48.677;1.327;13
+Ouzouer-sur-Trézée;47.673;2.808;13
+Triguères;47.940;2.986;12
+#FR;Grand Est
+Les Noës-près-Troyes;48.304;4.046;35
+Rosières-près-Troyes;48.262;4.074;30
+Truchtersheim;48.663;7.608;25
+Tressange;49.403;5.981;21
+Trieux;49.325;5.930;20
+Tronville-en-Barrois;48.720;5.278;17
+Creney-près-Troyes;48.333;4.133;16
+Trémery;49.246;6.224;12
+Traînel;48.417;3.450;10
+Troissy;49.081;3.710;8
+Tréveray;48.611;5.398;8
+Saint-Léger-près-Troyes;48.236;4.079;6
+Pierre-la-Treiche;48.643;5.934;6
+Trémont-sur-Saulx;48.749;5.060;6
+Traenheim;48.596;7.465;6
+Trigny;49.303;3.896;5
+Ossey-les-Trois-Maisons;48.436;3.742;5
+Trondes;48.716;5.773;5
+#FR;Hauts-de-France
+Trith-Saint-Léger;50.317;3.483;64
+Trélon;50.058;4.102;29
+Trosly-Breuil;49.400;2.967;20
+Tracy-le-Mont;49.472;3.009;18
+Tricot;49.561;2.588;15
+Trie-Château;49.285;1.821;15
+Troissereux;49.480;2.045;12
+Tressin;50.617;3.194;10
+Tracy-le-Val;49.488;3.009;8
+Troisvilles;50.105;3.470;8
+Travecy;49.687;3.359;6
+Saint-Tricat;50.893;1.831;6
+Trosly-Loire;49.519;3.229;6
+Blangy-Tronville;49.879;2.423;6
+Trumilly;49.243;2.801;5
+#FR;New Aquitaine
+Trélissac;45.196;0.783;69
+La Tremblade;45.770;-1.142;50
+Tresses;44.849;-0.464;39
+Treignac;45.537;1.795;15
+Saint-Trojan-les-Bains;45.842;-1.208;15
+Boutiers-Saint-Trojan;45.713;-0.299;14
+Saint-Gervais-les-Trois-Clochers;46.901;0.408;13
+Trizay;45.882;-0.897;12
+Les Trois-Moutiers;47.063;0.020;10
+La Trimouille;46.468;1.040;10
+Trentels;44.435;0.863;9
+Birac-sur-Trec;44.486;0.265;7
+Trois-Palis;45.641;0.056;7
+Trémolat;44.876;0.830;6
+Troche;45.388;1.441;5
+#FR;Normandy
+Le Tréport;50.060;1.376;61
+Trouville-sur-Mer;49.366;0.080;58
+Le Trait;49.469;0.816;55
+Troarn;49.178;-0.182;34
+Trun;48.843;0.033;13
+Trévières;49.309;-0.904;10
+Les Trois-Pierres;49.550;0.417;7
+Trouville-la-Haule;49.419;0.578;7
+Soligny-la-Trappe;48.614;0.536;7
+Le Tronquay;49.226;-0.820;7
+La Trinité-du-Mont;49.543;0.553;7
+Tréauville;49.531;-1.812;6
+Truttemer-le-Grand;48.781;-0.818;6
+Trouville;49.573;0.601;6
+Trelly;48.960;-1.427;6
+Tribehou;49.212;-1.243;5
+#FR;Occitanie
+Trèbes;43.210;2.442;60
+Saint-Mathieu-de-Tréviers;43.769;3.858;45
+Tresques;44.107;4.587;19
+Trouillas;42.611;2.808;16
+Entraygues-sur-Truyère;44.646;2.567;14
+Trie-sur-Baïse;43.321;0.371;11
+Trespoux;44.413;1.378;7
+Trébons;43.102;0.120;7
+Tresserre;42.564;2.830;7
+Saint-Pierre-de-Trivisy;43.761;2.434;6
+Trémouilles;44.245;2.644;5
+#FR;Pays de la Loire
+Trélazé;47.446;-0.467;117
+Trignac;47.318;-2.189;71
+Treillières;47.331;-1.627;66
+Trémentines;47.123;-0.787;30
+La Tranche-sur-Mer;46.343;-1.437;27
+Treize-Septiers;46.985;-1.230;26
+Chênehutte-Trèves-Cunault;47.311;-0.160;12
+Trangé;48.026;0.110;11
+Triaize;46.393;-1.198;10
+Saint-André-Treize-Voies;46.934;-1.412;10
+Treize-Vents;46.920;-0.849;10
+Trans-sur-Erdre;47.477;-1.374;7
+Treffieux;47.620;-1.538;7
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Tronc;43.271;5.423;144
+La Trinité;43.740;7.314;101
+Trets;43.448;5.683;97
+Saint-Tropez;43.268;6.640;59
+Trans-en-Provence;43.503;6.486;52
+Les Trois-Lucs;43.314;5.462;51
+La Treille;43.314;5.509;8
+Travaillan;44.183;4.901;6
+#FR;Île-de-France
+Tremblay-en-France;48.950;2.568;356
+Triel-sur-Seine;48.978;2.007;126
+Trilport;48.957;2.951;51
+Fontenay-Trésigny;48.706;2.870;50
+Le Tremblay-sur-Mauldre;48.778;1.878;10
+Boullay-les-Troux;48.679;2.049;6
+Trilbardou;48.943;2.806;6
+#GB;England
+Old Trafford;53.458;-2.288;214
+Tring;51.795;-0.658;119
+Radcliffe on Trent;52.948;-1.039;75
+Basford, Stoke-on-Trent;53.016;-2.212;73
+Bovey Tracey;50.593;-3.675;47
+Treeton;53.386;-1.352;32
+Trafford Park;53.469;-2.312;31
+Trimdon;54.699;-1.429;30
+Aston-on-Trent;52.862;-1.386;22
+Mickle Trafford;53.221;-2.832;18
+Trebarwith;50.641;-4.750;17
+Trimdon Grange;54.714;-1.426;13
+Sutton on Trent;53.184;-0.811;12
+Trunch;52.862;1.397;9
+Walton upon Trent;52.759;-1.675;9
+Acton Trussell;52.761;-2.097;8
+Trefonen;52.833;-3.100;8
+Weston upon Trent;52.848;-1.401;8
+Lower Tregantle;50.361;-4.268;5
+Trebarwith Strand;50.645;-4.758;5
+Trewen;50.617;-4.467;0
+Tregoney;50.267;-4.916;0
+Lydiard Tregoze;51.550;-1.850;0
+#GB;Scotland
+Troon;55.544;-4.663;150
+Tranent;55.944;-2.954;119
+#GB;Wales
+Tredegar;51.773;-3.247;149
+Treharris;51.665;-3.307;124
+Treorchy;51.660;-3.506;81
+New Tredegar;51.721;-3.241;42
+Trimsaran;51.720;-4.242;16
+Treuddyn;53.115;-3.120;14
+Tregarth;53.190;-4.088;13
+Tregaron;52.219;-3.933;12
+Trefnant;53.225;-3.420;10
+Tregynon;52.579;-3.333;9
+Trawsfynydd;52.902;-3.923;6
+Trefriw;53.151;-3.826;6
+Trelech;51.944;-4.500;0
+Treherbert;51.671;-3.530;0
+Mitchel Troy;51.787;-2.737;0
+#GE;Kvemo Kartli
+Trialeti;41.543;44.108;7
+#GP;Guadeloupe
+Trois-Rivières;15.976;-61.645;88
+#GR;Attica
+Troizína;37.497;23.363;47
+Agía Triáda;38.203;23.803;10
+#GR;Central Greece
+Agía Triáda;38.355;22.909;11
+Tragána;38.620;23.123;9
+#GR;Central Macedonia
+Triandría;40.622;22.970;100
+Trílofos;40.469;22.972;67
+Néa Tríglia;40.306;23.207;31
+Agía Triáda;40.500;22.874;20
+Tríkala;40.598;22.557;11
+Trílofo;40.572;22.152;8
+Triantafylliá;40.984;23.348;7
+Trílofos;40.371;22.459;7
+Triádhion;40.547;23.049;6
+Trifýlli;40.791;22.264;5
+Néa Trapezoúnta;40.334;22.524;5
+#GR;Ionian Islands
+Tragákion;37.813;20.832;6
+#GR;North Aegean
+Káto Trítos;39.086;26.433;5
+#GR;Peloponnese
+Traganón;37.898;21.312;43
+Trópaia;37.732;21.959;22
+Ayía Triás;37.637;22.805;12
+#GR;South Aegean
+Triovasálos;36.745;24.433;8
+Trypití;36.737;24.428;8
+Péran Triovasálos;36.741;24.436;6
+#GR;Thessaly
+Agía Triáda;39.464;21.898;10
+Tríkeri;39.101;23.077;10
+#GR;West Greece
+Tragano;37.672;21.415;43
+Triandaíika;38.655;21.383;15
+Trýfos;38.822;21.075;7
+#HN;Atlántida Department
+El Triunfo de la Cruz;15.767;-87.433;22
+#HN;Choluteca Department
+El Triunfo;13.117;-87.000;72
+#HN;Colón Department
+Trujillo;15.917;-85.953;96
+#HN;Comayagua Department
+La Trinidad;14.717;-87.667;9
+#HN;Copán Department
+Trinidad de Copán;14.946;-88.742;70
+#HN;Cortés Department
+Travesía;15.863;-87.905;13
+#HN;El Paraíso Department
+Las Trojes;14.067;-85.983;63
+#HN;Ocotepeque Department
+El Tránsito;14.383;-88.917;10
+#HN;Santa Bárbara Department
+Trinidad;15.142;-88.233;43
+Tras Cerros;15.300;-88.667;42
+#HN;Yoro Department
+La Trinidad;15.100;-87.200;13
+Trojas;15.350;-86.700;11
+#HR;Bjelovar-Bilogora
+Markovac Trojstveni;45.917;16.883;12
+Veliko Trojstvo;45.936;16.934;11
+Velika Trnovitica;45.682;16.954;5
+#HR;Brod-Posavina
+Trnjani;45.188;18.142;7
+#HR;County of Osijek-Baranja
+Trnava;45.261;18.253;5
+#HR;Dubrovnik-Neretva
+Trpanj;43.008;17.275;6
+#HR;Koprivnica-Križevci
+Trema;45.985;16.600;6
+#HR;Krapina-Zagorje
+Veliko Trgovišće;46.000;15.850;12
+#HR;Požega-Slavonia
+Trenkovo;45.403;17.663;7
+#HR;Primorje-Gorski Kotar
+Tribalj;45.221;14.679;6
+#HR;Split-Dalmatia
+Trogir;43.513;16.252;101
+Trilj;43.618;16.724;19
+#HR;Varaždin
+Trnovec Bartolovečki;46.295;16.399;38
+#HR;Vukovar-Srijem
+Trpinja;45.419;18.899;11
+#HR;Šibenik-Knin
+Tribunj;43.755;15.744;16
+#HT;Nippes
+Petit Trou de Nippes;18.525;-73.508;21
+#HT;Nord-Est
+Trou du Nord;19.617;-72.024;106
+#ID;Aceh
+Kota Trieng;3.598;96.962;0
+Trienggadeng;5.240;96.202;0
+#ID;Bali
+Banjar Trunyan;-8.252;115.425;0
+Banjar Triwangsakelusa;-8.441;115.258;0
+Banjar Triwangsakeliki;-8.452;115.262;0
+#ID;Central Java
+Trembulrejo;-7.020;111.307;0
+Trangkil;-6.663;111.075;0
+Triwil;-6.720;111.099;0
+Trolu;-6.742;111.215;0
+Trambalan;-6.760;111.325;0
+Triteh;-6.959;111.362;0
+Trahan Wetan;-6.637;111.482;0
+Tritunggal;-6.698;111.397;0
+Trenggulunan;-6.720;111.515;0
+Trembes;-6.810;111.490;0
+#ID;East Java
+Trigonco Tengah;-7.751;114.218;0
+Trantang;-6.890;111.816;0
+Tracal;-6.982;112.338;0
+Trasak;-7.132;113.524;0
+Trebungonjur;-7.009;113.514;0
+Trogan Barat;-6.924;112.861;0
+#ID;East Nusa Tenggara
+Trikora;-8.787;120.972;0
+#ID;Papua
+Trimuris;-1.958;137.837;0
+#ID;West Nusa Tenggara
+Gili Trawangan;-8.349;116.037;15
+#IE;Leinster
+Trim;53.555;-6.792;96
+Newtown Trim;53.556;-6.770;68
+#IE;Munster
+Trá Mhór;52.162;-7.152;104
+#IL;Southern District
+AlSayid Tribe;31.283;34.915;57
+#IN;Kerala
+Trikūr;10.461;76.273;131
+#IN;Maharashtra
+Trimbak;19.933;73.529;121
+#IT;Abruzzo
+Trasacco;41.957;13.533;61
+Celenza sul Trigno;41.872;14.579;9
+Civitella del Tronto;42.773;13.676;7
+Treglio;42.262;14.423;6
+Tre Croci;42.358;14.087;6
+#IT;Aosta Valley
+Gressoney-La-Trinitè;45.830;7.823;2
+#IT;Apulia
+Trepuzzi;40.405;18.076;141
+Trinitapoli;41.357;16.089;139
+Tricase;39.930;18.354;137
+Troia;41.364;15.317;66
+Triggianello;40.925;17.169;6
+Isole Tremiti;42.121;15.504;4
+#IT;Basilicate
+Tricarico;40.615;16.143;48
+Tramutola;40.319;15.788;24
+Trecchina;40.026;15.776;14
+Trivigno;40.580;15.989;6
+#IT;Calabria
+Trebisacce;39.871;16.534;85
+Tropea;38.674;15.895;65
+Tronca;39.246;17.106;17
+Trenta;39.285;16.321;9
+Trafinello I;39.054;17.105;6
+Trunca;38.046;15.751;5
+Tritanti;38.449;16.101;5
+#IT;Campania
+Pollena Trocchia;40.851;14.379;119
+Trescine;41.023;14.620;95
+Trecase;40.769;14.438;84
+Piazza-Tralia-Pendolo;40.674;14.505;44
+Tramonti;40.692;14.645;41
+Trentinara;40.400;15.115;15
+Trevico;41.048;15.233;4
+Sant'Arcangelo Trimonte;41.169;14.939;3
+#IT;Emilia-Romagna
+San Nicolò a Trebbia;45.057;9.605;85
+Traversetolo;44.642;10.380;54
+Tresigallo-Final di Rero;44.816;11.895;39
+Trebbo;44.556;11.319;24
+Gragnano Trebbiense;45.012;9.571;23
+Trecasali;44.937;10.273;19
+Trarivi;43.937;12.544;11
+Tredozio;44.080;11.741;10
+Trevozzo;44.950;9.395;10
+Trappolone;44.448;11.363;8
+Travo;44.863;9.544;7
+San Pietro in Trento;44.317;12.082;5
+#IT;Friuli Venezia Giulia
+Tricesimo;46.161;13.216;56
+Treppo Grande;46.200;13.153;11
+Trivignano Udinese;45.946;13.340;9
+Travesio;46.197;12.867;9
+Trebiciano;45.672;13.825;6
+Treppo Carnico;46.533;13.043;6
+Trasaghis;46.282;13.075;5
+Tramonti di Sopra;46.310;12.790;2
+Tramonti di Sotto;46.285;12.796;2
+#IT;Lazio
+Trionfale;41.921;12.441;530
+Trastevere;41.883;12.467;130
+Trevignano Romano;42.160;12.238;35
+Maranola-Trivio;41.285;13.628;28
+Trevi;41.905;12.492;21
+Tragliatella Campitello;42.013;12.252;16
+Trevi nel Lazio;41.863;13.248;9
+Tre Pontoni;42.104;12.565;8
+Trivigliano;41.776;13.272;3
+#IT;Liguria
+Tribogna;44.417;9.196;5
+Triora;43.993;7.764;3
+Molini di Triora;43.989;7.775;2
+#IT;Lombardy
+Travagliato;45.524;10.080;128
+Trezzo sull'Adda;45.605;9.514;118
+Gardone Val Trompia;45.691;10.186;101
+Treviolo;45.674;9.612;93
+Locate di Triulzi;45.357;9.225;90
+Trescore Balneario;45.694;9.842;85
+Lavena Ponte Tresa;45.967;8.857;53
+Trenzano;45.477;10.011;52
+Novegro-Tregarezzo-San Felice;45.468;9.281;46
+Trezzano Rosa;45.582;9.486;46
+Triuggio;45.661;9.267;42
+Uggiate Trevano;45.823;8.960;37
+Tromello;45.209;8.871;34
+Travedona Monate;45.804;8.671;32
+Tribiano;45.413;9.377;31
+Trescore Cremasco;45.403;9.623;28
+Trecella;45.515;9.479;27
+Traona;46.147;9.533;24
+Tre Torri;45.476;9.156;23
+Trivolzio;45.258;9.043;20
+Travacò Siccomario;45.149;9.160;19
+Tregasio;45.678;9.288;19
+Tresivio;46.176;9.943;19
+Truccazzano;45.485;9.470;19
+Gavarno-Tribulina;45.717;9.775;17
+Triulzo Superiore;45.427;9.250;17
+Trigolo;45.330;9.814;17
+Tremezzo;45.984;9.216;12
+Triginto;45.402;9.325;12
+Trovo;45.283;9.035;9
+Tresenda;46.161;10.080;8
+Trepalle;46.527;10.176;6
+Trebbio;45.713;10.461;3
+Trezzone;46.172;9.352;2
+Tremenico;46.076;9.366;2
+Tronzano Lago Maggiore;46.089;8.733;2
+#IT;Molise
+Trivento;41.770;14.546;18
+Bagnoli del Trigno;41.702;14.459;6
+#IT;Piedmont
+Trofarello;44.982;7.747;108
+Trino;45.195;8.296;70
+Trivero-Prativero-Ponzone;45.660;8.174;40
+Tronzano Vercellese;45.342;8.174;30
+Trana;45.039;7.421;17
+Trinità;44.507;7.756;14
+Tricerro;45.236;8.327;7
+Traves;45.268;7.431;5
+Trontano;46.122;8.333;5
+Treiso;44.690;8.088;3
+Trisobbio;44.661;8.586;3
+Traversella;45.509;7.749;2
+Trarego;46.034;8.670;2
+Treville;45.097;8.360;2
+Trasquera;46.213;8.213;1
+Trausella;45.490;7.763;1
+Trezzo Tinella;44.677;8.108;1
+#IT;Sardinia
+Trinità d'Agultu e Vignola;40.984;8.916;20
+Trinità d'Agultu;40.986;8.914;13
+Tresnuraghes;40.252;8.521;10
+Tramatza;40.003;8.649;10
+Triei;40.035;9.640;10
+Tratalias;39.103;8.579;9
+Villanova Truschedu;39.988;8.752;3
+#IT;Sicily
+Tremestieri Etneo;37.565;15.079;137
+Trecastagni;37.615;15.078;101
+Trabia;38.004;13.634;93
+Troina / Draginai;37.784;14.596;91
+Aci Trezza;37.564;15.161;50
+Chianchitta-Trappitello;37.830;15.251;40
+Trappeto;38.069;13.038;29
+Triscina;37.587;12.789;14
+Tre Fontane;37.570;12.724;13
+Tripi;38.047;15.097;4
+#IT;The Marches
+Trodica;43.275;13.594;44
+Passo di Treia;43.286;13.332;24
+Treia;43.309;13.310;23
+Colli del Tronto;42.877;13.747;13
+Troviggiano;43.379;13.250;11
+Appignano del Tronto;42.898;13.662;10
+Trasanni;43.754;12.663;9
+Ghetto di Trebbiantico;43.876;12.949;5
+Monsampolo del Tronto;42.897;13.793;5
+Trebbio;43.037;13.154;2
+Arquata del Tronto;42.772;13.294;1
+#IT;Trentino-Alto Adige
+Tione di Trento;46.035;10.727;33
+Transacqua;46.174;11.833;20
+Trambileno;45.869;11.073;12
+Campo di Trens;46.874;11.486;8
+Trodena;46.322;11.350;7
+Tres;46.322;11.097;6
+#IT;Tuscany
+Margine Coperta-Traversagna;43.880;10.757;67
+Chiassa-Tregozzano;43.513;11.891;18
+Ponte A Tressa;43.252;11.395;14
+Treggiaia;43.623;10.673;10
+Troghi;43.715;11.396;9
+Tre Berte;43.097;11.890;6
+Pian di San Bartolo-Trespiano;43.834;11.289;6
+Trequanda;43.187;11.668;5
+Tresana;44.254;9.913;1
+#IT;Umbria
+Trevi;42.878;12.749;49
+Passignano sul Trasimeno;43.190;12.135;45
+Tuoro sul Trasimeno;43.207;12.075;23
+Trestina;43.366;12.237;18
+San Martino in Trignano;42.741;12.668;16
+#IT;Veneto
+Trebaseleghe;45.593;12.044;79
+Quinto di Treviso;45.644;12.165;68
+Trissino;45.560;11.377;63
+Tregnago;45.514;11.164;36
+Monastier di Treviso;45.658;12.418;36
+Tribano;45.209;11.836;32
+Trichiana;46.081;12.141;22
+Trivignano;45.532;12.187;22
+Trevignano;45.737;12.067;22
+Treponti;45.367;11.709;20
+Trecenta;45.029;11.459;16
+Trevenzuolo;45.270;10.934;13
+Tremignon;45.521;11.806;12
+Cazzano di Tramigna;45.473;11.203;9
+Treschè Conca;45.839;11.429;5
+Facen-Travagola;46.029;11.863;5
+#JE;Trinity
+Trinity;49.234;-2.093;34
+#JM;Saint Thomas Parish
+Trinity Ville;17.961;-76.514;29
+#KH;Banteay Meanchey
+Boeung Trakoun;13.987;102.857;79
+#KH;Kampong Cham
+Stueng Trang;12.256;105.535;0
+#KH;Kampong Chhnang
+Trapeang Chan;12.472;104.410;59
+#KH;Kampot
+Trapeang Sala Khang Lech;10.717;104.600;43
+Trapeang Sala Khang Kaeut;10.704;104.620;41
+Phumĭ Trâpeăng Môntrei;10.696;104.577;20
+Kampong Trach;10.558;104.468;0
+#KH;Kandal
+Kouk Trab;11.405;104.846;55
+#KH;Kratie
+Phum Kaôh Trŭng;12.496;105.992;10
+#KH;Preah Sihanouk
+Bet Trang;10.607;103.622;41
+#KH;Prey Veng
+Kampong Trabaek;11.144;105.483;83
+#KH;Ratanakiri
+Saom Trak;13.709;107.406;7
+Trom;13.691;107.181;7
+#KH;Siem Reap
+Chob Ta Trav;13.626;103.817;42
+#KH;Svay Rieng
+Andoung Trabaek;11.580;105.765;59
+#KH;Takeo
+Tram Kak;11.012;104.676;0
+#KH;Ŏtâr Méanchey
+Trapeang Prasat;14.187;104.355;0
+#KN;Saint John Figtree
+Fig Tree;17.126;-62.603;29
+#KN;Trinity Palmetto Point
+Trinity;17.300;-62.776;17
+#KY;
+Tropical Gardens;19.291;-81.349;75
+Birch Tree Hill;19.385;-81.400;39
+#KZ;Kostanay
+Troyebratskiy;54.443;66.080;30
+#LI;Triesen
+Triesen;47.108;9.528;52
+#LI;Triesenberg
+Triesenberg;47.118;9.542;26
+#LT;Vilnius
+Trakai;54.638;24.934;55
+Senieji Trakai;54.609;24.980;15
+#LU;Clervaux
+Troisvierges;50.121;6.000;15
+#MD;Briceni
+Trebisăuţi;48.354;27.188;21
+#MD;Chișinău Municipality
+Truşeni;47.072;28.681;77
+#MD;Orhei
+Trebujeni;47.313;28.974;9
+#MG;Androy
+Tranovaho;-25.300;44.967;130
+#MK;Mogila
+Trnovci;41.251;21.330;7
+#MQ;Martinique
+Les Trois-Îlets;14.539;-61.034;57
+#MU;Pamplemousses
+Triolet;-20.058;57.550;244
+Trou aux Biches;-20.033;57.550;147
+#MU;Rivière du Rempart
+Espérance Trébuchet;-20.070;57.642;23
+#MX;Baja California
+Colonia Lomas de San Ramón (Triquis);30.702;-116.003;38
+Tres M (Pérez);32.502;-116.791;9
+Partido del Trabajo;32.477;-116.796;8
+Poblado Puente Treviño;32.595;-114.985;6
+Genaro Vázquez Sección Tres;32.438;-116.976;5
+#MX;Chiapas
+La Trinitaria;16.119;-92.052;90
+El Triunfo;16.202;-91.859;55
+Tres Picos;15.882;-93.529;44
+El Triunfo;15.350;-92.546;27
+El Triunfo de las Tres Maravillas;15.647;-92.156;13
+Tres Cerros;16.916;-92.473;12
+El Triunfo 1ra. Sección (Cardona);17.608;-93.233;11
+Cenobio Aguilar (La Trinidad);17.405;-92.319;10
+El Triunfo;14.991;-92.222;10
+Trinidad;15.038;-92.118;10
+Triunfo de Madero;16.773;-93.772;10
+San Antonio Tres Picos;17.324;-92.861;9
+El Triunfo;16.464;-93.752;9
+Yaltzi Tres Lagunas;16.300;-92.259;8
+El Triunfo;17.217;-93.054;7
+El Triunfo 2da. Sección;17.582;-93.267;7
+Triunfo Agrarista;16.855;-93.071;7
+El Porvenir Tres Picos;17.340;-92.868;6
+El Triunfo;16.675;-91.757;6
+La Gloria (La Tranca);16.304;-92.469;5
+#MX;Chihuahua
+Tres Álamos;30.825;-108.298;7
+#MX;Colima
+El Trapiche;19.278;-103.662;29
+#MX;Durango
+Transporte;25.636;-103.542;26
+El Troncón;23.493;-104.387;8
+#MX;Guanajuato
+Las Trojas;20.711;-100.781;14
+Ojo de Agua de la Trinidad;20.393;-100.632;14
+San José de Durán (Los Troncoso);21.063;-101.674;12
+La Trinidad;20.563;-100.784;11
+La Troja (El Chiflido);20.381;-101.684;9
+Las Trojes;21.555;-101.407;8
+San Diego de las Trasquilas;20.936;-100.394;8
+La Trinidad;20.911;-101.254;8
+La Trinidad;20.584;-101.487;7
+San José de Tránsito;20.931;-101.332;7
+Trojes de Paúl;20.322;-101.769;6
+#MX;Guerrero
+Tepecoacuilco de Trujano;18.287;-99.465;63
+Tres Palos;16.830;-99.778;50
+La Trinidad;17.073;-98.184;8
+Tres Cruces;17.017;-98.926;7
+Troncones;17.779;-101.720;7
+Trigomila;17.584;-99.126;7
+Las Trancas;17.706;-99.225;7
+#MX;Hidalgo
+La Trinidad;19.961;-98.708;11
+#MX;Jalisco
+Trejos;20.793;-103.194;14
+Santa María Transpontina;21.415;-102.257;14
+Trapiche de Abra;20.540;-103.820;13
+La Troje;21.731;-101.904;8
+Las Trojes;20.334;-103.329;7
+La Trinidad;20.675;-102.481;6
+#MX;Michoacán
+Tres Mezquites;20.262;-101.627;20
+Conjunto Habitacional el Trébol;19.767;-101.155;14
+Manzana de la Trinidad (La Junta);19.612;-100.312;9
+Ceibas de Trujillo;18.967;-100.634;8
+Tres Marías;19.703;-101.116;8
+El Tremesino;19.187;-100.440;7
+Las Trojes;19.884;-101.056;6
+Colonia del Triunfo (La Tepacua);19.818;-100.973;6
+J. Trinidad Regalado (La Colonia);20.029;-101.749;6
+San José de la Trinidad;19.773;-101.158;5
+#MX;Morelos
+Tres Marías;19.054;-99.244;62
+#MX;México
+Fraccionamiento la Trinidad;19.829;-99.083;102
+Transfiguración;19.577;-99.415;40
+La Trinidad;18.966;-99.581;38
+Tres Estrellas;19.587;-100.023;15
+Paraje Trejo (El Chaparral);19.406;-99.312;11
+La Trinidad;19.681;-99.172;11
+Ejido Tres Barrancas;19.336;-99.796;10
+Trojes;18.931;-100.277;9
+San Isidro las Trojes;19.433;-99.539;7
+La Trampa Grande;19.568;-100.171;6
+Ampliación los Potros (Tres Piedras);19.734;-99.238;6
+Unidad Familiar Confederación de Trabajadores Campesinos;19.777;-99.079;6
+Barrio de Trojes;19.633;-99.756;6
+Paraje Trigo Tenco;19.675;-99.119;5
+#MX;Nayarit
+El Trapichillo;21.574;-104.983;9
+Trigomil;21.394;-104.793;6
+#MX;Nuevo León
+Artemio Treviño;25.835;-100.143;18
+General Treviño;26.223;-99.485;10
+La Trinidad;24.099;-100.059;6
+#MX;Oaxaca
+Trinidad de Viguera;17.131;-96.750;46
+Ánimas Trujano;16.989;-96.714;35
+Sector H Tres;15.766;-96.147;28
+Trinidad Zaachila;16.921;-96.764;9
+Valerio Trujano;17.773;-96.980;9
+Trapiche Santa Cruz;16.762;-96.854;8
+Trinidad Ixtlán;17.267;-96.417;8
+La Trinidad;17.440;-95.549;7
+#MX;Puebla
+La Trinidad Chautenco;19.090;-98.264;39
+La Trinidad Tianguismanalco;18.894;-98.032;16
+Tronconal;18.805;-98.484;14
+Las Trancas;19.731;-97.576;10
+El Triunfo;19.226;-97.171;10
+La Trinidad;19.286;-97.214;9
+Tres Cabezas;19.881;-98.276;9
+El Triunfo;19.232;-97.037;8
+#MX;Querétaro
+La Trinidad;20.515;-99.963;18
+La Trinidad;20.633;-100.295;8
+Tres Lagunas;21.330;-99.205;6
+#MX;Quintana Roo
+Tres Garantías;18.193;-88.983;8
+#MX;San Luis Potosí
+Ahualulco del Sonido Trece;22.400;-101.166;45
+Jilim Tantocoy Tres;21.518;-98.990;7
+#MX;Sinaloa
+La Trinidad;25.733;-108.484;42
+Tres Garantías;25.885;-108.718;15
+Las Trancas;24.715;-107.742;8
+Las Tres Gotas de Agua;24.421;-107.329;7
+Campo Seco (Tres de Mayo);26.011;-108.827;5
+#MX;Sonora
+Trincheras;30.398;-111.531;12
+El Triunfo;28.845;-111.430;7
+Villa Tres Cruces;26.906;-109.668;7
+Mesa Tres Ríos;29.841;-108.712;6
+#MX;Tabasco
+El Triunfo;17.923;-91.171;56
+C-32 (Licenciado Francisco Trujillo Gurría);17.968;-93.501;39
+Transito Tular;18.338;-93.403;15
+Tres Bocas 1ra. Sección;17.932;-93.874;11
+Sur 2da. Sección (La Trinidad);18.170;-93.257;8
+La Trinidad;18.237;-93.073;8
+Azucena 3ra. Sección (El Triunfo);18.282;-93.686;7
+Francisco Trujillo Gurría;18.214;-93.191;7
+Carlos Greene 1ra. Sección Tres (Colonia el Limón);18.220;-93.456;6
+#MX;Tamaulipas
+Triunfo Número Dos;22.533;-98.885;9
+Tres de Mayo;22.407;-98.022;5
+#MX;Tlaxcala
+La Trinidad Tenexyecac;19.336;-98.315;29
+La Trinidad Chimalpa;19.329;-98.245;12
+#MX;Veracruz
+Tres Zapotes;18.467;-95.438;35
+Poblado Tres;18.290;-96.092;23
+El Triunfo;19.421;-97.220;19
+Trapiche del Rosario;19.543;-96.741;14
+Las Trancas;19.504;-96.864;11
+Trapiche Viejo;18.843;-96.946;11
+Tronconal;19.565;-96.863;10
+Troncones y Potrerillos;20.477;-97.472;8
+El Triunfo;19.070;-96.871;8
+Kilómetro Treinta y Tres (Paso Real);20.903;-97.594;7
+Las Truchas;19.786;-97.085;7
+Trapiche;21.369;-98.280;6
+Tres Aguas;19.121;-97.048;5
+#MX;Zacatecas
+Trancoso;22.736;-102.366;140
+Buenavista de Trujillo;23.151;-103.189;15
+Trujillo;23.159;-103.181;7
+Guadalupe de Trujillo;23.070;-103.198;6
+Trojes;22.821;-103.538;5
+Trinidad Norte;22.457;-101.517;5
+#MY;Sarawak
+Trusan;4.785;115.275;38
+#MY;Selangor
+Kampung Ulu Tris;2.668;101.668;28
+#NC;South Province
+Trianon;-22.287;166.449;29
+#NI;Estelí Department
+La Trinidad;12.969;-86.235;0
+#NL;Gelderland
+Tricht;51.891;5.268;18
+#NO;Buskerud
+Tranby;59.809;10.261;53
+Trøim;60.861;8.565;0
+#NO;Innlandet
+Tretten;61.314;10.301;9
+#NO;Nordland
+Trofors;65.533;13.406;8
+#NO;Telemark
+Treungen;59.021;8.520;0
+#PA;Herrera Province
+La Trinidad;7.916;-80.704;1
+#PA;Los Santos Province
+Tres Quebradas;7.840;-80.407;7
+Las Trancas;7.736;-80.373;2
+La Tronosa;7.436;-80.590;1
+#PA;Veraguas Province
+Tríbique;7.995;-81.315;7
+#PE;Amazonas
+Trita;-6.147;-78.013;8
+#PE;Arequipa
+El Triunfo ( El Cruce);-16.493;-71.853;64
+#PE;Cajamarca Department
+Trinidad;-7.349;-79.030;2
+#PE;Junin
+Tres de Diciembre;-12.110;-75.246;0
+#PE;Lambayeque
+La Traposa;-6.423;-79.574;8
+Tranca Sasape;-6.493;-79.939;7
+#PE;Lima region
+Trapiche;-11.720;-76.964;6
+#PE;Loreto
+Trompeteros;-3.814;-75.058;0
+#PE;San Martín Department
+Tres Unidos;-6.807;-76.229;0
+#PH;Calabarzon
+Tranca;14.118;121.057;24
+#PH;Central Luzon
+Doña Remedios Trinidad;15.000;121.083;35
+#PH;Central Visayas
+Trinidad;10.080;124.343;32
+#PH;Soccsksargen
+Tran;6.720;124.055;22
+#PH;Western Visayas
+Trapiche;10.684;122.432;115
+#PL;Greater Poland
+Trzemeszno;52.561;17.823;78
+Trzcinica;51.167;18.005;12
+#PL;Lesser Poland
+Trzemeśnia;49.828;20.022;22
+Trzebunia;49.791;19.847;21
+Trzciana;49.845;20.374;15
+Trąbki;49.962;20.142;12
+Trzyciąż;50.310;19.767;7
+Trute;49.492;19.968;6
+#PL;Lower Silesia
+Rejon ulicy Traugutta;51.102;17.048;206
+Trzebnica;51.311;17.063;122
+#PL;Lublin
+Trawniki;51.136;22.998;29
+Trzebieszów;51.990;22.555;17
+Trzeszczany;50.821;23.737;7
+Godziszów Trzeci;50.744;22.515;6
+Trzydnik Duży;50.849;22.134;4
+#PL;Lubusz
+Trzciel;52.365;15.873;23
+Trzebiel;51.635;14.816;14
+Trzebiechów;52.021;15.736;9
+Trzebiszewo;52.628;15.400;6
+#PL;Mazovia
+Trąbki;51.948;21.599;21
+Trablice;51.352;21.129;14
+Truskaw;52.301;20.782;14
+Troszyn;53.031;21.731;7
+Trojanów;51.692;21.811;7
+#PL;Podlasie
+Trzcianne;53.346;22.683;6
+#PL;Pomerania
+Trąbki Wielkie;54.171;18.540;14
+Trzebielino;54.200;17.087;7
+#PL;Silesia
+Truskolasy;50.867;18.827;20
+Trzebinia;49.650;19.223;17
+Tresna;49.737;19.208;7
+#PL;Subcarpathia
+Trzebownisko;50.078;22.037;31
+Trzcinica;49.743;21.418;24
+Trzciana;50.072;21.838;23
+Tryńcza;50.161;22.550;13
+Trzciana;50.308;21.337;13
+Trześń;50.224;21.673;7
+#PL;West Pomerania
+Trzebiatów;54.061;15.265;103
+Trzebież;53.660;14.516;25
+Trzcińsko Zdrój;52.965;14.607;25
+Troszyn;52.771;14.560;6
+Trzcinna;52.882;15.011;5
+#PT;Beja
+Trigaches;38.091;-7.972;6
+#PT;Coimbra
+Travanca;40.324;-8.187;11
+#PT;Guarda
+Trancoso;40.783;-7.350;0
+#PT;Santarém
+Tramagal;39.450;-8.250;38
+#PT;Setúbal
+Trafaria;38.672;-9.233;56
+#PT;Viseu
+Treixedo;40.432;-8.094;11
+Trevões;41.081;-7.435;5
+#PY;Guairá
+Colonia Mauricio José Troche;-25.567;-56.283;24
+#PY;Itapúa
+Trinidad;-27.131;-55.706;28
+#RE;Reunion
+Les Trois-Bassins;-21.100;55.300;71
+#RO;Bacău County
+Târgu Trotuş;46.267;26.667;53
+Traian;46.633;27.033;47
+#RO;Bihor County
+Tria;47.233;22.266;5
+#RO;Botoșani County
+Truşeşti;47.767;27.017;57
+#RO;Brăila County
+Traian;45.183;27.733;37
+#RO;Buzău County
+Tronari;45.219;26.438;10
+#RO;Cluj County
+Tritenii de Jos;46.583;24.000;50
+Tritenii de Sus;46.605;23.998;13
+#RO;Constanța County
+Valu lui Traian;44.167;28.467;87
+#RO;Dolj
+Castrele Traiane;44.229;23.139;13
+#RO;Giurgiu County
+Trestieni;44.504;25.758;27
+#RO;Gorj County
+Trestioara;44.780;23.180;5
+#RO;Harghita County
+Izvorul Trotușului;46.483;25.942;7
+#RO;Ialomița County
+Traian;44.764;27.343;32
+#RO;Iași County
+Trifeşti;47.450;27.517;52
+#RO;Maramureş
+Trestia;47.565;23.794;7
+#RO;Mehedinți County
+Traian;44.460;22.858;8
+#RO;Mureș County
+Trei Sate;46.476;24.899;12
+Troița;46.484;24.770;9
+#RO;Neamț County
+Trifeşti;46.917;26.817;50
+Traian;46.833;26.577;11
+Traian;46.991;26.904;10
+#RO;Olt
+Traian;44.017;24.450;34
+#RO;Prahova
+Trăisteni;45.339;25.728;27
+Trenu;45.185;26.270;7
+Trestioara;45.142;25.946;6
+#RO;Satu Mare County
+Trip;47.925;23.376;14
+#RO;Sălaj County
+Treznea;47.100;23.117;10
+#RO;Teleorman County
+Troianul;44.000;25.000;35
+Trivalea-Moşteni;44.267;25.233;34
+Talpa-Trivalea;44.283;25.283;23
+Traian;43.767;25.000;22
+#RO;Timiș County
+Traian Vuia;45.800;22.067;22
+#RO;Tulcea County
+Traian;45.029;28.235;13
+#RO;Vaslui County
+Trestiana;46.200;27.650;12
+#RO;Vâlcea County
+Troian;45.079;24.349;6
+#RS;Central Serbia
+Tršić;44.495;19.265;12
+Trgovište;42.364;22.082;0
+Crna Trava;42.810;22.299;0
+#RU;Altai Krai
+Troitskoye;52.983;84.680;109
+#RU;Astrakhan Oblast
+Trudfront;45.935;47.669;27
+#RU;Belgorod Oblast
+Troitskiy;51.359;37.525;62
+#RU;Bryansk Oblast
+Trostan’;52.526;32.015;8
+#RU;Kalmykiya Republic
+Troitskoye;46.413;44.258;100
+#RU;Khabarovsk
+Troitskoye;49.441;136.548;0
+#RU;Komi
+Troitsko-Pechorsk;62.719;56.172;84
+#RU;Krasnodar Krai
+Trudobelikovskiy;45.269;38.154;90
+Troitskaya;45.135;38.125;65
+#RU;Kuzbass
+Trudarmeyskiy;54.132;86.410;47
+#RU;Moscow Oblast
+Troitskoye;55.300;38.533;45
+Troshkovo;55.602;38.412;7
+#RU;North Ossetia–Alania
+Troitskoye;43.762;44.684;40
+#RU;Omsk Oblast
+Troitsk;55.701;72.234;39
+#RU;Oryol oblast
+Trosna;52.445;35.780;26
+#RU;Perm Krai
+Troyel’ga;57.464;56.536;26
+#RU;Sakhalin Oblast
+Troitskoye;46.920;142.638;32
+#RU;Stavropol Kray
+Trunovskoye;45.488;42.136;65
+#RU;Sverdlovsk Oblast
+Troitskiy;57.060;63.748;111
+Tretiy Severnyy;60.209;59.961;21
+#RU;Tver Oblast
+Trud;57.610;33.964;7
+#SE;Halland
+Träslövsläge;57.054;12.279;20
+Trönninge;56.617;12.933;16
+Trönninge;57.145;12.293;8
+Trönningenäs;57.138;12.226;7
+#SE;Jönköping
+Tranås;58.037;14.978;146
+#SE;Kalmar
+Trekanten;56.700;16.117;16
+#SE;Kronoberg
+Traryd;56.579;13.749;7
+#SE;Södermanland
+Trosa;58.896;17.548;58
+#SE;Västra Götaland
+Tranemo;57.483;13.350;32
+#SG;
+One Tree Hill;1.302;103.827;23
+#SH;Saint Helena
+Half Tree Hollow;-15.937;-5.720;10
+#SI;Municipality of Sveta Trojica v Slovenskih Goricah
+Sv. Trojica v Slov. Goricah;46.577;15.877;8
+#SI;Municipality of Tišina
+Tropovci;46.654;16.103;5
+#SI;Municipality of Trnovska Vas
+Trnovska Vas;46.520;15.887;4
+#SI;Municipality of Trzin
+Trzin;46.136;14.562;39
+#SI;Municipality of Tržič
+Tržič;46.364;14.310;37
+Bistrica pri Tržiču;46.355;14.292;30
+#SI;Municipality of Črenšovci
+Trnje;46.587;16.308;6
+#SI;Municipality of Šenčur
+Trboje;46.200;14.417;7
+#SI;Trebnje
+Trebnje;45.904;15.022;35
+#SI;Urban Municipality of Celje
+Trnovlje pri Celju;46.257;15.295;12
+#SI;Urban Municipality of Maribor
+Trčova;46.542;15.719;7
+#SK;Košice Region
+Trhovište;48.698;21.805;21
+Trnava pri Laborci;48.818;21.932;6
+#SK;Nitra Region
+Trnovec nad Váhom;48.149;17.931;27
+#SK;Trenčín Region
+Trenčianske Teplice;48.911;18.167;39
+Trenčianska Turná;48.851;18.020;35
+Trenčianske Stankovce;48.840;17.985;34
+Trenčianske Jastrabie;48.801;18.109;12
+#SK;Trnava Region
+Trstice;48.014;17.808;39
+Trhová Hradská;47.990;17.761;22
+Bohdanovce nad Trnavou;48.430;17.545;15
+Trstín;48.527;17.466;14
+Trebatice;48.597;17.752;13
+Trnávka;48.014;17.405;6
+#SK;Žilina Region
+Trstená;49.361;19.612;70
+Liptovský Trnovec;49.120;19.547;6
+#ST;São Tomé Island
+Trindade;0.297;6.681;0
+#SV;San Miguel Department
+El Tránsito;13.350;-88.350;95
+#SY;Hama
+Tremseh;35.272;36.504;69
+#TH;Phitsanulok
+Chat Trakan;17.276;100.600;46
+#TH;Ubon Ratchathani
+Trakan Phut Phon;15.612;105.021;0
+#TH;Uttaradit
+Tron;17.482;100.113;0
+#UA;Crimea
+Trudovoye;44.991;34.203;22
+Trudovoye;45.238;33.758;14
+Trekhprudnoye;44.900;34.025;9
+Trudolyubovka;45.217;35.152;6
+Trudolyubovka;44.787;33.994;5
+#UA;Dnipropetrovsk
+Nyva Trudova;47.731;33.622;40
+Troitske;48.410;35.868;0
+#UA;Donetsk
+Trudivskyi;47.947;37.558;160
+Troitsko-Khartsyzk;47.968;38.271;9
+#UA;Kharkiv
+Kharkiv Tractor Plant Microdistrict;49.943;36.370;1310
+#UA;Kherson
+Tryfonivka;47.255;33.513;8
+#UA;Kyiv City
+Vyhurivshchyna-Troyeshchyna;50.511;30.603;2400
+Troyeshchyna;50.520;30.587;36
+#UA;Kyiv Oblast
+Trebukhiv;50.484;30.903;62
+Trypillia;50.118;30.781;30
+#UA;Luhansk
+Troitske;49.912;38.284;71
+Tryokhizbenka;48.757;38.965;21
+#UA;Lviv
+Trukhaniv;49.058;23.641;18
+Trostianets;49.550;24.007;0
+#UA;Mykolaiv
+Tryduby;48.076;30.413;22
+Trykraty;47.717;31.406;20
+Troyitske;47.335;31.738;15
+Troyitsko-Safonove;47.676;32.866;13
+Trykhaty;47.140;31.821;11
+Trykratne;47.700;31.307;8
+#UA;Odesa
+Troyitske;46.542;30.023;52
+Novi Troyany;45.943;28.859;42
+Troyitske;47.639;30.290;23
+Stari Troyany;45.673;29.179;22
+Troiandove;46.894;30.858;16
+Trudove;45.619;29.398;15
+Trapivka;45.794;29.699;11
+#UA;Poltava
+Tretiy Zanasyp;49.081;33.455;50
+Velykyi Trostianets;49.498;34.537;11
+Troitske;49.368;33.534;8
+Trubaitsi;49.697;33.327;7
+Trudoliub;49.994;33.537;5
+#UA;Ternopil
+Trybukhivtsi;49.046;25.447;16
+#UA;Vinnytsia
+Trostyanets;48.509;29.227;76
+#UA;Volyn
+Troianivka;51.336;25.285;9
+#UA;Zakarpattia
+Trosnyk;48.095;22.949;22
+#UA;Zaporizhzhia
+Tretiy Mikrorayon;47.576;35.362;16
+Troyitske;47.056;36.866;8
+Trudove;46.956;35.167;7
+#US;Alabama
+Trinity;34.607;-87.088;22
+Trafford;33.818;-86.743;6
+Triana;34.586;-86.733;5
+#US;Arizona
+Swift Trail Junction;32.730;-109.714;29
+#US;Arkansas
+Trumann;35.674;-90.507;71
+Marked Tree;35.533;-90.421;25
+Traskwood;34.449;-92.654;5
+#US;California
+Joshua Tree;34.135;-116.313;74
+Auburn Lake Trails;38.914;-120.952;34
+Trabuco Canyon;33.663;-117.590;30
+Seven Trees;37.286;-121.839;18
+Patterson Tract;36.380;-119.296;18
+Tranquillity;36.649;-120.253;8
+Hidden Trails;33.139;-117.023;8
+Traver;36.455;-119.485;7
+#US;Colorado
+Lone Tree;39.552;-104.886;132
+Trinidad;37.169;-104.501;82
+Deer Trail;39.615;-104.044;6
+#US;District of Columbia
+Colorado Triangle;38.956;-77.033;118
+#US;Florida
+Trinity;28.181;-82.682;109
+Treasure Island;27.769;-82.769;69
+Trenton;29.613;-82.818;21
+#US;Georgia
+Trenton;34.872;-85.509;22
+Trion;34.544;-85.311;18
+#US;Idaho
+Troy;46.737;-116.770;9
+#US;Illinois
+Troy;38.729;-89.883;100
+Trenton;38.606;-89.682;27
+Tremont;40.528;-89.493;22
+Trout Valley;42.198;-88.253;5
+#US;Indiana
+Trail Creek;41.698;-86.859;20
+Tri-Lakes;41.246;-85.442;14
+Trafalgar;39.416;-86.151;12
+#US;Iowa
+Traer;42.194;-92.465;17
+Lone Tree;41.488;-91.426;14
+Tripoli;42.808;-92.258;13
+Treynor;41.233;-95.613;10
+#US;Kansas
+Troy;39.783;-95.090;10
+Tribune;38.470;-101.753;8
+#US;Maine
+Tremont;44.254;-68.351;16
+Trenton;44.439;-68.370;14
+Troy;44.665;-69.241;10
+#US;Maryland
+Travilah;39.069;-77.263;122
+Trappe;38.658;-76.058;10
+Trial;39.223;-76.753;10
+Tremont;39.283;-76.694;9
+#US;Massachusetts
+Truro;41.993;-70.050;21
+#US;Michigan
+Troy;42.606;-83.150;833
+Trowbridge Park;46.557;-87.437;22
+#US;Minnesota
+Tracy;44.233;-95.619;21
+Truman;43.828;-94.437;11
+Trimont;43.762;-94.707;7
+#US;Missouri
+Troy;38.979;-90.981;115
+Trenton;40.079;-93.617;59
+Truesdale;38.812;-91.130;7
+Birch Tree;36.991;-91.493;7
+Trimble;39.471;-94.565;6
+#US;Montana
+Troy;48.463;-115.890;9
+Trego;48.705;-114.869;5
+#US;Nebraska
+Trenton;40.176;-101.013;6
+Tryon;41.553;-100.958;2
+#US;New Hampshire
+Troy;42.824;-72.181;12
+#US;New Jersey
+Golden Triangle;39.928;-75.039;41
+#US;New Mexico
+Truth or Consequences;33.128;-107.253;61
+Truchas;36.044;-105.812;6
+#US;New York
+East Tremont;40.845;-73.891;229
+Tremont;40.850;-73.906;229
+Tribeca;40.715;-74.009;78
+Trumansburg;42.542;-76.666;18
+Tribes Hill;42.955;-74.285;10
+#US;North Carolina
+Trinity;35.895;-79.991;67
+Trent Woods;35.082;-77.086;42
+Troy;35.358;-79.894;34
+Troutman;35.701;-80.888;25
+Tryon;35.340;-81.322;17
+Tryon;35.208;-82.238;16
+Trenton;35.067;-77.353;3
+#US;Ohio
+Trenton;39.481;-84.458;123
+Beechwood Trails;40.024;-82.651;30
+#US;Oklahoma
+Cherry Tree;35.741;-94.643;9
+Tryon;35.870;-96.964;5
+#US;Oregon
+Tri-City;42.985;-123.312;39
+Trail;42.648;-122.811;7
+#US;Pennsylvania
+Trooper;40.150;-75.402;57
+Green Tree;40.412;-80.046;50
+Treasure Lake;41.173;-78.716;39
+Trappe;40.199;-75.476;36
+Trevose;40.146;-74.985;36
+Trafford;40.386;-79.759;31
+Towamensing Trails;41.008;-75.585;23
+Susquehanna Trails;39.759;-76.368;23
+Trucksville;41.304;-75.932;22
+Trexlertown;40.548;-75.606;20
+Trainer;39.828;-75.414;18
+Trevorton;40.781;-76.673;18
+Tremont;40.628;-76.387;17
+Troy;40.915;-78.216;15
+Troy;41.786;-76.788;13
+Trumbauersville;40.411;-75.378;10
+New Tripoli;40.681;-75.752;9
+Tresckow;40.913;-75.967;9
+Port Trevorton;40.707;-76.866;8
+#US;South Carolina
+Travelers Rest;34.968;-82.443;50
+#US;South Dakota
+Tripp;43.226;-97.966;6
+#US;Tennessee
+Trenton;35.981;-88.941;41
+Tracy City;35.260;-85.736;14
+Troy;36.339;-89.164;13
+Trezevant;36.011;-88.623;8
+Trimble;36.203;-89.191;6
+#US;Texas
+Trophy Club;32.998;-97.184;118
+Oak Trail Shores;32.489;-97.834;28
+Trinity;30.945;-95.376;28
+Travis Ranch;32.804;-96.473;26
+Troup;32.145;-95.121;20
+Troy;31.207;-97.303;18
+Trinidad;32.144;-96.091;9
+Trenton;33.431;-96.339;6
+#US;Utah
+Tremonton;41.712;-112.166;82
+Tropic;37.625;-112.082;5
+Trenton;41.918;-111.942;5
+#US;Vermont
+North Troy;44.994;-72.400;6
+#US;Virginia
+Triangle;38.547;-77.337;82
+#US;Washington
+Bangor Trident Base;47.723;-122.714;61
+Tracyton;47.609;-122.655;52
+Trentwood;47.697;-117.211;44
+Trout Lake;45.997;-121.528;6
+#US;West Virginia
+Triadelphia;40.053;-80.628;8
+#US;Wisconsin
+East Troy;42.785;-88.405;43
+Trempealeau;44.006;-91.442;16
+#UY;Rivera Department
+Tranqueras;-31.200;-55.750;72
+#VN;An Giang
+Tri Tôn;10.420;105.001;0
+#VN;Ca Mau
+Thị Trấn Gành Hào;9.032;105.421;0
+Thị Trấn Ngan Dừa;9.567;105.450;0
+Thị Trấn Phước Long;9.438;105.462;0
+Thị Trấn Giá Rai;9.238;105.455;0
+Thị Trấn Hòa Bình;9.285;105.629;0
+#VN;Cao Bằng Province
+Thị Trấn Đông Khê;22.429;106.432;91
+Thị Trấn Nguyên Bình;22.650;105.960;66
+Thị Trấn Tĩnh Túc;22.654;105.885;58
+Thị Trấn Bảo Lạc;22.949;105.680;48
+Thị Trấn Xuân Hoà;22.902;106.077;45
+Thị Trấn Tà Lùng;22.498;106.567;0
+Thị Trấn Quảng Uyên;22.695;106.442;0
+Thị Trấn Thanh Nhật;22.687;106.670;0
+Thị Trấn Thông Nông;22.784;105.983;0
+Thị Trấn Hùng Quốc;22.829;106.323;0
+#VN;Da Nang City
+Tra Que Vegetable Village;15.902;108.339;100
+Trà My;15.340;108.221;66
+Tr'Hy;15.796;107.366;11
+#VN;Dong Nai
+Nhơn Trạch;10.723;106.883;0
+#VN;Hanoi
+Triều Khúc;20.981;105.802;120
+Trại Khoai;21.132;105.345;118
+Trôi;21.070;105.706;0
+#VN;Ho Chi Minh City (HCMC)
+Thị Trấn Long Điền;10.486;107.212;0
+Thị Trấn Phú Mỹ;10.604;107.054;0
+#VN;Hà Tĩnh Province
+Kim Song Trường;18.463;105.687;89
+Trường Sơn;18.383;105.733;88
+Phúc Trạch;18.133;105.767;56
+Trung Lộc;18.424;105.732;43
+Trường Lộc;18.466;105.693;25
+#VN;Hưng Yên Province
+Trần Cao;20.730;106.180;0
+#VN;Lai Châu Province
+Thị Trấn Sìn Hồ;22.366;103.234;56
+Thị Trấn Mường Tè;22.381;102.820;0
+#VN;Lao Cai
+Thị Trấn Yên Bình;21.726;104.963;123
+Thị Trấn Mường Khương;22.761;104.122;97
+Thị Trấn Phố Ràng;22.234;104.476;89
+Thị Trấn Khánh Yên;22.089;104.251;66
+Nông Trường Trần Phú;21.482;104.729;51
+Thị Trấn Trạm Tấu;21.467;104.380;29
+Thị Trấn Yên Thế;22.111;104.767;0
+#VN;Lạng Sơn Province
+Thị Trấn Na Sầm;22.056;106.615;141
+Thị Trấn Đồng Đăng;21.951;106.698;89
+Thị Trấn Cao Lộc;21.866;106.768;87
+#VN;Ninh Binh
+Thị Trấn Bình Minh;19.991;106.063;90
+Xuân Trường;20.292;106.333;0
+#VN;Phu Tho
+Xuân Trùng;21.058;105.284;115
+Hàng Trạm;20.395;105.622;115
+Tú Trưng;21.199;105.533;75
+Thị Trấn Thanh Hà;20.595;105.679;72
+#VN;Quang Ngai
+Trà Bồng;15.256;108.517;0
+#VN;Quảng Ninh
+Thị Trấn Bình Liêu;21.524;107.398;133
+Thị Trấn Cái Rồng;21.071;107.421;66
+Trới;21.031;106.991;0
+#VN;Thai Nguyen
+Thị Trấn Ba Hàng;21.415;105.873;130
+Thị Trấn Đình Cả;21.752;106.075;38
+#VN;Thanh Hóa Province
+Trương Xá Nội;19.917;105.917;48
+Triệu Sơn;19.819;105.604;0
+Hà Trung;20.013;105.853;0
+#VN;Thừa Thiên Huế Province
+Trung Sơn;16.325;107.161;33
+#VN;Tuyen Quang
+Thị Trấn Na Hang;22.349;105.382;109
+Thị Trấn Tân Yên;22.066;105.034;88
+Thị Trấn Yên Minh;23.118;105.142;81
+Thị Trấn Đồng Văn;23.278;105.363;79
+Thị Trấn Mèo Vạc;23.164;105.410;68
+Thị Trấn Vĩnh Tuy;22.274;104.891;56
+Thị Trấn Phố Bảng;23.254;105.184;28
+Thị Trấn Tam Sơn;23.067;104.989;0
+Thị Trấn Vị Xuyên;22.668;104.982;0
+Thị Trấn Việt Lâm;22.625;104.960;0
+Thị Trấn Vinh Quang;22.741;104.680;0
+Thị Trấn Vĩnh Lộc;22.144;105.272;0
+#VN;Vinh Long
+Trà Ôn;9.963;105.922;0
+Trà Cú;9.698;106.258;0
+Giồng Trôm;10.150;106.506;0
+#VN;Điện Biên Province
+Thị Trấn Tủa Chùa;21.858;103.343;0
+Thị Trấn Điện Biên;21.260;103.034;0
+Thị Trấn Tuần Giáo;21.590;103.422;0
+#YT;Koungou
+Trévani;-12.734;45.199;40
+#ZA;Free State
+Trompsburg;-30.034;25.780;64
+#ZA;KwaZulu-Natal
+Trust Feed;-29.400;30.543;69
+#ZA;Limpopo
+Louis Trichardt Airforce Base;-23.153;29.704;13
+#ZA;Mpumalanga
+Ngema Tribal Trust;-27.073;30.542;56
+
+trnava;Tirana;AL
+trimontium;Plovdiv;BG
+trysyna;Teresina;BR
+trzynh;Teresina;BR
+trau thanh;Zoucheng;CN
+trung ve;Zhongwei;CN
+trinh chau;Zhengzhou;CN
+trieu khanh;Zhaoqing;CN
+tram giang;Zhanjiang;CN
+truong dich;Zhangye;CN
+truy bac;Zibo;CN
+truong tri;Changzhi;CN
+truong gia gioi;Zhangjiajie;CN
+tru chau;Chuzhou;CN
+trung khanh;Chongqing;CN
+trieu chau;Chaozhou;CN
+truong sa;Changsha;CN
+truong gia khau;Zhangjiakou;CN
+truong xuan;Changchun;CN
+trung son;Zhongshan;CN
+tremonia;Dortmund;DE
+trkw;Turku;FI
+triphelis;Tbilisi;GE
+trivandrum;Thiruvananthapuram;IN
+tribanadrama;Thiruvananthapuram;IN
+tribendrama;Thiruvananthapuram;IN
+trywandrwm;Thiruvananthapuram;IN
+trywwndrwm;Thiruvananthapuram;IN
+trichur;Thrissur;IN
+trwpty;Tirupati;IN
+trwnlwyly;Tirunelveli;IN
+trichinapalli;Tiruchirappalli;IN
+trichinopoli;Tiruchirappalli;IN
+trichinopoly;Tiruchirappalli;IN
+trichy;Tiruchirappalli;IN
+trinchinopoly;Tiruchirappalli;IN
+tricimalaidurgam;Tiruchirappalli;IN
+trwchraply;Tiruchirappalli;IN
+triest;Trieste;IT
+trieszt;Trieste;IT
+trst;Trieste;IT
+tryest;Trieste;IT
+tri xe s te;Trieste;IT
+tri esta;Trieste;IT
+tri este;Trieste;IT
+triyesrre;Trieste;IT
+triyeste;Trieste;IT
+trysth;Trieste;IT
+tryysty;Trieste;IT
+treaty port;Namp’o;KP
+traz;Taraz;KZ
+trkstan;Turkistan;KZ
+trablous;Tripoli;LB
+trablussam;Tripoli;LB
+tripol;Tripoli;LB
+tripuli;Tripoli;LB
+trypali;Tripoli;LB
+trypolis;Tripoli;LB
+trabls;Tripoli;LB
+trippeali;Tripoli;LB
+trypwly;Tripoli;LB
+trables;Tripoli;LY
+trablus;Tripoli;LY
+triboli;Tripoli;LY
+tripili;Tripoli;LY
+tripol;Tripoli;LY
+tripo i;Tripoli;LY
+tripul;Tripoli;LY
+trypali;Tripoli;LY
+trypolis;Tripoli;LY
+trabls;Tripoli;LY
+trippeali;Tripoli;LY
+trypwly;Tripoli;LY
+trengganu;Kuala Terengganu;MY
+tringano;Kuala Terengganu;MY
+tringganu;Kuala Terengganu;MY
+traiectum ad rhenum;Utrecht;NL
+troandin;Trondheim;NO
+trondhjem;Trondheim;NO
+trondkhajm;Trondheim;NO
+trondkhejm;Trondheim;NO
+trongejm;Trondheim;NO
+tronheima;Trondheim;NO
+tronkhejm;Trondheim;NO
+trontchaim;Trondheim;NO
+truondheims;Trondheim;NO
+tronad ehima;Trondheim;NO
+troneim;Trondheim;NO
+trwndhaym;Trondheim;NO
+trwndhyym;Trondheim;NO
+troxillo;Trujillo;PE
+truchiljas;Trujillo;PE
+truhillu;Trujillo;PE
+trukhijo;Trujillo;PE
+trukhil jo;Trujillo;PE
+trukhil o;Trujillo;PE
+trukhiljo;Trujillo;PE
+trukhillo;Trujillo;PE
+trujilo;Trujillo;PE
+trwhyw;Trujillo;PE
+trwkhyw;Trujillo;PE
+trgw mwrs;Târgu Mureş;RO
+trtws;Ţarţūs;SY
+trkman abad;Türkmenabat;TM
+trkmn abad;Türkmenabat;TM
+trkmynabat;Türkmenabat;TM
+trsws;Tarsus;TR
+trapesonda;Trabzon;TR
+trapezonte;Trabzon;TR
+trapezounta;Trabzon;TR
+trapezund;Trabzon;TR
+trapezunt;Trabzon;TR
+trapezus;Trabzon;TR
+trapisonda;Trabzon;TR
+trapizon;Trabzon;TR
+trebisonda;Trabzon;TR
+trebizond;Trabzon;TR
+trabajana;Trabzon;TR
+trabzwn;Trabzon;TR
+trbzwn;Trabzon;TR
+trebizona;Trabzon;TR
+truc bac;Zhubei;TW
+troeshhina;Vyhurivshchyna-Troyeshchyna;UA
+troieshchyna;Vyhurivshchyna-Troyeshchyna;UA
+trnwbl;Ternopil;UA
+trnwpwl;Ternopil;UA
+tramount;Boston;US
+tremont;Boston;US
+trimountain;Boston;US
+tri sities;Tri-Cities;US
+trije steden;Tri-Cities;US
+trmrw;Turmero;VE
+tref y penrhyn;Cape Town;ZA

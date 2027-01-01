@@ -1,0 +1,15 @@
+#CZ;Central Bohemia
+Cvrčovice;50.180;14.155;6
+#CZ;Liberec Region
+Cvikov;50.777;14.633;45
+Kunratice u Cvikova;50.768;14.680;6
+#CZ;South Moravian
+Cvrčovice;48.994;16.514;6
+#HR;Zagreb County
+Cvetković;45.651;15.652;5
+#MK;Studenichani
+Cvetovo;41.858;21.410;6
+#SI;Ljutomer
+Cven;46.547;16.219;6
+
+cver;Tver;RU

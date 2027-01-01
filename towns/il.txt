@@ -1,0 +1,479 @@
+#AS;Western District
+Ili‘ili;-14.352;-170.747;31
+#AT;Burgenland
+Illmitz;47.761;16.800;23
+#AT;Carinthia
+Illitsch;46.539;13.867;0
+#AT;Styria
+Ilz;47.086;15.927;12
+Nestelbach im Ilztal;47.093;15.879;6
+Sankt Ilgen;47.550;15.167;2
+#AU;New South Wales
+Illawong;-34.000;151.033;72
+Lake Illawarra;-34.547;150.856;31
+Iluka;-29.401;153.351;20
+#AU;Northern Territory
+Ilparpa;-23.752;133.818;6
+#AU;Queensland
+Ilkley;-26.731;152.998;8
+#AU;Western Australia
+Iluka;-31.736;115.731;52
+#BA;Federation of B&H
+Ilijaš;43.951;18.271;59
+Ilići;43.348;17.768;37
+#BA;Srpska
+Pečeneg Ilova;44.968;17.701;13
+#BR;Minas Gerais
+Ilicínea;-20.936;-45.833;127
+#BR;Piauí
+Ilha Grande;-2.852;-41.817;93
+#BR;Rio Grande do Sul
+Ilópolis;-28.927;-52.124;42
+#BR;Sergipe
+Ilha das Flores;-10.436;-36.540;83
+#BR;São Paulo
+Ilha Comprida;-24.741;-47.540;134
+#BY;Minsk
+Iĺja;54.417;27.296;18
+#CA;Manitoba
+Ile des Chênes;49.711;-96.989;15
+#CA;New Brunswick
+Île-de-Lamèque;47.847;-64.596;56
+#CA;Ontario
+Ilderton;43.079;-81.381;22
+#CA;Quebec
+Ile-des-Soeurs;45.460;-73.548;205
+Saint-Aimé-du-Lac-des-Îles;46.406;-75.511;8
+#CH;Grisons
+Ilanz;46.774;9.205;23
+#CH;Schwyz
+Illgau;46.988;8.725;8
+#CH;Zurich
+Illnau;47.411;8.721;30
+Illnau / Unter-Illnau;47.408;8.726;20
+Illnau / Ober-Illnau;47.415;8.716;10
+#CO;Nariño
+Iles;0.970;-77.521;19
+#CV;Mosteiros
+Ribeira Ilhéu;15.037;-24.377;6
+#DE;Baden-Wurttemberg
+Ilsfeld;49.055;9.246;82
+Ilvesheim;49.474;8.567;77
+Illingen;48.956;8.925;72
+Ilshofen;49.170;9.918;61
+Illerrieden;48.270;10.052;33
+Illmensee;47.862;9.372;20
+Kirchberg an der Iller;48.133;10.083;19
+Dettingen an der Iller;48.100;10.117;0
+#DE;Bavaria
+Ilmmünster;48.483;11.500;22
+Illschwang;49.450;11.683;21
+Illesheim;49.480;10.382;8
+#DE;Lower Saxony
+Ilsede;52.263;10.199;122
+#DE;Rheinland-Pfalz
+Ilbesheim;49.183;8.054;12
+Illerich;50.200;7.183;8
+Ilbesheim;49.690;8.075;5
+Stockhausen-Illfurth;50.647;7.987;5
+#DE;Saxony-Anhalt
+Ilsenburg;51.867;10.678;63
+Ilberstedt;51.800;11.667;12
+#DE;Thuringia
+Ilfeld;51.576;10.785;31
+#DZ;Illizi
+Illizi;26.483;8.467;130
+#EC;Chimborazo Province
+Ilapo;-1.542;-78.587;0
+#EC;Imbabura
+San Juan de Ilumán;0.273;-78.234;0
+#EE;Tartu
+Ilmatsalu;58.386;26.547;5
+#ES;Andalusia
+Illora;37.288;-3.881;104
+Illar;36.986;-2.639;4
+#ES;Aragon
+Illueca;41.538;-1.627;34
+Ilche;41.957;0.057;3
+#ES;Asturias
+Illas;43.497;-5.975;10
+Illano;43.334;-6.866;6
+#ES;Castille and León
+San Ildefonso;40.902;-4.007;54
+#ES;Castille-La Mancha
+Illana;40.184;-2.909;8
+Illán de Vacas;39.971;-4.557;0
+#ES;Galicia
+Illa de Arousa;42.564;-8.873;50
+#FI;North Karelia
+Ilomantsi;62.672;30.933;43
+#FI;South Ostrobothnia
+Ilmajoki;62.733;22.567;125
+#FI;Southwest Finland
+Ilpoinen;60.423;22.285;29
+#FI;Uusimaa
+Ilola;60.327;25.013;49
+#FR;Auvergne-Rhône-Alpes
+Saint-Illide;45.062;2.315;7
+Illiat;46.189;4.884;5
+#FR;Brittany
+Montreuil-sur-Ille;48.308;-1.669;17
+Saint-Médard-sur-Ille;48.273;-1.660;12
+Chasné-sur-Illet;48.240;-1.564;12
+Saint-Germain-sur-Ille;48.250;-1.658;8
+Illifaut;48.146;-2.349;7
+Île-Tudy;47.846;-4.168;7
+Île-aux-Moines;47.596;-2.844;6
+#FR;Grand Est
+Illange;49.326;6.180;22
+Illfurth;47.674;7.266;20
+Illhaeusern;48.184;7.433;7
+#FR;Hauts-de-France
+Illies;50.561;2.830;13
+#FR;New Aquitaine
+Illats;44.598;-0.373;12
+#FR;Normandy
+Illeville-sur-Montfort;49.326;0.726;7
+#FR;Occitanie
+Ille-sur-Têt;42.671;2.621;55
+Maureillas-las-Illas;42.490;2.808;25
+#GB;England
+Ilkley;53.924;-1.823;148
+Ilfracombe;51.209;-4.113;110
+Ilminster;50.927;-2.910;58
+Ilchester;51.006;-2.680;22
+Ilton;50.954;-2.925;7
+Ilmington;52.089;-1.691;7
+East Ilsley;51.527;-1.291;5
+West Ilsley;51.540;-1.324;3
+#GL;Avannaata
+Ilulissat;69.220;-51.099;44
+#GR;Central Macedonia
+Profítis Ilías;40.814;22.162;12
+#GR;Crete
+Profítis Ilías;35.206;25.100;15
+#GR;East Macedonia and Thrace
+Iliokentima;40.949;24.789;14
+#GR;Epirus
+Iliókali;39.618;20.968;5
+#GR;Peloponnese
+Iliókastron;37.445;23.267;6
+#GT;Quiché
+San Antonio Ilotenango;15.055;-91.230;20
+#HN;Santa Bárbara Department
+Ilama;15.068;-88.223;18
+#HR;Sisak-Moslavina
+Ilova;45.456;16.837;7
+#HR;Varaždin
+Sveti Ilija;46.247;16.325;6
+#HR;Vukovar-Srijem
+Ilok;45.222;19.377;38
+Ilača;45.181;19.096;7
+#ID;Central Papua
+Ilaga;-3.950;137.400;0
+#ID;East Nusa Tenggara
+Ili;-8.675;122.266;0
+#ID;West Java
+Pakapasan Ilir;-7.061;108.475;0
+#IL;Jerusalem
+Motsa ‘Illit;31.794;35.158;17
+Neve Ilan;31.809;35.080;10
+#IL;Northern District
+‘Ilūṭ;32.718;35.260;91
+Poria Illit;32.732;35.546;14
+Sde Ilan;32.749;35.422;6
+Ilaniyya;32.754;35.408;5
+#IN;Tamil Nadu
+Iluppūr;10.513;78.624;141
+Ilampillai;11.607;78.007;118
+Ilanji;8.960;77.280;103
+#IT;Sardinia
+Ilbono;39.893;9.546;21
+Illorai;40.353;9.002;9
+#IT;Tuscany
+Il Romito;43.649;10.645;12
+Il Rosi;43.857;11.141;7
+Il Fabbro;43.980;11.125;6
+#IT;Umbria
+Il Rigo;43.104;12.300;6
+#IT;Veneto
+Illasi;45.467;11.182;30
+San Giovanni Ilarione;45.519;11.237;26
+#KE;Kajiado County
+Il;-2.098;36.792;78
+Illasit;-2.959;37.571;46
+#KR;Busan
+Ilgwang;35.264;129.233;0
+#KR;Jeollanam-do
+Illo;34.853;126.490;0
+#LV;Augšdaugava Municipality
+Ilūkste;55.978;26.297;20
+#MK;Bosilovo
+Ilovica;41.472;22.805;20
+#MQ;Martinique
+Les Trois-Îlets;14.539;-61.034;57
+#MX;Chiapas
+La Ilusión;16.598;-92.069;8
+#MX;Guerrero
+Iliatenco;17.045;-98.686;17
+#MX;Hidalgo
+San Ildefonso;19.997;-99.370;44
+Santa María Ilucan;19.991;-99.339;35
+#MX;Michoacán
+San Ildefonso;19.927;-100.619;7
+#MX;México
+San Ildefonso;19.561;-99.786;44
+Polotitlán de la Ilustración;20.224;-99.815;29
+San Ildefonso;19.349;-100.138;12
+San Ildefonso (San Ildefonso Yolotepec);19.937;-99.838;8
+#MX;Oaxaca
+San Ildefonso Villa Alta;17.338;-96.153;13
+San Ildefonso Amatlán;16.334;-96.492;9
+#MX;Puebla
+Ilita;19.849;-97.473;8
+Ilamacingo;18.007;-98.240;6
+#MX;Querétaro
+San Ildefonso Tultepec;20.144;-99.958;32
+San Ildefonso;20.567;-100.172;24
+Tenasdá (Barrio de San Ildefonso);20.114;-99.968;6
+#MX;San Luis Potosí
+Illescas;23.241;-102.145;17
+Ildefonso Turrubiartes (La Boquilla);21.926;-99.869;5
+#MX;Veracruz
+Ilamatlán;20.781;-98.443;7
+#NG;Edo State
+Illushi;6.670;6.629;73
+#NG;Ekiti State
+Ilawe-Ekiti;7.599;5.105;0
+#NG;Kwara State
+Iloffa;8.093;5.143;0
+Ilemona;8.110;4.661;0
+#NG;Ogun State
+Ilogbo;6.722;3.162;40
+#NG;Ondo State
+Ilare;7.351;5.113;77
+Ile-Oluji;7.213;4.869;0
+#NG;Osun State
+Ile-Ogbo;7.621;4.245;0
+#NL;North Holland
+Ilpendam;52.463;4.950;18
+#NO;Innlandet
+Ilseng;60.776;11.227;9
+#NZ;Canterbury
+Ilam;-43.518;172.570;101
+#PE;La Libertad
+Alto San Ildefonso;-7.144;-79.585;5
+#PE;Tacna
+Ilabaya;-17.421;-70.513;95
+#PH;Calabarzon
+Malinao Ilaya;13.996;121.836;75
+Ilihan;13.631;121.071;35
+Taywanak Ilaya;14.158;120.847;31
+#PH;Central Visayas
+Ilihan;10.905;123.970;32
+Hinlayagan Ilaud;10.031;124.335;28
+#PH;Davao Region
+Ilangay;6.913;126.050;35
+#PH;Ilocos
+Ilioilio;15.962;119.766;21
+San Ildefonso;17.622;120.397;0
+#PH;Mimaropa
+Abra de Ilog;13.444;120.729;30
+#PH;Soccsksargen
+New Iloilo;6.548;124.790;37
+Ilaya;5.815;125.227;32
+#PH;Western Visayas
+Ilog;10.027;122.768;67
+Tumcon Ilawod;10.917;122.667;51
+#PH;Zamboanga Peninsula
+Ilaya;8.546;123.431;31
+#PL;Lubusz
+Iłowa;51.501;15.200;39
+#PL;Mazovia
+Iłża;51.163;21.240;51
+Iłów;52.340;20.027;7
+#PL;Warmia-Masuria
+Górowo Iławeckie;54.286;20.489;49
+Iłowo -Osada;53.168;20.293;28
+#PS;West Bank
+Beitar Illit;31.700;35.117;567
+‘Illār;32.370;35.107;67
+An Nabī Ilyās;32.185;35.018;12
+#RO;Bistrița-Năsăud County
+Măgura Ilvei;47.383;24.800;38
+Ilva Mică;47.317;24.667;34
+Lunca Ilvei;47.367;24.983;33
+Ilva Mare;47.367;24.900;26
+Poiana Ilvei;47.357;24.741;16
+Ilișua;47.219;24.091;7
+#RO;Brașov County
+Ileni;45.788;25.001;8
+#RO;Caraș-Severin County
+Ilova;45.278;22.342;10
+#RO;Covasna County
+Ilieni;45.800;25.767;18
+#RO;Călărași County
+Ileana;44.517;26.667;38
+#RO;Dâmbovița County
+Ilfoveni;44.828;25.562;5
+#RO;Gorj County
+Iliești;44.643;23.402;6
+#RO;Hunedoara County
+Ilia;45.933;22.650;40
+#RO;Iași County
+Podu Iloaiei;47.217;27.267;98
+#RO;Ilfov
+Dărăşti-Ilfov;44.309;26.018;30
+#RO;Maramureş
+Ilba;47.713;23.358;15
+#RO;Mehedinți County
+Iloviţa;44.756;22.473;14
+Ilovăț;44.812;22.763;8
+#RO;Mureș County
+Papiu Ilarian;46.560;24.199;10
+#RO;Suceava
+Ilișești;47.609;26.051;21
+#RO;Sălaj County
+Ileanda;47.333;23.633;25
+Ilișua;47.297;22.840;8
+#RS;Vojvodina
+Ilandža;45.169;20.920;24
+#RU;Altai
+Il’inka;51.441;85.108;8
+#RU;Arkhangelskaya
+Il’insko-Podomskoye;61.120;47.976;30
+Ileza;61.053;43.900;14
+#RU;Astrakhan Oblast
+Il’inka;46.238;47.901;64
+#RU;Belgorod Oblast
+Ilovka;50.705;38.637;33
+#RU;Buryatiya Republic
+Il’inka;52.119;107.271;42
+Il’ka;51.721;108.525;21
+#RU;Chechnya
+Ilaskhan-Yurt;43.279;46.102;45
+#RU;Irkutsk Oblast
+Ilir;55.225;100.685;12
+#RU;Ivanovo Oblast
+Il’inskoye-Khovanskoye;56.973;39.766;36
+#RU;Khabarovsk
+Zavety Il’icha;49.035;140.259;91
+#RU;Krasnodar Krai
+Il’ich;45.425;36.774;20
+#RU;Krasnoyarsk Krai
+Il’ichevo;53.279;91.840;22
+#RU;Leningradskaya Oblast'
+Il’ichëvo;60.268;29.752;14
+#RU;Moscow Oblast
+Il’inskiy;55.619;38.118;83
+Il’inskoye;55.249;37.958;43
+Il’inskiy Pogost;55.478;38.909;40
+#RU;Nizhny Novgorod Oblast
+Ilyinogorsk;56.228;42.954;73
+#RU;Orenburg Oblast
+Ilek;51.527;53.382;99
+#RU;Perm Krai
+Il’inskiy;58.570;55.695;0
+#RU;Pskov Oblast
+Il’inskoye;56.924;28.525;0
+#RU;Tver Oblast
+Il’inskoye;56.967;37.183;16
+#RU;Ulyanovsk
+Imeni Vladimira Il’icha Lenina;53.564;46.980;29
+#RU;Volgograd Oblast
+Ilovlya;49.300;43.984;119
+#SI;Municipality of Ilirska Bistrica
+Ilirska Bistrica;45.568;14.246;46
+#SK;Košice Region
+Iliašovce;48.992;20.527;10
+#SK;Trenčín Region
+Ilava;48.998;18.235;54
+#TR;Adana
+Ilıcaköy;37.476;35.899;10
+#TR;Amasya
+İlyas;40.564;35.842;8
+#TR;Antalya
+Ilıcaköy;37.171;30.649;7
+Ilıcaköy;36.407;32.368;7
+#TR;Aydın
+Ilıdağ;37.943;28.042;15
+#TR;Balıkesir
+Ilıca;39.876;27.776;0
+#TR;Bingöl
+Ilıcalar;38.980;40.674;0
+#TR;Burdur
+İlyasköy;37.786;30.120;6
+#TR;Erzincan
+İliç;39.457;38.565;50
+#TR;Erzurum
+Ilıca;39.947;41.095;129
+#TR;Mersin
+İlemin;36.733;34.313;7
+#TR;Samsun
+İlkadım;41.287;36.290;0
+#TR;Uşak
+İlyaslı;38.604;29.201;20
+#TR;Çankırı
+Ilgaz;40.925;33.626;130
+#TR;İzmir Province
+Ilıpınar;38.690;26.919;8
+Ildır;38.383;26.478;8
+#TZ;Mbeya
+Ilembo;-9.250;33.383;26
+#UA;Crimea
+Ilychyovo;45.283;35.739;19
+Illinka;45.818;33.795;11
+Ilyichevo;45.245;35.071;9
+Illinka;45.372;33.782;8
+#UA;Donetsk
+Illinivka;48.494;37.663;11
+#UA;Luhansk
+Illiriia;48.404;38.991;6
+#UA;Odesa
+Illinka;46.681;30.638;14
+Ilichanka;46.612;30.812;13
+#UA;Vinnytsia
+Illintsi;49.105;29.206;113
+#UA;Zakarpattia
+Ilnytsia;48.357;23.076;90
+#US;Illinois
+Illiopolis;39.854;-89.242;9
+#US;New Mexico
+San Ildefonso Pueblo;35.892;-106.118;5
+#US;New York
+Ilion;43.015;-75.035;79
+#US;Washington
+Ilwaco;46.309;-124.043;9
+#YT;Dembeni
+Iloni;-12.846;45.190;30
+#ZA;Eastern Cape
+Ilinge;-31.977;27.043;128
+Ilitha;-32.892;27.530;98
+
+ili diqu;Ghulja;CN
+ilu djibouti;Djibouti;DJ
+il cairo;Cairo;EG
+illici;Elche;ES
+ilondon;London;GB
+ilantan;London;GB
+ilakno;Lucknow;IN
+illulu;Eluru;IN
+ilahabad;Prayagraj;IN
+ileubideu;Irbid;JO
+illorin;Ilorin;NG
+iloryn;Ilorin;NG
+illolin;Ilorin;NG
+ilesha;Ilesa;NG
+ilu benin;Benin City;NG
+iligan;Iligan City;PH
+illigan;Iligan;PH
+ilasi;Iaşi;RO
+ileukucheukeu;Irkutsk;RU
+iloh;Batman;TR
+iluh;Batman;TR
+ilu zanzibar;Zanzibar;TZ
+iling ga;Iringa;TZ
+ilbav;Lviv;UA
+ilvov;Lviv;UA
+ilyvo;Lviv;UA
+ilu kansas;Kansas City;US

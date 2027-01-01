@@ -1,0 +1,5280 @@
+#AE;Dubai
+Al Karama;25.240;55.301;756
+#AF;Badghis
+Āb-e Kamarī;35.088;63.068;0
+#AF;Daykundi
+Kajrān;33.204;65.473;0
+#AF;Ghazni
+Sarfirāz Kalā;32.983;67.965;0
+#AF;Kabul
+Kalakān;34.784;69.150;0
+#AF;Kunar
+Sar Kāṉī;34.790;71.110;0
+Kanḏay;34.954;70.779;0
+Karbōṟī;34.966;71.275;0
+#AF;Maidan Wardak Province
+Kalān Deh;33.837;68.402;0
+#AF;Nangarhar
+Kaz̲h̲ah;34.241;70.183;0
+Kā’ī;34.128;70.718;0
+#AF;Paktia
+Wulêswālī Sayyid Karam;33.691;69.369;0
+#AF;Takhar
+Kalafgān;36.772;69.945;0
+#AL;Berat County
+Kapinovë;40.636;20.121;6
+#AL;Dibër County
+Kastriot;41.729;20.377;0
+#AL;Durrës County
+Katundi i Ri;41.403;19.518;0
+#AL;Elbasan County
+Karinë;41.063;19.716;0
+Kajan;40.914;19.889;0
+#AL;Fier County
+Karbunara e Vogël;40.922;19.718;0
+Kalenjë;40.590;19.778;0
+#AL;Gjirokastër County
+Kakavijë;39.908;20.358;0
+Kardhiq;40.122;20.027;0
+#AL;Kukës County
+Kalis;41.839;20.367;0
+#AL;Lezhë County
+Kallmeti i Madh;41.849;19.687;0
+Kaçinar;41.893;19.899;0
+#AL;Shkodër County
+Kastrat;42.352;19.489;0
+#AL;Tirana
+Kamëz;41.382;19.760;110
+Kashar;41.350;19.710;0
+Kallmet;41.418;19.821;0
+#AM;Aragatsotn
+Karbi;40.331;44.378;49
+Kakavadzor;40.354;44.054;12
+Katnaghbyur;40.381;43.947;11
+Karin;40.251;44.356;10
+Kayk;40.581;44.376;6
+Karmrashen;40.433;43.947;6
+#AM;Ararat
+Kaghtsrashen;39.981;44.625;31
+Kanachut;40.010;44.545;12
+#AM;Armavir
+Karakert;40.245;43.822;46
+#AM;Gegharkunik
+Karanlukh;40.104;45.290;51
+Karmirgyugh;40.331;45.146;49
+Karchaghbyur;40.170;45.578;21
+#AM;Kotayk
+Kasakh;40.236;44.452;68
+Kanakeravan;40.247;44.535;42
+Kaghsi;40.472;44.737;27
+Kamaris;40.237;44.692;24
+Kaputan;40.325;44.700;15
+Karenis;40.392;44.606;8
+Katnaghbyur;40.256;44.676;7
+Karashamb;40.409;44.581;7
+#AM;Lori
+Katnajur;40.823;44.141;18
+Katnarat;41.058;44.193;9
+Katnaghbyur;41.037;44.218;6
+Karinj;40.972;44.690;5
+#AM;Shirak
+Kamo;40.826;43.951;15
+Karaberd;40.543;43.833;10
+Karnut;40.784;43.957;8
+Kaps;40.871;43.755;7
+#AM;Syunik
+Kajaran;39.151;46.157;65
+Karahunj;39.474;46.360;15
+#AM;Tavush
+Verin Karmiraghbyur;40.880;45.442;15
+Nerkin Karmiraghbyur;40.943;45.438;8
+#AM;Vayots Dzor
+Karaglukh;39.893;45.268;8
+#AM;Yerevan
+Kanaker-Zeytun;40.220;44.538;755
+#AT;Burgenland
+Deutsch Kaltenbrunn;47.089;16.107;12
+Kaisersdorf;47.537;16.392;6
+#AT;Carinthia
+Feldkirchen in Kärnten;46.724;14.096;30
+Karnburg;46.685;14.315;7
+Kaltschach;46.617;13.950;6
+Kappel am Krappfeld;46.839;14.486;4
+Rennweg am Katschberg;47.017;13.617;4
+Micheldorf in Kärnten;46.915;14.427;0
+#AT;Lower Austria
+Kaltenleutgeben;48.116;16.200;33
+Kapellerfeld;48.317;16.500;31
+Katzelsdorf;47.781;16.270;30
+Gars am Kamp;48.598;15.661;19
+Hadersdorf am Kamp;48.458;15.721;16
+Karlstetten;48.259;15.565;15
+Etsdorf am Kamp;48.445;15.741;11
+Katzelsdorf;48.285;16.108;10
+Kaumberg;48.024;15.898;7
+Karlstein;48.883;15.400;6
+Kautzen;48.930;15.239;6
+Kautendorf;48.667;16.483;6
+Kasten bei Böheimkirchen;48.153;15.779;5
+Kapelln;48.258;15.757;3
+Krumau am Kamp;48.589;15.449;2
+#AT;Salzburg
+Kaprun;47.272;12.760;31
+Käferheim;47.783;12.950;5
+#AT;Styria
+Kalsdorf bei Graz;46.965;15.480;65
+Kapfenberg;47.445;15.293;28
+Kaindorf an der Sulm;46.792;15.539;24
+Rosental an der Kainach;47.052;15.122;17
+Kainbach;47.083;15.517;15
+Kaindorf;47.225;15.911;12
+Sankt Kathrein am Offenegg;47.301;15.578;11
+Kammern im Liesingtal;47.392;14.904;10
+Kalwang;47.427;14.754;9
+Sankt Peter am Kammersberg;47.187;14.185;6
+Sankt Kathrein am Offenegg I Viertel;47.298;15.583;6
+Sankt Kathrein am Offenegg II Viertel;47.327;15.568;5
+Karnerviertel;47.468;15.894;5
+Katsch an der Mur;47.147;14.278;5
+Sankt Kathrein am Hauenstein;47.489;15.694;5
+Kainach bei Voitsberg;47.136;15.095;4
+Kapfenstein;46.886;15.972;4
+Kapellen;47.648;15.629;4
+Kaibing;47.200;15.833;4
+Sankt Katharein an der Laming;47.471;15.163;3
+#AT;Tyrol
+Kappl;47.067;10.383;20
+Scheffau am Wilden Kaiser;47.529;12.251;15
+Kaltenbach;47.283;11.867;13
+Kapfing;47.333;11.850;10
+Kartitsch;46.729;12.501;7
+Karrösten;47.225;10.766;7
+Kaunertal;47.031;10.746;6
+Karres;47.217;10.783;6
+Kauns;47.078;10.692;5
+Kals am Großglockner;47.002;12.646;0
+#AT;Upper Austria
+Katsdorf;48.318;14.474;15
+Kaltenbach;47.708;13.611;15
+Kaufing;48.055;13.800;6
+Kallham;48.285;13.711;6
+#AU;Australian Capital Territory
+Kambah;-35.386;149.058;149
+Kaleen;-35.218;149.105;71
+#AU;New South Wales
+Katoomba;-33.720;150.307;83
+Karabar;-35.376;149.233;82
+Kariong;-33.440;151.295;65
+Kanahooka;-34.492;150.808;54
+Kanwal;-33.253;151.491;41
+Kareela;-34.013;151.083;34
+Kahibah;-32.962;151.713;24
+Karuah;-32.654;151.960;14
+Kandos;-32.858;149.968;13
+Kapooka;-35.157;147.284;12
+Kangaroo Valley;-34.738;150.537;9
+Kalaru;-36.731;149.929;7
+Karangi;-30.267;153.050;6
+Kangaroo Point;-34.003;151.096;6
+#AU;Northern Territory
+Katherine;-14.465;132.263;60
+Karama;-12.402;130.916;49
+Katherine East;-14.466;132.286;32
+Katherine South;-14.468;132.258;18
+Kakadu;-12.868;132.474;9
+#AU;Queensland
+Kallangur;-27.252;152.992;202
+Kangaroo Point;-27.477;153.037;84
+Kawungan;-25.299;152.846;47
+Karalee;-27.565;152.824;43
+Kawana;-23.339;150.505;43
+Karana Downs;-27.549;152.807;38
+Kalkie;-24.844;152.385;26
+Kanimbla;-16.923;145.722;26
+Kalinga;-27.410;153.051;21
+Karumba;-17.487;140.843;13
+Kalbar;-27.942;152.624;11
+Kamerunga;-16.873;145.701;10
+Kandanga;-26.393;152.677;7
+#AU;South Australia
+Kapunda;-34.339;138.916;29
+Kadina;-33.965;137.716;27
+Kangarilla;-35.149;138.660;9
+Kanmantoo;-35.070;139.013;7
+Karoonda;-35.094;139.893;5
+#AU;Victoria
+Kangaroo Flat;-36.800;144.250;101
+Kallista;-37.898;145.382;14
+Kalimna;-37.870;147.967;12
+Kalorama;-37.817;145.367;12
+Kangaroo Ground;-37.689;145.232;11
+Katunga;-36.013;145.469;10
+Kaniva;-36.379;141.242;7
+#AU;Western Australia
+Karrinyup;-31.872;115.777;90
+Kardinya;-32.066;115.815;85
+Kalamunda;-31.974;116.058;72
+Kallaroo;-31.791;115.753;50
+South Kalgoorlie;-30.765;121.473;48
+Katanning;-33.688;117.558;37
+Kalbarri;-27.710;114.165;26
+Karawara;-32.009;115.881;21
+Kambalda West;-31.202;121.631;17
+Karnup;-32.419;115.793;14
+Kambalda East;-31.206;121.670;12
+Kalgan;-34.885;118.013;8
+Karratha Industrial Estate;-20.772;116.869;6
+Karloo;-28.791;114.641;6
+#AZ;Kalbajar
+Kalbajar;40.110;46.044;84
+#AZ;Xankǝndi
+Karkijahan;39.803;46.736;23
+#BA;Federation of B&H
+Kakanj;44.133;18.123;124
+Kačuni;44.064;17.939;50
+Karadaglije;44.571;18.018;37
+Kalesija;44.438;18.907;20
+#BA;Srpska
+Karakaj;44.414;19.124;27
+Kalinovik;43.505;18.446;11
+#BD;Dhaka Division
+Kapasia;24.114;90.561;41
+Kardania;24.090;90.567;20
+#BD;Khulna Division
+Kashimpur;23.232;89.202;51
+Dihi Kanejpur;23.216;89.199;11
+Kāyetkhāli;23.210;89.247;10
+#BD;Mymensingh Division
+Kalyanpur;24.684;91.214;20
+#BD;Rajshahi Division
+Kaichar;24.834;89.320;29
+Kānār;24.827;89.318;13
+Kahitkul;24.828;89.336;6
+#BD;Rangpur Division
+Karāi;25.804;88.443;10
+#BE;Flanders
+Kapelle-op-den-Bos;51.010;4.363;89
+Sint-Katherina-Lombeek;50.873;4.154;66
+Kaprijke;51.217;3.615;61
+Kalken;51.038;3.919;58
+Kaulille;51.188;5.524;46
+Kachtem;50.933;3.194;33
+Kallo;51.252;4.275;24
+Kaggevinne;50.980;5.019;23
+Sint-Ulriks-Kapelle;50.879;4.219;19
+Kampenhout;50.942;4.551;15
+Sint-Pieters-Kapelle;50.708;3.990;14
+Rollegem-Kapelle;50.869;3.146;13
+Kanne;50.813;5.669;12
+Kanegem;51.013;3.402;12
+Kapellen;50.886;4.952;11
+Kaster;50.813;3.496;8
+#BE;Wallonia
+Kain;50.639;3.397;74
+#BF;Centre-Sud
+Kayao;12.013;-1.842;0
+#BF;Est
+Kiougou-Kandaga;11.793;0.075;17
+#BG;Burgas
+Kameno;42.571;27.299;50
+#BG;Dobrich
+Kavarna;43.436;28.340;112
+#BG;Plovdiv
+Kalofer;42.617;24.983;32
+Kaloyanovo;42.350;24.733;28
+#BG;Razgrad
+Tsar Kaloyan;43.617;26.250;40
+#BG;Shumen
+Kaspichan;43.317;27.167;36
+Kaolinovo;43.617;27.117;15
+#BG;Silistra
+Kaynardzha;43.993;27.507;11
+#BG;Stara Zagora
+Kanchevo;42.543;25.453;9
+#BI;Bujumbura Rural
+Kanyosha;-3.415;29.408;66
+#BI;Makamba
+Kayogoro;-4.230;29.766;55
+#BN;
+Kampong Meragang;4.933;114.917;92
+Kampong Mulaut;4.867;114.833;60
+Kampong Bintauran;4.881;114.737;10
+Kampong Sinaut;4.815;114.748;9
+#BN;Belait
+Kampung Panaga;4.608;114.296;103
+Kampung Sungai Teraban;4.584;114.181;11
+Kampung Labi;4.389;114.460;7
+#BN;Brunei-Muara District
+Kampung Tanah Jambu;4.992;114.998;117
+Kampong Ayer;4.883;114.945;102
+Kampong Lambak A;4.966;114.943;73
+Kampung Mata-Mata;4.903;114.896;72
+Kampung Beribi;4.883;114.895;65
+Kampung Lugu;4.875;114.805;58
+Kampung Rimba;4.941;114.906;53
+Kampong Kiajong;4.889;114.919;47
+Kampung Peninjau;4.937;114.842;42
+Kampung Tanjong Nangka;4.876;114.828;38
+Kampung Jerudong;4.929;114.835;36
+Kampung Pangkalan Gadong;4.912;114.913;34
+Kampung Selayun;4.902;114.850;30
+Kapok;5.024;115.047;28
+Katok;4.916;114.894;24
+Kampung Sungai Kelugos;4.808;114.764;8
+Kampung Batang Mitus;4.754;114.760;6
+Kampong Burong Pingai Berakas;4.929;114.929;6
+#BN;Tutong
+Kampong Birau;4.782;114.755;9
+Kampong Luagan Dudok;4.817;114.730;8
+Kampong Kebia;4.771;114.745;7
+Kampong Pangkalan Mau;4.758;114.740;6
+#BR;Paraná
+Kaloré;-23.824;-51.668;46
+#BW;Central
+Kalamare;-22.934;26.570;23
+#BW;Chobe
+Kasane;-17.802;25.160;91
+Kachikau;-18.157;24.504;10
+Kavimba;-18.075;24.583;6
+#BW;Kgalagadi
+Kang;-23.675;22.788;68
+#BW;North-East
+Kalakamate;-20.592;27.311;10
+#BY;Brest
+Kamenets;52.400;23.810;81
+Kazhan-Haradok;52.207;27.009;17
+Kamyanyuki;52.558;23.805;12
+#BY;Homyel’ Voblasc’
+Kastsyukowka;52.539;30.917;106
+Buda-Kashalyova;52.717;30.568;85
+Kapatkyevichy;52.319;28.822;26
+Karanyowka;52.351;31.112;11
+#BY;Minsk City
+Kamiennaja Horka;53.922;27.429;700
+#BY;Mogilev
+Kadino;53.884;30.520;18
+Kamyennyya Lavy;54.090;30.296;15
+#CA;Alberta
+Kameyosek;53.462;-113.442;29
+#CA;British Columbia
+North Kamloops;50.700;-120.369;110
+Kaleden;49.398;-119.604;12
+Kaslo;49.917;-116.919;10
+#CA;Newfoundland and Labrador
+Karwood Estates;47.531;-52.855;42
+#CA;Ontario
+Kanata-Lakes;45.321;-75.918;127
+Kapuskasing;49.417;-82.433;83
+Kashechewan;52.291;-81.640;33
+#CA;Quebec
+Kahnawake;45.411;-73.681;80
+Kangiqsualujjuaq;58.691;-65.952;10
+Sainte-Hélène-de-Kamouraska;47.590;-69.730;9
+Kazabazua;45.950;-76.016;8
+Kangiqsujuaq;61.599;-71.960;8
+Saint-André-de-Kamouraska;47.678;-69.722;7
+Kawawachikamach;54.867;-66.765;6
+Kamouraska;47.566;-69.866;6
+Kangirsuk;60.019;-70.026;6
+St-Bruno-de-Kamouraska;47.457;-69.754;5
+#CA;Saskatchewan
+Kamsack;51.567;-101.901;19
+#CF;Ouham
+Kaboro;6.970;17.528;29
+#CH;Aargau
+Kaiseraugst;47.540;7.726;36
+Kaisten;47.542;8.043;21
+#CH;Basel-Landschaft
+Känerkinden;47.412;7.837;0
+#CH;Bern
+Kallnach;47.020;7.235;15
+Kandersteg;46.495;7.673;11
+Kappelen;47.060;7.269;11
+Kandergrund;46.562;7.659;10
+#CH;Saint Gallen
+Ebnat-Kappel;47.262;9.125;49
+Kaltbrunn;47.214;9.026;38
+#CH;Zurich
+Schlieren / Kamp;47.394;8.445;11
+Horgen / Käpfnach;47.254;8.613;8
+#CI;Bas-Sassandra District
+Kako;4.776;-7.017;87
+Karié;5.437;-7.339;74
+Kagnénako;5.812;-6.349;70
+Kangagui;5.718;-6.810;64
+Kayo;5.810;-6.475;57
+Kadrokpa;4.974;-6.012;47
+Karago;5.031;-6.351;6
+#CI;Comoé District
+Kacoukro;5.296;-3.378;105
+Kabrankro;6.714;-3.760;15
+Kadja-Gnanzoukro;5.166;-2.746;12
+#CI;Denguélé District
+Kaniasso;9.815;-7.513;33
+Kahanso;9.253;-7.606;18
+Kabangbe;10.143;-7.554;17
+Kadiasso;9.707;-6.962;16
+Karasso;9.691;-7.283;16
+Kafingué;9.689;-6.916;14
+Kakohoro;9.854;-6.910;11
+Karala;9.979;-7.569;10
+Katiola;9.655;-7.622;7
+Kanlo;9.008;-7.497;6
+Kamélézo;9.995;-7.111;5
+Kabala;9.553;-7.915;5
+#CI;Goh-Djiboua
+Kagbé;6.166;-5.350;111
+Kadéko;6.098;-5.584;83
+Kazéribéri;5.639;-5.610;74
+Kabéhoa;6.199;-6.231;21
+Kakrédou;6.161;-6.015;16
+Boua Kako;6.149;-5.300;16
+Kahitohourililié;5.848;-5.771;11
+Kappa;6.432;-5.586;8
+Kabia;6.068;-5.826;7
+#CI;Lacs District
+Katièplénou;7.087;-4.283;39
+Kahankro;6.576;-5.085;31
+Kaundrobo;7.476;-4.616;29
+Katimasso;7.342;-3.574;25
+Katchré Essekro;7.024;-4.613;24
+Kamelenso;7.903;-4.041;16
+Assika-Kayabo;6.870;-4.400;15
+Kangrassou Aluibo;6.714;-4.765;12
+Lekissou Kaabo;7.424;-4.964;10
+Kanoukro;7.096;-4.687;10
+Kangrassou;6.936;-4.834;9
+Kaungoli Kouamekro;7.386;-4.747;9
+Kayabo;6.743;-4.738;6
+#CI;Lagunes District
+Katadji;5.668;-4.541;48
+Kaganiézé;5.931;-4.792;44
+Kassiguié;5.679;-4.248;25
+Kamabrou;6.080;-4.349;10
+#CI;Montagnes
+Kanébly;7.481;-7.033;95
+Kaadé;6.569;-7.714;89
+Kata;7.606;-8.099;37
+Kabakouma;7.721;-7.687;37
+Kangbapleu;7.188;-7.984;22
+Kandopleu;7.591;-7.616;20
+Kanta;7.144;-8.161;20
+Katouo;6.762;-8.328;16
+Kahen-Zagna;6.974;-7.547;16
+Kassiapleu;7.360;-7.624;15
+Kati;6.515;-7.526;15
+Kaokosabli;7.346;-7.403;12
+Kahi;7.151;-7.427;11
+Péhé Kanhouébli;6.475;-8.474;10
+Kambli;6.511;-8.414;9
+Kangui;7.226;-7.953;9
+Kahirou;7.350;-7.467;8
+Kamepleu;6.940;-8.271;7
+Kanapleu;7.239;-8.255;7
+Kassiogouiné;7.167;-7.618;7
+Kamahi;7.770;-7.110;7
+Kagui;7.316;-7.694;6
+#CI;Sassandra-Marahoue
+Kanzra;7.323;-6.222;73
+Kayéta;6.639;-5.654;40
+Kaloufla;7.683;-5.830;30
+Kaviessou;6.936;-5.644;21
+Kaya-Ziduho;7.409;-6.048;18
+Kangréta;6.799;-6.042;16
+Kavaka;7.603;-6.095;16
+Kami;7.016;-5.603;10
+#CI;Savanes District
+Kanakono;10.355;-6.236;131
+Kasséré;9.827;-6.217;103
+Katiali;9.823;-5.934;92
+Kanoroba;9.111;-6.122;87
+Kadioha;8.968;-5.883;60
+Katoro;10.150;-6.129;58
+Katonon;10.036;-5.614;46
+Kassiongo-Koura;10.020;-5.572;40
+Kagbolokaha;9.395;-5.402;36
+Kapékaha;9.941;-5.547;35
+Kaprémé;9.147;-5.734;33
+Kafiné;8.948;-5.615;30
+Kalakala;9.466;-4.928;29
+Kaloa;10.003;-6.050;28
+Katara;10.176;-6.177;26
+Kadarvogo;10.291;-5.160;22
+Kassiongokro;10.107;-5.726;21
+Katya;9.371;-5.656;21
+Kafolo;9.583;-4.300;18
+Kapélé;9.435;-5.697;18
+Katyaha;9.731;-5.997;17
+Katanra;9.647;-6.494;16
+Karakoro;9.417;-5.494;16
+Kafa;9.596;-5.776;16
+Karakpo;9.227;-5.679;13
+Kanitélégué;9.637;-6.230;13
+Kaniéné;9.366;-6.628;12
+Kalogo;10.151;-6.245;11
+Kabolokoro;9.453;-5.979;11
+Kamonokaha;9.455;-4.821;11
+Kasséligué;9.936;-6.020;11
+Karagboko;9.441;-4.665;10
+Kafyohokaha;9.552;-5.490;10
+Kanonon;10.015;-6.031;10
+Katiali;9.901;-6.126;9
+Kanidiovogo;9.705;-5.507;9
+Kamara;9.443;-6.130;8
+Kassérégué;10.293;-5.636;7
+Kakoloko;9.243;-5.592;7
+Kabogo;10.330;-5.768;7
+Katyorkpo;9.235;-5.738;7
+Kaforo;9.294;-5.671;7
+Karafiné;8.992;-5.710;7
+Kabévogo;9.395;-5.894;6
+Katanvogo;9.427;-5.772;6
+Kazyomon;8.941;-6.119;6
+Katégé;9.556;-5.865;6
+Kapélé;10.653;-6.344;5
+#CI;Vallée du Bandama District
+Kanangonon;8.298;-5.056;60
+Kanouan;7.417;-5.452;56
+Kananwolo;8.783;-5.311;51
+Kafiné;8.508;-5.311;41
+Katyonon;8.167;-5.100;29
+Kassiné;8.117;-4.933;21
+Kapolokoro;8.683;-4.603;20
+Kahankro-Prepressou;7.738;-4.956;18
+Karankono-Sobara;8.222;-4.086;16
+Karpélé;8.321;-4.759;16
+Kaniéné;8.694;-4.710;15
+Katiénou;7.409;-5.124;14
+Kadiéoulé-Sourdian;8.410;-4.544;13
+Kanéguéra;8.693;-4.678;12
+Kaniéméné;8.280;-4.560;12
+Karo-Gblobo;7.797;-4.962;12
+Kanguérasso;8.548;-4.346;12
+Kafoudougou;8.467;-4.400;11
+Kawolo-Sobara;8.300;-4.517;11
+Kaabo;7.613;-5.438;11
+Kawolo-Dioulasso;8.268;-4.480;10
+Kaniéguéma;8.427;-4.057;9
+Kangré;7.501;-5.365;9
+Kanoukro;7.516;-4.985;9
+Katyonron;8.751;-5.602;8
+Kanango;7.460;-5.219;8
+Katokossou;7.716;-5.319;8
+Kaffiné-Banbarasso;8.537;-4.332;7
+Kayoulo;8.379;-4.750;7
+Kanoua;7.526;-5.126;7
+Kadiéoulé-Sobara;8.426;-4.553;6
+Kassanblé;8.620;-4.594;5
+#CI;Woroba
+Kani;8.478;-6.605;115
+Karamokola;8.100;-6.183;53
+Kato;8.488;-6.829;33
+Kafégué;8.665;-6.158;20
+Kavagouma;7.852;-6.105;20
+Kandyédougou;8.449;-6.101;16
+Karaba;8.499;-6.939;14
+Kamoro;8.303;-5.726;13
+Katogbo;8.472;-6.671;12
+Kan-sokoura;8.822;-6.271;11
+Kangara;8.393;-6.992;10
+Katyali;8.866;-6.271;9
+Karamotiédougou;8.725;-7.659;9
+Kalifadougou;8.150;-5.767;9
+Kamalo;7.853;-7.018;9
+Kamarala;8.292;-5.822;8
+Kalasi;8.680;-7.597;8
+Kamaséla;8.257;-7.729;7
+Kavala;7.780;-6.462;7
+Kaako;8.206;-7.264;6
+#CI;Yamoussoukro
+Kami;6.883;-5.279;99
+Kakoubroukro;6.846;-5.137;10
+#CI;Zanzan District
+Kamala;8.434;-2.721;108
+Kanguélé;8.112;-2.715;44
+Kalamon;9.823;-3.165;25
+Kouakou-Kankrou;7.969;-3.628;20
+Kassam;7.530;-3.100;16
+Karako;7.945;-3.005;14
+Kartoudouo;8.790;-3.003;14
+Kakpin;8.655;-3.781;12
+Kalomé;8.061;-3.010;11
+Kandéna;8.010;-3.083;9
+Kapé;8.529;-3.818;8
+Kalana-Bawé;9.720;-4.095;8
+Kanassi;7.938;-2.834;7
+Kankassua;7.595;-3.126;7
+Kangakro;7.406;-3.480;7
+#CN;Beijing
+Kangzhuang;40.378;115.894;0
+#CN;Chongqing
+Kangping;30.978;109.245;85
+#CN;Fujian
+Kanshi;24.919;116.888;0
+Kangmei;25.040;118.471;0
+Kangmei;23.736;117.473;0
+Kangcuo;27.053;119.532;0
+Kaishan;26.753;117.180;0
+#CN;Gansu
+Ka'erqin;34.609;103.353;103
+Kajiaman;35.089;102.914;30
+Kajiadao;35.117;102.994;24
+Kangduo;35.034;103.525;23
+Kaba;33.980;103.495;23
+Kache;34.602;103.350;0
+#CN;Guangdong
+Kaiping;22.572;113.886;86
+Kanghe;23.779;115.085;0
+#CN;Hebei
+Kaiping;39.671;118.256;0
+Kangbao;41.850;114.591;0
+#CN;Heilongjiang
+Kangjin;46.197;126.804;0
+Kangrong;46.194;126.250;0
+Kaoshan;47.224;127.138;0
+Kaiganqi;44.422;85.194;0
+Kalayemule;46.755;84.360;0
+#CN;Hunan
+Kaiyun;27.214;112.856;0
+#CN;Inner Mongolia
+Kailu;43.583;121.200;0
+#CN;Jiangxi
+Kangshan;28.881;116.431;0
+Kangle;28.096;114.450;0
+#CN;Jilin
+Kaishantun;42.702;129.757;0
+#CN;Liaoning
+Kangping;42.739;123.349;0
+#CN;Qinghai
+Karmar;37.362;98.836;0
+Kangyang;36.059;101.915;0
+Kanbula;36.114;101.849;0
+#CN;Shanghai
+Kangqiao;31.129;121.569;0
+#CN;Sichuan
+Kaijiang;31.040;104.674;0
+Kaijiang;31.085;107.863;0
+#CN;Tibet
+Karmai;29.135;89.496;0
+Kardoi;29.123;89.574;0
+Kangxung;29.291;90.082;0
+Kangmar;28.560;89.680;0
+Kamru;28.622;89.488;0
+Kambaxoi;28.300;88.533;0
+Kazi;29.581;89.076;0
+Karru;29.352;90.094;0
+Karlung;29.036;90.486;0
+Kangzhuo;28.889;89.496;0
+#CN;Xinjiang
+Kalasu;38.306;77.505;148
+Karaki;36.981;81.225;143
+Kalayagaqi;44.058;81.476;118
+Kawake;37.660;80.080;110
+Ka'erdun;43.908;81.343;102
+Katang Ailieke;38.153;85.518;80
+Kashitashi;36.304;79.915;61
+Kalabulegen;46.414;88.685;53
+Kalaxilike;47.729;87.459;50
+Karjaw;47.191;86.398;0
+Kalatongke;46.856;89.698;0
+Karabulak;40.731;77.542;0
+Karakabak;46.768;83.147;0
+Kan;43.670;81.543;0
+Karasu;43.847;82.190;0
+Karatobe;43.749;82.636;0
+#CN;Yunnan
+Kaiwen;27.156;99.835;0
+Kangpu;27.596;99.101;0
+Kaji;26.028;102.789;0
+#CN;Zhejiang
+Kanshan;30.194;120.407;0
+Kaihua Chengguanzhen;29.146;118.409;0
+Kandun;30.225;121.260;0
+Kangqiao;30.365;120.144;0
+#CY;Larnaka
+Kálo Chorió;34.929;33.536;15
+Kalavasos;34.758;33.308;7
+#CY;Nicosia
+Káto Defterá;35.085;33.276;17
+Kakopetriá;34.988;32.905;13
+Káto Pýrgos;35.179;32.686;12
+#CZ;Central Bohemia
+Kamenice;49.902;14.582;30
+Kamenné Žehrovice;50.127;14.018;16
+Kamenný Přívoz;49.863;14.503;16
+Kačice;50.163;13.988;12
+Kamýk nad Vltavou;49.639;14.253;8
+Kácov;49.778;15.028;8
+Katusice;50.445;14.777;8
+Karlštejn;49.937;14.186;7
+Kamenné Zboží;50.193;14.999;5
+#CZ;Hradec Králové Region
+Dolní Kalná;50.539;15.639;6
+#CZ;Liberec Region
+Kamenický Šenov;50.774;14.473;40
+Karlovice;50.562;15.207;7
+#CZ;Moravian-Silesian Region
+Petrovice u Karviné;49.896;18.548;50
+Karlovice;50.106;17.446;10
+Kateřinice;49.669;18.188;6
+#CZ;Olomouc Region
+Kamenná;49.859;17.031;6
+#CZ;Pardubice Region
+Trhová Kamenice;49.787;15.816;9
+Kameničky;49.736;15.975;8
+Kamenec u Poličky;49.708;16.234;5
+#CZ;Plzeň Region
+Kaznějov;49.893;13.383;31
+Kašperské Hory;49.143;13.556;14
+Kasejovice;49.463;13.741;13
+Kamenný Újezd;49.724;13.619;6
+Kařez;49.824;13.782;6
+#CZ;Prague
+Karlín;50.093;14.447;123
+#CZ;South Bohemian Region
+Kaplice;48.739;14.494;75
+Kamenný Újezd;48.898;14.446;27
+Kardašova Řečice;49.185;14.853;22
+Kájov;48.811;14.259;19
+Katovice;49.273;13.830;13
+#CZ;South Moravian
+Kanice;49.264;16.715;11
+Šebrov-Kateřina;49.329;16.601;8
+#CZ;Vysocina
+Kamenice nad Lipou;49.303;15.075;37
+Kamenice;49.367;15.780;18
+#CZ;Zlín
+Velké Karlovice;49.361;18.284;23
+Karolinka;49.351;18.240;23
+Kateřinice;49.382;17.886;9
+Kašava;49.295;17.786;9
+#CZ;Ústí nad Labem Region
+Česká Kamenice;50.798;14.418;55
+#DE;Baden-Wurttemberg
+Karlsdorf-Neuthard;49.135;8.530;93
+Kandern;47.714;7.662;81
+Kappelrodeck;48.592;8.117;58
+Stetten am Kalten Markt;48.124;9.078;55
+Kappel-Grafenhausen;48.284;7.766;49
+Kaisersbach;48.930;9.639;26
+Kanzach;48.078;9.559;5
+#DE;Bavaria
+Kaufering;48.091;10.879;98
+Kahl am Main;50.070;9.006;72
+Karlshuld;48.682;11.285;50
+Karlskron;48.683;11.417;47
+Kaisheim;48.768;10.796;43
+Kalchreuth;49.558;11.133;30
+Kallmünz;49.161;11.961;29
+Kammerstein;49.293;10.973;27
+Kastl;49.370;11.683;27
+Kastl;48.200;12.700;27
+Kasendorf;50.037;11.352;26
+Karsbach;50.041;9.785;18
+Kastl;49.833;11.900;14
+Karbach;49.867;9.638;14
+#DE;Brandenburg
+Kalawa;51.744;13.953;93
+Karstädt;53.162;11.742;72
+Kasel-Golzig;51.933;13.700;8
+#DE;Hesse
+Kastel;50.010;8.283;134
+Kaufungen;51.281;9.619;127
+Bad Karlshafen;51.643;9.455;41
+Kalbach;50.404;9.683;0
+#DE;Lower Saxony
+Katlenburg-Lindau;51.683;10.100;76
+Kalefeld;51.800;10.033;73
+Kanzlerfeld;52.286;10.457;38
+Kakenstorf;53.303;9.763;14
+Karwitz;53.083;11.017;8
+Kalbe;53.293;9.551;6
+#DE;Mecklenburg-Vorpommern
+Karlshagen;54.111;13.832;31
+Neu Kaliß;53.175;11.294;21
+Kalkhorst;53.970;11.045;13
+Kavelstorf;54.007;12.195;12
+Kargow;53.510;12.783;7
+Karstädt;53.288;11.489;7
+Katzow;54.047;13.677;6
+Osteseebad Karlshagen;54.114;13.833;0
+#DE;North Rhine-Westphalia
+Kalk;50.940;7.006;228
+Kalkar;51.739;6.291;145
+Kall;50.542;6.563;119
+Kaldenkirchen;51.320;6.198;101
+#DE;Rheinland-Pfalz
+Mülheim-Kärlich;50.385;7.499;105
+Kandel;49.083;8.197;84
+Kastellaun;50.069;7.442;53
+Sankt Katharinen;50.583;7.383;35
+Kaisersesch;50.231;7.139;30
+Treis-Karden;50.172;7.302;23
+Katzenelnbogen;50.267;7.973;22
+Katzwinkel;50.815;7.822;20
+Kaltenengers;50.417;7.550;19
+Katzweiler;49.500;7.700;17
+Kamp-Bornhofen;50.223;7.624;16
+Kadenbach;50.383;7.733;15
+Kasbach-Ohlenberg;50.583;7.267;14
+Kasel;49.762;6.732;12
+Kallstadt;49.491;8.176;11
+Kaub;50.088;7.761;10
+Kapsweyer;49.044;8.022;10
+Kreimbach-Kaulbach;49.550;7.633;10
+Kapellen-Drusweiler;49.102;8.031;9
+Kaifenheim;50.245;7.226;8
+Kausen;50.496;7.658;8
+Käshofen;49.333;7.417;7
+Kalenborn;50.615;7.315;7
+Kaden;50.548;7.915;7
+Kaltenholzhausen;50.300;8.100;6
+Kanzem;49.667;6.578;6
+Katzenbach;49.645;7.809;6
+Karbach;50.150;7.617;5
+Kappel;50.000;7.367;5
+Kalt;50.267;7.395;5
+Kalenborn-Scheuern;50.250;6.600;5
+Kaltenborn;50.400;7.017;4
+Kastel-Staadt;49.565;6.559;4
+Karlshausen;50.024;6.228;4
+Sankt Katharinen;49.867;7.767;4
+Kail;50.183;7.233;3
+Kasdorf;50.206;7.784;3
+Kammerforst;50.463;7.676;3
+Kalenborn;50.267;7.083;2
+Karl;50.050;6.800;2
+Kaperich;50.250;7.033;2
+Kalkofen;49.733;7.833;2
+Kappeln;49.683;7.567;2
+Katzwinkel;50.250;6.917;1
+Kaschenbach;49.876;6.480;0
+Kausen;50.741;7.868;0
+Kalenborn;50.550;7.000;0
+#DE;Saxony-Anhalt
+Kalbe;52.657;11.386;28
+Karsdorf;51.271;11.658;21
+Kayna;50.994;12.237;15
+Kakerbeck;52.667;11.279;9
+Kamern;52.748;12.113;8
+Kade;52.379;12.267;7
+Kakau;51.804;12.433;6
+Karow;52.345;12.263;5
+#DE;Schleswig-Holstein
+Kappeln;54.661;9.931;97
+Kasseedorf;54.166;10.721;16
+Kayhude;53.756;10.132;12
+Kastorf;53.746;10.567;11
+Kattendorf;53.843;10.023;9
+Kampen;53.858;9.939;6
+Kalübbe;54.120;10.281;6
+Karby;54.624;9.973;6
+Kasseburg;53.567;10.417;6
+Kampen;54.954;8.342;5
+Kabelhorst;54.216;10.923;5
+Kaaks;53.990;9.470;4
+Karlum;54.833;8.967;2
+Kankelau;53.550;10.568;2
+Katharinenheerd;54.335;8.829;2
+Karolinenkoog;54.283;8.967;1
+Kaisborstel;54.014;9.481;1
+#DE;State of Berlin
+Karlshorst;52.484;13.532;282
+Kaulsdorf;52.511;13.580;194
+Karow;52.609;13.481;188
+Karolinenhof;52.392;13.635;19
+#DE;Thuringia
+Kahla;50.807;11.585;74
+Katharinenberg;51.181;10.261;31
+Kaulsdorf;50.617;11.433;30
+Kamsdorf;50.643;11.454;30
+Katzhütte;50.552;11.053;22
+Kaltennordheim;50.626;10.159;19
+Kauerndorf;51.000;12.433;11
+Kaltenwestheim;50.610;10.117;10
+Kannawurf;51.267;11.133;10
+Kammerforst;51.122;10.423;9
+Kaltensundheim;50.606;10.156;9
+Kalbsrieth;51.342;11.340;8
+Kallmerode;51.350;10.300;6
+Kapellendorf;50.975;11.469;5
+Karlsdorf;50.800;11.800;1
+#DK;Central Jutland
+Karup;56.307;9.168;22
+#DK;North Denmark
+Kås;57.198;9.672;20
+#DK;Zealand
+Karise;55.307;12.197;24
+#DZ;Adrar
+Kasbate El Djena;27.020;1.045;80
+#DZ;Timimoun
+Ksar Kaddour;29.589;0.374;10
+#EE;Hiiumaa
+Kärdla;58.998;22.749;32
+Käina;58.828;22.777;9
+#EE;Järvamaa
+Kareda;58.961;25.810;8
+#EE;Lääne-Virumaa
+Kadrina;59.335;26.145;24
+#EE;Põlvamaa
+Kanepi;57.983;26.756;6
+#EE;Raplamaa
+Kaerepere;58.966;24.844;5
+#EE;Saare
+Kärla;58.336;22.260;10
+#EE;Tartu
+Suure-Kambja;58.221;26.706;7
+Kallaste;58.663;27.162;7
+Kambja;58.231;26.701;6
+Käärdi;58.208;26.411;6
+#EE;Viljandimaa
+Karksi-Nuia;58.103;25.563;16
+Karksi;58.117;25.588;5
+#EG;Monufia
+Kafr Shukr;30.550;31.244;309
+#EG;South Sinai
+Sānt Kātrīnā;28.562;33.950;0
+#ET;Amhara
+Kara K’orē;10.422;39.935;75
+#FI;Central Finland
+Karstula;62.867;24.783;35
+Kannonkoski;62.967;25.250;12
+Kaipola;61.816;25.235;9
+#FI;Central Ostrobothnia
+Kannus;63.900;23.900;53
+Kälviä;63.861;23.453;44
+Kaustinen;63.549;23.688;41
+#FI;Kanta-Häme
+Kalvola;61.101;24.122;34
+#FI;Kymenlaakso
+Katariina;60.453;26.943;7
+#FI;North Ostrobothnia
+Kalajoki;64.250;23.950;122
+Kaakkuri;64.960;25.530;66
+Kaukovainio;64.992;25.518;48
+Kaijonharju;65.060;25.480;39
+Karjasilta;64.999;25.491;38
+Kärsämäki;63.967;25.767;24
+#FI;North Savo
+Karttula;62.896;26.970;34
+Kaavi;62.983;28.500;26
+Kangaslampi;62.296;28.253;16
+#FI;Ostrobothnia
+Kaskinen;62.384;21.223;13
+Kållby;63.625;22.896;11
+#FI;Paijat-Hame
+Kärkölä;60.917;25.250;0
+#FI;Pirkanmaa
+Kaukajärvi;61.468;23.885;128
+Kaleva;61.498;23.805;51
+Kalevanrinne;61.493;23.810;37
+Kalkku;61.496;23.580;33
+Kaakinmaa;61.494;23.748;29
+Kalevanharju;61.493;23.785;23
+Kämmenniemi;61.630;23.837;20
+Hervanta kaakko;61.446;23.867;19
+Kaarila;61.502;23.657;15
+#FI;Satakunta
+Kankaanpää;61.800;22.417;126
+Karvia;62.133;22.567;22
+Karvia;62.200;22.650;0
+#FI;South Karelia
+Karhuvuori;61.044;28.244;20
+#FI;South Ostrobothnia
+Kauhajoki;62.433;22.183;125
+Karijoki;62.309;21.709;11
+#FI;South Savo
+Kangasniemi;61.994;26.648;51
+#FI;Southwest Finland
+I kaupunginosa;60.452;22.283;81
+VI kaupunginosa;60.455;22.270;75
+VII kaupunginosa;60.451;22.259;44
+III kaupunginosa;60.444;22.266;35
+Karinaisten Kirkonkylä;60.671;22.773;25
+Kaerla;60.479;22.265;22
+Kärsämäki;60.486;22.289;20
+Kastu;60.472;22.276;20
+Katariina;60.415;22.279;13
+Kähäri;60.463;22.255;9
+Kakskerta;60.363;22.217;6
+Kaistarniemi;60.403;22.250;6
+#FI;Uusimaa
+Kallio;60.184;24.950;271
+Kaarela;60.252;24.881;264
+Kannelmäki;60.242;24.886;133
+Kamppi;60.168;24.930;121
+Kauniainen;60.212;24.728;102
+Karis;60.072;23.662;89
+Karkkila;60.534;24.210;84
+Käpylä;60.213;24.948;81
+Kaitaa;60.146;24.687;69
+Kallahti;60.193;25.137;69
+Kauklahti;60.193;24.600;61
+Kaivoksela;60.268;24.869;60
+Kalasatama;60.185;24.979;57
+Karakallio;60.233;24.761;57
+Katajanokka;60.166;24.971;50
+Kärkölä;60.613;23.942;49
+Karhusuo;60.228;24.623;27
+Kalajärvi;60.305;24.737;26
+Karjalohja;60.240;23.718;17
+Kaupunginkallio;60.198;24.647;17
+Kaartinkaupunki;60.165;24.947;13
+#FM;Pohnpei State
+Kapingamarangi;1.079;154.808;0
+#FR;Grand Est
+Kaysersberg;48.138;7.264;28
+Kaltenhouse;48.791;7.832;20
+Kalhausen;49.023;7.154;9
+Kanfen;49.439;6.109;8
+Katzenthal;48.108;7.282;5
+Kappelen;47.619;7.439;5
+#GA;Estuaire
+Kango;0.172;10.109;57
+#GE;Imereti
+K’atskhi;42.284;43.209;20
+#GE;Kakheti
+K’ardenakhi;41.674;45.889;39
+#GE;Kvemo Kartli
+Kazreti;41.382;44.420;55
+#GE;Shida Kartli
+Kaspi;41.928;44.424;123
+Kareli;42.022;43.896;67
+#GL;
+Kangaatsiaq;68.306;-53.464;5
+#GL;Qeqqata
+Kangerlussuaq;67.009;-50.689;5
+#GM;Central River
+Karantaba;13.667;-15.033;18
+Kass Wollof;13.783;-14.933;11
+Katamina;13.550;-15.283;6
+#GM;Lower River
+Kaiaf;13.400;-15.617;18
+Karantaba;13.433;-15.517;14
+#GM;North Bank
+Katchang;13.500;-15.750;17
+Medina Kanuma;13.493;-16.523;8
+#GM;Western
+Kaimbujae NDing;13.285;-16.621;92
+Kartung;13.095;-16.762;52
+Kalagi;13.249;-15.836;28
+#GN;Faranah
+Kalinko;11.117;-11.183;4
+#GN;Kankan Region
+Karfamoria;10.417;-9.267;0
+#GR;Attica
+Kalývia Thorikoú;37.839;23.925;144
+Kálamos;38.284;23.863;49
+Kapandríti;38.216;23.879;35
+Káto Soúlion;38.168;24.016;21
+Karellás;37.934;23.865;16
+Kallitechnoúpoli;38.026;23.958;9
+Ergatikés Katoikíes Attikís;37.717;24.036;8
+Kalloní;37.539;23.289;7
+Lákka Kalogírou;37.994;23.386;5
+#GR;Central Greece
+Karpenísi;38.912;21.798;69
+Kárystos;38.013;24.416;51
+Kaména Voúrla;38.778;22.786;28
+Káto Tithoréa;38.608;22.713;28
+Kaparéllion;38.237;23.214;15
+Kastélla;38.570;23.631;14
+Kainoúryion;38.793;22.725;11
+Kastráki;38.417;21.896;9
+Kástron;38.494;23.160;8
+Kalochóri - Panteíchi;38.388;23.596;8
+Kallithea - Moustafádhes;38.311;23.439;7
+Karavómilos;38.889;22.708;6
+#GR;Central Macedonia
+Kalamariá;40.583;22.950;915
+Néa Kallikráteia;40.313;23.063;101
+Kalochóri;40.642;22.857;46
+Káto Mitroúsi;41.058;23.457;41
+Kardía;40.469;22.994;34
+Kallithéa;40.274;22.578;29
+Kassándreia;40.048;23.414;28
+Karyótissa;40.769;22.313;20
+Káto Scholári;40.429;23.030;20
+Karítsa;40.187;22.482;18
+Kalí;40.819;22.178;18
+Kavallári;40.715;23.046;16
+Kalýves Polygýrou;40.287;23.390;13
+Kallithéa;40.074;23.446;12
+Kalá Déndra;41.099;23.424;11
+Kalývia;40.755;22.218;11
+Káto Kamíla;41.021;23.483;11
+Káto Lipochóri;40.758;22.180;11
+Kampánis;40.890;22.917;10
+Kampochóri;40.610;22.370;9
+Kalamotó;40.556;23.373;9
+Karperí;41.132;23.304;8
+Kavásila;40.591;22.332;8
+Káto Miliá;40.254;22.343;8
+Áno Kamíla;41.057;23.424;7
+Kalándra;39.971;23.401;7
+Katachás;40.467;22.542;7
+Kastanás;40.819;22.659;6
+Kastanoússa;41.277;22.894;6
+Kallípoli;40.790;22.233;6
+#GR;Crete
+Káto Goúves;35.329;25.314;22
+Kastélli;35.209;25.338;18
+Kalýves;35.450;24.175;15
+Káto Asítai;35.203;24.998;13
+Kaló Chorió;35.045;26.157;12
+Káto Chorió;35.049;25.791;9
+Vatheianós Kámpos;35.321;25.244;9
+Karterós;35.330;25.206;8
+Kamilári;35.034;24.790;8
+Káto Kalésia;35.286;25.056;7
+Adelianós Kámpos;35.372;24.541;7
+Kavoúsi;35.123;25.858;6
+Áno Kalésia;35.284;25.059;5
+Kavrochóri;35.308;25.047;5
+Kastrí;34.835;24.086;0
+#GR;East Macedonia and Thrace
+Kalampáki;41.050;24.183;35
+Néa Karváli;40.961;24.511;20
+Néa Karyá;40.906;24.707;14
+Kalós Agrós;41.105;24.086;13
+Kalí Vrýsi;41.147;23.907;12
+Kallífytos;41.173;24.215;11
+Kamariótissa;40.475;25.475;10
+Kastaniés;41.646;26.477;7
+Karotí;41.406;26.426;7
+Karianí;40.751;23.983;6
+Skála Kalliráchis;40.706;24.534;6
+Kavýli;41.562;26.515;5
+Káto Nevrokópi;41.350;23.867;0
+#GR;Epirus
+Katsikás;39.623;20.888;52
+Kardamítsia;39.678;20.820;32
+Kanaláki;39.234;20.600;24
+Kalamiá;39.165;20.932;10
+Kanáli;39.070;20.700;10
+Kampí;39.218;20.900;9
+Káto Neochorópoulo;39.640;20.841;8
+Káto Mármara;39.643;20.828;7
+Kastrí;39.552;20.274;7
+Kalpáki;39.888;20.624;6
+Kalóvatos;39.127;20.918;6
+Kastrítsa;39.631;20.922;6
+Áno Kalentíni;39.250;21.185;2
+#GR;Ionian Islands
+Kanáli;39.606;19.892;41
+Katastárion;37.830;20.758;13
+Kalamákion;37.742;20.903;12
+Karousádes;39.780;19.745;10
+Káto Korakiána;39.690;19.828;10
+Káto Agios Márkos;39.706;19.833;9
+Kassiopi;39.788;19.921;8
+Kastanéa;39.593;19.885;8
+Kalipádhon;37.801;20.838;7
+Kávos;39.390;20.108;7
+Kallitéros;37.758;20.901;6
+Karyá;38.759;20.649;6
+Káto Garoúna;39.539;19.865;6
+Kariótai;38.798;20.715;5
+Kavvadádes;39.746;19.679;5
+#GR;Mount Athos
+Karyes;40.257;24.245;2
+#GR;North Aegean
+Néon Karlovásion;37.792;26.705;102
+Kalloní;39.233;26.207;78
+Kardámyla;38.529;26.092;19
+Kallimasiá;38.294;26.102;10
+Karyés;38.391;26.096;6
+Kalamotí;38.234;26.045;6
+Kápi;39.334;26.311;5
+Káto Trítos;39.086;26.433;5
+Karavóstamo;37.630;26.221;5
+#GR;Peloponnese
+Káto Glykóvrysi;36.828;22.777;18
+Káto Dhiminió;38.025;22.733;12
+Kamári;38.093;22.582;9
+Káto Examília;37.908;22.940;8
+Káto Almyrí;37.849;23.003;7
+Káto Ássos;37.947;22.830;7
+Kandíla;37.772;22.379;7
+Káto Pitsá;38.109;22.535;7
+Kariótika Karyás;38.064;22.647;6
+Kalón Nerón;37.299;21.702;6
+Kardamýli;36.888;22.233;3
+#GR;South Aegean
+Kálymnos;36.950;26.984;123
+Karpathos;35.507;27.213;78
+Kardámaina;36.783;27.143;21
+Kamara;37.160;26.825;6
+Kámbos;37.353;26.558;6
+Kalavárda;36.341;27.948;5
+#GR;Thessaly
+Kalampáka;39.704;21.627;81
+Megála Kalývia;39.497;21.788;23
+Kallifóni;39.277;21.961;20
+Karditsomagoúla;39.391;21.923;20
+Káto Lekhónia;39.331;23.040;18
+Kastráki;39.717;21.619;12
+Kallíthiro;39.281;21.905;11
+Karpochóri;39.336;22.011;11
+Kanália;39.499;22.886;9
+Kalogrianá;39.465;21.873;8
+Kanália;39.398;21.800;7
+Kalá Nerá;39.306;23.121;6
+Kalomoíra;39.750;21.411;5
+#GR;West Greece
+Káto Achaḯa;38.150;21.550;58
+Katochí;38.412;21.253;28
+Kainoúryion;38.605;21.488;28
+Katoúna;38.785;21.114;16
+Kalávryta;38.032;22.113;16
+Kavásila;37.876;21.264;12
+Kamárai;38.299;21.999;12
+Kallikomo;37.583;21.583;10
+Káto Mazaráki;38.070;21.651;10
+Kalývia;38.617;21.292;10
+Káto Figália;37.441;21.774;10
+Kallithéa;37.552;21.820;9
+Kallithéa;37.910;22.116;9
+Kandíla;38.706;20.947;9
+Kardamás;37.767;21.339;8
+Káto Alissós;38.141;21.576;8
+Káto Kastrítsi;38.291;21.804;8
+Áno Kastrítsi;38.272;21.836;7
+Karaïskákis;38.581;21.092;7
+Kamínia;38.150;21.623;7
+Káto Panagía;37.930;21.147;7
+Karaíika;38.109;21.501;7
+Karátoula;37.736;21.536;6
+Káto Arachovítika;38.329;21.843;6
+Kamaroúla;38.630;21.446;6
+Katákolo;37.656;21.317;6
+Káto Makrinoú;38.487;21.626;6
+Kardiakáfti;37.877;21.241;6
+#GR;West Macedonia
+Kastoria;40.522;21.263;134
+Káto Kleinés;40.849;21.397;21
+Karperó;39.947;21.619;7
+Kastaniá;40.174;22.024;5
+#HK;Eastern District
+Kai Tsui Court;22.262;114.251;34
+#HK;Kowloon City
+Kai Ching Estate;22.333;114.203;119
+Ka Wai Chuen;22.308;114.186;66
+#HK;Kwai Tsing District
+Kau Wa Keng;22.346;114.137;143
+#HK;Southern District
+Ka Lung Court;22.249;114.139;39
+#HK;Wong Tai Sin District
+Kai Tak Garden;22.338;114.195;39
+#HR;Bjelovar-Bilogora
+Kapela;45.988;16.851;4
+#HR;Brod-Posavina
+Nova Kapela;45.199;17.639;8
+Kaniža;45.108;17.886;7
+#HR;County of Osijek-Baranja
+Karanac;45.761;18.684;7
+#HR;Istria
+Kapelica;45.080;14.097;6
+Kaštel;45.433;13.667;6
+Kanfanar;45.122;13.839;5
+Karojba;45.301;13.823;4
+Kaštelir;45.303;13.685;3
+#HR;Karlovac
+Kamanje;45.635;15.396;4
+#HR;Koprivnica-Križevci
+Kalinovac;46.029;17.116;12
+Kalnik;46.128;16.462;3
+#HR;Lika-Senj
+Karlobag;44.528;15.074;4
+#HR;Požega-Slavonia
+Kaptol;45.435;17.726;10
+#HR;Primorje-Gorski Kotar
+Kastav;45.375;14.349;102
+Kampor;44.775;14.719;10
+#HR;Split-Dalmatia
+Kaštel Stari;43.550;16.350;70
+Kaštel Sućurac;43.550;16.426;65
+Kaštel Novi;43.552;16.336;65
+Kaštel Lukšić;43.555;16.367;52
+Kaštel Kambelovac;43.550;16.383;51
+Kaštel Gomilica;43.550;16.400;47
+Kaštel Štafilić;43.550;16.333;28
+Kamen;43.514;16.515;18
+Karakašica;43.735;16.637;7
+Kamenmost;43.426;17.186;4
+#HR;Zadar
+Kali;44.063;15.206;16
+Gornji Karin;44.136;15.634;8
+#HR;Zagreb
+Kašina;45.911;16.124;14
+#HU;Bekes County
+Kaszaper;46.467;20.833;21
+Kardos;46.798;20.718;7
+#HU;Borsod-Abaúj-Zemplén
+Karcsa;48.311;21.805;20
+#HU;Budapest
+Káposztásmegyer;47.589;19.116;215
+#HU;Bács-Kiskun
+Katymár;46.034;19.209;24
+Kaskantyú;46.672;19.387;10
+#HU;Csongrád
+Kardos;46.233;20.617;7
+#HU;Fejér
+Kápolnásnyék;47.240;18.676;32
+Káloz;46.955;18.483;25
+#HU;Győr-Moson-Sopron
+Kapuvár;47.592;17.029;107
+Kajárpéc;47.491;17.639;13
+#HU;Hajdú-Bihar
+Kaba;47.350;21.283;64
+#HU;Heves County
+Kál;47.733;20.267;34
+Karácsond;47.730;20.031;28
+Kápolna;47.767;20.250;14
+#HU;Nógrád
+Karancslapujtő;48.150;19.733;25
+Karancskeszi;48.164;19.697;16
+Kálló;47.749;19.486;16
+Kazár;48.050;19.861;16
+Karancsalja;48.137;19.752;14
+Karancsság;48.117;19.659;12
+Karancsberény;48.184;19.748;7
+#HU;Pest County
+Kartal;47.671;19.542;60
+Kakucs;47.242;19.365;32
+Káva;47.355;19.589;6
+#HU;Somogy County
+Kadarkút;46.236;17.620;27
+Kaposmérő;46.362;17.704;25
+Karád;46.691;17.841;17
+#HU;Szabolcs-Szatmár-Bereg
+Kállósemjén;47.861;21.939;40
+Kántorjánosi;47.933;22.150;22
+Kálmánháza;47.883;21.583;21
+#ID;Aceh
+Kalde Panga;4.556;95.715;0
+Kajeung;4.514;96.132;0
+Karangbaru;4.306;98.027;0
+#ID;Bali
+Banjar Susut Kaja;-8.437;115.330;0
+Lembongan Kawan;-8.690;115.440;0
+Banjar Kampungislamkusamba;-8.563;115.451;0
+Batumadeg Kaja;-8.746;115.507;0
+Pohgending Kangin;-8.432;115.145;0
+Pohgending Kawan;-8.436;115.143;0
+Penatahan Kaja;-8.436;115.126;0
+Banjar Senganan Kangin;-8.369;115.161;0
+Banjar Besakih Kangin;-8.380;115.446;0
+Banjar Karangsuung Kaja;-8.419;115.398;0
+Banjar Penida Kaja;-8.433;115.386;0
+Umasari Kauh;-8.435;115.463;0
+Banjar Jehem Kaja;-8.438;115.376;0
+Banjar Kawan;-8.464;115.381;0
+Banjar Pesaban Kawan;-8.470;115.403;0
+Banjar Kaleran;-8.481;115.384;0
+Kangin;-8.490;115.389;0
+Banjar Katung;-8.310;115.305;0
+Banjar Langgahan Kangin;-8.314;115.271;0
+Banjar Kaleran;-8.512;115.393;0
+Banjar Kawan;-8.556;115.397;0
+Banjar Kanginan;-8.534;115.416;0
+Banjar Kawan;-8.571;115.418;0
+Banjar Kawan;-8.517;115.452;0
+Banjar Kanginan;-8.551;115.461;0
+Banjar Kaler;-8.515;115.490;0
+Kajanan;-8.220;114.941;0
+Banjar Geriana Kangin;-8.434;115.501;0
+Banjar Kawan;-8.489;115.524;0
+Banjar Bau Kawan;-8.380;115.584;0
+Banjar Meliling Kawan;-8.509;115.082;0
+Banjar Batuaji Kaja;-8.513;115.110;0
+Banjar Soka Kaja;-8.524;115.009;0
+Banjar Tegalmengkeb Kaja;-8.533;115.034;0
+Banjar Baturiti Kaja;-8.541;115.083;0
+Banjar Pangkungkarung Kangin;-8.544;115.104;0
+Banjar Beraban Kangin;-8.557;115.042;0
+Banjar Tibubiyu Kaja;-8.559;115.050;0
+Banjar Batanyuh Kaja;-8.508;115.168;0
+Banjar Karangsuling;-8.600;115.195;0
+Banjar Kayangan;-8.623;115.230;0
+Wongaya Kaja;-8.390;115.111;0
+Rejasa Kaja;-8.461;115.117;0
+Kesiutkawan Kaja;-8.480;115.109;0
+Banjar Kayuputih;-8.183;115.042;0
+Banjar Kayubihi;-8.397;115.363;0
+Banjar Dujung Kaja;-8.401;115.289;0
+Banjar Apuan Kaja;-8.477;115.330;0
+Banjar Madangan Kaja;-8.475;115.324;0
+Bongancina Kaja;-8.334;114.949;0
+Kanginan;-8.287;114.982;0
+Kauhan;-8.267;114.972;0
+Banjar Kampungbugis;-8.105;115.087;0
+Banjar Kampungkajanan;-8.107;115.092;0
+Banjar Kaliuntu Satu;-8.112;115.082;0
+Banjar Kampunganyar;-8.109;115.086;0
+Banjar Kangkaang;-8.357;115.612;0
+Biaslantang Kaler;-8.336;115.629;0
+Karyadharma;-8.704;115.219;0
+Kangin;-8.833;115.127;0
+Baturinggit Kaja;-8.246;115.563;0
+Jungutbatu Kaja Dua;-8.677;115.448;0
+Banjar Kajanan;-8.123;115.123;0
+Banjar Kawan;-8.463;115.353;0
+#ID;Banten
+Kampungmasjid;-6.427;105.971;0
+Karangbolong;-6.629;105.650;0
+Kapinango;-6.413;105.862;0
+Kandang Timur;-6.804;106.006;0
+Kaduranca;-6.361;105.930;0
+Kadupandak;-6.506;105.969;0
+Kadumula;-6.516;105.966;0
+Kadujajar;-6.748;106.026;0
+Kadugedong;-6.364;106.100;0
+Kaduengang;-6.260;106.074;0
+Kadubitung;-6.537;106.353;0
+Kadubeureum;-6.359;105.942;0
+Karangsari;-6.436;105.972;0
+Kaburon;-6.287;106.127;0
+Karangtanjung;-6.289;106.128;0
+Kadubadak;-6.648;105.861;0
+Karamat;-6.788;105.721;0
+Kampungsawah;-6.676;105.976;0
+Kalapadua;-6.564;105.855;0
+Kampungbaru;-6.533;105.900;0
+Kampungmasjid;-6.566;105.891;0
+Kadumelati;-6.506;105.921;0
+Kampungruweh;-6.583;105.984;0
+Kampunglistrik;-6.378;105.829;0
+Kadubadak;-6.391;105.871;0
+Kadupayung;-6.397;105.848;0
+Kadugadung;-6.393;105.856;0
+Kampungpinggirkali;-6.440;105.847;0
+Kaducukang;-6.393;105.918;0
+Kadusirung Hilir;-6.430;105.935;0
+Kaduseeng;-6.396;105.969;0
+Kadupinang;-6.420;105.969;0
+Kadukandel;-6.433;105.910;0
+Karangtengah;-6.459;105.887;0
+Kadubera;-6.459;105.921;0
+Kampungpasar;-6.505;106.194;0
+Kadulari;-6.545;106.161;0
+Kadurahayu;-6.569;106.129;0
+Kaduketug;-6.598;106.225;0
+Kasepen;-6.312;105.843;0
+Kaducondong;-6.347;105.855;0
+Kalepasan;-6.260;106.080;0
+Kadulomber;-6.370;106.041;0
+Kalahang;-6.361;106.053;0
+Kadubincarung;-6.352;106.109;0
+Kadomas;-6.329;106.110;0
+Kabayancitiis;-6.312;106.110;0
+Kadumantung;-6.290;106.118;0
+Karangcombong;-6.630;106.267;0
+Kawoyang;-6.243;105.863;0
+Kadukotok;-6.357;105.891;0
+Kadubamban;-6.319;105.899;0
+Kaduheuleut;-6.336;105.898;0
+Kadupager;-6.349;105.935;0
+Kadujangkung;-6.260;105.947;0
+Kadutalahab;-6.348;105.948;0
+Kadukoneng;-6.265;105.968;0
+Kadujampang;-6.306;105.975;0
+Kaduronyok;-6.373;105.961;0
+Kalahang;-6.280;105.994;0
+Karangdawa Barat;-6.132;106.111;0
+Kalibuntu;-6.213;106.114;0
+Kadukaung;-6.248;106.107;0
+Kaduela;-6.245;106.081;0
+Kampungsawah Landeuh;-6.248;106.010;0
+Kadubetara;-6.627;106.072;0
+Pamundayan Kaler;-6.697;106.025;0
+Kandangsapi;-6.743;106.029;0
+Kaduranca;-6.220;105.925;0
+Kadumonyong;-6.173;105.885;0
+Kalumpang;-6.213;105.953;0
+Kadugadung;-6.383;106.018;0
+Kampungdukuh;-6.402;106.030;0
+Kadungabaris;-6.405;106.090;0
+Kaum;-6.478;106.116;0
+Kadusimbar;-6.422;106.089;0
+Kampungsawah;-6.311;105.990;0
+#ID;Bengkulu
+Karang Tinggi;-3.750;102.422;0
+#ID;Central Java
+Karangdowo;-6.738;111.043;0
+Karangasem;-6.756;111.582;0
+Karanganyar;-7.598;110.944;0
+Karanganyar;-6.707;111.083;0
+Kapuan;-7.189;111.557;0
+Kalipang;-6.724;111.654;0
+Kaliori;-6.702;111.248;0
+Kajen;-7.032;109.577;0
+Karanglewas;-7.554;109.139;0
+Karangtengah;-7.566;109.189;0
+Karangjati;-7.581;109.223;0
+Karangrena;-7.607;109.129;0
+Kaliterus;-7.624;109.198;0
+Karangbadar Kidul;-7.706;109.031;0
+Kaliduren;-7.560;109.098;0
+Kadengan;-7.184;111.388;0
+Karangboyo;-7.129;111.600;0
+Karangtalun;-7.020;111.351;0
+Karangtengah;-7.040;111.317;0
+Karanganyar;-7.666;108.820;0
+Kalenaren;-7.580;108.785;0
+Kalenpring;-7.585;108.761;0
+Kajen;-6.607;111.059;0
+Kalimati;-6.759;111.238;0
+Karang Wetan;-6.812;111.175;0
+Krajan Karangwage;-6.644;111.071;0
+Kadilangu;-6.646;111.086;0
+Krajan Kajar;-6.668;111.072;0
+Kalangan;-6.705;111.106;0
+Karangnongko;-6.718;111.020;0
+Kaborongan;-6.746;111.039;0
+Karangrowo;-6.745;111.089;0
+Kalisabuk;-6.693;111.129;0
+Kauman;-6.718;111.146;0
+Karangboyo;-6.732;111.153;0
+Karang;-6.734;111.159;0
+Karangturi;-6.698;111.308;0
+Kabongan Lor;-6.705;111.357;0
+Kasingan;-6.707;111.352;0
+Karanggeneng;-6.702;111.330;0
+Karangsekar;-6.711;111.296;0
+Kabongan Kidul;-6.708;111.358;0
+Kaliombo Wetan;-6.787;111.362;0
+Karangasem;-6.851;111.364;0
+Kalinanas;-6.863;111.261;0
+Karangori;-6.932;111.288;0
+Kalangan;-6.942;111.372;0
+Kalilu;-6.683;111.488;0
+Karangrejo;-6.691;111.453;0
+Kajar;-6.691;111.477;0
+Karangturi;-6.702;111.445;0
+Karasgede;-6.710;111.434;0
+Kasreman;-6.720;111.415;0
+Karaskepoh;-6.722;111.439;0
+Karanglo;-6.722;111.443;0
+Karangnongko;-6.750;111.537;0
+Kapasan;-6.777;111.379;0
+Karangori Kidul;-6.796;111.400;0
+Karanganyar;-6.795;111.428;0
+Kadiwono;-6.860;111.431;0
+Kajar;-6.882;111.481;0
+Karangasem;-6.899;111.487;0
+Kalirejo;-6.923;111.434;0
+Karanggeneng;-6.925;111.450;0
+Karanganyar;-6.928;111.489;0
+Kawengan;-6.939;111.472;0
+Karang;-6.938;111.497;0
+Karangjati;-6.956;111.426;0
+Kauman;-6.969;111.408;0
+Kajangansawan;-6.970;111.400;0
+Karangnongko;-6.987;111.397;0
+Karanggedang;-7.301;108.725;0
+Karanganyar;-7.331;108.645;0
+Kaduluhur;-7.193;108.633;0
+Kaliprak;-6.886;111.583;0
+Karangtengah;-7.443;108.761;0
+Kauman;-7.480;108.786;0
+Karangsalam;-7.443;108.828;0
+Karanggintung;-7.458;108.859;0
+Karangharjo;-6.699;111.625;0
+Karanglincak;-6.701;111.628;0
+Karanganyar;-6.704;111.631;0
+Karangmangu;-6.742;111.674;0
+Karangtengah Lor;-7.355;108.804;0
+Kandayakan Satu;-7.137;108.783;0
+Kadumanis;-7.176;108.867;0
+Kampunganyar;-6.511;111.036;0
+Kampunganyar;-6.551;111.051;0
+Karanggeneng;-6.786;111.395;0
+#ID;Central Sulawesi
+Kaleroang;-3.052;122.387;0
+Kasiguncu;-1.421;120.655;0
+Kali;1.162;121.429;0
+#ID;East Java
+Kayuaru;-6.913;115.558;0
+Kasiyan;-8.315;113.469;0
+Karangturi;-8.278;111.581;0
+Karangsono;-8.227;113.520;0
+Karangrejo;-8.003;111.909;0
+Karanggeneng;-6.990;112.374;0
+Karangdowo;-6.791;111.895;0
+Karangharjo Kidul;-8.312;114.048;0
+Karangan;-8.088;111.659;0
+Kapongan;-7.691;114.062;0
+Kampak;-8.175;111.661;0
+Kalitengah;-6.995;112.400;0
+Kalitelo;-8.257;112.434;0
+Kalipuro;-8.169;114.359;0
+Kalijeruk;-8.065;113.339;0
+Kalidawir;-8.181;111.972;0
+Kalibaru;-8.290;113.986;0
+Kalangbret;-8.053;111.865;0
+Kademangan;-8.147;112.144;0
+Kasembon;-8.088;112.670;0
+Kalisari;-8.023;112.648;0
+Kambingan;-8.012;112.710;0
+Kasri;-8.109;112.677;0
+Karangsuko;-8.167;112.599;0
+Kademangan;-8.214;112.599;0
+Kanigorokrajan;-8.185;112.579;0
+Kalimati;-7.009;112.500;0
+Kalanganyartambak;-7.399;112.794;0
+Karangwungu;-7.000;112.361;0
+Karangsonojabon;-8.169;111.956;0
+Karangtalun Lor;-8.180;111.969;0
+Kaligentong;-8.228;111.990;0
+Karangsono;-8.154;112.006;0
+Kalipare;-8.207;112.466;0
+Kamulan;-8.081;112.291;0
+Kalimanis;-8.045;112.437;0
+Kacangan Lor;-7.147;111.668;0
+Katur;-7.159;111.719;0
+Kawengan;-7.071;111.681;0
+Karuk;-7.111;111.727;0
+Karang Kulon;-7.051;112.424;0
+Kandangan;-8.067;113.090;0
+Karangrejo;-8.045;113.176;0
+Kajaran;-8.085;113.191;0
+Karangharjo;-8.254;113.836;0
+Karangsono;-8.140;112.206;0
+Kanigoro;-8.130;112.219;0
+Karanganyar;-8.066;112.757;0
+Kaliwates;-8.182;113.671;0
+Karangsadang;-8.143;113.780;0
+Karangkedawung;-8.214;113.772;0
+Kampunganyar Krajan;-8.174;114.283;0
+Krajan Kaliglagah;-8.058;113.365;0
+Karanglo;-8.385;114.278;0
+Karangbayat;-8.104;113.420;0
+Karangsari;-8.227;113.262;0
+Karangsumber;-8.084;113.876;0
+Kaulon;-8.161;112.281;0
+Kadipaten;-8.136;113.216;0
+Karangtengah;-8.244;113.179;0
+Kalianyar Selatan;-8.013;113.829;0
+Karangmelok;-8.041;113.829;0
+Karangpeton;-8.125;113.781;0
+Kaliasin;-8.220;114.378;0
+Kaliboto;-8.043;111.980;0
+Kanugrahan;-8.050;111.900;0
+Kauman;-8.037;111.858;0
+Karangwaru;-8.070;111.898;0
+Karanggayam;-8.100;111.911;0
+Kalibaru Kulon;-8.288;113.979;0
+Kayen;-6.825;111.741;0
+Karangtengah;-6.879;111.632;0
+Karanggeneng;-6.939;111.672;0
+Kablukan;-6.984;111.710;0
+Karangrejo;-6.802;111.836;0
+Karangmulyo;-6.890;111.908;0
+Kapu;-6.889;111.989;0
+Kasiman;-6.874;111.886;0
+Karangasem;-6.806;111.892;0
+Krajan Karangsari;-6.884;112.039;0
+Karangsari;-6.885;112.049;0
+Kajongan;-6.893;112.060;0
+Karang;-6.909;112.056;0
+Kalimeneng;-8.284;112.090;0
+Kaligrenjeng;-8.274;112.129;0
+Kaligambir;-8.279;112.276;0
+Karangagung Timur;-6.900;112.168;0
+Karang Lor;-6.920;112.171;0
+Kalisangkrah Lor;-8.285;112.388;0
+Karangwungu Lor;-6.996;112.365;0
+Kaligerman;-6.998;112.329;0
+Karangrejo;-6.993;112.322;0
+Kanugrahan;-6.992;112.299;0
+Karangtawar;-6.965;112.339;0
+Karangcangkring;-6.985;112.378;0
+Karangrejo;-6.952;112.555;0
+Kauman;-6.990;112.563;0
+Karangtengah;-8.214;111.428;0
+Kaliuling;-8.267;112.951;0
+Karangduren Dua;-8.272;113.494;0
+Kauman;-8.372;113.476;0
+Karanganyarkrajan;-8.321;113.612;0
+Kandangan;-8.541;113.971;0
+Karangsudo;-8.223;111.529;0
+Kademangan;-8.180;111.668;0
+Karangrejokrajan;-8.192;111.659;0
+Krajan Karanganyar;-8.083;111.562;0
+Kasreman Wetan;-8.146;111.841;0
+Karangsari;-8.071;111.825;0
+Karangtengah;-8.086;111.823;0
+Kalibuntu;-7.736;113.417;0
+Karangdalam;-7.189;113.512;0
+Kalidawe;-8.253;112.012;0
+Kadur;-7.093;113.559;0
+Karangjati;-7.052;113.722;0
+Kalang Mangga;-7.225;113.782;0
+Karanganyar;-7.001;113.918;0
+Kalkal Barat;-6.997;112.819;0
+Karangasem Laok;-6.936;112.863;0
+Karangpao;-6.955;112.851;0
+Karangduwak;-6.979;112.847;0
+Kandang;-6.932;112.879;0
+Karang;-6.895;112.939;0
+Karang Tengah;-6.888;113.081;0
+Kapasan;-6.900;113.186;0
+Kalebun;-6.943;113.484;0
+Kaceng;-6.914;113.795;0
+Karangpocok;-6.921;113.848;0
+Kayukembang;-6.934;113.981;0
+Kalerker;-6.918;114.037;0
+Karangkeng;-6.930;114.018;0
+Karangnangka;-7.152;114.570;0
+Kajisara;-6.878;115.507;0
+Karengan;-7.068;113.959;0
+#ID;East Kalimantan
+Kahala;-0.015;116.363;0
+#ID;East Nusa Tenggara
+Kawangu;-9.673;120.341;0
+Kapan;-9.735;124.274;0
+Kalikasa;-8.434;123.468;0
+Kahale;-9.696;119.105;0
+Kabir;-8.255;124.215;0
+Kananggar;-10.043;120.362;0
+Kakaek;-10.732;123.258;0
+Kamubheka;-8.663;121.489;0
+Kanganara;-8.624;121.841;0
+Karipidita;-9.714;120.030;0
+Kaca;-8.751;120.227;0
+Karita;-9.931;120.101;0
+Kabor;-8.621;122.215;0
+Kawangohari;-9.541;119.003;0
+Kapakabisa;-9.722;119.300;0
+Kabukarudi;-9.725;119.360;0
+Kambatatamakawu;-9.421;119.894;0
+Kawit;-8.722;120.552;0
+Kaca;-8.736;120.572;0
+Kalimbukuni;-9.636;119.436;0
+Kalembutillu;-9.560;119.244;0
+Katikuloko;-9.598;119.543;0
+Kabondok;-9.599;119.572;0
+Kampungbajo;-8.346;120.148;0
+Kawapante;-8.646;122.296;0
+Karara;-9.649;120.242;0
+Kalumbang;-9.887;120.654;0
+Kawangu Satu;-9.678;120.328;0
+Kamalaputi;-9.648;120.263;0
+Kahabe;-10.568;121.931;0
+Karafao;-10.582;123.259;0
+Kaisalun;-10.302;123.357;0
+Kampungbaru;-9.909;123.649;0
+Kampungtengah;-9.925;124.142;0
+Kampungbaru;-9.863;124.280;0
+Kampungtengah;-9.568;124.465;0
+Kasmabaki;-9.670;123.684;0
+Kaem;-9.773;123.866;0
+Kairane;-10.156;123.944;0
+Kakan;-10.006;124.464;0
+Kalunan;-8.390;124.668;0
+Kamentaha;-8.197;124.612;0
+Kampungraja;-8.216;124.517;0
+Kaohua;-8.206;123.818;0
+Karangora;-8.448;123.508;0
+Kampungsusah;-8.305;123.237;0
+Kanariblolong;-8.289;123.069;0
+Karawatung;-8.452;123.017;0
+Kalelu;-8.542;122.937;0
+Kawaliwu;-8.272;122.896;0
+Kanada;-8.430;122.768;0
+Kapunduk;-9.450;120.048;0
+Karawatu;-9.702;120.514;0
+Kandangubuku;-9.873;120.652;0
+Kaliuda;-10.165;120.714;0
+Kalangga;-10.160;120.314;0
+Kaloghodalo;-9.547;118.987;0
+Kanjilu;-9.778;120.058;0
+Kabandang;-9.745;120.251;0
+#ID;Highland Papua
+Karubaga;-3.699;138.458;67
+#ID;Lampung
+Kasui;-4.716;104.450;0
+Kalianda;-5.738;105.592;0
+Kalirejo;-5.226;104.961;0
+Umbulan Kapiak;-4.834;104.529;0
+#ID;Maluku
+Kairatu;-3.352;128.369;0
+#ID;North Kalimantan
+Kayan Hulu;3.826;115.867;0
+#ID;North Sulawesi
+Kawangkoan;1.205;124.782;0
+Kauditan;1.391;125.034;0
+#ID;North Sumatra
+Aek Kanopan;2.570;99.653;0
+#ID;Papua
+Kasonawejo;-2.282;138.035;0
+Kameri;-0.982;134.805;0
+#ID;Riau
+Pangkalan Kasai;-0.589;102.390;0
+Buluh Kasap;1.681;101.456;0
+Kampung Laksamana;1.679;101.439;0
+Parit Kali Patopah;2.020;100.645;0
+Kampung Jawa;2.177;100.817;0
+Kador;2.041;101.697;0
+#ID;South Kalimantan
+Kasarangan;-2.626;115.297;0
+Karangintan;-3.412;115.013;0
+Kandangan;-2.784;115.277;0
+#ID;South Sulawesi
+Kadai;-4.808;120.342;0
+#ID;South Sumatra
+Kayu Agung;-3.392;104.831;0
+#ID;Southwest Papua
+Kabare;-0.015;130.832;0
+#ID;West Java
+Kalapagenep;-7.807;108.293;0
+Dalamdesa Kalapadua;-7.004;108.227;0
+Kawunglarang;-7.165;108.483;0
+Kawali;-7.185;108.370;0
+Karangsari;-7.099;107.934;0
+Karangpawitan;-7.206;107.946;0
+Karangnunggal;-7.628;108.134;0
+Karangbenda;-7.692;108.511;0
+Kalipucang;-7.643;108.753;0
+Kalibunder;-7.263;106.722;0
+Kadupandak;-7.261;107.047;0
+Kadugede;-7.004;108.454;0
+Desa Kaler Gunungcupu;-7.295;108.230;0
+Kampungdesa;-7.572;107.860;0
+Cihuni Kaler;-7.166;107.992;0
+Kadaka;-6.519;106.500;0
+Karangpapak;-6.960;106.472;0
+Karadenan;-7.338;106.621;0
+Karangnenggang;-7.375;106.815;0
+Karangsari;-7.576;107.618;0
+Karees;-7.651;107.873;0
+Karangpawitan;-7.428;107.383;0
+Kalijaga;-7.213;106.649;0
+Karajeun;-7.220;106.879;0
+Kadudampit;-7.457;107.676;0
+Kampungpasar;-7.260;107.031;0
+Karamat;-7.258;107.047;0
+Kampungtengah;-7.144;107.083;0
+Kalibaru;-7.076;107.043;0
+Kandangsapi;-7.314;107.811;0
+Karobokan;-7.183;107.880;0
+Kalidung;-7.191;107.890;0
+Jayaraga Kaler;-7.204;107.900;0
+Citangtu Kaler;-7.168;107.989;0
+Suci Kaler;-7.216;107.923;0
+Karangmulya;-7.207;107.929;0
+Saar Kaler;-7.027;107.925;0
+Karangtengah;-7.074;107.892;0
+Karangsari;-7.446;108.084;0
+Kalieung;-7.319;108.082;0
+Cibatu Kaler;-7.325;108.070;0
+Citatah Kaler;-7.347;108.097;0
+Kampungbaru;-7.490;108.158;0
+Karangmulya;-7.261;108.163;0
+Kahuripan;-7.347;108.228;0
+Kaum Kaler;-7.159;108.148;0
+Kampungdesa Pamokolan;-7.197;108.200;0
+Kalapanunggal;-7.215;107.005;0
+Karanganyar;-7.793;108.341;0
+Kawitan;-7.511;108.270;0
+Karangsari;-7.322;108.347;0
+Kadupandak;-7.372;108.252;0
+Cisitu Kaler;-7.362;108.306;0
+Karoya;-7.150;108.304;0
+Kawalimukti;-7.182;108.365;0
+Bangbayang Kaler;-7.210;108.338;0
+Kampungdesa;-7.206;108.350;0
+Kasturi;-7.013;108.357;0
+Karangsari;-7.088;108.295;0
+Kalangsari;-7.493;108.424;0
+Karangsirna;-7.422;108.380;0
+Karangpete;-7.429;108.397;0
+Karangampel Kaler;-7.277;108.407;0
+Cijeungjing Kaler;-7.335;108.418;0
+Kawahmanuk;-7.012;108.393;0
+Kaliwon Kertawirama;-7.011;108.427;0
+Karangwangkal;-7.645;108.606;0
+Karangjaladri;-7.704;108.503;0
+Karanganyar;-7.557;108.572;0
+Karanganyar;-7.578;108.604;0
+Karangbungur;-7.590;108.510;0
+Karanganyar;-7.494;108.516;0
+Karangsari;-7.438;108.555;0
+Kadupandak;-7.217;108.564;0
+Kaom;-7.130;108.416;0
+Karangpari;-7.242;108.479;0
+Karangsari;-7.670;108.703;0
+Kamurang;-7.676;108.676;0
+Karanganyar;-7.104;108.615;0
+Dukuh Kaler;-7.027;108.578;0
+Manis Karangtengah;-7.030;108.574;0
+Kawarasan;-7.570;108.700;0
+Kalapagada;-7.394;108.661;0
+Sarimukti Kaler;-7.430;108.715;0
+Karangpaningal;-7.436;108.666;0
+Karangbaru;-7.057;108.637;0
+Kawungsari;-7.068;108.696;0
+Karangkancana;-7.094;108.657;0
+Kaduagung;-7.100;108.657;0
+Karyamandala;-7.544;108.282;0
+Karanganyar;-7.306;108.421;0
+#ID;West Kalimantan
+Karangan;0.560;109.376;0
+#ID;West Nusa Tenggara
+Karumbu;-8.695;118.830;0
+Kambu;-8.386;118.321;0
+Karangbugis;-8.497;117.422;0
+Karangranjong;-8.582;116.512;0
+Karangkecicang;-8.595;116.131;0
+Karangparwa;-8.603;116.127;0
+Karangsubagan;-8.407;116.102;0
+Kalimango;-8.522;116.995;0
+Karangkebon Timur;-8.627;116.138;0
+Karang Kuripan;-8.635;116.154;0
+Karangdalam;-8.738;116.243;0
+Karang Daye;-8.745;116.241;0
+Kampungmasjid;-8.598;116.450;0
+Kalodu;-8.659;118.838;0
+Kalede;-8.571;118.987;0
+Kara;-8.340;118.919;0
+Kabar Utara;-8.661;116.476;0
+Karanggedang;-8.223;116.399;0
+Karano;-8.708;118.730;0
+Kampungbaru;-8.502;116.664;0
+Kalate;-8.543;118.247;0
+Karangmete;-8.276;117.750;0
+Karangtengah;-8.902;117.744;0
+Karangbalong;-8.490;117.425;0
+Karangbaru;-8.621;116.476;0
+Karangdima;-8.475;117.392;0
+#ID;West Papua
+Kaimana;-3.663;133.765;0
+#ID;West Sulawesi
+Kalumpang;-2.478;119.486;0
+#ID;West Sumatra
+Kambang;-1.690;100.721;0
+Kampungladang;-0.542;100.170;0
+#IE;Munster
+Kanturk;52.167;-8.900;24
+#IL;
+Katzrin;32.992;35.691;71
+#IL;Central District
+Kafr Barā;32.131;34.971;37
+Karmé Yosef;31.848;34.920;17
+#IL;Haifa
+Geva‘ Karmel;32.663;34.956;12
+‘En Karmel;32.677;34.953;9
+#IL;Northern District
+Kābūl;32.869;35.212;126
+Ka‘abiyya-Tabbash-H̱ajajra;32.750;35.184;55
+Kaukab Abū el Hījā;32.832;35.248;40
+Kafr Kammā;32.722;35.440;34
+Kafr Miṣr;32.645;35.421;28
+Kammana;32.913;35.349;15
+Kabri;33.021;35.150;11
+Kammon;32.912;35.361;7
+Karkom;32.930;35.608;5
+#IL;Southern District
+Karmiyya;31.604;34.543;7
+#IN;Andhra Pradesh
+Kāmalāpuram;14.598;78.669;147
+Kankipādu;16.435;80.767;146
+Kaikaram;16.811;81.366;95
+Kantabamsuguda;18.323;82.883;67
+Kanapaka;18.115;83.374;60
+Kāgupādu;16.802;81.446;17
+#IN;Assam
+Kampur Town;26.160;92.659;104
+Kamalabaria N.C.;26.768;94.193;101
+Kahi Kuchi;26.101;91.599;99
+Kanakpur Part-II;24.800;92.804;95
+Kumar Kaibarta Gaon;26.751;94.236;81
+Kanisail Pt I;24.855;92.370;74
+Kanakpur I;24.795;92.806;62
+Katirail T.E.;24.909;92.580;62
+Niz Katigorah Pt III;24.877;92.570;57
+Kakaya;26.364;91.343;56
+Kālāigaon;26.574;91.976;51
+Kachujan Gaon;27.498;95.364;32
+#IN;Bihar
+Karīho;26.121;86.649;123
+Kāb;25.389;84.789;101
+Kargahiā Purab;26.789;84.530;100
+Bhagwānpur Kamla;25.771;85.783;59
+Karanpur;26.085;86.564;49
+Sālehpur Kasāra;25.551;85.261;14
+#IN;Chhattisgarh
+Kasdol;21.619;82.425;141
+Katkona;23.357;82.675;46
+Chhuria Kalān;21.005;80.630;45
+#IN;Dadra and Nagar Haveli and Daman and Diu
+Kadaiya;20.465;72.854;127
+#IN;Delhi
+Karol Bāgh;28.651;77.191;5052
+Karāwalnagar;28.727;77.270;2243
+Tikri Kalān;28.684;76.970;163
+Kanjhawāla;28.737;77.005;103
+Khera Kalān;28.774;77.117;83
+Jāfarpur Kalān;28.590;76.920;66
+Daryāpur Kalān;28.814;77.011;63
+Kair;28.624;76.918;41
+#IN;Goa
+Kānkon;15.027;74.046;124
+#IN;Gujarat
+Kānodar;24.089;72.394;124
+Kakosi;24.004;72.303;97
+Kawānt;22.093;74.051;96
+Pardi Kanade;21.094;72.877;92
+Katpur;21.059;71.795;87
+Karachiya;22.379;73.133;71
+Karvad;20.356;72.955;57
+Kaliawadi;20.951;72.946;46
+Kalol INA;23.211;72.519;5
+#IN;Haryana
+Kanīna Khās;28.331;76.311;130
+Sātraud Kalān;29.103;75.815;119
+Sunāri Kalān;28.861;76.569;75
+Kabri;29.428;76.940;70
+Khori Kalān;28.215;76.881;60
+Kachrauli;29.458;76.949;54
+Kānwāla;30.348;76.794;50
+Mandholi Kalān;28.709;75.683;45
+Kakar Mājra;30.483;77.025;32
+#IN;Himachal Pradesh
+Kangra;32.091;76.263;95
+Kasauli;30.899;76.966;52
+#IN;Jammu and Kashmir
+Katra;32.992;74.932;91
+Fārward Kahūta;33.882;74.107;56
+Kālu Chak;32.657;74.902;47
+#IN;Jharkhand
+Marāi Kalān;24.021;85.351;104
+Baua Kalan;23.812;86.365;95
+Nagri Kalan;23.816;86.344;94
+Kāndra;22.852;86.052;82
+Kadmā;23.987;85.345;72
+Karmatanr;23.823;86.524;64
+Karma Tanr;23.919;86.718;59
+Karma;24.454;85.551;58
+Bhim Kanari;23.798;86.195;52
+Kālikāpur;22.617;86.288;41
+#IN;Karnataka
+Kākti;15.932;74.526;139
+Kargal;14.188;74.813;108
+Kangarāli-budrukh;15.905;74.511;105
+Kamalnagar;18.231;77.179;103
+Kangarāli-khurd;15.895;74.499;82
+Kādiganahalli;13.169;77.628;66
+Kadakola;12.192;76.666;64
+Kawlet;14.522;75.775;63
+Kairangala;12.797;74.947;58
+Kariyangala;12.936;74.962;47
+Kadvād;14.834;74.177;44
+Kavalūr;15.288;75.943;10
+#IN;Kerala
+Kalamassery;10.061;76.326;710
+Karuva;8.950;76.599;254
+Kandānisshēri;10.598;76.076;146
+Kannadiparamba;11.937;75.403;137
+Karikād;10.701;76.068;137
+Karuvellūr;12.176;75.193;135
+Kaniyārakōd-Kizhakumuri;10.744;76.434;132
+Katavallūr;10.717;76.070;129
+Kāttakampāla;10.694;76.034;118
+Kadannappalli;12.100;75.276;104
+Kannavam;11.845;75.663;89
+Kainoor;10.499;76.279;73
+Kaiparamba;10.608;76.139;72
+Kallettumkara;10.344;76.268;71
+Kariyannūr;10.681;76.163;64
+#IN;Lakshadweep
+Kavaratti;10.567;72.642;112
+Kadmat;11.225;72.775;54
+Kalpeni;10.083;73.643;44
+#IN;Madhya Pradesh
+Karmeta;23.207;79.896;145
+Phūp Kalān;26.645;78.874;127
+Polāia Kalān;23.212;76.553;123
+Karnāwad;22.736;76.244;113
+Karrāpur;23.949;78.866;106
+Kothri Kalān;23.072;76.830;105
+Kānar;23.672;76.171;105
+Kāri;24.837;78.867;104
+Kāntāphor;22.577;76.560;104
+Chikhli Kalān;22.215;78.743;98
+Dumar Kachhar;23.169;82.111;95
+Jiraūn Kasba;25.121;78.656;94
+Kākarāti;24.564;80.266;85
+Barmhān Kalān;23.035;79.021;81
+Tarīchar Kalān;25.412;78.890;77
+Kapuria;23.881;78.745;19
+#IN;Maharashtra
+Kalas;18.172;74.790;149
+Karivali;19.292;73.038;129
+Kāti;17.961;75.889;120
+Kandri;21.243;79.239;106
+Kalombe;16.663;74.212;101
+Kāndri;21.420;79.277;83
+Kālundri;18.980;73.127;81
+Kambe;19.312;73.036;66
+Katangī;21.485;80.203;64
+Karle;16.977;73.308;44
+Karnāla;18.855;73.090;15
+Kanchad;19.677;73.022;14
+#IN;Manipur
+Kakching Khunou;24.405;93.900;114
+Kāngpokpi;25.153;93.972;75
+Kamjong;24.858;94.515;0
+#IN;Mizoram
+Kawnpur;24.048;92.676;77
+Kawlchaw ?E?;22.402;92.952;11
+Kamtuli;22.098;92.606;6
+#IN;Odisha
+Kansbahal;22.216;84.663;99
+Kasinagar;18.857;83.881;97
+Kantilo;20.362;85.192;92
+Kandasar;20.842;85.143;67
+Kandragādia;21.007;85.737;55
+Kāliapāni;21.052;85.777;50
+Kalyānsingapuram;19.506;83.309;47
+Kanheipur;20.580;85.980;46
+Kāipadar;20.135;85.553;45
+Kabatabandha;20.876;86.025;41
+#IN;Punjab
+Kalanaur;32.012;75.151;137
+Khem Karan;31.144;74.559;134
+Bhamiān Kalān;30.919;75.942;132
+Kathāniān;31.637;74.757;107
+Khamānon Kalān;30.817;76.355;101
+Nūrpur Kalān;31.167;76.483;94
+Rurka Kalān;31.123;75.700;75
+Badhni Kalān;30.681;75.291;68
+Kaurānwāli;30.384;74.064;58
+Dosanjh Kalān;31.173;75.842;39
+Dhesiān Kāhna;31.148;75.692;33
+Sangat Kalān;30.083;74.841;27
+Kang Sahbu;31.216;75.515;27
+Bajuha Kalān;31.199;75.587;15
+Kang Jāgīr;31.085;75.829;13
+Kadūpur;31.391;75.410;11
+Jājā Kalān;31.092;75.734;10
+Akbarpur Kalān;31.039;75.406;9
+#IN;Rajasthan
+Kānor;24.434;74.265;132
+Kānota;26.871;75.948;112
+Kawāi;24.756;76.735;95
+Kānwat;27.589;75.699;79
+#IN;Tamil Nadu
+Kamuthi;9.407;78.373;148
+Karambakkudi;10.459;79.141;146
+Kāveripāk;12.909;79.462;146
+Kākalūr;13.139;79.929;145
+Karuppur;11.717;78.092;140
+Kārimangalam;12.309;78.203;135
+South Kannanur;10.919;78.740;131
+Karunguli;12.533;79.904;125
+Kambainallur;12.207;78.317;122
+Karukkalvādi;11.671;78.013;121
+Kaniyūr;11.093;77.156;120
+Karumbākkam;12.702;80.091;120
+Kallakkudi;10.977;78.951;116
+Kādiyāmpatti;11.872;78.096;114
+Kadattūr;12.086;78.293;114
+Kānjikkovil;11.369;77.596;113
+Kadambuttūr;13.098;79.862;112
+Kāttupputtūr;10.994;78.219;110
+Kālappanāyakkanpatti;11.328;78.244;108
+Kallupatti;9.717;77.867;108
+Kayattār;8.948;77.774;104
+Kannivādi;10.379;77.830;104
+Kalavai;12.770;79.420;101
+Kaniyambādi;12.812;79.134;96
+Kadaparai;10.999;78.082;96
+Kailasagiri;12.836;78.712;94
+Kavundanpālaiyam;11.162;77.262;92
+Kāsipālaiyam;11.456;77.331;91
+Kattimancode;8.191;77.353;85
+Kavundaneri;11.574;77.980;85
+Kannanūr;8.279;77.292;77
+Kandanūr;10.104;78.825;77
+Kattrivedu;13.138;80.204;76
+Kandanvilai;8.207;77.328;74
+Kannamangalam;12.752;79.148;74
+Karadipatti;9.918;78.024;73
+Karugampattur;12.926;79.105;63
+Terku Kallikulam;8.353;77.664;60
+Karaivalimādappūr;11.068;77.159;56
+Kadaiyam;8.820;77.373;54
+Kanadukattan;10.172;78.779;53
+Chinna Kalaiyamputtūr;10.471;77.466;52
+Kalparapatti;11.585;78.027;50
+Kasināyakkampatti;12.483;78.534;48
+Kannapalayam;13.091;80.100;47
+Kadambūr;8.997;77.862;45
+Kānam;8.543;78.057;31
+#IN;Telangana
+Kamalāpuram;18.268;80.489;115
+Kadipikonda;17.964;79.510;87
+Kasipet;19.027;79.438;51
+#IN;Tripura
+Kamalpur;24.196;91.834;109
+#IN;Uttar Pradesh
+Karārī;25.452;81.427;144
+Kadaura;25.985;79.838;138
+Barkhera Kalān;28.452;79.807;112
+Kālīnagar;28.620;80.082;107
+Kampil;27.613;79.277;92
+Kādīpur;26.168;82.370;75
+Katra;27.509;82.026;69
+Saraura Kalān;27.419;80.841;52
+Kahol;28.859;77.796;29
+Karaj;26.693;83.732;19
+#IN;Uttarakhand
+Kālāgarh Project Colony;29.478;78.784;133
+Kālādhūngi;29.284;79.351;68
+#IN;West Bengal
+Karīmpur;23.976;88.619;96
+Karbala Tea Garden;26.794;89.070;80
+Kamalapur;22.674;88.144;33
+Kalaīkunda;22.339;87.226;32
+Kalimpong, Крукети;27.056;88.462;0
+#IQ;Duhok
+Kānī Māsī;37.228;43.437;0
+#IQ;Maysan
+Al Kaḩlā’;31.668;47.294;0
+#IQ;Nineveh
+Kays Qal‘ah;36.630;43.304;100
+#IR;Alborz Province
+Kahrīzak;35.825;50.709;11
+Now Kand;35.906;50.661;9
+Kalīnak;36.171;50.750;9
+Kargalīn;35.859;50.691;9
+Karīmābād;35.845;50.612;6
+#IR;Ardabil Province
+Nah Neh Karān;38.371;48.522;9
+Kanzaq;38.147;48.112;9
+Tūprāq Kandī;39.552;47.662;7
+#IR;Bushehr
+Kākī;28.339;51.524;121
+Kalameh;28.943;51.460;25
+Kalāt;27.460;52.732;7
+Karrī;28.418;51.140;7
+#IR;Chaharmahal and Bakhtiari
+Kāj;32.058;50.583;42
+Karan;32.229;50.593;40
+Karf-e ‘Olyā;31.521;50.712;12
+Kalbī Bak;31.933;50.973;8
+#IR;East Azerbaijan
+Kaleybar;38.865;47.039;93
+Karkaj;38.036;46.432;85
+Kūzeh Kanān;38.191;45.580;47
+Kord Kandī;37.957;46.956;44
+Karajābād;37.370;46.407;23
+Tāzeh Kand;37.980;46.001;20
+Yūzbāsh Kandī;37.102;46.115;17
+Kalajāh;37.933;46.087;16
+Kahaq;37.482;46.224;15
+Tāzeh Kand-e Khūsheh Mehr;37.294;46.098;14
+Maḩalleh-ye Kāfī ol Malek;38.139;45.571;13
+Yengī Kand;37.289;46.154;11
+Kamand;38.112;46.457;9
+Kalhor;37.687;47.352;8
+Kalāntar;39.067;47.332;6
+Tāzeh Kand-e Khān Kandī;37.159;46.072;5
+Qolī Kandī;37.195;46.162;5
+#IR;Fars
+Kārzīn;28.409;53.108;88
+Karūnī;29.536;52.501;57
+Chāh Kabkān;27.709;52.617;22
+Kaftarak;29.575;52.693;17
+Kafrī;29.501;52.486;16
+Kāftar;30.535;52.733;14
+Kamālī;27.565;53.129;13
+Kārūn;27.685;52.633;11
+Kateh Gonbad;29.270;53.143;11
+#IR;Gilan Province
+Kalā Chāy;37.080;50.396;124
+Laskū Kalāyeh;37.378;50.027;16
+Kapūr Chāl;37.549;49.234;15
+Kārband;37.731;48.946;10
+Kateh Sar;37.369;49.685;9
+Kafterūd;37.339;49.519;9
+Khvājeh Karī;37.814;48.929;7
+Gālesh Kalām;37.208;50.250;7
+Khvājeh Karī Maḩalleh;37.881;48.919;7
+#IR;Golestan
+Gonbad-e Kāvūs;37.250;55.167;1519
+Now Kandeh;36.737;53.909;66
+Ālū Kalāteh;36.894;54.488;26
+Sālī Kandeh;36.773;54.077;16
+Marzan Kalāteh;36.876;54.597;14
+Now Deh-e Katūl;36.916;54.847;10
+#IR;Hamadan Province
+Kafrāsh;34.224;48.337;17
+Karīmābād;34.963;48.357;15
+Kandor;34.691;48.270;13
+Kahrīz-e Salīm;34.329;48.162;8
+Kandelān;34.501;48.782;6
+#IR;Hormozgan
+Kargān;26.923;56.949;53
+Karīān;26.958;57.217;50
+Kardar;27.079;57.040;16
+Kārvān;26.863;56.003;6
+Kartī;25.459;59.087;6
+#IR;Ilam Province
+Cheshmeh Kabūd;33.573;46.405;9
+Sarāb-e Kalān;33.574;46.718;9
+Varī-ye Kalak;33.383;46.470;7
+Kalī Kalī;33.700;46.561;6
+Kalān;33.400;46.283;5
+#IR;Isfahan
+Kahrīz Sang;32.627;51.482;104
+Karkevand;32.342;51.446;71
+Kāfoshān;32.576;51.499;17
+Kāvīān;32.472;51.505;16
+Mobārakeh-ye Karvan;32.822;50.977;15
+Kārūyeh;32.499;51.479;10
+Kahang;32.939;52.490;5
+#IR;Kerman
+Kāz̧emābād;30.567;56.845;41
+#IR;Kermanshah Province
+Kahrīz;34.383;47.055;65
+#IR;Khuzestan
+Zargān-e Karāneh;31.366;48.760;77
+#IR;Kurdistan Province
+Kānī Sūr;36.058;45.748;13
+Karābād;35.262;46.424;7
+#IR;Lorestan Province
+Kāveh Kālī;33.460;48.297;6
+Tang Kabūd;33.511;47.152;6
+#IR;Markazi
+Kārchān;34.100;49.933;37
+Kazzāz-e Bālā;34.003;49.438;19
+Karkān;34.253;49.303;14
+#IR;Māzandarān
+Kalārdasht;36.511;51.173;134
+Kalleh Bast;36.641;52.629;79
+Katrā;36.737;50.985;18
+Kamāngar Kolā;36.498;52.382;16
+Kandolūs;36.324;51.568;11
+Karīm Kolā;36.679;52.750;9
+Kashkū;36.773;50.821;8
+Kāshī Kolā;36.358;52.629;8
+Karātkatī;36.493;52.148;7
+Kāz̧em Kolā;36.694;51.102;6
+Karfūn;36.722;52.811;5
+Kūhsār Kandeh;36.559;53.336;5
+#IR;Qazvin Province
+Kamālābād;36.141;50.058;28
+#IR;Qom Province
+Kahak;34.394;50.864;48
+#IR;Razavi Khorasan
+Kashaf;36.370;59.578;115
+Kāl Zarkesh;36.400;59.504;61
+Kākhk;34.148;58.646;46
+Kāz̧emābād;36.373;59.639;31
+Kārīzak-e Nāgahānī;35.307;59.393;29
+Kasrīneh;35.258;58.400;21
+Kandaklī;36.574;61.056;15
+Kāz̧emābād;36.430;59.475;15
+Kalāteh-ye ‘Arab;36.617;57.620;14
+Shahīd Kāmjū;36.385;59.644;12
+Āq Kahrīzak;37.147;58.587;11
+Qezel Kand;36.759;58.930;9
+Kārīzak;35.277;58.229;7
+Kalāteh-ye Andādeh;36.754;57.230;6
+Sar Kārīz;35.339;59.219;5
+Kalāt-e Nāderī;36.995;59.765;0
+#IR;Sistan and Baluchestan
+Kahīr;25.588;60.128;22
+Kāfeh Bālūchī;26.742;61.562;20
+Sar Kahūrān;27.163;60.767;14
+Kambel-e Soleymān;25.379;60.875;9
+#IR;Tehran
+Gol Tappeh Kabīr;35.487;51.565;108
+Kabūd Gonbad;35.469;51.747;8
+Kamard;35.766;51.749;8
+#IR;West Azerbaijan
+Kalashān;38.144;44.795;13
+Pīr Kandī;38.715;45.104;12
+Ḩamzeh Kandī;38.222;44.850;9
+Kalehkīn;36.739;45.135;9
+Āq Kand-e Qareh Kheẕer;37.040;46.145;6
+Kānī Sorkh;37.019;45.051;6
+Allāh Verdī Kandī;38.842;45.092;5
+#IR;Zanjan
+Sū Kahrīz;36.207;49.084;26
+Yengī Kand-e Seyyedlar;36.452;48.258;12
+Kāvand;36.610;48.150;6
+#IT;Sicily
+Kamma;36.797;12.036;12
+#IT;Trentino-Alto Adige
+Castelbello-Ciardes - Kastelbell-Tschars;46.628;10.907;23
+#JO;Balqa
+Al Karāmah;31.954;35.580;94
+#JO;Irbid
+Kafr Asad;32.598;35.713;82
+Kafr Sawm;32.685;35.801;72
+Kafr Abīl;32.418;35.663;63
+Saḩam al Kaffārāt;32.698;35.774;62
+#JO;Mafraq
+Dayr al Kahf;32.275;36.839;0
+#JP;Akita
+Kakunodatemachi;39.589;140.567;141
+Kazuno;40.208;140.783;0
+#JP;Aomori
+Kanita;41.042;140.644;54
+#JP;Chiba
+Katakai;35.533;140.450;146
+Kawasugaya;35.366;140.343;68
+#JP;Ehime
+Kami-yuge;34.267;133.217;65
+#JP;Fukuoka
+Kawara;33.669;130.843;107
+Kamiitoda;33.656;130.782;84
+Kama;33.535;130.742;0
+#JP;Fukushima
+Kasaishi;37.242;140.336;123
+Kawaharada;37.127;140.350;49
+#JP;Gifu
+Naka-kawabe;35.483;137.067;99
+Kamiaso;35.541;137.117;34
+#JP;Gunma
+Katashina;36.839;139.263;43
+#JP;Hokkaido
+Kami-furano;43.456;142.469;103
+Kamiyūbetsu Tonden Shigaichi;44.136;143.567;83
+Kamihonbetsu;43.144;143.612;66
+Kamikawa;43.840;142.771;53
+Kaminokuni;41.803;140.111;52
+Kamishihoro;43.235;143.285;49
+Kamiatsuma;42.644;141.847;44
+Kanaura;44.707;141.789;30
+Kamisunagawa;43.483;141.984;28
+Karibetsu;45.248;142.126;26
+Kafukamura;45.302;141.041;25
+Kamoenai;43.138;140.434;9
+#JP;Hyōgo
+Kamikawa;35.076;134.740;117
+Kawanishi;34.881;135.399;0
+Kakogawa;34.751;134.870;0
+#JP;Iwate
+Karumai;40.321;141.458;84
+#JP;Kagawa
+Kan’onji;34.070;133.649;0
+#JP;Kagoshima
+Nejime-kawaminan;31.211;130.778;65
+Kawahigashi;31.372;131.007;62
+#JP;Kanagawa
+Kamiōi;35.320;139.158;171
+Kawara;35.474;139.273;30
+Idogaya-kamimachi;35.431;139.599;30
+#JP;Kochi
+Kannoura;33.550;134.300;22
+Kami;33.684;133.844;0
+#JP;Kumamoto
+Kawahara;32.807;130.897;64
+Kamiamakusa;32.489;130.394;0
+#JP;Kyoto
+Kamatsuka;34.797;135.909;35
+Kameshima;35.666;135.292;20
+Kasagi;34.750;135.933;13
+#JP;Mie
+Kasado;34.891;136.530;0
+#JP;Miyagi
+Kawasaki;38.173;140.637;86
+#JP;Nagano
+Kamikatagiri;35.616;137.902;125
+Kamitakeda;36.176;137.875;84
+Kashiwabara;36.802;138.192;77
+Katagiri;35.634;137.926;47
+Kamikijima;36.835;138.408;44
+Kamiikusaka;36.417;137.933;16
+#JP;Nagasaki
+Kawatana;33.067;129.867;134
+#JP;Nara
+Kamitosa;34.445;135.801;67
+Kawai;34.247;135.859;12
+#JP;Niigata
+Kariwa;37.430;138.619;46
+#JP;Okayama
+Katsumada;35.033;134.117;109
+#JP;Okinawa
+Kadena;26.365;127.759;137
+#JP;Saga
+Kanzaki;33.324;130.341;0
+#JP;Saitama
+Kasukabe;35.983;139.750;2298
+#JP;Shimane
+Kawamoto;34.983;132.500;33
+#JP;Shizuoka
+Kanbara;35.117;138.607;128
+Kawazu-ikadaba;34.772;138.966;69
+#JP;Tokushima
+Kamojimachō-jōgejima;34.068;134.350;244
+Kawaguchi;33.802;134.468;74
+#JP;Tokyo
+Kamirenjaku;35.694;139.555;1954
+Kachidoki;35.658;139.775;271
+Kamata;35.563;139.721;229
+Kanamachi;35.765;139.867;180
+Kamiya;35.770;139.731;161
+Kaminakazato;35.745;139.750;66
+Kaigan;35.649;139.759;64
+Ōyama-kanaichō;35.747;139.704;57
+Kanda-jinbōchō;35.696;139.756;32
+Kabukicho;35.695;139.702;23
+Kagurazaka;35.701;139.740;23
+Nihonbashi-Kayabachō;35.679;139.779;13
+Kanda-awajichō;35.697;139.767;12
+#JP;Wakayama
+Katsuura;33.631;135.940;141
+#JP;Yamagata
+Kaneyama;38.884;140.337;52
+#JP;Yamaguchi
+Kaminoseki;33.833;132.109;23
+#JP;Yamanashi
+Kajikazawa;35.550;138.450;142
+#KE;Bungoma County
+Kapsokwony;0.852;34.702;71
+#KE;Elegeyo-Marakwet
+Kapsowar;0.979;35.559;92
+#KE;Kericho County
+Kapsoit;-0.320;35.218;35
+Kapkatet;-0.630;35.194;25
+#KE;Kiambu County
+Kawaida;-1.146;36.760;140
+#KE;Kilifi County
+Kaloleni;-3.814;39.631;70
+#KE;Kirinyaga County
+Kagio;-0.625;37.256;140
+Kagumo;-0.473;37.237;37
+#KE;Kisumu County
+Katito;-0.269;34.972;51
+#KE;Kitui County
+Kavati;-1.234;37.916;24
+#KE;Laikipia
+Karuga;0.038;36.293;23
+#KE;Machakos County
+Kangundo;-1.303;37.348;103
+#KE;Murang'A
+Kangema;-0.686;36.965;64
+Kangare;-0.796;36.881;41
+Kandara;-0.897;37.003;9
+#KE;Nakuru County
+Kampi Ya Moto;-0.124;35.940;28
+#KE;Nyandarua County
+Ol Kalau South Settlement;-0.274;36.340;132
+Kasuku;-0.131;36.379;22
+#KE;Tharaka - Nithi
+Kathwana;-0.331;37.869;0
+#KE;Trans Nzoia
+Kapcherop;1.040;35.321;32
+#KE;Turkana County
+Kainuk;1.774;35.506;105
+#KG;Batken
+Katran;39.844;70.015;71
+Karavan;40.295;72.186;11
+Kara-Dzhygach;40.122;72.093;0
+Kara-Dëbë;40.244;72.045;0
+Kara-Bak;40.162;70.820;0
+#KG;Chuy Region
+Kaindy;42.825;73.676;96
+#KG;Issyk-Kul
+Kadzhi-Say;42.141;77.178;40
+#KG;Jalal-Abad Region
+Kazarman;41.405;74.028;112
+Kanysh-Kyya;41.765;71.092;48
+Karacha;41.085;72.811;36
+#KH;Battambang
+Kantueu Pir;12.932;103.138;53
+Kamrieng;13.088;102.491;0
+#KH;Kampong Cham
+Kaoh Mitt;11.952;105.444;41
+Kaoh Tontuem;11.932;105.398;26
+Kang Meas;11.946;105.275;0
+Kaoh Soutin;11.885;105.428;0
+#KH;Kampong Chhnang
+Kampong Leaeng;12.274;104.727;0
+#KH;Kampong Speu Province
+Kak;11.196;104.537;67
+#KH;Kampong Thom
+Ou Kanthor;12.697;104.842;30
+#KH;Kampot
+Banteay Meas Khang Kaeut;10.625;104.654;68
+Tuk Meas Khang Kaeut;10.665;104.609;43
+Trapeang Sala Khang Kaeut;10.704;104.620;41
+Kampong Trach;10.558;104.468;0
+Kampot;10.604;104.256;0
+#KH;Kandal
+Kaoh Kaev;11.440;105.226;20
+Kandal Stueng;11.414;104.826;0
+Mukh Kampul;11.736;104.977;0
+#KH;Koh Kong
+Kâmlôt;11.466;103.713;8
+Kampong Seila;11.092;103.901;0
+#KH;Kratie
+Kampong Damrei;12.114;106.077;67
+Kanhchor;12.307;106.041;53
+Roka Kandal;12.461;106.028;50
+Phum Kaôh Trŭng;12.496;105.992;10
+#KH;Mondolkiri
+Kaev Seima;12.187;106.881;0
+#KH;Phnom Penh
+Ruessei Kaev;11.624;104.909;0
+#KH;Prey Veng
+Kampong Trabaek;11.144;105.483;83
+Sithor Kandal;11.773;105.383;0
+Kampong Leav;11.493;105.343;0
+#KH;Ratanakiri
+Phumĭ Katê Vat;13.806;107.246;27
+Ka Lan;13.955;106.793;8
+Kaoh Peak;14.029;106.908;8
+Pa Kalan;13.949;106.759;6
+Bar Kaev;13.686;107.214;0
+#KH;Siem Reap
+Kampong Thkov;13.600;103.417;58
+#KH;Tboung Khmum
+Kaoh Samraong;12.058;105.524;28
+#KM;Anjouan
+Kangani;-12.321;44.473;37
+Kavani;-12.192;44.269;22
+#KM;Mohéli
+Kangani;-12.343;43.820;9
+#KW;Mubārak al Kabīr
+Mubārak al Kabīr;29.190;48.087;0
+#KZ;
+Karabas;46.533;76.200;27
+#KZ;Abai Region
+Karaaul;48.945;79.255;53
+#KZ;Almaty Region
+Kazakhstan;43.520;77.775;30
+#KZ;Atyrau Oblisi
+Karaton;46.437;53.489;89
+#KZ;Karaganda
+Verkhniye Kayrakty;48.683;73.283;12
+#KZ;Kostanay
+Karasu;52.660;65.484;32
+#KZ;Kyzylorda
+Kazalinsk;45.763;62.103;77
+#KZ;Pavlodar Region
+Kalkaman;51.953;76.027;54
+#KZ;Turkistan
+Kazygurt;41.756;69.384;147
+Kantagi;43.528;68.583;102
+#KZ;West Kazakhstan
+Kaztalovka;49.767;48.689;48
+Karatobe;49.689;53.510;0
+#LA;Attapu
+Ban Vangtat-Kang;15.041;107.394;5
+#LA;Vientiane
+Muang Kasi;19.229;102.253;0
+#LK;Central Province
+Kadugannawa;7.255;80.524;12
+#LR;Nimba
+Karnplay;7.270;-8.504;84
+#LS;Thaba-Tseka
+Katse;-29.335;28.480;29
+#LT;Kaunas
+Dainava (Kaunas);54.915;23.968;700
+Kaišiadorys;54.865;24.468;99
+Akademija (Kaunas);54.896;23.824;28
+Karmėlava;54.971;24.062;14
+Kačerginė;54.933;23.716;9
+#LT;Marijampolė County
+Kazlų Rūda;54.749;23.490;57
+Kalvarija;54.417;23.223;45
+#LT;Utena
+Kavarskas;55.434;24.928;8
+#LT;Vilnius
+Karoliniškės;54.690;25.219;312
+#LU;Esch-sur-Alzette
+Kayl;49.489;6.040;44
+#LV;Jelgava Municipality
+Kalnciems;56.799;23.615;25
+#LV;Liepaja
+Karosta;56.551;21.013;75
+#LV;Ludza Municipality
+Kārsava;56.784;27.688;51
+#LV;Tukums Municipality
+Kandava;57.041;22.775;32
+#LV;Ādaži
+Kalngale;57.079;24.159;8
+#LY;Al Butnan
+Kambūt;31.904;24.478;70
+#LY;Nalut
+Kābāw;31.847;11.331;77
+#MA;Beni Mellal-Khenifra
+Kahf Nssar;32.914;-5.959;78
+#MA;Fes-Meknes
+Haj Kaddour;33.825;-5.425;71
+Ain Karma;34.007;-5.616;54
+Kantina;33.732;-5.579;40
+#MA;Oriental
+Kariat Arkmane;35.107;-2.747;59
+Kassita;34.890;-3.727;29
+#MA;Tanger-Tetouan-Al Hoceima
+Karia;35.467;-5.797;12
+#MK;Bitola
+Karamani;41.065;21.394;5
+#MK;Demir Kapija
+Demir Kapija;41.406;22.243;45
+#MK;Ilinden
+Kadino;41.969;21.601;15
+#MK;Karbinci
+Karbinci;41.818;22.233;39
+#MK;Lozovo
+Karatmanovo;41.763;21.868;6
+#MK;Makedonska Kamenica
+Makedonska Kamenica;42.021;22.590;81
+#MK;Petrovec
+Katlanovo;41.892;21.681;8
+#MK;Prilep
+Kanatlarci;41.210;21.503;10
+#MK;Shtip
+Star Karaorman;41.782;22.204;6
+#ML;Bamako
+Kalaban-Koro;12.566;-8.018;1482
+Kabala;12.526;-8.028;242
+#MM;Sagaing Region
+Kalewa;23.198;94.302;88
+Kaunghein;25.677;95.422;13
+Kauktaung-ashe;25.726;95.453;12
+Kauktaung-anauk;25.715;95.442;6
+#MM;Shan State
+Mān Kawngleng;22.018;98.792;5
+#MM;Tanintharyi Region
+Kawthoung;9.982;98.550;579
+Ka Zi Ta Dar U;13.897;98.272;10
+#MM;Yangon
+Kan Nar Middle;16.881;96.097;154
+Kalagyisu;16.883;96.030;148
+Kasin;16.887;96.082;133
+Kanaungto;16.764;96.097;100
+Kan Nar West;16.881;96.093;95
+Kan Beit;16.725;95.994;56
+Ka Lok;16.674;95.923;51
+Ka Mar Ka Loke;16.550;96.414;47
+Wet Kaik;16.374;96.233;46
+Ka Nyin Kone;16.337;96.125;38
+Ka Pin Gyi;16.614;95.831;38
+Kan Pyaung;16.683;96.411;35
+Ka Li Htaw;16.779;95.993;34
+Mya Kaing;16.586;96.528;30
+Ka Li Htaw East;17.146;96.225;27
+Ka Li Htaw West;17.137;96.220;25
+Kalein;17.001;96.008;20
+Kan Yin Ngu;16.615;95.928;18
+San Kauk;16.533;96.002;15
+Kan;16.788;96.040;15
+Kayin Chaung;16.570;96.412;14
+Kawt Dun;16.437;96.166;14
+Kant Ma Lar;16.412;96.206;13
+Pa Kauk;16.457;96.252;13
+Ka Don;16.619;95.915;10
+Ka Tha Paung;16.912;95.895;9
+Ka Mar Ka Nee;16.563;96.181;9
+Kan Thone Kan;16.580;96.138;9
+#MR;Assaba
+Kankossa;15.939;-11.527;81
+#MT;Port
+Kalkara;35.889;14.533;31
+#MX;Quintana Roo
+Kantunilkín;21.102;-87.486;72
+Kancabchén;19.715;-88.862;11
+Laguna Kaná;19.503;-88.397;9
+#MX;Yucatán
+Kantunil;20.797;-89.035;35
+Kanxoc;20.616;-88.098;31
+Kancab;20.195;-89.346;28
+Kaua;20.621;-88.414;23
+Kaxatah;21.095;-89.254;10
+Kancabdzonot;20.510;-88.710;10
+Kancabal;21.110;-89.259;6
+#MY;Johor
+Kawasan Penempatan Ulu Benut Tiga;1.750;103.277;322
+Buloh Kasap;2.554;102.764;131
+Kampung Bagan;1.848;102.859;85
+Kangkar Baru;1.989;103.083;40
+Kampung Kangkar Pulai;1.559;103.586;26
+Kampung Parit Belahan Tampok;1.661;103.194;11
+Kangkar Sedili Kecil;1.750;104.150;11
+Kampung Seelong;1.630;103.696;10
+#MY;Kedah
+Kampong Merbok;5.717;100.417;129
+Kampong Bakai;5.533;100.733;122
+Kampung Jerlun;6.214;100.266;111
+Kampong Tajar;6.100;100.417;94
+Kampung Siong;5.789;100.909;94
+Kampung Sok;5.774;100.731;88
+Kampung Tawar Besar;5.557;100.812;86
+Kampung Pering;6.376;100.336;72
+Kampung Batu Lima;5.793;100.689;67
+Kampung Pulai;5.658;100.892;61
+Kangkong;6.000;100.345;60
+Kampung Ayer Puteh;5.182;100.602;57
+Kampung Naga Lilit;5.476;100.551;55
+Kampung Padang Lalang;6.164;100.310;52
+Kampung Kilim;6.405;99.850;50
+Bukit Kayu Hitam;6.517;100.419;50
+Kampung Asun;6.333;100.333;49
+Kampung Bongor;5.704;100.914;46
+Kampung Kok;6.368;99.683;42
+Kampong Sungai Batu;5.318;100.700;41
+Kampung Sungai Terap;5.294;100.628;40
+Kampung Lubok Merbau;6.020;100.729;35
+Kampung Pengkalan Gelong;6.193;100.383;26
+Kampung Relau;5.231;100.556;24
+Kampung Padang Cina;5.438;100.579;23
+Kampung Lalang;5.792;100.897;20
+Kampong Wang Tepus;6.250;100.483;19
+Kampung Kuala Selama;5.238;100.683;16
+Kampung Parit Panjang;5.706;100.746;14
+Kampong Sungai Kechil Ulu;5.110;100.544;14
+Kampung Kobah;5.967;100.433;13
+Kampung Haji Kudong;5.583;100.362;11
+Kampung Bukit Hantu;6.363;99.783;10
+Kampong Bukit Tinggi;6.200;100.433;6
+#MY;Kelantan
+Kampung Kuala Balah;5.417;101.917;102
+Kampung Wakaf Stan;6.080;102.290;58
+Kampong Gunong;5.717;101.750;58
+Kampong Tanjong Chat;6.150;102.250;55
+Kampung Air Lanas;5.776;101.885;46
+Kampong Tok Bali;5.892;102.484;42
+Kampong Chap;6.050;102.350;28
+Kampung Bukit Jering;5.477;101.908;24
+Kampung Bukit Bunga;5.834;101.900;23
+Kampung Wakaf Sku;6.116;102.242;11
+Kampong Cherang Hangus;6.033;102.350;11
+Kampung Lemal;6.030;102.141;0
+#MY;Kuala Lumpur
+Kampong Datuk Keramat;3.167;101.733;131
+Kampung Sungai Penchala;3.162;101.627;50
+Kampung Baru;3.165;101.704;16
+#MY;Melaka
+Kawasan Perindustrian Cheng;2.262;102.232;192
+Kampung Tanjung Keling;2.227;102.172;106
+Kampung Umbai;2.159;102.347;90
+Kampung Kuala Linggi;2.385;101.973;27
+Kampung Tebong;2.438;102.327;27
+Kampung Ramuan China Kechil;2.430;102.075;27
+Kampung Bukit Beruang;2.241;102.279;17
+Kampung Batang Melaka Ulu;2.459;102.414;17
+Kampung On Lok;2.472;102.383;15
+#MY;Negeri Sembilan
+Kampung Sirusa;2.496;101.841;41
+Kampung Baharu Paroi;2.724;102.001;38
+Kampung Simpang Durian;3.101;102.222;13
+#MY;Pahang
+Kampung Bukit Tinggi, Bentong;3.349;101.826;123
+Karak;3.400;102.033;94
+Kampung Teh;3.961;102.347;84
+Kampung Tekek;2.815;104.159;20
+Kampung Sri Jaya;3.830;101.928;18
+Kampung Gedung Siam;3.694;102.963;17
+Kampung Dong;3.896;101.895;15
+Kampung Ladang Sawit Lepar;3.583;103.096;14
+#MY;Penang
+Batu Kawan;5.258;100.429;114
+Kampung Pondok Upih;5.337;100.232;77
+Kampung Kuala Muda;5.574;100.340;46
+Kampung Pantai Aceh;5.416;100.196;43
+Kampung Batu Feringgi;5.469;100.244;40
+Kampung Sungai Udang Besar;5.161;100.427;34
+Kampong Sungai Rusa;5.383;100.217;28
+Kampung Permatang Pasir;5.372;100.211;24
+Kampung Sungai Rusa;5.382;100.217;19
+Kampung Pasir Panjang;5.298;100.185;14
+Kampung Sungai Acheh;5.152;100.425;13
+#MY;Perak
+Kampung Simpang Pulai;5.711;100.997;81
+Kampung Cangkat Jering;4.783;100.717;69
+Kampong Chenderong Balai;4.133;101.083;34
+Kampung Chui Chak;4.045;101.171;33
+Kampung Enggor;4.826;100.970;23
+Kampung Lambor Kanan;4.266;100.904;23
+Kampung Gula;4.933;100.467;18
+Kampung Kuala Sepetang;4.543;100.660;13
+Kampung Cangkat Keruing;4.378;100.689;12
+#MY;Perlis
+Kampung Chuping;6.501;100.256;144
+Kampung Titi Tinggi;6.637;100.263;134
+Kampung Oran;6.465;100.246;52
+#MY;Sabah
+Kampung Kunak;4.686;118.249;138
+Kampung Kundassang;5.982;116.571;113
+Kampong Menumbok;5.303;115.370;40
+Kampong Indarasabak;4.300;118.167;16
+#MY;Sarawak
+Data Kakus;2.655;113.622;34
+Kampung Kuala Matu;2.717;111.467;24
+#MY;Selangor
+Kampong Baharu Cheras Batu Sebelas;3.050;101.767;2321
+Kampung Olak Lempit;2.836;101.595;60
+Kampong Sijangkang;2.940;101.464;57
+Batang Kali;3.468;101.639;36
+Kampung Labohan Dagang;2.802;101.620;30
+Kampung Ulu Tris;2.668;101.668;28
+#MY;Terengganu
+Kampung Kuala Besut;5.833;102.551;24
+Kampung Telaga Papan;5.763;102.639;14
+Kampung Batu Sembilan Luar;4.349;103.394;10
+#NA;Erongo Region
+Karibib;-21.936;15.857;69
+#NA;Hardap Region
+Kalkrand;-24.074;17.586;15
+#NA;Karas Region
+Karasburg;-28.017;18.748;61
+#NA;Khomas Region
+Katutura;-22.523;17.060;212
+#NA;Kunene Region
+Kamanjab;-19.629;14.845;21
+#NA;Otjozondjupa Region
+Kalkfeld;-20.887;16.190;17
+#NC;North Province
+Kaala-Gomén;-20.667;164.400;19
+#NC;South Province
+Kaméré;-22.230;166.432;31
+#NE;Zinder Region
+Kantché;13.539;8.463;0
+#NG;Bauchi
+Katagum;12.285;10.350;106
+Kafin Madaki;10.689;9.761;0
+#NG;Bayelsa State
+Kaiama;5.120;6.301;0
+#NG;Gombe State
+Kaltungo;9.820;11.309;124
+Kafarati;10.383;11.096;115
+#NG;Jigawa State
+Kazaure;12.648;8.412;132
+Kafin Hausa;12.239;9.911;126
+Karkarna;12.767;8.510;0
+Kiri Kasamma;12.693;10.255;0
+Kaugama;12.474;9.737;0
+#NG;Kaduna State
+Kajuru;10.323;7.685;144
+Kauru;10.576;8.151;0
+Kagarko;9.491;7.698;0
+Kaura;9.668;8.458;0
+#NG;Kano State
+Karaye;11.784;8.015;0
+Kabo;11.856;8.170;0
+#NG;Katsina State
+Kankara;11.931;7.411;96
+Kankia;12.546;7.823;0
+Kaita;13.083;7.741;0
+Kafur;11.646;7.691;0
+#NG;Kebbi
+Kangiwa;12.553;3.818;117
+Kalgo;12.327;4.200;0
+#NG;Kogi State
+Koton-Karfe;8.088;6.799;107
+#NG;Nasarawa State
+Karu;9.009;7.661;0
+#NG;Niger State
+Katcha;8.761;6.312;0
+Kagara;10.187;6.255;0
+#NG;Taraba State
+Karim Lamido;9.314;11.187;0
+#NG;Yobe State
+Kanamma;13.100;12.108;0
+#NI;South Caribbean Coast
+Karawala;12.931;-83.577;0
+#NL;Friesland
+Katlijk;52.946;6.013;6
+#NL;Groningen
+Kantens;53.366;6.635;6
+#NL;Limburg
+Kaalheide;50.865;6.036;28
+Kakert;50.904;6.005;18
+#NL;North Brabant
+Kalsdonk;51.540;4.471;42
+#NL;North Holland
+Kadoelen;52.417;4.906;19
+Katwoude;52.468;5.046;5
+#NL;Overijssel
+Kamperveen;52.508;5.931;8
+#NL;South Holland
+Katwijk aan den Rijn;52.194;4.422;59
+Katendrecht;51.901;4.483;48
+#NL;Zeeland
+Kapelle;51.486;3.958;87
+Kamperland;51.572;3.704;16
+#NO;Finnmark
+Kautokeino;69.012;23.041;20
+Kárášjohka;69.472;25.511;18
+#NO;Nordland
+Kabelvåg;68.211;14.476;23
+#NO;Vestland
+Kaupanger;61.185;7.243;9
+#NO;Østfold
+Karlshus;59.352;10.872;18
+#NP;Bagmati Province
+kankrabari Dovan;27.629;85.459;100
+#NP;Karnali Pradesh
+Kalikot District;29.102;81.680;0
+#NZ;Auckland
+Kaukapakapa;-36.617;174.500;11
+#NZ;Bay of Plenty
+Kawerau;-38.100;176.700;77
+Katikati;-37.550;175.917;60
+Kaharoa;-37.995;176.235;16
+#NZ;Canterbury
+Kaiapoi;-43.378;172.640;137
+Kaikoura;-42.417;173.683;7
+#NZ;Gisborne
+Kaiti;-38.668;178.030;87
+Te Karaka;-38.467;177.867;5
+#NZ;Northland
+Kaikohe;-35.398;173.800;49
+Kawakawa;-35.383;174.067;15
+Kaiwaka;-36.167;174.450;6
+Kaeo;-35.100;173.783;5
+Kaitaia;-35.115;173.264;0
+#NZ;Otago
+Kaitangata;-46.275;169.850;9
+#NZ;Waikato Region
+Te Kauwhata;-37.400;175.150;37
+Kawhia;-38.067;174.817;5
+#NZ;Wellington Region
+Karaka Bays;-41.305;174.829;16
+#NZ;West Coast
+Karoro;-42.473;171.187;11
+#PA;Ngöbe-Buglé Comarca
+Kankintú;8.846;-81.813;12
+#PE;Puno
+Kana;-13.808;-70.319;5
+#PG;Eastern Highlands Province
+Kainantu;-6.289;145.865;85
+#PG;New Ireland
+Kavieng;-2.573;150.795;145
+#PG;West New Britain Province
+Kandrian;-6.207;149.547;10
+#PH;Autonomous Region in Muslim Mindanao
+Kansipati;6.001;121.234;146
+Karungdong;5.884;121.263;73
+Kajatian;6.031;120.992;54
+Kauran;6.795;124.470;51
+Katuli;7.433;124.217;47
+Katidtuan;7.189;124.315;47
+Kambing;5.946;121.308;24
+Kalang;5.920;121.363;23
+Kagay;6.009;120.907;23
+Kanlagay;5.876;121.291;22
+#PH;Bicol Region
+Kaliliog;13.904;123.293;27
+#PH;Cagayan Valley
+Kayapa;16.359;120.887;0
+Kasibu;16.317;121.296;0
+#PH;Calabarzon
+Kalayaan;14.350;121.567;73
+Pasong Kawayan Primero;14.343;120.882;70
+Kaytitinga;14.107;120.829;46
+Puting Kahoy;14.216;121.031;40
+Kabulusan;14.361;121.400;38
+Kapatalan;14.474;121.490;27
+Karligan;14.976;122.043;26
+Kanluran;14.417;120.850;23
+Mataas Na Kahoy;13.959;121.114;0
+#PH;Caraga
+Kauswagan;8.517;125.750;29
+#PH;Central Visayas
+Kauit;11.186;123.946;58
+Kabac;11.235;123.698;41
+Kandabong;9.686;123.073;24
+Kaongkod;11.250;123.756;23
+Kabungahan;10.517;123.983;23
+#PH;Cordillera
+Kabugao;18.017;121.182;23
+Kabayan;16.624;120.840;0
+Kapangan;16.575;120.597;0
+#PH;Davao Region
+Kalbay;5.723;125.499;43
+Kalian;6.123;125.700;35
+Kaligutan;7.703;125.813;28
+Katipunan;7.320;125.620;25
+Kaputian;6.966;125.726;0
+Kapalong;7.771;125.559;0
+#PH;Eastern Visayas
+Kananya;11.187;124.560;76
+Kampokpok;11.296;124.405;57
+Kabuynan;11.081;125.025;26
+Kawayan;11.679;124.357;0
+#PH;Northern Mindanao
+Kalilangan;7.745;124.748;145
+Kapatagan;7.900;123.769;97
+Kadingilan;7.601;124.909;70
+Kauswagan;8.192;124.085;69
+Kabalantian;8.371;124.328;32
+Kalugmanan;8.278;124.860;27
+Kabulohan;8.043;125.277;26
+Kalanganan;8.083;124.247;23
+Kauswagan;8.790;124.776;23
+Kawit;8.188;124.067;23
+#PH;Soccsksargen
+Katangawan;6.172;125.221;85
+Kabalen;6.319;125.011;49
+Kapaya;6.543;124.563;42
+Katubao;5.889;124.829;42
+Katico;6.760;124.732;39
+Kalbugan;6.960;124.659;32
+Kapingkong;6.675;124.626;31
+Kalamangog;6.726;124.069;30
+Kapatan;5.901;125.237;29
+Kablalan;5.780;125.198;27
+Kamanga;5.858;125.056;26
+Kalaisan;7.010;125.045;25
+Kalandagan;6.678;124.725;21
+#PH;Western Visayas
+Kaliling;9.980;122.481;48
+Brgy. New Buswang, Kalibo;11.712;122.385;30
+Kabilauan;10.861;122.573;21
+Brgy. Tinigao, Kalibo;11.700;122.367;20
+Brgy. Nalook, kalibo;11.686;122.369;20
+Brgy. Bachaw Norte, Kalibo;11.718;122.378;15
+#PH;Zamboanga Peninsula
+Katipunan;7.582;122.831;106
+Kalawit;8.067;122.517;85
+Katipunan;8.514;123.283;42
+Kalian;7.592;123.232;28
+Kauswagan;7.866;123.397;22
+Kabasalan;7.067;124.650;22
+Kawayan;7.538;122.873;22
+Kabasalan;7.797;122.765;0
+#PK;Balochistan
+Karak;30.335;66.901;19
+#PK;Khyber Pakhtunkhwa
+Karak;33.116;71.094;137
+Kakad Wari Dir Upper;34.998;72.073;30
+#PK;Punjab
+Kalaswala;32.201;74.649;126
+Kaure Shah Zerin;30.842;73.108;85
+#PK;Sindh
+Karachi University Employees Co-operative Housing Society;24.963;67.119;410
+Karaundi;26.897;68.406;86
+Kandiari;26.916;68.522;69
+Kadhan;24.480;68.986;69
+Kario Ghanwar;24.808;68.605;57
+#PL;Greater Poland
+Kazimierz Biskupi;52.311;18.166;43
+Kaźmierz;52.513;16.584;32
+Kaczory;53.103;16.882;29
+Kamieniec;52.166;16.462;11
+Słupia Kapitulna;51.608;16.959;9
+Kawęczyn;51.909;18.531;4
+#PL;Kujawsko-Pomorskie
+Kamień Krajeński;53.534;17.520;23
+Kamienica;53.479;17.811;6
+Kaliska;52.408;19.119;6
+#PL;Lesser Poland
+Kalwaria Zebrzydowska;49.868;19.677;44
+Kamienica;49.575;20.345;31
+Kamionka Wielka;49.568;20.824;29
+Kasina Wielka;49.730;20.136;28
+Kaszów;50.039;19.719;20
+Kamień;50.012;19.585;15
+Karwodrza;49.926;21.073;9
+Karniowice;50.150;19.779;8
+#PL;Lower Silesia
+Karłowice;51.141;17.052;127
+Kąty Wrocławskie;51.031;16.768;54
+Karpacz;50.777;15.756;50
+Kamieniec Ząbkowicki;50.525;16.879;42
+Święta Katarzyna;51.026;17.115;20
+Kamieniec Wrocławski;51.072;17.182;20
+Stara Kamienica;50.916;15.573;13
+#PL;Lublin
+Kazimierz Dolny;51.319;21.955;35
+Kamionka;51.472;22.463;18
+Kamień;51.096;23.585;9
+Karczmiska;51.230;21.982;8
+Kąkolewnica Wschodnia;51.905;22.707;7
+Kawęczyn;50.675;22.946;6
+Kawęczyn;51.713;22.001;5
+#PL;Lubusz
+Kargowa;52.071;15.861;36
+Kaczeniec;51.825;15.341;6
+#PL;Mazovia
+Kabaty;52.130;21.081;300
+Góra Kalwaria;51.977;21.215;108
+Karczew;52.077;21.250;103
+Kadzidło;53.234;21.465;42
+Kałuszyn;52.207;21.808;30
+Kanie;52.138;20.769;10
+Karniewo;52.837;20.989;10
+Kampinos;52.268;20.463;7
+Kamionka;52.058;20.982;7
+Kazanów;51.276;21.467;5
+#PL;Opole Voivodeship
+Kamienica;50.450;16.954;13
+Kąty Opolskie;50.559;17.974;10
+Kamiennik;50.570;17.150;7
+Kałków;50.405;17.187;7
+Karczów;50.703;17.784;6
+#PL;Pomerania
+Wielki Kack;54.468;18.488;100
+Dębnica Kaszubska;54.378;17.161;32
+Karsin;53.908;17.921;25
+Kaliska;53.905;18.219;23
+Karwia;54.829;18.210;9
+Kalisz Pomorski;54.044;17.798;9
+Nowa Karczma;54.133;18.202;8
+Kąty Rybackie;54.340;19.230;7
+#PL;Silesia
+Kalety;50.563;18.893;87
+Karpackie;49.803;19.029;82
+Kamienica;49.796;19.017;70
+Kaczyce;49.828;18.592;31
+Kaniów;49.943;19.051;30
+Kamesznica;49.565;19.021;28
+Kalej;50.837;18.984;17
+Kamienica Polska;50.671;19.123;15
+Kamyk;50.902;19.029;12
+Kalna;49.709;19.104;8
+Kamienica;50.636;18.993;7
+#PL;Subcarpathia
+Kańczuga;49.983;22.412;32
+Kamień;50.341;22.135;27
+#PL;Warmia-Masuria
+Kalinowo;53.874;22.672;8
+Kamiennik Wielki;54.185;19.545;6
+#PL;West Pomerania
+Kamień Pomorski;53.968;14.773;90
+Karlino;54.035;15.877;58
+Kalisz Pomorski;53.299;15.906;41
+Karnice;54.030;15.055;8
+Karsibór;53.854;14.321;7
+#PL;Łódź Voivodeship
+Kamieńsk;51.202;19.497;28
+Kazimierz;51.768;19.206;7
+Kawęczyn Nowy;51.886;20.247;1
+#PL;Świętokrzyskie
+Kazimierza Wielka;50.266;20.494;57
+Kaniów;50.986;20.664;13
+#PS;West Bank
+Kafr Rā‘ī;32.374;35.155;73
+Bayt Kāḩil;31.570;35.065;57
+Kafr ad Dīk;32.067;35.083;50
+Kafr Dān;32.479;35.254;50
+Kafr Thulth;32.153;35.047;42
+Kafr al Labad;32.300;35.110;39
+Al Karmil;31.423;35.133;37
+Kafr Qaddūm;32.222;35.145;34
+Kafr Mālik;31.988;35.309;29
+Kafr Jammāl;32.226;35.043;25
+Kafr Qallīl;32.194;35.283;24
+Kafr ‘Ayn;32.048;35.120;17
+Rās Karkar;31.942;35.108;16
+Kafr ‘Abbūsh;32.224;35.085;14
+Karmah;31.452;35.027;14
+Kafr Qūd;32.457;35.226;11
+Kafr Şūr;32.244;35.064;11
+Kafr Zībād;32.226;35.072;11
+Karme Ẕur;31.610;35.102;10
+Kafr Lāqif;32.183;35.091;8
+Al Ka‘ābinah (Tajammu‘ Badawī);31.807;35.328;7
+Karney Shomron;32.171;35.098;0
+#PW;Kayangel
+Kayangel;8.082;134.717;2
+#PY;Canindeyú
+Katueté;-24.248;-54.760;41
+#RS;Central Serbia
+Kamenica;44.343;19.723;14
+#RS;Vojvodina
+Sremska Kamenica;45.223;19.843;142
+Kać;45.304;19.943;111
+Kanjiža;46.067;20.050;102
+Sremski Karlovci;45.203;19.934;88
+Banatski Karlovac;45.050;21.018;63
+Novi Karlovci;45.076;20.179;30
+Banatsko Karađorđevo;45.587;20.564;29
+#RU;Adygeya Republic
+Kamennomostskiy;44.289;40.188;76
+#RU;Altai
+Kamlak;51.623;85.660;6
+#RU;Altai Krai
+Ust’-Kalmanka;52.123;83.308;67
+Kalmanka;52.900;83.543;36
+Verkh-Katunskoye;52.450;85.432;20
+Karabinka;52.688;86.252;10
+#RU;Arkhangelskaya
+Kargopol’;61.504;38.949;110
+Karpogory;64.002;44.446;44
+Kamenka;65.883;44.127;33
+Katunino;64.392;40.627;33
+#RU;Astrakhan Oblast
+Kapustin Yar;48.582;45.745;65
+Volgo-Kaspiyskiy;46.203;47.919;27
+Karalat;45.916;48.307;12
+#RU;Bashkortostan Republic
+Kandry;54.567;54.117;121
+Karmaskaly;54.366;56.171;79
+Karaidel’;55.842;56.898;52
+Kaltasy;55.969;54.800;45
+Kabakovo;54.537;56.152;31
+Karayar;55.700;57.023;6
+#RU;Bryansk Oblast
+Kamenskiy Khutor;52.142;32.251;6
+#RU;Buryatiya Republic
+Kamensk;51.983;106.585;63
+Kabansk;52.052;106.655;63
+#RU;Chechnya
+Alkhan-Kala;43.259;45.539;102
+Katyr-Yurt;43.172;45.370;92
+Kalinovskaya;43.574;45.521;83
+Kargalinskaya;43.744;46.478;54
+Itum-Kali;42.736;45.577;29
+#RU;Chelyabinsk
+Kanashevo;55.217;62.063;32
+Kassel’skiy;53.803;59.569;9
+#RU;Dagestan
+Karabudakhkent;42.709;47.563;132
+Kasumkent;41.677;48.152;122
+Kayakent;42.387;47.903;118
+Nizhneye Kazanishche;42.764;47.160;118
+Verkhneye Kazanishche;42.735;47.138;64
+Karata;42.595;46.341;48
+Kalininaul;43.071;46.567;48
+Kafyr-Kumukh;42.838;47.154;43
+Karamakhi;42.619;47.260;39
+Tagirkent-Kazmalyar;41.815;48.508;30
+Kabir;41.560;48.047;14
+#RU;Irkutsk Oblast
+Kachug;53.962;105.886;70
+Kazachinskoye;56.272;107.582;26
+#RU;Ivanovo Oblast
+Kamenka;57.392;41.794;41
+Kaminskiy;57.152;41.473;16
+#RU;Kabardino-Balkariya Republic
+Kakhun;43.543;43.876;75
+Kamennomostskoye;43.737;43.051;63
+Karagach;43.805;43.775;59
+Kashkhatau;43.317;43.608;54
+Kamenka;43.533;43.517;35
+#RU;Kamchatka
+Kamenskoye;62.468;166.207;7
+Ust’-Kamchatsk;56.236;162.533;0
+#RU;Karachayevo-Cherkesiya Republic
+Kardonikskaya;43.866;41.714;78
+Kavkazskiy;44.267;42.232;31
+Novyy Karachay;43.821;41.903;22
+#RU;Karelia
+Kalevala;65.199;31.190;54
+#RU;Khabarovsk
+De-Kastri;51.475;140.770;36
+#RU;Kirov Oblast
+Karintorf;58.554;50.187;10
+#RU;Kostroma Oblast
+Kadyy;57.786;43.191;38
+#RU;Krasnodar Krai
+Kalininskaya;45.485;38.664;134
+Kavkazskaya;45.444;40.667;117
+Kazanskaya;45.411;40.436;108
+Kabardinka;44.652;37.937;74
+Kalnibolotskaya;46.006;40.457;66
+Kamyshevatskaya;46.413;37.956;52
+Kanelovskaya;46.590;39.194;43
+Kashtany;43.530;39.900;6
+#RU;Krasnoyarsk Krai
+Karatuzskoye;53.604;92.871;79
+Kazachinskoye;57.699;93.281;40
+Karaul;70.069;83.206;8
+#RU;Kurgan Oblast
+Kargapol’ye;55.955;64.433;82
+#RU;Kursk Oblast
+Imeni Karla Libknekhta;51.620;35.476;78
+Kastornoye;51.830;38.131;44
+#RU;Kuzbass
+Karagayla;54.172;86.552;43
+#RU;Leningradskaya Oblast'
+Kamenka;60.446;29.083;82
+Kamennogorsk;60.955;29.134;62
+Kamenniy ostrov;59.979;30.288;10
+#RU;Lipetsk Oblast
+Kalikino;52.949;39.827;34
+Kazaki;52.625;38.265;32
+Kazinka;52.538;39.822;30
+#RU;Magadan Oblast
+Kadykchan;63.079;147.011;8
+#RU;Mordoviya Republic
+Kadoshkino;54.027;44.417;48
+#RU;Moscow
+Kapotnya;55.638;37.793;296
+#RU;Moscow Oblast
+Kastanayevo;55.717;37.500;200
+Karinskoye;55.710;36.689;16
+Kamenka;56.179;37.307;7
+#RU;Nizhny Novgorod Oblast
+Imeni M. I. Kalinina;56.179;44.331;20
+Katunki;56.831;43.220;8
+#RU;North Ossetia–Alania
+Kambileyevskoye;43.079;44.752;78
+Kardzhin;43.274;44.291;32
+#RU;Novosibirsk Oblast
+Kargat;55.193;80.283;109
+Katkovo;55.122;82.545;5
+#RU;Orenburg Oblast
+Tatarskaya Kargala;51.950;55.173;35
+Kardailovo;51.539;53.904;30
+#RU;Penza Oblast
+Russkiy Kameshkir;52.860;46.089;53
+Kanayevka;53.108;45.561;19
+#RU;Perm Krai
+Yugo-Kamskiy;57.703;55.590;78
+Karagay;58.266;54.932;66
+Ust’-Kachka;58.004;55.672;42
+Kalino;58.250;57.608;25
+#RU;Primorye
+Bol'šoj Kamen';43.111;132.350;404
+Kamen’-Rybolov;44.740;132.042;115
+Kamenka;44.457;136.014;17
+#RU;Republic of Tyva
+Kaa-Khem;51.694;94.570;104
+#RU;Rostov
+Kamenolomni;47.668;40.205;123
+Kagal’nitskaya;46.881;40.148;68
+Kashary;49.040;41.004;63
+Kazanskaya;49.791;41.147;49
+Kalinin;47.246;39.505;34
+Port-Katon;46.879;38.756;20
+#RU;Ryazan Oblast
+Kadom;54.559;42.468;60
+#RU;Sakha
+Kangalassy;62.348;129.965;17
+Kachikattsy;61.321;128.945;8
+#RU;Sakhalin Oblast
+Kasivobara;50.673;156.124;24
+Katangli;51.707;143.228;8
+#RU;Samara Oblast
+Kamyshla;54.117;52.143;48
+#RU;Saratov Oblast
+Bazarnyy Karabulak;52.272;46.417;104
+Kamenskiy;50.885;45.488;36
+Bol’shoy Karay;51.605;42.690;22
+#RU;Smolensk Oblast
+Kardymovo;54.890;32.432;50
+Katyn';54.775;31.690;17
+#RU;St. Petersburg
+Kalininskiy;59.997;30.390;5046
+#RU;Stavropol Kray
+Kayasula;44.325;45.000;50
+Kalinovskoye;44.864;42.962;40
+Kangly;44.254;43.031;35
+Kara-Tyube;44.634;45.437;34
+#RU;Sverdlovsk Oblast
+Kalinovo;57.132;60.146;29
+Karpushikha;57.502;59.896;15
+Karpuninskiy;58.717;61.799;6
+#RU;Tatarstan Republic
+Kamskiye Polyany;55.431;51.417;138
+Karabash;54.693;52.584;51
+Bol’shiye Kaybitsy;55.403;48.186;0
+#RU;Tomsk Oblast
+Kargasok;59.056;80.857;86
+Kaltay;56.279;84.879;11
+#RU;Tula Oblast
+Kamenetskiy;54.014;38.221;28
+Kazachka;53.364;38.069;10
+Kazanovka;53.755;38.573;8
+#RU;Tver Oblast
+Kalyazin;57.240;37.833;147
+Kalashnikovo;57.284;35.229;50
+#RU;Tyumen Oblast
+Kazanskoye;55.646;69.227;59
+#RU;Udmurtiya Republic
+Kambarka;56.267;54.206;125
+Karakulino;56.012;53.707;51
+Kama;56.305;54.094;34
+#RU;Ulyanovsk
+Karsun;54.198;46.977;81
+Kanadey;53.168;47.526;21
+#RU;Vladimir Oblast
+Kameshkovo;56.349;40.999;139
+#RU;Vologda Oblast
+Kaduy;59.200;37.150;116
+Kadnikov;59.502;40.338;53
+#RU;Voronezh Oblast
+Kantemirovka;49.704;39.858;128
+Kamenka;51.322;42.768;94
+Kamenka;50.714;39.425;86
+Kashirskoye;51.409;39.588;46
+#RU;Yamalo-Nenets
+Mys-Kamennyy;68.460;73.590;17
+#RU;Zabaykalskiy (Transbaikal) Kray
+Karymskoye;51.627;114.337;119
+Kalga;50.925;118.899;36
+Kalanguy;51.011;116.519;27
+Ust’-Karsk;52.700;118.800;19
+Kadaya;50.932;119.296;12
+#SD;Northern Darfur
+Umm Kaddadah;13.602;26.688;110
+#SD;Northern State
+Karmah an Nuzul;19.633;30.417;39
+#SD;White Nile
+Al Kawa;13.746;32.500;102
+#SE;Blekinge
+Kallinge;56.248;15.287;47
+#SE;Jönköping
+Kaxholmen;57.853;14.305;16
+#SE;Norrbotten
+Kalix;65.853;23.156;75
+#SE;Skåne
+Kävlinge;55.792;13.110;93
+Kågeröd;56.000;13.088;15
+Östra Karup;56.426;12.936;8
+Kattarp;56.140;12.782;7
+Västra Karup;56.417;12.750;6
+#SE;Stockholm
+Karby;59.561;18.220;9
+Kårsta;59.656;18.273;5
+#SE;Uppsala
+Karlholmsbruk;60.521;17.632;12
+Karby;60.150;17.583;8
+#SE;Västerbotten
+Kåge;64.836;20.985;24
+#SE;Västra Götaland
+Kållered;57.610;12.051;68
+Karlsborg;58.537;14.505;36
+Källby;58.510;13.306;17
+Kåhög;57.751;12.152;9
+Kärna;57.850;11.783;6
+#SG;
+Choa Chu Kang New Town;1.383;103.750;1876
+Kallang;1.333;103.867;1013
+Kaki Bukit Estate;1.337;103.909;372
+Kampong Ubi;1.317;103.900;118
+Kampong Potong Pasir;1.333;103.867;117
+Kampong Ulu Pandan;1.346;103.745;110
+Kampong Java Teban;1.333;103.733;105
+#SI;Logatec
+Kalce;45.896;14.194;5
+#SI;Municipality of Brezovica
+Kamnik pod Krimom;45.947;14.406;9
+#SI;Municipality of Kamnik
+Kamnik;46.226;14.612;136
+Vrhpolje pri Kamniku;46.233;14.633;7
+#SI;Municipality of Kanal ob Soči
+Kanal;46.087;13.635;13
+#SI;Municipality of Črnomelj
+Kanižarica;45.550;15.167;6
+#SI;Municipality of Žalec
+Kasaze;46.233;15.200;8
+#SI;Radovljica
+Kamna Gorica;46.317;14.200;6
+#SI;Urban Municipality of Koper
+Kampel;45.514;13.746;7
+#SI;Urban Municipality of Maribor
+Kamnica;46.574;15.614;16
+#SK;Banská Bystrica Region
+Modrý Kameň;48.241;19.335;17
+#SK;Bratislava Region
+Kalinkovo;48.060;17.254;16
+Kaplna;48.292;17.458;10
+#SK;Košice Region
+Veľké Kapušany;48.552;22.080;85
+Kavečany;48.776;21.206;13
+#SK;Nitra Region
+Kálna;48.198;18.520;21
+Kameničná;47.819;18.039;19
+Kamenín;47.888;18.643;15
+Kamenný Most;47.851;18.656;10
+#SK;Prešov Region
+Kamenica nad Cirochou;48.931;21.997;23
+Kamienka;48.906;22.001;5
+#SK;Trenčín Region
+Kanianka;48.816;18.585;39
+Kamenec pod Vtáčnikom;48.673;18.551;18
+Červený Kameň;49.090;18.177;6
+Kameničcany;48.991;18.170;6
+#SK;Trnava Region
+Kátlovce;48.524;17.610;11
+Kátov;48.830;17.170;6
+#SL;Eastern Province
+Kailahun;8.279;-10.573;141
+Kayima;8.888;-11.159;19
+#SL;Northern Province
+Kambia;9.125;-12.918;115
+Kamakwie;9.497;-12.241;81
+Kassiri;8.938;-13.115;52
+#SN;Fatick
+Karang Poste;13.607;-16.424;146
+#SR;Saramacca District
+Kampong Baroe;5.750;-55.400;22
+#SS;Eastern Equatoria
+Kapoeta;4.772;33.591;70
+#SY;Aleppo
+Kafr Şaghīr;36.293;37.256;31
+#SY;Daraa
+Kafr Shams;33.118;36.106;124
+Kafr Nāsij;33.151;36.039;24
+#SY;Deir ez-Zor
+Al Kasrah;35.567;39.920;0
+#SY;Hama
+Kafr Buhum;35.060;36.699;122
+#SY;Latakia
+Kassab;35.926;35.990;0
+#SY;Raqqa
+Al Karāmah;35.869;39.278;0
+#SY;Rif-dimashq
+Kanākir;33.267;36.096;140
+Kafr Baţnā;33.512;36.373;0
+#SY;Tartus
+Kaff al-Jaa;35.086;36.206;35
+Al Karīmah;34.669;36.075;0
+#TG;Kara
+Kandé;9.958;1.045;130
+#TH;Bangkok
+Chan Kasem;13.821;100.583;381
+#TH;Chanthaburi
+Kaeng Hang Maeo;13.007;101.904;0
+#TH;Chiang Rai
+Wiang Kaen;20.113;100.513;0
+#TH;Maha Sarakham
+Kantharawichai;16.327;103.299;0
+Kae Dam;16.024;103.384;0
+#TH;Nakhon Pathom
+Kamphaeng Saen;14.000;99.990;0
+#TH;Nakhon Ratchasima
+Kaeng Sanam Nang;15.750;102.255;0
+#TH;Nakhon Sawan
+Kao Liao;15.851;100.079;50
+#TH;Pathum Thani
+Lat Lum Kaeo;14.037;100.405;0
+#TH;Pattani
+Mai Kaen;6.610;101.667;0
+Kapho;6.560;101.534;0
+#TH;Phang Nga
+Kapong;8.697;98.409;0
+#TH;Phatthalung
+Bang Kaeo;7.429;100.178;0
+#TH;Phayao
+Ban Don Kaeo;19.223;100.322;39
+#TH;Phetchaburi
+Kaeng Krachan;12.907;99.648;0
+#TH;Phuket
+Ban Ko Kaeo;7.936;98.397;101
+Ban Karon;7.848;98.299;71
+Ban Kata;7.821;98.307;50
+#TH;Ranong province
+Kapoe;9.585;98.596;0
+#TH;Sakon Nakhon
+Phon Na Kaeo;17.221;104.290;0
+#TH;Satun
+Khuan Kalong;6.845;100.071;0
+#TH;Si Sa Ket
+Kantharalak;14.641;104.650;366
+Kanthararom;15.103;104.573;0
+#TH;Surat Thani
+Kanchanadit;9.166;99.470;0
+#TH;Surin
+Kap Choeng;14.475;103.594;0
+#TH;Trang
+Kantang;7.405;99.516;142
+#TH;Udon Thani
+Ku Kaeo;17.172;103.153;0
+#TH;Yala
+Ka Bang;6.415;101.055;0
+#TH;Yasothon
+Kham Khuean Kaeo;15.652;104.309;0
+#TJ;Republican Subordination
+Karakenja;39.236;71.524;29
+#TM;Dasoguz
+Aşyr Kakabaýew;42.282;58.719;96
+#TM;Lebap
+Karabekaul;38.485;64.151;55
+#TN;Kef Governorate
+Kalaat es Senam;35.768;8.342;81
+Kalaat Khasba;35.663;8.586;26
+#TN;Monastir Governorate
+Menzel Kamel;35.625;10.667;84
+#TN;Sousse Governorate
+Port el Kantaoui;35.892;10.594;60
+#TR;Adana
+Karataş;36.582;35.370;92
+Karaisalı;37.257;35.059;67
+Karslı;37.059;35.299;52
+Karahan;37.055;35.174;19
+Kabasakal;37.058;35.226;16
+Kaldırım;36.690;35.537;11
+Karakuyu;37.027;35.145;9
+Karagöçer;36.711;35.152;9
+Karayusuflu;36.870;35.245;7
+Karakuyu;37.861;36.201;6
+Kayıslı;36.890;35.238;6
+Karlık;37.204;35.509;6
+Kandilli;37.989;36.040;5
+Kamışlı;37.555;34.947;0
+#TR;Adıyaman Province
+Karapınar;37.761;38.257;112
+Kaşlıca;37.814;37.956;13
+Kayaönü;37.805;38.192;11
+Karaburun;37.756;37.590;9
+Karagüveç;37.609;37.758;6
+#TR;Afyonkarahisar Province
+Karacaahmet;39.030;30.347;16
+Karaağaçkuyusu;38.018;29.782;12
+Karayokuş;38.784;31.108;9
+Karamık;38.462;30.894;9
+Kayadibi;38.724;30.398;7
+Karacalar;38.977;31.245;7
+Karapınar;38.703;31.428;6
+Kadılar;38.208;30.452;5
+Karadirek;38.568;30.184;0
+#TR;Aksaray
+Karacaören;38.129;34.063;16
+Kalebalta;38.583;34.196;7
+#TR;Amasya
+Kayabaşı;40.574;35.750;6
+Karaköprü;40.545;35.777;5
+#TR;Ankara
+Kalecik;40.097;33.408;129
+Kavaklıdere;39.912;32.858;62
+Karahamzalı;39.224;33.034;8
+Karaoğlan;39.734;32.830;7
+Karahamzalı;39.444;32.120;5
+Karaşar;40.326;31.987;4
+#TR;Antalya
+Kadriye;36.887;31.006;97
+Kaş;36.202;29.638;78
+Kargıcak;36.478;32.109;60
+Kalkan;36.265;29.414;30
+Karacalar;36.747;31.552;20
+Kasaba;36.311;29.734;16
+Aşağı Karaman;36.912;30.573;16
+Karadağ;36.379;29.866;12
+Kargalık;37.051;30.181;12
+Karaçallı;36.891;30.868;12
+Karaöz;36.781;31.520;11
+Karataş;37.140;30.626;10
+Kayaburnu;36.934;31.010;10
+Karatepe;36.404;32.411;9
+Karacaören;36.536;30.192;7
+Kavakköy;36.342;30.255;6
+Kayabaşı;36.975;29.805;6
+Karabük;37.153;31.173;6
+Karabucak;37.044;31.298;5
+Kapaklı;36.230;29.895;5
+Kaleüçağız;36.197;29.849;5
+#TR;Aydın
+Karacasu;37.728;28.606;62
+Kardeşköy;37.844;27.770;27
+Karpuzlu;37.559;27.835;22
+Kadıköy;37.822;27.810;18
+Karakollar;37.616;28.038;16
+Kahraman;37.603;28.037;10
+Kayran;37.997;28.517;7
+Karacahayıt;37.600;27.483;6
+Karapınar;37.869;28.493;6
+Karahallı;38.082;28.379;5
+Kavşıt;37.658;28.122;5
+#TR;Ağrı
+Kazım Karabekir;39.728;43.056;70
+Kazanbey;39.070;42.894;20
+Karabulak;39.669;44.052;16
+Karşıyaka;39.533;42.771;11
+Karşıyaka;39.803;42.670;9
+Kale;39.610;42.987;8
+Karasu;39.712;42.923;7
+Karşıyaka;39.821;42.304;6
+Karakent;39.462;44.003;6
+Karşıyaka;39.859;42.441;5
+Kaçmaz;39.463;43.173;5
+Karakazan;39.407;42.949;5
+#TR;Balıkesir
+Kargın;39.380;28.193;7
+Karadere;39.438;27.086;6
+Kavacık;39.676;28.494;5
+Kayapa;39.493;27.445;0
+#TR;Bartın
+Karainler;41.660;32.442;10
+Kabagöz;41.623;32.389;7
+Karamazak;41.561;32.218;6
+Karasu;41.656;32.236;6
+Karahüseyinli;41.508;32.267;6
+#TR;Batman
+Kayapınar;37.558;41.162;52
+Karayün;37.835;41.114;10
+Kaletepe;38.244;41.236;7
+Kavakdibi;38.169;41.364;7
+Karaköy;37.683;41.412;5
+#TR;Bilecik
+Karaköy;39.978;30.001;5
+#TR;Bingöl
+Karlıova;39.290;41.006;88
+Karaçubuk;39.196;40.463;6
+Kardeşler;38.918;40.661;6
+#TR;Bitlis
+Kavuştuk;38.813;43.064;10
+Karşıyaka;38.808;42.958;7
+Kavakbaşı;38.483;41.820;0
+#TR;Burdur
+Karamanlı;37.373;29.823;48
+Kayış;37.545;30.348;11
+#TR;Bursa Province
+Karıncalı;39.971;28.859;21
+Kaynarca;40.414;29.826;9
+Karaoğlan;40.097;28.526;8
+Karacaali;40.479;29.068;6
+#TR;Canakkale
+Kalkım;39.812;27.215;22
+Kalafat;39.947;26.233;11
+Karacaören;40.169;26.448;9
+Kaldırımbaşı;40.243;27.207;7
+Karabiga;40.404;27.304;0
+#TR;Denizli
+Kale;37.439;28.845;73
+Kaklık;37.833;29.414;49
+Karahisar;37.613;28.958;26
+Kalınkoz;37.132;29.320;13
+Karateke;37.757;29.219;12
+Karayahşılar;38.220;29.729;11
+Karabedirler;38.322;29.656;8
+Karabayır;36.933;29.159;7
+Karaismailler;37.139;29.128;6
+Kayabaşı;37.315;28.858;5
+#TR;Diyarbakır Province
+Karasungur;37.607;39.986;22
+Karaçevre;37.676;40.058;22
+Karaçalı;37.954;40.317;19
+Kazancı;37.771;40.600;14
+Kaygısız;38.276;40.301;8
+Kamışlı;38.429;40.933;8
+Kayagediği;38.160;39.586;8
+Karabudak;37.606;40.265;7
+Karaburcak;38.561;41.158;7
+Kazandağı;38.185;41.120;6
+Kavaklıbağ;38.154;40.452;6
+Karababa;37.663;40.242;6
+Kayacık;38.341;40.613;0
+Kayapınar;37.937;40.178;0
+#TR;Düzce
+Karaçalı;40.774;31.302;22
+Kabalak;40.955;31.172;10
+Kavakbıçkı;40.753;31.145;7
+Kadirler;40.855;31.013;7
+Karaçalı;40.797;31.174;5
+#TR;Edirne
+Karakasım;41.517;26.644;4
+#TR;Erzurum
+Karayazı;39.696;42.143;73
+Kayabaşı;39.850;41.857;7
+Kalaycı;39.545;41.380;6
+Karlıca;39.541;41.213;6
+Karaköprü;39.315;41.965;0
+Kandilli;39.906;40.837;0
+Kazımkarabekir;39.916;41.281;0
+#TR;Eskişehir
+Kaymaz;39.517;31.180;0
+#TR;Gaziantep
+Karacaören;37.478;37.682;104
+Karkamış;36.835;37.998;50
+Kartal;37.106;36.980;18
+Karacaburç;37.226;37.346;13
+Karakesek;37.325;37.243;13
+Kayabaşı;36.927;36.515;10
+Karadede;37.125;37.163;6
+Karadinek;37.212;37.433;6
+#TR;Giresun
+Karabulduk;40.820;38.549;0
+#TR;Gümüşhane Province
+Kale;40.387;39.683;0
+#TR;Hakkâri
+Karlı;37.491;44.243;12
+#TR;Hatay
+Karayılan;36.711;36.205;91
+Karakise;36.850;36.217;60
+Kastal;36.248;36.241;56
+Kapısuyu;36.129;35.940;20
+Karasüleymanlı;36.342;36.414;17
+Aşağı Karafakılı;36.779;36.558;11
+Yukarı Karafakılı;36.798;36.465;7
+Katranlık;36.731;36.456;6
+Karaçay;36.136;36.077;0
+#TR;Isparta
+Kasımlar;37.529;31.193;0
+#TR;Istanbul
+Kanlıca;41.100;29.067;39
+Karacaköy;41.403;28.381;27
+Kabakça;41.232;28.370;18
+Kadıköy;41.137;28.364;15
+Kalfa;41.290;28.440;8
+Karacaköy;41.151;29.769;0
+#TR;Iğdır
+14 Kasım Mahallesi;39.930;44.053;92
+Karaağaç Mahallesi;39.910;44.035;83
+Karakuyu;39.867;44.033;29
+Karşıyaka;39.877;44.499;28
+Karakoyunlu;39.971;44.177;24
+Ali Kamerli Mahallesi;39.942;43.999;23
+Karabağ Mahallesi;39.942;44.104;13
+Karasu;39.868;44.526;7
+Kaçardoğanşalı;39.999;44.215;6
+#TR;Karaman
+Kazımkarabekir;37.230;32.959;36
+Kazancı;36.502;32.861;0
+#TR;Kars Province
+Karadağ;40.642;43.143;11
+Kazım Karabekir Mahallesi;40.779;43.126;10
+Karakuş;40.165;43.020;8
+Kalebaşı;40.151;42.764;8
+Kaleiçi;40.612;43.093;7
+Kazıkkaya;40.016;42.698;7
+Karabağ;40.233;43.162;6
+Karabağ;40.240;43.610;6
+Karahan;40.784;43.567;6
+#TR;Kayseri
+Kaynar;38.899;36.454;0
+#TR;Kocaeli
+Karşıyaka;40.694;29.942;32
+Karaağaç;41.145;30.313;14
+Kaymas;40.923;30.266;0
+Kartepe;40.752;30.023;0
+#TR;Konya
+Karatay;37.867;32.529;0
+#TR;Kırıkkale
+Karakeçili;39.594;33.378;85
+#TR;Malatya
+Kale;39.033;38.000;52
+Kale;38.415;38.771;0
+#TR;Manisa
+Kayalıoğlu;38.884;27.766;17
+Kayapınar;38.599;27.351;14
+Karaoğlanlı;38.529;27.567;0
+#TR;Mardin
+Kabala;37.350;40.803;93
+Kaynakkaya;37.340;40.932;16
+Kayalıpınar;37.330;41.228;13
+Kataro;37.343;40.249;13
+Büyük Kardeş;37.272;41.034;11
+Karakuyu;37.159;40.544;9
+Kayatepe;37.518;40.927;8
+Kaynarca;37.091;40.280;7
+Karabayır;37.564;41.817;6
+#TR;Mersin
+Karahıdırlı;36.735;34.270;13
+Karalarbahşiş;36.159;32.858;12
+Kayacı;36.644;34.192;12
+Karaisalı;36.133;32.993;12
+Kaleburcu;36.933;34.837;11
+Karakeşli;36.679;34.141;9
+Karahacılı;36.417;33.833;8
+Kargılı;36.936;35.081;7
+Karadirlik;37.014;34.823;6
+Karayakup;36.778;34.370;6
+Kayrak;36.350;33.524;6
+Karadiken;36.517;33.479;6
+Kazanlı;36.816;34.758;0
+#TR;Muğla
+Kavaklıdere;37.445;28.363;35
+Kargı;36.701;29.076;12
+Kargınküre;36.764;28.846;12
+Karaova;37.107;27.666;0
+Karatoprak;37.014;27.259;0
+#TR;Muş
+Karaköy;39.091;41.683;0
+Karaağıl;39.136;42.085;0
+Karaköy;39.116;41.637;0
+#TR;Nevşehir Province
+Kaymaklı;38.461;34.752;44
+Kalaba;38.969;34.996;41
+Karapınar;38.520;34.549;30
+Kavak;38.570;34.821;26
+Karacaören;38.535;34.594;25
+Karahasanlı;39.297;34.722;0
+#TR;Niğde Province
+Kayırlı;38.318;34.510;10
+Kaynarca;37.854;34.635;8
+Kayı;37.901;34.404;7
+Karanlıkdere;37.995;34.433;6
+#TR;Ordu
+Kabataş;40.750;37.450;91
+Kabadüz;40.861;37.885;36
+#TR;Osmaniye
+Kaypak;37.115;36.465;0
+#TR;Rize Province
+Kalkandere;40.920;40.437;91
+Kaptanpaşa;40.961;40.782;0
+#TR;Sakarya
+Kaynarca;41.031;30.308;62
+Karapürçek;40.642;30.539;47
+Karadere;40.732;30.840;0
+Kazımpaşa;40.792;30.295;0
+#TR;Samsun
+Kavak;41.078;36.042;90
+Karkucak;41.104;35.446;8
+Karaköy;41.144;35.113;6
+Kabalı;41.216;35.559;5
+#TR;Siirt
+Kayabağlar;37.986;41.668;56
+Karakaya;38.081;41.726;8
+Karasungur;37.885;42.339;5
+#TR;Sinop
+Kabalı;41.852;35.062;0
+#TR;Sivas
+Kangal;39.234;37.391;119
+Kayadibi;39.480;36.712;0
+Kavak;39.292;37.481;0
+Karayün;39.682;37.305;0
+Karacaören;39.731;38.115;0
+#TR;Tekirdağ
+Kapaklı;41.329;27.981;0
+#TR;Tokat Province
+Karayaka;40.744;36.590;0
+#TR;Tunceli
+Karaoğlan;39.226;39.209;0
+#TR;Uşak
+Karahallı;38.321;29.530;49
+#TR;Van
+Kaçıt;37.933;42.989;9
+#TR;Yalova
+Kaytazdere;40.682;29.532;35
+Kadıköy;40.620;29.225;27
+#TR;Yozgat
+Kadışehri;39.996;35.792;57
+#TR;Zonguldak Province
+Karaman;41.367;31.976;19
+Kayabaşı;41.364;32.061;6
+Karakoç;41.492;32.145;6
+Kadıoğlu;41.419;32.018;6
+Kalafatlı;41.411;32.008;6
+Kardeşler;41.397;31.827;5
+#TR;Çankırı
+Karadayı;40.352;33.790;5
+#TR;Çorum
+Kargı;41.134;34.487;0
+Kâmil;41.104;34.763;0
+#TR;İzmir Province
+Kaymakçı;38.168;28.115;45
+Karaburun;38.636;26.511;33
+Kavaklıdere;38.450;27.314;32
+Kabakum;39.131;26.887;18
+Kaklıç;38.509;26.988;16
+Kayaköy;38.206;27.818;11
+#TR;Şanlıurfa
+Yukarı Karataş;36.924;40.057;9
+Karatepe;36.899;38.880;8
+Karaköprü;37.204;38.799;0
+Karakeçi;37.452;39.443;0
+Karacadağ;37.729;39.635;0
+Kanlıavşar;37.216;38.309;0
+Kabahaydar;37.313;39.010;0
+Kabahaydar;37.400;39.083;0
+#TR;Şırnak
+Karalar;37.300;41.676;47
+Kasrik;37.402;42.179;32
+Katran;37.253;42.105;7
+Kavallı;37.211;42.418;7
+Kayaboyun;37.471;42.100;7
+Kavaközü;37.221;42.345;5
+#TZ;Kagera
+Katoro;-1.400;31.500;119
+#TZ;Katavi
+Karema;-6.821;30.439;126
+#TZ;Mbeya
+Kandete;-9.150;33.800;103
+#TZ;Tabora
+Kaliua;-5.061;31.794;124
+#UA;Cherkasy
+Kamyanka;49.040;32.102;115
+Katerynopil;48.946;30.972;55
+Velyki Kanivtsi;49.605;32.346;14
+Kamyanyi Brid;49.263;30.683;10
+Kazenne;49.680;32.322;8
+Mali Kanivtsi;49.627;32.339;7
+Kalenyky;49.866;31.840;5
+Mokra Kalyhirka;48.844;31.219;0
+#UA;Chernihiv Oblast
+Karylske;51.507;32.999;10
+#UA;Chernivtsi
+Kamyanka;48.028;25.900;68
+Kadubivtsi;48.581;25.769;35
+Kamyana;48.233;25.850;30
+Karapchiv;48.324;25.448;22
+Karapchiv;48.081;25.842;21
+Kaplivka;48.447;26.511;15
+Kalnivtsi;48.341;25.582;7
+#UA;Crimea
+Kamyanka;44.991;34.170;50
+Kayhador;44.964;35.356;26
+Kalinovka;45.317;35.746;23
+Kamenolomnia;45.248;33.421;18
+Kalinino;45.743;33.777;16
+Kalinino;45.595;34.220;11
+Kashtanove;44.832;34.059;10
+Kar’yernoye;45.288;33.610;10
+Karpivka;45.523;34.079;9
+Kashtany;44.868;33.790;9
+Kalinovka;45.748;34.332;9
+Kalinovka;45.485;32.687;7
+Katsiveli;44.395;33.972;5
+#UA;Dnipropetrovsk
+Karnaukhivka;48.475;34.736;66
+Kamyanske;47.618;34.428;26
+Karpivka;47.667;33.122;8
+#UA;Donetsk
+Kalynivskyi;48.007;37.854;1032
+Kalmiuskyi;47.999;37.812;118
+Kal'mius'ke;47.664;38.078;114
+Nova Karakuba;47.558;37.075;38
+Kalchyk;47.307;37.600;17
+Kalynivka;47.148;37.668;8
+Kasyanivka;47.297;37.533;7
+Katerynivka;48.419;37.756;7
+Karpovo-Nadezhdynka;47.827;38.582;6
+Kalynove;48.297;37.651;6
+Kalynove;47.458;37.465;6
+#UA;Ivano-Frankivsk
+Dovhe-Kaluske;48.989;24.309;9
+#UA;Kharkiv
+Kapytolivka;49.194;37.348;15
+#UA;Kherson
+Kalanchak;46.255;33.291;93
+Kairy;46.946;33.705;34
+Velyka Kardashynka;46.509;32.659;14
+Kardashynka;46.554;32.616;13
+Kalynivske;47.117;32.976;11
+Mala Kardashynka;46.504;32.587;10
+#UA;Kirovohrad
+Kamyanets;48.361;32.655;57
+Kapitanivka;48.920;31.716;25
+Chervona Kamianka;48.648;33.446;18
+Kalnybolota;48.753;30.990;14
+Kanizh;48.721;31.931;11
+Kamyanyi Brid;48.259;30.161;9
+Kamburliivka;48.869;33.396;9
+Karlivka;48.444;32.058;7
+Kalantaiv;49.056;32.894;5
+#UA;Kyiv City
+Karavayevi Dachi;50.430;30.437;356
+Kadetskyi Hay;50.439;30.447;82
+#UA;Kyiv Oblast
+Kaharlyk;49.859;30.823;131
+Katiuzhanka;50.806;30.138;40
+Kalynove;49.380;30.441;30
+Kashperivka;49.432;29.681;30
+Karapyshi;49.644;30.796;30
+Kalynivka;50.563;30.822;0
+Kalyta;50.752;31.023;0
+Kalynivka;50.225;30.226;0
+#UA;Luhansk
+Kadiyivka;48.568;38.644;732
+Kamyanobridskyi;48.587;39.281;424
+Kamyane;48.168;39.165;31
+Kalynove;48.567;38.519;30
+Uralo-Kavkaz;48.321;39.801;25
+Karpaty;48.507;38.858;7
+Kamianyi Plast;48.445;39.057;7
+#UA;Lviv
+Kamyanka-Buzka;50.107;24.345;104
+Novyi Kalyniv;49.560;23.306;42
+#UA;Mykolaiv
+Kazanka;47.827;32.831;70
+Kalynivka;47.047;32.181;35
+Kamyanyy Mist;47.908;30.789;15
+Kamyanka;46.817;31.673;14
+Kamyanyy Mist;47.963;30.815;11
+Kalynivka;46.922;31.530;10
+Katerynka;47.924;30.784;10
+Kaluha;47.364;32.941;9
+Kalynivka;47.634;31.909;9
+Kalynivka;47.011;32.645;7
+Kamyana Balka;48.028;30.714;7
+Karavelove;47.011;32.055;7
+Katerynivka;47.228;31.503;7
+Kazanka;47.882;32.764;5
+Kashpero-Mykolayivka;47.377;32.190;5
+Kapustyne;47.066;32.036;5
+#UA;Odesa
+Katlabuh;45.582;28.982;46
+Kalcheva;45.736;28.808;35
+Kam'yanka;45.564;28.882;35
+Kamyanske;45.819;29.259;27
+Karakurt;45.641;28.705;27
+Karolino-Buhaz;46.144;30.531;22
+Kalahliia;46.285;30.368;16
+Kaharlyk;46.600;30.196;16
+Kamyane;48.186;29.931;14
+Kamyanka;46.635;30.241;14
+Kalanchak;45.541;28.794;12
+Kamyanka;46.802;30.113;8
+Karnaliyivka;46.219;30.031;8
+Kalantaivka;46.721;30.283;7
+Novi Kaplany;46.183;29.427;7
+Kayiry;46.938;30.968;7
+Kachurivka;47.626;29.783;7
+Kalachivka;46.386;28.990;6
+Karmalyukivka;47.953;29.429;6
+#UA;Poltava
+Karlivka;49.455;35.135;145
+Kamiani Potoky;48.979;33.527;37
+Kalaidyntsi;50.102;32.964;10
+Kahamlyk;49.292;33.068;7
+Kachanove;50.430;33.647;6
+Kalenyky;49.526;33.855;6
+Kanavy;49.092;34.469;6
+Kashubivka;49.532;34.713;5
+#UA;Rivne Oblast
+Kanonychi;51.442;26.226;0
+#UA;Sevastopol City
+Kacha;44.776;33.544;43
+#UA;Sumy
+Kamyane;50.456;34.292;8
+#UA;Vinnytsia
+Kashperivka;49.865;28.893;7
+#UA;Volyn
+Kamin-Kashyrskyi;51.625;24.963;110
+Kachyn;51.495;24.799;7
+Karpylivka;51.393;25.035;7
+Karasyn;51.398;25.009;7
+Karasyn;51.449;25.500;6
+Huta-Kaminska;51.586;25.037;5
+#UA;Zakarpattia
+Kalyny;48.144;23.874;56
+Kamianytsia;48.693;22.396;19
+Kamyanske;48.280;22.944;15
+Kaidanovo;48.466;22.571;12
+Kalnyk;48.520;22.596;9
+Kanora;48.732;23.206;6
+#UA;Zaporizhzhia
+Kamyanka-Dniprovska;47.496;34.410;121
+Kamyanske;47.539;35.374;21
+Kamyane;47.875;35.397;12
+#UA;Zhytomyr Oblast
+Kamyanyi Brid;50.416;27.840;24
+Kamyanyi Brid;50.477;28.948;6
+#UG;Central Region
+Kanoni;0.177;31.881;0
+Kalungu;-0.170;31.758;0
+Kalangala;-0.309;32.225;0
+Kampala Central Division;0.325;32.575;0
+#UG;Eastern Region
+Katakwi;1.891;33.966;0
+Kaberamaido;1.739;33.159;0
+#UG;Northern Region
+Kaabong;3.484;34.149;0
+#US;Alaska
+Kalifornsky;60.418;-151.290;78
+Kake;56.976;-133.947;6
+Kasigluk;60.896;-162.518;6
+Kasilof;60.337;-151.274;5
+#US;Arizona
+Kayenta;36.728;-110.255;52
+Kachina Village;35.097;-111.693;26
+Kaibito;36.597;-111.074;15
+#US;Florida
+Kathleen;28.121;-82.023;63
+Lake Kathryn;29.015;-81.491;9
+#US;Hawaii
+Kalihi-Palama;21.326;-157.876;438
+Liliha - Kapalama;21.337;-157.854;250
+Kaimukī;21.279;-157.801;209
+Ala Moana - Kakaʻako;21.296;-157.857;190
+Kailua-Kona;19.640;-155.999;120
+Kapa‘a;22.075;-159.319;107
+Kakaʻako;21.302;-157.857;107
+Kalaoa;19.729;-155.982;96
+Mākaha-Kaʻena;21.484;-158.230;94
+East Kapolei;21.359;-158.051;53
+Kahalu‘u;21.458;-157.844;47
+Upper Kalihi Valley;21.355;-157.856;47
+Kalāheo;21.924;-159.527;46
+Kalama Valley;21.297;-157.672;43
+Waialae - Kahala;21.270;-157.784;39
+Kaumakani-Hanapepe;21.924;-159.543;38
+Kawailoa;21.623;-158.080;38
+Kailua Town;21.393;-157.735;37
+Kahaluu-Keauhou;19.572;-155.962;35
+Kaunakakai;21.089;-157.023;34
+Kalaheo Hillside;21.416;-157.753;33
+Kamehameha Heights;21.334;-157.863;31
+Kalaeloa-Campbell Industrial Park;21.314;-158.088;30
+Kahuku-Kawela;21.694;-157.975;26
+Kahuku;21.680;-157.952;26
+Kalanipuu;21.293;-157.691;22
+Kaanapali Landing;20.931;-156.688;19
+Kapaau;20.234;-155.802;17
+Ka‘a‘awa;21.554;-157.851;14
+Kā‘anapali;20.929;-156.694;10
+Kaumakani;21.916;-159.620;7
+#US;Idaho
+Kamiah;46.227;-116.029;13
+#US;Illinois
+Kansas;39.553;-87.939;7
+#US;Iowa
+Kalona;41.483;-91.706;25
+Kanawha;42.938;-93.793;6
+#US;Louisiana
+Kaplan;29.998;-92.285;46
+#US;Michigan
+Kalkaska;44.734;-85.176;20
+#US;Minnesota
+Kasson;44.030;-92.751;61
+Karlstad;48.577;-96.521;7
+Kasota;44.292;-93.965;7
+#US;Mississippi
+De Kalb;32.768;-88.651;11
+#US;Missouri
+North Kansas City;39.130;-94.562;44
+Kahoka;40.420;-91.720;20
+#US;New York
+Kaser;41.121;-74.067;51
+Lake Katrine;41.986;-73.988;24
+Katonah;41.259;-73.685;17
+De Kalb Junction;44.505;-75.274;5
+#US;Ohio
+Kalida;40.983;-84.199;16
+#US;Oklahoma
+Kansas;36.205;-94.798;8
+#US;Pennsylvania
+Kane;41.663;-78.811;36
+Kapp Heights;40.900;-76.808;9
+#US;South Dakota
+Kadoka;43.834;-101.510;7
+#US;Texas
+Kaufman;32.589;-96.309;72
+Karnes City;28.885;-97.901;34
+De Kalb;33.509;-94.616;17
+#US;Utah
+Kanab;37.047;-112.526;44
+Kamas;40.643;-111.281;21
+#US;Washington
+Kalama;46.008;-122.844;24
+#UZ;Karakalpakstan
+Karakalpakiya;44.750;56.083;30
+#UZ;Navoiy Region
+Karmana Shahri;40.138;65.375;0
+#VE;Bolívar
+Kanavayén;5.633;-61.800;15
+#VN;Da Nang City
+Ka Dăng;15.881;107.808;16
+#XK;Ferizaj
+Kačanik;42.232;21.259;98
+#XK;Gjilan
+Kamenica;42.578;21.580;93
+#YT;Kani-Kéli
+Kani-Kéli;-12.954;45.103;49
+Kani Bé;-12.964;45.112;9
+#YT;Koungou
+Kangani;-12.732;45.187;10
+#YT;Mamoudzou
+Kavani;-12.784;45.223;97
+#YT;Ouangani
+Kahani;-12.824;45.131;31
+#ZA;Eastern Cape
+Kareedouw;-33.953;24.291;60
+#ZA;Gauteng
+Kameelkraal;-25.901;28.533;15
+#ZA;Limpopo
+Ka-Mhinga;-22.758;30.900;126
+Ka-Mahonisi;-23.056;30.636;45
+Ka-Xihosana;-23.164;30.582;30
+KaNdengeza;-23.264;30.396;13
+#ZA;Mpumalanga
+Kamalamule;-24.876;31.312;88
+Kamhlushwa;-25.664;31.683;79
+#ZA;Northern Cape
+Kakamas;-28.773;20.615;95
+Kathu;-27.696;23.049;92
+#ZA;Western Cape
+Riebeek-Kasteel;-33.384;18.900;57
+Kalbaskraal;-33.573;18.649;29
+#ZM;Copperbelt
+Kataba;-11.883;29.783;140
+#ZM;North-Western
+Kalengwa;-13.466;25.003;76
+#ZM;Southern Province
+Kazungula;-17.794;25.275;121
+#ZW;Matabeleland North
+Kamativi Mine;-18.316;27.057;16
+
+kandagar;Kandahār;AF
+kandehar;Kandahār;AF
+kandhar;Kandahār;AF
+kadhara;Kandahār;AF
+kan da ha;Kandahār;AF
+kabil;Kabul;AF
+kaboel;Kabul;AF
+kabol;Kabul;AF
+kaboul;Kabul;AF
+kabura;Kabul;AF
+kampoul;Kabul;AF
+ka bu er;Kabul;AF
+kabl;Kabul;AF
+kaburu;Kabul;AF
+kabwl;Kabul;AF
+kapul;Kabul;AF
+kalumbo;Calumbo;AO
+kabenda;Cabinda;AO
+kabinda;Cabinda;AO
+kabida;Cabinda;AO
+kabinida;Cabinda;AO
+kabnda;Cabinda;AO
+kabynda;Cabinda;AO
+kazenga;Cazenga;AO
+kamama;Camama;AO
+karyentehs;Corrientes;AR
+kardoba;Córdoba;AR
+kardwba;Córdoba;AR
+kamberra;Canberra;AU
+kambra;Canberra;AU
+kampera;Canberra;AU
+kanapera;Canberra;AU
+kanbera;Canberra;AU
+kanbero;Canberra;AU
+kanberr;Canberra;AU
+kaenbeola;Canberra;AU
+kainabara;Canberra;AU
+kainberra;Canberra;AU
+kan pei la;Canberra;AU
+kanabera;Canberra;AU
+kanbra;Canberra;AU
+kanpara;Canberra;AU
+karnafuli;Karnaphuli;BD
+katanu;Cotonou;BJ
+kalavi;Abomey-Calavi;BJ
+kaukaia;Caucaia;BR
+karuaru;Caruaru;BR
+kampina grande;Campina Grande;BR
+kampina grandi;Campina Grande;BR
+kampinagrando;Campina Grande;BR
+kamapina grande;Campina Grande;BR
+kampinageulanji;Campina Grande;BR
+kanpinagurande;Campina Grande;BR
+kabo de santo agostin jo;Cabo de Santo Agostinho;BR
+karavatay;Gravataí;BR
+ka xi ya si gong jue cheng;Duque de Caxias;BR
+karisi uma;Criciúma;BR
+kashias do sul;Caxias do Sul;BR
+kashias du sul;Caxias do Sul;BR
+kashijas do sul;Caxias do Sul;BR
+kasijas do sulas;Caxias do Sul;BR
+kaksa iyasa do sula;Caxias do Sul;BR
+kasiaseudusul;Caxias do Sul;BR
+kaskavel;Cascavel;BR
+ka si ka wei er;Cascavel;BR
+kasakabhela;Cascavel;BR
+kariakika;Cariacica;BR
+karapikuiba;Carapicuíba;BR
+kanoas;Canoas;BR
+ka nuo a si;Canoas;BR
+kanoyasa;Canoas;BR
+kampos;Campos dos Goytacazes;BR
+kampus dus gojtakazis;Campos dos Goytacazes;BR
+kan pu si ge yi ta ka ji si;Campos dos Goytacazes;BR
+kampo limpo;Campo Limpo;BR
+kampo grande;Campo Grande;BR
+kampo grandi;Campo Grande;BR
+kampu grande;Campo Grande;BR
+kampu grandi;Campo Grande;BR
+kampu grandy;Campo Grande;BR
+kaimpo grande;Campo Grande;BR
+kambw ghrandy;Campo Grande;BR
+kampugeulanji;Campo Grande;BR
+kampwgrandh;Campo Grande;BR
+kang pu krang ci;Campo Grande;BR
+kampinas;Campinas;BR
+kampino;Campinas;BR
+kamapinasa;Campinas;BR
+kambynas;Campinas;BR
+kan pi na si;Campinas;BR
+kanpinasu;Campinas;BR
+kamasari;Camaçari;BR
+ka ma sa li;Camaçari;BR
+kamakari;Camaçari;BR
+kabu friu;Cabo Frio;BR
+ka bo fu li ao;Cabo Frio;BR
+kabo phri o;Cabo Frio;BR
+kapao redondo;Capao Redondo;BR
+ka bo rone;Gaborone;BW
+kaparoni;Gaborone;BW
+kalgari;Calgary;CA
+kalgary;Calgary;CA
+kalnkari;Calgary;CA
+kalqari;Calgary;CA
+ka er jia li;Calgary;CA
+ka jia li;Calgary;CA
+kaelgeoli;Calgary;CA
+kailagari;Calgary;CA
+kalghary;Calgary;CA
+kalgry;Calgary;CA
+kalkari;Calgary;CA
+karugari;Calgary;CA
+kanaga;Kananga;CD
+kanange;Kananga;CD
+ka nan jia;Kananga;CD
+kanang ga;Kananga;CD
+kanangha;Kananga;CD
+kananiga;Kananga;CD
+kaminy;Kamina;CD
+kamyna;Kamina;CD
+ka bin da;Kabinda;CD
+kabynda;Kabinda;CD
+kanseps jon;Concepción;CL
+kanasepasiyana;Concepción;CL
+kancepciyan;Concepción;CL
+kang sai pu xi weng;Concepción;CL
+kansepsiyan;Concepción;CL
+kasepasana;Concepción;CL
+kachgar;Kashgar;CN
+kaixgar;Kashgar;CN
+kaschgar;Kashgar;CN
+kasgar;Kashgar;CN
+kash;Kashgar;CN
+kasjgar;Kashgar;CN
+kaszgar;Kashgar;CN
+kaxgar;Kashgar;CN
+ka shen;Kashgar;CN
+kasagara;Kashgar;CN
+kaseu si;Kashgar;CN
+ka iok koan chhi;Jiayuguan;CN
+karamai;Karamay;CN
+karamaj;Karamay;CN
+kamil;Hami;CN
+kao yao;Zhaoqing;CN
+kan chou;Zhangye;CN
+kanchow;Zhangye;CN
+kan shan;Kunshan;CN
+kakong;Shaoguan;CN
+ka ting;Shanghai;CN
+kaiping;Changsha;CN
+kai ping;Changsha;CN
+kaying;Meizhou;CN
+kai yuan;Ma’anshan;CN
+kao lan hsien;Lanzhou;CN
+kaolan;Lanzhou;CN
+kanamiga;Kunming;CN
+kajli;Kaili;CN
+kai li;Kaili;CN
+kai feng;Kaifeng;CN
+kai hung;Kaifeng;CN
+kajfehn;Kaifeng;CN
+kajfen;Kaifeng;CN
+kajfyn;Kaifeng;CN
+kayfin;Kaifeng;CN
+kaipeong si;Kaifeng;CN
+kayfng;Kaifeng;CN
+kayfyng;Kaifeng;CN
+ka heng chhi;Jiaxing;CN
+ka shing fu;Jiaxing;CN
+kashing;Jiaxing;CN
+kang mng chhi;Jiangmen;CN
+kachek;Qionghai;CN
+katchek;Qionghai;CN
+ka ze shi;Heze;CN
+kancu;Hangzhou;CN
+kanton;Guangzhou;CN
+kantwn;Guangzhou;CN
+kao chou;Gaozhou;CN
+kaochow;Gaozhou;CN
+kao mi;Gaomi;CN
+kam chu su;Ganzhou;CN
+kan chou;Ganzhou;CN
+kan cou;Ganzhou;CN
+kan hsien;Ganzhou;CN
+kanchow;Ganzhou;CN
+kan zhou;Ganzhou;CN
+kangdhww;Cangzhou;CN
+kangjw;Cangzhou;CN
+kalgan;Zhangjiakou;CN
+ka bok su chhi;Jiamusi;CN
+kartachena;Cartagena;CO
+kartageno;Cartagena;CO
+kartakhena;Cartagena;CO
+ka ta he na;Cartagena;CO
+kaleutahena;Cartagena;CO
+karatajena;Cartagena;CO
+karitahena;Cartagena;CO
+kartagyna;Cartagena;CO
+kartahena;Cartagena;CO
+kartajena;Cartagena;CO
+kartajyna;Cartagena;CO
+kartakhna;Cartagena;CO
+karutahena;Cartagena;CO
+kali;Cali;CO
+ka li;Cali;CO
+kalli;Cali;CO
+kaly;Cali;CO
+kamaguehj;Camagüey;CU
+kamaguej;Camagüey;CU
+kamaguey;Camagüey;CU
+kamagawe;Camagüey;CU
+kamaghwyh;Camagüey;CU
+kamagu e;Camagüey;CU
+kamaguei;Camagüey;CU
+kamagwyh;Camagüey;CU
+kalana;Köln;DE
+kalon;Köln;DE
+kallsruh;Karlsruhe;DE
+karlsroue;Karlsruhe;DE
+karlsrue;Karlsruhe;DE
+karlsruje;Karlsruhe;DE
+ka er si lu e;Karlsruhe;DE
+kaleulseulue;Karlsruhe;DE
+karlsaruha;Karlsruhe;DE
+karlsrwh;Karlsruhe;DE
+karusurue;Karlsruhe;DE
+kamenica;Chemnitz;DE
+kamjenica;Chemnitz;DE
+karl marx stadt;Chemnitz;DE
+kai mu ni ci;Chemnitz;DE
+kapehngagen;Copenhagen;DK
+kaupmannahoefn;Copenhagen;DK
+kaupmannahofn;Copenhagen;DK
+kanastantina;Constantine;DZ
+kanstainta ina;Constantine;DZ
+kallinn;Tallinn;EE
+kawm ombo;Kom Ombo;EG
+kawm umbu;Kom Ombo;EG
+kaherah;Cairo;EG
+kahira;Cairo;EG
+kahire;Cairo;EG
+kair;Cairo;EG
+kajro;Cairo;EG
+kayro;Cairo;EG
+kai luo;Cairo;EG
+kailo;Cairo;EG
+kayaro;Cairo;EG
+kanaria handiko las palmas;Las Palmas de Gran Canaria;ES
+kartachena;Cartagena;ES
+kartagena;Cartagena;ES
+kartagina;Cartagena;ES
+kartagjena;Cartagena;ES
+kartahena;Cartagena;ES
+kartaheno;Cartagena;ES
+kartakhena;Cartagena;ES
+karthageni;Cartagena;ES
+ka ta he na;Cartagena;ES
+kaleutahena;Cartagena;ES
+kartagna;Cartagena;ES
+kartajena;Cartagena;ES
+kartajina;Cartagena;ES
+kartakhyna;Cartagena;ES
+kartygana;Cartagena;ES
+karutahena;Cartagena;ES
+karabancelo;Carabanchel;ES
+karabanchel;Carabanchel;ES
+karabancheru;Carabanchel;ES
+karabantshyl;Carabanchel;ES
+kak la su ko;Glasgow;GB
+kao wen chui;Coventry;GB
+kawntry;Coventry;GB
+kadif;Cardiff;GB
+kardif;Cardiff;GB
+kardip;Cardiff;GB
+kardydh;Cardiff;GB
+kardyf;Cardiff;GB
+karntif;Cardiff;GB
+kadipeu;Cardiff;GB
+karadifa;Cardiff;GB
+kartihp;Cardiff;GB
+karti;Tbilisi;GE
+kangkan;Kankan;GN
+kamaenne;Camayenne;GN
+kawtemalasiti;Guatemala City;GT
+kau lung sheng;Kowloon City;HK
+kaulunas;Kowloon;HK
+kafou;Carrefour;HT
+karrefur;Carrefour;HT
+kampoengbaroe;Toli-Toli;ID
+kampungbaru;Toli-Toli;ID
+kabupaten serang;Serang;ID
+kabupaten poso;Palu;ID
+kabupaten malang;Malang;ID
+karavang;Karawang;ID
+kaihpa;Haifa;IL
+kashi;Varanasi;IN
+kasi;Varanasi;IN
+katni;Murwāra;IN
+kandenavolu;Kurnool;IN
+karnul;Kurnool;IN
+ka nu er;Kurnool;IN
+karunuru;Kurnool;IN
+kal kutta;Kozhikode;IN
+kalicut;Kozhikode;IN
+kalikuto;Kozhikode;IN
+kajahikode;Kozhikode;IN
+kajhikada;Kozhikode;IN
+kalikotu;Kozhikode;IN
+kalykwt;Kozhikode;IN
+karikatto;Kozhikode;IN
+karakpur;Kharagpur;IN
+kandva;Khandwa;IN
+kan de wa;Khandwa;IN
+katikhar;Katihar;IN
+ka lu er;Karur;IN
+kaluleu;Karur;IN
+karwr;Karur;IN
+karol bagkh;Karol Bāgh;IN
+karinnagar;Karīmnagar;IN
+kanpour;Kanpur;IN
+kanpwr;Kanpur;IN
+kanapura;Kanpur;IN
+kancheepuram;Kanchipuram;IN
+kanchi;Kanchipuram;IN
+kancipuram;Kanchipuram;IN
+kancsipuram;Kanchipuram;IN
+kanjippuram;Kanchipuram;IN
+kan ci pu ram;Kanchipuram;IN
+kanchy pwrm;Kanchipuram;IN
+kanchypwram;Kanchipuram;IN
+kanci;Kanchipuram;IN
+kanshybwrm;Kanchipuram;IN
+kantshybwram;Kanchipuram;IN
+kamarhatty;Kāmārhāti;IN
+kamarkhati;Kāmārhāti;IN
+kal jan;Kalyān;IN
+kalaburgi;Kalaburagi;IN
+kalburgi;Kalaburagi;IN
+kaciyapat;Ghāziābād;IN
+kavukatti;Guwahati;IN
+kantinakar;Gandhinagar;IN
+kalyan dombivli;Dombivali;IN
+katak;Cuttack;IN
+kattak;Cuttack;IN
+katk;Cuttack;IN
+katappa;Kadapa;IN
+kaelkuettae;Kolkata;IN
+kal kuta;Kolkata;IN
+kal kutta;Kolkata;IN
+kalikata;Kolkata;IN
+kalkata;Kolkata;IN
+kalkota;Kolkata;IN
+kalkouta;Kolkata;IN
+kalkueta;Kolkata;IN
+kalkuta;Kolkata;IN
+kalkutta;Kolkata;IN
+kalakata;Kolkata;IN
+kalakatta;Kolkata;IN
+kajuvaka;Gajuwaka;IN
+karaualnagar;Karāwalnagar;IN
+kallakurikkhi;Kallakurichi;IN
+kanajannur;Kanayannur;IN
+karkh slukh;Kirkuk;IQ
+karkuk;Kirkuk;IQ
+karbalo;Karbala;IQ
+karbila;Karbala;IQ
+karmpala;Karbala;IQ
+ka er ba la;Karbala;IQ
+kaleuballa;Karbala;IQ
+karabala;Karbala;IQ
+karpala;Karbala;IQ
+karubara;Karbala;IQ
+kalar;Kelar;IQ
+kallar;Kelar;IQ
+kath;Yazd;IR
+kazvin;Qazvin;IR
+kazwin;Qazvin;IR
+kajeubin;Qazvin;IR
+karaj;Qods;IR
+kaehmshekhr;Qā’em Shahr;IR
+kampanda;Kermanshah;IR
+karmisin;Kermanshah;IR
+karmana;Kerman;IR
+kasan;Kashan;IR
+karadj;Karaj;IR
+karadsch;Karaj;IR
+karadz;Karaj;IR
+karago;Karaj;IR
+karatz;Karaj;IR
+karej;Karaj;IR
+ka la ji;Karaj;IR
+kairaija;Karaj;IR
+kalaji;Karaj;IR
+kachan;Kāshān;IR
+katane;Catania;IT
+katania;Catania;IT
+katanija;Catania;IT
+katanio;Catania;IT
+katanya;Catania;IT
+kalaat el zerka;Zarqa;JO
+kaube;Kobe;JP
+kauasaki;Kawasaki;JP
+kavasaki;Kawasaki;JP
+kavaszaki;Kawasaki;JP
+kawasaky;Kawasaki;JP
+kauaguchi;Kawaguchi;JP
+kavaguchi;Kawaguchi;JP
+kavagucis;Kawaguchi;JP
+kavaguti;Kawaguchi;JP
+kavaquci;Kawaguchi;JP
+kawaguti chhi;Kawaguchi;JP
+kawagutsi;Kawaguchi;JP
+kawaghwtshy;Kawaguchi;JP
+kawagwchy saytama;Kawaguchi;JP
+kawagwchy sayytama;Kawaguchi;JP
+kavagoe;Kawagoe;JP
+kawaghwyh;Kawagoe;JP
+kawagwyh saytama;Kawagoe;JP
+kaswkabh saytama;Kasukabe;JP
+kaswkaby;Kasukabe;JP
+kasugaj;Kasugai;JP
+kaswgay;Kasugai;JP
+kaswghay;Kasugai;JP
+kashiva;Kashiwa;JP
+kasiva;Kashiwa;JP
+kasiwa chhi;Kashiwa;JP
+kashywa;Kashiwa;JP
+kanadzava;Kanazawa;JP
+kanazaua;Kanazawa;JP
+kakogava;Kakogawachō-honmachi;JP
+kakogawa;Kakogawachō-honmachi;JP
+kagosima;Kagoshima;JP
+kaghwshyma;Kagoshima;JP
+kacushika;Katsushika;JP
+kakamege;Kakamega;KE
+ka ka mei jia;Kakamega;KE
+kakamga knya;Kakamega;KE
+kai cheng;Sariwŏn-si;KP
+kai seng;Kaesŏng;KP
+kaijo;Kaesŏng;KP
+kaisong;Kaesŏng;KP
+kaizyo;Kaesŏng;KP
+ka isonga;Kaesŏng;KP
+kai cheng;Kaesŏng;KP
+kayasam;Kaesŏng;KP
+kayasonga;Kaesŏng;KP
+kayswng;Kaesŏng;KP
+kaisen;Kaech’ŏn;KP
+kanko;Hamhŭng;KP
+kaishu;Haeju;KP
+kakai;Kanggye;KP
+kang ge;Kanggye;KP
+kange;Kanggye;KP
+kanga e;Kanggye;KP
+kangye;Kanggye;KP
+kangyh;Kanggye;KP
+kanige;Kanggye;KP
+kanjyh;Kanggye;KP
+kaguun;Gangneung;KR
+kang neung;Gangneung;KR
+kangnung;Gangneung;KR
+kannyn;Gangneung;KR
+karaganda;Karagandy;KZ
+karagandi;Karagandy;KZ
+karganda;Karagandy;KZ
+karagadi;Karagandy;KZ
+karaganidi;Karagandy;KZ
+kazakh;Petropavl;KZ
+kalomba;Colombo;LK
+kalambo;Colombo;LK
+kalombo;Colombo;LK
+kaounas;Kaunas;LT
+kauen;Kaunas;LT
+kauna;Kaunas;LT
+kauno;Kaunas;LT
+kauns;Kaunas;LT
+kawnas;Kaunas;LT
+ka unasa;Kaunas;LT
+kao na si;Kaunas;LT
+kawns;Kaunas;LT
+kasba temara;Temara;MA
+kasablank;Casablanca;MA
+kazablanka;Casablanca;MA
+kazablanko;Casablanca;MA
+kazamplan ka;Casablanca;MA
+ka sa bu lan ka;Casablanca;MA
+ka sab l xng ka;Casablanca;MA
+kacapilanka;Casablanca;MA
+kasabalanka;Casablanca;MA
+kasabeullangka;Casablanca;MA
+kasabilanika;Casablanca;MA
+kasaburanka;Casablanca;MA
+kalay;Kalemyo;MM
+kale;Kalemyo;MM
+kaningina;Mzuzu;MW
+kapeni;Blantyre;MW
+kawkalpan;Naucalpan de Juárez;MX
+kan koun;Cancún;MX
+kankun;Cancún;MX
+kan kun;Cancún;MX
+kang kun;Cancún;MX
+kangkun;Cancún;MX
+kankwn;Cancún;MX
+kampeche;Campeche;MX
+kaimpece;Campeche;MX
+kambytshy;Campeche;MX
+kampchh;Campeche;MX
+kampece;Campeche;MX
+kanpeche;Campeche;MX
+kabo san lukas;Cabo San Lucas;MX
+kabo sanlukasa;Cabo San Lucas;MX
+kavo san loukas;Cabo San Lucas;MX
+ka bo san luka s;Cabo San Lucas;MX
+ka bo sheng lu ka si;Cabo San Lucas;MX
+ka bu sheng lu ka si;Cabo San Lucas;MX
+kabo saina lukasa;Cabo San Lucas;MX
+kabo sana lukasa;Cabo San Lucas;MX
+kabo syan lyukas;Cabo San Lucas;MX
+kabosanlukaseu;Cabo San Lucas;MX
+kabu sana lukasa;Cabo San Lucas;MX
+kabw san lwkas;Cabo San Lucas;MX
+kabw sn lwkas;Cabo San Lucas;MX
+kabw sn lwks;Cabo San Lucas;MX
+kangkar plintong;Pelentong;MY
+kappar;Kapar;MY
+kalanga;Klang;MY
+kaw la trang kanu;Kuala Terengganu;MY
+kaulalampur;Kuala Lumpur;MY
+kawlalampexr;Kuala Lumpur;MY
+kangkai tebrau;Kampung Kangkar Teberau;MY
+kangkar teberau;Kampung Kangkar Teberau;MY
+kampong baharu cheras batu sa belas;Kampong Baharu Cheras Batu Sebelas;MY
+kampong bakharu cheras batu sebelas;Kampong Baharu Cheras Batu Sebelas;MY
+kavelimana;Quelimane;MZ
+kapfumo;Maputo;MZ
+kacina;Katsina;NG
+ka qi na;Katsina;NG
+kachina;Katsina;NG
+katasina;Katsina;NG
+katisina;Katsina;NG
+katsuina;Katsina;NG
+katsyna;Katsina;NG
+kanas;Kano;NG
+ka nuo;Kano;NG
+kanw;Kano;NG
+kadun;Kaduna;NG
+ka du na;Kaduna;NG
+kadouna;Kaduna;NG
+kadwna;Kaduna;NG
+kalabar;Calabar;NG
+ka la ba er;Calabar;NG
+kallabaleu;Calabar;NG
+karabaru;Calabar;NG
+kaupangen;Trondheim;NO
+kantipur;Kathmandu;NP
+katemandu;Kathmandu;NP
+kathmandau;Kathmandu;NP
+kathmandou;Kathmandu;NP
+katmando;Kathmandu;NP
+katmandu;Kathmandu;NP
+katmantou;Kathmandu;NP
+kateumandu;Kathmandu;NP
+kath manthu;Kathmandu;NP
+kathamadaum;Kathmandu;NP
+kathamadu;Kathmandu;NP
+kathamandu;Kathmandu;NP
+katmandw;Kathmandu;NP
+katmantu;Kathmandu;NP
+katomanzu;Kathmandu;NP
+kachamarka;Cajamarca;PE
+kajamarka;Cajamarca;PE
+kakhamarka;Cajamarca;PE
+kasamarko;Cajamarca;PE
+kashamarka;Cajamarca;PE
+ka ha ma ka;Cajamarca;PE
+ka ha mar ka;Cajamarca;PE
+kahamaleuka;Cajamarca;PE
+kahamaruka;Cajamarca;PE
+kajamaraka;Cajamarca;PE
+kajamarika;Cajamarca;PE
+kakhamrka;Cajamarca;PE
+kajao;Callao;PE
+kal jaa;Callao;PE
+kal jao;Callao;PE
+kalao;Callao;PE
+kaljao;Callao;PE
+kallao;Callao;PE
+kallaw;Callao;PE
+kalyao;Callao;PE
+ka ya e;Callao;PE
+kala o;Callao;PE
+kalaw;Callao;PE
+kalla o;Callao;PE
+kayao;Callao;PE
+kayaw;Callao;PE
+kayayw;Callao;PE
+kalookan;Caloocan;PH
+kalukan;Caloocan;PH
+kallokan;Caloocan;PH
+karokan;Caloocan;PH
+kalamba;Calamba;PH
+ka lan ba;Calamba;PH
+kalaba;Calamba;PH
+kallamba;Calamba;PH
+karanba;Calamba;PH
+kainta;Cainta;PH
+kagajan de oras;Cagayan de Oro;PH
+kagajan de oro;Cagayan de Oro;PH
+ka jia yan de ao luo;Cagayan de Oro;PH
+kagayande olo;Cagayan de Oro;PH
+kabujao;Cabuyao;PH
+ka bu yao;Cabuyao;PH
+kabanatuan;Cabanatuan City;PH
+kadirpur ran;Qadirpur Ran;PK
+kansur;Kasur;PK
+karaaji;Karachi;PK
+karaces;Karachi;PK
+karachy;Karachi;PK
+karaci;Karachi;PK
+karacsi;Karachi;PK
+karaczi;Karachi;PK
+karanchi;Karachi;PK
+karasi;Karachi;PK
+karatschi;Karachi;PK
+karatsi;Karachi;PK
+karatsji;Karachi;PK
+karatxi;Karachi;PK
+karochi;Karachi;PK
+ka la qi;Karachi;PK
+ka ra ci;Karachi;PK
+kalachi;Karachi;PK
+karaaci;Karachi;PK
+karacci;Karachi;PK
+karatshy;Karachi;PK
+kamoki;Kamoke;PK
+katavicy;Katowice;PL
+katobitse;Katowice;PL
+katovica;Katowice;PL
+katovice;Katowice;PL
+katovicum;Katowice;PL
+katovits;Katowice;PL
+katowicy;Katowice;PL
+katowihi;Katowice;PL
+kattowitz;Katowice;PL
+ka tuo wei ci;Katowice;PL
+ka tuo wei zhi;Katowice;PL
+ka tuo wei zi;Katowice;PL
+katobhise;Katowice;PL
+katobiche;Katowice;PL
+katovis sa;Katowice;PL
+katovise;Katowice;PL
+katovuitsue;Katowice;PL
+katwfytsh;Katowice;PL
+katwwch;Katowice;PL
+katwwyts;Katowice;PL
+kak ten ni a;Gdynia;PL
+katansk;Gdańsk;PL
+kaca;Gaza;PS
+kalas;Galaţi;RO
+kanstanca;Constanţa;RO
+kanastanta;Constanţa;RO
+kang si tan cha;Constanţa;RO
+kaunasatata;Constanţa;RO
+kalosvar;Cluj-Napoca;RO
+kaluja napoka;Cluj-Napoca;RO
+kalinin;Tver;RU
+kastrama;Kostroma;RU
+kastroma;Kostroma;RU
+kaasan;Kazan;RU
+kasa;Kazan;RU
+ka shan;Kazan;RU
+kajan;Kazan;RU
+kajhana;Kazan;RU
+kaloega;Kaluga;RU
+kalouga;Kaluga;RU
+kalug;Kaluga;RU
+kaluqa;Kaluga;RU
+kalyga;Kaluga;RU
+ka uga;Kaluga;RU
+ka lu jia;Kaluga;RU
+kalluga;Kaluga;RU
+kalwga;Kaluga;RU
+kalwgha;Kaluga;RU
+karuga;Kaluga;RU
+kalinin nkrant;Kaliningrad;RU
+kaliningrau;Kaliningrad;RU
+kalininqrad;Kaliningrad;RU
+kalinjingrad;Kaliningrad;RU
+kalinyingrad;Kaliningrad;RU
+karaliaucios;Kaliningrad;RU
+karaliaucius;Kaliningrad;RU
+kalininagrada;Kaliningrad;RU
+kalliningeuladeu;Kaliningrad;RU
+kalynynghrad;Kaliningrad;RU
+kalynyngrad;Kaliningrad;RU
+kariningurado;Kaliningrad;RU
+kalininskij;Kalininskiy;RU
+kamicu mucait;Khamis Mushait;SA
+kasala;Kassala;SD
+kassale;Kassala;SD
+kaszala;Kassala;SD
+ka sa la;Kassala;SD
+kas sala;Kassala;SD
+kasalla;Kassala;SD
+kassara;Kassala;SD
+kartum;Khartoum;SD
+karttaum;Khartoum;SD
+kaschau;Košice;SK
+kassa;Košice;SK
+kai nei ma;Kenema;SL
+kaolac;Kaolack;SN
+kaolak;Kaolack;SN
+ka olaika;Kaolack;SN
+ka olaka;Kaolack;SN
+kaorakku;Kaolack;SN
+kawlak;Kaolack;SN
+kayalaika;Kaolack;SN
+kamakeko;Damascus;SY
+kallinikos;Ar Raqqah;SY
+kanibadam;Konibodom;TJ
+kan badam;Konibodom;TJ
+kany badam;Konibodom;TJ
+kaisareia;Kayseri;TR
+kaisaria;Kayseri;TR
+kaisarie;Kayseri;TR
+kaisarije;Kayseri;TR
+kaiseri;Kayseri;TR
+kaisserieh;Kayseri;TR
+kaizarie;Kayseri;TR
+kajseri;Kayseri;TR
+kajsery;Kayseri;TR
+ka iseri;Kayseri;TR
+kai sai li;Kayseri;TR
+kaiseli;Kayseri;TR
+kayaseri;Kayseri;TR
+kayiseri;Kayseri;TR
+karshijaka;Karşıyaka;TR
+karshyjaka;Karşıyaka;TR
+karsiyaka;Karşıyaka;TR
+kachramanmaras;Kahramanmaraş;TR
+kahromanmaros;Kahramanmaraş;TR
+kakhramanmarash;Kahramanmaraş;TR
+ka he la man ma la shen;Kahramanmaraş;TR
+kafuramanmarashu;Kahramanmaraş;TR
+kaharamanamarasa;Kahramanmaraş;TR
+kahiramanimarasi;Kahramanmaraş;TR
+kahramanamarasa;Kahramanmaraş;TR
+kalamanmalasyu;Kahramanmaraş;TR
+ka si xan tep;Gaziantep;TR
+kalikala;Erzurum;TR
+karin;Erzurum;TR
+karassi;Balıkesir;TR
+kara hissar sahib;Afyonkarahisar;TR
+karahisarisahip;Afyonkarahisar;TR
+karah sar sah p;Afyonkarahisar;TR
+kao hsiung;Fengshan;TW
+kao hsiung;Kaohsiung;TW
+kaoshang;Kaohsiung;TW
+kaosjun;Kaohsiung;TW
+ka ohasi um;Kaohsiung;TW
+ka ohasi unga;Kaohsiung;TW
+kavasi unga;Kaohsiung;TW
+kawhsywngh;Kaohsiung;TW
+kaywhsywng;Kaohsiung;TW
+kassulo;Kasulu;TZ
+kasulo;Kasulu;TZ
+ka su lu;Kasulu;TZ
+kaswlw;Kasulu;TZ
+kakhama;Kahama;TZ
+ka ha ma;Kahama;TZ
+kartuli;Mariupol;UA
+kaenugardur;Kyiv;UA
+karammarhkyauu;Kremenchuk;UA
+kaleukipeu;Kharkiv;UA
+kalipeu;Kharkiv;UA
+kalgorod;Donetsk;UA
+kalhorod;Donetsk;UA
+kalok;Donetsk;UA
+katerinoslav;Dnipro;UA
+katerynoslav;Dnipro;UA
+kam jans ke;Kamyanske;UA
+kamenskoe;Kamyanske;UA
+kamianske;Kamyanske;UA
+kamienskie;Kamyanske;UA
+kamjanske;Kamyanske;UA
+kamjanszke;Kamyanske;UA
+ka mu yang si kai;Kamyanske;UA
+kamiyanshike;Kamyanske;UA
+kamyaannhcakay;Kamyanske;UA
+kaempaala;Kampala;UG
+kambaala;Kampala;UG
+kampal;Kampala;UG
+kanpala;Kampala;UG
+kam pa la;Kampala;UG
+kambala;Kampala;UG
+kan pa la;Kampala;UG
+kanpara;Kampala;UG
+kapala;Kampala;UG
+kansas lakanbalen;Kansas City;US
+kansas sity;Kansas City;US
+kansasurbo;Kansas City;US
+kanzas shehiri;Kansas City;US
+kanzas siti;Kansas City;US
+kanzas sici;Kansas City;US
+kanzassitija;Kansas City;US
+kaenjaseusiti;Kansas City;US
+kan sa si cheng;Kansas City;US
+kanasasa siti;Kansas City;US
+kansas syty;Kansas City;US
+kanzasushiti;Kansas City;US
+kalumbus;Columbus;US
+kalabasa;Columbus;US
+kalambasa;Columbus;US
+karlant;Garland;US
+kanon no;New York City;US
+kanono;New York City;US
+ka fu lan;Cleveland;US
+kakalameko;Sacramento;US
+kaampu u;San Bernardino;US
+kapalakiko;San Francisco;US
+kalarada spryngs;Colorado Springs;US
+kalorado sprinsa;Colorado Springs;US
+karaki;Qarshi;UZ
+karchi;Qarshi;UZ
+karshi;Qarshi;UZ
+karshy;Qarshi;UZ
+karsi;Qarshi;UZ
+karsji;Qarshi;UZ
+karszy;Qarshi;UZ
+ka er xi;Qarshi;UZ
+kaleusi;Qarshi;UZ
+karasi;Qarshi;UZ
+karushi;Qarshi;UZ
+karakas;Caracas;VE
+ka la ka si;Caracas;VE
+ka raka s;Caracas;VE
+kalakaseu;Caracas;VE
+karakkas;Caracas;VE
+kabimas;Cabimas;VE
+ka wei ma si;Cabimas;VE
+kabymas;Cabimas;VE
+kang ngei;Quảng Ngãi;VN
+kanh hoa;Nha Trang;VN
+kao lanh;Cao Lãnh;VN
+kao lankh;Cao Lãnh;VN
+ka o lanha;Cao Lãnh;VN
+kaoran;Cao Lãnh;VN
+kaw lanh;Cao Lãnh;VN
+kawlanh;Cao Lãnh;VN
+kan tho;Cần Thơ;VN
+kan tkho;Cần Thơ;VN
+kaina tho;Cần Thơ;VN
+kan thw;Cần Thơ;VN
+kana tho;Cần Thơ;VN
+kani to;Cần Thơ;VN
+kanto;Cần Thơ;VN
+kantw;Cần Thơ;VN
+ka mau;Cà Mau;VN
+kamao;Cà Mau;VN
+kamau;Cà Mau;VN
+ka ma u;Cà Mau;VN
+ka maw;Cà Mau;VN
+kamaw;Cà Mau;VN
+kau giaj;Cầu Giấy;VN
+kaapstad;Cape Town;ZA
+kaapsted;Cape Town;ZA
+kab town;Cape Town;ZA
+kabe urbe;Cape Town;ZA
+kaburbo;Cape Town;ZA
+kaepstad;Cape Town;ZA
+kapetown;Cape Town;ZA
+kapkaupunki;Cape Town;ZA
+kaplinn;Cape Town;ZA
+kapske mesto;Cape Town;ZA
+kapske misto;Cape Town;ZA
+kapstad;Cape Town;ZA
+kapsztad;Cape Town;ZA
+kai pu dui;Cape Town;ZA
+kai pu dun;Cape Town;ZA
+kabue;Kabwe;ZM
+kabve;Kabwe;ZM
+ka bu wei;Kabwe;ZM
+kaba oye;Kabwe;ZM
+kabave;Kabwe;ZM
+kabeuwe;Kabwe;ZM
+kabiwe;Kabwe;ZM
+kabuue;Kabwe;ZM
+kabwh;Kabwe;ZM
+kabwy;Kabwe;ZM

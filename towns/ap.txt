@@ -1,0 +1,479 @@
+#AM;Aragatsotn
+Aparan;40.593;44.359;62
+#AM;Armavir
+Apaga;40.097;44.253;21
+#AR;Misiones
+Estación Apóstoles;-27.912;-55.809;28
+#AR;Salta
+Apolinario Saravia;-24.432;-63.996;95
+#AT;Burgenland
+Apetlon;47.744;16.830;17
+#AT;Styria
+Apfelberg;47.200;14.833;2
+#AU;New South Wales
+Appin;-34.203;150.786;26
+#AU;Queensland
+Apple Tree Creek;-25.217;152.233;6
+#AU;Victoria
+Apollo Bay;-38.759;143.672;16
+#AU;Western Australia
+Applecross;-32.017;115.833;67
+#BE;Flanders
+Appelterre-Eichem;50.816;3.978;30
+Appels;51.032;4.061;29
+#BG;Lovech
+Apriltsi;42.841;24.918;39
+#BR;Bahia
+Apuarema;-13.856;-39.744;69
+#BR;Ceará
+Apuiarés;-3.949;-39.432;147
+#BR;Espírito Santo
+Apiacá;-21.154;-41.568;72
+#BR;Goiás
+Aporé;-18.965;-51.926;43
+Aparecida do Rio Doce;-18.299;-51.145;29
+#BR;Mato Grosso
+Apiacás;-9.544;-57.449;87
+Apiacás;-9.562;-57.390;0
+#BR;Minas Gerais
+Conceição da Aparecida;-21.094;-46.204;104
+#BR;Paraná
+Boa Vista da Aparecida;-25.436;-53.408;79
+#BR;Paraíba
+Aparecida;-6.784;-38.087;80
+#BR;Rio de Janeiro
+Aperibé;-21.621;-42.103;114
+#BR;Santa Catarina
+Apiúna;-27.036;-49.390;98
+#BR;Sergipe
+Nossa Senhora Aparecida;-10.443;-37.489;92
+Nossa Senhora Aparecida;-10.398;-37.454;0
+#BR;São Paulo
+Aparecida d'Oeste;-20.449;-50.880;41
+#BR;Tocantins
+Aparecida do Rio Negro;-9.952;-47.972;51
+#CA;Alberta
+Applewood Park;51.043;-113.925;68
+#CA;British Columbia
+April Road;49.299;-122.860;10
+#CA;Newfoundland and Labrador
+Appleton;48.983;-54.865;6
+#CA;Quebec
+Saint-Apollinaire;46.613;-71.513;80
+Sainte-Apolline-de-Patton;46.807;-70.195;5
+#CH;Appenzell Innerrhoden
+Appenzell;47.331;9.410;56
+#CH;Vaud
+Apples;46.552;6.429;12
+#CI;Comoé District
+Appouessou;6.548;-3.428;122
+Appouasso;5.963;-3.176;76
+Apprompron;6.292;-3.315;71
+Apron-Pronou;7.001;-3.360;55
+#CI;Goh-Djiboua
+Aparagra;6.141;-5.146;21
+Babokoon-Appolo;5.544;-5.331;11
+#CI;Lacs District
+Appiakro;6.329;-4.538;11
+Apangokro;6.932;-5.015;6
+#CI;Lagunes District
+Apiadji;5.946;-3.839;29
+#CI;Vallée du Bandama District
+Apobinou;7.841;-5.482;8
+Apiakro;7.623;-5.240;6
+Apokro;7.601;-5.190;5
+#CI;Zanzan District
+Appimandoum;7.896;-2.873;26
+#CO;Cundinamarca
+Apulo;4.520;-74.593;41
+#CO;Córdoba
+La Apartada;8.049;-75.337;0
+#CO;Risaralda Department
+Apía;5.107;-75.942;69
+#CO;Tolima Department
+Carmen de Apicalá;4.147;-74.720;56
+#DE;Baden-Wurttemberg
+Appenweier;48.533;7.983;0
+#DE;Bavaria
+Apfeldorf;47.900;10.933;11
+Apfeltrach;48.017;10.500;10
+#DE;Lower Saxony
+Apen;53.221;7.809;110
+Apensen;53.438;9.617;30
+Apelern;52.290;9.336;27
+Appel;53.391;9.746;19
+#DE;North Rhine-Westphalia
+Aplerbeck;51.483;7.550;216
+#DE;Rheinland-Pfalz
+Appenheim;49.930;8.033;14
+Oberhausen an der Appel;49.717;7.867;2
+Niederhausen an der Appel;49.750;7.900;0
+#DE;Saxony-Anhalt
+Apollensdorf;51.876;12.550;14
+Apenburg;52.712;11.205;9
+Apollensdorf-Nord;51.890;12.571;7
+#DE;Schleswig-Holstein
+Appen;53.658;9.746;58
+#DE;Thuringia
+Apfelstädt;50.902;10.890;14
+#ES;Madrid
+Apostol Santiago;40.476;-3.659;154
+#FR;Auvergne-Rhône-Alpes
+Apprieu;45.396;5.500;29
+Apremont;45.500;5.950;9
+Saint-Appolinard;45.343;4.657;5
+#FR;Bourgogne-Franche-Comté
+Saint-Apollinaire;47.333;5.083;52
+Appoigny;47.875;3.525;31
+#FR;Corsica
+Appietto;42.014;8.769;12
+#FR;Grand Est
+Apach;49.461;6.374;8
+#FR;Hauts-de-France
+Apremont;49.224;2.508;9
+Appilly;49.583;3.117;5
+#FR;New Aquitaine
+Tocane-Saint-Apre;45.254;0.494;15
+#FR;Normandy
+Appeville-Annebault;49.310;0.649;9
+#FR;Pays de la Loire
+Apremont;46.750;-1.741;12
+#FR;Provence-Alpes-Côte d'Azur
+Apt;43.876;5.396;116
+#GB;England
+Appley Bridge;53.578;-2.721;53
+Appleby-in-Westmorland;54.577;-2.490;30
+Apsley;51.736;-0.468;29
+Appledore;51.050;-4.200;22
+Appleton Thorn;53.350;-2.545;13
+Appleby Magna;52.682;-1.534;10
+Appleton;51.710;-1.361;9
+Apperley;51.953;-2.202;6
+Appleshaw;51.237;-1.565;5
+Appleby;53.622;-0.566;3
+Appleton;53.352;-2.572;0
+#GF;Guyane
+Apatou;5.155;-54.343;101
+#GR;Attica
+Áyioi Apóstoloi;38.292;23.910;19
+#GR;Central Macedonia
+Néa Apollonía;40.626;23.441;17
+Ápsalos;40.892;22.057;11
+#GR;Ionian Islands
+Apólpaina;38.815;20.687;8
+#GR;South Aegean
+Apóllona;36.261;27.967;10
+Apollonía;36.973;24.724;9
+Apérathos;37.072;25.520;8
+#GT;Chimaltenango
+Santa Apolonia;14.790;-90.973;24
+#GU;Santa Rita
+Apra Harbor;13.428;144.653;29
+#GU;Tamuning
+Apotgan;13.488;144.776;52
+#HK;Southern District
+Ap Lei Chau Estate;22.245;114.151;120
+#HU;Bács-Kiskun
+Apostag;46.882;18.962;21
+#HU;Csongrád
+Apátfalva;46.167;20.583;29
+#HU;Heves County
+Apc;47.794;19.694;28
+#HU;Pest County
+Áporka;47.233;19.017;13
+Apaj;47.113;19.088;11
+#HU;Szabolcs-Szatmár-Bereg
+Apagy;47.964;21.935;23
+#HU;Tolna County
+Aparhant;46.329;18.449;12
+#ID;Bali
+Banjar Apuan;-8.369;115.178;0
+Apityeh;-8.453;115.071;0
+Banjar Apuan Kaja;-8.477;115.330;0
+#ID;East Java
+Apakbranjang;-8.267;112.019;0
+#ID;East Nusa Tenggara
+Apuhambati;-9.723;120.222;0
+Apui;-8.273;124.723;0
+Apuri;-8.316;124.365;0
+#ID;South Sulawesi
+Apala;-4.612;120.314;0
+#IN;Andhra Pradesh
+Venkatādri Appārāopuram;16.767;81.474;10
+#IN;Maharashtra
+Āpta;18.854;73.130;40
+#IN;Punjab
+Apra;31.086;75.879;63
+#IN;Tamil Nadu
+Āppukkudal;11.468;77.577;106
+#IT;Abruzzo
+Loreto Aprutino;42.431;13.981;39
+#IT;Apulia
+Apricena;41.786;15.444;132
+Grumo Appula;41.011;16.708;126
+Volturara Appula;41.496;15.052;4
+#IT;Calabria
+Aprigliano;39.242;16.340;16
+San Pietro Apostolo;39.004;16.468;15
+Apollinara;39.701;16.417;8
+Sant'Andrea Apostolo dello Ionio;38.622;16.530;8
+#IT;Campania
+Marzano Appio;41.318;14.045;31
+Apollosa;41.092;14.696;11
+Apice Vecchio;41.120;14.931;0
+#IT;Lazio
+Appio Latino;41.871;12.530;567
+Campoli Appennino;41.735;13.683;10
+Apriliana;41.622;12.607;5
+Cerri Aprano;41.290;13.778;5
+#IT;Liguria
+Apricale;43.880;7.660;5
+#IT;Lombardy
+Appiano Gentile;45.735;8.981;69
+Aprica;46.152;10.149;16
+#IT;The Marches
+Santa Maria Apparente;43.297;13.692;30
+Appignano;43.363;13.348;30
+Apecchio;43.559;12.422;12
+Appignano del Tronto;42.898;13.662;10
+Apiro;43.393;13.130;10
+Montefalcone Appennino;42.990;13.457;5
+#KR;Jeollanam-do
+Apae;34.867;126.313;0
+#LV;Smiltene Municipality
+Ape;57.539;26.693;8
+#MX;Chiapas
+Apas;16.711;-92.793;15
+#MX;Guanajuato
+El Aposento;21.403;-101.173;5
+#MX;Guerrero
+Ciudad Apaxtla de Castrejón;18.130;-99.932;70
+Apango;17.741;-99.328;43
+Apipilulco;18.193;-99.671;23
+Apalani;16.854;-99.589;14
+Apantla;17.040;-99.169;10
+Apetlanca;18.209;-99.788;10
+Apanhuac (Apanguaque);16.913;-99.589;7
+Apanguito;18.158;-99.142;6
+Apanguito;17.447;-98.984;6
+Apetzuca;17.294;-98.833;5
+Apango;18.236;-99.677;5
+#MX;Hidalgo
+Estación de Apulco;20.286;-98.347;14
+Apantlazol;20.989;-98.584;8
+Ferrería de Apulco;20.302;-98.345;7
+Apipilhuasco;20.309;-98.631;6
+El Apartadero;20.501;-99.556;5
+#MX;Jalisco
+Apazulco (Miguel Hidalgo Viejo);19.370;-104.879;8
+Apango;19.780;-103.709;7
+El Rebalsito de Apazulco;19.306;-104.887;6
+#MX;Michoacán
+Aporo;19.670;-100.410;21
+Apeo;19.887;-100.342;19
+Apo;19.426;-102.410;17
+Aputzio de Juárez;19.341;-100.348;14
+Apúndaro;19.351;-102.427;7
+Araparícuaro (Aparícuaro);19.328;-102.284;6
+#MX;Morelos
+San Pedro Apatlaco;18.793;-98.960;126
+Apancingo;18.680;-99.464;5
+#MX;México
+Apaxco de Ocampo;19.975;-99.174;138
+Santa María Apaxco;19.950;-99.192;37
+#MX;Nayarit
+Apozolco;21.429;-103.909;7
+#MX;Oaxaca
+Santiago Apóstol;16.804;-96.720;36
+Magdalena Apasco;17.241;-96.821;28
+San Pedro Apóstol;16.737;-96.725;14
+San Isidro Apango;15.810;-96.359;10
+Buenos Aires el Apompo;18.143;-96.288;6
+Santa María Apazco;17.635;-97.101;4
+Santiago Apoala;17.648;-97.136;2
+#MX;Puebla
+San Sebastián de Aparicio;19.103;-98.161;66
+Apango de Zaragoza;19.068;-97.940;25
+Apapantilla;20.404;-97.847;21
+Apatauyan;19.799;-97.444;17
+Apantéopan;19.358;-97.191;16
+#MX;Querétaro
+Apapátaro;20.468;-100.369;11
+#MX;San Luis Potosí
+Apetzco;21.394;-99.011;6
+#MX;Sinaloa
+Apoderado;22.908;-105.924;19
+#MX;Tabasco
+Buena Vista (Apasco);17.656;-92.444;16
+Apatzingán;17.609;-91.065;11
+Aparceros;18.012;-92.967;6
+#MX;Tamaulipas
+Nueva Apolonia;22.498;-98.631;24
+Santa Apolonia;25.644;-97.984;13
+#MX;Tlaxcala
+Apetatitlán Antonio Carbajal;19.336;-98.179;70
+San Luis Apizaquito;19.425;-98.117;61
+Santa Apolonia Teacalco;19.242;-98.312;43
+#MX;Veracruz
+Cerro Colorado (Estación Apazapán);19.353;-96.707;8
+Apazapan;19.321;-96.719;7
+Apipitzactitla;18.499;-97.054;7
+Salvador Esquer Apodaca [Unidad Habitacional];18.957;-96.720;6
+Apixita;18.316;-95.293;6
+Apachitla;20.727;-98.479;6
+#MX;Zacatecas
+Apozol;21.470;-103.090;26
+Apulco;21.388;-102.682;15
+Apizolaya;24.814;-102.277;5
+#MY;Johor
+Kemajuan Tanah Bukit Aping Timur;1.835;104.021;23
+Kemajuan Tanah Bukit Aping Barat;1.829;103.990;14
+#NG;Abia State
+Apumiri;5.514;7.448;0
+#NG;Lagos
+Apapa;6.449;3.359;0
+#NL;Friesland
+Appelscha;52.955;6.351;40
+#NL;Gelderland
+Appeltern;51.833;5.586;8
+Appel;52.188;5.540;7
+#NL;Groningen
+Appingedam;53.322;6.858;124
+Ter Apel;52.877;7.060;39
+Ter Apelkanaal;52.903;7.049;7
+#PE;Arequipa
+Aplao;-16.076;-72.494;0
+#PE;Ayacucho
+Apongo;-14.013;-73.932;9
+#PE;Junin
+Apata;-11.855;-75.353;0
+#PH;Bicol Region
+Apad;13.815;122.766;28
+Apud;13.139;123.292;21
+#PH;Calabarzon
+Santa Rita Aplaya;13.772;121.035;97
+Aplaya;14.321;121.114;34
+#PH;Central Visayas
+Apoya;9.221;122.905;21
+#PH;Ilocos
+San Pedro Apartado;15.837;120.565;33
+#PH;Mimaropa
+Apurawan;9.599;118.349;29
+Apitong;13.239;121.207;24
+#PH;Northern Mindanao
+Aplaya;8.609;124.768;37
+#PT;Braga
+Apúlia;41.485;-8.764;44
+#PT;Lisbon
+Apelação;38.814;-9.132;72
+#RO;Arad County
+Apateu;46.617;21.783;36
+#RO;Bacău County
+Apa Asău;46.497;26.374;16
+#RO;Brașov County
+Apaţa;45.950;25.517;29
+#RO;Cluj County
+Apahida;46.817;23.750;87
+#RO;Călărași County
+Aprozi;44.266;26.502;13
+#RO;Dolj
+Apele Vii;44.067;24.067;25
+#RO;Maramureş
+Viile Apei;47.781;23.291;6
+#RO;Mureș County
+Apold;46.117;24.817;31
+Apalina;46.752;24.694;29
+#RO;Prahova
+Apostolache;45.133;26.267;23
+Poienarii Apostoli;44.772;26.054;16
+#RO;Satu Mare County
+Apa;47.767;23.200;28
+#RO;Sibiu County
+Apoldu de Jos;45.867;23.850;15
+#RU;Tatarstan Republic
+Apastovo;55.201;48.511;46
+#SI;Municipality of Apače
+Apače;46.698;15.909;5
+#SI;Municipality of Kidričevo
+Apače;46.377;15.803;8
+#SV;San Vicente Department
+Apastepeque;13.667;-88.783;58
+#TG;Plateaux
+Danyi-Apéyémé;7.204;0.696;58
+#TR;Denizli
+Apa;37.508;29.356;6
+#UA;Zakarpattia
+Nyzhnia Apsha;48.004;23.833;72
+#US;California
+Aptos;36.977;-121.899;62
+Aptos Hills-Larkin Valley;36.961;-121.834;24
+#US;Colorado
+Applewood;39.758;-105.162;72
+#US;Florida
+Apollo Beach;27.773;-82.408;141
+South Apopka;28.662;-81.510;57
+Apalachicola;29.726;-84.986;23
+#US;Georgia
+Appling;33.546;-82.317;0
+#US;Illinois
+Apple Canyon Lake;42.421;-90.156;6
+#US;Iowa
+Aplington;42.584;-92.884;11
+#US;Maine
+Appleton;44.289;-69.251;13
+#US;Minnesota
+Appleton;45.197;-96.020;13
+#US;Missouri
+Appleton City;38.191;-94.029;11
+#US;New York
+Apalachin;42.070;-76.155;11
+#US;North Carolina
+Apex;35.733;-78.850;456
+#US;Ohio
+Apple Valley;40.439;-82.354;51
+Apple Creek;40.752;-81.839;12
+#US;Oklahoma
+Apache;34.894;-98.366;14
+#US;Pennsylvania
+Apollo;40.581;-79.566;16
+North Apollo;40.596;-79.556;13
+#US;Tennessee
+Apison;35.024;-85.024;25
+#US;Utah
+Apple Valley;37.090;-113.124;7
+#US;Virginia
+Appomattox;37.357;-78.825;18
+Appalachia;36.907;-82.782;17
+Apple Mountain Lake;38.924;-78.101;14
+#VE;Trujillo
+Santa Apolonia;9.471;-71.012;0
+#VN;An Giang
+Ấp Phú Hòa;10.900;105.133;121
+Ấp Bình Chánh;10.553;105.258;100
+#VN;Can Tho City
+Ấp Ngã Cây;9.617;105.483;23
+#VN;Dong Thap
+Ấp Tân Mỹ;10.617;105.517;89
+#VN;Ho Chi Minh City (HCMC)
+Ấp Xuân Sơn;10.650;107.350;91
+#VN;Lam Dong
+Ấp Hòa Thanh;11.033;108.167;15
+#VN;Vinh Long
+Ấp Tân Ngãi;10.233;106.283;89
+Ấp Long Thọ;10.133;106.033;31
+#ZA;Limpopo
+Apel;-24.414;29.750;0
+
+aputapi;Abu Dhabi;AE
+appi;Cotonou;BJ
+aparesida de gojanija;Aparecida de Goiânia;BR
+aparesida di gojanija;Aparecida de Goiânia;BR
+aparesida de go iyaniya;Aparecida de Goiânia;BR
+apodaca;Ciudad Apodaca;MX
+apodaka;Ciudad Apodaca;MX
+apwdaka;Ciudad Apodaca;MX
+apuja;Abuja;NG
+aphi anakarahisara;Afyonkarahisar;TR
+aphyonakarahisara;Afyonkarahisar;TR
+apionkalahisaleu;Afyonkarahisar;TR
+apalache old fields;Tallahassee;US

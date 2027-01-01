@@ -1,0 +1,2828 @@
+#AD;La Massana
+Anyós;42.535;1.525;10
+#AF;Farah
+Anār Darah;32.759;61.654;100
+#AM;Shirak
+Anushavan;40.650;43.981;20
+#AM;Syunik
+Angeghakot;39.570;45.945;11
+#AR;Buenos Aires
+San Andrés de Giles;-34.447;-59.444;139
+#AR;Catamarca
+Andalgalá;-27.582;-66.316;143
+San Antonio;-28.010;-65.709;43
+Ancasti;-28.813;-65.501;31
+Antofagasta de la Sierra;-26.060;-67.406;12
+#AR;Cordoba
+San Antonio de Litín;-32.214;-62.631;12
+#AR;Entre Rios
+Santa Anita;-32.174;-58.785;13
+Aldea San Antonio;-32.623;-58.705;11
+#AR;Jujuy
+San Antonio;-24.368;-65.334;0
+#AR;La Pampa
+Anguil;-36.526;-64.010;21
+#AR;Misiones
+Andresito;-25.670;-54.046;141
+San Antonio;-26.060;-53.736;37
+#AR;Neuquen
+Junín de los Andes;-39.949;-71.075;106
+Villa La Angostura;-40.762;-71.646;75
+Añelo;-38.354;-68.788;63
+Andacollo;-37.180;-70.670;26
+#AR;Salta
+San Antonio de los Cobres;-24.221;-66.320;40
+Animaná;-25.970;-65.948;16
+#AR;Santa Cruz
+Los Antiguos;-46.549;-71.631;47
+#AR;Santa Fe
+Ángel Gallardo;-31.561;-60.677;16
+#AT;Burgenland
+Andau;47.774;17.033;23
+Sankt Andrä am Zicksee;47.784;16.942;14
+Antau;47.774;16.480;8
+#AT;Carinthia
+Annabichl;46.650;14.317;114
+Sankt Andrä;46.768;14.820;13
+Sankt Andrä;46.644;13.892;8
+Annenheim;46.659;13.900;7
+#AT;Lower Austria
+Sankt Andrä vor dem Hagenthale;48.322;16.207;17
+Maria-Anzbach;48.190;15.932;15
+Angern an der March;48.378;16.828;15
+Au am Anzbach;48.201;15.922;7
+Sankt Andrä an der Traisen;48.297;15.717;6
+Andlersdorf;48.183;16.667;2
+Annaberg;47.871;15.376;0
+#AT;Salzburg
+Anif;47.750;13.067;20
+Anthering;47.883;13.017;17
+Anger;47.156;13.106;13
+Neu-Anif;47.736;13.053;8
+Annaberg im Lammertal;47.515;13.432;8
+Sankt Andrä im Lungau;47.150;13.783;8
+Anger;47.767;13.233;7
+#AT;Styria
+Andritz;47.114;15.423;190
+Anger;47.274;15.691;8
+Sankt Anna am Aigen;46.831;15.971;0
+#AT;Tyrol
+St Anton am Arlberg;47.127;10.264;16
+Angerberg;47.507;12.040;12
+Angath;47.508;12.065;10
+Sankt Andrä;47.017;12.374;6
+Anras;46.774;12.561;3
+#AT;Upper Austria
+Andorf;48.371;13.574;29
+Ansfelden;48.210;14.290;23
+Antiesenhofen;48.345;13.400;10
+#AT;Vorarlberg
+Andelsbuch;47.412;9.893;26
+Sankt Anton im Montafon;47.117;9.867;7
+#AU;New South Wales
+Mount Annan;-34.053;150.760;116
+Annandale;-33.883;151.167;93
+St Andrews;-34.022;150.830;57
+Anna Bay;-32.781;152.086;37
+Annangrove;-33.658;150.948;14
+#AU;Northern Territory
+Anula;-12.391;130.890;23
+Anmatjere;-22.250;133.415;5
+#AU;Queensland
+Annerley;-27.512;153.032;112
+Andergrove;-21.083;149.183;91
+Annandale;-19.315;146.791;84
+Anstead;-27.538;152.862;15
+#AU;South Australia
+Andrews Farm;-34.676;138.662;80
+Angle Vale;-34.641;138.646;29
+Angaston;-34.501;139.046;21
+Angle Park;-34.860;138.558;16
+#AU;Victoria
+Anglesea;-38.407;144.186;25
+Saint Andrews;-37.602;145.272;12
+Saint Andrews Beach;-38.414;144.824;11
+Anakie;-37.917;144.250;7
+#BD;Dhaka Division
+Ānandapur;23.835;90.261;95
+#BE;Flanders
+Anzegem;50.837;3.478;139
+Sint-Antonius;51.267;4.639;50
+Sint-Antelinks;50.850;3.926;6
+#BE;Wallonia
+Anderlues;50.407;4.271;116
+Angleur;50.611;5.599;106
+Antoing;50.568;3.449;75
+Anhée;50.310;4.878;71
+Andrimont;50.613;5.883;71
+Antheit;50.549;5.240;44
+Anthisnes;50.483;5.519;41
+Anseremme;50.240;4.899;23
+Ellignies-Sainte-Anne;50.562;3.673;12
+Anvaing;50.683;3.561;12
+Anseroeul;50.727;3.524;11
+Gomzé-Andoumont;50.544;5.689;9
+Mont-Saint-André;50.656;4.866;8
+Angre;50.366;3.695;7
+Annevoie-Rouillon;50.348;4.850;6
+Saint-André;50.695;5.753;6
+Frasnes-lez-Anvaing;50.692;3.636;0
+#BG;Sofia
+Anton;42.735;24.260;17
+#BG;Targovishte
+Antonovo;43.150;26.160;15
+#BJ;Alibori
+Angara-Débou;11.325;3.059;0
+#BO;Oruro
+Andamarca;-18.779;-67.508;0
+#BQ;Bonaire
+Dorp Antriol;12.166;-68.270;38
+#BR;Amazonas
+Anamã;-3.580;-61.404;103
+#BR;Bahia
+Antas;-10.412;-38.331;142
+Angical;-12.007;-44.694;137
+Andaraí;-12.807;-41.331;131
+Anguera;-12.151;-39.246;113
+Antônio Cardoso;-12.435;-39.120;111
+Antônio Gonçalves;-10.572;-40.276;109
+#BR;Ceará
+Antonina do Norte;-6.775;-39.989;72
+#BR;Goiás
+Santo Antônio de Goiás;-16.484;-49.311;74
+Santo Antônio da Barra;-17.561;-50.634;43
+Anhanguera;-18.337;-48.219;9
+#BR;Maranhão
+Santo Antônio dos Lopes;-4.867;-44.367;145
+Anapurus;-3.672;-43.116;138
+#BR;Mato Grosso
+Santo Antônio do Leste;-14.802;-53.610;42
+Novo Santo Antônio;-12.291;-50.968;20
+#BR;Mato Grosso do Sul
+Antônio João;-22.191;-55.947;93
+Anaurilândia;-22.188;-52.718;77
+Angélica;-22.160;-53.772;0
+#BR;Minas Gerais
+Andrelândia;-21.740;-44.309;119
+Antônio Carlos;-21.318;-43.747;111
+Santo Antônio do Jacinto;-16.534;-40.176;103
+Antônio Dias;-19.653;-42.872;91
+Angelândia;-17.727;-42.273;77
+Santo Antônio do Retiro;-15.343;-42.622;66
+São Miguel do Anta;-20.707;-42.719;63
+Capitão Andrade;-19.071;-41.864;46
+Santo Antônio do Grama;-20.314;-42.609;42
+Santo Antônio do Itambé;-18.466;-43.307;39
+Pedra do Anta;-20.597;-42.714;33
+Santo Antônio do Rio Abaixo;-19.228;-43.254;18
+Antônio Prado de Minas;-21.018;-42.110;15
+Santo Antônio do Aventureiro;-21.759;-42.815;0
+São Sebastião do Anta;-19.498;-41.982;0
+#BR;Paraná
+Antônio Olinto;-25.986;-50.197;70
+Ângulo;-23.195;-51.915;32
+Anahy;-24.644;-53.135;29
+Santo Antônio do Caiuá;-22.735;-52.342;25
+Santo Antônio do Paraíso;-23.494;-50.646;21
+#BR;Paraíba
+Santo André;-7.218;-36.633;26
+Riacho de Santo Antônio;-7.693;-36.157;20
+#BR;Pernambuco
+Angelim;-8.890;-36.286;106
+#BR;Piauí
+Anísio de Abreu;-9.189;-43.046;94
+Angical do Piauí;-6.086;-42.739;68
+Santo Antônio de Lisboa;-6.981;-41.234;58
+Antônio Almeida;-7.219;-44.197;32
+Novo Santo Antônio;-5.288;-41.933;28
+Santo Antônio dos Milagres;-6.047;-42.710;21
+#BR;Rio Grande do Norte
+Angicos;-5.666;-36.601;116
+Tenente Ananias;-6.468;-38.179;109
+Antônio Martins;-6.213;-37.906;66
+Jardim de Angicos;-5.654;-35.969;24
+Santo Antônio;-5.335;-35.722;8
+#BR;Rio Grande do Sul
+Antônio Prado;-28.858;-51.283;130
+Santo Antônio das Missões;-28.511;-55.227;103
+Anta Gorda;-28.970;-52.005;60
+Poço das Antas;-29.449;-51.671;22
+Santo Antônio do Palma;-28.497;-52.025;21
+Santo Antônio do Planalto;-28.396;-52.691;21
+André da Rocha;-28.631;-51.572;11
+#BR;Rondônia
+Vale do Anari;-9.857;-62.176;114
+Ministro Andreazza;-11.074;-61.517;65
+#BR;Santa Catarina
+Antônio Carlos;-27.517;-48.767;112
+Anita Garibaldi;-27.689;-51.130;83
+Rio das Antas;-26.899;-51.074;63
+Anchieta;-26.534;-53.331;59
+Angelina;-27.569;-48.985;54
+Anitápolis;-27.902;-49.129;33
+#BR;São Paulo
+Jardim Angela;-23.716;-46.769;3114
+Vila Andrade;-23.626;-46.728;1687
+Anhanguera;-23.431;-46.793;754
+Luís Antônio;-21.555;-47.704;123
+Santo Antônio do Aracanguá;-20.937;-50.496;84
+Santo Antônio do Pinhal;-22.827;-45.663;71
+Santo Antônio da Alegria;-21.087;-47.151;68
+Santo Antônio do Jardim;-22.115;-46.684;61
+Anhembi;-22.789;-48.127;58
+Analândia;-22.126;-47.663;47
+Anhumas;-22.295;-51.387;41
+Barão de Antonina;-23.627;-49.561;35
+#BR;Tocantins
+Ananás;-6.365;-48.073;107
+Angico;-6.389;-47.864;29
+#BS;North Andros
+San Andros;25.067;-78.050;78
+Andros Town;24.705;-77.769;25
+#BY;Brest
+Antopal’;52.204;24.786;14
+#BZ;Cayo District
+San Antonio;17.079;-89.024;27
+#BZ;Corozal District
+San Andres;18.389;-88.409;12
+San Antonio;18.402;-88.400;8
+#BZ;Toledo District
+San Antonio;16.244;-89.024;14
+#CA;Alberta
+St. Andrews Heights;51.063;-114.124;13
+Anzac;56.450;-111.035;5
+#CA;British Columbia
+Anmore;49.316;-122.853;22
+Anahim Lake;52.467;-125.307;15
+Anglemont;50.964;-119.164;6
+#CA;Manitoba
+Ste. Anne;49.670;-96.650;29
+#CA;New Brunswick
+Saint-Anselme;46.064;-64.713;67
+Saint Andrews;45.074;-67.053;20
+St-André;47.101;-67.759;18
+Perth-Andover;46.736;-67.704;16
+Baie Ste. Anne;47.052;-64.954;13
+Saint-Antoine;46.363;-64.750;13
+Sainte-Anne-de-Madawaska;47.250;-68.031;9
+Grande-Anse;47.808;-65.195;7
+#CA;Newfoundland and Labrador
+St. Anthony;51.370;-55.597;20
+Annjennete Park;47.613;-52.727;7
+#CA;Nova Scotia
+Antigonish;45.617;-61.999;50
+Annapolis Royal;44.743;-65.518;5
+#CA;Ontario
+Annex;43.672;-79.404;305
+St. Andrew-Windfields;43.756;-79.379;178
+Angus;44.317;-79.883;103
+Anten Mills;44.481;-79.817;8
+#CA;Quebec
+Sainte-Anne-des-Plaines;45.765;-73.812;107
+Sainte-Anne-des-Monts;49.124;-66.492;56
+Sainte-Anne-de-Bellevue;45.406;-73.946;52
+Sainte-Anne-des-Lacs;45.854;-74.137;39
+East Angus;45.483;-71.666;36
+Saint-André-Avellin;45.717;-75.066;36
+Saint-Anaclet-de-Lessard;48.466;-68.416;30
+Sainte-Anne-de-Sorel;46.052;-73.070;27
+Saint-Anselme;46.629;-70.973;25
+Ange-Gardien;45.350;-72.932;24
+Sainte-Anne-de-Sabrevois;45.207;-73.230;21
+Sainte-Anne-de-la-Pérade;46.583;-72.199;20
+Sainte-Angèle-de-Monnoir;45.389;-73.113;18
+Saint-Antoine-de-Tilly;46.663;-71.573;15
+Saint-André-de-Kamouraska;47.678;-69.722;7
+Saint-Antonin;47.761;-69.477;0
+#CH;Fribourg
+Sankt Antoni;46.822;7.261;18
+#CH;Geneva
+Anières;46.277;6.222;27
+#CH;Grisons
+Andeer;46.603;9.426;8
+#CH;Saint Gallen
+Andwil;47.439;9.274;17
+#CH;Uri
+Andermatt;46.636;8.594;13
+#CH;Zurich
+Andelfingen;47.594;8.678;13
+#CI;Abidjan Autonomous District
+Anonkoua;5.427;-4.049;142
+Anna;5.325;-3.879;21
+Angorankoua;5.411;-3.906;9
+#CI;Bas-Sassandra District
+Angagui;5.947;-6.811;62
+#CI;Comoé District
+Aniassué;6.654;-3.681;121
+Anoumaba;6.337;-4.516;76
+Anougbakro;6.963;-3.745;38
+Anyanfoutou;7.201;-3.248;31
+Anékouadiokro;6.641;-3.714;30
+Andou Mbatto;5.405;-3.657;26
+Anglanou;6.295;-4.484;23
+Aneykro;6.217;-3.310;22
+Anialesso;6.524;-4.319;18
+Anonkro;5.576;-3.549;14
+Angboudjou;5.154;-3.207;13
+Annékrou;6.751;-4.111;13
+Anga;5.215;-3.288;13
+#CI;Goh-Djiboua
+Anoumabou;5.621;-5.108;27
+#CI;Lacs District
+Angoda;6.678;-5.023;39
+Ananda;7.283;-4.267;38
+Ania-Assikasso;7.110;-4.066;36
+Angoakro;7.361;-4.316;33
+Anoumabo;7.093;-3.953;30
+Angbavia;6.386;-5.016;14
+Anamakro;7.359;-4.001;12
+Andianou;7.021;-4.473;11
+Anouanze Bokaha;7.008;-4.842;11
+Angan-Konankro;6.778;-4.891;11
+Anhounzankro;7.277;-4.653;9
+Angan Koffikro;7.510;-4.894;8
+Anouan Kouamikro;7.232;-4.986;7
+Angbannikro;7.372;-4.628;7
+Anikro;6.625;-5.110;6
+Boni Andokro;6.733;-4.906;5
+#CI;Lagunes District
+Ananguié;6.223;-3.773;130
+Anno;5.860;-4.379;76
+Bessedi Anon;5.926;-3.994;60
+Annépé;5.906;-3.770;56
+Andé;6.042;-3.954;31
+Angoubékoua;5.672;-3.910;28
+Angoikoi;5.527;-3.875;15
+#CI;Sassandra-Marahoue
+Angovia;7.033;-5.537;57
+#CI;Vallée du Bandama District
+Angolokaha;8.518;-5.176;16
+Ando-Zumé;7.273;-5.347;15
+Andobo;7.403;-5.300;15
+Andoufoué;7.382;-5.240;14
+Angamankro;7.498;-5.175;13
+Andokro;7.761;-5.038;12
+Angokoun;7.637;-5.234;7
+Ando-Dougba;7.267;-5.344;7
+Anhounzankro;7.737;-4.769;7
+Ando Blékro;7.272;-5.331;6
+Ancien;7.764;-5.698;6
+Angoua;7.693;-5.201;6
+Angwakro;8.007;-5.429;6
+Ando-Simbo;7.275;-5.348;5
+#CI;Yamoussoukro
+Angouassi;7.001;-5.404;11
+#CI;Zanzan District
+Angobila;8.470;-3.562;14
+Anakikro;7.567;-3.333;14
+Angaye;9.590;-3.289;12
+Anponou;8.208;-3.035;6
+#CL;Biobio
+Antuco;-37.330;-71.675;39
+#CL;Coquimbo Region
+Andacollo;-30.234;-71.085;111
+#CL;Los Ríos Region
+Las Animas;-39.809;-73.218;300
+#CL;Valparaiso
+Rinconada de Los Andes;-32.833;-70.688;88
+#CN;Anhui
+Anwu;30.588;118.248;0
+Anle;32.915;118.873;0
+#CN;Beijing
+Anding;39.618;116.489;0
+#CN;Chongqing
+Anzi;29.128;108.470;121
+Ansheng;30.690;107.721;87
+Anxi;29.564;106.042;61
+#CN;Fujian
+Anxi;25.057;118.182;0
+Anyuan;26.577;116.676;0
+Ansha;26.031;117.124;0
+Anren;26.969;117.432;0
+Anhai;24.720;118.471;0
+Anjie;25.958;116.462;0
+Antai;26.082;119.293;0
+Ankai;26.342;119.840;0
+#CN;Gansu
+Anmenkou;33.278;105.627;87
+Ankou;35.222;106.793;0
+Anning Xilu;36.103;103.719;0
+#CN;Guangdong
+Anle Garden;22.582;113.899;90
+Anle;22.560;113.900;81
+Anpu;21.455;110.026;0
+Andun;23.183;115.005;0
+Antang;22.929;112.203;0
+#CN;Guizhou
+Anchang;28.650;107.426;0
+#CN;Hebei
+Ansu;39.017;115.651;0
+Anguo;38.420;115.324;0
+Anci;39.492;116.704;0
+Anping;38.231;115.511;0
+#CN;Heilongjiang
+Anshan;45.512;128.520;0
+Anjia;45.051;127.068;0
+Ang’angxi;47.157;123.806;0
+Anmin;46.177;125.477;0
+#CN;Henan
+Anliang;34.045;113.263;0
+Angao;33.116;112.384;0
+Anyang;36.231;114.069;0
+#CN;Hubei
+Anyang;32.846;111.011;0
+Anju;31.745;113.200;0
+Anjia;33.010;110.508;0
+Anfusi;30.525;111.585;0
+#CN;Hunan
+Anping;27.866;110.116;26
+Anren Chengguanzhen;26.714;113.267;0
+Angdong;28.769;109.582;0
+Anyu;29.376;112.092;0
+Anfeng;29.418;112.067;0
+Anning;29.501;112.073;0
+#CN;Inner Mongolia
+Anzihao;41.118;111.434;0
+#CN;Jiangsu
+Anzhen;31.610;120.470;0
+Anfeng;33.089;120.096;0
+Anfeng;32.733;120.398;0
+Antou;32.061;121.317;0
+#CN;Jiangxi
+Anxi;25.202;115.075;0
+Anfu;26.627;115.969;0
+Antang;27.001;114.681;0
+#CN;Jilin
+Anding;45.167;122.600;0
+#CN;Qinghai
+Angla;35.889;102.040;0
+Anchong;33.466;96.633;0
+#CN;Shaanxi
+Anle;34.597;109.018;0
+Anle;34.221;107.661;0
+Ancun;34.121;109.269;0
+#CN;Shandong
+Andongwei;35.129;119.276;0
+#CN;Shanghai
+Anting;31.299;121.158;0
+#CN;Shanxi
+Anyi;35.056;111.034;0
+Anrong;39.470;112.815;0
+#CN;Sichuan
+Anju;30.350;105.456;0
+Andou;33.001;101.547;0
+#CN;Xinjiang
+Anjihai;44.358;85.352;0
+Anningqu;43.983;87.533;0
+#CN;Yunnan
+Ankang;23.183;99.744;132
+Anhua Daying;24.419;102.673;0
+#CN;Zhejiang
+Anhua;29.558;120.114;0
+Andong;30.268;121.216;0
+Anchang;30.141;120.485;0
+Anyang;29.419;118.828;0
+Annan;27.508;119.055;0
+Anren;28.061;119.337;0
+Anzhou;28.877;120.717;0
+Anling;28.565;120.348;0
+#CO;Antioquia
+Cruces de Anorí;7.183;-75.067;48
+Angostura;6.885;-75.335;36
+San Andrés;6.903;-75.683;32
+Angelópolis;6.111;-75.709;19
+Anzá;6.303;-75.854;0
+Anorí;7.073;-75.148;0
+#CO;Caldas Department
+Anserma;5.234;-75.785;0
+#CO;Caquetá
+Belén de los Andaquíes;1.418;-75.878;39
+#CO;Chocó
+Ánimas;5.281;-76.630;0
+#CO;Cundinamarca
+Anolaima;4.763;-74.465;122
+Anapoima;4.551;-74.535;50
+San Antonio del Tequendama;4.616;-74.352;10
+#CO;Córdoba
+San Andrés de Sotavento;9.145;-75.509;0
+#CO;Magdalena Department
+San Antonio;9.933;-74.693;85
+Cerro de San Antonio;10.326;-74.869;71
+San Ángel;10.030;-74.215;0
+#CO;Nariño
+Ancuya;1.263;-77.514;59
+#CO;Santander Department
+San Andrés;6.811;-72.849;30
+#CO;Tolima Department
+San Antonio;3.914;-75.480;52
+Anzoátegui;4.631;-75.095;22
+#CO;Valle del Cauca Department
+Ansermanuevo;4.797;-75.995;123
+#CR;Heredia Province
+San Antonio;9.982;-84.186;109
+Ángeles;9.989;-84.059;14
+#CU;Guantánamo Province
+San Antonio del Sur;20.057;-74.810;0
+#CU;Holguín Province
+Antilla;20.832;-75.736;0
+#CV;Praia
+Achada Santo Antonio;14.910;-23.517;108
+#CV;São Filipe
+Santo António;14.944;-24.480;5
+#CY;Larnaka
+Anafotída;34.824;33.464;7
+#CY;Pafos
+Anaríta;34.741;32.534;9
+#CZ;South Moravian
+Blatnice pod Svatým Antonínkem;48.947;17.464;19
+#DE;Baden-Wurttemberg
+Anselfingen;47.845;8.764;14
+#DE;Bavaria
+Anzing;48.152;11.853;35
+Sachsen bei Ansbach;49.290;10.660;33
+Andechs;47.975;11.183;32
+Antdorf;47.751;11.308;11
+Anger;47.802;12.858;0
+#DE;Hesse
+Antriftal;50.794;9.186;18
+#DE;Lower Saxony
+Anderten;52.363;9.857;79
+Ankum;52.542;7.875;72
+Sankt Andreasberg;51.710;10.519;20
+Anderlingen;53.374;9.304;9
+Oberdorf Andervenne;52.514;7.582;9
+#DE;Mecklenburg-Vorpommern
+Anklam;53.856;13.690;147
+Ankershagen;53.480;12.967;7
+#DE;North Rhine-Westphalia
+Anröchte;51.567;8.333;108
+Rath-Anhoven;51.111;6.334;16
+#DE;Rheinland-Pfalz
+Annweiler am Trifels;49.206;7.975;73
+Anhausen;50.500;7.550;13
+Antweiler;50.400;6.833;6
+Anschau;50.300;7.100;3
+#DE;Saxony-Anhalt
+Annaburg;51.733;13.047;35
+Angern;52.350;11.733;14
+Angersdorf;51.460;11.907;12
+Annarode;51.550;11.403;5
+#DE;Schleswig-Holstein
+Sankt Annen;54.346;9.079;0
+#DE;Thuringia
+Andisleben;51.083;10.928;6
+Angelroda;50.745;10.867;4
+#DJ;Obock
+Khôr Angar;12.387;43.335;35
+#DK;Central Jutland
+Ans;56.307;9.593;19
+#DK;South Denmark
+Andrup;55.500;8.537;15
+Store Andst;55.483;9.232;8
+#EC;Carchi
+El Ángel;0.620;-77.941;40
+Los Andes;0.498;-77.938;0
+#EC;Chimborazo Province
+San Antonio de Bayushig;-1.549;-78.520;0
+San Andrés;-1.592;-78.702;0
+#EC;Cotopaxi
+Antonio José de Holguín;-1.098;-78.604;0
+#EC;Esmeraldas
+Anchayacu;0.955;-79.059;0
+#EC;Imbabura
+San Antonio;0.333;-78.170;0
+#EC;Loja
+San Antonio;-3.982;-79.665;0
+San Antonio de Manú;-3.486;-79.411;0
+#EC;Los Ríos
+Antonio Sotomayor;-1.642;-79.802;0
+#EC;Pichincha
+San Antonio;-0.289;-78.577;0
+#EC;Santa Elena
+San José de Ancón;-1.760;-80.769;0
+#EE;Võrumaa
+Vana-Antsla;57.866;26.532;15
+Antsla;57.826;26.541;0
+#EH;
+Bir Anzarane;23.890;-14.536;13
+#ES;Andalusia
+Fuentes de Andalucía;37.464;-5.346;73
+La Roda de Andalucía;37.204;-4.778;42
+La Antilla;37.207;-7.209;35
+Antas;37.245;-1.918;32
+El Cerro de Andévalo;37.735;-6.937;26
+Laujar de Andarax;36.995;-2.890;15
+Añora;38.417;-4.900;15
+#ES;Aragon
+Andorra;40.977;-0.447;79
+Aniñon;41.445;-1.704;8
+Ansó;42.758;-0.829;5
+Angüés;42.111;-0.153;4
+Anento;41.070;-1.334;2
+Antillón;42.036;-0.162;2
+Anadón;40.982;-0.984;0
+#ES;Asturias
+San Antolín;43.038;-6.874;19
+#ES;Balearic Islands
+Andratx;39.576;2.420;117
+Son Anglada;39.600;2.617;6
+#ES;Basque Country
+Andoain;43.217;-2.025;147
+Antzuola;43.097;-2.380;0
+Anoeta;43.162;-2.071;0
+#ES;Canary Islands
+Antigua;28.423;-14.014;119
+#ES;Castille and León
+Los Ángeles de San Rafael;40.777;-4.215;10
+La Antigua;42.179;-5.690;5
+Antigüedad;41.947;-4.121;4
+Anaya de Alba;40.728;-5.493;3
+Anguix;41.753;-3.931;1
+Anaya;40.992;-4.309;1
+Añe;41.037;-4.295;1
+Añover de Tormes;41.137;-5.916;1
+Centenera de Andaluz;41.507;-2.718;0
+#ES;Castille-La Mancha
+Añover de Tajo;39.989;-3.766;51
+Anguita;41.027;-2.368;3
+Anquela del Ducado;40.971;-2.131;1
+San Andrés del Congosto;40.998;-3.024;1
+San Andrés del Rey;40.638;-2.820;0
+Anquela del Pedregal;40.743;-1.737;0
+Anchuras;39.481;-4.834;0
+#ES;Catalonia
+Sant Andreu;41.435;2.190;1426
+Barri de Sant Andreu;41.437;2.190;568
+Sant Antoni;41.379;2.159;382
+Sant Andreu de Llavaneres;41.567;2.483;109
+Anglès;41.956;2.636;55
+Anglesola;41.656;1.083;13
+Sant Aniol de Finestres;42.090;2.587;0
+Sant Andreu Salou;41.867;2.833;0
+#ES;Extremadura
+Torrecilla de los Ángeles;40.248;-6.416;7
+Casas de Don Antonio;39.236;-6.291;2
+#ES;La Rioja
+Anguiano;42.264;-2.765;5
+Anguciana;42.574;-2.901;3
+#ES;Madrid
+Puerta del Angel;40.410;-3.732;433
+Los Angeles;40.356;-3.699;348
+Velilla de San Antonio;40.365;-3.485;116
+Anchuelo;40.465;-3.268;5
+#ES;Murcia
+San Antonio Abad;37.618;-0.997;134
+#ES;Navarre
+Andosilla;42.381;-1.673;27
+Ancín;42.660;-2.189;4
+Añorbe;42.657;-1.715;0
+Andosilla;42.377;-1.943;0
+#ES;Valencia
+Anna;39.020;-0.646;28
+Antella;39.080;-0.592;15
+Andilla;39.833;-0.800;4
+#FI;Kymenlaakso
+Anjala;60.683;26.833;168
+#FR;Auvergne-Rhône-Alpes
+Andrézieux-Bouthéon;45.526;4.260;95
+Bourg-Saint-Andéol;44.373;4.644;83
+Anse;45.936;4.719;51
+La Côte-Saint-André;45.394;5.259;46
+Anneyron;45.272;4.886;37
+Saint-André-de-Corcy;45.926;4.952;34
+Saint-André-le-Gaz;45.545;5.529;23
+Boulieu-lès-Annonay;45.271;4.666;22
+Brié-et-Angonnes;45.124;5.784;20
+Anthy-sur-Léman;46.355;6.427;19
+Les Ancizes;45.925;2.813;18
+Vernosc-lès-Annonay;45.216;4.713;18
+Besse-et-Saint-Anastaise;45.517;2.933;16
+Saint-Andéol-le-Château;45.586;4.695;15
+Saint-Marcel-lès-Annonay;45.286;4.626;12
+Andancette;45.249;4.809;12
+Saint-André-le-Puy;45.648;4.259;12
+Lavault-Sainte-Anne;46.310;2.600;12
+Ville-sous-Anjou;45.373;4.851;11
+Saint-André-sur-Vieux-Jonc;46.159;5.148;11
+Ancône;44.581;4.727;10
+Andance;45.241;4.799;10
+Saint-Antoine-l'Abbaye;45.167;5.217;10
+Anthon;45.791;5.171;10
+Anjou;45.349;4.884;9
+Anglefort;45.911;5.809;8
+Saint-Anthème;45.528;3.917;8
+Anglards-de-Salers;45.205;2.440;8
+Andilly;46.058;6.065;7
+Annoisin;45.757;5.292;6
+Saint-André-de-Boëge;46.189;6.393;6
+Saint-André-de-Bâgé;46.301;4.923;6
+Antraigues-sur-Volane;44.718;4.358;5
+Saint-André-de-Cruzières;44.315;4.217;5
+Ancy;45.837;4.508;5
+#FR;Bourgogne-Franche-Comté
+Andelnans;47.603;6.866;12
+Ancy-le-Franc;47.776;4.164;11
+Antully;46.904;4.410;9
+Anost;47.077;4.099;7
+Anjoutey;47.701;6.933;6
+Andelot-en-Montagne;46.853;5.934;6
+Saint-Andelain;47.309;2.961;5
+#FR;Brittany
+Pléneuf-Val-André;48.591;-2.548;39
+Sainte-Anne-d'Auray;47.704;-2.954;23
+Antrain;48.460;-1.485;15
+Andel;48.491;-2.565;10
+Le Roc-Saint-André;47.864;-2.450;9
+Sainte-Anne-sur-Vilaine;47.730;-1.826;9
+Andouillé-Neuville;48.293;-1.590;5
+#FR;Centre-Val de Loire
+Cléry-Saint-André;47.822;1.751;30
+Anet;48.856;1.440;28
+Saint-Antoine-du-Rocher;47.497;0.630;13
+Saint-Hilaire-les-Andrésis;48.053;3.013;9
+Angé;47.332;1.245;8
+#FR;Grand Est
+Saint-André-les-Vergers;48.285;4.052;112
+Anould;48.185;6.946;30
+Ancerville;48.636;5.021;28
+Andolsheim;48.062;7.416;21
+Andlau;48.386;7.417;18
+Ancy-sur-Moselle;49.057;6.058;15
+Angevillers;49.388;6.044;12
+Andelot-Blancheville;48.250;5.300;10
+Anglure;48.586;3.814;9
+Ancemont;49.068;5.408;6
+#FR;Hauts-de-France
+Anzin;50.372;3.504;144
+Saint-André-lez-Lille;50.667;3.050;109
+Annoeullin;50.529;2.932;105
+Aniche;50.330;3.253;101
+Annezin;50.532;2.618;57
+Annay;50.463;2.881;48
+Angres;50.406;2.761;46
+Houplin-Ancoisne;50.563;3.003;37
+Anor;49.990;4.100;32
+Andeville;49.261;2.164;31
+Anzin-Saint-Aubin;50.313;2.747;26
+Longueil-Annel;49.469;2.865;25
+Annequin;50.505;2.720;22
+Anizy-le-Château;49.507;3.451;19
+Angicourt;49.312;2.504;16
+Andres;50.866;1.921;15
+Angy;49.330;2.329;12
+Anstaing;50.605;3.191;12
+Ansauvillers;49.565;2.387;11
+Anhiers;50.407;3.155;10
+Vaux-Andigny;50.023;3.517;9
+Anvin;50.446;2.254;8
+Ribemont-sur-Ancre;49.950;2.567;6
+Gouy-Saint-André;50.375;1.899;6
+Any-Martin-Rieux;49.882;4.222;5
+Saint-André-Farivillers;49.587;2.291;5
+#FR;New Aquitaine
+Andernos-les-Bains;44.746;-1.104;102
+Angoulins;46.105;-1.107;37
+Saint-Antoine-de-Breuilh;44.844;0.154;20
+Sèvres-Anxaumont;46.569;0.465;20
+Andilly;46.253;-1.027;18
+Roches-Prémarie-Andillé;46.485;0.370;16
+Saint-André-de-Seignanx;43.558;-1.352;14
+Annesse-et-Beaulieu;45.164;0.572;13
+Navailles-Angos;43.414;-0.342;13
+Angresse;43.659;-1.372;12
+Antonne;45.213;0.830;12
+Antran;46.855;0.541;11
+Saint-André-de-Lidon;45.600;-0.749;9
+Ansac-sur-Vienne;45.994;0.646;9
+Anglade;45.211;-0.637;8
+Angaïs;43.237;-0.253;8
+Saint-André-sur-Sèvre;46.783;-0.679;7
+Saint-Angeau;45.849;0.287;7
+Angliers;46.946;0.116;7
+Antigny;46.535;0.854;6
+Saint-Androny;45.190;-0.650;6
+Angoisse;45.427;1.137;6
+Saint-Angel;45.503;2.232;6
+Saint-Antoine-de-Ficalba;44.333;0.717;6
+Andoins;43.304;-0.229;6
+Anzême;46.267;1.864;5
+Anais;45.774;0.209;5
+Angeac-Champagne;45.607;-0.297;5
+#FR;Normandy
+Les Andelys;49.246;1.412;97
+Romilly-sur-Andelle;49.332;1.261;28
+Fleury-sur-Andelle;49.362;1.356;20
+Perriers-sur-Andelle;49.415;1.371;19
+Saint-André-sur-Orne;49.117;-0.382;17
+Angerville-l'Orcher;49.588;0.282;15
+Juvigny-sous-Andaine;48.552;-0.509;11
+Andé;49.232;1.241;10
+Anneville-Ambourville;49.461;0.886;10
+Saint-Antoine-la-Forêt;49.536;0.474;10
+Anctoville;49.105;-0.707;9
+Appeville-Annebault;49.310;0.649;9
+Saint-André-sur-Cailly;49.547;1.220;8
+Anguerny;49.267;-0.401;8
+Anceaumeville;49.571;1.051;7
+Ancourt;49.909;1.183;7
+Angerville-la-Martel;49.762;0.503;7
+Anisy;49.251;-0.391;7
+Graignes-Mesnil-Angot;49.250;-1.200;7
+Angiens;49.827;0.790;6
+Le Thuit-Anger;49.274;0.969;6
+Saint-André-de-Messei;48.695;-0.523;6
+Annoville;48.966;-1.536;6
+#FR;Occitanie
+Les Angles;43.955;4.766;83
+Saint-André-de-Sangonis;43.650;3.503;43
+Anduze;44.055;3.985;33
+Sant Andreu de Sureda;42.552;2.971;28
+Aniane;43.686;3.586;24
+Andrest;43.317;0.061;13
+Saint-André-de-Roquelongue;43.114;2.837;10
+Angostrina;42.483;1.959;7
+Les Angles;42.578;2.075;6
+Saint-André-de-Majencoules;44.028;3.674;6
+Anglars;44.423;2.218;6
+Anglès;43.564;2.561;6
+#FR;Pays de la Loire
+Ancenis;47.367;-1.167;78
+Saint-André-des-Eaux;47.314;-2.311;39
+Baugé-en-Anjou;47.544;-0.107;34
+Saint-André-de-la-Marche;47.100;-0.994;27
+Andard;47.457;-0.398;23
+Andouillé;48.177;-0.784;22
+Sainte-Anne-sur-Brivet;47.461;-2.004;21
+Andrezé;47.172;-0.952;19
+Angles;46.408;-1.404;19
+Anetz;47.381;-1.106;15
+Antigny;46.620;-0.769;12
+Saint-André-Treize-Voies;46.934;-1.412;10
+Ancinnes;48.368;0.177;9
+Angrie;47.570;-0.974;7
+La Chapelle-Anthenaise;48.123;-0.677;7
+Conflans-sur-Anille;47.946;0.745;6
+#FR;Provence-Alpes-Côte d'Azur
+Sainte-Anne;43.257;5.394;99
+Sophia Antipolis;43.622;7.047;91
+Saint-Antoine;43.371;5.359;64
+Saint-André;43.356;5.343;45
+Saint-André-de-la-Roche;43.733;7.283;43
+Saint-Andiol;43.835;4.945;27
+Sainte-Anastasie-sur-Issole;43.343;6.125;17
+Ansouis;43.738;5.464;11
+Annot;43.965;6.669;11
+Saint-André-les-Alpes;43.968;6.508;9
+Saint-Antonin-du-Var;43.507;6.287;9
+Ancelle;44.623;6.206;7
+#FR;Île-de-France
+Andrésy;48.982;2.057;129
+Boussy-Saint-Antoine;48.691;2.531;68
+Angerville;48.314;1.999;35
+Annet-sur-Marne;48.927;2.720;28
+Andilly;49.009;2.302;21
+Angervilliers;48.593;2.065;15
+#GB;England
+St. Ann's;51.582;-0.090;146
+Annfield Plain;54.857;-1.738;104
+North Anston;53.355;-1.223;66
+Anstey;52.674;-1.188;65
+Anna Valley;51.193;-1.507;29
+Ancaster;52.983;-0.536;13
+Milborne St Andrew;50.778;-2.281;11
+Andoversford;51.875;-1.969;6
+Saint Andrews Quay;53.727;-0.376;1
+Ansty;51.036;-2.064;0
+Ancroft;55.700;-2.000;0
+Mottram St. Andrew;53.306;-2.181;0
+Angram Grange;54.186;-1.212;0
+#GB;Northern Ireland
+Annalong;54.108;-5.900;18
+Annahilt;54.433;-6.000;12
+#GB;Scotland
+Annan;54.988;-3.256;88
+Anstruther;56.223;-2.703;34
+Coupar Angus;56.546;-3.268;24
+Annbank;55.476;-4.522;9
+#GE;Samegrelo and Zemo Svaneti
+Anaklia;42.393;41.562;13
+#GE;Samtskhe-Javakheti
+Bak’urianis Andezit’i;41.734;43.472;11
+#GG;Alderney
+St Anne;49.715;-2.208;0
+#GG;Saint Andrew
+Saint Andrew;49.444;-2.580;0
+#GP;Guadeloupe
+Anse-Bertrand;16.472;-61.507;51
+Petites Anses;15.850;-61.645;13
+#GQ;Annobon
+San Antonio de Palé;-1.407;5.632;44
+#GR;Attica
+Anoixi;38.133;23.859;66
+Anávyssos;37.734;23.944;62
+Anthoúsa;38.025;23.876;21
+Efédron Anagénnisi;38.102;23.850;7
+#GR;Central Greece
+Anthíli;38.850;22.479;17
+Antikyra;38.383;22.633;15
+Agía Ánna;38.859;23.400;8
+#GR;Central Macedonia
+Anatolikó;40.662;22.712;26
+Angelochóri;40.679;22.199;15
+Angelochóri;40.497;22.834;12
+Áno Poróïa;41.286;23.037;8
+Andromáchi;40.273;22.481;8
+Áno Stavrós;40.655;23.699;8
+Anayénnisis;41.110;23.333;8
+Áno Zervochóri;40.656;22.216;7
+Anchíalos;40.715;22.780;7
+Ágios Antónios;40.437;23.093;7
+Áno Kamíla;41.057;23.424;7
+Analipsi;40.721;23.175;6
+Análipsi;40.607;22.956;6
+Anthí;40.944;23.506;6
+Áno Ágios Ioánnis;40.320;22.494;5
+#GR;Crete
+Ano Arhanes;35.233;25.167;39
+Anógeia;35.291;24.884;25
+Néa Anatolí;35.009;25.662;10
+Análipsi;35.040;25.981;6
+Áno Kalésia;35.284;25.059;5
+#GR;East Macedonia and Thrace
+Ántheia;40.871;25.990;9
+Antifílippoi;40.946;24.211;9
+#GR;Epirus
+Anatolí;39.635;20.866;121
+Anéza;39.087;20.923;11
+Ágioi Anárgyroi;39.140;21.026;8
+Anógeio;39.374;20.939;7
+Anthoúsa;39.299;20.373;7
+Anílio;39.760;21.189;5
+Áno Kalentíni;39.250;21.185;2
+#GR;Ionian Islands
+Áno Korakiána;39.706;19.792;9
+Áno Yerakaríon;37.821;20.802;7
+#GR;North Aegean
+Ántissa;39.234;25.980;8
+#GR;Peloponnese
+Andanía;37.266;21.985;18
+Androúsa;37.110;21.943;18
+Ágios Andréas;37.345;22.765;10
+Anífion;37.659;22.789;7
+#GR;South Aegean
+Andros;37.837;24.937;39
+Antimácheia;36.809;27.098;23
+Áno Merá;37.449;25.391;15
+Áno Sýros;37.450;24.936;11
+Antíparos;37.039;25.083;0
+Anáfi;36.350;25.767;0
+#GR;Thessaly
+Néa Anchiálos;39.280;22.818;59
+Áno Lekhónia;39.328;23.054;12
+Anávra;39.190;22.093;11
+Anakasiá;39.381;22.975;10
+Anávra;39.073;22.551;6
+Áno Vólos;39.379;22.982;5
+Anthiró;39.347;21.458;3
+#GR;West Greece
+Andravída;37.906;21.269;38
+Antirrio;38.330;21.764;26
+Angelókastro;38.566;21.296;17
+Andrítsaina;37.484;21.906;8
+Áno Kastrítsi;38.272;21.836;7
+Antróni;37.803;21.722;6
+Áyios Andréas;38.526;21.554;6
+#GR;West Macedonia
+Áno Kómi;40.227;21.828;13
+Anatolikó;40.544;21.748;10
+Anaráchi;40.492;21.573;8
+Análipsi;40.697;21.683;5
+#GT;El Progreso
+San Antonio La Paz;14.759;-90.285;78
+#GT;Huehuetenango
+San Antonio Huista;15.650;-91.772;57
+#GT;Petén
+San Andrés;16.969;-89.912;72
+#GT;Quiché
+San Antonio Ilotenango;15.055;-91.230;20
+San Andrés Sajcabajá;15.176;-90.942;20
+#GT;Retalhuleu
+San Andrés Villa Seca;14.578;-91.585;51
+#GT;Sacatepéquez
+San Antonio Aguas Calientes;14.547;-90.781;78
+#GT;San Marcos
+San Antonio Sacatepéquez;14.961;-91.732;17
+#GT;Sololá
+San Antonio Palopó;14.692;-91.116;36
+San Andrés Semetabaj;14.745;-91.133;26
+#GT;Suchitepeque
+San Antonio Suchitepéquez;14.539;-91.414;137
+#GU;Yigo
+Anao;13.529;144.918;24
+#GY;Pomeroon-Supenaam
+Anna Regina;7.266;-58.483;124
+#HN;Atlántida Department
+San Antonio;15.600;-87.150;12
+#HN;Comayagua Department
+Valle de Ángeles;14.499;-87.640;11
+San Antonio de la Cuesta;14.643;-87.602;10
+#HN;El Paraíso Department
+Las Ánimas;14.250;-86.567;11
+#HN;Francisco Morazán Department
+Valle de Ángeles;14.158;-87.043;46
+#HN;La Paz Department
+San Antonio del Norte;13.884;-87.703;10
+#HN;Lempira Department
+San Andrés;14.217;-88.550;136
+#HN;Ocotepeque Department
+Antigua Ocotepeque;14.401;-89.200;19
+San Antonio;14.517;-88.967;10
+#HN;Yoro Department
+San Antonio;15.333;-87.150;17
+#HR;Brod-Posavina
+Donji Andrijevci;45.188;18.300;21
+#HR;County of Osijek-Baranja
+Antunovac;45.491;18.675;20
+#HR;Krapina-Zagorje
+Andraševec;45.988;15.943;8
+#HR;Vukovar-Srijem
+Andrijaševci;45.225;18.738;17
+Antin;45.382;18.751;6
+#HT;Artibonite
+Anse Rouge;19.634;-73.055;44
+#HT;Grand'Anse
+Anse-à-Veau;18.501;-73.345;17
+#HT;Nord-Ouest
+Petite Anse;19.630;-73.155;15
+#HT;Ouest
+Anse à Galets;18.834;-72.866;72
+#HT;Sud
+Les Anglais;18.305;-74.220;82
+#HT;Sud-Est
+Belle-Anse;18.238;-72.066;26
+Anse-à-Pitre;18.050;-71.750;17
+#HU;Budapest
+Angyalföld;47.548;19.080;620
+#HU;Heves County
+Andornaktálya;47.850;20.417;26
+#HU;Somogy County
+Andocs;46.648;17.928;12
+Annavölgy;47.700;18.667;10
+#HU;Szabolcs-Szatmár-Bereg
+Anarcs;48.176;22.112;20
+#ID;Aceh
+Angkup;4.622;96.723;0
+Angan;5.606;95.391;0
+#ID;Bali
+Banjar Angseri;-8.358;115.164;0
+Banjar Tangkup Anyar;-8.497;115.416;0
+Angkahgede;-8.463;115.016;0
+Banjar Anyar;-8.151;115.055;0
+#ID;Banten
+Anggrik;-6.622;105.984;0
+#ID;Central Kalimantan
+Anjirserapat;-3.039;114.385;0
+#ID;East Java
+Antrukan;-8.008;113.198;0
+Andongsari;-8.366;113.634;0
+Andongsari;-8.170;113.550;0
+Andongrejo;-8.407;113.741;0
+Angsana Timur;-7.091;113.543;0
+Anyar;-6.858;115.296;0
+#ID;East Kalimantan
+Anggana;-0.571;117.284;0
+#ID;East Nusa Tenggara
+Andelara;-9.543;119.311;0
+Andekantor;-9.582;119.367;0
+Anafolo;-8.721;121.043;0
+Anoek;-9.717;123.990;0
+Anin;-9.843;124.579;0
+#ID;Papua
+Ansus;-1.726;135.811;0
+#ID;South Kalimantan
+Angkimang;-2.734;115.310;0
+Anjirmuara;-3.197;114.567;0
+#ID;Southeast Sulawesi
+Andoolo;-4.327;122.252;0
+#ID;West Java
+Ankola;-7.307;107.127;0
+Ancaen;-7.189;106.870;0
+Ancol;-7.460;107.986;0
+Andir;-7.155;107.901;0
+Anto;-7.168;108.131;0
+Ancol;-7.365;108.387;0
+Andamui;-7.038;108.652;0
+#ID;West Nusa Tenggara
+Anjani Barat;-8.604;116.506;0
+Anyar;-8.230;116.425;0
+#IE;Leinster
+An Ros;53.524;-6.105;92
+#IE;Munster
+Annacotty;52.668;-8.531;29
+#IM;Andreas
+Andreas;54.367;-4.433;0
+#IN;Arunachal Pradesh
+Anini;28.798;95.902;24
+#IN;Assam
+Anand Nagar;26.224;90.227;20
+#IN;Bihar
+Angār;25.805;85.907;70
+Anwāri;25.153;83.623;67
+#IN;Chhattisgarh
+Antāgarh;20.093;81.159;68
+#IN;Goa
+Anjuna;15.580;73.745;96
+#IN;Gujarat
+Anandpar;22.322;70.846;135
+Antarjal;23.054;70.083;113
+Antaliya;20.765;72.991;69
+#IN;Kerala
+Anchal;8.928;76.910;331
+Anjūr;10.592;76.154;109
+Anthicad;10.458;76.121;98
+#IN;Lakshadweep
+Andrott;10.812;73.674;112
+#IN;Madhya Pradesh
+Antri;26.058;78.210;99
+#IN;Maharashtra
+Anantpur;19.933;75.012;62
+Anjani Budruk;20.172;76.648;55
+Anjani Khurd;20.067;76.479;30
+Anjanvel;17.551;73.146;16
+#IN;Manipur
+Andro;24.749;94.043;87
+#IN;Odisha
+Anjira;20.826;86.034;66
+#IN;Punjab
+Anihar;31.147;75.849;10
+Angi Kiri;31.043;75.469;8
+#IN;Tamil Nadu
+Anakaputhur;12.983;80.126;480
+Anuppankulam;9.419;77.843;135
+Annāl Agrahāram;10.949;79.368;111
+Anjugramam;8.154;77.578;110
+Annavāsal;10.461;78.700;89
+Anantapuram;12.119;79.382;69
+#IN;Telangana
+Anwaram;17.633;78.380;68
+#IN;Tripura
+Anandanagar;23.809;91.313;138
+#IN;Uttar Pradesh
+Anandnagar;27.101;83.272;112
+Antu;26.057;81.903;83
+Ant;27.443;80.469;74
+Ant;26.462;80.106;23
+#IN;West Bengal
+Anantabati;22.637;88.146;92
+#IR;Ardabil Province
+‘Anbarān;38.487;48.432;58
+Angut;39.044;47.745;26
+Andabīl;37.633;48.547;13
+#IR;Bushehr
+Anārestān;28.031;52.062;34
+Gol Angūn;29.098;51.209;6
+#IR;Chaharmahal and Bakhtiari
+Bāgh Anār-e Mīlās;31.482;50.765;31
+#IR;East Azerbaijan
+Ānā Khātūn;38.153;46.257;83
+Andarāb;37.886;47.518;23
+#IR;Fars
+Bāb Anār;28.975;53.217;71
+Anārak;30.623;52.913;5
+#IR;Gilan Province
+Anbār Sar;37.390;50.092;8
+Anūsh Maḩalleh;37.813;48.922;6
+Anbūh;36.663;49.993;5
+#IR;Golestan
+Anbār Ālūm;37.133;54.620;70
+#IR;Hamadan Province
+Anūch;34.108;48.574;18
+#IR;Ilam Province
+Anjīreh;33.080;47.191;9
+Jāber-e Ansār;32.958;47.435;8
+#IR;Isfahan
+Barf Anbār;33.003;50.194;54
+Anārak;33.311;53.699;19
+#IR;Kerman
+Dowlatābād-e Anşārī;28.931;58.458;28
+#IR;Māzandarān
+Andarvar;36.582;51.735;16
+Anār Marz;36.706;52.852;14
+#IR;Razavi Khorasan
+Kalāteh-ye Andādeh;36.754;57.230;6
+#IR;Tehran
+Andīsheh;35.747;51.277;1161
+#IR;West Azerbaijan
+Anbī;37.516;44.766;13
+Khazīneh Anbār-e Jadīd;37.120;46.036;9
+#IT;Abruzzo
+Ancarano;42.838;13.747;9
+Antrosano;42.064;13.410;9
+Anversa degli Abruzzi;41.995;13.804;3
+#IT;Aosta Valley
+Montan-Angelin-Arensod;45.728;7.276;23
+Challand-Saint-Anselme;45.715;7.735;7
+Antey-Saint-Andrè;45.806;7.587;2
+Antagnod;45.815;7.689;2
+#IT;Apulia
+Andrano;39.985;18.382;33
+Anzano di Puglia;41.122;15.287;9
+Antonelli;40.896;17.235;7
+#IT;Basilicate
+Anzi;40.517;15.925;13
+#IT;Calabria
+Andreotta;39.307;16.218;68
+Anoia Superiore;38.431;16.097;11
+Anoia Inferiore;38.436;16.079;11
+Andali;39.013;16.769;8
+Francavilla Angitola;38.780;16.272;7
+Antonimina;38.273;16.148;5
+Feroleto Antico;38.962;16.388;3
+#IT;Campania
+Anacapri;40.552;14.212;64
+Annunziata;41.121;14.365;36
+Antessano;40.733;14.777;34
+Andretta-Mattinella;40.937;15.325;14
+Montano Antilia;40.163;15.363;8
+#IT;Emilia-Romagna
+Anzola dell'Emilia;44.542;11.205;89
+#IT;Friuli Venezia Giulia
+Anduins;46.233;12.958;2
+Andreis;46.201;12.614;2
+#IT;Lazio
+Anguillara Sabazia;42.079;12.284;141
+Anagni;41.743;13.155;92
+Antrodoco;42.415;13.077;25
+Anitrella-Chiaiamari;41.638;13.548;21
+Andreuzza;42.011;12.684;9
+Anticoli Corrado;42.008;12.990;9
+Antica Colle Piscioso;41.662;13.482;7
+#IT;Liguria
+Andora;43.955;8.141;68
+Marina di Andora;43.954;8.155;50
+#IT;Lombardy
+De Angeli - Monte Rosa;45.474;9.149;214
+Angera;45.776;8.579;47
+Carobbio degli Angeli;45.665;9.829;33
+Antegnate;45.486;9.791;29
+Annone di Brianza;45.802;9.331;22
+Angolo Terme;45.892;10.150;21
+Anzano del Parco;45.770;9.198;16
+Castione Andevenno;46.173;9.800;16
+Annicco;45.243;9.879;15
+Andrate-Molinetto;45.744;9.076;9
+Andalo Valtellino;46.136;9.474;6
+Anfo;45.766;10.494;4
+#IT;Piedmont
+Andorno Cacciorna;45.611;8.056;30
+Andezeno;45.034;7.866;17
+Castello di Annone;44.879;8.317;11
+Antrona Schieranco;46.060;8.115;5
+Bioglio-Portula-Andrè;45.615;8.136;5
+Anzola d'Ossola;45.989;8.345;4
+Antignano;44.845;8.135;4
+Antronapiana;46.061;8.115;4
+Andrate;45.526;7.881;4
+Angrogna;44.844;7.224;0
+#IT;Sardinia
+Anela;40.442;9.057;7
+#IT;Sicily
+Antillo;37.979;15.240;9
+#IT;The Marches
+Le Grazie di Ancona;43.601;13.515;64
+Pinocchio di Ancona;43.590;13.494;34
+Angeli;43.472;13.068;9
+Angeli Stazione;43.481;13.080;5
+Angeli di Mergo;43.465;13.055;5
+#IT;Trentino-Alto Adige
+Rasun Anterselva - Rasen-Antholz;46.779;12.047;27
+Andalo;46.166;11.004;10
+Andriano;46.518;11.231;9
+Anterselva di Mezzo;46.859;12.100;7
+Anterivo;46.278;11.367;2
+#IT;Tuscany
+Antella;43.728;11.322;28
+Anghiari;43.541;12.058;28
+Anchione;43.826;10.758;12
+Coreglia Antelminelli;44.063;10.524;8
+#IT;Umbria
+Santa Maria degli Angeli;43.057;12.575;77
+#IT;Veneto
+Anguillara Veneta;45.142;11.885;29
+Annone Veneto;45.790;12.686;27
+Angiari;45.223;11.277;16
+Anzù;46.009;11.933;6
+Ancignano;45.662;11.630;5
+#JM;Portland Parish
+Port Antonio;18.179;-76.452;144
+#JM;Saint Ann Parish
+Saint Ann’s Bay;18.436;-77.201;137
+#JM;Saint James Parish
+Anchovy;18.410;-77.932;42
+#JM;Saint Mary Parish
+Annotto Bay;18.272;-76.765;55
+#JP;Gifu
+Anpachi;35.335;136.665;144
+#KE;Makueni County
+Mtito Andei;-2.690;38.167;56
+#KG;Batken
+Andarak;39.768;69.464;80
+#KH;Battambang
+Andaeuk Haeb;12.859;102.972;49
+Anlong Run;13.167;103.025;45
+#KH;Kampong Cham
+Khŭm Ângkôr Ban;11.956;105.208;77
+#KH;Kampong Chhnang
+Phumĭ Ândong Snay;12.167;104.669;64
+Anhchanh Rung;12.352;104.426;53
+#KH;Kampong Thom
+Andoung Pou;12.283;105.122;41
+#KH;Kampot
+Andoung Khmaer;10.607;104.174;105
+Angkor Meas;10.769;104.376;71
+Voat Angk Khang Tboung;10.721;104.530;54
+Voat Angk Khang Cheung;10.743;104.518;53
+Ângkôr Chey;10.825;104.651;42
+#KH;Kandal
+Anlong Romiet;11.422;104.803;50
+#KH;Kep
+Angkoul;10.467;104.386;86
+#KH;Koh Kong
+Andoung Tuek;11.184;103.464;17
+#KH;Kratie
+Khsach Andaet;12.252;105.867;33
+#KH;Pailin
+Ou Andoung;12.937;102.562;41
+#KH;Preah Sihanouk
+Andoung Thma;10.670;103.797;68
+#KH;Prey Veng
+Angkor Sar;11.252;105.623;99
+Khŭm Ânsaông;11.129;105.544;76
+Angkor Angk;11.161;105.314;51
+#KH;Pursat
+Anlong Thnaot;12.528;104.200;95
+Anlong Reab;12.279;103.017;52
+#KH;Ratanakiri
+Andoung Meas;13.867;107.297;0
+#KH;Siem Reap
+Angkor Thum;13.483;103.874;0
+Angkor Chum;13.684;103.648;0
+#KH;Stung Treng
+Anlong Phe;13.536;105.609;42
+#KH;Svay Rieng
+Andoung Trabaek;11.580;105.765;59
+Phumĭ Ândong Poŭthĭ;11.360;105.808;50
+#KH;Takeo
+Phumĭ Ângkôr Borei;10.995;104.975;111
+#KH;Tboung Khmum
+Phumĭ Ânhchaeum;11.847;105.714;138
+#KM;Anjouan
+Antsahé;-12.356;44.523;12
+#KR;North Chungcheong
+Annae;36.394;127.660;0
+Annam;36.357;127.673;0
+#KZ;North Kazakhstan
+Andreyevka;54.518;68.277;6
+#LA;Attapu
+Ban Antoum;14.746;107.271;14
+#LC;Anse-la-Raye
+Anse La Raye;13.946;-61.039;13
+#LC;Micoud
+Anse Ger;13.798;-60.916;15
+#LT;Utena
+Anykščiai;55.526;25.103;106
+#LT;Vilnius
+Antakalnis;54.708;25.317;400
+#MA;Beni Mellal-Khenifra
+Anergui;32.069;-5.940;0
+#MD;Anenii Noi
+Anenii Noi;46.878;29.235;89
+#MD;Cahul
+Andruşul de Jos;45.985;28.220;15
+Andruşul de Sus;46.009;28.246;11
+#ME;Andrijevica
+Andrijevica;42.734;19.792;11
+#MG;Alaotra Mangoro
+Antanandava;-19.083;47.950;128
+#MG;Analamanga
+Anjepy;-18.850;47.717;60
+Andramasina;-19.188;47.590;0
+#MG;Analanjirofo
+Antakotako;-15.317;49.800;110
+#MG;Atsimo-Andrefana
+Antanimena;-23.550;44.100;40
+Anakao;-23.667;43.650;30
+#MG;Atsinanana
+Andovoranto;-18.954;49.109;104
+#MG;Sofia
+Antsirabe Afovoany;-15.950;48.967;130
+Analalava;-14.633;47.750;103
+#MG;Upper Matsiatra
+Anandravy;-22.900;47.367;40
+#MG;Vakinankaratra
+Antsampanimahazo;-19.640;47.157;0
+#MK;Mavrovo and Rostuša
+Mavrovi Anovi;41.702;20.757;9
+#ML;Gao
+Ansongo;15.660;0.502;30
+#MM;Sagaing Region
+Kauktaung-anauk;25.715;95.442;6
+#MM;Yangon
+Ananbin;16.913;96.133;84
+#MQ;Martinique
+Sainte-Anne;14.435;-60.881;43
+#MU;
+Anse La Raye;-19.991;57.632;61
+#MU;Pamplemousses
+Morcellement Saint André;-20.072;57.568;62
+#MU;Savanne
+Rivière des Anguilles;-20.493;57.563;99
+#MX;Aguascalientes
+San Antonio;22.228;-102.251;33
+San Antonio de Peñuelas;21.675;-102.297;21
+Las Ánimas;22.091;-102.267;18
+San Antonio de los Horcones;21.996;-102.328;13
+San Antonio de los Ríos;22.161;-102.471;10
+#MX;Baja California
+Lomas de Santa Anita;32.543;-116.651;66
+Santa Anita;32.101;-116.869;13
+Bahía de los Ángeles;28.947;-113.560;6
+#MX;Baja California Sur
+Villa Alberto Andrés Alvarado Arámburo;27.644;-113.385;69
+Santa Anita;23.180;-109.702;7
+#MX;Campeche
+San Antonio Cárdenas;18.615;-92.224;42
+San Antonio Sahcabchén;20.307;-90.138;19
+#MX;Chiapas
+San Andrés Duraznal;17.132;-92.804;30
+San Antonio del Monte;16.760;-92.653;22
+San Antonio Buenavista;16.152;-91.650;19
+Ángel Albino Corzo (Guadalupe);17.126;-93.275;15
+San Antonio Bulujib;16.997;-92.297;12
+San Antonio los Montes;16.210;-91.504;10
+Chuchiltón Anexo Potobtic Dos;16.974;-92.849;9
+San Antonio Tres Picos;17.324;-92.861;9
+San Andrés Puerto Rico;16.699;-92.403;9
+Los Ángeles;16.269;-93.639;9
+San Antonio las Delicias (Pamala);16.885;-91.875;9
+Ángel Albino Corzo;16.023;-91.898;9
+San Antonio Bawitz;16.514;-92.113;8
+San Antonio Zaragoza;16.919;-93.034;8
+San Antonio la Pinada;15.616;-92.322;7
+Nicolás Bravo Dos Anexo Emiliano Zapata;15.335;-92.846;7
+Año de Juárez;17.261;-92.846;7
+Ángel Díaz;15.550;-92.404;6
+Julián Grajales (San Antonio);17.124;-93.262;6
+Los Ángeles;15.021;-92.211;6
+Capitán Luis Ángel Vidal;15.601;-92.628;6
+Los Ángeles;17.044;-92.751;6
+San Antonio Nuevo León;17.159;-92.552;6
+San Antonio Chiquinivaltic;16.240;-91.924;6
+Angel Albino Corzo;17.219;-93.622;5
+El Anonal;15.688;-92.129;5
+San Andrés Carrizal;17.216;-93.143;5
+Santa Anita;17.297;-92.978;5
+San Antonio Porvenir;16.224;-91.691;5
+San Antonio Poyono;17.216;-93.201;5
+San Antonio Chicharras;15.091;-92.242;5
+Caridad San Antonio;16.924;-92.659;5
+#MX;Chihuahua
+Colonia Anáhuac;28.484;-106.745;100
+Colonia Felipe Ángeles;28.386;-105.513;13
+San Andrés;28.547;-106.504;7
+#MX;Coahuila
+San Antonio del Coyote;25.697;-103.284;89
+San Antonio de las Alazanas;25.271;-100.579;24
+#MX;Durango
+Antonio Amaro;24.277;-104.017;35
+Los Ángeles;25.519;-103.562;16
+Los Ángeles;23.945;-104.130;9
+Colonia Anáhuac (Palo Blanco);24.410;-104.611;9
+#MX;Guanajuato
+San Antonio Gallardo;20.628;-100.768;34
+El Recuerdo de Ancón (Xoconoxtle de Arriba);20.638;-101.127;24
+San Antonio el Rico;20.823;-101.373;24
+San Antonio Calichar;20.497;-100.517;19
+San Antonio de Chico;20.628;-101.283;18
+San Antonio de Morales;20.581;-100.910;18
+Los Ángeles;20.554;-100.942;18
+San Antonio Texas;20.986;-101.490;17
+Santa Anita;21.018;-100.334;16
+San Ángel;20.902;-101.919;16
+Colonia Pedro María Anaya;20.526;-100.878;15
+La Angostura;20.278;-101.110;14
+San Andrés Enguaro;20.195;-101.236;14
+Santa Anita;20.470;-100.815;14
+San Antonio Primero;21.094;-100.528;13
+San Antonio de Corrales;20.746;-100.964;12
+San Antonio de los Tepetates;21.045;-101.676;11
+Malagana (San Antonio del Monte);21.047;-101.754;11
+Las Ánimas;20.396;-101.799;11
+San Antonio Eménguaro;20.140;-100.879;11
+San Antonio de Romerillo;20.607;-100.948;10
+San Antonio del Varal;20.923;-100.573;9
+Rancho Nuevo de San Andrés;20.377;-101.284;9
+Los Razos de Ancón;20.676;-101.150;8
+San Antonio Espinoza;20.652;-100.796;8
+San Andrés Calera;20.160;-101.383;8
+Andocutín;19.956;-100.866;8
+San Antonio Cerro Prieto;20.726;-101.649;8
+San Antonio de Aguirre (San Vicente);20.362;-101.726;7
+San Andrés del Cubo;21.448;-101.125;7
+Horta (San Antonio de Horta);20.627;-101.510;7
+Fraccionamiento San Antonio;21.656;-101.466;6
+San Andrés de la Baraña;20.879;-101.347;6
+San Antonio de Aceves;20.903;-101.919;6
+Estancia de San Antonio;21.031;-100.602;6
+San Antonio;21.412;-100.899;5
+#MX;Guerrero
+San Antonio de las Huertas;18.282;-100.518;18
+San Antonio Coyahuacán;17.862;-98.680;17
+Las Ánimas;16.971;-99.319;16
+Santa Anita;17.426;-98.719;14
+San Andrés Playa Encantada (El Podrido);16.692;-99.634;13
+San Ángel;17.482;-99.165;12
+San Antonio;16.801;-99.657;9
+La Angostura;16.877;-99.030;9
+San Andrés de la Cruz;17.256;-100.359;8
+San Antonio de la Gavia;18.113;-100.378;8
+Las Anonitas;18.207;-100.573;8
+Río Florido (Las Ánimas);18.383;-100.702;7
+San Antonio Abad;16.891;-99.080;7
+San Andrés;18.648;-99.611;6
+Las Ánimas;16.658;-99.201;6
+Piedra Ancha;16.587;-98.361;6
+#MX;Hidalgo
+General Felipe Ángeles (Los Ángeles);19.898;-98.926;38
+San Antonio Zaragoza;20.254;-98.998;30
+Rinconada de los Ángeles;20.026;-98.711;27
+San Antonio el Grande;20.457;-98.035;23
+Santiago de Anaya;20.383;-98.964;22
+Unidad Habitacional Antonio Osorio de León (Bojay);20.044;-99.245;21
+Colonia Felipe Ángeles;20.054;-98.419;20
+San Antonio;20.536;-99.719;16
+General Pedro María Anaya;20.155;-99.348;15
+San Andrés;20.053;-99.385;14
+San Antonio el Paso;20.147;-98.616;13
+San Andrés (San Andrés Chichayotla);20.927;-98.563;13
+San Andrés;20.503;-98.096;11
+Colonia General Felipe Ángeles;20.498;-99.195;10
+San Andrés Daboxtha;20.525;-99.064;9
+San Antonio Farías;20.089;-98.394;8
+San Antonio Farías (Colonia Camino Real);20.089;-98.394;8
+San Antonio;19.954;-99.287;8
+Cañada Chica Antigua;20.305;-98.950;8
+San Antonio Oxtoyucan;19.928;-98.670;7
+San Andrés Tianguistengo;20.269;-98.850;7
+San Antonio;20.890;-98.838;7
+San Antonio Tezoquipan;20.473;-99.469;5
+#MX;Jalisco
+Unión de San Antonio;21.127;-102.006;76
+Antonio Escobedo;20.800;-104.017;53
+San Andrés Ixtlán;19.820;-103.470;52
+San Antonio de Rivas;20.350;-102.428;23
+General Andrés Figueroa;20.300;-103.607;22
+San Antonio de los Vázquez;20.817;-103.146;17
+San Andrés;20.924;-104.089;16
+San Antonio de Fernández;20.552;-102.618;13
+San Andrés Cohamiata;22.189;-104.241;13
+San Antonio Puerta de la Vega;20.591;-103.898;11
+Santa María de los Ángeles;22.174;-103.225;10
+Lomas de Santa Anita (Colinas de Santa Anita);20.501;-103.494;7
+San Antonio;19.967;-103.708;7
+San Andrés;20.338;-102.747;7
+San Antonio;19.795;-103.887;7
+La Palma (La Angostura);20.570;-102.423;7
+San Antonio de Buenavista;21.496;-101.876;6
+San Antonio de la Garza;21.195;-102.093;5
+#MX;Mexico City
+San Andrés Mixquic;19.225;-98.964;133
+#MX;Michoacán
+Antúnez (Morelos);19.013;-102.204;90
+Antúnez;19.016;-102.206;86
+Angahuan;19.548;-102.225;58
+Angamacutiro de la Unión;20.151;-101.710;50
+Mineral de Angangueo;19.621;-100.284;46
+San Antonio;19.667;-101.268;39
+San Antonio Villalongín;19.533;-100.753;26
+Colonia las Malvinas (Colonia Antorcha);19.878;-102.226;24
+San Andrés Ziróndaro;19.670;-101.633;23
+San Andrés Coru;19.467;-101.944;22
+Colonia Antorcha Campesina (Santa Rosa);19.680;-100.526;18
+Santa María de los Ángeles;19.786;-100.199;17
+Héroes de Chapultepec (Rodeo de San Antonio);20.311;-101.502;17
+San Antonio Guaracha;19.946;-102.557;16
+La Angostura;20.196;-102.442;15
+Gildardo Magaña (Los Ángeles);19.549;-102.459;15
+Ansihuacuaro;20.201;-101.806;12
+San Antonio Tariácuri;19.880;-101.749;11
+San Antonio la Labor;19.029;-102.302;11
+San Antonio Molinos;20.077;-100.214;10
+San Antonio Corrales (Nuevo Coronillas);19.774;-101.045;9
+Rincón de San Andrés;20.066;-102.749;7
+San Antonio Primera Fracción;19.746;-100.357;7
+Angao;18.677;-100.786;6
+El Soldado Anónimo;19.600;-100.345;6
+San Antonio Parangare;19.646;-101.293;6
+Las Anonas;19.486;-100.505;6
+San Andrés Coapa;19.498;-101.383;5
+San Antonio Carupo;20.008;-101.911;5
+#MX;Morelos
+Anenecuilco;18.779;-98.986;112
+San Andrés de la Cal;18.957;-99.114;14
+Cuauhtempan (San Andrés Cuauhtempan);18.975;-98.946;13
+San Antonio Chiverías;18.652;-99.221;13
+Colonia Ángel Bocanegra (Adolfo López Mateos);18.926;-99.030;12
+#MX;México
+San Antonio la Isla;19.164;-99.567;125
+San Antonio Buenavista;19.261;-99.712;59
+San Andrés Ocotlán;19.193;-99.586;54
+San Antonio Enchisi;19.755;-99.817;49
+San Antonio de las Huertas;19.562;-99.971;35
+San Andrés Tlalamac;18.967;-98.808;35
+Santiago Analco;19.331;-99.452;34
+San Antonio Zoyatzingo;19.091;-98.784;28
+San Antonio Bonixi;19.492;-99.725;28
+Detiña (San Antonio Detiña);19.970;-99.884;25
+San Andrés del Pedregal;19.581;-99.868;21
+San Antonio Tlaltecahuacán;19.158;-98.769;18
+San Andrés Tepetitlán;18.898;-99.920;18
+Colonia Agrícola Analco;19.350;-99.475;17
+San Andrés Ocotepec;18.904;-100.047;17
+San Andrés Metla;19.217;-98.842;16
+San Luis Anáhuac (Toriles);19.797;-99.400;16
+Primera de Analco;18.902;-99.776;16
+San Andrés Nicolás Bravo;18.768;-99.465;15
+San Antonio Solís;20.000;-100.086;14
+San Antonio de la Laguna;19.300;-100.074;14
+San Antonio de las Palmas;19.718;-98.856;14
+San Antonio del Rosario;18.400;-100.309;14
+San Antonio Xahuento;19.692;-99.107;12
+Colonia Arboledas (San Andrés);19.203;-99.581;12
+San Andrés de los Gama;19.037;-99.973;12
+San Antonio Nixini;19.675;-99.685;12
+San Andrés de las Peras;19.556;-98.791;12
+San Antonio el Llanito;19.277;-99.495;11
+San Antonio del Puente;19.418;-99.618;10
+Piedras Anchas (Primera del Monte);18.980;-99.782;10
+San Andrés Timilpan;19.876;-99.734;10
+San Antonio Mextepec;19.655;-99.949;10
+San Antonio Yondejé (Yondejé);19.833;-99.744;10
+San Antonio Albarranes;19.118;-99.936;10
+Pueblo Nuevo de los Ángeles;19.776;-100.008;10
+San Antonio de los Remedios;19.638;-99.867;9
+Rincón de San Andrés;19.032;-99.964;9
+Segunda de Analco (La Presa);18.926;-99.775;9
+San Antonio Arroyo Zarco;20.088;-99.734;9
+San Antonio Guadalupe;18.904;-99.604;8
+San Miguel Hojas Anchas;19.294;-99.841;8
+San Antonio Buenavista;19.351;-99.904;8
+San Antonio Agua Bendita;19.002;-99.624;8
+El Picacho (San Antonio el Picacho);19.018;-99.470;8
+Antlantlacpac;19.125;-99.431;7
+San Antonio Pueblo;20.117;-99.918;7
+San Antonio Hidalgo (Ranchería de San Antonio);19.316;-100.102;7
+Besana Ancha;19.306;-99.765;7
+San Antonio Pachuquilla;18.884;-99.839;6
+San Antonio Coayuca;19.853;-98.805;6
+San Antonio el Viejo;20.210;-99.821;6
+San Antonio;19.415;-99.511;6
+Barrio San Antonio;19.736;-98.756;6
+San Antonio Atotonilco;19.464;-99.778;5
+#MX;Nayarit
+San Andrés;21.913;-105.571;9
+San Andrés;21.606;-104.893;6
+San Andrés Milpillas;22.862;-105.119;6
+#MX;Nuevo León
+San Antonio;25.639;-100.058;24
+#MX;Oaxaca
+San Antonino Castillo Velasco;16.801;-96.683;54
+San Andrés Huayápam;17.103;-96.665;43
+San Andrés Huaxpaltepec;16.330;-97.916;41
+Ánimas Trujano;16.989;-96.714;35
+Puerto Ángel;15.669;-96.492;26
+San Antonio Tepetlapa;16.543;-98.066;26
+San Andrés Hidalgo;18.137;-96.806;20
+San Andrés Zautla;17.187;-96.864;19
+San Antonio las Palmas;17.672;-96.091;16
+San Antonio Huitepec;16.929;-97.147;16
+San Andrés Teotilalpam;17.954;-96.656;14
+San Andrés Paxtlán;16.216;-96.508;12
+Los Ángeles;17.395;-95.165;11
+San Andrés Chicahuaxtla;17.157;-97.837;11
+San Antonio Arrazola;17.040;-96.790;11
+San Antonio Ocotlán;16.649;-98.166;11
+San Andrés Ixtlahuaca;17.071;-96.826;10
+San Andrés Dinicuiti;17.688;-97.727;10
+San Andrés Lovene;16.040;-96.203;10
+San Andrés Sabinillo;17.741;-98.032;10
+San Antonio Yodonduza Monteverde;17.502;-97.730;8
+San Andrés Copala;15.999;-97.145;8
+San Antonio;15.716;-96.582;8
+San Andrés Zabache;16.600;-96.858;7
+San Andrés Yutatío;17.608;-97.894;7
+San Antonio Cuajimoloyas;17.119;-96.452;7
+Paso Ancho;15.843;-96.316;7
+Las Ánimas;16.623;-96.032;7
+San Andrés Solaga;17.271;-96.237;7
+Los Ángeles;17.163;-97.801;6
+San Andrés Yatuni;17.251;-96.404;6
+San Andrés Sinaxtla;17.469;-97.283;6
+San Antonio de León;17.697;-97.735;6
+La Soledad Piedra Ancha;18.045;-96.704;6
+San Andrés Tepetlapa;17.666;-98.392;5
+San Andrés Yaá;17.293;-96.153;4
+San Antonio Nanahuatípam;18.134;-97.124;0
+#MX;Puebla
+San Andrés Azumiatla;18.904;-98.253;85
+San Andrés Calpan;19.104;-98.462;72
+San Antonio Mihuacán;19.153;-98.305;68
+San Andrés Hueyacatitla;19.256;-98.536;45
+San Antonio Atotonilco;19.375;-98.466;42
+San Antonio Portezuelo;18.999;-97.714;35
+San Andrés Payuca;19.526;-97.618;34
+San Andrés Cacaloapan;18.584;-97.587;33
+San Antonio Tlatenco;19.173;-98.500;31
+San Antonio Alpanocan;18.877;-98.711;28
+Analco de Ponciano Arriaga (Santa Cruz Analco);19.264;-98.500;25
+San Andrés;19.790;-97.339;23
+San Antonio Cañada;18.516;-97.294;22
+Los Ángeles Tetela;18.890;-98.167;22
+San Antonio Soledad;18.784;-97.407;20
+San Antonio Tecolco;18.852;-97.778;20
+San Antonio Juárez;18.794;-97.990;19
+San Antonio la Portilla;18.796;-97.763;19
+San Pablo Anicano;18.124;-98.085;19
+San Antonio Tlacamilco;19.063;-97.930;18
+San Antonio Virreyes;19.410;-97.637;16
+San Antonio;19.756;-97.357;15
+San Miguel Analco;19.181;-98.339;15
+San Antonio Matlahuacales;19.755;-98.082;12
+San Antonio Ocopetlatlán;20.247;-97.946;11
+San Antonio;19.271;-97.187;11
+San Andrés Yahuitlalpan;19.673;-97.727;10
+Analco;19.818;-97.400;9
+San Antonio Chiltepec;18.006;-98.178;8
+San Antonio;20.112;-97.483;7
+San Antonio Taltzintán;19.909;-97.732;7
+San Andrés Mimiahuapan;18.688;-97.887;7
+San Nicolás (Animazco);19.842;-97.447;7
+Antonio M. Quirazco;20.563;-97.601;7
+Antiguo Caporalco;18.540;-97.162;7
+San Antonio de Abajo;18.887;-97.362;6
+Analco;18.734;-98.175;5
+San Antonio Arenillas;18.950;-98.177;5
+San Antonio Metzonapa;20.052;-97.380;5
+#MX;Querétaro
+Colonia los Ángeles;20.535;-100.488;43
+San Antonio de la Cal;20.767;-99.938;27
+San Antonio la Galera;20.524;-100.239;10
+San Antonio la D;20.421;-100.163;7
+#MX;Quintana Roo
+San Angel;21.235;-87.432;10
+#MX;San Luis Potosí
+San Antonio;22.056;-101.177;9
+Antiguo Tamuín;21.991;-98.766;9
+San Antonio Huichimal;21.939;-99.106;8
+Tanque de los Ángeles;22.394;-99.923;8
+San Antonio;21.621;-98.903;6
+San Antonio Huitzquilico (Barrio Centro);21.477;-98.999;6
+Fracción la Angostura Norte;22.210;-101.004;6
+San Antonio;21.341;-98.809;5
+#MX;Sinaloa
+General Ángel Flores (La Palma);24.819;-107.657;98
+Fraccionamiento los Ángeles;23.188;-106.330;63
+Angostura;25.366;-108.161;51
+Los Ángeles;25.602;-108.481;42
+Felipe Ángeles;25.868;-109.041;14
+La Noria de San Antonio;23.507;-106.314;12
+La Palmita y Anexos (La Presita);24.909;-107.452;12
+El Huitussi y Anexos (El Huitussito);25.644;-108.692;9
+Antonio Rosales;25.902;-108.944;9
+San Antonio;25.544;-108.553;6
+Las Colonias (Colonia Ángel Flores);25.407;-108.358;5
+#MX;Sonora
+Antonio Rosales;27.351;-109.853;23
+Antonio Rosales;28.077;-110.612;10
+San Antonio;26.760;-109.600;7
+#MX;Tabasco
+Anacleto Canabal 2da. Sección;17.976;-93.024;52
+Anacleto Canabal 3ra. Sección;18.018;-92.990;26
+Andrés Quintana Roo;17.708;-93.011;11
+Anta;18.109;-93.135;8
+#MX;Tamaulipas
+Anáhuac;25.777;-97.776;36
+Antiguo Morelos;22.549;-99.081;31
+San Antonio Rayón;22.420;-98.416;14
+Los Ángeles;26.382;-98.989;8
+Felipe Ángeles;23.391;-99.755;7
+#MX;Tlaxcala
+San Andrés Ahuashuatepec;19.378;-98.107;101
+Santa Anita Huiloac;19.388;-98.144;72
+Apetatitlán Antonio Carbajal;19.336;-98.179;70
+San Antonio Tecoac;19.330;-98.326;9
+#MX;Veracruz
+Anahuac;22.203;-97.855;141
+Ángel R. Cabada;18.596;-95.446;120
+Antón Lizardo;19.060;-95.993;60
+Antonio J Bermúdez;22.150;-98.159;15
+San Antonio Xoquitla;19.341;-97.165;14
+El Anono;21.255;-97.656;12
+Loma Angosta;18.782;-96.671;11
+La Antigua;19.322;-96.321;10
+San Antonio Fraternidad;18.845;-96.841;9
+San Antonio Hidalgo;19.542;-96.972;9
+San Ángel;18.115;-95.123;9
+Felipe Ángeles;17.310;-93.839;8
+Ranchito de las Ánimas;19.521;-96.649;8
+Angostura;17.857;-95.291;7
+San Antonio de la Huerta;18.379;-95.432;7
+Fuerte de Anaya;20.297;-96.967;7
+Carolino Anaya (Espina Blanca);19.556;-96.967;7
+Las Ánimas;17.915;-94.569;7
+Angostillo;19.217;-96.542;7
+San Andrés Tenejapan;18.789;-97.094;7
+San Andrés Chamilpa;18.092;-94.854;7
+Colonia Cardenista Antonio Luna;19.136;-96.227;6
+Cahuapan (Anexo Niños Héroes);17.453;-94.552;6
+Unidad Antorchista;19.138;-96.236;6
+Anclón y Arenal;20.436;-97.117;6
+San Antonio Paso del Toro;19.583;-96.838;5
+Anayal Número Uno;20.136;-97.551;5
+#MX;Yucatán
+San Antonio Tedzidz;20.835;-89.975;12
+San Antonio Chum;20.879;-89.859;9
+San Antonio Tehuitz;20.900;-89.520;7
+San Antonio Tzacalá;20.750;-89.654;6
+San Antonio Millet;20.973;-89.398;6
+#MX;Zacatecas
+San Antonio del Cipres;22.939;-102.487;33
+Estancia de Ánimas;22.491;-101.993;26
+Noria de Ángeles;22.443;-101.909;17
+Santa María de los Ángeles;22.284;-101.865;13
+Colonia Felipe Ángeles;22.546;-102.793;10
+San Antonio de Padua;22.572;-103.848;9
+San Andrés;22.411;-101.594;6
+Emiliano Zapata (San Antonio del Burro);23.579;-102.161;5
+Colonia Santa Anita;23.229;-102.767;5
+#MY;Johor
+FELDA Taib Andak;1.734;103.645;31
+#MY;Sarawak
+Lubok Antu;1.042;111.834;95
+#NC;South Province
+Anse-Vata;-22.300;166.443;37
+#NG;Anambra
+Anaku;6.469;6.929;0
+#NG;Kogi State
+Ankpa;7.402;7.632;146
+#NG;Plateau State
+Angware;9.991;9.108;0
+#NG;Zamfara State
+Anka;12.113;5.927;116
+#NI;Nueva Segovia Department
+Ciudad Antigua;13.641;-86.308;18
+#NL;Drenthe
+Angelslo;52.781;6.926;78
+Annen;53.057;6.719;34
+#NL;Friesland
+Sint Annaparochie;53.276;5.657;50
+#NL;Gelderland
+Anklaar;52.231;5.985;39
+Andelst;51.908;5.729;30
+Angeren;51.916;5.958;23
+Angerlo;51.996;6.135;11
+#NL;North Brabant
+Sint Anthonis;51.627;5.882;33
+Andel;51.783;5.058;25
+#NL;North Holland
+Anna Paulowna;52.861;4.836;88
+Andijk;52.747;5.222;74
+Anjeliersbuurt-Zuid;52.377;4.882;29
+Anjeliersbuurt-Noord;52.379;4.884;21
+Ankeveen;52.265;5.099;15
+Ankeveense Rade;52.259;5.102;11
+#NO;Akershus
+Åneby;60.089;10.870;14
+#NO;Møre og Romsdal
+Åndalsnes;62.567;7.687;24
+#NO;Nordland
+Andenes;69.314;16.119;27
+#NO;Troms
+Andselv;69.066;18.516;7
+#NR;Anabar District
+Anabar;-0.508;166.953;4
+#NR;Anibare District
+Anibare;-0.528;166.952;4
+#NZ;Otago
+Andersons Bay;-45.896;170.531;25
+#NZ;Southland
+Te Anau;-45.417;167.717;29
+#OM;Dhofar
+Anjartī;17.095;54.196;86
+#OM;Southeastern Governorate
+An Najdah;20.850;58.718;17
+#PA;Chiriquí Province
+San Andrés;8.602;-82.724;12
+Los Anastacios;8.530;-82.423;11
+Angostura de Cochea Arriba;8.541;-82.376;6
+Los Ángeles;8.526;-82.203;2
+#PA;Coclé
+Antón;8.397;-80.265;69
+#PA;Los Santos Province
+Los Ángeles;7.885;-80.355;3
+#PA;Panamá
+San Antonio;9.173;-79.547;14
+#PA;Veraguas Province
+San Antonio;8.072;-80.930;0
+#PE;Ancash
+Anta;-9.357;-77.598;6
+Anra;-9.235;-76.926;4
+#PE;Apurímac Department
+Ancobamba;-14.036;-73.100;6
+Andarapa;-13.526;-73.366;4
+San Antonio;-14.170;-72.623;3
+Antabamba;-14.361;-72.876;0
+#PE;Arequipa
+Andaray;-15.797;-72.861;4
+Andahua;-15.499;-72.357;0
+#PE;Ayacucho
+Aniso;-14.807;-73.282;2
+Andamarca;-14.387;-73.961;0
+Anchihuay;-12.864;-73.583;0
+#PE;Cajamarca Department
+Anguía;-6.342;-78.605;3
+San Andrés de Cutervo;-6.238;-78.713;0
+Andabamba;-6.663;-78.817;0
+#PE;Cuzco Department
+Anta;-13.471;-72.148;59
+Anchayaque;-14.619;-72.065;5
+Antapallpa;-14.130;-71.718;5
+Andahuaylillas;-13.672;-71.679;0
+Ancahuasi;-13.457;-72.300;0
+#PE;Huancavelica
+Andabamba;-12.695;-74.624;9
+Anta;-12.271;-74.963;7
+Antaparco;-13.076;-74.412;6
+Anta;-12.812;-74.639;5
+Andaymarca;-12.315;-74.635;3
+Anchonga;-12.913;-74.691;3
+San Antonio de Cusicancha;-13.503;-75.294;0
+Puerto San Antonio;-12.216;-74.490;0
+#PE;Huánuco Department
+Andabamba;-10.007;-76.244;9
+Angasmarca;-10.242;-76.231;8
+Ancomarca;-9.987;-76.065;6
+#PE;Ica
+San Antonio;-14.283;-75.652;5
+San Andrés;-13.729;-76.221;0
+#PE;Junin
+San José de Andaychagua;-11.751;-76.012;7
+San Antonio de Cheni;-11.271;-73.695;7
+Andas;-11.626;-75.109;5
+Andamarca;-11.728;-74.802;4
+San Antonio de Ocopa;-11.836;-75.291;2
+#PE;La Libertad
+Angasmarca;-8.133;-78.067;0
+#PE;Lambayeque
+Annape;-6.523;-80.002;7
+Manuel Antonio Mesones Muro;-6.644;-79.738;0
+#PE;Lima region
+Andajes;-10.793;-76.909;6
+Santa Cruz de Andamarca;-11.195;-76.634;4
+#PE;Loreto
+San Antonio del Estrecho;-2.450;-72.669;80
+San António;-3.811;-71.571;8
+Nuevo Andoas;-2.808;-76.455;6
+#PE;Pasco
+Paragsha- San Andres - Jose Carlos Mariategui;-10.671;-76.271;63
+San Antonio de Rancas;-10.687;-76.249;0
+#PE;Puno
+San Antonio de Esquilache;-16.102;-70.286;0
+Antauta;-14.300;-70.292;0
+Ananea;-14.679;-69.535;0
+Anapia;-16.314;-68.853;0
+#PE;San Martín Department
+Angaiza;-5.819;-77.388;8
+Los Angeles;-5.937;-77.013;7
+San Antonio;-6.367;-76.350;0
+#PF;Leeward Islands
+Anau;-16.501;-151.721;14
+#PG;East Sepik Province
+Angoram Village;-4.052;144.073;0
+#PH;Autonomous Region in Muslim Mindanao
+Anuling;6.036;121.007;100
+Andalan;5.959;121.390;26
+#PH;Bicol Region
+Antipolo;13.529;123.162;50
+San Antonio;13.371;123.420;44
+Anuling;13.209;123.676;27
+Antipolo;13.393;123.523;23
+San Andres;13.261;123.779;22
+San Andres;13.600;124.100;0
+#PH;Cagayan Valley
+Angadanan;16.755;121.748;45
+Antagan Segunda;17.283;121.872;41
+San Antonio;17.273;121.791;28
+San Antonio;16.350;121.109;25
+#PH;Calabarzon
+San Andres;14.050;121.217;55
+San Andres;13.323;122.678;52
+Anuling;14.124;120.892;39
+San Antonio;14.200;121.500;29
+San Andres;14.004;121.151;29
+San Antonio;13.897;121.290;23
+#PH;Caraga
+Los Angeles;9.012;125.608;41
+Anticala;9.004;125.645;32
+#PH;Central Luzon
+San Anton;15.348;120.920;49
+Anao;15.142;120.691;47
+Antipolo;15.618;121.190;35
+San Andres;15.719;120.778;33
+San Antonio;14.967;120.612;26
+San Antonio;15.286;120.672;26
+San Antonio;15.153;120.688;23
+Anao;15.729;120.625;0
+#PH;Central Visayas
+Anonang;11.000;124.033;57
+Antipolo;11.167;123.950;45
+Anopog;10.250;123.250;27
+Antequera;9.781;123.899;0
+Anda;9.746;124.577;0
+#PH;Cordillera
+Angad;17.585;120.626;27
+San Antonio;17.630;120.604;11
+Anaba;16.915;121.150;7
+#PH;Davao Region
+Andop;7.861;125.754;91
+Andili;7.462;125.970;44
+Anibongan;7.393;125.719;25
+San Antonio;7.120;125.740;24
+#PH;Eastern Visayas
+Anahawan;10.343;124.878;26
+San Antonio;11.277;125.011;23
+Anito;12.450;125.289;21
+San Antonio;12.413;124.279;0
+Anahawan;10.277;125.263;0
+#PH;Ilocos
+Anda;16.289;119.950;32
+Anambongan;15.866;120.389;25
+Angatel;15.806;120.343;24
+Anulid;15.826;120.488;22
+#PH;Mimaropa
+Anilao;12.714;121.512;27
+#PH;Northern Mindanao
+Anakan;8.848;125.151;38
+Ani-e;8.614;124.871;33
+#PH;Western Visayas
+Antipolo;10.357;122.965;74
+Andres Bonifacio;10.917;123.250;65
+Anoring;11.250;123.033;29
+San Antonio;10.800;122.450;26
+Santa Angel;11.307;122.641;23
+Anini-y;10.431;121.927;0
+Anilao;10.978;122.752;0
+#PL;Lublin
+Annopol;50.886;21.857;27
+#PL;Mazovia
+Andrzejewo;52.831;22.203;9
+#PL;Pomerania
+Aniołki;54.359;18.633;42
+#PL;Łódź Voivodeship
+Andrespol;51.728;19.642;38
+#PR;Aguadilla
+San Antonio;18.492;-67.099;23
+#PR;Arecibo
+Animas;18.445;-66.635;14
+#PR;Añasco
+Añasco;18.283;-67.140;61
+#PR;Dorado
+San Antonio;18.449;-66.303;65
+#PR;Guánica
+Maria Antonia;17.978;-66.889;15
+#PR;Humacao
+Antón Ruiz;18.185;-65.808;18
+#PR;Quebradillas
+San Antonio;18.440;-66.931;12
+#PS;Gaza Strip
+An Naşr;31.281;34.303;62
+An Nazlah;31.533;34.483;23
+#PS;West Bank
+‘Anātā;31.809;35.259;119
+‘Anabtā;32.308;35.117;71
+Bayt ‘Anān;31.851;35.112;39
+‘Anīn;32.503;35.167;36
+‘Anzah;32.359;35.220;19
+An Naşşārīyah;32.236;35.387;16
+An Nāqūrah;32.265;35.201;15
+An Nazlah ash Sharqīyah;32.411;35.109;15
+An Nuway‘imah;31.892;35.435;12
+An Nabī Ilyās;32.185;35.018;12
+An Nazlah al Gharbīyah;32.403;35.085;9
+An Nabī Şāliḩ;32.016;35.124;5
+#PT;Aveiro
+Anadia;40.438;-8.434;0
+#PT;Azores
+Angra do Heroísmo;38.654;-27.218;120
+Angústias;38.525;-28.631;24
+Santo Antão;38.550;-27.800;7
+#PT;Bragança
+Carrazeda de Anciães;41.242;-7.307;64
+#PT;Coimbra
+Antanhol;40.168;-8.463;51
+Ançã;40.272;-8.521;26
+#PT;Faro
+Vila Real de Santo António;37.195;-7.418;116
+#PT;Leiria
+Ansião;39.912;-8.436;14
+#PT;Lisbon
+Beato António;38.733;-9.103;127
+Anjos;38.726;-9.135;94
+Santo Antão do Tojal;38.852;-9.140;42
+#PT;Portalegre
+Santo André;39.055;-8.244;112
+#PT;Porto
+Anta;41.266;-8.628;110
+Angeiras;41.267;-8.711;50
+#PT;Setúbal
+Santo António da Charneca;38.626;-9.030;111
+Santo André;38.061;-8.782;106
+Quinta do Anjo;38.568;-8.942;91
+Quinta de Santo António;38.653;-9.235;52
+#PT;Viana do Castelo
+Vila Praia de Âncora;41.811;-8.853;50
+#PW;Angaur
+Angaur State;6.906;134.130;2
+#PY;Itapúa
+Carlos Antonio López;-26.399;-54.757;15
+#PY;San Pedro Department
+Antequera;-24.085;-57.202;27
+#QA;Baladiyat ad Dawhah
+An Najmah;25.267;51.543;437
+#RE;Reunion
+Saint-André;-20.963;55.650;572
+#RO;Arad County
+Andrei Șaguna;46.288;21.392;18
+#RO;Arges
+Aninoasa;45.183;24.933;33
+#RO;Bistrița-Năsăud County
+Anieș;47.413;24.769;16
+#RO;Caraș-Severin County
+Anina;45.079;21.857;87
+#RO;Covasna County
+Angheluș;45.879;25.887;7
+#RO;Dâmbovița County
+Aninoasa;44.967;25.433;59
+#RO;Gorj County
+Aninoasa;44.750;23.483;43
+Andreești;44.789;23.551;10
+Aninișu din Vale;45.174;23.609;6
+#RO;Hunedoara County
+Aninoasa;45.409;23.315;50
+#RO;Ialomița County
+Andrăşeşti;44.567;27.133;23
+#RO;Iași County
+Andrieşeni;47.533;27.283;45
+#RO;Mehedinți County
+Valea Anilor;44.365;22.923;7
+#RO;Prahova
+Valea Anei;45.307;26.196;5
+#RO;Satu Mare County
+Andrid;47.517;22.350;26
+#RO;Vrancea
+Andreiaşu de Jos;45.750;26.833;20
+Anghelești;46.079;27.065;12
+#RU;Altai Krai
+Anton’yevka;51.996;83.974;15
+Antipino;53.300;85.833;9
+#RU;Belgorod Oblast
+Annovka;50.772;37.452;7
+#RU;Dagestan
+Ansalta;42.689;46.118;57
+Andi;42.784;46.262;53
+Anchik;42.611;46.281;8
+#RU;Kabardino-Balkariya Republic
+Anzorey;43.356;43.941;0
+#RU;Khanty-Mansia
+Andra;62.515;65.888;20
+#RU;Kostroma Oblast
+Antropovo;58.400;43.008;37
+#RU;Krasnodar Krai
+Anapskaya;44.897;37.386;140
+Anastasiyevskaya;45.216;37.893;112
+#RU;Leningradskaya Oblast'
+Annino;59.771;30.056;33
+#RU;Moscow
+Annino;55.583;37.600;300
+#RU;Moscow Oblast
+Andreyevka;55.980;37.135;84
+#RU;Primorye
+Anuchino;43.964;133.057;47
+Andreyevka;42.646;131.132;7
+#RU;Rostov
+Anastasiyevka;47.561;38.528;17
+#RU;Sakhalin Oblast
+Aniva;46.716;142.532;80
+#RU;Stavropol Kray
+Andzhiyevskiy;44.239;43.086;68
+#RU;Tver Oblast
+Andreapol’;56.651;32.264;92
+#RU;Tyumen Oblast
+Antipino;57.107;65.758;51
+#RU;Vladimir Oblast
+Andreyevo;55.947;41.151;52
+Anopino;55.698;40.667;20
+#RU;Volgograd Oblast
+Antipovka;49.830;45.312;30
+#SC;Anse Boileau
+Anse Boileau;-4.717;55.483;42
+#SC;Anse Royale
+Anse Royale;-4.733;55.517;38
+#SC;Anse-aux-Pins
+Anse aux Pins;-4.686;55.522;47
+#SC;Baie Sainte Anne
+Baie Sainte Anne;-4.320;55.753;51
+#SE;Jönköping
+Anderstorp;57.283;13.633;51
+Aneby;57.839;14.810;35
+Anneberg;57.723;14.806;8
+#SE;Kalmar
+Ankarsrum;57.699;16.334;12
+#SE;Norrbotten
+Antnäs;65.555;21.836;9
+Ånäset;65.450;20.883;6
+#SE;Skåne
+Anderslöv;55.438;13.320;20
+#SE;Uppsala
+Anneberg;60.242;18.417;14
+#SE;Västerbotten
+Ånäset;64.267;21.050;6
+#SE;Västernorrland
+Ånge;62.525;15.659;29
+Ankarsvik;62.370;17.412;10
+#SE;Västmanland
+Annelund;60.000;16.033;5
+#SE;Västra Götaland
+Anderstorp;58.883;14.283;50
+Andalen;57.700;11.761;19
+Annelund;57.988;13.075;12
+Angered;57.786;12.099;11
+#SI;Municipality of Ankaran
+Ankaran;45.579;13.736;33
+#SI;Municipality of Polzela
+Andraž nad Polzelo;46.325;15.092;8
+#SI;Urban Municipality of Koper
+Sveti Anton;45.526;13.832;17
+#SK;Banská Bystrica Region
+Svätý Anton;48.419;18.940;13
+#SK;Nitra Region
+Andovce;47.993;18.105;18
+#ST;Príncipe
+Santo António;1.639;7.420;12
+#ST;São Tomé Island
+São João dos Angolares;0.134;6.649;0
+#SV;La Union
+Anamorós;13.741;-87.874;27
+#SV;Sonsonate Department
+San Antonio del Monte;13.716;-89.738;91
+#SY;Homs
+An Nāşirah;34.788;36.286;0
+#SY;Rif-dimashq
+An Nashābīyah;33.511;36.486;0
+#SY;Tartus
+Al ‘Annāzah;35.195;36.066;0
+#TH;Ang Thong
+Ang Thong;14.588;100.453;137
+#TH;Bangkok
+Anusawari;13.895;100.614;946
+#TR;Bartın
+Anonu;41.612;32.191;7
+#TR;Diyarbakır Province
+Anıl;38.398;40.339;15
+#TR;Hatay
+Anayazı;36.321;36.191;24
+#TR;Isparta
+Anamas;37.767;30.800;30
+#TR;Istanbul
+Anadoluhisarı;41.087;29.071;26
+Anadolukavağı;41.174;29.089;15
+#TR;Kahramanmaraş
+Andırın;37.578;36.355;87
+#TR;Şırnak
+Andaç;37.355;43.262;22
+#UA;Cherkasy
+Antypivka;49.722;32.065;9
+#UA;Chernivtsi
+Anadoly;48.482;26.529;9
+#UA;Crimea
+Andrusovo;44.892;34.179;9
+#UA;Donetsk
+Andriyivka;47.460;37.655;26
+Andriyivka;48.617;37.287;10
+Andriyivka-Klevtsove;48.049;36.590;7
+#UA;Kharkiv
+Andriyivka;49.535;36.626;97
+#UA;Kherson
+Antonivka;46.677;32.731;128
+Antonivka;46.143;32.952;20
+#UA;Khmelnytskyi
+Antoniny;49.809;26.870;22
+#UA;Kirovohrad
+Velyka Andrusivka;49.058;32.947;16
+#UA;Kyiv City
+Antyfiyivka;50.486;30.470;100
+#UA;Mykolaiv
+Anatolivka;46.814;31.211;9
+Antonivka;47.523;32.087;6
+#UA;Odesa
+Ananyiv;47.720;29.957;78
+Andriyevo-Ivanivka;47.503;30.462;17
+Andriivka;46.221;30.085;12
+Antonivka;47.547;29.616;8
+Antonyuky;47.442;30.709;7
+Anatolivka;47.224;30.536;6
+Andriiashivka;47.920;29.695;5
+#UA;Poltava
+Andriivka;49.546;34.253;6
+Andriivka;49.371;34.883;6
+Andriivka;49.187;34.587;6
+#UA;Rivne Oblast
+Antonivka;51.315;26.302;0
+#UA;Sevastopol City
+Andriyivka;44.817;33.563;15
+#UA;Sumy
+Andriiashivka;50.571;33.362;0
+#UA;Ternopil
+Anhelivka;49.547;25.826;6
+#UA;Zakarpattia
+Antalovtsi;48.626;22.516;11
+#UA;Zaporizhzhia
+Andriyivka;47.094;36.589;28
+Andrivka;46.897;36.613;14
+#UA;Zhytomyr Oblast
+Andrushivka;50.019;29.019;85
+Andriievychi;50.734;27.886;8
+Andrushky;49.880;29.344;0
+#US;Alabama
+Andalusia;31.308;-86.482;91
+Washington Street Courthouse Annex;34.803;-86.973;0
+#US;Alaska
+Anchor Point;59.777;-151.831;19
+Aniak;61.578;-159.522;5
+#US;Arizona
+Anthem;33.860;-112.112;217
+#US;California
+San Anselmo;37.975;-122.562;127
+Lake Los Angeles;34.612;-117.828;123
+Anderson;40.448;-122.298;102
+San Antonio Heights;34.156;-117.656;34
+Angwin;38.576;-122.450;31
+Anza;33.555;-116.674;30
+San Andreas;38.196;-120.680;28
+Angels Camp;38.068;-120.540;27
+#US;Colorado
+Las Animas;38.067;-103.223;22
+Antonito;37.079;-106.009;8
+#US;District of Columbia
+Anacostia;38.867;-76.984;118
+#US;Florida
+North Andrews Gardens;26.191;-80.144;101
+Andover;25.968;-80.213;99
+Anna Maria;27.531;-82.733;17
+San Antonio;28.336;-82.275;13
+Andrews;29.533;-82.882;8
+#US;Hawaii
+Iwilei-Anuenue;21.315;-157.873;25
+Anahola;22.142;-159.314;22
+#US;Idaho
+Saint Anthony;43.966;-111.682;35
+#US;Illinois
+Antioch;42.477;-88.096;143
+Anna;37.460;-89.247;43
+Saint Anne;41.025;-87.714;13
+Andalusia;41.439;-90.718;12
+Annawan;41.397;-89.905;9
+Andover;41.294;-90.292;6
+#US;Indiana
+Angola;41.635;-84.999;86
+Andrews;40.863;-85.602;11
+#US;Iowa
+Anamosa;42.108;-91.285;55
+Saint Ansgar;43.378;-92.919;11
+Anita;41.445;-94.765;10
+Anthon;42.388;-95.867;6
+#US;Kansas
+Andover;37.714;-97.136;127
+Anthony;37.153;-98.031;22
+Andale;37.791;-97.629;10
+#US;Kentucky
+Anchorage;38.267;-85.533;24
+Annville;37.319;-83.970;11
+#US;Louisiana
+Anacoco;31.252;-93.341;8
+#US;Maine
+Andover;44.636;-70.751;9
+Anson;44.798;-69.889;8
+#US;Maryland
+Princess Anne;38.203;-75.692;33
+Andrews Air Force Base;38.805;-76.875;30
+Queen Anne;38.899;-76.678;13
+#US;Massachusetts
+Andover;42.658;-71.137;88
+#US;Minnesota
+Saint Anthony;45.021;-93.218;82
+Annandale;45.263;-94.124;33
+Luella Anderson Subdivision;44.931;-93.204;6
+#US;Mississippi
+Anguilla;32.974;-90.825;7
+#US;Missouri
+Anderson;36.651;-94.444;20
+#US;Montana
+Anaconda;46.129;-112.942;94
+#US;New Hampshire
+Andover;43.437;-71.823;22
+Antrim;43.031;-71.939;14
+#US;New Jersey
+Annandale;40.641;-74.881;17
+Andover;40.986;-74.742;6
+#US;New Mexico
+Anthony;32.004;-106.606;93
+Angel Fire;36.393;-105.285;11
+San Antonito;35.163;-106.348;10
+#US;New York
+Angola;42.638;-79.028;21
+Angola on the Lake;42.655;-79.049;17
+Andover;42.156;-77.796;10
+Angelica;42.307;-78.016;8
+Antwerp;44.199;-75.607;7
+#US;North Carolina
+Angier;35.507;-78.739;50
+Andrews;35.202;-83.824;18
+Ansonville;35.105;-80.109;6
+#US;Ohio
+Antwerp;41.181;-84.741;17
+Anna;40.394;-84.173;15
+Ansonia;40.214;-84.637;12
+Andover;41.607;-80.572;11
+Andersonville;39.428;-83.010;8
+#US;Oklahoma
+Anadarko;35.073;-98.244;67
+Antlers;34.231;-95.620;24
+#US;Oregon
+Mount Angel;45.068;-122.800;34
+#US;Pennsylvania
+Ancient Oaks;40.547;-75.589;67
+Angora;39.944;-75.238;64
+Annville;40.330;-76.515;48
+Andorra;40.073;-75.231;26
+#US;South Carolina
+Andrews;33.451;-79.561;29
+#US;South Dakota
+Lake Andes;43.156;-98.541;8
+Antelope;43.303;-100.629;8
+#US;Texas
+Andrews;32.319;-102.546;138
+Anna;33.349;-96.549;115
+Anderson Mill;30.455;-97.806;87
+Anthony;31.999;-106.606;55
+Anson;32.757;-99.896;23
+Anahuac;29.773;-94.683;23
+Annetta;32.709;-97.676;14
+Anton;33.811;-102.164;11
+Santa Anna;31.742;-99.322;10
+Annetta North;32.719;-97.676;6
+Annetta South;32.668;-97.661;6
+Anderson;30.487;-95.987;2
+#US;Utah
+Annabella;38.709;-112.060;8
+Aneth;37.216;-109.187;5
+#US;Washington
+Port Angeles East;48.107;-123.372;30
+#US;West Virginia
+Ansted;38.136;-81.100;14
+Anmoore;39.257;-80.292;8
+#US;Wisconsin
+Antigo;45.140;-89.152;79
+#US;Wyoming
+Antelope Valley-Crestview;44.225;-105.474;17
+#UY;Canelones
+San Antonio;-34.451;-56.080;15
+#VE;Barinas
+San Antonio;7.964;-68.434;0
+#VE;Monagas
+San Antonio;10.119;-63.725;125
+#VE;Sucre
+San Antonio del Golfo;10.442;-63.789;0
+#VN;An Giang
+An Thới;10.019;104.015;20
+An Biên;9.815;105.064;0
+An Châu;10.446;105.386;0
+An Phú;10.816;105.090;0
+#VN;Bac Ninh
+An Châu;21.335;106.849;0
+#VN;Da Nang City
+An Hà;15.583;108.483;82
+#VN;Dong Thap
+An Hòa;10.297;105.744;107
+#VN;Gia Lai
+An Lão;14.612;108.890;0
+#VN;Hai Phong
+An Dương;20.864;106.613;0
+An Lão;20.823;106.556;0
+#VN;Hưng Yên Province
+Ân Thi;20.818;106.091;0
+#VN;Nghệ An Province
+Anh Son;18.969;105.075;0
+#VN;Quang Ngai
+An Bá;14.983;108.850;33
+#YE;Al Bayda
+An Najd;14.422;45.296;0
+#YE;Ibb Governorate
+An Nādirah;14.096;44.476;0
+#YE;Omran
+An Nāşirah;15.773;43.809;0
+#YE;Şa‘dah
+An Naz̧īr;16.909;43.262;0
+
+angungescapolo;Sumbe;AO
+an bhruiseil;Brussels;BE
+anberes;Antwerp;BE
+antuairp;Antwerp;BE
+antuerpen;Antwerp;BE
+antuerpia;Antwerp;BE
+antverpen;Antwerp;BE
+antverpia;Antwerp;BE
+antverpy;Antwerp;BE
+antwarp;Antwerp;BE
+antwyrpijo;Antwerp;BE
+anvers;Antwerp;BE
+an te wei pu;Antwerp;BE
+anteubeleupen;Antwerp;BE
+antouerupen;Antwerp;BE
+antowapu;Antwerp;BE
+antverp;Antwerp;BE
+antwrb;Antwerp;BE
+antwrp;Antwerp;BE
+antwyrb;Antwerp;BE
+ananinde ua;Ananindeua;BR
+ananinderaa;Ananindeua;BR
+anaporisu;Anápolis;BR
+antafagasta;Antofagasta;CL
+antofagast;Antofagasta;CL
+antofaqasta;Antofagasta;CL
+antuofagasta;Antofagasta;CL
+an tuo fa jia si ta;Antofagasta;CL
+antaphagasta;Antofagasta;CL
+antofagasuta;Antofagasta;CL
+antopagaseuta;Antofagasta;CL
+antophagasta;Antofagasta;CL
+antwfagasta;Antofagasta;CL
+antwfaghasta;Antofagasta;CL
+antwfajasta;Antofagasta;CL
+antwfakwsta;Antofagasta;CL
+an duong;Anyang;CN
+an jan;Anyang;CN
+an yang hsien;Anyang;CN
+anjan;Anyang;CN
+an yang shi;Anyang;CN
+an yang si;Anyang;CN
+an i hsien;Yuncheng;CN
+anyi;Yuncheng;CN
+an yi;Yuncheng;CN
+an lu;Zhongxiang;CN
+anlu;Zhongxiang;CN
+an k ang hsien;Ankang;CN
+ankan;Ankang;CN
+an kang;Ankang;CN
+an tz u;Langfang;CN
+anci;Langfang;CN
+angmen;Jiangmen;CN
+an din;Dingxi;CN
+an ting;Dingxi;CN
+an thuan;Anshun;CN
+an shun;Anshun;CN
+an sun;Anshun;CN
+ang song;Anshun;CN
+ansunas;Anshun;CN
+anshwn;Anshun;CN
+ansun si;Anshun;CN
+an ch iu;Anqiu;CN
+an kiu;Anqiu;CN
+anciu;Anqiu;CN
+ankiuhsien;Anqiu;CN
+an khanh;Anqing;CN
+an cin;Anqing;CN
+an cching;Anqing;CN
+an ch ing;Anqing;CN
+ancin;Anqing;CN
+anking;Anqing;CN
+an qing;Anqing;CN
+anching si;Anqing;CN
+ankng;Anqing;CN
+an ta;Daqing;CN
+anda;Daqing;CN
+an tung hsien;Dandong;CN
+an tung shih;Dandong;CN
+andong;Dandong;CN
+antung;Dandong;CN
+an ong;Dandong;CN
+an son;Anshan;CN
+an shan;Anshan;CN
+an san;Anshan;CN
+ang sang;Anshan;CN
+ansanas;Anshan;CN
+ansano;Anshan;CN
+ansjan;Anshan;CN
+anxan;Anshan;CN
+anasana;Anshan;CN
+ansan si;Anshan;CN
+antigua cartago;Pereira;CO
+an leafcois;Nicosia;CY
+annobero;Hannover;DE
+anaba;Annaba;DZ
+an na ba;Annaba;DZ
+an naba;Annaba;DZ
+an ba tuo;Ambato;EC
+anbato;Ambato;EC
+antis ampempa;Addis Ababa;ET
+an caisteal nuadh;Newcastle upon Tyne;GB
+an aithin;Athens;GR
+ankan;Hong Kong;HK
+andautonia;Zagreb;HR
+an wen;Ambon;ID
+anbon;Ambon;ID
+anagole;Ongole;IN
+andwr;Indore;IN
+anantapour;Anantapur;IN
+anantapwr;Anantapur;IN
+annt pwr;Anantapur;IN
+anaud;Anand;IN
+anada;Anand;IN
+anant;Anand;IN
+annd;Anand;IN
+an la a ba de;Prayagraj;IN
+ankartala;Agartala;IN
+an nasiriya;Nasiriyah;IQ
+an najaf;Najaf;IQ
+an nadzaf;Najaf;IQ
+an nadzhaf;Najaf;IQ
+an roimh;Rome;IT
+an man;Amman;JO
+anman;Amman;JO
+an he tian;Kishiwada;JP
+anchn;Incheon;KR
+anchywn;Incheon;KR
+antshwn;Incheon;KR
+anjang si;Anyang-si;KR
+anyang;Anyang-si;KR
+an yang;Anyang-si;KR
+ansan;Ansan-si;KR
+an shan;Ansan-si;KR
+anafi;Casablanca;MA
+anfa;Casablanca;MA
+ankantir;Agadir;MA
+ancirabe;Antsirabe;MG
+antisrabe;Antsirabe;MG
+an qi la bei;Antsirabe;MG
+anchilabe;Antsirabe;MG
+antasirabe;Antsirabe;MG
+antsuirabe;Antsirabe;MG
+antsyrabh;Antsirabe;MG
+antsyraby;Antsirabe;MG
+antananarifo;Antananarivo;MG
+antananarivu;Antananarivo;MG
+antananariwo;Antananarivo;MG
+antananaryvas;Antananarivo;MG
+antananaryvu;Antananarivo;MG
+antananarywa;Antananarivo;MG
+antenenerivo;Antananarivo;MG
+an ta na na li fu;Antananarivo;MG
+anatananaribho;Antananarivo;MG
+anrananarivea;Antananarivo;MG
+antananalibo;Antananarivo;MG
+antananaribho;Antananarivo;MG
+antananaribo;Antananarivo;MG
+antananarivho;Antananarivo;MG
+antananaryfw;Antananarivo;MG
+antananaryww;Antananarivo;MG
+angelopolis;Puebla;MX
+ansnada bakha kalyfrnya;Ensenada;MX
+ansynada;Ensenada;MX
+an shun;Teluk Intan;MY
+anwghw;Enugu;NG
+anwgw;Enugu;NG
+an haig;The Hague;NL
+anstardyam;Amsterdam;NL
+angeles;Angeles City;PH
+anghelleseu;Angeles City;PH
+andropov;Rybinsk;RU
+anat kama;Nizhnekamsk;RU
+anzhi;Makhachkala;RU
+angars k;Angarsk;RU
+angarszk;Angarsk;RU
+anqarsk;Angarsk;RU
+an jia er si ke;Angarsk;RU
+angaleuseukeu;Angarsk;RU
+angarusuku;Angarsk;RU
+angharsk;Angarsk;RU
+an bhrataslaiv;Bratislava;SK
+antaradus;Ţarţūs;SY
+antiarados;Ţarţūs;SY
+an damaisc;Damascus;SY
+anjamna;N'Djamena;TD
+anjamyna;N'Djamena;TD
+anjmyna;N'Djamena;TD
+antiocheia;Şanlıurfa;TR
+antiochia;Şanlıurfa;TR
+antiochia ad cydnum;Tarsus;TR
+antep;Gaziantep;TR
+anastasiopolis;Erzurum;TR
+anastasioupolis;Erzurum;TR
+anastasupolis;Erzurum;TR
+andalia;Antalya;TR
+antal ja;Antalya;TR
+antalia;Antalya;TR
+antalija;Antalya;TR
+antaliya;Antalya;TR
+antalja;Antalya;TR
+antaljo;Antalya;TR
+antayla;Antalya;TR
+an ta li ya;Antalya;TR
+antallia;Antalya;TR
+antaruya;Antalya;TR
+antak ja;Antakya;TR
+antakija;Antakya;TR
+antakiya;Antakya;TR
+antakiyyah;Antakya;TR
+antioch;Antakya;TR
+antiohija;Antakya;TR
+antiokheia;Antakya;TR
+antiokhija;Antakya;TR
+antiokia;Antakya;TR
+antioquia;Antakya;TR
+ant och;Antakya;TR
+an tiao ke;Antakya;TR
+antakyh;Antakya;TR
+antakyt;Antakya;TR
+antiokeia;Antakya;TR
+anakara;Ankara;TR
+ancara;Ankara;TR
+ancyra;Ankara;TR
+ang ka la;Ankara;TR
+angara;Ankara;TR
+angkara;Ankara;TR
+angora;Ankara;TR
+anguriyah;Ankara;TR
+ankar;Ankara;TR
+ankiwria;Ankara;TR
+ankuara;Ankara;TR
+ankura;Ankara;TR
+ankyra;Ankara;TR
+anqara;Ankara;TR
+an ka la;Ankara;TR
+angkala;Ankara;TR
+anqrh;Ankara;TR
+anqrt;Ankara;TR
+antigiaman;Adıyaman;TR
+antioch on sarus;Adana;TR
+antiocheia;Adana;TR
+antapazari;Adapazarı;TR
+anilco;Little Rock;US
+andyanabwlys;Indianapolis;US
+anachaim;Anaheim;US
+anahaima;Anaheim;US
+anahaym;Anaheim;US
+anakhajm;Anaheim;US
+an na han;Anaheim;US
+anahaimi;Anaheim;US
+anahaimu;Anaheim;US
+angelopolis;Los Angeles;US
+anorourou;Honolulu;US
+an koreitz;Anchorage;US
+ancoraria;Anchorage;US
+angits;Anchorage;US
+ankoric;Anchorage;US
+ankoridz;Anchorage;US
+ankorigo;Anchorage;US
+ankorij;Anchorage;US
+ankorydzh;Anchorage;US
+ankuridzh;Anchorage;US
+an ke la zhi;Anchorage;US
+ancorage byuro;Anchorage;US
+ankarej;Anchorage;US
+ankwryj;Anchorage;US
+andican;Andijon;UZ
+andidzhan;Andijon;UZ
+andijan;Andijon;UZ
+andisjan;Andijon;UZ
+andizan;Andijon;UZ
+andizhan;Andijon;UZ
+andizhon;Andijon;UZ
+andizjan;Andijon;UZ
+an ji yan;Andijon;UZ
+andyjan;Andijon;UZ
+angostura;Ciudad Bolívar;VE
+anoi;Hanoi;VN
+anoy;Hanoi;VN
+an nkhon;An Nhơn;VN
+anten;Aden;YE

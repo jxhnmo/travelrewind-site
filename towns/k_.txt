@@ -1,0 +1,30 @@
+#US;Michigan
+K. I. Sawyer Air Force Base;46.332;-87.366;26
+#VN;Gia Lai
+K Bang;14.145;108.599;0
+
+k a shih;Kashgar;CN
+k o shih;Kashgar;CN
+k o erh lo;Korla;CN
+k u erh le;Korla;CN
+k u erh lo;Korla;CN
+k o la ma i;Karamay;CN
+k o na ma i;Karamay;CN
+k un shan ch eng;Kunshan;CN
+k un shan hsien;Kunshan;CN
+k ai p ing hsien;Changsha;CN
+k un ming hsien;Kunming;CN
+k un ming shih;Kunming;CN
+k ai feng hsien;Kaifeng;CN
+k ai feng shih;Kaifeng;CN
+k o erh ch in yu ch ien ch i;Ulanhot;CN
+k o erh ch in yu i ch ien ch i;Ulanhot;CN
+k ua ch eng tzu;Changchun;CN
+k oln;Köln;DE
+k benhavn;Copenhagen;DK
+k benhamman;Copenhagen;DK
+k z lorda;Qyzylorda;KZ
+k z lyar;Petropavl;KZ
+k u lun;Ulan Bator;MN
+k nugar ur;Kyiv;UA
+k r m n chuk;Kremenchuk;UA

@@ -1,0 +1,58 @@
+#AO;Cunene
+Tchimporo-Yonde;-16.321;16.696;0
+#AO;Huíla
+Tchicuaqueia;-14.616;14.302;0
+#CG;Cuvette
+Tchikapika;-1.264;16.180;13
+#CI;Bas-Sassandra District
+Tchétaly;6.179;-7.071;117
+Tchamatché;5.284;-6.060;12
+#CI;Comoé District
+Tchintchébé;5.311;-3.557;22
+#CI;Denguélé District
+Tchigouéla;9.142;-7.690;17
+#CI;Goh-Djiboua
+Tchédjélet;6.131;-6.041;21
+#CI;Lacs District
+Tchimokro;7.326;-3.608;11
+Konan-Tchimoukro;7.020;-4.745;5
+#CI;Montagnes
+Tchinkoula;6.122;-7.489;29
+#CI;Sassandra-Marahoue
+Tchébloguhé;6.690;-6.487;30
+#CI;Savanes District
+Tchassanankaha;9.598;-5.251;11
+Tchiolélévogo;9.490;-5.829;6
+#CI;Vallée du Bandama District
+Tchimou-Assékro;7.841;-5.062;15
+#NE;Agadez
+Tchirozérine;17.221;7.761;130
+#PL;Mazovia
+Tczów;51.326;21.447;6
+#US;Mississippi
+Tchula;33.183;-90.223;20
+
+tchalerwe;Charleroi;BE
+tchubec;Québec;CA
+tchien tin;Tianjin;CN
+tchang san;Tangshan;CN
+tchaj cou;Taizhou;CN
+tchaj juean;Taiyuan;CN
+tchaj juan;Taiyuan;CN
+tchung cchuan;Tongchuanshi;CN
+tche tcheou;Chizhou;CN
+tchung chua;Tonghua;CN
+tchaj cou;Taizhou;CN
+tcadrkatovitse;Katowice;PL
+tcherepovets;Cherepovets;RU
+tcheboksary;Cheboksary;RU
+tcheliabinsk;Chelyabinsk;RU
+tchelyabinsk;Chelyabinsk;RU
+tchita;Chita;RU
+tchaj pej;Taipei;TW
+tchaj nan;Tainan;TW
+tchaj cung;Taichung;TW
+tchernivtsi;Chernivtsi;UA
+tchernihiv;Chernihiv;UA
+tcherkassi;Cherkasy;UA
+tcherkassy;Cherkasy;UA

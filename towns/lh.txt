@@ -1,0 +1,65 @@
+#BT;Lhuntse
+Lhuentse;27.668;91.184;19
+#CN;Qinghai
+Lhakangtang;36.116;101.199;0
+#CN;Tibet
+Lhari;30.744;93.338;0
+Lhabupu;29.864;89.383;0
+#CZ;Central Bohemia
+Kostelní Lhota;50.129;15.024;7
+Písková Lhota;50.367;14.872;6
+Lhota;50.089;14.012;6
+Lhota;50.243;14.656;5
+#CZ;Hradec Králové Region
+Lhota pod Libčany;50.172;15.696;8
+#CZ;Moravian-Silesian Region
+Dolní Lhota;49.842;18.092;13
+Komorní Lhotka;49.658;18.528;11
+Vyšní Lhoty;49.636;18.457;8
+Horní Lhota;49.853;18.068;6
+#CZ;Olomouc Region
+Bílá Lhota;49.710;16.975;11
+#CZ;Pardubice Region
+Rabštejnská Lhota;49.916;15.768;6
+#CZ;South Bohemian Region
+Lhenice;48.995;14.150;21
+#CZ;South Moravian
+Hroznová Lhota;48.908;17.417;12
+Tvarožná Lhota;48.877;17.359;9
+Nová Lhota;48.861;17.593;6
+#CZ;Zlín
+Ostrožská Lhota;48.976;17.468;15
+Francova Lhota;49.202;18.112;15
+Lhota;49.169;17.602;8
+Lhota u Vsetína;49.305;17.958;7
+Nedašova Lhota;49.121;18.080;7
+Dolní Lhota;49.137;17.812;6
+Horní Lhota;49.154;17.804;5
+#CZ;Ústí nad Labem Region
+Lhenice;50.575;13.866;21
+#FR;Auvergne-Rhône-Alpes
+Tain-l'Hermitage;45.067;4.856;59
+Lhuis;45.743;5.539;8
+Saint-Germain-l'Herm;45.459;3.541;5
+#FR;New Aquitaine
+Lhommaizé;46.435;0.598;8
+#FR;Occitanie
+Lherm;43.430;1.222;29
+La Bastide-sur-l'Hers;42.956;1.909;7
+Salles-sur-l'Hers;43.294;1.785;6
+#FR;Pays de la Loire
+Lhomme;47.744;0.559;9
+#GB;Scotland
+Lhanbryde;57.635;-3.218;20
+#ID;Aceh
+Lhoong;5.267;95.250;0
+Lhoknga;5.477;95.245;0
+Lhokkruet;4.880;95.401;0
+
+lhas;Lhasa;CN
+lhsh;Lhasa;CN
+lhabana;Havana;CU
+lhavana;Havana;CU
+lh rwmnh;La Romana;DO
+lho seumawe;Lhokseumawe;ID
+lhoksumawe;Lhokseumawe;ID

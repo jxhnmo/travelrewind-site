@@ -1,0 +1,51 @@
+#FR;Pays de la Loire
+Fyé;48.326;0.080;10
+#GB;England
+Fyfield;51.741;0.270;8
+Fyfield;51.417;-1.783;0
+#GR;Central Macedonia
+Fyteía;40.563;22.110;6
+#GR;Thessaly
+Fýllo;39.431;22.185;24
+#GR;West Greece
+Fyteíes;38.695;21.185;18
+#KZ;Kostanay
+Fyodorov;53.638;62.697;83
+#NO;Telemark
+Fyresdal;59.183;8.092;12
+#SE;Halland
+Fyllinge;56.650;12.917;28
+#UA;Poltava
+Fylenkove;49.834;35.002;9
+#US;Alabama
+Fyffe;34.447;-85.904;10
+
+fyyna;Vienna;AT
+fytwrya;Vitória;BR
+fytybsk;Viciebsk;BY
+fynya dyl mar;Viña del Mar;CL
+fyllafysynsyw;Villavicencio;CO
+fysbadn;Wiesbaden;DE
+fyghw;Vigo;ES
+fyzynjarm;Vizianagaram;IN
+fysakhabatnam;Visakhapatnam;IN
+fyshakhabatnam;Visakhapatnam;IN
+fyjayawada;Vijayawada;IN
+fyrwna;Verona;IT
+fywjy shyzwka;Fuji;JP
+fyyntyan;Vientiane;LA
+fylnyws;Vilnius;LT
+fyanarantswa;Fianarantsoa;MG
+fyanaratswa;Fianarantsoa;MG
+fylahyrmwsa;Villahermosa;MX
+fysl abad;Faisalabad;PK
+fynytsa;Vinnytsya;UA
+fyytwyl karwlynay shmaly;Fayetteville;US
+fyladlfya;Philadelphia;US
+fynks;Phoenix;US
+fynyks;Phoenix;US
+fyrghana;Fergana;UZ
+fynh;Vinh;VN
+fyt try;Việt Trì;VN
+fyrynjngh;Vereeniging;ZA
+fyrynkhn;Vereeniging;ZA

@@ -1,0 +1,61 @@
+#BA;Federation of B&H
+Zborište;45.146;16.017;49
+#CZ;Central Bohemia
+Zbuzany;50.024;14.287;14
+Zbraslavice;49.812;15.183;14
+Zbýšov;49.812;15.353;6
+Kamenné Zboží;50.193;14.999;5
+#CZ;Moravian-Silesian Region
+Zbyslavice;49.805;18.075;5
+#CZ;Plzeň Region
+Zbiroh;49.860;13.773;25
+Zbůch;49.678;13.226;19
+#CZ;Prague
+Zbraslav;49.976;14.393;98
+#CZ;South Moravian
+Zbýšov;49.155;16.350;39
+Zbraslav;49.222;16.294;13
+#CZ;Zlín
+Zborovice;49.249;17.285;14
+#HR;Istria
+Žbandaj;45.208;13.682;5
+#MA;Fes-Meknes
+Had Oulad Zbair;34.289;-4.320;61
+#PL;Greater Poland
+Zbąszyń;52.251;15.925;72
+#PL;Kujawsko-Pomorskie
+Zbiczno;53.334;19.375;8
+Zbójno;53.008;19.157;8
+#PL;Lubusz
+Zbąszynek;52.243;15.817;51
+#PL;Mazovia
+Zbuczyn;52.090;22.438;18
+#PL;Podlasie
+Zbójna;53.243;21.788;11
+#PL;Pomerania
+Zblewo;53.934;18.323;33
+#PL;Silesia
+Zbrosławice;50.416;18.754;23
+Zbytków;49.923;18.727;12
+#SI;Urban Municipality of Kranj
+Zbilje;46.167;14.417;8
+#SK;Nitra Region
+Zbehy;48.366;18.018;22
+#SK;Prešov Region
+Zborov;49.369;21.308;36
+Zbudské Dlhé;49.077;21.960;8
+#SK;Žilina Region
+Zborov nad Bystricou;49.380;18.887;22
+#UA;Dnipropetrovsk
+Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat;47.840;33.343;68
+#UA;Kherson
+Nova Zburivka;46.455;32.453;75
+Stara Zburivka;46.472;32.424;26
+#UA;Lviv
+Zboyishcha;49.876;24.050;142
+Stari Zboyishcha;49.881;24.050;71
+#UA;Ternopil
+Zbarazh;49.662;25.779;137
+Zboriv;49.665;25.140;67
+
+zbwqsry;Cheboksary;RU

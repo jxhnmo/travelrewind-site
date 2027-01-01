@@ -1,0 +1,45 @@
+#IL;Central District
+Bnei Ayish;31.790;34.759;66
+Bne Re’em;31.770;34.791;14
+Bne Dror;32.262;34.899;13
+Bne Tsiyon;32.220;34.868;12
+Bne Darom;31.820;34.692;11
+Bne ‘Atarot;32.024;34.913;9
+#MA;Oriental
+Bni Drar;34.860;-1.990;119
+Bni Tajjit;32.289;-3.466;93
+#MA;Tanger-Tetouan-Al Hoceima
+Bni Hadifa;35.023;-4.140;24
+
+bnghyla;Benguela;AO
+bngwyla;Benguela;AO
+bnzhww;Binzhou;CN
+bngbw;Bengbu;CN
+bnshy;Benxi;CN
+bnsy;Benxi;CN
+bny swyf;Banī Suwayf;EG
+bnblwnt;Pamplona;ES
+bndr lampwng;Bandar Lampung;ID
+bngkwlw;Bengkulu;ID
+bnjkwlw;Bengkulu;ID
+bndwng;Bandung;ID
+bne beraq;Bnei Brak;IL
+bnei berak;Bnei Brak;IL
+bnej berak;Bnei Brak;IL
+bnej brak;Bnei Brak;IL
+bney brak;Bnei Brak;IL
+bny brak;Bnei Brak;IL
+bny brq;Bnei Brak;IL
+bnyy brq;Bnei Brak;IL
+bnars;Varanasi;IN
+bnghalwr;Bengaluru;IN
+bnglwr;Bengaluru;IN
+bndr khrmshhr;Khorramshahr;IR
+bnwm bnh;Phnom Penh;KH
+bnghazy;Benghazi;LY
+bny mlal;Beni Mellal;MA
+bny mll;Beni Mellal;MA
+bnyn;Benin City;NG
+bngan;Biñan;PH
+bngqwq;Bangkok;TH
+bnkak;Bangkok;TH

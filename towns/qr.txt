@@ -1,0 +1,29 @@
+#MT;Western
+Qrendi;35.834;14.458;31
+
+qras;Graz;AT
+qrtajnt kwlwmbya;Cartagena;CO
+qrthnh;Cartagena;CO
+qrpld;Krefeld;DE
+qrlsrwhh;Karlsruhe;DE
+qranada;Granada;ES
+qrtbh;Córdoba;ES
+qrtbt;Córdoba;ES
+qrthnh;Cartagena;ES
+qrchk;Qarchak;IR
+qraghnda;Karagandy;KZ
+qraghndt;Karagandy;KZ
+qrtrw;Santiago de Querétaro;MX
+qroningen;Groningen;NL
+qryystzrz;Christchurch;NZ
+qrqwb;Kraków;PL
+qrywbh;Craiova;RO
+qrsnwdr;Krasnodar;RU
+qrozni;Grozny;RU
+qrozn;Grozny;RU
+qryby ryh;Kryvyy Rih;UA
+qrmnzwg;Kremenchuk;UA
+qrwpybnyzqy;Kropyvnytskyi;UA
+qrinsboro;Greensboro;US
+qrshy;Qarshi;UZ
+qrsy;Qarshi;UZ

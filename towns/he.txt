@@ -1,0 +1,2544 @@
+#AG;Saint John Parish
+Herberts;17.094;-61.814;7
+#AL;Fier County
+Hekal;40.562;19.736;0
+#AL;Tirana
+Zall-Herr;41.389;19.828;94
+Helmas;41.180;19.607;0
+#AM;Vayots Dzor
+Herher;39.775;45.542;6
+#AO;Huambo
+Hengue;-11.650;15.650;0
+#AR;Buenos Aires
+Henderson;-36.298;-61.719;98
+Monte Hermoso;-38.983;-61.295;78
+General Las Heras;-34.927;-58.947;0
+#AR;Chaco
+Hermoso Campo;-27.610;-61.344;74
+#AR;Cordoba
+Hernando;-32.428;-63.733;105
+Valle Hermoso;-31.112;-64.481;55
+#AR;Corrientes
+Herlitzka;-27.566;-58.259;12
+#AR;Entre Rios
+Villa Hernandarias;-31.231;-59.985;54
+Hernández;-32.337;-60.031;18
+Herrera;-32.434;-58.632;16
+#AR;Formosa
+Herradura;-26.490;-58.312;23
+#AR;Mendoza
+Ciudad de Las Heras;-32.851;-68.836;1891
+Las Heras;-32.850;-68.841;0
+#AR;Misiones
+Los Helechos;-27.557;-55.076;36
+Dos Hermanas;-26.293;-53.756;29
+#AR;Santa Fe
+Hersilia;-30.004;-61.839;30
+Helvecia;-31.101;-60.088;0
+#AR;Santiago del Estero
+Herrera;-28.483;-63.066;0
+#AT;Burgenland
+Heiligenkreuz im Lafnitztal;46.989;16.261;8
+Heiligenbrunn;47.027;16.417;2
+Heugraben;47.118;16.190;2
+#AT;Carinthia
+Hermagor;46.627;13.367;16
+Heiligenblut;47.040;12.843;11
+#AT;Lower Austria
+Herzogenburg;48.281;15.694;32
+Heidenreichstein;48.867;15.117;24
+Hennersdorf;48.112;16.363;15
+Heiligeneich;48.300;15.894;15
+Herrnbaumgarten;48.696;16.683;9
+Heiligenkreuz;48.056;16.125;6
+Hernstein;47.895;16.106;5
+#AT;Salzburg
+Henndorf am Wallersee;47.900;13.183;52
+Heissingfelding;47.165;13.112;7
+#AT;Styria
+Heiligenkreuz am Waasen;46.956;15.588;15
+Heimschuh;46.760;15.493;11
+Hetzendorf;47.183;14.683;10
+Hessenberg;47.398;15.017;8
+Sankt Johann bei Herberstein;47.200;15.800;3
+Siegersdorf bei Herberstein;47.214;15.784;3
+Hengsberg;46.869;15.450;2
+#AT;Tyrol
+Heiligkreuz;47.286;11.493;6
+Heiterwang;47.450;10.750;6
+Helfenstein;47.333;11.867;5
+Heinfels;46.750;12.450;0
+#AT;Upper Austria
+Hellmonsödt;48.433;14.300;17
+Neue Heimat;48.246;13.042;10
+Heinrichsbrunn;48.243;14.535;7
+Rosenau am Hengstpass;47.713;14.393;7
+Herzogsdorf;48.430;14.113;5
+#AT;Vienna
+Hernals;48.225;16.309;575
+#AU;New South Wales
+Canley Heights;-33.883;150.924;109
+Tweed Heads;-28.177;153.545;90
+Tweed Heads South;-28.195;153.540;82
+Fairfield Heights;-33.864;150.939;75
+Bonnyrigg Heights;-33.891;150.870;73
+Allambie Heights;-33.767;151.250;68
+St Helens Park;-34.105;150.814;66
+Nambucca Heads;-30.643;153.009;65
+Lennox Head;-28.791;153.592;63
+Tweed Heads West;-28.187;153.523;63
+Helensburgh;-34.178;150.995;62
+Hornsby Heights;-33.671;151.094;62
+Heathcote;-34.084;151.013;59
+Barrack Heights;-34.565;150.857;58
+Hebersham;-33.746;150.824;57
+Adamstown Heights;-32.949;151.710;52
+Berowra Heights;-33.612;151.138;52
+Singleton Heights;-32.542;151.161;46
+Cordeaux Heights;-34.440;150.837;45
+Killarney Heights;-33.775;151.220;44
+Elanora Heights;-33.702;151.280;43
+Farmborough Heights;-34.455;150.813;41
+Lake Heights;-34.484;150.866;38
+Dover Heights;-33.871;151.279;38
+Padstow Heights;-33.967;151.040;35
+Evans Head;-29.118;153.431;33
+Bilambil Heights;-28.216;153.484;33
+Emu Heights;-33.735;150.649;33
+Balgowlah Heights;-33.807;151.262;32
+New Lambton Heights;-32.925;151.694;32
+Heckenberg;-33.908;150.890;31
+Gillieston Heights;-32.762;151.529;31
+Shoalhaven Heads;-34.851;150.745;30
+Wheeler Heights;-33.731;151.280;30
+Bolwarra Heights;-32.701;151.585;29
+Woronora Heights;-34.036;151.027;28
+Peakhurst Heights;-33.977;151.056;23
+Tuross Head;-36.053;150.133;22
+Lismore Heights;-28.801;153.300;21
+Tingira Heights;-32.997;151.670;21
+Brunswick Heads;-28.540;153.546;20
+Heddon Greta;-32.802;151.513;20
+Springdale Heights;-36.031;146.948;20
+Revesby Heights;-33.967;151.018;17
+Crescent Head;-31.189;152.973;16
+Cardiff Heights;-32.936;151.672;14
+Merewether Heights;-32.947;151.736;14
+Kurrajong Heights;-33.528;150.629;13
+Waterview Heights;-29.698;152.839;13
+Skennars Head;-28.829;153.602;12
+Henty;-35.521;147.034;12
+Valley Heights;-33.700;150.583;12
+Burwood Heights;-33.889;151.104;10
+Moruya Heads;-35.918;150.154;9
+Scotts Head;-30.748;152.996;9
+Black Head;-32.072;152.535;8
+Kiama Heights;-34.703;150.838;8
+Bellbird Heights;-32.850;151.329;8
+Killcare Heights;-33.524;151.368;7
+Fingal Head;-28.202;153.565;7
+Swansea Heads;-33.097;151.655;6
+Arrawarra Headland;-30.070;153.197;6
+Heatherbrae;-32.789;151.735;5
+Red Head;-32.057;152.536;5
+#AU;Northern Territory
+Herbert;-12.534;131.162;18
+Hermannsburg;-23.943;132.778;6
+#AU;Queensland
+Helensvale;-27.918;153.333;168
+Burleigh Heads;-28.100;153.450;110
+Wavell Heights;-27.394;153.047;95
+Boronia Heights;-27.689;153.020;78
+Noosa Heads;-26.394;153.090;70
+Carina Heights;-27.507;153.091;67
+Stafford Heights;-27.394;153.011;67
+Centenary Heights;-27.587;151.962;60
+Darling Heights;-27.597;151.930;53
+Heritage Park;-27.683;153.061;49
+Augustine Heights;-27.660;152.879;48
+Avenell Heights;-24.890;152.368;48
+Hendra;-27.418;153.070;46
+Alexandra Headland;-26.672;153.101;46
+Bayview Heights;-16.962;145.726;42
+Heatley;-19.290;146.754;40
+Eastern Heights;-27.628;152.778;37
+Hermit Park;-19.287;146.800;34
+Svensson Heights;-24.886;152.332;32
+Jamboree Heights;-27.556;152.934;30
+Herston;-27.445;153.019;30
+Heathwood;-27.634;152.988;28
+Burnett Heads;-24.765;152.413;27
+Wilsonton Heights;-27.532;151.924;26
+Hemmant;-27.448;153.132;23
+Rosenthal Heights;-28.240;152.013;22
+Burrum Heads;-25.185;152.613;22
+Deebing Heights;-27.667;152.749;20
+Healy;-20.746;139.500;18
+River Heads;-25.416;152.913;15
+Elliott Heads;-24.916;152.490;12
+Helidon;-27.553;152.124;11
+Herberton;-17.374;145.385;9
+Pacific Heights;-23.098;150.739;9
+Blue Mountain Heights;-27.505;151.956;9
+Prince Henry Heights;-27.551;151.991;6
+Victory Heights;-26.172;152.690;5
+#AU;South Australia
+Modbury Heights;-34.810;138.685;66
+Henley Beach;-34.920;138.494;58
+Salisbury Heights;-34.763;138.676;51
+Huntfield Heights;-35.155;138.514;40
+Hectorville;-34.892;138.659;37
+Gulfview Heights;-34.795;138.669;36
+Walkley Heights;-34.837;138.644;34
+Hewett;-34.579;138.750;28
+Henley Beach South;-34.926;138.496;26
+Bellevue Heights;-35.030;138.583;26
+Seacombe Heights;-35.033;138.546;14
+Heathfield;-35.028;138.717;9
+Heathpool;-34.931;138.646;5
+#AU;Tasmania
+St Helens;-41.320;148.239;20
+Blackstone Heights;-41.460;147.084;12
+Herdsmans Cove;-42.751;147.265;11
+Low Head;-41.080;146.808;5
+#AU;Victoria
+Meadow Heights;-37.651;144.919;149
+Avondale Heights;-37.762;144.863;124
+Heathmont;-37.833;145.250;99
+Healesville;-37.654;145.517;74
+Heidelberg;-37.750;145.067;74
+Hamlyn Heights;-38.121;144.328;61
+Heidelberg Heights;-37.743;145.057;60
+Burnside Heights;-37.727;144.752;60
+Heidelberg West;-37.739;145.040;55
+Chelsea Heights;-38.033;145.133;54
+Barwon Heads;-38.274;144.489;37
+Herne Hill;-38.134;144.324;34
+Mount Helen;-37.625;143.879;31
+Saint Helena;-37.700;145.133;29
+St Helena;-37.690;145.123;28
+Heatherton;-37.967;145.100;28
+Heathcote;-36.922;144.708;27
+Manifold Heights;-38.138;144.334;26
+Hotham Heights;-36.993;147.152;22
+Heyfield;-37.981;146.786;19
+Wandana Heights;-38.176;144.304;19
+Heywood;-38.133;141.629;17
+Belgrave Heights;-37.926;145.344;13
+Indented Head;-38.143;144.713;11
+Strathmore Heights;-37.713;144.897;10
+Hepburn;-37.317;144.133;6
+#AU;Western Australia
+Halls Head;-32.543;115.697;145
+South Hedland;-20.407;118.601;110
+Alexander Heights;-31.828;115.865;78
+Heathridge;-31.762;115.759;65
+Helena Valley;-31.919;116.040;36
+Mount Helena;-31.876;116.210;31
+Bayonet Head;-34.973;117.934;28
+Henley Brook;-31.814;115.988;25
+Herne Hill;-31.826;116.023;15
+Victory Heights;-30.779;121.473;9
+Collingwood Heights;-34.993;117.921;6
+#AZ;Nakhchivan
+Heydarabad;39.723;44.848;23
+#BD;Khulna Division
+West Hetālia;22.343;90.303;10
+East Hetālia;22.342;90.312;10
+#BE;Flanders
+Herselt;51.052;4.882;135
+Heist;51.339;3.239;130
+Heule;50.838;3.238;119
+Herk-de-Stad;50.940;5.166;116
+Oud-Heverlee;50.835;4.664;105
+Hemiksem;51.145;4.339;95
+Heusden;51.028;3.804;86
+Heers;50.754;5.302;67
+Hechtel;51.125;5.368;66
+Herne;50.724;4.035;65
+Hever;50.995;4.551;64
+Hekelgem;50.906;4.108;53
+Heppen;51.109;5.229;48
+Sint-Lambrechts-Herk;50.899;5.308;47
+Herenthout;51.140;4.756;39
+Heestert;50.782;3.412;29
+Herdersem;50.972;4.067;25
+Baarle-Hertog;51.405;4.892;23
+Heffen;51.047;4.416;22
+Hertsberge;51.107;3.269;20
+Heldergem;50.878;3.958;19
+Herderen;50.807;5.574;16
+Herfelingen;50.748;4.098;11
+Helkijn;50.732;3.384;9
+Nederzwalm-Hermelgem;50.883;3.683;9
+Sint-Huibrechts-Hern;50.830;5.449;9
+Henis;50.800;5.470;9
+Heurne;50.881;3.626;8
+Hees;50.847;5.608;8
+Heikruis;50.735;4.112;8
+Heindonk;51.067;4.408;7
+'s Herenelderen;50.809;5.501;6
+Helen-Bos;50.819;5.083;5
+#BE;Wallonia
+Chapelle-lez-Herlaimont;50.471;4.282;144
+Beyne-Heusay;50.623;5.665;116
+Herseaux;50.717;3.217;90
+Hensies;50.433;3.684;64
+Heinsch;49.700;5.747;55
+La Hestre;50.476;4.247;49
+Ham-sur-Heure;50.323;4.388;48
+Héron;50.547;5.098;43
+Hermée;50.709;5.618;39
+Hennuyères;50.639;4.169;34
+Hergenrath;50.709;6.031;27
+Henri-Chapelle;50.677;5.930;26
+Hermalle-sous-Argenteau;50.712;5.678;26
+Hévillers;50.623;4.617;25
+Herchies;50.528;3.857;25
+Heure-le-Romain;50.732;5.633;21
+Hérinnes;50.701;3.363;18
+Herbeumont;49.781;5.236;16
+Hermalle-sous-Huy;50.559;5.364;15
+Heppignies;50.485;4.495;12
+Heppenbach;50.363;6.218;12
+Cerexhe-Heuseux;50.654;5.726;12
+Hellebecq;50.664;3.888;11
+Heyd;50.346;5.562;10
+Heer;50.164;4.832;8
+Ville-en-Hesbaye;50.617;5.117;7
+Cour-sur-Heure;50.301;4.389;7
+Hertain;50.613;3.289;7
+Heure;50.294;5.297;7
+Hermeton-sur-Meuse;50.198;4.817;6
+Hemptinne;50.603;4.988;5
+#BJ;Atlantique
+Hévié;6.417;2.250;134
+#BQ;Saba
+Upper Hell's Gate;17.643;-63.226;28
+#BR;Bahia
+Heliópolis;-10.683;-38.286;123
+#BR;Goiás
+Heitoraí;-15.719;-49.829;34
+#BR;Mato Grosso
+Nova Santa Helena;-10.849;-55.183;44
+#BR;Minas Gerais
+Heliodora;-22.067;-45.542;61
+Santa Helena de Minas;-16.939;-40.683;59
+#BR;Paraná
+Maria Helena;-23.616;-53.205;59
+#BR;Paraíba
+Santa Helena;-6.720;-38.638;59
+#BR;Rio Grande do Sul
+Santa Maria do Herval;-29.498;-50.993;63
+Herval;-32.024;-53.396;62
+Herveiras;-29.407;-52.653;26
+São José do Herval;-29.044;-52.295;19
+#BR;Santa Catarina
+Santa Helena;-26.938;-53.619;24
+Herval d’Oeste;-27.175;-51.492;0
+#BR;São Paulo
+Jardim Helena;-23.484;-46.413;1294
+Herculândia;-22.004;-50.385;91
+#BZ;Belize District
+Mahogany Heights;17.339;-88.567;9
+Double Head Cabbage;17.544;-88.558;6
+#CA;Alberta
+Beddington Heights;51.129;-114.079;113
+Albert Park/Radisson Heights;51.043;-113.996;67
+Crescent Heights;51.063;-114.068;62
+Forest Heights;51.049;-113.970;60
+Mayland Heights;51.061;-114.011;59
+Forest Heights;53.546;-113.450;39
+Jackson Heights;53.483;-113.408;39
+Winston Heights-Mountview;51.074;-114.042;36
+Bulyea Heights;53.475;-113.569;36
+Rundle Heights;53.561;-113.394;34
+Ramsay Heights;53.482;-113.581;33
+Beverly Heights;53.567;-113.400;32
+University Heights;51.071;-114.136;30
+Beacon Heights;53.574;-113.407;29
+Magrath Heights;53.448;-113.557;28
+Laurier Heights;53.517;-113.567;26
+Hounsfield Heights/Briar Hill;51.064;-114.105;25
+Terrace Heights;53.540;-113.435;23
+Vista Heights;51.074;-114.014;23
+Falconer Heights;53.467;-113.590;21
+Heritage Pointe;50.842;-114.005;21
+Cambrian Heights;51.086;-114.090;20
+Henderson Estates;53.468;-113.599;19
+Patricia Heights;53.510;-113.596;17
+Wedgewood Heights;53.479;-113.645;15
+St. Andrews Heights;51.063;-114.124;13
+Cameron Heights;53.473;-113.633;11
+Grandview Heights;53.500;-113.550;10
+#CA;British Columbia
+Fraser Heights;49.200;-122.783;250
+Gordon Head;48.483;-123.317;213
+Renfrew Heights;49.254;-123.032;206
+Willingdon Heights;49.275;-123.008;124
+Champlain Heights;49.209;-123.026;120
+Burnaby Heights;49.283;-123.000;83
+Cascade Heights;49.250;-123.017;74
+Oxford Heights;49.281;-122.760;62
+Heritage Mountain;49.291;-122.832;47
+Victory Heights;49.235;-122.900;42
+Lakeview Heights;49.867;-119.533;37
+Austin Heights;49.250;-122.867;33
+Canyon Heights;49.355;-123.097;28
+Saint Helen's Park;49.188;-122.872;26
+Seymour Heights;49.325;-123.000;23
+Pemberton Heights;49.331;-123.108;21
+Connaught Heights;49.200;-122.950;20
+Heffley Creek;50.857;-120.275;6
+Heriot Bay;50.101;-125.213;6
+#CA;Manitoba
+River Heights;49.867;-97.160;576
+Heritage Park;49.890;-97.283;56
+Silver Heights;49.881;-97.251;54
+North River Heights;49.869;-97.184;54
+Waverley Heights;49.808;-97.168;52
+Headingley;49.875;-97.409;32
+Central River Heights;49.860;-97.185;32
+South River Heights;49.853;-97.187;26
+#CA;New Brunswick
+Heron Bay;48.022;-66.396;55
+Berry Mills Heights;46.100;-64.850;40
+Westmorland Heights;45.292;-66.042;26
+Fundy Heights;45.252;-66.072;23
+Lincoln Heights;45.908;-66.592;22
+Red Head;45.249;-66.000;15
+Quinton Heights;45.252;-66.120;15
+Island View Heights;45.234;-66.127;11
+Tide Head;47.985;-66.778;10
+North Head;44.764;-66.745;7
+Heron Springs;46.009;-66.642;6
+#CA;Newfoundland and Labrador
+Airport Heights;47.600;-52.748;50
+Cowan Heights;47.531;-52.772;40
+West Heights;47.549;-52.754;35
+Shea Heights;47.546;-52.711;16
+Cornwall Heights;47.545;-52.733;13
+Lower Cowan Heights;47.527;-52.771;10
+Milltown-Head of Bay D'Espoir;47.928;-55.728;7
+Heart's Delight-Islington;47.767;-53.481;6
+#CA;Nova Scotia
+Herring Cove;44.570;-63.568;28
+Wallace Heights;44.688;-63.610;16
+Hebbville;44.350;-64.532;8
+Sherwood Heights;44.675;-63.668;7
+#CA;Ontario
+Glenfield-Jane Heights;43.746;-79.513;305
+York University Heights;43.766;-79.489;276
+Hespeler;43.433;-80.316;184
+Henry Farm;43.770;-79.352;157
+Forest Heights;43.419;-80.523;156
+Queenswood Heights;45.471;-75.506;120
+Humber Heights-Westmount;43.692;-79.522;109
+Thistletown-Beaumond Heights;43.738;-79.563;104
+Silver Heights;43.440;-80.315;82
+East Hespeler;43.435;-80.296;73
+Heritage Park;43.456;-80.444;73
+Rideau Heights;44.258;-76.486;66
+College Heights;48.441;-89.235;55
+Hearst;49.684;-83.667;47
+Henderson;44.224;-76.577;32
+Academy Heights;48.422;-89.244;29
+Preston Heights;43.397;-80.377;29
+Hensall;43.433;-81.500;11
+Heidelberg;43.517;-80.616;10
+Dawson Heights;48.463;-89.264;9
+Lion's Head;44.987;-81.259;6
+#CA;Quebec
+Saint-Henri;45.468;-73.601;158
+Saint-Henri;46.693;-71.069;50
+Morin-Heights;45.900;-74.249;39
+Henryville;45.133;-73.182;15
+Rivière-Héva;48.233;-78.216;15
+Sainte-Hénédine;46.559;-70.984;14
+Hérouxville;46.666;-72.625;13
+Hébertville-Station;48.447;-71.664;12
+Sainte-Hélène-de-Kamouraska;47.590;-69.730;9
+Hemmingford;45.050;-73.582;8
+Saint-Herménégilde;45.100;-71.666;7
+#CA;Saskatchewan
+University Heights;52.144;-106.579;520
+Silverwood Heights;52.180;-106.620;107
+Lawson Heights;52.171;-106.620;53
+Heritage;50.448;-104.601;48
+River Heights;52.163;-106.634;46
+Pacific Heights;52.135;-106.742;46
+Greystone Heights;52.119;-106.612;30
+University Heights Urban Centre;52.151;-106.575;19
+Indian Head;50.533;-103.668;16
+Lawson Heights Urban Centre;52.170;-106.634;16
+Richmond Heights;52.153;-106.645;10
+Herbert;50.433;-107.218;8
+#CH;Aargau
+Hendschiken;47.386;8.218;9
+#CH;Appenzell Ausserrhoden
+Heiden;47.443;9.533;40
+#CH;Bern
+Herzogenbuchsee;47.188;7.706;55
+Heimberg;46.795;7.604;55
+Hermiswil;46.831;7.478;32
+Heimiswil;47.068;7.667;16
+Heiligenschwendi;46.751;7.684;7
+#CH;Fribourg
+Heitenried;46.828;7.299;11
+#CH;Geneva
+Hermance;46.301;6.243;10
+#CH;Nidwalden
+Hergiswil;46.984;8.309;54
+#CH;Saint Gallen
+Hemberg;47.301;9.175;9
+#CH;Schaffhausen
+Hemmental;47.734;8.585;6
+#CH;Solothurn
+Herbetswil;47.296;7.593;6
+#CH;Thurgau
+Herdern;47.603;8.911;9
+#CH;Valais
+Hérémence;46.180;7.405;13
+#CH;Zurich
+Hegnau;47.392;8.670;80
+Herrliberg;47.291;8.615;50
+Hegnau / Sunnebüel-Eich;47.392;8.679;32
+Küsnacht / Heslibach;47.313;8.588;32
+Stadt Winterthur (Kreis 1) / Heiligberg;47.494;8.723;30
+Hedingen;47.298;8.448;28
+Hegnau / Dammboden-Grindel;47.387;8.667;28
+Hettlingen;47.546;8.705;22
+Henggart;47.563;8.682;16
+Oberwinterthur (Kreis 2) / Hegi;47.507;8.771;15
+Hegnau / Im Zentrum;47.387;8.681;9
+Hausen / Heisch;47.250;8.530;9
+Oberwinterthur (Kreis 2) / Hegmatten;47.510;8.763;8
+Hettlingen / Dorfkern;47.547;8.707;8
+Bülach / Herti;47.519;8.537;8
+Dübendorf / Heugatterstrasse;47.397;8.610;8
+Urdorf / Heidenkeller;47.385;8.428;7
+Hegnau / Alt-Hegnau;47.389;8.675;7
+Hettlingen / Gübel;47.548;8.716;7
+#CI;Zanzan District
+Hérébo;7.952;-3.058;22
+Héréouèdouo;9.742;-3.180;5
+#CN;Anhui
+Hengtanggang;31.542;116.500;0
+Helixi;30.628;118.981;0
+Hewan;30.816;118.081;0
+Hecheng;29.657;117.719;0
+Henglian;29.849;117.872;0
+#CN;Beijing
+Hebei;39.815;115.931;0
+Henanzhai;40.336;116.832;0
+#CN;Chongqing
+Heixi;29.621;108.541;148
+Henghe;30.531;108.754;136
+Heyou;30.083;107.352;124
+Heshun;29.412;107.424;119
+Hengshan;29.113;106.672;111
+Hefeng;30.929;109.541;106
+Heishan;28.917;107.001;86
+Hezui;30.512;108.398;68
+Hexi;28.831;107.313;66
+Hetu;29.309;107.029;51
+Heyu;31.871;108.949;34
+Hekou;28.970;107.635;0
+#CN;Fujian
+Hetang;26.663;119.111;34
+Hengyangcun;26.578;118.927;6
+Hexi;24.880;116.724;0
+Hetian;25.667;116.415;0
+Heshang;25.950;119.548;0
+Heping;25.342;117.422;0
+Hengkou;25.455;117.891;0
+Helong;26.446;116.654;0
+Hedong;26.835;116.848;0
+Hedong;27.526;118.791;0
+#CN;Gansu
+Hejiabao;34.037;104.316;52
+Heiquan;39.517;99.617;0
+Hezheng Chengguanzhen;35.430;103.357;0
+Hekou;33.875;105.153;0
+Hedao;36.297;107.188;0
+Heping;36.334;107.116;0
+Hedong;40.504;96.771;0
+#CN;Guangdong
+Hedong;22.574;113.883;73
+Heyi;22.714;113.785;51
+Heping;22.694;113.791;49
+Hecheng;22.904;112.885;0
+Hetou;21.058;109.851;0
+Hetian;23.301;115.657;0
+Heshui;24.395;114.935;0
+Heshui;22.369;111.410;0
+Heshui;22.302;111.865;0
+Heshi;24.009;115.359;0
+Heshan;21.965;112.128;0
+Heping;23.254;116.477;0
+Hengshan;23.531;112.372;0
+Hengshan;21.475;110.064;0
+Hengpi;22.038;112.318;0
+Hengli;23.171;114.620;0
+Hengli;23.029;113.953;0
+Henglan;22.534;113.248;0
+Henghe;23.344;114.117;0
+Henggang;22.649;114.196;0
+Helang;22.557;111.858;0
+Hekou;23.180;115.607;0
+Hekou;22.964;112.111;0
+Hekou;21.967;111.683;0
+Hejiang;21.935;110.558;0
+Hechun;21.698;110.300;0
+Hecheng;22.640;112.815;0
+Hetou;22.585;112.043;0
+Hekou;22.871;111.719;0
+Heyun;23.930;112.919;0
+Hetai;23.350;112.274;0
+Heliao;21.857;110.190;0
+Hehua;22.241;110.701;0
+Hetang;22.656;113.128;0
+Hengli;22.734;113.483;0
+Hexi;22.972;115.591;0
+Hengshitang;24.347;113.367;0
+Hengshishui;24.356;113.801;0
+Hetou;24.680;115.873;0
+Heshui;24.249;115.699;0
+Hesi;24.157;115.992;0
+Hexi;23.325;116.547;0
+He’erkou;23.509;111.785;0
+Hedong;24.762;112.079;0
+Hexi;21.687;110.634;0
+He’an;20.630;110.370;0
+Hetang;22.010;110.713;0
+Henghe;23.633;113.060;0
+Henan’an;23.073;114.419;0
+Hedong;22.980;115.649;0
+Hedong;21.667;110.928;0
+Hexi;21.682;110.900;0
+Hepu;23.292;116.654;0
+Hengpi;23.889;115.722;0
+Hexi;21.651;110.621;0
+#CN;Guangxi
+Heng;22.683;109.257;0
+Heshan;23.813;108.888;0
+#CN;Guizhou
+Hexing;28.102;108.062;0
+Heita;28.632;108.507;0
+Heishui;28.594;108.440;0
+Hexi;28.457;107.434;0
+Hezhang;27.122;104.724;0
+Heshui;28.051;108.550;0
+Heping;28.558;108.490;0
+Hema;28.039;106.328;0
+#CN;Hainan
+Heshe;19.597;109.721;0
+Hele;18.902;110.473;0
+Heping;18.901;110.020;0
+#CN;Hebei
+Hengzhou;38.621;114.704;0
+Heyang;37.001;114.688;0
+Hejian;38.439;116.096;0
+#CN;Heilongjiang
+Heitai;45.414;131.634;124
+Hengdaohezi;44.808;129.069;0
+Heli;47.055;130.281;0
+Heilonggong;45.431;127.897;0
+Heigang;47.248;123.399;0
+Hedong;45.257;128.031;0
+Heshan;47.348;123.117;0
+Heping;46.519;123.147;0
+Henan;47.966;126.020;0
+Hebei;47.552;130.449;0
+Hengtoushan;46.669;130.583;0
+Heishan;46.443;127.470;0
+Hexi;44.927;130.483;0
+#CN;Henan
+Hexing;33.223;113.979;0
+Heshan;35.974;114.150;0
+#CN;Hubei
+Herong;30.707;111.973;0
+Hepu;30.994;115.383;0
+Henggouqiao;29.932;114.356;0
+Hengdian;30.805;114.292;0
+Hekou;31.318;114.432;0
+Hekou;31.271;111.637;0
+Hejiaping;30.608;110.826;0
+Hejia;32.924;110.537;0
+Hedian;31.594;113.321;0
+Hekou;30.150;115.221;0
+Hengche;30.308;115.366;0
+Heping;30.629;114.388;0
+Hengshi;29.903;112.550;0
+Henglin;30.534;113.180;0
+Hebaohu;30.701;113.972;0
+Heshuiping;30.578;109.853;0
+Hehua;31.192;111.408;0
+#CN;Hunan
+Hexiangqiao;27.220;110.963;46
+Hengbanqiao;27.172;110.865;16
+Hekou;26.742;110.064;9
+Heshui;27.981;109.929;6
+Heshikou;28.222;114.058;0
+Hezuoqiao;29.218;110.575;0
+Hexi;28.223;109.812;0
+Hengdong Chengguanzhen;27.083;112.950;0
+Heku;28.187;109.473;0
+Hekou;29.629;111.580;0
+Hefu;29.038;111.597;0
+Heba;29.189;112.631;0
+Heishanzui;29.112;112.009;0
+Heping;28.935;109.729;0
+Hetian;27.347;110.972;0
+Heting;25.663;112.017;0
+Hejiadong;25.886;111.501;0
+Hengling;25.337;111.731;0
+#CN;Inner Mongolia
+Heishantou;50.214;119.504;0
+Heping;46.086;122.077;0
+#CN;Jiangsu
+Hechen;33.006;120.237;0
+Hengduo;32.316;120.277;0
+Heqiao;31.485;119.885;0
+Hengxi;31.717;118.767;0
+Hengshanqiao;31.764;120.112;0
+Henglin;31.698;120.096;0
+Hengliang;32.326;118.931;0
+Hengjing;32.917;119.692;0
+Helie;31.521;120.290;0
+Hekou;32.493;120.823;0
+Hehe;31.738;121.803;0
+Hengshan;31.019;120.536;0
+Hengjing;31.172;120.531;0
+Hefeng;31.392;119.000;0
+Heshi;32.207;120.136;0
+Hehai;31.829;119.978;0
+#CN;Jiangxi
+Hecheng;27.714;117.068;0
+Hexia;27.793;114.849;0
+Hetan;28.368;117.296;0
+Heshi;28.839;114.610;0
+Heshi;28.020;116.650;0
+Hengtang;29.347;115.887;0
+Hengshui;25.700;114.317;0
+Henglu;29.415;115.109;0
+Hengjie;28.704;118.143;0
+Hengjiang;26.143;116.349;0
+Henggang;29.557;115.488;0
+Helong;25.945;116.134;0
+Hekou;28.312;117.708;0
+Hehu;27.929;115.724;0
+Hechuan;26.936;114.228;0
+Hebu;27.836;115.390;0
+Hengfeng;28.411;117.595;0
+Hefeng;25.801;115.489;0
+Hengshan;28.317;118.197;0
+Hebu;27.788;116.398;0
+Heling;28.353;115.411;0
+Heshan;28.598;116.552;0
+Hehe;29.231;116.295;0
+Hedong;29.338;115.766;0
+Hetang;29.178;117.138;0
+Hebu;27.101;114.967;0
+Henglong;27.391;114.551;0
+Heshang;27.866;116.017;0
+Heyuan;27.995;116.952;0
+Henglishan;29.700;115.435;0
+#CN;Jilin
+Heishui;45.200;122.817;0
+#CN;Liaoning
+Heichengzi;42.140;120.975;0
+Heping;40.138;122.197;0
+Heiiyugou;40.804;120.554;0
+Heigou;40.082;123.607;0
+#CN;Ningxia
+Heicheng;36.370;106.086;0
+Heiquan;36.106;106.187;0
+#CN;Qinghai
+Heka;35.891;99.989;0
+Heimahe;36.729;99.777;0
+Heyin;36.044;101.429;0
+Heihe;34.797;98.129;0
+Hexi;36.033;101.382;0
+Hedong;36.046;101.460;0
+Heping;36.635;101.240;0
+#CN;Shaanxi
+Hexi;34.945;107.796;0
+Hengxianhe;33.340;106.082;0
+Hengshui;34.469;107.524;0
+Hengqu;34.196;107.960;0
+Hekou;33.959;106.815;0
+Hejiayan;33.259;106.326;0
+Heilongkou;34.010;109.731;0
+Hezhai;34.517;109.318;0
+Hexi;34.411;109.525;0
+Heiheba;33.214;106.444;0
+#CN;Shandong
+Heshan;37.284;122.067;0
+Heishan;37.965;120.620;0
+Hekou;37.885;118.527;0
+#CN;Shanxi
+Hezhi;39.093;111.850;0
+Hetou;39.742;113.274;0
+Heshengbao;39.575;112.906;0
+Hengqiao;35.578;111.224;0
+Hengjian;39.273;113.880;0
+Hejiabao;39.814;113.049;0
+Hedi;35.334;111.357;0
+#CN;Sichuan
+Hepingyizu;29.247;103.082;0
+Hezhi;32.913;101.646;0
+Heitan;32.034;106.653;0
+Heping;32.046;106.557;0
+#CN;Tianjin
+Hebeitun;39.575;117.113;42
+Heilangkou;39.613;117.402;14
+#CN;Xinjiang
+Hexia’awati;39.619;76.791;0
+Herembagh;43.908;81.333;0
+#CN;Yunnan
+Heshun;25.017;98.467;66
+Yangzongnan Hengjie;24.822;102.969;0
+Hexi;24.144;102.649;0
+#CN;Zhejiang
+Hexi;27.974;119.631;0
+Hetou;28.996;121.095;0
+Hesheng;28.375;120.835;0
+Heshang;29.943;120.161;0
+Heqiao;30.104;119.230;0
+Hepu;29.153;121.903;0
+Heping;30.831;119.898;0
+Hengxizhen;29.725;121.590;0
+Hengxi;28.735;120.472;0
+Henglu;30.310;119.314;0
+Henghe;30.129;121.237;0
+Hengfan;30.331;119.751;0
+Hengdian;29.157;120.315;0
+Hejia;29.330;118.315;0
+Hedi;27.577;119.279;0
+Hecun;29.939;119.307;0
+Hecun;28.670;118.529;0
+Hecheng;28.139;120.288;0
+Hengjie;28.533;121.436;0
+Hengfeng;28.434;121.340;0
+Hemudu;29.987;121.311;0
+Hengjie;29.859;121.397;0
+Hengshan;29.179;119.206;0
+Hehu;27.781;119.284;0
+Hengjingqiao;30.683;120.659;0
+Heshan;30.635;120.356;0
+Hezhuang;30.300;120.461;0
+Hefu;30.780;120.158;0
+#CO;Antioquia
+Heliconia;6.208;-75.736;24
+#CO;Nariño
+Olaya Herrera;1.248;-77.491;98
+#CO;Norte de Santander Department
+Herrán;7.506;-72.483;16
+#CO;Santander Department
+Santa Helena;6.300;-73.583;9
+Santa Helena del Opón;6.340;-73.617;0
+#CO;Tolima Department
+Herveo;5.080;-75.176;79
+#CZ;Central Bohemia
+Herink;49.967;14.575;12
+Heřmaničky;49.605;14.582;7
+#CZ;Hradec Králové Region
+Hejtmánkovice;50.599;16.299;7
+#CZ;Liberec Region
+Hejnice;50.877;15.182;27
+#CZ;Moravian-Silesian Region
+Velké Heraltice;49.975;17.729;16
+Svobodné Heřmanice;49.946;17.674;5
+#CZ;Pardubice Region
+Heřmanův Městec;49.947;15.665;48
+České Heřmanice;49.931;16.253;5
+#CZ;Plzeň Region
+Heřmanova Huť;49.707;13.101;18
+#CZ;South Moravian
+Hevlín;48.752;16.381;14
+Heršpice;49.120;16.914;10
+Hoštice-Heroltice;49.287;17.061;6
+#CZ;Vysocina
+Herálec;49.689;15.994;13
+Herálec;49.531;15.457;11
+#DE;Baden-Wurttemberg
+Herbrechtingen;48.622;10.176;131
+Hemsbach;49.591;8.648;122
+Heddesheim;49.506;8.604;115
+Heubach;48.793;9.934;102
+Heumaden;48.747;9.235;99
+Herbolzheim;48.219;7.777;96
+Hemmingen;48.867;9.033;77
+Bad Herrenalb;48.798;8.436;75
+Heitersheim;47.875;7.657;57
+Heiningen;48.662;9.650;55
+Heerstraße;48.735;9.100;52
+Heimsheim;48.807;8.867;52
+Herbertingen;48.067;9.433;49
+Helmstadt-Bargen;49.314;8.997;37
+Herdwangen-Schönach;47.850;9.200;32
+Heiligkreuzsteinach;49.483;8.795;32
+Heiligenberg;47.821;9.313;29
+Herrischried;47.667;8.000;28
+Hermaringen;48.595;10.261;23
+Hessigheim;48.994;9.186;22
+Hettingen;48.216;9.232;21
+Heuchlingen;48.852;9.944;19
+Heuweiler;48.050;7.900;10
+Heddesbach;49.480;8.828;5
+Reichenbach am Heuberg;48.133;8.850;0
+#DE;Bavaria
+Hersbruck;49.511;11.432;124
+Herrsching am Ammersee;47.999;11.177;100
+Helmbrechts;50.236;11.716;95
+Heilsbronn;49.336;10.787;94
+Hemau;49.054;11.782;86
+Herrieden;49.238;10.504;78
+Hengersberg;48.773;13.055;76
+Heroldsberg;49.532;11.156;74
+Postbauer-Heng;49.305;11.357;74
+Hemhofen;49.683;10.933;53
+Hebertshausen;48.290;11.465;51
+Heroldsbach;49.693;10.999;51
+Heideck;49.134;11.127;50
+Neukirchen beim Heiligen Blut;49.259;12.969;41
+Hettstadt;49.799;9.815;38
+Hebertsfelden;48.406;12.823;38
+Heimenkirch;47.630;9.903;37
+Bad Heilbrunn;47.747;11.459;37
+Heiligenstadt;49.863;11.172;37
+Heßdorf;49.627;10.910;34
+Heidenheim;49.017;10.743;26
+Helmstadt;49.762;9.708;26
+Heigenbrücken;50.028;9.371;24
+Heimbuchenthal;49.889;9.296;22
+Hettenshausen;48.500;11.500;19
+Henfenfeld;49.498;11.391;19
+Heimertingen;48.033;10.150;18
+Hergensweiler;47.617;9.783;17
+Heustreu;50.355;10.261;13
+Hetzles;49.633;11.133;13
+Herrngiersdorf;48.789;12.072;11
+Heretsried;48.460;10.736;10
+Hendungen;50.395;10.352;10
+Heinrichsthal;50.071;9.343;9
+Hemmersheim;49.563;10.096;7
+Herbstadt;50.333;10.500;7
+Hergatz;47.650;9.833;0
+Hepberg;48.822;11.462;0
+Heinersreuth;49.967;11.533;0
+#DE;Brandenburg
+Herzberg;51.687;13.220;110
+Heiligengrabe;53.145;12.363;46
+Hermsdorf;52.158;13.795;9
+Herzberg;52.903;12.970;7
+Heinersbrück;51.820;14.507;7
+Hermsdorf;51.405;13.894;0
+#DE;Hesse
+Hessisch Lichtenau;51.200;9.719;133
+Neustadt (Hessen);50.850;9.117;91
+Heuchelheim;50.583;8.633;75
+Heringen;50.888;10.007;71
+Helsa;51.260;9.689;59
+Herbstein;50.561;9.346;52
+Heiligenrode;51.308;9.576;42
+Herleshausen;51.006;10.167;32
+Hemfurth-Edersee;51.176;9.055;9
+Hesseneck;49.570;9.063;7
+#DE;Lower Saxony
+Herzberg am Harz;51.655;10.339;128
+Hemmoor;53.688;9.152;88
+Hermannsburg;52.833;10.090;86
+Herrenhausen;52.392;9.697;84
+Heidberg;52.227;10.531;77
+Heideviertel;52.379;9.816;49
+Herrmannshöhe;52.250;10.500;49
+Heeslingen;53.317;9.333;48
+Hesel;53.306;7.593;42
+Herzlake;52.685;7.599;40
+Hechthausen;53.640;9.239;36
+Heede;52.992;7.298;22
+Hehlen;51.989;9.470;22
+Hespe;52.330;9.108;22
+Heidenau;53.314;9.652;21
+Helpsen;52.311;9.117;20
+Heemsen;52.705;9.263;17
+Hemslingen;53.086;9.601;16
+Heeßen;52.232;9.096;16
+Heinbockel;53.574;9.327;16
+Hemsbünde;53.090;9.473;13
+Heere;52.067;10.250;12
+Heyersum;52.157;9.813;11
+Hellwege;53.073;9.236;11
+Heuerßen;52.329;9.277;11
+Hepstedt;53.259;9.082;10
+Heinade;51.833;9.633;10
+Heinsen;52.063;9.663;10
+Helvesiek;53.216;9.492;9
+Heiningen;52.069;10.555;7
+Hemsloh;52.600;8.509;6
+Hedeper;52.067;10.683;6
+Heyen;52.010;9.504;6
+Heerstedt;53.465;8.759;5
+Heinsen;51.883;9.433;0
+#DE;Mecklenburg-Vorpommern
+Seebad Heringsdorf;53.954;14.169;35
+Heiligenhagen;54.009;11.935;8
+Heinrichswalde;53.613;13.779;6
+Heringsdorf;53.950;14.167;0
+#DE;North Rhine-Westphalia
+Hellenthal;50.483;6.433;86
+Heek;52.117;7.100;83
+Heiden;51.828;6.933;81
+Wahn-Heide;50.859;7.107;77
+Herscheid;51.179;7.744;77
+Heimbach;50.637;6.469;47
+Heisterbacherrott;50.696;7.234;19
+#DE;Rheinland-Pfalz
+Herxheim am Berg;49.509;8.179;104
+Herdorf;50.777;7.954;72
+Heidesheim;49.582;8.195;70
+Hermeskeil;49.655;6.944;57
+Hettenleidelheim;49.536;8.074;30
+Heßheim;49.546;8.308;30
+Heltersberg;49.317;7.717;22
+Dittelsheim-Heßloch;49.744;8.237;22
+Hetzerath;49.883;6.817;20
+Hermersberg;49.317;7.633;17
+Heiligenroth;50.450;7.867;14
+Herschweiler-Pettersheim;49.483;7.350;14
+Hennweiler;49.817;7.433;13
+Hellenhahn-Schellenberg;50.613;8.026;13
+Heimbach;50.450;7.533;12
+Heuchelheim bei Frankenthal;49.563;8.291;12
+Helferskirchen;50.510;7.812;12
+Heistenbach;50.379;7.986;11
+Herforst;49.950;6.700;10
+Herrstein;49.783;7.333;10
+Herschberg;49.305;7.548;9
+Heuchelheim-Klingen;49.145;8.055;9
+Helmenzen;50.694;7.620;8
+Herxheim;49.146;8.213;8
+Hettenrodt;49.740;7.254;7
+Heidenburg;49.800;6.917;7
+Heilberscheid;50.417;7.883;7
+Heiligenmoschel;49.550;7.767;7
+Gau-Heppenheim;49.742;8.173;6
+Herborn;49.767;7.300;5
+Herchweiler;49.514;7.293;5
+Hefersweiler;49.600;7.683;5
+Herold;50.277;7.932;5
+Herresbach;50.367;7.017;5
+Herxheimweyher;49.153;8.255;5
+Hergenfeld;49.900;7.767;5
+Hergenroth;50.583;7.975;4
+Heinzenbach;49.967;7.417;4
+Hentern;49.617;6.700;4
+Heupelzen;50.717;7.617;3
+Heinzenhausen;49.633;7.600;3
+Herschbroich;50.367;6.967;3
+Heddert;49.650;6.750;3
+Hettenhausen;49.333;7.550;3
+Herl;49.733;6.817;3
+Heckenbach;50.467;7.050;2
+Helmeroth;50.733;7.733;2
+Hemmelzen;50.693;7.582;2
+Hergersweiler;49.096;8.092;2
+Hellertshausen;49.817;7.283;2
+Heidweiler;49.917;6.750;2
+Herren-Sulzbach;49.650;7.533;2
+Henau;49.867;7.500;2
+Heckhuscheid;50.179;6.223;2
+Heuzert;50.699;7.760;2
+Hesweiler;50.050;7.283;2
+Hecken;49.917;7.400;1
+Heilenbach;50.067;6.467;1
+Heckenmünster;49.900;6.783;1
+Heilbach;50.050;6.283;1
+Heisdorf;50.133;6.433;1
+Herzfeld;50.133;6.217;0
+Heinzenberg;49.817;7.483;0
+Herbstmühle;50.000;6.217;0
+Herschbach;50.583;7.733;0
+Heimbach;49.617;7.250;0
+#DE;Saarland
+Heidstock;49.256;6.882;46
+#DE;Saxony
+Hellerau;51.117;13.750;63
+Herrnhut;51.016;14.744;28
+Hermsdorf;50.923;13.735;10
+Heidersdorf;50.676;13.406;10
+#DE;Saxony-Anhalt
+Hettstedt;51.650;11.511;159
+Helbra;51.550;11.500;47
+Hecklingen;51.847;11.534;40
+Hergisdorf;51.533;11.483;18
+Hedersleben;51.859;11.250;18
+Hermsdorf;52.187;11.476;16
+Heudeber;51.902;10.843;13
+Hedersleben;51.549;11.650;10
+Heimburg;51.823;10.911;10
+Heiligenthal;51.609;11.633;8
+Henningen;52.843;10.964;7
+Heeren;52.543;11.887;6
+Herrengosserstedt;51.142;11.477;6
+#DE;Schleswig-Holstein
+Heiligenhafen;54.370;10.976;93
+Heikendorf;54.367;10.200;81
+Hemmingstedt;54.155;9.081;30
+Heist;53.654;9.660;27
+Heidgraben;53.708;9.681;22
+Hennstedt;54.286;9.162;19
+Heiligenstedten;53.933;9.475;17
+Hemdingen;53.765;9.842;17
+Helgoland;54.181;7.886;13
+Hetlingen;53.607;9.637;13
+Heringsdorf;54.301;11.007;11
+Herzhorn;53.787;9.485;11
+Helse;53.975;9.010;10
+Heiligenstedtenerkamp;53.900;9.468;8
+Heede;53.784;9.806;7
+Heidmühlen;53.970;10.084;7
+Hennstedt;54.030;9.721;6
+Heilshoop;53.887;10.537;6
+Hemme;54.283;9.013;5
+Heidekamp;53.854;10.502;5
+Helmstorf;54.283;10.600;3
+Heidmoor;53.866;9.818;3
+Hedwigenkoog;54.183;8.850;3
+Hellschen-Heringsand-Unterschaar;54.200;8.850;2
+Heinkenborstel;54.131;9.751;2
+#DE;State of Berlin
+Hellersdorf;52.533;13.609;841
+Heerstraße;52.506;13.240;332
+Heiligensee;52.614;13.245;181
+Hermsdorf;52.614;13.306;167
+Heinersdorf;52.572;13.438;78
+#DE;Thuringia
+Herrenberg;50.955;11.077;80
+Hermsdorf;50.897;11.855;78
+Herbsleben;51.117;10.833;31
+Heyerode;51.164;10.320;24
+Heringen;51.447;10.876;24
+Heldrungen;51.302;11.218;23
+Heinrichs;50.600;10.655;13
+Hellingen;50.250;10.683;11
+Herschdorf;50.712;11.537;10
+Herpf;50.578;10.333;10
+Herrenhof;50.842;10.687;8
+Heuthen;51.332;10.222;8
+Heygendorf;51.351;11.362;7
+Henneberg;50.492;10.355;7
+Helmsdorf;51.300;10.350;6
+Herrmannsacker;51.550;10.867;4
+Henschleben;51.133;10.967;4
+Henfstädt;50.516;10.587;4
+Herrnschwende;51.217;11.000;3
+Hetschburg;50.913;11.300;3
+Hemleben;51.250;11.217;3
+Heukewalde;50.833;12.267;3
+Heroldishausen;51.133;10.517;2
+Heyersdorf;50.850;12.350;1
+#DK;Capital Region
+Helsinge;56.023;12.198;86
+Hellebæk;56.068;12.558;58
+Herlev;55.724;12.440;0
+#DK;Central Jutland
+Herskind;56.183;9.967;8
+Hee;56.144;8.284;5
+#DK;Zealand
+Store Heddinge;55.310;12.389;37
+#DO;Espaillat Province
+Gaspar Hernández;19.627;-70.278;65
+#DO;San Juan Province
+Juan de Herrera;18.874;-71.238;55
+#DZ;Batna
+Tarhit Ouled Hellal;35.081;6.334;31
+#EC;Santo Domingo de los Tsáchilas
+Valle Hermoso;-0.087;-79.279;0
+#EG;Cairo
+Heliopolis;30.109;31.379;3870
+#ES;Andalusia
+Herrera;37.364;-4.850;62
+La Herradura;36.735;-3.738;42
+#ES;Aragon
+Herrera de los Navarros;41.210;-1.083;6
+#ES;Basque Country
+Herriko Plaza;43.133;-2.783;7
+Hernialde;43.154;-2.085;3
+#ES;Canary Islands
+Hermigua;28.168;-17.191;22
+#ES;Castille and León
+Herrera de Pisuerga;42.595;-4.330;24
+Otero de Herreros;40.820;-4.210;9
+El Herradón;40.565;-4.559;5
+Hermisende;41.969;-6.896;4
+Herguijuela de la Sierra;40.445;-6.074;3
+Hernansancho;40.858;-4.730;2
+Herreros de Suso;40.804;-5.039;2
+Herrín de Campos;42.125;-4.952;2
+Herrera de Valdecañas;42.048;-4.200;2
+Herguijuela de Ciudad Rodrigo;40.459;-6.521;2
+Collado Hermoso;41.039;-3.919;2
+Barbadillo de Herreros;42.150;-3.177;2
+Hérmedes de Cerrato;41.820;-4.174;1
+Herguijuela del Campo;40.631;-5.864;1
+Herrera de Soria;41.763;-3.012;0
+#ES;Castille-La Mancha
+Herencia;39.366;-3.357;79
+Yunquera de Henares;40.751;-3.163;24
+El Herrumblar;39.400;-1.617;8
+Las Herencias;39.869;-4.922;7
+Espinosa de Henares;40.901;-3.070;7
+Herreruela de Oropesa;39.889;-5.243;5
+Tórtola de Henares;40.704;-3.123;5
+Henarejos;39.867;-1.483;2
+Henche;40.715;-2.707;1
+Castejón de Henares;40.938;-2.787;1
+Villaseca de Henares;40.961;-2.798;1
+Herrería;40.888;-1.960;0
+#ES;Extremadura
+Hervás;40.271;-5.867;38
+Herrera del Duque;39.168;-5.050;36
+Helechosa;39.312;-4.909;8
+Hernán-Pérez;40.212;-6.465;5
+Herguijuela;39.375;-5.760;4
+Herrera de Alcántara;39.639;-7.406;3
+#ES;La Rioja
+Herce;42.214;-2.165;4
+Hervías;42.448;-2.887;1
+Herramélluri;42.503;-3.020;1
+#ES;Madrid
+Hellín;40.431;-3.617;96
+#ES;Valencia
+Herbés;40.721;-0.004;1
+#FI;North Karelia
+Heinävesi;62.433;28.600;29
+#FI;North Ostrobothnia
+Herukka;65.097;25.405;36
+Heikkilänkangas;64.969;25.614;14
+#FI;Pirkanmaa
+Hervanta;61.448;23.853;252
+Pohjois-Hervanta;61.453;23.847;161
+Hervanta luode;61.451;23.835;115
+Etelä-Hervanta;61.444;23.857;92
+Hervanta lounas;61.440;23.845;73
+Hervanta koillinen;61.456;23.861;46
+Hervanta kaakko;61.446;23.867;19
+Hervantajärvi;61.439;23.873;18
+#FI;Southwest Finland
+Iso-Heikkilä;60.450;22.220;19
+#FI;Uusimaa
+East Helsinki;60.210;25.083;1706
+Herttoniemi;60.195;25.035;260
+Herttoniemenranta;60.191;25.037;94
+Länsi-Herttoniemi;60.207;25.040;86
+Henttaa;60.190;24.727;78
+Hermanni;60.194;24.970;65
+Heikinlaakso;60.269;25.074;30
+Herttoniemen yritysalue;60.194;25.043;17
+Hevossalmi;60.166;25.047;17
+#FR;Auvergne-Rhône-Alpes
+Heyrieux;45.632;5.063;45
+Saint-Héand;45.527;4.371;38
+Herbeys;45.140;5.793;12
+Sainte-Hélène-sur-Isère;45.614;6.321;11
+Héry-sur-Alby;45.797;6.011;8
+Hérisson;46.509;2.711;7
+Sainte-Hélène-du-Lac;45.483;6.065;6
+Hermillon;45.298;6.361;6
+#FR;Bourgogne-Franche-Comté
+Héricourt;47.573;6.761;110
+Hérimoncourt;47.443;6.882;41
+Héry;47.901;3.629;18
+#FR;Brittany
+Hennebont;47.805;-3.278;143
+Hédé-Bazouges;48.300;-1.800;21
+Hénon;48.385;-2.683;18
+Hénanbihen;48.561;-2.377;14
+Henvic;48.632;-3.927;12
+Saint-Hélen;48.471;-1.959;11
+Sainte-Hélène;47.720;-3.205;10
+Hénansal;48.542;-2.435;10
+Saint-Hernin;48.218;-3.635;8
+La Croix-Helléan;47.957;-2.501;7
+Hémonstoir;48.159;-2.831;7
+Le Hézo;47.586;-2.702;6
+#FR;Centre-Val de Loire
+Henrichemont;47.303;2.525;18
+Herbault;47.605;1.139;12
+Herry;47.217;2.954;10
+La Selle-en-Hermoy;48.012;2.895;7
+Les Hermites;47.665;0.754;6
+#FR;Grand Est
+Hettange-Grande;49.407;6.152;69
+Heillecourt;48.650;6.195;63
+Herserange;49.520;5.790;44
+Herrlisheim;48.730;7.905;44
+Hégenheim;47.563;7.524;29
+Hésingue;47.578;7.519;23
+Herbitzheim;49.015;7.082;19
+Herrlisheim-près-Colmar;48.018;7.327;16
+Heimsbrunn;47.727;7.227;13
+Hermonville;49.337;3.910;12
+Guessling-Hémering;49.025;6.659;9
+Heiligenstein;48.422;7.450;9
+Hériménil;48.568;6.496;8
+Heiteren;47.970;7.540;8
+Herbsheim;48.349;7.631;8
+Helfrantzkirch;47.607;7.415;8
+Henriville;49.098;6.856;7
+Heimersdorf;47.572;7.241;7
+Heidwiller;47.659;7.239;6
+Hesse;48.693;7.048;6
+Heiligenberg;48.538;7.392;6
+Henridorff;48.733;7.211;5
+Hessenheim;48.210;7.551;5
+Heining-lès-Bouzonville;49.310;6.590;5
+Hellimer;48.997;6.830;5
+#FR;Hauts-de-France
+Hersin-Coupigny;50.448;2.649;66
+Hérin;50.356;3.453;40
+Hergnies;50.473;3.526;39
+Hesdin;50.373;2.038;28
+Hermes;49.360;2.245;24
+Herlies;50.578;2.853;21
+Hélesmes;50.370;3.359;19
+Auchy-lès-Hesdin;50.401;2.101;18
+Helfaut;50.698;2.242;17
+Campagne-lès-Hesdin;50.397;1.875;17
+Herzeele;50.886;2.535;13
+Heuringhem;50.696;2.283;13
+Hermies;50.111;3.042;12
+Dompierre-sur-Helpe;50.142;3.864;9
+Saint-Hilaire-sur-Helpe;50.132;3.903;8
+Hénonville;49.207;2.053;8
+Hon-Hergies;50.327;3.818;8
+Hesdigneul-lès-Béthune;50.502;2.590;8
+Hesdigneul-lès-Boulogne;50.661;1.662;6
+Herchies;49.488;2.010;6
+Heilles;49.335;2.266;6
+Heuchin;50.475;2.270;5
+Heudicourt;50.022;3.081;5
+Hem-Lenglet;50.258;3.229;5
+Hérissart;50.027;2.416;5
+Avesnes-sur-Helpe;50.124;3.926;0
+#FR;New Aquitaine
+Hendaye;43.358;-1.774;144
+Sainte-Hélène;44.965;-0.884;19
+La Mothe-Saint-Héray;46.361;-0.113;19
+Heugas;43.642;-1.080;12
+Herm;43.807;-1.145;9
+Hélette;43.308;-1.244;7
+#FR;Normandy
+Hermanville-sur-Mer;49.285;-0.315;28
+Saint-Germain-la-Blanche-Herbe;49.183;-0.404;25
+Pont-Hébert;49.167;-1.134;18
+Hénouville;49.479;0.964;12
+Hérouvillette;49.221;-0.243;12
+Heudreville-sur-Eure;49.141;1.188;10
+Hébécrevon;49.127;-1.166;10
+Héloup;48.398;0.026;9
+Héricourt-en-Caux;49.695;0.697;9
+Hermival-les-Vaux;49.169;0.281;8
+Hennezis;49.193;1.465;8
+Heudebouville;49.195;1.240;7
+Sainte-Hélène-Bondeville;49.775;0.461;7
+Fontaine-Heudebourg;49.131;1.214;6
+Heuqueville;49.616;0.146;6
+Hébécourt;49.353;1.727;6
+Heudicourt;49.337;1.659;6
+Fontaine-Henry;49.276;-0.452;5
+Heugleville-sur-Scie;49.733;1.089;5
+Heugueville-sur-Sienne;49.042;-1.523;5
+#FR;Occitanie
+Hérépian;43.594;3.114;16
+Hèches;43.016;0.372;6
+#FR;Pays de la Loire
+Herbignac;47.449;-2.317;47
+Héric;47.413;-1.652;43
+Sainte-Hermine;46.556;-1.056;24
+La Chapelle-Heulin;47.177;-1.341;20
+Saint-Herblon;47.408;-1.096;20
+Chazé-Henry;47.753;-1.112;10
+La Chapelle-Hermier;46.685;-1.721;6
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Henri;43.362;5.331;56
+#FR;Île-de-France
+Héricy;48.448;2.764;28
+Hermé;48.484;3.346;6
+Hérouville;49.101;2.132;6
+#GB;England
+Hemel Hempstead;51.754;-0.450;960
+Washwood Heath;52.501;-1.827;329
+Heywood;53.592;-2.219;280
+Heavitree;50.720;-3.496;220
+Headstone;51.593;-0.345;149
+Thornton Heath;51.399;-0.099;147
+Canford Heath;50.751;-1.969;144
+Hetton-Le-Hole;54.817;-1.450;144
+Henlow;52.030;-0.286;123
+St. Helier;51.382;-0.183;119
+Helston;50.103;-5.270;116
+Henley-on-Thames;51.533;-0.900;115
+Hexham;54.970;-2.104;114
+Hedon;53.740;-0.197;104
+Chadwell Heath;51.571;0.133;96
+Hemsworth;53.613;-1.354;92
+Heath;51.558;0.154;90
+Bernards Heath;51.761;-0.334;82
+Iver Heath;51.536;-0.518;81
+Heighington;53.212;-0.459;64
+Stockton Heath;53.371;-2.574;64
+Flackwell Heath;51.598;-0.706;59
+Bracebridge Heath;53.196;-0.534;57
+Hemsby;52.697;1.692;55
+Hethersett;52.598;1.174;55
+Helsby;53.274;-2.769;52
+Donington le Heath;52.708;-1.378;50
+Cradley Heath;52.472;-2.082;50
+Henfield;50.930;-0.271;48
+Heacham;52.908;0.494;47
+Hebden Bridge;53.741;-2.013;42
+Dickens Heath;52.386;-1.839;40
+Heckington;52.982;-0.299;38
+Sible Hedingham;51.978;0.593;37
+Heaton Chapel;53.430;-2.175;33
+Fernhill Heath;52.230;-2.197;33
+Hemingford Grey;52.318;-0.100;32
+Healing;53.581;-0.162;29
+Henley in Arden;52.290;-1.778;29
+Heage;53.050;-1.447;27
+South Hetton;54.799;-1.407;26
+Headcorn;51.170;0.624;25
+Hemingbrough;53.769;-0.977;25
+Hermitage;51.455;-1.268;22
+Rode Heath;53.114;-2.292;20
+Cheadle Heath;53.402;-2.191;19
+Burgh Heath;51.306;-0.222;19
+Hatfield Heath;51.812;0.212;17
+Nether Heyford;52.221;-1.035;16
+Hockley Heath;52.353;-1.778;16
+Henstridge;50.977;-2.395;15
+Hemyock;50.912;-3.228;15
+Helmsley;54.246;-1.057;15
+Hellifield;54.005;-2.223;14
+Heighington;54.596;-1.618;14
+Heath and Reach;51.945;-0.657;13
+Heddon on the Wall;54.997;-1.794;13
+St. Helens;50.697;-1.112;12
+Herstmonceux;50.890;0.323;11
+Blindley Heath;51.193;-0.051;11
+Hellaby;53.423;-1.241;11
+Castle Hedingham;51.990;0.599;11
+Hyde Heath;51.693;-0.654;10
+Heathfield;50.967;0.256;10
+Helpston;52.632;-0.347;10
+Hevingham;52.743;1.255;10
+Hempnall;52.501;1.300;10
+Upper Heyford;51.936;-1.255;10
+Henham;51.933;0.248;9
+Heather;52.693;-1.424;9
+Hedgerley;51.571;-0.604;9
+Hensall;53.703;-1.107;9
+Potter Heigham;52.718;1.575;8
+Helpringham;52.951;-0.306;8
+Headley;51.281;-0.277;8
+Helmdon;52.090;-1.144;8
+Binfield Heath;51.501;-0.926;7
+Henlade;51.011;-3.042;7
+Heversham;54.242;-2.774;7
+Hemingford Abbots;52.323;-0.119;6
+Henley;52.118;1.150;6
+Heytesbury;51.182;-2.107;5
+Hepworth;52.333;0.913;5
+Henton;51.205;-2.727;5
+Hetton;54.025;-2.060;0
+Hessle;53.725;-0.438;0
+Heslington;53.946;-1.049;0
+Hendon;51.600;-0.217;0
+Helland;50.500;-4.717;0
+Hebron;55.183;-1.683;0
+Healey;54.917;-1.967;0
+Hellington;52.579;1.413;0
+#GB;Scotland
+Helensburgh;56.006;-4.726;132
+Head of Muir;56.006;-3.914;17
+Helmsdale;58.117;-3.653;6
+#GB;Wales
+Hengoed;51.651;-3.232;50
+Pont Henri;51.761;-4.208;10
+Henllan;53.200;-3.467;9
+Heol-y-Cyw;51.547;-3.522;5
+Henfynyw Upper;52.224;-4.272;5
+Herbrandston;51.726;-5.087;0
+#GU;Agana Heights
+Agana Heights Village;13.466;144.748;39
+#GY;Demerara-Mahaica
+Helena Number One;6.673;-57.925;16
+#HK;Eastern District
+Healthy Village;22.291;114.206;53
+Healthy Gardens;22.292;114.204;25
+#HK;Kowloon City
+Celestial Heights;22.319;114.186;33
+Mantin Heights;22.319;114.182;32
+#HR;Bjelovar-Bilogora
+Hercegovac;45.659;17.014;9
+#HR;Koprivnica-Križevci
+Herešin;46.180;16.868;7
+#HT;Nord-Ouest
+Baie de Henne;19.663;-73.209;17
+#HU;Borsod-Abaúj-Zemplén
+Hernádnémeti;48.067;20.983;35
+Hejőbába;47.900;20.950;19
+Hernádkak;48.089;20.964;15
+#HU;Bács-Kiskun
+Helvécia;46.837;19.623;39
+Hercegszántó;45.950;18.939;23
+#HU;Győr-Moson-Sopron
+Hegyeshalom;47.913;17.154;38
+Hegykő;47.619;16.797;17
+Hédervár;47.829;17.453;11
+#HU;Heves County
+Heves;47.600;20.283;113
+Heréd;47.706;19.633;20
+Hevesaranyos;48.017;20.233;6
+#HU;Nógrád
+Héhalom;47.780;19.585;9
+Herencsény;47.978;19.476;5
+#HU;Pest County
+Hernád;47.162;19.433;42
+Hévízgyörk;47.633;19.517;34
+Herceghalom;47.503;18.751;28
+#HU;Vas County
+Hegyfalu;47.354;16.884;7
+#HU;Veszprém
+Herend;47.133;17.750;34
+#HU;Zala County
+Hévíz;46.790;17.184;44
+#ID;East Nusa Tenggara
+Heret;-8.408;120.629;0
+Hepang;-8.710;122.150;0
+Hewa;-8.594;122.706;0
+#ID;West Java
+Hegarmanah;-7.560;107.798;0
+Hegarmulya;-7.314;106.902;0
+Hegarsari;-7.088;107.887;0
+Hegarsari;-7.386;108.539;0
+#IE;Connacht
+Headford;53.467;-9.100;10
+#IL;Central District
+Bat H̱efer;32.334;35.013;53
+Bet Yitsẖaq Sha’ar H̱efer;32.334;34.890;23
+Kfar Hess;32.247;34.936;16
+H̱emed;32.018;34.842;13
+H̱erut;32.240;34.915;13
+Sde H̱emed;32.160;34.943;10
+H̱erev Le’Et;32.401;34.916;10
+Beit H̱erut;32.376;34.874;9
+#IL;Northern District
+H̱eftsi Bah;32.518;35.426;7
+#IL;Tel Aviv
+Herzliya Pituah;32.174;34.803;100
+#IN;Jharkhand
+Hesla;24.063;85.879;63
+Heslā;23.621;85.280;45
+#IN;Karnataka
+Heggadadevankote;12.088;76.330;143
+Hērūr;13.419;74.745;48
+#IN;Kerala
+Hēsabettu;12.719;74.887;52
+#IN;Manipur
+Heingang;24.857;93.947;61
+Heirok;24.586;94.067;30
+#IQ;Duhok
+Hetit;37.038;43.728;27
+Hetite;37.115;43.710;8
+#IR;Bushehr
+Ḩeşār;29.863;50.263;9
+#IR;Chaharmahal and Bakhtiari
+Bābā Ḩeydar;32.329;50.468;112
+#IR;East Azerbaijan
+Herīs;38.248;47.117;105
+#IR;Fars
+Hellak;29.521;51.841;9
+#IR;Hamadan Province
+Ḩesāmābād;34.738;48.007;20
+#IR;Markazi
+Hendūdar;33.780;49.231;19
+#IR;Māzandarān
+Hendū Kolā;36.467;52.434;14
+#IR;Qazvin Province
+Ḩeşār Kharvān;36.208;50.221;39
+#IR;Razavi Khorasan
+Hemmatābād;36.353;59.667;16
+Hemmatābād;36.298;58.463;13
+#IR;Tehran
+Ḩeşār-e Bālā;35.675;52.040;5
+#IR;Yazd Province
+Herāt;30.054;54.373;130
+#IR;Zanjan
+Ḩey;35.657;48.710;13
+#IS;South
+Hella;63.835;-20.401;9
+#IS;West
+Hellissandur;64.918;-23.886;5
+#IT;Lazio
+Borgo Hermada;41.306;13.172;30
+#JM;Saint Andrew Parish
+Mona Heights;18.014;-76.752;29
+#JP;Aichi
+Heian;35.195;136.931;31
+#JP;Shizuoka
+Heda;34.963;138.785;37
+#JP;Tokyo
+Heiwadai;35.758;139.660;138
+#KM;Grande Comore
+Héroumbili;-11.544;43.380;15
+Hetsa;-11.845;43.316;8
+#KY;
+Hell;19.380;-81.407;21
+Molusca Heights;19.732;-79.787;13
+#LU;Clervaux
+Heinerscheid;50.096;6.088;7
+#LU;Esch-sur-Alzette
+Hellange;49.508;6.150;9
+#LU;Luxembourg
+Helmsange;49.653;6.141;31
+Hesperange;49.568;6.151;19
+Heisdorf;49.672;6.142;16
+#LU;Mersch
+Helmdange;49.694;6.142;8
+Heffingen;49.769;6.240;6
+#LU;Wiltz
+Heiderscheid;49.887;5.979;7
+#MN;Hentiy
+Herlen;47.300;110.567;0
+#MX;Baja California
+Ejido Hermosillo;32.512;-114.923;51
+Maclovio Herrera (Colonia Aviación);32.542;-116.636;12
+Héroes de la Independencia;31.611;-115.890;8
+#MX;Campeche
+Hecelchakán;20.177;-90.134;103
+#MX;Chiapas
+Hermenegildo Galeana;15.553;-93.007;12
+Héroes de Chapultepec;16.069;-92.286;12
+Hermenegildo Galeana;16.577;-93.359;11
+Rómulo Calzada (La Herradura);17.342;-93.553;9
+Niños Héroes;16.108;-92.623;8
+Hermenegildo Galeana;17.314;-91.792;7
+Hermosillo;14.994;-92.197;6
+Amador Hernández;16.538;-91.333;5
+#MX;Chihuahua
+Hermenegildo Galeana;30.113;-107.616;0
+#MX;Coahuila
+Hércules;28.043;-103.791;39
+#MX;Durango
+Gabriel Hernández (Mancinas);23.812;-104.024;13
+Los Herrera;25.162;-105.503;7
+Héroe de Nacozari;24.019;-104.383;5
+Villa Hermosa;24.848;-105.122;5
+#MX;Guanajuato
+Vista Hermosa;20.754;-101.519;10
+Los Hernández;20.691;-101.136;6
+Colonia Hermosillo;20.578;-101.528;6
+Ejido Hernández Álvarez;21.502;-101.218;5
+Colorado de Herrera;20.319;-101.844;5
+#MX;Guerrero
+Villa Hermosa (Las Pozas);17.634;-101.466;15
+Villa Hermosa;16.939;-99.330;14
+San José Vista Hermosa;16.992;-98.681;9
+Colonia General Heliodoro Castillo (Chicahuales);17.512;-99.918;6
+#MX;Hidalgo
+La Heredad;20.513;-99.231;6
+#MX;Jalisco
+Vista Hermosa;19.693;-103.340;35
+#MX;Michoacán
+Vista Hermosa de Negrete;20.273;-102.474;108
+Ixtlán de los Hervores;20.168;-102.394;46
+San Felipe de los Herreros;19.617;-102.181;19
+Héroes de Chapultepec (Rodeo de San Antonio);20.311;-101.502;17
+Colonia Niños Héroes;20.038;-102.714;9
+Campo Hermoso;19.843;-100.405;8
+Cañada del Herrero;19.819;-101.196;7
+Héroes de la Revolución;20.181;-101.706;7
+Heriberto Jara (La Presa);19.912;-100.601;5
+#MX;Morelos
+San José Vista Hermosa;18.655;-99.266;44
+Niños Héroes;18.765;-98.956;5
+Colonia Vista Hermosa;18.757;-99.354;5
+#MX;México
+El Cerrillo Vista Hermosa;19.323;-99.543;87
+Vista Hermosa;19.516;-99.223;63
+Arroyo Vista Hermosa;19.338;-99.549;32
+San Juan Tomasquillo Herradura;19.172;-99.404;13
+La Herradura;19.040;-99.585;11
+Loma Hermosa;19.634;-99.630;8
+Hermiltepec;18.992;-100.371;6
+La Herradura;19.416;-99.478;5
+#MX;Nayarit
+Heriberto Jara;21.052;-104.518;8
+Heroico Batallón de San Blas;21.905;-105.161;6
+#MX;Nuevo León
+Héctor Caballero;25.636;-100.127;58
+Los Herreras;25.908;-99.406;16
+Aquiles Serdán (La Hediondilla);24.961;-100.716;5
+#MX;Oaxaca
+Heroica Villa de San Blas Atempa;16.326;-95.227;120
+Heroica Ciudad de Ejutla de Crespo;16.565;-96.732;97
+Vista Hermosa;17.796;-97.757;16
+San Lorenzo Vista Hermosa;17.959;-98.069;14
+Heroica San Martín de los Cansecos;16.656;-96.729;8
+Vista Hermosa;16.536;-98.176;7
+Vista Hermosa;18.028;-96.450;7
+Villa Hermosa;16.210;-95.124;5
+#MX;Puebla
+San Isidro Vista Hermosa;18.506;-97.400;32
+Coronel Tito Hernández;20.456;-97.736;24
+Tlamanca de Hernández;19.956;-97.815;19
+Putlunichuchut (Vista Hermosa);20.156;-97.616;13
+Hermenegildo Galeana;18.257;-98.102;10
+Vista Hermosa;19.118;-97.731;9
+Vista Hermosa Zayulapa;18.431;-97.098;9
+Vista Hermosa;20.484;-97.902;8
+Vista Hermosa;19.910;-97.783;7
+Hernández;19.094;-97.800;7
+Héroes del Cinco de Mayo;19.822;-97.597;7
+Bibiano Hernández;20.084;-97.698;6
+Vista Hermosa;18.076;-98.133;5
+Villa Hermosa (San José);19.259;-97.080;5
+#MX;Querétaro
+Vista Hermosa (Cuasinada);20.369;-100.013;14
+Vista Hermosa;20.755;-100.172;7
+#MX;San Luis Potosí
+Hernández;23.033;-102.038;27
+La Herradura;23.028;-101.745;22
+La Herradura;21.442;-98.949;12
+#MX;Sinaloa
+Heriberto Valdez Romero (El Guayabo);25.941;-109.137;21
+Héroes Mexicanos;25.767;-108.751;5
+Herculano de la Rocha;25.628;-108.309;5
+Campo Cinco Hermanos (Emiliano Zapata);24.809;-107.859;5
+#MX;Tabasco
+Hermenegildo Galeana 2da. Sección;18.171;-93.135;19
+Hermenegildo Galeana;17.691;-93.002;9
+Hermenegildo Galeana (Chiveros);17.882;-92.468;5
+#MX;Tamaulipas
+Maclovio Herrera;22.501;-98.086;15
+#MX;Veracruz
+Cazones de Herrera;20.704;-97.310;43
+Hermenegildo J. Aldana;18.006;-94.612;23
+Helio García Alfaro;17.260;-94.288;16
+Vicente Herrera;20.577;-97.349;12
+Hermanos Cedillo;17.253;-94.613;12
+Metlac Hernández (Metlac Primero);18.977;-97.143;11
+Niños Héroes;17.435;-94.500;11
+Vista Hermosa;17.924;-95.061;10
+Vista Hermosa;18.427;-95.320;8
+Vista Hermosa de Madero;20.370;-97.432;8
+Herón Proal;19.013;-96.097;8
+Hermenegildo Galeana;20.464;-97.156;8
+Cahuapan (Anexo Niños Héroes);17.453;-94.552;6
+Villa Hermosa;18.971;-97.159;6
+Villa Hermosa;20.956;-97.585;6
+Villa Hermosa (Villa Nueva);18.606;-96.844;5
+Colonia Hermosa;18.125;-95.049;5
+#MY;Johor
+Kemajuan Tanah Lok Heng Barat;1.722;104.091;63
+#MY;Kelantan
+Hendrop;4.719;101.552;13
+#NA;Erongo Region
+Henties Bay;-22.116;14.284;56
+#NL;Friesland
+Heeg;52.969;5.611;22
+Heechterp;53.210;5.822;18
+Hemrik;53.032;6.139;7
+Hemelum;52.881;5.456;6
+#NL;Gelderland
+Heerde;52.387;6.040;88
+Hengstdal;51.833;5.883;70
+Heteren;51.957;5.756;48
+'s-Heerenberg;51.877;6.259;47
+Hengelo;52.051;6.310;45
+Hedel;51.748;5.261;44
+Heelsum;51.984;5.758;32
+Hees;51.841;5.828;29
+De Heeze;52.201;5.954;25
+Herwijnen;51.827;5.129;23
+Het Loo;52.234;5.953;13
+Heumen;51.765;5.844;10
+Heerewaarden;51.818;5.393;10
+Hellouw;51.827;5.176;8
+Heveadorp;51.975;5.812;8
+Herwen;51.885;6.100;8
+Hernen;51.834;5.681;7
+Heilig Landstichting;51.819;5.883;7
+#NL;Groningen
+Helpman;53.198;6.580;60
+Heiligerlee;53.157;7.010;14
+Hellum;53.238;6.839;5
+#NL;Limburg
+Heer;50.838;5.730;76
+Heythuysen;51.250;5.899;64
+De Heeg;50.825;5.723;63
+Helden;51.319;6.000;55
+Heugem;50.828;5.708;46
+Heel;51.179;5.894;40
+Herkenbosch;51.153;6.064;39
+Herten;51.181;5.963;33
+Heksenberg;50.921;5.974;24
+Heijen;51.675;5.981;16
+Hegelsom;51.439;6.039;12
+Heide;51.068;5.872;10
+Heide;51.241;6.043;6
+#NL;North Brabant
+Heesch;51.734;5.527;128
+Heeze;51.383;5.571;99
+Heeswijk-Dinther;51.651;5.475;80
+Woenselse Heide;51.483;5.467;52
+Heusdenhout;51.588;4.819;52
+Helvoirt;51.632;5.231;36
+Heesterakker;51.486;5.497;28
+Herpen;51.772;5.642;24
+Heusden;51.384;5.764;14
+Heerle;51.519;4.360;13
+Heusden;51.734;5.139;13
+Heihoek;51.759;5.498;10
+Herpt;51.729;5.156;7
+Helenaveen;51.390;5.917;7
+Helwijk;51.676;4.432;6
+Heeseind;51.736;5.422;5
+Heijningen;51.656;4.408;5
+#NL;North Holland
+Heemstede;52.350;4.623;256
+Hensbroek;52.658;4.885;17
+Hem;52.661;5.183;16
+Heemskerkerduin;52.508;4.632;8
+Hemelrijk;52.378;4.895;6
+#NL;Overijssel
+Heino;52.437;6.233;65
+Het Oostrik;52.250;6.217;24
+Hengevelde;52.199;6.636;15
+Hellendoorn;52.388;6.451;7
+#NL;South Holland
+Heerjansdam;51.836;4.564;38
+Heijplaat;51.893;4.421;14
+Ter Heijde;52.030;4.168;7
+Heenweg;51.982;4.181;7
+Heinenoord;51.826;4.477;6
+#NL;Utrecht
+Huis ter Heide;52.112;5.256;13
+Hei- en Boeicop;51.945;5.082;10
+Heeswijk;52.052;4.969;7
+#NO;Akershus
+Hemnes;59.721;11.455;6
+#NO;Buskerud
+Hemsedal;60.863;8.553;19
+#NO;Finnmark
+Hesseng;69.688;29.997;16
+#NO;Innlandet
+Heggenes;61.144;9.069;0
+#NO;Nordland
+Hemnesberget;66.225;13.616;13
+#NO;Rogaland
+Hellvik;58.478;5.878;6
+#NO;Telemark
+Herre;59.104;9.562;13
+#NO;Trøndelag
+Hell;63.446;10.901;19
+Hegra;63.464;11.115;6
+#NO;Vestland
+Hermansverk;61.185;6.850;21
+#NO;Østfold
+Heiås;59.700;11.298;7
+#NZ;Auckland
+Henderson;-36.880;174.620;188
+Saint Heliers;-36.850;174.867;118
+Western Heights;-36.878;174.610;99
+Pakuranga Heights;-36.908;174.880;99
+Unsworth Heights;-36.754;174.721;66
+Helensville;-36.678;174.450;34
+#NZ;Canterbury
+Hei Hei;-43.528;172.520;35
+Heathcote Valley;-43.578;172.712;24
+#NZ;Northland
+Mangawhai Heads;-36.088;174.570;28
+Whangarei Heads;-35.817;174.500;10
+#NZ;Southland
+Heidelberg;-46.428;168.370;24
+#NZ;Wellington Region
+Heretaunga;-41.150;175.033;25
+Heretaunga;-41.138;175.020;25
+#PA;Coclé
+Vista Hermosa;8.527;-80.375;31
+#PA;Panamá
+Vista Hermosa;9.115;-79.359;47
+#PA;Panamá Oeste Province
+La Herradura;8.852;-79.806;63
+#PE;Lambayeque
+Monte Hermoso;-6.470;-79.957;7
+#PE;Lima region
+Herbay Bajo;-13.130;-76.395;6
+Punta Hermosa;-12.333;-76.817;0
+#PE;Loreto
+Pampa Hermosa;-7.200;-75.300;0
+Genaro Herrera;-4.907;-73.668;0
+#PH;Bicol Region
+Herrera;13.269;123.577;22
+#PH;Central Visayas
+Garcia Hernandez;9.614;124.295;26
+Valle Hermoso;9.794;124.237;21
+#PH;Eastern Visayas
+Hernani;11.326;125.619;22
+#PH;Western Visayas
+Dos Hermanas;10.742;123.038;93
+#PL;Lower Silesia
+Osiedle Henrykowskie;51.090;17.053;54
+Henryków;50.653;17.010;32
+#PL;Pomerania
+Hel;54.604;18.804;41
+#PL;Silesia
+Herby;50.753;18.888;24
+#PR;Aguadilla
+Rafael Hernandez;18.471;-67.079;15
+#PT;Azores
+Angra do Heroísmo;38.654;-27.218;120
+#RO;Alba County
+Henig;46.106;23.731;5
+#RO;Bacău County
+Helegiu;46.350;26.750;72
+Hemeiuș;46.626;26.854;13
+#RO;Botoșani County
+Fundu Herții;48.113;26.314;7
+#RO;Buzău County
+Heliade Rădulescu;45.292;27.121;10
+#RO;Caraș-Severin County
+Băile Herculane;44.880;22.413;60
+#RO;Covasna County
+Herculian;46.134;25.710;10
+#RO;Giurgiu County
+Herăști;44.212;26.359;21
+#RO;Iași County
+Heci;47.343;26.662;23
+Hermeziu;47.444;27.553;9
+Heleșteni;47.203;26.878;7
+#RO;Mureș County
+Hetiur;46.271;24.771;9
+#RO;Suceava
+Herla;47.443;26.013;13
+#RO;Sălaj County
+Hereclean;47.250;23.017;37
+#RO;Timiș County
+Herendești;45.651;21.859;6
+#RS;Vojvodina
+Hetin;45.662;20.791;11
+#SE;Dalarna
+Hedemora;60.280;15.989;74
+#SE;Gotland
+Hemse;57.238;18.374;17
+#SE;Gävleborg
+Hedesunda;60.400;17.000;11
+#SE;Jämtland
+Hede;62.414;13.513;8
+#SE;Jönköping
+Hestra;57.442;13.596;13
+Hestra;57.917;14.583;13
+#SE;Stockholm
+Hemmesta;59.323;18.487;46
+#SE;Uppsala
+Heby;59.938;16.862;27
+#SE;Västra Götaland
+Herrljunga;58.077;13.027;40
+Henån;58.238;11.676;22
+#SE;Östergötland
+Herrestad;58.383;14.800;24
+#SG;
+Henderson Estate;1.289;103.823;133
+Braddell Heights Estate;1.345;103.865;98
+#SK;Banská Bystrica Region
+Heľpa;48.861;19.969;25
+#SK;Prešov Region
+Hertník;49.207;21.238;10
+Hervartov;49.247;21.205;5
+#SR;Sipaliwini District
+Benzdorp (Monte Hermon);3.672;-54.104;6
+#TN;Mahdia Governorate
+Hebira;35.168;10.229;32
+#TN;Nabeul Governorate
+Menzel Heurr;36.728;10.958;55
+Hennchir Ksar Rhaleb;36.983;11.050;45
+#TN;Sfax Governorate
+Hencha;35.122;10.742;76
+#TR;Bitlis
+Heybeli;38.949;43.042;8
+#TR;Diyarbakır Province
+Hendekköy;38.156;39.627;10
+#TR;Eskişehir
+Hekimdağ;39.909;30.565;0
+#TR;Istanbul
+Heybeliada;40.876;29.089;44
+#TR;Kocaeli
+Hereke;40.786;29.615;0
+#TR;Malatya
+Hekimhan;38.816;37.929;139
+#TR;Rize Province
+Hemşin;41.048;40.898;13
+#UA;Cherkasy
+Helmiaziv;49.822;31.836;48
+#UA;Chernivtsi
+Hertsa;48.148;26.262;21
+#UA;Crimea
+Heroyiv Stalinhradu;44.939;34.055;25
+Heroyske;45.139;33.747;17
+#UA;Kharkiv
+Hetmanivka;49.745;37.103;7
+#UA;Kherson
+Heroyske;46.515;31.893;6
+#UA;Kyiv Oblast
+Hermanivka;49.994;30.561;11
+#UA;Luhansk
+Heorhiivka;48.423;39.253;63
+#UA;Odesa
+Herbyné;48.176;29.741;5
+#UA;Poltava
+Heroyiv Mariupolya;49.088;33.424;113
+#UA;Zakarpattia
+Velyki Heyivtsi;48.509;22.331;11
+Hecha;48.140;22.657;10
+Heten;48.275;22.382;8
+Mali Heyivtsi;48.497;22.301;8
+Hetynia;48.085;23.014;8
+#US;Alabama
+Cahaba Heights;33.464;-86.732;53
+Headland;31.351;-85.342;47
+Heflin;33.649;-85.587;35
+Henagar;34.635;-85.767;23
+Valley Head;34.569;-85.615;6
+#US;Alaska
+Healy;63.857;-148.966;10
+#US;Arizona
+Heber-Overgaard;34.414;-110.570;28
+Central Heights-Midland City;33.404;-110.815;25
+#US;Arkansas
+Helena-West Helena;34.529;-90.590;111
+West Helena;34.551;-90.642;77
+Heber Springs;35.491;-92.031;72
+Helena;34.530;-90.592;55
+Bethel Heights;36.214;-94.129;25
+Oak Grove Heights;36.121;-90.511;10
+Hermitage;33.447;-92.174;8
+#US;California
+Boyle Heights;34.034;-118.205;928
+Healdsburg;38.610;-122.869;117
+Irvine Health and Science Complex;33.658;-117.765;86
+Ladera Heights;33.994;-118.375;65
+Saint Helena;38.505;-122.470;58
+La Habra Heights;33.961;-117.951;55
+Heber;32.731;-115.530;43
+San Antonio Heights;34.156;-117.656;34
+East Richmond Heights;37.945;-122.314;33
+Wofford Heights;35.707;-118.456;22
+Taft Heights;35.135;-119.473;19
+Herald;38.296;-121.244;12
+Mount Hermon;37.051;-122.059;10
+#US;Colorado
+Federal Heights;39.851;-104.999;124
+Shaw Heights;39.852;-105.043;51
+Heritage Hills;39.543;-104.879;7
+#US;Connecticut
+Hebron;41.658;-72.366;93
+Heritage Village;41.486;-73.238;37
+#US;District of Columbia
+Lincoln Heights;38.895;-76.929;89
+Congress Heights;38.843;-77.000;82
+#US;Florida
+Olympia Heights;25.727;-80.355;135
+Hernando;28.900;-82.375;91
+Fuller Heights;27.909;-81.998;88
+Richmond Heights;25.631;-80.369;85
+Heathrow;28.763;-81.372;59
+Ridge Wood Heights;27.287;-82.513;48
+Holden Heights;28.497;-81.388;37
+Harbour Heights;26.991;-82.002;30
+Lake Helen;28.981;-81.233;27
+Hernando Beach;28.469;-82.659;23
+Heritage Pines;28.425;-82.621;21
+Harlem Heights;26.516;-81.928;20
+Keystone Heights;29.786;-82.031;14
+Paradise Heights;28.624;-81.544;12
+#US;Georgia
+Hephzibah;33.314;-82.097;39
+Helena;32.074;-82.915;29
+Henderson;32.008;-81.259;16
+Helen;34.701;-83.732;5
+#US;Hawaii
+Hālawa Heights;21.378;-157.914;134
+‘Aiea Heights;21.391;-157.921;55
+Robinson Heights;21.383;-158.029;51
+He‘eia;21.431;-157.816;50
+St. Louis Heights;21.298;-157.804;41
+Kamehameha Heights;21.334;-157.863;31
+Hanapēpē Heights;21.916;-159.590;27
+Helemano;21.536;-158.019;25
+‘Ālewa Heights;21.341;-157.848;23
+Diamond Head;21.263;-157.796;13
+#US;Idaho
+Heyburn;42.559;-113.764;32
+#US;Illinois
+Herrin;37.803;-89.028;129
+Palos Heights;41.668;-87.796;125
+Harwood Heights;41.967;-87.808;86
+Peoria Heights;40.747;-89.574;60
+South Chicago Heights;41.481;-87.638;41
+Rosewood Heights;38.887;-90.078;40
+Indian Head Park;41.770;-87.902;38
+Heyworth;40.313;-88.974;29
+Ford Heights;41.506;-87.592;28
+Marquette Heights;40.618;-89.600;27
+Round Lake Heights;42.380;-88.104;27
+Preston Heights;41.492;-88.082;26
+Henry;41.111;-89.356;23
+Herscher;41.049;-88.098;16
+Heritage Lake;40.547;-89.326;15
+Hebron;42.472;-88.432;12
+Hennepin;41.254;-89.342;7
+#US;Indiana
+Hebron;41.319;-87.200;37
+Indian Heights;40.427;-86.126;30
+Heritage Lake;39.728;-86.710;29
+Henryville;38.542;-85.768;19
+Kingsford Heights;41.481;-86.692;14
+#US;Iowa
+Windsor Heights;41.598;-93.708;49
+Elk Run Heights;42.467;-92.257;11
+University Heights;41.655;-91.557;11
+Hedrick;41.173;-92.309;7
+#US;Kansas
+Hesston;38.138;-97.431;38
+Herington;38.671;-96.943;24
+#US;Kentucky
+Highland Heights;39.033;-84.452;72
+Hebron;39.066;-84.701;59
+Hendron;37.039;-88.629;47
+Hebron Estates;38.050;-85.666;11
+Heritage Creek;38.124;-85.720;11
+Ryland Heights;38.958;-84.463;10
+#US;Louisiana
+Henderson;30.313;-91.790;17
+Lockport Heights;29.650;-90.546;13
+Hessmer;31.060;-92.121;8
+#US;Maine
+Hermon;44.810;-68.913;49
+Owls Head;44.082;-69.057;17
+Hebron;44.198;-70.406;11
+#US;Maryland
+District Heights;38.858;-76.889;61
+Marlow Heights;38.821;-76.954;56
+Capitol Heights;38.885;-76.916;46
+Central Park Heights;39.344;-76.671;43
+Indian Head;38.600;-77.156;39
+Berwyn Heights;38.994;-76.911;33
+Braddock Heights;39.419;-77.504;26
+Herald Harbor;39.054;-76.569;26
+Forest Heights;38.810;-76.998;26
+Yale Heights;39.276;-76.691;20
+Coppin Heights/Ash-Co-East;39.307;-76.657;18
+Fairmount Heights;38.901;-76.916;16
+Rognel Heights;39.294;-76.686;15
+Druid Heights;39.308;-76.637;13
+Potomac Heights;38.609;-77.141;11
+Hebron;38.420;-75.688;11
+O'Donnell Heights;39.276;-76.542;10
+Hoes Heights;39.340;-76.637;9
+Heritage Crossing;39.296;-76.628;9
+Loch Lynn Heights;39.393;-79.373;5
+#US;Massachusetts
+Head of Westport;41.621;-71.062;148
+VA Boston Healthcare System, Brockton Campus;42.366;-71.059;55
+Berkshire Heights;42.189;-73.369;38
+Heath;42.673;-72.822;8
+#US;Michigan
+Muskegon Heights;43.201;-86.239;108
+Benton Heights;42.131;-86.407;41
+Saint Helen;44.364;-84.410;27
+Hemlock;43.415;-84.231;15
+Hesperia;43.569;-86.040;9
+#US;Minnesota
+Vadnais Heights;45.057;-93.074;133
+Mendota Heights;44.884;-93.138;112
+Hermantown;46.807;-92.238;97
+Falcon Heights;44.992;-93.166;56
+Oak Park Heights;45.031;-92.793;48
+Hector;44.744;-94.716;11
+Henderson;44.528;-93.908;9
+Henning;46.322;-95.445;8
+Hendricks;44.507;-96.424;7
+Heron Lake;43.795;-95.320;7
+Sacred Heart;44.787;-95.352;5
+#US;Mississippi
+Helena;30.495;-88.496;12
+Hermanville;31.959;-90.840;7
+Heidelberg;31.887;-88.984;7
+#US;Missouri
+Richmond Heights;38.629;-90.320;85
+Herculaneum;38.268;-90.380;39
+Hermann;38.704;-91.437;24
+Wood Heights;39.339;-94.163;7
+Hayti Heights;36.234;-89.770;6
+Hermitage;37.941;-93.316;5
+#US;Montana
+Helena Valley Southeast;46.615;-111.922;82
+Helena Valley West Central;46.663;-112.060;79
+Helena Valley Northwest;46.729;-112.063;35
+Helena Valley Northeast;46.699;-111.952;30
+East Helena;46.590;-111.916;21
+Helena West Side;46.597;-112.113;16
+Heart Butte;48.283;-112.837;6
+#US;Nebraska
+Hebron;40.166;-97.586;15
+Henderson;40.780;-97.812;10
+Hemingford;42.322;-103.073;8
+Hershey;41.159;-101.003;7
+#US;New Hampshire
+Henniker;43.180;-71.822;17
+#US;New Jersey
+Berkeley Heights;40.683;-74.443;142
+Hasbrouck Heights;40.858;-74.081;122
+Haddon Heights;39.877;-75.065;75
+Heathcote;40.389;-74.576;58
+Spring Lake Heights;40.152;-74.039;47
+Woodbury Heights;39.817;-75.155;30
+Seaside Heights;39.944;-74.073;29
+Pemberton Heights;39.963;-74.679;24
+Helmetta;40.377;-74.425;22
+Holiday Heights;39.946;-74.254;21
+Island Heights;39.942;-74.150;17
+Bay Head;40.072;-74.054;10
+#US;New Mexico
+Sandia Heights;35.177;-106.491;32
+Hernandez;36.063;-106.119;9
+Napi Headquarters;36.652;-108.218;7
+#US;New York
+Washington Heights;40.850;-73.935;1526
+Jackson Heights;40.756;-73.885;671
+Morningside Heights;40.810;-73.963;559
+Hell's Kitchen;40.765;-73.991;459
+Morris Heights;40.850;-73.920;410
+Dyker Heights;40.621;-74.010;344
+University Heights;40.860;-73.909;279
+Cambria Heights;40.695;-73.738;203
+Brooklyn Heights;40.695;-73.994;203
+Terrace Heights;40.721;-73.769;154
+West Henrietta;43.040;-77.662;117
+Herkimer;43.026;-74.986;75
+Hewlett;40.643;-73.696;68
+Roslyn Heights;40.789;-73.647;66
+New Hempstead;41.150;-74.034;53
+Wheatley Heights;40.764;-73.370;51
+Glen Head;40.835;-73.624;47
+Herricks;40.755;-73.667;43
+Gordon Heights;40.859;-72.971;40
+Elmira Heights;42.130;-76.821;40
+Heritage Hills;41.340;-73.697;40
+Cayuga Heights;42.460;-76.488;38
+South Hempstead;40.681;-73.615;32
+Crown Heights;41.642;-73.929;28
+Yorktown Heights;41.271;-73.778;18
+Washington Heights;41.470;-74.416;17
+Billington Heights;42.784;-78.626;17
+Cumberland Head;44.716;-73.403;16
+Head of the Harbor;40.903;-73.158;15
+Hewlett Harbor;40.636;-73.682;13
+Port Henry;44.048;-73.460;11
+Jefferson Heights;42.234;-73.882;11
+Shelter Island Heights;41.084;-72.356;10
+Plandome Heights;40.803;-73.704;10
+Heuvelton;44.618;-75.407;7
+Hemlock;42.794;-77.606;6
+#US;North Carolina
+Hendersonville;35.319;-82.461;138
+Nags Head;35.957;-75.624;29
+Hertford;36.190;-76.466;21
+Hemby Bridge;35.104;-80.628;17
+Barker Heights;35.311;-82.444;13
+South Henderson;36.308;-78.407;12
+Dobbins Heights;34.905;-79.692;8
+#US;North Dakota
+Hettinger;46.001;-102.637;13
+Hebron;46.901;-102.045;7
+#US;Ohio
+Warrensville Heights;41.435;-81.536;135
+University Heights;41.498;-81.537;132
+Monfort Heights;39.188;-84.595;119
+Bedford Heights;41.417;-81.527;106
+Heath;40.023;-82.445;105
+Richmond Heights;41.553;-81.510;105
+Perry Heights;40.795;-81.473;84
+Highland Heights;41.552;-81.478;84
+Grandview Heights;39.980;-83.041;73
+Champion Heights;41.290;-80.846;65
+Mount Healthy;39.234;-84.546;60
+Miami Heights;39.165;-84.721;47
+Salem Heights;39.072;-84.378;38
+Lincoln Heights;40.770;-82.481;38
+Lincoln Heights;39.239;-84.456;34
+Mount Healthy Heights;39.270;-84.568;33
+Day Heights;39.174;-84.226;26
+Saint Henry;40.418;-84.640;24
+Hebron;39.962;-82.491;24
+Newburgh Heights;41.450;-81.663;21
+Brooklyn Heights;41.425;-81.688;15
+Boston Heights;41.265;-81.513;13
+McKinley Heights;41.184;-80.717;11
+Twinsburg Heights;41.306;-81.460;9
+Arlington Heights;39.215;-84.456;7
+Berlin Heights;41.325;-82.493;7
+Cuyahoga Heights;41.435;-81.657;6
+#US;Oklahoma
+Henryetta;35.440;-95.982;58
+Heavener;34.889;-94.601;33
+Healdton;34.233;-97.488;28
+Hennessey;36.109;-97.899;22
+Helena;36.546;-98.270;14
+#US;Oregon
+Saint Helens;45.864;-122.806;129
+Heppner;45.353;-119.558;13
+#US;Pennsylvania
+Hershey;40.286;-76.650;143
+Natrona Heights;40.623;-79.730;109
+Wynnefield Heights;40.003;-75.205;76
+Clifton Heights;39.929;-75.296;67
+Arlington Heights;40.990;-75.216;63
+Hellertown;40.580;-75.341;58
+Warminster Heights;40.187;-75.082;41
+Palmer Heights;40.687;-75.262;38
+Hemlock Farms;41.327;-75.037;33
+Chester Heights;39.890;-75.475;26
+Wayne Heights;39.744;-77.554;25
+Lawson Heights;40.292;-79.389;22
+Reynolds Heights;41.345;-80.394;21
+Chevy Chase Heights;40.637;-79.144;15
+Cornwells Heights;40.077;-74.949;14
+Hasson Heights;41.449;-79.677;14
+Lake Heritage;39.810;-77.184;13
+Hebron;40.339;-76.399;13
+Woodland Heights;41.410;-79.712;13
+Shenandoah Heights;40.828;-76.207;12
+Heidelberg;40.392;-80.091;12
+Lenape Heights;40.764;-79.521;12
+Hereford;40.449;-75.552;9
+Kapp Heights;40.900;-76.808;9
+Sewickley Heights;40.557;-80.163;8
+Hegins;40.651;-76.498;8
+Herminie;40.263;-79.718;8
+Heilwood;40.621;-78.915;7
+Heidlersburg;39.949;-77.146;7
+Patterson Heights;40.740;-80.329;6
+Marion Heights;40.804;-76.465;6
+#US;South Carolina
+Wilkinson Heights;33.490;-80.832;25
+Heath Springs;34.593;-80.675;9
+#US;South Dakota
+Ashland Heights;44.130;-103.125;8
+#US;Tennessee
+Colonial Heights;36.485;-82.503;69
+Henderson;35.439;-88.641;66
+Henning;35.673;-89.573;9
+Helenwood;36.430;-84.544;9
+#US;Texas
+Hewitt;31.462;-97.196;143
+Henderson;32.153;-94.799;135
+Glenn Heights;32.549;-96.857;120
+Helotes;29.578;-98.690;86
+Heath;32.837;-96.475;82
+Alamo Heights;29.485;-98.466;80
+Hempstead;30.097;-96.078;71
+Hebbronville;27.307;-98.680;46
+Hearne;30.879;-96.593;45
+Laguna Heights;26.080;-97.259;35
+Balcones Heights;29.488;-98.552;33
+Henrietta;33.817;-98.195;30
+Hedwig Village;29.777;-95.517;26
+Saint Hedwig;29.414;-98.200;21
+Heidelberg;26.197;-97.880;17
+Porter Heights;30.152;-95.322;17
+Hemphill;31.341;-93.847;12
+#US;Utah
+South Jordan Heights;40.564;-111.949;371
+Heber City;40.507;-111.413;92
+Fruit Heights;41.032;-111.902;61
+Helper;39.684;-110.855;21
+River Heights;41.722;-111.821;19
+Henefer;41.017;-111.498;9
+#US;Vermont
+North Hero;44.831;-73.273;8
+#US;Virginia
+Madison Heights;37.431;-79.123;113
+Mount Hermon;36.678;-79.422;40
+Henry Fork;36.966;-79.870;12
+Villa Heights;37.295;-79.978;8
+Villa Heights;36.697;-79.904;7
+Heathsville;37.918;-76.472;1
+#US;Washington
+Terrace Heights;46.606;-120.440;69
+Airway Heights;47.645;-117.593;66
+Clarkston Heights-Vineland;46.387;-117.083;63
+Prairie Heights;47.149;-122.105;44
+Longview Heights;46.180;-122.957;39
+Maple Heights-Lake Desire;47.444;-122.097;32
+Sisco Heights;48.115;-122.097;27
+Arlington Heights;48.202;-122.062;23
+Fife Heights;47.259;-122.346;21
+Swede Heaven;48.284;-121.728;8
+#US;West Virginia
+Hooverson Heights;40.325;-80.578;26
+Hepzibah;39.333;-80.335;6
+#US;Wisconsin
+Hewitt;44.645;-90.100;8
+#UY;Colonia
+Nueva Helvecia;-34.300;-57.233;101
+#VE;Táchira
+Garcia de Hevia Municipality;8.317;-72.252;0
+#ZA;Free State
+Hertzogville;-28.128;25.504;113
+#ZA;Mpumalanga
+Hectorspruit;-25.441;31.684;37
+#ZA;Western Cape
+Saint Helena Bay;-32.767;18.033;138
+Heidelberg;-34.091;20.957;99
+Herolds Bay;-34.048;22.397;13
+#ZW;Manicaland
+Headlands;-18.277;32.051;17
+
+he la te;Herāt;AF
+henrique de carvalho;Saurimo;AO
+he ba te;Hobart;AU
+henteu;Gent;BE
+hento;Gent;BE
+hesiphi;Recife;BR
+hesipi;Recife;BR
+heulodeuna;Hrodna;BY
+hemiltana;Hamilton;CA
+hetian;Gujangbagh;CN
+he tian;Gujangbagh;CN
+heotyen si;Gujangbagh;CN
+hei yu shan;Karamay;CN
+he yuan;Heyuan;CN
+heowian si;Heyuan;CN
+heng tai chhi;Xingtai;CN
+heung chau;Zhuhai;CN
+heungschan;Shiqi;CN
+heungshan;Shiqi;CN
+he nan fu;Luoyang;CN
+he tse;Heze;CN
+he ze;Heze;CN
+heojjeo si;Heze;CN
+heyang;Hechuan;CN
+he chuan;Hechuan;CN
+he shan;Heshan;CN
+henan;Hengyang;CN
+henchow;Hengyang;CN
+heng chou;Hengyang;CN
+heng iong;Hengyang;CN
+heng nan;Hengyang;CN
+heng yang ch eng;Hengyang;CN
+heng yang shih;Hengyang;CN
+hengchow;Hengyang;CN
+hengjang;Hengyang;CN
+heng yang;Hengyang;CN
+heong yang si;Hengyang;CN
+heng chui chhi;Hengshui;CN
+heng cui;Hengshui;CN
+heng shui ch eng kuan;Hengshui;CN
+heng shui hsien;Hengshui;CN
+heng shui;Hengshui;CN
+heongsu i si;Hengshui;CN
+hefej;Hefei;CN
+hefey;Hefei;CN
+heyfey;Hefei;CN
+he fei;Hefei;CN
+hefe i;Hefei;CN
+heopei si;Hefei;CN
+hephe i;Hefei;CN
+hexfey;Hefei;CN
+he bi;Hebi;CN
+heobi si;Hebi;CN
+heihow;Haikou;CN
+hei ho;Heihe;CN
+hek ho chhi;Heihe;CN
+hei he;Heihe;CN
+he gang;Hegang;CN
+heogang si;Hegang;CN
+he zhou;Hezhou;CN
+heojeou si;Hezhou;CN
+he chi shi;Hechi;CN
+hemburga;Hamburg;DE
+helzenkirxen;Gelsenkirchen;DE
+hemnica;Chemnitz;DE
+heliopolo;Heliopolis;EG
+herioporisu;Heliopolis;EG
+helouan;Ḩalwān;EG
+helwan;Ḩalwān;EG
+hermopolis parva;Damanhur;EG
+hermupolis parva;Damanhur;EG
+herezo;Jerez de la Frontera;ES
+he lei si de la fu long te la;Jerez de la Frontera;ES
+heleseudelapeulontela;Jerez de la Frontera;ES
+heilsinci;Helsinki;FI
+hel sinki;Helsinki;FI
+helsenkis;Helsinki;FI
+helsingfors;Helsinki;FI
+helsingi;Helsinki;FI
+helsinko;Helsinki;FI
+helsinky;Helsinki;FI
+helsinqui;Helsinki;FI
+helsset;Helsinki;FI
+he er xin ji;Helsinki;FI
+helasinki;Helsinki;FI
+helsingki;Helsinki;FI
+herushinki;Helsinki;FI
+heantun;Wolverhampton;GB
+he er he pan jing shi dun;Kingston upon Hull;GB
+heung gong;Hong Kong;HK
+heankean;Hong Kong;HK
+he ping gang;Port-de-Paix;HT
+hego dublineko konderria;South Dublin;IE
+herusale;Jerusalem;IL
+hefa;Haifa;IL
+heifa;Haifa;IL
+hepha;Haifa;IL
+heyfa;Haifa;IL
+hewler;Erbil;IQ
+heredi;Karaj;IR
+heng xu he;Yokosuka;JP
+heng bang;Yokohama;JP
+heng bin shi;Yokohama;JP
+he ge shan;Wakayama;JP
+heijo;Pyongyang;KP
+heizyo;Pyongyang;KP
+heunglam;Hŭngnam;KP
+heju;Haeju;KP
+heitaku;Pyeongtaek;KR
+hesperides;Benghazi;LY
+heroica veracruz;Veracruz;MX
+heroica puebla de zaragoza;Puebla;MX
+heroica nogales;Nogales;MX
+hermosiljas;Hermosillo;MX
+herimosilo;Hermosillo;MX
+heigeu;The Hague;NL
+heuloning eon;Groningen;NL
+heneral santos;General Santos;PH
+heleb;Aleppo;SY
+heseke;Al Ḩasakah;SY
+hesice;Al Ḩasakah;SY
+heng ci wei er;Huntsville;US
+heoncheubil;Huntsville;US
+hellings mill;Phoenix;US
+heng ting dun bi qi;Huntington Beach;US
+heontingteonbichi;Huntington Beach;US
+hendason;Henderson;US
+hendeoseun;Henderson;US
+heng de sen;Henderson;US
+he jing shi;Hà Tĩnh;VN
+he nei;Hanoi;VN

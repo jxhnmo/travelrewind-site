@@ -1,0 +1,337 @@
+#AM;Ararat
+Nor Kyank;39.902;44.630;28
+Nor Kyurin;40.074;44.497;12
+#AM;Shirak
+Nor Kyank;40.658;43.932;16
+#AU;New South Wales
+Kyogle;-28.623;152.997;22
+Kyle Bay;-33.988;151.099;10
+Kyeemagh;-33.951;151.162;9
+#AU;Victoria
+Kyabram;-36.313;145.050;71
+Kyneton;-37.244;144.451;69
+#AZ;Baki
+Kyurdakhany;40.548;49.922;66
+#AZ;Lerik District
+Kyalakhan;38.647;48.340;9
+#AZ;Shaki
+Kyudyurlyu;41.083;47.129;5
+#CI;Vallée du Bandama District
+Kyohan;8.527;-5.117;5
+#CN;Qinghai
+Kyinzhi;34.147;100.188;0
+#CY;Limassol
+Kyperoúnta;34.938;32.976;16
+#CZ;Carlsbad Region
+Kynšperk nad Ohří;50.119;12.530;45
+Lázně Kynžvart;50.011;12.625;16
+#CZ;Central Bohemia
+Kyšice;50.091;14.106;6
+#CZ;Moravian-Silesian Region
+Kyjovice;49.832;18.042;8
+#CZ;Plzeň Region
+Kyšice;49.753;13.486;11
+#CZ;Prague
+Kyje;50.097;14.548;100
+#CZ;South Moravian
+Kyjov;49.010;17.123;105
+#DE;Brandenburg
+Kyritz;52.942;12.397;103
+#DE;Rheinland-Pfalz
+Kyllburg;50.039;6.595;11
+Kyllburgweiler;50.050;6.617;1
+#FI;Central Finland
+Kyyjärvi;63.033;24.567;11
+#FI;North Ostrobothnia
+Kynsilehto;65.030;25.539;17
+#FI;Pirkanmaa
+Kyttälä;61.498;23.769;34
+Kylmäkoski;61.154;23.689;26
+Etelä-Kyttälä;61.497;23.769;17
+Pohjois-Kyttälä;61.500;23.769;17
+#FI;South Karelia
+Kylpylä;61.060;28.191;11
+#FI;Southwest Finland
+Kyrö;60.700;22.750;0
+#GB;Scotland
+Kyle of Lochalsh;57.284;-5.711;6
+#GR;Attica
+Kypséli;37.760;23.454;21
+Agia Kyriakií Spáton;37.993;23.978;9
+Kýthira;36.150;22.990;3
+#GR;Central Greece
+Kými;38.635;24.103;67
+Kyriáki;38.354;22.788;18
+#GR;Central Macedonia
+Kýmina;40.614;22.693;32
+Kypséli;40.556;22.494;5
+#GR;East Macedonia and Thrace
+Kýria;41.099;24.289;15
+Kyprínos;41.575;26.229;11
+#GR;Epirus
+Agía Kyriakí;39.523;20.884;1
+#GR;Ionian Islands
+Kynopiástes;39.568;19.884;11
+Kyrá Chrysikoú;39.640;19.835;6
+#GR;Peloponnese
+Kyparissía;37.251;21.674;50
+Kyrás Vrýsi;37.913;22.987;11
+#GR;South Aegean
+Kýthnos;37.412;24.431;0
+#GR;West Greece
+Kyllíni;37.935;21.145;11
+#IN;Himachal Pradesh
+Kyelang;32.572;77.024;142
+#JP;Hokkaido
+Kyōgoku;42.863;140.906;29
+#JP;Kyoto
+Kyōtamba;35.164;135.423;129
+#JP;Shimane
+Kyōmendao;34.883;132.433;102
+#KG;Batken
+Kyzyl-Bel’;40.100;70.741;75
+Kyzyl-Jol;40.042;70.812;64
+Kyzyl-Bulak;40.052;71.737;23
+Kyzyl-Korgon;40.152;71.080;9
+Kyrgyz-Kyshtak;40.311;71.350;0
+#KG;Chuy Region
+Kyzyl-Asker;42.742;75.332;5
+#KG;Issyk-Kul
+Kyzyl-Tuu;42.185;76.674;17
+#KG;Jalal-Abad Region
+Kanysh-Kyya;41.765;71.092;48
+Kyzyl-Oktyabr’;41.102;72.793;36
+#KG;Osh Region
+Kyzyl-Eshme;39.566;72.272;11
+#KG;Talas Region
+Kyzyl-Adyr;42.620;71.589;136
+#KM;Anjouan
+Kyo;-12.332;44.519;22
+#KZ;Karaganda
+Kyzylzhar;49.982;72.608;15
+#LT;Marijampolė County
+Kybartai;54.639;22.763;56
+#MM;Kayin State
+Kyain Seikgyi;15.823;98.253;44
+#MM;Magway
+Kyaw;21.928;94.358;13
+#MM;Mandalay Region
+Kyi;21.696;95.374;14
+#MM;Sagaing Region
+Kye Tha Yauk(Sun Par);27.108;96.374;5
+#MM;Shan State
+Aye Kyant;21.974;98.897;5
+#MM;Tanintharyi Region
+Kye;12.798;98.723;47
+#MM;Yangon
+Kyimyindine;16.809;96.124;1115
+Kyo Kone East;16.886;96.115;163
+Kyo Kone West;16.873;96.113;123
+Kyar Inn West;17.174;96.138;114
+Kyan Khin Su;16.895;96.142;100
+Kyun Ka Lay;17.085;96.198;94
+Htauk Kyant Toe Cheit;17.032;96.140;90
+Kyaung Kone;17.001;96.083;68
+Kyaik Tha Le;16.673;96.013;57
+Kyun Bet;16.648;95.852;40
+Kyaik Htaw North;16.518;95.860;39
+Ah Twin Yae Kyaw;16.597;95.890;36
+Yae Kyaw;16.780;96.009;32
+Yae Kyaw;16.701;96.342;31
+Kyauk Ku Din;17.171;96.218;31
+Yae Kyaw Su;16.676;96.044;30
+Kywe Da Yut;16.890;95.927;25
+Kyaik Htaw South;16.515;95.855;24
+Auk Kyaung;16.508;95.847;24
+Kya Khat Kone Gyi;16.390;96.177;23
+Kyon Kan;16.667;96.446;21
+Kyar Kan;16.677;96.353;20
+Kyi Tan;16.757;96.019;19
+Kywe Lu Aing;16.635;96.124;19
+Kyun Kone;17.075;96.264;19
+Kyan Pin;16.624;96.393;18
+Kyon Da Yei;16.571;96.214;17
+Kyun Ka Lay;16.781;96.082;16
+Kyaung Su;16.559;95.855;13
+Kyu Taw Chaung;16.548;96.232;11
+Kyon La Ta;16.431;95.876;10
+Kya Man;17.198;95.803;10
+Kyi Seik;16.855;95.987;5
+#NO;Agder
+Kyrkjebygda;58.615;7.414;0
+#NO;Trøndelag
+Kyrksæterøra;63.291;9.089;25
+#RU;Altai Krai
+Kytmanovo;53.461;85.447;42
+#RU;Buryatiya Republic
+Kyakhta;50.350;106.451;184
+Kyren;51.682;102.140;53
+#RU;Dagestan
+Kyakhulay;42.968;47.483;57
+#RU;Kabardino-Balkariya Republic
+Kyzburun Pervyy;43.652;43.395;58
+#RU;Karachayevo-Cherkesiya Republic
+Kyzyl-Oktyabr’skiy;43.826;41.786;36
+#RU;Novosibirsk Oblast
+Kyshtovka;56.556;76.630;57
+#RU;Republic of Tyva
+Kyzyl-Mazhalyk;51.147;90.583;50
+Kyzyl-Khaya;50.050;89.878;40
+#RU;Sakha
+Ytyk-Kyuyël’;62.362;133.562;70
+Kysyl-Syr;63.895;122.765;35
+Kyuerdem;61.430;129.198;9
+#RU;Sverdlovsk Oblast
+Kytlym;59.500;59.202;9
+#RU;Zabaykalskiy (Transbaikal) Kray
+Kyra;49.580;111.977;45
+#SE;Blekinge
+Kyrkhult;56.350;14.583;10
+#SE;Halland
+Fjärås kyrkby;57.459;12.175;24
+Kyrkhult;56.550;13.267;10
+#SE;Västra Götaland
+Kyrkesund;58.017;11.517;5
+#SK;Žilina Region
+Kysucké Nové Mesto;49.300;18.783;144
+Krásno nad Kysucou;49.396;18.834;66
+Vysoká nad Kysucou;49.379;18.544;30
+Kysucký Lieskovec;49.339;18.816;24
+#TZ;Kagera
+Kyaka;-1.252;31.420;138
+#UA;Chernihiv Oblast
+Kyinka;51.453;31.194;26
+Kyselivka;51.539;31.448;13
+#UA;Chernivtsi
+Kyseliv;48.580;25.657;29
+Kyselytsi;48.036;25.051;9
+Kybaky;48.313;25.322;6
+#UA;Dnipropetrovsk
+Kytayhorod;48.900;34.447;24
+Kyslychuvata;47.854;34.731;14
+#UA;Donetsk
+Kyivskyi;48.046;37.776;1392
+#UA;Khmelnytskyi
+Muksha Kytaihorodska;48.670;26.616;22
+#UA;Kyiv City
+Kybalchych;50.493;30.598;161
+Kytayiv;50.370;30.542;50
+#UA;Kyiv Oblast
+Kyiv Quarter;51.520;30.750;18
+#UA;Luhansk
+Kypuche;48.441;38.732;72
+#UA;Mykolaiv
+Kyselivka;47.002;32.470;13
+Kyryakivka;47.057;31.851;12
+#UA;Odesa
+Kyslytsya;45.408;29.036;30
+Kyrnychky;45.705;29.069;22
+#UA;Poltava
+Kyivskyi;49.609;34.529;1106
+Kybyntsi;49.957;33.457;13
+Kyiashky;49.129;33.626;7
+#UA;Sumy
+Kyrykivka;50.364;35.115;32
+Kyyanytsya;51.068;34.918;7
+#UA;Vinnytsia
+Kyrnasivka;48.592;28.979;50
+#UA;Zakarpattia
+Kybliari;48.604;22.552;8
+#UA;Zaporizhzhia
+Kyrylivka;46.372;35.370;35
+#UG;Central Region
+Kyotera;-0.616;31.517;85
+Kyankwanzi;1.201;31.801;0
+#US;Arizona
+Kykotsmovi Village;35.874;-110.623;7
+#US;South Dakota
+Kyle;43.425;-102.177;8
+#UZ;Tashkent Region
+Kyzyldzhar;41.567;70.017;30
+#VN;Phu Tho
+Kỳ Sơn;20.887;105.352;0
+#ZA;Western Cape
+Kylemore;-33.915;18.950;52
+
+kylms;Quilmes;AR
+kyanabara;Canberra;AU
+kyanabera;Canberra;AU
+kyanbera;Canberra;AU
+kynbra;Canberra;AU
+kyampo grande;Campo Grande;BR
+kyalgari;Calgary;CA
+kylgry;Calgary;CA
+kychnr;Kitchener;CA
+kytshnr;Kitchener;CA
+kybk;Québec;CA
+kyubeka nagara;Québec;CA
+kysangany;Kisangani;CD
+kysanjany;Kisangani;CD
+kyndw;Kindu;CD
+kynshasa;Kinshasa;CD
+kykwyt;Kikwit;CD
+kynzhw;Qinzhou;CN
+kynghwangdaw;Qinhuangdao;CN
+kyngwan;Qingyuan;CN
+kyamaguye;Camagüey;CU
+kyoln;Köln;DE
+kyle;Kiel;DE
+kylis;Kiel;DE
+kymnts;Chemnitz;DE
+kytw;Quito;EC
+kyp kwst;Cape Coast;GH
+kydyry mshrqy jawa;Kediri;ID
+kyrkwk;Kirkuk;IQ
+kyaraji;Karaj;IR
+kyngstwn;Kingston;JM
+kyotu;Kyoto;JP
+kyeattea;Kyoto;JP
+kyouto;Kyoto;JP
+kywtw;Kyoto;JP
+kytakywshw;Kitakyushu;JP
+kyswmw knya;Kisumu;KE
+kyzymw;Kisumu;KE
+kykwyw kynya;Kikuyu;KE
+kyongsan si;Gyeongsan-si;KR
+kyeng chu;Gyeongju;KR
+kyeng ju;Gyeongju;KR
+kyong choo;Gyeongju;KR
+kyongju;Gyeongju;KR
+kyonju;Gyeongju;KR
+kyzylarda;Qyzylorda;KZ
+kyzylorda;Qyzylorda;KZ
+kyzy orda;Qyzylorda;KZ
+kyzylwrda;Qyzylorda;KZ
+kyshynaw;Chisinau;MD
+kyatpyay;Nay Pyi Taw;MM
+kyetpyay;Nay Pyi Taw;MM
+kyampece;Campeche;MX
+kylymany;Quelimane;MZ
+kyala o;Callao;PE
+kyatobhisa;Katowice;PL
+kyustendja;Constanţa;RO
+kyrwf;Kirov;RU
+kyrww;Kirov;RU
+kymrww;Kemerovo;RU
+kymyrwfw;Kemerovo;RU
+kymyrww;Kemerovo;RU
+kygaly;Kigali;RW
+kyghaly;Kigali;RW
+kynyma;Kenema;SL
+ky lngh;Keelung;TW
+kyghwma;Kigoma;TZ
+kygwma;Kigoma;TZ
+kybaha;Kibaha;TZ
+kybha;Kibaha;TZ
+kyev;Kyiv;UA
+kyiiv;Kyiv;UA
+kyiw;Kyiv;UA
+kyjev;Kyiv;UA
+kyjiv;Kyiv;UA
+kyjiw;Kyiv;UA
+kyyf;Kyiv;UA
+kyrwwhrad;Kropyvnytskyi;UA
+kyu i nhona;Qui Nhon;VN
+kyana tho;Cần Thơ;VN
+kyb tawn;Cape Town;ZA
+kytwy;Kitwe;ZM

@@ -1,0 +1,144 @@
+#AR;Cordoba
+Idiazabal;-32.813;-63.032;16
+#AU;Queensland
+Idalia;-19.307;146.814;43
+#BE;Flanders
+Iddergem;50.876;4.044;28
+Idegem;50.802;3.926;18
+#CA;Alberta
+Idylwylde;53.523;-113.449;18
+#CA;Ontario
+Idlewood;43.450;-80.428;56
+#CI;Bas-Sassandra District
+Idioké;4.618;-7.431;9
+#DE;Rheinland-Pfalz
+Idenheim;49.900;6.567;4
+Idesheim;49.876;6.575;4
+Idelberg;50.717;7.717;1
+#DE;Saxony-Anhalt
+Iden;52.780;11.913;10
+#DE;Schleswig-Holstein
+Idstedt;54.586;9.511;8
+#DK;Zealand
+Idestrup;54.743;11.957;11
+#ES;Basque Country
+Idiazabal;43.012;-2.234;22
+#FR;New Aquitaine
+Idron;43.289;-0.312;34
+#GR;Central Macedonia
+Ída;41.010;22.177;6
+#GT;Suchitepeque
+San José El Ídolo;14.450;-91.422;24
+#ID;Aceh
+Idi Rayeuk;4.950;97.773;0
+Idi Cut;4.978;97.732;0
+#ID;East Nusa Tenggara
+Idalolong;-8.530;123.323;0
+#IN;Kerala
+Idukki;9.850;76.967;112
+#IN;Tamil Nadu
+Idigarai;11.118;76.969;87
+Iduvāy;11.079;77.285;80
+Idaiseval;9.088;77.809;30
+#IR;Hamadan Province
+Īdahlū;35.343;48.457;16
+#IT;Lombardy
+Idro;45.736;10.473;17
+#JO;Irbid
+Bayt Īdis;32.438;35.698;47
+#JP;Fukushima
+Ide;37.293;140.984;37
+#JP;Kanagawa
+Idogaya-kamimachi;35.431;139.599;30
+#JP;Kyoto
+Ide;34.800;135.812;77
+#KR;Jeju-do
+Ido-dong;33.498;126.527;486
+#LY;Wadi ash Shati'
+Idrī;27.447;13.052;47
+#MA;Souss-Massa
+Idmine;30.611;-9.350;43
+#MN;Khövsgöl Province
+Ider;48.773;99.874;0
+#MX;Durango
+Nuevo Ideal;24.888;-105.075;109
+#MX;Quintana Roo
+El Ideal;20.881;-87.544;8
+#MX;Veracruz
+Estero del Ídolo;20.890;-97.659;38
+Los Ídolos;19.413;-96.518;12
+Ideal de Arriba;18.434;-96.102;6
+#NG;Akwa Ibom State
+Idu;5.030;8.017;0
+#NG;Edo State
+Idogbo;6.268;5.713;0
+#NG;Ekiti State
+Ido-Ekiti;7.846;5.183;0
+#NG;Imo State
+Awo-Idemili;5.826;6.934;0
+#NG;Ogun State
+Idiroko;6.632;2.747;75
+#NG;Oyo State
+Idi-Ayunre;7.233;3.862;0
+Ido;7.471;3.757;0
+#PH;Autonomous Region in Muslim Mindanao
+Idtig;6.799;124.773;40
+#PH;Western Visayas
+Idio;11.624;122.098;21
+#PL;Lublin
+Wola Idzikowska;51.097;22.984;7
+#PL;Opole Voivodeship
+Idzikowice;51.146;17.695;8
+#PT;Castelo Branco
+Idanha-a-Nova;39.923;-7.241;0
+#PW;Koror
+Idid Hamlet;7.343;134.484;5
+#RO;Mureș County
+Ideciu de Jos;46.800;24.750;20
+Idrifaia;46.388;24.464;7
+#RO;Vaslui County
+Gura Idrici;46.414;27.883;5
+#RS;Vojvodina
+Iđoš;45.826;20.318;23
+Idvor;45.189;20.514;14
+Mali Iđoš;45.708;19.665;0
+#RU;Krasnoyarsk Krai
+Idrinskoye;54.370;92.136;55
+#RU;Pskov Oblast
+Idritsa;56.332;28.893;56
+#SE;Dalarna
+Idre;61.858;12.714;7
+#SE;Skåne
+Idala;55.620;13.500;7
+#SI;Municipality of Idrija
+Idrija;46.003;14.028;60
+Spodnja Idrija;46.032;14.027;15
+#TR;Canakkale
+İdriskoru;40.246;27.280;6
+#US;Alabama
+Ider;34.714;-85.681;7
+#US;California
+Idyllwild-Pine Cove;33.744;-116.726;39
+Idyllwild;33.740;-116.719;36
+#US;Colorado
+Idaho Springs;39.742;-105.514;17
+#US;Idaho
+Idaho City;43.828;-115.835;5
+#US;Iowa
+Ida Grove;42.345;-95.472;21
+#US;Maryland
+Idlewood;39.370;-76.589;25
+#US;Oklahoma
+Idabel;33.896;-94.826;70
+#US;Texas
+Idalou;33.666;-101.683;23
+#US;West Virginia
+Idamay;39.497;-80.257;6
+
+idinburg;Edinburgh;GB
+idaura;Indore;IN
+idzhebu ode;Ijebu Ode;NG
+idigan;Iligan City;PH
+ida jeruusalemm;East Jerusalem;PS
+idodoma;Dodoma;TZ
+idi anapolisa;Indianapolis;US

@@ -1,0 +1,2954 @@
+#AE;Dubai
+Ar Rāshidīyah;25.225;55.389;384
+#AE;Ras Al Khaimah
+Ar Rams;25.877;56.019;130
+#AE;Umm Al Quwain
+Al Raafah;25.551;55.686;27
+#AF;Ghazni
+Rāmak;33.522;68.626;0
+#AF;Herat
+Rabāţ-e Sangī-ye Pā’īn;34.800;62.139;0
+#AF;Kunduz
+Dowr-e Rabāţ;36.691;68.791;0
+#AF;Nimroz
+Rāẕay Balochi;31.464;62.700;20
+#AL;Elbasan County
+Rajcë;41.090;20.576;84
+#AM;Ararat
+Ranchpar;40.028;44.370;12
+#AR;Buenos Aires
+Rauch;-36.774;-59.088;148
+Ranchos;-35.516;-58.319;0
+#AR;Chubut
+Rada Tilly;-45.925;-67.554;62
+#AR;Corrientes
+Ramada Paso;-27.363;-58.300;9
+#AR;Entre Rios
+General Ramírez;-32.177;-60.202;86
+#AR;La Pampa
+Rancul;-35.068;-64.684;37
+#AR;Misiones
+Campo Ramón;-27.455;-55.021;101
+#AR;Neuquen
+Buta Ranquil;-37.052;-69.877;22
+#AR;Rio Negro
+Ministro Ramos Mexía;-40.507;-67.261;11
+#AT;Burgenland
+Raiding;47.566;16.531;9
+Steinberg an der Rabnitz;47.474;16.488;8
+Rax;46.942;16.166;6
+Sankt Martin an der Raab;46.920;16.134;6
+Mannersdorf an der Rabnitz;47.428;16.527;6
+#AT;Carinthia
+Radenthein;46.801;13.712;17
+Maria Rain;46.554;14.296;11
+Rain;46.605;14.386;11
+Rangersdorf;46.860;12.949;4
+#AT;Lower Austria
+Rannersdorf;48.128;16.464;31
+Ratzersdorf an der Traisen;48.226;15.666;17
+Rabensburg;48.650;16.900;11
+Ragelsdorf;48.240;15.636;9
+Rabenstein an der Pielach;48.065;15.468;8
+Rauchenwarth;48.083;16.528;8
+Raabs an der Thaya;48.850;15.500;8
+Rainfeld;48.047;15.711;8
+Raasdorf;48.247;16.565;7
+Ravelsbach;48.550;15.850;7
+Raggendorf;48.394;16.658;6
+Ramsau;48.003;15.803;6
+Raglitz;47.750;16.050;6
+Rastenfeld;48.573;15.332;5
+Randegg;48.012;14.973;3
+Rappottenstein;48.522;15.079;3
+Raxendorf;48.341;15.277;3
+Raach am Hochgebirge;47.642;15.930;2
+#AT;Salzburg
+Radstadt;47.383;13.450;26
+Rauris;47.227;12.995;11
+Ramseiden;47.423;12.870;8
+Ramingstein;47.075;13.836;6
+#AT;Styria
+Ramsau am Dachstein;47.422;13.655;29
+Raaba;47.033;15.500;28
+Bad Radkersburg;46.688;15.988;15
+Sankt Ruprecht an der Raab;47.153;15.663;14
+Sankt Margarethen an der Raab;47.050;15.750;13
+Kirchberg an der Raab;46.986;15.767;11
+Fünfing bei Sankt Ruprecht an der Raab;47.138;15.660;9
+Sankt Radegund bei Graz;47.182;15.492;8
+Fladnitz im Raabtal;46.992;15.785;8
+Rabnitz;47.150;15.517;8
+Leitersdorf im Raabtal;46.942;15.934;8
+Ratschendorf;46.742;15.816;6
+Raabau;46.963;15.912;6
+Ranten;47.159;14.083;6
+Rabenwald;47.400;15.900;6
+Hofstätten an der Raab;47.075;15.745;6
+Raning;46.850;15.817;5
+Hohenbrugg an der Raab;46.949;16.071;5
+Hohenau an der Raab;47.300;15.550;4
+Ragnitz;46.837;15.593;4
+Rassach;46.860;15.270;3
+Ratsch an der Weinstraße;46.689;15.571;3
+Rachau;47.217;14.900;3
+Mitterdorf an der Raab;47.167;15.600;2
+Ratten;47.483;15.717;0
+#AT;Tyrol
+Radfeld;47.448;11.914;26
+Ramsau im Zillertal;47.204;11.875;17
+Ranggen;47.257;11.211;11
+Rattenberg;47.439;11.894;4
+#AT;Upper Austria
+Ranshofen;48.233;13.016;23
+Raab;48.352;13.647;15
+Rainbach im Mühlkreis;48.558;14.474;10
+Raffelstetten;48.238;14.403;10
+Rapperswinkel;48.214;14.261;8
+Ramsau;47.841;14.262;7
+#AT;Vorarlberg
+Rankweil;47.271;9.643;122
+Raggal;47.211;9.837;7
+#AU;New South Wales
+Randwick;-33.914;151.249;289
+Raymond Terrace;-32.760;151.750;126
+Albion Park Rail;-34.566;150.792;68
+Raby;-34.018;150.818;59
+Rankin Park;-32.925;151.680;24
+Rathmines;-33.038;151.584;18
+Raworth;-32.733;151.617;17
+Ramsgate Beach;-33.985;151.146;16
+Raglan;-33.417;149.667;12
+Ramsgate;-33.982;151.140;11
+Razorback;-34.152;150.653;11
+Rainbow Flat;-32.033;152.483;7
+Raleigh;-30.440;152.971;6
+#AU;Northern Territory
+Rapid Creek;-12.380;130.859;33
+Ramingining;-12.332;134.932;9
+#AU;Queensland
+Raceview;-27.635;152.775;96
+Rangeville;-27.583;151.980;81
+The Range;-23.392;150.496;56
+Rasmussen;-19.352;146.723;44
+Railway Estate;-19.276;146.820;28
+Rainbow Beach;-25.904;153.092;16
+Ravenshoe;-17.609;145.484;15
+Rangewood;-19.311;146.639;10
+#AU;Tasmania
+Ravenswood;-41.416;147.183;36
+Ranelagh;-43.010;147.038;12
+Railton;-41.346;146.424;10
+#AU;Victoria
+Ravenhall;-37.766;144.751;12
+Rainbow;-35.896;141.998;7
+#AU;Western Australia
+Ravenswood;-32.582;115.832;21
+Rangeway;-28.787;114.631;18
+St George Ranges;-18.982;125.009;12
+King Leopold Ranges;-17.110;125.481;8
+Ravensthorpe;-33.583;120.047;5
+#AZ;Baki
+Ramana;40.442;49.981;89
+#BA;Federation of B&H
+Tržačka Raštela;44.976;15.785;66
+Radišići;43.223;17.541;41
+Ravno;42.887;17.966;0
+#BA;Srpska
+Ravno Polje;44.690;19.066;6
+#BD;Chittagong
+Rāmdāsdi;23.198;90.649;109
+#BD;Dhaka Division
+Ramna Maidan;23.733;90.400;1437
+Ramnagar;23.777;90.176;30
+Rāutkona;24.108;90.549;26
+Rāynanda;24.105;90.579;13
+#BD;Khulna Division
+Kismat Rājāpur;23.252;89.247;20
+Rāmkrishnapur;23.222;89.257;18
+Rahelāpur;23.226;89.220;14
+#BD;Rangpur Division
+Rāmdāspara;25.807;88.446;12
+Ratanda;25.819;88.452;5
+#BE;Flanders
+Ravels;51.373;4.992;136
+Ramsel;51.032;4.832;44
+Ramsdonk;51.015;4.335;15
+Ramskapelle;51.315;3.251;8
+Ransberg;50.875;5.040;6
+Ramskapelle;51.110;2.764;6
+#BE;Wallonia
+Raeren;50.667;6.115;99
+Ransart;50.462;4.476;88
+Ramillies;50.634;4.901;57
+Ivoz-Ramet;50.588;5.466;57
+Gaurain-Ramecroix;50.589;3.488;36
+Rance;50.142;4.279;17
+Racour;50.739;5.028;12
+Ramegnies-Chin;50.652;3.337;9
+Ramillies-Offus;50.637;4.915;8
+Rachecourt;49.592;5.725;7
+#BG;Blagoevgrad
+Razlog;41.886;23.467;125
+#BG;Burgas
+Ravda;42.642;27.677;26
+#BG;Pazardzhik
+Rakitovo;41.990;24.087;84
+#BG;Pernik
+Radomir;42.546;22.966;145
+#BG;Stara Zagora
+Radnevo;42.300;25.933;147
+#BN;Tutong
+Rambai;4.639;114.651;10
+#BO;Beni Department
+San Ramón;-13.266;-64.615;44
+#BR;Amazonas
+Boa Vista do Ramos;-2.970;-57.587;0
+#BR;Goiás
+Três Ranchos;-18.354;-47.782;29
+#BR;Maranhão
+Raposa;-6.517;-44.183;119
+São Raimundo do Doca Bezerra;-5.105;-45.077;56
+#BR;Minas Gerais
+José Raydan;-18.219;-42.499;43
+Nacip Raydan;-18.457;-42.249;25
+#BR;Paraná
+Ramilândia;-25.120;-54.025;42
+Rancho Alegre;-23.070;-50.913;35
+Rancho Alegre d'Oeste;-24.307;-52.954;26
+#BR;Paraíba
+São José dos Ramos;-7.249;-35.379;59
+Serra da Raiz;-6.687;-35.444;31
+#BR;Rio Grande do Norte
+São Rafael;-5.802;-36.887;77
+Rafael Fernandes;-6.195;-38.226;54
+Rafael Godeiro;-6.076;-37.717;29
+#BR;Rio Grande do Sul
+Arroio dos Ratos;-30.077;-51.729;142
+Marcelino Ramos;-27.462;-51.906;43
+Nova Ramada;-28.066;-53.697;22
+#BR;Santa Catarina
+Vidal Ramos;-27.392;-49.356;62
+Rancho Queimado;-27.672;-49.022;33
+Celso Ramos;-27.634;-51.336;28
+#BR;São Paulo
+Sao Rafael;-23.628;-46.454;1481
+Raposo Tavares;-23.592;-46.786;1177
+Ponte Rasa;-23.516;-46.494;899
+Agua Rasa;-23.567;-46.572;858
+Rafard;-23.012;-47.527;90
+João Ramalho;-22.250;-50.768;44
+#BW;Central
+Ramokgonami;-22.864;27.424;37
+Ratholo;-22.725;27.572;24
+#BW;Kgatleng
+Rasesa;-24.373;26.073;60
+#BW;South-East
+Ramotswa Station/Taung;-24.978;25.678;63
+#BY;Brest
+Rahozna;52.157;24.084;0
+#BY;Minsk
+Rakaw;53.967;27.056;63
+Radaškovičy;54.155;27.241;61
+#BY;Mogilev
+Ramanavichy;53.865;30.560;13
+#BZ;Corozal District
+Ranchito;18.378;-88.410;16
+#CA;Alberta
+Skyview Ranch;51.158;-113.957;129
+Ranchlands;51.117;-114.183;75
+Albert Park/Radisson Heights;51.043;-113.996;67
+Raymond;49.464;-112.660;37
+Ramsay Heights;53.482;-113.581;33
+Ramsay;51.036;-114.043;22
+#CA;British Columbia
+Ranch Park;49.260;-122.809;79
+Radium Hot Springs;50.617;-116.069;13
+108 Mile Ranch;51.749;-121.369;10
+Ranchero;50.654;-119.202;10
+#CA;Manitoba
+Radisson;49.903;-97.014;33
+#CA;New Brunswick
+Rabbit Town;45.955;-66.651;17
+Sainte-Marie-Saint-Raphaël;47.785;-64.566;8
+#CA;Newfoundland and Labrador
+Rabbittown;47.568;-52.723;54
+#CA;Nunavut
+Rankin Inlet;62.809;-92.085;30
+#CA;Ontario
+Rayside-Balfour;46.609;-81.208;146
+Ravensview;44.242;-76.425;9
+#CA;Quebec
+Saint-Raymond;46.890;-71.834;111
+Rawdon;46.050;-73.716;52
+Saint-Raymond;45.467;-73.609;32
+Saint-Raphaël;46.796;-70.756;25
+Ragueneau;49.071;-68.534;13
+Saint-Raphaël;46.250;-76.016;11
+#CA;Saskatchewan
+Raymore;51.410;-104.527;5
+#CG;Cuvette
+Ntokou-Raymondville;0.000;16.391;59
+#CH;Bern
+Radelfingen;47.021;7.272;12
+#CH;Lucerne
+Rain;47.444;8.410;5
+#CH;Saint Gallen
+Bad Ragaz;47.006;9.503;51
+#CH;Schaffhausen
+Ramsen;47.708;8.809;13
+#CH;Valais
+Randogne;46.310;7.501;32
+Raron;46.312;7.800;19
+#CH;Zurich
+Rafz;47.604;8.543;32
+Zürich (Kreis 1) / Rathaus;47.372;8.545;31
+Effretikon / Rappenhalde-Bannhalde;47.424;8.697;18
+Elsau-Räterschen;47.502;8.799;14
+Oberengstringen / Rauchacher;47.409;8.456;11
+Elsau-Räterschen / Räterschen;47.499;8.796;11
+Rämismühle;47.439;8.822;5
+#CI;Bas-Sassandra District
+Ranouinké;4.601;-7.547;18
+#CI;Lacs District
+Raviart;7.404;-4.887;78
+#CL;Los Ríos Region
+Lago Ranco;-40.323;-72.480;20
+#CL;Maule Region
+Rauco;-34.925;-71.317;95
+San Rafael;-35.306;-71.519;80
+#CN;Chongqing
+Rangdu;30.593;108.306;116
+#CN;Guangdong
+Raoyang;24.101;116.875;0
+#CN;Hebei
+Raoyang;38.236;115.730;0
+#CN;Heilongjiang
+Raohe;46.796;134.007;0
+#CN;Henan
+Ranghe;33.692;112.851;0
+#CN;Jiangxi
+Raoshi;27.850;114.143;0
+Rangxi;29.915;116.722;0
+Raobu;28.879;116.947;0
+Raofeng;28.956;116.819;0
+#CN;Tibet
+Ramba;29.132;90.128;0
+Racaka;31.400;96.517;0
+Ratang;29.718;89.368;0
+Ralung;28.822;90.047;0
+Rasog;29.048;89.429;0
+Rawa;31.722;93.819;0
+#CO;Antioquia
+San Rafael;6.294;-75.026;126
+#CO;Boyacá
+Ramiriquí;5.400;-73.335;50
+Ráquira;5.538;-73.632;21
+#CO;Norte de Santander Department
+Ragonvalia;7.577;-72.476;35
+#CR;Alajuela Province
+San Ramón;10.088;-84.470;108
+San Rafael;10.064;-84.474;36
+#CR;Heredia Province
+San Rafael;10.018;-84.095;89
+#CU;Villa Clara Province
+Rancho Veloz;22.881;-80.391;45
+#CV;Boa Vista
+Rabil;16.130;-22.887;14
+#CZ;Central Bohemia
+Radim;50.070;15.012;12
+Radonice;50.143;14.610;12
+Rataje nad Sázavou;49.842;14.957;6
+Radějovice;49.947;14.565;5
+Ratboř;49.978;15.159;5
+Ratenice;50.092;15.059;5
+#CZ;Hradec Králové Region
+Radvanice;50.567;16.062;11
+Dolní Radechová;50.438;16.151;7
+Rasošky;50.322;15.912;6
+#CZ;Liberec Region
+Stráž pod Ralskem;50.703;14.801;38
+Raspenava;50.904;15.115;28
+Ralsko;50.613;14.789;22
+Rádlo;50.698;15.116;6
+Dolní Řasnice;50.946;15.169;6
+#CZ;Moravian-Silesian Region
+Frenštát pod Radhoštěm;49.548;18.211;105
+Raškovice;49.620;18.473;21
+Raduň;49.893;17.943;10
+Razová;49.931;17.532;5
+Radkov;49.826;17.770;5
+#CZ;Olomouc Region
+Rapotín;50.011;17.031;33
+Radslavice;49.478;17.517;11
+#CZ;Pardubice Region
+Radiměř;49.699;16.441;13
+Rabštejnská Lhota;49.916;15.768;6
+Ráby;50.073;15.803;6
+#CZ;Plzeň Region
+Radnice;49.857;13.606;18
+Bělá nad Radbuzou;49.591;12.718;18
+#CZ;Prague
+Radotín;49.990;14.366;85
+#CZ;South Bohemian Region
+Radomyšl;49.316;13.930;13
+Ratibořské Hory;49.463;14.770;7
+Radošovice;49.234;13.899;6
+Rapšach;48.879;14.933;5
+#CZ;South Moravian
+Rajhrad;49.090;16.604;41
+Ratíškovice;48.920;17.166;40
+Rájec-Jestřebí;49.411;16.639;37
+Rakvice;48.858;16.813;23
+Rajhradice;49.092;16.629;16
+Ráječko;49.394;16.645;15
+Račice-Pístovice;49.276;16.881;14
+Radějov;48.859;17.345;8
+Rašovice;49.121;16.948;7
+Radostice;49.134;16.477;7
+#CZ;Vysocina
+Radostín nad Oslavou;49.463;15.965;9
+Radešínská Svratka;49.508;16.085;6
+#CZ;Zlín
+Ratiboř;49.368;17.915;17
+Zádveřice-Raková;49.216;17.805;15
+Rataje;49.271;17.336;10
+Racková;49.277;17.625;7
+Rajnochovice;49.413;17.813;5
+#CZ;Ústí nad Labem Region
+Radonice;50.298;13.285;12
+#DE;Baden-Wurttemberg
+Rauenberg;49.269;8.703;74
+Rangendingen;48.382;8.889;52
+Rammingen;48.518;10.172;13
+Ratshausen;48.194;8.795;8
+#DE;Bavaria
+Raubling;47.791;12.111;114
+Rain;48.690;10.916;84
+Rattelsdorf;50.015;10.889;46
+Randersacker;49.760;9.983;35
+Rain;48.905;12.469;26
+Raisting;47.917;11.100;22
+Rattenberg;49.086;12.749;18
+Ramsau;48.173;12.230;18
+Ramsau;47.617;12.900;18
+Ramsau bei Berchtesgaden;47.607;12.901;17
+Rattiszell;49.026;12.659;14
+Ramerberg;48.018;12.145;13
+Ramsthal;50.140;10.068;12
+Rannungen;50.165;10.205;12
+Raitenbuch;49.015;11.125;12
+Rattenkirchen;48.242;12.315;9
+#DE;Brandenburg
+Rangsdorf;52.291;13.419;91
+Rauen;52.332;14.028;19
+Diensdorf-Radlow;52.241;14.064;6
+#DE;Hamburg
+Rahlstedt;53.602;10.157;925
+#DE;Hesse
+Raunheim;50.013;8.453;136
+Rabenau;50.678;8.864;52
+Ranstadt;50.357;8.984;50
+Rauschenberg;50.883;8.919;48
+Rasdorf;50.717;9.900;18
+#DE;Lower Saxony
+Rautheim;52.240;10.587;34
+Raddestorf;52.455;8.962;21
+Radbruch;53.311;10.286;19
+Rastdorf;52.913;7.709;10
+Räbke;52.196;10.879;7
+Rätzlingen;52.976;10.675;5
+#DE;Mecklenburg-Vorpommern
+Rastow;53.457;11.431;16
+Raben Steinfeld;53.601;11.505;11
+Rambin;54.356;13.204;11
+Rankwitz;53.946;13.927;6
+Raduhn;53.480;11.684;6
+#DE;North Rhine-Westphalia
+Raesfeld;51.767;6.850;112
+Rath;50.924;7.093;110
+Rahm;51.524;7.387;68
+Rath-Anhoven;51.111;6.334;16
+#DE;Rheinland-Pfalz
+Ramstein-Miesenbach;49.445;7.555;81
+Ransbach-Baumbach;50.465;7.728;73
+Zeltingen-Rachtig;49.950;7.017;23
+Ralingen;49.817;6.500;20
+Raubach;50.575;7.625;19
+Ramsen;49.537;8.013;19
+Rammelsbach;49.542;7.444;18
+Ramberg;49.260;8.008;10
+Ranschbach;49.196;8.029;7
+Rascheid;49.717;6.933;5
+Ravengiersburg;49.933;7.483;5
+Raumbach;49.717;7.650;5
+Ransweiler;49.667;7.767;3
+Ratzert;50.650;7.617;2
+Rathskirchen;49.617;7.717;2
+Rathsweiler;49.600;7.467;2
+Raversbeuren;49.950;7.233;2
+Racksen;50.733;7.700;2
+Rayerschied;50.017;7.583;1
+#DE;Saxony
+Radeburg;51.215;13.728;78
+Rabenau;50.965;13.643;47
+Raschau;50.531;12.833;41
+Radibor;51.245;14.398;37
+Rackwitz;51.433;12.383;31
+Rammenau;51.150;14.133;15
+Räckelwitz;51.257;14.224;12
+Rathmannsdorf;50.930;14.142;12
+Morgenröthe-Rautenkranz;50.446;12.513;9
+#DE;Saxony-Anhalt
+Raguhn;51.712;12.275;37
+Radis;51.752;12.515;13
+Radegast;51.657;12.095;13
+Raßnitz;51.391;12.094;11
+Ramsin;51.611;12.238;10
+Rätzlingen;52.401;11.113;8
+Rackith;51.804;12.686;7
+Rathmannsdorf;51.821;11.627;7
+#DE;Schleswig-Holstein
+Ratzeburg;53.700;10.773;136
+Raisdorf;54.281;10.249;76
+Rantrum;54.441;9.129;16
+Rastorf;54.281;10.345;9
+Rabenkirchen-Faulück;54.636;9.874;7
+Rabel;54.691;9.948;7
+Rantum;54.846;8.293;5
+Raa-Besenbek;53.748;9.595;5
+Rathjensdorf;54.186;10.429;5
+Ramstedt;54.401;9.169;4
+Rantzau;54.254;10.508;3
+Rabenholz;54.721;9.903;3
+Rade;54.331;9.745;2
+Rausdorf;53.589;10.330;2
+Ramhusen;53.940;9.084;2
+Rade;54.001;9.742;1
+Rade bei Hohenwestedt;54.101;9.718;0
+#DE;State of Berlin
+Rahnsdorf;52.441;13.687;89
+#DE;Thuringia
+Rastenberg;51.175;11.420;29
+Ranis;50.661;11.569;20
+Rasephas;51.008;12.441;6
+Rauda;50.953;11.942;4
+Rauschwitz;50.967;11.800;3
+Rausdorf;50.858;11.689;2
+Rannstedt;51.083;11.550;2
+Rattelsdorf;50.817;11.767;1
+#DJ;Tadjourah
+Randa;11.847;42.661;21
+#DK;Capital Region
+Ramløse;56.014;12.116;16
+Rågeleje;56.098;12.165;7
+Ravnsnæs;55.863;12.456;6
+#DK;North Denmark
+Ranum;56.897;9.229;9
+#DK;South Denmark
+Ravnsbjerg;55.532;8.439;5
+#DO;La Altagracia Province
+San Rafael del Yuma;18.430;-68.674;53
+#DO;San Pedro de Macorís
+Ramón Santana;18.542;-69.180;22
+#EC;Pichincha
+San Rafael;-0.312;-78.459;0
+#EE;Harjumaa
+Raasiku;59.366;25.183;52
+Randvere;59.504;24.905;19
+Rae;59.387;24.850;15
+Rannamõisa;59.436;24.505;8
+#EE;Lääne-Virumaa
+Rakvere;59.348;26.358;150
+Rakke;58.982;26.254;10
+#EE;Põlvamaa
+Räpina;58.098;27.464;21
+#EE;Raplamaa
+Rapla;59.008;24.794;51
+#EE;Viljandimaa
+Ramsi;58.306;25.535;7
+#EG;Dakahlia
+Râs el-Barr;31.510;31.829;102
+#EG;Matruh
+Zāwyat Umm ar Rakham;31.396;27.045;26
+#ES;Andalusia
+La Rambla;37.608;-4.740;74
+Rágol;36.995;-2.682;4
+#ES;Aragon
+Ráfales;40.838;0.019;2
+#ES;Asturias
+Ranón;43.554;-6.065;17
+#ES;Balearic Islands
+Coll d'en Rabassa;39.551;2.695;104
+Cala Rajada;39.712;3.463;64
+Sa Ràpita;39.365;2.942;9
+#ES;Canary Islands
+San Juan de la Rambla;28.393;-16.650;50
+#ES;Cantabria
+Ramales de la Victoria;43.257;-3.465;23
+Rasines;43.305;-3.429;9
+#ES;Castille and León
+Los Ángeles de San Rafael;40.777;-4.215;10
+El Burgo Ranero;42.422;-5.219;9
+Rabanales;41.743;-6.277;8
+Rábano de Aliste;41.744;-6.433;4
+Rasueros;41.023;-5.074;3
+Rágama;40.998;-5.127;3
+Rábano;41.533;-4.062;2
+Rapariegos;41.095;-4.653;2
+Rábanos;42.320;-3.270;2
+Rabé de las Calzadas;42.341;-3.834;1
+Rabanera del Pinar;41.894;-3.197;1
+Pedrosillo el Ralo;41.063;-5.548;1
+Ramiro;41.228;-4.786;1
+Rayaces;41.921;-4.714;0
+#ES;Castille-La Mancha
+Campillo de Ranas;41.086;-3.314;2
+Rada de Haro;39.570;-2.621;1
+#ES;Catalonia
+el Raval;41.380;2.169;457
+la Maternitat i Sant Ramon;41.381;2.117;241
+Rasquera;41.003;0.600;9
+Rajadell;41.728;1.706;5
+Rabós;42.379;3.028;2
+Sant Julià de Ramis;42.029;2.853;0
+#ES;Galicia
+A Ramallosa;42.112;-8.817;48
+Nogueira de Ramuín;42.417;-7.750;20
+Rairiz de Veiga;42.084;-7.835;18
+Rábade;43.117;-7.617;16
+#ES;La Rioja
+Rabanera;42.190;-2.487;0
+#ES;Madrid
+Rascafría;40.904;-3.879;16
+#ES;Valencia
+Llosa de Ranes;39.022;-0.538;37
+Rafal;38.105;-0.849;37
+Rafelguaraf;39.051;-0.455;24
+Rafelcofer;38.932;-0.168;14
+Llanera de Ranes;38.995;-0.575;11
+Ráfol de Almunia;38.821;-0.052;6
+Sant Rafel del Maestrat;40.600;0.350;5
+Ráfol de Salem;38.867;-0.400;4
+#FI;Lapland
+Ranua;65.917;26.533;36
+#FI;North Karelia
+Rääkkylä;62.317;29.617;19
+#FI;North Ostrobothnia
+Rajakylä;65.066;25.421;39
+Rantsila;64.506;25.664;20
+Raksila;65.009;25.493;18
+#FI;North Savo
+Rautalampi;62.633;26.833;30
+Rautavaara;63.483;28.300;14
+#FI;Pirkanmaa
+Rahola;61.498;23.639;39
+Rantaperkiö;61.470;23.756;27
+Ratina;61.493;23.765;13
+#FI;South Karelia
+Rautjärvi;61.435;29.372;43
+#FI;South Savo
+Rantasalmi;62.067;28.300;32
+#FI;Southwest Finland
+Räntämäki;60.474;22.300;19
+Raunistula;60.464;22.277;14
+#FI;Uusimaa
+Meri-Rastila;60.200;25.119;53
+Rastila;60.210;25.118;47
+Rajakylä;60.250;25.096;41
+#FR;Auvergne-Rhône-Alpes
+Saint-Just-Saint-Rambert;45.500;4.241;143
+La Ravoire;45.563;5.958;68
+Saint-Rambert-en-Bugey;45.947;5.436;22
+Randan;46.018;3.355;15
+Raucoules;45.187;4.295;8
+Randens;45.546;6.310;7
+Ravel;45.778;3.396;7
+Rancé;45.966;4.871;7
+#FR;Bourgogne-Franche-Comté
+Ravières;47.735;4.228;10
+Raddon-et-Chapendu;47.845;6.474;9
+Raveau;47.186;3.077;7
+Rancy;46.597;5.092;5
+#FR;Brittany
+Plouër-sur-Rance;48.528;-2.003;28
+Pleudihen-sur-Rance;48.517;-1.967;26
+Le Minihic-sur-Rance;48.577;-2.012;13
+Saint-Samson-sur-Rance;48.492;-2.029;12
+Rannée;47.924;-1.241;12
+Radenac;47.963;-2.713;9
+La Vicomté-sur-Rance;48.489;-1.983;8
+Marcillé-Raoul;48.387;-1.606;7
+Langrolay-sur-Rance;48.550;-2.000;7
+#FR;Centre-Val de Loire
+Saint-Paterne-Racan;47.602;0.485;16
+#FR;Grand Est
+Raon-l'Étape;48.404;6.839;64
+Rambervillers;48.342;6.636;62
+Ramonchamp;47.894;6.742;20
+Raedersheim;47.889;7.282;11
+Raon-aux-Bois;48.057;6.521;10
+Ranspach;47.886;7.010;9
+La Petite-Raon;48.406;6.995;9
+Raucourt-et-Flaba;49.603;4.957;9
+Rancennes;50.116;4.819;8
+Ranguevaux;49.298;6.055;8
+Rahling;48.992;7.216;8
+Rachecourt-sur-Marne;48.524;5.103;7
+Rantzwiller;47.652;7.375;7
+Racrange;48.925;6.670;7
+Ranspach-le-Bas;47.587;7.446;6
+Raedersdorf;47.475;7.366;5
+#FR;Hauts-de-France
+Raismes;50.383;3.483;137
+Flines-lez-Raches;50.417;3.183;56
+Raimbeaucourt;50.435;3.093;44
+Rang-du-Fliers;50.417;1.644;39
+Râches;50.417;3.136;29
+Rantigny;49.328;2.442;26
+Raillencourt-Sainte-Olle;50.183;3.167;24
+Racquinghem;50.692;2.357;21
+Saint-Erme-Outre-et-Ramecourt;49.515;3.841;19
+Radinghem-en-Weppes;50.619;2.909;11
+Ranchicourt;50.436;2.557;11
+Ravenel;49.515;2.502;11
+Rainvillers;49.405;2.008;9
+Rainneville;49.973;2.355;8
+Ramillies;50.205;3.261;5
+#FR;New Aquitaine
+Rilhac-Rancon;45.898;1.318;38
+Razac-sur-l'Isle;45.164;0.600;25
+Sainte-Radegonde;46.983;-0.250;20
+Baignes-Sainte-Radegonde;45.385;-0.236;13
+Rauzan;44.778;-0.125;11
+Razès;46.033;1.344;10
+Rancon;46.131;1.183;5
+Saint-Rabier;45.171;1.151;5
+#FR;Normandy
+Ranville;49.231;-0.256;20
+Rai;48.751;0.582;18
+Saint-Wandrille-Rançon;49.527;0.765;12
+Radon;48.502;0.103;10
+Rânes;48.641;-0.211;10
+Rauville-la-Bigot;49.519;-1.684;9
+Randonnai;48.649;0.675;8
+Radepont;49.351;1.328;7
+Mesnil-Raoul;49.397;1.275;7
+Saint-Clément-Rancoudray;48.667;-0.883;6
+#FR;Occitanie
+Ramonville-Saint-Agne;43.546;1.475;126
+Rabastens;43.825;1.724;47
+Villeneuve-de-la-Raho;42.637;2.917;40
+Sainte-Radegonde;44.338;2.627;14
+Rabastens-de-Bigorre;43.388;0.151;14
+Belmont-sur-Rance;43.818;2.754;10
+Belvèze-du-Razès;43.125;2.095;7
+Saint-Sernin-sur-Rance;43.885;2.604;7
+Rieutort-de-Randon;44.634;3.478;7
+Châteauneuf-de-Randon;44.641;3.675;5
+#FR;Pays de la Loire
+Aubigné-Racan;47.691;0.267;22
+Les Rairies;47.651;-0.206;9
+Rablay-sur-Layon;47.295;-0.576;8
+Sainte-Radégonde-des-Noyers;46.375;-1.061;8
+La Rabatelière;46.861;-1.262;7
+Marsais-Sainte-Radégonde;46.538;-0.881;5
+#FR;Provence-Alpes-Côte d'Azur
+Auguste Raynaud;43.714;7.259;66
+Ramatuelle;43.216;6.612;23
+La Roche-de-Rame;44.750;6.580;7
+Rasteau;44.231;4.987;7
+#FR;Île-de-France
+Le Raincy;48.899;2.523;132
+La Chapelle-Rablais;48.511;2.972;9
+Raizeux;48.624;1.683;8
+Rampillon;48.550;3.066;7
+#GB;England
+Rainham;51.517;0.194;125
+Rastrick;53.692;-1.788;114
+Rainhill;53.416;-2.766;109
+Raunds;52.344;-0.537;86
+Radlett;51.686;-0.319;82
+Ramsey;52.451;-0.109;78
+Rainworth;53.119;-1.119;77
+Radcliffe on Trent;52.948;-1.039;75
+Rainham;51.363;0.609;64
+Rainford;53.502;-2.788;61
+Ravenshead;53.087;-1.160;58
+Radstock;51.292;-2.445;53
+Market Rasen;53.388;-0.338;48
+Ratby;52.650;-1.241;45
+West Rainton;54.817;-1.500;23
+Rayne;51.867;0.583;20
+Radley;51.687;-1.240;20
+Rackheath;52.663;1.380;16
+Ravenstone;52.721;-1.406;16
+Ramsbury;51.444;-1.603;16
+Rake;51.043;-0.858;16
+Rawcliffe;53.698;-0.963;15
+Ranskill;53.383;-1.014;14
+East Rainton;54.825;-1.480;12
+Middle Rasen;53.387;-0.362;12
+Raymond's Hill;50.762;-2.968;8
+Raskelf;54.133;-1.249;5
+Ravenstone;52.149;-0.759;0
+#GB;Northern Ireland
+Randalstown;54.750;-6.300;54
+Rathfriland;54.250;-6.167;21
+#GB;Scotland
+Blairgowrie and Rattray;56.592;-3.340;89
+Ratho;55.922;-3.380;17
+Ratho Station;55.937;-3.389;13
+#GB;Wales
+Radyr;51.519;-3.258;47
+Raglan;51.765;-2.853;12
+#GR;Attica
+Rafína;38.018;24.006;122
+#GR;Central Greece
+Rákhai;38.891;22.781;6
+Paralía Rachón;38.882;22.777;5
+Raptópoulo;39.149;21.480;5
+#GR;Central Macedonia
+Néa Raidestós;40.524;23.054;41
+Rachóna;40.812;22.539;7
+Ráchi;40.485;22.215;5
+#GR;Epirus
+Ráchi;39.114;20.900;6
+#GR;Thessaly
+Rapsáni;39.902;22.549;9
+Ráxa;39.611;21.747;7
+#GT;Alta Verapaz
+Raxruhá;15.866;-90.041;0
+#GT;Guatemala
+San Raimundo;14.765;-90.595;87
+#GT;Huehuetenango
+San Rafael Petzal;15.405;-91.665;15
+San Rafael La Independencia;15.701;-91.536;11
+#GT;San Marcos
+San Rafael Pie de la Cuesta;14.931;-91.914;43
+#GT;Santa Rosa Department
+San Rafael Las Flores;14.476;-90.179;26
+#HN;Comayagua Department
+Rancho Grande;14.689;-87.495;15
+#HN;Cortés Department
+El Rancho;15.667;-87.950;11
+Agua Azul Rancho;14.900;-87.950;10
+#HR;Bjelovar-Bilogora
+Nova Rača;45.797;16.954;4
+#HR;County of Osijek-Baranja
+Rakitovica;45.716;18.192;7
+#HR;Istria
+Rabac;45.079;14.158;13
+Raša;45.080;14.079;12
+#HR;Karlovac
+Rakovica;44.993;15.650;2
+#HR;Koprivnica-Križevci
+Rasinja;46.184;16.707;7
+#HR;Krapina-Zagorje
+Radoboj;46.166;15.924;11
+#HR;Primorje-Gorski Kotar
+Ravna Gora;45.373;14.935;15
+Rab;44.757;14.761;4
+#HR;Sisak-Moslavina
+Rajić;45.304;17.110;8
+#HR;Split-Dalmatia
+Radošić;43.698;16.603;7
+#HR;Vukovar-Srijem
+Rajevo Selo;44.924;18.777;7
+Račinovci;44.864;18.955;5
+#HR;Zadar
+Ražanac;44.282;15.348;9
+Radovin;44.234;15.369;5
+#HR;Zagreb County
+Rakitje;45.794;15.822;22
+Rakov Potok;45.738;15.797;11
+Mala Rakovica;45.786;15.723;6
+Rakitovec;45.659;16.141;6
+Velika Rakovica;45.783;15.724;5
+Rakovec;45.932;16.315;2
+#HR;Šibenik-Knin
+Raslina;43.806;15.855;6
+#HT;Nord
+Ranquitte;19.413;-72.081;14
+#HT;Nord-Ouest
+Jean-Rabel;19.854;-73.191;54
+#HU;Borsod-Abaúj-Zemplén
+Radostyán;48.179;20.653;5
+#HU;Budapest
+Rákospalota;47.565;19.122;385
+Rákosszentmihály;47.525;19.155;231
+Rákoscsaba;47.488;19.298;149
+Rákoshegy;47.463;19.239;136
+Rákoskert;47.465;19.298;98
+Rákosliget;47.490;19.257;37
+#HU;Fejér
+Rácalmás;47.023;18.941;41
+Ráckeresztúr;47.274;18.833;31
+#HU;Győr-Moson-Sopron
+Rajka;47.996;17.198;52
+Rábapatona;47.632;17.480;25
+Rábacsécsény;47.586;17.424;6
+Rábaszentmihály;47.578;17.432;5
+#HU;Jász-Nagykun-Szolnok
+Rákóczifalva;47.083;20.233;55
+Rákócziújfalu;47.067;20.267;20
+#HU;Pest County
+Rákoskeresztúr;47.473;19.262;250
+Rákoscsaba-Újtelep;47.501;19.286;111
+Ráckeve;47.161;18.945;110
+Rád;47.792;19.218;20
+#HU;Szabolcs-Szatmár-Bereg
+Rakamaz;48.124;21.464;52
+#ID;Aceh
+Drien Rampak;4.311;95.958;0
+Idi Rayeuk;4.950;97.773;0
+Sungai Raya;4.761;97.912;0
+Rantau Panjang;4.727;97.757;0
+Pante Raja;5.245;96.146;0
+#ID;Banten
+Rabig;-6.815;106.404;0
+Rancasadang;-6.755;105.681;0
+Rancaseneng;-6.759;105.867;0
+Rancahideung;-6.543;105.848;0
+Rancapiit;-6.368;106.091;0
+Rancanyenang;-6.338;106.016;0
+Rancaranji;-6.212;105.934;0
+Rancabugel;-6.402;106.032;0
+#ID;Central Java
+Rawalo;-7.537;109.179;0
+Rawaseser;-7.601;109.248;0
+Rawaheng;-7.541;109.047;0
+Randangan;-6.708;110.990;0
+Rawaapu;-7.639;108.757;0
+Raci;-6.712;111.181;0
+Rakitan;-6.667;111.516;0
+#ID;Central Kalimantan
+Rantaupulut;-2.009;112.196;0
+#ID;East Java
+Randuagung;-8.072;113.303;0
+Rambipuji;-8.209;113.609;0
+Ramban Wetan;-7.778;114.026;0
+Rambaan;-8.046;112.679;0
+Raci Kulon;-7.000;112.543;0
+Randuboto;-7.003;112.581;0
+Rawaglagah;-7.077;112.445;0
+Rampalombo;-8.198;112.265;0
+Ragang;-8.050;113.829;0
+Randuagung;-7.766;114.236;0
+Ramban Kulon;-7.777;114.019;0
+Rawasan;-6.797;111.978;0
+Randu;-8.120;111.793;0
+Randumerak;-7.728;113.481;0
+Raas;-7.125;113.601;0
+Raas;-6.928;112.846;0
+Rangmanten;-6.890;113.085;0
+Ramaram;-6.898;113.171;0
+Ragung;-6.943;113.370;0
+Rapas;-6.937;113.512;0
+Raas;-6.996;113.950;0
+Raas;-5.571;114.414;0
+#ID;East Nusa Tenggara
+Rantang;-8.549;120.742;0
+Radamata;-9.426;119.245;0
+Rado;-8.474;120.671;0
+Ratenggoji;-8.685;121.916;0
+Radamata;-9.549;119.146;0
+Rambang;-8.648;120.046;0
+Ranambeling;-8.659;120.713;0
+Ranggawatu;-8.612;120.044;0
+Ranisoba;-8.823;121.019;0
+Raeliu;-10.514;121.811;0
+Raehawu;-10.534;121.831;0
+Raemude;-10.552;121.847;0
+Raenalulu;-10.560;121.812;0
+Raejeru;-10.456;121.936;0
+Raganama;-8.337;122.908;0
+Rambangaru;-9.450;120.052;0
+Ratilangi;-10.142;120.719;0
+Rawuk;-8.562;120.237;0
+#ID;Jambi
+Rantau Panjang;-2.496;102.251;0
+Rantau Panjang;-1.845;102.308;0
+Rantau Ambacang;-1.398;101.919;0
+#ID;North Sulawesi
+Ratahan;1.055;124.801;0
+Rainis;4.233;126.867;0
+#ID;North Sumatra
+Sei Rampah;3.485;99.137;0
+Pematang Raya;2.966;98.847;0
+Rantau Prapat;2.332;100.052;0
+#ID;Riau
+Rantau Panjang Kiri;2.050;100.632;0
+#ID;Riau Islands
+Ranai Kota;3.940;108.378;87
+Ranai;3.938;108.384;0
+#ID;South Kalimantan
+Rantau;-2.933;115.162;0
+#ID;South Sulawesi
+Rappang;-3.845;119.817;0
+Rantepang;-2.925;119.941;0
+#ID;South Sumatra
+Surulangun Rawas;-2.623;102.763;0
+#ID;West Java
+Randegan;-7.352;108.571;0
+Rancah;-7.197;108.504;0
+Rajadesa;-7.184;108.434;0
+Rancaerang;-7.422;106.718;0
+Rancabuaya;-7.524;107.491;0
+Rancagadog;-7.012;106.704;0
+Rahayu;-7.459;107.644;0
+Rawawilis;-7.280;107.091;0
+Rancabolang;-7.271;107.803;0
+Rancapare;-7.157;107.944;0
+Raksajaya;-7.489;108.084;0
+Rancapeundey;-7.331;108.067;0
+Rancapanjang;-7.027;108.006;0
+Rancamaya;-7.036;108.077;0
+Rancamulya;-7.507;108.189;0
+Rancabakung;-7.623;108.137;0
+Rancabelut;-7.402;108.157;0
+Rancageneng Satu;-7.318;108.186;0
+Rajapeni;-7.284;108.215;0
+Rancakukun;-7.345;108.174;0
+Rahayu Dua;-7.372;108.235;0
+Rancakuya;-7.145;108.147;0
+Rajamandala;-7.184;108.182;0
+Rancabungur;-7.736;108.279;0
+Rahayu;-7.390;108.357;0
+Rawa Satu;-7.158;108.317;0
+Rawa;-7.028;108.335;0
+Raksabaya;-7.380;108.456;0
+Rambatan;-7.030;108.487;0
+Rancabungur;-7.485;108.592;0
+Randegan Dua;-7.356;108.568;0
+Rancakole;-7.372;108.589;0
+Rahayu;-7.017;108.618;0
+Randusari;-7.054;108.709;0
+#ID;West Kalimantan
+Sungai Raya;-0.127;109.404;0
+#ID;West Nusa Tenggara
+Rarang Selatan;-8.639;116.394;0
+Raba;-8.461;118.747;0
+Rato;-8.474;118.765;0
+Rangah;-8.782;116.351;0
+Ranggagata;-8.722;116.185;0
+Raba;-8.561;118.863;0
+Raioi;-8.563;118.979;0
+Rasabau;-8.566;118.984;0
+Rasabou;-8.537;118.255;0
+Rate;-8.540;118.555;0
+Rato;-8.506;118.621;0
+#ID;West Papua
+Rasiei;-2.817;134.529;0
+Raduria;-2.939;132.334;0
+#ID;West Sumatra
+Rambatan;-0.492;100.545;0
+#IE;Leinster
+Rathmines;53.320;-6.263;110
+Ratoath;53.508;-6.463;90
+Rathgar;53.315;-6.275;84
+Raheny;53.387;-6.181;72
+Rathcoole;53.281;-6.469;34
+Rathnew;52.991;-6.085;30
+Rathangan;53.221;-6.995;24
+Rathdrum;52.932;-6.229;16
+Rathwire;53.508;-7.135;12
+Rathdowney;52.855;-7.580;12
+Rathvilly;52.879;-6.693;9
+#IE;Munster
+Rathcormac;52.077;-8.282;18
+Rathkeale;52.524;-8.938;16
+Rathmore;52.083;-9.217;8
+Rathard;51.848;-8.738;6
+#IE;Ulster
+Ramelton;55.037;-7.649;13
+Raphoe;54.875;-7.598;12
+#IL;Central District
+Yad Rambam;31.900;34.900;12
+Ramat HaKovesh;32.217;34.938;12
+Bet Rabban;31.817;34.729;6
+#IL;Haifa
+Ramat Yoẖanan;32.793;35.122;10
+#IL;Jerusalem
+‘Ein Rāfa;31.790;35.115;14
+#IL;Northern District
+Rama;32.939;35.366;84
+Ramat Yishay;32.701;35.164;80
+Ramot Menashe;32.597;35.057;12
+Ramat HaShofet;32.611;35.096;11
+Ram On;32.528;35.259;10
+Raqqefet;32.855;35.265;9
+Ramat David;32.679;35.202;7
+Ramat Tsvi;32.592;35.414;7
+Ramat Magshimim;32.845;35.807;7
+Ras ‘Ali;32.773;35.155;6
+Ramot;32.851;35.667;6
+#IL;Southern District
+Mitzpe Ramon;30.609;34.801;58
+Rannen;31.338;34.601;7
+#IM;Ramsey
+Ramsey;54.323;-4.385;78
+#IN;Andhra Pradesh
+Rāmavarappādu;16.521;80.681;222
+Rāzole;16.476;81.839;142
+Rāmāpuram;15.138;78.116;66
+S. Rayavaram;17.455;82.806;66
+Rāmāpuram;15.287;77.867;60
+Ravulaparru;16.793;81.427;20
+#IN;Arunachal Pradesh
+Raga;27.799;94.074;0
+#IN;Assam
+New Bongaigaon Railway Colony;26.477;90.536;149
+Rahā;26.233;92.517;110
+Badarpur Railway Town;24.871;92.570;89
+Rangapahār;25.856;93.705;67
+#IN;Bihar
+Rajopatti urf Kota Bazar;26.584;85.505;146
+Tola Rāmpurwā Motalke Kurwa Mathiā;26.866;84.528;138
+Rāmgarh;25.289;83.654;87
+Raghunāthpur;25.645;87.918;64
+#IN;Chhattisgarh
+Rājim;20.964;81.880;141
+Rāmānuj Ganj;23.806;83.700;119
+Rajgamar;22.382;82.833;115
+Rāhud;21.813;82.506;62
+Raighar;19.888;82.072;59
+Rawān;21.684;82.087;51
+#IN;Dadra and Nagar Haveli and Daman and Diu
+Rakholi;20.217;73.033;83
+#IN;Delhi
+Raj Pur Khurd;28.494;77.191;112
+#IN;Goa
+Raia;15.305;73.971;107
+#IN;Gujarat
+Ravapara;22.796;70.826;122
+Ranoli;22.401;73.135;117
+Ran;22.179;69.333;86
+#IN;Haryana
+Radaur;30.027;77.152;137
+Rāipur Rāni;30.586;77.022;90
+Rāmpura;28.190;76.602;60
+Rāmgarh;30.649;76.889;49
+#IN;Himachal Pradesh
+Rāmpur;31.449;77.631;62
+Rājgarh;30.851;77.301;31
+Rawālsar;31.631;76.835;18
+#IN;Jammu and Kashmir
+Rāmnagar;32.807;75.311;82
+Rakh Gadi Garh;32.669;74.839;76
+Rāmban;33.243;75.235;73
+Rathian;32.895;75.131;64
+Rāmgarh;32.508;74.964;56
+Ratnu Chak;32.667;74.927;52
+Rāmgarh;33.404;74.224;49
+#IN;Jharkhand
+Rājābhita;23.867;86.333;88
+Rasikpur;24.285;87.254;83
+Rāy;23.684;85.055;70
+#IN;Kerala
+Rāmamangalam;9.933;76.500;100
+#IN;Madhya Pradesh
+Rājnagar;24.889;79.912;143
+Rāmpur;24.502;81.055;136
+Rānāpur;22.647;74.521;124
+Rāmpur;24.340;81.475;119
+Rāmgarh;25.891;78.329;84
+Ratangarh;24.817;75.117;80
+Rānīpur;22.576;77.977;46
+#IN;Maharashtra
+Rāhuri;19.391;74.650;388
+Rājur;20.111;78.893;119
+Rahanal;19.270;73.027;109
+Rājāpur;16.657;73.517;107
+Borivali Tarf Rahur;19.375;73.179;58
+Wadi Ratnagiri;16.801;74.180;47
+Rajani;20.092;76.478;6
+#IN;Odisha
+Rambha;19.517;85.100;121
+Rāja Ranapur;20.062;85.344;100
+Rāmpur;20.198;83.520;79
+Rāmagiri Udayagiri;19.160;84.143;49
+Ramgarh;20.563;85.991;45
+#IN;Punjab
+Rāman;29.950;74.979;226
+Rāya;31.542;75.236;145
+Rāja Sānsi;31.720;74.801;143
+Rail;30.999;76.468;76
+Rām Dās;31.967;74.909;64
+Raipur Rasulpur;31.402;75.594;39
+#IN;Rajasthan
+Rāni;25.350;73.309;139
+Ratannagar;28.213;74.955;128
+Rās;26.306;74.195;95
+Rakhabh Dev;24.076;73.693;92
+Rāmsīn;25.005;72.547;84
+Jamwa Rāmgarh;27.020;76.011;77
+Rāniwāra;24.749;72.205;23
+#IN;Sikkim
+Rangpo;27.177;88.534;104
+#IN;Tamil Nadu
+Rājāsingamangalam;9.636;78.846;146
+Rāyagiri;9.304;77.448;112
+Rangāpuram;13.145;79.398;50
+Rāmalingapuram;9.403;77.577;45
+#IN;Telangana
+Rāniganj;17.428;78.494;2179
+Rāmanapeta;17.289;79.094;102
+Raghunāthpuram;17.677;78.962;40
+Ratnāpuram;18.628;79.552;32
+#IN;Tripura
+Radhakishorenagar;23.868;91.343;139
+Rānīr Bāzār;23.835;91.366;131
+Rādhākishorepur;23.537;91.492;91
+#IN;Uttar Pradesh
+Rānīpur;25.250;79.062;188
+Rājāpur;25.389;81.145;140
+Rāmkola;26.902;83.838;139
+Rabūpura;28.252;77.603;139
+Rāmnagar;27.085;81.406;135
+Rāmpura;26.350;79.182;113
+Rasūlābād;26.745;80.490;78
+Rādhākund;27.524;77.491;64
+Rāmpur Chaudhri;26.387;81.666;15
+#IN;Uttarakhand
+Rāīwāla Bara;30.019;78.229;52
+#IN;West Bengal
+Raghudebbati;22.526;88.196;128
+Raghunandanpur;24.651;87.973;83
+Rāmnagar;22.778;88.246;52
+Ramanathbati;22.652;88.105;17
+Rampur;22.639;88.124;16
+#IQ;Anbar
+Rāwah;34.482;41.919;130
+#IR;Alborz Province
+Rāmjīn;35.835;50.766;20
+#IR;Ardabil Province
+Raẕī;38.629;48.095;16
+#IR;Bushehr
+Rāhdār;29.336;51.264;16
+#IR;Chaharmahal and Bakhtiari
+Rāstāb;32.214;50.631;16
+#IR;East Azerbaijan
+Ravesht-e Bozorg;37.373;46.111;22
+Ravesht-e Kūchak;37.381;46.070;15
+#IR;Fars
+Rāmjerd;30.075;52.593;26
+Rāzīāneh;30.027;51.557;11
+#IR;Gilan Province
+Raḩīmābād;37.032;50.326;106
+Rashtābād;37.255;49.844;16
+Rahnamā Maḩalleh;37.822;48.937;8
+Rāsteh Kenār;37.334;49.557;6
+#IR;Golestan
+Rāmīān;37.016;55.141;124
+#IR;Hamadan Province
+Razan;35.386;49.033;143
+Razīnī;34.268;48.126;31
+Rasūlābād-e Soflá;34.879;48.219;19
+#IR;Hormozgan
+Ramkān;26.865;56.037;45
+Ramchāh;26.910;56.136;30
+#IR;Ilam Province
+Bān Raḩmān;33.161;46.356;11
+#IR;Isfahan
+Rāmsheh;31.824;52.498;31
+Raḩaq;34.139;50.998;6
+#IR;Kerman
+Rābor;29.291;56.913;133
+Rāyen;29.598;57.439;103
+Raḩmatābād;28.645;59.060;51
+Raḩīmābād;30.593;56.802;34
+#IR;Khuzestan
+Seyyed Raḩmān;31.976;48.438;11
+#IR;Kurdistan Province
+Razāb;35.260;46.404;7
+#IR;Markazi
+Rāzeqān;35.330;49.953;8
+Rāvanj;34.170;50.707;6
+#IR;Māzandarān
+Rasht Kolā;36.477;52.409;27
+Ramnet;36.568;52.735;23
+Mehdī Rajeh;36.696;53.661;20
+Rājūb;36.846;50.746;7
+Rafī‘ābād;36.547;52.391;6
+#IR;North Khorasan
+Razmegān;37.315;57.909;9
+#IR;Qazvin Province
+Rādekān;35.989;49.579;23
+#IR;Semnan
+Rāhanjān;36.258;54.765;5
+#IR;Sistan and Baluchestan
+Rāsak;26.237;61.399;101
+Ramīn;25.273;60.757;38
+#IR;Tehran
+Razkān;35.626;51.100;55
+Raẕīābād-e Bālā;35.684;51.072;51
+Rāmīn;35.577;51.061;5
+#IR;West Azerbaijan
+Rāzhān;37.383;44.867;38
+Rahāl;38.479;44.875;11
+#IT;Abruzzo
+Villa Raspa;42.455;14.185;51
+Raiano;42.102;13.814;27
+Rapino;42.209;14.185;13
+Castiglione Messer Raimondo;42.532;13.880;4
+Civitella Messer Raimondo;42.089;14.217;3
+#IT;Apulia
+Racale;39.961;18.092;95
+#IT;Basilicate
+Rapolla;40.975;15.672;40
+San Chirico Raparo;40.192;16.076;11
+Rapone;40.847;15.498;7
+#IT;Campania
+Ravello;40.649;14.612;15
+Raito;40.669;14.718;9
+Raviscanina;41.371;14.243;6
+#IT;Emilia-Romagna
+Castelnuovo Rangone;44.549;10.934;81
+Rastignano-Carteria di Sesto;44.436;11.357;52
+Ravarino;44.725;11.096;43
+Marina di Ravenna;44.486;12.281;35
+Ramiola;44.701;10.091;15
+Levizzano Rangone;44.485;10.910;7
+Ramiseto;44.413;10.277;4
+#IT;Friuli Venezia Giulia
+Rauscedo-Domanins;46.041;12.825;22
+Ramuscello;45.881;12.885;14
+Ravosa-Magredis;46.152;13.301;6
+Raveo;46.434;12.872;4
+Ravascletto;46.525;12.921;4
+#IT;Liguria
+Rapallo;44.350;9.228;270
+Borgo di Ranzo;44.060;8.015;2
+#IT;Lombardy
+Ranica;45.723;9.713;59
+Villa Raverio;45.692;9.262;22
+Raffa;45.570;10.530;15
+Scandolara Ravara;45.053;10.302;11
+Ranco;45.797;8.571;9
+Solarolo Rainerio;45.081;10.357;8
+Ronchetto Delle Rane;45.401;9.182;7
+Rancio Valcuvia;45.916;8.772;5
+Ranzanico;45.788;9.935;5
+Ramponio Verna;45.997;9.066;3
+Rasura;46.101;9.553;3
+Mezzana Rabattone;45.095;9.032;3
+#IT;Molise
+Taverna Ravindola;41.523;14.126;11
+#IT;Piedmont
+Racconigi;44.766;7.679;92
+San Raffaele Cimena;45.147;7.849;28
+Piana San Raffaele;45.153;7.850;20
+Gabbio-Cereda-Ramate;45.910;8.421;19
+Rassa;45.768;8.012;1
+#IT;Sicily
+Ravanusa;37.267;13.968;121
+Raffadali;37.402;13.532;120
+Ramacca;37.386;14.692;101
+Randazzo;37.877;14.950;99
+Racalmuto;37.405;13.730;71
+Marina di Ragusa;36.786;14.555;35
+Ragalna;37.635;14.947;33
+Raddusa;37.475;14.535;32
+Raccuja;38.056;14.910;6
+#IT;The Marches
+Rapagnano;43.160;13.589;8
+#IT;Trentino-Alto Adige
+Racines;46.867;11.300;44
+Racines - Ratschings;46.882;11.378;40
+Ravina;46.039;11.112;31
+Rasun Anterselva - Rasen-Antholz;46.779;12.047;27
+Rablà;46.670;11.065;15
+Rabbi Fonti;46.399;10.850;15
+Rasun di Sopra;46.790;12.057;6
+Ragoli;46.054;10.779;4
+#IT;Tuscany
+Rapolano Terme;43.295;11.603;30
+Rassina;43.647;11.836;19
+Serre di Rapolano;43.257;11.617;15
+Ortignano Raggiolo;43.680;11.749;9
+Radda in Chianti;43.485;11.374;7
+Radicofani;42.896;11.768;7
+Radicondoli;43.260;11.046;5
+Rabatta;43.944;11.413;5
+#IT;Umbria
+Osteria di Ramazzano;43.171;12.462;8
+#IT;Veneto
+Raldon;45.349;11.038;38
+Ca' Rainati;45.758;11.851;17
+Ramon;45.714;11.868;10
+Ramodipalo Rasa;45.080;11.561;6
+Ramon-Campagna;45.710;11.836;6
+Rampazzo;45.538;11.684;5
+#JM;Clarendon
+Race Course;17.836;-77.285;30
+#JO;Ajloun
+Rāsūn;32.400;35.760;26
+#JO;Amman
+Umm ar Raşāş;31.512;35.918;0
+#JO;Irbid
+Sammā ar Rawsān;32.638;35.827;0
+#JO;Jerash
+Raymūn;32.282;35.828;61
+#JO;Karak
+Ar Rabbah;31.269;35.738;42
+#JP;Hokkaido
+Rausu;44.018;145.192;54
+Rankoshimachi;42.809;140.539;49
+#KE;Kisumu County
+Rabuor;-0.150;34.826;29
+#KI;Gilbert Islands
+Rawannawi Village;2.054;173.264;11
+#KW;Al Asimah
+Ar Rābiyah;29.295;47.933;364
+#LB;Beirut
+Ra’s Bayrūt;33.900;35.483;12517
+#LB;Bekaa
+Râchaïya el Ouadi;33.501;35.844;0
+#LC;Anse-la-Raye
+Anse La Raye;13.946;-61.039;13
+#LS;Maseru District
+Ramabanta;-29.667;27.787;20
+#LT;Kaunas
+Raseiniai;55.380;23.124;97
+Raudondvaris;54.944;23.771;43
+Ramučiai;54.948;24.030;24
+#LT;Panevėžys
+Ramygala;55.514;24.300;14
+#LT;Vilnius
+Rasos;54.679;25.312;106
+#LU;Luxembourg
+Rameldange;49.660;6.232;9
+#LU;Redange
+Rambrouch;49.831;5.845;4
+#LV;Sigulda Municipality
+Ragana;57.181;24.707;0
+#LV;Smiltene Municipality
+Rauna;57.332;25.609;0
+#LV;Tukums Municipality
+Ragaciems;57.022;23.496;7
+#LY;Jabal al Gharbi
+Ar-Raḥaībāt;31.846;11.844;100
+#MA;Casablanca-Settat
+Ras El Aïn;32.983;-7.397;39
+#MA;Fes-Meknes
+Ratba;34.778;-4.940;0
+#MA;Marrakesh-Safi
+Sidi Rahhal;31.650;-7.473;108
+#MA;Oriental
+Ras Kebdana;35.141;-2.425;83
+#MD;Transnistria
+Rașcov;47.957;28.824;37
+Slobozia-Raşcov;47.951;28.948;8
+#MG;Ihorombe
+Ranohira;-22.483;45.400;60
+#MK;Grad Skopje
+Radishani;42.061;21.448;91
+#MK;Rankovce
+Rankovce;42.170;22.116;41
+#MK;Sopište
+Rakotinci;41.941;21.414;6
+#MK;Struga
+Radolista;41.164;20.623;28
+#MM;Yangon
+Rakhine Chaung North;16.660;96.180;19
+Rakhine Chaung South;16.657;96.179;17
+#MN;Bayan-Ölgii Province
+Rashaant;47.866;90.699;0
+#MN;Khövsgöl Province
+Rashaant;49.127;101.428;0
+#MN;Middle Govĭ
+Rashaant;45.300;106.200;0
+#MT;Western
+Rabat;35.882;14.399;119
+#MU;
+Anse La Raye;-19.991;57.632;61
+#MU;Rivière du Rempart
+Petit Raffray;-20.020;57.623;94
+#MX;Aguascalientes
+Ejido la Guayana (Rancho Seco);21.980;-102.273;10
+Los Ramírez;21.971;-102.325;7
+#MX;Baja California
+Colonia Lomas de San Ramón (Triquis);30.702;-116.003;38
+Rancho Verde;31.916;-116.588;28
+San Rafael;31.902;-116.554;8
+#MX;Chiapas
+Raudales Malpaso;17.188;-93.606;68
+Rayón;17.201;-93.011;59
+Raymundo Enríquez;14.867;-92.314;30
+Ignacio Ramírez;16.111;-93.873;17
+Ignacio López Rayón;14.622;-92.187;16
+Rafael Pascacio Gamboa;17.918;-93.268;11
+Cantón Rancho Nuevo;15.064;-92.527;11
+Rafael Ramírez;16.462;-91.945;11
+Ramón F. Balboa;16.474;-91.403;11
+El Ramal (Porvenir);15.866;-92.946;11
+Emilio Rabasa;17.697;-92.169;9
+Ramos Cubilete;17.259;-92.682;7
+Rancho del Cura;16.726;-92.249;7
+San Rafael Jocom;16.297;-92.127;6
+San Rafael;17.201;-92.783;5
+#MX;Chihuahua
+San Rafael;27.489;-107.890;22
+Rancho de Santiago;28.350;-107.183;6
+San Pedro de Chinatú (Ranchería San Pedro);26.186;-106.621;5
+Polanco (Ranchería Mineral Polanco);26.834;-107.636;5
+#MX;Coahuila
+Rancho Alegre;25.503;-103.328;12
+Rancherías;27.817;-101.392;6
+San Rafael de Abajo;25.660;-103.009;6
+#MX;Durango
+Ignacio Ramírez;24.507;-104.087;24
+Ramón Corona;24.186;-103.630;19
+El Rayo;25.521;-103.608;10
+Ignacio López Rayón;24.217;-103.719;8
+Ignacio López Rayón;23.926;-104.498;5
+#MX;Guanajuato
+Rancho Nuevo de la Cruz;20.651;-101.518;34
+Los Ramírez;21.019;-101.645;25
+Rancho Viejo;21.021;-100.771;20
+El Salvador (Ranchito San José del Carmen);20.288;-100.877;12
+San José de Rancho Nuevo (Los Arrieros);21.596;-101.004;12
+Rancho Nuevo de la Luz;20.964;-101.645;10
+Colonia Rafael Corrales Ayala;20.902;-101.516;10
+Rancho de Guadalupe;21.216;-101.010;10
+Rancho Nuevo del Llanito;20.824;-101.369;10
+San Juan de Razos;20.555;-101.228;10
+La Cruz del Padre Razo (Las Crucitas);21.185;-100.924;9
+Rancho Nuevo;20.529;-100.743;9
+Lucero de Ramales;20.925;-101.457;9
+Guadalupe de Ramales;20.926;-101.485;9
+Rancho Seco de Guantes;20.452;-101.205;9
+San Ramón;20.564;-100.709;9
+El Ramillete;21.040;-101.767;9
+Rancho Nuevo de San Andrés;20.377;-101.284;9
+Los Razos de Ancón;20.676;-101.150;8
+Rancho Seco de Barajas;20.362;-101.689;8
+Rancho de Guadalupe (El Gato);20.344;-101.559;8
+Los Llanitos (El Ranchito);20.378;-101.094;8
+Loma de San Rafael;21.000;-101.792;8
+Las Raíces;20.356;-101.433;8
+Estanzuela de Razo;20.094;-100.528;7
+San Rafael;21.130;-100.355;7
+Purísima de Ramírez (Los Oriones);20.433;-101.640;7
+Rancho el Calvarito;21.210;-100.918;7
+San Rafael de Horta;20.626;-101.543;6
+Rancho Nuevo de Dolores (El Cuero);20.627;-101.415;6
+San Rafael de la Maraña;20.393;-101.902;6
+Ranchos Unidos;20.342;-101.209;6
+Rancho Nuevo de Atotonilquillo;20.676;-101.896;6
+Corrales de Rábago;20.214;-101.860;6
+Ranchito Nuevo de Buenavistilla;20.941;-100.391;6
+Rancho Seco;20.991;-101.416;5
+#MX;Guerrero
+Fermín Rabadán Cervantes;18.315;-99.567;15
+San Rafael;17.227;-98.424;13
+Rancho de las Lomas;17.740;-99.246;12
+Rancho Viejo;16.865;-99.289;11
+Rancho Viejo (Rancho Nuevo de la Democracia);17.033;-98.224;11
+Rancho Alegre del Llano (El Llano);17.271;-100.954;10
+Rancho Nuevo;16.944;-99.471;8
+Colonia Rancho del Cura (El Cura);18.294;-99.511;7
+Rancho Viejo;17.095;-99.400;6
+Tamacuas (El Ranchito);18.033;-102.179;6
+Tenexcontitlán (El Ranchito);18.674;-99.665;5
+#MX;Hidalgo
+El Rayo;21.234;-99.020;10
+Rancho Viejo;21.163;-98.317;8
+San Rafael;21.115;-98.938;8
+Rancho Nuevo;19.748;-98.279;8
+Cahuazaz de Morelos (Rancho Alegre);21.153;-98.839;6
+Ignacio López Rayón;20.485;-99.270;5
+#MX;Jalisco
+Rancho Alegre [Fraccionamiento];20.474;-103.258;84
+Emiliano Zapata (El Ranchito);19.244;-104.719;18
+El Ranchito;20.733;-105.151;13
+San Ramón;20.354;-102.456;9
+Rancho Contento;20.712;-103.478;8
+San Rafael de los Moreno;20.122;-105.195;7
+Rancho Viejo del Refugio;20.451;-102.639;7
+Ramblas Chico;20.620;-102.810;6
+El Ranchito (San Isidro);20.601;-103.784;6
+Rancho Nuevo;19.309;-102.705;5
+#MX;Michoacán
+Ario de Rayón;20.026;-102.347;85
+Tlalpujahua de Rayón;19.805;-100.175;35
+Rancho Viejo;19.249;-100.418;15
+La Higuerita (Colonia San Rafael);19.619;-102.484;14
+Cañada de Ramírez;20.297;-101.963;13
+Ojo de Rana;20.048;-102.893;11
+Las Ranas;20.208;-101.479;10
+San Rafael Tecario;19.212;-101.506;10
+Manzana Rancho Escondido;19.586;-100.274;9
+Ignacio López Rayón (Coyota Primera Manzana);19.383;-100.434;9
+San Rafael Coapa;19.526;-101.363;8
+San Rafael del Carrizal;20.062;-101.091;8
+San José de Rábago;20.163;-101.895;8
+San Ramón;19.900;-100.258;7
+Rancho Nuevo;19.787;-101.207;6
+Rancho Nuevo (Joyas del Pedregal);19.969;-102.354;6
+San Rafael;19.730;-100.223;5
+Razo del Órgano (Veintiuno de Mayo);19.041;-102.514;5
+#MX;Morelos
+San Rafael Zaragoza;18.641;-99.005;12
+Rancho Cuachixolotera;18.891;-98.954;7
+Rancho Nuevo;18.551;-99.368;7
+Los Ranchos de San José;19.043;-99.665;6
+Colonia Ejidal Rafael Merino;18.743;-98.985;5
+#MX;México
+Santa María Rayón;19.148;-99.582;86
+Ex-Rancho San Dimas;19.174;-99.565;84
+Ixtlahuaca de Rayón;19.569;-99.767;71
+Colonia San Ramón;18.968;-99.572;23
+Jesús Carranza (Rancho de Jesús);18.945;-99.631;14
+Rancho Alegre;19.625;-99.684;12
+Barrio de San Ramón;19.374;-99.331;10
+La Raya;19.422;-99.569;10
+Ranchería de San Martín Obispo;19.325;-100.090;9
+Ramejé;19.526;-100.014;9
+Ranchería la Ciénega;19.641;-100.051;7
+Rancho la Cabaña;19.426;-98.897;7
+San Antonio Hidalgo (Ranchería de San Antonio);19.316;-100.102;7
+Raíces;19.161;-99.805;7
+Barrio Lázaro Cárdenas (San Rafael);20.249;-99.836;6
+Barrio de Rancho Viejo;19.488;-99.342;6
+Loma del Rancho;19.599;-100.076;6
+El Ramal (Las Ladrilleras);19.765;-99.185;5
+El Rancho;18.680;-100.280;5
+#MX;Nayarit
+Rancho Nuevo;21.896;-105.560;8
+#MX;Nuevo León
+San Rafael;25.029;-100.554;24
+San José de Raíces;24.570;-100.240;24
+Los Ramones;25.697;-99.625;12
+San Ramón de los Martínez;23.883;-100.320;5
+#MX;Oaxaca
+San Juan Bautista la Raya;16.986;-96.725;24
+San Raymundo Jalpan;16.971;-96.756;19
+Francisco Ibarra Ramos;17.978;-97.917;11
+Rancho Viejo;16.340;-97.964;10
+Rancho Grande;18.354;-96.349;10
+Guadalupe Ramírez;17.758;-98.165;9
+El Rastrojo;17.158;-97.957;7
+Rancho el Llano;16.415;-95.155;7
+La Raya;18.404;-96.366;6
+Fraccionamiento Rancho Valle del Lago;16.974;-96.504;6
+Pesquería Rancho Salinas;16.206;-94.257;6
+Santa Ana Rayón;17.861;-98.288;5
+Rancho Nuevo;16.444;-98.234;5
+Rancho Pastor;17.252;-98.246;5
+#MX;Puebla
+San Nicolás de los Ranchos;19.071;-98.486;57
+Rafael J. García;19.254;-97.183;49
+San Rafael Ixtapalucan;19.292;-98.558;44
+San Juan Raboso;18.572;-98.440;36
+Rancho Chico;18.747;-97.665;17
+Rancho Nuevo;18.581;-97.225;14
+Xiloxochico de Rafael Ávila Camacho;20.046;-97.491;11
+Rafael Avila Camacho;19.126;-97.413;9
+Rancho Nuevo;19.180;-97.054;8
+Ignacio López Rayón (El Gavillero);19.350;-98.579;8
+Lagunillas de Rayón (Alchichica);18.486;-98.698;7
+Jesús Nazareno (Rancho Nuevo);18.906;-97.458;7
+Rancho Nuevo;18.459;-97.060;6
+Ignacio Ramírez;20.112;-97.731;6
+Los Ranchos (Rinconada);19.721;-98.195;6
+San Rafael Axolota;19.940;-97.607;6
+San Francisco Rancho Nuevo;18.260;-98.061;5
+#MX;Querétaro
+San Rafael;20.753;-100.286;19
+Rancho Bellavista [Fraccionamiento];20.607;-100.450;17
+Presa de Rayas;20.806;-100.223;13
+Puerta de San Rafael;20.433;-100.403;10
+San Rafael;20.453;-100.394;8
+Mesa de Ramírez;20.929;-99.990;7
+Rancho Largo;20.703;-100.440;6
+#MX;Quintana Roo
+Ramonal;18.419;-88.533;9
+#MX;San Luis Potosí
+Rayón;21.843;-99.643;59
+Rancho Nuevo;22.222;-100.923;28
+Villa de Ramos;22.830;-101.911;25
+Rascón;21.971;-99.257;25
+San Rafael;21.589;-99.708;10
+Ranchería de Guadalupe;22.319;-101.201;9
+Rancho Nuevo;21.698;-99.037;9
+Rancho Nuevo;21.455;-98.935;8
+Rancho de Pro;22.096;-99.578;7
+Rancho Nuevo;21.200;-98.727;6
+Rancho Nuevo;21.876;-99.089;6
+San Rafael Tamápatz;21.614;-99.117;6
+Rancho del Puente (Puente Prieto);21.977;-100.372;6
+San Rafael Matriz;22.620;-99.889;5
+#MX;Sinaloa
+El Limón de los Ramos;24.914;-107.523;32
+San Rafael;25.493;-108.305;14
+Ranchito de Castro;25.587;-108.418;13
+Rancho Viejo;25.122;-107.757;8
+Ranchito de Zavala;25.718;-108.322;7
+Ranchito de Inzunza;25.644;-108.468;6
+El Ranchito;25.966;-108.949;6
+#MX;Sonora
+Rayón;29.712;-110.567;14
+Rancho Camargo;27.100;-109.530;6
+#MX;Tabasco
+Pueblo Nuevo de las Raíces;17.845;-92.878;18
+La Raya Zaragoza;17.405;-92.684;15
+Rancho Nuevo;18.073;-93.071;13
+Marín (Rampa de Panuncio);17.989;-93.205;9
+Ramón Grande;17.816;-92.258;9
+Manuel Buelta y Rayón;17.704;-92.954;7
+San Ramón;17.576;-92.817;7
+#MX;Tamaulipas
+Ramírez;25.951;-97.786;37
+López Rayón;22.497;-98.460;17
+San Antonio Rayón;22.420;-98.416;14
+El Ranchito y Refugio;25.841;-97.355;10
+El Olmo (Rancho Nuevo del Castillo);23.699;-99.086;5
+San Rafael;23.125;-99.794;5
+#MX;Tlaxcala
+San Rafael Tenanyecac;19.248;-98.371;27
+San Rafael Tepatlaxco;19.298;-98.120;20
+Ranchería de Pocitos;19.394;-97.759;13
+#MX;Veracruz
+Las Vigas de Ramírez;19.637;-97.098;97
+Rafael Delgado;18.810;-97.072;96
+San Rafael;20.189;-96.867;65
+Fraccionamiento Arboledas San Ramón;19.094;-96.157;60
+Rafael Lucio;19.593;-96.990;41
+San Rafael Calería;18.940;-96.944;22
+San Rafael Río Seco;18.876;-96.881;15
+Rancho del Padre;19.058;-96.177;12
+Rancho Nuevo;20.672;-97.206;12
+Ojite Rancho Nuevo;20.969;-97.528;11
+Rancho Viejo;19.446;-96.783;11
+Rancho Nuevo;18.543;-96.778;11
+Rancho Alegre;20.207;-97.639;11
+Rancho Nuevo;20.586;-97.461;10
+Rancho Viejo;19.527;-96.978;9
+Mesa del Rancho;19.126;-96.947;9
+Rancho de Pala;18.883;-97.138;8
+Rancho Nuevo;17.911;-95.080;8
+Ranchito de las Ánimas;19.521;-96.649;8
+Rancho Nuevo;21.336;-97.672;8
+Raudal Nuevo;20.881;-97.582;8
+Rafael Valenzuela;20.406;-97.128;7
+Rancho Nuevo;19.730;-96.674;6
+Rancho Nuevo;21.418;-98.276;6
+Rancho Viejo;18.785;-97.209;6
+Raya Caracol;18.382;-96.694;6
+Rancho Nuevo;21.362;-97.901;6
+Rafael Rosas;20.338;-97.180;6
+Licenciado Gabriel Ramos Millán;17.597;-94.750;6
+La Nueva Raza;17.451;-95.164;6
+Loma de San Rafael;19.412;-96.345;6
+Ignacio López Rayón;17.500;-93.857;6
+Ejido Rancho Alegre;21.718;-98.352;5
+#MX;Yucatán
+San Rafael;20.704;-90.158;13
+#MX;Zacatecas
+Lázaro Cárdenas (Rancho Grande);23.451;-102.963;39
+Las Esperanzas (El Ranchito);23.850;-103.131;24
+Los Ramírez;23.846;-103.032;22
+Rafael Yáñez Sosa (El Mezquite);23.328;-102.610;21
+Rancho Nuevo;22.408;-102.349;15
+Rancho Nuevo de Morelos (De Guadalupe);22.341;-101.785;14
+General Lauro G. Caloca (El Rascón);22.378;-102.058;11
+Rancho Nuevo;22.611;-102.119;9
+San José de Ranchos;23.476;-103.780;8
+Matías Ramos;23.090;-103.182;7
+San Ramón;22.698;-102.525;7
+San Ramón;22.640;-102.135;6
+Ignacio López Rayón (Los Delgado);23.818;-103.071;6
+San Pablo de Rancho Grande;23.552;-102.914;6
+San Rafael de las Tablas;22.795;-104.095;6
+Ramón López Velarde;23.270;-102.912;5
+San Ramón;23.151;-102.428;5
+#MY;Johor
+Kemajuan Tanah Pasir Raja;1.758;103.674;15
+Kemajuan Tanah Bukit Ramon;1.753;103.726;11
+#MY;Kelantan
+Rantau Panjang;6.022;101.977;24
+#MY;Melaka
+Kampung Ramuan China Kechil;2.430;102.075;27
+#MY;Negeri Sembilan
+Rantau;2.590;101.963;24
+#MY;Pahang
+Tanah Rata;4.464;101.376;70
+#MY;Perak
+Tanjung Rambutan;4.671;101.155;13
+#MY;Sabah
+Taman Rajawali;5.895;118.046;100
+Kg Ramayah;5.884;116.093;6
+#MY;Selangor
+Rasa;3.495;101.629;15
+#NG;Borno State
+Rann;12.269;14.466;0
+#NG;Sokoto
+Rabah;13.123;5.508;87
+#NI;Jinotega Department
+San Rafael del Norte;13.212;-86.111;55
+#NI;Matagalpa Department
+San Ramón;12.923;-85.839;28
+Rancho Grande;13.237;-85.558;0
+#NL;Friesland
+Raerd;53.098;5.760;7
+#NL;Gelderland
+Randwijk;51.953;5.708;9
+#NL;Limburg
+Ransdaal;50.865;5.892;9
+#NL;North Brabant
+Raamsdonksveer;51.697;4.874;66
+Raam;51.660;5.636;30
+Raamsdonk;51.688;4.908;19
+Ravenstein;51.797;5.650;15
+#NL;North Holland
+Ankeveense Rade;52.259;5.102;11
+#NL;Overijssel
+Radewijk;52.572;6.710;6
+#NL;Utrecht
+Randenbroek;52.149;5.401;71
+Hollandsche Rading;52.175;5.178;13
+#NO;Akershus
+Råholt;60.275;11.179;86
+#NO;Innlandet
+Raufoss;60.726;10.613;78
+#NO;Nordland
+Ramberg;68.090;13.230;0
+#NO;Rogaland
+Randaberg;59.000;5.619;0
+#NO;Trøndelag
+Ranemsletta;64.494;11.949;5
+#NO;Vestland
+Raudeberg;61.985;5.138;7
+#NO;Østfold
+Rakkestad;59.425;11.345;38
+#NP;Bagmati Province
+Rāmechhāp;27.326;86.088;0
+#NZ;Auckland
+Ramarama;-37.150;174.950;30
+#NZ;Canterbury
+Rakaia;-43.750;172.017;17
+#NZ;Hawke's Bay Region
+Raureka;-39.638;176.820;57
+Raupunga;-39.033;177.217;12
+#NZ;Manawatu-Wanganui
+Raetihi;-39.429;175.277;11
+#NZ;Marlborough
+Rapaura;-41.467;173.900;12
+#NZ;Northland
+Raumanga;-35.745;174.306;60
+Rawene;-35.402;173.503;12
+#NZ;Otago
+Ravensbourne;-45.867;170.550;12
+Ranfurly;-45.133;170.100;7
+#NZ;Taranaki Region
+Rahotu;-39.333;173.800;21
+Ratapiko;-39.200;174.317;6
+#NZ;Waikato Region
+Raglan;-37.800;174.883;38
+Rangiriri;-37.431;175.130;18
+#NZ;Wellington Region
+Raumati Beach;-40.917;174.983;54
+#PA;Bocas del Toro Province
+Rambala;8.926;-82.184;0
+#PA;Panamá
+Rancho Café;9.127;-79.375;7
+#PA;Veraguas Province
+La Raya de Santa María;8.166;-80.816;8
+La Raya de Calobre;8.221;-80.826;2
+#PE;Ancash
+Ranrahirca;-9.173;-77.723;9
+Rapayan;-9.205;-76.761;8
+Raján;-10.387;-77.219;4
+Raquía;-10.158;-77.470;3
+Rahuapampa;-9.359;-77.079;0
+Ragash;-8.532;-77.666;0
+#PE;Apurímac Department
+Ranracancha;-13.534;-73.605;0
+#PE;Ayacucho
+San Francisco de Ravacayco;-14.997;-73.351;2
+#PE;Cajamarca Department
+La Ramada;-6.253;-78.576;0
+#PE;Huánuco Department
+Raura;-10.451;-76.752;5
+San Rafael;-10.338;-76.183;0
+#PE;Junin
+San Ramón;-11.124;-75.357;147
+#PE;La Libertad
+Victor Raul;-8.405;-78.823;84
+#PE;Lambayeque
+La Raya;-6.518;-79.836;9
+Huaca Rajada;-6.800;-79.602;6
+#PE;Loreto
+Ramón Castilla;-4.261;-69.957;55
+#PE;Pasco
+San Antonio de Rancas;-10.687;-76.249;0
+#PE;Piura
+San Rafael;-4.992;-80.596;8
+#PE;San Martín Department
+San Rafael;-7.030;-76.475;0
+#PG;East New Britain Province
+Rabaul;-4.200;152.163;81
+#PG;Western Highlands Province
+Rauna;-5.736;144.288;0
+#PH;Autonomous Region in Muslim Mindanao
+Ramain;7.971;124.345;0
+#PH;Bicol Region
+Ragay;13.818;122.792;90
+Rapu-Rapu;13.186;124.125;46
+San Rafael;13.217;123.600;38
+San Ramon;13.722;123.540;34
+San Rafael;13.094;122.960;30
+San Rafael;12.890;123.682;27
+San Ramon;13.618;123.038;21
+#PH;Cagayan Valley
+Ragan Norte;17.323;121.774;42
+Ramos West;16.698;121.614;30
+#PH;Calabarzon
+San Rafael;14.128;121.415;38
+#PH;Central Luzon
+Rajal Norte;15.445;120.863;103
+San Rafael;14.899;120.694;28
+San Rafael;14.948;120.962;0
+#PH;Cordillera
+San Ramon;17.413;120.708;41
+#PH;Davao Region
+San Rafael;7.764;126.456;21
+#PH;Ilocos
+Ranao;16.208;119.816;21
+#PH;Mimaropa
+Ransang;8.960;117.583;35
+#PH;Northern Mindanao
+Pantao-Ragat;8.083;124.133;0
+#PH;Soccsksargen
+Ragandang;6.664;124.121;22
+#PH;Western Visayas
+Capitan Ramon;10.760;123.115;46
+San Rafael;11.178;122.827;35
+#PH;Zamboanga Peninsula
+Rancheria Payau;7.854;123.160;65
+Ramon Magsaysay;8.002;123.509;49
+#PK;Punjab
+Rasulnagar;32.328;73.780;144
+Kot Rajkour;32.412;74.629;15
+#PK;Sindh
+Rajo Khanani;24.984;68.854;77
+#PL;Greater Poland
+Rakoniewice;52.139;16.273;33
+Raszków;51.718;17.726;21
+#PL;Kujawsko-Pomorskie
+Radziejów;52.625;18.528;58
+Radzyń Chełmiński;53.385;18.937;19
+Raciążek;52.856;18.813;16
+Radomin;53.087;19.194;10
+Raciąż;53.662;17.787;8
+#PL;Lesser Poland
+Rabka-Zdrój;49.609;19.967;131
+Raba Wyżna;49.567;19.880;41
+Radgoszcz;50.206;21.113;37
+Radziszów;49.935;19.815;28
+Radłów;50.084;20.850;28
+Wola Radziszowska;49.906;19.788;23
+Radocza;49.918;19.475;20
+Rączna;50.010;19.768;17
+Racławice;50.193;19.677;15
+Rajsko;50.012;19.193;14
+Biskupice Radłowskie;50.121;20.859;11
+Raciechowice;49.844;20.143;9
+Racławice;49.749;21.189;9
+Racławice;50.326;20.237;5
+#PL;Lower Silesia
+Leśnica-Ratyń-Pustki;51.142;16.848;87
+Radwanice;51.054;17.109;24
+Radków;50.504;16.401;24
+Radwanice;51.571;15.948;21
+Ratowice;51.033;17.272;11
+Rakowiec-Opatowice;51.089;17.103;8
+#PL;Lublin
+Rachanie;50.538;23.547;10
+Radecznica;50.752;22.830;9
+#PL;Mazovia
+Radzymin;52.416;21.184;88
+Raszyn;52.156;20.923;71
+Raciąż;52.782;20.118;47
+Radzanowo;52.573;19.891;12
+Radzanów;52.942;20.092;9
+Radziejowice;52.008;20.548;5
+Radzanów;51.558;20.864;4
+#PL;Opole Voivodeship
+Racławice Śląskie;50.312;17.775;16
+Raszowa;50.398;18.177;10
+Radłow;50.933;18.535;6
+#PL;Podlasie
+Raczki;53.987;22.785;23
+Rajgród;53.731;22.705;17
+Radziłów;53.410;22.410;14
+#PL;Silesia
+Radlin;50.050;18.476;175
+Kuźnia Raciborska;50.201;18.311;55
+Radziechowy;49.647;19.131;45
+Rajcza;49.509;19.113;34
+Radostowice;50.003;18.881;16
+Raszczyce;50.122;18.300;11
+#PL;Subcarpathia
+Rakszawa;50.161;22.239;69
+Radymno;49.947;22.824;55
+Radomyśl Wielki;50.197;21.277;30
+Raniżów;50.259;21.971;22
+Racławice;50.514;22.166;12
+Radomyśl;50.681;21.944;8
+#PL;West Pomerania
+Radowo Małe;53.666;15.448;12
+Rąbino;53.866;15.945;11
+#PL;Łódź Voivodeship
+Biała Rawska;51.808;20.473;32
+Radziechowice Pierwsze;51.069;19.326;6
+Wola Rakowa;51.673;19.611;6
+#PL;Świętokrzyskie
+Radoszyce;51.074;20.258;34
+Raków;50.674;21.045;12
+Radków;50.714;19.987;6
+#PR;Aguadilla
+Rafael Hernandez;18.471;-67.079;15
+#PR;Hatillo
+Rafael Gonzalez;18.427;-66.787;23
+Rafael Capo;18.407;-66.782;19
+#PR;Luquillo
+Ramos;18.340;-65.713;20
+#PS;West Bank
+Ar Ramāḑīn;31.380;34.912;32
+Rammūn;31.933;35.298;31
+Rābā;32.387;35.383;30
+Rantīs;32.028;35.019;28
+Rābūd;31.439;35.016;22
+Rās ‘Aţīyah;32.158;34.991;21
+Rāfāt;31.871;35.192;21
+Al Rashaydeh;31.753;35.347;21
+Rāmīn;32.285;35.150;20
+Rāfāt;32.078;35.044;20
+Rās Karkar;31.942;35.108;16
+‘Arab ar Rashāydah;31.571;35.232;14
+Wādī Raḩḩāl;31.665;35.167;14
+Marāḩ Rabbāḩ;31.634;35.187;13
+Ar Rāmah;32.359;35.171;10
+#PT;Azores
+Rabo de Peixe;37.810;-25.583;77
+#PT;Braga
+Macieira de Rates;41.441;-8.634;21
+#PT;Porto
+Ramalde do Meio;41.176;-8.640;68
+#RO;Alba County
+Războieni-Cetate;46.413;23.872;15
+Rădeşti;46.267;23.717;14
+Răhău;45.903;23.623;9
+Răchita;45.875;23.517;7
+#RO;Arad County
+Radna;46.094;21.687;24
+Răpsig;46.421;22.021;9
+Rădești;46.271;22.252;6
+#RO;Arges
+Răteşti;44.733;25.133;34
+Racovița;44.971;24.976;16
+Rădești;45.072;25.002;13
+Râca;44.434;25.043;9
+Radu Negru;44.862;25.010;6
+Răchițele de Jos;44.886;24.664;6
+Răchițele de Sus;44.906;24.653;5
+#RO;Bacău County
+Răcăciuni;46.333;26.983;78
+Răchitoasa;46.433;27.367;50
+Racova;46.700;26.750;35
+Fundu Răcăciuni;46.359;26.890;19
+Răcăuți;46.225;26.787;12
+Rădoaia;46.309;26.928;10
+Rădeana;46.220;26.839;6
+#RO;Bihor County
+Răbăgani;46.750;22.233;23
+Râpa;46.783;22.024;7
+#RO;Bistrița-Năsăud County
+Răpănaşu;47.383;24.183;37
+#RO;Botoșani County
+Răchiţi;47.767;26.683;43
+Răuseni;47.567;27.200;30
+Rădeni;47.512;26.892;11
+Rădăuți-Prut;48.233;26.800;7
+#RO;Brașov County
+Racoș;46.025;25.411;29
+#RO;Brăila County
+Râmnicelu;45.283;27.533;23
+Racoviţa;45.300;27.450;14
+#RO;Buzău County
+Râmnicelu;45.364;27.111;29
+Valea Râmnicului;45.364;27.042;20
+Racoviţeni;45.367;26.900;15
+Heliade Rădulescu;45.292;27.121;10
+Rătești;45.296;26.646;7
+#RO;Caraș-Severin County
+Răcăşdia;44.993;21.618;21
+Ramna;45.438;21.688;17
+Rafnic;45.233;21.788;6
+Radimna;44.795;21.564;6
+#RO;Cluj County
+Răscruci;46.906;23.769;15
+Răchițele;46.706;22.895;9
+Râșca;46.740;23.106;9
+Măguri-Răcătău;46.645;23.197;9
+#RO;Constanța County
+Rasova;44.246;27.935;39
+Râmnicu de Jos;44.629;28.455;7
+Răzoarele;44.102;27.680;6
+#RO;Covasna County
+Racoșul de Sus;46.083;25.533;9
+#RO;Călărași County
+Radovanu;44.200;26.517;51
+Răzvani;44.421;26.881;22
+Radu Vodă;44.386;26.925;14
+Rasa;44.214;27.147;13
+#RO;Dolj
+Rast;43.883;23.283;33
+Răcarii de Sus;44.535;23.557;12
+Radomir;44.121;24.168;12
+Radovan;44.167;23.617;10
+Răcarii de Jos;44.524;23.576;10
+Rasnicu Oghian;44.443;23.531;6
+Răchita de Jos;44.346;23.405;5
+#RO;Dâmbovița County
+Răzvad;44.933;25.533;83
+Răcari;44.633;25.733;68
+Răscăeți;44.592;25.270;22
+Râncăciov;44.889;25.358;18
+Raciu;44.818;25.441;16
+Râu Alb de Jos;45.137;25.347;13
+Racovița;44.839;25.621;13
+Ragu;44.598;25.402;9
+Râu Alb de Sus;45.160;25.327;7
+Rățoaia;44.848;25.684;5
+#RO;Galați County
+Rădești;46.073;27.789;15
+#RO;Giurgiu County
+Răsuceni;44.092;25.664;31
+#RO;Gorj County
+Radoși;45.189;23.596;8
+Racovița;45.169;23.838;6
+Rasova;45.047;23.183;5
+Rădinești;44.791;23.765;5
+#RO;Harghita County
+Racu;46.452;25.761;12
+#RO;Hunedoara County
+Râu de Mori;45.483;22.850;35
+Rapoltu Mare;45.867;23.067;20
+Răchitova;45.600;22.750;15
+Răcăștia;45.768;22.874;6
+#RO;Ialomița County
+Rași;44.535;26.925;13
+Rădulești;44.767;26.350;10
+#RO;Iași County
+Răducăneni;46.950;27.933;77
+Răchiteni;47.053;26.917;17
+Războieni;47.218;27.050;12
+Răsboieni;46.932;27.317;7
+Rădeni;47.429;27.435;7
+#RO;Mureș County
+Râciu;46.683;24.400;37
+Răstoliţa;46.973;24.993;22
+Răzoare;46.692;24.194;7
+Râpa de Jos;46.939;24.769;6
+#RO;Neamț County
+Răuceşti;47.250;26.417;82
+Rădeni;47.143;26.537;16
+Războieni;47.083;26.533;7
+Războienii de Jos;47.069;26.564;7
+#RO;Olt
+Radomireşti;44.117;24.683;40
+Comuna Radomireşti;44.083;24.683;26
+Racovița;44.315;24.120;6
+#RO;Prahova
+Ariceştii-Rahtivani;44.950;25.833;88
+Râfov;44.867;26.133;55
+Rachieri;44.954;26.128;12
+Poienarii-Rali;44.750;26.033;10
+#RO;Satu Mare County
+Rătești;47.582;22.883;8
+Racşa;47.821;23.332;0
+#RO;Sibiu County
+Răşinari;45.700;24.067;54
+Gura Râului;45.733;23.983;35
+Racoviţa;45.683;24.350;28
+Râu Sadului;45.617;24.067;6
+#RO;Suceava
+Rădăşeni;47.467;26.250;44
+Rașca;47.746;25.512;8
+Râşca;47.367;26.233;0
+#RO;Teleorman County
+Răsmireşti;43.983;25.550;12
+Rădoiești-Deal;44.150;25.133;11
+Rădoiești-Vale;44.146;25.154;9
+Rădulești;44.244;25.557;6
+#RO;Timiș County
+Racoviţa;45.698;21.636;33
+Răchita;45.838;22.106;12
+Răuți;45.673;20.933;5
+#RO;Tulcea County
+Rachelu;45.287;28.323;10
+Războieni;44.765;28.420;8
+Rândunica;45.001;28.751;7
+#RO;Vaslui County
+Rafaila;46.801;27.362;19
+Râșești;46.772;28.143;17
+Rânzești;46.221;28.095;12
+Emil Racoviță;46.871;27.679;11
+Rădeni;46.590;27.376;10
+Raiu;46.240;28.018;7
+Rânceni;46.404;28.105;7
+#RO;Vrancea
+Răcoasa;46.000;26.883;35
+Răstoaca;45.661;27.287;25
+Râmniceni;45.513;27.448;18
+Vizantea Răzășească;45.970;26.814;9
+Răchitașu;45.731;26.810;7
+Rădulești;45.743;27.313;6
+Piscu Radului;45.962;26.807;5
+#RO;Vâlcea County
+Racoviţa;45.417;24.317;18
+Râmești;44.567;24.100;10
+Rădăcinești;45.279;24.443;9
+Racovița;45.079;24.398;7
+Râureni;45.055;24.331;7
+Valea Râului;44.939;24.317;5
+#RS;Central Serbia
+Ralja;44.572;20.562;29
+Rajince;42.379;21.696;20
+Radenka;44.583;21.765;15
+Radovnica;42.434;22.229;11
+Ravanica;43.748;20.884;5
+Raška;43.287;20.615;0
+Ražanj;43.672;21.549;0
+Rakovica;44.742;20.441;0
+Rača;44.227;20.978;0
+#RS;Vojvodina
+Ravno Selo;45.450;19.621;36
+Ratkovo;45.456;19.337;34
+Radojevo;45.746;20.789;19
+Ravnje;44.943;19.423;17
+Ravni Topolovac;45.461;20.569;17
+Radenković;44.922;19.495;10
+Sremska Rača;44.921;19.286;9
+#RU;Belgorod Oblast
+Razumnoye;50.534;36.685;155
+Rakitnoye;50.841;35.852;106
+#RU;Bryansk Oblast
+Raditsa-Krylovka;53.316;34.358;34
+Ramasukha;52.739;33.544;6
+#RU;Karelia
+Rabocheostrovsk;64.985;34.776;29
+#RU;Kirov Oblast
+Raduzhnyy;58.499;49.643;108
+#RU;Komi
+Raduzhnyy;59.483;49.650;95
+#RU;Krasnodar Krai
+Rayevskaya;44.836;37.556;85
+Rassvet;44.894;37.457;15
+#RU;Krasnoyarsk Krai
+Rassvet;56.999;91.472;35
+Razdolinsk;58.418;94.616;28
+#RU;Moscow
+Ramenki;55.700;37.500;1300
+#RU;Moscow Oblast
+Razvilka;55.592;37.741;87
+Rakhmanovo;55.744;38.611;27
+Raduzhnyy;55.137;38.728;26
+Radumlya;56.069;37.150;22
+Radovitskiy;55.128;39.796;19
+Raysemënovskoye;55.008;37.335;9
+#RU;Nizhny Novgorod Oblast
+Imeni Stepana Razina;54.893;44.296;24
+Rabotki;56.041;44.603;22
+#RU;Penza Oblast
+Rakhmanovka;53.583;42.997;6
+#RU;Primorye
+Razdol’noye;43.540;131.897;76
+#RU;Rostov
+Rassvet;46.833;40.750;48
+#RU;St. Petersburg
+Razliv;60.079;29.972;12
+#RU;Stavropol Kray
+Rasshevatskaya;45.575;41.035;57
+#RU;Tver Oblast
+Rameshki;57.344;36.044;41
+Radchenko;56.680;36.372;20
+#RU;Ulyanovsk
+Radishchevo;52.852;47.864;48
+#RU;Voronezh Oblast
+Ramon’;51.914;39.337;79
+#SA;'Asir Region
+Ranyah;21.250;42.848;459
+#SA;Jazan Region
+Wādī Rāzān;17.472;42.841;0
+#SA;Riyadh Region
+Ar Rayn;23.543;45.515;27
+#SD;Al Jazirah
+Wad Rāwah;15.160;33.140;103
+#SE;Dalarna
+Rättvik;60.886;15.118;52
+Råby;60.100;16.367;9
+#SE;Norrbotten
+Råneå;65.855;22.291;20
+#SE;Stockholm
+Råsunda;59.366;17.996;169
+Raksta;59.221;18.299;6
+#SE;Uppsala
+Råby;59.533;17.500;9
+#SE;Värmland
+Råtorp;59.402;13.491;33
+#SE;Västerbotten
+Ramsele;64.067;19.550;10
+#SE;Västernorrland
+Ramsele;63.539;16.468;9
+Ramvik;62.817;17.850;7
+#SE;Västmanland
+Ramnäs;59.767;16.200;13
+Ransta;59.810;16.637;8
+#SE;Västra Götaland
+Rannebergen;57.802;12.071;44
+Rävlanda;57.653;12.498;15
+#SG;
+Radin Mas;1.274;103.824;25
+#SI;Municipality of Brezovica
+Rakitna;45.888;14.444;7
+#SI;Municipality of Cerknica
+Rakek;45.813;14.311;22
+#SI;Municipality of Domžale
+Radomlje;46.174;14.612;17
+#SI;Municipality of Gornja Radgona
+Gornja Radgona;46.673;15.992;32
+#SI;Municipality of Hoče–Slivnica
+Radizel;46.474;15.656;17
+#SI;Municipality of Kranjska Gora
+Rateče;46.468;13.714;6
+#SI;Municipality of Mengeš
+Preserje pri Radomljah;46.169;14.597;15
+#SI;Municipality of Radenci
+Radenci;46.642;16.038;22
+#SI;Municipality of Radeče
+Radeče;46.066;15.182;22
+#SI;Municipality of Radlje ob Dravi
+Radlje ob Dravi;46.615;15.225;28
+#SI;Municipality of Ravne na Koroškem
+Ravne na Koroškem;46.543;14.971;70
+#SI;Municipality of Razkrižje
+Razkrižje;46.522;16.279;3
+#SI;Municipality of Rače–Fram
+Rače;46.452;15.681;27
+#SI;Municipality of Šoštanj
+Ravne;46.414;15.061;11
+#SI;Radovljica
+Radovljica;46.343;14.175;59
+#SI;Urban Municipality of Maribor
+Razvanje;46.514;15.636;14
+#SI;Urban Municipality of Murska Sobota
+Rakičan;46.652;16.204;16
+#SK;Prešov Region
+Rakúsy;49.188;20.382;34
+#SK;Trenčín Region
+Ráztočno;48.769;18.759;13
+#SK;Trnava Region
+Radošovce;48.772;17.281;17
+Čilizská Radvaň;47.834;17.696;13
+Rakovice;48.558;17.739;7
+Radimov;48.751;17.196;5
+#SK;Žilina Region
+Rajec;49.089;18.640;58
+Raková;49.445;18.738;56
+Rabča;49.486;19.476;52
+Rajecké Teplice;49.127;18.687;30
+Radoľa;49.294;18.792;15
+Maršová-Rašov;49.181;18.512;10
+Radôstka;49.319;18.939;8
+#SN;Matam
+Ranérou;15.300;-13.967;30
+#SR;Paramaribo District
+Rainville;5.834;-55.138;227
+#SS;Western Bahr al Ghazal
+Raja;8.467;25.678;37
+#SY;Al-Hasakah
+Ra’s al ‘Ayn;36.850;40.071;0
+#SY;Aleppo
+Rasm al Ḩarmal;36.245;37.716;0
+Rājū;36.676;36.664;0
+#SY;Hama
+Jubb Ramlah;35.209;36.431;0
+#SY;Latakia
+Rabī‘ah;35.787;36.038;0
+#SY;Rif-dimashq
+Rankūs;33.756;36.388;0
+#SY;Tartus
+Ra’s al Khashūfah;34.827;36.052;0
+Junaynat Raslān;34.928;36.124;0
+Duwayr Raslān;34.949;36.182;0
+Ar Rawḑah;35.072;35.914;0
+#TH;Amnat Charoen
+Pathum Ratchawongsa;15.892;104.906;0
+#TH;Bangkok
+Tha Raeng;13.868;100.645;977
+#TH;Chachoengsao
+Ratchasan;13.783;101.282;0
+#TH;Chaiyaphum
+Nong Bua Rawe;15.753;101.764;0
+#TH;Maha Sarakham
+Kut Rang;16.094;103.010;0
+#TH;Nong Khai
+Rattanawapi;18.214;103.180;0
+#TH;Phichit
+Bueng Na Rang;16.171;100.125;49
+#TH;Phuket
+Rawai;7.780;98.325;136
+#TH;Si Sa Ket
+Si Rattana;14.793;104.469;0
+Rasi Salai;15.345;104.155;0
+#TH;Sing Buri
+Bang Rachan;14.797;100.306;0
+#TH;Songkhla
+Rattaphum;7.135;100.256;0
+#TH;Surin
+Rattanaburi;15.318;103.849;0
+#TH;Trang
+Ratsada;7.975;99.634;0
+#TH;Yala
+Raman;6.479;101.424;0
+#TJ;Republican Subordination
+Rasht;39.029;70.374;108
+#TN;Bizerte Governorate
+Rafrāf;37.190;10.184;98
+#UA;Chernivtsi
+Rashkiv;48.510;26.269;12
+#UA;Crimea
+Razdolye;44.975;33.695;9
+Razlivy;45.461;34.720;6
+#UA;Dnipropetrovsk
+Radushne;47.815;33.510;39
+Raypole;48.264;36.839;8
+Raivka;48.352;35.456;0
+#UA;Donetsk
+Raihorodok;48.902;37.725;32
+Rayske;48.574;37.460;10
+#UA;Ivano-Frankivsk
+Radcha;48.851;24.656;29
+#UA;Kharkiv
+Pisky-Radkivski;49.267;37.607;25
+#UA;Kherson
+Radens’k;46.549;32.928;40
+#UA;Khmelnytskyi
+Rakove;49.396;27.060;170
+#UA;Kyiv City
+Rayduzhnyi Masyv;50.486;30.586;266
+#UA;Lviv
+Radekhiv;50.281;24.638;97
+Rava-Ruska;50.232;23.622;85
+Ralivka;49.500;23.230;39
+#UA;Mykolaiv
+Radisnyy Sad;46.901;31.988;20
+Rakove;47.538;31.400;7
+#UA;Odesa
+Raukhivka;47.167;30.818;27
+Radisne;47.000;30.339;16
+Radisne;46.492;30.574;7
+#UA;Poltava
+Rakivka;49.024;33.464;174
+Rashivka;50.226;33.889;20
+Radyvonivka;49.643;33.546;9
+Raiozero;49.905;32.751;6
+Radalivka;49.556;33.476;5
+#UA;Rivne Oblast
+Radyvyliv;50.130;25.252;104
+Rafalivka;51.312;25.993;35
+#UA;Ternopil
+Ray;49.434;24.909;7
+#UA;Vinnytsia
+Raihorod;48.878;29.081;0
+#UA;Volyn
+Ratne;51.669;24.526;97
+Rakiv Lis;51.622;24.924;30
+#UA;Zakarpattia
+Velykyi Rakovets;48.274;23.149;45
+Rakoshyno;48.466;22.597;31
+Malyi Rakovets;48.262;23.208;31
+Rativtsi;48.517;22.267;13
+Rakosh;48.043;23.377;11
+Rafainovo;48.325;22.488;10
+Rakove;48.116;23.684;10
+Rakovo;48.693;22.640;8
+#UA;Zaporizhzhia
+Rayon AKZ;46.786;36.735;81
+Rayon RTS;46.795;36.740;57
+Rayon Azmol;46.768;36.769;53
+Radyvonivka;46.659;35.249;18
+Raikhenfeld;47.165;35.315;16
+#UA;Zhytomyr Oblast
+Raihorodok;49.827;28.381;0
+#UG;Central Region
+Rakai;-0.720;31.484;0
+#US;Alabama
+Rainbow City;33.955;-86.042;96
+Rainsville;34.494;-85.848;50
+Ragland;33.745;-86.156;17
+#US;Arizona
+Rainbow City;33.873;-109.976;10
+Rancho Mesa Verde;32.594;-114.655;6
+#US;California
+Rancho Penasquitos;32.959;-117.115;600
+Foothill Ranch;33.686;-117.661;117
+Bonadelle Ranchos-Madera Ranchos;36.985;-119.875;86
+West Rancho Dominguez;33.894;-118.271;57
+Rancho Murieta;38.502;-121.095;55
+Rancho Calaveras;38.127;-120.858;45
+Fairbanks Ranch;32.994;-117.187;31
+Rancho Santa Fe;33.020;-117.203;31
+Rainbow;33.410;-117.148;18
+Mountain Ranch;38.228;-120.541;16
+Rancho Tehama Reserve;40.016;-122.401;15
+Sea Ranch;38.715;-123.454;13
+Forest Ranch;39.882;-121.673;12
+#US;Colorado
+Rangely;40.087;-108.805;24
+Aristocrat Ranchettes;40.109;-104.762;13
+#US;Florida
+Southwest Ranches;26.059;-80.337;79
+Nassau Village-Ratliff;30.511;-81.809;53
+Carver Ranches;25.988;-80.192;44
+Sunshine Ranches;26.046;-80.329;19
+Punta Rassa;26.488;-82.012;18
+Sea Ranch Lakes;26.203;-80.094;7
+#US;Georgia
+Raoul;34.450;-83.594;26
+Firing Range;33.438;-82.691;21
+Ray City;31.075;-83.199;11
+#US;Idaho
+Rathdrum;47.812;-116.897;75
+#US;Illinois
+Rantoul;40.308;-88.156;130
+Ramsey;39.144;-89.109;10
+Raymond;39.319;-89.572;10
+Rapids City;41.582;-90.343;10
+Rankin;40.465;-87.896;5
+#US;Iowa
+Rock Rapids;43.427;-96.176;26
+Coon Rapids;41.871;-94.677;13
+Raymond;42.469;-92.220;8
+Sioux Rapids;42.893;-95.151;8
+Radcliffe;42.315;-93.434;5
+#US;Kansas
+Blue Rapids;39.682;-96.660;10
+#US;Kentucky
+Raceland;38.540;-82.728;24
+Ravenna;37.685;-83.953;6
+#US;Louisiana
+Raceland;29.727;-90.599;102
+Rayne;30.235;-92.268;80
+Rayville;32.477;-91.755;37
+#US;Maine
+Raymond;43.901;-70.470;46
+Randolph;44.230;-69.767;18
+#US;Maryland
+Chesapeake Ranch Estates-Drum Point;38.350;-76.419;115
+Chesapeake Ranch Estates;38.346;-76.418;105
+Mount Rainier;38.941;-76.965;85
+Loch Raven;39.361;-76.582;56
+Ramblewood;39.363;-76.587;17
+Rawlings;39.535;-78.883;7
+Radnor-Winston;39.350;-76.612;6
+#US;Massachusetts
+Raynham;41.949;-71.073;132
+Raynham Center;41.924;-71.052;41
+#US;Michigan
+East Grand Rapids;42.941;-85.610;113
+Big Rapids;43.698;-85.484;104
+Eaton Rapids;42.509;-84.656;52
+Elk Rapids;44.896;-85.416;16
+Rapid City;44.834;-85.283;14
+Ravenna;43.189;-85.937;12
+South Range;47.070;-88.643;7
+Maple Rapids;43.105;-84.692;7
+#US;Minnesota
+Sauk Rapids;45.592;-94.166;134
+Grand Rapids;47.237;-93.530;111
+Park Rapids;46.922;-95.059;39
+Pelican Rapids;46.571;-96.083;25
+Raymond;45.016;-95.239;8
+Randall;46.091;-94.504;6
+Ranier;48.613;-93.349;6
+Racine;43.776;-92.483;5
+#US;Mississippi
+Raymond;32.259;-90.423;22
+Raleigh;32.033;-89.522;14
+Rawls Springs;31.381;-89.371;13
+#US;Nebraska
+Ralston;41.205;-96.043;60
+Ravenna;41.026;-98.913;14
+Randolph;42.379;-97.357;9
+#US;Nevada
+Gardnerville Ranchos;38.888;-119.741;113
+Topaz Ranch Estates;38.736;-119.501;15
+#US;New Hampshire
+Raymond;43.036;-71.183;29
+#US;New Jersey
+Raritan;40.570;-74.633;80
+Ramtown;40.121;-74.144;62
+Ramblewood;39.929;-74.944;59
+#US;New Mexico
+Raton;36.903;-104.439;62
+Los Ranchos de Albuquerque;35.162;-106.643;61
+Ranchos de Taos;36.359;-105.609;25
+Radium Springs;32.490;-106.911;17
+El Rancho;35.889;-106.080;12
+San Rafael;35.113;-107.883;9
+#US;New York
+Ravena;42.468;-73.816;33
+Rapids;43.098;-78.641;16
+Ransomville;43.239;-78.910;14
+Randolph;42.162;-78.975;13
+East Randolph;42.173;-78.948;6
+#US;North Carolina
+West Raleigh;35.787;-78.664;3388
+Raeford;34.981;-79.224;49
+Randleman;35.818;-79.803;42
+Ranlo;35.286;-81.130;36
+Glen Raven;36.119;-79.484;28
+Ramseur;35.733;-79.653;17
+#US;North Dakota
+Ray;48.344;-103.165;7
+#US;Ohio
+Ravenna;41.158;-81.242;116
+North Randall;41.435;-81.526;10
+Grand Rapids;41.412;-83.864;10
+Racine;38.971;-81.914;7
+Rawson;40.959;-83.784;6
+#US;Oklahoma
+Ramona;36.530;-95.924;5
+Ravia;34.242;-96.751;5
+#US;Oregon
+Raleigh Hills;45.481;-122.762;59
+Rainier;46.089;-122.936;19
+#US;Pennsylvania
+Rankin;40.413;-79.879;21
+Raubsville;40.636;-75.193;11
+Pocono Ranch Lands;41.165;-74.952;11
+Ramblewood;40.720;-77.956;8
+Rauchtown;41.123;-77.236;7
+Ravine;40.575;-76.404;7
+Ranshaw;40.786;-76.518;5
+#US;South Carolina
+Ravenel;32.763;-80.250;26
+#US;South Dakota
+Rapid Valley;44.062;-103.146;83
+Dell Rapids;43.826;-96.706;37
+#US;Texas
+Raymondville;26.481;-97.783;111
+Fair Oaks Ranch;29.746;-98.643;74
+Holly Lake Ranch;32.713;-95.198;28
+Travis Ranch;32.804;-96.473;26
+Rancho Viejo;26.040;-97.556;25
+Ranger;32.470;-98.679;25
+Encantada-Ranchito-El Calaboz;26.033;-97.633;23
+Ralls;33.674;-101.388;19
+Rancho Alegre;27.742;-98.095;17
+Sam Rayburn;31.064;-94.036;12
+Ransom Canyon;33.533;-101.680;11
+Rankin;31.223;-101.938;8
+Radar Base;28.858;-100.530;8
+Rankin;32.206;-96.707;7
+La Tina Ranch;26.219;-97.475;6
+Ranchos Penitas West;27.674;-99.611;6
+Ranchos Penitas West Colonia;27.675;-99.603;6
+#US;Utah
+Randolph;41.666;-111.182;5
+#US;Vermont
+Randolph;43.925;-72.666;20
+#US;Virginia
+Ravensworth;38.804;-77.221;25
+Raven;37.087;-81.855;23
+#US;Washington
+Raymond;46.686;-123.733;28
+Rainier;46.888;-122.688;20
+Ravensdale;47.352;-121.984;11
+#US;West Virginia
+Ranson;39.295;-77.861;49
+Ravenswood;38.948;-81.761;38
+Rand;38.283;-81.562;16
+Rainelle;37.969;-80.767;15
+#US;Wisconsin
+Randolph;43.539;-89.007;18
+Random Lake;43.552;-87.962;16
+#US;Wyoming
+Rawlins;41.791;-107.239;90
+Ranchettes;41.219;-104.790;58
+Star Valley Ranch;42.971;-110.956;15
+Rafter J Ranch;43.433;-110.791;11
+Ranchester;44.909;-107.163;9
+#UY;Canelones
+San Ramón;-34.292;-55.956;71
+#UY;San José Department
+Rafael Perazza;-34.523;-56.797;13
+Raigón;-34.340;-56.663;7
+#UZ;Fergana
+Ravon;39.977;71.135;0
+#VE;Amazonas
+Isla Ratón;5.069;-67.813;0
+#VE;Barinas
+San Rafael de Canaguá;8.027;-70.009;0
+#VE;Táchira
+San Rafael del Piñal;7.530;-71.959;0
+#VN;Ca Mau
+Rạch Gốc;8.612;105.005;131
+#VN;Lao Cai
+Thị Trấn Phố Ràng;22.234;104.476;89
+#XK;Gjilan
+Ranilug;42.492;21.599;38
+#YE;Abyan Governorate
+Raşad;13.712;45.303;0
+#YE;Al Bayda
+Radā‘;14.415;44.837;0
+#YE;Al Jawf
+Rajūzah;16.701;44.415;0
+Ar Rawḑ;16.061;44.810;0
+#YE;Amanat Alasimah
+Ar Rawḑah;15.433;44.224;0
+#YE;Ibb Governorate
+Ar Ramādī;13.956;43.785;0
+Ar Raḑmah;14.220;44.587;0
+#YE;Laḩij
+Ḩabīl ar Raydah;13.644;44.851;0
+#YE;Ma’rib
+Raḩabah;14.895;44.989;0
+#YE;Muhafazat Hadramaout
+Ar Raydah;15.035;50.479;0
+#YE;Omran
+Raydah;15.814;44.041;0
+#YE;Shabwah
+Ar Rawḑah;14.467;47.276;0
+#YE;Ta‘izz
+Qaryat Al kudshi al Ra'inah;13.691;43.872;8
+Ar Rawnah;13.756;43.803;0
+#ZA;Gauteng
+Rayton;-25.739;28.533;48
+Randvaal;-26.434;28.093;20
+#ZA;KwaZulu-Natal
+Randgate;-28.399;32.218;19
+#ZA;Northern Cape
+Raaswater;-28.593;21.191;34
+#ZA;Western Cape
+Rawsonville;-33.686;19.314;37
+#ZW;Mashonaland West
+Raffingora;-17.033;30.433;20
+
+rak city;Ras Al Khaimah;AE
+ra s al khaymah;Ras Al Khaimah;AE
+ra s al chaima;Ras Al Khaimah;AE
+ras al hajma;Ras Al Khaimah;AE
+ras al chajma;Ras Al Khaimah;AE
+ras el khaimah;Ras Al Khaimah;AE
+ras el khajma;Ras Al Khaimah;AE
+ras el kheima;Ras Al Khaimah;AE
+ras l xayma;Ras Al Khaimah;AE
+ras al khajma;Ras Al Khaimah;AE
+ras ehl khajma;Ras Al Khaimah;AE
+ras alkhymh;Ras Al Khaimah;AE
+ras alkhymt;Ras Al Khaimah;AE
+rasa ala kha imaha;Ras Al Khaimah;AE
+rasa ala khaima;Ras Al Khaimah;AE
+raizisatainsi a;Resistencia;AR
+ranusu;Lanús;AR
+rasarya;Rosario;AR
+rajnagar;Sylhet;BD
+radzhshakhi;Rajshahi;BD
+rampur baolia;Rajshahi;BD
+rampur bauleah;Rajshahi;BD
+rampur boalia;Rajshahi;BD
+rajasahi;Rajshahi;BD
+rajishahi;Rajshahi;BD
+rajshahy;Rajshahi;BD
+ragapura;Rangpur;BD
+rampura;Rangpur;BD
+rangapura;Rangpur;BD
+ranjbwr;Rangpur;BD
+ranpuru;Rangpur;BD
+rapasu;La Paz;BO
+rath ri xode ca ne ro;Rio de Janeiro;BR
+raarakatuba;Araçatuba;BR
+ravuaru;Laval;CA
+ran kagoua;Rancagua;CL
+rancaqua;Rancagua;CL
+rankagua;Rancagua;CL
+rankagva;Rancagua;CL
+rankawa;Rancagua;CL
+ranakagu a;Rancagua;CL
+ranakaguya;Rancagua;CL
+rangka kwa;Rancagua;CL
+ranikagwa;Rancagua;CL
+rankagwa;Rancagua;CL
+rankajwa;Rancagua;CL
+rasa;Lhasa;CN
+raku he shi;Luohe;CN
+raoping;Huanggang;CN
+ranghulu;Fendou;CN
+rang hu lu;Fendou;CN
+rajon luokhu;Luohu District;CN
+raiputsuihi;Leipzig;DE
+ratakunga;Latacunga;EC
+raeaeveli;Tallinn;EE
+raaveli;Tallinn;EE
+rashid;Rosetta;EG
+rasid;Rosetta;EG
+rasyid;Rosetta;EG
+ramadan city;Al ‘Āshir min Ramaḑān;EG
+ramazan sehri;Al ‘Āshir min Ramaḑān;EG
+ramadana;Al ‘Āshir min Ramaḑān;EG
+ramadan the th city;Al ‘Āshir min Ramaḑān;EG
+ramadan ne dinada nagara;Al ‘Āshir min Ramaḑān;EG
+ramadan rishiti;Al ‘Āshir min Ramaḑān;EG
+ramajana saharatila va;Al ‘Āshir min Ramaḑān;EG
+ratina;Latina;ES
+ranana;London;GB
+raarangala;Warangal;IN
+radodara;Vadodara;IN
+radzhpur sonarpur;Rajpur Sonarpur;IN
+rajpur;Rajpur Sonarpur;IN
+raurkella;Rourkela;IN
+ra urakela;Rourkela;IN
+ravurkela;Rourkela;IN
+raspari palao;Rasapūdipalem;IN
+ranippettai;Rānipet;IN
+ranci;Ranchi;IN
+rancsi;Ranchi;IN
+raci;Ranchi;IN
+ramci;Ranchi;IN
+ranchy;Ranchi;IN
+ranshy;Ranchi;IN
+ramagundam;Rāmgundam;IN
+radzhkot;Rājkot;IN
+radzkot;Rājkot;IN
+rajikotto;Rājkot;IN
+radzhamandri;Rajamahendravaram;IN
+rajahmondry;Rajamahendravaram;IN
+rajahmundri;Rajamahendravaram;IN
+rajahmundry;Rajamahendravaram;IN
+rajamahendri;Rajamahendravaram;IN
+rajamandri;Rajamahendravaram;IN
+rajpur;Raipur;IN
+rayapura;Raipur;IN
+raypur;Raipur;IN
+ra ipura;Raipur;IN
+ray pwr;Raipur;IN
+raybwr;Raipur;IN
+rayppur;Raipur;IN
+rajchur;Rāichūr;IN
+rakunau;Lucknow;IN
+ratouru;Latur;IN
+ramagndm;Ramagundam;IN
+ramagwndam;Ramagundam;IN
+ramakuntam;Ramagundam;IN
+raniganij;Rāniganj;IN
+raurkela industrial tounship;Raurkela Industrial Township;IN
+ramanti;Ramadi;IQ
+ramady;Ramadi;IQ
+raixt;Rasht;IR
+rascht;Rasht;IR
+rasjt;Rasht;IR
+rast;Rasht;IR
+raszt;Rasht;IR
+rashuto;Rasht;IR
+ramma;Rome;IT
+rabbah;Amman;JO
+rabbath ammon;Amman;JO
+rajon nakano;Nakano;JP
+ras bejrut;Ra’s Bayrūt;LB
+raba;Rabat;MA
+rabot;Rabat;MA
+rampat;Rabat;MA
+rapat;Rabat;MA
+rangon;Yangon;MM
+rangoon;Yangon;MM
+rangoun;Yangon;MM
+rangum;Yangon;MM
+rangun;Yangon;MM
+raankone;Yangon;MM
+raguna;Yangon;MM
+rancheria netzahualcoyotl;Ciudad Nezahualcoyotl;MX
+rapasu;La Paz;MX
+ragosu;Lagos;NG
+ratehrdam;Rotterdam;NL
+rattartem;Rotterdam;NL
+randheimur;Trondheim;NO
+raelintana;Wellington;NZ
+rapu rapu shi;Lapu-Lapu City;PH
+ralalpindi;Rawalpindi;PK
+ravalpindi;Rawalpindi;PK
+ravalpindo;Rawalpindi;PK
+ravalpindzi;Rawalpindi;PK
+ravalpinti;Rawalpindi;PK
+ra oyalapindi;Rawalpindi;PK
+ravalapidi;Rawalpindi;PK
+ravalapindi;Rawalpindi;PK
+ravalpyndy;Rawalpindi;PK
+rawa lpin di;Rawalpindi;PK
+rawarupindi;Rawalpindi;PK
+rawlbndy;Rawalpindi;PK
+rawlpndy;Rawalpindi;PK
+ragim jar khan;Rahim Yar Khan;PK
+rahim jar han;Rahim Yar Khan;PK
+rahimjar khan;Rahim Yar Khan;PK
+rahimjarhan;Rahim Yar Khan;PK
+rahimyar khan;Rahim Yar Khan;PK
+rakhijar khan;Rahim Yar Khan;PK
+rakhimujarkhan;Rahim Yar Khan;PK
+rahima yara khana;Rahim Yar Khan;PK
+rahoru;Lahore;PK
+radam;Radom;PL
+radum;Radom;PL
+rantom;Radom;PL
+rad xm;Radom;PL
+radwm;Radom;PL
+raiyan;Ar Rayyān;QA
+raybansk;Rybinsk;RU
+rastou na done;Rostov-on-Don;RU
+rastov an dan;Rostov-on-Don;RU
+rastyapino;Dzerzhinsk;RU
+raiyadha;Riyadh;SA
+raka;Ar Raqqah;SY
+rakka;Ar Raqqah;SY
+raqqa;Ar Raqqah;SY
+ratakia;Latakia;SY
+ranatakariahshne;Washington;US
+ralei;Raleigh;US
+rali;Raleigh;US
+ra li;Raleigh;US
+rale;Raleigh;US
+raly;Raleigh;US
+raredo;Laredo;US
+racestara;Rochester;US
+ralston;Modesto;US
+ragtown;Las Vegas;US
+rasubegasu;Las Vegas;US
+rabokku;Lubbock;US
+rac zja;Rạch Giá;VN
+rach zha;Rạch Giá;VN
+rach zhia;Rạch Giá;VN
+racza;Rạch Giá;VN
+rat zja;Rạch Giá;VN
+raca ji a;Rạch Giá;VN
+raca jiya;Rạch Giá;VN
+rach jya;Rạch Giá;VN
+racha gya;Rạch Giá;VN
+raci jiya;Rạch Giá;VN
+rakkuza;Rạch Giá;VN
+ratsh jya;Rạch Giá;VN
+ranguson;Lạng Sơn;VN
+rastnbrg;Rustenburg;ZA
+rantmpournk;Randburg;ZA
+ra de bur k;Randburg;ZA
+raindabarga;Randburg;ZA
+ramdaburga;Randburg;ZA
+randbarg;Randburg;ZA
+randbwrgh;Randburg;ZA
+randbwrj;Randburg;ZA
+randobagu;Randburg;ZA

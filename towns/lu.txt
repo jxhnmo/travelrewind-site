@@ -1,0 +1,2454 @@
+#AE;Dubai
+Al Lusaylī;24.931;55.475;25
+#AL;Berat County
+Lumas;40.818;19.994;40
+#AL;Dibër County
+Fushë-Lurë;41.806;20.232;0
+#AL;Elbasan County
+Lumas;40.969;20.010;8
+Lunik;41.289;20.324;0
+#AL;Gjirokastër County
+Luftinjë;40.443;19.954;0
+#AL;Tirana
+Luzi i Vogël;41.127;19.574;0
+#AL;Vlorë County
+Lukovë;39.992;19.914;0
+#AM;Aragatsotn
+Lusagyugh;40.610;44.386;8
+#AM;Ararat
+Lusarat;39.874;44.587;27
+#AM;Armavir
+Lukashin;40.187;44.004;28
+Lusagyugh;40.089;44.269;11
+#AM;Gegharkunik
+Lusakunk;40.178;45.691;12
+#AM;Lori
+Lusaghbyur;40.861;44.035;12
+#AM;Shirak
+Lusakert;40.673;43.857;6
+Lusaghbyur;40.635;43.745;6
+#AM;Tavush
+Lusadzor;40.937;45.148;7
+#AO;Bíe
+Lúbia;-11.021;17.096;0
+Luando;-11.615;18.467;0
+#AO;Cabinda
+Luali;-5.091;12.474;0
+#AO;Cuando Province
+Luiana;-17.508;22.729;0
+Luengue;-16.702;20.258;0
+Lupire;-14.640;19.603;0
+#AO;Cuanza Norte
+Samba Lucala;-8.990;15.584;0
+Luinga;-8.468;15.609;0
+#AO;Huambo
+Luvemba;-11.956;15.444;0
+Lunge;-12.215;16.108;0
+#AO;Luanda Norte
+Luia;-8.170;21.552;0
+Luremo;-8.515;17.827;0
+Luangue;-9.540;19.610;0
+#AO;Lunda Sul
+Luma Cassai;-11.232;19.781;0
+#AO;Moxico
+Luvuei;-13.073;21.166;0
+Lutuai;-12.658;20.130;0
+Lutembo;-13.487;21.375;0
+Lumbala Caquengue;-12.641;22.587;0
+Lucusse;-12.525;20.819;0
+Luacano;-11.218;21.645;0
+Lumbala Nguimbo;-14.133;21.383;0
+#AO;Namibe
+Lucira;-13.866;12.525;0
+#AO;Uíge
+Lucunga;-7.568;15.275;0
+#AO;Zaire
+Luvo;-5.849;14.084;0
+Luvaca;-5.983;14.767;0
+Lufico;-6.371;13.506;0
+#AR;Buenos Aires
+Pedro Luro;-39.501;-62.680;111
+Santa Catalina - Dique Lujan;-34.384;-58.707;16
+#AR;Buenos Aires F.D.
+Villa Lugano;-34.679;-58.473;1140
+#AR;Cordoba
+Luque;-31.648;-63.345;70
+Cañada de Luque;-30.735;-63.724;11
+#AR;Corrientes
+Santa Lucía;-28.990;-59.101;141
+#AR;Entre Rios
+Lucas González;-32.384;-59.531;45
+Sauce de Luna;-31.240;-59.218;29
+#AR;La Pampa
+Ingeniero Luiggi;-35.388;-64.467;47
+#AR;Mendoza
+Fray Luis Beltrán;-33.007;-68.657;78
+#AR;Rio Negro
+Ingeniero Luis A. Huergo;-39.071;-67.238;65
+Fray Luis Beltrán;-39.314;-65.760;63
+#AR;San Luis
+Luján;-32.367;-65.936;19
+#AR;Santa Cruz
+Comandante Luis Piedrabuena;-49.985;-68.915;93
+#AR;Santa Fe
+Fray Luis A. Beltrán;-32.791;-60.728;144
+#AR;Tucuman
+Lules;-26.928;-65.339;0
+#AT;Burgenland
+Lutzmannsburg;47.464;16.637;6
+#AT;Carinthia
+Ludmannsdorf;46.541;14.134;2
+#AT;Lower Austria
+Lunz am See;47.861;15.030;18
+#AT;Salzburg
+Sankt Michael im Lungau;47.100;13.633;22
+Sankt Margarethen im Lungau;47.079;13.696;8
+Sankt Andrä im Lungau;47.150;13.783;8
+#AT;Styria
+Ludersdorf;47.103;15.689;7
+#AT;Upper Austria
+Luftenberg an der Donau;48.275;14.413;16
+Lumplgraben;47.867;14.533;6
+#AT;Vorarlberg
+Ludesch;47.200;9.783;38
+#AU;New South Wales
+Lurnea;-33.935;150.897;93
+Lugarno;-33.983;151.042;55
+Luddenham;-33.879;150.689;18
+#AU;Northern Territory
+Ludmilla;-12.420;130.855;17
+#AU;Queensland
+Lutwyche;-27.423;153.034;34
+Lucinda;-18.528;146.331;6
+#AU;South Australia
+Lucindale;-36.973;140.370;5
+#AU;Tasmania
+Lutana;-42.835;147.312;24
+#AU;Victoria
+Lucknow;-37.817;147.650;12
+Lucas;-37.546;143.776;10
+#AX;Ålands landsbygd
+Lumparland;60.117;20.258;3
+#BA;Federation of B&H
+Lukavica;44.765;18.169;41
+#BA;Srpska
+Oštra Luka;44.997;18.585;39
+Lug;44.987;17.871;11
+Lužani Bosanski;45.018;17.986;8
+Donja Lupljanica;44.912;17.861;7
+Oštra Luka;44.860;16.661;0
+Lukavica;43.827;18.383;0
+#BE;Flanders
+Lummen;50.988;5.191;137
+Lubbeek;50.883;4.839;136
+#BE;Wallonia
+Luingne;50.740;3.236;48
+Luttre;50.510;4.397;35
+Lustin;50.379;4.899;21
+Zétrud-Lumay;50.757;4.887;11
+#BG;Lovech
+Lukovit;43.200;24.167;98
+#BN;
+Lumapas;4.850;114.917;81
+#BN;Brunei-Muara District
+Kampung Lugu;4.875;114.805;58
+#BN;Tutong
+Kampong Luagan Dudok;4.817;114.730;8
+#BR;Alagoas
+Santa Luzia do Norte;-9.603;-35.822;71
+#BR;Bahia
+Santa Luzia;-15.429;-39.334;124
+#BR;Ceará
+São Luís do Curu;-3.670;-39.243;130
+#BR;Goiás
+São Luiz do Norte;-14.863;-49.329;48
+#BR;Maranhão
+Bom Lugar;-4.372;-45.034;124
+Luís Domingues;-1.327;-45.898;72
+Governador Luiz Rocha;-5.469;-44.074;70
+#BR;Mato Grosso
+Luciara;-11.222;-50.667;0
+#BR;Minas Gerais
+Luisburgo;-20.440;-42.103;70
+Luislândia;-16.117;-44.589;62
+Luminárias;-21.511;-44.903;56
+#BR;Paraná
+Luiziana;-24.286;-52.276;67
+Lunardelli;-24.078;-51.742;49
+Lupionópolis;-22.755;-51.657;48
+Santa Lúcia;-25.407;-53.566;36
+#BR;Paraíba
+Lucena;-6.900;-34.869;132
+#BR;Piauí
+São Luis do Piauí;-6.826;-41.323;0
+#BR;Rio Grande do Norte
+Luís Gomes;-6.414;-38.389;91
+Santa Luzia;-5.311;-35.475;70
+Lucrécia;-6.120;-37.816;35
+#BR;Rio Grande do Sul
+Porto Lucena;-27.856;-55.016;44
+Presidente Lucena;-29.519;-51.178;31
+#BR;Rondônia
+Santa Luzia d'Oeste;-11.908;-61.779;74
+#BR;Roraima
+São Luiz;1.010;-60.043;73
+#BR;Santa Catarina
+São Ludgero;-28.326;-49.177;135
+Luiz Alves;-26.721;-48.933;117
+Luzerna;-27.133;-51.467;58
+#BR;Sergipe
+Santa Luzia do Itanhy;-11.355;-37.449;136
+#BR;São Paulo
+Jardim Sao Luis;-23.681;-46.739;2594
+Sao Lucas;-23.595;-46.544;1380
+Luís Antônio;-21.555;-47.704;123
+São Luís do Paraitinga;-23.222;-45.310;103
+Santa Lúcia;-21.685;-48.084;71
+Luiziânia;-21.676;-50.327;47
+Lupércio;-22.415;-49.817;40
+Nova Luzitânia;-20.856;-50.262;28
+Lutécia;-22.340;-50.392;27
+Lucianópolis;-22.431;-49.523;24
+#BR;Tocantins
+Luzinópolis;-6.182;-47.856;28
+#BT;Thimphu District
+Lungtenzampa;27.468;89.644;0
+#BY;Minsk
+Luhavaya Slabada;53.782;27.843;13
+#CA;British Columbia
+Lumby;50.250;-118.969;21
+#CA;Newfoundland and Labrador
+St. Lunaire-Griquet;51.517;-55.465;6
+Lumsden;49.300;-53.598;5
+#CA;Nova Scotia
+Lunenburg;44.378;-64.317;24
+#CA;Ontario
+Woodbine-Lumsden;43.692;-79.310;79
+Lucan;43.183;-81.400;25
+Lucknow;43.961;-81.513;12
+#CA;Quebec
+Saint-Lucien;45.874;-72.269;16
+Luceville;48.545;-68.397;11
+#CA;Saskatchewan
+Lumsden;50.650;-104.868;18
+#CD;Équateur
+Lukolela;-1.060;17.182;150
+#CH;Bern
+Lützelflüh;47.008;7.692;40
+#CH;Fribourg
+Lully;46.834;6.845;7
+#CH;Glarus
+Luchsingen;46.966;9.037;11
+#CH;Grisons
+Luzein;46.920;9.761;12
+#CH;Lucerne
+Luzern;47.050;8.306;817
+Luthern;47.058;7.917;14
+#CH;Obwalden
+Lungern;46.786;8.160;19
+#CH;Saint Gallen
+Lütisburg;47.395;9.083;15
+#CH;Solothurn
+Luterbach;47.214;7.585;33
+#CH;Ticino
+Lumino;46.230;9.064;12
+#CH;Vaud
+Lutry;46.502;6.686;88
+Lucens;46.709;6.839;22
+Lully VD;46.505;6.465;7
+#CI;Sassandra-Marahoue
+Luéhouan;6.299;-6.771;148
+#CI;Yamoussoukro
+Lugbakro;6.726;-5.202;25
+#CL;Araucania
+Lumaco;-38.165;-72.906;114
+#CN;Anhui
+Lüling;30.849;118.127;0
+Luxi;29.707;117.507;0
+Lugang;31.273;118.336;0
+#CN;Beijing
+Lugouqiao;39.869;116.277;0
+Lugu;39.897;116.220;0
+#CN;Chongqing
+Luoyun;29.781;107.598;149
+Luming;29.449;108.082;128
+Lujiao;29.134;108.285;95
+Lutang;29.518;108.329;68
+Luyang;31.236;108.690;0
+#CN;Fujian
+Luxia;26.930;118.807;35
+Luoqiaocun;26.470;119.003;10
+Lutian;25.023;117.824;0
+Luozhou;25.985;119.344;0
+Luofang;25.913;117.008;0
+Luofang;25.751;116.684;0
+Luocheng;25.032;118.795;0
+Luncang;25.010;118.281;0
+Lufeng;24.950;116.508;0
+Luxia;26.490;118.296;0
+Lushikeng;23.761;117.255;0
+Luzhi;25.282;117.460;0
+Luodong;25.159;118.494;0
+Luolian;25.856;119.469;0
+Luyang;25.586;119.758;0
+#CN;Gansu
+Luoba;34.323;105.065;94
+Luoda;33.986;103.981;61
+Luocheng;39.683;99.554;0
+Lujiawan;36.374;106.583;0
+Luoshanchuan;36.796;106.947;0
+Lujing Zhen;34.320;104.557;0
+Luping;36.354;107.057;0
+Lüjiabao;40.190;94.702;0
+#CN;Guangdong
+Luohu District;22.547;114.131;11438
+Luojing;22.541;111.444;0
+Lütian;23.811;113.944;0
+Luoyang;24.678;113.044;0
+Luoping;22.625;111.567;0
+Luokeng;24.517;113.336;0
+Luogang;23.730;112.510;0
+Luofu;24.527;115.579;0
+Luocheng;22.770;111.569;0
+Luocun;23.056;113.033;0
+Lunjiao;22.874;113.212;0
+Lubao;23.353;112.896;0
+Luokeng;21.822;111.239;0
+Luokeng;22.463;112.920;0
+Luoyuan;23.579;112.751;0
+Luogang;23.178;113.501;0
+Luxi;23.563;114.274;0
+Luohu;24.046;114.873;0
+Luoba;24.867;114.211;0
+Luogang;24.427;115.630;0
+Luoxi;23.376;115.618;0
+Lugang;23.225;116.460;0
+Luodong;23.381;111.616;0
+Luozhou;21.606;110.277;0
+Luzhou;23.366;114.524;0
+Luopu;23.043;113.290;0
+#CN;Guangxi
+Luzhai;24.485;109.735;0
+Luocheng;24.781;108.898;0
+Luolun;24.322;111.068;0
+#CN;Guizhou
+Luoli;26.346;108.939;115
+Luolong;29.073;107.700;0
+#CN;Hebei
+Lulong;39.891;118.873;0
+Luanzhou;39.739;118.700;0
+Luanping;40.940;117.332;0
+Lunan;39.611;118.144;0
+Lubei;39.644;118.171;0
+#CN;Heilongjiang
+Lunhe;47.138;126.429;0
+Luhe;46.562;126.160;0
+#CN;Henan
+Lushi;34.057;111.054;0
+Lushan;33.744;112.906;0
+Luoshan;32.202;114.521;0
+Luoning;34.386;111.652;0
+Luanchuan Chengguanzhen;33.781;111.613;0
+Luyi;33.101;112.047;0
+Lumiao;33.320;113.715;0
+Luzhuangzi;38.604;114.674;0
+Luozhuang;38.701;114.788;0
+Luolong;34.620;112.467;0
+#CN;Hubei
+Lutou;32.245;112.930;0
+Lushi;30.666;113.336;0
+Luoyang;31.473;113.425;0
+Luotuo’ao;30.686;115.393;0
+Luoshan;29.667;113.317;0
+Luoqiao;30.147;114.954;0
+Luodian;31.547;113.779;0
+Luodian;31.113;113.392;0
+Lukou;30.493;114.936;0
+Lukou;29.571;114.206;0
+Lülin;31.314;113.077;0
+Luochang;30.360;112.335;0
+Luxi;29.912;113.680;0
+Lücongpo;30.819;110.252;0
+Lüyang;30.528;115.534;0
+Luwang;31.506;114.476;0
+#CN;Hunan
+Luyang;27.624;110.099;32
+Luojiu;27.516;109.809;21
+Lushui;26.960;113.556;0
+Luojiaping;29.755;110.698;0
+Luohong;27.556;111.075;0
+Lukou;27.703;113.152;0
+Lujiao;29.156;113.005;0
+Lufeng;27.909;110.586;0
+Luotache;29.209;109.523;0
+Luoping;28.683;110.536;0
+Luhuatan;28.668;111.424;0
+Luojiaping;28.602;111.783;0
+Luotaping;29.187;110.125;0
+Luoshui;29.268;110.254;0
+Ludishan;29.005;111.735;0
+#CN;Inner Mongolia
+Lubei;44.609;120.956;0
+#CN;Jiangsu
+Luoxi;31.904;119.803;0
+Luoyang;34.711;119.107;0
+Luzhi;31.276;120.868;0
+Lüsigang;32.055;121.596;0
+Luoyang;31.647;120.077;0
+Luoshe;31.644;120.182;0
+Lukou;31.771;118.868;0
+Lujia;31.316;121.043;0
+Ludu;31.473;121.184;0
+Lücheng;31.899;119.735;0
+Lucheng;31.763;120.046;0
+#CN;Jiangxi
+Luxi;27.636;114.035;0
+Lusi;28.899;117.303;0
+Luoxi;29.090;114.983;0
+Luoxi;28.415;116.151;0
+Luotian;27.540;115.049;0
+Luotian;27.013;115.539;0
+Luoping;29.232;115.257;0
+Luokou;26.853;116.070;0
+Luoshi;28.683;115.067;0
+Luofang;27.855;115.113;0
+Luobei;27.151;115.703;0
+Luo’ao;25.935;115.293;0
+Lümeng;29.270;117.172;0
+Lukou;27.284;114.100;0
+Lugang;27.405;115.619;0
+Luoshan;25.145;115.816;0
+Luojiang;25.880;115.253;0
+Lufang;28.010;116.821;0
+Luoshi;27.992;115.830;0
+Luoting;28.890;115.787;0
+Luozhen;28.120;116.263;0
+Lusigang;28.754;116.650;0
+Luohe;28.210;117.177;0
+Lutianxiang;28.948;116.925;0
+Lucun;27.928;114.455;0
+Luzhou;28.207;114.838;0
+Luocheng;28.287;114.554;0
+Lukou;29.081;114.088;0
+Luxi;29.435;115.233;0
+Luowan;28.946;115.068;0
+#CN;Jilin
+Lushuihe;42.519;127.783;0
+Luozigou;43.729;130.340;0
+Lüyuan;43.878;125.249;0
+#CN;Liaoning
+Lubei;40.948;122.527;0
+Lüyang;41.382;121.666;0
+Lüwang;40.400;122.873;0
+Luoluopu;41.553;121.714;0
+Lutun;40.264;122.189;0
+Lunan;40.688;122.301;0
+#CN;Ningxia
+Luowa;36.260;106.582;0
+Luochuan;36.612;106.002;0
+#CN;Shaanxi
+Luyuan;34.536;109.085;0
+Luqiao;34.685;108.918;0
+Luoyuan;34.200;109.817;0
+Luanzhen;34.058;108.812;0
+#CN;Shandong
+Lutou;37.612;120.459;0
+#CN;Shanghai
+Lüxiang;30.830;121.170;0
+Luwan;31.209;121.463;0
+Lühua;31.767;121.215;0
+#CN;Shanxi
+Luhua;36.331;113.224;0
+#CN;Sichuan
+Luqiao;29.932;102.232;0
+Luocheng;30.980;104.281;0
+Luhua;32.067;102.988;0
+#CN;Tianjin
+Luotuofangzi;39.084;117.377;6
+#CN;Tibet
+Lungmar;28.858;89.940;0
+Lunang;29.733;94.726;0
+Luring;32.267;84.200;0
+Lumaka;33.086;80.368;0
+Luojiang;29.106;89.264;0
+#CN;Xinjiang
+Luobupo;40.464;90.857;17
+Lucaogou;43.867;87.783;0
+Tuopu Luke;38.768;76.310;0
+#CN;Yunnan
+Luzhang;25.973;98.823;0
+Luoxiong;24.886;104.292;0
+Lufu;24.760;103.266;0
+Lubiaojie;24.976;102.269;0
+Luohe;24.330;102.389;0
+Luoyang;24.930;102.805;0
+#CN;Zhejiang
+Lüshan;30.930;119.918;0
+Luoyang;27.561;119.711;0
+Luotuo;29.985;121.590;0
+Luoshe;30.634;120.089;0
+Luodian;29.162;119.614;0
+Lubu;29.991;121.230;0
+Lupu;28.192;121.236;0
+Lujiawu;29.008;118.249;0
+Luci;27.877;119.403;0
+Luniao;30.454;119.755;0
+Lushan;30.009;119.904;0
+Lubei;28.586;121.370;0
+#CO;Antioquia
+San Luis;6.043;-74.994;0
+#CO;Bogota D.C.
+Barrio San Luis;4.668;-74.022;20
+#CO;Boyacá
+San Luis de Gaceno;4.821;-73.169;26
+#CO;Casanare Department
+San Luis de Palenque;5.421;-71.732;20
+#CO;Tolima Department
+San Luis;4.133;-75.095;42
+#CU;Holguín Province
+Santa Lucía;21.029;-75.993;0
+#CU;Pinar del Río
+San Luis;22.278;-83.761;67
+#CU;Santiago de Cuba Province
+San Luis;20.188;-75.850;673
+#CU;Villa Clara Province
+Luis Arcos Bergnes;22.504;-79.815;23
+#CV;Ribeira Grande
+Lugar de Guene;17.169;-25.070;5
+#CZ;Carlsbad Region
+Luby;50.252;12.406;21
+#CZ;Central Bohemia
+Luštěnice;50.323;14.937;23
+Lužná;50.124;13.770;20
+Lužec nad Vltavou;50.321;14.400;15
+Lubná;50.077;13.701;7
+#CZ;Hradec Králové Region
+Lužany;50.431;15.470;6
+Lukavice;50.200;16.294;5
+#CZ;Liberec Region
+Lučany nad Nisou;50.741;15.220;16
+#CZ;Moravian-Silesian Region
+Dolní Lutyně;49.899;18.428;54
+Ludgeřovice;49.890;18.240;50
+Lučina;49.721;18.448;12
+#CZ;Olomouc Region
+Lutín;49.558;17.136;31
+Lukavice;49.823;16.920;9
+Luká;49.649;16.947;9
+Střítež nad Ludinou;49.609;17.739;9
+Ludmírov;49.641;16.873;5
+Bílovice-Lutotín;49.511;17.042;5
+Luběnice;49.576;17.120;5
+#CZ;Pardubice Region
+Luže;49.893;16.029;26
+Lukavice;50.060;16.482;12
+Lubná;49.774;16.224;10
+Luková;49.875;16.607;8
+Lukavice;49.889;15.839;7
+#CZ;Plzeň Region
+Dolní Lukavice;49.602;13.344;8
+Lužany;49.547;13.316;6
+#CZ;South Bohemian Region
+Veselí nad Lužnicí;49.184;14.697;65
+Suchdol nad Lužnicí;48.890;14.877;37
+Planá nad Lužnicí;49.354;14.701;31
+Lomnice nad Lužnicí;49.085;14.717;17
+#CZ;South Moravian
+Lužice;48.841;17.071;29
+Luleč;49.252;16.922;10
+Lukovany;49.162;16.298;5
+#CZ;Vysocina
+Luka nad Jihlavou;49.374;15.702;32
+Lukavec;49.565;14.990;10
+Lučice;49.662;15.497;6
+#CZ;Zlín
+Luhačovice;49.100;17.757;50
+Lukov;49.290;17.730;18
+Ludkovice;49.115;17.727;7
+Lužná;49.240;18.020;6
+Lutopecny;49.301;17.344;6
+#CZ;Ústí nad Labem Region
+Lubenec;50.132;13.313;15
+Ludvíkovice;50.794;14.256;7
+#DE;Baden-Wurttemberg
+Bodman-Ludwigshafen;47.818;9.055;43
+#DE;Bavaria
+Ludwigsstadt;50.486;11.387;38
+Luhe-Wildenau;49.584;12.149;35
+Lupburg;49.155;11.756;23
+Ludwigschorgast;50.126;11.560;10
+Lutzingen;48.650;10.550;10
+Lülsfeld;49.868;10.321;8
+#DE;Brandenburg
+Lubin;51.938;13.888;147
+Luckau;51.852;13.707;105
+#DE;Hamburg
+Lurup;53.593;9.877;365
+#DE;Hesse
+Lützelbach;49.742;8.767;73
+Allendorf an der Lumda;50.677;8.821;41
+Lützelbach;49.786;9.078;0
+#DE;Lower Saxony
+Lüchow;52.967;11.158;97
+Lunestedt;53.436;8.752;26
+Lutter am Barenberge;51.989;10.269;24
+Lünne;52.430;7.427;18
+Lüder;52.809;10.666;13
+Luhden;52.225;9.093;11
+Lüdersfeld;52.360;9.254;11
+Lübbow;52.912;11.181;8
+Lütetsburg;53.601;7.248;8
+Lübberstedt;53.335;8.811;8
+Luckau;52.926;11.051;7
+Lüdersburg;53.321;10.574;7
+Lüerdissen;51.953;9.625;5
+#DE;Mecklenburg-Vorpommern
+Ludwigslust;53.325;11.497;121
+Lübz;53.463;12.029;64
+Lüdersdorf;53.868;11.749;48
+Lübtheen;53.301;11.083;39
+Lubmin;54.135;13.617;20
+Lützow;53.653;11.176;16
+Lübstorf;53.726;11.415;16
+Lübow;53.853;11.524;14
+Lüssow;53.839;12.143;10
+Lüssow;54.282;13.031;9
+Lübesse;53.489;11.461;8
+Lühmannsdorf;54.005;13.634;7
+Lüblow;53.416;11.451;7
+Luckow;53.707;14.160;7
+Behren-Lübchin;54.029;12.665;7
+Lüdershagen;53.719;12.263;6
+#DE;North Rhine-Westphalia
+Lügde;51.958;9.247;113
+Ludenberg;51.257;6.865;79
+Rombergpark-Lücklemberg;51.463;7.470;59
+Lüttringen;51.485;7.945;10
+Lützeln;50.722;8.102;8
+#DE;Rheinland-Pfalz
+Lustadt;49.245;8.274;33
+Brohl-Lützing;50.483;7.329;27
+Lutzerath;50.127;7.007;15
+Ludwigswinkel;49.083;7.667;9
+Lug;49.183;7.900;6
+Luckenbach;50.700;7.833;6
+Lünebach;50.133;6.350;6
+Lützkampen;50.150;6.183;4
+Lütz;50.167;7.350;4
+Luxem;50.333;7.100;3
+Lückenburg;49.733;6.967;1
+Ludwigshöhe;49.817;8.344;0
+#DE;Saarland
+Ludweiler-Warndt;49.221;6.812;59
+Luisenthal;49.249;6.901;16
+#DE;Saxony
+Lugau;50.738;12.749;79
+Lunzenau;50.963;12.756;51
+#DE;Saxony-Anhalt
+Lützen;51.257;12.142;37
+Luftkurort Arendsee;52.881;11.486;30
+Lüderitz;52.509;11.743;12
+Lüttgenrode;51.967;10.665;8
+Lüttchendorf;51.502;11.627;7
+Lückstedt;52.821;11.589;6
+Luckenau;51.090;12.082;6
+#DE;Schleswig-Holstein
+Lütjenburg;54.292;10.589;58
+Lütjensee;53.646;10.365;30
+Lunden;54.331;9.025;17
+Lürschau;54.539;9.496;11
+Lutzhorn;53.825;9.769;8
+Lütau;53.434;10.548;7
+Lütjenwestedt;54.139;9.491;6
+Luhnstedt;54.170;9.702;4
+Lutterbek;54.392;10.276;4
+Lütjenholm;54.683;9.017;3
+Lüchow;53.691;10.530;2
+Friedrich-Wilhelm-Lübke-Koog;54.867;8.633;2
+#DE;State of Berlin
+Lübars;52.616;13.354;52
+#DE;Thuringia
+Lusan;50.844;12.065;215
+Lucka;51.097;12.333;45
+Weißenborn-Lüderode;51.532;10.419;15
+Luisenthal;50.783;10.733;15
+Lutter;51.333;10.117;8
+Lumpzig;50.950;12.267;7
+Lunzig;50.713;12.093;2
+#DK;South Denmark
+Lunderskov;55.484;9.299;27
+Lumby;55.459;10.378;8
+#DK;Zealand
+Lundby Stationsby;55.109;11.875;8
+#DO;Nacional
+Ensanche Luperón;18.500;-69.900;86
+#DO;Puerto Plata
+Luperón;19.891;-70.962;44
+#EC;Bolívar
+San Luis de Pambil;-1.234;-79.240;0
+#EC;Chimborazo Province
+San Luis;-1.709;-78.645;0
+#EC;Guayas
+Santa Lucía;-2.183;-80.000;125
+Santa Lucía;-1.716;-79.986;0
+#EC;Loja
+San Lucas;-3.737;-79.263;0
+#EC;Santo Domingo de los Tsáchilas
+Luz de América;-0.406;-79.303;0
+#EE;Harjumaa
+Lubja;59.516;24.852;8
+Luige;59.327;24.776;6
+#EE;Tartu
+Luunja;58.356;26.881;6
+#ES;Andalusia
+La Luisiana;37.526;-5.249;44
+Lucena del Puerto;37.304;-6.729;34
+Luque;37.558;-4.280;33
+Lubrín;37.215;-2.067;17
+Lupión;37.997;-3.547;10
+Lúcar;37.400;-2.425;8
+Lucainena de las Torres;37.040;-2.201;6
+Lújar;36.788;-3.404;5
+Lugros;37.229;-3.241;4
+#ES;Aragon
+Luceni;41.829;-1.239;10
+Luna;42.168;-0.933;9
+Lumpiaque;41.630;-1.302;9
+Luesia;42.370;-1.024;4
+Sierra de Luna;42.048;-0.910;3
+Lucena de Jalón;41.553;-1.313;3
+Luesma;41.166;-1.146;0
+#ES;Asturias
+Lugones;43.403;-5.812;140
+Luanco;43.615;-5.793;104
+#ES;Cantabria
+Luzmela;43.297;-4.209;20
+#ES;Castille and León
+Lumbrales;40.935;-6.719;20
+Luyego;42.367;-6.233;9
+Sena de Luna;42.929;-5.953;4
+Lubián;42.036;-6.905;4
+Luelmo;41.440;-6.133;2
+Tabanera la Luenga;41.096;-4.239;1
+#ES;Castille-La Mancha
+Lucillos;39.985;-4.613;5
+Lupiana;40.608;-3.051;2
+Luzaga;40.973;-2.445;1
+Luzón;41.027;-2.277;1
+#ES;Galicia
+Luintra;42.410;-7.727;13
+#ES;La Rioja
+Lumbreras;42.105;-2.622;1
+#ES;Madrid
+Lucero;40.402;-3.750;367
+#ES;Murcia
+Puerto Lumbreras;37.563;-1.810;150
+#ES;Navarre
+Lumbier;42.653;-1.307;14
+#ES;Valencia
+Lucena del Cid;40.133;-0.283;15
+Ludiente;40.083;-0.367;2
+#FI;Central Finland
+Luhanka;61.797;25.705;7
+#FI;North Ostrobothnia
+Lumijoki;64.837;25.186;20
+#FI;Pirkanmaa
+Hervanta luode;61.451;23.835;115
+Lukonmäki;61.469;23.846;28
+Luopioinen;61.363;24.668;24
+#FI;Satakunta
+Luvia;61.364;21.626;33
+#FI;South Karelia
+Luumäki;60.926;27.581;43
+#FI;Southwest Finland
+Luolavuori;60.433;22.281;45
+#FM;Chuuk
+Lukunor Village;5.507;153.821;9
+Lukunor;5.507;153.821;0
+#FR;Auvergne-Rhône-Alpes
+Lugrin;46.402;6.653;22
+Luzinay;45.590;4.959;21
+Lurcy-Lévis;46.730;2.938;21
+Lumbin;45.310;5.915;17
+Lusigny;46.588;3.491;15
+Lucenay;45.913;4.703;15
+Lucinges;46.192;6.315;14
+Lussas;44.612;4.473;8
+Luzillat;45.947;3.390;8
+Luriecq;45.449;4.079;8
+Lussat;45.839;3.215;8
+Habère-Lullin;46.235;6.455;7
+Lullin;46.285;6.523;7
+Lully;46.285;6.417;6
+Luc-en-Diois;44.615;5.452;5
+#FR;Bourgogne-Franche-Comté
+Lure;47.683;6.497;94
+Luxeuil-les-Bains;47.817;6.365;92
+Luzy;46.790;3.970;23
+Saint-Lupicin;46.400;5.792;22
+Fontaine-lès-Luxeuil;47.856;6.335;15
+Lucenay-lès-Aix;46.703;3.483;10
+Lugny;46.472;4.810;9
+Lusans;47.353;6.204;7
+Luze;47.597;6.740;7
+Luthenay-Uxeloup;46.851;3.266;6
+Vy-lès-Lure;47.645;6.445;6
+Frotey-lès-Lure;47.655;6.553;5
+Lux;47.489;5.210;5
+#FR;Brittany
+Saint-Lunaire;48.634;-2.109;25
+Luitré;48.283;-1.119;13
+La Selle-en-Luitré;48.311;-1.128;5
+#FR;Centre-Val de Loire
+Luisant;48.429;1.474;70
+Luynes;47.384;0.555;50
+Saint-Lubin-des-Joncherets;48.767;1.217;45
+Luçay-le-Mâle;47.130;1.442;17
+Lunery;46.936;2.269;15
+Luray;48.720;1.399;14
+Lunay;47.809;0.915;13
+Luant;46.733;1.558;13
+Saint-Luperce;48.436;1.316;9
+Saint-Lubin-de-la-Haye;48.819;1.572;8
+Luzillé;47.263;1.061;8
+Saint-Lubin-en-Vergonnois;47.614;1.234;8
+Lury-sur-Arnon;47.127;2.057;7
+Lussault-sur-Loire;47.395;0.916;7
+#FR;Corsica
+Lucciana;42.546;9.419;37
+Santa-Lucia-di-Moriani;42.382;9.522;11
+Lumio;42.579;8.834;10
+Marine de Luri;42.889;9.475;7
+Luri;42.897;9.406;7
+#FR;Grand Est
+Ludres;48.620;6.167;70
+Lutterbach;47.760;7.280;62
+Lutzelhouse;48.521;7.287;16
+Lusigny-sur-Barse;48.255;4.269;15
+Lumes;49.735;4.786;12
+Luttenbach-près-Munster;48.032;7.117;8
+Lupstein;48.737;7.486;8
+Luttange;49.271;6.311;8
+Lutzelbourg;48.736;7.253;7
+Luemschwiller;47.655;7.287;7
+Ludes;49.154;4.081;7
+Lucy;48.938;3.805;6
+Lucey;48.722;5.839;6
+Esclavolles-Lurey;48.553;3.656;6
+Lucquy;49.533;4.479;5
+#FR;Hauts-de-France
+Lumbres;50.707;2.121;41
+Lucheux;50.197;2.413;6
+Abbeville-Saint-Lucien;49.516;2.169;6
+Luchy;49.555;2.119;5
+#FR;New Aquitaine
+Ludon-Médoc;44.982;-0.604;36
+Lusignan;46.435;0.122;29
+Lussac-les-Châteaux;46.403;0.723;27
+Lubersac;45.445;1.405;22
+Saint-Just-Luzac;45.800;-1.033;17
+Lussac;44.950;-0.096;15
+Saint-Germain-de-Lusignan;45.450;-0.461;12
+Les Artigues-de-Lussac;44.972;-0.140;11
+Lugon-et-l'Île-du-Carnay;44.956;-0.336;11
+Lucq-de-Béarn;43.287;-0.659;10
+Lussant;45.961;-0.822;9
+Luxé;45.893;0.116;8
+Luxey;44.263;-0.521;7
+Lussac-les-Églises;46.345;1.174;6
+Lugos;44.484;-0.885;6
+Luzay;46.924;-0.195;5
+#FR;Normandy
+Luc-sur-Mer;49.315;-0.355;32
+Luneray;49.828;0.916;21
+La Lucerne-d'Outremer;48.783;-1.427;9
+Saint-Lucien;49.509;1.449;0
+#FR;Occitanie
+L'Union;43.660;1.483;121
+Luc-la-Primaube;44.314;2.536;53
+Lunel-Viel;43.679;4.093;36
+Bagnères-de-Luchon;42.791;0.593;34
+Luzech;44.478;1.287;18
+Saint-Georges-de-Luzençon;44.065;2.985;14
+Luz-Saint-Sauveur;42.872;-0.003;11
+Luc-sur-Orbieu;43.177;2.786;8
+Lunas;43.708;3.194;7
+Luzenac;42.764;1.762;7
+#FR;Pays de la Loire
+Sainte-Luce-sur-Loire;47.255;-1.483;131
+Luçon;46.455;-1.166;101
+Le Lude;47.646;0.157;45
+Les Lucs-sur-Boulogne;46.844;-1.494;29
+Le Grand-Lucé;47.865;0.469;20
+Saint-Lumine-de-Coutais;47.055;-1.727;18
+Luché-Pringé;47.703;0.075;16
+Saint-Lumine-de-Clisson;47.083;-1.337;15
+Luceau;47.711;0.397;11
+Le Luart;48.070;0.587;11
+Lusanger;47.681;-1.588;10
+Saint-Aubin-de-Luigné;47.327;-0.665;9
+Villaines-sous-Lucé;47.866;0.482;6
+Saint-Christophe-du-Luat;48.132;-0.461;6
+Dissé-sous-le-Lude;47.610;0.155;6
+#FR;Provence-Alpes-Côte d'Azur
+Les Trois-Lucs;43.314;5.462;51
+Lucéram;43.883;7.360;11
+#FR;Île-de-France
+Luzarches;49.113;2.422;41
+Lumigny-Nesles-Ormeaux;48.733;2.950;14
+Luzancy;48.972;3.182;9
+Nanteau-sur-Lunain;48.257;2.811;7
+#GB;England
+Ludlow;52.374;-2.713;105
+Lutterworth;52.456;-1.202;99
+Ludgershall;51.256;-1.622;44
+Luddenden Foot;53.719;-1.946;22
+Lugwardine;52.066;-2.658;19
+Ludham;52.710;1.536;10
+Moreton on Lugg;52.107;-2.722;9
+Lubenham;52.480;-0.964;8
+Lutton;52.808;0.125;8
+North Luffenham;52.621;-0.620;7
+Luckington;51.554;-2.242;6
+Luston;52.264;-2.754;5
+South Luffenham;52.609;-0.612;5
+Lund;53.919;-0.522;3
+#GB;Scotland
+Lundin Links;56.214;-2.952;21
+Luncarty;56.453;-3.470;17
+Lumphanan;57.127;-2.688;6
+#GQ;Bioko Sur
+Luba;3.457;8.555;87
+#GT;Petén
+San Luis;16.199;-89.440;68
+#GT;Sacatepéquez
+Santa Lucía Milpas Altas;14.577;-90.676;122
+#GT;Sololá
+San Lucas Tolimán;14.595;-91.147;145
+Santa Lucía Utatlán;14.771;-91.267;13
+#GT;Totonicapán
+Santa Lucia La Reforma;15.128;-91.236;14
+#GW;Bissau
+Luanda;11.879;-15.600;252
+Santa-Luzia;11.888;-15.590;172
+#HK;Central and Western
+Kwun Lung Lau;22.280;114.128;62
+#HK;Southern District
+Ka Lung Court;22.249;114.139;39
+#HK;Tsuen Wan
+Luk Yeung;22.374;114.119;142
+#HK;Wong Tai Sin District
+Lung Poon Court;22.342;114.200;66
+#HN;Comayagua Department
+San Luis;14.749;-87.408;20
+#HN;El Paraíso Department
+San Lucas;13.733;-86.950;13
+#HN;Francisco Morazán Department
+Santa Lucía;14.116;-87.114;23
+#HN;Ocotepeque Department
+Lucerna;14.558;-88.934;60
+Santa Lucía;14.417;-89.200;12
+#HN;Santa Bárbara Department
+San Luis de Planes;14.976;-88.125;11
+#HR;Brod-Posavina
+Lužani;45.168;17.707;8
+#HR;County of Osijek-Baranja
+Lug;45.662;18.776;6
+#HR;Dubrovnik-Neretva
+Vela Luka;42.963;16.723;38
+Lumbarda;42.923;17.167;12
+#HR;Istria
+Lupoglav;45.353;14.107;3
+#HR;Krapina-Zagorje
+Lug Poznanovečki;46.053;16.015;6
+Lug Zabočki;46.023;15.918;6
+#HR;Sisak-Moslavina
+Velika Ludina;45.607;16.589;7
+#HR;Split-Dalmatia
+Kaštel Lukšić;43.555;16.367;52
+Lučane;43.718;16.594;6
+#HR;Varaždin
+Ludbreg;46.252;16.615;35
+Vinogradi Ludbreški;46.235;16.629;7
+Sigetec Ludbreški;46.259;16.639;6
+Sveti Petar Ludbreški;46.251;16.692;5
+#HR;Virovitica-Podravina
+Lukač;45.873;17.419;4
+#HR;Zagreb
+Lučko;45.762;15.880;30
+Lužan;45.883;16.200;7
+#HR;Zagreb County
+Lukavec;45.704;15.990;13
+Lukarišće;45.813;16.275;10
+Lupoglav;45.796;16.346;9
+Lug Samoborski;45.827;15.699;9
+Luka Vrbovečka;45.878;16.382;7
+Lugarski Breg;45.961;15.736;1
+#HU;Nógrád
+Ludányhalászi;48.133;19.522;14
+Lucfalva;48.030;19.690;5
+#ID;Aceh
+Krueng Luak;2.858;97.758;0
+Lueng Putu;5.257;96.056;0
+Luan Balu;2.526;96.332;0
+Luthu;5.314;95.403;0
+#ID;Bali
+Luwus;-8.398;115.196;0
+#ID;Banten
+Lurah;-6.533;106.386;0
+#ID;Central Java
+Lundo;-6.772;111.202;0
+#ID;Central Kalimantan
+Lupak;-3.382;114.268;0
+#ID;East Java
+Luntas;-7.061;112.434;0
+Lukrejo;-7.019;112.394;0
+#ID;East Nusa Tenggara
+Lurut;-8.653;120.659;0
+Lupe;-10.617;121.553;0
+Luti;-10.255;123.604;0
+Luluf;-10.070;124.242;0
+Luki;-8.531;123.453;0
+#ID;North Sumatra
+Lubuk Pakam;3.559;98.873;0
+#ID;Riau
+Lubuk Jambi;-0.652;101.468;0
+Tanjung Lumba-lumba;2.088;100.650;0
+#ID;South Sumatra
+Tanjung Lubuk;-3.527;104.759;0
+Tanjung Lubuk;-3.360;104.843;0
+#ID;West Java
+Luragung;-7.017;108.638;0
+Lumbung Kidul;-7.162;108.329;0
+Luragung Tonggoh;-7.021;108.636;0
+#ID;West Nusa Tenggara
+Lunyuk Ode;-8.971;117.216;0
+Luar;-8.519;116.993;0
+Lukkarya;-8.429;117.288;0
+#ID;West Sumatra
+Lubuk Sikaping;0.144;100.166;0
+Lubukgadang;-1.525;101.273;0
+Lubuk Basung;-0.325;100.065;0
+Lubukbergalung;-0.961;100.400;0
+Lubukalung;-0.683;100.319;0
+Lubukalung;-0.686;100.286;0
+#IE;Leinster
+Lusk;53.527;-6.164;78
+#IN;Manipur
+Luwangsangbam;24.870;93.922;35
+#IR;Gilan Province
+Lūlamān;37.256;49.816;74
+Lūkh;37.379;50.120;9
+#IR;Hamadan Province
+Lūlūhar;34.316;48.454;8
+#IR;Ilam Province
+Lūmār;33.565;46.814;27
+#IR;Qazvin Province
+Lūshkān;35.910;49.715;30
+#IT;Abruzzo
+Luco dei Marsi;41.959;13.473;57
+Lucoli;42.291;13.338;9
+Santa Lucia;42.647;13.964;6
+Santa Lucia;42.332;14.404;6
+Villa Santa Lucia degli Abruzzi;42.333;13.778;2
+#IT;Apulia
+Lucugnano;39.935;18.322;18
+Santa Lucia;40.846;17.291;7
+#IT;Basilicate
+Genzano di Lucania;40.846;16.031;57
+Oppido Lucano;40.762;15.988;36
+Muro Lucano;40.754;15.488;36
+Satriano di Lucania;40.543;15.640;17
+Albano di Lucania;40.586;16.037;13
+San Giorgio Lucano;40.111;16.389;12
+San Severino Lucano;40.020;16.139;7
+Savoia di Lucania;40.569;15.551;5
+Oliveto Lucano;40.536;16.185;5
+#IT;Calabria
+San Lucido;39.310;16.053;42
+San Luca;38.147;16.066;37
+Lungro;39.738;16.126;25
+Luzzi;39.448;16.287;24
+Fossato Ionico-Fossatello-San Luca Marcelluzzo;38.011;15.763;11
+Motta Santa Lucia;39.091;16.293;7
+Fontanesi-Santa Lucia;39.301;16.191;7
+#IT;Campania
+Lusciano;40.970;14.190;141
+Massa Lubrense;40.609;14.372;102
+Vallo della Lucania;40.228;15.266;69
+Mignano Monte Lungo;41.406;13.986;19
+Santa Lucia di Serino;40.870;14.876;14
+Luzzano;41.068;14.536;12
+Luogosano;40.986;14.992;11
+Atena Lucana;40.455;15.556;11
+San Lupo;41.261;14.635;7
+Santa Lucia;41.304;14.079;6
+Santa Lucia-Santa Maria la Nova;40.630;15.080;5
+Lustra;40.288;15.068;3
+#IT;Emilia-Romagna
+Luzzara;44.959;10.690;44
+Lugagnano Val d'Arda;44.823;9.828;30
+Lusurasco;44.889;9.910;7
+#IT;Friuli Venezia Giulia
+Lumignacco;45.998;13.246;8
+Lusevera;46.275;13.269;2
+#IT;Lazio
+La Massimina-Casal Lumbroso;41.873;12.357;111
+Santa Lucia;41.982;12.656;71
+Grunuovo-Campomaggiore San Luca;41.272;13.807;39
+Ludovisi;41.908;12.491;15
+Villa Santa Lucia;41.512;13.769;10
+La Lucca;41.623;13.508;6
+Lubriano;42.636;12.109;5
+#IT;Liguria
+San Fedele-Lusignano;44.046;8.181;16
+Luni Mare;44.059;10.003;9
+Lucinasco;43.966;7.960;2
+#IT;Lombardy
+Luino;46.002;8.745;121
+Lurate Caccivio;45.767;8.999;98
+Lurago d'Erba;45.751;9.218;49
+Montano Lucino;45.784;9.042;43
+Lunetta-Frassino;45.160;10.821;41
+Luisago;45.763;9.035;27
+Lurano;45.566;9.640;25
+Lucino;45.783;9.043;24
+Lurago Marinone;45.705;8.983;24
+Lungavilla;45.042;9.078;24
+Caselle Lurani;45.280;9.360;23
+Lucino-Rodano;45.476;9.353;21
+Cassinetta di Lugagnano;45.422;8.906;18
+Luvinate;45.840;8.772;12
+Ludriano;45.448;9.933;12
+Luzzana;45.715;9.881;8
+#IT;Molise
+Lucito;41.732;14.687;7
+Lupara;41.761;14.734;5
+#IT;Piedmont
+Lucento;45.106;7.656;250
+Lumellogno;45.408;8.588;16
+Luserna;44.807;7.246;11
+Lu;45.002;8.486;9
+Lusigliè;45.318;7.765;5
+Lusernetta;44.803;7.247;3
+Lugnacco;45.445;7.782;3
+#IT;Sardinia
+Luras;40.936;9.175;25
+Santu Lussurgiu;40.141;8.655;24
+Lunamatrona;39.649;8.900;17
+Lu Bagnu;40.902;8.686;17
+Lula;40.470;9.487;15
+Luogosanto;41.047;9.206;13
+#IT;Sicily
+Santa Lucia del Mela;38.144;15.281;41
+Lucca Sicula;37.578;13.306;19
+Castel di Lucio;37.887;14.311;13
+#IT;The Marches
+Lucrezia;43.773;12.940;62
+Lunano;43.732;12.443;13
+La Luce;43.210;13.719;7
+#IT;Trentino-Alto Adige
+Roverè della Luna;46.250;11.172;16
+Luson - Luesen;46.746;11.761;15
+Lutago;46.949;11.918;8
+Luserna;45.923;11.323;3
+#IT;Tuscany
+Santa Lucia;43.883;10.703;40
+Bagni di Lucca;44.005;10.553;31
+Villafranca in Lunigiana;44.298;9.953;31
+Lucignano;43.273;11.746;17
+Luco Mugello;44.000;11.396;14
+Santa Lucia;43.644;10.612;7
+Santa Luce;43.471;10.563;4
+Casola in Lunigiana;44.200;10.177;2
+#IT;Umbria
+Lugnano in Teverina;42.576;12.333;10
+#IT;Veneto
+San Martino di Lupari;45.651;11.860;109
+Santa Lucia di Piave;45.862;12.294;86
+Lugagnano;45.433;10.884;84
+Campagna Lupia;45.354;12.097;43
+Stallavena-Lugo;45.563;10.997;29
+Lugo di Vicenza;45.745;11.529;24
+Lusia;45.098;11.665;20
+Lughignano;45.625;12.325;12
+Lugugnana;45.733;12.960;11
+Lumignano;45.460;11.588;10
+Lutrano;45.814;12.473;10
+Lughetto;45.387;12.130;8
+Santa Lucia;45.501;10.823;5
+Lusiana;45.784;11.575;5
+Colle Santa Lucia;46.449;12.014;4
+#JM;Hanover
+Lucea;18.451;-78.174;74
+#JM;Saint Mary Parish
+Lucky Hill;18.310;-77.015;8
+#KE;Busia County
+Luanda;0.314;34.071;101
+#KE;Kwale County
+Lunga-Lunga;-4.553;39.124;25
+#KE;Vihiga County
+Luanda;0.023;34.587;133
+#KH;Phnom Penh
+Ponhea Lueu;11.656;104.867;0
+#KH;Ratanakiri
+Lung Khung;13.672;107.146;10
+#KZ;Pavlodar Region
+Lugansk;52.643;77.334;17
+#KZ;Zhambyl
+Lugovoy;42.942;72.761;104
+#LA;Loungnamtha
+Luang Namtha;20.949;101.402;32
+#LV;Ludza Municipality
+Ludza;56.534;27.722;73
+#LV;Madonas novads
+Lubāna;56.904;26.716;19
+#MD;Gagauzia
+Chiriet-Lunga;46.209;28.945;13
+#MD;Orhei
+Lucăşeuca;47.337;28.760;12
+#MD;Transnistria
+Lunga;47.243;29.187;32
+#MK;Struga
+Lukovo;41.353;20.606;14
+#MN;Central Aimak
+Lün;47.867;105.250;0
+#MQ;Martinique
+Sainte-Luce;14.468;-60.921;92
+#MT;Southern
+Luqa;35.860;14.489;62
+Santa Luċija;35.863;14.508;30
+#MW;Southern Region
+Luchenza;-16.007;35.309;142
+#MX;Aguascalientes
+San Luis de Letras;22.137;-102.296;10
+#MX;Baja California
+San Luis;32.432;-116.954;86
+San Luis;28.433;-113.750;79
+Luis Rodríguez (El Vergel);30.407;-115.887;23
+Ejido San Luis Potosí;32.509;-115.129;8
+#MX;Baja California Sur
+Ejido San Lucas;27.222;-112.224;6
+#MX;Campeche
+Luna;18.296;-90.900;7
+Crucero San Luis;19.700;-89.989;6
+#MX;Chiapas
+San Lucas;16.612;-92.718;47
+Luis Espinoza;17.150;-93.422;17
+Luis Espinoza;17.032;-93.027;11
+San Luqueño;16.013;-93.846;10
+Luis Espinoza;16.588;-91.622;8
+Santa Lucía Ojo de Agua;16.390;-91.567;7
+Luis Echeverría Álvarez;16.420;-92.794;7
+Los Luceros 2da. Sección;17.529;-92.423;6
+San Luis Potosí;16.604;-91.646;6
+Luis Espinoza;15.190;-92.691;6
+Capitán Luis Ángel Vidal;15.601;-92.628;6
+San Luis (Guadalupe);16.936;-91.631;6
+El Bascán (Lucha Bascán);17.385;-92.092;6
+Luis Espinosa;16.465;-93.586;5
+#MX;Chihuahua
+Guadalupe Victoria (Santa Lucía);28.393;-106.791;6
+#MX;Coahuila
+Luchana;25.790;-103.194;29
+Veinte de Noviembre (Santa Lucía);25.789;-103.151;11
+Gabino Vázquez (San Luis);25.483;-103.065;10
+#MX;Durango
+El Lucero;25.879;-103.402;26
+José Guadalupe Aguilera (Santa Lucía);24.454;-104.709;17
+Santa Cruz Luján;25.723;-103.359;16
+San Luis del Cordero;25.417;-104.278;16
+Eureka de Media Luna (Eureka);25.799;-103.374;12
+Luis Moya;24.549;-103.963;8
+#MX;Guanajuato
+Colonia San Luis Rey;20.936;-100.736;27
+San Lucas;20.293;-100.553;14
+Lucio Blanco (Los Gavilanes);21.115;-101.551;12
+Mezquite de Luna;20.298;-101.893;12
+Piedras de Lumbre;20.251;-100.600;11
+La Luisiada;20.427;-100.597;10
+Lucero de Ramales;20.925;-101.457;9
+Juan Lucas;20.180;-101.306;8
+San Luis del Jánamo (El Morado);20.589;-101.454;8
+San Luis Rey;20.570;-100.787;8
+Colonia Luis Donaldo Colosio;20.567;-100.765;6
+San Lucas;20.912;-100.936;6
+Arroyo de la Luna;20.023;-100.593;5
+#MX;Guerrero
+San Luis Acatlán;16.809;-98.734;83
+San Luis de la Loma;17.271;-100.892;51
+San Luis San Pedro;17.266;-100.880;42
+Colonia Luces en el Mar;16.922;-100.017;12
+#MX;Hidalgo
+Santa Lucía;21.163;-98.707;8
+San Lucas Teacalco;19.981;-99.361;8
+Santa Lucía (Mesa de Santa Lucía);20.936;-98.435;6
+#MX;Jalisco
+San Luis Soyatlán;20.197;-103.306;35
+San Lucas Evangelista;20.408;-103.362;25
+San Luis del Agua Caliente;20.382;-102.824;11
+Santa Lucía;20.364;-102.371;9
+#MX;Michoacán
+San Lucas;18.591;-100.785;31
+San Lucas Pío;19.794;-100.925;31
+Manzana de San Luis;19.562;-100.277;30
+Colonia Ecológica Asociación de Lucha Social (Lucha Social);19.688;-100.609;13
+San Lucas Huarirapeo (La Mesa de San Lucas);19.679;-100.624;13
+#MX;México
+Villa Luvianos;18.920;-100.298;75
+San Luis Tecuautitlán;19.765;-98.887;57
+San Lucas Totolmaloya;20.163;-99.897;38
+San Luis Ayucan;19.496;-99.363;37
+Santa Lucía;19.748;-98.981;36
+San Lucas Amalinalco;19.270;-98.865;36
+San Lucas Ocotepec;19.678;-99.972;30
+San Lucas Huitzilhuacán;19.587;-98.883;23
+San Luis Taxhimay;19.840;-99.399;21
+Santa Lucía;19.028;-99.388;17
+San Luis Anáhuac (Toriles);19.797;-99.400;16
+San Lucas;18.978;-99.661;16
+San Lucas del Pulque;19.101;-100.028;15
+San Lucas Texcaltitlán;19.298;-100.170;14
+San Luis Boro;19.813;-99.856;14
+San Lucas;19.259;-99.998;11
+San Luis el Alto;19.301;-99.924;9
+Colonia Luis Donaldo Colosio (Piedra de Alesna);19.431;-99.365;8
+San Lucas Tepango;19.647;-98.861;8
+Luis Donaldo Colosio Murrieta;19.502;-99.579;8
+Lumbrera Número Diez;19.731;-99.225;7
+Sauz de San Lucas (El Sauz);18.998;-100.230;7
+San Lucas;19.712;-99.455;6
+La Lupita (Casas Viejas);19.422;-99.422;6
+Santa Lucía (Ejido de San Mateo el Viejo);19.897;-99.907;6
+#MX;Nayarit
+San Luis de Lozada;21.503;-104.705;12
+#MX;Oaxaca
+San Lucas Ojitlán;18.058;-96.398;63
+Pinotepa de Don Luis;16.428;-97.977;57
+Santa Lucía Ocotlán;16.738;-96.679;35
+San Lucas Camotlán;16.945;-95.714;28
+Santa Lucía Teotepec;16.143;-97.209;18
+San Lucas Quiaviní;16.895;-96.469;17
+Santa Lucía;16.189;-96.614;16
+Colonia San Luis;16.380;-95.241;10
+Plan de San Luis;17.300;-94.982;8
+San Luis Morelia;17.703;-98.214;8
+San Luis Amatlán;16.389;-96.497;7
+La Gran Lucha;17.777;-96.313;6
+San Lucas Tlanichico;16.972;-96.808;5
+San Juan Luvina;17.505;-96.550;5
+San Lucas Zoquiápam;18.136;-96.905;4
+Tezoatlán de Segura y Luna;17.654;-97.811;0
+#MX;Puebla
+San Lucas el Grande;19.306;-98.478;85
+San Luis Tehuiloyocan;19.039;-98.337;49
+Xalacapan de Lucke;19.904;-97.590;44
+San Lucas Atzala;19.104;-98.482;25
+San Luis Ajajalpan;18.936;-97.934;24
+San Luis Coyotzingo;19.198;-98.437;18
+Santa Lucía Cosamaloapan;18.884;-98.352;16
+San Lucas el Viejo;18.677;-97.718;15
+San Lucas;18.356;-97.622;7
+Xaltatempa de Lucas;19.878;-97.846;5
+#MX;Querétaro
+Santa Lucía;20.315;-100.059;8
+#MX;Quintana Roo
+Luis Echeverría Álvarez;18.657;-88.218;9
+#MX;San Luis Potosí
+Santa Lucía;22.785;-101.919;9
+San Luis Gonzaga;22.069;-101.293;8
+Joya de Luna;22.435;-100.422;6
+#MX;Sinaloa
+Plan de San Luis;25.773;-109.062;7
+Pueblo Nuevo Luis Echeverría;25.812;-108.862;6
+Colonia Michoacana (Luis Vélez);24.666;-107.610;6
+Santa Lucía;23.438;-105.853;6
+#MX;Tabasco
+Luis Gil Pérez;17.876;-93.072;61
+La Lucha;18.181;-93.323;20
+General Luis Felipe Domínguez Suárez;17.656;-91.537;10
+Santa Lucía;18.105;-93.108;10
+Santa Lucía Chichicapa;18.248;-93.196;8
+Luis Donaldo Colosio Murrieta;18.078;-93.342;6
+Encrucijada 4ta. Sección B (La Lucha);18.211;-93.543;5
+Ceiba 2da. Sección (San Luis);17.588;-92.849;5
+#MX;Tamaulipas
+José María Luis Mora;22.606;-98.042;7
+General Lucio Blanco;24.733;-99.402;6
+#MX;Tlaxcala
+San Luis Apizaquito;19.425;-98.117;61
+San Lucas Tecopilco;19.486;-98.256;26
+San Lucas Tlacochcalco;19.343;-98.146;23
+#MX;Veracruz
+Alto Lucero;19.624;-96.734;47
+Rafael Lucio;19.593;-96.990;41
+San Juan de los Reyes (Luis Valenzuela);18.518;-95.449;16
+Santa Lucía Potrerillo;18.969;-97.024;16
+Colonia Luis Donaldo Colosio;17.993;-94.611;8
+Luis Echeverría;20.059;-97.094;8
+Licenciado Luis Echeverría Álvarez (Playa Santa);17.316;-93.662;7
+Colonia Cardenista Antonio Luna;19.136;-96.227;6
+#MX;Zacatecas
+Luis Moya;22.432;-102.249;63
+San Luis de Custique;21.978;-102.870;9
+Luis Moya;24.122;-102.900;9
+Santa Rita (Luis Moya);22.730;-102.942;8
+San Lucas;24.191;-103.101;8
+Santa Lucía de la Sierra;22.469;-104.217;8
+Luis Moya;23.581;-103.442;6
+#MY;Kedah
+Kampung Lubok Merbau;6.020;100.729;35
+Lubok Buntar;5.142;100.590;22
+#MY;Melaka
+Lubok China;2.454;102.070;26
+#MY;Pahang
+Lurah Bilut;3.665;101.889;47
+#MY;Perlis
+FELCRA Lubek Sireh;6.650;100.224;15
+#MY;Sarawak
+Lubok Antu;1.042;111.834;95
+#MY;Terengganu
+Kampung Batu Sembilan Luar;4.349;103.394;10
+#MZ;Zambezia Province
+Luabo;-18.393;36.105;71
+#NI;Boaco Department
+Santa Lucía;12.533;-85.711;19
+#NI;Madriz Department
+San Lucas;13.414;-86.611;9
+#NL;Flevoland
+Luttelgeest;52.743;5.853;23
+#NL;Gelderland
+Lunteren;52.085;5.622;125
+#NL;Groningen
+Lutjegast;53.234;6.258;7
+#NL;North Brabant
+Luyksgestel;51.289;5.324;25
+#NL;North Holland
+Lutjebroek;52.697;5.204;22
+Lutjewinkel;52.767;4.885;8
+#NL;Utrecht
+Lunetten;52.062;5.135;117
+#NO;Nordland
+Lurøy;66.419;12.842;0
+#NO;Telemark
+Lunde;59.298;9.103;14
+#NO;Trøndelag
+Lundamo;63.152;10.286;11
+#NO;Vestland
+Luster;61.443;7.460;53
+#PA;Chiriquí Province
+Santa Lucía;8.232;-81.826;0
+#PA;Veraguas Province
+Río Luís;8.683;-81.219;0
+#PE;Amazonas
+Luya;-6.164;-77.945;0
+#PE;Ancash
+Lucma;-8.919;-77.411;1
+San Luis;-9.083;-77.350;0
+#PE;Apurímac Department
+Lucre;-13.950;-73.226;1
+#PE;Ayacucho
+Santiago de Lucanamarca;-13.844;-74.372;6
+Santa Lucía;-14.978;-74.524;2
+Luricocha;-12.899;-74.274;0
+Lucanas;-14.622;-74.233;0
+#PE;Cajamarca Department
+Lucmapampa;-6.941;-78.092;2
+San Luis de Lucma;-6.294;-78.604;0
+San Luis Grande;-7.157;-78.868;0
+#PE;Cuzco Department
+Lucma;-13.053;-72.937;4
+Lucre;-13.636;-71.737;0
+#PE;Huánuco Department
+Santa Lucía;-9.124;-76.021;5
+#PE;Junin
+San Luis de Shuaro;-10.888;-75.287;9
+#PE;La Libertad
+Lucma;-7.641;-78.551;7
+#PE;Lima region
+San Luis;-12.077;-76.994;89
+#PE;Piura
+San Lucas ( Pueblo Nuevo de Colan);-4.909;-81.057;99
+#PE;Puno
+Santa Lucía;-15.698;-70.607;43
+#PH;Autonomous Region in Muslim Mindanao
+Lu-uk;5.968;121.312;96
+Lugus;5.704;120.820;72
+Luuk Datan;4.812;119.845;26
+Lumbac;7.734;124.253;24
+Lumbayanague;7.782;124.280;0
+Lumbatan;7.785;124.256;0
+#PH;Bicol Region
+Tulay na Lupa;14.093;122.786;57
+Luklukan;14.325;122.712;43
+Lupi Viejo;13.790;122.910;25
+Lubigan;13.742;122.937;24
+Lugui;14.113;122.793;23
+San Lucas;13.706;123.203;23
+Lupi;13.533;123.150;23
+Luna;12.549;123.734;22
+#PH;Cagayan Valley
+Luna;16.970;121.729;26
+Lucban;18.336;121.431;26
+San Luis;16.965;121.828;22
+#PH;Calabarzon
+Lusacan;13.955;121.345;149
+General Luna;13.687;122.171;92
+Lumbangan;14.052;120.667;71
+Luksuhin;14.097;120.881;46
+Luisiana;14.185;121.511;46
+Mataas Na Lupa;14.227;120.883;45
+Lucsuhin;13.882;120.641;42
+Santa Lucia;14.035;121.431;42
+Malainen Luma;14.270;120.788;28
+Luntal;14.029;120.717;28
+Lumil;14.181;121.010;25
+San Luis;13.855;120.917;0
+#PH;Caraga
+Luna;9.737;125.498;78
+San Luis;8.478;125.744;71
+General Luna;9.784;126.157;0
+#PH;Central Luzon
+Lupao;15.879;120.898;110
+Santa Lucia;15.368;120.486;86
+Lucapon;15.700;119.932;58
+Santa Lucia;15.482;120.775;41
+General Luna;15.731;121.179;28
+Santa Lucia;15.210;121.006;27
+San Luis;15.721;121.520;0
+#PH;Central Visayas
+Lunas;10.640;123.752;58
+Lut-od;10.257;123.629;24
+Lugo;10.817;123.986;24
+#PH;Cordillera
+Lubuagan;17.355;121.175;29
+Lubong;17.575;120.649;9
+Luna;18.326;121.354;0
+Luba;17.318;120.695;0
+#PH;Davao Region
+Luna;7.576;125.667;46
+Luzon;6.519;126.094;32
+Lungaog;7.529;125.688;32
+Lukatan;7.010;126.421;26
+San Luis;7.441;126.551;22
+#PH;Ilocos
+Lucap;16.190;120.002;49
+Lucero;16.405;119.912;30
+Santa Lucia;17.117;120.453;27
+Lunec;15.954;120.489;23
+Lusong;16.867;120.442;22
+Lungog;17.465;120.478;21
+Luna;16.853;120.376;0
+#PH;Mimaropa
+Lubang;13.858;120.124;58
+Lumangbayan;13.048;121.499;26
+Lumangbayan;13.419;121.035;22
+#PH;Northern Mindanao
+Lunao;8.850;125.056;90
+Lumbia;8.396;124.594;79
+Lugait;8.341;124.259;74
+Lurugan;8.017;124.967;73
+San Luis;8.483;125.000;64
+Lumbayao;8.017;125.167;37
+#PH;Soccsksargen
+Lutayan;6.619;124.882;131
+Lun Pequeño;6.038;125.284;115
+Lumazal;5.885;124.849;39
+Lumuyon;5.916;124.787;38
+Lunen;6.359;124.905;24
+Lumatil;5.875;124.888;22
+#PH;Western Visayas
+Luna;10.969;123.242;113
+Lucena;10.879;122.597;31
+Lupo;11.508;122.479;23
+Lucero;11.454;122.464;22
+#PH;Zamboanga Peninsula
+Lumbayan;6.947;122.141;26
+Lumbog;7.558;123.201;21
+#PL;Greater Poland
+Lubasz;52.852;16.523;29
+Łubowo;52.512;17.453;10
+Lubiń;51.965;16.898;7
+Lutom;52.626;16.142;5
+#PL;Kujawsko-Pomorskie
+Lubicz Górny;53.027;18.771;35
+Lubraniec;52.542;18.833;33
+Lubicz Dolny;53.032;18.746;27
+Lubień Kujawski;52.406;19.164;13
+Lubiewo;53.465;18.030;10
+Łubianka;53.139;18.481;10
+Lubanie;52.747;18.919;8
+Lubin;52.937;19.109;6
+#PL;Lesser Poland
+Łużna;49.713;21.046;32
+Lubień;49.719;19.978;32
+Ludźmierz;49.467;19.983;24
+Łukowica;49.611;20.483;22
+Lubomierz;49.609;20.202;18
+Luszowice;50.174;19.404;18
+Łukowa;50.093;20.975;12
+Lusina;49.969;19.931;9
+Lubaszowa;49.859;21.037;9
+Luborzyca;50.136;20.114;6
+#PL;Lower Silesia
+Lubawka;50.705;16.000;64
+Ludwikowice Kłodzkie;50.625;16.461;25
+Lubomierz;51.013;15.510;18
+Lutynia;51.135;16.784;10
+#PL;Lublin
+Janów Lubelski;50.707;22.410;118
+Opole Lubelskie;51.148;21.969;88
+Ludwin;51.346;22.906;50
+Stoczek Łukowski;51.961;21.971;27
+Łukowa;50.374;22.943;26
+Ostrów Lubelski;51.494;22.853;22
+Lubycza Królewska;50.341;23.519;18
+Łucka;51.436;22.636;17
+Ludmiłówka;50.932;22.033;5
+#PL;Lubusz
+Lubsko;51.785;14.972;150
+Ośno Lubuskie;52.454;14.875;37
+Lubniewice;52.516;15.250;19
+Lipinki Łużyckie;51.640;14.999;18
+Lubrza;52.304;15.443;10
+Łupowo;52.702;15.121;8
+Lubiszyn;52.781;14.948;8
+Lubięcin;51.890;15.877;8
+#PL;Mazovia
+Lubowidz;53.119;19.846;20
+Lutocin;52.982;19.767;8
+Ludwinów;51.348;21.095;7
+#PL;Opole Voivodeship
+Łubniany;50.786;18.001;16
+Lubsza;50.916;17.522;14
+Lubrza;50.336;17.626;10
+Lubieszów;50.260;18.266;5
+#PL;Pomerania
+Luzino;54.566;18.109;71
+Lubichowo;53.851;18.399;23
+Lubiana;54.114;17.870;23
+Lublewo Gdańskie;54.285;18.504;11
+Lubieszewo;54.190;19.037;8
+Łupawa;54.419;17.415;7
+#PL;Silesia
+Lubomia;50.040;18.308;38
+Lubsza;50.604;19.000;10
+#PL;Subcarpathia
+Lubaczów;50.157;23.123;126
+Lubenia;49.931;21.927;24
+Lutoryż;49.967;21.912;15
+Lutowiska;49.253;22.693;8
+Łukowe;49.428;22.241;6
+Łukowa;50.325;22.370;6
+#PL;Warmia-Masuria
+Nowe Miasto Lubawskie;53.421;19.595;110
+Lubawa;53.504;19.750;93
+Lubomino;54.067;20.240;12
+Łukta;53.805;20.084;10
+Brzozie Lubawskie;53.343;19.565;6
+#PL;West Pomerania
+Łubowo;53.586;16.392;13
+Lubanowo;53.130;14.612;10
+#PL;Łódź Voivodeship
+Lutomiersk;51.754;19.211;15
+Lututów;51.370;18.435;14
+Łubnice;51.164;18.291;11
+Lubochnia;51.608;20.054;7
+#PL;Świętokrzyskie
+Łukowa;50.725;20.539;8
+Łubnice;50.412;21.150;3
+#PR;Aguada
+Luyando;18.364;-67.157;36
+#PR;Fajardo
+Luis M. Cintron;18.300;-65.638;26
+#PR;Juana Díaz
+Luis Llorens Torres;18.057;-66.527;33
+#PR;Luquillo
+Luquillo;18.372;-65.717;83
+#PR;Manatí
+La Luisa;18.449;-66.510;29
+#PS;West Bank
+Al Lubban ash Sharqīyah;32.070;35.240;24
+Al Lubban al Gharbī;32.035;35.039;15
+Khallat al Lūzah;31.674;35.203;6
+#PT;Aveiro
+Luso;40.384;-8.378;26
+#PT;Beja
+São Luis;37.716;-8.665;10
+#PT;Faro
+Luz;37.092;-7.704;36
+Santa Luzia;37.102;-7.662;15
+#PT;Madeira
+Santa Luzia;32.657;-16.905;55
+Lugar de Baixo;32.680;-17.087;10
+#PT;Porto
+Lustosa;41.341;-8.317;47
+#RO;Alba County
+Lupşa;46.367;23.200;38
+Lunca Mureşului;46.433;23.900;26
+Valea Lungă Alba Romania;46.126;24.045;19
+Valea Lupșii;46.381;23.228;7
+Lunca;46.105;24.071;6
+#RO;Arad County
+Luncșoara;46.321;22.628;6
+#RO;Arges
+Lunca Corbului;44.684;24.759;34
+Lunca;45.172;25.126;6
+#RO;Bacău County
+Luizi-Călugăra;46.533;26.833;46
+Ludași;46.620;26.579;10
+Lunca Asău;46.435;26.412;8
+Luncani;46.609;26.763;7
+Lupești;46.167;26.733;7
+#RO;Bihor County
+Lugaşu de Jos;47.067;22.350;33
+Lunca;46.517;22.467;31
+Luncșoara;47.037;22.542;11
+Lugașu de Sus;47.079;22.356;8
+Lupoaia;46.803;22.127;5
+#RO;Bistrița-Năsăud County
+Lunca Ilvei;47.367;24.983;33
+Lunca Leșului;47.309;24.776;13
+Lușca;47.279;24.407;6
+#RO;Botoșani County
+Lunca;47.617;26.983;49
+Lunca;47.883;26.272;8
+Lupăria;47.491;27.024;8
+#RO;Buzău County
+Luciu;44.967;27.083;29
+Lunca;45.005;27.213;15
+Lunca Priporului;45.439;26.309;14
+Lunca Jariștei;45.482;26.255;12
+Luncile;45.497;26.544;10
+Lunca Frumoasă;45.307;26.540;8
+Valea Lupului;45.351;26.345;5
+#RO;Caraș-Severin County
+Lupac;45.280;21.813;29
+Luncaviţa;45.083;22.267;28
+#RO;Cluj County
+Luna;46.507;23.920;24
+Luna de Sus;46.743;23.435;20
+Luncani;46.473;23.951;14
+Luna de Jos;46.937;23.760;8
+#RO;Constanța County
+Lumina;44.283;28.567;72
+#RO;Covasna County
+Lunga;46.018;26.212;16
+Lutoasa;46.091;26.233;5
+#RO;Călărași County
+Lupşanu;44.383;26.900;38
+Luica;44.233;26.583;23
+Luptători;44.303;26.811;6
+#RO;Dolj
+Valea Lungului;44.351;23.667;6
+#RO;Dâmbovița County
+Lucieni;44.850;25.433;63
+Lunguleţu;44.617;25.650;57
+Ludeşti;44.867;25.233;50
+Valea Lungă Ogrea;45.060;25.590;14
+Lunca;45.200;25.444;13
+Valea Lungă Gorgota;45.065;25.559;8
+Valea Lungă-Cricov;45.065;25.588;3
+#RO;Galați County
+Lungești;46.109;27.754;6
+Lungoci;45.566;27.519;6
+#RO;Gorj County
+Lupoaia;44.814;22.961;9
+#RO;Harghita County
+Lunca de Jos;46.567;25.983;52
+Lupeni;46.383;25.217;44
+Lueta;46.267;25.483;35
+Lunca de Sus;46.533;25.967;34
+Lutița;46.247;25.189;8
+#RO;Hunedoara County
+Luncoiu de Jos;46.078;22.788;20
+Lunca Cernii de Jos;45.633;22.617;11
+Luncoiu de Sus;46.076;22.813;5
+#RO;Ialomița County
+Luciu;44.747;27.728;15
+#RO;Iași County
+Lungani;47.183;27.150;51
+Lunca Cetățuii;47.097;27.563;34
+Lunca;47.281;26.737;25
+Valea Lupului;47.179;27.500;21
+Luncași;47.117;26.806;10
+Picioru Lupului;47.038;27.578;6
+Luceni;47.288;27.614;6
+#RO;Maramureş
+Lunca la Tisa;47.952;24.052;10
+Lucăcești;47.540;23.335;7
+#RO;Mehedinți County
+Lupșa de Jos;44.731;22.996;6
+Lupșa de Sus;44.732;22.947;6
+Lunca Banului;44.614;23.245;6
+#RO;Mureș County
+Lunca;46.850;24.567;28
+Lunca Bradului;46.956;25.111;21
+Lunca Mureșului;46.874;24.791;7
+Luieriu;46.850;24.717;7
+#RO;Neamț County
+Luminiș;46.813;26.453;27
+Lunca;47.228;26.300;12
+#RO;Prahova
+Lunca Prahovei;45.047;25.772;11
+Podu Lung;45.235;25.647;7
+Lunca Mare;45.199;25.745;6
+#RO;Satu Mare County
+Lucăceni;47.742;22.478;11
+Luna;47.849;23.438;7
+#RO;Sibiu County
+Ludoş;45.917;23.900;8
+#RO;Suceava
+Cornu Luncii;47.467;26.150;73
+Lupcina;47.833;25.250;7
+Luncușoara;47.596;26.359;6
+#RO;Teleorman County
+Lunca;43.833;24.767;65
+#RO;Timiș County
+Lugojel;45.666;21.962;7
+Lunga;45.883;20.592;5
+Ohaba Lungă;45.907;21.985;4
+#RO;Tulcea County
+Luncaviţa;45.283;28.267;70
+Lunca;44.733;28.775;14
+#RO;Vaslui County
+Lunca Banului;46.595;28.168;39
+Lupești;46.179;27.882;7
+#RO;Vrancea
+Luncile;45.560;26.814;7
+#RO;Vâlcea County
+Lungeşti;44.567;24.183;36
+Stănești-Lunca;44.568;24.208;7
+Lunca;45.097;24.268;7
+#RS;Central Serbia
+Lugavčina;44.523;21.071;33
+Lučani;43.861;20.138;0
+#RS;Vojvodina
+Lukićevo;45.338;20.499;22
+Lukino Selo;45.302;20.426;7
+#RU;Arkhangelskaya
+Lukovetskiy;64.296;41.921;27
+#RU;Dagestan
+Lutkun;41.481;47.686;33
+#RU;Irkutsk Oblast
+Lugovskiy;58.061;112.893;6
+#RU;Ivanovo Oblast
+Lukh;57.010;42.259;32
+#RU;Kirov Oblast
+Luza;60.626;47.264;119
+#RU;Leningradskaya Oblast'
+Ust’-Luga;59.668;28.287;20
+Luppolovo;60.154;30.280;15
+#RU;Mordoviya Republic
+Lukhovka;54.148;45.257;89
+#RU;Moscow
+Luzhniki;55.716;37.554;300
+#RU;Moscow Oblast
+Lugovaya;56.050;37.483;31
+Lukhovitsy;54.942;39.025;0
+#RU;Nizhny Novgorod Oblast
+Lukoyanov;55.031;44.482;129
+Lukino;56.442;43.629;36
+#RU;Omsk Oblast
+Luzino;54.948;73.035;99
+#RU;Oryol oblast
+Spasskoye-Lutovinovo;53.370;36.623;14
+#RU;Penza Oblast
+Lunino;53.592;45.227;82
+#RU;Primorye
+Luchki;44.286;132.261;11
+#RU;Pskov Oblast
+Krasnyy Luch;57.067;30.090;15
+Lukino;56.859;28.464;0
+#RU;Sverdlovsk Oblast
+Lugovskoy;56.958;64.529;30
+#RU;Tatarstan Republic
+Lubyany;56.038;51.400;19
+#RU;Vladimir Oblast
+Luknovo;56.180;42.040;26
+#SE;Skåne
+Ludvigsborg;55.900;13.600;7
+#SE;Västernorrland
+Lucksta;62.299;17.050;6
+#SE;Västra Götaland
+Lundsbrunn;58.472;13.447;9
+Lugnås;58.643;13.702;6
+#SG;
+Lucky Hills;1.326;103.953;72
+#SI;Log–Dragomer
+Lukovica pri Brezovici;46.015;14.394;5
+#SI;Lukovica
+Lukovica pri Domžalah;46.170;14.692;4
+#SI;Municipality of Križevci
+Lukavci;46.543;16.153;6
+#SI;Municipality of Luče
+Luče;46.355;14.748;4
+#SI;Municipality of Piran
+Lucija;45.505;13.602;61
+#SK;Banská Bystrica Region
+Slovenská Ľupča;48.765;19.275;33
+Ľubietová;48.745;19.361;13
+Lučatín;48.783;19.320;7
+#SK;Bratislava Region
+Dunajská Lužná;48.083;17.261;80
+#SK;Nitra Region
+Lužianky;48.349;18.029;33
+Tekovské Lužany;48.099;18.538;28
+Veľké Ludince;47.963;18.511;15
+Lukáčovce;48.396;17.938;12
+#SK;Prešov Region
+Ľubica;49.117;20.450;46
+Ľubotice;49.012;21.274;37
+Nová ľubovňa;49.270;20.684;30
+Ľubiša;49.006;21.948;8
+Lukov;49.293;21.078;7
+#SK;Trenčín Region
+Lubina;48.784;17.736;15
+Lúky;49.190;18.228;9
+#SK;Žilina Region
+Lúčky;49.129;19.402;16
+#SO;Awdal
+Lughaye;10.686;43.944;0
+#TH;Amnat Charoen
+Lue Amnat;15.695;104.648;0
+#TH;Chiang Mai
+Chaem Luang;19.032;98.288;0
+#TH;Chiang Rai
+Mae Fa Luang;20.266;99.798;0
+Doi Luang;20.118;100.099;0
+#TH;Krabi
+Ao Luek;8.378;98.721;96
+#TH;Loei
+Phu Luang;17.139;101.664;0
+#TH;Lopburi
+Tha Luang;15.071;101.098;0
+#TH;Mukdahan
+Dong Luang;16.816;104.538;0
+#TH;Nakhon Ratchasima
+Ban Lueam;15.609;102.129;0
+#TH;Nan
+Ban Luang;18.850;100.437;0
+#TH;Phra Nakhon Si Ayutthaya
+Lat Bua Luang;14.165;100.308;0
+#TH;Roi Et
+Thung Khao Luang;15.994;103.863;0
+#TL;Lautém
+Luro;-8.543;126.833;28
+#TZ;Morogoro
+Lupiro;-8.383;36.667;114
+#TZ;Mtwara
+Lulindi;-10.817;39.133;78
+#UA;Cherkasy
+Lukashivka;49.616;32.484;9
+#UA;Chernivtsi
+Luzhany;48.359;25.783;48
+Lukavtsi;48.202;25.412;26
+Lukovytsya;48.202;26.077;14
+Lukachivka;48.381;26.945;8
+Lukovytsya;48.195;26.086;6
+Lunka;48.183;26.294;6
+#UA;Crimea
+Luchyste;44.736;34.401;12
+Luhanske;45.802;34.238;11
+Lugovoye;45.235;35.722;9
+#UA;Donetsk
+Luhanske;48.445;38.255;26
+#UA;Kharkiv
+Lukiantsi;50.247;36.507;12
+#UA;Kirovohrad
+Luhanka;48.190;33.287;13
+Lupolove;48.145;30.309;5
+#UA;Kyiv City
+Lukyanivka;50.466;30.476;314
+#UA;Kyiv Oblast
+Lubyanka;50.654;30.170;18
+Luka;49.479;30.674;7
+#UA;Luhansk
+Stanytsya-Luhanska;48.662;39.484;123
+#UA;Mykolaiv
+Lupareve;46.692;31.975;13
+Lukanivka;47.913;30.466;11
+Luch;46.824;32.216;9
+Lukashivka;48.173;30.693;7
+Lukyanivka;47.476;32.137;6
+#UA;Odesa
+Luzanivka;46.557;30.769;100
+Luchynske;46.862;29.948;7
+#UA;Poltava
+Lutovynivka;49.237;33.901;20
+Berezova Luka;50.273;33.728;13
+Krasna Luka;50.440;33.976;11
+Luka;50.460;33.289;10
+Lukimia;49.817;32.896;6
+Luchky;48.994;34.107;6
+#UA;Ternopil
+Velyka Luka;49.448;25.591;12
+#UA;Vinnytsia
+Luka-Meleshkivska;49.176;28.495;36
+#UA;Volyn
+Lukiv;51.230;24.341;31
+Lukiv;51.052;25.401;30
+#UA;Zakarpattia
+Velyki Luchky;48.417;22.573;96
+Luh;47.959;24.056;20
+Lukovo;48.320;23.210;15
+Luhy;48.064;24.441;10
+Lunka;48.228;23.474;8
+#UA;Zaporizhzhia
+Mykhailo-Lukasheve;47.955;35.591;0
+#UA;Zhytomyr Oblast
+Luhyny;51.079;28.399;46
+Luchanky;51.551;28.464;5
+#UG;Eastern Region
+Luuka Town;0.701;33.300;0
+#US;Alabama
+Luverne;31.717;-86.264;28
+#US;Arizona
+Lukachukai;36.417;-109.229;17
+#US;Arkansas
+Luxora;35.756;-89.928;11
+#US;California
+Lucas Valley-Marinwood;38.040;-122.576;61
+Lucerne Valley;34.444;-116.968;58
+Lucerne;36.381;-119.664;34
+Lucerne;39.090;-122.796;31
+#US;Colorado
+Fort Lupton;40.085;-104.813;78
+San Luis;37.201;-105.424;6
+#US;Florida
+Port Saint Lucie;27.294;-80.350;1646
+Lake Lucerne;25.965;-80.241;90
+Saint Lucie;27.489;-80.340;6
+#US;Georgia
+Lula;34.388;-83.666;29
+Ludowici;31.708;-81.742;21
+Lumber City;31.929;-82.680;13
+Lumpkin;32.051;-84.799;11
+Luthersville;33.210;-84.744;8
+#US;Kentucky
+Ludlow;39.093;-84.547;46
+#US;Louisiana
+Luling;29.932;-90.366;121
+Lutcher;30.040;-90.699;34
+#US;Maryland
+Lutherville;39.421;-76.626;65
+Pen Lucy;39.340;-76.605;27
+Lusby;38.355;-76.437;18
+#US;Massachusetts
+Lunenburg;42.595;-71.725;18
+#US;Michigan
+Ludington;43.955;-86.453;81
+Luna Pier;41.807;-83.442;14
+#US;Minnesota
+Luverne;43.654;-96.213;47
+Luella Anderson Subdivision;44.931;-93.204;6
+#US;Mississippi
+Lucedale;30.925;-88.590;30
+Lumberton;31.001;-89.452;22
+#US;New Jersey
+Lumberton;39.966;-74.805;126
+#US;New Mexico
+Los Luceros;36.110;-106.047;9
+#US;New York
+Lake Luzerne;43.313;-73.835;12
+#US;North Carolina
+Lake Lure;35.428;-82.205;12
+Lucama;35.645;-78.010;11
+#US;Ohio
+Lucasville;38.880;-82.997;28
+Luckey;41.451;-83.487;10
+Lucas;40.705;-82.418;6
+#US;Oklahoma
+Luther;35.662;-97.196;15
+#US;Pennsylvania
+Luzerne;41.286;-75.901;28
+Luzerne;39.999;-79.963;28
+Ludlow;39.972;-75.146;21
+Lucerne Mines;40.559;-79.151;9
+#US;South Carolina
+Lugoff;34.227;-80.689;74
+#US;Tennessee
+Luttrell;36.200;-83.742;11
+#US;Texas
+Lumberton;30.266;-94.200;124
+Lucas;33.084;-96.577;69
+Luling;29.681;-97.647;58
+Luella;33.570;-96.551;6
+#US;Vermont
+Lunenburg;44.463;-71.682;13
+Ludlow;43.396;-72.701;8
+#US;Virginia
+Luray;38.665;-78.459;48
+Lunenburg;36.961;-78.266;2
+#US;Washington
+Port Ludlow;47.925;-122.683;26
+#US;West Virginia
+Lubeck;39.235;-81.631;13
+Lumberport;39.374;-80.348;9
+#US;Wisconsin
+Luxemburg;44.539;-87.704;26
+Luck;45.576;-92.483;11
+#US;Wyoming
+Lusk;42.762;-104.452;16
+Lucerne;43.735;-108.176;5
+#VE;Barinas
+Santa Lucía;8.102;-69.778;0
+#VE;Falcón
+San Luis;11.120;-69.684;0
+#VE;Miranda
+Santa Lucía;10.305;-66.660;0
+#VN;An Giang
+Minh Lương;9.902;105.159;0
+Kiên Lương;10.286;104.646;0
+#VN;Bac Ninh
+Bắc Lũng;21.267;106.383;66
+#VN;Cao Bằng Province
+Thị Trấn Tà Lùng;22.498;106.567;0
+#VN;Lạng Sơn Province
+Hữu Lũng;21.506;106.345;0
+#VN;Phu Tho
+Lương Bằng;21.648;105.029;19
+Lương Sơn;20.871;105.526;0
+#VN;Thai Nguyen
+Bằng Lũng;22.158;105.596;0
+#VN;Thừa Thiên Huế Province
+A Lưới;16.272;107.234;50
+#VN;Tuyen Quang
+Lũng Cú;23.361;105.316;49
+Lũng Hồ;22.985;105.240;0
+#WS;
+Luatuanu‘u;-13.863;-171.678;8
+#WS;Atua
+Lufilufi;-13.874;-171.599;11
+#XK;Gjakova
+Lumbardhi;42.547;20.347;15
+#YE;Al Hudaydah
+Al Luḩayyah;15.703;42.691;0
+#ZA;Eastern Cape
+Lusikisiki;-31.362;29.573;74
+#ZA;Free State
+Luckhoff;-29.750;24.788;44
+#ZA;KwaZulu-Natal
+Saint Lucia;-28.376;32.412;13
+#ZA;Limpopo
+Ludlow;-24.669;31.279;58
+#ZA;Mpumalanga
+Luphisi;-25.406;31.279;35
+#ZA;Western Cape
+Lutzville;-31.560;18.344;63
+#ZM;Luapula Province
+Lubwe;-11.117;29.646;126
+#ZM;Lusaka Province
+Luangwa;-15.617;30.417;92
+#ZM;Southern Province
+Lubombo;-15.867;27.876;98
+#ZW;Matabeleland North
+Lupane;-18.931;27.807;22
+
+luand;Luanda;AO
+lu an da;Luanda;AO
+lu anda;Luanda;AO
+luo an da;Luanda;AO
+luvanta;Luanda;AO
+luxanda;Luanda;AO
+luyanda;Luanda;AO
+luehna;Luena;AO
+luene;Luena;AO
+luso;Luena;AO
+luzo;Luena;AO
+lu ai na;Luena;AO
+lu ena;Luena;AO
+luwena;Luena;AO
+luyena;Luena;AO
+lubangas;Lubango;AO
+lu ban ge;Lubango;AO
+lubang gu;Lubango;AO
+lubanigo;Lubango;AO
+lubitu;Lobito;AO
+luo bi tuo;Lobito;AO
+lungsod ng buenos aires;Buenos Aires;AR
+luo sa li ao;Rosario;AR
+luo sha li ao;Rosario;AR
+luo gen shi;Logan City;AU
+luzilandia;Luziânia;BR
+lun dui;London;CA
+lun dun;London;CA
+lungsod ng montreal;Montréal;CA
+lungsod ng quebec;Québec;CA
+lulua;Kananga;CD
+lubumbashy;Lubumbashi;CD
+lubumbasi;Lubumbashi;CD
+lumumbashi;Lubumbashi;CD
+lu ben ba xi;Lubumbashi;CD
+lubumabasi;Lubumbashi;CD
+lungsod ng zuerich;Zürich;CH
+lungsod ng zurich;Zürich;CH
+lukchun;Turpan;CN
+lung ch i;Zhangzhou;CN
+lungki;Zhangzhou;CN
+lunki;Zhangzhou;CN
+lu chou;Luzhou;CN
+lu ciu;Luzhou;CN
+lu cou;Luzhou;CN
+lu hsien;Luzhou;CN
+luchow;Luzhou;CN
+luchzhou;Luzhou;CN
+ludzhou;Luzhou;CN
+ludzou;Luzhou;CN
+lutsjou;Luzhou;CN
+lu zhou;Luzhou;CN
+lujeou si;Luzhou;CN
+luo jang;Luoyang;CN
+luojan;Luoyang;CN
+lu oyanga;Luoyang;CN
+luo yang;Luoyang;CN
+luoczjan;Luojiang;CN
+luo jiang;Luojiang;CN
+lui ho chhi;Luohe;CN
+luo che;Luohe;CN
+luokhe;Luohe;CN
+luo he;Luohe;CN
+luan chehn;Luancheng;CN
+luan chen;Luancheng;CN
+luan ch eng ch eng kuan;Luancheng;CN
+luan ch eng hsien;Luancheng;CN
+luan;Lu’an;CN
+lung jen;Longyan;CN
+lung ngang;Longyan;CN
+lung yen;Longyan;CN
+lungyenchow;Longyan;CN
+lunujan;Longyan;CN
+lun kong;Longgang;CN
+lung kang;Longgang;CN
+lungan;Longgang;CN
+lungkonghu;Longgang;CN
+lung gang gu;Longgang;CN
+lunkong;Lianjiang;CN
+luling;Ji’an;CN
+lu chou;Hefei;CN
+luchow;Hefei;CN
+lunchow;Hefei;CN
+lu an;Changzhi;CN
+lu feng hsien;Donghai;CN
+lufeng;Donghai;CN
+lufung;Donghai;CN
+lukfung;Donghai;CN
+lu feng;Donghai;CN
+lu ta;Dalian;CN
+lueda;Dalian;CN
+lueta;Dalian;CN
+luta;Dalian;CN
+luda;Dalian;CN
+lu da;Dalian;CN
+luchengzhen;Chuxiong;CN
+lung chiang;Qiqihar;CN
+lungkiang;Qiqihar;CN
+lung chiang;Hulan Ergi;CN
+lungsod ng harbin;Harbin;CN
+lungchen;Bei’an;CN
+luc ban thuy;Liupanshui;CN
+lunlin kountij;Longling County;CN
+lu liang shi;Lüliang;CN
+lungsod ng muenchen;Munich;DE
+lungsod ng munchen;Munich;DE
+lubeca;Lübeck;DE
+lubecca;Lübeck;DE
+lubeka;Lübeck;DE
+lubeko;Lübeck;DE
+luebeca;Lübeck;DE
+luebeck;Lübeck;DE
+lu bei ke;Lübeck;DE
+lux bekh;Lübeck;DE
+lungsod ng cologne;Köln;DE
+lungsod ng aachen;Aachen;DE
+lungsod ng djibouti;Djibouti;DJ
+luo ma na;La Romana;DO
+luo ha;Loja;EC
+luo sai ta;Rosetta;EG
+lucsar;Luxor;EG
+luksor;Luxor;EG
+luqsor;Luxor;EG
+lugsoleu;Luxor;EG
+lungsod ng cairo;Cairo;EG
+lungsod ng sevilla;Sevilla;ES
+lungsod ng granada;Granada;ES
+lucentum;Alicante;ES
+lungsod ng valladolid;Valladolid;ES
+lungsod ng irunea;Pamplona;ES
+lungsod ng madrid;Madrid;ES
+lungsod ng barcelona;Barcelona;ES
+lungsod ng helsinki;Helsinki;FI
+lungsod ng strasbourg;Strasbourg;FR
+lungsod ng paris;Paris;FR
+lutece;Paris;FR
+lutetia;Paris;FR
+lugdunum;Lyon;FR
+lutun;Luton;GB
+lu dun;Luton;GB
+luteon;Luton;GB
+luan gjon;London;GB
+lun tun;London;GB
+lunden;London;GB
+lundra;London;GB
+lundun;London;GB
+lung dung;London;GB
+lunnainn;London;GB
+lunnin;London;GB
+lunnon;London;GB
+luan on;London;GB
+lun dui;London;GB
+lun dun;London;GB
+lungsod ng athina;Athens;GR
+lungsod ng zagreb;Zagreb;HR
+lubuklingau;Lubuklinggau;ID
+lubuklinggao;Lubuklinggau;ID
+lungsod ng tel aviv yafo;Tel Aviv;IL
+lungsod ng hefa;Haifa;IL
+luo he ta ke;Rohtak;IN
+lu ji la;Rourkela;IN
+ludhijana;Ludhiana;IN
+ludijana;Ludhiana;IN
+ludkhiana;Ludhiana;IN
+ludkhijana;Ludhiana;IN
+lu di ya na;Ludhiana;IN
+ludhi ana;Ludhiana;IN
+ludhiyana;Ludhiana;IN
+lutiyana;Ludhiana;IN
+luknow;Lucknow;IN
+lungsod ng mumbai;Mumbai;IN
+lungsod ng agra;Agra;IN
+lungsod ng baghdad;Baghdad;IQ
+lungsod ng turino;Turin;IT
+lungsod ng roma;Rome;IT
+luo ma;Rome;IT
+lungsod ng milano;Milan;IT
+lungsod ng florencia;Florence;IT
+lungsod ng shizuoka;Shizuoka;JP
+lungsod ng kyoto;Kyoto;JP
+lungsod ng kobe;Kobe;JP
+lu er dao;Kagoshima;JP
+lu r dao shi;Kagoshima;JP
+lu yi lu;Ruiru;KE
+lungsod ng puebla;Puebla;MX
+lungsod ng oaxaca;Oaxaca;MX
+lungsod ng victoria;Ciudad Victoria;MX
+lungsod ng mexico;Mexico City;MX
+luo si mo qi si;Los Mochis;MX
+lungsod ng obregon;Ciudad Obregón;MX
+lungsod juarez;Ciudad Juárez;MX
+lungsod ng acuna;Ciudad Acuña;MX
+lu te dan;Rotterdam;NL
+lungsod ng lima;Lima;PE
+lungsod ng zamboanga;Zamboanga;PH
+lungsod ng valencia;Valencia;PH
+lungsod ng toledo;Toledo;PH
+lungsod ng tacloban;Tacloban;PH
+lungsod ng san jose del monte;San Jose del Monte;PH
+lungsod ng san fernando;San Fernando;PH
+lungsod quezon;Quezon City;PH
+lungsod ng puerto princesa;Puerto Princesa;PH
+lungsod ng pagad;Pagadian;PH
+lungsod ng ormoc;Ormoc;PH
+lungsod ng olongapo;Olongapo;PH
+lungsod ng navotas;Navotas;PH
+lungsod ng maynila;Manila;PH
+lungsod ng mandaue;Mandaue City;PH
+lungsod ng mandaluyong;Mandaluyong City;PH
+lungsod ng malolos;Malolos;PH
+lungsod ng lucena;Lucena;PH
+lusena;Lucena;PH
+lu sai na;Lucena;PH
+lungsod ng imus;Imus;PH
+lungsod ng iligan;Iligan;PH
+lungsod ng dabaw;Davao;PH
+lungsod ng caloocan;Caloocan;PH
+lungsod ng cagayan de oro;Cagayan de Oro;PH
+lungsod ng cabuyao;Cabuyao;PH
+lungsod ng cabanatuan;Cabanatuan City;PH
+lungsod ng butuan;Butuan;PH
+lungsod ng binan;Biñan;PH
+lungsod ng baguio;Baguio;PH
+lungsod ng bacoor;Bacoor;PH
+lungsod ng bacolod;Bacolod City;PH
+lu pu lim;Lublin;PL
+lubblinu;Lublin;PL
+lubliin;Lublin;PL
+lueblin;Lublin;PL
+luplin;Lublin;PL
+lu bu lin;Lublin;PL
+lub lin;Lublin;PL
+lubalina;Lublin;PL
+lubeullin;Lublin;PL
+lubilini;Lublin;PL
+ludz;Łódź;PL
+luo ci;Łódź;PL
+luo zi;Łódź;PL
+lungsod ng sankt peterburg;Saint Petersburg;RU
+lubian a;Ljubljana;SI
+lubiana;Ljubljana;SI
+lubiane;Ljubljana;SI
+lubiann a;Ljubljana;SI
+lubjana;Ljubljana;SI
+lublan;Ljubljana;SI
+lubliano;Ljubljana;SI
+lubljana;Ljubljana;SI
+luebiana;Ljubljana;SI
+lueblaen;Ljubljana;SI
+lueblana;Ljubljana;SI
+lu bu er ya na;Ljubljana;SI
+lub li ya na;Ljubljana;SI
+lu fei si ke;Rufisque;SN
+luo mei;Lomé;TG
+luo fu nuo;Rivne;UA
+luc k;Lutsk;UA
+luceoria;Lutsk;UA
+lucioria;Lutsk;UA
+luck;Lutsk;UA
+luts k;Lutsk;UA
+luzk;Lutsk;UA
+lu ci ke;Lutsk;UA
+lugan sk;Luhansk;UA
+lugans k;Luhansk;UA
+lugansk;Luhansk;UA
+luhans k;Luhansk;UA
+luhanszk;Luhansk;UA
+lukhansk;Luhansk;UA
+luqansk;Luhansk;UA
+lu gan si ke;Luhansk;UA
+luhansikeu;Luhansk;UA
+luugaanitat;Luhansk;UA
+ludovicopolis;Louisville;US
+luisvil;Louisville;US
+luivil;Louisville;US
+lujzvill;Louisville;US
+lu yi wei er;Louisville;US
+lu ivhila;Louisville;US
+lu ibil;Louisville;US
+lu ijeubil;Louisville;US
+lubhala;Louisville;US
+luizvili;Louisville;US
+luy s will;Louisville;US
+luyivil;Louisville;US
+lungsod ng kansas;Kansas City;US
+luo li;Raleigh;US
+lungsod ng oklahoma;Oklahoma City;US
+lungsod ng new york;New York City;US
+luo che si te;Rochester;US
+lucson;Tucson;US
+lungsod ng los angeles;Los Angeles;US
+luos andzels;Los Angeles;US
+luo shan ji;Los Angeles;US
+lungsod ng san diego;San Diego;US
+lungsod ng san francisco;San Francisco;US
+lungsod ng las vegas;Las Vegas;US
+lubuk;Lubbock;US
+lungsod ng salt lake;Salt Lake City;US
+luo si te ke si;Los Teques;VE
+lu de pu te;Roodepoort;ZA
+luseutenbeogeu;Rustenburg;ZA
+lurmutur hiria;Cape Town;ZA
+lusaca;Lusaka;ZM
+lusak;Lusaka;ZM
+lu sa ka;Lusaka;ZM
+lu sha ka;Lusaka;ZM
+lucakka;Lusaka;ZM

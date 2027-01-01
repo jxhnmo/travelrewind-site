@@ -1,0 +1,2361 @@
+#AE;Dubai
+Al Warqaa;25.193;55.420;591
+Al Wasl;25.199;55.256;222
+Al Waheda;25.292;55.338;216
+#AF;Helmand
+Wāshēr;32.251;63.856;0
+#AO;Kwanza Sul
+Waku Kungo;-11.357;15.117;110
+#AT;Burgenland
+Wallern im Burgenland;47.728;16.937;16
+Walbersdorf;47.742;16.421;8
+#AT;Carinthia
+Warmbad-Judendorf;46.601;13.822;23
+Waiern;46.730;14.082;11
+Wasserhofen;46.617;14.617;5
+#AT;Lower Austria
+Deutsch-Wagram;48.300;16.567;94
+Waidhofen an der Thaya;48.817;15.283;41
+Waidhofen an der Ybbs;47.960;14.774;36
+Wallsee;48.167;14.717;22
+Fels am Wagram;48.433;15.817;17
+Kirchberg am Wagram;48.432;15.897;15
+Laab im Walde;48.155;16.174;11
+Weißenkirchen in der Wachau;48.398;15.469;9
+Wampersdorf;47.917;16.417;9
+Walpersbach;47.717;16.233;8
+Wagram ob der Traisen;48.362;15.712;7
+Wanzenöd;48.050;14.476;7
+Wasenbruck;47.987;16.558;6
+Warth;47.650;16.124;6
+Wang;48.045;15.027;6
+Wartmannstetten;47.694;16.075;5
+Stetteldorf am Wagram;48.408;16.019;5
+Kirchberg am Walde;48.725;15.088;5
+Waldkirchen an der Thaya;48.933;15.350;5
+Waldenstein;48.728;15.014;4
+Waidmannsfeld;47.870;15.981;4
+Waldegg;47.869;16.052;4
+Weinzierl am Walde;48.432;15.432;2
+Waldhausen;48.522;15.262;2
+#AT;Salzburg
+Henndorf am Wallersee;47.900;13.183;52
+Neumarkt am Wallersee;47.950;13.233;49
+Seekirchen am Wallersee;47.900;13.133;44
+Wals;47.783;12.967;39
+Waldprechting;47.900;13.117;16
+Walserberg;47.774;12.957;11
+Walserfeld;47.789;12.977;11
+Walchen;47.288;12.687;10
+Waidach;47.689;13.138;9
+Wald im Pinzgau;47.246;12.227;4
+Wagrain;47.335;13.299;4
+Wagnergraben;48.020;13.024;0
+#AT;Styria
+Waltendorf;47.067;15.467;120
+Wagnitz;46.983;15.467;28
+Wagna;46.767;15.559;24
+Wartberg;47.527;15.481;20
+Heiligenkreuz am Waasen;46.956;15.588;15
+Bad Waltersdorf;47.170;16.009;11
+Waisenegg;47.394;15.684;7
+Sankt Ulrich am Waasen;46.933;15.533;7
+Wagerberg;47.167;16.033;5
+Wald am Schoberpaß;47.449;14.676;5
+Sankt Jakob im Walde;47.467;15.783;0
+#AT;Tyrol
+Wattens;47.294;11.591;82
+Waidring;47.583;12.567;21
+Walchsee;47.652;12.319;10
+Wattenberg;47.283;11.600;8
+Wängle;47.487;10.690;6
+Wald;47.200;10.767;6
+#AT;Upper Austria
+Walding;48.352;14.158;43
+Waldhausen im Strudengau;48.274;14.947;28
+Wallern an der Trattnach;48.233;13.946;20
+Wagrain;48.005;13.672;15
+Wartberg an der Krems;47.989;14.119;14
+Waizenkirchen;48.330;13.858;14
+Waldneukirchen;47.999;14.259;13
+Wartberg ob der Aist;48.348;14.508;13
+Wagram;48.238;14.230;10
+Neukirchen am Walde;48.406;13.782;8
+Waldzell;48.136;13.427;8
+Sankt Georgen am Walde;48.360;14.902;6
+Wankham;47.998;13.728;6
+Wanghausen;48.150;12.817;5
+Waldkirchen am Wesen;48.441;13.822;2
+Wasserburg;48.274;14.562;0
+#AT;Vienna
+Währing;48.226;16.345;514
+#AT;Vorarlberg
+Wald am Arlberg;47.133;10.033;6
+Warth;47.250;10.183;2
+#AU;Australian Capital Territory
+Wanniassa;-35.398;149.091;73
+Watson;-35.238;149.153;58
+Waramanga;-35.353;149.062;25
+#AU;New South Wales
+Wahroonga;-33.718;151.116;177
+Wallsend;-32.901;151.664;123
+Wattle Grove;-33.954;150.944;89
+Wagga Wagga;-35.126;147.354;77
+Warners Bay;-32.973;151.653;75
+Warriewood;-33.689;151.295;73
+Wamberal;-33.416;151.446;64
+Warilla;-34.552;150.858;64
+Wauchope;-31.458;152.726;63
+Waitara;-33.711;151.103;59
+Warwick Farm;-33.913;150.937;59
+Mount Warrigal;-34.548;150.838;48
+Warrawong;-34.485;150.888;48
+Wakeley;-33.874;150.910;47
+Waratah;-32.907;151.726;47
+Watanobbi;-33.268;151.422;38
+Sylvania Waters;-34.019;151.109;31
+Waverton;-33.839;151.200;31
+Warrawee;-33.729;151.121;29
+Waratah West;-32.900;151.712;29
+Wadalba;-33.272;151.465;28
+Wangi Wangi;-33.072;151.598;27
+Walcha;-30.985;151.593;25
+Warrimoo;-33.717;150.600;24
+West Wallsend;-32.900;151.583;22
+Walgett;-30.025;148.116;21
+North Wahroonga;-33.705;151.123;20
+Wallerawang;-33.411;150.065;19
+Warabrook;-32.889;151.715;19
+Wamboin;-35.251;149.333;17
+Wallacia;-33.866;150.640;16
+Warialda;-29.544;150.575;16
+Wareemba;-33.858;151.131;15
+Warren;-31.702;147.834;13
+Waterview Heights;-29.698;152.839;13
+Warragamba;-33.892;150.605;12
+Wattle Ponds;-32.520;151.194;11
+Wallalong;-32.696;151.650;10
+Watsons Bay;-33.844;151.283;9
+Walla Walla;-35.762;146.901;9
+Wardell;-28.951;153.462;8
+Wallaroo;-35.147;149.013;7
+Wallabi Point;-31.995;152.568;7
+Warnervale;-33.247;151.452;6
+Wallaga Lake;-36.386;150.067;5
+#AU;Northern Territory
+Wagaman;-12.381;130.885;21
+Wadeye;-14.238;129.522;19
+Wanguri;-12.371;130.888;19
+#AU;Queensland
+Burleigh Waters;-28.100;153.425;141
+Mermaid Waters;-28.049;153.431;120
+Warner;-27.312;152.950;112
+Wavell Heights;-27.394;153.047;95
+Currumbin Waters;-28.154;153.473;90
+Biggera Waters;-27.932;153.400;89
+Wakerley;-27.483;153.156;83
+Broadbeach Waters;-28.035;153.425;78
+Waterford West;-27.691;153.133;63
+Pelican Waters;-26.834;153.100;62
+Mount Warren Park;-27.731;153.205;57
+North Ward;-19.250;146.815;55
+Clear Island Waters;-28.053;153.398;41
+Wandal;-23.369;150.494;38
+Wacol;-27.583;152.933;38
+Warana;-26.726;153.130;36
+Eli Waters;-25.279;152.809;33
+Walkerston;-21.161;149.058;32
+Wamuran;-27.039;152.865;31
+Walkervale;-24.883;152.359;29
+Twin Waters;-26.634;153.081;28
+Agnes Water;-24.212;151.904;25
+Walloon;-27.605;152.664;15
+Wandoan;-26.123;149.960;11
+Wangan;-17.577;146.007;6
+Walkamin;-17.137;145.417;6
+Lockyer Waters;-27.454;152.406;5
+Wattle Camp;-26.457;151.962;5
+#AU;South Australia
+Warradale;-34.997;138.532;51
+Wallaroo;-33.939;137.634;35
+Walkley Heights;-34.837;138.644;34
+Waikerie;-34.182;139.986;27
+Wayville;-34.945;138.591;18
+Wattle Park;-34.925;138.675;18
+Waterloo Corner;-34.717;138.583;12
+Wasleys;-34.470;138.686;7
+Port Wakefield;-34.185;138.145;7
+#AU;Tasmania
+Warrane;-42.855;147.383;27
+Waverley;-41.436;147.186;15
+#AU;Victoria
+Glen Waverley;-37.878;145.165;426
+Mount Waverley;-37.877;145.129;353
+Narre Warren South;-38.044;145.292;309
+Narre Warren;-38.033;145.300;277
+Wantirna South;-37.883;145.217;208
+Wantirna;-37.850;145.217;142
+Narre Warren North;-37.983;145.317;76
+Warrandyte;-37.750;145.233;54
+Watsonia;-37.717;145.083;54
+Waurn Ponds;-38.217;144.283;52
+Warranwood;-37.773;145.251;47
+Watsonia North;-37.700;145.085;37
+Wandin North;-37.783;145.433;29
+North Warrandyte;-37.729;145.216;29
+Waterways;-38.015;145.131;24
+Warracknabeal;-36.253;142.393;24
+Warburton;-37.754;145.690;20
+Wandana Heights;-38.176;144.304;19
+Wattleglen;-37.667;145.183;19
+Wallington;-38.226;144.512;14
+Wandong;-37.372;145.032;13
+Wahgunyah;-36.012;146.397;11
+East Warburton;-37.736;145.743;9
+Warrenheip;-37.567;143.933;7
+Warrandyte South;-37.759;145.245;6
+Waldara;-36.320;146.284;6
+Warneet;-38.224;145.309;5
+#AU;Western Australia
+Wanneroo;-31.750;115.800;121
+Waikiki;-32.316;115.755;120
+Warnbro;-32.340;115.747;108
+Piara Waters;-32.133;115.916;89
+Wattle Grove;-32.007;116.000;59
+Wandina;-28.819;114.635;40
+Warwick;-31.840;115.809;37
+Wannanup;-32.599;115.645;34
+Waroona;-32.843;115.922;29
+Wandi;-32.194;115.876;28
+Waggrakine;-28.719;114.639;23
+Waterford;-32.016;115.887;23
+Wagin;-33.309;117.343;14
+Watermans Bay;-31.849;115.756;12
+Walliston;-31.997;116.074;9
+Warrenup;-34.976;117.847;6
+Warburton;-26.135;126.577;6
+#AW;
+Washington;12.558;-70.038;44
+#BE;Flanders
+Waasmunster;51.106;4.086;105
+Waarschoot;51.153;3.605;78
+Wachtebeke;51.169;3.872;69
+Nieuwkerken-Waas;51.194;4.178;61
+Onze-Lieve-Vrouw-Waver;51.063;4.579;56
+Walsbets;50.738;5.084;36
+Wakken;50.933;3.397;32
+Wambeek;50.853;4.162;27
+Waardamme;51.111;3.223;21
+Walem;51.067;4.458;20
+Waanrode;50.916;5.005;19
+Waarloos;51.106;4.455;18
+Watou;50.859;2.621;17
+Watervliet;51.275;3.626;17
+Waltwilder;50.866;5.544;12
+Wanzele;50.974;3.956;11
+Waasmont;50.728;5.063;9
+Wannegem-Lede;50.890;3.551;7
+Waarmaarde;50.790;3.487;7
+#BE;Wallonia
+Waremme;50.698;5.255;137
+Wanze;50.539;5.208;129
+Wasmes;50.415;3.847;117
+Wanfercée-Baulet;50.473;4.587;72
+Waimes;50.415;6.112;67
+Wandre;50.668;5.660;61
+Walhain-Saint-Paul;50.626;4.698;60
+Waha;50.209;5.342;49
+Wauthier-Braine;50.682;4.298;37
+Wasmuel;50.445;3.848;33
+Warneton;50.752;2.946;30
+Waudrez;50.413;4.151;28
+Wardin;49.992;5.791;25
+Wasseiges;50.622;5.005;25
+Walhorn;50.675;6.046;18
+Warsage;50.735;5.769;18
+Bas-Warneton;50.759;2.960;15
+Warchin;50.609;3.424;15
+Ways;50.611;4.464;12
+Waret-la-Chaussée;50.543;4.924;12
+Wangenies;50.480;4.520;12
+Warcoing;50.704;3.346;11
+Waret-l'Évêque;50.557;5.068;11
+Wavreille;50.121;5.248;10
+Malèves-Sainte-Marie-Wastines;50.657;4.780;10
+Les Waleffes;50.637;5.224;10
+Warquignies;50.402;3.822;10
+Warnant;50.323;4.843;9
+Wagnelée;50.523;4.533;9
+Warnant-Dreye;50.595;5.226;9
+Chapelle-à-Wattines;50.613;3.655;9
+Boussu-lez-Walcourt;50.228;4.378;8
+Warisoulx;50.537;4.867;7
+Wanne;50.355;5.921;7
+Warzée;50.450;5.426;6
+Wanlin;50.160;5.062;6
+Wansin;50.678;5.019;6
+#BM;Warwick
+Warwick Parish;32.266;-64.809;86
+#BR;Acre
+Porto Walter;-8.269;-72.744;122
+#BR;Bahia
+Wanderley;-12.120;-43.888;130
+Wagner;-12.287;-41.168;95
+#BR;Piauí
+Wall Ferraz;-7.233;-41.910;41
+#BR;Santa Catarina
+Alfredo Wagner;-27.700;-49.334;105
+#BR;Tocantins
+Wanderlândia;-6.849;-47.963;117
+#BT;Wangdi Phodrang
+Wangdue Phodrang;27.486;89.899;90
+#CA;Alberta
+Walden;50.870;-114.026;76
+Wainwright;52.835;-110.853;63
+Walker;53.418;-113.430;20
+Wabasca-Desmarais;55.967;-113.850;16
+#CA;British Columbia
+Walnut Grove;49.165;-122.640;257
+Warfield;49.096;-117.745;18
+Tsleil-Waututh;49.310;-122.981;14
+#CA;Manitoba
+Waverley Heights;49.808;-97.168;52
+Warren;50.132;-97.547;8
+#CA;New Brunswick
+Valley Waters;45.673;-65.837;45
+Waterloo Row;45.951;-66.635;7
+#CA;Newfoundland and Labrador
+Waterford Valley;47.538;-52.731;47
+Wabana;47.633;-52.948;21
+Wabush;52.900;-66.865;20
+Centreville-Wareham-Trinity;49.011;-53.889;11
+#CA;Nova Scotia
+Port Wallace;44.699;-63.548;70
+New Waterford;46.250;-60.082;67
+Waverley;44.783;-63.599;25
+Wallace Heights;44.688;-63.610;16
+#CA;Ontario
+Waterfront Communities-The Island;43.634;-79.377;659
+Dovercourt-Wallace Emerson-Junction;43.666;-79.439;366
+Wallaceburg;42.593;-82.389;103
+Walkerton;44.130;-81.153;47
+Waterford;42.933;-80.283;31
+Wawa;47.989;-84.774;29
+Markstay-Warren;46.467;-80.483;27
+Waterloo Village;44.254;-76.552;22
+Walpole Island;42.615;-82.514;19
+Watford;42.950;-81.883;15
+#CA;Quebec
+Warwick;45.950;-71.982;48
+Waterloo;45.350;-72.516;44
+Wakefield;45.667;-75.833;20
+Waskaganish;51.483;-78.750;18
+Waswanipi;49.733;-76.166;15
+Sainte-Rose-de-Watford;46.327;-70.414;8
+#CA;Saskatchewan
+Walsh Acres-Lakeridge-Garden Ridge;50.497;-104.657;131
+Warman;52.317;-106.568;110
+Watrous;51.667;-105.468;19
+Wadena;51.950;-103.801;13
+Waldheim;52.621;-106.653;12
+Wakaw;52.650;-105.734;10
+St. Walburg;53.635;-109.203;6
+Wawota;49.900;-102.034;6
+#CA;Yukon
+Watson Lake;60.063;-128.709;15
+#CH;Aargau
+Waltenschwil;47.333;8.298;22
+#CH;Appenzell Ausserrhoden
+Walzenhausen;47.449;9.605;21
+Waldstatt;47.356;9.283;17
+#CH;Basel-Landschaft
+Wahlen;47.402;7.515;14
+Waldenburg;47.383;7.750;11
+#CH;Bern
+Wattenwil;46.770;7.508;28
+Wangen an der Aare;47.232;7.653;19
+Walkringen;46.949;7.620;18
+Walterswil;47.112;7.778;6
+Walliswil bei Niederbipp;47.236;7.690;0
+#CH;Lucerne
+Wauwil;47.185;8.021;17
+#CH;Saint Gallen
+Wattwil;47.300;9.087;81
+Walenstadt;47.124;9.312;50
+Waldkirch;47.469;9.287;31
+#CH;Solothurn
+Wangen;47.344;7.870;47
+#CH;Thurgau
+Wängi;47.497;8.953;41
+Wagenhausen;47.660;8.848;15
+Wäldi;47.634;9.095;10
+#CH;Zug
+Walchwil;47.102;8.517;33
+#CH;Zurich
+Wädenswil;47.227;8.669;133
+Wallisellen;47.415;8.597;117
+Wallisellen / Wallisellen-Ost;47.414;8.597;50
+Seen (Kreis 3) / Waser;47.489;8.760;41
+Wallisellen / Wallisellen-West;47.419;8.586;35
+Wald;47.276;8.914;31
+Wädenswil / Büelen;47.234;8.663;27
+Effretikon / Watt;47.428;8.698;26
+Wädenswil / Dorf (Wädenswil);47.229;8.672;26
+Wallisellen / Rieden;47.417;8.600;23
+Wangen;47.412;8.645;20
+Wädenswil / Untermosen-Fuhr;47.228;8.663;20
+Wädenswil / Leihof-Mühlebach;47.224;8.671;18
+Wädenswil / Boller-Giessen;47.221;8.684;15
+Wädenswil / Hangenmoos;47.234;8.653;14
+Wädenswil / Eichweid;47.218;8.674;13
+Seen (Kreis 3) / Waldegg;47.484;8.756;12
+Dübendorf / Wasserfurren;47.394;8.608;11
+Adliswil / Wacht;47.308;8.532;9
+Wallisellen / Hof;47.409;8.603;9
+Adliswil / Wanneten;47.304;8.521;9
+Uitikon / Waldegg;47.363;8.464;8
+Wasterkingen;47.590;8.471;5
+Regensdorf / Watterstrasse;47.434;8.470;5
+#CI;Abidjan Autonomous District
+Wah;5.221;-4.233;12
+#CI;Bas-Sassandra District
+Walébo;5.584;-6.833;139
+Wadébo;4.505;-7.381;10
+#CI;Goh-Djiboua
+Wagana;5.581;-5.368;98
+Wanéwa;5.824;-6.112;70
+#CI;Lagunes District
+Wahin;5.799;-4.290;32
+#CI;Sassandra-Marahoue
+Wandaguhé;6.819;-6.429;12
+#CI;Savanes District
+Waranyéné;9.420;-5.667;63
+Wataradougou;8.672;-5.815;61
+Warga;10.402;-5.578;29
+Wayèri;9.405;-5.964;16
+Wamésyokaha;8.832;-5.761;16
+Waniasso;10.452;-6.461;15
+Wafyakaha;9.268;-5.615;8
+Wanangakaha;9.134;-5.543;5
+#CI;Vallée du Bandama District
+Wasségbono;8.502;-4.497;15
+Wandérama;8.172;-4.042;7
+Wangali;8.046;-5.478;7
+#CI;Zanzan District
+Wakala;8.109;-3.143;11
+Wangaré;8.222;-3.051;7
+#CN;Anhui
+Wanjia;30.404;119.133;0
+Wanshou;32.726;119.079;0
+Wanzhi;31.147;118.567;0
+Wanli;31.397;118.389;0
+Wangxi;30.687;118.973;0
+Wangcun;29.758;118.400;0
+Wangcun;29.629;117.805;0
+Wan’an;29.792;118.215;0
+#CN;Beijing
+Wangzuo;39.808;116.156;0
+Wangping;39.967;115.981;0
+Wangjing;39.993;116.473;0
+Wangxingzhuang;40.159;117.103;0
+#CN;Chongqing
+Wanchao;30.192;108.147;117
+Wanling;29.488;105.649;106
+Wangchang;30.324;108.182;103
+Wangjia;30.346;108.312;55
+Wanzu;29.214;108.214;52
+Wailang;30.775;108.766;0
+#CN;Fujian
+Wanquan;26.671;117.185;0
+Wangtai;26.640;117.969;0
+Wan’an;26.896;117.425;0
+Wan’an;25.135;116.092;0
+Waitun;27.335;118.988;0
+Wan’an;25.409;117.059;0
+Waishan;25.321;118.473;0
+Wan’an;27.917;118.554;0
+#CN;Gansu
+Wanghe;34.901;105.948;124
+Wangqi;34.685;103.846;119
+Wangba;33.743;105.010;102
+Wangmo;33.851;105.676;85
+Wangba;33.343;105.695;78
+Wangzang;33.951;103.600;69
+Wangguan;33.459;105.362;61
+Wanmao;34.800;103.200;38
+Wangge’ertang;35.242;102.833;38
+Wangzuizi;36.223;107.777;0
+#CN;Guangdong
+Wanfeng;22.723;113.826;120
+Wangyao;22.906;115.699;58
+Waxi;23.537;115.110;0
+Wanzai;22.202;113.528;0
+Wanqingsha;22.707;113.545;0
+Wangfu;21.732;111.370;0
+Wangbu;24.266;113.489;0
+Waihai;22.597;113.147;0
+Wangniudun;23.052;113.647;0
+Wangping;23.735;114.248;0
+Waisha;23.435;116.750;0
+Wangcungang;21.430;110.939;0
+Wanjiangqu;23.058;113.737;0
+Wancheng;23.049;113.752;0
+#CN;Guangxi
+Wanxiu;23.476;111.311;0
+#CN;Guizhou
+Wanchao;26.600;107.850;121
+Waxi;28.443;108.680;0
+Wanshan;27.523;109.206;0
+Wangcao;28.117;107.267;0
+#CN;Hainan
+Wanling;19.175;109.936;0
+Wanchong;18.849;109.317;0
+Wanquan;19.244;110.404;0
+#CN;Hebei
+Wanglinkou;38.822;114.342;0
+Wangdu;38.705;115.151;0
+#CN;Heilongjiang
+Walagan;52.583;124.567;47
+Waxing;46.357;127.479;0
+Wangjiang;46.854;130.161;0
+Wanbaoshan;46.393;125.204;0
+Wanfa;46.535;127.121;0
+Wangyang;46.967;127.921;0
+Wanbaohe;45.776;130.969;0
+#CN;Henan
+Wawu;33.890;112.661;0
+Wangping;33.928;112.459;0
+Wangmeng;33.929;113.955;0
+Wangluo;33.968;113.480;0
+Wangdian;32.803;113.473;0
+Wangcun;33.017;112.412;0
+Wanggang;33.101;112.087;0
+Wancheng;32.996;112.553;0
+#CN;Hubei
+Wanzhai;30.137;109.576;0
+Wantan;30.048;110.424;0
+Wanhe;32.231;113.278;0
+Wangren;30.154;115.124;0
+Wangqiao;29.977;112.705;0
+Wangjiaqiao;30.135;111.671;0
+Wangjiafan;30.183;111.359;0
+Wangdian;31.392;113.966;0
+Wangdian;30.708;111.669;0
+Wangji;30.778;114.703;0
+Wanggang;30.623;115.173;0
+Wangcheng;31.958;112.936;0
+Wandian;31.833;113.491;0
+Wangyi Zhendian;31.331;113.380;0
+Wangchang;30.508;112.768;0
+Wangying;29.804;114.829;0
+Wangdian;30.509;114.477;0
+Wanjia;29.968;111.695;0
+Wanquan;30.029;113.386;0
+Wangshi;30.112;113.106;0
+Wantan;30.582;113.679;0
+Wangying;30.272;108.694;0
+Wangzha;32.055;112.120;0
+Wangchang;30.616;113.034;0
+Wangjiahe;30.964;114.413;0
+#CN;Hunan
+Wantouqiao;26.841;110.619;16
+Wantang;26.541;110.756;9
+Wangjiaping;29.704;109.913;0
+Wanmingang;29.408;109.919;0
+Wangjiachang;29.761;111.534;0
+Wangcun;28.741;109.943;0
+Wanrongjiang;28.257;109.693;0
+Wangjiaping;29.044;110.815;0
+Wanjiazhuang;25.499;111.572;0
+Wangcheng;29.415;111.650;0
+Wangyue;28.236;112.917;0
+#CN;Inner Mongolia
+Wangong;49.190;118.890;0
+Wadi;47.273;122.188;0
+#CN;Jiangsu
+Wanshi;31.476;119.927;0
+Wantou;32.425;119.488;0
+Wangdian;32.792;118.584;0
+Wangting;31.440;120.441;0
+Wanying;33.049;120.571;0
+Wangying;33.032;119.519;0
+Wangzhuang;31.545;120.349;0
+#CN;Jiangxi
+Wantian;25.941;115.721;0
+Wanbu;28.858;115.652;0
+Wanhu;29.245;116.513;0
+Wangxian;27.257;115.872;0
+Wangqiao;28.177;116.713;0
+Wangmudu;25.611;114.997;0
+Wangjiaxu;28.539;115.309;0
+Wang’er;28.289;117.516;0
+Wangdun;29.338;116.263;0
+Wanfu;27.412;114.883;0
+Wancun;28.713;117.472;0
+Wanhe;26.896;115.027;0
+Wanchong;27.213;115.702;0
+Wangcheng;28.673;115.781;0
+Wangjia;28.709;116.939;0
+Wanli;28.454;117.373;0
+Wangcun;28.597;117.965;0
+Wanggang;29.389;117.314;0
+Wanlongshan;27.601;114.168;0
+Wanfang;27.616;116.616;0
+#CN;Jilin
+Wanliang;42.432;127.289;0
+Wafang;45.683;122.350;0
+#CN;Liaoning
+Wanghai;40.341;122.169;0
+Wangshi;40.860;122.816;0
+Wangbao;40.154;120.132;0
+Wanfu;40.139;122.547;0
+Wangjia;40.951;122.062;0
+Wangjiazhuang;40.055;119.855;0
+Wanghu;41.035;120.943;0
+Wangtai;40.985;122.603;0
+#CN;Ningxia
+Wangmin;35.801;105.736;0
+#CN;Qinghai
+Wangjia;35.392;100.953;0
+Wangjia;36.008;102.812;0
+Wa’eryi;33.324;100.543;0
+#CN;Shaanxi
+Wangqu;34.077;108.964;0
+Wangqiao;34.616;108.642;0
+Wangliao;34.808;109.232;0
+Wangcun;34.376;108.182;0
+Wangmang;34.058;109.056;0
+Wangsi;34.251;108.794;0
+#CN;Shandong
+Wangtuan;37.308;121.975;0
+Wanglian;36.986;122.364;0
+Wanggezhuang;37.170;121.402;0
+#CN;Shanghai
+Wanxiang;30.970;121.815;0
+Waigang;31.363;121.171;0
+#CN;Shanxi
+Wangzhuangbu;39.435;113.909;0
+Wanghu;39.796;113.958;0
+Wan’an;35.542;111.128;0
+#CN;Sichuan
+Wangjia;32.525;106.157;0
+Wa’erma;32.924;101.720;0
+#CN;Tianjin
+Wangqinzhuang;39.229;117.090;39
+Wangbuzhuang;39.678;117.429;27
+Wangwenzhuang;38.883;117.268;0
+Wangqingtuo;39.185;116.896;0
+Wangdingdi;39.103;117.136;0
+Wanxing;39.122;117.158;0
+Wanghailou;39.160;117.203;0
+Wangchuanchang;39.153;117.215;0
+#CN;Tibet
+Wangdain;28.867;89.154;0
+Wangda;29.674;97.837;0
+#CN;Xinjiang
+Waxxari;38.689;87.372;59
+#CN;Yunnan
+Wanhechang;27.776;103.509;0
+#CN;Zhejiang
+Wanshi;30.098;119.569;0
+Wangtan;29.787;120.672;0
+Wangjiangjing;30.883;120.705;0
+Wangdian;30.624;120.716;0
+Wanshan;28.336;120.308;0
+Wangfu;29.842;118.912;0
+Wangjiajing;29.628;120.215;0
+Wanpai;27.349;119.924;0
+Wangzhai;29.698;119.013;0
+#DE;Baden-Wurttemberg
+Walldorf;49.306;8.642;148
+Walldürn;49.584;9.366;121
+Waldenbuch;48.638;9.133;88
+Waldstetten;48.766;9.821;73
+Waibstadt;49.295;8.918;58
+Wannweil;48.517;9.150;51
+Warthausen;48.129;9.797;48
+Wäschenbeuren;48.760;9.687;39
+Wallhausen;49.210;10.062;36
+Wangen;48.729;9.612;32
+Waldenburg;49.185;9.640;31
+Walheim;49.014;9.151;31
+Waldburg;47.748;9.722;29
+Wald;47.933;9.167;27
+Wain;48.189;10.021;16
+Wallhausen;47.748;9.134;11
+Wallgraben-West;48.726;9.117;9
+#DE;Bavaria
+Wasserburg am Inn;48.053;12.223;124
+Waldkirchen;48.733;13.601;108
+Furth im Wald;49.310;12.842;95
+Waltenhofen;47.673;10.307;90
+Neunburg vorm Wald;49.348;12.386;82
+Waldsassen;50.002;12.304;75
+Waldmünchen;49.378;12.709;74
+Wallersdorf;48.738;12.747;67
+Waging am See;47.934;12.734;63
+Wassertrüdingen;49.043;10.599;62
+Neustadt an der Waldnaab;49.733;12.178;62
+Waakirchen;47.773;11.673;55
+Waldbüttelbrunn;49.788;9.847;51
+Wackersdorf;49.317;12.183;49
+Altenstadt an der Waldnaab;49.716;12.160;47
+Waldershof;49.981;12.063;46
+Wartenberg;48.406;11.989;45
+Waldaschaff;49.975;9.302;41
+Wasserburg;47.572;9.632;39
+Warngau;47.832;11.722;36
+Wasserlosen;50.095;10.030;35
+Wallerstein;48.887;10.476;35
+Wackersberg;47.733;11.550;35
+Wasserburg;48.441;10.269;32
+Waischenfeld;49.846;11.348;32
+Wallenfels;50.269;11.471;31
+Waigolshausen;49.964;10.120;29
+Wald;49.150;12.350;28
+Waldbrunn;49.759;9.804;26
+Walsdorf;49.867;10.783;25
+Warmensteinach;49.993;11.779;24
+Markt Wald;48.137;10.582;24
+Wartmannsroth;50.167;9.783;23
+Wang;48.495;11.936;23
+Wachenroth;49.752;10.713;22
+Waldthurn;49.672;12.329;22
+Kirchdorf im Wald;48.910;13.266;22
+Waidhofen;48.577;11.335;22
+Waal;47.997;10.778;22
+Waidhaus;49.642;12.495;21
+Walderbach;49.183;12.383;21
+Waffenbrunn;49.267;12.667;20
+Walpertskirchen;48.258;11.975;20
+Wallgau;47.517;11.283;14
+Wallerfing;48.684;12.880;14
+Waldstetten;48.348;10.294;13
+Walkertshofen;48.226;10.588;11
+Wald;47.972;10.301;10
+Buch am Wald;49.330;10.335;10
+Waltenhausen;48.190;10.365;7
+Wattendorf;50.033;11.126;7
+Walting;48.917;11.300;0
+Wald;47.723;10.558;0
+Neukirchen vorm Wald;48.683;13.383;0
+Aicha vorm Wald;48.676;13.295;0
+#DE;Brandenburg
+Waldstadt II;52.363;13.090;99
+Waldstadt I;52.369;13.099;54
+Waldsieversdorf;52.542;14.070;13
+Walsleben;52.938;12.664;8
+#DE;Hamburg
+Wandsbek;53.583;10.083;4114
+#DE;Hesse
+Wächtersbach;50.255;9.296;125
+Wald-Michelbach;49.570;8.832;117
+Waldeck;51.206;9.063;78
+Wabern;51.100;9.350;77
+Waldbrunn;50.519;8.108;58
+Waldems;50.250;8.333;58
+Walluf;50.040;8.155;57
+Waldkappel;51.145;9.877;50
+Wanfried;51.182;10.173;44
+Wallerstädten;49.904;8.451;27
+Wahnhausen;51.364;9.564;6
+#DE;Lower Saxony
+Wagenfeld;52.549;8.589;71
+Wathlingen;52.537;10.150;64
+Querum -  Wabenkamp;52.295;10.568;40
+Wahrenholz;52.616;10.600;38
+Warmsen;52.457;8.849;36
+Waggum;52.326;10.558;33
+Watenbüttel;52.306;10.466;25
+Walkenried;51.583;10.617;25
+Wanna;53.742;8.808;24
+Waldhausen;52.346;9.763;23
+Wasbüttel;52.413;10.594;19
+Waldheim;52.350;9.781;17
+Waake;51.556;10.057;14
+Walchum;52.927;7.283;13
+Wagenhoff;52.552;10.523;12
+Alt Wallmoden;52.019;10.303;11
+Nordseeheilbad Wangerooge;53.790;7.901;11
+Warberg;52.181;10.920;10
+Waddeweitz;52.996;10.959;9
+Warpe;52.743;9.106;8
+Wangelnstedt;51.867;9.683;7
+#DE;Mecklenburg-Vorpommern
+Warnemünde;54.177;12.084;84
+Warin;53.801;11.710;35
+Wackerow;53.677;12.981;14
+Wardow;53.931;12.408;11
+Warnow;53.786;11.881;11
+Wattmannshagen;53.779;12.413;11
+Hohen Wangelin;53.611;12.423;7
+Warsow;53.846;12.814;7
+Walkendorf;53.952;12.551;5
+Warlow;53.345;11.405;5
+Obere Warnow;53.524;11.888;0
+#DE;North Rhine-Westphalia
+Waldfeucht;51.066;5.988;93
+Wachtendonk;51.409;6.339;78
+Wahn-Heide;50.859;7.107;77
+Wambel;51.518;7.526;76
+Walheim - Hahn;50.707;6.178;53
+Wadersloh;51.733;8.250;51
+Wahlbach;50.757;8.059;20
+#DE;Rheinland-Pfalz
+Waldmohr;49.383;7.333;54
+Waldsee;49.395;8.440;54
+Waldfischbach-Burgalben;49.283;7.667;51
+Wachenheim;49.440;8.180;47
+Waldalgesheim;49.950;7.833;37
+Wackernheim;49.974;8.117;27
+Waldböckelheim;49.817;7.717;23
+Wasserliesch;49.707;6.539;23
+Waldrach;49.746;6.745;20
+Waldbreitbach;50.550;7.417;20
+Wallertheim;49.836;8.051;18
+Wattenheim;49.522;8.062;16
+Wallhausen;49.883;7.767;16
+Wallmerod;50.483;7.950;13
+Wallmenroth;50.800;7.833;13
+Wassenach;50.433;7.283;12
+Waxweiler;50.093;6.363;11
+Waldorf;50.483;7.233;9
+Waldweiler;49.617;6.800;9
+Wahlrod;50.650;7.717;9
+Walsdorf;50.283;6.717;9
+Wallhalben;49.317;7.521;9
+Waldlaubersheim;49.933;7.833;8
+Wallersheim;50.203;6.528;8
+Wahnwegen;49.485;7.376;7
+Wachenheim;49.637;8.165;6
+Wawern;49.650;6.550;6
+Wahlheim;49.718;8.106;6
+Wartenberg-Rohrbach;49.528;7.853;6
+Walsheim;49.237;8.127;6
+Berod bei Wallmerod;50.483;7.933;5
+Wallenborn;50.150;6.717;5
+Waldleiningen;49.396;7.884;5
+Watzerath;50.183;6.367;4
+Waldrohrbach;49.167;7.967;4
+Warmsroth;49.950;7.783;4
+Wallendorf;49.876;6.289;4
+Waldmühlen;50.583;8.067;4
+Waldhambach;49.167;7.983;4
+Wallscheid;50.100;6.883;4
+Wasenbach;50.317;7.967;4
+Walshausen;49.217;7.483;4
+Wawern;50.117;6.483;3
+Waldgrehweiler;49.667;7.733;3
+Walhausen;50.033;7.283;2
+Waigandshain;50.645;8.085;2
+Wahlenau;49.900;7.250;2
+Wahlbach;50.000;7.600;2
+Zehnhausen bei Wallmerod;50.476;7.924;2
+Walterschen;50.683;7.567;1
+Wagenhausen;50.150;6.983;1
+Waldhof-Falkenstein;49.967;6.183;0
+Waldesch;50.283;7.550;0
+#DE;Saarland
+Wallerfangen;49.327;6.711;97
+Ludweiler-Warndt;49.221;6.812;59
+#DE;Saxony
+Waldheim;51.073;13.020;90
+Waldenburg;50.877;12.599;46
+Wachau;51.162;13.907;46
+Waldkirchen;50.597;12.380;12
+Waldkirchen;50.766;13.108;12
+#DE;Saxony-Anhalt
+Wanzleben;52.061;11.441;54
+Klein Wanzleben;52.070;11.366;25
+Wallhausen;51.461;11.208;22
+Wansleben;51.460;11.751;19
+Wasserleben;51.921;10.757;15
+Wallwitz;51.580;11.929;11
+Wahlitz;52.104;11.779;10
+Wallendorf;51.360;12.075;10
+Walbeck;51.665;11.471;10
+Wartenburg;51.810;12.779;9
+Walbeck;52.279;11.065;8
+Wackersleben;52.070;11.018;8
+Walternienburg;51.967;11.939;5
+Wangen;51.270;11.546;5
+Waldau;51.064;11.934;5
+Wallstawe;52.797;11.021;5
+#DE;Schleswig-Holstein
+Wahlstedt;53.953;10.213;96
+Wankendorf;54.112;10.205;29
+Wattenbek;54.164;10.054;29
+Wangels;54.272;10.764;24
+Wanderup;54.683;9.333;23
+Wasbek;54.074;9.897;22
+Wacken;54.021;9.376;18
+Waabs;54.532;9.991;15
+Wallsbüll;54.776;9.237;9
+Warder;54.214;9.883;6
+Wahlstorf (Dorf);54.178;10.295;5
+Warnau;54.189;10.159;4
+Wapelfeld;54.084;9.604;3
+Warringholz;54.081;9.464;3
+Wangelau;53.450;10.550;2
+Wagersrott;54.665;9.795;2
+Walksfelde;53.633;10.575;2
+Wallen;54.285;9.270;0
+Wakendorf Zwei;53.785;10.084;0
+Wakendorf Eins;53.866;10.360;0
+#DE;State of Berlin
+Waidmannslust;52.607;13.320;111
+Wannsee;52.419;13.155;101
+Wartenberg;52.575;13.516;26
+#DE;Thuringia
+Waltershausen;50.898;10.558;114
+Wasungen;50.662;10.369;38
+Walldorf;50.617;10.383;23
+Walschleben;51.067;10.933;19
+Wandersleben;50.899;10.850;17
+Warza;51.000;10.683;8
+Wangenheim;51.020;10.624;7
+Wachstedt;51.300;10.250;6
+Wahns;50.633;10.300;5
+Wasserthaleben;51.250;10.883;5
+Wallbach;50.633;10.400;4
+Wahlhausen;51.294;9.977;4
+Waldeck;50.917;11.783;3
+Walpernhain;51.017;11.950;2
+Waltersdorf;50.833;11.750;2
+#DJ;Obock
+Waddi;12.354;42.926;35
+#EG;Cairo
+Masākin Shirkat Abū al Wafā lil Muqāwalāt wa al Istithmār al ‘Aqārī;30.033;31.296;26
+#ES;Castille and León
+Wamba;41.675;-4.917;4
+#FR;Grand Est
+Wasselonne;48.638;7.445;58
+La Wantzenau;48.658;7.831;58
+Wassy;48.498;4.948;34
+Warmeriville;49.352;4.219;21
+Vireux-Wallerand;50.082;4.730;20
+Walscheid;48.653;7.150;17
+Wattwiller;47.836;7.178;17
+Warcq;49.775;4.682;15
+Wangenbourg-Engenthal;48.628;7.305;13
+Waldighofen;47.550;7.315;12
+Walbourg;48.886;7.788;12
+Walbach;48.063;7.223;10
+Walheim;47.643;7.267;8
+Waldhambach;48.927;7.216;7
+Wangen;48.618;7.467;7
+Waldwisse;49.414;6.529;7
+Waltenheim-sur-Zorn;48.747;7.629;7
+Waldolwisheim;48.733;7.437;6
+Plaine-de-Walsch;48.690;7.116;5
+Walschbronn;49.149;7.481;5
+Waltenheim;47.658;7.426;5
+Wadelincourt;49.685;4.940;5
+#FR;Hauts-de-France
+Wattignies;50.586;3.044;148
+Wambrechies;50.683;3.048;87
+Wavrin;50.574;2.936;78
+Waziers;50.387;3.115;75
+Roost-Warendin;50.419;3.104;59
+Wallers;50.374;3.392;55
+Watten;50.837;2.213;30
+Wahagnies;50.487;3.034;27
+Walincourt-Selvigny;50.067;3.333;21
+Warhem;50.976;2.493;19
+Wavrechain-sous-Denain;50.332;3.413;18
+Warluis;49.389;2.142;12
+Wandignies-Hamage;50.396;3.314;12
+Wardrecques;50.711;2.345;11
+Wargnies-le-Grand;50.308;3.660;11
+Wassigny;50.013;3.600;10
+Wavignies;49.547;2.360;10
+Wailly;50.523;2.068;10
+Campagne-lès-Wardrecques;50.719;2.334;10
+Wallon-Cappel;50.727;2.474;9
+Wannehain;50.568;3.268;9
+Wailly-Beaucamp;50.411;1.726;8
+Wargnies-le-Petit;50.293;3.673;8
+Warloy-Baillon;50.010;2.522;7
+Wanquetin;50.276;2.614;7
+Wancourt;50.247;2.869;6
+Wasnes-au-Bac;50.271;3.260;5
+Monceau-Saint-Waast;50.170;3.853;5
+#FR;Normandy
+Saint-Wandrille-Rançon;49.527;0.765;12
+#GB;England
+Washwood Heath;52.501;-1.827;329
+Wavertree;53.398;-2.916;143
+Wantage;51.588;-1.426;131
+North Walsham;52.821;1.387;130
+West Watford;51.657;-0.417;128
+Wallingford;51.600;-1.125;116
+Wanstead;51.577;0.025;115
+Waltham Cross;51.686;-0.036;100
+Watton;52.567;0.833;99
+Warsop;53.214;-1.151;98
+Market Warsop;53.205;-1.153;90
+Water Eaton;51.987;-0.722;84
+Warlingham;51.310;-0.058;80
+Watton;53.933;-0.450;76
+Wareham;50.688;-2.111;76
+Wardle;53.650;-2.133;72
+Wadebridge;50.517;-4.836;66
+Waltham;53.517;-0.100;66
+Washingborough;53.224;-0.475;65
+Bishops Waltham;50.956;-1.215;63
+Wales;53.341;-1.282;60
+Waterbeach;52.266;0.191;58
+Great Wakering;51.552;0.804;54
+Wargrave;51.501;-0.866;42
+Waddington;53.167;-0.533;41
+Wadhurst;51.062;0.339;41
+Warboys;52.404;-0.079;38
+Watchet;51.182;-3.331;36
+Water Orton;52.516;-1.740;34
+Bourton on the Water;51.886;-1.755;33
+Virginia Water;51.403;-0.567;30
+Walton;53.223;-1.461;25
+Wateringbury;51.255;0.423;24
+Watton at Stone;51.858;-0.114;23
+Warton;54.147;-2.764;23
+Wanborough;51.543;-1.698;23
+Watlington;51.643;-1.004;22
+Walsden;53.694;-2.100;20
+Washington;50.905;-0.406;19
+Walton;53.449;-2.966;19
+Warton;53.750;-2.893;18
+Waddesdon;51.847;-0.921;18
+Walberton;50.845;-0.620;18
+Walkington;53.819;-0.490;18
+Wainfleet All Saints;53.106;0.236;17
+West Walton;52.698;0.174;17
+Walkern;51.919;-0.128;15
+Wattisham;52.125;0.939;15
+Warkworth;55.350;-1.617;13
+Heddon on the Wall;54.997;-1.794;13
+Great Waldingfield;52.055;0.774;13
+Warnham;51.091;-0.348;12
+Wadworth;53.467;-1.143;11
+Waddington;53.890;-2.415;10
+Waterloo;53.475;-3.030;10
+Warmley;51.460;-2.478;10
+Warborough;51.639;-1.137;10
+Over Wallop;51.146;-1.595;10
+Wawne;53.817;-0.348;10
+Walton upon Trent;52.759;-1.675;9
+North Waltham;51.212;-1.196;9
+Walgrave;52.340;-0.825;9
+Great Waltham;51.794;0.457;8
+Waltham on the Wolds;52.817;-0.808;8
+Walkeringham;53.426;-0.844;7
+Little Walsingham;52.895;0.874;6
+Wardington;52.114;-1.285;6
+Washford;51.161;-3.362;6
+Waddingham;53.453;-0.520;6
+Walton;52.478;-1.125;6
+Walcott;53.095;-0.313;6
+Chipping Warden;52.135;-1.273;5
+Waltham St Lawrence;51.485;-0.807;5
+Wansford;52.579;-0.420;5
+White Waltham;51.492;-0.772;3
+Waverton;53.167;-2.800;0
+Wavendon;52.025;-0.674;0
+Warrington;52.184;-0.688;0
+Warfield;51.442;-0.728;0
+Warden;54.983;-2.133;0
+Wandsworth;51.458;-0.208;0
+Walworth;54.567;-1.650;0
+Wall;55.000;-2.133;0
+Walford;51.883;-2.600;0
+Wacton;52.217;-2.567;0
+Walton;53.925;-1.327;0
+Walton;53.649;-1.466;0
+Shelsley Walsh;52.264;-2.409;0
+#GB;Northern Ireland
+Warrenpoint;54.101;-6.257;77
+Waringstown;54.434;-6.299;29
+#GB;Scotland
+Waterfoot;55.769;-4.284;13
+Walkerburn;55.623;-3.015;8
+Wallacestone;55.977;-3.734;7
+#GH;Western
+Wassa-Akropong;5.787;-2.084;0
+#GM;
+Bakau Wasulun;13.484;-16.669;43
+#GM;Central River
+Wassu;13.691;-14.879;14
+#GM;Upper River
+Walliba Kunda;13.367;-14.017;6
+#HK;Eastern District
+Wan Tsui Estate;22.261;114.237;95
+#HK;Kowloon City
+Grand Waterfront;22.319;114.194;44
+#HK;Southern District
+Wah Kwai;22.251;114.140;133
+Wah Kwai Estate;22.250;114.140;93
+South Wave Court;22.245;114.166;29
+#HK;Yau Tsim Mong District
+The Waterfront;22.305;114.163;40
+#HN;Gracias a Dios Department
+Wawina;15.417;-84.433;15
+Wasma;15.433;-84.400;10
+#ID;Bali
+Banjar Wangsian;-8.495;115.423;24
+Wanasari Baleran;-8.485;115.135;0
+Banjar Wates Tengah;-8.448;115.501;0
+Wanagiri;-8.410;115.056;0
+#ID;Banten
+Wanasalam;-6.803;105.911;0
+Warungbanten;-6.833;106.329;0
+Warunglame;-6.918;106.263;0
+Warungsugan;-6.593;105.978;0
+#ID;Central Java
+Wanareja;-7.333;108.688;0
+Watuagung;-7.594;109.115;0
+Watulumbung;-7.005;111.512;0
+Wanadadi;-7.533;108.822;0
+Krajan Waturoyo;-6.595;111.057;0
+Waru Selatan;-6.718;111.325;0
+Wantil;-6.974;111.323;0
+Warugunung;-6.708;111.457;0
+Waru;-6.889;111.492;0
+Wanutengah;-6.925;111.530;0
+Walahir;-7.255;108.784;0
+#ID;Central Papua
+Waghete;-4.039;136.275;0
+#ID;East Java
+Watulimo;-8.221;111.716;0
+Waru;-6.942;113.550;0
+Wajak;-8.102;112.731;0
+Wadungasri;-7.345;112.768;0
+Wadung;-8.045;112.592;0
+Waleran;-7.001;111.965;0
+Wates;-8.133;111.954;0
+Wanglu Kulon;-7.020;111.731;0
+Wanglu Wetan;-7.024;111.733;0
+Waru;-7.047;112.405;0
+Watangan;-7.015;112.484;0
+Wagir;-8.013;112.594;0
+Watudakon;-8.045;112.628;0
+Wates;-8.041;112.768;0
+Wajak;-8.109;111.915;0
+Wangi;-6.856;111.631;0
+Wadung;-6.814;111.985;0
+Wates;-8.254;112.376;0
+Wangun;-6.929;112.166;0
+Waru Lor;-6.883;112.454;0
+Watuguling;-6.919;112.453;0
+Wadeng;-6.966;112.514;0
+Watuagung;-8.252;111.517;0
+Wates;-8.163;111.677;0
+Watuagung;-8.197;111.716;0
+Wadi Kidul;-8.076;111.742;0
+Wakduwa’ Barat;-6.939;113.527;0
+Wakaf;-6.835;115.342;0
+#ID;East Kalimantan
+Waru;-1.389;116.615;0
+#ID;East Nusa Tenggara
+Watuapi;-8.612;121.420;0
+Waiwerang;-8.388;123.165;0
+Waigete;-8.613;122.420;0
+Waipukang;-8.321;123.464;0
+Waioti;-8.631;122.241;0
+Waimangura;-9.510;119.238;0
+Wailebe;-8.370;123.001;0
+Waikabubak;-9.648;119.389;0
+Waibalun;-8.345;122.954;0
+Wahang Dua;-10.095;120.028;0
+Watunggong;-8.542;120.673;0
+Wakaseko;-8.638;121.470;0
+Wate;-8.499;120.960;0
+Waepau;-8.806;120.226;0
+Waenenda;-8.454;120.636;0
+Waiholo;-9.518;119.084;0
+Watuweri;-8.784;120.471;0
+Waepitak;-8.550;120.250;0
+Wasogolo;-8.627;120.460;0
+Watugase;-8.731;121.186;0
+Watubura;-8.718;122.135;0
+Wailiang;-9.636;119.407;0
+Waimadaka;-9.708;119.411;0
+Watuka;-8.755;120.711;0
+Waekolong;-8.758;120.729;0
+Waerana;-8.782;120.715;0
+Watubuku;-8.605;122.743;0
+Waiha;-9.636;119.043;0
+Watulabara;-9.530;119.267;0
+Wailolung;-9.588;119.582;0
+Waihibar;-9.610;119.624;0
+Waikambila;-9.532;119.669;0
+Waelengga;-8.826;120.807;0
+Waling;-8.647;120.638;0
+Waewaso;-8.491;119.897;0
+Wangkung;-8.516;120.009;0
+Warekeo;-8.845;121.011;0
+Waturoka;-8.871;121.085;0
+Wagha;-8.868;121.159;0
+Waetuwa;-8.380;120.606;0
+Waso;-8.430;120.586;0
+Waipare;-8.637;122.279;0
+Watuliwung;-8.658;122.254;0
+Watublapi;-8.701;122.313;0
+Walakeri;-10.206;120.529;0
+Walakeri;-9.937;120.151;0
+Waebela;-8.943;120.973;0
+Waepana;-8.693;121.038;0
+Wangkung;-8.287;120.448;0
+Wairinding;-9.674;120.130;0
+Waduwala;-10.614;121.863;0
+Wahawaha;-8.165;124.540;0
+Watatuku;-8.212;124.560;0
+Wairiang;-8.192;123.819;0
+Wailolong;-8.256;123.660;0
+Watuwawer;-8.507;123.542;0
+Waiwejak;-8.498;123.523;0
+Watugolok;-8.438;123.473;0
+Watomean;-8.254;123.477;0
+Watowiti;-8.276;123.001;0
+Waitenepang;-8.271;123.111;0
+Waiwadan;-8.276;123.093;0
+Watoone;-8.302;123.263;0
+Waipapan Satu;-8.388;123.169;0
+Wainira;-8.300;123.195;0
+Waibereno;-8.306;123.142;0
+Wakapuken;-8.343;123.206;0
+Watodei;-8.338;123.098;0
+Wayangona;-8.355;123.070;0
+Waiwukak;-8.407;123.065;0
+Watoona;-8.479;123.090;0
+Wailolong;-8.316;122.927;0
+Watotenga;-8.287;122.947;0
+Waimana Satu;-8.250;122.980;0
+Waiklibang;-8.175;122.895;0
+Wanga;-9.755;120.584;0
+#ID;Maluku
+Wahai;-2.795;129.538;0
+Waipia;-3.188;128.903;0
+#ID;Papua
+Waren;-2.264;136.334;0
+Wardo;-1.062;135.842;0
+Waris;-3.117;140.883;0
+#ID;South Sulawesi
+Watansoppeng;-4.352;119.884;0
+Walenrang;-2.842;120.122;0
+#ID;Southeast Sulawesi
+Wanci;-5.327;123.539;0
+Pasar Wajo;-5.496;122.845;0
+#ID;Southwest Papua
+Wanurian;-1.246;131.566;0
+Waigama;-1.836;129.832;0
+#ID;West Java
+Warungpeuteuy;-7.377;108.047;0
+Warudoyong;-7.126;108.221;0
+Wanasari;-7.407;106.976;0
+Wangunjaya;-7.401;107.330;0
+Warungawi;-7.190;107.027;0
+Wangun;-7.031;107.093;0
+Warungtanjung;-7.168;107.894;0
+Wanakerta;-7.104;107.987;0
+Wakap;-7.524;108.084;0
+Wangunsari;-7.541;108.046;0
+Wage Cibahayu;-7.121;108.111;0
+Wargakerta;-7.384;108.150;0
+Warungsimpang;-7.013;107.141;0
+Walagar;-7.074;107.196;0
+Warungjarak;-7.263;108.374;0
+Walahir;-7.280;108.255;0
+Warung Kulon;-7.316;108.300;0
+Warung Wetan;-7.317;108.307;0
+Walagar;-7.353;108.289;0
+Wangkelang;-7.047;108.339;0
+Walahir;-7.447;108.440;0
+Warungbuah;-7.386;108.504;0
+Walahar;-7.039;108.609;0
+#ID;West Nusa Tenggara
+Waworada;-8.700;118.799;0
+Wadusari;-8.574;118.908;0
+Waworada;-8.670;118.688;0
+#ID;West Papua
+Warganusa Satu;-2.764;133.639;0
+Warmare;-1.114;133.936;0
+Wasior;-2.642;134.488;0
+#ID;Yogyakarta
+Wates;-7.857;110.157;0
+#IE;Leinster
+Walkinstown;53.330;-6.340;68
+#IE;Munster
+Watergrasshill;52.011;-8.344;13
+#IL;Central District
+Sde Warburg;32.204;34.907;13
+#IL;Southern District
+Kfar Warburg;31.719;34.724;12
+#IN;Chhattisgarh
+Wādrupnagar;23.766;83.206;60
+#IN;Gujarat
+Waghāi;20.770;73.501;67
+#IN;Jammu and Kashmir
+Wail;34.271;74.804;83
+Watargām;34.319;74.374;70
+Takan Wari Pora;34.159;74.711;19
+#IN;Maharashtra
+Wadgaon;18.739;73.639;146
+Wājegaon;19.144;77.346;98
+Walni;21.323;79.087;94
+Wāghoda;21.373;78.935;76
+Wardhāmna;21.127;78.950;61
+Wadi Ratnagiri;16.801;74.180;47
+Wadgaon Tejan;20.052;76.511;25
+Walhur;20.056;76.483;20
+Wadgaon Sarhad;19.904;76.482;11
+#IN;Manipur
+Wangoi;24.675;93.900;149
+Wāngjing;24.589;94.064;81
+#IN;Tamil Nadu
+Wālājābād;12.790;79.824;147
+#IT;Lombardy
+Washington;45.461;9.156;271
+#JM;Saint Catherine Parish
+Bog Walk;18.102;-77.005;129
+#JM;Trelawny Parish
+Wakefield;18.412;-77.722;28
+#JO;Irbid
+Waqqāş;32.542;35.605;57
+#JO;Ma’an
+Wādī Mūsá;30.321;35.479;140
+#JP;Chiba
+Wada;35.037;140.016;77
+#JP;Gifu
+Wanouchi;35.285;136.637;97
+#JP;Hokkaido
+Wassamu;44.021;142.418;36
+#JP;Kagoshima
+Wadomari;27.383;128.650;69
+#JP;Kochi
+Wajiki;33.522;133.811;37
+#JP;Kumamoto
+Wakasu;32.603;130.643;111
+#JP;Nagano
+Wada;36.613;137.992;22
+#JP;Okayama
+Wake;34.812;134.143;142
+#JP;Saitama
+Wado;36.040;139.704;15
+#JP;Tokyo
+Wakabayashi;35.646;139.659;197
+Waseda-tsurumakichō;35.707;139.725;56
+#JP;Tottori
+Wakasa;35.333;134.400;32
+#JP;Wakayama
+Wasa;33.896;135.208;92
+#JP;Yamaguchi
+Waki;34.200;132.217;60
+#KE;Machakos County
+Wamunyu;-1.410;37.564;22
+#KE;Samburu County
+Wamba;0.980;37.323;46
+#KW;Al Aḩmadī
+Al Wafrah;28.639;47.931;100
+#KY;
+North Ward;19.284;-81.271;104
+Water Ground;19.376;-81.400;39
+Watering Place;19.737;-79.778;12
+#LK;Southern Province
+Wanduruppa;6.111;81.019;20
+#LK;Uva Province
+Wattegama;6.799;81.481;80
+#LU;Diekirch
+Warken;49.859;6.084;16
+#LU;Echternach
+Waldbillig;49.796;6.284;4
+#LU;Grevenmacher
+Wasserbillig;49.715;6.499;35
+#LU;Luxembourg
+Walferdange;49.663;6.132;78
+#LU;Redange
+Wahl;49.837;5.906;2
+#LU;Remich
+Waldbredimus;49.557;6.288;4
+#LY;Al Jabal al Akhdar
+Wardāmah;32.797;21.791;111
+#LY;Al Jufrah
+Waddān;29.161;16.139;102
+#LY;Nalut
+Wāzin;31.942;10.665;47
+#MM;Rakhine
+No (1) Ward;18.467;94.361;20
+#MM;Yangon
+War Net Kone;17.130;96.269;97
+Ward 1;16.913;96.189;94
+Ward 5;16.893;96.200;82
+Nyaung Waing;16.667;96.323;80
+War Ba Lauk Thauk;16.517;96.171;40
+Ward 3;16.905;96.200;39
+Ward 4;16.898;96.197;37
+Ward 2;16.892;96.206;34
+Wazu;16.788;96.191;29
+Wa Thin Kha;16.498;95.905;23
+War Yon Sun;17.085;96.340;23
+Gyaung Waing Gyi;16.785;96.093;23
+Wa Gauk Taw;16.431;95.952;17
+Ah Waing West;17.006;96.253;16
+#MR;Gorgol
+Wali Djantang;15.333;-12.875;77
+#MX;San Luis Potosí
+Estación Wadley;23.612;-100.989;6
+#MX;Sinaloa
+El Walamo;23.141;-106.246;31
+#MY;Johor
+Kemajuan Tanah Simpang Waha;1.762;104.074;16
+#MY;Kedah
+Kampong Wang Tepus;6.250;100.483;19
+#MY;Kelantan
+Kampung Wakaf Stan;6.080;102.290;58
+Kampung Wakaf Sku;6.116;102.242;11
+#MY;Sabah
+Wallace Bay;4.255;117.668;30
+#MY;Selangor
+Kota Warisan;2.824;101.694;40
+#NA;Karas Region
+Warmbad;-28.446;18.736;67
+#NC;North Province
+Wala;-19.712;163.647;9
+#NG;Bauchi
+Warji;11.178;9.752;0
+#NG;Benue State
+Wannune;7.564;8.885;0
+#NG;Kano State
+Tudun Wada;11.248;8.401;0
+#NG;Katsina State
+Wagini;12.688;7.196;100
+#NG;Kebbi
+Wasagu;11.376;5.795;82
+Wara;10.229;4.624;0
+#NG;Niger State
+Wawa;9.903;4.408;102
+#NG;Plateau State
+Wase;9.094;9.956;0
+#NG;Sokoto
+Wamako;13.031;5.104;0
+#NI;North Caribbean Coast
+Waslala;13.335;-85.370;65
+Waspán;14.742;-83.972;64
+#NL;Friesland
+Warga;53.151;5.844;16
+Wâlterswâld;53.300;6.033;10
+Warten;53.150;5.900;8
+Warns;52.883;5.402;8
+Waskemeer;53.057;6.280;6
+#NL;Gelderland
+Warnsveld;52.138;6.231;92
+Wapenveld;52.429;6.074;40
+Waardenburg;51.833;5.257;17
+Wadenoijen;51.874;5.372;7
+Warken;52.140;6.268;7
+#NL;Groningen
+Warffum;53.392;6.558;20
+Wagenborgen;53.256;6.933;17
+#NL;Limburg
+Waubach;50.918;6.050;29
+Wanssum;51.536;6.076;19
+#NL;North Brabant
+Waalre;51.387;5.444;64
+Waspik;51.687;4.944;51
+Wanroij;51.657;5.818;23
+Wagenberg;51.665;4.749;19
+Waterdonken;51.610;4.805;11
+Walsberg;51.474;5.802;10
+#NL;North Holland
+Warmenhuizen;52.722;4.737;65
+Broek in Waterland;52.434;4.996;32
+Waterakkers;52.504;4.656;28
+Waarland;52.727;4.832;27
+Waterloopleinbuurt;52.368;4.902;9
+Warder;52.565;5.026;8
+Watergang;52.438;4.951;6
+#NL;South Holland
+Warmond;52.197;4.503;43
+Waarder;52.061;4.821;13
+#NL;Zeeland
+Waarde;51.417;4.068;11
+#NZ;Auckland
+Waiuku;-37.248;174.735;99
+Wattle Downs;-37.038;174.890;98
+Warkworth;-36.400;174.667;70
+Wairau Valley;-36.772;174.741;40
+Waterview;-36.878;174.690;39
+Waima;-36.938;174.630;27
+Waiatarua;-36.933;174.583;24
+Waitakere;-36.851;174.545;18
+Waimauku;-36.750;174.500;13
+#NZ;Bay of Plenty
+Waihi Beach;-37.400;175.933;27
+Waimana;-38.150;177.083;7
+#NZ;Canterbury
+Waltham;-43.548;172.652;43
+Waimate;-44.728;171.050;36
+Wainoni;-43.508;172.680;29
+Watlington;-44.398;171.230;24
+Waimataitai;-44.379;171.240;22
+Waimairi Beach;-43.478;172.720;13
+Washdyke;-44.350;171.233;12
+Waikuku Beach;-43.283;172.717;11
+#NZ;Chatham Islands
+Waitangi;-43.954;-176.560;1
+#NZ;Gisborne
+Wainui;-38.689;178.070;17
+#NZ;Hawke's Bay Region
+Wairoa;-39.038;177.420;49
+Wairoa;-39.033;177.367;43
+#NZ;Manawatu-Wanganui
+Waiouru;-39.478;175.668;8
+#NZ;Marlborough
+Wairau Valley;-41.567;173.533;22
+Waikawa;-41.267;174.050;17
+#NZ;Nelson Region
+Washington Valley;-41.271;173.270;31
+#NZ;Northland
+Waimate North;-35.317;173.883;28
+Waipu;-35.983;174.450;14
+Waitangi;-35.270;174.081;8
+#NZ;Otago
+Wanaka;-44.700;169.150;132
+Wakari;-45.848;170.480;44
+Waverley;-45.882;170.539;28
+Waikouaiti;-45.588;170.650;13
+Waitati;-45.750;170.567;5
+#NZ;Southland
+Waikiwi;-46.383;168.333;25
+Wallacetown;-46.333;168.283;6
+#NZ;Taranaki Region
+Waitara;-39.002;174.238;77
+Waverley;-39.767;174.633;8
+#NZ;Tasman District
+Wakefield;-41.400;173.050;27
+#NZ;Waikato Region
+Waihi;-37.383;175.833;46
+Waharoa;-37.767;175.767;15
+Waitoa;-37.617;175.633;12
+Port Waikato;-37.390;174.728;8
+Wairakei;-38.633;176.100;5
+#NZ;Wellington Region
+Waikanae;-40.883;175.067;136
+Waterloo;-41.215;174.926;60
+Waiwhetu;-41.218;174.910;49
+Waitangirua;-41.118;174.880;46
+Wadestown;-41.267;174.767;37
+Wallaceville;-41.133;175.050;26
+Waipawa;-41.412;175.515;19
+#NZ;West Coast
+Waikowhai;-43.450;169.883;56
+#OM;Al Buraimi
+Al Wadan;23.624;55.563;10
+#PG;Bougainville
+Wakunai;-5.870;155.210;6
+#PG;Enga Province
+Wabag;-5.491;143.722;40
+#PG;Morobe Province
+Wau;-7.342;146.724;146
+#PH;Autonomous Region in Muslim Mindanao
+Wawaylan Calocan;7.994;124.303;26
+#PH;Calabarzon
+Wawa;13.740;121.053;44
+Wawa;14.302;121.460;29
+#PH;Davao Region
+Wañgan;7.160;125.445;76
+#PH;Mimaropa
+Wawa;13.463;120.744;49
+#PH;Western Visayas
+New Washington;11.651;122.432;57
+Brgy. Mabilo, New Washington;11.678;122.407;24
+#PK;Khyber Pakhtunkhwa
+Kakad Wari Dir Upper;34.998;72.073;30
+Wana;32.299;69.573;22
+#PK;Punjab
+Wah Cantt;33.771;72.751;4007
+Ladhewala Waraich;32.157;74.116;398
+Dinan Bashnoian Wala;29.766;73.266;75
+Dajjal wala;30.779;70.885;10
+#PK;Sindh
+Bozdar Wada;27.183;68.636;92
+#PL;Greater Poland
+Wapno;52.908;17.475;17
+Nowe Miasto nad Wartą;52.090;17.411;15
+#PL;Kujawsko-Pomorskie
+Wąbrzeźno;53.280;18.948;139
+Warlubie;53.588;18.634;20
+Waganiec;52.801;18.876;13
+Wąpielsk;53.138;19.278;8
+#PL;Lesser Poland
+Wawrzeńczyce;50.110;20.316;30
+Waksmund;49.482;20.076;23
+Jodłówka-Wałki;50.050;21.133;11
+#PL;Lower Silesia
+Wąsosz;51.562;16.691;28
+Walim;50.697;16.445;28
+Warta Bolesławiecka;51.232;15.668;8
+Wądroże Wielkie;51.117;16.332;6
+#PL;Lublin
+Wąwolnica;51.295;22.147;10
+#PL;Lubusz
+Wawrów;52.748;15.297;12
+#PL;Mazovia
+Warka;51.784;21.191;110
+Wąsewo;52.874;21.673;8
+#PL;Opole Voivodeship
+Walce;50.373;18.004;21
+#PL;Podlasie
+Wasilków;53.199;23.208;94
+Wąsosz;53.522;22.319;16
+#PL;Pomerania
+Wielkie Walichnowy;53.917;18.852;6
+#PL;Silesia
+Wapienica;49.817;18.983;105
+#PL;Subcarpathia
+Wadowice Górne;50.263;21.302;11
+#PL;West Pomerania
+Nowe Warpno;53.723;14.290;12
+Warnice;53.254;14.994;7
+#PL;Łódź Voivodeship
+Warta;51.710;18.625;34
+Świnice Warckie;52.041;18.918;15
+Walichnowy;51.296;18.381;11
+Wartkowice;51.976;19.002;7
+#PL;Świętokrzyskie
+Wąchock;51.074;21.012;27
+Waśniów;50.899;21.223;5
+#PS;Gaza Strip
+Wādī as Salqā;31.387;34.358;46
+#PS;West Bank
+Wadi al-Joz;31.790;35.237;130
+Wādī Raḩḩāl;31.665;35.167;14
+Wādī Fūkīn;31.707;35.104;12
+Bayt Wazan;32.231;35.216;10
+Wādī an Nīş;31.654;35.162;8
+Wādī ash Shājinah;31.471;35.032;7
+#SA;Jazan Region
+Wādī Rāzān;17.472;42.841;0
+Wasā‘;17.478;42.901;0
+#SA;Najran Region
+Al Wadī‘ah;17.058;47.089;84
+#SD;Al Jazirah
+Wad Rāwah;15.160;33.140;103
+#SD;Kassala
+Wagar;16.152;36.203;120
+#SD;White Nile
+Wad az Zāki;14.462;32.206;93
+#SN;Matam
+Waoundé;15.264;-12.868;78
+#SN;Sédhiou
+Madina Wandifa;13.058;-15.643;122
+#SN;Thies
+Warang;14.373;-16.944;35
+#SO;Bakool
+Waajid;3.810;43.246;67
+#SR;Nickerie District
+Wageningen;5.760;-56.665;29
+#SY;Al-Hasakah
+Bi’r al Ḩulw al Wardīyah;36.697;41.035;0
+#SY;Hama
+Wādī al ‘Uyūn;35.001;36.187;0
+#SY;Rif-dimashq
+‘Assāl al Ward;33.865;36.414;0
+#SY;Tartus
+Ḩammām Wāşil;35.074;36.087;0
+#TH;Bangkok
+Wat Tha Phra;13.735;100.476;531
+Wat Arun;13.741;100.488;141
+#TH;Chai Nat
+Wat Sing;15.260;100.040;0
+#TH;Chiang Mai
+Ban Mae Waen;19.314;99.188;55
+Mae Wang;18.616;98.773;0
+#TH;Kanchanaburi
+Ban Wang Khun Knachen;14.467;99.083;9
+#TH;Khon Kaen
+Waeng Yai;15.955;102.547;0
+Waeng Noi;15.803;102.416;0
+#TH;Lampang
+Wang Nuea;19.147;99.619;0
+#TH;Maha Sarakham
+Wapi Pathum;15.845;103.377;102
+#TH;Mukdahan
+Wan Yai;16.722;104.741;0
+#TH;Nakhon Phanom
+Wang Yang;17.058;104.453;0
+#TH;Nakhon Ratchasima
+Wang Nam Khiao;14.418;101.861;0
+#TH;Nan
+Tha Wang Pha;19.122;100.811;0
+#TH;Narathiwat
+Waeng;5.928;101.884;0
+#TH;Nong Bua Lamphu
+Na Wang;17.324;102.078;0
+#TH;Phetchabun
+Wang Pong;16.341;100.793;0
+#TH;Phichit
+Wang Sai Phun;16.389;100.538;89
+Wachira Barami;16.523;100.145;0
+#TH;Phitsanulok
+Wat Bot;16.981;100.332;0
+Wang Thong;16.825;100.429;0
+#TH;Phrae
+Wang Chin;17.880;99.611;0
+#TH;Ratchaburi
+Wat Phleng;13.454;99.886;0
+#TH;Rayong
+Wang Chan;12.936;101.523;0
+#TH;Roi Et
+Chai Wari;16.328;103.770;137
+Waeng;16.300;103.978;133
+#TH;Sa Kaeo
+Watthana Nakhon;13.743;102.318;0
+Wang Sombun;13.362;102.191;0
+#TH;Sakon Nakhon
+Wanon Niwat;17.634;103.752;0
+#TH;Saraburi
+Wang Muang;14.842;101.125;0
+#TH;Si Sa Ket
+Wang Hin;14.948;104.231;0
+#TH;Tak
+Ban Wang Man;17.206;99.091;18
+Wang Chao;16.674;99.269;0
+#TH;Trang
+Wang Wiset;7.736;99.399;0
+#TH;Udon Thani
+Wang Sam Mo;16.953;103.436;0
+#TH;Yasothon
+Kho Wang;15.370;104.352;0
+#TN;Gabès Governorate
+Wadhraf;33.983;9.970;99
+#TN;Jendouba Governorate
+Wadi Maliz;36.468;8.550;24
+#UG;Western Region
+Wanseko;2.178;31.382;136
+#US;Alabama
+Warrior;33.814;-86.809;32
+Wadley;33.123;-85.570;7
+Walnut Grove;34.066;-86.306;7
+Washington Street Courthouse Annex;34.803;-86.973;0
+#US;Alaska
+Wasilla;61.581;-149.441;93
+Wainwright;70.637;-160.038;6
+#US;Arizona
+Walnut Creek;35.131;-114.127;6
+#US;Arkansas
+Warren;33.613;-92.065;58
+Ward;35.030;-91.950;47
+Walnut Ridge;36.068;-90.956;47
+Waldron;34.898;-94.091;34
+Waldo;33.352;-93.296;13
+#US;California
+Waterford;37.641;-120.760;88
+Walnut Village;33.710;-117.797;77
+Waldon;37.926;-122.056;54
+Walnut Grove;38.242;-121.512;15
+Walker;38.515;-119.477;7
+Waterloo;38.035;-121.187;6
+#US;Colorado
+Walsenburg;37.624;-104.780;29
+Walden;40.732;-106.284;6
+Walsh;37.386;-102.278;5
+#US;Connecticut
+Wallingford Center;41.450;-72.819;182
+Watertown;41.606;-73.118;36
+Washington;41.631;-73.311;35
+Central Waterford;41.345;-72.129;29
+Wauregan;41.744;-71.909;12
+#US;District of Columbia
+The Parks At Walter Reed;38.974;-77.030;83
+Georgia Avenue / Walter Reed;38.983;-77.026;80
+#US;Florida
+Warrington;30.384;-87.275;145
+North Weeki Wachee;28.550;-82.559;85
+Wahneta;27.953;-81.727;51
+Warm Mineral Springs;27.060;-82.260;51
+Wauchula;27.547;-81.811;49
+Lochmoor Waterway Estates;26.644;-81.910;42
+Island Walk;26.251;-81.711;30
+Watertown;30.192;-82.615;28
+Wabasso Beach;27.765;-80.399;19
+Wallace;30.677;-87.180;18
+Verona Walk;26.084;-81.680;18
+Washington Park;26.133;-80.181;17
+Weeki Wachee Gardens;28.534;-82.630;11
+Waldo;29.790;-82.167;10
+Waverly;27.979;-81.614;8
+Wabasso;27.748;-80.436;6
+#US;Georgia
+Waycross;31.214;-82.356;141
+Waynesboro;33.090;-82.016;57
+Washington;33.737;-82.739;40
+Walthourville;31.774;-81.633;40
+Watkinsville;33.863;-83.409;29
+West Warrenton;33.412;-82.675;23
+Wadley;32.867;-82.404;20
+Warrenton;33.407;-82.662;18
+Walnut Grove;33.743;-83.852;14
+Waverly Hall;32.683;-84.738;8
+Waleska;34.316;-84.552;8
+Waco;33.703;-85.183;5
+#US;Hawaii
+Waiau-Pacific Palisades;21.400;-157.954;476
+Waimalu;21.390;-157.939;137
+Waianae;21.438;-158.186;132
+Waipio;21.418;-157.999;117
+Waimea;20.023;-155.673;92
+Waihee-Waiehu;20.930;-156.505;88
+Kekaha-Waimea;21.972;-159.693;60
+Wailea;20.690;-156.442;59
+Wailea-Makena;20.663;-156.427;57
+Waipi‘o Acres;21.465;-158.013;55
+Waimanalo;21.346;-157.724;55
+Wailua Homesteads;22.072;-159.377;52
+Waikoloa;19.939;-155.789;48
+Waimānalo Beach;21.334;-157.700;45
+Waialae Iki;21.284;-157.766;42
+Ward Village;21.293;-157.852;39
+Waialae - Kahala;21.270;-157.784;39
+Waialua;21.577;-158.132;39
+Waialua;21.100;-156.761;38
+Waiʻalae Nui-Country Club;21.273;-157.780;34
+Waikapū;20.858;-156.507;30
+Lower Waiau;21.396;-157.965;29
+Waialae Nui Ridge-Ainakoa;21.281;-157.780;28
+Wailupe;21.276;-157.757;27
+Wailua;22.053;-159.338;23
+Wailua;20.849;-156.136;22
+Waimea;21.957;-159.669;19
+Wainaku;19.745;-155.095;12
+Waikane;21.496;-157.852;8
+#US;Idaho
+Wallace;47.474;-115.928;8
+#US;Illinois
+Wauconda;42.259;-88.139;138
+Warrenville;41.818;-88.173;133
+Waterloo;38.336;-90.150;102
+Watseka;40.776;-87.736;51
+Washington Park;38.635;-90.093;40
+Wadsworth;42.429;-87.924;37
+Wayne;41.951;-88.242;24
+Warsaw;40.359;-91.435;16
+Waterman;41.772;-88.774;15
+Warren;42.496;-89.990;14
+Walnut;41.557;-89.593;14
+Waverly;39.592;-89.953;13
+Warrensburg;39.933;-89.062;12
+Wamac;38.509;-89.141;11
+Washburn;40.919;-89.291;11
+Wayne City;38.345;-88.588;10
+Wataga;41.025;-90.280;8
+Watson;39.025;-88.570;7
+Wapella;40.220;-88.962;5
+#US;Indiana
+Warsaw;41.238;-85.853;145
+Washington;38.659;-87.173;121
+Wabash;40.798;-85.821;104
+Walkerton;41.467;-86.483;23
+Waterloo;41.432;-85.020;22
+Waterloo;39.563;-86.197;22
+Wakarusa;41.536;-86.021;18
+Warren Park;39.782;-86.050;15
+Warren;40.683;-85.427;12
+Wanatah;41.431;-86.898;10
+Walton;40.661;-86.242;10
+Waynetown;40.088;-87.060;10
+Waldron;39.454;-85.667;8
+New Washington;38.563;-85.540;6
+#US;Iowa
+Waverly;42.726;-92.475;101
+Washington;41.299;-91.693;74
+Waukon;43.269;-91.476;37
+Wapello;41.181;-91.185;20
+Walcott;41.585;-90.772;16
+Walford;41.878;-91.835;15
+Wayland;41.147;-91.661;10
+Washburn;42.412;-92.267;9
+Wall Lake;42.271;-95.093;8
+Walker;42.287;-91.781;8
+Walnut;41.477;-95.222;8
+#US;Kansas
+Wamego;39.202;-96.305;46
+WaKeeney;39.025;-99.880;18
+Wathena;39.759;-94.950;13
+Washington;39.818;-97.051;11
+Wakefield;39.213;-97.006;10
+Waterville;39.691;-96.748;7
+Waverly;38.394;-95.603;6
+#US;Kentucky
+Mount Washington;38.050;-85.546;140
+Walton;38.876;-84.610;39
+Warsaw;38.783;-84.902;17
+Watterson Park;38.192;-85.683;10
+South Wallins;36.815;-83.411;9
+Old Washington;38.616;-83.809;8
+#US;Louisiana
+Waggaman;29.919;-90.211;100
+Walker;30.488;-90.861;63
+Watson;30.576;-90.953;10
+Washington;30.616;-92.057;10
+Fifth Ward;31.130;-92.173;8
+Wallace Ridge;31.710;-91.827;7
+Wallace;30.043;-90.667;7
+Waterproof;31.805;-91.383;6
+#US;Maine
+Waterboro;43.536;-70.715;75
+Warren;44.120;-69.240;39
+Washington;44.274;-69.367;14
+Waldoboro;44.095;-69.376;12
+Wayne;44.349;-70.066;12
+Washburn;46.790;-68.158;10
+Waldo;44.513;-69.076;8
+Wallagrass;47.129;-68.597;6
+#US;Maryland
+Walker Mill;38.875;-76.888;113
+Waltherson;39.346;-76.563;62
+Walkersville;39.486;-77.352;60
+Washington Village/Pigtown;39.282;-76.632;48
+Mount Washington;39.364;-76.673;41
+Better Waverly;39.324;-76.605;26
+Waverly;39.328;-76.606;24
+Washington Hill;39.292;-76.595;24
+Walbrook;39.309;-76.671;22
+Lake Walker;39.370;-76.604;19
+Wakefield;39.313;-76.698;17
+Moravia-Walther;39.340;-76.565;10
+Washington Grove;39.140;-77.175;6
+#US;Massachusetts
+Wayland;42.363;-71.361;132
+Ware;42.260;-72.240;62
+Walpole;42.142;-71.249;59
+Watertown Square;42.365;-71.185;53
+Wareham Center;41.767;-70.726;29
+West Wareham;41.790;-70.760;21
+Wales;42.070;-72.222;18
+Warren;42.213;-72.191;14
+Warwick;42.682;-72.339;8
+Washington;42.366;-73.116;6
+#US;Michigan
+Walled Lake;42.538;-83.481;71
+Wayland;42.674;-85.645;42
+Wakefield;46.475;-89.940;17
+Watervliet;42.187;-86.261;17
+Wacousta;42.828;-84.701;14
+Waldron;41.728;-84.419;5
+#US;Minnesota
+Waconia;44.851;-93.787;120
+Waseca;44.078;-93.507;92
+Waite Park;45.557;-94.224;75
+Wayzata;44.974;-93.507;46
+Watertown;44.964;-93.847;43
+Wadena;46.442;-95.136;42
+Wabasha;44.384;-92.033;25
+Waterville;44.219;-93.568;18
+Warroad;48.905;-95.314;18
+Warren;48.197;-96.773;16
+Waverly;45.067;-93.966;14
+Wanamingo;44.304;-92.790;11
+Watkins;45.315;-94.409;9
+Walker;47.101;-94.587;9
+Walnut Grove;44.223;-95.469;8
+Wabasso;44.402;-95.256;7
+Warsaw;44.249;-93.394;6
+#US;Mississippi
+Waveland;30.287;-89.376;64
+Waynesboro;31.675;-88.646;50
+Water Valley;34.151;-89.631;34
+Walnut Grove;32.590;-89.458;16
+Walls;34.958;-90.153;13
+Wade;30.642;-88.570;11
+Walnut;34.946;-88.900;8
+Walnut;34.149;-90.399;8
+Walthall;33.607;-89.277;1
+#US;Missouri
+Washington;38.558;-91.012;140
+Warrenton;38.811;-91.142;81
+Waynesville;37.829;-92.201;54
+Warsaw;38.243;-93.382;21
+Warson Woods;38.607;-90.383;20
+Wardsville;38.489;-92.174;15
+Lake Waukomis;39.232;-94.638;9
+Waverly;39.209;-93.518;8
+Walnut Grove;37.411;-93.550;8
+Wayland;40.394;-91.583;5
+#US;Montana
+Warm Springs;46.181;-112.785;30
+Walkerville;46.034;-112.536;7
+#US;Nebraska
+Wayne;42.231;-97.018;56
+Wahoo;41.211;-96.620;45
+Waverly;40.917;-96.528;37
+Wakefield;42.269;-96.865;14
+Weeping Water;40.870;-96.141;11
+Waterloo;41.287;-96.286;10
+Walthill;42.148;-96.488;8
+Wausa;42.499;-97.542;6
+Wauneta;40.418;-101.371;6
+#US;Nevada
+Wadsworth;39.634;-119.285;8
+#US;New Hampshire
+Wakefield;43.568;-71.030;47
+Washington;43.176;-72.097;10
+Warren;43.923;-71.892;9
+North Walpole;43.139;-72.448;8
+Walpole;43.080;-72.426;6
+Waterville Valley;43.950;-71.500;5
+#US;New Jersey
+Wanaque;41.038;-74.294;118
+Wallington;40.853;-74.114;117
+Waldwick;41.011;-74.118;101
+Washington;40.758;-74.979;65
+Watchung;40.638;-74.451;59
+Wanamassa;40.232;-74.025;45
+Waretown;39.792;-74.195;16
+#US;New Mexico
+Waterflow;36.760;-108.482;17
+#US;New York
+Washington Heights;40.850;-73.935;1526
+Wakefield;40.898;-73.852;522
+Wawarsing;41.759;-74.357;129
+North Wantagh;40.696;-73.512;120
+Watervliet;42.730;-73.701;102
+Wading River;40.950;-72.843;77
+Walden;41.561;-74.188;68
+Warwick;41.256;-74.360;68
+Washingtonville;41.428;-74.166;58
+Wappingers Falls;41.596;-73.911;56
+Waterloo;42.905;-76.863;50
+Waverly;42.010;-76.527;43
+Warsaw;42.740;-78.133;34
+Port Washington North;40.845;-73.702;32
+Wanakah;42.746;-78.903;32
+Warrensburg;43.497;-73.776;31
+Walton;42.170;-75.129;29
+Walton Park;41.310;-74.229;27
+Watchtower;41.638;-74.260;24
+Wallkill;41.606;-74.184;23
+Waterford;42.793;-73.681;20
+Watkins Glen;42.381;-76.873;19
+Wayland;42.568;-77.590;18
+Washington Heights;41.470;-74.416;17
+Fort Wadsworth;40.601;-74.057;17
+Water Mill;40.920;-72.343;16
+Waterville;42.931;-75.380;16
+Washington Mills;43.050;-75.273;12
+Waddington;44.864;-75.204;10
+Walker Valley;41.634;-74.378;9
+Wainscott;40.937;-72.243;6
+Wampsville;43.075;-75.707;5
+#US;North Carolina
+Waxhaw;34.925;-80.743;135
+Waynesville;35.489;-82.989;98
+Washington;35.547;-77.052;98
+Wadesboro;34.968;-80.077;56
+Walkertown;36.175;-80.153;50
+Walkertown;35.286;-78.814;43
+Wallace;34.736;-77.995;40
+Warsaw;34.999;-78.091;32
+Wallburg;36.010;-80.139;31
+Wanchese;35.843;-75.639;16
+Lake Waccamaw;34.319;-78.500;15
+Walnut Cove;36.295;-80.142;14
+Warrenton;36.398;-78.155;9
+Walnut Creek;35.307;-77.865;9
+Wagram;34.888;-79.366;8
+Wade;35.163;-78.736;6
+#US;North Dakota
+Wahpeton;46.265;-96.606;79
+Watford City;47.802;-103.283;67
+Washburn;47.289;-101.029;13
+Walhalla;48.923;-97.918;10
+#US;Ohio
+Washington Court House;39.536;-83.439;140
+Warrensville Heights;41.435;-81.536;135
+Wapakoneta;40.568;-84.194;98
+Wauseon;41.549;-84.142;73
+Walnut Hills;39.127;-84.484;63
+Waterville;41.501;-83.718;55
+Waverly;39.127;-82.985;43
+Walbridge;41.588;-83.493;31
+Waynesville;39.530;-84.087;30
+Walton Hills;41.366;-81.561;22
+New Waterford;40.845;-80.615;12
+Wakeman;41.255;-82.400;10
+Waynesburg;40.960;-82.792;10
+New Washington;40.962;-82.854;9
+Waynesburg;40.668;-81.257;9
+Wayne;41.301;-83.474;9
+Walnut Creek;40.541;-81.722;9
+Waynesfield;40.601;-83.975;8
+Washingtonville;40.900;-80.764;8
+Wayne Lakes Park;40.023;-84.662;7
+Warsaw;40.335;-82.007;7
+Port Washington;40.328;-81.521;6
+#US;Oklahoma
+Warr Acres;35.523;-97.619;104
+Wagoner;35.960;-95.369;87
+Watonga;35.845;-98.413;30
+Walters;34.360;-98.308;25
+Waurika;34.167;-97.998;20
+Warner;35.494;-95.306;16
+Waukomis;36.280;-97.898;14
+Waynoka;36.582;-98.880;10
+Wayne;34.918;-97.314;7
+Washington;35.059;-97.484;6
+#US;Oregon
+Warrenton;46.165;-123.924;53
+Warm Springs;44.763;-121.266;29
+Waldport;44.427;-124.069;21
+Warren;45.819;-122.849;18
+Wallowa;45.570;-117.528;8
+#US;Pennsylvania
+Washington;40.174;-80.246;135
+Washington Square;39.950;-75.162;134
+Waynesboro;39.756;-77.578;108
+Warren;41.844;-79.145;93
+Fort Washington;40.142;-75.209;54
+Warminster Heights;40.187;-75.082;41
+Waynesburg;39.896;-80.179;40
+North Wales;40.211;-75.278;32
+Wayne Heights;39.744;-77.554;25
+Watsontown;41.085;-76.864;23
+Walnutport;40.754;-75.599;21
+East Washington;40.174;-80.238;20
+North Warren;41.874;-79.152;19
+Waterford;41.943;-79.984;15
+Waterford;40.255;-79.168;15
+Waymart;41.580;-75.408;13
+Wallenpaupack Lake Estates;41.399;-75.274;13
+South Waverly;41.998;-76.537;10
+Washington Boro;39.993;-76.467;7
+Delaware Water Gap;40.979;-75.143;7
+Wampum;40.888;-80.338;7
+Wanamie;41.173;-76.035;6
+Wakefield;39.774;-76.179;6
+Waverly;41.526;-75.705;6
+Warrior Run;41.097;-76.806;6
+Warrior Run;41.191;-75.950;6
+Wall;40.394;-79.786;6
+#US;Rhode Island
+Warren;41.730;-71.283;113
+Wakefield-Peacedale;41.446;-71.500;85
+#US;South Carolina
+Walterboro;32.905;-80.667;53
+Walhalla;34.765;-83.064;43
+Ware Shoals;34.398;-82.247;22
+Watts Mills;34.516;-81.986;16
+Warrenville;33.551;-81.804;12
+Wallace;34.720;-79.841;9
+Wagener;33.652;-81.361;8
+#US;South Dakota
+Wagner;43.080;-98.293;16
+Wall;43.992;-102.242;9
+Wanblee;43.569;-101.660;7
+Waubay;45.332;-97.305;6
+#US;Tennessee
+Waverly;36.084;-87.795;41
+Walnut Hill;36.570;-82.257;24
+Waynesboro;35.320;-87.762;24
+Walden;35.165;-85.301;21
+Watertown;36.100;-86.132;15
+Falling Water;35.203;-85.254;12
+Wartburg;36.105;-84.597;9
+Walnut Grove;36.484;-86.613;9
+Wartrace;35.527;-86.334;7
+#US;Texas
+Wake Village;33.427;-94.106;55
+Waller;30.057;-95.927;25
+Waskom;32.479;-94.060;22
+Seth Ward;34.212;-101.690;20
+Wallis;29.631;-96.065;13
+New Waverly;30.538;-95.483;10
+Waelder;29.695;-97.299;10
+Walnut Springs;32.058;-97.749;8
+Warren;30.615;-94.409;8
+#US;Utah
+Washington Terrace;41.173;-111.977;92
+#US;Vermont
+Waterbury;44.338;-72.756;18
+Washington;44.106;-72.433;10
+Wallingford;43.472;-72.978;8
+#US;Virginia
+Warrenton;38.713;-77.795;99
+Waverly;37.036;-77.095;21
+Warsaw;37.959;-76.758;15
+Wattsville;37.934;-75.500;11
+Wakefield;36.968;-76.990;9
+Washington;38.713;-78.159;1
+Warm Springs;38.046;-79.791;1
+#US;Washington
+Walnut Grove;45.668;-122.599;98
+Waller;47.201;-122.369;79
+Wapato;46.448;-120.420;51
+Wauna;47.379;-122.643;42
+Warden;46.968;-119.040;27
+Warm Beach;48.171;-122.365;24
+Walla Walla East;46.052;-118.304;17
+Waitsburg;46.270;-118.153;12
+Waterville;47.647;-120.071;12
+#US;West Virginia
+Wayne;38.221;-82.442;14
+Washington;39.232;-81.675;12
+Falling Waters;39.559;-77.891;9
+War;37.301;-81.691;8
+#US;Wisconsin
+Waunakee;43.192;-89.456;133
+Port Washington;43.387;-87.876;116
+Waupun;43.633;-88.730;113
+Waupaca;44.358;-89.086;60
+Waterford;42.763;-88.214;54
+Waterloo;43.184;-88.988;33
+Walworth;42.531;-88.600;28
+Lake Wazeecha;44.371;-89.757;27
+Wales;43.004;-88.377;26
+Wautoma;44.075;-89.288;21
+Washburn;46.673;-90.895;21
+Washington;45.395;-86.932;8
+Wauzeka;43.085;-90.883;7
+Waubeka;43.475;-87.990;7
+Wabeno;45.439;-88.660;6
+Wausaukee;45.371;-87.952;6
+#US;Wyoming
+Fort Washakie;43.006;-108.882;18
+Washakie Ten;44.096;-107.909;6
+#YE;Sanaa Governorate
+Wa‘lān;15.070;44.276;0
+#YE;Ḩajjah
+Waḑarah;15.711;43.483;0
+Washḩah;16.308;43.411;0
+#ZA;Free State
+Warden;-27.855;28.965;132
+#ZA;Gauteng
+Walkerville;-26.421;27.953;80
+#ZA;KwaZulu-Natal
+Waay Hoek;-28.533;30.100;19
+Waterval;-27.783;30.267;17
+Wasbank;-28.313;30.107;16
+Wartburg;-29.432;30.576;0
+#ZA;Mpumalanga
+Wakkerstroom;-27.355;30.144;82
+Warburton;-26.229;30.476;34
+Wales;-24.700;30.983;29
+
+wayige;Uíge;AO
+wambu;Huambo;AO
+wan bo;Huambo;AO
+waaduu;Ouagadougou;BF
+wagadugu;Ouagadougou;BF
+wa jia du gu;Ouagadougou;BF
+wa ka du ku;Ouagadougou;BF
+wagadougu;Ouagadougou;BF
+wagadwgw;Ouagadougou;BF
+wagadwwgww;Ouagadougou;BF
+waghadwghw;Ouagadougou;BF
+warna;Varna;BG
+wa er na;Varna;BG
+war na;Varna;BG
+wa la da li si zhou zhang shi;Governador Valadares;BR
+wan jin shi;Markham;CA
+wankuwer;Vancouver;CA
+wang shi;Vaughan;CA
+wangata;Mbandaka;CD
+walyt bndwndyw;Bandundu Province;CD
+waer pa lai suo;Valparaíso;CL
+wa er pa lai suo;Valparaíso;CL
+walparaysw;Valparaíso;CL
+walparayzw;Valparaíso;CL
+walprayysw;Valparaíso;CL
+walprayzw;Valparaíso;CL
+wanfow;Yunfu;CN
+watlam;Yulin;CN
+wazhw;Wuzhou;CN
+waha;Wuhu;CN
+waynan;Weinan;CN
+wan hsien;Wanxian;CN
+wanshien;Wanxian;CN
+wan zhou;Wanxian;CN
+wan ch eng chen;Wanning;CN
+wan hsien;Wanning;CN
+wan ning hsien;Wanning;CN
+wancheng;Wanning;CN
+wan cheng;Wanning;CN
+wan ning;Wanning;CN
+wannyng;Wanning;CN
+wa fan tien;Wafangdian;CN
+wa fang tien;Wafangdian;CN
+waichow;Huizhou;CN
+waiyeung;Huizhou;CN
+wan ch uan;Zhangjiakou;CN
+wang yeh miao;Ulanhot;CN
+wangin suem;Ulanhot;CN
+wangin sum;Ulanhot;CN
+wangyemiao;Ulanhot;CN
+wang ye miao;Ulanhot;CN
+wangchau;Huanggang;CN
+wangchou;Huanggang;CN
+wan zhou qu;Wanzhou;CN
+waldwpar;Valledupar;CO
+wayzbadn;Wiesbaden;DE
+wahran;Oran;DZ
+waradinne;Oran;DZ
+wa he lan;Oran;DZ
+wayakil;Guayaquil;EC
+walencja;Valencia;ES
+walensiye;Valencia;ES
+wa lun xi ya;Valencia;ES
+walnsya;Valencia;ES
+wayadwlyd;Valladolid;ES
+wadere;Warder;ET
+wardair;Warder;ET
+wan ta;Vantaa;FI
+wanta;Vantaa;FI
+wan ya lao;Manado;ID
+wan long;Bandung;ID
+wa lang jia er;Warangal;IN
+walang gal;Warangal;IN
+warangaru;Warangal;IN
+warangl;Warangal;IN
+waranasi;Varanasi;IN
+wa la na xi;Varanasi;IN
+waranashi;Varanasi;IN
+waranasy;Varanasi;IN
+waransy;Varanasi;IN
+wa duo da la;Vadodara;IN
+wadwdara;Vadodara;IN
+wang ching;Seoul;KR
+wan xiang;Vientiane;LA
+wadzda;Oujda;MA
+wa ha ka;Oaxaca;MX
+wahaka;Oaxaca;MX
+wangsa;Wangsa Maju;MY
+wa li;Warri;NG
+wali;Warri;NG
+wari;Warri;NG
+wary;Warri;NG
+wankayu;Huancayo;PE
+wan ka yue;Huancayo;PE
+wankashw;Huancayo;PE
+wankayo;Huancayo;PE
+wankayw;Huancayo;PE
+wah cantonment;Wah Cantt;PK
+warschau;Warsaw;PL
+warskou;Warsaw;PL
+warszaw;Warsaw;PL
+wawa;Warsaw;PL
+warsw;Warsaw;PL
+warushawa;Warsaw;PL
+wad madani;Wad Medani;SD
+wad mdny;Wad Medani;SD
+wadmdny;Wad Medani;SD
+wadomedani;Wad Medani;SD
+wanyjok;Winejok;SS
+wan trky;Van;TR
+waszyngton;Washington;US
+wakka pilatka;Jacksonville;US
+wake court house;Raleigh;US
+waterloo;Austin;US
+wahstoronon ke;Boston;US
+wastok;Boston;US
+wawyachtenok;Detroit;US
+warm springs;Fremont;US
+walnsya;Valencia;VE
+wandrbjlpark;Vanderbijlpark;ZA

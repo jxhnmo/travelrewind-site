@@ -1,0 +1,10 @@
+#MX;Campeche
+Xcupil;19.666;-89.860;9
+#MX;Quintana Roo
+Nuevo Xcán;20.869;-87.603;11
+#MX;Yucatán
+Xcanatún;21.078;-89.631;15
+Xcunyá;21.133;-89.613;9
+Xcalak Dzonot;20.440;-88.569;8
+Xcopteil;20.513;-88.582;8
+

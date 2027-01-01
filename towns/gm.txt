@@ -1,0 +1,11 @@
+#AT;Carinthia
+Gmünd;46.907;13.529;13
+#AT;Lower Austria
+Gmünd;48.768;14.981;44
+#AT;Upper Austria
+Gmunden;47.918;13.799;131
+#DE;Bavaria
+Gmund am Tegernsee;47.751;11.738;61
+Bayerisch Gmain;47.717;12.900;29
+
+gmyyqh;Jamaica;US

@@ -1,0 +1,7 @@
+#AL;Lezhë County
+Kthella e Epërme;41.812;20.059;0
+#CZ;South Bohemian Region
+Ktiš;48.917;14.133;5
+
+ktrbala;Karbala;IQ
+ktsyna;Katsina;NG

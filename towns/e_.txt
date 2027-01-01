@@ -1,0 +1,12 @@
+
+
+e ville;Lubumbashi;CD
+e mng chhi;Xiamen;CN
+e er duo si shi;Ordos;CN
+e si te la fa;Ostrava;CZ
+e ramadan stad;Al ‘Āshir min Ramaḑān;EG
+e arrondissement;Paris 15 Vaugirard;FR
+e mu si ke;Omsk;RU
+e ke la he ma cheng;Oklahoma City;US
+e chicago;Chicago;US
+e pitoli;Pretoria;ZA

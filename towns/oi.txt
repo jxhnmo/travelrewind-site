@@ -1,0 +1,112 @@
+#BB;Christ Church
+Oistins;13.071;-59.546;23
+#BE;Wallonia
+Oisquercq;50.670;4.220;19
+Oignies-en-Thiérache;50.023;4.639;8
+Oizy;49.893;5.007;6
+#CA;Ontario
+Oil Springs;42.783;-82.117;6
+#CO;Boyacá
+Oicatá;5.595;-73.308;3
+#CO;Santander Department
+Oiba;6.264;-73.299;40
+#ES;Basque Country
+Oion / Oyón;42.506;-2.436;34
+#ES;Galicia
+Oimbra;41.886;-7.472;20
+Oia;42.000;-8.867;0
+#ES;Navarre
+Oitz;43.117;-1.683;1
+#FI;Kanta-Häme
+Oitti;60.783;25.033;20
+#FR;Auvergne-Rhône-Alpes
+Oingt;45.949;4.583;6
+#FR;Centre-Val de Loire
+Gasville-Oisème;48.470;1.538;12
+Oizon;47.476;2.513;8
+#FR;Grand Est
+Oiry;49.024;4.052;10
+#FR;Hauts-de-France
+Oignies;50.463;2.994;106
+Précy-sur-Oise;49.208;2.373;33
+Boran-sur-Oise;49.167;2.358;22
+Oisemont;49.956;1.767;13
+Oisy-le-Verger;50.250;3.123;13
+Mézières-sur-Oise;49.783;3.403;6
+#FR;New Aquitaine
+Oiron;46.951;-0.082;10
+#FR;Normandy
+Oissel-sur-Seine;49.333;1.094;115
+#FR;Pays de la Loire
+Oisseau;48.357;-0.671;11
+Oizé;47.810;0.104;8
+Oisseau-le-Petit;48.348;0.086;7
+#FR;Île-de-France
+Méry-sur-Oise;49.059;2.191;95
+Beaumont-sur-Oise;49.142;2.287;90
+Auvers-sur-Oise;49.072;2.170;70
+Champagne-sur-Oise;49.141;2.242;41
+Bruyères-sur-Oise;49.158;2.326;36
+Asnières-sur-Oise;49.134;2.356;26
+Bernes-sur-Oise;49.161;2.300;24
+Oissery;49.070;2.818;22
+Butry-sur-Oise;49.088;2.199;21
+Neuville-sur-Oise;49.017;2.067;15
+Oinville-sur-Montcient;49.027;1.849;12
+Noisy-sur-Oise;49.137;2.330;7
+#GR;Central Greece
+Oinófyta;38.312;23.640;43
+#GR;Central Macedonia
+Oinoússa;41.102;23.626;5
+#GR;North Aegean
+Oinoússes;38.515;26.222;8
+#GR;Peloponnese
+Oítilon;36.706;22.390;36
+#GR;South Aegean
+Oía;36.463;25.376;11
+#GR;Thessaly
+Oichalía;39.608;21.980;33
+#HK;Eastern District
+Oi Tung Estate;22.282;114.228;91
+#ID;East Nusa Tenggara
+Oibioin;-10.217;123.822;0
+Oinlasi;-9.850;124.574;0
+#ID;West Nusa Tenggara
+Oinao;-8.577;118.827;0
+Oitui;-8.333;118.978;0
+#IN;Manipur
+Oinām;24.689;93.813;72
+#JP;Fukushima
+Oikawa;37.572;139.888;31
+#JP;Yamagata
+Ōishida;38.597;140.374;69
+#NL;Limburg
+Oirsbeek;50.951;5.908;36
+Oirlo;51.512;6.037;12
+#NL;North Brabant
+Oirschot;51.505;5.314;104
+Oijen;51.824;5.503;7
+#PE;Tumbes
+Oidor;-3.722;-80.459;6
+#PT;Aveiro
+Oiã;40.543;-8.539;71
+#RO;Alba County
+Oiejdea;46.158;23.634;9
+#RO;Bacău County
+Oituz;46.200;26.617;96
+Ferestrău-Oituz;46.202;26.576;10
+#RO;Constanța County
+Oituz;44.330;28.523;6
+#RO;Giurgiu County
+Oinacu;43.950;26.017;39
+#RO;Iași County
+Valea Oilor;47.244;27.102;7
+#US;Louisiana
+Oil City;32.744;-93.972;10
+#US;Oklahoma
+Oilton;36.085;-96.584;10
+#US;Pennsylvania
+Oil City;41.434;-79.706;101
+
+oi nang;Weinan;CN
+oitenhahe;Kariega;ZA

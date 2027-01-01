@@ -1,0 +1,1166 @@
+#AF;Logar
+Muḩammad Āghah Wuluswālī;34.214;69.100;0
+#AF;Nangarhar
+Pachīr wa Āgām;34.200;70.278;0
+#AM;Aragatsotn
+Agarak;40.302;44.279;20
+Aghdzk;40.314;44.256;16
+Agarakavan;40.331;44.072;11
+#AM;Armavir
+Aghavnatun;40.233;44.253;38
+#AM;Kotayk
+Aghavnadzor;40.578;44.699;13
+#AM;Lori
+Agarak;41.011;44.468;12
+#AM;Shirak
+Aghin;40.586;43.698;6
+#AM;Syunik
+Agarak;38.865;46.195;30
+#AM;Vayots Dzor
+Aghavnadzor;39.782;45.227;20
+Agarakadzor;39.736;45.356;13
+#AR;Cordoba
+San Agustín;-31.977;-64.374;29
+Agua de Oro;-31.062;-64.301;16
+#AR;Jujuy
+El Aguilar;-23.216;-65.680;37
+#AR;La Pampa
+Algarrobo del Águila;-36.401;-67.145;5
+#AR;Neuquen
+Piedra del Águila;-40.048;-70.075;34
+#AR;Salta
+Aguaray;-22.245;-63.735;119
+Aguas Blancas;-22.736;-64.354;34
+#AR;San Juan
+Villa Media Agua;-31.983;-68.425;112
+Villa San Agustín;-30.635;-67.468;57
+#AR;Santiago del Estero
+Villa Ojo de Agua;-29.503;-63.695;58
+#AT;Carinthia
+St. Agathen und Perau;46.606;13.856;32
+#AT;Lower Austria
+Aggsbach;48.294;15.404;4
+#AT;Upper Austria
+Sankt Agatha;48.387;13.878;8
+#AU;New South Wales
+Agnes Banks;-33.609;150.717;9
+#AU;Queensland
+Agnes Water;-24.212;151.904;25
+#AU;South Australia
+St Agnes;-34.831;138.711;40
+#AZ;Ağcabǝdi
+Aghjabadi;40.050;47.459;412
+#AZ;Ağstafa
+Aghstafa;41.119;45.454;122
+#AZ;Goranboy District
+Ashaghi Aghjakand;40.418;46.565;11
+#AZ;Şǝmkir
+Aghlavashli;40.812;46.259;19
+#BE;Flanders
+Sint-Agatha-Rode;50.786;4.631;16
+#BE;Wallonia
+Agimont;50.166;4.796;10
+#BJ;Mono
+Agoué;6.246;1.676;51
+#BR;Bahia
+Água Fria;-11.867;-38.767;145
+#BR;Espírito Santo
+Água Doce do Norte;-18.547;-40.979;120
+Águia Branca;-18.983;-40.740;97
+#BR;Goiás
+Água Fria de Goiás;-14.979;-47.782;50
+Morro Agudo de Goiás;-15.321;-50.057;25
+Água Limpa;-18.074;-48.762;19
+#BR;Maranhão
+São Pedro da Água Branca;-5.085;-48.429;143
+Água Doce do Maranhão;-2.841;-42.112;121
+#BR;Mato Grosso do Sul
+Paraíso das Águas;-19.017;-53.012;55
+#BR;Minas Gerais
+Águas Vermelhas;-15.747;-41.460;140
+Água Boa;-17.996;-42.389;126
+Aguanil;-20.942;-45.393;44
+Água Comprida;-20.056;-48.109;20
+#BR;Paraná
+Agudos do Sul;-25.992;-49.335;95
+#BR;Paraíba
+Água Branca;-7.512;-37.641;93
+Aguiar;-7.092;-38.171;50
+#BR;Piauí
+Agricolândia;-5.797;-42.662;49
+#BR;Rio Grande do Norte
+Água Nova;-6.206;-38.292;29
+#BR;Rio Grande do Sul
+Água Santa;-28.177;-52.034;39
+Dilermano de Aguiar;-29.706;-54.208;28
+#BR;Santa Catarina
+Agrolândia;-27.412;-49.826;110
+Águas Mornas;-27.694;-48.824;67
+Água Doce;-26.998;-51.556;65
+Agronômica;-27.265;-49.711;61
+Águas de Chapecó;-27.070;-52.987;60
+Águas Frias;-26.880;-52.859;28
+#BR;São Paulo
+Agua Rasa;-23.567;-46.572;858
+Águas da Prata;-21.937;-46.717;75
+Águas de Santa Bárbara;-22.881;-49.239;74
+Santópolis do Aguapeí;-21.637;-50.500;39
+Águas de São Pedro;-22.599;-47.876;28
+#BR;Tocantins
+Aguiarnópolis;-6.562;-47.466;45
+#CA;British Columbia
+Agassiz;49.233;-121.769;63
+#CA;Manitoba
+Agassiz;49.817;-97.146;6
+#CA;Ontario
+Agincourt North;43.804;-79.275;291
+Agincourt South-Malvern West;43.789;-79.266;238
+#CA;Quebec
+Sainte-Agathe-des-Monts;46.050;-74.283;102
+Saint-Agapit;46.557;-71.442;45
+Sainte-Agathe-de-Lotbinière;46.384;-71.409;10
+#CH;Ticino
+Agno;45.999;8.900;36
+#CH;Valais
+Agarn;46.297;7.663;8
+#CI;Abidjan Autonomous District
+Akouai-Agban;5.311;-3.855;15
+#CI;Comoé District
+Agbossou;6.861;-4.082;75
+Agoua;6.881;-4.056;44
+M’basso agni;6.301;-3.471;28
+Agninikro;7.264;-3.417;16
+#CI;Lacs District
+Agba-Mbayassou;7.115;-4.268;54
+Agnia;6.502;-4.489;25
+Aguibri;7.062;-5.191;25
+Agnianou;7.687;-3.757;23
+Yaffo-Agni;6.553;-3.935;17
+Agbakro;7.762;-3.970;11
+Agnéré Koffikro;6.805;-4.919;10
+Agbanan-Yakro;6.844;-4.410;9
+#CI;Lagunes District
+Agbaou;6.341;-3.854;104
+Agou;5.983;-3.944;78
+Agbaillé;5.301;-4.516;28
+Agnikro;5.717;-4.883;14
+Agouahin;5.976;-4.131;12
+Agnéby;5.316;-4.346;11
+#CI;Vallée du Bandama District
+Agbakro;7.731;-5.184;18
+Agbanou;7.811;-5.413;14
+Agbangnassou;7.616;-5.011;13
+Agbanou-Djoukoukro;7.920;-5.528;8
+Agoua-Kongokro;7.577;-4.901;7
+Agonassou;7.504;-5.603;7
+Agba-Kouassikro;7.940;-5.478;7
+#CI;Woroba
+Agbao;7.746;-5.778;16
+#CN;Inner Mongolia
+Aguitu;41.775;113.139;0
+#CN;Xinjiang
+Agax Obo;46.286;90.421;0
+Agarsin;43.487;82.407;0
+#CO;Cundinamarca
+Agua de Dios;4.376;-74.670;107
+#CO;Huila Department
+San Agustín;1.879;-76.267;95
+Agrado;2.257;-75.771;45
+#CO;Santander Department
+Aguada;6.162;-73.522;0
+#CO;Valle del Cauca Department
+El Águila;4.908;-76.042;74
+#CU;Villa Clara Province
+Aguada de Moya;22.547;-79.720;30
+#CV;Praia
+Ponta de Água;14.936;-23.511;87
+Achada da Água Funda;14.948;-23.490;25
+#CV;São Domingos
+Água de Gato;15.035;-23.582;9
+#CY;Larnaka
+Ágios Týchon;34.726;33.139;22
+#CY;Limassol
+Agrós;34.918;33.018;9
+#CY;Nicosia
+Ágios Dométios;35.173;33.340;129
+#DE;Baden-Wurttemberg
+Aglasterhausen;49.357;8.987;50
+#DE;Lower Saxony
+Agathenburg;53.561;9.532;11
+#DE;Schleswig-Holstein
+Agethorst;54.019;9.436;2
+#DE;Thuringia
+Aga;50.950;12.083;16
+#DK;South Denmark
+Agerskov;55.129;9.136;12
+#DO;Duarte Province
+Agua Santa del Yuna;19.151;-69.801;18
+#DO;Nacional
+La Agustina;18.500;-69.933;105
+#DZ;Aïn Témouchent
+Aghlal;35.201;-1.070;71
+#EC;Guayas
+Padre Juan Bautista Aguirre;-1.877;-79.862;0
+#EC;Pastaza Province
+Diez de Agosto;-1.458;-77.906;0
+#EC;Sucumbíos
+Aguas Negras;-0.131;-76.300;0
+#EG;Kafr el-Sheikh
+Munshāt ‘Alī Āghā;31.158;30.702;38
+#EH;
+Agti el Ghazi;26.416;-14.184;6
+#ES;Andalusia
+Aguadulce;36.814;-2.572;139
+Aguilar;37.515;-4.657;135
+Aguadulce;37.253;-4.993;20
+Agrón;37.030;-3.829;3
+#ES;Aragon
+Aguarón;41.339;-1.271;8
+Aguaviva;40.822;-0.195;7
+Aguilón;41.295;-1.046;3
+Agón;41.856;-1.452;2
+Agüero;42.355;-0.793;2
+San Agustín;40.059;-0.693;1
+Aguilar del Alfambra;40.590;-0.796;1
+Aguatón;40.672;-1.235;0
+#ES;Basque Country
+Agurain / Salvatierra;42.852;-2.391;50
+#ES;Canary Islands
+Agaete;28.100;-15.700;55
+Agulo;28.188;-17.197;13
+#ES;Cantabria
+San Miguel de Aguayo;43.054;-4.026;1
+#ES;Castille and León
+Aguilar de Campoo;42.795;-4.259;73
+Ágreda;41.856;-1.922;32
+Aguilafuente;41.227;-4.112;8
+Aguilar de Campos;41.984;-5.181;3
+Villaveza del Agua;41.919;-5.679;3
+Tubilla del Agua;42.709;-3.801;2
+San Agustín del Pozo;41.886;-5.594;2
+Agallas;40.449;-6.442;2
+Cueva de Ágreda;41.763;-1.888;1
+Aguilar de Bureba;42.590;-3.329;1
+Aguasal;41.275;-4.653;0
+#ES;Castille-La Mancha
+Ventas con Peña Aguilera;39.610;-4.231;14
+Agudo;38.982;-4.871;0
+#ES;Catalonia
+Sant Genís dels Agudells;41.425;2.130;69
+Agramunt;41.787;1.097;54
+Agullana;42.394;2.847;8
+Àger;42.000;0.767;5
+Aguilar de Segarra;41.748;1.629;2
+#ES;Galicia
+Pereiro de Aguiar;42.345;-7.800;54
+#ES;La Rioja
+Agoncillo;42.447;-2.290;10
+Aguilar del Río Alhama;41.962;-1.993;7
+Muro de Aguas;42.134;-2.112;1
+#ES;Madrid
+Las Águilas;40.382;-3.771;513
+San Agustín del Guadalix;40.679;-3.616;133
+#ES;Navarre
+Aguilar de Codés;42.612;-2.390;1
+#ES;Valencia
+Agost;38.440;-0.638;46
+Agullent;38.823;-0.548;24
+Siete Aguas;39.467;-0.917;12
+Agres;38.783;-0.517;7
+Dos Aguas;39.283;-0.800;4
+#FR;Auvergne-Rhône-Alpes
+Saint-Agrève;45.010;4.396;28
+Sainte-Agathe-la-Bouteresse;45.738;4.038;9
+Agnin;45.340;4.853;9
+Saint-Agnin-sur-Bion;45.539;5.237;7
+Sainte-Agnès;45.237;5.922;5
+#FR;Bourgogne-Franche-Comté
+Saint-Agnan;46.500;3.867;6
+#FR;Brittany
+Saint-Agathon;48.559;-3.105;19
+#FR;Hauts-de-France
+Agnetz;49.381;2.386;28
+Agny;50.259;2.760;20
+Les Ageux;49.317;2.600;12
+Agnez-lès-Duisans;50.308;2.658;7
+#FR;New Aquitaine
+Saint-Agnant;45.872;-0.961;22
+Agonac;45.293;0.750;16
+Saint-Agnant-de-Versillat;46.279;1.510;11
+Agnos;43.163;-0.619;8
+Agris;45.774;0.334;7
+#FR;Normandy
+Agneaux;49.119;-1.106;50
+Agon-Coutainville;49.042;-1.575;28
+#FR;Occitanie
+Ramonville-Saint-Agne;43.546;1.475;126
+La Salvetat-sur-Agout;43.600;2.703;13
+Vielmur-sur-Agout;43.617;2.100;11
+Aguessac;44.157;3.098;9
+#FR;Provence-Alpes-Côte d'Azur
+Sainte-Agnès;43.801;7.462;11
+#GB;England
+Saint Agnes;50.313;-5.205;28
+#GE;Abkhazia
+Agubedia;42.768;41.669;19
+Agudzera;42.920;41.100;15
+Agarak’i;43.199;40.410;7
+#GE;Shida Kartli
+Agara;42.038;43.824;28
+Aghaiani;41.914;44.543;15
+#GR;Attica
+Ágios Stéfanos;38.147;23.856;99
+Agía Marína;37.820;23.844;38
+Aghios Panteleímon;38.116;23.982;16
+Agios Dimítrios Kropiás;37.806;23.858;10
+Agía Triáda;38.203;23.803;10
+Agia Kyriakií Spáton;37.993;23.978;9
+Ágios Konstantínos;37.726;24.013;7
+#GR;Central Greece
+Ágios Geórgios;38.393;22.932;20
+Agía Triáda;38.355;22.909;11
+Ágios Loukás;38.441;24.024;10
+Agía Paraskeví Lamiéon;38.901;22.490;9
+Ágios Geórgios Lichádos;38.838;22.881;9
+Agía Ánna;38.859;23.400;8
+Ágrafa;39.137;21.649;8
+#GR;Central Macedonia
+Ágios Athanásios;40.716;22.728;130
+Ágios Pávlos;40.641;22.960;69
+Agía Paraskeví;40.481;23.049;22
+Agía Triáda;40.500;22.874;20
+Ágios Nikólaos;40.249;23.696;20
+Ágios Geórgios;40.602;22.194;18
+Ágios Loukás;40.718;22.295;17
+Ágios Pétros;40.867;22.583;15
+Agkathiá;40.555;22.471;15
+Ágio Pnévma;41.101;23.680;14
+Ágios Spyrídon;40.208;22.443;13
+Ágios Vasíleios;40.664;23.114;12
+Néo Agionéri;40.808;22.707;12
+Ágios Mámas;40.259;23.336;11
+Agía Varvára;40.496;22.244;9
+Palaió Agionéri;40.815;22.727;9
+Ágios Dimítrios;40.156;22.230;9
+Ágras;40.806;22.004;9
+Agía Marína;40.597;22.215;7
+Ágios Antónios;40.437;23.093;7
+Ágios Ioánnis;41.100;23.580;7
+Agía Paraskeví;40.949;23.457;6
+Áno Ágios Ioánnis;40.320;22.494;5
+#GR;Crete
+Ágios Nikólaos;35.191;25.715;114
+Agía Varvára;35.137;25.001;42
+Agía Marína;35.518;23.927;17
+Ágioi Theódoroi;35.319;25.093;8
+Agía Galíni;35.097;24.688;6
+Ágioi Déka;35.067;24.967;0
+Agía Foteiní;35.255;24.635;0
+#GR;East Macedonia and Thrace
+Ágios Athanásios;41.075;24.245;34
+Kalós Agrós;41.105;24.086;13
+Agíasma;40.908;24.656;8
+#GR;Epirus
+Ágios Spyrídon;39.144;20.863;10
+Agiá;39.313;20.359;9
+Ágios Ioánnis;39.697;20.813;8
+Ágioi Anárgyroi;39.140;21.026;8
+Ágios Geórgios;39.267;20.854;7
+Agía Paraskeví;39.099;20.991;7
+Ágnanta;39.474;21.081;6
+Agía Kyriakí;39.523;20.884;1
+#GR;Ionian Islands
+Agios Georgis;39.724;19.700;50
+Ágios Matthaíos;39.495;19.873;11
+Káto Agios Márkos;39.706;19.833;9
+Agía Effimía;38.303;20.596;6
+Ágios Ioánnis;39.616;19.848;6
+Agios Geórgios Argyrádon;39.427;19.949;5
+#GR;North Aegean
+Agía Paraskeví;39.248;26.272;22
+Agiásos;39.083;26.372;20
+Agios Kirykos;37.615;26.294;19
+Ágra;39.158;26.061;10
+Ágios Geórgios Sykoúsis;38.319;26.057;6
+Ágios Efstrátios;39.539;24.992;0
+#GR;Peloponnese
+Ágioi Theódoroi;37.927;23.142;49
+Agkístri;37.692;23.346;11
+Ágios Andréas;37.345;22.765;10
+Ágios Pétros;37.328;22.547;9
+#GR;South Aegean
+Agía Marína;37.154;26.852;27
+Ágios Arsénios;37.061;25.391;7
+#GR;Thessaly
+Agriá;39.341;23.013;55
+Agiá;39.719;22.759;28
+Agnanteró;39.486;21.848;19
+Agía Triáda;39.464;21.898;10
+Ágios Vissaríonas;39.471;21.619;9
+Ágios Geórgios Ferón;39.370;22.777;7
+Agiófyllo;39.863;21.562;6
+Agnantiá;39.868;21.465;6
+Ágios Geórgios;39.296;21.836;6
+#GR;West Greece
+Ágios Vasíleios;38.315;21.816;29
+Ágios Nikólaos;38.869;20.804;7
+Ágios Geórgios;37.688;21.518;7
+Ágios Ioánnis;37.679;21.385;5
+#GR;West Macedonia
+Ágios Panteleímonas;40.724;21.748;10
+#GT;El Progreso
+San Agustín Acasaguastlán;14.945;-89.970;103
+#GT;Huehuetenango
+Aguacatán;15.342;-91.311;56
+#GT;Jutiapa
+Agua Blanca;14.498;-89.650;28
+#GT;Sacatepéquez
+San Antonio Aguas Calientes;14.547;-90.781;78
+#GU;Agana Heights
+Agana Heights Village;13.466;144.748;39
+#GU;Agat
+Agat Village;13.383;144.660;33
+#HN;Choluteca Department
+Agua Caliente de Linaca;13.435;-87.232;10
+San Agustín;13.200;-87.117;9
+#HN;Colón Department
+Santa Rosa de Aguán;15.950;-85.717;54
+#HN;Comayagua Department
+Ojos de Agua;14.600;-87.933;11
+Aguas del Padre;14.581;-87.879;11
+El Agua Dulcita;14.700;-87.750;10
+#HN;Copán Department
+San Agustín;14.820;-88.936;18
+Ojos de Agua;14.706;-88.816;13
+Agua Caliente;14.883;-88.817;11
+#HN;Cortés Department
+Agua Azul;14.917;-87.967;11
+Agua Azul Rancho;14.900;-87.950;10
+#HN;El Paraíso Department
+Ojo de Agua;14.017;-86.350;23
+#HN;Francisco Morazán Department
+Agalteca;14.450;-87.267;10
+#HN;La Paz Department
+Aguanqueterique;13.951;-87.663;48
+#HN;Santa Bárbara Department
+Agualote;15.336;-88.553;18
+#HN;Valle Department
+Agua Fría;13.469;-87.551;32
+#HN;Yoro Department
+Agua Blanca Sur;15.250;-87.883;76
+#HU;Borsod-Abaúj-Zemplén
+Aggtelek;48.467;20.517;6
+#HU;Bács-Kiskun
+Ágasegyháza;46.840;19.452;19
+#HU;Fejér
+Agárd;47.191;18.594;44
+#HU;Győr-Moson-Sopron
+Ágfalva;47.690;16.517;20
+Agyagosszergény;47.610;16.938;9
+#ID;Lampung
+Pakuan Agung;-4.665;104.963;0
+Kota Agung;-5.503;104.645;0
+#ID;South Sumatra
+Kayu Agung;-3.392;104.831;0
+Banding Agung;-4.809;103.924;0
+#IE;Munster
+Aghada;51.839;-8.212;10
+#IL;Jerusalem
+‘Agur;31.698;34.912;5
+#IN;Lakshadweep
+Agatti;10.835;72.182;77
+#IN;Odisha
+Agastinuagan;19.370;85.034;64
+#IN;Tamil Nadu
+Talaināyar Agrahāram;10.561;79.772;128
+Annāl Agrahāram;10.949;79.368;111
+Agrahāra Sāmakkulam;11.153;77.011;103
+Agaram;13.110;80.233;103
+Agastīswaram;8.100;77.522;97
+Pugalūr Agrahāram;11.088;78.006;56
+#IR;East Azerbaijan
+Yālqūz Āghāj;38.482;45.652;35
+Āghājerī;37.438;46.420;5
+Qarah Āghāj;37.219;47.217;0
+#IR;Fars
+Āghān;28.656;53.139;6
+#IR;West Azerbaijan
+Āghcheh Masjed;36.806;46.475;7
+#IT;Apulia
+Complesso Agave;40.350;18.205;7
+#IT;Calabria
+Agnana Calabra;38.302;16.227;5
+#IT;Campania
+Agerola;40.638;14.539;73
+Valle Agricola;41.425;14.256;10
+Agnone;40.216;14.997;6
+#IT;Emilia-Romagna
+Agazzano;44.947;9.519;15
+Aguscello;44.807;11.660;5
+#IT;Lazio
+Agosta;41.981;13.035;11
+#IT;Lombardy
+Agrate Brianza;45.574;9.348;145
+Agnadello;45.445;9.554;36
+Agnosine;45.650;10.353;12
+Agliate;45.685;9.238;9
+Agra;46.037;8.768;3
+#IT;Molise
+Agnone;41.810;14.375;40
+#IT;Piedmont
+Agliano Terme;44.790;8.250;17
+Agliè;45.368;7.768;16
+Agrate Conturbia;45.675;8.560;12
+Agrate;45.675;8.561;10
+Agliano;44.792;8.251;9
+Agrano;45.846;8.415;7
+#IT;Sardinia
+Aggius;40.930;9.065;14
+Aglientu;41.079;9.113;5
+#IT;Sicily
+Agira;37.656;14.520;76
+Agliandroni-Paternella;38.133;13.069;15
+#IT;The Marches
+Agugliano;43.544;13.386;35
+#IT;Trentino-Alto Adige
+Villa-Agnedo;46.054;11.528;8
+#IT;Tuscany
+Agliana;43.902;11.005;146
+Badia Agnano;43.436;11.650;8
+#IT;Umbria
+Agello;43.071;12.239;9
+#IT;Veneto
+Agordo;46.282;12.036;39
+Agna;45.171;11.956;29
+Taibon Agordino;46.298;12.013;18
+Cencenighe Agordino;46.352;11.968;12
+Voltago Agordino;46.271;12.006;10
+La Valle Agordina;46.282;12.068;9
+Agugliaro;45.325;11.585;7
+Vallada Agordina;46.364;11.934;6
+Rivamonte Agordino;46.252;12.023;4
+Celat-San Tomaso Agordino;46.381;11.974;1
+#JP;Aichi
+Agui;34.935;136.913;284
+#JP;Nagano
+Agematsu;35.785;137.693;41
+#LV;Preiļu novads
+Aglona;56.133;27.007;9
+#MA;Beni Mellal-Khenifra
+Aghbala;32.481;-5.643;74
+#MA;Drâa-Tafilalet
+Agdz;30.694;-6.446;117
+Aghbalou N Sardane;32.680;-5.299;25
+#MA;Marrakesh-Safi
+Aghmat;31.422;-7.801;13
+#MA;Souss-Massa
+Agadir Melloul;30.225;-7.796;0
+#MF;
+Agrément;18.075;-63.078;19
+#ML;Kidal
+Aguelhok;19.461;0.859;81
+#MX;Aguascalientes
+Bimbaletes Aguascalientes (El Álamo);22.234;-102.019;12
+Ojo de Agua de Crucitas;21.964;-101.952;11
+Valle de Aguascalientes;21.974;-102.264;10
+Ojo de Agua de los Montes;22.297;-102.191;9
+El Refugio de Agua Zarca;22.361;-102.276;9
+Ojo de Agua;21.795;-102.785;5
+#MX;Baja California
+Islas Agrarias Grupo A;32.611;-115.331;20
+Ejido Ojo de Agua;32.476;-116.789;12
+Islas Agrarias Grupo B;32.600;-115.271;11
+Ejido Plan Nacional Agrario;31.078;-114.886;7
+#MX;Baja California Sur
+Ley Federal de Aguas Número Uno;25.336;-111.639;5
+#MX;Campeche
+Isla Aguada;18.787;-91.490;62
+El Aguacatal;18.213;-91.511;13
+#MX;Chiapas
+Salto de Agua;17.554;-92.340;52
+Aguacatenango;16.474;-92.409;34
+El Porvenir Agrarista;16.165;-91.836;25
+Agustín de Iturbide;15.076;-92.199;22
+Plan de Agua Prieta;16.131;-92.791;18
+Agua Zarca;15.634;-92.145;15
+El Águila;15.093;-92.185;13
+Agua Blanca Serranía;17.268;-91.836;13
+Agrónomos Mexicanos;16.350;-93.530;12
+Ojo de Agua;16.158;-91.758;11
+Agua Azul;16.814;-91.524;11
+Cenobio Aguilar (La Trinidad);17.405;-92.319;10
+Ojo de Agua Centro;15.497;-92.173;9
+Amparo Agua Tinta;16.135;-91.491;8
+Unión Agrarista;16.476;-93.679;8
+Ojo de Agua;17.062;-91.484;7
+Santa Lucía Ojo de Agua;16.390;-91.567;7
+El Aguaje (La Albarada);16.687;-92.590;7
+Triunfo Agrarista;16.855;-93.071;7
+Ojo de Agua Grande;15.489;-92.162;6
+El Aguacate;14.842;-92.428;6
+San Agustín Jitotol;14.997;-92.216;6
+Agua Fría;17.745;-92.097;6
+Tientiul Grande 2da. Sección (Agua Potable);17.384;-92.253;5
+San Agustín;16.236;-91.602;5
+Agua de Pajarito;16.736;-92.567;5
+#MX;Chihuahua
+San Agustín;31.517;-106.255;14
+#MX;Coahuila
+Santo Niño Aguanaval;25.431;-103.279;22
+Agua Nueva;25.188;-101.088;15
+Paso del Águila;25.623;-103.372;8
+Veintiocho de Agosto;25.645;-102.111;6
+#MX;Durango
+José Guadalupe Aguilera (Santa Lucía);24.454;-104.709;17
+Banderas del Águila;23.926;-105.341;13
+Oriente Aguanaval;24.900;-103.236;9
+Adolfo López Mateos (Aguinaldo);24.544;-104.489;7
+#MX;Guanajuato
+San Nicolás de los Agustinos;20.246;-100.966;71
+San José Agua Azul;20.486;-100.656;51
+San Bartolomé Aguas Calientes;20.496;-100.548;38
+San Francisco (Baños de Agua Caliente);21.074;-101.473;20
+Ojo de Agua del Refugio;21.014;-100.317;18
+Ojo de Agua de Ballesteros;20.228;-100.826;18
+Ojo de Agua de la Trinidad;20.393;-100.632;14
+San Agustín de las Flores;21.007;-101.437;11
+Ojo de Agua de Mendoza;20.166;-100.569;11
+Aguas Buenas;20.970;-101.373;10
+San Ignacio de Rivera (Ojo de Agua);20.559;-101.461;10
+El Salitre de Aguilares;20.318;-101.443;9
+Ojo de Agua del Potrero;20.775;-100.664;8
+Ojo de Agua de Espejo;20.460;-100.543;8
+Ojos de Agua;20.389;-101.572;8
+Ojo de Agua de Ixtla;20.652;-100.625;7
+San Antonio de Aguirre (San Vicente);20.362;-101.726;7
+Agua Caliente;20.040;-100.675;7
+Ojo de Agua de García;20.789;-100.938;7
+Cañada del Agua;20.702;-100.917;6
+San Pedro de los Agustinos;20.227;-100.568;6
+Ojo de Agua de los Reyes;21.189;-101.622;6
+San Agustín el Alto (La Araña);20.598;-101.375;6
+Aguaje de Espejo;20.430;-100.546;6
+Ojos de Agua de Cerano;20.109;-101.366;6
+Puerta de Agua Caliente;20.223;-101.682;6
+Cerrito de Agua Caliente;20.636;-101.585;6
+San Isidro Ojo de Agua;20.778;-101.659;6
+La Cruz de Aguilar;20.815;-101.594;5
+Agustín González;20.860;-100.853;5
+#MX;Guerrero
+Aguas Blancas;17.036;-100.062;23
+San Agustín Oapan;17.953;-99.438;19
+Aguas Calientes;16.843;-99.641;17
+Los Órganos de San Agustín;16.935;-99.824;15
+Agua Zarca;16.623;-98.701;11
+Colonia la Frontera Aguacatillo;16.957;-99.802;9
+Agua Tordillo;17.227;-98.987;7
+Otlatepec (Agua del Padre);18.509;-100.499;7
+El Aguaje;18.196;-100.359;7
+San Agustín Ostotipan;17.921;-99.349;6
+Agua Zarca;17.595;-99.145;6
+Agua Zarca;17.050;-99.943;5
+Ojo de Agua de Cuauhtémoc;17.202;-98.656;5
+#MX;Hidalgo
+San Agustín Tlaxiaca;20.117;-98.885;105
+Nuevo Centro de Población Agrícola el Chacón;20.070;-98.739;17
+Ojo de Agua;19.976;-99.445;16
+San Agustín Zapotlán;19.876;-98.714;12
+Santo Domingo Agua Zarca;20.152;-98.499;7
+Colonia Agustín Olvera;20.123;-98.435;7
+Agua Limpia;20.242;-98.640;7
+Congreso Permanente Agrario;21.135;-98.298;6
+Aguacatitla;21.113;-98.448;6
+Ejido de Agua Blanca (Cerro Alto);20.325;-98.373;5
+Aguacatitla;20.862;-98.428;5
+Ojo de Agua;20.247;-98.604;5
+Agua Blanca de Iturbide;20.349;-98.357;0
+#MX;Jalisco
+San Agustín;20.548;-103.467;304
+Lomas de San Agustín;20.527;-103.468;118
+San Agustín;20.286;-102.633;20
+Ojo de Agua de Morán;20.595;-102.530;11
+San Luis del Agua Caliente;20.382;-102.824;11
+El Aguacate;19.226;-104.643;10
+La Orilla del Agua;21.384;-101.953;9
+Ojo de Agua de Latillas;20.669;-102.695;6
+El Agua Caliente;20.494;-102.460;6
+San Agustín;20.634;-102.715;6
+José de Jesús Aguirre;21.522;-102.471;5
+Agua Escondida;20.511;-103.087;5
+#MX;Michoacán
+Aguililla;18.737;-102.789;88
+Agostitlán;19.538;-100.618;40
+San Agustín del Pulque;19.962;-101.073;36
+Bonifacio Moreno (El Aguaje);18.992;-102.711;22
+San Agustín del Maíz;19.899;-101.165;17
+Macho de Agua;19.442;-100.241;17
+Ojo de Agua de Bucio;19.780;-100.728;13
+Agua Caliente;19.900;-100.171;11
+Agua Caliente;20.066;-101.735;10
+Punta del Agua;19.094;-102.668;9
+Ojo de Agua;20.102;-102.758;9
+Ojo de Agua de Chupio;19.139;-101.422;9
+Toma de Agua;19.431;-100.291;8
+Dos Aguas;18.808;-102.926;7
+Ojo de Agua;19.996;-102.198;7
+Agua Salada;19.457;-100.443;7
+Agua Zarca;19.241;-102.361;6
+#MX;Morelos
+Amatlipac (San Agustín Amatlipac);18.984;-98.970;6
+#MX;México
+San Agustín Mextepec;19.633;-99.926;49
+San Agustín Mimbres;19.454;-99.556;40
+San Agustín de las Palmas;19.323;-100.151;36
+San Agustín Citlali;19.480;-99.802;31
+San Miguel Agua Bendita;19.626;-100.083;25
+Agua Escondida;19.977;-99.582;25
+Ojo de Agua;19.215;-99.771;21
+Colonia Agrícola Álvaro Obregón;19.228;-99.556;19
+Colonia Agrícola Analco;19.350;-99.475;17
+Colonia los Aguiluchos;19.726;-99.090;15
+San Agustín;18.942;-99.940;15
+Caja de Agua;19.642;-99.359;14
+El Águila (La Mesa);19.167;-99.406;14
+San Agustín Huitzizilapan;19.420;-99.463;14
+San Agustín Berros;19.416;-100.009;13
+San Agustín Buenavista;20.044;-99.490;13
+Ojo de Agua;19.971;-99.470;12
+Agua Blanca;19.221;-99.471;11
+Rincón de Aguirre;18.899;-100.137;11
+Ojo de Agua Autopan;19.361;-99.692;9
+Agua Bendita;18.987;-99.852;9
+Reforma Agraria (El Pedregal);18.995;-99.437;8
+Agua Grande;19.532;-100.022;8
+San Antonio Agua Bendita;19.002;-99.624;8
+Las Arenas (San Agustín);19.991;-99.729;8
+San Agustín Actipac;19.733;-98.897;7
+Agua Zarca;19.547;-100.020;7
+El Fresno San Agustín;19.409;-99.983;7
+Agostadero (San José Agostadero);20.040;-100.002;6
+Noxtepec de Zaragoza (El Aguacate);18.812;-99.478;6
+San Agustín las Tablas;19.454;-99.828;6
+Agua Amarga;18.963;-99.752;6
+San Agustín Canohillas Primera Sección;19.372;-100.025;6
+Agua Bendita;19.274;-99.945;6
+Ojo de Agua;19.729;-99.843;6
+San Agustín Altamirano Segunda Sección;19.373;-99.921;5
+Caja de Agua;18.966;-100.292;5
+Agua Fría;18.862;-99.875;5
+#MX;Nayarit
+Los Aguajes;21.107;-104.354;11
+Aguamilpa;20.921;-105.029;7
+Reforma Agraria;21.662;-105.196;6
+El Aguaje;22.504;-105.516;5
+#MX;Nuevo León
+Agualeguas;26.314;-99.538;20
+Unión Agropecuarios Lázaro Cárdenas del Norte;25.832;-100.384;10
+Agua Fría;25.812;-100.145;7
+#MX;Oaxaca
+San Agustin de las Juntas;17.012;-96.712;69
+San Agustín Yatareni;17.082;-96.666;37
+San Agustín Etla;17.187;-96.767;37
+San Agustín Loxicha;16.017;-96.616;23
+San Agustín Chayuco;16.403;-97.808;20
+San Agustín Atenango;17.612;-98.011;14
+San Agustín Amatengo;16.510;-96.789;13
+Llano de Agua;18.106;-96.811;11
+Agua del Espino;16.591;-96.802;11
+Agua de Tierra (Sección la Montaña);18.087;-96.506;10
+Aguacatitla;18.035;-96.859;9
+Agua de Pescadito;17.891;-96.326;8
+Agua del Toro;16.992;-97.716;8
+Agua del Sol;16.471;-96.731;7
+Ojo de Agua;17.135;-97.709;7
+Monte Águila;17.132;-95.251;7
+Aguaje el Zapote;15.766;-96.260;7
+Paso del Águila;17.546;-95.639;6
+Agua de la Rosa;18.164;-96.756;6
+Agua Fría Campanario;16.742;-96.913;5
+Pueblo Nuevo Ojo de Agua;17.894;-95.918;5
+Aguacatitla;18.191;-96.733;5
+#MX;Puebla
+San Agustín Tlaxco;19.056;-97.992;62
+San Agustín Atzompa;19.202;-98.514;20
+Colonia Agrícola de Ocotepec (Colonia San José);18.930;-98.544;19
+San Miguel Aguacomulican;18.822;-98.551;11
+San Agustín Huixaxtla;18.918;-98.397;11
+San Martín Ojo de Agua;19.012;-97.392;10
+Ojo de Agua;19.206;-97.114;10
+Hacienda Nueva (San Pedro el Águila);19.334;-97.412;9
+Agua Dulce;18.619;-98.511;9
+San Agustín Ahuahuetla;18.798;-98.168;9
+Agua Linda;20.586;-97.866;8
+Agua Linda;20.446;-97.867;6
+Agua Escondida (Santa Cruz Agua Escondida);18.560;-98.451;6
+Agua Santa Ana;18.516;-97.956;6
+#MX;Querétaro
+Puerto de Aguirre;20.807;-100.433;27
+Agua Azul;20.603;-100.204;23
+Agua Fría;21.156;-99.798;14
+Agua Zarca;21.218;-99.097;13
+Ojo de Agua;20.348;-100.035;12
+Ojo de Agua;20.884;-100.414;7
+#MX;San Luis Potosí
+Agua Buena;21.958;-99.394;38
+Ojo de Agua de Solano;21.985;-100.079;14
+Ojo de Agua;22.444;-100.093;12
+Agua Señora;22.238;-101.042;11
+Ojo de Agua;21.961;-99.114;11
+San Juan sin Agua;22.937;-100.488;6
+Ojo de Agua Seco;21.851;-100.070;6
+Agua Amarga;21.545;-99.099;5
+#MX;Sinaloa
+Agua Verde;22.892;-105.974;41
+Ojo de Agua de Palmillas;22.620;-105.604;28
+Colonia Agrícola México (Palmitas);25.110;-107.945;27
+El Aguajito;25.959;-109.329;24
+Ejido Cajón Ojo de Agua Número Dos;22.900;-105.971;18
+Las Aguamitas;24.576;-107.801;16
+Agua Caliente Grande (De Gastélum);26.538;-108.348;15
+Cerro Agudo;25.597;-107.963;10
+Ejido Convención de Aguascalientes;24.758;-107.633;10
+Agua Caliente de los Monzón;24.933;-107.386;8
+Agua de las Arenas;25.861;-108.711;7
+Las Tres Gotas de Agua;24.421;-107.329;7
+Aguapepito;24.594;-107.674;6
+Agua Blanca;25.876;-108.116;5
+Cinco de Mayo (Agua Blanca);25.634;-108.583;5
+Colonia 12 de Agosto;26.230;-108.942;5
+Agua Nueva;25.885;-109.094;5
+#MX;Sonora
+Agiabampo Uno;26.366;-109.145;19
+Las Mercedes [Agropecuaria];29.364;-110.952;11
+Agua Blanca;27.114;-109.735;9
+Ojo de Agua;30.033;-109.789;7
+Agiabampo Número Dos;26.324;-109.096;5
+#MX;Tabasco
+El Águila;17.654;-91.264;8
+Ojo de Agua;17.877;-91.129;7
+Agua Blanca;17.486;-92.621;6
+#MX;Tamaulipas
+Cándido Aguilar;25.479;-97.984;7
+El Aguacate;23.331;-99.765;5
+Magdaleno Aguilar;22.430;-98.705;5
+#MX;Veracruz
+Agua Dulce;20.363;-97.293;59
+Agrícola Lázaro Cárdenas;18.814;-97.198;33
+Aguilera;17.811;-95.015;33
+El Aguacate;18.198;-94.970;20
+Sierra de Agua;19.604;-97.202;20
+Taza de Agua Ojo Zarco;18.783;-97.202;15
+Veintiuno de Agosto;19.725;-97.272;14
+San Agustín del Palmar;18.516;-96.721;12
+El Águila;20.630;-97.456;12
+Sierra de Agua;18.750;-97.242;11
+Medias Aguas;17.668;-95.028;11
+Campo de Águila;18.067;-94.986;10
+Agua Nacida;20.914;-97.707;10
+Vicente Guerrero (El Aguacate);18.227;-95.687;9
+Agua Escondida;18.975;-97.200;8
+Miguel Aguilar;18.942;-96.902;8
+Piedra de Agua;19.604;-96.963;8
+Santa Águeda;20.550;-97.316;8
+Aguachinola;18.767;-97.219;8
+El Aguacate Terrero;21.418;-98.427;7
+Ojo de Agua;18.526;-97.053;7
+El Aguaje;19.416;-96.617;7
+Colonia Agrícola Rincón de las Flores;18.719;-96.848;7
+Ojo de Agua;17.980;-95.285;6
+Agua Escondida (El Olvido);19.085;-96.821;6
+Agustín Millán;18.886;-96.920;6
+Aguapinole (Cuapinole);17.972;-95.113;6
+Agua Fría;18.054;-94.741;5
+Las Águilas;18.036;-94.390;5
+Ojo de Agua;18.375;-95.369;5
+Agua Caliente;19.320;-96.646;5
+Tres Aguas;19.121;-97.048;5
+Balsas de Agua;20.229;-97.123;5
+#MX;Zacatecas
+Agua Gorda;22.107;-101.922;10
+Agua Gordita;22.134;-101.970;9
+Agua Gorda de los Patos;21.880;-101.469;9
+Ojo de Agua de la Palma;22.004;-101.727;7
+Agua Zarca;23.834;-103.758;6
+#NG;Anambra
+Aguata;6.016;7.088;0
+#NG;Benue State
+Tse-Agberagba;7.077;8.666;0
+#NG;Edo State
+Agenebode;7.105;6.694;127
+#NG;Enugu State
+Agbani;6.307;7.549;0
+Aguobu-Owa;6.372;7.272;0
+#NG;Niger State
+Agaie;9.008;6.318;117
+Agwara;10.706;4.581;0
+#NG;Ondo State
+Agbabu;6.589;4.834;86
+Oke-Agbe;7.643;5.759;0
+#NG;Oyo State
+Ago-Are;8.505;3.421;139
+Ago-Amodu;8.623;3.614;0
+#NO;Vestland
+Ågotnes;60.403;5.019;38
+#PA;Bocas del Toro Province
+Cayo de Agua;9.152;-82.058;5
+#PA;Chiriquí Province
+Aguacatal;8.467;-82.456;9
+Agua Buena;8.300;-82.870;7
+#PA;Coclé
+Aguadulce;8.241;-80.540;85
+Aguas Blancas;8.507;-80.308;11
+#PA;Darién
+Agua Fría Número Uno;8.860;-78.198;0
+#PA;Los Santos Province
+Agua Buena;7.837;-80.400;10
+#PA;Ngöbe-Buglé Comarca
+Agua de Salud;8.500;-81.464;0
+#PE;Cajamarca Department
+Agua Blanca;-7.046;-79.061;5
+#PE;Junin
+San Agustin;-11.990;-75.244;60
+#PE;La Libertad
+Agallpampa;-7.986;-78.548;6
+#PE;Lima region
+San Agustin de Huayopampa;-11.353;-76.824;6
+#PE;San Martín Department
+Agua Blanca;-6.723;-76.696;0
+#PE;Tumbes
+Aguas Verdes;-3.481;-80.245;91
+#PH;Bicol Region
+Agupit;13.422;123.325;74
+San Agustin;13.326;123.418;46
+Agos;13.343;123.398;28
+Aguada;12.817;123.833;26
+San Agustin;13.574;123.264;22
+#PH;Cagayan Valley
+Magapit, Aguiguican;18.108;121.677;137
+Aggugaddah;17.700;121.802;24
+#PH;Calabarzon
+Aga;14.097;120.802;52
+Agdangan;13.877;121.913;39
+Agoncillo;13.936;120.933;0
+#PH;Caraga
+Agay;9.054;125.587;40
+#PH;Central Luzon
+Villa Aglipay;15.466;120.453;48
+San Agustin;14.933;120.150;39
+Agbannawag;15.679;121.083;38
+San Agustin;14.990;120.606;33
+#PH;Central Visayas
+San Agustin;9.633;123.783;40
+Aguining;10.086;124.594;25
+Agsungot;10.434;123.906;20
+#PH;Cordillera
+Agbannawag;17.376;121.548;32
+#PH;Ilocos
+Aguilar;15.888;120.238;98
+Agno;16.116;119.799;26
+Agoo;16.323;120.367;0
+#PH;Mimaropa
+Agutaya;11.148;120.942;129
+San Agustin;12.420;120.989;48
+San Agustin;12.569;122.131;43
+San Agustin;13.277;121.305;31
+Agcogon;12.061;121.959;30
+New Agutaya;10.561;119.308;25
+#PH;Northern Mindanao
+Agusan;8.491;124.737;148
+Aglayan;8.055;125.134;58
+#PH;Western Visayas
+Aguisan;10.160;122.862;117
+Aglalana;11.180;122.657;29
+Aganan;10.783;122.533;25
+Ag-ambulong;11.368;122.509;23
+Agpangi;10.577;123.423;22
+#PR;Aguada
+Aguada;18.379;-67.188;40
+#PR;Aguas Buenas
+Aguas Buenas;18.257;-66.103;46
+#PR;Ceiba
+Aguas Claras;18.253;-65.653;35
+#PR;Juana Díaz
+Aguilita;18.023;-66.535;49
+#PR;Salinas
+Central Aguirre;17.954;-66.223;16
+#PT;Aveiro
+Águeda;40.577;-8.444;119
+Aguada de Cima;40.523;-8.427;44
+#PT;Azores
+Água de Pau;37.721;-25.512;31
+#PT;Faro
+Olhos de Água;37.090;-8.192;132
+#PT;Guarda
+Aguiar da Beira;40.817;-7.544;55
+#PT;Lisbon
+Sobral de Monte Agraço;39.020;-9.151;34
+#PT;Madeira
+Água de Pena;32.701;-16.779;24
+#PT;Porto
+Aguçadoura;41.431;-8.778;45
+Água Longa;41.250;-8.493;22
+#PT;Vila Real
+Vila Pouca de Aguiar;41.500;-7.644;0
+#RO;Arad County
+Agrișu Mare;46.272;21.756;10
+#RO;Bacău County
+Agăş;46.483;26.217;66
+#RO;Bistrița-Năsăud County
+Agrieș;47.400;24.135;10
+#RO;Brăila County
+Agaua;44.834;28.076;5
+#RO;Cluj County
+Aghireșu-Fabrici;46.867;23.271;32
+Aghireșu;46.872;23.238;14
+Agriș;46.594;23.521;6
+Agârbiciu;46.770;23.279;6
+#RO;Constanța County
+Agigea;44.093;28.611;54
+Sanatoriul Agigea;44.093;28.642;6
+#RO;Mureș County
+Agrișteu;46.392;24.685;7
+#RO;Neamț County
+Agapia;47.167;26.283;45
+#RO;Satu Mare County
+Agriș;47.881;23.003;11
+#RO;Sibiu County
+Agnita;45.967;24.617;105
+Agârbiciu;46.068;24.194;15
+#RO;Sălaj County
+Agrij;47.067;23.099;14
+Aghireș;47.162;23.018;12
+#RO;Tulcea County
+Agighiol;45.034;28.876;18
+#RU;Altai
+Kosh-Agach;49.993;88.676;57
+#RU;Chelyabinsk
+Agapovka;53.297;59.134;64
+#RU;Dagestan
+Agvali;42.540;46.122;22
+#RU;Khanty-Mansia
+Agirish;61.925;63.023;29
+#RU;Krasnodar Krai
+Agronom;45.140;39.195;38
+Agoy;44.147;39.037;18
+#RU;Krasnoyarsk Krai
+Aginskoye;55.259;94.912;61
+#RU;Leningradskaya Oblast'
+Agalatovo;60.219;30.274;50
+#RU;Tula Oblast
+Ageyevo;54.159;36.469;59
+#SO;Woqooyi Galbeed
+Agabar;9.926;43.917;65
+#ST;São Tomé Island
+Água Izé;0.220;6.728;74
+Agua Porca;0.331;6.711;20
+Agostinho Neto;0.368;6.644;10
+Água-Côco;0.047;6.519;8
+#SV;Usulutan
+San Agustín;13.433;-88.600;21
+#TG;Plateaux
+Agou Gadzépé;6.883;0.733;45
+#TN;Sfax Governorate
+Agareb;34.741;10.525;115
+#TR;Adana
+Ağılboğazı;37.483;35.825;12
+#TR;Afyonkarahisar Province
+Ağzıkara;38.582;30.559;6
+#TR;Aksaray
+Ağaçören;38.875;33.917;58
+#TR;Ağrı
+Büyük Ağrı;39.555;44.063;54
+#TR;Bingöl
+Ağaçeli;38.983;40.700;11
+#TR;Burdur
+Ağlasun;37.649;30.534;45
+#TR;Canakkale
+Ağaköy;40.269;27.150;21
+#TR;Diyarbakır Province
+Ağaçlı;38.517;40.904;0
+#TR;Elazığ
+Ağın;38.944;38.715;40
+#TR;Istanbul
+Ağva;41.138;29.857;88
+Ağaçlı;41.267;28.875;8
+#TR;Kahramanmaraş
+Ağabeyli;37.734;37.116;0
+#TR;Kastamonu
+Ağlı;41.686;33.554;0
+#TR;Nevşehir Province
+Ağıllı;38.474;34.513;6
+#UG;Northern Region
+Agago;2.834;33.334;0
+#US;Arizona
+Aguila;33.943;-113.174;8
+#US;California
+Fetters Hot Springs-Agua Caliente;38.321;-122.487;41
+Agua Dulce;34.496;-118.326;33
+Aguanga;33.443;-116.865;11
+#US;Iowa
+Agency;40.995;-92.307;6
+#US;Maine
+Saint Agatha;47.243;-68.314;8
+#US;Maryland
+Saint Agnes;39.274;-76.675;6
+#US;Missouri
+Agency;39.645;-94.740;7
+#US;Montana
+Crow Agency;45.602;-107.461;16
+Fort Belknap Agency;48.483;-108.765;13
+#US;New Mexico
+Agua Fria;35.654;-106.022;28
+#US;Oregon
+Agate Beach;44.677;-124.062;124
+#US;Texas
+Agua Dulce;31.655;-106.139;30
+Agua Dulce;27.782;-97.909;8
+#UY;Artigas
+Ingeniero Agrónomo Alfredo Mones Quintela;-30.374;-57.664;5
+#UY;Canelones
+Aguas Corrientes;-34.522;-56.394;10
+#UY;Florida
+25 de Agosto;-34.412;-56.402;18
+#UY;Soriano
+Agraciada;-33.810;-58.267;6
+#VE;Falcón
+La Aguada;11.277;-67.464;73
+#VE;Monagas
+Aguasay;9.425;-63.731;0
+#VE;Portuguesa
+Agua Blanca;9.662;-69.107;0
+
+agsborg;Augsburg;DE
+agzbrg;Augsburg;DE
+agram;Zagreb;HR
+agmer;Ajmer;IN
+agro;Agra;IN
+agara;Agra;IN
+ageula;Agra;IN
+agura;Agra;IN
+agratala;Agartala;IN
+agaleutalla;Agartala;IN
+agaratala;Agartala;IN
+agarutara;Agartala;IN
+agrtla;Agartala;IN
+agtoebe;Aktobe;KZ
+agadair;Agadir;MA
+agadyr;Agadir;MA
+agadileu;Agadir;MA
+aghadyr;Agadir;MA
+aguaskal entes;Aguascalientes;MX
+aguaskalentes;Aguascalientes;MX
+aguaskalientes;Aguascalientes;MX
+aguaskalienti;Aguascalientes;MX
+aguaskaljentesas;Aguascalientes;MX
+aguaskaljenteso;Aguascalientes;MX
+agvaskalijentes;Aguascalientes;MX
+aghwaskalyynts;Aguascalientes;MX
+agu asakali atesa;Aguascalientes;MX
+agu askaili entesa;Aguascalientes;MX
+aguasukarientesu;Aguascalientes;MX
+aguyasakyaliyentesa;Aguascalientes;MX
+agwaseukallienteseu;Aguascalientes;MX
+agwyaskalynts;Aguascalientes;MX
+agia petroupole;Saint Petersburg;RU
+agarasaka;Angarsk;RU
+agsalai;Aksaray;TR

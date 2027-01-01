@@ -1,0 +1,33 @@
+#CH;Zurich
+Seuzach Dorf / Pünten-Ifang;47.537;8.729;5
+#CI;Zanzan District
+Ifou;7.243;-3.015;11
+#DE;Baden-Wurttemberg
+Iffezheim;48.822;8.143;50
+#DE;Bavaria
+Iffeldorf;47.767;11.317;27
+#DE;Thuringia
+Ifta;51.067;10.183;13
+#FM;Yap State
+Ifalik Village;7.254;144.453;6
+Ifalik;7.250;144.445;0
+#FR;Brittany
+Iffendic;48.130;-2.036;34
+#FR;Normandy
+Ifs;49.140;-0.349;96
+#MA;Beni Mellal-Khenifra
+Ifrane;31.702;-6.349;130
+#MG;Fitovinany Region
+Ifatsy;-22.400;47.750;150
+#NE;Agadez
+Iferouâne;19.062;8.420;34
+#NG;Ekiti State
+Ifaki;7.789;5.249;92
+#NG;Lagos
+Ifako;6.644;3.325;0
+#NG;Ondo State
+Ifon;6.930;5.774;76
+#NG;Osun State
+Ifon;7.861;4.479;0
+Ifetedo;7.184;4.700;0
+

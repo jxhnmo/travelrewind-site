@@ -1,0 +1,9 @@
+#NG;Akwa Ibom State
+Uquo;4.658;8.059;0
+#OM;Al Buraimi
+Mazāri‘ al ‘Uqdah;24.241;55.842;71
+#SA;Al-Qassim Region
+‘Uqlat aş Şuqūr;25.829;42.201;97
+#SY;Hama
+‘Uqayribāt;35.043;37.464;0
+

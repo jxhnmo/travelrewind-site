@@ -1,0 +1,15 @@
+#KH;Kampong Cham
+Lvea Leu;12.345;105.285;67
+#KH;Kandal
+Lvea Sa;11.455;105.190;18
+#KH;Siem Reap
+Lvea;13.485;103.714;26
+#RU;Moscow Oblast
+L’vovskiy;55.319;37.523;112
+#UA;Kherson
+Lvove;46.794;33.155;26
+#UA;Lviv
+Novyi Lviv;49.815;24.032;400
+
+lvov;Lviv;UA
+lvyv;Lviv;UA

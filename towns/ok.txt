@@ -1,0 +1,278 @@
+#AF;Ghazni
+Ōkak;33.898;67.957;0
+#BE;Flanders
+Okegem;50.856;4.055;21
+#BO;Santa Cruz Department
+Okinawa Uno;-17.219;-62.895;125
+Okinawa Número Uno;-17.233;-62.817;49
+#CA;British Columbia
+Okanagan Mission;49.817;-119.483;384
+Okanagan Falls;49.350;-119.567;23
+Okanagan Centre;50.050;-119.450;5
+#CA;Quebec
+Oka;45.465;-74.089;13
+#CI;Lacs District
+Krou Okoukro;7.358;-5.025;11
+Okabonou;7.362;-4.985;7
+#CI;Lagunes District
+Okouguié;6.042;-4.113;5
+#CI;Vallée du Bandama District
+Oko;7.548;-4.955;13
+Langba Okohou;7.599;-4.684;12
+#CI;Woroba
+Okoudougou;8.329;-5.715;29
+#CM;Centre
+Okola;4.017;11.383;54
+#CZ;Central Bohemia
+Okrouhlo;49.919;14.447;5
+#CZ;South Moravian
+Okrouhlá;49.508;16.732;6
+#CZ;Vysocina
+Okříšky;49.245;15.770;20
+Okrouhlice;49.630;15.491;14
+#DE;Saxony
+Ottendorf-Okrilla;51.183;13.833;101
+#DK;South Denmark
+Oksbøl;55.627;8.288;28
+#GA;Haut-Ogooué
+Okondja;-0.655;13.675;130
+#GB;England
+Okehampton;50.738;-4.002;76
+Child Okeford;50.914;-2.237;11
+#GE;Tbilisi
+Okroq’ana;41.687;44.774;23
+#GR;Central Greece
+Okhthonía;38.525;24.163;5
+#GR;West Greece
+Ókhthia;38.658;21.285;5
+#HR;Brod-Posavina
+Okučani;45.260;17.199;11
+#HR;Split-Dalmatia
+Okrug Gornji;43.495;16.265;28
+#HR;Šibenik-Knin
+Oklaj;43.963;16.077;4
+#HU;Bekes County
+Okány;46.900;21.350;29
+#HU;Szabolcs-Szatmár-Bereg
+Ököritófülpös;47.919;22.508;20
+#ID;Highland Papua
+Oksibil;-4.904;140.630;0
+#ID;South Papua
+Okaba;-8.054;139.657;13
+#IN;Jharkhand
+Okni;24.000;85.355;111
+#JP;Hokkaido
+Okoppe;44.469;143.120;40
+Oketo;43.680;143.590;30
+Okushiri;42.172;139.512;24
+#JP;Mie
+Ōka;34.500;136.550;140
+#JP;Shimane
+Okugano;34.417;131.833;61
+#JP;Tokushima
+Okuno;34.122;134.493;130
+#JP;Tokyo
+Ōkubo;35.703;139.704;163
+#KG;Jalal-Abad Region
+Kyzyl-Oktyabr’;41.102;72.793;36
+#KR;Jeollanam-do
+Okgok;34.990;127.699;0
+#KZ;Kostanay
+Oktyabr’skoye;52.111;65.676;0
+#LA;Salavan Province
+Ban Ôkat-Noy;15.495;105.773;5
+#MK;Struga
+Oktisi;41.233;20.607;27
+#NA;Erongo Region
+Okombahe;-21.358;15.377;13
+#NA;Kunene Region
+Okanguati;-17.436;13.273;9
+#NA;Omusati Region
+Okahao;-17.888;15.067;70
+Okalongo;-17.440;15.332;13
+#NA;Otjozondjupa Region
+Okakarara;-20.588;17.459;56
+Okondjatu;-20.982;18.224;14
+#NG;Abia State
+Oke-Ikpe;4.913;7.319;0
+Okpuala-Ngwa;5.357;7.388;0
+#NG;Akwa Ibom State
+Okoroete;4.541;7.749;0
+Okopedi;4.849;8.126;0
+Oko Ita;5.192;7.895;0
+Ibiaku Ntok Okpo;5.309;7.711;0
+#NG;Anambra
+Uruobo-Okija;5.900;6.843;139
+#NG;Benue State
+Okpoga;7.039;7.812;0
+#NG;Cross River State
+Okpoma;6.597;8.637;0
+#NG;Edo State
+Okada;6.735;5.394;0
+#NG;Imo State
+Okwe;5.777;7.218;0
+#NG;Kogi State
+Okpo;7.216;7.560;0
+#NG;Kwara State
+Oke-Oyi;8.583;4.716;0
+#NG;Ondo State
+Oke-Agbe;7.643;5.759;0
+Oka;7.460;5.802;0
+#NG;Osun State
+Okuku;8.018;4.673;0
+#NG;Oyo State
+Okeho;8.035;3.348;130
+#NG;Rivers State
+Okehi;5.139;7.139;0
+#NO;Finnmark
+Øksfjord;70.239;22.351;5
+#NZ;Taranaki Region
+Okato;-39.200;173.883;6
+#PH;Central Visayas
+Okiot;9.567;123.167;34
+#PL;Greater Poland
+Okonek;53.536;16.852;38
+#PL;Lesser Poland
+Okocim;49.949;20.602;19
+Okleśna;50.031;19.531;10
+#PL;Silesia
+Ostrowy nad Okszą;50.978;19.054;19
+#PL;Świętokrzyskie
+Oksa;50.729;20.101;9
+#RU;Arkhangelskaya
+Oktyabr’skiy;61.089;43.172;90
+Oksovskiy;62.606;39.898;21
+#RU;Belgorod Oblast
+Oktyabr’skiy;50.445;36.361;85
+#RU;Buryatiya Republic
+Okino-Klyuchi;50.598;107.107;11
+#RU;Chelyabinsk
+Oktyabr’skoye;54.412;62.732;0
+#RU;Karachayevo-Cherkesiya Republic
+Kyzyl-Oktyabr’skiy;43.826;41.786;36
+#RU;Khabarovsk
+Oktyabr’skiy;49.057;140.255;60
+Okhotsk;59.362;143.215;56
+#RU;Khanty-Mansia
+Oktyabr’skoye;62.458;66.034;0
+#RU;Kurgan Oblast
+Krasnyy Oktyabr’;55.657;64.813;41
+#RU;Moscow Oblast
+Oktyabr’skiy;55.608;37.977;110
+Sharapova Okhota;55.038;37.479;7
+#RU;Novgorod Oblast
+Okulovka;58.408;33.289;139
+#RU;Omsk Oblast
+Okoneshnikovo;54.840;75.077;55
+#RU;Orenburg Oblast
+Oktyabr’skoye;52.348;55.502;0
+#RU;Perm Krai
+Oktyabr’skiy;56.517;57.205;90
+Okhansk;57.715;55.391;79
+#RU;Ryazan Oblast
+Oktyabr’skiy;54.227;38.894;61
+#RU;Saratov Oblast
+Krasnyy Oktyabr’;51.540;45.704;33
+#RU;Vladimir Oblast
+Krasnyy Oktyabr’;56.117;38.883;100
+Oktyabr’skiy;56.219;42.041;20
+Krasnyy Oktyabr’;56.103;41.384;12
+#RU;Volgograd Oblast
+Oktyabr’skiy;48.655;43.804;35
+Oktyabr’skiy;47.970;43.647;0
+#SK;Nitra Region
+Okoličná na Ostrove;47.804;17.921;15
+#SK;Trnava Region
+Okoč;47.888;17.809;37
+#TR;Antalya
+Okurcalar;36.649;31.704;43
+#TR;Ağrı
+Oklavalı;39.740;42.765;7
+#TR;Elazığ
+Okçular;38.857;40.115;7
+#TR;Istanbul
+Oklalı;41.225;28.478;14
+#TR;Siirt
+Okçular;37.739;42.438;10
+#UA;Crimea
+Okhotnikovo;45.240;33.594;16
+Oktyabr'skoye;45.362;36.368;14
+Okhotskoye;45.486;34.864;13
+Oktyabr’skoye;45.655;33.949;12
+Oktyabr’;45.629;34.553;9
+Oktyabr’skoye;45.399;34.910;6
+Okunevka;45.369;32.764;5
+#UA;Donetsk
+Krasnyy Oktyabr’;48.250;38.200;10
+#UA;Kharkiv
+Okhrimivka;50.335;37.217;6
+#UA;Odesa
+Okny;47.543;29.456;53
+Oksamytne;45.639;28.626;9
+#UA;Poltava
+Okip;50.164;33.199;6
+#UA;Volyn
+Okonsk;51.252;25.550;11
+#UA;Zakarpattia
+Okli Hed;48.011;23.048;6
+Okruhla;48.088;23.664;6
+#UA;Zaporizhzhia
+Okhrimivka;46.507;35.288;21
+#US;Florida
+Okeechobee;27.244;-80.830;56
+#US;Illinois
+Okawville;38.434;-89.550;14
+#US;Iowa
+Okoboji;43.386;-95.148;8
+#US;Mississippi
+Okolona;34.002;-88.755;26
+#US;Oklahoma
+Okmulgee;35.623;-95.961;122
+Okemah;35.433;-96.305;32
+Okarche;35.726;-97.976;13
+Okeene;36.116;-98.317;12
+Okay;35.851;-95.318;6
+#US;Pennsylvania
+Oklahoma;40.581;-79.574;8
+Oklahoma;41.114;-78.733;8
+#US;Washington
+Okanogan;48.361;-119.583;26
+#US;Wisconsin
+Okauchee Lake;43.123;-88.441;44
+
+okvil;Oakville;CA
+okeubil;Oakville;CA
+okubiru;Oakville;CA
+okadzaki;Okazaki;JP
+okasaki;Okazaki;JP
+okajaki si;Okazaki;JP
+okajama;Okayama;JP
+okho de agua;Ojo de Agua;MX
+okeni;Okene;NG
+oklan;Auckland;NZ
+oklend;Auckland;NZ
+okalanda;Auckland;NZ
+okalenda;Auckland;NZ
+okeullaendeu;Auckland;NZ
+oklainda;Auckland;NZ
+okurando;Auckland;NZ
+okla city;Oklahoma City;US
+oklachoma siti;Oklahoma City;US
+oklahoma;Oklahoma City;US
+oklakhoma;Oklahoma City;US
+oklaxoma shehiri;Oklahoma City;US
+okalahoma siti;Oklahoma City;US
+okeullahomasiti;Oklahoma City;US
+okurahomashiti;Oklahoma City;US
+okland;Oakland;US
+oklend;Oakland;US
+okalanda;Oakland;US
+okalyanda;Oakland;US
+okeullaendeu;Oakland;US
+oklant;Oakland;US
+okurando;Oakland;US
+oksnard;Oxnard;US
+okasanarda;Oxnard;US
+okkusunado;Oxnard;US
+oknard;Oxnard;US
+oksanarda;Oxnard;US

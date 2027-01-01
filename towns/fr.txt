@@ -1,0 +1,1945 @@
+#AG;Saint Peter Parish
+Freemans;17.079;-61.786;9
+#AG;Saint Philip Parish
+Freetown;17.048;-61.703;6
+#AL;Fier County
+Fratar;40.500;19.817;0
+Frakulla e Madhe;40.656;19.503;0
+#AL;Gjirokastër County
+Frashër;40.369;20.424;0
+#AR;Chaco
+Los Frentones;-26.407;-61.413;66
+#AR;Cordoba
+Freyre;-31.165;-62.096;76
+La Francia;-31.406;-62.633;35
+San Francisco del Chañar;-29.788;-63.944;21
+#AR;Formosa
+San Francisco de Laishi;-26.244;-58.630;44
+#AR;Jujuy
+Fraile Pintado;-23.941;-64.801;137
+#AR;Mendoza
+Fray Luis Beltrán;-33.007;-68.657;78
+#AR;Rio Negro
+Fray Luis Beltrán;-39.314;-65.760;63
+#AR;San Luis
+San Francisco del Monte de Oro;-32.600;-66.127;33
+#AR;Santa Fe
+Fray Luis A. Beltrán;-32.791;-60.728;144
+Franck;-31.587;-60.939;63
+#AR;Santiago del Estero
+Frías;-28.638;-65.129;0
+#AT;Burgenland
+Frauenkirchen;47.837;16.926;30
+#AT;Carinthia
+Friesach;46.955;14.406;19
+Fresach;46.716;13.691;6
+Fresen;46.705;14.045;0
+Frauenstein;46.814;14.294;0
+#AT;Lower Austria
+Frankenfels;47.982;15.326;19
+Frohsdorf;47.751;16.264;12
+Friedersbach;48.583;15.267;5
+#AT;Styria
+Frohnleiten;47.267;15.317;32
+Freidorf an der Laßnitz;46.817;15.250;13
+Sankt Peter-Freienstein;47.396;15.032;10
+Fressnitz;47.545;15.534;9
+Freßnitzviertel;47.167;15.383;9
+Frauenburg;47.200;14.433;6
+Frojach;47.131;14.309;5
+Fresen;47.273;15.708;5
+Friedberg;47.433;16.050;3
+Schrems bei Frohnleiten;47.280;15.362;3
+Frannach;46.913;15.634;2
+Freiland bei Deutschlandsberg;46.833;15.133;2
+Frauenberg;47.429;15.342;1
+#AT;Tyrol
+Fritzens;47.305;11.589;22
+#AT;Upper Austria
+Freistadt;48.511;14.505;77
+Frankenmarkt;47.983;13.417;24
+Freindorf;48.226;14.295;24
+Frankenburg;48.068;13.491;21
+Sankt Oswald bei Freistadt;48.500;14.583;17
+Friedburg;48.017;13.250;8
+Fraham;48.284;14.031;6
+Sankt Leonhard bei Freistadt;48.444;14.678;6
+Friedrichsdorf;48.174;13.056;6
+Windhaag bei Freistadt;48.588;14.562;5
+#AT;Vorarlberg
+Frastanz;47.217;9.630;67
+Fraxern;47.315;9.674;8
+#AU;Australian Capital Territory
+Franklin;-35.199;149.143;63
+Fraser;-35.192;149.045;20
+#AU;New South Wales
+Frenchs Forest;-33.748;151.223;133
+Freshwater;-33.779;151.286;86
+Freemans Reach;-33.558;150.796;20
+Point Frederick;-33.440;151.343;18
+Frederickton;-31.037;152.875;14
+#AU;Queensland
+Frenchville;-23.348;150.544;86
+Freshwater;-16.883;145.717;20
+#AU;South Australia
+Freeling;-34.454;138.809;22
+Frewville;-34.948;138.631;9
+#AU;Tasmania
+Franklin;-43.089;147.009;11
+#AU;Victoria
+Frankston;-38.145;145.123;373
+Frankston South;-38.166;145.136;188
+Frankston North;-38.124;145.148;58
+#AU;Western Australia
+Fremantle;-32.056;115.746;86
+East Fremantle;-32.038;115.768;72
+North Fremantle;-32.033;115.750;32
+South Fremantle;-32.069;115.755;30
+#BE;Wallonia
+Frasnes-lez-Buissenal;50.668;3.620;109
+Froidchapelle;50.151;4.327;36
+Frasnes-lez-Gosselies;50.538;4.452;34
+Froyennes;50.622;3.355;21
+Fraipont;50.565;5.722;20
+Francorchamps;50.454;5.953;20
+Franière;50.437;4.732;19
+Fraire;50.261;4.508;15
+Frasnes;50.080;4.514;12
+Yernée-Fraineux;50.528;5.382;8
+Fraiture;50.479;5.419;7
+Freux;49.971;5.449;7
+Fronville;50.294;5.422;7
+Fayt-le-Franc;50.357;3.775;6
+Frasnes-lez-Anvaing;50.692;3.636;0
+#BO;Chuquisaca Department
+San Francisco;-20.717;-64.700;0
+#BR;Bahia
+Água Fria;-11.867;-38.767;145
+Muquém do São Francisco;-12.066;-43.549;104
+#BR;Ceará
+Frecheirinha;-3.760;-40.816;141
+#BR;Goiás
+São Francisco de Goiás;-15.931;-49.261;64
+Água Fria de Goiás;-14.979;-47.782;50
+#BR;Maranhão
+São Francisco do Maranhão;-6.251;-42.870;122
+São Francisco do Brejão;-5.123;-47.386;91
+Tasso Fragoso;-8.475;-45.743;89
+#BR;Minas Gerais
+Fronteira;-20.268;-49.199;145
+Frei Inocêncio;-18.565;-41.914;82
+Francisco Badaró;-16.992;-42.352;74
+São Francisco de Paula;-20.710;-44.985;62
+São Francisco de Sales;-19.863;-49.774;57
+Frei Gaspar;-18.066;-41.429;56
+Franciscópolis;-17.960;-42.009;50
+São Francisco do Glória;-20.789;-42.267;48
+Fruta de Leite;-16.117;-42.528;46
+Francisco Dumont;-17.315;-44.234;45
+Fronteira dos Vales;-16.890;-40.925;43
+Frei Lagonegro;-18.168;-42.766;34
+#BR;Paraná
+Francisco Alves;-24.066;-53.848;81
+Paulo Frontin;-26.040;-50.836;63
+Paula Freitas;-26.208;-50.938;57
+#BR;Paraíba
+São Francisco;-6.619;-38.094;31
+Frei Martinho;-6.403;-36.456;28
+Frei Vital - Porto do Capim - Quinze de Nov - Nassau e Nova II;-7.115;-34.892;9
+#BR;Pará
+São Francisco do Pará;-1.169;-47.795;149
+#BR;Pernambuco
+Frei Miguelinho;-7.940;-35.912;141
+#BR;Piauí
+Fronteiras;-7.088;-40.616;117
+Francisco Santos;-6.993;-41.138;82
+Lagoa de São Francisco;-4.393;-41.601;63
+São Francisco de Assis do Piauí;-8.238;-41.686;56
+São João da Fronteira;-3.956;-41.258;55
+São Francisco do Piauí;-7.251;-42.543;54
+Francinópolis;-6.396;-42.262;45
+Francisco Ayres;-6.623;-42.693;44
+Riacho Frio;-10.125;-44.953;42
+Passagem Franca do Piauí;-5.858;-42.440;41
+Francisco Macedo;-7.331;-40.788;29
+#BR;Rio Grande do Norte
+São Francisco do Oeste;-5.975;-38.152;42
+Frutuoso Gomes;-6.160;-37.842;41
+Francisco Dantas;-6.089;-38.123;27
+São Francisco do Oeste;-5.999;-38.171;0
+#BR;Rio Grande do Sul
+Dona Francisca;-29.622;-53.357;31
+#BR;Rio de Janeiro
+Engenheiro Paulo de Frontin;-22.550;-43.678;126
+São Francisco de Itabapoana;-21.477;-41.108;0
+#BR;Santa Catarina
+Coronel Freitas;-26.909;-52.703;104
+Águas Frias;-26.880;-52.859;28
+Frei Rogério;-27.175;-50.805;24
+#BR;Sergipe
+Frei Paulo;-10.549;-37.534;145
+Santana do São Francisco;-10.291;-36.608;73
+São Francisco;-10.333;-36.888;32
+Amparo do São Francisco;-10.134;-36.930;22
+#BR;São Paulo
+Freguesia do Ó;-23.499;-46.700;1372
+Três Fronteiras;-20.235;-50.890;68
+São Francisco;-20.359;-50.697;26
+#BS;South Eleuthera
+Freetown;24.779;-76.277;31
+#BZ;Cayo District
+Franks Eddy;17.261;-88.637;7
+#CA;Alberta
+Fraser;53.610;-113.373;33
+#CA;British Columbia
+Fraser Heights;49.200;-122.783;250
+East Richmond-Fraser Lands;49.160;-123.030;46
+Fruitvale;49.117;-117.552;35
+French Creek;49.341;-124.355;10
+Fraser Lake;54.058;-124.850;10
+#CA;Manitoba
+Sir John Franklin;49.870;-97.200;26
+Fraipont;49.822;-97.058;20
+St. François Xavier;49.913;-97.542;7
+#CA;New Brunswick
+Fredericton Northside;45.976;-66.641;282
+Downtown Fredericton;45.962;-66.640;52
+Uptown Fredericton;45.943;-66.670;41
+Fredericton Junction;45.660;-66.614;7
+#CA;Ontario
+Fort Frances;48.617;-93.400;77
+Central Frederick;43.455;-80.479;38
+#CA;Quebec
+Saint-François-Xavier-de-Brompton;45.534;-72.049;21
+Franklin;45.033;-73.916;17
+Saint-François-de-la-Rivière-du-Sud;46.887;-70.715;16
+Saint-Frédéric;46.296;-70.975;11
+Saint-François-d'Assise;47.984;-67.161;7
+#CH;Aargau
+Frick;47.512;8.025;46
+#CH;Basel-Landschaft
+Frenkendorf;47.507;7.716;62
+#CH;Bern
+Frutigen;46.587;7.649;67
+Fraubrunnen;47.086;7.527;16
+Frauenkappelen;46.954;7.338;13
+#CH;Schwyz
+Freienbach;47.205;8.758;143
+#CH;Vaud
+Froideville;46.601;6.681;15
+#CH;Zurich
+Zürich (Kreis 3) / Friesenberg;47.364;8.504;99
+Freienstein;47.533;8.585;16
+Kloten / Freienberg (Chanzler-Chlini Chaseren);47.466;8.581;16
+Schlieren / Freiestrasse;47.396;8.442;12
+Dübendorf / Frickenbuck;47.391;8.632;8
+Zumikon / Fröschgüllen;47.336;8.615;5
+#CI;Bas-Sassandra District
+Fresco;5.082;-5.569;0
+#CI;Comoé District
+Fronobo;6.709;-4.379;33
+Frambo;5.127;-2.961;33
+Frondobo;6.545;-4.651;10
+#CI;Montagnes
+Fransobli;7.530;-7.250;42
+#CI;Woroba
+Frototou;8.596;-6.611;22
+#CL;Atacama
+Freirina;-28.509;-71.081;60
+#CL;Los Lagos Region
+Fresia;-41.154;-73.421;114
+#CL;O'Higgins Region
+San Francisco de Mostazal;-33.982;-70.710;120
+#CL;Santiago Metropolitan
+Villa Presidente Frei;-33.461;-70.580;150
+#CO;Antioquia
+San Francisco;6.117;-75.983;28
+San Francisco;5.964;-75.102;0
+#CO;Caquetá
+San José del Fragua;1.332;-75.974;0
+#CO;Cundinamarca
+San Francisco;4.979;-74.293;28
+#CO;Putumayo Department
+San Francisco;1.176;-76.878;44
+#CO;Tolima Department
+Frías;5.030;-75.009;12
+#CR;Heredia Province
+San Francisco;9.994;-84.127;559
+#CU;Havana
+San Francisco de Paula;23.063;-82.296;14
+#CU;Santiago de Cuba Province
+Segundo Frente;20.414;-75.496;0
+#CV;Praia
+Achada Grande Frente;14.918;-23.501;40
+São Francisco;14.979;-23.493;12
+#CV;São Vicente
+Fonte Francês;16.879;-24.981;33
+#CY;Ammochostos
+Frénaros;35.041;33.922;34
+#CZ;Carlsbad Region
+Františkovy Lázně;50.120;12.352;56
+#CZ;Liberec Region
+Frýdlant;50.921;15.080;73
+Frýdštejn;50.652;15.159;8
+#CZ;Moravian-Silesian Region
+Frenštát pod Radhoštěm;49.548;18.211;105
+Frýdlant nad Ostravicí;49.593;18.360;98
+Fryčovice;49.667;18.223;24
+#CZ;South Bohemian Region
+Frymburk;48.661;14.166;14
+#CZ;Zlín
+Fryšták;49.285;17.683;38
+Francova Lhota;49.202;18.112;15
+#DE;Baden-Wurttemberg
+Frickenhausen;48.594;9.360;88
+Fronreute;47.871;9.569;45
+Freudenberg;49.753;9.327;41
+Friolzheim;48.833;8.833;36
+Fridingen an der Donau;48.020;8.923;33
+Frickingen;47.814;9.273;27
+Freudental;49.010;9.059;23
+Friedenweiler;47.918;8.256;22
+Frittlingen;48.127;8.708;21
+Friesenheim;48.367;7.883;0
+#DE;Bavaria
+Freystadt;49.200;11.330;86
+Freyung;48.810;13.548;70
+Frensdorf;49.817;10.867;48
+Frammersbach;50.065;9.469;47
+Frontenhausen;48.546;12.531;44
+Freudenberg;49.483;11.983;43
+Fridolfing;47.998;12.826;41
+Fraunberg;48.367;12.000;32
+Frasdorf;47.804;12.285;30
+Frauenau;48.989;13.301;30
+Freihung;49.621;11.908;26
+Fremdingen;48.972;10.458;22
+Friesenried;47.875;10.535;15
+Frauenneuharting;48.039;12.048;14
+Friedenfels;49.883;12.101;14
+Frickenhausen;49.671;10.093;13
+Frankenwinheim;49.887;10.314;10
+#DE;Brandenburg
+Bad Freienwalde;52.787;14.030;131
+Friedland;52.105;14.264;36
+Friesack;52.738;12.580;28
+Friedrichswalde;53.029;13.707;9
+Frauendorf;51.415;13.770;8
+#DE;Hamburg
+Francop;53.508;9.848;7
+#DE;Hesse
+Fritzlar;51.132;9.276;148
+Frielendorf;50.971;9.323;82
+Fronhausen;50.700;8.700;41
+Frankenau;51.093;8.934;36
+Freiensteinau;50.425;9.403;34
+Fränkisch-Crumbach;49.746;8.859;34
+Friedewald;50.883;9.867;24
+Frauenstein;50.064;8.153;24
+#DE;Lower Saxony
+Friedland;51.419;9.918;126
+Friedeburg;53.454;7.831;106
+Gemeinde Friedland;51.417;9.933;106
+Freren;52.487;7.544;52
+Freden;51.928;9.893;34
+Freiburg (Elbe) Flecken;53.825;9.288;19
+Fresenburg;52.883;7.310;9
+Freistatt;52.623;8.652;9
+Frellstedt;52.206;10.915;9
+Frelsdorf;53.491;8.899;7
+Frankenfeld;52.768;9.430;6
+Fredenbeck;53.525;9.407;0
+#DE;Mecklenburg-Vorpommern
+Friedland;53.672;13.551;70
+Franzburg;54.186;12.882;18
+Friedrichsruhe;53.528;11.751;8
+#DE;North Rhine-Westphalia
+Friesdorf;50.696;7.129;84
+Friedrichsdorf;51.938;8.487;56
+Bad Fredeburg;51.189;8.310;40
+Fretter;51.194;8.048;13
+Freialdenhoven;50.928;6.249;10
+#DE;Rheinland-Pfalz
+Freinsheim;49.506;8.212;50
+Frohnen;50.631;7.344;47
+Thaleischweiler-Fröschen;49.267;7.583;35
+Friesenhagen;50.904;7.810;17
+Framersheim;49.758;8.174;17
+Freckenfeld;49.065;8.114;16
+Freudenburg;49.543;6.533;15
+Friedelsheim;49.447;8.223;15
+Heuchelheim bei Frankenthal;49.563;8.291;12
+Friedewald;50.711;7.960;12
+Frankenstein;49.440;7.977;11
+Freisbach;49.272;8.272;10
+Frei-Laubersheim;49.800;7.900;10
+Freimersheim;49.270;8.224;9
+Frankweiler;49.228;8.058;9
+Frankeneck;49.376;8.049;9
+Freilingen;50.559;7.835;7
+Freirachdorf;50.583;7.717;7
+Friesenheim;49.836;8.257;6
+Frücht;50.317;7.683;6
+Freimersheim;49.708;8.089;6
+Frohnhofen;49.454;7.299;6
+Frauenberg;49.667;7.283;5
+Frettenheim;49.760;8.245;3
+Franzenheim;49.683;6.683;3
+Frankelbach;49.533;7.633;3
+Dennweiler-Frohnbach;49.583;7.383;3
+Fronhofen;49.983;7.467;2
+#DE;Saarland
+Friedrichsthal;49.328;7.096;114
+Freisen;49.550;7.250;88
+#DE;Saxony
+Frankenberg;50.913;13.040;137
+Friedrichstadt;51.060;13.708;99
+Frohburg;51.057;12.557;80
+Fraureuth;50.700;12.350;58
+Frauenstein;50.803;13.538;34
+Friedersdorf;51.024;14.562;15
+Frankenstein;50.901;13.209;12
+Frankenthal;51.131;14.109;11
+#DE;Saxony-Anhalt
+Friedrichstadt;51.888;12.669;77
+Freyburg;51.214;11.768;45
+Friedersdorf;51.648;12.366;20
+Frankleben;51.311;11.929;16
+Frose;51.796;11.379;15
+Friedrichsbrunn;51.690;11.037;11
+Freckleben;51.702;11.546;8
+Friedeburg;51.621;11.743;5
+#DE;Schleswig-Holstein
+Friedrichstadt;54.376;9.087;25
+Friedrichskoog;54.009;8.885;24
+Friedrichsort;54.394;10.176;21
+Freienwill;54.728;9.494;15
+Friedrichsholm;54.302;9.427;5
+Frestedt;54.026;9.179;4
+Fredesdorf;53.876;10.197;4
+Friedrich-Wilhelm-Lübke-Koog;54.867;8.633;2
+Fresendelf;54.394;9.247;1
+Friedrichsgabekoog;54.150;8.950;1
+Friedrichsgraben;54.275;9.416;1
+Fredeburg;53.674;10.725;0
+#DE;State of Berlin
+Friedrichshain;52.516;13.455;1178
+Friedrichsfelde;52.506;13.508;554
+Friedenau;52.471;13.328;280
+Französisch Buchholz;52.602;13.430;214
+Friedrichshagen;52.451;13.625;190
+Frohnau;52.633;13.290;167
+#DE;Thuringia
+Bad Frankenhausen;51.356;11.100;97
+Friedrichroda;50.858;10.565;74
+Frienstedt;50.953;10.906;13
+Frankenheim;50.545;10.068;13
+Friemar;50.977;10.789;12
+Frauenprießnitz;51.017;11.733;12
+Frauenwald;50.584;10.858;11
+Freienbessingen;51.233;10.767;10
+Frauensee;50.878;10.142;10
+Frankenhain;50.757;10.788;8
+Frömmstedt;51.261;11.040;6
+Friedrichswerth;50.994;10.545;6
+Frankenroda;51.100;10.283;4
+Friedelshausen;50.658;10.237;4
+Freienorla;50.767;11.550;4
+Frohnsdorf;50.942;12.579;3
+Freienhagen;51.417;10.050;3
+Fretterode;51.317;10.000;2
+Frankendorf;50.967;11.450;2
+#DK;Capital Region
+Frederiksværk;55.971;12.023;127
+Fredensborg;55.976;12.403;89
+#DK;Central Jutland
+Framlev;56.157;10.013;31
+#DK;North Denmark
+Frejlev;57.006;9.817;31
+#DK;Zealand
+Frederiksberg;55.416;11.569;31
+#DO;Nacional
+Villa Francisca;18.483;-69.889;502
+#EC;El Oro
+Loma de Franco;-3.343;-79.793;0
+#EC;Esmeraldas
+San Francisco de Onzole;0.887;-79.078;0
+#EC;Imbabura
+San Francisco de Natabuela;0.338;-78.194;0
+#EC;Morona-Santiago Province
+San Francisco de Chinimbimi;-2.679;-78.215;0
+#EC;Orellana Province
+Puerto Francisco de Orellana;-0.450;-76.997;481
+#EC;Zamora Chinchipe
+San Francisco del Vergel;-4.678;-79.046;0
+#ES;Andalusia
+Vejer de la Frontera;36.252;-5.967;130
+Palos de la Frontera;37.235;-6.895;111
+Jimena de la Frontera;36.435;-5.454;67
+Cortes de la Frontera;36.617;-5.343;36
+Castellar de la Frontera;36.317;-5.454;30
+Frigiliana;36.787;-3.894;26
+Rosal de la Frontera;37.968;-7.219;18
+Frailes;37.486;-3.837;18
+Freila;37.530;-2.908;11
+#ES;Aragon
+Fraga;41.523;0.349;143
+El Frasno;41.414;-1.496;5
+Fréscano;41.883;-1.450;2
+Frías de Albarracín;40.338;-1.615;2
+Torralba de los Frailes;41.036;-1.660;1
+#ES;Asturias
+El Franco;43.555;-6.866;38
+#ES;Balearic Islands
+Sant Francesc de Formentera;38.706;1.429;27
+#ES;Canary Islands
+Frontera;27.754;-18.004;40
+#ES;Castille and León
+Fresno El Viejo;41.198;-5.144;12
+Frómista;42.267;-4.405;9
+Fresno de la Vega;42.345;-5.536;6
+Fresno de la Ribera;41.529;-5.567;4
+Fresnillo de las Dueñas;41.647;-3.646;4
+Frías;42.762;-3.294;4
+Aldeaseca de la Frontera;40.942;-5.207;3
+Fresno de Cantespino;41.368;-3.499;3
+Royuela de Río Franco;42.002;-3.955;3
+Zorita de la Frontera;41.015;-5.197;3
+Frades de la Sierra;40.657;-5.782;3
+Frechilla;42.138;-4.841;2
+Friera de Valverde;41.912;-5.842;2
+Fresno de Sayago;41.318;-5.971;2
+Fresneda de Cuéllar;41.319;-4.449;2
+Fresno de la Polvorosa;42.083;-5.770;2
+Frumales;41.383;-4.186;2
+Nava de Francia;40.536;-6.116;1
+Fresnedoso;40.436;-5.710;1
+Fresneda de la Sierra Tirón;42.315;-3.136;1
+Fresneña;42.414;-3.135;1
+Fresnedilla;40.232;-4.622;1
+Frandovínez;42.310;-3.838;1
+Sardón de los Frailes;41.214;-6.271;1
+Fresno de la Fuente;41.392;-3.645;1
+Fresno de Rodilla;42.421;-3.485;0
+Sequera de Fresno;41.366;-3.546;0
+Fresno de Caracena;41.452;-3.091;0
+Frechilla de Almazán;41.427;-2.514;0
+Fresno del Río;42.682;-4.817;0
+#ES;Castille-La Mancha
+Fuente el Fresno;39.228;-3.775;35
+La Frontera;40.402;-2.217;2
+Málaga del Fresno;40.787;-3.245;2
+Fresneda de Altarejos;39.926;-2.315;1
+Fresneda de la Sierra;40.391;-2.142;1
+Arroyo de las Fraguas;41.102;-3.130;0
+#ES;Catalonia
+Ribes de Freser;42.304;2.168;20
+Sant Fruitós de Bages;41.750;1.867;0
+Sant Guim de Freixenet;41.656;1.420;0
+Les Franqueses del Vallès;41.619;2.298;0
+#ES;Extremadura
+Oliva de la Frontera;38.276;-6.919;57
+Fregenal de la Sierra;38.169;-6.654;49
+Villanueva del Fresno;38.376;-7.168;36
+Ribera del Fresno;38.552;-6.238;33
+Valverde del Fresno;40.222;-6.878;26
+Fresnedoso de Ibor;39.684;-5.509;3
+#ES;Galicia
+Friol;43.032;-7.795;45
+Franza;43.450;-8.217;5
+Frades;43.050;-8.294;0
+#ES;Madrid
+Aldea del Fresno;40.324;-4.203;20
+Fresno de Torote;40.590;-3.410;17
+Fresnedillas;40.487;-4.171;11
+#ES;Navarre
+Murillo el Fruto;42.393;-1.460;7
+#ES;Valencia
+Hondón de los Frailes;38.274;-0.929;11
+#FR;Auvergne-Rhône-Alpes
+Saint-François;46.415;3.905;136
+Francheville;45.736;4.764;121
+Fraisses;45.388;4.264;40
+Froges;45.274;5.921;35
+Frans;45.993;4.778;20
+Arâches-la-Frasse;46.043;6.631;19
+Frontonas;45.645;5.197;19
+Frangy;46.020;5.932;18
+Frontenex;45.633;6.312;17
+Le Champ-près-Froges;45.280;5.940;12
+Saint-Martin-du-Frêne;46.136;5.550;11
+Francheleins;46.074;4.809;11
+Rignieux-le-Franc;45.940;5.186;9
+La Frette;45.389;5.359;9
+Frontenas;45.926;4.618;9
+Francin;45.499;6.034;8
+Chainaz-les-Frasses;45.773;5.996;6
+Saint-Front;44.976;4.143;5
+#FR;Bourgogne-Franche-Comté
+Froideconche;47.821;6.415;20
+Franois;47.231;5.929;18
+Frasne;46.856;6.159;17
+Fraisans;47.149;5.761;13
+Frotey-lès-Vesoul;47.621;6.188;13
+Ancy-le-Franc;47.776;4.164;11
+Frahier-et-Chatebier;47.667;6.750;11
+Fontaine-Française;47.516;5.373;9
+Fragnes;46.836;4.845;9
+Frontenaud;46.552;5.292;7
+Fresse;47.763;6.633;6
+Frambouhans;47.219;6.765;6
+Fretigney-et-Velloreille;47.483;5.933;6
+Pouilley-Français;47.206;5.845;6
+Frangy-en-Bresse;46.733;5.333;6
+Frotey-lès-Lure;47.655;6.553;5
+Fresne-Saint-Mamès;47.546;5.861;5
+#FR;Brittany
+La Fresnais;48.596;-1.843;21
+Fréhel;48.633;-2.367;15
+Saint-Frégant;48.604;-4.367;6
+#FR;Centre-Val de Loire
+Francueil;47.313;1.084;10
+Fréteval;47.890;1.208;9
+Fresnes;47.435;1.412;8
+Francourville;48.406;1.660;8
+Frazé;48.261;1.100;5
+#FR;Grand Est
+Freyming-Merlebach;49.150;6.783;145
+Frouard;48.760;6.130;71
+Fraize;48.187;6.998;30
+Fresse-sur-Moselle;47.876;6.786;22
+Frignicourt;48.700;4.592;18
+Froncles;48.298;5.146;17
+La Francheville;49.729;4.713;16
+Fréland;48.172;7.192;14
+Fromelennes;50.123;4.860;11
+Freistroff;49.282;6.490;9
+Rombach-le-Franc;48.283;7.262;9
+Francaltroff;48.962;6.798;7
+Fresnes-en-Woëvre;49.096;5.630;7
+Frœningen;47.683;7.267;6
+Francheval;49.701;5.049;6
+Frauenberg;49.136;7.126;6
+Frolois;48.565;6.126;6
+Friesen;47.565;7.151;5
+Friesenheim;48.309;7.671;5
+Frœschwiller;48.944;7.722;5
+#FR;Hauts-de-France
+Fresnes-sur-Escaut;50.434;3.578;76
+Friville-Escarbotin;50.086;1.546;49
+Frévent;50.276;2.287;41
+Fretin;50.557;3.137;30
+Fresnoy-le-Grand;49.948;3.418;30
+Fruges;50.515;2.133;29
+Fressenneville;50.068;1.578;24
+Frelinghien;50.717;2.933;24
+Neuilly-Saint-Front;49.170;3.264;21
+Fréthun;50.917;1.825;12
+Fressain;50.287;3.194;10
+Froissy;49.568;2.222;9
+Fromelles;50.607;2.853;9
+Fresnicourt-le-Dolmen;50.419;2.600;9
+Fresnoy-en-Thelle;49.200;2.270;9
+Boissy-Fresnoy;49.164;2.870;8
+Frières-Faillouël;49.688;3.243;8
+Fresneaux-Montchevreuil;49.281;2.003;8
+Frencq;50.561;1.699;7
+Friaucourt;50.089;1.476;7
+Fresnoy-la-Rivière;49.285;2.917;7
+Villers-Saint-Frambourg;49.255;2.640;6
+Fressin;50.450;2.050;6
+Frocourt;49.383;2.085;5
+Franleu;50.099;1.641;5
+Fressies;50.256;3.195;5
+Francières;49.449;2.679;5
+#FR;New Aquitaine
+Frontenay-Rohan-Rohan;46.253;-0.538;28
+La Lande-de-Fronsac;44.980;-0.381;20
+Fronsac;44.924;-0.272;10
+Saint-Front-de-Pradoux;45.055;0.364;10
+Cadillac-en-Fronsadais;44.967;-0.373;10
+Couze-et-Saint-Front;44.827;0.706;8
+François;46.371;-0.346;8
+Francescas;44.064;0.428;7
+Frontenac;44.738;-0.163;7
+Fresselines;46.383;1.683;7
+Saint-Michel-de-Fronsac;44.930;-0.304;6
+Marillac-le-Franc;45.733;0.433;6
+Saint-Genès-de-Fronsac;45.025;-0.357;6
+Saint-Front-sur-Lémance;44.576;0.971;6
+Fromental;46.159;1.398;6
+Saint-Front-la-Rivière;45.472;0.727;5
+#FR;Normandy
+Frénouville;49.137;-0.245;20
+Merville-Franceville-Plage;49.272;-0.196;16
+Francheville;48.786;0.850;12
+Freneuse;49.317;1.083;10
+Froberville;49.722;0.334;8
+Le Fresne-Camilly;49.260;-0.488;8
+La Ferté-Frênel;48.842;0.511;7
+Frênes;48.785;-0.682;7
+Saint-Fraimbault;48.483;-0.700;7
+Fresney-le-Puceux;49.063;-0.370;7
+Saint-Fromond;49.221;-1.090;7
+Fresnoy-Folny;49.888;1.428;7
+Fresne-le-Plan;49.412;1.295;5
+Notre-Dame-de-Fresnay;48.963;0.043;0
+#FR;Occitanie
+Frouzins;43.515;1.325;64
+Fronton;43.840;1.389;44
+Fréjairolles;43.881;2.232;11
+Latour-de-France;42.769;2.653;10
+Saint-Étienne-Vallée-Française;44.167;3.841;5
+Fréjeville;43.611;2.142;5
+#FR;Pays de la Loire
+Frossay;47.245;-1.936;25
+Fresnay-sur-Sarthe;48.282;0.021;24
+Freigné;47.549;-1.123;10
+Froidfond;46.869;-1.759;10
+Saint-Fraimbault-de-Prières;48.349;-0.581;10
+Fresnay-en-Retz;47.024;-1.876;9
+Saint-Martin-de-Fraigneau;46.435;-0.745;9
+La Fresnaye-sur-Chédouet;48.447;0.255;9
+Fromentières;47.864;-0.667;8
+Le Fresne-sur-Loire;47.401;-0.928;7
+#FR;Provence-Alpes-Côte d'Azur
+Rue de France;43.695;7.254;51
+La Garde-Freinet;43.317;6.469;18
+#FR;Île-de-France
+Tremblay-en-France;48.950;2.568;356
+La Frette-sur-Seine;48.981;2.179;46
+Freneuse;49.048;1.602;36
+Puiseux-en-France;49.056;2.500;31
+Roissy-en-France;49.004;2.517;27
+Villiers-Saint-Fréderic;48.817;1.883;26
+Moncourt-Fromonville;48.307;2.705;25
+Frépillon;49.052;2.205;24
+Baillet-en-France;49.062;2.299;18
+Belloy-en-France;49.088;2.372;16
+Bonneuil-en-France;48.974;2.432;8
+Mareil-en-France;49.070;2.426;6
+#GB;England
+Frimley;51.317;-0.745;127
+Frodsham;53.295;-2.727;90
+Freckleton;53.754;-2.865;80
+Freshwater;50.684;-1.526;78
+Chapel en le Frith;53.324;-1.913;66
+Frimley Green;51.306;-0.733;57
+Fremington;51.070;-4.137;43
+Framlingham;52.221;1.342;31
+Frizington;54.542;-3.495;17
+Monk Fryston;53.762;-1.238;17
+Friston;50.764;0.199;16
+Frampton on Severn;51.771;-2.364;14
+Frogmore;51.718;-0.335;12
+Freethorpe;52.593;1.556;10
+Fressingfield;52.347;1.318;8
+Frant;51.098;0.272;8
+Fritwell;51.960;-1.233;7
+Framfield;50.963;0.128;7
+Frosterley;54.726;-1.959;6
+Fringford;51.953;-1.123;6
+Frieth;51.605;-0.852;6
+Freshford;51.339;-2.303;0
+Frilford;51.671;-1.364;0
+#GB;Scotland
+Fraserburgh;57.687;-2.018;126
+Freuchie;56.247;-3.159;12
+Friockheim;56.637;-2.668;10
+#GB;Wales
+Freystrop;51.763;-4.960;0
+#GP;Guadeloupe
+Saint-François;16.252;-61.273;127
+#GR;Central Greece
+Frantzís;38.850;22.388;6
+#GR;South Aegean
+Fry;35.416;26.923;4
+#GR;Thessaly
+Frágko;39.356;21.843;5
+#GT;Alta Verapaz
+Fray Bartolomé de Las Casas;15.805;-89.861;0
+#GT;Petén
+San Francisco;16.798;-89.935;40
+#GT;Quetzaltenango
+San Francisco la Unión;14.924;-91.542;12
+#HN;Atlántida Department
+San Francisco;15.650;-87.050;28
+#HN;Bay Islands
+French Harbor;16.350;-86.433;27
+#HN;Choluteca Department
+San Francisco;13.367;-86.900;9
+#HN;Colón Department
+Francia;15.850;-85.583;13
+#HN;Francisco Morazán Department
+Villa de San Francisco;14.167;-86.967;108
+#HN;Lempira Department
+San Francisco;14.117;-88.367;91
+#HN;Ocotepeque Department
+San Francisco del Valle;14.435;-88.956;98
+San Francisco de Cones;14.517;-88.900;11
+#HN;Olancho Department
+San Francisco de la Paz;14.900;-86.200;54
+San Francisco de Becerra;14.633;-86.100;24
+#HN;Santa Bárbara Department
+San Francisco de Ojuera;14.750;-88.183;70
+#HN;Valle Department
+San Francisco de Coray;13.661;-87.533;97
+Agua Fría;13.469;-87.551;32
+#IE;Leinster
+Freshford;52.734;-7.399;7
+#IN;Gujarat
+Freelandgunj;22.838;74.236;117
+#IT;Abruzzo
+Castel Frentano;42.199;14.356;32
+Frisa;42.266;14.376;14
+Fresagrandinaria;41.979;14.662;8
+Fraine;41.906;14.488;4
+#IT;Apulia
+Fragagnano;40.430;17.476;51
+#IT;Basilicate
+Francavilla in Sinni;40.081;16.204;27
+Sant'Angelo le Fratte;40.545;15.562;8
+#IT;Calabria
+Francavilla Marittima;39.816;16.395;24
+Frascineto;39.834;16.264;22
+Francica;38.617;16.100;17
+Fronti;38.981;16.348;8
+Francavilla Angitola;38.780;16.272;7
+#IT;Campania
+Frignano;40.998;14.179;85
+Frasso Telesino;41.157;14.528;22
+Franche;40.672;14.521;13
+Fragneto Monforte;41.246;14.763;11
+Fragneto L'Abate;41.256;14.784;8
+Frigento;41.011;15.100;7
+Francolise;41.185;14.057;5
+#IT;Emilia-Romagna
+Pavullo nel Frignano;44.334;10.835;91
+Francolino;44.897;11.657;20
+Fratta Terme;44.142;12.102;15
+Fratte;43.892;12.530;9
+Frassinoro;44.295;10.571;6
+#IT;Friuli Venezia Giulia
+Cervignano del Friuli;45.821;13.339;123
+Cividale del Friuli;46.090;13.429;93
+San Daniele del Friuli;46.157;13.007;67
+Aiello del Friuli;45.873;13.360;22
+Pozzuolo del Friuli;45.985;13.197;17
+Capriva del Friuli;45.941;13.514;17
+Mariano del Friuli;45.915;13.459;13
+Forgaria nel Friuli;46.220;12.975;8
+Frattina;45.807;12.678;7
+Frisanco;46.212;12.726;2
+#IT;Lazio
+Fregene;41.851;12.197;67
+Fresine;41.668;13.254;8
+Santa Francesca;41.718;13.453;5
+Frasso Sabino;42.229;12.807;2
+#IT;Liguria
+Framura;44.209;9.554;7
+#IT;Lombardy
+Corte Franca;45.630;9.988;63
+Lunetta-Frassino;45.160;10.821;41
+Paderno Franciacorta;45.587;10.080;34
+Valera Fratta;45.257;9.336;16
+Corte de' Frati;45.218;10.102;12
+Frascarolo;45.047;8.682;11
+Calchera-Frontale;45.834;9.512;8
+#IT;Molise
+Frosolone;41.600;14.446;15
+Montorio Nei Frentani;41.759;14.933;4
+#IT;Piedmont
+San Francesco al Campo;45.227;7.655;44
+Frossasco;44.922;7.371;25
+Frugarolo;44.839;8.682;17
+Frassineto Po;45.133;8.535;14
+Front;45.279;7.664;7
+Francavilla Bisio;44.735;8.731;5
+Frassinello Monferrato;45.033;8.387;4
+Frabosa Soprana;44.291;7.804;4
+Frascaro;44.826;8.531;4
+Fresonara;44.783;8.686;3
+Frabosa Sottana;44.302;7.798;3
+Frinco;45.004;8.172;2
+Frassino;44.572;7.275;2
+Frassinetto;45.438;7.609;1
+Frazione Chiesa;45.694;8.212;0
+Fraconalto;44.591;8.878;0
+#IT;Sardinia
+Sant'Andrea Frius;39.479;9.170;17
+#IT;Sicily
+Francofonte;37.225;14.875;126
+Lercara Friddi;37.747;13.604;67
+San Fratello;38.016;14.598;39
+Francavilla di Sicilia;37.902;15.138;39
+Frazzanò;38.072;14.744;7
+#IT;The Marches
+Piano di Frassineta;43.451;12.847;8
+Francavilla d'Ete;43.188;13.540;7
+Frontone;43.515;12.738;6
+Fratte Rosa;43.633;12.902;5
+Frontino;43.765;12.377;1
+#IT;Trentino-Alto Adige
+Fraviano;46.297;10.692;16
+Frassilongo;46.090;11.297;0
+#IT;Tuscany
+San Francesco;43.775;11.448;28
+San Martino in Freddana-Monsagrati;43.909;10.438;12
+Fratta-Santa Caterina;43.276;11.925;5
+#IT;Umbria
+Fratta Todina;42.857;12.364;7
+Fratticiola Selvatica;43.190;12.551;5
+#IT;Veneto
+Frescada;45.629;12.237;58
+Fratte;45.583;11.900;32
+Fratta Polesine;45.028;11.643;19
+Fregona;46.008;12.339;18
+Francenigo;45.908;12.503;15
+Friola;45.678;11.679;6
+Frassinelle Polesine;44.995;11.699;4
+#JM;Westmoreland
+Frome;18.294;-78.155;10
+#KG;Chuy Region
+Rot-Front;42.721;75.104;10
+#KY;
+Frank Sound;19.302;-81.182;110
+#KY;Sister Island
+Frenchman’s Fort;19.694;-79.879;5
+#LU;Esch-sur-Alzette
+Frisange;49.516;6.189;14
+#MA;Casablanca-Settat
+Oulad Frej;32.960;-8.227;145
+#MD;Chișinău Municipality
+Frumuşica;46.898;28.902;7
+#MD;Taraclia
+Frumuşica;46.083;28.474;9
+#MU;Grand Port
+Nouvelle France;-20.371;57.561;72
+#MX;Aguascalientes
+Hacienda San Marcos [Fraccionamiento];21.806;-102.266;50
+Arboledas Paso Blanco [Fraccionamiento];21.964;-102.302;33
+Cartagena [Fraccionamiento];21.956;-102.276;25
+Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento];21.831;-102.750;20
+Paseos de la Providencia [Fraccionamiento];22.024;-102.277;19
+San Sebastián [Fraccionamiento];21.821;-102.271;19
+Paseos de las Haciendas [Fraccionamiento];21.992;-102.344;16
+Santa Isabel [Fraccionamiento];22.081;-102.268;11
+Montebello Della Stanza [Fraccionamiento];21.936;-102.272;8
+Francisco Villa;22.085;-101.969;8
+Francisco Sarabia (La Reforma);21.969;-102.019;6
+Fresnillo;22.245;-102.339;5
+Solidaridad [Fraccionamiento];21.887;-102.706;5
+#MX;Baja California
+Francisco Zarco;32.095;-116.572;27
+Fraccionamiento del Valle;31.911;-116.261;11
+Poblado Francisco Santana Peralta;32.469;-115.068;8
+Francisco Zarco;32.464;-117.048;7
+Colonia Francisco Santana Peralta;32.681;-114.754;6
+#MX;Baja California Sur
+San Francisco;27.645;-113.419;22
+Fraccionamiento la Ballena Segunda Etapa;23.134;-109.728;6
+#MX;Campeche
+San Francisco Kobén;19.915;-90.415;10
+General Francisco J. Mújica;18.224;-91.061;5
+#MX;Chiapas
+San Francisco Pujiltic;16.279;-92.453;71
+Frontera Corozal;16.815;-90.884;52
+Frontera Hidalgo;14.778;-92.177;35
+Francisco Sarabia;16.946;-93.013;33
+San Francisco (El Calvito);16.322;-92.562;24
+Francisco I. Madero;16.874;-93.217;20
+Francisco I. Madero;15.828;-92.686;18
+Francisco I. Madero;15.070;-92.544;18
+Francisco Sarabia;16.159;-92.105;17
+Francisco I. Madero;16.294;-91.908;16
+Francisco Sarabia;16.247;-91.963;15
+Francisco I. Madero;16.804;-93.758;14
+Nuevo Francisco León;17.030;-91.322;14
+Francisco I. Madero;17.213;-93.390;14
+Francisco Villa;16.214;-93.337;14
+San Francisco Jaconá;17.263;-93.032;13
+Francisco Sarabia;16.556;-93.005;9
+Yabteclum Fracción Dos;16.931;-92.561;9
+Francisco Villa;16.591;-92.678;8
+Francisco I. Madero;17.365;-92.053;8
+General Francisco Villa;17.001;-93.461;8
+Amatenango de la Frontera;15.435;-92.115;8
+Poblado Francisco I. Madero;14.749;-92.199;7
+Francisco I. Madero;15.515;-92.088;7
+La Frontera;16.847;-92.400;7
+Francisco J. Mújica;16.051;-92.218;7
+San Francisco de Asís;16.001;-92.017;7
+Francisco I. Madero (La Bolsa de la Botella);14.854;-92.380;7
+Francisco Sarabia 1ra. Sección;15.159;-92.404;6
+Francisco Villa;16.183;-92.284;6
+San Francisco el Rincón;16.281;-92.133;6
+La Frontera Uno;16.932;-92.285;6
+San Francisco;16.603;-91.735;6
+San Francisco Ocotal;17.216;-93.150;6
+Francisco I. Madero;15.343;-92.419;6
+Francisco Guerrero;17.130;-91.487;6
+Francisco I. Madero;17.441;-92.919;6
+Agua Fría;17.745;-92.097;6
+Francisco Javier Mina;16.819;-92.865;6
+Fracción Galeras;15.054;-92.230;5
+Fracción las Palmas;15.045;-92.234;5
+#MX;Chihuahua
+San Francisco del Oro;26.863;-105.848;42
+San Francisco de Borja;27.901;-106.683;12
+Francisco I. Madero;29.706;-107.804;7
+San Francisco de Conchos;27.588;-105.334;6
+#MX;Coahuila
+Fraccionamiento la Noria;25.557;-103.344;13
+San Francisco de Arriba;25.750;-103.157;12
+Fraccionamiento Villa Real;28.694;-100.584;8
+San Francisco del Progreso;25.592;-102.171;7
+#MX;Colima
+Francisco Villa;19.108;-104.258;10
+#MX;Durango
+Francisco I. Madero;24.402;-104.319;46
+San Francisco del Mezquital;23.473;-104.396;17
+San Francisco Javier;23.726;-104.034;17
+San Francisco de Horizonte (Horizonte);25.937;-103.417;17
+Francisco Primo Verdad;24.904;-104.456;7
+San Francisco de Lajas;23.118;-105.102;6
+Francisco Zarco;24.186;-104.056;6
+#MX;Guanajuato
+Franco;20.944;-101.453;43
+Tierra Fría;20.461;-101.040;34
+Primera Fracción de Crespo;20.496;-100.854;31
+San Francisco de Durán;21.004;-101.621;23
+San Francisco (Baños de Agua Caliente);21.074;-101.473;20
+Fraccionamiento Paseo de las Torres;21.168;-101.758;19
+Franco Tavera;20.605;-100.927;16
+Fraccionamiento las Liebres;20.648;-101.396;15
+Fraccionamiento Praderas de la Venta;20.536;-101.000;14
+Fraccionamiento Villa Jardín;20.992;-101.852;13
+El Fresno;20.273;-100.496;12
+Frías;20.799;-101.997;12
+Colonia Francisco Javier Mina;20.979;-101.416;12
+Fraccionamiento Paraíso Real;21.113;-101.581;12
+Estación de San Francisco;21.037;-101.825;11
+Fraccionamiento Villas de Guanajuato;20.960;-101.298;11
+Colonia Fraccionamiento el Puente;20.524;-100.897;11
+San Francisco;21.634;-101.060;11
+Fraccionamiento la Mezquitera;21.010;-101.835;10
+Don Francisco;20.904;-100.919;10
+Fracción de Guadalupe;21.130;-100.152;10
+Fraccionamiento los Mezquites;20.532;-100.886;9
+San Francisco Puerta Grande;20.876;-101.484;8
+Estancia de San Francisco;21.666;-101.064;7
+Fraccionamiento Campestre las Flores;20.726;-101.346;7
+Francisco Villa [Fraccionamiento];20.938;-100.734;7
+Colonia Francisco I. Madero;21.157;-100.968;7
+Fraccionamiento el Álamo;20.552;-100.896;6
+Fraccionamiento San Antonio;21.656;-101.466;6
+Fraccionamiento Arboledas;20.955;-101.279;6
+San Francisco de Horta (El Alacrán);20.576;-101.554;6
+San Francisco de Horta (El Gato);20.622;-101.530;6
+San Francisco de la Charca (El Nido);20.675;-101.391;6
+El Fraile;21.092;-100.592;5
+#MX;Guerrero
+San Francisco;17.006;-99.283;17
+San Francisco Ozomatlán;17.925;-99.339;14
+San Francisco Oztutla;17.961;-98.985;14
+El Fresno;17.432;-99.586;11
+Nueva Frontera;16.888;-99.816;11
+Colonia la Frontera Aguacatillo;16.957;-99.802;9
+Colonia Francisco Villa;18.381;-99.523;7
+San Francisco;17.975;-102.131;7
+Francisco I. Madero;17.306;-98.509;6
+#MX;Hidalgo
+El Saucillo (Fraccionamiento);20.068;-98.732;37
+San Francisco;21.019;-98.486;18
+San Francisco;20.474;-99.736;17
+San Francisco Atotonilco;20.195;-98.152;16
+Fraccionamiento del Magisterio Tulancinguense;20.076;-98.400;13
+Francisco I. Madero;20.730;-99.316;10
+Fraccionamiento Carlos Salinas de Gortari;20.110;-98.430;10
+Tlahuelompa (San Francisco Tlahuelompa);20.651;-98.575;10
+Rinconadas de San Francisco;20.066;-98.768;10
+San Francisco Tecajique;20.168;-98.946;7
+Francisco Villa;19.940;-98.577;7
+Pedregal de San Francisco;20.066;-98.403;6
+#MX;Jalisco
+San Francisco Tesistán;20.797;-103.477;624
+Real del Valle (El Paraíso) [Fraccionamiento];20.546;-103.370;139
+Villas de la Hacienda [Fraccionamiento];20.531;-103.383;111
+Rancho Alegre [Fraccionamiento];20.474;-103.258;84
+San Francisco de Asís;20.597;-102.564;53
+Hacienda los Fresnos;20.519;-103.393;45
+Campestre las Palomas [Fraccionamiento];20.818;-103.452;45
+Vistas del Maguey [Fraccionamiento];20.528;-102.523;38
+Cristeros [Fraccionamiento];21.321;-101.973;36
+Rinconada la Loma [Fraccionamiento];20.454;-103.219;25
+Mismaloya (Fraccionamiento Pedregal de Santa Martha);20.607;-103.171;24
+Cima del Sol (Fraccionamiento Cima del Sol);20.469;-103.417;23
+Valle de los Girasoles [Fraccionamiento];20.427;-103.199;15
+San Francisco de Rivas;20.341;-102.572;14
+Francisco Primo de Verdad (Ciénega de Mata);21.745;-101.826;13
+Las Golondrinas [Fraccionamiento];22.105;-103.254;11
+Paseos del Valle [Fraccionamiento];20.522;-103.333;11
+Francisco Villa;19.386;-104.969;9
+La Calera [Fraccionamiento];21.269;-102.338;9
+San Francisco;19.716;-103.194;9
+La Mesa (El Fresnito);19.622;-103.517;9
+Acueducto [Fraccionamiento];19.479;-103.318;8
+Rinconada de los Vázquez [Fraccionamiento];20.713;-102.372;8
+Los Freseros (Los Sabinos);20.423;-103.183;8
+Solidaridad [Fraccionamiento];21.173;-102.475;8
+Puerta del Sol [Fraccionamiento];20.431;-103.237;7
+Los Fresnos;20.414;-102.077;6
+Santa Rosa (Real Tulipanes) [Fraccionamiento];20.573;-103.376;6
+La Fortuna [Fraccionamiento];20.485;-103.396;6
+Los Magueyes (Fraccionamiento el Sereno);20.571;-103.438;5
+#MX;Mexico City
+San Francisco Tecoxpa;19.192;-99.006;115
+#MX;Michoacán
+Fraccionamiento Misión del Valle;19.766;-101.122;87
+Fraccionamiento Galaxia Tarímbaro;19.762;-101.194;60
+Fraccionamiento Metrópolis II;19.756;-101.204;60
+San Francisco Pichátaro;19.573;-101.807;50
+Fraccionamiento San Miguel;20.071;-102.687;27
+San Francisco Curungueo;19.464;-100.344;27
+Fraccionamiento Ex-Hacienda el Refugio;19.951;-102.256;26
+Francisco Serrato (San Bartolo);19.507;-100.260;24
+Francisco Sarabia (Cerrito Pelón);20.031;-102.702;21
+San Francisco Peribán;19.556;-102.399;21
+Fraccionamiento Monte Olivo;19.985;-102.251;19
+San Francisco Uricho;19.571;-101.716;18
+General Francisco Villa;18.744;-102.250;13
+Fraccionamiento Laureles Eréndira;19.772;-101.131;13
+Fraccionamiento Colinas Universidad;20.018;-102.737;12
+Fraccionamiento Privadas del Sol;19.752;-101.191;11
+Francisco Villa;19.875;-100.936;11
+Fraccionamiento Girasoles;19.051;-102.317;9
+Fraccionamiento la Cantera;19.769;-101.162;8
+Los Fresnos;19.318;-102.420;7
+San Francisco Epunguio;19.700;-100.438;7
+Francisco I. Madero (El Pantano);19.700;-101.029;7
+San Antonio Primera Fracción;19.746;-100.357;7
+Fraccionamiento 18 de Marzo;20.004;-102.720;7
+Fraccionamiento Villa Tzipekua (Fraccionamiento Erandeni 3);19.749;-101.183;7
+Francisco Villa;19.753;-101.168;7
+El Fresno de la Reforma;19.958;-101.764;6
+Fraccionamiento San Lorenzo;19.681;-101.275;6
+El Calabozo Segunda Fracción;19.766;-100.348;6
+David Franco Reyes;19.756;-101.725;5
+#MX;Morelos
+Fraccionamiento Lomas de Ahuatlán;18.954;-99.257;90
+Fraccionamiento Universo;18.962;-99.186;19
+Colonia San Francisco;18.896;-98.904;10
+Francisco Villa;18.787;-99.245;10
+Fraccionamiento las Llaves;18.761;-98.850;10
+Fraccionamiento Huertas de Cuautla;18.764;-98.912;9
+#MX;México
+San Francisco Coaxusco;19.268;-99.623;249
+Fraccionamiento la Trinidad;19.829;-99.083;102
+San Francisco Chimalpa;19.443;-99.343;90
+San Francisco Zacacalco;19.929;-98.982;74
+San Francisco Tepeolulco;19.833;-99.988;70
+Fraccionamiento Colinas del Sol;19.372;-99.740;66
+Río Frío de Juárez;19.354;-98.671;58
+San Francisco Magú;19.689;-99.356;50
+San Francisco Soyaniquilpan;20.013;-99.527;43
+San Francisco Xochicuautla;19.373;-99.445;36
+San Francisco Ayotuzco;19.366;-99.357;35
+San Francisco Tenopalco;19.713;-99.117;34
+San Francisco Putla;19.128;-99.636;34
+San Francisco Mazapa;19.691;-98.834;34
+San Francisco Tepexoxuca;19.060;-99.548;32
+San Francisco;18.947;-99.648;32
+Fraccionamiento Real de San Pablo;19.389;-99.649;30
+Fraccionamiento Rinconada del Valle;19.411;-99.574;26
+Prados San Francisco;19.722;-99.084;26
+Fresno Nichi;19.567;-99.949;24
+San Francisco Mihualtepec;19.244;-100.097;24
+San Francisco Tetetla;19.116;-99.600;23
+San Francisco Chalchihuapan;19.770;-99.822;22
+Barrio de Jesús Fracción Primera;19.368;-99.687;22
+San Francisco Tlaltica;19.658;-98.775;21
+Fraccionamiento Hacienda del Bosque;19.727;-98.969;20
+San Francisco Cheje;19.683;-99.752;19
+San Francisco Zentlalpan;19.149;-98.786;18
+Fraccionamiento y Club de Golf los Encinos;19.289;-99.480;18
+Colonia San Francisco de Asís;19.579;-99.754;18
+San Francisco de Guzmán;19.620;-99.775;16
+Cerro de San Francisco;19.370;-99.352;15
+San Francisco Oxtotilpan;19.168;-99.902;14
+Ejido Palma (Ejido San Francisco);19.569;-99.409;14
+Loma de San Francisco;19.283;-99.809;13
+Fracción San Roque (El Prieto);19.687;-99.172;12
+La Albarrada (San Francisco la Albarrada);19.067;-100.075;11
+San Francisco Solís;19.929;-100.046;11
+San Francisco;18.909;-99.932;9
+San Francisco del Río;19.692;-99.894;9
+San Francisco de Asís;18.627;-100.280;8
+San Francisco Totoltepec;19.329;-99.555;8
+Colonia Francisco I. Madero;19.804;-99.739;8
+Colonia Pozos y Vías (Fracción Diecisiete A);19.703;-99.077;8
+San Francisco Shaxní Ejido;20.072;-99.996;8
+San Francisco Solo;19.719;-100.092;8
+Colonia Francisco Villa;19.142;-99.651;8
+Río Frío (Río Frío Yebuciví);19.511;-99.929;8
+San Francisco de las Tablas;19.766;-99.529;8
+El Fresno San Agustín;19.409;-99.983;7
+Francisco I. Madero;19.529;-98.934;6
+Fraccionamiento Valle del Nevado;19.185;-99.554;6
+Frontón Vivero;19.176;-100.225;6
+Barrio San Francisco Ejido de San Pablo Tlalchichilpa;19.736;-100.010;6
+San Francisco de Asís;19.413;-100.123;5
+Agua Fría;18.862;-99.875;5
+#MX;Nayarit
+Francisco I. Madero;21.582;-104.824;71
+San Francisco;20.902;-105.413;18
+Francisco Villa (El Retiro);22.221;-105.329;9
+Francisco I. Madero (La Bolsa);21.093;-104.327;8
+San Francisco;22.288;-104.499;6
+#MX;Nuevo León
+Fraccionamiento Cosmópolis Octavo Sector;25.825;-100.246;30
+Fraccionamiento Misión de San Javier;25.746;-100.152;27
+Praderas de San Francisco;25.818;-100.403;12
+Agua Fría;25.812;-100.145;7
+El Fraile;25.360;-99.934;6
+#MX;Oaxaca
+San Francisco Telixtlahuaca;17.296;-96.905;106
+San Francisco Ixhuatan;16.351;-94.484;54
+San Francisco del Mar;16.340;-94.515;47
+San Francisco del Mar Viejo;16.232;-94.633;40
+San Francisco Lachigoló;17.015;-96.599;33
+San Francisco Tutla;17.071;-96.668;33
+Fraccionamiento Ciudad Yagul;16.977;-96.462;24
+Fraccionamiento Ex-Hacienda Catano;17.227;-96.816;24
+San Francisco Cozoaltepec;15.815;-96.724;21
+Fraccionamiento San Miguel;17.213;-96.787;19
+Fraccionamiento Real del Valle;16.933;-96.768;18
+San Francisco Coatlán;16.182;-96.761;16
+Fraccionamiento Riberas de San Jerónimo;17.113;-96.777;12
+San Francisco Javier;17.029;-96.778;12
+Francisco Ibarra Ramos;17.978;-97.917;11
+San Francisco Logueche;16.354;-96.378;11
+San Francisco Sola;16.516;-96.974;11
+San Francisco Loxicha;15.907;-96.613;10
+Francisco Villa;17.474;-95.455;9
+San Francisco Yovego;17.551;-96.224;9
+San Francisco Ozolotepec;16.100;-96.221;9
+Los Fresnos;17.236;-95.341;9
+San Francisco del Maguey;16.510;-98.304;8
+Fraccionamiento 25 de Enero;16.256;-95.182;8
+San Francisco Jayacaxtepec;17.222;-95.975;8
+San Francisco Yosocuta;17.746;-97.818;8
+San Francisco Chindúa;17.429;-97.312;8
+San Francisco Tlapancingo;17.483;-98.268;7
+San Francisco Tutepetongo;17.716;-96.881;7
+Fraccionamiento Loma Azul;16.795;-95.096;7
+San Francisco Caballúa;17.491;-97.716;7
+Arroyo Frijol;17.923;-96.186;6
+San Francisco la Paz;17.097;-94.129;6
+San Francisco Ixpantepec;16.283;-97.247;6
+Los Naranjos [Fraccionamiento];17.786;-97.777;6
+Fraccionamiento Rancho Valle del Lago;16.974;-96.504;6
+Fraccionamiento San Isidro;16.363;-98.066;6
+Los Frailes;18.103;-96.949;6
+Agua Fría Campanario;16.742;-96.913;5
+San Francisco Guichina;16.473;-96.106;5
+El Frutillo;16.494;-97.776;5
+Fraccionamiento Real Santa María;17.118;-96.793;5
+San Francisco Cahuacuá;16.896;-97.306;5
+San Francisco Nuxaño;17.381;-97.344;4
+San Francisco Cajonos;17.171;-96.250;3
+San Francisco Jaltepetongo;17.386;-97.263;3
+San Francisco Huehuetlán;18.197;-96.948;2
+#MX;Puebla
+San Francisco Ocotlán;19.134;-98.283;116
+San Francisco Tepeyecac;19.249;-98.438;41
+Chipilo de Francisco Javier Mina;19.006;-98.331;35
+San Francisco;19.777;-97.328;31
+Francisco I. Madero;19.250;-97.226;30
+San Francisco Cuautlancingo;18.997;-97.415;27
+San Francisco Cuapa;19.068;-98.366;26
+San Francisco Independencia (Santa María Aserradero);19.069;-97.430;26
+San Francisco Zacapexpan;19.880;-97.596;21
+Francisco Ignacio Madero;18.493;-97.464;19
+San Francisco Tláloc;19.370;-98.477;14
+Francisco Sarabia;18.964;-98.314;13
+Francisco Villa;18.844;-97.763;10
+San Francisco Xochiteopan;18.805;-98.624;10
+Francisco I. Madero;19.795;-97.594;9
+Francisco I. Madero;18.930;-97.683;8
+San Francisco del Progreso;19.730;-97.608;8
+San Francisco Tepango;18.837;-98.702;8
+Francisco Osorno;20.145;-97.715;8
+Francisco I. Madero (El Sabinal);19.248;-97.345;8
+El Mirador (San Francisco);19.537;-97.662;7
+Álvaro Obregón (San Francisco);19.444;-97.679;7
+San Francisco Buenavista;19.026;-97.836;7
+Francisco I. Madero;20.107;-97.599;7
+Francisco I. Madero;19.611;-97.495;6
+Guadalupe Fresnal;18.770;-97.354;6
+San Francisco de Asís;18.436;-98.280;6
+San Francisco Terrerillos;19.910;-98.164;5
+El Fresno;19.730;-98.078;5
+San Francisco Rancho Nuevo;18.260;-98.061;5
+#MX;Querétaro
+Hacienda la Cruz [Fraccionamiento];20.633;-100.263;24
+Villas Fundadores [Fraccionamiento];20.378;-99.909;20
+San Francisco de la Palma;20.660;-100.515;18
+Rancho Bellavista [Fraccionamiento];20.607;-100.450;17
+Agua Fría;21.156;-99.798;14
+Fray Junípero Serra [Fraccionamiento];20.660;-100.370;10
+Huertas la Joya [Fraccionamiento Campestre];20.623;-100.502;8
+San Francisco;20.581;-100.134;7
+Nahui Ollin [Fraccionamiento];20.505;-99.889;7
+San Francisco;20.353;-99.958;7
+Hacienda Santa Rosa [Fraccionamiento];20.767;-100.438;6
+Villas Fontana [Fraccionamiento];20.659;-100.407;6
+Fraccionamiento del Parque Residencial;20.584;-100.337;5
+#MX;Quintana Roo
+Francisco Villa;18.478;-88.844;9
+San Francisco;20.821;-87.504;8
+Francisco Uh May;20.365;-87.590;7
+San Francisco Botes;18.114;-88.718;6
+#MX;San Luis Potosí
+San Francisco Cuayalab;21.733;-98.718;17
+San Francisco;22.075;-99.860;16
+Fracción Milpillas;22.228;-100.964;15
+San Francisco;21.999;-101.159;14
+San Francisco;21.280;-98.891;10
+San Francisco;23.001;-101.931;7
+Fracción la Angostura Norte;22.210;-101.004;6
+#MX;Sinaloa
+Fraccionamiento los Ángeles;23.188;-106.330;63
+San Francisco de Tacuichamona;24.361;-107.077;11
+Francisco R. Serrano;25.534;-108.218;10
+San Francisquito;23.243;-106.253;8
+#MX;Sonora
+Francisco Javier Mina;27.461;-110.109;62
+Fronteras;30.897;-109.560;8
+Francisco Villa;27.370;-109.809;8
+Francisco Márquez;28.157;-110.591;7
+Francisco Miguel Cárdenas Valdez (Mascareñas);31.275;-110.794;5
+#MX;Tabasco
+Fraccionamiento Ocuiltzapotlán Dos;18.109;-92.868;47
+C-32 (Licenciado Francisco Trujillo Gurría);17.968;-93.501;39
+Francisco I. Madero;18.334;-93.205;27
+Francisco Rueda;17.829;-93.934;15
+Occidente (San Francisco);18.331;-93.252;12
+Francisco I. Madero 1ra. Sección;18.118;-92.849;9
+Francisco J. Santamaría (Cacao);17.827;-92.857;9
+Francisco Martínez Gaytán;17.770;-93.812;8
+Francisco Trujillo Gurría;18.214;-93.191;7
+Francisco J. Santamaría 1ra. Sección;17.602;-93.521;7
+Francisco Villa;17.659;-92.557;7
+Francisco Villa;18.404;-92.880;6
+Francisco I. Madero;18.468;-92.738;6
+Fronterita;18.419;-92.827;5
+Francisco Javier Mina (El Coco);17.678;-92.445;5
+#MX;Tamaulipas
+Francisco Medrano;22.438;-97.899;9
+Francisco I. Madero;22.831;-98.102;6
+Francisco Medrano;23.579;-99.364;5
+#MX;Tlaxcala
+San Francisco Tetlanohcan;19.260;-98.164;99
+Francisco Villa;19.586;-98.462;31
+San Francisco Temetzontla;19.350;-98.289;23
+San Francisco Tlacuilohcan;19.402;-98.193;20
+Fraccionamiento la Virgen;19.323;-98.274;15
+Francisco I. Madero;19.521;-98.491;13
+San Francisco Cuexcontzi;19.320;-97.711;10
+San Francisco Mitepec;19.439;-98.448;9
+San Francisco Tenexyecac;19.278;-98.315;8
+#MX;Veracruz
+Fraccionamiento Geovillas los Pinos;19.217;-96.226;128
+Fraccionamiento Arboledas San Ramón;19.094;-96.157;60
+Fraccionamiento Costa Dorada;19.208;-96.216;37
+San Francisco;20.552;-98.002;34
+Fraccionamiento Valle Dorado;18.869;-97.122;32
+Fraccionamiento las Fuentes;19.496;-96.886;30
+Fraccionamiento los Prados;17.978;-94.639;27
+Francisco I. Madero;19.527;-97.271;22
+Fredepo;18.881;-96.977;22
+San Francisco (Mata Clara);18.814;-96.746;21
+Francisco I. Madero;18.327;-95.362;19
+Fraccionamiento la Florida;20.587;-97.428;18
+San Francisco;21.287;-97.953;17
+Fraccionamiento Santa Cruz;17.972;-94.895;16
+Fraccionamiento Villas de la Llave;18.916;-96.991;13
+Fraccionamiento los Álamos;18.924;-96.975;12
+Zacate Colorado Segundo (Fraternidad);18.683;-95.971;11
+San Francisco Nacaxtle;19.111;-96.596;11
+El Fresno;19.638;-96.983;10
+Francisco Sarabia;20.018;-96.971;9
+San Antonio Fraternidad;18.845;-96.841;9
+Francisco Villa;20.364;-97.332;9
+General Francisco Paz (El Poblado);18.843;-96.806;9
+Francisco Villa;20.180;-97.648;8
+Fresnal;18.817;-96.983;8
+Francisco I. Madero;20.314;-97.172;8
+Fraccionamiento Xana;19.161;-96.180;8
+San Francisco (Oyozontle);18.329;-95.846;8
+Francisco Sarabia;20.360;-97.512;7
+Los Fresnos;18.946;-97.142;7
+Frijolillo;18.948;-97.203;6
+Francisco I. Madero;17.951;-94.848;6
+El Olvido (San Francisco);19.029;-97.114;6
+San Francisco de las Mesillas;18.830;-96.776;6
+Arroyo Frío;19.965;-96.765;6
+Francisco Villa;20.792;-97.561;6
+Colonia Francisco I. Madero;19.126;-96.998;6
+Fraccionamiento las Lomas;19.070;-96.097;6
+Frijol Colorado;19.589;-97.352;5
+Agua Fría;18.054;-94.741;5
+Francia Nueva;21.117;-97.953;5
+#MX;Yucatán
+San Francisco Grande;20.701;-88.473;16
+San Francisco Manzanilla;21.253;-89.023;7
+#MX;Zacatecas
+Francisco García Salinas;23.812;-103.182;18
+Colonia San Francisco (San Francisco);22.304;-101.821;13
+Fraccionamiento San Felipe;23.180;-102.808;10
+El Fresno;23.665;-103.351;8
+Fraccionamiento Santo Santiago;21.782;-103.271;8
+Francisco I. Madero;23.931;-102.954;8
+Francisco I. Madero;23.327;-103.321;7
+Francisco I. Madero;22.797;-102.717;6
+Río Frío;22.924;-102.804;6
+El Fraile;22.296;-101.738;6
+#MY;Pahang
+Bukit Fraser;3.713;101.741;10
+#NA;Kunene Region
+Fransfontein;-20.212;15.015;7
+#NI;Chinandega Department
+San Francisco del Norte;13.199;-86.771;0
+#NI;Chontales Department
+San Francisco de Cuapa;12.269;-85.382;24
+#NI;Managua Department
+Valle San Francisco;12.525;-86.289;22
+San Francisco Libre;12.505;-86.299;0
+#NL;Friesland
+Franeker;53.185;5.541;130
+Frieschepalen;53.109;6.206;10
+#NL;Groningen
+Froombosch;53.194;6.781;8
+#NL;North Holland
+Frederikspleinbuurt;52.360;4.900;10
+#NL;Overijssel
+Frankhuis;52.525;6.068;61
+#NO;Akershus
+Frogner;60.025;11.103;12
+#NO;Oslo
+Frydenberg;59.929;10.789;15
+#NO;Trøndelag
+Frosta;63.589;10.742;25
+#NO;Vestland
+Frekhaug;60.513;5.243;16
+#NZ;Auckland
+Freemans Bay;-36.848;174.740;44
+#NZ;Otago
+Frankton;-45.021;168.734;38
+#NZ;Taranaki Region
+Frankleigh Park;-39.078;174.060;36
+#NZ;Waikato Region
+Frankton Junction;-37.800;175.267;87
+#PA;Chiriquí Province
+San Francisco;8.634;-82.728;7
+#PA;Colón
+Viento Frío;9.583;-79.407;4
+#PA;Darién
+Agua Fría Número Uno;8.860;-78.198;0
+#PA;Panamá
+San Francisco;8.992;-79.508;0
+#PA;Panamá Oeste Province
+Altos de San Francisco;8.862;-79.790;82
+#PA;Veraguas Province
+San Francisco;8.058;-81.374;19
+San Francisco;8.245;-80.974;18
+#PE;Ayacucho
+San Francisco de Ravacayco;-14.997;-73.351;2
+San Francisco;-12.625;-73.788;0
+#PE;Huancavelica
+San Francisco de Sangayaico;-13.795;-75.248;0
+#PE;Ica
+San Francisco;-13.482;-76.082;6
+#PE;Loreto
+Francisco de Orellana;-3.414;-72.769;9
+#PE;Piura
+Frias;-4.930;-79.948;0
+#PE;Ucayali
+San Francisco;-8.276;-74.641;13
+#PH;Bicol Region
+San Francisco;13.037;123.783;29
+San Francisco;12.725;123.906;25
+San Francisco;13.317;123.750;22
+#PH;Calabarzon
+San Francisco;13.791;122.288;30
+San Francisco;13.898;121.248;25
+#PH;Caraga
+San Francisco;9.528;125.486;23
+San Francisco;9.777;125.425;0
+#PH;Central Luzon
+San Francisco;14.962;120.545;40
+San Francisco;15.629;120.436;22
+Subic Bay Freeport Zone;14.789;120.280;0
+#PH;Central Visayas
+San Francisco;10.646;124.382;90
+San Francisco;10.160;124.311;50
+#PH;Eastern Visayas
+San Francisco;10.060;125.161;27
+#PH;Western Visayas
+San Francisco;11.320;122.051;29
+#PL;Lesser Poland
+Frydrychowice;49.905;19.419;28
+Frydman;49.449;20.230;16
+#PL;Lublin
+Frampol;50.672;22.671;14
+#PL;Mazovia
+Franciszków;52.021;20.331;6
+#PL;Silesia
+Frydek;49.996;19.073;10
+Frelichów;49.909;18.812;6
+#PL;Subcarpathia
+Frysztak;49.842;21.609;10
+Fredropol;49.696;22.746;6
+#PL;Warmia-Masuria
+Frombork;54.358;19.680;25
+#PR;Morovis
+Franquez;18.340;-66.428;20
+#PT;Azores
+Vila Franca do Campo;37.716;-25.432;50
+#PT;Braga
+Vila Frescainha;41.538;-8.640;40
+Frossos;41.566;-8.451;37
+Fradelos;41.368;-8.599;16
+#PT;Bragança
+Freixo de Espada à Cinta;41.090;-6.806;38
+#PT;Coimbra
+Friumes;40.272;-8.216;9
+#PT;Guarda
+Freixo de Numão;41.067;-7.221;6
+#PT;Leiria
+Valado de Frades;39.584;-9.023;31
+A dos Francos;39.323;-9.047;17
+#PT;Lisbon
+Vila Verde dos Francos;39.155;-9.115;12
+#PT;Madeira
+Curral das Freiras;32.720;-16.970;17
+#PT;Portalegre
+Fronteira;39.056;-7.649;34
+#PT;Porto
+Francos;41.168;-8.638;97
+Freamunde;41.288;-8.335;80
+Frazão;41.259;-8.400;43
+#PT;Vila Real
+Mesão Frio;41.160;-7.890;44
+#PT;Viseu
+Oliveira de Frades;40.734;-8.175;0
+#PY;Caaguazú Department
+Doctor Juan Manuel Frutos;-25.384;-55.832;48
+#PY;Itapúa
+Fram;-26.983;-55.883;39
+#RO;Arad County
+Frumușeni;46.103;21.462;16
+#RO;Bacău County
+Frumoasa;46.663;26.542;36
+Schitu Frumoasa;46.635;26.488;21
+Frumușelu;46.278;27.352;16
+#RO;Bistrița-Năsăud County
+Frunzi;46.900;24.333;16
+#RO;Botoșani County
+Frumuşica;47.533;26.900;61
+#RO;Brăila County
+Frecăţei;44.900;28.117;15
+#RO;Buzău County
+Lunca Frumoasă;45.307;26.540;8
+#RO;Cluj County
+Frata;46.700;24.050;43
+#RO;Călărași County
+Frumuşani;44.296;26.326;51
+Frăsinet;44.317;26.800;20
+#RO;Dolj
+Fratoștița;44.587;23.570;24
+#RO;Dâmbovița County
+Dealu Frumos;45.186;25.413;10
+Frasinu;44.791;25.863;7
+Frasin Deal;44.827;25.322;6
+#RO;Galați County
+Frumuşiţa;45.667;28.067;52
+#RO;Giurgiu County
+Frăteşti;43.967;25.967;55
+Frasinu;44.026;26.023;6
+#RO;Gorj County
+Frasin;44.817;23.533;9
+Frânceşti;45.086;23.059;7
+#RO;Harghita County
+Frumoasa;46.450;25.850;36
+#RO;Ialomița County
+Patru Frați;44.737;26.471;12
+Frățilești;44.615;27.604;5
+#RO;Iași County
+Târgu Frumos;47.200;27.000;138
+Frenciugi;46.887;27.477;6
+#RO;Mureș County
+Frunzeni;46.814;24.568;5
+#RO;Neamț County
+Frunzeni;46.738;26.626;7
+#RO;Olt
+Frunzaru;44.042;24.591;8
+#RO;Prahova
+Frăsinet;45.195;25.677;5
+#RO;Sibiu County
+Dealu Frumos;45.985;24.697;6
+#RO;Suceava
+Frasin;47.533;25.800;65
+Frătăuţii Noi;47.943;25.845;55
+Frătăuţii Vechi;47.900;25.883;46
+Frumosu;47.617;25.650;36
+#RO;Teleorman County
+Frumoasa;43.800;25.467;26
+Frăsinet;44.180;25.382;24
+#RO;Tulcea County
+Frecăţei;45.100;28.667;38
+#RO;Vaslui County
+Fruntișeni;46.206;27.769;9
+#RO;Vâlcea County
+Frânceşti;44.999;24.190;6
+#RU;Moscow Oblast
+Fryanovo;56.133;38.450;111
+#RU;Nizhny Novgorod Oblast
+Frolishchi;56.422;42.652;14
+#RU;Perm Krai
+Froly;57.921;56.273;30
+#SE;Blekinge
+Fridlevstad;56.273;15.534;7
+#SE;Dalarna
+Fredriksberg;60.133;14.383;7
+#SE;Gävleborg
+Friggesund;61.896;16.549;5
+#SE;Halland
+Frillesås;57.317;12.167;28
+Frösakull;56.683;12.733;23
+#SE;Stockholm
+Oskar-Fredriksborg;59.400;18.433;7
+#SE;Västernorrland
+Fränsta;62.499;16.170;21
+Frånö;62.908;17.847;7
+#SE;Västra Götaland
+Fristad;57.825;13.011;54
+Fritsla;57.557;12.785;23
+Frufällan;57.783;12.967;9
+Frändefors;58.500;12.283;6
+#SE;Örebro
+Frövi;59.467;15.367;25
+#SI;Municipality of Rače–Fram
+Fram;46.456;15.630;10
+#SK;Prešov Region
+Fričovce;49.017;20.963;11
+Fričkovce;49.185;21.239;7
+#SV;Ahuachapan
+San Francisco Menéndez;13.843;-90.016;13
+#SV;Chalatenango Department
+San Francisco Morazán;14.183;-89.050;5
+#SV;Santa Ana Department
+Candelaria de La Frontera;14.117;-89.650;63
+#UA;Cherkasy
+Frankivka;49.724;32.445;6
+#UA;Crimea
+Frunze;45.027;33.630;31
+#UA;Lviv
+Ivano-Frankove;49.922;23.725;62
+#UA;Rivne Oblast
+Franivka;50.568;26.673;6
+#UA;Sevastopol City
+Frontovoye;44.667;33.738;10
+Fruktove;44.681;33.604;7
+#UA;Zaporizhzhia
+Fruktove;46.732;35.201;11
+#US;Alabama
+Frisco City;31.433;-87.401;12
+#US;Alaska
+Fritz Creek;59.736;-151.295;19
+#US;Arizona
+Fredonia;36.946;-112.527;13
+#US;California
+Fruitridge Pocket;38.533;-121.456;58
+French Camp;37.884;-121.271;34
+Freedom;36.935;-121.773;31
+Frazier Park;34.823;-118.945;27
+Fruitdale;37.311;-121.933;9
+Friant;36.988;-119.712;5
+#US;Colorado
+Fruita;39.159;-108.729;128
+Frederick;40.099;-104.937;114
+Fruitvale;39.082;-108.494;77
+Frisco;39.574;-106.098;30
+Fraser;39.945;-105.817;12
+#US;Delaware
+Frankford;38.517;-75.235;9
+Frederica;39.009;-75.466;8
+#US;Florida
+Fruitville;27.330;-82.458;132
+Fruitland Park;28.861;-81.906;45
+Frostproof;27.746;-81.531;31
+Freeport;30.498;-86.136;21
+Franklin Park;26.134;-80.176;9
+#US;Georgia
+Franklin Springs;34.285;-83.144;12
+Franklin;33.278;-85.098;10
+#US;Idaho
+Fruitland;44.008;-116.917;51
+Franklin;42.014;-111.807;8
+#US;Illinois
+Frankfort Square;41.519;-87.803;93
+West Frankfort;37.898;-88.931;81
+Freeburg;38.428;-89.914;42
+Franklin Grove;41.842;-89.300;10
+Saint Francisville;38.591;-87.647;7
+Franklin;39.620;-90.044;6
+#US;Indiana
+Fremont;41.731;-84.933;22
+Frankton;40.223;-85.779;18
+French Lick;38.549;-86.620;18
+Francesville;40.985;-86.879;8
+Freelandville;38.865;-87.306;6
+#US;Iowa
+Fruitland;41.356;-91.129;10
+Fredericksburg;42.965;-92.200;9
+Fremont;41.213;-92.435;7
+#US;Kansas
+Frontenac;37.456;-94.689;34
+Fredonia;37.534;-95.827;23
+Saint Francis;39.772;-101.800;13
+Frankfort;39.706;-96.417;7
+#US;Kentucky
+Franklin;36.722;-86.577;88
+Francisville;39.105;-84.724;79
+Frenchburg;37.951;-83.626;5
+#US;Louisiana
+Franklin;29.796;-91.501;73
+Franklinton;30.847;-90.155;38
+Saint Francisville;30.780;-91.376;18
+French Settlement;30.296;-90.796;11
+#US;Maine
+Fryeburg;44.016;-70.981;16
+Freeport;43.857;-70.103;15
+Franklin;44.587;-68.232;14
+Friendship;43.984;-69.334;13
+Frankfort;44.610;-68.877;11
+Frenchville;47.281;-68.380;10
+Freedom;44.530;-69.298;7
+Saint Francis;47.171;-68.890;6
+#US;Maryland
+Frankford;39.329;-76.545;171
+Friendly;38.752;-76.979;92
+Frostburg;39.658;-78.928;87
+Fruitland;38.322;-75.620;52
+Friendship Village;38.963;-77.089;48
+Prince Frederick;38.540;-76.584;25
+Franklin Square;39.290;-76.643;24
+Franklintown Road;39.297;-76.668;13
+Franklintown;39.306;-76.701;13
+#US;Massachusetts
+Freetown;41.767;-71.033;85
+#US;Michigan
+Fraser;42.539;-82.949;146
+Freeland;43.525;-84.123;70
+Frankenmuth;43.332;-83.738;50
+Fremont;43.468;-85.942;40
+Franklin;42.522;-83.306;32
+Frankfort;44.634;-86.235;13
+Fruitport;43.132;-86.155;11
+#US;Minnesota
+Saint Francis;45.387;-93.359;72
+Frazee;46.728;-95.701;14
+Freeport;45.663;-94.690;7
+#US;Mississippi
+Friars Point;34.371;-90.638;11
+#US;Missouri
+Fredericktown;37.560;-90.294;41
+Frontenac;38.636;-90.415;36
+New Franklin;39.017;-92.737;11
+Fremont Hills;37.065;-93.249;9
+#US;Montana
+Frenchtown;47.015;-114.230;18
+#US;Nebraska
+Friend;40.654;-97.286;10
+Franklin;40.096;-98.953;9
+#US;New Hampshire
+Franklin;43.444;-71.647;84
+Fremont;42.991;-71.143;37
+Francestown;42.988;-71.813;16
+Freedom;43.812;-71.036;14
+Franconia;44.227;-71.748;10
+#US;New Jersey
+West Freehold;40.242;-74.301;136
+Franklin Park;40.436;-74.555;133
+Freehold;40.260;-74.274;120
+Franklin Lakes;41.017;-74.206;109
+East Franklin;40.493;-74.471;87
+East Freehold;40.281;-74.251;49
+Franklin;41.122;-74.580;49
+Franklin Center;40.532;-74.541;45
+Frenchtown;40.526;-75.062;14
+#US;New Mexico
+Agua Fria;35.654;-106.022;28
+Upper Fruitland;36.716;-108.314;17
+#US;New York
+Fresh Meadows;40.735;-73.793;284
+Fredonia;42.440;-79.332;107
+Frankfort;43.039;-75.070;25
+Frewsburg;42.054;-79.158;19
+Franklinville;42.337;-78.458;17
+Friendship;42.206;-78.138;12
+Freeville;42.514;-76.347;5
+#US;North Carolina
+Franklin;35.182;-83.382;39
+Franklin;35.721;-80.499;36
+Franklinton;36.102;-78.458;21
+Fruitland;35.397;-82.393;20
+Fremont;35.545;-77.975;13
+Franklinville;35.744;-79.692;12
+#US;Ohio
+New Franklin;40.942;-81.542;143
+Franklin;39.559;-84.304;118
+Fruit Hill;39.076;-84.364;38
+Fredericktown;40.481;-82.541;25
+Franklin Furnace;38.626;-82.847;17
+Frazeysburg;40.117;-82.119;13
+Frankfort;39.401;-83.181;11
+#US;Oklahoma
+Frederick;34.392;-99.018;37
+#US;Oregon
+Milton-Freewater;45.933;-118.388;70
+Fruitdale;42.422;-123.308;12
+#US;Pennsylvania
+Frankford;40.014;-75.079;235
+Franklin Park;40.583;-80.088;144
+Franklin;41.398;-79.831;63
+New Freedom;39.738;-76.701;46
+Frackville;40.784;-76.230;37
+Freeland;41.017;-75.897;35
+Freemansburg;40.626;-75.346;26
+Freeport;40.674;-79.685;17
+Freedom;40.686;-80.252;15
+Friedens;40.050;-78.998;15
+Fredericksburg;40.444;-76.428;14
+East Freedom;40.358;-78.430;10
+Friedensburg;40.603;-76.241;9
+Fredericksburg;41.646;-80.177;7
+Frizzleburg;41.076;-80.455;6
+Freeburg;40.763;-76.939;6
+#US;South Dakota
+Freeman;43.352;-97.437;13
+Saint Francis;43.144;-100.905;7
+#US;Tennessee
+Friendsville;35.760;-84.136;9
+Friendship;35.909;-89.245;7
+#US;Texas
+Freeport;28.954;-95.360;122
+Fredericksburg;30.275;-98.872;111
+Los Fresnos;26.072;-97.476;66
+Friona;34.642;-102.724;39
+Las Quintas Fronterizas;28.691;-100.469;33
+Las Quintas Fronterizas Colonia;28.691;-100.469;33
+Freer;27.883;-98.618;27
+Fritch;35.640;-101.603;21
+Franklin;31.026;-96.485;16
+Frankston;32.053;-95.506;12
+Frost;32.080;-96.807;7
+#US;Utah
+Fruit Heights;41.032;-111.902;61
+Francis;40.611;-111.281;13
+#US;Virginia
+Franklin;36.678;-76.922;85
+#US;Washington
+Friday Harbor;48.534;-123.017;23
+Freeland;48.010;-122.526;20
+#US;West Virginia
+Franklin;38.643;-79.331;7
+#US;Wisconsin
+Saint Francis;42.968;-87.878;94
+French Island;43.858;-91.260;42
+Fredonia;43.471;-87.951;22
+Franksville;42.760;-87.913;18
+Frederic;45.659;-92.467;11
+North Freedom;43.460;-89.868;7
+Friendship;43.971;-89.817;7
+Fremont;44.260;-88.865;7
+Francis Creek;44.199;-87.721;7
+#UY;Cerro Largo
+Fraile Muerto;-32.517;-54.533;32
+#UY;Florida
+Fray Marcos;-34.194;-55.734;27
+#VC;Charlotte Parish
+Friendly Village;13.228;-61.128;11
+#VE;Miranda
+San Francisco de Yare;10.178;-66.746;0
+#VE;Zulia
+San Francisco;10.554;-71.704;0
+#VI;Saint Croix Island
+Frederiksted;17.712;-64.882;5
+#ZA;Eastern Cape
+Mount Frere;-30.902;28.992;118
+St Francis Bay;-34.160;24.826;59
+Frankfort;-32.730;27.466;24
+#ZA;KwaZulu-Natal
+Franklin;-30.317;29.452;24
+#ZA;Northern Cape
+Fraserburg;-31.916;21.513;30
+#ZA;Western Cape
+Friemersheim;-33.955;22.142;15
+
+fredericia;João Pessoa;BR
+franka;Franca;BR
+franko;Franca;BR
+frajburg;Freiburg;DE
+fribourg en brisgau;Freiburg;DE
+friburg de brisgovia;Freiburg;DE
+friburgo de brisgovia;Freiburg;DE
+friburgo in brisgovia;Freiburg;DE
+fryburg bryzgowijski;Freiburg;DE
+fraybwrg;Freiburg;DE
+francfort;Frankfurt am Main;DE
+franckfurt;Frankfurt am Main;DE
+francoforte;Frankfurt am Main;DE
+francofurtum ad moenum;Frankfurt am Main;DE
+francuforti supro menu;Frankfurt am Main;DE
+frankfet;Frankfurt am Main;DE
+frankford on main;Frankfurt am Main;DE
+frankfort;Frankfurt am Main;DE
+frankfurt;Frankfurt am Main;DE
+frankfwrt;Frankfurt am Main;DE
+frydabad;Faridabad;IN
+frunze;Bishkek;KG
+frwtswaf;Wrocław;PL
+freidorf;Timişoara;RO
+frijtaun;Freetown;SL
+fritaun;Freetown;SL
+fritonn;Freetown;SL
+frytaun;Freetown;SL
+fri thawn;Freetown;SL
+frita una;Freetown;SL
+frytawn;Freetown;SL
+frytwn;Freetown;SL
+frankivs k;Ivano-Frankivsk;UA
+franklin;Columbus;US
+french lick;Nashville;US
+frjynya bytsh;Virginia Beach;US
+frenchtown;Fort Wayne;US
+frimont;Fremont;US
+frymant;Fremont;US
+fri mxn t;Fremont;US
+frmwnt kalyfwrnya;Fremont;US
+frymwnt;Fremont;US
+fraxinus;Fresno;US
+frehsna;Fresno;US
+fresnas;Fresno;US
+frezno;Fresno;US
+frnsw kylyfwrnya;Fresno;US
+frynsw;Fresno;US
+frysnw;Fresno;US
+frznw;Fresno;US
+franciscopolis;San Francisco;US
+frisco;San Francisco;US
+franklin;El Paso;US
+frghanh;Fergana;UZ
+frghant;Fergana;UZ

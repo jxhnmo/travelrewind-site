@@ -1,0 +1,7 @@
+
+
+vjena;Vienna;AT
+vjenna;Vienna;AT
+vjencana;Vientiane;LA
+vjentiano;Vientiane;LA
+vjentjan;Vientiane;LA

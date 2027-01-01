@@ -1,0 +1,1735 @@
+#AF;Ghazni
+‘Alāqahdārī Gēlān;32.727;67.637;0
+#AG;Saint George Parish
+St. George Parish;17.117;-61.796;81
+#AI;George Hill
+George Hill;18.199;-63.066;0
+#AL;Berat County
+Gegë;40.837;19.926;16
+#AL;Fier County
+Gërmenj i Madh;40.991;19.573;9
+#AM;Aragatsotn
+Geghadzor;40.627;44.171;9
+Geghadir;40.652;44.106;7
+#AM;Ararat
+Geghanist;40.146;44.430;34
+Getazat;40.038;44.564;21
+Getapnya;40.138;44.428;15
+#AM;Armavir
+Geghakert;40.185;44.245;29
+Getashen;40.044;43.942;22
+#AM;Gegharkunik
+Nerkin Getashen;40.142;45.271;94
+Geghhovit;40.105;45.285;60
+Verin Getashen;40.131;45.253;45
+Geghamavan;40.562;44.889;19
+Gegharkunik;40.256;45.147;18
+Geghamasar;40.311;45.679;11
+#AM;Kotayk
+Nor Geghi;40.317;44.578;70
+Geghashen;40.228;44.725;46
+Getamej;40.275;44.581;9
+Getargel;40.244;44.592;9
+Geghadir;40.155;44.651;6
+#AM;Lori
+Geghasar;40.848;44.182;6
+#AM;Shirak
+Geghanist;40.685;44.023;12
+Getap;40.654;43.995;9
+Getk;40.727;43.785;6
+#AM;Tavush
+Getahovit;40.895;45.136;22
+#AM;Vayots Dzor
+Getap;39.764;45.308;24
+#AR;Buenos Aires
+General La Madrid;-37.247;-61.263;94
+General Alvear;-36.022;-60.014;92
+General Daniel Cerri;-38.719;-62.395;77
+General Lavalle;-36.408;-56.943;24
+General Conesa;-36.521;-57.325;22
+General Guido;-36.642;-57.792;16
+Germania;-34.577;-62.048;16
+Ciudad del Libertador General San Martín;-34.578;-58.539;0
+General Rodríguez;-34.607;-58.952;0
+General Las Heras;-34.927;-58.947;0
+General Pinto;-34.764;-61.892;0
+General Arenales;-34.303;-61.307;0
+#AR;Chaco
+General Vedia;-26.932;-58.659;35
+#AR;Cordoba
+General Cabrera;-32.810;-63.872;104
+Villa General Belgrano;-31.978;-64.556;59
+General Levalle;-34.007;-63.923;55
+General Roca;-32.731;-61.916;26
+General Baldissera;-33.122;-62.304;21
+#AR;Entre Rios
+General Ramírez;-32.177;-60.202;86
+General Galarza;-32.720;-59.396;42
+General Campos;-31.523;-58.406;30
+#AR;Formosa
+Villa General Guemes;-24.755;-59.489;40
+General Mosconi;-23.185;-62.307;13
+#AR;La Pampa
+General San Martín;-37.979;-63.603;28
+General Manuel J. Campos;-37.461;-63.586;10
+#AR;Misiones
+General Alvear;-27.426;-55.169;14
+#AR;Rio Negro
+General Fernández Oro;-38.953;-67.925;147
+General Conesa;-40.104;-64.456;64
+General Enrique Godoy;-39.079;-67.158;38
+#AR;Salta
+General Pizarro;-24.228;-63.989;39
+#AR;San Luis
+Villa General Roca;-32.666;-66.451;2
+#AR;Santiago del Estero
+Villa General Mitre;-29.142;-62.655;36
+#AT;Burgenland
+Sankt Georgen am Leithagebirge;47.850;16.550;28
+Schützen am Gebirge;47.852;16.623;15
+#AT;Carinthia
+Sankt Georgen;46.633;13.800;10
+Sankt Georgen;46.719;14.916;7
+Gemmersdorf;46.750;14.917;7
+St. Georgen am Längsee;46.781;14.430;2
+#AT;Lower Austria
+Brunn am Gebirge;48.107;16.285;119
+Gerasdorf bei Wien;48.294;16.468;94
+Sankt Georgen am Ybbsfelde;48.129;14.954;13
+Groß-Gerungs;48.574;14.958;12
+Gemeinlebarn;48.336;15.806;7
+Gerersdorf;48.201;15.556;7
+Getzersdorf;48.328;15.696;6
+Sankt Georgen in der Klaus;47.983;14.700;5
+Sankt Georgen an der Leys;48.031;15.227;5
+Gedersdorf;48.433;15.689;4
+Geras;48.797;15.673;4
+Rohr im Gebirge;47.895;15.736;4
+Gerolding;48.250;15.417;3
+Schwarzau im Gebirge;47.812;15.706;2
+#AT;Salzburg
+Georgenberg;47.633;13.150;18
+#AT;Styria
+Geidorf;47.084;15.444;248
+Gersdorf an der Feistritz;47.162;15.854;6
+Sankt Georgen an der Stiefing;46.873;15.580;6
+Weng im Gesäuse;47.602;14.504;6
+Sankt Georgen bei Neumarkt;47.066;14.443;5
+Sankt Georgen ob Judenburg;47.207;14.497;4
+Sankt Georgen ob Murau;47.105;14.101;3
+Geistthal;47.167;15.167;2
+#AT;Tyrol
+Gerlos;47.225;12.030;8
+Gerlosberg;47.220;11.935;5
+#AT;Upper Austria
+Sankt Georgen an der Gusen;48.272;14.450;41
+Sankt Georgen im Attergau;47.936;13.483;34
+Geinberg;48.264;13.294;7
+Sankt Georgen am Walde;48.360;14.902;6
+Geboltskirchen;48.153;13.634;5
+Sankt Georgen bei Obernberg am Inn;48.292;13.333;1
+Sankt Georgen am Fillmannsbach;48.126;13.008;1
+#AU;New South Wales
+Georges Hall;-33.909;150.989;90
+Gerringong;-34.747;150.828;39
+St. Georges Basin;-35.090;150.598;28
+Georgetown;-32.908;151.731;19
+Geurie;-32.401;148.830;7
+Geneva;-28.622;152.989;7
+Gerroa;-34.769;150.810;7
+Gerogery;-35.834;146.993;6
+#AU;Queensland
+Geebung;-27.372;153.047;46
+St George;-27.948;148.610;31
+The Gemfields;-23.530;147.797;19
+#AU;South Australia
+St Georges;-34.952;138.648;16
+Gepps Cross;-34.841;138.596;7
+#AU;Tasmania
+George Town;-41.106;146.826;43
+Geilston Bay;-42.830;147.346;29
+Geeveston;-43.163;146.925;13
+#AU;Victoria
+Geelong West;-38.139;144.348;68
+Geelong city centre;-38.150;144.362;59
+East Geelong;-38.156;144.372;38
+North Geelong;-38.110;144.351;30
+Gembrook;-37.953;145.555;26
+South Geelong;-38.162;144.356;10
+#AU;Western Australia
+Geraldton city centre;-28.778;114.615;34
+Geographe;-33.640;115.384;32
+Gelorup;-33.424;115.641;22
+St George Ranges;-18.982;125.009;12
+#AX;Ålands landsbygd
+Geta;60.375;19.845;5
+#AZ;Jalilabad
+Geytepe;39.120;48.594;133
+#BE;Flanders
+Geluwe;50.810;3.077;68
+Geetbets;50.894;5.112;58
+Gellik;50.885;5.610;26
+Gelrode;50.966;4.804;20
+Geluveld;50.835;2.993;17
+Gelinden;50.766;5.261;15
+Groot-Gelmen;50.784;5.264;6
+Klein-Gelmen;50.771;5.276;5
+Genoelselderen;50.802;5.537;5
+#BE;Wallonia
+Genappe;50.612;4.452;143
+Genval;50.722;4.494;83
+Saint-Georges-sur-Meuse;50.600;5.357;68
+Gesves;50.401;5.075;62
+Gedinne;49.980;4.937;44
+Gemmenich;50.746;5.995;31
+Geer;50.670;5.174;27
+Saint-Gérard;50.346;4.741;27
+Lens-sur-Geer;50.722;5.351;25
+Vieux-Genappe;50.608;4.441;20
+Geest-Gérompont-Petit-Rosière;50.640;4.859;15
+Couture-Saint-Germain;50.675;4.473;14
+Roclenge-sur-Geer;50.757;5.594;12
+Genly;50.390;3.912;10
+Gelbressée;50.506;4.956;10
+Saint-Jean-Geest;50.740;4.896;10
+Gentinnes;50.578;4.607;9
+Gerpinnes;50.338;4.527;8
+Hollogne-sur-Geer;50.677;5.204;8
+Saint-Géry;50.581;4.614;8
+Solre-Saint-Géry;50.216;4.248;7
+Mont-Sainte-Geneviève;50.375;4.237;6
+Gérouville;49.619;5.427;6
+Saint-Germain;50.573;4.842;6
+Saint-Remy-Geest;50.747;4.858;6
+#BG;Dobrich
+General Toshevo;43.701;28.038;78
+#BG;Montana
+Georgi Damyanovo;43.386;23.031;7
+#BM;Saint George
+Saint George;32.382;-64.678;19
+#BM;Saint Georgeʼs
+St George's Parish;32.372;-64.698;57
+#BR;Bahia
+Gentio do Ouro;-11.429;-42.503;113
+#BR;Ceará
+General Sampaio;-4.053;-39.454;67
+#BR;Mato Grosso
+General Carneiro;-15.711;-52.755;62
+#BR;Minas Gerais
+São Geraldo;-20.924;-42.835;103
+Piedade dos Gerais;-20.471;-44.227;50
+São Geraldo da Piedade;-18.836;-42.288;33
+Quartel Geral;-19.274;-45.557;32
+São Geraldo do Baixio;-18.900;-41.360;31
+#BR;Paraná
+General Carneiro;-26.427;-51.316;137
+#BR;Piauí
+Geminiano;-7.158;-41.361;54
+Capitão Gervásio Oliveira;-8.490;-41.820;40
+#BR;Rio Grande do Norte
+Senador Georgino Avelino;-6.163;-35.123;41
+#BR;Rio Grande do Sul
+General Câmara;-29.905;-51.760;76
+Gentil;-28.430;-52.036;17
+#BR;Santa Catarina
+Major Gercino;-27.417;-48.952;32
+#BR;Sergipe
+Tomar do Geru;-11.373;-37.841;120
+General Maynard;-10.689;-36.984;30
+#BR;São Paulo
+Valentim Gentil;-20.422;-50.087;141
+Estiva Gerbi;-22.271;-46.945;113
+General Salgado;-20.648;-50.361;103
+Getulina;-21.799;-49.929;102
+Pontes Gestal;-20.167;-49.703;24
+#BS;Exuma
+George Town;23.516;-75.787;73
+#BT;Sarpang District
+Geylegphug;26.868;90.488;99
+#BZ;Cayo District
+Georgeville;17.191;-88.975;10
+#BZ;Stann Creek
+Georgetown;16.653;-88.508;7
+#CA;British Columbia
+Gellatly;49.817;-119.617;20
+Genelle;49.213;-117.691;8
+#CA;Manitoba
+St. George;49.848;-97.106;30
+#CA;New Brunswick
+St. George;45.127;-66.831;16
+#CA;Newfoundland and Labrador
+Georgestown;47.569;-52.719;17
+St. George's;48.429;-58.482;11
+Bay St. George South;48.228;-58.842;11
+Cape St. George;48.492;-59.177;8
+George's Brook-Milton;48.221;-53.963;7
+#CA;Nova Scotia
+Georges River;46.213;-60.315;7
+#CA;Ontario
+Georgetown;43.650;-79.916;441
+St. George;43.245;-80.251;33
+Geraldton;49.727;-86.948;18
+#CA;Prince Edward Island
+Georgetown;46.183;-62.532;5
+#CA;Quebec
+Saint-Germain-de-Grantham;45.833;-72.566;35
+Sainte-Geneviève-de-Berthier;46.092;-73.212;23
+Saint-Gervais;46.715;-70.890;21
+Saint-Gédéon;48.500;-71.766;19
+Gentilly;46.400;-72.274;16
+Sainte-Geneviève-de-Batiscan;46.530;-72.339;10
+#CA;Saskatchewan
+King George;52.118;-106.686;21
+#CH;Aargau
+Gebenstorf;47.481;8.239;41
+#CH;Basel-Landschaft
+Gelterkinden;47.465;7.852;57
+#CH;Bern
+Gerzensee;46.840;7.545;10
+#CH;Lucerne
+Geuensee;47.200;8.107;22
+Gettnau;47.141;7.970;10
+Gelfingen;47.214;8.265;8
+#CH;Neuchâtel
+Les Geneveys-sur-Coffrane;47.015;6.851;15
+#CH;Schwyz
+Gersau;46.994;8.525;20
+#CH;Solothurn
+Gerlafingen;47.171;7.572;49
+Gempen;47.476;7.660;7
+#CH;Ticino
+Genestrerio;45.853;8.961;9
+#CH;Vaud
+Genolier;46.435;6.218;15
+Saint-George;46.514;6.260;0
+#CH;Zurich
+Zürich (Kreis 5) / Gewerbeschule;47.385;8.530;99
+Geroldswil;47.422;8.411;37
+Kloten / Geissberg;47.454;8.591;19
+Regensdorf / Hofacher-Geeren;47.435;8.462;10
+Geroldswil / Huebwiesen;47.423;8.409;10
+Geroldswil / Haslern;47.421;8.416;6
+Geroldswil / Bergacker;47.426;8.409;6
+#CI;Bas-Sassandra District
+Gédio-Gédio;4.953;-6.368;9
+#CI;Denguélé District
+Gésaso;9.477;-7.870;8
+#CI;Montagnes
+Port-Gentil;5.756;-7.395;13
+#CI;Sassandra-Marahoue
+Gèzra;7.431;-6.024;13
+#CI;Woroba
+Géaso;7.721;-6.059;28
+Geso Bondoso;8.277;-5.659;11
+Gendéma;8.104;-7.835;8
+#CL;Arica y Parinacota Region
+General Lagos;-17.654;-69.635;7
+#CN;Anhui
+Gelin;30.883;118.382;0
+Gengcheng;30.230;118.159;0
+#CN;Chongqing
+Geleshan;29.578;106.413;0
+#CN;Fujian
+Geling;25.883;119.074;0
+Gekeng;25.847;118.201;0
+Gechuan;25.757;116.740;0
+#CN;Gansu
+Gengwan;36.881;107.258;0
+#CN;Guangdong
+Genzi;21.799;111.040;0
+Genghe;22.784;112.578;0
+#CN;Guizhou
+Gelin;28.550;107.518;0
+#CN;Hebei
+Gexianzhuang;37.071;115.662;0
+#CN;Heilongjiang
+Geshan;47.298;127.301;0
+#CN;Hubei
+Gedian;30.533;114.617;0
+Geleche;29.550;109.246;0
+Geputan;30.941;113.725;0
+#CN;Inner Mongolia
+Xinbaoli Gedong;48.722;118.781;0
+Xinbaoli Gexi;48.324;118.548;0
+#CN;Jiangsu
+Getang;32.244;118.737;0
+Gensi;32.251;120.010;0
+#CN;Jiangxi
+Geyuan;28.603;117.672;0
+Geping;27.654;115.121;0
+Gexi;28.464;117.459;0
+Ge’ao;26.262;115.723;0
+#CN;Liaoning
+Gengzhuang;40.985;122.702;0
+#CN;Shaanxi
+Gengzhen;34.439;109.100;0
+#CN;Shandong
+Gejia;37.153;121.851;0
+#CN;Shanxi
+Gedong;37.893;111.255;0
+#CN;Sichuan
+Gemo;33.001;101.606;0
+#CN;Tianjin
+Gegu;38.994;117.507;0
+#CN;Tibet
+Geji;32.395;81.140;0
+Gengzhang;29.728;94.092;0
+#CN;Xinjiang
+Gedaliang;39.770;76.648;0
+Tamutuo Gelake;41.340;82.430;0
+#CN;Yunnan
+Gengma;23.523;99.379;0
+Gezan;28.204;99.809;0
+Geyang;24.931;102.803;0
+Geluwan;27.374;99.656;0
+#CN;Zhejiang
+Geshan;29.288;120.437;0
+Geshan;27.891;119.348;0
+#CO;Chocó
+Santa Genoveva de Docordó;4.258;-77.365;14
+#CO;Nariño
+Génova;1.644;-77.019;13
+#CO;Quindío Department
+Génova;4.317;-75.767;71
+Génova;4.208;-75.789;0
+#CV;Santa Catarina
+Mato Gege;15.070;-23.674;7
+#CY;Nicosia
+Géri;35.106;33.420;97
+#CY;Pafos
+Geroskipou;34.761;32.448;84
+Geroskípou (quarter);34.756;32.449;0
+#DE;Baden-Wurttemberg
+Gernsbach;48.770;8.343;146
+St. Georgen im Schwarzwald;48.127;8.335;136
+Gerstetten;48.623;10.020;121
+Gengenbach;48.405;8.014;112
+Geisingen;47.925;8.650;60
+Geislingen;48.288;8.812;60
+Gemmingen;49.156;8.982;50
+Gerabronn;48.971;9.920;45
+Gechingen;48.695;8.829;41
+Gemmrigheim;49.028;9.156;41
+Gersbach (Schopfheim);47.698;7.932;7
+#DE;Bavaria
+Gemünden am Main;50.049;9.706;114
+Geisenfeld;48.684;11.612;98
+Geiselhöring;48.825;12.396;69
+Gerolzhofen;49.900;10.348;68
+Georgensgmünd;49.190;11.017;66
+Geisenhausen;48.476;12.258;64
+Gerbrunn;49.775;9.994;61
+Geltendorf;48.117;11.032;55
+Gefrees;50.095;11.738;49
+Gessertshausen;48.329;10.733;44
+Gerolsbach;48.493;11.361;32
+Geroldsgrün;50.333;11.600;32
+Geldersheim;50.043;10.156;26
+Gerhardshofen;49.631;10.691;25
+Geiselwind;49.774;10.471;24
+Geiersthal;49.046;12.982;22
+Geiselbach;50.123;9.197;21
+Gerzen;48.507;12.427;19
+Gebsattel;49.350;10.200;18
+Georgenberg;49.703;12.421;15
+Geslau;49.366;10.315;14
+Gestratz;47.650;9.983;12
+Geroldshausen;49.684;9.902;12
+Gesees;50.032;11.666;12
+Genderkingen;48.700;10.883;11
+Gerolfingen;49.053;10.512;11
+Gerach;50.033;10.800;10
+Geroda;50.281;9.896;9
+Gebenbach;49.538;11.872;9
+Gelchsheim;49.572;10.020;8
+Geratskirchen;48.339;12.662;8
+Gesees;49.900;11.533;0
+#DE;Brandenburg
+Gerswalde;53.170;13.749;19
+Gerdshagen;53.245;12.198;6
+#DE;Hamburg
+St. Georg;53.555;10.012;113
+#DE;Hesse
+Geisenheim;49.985;7.968;119
+Gernsheim;49.753;8.489;107
+Gedern;50.425;9.198;79
+Gersfeld;50.451;9.914;64
+Geinsheim;49.882;8.396;45
+Gemünden an der Wohra;50.974;8.969;41
+Klein-Gerau;49.920;8.522;38
+Weiten-Gesäß;49.702;9.050;10
+#DE;Lower Saxony
+Gehrden;52.314;9.600;150
+Geeste;52.600;7.267;113
+Gemeinde Friedland;51.417;9.933;106
+Gehrde;52.577;8.003;24
+Gestorf;52.215;9.707;17
+Gerdau;52.967;10.419;16
+Georgsdorf;52.567;7.083;13
+Gersten;52.573;7.495;12
+Geitelde;52.210;10.469;11
+Geversdorf;53.800;9.083;8
+Gevensleben;52.077;10.822;7
+Getelo;52.469;6.841;7
+#DE;Mecklenburg-Vorpommern
+Gelbensande;54.203;12.302;18
+#DE;North Rhine-Westphalia
+Geyen;50.983;6.785;25
+#DE;Rheinland-Pfalz
+Gerolstein;50.222;6.660;77
+Gensingen;49.900;7.933;34
+Gebhardshain;50.750;7.817;19
+Gerolsheim;49.548;8.264;17
+Gemünden;49.894;7.478;13
+Geiselberg;49.326;7.697;9
+Gevenich;50.150;7.083;7
+Gemmerich;50.228;7.759;6
+Gerbach;49.667;7.867;6
+Geisfeld;49.717;6.950;6
+Gehlert;50.642;7.829;6
+Geilnau;50.350;7.933;4
+Gering;50.283;7.267;4
+Geisig;50.254;7.791;4
+Geichlingen;49.950;6.267;4
+Gehrweiler;49.583;7.767;3
+Finkenbach-Gersweiler;49.683;7.750;3
+Gehlweiler;49.883;7.467;3
+Gerach;49.750;7.333;2
+Gebroth;49.883;7.650;2
+Gerhardsbrunn;49.350;7.517;2
+Gefell;50.233;6.917;1
+Gelenberg;50.300;6.867;1
+Gentingen;49.900;6.233;1
+Gemünd;49.983;6.167;0
+Gemünden;50.559;8.016;0
+#DE;Saarland
+Gersheim;49.150;7.200;73
+#DE;Saxony
+Geithain;51.055;12.697;65
+Gesundbrunnen;51.190;14.443;64
+Geringswalde;51.077;12.907;51
+Gelenau;50.712;12.967;49
+Gersdorf;50.750;12.717;46
+Geyer;50.626;12.921;41
+Geising;50.757;13.793;33
+Gersdorf;51.112;12.939;13
+#DE;Saxony-Anhalt
+Genthin;52.409;12.159;134
+Gernrode;51.726;11.139;39
+Gerbstedt;51.633;11.627;29
+Gerwisch;52.177;11.740;28
+Geusa;51.339;11.944;15
+Gerbitz;51.842;11.826;7
+Geußnitz;51.017;12.183;7
+#DE;Schleswig-Holstein
+Gettorf;54.407;9.978;63
+Gelting;54.745;9.897;19
+Geschendorf;53.921;10.442;5
+Geltorf;54.464;9.611;4
+#DE;State of Berlin
+Gesundbrunnen;52.550;13.391;939
+#DE;Thuringia
+Georgenthal;50.832;10.663;78
+Gerstungen;50.967;10.067;39
+Gehren;50.649;11.005;37
+Geisa;50.715;9.951;36
+Geraberg;50.716;10.837;26
+Gefell;50.441;11.859;23
+Gebesee;51.115;10.935;23
+Geschwenda;50.732;10.825;23
+Gernrode;51.400;10.400;17
+Geismar;51.232;10.165;13
+Geisleden;51.350;10.200;12
+Gehofen;51.323;11.320;8
+Gehlberg;50.678;10.791;8
+Gerbershausen;51.333;9.983;7
+Gerstenberg;51.031;12.437;6
+Gerterode;51.383;10.483;4
+Geroda;50.767;11.900;3
+Geisenhain;50.833;11.717;2
+Gertewitz;50.683;11.650;2
+#DK;Central Jutland
+Gedved;55.931;9.846;25
+#DK;North Denmark
+Gedsted;56.689;9.337;9
+#DK;South Denmark
+Gelsted;55.399;9.973;17
+#DK;Zealand
+Gevninge;55.645;11.957;16
+Gedser;54.576;11.930;6
+#DO;Espaillat Province
+Cayetano Germosén;19.344;-70.483;25
+#EC;Canar
+General Morales;-2.408;-79.023;0
+#EC;Chimborazo Province
+San Gerardo de Pacaicaguán;-1.639;-78.616;0
+#EC;Guayas
+General Vernaza;-1.763;-79.791;0
+#EC;Morona-Santiago Province
+General Proaño;-2.267;-78.130;0
+General Leonidas Plaza Gutiérrez;-2.967;-78.432;0
+#ES;Andalusia
+Gelves;37.335;-6.026;79
+Gerena;37.530;-6.155;58
+Puente de Génave;38.355;-2.803;21
+Pinos Genil;37.163;-3.502;12
+Gérgal;37.119;-2.540;11
+Génave;38.431;-2.733;6
+Genalguacil;36.545;-5.236;6
+#ES;Aragon
+Gelsa;41.408;-0.462;12
+Gea de Albarracín;40.411;-1.348;4
+#ES;Basque Country
+Getaria;43.303;-2.204;25
+#ES;Castille and León
+Geria;41.579;-4.877;5
+Gema;41.419;-5.649;3
+Gemuño;40.592;-4.782;2
+Gejuelo del Barro;41.076;-6.123;0
+#ES;Castille-La Mancha
+Gerindote;39.966;-4.303;22
+#ES;Catalonia
+Sarrià-Sant Gervasi;41.401;2.139;1479
+Sant Gervasi - Galvany;41.398;2.143;470
+Sant Genís dels Agudells;41.425;2.130;69
+Gelida;41.433;1.867;58
+Ger;42.411;1.845;0
+#ES;Navarre
+Genevilla;42.645;-2.390;1
+#ES;Valencia
+Genovés;38.989;-0.470;26
+Geldo;39.833;-0.467;7
+Gestalgar;39.600;-0.833;7
+#FR;Auvergne-Rhône-Alpes
+Genas;45.731;5.002;129
+Saint-Julien-en-Genevois;46.144;6.083;101
+Gerzat;45.826;3.145;94
+Gex;46.333;6.058;92
+Saint-Genis-Pouilly;46.244;6.021;74
+Saint-Gervais-les-Bains;45.891;6.717;59
+Saint-Genest-Lerpt;45.443;4.340;58
+Saint-Genis-les-Ollières;45.757;4.726;50
+Genay;45.897;4.841;47
+Saint-Georges-de-Reneins;46.062;4.722;40
+Saint-Germain-des-Fossés;46.207;3.434;38
+Saint-Germain-Laprade;45.039;3.970;33
+Saint-Genès-Champanelle;45.720;3.019;29
+Saint-Genest-Malifaux;45.341;4.417;29
+Saint-Étienne-de-Saint-Geoirs;45.339;5.346;24
+Saint-Georges-de-Mons;45.939;2.839;24
+Saint-Geoire-en-Valdaine;45.457;5.635;22
+Saint-Georges-de-Commiers;45.045;5.706;20
+Saint-Genix-sur-Guiers;45.599;5.636;20
+Génissieux;45.084;5.081;20
+Saint-Georges-les-Bains;44.861;4.809;18
+Saint-Germain-Lembron;45.458;3.240;17
+Saint-Germain-Laval;45.832;4.014;16
+Saint-Gervais-d'Auvergne;46.029;2.819;15
+Les Gets;46.155;6.665;13
+Saint-Germain-Nuelles;45.852;4.612;13
+Saint-Georges-Haute-Ville;45.557;4.098;12
+Saint-Germain-Lespinasse;46.103;3.965;11
+Saint-Gérand-le-Puy;46.258;3.512;10
+Saint-Georges-sur-Allier;45.710;3.243;10
+Gelles;45.769;2.763;10
+Génissiat;46.053;5.802;9
+Saint-Genis-l'Argentière;45.710;4.492;9
+Géovreisset;46.257;5.618;8
+Béard-Géovreissiat;46.189;5.550;8
+Saint-Gervais-sur-Roubion;44.582;4.888;8
+Chamoux-sur-Gelon;45.534;6.214;7
+Saint-Germain;44.555;4.450;5
+Saint-Germain-de-Joux;46.179;5.738;5
+Geyssans;45.120;5.092;5
+Saint-Germain-l'Herm;45.459;3.541;5
+#FR;Bourgogne-Franche-Comté
+Genlis;47.242;5.224;55
+Nuits-Saint-Georges;47.137;4.949;53
+Saint-Georges-sur-Baulche;47.800;3.531;34
+Gevrey-Chambertin;47.226;4.968;34
+Gergy;46.876;4.945;25
+Saint-Germain-du-Plain;46.699;4.985;18
+Saint-Germain-du-Bois;46.753;5.245;18
+Génelard;46.581;4.236;14
+Saint-Germain;47.725;6.531;12
+Saint-Gengoux-le-National;46.615;4.663;11
+Geneuille;47.324;5.970;9
+Gemeaux;47.477;5.136;8
+Saint-Loup-Géanges;46.950;4.900;8
+Noiron-sous-Gevrey;47.194;5.079;7
+Gennes;47.250;6.117;6
+Germigny-sur-Loire;47.083;3.033;6
+Gevry;47.040;5.444;6
+Germigny;47.995;3.781;6
+Saint-Germain-le-Châtelet;47.698;6.959;6
+Gevingey;46.637;5.506;6
+Saint-Gengoux-de-Scissé;46.464;4.775;5
+Saint-Germain-lès-Arlay;46.760;5.560;5
+#FR;Brittany
+Gévezé;48.221;-1.791;33
+Gestel;47.803;-3.445;24
+Saint-Germain-en-Coglès;48.406;-1.264;20
+Saint-Georges-de-Reintembault;48.509;-1.243;18
+Plogastel-Saint-Germain;47.984;-4.272;18
+Les Champs-Géraux;48.416;-1.971;10
+Saint-Gérand;48.108;-2.891;10
+Saint-Germain-sur-Ille;48.250;-1.658;8
+Gennes-sur-Seiche;47.989;-1.125;8
+Saint-Germain-du-Pinel;48.013;-1.167;7
+#FR;Centre-Val de Loire
+Saint-Germain-du-Puy;47.100;2.483;51
+Saint-Gervais-la-Forêt;47.567;1.355;35
+Saint-Georges-sur-Eure;48.419;1.355;26
+Saint-Georges-sur-Cher;47.330;1.133;22
+Saint-Germain-des-Prés;47.954;2.848;18
+Genillé;47.183;1.100;15
+Sainte-Geneviève-des-Bois;47.818;2.817;11
+Saint-Genouph;47.378;0.599;10
+Saint-Genou;46.929;1.337;10
+Genouilly;47.191;1.886;8
+Sainte-Gemme-Moronval;48.738;1.415;7
+Saint-Georges-sur-Moulon;47.191;2.423;7
+Saint-Jean-Saint-Germain;47.083;1.035;6
+Germigny-des-Prés;47.845;2.269;6
+Saint-Georges-sur-la-Prée;47.226;1.936;6
+La Tour-Saint-Gelin;47.049;0.403;6
+Saint-Germain-des-Bois;46.912;2.445;6
+Saint-Maurice-Saint-Germain;48.497;1.078;5
+#FR;Grand Est
+Gérardmer;48.073;6.878;101
+Geispolsheim;48.516;7.648;74
+Gerstheim;48.382;7.704;29
+Geudertheim;48.724;7.752;24
+Saint-Germain;48.257;4.033;23
+Châtel-Saint-Germain;49.123;6.080;22
+Gerbéviller;48.496;6.511;14
+Gespunsart;49.821;4.829;11
+Saints-Geosmes;47.833;5.329;9
+Gertwiller;48.411;7.468;9
+Saint-Germainmont;49.508;4.132;8
+Gélannes;48.484;3.673;7
+Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson;48.633;4.650;6
+Saint-Germain-la-Ville;48.882;4.448;5
+Gerbépal;48.149;6.921;5
+Germaine;49.115;4.031;5
+#FR;Hauts-de-France
+Genech;50.531;3.217;28
+Sainte-Geneviève;49.289;2.199;27
+Villeneuve-Saint-Germain;49.380;3.360;23
+Ully-Saint-Georges;49.279;2.281;19
+Saint-Germer-de-Fly;49.443;1.780;18
+Le Coudray-Saint-Germer;49.412;1.839;9
+Lesquielles-Saint-Germain;49.932;3.618;8
+Genvry;49.612;2.991;8
+#FR;New Aquitaine
+Saint-Georges-de-Didonne;45.605;-1.000;54
+Gelos;43.283;-0.371;37
+Saint-Georges-lès-Baillargeaux;46.671;0.398;34
+Gémozac;45.569;-0.675;25
+Saint-Georges-des-Coteaux;45.764;-0.711;22
+Saint-Germain-du-Puch;44.856;-0.323;21
+Saint-Geours-de-Maremne;43.687;-1.230;19
+Ger;43.253;-0.052;18
+Gensac-la-Pallue;45.651;-0.253;17
+Saint-Georges-du-Bois;46.142;-0.735;16
+Saint-Gence;45.922;1.138;15
+Saint-Gelais;46.383;-0.390;15
+Génissac;44.859;-0.257;15
+Saint-Gervais;45.018;-0.463;13
+Saint-Gervais-les-Trois-Clochers;46.901;0.408;13
+Saint-Germain-de-Marencennes;46.078;-0.789;12
+Saint-Germain-de-Lusignan;45.450;-0.461;12
+Saint-Germain-les-Belles;45.615;1.495;12
+Saint-Genis-de-Saintonge;45.482;-0.568;11
+Saint-Geniès;44.994;1.251;10
+Sainte-Gemme;45.771;-0.890;10
+Saint-Germain;46.564;0.873;9
+Germond-Rouvre;46.450;-0.417;9
+Saint-Genis-d'Hiersac;45.750;0.029;9
+Saint-Germain-les-Vergnes;45.274;1.635;9
+Genté;45.628;-0.314;9
+Gensac;44.806;0.073;9
+Saint-Germain-du-Salembre;45.138;0.449;8
+Genouillac;46.352;1.992;8
+La Geneytouse;45.786;1.468;8
+Geaune;43.641;-0.379;7
+Genac;45.799;0.026;7
+Genouillé;46.023;-0.785;7
+Saint-Georges-de-Noisné;46.493;-0.257;7
+Saint-Genès-de-Fronsac;45.025;-0.357;6
+Geay;45.871;-0.765;6
+Saint-Georges;44.442;0.935;6
+Genouillac;45.853;0.571;6
+Germignac;45.573;-0.337;6
+Geloux;43.981;-0.639;6
+Isle-Saint-Georges;44.725;-0.474;6
+Générac;45.180;-0.547;5
+Génis;45.326;1.163;5
+Genouillé;46.108;0.337;5
+#FR;Normandy
+Saint-Germain-du-Corbéis;48.422;0.062;42
+Saint-Georges-des-Groseillers;48.770;-0.568;34
+Saint-Germain-la-Blanche-Herbe;49.183;-0.404;25
+Saint-Germain-Village;49.349;0.503;16
+Saint-Germain-sur-Avre;48.765;1.268;12
+Saint-Georges-Motel;48.793;1.366;10
+Ger;48.681;-0.788;10
+Saint-Germain-le-Vasson;49.002;-0.301;10
+Maulévrier-Sainte-Gertrude;49.550;0.733;9
+Saint-Georges-Montcocq;49.128;-1.094;9
+Saint-Germain-sur-Ay;49.235;-1.594;9
+Saint-Georges-sur-Fontaine;49.544;1.180;8
+Saint-Germain-de-la-Coudre;48.281;0.605;8
+Saint-Germain-du-Crioult;48.856;-0.604;8
+Saint-Germain-la-Campagne;49.048;0.406;8
+Sainte-Geneviève-lès-Gasny;49.083;1.585;7
+Saint-Georges-du-Vièvre;49.244;0.585;7
+Saint-Germain-le-Gaillard;49.486;-1.782;6
+Genneville;49.370;0.275;6
+Saint-Germain-de-Livet;49.076;0.202;6
+Saint-Georges-de-Rouelley;48.604;-0.768;5
+#FR;Occitanie
+Saint-Gély-du-Fesc;43.693;3.806;86
+Générac;43.728;4.348;35
+Saint-Génis-des-Fontaines;42.543;2.921;26
+Saint-Geniez-d'Olt;44.466;2.974;21
+Saint-Geniès-de-Malgoirès;43.946;4.216;20
+Saint-Geniès-Bellevue;43.683;1.486;20
+Saint-Geniès-de-Comolas;44.065;4.722;18
+Saint-Geniès-des-Mourgues;43.698;4.036;17
+Boulogne-sur-Gesse;43.288;0.648;17
+Saint-Gervasy;43.878;4.468;16
+Barcelonne-du-Gers;43.703;-0.236;14
+Saint-Georges-de-Luzençon;44.065;2.985;14
+Saint-Geniès-de-Fontedit;43.469;3.179;14
+Labastide-Saint-Georges;43.700;1.846;13
+Gerde;43.055;0.167;12
+Sainte-Geneviève-sur-Argence;44.803;2.758;10
+Génolhac;44.350;3.950;9
+Saint-Gervais-sur-Mare;43.654;3.042;9
+Saint-Germain-du-Teil;44.478;3.172;9
+Sainte-Gemme;44.089;2.200;7
+Saint-Gervais;44.185;4.574;7
+Générargues;44.082;3.983;7
+Montestruc-sur-Gers;43.793;0.629;6
+Saint-Germain-des-Prés;43.562;2.065;6
+Saint-Germain-du-Bel-Air;44.647;1.440;5
+#FR;Pays de la Loire
+Sainte-Gemmes-sur-Loire;47.423;-0.557;42
+Saint-Georges-de-Montaigu;46.947;-1.293;36
+Gétigné;47.076;-1.250;33
+Saint-Georges-sur-Loire;47.408;-0.763;32
+Montfort-le-Gesnois;48.048;0.403;30
+Saint-Géréon;47.370;-1.199;27
+Saint-Germain-sur-Moine;47.117;-1.122;26
+Gesté;47.182;-1.109;25
+Geneston;47.056;-1.511;22
+Les Landes-Genusson;46.964;-1.119;21
+Gennes;47.340;-0.231;21
+Sainte-Gemme-la-Plaine;46.484;-1.112;19
+Saint-Georges-du-Bois;47.973;0.100;18
+Saint-Gervais-en-Belin;47.878;0.218;18
+Saint-Gervais;46.903;-1.999;18
+Saint-Georges-Buttavent;48.311;-0.694;15
+La Génétouze;46.733;-1.517;15
+Saint-Germain-de-Prinçay;46.721;-1.022;14
+Saint-Georges-de-Pointindoux;46.645;-1.623;12
+Saint-Germain-des-Prés;47.410;-0.834;12
+La Chapelle-du-Genêt;47.182;-1.019;12
+Gennes-sur-Glaize;47.854;-0.609;8
+Sainte-Gemmes-le-Robert;48.197;-0.374;8
+Gesnes-le-Gandelin;48.355;0.019;8
+Saint-Germain-le-Fouilloux;48.137;-0.790;7
+Saint-Georges-sur-Layon;47.197;-0.368;6
+Saint-Georges-des-Sept-Voies;47.350;-0.283;6
+Saint-Georges-le-Gaultier;48.297;-0.106;6
+Gesvres;48.369;-0.146;6
+#FR;Provence-Alpes-Côte d'Azur
+Gémenos;43.298;5.628;57
+#FR;Île-de-France
+Bussy-Saint-Georges;48.841;2.702;100
+Saint-Germain-lès-Arpajon;48.597;2.265;87
+Saint-Germain-lès-Corbeil;48.622;2.488;75
+Saint-Germain-sur-Morin;48.883;2.851;30
+Saint-Germain-Laval;48.400;2.998;30
+Saint-Germain-de-la-Grange;48.834;1.899;18
+Le Val-Saint-Germain;48.566;2.065;15
+Villiers-Saint-Georges;48.650;3.408;11
+Auvers-Saint-Georges;48.493;2.220;11
+Saint-Gervais;49.171;1.771;9
+La Genevraye;48.320;2.746;6
+Saint-Germain-Laxis;48.582;2.710;6
+Génicourt;49.089;2.068;6
+Genainville;49.133;1.750;5
+#GB;England
+Gedling;52.976;-1.079;68
+Geddington;52.438;-0.690;15
+Gedney Hill;52.684;-0.020;11
+George Green;51.522;-0.556;10
+Gerrans;50.179;-4.982;5
+Germoe;50.115;-5.379;2
+St. Georges;51.362;-2.898;0
+#GF;Guyane
+Saint-Georges;3.889;-51.802;27
+#GR;Central Greece
+Ágios Geórgios;38.393;22.932;20
+Ágios Geórgios Lichádos;38.838;22.881;9
+#GR;Central Macedonia
+Géfyra;40.733;22.694;28
+Ágios Geórgios;40.602;22.194;18
+Gerakaroú;40.627;23.216;11
+Gefyroúdi;41.159;23.361;7
+#GR;Crete
+Georgioupolis;35.362;24.260;27
+Gérgeri;35.133;24.950;13
+Geráni;35.354;24.400;9
+Geráni;35.517;23.878;0
+#GR;East Macedonia and Thrace
+Genisséa;41.062;24.962;19
+Georgianí;40.957;24.148;6
+#GR;Epirus
+Ágios Geórgios;39.267;20.854;7
+#GR;Ionian Islands
+Agios Georgis;39.724;19.700;50
+Agios Geórgios Argyrádon;39.427;19.949;5
+#GR;North Aegean
+Ágios Geórgios Sykoúsis;38.319;26.057;6
+#GR;Peloponnese
+Geráki;36.992;22.707;13
+Géfyra;36.687;23.035;13
+#GR;South Aegean
+Gennadi;36.024;27.923;12
+#GR;Thessaly
+Ágios Geórgios Ferón;39.370;22.777;7
+Gelánthi;39.439;21.707;7
+Ágios Geórgios;39.296;21.836;6
+Georgikó;39.332;21.863;5
+#GR;West Greece
+Ágios Geórgios;37.688;21.518;7
+#GR;West Macedonia
+Gérmas;40.455;21.429;6
+#GT;Quetzaltenango
+Génova;14.622;-91.836;37
+#HR;Karlovac
+Generalski Stol;45.342;15.376;5
+#HR;Primorje-Gorski Kotar
+Gerovo;45.515;14.642;6
+#HU;Borsod-Abaúj-Zemplén
+Gesztely;48.100;20.967;28
+#HU;Budapest
+Gellérthegy;47.485;19.038;72
+Krepuska Géza-telep;47.412;19.200;31
+#HU;Bács-Kiskun
+Géderlak;46.607;18.914;10
+#HU;Szabolcs-Szatmár-Bereg
+Gégény;48.150;21.950;21
+#HU;Vas County
+Gencsapáti;47.285;16.596;26
+#ID;Aceh
+Geuleumpangminyeuk;5.250;96.029;0
+Geumpang;4.829;96.161;0
+#ID;Bali
+Banjar Gede;-8.426;115.445;0
+Banjar Gegelang;-8.502;115.481;0
+Banjar Getakan;-8.517;115.375;0
+Banjar Geriana Kangin;-8.434;115.501;0
+Banjar Genteng;-8.456;115.601;0
+Gelagah;-8.707;115.559;0
+#ID;Banten
+Gemuruh;-6.439;106.089;0
+#ID;Central Java
+Genteng Wetan;-7.367;108.866;0
+Gerduren;-7.513;109.093;0
+Gemiring;-6.753;111.016;0
+Geritan;-6.752;111.060;0
+Gesik;-7.046;111.334;0
+Genetan;-6.754;111.159;0
+Gendolo;-6.800;111.196;0
+Geneng;-6.654;111.097;0
+Geneng Tengah;-6.685;111.122;0
+Gedongmulyo;-6.692;111.439;0
+Gemblengmulyo;-6.733;111.468;0
+Gerdu;-6.726;111.523;0
+Geneng;-6.911;111.412;0
+Gendangdowo;-6.948;111.456;0
+Gersi;-6.957;111.457;0
+Gesikan;-6.779;111.571;0
+Gembol;-6.947;111.538;0
+Gendiwu;-7.490;108.811;0
+#ID;East Java
+Gersikputih Tengah;-7.035;113.956;0
+Gedog Wetan;-8.200;112.695;0
+Gebangan Krajan;-7.675;114.064;0
+Gedangan;-8.011;112.585;0
+Gesikan;-6.999;111.987;0
+Kemiri Gede;-8.076;112.410;0
+Gempol;-7.183;111.614;0
+Getung;-7.078;112.390;0
+Gendoh Krajan;-8.304;114.210;0
+Genting Wetan Krajan;-8.365;114.163;0
+Gelang;-8.090;113.407;0
+Gedongsari;-8.149;113.199;0
+Gendingsari;-8.028;111.909;0
+Gedangsewu Selatan;-8.076;111.889;0
+Genting;-8.119;111.884;0
+Gemulung;-6.879;111.808;0
+Gedongombo;-6.909;112.065;0
+Krajan Genaharjo;-6.963;112.071;0
+Gesing;-6.965;112.109;0
+Gelap;-6.975;112.238;0
+Gedangan;-6.969;112.299;0
+Gedangan;-6.970;112.496;0
+Gedongkedoan;-6.986;112.382;0
+Gedangan;-8.295;112.652;0
+Gelatik;-8.210;111.684;0
+Gemaharjo;-8.239;111.704;0
+Gesikan;-8.128;111.865;0
+Genengan Kulon;-8.130;111.836;0
+Gebang;-8.176;111.817;0
+Gendingan;-8.174;111.838;0
+Gedangan;-8.199;111.827;0
+Gempolan Wetan;-8.114;111.858;0
+Gedugan Barat;-7.198;113.933;0
+Gerelayang;-6.853;115.262;0
+#ID;East Nusa Tenggara
+Gero;-8.704;121.188;0
+Gehaklau;-8.695;122.198;0
+Genang;-8.346;120.201;0
+Gelu;-8.850;121.218;0
+Gelanalalu;-10.603;121.784;0
+Gerong;-8.409;122.787;0
+#ID;Lampung
+Gedong Tataan;-5.383;105.096;0
+#ID;Maluku
+Geser;-3.879;130.899;0
+#ID;Papua
+Genyem;-2.579;140.149;0
+#ID;South Papua
+Getentiri;-6.589;140.346;0
+#ID;South Sulawesi
+Getengan;-3.181;119.884;0
+#ID;West Java
+Genteng;-7.299;107.496;0
+Gelarpadang;-7.247;106.942;0
+Gelarmukti;-7.340;107.070;0
+Gempol;-7.037;107.997;0
+Gegernoong;-7.386;108.232;0
+Gereba;-7.172;108.154;0
+Desa Gegempalan;-7.327;108.291;0
+Gerempay;-7.338;108.288;0
+Gewok;-7.030;108.524;0
+Gembol;-7.074;108.729;0
+#ID;West Nusa Tenggara
+Gerung;-8.683;116.125;0
+Gereneng;-8.687;116.512;0
+Gelumpang;-8.596;116.525;0
+#IL;Central District
+Ge’alya;31.884;34.766;10
+Ge’ulim;32.295;34.946;10
+#IL;Haifa
+Geva‘ Karmel;32.663;34.956;12
+#IL;Northern District
+Gesher HaZiv;33.040;35.112;15
+Geva‘;32.566;35.371;6
+#IL;Southern District
+Ge’a;31.627;34.603;8
+‘En Gedi;31.452;35.384;7
+Gevim;31.508;34.599;6
+#IN;Assam
+Gerimari Chapori;26.428;92.025;110
+#IN;Tamil Nadu
+George Town;13.093;80.280;0
+#IR;Chaharmahal and Bakhtiari
+Geshnīzjān;32.094;50.934;9
+#IR;Fars
+Gerdkhūn;29.543;52.659;7
+#IR;Golestan
+Gerī Dowjī;37.080;54.726;28
+#IR;Hamadan Province
+Gerdīān;34.326;48.054;6
+#IR;Hormozgan
+Gerdū;26.848;57.027;19
+Gerzeh;26.740;53.960;12
+#IR;Māzandarān
+Geleyerd;36.536;52.287;12
+#IR;Razavi Khorasan
+Shelū Gerd;36.573;59.235;13
+#IR;South Khorasan Province
+Gerīmenj;33.896;58.901;9
+#IR;Tehran
+Morteẕá Gerd;35.602;51.350;155
+#IR;West Azerbaijan
+Gerdevān;37.241;44.943;13
+Gerdīk;37.256;44.876;8
+Gezelān;36.985;45.959;7
+#IR;Zanjan
+Taleh Gerd;36.472;48.233;7
+#IT;Abruzzo
+Gessopalena;42.055;14.274;10
+#IT;Aosta Valley
+Rhemes-Saint-Georges;45.652;7.154;2
+#IT;Apulia
+Gemini;39.911;18.187;17
+#IT;Basilicate
+Genzano di Lucania;40.846;16.031;57
+Palazzo San Gervasio;40.932;15.981;49
+#IT;Calabria
+Gerace;38.271;16.221;10
+Gerocarne;38.588;16.218;9
+Germaneto;38.885;16.577;6
+San Giovanni di Gerace;38.365;16.278;5
+#IT;Campania
+San Gennaro Vesuviano;40.862;14.524;107
+Gesualdo;41.006;15.073;20
+Castiglione del Genovesi;40.724;14.848;12
+#IT;Emilia-Romagna
+Gemmano;43.904;12.581;4
+#IT;Friuli Venezia Giulia
+Gemona;46.274;13.122;111
+#IT;Lazio
+Genazzano;41.828;12.972;46
+Genio Civile;41.548;12.692;43
+Piedimonte San Germano;41.498;13.750;25
+Piedimonte San Germano Alta;41.504;13.749;17
+Gerano;41.935;12.990;10
+#IT;Liguria
+Bormida-Genepro;44.391;8.200;34
+#IT;Lombardy
+Gerenzano;45.640;9.001;98
+Gessate;45.548;9.438;84
+Capriate San Gervasio;45.613;9.530;77
+Appiano Gentile;45.735;8.981;69
+Fara Gera d'Adda;45.557;9.537;66
+Brignano Gera d'Adda;45.543;9.644;59
+Germignaga;45.991;8.724;37
+San Genesio ed Uniti;45.234;9.180;30
+Misano di Gera d'Adda;45.469;9.621;28
+Gemonio;45.879;8.675;27
+San Gervasio Bresciano;45.308;10.147;23
+Geromina;45.536;9.575;20
+Gerenzago;45.206;9.361;14
+Genivolta;45.333;9.877;11
+Gera Lario;46.170;9.367;7
+Genzone;45.180;9.348;4
+Gerosa;45.850;9.572;3
+Gerola Alta;46.060;9.550;2
+Gerre de' Caprioli;45.090;10.051;0
+Oliva Gessi;45.006;9.173;0
+#IT;Piedmont
+Gerbole;45.001;7.507;59
+Gerbole-Zucche;44.986;7.517;26
+Gerbido;45.044;7.614;23
+Genola;44.591;7.661;22
+San Germano Vercellese;45.351;8.247;16
+San Germano Chisone;44.902;7.237;15
+Germagnano;45.263;7.469;9
+Germagno;45.893;8.388;2
+Olmo Gentile;44.586;8.247;0
+#IT;Sardinia
+Gergei;39.699;9.100;13
+Gesturi;39.732;9.021;12
+Genoni;39.794;9.008;9
+Gesico;39.616;9.107;9
+Genuri;39.743;8.924;3
+#IT;Sicily
+San Giovanni Gemini;37.628;13.644;78
+Polizzi Generosa;37.812;14.003;35
+Piano dei Geli;38.099;13.275;24
+Geraci Siculo;37.859;14.153;18
+Santa Cristina Gela;37.985;13.327;6
+Gesso;38.235;15.469;5
+#IT;The Marches
+Genga;43.430;12.935;1
+#IT;Trentino-Alto Adige
+San Genesio Atesino;46.535;11.330;13
+San Genesio;46.658;11.925;4
+#IT;Tuscany
+Gello;43.754;10.424;20
+#IT;Umbria
+San Gemini;42.614;12.545;34
+#IT;Veneto
+San Germano dei Berici;45.402;11.471;4
+#KR;Gyeongsangnam-do
+Geumseong;34.964;127.790;0
+#KR;Jeollanam-do
+Geumjeong;34.863;126.749;0
+#LT;Marijampolė County
+Gelgaudiškis;55.077;22.977;18
+#MD;Anenii Noi
+Geamănă;46.821;29.140;24
+#MX;Aguascalientes
+General Ignacio Zaragoza;21.882;-102.465;16
+#MX;Baja California
+Ejido General Leandro Valle;30.622;-115.966;12
+Genaro Vázquez Sección Tres;32.438;-116.976;5
+#MX;Baja California Sur
+General Juan Domínguez Cota;23.973;-109.951;8
+#MX;Campeche
+General Francisco J. Mújica;18.224;-91.061;5
+General Ortiz Ávila;18.968;-90.726;5
+#MX;Chiapas
+Generación 2000 Nuevo Milenio;15.467;-92.894;9
+General Francisco Villa;17.001;-93.461;8
+Campamento General Emiliano Zapata;17.293;-93.563;8
+General Emiliano Zapata Dos;16.665;-92.949;6
+General Manuel Ávila Camacho;14.643;-92.236;5
+#MX;Chihuahua
+Santa Gertrudis (La Hacienda);27.778;-105.730;8
+#MX;Coahuila
+General Cepeda;25.378;-101.476;44
+#MX;Durango
+General Calixto Contreras;24.430;-104.046;22
+General Lázaro Cárdenas;25.294;-103.998;19
+General Simón Bolívar;24.688;-103.226;13
+General Martín López;24.460;-104.750;9
+General Escobedo;25.514;-105.242;8
+General Ignacio Zaragoza;24.486;-104.331;7
+General Máximo García;23.971;-104.817;6
+#MX;Guanajuato
+Gervacio Mendoza;20.208;-101.025;8
+Gervasio Mendoza;20.289;-101.144;8
+#MX;Guerrero
+Puerto General Nicolás Bravo (Filo de Caballos);17.648;-99.844;9
+Colonia General Heliodoro Castillo (Chicahuales);17.512;-99.918;6
+Arroyo Gente;16.730;-98.198;5
+#MX;Hidalgo
+General Felipe Ángeles (Los Ángeles);19.898;-98.926;38
+Tlamaco (San Gerónimo Tlamaco);20.035;-99.229;33
+General Pedro María Anaya;20.155;-99.348;15
+Colonia General Felipe Ángeles;20.498;-99.195;10
+Santa Gertrudis (Colonia Santa Gertrudis);20.087;-98.807;8
+#MX;Jalisco
+General Andrés Figueroa;20.300;-103.607;22
+Geovillas Laureles del Campanario;21.331;-101.924;18
+#MX;Michoacán
+General Francisco Villa;18.744;-102.250;13
+Santa Gertrudis;19.879;-101.774;8
+#MX;México
+Santa Gertrudis;19.733;-99.367;52
+#MX;Nuevo León
+General Zuazua;25.896;-100.108;99
+Ciudad General Terán;25.259;-99.683;63
+General Bravo;25.793;-99.180;39
+General Zaragoza;23.973;-99.773;19
+General Treviño;26.223;-99.485;10
+General Tapia (Mariano Escobedo);25.826;-99.040;6
+#MX;Oaxaca
+Santa Gertrudis;16.786;-96.798;24
+Santa Gertrudis Miramar;16.064;-95.393;13
+General Pascual Fentes;16.435;-94.263;11
+#MX;Puebla
+Garzones (Santa Gertrudis);18.278;-98.030;7
+Santa Gertrudis Salitrillo;18.019;-97.899;6
+#MX;Querétaro
+General Lázaro Cárdenas;20.562;-100.245;46
+General Lázaro Cárdenas (El Colorado);20.564;-100.244;43
+San Germán;20.459;-100.056;9
+#MX;Quintana Roo
+Santa Gertrudis;19.800;-88.772;9
+#MX;Sinaloa
+General Ángel Flores (La Palma);24.819;-107.657;98
+Genaro Estrada;25.936;-108.396;34
+La Genoveva;25.863;-108.913;7
+#MX;Tabasco
+General Luis Felipe Domínguez Suárez;17.656;-91.537;10
+#MX;Tamaulipas
+San Germán;25.216;-97.922;11
+Emiliano Zapata (Ampliación San Germán);25.089;-98.054;8
+General Pedro José Méndez;23.322;-98.943;6
+General Lucio Blanco;24.733;-99.402;6
+#MX;Veracruz
+General Miguel Alemán;18.892;-96.797;143
+Fraccionamiento Geovillas los Pinos;19.217;-96.226;128
+General Juan José Baz (San José del Corral);18.822;-96.818;11
+General Alatriste (San Joaquín);18.840;-96.794;11
+General Francisco Paz (El Poblado);18.843;-96.806;9
+General Hilario C. Salas;18.273;-94.991;8
+General A. Tejeda y su A. Graciano Sánchez;20.958;-97.706;7
+#MX;Zacatecas
+General Pánfilo Natera;22.665;-102.110;46
+General Enrique Estrada;22.997;-102.743;39
+Genaro Codina;22.487;-102.456;15
+General Juan José Ríos;24.326;-103.406;12
+General Lauro G. Caloca (El Rascón);22.378;-102.058;11
+Santa Gertrudis;22.600;-101.317;7
+#MY;Kedah
+Kampung Pengkalan Gelong;6.193;100.383;26
+#MY;Kelantan
+Kuala Geris;5.383;102.067;20
+#MY;Negeri Sembilan
+Gemencheh;2.533;102.399;122
+#MY;Pahang
+Kampung Gedung Siam;3.694;102.963;17
+#MY;Perak
+Gelung Pepuyu;4.368;100.820;23
+#MY;Selangor
+Gedangsa;3.733;101.400;62
+#NC;South Province
+Vallée du Génie;-22.271;166.441;27
+#NG;Adamawa
+Gella;10.157;13.300;0
+#NG;Kano State
+Gezawa;12.102;8.750;0
+#NL;Drenthe
+Geesbrug;52.727;6.633;7
+Gees;52.747;6.689;5
+#NL;Friesland
+Gerkesklooster;53.238;6.204;8
+#NL;Gelderland
+Gendt;51.877;5.971;56
+Geitenkamp;52.004;5.939;40
+Gendringen;51.873;6.376;39
+Geldermalsen-West;51.880;5.280;26
+Geesteren;52.139;6.526;6
+#NL;Limburg
+Sint Geertruid;50.797;5.765;9
+Sint Gerlach;50.872;5.792;9
+Schin op Geul;50.854;5.869;7
+#NL;North Brabant
+Generalenbuurt;51.462;5.481;55
+Geffen;51.740;5.464;39
+Muschberg en Geestenberg;51.444;5.523;38
+Genoenhuis;51.409;5.539;38
+Geenhoven;51.359;5.460;33
+Gerwen;51.490;5.562;17
+Genderen;51.736;5.088;17
+Gemonde;51.618;5.357;15
+#NL;North Holland
+Nieuw-Vennep - Getsewoud;52.267;4.612;165
+#NL;Overijssel
+Genemuiden;52.623;6.040;97
+#NL;Zeeland
+Sas van Gent;51.227;3.799;39
+#NO;Buskerud
+Geilo;60.534;8.205;25
+#NZ;Canterbury
+Geraldine;-44.091;171.245;23
+#NZ;Southland
+Georgetown;-46.418;168.360;22
+#PE;Huancavelica
+San Genaro;-13.194;-75.142;9
+#PE;Loreto
+Genaro Herrera;-4.907;-73.668;0
+#PH;Calabarzon
+General Luna;13.687;122.171;92
+General Nakar;14.764;121.636;35
+#PH;Caraga
+General Luna;9.784;126.157;0
+#PH;Central Luzon
+General Luna;15.731;121.179;28
+#PH;Eastern Visayas
+General MacArthur;11.246;125.539;45
+#PH;Western Visayas
+Getulio;10.747;122.666;21
+#PR;San Germán
+San Germán;18.082;-67.045;121
+#PS;West Bank
+Geva Binyamin;31.850;35.274;55
+#PT;Porto
+Gemunde;41.268;-8.645;53
+#PY;Boquerón Department
+General Eugenio A. Garay;-20.517;-62.133;24
+#PY;Caaguazú Department
+Colonia General Alfredo Stroessner;-25.364;-55.707;116
+#PY;Caazapá
+General Higinio Morínigo;-25.950;-55.917;14
+#PY;Itapúa
+General Artigas;-26.935;-56.222;41
+General José María Delgado;-27.090;-56.525;15
+#PY;San Pedro Department
+General Elizardo Aquino;-24.445;-56.899;30
+Colonia Nueva Germania;-23.911;-56.701;12
+#PY;Ñeembucú Department
+General José Eduvigis Díaz;-27.202;-58.369;13
+#RO;Alba County
+Geoagiu de Sus;46.255;23.593;9
+#RO;Arad County
+Sânpetru German;46.113;21.049;20
+#RO;Arges
+Geamăna;44.820;24.891;13
+#RO;Bihor County
+Gepiu;46.930;21.790;10
+Gepiș;46.846;22.020;7
+#RO;Bistrița-Năsăud County
+Gersa I;47.336;24.461;9
+#RO;Botoșani County
+George Enescu;48.033;26.483;37
+#RO;Brăila County
+Gemenele;45.283;27.617;19
+#RO;Cluj County
+Geaca;46.867;24.100;17
+#RO;Constanța County
+General Scărișoreanu;43.955;28.301;10
+#RO;Dolj
+Georocu Mare;44.121;23.951;7
+#RO;Dâmbovița County
+Gemenea Brătulești;45.108;25.232;12
+#RO;Galați County
+Gefu;46.075;27.516;8
+#RO;Hunedoara County
+Geoagiu;45.917;23.200;59
+Geoagiu-Băi;45.936;23.163;6
+General Berthelot;45.617;22.883;2
+#RO;Mehedinți County
+Gemeni;44.173;23.083;14
+#RO;Satu Mare County
+Gerăușa;47.608;22.940;7
+Gelu;47.683;22.785;6
+#RO;Suceava
+Gemenea;47.457;25.712;8
+#RO;Timiș County
+Gelu;46.006;21.060;15
+Stamora Germană;45.281;21.251;9
+Sânmihaiu German;45.711;21.031;7
+#RO;Vâlcea County
+Geamăna;44.925;24.380;6
+Genuneni;45.031;24.112;6
+Geamăna;44.807;24.296;5
+#RU;Chechnya
+Gekhi;43.164;45.472;97
+Germenchuk;43.186;45.921;93
+Gerzel’-Aul;43.247;46.402;35
+#RU;Dagestan
+Gedzhukh;42.128;48.065;68
+Gergebil’;42.505;47.066;51
+Gerga;42.346;47.963;38
+Gereykhanovskoye;41.701;48.281;34
+Geli;42.729;47.402;28
+#RU;Kabardino-Balkariya Republic
+Germenchik;43.594;43.766;41
+Gerpegezh;43.374;43.652;14
+#RU;Kostroma Oblast
+Georgiyevskoye;58.732;45.026;28
+#RU;Samara Oblast
+Georgiyevka;53.274;50.998;36
+#RU;Stavropol Kray
+Georgiyevskaya;44.111;43.492;56
+#SD;Red Sea
+Gebeit;21.067;36.317;111
+#SE;Halland
+Getinge;56.817;12.733;19
+Genevad;56.569;13.032;7
+#SE;Kronoberg
+Gemla;56.868;14.644;15
+#SE;Skåne
+Genarp;55.599;13.398;30
+Gessie Villastad;55.500;12.958;5
+#SG;
+Geylang;1.320;103.887;1102
+#SH;Ascension
+Georgetown;-7.929;-14.412;50
+#SI;Hajdina
+Gerečja Vas;46.433;15.817;6
+#SK;Banská Bystrica Region
+Gemerská Ves;48.477;20.273;10
+Gemer;48.450;20.316;9
+Gemerský Jablonec;48.194;19.976;7
+#SK;Košice Region
+Gelnica;48.856;20.937;58
+Geča;48.628;21.310;19
+Gemerská Poloma;48.717;20.483;19
+Gemerská Hôrka;48.535;20.378;13
+Gemerská Panica;48.473;20.350;6
+#SK;Prešov Region
+Gerlachov;49.320;21.116;11
+Gerlachov;49.099;20.206;9
+#TR;Adana
+Geçitli;36.954;35.628;23
+Gerdibi;37.511;35.155;11
+Gedikli;37.516;35.872;6
+#TR;Adıyaman Province
+Gerger;38.028;39.034;28
+Geldibuldu;37.728;38.869;7
+Gedikli;37.633;37.659;6
+#TR;Aksaray
+Gençosman;38.413;34.068;9
+#TR;Amasya
+Gediksaray;40.445;35.626;0
+#TR;Antalya
+Gedik;36.915;31.085;14
+Geyikbayırı;36.876;30.458;10
+Gelemiş;36.276;29.320;9
+Geriş;36.962;31.734;0
+Gebiz;37.104;30.938;0
+#TR;Aydın
+Germencik;37.871;27.603;112
+Gerenkova;37.853;27.742;20
+Gencelli;37.958;28.660;8
+Geyre;37.710;28.711;8
+Gencellidere;37.944;28.672;6
+#TR;Ağrı
+Gençali;39.064;42.873;7
+#TR;Bartın
+Geriş;41.568;32.436;12
+Gerişkatırcı;41.551;32.437;6
+#TR;Batman
+Gercüş;37.562;41.378;86
+#TR;Bitlis
+Geyikpınar;38.318;41.821;0
+#TR;Canakkale
+Geyikli;39.805;26.207;30
+#TR;Denizli
+Gerali;37.901;28.912;13
+#TR;Diyarbakır Province
+Gelincik;38.421;40.156;9
+#TR;Gaziantep
+Gevence;36.913;37.845;9
+#TR;Hakkâri
+Geçitli;37.587;43.562;0
+#TR;Isparta
+Gelendost;38.121;31.015;52
+#TR;Kars Province
+Gecikmez;40.213;42.739;5
+#TR;Kayseri
+Gesi;38.792;35.659;0
+#TR;Konya
+Gencek;37.450;31.546;0
+#TR;Kütahya
+Eski Gediz;39.045;29.435;26
+#TR;Manisa
+Gelembe;39.179;27.848;0
+#TR;Mardin
+Gelinkaya;37.417;41.270;65
+#TR;Mersin
+Gercebahşiş;36.148;32.882;14
+#TR;Sinop
+Gerze;41.804;35.201;113
+#TR;Sivas
+Gedikbaşı;39.489;38.247;0
+#TR;Tunceli
+Gedikler;39.082;38.803;0
+#TR;Van
+Gevaş;38.292;43.102;119
+#TR;Zonguldak Province
+Geris;41.367;32.111;6
+#TR;İzmir Province
+Gereli;38.201;28.047;10
+#TR;Şırnak
+Geçitboyu;37.492;42.519;8
+#US;Alabama
+Geneva;31.033;-85.864;45
+Georgiana;31.637;-86.742;17
+Geraldine;34.351;-86.001;9
+#US;Arkansas
+Gentry;36.268;-94.485;34
+#US;California
+Georgetown;38.907;-120.839;24
+Gerber;40.056;-122.150;11
+Geyserville;38.708;-122.903;9
+#US;Colorado
+Genesee;39.686;-105.273;36
+Georgetown;39.706;-105.698;10
+#US;Connecticut
+Georgetown;41.256;-73.435;18
+#US;Delaware
+Georgetown;38.690;-75.385;71
+#US;District of Columbia
+Georgetown;38.905;-77.062;119
+Georgia Avenue / Walter Reed;38.983;-77.026;80
+#US;Florida
+Geneva;28.740;-81.115;29
+Saint George;28.056;-82.728;27
+#US;Georgia
+Georgetown;31.983;-81.227;118
+Georgetown;31.885;-85.107;10
+#US;Idaho
+Genesee;46.551;-116.925;10
+#US;Illinois
+Geneseo;41.448;-90.154;65
+Genoa;42.097;-88.693;52
+Germantown Hills;40.766;-89.468;35
+Georgetown;42.140;-89.829;35
+Georgetown;39.975;-87.636;34
+Germantown;38.554;-89.538;13
+#US;Indiana
+Georgetown;40.741;-86.505;47
+Georgetown;41.729;-86.228;45
+Georgetown;38.295;-85.976;32
+Geneva;40.592;-84.957;13
+Geneva;39.392;-85.720;13
+#US;Iowa
+George;43.344;-96.002;11
+#US;Kansas
+Saint George;39.191;-96.420;6
+#US;Louisiana
+Village Saint George;30.362;-91.067;71
+#US;Maine
+Saint George;44.016;-69.199;27
+#US;Maryland
+Fort George G Mead Junction;39.126;-76.789;95
+#US;Minnesota
+Geneva;43.823;-93.268;5
+#US;Missouri
+Sainte Genevieve;37.981;-90.042;44
+Saint George;38.537;-90.315;13
+Gerald;38.400;-91.331;13
+#US;Nebraska
+Gering;41.826;-103.660;83
+Geneva;40.527;-97.596;21
+Genoa;41.449;-97.731;10
+#US;Nevada
+Genoa;39.004;-119.847;9
+#US;New York
+Geneva;42.869;-76.978;131
+Geneseo;42.796;-77.817;82
+Georgetown;42.768;-75.737;10
+Lake George;43.426;-73.712;9
+Germantown;42.135;-73.892;8
+#US;North Carolina
+Germanton;36.263;-80.231;8
+#US;Ohio
+Geneva;39.662;-82.433;64
+Geneva;41.805;-80.948;61
+Germantown;39.626;-84.369;55
+Georgetown;38.865;-83.904;44
+Genoa;40.783;-81.467;23
+Genoa;41.518;-83.359;23
+Geneva-on-the-Lake;41.859;-80.954;12
+Gettysburg;40.111;-84.495;5
+#US;Oklahoma
+Geary;35.631;-98.317;13
+Geronimo;34.481;-98.383;12
+#US;Oregon
+Gervais;45.108;-122.898;26
+Gearhart;46.024;-123.911;15
+#US;Pennsylvania
+Germantown;40.043;-75.180;107
+Gettysburg;39.831;-77.231;76
+Geistown;40.291;-78.869;24
+Georgetown;41.227;-75.869;16
+Georgetown;39.938;-76.083;10
+#US;South Carolina
+Georgetown;33.377;-79.294;91
+Saint George;33.186;-80.576;21
+#US;South Dakota
+Gettysburg;45.012;-99.956;12
+#US;Texas
+George West;28.332;-98.118;26
+Geronimo;29.663;-97.967;10
+#US;Utah
+Genola;39.996;-111.843;14
+#US;Virginia
+King George;38.268;-77.184;45
+Prince George;37.220;-77.288;21
+#US;Washington
+Geneva;48.746;-122.402;23
+George;47.079;-119.856;5
+#US;Wisconsin
+Lake Geneva;42.592;-88.433;78
+Genoa City;42.498;-88.328;30
+#UY;Rocha Department
+General Enrique Martínez;-33.204;-53.805;14
+#VC;Charlotte Parish
+Georgetown;13.281;-61.118;17
+#ZA;Mpumalanga
+Gemsbokspruit;-25.403;28.879;81
+#ZA;North West
+Geysdorp;-26.537;25.303;16
+#ZA;Western Cape
+Genadendal;-34.038;19.562;68
+
+gerat;Herāt;AF
+gerot;Herāt;AF
+ge la ci;Graz;AT
+geulacheu;Graz;AT
+gence;Ganja;AZ
+gendzakh;Ganja;AZ
+gendze;Ganja;AZ
+gend;Gent;BE
+gen te;Gent;BE
+ge la wa ta yi;Gravataí;BR
+ge ya ni ya;Goiânia;BR
+ge lun bu;Colombo;BR
+ge lan de ying;Campo Grande;BR
+gebaroni;Gaborone;BW
+ge luo de nuo;Hrodna;BY
+ge mei li;Homyel';BY
+genava;Geneva;CH
+genebe;Geneva;CH
+genebra;Geneva;CH
+geneue;Geneva;CH
+geneve;Geneva;CH
+genevi;Geneva;CH
+genevo;Geneva;CH
+genevra;Geneva;CH
+genewa;Geneva;CH
+genf;Geneva;CH
+genua;Geneva;CH
+genggouo;Zhengzhou;CN
+geng muong;Jiangmen;CN
+gek ling;Jilin;CN
+gel zenkirkhen;Gelsenkirchen;DE
+gelsenkiaerken;Gelsenkirchen;DE
+gelsenkiarken;Gelsenkirchen;DE
+gelzenkirchenas;Gelsenkirchen;DE
+gelzenkirhene;Gelsenkirchen;DE
+gelzenkirheni;Gelsenkirchen;DE
+gelzenkirkhen;Gelsenkirchen;DE
+geljenkileuhen;Gelsenkirchen;DE
+gelsanakarsana;Gelsenkirchen;DE
+geruzenkiruhyen;Gelsenkirchen;DE
+ge ben ha gen;Copenhagen;DK
+geliopol;Heliopolis;EG
+ge la na da;Granada;ES
+ge lin na da;Granada;ES
+geulanada;Granada;ES
+ge duo hua;Córdoba;ES
+gel sinki;Helsinki;FI
+ge la si ge;Glasgow;GB
+geullaeseugo;Glasgow;GB
+georgiopolis;Georgetown;GY
+georgurbo;Georgetown;GY
+geruesalem;Jerusalem;IL
+gerusalem;Jerusalem;IL
+ge lei ke bu er;Gorakhpur;IN
+ge yin bai tuo;Coimbatore;IN
+geuleiteo noida;Greater Noida;IN
+genes;Genoa;IT
+genova;Genoa;IT
+genovo;Genoa;IT
+genua;Genoa;IT
+genuja;Genoa;IT
+ge shi;Katsushika;JP
+gensan;Wŏnsan;KP
+genzan;Wŏnsan;KP
+genshu;Wŏnju;KR
+geijitsu;Pohang;KR
+ge lin bao;Colombo;LK
+germosil o;Hermosillo;MX
+general escobedo;Ciudad General Escobedo;MX
+ge da ba lu;Kota Bharu;MY
+ge luo ning gen;Groningen;NL
+gensan;General Santos;PH
+ge ji la;Gojra;PK
+ge jie la;Gojra;PK
+ge ding ni ya;Gdynia;PL
+geudinia;Gdynia;PL
+gedanum;Gdańsk;PL
+ge dan si ke;Gdańsk;PL
+geudanseukeu;Gdańsk;PL
+gerusalemme est;East Jerusalem;PS
+geulojeuni;Grozny;RU
+gedda;Jeddah;SA
+gedaref;Al Qadarif;SD
+geteborg;Gothenburg;SE
+geuteborgo;Gothenburg;SE
+ge de bao;Gothenburg;SE
+getebarga;Gothenburg;SE
+gediavaj;Guédiawaye;SN
+gebelibereket;Osmaniye;TR
+germanicea marqasi;Kahramanmaraş;TR
+gebuze;Gebze;TR
+gejta;Geita;TZ
+ge ita;Geita;TZ
+geyita;Geita;TZ
+ge er luo fu ka;Horlivka;UA
+ge lun bu;Columbus;US
+ge lin si bo lei;Greensboro;US
+geulinjeubeoleo;Greensboro;US
+ge lun bu;Columbus;US
+ge lan dai er;Glendale;US
+geullendeil;Glendale;US
+ge lun dai er;Glendale;US
+geullendeil;Glendale;US
+genderson;Henderson;US
+germinston;Germiston;ZA

@@ -1,0 +1,50 @@
+#BR;Pernambuco
+Xexéu;-8.802;-35.627;117
+#CN;Tibet
+Xêgar;28.633;87.083;0
+#CN;Xinjiang
+Xekar;39.816;77.366;0
+Xemirxek;47.796;87.966;0
+#ES;Basque Country
+Markina-Xemein;43.267;-2.500;0
+#ES;Valencia
+Xeraco;39.033;-0.217;50
+Xeresa;39.017;-0.217;20
+Chert/Xert;40.519;0.158;9
+#FR;Grand Est
+Xertigny;48.044;6.408;28
+Xeuilley;48.567;6.099;8
+#GR;Central Macedonia
+Xechasméni;40.569;22.339;8
+#GT;Sacatepéquez
+Santo Domingo Xenacoj;14.681;-90.700;88
+#IN;Goa
+Xeldem;15.250;74.083;74
+#LA;Savannakhet Province
+Ban Xèpôn;16.681;106.239;10
+#MT;Gozo
+Xewkija;36.034;14.256;33
+
+xe dman tan;Edmonton;CA
+xenebra;Geneva;CH
+xengyang shehiri;Hengyang;CN
+xeyko shehir;Haikou;CN
+xes sein;Essen;DE
+xea k sburk;Augsburg;DE
+xeres;Jerez de la Frontera;ES
+xerez de la frontera;Jerez de la Frontera;ES
+xelche;Elche;ES
+xelsinki;Helsinki;FI
+xedinbara;Edinburgh;GB
+xethens;Athens;GR
+xerusalen;Jerusalem;IL
+xenova genova;Genoa;IT
+xenova;Genoa;IT
+xel do ret;Eldoret;KE
+xer mo si yo;Hermosillo;MX
+xen se na da;Ensenada;MX
+xeze;Gaza;PS
+xer su rum;Erzurum;TR
+xe wing;Irving;US
+xel ti ker;El Tigre;VE
+xeden;Aden;YE

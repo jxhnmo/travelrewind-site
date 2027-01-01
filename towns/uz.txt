@@ -1,0 +1,93 @@
+#AL;Berat County
+Uznovë;40.697;19.980;26
+#BY;Minsk
+Uzda;53.463;27.214;105
+#CH;Saint Gallen
+Uzwil;47.437;9.134;129
+Uznach;47.224;8.983;56
+#CZ;Central Bohemia
+Úžice;50.253;14.379;8
+Úžice;49.872;14.973;6
+#EC;El Oro
+Uzhcurrumi;-3.323;-79.595;0
+#FR;Brittany
+Uzel;48.280;-2.841;10
+#FR;Grand Est
+Uzemain;48.086;6.344;11
+#FR;New Aquitaine
+Uzerche;45.425;1.563;31
+Uzein;43.400;-0.433;12
+Uzos;43.270;-0.343;8
+#FR;Occitanie
+Uzès;44.013;4.420;78
+#IL;Central District
+Bet ‘Uzi’él;31.870;34.905;6
+#IL;Northern District
+‘Uzayr;32.791;35.325;36
+#IL;Southern District
+Sde ‘Uziyyahu;31.757;34.679;16
+#IT;Piedmont
+Castelletto Uzzone;44.495;8.188;2
+Pezzolo Valle Uzzone;44.539;8.194;1
+#IT;Tuscany
+Chiesina Uzzanese;43.839;10.720;22
+Uzzano;43.897;10.704;2
+#KZ;Almaty Region
+Uzunagach;43.223;76.319;0
+#KZ;Kostanay
+Uzynköl;54.038;65.335;0
+#LT;Siauliai
+Užventis;55.783;22.651;8
+#MX;Nayarit
+Uzeta;21.115;-104.601;17
+#RO;Giurgiu County
+Uzunu;44.147;25.967;17
+#RS;Central Serbia
+Uzveće;44.879;19.604;13
+#RS;Vojvodina
+Uzdin;45.205;20.623;39
+#RU;Altai
+Uznezya;51.527;85.939;5
+#RU;Moscow Oblast
+Uzunovo;54.539;38.617;34
+#TM;Balkan
+Uzboý;39.338;54.149;7
+#TR;Adıyaman Province
+Uzunkuyu;37.626;37.706;8
+#TR;Artvin
+Uzunyalı;41.491;41.536;22
+#TR;Aydın
+Uzunlar;37.949;28.203;5
+Uzumlu;37.827;27.570;5
+#TR;Ağrı
+Uzunyazı;39.456;44.343;6
+Uzunöz;39.617;42.603;6
+#TR;Denizli
+Uzunoluk;37.228;28.945;8
+#TR;Diyarbakır Province
+Uzunlar;38.414;40.455;7
+#TR;Erzurum
+Uzundere;40.532;41.538;56
+#TR;Hatay
+Uzunbağ;36.140;36.036;30
+Uzunkavak;36.352;36.420;10
+#TR;Konya
+Üzümlü;37.541;31.604;0
+#TR;Mersin
+Uzuncaburç;36.584;33.926;9
+#TR;Ordu
+Uzunisa;40.924;37.861;0
+#TR;Trabzon
+Uzungöl;40.616;40.289;0
+#TR;İzmir Province
+Uzunkuyu;38.279;26.543;0
+#TR;Şırnak
+Uzungeçit;37.494;42.993;59
+#UA;Kyiv Oblast
+Uzyn;49.825;30.425;119
+#UA;Zakarpattia
+Uzhok;48.989;22.870;8
+
+uzhavarkarai;Gundupālaiyam;IN
+uzhda;Oujda;MA
+uz orlean;New Orleans;US

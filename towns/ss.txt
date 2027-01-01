@@ -1,0 +1,24 @@
+#IT;Sicily
+Fasanò-Ss.Trinità-Pianello;37.776;14.098;10
+Rodia-S.saba;38.273;15.486;8
+#KR;Jeollabuk-do
+Ssangchi;35.502;127.003;0
+
+ssqtwn;Saskatoon;CA
+ssu ming;Xiamen;CN
+ssu ijeou si;Suizhou;CN
+ssu ining si;Suining;CN
+ssu shui;Sishui;CN
+ssu mao;Pu'er;CN
+ssan ya si;Sanya;CN
+ssanming si;Sanming;CN
+ssanmeonsya si;Sanmenxia;CN
+ssujeou si;Suzhou;CN
+ssu ihwa si;Suihua;CN
+ssupingkai;Siping;CN
+sseuping si;Siping;CN
+sseu si;Tsu;JP
+ssbw;Sasebo;JP
+sseukuba si;Tsukuba;JP
+ssotschi;Sochi;RU
+ssongea;Songea;TZ

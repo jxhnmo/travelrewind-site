@@ -1,0 +1,8 @@
+#NO;Telemark
+Rjukan;59.879;8.594;36
+
+rjayna;Regina;CA
+rjasan;Ryazan’;RU
+rjazan;Ryazan’;RU
+rjufisk;Rufisque;SN
+rjustenburg;Rustenburg;ZA

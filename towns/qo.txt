@@ -1,0 +1,69 @@
+#AZ;Baki
+Qobustan;40.082;49.412;134
+#CN;Xinjiang
+Qongkur;48.122;87.112;118
+Qong Bora;43.545;80.999;0
+Qoren;44.064;90.058;0
+#IL;Northern District
+Qoranit;32.844;35.253;9
+#IR;East Azerbaijan
+Qom Tappeh;38.217;46.014;8
+Qolī Kandī;37.195;46.162;5
+#IR;Fars
+Qoţbābād;28.641;53.638;75
+#IR;Gilan Province
+Qorūq;37.829;48.958;12
+#IR;Golestan
+Qoroq;36.890;54.713;67
+Moḩammad Qolī Ākhūnd;37.284;55.248;12
+#IR;Hamadan Province
+Qorveh-ye Dargazīn;35.310;49.100;95
+Qohūrd-e ‘Olyā;35.440;48.074;9
+#IR;Kurdistan Province
+Khāndān Qolī;35.695;47.421;9
+Qojar;35.746;47.029;7
+#IR;Māzandarān
+Qoroq;36.591;53.055;107
+#IR;Razavi Khorasan
+Ḩoseynābād-e Qorqī;36.400;59.677;136
+Qorqī-ye Soflá;36.393;59.673;120
+#IR;Sistan and Baluchestan
+Qorqorī;31.267;61.715;13
+#IR;Tehran
+Shahrak-e Qods;35.759;51.376;298
+Qomīābād;35.493;51.518;8
+#IR;West Azerbaijan
+Qoţlū;37.507;45.138;7
+#IR;Zanjan
+Qoltūq;36.496;48.070;10
+#KZ;Aktobe
+Qobda;50.149;55.669;0
+#KZ;Aqmola
+Qorghalzhyn;50.584;70.019;0
+#KZ;Turkistan
+Qogham;42.828;68.281;23
+#UZ;Bukhara
+Qorovulbozor;39.501;64.794;92
+Qorako‘l Shahri;39.507;63.849;0
+Qorovulbozor Shahri;39.503;64.811;0
+#UZ;Karakalpakstan
+Qozonketkan;43.019;59.364;0
+Qo‘ng‘irot Shahri;43.052;58.846;0
+Qorao‘zak;43.022;60.017;0
+#UZ;Qashqadaryo
+Qorashina;38.342;66.563;0
+#UZ;Samarqand Region
+Qo’shrabod;40.254;66.688;0
+#UZ;Xorazm Region
+Qorovul;41.554;60.582;0
+
+qomul;Hami;CN
+qo stanay;Kostanay;KZ
+qostanai;Kostanay;KZ
+qostanaj;Kostanay;KZ
+qostanay;Kostanay;KZ
+qozon;Kazan;RU
+qonia;Konya;TR
+qonya;Konya;TR
+qonye;Konya;TR
+qorlivka;Horlivka;UA

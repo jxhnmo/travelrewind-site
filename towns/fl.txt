@@ -1,0 +1,750 @@
+#AR;Buenos Aires
+Florentino Ameghino;-34.844;-62.467;91
+#AR;Misiones
+Florentino Ameghino;-27.633;-55.084;20
+#AR;San Juan
+Las Flores;-30.322;-69.205;12
+#AT;Carinthia
+Flattach;46.939;13.134;4
+#AT;Salzburg
+Flachau;47.344;13.391;10
+#AT;Styria
+Groß Sankt Florian;46.824;15.319;10
+Fladnitz im Raabtal;46.992;15.785;8
+Flöcking;47.094;15.672;7
+Flattendorf;47.267;15.917;6
+Fladnitz an der Teichalm;47.285;15.478;6
+Floing;47.264;15.746;4
+Flatschach;47.217;14.750;2
+#AT;Tyrol
+Fliess;47.117;10.617;31
+Flaurling;47.291;11.123;13
+Flirsch;47.150;10.400;10
+#AT;Upper Austria
+Sankt Florian;48.206;14.378;34
+#AT;Vienna
+Floridsdorf;48.250;16.400;1628
+#AU;Australian Capital Territory
+Florey;-35.226;149.050;47
+Flynn;-35.206;149.044;33
+#AU;New South Wales
+Flinders;-34.583;150.855;66
+Oak Flats;-34.562;150.822;64
+Fletcher;-32.872;151.640;50
+Floraville;-33.011;151.665;18
+Rainbow Flat;-32.033;152.483;7
+Captains Flat;-35.591;149.445;6
+#AU;Queensland
+Flinders View;-27.650;152.775;57
+Chambers Flat;-27.748;153.078;23
+Flaxton;-26.657;152.864;10
+#AU;South Australia
+Flagstaff Hill;-35.049;138.583;96
+Flinders Park;-34.910;138.543;48
+McLaren Flat;-35.217;138.583;15
+#AU;Victoria
+Kangaroo Flat;-36.800;144.250;101
+Flemington;-37.786;144.920;77
+Flora Hill;-36.781;144.296;41
+Jackass Flat;-36.716;144.286;11
+Flinders;-38.474;145.022;8
+Flowerdale;-37.333;145.333;7
+#AU;Western Australia
+Floreat;-31.939;115.792;77
+Mahomets Flats;-28.792;114.613;8
+#BE;Wallonia
+Fleurus;50.484;4.550;221
+Flémalle-Grande;50.609;5.477;137
+Florennes;50.251;4.606;107
+Floreffe;50.435;4.760;75
+Flénu;50.437;3.886;57
+Florenville;49.700;5.307;55
+Flawinne;50.458;4.810;45
+Flobecq;50.737;3.739;31
+Floriffoux;50.452;4.770;12
+Flamierge;50.033;5.603;12
+Flavion;50.249;4.717;7
+#BR;Alagoas
+Flexeiras;-10.332;-36.314;98
+Flexeiras;-9.197;-35.781;78
+#BR;Bahia
+Floresta Azul;-14.860;-39.660;106
+#BR;Goiás
+Flores de Goiás;-14.457;-47.040;137
+#BR;Mato Grosso
+Alta Floresta;-9.876;-56.086;0
+#BR;Minas Gerais
+Campo Florido;-19.761;-48.572;85
+Florestal;-19.889;-44.432;80
+#BR;Paraná
+Florestópolis;-22.863;-51.387;105
+Floresta;-23.611;-52.082;69
+Floraí;-23.317;-52.304;48
+Flor da Serra do Sul;-26.260;-53.304;44
+Flórida;-23.087;-51.954;27
+#BR;Paraíba
+Nova Floresta;-6.455;-36.203;97
+#BR;Piauí
+Flores do Piauí;-7.791;-42.927;44
+Floresta do Piauí;-7.467;-41.800;23
+#BR;Rio Grande do Norte
+Florânia;-6.127;-36.818;105
+Vila Flor;-6.314;-35.077;32
+#BR;Rio Grande do Sul
+Vila Flores;-28.863;-51.533;36
+Floriano Peixoto;-27.861;-52.084;17
+#BR;Rio de Janeiro
+Rio das Flores;-22.168;-43.586;93
+#BR;Rondônia
+Alta Floresta d'Oeste;-11.929;-61.994;0
+#BR;Santa Catarina
+Flor do Sertão;-26.777;-53.347;18
+#BR;Sergipe
+Ilha das Flores;-10.436;-36.540;83
+#BR;São Paulo
+Flórida Paulista;-21.615;-51.172;130
+Álvares Florence;-20.321;-49.911;40
+Florínea;-22.903;-50.738;39
+Floreal;-20.677;-50.145;27
+Flora Rica;-21.676;-51.384;15
+#CA;British Columbia
+Canal Flats;50.150;-115.819;8
+#CA;Manitoba
+Flin Flon;54.767;-101.874;59
+#CA;New Brunswick
+Florenceville-Bristol;46.444;-67.615;16
+#CA;Newfoundland and Labrador
+Flatrock;47.700;-52.715;17
+#CA;Nova Scotia
+Florence;46.260;-60.266;17
+#CA;Ontario
+Flemingdon Park;43.718;-79.332;219
+Lebreton Flats;45.418;-75.712;6
+#CA;Quebec
+Saint-Flavien;46.512;-71.596;10
+#CH;Fribourg
+Flamatt;46.890;7.322;49
+#CH;Grisons
+Flims;46.837;9.285;25
+Fläsch;47.026;9.514;6
+#CH;Lucerne
+Flühli;46.884;8.016;19
+#CH;Neuchâtel
+Fleurier;46.902;6.583;37
+#CH;Saint Gallen
+Flawil;47.413;9.183;97
+Flums;47.091;9.343;48
+#CH;Uri
+Flüelen;46.905;8.624;20
+#CH;Zurich
+Zürich (Kreis 7) / Fluntern;47.380;8.561;70
+Flurlingen;47.684;8.630;12
+Flaach;47.576;8.606;9
+#CI;Montagnes
+Floleu;6.844;-8.126;100
+Flandapleu;7.112;-8.036;18
+Flangbepleu;7.197;-8.004;10
+#CI;Savanes District
+Flabougou;10.497;-6.467;10
+#CL;Biobio
+Florida;-36.824;-72.661;89
+#CO;Antioquia
+La Florida village;6.335;-74.957;0
+#CO;Boyacá
+Floresta;5.859;-72.919;11
+#CO;Cauca Department
+Florencia;1.683;-77.073;15
+#CO;Nariño
+La Florida;1.299;-77.406;29
+#CO;Santander Department
+Florián;5.805;-73.970;12
+#CR;Alajuela Province
+Florencia;10.361;-84.475;9
+#CR;San José
+Daniel Flores;9.336;-83.670;100
+#CU;Matanzas Province
+Campo Florido;22.812;-81.002;83
+#DE;Baden-Wurttemberg
+Flein;49.103;9.211;66
+Fleischwangen;47.883;9.483;6
+#DE;Bavaria
+Floß;49.724;12.276;35
+Flintsbach;47.726;12.124;29
+Flachslanden;49.398;10.513;26
+Fladungen;50.521;10.146;23
+Flossenbürg;49.733;12.350;17
+#DE;Hamburg
+Groß Flottbek;53.565;9.878;111
+#DE;Hesse
+Florstadt;50.317;8.867;89
+Flieden;50.424;9.567;88
+Nieder-Florstadt;50.316;8.862;34
+Flammersbach;50.729;8.174;9
+#DE;Lower Saxony
+Freiburg (Elbe) Flecken;53.825;9.288;19
+Flöthe;52.083;10.483;12
+Flegessen;52.156;9.437;12
+Flögeln;53.662;8.805;7
+#DE;Rheinland-Pfalz
+Flonheim;49.785;8.040;26
+Flacht;50.345;8.050;12
+Ober-Flörsheim;49.683;8.155;12
+Flammersfeld;50.647;7.527;11
+Flomborn;49.691;8.149;10
+Fluterschen;50.666;7.627;8
+Fließem;50.023;6.542;7
+Flußbach;50.017;6.933;5
+Flemlingen;49.243;8.095;4
+Fleringen;50.217;6.500;3
+#DE;Saxony
+Flöha;50.856;13.074;111
+#DE;Saxony-Anhalt
+Flechtingen;52.331;11.242;18
+Flessau;52.760;11.672;10
+Fleetmark;52.795;11.388;8
+#DE;Schleswig-Holstein
+Flintbek;54.250;10.067;73
+Fleckeby;54.481;9.697;18
+Rehm-Flehde-Bargen;54.283;9.017;6
+#DE;Thuringia
+Flarchheim;51.133;10.483;5
+#DK;Capital Region
+Fløng;55.662;12.187;111
+#EC;Guayas
+Santa Rosa de Flandes;-2.637;-79.647;0
+#EC;Manabí
+Flavio Alfaro;-0.405;-79.905;0
+#ES;Castille and León
+Puente de Domingo Flórez;42.412;-6.821;18
+Flores de Ávila;40.934;-5.079;4
+Florida de Liébana;41.024;-5.763;3
+Casillas de Flores;40.381;-6.756;2
+#ES;Catalonia
+Flix;41.231;0.550;40
+Torroella de Fluvià;42.175;3.040;4
+Sant Miquel de Fluvià;42.172;2.993;0
+Flaçà;42.067;2.967;0
+#FR;Auvergne-Rhône-Alpes
+Saint-Flour;45.034;3.093;75
+Sainte-Florine;45.405;3.317;33
+Fleurieu-sur-Saône;45.861;4.846;14
+Fleurie;46.192;4.697;13
+Flaviac;44.748;4.674;11
+Flumet;45.818;6.514;8
+#FR;Bourgogne-Franche-Comté
+Saint-Florentin;48.001;3.725;60
+Fleurey-sur-Ouche;47.312;4.859;13
+Flogny-la-Chapelle;47.950;3.867;12
+Fleury-la-Vallée;47.867;3.449;11
+Flangebouche;47.140;6.471;6
+Fleury-la-Montagne;46.205;4.119;6
+Flagey-Echézeaux;47.167;4.983;5
+#FR;Brittany
+Fleurigné;48.337;-1.122;10
+#FR;Centre-Val de Loire
+Saint-Florent-sur-Cher;46.996;2.251;71
+Saint-Flovier;46.969;1.027;7
+Fléré-la-Rivière;47.020;1.108;6
+#FR;Corsica
+Saint-Florent;42.681;9.304;16
+#FR;Grand Est
+Florange;49.324;6.121;108
+Fléville-devant-Nancy;48.625;6.203;27
+Floing;49.722;4.929;25
+Flavigny-sur-Moselle;48.566;6.189;19
+Flaxlanden;47.695;7.315;13
+Flize;49.699;4.772;13
+Fleury;49.042;6.193;12
+Raucourt-et-Flaba;49.603;4.957;9
+Flétrange;49.063;6.564;8
+Fleury-la-Rivière;49.097;3.884;5
+Flévy;49.238;6.245;5
+#FR;Hauts-de-France
+Flers-en-Escrebieux;50.398;3.060;57
+Flines-lez-Raches;50.417;3.183;56
+Rang-du-Fliers;50.417;1.644;39
+Flixecourt;50.015;2.081;31
+Fleurbaix;50.651;2.833;26
+Flesselles;50.002;2.261;22
+Fleurines;49.259;2.584;19
+Flines-lès-Mortagne;50.503;3.465;16
+Flavy-le-Martel;49.713;3.192;15
+La Flamengrie;50.002;3.921;11
+Sailly-Flibeaucourt;50.184;1.772;10
+Floringhem;50.496;2.425;8
+Flêtre;50.755;2.645;8
+Flavacourt;49.335;1.820;7
+Floyon;50.042;3.887;5
+#FR;New Aquitaine
+Fléac;45.665;0.093;31
+La Flotte;46.186;-1.327;29
+Le Fleix;44.875;0.251;15
+Flavignac;45.704;1.092;10
+Fleuré;46.477;0.522;8
+Flaujagues;44.827;0.036;5
+#FR;Normandy
+Fleury-sur-Orne;49.149;-0.375;45
+Fleury-sur-Andelle;49.362;1.356;20
+Flamanville;49.533;-1.866;17
+Saint-Pierre-des-Fleurs;49.250;0.967;13
+Fleury;48.847;-1.276;8
+Flottemanville-Hague;49.621;-1.722;7
+#FR;Occitanie
+Fleurance;43.849;0.663;66
+Palavas-les-Flots;43.530;3.930;61
+Florensac;43.384;3.467;44
+Fleury;43.231;3.137;27
+Flavin;44.289;2.605;20
+Florac;44.326;3.593;19
+Flourens;43.593;1.563;17
+Saint-Florent-sur-Auzonnet;44.242;4.112;12
+Flagnac;44.605;2.248;9
+Florentin;43.888;2.033;6
+Flaujac-Poujols;44.406;1.499;6
+#FR;Pays de la Loire
+Saint-Florent-le-Vieil;47.361;-1.015;28
+Saint-Florent-des-Bois;46.594;-1.316;27
+La Flocellière;46.832;-0.861;20
+Sainte-Flaive-des-Loups;46.612;-1.580;19
+La Chapelle-Saint-Florent;47.334;-1.056;11
+Sainte-Florence;46.797;-1.153;9
+Souligné-Flacé;47.974;0.013;7
+Flée;47.733;0.453;6
+#FR;Provence-Alpes-Côte d'Azur
+Flayosc;43.534;6.397;43
+Flassans-sur-Issole;43.369;6.222;27
+#FR;Île-de-France
+Fontenay-le-Fleury;48.813;2.049;126
+Fleury-Mérogis;48.637;2.364;92
+Flins-sur-Seine;48.965;1.873;23
+Fleury-en-Bière;48.446;2.549;6
+Flagy;48.312;2.922;6
+Flexanville;48.853;1.738;6
+#GB;England
+Flitwick;52.003;-0.495;130
+Fleetville;51.752;-0.312;82
+Flackwell Heath;51.598;-0.706;59
+Fleckney;52.535;-1.046;49
+Flexbury;50.835;-4.545;22
+Fleet;52.793;0.059;21
+Flamborough;54.117;-0.124;19
+Flimby;54.690;-3.521;17
+Flockton;53.630;-1.639;14
+Flookburgh;54.174;-2.972;13
+Flore;52.236;-1.057;12
+Flimwell;51.055;0.445;11
+Flamstead;51.820;-0.437;10
+Bratton Fleming;51.123;-3.939;9
+Stoke Fleming;50.325;-3.599;8
+Flushing;50.165;-5.070;7
+Flax Bourton;51.421;-2.705;7
+Fladbury;52.114;-2.008;6
+Kirkby Fleetham;54.346;-1.566;6
+#GB;Scotland
+Gatehouse of Fleet;54.882;-4.184;10
+#GR;Central Macedonia
+Néa Flogitá;40.261;23.221;16
+Flámpouro;40.931;23.567;8
+Flamouriá;40.753;22.017;7
+#GR;Thessaly
+Flamoúli;39.526;21.766;6
+#GT;Quetzaltenango
+Flores Costa Cuca;14.632;-91.863;120
+#GT;Santa Rosa Department
+San Rafael Las Flores;14.476;-90.179;26
+#HN;Comayagua Department
+Flores;14.294;-87.571;30
+#HN;Copán Department
+Florida;15.027;-88.836;53
+#HN;La Paz Department
+La Florida;14.067;-87.983;9
+#HN;Santa Bárbara Department
+La Flecha;15.292;-88.490;21
+#HN;Yoro Department
+Nueva Florida;15.467;-87.500;9
+#IN;Andaman and Nicobar
+Bamboo Flat;11.700;92.717;80
+#IS;South
+Flúðir;64.134;-20.323;8
+#IT;Abruzzo
+Sant'Onofrio-Floriano;42.762;13.737;9
+#IT;Calabria
+San Floro;38.838;16.519;4
+#IT;Campania
+Flumeri;41.076;15.151;14
+#IT;Friuli Venezia Giulia
+Flaibano;46.058;12.984;9
+San Floriano del Collio;45.981;13.589;3
+#IT;Lazio
+Flaminio;41.928;12.469;117
+Rignano Flaminio;42.206;12.481;68
+Borgo Flora;41.550;12.830;5
+#IT;Lombardy
+Flero;45.483;10.177;74
+#IT;Piedmont
+Fleccia-Chianavasso;44.947;7.215;3
+#IT;Sardinia
+Fluminimaggiore;39.439;8.498;28
+Florinas;40.649;8.665;15
+Flussio;40.265;8.538;5
+#IT;Sicily
+Santa Flavia;38.104;13.533;94
+Floresta;37.988;14.911;5
+#IT;The Marches
+Fluminata;42.944;13.135;0
+#IT;Trentino-Alto Adige
+Flavon;46.298;11.030;5
+#IT;Veneto
+San Floriano-Olmi;45.673;12.330;37
+San Floriano;45.518;10.908;20
+Nove-San Floriano;46.041;12.308;6
+#LU;Grevenmacher
+Flaxweiler;49.666;6.343;4
+#MT;Port
+Floriana;35.896;14.508;20
+#MU;Black River
+Flic en Flac;-20.278;57.372;20
+#MU;Flacq
+Poste de Flacq;-20.163;57.731;87
+#MX;Aguascalientes
+La Florida;21.983;-102.304;6
+#MX;Baja California
+Jesús Sansón Flores;32.442;-115.373;6
+#MX;Chiapas
+Ricardo Flores Magón;16.394;-92.696;35
+La Floresta;16.509;-92.313;17
+Flor de Cacao;16.129;-90.451;17
+Las Flechas;16.700;-93.026;16
+Punta Flor;16.103;-93.978;9
+Plácido Flores;16.899;-91.635;9
+La Florida;17.246;-92.951;8
+Río Florido;14.855;-92.341;8
+Flor de Mayo;15.853;-92.008;6
+La Flor;15.147;-92.442;6
+Flores Magón;15.409;-92.837;6
+Platanar Arriba 1ra. Sección A (La Florida);17.554;-93.297;6
+Monte Flor Arriba;15.320;-92.571;5
+#MX;Coahuila
+La Florida;25.769;-103.324;18
+Florencia;25.838;-103.309;9
+La Flor de Jimulco;25.103;-103.332;7
+Ricardo Flores Magón;25.623;-103.354;5
+#MX;Colima
+Las Juntas (La Floreña);19.055;-104.224;9
+#MX;Durango
+La Flor;25.681;-103.369;16
+Ricardo Flores Magón;24.463;-104.530;15
+Valle Florido;23.843;-104.495;5
+#MX;Guanajuato
+San Agustín de las Flores;21.007;-101.437;11
+San Vicente de Flores;20.622;-101.254;10
+Fraccionamiento Campestre las Flores;20.726;-101.346;7
+Flores de Begoña;20.870;-100.793;6
+#MX;Guerrero
+San José de las Flores;16.914;-98.046;8
+Río Florido (Las Ánimas);18.383;-100.702;7
+San Juan de las Flores;17.316;-100.397;6
+#MX;Hidalgo
+Las Flores;20.049;-98.763;5
+Nicolás Flores;20.768;-99.151;4
+#MX;Jalisco
+Santa Cruz de las Flores;20.481;-103.503;112
+Santa Cruz de las Flores;20.394;-103.949;15
+San José de las Flores;20.648;-102.967;12
+Mesa de Flores;21.187;-104.090;8
+#MX;Michoacán
+La Florida;19.357;-100.504;7
+La Florida;19.317;-101.866;5
+#MX;Morelos
+Peña Flores (Palo Verde);18.867;-98.968;39
+Colonia el Florido;18.738;-99.367;10
+#MX;México
+Colonia Ricardo Flores Magón;19.268;-99.758;23
+Llano de las Flores (Barrio del Hueso);19.436;-99.323;10
+#MX;Oaxaca
+Teotitlán de Flores Magón;18.131;-97.069;76
+Flor Batavia;17.985;-96.519;14
+San José de las Flores;17.350;-95.399;10
+San José de las Flores;16.402;-97.743;10
+Mazatlán Villa de Flores;18.032;-96.914;10
+Eloxochitlán de Flores Magón;18.177;-96.876;8
+Cerro Marín (Monte Flor);17.799;-96.271;8
+San Miguel Santa Flor;17.921;-96.799;5
+#MX;Puebla
+Tenango de las Flores;20.206;-97.988;73
+Ricardo Flores Magón;20.192;-97.620;16
+#MX;Querétaro
+San Martín Florida;20.757;-99.825;10
+Jardines de Azucenas (La Floresta);20.633;-100.482;6
+#MX;San Luis Potosí
+Bosques la Florida;22.149;-100.856;7
+#MX;Sinaloa
+General Ángel Flores (La Palma);24.819;-107.657;98
+Ricardo Flores Magón;25.741;-108.996;20
+Flor Azul;25.869;-109.009;14
+Las Colonias (Colonia Ángel Flores);25.407;-108.358;5
+#MX;Tabasco
+Gilberto Flores Muñoz;17.682;-93.521;8
+#MX;Tamaulipas
+Ricardo Flores Magón;22.453;-97.907;16
+Ricardo Flores Magón;22.725;-99.413;8
+San José de las Flores;23.903;-99.117;5
+#MX;Veracruz
+Colonia las Flores;21.362;-97.693;30
+Ricardo Flores Magón;20.514;-97.495;25
+Fraccionamiento la Florida;20.587;-97.428;18
+Villa de las Flores;20.576;-97.434;17
+Ricardo Flores Magón;20.359;-96.906;10
+La Florida;18.627;-95.372;8
+Colonia Agrícola Rincón de las Flores;18.719;-96.848;7
+La Florida;20.594;-98.338;6
+La Florida;19.800;-97.244;6
+Las Flores Cinco Poblados;20.933;-97.780;6
+Flor Blanca;19.533;-96.616;5
+#MX;Yucatán
+Campestre Flamboyanes;21.210;-89.658;40
+#MX;Zacatecas
+Río Florido;23.345;-102.991;40
+Florencia;21.504;-103.555;28
+La Florida;23.805;-103.076;11
+Colonia Flores García;23.884;-103.456;10
+#NL;Overijssel
+Flevowijk;52.546;5.913;37
+#NO;Agder
+Flekkefjord;58.297;6.661;90
+#NO;Akershus
+Flateby;59.830;11.153;33
+#NO;Buskerud
+Flå;60.430;9.462;0
+#NO;Innlandet
+Flisa;60.613;12.011;0
+#NO;Vestland
+Florø;61.600;5.033;90
+Flaktveit;60.465;5.360;54
+#NZ;Auckland
+Dairy Flat;-36.667;174.650;51
+#NZ;Hawke's Bay Region
+Flaxmere;-39.618;176.780;111
+#PA;Chiriquí Province
+El Flor;8.571;-82.439;7
+#PA;Los Santos Province
+Flores;7.487;-80.406;4
+#PE;Amazonas
+Florida ( Pomacochas);-5.826;-77.970;36
+#PE;Cajamarca Department
+La Florida;-6.869;-79.123;6
+La Floresta;-5.573;-78.806;5
+#PE;San Martín Department
+La Florida;-5.949;-77.342;8
+Las Flores de Mamonaquihua;-6.663;-76.466;6
+#PH;Calabarzon
+Camp Flora;13.351;122.664;61
+#PH;Central Luzon
+Floridablanca;14.977;120.528;0
+#PH;Cordillera
+Flora;18.216;121.418;42
+#PR;Florida
+Estancias de Florida;18.367;-66.570;60
+Florida;18.362;-66.561;57
+#PT;Azores
+Lajes das Flores;39.377;-31.178;39
+Santa Cruz das Flores;39.458;-31.130;17
+#PT;Bragança
+Vila Flor;41.309;-7.154;0
+#PY;Misiones Department
+Villa Florida;-26.411;-57.121;23
+#RO;Bacău County
+Florești;46.524;26.667;6
+#RO;Botoșani County
+Flondora;48.003;27.032;5
+Flămânzi;47.550;26.867;0
+#RO;Buzău County
+Florica;44.908;26.766;18
+#RO;Cluj County
+Floreşti;46.746;23.494;74
+#RO;Covasna County
+Floroaia;45.695;26.016;11
+#RO;Călărași County
+Floroaica;44.361;27.183;7
+Florica;44.493;26.638;7
+#RO;Dâmbovița County
+Malu cu Flori;45.150;25.200;27
+#RO;Giurgiu County
+Florești;44.513;25.697;43
+#RO;Gorj County
+Florești;44.619;23.528;29
+#RO;Ilfov
+Șanțu Florești;44.732;26.215;6
+#RO;Mehedinți County
+Floreşti;44.763;22.948;28
+#RO;Olt
+Floru;44.376;24.756;7
+#RO;Prahova
+Floreşti;45.050;25.783;75
+#RO;Suceava
+Dealu Floreni;47.360;25.228;6
+#RO;Vaslui County
+Florești;46.551;27.566;8
+Floreni;46.236;27.974;7
+#SC;Bel Air
+Mont Fleuri;-4.627;55.454;41
+#SE;Dalarna
+Floda;60.506;14.793;7
+#SE;Kalmar
+Fliseryd;57.133;16.267;7
+#SE;Skåne
+Flyinge;55.754;13.367;10
+#SE;Södermanland
+Flen;59.058;16.588;66
+#SE;Uppsala
+Flogsta;59.849;17.597;71
+#SE;Västra Götaland
+Floby;58.133;13.333;16
+#SI;Municipality of Šoštanj
+Florjan;46.393;15.009;8
+#SR;Paramaribo District
+Flora;5.800;-55.200;195
+#UA;Odesa
+Flora;47.594;29.480;5
+#US;Alabama
+Florala;31.005;-86.328;20
+Flomaton;31.000;-87.261;14
+Flint City;34.523;-86.970;10
+#US;Arizona
+Cactus Flat;32.758;-109.716;15
+#US;Arkansas
+Little Flock;36.386;-94.135;27
+Flippin;36.279;-92.597;13
+Ash Flat;36.224;-91.608;11
+#US;California
+Las Flores;34.037;-118.636;60
+Las Flores;33.588;-117.627;60
+Grizzly Flats;38.636;-120.527;11
+#US;Colorado
+Florence;38.390;-105.119;39
+Flagler;39.293;-103.067;6
+#US;Florida
+Florida City;25.448;-80.479;131
+Floral City;28.750;-82.297;52
+Flagler Beach;29.475;-81.127;49
+Flagler Estates;29.646;-81.457;32
+#US;Georgia
+Flowery Branch;34.185;-83.925;67
+Flemington;31.860;-81.564;7
+Flovilla;33.254;-83.899;6
+#US;Illinois
+Flossmoor;41.543;-87.685;95
+Flora;38.669;-88.486;49
+Flanagan;40.878;-88.861;11
+#US;Indiana
+Flora;40.547;-86.524;20
+#US;Kentucky
+Flatwoods;38.523;-82.717;73
+Flemingsburg;38.422;-83.734;29
+Flat Lick;36.829;-83.770;10
+Fleming-Neon;37.192;-82.706;7
+#US;Louisiana
+Florien;31.444;-93.457;6
+#US;Massachusetts
+Florida;42.667;-73.011;7
+#US;Michigan
+Flat Rock;42.096;-83.292;99
+Flushing;43.063;-83.851;81
+#US;Minnesota
+Floodwood;46.929;-92.920;5
+#US;Mississippi
+Flowood;32.310;-90.139;87
+Florence;32.153;-90.131;44
+Flora;32.543;-90.309;19
+Hickory Flat;34.616;-89.188;6
+#US;Missouri
+Flat River;37.850;-90.517;52
+Flordell Hills;38.718;-90.266;8
+New Florence;38.910;-91.448;7
+Flint Hill;38.855;-90.861;5
+#US;Montana
+Florence;46.632;-114.079;8
+#US;New Jersey
+Florham Park;40.788;-74.388;118
+Flemington;40.512;-74.859;46
+Florence;39.734;-74.918;44
+Florence;40.120;-74.805;44
+#US;New Mexico
+Flora Vista;36.794;-108.080;22
+#US;New York
+East Flatbush;40.654;-73.930;1785
+Flatbush;40.652;-73.959;934
+Flatlands;40.621;-73.935;636
+Big Flats Airport;42.169;-76.890;76
+Big Flats;42.137;-76.937;53
+Flower Hill;40.807;-73.681;48
+Flanders;40.903;-72.618;45
+Florida;41.332;-74.357;29
+South Floral Park;40.714;-73.700;18
+#US;North Carolina
+Fletcher;35.431;-82.501;76
+East Flat Rock;35.280;-82.422;50
+Flat Rock;35.271;-82.442;33
+Flat Rock;36.512;-80.570;16
+#US;Ohio
+Flushing;40.150;-81.066;9
+#US;Oklahoma
+Burns Flat;35.349;-99.170;20
+Fletcher;34.823;-98.244;12
+Flint Creek;36.177;-94.741;7
+#US;Oregon
+Florence;43.983;-124.100;86
+#US;Pennsylvania
+Flourtown;40.103;-75.212;45
+Fleetwood;40.454;-75.818;41
+Flying Hills;40.277;-75.914;26
+Flemington;41.126;-77.472;13
+New Florence;40.380;-79.075;7
+#US;South Dakota
+Flandreau;44.049;-96.595;23
+#US;Tennessee
+Flintville;35.063;-86.420;6
+#US;Texas
+Floresville;29.134;-98.156;73
+Floydada;33.985;-101.338;28
+Flatonia;29.688;-97.109;14
+Florence;30.841;-97.794;12
+#US;Virginia
+Floris;38.937;-77.413;84
+Floyd;36.911;-80.320;4
+#US;Wisconsin
+Lac du Flambeau;45.970;-89.892;20
+Florence;45.922;-88.252;6
+#UY;Canelones
+La Floresta;-34.756;-55.681;11
+#UY;Colonia
+Florencio Sánchez;-33.878;-57.372;37
+#ZA;Eastern Cape
+Flagstaff;-31.080;29.495;123
+
+flavia;Plovdiv;BG
+florijanopolis;Florianópolis;BR
+floripa;Florianópolis;BR
+florjanopolisa;Florianópolis;BR
+flwryanwbwlys;Florianópolis;BR
+flwryanwplys;Florianópolis;BR
+flwryanwpwls;Florianópolis;BR
+flwryanwpwlys;Florianópolis;BR
+flwrynwpwls;Florianópolis;BR
+florida;Floridablanca;CO
+flarehncyja;Florence;IT
+florans;Florence;IT
+florenc;Florence;IT
+florens;Florence;IT
+florenta;Florence;IT
+florentia;Florence;IT
+florentzia;Florence;IT
+florenz;Florence;IT
+flwrans;Florence;IT
+flwrns;Florence;IT
+flxrens;Florence;IT
+fladymyr;Vladimir;RU
+fladyqwqaz;Vladikavkaz;RU
+fladyfwstwk;Vladivostok;RU
+flaviopolis;Uşak;TR
+fletcher;Aurora;US

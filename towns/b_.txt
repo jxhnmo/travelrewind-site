@@ -1,0 +1,9 @@
+#US;Texas
+B and E Colonia;26.356;-98.754;5
+
+b li da;Blida;DZ
+b dgosc;Bydgoszcz;PL
+b dqos;Bydgoszcz;PL
+b agowieszczensk;Blagoveshchensk;RU
+b la ko wech chen skh;Blagoveshchensk;RU
+b en khoa;Biên Hòa;VN

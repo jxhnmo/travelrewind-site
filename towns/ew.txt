@@ -1,0 +1,34 @@
+#AU;New South Wales
+Ewingsdale;-28.637;153.553;9
+#BR;Minas Gerais
+Ewbank da Câmara;-21.551;-43.509;39
+#CG;Cuvette-Ouest
+Ewo;-0.875;14.816;118
+#CN;Inner Mongolia
+Aoluguya Ewenke Minzu;52.176;122.079;0
+Bayan Ewenke Minzu;49.462;124.766;0
+Dula’er Ewenke Minzu;48.850;123.802;0
+Samajie Ewenkeminzu;47.530;122.226;0
+#CN;Xinjiang
+Ewirgol;42.964;87.661;0
+#DE;Rheinland-Pfalz
+Ewighausen;50.535;7.828;2
+#GB;England
+Ewell;51.349;-0.249;400
+Ewhurst;51.154;-0.443;17
+Ewyas Harold;51.954;-2.893;10
+Ewerby;53.011;-0.332;5
+#GB;Wales
+Ewenny;51.482;-3.574;8
+#ID;East Nusa Tenggara
+Ewa;-8.623;122.507;0
+#JM;Saint Catherine Parish
+Ewarton;18.183;-77.085;128
+#KE;Kajiado County
+Ewuaso;-1.149;36.497;21
+#US;Hawaii
+ʻEwa Villages-Honouliuli;21.345;-158.051;67
+‘Ewa Villages;21.341;-158.040;61
+#US;New York
+Port Ewen;41.905;-73.976;35
+

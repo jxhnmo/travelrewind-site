@@ -1,0 +1,3173 @@
+#AL;Berat County
+Ura Vajgurore;40.769;19.878;72
+#AL;Kukës County
+Valbonë;42.451;19.892;0
+#AL;Shkodër County
+Vau i Dejës;42.010;19.625;0
+#AL;Tirana
+Vaqarr;41.299;19.744;0
+#AM;Aragatsotn
+Vardenut;40.469;44.367;8
+Vardenis;40.567;44.406;5
+#AM;Ararat
+Vanashen;39.900;44.689;27
+#AM;Armavir
+Vanand;40.103;43.815;12
+Vardanashen;40.052;44.190;11
+#AM;Gegharkunik
+Vardenis;40.183;45.732;127
+Vardenik;40.137;45.429;77
+Vaghashen;40.136;45.331;40
+Vardadzor;40.188;45.194;28
+Varser;40.555;44.908;15
+Vahan;40.575;45.398;10
+#AM;Lori
+Vahagni;40.907;44.609;11
+Vardablur;40.971;44.509;11
+#AM;Shirak
+Vahramaberd;40.855;43.761;9
+Vardakar;40.664;43.919;6
+#AM;Syunik
+Vaghatin;39.505;46.120;5
+#AM;Tavush
+Vazashen;40.996;45.280;8
+Varagavan;40.963;45.353;5
+#AM;Vayots Dzor
+Vayk;39.690;45.469;55
+#AR;Catamarca
+Los Varela;-27.930;-65.872;19
+#AR;Cordoba
+Valle Hermoso;-31.112;-64.481;55
+Villa Valeria;-34.341;-64.921;25
+Las Varas;-31.803;-62.617;10
+#AR;Corrientes
+Lomas de Vallejos;-27.738;-57.920;14
+#AR;Jujuy
+Valle Grande;-23.476;-64.948;0
+#AR;Misiones
+Aristóbulo del Valle;-27.096;-54.893;146
+#AR;Rio Negro
+Valcheta;-40.680;-66.163;36
+#AR;Salta
+Vaqueros;-24.696;-65.410;73
+#AR;Tucuman
+Tafí del Valle;-26.852;-65.711;40
+#AS;Western District
+Vaitogi;-14.353;-170.738;14
+Vailoatai;-14.353;-170.781;11
+#AT;Lower Austria
+Sankt Valentin;48.167;14.517;93
+Sankt Valentin-Landschach;47.683;16.017;9
+#AT;Styria
+Vasoldsberg;47.016;15.558;49
+#AT;Tyrol
+Vals;47.045;11.533;5
+#AT;Vorarlberg
+Vandans;47.096;9.865;28
+#AU;New South Wales
+Green Valley;-33.903;150.867;125
+Mona Vale;-33.678;151.303;109
+Canley Vale;-33.887;150.948;102
+Vaucluse;-33.855;151.278;92
+Moss Vale;-34.554;150.371;84
+Berkeley Vale;-33.350;151.433;82
+Narellan Vale;-34.050;150.744;72
+Killarney Vale;-33.363;151.458;71
+Manly Vale;-33.785;151.262;61
+Eagle Vale;-34.037;150.814;58
+Valentine;-33.015;151.643;54
+Elermore Vale;-32.916;151.677;54
+Dundas Valley;-33.788;151.053;54
+Oxley Vale;-31.063;150.901;36
+Chain Valley Bay;-33.172;151.571;24
+Bardwell Valley;-33.933;151.137;23
+North Boambee Valley;-30.313;153.069;20
+Glenning Valley;-33.354;151.426;20
+Colo Vale;-34.401;150.486;16
+Russell Vale;-34.355;150.894;15
+Valla Beach;-30.593;153.011;13
+Arcadia vale;-33.061;151.584;13
+Grose Vale;-33.583;150.674;12
+Valley Heights;-33.700;150.583;12
+Kangaroo Valley;-34.738;150.537;9
+Willow Vale;-34.435;150.470;7
+Vacy;-32.532;151.569;7
+Hamilton Valley;-36.038;146.918;6
+#AU;Queensland
+Varsity Lakes;-28.089;153.412;148
+Fortitude Valley;-27.457;153.032;97
+Samford Valley;-27.373;152.867;30
+Cedar Vale;-27.889;153.029;28
+Willow Vale;-27.845;153.263;21
+Currumbin Valley;-28.208;153.394;19
+Tallebudgera Valley;-28.193;153.355;16
+Hatton Vale;-27.567;152.467;15
+Hodgson Vale;-27.665;151.933;13
+Sun Valley;-23.875;151.258;12
+Hope Vale;-15.296;145.111;10
+Cannon Valley;-20.317;148.652;10
+Happy Valley;-20.748;139.491;7
+Eerwah Vale;-26.479;152.911;6
+Samson Vale;-27.267;152.850;6
+Miriam Vale;-24.332;151.563;5
+#AU;South Australia
+Morphett Vale;-35.133;138.517;240
+Happy Valley;-35.083;138.533;114
+Hope Valley;-34.833;138.700;82
+Wynn Vale;-34.799;138.687;76
+Valley View;-34.840;138.661;60
+Elizabeth Vale;-34.749;138.668;44
+Coromandel Valley;-35.050;138.617;41
+McLaren Vale;-35.219;138.543;38
+Angle Vale;-34.641;138.646;29
+Vale Park;-34.886;138.627;22
+Cockatoo Valley;-34.625;138.837;7
+#AU;Tasmania
+Lenah Valley;-42.871;147.275;59
+Prospect Vale;-41.481;147.104;50
+Risdon Vale;-42.812;147.357;29
+Clarendon Vale;-42.890;147.444;13
+#AU;Victoria
+Wyndham Vale;-37.891;144.624;205
+Pascoe Vale;-37.733;144.933;182
+Ascot Vale;-37.780;144.923;152
+Pascoe Vale South;-37.740;144.946;99
+Snake Valley;-37.612;143.585;7
+Toolern Vale;-37.600;144.600;7
+Don Valley;-37.736;145.592;6
+#AU;Western Australia
+Canning Vale;-32.058;115.918;345
+Maida Vale;-31.952;116.028;44
+Helena Valley;-31.919;116.040;36
+White Gum Valley;-32.060;115.771;29
+Vasse;-33.693;115.268;23
+Sawyers Valley;-31.902;116.201;10
+#AX;Ålands skärgård
+Vårdö;60.250;20.383;4
+#AZ;Kalbajar
+Vank;40.053;46.544;13
+#BA;Federation of B&H
+Donji Vakuf;44.144;17.400;80
+Vareš;44.164;18.328;72
+Gornji Vakuf;43.938;17.588;70
+Varoška Rijeka;45.089;16.019;66
+#BA;Srpska
+Kotor Varoš;44.618;17.372;51
+#BE;Flanders
+Varsenare;51.190;3.139;51
+Val-Meer;50.787;5.596;18
+#BE;Wallonia
+Vaux-sous-Chèvremont;50.603;5.633;65
+Saint-Vaast;50.454;4.160;64
+Vaux-sur-Sûre;49.911;5.578;46
+Vaulx-lez-Tournai;50.594;3.430;13
+Vance;49.672;5.666;12
+Fontaine-Valmont;50.320;4.215;11
+Vaux-et-Borset;50.614;5.234;10
+Vaux-lez-Rosières;49.913;5.568;8
+Vaux-Chavanne;50.305;5.692;6
+#BG;Montana
+Varshets;43.194;23.287;75
+Valchedram;43.693;23.445;52
+#BG;Shumen
+Varbitsa;42.993;26.672;38
+#BG;Varna
+Valchidol;43.400;27.550;37
+#BO;Santa Cruz Department
+Vallegrande;-18.489;-64.108;84
+#BR;Amapá
+Lago da Vaca;0.089;-51.056;29
+#BR;Bahia
+Várzea da Roça;-11.607;-40.137;138
+Várzea Nova;-11.256;-40.947;134
+Varzedo;-12.972;-39.394;99
+Várzea do Poço;-11.529;-40.320;81
+#BR;Espírito Santo
+Vila Valério;-18.998;-40.389;137
+#BR;Federal District
+Varjão;-15.710;-47.877;86
+#BR;Goiás
+Varjão;-17.045;-49.631;37
+#BR;Maranhão
+Presidente Vargas;-3.407;-44.024;113
+#BR;Mato Grosso
+Vale de São Domingos;-15.298;-59.067;29
+#BR;Minas Gerais
+Belo Vale;-20.408;-44.024;86
+Varjão de Minas;-18.378;-46.032;70
+Alfredo Vasconcelos;-21.145;-43.777;69
+Santana da Vargem;-21.249;-45.507;67
+Vargem Alegre;-19.608;-42.298;58
+Vargem Grande do Rio Pardo;-15.403;-42.307;46
+São José da Varginha;-19.710;-44.557;45
+Fronteira dos Vales;-16.890;-40.925;43
+Diogo de Vasconcelos;-20.488;-43.198;35
+Vargem Bonita;-20.327;-46.366;22
+São Sebastião da Vargem Alegre;-21.072;-42.638;0
+#BR;Paraíba
+Várzea;-6.772;-36.992;27
+#BR;Piauí
+Várzea Branca;-9.239;-42.964;51
+Várzea Grande;-6.545;-42.246;45
+São João da Varjota;-6.915;-41.864;44
+#BR;Rio Grande do Norte
+Várzea;-6.348;-35.376;52
+#BR;Rio Grande do Sul
+Vale do Sol;-29.608;-52.682;99
+Vale Real;-29.398;-51.254;61
+Pinheirinho do Vale;-27.210;-53.612;45
+Fortaleza dos Valos;-28.797;-53.223;45
+São Valentim;-27.558;-52.524;33
+Vale Verde;-29.784;-52.184;32
+Fagundes Varela;-28.881;-51.697;26
+São Valério do Sul;-27.787;-53.937;25
+São Valentim do Sul;-29.051;-51.768;22
+Vanini;-28.478;-51.845;20
+Canudos do Vale;-29.323;-52.238;17
+#BR;Rio de Janeiro
+Varre-Sai;-20.931;-41.869;106
+#BR;Rondônia
+Vale do Anari;-9.857;-62.176;114
+Vale do Paraíso;-10.448;-62.134;65
+#BR;Santa Catarina
+Vargem Bonita;-27.007;-51.740;46
+Vargeão;-26.864;-52.155;36
+Vargem;-27.489;-50.975;26
+#BR;São Paulo
+Valentim Gentil;-20.422;-50.087;141
+Vargem;-22.889;-46.414;105
+#BR;Tocantins
+Valério;-11.633;-48.233;45
+#BY;Homyel’ Voblasc’
+Vasilyevichy;52.251;29.829;31
+#BY;Minsk
+Valer’yanovo;53.970;27.669;8
+Valyevachy;53.753;28.155;6
+#BZ;Cayo District
+Valley of Peace;17.335;-88.835;32
+Valley Community;17.002;-88.449;10
+#CA;Alberta
+Varsity;51.092;-114.156;120
+Hidden Valley;51.149;-114.114;115
+Drayton Valley;53.217;-114.985;61
+Sandstone Valley;51.138;-114.094;58
+Valley Ridge;51.097;-114.257;54
+Turner Valley;50.667;-114.285;26
+Valleyview;55.067;-117.286;19
+Vauxhall;50.067;-112.119;12
+#CA;British Columbia
+Downtown Vancouver;49.283;-123.119;620
+Cedar Valley;49.162;-122.310;81
+Vanderhoof;54.017;-124.020;43
+Valemount;52.833;-119.252;11
+Vavenby;51.583;-119.717;7
+#CA;Manitoba
+Varsity View;49.863;-97.258;25
+Varennes;49.857;-97.109;11
+#CA;New Brunswick
+Butternut Valley;45.833;-65.535;54
+Valley Waters;45.673;-65.837;45
+Vallée-des-Rivières;47.215;-67.961;42
+Tobique Valley;46.935;-67.391;27
+Miramichi River Valley;46.615;-65.902;20
+#CA;Newfoundland and Labrador
+Happy Valley-Goose Bay;53.304;-60.326;76
+Waterford Valley;47.538;-52.731;47
+New-Wes-Valley;49.150;-53.565;20
+#CA;Ontario
+Don Valley Village;43.783;-79.354;271
+Edenbridge-Humber Valley;43.671;-79.522;155
+Vanier;43.427;-80.451;152
+#CA;Quebec
+Salaberry-de-Valleyfield;45.250;-74.133;428
+Val-des-Monts;45.650;-75.666;95
+Acton Vale;45.650;-72.566;77
+Val-des-Sources;45.767;-71.932;71
+Saint-Félix-de-Valois;46.170;-73.425;60
+Val-David;46.033;-74.216;52
+Val-Morin;46.000;-74.183;28
+Valcourt;45.500;-72.316;25
+Terrasse-Vaudreuil;45.400;-73.983;20
+Vallée-Jonction;46.374;-70.919;19
+Saint-Valère;46.067;-72.099;11
+Grande-Vallée;49.224;-65.133;11
+Val-Alain;46.415;-71.753;10
+Saint-Valérien;48.338;-68.664;9
+Val-Brillant;48.531;-67.546;9
+#CA;Saskatchewan
+Varsity View;52.122;-106.640;39
+#CH;Fribourg
+Vaulruz;46.622;6.988;9
+#CH;Geneva
+Vandœuvres;46.222;6.203;28
+#CH;Grisons
+Vals Platz;46.616;9.180;10
+#CH;Valais
+Varen;46.319;7.607;12
+#CH;Vaud
+Vallorbe;46.713;6.379;31
+Le Vaud;46.478;6.236;11
+Valeyres-sous-Montagny;46.799;6.611;0
+#CI;Goh-Djiboua
+Valoua;5.931;-6.101;53
+#CI;Montagnes
+Pona-Vahi;6.947;-7.161;63
+Vatouo;7.081;-8.113;12
+Vapleu;6.825;-8.269;12
+Vagouiné;7.137;-7.737;6
+#CI;Sassandra-Marahoue
+Vaou;7.444;-6.992;123
+Vaafla;7.418;-6.649;87
+Vaniébotifla;7.349;-6.020;29
+#CI;Woroba
+Vafindougou;8.771;-7.686;7
+Vahibasso;7.948;-7.763;7
+Vaidougou;8.222;-7.916;7
+Vayaso;8.064;-7.906;6
+#CI;Zanzan District
+Varbo;9.438;-2.831;15
+Varalé;9.659;-3.280;13
+#CL;Atacama
+Vallenar;-28.516;-70.256;0
+#CO;Antioquia
+Valdivia;7.294;-75.392;115
+Valparaíso;5.615;-75.624;36
+Valdivia;7.164;-75.439;0
+#CO;Caquetá
+Valparaíso;1.194;-75.707;61
+#CO;Córdoba
+Valencia;8.258;-76.149;107
+#CO;Putumayo Department
+Valle del Guamuez;0.453;-76.919;100
+#CO;Santander Department
+Valle de San José;6.447;-73.144;25
+#CO;Tolima Department
+Valle de San Juan;4.199;-75.117;15
+#CV;Praia
+Vale Palmarejo;14.922;-23.545;17
+#CV;São Domingos
+Várzea;14.917;-23.513;55
+#CZ;Hradec Králové Region
+Vamberk;50.118;16.291;46
+Valdice;50.455;15.385;15
+#CZ;Liberec Region
+Valdice;50.584;15.412;15
+#CZ;Moravian-Silesian Region
+Václavovice;49.755;18.372;21
+#CZ;Olomouc Region
+Vápenná;50.283;17.098;12
+#CZ;South Bohemian Region
+Vacov;49.137;13.729;14
+#CZ;South Moravian
+Valtice;48.741;16.755;36
+Vacenovice;48.945;17.174;22
+Vavřinec;49.403;16.720;9
+Vážany nad Litavou;49.129;16.857;8
+Vanovice;49.567;16.666;6
+#CZ;Vysocina
+Valeč;49.144;16.036;6
+#CZ;Zlín
+Valašské Klobouky;49.141;18.008;49
+Valašská Bystřice;49.415;18.110;22
+Valašská Polanka;49.262;17.997;13
+#CZ;Ústí nad Labem Region
+Varnsdorf;50.912;14.618;146
+#DE;Baden-Wurttemberg
+Vaihingen-Mitte;48.732;9.112;68
+#DE;Bavaria
+Valley;47.893;11.779;30
+Vagen;47.874;11.884;18
+Vachendorf;47.843;12.606;18
+#DE;Lower Saxony
+Vahrenheide;52.416;9.748;98
+Varrel;52.621;8.733;14
+Vastorf;53.198;10.546;9
+Vahlberg;52.133;10.717;9
+Vahlde;53.185;9.632;7
+Vahlbruch;51.921;9.341;5
+#DE;Rheinland-Pfalz
+Vallendar;50.396;7.624;90
+Valwig;50.150;7.217;4
+#DE;Saxony-Anhalt
+Vatterode;51.599;11.432;7
+Vahldorf;52.257;11.499;6
+#DE;Schleswig-Holstein
+Vaale;54.000;9.383;13
+Vaalermoor;53.985;9.339;2
+#DE;Thuringia
+Vacha;50.828;10.022;39
+Vachdorf;50.526;10.537;8
+#DK;Capital Region
+Valby;55.666;12.514;462
+Vanløse;55.684;12.487;371
+Værløse;55.783;12.369;132
+#DK;Central Jutland
+Vammen;56.531;9.573;5
+#DK;North Denmark
+Vadum;57.118;9.857;20
+#DK;South Denmark
+Varde;55.621;8.481;140
+Vamdrup;55.428;9.284;49
+#DK;Zealand
+Væggerløse;54.712;11.925;13
+#DO;Elías Piña
+Hondo Valle;18.716;-71.695;37
+#DO;Hato Mayor Province
+El Valle;18.976;-69.378;57
+#DO;Monte Cristi Province
+Villa Vásquez;19.741;-71.446;116
+#DO;San Juan Province
+Vallejuelo;18.654;-71.334;52
+#EC;Esmeraldas
+Valdez;1.249;-78.983;114
+Valdez;0.984;-78.894;0
+#EC;Guayas
+Valle de La Virgen;-1.740;-80.196;0
+#EC;Imbabura
+Vacas Galindo;0.304;-78.567;0
+#EC;Santo Domingo de los Tsáchilas
+Valle Hermoso;-0.087;-79.279;0
+#EC;Zamora Chinchipe
+Valladolid;-4.551;-79.132;0
+#EE;Harjumaa
+Vaida;59.285;24.979;10
+Vasalemma;59.244;24.290;9
+Valkla;59.473;25.323;7
+#EE;Järvamaa
+Väätsa;58.886;25.446;7
+#EE;Lääne-Virumaa
+Väike-Maarja;59.126;26.250;22
+Vaiatu;59.356;25.995;1
+#EE;Pärnumaa
+Vändra;58.648;25.036;25
+#EE;Põlvamaa
+Vastse-Kuuste;58.168;26.929;5
+#EE;Raplamaa
+Vana-Vigala;58.770;24.274;6
+#EE;Saare
+Valjala;58.406;22.801;5
+#EE;Valgamaa
+Valga;57.778;26.047;118
+#EE;Viljandimaa
+Vana-Võidu;58.391;25.654;5
+#EE;Võrumaa
+Vana-Antsla;57.866;26.532;15
+Väimela;57.891;27.019;8
+Vastseliina;57.730;27.294;8
+Värska;57.958;27.638;4
+#ES;Andalusia
+Valdés;36.758;-4.242;135
+Valverde del Camino;37.575;-6.754;128
+Valencina de la Concepción;37.416;-6.074;73
+Alcalá del Valle;36.904;-5.172;53
+Valdepeñas de Jaén;37.589;-3.814;43
+Fuente Vaqueros;37.220;-3.783;40
+Valdezorras;37.429;-5.926;30
+El Varadero;36.725;-3.522;20
+Valenzuela;37.776;-4.220;14
+Válor;36.996;-3.083;7
+Valle de Abdalagís;36.932;-4.683;0
+Valderrubio;37.234;-3.820;0
+Valdelarco;37.949;-6.682;0
+San José del Valle;36.606;-5.799;0
+#ES;Aragon
+Oliver-Valdefierro;41.645;-0.933;302
+Valderrobres;40.872;0.154;21
+Valdealgorfa;40.991;-0.034;7
+La Puebla de Valverde;40.224;-0.928;5
+Valjunquera;40.953;0.026;4
+Valdeltormo;40.987;0.083;3
+Castejón de Valdejasa;41.982;-0.994;3
+Valbona;40.229;-0.811;2
+Valpalmas;42.158;-0.855;2
+Valdelinares;40.391;-0.606;1
+Valtorres;41.299;-1.741;1
+Valmadrid;41.444;-0.885;1
+Valfarta;41.557;-0.133;1
+Val de San Martín;41.058;-1.449;1
+Valdehorna;41.073;-1.424;0
+Valdecuenca;40.298;-1.408;0
+Valacloche;40.191;-1.091;0
+#ES;Balearic Islands
+Valldemossa;39.710;2.622;19
+Mancor de la Vall;39.750;2.873;10
+#ES;Basque Country
+Villanueva de Valdegovía;42.848;-3.099;11
+#ES;Canary Islands
+Valsequillo de Gran Canaria;27.986;-15.497;86
+Valverde;27.806;-17.916;50
+Valleseco;28.043;-15.576;41
+Vallehermosa;28.179;-17.267;28
+#ES;Castille and León
+Valverde de la Virgen;42.568;-5.685;47
+Valencia de Don Juan;42.294;-5.517;42
+Valderas;42.078;-5.444;20
+Valdefresno;42.595;-5.494;19
+Valdestillas;41.477;-4.771;17
+Valdepolo;42.577;-5.225;15
+Valderrueda;42.816;-4.947;11
+Valdevimbre;42.420;-5.620;11
+Villamontán de la Valduerna;42.310;-5.997;10
+San Esteban del Valle;40.275;-4.982;9
+Burganes de Valverde;41.921;-5.782;8
+Vallelado;41.404;-4.427;8
+Vega de Valcarce;42.661;-6.938;8
+Calzada de Valdunciel;41.087;-5.702;7
+Valoria la Buena;41.800;-4.531;7
+Val de San Lorenzo;42.418;-6.124;7
+Villazanzo de Valderaduey;42.536;-4.965;7
+Valverde del Majano;40.957;-4.235;6
+Cuevas del Valle;40.294;-5.009;6
+Valderrey;42.394;-6.022;6
+Valdelosa;41.172;-5.784;5
+Pomar de Valdivia;42.774;-4.168;5
+Posada de Valdeón;43.152;-4.921;5
+Valbuena de Duero;41.643;-4.293;5
+Santa Cruz del Valle;40.252;-5.001;5
+Palacios de la Valduerna;42.328;-5.938;5
+Villarejo del Valle;40.286;-4.997;5
+Valero;40.535;-5.943;4
+Valdepiélago;42.869;-5.398;4
+Buenavista de Valdavia;42.638;-4.614;4
+Baños de Valdearados;41.770;-3.556;4
+Vadocondes;41.639;-3.574;4
+Valdecarros;40.770;-5.422;4
+San Miguel de Valero;40.544;-5.923;4
+Valdefuentes del Páramo;42.324;-5.831;4
+Becilla de Valderaduey;42.099;-5.218;4
+Vadillo de la Guareña;41.282;-5.353;4
+Trigueros del Valle;41.830;-4.652;3
+Pobladura del Valle;42.103;-5.733;3
+Valcabado;41.549;-5.749;3
+Santa Cristina de Valmadrigal;42.354;-5.309;3
+Valseca;40.999;-4.175;3
+Valdelacasa;40.506;-5.764;3
+Valdefuentes de Sangusín;40.466;-5.833;3
+Valverdón;41.047;-5.770;3
+Pueblica de Valverde;41.918;-5.900;3
+Morales de Valverde;41.936;-5.893;3
+Hontoria de Valdearados;41.745;-3.520;3
+Navianos de Valverde;41.953;-5.818;3
+Valdemaluque;41.674;-3.046;2
+Friera de Valverde;41.912;-5.842;2
+Fuentes de Valdepero;42.075;-4.500;2
+Congosto de Valdavia;42.716;-4.634;2
+Valdeavellano de Tera;41.942;-2.576;2
+Valdenebro de los Valles;41.857;-4.970;2
+Valdesamario;42.721;-5.951;2
+Valverde-Enrique;42.305;-5.300;2
+Valdunquillo;42.042;-5.313;2
+Valdescorriel;42.022;-5.510;2
+Santibáñez de Valcorba;41.570;-4.449;2
+Valsalabroso;41.110;-6.503;2
+Castrillo de la Valduerna;42.324;-6.135;2
+Valdorros;42.172;-3.709;2
+Valdezate;41.602;-3.930;2
+Herrera de Valdecañas;42.048;-4.200;2
+Valderrodrigo;41.065;-6.509;2
+Vallesa de la Guareña;41.135;-5.326;2
+Vega de Valdetronco;41.594;-5.113;2
+Valtiendas;41.479;-3.918;2
+Valdenebro;41.572;-2.964;1
+Vallecillo;42.356;-5.211;1
+Valle de Tabladillo;41.363;-3.840;1
+Vadillo;41.791;-3.008;1
+Villaveza de Valverde;41.945;-5.848;1
+San Adrián del Valle;42.130;-5.729;1
+San Pedro del Valle;41.033;-5.860;1
+Valdeande;41.833;-3.528;1
+Valverde de Campos;41.835;-5.037;1
+Vadillo de la Sierra;40.606;-5.125;1
+Mazuecos de Valdeginate;42.168;-4.841;1
+Santa Cruz del Valle Urbión;42.306;-3.221;1
+Valle de Cerrato;41.880;-4.362;1
+Valderrodilla;41.563;-2.808;1
+Valdearcos de la Vega;41.643;-4.048;1
+Villanuño de Valdavia;42.508;-4.519;1
+Valdehijaderos;40.419;-5.848;1
+San Martín de Valvení;41.753;-4.567;1
+Valdelageve;40.369;-5.991;1
+Valluércanes;42.572;-3.121;1
+Valdunciel;41.085;-5.672;1
+Valles de Palenzuela;42.120;-4.077;1
+Valdemora;42.195;-5.427;1
+Santa María de Valverde;41.935;-5.936;1
+Villasila de Valdavia;42.532;-4.559;1
+Valdefinjas;41.452;-5.452;1
+Valdecasa;40.659;-5.012;1
+Valdeolmillos;42.041;-4.400;1
+Villaeles de Valdavia;42.566;-4.583;1
+Valleruela de Sepúlveda;41.188;-3.773;1
+Vallejera de Riofrío;40.409;-5.719;1
+Valbuena de Pisuerga;42.146;-4.240;1
+Valleruela de Pedraza;41.179;-3.807;1
+Valverde de Valdelacasa;40.482;-5.781;1
+Valdeprados;40.818;-4.257;1
+Pobladura de Valderaduey;41.700;-5.542;1
+San Vicente del Valle;42.338;-3.162;1
+Vallarta de Bureba;42.589;-3.205;1
+Valderrábano;42.607;-4.656;1
+Cabezón de Valderaduey;42.168;-5.159;1
+Tabanera de Valdavia;42.647;-4.694;0
+Valdemierque;40.822;-5.582;0
+Valmala;42.306;-3.255;0
+Valtajeros;41.938;-2.223;0
+Valdevacas de Montejo;41.521;-3.636;0
+Valdeprado;41.938;-2.109;0
+Valdelagua del Cerro;41.888;-2.115;0
+San Martín de Valderaduey;41.814;-5.472;0
+#ES;Castille-La Mancha
+Valmojado;40.204;-4.091;29
+Valdeganga;39.135;-1.677;19
+Huerta de Valdecarábanos;39.863;-3.613;17
+Valverde de Júcar;39.719;-2.221;14
+San Carlos del Valle;38.844;-3.241;12
+Valenzuela de Calatrava;38.853;-3.772;8
+Valdeverdeja;39.796;-5.245;7
+Vara de Rey;39.426;-2.294;6
+Valdeaveruelo;40.635;-3.314;6
+Valdeolivas;40.506;-2.445;3
+Valdepeñas de la Sierra;40.906;-3.384;2
+Valdemoro-Sierra;40.100;-1.767;2
+Valverdejo;39.617;-2.017;1
+Valdeavellano;40.666;-2.970;1
+Valverde de los Arroyos;41.129;-3.233;1
+Valdemeca;40.224;-1.744;1
+Valfermoso de Tajuña;40.619;-2.954;1
+Valdearenas;40.809;-2.992;1
+Valdemorillo de la Sierra;40.033;-1.783;1
+Valdelcubo;41.226;-2.676;1
+Valsalobre;40.617;-2.093;1
+Valdegrudas;40.711;-3.012;1
+Valdeconcha;40.456;-2.877;0
+Valderrebollo;40.810;-2.729;0
+Valhermoso de la Fuente;39.567;-2.017;0
+Valhermoso;40.786;-1.961;0
+Valdarachas;40.517;-3.127;0
+Valdesotos;40.955;-3.325;0
+Valtablado del Río;40.714;-2.402;0
+Illán de Vacas;39.971;-4.557;0
+Valdemanco del Esteras;38.939;-4.829;0
+#ES;Catalonia
+Vallcarca;41.412;2.144;156
+Vallirana;41.387;1.932;141
+La Roca del Vallès;41.583;2.333;102
+L'Ametlla del Vallès;41.667;2.267;73
+la Vall d'Hebron;41.430;2.148;55
+Vallvidrera, el Tibidabo i les Planes;41.420;2.089;47
+Vallgorguina;41.648;2.510;29
+Vallfogona de Balaguer;41.752;0.814;19
+Vallmoll;41.243;1.249;14
+Vallbona;41.463;2.184;13
+Vall-Llobrega;41.881;3.126;7
+Vallclara;41.380;0.983;1
+Vallromanes;41.533;2.300;0
+Vallfogona de Riucorb;41.563;1.237;0
+Vallcebre;42.203;1.818;0
+Vallbona de les Monges;41.526;1.089;0
+Sant Iscle de Vallalta;41.617;2.567;0
+Lliçà de Vall;41.591;2.241;0
+Llinars del Vallès;41.633;2.400;0
+Les Franqueses del Vallès;41.619;2.298;0
+#ES;Extremadura
+Valencia de Alcántara;39.411;-7.244;61
+Valverde de Leganés;38.671;-6.980;39
+Valdelacalzada;38.889;-6.700;27
+Valverde del Fresno;40.222;-6.878;26
+Valencia del Ventoso;38.267;-6.467;22
+Cabezuela del Valle;40.194;-5.806;22
+Higuera de Vargas;38.447;-6.975;22
+Valdefuentes;39.274;-6.122;16
+Cabeza la Vaca;38.083;-6.417;16
+Valle de la Serena;38.710;-5.798;15
+Valdetorres;38.915;-6.068;13
+Valdecaballeros;39.243;-5.190;13
+Valle de Santa Ana;38.366;-6.789;12
+Valverde de Mérida;38.911;-6.220;11
+Valencia del Mombuey;38.242;-7.120;8
+Valdeobispo;40.083;-6.248;8
+Valverde de Llerena;38.217;-5.817;8
+Valencia de las Torres;38.405;-6.004;7
+Valverde de la Vera;40.123;-5.495;7
+Valdesalor;39.378;-6.348;6
+Hinojosa del Valle;38.483;-6.183;6
+Valdelacasa de Tajo;39.726;-5.283;5
+Valle de Matamoros;38.379;-6.804;4
+Valverde de Burguillos;38.327;-6.536;3
+Valdastillas;40.133;-5.879;3
+Valdemorales;39.206;-6.066;2
+Valdehúncar;39.837;-5.523;2
+Valdecañas de Tajo;39.759;-5.620;2
+#ES;Galicia
+O Barco de Valdeorras;42.416;-6.990;135
+Valdoviño;43.600;-8.133;68
+Valga;42.698;-8.640;61
+Vilamartín de Valdeorras;42.414;-7.061;10
+#ES;La Rioja
+Valgañón;42.318;-3.067;2
+Valdemadera;41.984;-2.074;0
+#ES;Madrid
+Puente de Vallecas;40.394;-3.662;2442
+Valdefuentes;40.494;-3.636;692
+Villa de Vallecas;40.367;-3.601;652
+Valverde;40.500;-3.679;648
+Vallecas;40.383;-3.617;532
+Casco Histórico de Vallecas;40.349;-3.616;404
+Valdezarza;40.465;-3.717;305
+Valdeacederas;40.467;-3.704;266
+Vallehermoso;40.443;-3.711;199
+Valdebernardo;40.401;-3.621;175
+Valdemorillo;40.501;-4.067;110
+Valdemarín;40.468;-3.779;72
+San Martín de Valdeiglesias;40.362;-4.398;70
+Valdetorres de Jarama;40.694;-3.512;50
+Serranillos del Valle;40.202;-3.882;27
+Valdilecha;40.295;-3.302;23
+Valdeolmos;40.637;-3.451;22
+Valdemanco;40.870;-3.659;8
+Valdeavero;40.630;-3.330;8
+Valdemaqueda;40.512;-4.297;8
+Valdaracete;40.208;-3.191;6
+Valdepiélagos;40.758;-3.462;4
+Valverde de Alcalá;40.417;-3.296;3
+Alameda del Valle;40.919;-3.842;2
+Pinilla del Valle;40.924;-3.817;2
+#ES;Murcia
+Valladolises;37.777;-1.123;7
+#ES;Navarre
+Valtierra;42.197;-1.635;24
+#ES;Valencia
+Vallada;38.896;-0.691;33
+Simat de la Valldigna;39.033;-0.317;33
+Benifairó de les Valls;39.733;-0.267;19
+Quart de les Valls;39.733;-0.267;10
+Vall de Ebo;38.806;-0.159;3
+Vall de Almonacid;39.900;-0.450;3
+Vallanca;40.067;-1.333;2
+Vallés;38.985;-0.557;1
+Vallibona;40.603;0.046;1
+Vall de Gallinera;38.823;-0.242;0
+#FI;Kainuu
+Vaala;64.567;26.833;26
+#FI;North Karelia
+Valtimo;63.667;28.800;21
+#FI;North Ostrobothnia
+Vanhatulli;65.008;25.469;51
+Välivainio;65.034;25.478;31
+Vaara;65.011;25.482;30
+Värttö;65.018;25.517;14
+#FI;North Savo
+Varpaisjärvi;63.359;27.755;30
+#FI;Ostrobothnia
+Vähäkyrö;63.056;22.106;46
+#FI;Satakunta
+Vampula;61.017;22.700;17
+#FI;Southwest Finland
+Varissuo;60.448;22.356;88
+Vasaramäki;60.441;22.306;39
+Vartiovuori;60.447;22.278;31
+Vätti;60.469;22.254;30
+Vahto;60.600;22.300;19
+Vähäheikkilä;60.434;22.257;12
+Vaala;60.434;22.360;10
+Västanfjärd;60.050;22.683;8
+#FI;Uusimaa
+Vartiokylä;60.218;25.096;302
+Vallila;60.195;24.957;104
+Vanha munkkiniemi;60.198;24.876;93
+Vattuniemi;60.150;24.882;85
+Vartioharju;60.224;25.110;60
+Vanha-Mankkaa;60.191;24.776;47
+Vapaala;60.263;24.825;40
+Vaarala;60.262;25.093;31
+Vantaanlaakso;60.290;24.878;29
+Vanha Ruskeasuo;60.202;24.906;28
+Vanttila;60.187;24.621;23
+Varisto;60.270;24.818;23
+Vallinoja;60.366;25.074;16
+Vanhakartano;60.259;24.736;13
+Vanha-Nuuksio-Nupuri;60.241;24.599;13
+Vanhakaupunki;60.217;24.980;8
+#FJ;Western
+Vaileka;-17.379;178.153;60
+Vatukoula;-17.501;177.850;56
+#FO;Suðuroy
+Vágur;61.473;-6.812;13
+#FR;Auvergne-Rhône-Alpes
+Bellegarde-sur-Valserine;46.108;5.824;117
+Portes-lès-Valence;44.876;4.874;87
+Vaugneray;45.738;4.656;44
+Saint-Marcel-lès-Valence;44.971;4.953;44
+Grézieu-la-Varenne;45.747;4.690;44
+Varennes-sur-Allier;46.313;3.401;43
+Saint-Vallier;45.172;4.818;40
+Beaumont-lès-Valence;44.862;4.943;40
+Vals-les-Bains;44.666;4.366;38
+Vals-près-le-Puy;45.032;3.878;38
+Vaulnaveys-le-Haut;45.125;5.817;33
+Les Vans;44.405;4.132;27
+Val Thorens;45.298;6.584;25
+Valleiry;46.111;5.970;24
+Vaulx-Milieu;45.613;5.184;24
+Vallon-Pont-d'Arc;44.407;4.394;23
+Valencin;45.611;5.029;22
+Saint-Geoire-en-Valdaine;45.457;5.635;22
+Pont-de-Vaux;46.433;4.945;21
+Saint-Paul-de-Varces;45.072;5.642;20
+Vallon-en-Sully;46.536;2.608;18
+Reventin-Vaugris;45.466;4.842;17
+Saint-Barthélemy-de-Vals;45.169;4.872;17
+Saint-Sorlin-en-Valloire;45.288;4.949;17
+Val-d'Isère;45.451;6.975;16
+Auberives-sur-Varèze;45.421;4.819;14
+Clonas-sur-Varèze;45.414;4.791;14
+Vallières;45.900;5.939;14
+Saint-Martin-de-Valamas;44.937;4.369;14
+Valloire;45.165;6.430;13
+Charbonnières-les-Varennes;45.908;3.000;13
+Saint-Paul-de-Varax;46.097;5.130;13
+Vaulnaveys-le-Bas;45.100;5.825;13
+Vaux-en-Bugey;45.927;5.351;11
+Saint-Martin-Valmeroux;45.117;2.425;9
+La Valla-en-Gier;45.419;4.518;8
+Vaux-en-Beaujolais;46.056;4.592;8
+Pralognan-la-Vanoise;45.383;6.719;8
+Vaulx;45.930;5.996;8
+Vanosc;45.224;4.550;8
+Valsonne;45.946;4.430;8
+Vernet-la-Varenne;45.475;3.452;7
+Varacieux;45.233;5.336;7
+Vailly;46.302;6.539;7
+Vacheresse;46.325;6.673;7
+Moras-en-Valloire;45.291;4.999;7
+Saint-Étienne-la-Varenne;46.077;4.631;6
+Champagny-en-Vanoise;45.455;6.693;6
+Vaunaveys-la-Rochette;44.767;5.033;6
+Saint-Clément-sur-Valsonne;45.924;4.454;6
+Vandeins;46.217;5.079;6
+Valaurie;44.424;4.811;6
+Vaumas;46.446;3.630;5
+Valuéjols;45.053;2.934;5
+Valmeinier;45.186;6.481;5
+Valeille;45.708;4.303;5
+Valfleury;45.523;4.492;5
+#FR;Bourgogne-Franche-Comté
+Valfin-lès-Saint-Claude;46.438;5.855;130
+Valentigney;47.464;6.832;126
+Varennes-Vauzelles;47.017;3.140;105
+Saint-Vallier;46.641;4.371;97
+Valdahon;47.150;6.350;51
+Valdoie;47.670;6.842;51
+Vaivre-et-Montoille;47.630;6.104;24
+École-Valentin;47.267;5.983;23
+Varennes-le-Grand;46.719;4.869;21
+Varois-et-Chaignot;47.351;5.128;20
+Saint-Valérien;48.178;3.095;16
+Varzy;47.358;3.386;15
+Pierrefontaine-les-Varans;47.216;6.540;14
+Messigny-et-Vantoux;47.407;5.017;13
+Mont-sous-Vaudrey;46.979;5.603;12
+Fleury-la-Vallée;47.867;3.449;11
+Varennes-Saint-Sauveur;46.482;5.243;10
+Parigny-les-Vaux;47.091;3.149;9
+Saint-Pierre-de-Varennes;46.842;4.499;9
+Varanges;47.231;5.195;8
+Vandoncourt;47.468;6.902;8
+Vallan;47.745;3.539;8
+Beaujeu-Saint-Vallier-Pierrejux-et-Quitteur;47.500;5.683;8
+Varennes-lès-Narcy;47.232;3.063;8
+Vaux-lès-Saint-Claude;46.358;5.737;7
+Vauvillers;47.922;6.098;7
+Varennes-sous-Dun;46.290;4.333;6
+Theil-sur-Vanne;48.167;3.426;6
+Moffans-et-Vacheresse;47.630;6.551;6
+Vaux-et-Chantegrue;46.808;6.245;5
+Valay;47.338;5.638;5
+Vellexon-Queutrey-et-Vaudey;47.567;5.800;5
+#FR;Centre-Val de Loire
+Valençay;47.162;1.569;29
+Vatan;47.074;1.810;20
+Château-la-Vallière;47.547;0.325;16
+Vasselay;47.157;2.390;11
+Vailly-sur-Sauldre;47.459;2.650;9
+Vallères;47.312;0.474;8
+Sury-en-Vaux;47.368;2.804;7
+Vallenay;46.784;2.371;7
+Varennes-sur-Fouzon;47.213;1.606;7
+Vallières-les-Grandes;47.424;1.147;6
+Vannes-sur-Cosson;47.713;2.212;6
+#FR;Grand Est
+Varangéville;48.637;6.319;43
+Vagney;48.006;6.717;39
+Valmont;49.084;6.698;33
+Ham-sous-Varsberg;49.180;6.647;28
+Valleroy;49.209;5.937;24
+Vaucouleurs;48.603;5.667;23
+Val-de-Meuse;48.000;5.500;22
+Void-Vacon;48.683;5.617;17
+Vacon;48.669;5.600;16
+Valff;48.421;7.521;14
+Saint-Parres-lès-Vaudes;48.171;4.217;10
+Varsberg;49.173;6.629;9
+Vandières;48.954;6.034;9
+Vaux;49.093;6.087;9
+Vantoux;49.129;6.232;8
+Valcourt;48.617;4.907;7
+Varennes-en-Argonne;49.227;5.035;7
+Vaux-sous-Aubigny;47.655;5.287;7
+Vaudes;48.178;4.189;6
+Vaudreching;49.284;6.525;5
+Vannes-le-Châtel;48.547;5.784;5
+Vahl-Ebersing;49.050;6.753;5
+#FR;Hauts-de-France
+Aulnoy-lez-Valenciennes;50.333;3.533;82
+Biache-Saint-Vaast;50.309;2.948;40
+Saint-Valery-sur-Somme;50.183;1.633;28
+Vailly-sur-Aisne;49.408;3.516;21
+Neuville-Saint-Vaast;50.358;2.763;14
+Vaulx-Vraucourt;50.149;2.908;11
+Vaumoise;49.235;2.981;10
+Bonneuil-en-Valois;49.285;2.992;10
+Mercin-et-Vaux;49.377;3.278;9
+Vaudricourt;50.501;2.625;9
+Valdampierre;49.304;2.053;9
+Vaux-Andigny;50.023;3.517;9
+Saint-Vaast-en-Cambrésis;50.200;3.417;9
+Saint-Vaast-lès-Mello;49.268;2.391;9
+Vauxbuin;49.359;3.294;9
+Vauchelles-les-Quesnoy;50.100;1.883;9
+Aubin-Saint-Vaast;50.395;1.973;8
+Vauciennes;49.236;3.030;7
+Valines;50.076;1.623;7
+Vadencourt;49.929;3.579;6
+Saint-Vaast-en-Chaussée;49.967;2.200;6
+Saint-Vaast-de-Longmont;49.303;2.737;6
+Valhuon;50.434;2.378;5
+Le Vauroux;49.379;1.924;5
+#FR;New Aquitaine
+Vaux-sur-Mer;45.645;-1.060;37
+Vayres;44.897;-0.319;29
+Saint-Varent;46.890;-0.232;26
+Saint-Vaury;46.204;1.756;20
+Varetz;45.194;1.451;20
+Oradour-sur-Vayres;45.732;0.867;17
+Sauzé-Vaussais;46.134;0.107;16
+Vars;45.762;0.124;16
+Vasles;46.576;-0.025;16
+Nanteuil-en-Vallée;46.001;0.322;14
+Argenton-les-Vallées;46.985;-0.450;11
+Vayres;45.759;0.810;9
+Saint-Martial-de-Valette;45.517;0.650;8
+Vanxains;45.216;0.287;8
+Vandré;46.055;-0.765;8
+Varès;44.428;0.356;7
+Varzay;45.706;-0.735;7
+La Vallée;45.891;-0.841;7
+Vaux;46.298;0.221;7
+Royère-de-Vassivière;45.833;1.917;6
+Vaux-sur-Vienne;46.913;0.567;6
+Varaize;45.923;-0.423;6
+Vallans;46.216;-0.551;6
+#FR;Normandy
+Val-de-Reuil;49.274;1.210;138
+Valognes;49.509;-1.470;79
+Saint-Valery-en-Caux;49.867;0.733;50
+Le Vaudreuil;49.254;1.210;36
+Gruchet-le-Valasse;49.555;0.487;28
+Saint-Pierre-de-Varengeville;49.502;0.931;23
+Saint-Vaast-la-Hougue;49.586;-1.264;21
+Vassy;48.854;-0.675;17
+Vaudry;48.841;-0.853;16
+Valframbert;48.465;0.108;16
+Saint-Pierre-du-Vauvray;49.232;1.221;14
+Varengeville-sur-Mer;49.905;0.995;12
+Valliquerville;49.614;0.687;12
+La Vaupalière;49.488;0.996;10
+Valmont;49.744;0.513;10
+Saint-Germain-le-Vasson;49.002;-0.301;10
+Vatteville-la-Rue;49.500;0.683;9
+Vandrimare;49.379;1.343;9
+Vasteville;49.595;-1.775;9
+Varaville;49.253;-0.159;8
+Val-de-la-Haye;49.379;1.002;8
+Hermival-les-Vaux;49.169;0.281;8
+Vains;48.681;-1.413;7
+Saint-Symphorien-le-Valois;49.294;-1.555;7
+Saint-Étienne-du-Vauvray;49.242;1.219;7
+Saint-Vaast-d'Équiqueville;49.817;1.267;6
+La Vacherie;49.131;1.129;5
+Vattetot-sous-Beaumont;49.625;0.447;5
+#FR;Occitanie
+Vauvert;43.694;4.276;108
+Valence;44.108;0.891;50
+Saint-Martin-de-Valgalgues;44.163;4.082;47
+Valras-Plage;43.248;3.290;41
+Varilhes;43.046;1.628;29
+Vailhauquès;43.672;3.718;21
+Valergues;43.668;4.061;19
+Marcillac-Vallon;44.475;2.465;16
+Valady;44.456;2.427;14
+Vallabrègues;43.853;4.627;13
+Valence-d'Albigeois;44.020;2.404;13
+Valros;43.420;3.366;13
+Vayrac;44.953;1.703;13
+Valence-sur-Baïse;43.882;0.381;12
+Vacquiers;43.777;1.481;12
+Valleraugue;44.081;3.642;11
+Saint-Christophe-Vallon;44.471;2.412;11
+Saint-Amans-Valtoret;43.482;2.491;10
+Saint-Paul-et-Valmalle;43.627;3.676;8
+Valentine;43.095;0.704;8
+Vabre;43.693;2.425;8
+Varen;44.158;1.893;8
+Valderiès;44.012;2.232;8
+Saint-Jean-de-Valériscle;44.233;4.142;8
+Valflaunès;43.801;3.872;7
+Vazerac;44.191;1.285;7
+Valdurenque;43.569;2.308;7
+Vaïssac;44.033;1.569;6
+Saint-Étienne-Vallée-Française;44.167;3.841;5
+Sainte-Valière;43.273;2.842;5
+Vailhourles;44.305;1.907;5
+Saint-Étienne-du-Valdonnez;44.456;3.562;5
+#FR;Pays de la Loire
+Vallet;47.161;-1.267;75
+Beaufort-en-Vallée;47.440;-0.217;57
+Varades;47.385;-1.030;35
+Ambrières-les-Vallées;48.402;-0.631;28
+Saint-Cosme-en-Vairais;48.274;0.460;20
+Varennes-sur-Loire;47.239;0.053;20
+Vaas;47.669;0.312;17
+Vauchrétien;47.332;-0.477;15
+La Varenne;47.311;-1.320;15
+Le Mesnil-en-Vallée;47.366;-0.935;14
+Vay;47.555;-1.702;13
+Varrains;47.222;-0.064;12
+Vaiges;48.041;-0.475;11
+Vaudelnay;47.137;-0.204;11
+Vairé;46.603;-1.756;11
+Saint-Rémy-la-Varenne;47.397;-0.315;9
+Torcé-en-Vallée;48.134;0.396;8
+Rouessé-Vassé;48.160;-0.198;8
+Vallon-sur-Gée;47.963;-0.068;7
+Vautorte;48.301;-0.833;6
+#FR;Provence-Alpes-Côte d'Azur
+Valbonne;43.633;6.999;126
+Septèmes-les-Vallons;43.398;5.366;102
+Valréas;44.385;4.991;102
+Marseille Vauban;43.284;5.375;98
+La Valbarelle;43.285;5.454;98
+Vaison-la-Romaine;44.239;5.075;62
+La Valentine;43.298;5.484;32
+La Croix-Valmer;43.208;6.568;30
+Valensole;43.838;5.984;25
+Saint-Vallier-de-Thiey;43.698;6.848;24
+Vacqueyras;44.138;4.983;11
+Varages;43.597;5.960;10
+Valdeblore;44.071;7.172;8
+Vauvenargues;43.555;5.599;8
+Vaufrège;43.249;5.443;8
+Saumane-de-Vaucluse;43.936;5.106;7
+Vallouise;44.846;6.489;7
+Vars;44.598;6.692;7
+Fontaine-de-Vaucluse;43.922;5.127;6
+Val-des-Prés;44.949;6.678;5
+#FR;Île-de-France
+Vaires-sur-Marne;48.876;2.640;125
+Valenton;48.745;2.465;120
+Vaux-le-Pénil;48.528;2.692;118
+Vaucresson;48.841;2.157;87
+Vaujours;48.930;2.571;59
+Vaux-sur-Seine;49.013;1.969;46
+Varennes-sur-Seine;48.373;2.926;35
+Vauhallan;48.734;2.203;22
+Varennes-Jarcy;48.679;2.562;20
+Varreddes;49.003;2.928;20
+Nesles-la-Vallée;49.132;2.171;19
+Valmondois;49.097;2.190;13
+Vaugrigneuse;48.603;2.122;11
+Vayres-sur-Essonne;48.433;2.350;9
+Saint-Rémy-la-Vanne;48.792;3.233;9
+Le Vaudoué;48.357;2.518;8
+Vaudoy-en-Brie;48.689;3.080;7
+Valence-en-Brie;48.443;2.890;7
+Vallangoujard;49.137;2.114;7
+Coulombs-en-Valois;49.067;3.133;6
+Valpuiseaux;48.393;2.304;5
+#GB;England
+Perry Vale;51.436;-0.044;156
+Belle Vale;53.392;-2.860;156
+Valence;51.561;0.134;155
+Castle Vale;52.519;-1.797;100
+Ash Vale;51.264;-0.723;57
+Vauxhall;53.421;-2.990;48
+Anna Valley;51.193;-1.507;29
+Stanford in the Vale;51.640;-1.507;21
+Hope Valley;53.348;-1.745;10
+Cragg vale;53.706;-1.999;6
+Lower Vagg;50.966;-2.672;6
+#GB;Scotland
+High Valleyfield;56.064;-3.599;23
+#GB;Wales
+Ogmore Vale;51.602;-3.542;24
+Valley;53.285;-4.566;24
+Clydach Vale;51.627;-3.480;0
+#GE;Abkhazia
+Varch’a;42.844;41.144;27
+#GE;Imereti
+Vani;42.084;42.512;32
+#GE;Samtskhe-Javakheti
+Vale;41.616;42.881;50
+#GE;Tbilisi
+Vark’etili;41.699;44.882;30
+#GG;
+Vale Parish;49.494;-2.518;96
+#GR;Attica
+Varybóbi;38.127;23.787;20
+Varnávas;38.224;23.923;18
+Vathý;37.764;23.480;15
+#GR;Central Greece
+Vasilikón;38.426;23.672;66
+Vathí;38.405;23.603;50
+Vágia;38.317;23.178;45
+Paralía Vathéos;38.415;23.614;6
+Mikrón Vathí;38.440;23.593;6
+#GR;Central Macedonia
+Vasiliká;40.480;23.137;96
+Vathýlakkos;40.769;22.709;20
+Ágios Vasíleios;40.664;23.114;12
+Valteró;41.179;23.320;11
+Agía Varvára;40.496;22.244;9
+Valtotópi;40.994;23.596;8
+Vamvakófyto;41.179;23.396;8
+Vasiloúdi;40.632;23.190;7
+Vafiochóri;41.010;22.663;6
+Varvára;40.570;23.659;5
+Vamvakiá;41.084;23.346;5
+#GR;Crete
+Agía Varvára;35.137;25.001;42
+Vassilies;35.271;25.138;17
+Vatheianós Kámpos;35.321;25.244;9
+Vaïniá;35.025;25.772;6
+Vámos;35.407;24.201;6
+#GR;Ionian Islands
+Vanáton;37.794;20.852;12
+Valsamáta;38.176;20.584;7
+#GR;North Aegean
+Vathý;37.747;26.983;19
+Vareiá;39.079;26.578;11
+Vatoússa;39.226;26.051;6
+#GR;Peloponnese
+Áyios Vasílios;37.798;22.797;10
+Valýra;37.166;21.982;10
+#GR;South Aegean
+Vári;37.399;24.949;13
+#GR;Thessaly
+Vasilikí;39.640;21.704;14
+Vamvakoú;39.337;22.420;11
+Valtinó;39.549;21.660;8
+Vatsouniá;39.410;21.586;6
+#GR;West Greece
+Vartholomió;37.862;21.206;61
+Várda;38.031;21.365;37
+Ágios Vasíleios;38.315;21.816;29
+Varvásaina;37.671;21.499;10
+Vasilópoulo;38.592;21.089;6
+#GR;West Macedonia
+Varikó;40.540;21.503;5
+#HK;Wan Chai
+Happy Valley;22.269;114.186;132
+#HN;Comayagua Department
+Valle de Ángeles;14.499;-87.640;11
+#HN;Francisco Morazán Department
+Valle de Ángeles;14.158;-87.043;46
+Vallecillo;14.517;-87.400;20
+#HN;Lempira Department
+Valladolid;14.150;-88.733;37
+#HN;Ocotepeque Department
+San Francisco del Valle;14.435;-88.956;98
+#HR;Brod-Posavina
+Brodski Varoš;45.181;17.979;18
+#HR;County of Osijek-Baranja
+Valpovo;45.661;18.419;63
+Vardarac;45.627;18.771;5
+Levanjska Varoš;45.316;18.184;2
+#HR;Istria
+Valbandon;44.919;13.813;17
+Valtura;44.905;13.958;8
+#HR;Karlovac
+Mrežnički Varoš;45.442;15.512;9
+#HR;Lika-Senj
+Dubac-Varsan;44.615;14.816;0
+#HR;Varaždin
+Varaždin Breg;46.232;16.385;17
+Varaždinske Toplice;46.209;16.419;16
+#HU;Baranya
+Vajszló;45.860;17.984;19
+#HU;Borsod-Abaúj-Zemplén
+Varbó;48.163;20.622;10
+Vadna;48.267;20.567;6
+#HU;Budapest
+Újpest városközpont;47.561;19.090;69
+#HU;Bács-Kiskun
+Vaskút;46.108;18.985;36
+Városföld;46.817;19.757;22
+#HU;Fejér
+Vál;47.363;18.679;23
+#HU;Hajdú-Bihar
+Vámospércs;47.533;21.900;55
+#HU;Heves County
+Vámosgyörk;47.684;19.929;18
+#HU;Nógrád
+Varsány;48.039;19.490;15
+Vanyarc;47.826;19.453;11
+#HU;Pest County
+Vácrátót;47.710;19.235;28
+Valkó;47.564;19.513;25
+Vácszentlászló;47.574;19.538;22
+Vasad;47.324;19.404;20
+Vácduka;47.746;19.209;19
+Váchartyán;47.722;19.262;18
+Vámosmikola;47.979;18.783;15
+Vácegres;47.676;19.366;9
+#HU;Szabolcs-Szatmár-Bereg
+Vásárosnamény;48.125;22.313;93
+Vaja;48.006;22.168;38
+#HU;Vas County
+Vasvár;47.049;16.800;46
+#IE;Leinster
+Valleymount;53.104;-6.554;18
+#IN;Andhra Pradesh
+vadlamuru;17.095;82.166;100
+Vaddeswaram;16.447;80.613;63
+#IN;Goa
+Vagator;15.598;73.745;150
+Valpoi;15.532;74.137;85
+Varca;15.232;73.943;54
+#IN;Gujarat
+Vanthli;21.477;70.331;146
+Vānsada;20.758;73.364;141
+Vavol;23.225;72.621;126
+Vāv;24.365;71.512;120
+Vartej;21.739;72.066;114
+Vavdi Bujarg;22.775;73.642;91
+Vareli;21.177;72.951;90
+Valsad INA;20.623;72.971;12
+Vālia;21.571;73.160;11
+#IN;Karnataka
+Vaddu;15.187;76.631;125
+Varamballi;13.364;74.763;68
+#IN;Kerala
+Valayam;11.726;75.649;143
+Vallachira;10.438;76.227;130
+Vadakkumbāgam;10.142;76.417;117
+Vadapādam;10.267;76.267;116
+Valavilcheleri;11.953;75.404;108
+Vadakkumkara;10.304;76.219;104
+Vayilathūr;10.639;76.016;103
+Vatakemuri;10.418;76.154;96
+Vanmēnād;10.557;76.062;84
+Muringur Vadakummuri;10.289;76.339;50
+#IN;Maharashtra
+Vadgaon;20.376;78.113;409
+Vāghāpur;20.395;78.111;127
+Vangani;19.092;73.297;126
+Varsoli;18.666;72.869;110
+Vadghar;18.983;73.104;73
+Varphalia;21.828;74.219;61
+#IN;Mizoram
+North Vanlaiphai;23.132;93.065;36
+#IN;Tamil Nadu
+Valasaravakkam;13.044;80.173;474
+Vadugappatti;10.104;77.573;132
+Valangaiman;10.890;79.393;118
+Valaiyāmpattu;12.693;78.635;101
+Vaittilingapuram;9.475;77.610;95
+Vadakkankulam;8.259;77.608;92
+Vālavandānkottai;10.761;78.837;92
+Vavarai;8.292;77.162;84
+Vallālappatti;10.058;78.287;83
+Varadarājampettai;11.355;79.419;83
+Vaithīsvarankoil;11.196;79.707;77
+Vālāntaravai;9.339;78.887;75
+Vanavasi;11.750;77.880;71
+Vanganūr;13.183;79.455;66
+Valathoor;12.887;78.846;55
+Vānāpādi;12.962;79.328;53
+Vadi;9.472;77.876;49
+#IN;Telangana
+Vativellupalli;16.248;78.798;45
+#IR;Ardabil Province
+Pareh Vānlū;39.623;47.793;7
+Vargeh Sarān;38.175;47.991;7
+#IR;Bushehr
+Vaḩdattīyeh;29.484;51.231;112
+#IR;Chaharmahal and Bakhtiari
+Vardanjān;32.474;50.768;45
+Vānān;32.350;50.629;28
+#IR;East Azerbaijan
+Varazqān;38.675;46.112;53
+Vāyqān;38.129;45.713;47
+Varjavī;37.335;46.241;30
+Vānlūjeq;38.451;45.527;13
+Varzeqān;37.672;47.402;10
+Varnakesh;37.656;47.449;9
+Sheykh Valī;38.229;45.411;8
+#IR;Fars
+Vālāshāhr;29.287;51.943;60
+Varāvī;27.466;53.054;46
+Vazīrābād;29.537;52.622;30
+Valī‘aşr;29.259;52.669;13
+#IR;Gilan Province
+Vājārgāh;37.039;50.406;45
+#IR;Golestan
+Vāleshābād;36.862;54.626;12
+#IR;Hamadan Province
+Varāyneh;34.079;48.405;17
+Varqestān;35.396;49.010;10
+Vartāqmīsh;35.570;48.629;8
+Vasaj;34.320;48.225;8
+#IR;Ilam Province
+Shahrak-e Valī‘aşr;33.343;46.993;9
+Varī-ye Kalak;33.383;46.470;7
+#IR;Isfahan
+Varzaneh;33.542;50.501;127
+Vanak;31.527;51.326;17
+#IR;Kurdistan Province
+Varmahang;34.795;46.886;11
+#IR;Lorestan Province
+Vasīān;33.491;48.049;18
+#IR;Markazi
+Vafs;34.848;49.383;16
+Varcheh;33.783;49.928;8
+#IR;Māzandarān
+Valīābād;36.783;50.940;35
+Vanūsh;36.560;51.861;27
+Valūjā;36.783;53.180;19
+Sang-e Vāres̄;36.667;51.328;10
+Varkā Deh;36.528;52.245;10
+Sīāh Varz;36.748;50.867;9
+Vāskas;36.589;52.471;9
+Vāḩed;36.539;51.177;7
+Valīsdeh;36.461;52.272;7
+Varmatān;36.495;52.565;5
+Vāzeyak;36.585;52.366;5
+#IR;Qazvin Province
+Valīābād;35.806;50.043;9
+Varas;36.302;50.277;7
+#IR;Tehran
+Valīābād;35.573;51.341;37
+Vādān;35.595;52.145;13
+Ā’īneh Varzān;35.662;52.207;12
+Vardīj;35.812;51.176;8
+#IR;West Azerbaijan
+Vār;38.530;44.808;48
+#IT;Abruzzo
+Marina di Vasto;42.094;14.727;25
+San Valentino in Abruzzo Citeriore;42.233;13.986;10
+Val Vomano;42.608;13.757;9
+Valle San Giovanni;42.621;13.618;8
+Colle Santa Maria-Varano;42.705;13.721;6
+Santa Maria a Valle;42.593;14.079;6
+San Vincenzo Valle Roveto Superiore;41.833;13.524;6
+Vallemare;42.352;14.104;5
+Vacri;42.298;14.229;3
+Valle Castellana;42.736;13.497;3
+San Vincenzo Valle Roveto;41.845;13.536;2
+Vallecupa;42.254;13.575;0
+#IT;Aosta Valley
+Valtournenche;45.876;7.624;22
+Variney Chez Roncoz;45.769;7.311;5
+Valpelline;45.825;7.325;4
+Valsavarenche;45.592;7.210;2
+Valgrisenche;45.630;7.064;0
+#IT;Apulia
+Cagnano Varano;41.828;15.772;73
+Celenza Valfortore;41.560;14.979;17
+Castelluccio Valmaggiore;41.343;15.199;13
+Roseto Valfortore;41.375;15.098;11
+#IT;Basilicate
+Vaglio Basilicata;40.666;15.914;15
+Valsinni;40.171;16.444;14
+#IT;Calabria
+San Lorenzo del Vallo;39.667;16.299;24
+Varapodio;38.316;15.983;22
+Vallefiorita;38.776;16.461;18
+Vadue;39.281;16.229;13
+Vazzano;38.633;16.248;11
+Vaccarizzo Albanese;39.585;16.433;10
+Scaro-Reggio-Scornavacca-Vardano;39.228;16.061;6
+Vasì;38.337;16.448;5
+Vallegianno;39.199;16.305;5
+Vallelonga;38.647;16.297;5
+#IT;Campania
+Giffoni Valle Piana;40.718;14.942;110
+San Valentino Torio;40.791;14.603;93
+Vallo della Lucania;40.228;15.266;69
+Vairano-Patenora;41.337;14.131;30
+San Martino Valle Caudina;41.028;14.664;26
+Valle di Maddaloni;41.079;14.418;22
+Vallata;41.040;15.254;18
+Salitto-Valle;40.674;15.022;16
+Pago del Vallo di Lauro;40.897;14.608;15
+Rettifilo-Vannullo;40.451;15.028;14
+Valle Agricola;41.425;14.256;10
+Varco Notar Ercole;40.347;15.597;9
+Valva;40.739;15.268;8
+Vallesaccarda;41.063;15.252;6
+Fontana Vaglio;40.416;15.489;5
+Valle dell'Angelo;40.344;15.368;3
+#IT;Emilia-Romagna
+Borgonovo Valtidone;45.014;9.443;58
+Vado;44.317;11.259;20
+Casola Valsenio;44.224;11.625;18
+Varano De' Melegari;44.688;10.011;14
+Vallalta;44.943;11.007;6
+Varsi;44.663;9.849;5
+Stazione Valmozzola;44.579;9.943;1
+#IT;Friuli Venezia Giulia
+Montereale Valcellina;46.151;12.648;35
+San Valentino;45.790;13.412;33
+Valvasone;45.993;12.867;18
+Vajont;46.145;12.696;17
+Variano;46.027;13.114;9
+Camporosso in Valcanale;46.510;13.539;8
+Varmo;45.886;12.990;7
+Valeriano;46.167;12.922;6
+#IT;Lazio
+Valmontone;41.773;12.919;130
+Valle Martella;41.878;12.747;44
+Vasanello;42.415;12.348;39
+Valcanneto;41.951;12.157;38
+Valentano;42.564;11.827;28
+Vallerano;42.383;12.261;25
+Vallecorsa;41.444;13.406;24
+Valle Santa;41.945;12.320;18
+Camilleri-Vallelata;41.598;12.617;11
+Valvori;41.564;13.889;7
+Valle Bernardo;41.389;13.440;6
+Vallemaio;41.366;13.808;4
+Vallerotonda;41.551;13.914;4
+Vallepietra;41.926;13.231;3
+Vallinfreda;42.085;12.996;2
+Vacone;42.381;12.645;1
+Varco Sabino;42.240;13.021;1
+#IT;Liguria
+Varazze;44.364;8.596;115
+Vado Ligure;44.269;8.434;80
+Vallecrosia;43.787;7.639;60
+Vado Centro;44.269;8.432;53
+Valleggia;44.281;8.430;31
+Valle di Vado;44.262;8.414;14
+Piano di Valeriano-Bottagna;44.152;9.874;9
+Vallebona;43.812;7.665;8
+Borghetto di Vara;44.224;9.721;6
+Varigotti;44.182;8.395;6
+Valzemola;44.364;8.174;5
+Varese Ligure;44.377;9.594;5
+Vasia;43.933;7.954;2
+Rocchetta di Vara;44.251;9.758;1
+#IT;Lombardy
+Varedo;45.598;9.163;128
+Valmadrera-Caserta;45.846;9.358;116
+Vaprio d'Adda;45.576;9.524;79
+Vanzago;45.526;8.991;73
+Vanzaghello;45.580;8.782;53
+Cosio Valtellino;46.135;9.552;51
+Caronno Varesino;45.736;8.832;49
+Vailate;45.462;9.603;44
+Rogoredo-Valaperta-Rimoldo;45.677;9.333;43
+Locate Varesino;45.690;8.930;41
+Vaiano Cremasco;45.371;9.588;38
+Berbenno di Valtellina;46.166;9.747;34
+Valdisotto;46.434;10.357;32
+Valgreghentino;45.779;9.413;31
+Valmorea;45.815;8.931;25
+Valbrona;45.877;9.299;25
+Varano Borghi;45.774;8.704;24
+Porto Valtravaglia;45.961;8.681;23
+Varzi;44.823;9.198;23
+Chiesa in Valmalenco;46.267;9.849;22
+Valle Lomellina;45.151;8.670;21
+Montagna in Valtellina;46.178;9.903;20
+Ponte in Valtellina;46.175;9.978;17
+Casaletto Vaprio;45.408;9.629;17
+Valera Fratta;45.257;9.336;16
+Valganna;45.902;8.823;15
+Vall'Alta;45.761;9.826;14
+Vallio Terme;45.610;10.397;11
+Val Masino;46.215;9.638;10
+Varenna;46.011;9.285;8
+Mazzo di Valtellina;46.257;10.255;7
+Santo Stefano in Vairano;45.378;9.676;7
+Cascina Valle-Stazione di Carimate;45.695;9.111;7
+Bedero Valcuvia;45.911;8.796;7
+Valtrighe;45.696;9.537;7
+Crosio della Valle;45.760;8.770;6
+Ferrera di Varese;45.933;8.789;6
+Vallescuropasso-Località Stefano;45.052;9.245;6
+Valle;46.069;10.430;6
+Andalo Valtellino;46.136;9.474;6
+Rancio Valcuvia;45.916;8.772;5
+Faedo Valtellino;46.153;9.906;5
+Costa Valle Imagna;45.803;9.504;5
+Cassina Valsassina;45.932;9.479;5
+Cassano Valcuvia;45.932;8.768;4
+Valle Salimbene;45.172;9.234;4
+Vassena;45.930;9.284;4
+Brissago-Valtravaglia;45.949;8.746;3
+Valgoglio;45.975;9.914;3
+Montegrino Valtravaglia;45.974;8.767;3
+Valvestino;45.761;10.595;3
+Crandola Valsassina;46.023;9.379;3
+Valnegra;45.949;9.689;2
+Fuipiano Valle Imagna;45.854;9.528;2
+Valeggio;45.151;8.861;2
+Val Rezzo;46.073;9.112;2
+Valleve;46.028;9.744;1
+Valtorta;45.977;9.535;1
+#IT;Molise
+San Pietro in Valle;41.604;14.482;7
+Macchia Valfortore;41.595;14.912;6
+Vastogirardi;41.775;14.258;5
+#IT;Piedmont
+Vallette;45.105;7.641;396
+Vanchiglia;45.071;7.704;292
+Vanchiglietta;45.074;7.718;183
+Varallo;45.814;8.258;54
+Varallo Pombia;45.668;8.629;45
+Val della Torre;45.155;7.445;35
+Valperga;45.370;7.661;25
+Valle Mosso;45.631;8.148;21
+Valdengo;45.567;8.138;20
+Bene Vagienna;44.543;7.827;20
+Varzo;46.207;8.253;18
+Valfenera;44.902;7.964;15
+Vaie;45.102;7.289;14
+Valmadonna;44.974;8.611;14
+Valle San Bartolomeo;44.950;8.640;13
+Valstrona;45.908;8.343;13
+Valduggia;45.727;8.327;13
+Monastero di Vasco;44.340;7.823;12
+Vaccheria;44.727;8.043;11
+Vaprio D'Agogna;45.603;8.554;9
+Vauda Canavese Superiore;45.279;7.619;9
+Valgioie;45.064;7.349;8
+Vallo Torinese;45.224;7.496;7
+Valmacca;45.101;8.584;7
+Varisella;45.208;7.484;7
+Valle Cerrina;45.115;8.212;6
+Vallo;45.267;7.879;5
+Valdieri;44.278;7.398;5
+Pecetto di Valenza;44.989;8.670;5
+Valgrana;44.412;7.381;4
+Alagna Valsesia;45.852;7.938;3
+Vallanzengo;45.603;8.150;2
+Vanzone;45.978;8.108;2
+Valentino;45.156;8.094;2
+Valloriate;44.338;7.374;2
+Vaglio Serra;44.796;8.339;2
+Riva Valdobbia;45.831;7.957;1
+Valle San Nicolao;45.607;8.141;1
+Pezzolo Valle Uzzone;44.539;8.194;1
+Valprato Soana;45.522;7.549;0
+Valmala;44.544;7.346;0
+#IT;Sardinia
+Valledoria;40.929;8.823;37
+Vallermosa;39.364;8.796;16
+#IT;Sicily
+Valguarnera Caropepe;37.495;14.390;75
+Valderice;38.040;12.615;68
+Valverde;37.577;15.124;49
+Valledolmo;37.747;13.828;37
+Vallelunga Pratameno;37.682;13.832;35
+Vampolieri;37.574;15.160;15
+Vampolieri l;37.569;15.152;11
+Vaccarizzo-Delfino;37.373;15.081;9
+Roccella Valdemone;37.933;15.010;7
+Valdina;38.194;15.370;4
+#IT;The Marches
+Sant'Angelo in Vado;43.665;12.418;36
+Pianello Vallesina;43.488;13.162;22
+Valdaso;43.096;13.832;8
+Varano;43.570;13.546;6
+Vallone;43.680;13.188;6
+Vagli;43.260;13.635;6
+Valle e Castello;43.037;13.087;1
+#IT;Trentino-Alto Adige
+Pergine Valsugana;46.064;11.238;115
+Borgo Valsugana;46.051;11.458;66
+Valle Aurina - Ahrntal;46.996;11.980;55
+Vandoies - Vintl;46.815;11.721;31
+Valle di Casies - Gsies;46.768;12.179;21
+Varna;46.739;11.637;18
+Vigolo Vattaro;46.005;11.198;18
+Valdaora di Mezzo;46.760;12.030;17
+Santa Cristina Valgardena;46.563;11.732;15
+Vallarsa;45.783;11.118;14
+La Valle - Wengen;46.658;11.924;12
+Vattaro;45.994;11.218;9
+Santa Valburga;46.550;11.000;8
+Varena;46.306;11.458;8
+Vandoies di Sotto;46.816;11.722;8
+Valdaora di Sotto;46.768;12.018;8
+Vallarga;46.843;11.727;7
+San Valentino alla Muta;46.764;10.534;6
+Valfloriana;46.250;11.343;6
+Vandoies di Sopra;46.815;11.745;5
+Valda;46.207;11.265;2
+Ronchi Valsugana;46.068;11.435;1
+Vadena;46.414;11.305;0
+#IT;Tuscany
+Figline Valdarno;43.620;11.472;133
+Vaiano;43.968;11.124;82
+Vada;43.353;10.456;35
+Valenzatico;43.867;10.965;19
+San Giustino Valdarno;43.553;11.705;15
+Valdottavo;43.942;10.481;12
+Val di Cava;43.638;10.649;11
+Vacchereccia;43.561;11.501;10
+Vaglia;43.911;11.280;9
+Pergine Valdarno;43.470;11.686;6
+Fabbriche di Vallico;43.998;10.428;2
+#IT;Umbria
+Valfabbrica;43.158;12.602;15
+Palazzo Mancinelli-Vaccara;43.259;12.763;7
+Valtopina;43.057;12.753;7
+Santa Maria in Valle;42.893;12.750;6
+San Biagio della Valle;43.021;12.288;6
+Castiglione della Valle;43.020;12.251;5
+#IT;Veneto
+Sant'Ambrogio di Valpolicella;45.521;10.836;104
+Valeggio sul Mincio;45.353;10.736;86
+Valdobbiadene;45.897;11.982;63
+Vazzola;45.835;12.409;53
+Vago;45.420;11.130;40
+Vallese;45.328;11.086;31
+Vallà;45.707;11.933;24
+Varago;45.737;12.311;24
+Valle di Cadore;46.418;12.334;14
+Vallonga;45.272;12.079;13
+Valgatara;45.535;10.912;12
+Cison di Valmarino;45.967;12.143;12
+Valli;45.223;12.190;11
+Vacil;45.710;12.309;10
+Valstagna;45.851;11.666;10
+Valli del Pasubio;45.740;11.264;9
+La Valle Agordina;46.282;12.068;9
+Valmareno;45.967;12.130;9
+Vascon;45.722;12.292;9
+Vaccarino;45.508;11.826;8
+Valsanzibio;45.294;11.723;8
+Valliera;45.061;12.016;7
+Valproto;45.558;11.647;7
+Vallada Agordina;46.364;11.934;6
+Valle;45.586;11.412;6
+Valrovina;45.787;11.689;5
+San Pietro Valdastico;45.887;11.362;5
+Vas;45.938;11.936;5
+Marano di Valpolicella;45.556;10.916;3
+#JM;Saint Catherine Parish
+Lluidas Vale;18.128;-77.149;32
+#KH;Siem Reap
+Varin;13.869;103.830;17
+Varin;13.793;103.761;0
+#KM;Anjouan
+Vassy;-12.232;44.343;9
+#KM;Grande Comore
+Vanadjou;-11.607;43.276;18
+Vanambouani;-11.611;43.253;17
+#KY;
+Lower Valley;19.280;-81.284;101
+#LA;Attapu
+Ban Vangtat-Kang;15.041;107.394;5
+#LA;Xaisomboun
+Ban Vangluang;18.572;103.035;21
+Ban Vang-An;18.937;103.682;6
+#LA;Xiagnabouli
+Ban Vanghin;19.340;101.765;13
+Ban Vangthoum;18.248;101.353;13
+Ban Vanghoua;19.342;101.612;9
+#LT;Alytus
+Varėna;54.215;24.575;79
+Senoji Varėna;54.250;24.551;11
+#LT;Panevėžys
+Vabalninkas;55.982;24.748;9
+#LT;Telsiai
+Varniai;55.744;22.373;10
+#LV;Ropaži Municipality
+Vangaži;57.094;24.545;32
+#LV;South Kurzeme Municipality
+Vaiņode;56.418;21.854;0
+#LV;Talsu novads
+Valdemārpils;57.371;22.592;11
+#LV;Valka
+Valka;57.775;26.010;46
+#LV;Varakļāni Municipality
+Varakļāni;56.608;26.754;16
+#MD;Anenii Noi
+Varniţa;46.866;29.466;40
+#MD;Cahul
+Vadul lui Isac;45.763;28.171;30
+Văleni;45.632;28.176;20
+#MD;Chișinău Municipality
+Vadul lui Vodă;47.090;29.076;43
+Vatra;47.075;28.737;34
+#MD;Orhei
+Vatici;47.340;28.624;6
+#MK;Kavadarci
+Vataša;41.417;22.019;28
+#MK;Lipkovo
+Vaksince;42.206;21.663;21
+#MK;Valandovo
+Valandovo;41.318;22.563;38
+#MK;Vasilevo
+Vasilevo;41.474;22.645;124
+#MQ;Martinique
+Le Vauclin;14.545;-60.838;78
+#MR;Hodh Ech Chargi
+Vassala;15.557;-5.516;110
+#MU;Grand Port
+Beau Vallon;-20.423;57.704;70
+#MU;Rivière du Rempart
+The Vale;-20.030;57.602;37
+#MV;Gaafu Dhaalu Atoll
+Vaadhoo;0.227;73.273;15
+#MX;Aguascalientes
+Valle Huejúcar (Fraccionamiento Popular) [Fraccionamiento];21.831;-102.750;20
+Valladolid;22.021;-102.315;14
+Valle de Aguascalientes;21.974;-102.264;10
+CERESO (Para Varones y Mujeres);21.881;-102.367;9
+El Valle de las Delicias;22.316;-102.219;8
+Los Vázquez;21.975;-102.330;6
+#MX;Baja California
+Los Valles;32.392;-116.955;31
+Ejido General Leandro Valle;30.622;-115.966;12
+Fraccionamiento del Valle;31.911;-116.261;11
+Valle Bonito;32.426;-116.883;6
+Genaro Vázquez Sección Tres;32.438;-116.976;5
+#MX;Baja California Sur
+Valle Santo Domingo;25.490;-111.920;7
+#MX;Chiapas
+Amatenango del Valle;16.527;-92.435;47
+Nuevo Milenio Valdivia;15.503;-92.949;18
+Miguel Alemán Valdez (Jericó);15.542;-93.017;8
+Gabino Vázquez San Sebastián;16.351;-91.937;8
+#MX;Chihuahua
+Valentín Gómez Farías;29.358;-107.739;53
+Valle de Ignacio Allende;26.935;-105.394;42
+Las Varas;28.154;-105.342;24
+Valle de Zaragoza;27.451;-105.808;22
+Las Varas (Estación Babícora);29.481;-108.026;14
+Colonia el Valle;30.099;-107.335;5
+Valle del Rosario;27.319;-106.295;3
+#MX;Coahuila
+San Juan de la Vaquería;25.254;-101.217;11
+Gabino Vázquez (San Luis);25.483;-103.065;10
+Valle Dorado;27.647;-101.272;8
+#MX;Durango
+Doctor Castillo del Valle;25.006;-104.942;7
+Valle de Eureka;25.818;-103.397;7
+Valle Florido;23.843;-104.495;5
+#MX;Guanajuato
+Valtierrilla;20.532;-101.129;127
+Valencianita;20.747;-101.302;28
+Valencia de Cerro Gordo;20.601;-101.082;16
+El Varal;20.349;-101.603;11
+Vaquerías;21.156;-101.395;10
+Labor de Valtierra;20.486;-101.253;9
+San Antonio del Varal;20.923;-100.573;9
+Nuevo Valle de Moreno;21.212;-101.425;9
+Puerto de Valle;20.489;-101.135;9
+Valencia de Fuentes;20.444;-100.966;8
+Vagui;21.162;-100.341;6
+El Varal (La Merced);21.194;-100.443;5
+#MX;Guerrero
+Vallecitos de Zaragoza;17.920;-101.324;20
+Valle Luz;18.129;-100.340;15
+Valle del Río;16.977;-99.936;14
+Colonia Miguel Alemán Valdez;16.535;-98.527;7
+Valle Galeana (El Tamarindo);18.130;-100.239;6
+Puerto del Varal;17.708;-99.948;5
+#MX;Hidalgo
+Valle Verde;20.401;-98.196;7
+#MX;Jalisco
+Santa Cruz del Valle;20.533;-103.433;146
+Real del Valle (El Paraíso) [Fraccionamiento];20.546;-103.370;139
+Valle Dorado Inn;20.524;-103.362;100
+Valle de Guadalupe;21.011;-102.617;45
+Santa María del Valle;20.879;-102.380;41
+Valle de Juárez;19.932;-102.944;40
+Zapotitlán de Vadillo;19.549;-103.811;35
+San Antonio de los Vázquez;20.817;-103.146;17
+Valle de los Girasoles [Fraccionamiento];20.427;-103.199;15
+Banus Vallarta (Verde Vallarta);20.716;-105.223;13
+Paseos del Valle [Fraccionamiento];20.522;-103.333;11
+Vaquerías;21.768;-101.654;11
+Rinconada de los Vázquez [Fraccionamiento];20.713;-102.372;8
+San José del Valle;20.469;-102.592;7
+Nuevo Valle (Ex-Hacienda del Valle);20.471;-102.588;7
+El Vado;20.609;-103.157;5
+#MX;Mexico City
+Colonia del Valle;19.386;-99.162;2500
+#MX;Michoacán
+Fraccionamiento Misión del Valle;19.766;-101.122;87
+Santa Clara de Valladares;19.639;-102.491;69
+Valle Verde;19.473;-100.355;16
+Tirimácuaro (Valanciana);20.106;-101.908;9
+El Valenciano;20.149;-102.457;9
+Tinaja de Vargas;20.208;-102.295;7
+Valle de Guadalupe;19.910;-102.138;6
+Colonia José Vasconcelos;19.761;-101.109;6
+#MX;Morelos
+Jonacatepec de Leandro Valle;18.681;-98.804;81
+Valle de Vázquez;18.530;-99.069;11
+Lorenzo Vázquez (Santa Cruz);18.574;-99.073;8
+Valle de Morelos;18.734;-98.968;5
+#MX;México
+Fraccionamiento Rinconada del Valle;19.411;-99.574;26
+Vare Chiquichuca;19.357;-100.196;17
+Colonia Rincón Villa del Valle;19.210;-100.119;11
+Dolores Vaquerías;19.412;-100.047;10
+El Valerio;19.653;-100.101;8
+Fraccionamiento Valle del Nevado;19.185;-99.554;6
+#MX;Nayarit
+Las Varas;21.180;-105.136;144
+Valle de Banderas;20.807;-105.248;77
+Nuevo Vallarta;20.702;-105.294;13
+Vado de San Pedro;21.947;-105.180;10
+Valle Morelos;21.841;-105.282;10
+Valle Lerma;21.812;-105.103;9
+Valle Verde;21.120;-104.621;7
+Vado del Cora (Estación Pani);21.737;-105.006;6
+#MX;Nuevo León
+Valle de Lincoln;25.793;-100.478;58
+Valle de Vaquerías;25.633;-100.147;29
+Valle de Juárez;25.638;-100.158;11
+Valle de San Felipe;25.814;-100.636;8
+Vallecillo;26.661;-99.987;6
+San Cayetano de Vacas;23.946;-100.433;5
+#MX;Oaxaca
+San Juan Bautista Valle Nacional;17.775;-96.304;55
+Teotitlán del Valle;17.030;-96.520;44
+San Miguel del Valle;17.021;-96.417;28
+Tataltepec de Valdés;16.306;-97.546;23
+Santa Ana del Valle;16.995;-96.471;20
+Fraccionamiento Real del Valle;16.933;-96.768;18
+Valdeflores;16.766;-96.824;11
+Valerio Trujano;17.773;-96.980;9
+Fraccionamiento Rancho Valle del Lago;16.974;-96.504;6
+Jalapa del Valle;17.068;-96.878;6
+#MX;Puebla
+Tulcingo de Valle;18.044;-98.441;52
+Pahuatlán de Valle;20.278;-98.150;35
+Santa Inés Varela la Luz;19.155;-97.389;11
+San Juan Vallarta;18.733;-98.501;8
+Colonia Morelos (Pie de Vaca);18.596;-97.916;7
+Reyes de Vallarta;20.107;-97.532;6
+#MX;Querétaro
+La Valla;20.496;-100.028;56
+Laguna de Vaquerías;20.354;-100.135;13
+Valle Dorado Dos Mil;20.529;-100.471;9
+Vaquerías;20.358;-100.120;8
+Valle de Guadalupe;21.373;-99.200;8
+Valle de los Pinos;20.518;-100.462;6
+Valle Verde;21.514;-99.172;6
+El Varal;20.113;-100.188;6
+#MX;Quintana Roo
+Vallehermoso;19.185;-88.524;5
+#MX;San Luis Potosí
+Vanegas;23.885;-100.951;27
+Zaragoza (La Vaca);24.041;-101.056;6
+#MX;Sinaloa
+El Varal (San Sebastián Número Uno);25.643;-108.425;27
+Heriberto Valdez Romero (El Guayabo);25.941;-109.137;21
+Miguel Valdez Quintero (El Corazón);24.494;-107.318;15
+Vallejo (Porvenir Vallejo);25.883;-109.074;11
+Ejido Gregorio Vázquez Moreno (San Joachín);22.966;-106.136;9
+El Vainillo;23.206;-106.261;8
+Licenciado Alfredo Valdez Montoya;24.703;-107.822;7
+Valle Escondido;24.520;-107.256;5
+#MX;Sonora
+Francisco Miguel Cárdenas Valdez (Mascareñas);31.275;-110.794;5
+#MX;Tamaulipas
+Valadeces;26.233;-98.676;20
+Vamos Tamaulipas;25.987;-98.222;18
+Garza Valdez;24.518;-99.387;5
+#MX;Tlaxcala
+Colonia el Valle;19.358;-97.869;7
+#MX;Veracruz
+Abasolo del Valle;17.783;-95.546;37
+Fraccionamiento Valle Dorado;18.869;-97.122;32
+Vargas;19.227;-96.320;25
+San Juan de los Reyes (Luis Valenzuela);18.518;-95.449;16
+San Juan Seco de Valencia;18.309;-95.155;12
+Paso de Valencia;20.271;-97.335;12
+Cirilo Vázquez Lagunes;17.987;-94.918;9
+Gonzalo Vázquez Vela;19.057;-97.052;9
+Nueva Vaquería;19.094;-97.212;7
+Condado del Valle Dorado (Segunda Sección);19.221;-96.212;7
+Mata de Varas;19.019;-96.671;7
+Vaquería;19.317;-96.955;7
+Rafael Valenzuela;20.406;-97.128;7
+Valsequíllo;20.176;-97.231;7
+Carmona y Valle;21.360;-97.795;6
+Vara Alta;20.996;-97.675;6
+Valle Alto;19.127;-96.220;6
+Río Vasco;19.763;-97.120;5
+#MX;Zacatecas
+Valparaíso;22.771;-103.570;129
+Presa de Valenzuela;22.348;-101.673;7
+#MY;Pahang
+Blue Valley;4.583;101.414;13
+#NC;South Province
+Vallée des Colons;-22.277;166.458;89
+Anse-Vata;-22.300;166.443;37
+Val Plaisance;-22.300;166.455;36
+Vallée du Génie;-22.271;166.441;27
+Vallée du Tir;-22.261;166.447;22
+Vao;-22.666;167.496;19
+#NG;Benue State
+Vandeikya;6.785;9.068;0
+#NI;Managua Department
+Valle San Francisco;12.525;-86.289;22
+#NL;Drenthe
+Valthermond;52.882;6.963;34
+Valthe;52.846;6.894;11
+#NL;Gelderland
+Vaassen;52.286;5.967;127
+Varsseveld;51.943;6.458;54
+Valendries;51.807;5.734;20
+Valburg;51.912;5.790;17
+Varik;51.823;5.371;9
+#NL;Groningen
+Van Starkenborgh;53.239;6.575;9
+#NL;Limburg
+Vaals;50.771;6.018;70
+Valkenburg;50.865;5.832;34
+Vaesrade;50.929;5.907;10
+#NL;North Brabant
+Vaartbroek;51.480;5.498;52
+#NL;North Holland
+Valkeveen;52.301;5.197;6
+#NL;South Holland
+Valkenburg;52.180;4.432;39
+#NO;Agder
+Vanse;58.098;6.692;20
+Valle;59.213;7.536;3
+#NO;Finnmark
+Vadsø;70.073;29.749;47
+Vardø;70.370;31.111;19
+#NO;Innlandet
+Vang;61.125;8.573;16
+Vågåmo;61.875;9.097;15
+Våler;60.671;11.835;11
+#NO;Møre og Romsdal
+Vatne;62.558;6.617;24
+Valderøy;62.501;6.135;0
+#NO;Nordland
+Vågaholmen;66.714;13.287;0
+#NO;Rogaland
+Varhaug;58.618;5.657;33
+#NO;Vestland
+Vaksdal;60.477;5.741;9
+Valvatna;59.767;5.417;6
+Våge;60.043;5.523;5
+#NZ;Auckland
+Oteha Valley;-36.720;174.718;58
+Wairau Valley;-36.772;174.741;40
+#NZ;Canterbury
+Heathcote Valley;-43.578;172.712;24
+#NZ;Marlborough
+Wairau Valley;-41.567;173.533;22
+#NZ;Nelson Region
+Washington Valley;-41.271;173.270;31
+#NZ;Otago
+North East Valley;-45.850;170.533;98
+#NZ;Wellington Region
+Stokes Valley;-41.178;174.980;108
+Aro Valley;-41.294;174.761;40
+#PA;Bocas del Toro Province
+Valle de Riscó;9.231;-82.430;12
+#PA;Chiriquí Province
+San Valentín;8.367;-82.780;8
+Valle de Las Minas;8.664;-82.222;0
+#PA;Coclé
+Vaquilla;8.696;-80.198;10
+#PA;Colón
+El Valle de La Unión;9.238;-79.660;11
+#PA;Los Santos Province
+Vallerriquito;7.622;-80.317;2
+Valle Rico;7.620;-80.351;2
+#PA;Panamá
+Gonzalo Vásquez;8.420;-78.452;0
+#PA;Veraguas Province
+Los Valles;8.446;-81.197;0
+#PE;Huánuco Department
+Santa María del Valle;-9.863;-76.169;0
+#PE;La Libertad
+Vaquería;-7.756;-77.971;6
+#PE;Lambayeque
+Valle Nuevo;-6.581;-79.916;5
+#PE;Loreto
+Varillal;-3.881;-73.344;8
+Soplín Vargas;-0.373;-74.676;5
+#PE;Tumbes
+Vaquería;-3.706;-80.452;6
+#PF;Austral Islands
+Vaitoare;-16.676;-151.457;59
+#PF;Leeward Islands
+Vaitape;-16.507;-151.749;49
+Vaiaau;-16.860;-151.480;8
+#PF;Îles du Vent
+Vairao;-17.783;-149.283;24
+#PG;Sandaun Province
+Vanimo;-2.684;141.302;112
+#PH;Central Luzon
+Vargas;15.593;120.487;28
+#PH;Central Visayas
+Vallehermoso;10.335;123.326;102
+Valencia;10.136;123.613;50
+Valencia;9.772;123.367;35
+Valencia;9.610;124.208;24
+Valle Hermoso;9.794;124.237;21
+Valencia;9.281;123.246;0
+#PH;Eastern Visayas
+Valencia;11.109;124.573;38
+#PH;Western Visayas
+Valderrama;11.406;122.084;43
+Nueva Valencia;10.511;122.531;27
+East Valencia;10.668;122.710;24
+Valladolid;10.462;122.825;0
+#PR;Salinas
+Vázquez;18.066;-66.239;23
+#PT;Aveiro
+Vale de Cambra;40.850;-8.394;76
+Válega;40.836;-8.581;70
+Valongo;40.617;-8.450;51
+Vagos;40.556;-8.682;45
+#PT;Braga
+Várzea;41.515;-8.584;19
+#PT;Castelo Branco
+Vales do Rio;40.202;-7.545;7
+#PT;Leiria
+Valado de Frades;39.584;-9.023;31
+#PT;Lisbon
+Vale do Paraíso;39.115;-8.886;10
+#PT;Portalegre
+Vale da Amoreira;39.070;-7.698;108
+#PT;Porto
+Valbom;41.129;-8.562;144
+Valadares;41.147;-7.981;93
+Vairão;41.333;-8.667;26
+#PT;Santarém
+Vale de Santarém;39.191;-8.727;29
+Vale de Figueira;39.306;-8.629;20
+#PT;Viana do Castelo
+Valenza;42.024;-8.635;142
+Valença;42.031;-8.646;0
+#PT;Vila Real
+Valpaços;41.607;-7.311;46
+#PY;Concepción
+Puerto Vallemí;-22.158;-57.951;53
+#PY;Cordillera Department
+Valenzuela;-25.594;-56.871;6
+#RO;Alba County
+Valea Lungă Alba Romania;46.126;24.045;19
+Vadu Moţilor;46.400;22.967;15
+Poiana Vadului;46.400;22.883;13
+Valea Lupșii;46.381;23.228;7
+Valea Vințului;46.018;23.456;5
+Valea Mică;46.079;23.278;5
+#RO;Arad County
+Vârfurile;46.317;22.517;32
+Vărădia de Mureş;46.017;22.150;21
+Vânători;46.625;21.673;12
+Vărșand;46.618;21.345;9
+#RO;Arges
+Valea Mare-Podgoria;44.885;24.906;31
+Valea Danului;45.183;24.650;31
+Valea Iaşului;45.183;24.717;28
+Valea Caselor;45.350;25.167;25
+Valea Mare Pravăț;45.292;25.093;19
+Valea Popii;45.093;25.022;11
+Văleni-Podgoria;44.858;24.989;11
+Mozăcenii-Vale;44.400;24.800;10
+Valea Stânii;44.987;24.965;10
+Valea Nandrii;45.018;24.882;9
+Valea Mănăstirii;45.026;25.012;8
+Păduroiu din Vale;44.783;24.699;8
+Valea Siliștii;45.190;24.907;8
+Valea Ursului;44.889;24.771;8
+Valea Corbului;44.911;25.035;8
+Valea Bădenilor;45.263;25.194;7
+Văleni;45.263;24.537;7
+Valea lui Enache;45.083;24.645;7
+Valea Mare-Bratia;45.073;24.951;7
+Văcarea;45.113;25.049;7
+Valea Brazilor;45.053;24.682;7
+Valea Pechii;45.191;25.013;6
+Valea Cetățuia;45.217;25.205;6
+Valea Popii;44.867;25.087;5
+#RO;Bacău County
+Gura Văii;46.333;26.733;61
+Livezi-Vale;46.417;26.733;53
+Valea Seacă;46.243;27.046;28
+Valea Seacă;46.465;26.881;24
+Valea lui Ion;46.703;26.625;15
+Valea Arinilor;46.498;26.509;13
+Vâlcele;46.298;26.600;13
+Valea Șoșii;46.462;26.550;12
+Valea Mică;46.391;26.945;7
+Gura Văii;46.685;26.796;7
+Văleni;46.466;27.078;6
+Vâlcele;46.307;27.130;5
+Gura Văii;46.272;26.826;0
+#RO;Bihor County
+Valea lui Mihai;47.517;22.150;102
+Vadu Crişului;46.983;22.517;43
+Vaşcău;46.467;22.467;27
+Vârciorog;46.967;22.300;23
+Vășad;47.519;22.257;11
+Vălani de Pomezeu;46.787;22.325;7
+Varviz;47.225;22.439;7
+Valea de Jos;46.572;22.486;6
+Vaida;47.253;21.995;6
+Valea Crișului;46.951;22.644;6
+Valea Mare de Criș;46.993;22.574;5
+Vărășeni;46.768;22.213;5
+#RO;Bistrița-Năsăud County
+Valea Borcutului;47.375;24.653;13
+#RO;Botoșani County
+Văculeşti;47.883;26.417;22
+Vârfu Câmpului;47.846;26.331;21
+Orășeni-Vale;47.665;26.666;8
+Vânători;47.752;26.870;6
+#RO;Brașov County
+Vama Buzăului;45.597;25.994;8
+Vad;45.793;25.151;6
+#RO;Brăila County
+Vădeni;45.367;27.933;42
+Valea Cânepii;45.075;27.802;13
+#RO;Buzău County
+Vadu Paşii;45.167;26.900;90
+Valea Râmnicului;45.364;27.042;20
+Vâlcelele;45.344;27.349;19
+Vâlcele;45.087;26.634;18
+Vadu Sorești;45.315;26.877;15
+Valea Părului;45.364;26.777;13
+Varlaam;45.509;26.445;8
+Valea Nucului;45.258;26.730;8
+Văcăreasca;44.847;26.730;8
+Valea Sălciilor;45.198;26.611;7
+Valea Cătinei;45.292;26.236;6
+Valea Lupului;45.351;26.345;5
+Valea Viei;45.310;26.349;5
+Valea Salciei;45.496;26.824;5
+#RO;Caraș-Severin County
+Vărădia;45.078;21.547;15
+Vârciorova;45.327;22.352;11
+Valea Bolvașnița;44.946;22.390;10
+Văliug;45.233;22.033;10
+Vălișoara;45.318;22.288;8
+Valea Timișului;45.349;22.266;6
+Valeapai;45.492;21.724;6
+#RO;Cluj County
+Vad;47.200;23.750;21
+Vaida-Cămăraș;46.828;23.947;10
+Valea Ierii;46.650;23.350;10
+Vâlcele;46.686;23.653;9
+Vânători;46.954;22.864;5
+#RO;Constanța County
+Valu lui Traian;44.167;28.467;87
+Valea Dacilor;44.195;28.318;12
+Cotu Văii;43.823;28.346;10
+Vadu;44.451;28.736;6
+#RO;Covasna County
+Vâlcele;45.850;25.683;36
+Valea Crişului;45.917;25.767;34
+Vârghiş;46.133;25.533;19
+Valea Mare;45.763;26.012;12
+Belin-Vale;45.932;25.609;10
+Valea Seacă;46.084;26.120;7
+#RO;Călărași County
+Vasilaţi;44.288;26.448;78
+Valea Argovei;44.350;26.783;28
+Valea Roșie;44.178;26.635;25
+Vâlcelele;44.388;27.150;14
+Vărăști;44.212;26.972;13
+Valea Popii;44.162;26.547;8
+Valea Stânii;44.251;26.616;7
+#RO;Dolj
+Valea Stanciului;43.983;23.867;63
+Vârtop;44.207;23.349;18
+Valea lui Pătru;44.472;23.521;10
+Vârvor;44.225;23.624;6
+Valea Fântânilor;44.502;23.484;6
+Valea Lungului;44.351;23.667;6
+Vârvoru de Jos;44.244;23.608;0
+#RO;Dâmbovița County
+Văcăreşti;44.850;25.483;78
+Costeştii din Vale;44.650;25.483;34
+Valea Voievozilor;44.938;25.485;30
+Valea Mare;44.783;25.233;25
+Văleni-Dâmbovița;45.167;25.183;24
+Vârfuri;45.100;25.517;21
+Valea Leurzii;45.162;25.485;16
+Valea Lungă Ogrea;45.060;25.590;14
+Pătroaia Vale;44.727;25.231;9
+Valea;45.108;25.261;8
+Valea Lungă Gorgota;45.065;25.559;8
+Valea Caselor;44.801;25.247;7
+Valea Mare;45.059;25.609;6
+Vadu Stanchii;44.528;25.486;5
+Valea Lungă-Cricov;45.065;25.588;3
+Cândeşti Vale;45.083;25.217;0
+#RO;Galați County
+Vânători;45.533;28.017;41
+Valea Mărului;45.839;27.691;23
+Vârlezi;45.900;27.850;22
+Cosmeștii-Vale;45.869;27.288;13
+Vasile Alecsandri;45.453;27.801;8
+Vădeni;46.067;28.086;7
+#RO;Giurgiu County
+Bolintin Vale;44.449;25.758;117
+Vărăşti;44.238;26.249;64
+Vânătorii Mici;44.490;25.559;50
+Valea Dragului;44.212;26.304;32
+Goştinari-Văcăreşti;44.183;26.217;27
+Vânătorii Mari;44.489;25.545;15
+Vadu Lat;44.345;25.676;9
+Valea Bujorului;44.077;25.833;7
+Varlaam;44.245;26.091;6
+Valea Plopilor;44.240;25.820;6
+#RO;Gorj County
+Văgiuleşti;44.717;23.083;31
+Valea Mare;45.113;23.080;10
+Văleni;44.741;23.387;10
+Valea;44.722;23.203;9
+Vârț;44.950;23.133;7
+Valea Deșului;44.855;23.570;6
+Aninișu din Vale;45.174;23.609;6
+Valea Pojarului;44.932;23.727;5
+Valea Viei;44.741;23.334;5
+Văcarea;44.967;23.301;5
+Voiteștii din Vale;45.087;23.421;4
+#RO;Harghita County
+Valea Rece;46.621;25.958;22
+Vale;46.949;25.379;20
+Vărşag;46.517;25.350;15
+Valea Strâmbă;46.694;25.600;15
+Valea Ugra;46.525;25.977;6
+Văcărești;46.466;25.798;6
+#RO;Hunedoara County
+Vaţa de Jos;46.183;22.600;42
+Vălişoara;46.045;22.821;14
+Valea Bradului;46.151;22.829;9
+Vaidei;45.867;23.301;7
+Valea de Brazi;45.318;23.082;7
+#RO;Ialomița County
+Valea Ciorii;44.717;27.567;20
+Valea Măcrișului;44.744;26.830;15
+#RO;Iași County
+Valea Lupului;47.179;27.500;21
+Valea Seacă;47.292;26.669;18
+Vânători;47.233;27.533;13
+Vânători;47.360;26.764;12
+Valea Oilor;47.244;27.102;7
+Valea Satului;46.953;27.548;5
+#RO;Ilfov
+Dragomireşti-Vale;44.475;25.935;43
+Vârteju;44.356;25.992;18
+#RO;Maramureş
+Vadu Izei;47.933;23.883;28
+Vadu Izei;47.888;23.932;23
+Valea Chioarului;47.433;23.483;23
+Valea Vișeului;47.912;24.158;18
+Văleni;47.786;24.016;15
+Vălenii Șomcutei;47.473;23.451;10
+Valea Stejarului;47.874;23.990;6
+Vălenii Lăpușului;47.406;23.786;6
+Valea Cufundoasă;47.937;23.944;5
+#RO;Mehedinți County
+Vânju-Mare;44.425;22.870;67
+Vânători;44.243;22.929;46
+Vânjuleţ;44.441;22.793;19
+Gura Văii;44.667;22.556;16
+Valea Ursului;44.590;23.055;9
+Valea Anilor;44.365;22.923;7
+#RO;Mureș County
+Vânători;46.233;24.933;37
+Vătava;46.967;24.767;21
+Vărgata;46.567;24.800;20
+Valea Largă;46.623;24.078;19
+Vălenii de Mureș;46.893;24.798;13
+Valea Izvoarelor;46.439;24.376;11
+Valea;46.563;24.797;7
+#RO;Neamț County
+Vânători-Neamţ;47.200;26.317;73
+Valea Ursului;46.817;27.083;39
+Cotu Vameș;46.906;26.955;32
+Valea Seacă;47.139;26.300;15
+Valea Arini;47.127;26.294;13
+Văleni;46.903;26.389;13
+Vădurele;46.730;26.572;11
+Vădurele;46.933;26.251;11
+Vaduri;46.928;26.261;9
+Varatec;47.144;26.277;9
+Văleni;47.031;26.688;8
+Vad;47.026;26.552;6
+Gura Văii;46.957;26.450;6
+#RO;Olt
+Valea Mare;44.467;24.433;40
+Vădăstriţa;43.850;24.333;37
+Vădastra;43.867;24.367;36
+Văleni;44.233;24.783;33
+Valea Merilor;44.472;24.656;13
+Vâlcele;44.283;24.544;11
+Vâlcelele de Sus;44.285;24.558;11
+Valea lui Alb;44.707;24.315;8
+Văleni;44.296;24.306;7
+Linia din Vale;44.469;24.341;6
+#RO;Prahova
+Vălenii de Munte;45.183;26.033;120
+Valea Călugărească;44.967;26.150;104
+Vărbilău;45.183;25.950;71
+Gura Vadului;45.050;26.467;25
+Vadu Părului;44.931;26.209;22
+Vărbila;45.047;26.197;14
+Valea Târsei;45.177;25.633;13
+Valea Dulce;45.114;26.208;11
+Varnița;44.807;25.945;11
+Valea Cucului;45.065;26.228;10
+Vadu Săpat;45.040;26.387;9
+Malu Vânăt;45.256;26.023;9
+Valea Popii;44.964;26.131;9
+Valea Stâlpului;45.212;26.015;8
+Valea Largă;44.964;26.198;7
+Valea Nicovani;44.962;26.190;7
+Valea Plopului;45.296;26.168;7
+Vâlcelele;44.939;26.381;7
+Valea Borului;45.306;26.038;6
+Valea Anei;45.307;26.196;5
+Valea Pietrei;45.010;26.220;5
+Vâlcăneşti;45.117;25.933;0
+#RO;Satu Mare County
+Vama;47.833;23.400;36
+Valea Vinului;47.717;23.183;22
+Valea Seacă;48.081;23.165;13
+#RO;Sibiu County
+Valea Viilor;46.083;24.283;20
+Valchid;46.170;24.583;6
+#RO;Suceava
+Vadu Moldovei;47.383;26.367;73
+Vama;47.567;25.683;60
+Valea Moldovei;47.473;26.024;58
+Vatra Moldoviţei;47.650;25.567;47
+Văratec;47.640;26.403;14
+Valea Glodului;47.510;26.449;10
+Valea Bourei;47.425;26.506;8
+Vadu Negrilesei;47.385;25.841;6
+Vășcăuți;47.968;26.023;6
+#RO;Sălaj County
+Valcău de Jos;47.127;22.742;32
+Valcău de Sus;47.114;22.730;9
+Văleni;47.229;23.447;6
+Var;47.235;23.300;6
+Vârşolţ;47.200;22.933;0
+#RO;Teleorman County
+Segarcea Vale;43.817;24.800;38
+Vârtoapele de Jos;44.183;25.200;32
+Valea Cireșului;44.167;25.564;21
+Vârtoapele de Sus;44.192;25.200;15
+Valea Părului;43.917;25.466;11
+Ciolăneștii din Vale;44.296;25.103;10
+Vânători;43.752;25.154;9
+Rădoiești-Vale;44.146;25.154;9
+Văcărești;44.134;25.021;7
+#RO;Timiș County
+Variaş;46.017;20.950;61
+Vălcani;46.004;20.399;13
+#RO;Tulcea County
+Valea Nucarilor;45.033;28.933;40
+Văcăreni;45.324;28.195;23
+Valea Teilor;45.111;28.488;17
+Vasile Alecsandri;44.796;28.507;7
+#RO;Vaslui County
+Văleni;46.595;28.065;67
+Văleni;46.747;27.760;30
+Valea Grecului;46.720;28.101;15
+Valea Mare;46.814;27.460;9
+Valea Mare;46.832;27.328;8
+Valea lui Darie;46.449;27.943;7
+#RO;Vrancea
+Vânători;45.733;27.250;55
+Vadu Roșca;45.639;27.457;13
+Văleni;46.071;27.158;7
+Varnița;45.971;26.964;6
+Valea Cotești;45.634;27.076;6
+Vărsătura;45.789;27.044;6
+Valea Sării;45.877;26.799;5
+Vârteşcoiu;45.733;27.083;0
+#RO;Vâlcea County
+Vaideeni;45.167;23.933;42
+Valea Mare;44.667;24.000;32
+Valea Mare;44.938;24.239;23
+Valea Cheii;45.156;24.249;10
+Gura Văii;45.180;24.366;10
+Bratia din Vale;44.958;24.284;5
+Valea Râului;44.939;24.317;5
+#RS;Central Serbia
+Varna;44.679;19.651;15
+Varvarin;43.724;21.362;0
+Nova Varoš;43.461;19.811;0
+#RU;Arkhangelskaya
+Vas’kovo;64.412;40.464;11
+#RU;Chechnya
+Valerik;43.180;45.408;60
+#RU;Chelyabinsk
+Varna;53.380;60.973;99
+Vakhrushevo;55.232;61.717;42
+#RU;Dagestan
+Vachi;42.074;47.215;7
+#RU;Kirov Oblast
+Vakhrushi;58.685;50.026;103
+#RU;Krasnodar Krai
+Varenikovskaya;45.121;37.642;144
+Vasyurinskaya;45.118;39.424;128
+Vardane;43.732;39.554;50
+#RU;Krasnoyarsk Krai
+Vanavara;60.347;102.284;31
+#RU;Kurgan Oblast
+Vargashi;55.356;65.847;97
+Vargashi;55.376;65.811;0
+#RU;Leningradskaya Oblast'
+Vaskelovo;60.396;30.354;124
+Vazhiny;60.964;34.022;29
+#RU;Moscow
+Vagonoremont;55.900;37.550;500
+Vatutinki;55.496;37.330;95
+#RU;Nizhny Novgorod Oblast
+Vad;55.530;44.207;67
+Vacha;55.800;42.775;66
+Vakhtan;57.966;46.689;49
+Varnavino;57.402;45.089;33
+Vasil’sursk;56.131;46.016;10
+#RU;Penza Oblast
+Vadinsk;53.692;43.057;47
+#RU;Pskov Oblast
+Varygino;56.763;28.535;0
+#RU;Sakhalin Oblast
+Vakhrushev;48.994;142.859;29
+Val;52.338;143.064;8
+#RU;Samara Oblast
+Varlamovo;53.190;48.423;33
+Valy;53.325;49.405;8
+#RU;St. Petersburg
+Vasyl'evsky Ostrov;59.941;30.254;2031
+#RU;Sverdlovsk Oblast
+Valerianovsk;58.761;59.560;22
+#RU;Tomsk Oblast
+Novyy Vasyugan;58.574;76.495;23
+#RU;Tver Oblast
+Vasil’yevskiy Mokh;57.013;35.919;24
+#RU;Tyumen Oblast
+Vagay;57.934;69.014;50
+#RU;Udmurtiya Republic
+Vavozh;56.775;51.931;56
+#SB;Honiara
+Vavaea;-9.436;159.957;108
+#SC;Beau Vallon
+Beau Vallon;-4.621;55.430;41
+#SE;Dalarna
+Vansbro;60.509;14.225;20
+Våmhus;61.115;14.472;8
+#SE;Gävleborg
+Valbo;60.650;17.033;71
+#SE;Halland
+Vallda;57.477;12.001;39
+Västra Hagen;57.424;11.936;13
+Våxtorp;56.417;13.120;10
+Väröbacka;57.250;12.183;8
+Vallberga;56.467;13.017;7
+#SE;Jämtland
+Valla;63.550;13.800;16
+#SE;Jönköping
+Vaggeryd;57.498;14.148;51
+#SE;Kalmar
+Vassmolösa;56.600;16.167;5
+#SE;Kronoberg
+Väckelsång;56.633;14.917;10
+#SE;Skåne
+Valje;56.063;14.544;11
+Västra Ingelstad;55.491;13.112;8
+Vallåkra;55.961;12.856;8
+Västra Karup;56.417;12.750;6
+#SE;Stockholm
+Vasastaden;59.350;18.033;585
+Vårby;59.267;17.884;101
+Vaxholm;59.402;18.353;48
+Vårsta;59.165;17.797;25
+#SE;Södermanland
+Vagnhärad;58.946;17.488;34
+Valla;59.017;16.383;15
+#SE;Uppsala
+Vattholma;60.017;17.733;14
+#SE;Värmland
+Vålberg;59.391;13.186;28
+Vallargärdet;59.477;13.585;6
+Väse;59.382;13.851;5
+#SE;Västerbotten
+Vännäs;63.907;19.757;44
+Vännäsby;63.916;19.824;16
+#SE;Västernorrland
+Vattjom;62.367;17.000;6
+#SE;Västmanland
+Valskog;59.442;15.944;7
+Västerfärnebo;59.946;16.278;5
+#SE;Västra Götaland
+Vårgårda;58.037;12.809;54
+Vargön;58.356;12.391;50
+Vara;58.262;12.954;41
+Varekil;58.123;11.708;9
+Varnhem;58.383;13.650;7
+Väjern;58.383;11.267;7
+Väring;58.505;13.969;6
+Värsås;58.350;14.050;6
+Vartofta;58.100;13.633;5
+#SE;Östergötland
+Vadstena;58.449;14.890;57
+Valdemarsvik;58.203;16.602;27
+Väderstad;58.317;14.917;6
+#SG;
+Pandan Valley;1.318;103.776;110
+River Valley;1.296;103.836;101
+#SI;Municipality of Medvode
+Valburga;46.167;14.433;5
+Vaše;46.134;14.395;5
+#SI;Urban Municipality of Koper
+Vanganel;45.517;13.776;6
+#SK;Banská Bystrica Region
+Valaská;48.808;19.571;36
+#SK;Bratislava Region
+Bratislava - Vajnory;48.206;17.208;55
+#SK;Košice Region
+Valaliky;48.636;21.299;46
+#SK;Nitra Region
+Trnovec nad Váhom;48.149;17.931;27
+Kráľová nad Váhom;48.169;17.842;18
+Dlhá nad Váhom;48.172;17.864;9
+Vágfüzes;47.851;18.052;6
+#SK;Trenčín Region
+Skalka nad Váhom;48.926;18.070;12
+#SK;Žilina Region
+Teplička nad Váhom;49.224;18.800;43
+Varín;49.202;18.871;39
+Horný Vadičov;49.275;18.894;17
+Dolný Vadičov;49.270;18.846;5
+#SM;Borgo Maggiore
+Valdragone;43.940;12.456;70
+#SR;Nickerie District
+Van Pettenpolder;5.928;-56.993;10
+#TD;Lac
+Vadanakallu;14.179;14.179;10
+#TJ;Gorno-Badakhshan
+Vanj;38.371;71.455;26
+#TJ;Republican Subordination
+Vahdat;39.220;71.192;64
+Varzob;38.774;68.818;22
+#TO;Tongatapu
+Vainī;-21.193;-175.177;33
+#TR;Antalya
+Varsak;36.990;30.716;123
+#TR;Ağrı
+Vatan;39.547;44.067;31
+#TR;Bolu
+Vakıfgeçitveren;40.727;31.690;5
+#TR;Denizli
+Vakıf;37.623;28.983;6
+#TR;Hakkâri
+Doski Vadisi;37.416;44.111;7
+#TR;Kars Province
+Varlı;40.327;43.407;5
+#TR;Şırnak
+Varımlı;37.190;41.834;6
+#TT;Diego Martin Regional Corporation
+Petit Valley;10.700;-61.547;81
+#TV;Funafuti
+Vaiaku Village;-8.525;179.194;5
+#UA;Cherkasy
+Vasiutyntsi;49.450;32.464;16
+#UA;Chernihiv Oblast
+Varva;50.499;32.723;77
+#UA;Chernivtsi
+Vashkivtsi;48.384;25.518;53
+Vashkivtsi;48.409;27.132;37
+Vanchikivtsi;48.216;26.449;27
+Valya Kuzmyna;48.185;26.018;19
+Valyava;48.435;25.841;15
+Vartykivtsi;48.434;26.793;15
+Vasylivka;48.527;27.474;14
+Vasyliv;48.606;25.843;12
+Valy;48.281;25.451;10
+#UA;Crimea
+Vasilyevka;45.139;34.723;13
+Varvarovka;45.323;34.898;6
+#UA;Dnipropetrovsk
+Vasylkivka;48.208;36.022;120
+Vakulove;47.898;33.933;0
+#UA;Donetsk
+Varshava;48.840;37.606;112
+Valeryanivka;47.639;37.381;11
+Vasylivka;47.672;38.516;9
+#UA;Kharkiv
+Valky;49.837;35.614;104
+Vasyshcheve;49.835;36.331;59
+Vatutine;49.779;35.969;13
+#UA;Kirovohrad
+Vasylivka;48.843;33.283;6
+#UA;Kyiv City
+Varshavskyi Masyv;50.503;30.423;10
+#UA;Luhansk
+Valyanivske;48.071;39.553;33
+#UA;Lviv
+Variazh;50.515;24.092;9
+#UA;Mykolaiv
+Vasylivka;47.075;32.857;8
+Vavylove;46.924;32.471;8
+Vasylivka;46.801;31.419;7
+Varyushyne;47.352;31.620;7
+#UA;Odesa
+Vasylivka;45.643;28.833;39
+Vasylivka;46.608;30.306;21
+Vasylivka;45.522;29.163;12
+Vapniarka;46.573;30.888;7
+Vakulivka;46.696;30.322;7
+Vasylivka;47.565;30.617;6
+Vasylivka;46.172;29.388;5
+#UA;Poltava
+Varvarivka;49.538;35.202;19
+Vakulyntsi;49.630;34.611;11
+Vasylivka;49.636;35.194;9
+Vasylivka;49.638;34.901;7
+Vasylivka;49.558;33.321;7
+Vysoka Vakulivka;49.351;33.938;6
+#UA;Rivne Oblast
+Varkovychi;50.476;25.971;0
+#UA;Ternopil
+Vasylkivtsi;49.092;26.077;0
+#UA;Vinnytsia
+Vapnyarka;48.531;28.747;73
+#UA;Zakarpattia
+Vary;48.123;22.709;30
+#UA;Zaporizhzhia
+Vasylivka;47.442;35.282;126
+#UA;Zhytomyr Oblast
+Vakulenchuk;49.945;28.296;22
+#US;Alabama
+Valley;32.819;-85.179;95
+Grayson Valley;33.648;-86.639;57
+Valley Grande;32.509;-86.987;38
+Vance;33.174;-87.234;15
+Vandiver;33.471;-86.513;11
+Valley Head;34.569;-85.615;6
+#US;Alaska
+Valdez;61.131;-146.348;39
+Pleasant Valley;64.881;-146.869;7
+Happy Valley;59.947;-151.732;6
+#US;Arizona
+Deer Valley;33.684;-112.135;1657
+Paradise Valley;33.531;-111.943;139
+Chino Valley;34.758;-112.454;111
+Vail;32.048;-110.712;102
+Valencia West;32.132;-111.114;94
+Golden Valley;35.223;-114.223;84
+Avra Valley;32.438;-111.315;60
+Mohave Valley;34.933;-114.589;26
+Star Valley;34.255;-111.258;23
+Sun Valley;34.254;-111.261;18
+Valle Vista;35.411;-113.863;17
+Spring Valley;34.345;-112.159;11
+Willow Valley;34.912;-114.607;11
+Valle;35.654;-112.138;8
+Queen Valley;33.299;-111.290;8
+La Paz Valley;33.577;-114.242;7
+Miracle Valley;31.379;-110.153;6
+#US;Arkansas
+Cherry Valley;35.402;-90.753;6
+Caddo Valley;34.182;-93.071;6
+De Valls Bluff;34.785;-91.458;6
+#US;California
+Van Nuys;34.187;-118.449;1364
+Valley Glen;34.186;-118.420;600
+Noe Valley;37.750;-122.434;229
+Visitacion Valley;37.717;-122.404;225
+Valle Vista;33.748;-116.893;146
+Mill Valley;37.906;-122.545;144
+Grass Valley;39.219;-121.061;129
+Scotts Valley;37.051;-122.015;119
+Tamalpais-Homestead Valley;37.878;-122.536;107
+Valley Center;33.218;-117.034;93
+Spring Valley Lake;34.494;-117.268;82
+Tamalpais Valley;37.880;-122.546;70
+Vandenberg Village;34.708;-120.468;65
+Cherry Valley;33.973;-116.977;64
+Lucas Valley-Marinwood;38.040;-122.576;61
+Lucerne Valley;34.444;-116.968;58
+Hidden Valley Lake;38.808;-122.558;56
+Bear Valley Springs;35.159;-118.628;52
+Sorrento Valley;32.900;-117.195;50
+Portola Valley;37.384;-122.235;46
+Carmel Valley Village;36.506;-121.766;44
+Valley Springs;38.192;-120.829;36
+Morongo Valley;34.047;-116.581;36
+Day Valley;37.036;-121.862;34
+Vandenberg Space Force Base;34.748;-120.518;33
+Yokuts Valley;36.740;-119.247;32
+Val Verde;34.445;-118.658;25
+Sky Valley;33.890;-116.353;24
+Aptos Hills-Larkin Valley;36.961;-121.834;24
+Searles Valley;35.767;-117.404;17
+Redwood Valley;39.265;-123.204;17
+Green Valley;38.253;-122.162;16
+Penn Valley;39.196;-121.191;16
+Leona Valley;34.618;-118.288;16
+Quail Valley;33.707;-117.245;15
+Pine Valley;32.821;-116.529;15
+Death Valley;36.240;-116.811;11
+Yosemite Valley;37.741;-119.578;10
+Green Valley;34.622;-118.414;10
+Catheys Valley;37.432;-120.098;8
+Potter Valley;39.322;-123.113;6
+Squirrel Mountain Valley;35.623;-118.410;5
+Valley Acres;35.206;-119.407;5
+#US;Colorado
+Vail;39.640;-106.374;55
+Dove Valley;39.577;-104.836;52
+Columbine Valley;39.601;-105.032;14
+Beulah Valley;38.072;-104.966;6
+#US;Connecticut
+Canton Valley;41.834;-72.892;16
+#US;Delaware
+Pike Creek Valley;39.736;-75.698;112
+#US;District of Columbia
+Van Ness;38.944;-77.065;107
+#US;Florida
+Valparaiso;30.509;-86.503;50
+Vamo;27.222;-82.498;47
+Grant-Valkaria;27.940;-80.571;41
+#US;Georgia
+Fort Valley;32.554;-83.887;86
+Chattanooga Valley;34.933;-85.356;38
+Varnell;34.901;-84.974;18
+#US;Hawaii
+Moanalua Valley;21.353;-157.887;72
+Upper Kalihi Valley;21.355;-157.856;47
+Kalama Valley;21.297;-157.672;43
+Makua Valley;21.520;-158.221;38
+Mākaha Valley;21.476;-158.199;13
+#US;Idaho
+Sun Valley;43.697;-114.352;14
+Arbon Valley;42.885;-112.594;6
+#US;Illinois
+Vandalia;38.961;-89.094;71
+Spring Valley;41.328;-89.200;53
+Coal Valley;41.429;-90.461;37
+Cherry Valley;42.235;-88.949;31
+Valmeyer;38.306;-90.277;13
+Bull Valley;42.321;-88.355;11
+Stillman Valley;42.107;-89.179;11
+Green Valley;40.408;-89.643;7
+Valier;38.015;-89.043;7
+Trout Valley;42.198;-88.253;5
+#US;Indiana
+Hidden Valley;39.162;-84.843;54
+Van Buren;40.617;-85.505;8
+#US;Iowa
+Rock Valley;43.205;-96.295;37
+Missouri Valley;41.556;-95.888;27
+Van Meter;41.532;-93.954;11
+Van Horne;42.009;-92.091;7
+#US;Kansas
+Valley Center;37.835;-97.373;72
+Valley Falls;39.343;-95.460;12
+Linn Valley;38.378;-94.709;8
+Cedar Vale;37.104;-96.500;5
+Vassar;38.647;-95.622;5
+#US;Kentucky
+Doe Valley;37.957;-86.117;19
+Pewee Valley;38.311;-85.487;15
+Vanceburg;38.599;-83.319;14
+Van Lear;37.771;-82.758;11
+Meadow Vale;38.283;-85.572;8
+Spring Valley;38.297;-85.611;7
+#US;Louisiana
+South Vacherie;29.943;-90.693;36
+North Vacherie;29.997;-90.706;23
+Cotton Valley;32.819;-93.418;10
+#US;Maine
+Vassalboro;44.459;-69.678;42
+Van Buren;47.157;-67.935;19
+#US;Maryland
+Green Valley;39.309;-77.297;123
+La Vale;39.656;-78.811;36
+#US;Massachusetts
+VA Boston Healthcare System, Brockton Campus;42.366;-71.059;55
+#US;Michigan
+Vandercook Lake;42.193;-84.391;47
+Vassar;43.372;-83.583;26
+Vanderbilt;45.143;-84.660;6
+#US;Minnesota
+Vadnais Heights;45.057;-93.074;133
+Spring Valley;43.687;-92.389;24
+Eden Valley;45.326;-94.546;10
+Twin Valley;47.260;-96.259;8
+Browns Valley;45.595;-96.833;6
+#US;Mississippi
+Vancleave;30.540;-88.688;59
+Water Valley;34.151;-89.631;34
+Vardaman;33.876;-89.177;13
+Vaiden;33.332;-89.741;8
+#US;Missouri
+Grain Valley;39.015;-94.199;134
+Valley Park;38.549;-90.493;70
+Vandalia;39.311;-91.488;43
+Pleasant Valley;39.216;-94.484;31
+Clarkson Valley;38.618;-90.589;27
+Cool Valley;38.728;-90.310;12
+Van Buren;36.996;-91.015;8
+#US;Montana
+Helena Valley Southeast;46.615;-111.922;82
+Helena Valley West Central;46.663;-112.060;79
+Helena Valley Northwest;46.729;-112.063;35
+Helena Valley Northeast;46.699;-111.952;30
+Vaughn;47.561;-111.546;7
+Valier;48.308;-112.250;5
+#US;Nebraska
+Valentine;42.873;-100.551;28
+Valley;41.313;-96.346;21
+Valparaiso;41.081;-96.832;6
+#US;Nevada
+Moapa Valley;36.581;-114.470;69
+Lemmon Valley;39.636;-119.843;50
+Sandy Valley;35.817;-115.632;21
+Smith Valley;38.784;-119.344;16
+Golden Valley;39.615;-119.827;16
+East Valley;38.943;-119.699;15
+#US;New Hampshire
+Waterville Valley;43.950;-71.500;5
+#US;New Jersey
+River Vale;40.995;-74.012;95
+Oak Valley;39.801;-75.162;35
+Long Valley;40.786;-74.780;19
+Vernon Valley;41.237;-74.487;16
+#US;New Mexico
+North Valley;35.173;-106.623;113
+Vado;32.112;-106.662;32
+Valencia;34.800;-106.700;22
+Arenas Valley;32.780;-108.192;15
+El Valle de Arroyo Seco;35.963;-106.029;14
+#US;New York
+Manhattan Valley;40.794;-73.965;385
+Van Nest;40.848;-73.864;237
+Jefferson Valley-Yorktown;41.318;-73.801;141
+Valley Cottage;41.118;-73.955;91
+South Valley Stream;40.656;-73.718;60
+Locust Valley;40.876;-73.597;34
+Vails Gate;41.454;-74.058;34
+Valhalla;41.075;-73.775;32
+Valatie;42.413;-73.673;19
+Central Valley;41.332;-74.121;18
+Pleasant Valley;41.745;-73.821;11
+Little Valley;42.253;-78.806;11
+Newark Valley;42.224;-76.183;10
+Walker Valley;41.634;-74.378;9
+Pine Valley;42.225;-76.846;8
+Van Etten;42.199;-76.552;5
+West Valley;42.403;-78.610;5
+Cherry Valley;42.796;-74.753;5
+#US;North Carolina
+Valdese;35.741;-81.563;45
+Valley Hill;35.298;-82.483;21
+Maggie Valley;35.518;-83.098;13
+Vander;35.032;-78.795;11
+Vanceboro;35.309;-77.154;10
+Vass;35.256;-79.282;7
+Varnamtown;33.936;-78.249;6
+#US;North Dakota
+Valley City;46.923;-98.003;67
+Shell Valley;48.798;-99.865;12
+#US;Ohio
+Van Wert;40.869;-84.584;108
+Apple Valley;40.439;-82.354;51
+Valley View;41.388;-81.605;20
+Holiday Valley;39.856;-83.969;15
+Hunting Valley;41.489;-81.402;7
+Valley View;39.966;-83.072;6
+#US;Oklahoma
+Pauls Valley;34.740;-97.222;62
+Valley Brook;35.402;-97.481;8
+Valliant;34.002;-95.094;7
+#US;Oregon
+Vale;43.982;-117.238;18
+#US;Pennsylvania
+Vandergrift;40.603;-79.565;50
+Carroll Valley;39.749;-77.383;39
+Valley Green;40.157;-76.793;34
+Valley View;39.950;-76.701;28
+Sun Valley;40.982;-75.466;24
+Sun Valley;41.011;-75.470;24
+Valley View;40.646;-76.539;17
+Rose Valley;39.896;-75.385;9
+Rural Valley;40.799;-79.314;8
+Vandling;41.633;-75.470;7
+Center Valley;40.529;-75.393;7
+East Vandergrift;40.598;-79.561;7
+Valencia;40.675;-79.990;6
+Seven Valleys;39.856;-76.769;5
+#US;Rhode Island
+Valley Falls;41.907;-71.391;115
+Hope Valley;41.508;-71.716;16
+#US;South Carolina
+Valley Falls;35.016;-81.975;63
+Varnville;32.850;-81.079;21
+#US;South Dakota
+Rapid Valley;44.062;-103.146;83
+Green Valley;44.036;-103.111;9
+Valley Springs;43.582;-96.468;8
+#US;Tennessee
+Middle Valley;35.196;-85.185;127
+#US;Texas
+Leon Valley;29.495;-98.619;112
+Spring Valley;29.790;-95.504;36
+Van Alstyne;33.422;-96.577;33
+Van;32.525;-95.637;27
+Val Verde Park;29.375;-100.832;24
+Van Horn;31.040;-104.831;19
+Van Vleck;29.018;-95.889;18
+Palm Valley;26.202;-97.754;13
+Green Valley Farms;26.122;-97.561;13
+Valley Mills;31.659;-97.472;12
+Valley View;33.488;-97.165;8
+Sunset Valley;30.226;-97.804;7
+#US;Utah
+Little Cottonwood Creek Valley;40.604;-111.829;83
+Cedar Valley;40.333;-112.081;9
+Dammeron Valley;37.305;-113.671;8
+Apple Valley;37.090;-113.124;7
+Oljato-Monument Valley;37.031;-110.251;7
+Central Valley;38.704;-112.099;6
+#US;Virginia
+Loudoun Valley Estates;38.981;-77.508;37
+#US;Washington
+West Valley;46.592;-120.605;127
+Vashon;47.447;-122.460;106
+Sudden Valley;48.723;-122.347;64
+Peaceful Valley;48.938;-122.147;33
+Cascade Valley;47.135;-119.328;22
+Vader;46.403;-122.960;6
+Vaughn;47.344;-122.773;5
+#US;West Virginia
+Teays Valley;38.450;-81.929;132
+Pleasant Valley;39.455;-80.142;32
+#US;Wisconsin
+Spring Valley;44.845;-92.239;13
+Valders;44.066;-87.884;9
+Coon Valley;43.702;-91.013;8
+#US;Wyoming
+Antelope Valley-Crestview;44.225;-105.474;17
+Star Valley Ranch;42.971;-110.956;15
+#UY;Colonia
+Colonia Valdense;-34.340;-57.262;32
+#UY;Lavalleja
+José Pedro Varela;-33.455;-54.536;51
+#UY;Montevideo Department
+Santiago Vázquez;-34.790;-56.350;15
+#UY;San José Department
+Puntas de Valdéz;-34.586;-56.701;15
+#VC;Charlotte Parish
+Peruvian Vale;13.177;-61.144;11
+#VE;Anzoátegui
+Valle de Guanape;9.910;-65.674;150
+#VE;Nueva Esparta
+El Valle del Espíritu Santo;10.983;-63.883;0
+#VN;Da Nang City
+Hòa Vang;15.988;108.139;0
+#VN;Gia Lai
+Vân Canh;13.619;108.998;0
+#VN;Hanoi
+Vân Đình;20.735;105.772;0
+Văn Điển;20.946;105.845;0
+#VN;Hưng Yên Province
+Văn Giang;20.943;105.931;0
+#VN;Khanh Hoa
+Vạn Thạnh;12.671;109.404;45
+Vạn Giã;12.692;109.221;0
+#VN;Lạng Sơn Province
+Văn Quan;21.865;106.539;0
+#VN;Quang Tri
+Thôn La Vang Chinh;16.717;107.233;40
+#VN;Thai Nguyen
+Vân Tùng;22.431;105.997;83
+#VN;Thanh Hóa Province
+Vạn Hà;19.887;105.679;0
+#VN;Thừa Thiên Huế Province
+Phú Vang;16.439;107.714;0
+#WS;
+Vaitele;-13.829;-171.806;80
+Vaiala;-13.829;-171.754;10
+Vaigaga;-13.824;-171.795;8
+Vaovai;-14.036;-171.680;6
+#WS;Palauli
+Vailoa;-13.756;-172.307;8
+#WS;Tuamasaga
+Vaiusu;-13.827;-171.793;27
+Vaimoso;-13.837;-171.777;25
+Vailima;-13.864;-171.761;8
+#WS;Vaisigano
+Vaisala;-13.514;-172.675;6
+#YT;Mamoudzou
+Vahibé;-12.790;45.177;61
+#ZA;Free State
+Van Stadensrus;-29.987;27.016;21
+#ZA;Northern Cape
+Van Wyksvlei;-30.351;21.825;17
+#ZA;Western Cape
+Vanrhynsdorp;-31.609;18.740;75
+
+vagadugu;Ouagadougou;BF
+vakatuku;Ouagadougou;BF
+varana;Varna;BG
+varina;Varna;BG
+vale paraiba;São José dos Campos;BR
+vale do paraiba;São José dos Campos;BR
+valadares;Governador Valadares;BR
+vancover;Vancouver;CA
+vancuverium;Vancouver;CA
+vanguve;Vancouver;CA
+vankuver;Vancouver;CA
+vankuvur;Vancouver;CA
+vainakuvara;Vancouver;CA
+vainkuvara;Vancouver;CA
+vankuvar;Vancouver;CA
+vauno;Vaughan;CA
+val paraisa;Valparaíso;CL
+val paraiso;Valparaíso;CL
+vallis paradisi;Valparaíso;CL
+valparaesos;Valparaíso;CL
+valparais;Valparaíso;CL
+valparayso;Valparaíso;CL
+valapara iso;Valparaíso;CL
+valaparaiso;Valparaíso;CL
+valpara iso;Valparaíso;CL
+valparaijo;Valparaíso;CL
+valpeyracov;Valparaíso;CL
+van phu;Yunfu;CN
+van thanh;Yuncheng;CN
+van xuong;Wenchang;CN
+vansjan;Wanxian;CN
+van leng;Wanning;CN
+van nin;Wanning;CN
+vafandjan;Wafangdian;CN
+van yemyao;Ulanhot;CN
+vanzhou;Wanzhou;CN
+val edupar;Valledupar;CO
+valedupar;Valledupar;CO
+valjeduparas;Valledupar;CO
+vandsbek;Wandsbek;DE
+vahirana;Oran;DZ
+va ramadan nagaram;Al ‘Āshir min Ramaḑān;EG
+vatu ramatan nakaram;Al ‘Āshir min Ramaḑān;EG
+valantsa;Valencia;ES
+valence;Valencia;ES
+valencie;Valencia;ES
+valencija;Valencia;ES
+valencio;Valencia;ES
+valenseje;Valencia;ES
+valensi;Valencia;ES
+valensyaa;Valencia;ES
+valenthia;Valencia;ES
+valentia;Valencia;ES
+valentzia;Valencia;ES
+valenza;Valencia;ES
+va ensia;Valencia;ES
+valainsi a;Valencia;ES
+valenciya;Valencia;ES
+valynsya;Valencia;ES
+vagiadolid;Valladolid;ES
+val jadalid;Valladolid;ES
+val jadolid;Valladolid;ES
+valadoli;Valladolid;ES
+valdoletum;Valladolid;ES
+valhadolid;Valladolid;ES
+valjadolid;Valladolid;ES
+valladolis;Valladolid;ES
+valladolit;Valladolid;ES
+vallis tolitum;Valladolid;ES
+valyadolid;Valladolid;ES
+vayadolid;Valladolid;ES
+va ado i;Valladolid;ES
+valiadolidi;Valladolid;ES
+vanda;Vantaa;FI
+vanta;Vantaa;FI
+vaugirard;Paris 15 Vaugirard;FR
+vaestra jerusalem;West Jerusalem;IL
+vastra jerusalem;West Jerusalem;IL
+varangal;Warangal;IN
+varankal;Warangal;IN
+vaisakhapattanam;Visakhapatnam;IN
+vasai virar city;Virār;IN
+varanassi;Varanasi;IN
+varanaci;Varanasi;IN
+vadadara;Vadodara;IN
+vadodaro;Vadodara;IN
+vantontara;Vadodara;IN
+vapadedara;Vadodara;IN
+vadeadara;Vadodara;IN
+varodara;Vadodara;IN
+vatotara;Vadodara;IN
+vasora;Basrah;IQ
+vakajama;Wakayama;JP
+vanasana;Wŏnsan;KP
+vahaka de ju ereza;Oaxaca;MX
+vahaka de khu arisa;Oaxaca;MX
+vasaka de hu arejha;Oaxaca;MX
+valle de mexico;Mexico City;MX
+valarta;Puerto Vallarta;MX
+vangsa maju;Wangsa Maju;MY
+vatahuka;Windhoek;NA
+varri;Warri;NG
+vailigatana;Wellington;NZ
+vancaium;Huancayo;PE
+valensija;Valencia;PH
+varsa;Warsaw;PL
+varshava;Warsaw;PL
+varsja;Warsaw;PL
+varso;Warsaw;PL
+varssavi;Warsaw;PL
+varsuva;Warsaw;PL
+varosalava;Wrocław;PL
+vasarhely;Târgu Mureş;RO
+varadinum petri;Novi Sad;RS
+vasaros varad;Novi Sad;RS
+valgagrad;Volgograd;RU
+valadivosatoka;Vladivostok;RU
+vasil evskij ostrov;Vasyl'evsky Ostrov;RU
+vasileostrovskij;Vasyl'evsky Ostrov;RU
+vasilinsaari;Vasyl'evsky Ostrov;RU
+vad madani;Wad Medani;SD
+vad medani;Wad Medani;SD
+vad medeni;Wad Medani;SD
+vada madani;Wad Medani;SD
+vashington;Washington;US
+vasingtonas;Washington;US
+vasingtonia;Washington;US
+vasingtono;Washington;US
+valtimori;Baltimore;US
+valencio;Valencia;VE
+valens;Valencia;VE
+valentia;Valencia;VE
+valentzia;Valencia;VE
+valincia;Valencia;VE
+valenisiya;Valencia;VE
+varkeloni;Barcelona;VE

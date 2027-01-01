@@ -1,0 +1,37 @@
+
+
+qwryynts;Corrientes;AR
+qwrdwbh;Córdoba;AR
+qwtwnw;Cotonou;BJ
+qwzbmbh;Cochabamba;BO
+qwrytybh;Curitiba;BR
+qwwybq syty;Québec;CA
+qwnspsywn;Concepción;CL
+qwnmyng;Kunming;CN
+qwpnhgn;Copenhagen;DK
+qwnstntyn;Constantine;DZ
+qwrdwbh;Córdoba;ES
+qwbntry;Coventry;GB
+qwrq;Cork;IE
+qwzyqwd;Kozhikode;IN
+qwth;Kota;IN
+qwrqan;Gurugram;IN
+qwzy;Kochi;IN
+qwlqth;Kolkata;IN
+qwrh;Kure;JP
+qwbh;Kobe;JP
+qwstanay;Kostanay;KZ
+qwlwmbw;Colombo;LK
+qwbnh;Kaunas;LT
+qwzyng;Kuching;MY
+qwsqw;Cusco;PE
+qwnstnzh;Constanţa;RO
+qwstrwmh;Kostroma;RU
+qwsyzh;Košice;SK
+qwnyh;Konya;TR
+qwnyt;Konya;TR
+qwlwmbws;Columbus;US
+qwlwmbws;Columbus;US
+qwrpws krysty;Corpus Christi;US
+qwlwrdw spryngs;Colorado Springs;US
+qwrw;Coro;VE

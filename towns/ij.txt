@@ -1,0 +1,47 @@
+#BR;Minas Gerais
+Ijaci;-21.170;-44.925;70
+#BR;Rio Grande do Sul
+Entre-Ijuís;-28.359;-54.268;92
+#ET;Oromiya
+Ījajī;9.000;37.317;125
+#IR;Fars
+Īj;29.021;54.246;62
+#KE;Garissa County
+Ijara;-1.595;40.514;118
+#NG;Cross River State
+Ijiegwu maa clan;6.824;8.870;70
+#NG;Ogun State
+Ijebu-Ife;6.778;4.034;57
+#NL;Friesland
+IJlst;53.010;5.623;29
+#NL;Gelderland
+IJzendoorn;51.906;5.533;8
+#NL;Overijssel
+IJsselmuiden;52.565;5.929;127
+IJhorst;52.659;6.292;8
+#NL;South Holland
+Groot IJsselmonde;51.883;4.549;281
+Nieuwerkerk aan den IJssel;51.968;4.610;100
+Ouderkerk aan den IJssel;51.934;4.636;40
+#NL;Zeeland
+IJzendijke;51.322;3.617;18
+#NR;Ijuw District
+Ijuw;-0.521;166.958;2
+#PS;West Bank
+Bayt Ijzā;31.847;35.152;7
+#RO;Galați County
+Ijdileni;45.635;28.058;9
+
+ijoloti sukre;Sucre;BO
+ijan;Heshan;CN
+ijeullingteon;Islington;GB
+ijerusalem;Jerusalem;IL
+ijevsk;Izhevsk;RU
+ijebseukeu;Izhevsk;RU
+ijefusuku;Izhevsk;RU
+ijhebhaska;Izhevsk;RU
+ijhevasaka;Izhevsk;RU
+ijhevaska;Izhevsk;RU
+ijamira;İzmir;TR
+ijoloti barinas;Barinas;VE
+ijohannesburg;Johannesburg;ZA

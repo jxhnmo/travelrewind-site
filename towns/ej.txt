@@ -1,0 +1,218 @@
+#CZ;Plzeň Region
+Ejpovice;49.746;13.514;8
+#DK;South Denmark
+Ejby;55.430;9.930;20
+#DK;Zealand
+Ejby;55.486;12.082;31
+Ejby;55.689;11.847;20
+#ES;Aragon
+Ejulve;40.776;-0.553;2
+#ES;Castille and León
+Ejeme;40.767;-5.538;2
+#IR;Māzandarān
+Ejbār Kolā;36.456;52.454;45
+#MX;Aguascalientes
+Ejido la Guayana (Rancho Seco);21.980;-102.273;10
+#MX;Baja California
+Ejido Hermosillo;32.512;-114.923;51
+Ejido Sinaloa;32.546;-115.271;25
+Ejido Lázaro Cárdenas;32.606;-115.020;25
+Ejido Javier Rojo Gómez;32.494;-116.822;24
+Ejido Quintana Roo;32.469;-115.084;23
+Ejido Jiquilpan;32.501;-115.064;17
+Ejido Plan de Ayala;32.220;-115.032;17
+Ejido Yucatán;32.605;-115.093;16
+Ejido Durango;32.248;-115.252;16
+Ejido Saltillo;32.424;-115.125;16
+Ejido Pátzcuaro;32.351;-115.066;15
+Ejido Sonora;32.287;-115.232;15
+Ejido Vicente Guerrero;32.396;-115.141;15
+Ejido Ojo de Agua;32.476;-116.789;12
+Ejido General Leandro Valle;30.622;-115.966;12
+Ejido Netzahualcóyotl;32.624;-115.062;11
+Ejido Toluca;32.430;-115.083;11
+Ejido Tabasco;32.562;-114.926;10
+Ejido Doctor Alberto Oviedo Mota (El Indiviso);32.024;-114.984;10
+Ejido Guanajuato;32.518;-115.338;10
+Ejido Chiapas 1;32.500;-114.963;10
+Ejido Tehuantepec;32.550;-115.030;9
+Ejido el Marítimo;32.237;-115.154;9
+Ejido Mezquital;32.498;-114.890;9
+Ejido Tlaxcala;32.446;-115.113;9
+Ejido San Luis Potosí;32.509;-115.129;8
+Ejido Distrito Federal;32.494;-115.038;8
+Ejido el Choropo (Colonia Colorado Número Uno);32.528;-115.415;7
+Ejido Plan Nacional Agrario;31.078;-114.886;7
+Ampliación Ejido Lázaro Cárdenas;32.426;-116.988;7
+Ejido Jalapa;32.466;-115.198;7
+Ejido Chihuahua;32.487;-115.240;6
+Ejido México;32.514;-114.976;6
+Ejido Tamaulipas;32.550;-115.232;6
+Ejido Irapuato;32.594;-115.125;6
+Ejido Guadalajara;32.546;-114.866;6
+Ejido Mérida;32.660;-114.919;5
+#MX;Baja California Sur
+Ejido San Lucas;27.222;-112.224;6
+#MX;Chihuahua
+Ejido Benito Juárez;30.149;-106.884;58
+Ejido el Vergel;26.476;-106.388;20
+#MX;Coahuila
+Ejido San Carlos;29.033;-100.906;31
+#MX;Guanajuato
+Ejido la Joya;21.143;-101.739;16
+Ejido Jesús María;21.142;-100.912;13
+Ejido Dolores;21.166;-100.939;8
+Ex-Hacienda de Ortega (Ejido Ortega);21.275;-100.404;8
+Ejido Hernández Álvarez;21.502;-101.218;5
+#MX;Guerrero
+Bajos del Ejido;16.961;-99.971;62
+Ejido Nuevo;16.974;-99.737;24
+Ejido Viejo;16.948;-99.947;13
+El Ejido (Ejido Guerrero);18.504;-99.604;7
+Ahuatepec Ejido;17.544;-98.598;7
+#MX;Hidalgo
+Ejido de Agua Blanca (Cerro Alto);20.325;-98.373;5
+#MX;Jalisco
+Ejutla;19.906;-104.162;14
+#MX;Michoacán
+Ejido el Rosario;19.572;-100.277;11
+Colonia el Mirador (Llano del Ejido);19.676;-100.554;10
+Ejido de Pomas (Poblado de Dolores);19.837;-100.443;5
+#MX;Morelos
+Ejido de Cazahuatal;18.882;-99.156;7
+Colonia Ejidal Rafael Merino;18.743;-98.985;5
+#MX;México
+Ejido de Tequisistlán Primero;19.603;-98.963;96
+Ejido San Lorenzo Cuauhtenco;19.301;-99.750;80
+Quinto Barrio (Ejido Cahuacán);19.622;-99.418;58
+Ejido Loma de Malacota;19.658;-99.671;27
+Sitio Ejido;19.453;-99.901;27
+Colonia Emiliano Zapata Ejido de Tenancingo;18.954;-99.559;25
+San Pedro de la Hortaliza (Ejido Almoloyán);19.388;-99.818;25
+Ejido de Mozoquilpan;19.424;-99.528;24
+Ejido de Dolores;19.431;-99.613;24
+Ejido la Soledad;19.645;-100.106;24
+Ejido del Tunal Nenaxi;19.744;-99.909;19
+San Martín Ejido;20.074;-99.698;19
+Ejido de la Finca;18.886;-99.627;16
+Ejido de San Mateo Coapexco;18.949;-99.643;15
+Ejido del Tejocote;19.485;-99.278;15
+Ejido de Coscomate del Progreso;19.934;-99.547;15
+Ejido Palma (Ejido San Francisco);19.569;-99.409;14
+Ejido de Guadalupe;19.637;-99.271;13
+Manto del Río Ejido;19.840;-99.927;12
+San Juan Cote Ejido;19.605;-99.959;12
+Santa Ana Nichi Ejido;19.584;-99.989;12
+Ejido San Diego;19.413;-99.825;11
+Ejido San Cristóbal;19.543;-98.894;11
+Ejido el Castillo;19.436;-99.306;11
+Ejido Miraflores;19.570;-99.397;10
+Ejido de Teyahualco;19.649;-99.147;10
+Ejido Tres Barrancas;19.336;-99.796;10
+Ejido Atlatongo;19.673;-98.899;10
+Ejido de Mañi;19.563;-99.667;9
+La Soledad Ejido;20.087;-99.854;9
+Ejido Santa María Tianguistenco (Ejido el Rosario);19.654;-99.268;9
+Ejido la Virgen;19.597;-100.053;9
+Ejido la Purísima;19.554;-99.722;9
+Ejido de Tenería (El Llano);18.957;-99.566;9
+Ejido de Atotonilco;19.700;-99.851;9
+Ejido San Marcos Yachihuacaltepec;19.378;-99.718;8
+Ejido los Jarros;19.591;-99.355;8
+Paredón Ejido;19.381;-99.838;8
+San Francisco Shaxní Ejido;20.072;-99.996;8
+Ejido de la Concepción de los Baños Primero;19.696;-99.859;8
+Ejido la Palma (La Palma);19.824;-99.869;8
+Ejido de Miahuatlán;19.316;-100.289;8
+Ejido Atoyac;19.227;-98.849;7
+Colonia Llano Grande (Nuevo Ejido);19.601;-99.361;7
+Ejido de San Sebastián;19.669;-98.841;7
+Colonia Ejidal Emiliano Zapata;19.300;-99.457;6
+Colonia la Presa (Ejido de Chapultepec);19.201;-99.545;6
+Ejido San Pablito (Paraje San Pablito);19.669;-99.119;6
+Ejidos de Beltrán Cuautlalpan;19.455;-98.920;6
+Santa Lucía (Ejido de San Mateo el Viejo);19.897;-99.907;6
+Barrio San Francisco Ejido de San Pablo Tlalchichilpa;19.736;-100.010;6
+Ejido Ixpuchiapan;18.947;-99.573;6
+La Concepción Ejido;20.133;-99.873;6
+Ejido la Venta Cuautlalpan;19.419;-98.874;5
+Ejido San Martín;19.713;-98.831;5
+Ejido de San Juan Jalpa;19.692;-99.911;5
+El Potrero (Ejido Purificación);19.675;-98.873;5
+Ejido de Santa María Nativitas;19.572;-99.637;5
+Ejido Santiago;19.700;-99.265;5
+#MX;Oaxaca
+Heroica Ciudad de Ejutla de Crespo;16.565;-96.732;97
+Zona Urbana Ejidal;18.532;-96.589;17
+San Miguel Ejutla;16.580;-96.739;8
+#MX;Puebla
+La Unión Ejido Mexcaltepec;19.608;-97.711;13
+Ejido de Jalpan;20.459;-97.911;8
+Cerro Verde (Ejecatepeco);19.926;-97.794;7
+Ejido Cañada Colotla;20.566;-97.919;7
+Ejido Carrizal Viejo;20.523;-97.879;6
+Ejido Hueytamalco;19.874;-97.313;5
+#MX;Querétaro
+Ejido Patria;20.870;-100.170;9
+Ejido San Pablo;20.666;-100.413;6
+#MX;Quintana Roo
+Zona Urbana Ejido Isla Mujeres;21.225;-86.854;27
+#MX;San Luis Potosí
+Ejido el Saucillo;21.837;-100.995;17
+Ejido Gogorrón (Ex-Hacienda de Gogorrón);21.840;-100.911;15
+Ejido los Huastecos;21.959;-98.650;14
+Ejido San José Xilatzén;21.675;-98.927;13
+Ejido la Pitahaya (Santo Domingo);21.606;-100.761;12
+Ejido la Reforma;22.017;-98.465;9
+Ejido la Hincada;22.106;-99.208;7
+El Puente (Ejido Guayabos);21.700;-99.475;6
+Ejido el Barrancón;21.672;-98.860;6
+Ejido de Moras;22.300;-100.997;5
+#MX;Sinaloa
+Ejido la Ventana;24.014;-106.852;49
+Ejido Ohuira;25.717;-108.978;21
+Ejido Cajón Ojo de Agua Número Dos;22.900;-105.971;18
+Ejido Mayocoba;25.939;-109.222;17
+Ejido Benito Juárez;25.774;-109.033;15
+Alfredo V. Bonfil (Siete Ejidos);25.643;-108.233;13
+Ejido Tosalibampo;25.981;-109.113;13
+Ejido la Arrocera;24.464;-107.384;10
+Ejido Convención de Aguascalientes;24.758;-107.633;10
+Ejido Tierra y Libertad Número Dos;24.495;-107.313;10
+Ejido Figueroa;25.680;-108.656;9
+Ejido Gregorio Vázquez Moreno (San Joachín);22.966;-106.136;9
+Ejido Louisiana;25.803;-109.064;9
+Ejido Mezquitillo (La Curva);24.475;-107.386;8
+Nuevo Centro de Población Ejidal el 30;24.610;-107.389;8
+Ejido el Quemadito;24.698;-107.415;7
+Ejido Culiacán (Culiacancito);24.003;-107.029;7
+Abuya y Ceuta Segunda (Ejido Echeverría);24.246;-107.144;6
+Ejido la Paloma;24.841;-107.655;6
+Ejido Mezquitillo Número Dos;24.510;-107.387;6
+Ejido Mezquitillo (Chapeteado);24.482;-107.440;6
+El Ejido Tablón Número Uno (Las Cruces Cuatas);23.076;-105.987;5
+Ejido Abelardo L. Rodríguez;25.723;-108.526;5
+#MX;Sonora
+Ejido Tepeyac (Campo Dos);27.481;-110.017;5
+#MX;Tlaxcala
+Unión Ejidal Tierra y Libertad;19.657;-98.338;22
+#MX;Veracruz
+Ejido la Piña (Maromilla);19.029;-96.784;11
+Ejidal;18.904;-96.226;11
+Ejido Vega de San Marcos;20.200;-96.939;7
+Ejido La Noria;20.937;-97.796;6
+Colonia Ejidal;18.911;-97.127;6
+Ejido Guadalupe Victoria;17.644;-95.089;6
+Ejido los Naranjos;18.967;-96.858;5
+Ejido Monte Verde;17.669;-95.140;5
+Ejido Rancho Alegre;21.718;-98.352;5
+#MX;Zacatecas
+Ejido Hidalgo;22.301;-102.039;13
+Ejido Zaragoza;23.948;-103.663;11
+#NG;Lagos
+Ejirin;6.614;3.900;92
+#PA;Los Santos Province
+El Ejido;7.917;-80.382;11
+
+ejndgoven;Eindhoven;NL
+ejtenkhakhe;Kariega;ZA

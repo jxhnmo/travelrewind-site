@@ -1,0 +1,525 @@
+#AM;Ararat
+Ayntap;40.097;44.465;104
+Aygavan;39.873;44.670;45
+Aygezard;39.954;44.602;32
+Aygestan;40.003;44.558;24
+Aygepat;39.956;44.592;15
+#AM;Armavir
+Aygeshat;40.075;44.061;22
+Aygeshat;40.236;44.289;19
+Aygevan;40.142;43.975;18
+Aygek;40.189;44.386;16
+#AM;Gegharkunik
+Aygut;40.683;45.176;8
+#AM;Lori
+Mets Ayrum;41.167;44.825;5
+#AM;Shirak
+Aygabats;40.704;43.905;7
+#AM;Tavush
+Aygehovit;40.980;45.250;33
+Ayrum;41.188;44.904;19
+Aygedzor;40.831;45.545;16
+#AU;Queensland
+Ayr;-19.574;147.407;88
+#AZ;Nakhchivan
+Ashagy Aylis;38.931;45.990;10
+#BE;Wallonia
+Aywaille;50.474;5.677;106
+Aye;50.225;5.301;28
+Ayeneux;50.608;5.716;24
+#BN;Brunei-Muara District
+Kampong Ayer;4.883;114.945;102
+#BR;Piauí
+Francisco Ayres;-6.623;-42.693;44
+#CA;Nova Scotia
+Aylesford;45.028;-64.836;8
+#CA;Ontario
+Aylmer;42.767;-80.983;75
+Ayr;43.283;-80.450;54
+#CA;Quebec
+Ayer's Cliff;45.168;-72.040;12
+#CH;Valais
+Ayent;46.282;7.410;32
+Ayer;46.181;7.601;7
+#CI;Abidjan Autonomous District
+Ayéwahi;5.360;-4.186;17
+#CI;Comoé District
+Ayamé;5.605;-3.157;111
+Ayénoua;5.367;-3.318;73
+Ayébo;5.442;-3.264;28
+#CI;Lacs District
+Aya Prikro;7.280;-5.232;17
+Ayzan-Kouamikro;7.478;-3.918;10
+Ayengrébo;7.427;-5.006;10
+#CI;Lagunes District
+Ayalo;5.908;-3.934;9
+#CI;Vallée du Bandama District
+Ayaou-Sokpa;7.421;-5.614;119
+Ayabo;7.704;-4.831;6
+#CI;Zanzan District
+Kotokou-Ayéra;7.298;-3.168;19
+#CN;Xinjiang
+Aykol;40.958;80.136;113
+A’yi Take;38.953;75.428;0
+Ayxin Siri;43.760;80.745;0
+#CY;Ammochostos
+Ayia Napa;34.982;34.002;47
+#DE;Bavaria
+Aying;47.970;11.778;40
+Aystetten;48.406;10.777;30
+#DE;Rheinland-Pfalz
+Ayl;49.633;6.550;15
+#EC;El Oro
+Ayapamba;-3.611;-79.678;0
+#EC;Galápagos
+Puerto Ayora;-0.740;-90.314;127
+#EC;Guayas
+Isidro Ayora;-1.880;-80.145;0
+#ES;Aragon
+Ayerbe;42.273;-0.688;10
+#ES;Castille and León
+Ayllón;41.419;-3.375;12
+Ayoó de Vidriales;42.130;-6.066;4
+Corral de Ayllón;41.391;-3.459;1
+Navares de Ayuso;41.374;-3.707;1
+Ayuela;42.626;-4.660;1
+#ES;Castille-La Mancha
+Ayna;38.550;-2.083;9
+#ES;Navarre
+Ayegui;42.657;-2.039;13
+#ES;Valencia
+Ayora;39.059;-1.056;55
+Ayódar;40.000;-0.367;2
+Fuentes de Ayódar;40.033;-0.417;1
+#FR;Auvergne-Rhône-Alpes
+Ayse;46.081;6.446;20
+Aydat;45.660;2.973;17
+Ayrens;44.985;2.327;5
+#FR;Grand Est
+Ay;49.055;4.003;44
+Ay-sur-Moselle;49.243;6.206;16
+Aydoilles;48.210;6.574;11
+Les Ayvelles;49.722;4.757;8
+#FR;Hauts-de-France
+Aulnoye-Aymeries;50.201;3.838;92
+#FR;New Aquitaine
+Aytré;46.134;-1.118;83
+Ayguemorte-les-Graves;44.711;-0.476;11
+Ayron;46.660;0.075;10
+Ayherre;43.392;-1.254;9
+Ayen;45.247;1.327;7
+#FR;Occitanie
+Ayguesvives;43.437;1.598;20
+Aynac;44.785;1.851;6
+#FR;Provence-Alpes-Côte d'Azur
+Les Aygalades;43.357;5.371;66
+#GB;England
+Aylestone;52.604;-1.146;112
+Aylsham;52.797;1.251;60
+Aylesford;51.304;0.479;45
+Great Ayton;54.491;-1.136;45
+Aylesham;51.225;1.202;38
+East Ayton;54.255;-0.475;26
+Aylburton;51.715;-2.553;7
+Aynho;51.995;-1.252;7
+Aylesbeare;50.719;-3.363;6
+#GB;Scotland
+Ayton;55.842;-2.126;6
+#GQ;Wele-Nzas
+Ayene;1.856;10.690;35
+#GR;Attica
+Áyioi Apóstoloi;38.292;23.910;19
+#GR;Central Greece
+Áyios Nikólaos;38.421;23.648;34
+Áyios Konstandínos;38.756;22.858;30
+Áyios Thomás;38.277;23.589;11
+Áyios Ioánnis;38.448;24.005;10
+Áyios;38.904;23.060;8
+Áyios Serafím;38.801;22.704;7
+#GR;Crete
+Áyiai Paraskiaí;35.209;25.205;9
+#GR;Ionian Islands
+Áyios Kírikos;37.788;20.831;7
+Áyios Dhimítrios;37.800;20.798;6
+#GR;Peloponnese
+Ayía Triás;37.637;22.805;12
+Áyios Adhrianós;37.600;22.846;11
+Áyios Vasílios;37.798;22.797;10
+#GR;West Greece
+Áyios Konstandínos;38.633;21.399;65
+Áyios Andréas;38.526;21.554;6
+#HN;Yoro Department
+Ayapa;15.112;-87.176;16
+#ID;East Nusa Tenggara
+Ayofanu;-9.875;124.591;0
+Ayotupas;-9.697;124.708;0
+#ID;Southwest Papua
+Ayamaru;-1.274;132.193;0
+#IL;Central District
+Bnei Ayish;31.790;34.759;66
+Nof Ayalon;31.871;34.991;21
+Mishmar Ayyalon;31.871;34.941;6
+#IL;Haifa
+‘En Ayyala;32.629;34.945;13
+#IL;Northern District
+Ayyelet HaShaẖar;33.023;35.577;11
+#IN;Tamil Nadu
+Ayyampālaiyam;10.225;77.748;122
+Ayodhyāpattanam;11.675;78.241;115
+Ayakod;8.346;77.299;89
+Ayyānūr Teppakkuttai;11.596;77.984;70
+#IQ;Erbil
+‘Aynkāwah;36.231;43.994;0
+#IQ;Karbala
+‘Ayn Tamr;32.567;43.488;0
+#IR;Markazi
+Ayjān;34.284;49.298;12
+#IR;South Khorasan Province
+Āyask;33.887;58.382;51
+#IT;Aosta Valley
+Aymavilles;45.701;7.247;21
+Ayas;45.815;7.689;13
+#JO;Ajloun
+‘Ayn Jannā;32.335;35.764;96
+#JO;Balqa
+‘Ayn al Bāshā;32.057;35.831;0
+#JO;Irbid
+Aydūn;32.505;35.858;184
+#JO;Karak
+‘Ayy;31.134;35.644;73
+#JO;Ma’an
+Ayl;30.206;35.536;0
+#JP;Miyazaki
+Aya;31.983;131.267;70
+#KG;Batken
+Aydarken;39.943;71.342;119
+#KZ;Karaganda
+Aksu-Ayuly;48.768;73.673;47
+#KZ;Kostanay
+Ayatskiy;52.862;61.526;32
+Ayat;52.836;62.521;31
+#MM;Shan State
+Aye Kyant;21.974;98.897;5
+#MM;Yangon
+Aye Ka Rit;17.050;96.138;25
+#MX;Baja California
+Ejido Plan de Ayala;32.220;-115.032;17
+#MX;Campeche
+Plan de Ayala;18.777;-90.930;8
+#MX;Chiapas
+Plan de Ayala;16.472;-92.027;32
+Plan de Ayala;17.474;-93.488;15
+Plan de Ayala;14.984;-92.477;14
+Plan de Ayutla;16.812;-91.309;9
+San Nicolás Plan de Ayutla;15.720;-92.606;8
+Plan de Ayala;15.661;-93.037;7
+#MX;Durango
+Plan de Ayala;23.903;-104.537;9
+#MX;Guanajuato
+Plan de Ayala;21.071;-101.723;51
+San José de Ayala;20.387;-101.442;14
+Colonia Rafael Corrales Ayala;20.902;-101.516;10
+#MX;Guerrero
+Ayahualulco;17.502;-99.183;40
+Ayotzinapa;17.557;-98.763;17
+Ayahualtempa;17.458;-99.037;8
+Ayotoxtla;17.394;-98.836;8
+San Pedro Aytec;17.698;-98.526;8
+Ayotzinapa;17.716;-99.239;7
+Ayavitle;18.201;-100.503;6
+Ayahualco;17.624;-99.186;5
+#MX;Hidalgo
+San Miguel Ayotempa;20.977;-98.850;6
+#MX;Jalisco
+Ayotlán;20.529;-102.328;117
+Ayutla;20.129;-104.347;72
+Ayotitlán;20.220;-103.944;12
+Ayuquila;19.840;-104.271;9
+La Estancia de Ayones;20.882;-104.085;8
+Ayotitlán;19.470;-104.185;7
+#MX;Michoacán
+Puerta de Alambre (Ayacuato);19.024;-102.449;7
+Plan de Ayala;19.542;-102.488;5
+#MX;Morelos
+Ciudad Ayala;18.767;-98.982;68
+#MX;México
+Santa Catarina Ayotzingo;19.209;-98.930;107
+Ayapango;19.127;-98.800;64
+Santa Cruz Ayotuzco;19.382;-99.371;50
+San Luis Ayucan;19.496;-99.363;37
+San Francisco Ayotuzco;19.366;-99.357;35
+Ayotuxco;18.742;-99.803;6
+#MX;Oaxaca
+Ayoquezco de Aldama;16.684;-96.844;38
+Ayotzintepec;17.672;-96.129;36
+San Bartolomé Ayautla;18.032;-96.671;29
+San Pedro y San Pablo Ayutla;17.027;-96.076;21
+Santiago Ayuquililla;17.933;-97.957;14
+San José Ayuquila;17.942;-97.969;10
+San Pedro Ayacaxtepec;17.119;-95.880;6
+#MX;Puebla
+Ayutla;18.545;-98.505;32
+Ayotoxco de Guerrero;20.096;-97.410;29
+Ayotla;18.670;-98.373;14
+Ayotzinapan;20.056;-97.538;8
+Santo Domingo Ayotlicha;18.721;-98.577;8
+Plan de Ayala;20.431;-97.919;7
+Ayehualaco (San Martín);19.438;-97.707;6
+Ayotla;19.921;-98.040;5
+Ayoxuxtla;18.269;-98.761;5
+#MX;San Luis Potosí
+Nuevo Ayotoxco;21.456;-98.840;6
+#MX;Sinaloa
+Plan de Ayala (Campo Cinco);25.769;-109.041;13
+#MX;Tabasco
+Ayapa;18.223;-93.112;56
+#MX;Tamaulipas
+Plan de Ayala;22.540;-98.767;16
+Plan de Ayala;24.052;-99.119;5
+#MX;Tlaxcala
+Santa Catarina Ayometla;19.198;-98.214;80
+San Mateo Ayecac;19.279;-98.395;34
+Ayometitla;19.207;-98.193;18
+Plan de Ayala;19.309;-97.738;5
+#MX;Veracruz
+Plan de Ayala;20.547;-97.475;117
+Ayahualulco;19.351;-97.149;28
+Ayotuxtla;20.649;-98.303;19
+Ayahualulco;19.103;-97.135;12
+Ayolia;20.831;-97.990;7
+Plan de Ayala;18.964;-96.880;5
+Ayacaxtle;20.967;-97.995;5
+#MY;Johor
+Ayer Hitam;1.915;103.181;67
+Ayer Baloi;1.591;103.333;21
+#MY;Kedah
+Ayer Hangat;6.421;99.822;100
+Kampung Ayer Puteh;5.182;100.602;57
+#MY;Melaka
+Ayer Molek;2.203;102.317;108
+#MY;Penang
+Bandar Baru Ayer Itam;5.389;100.282;103
+#MY;Perak
+Ayer Tawar;4.306;100.762;30
+#NG;Ogun State
+Ayetoro;7.243;3.026;0
+#NG;Oyo State
+Idi-Ayunre;7.233;3.862;0
+Ayete;7.544;3.223;0
+#NI;South Caribbean Coast
+El Ayote;12.500;-84.815;0
+#PE;Apurímac Department
+Ayrihuanca;-14.115;-72.614;5
+Ayahuay;-14.209;-73.059;3
+#PE;Arequipa
+Ayahuasi;-15.147;-72.743;6
+Ayo;-15.682;-72.274;3
+#PE;Ayacucho
+Ayna;-12.650;-73.917;46
+#PE;Huancavelica
+Ayamarca;-14.002;-75.049;7
+Ayacancha;-12.292;-74.911;5
+Ayaviri;-13.703;-75.351;0
+#PE;Lima region
+Ayauca;-12.592;-76.036;3
+Ayavarí;-12.382;-76.139;0
+#PE;Piura
+Ayabaca;-4.640;-79.715;53
+#PE;Puno
+Ayapata;-13.777;-70.323;26
+Ayrampuni;-15.063;-69.881;3
+#PH;Bicol Region
+Ayugan;13.547;123.322;26
+#PH;Calabarzon
+Ayusan Uno;13.956;121.308;37
+Aya;13.895;121.114;29
+#PH;Central Visayas
+Ayungon;9.859;123.144;0
+#PH;National Capital Region
+Ayala Alabang;14.406;121.022;251
+#PS;West Bank
+‘Ayn Yabrūd;31.949;35.251;30
+‘Aynabūs;32.147;35.245;23
+‘Ayn ‘Arīk;31.906;35.143;15
+‘Ayn al Bayḑā;32.381;35.508;11
+‘Ayn ad Duyūk al Fawqā;31.887;35.427;8
+‘Ayn Qīniyā;31.927;35.150;8
+‘Ayn Sīnyā;31.971;35.228;7
+#PY;Cordillera Department
+Eusebio Ayala;-25.383;-56.961;83
+#PY;Misiones Department
+Ayolas;-27.384;-56.840;121
+#RU;Altai Krai
+Aya;51.945;85.802;29
+#RU;Khabarovsk
+Ayan;56.463;138.176;13
+#RU;Komi
+Aykino;62.225;49.994;34
+#RU;Rostov
+Ayutinskiy;47.782;40.148;106
+#RU;Sverdlovsk Oblast
+Ayat’;57.034;60.233;9
+#RU;Tatarstan Republic
+Aysha;55.870;48.632;31
+#SA;Al-Qassim Region
+Ayn Ibn Fuhayd;26.772;44.207;65
+#SY;Hama
+‘Aynab;35.428;36.240;80
+Ayyūbīyah;35.033;36.736;20
+Ayn Halaqim;34.940;36.322;0
+#SY;Homs
+‘Ayn an Nasr;34.841;36.928;0
+#SY;Latakia
+‘Ayn at Tīnah;35.564;36.101;0
+‘Ayn Shiqāq;35.394;36.030;0
+‘Ayn ash Sharqīyah;35.332;36.100;0
+‘Ayn al Bayḑā;35.656;35.889;0
+#SY;Raqqa
+‘Ayn ‘Īsá;36.386;38.862;0
+#SY;Rif-dimashq
+‘Ayn al Fījah;33.615;36.183;0
+#TJ;Sughd
+Ayní;39.394;68.538;21
+#TR;Adana
+Aydınyurdu;37.117;35.549;9
+Aydın;37.408;35.544;8
+Ayşehoca;37.264;35.851;5
+#TR;Afyonkarahisar Province
+Ayazini;39.017;30.577;9
+#TR;Amasya
+Aydınca;40.570;36.139;0
+#TR;Ankara
+Ayaş;40.019;32.332;86
+#TR;Batman
+Aydınkonak;37.895;41.164;12
+#TR;Bayburt Province
+Aydıntepe;40.383;40.143;80
+#TR;Canakkale
+Ayvacık;39.601;26.405;69
+#TR;Denizli
+Aydoğdu;38.157;28.952;5
+#TR;Diyarbakır Province
+Ayveri;37.738;40.091;15
+Aygün;38.430;41.245;14
+Aynalı;38.102;39.456;11
+#TR;Düzce
+Aydınpınar;40.760;31.111;27
+#TR;Elazığ
+Aydınlar;38.622;38.541;0
+#TR;Erzurum
+Ayvalı;40.751;41.878;8
+#TR;Istanbul
+Aydınlar;41.375;28.204;8
+#TR;Karaman
+Ayrancı;37.361;33.688;0
+#TR;Kars Province
+Aydınlıkevler;40.613;43.117;29
+Aydınkavak;40.183;43.321;6
+#TR;Mardin
+Yukarı Aydınlı;37.159;40.900;6
+#TR;Mersin
+Aydıncık;36.144;33.320;84
+Ayaş;36.485;34.176;26
+#TR;Ordu
+Ayazlı;41.027;37.479;88
+Aybastı;40.687;37.399;0
+#TR;Samsun
+Ayvacık;40.991;36.631;57
+#TR;Siirt
+Ayvalıbağ;37.957;42.478;6
+#TR;Sinop
+Ayancık;41.945;34.586;118
+#TR;Van
+Aydınocak;38.393;42.843;11
+#TR;Yozgat
+Aydıncık;40.127;35.288;68
+#TR;Zonguldak Province
+Ayvazlar;41.402;32.060;5
+#TR;İzmir Province
+Aydınlıkevler;38.491;27.080;39
+Ayaskent;39.185;27.333;7
+#TR;Şanlıurfa
+Aydoğdu;36.950;40.140;5
+#TR;Şırnak
+Ayvalık;37.483;43.115;8
+#UA;Luhansk
+Aydar;49.533;39.118;96
+#US;Massachusetts
+Ayer;42.561;-71.590;29
+#US;North Carolina
+Ayden;35.473;-77.416;51
+#US;South Carolina
+Aynor;34.000;-79.199;7
+#ZA;Eastern Cape
+Mount Ayliff;-30.808;29.366;64
+
+ayrivan;Yerevan;AM
+ayrwan;Yerevan;AM
+ayzyrw;Isiro;CD
+aychang;Yichang;CN
+ayblyn;Yibin;CN
+aytagwyy;Itagüí;CO
+aybagwyh;Ibagué;CO
+aysn;Essen;DE
+aysyn;Essen;DE
+ayrfrt;Erfurt;DE
+aybara;Ibarra;EC
+ayzlyntn;Islington;GB
+ayun kara;Rishon LeTsiyyon;IL
+ayndwr;Indore;IN
+aychalkaranjy;Ichalkaranji;IN
+aychl krnjy;Ichalkaranji;IN
+aychlkyrnjy;Ichalkaranji;IN
+aylwrw;Eluru;IN
+aycal;Aizawl;IN
+ayyzwl;Aizawl;IN
+ayzal;Aizawl;IN
+ayzwal;Aizawl;IN
+aysfahan;Isfahan;IR
+aychynwmya aychy;Ichinomiya;JP
+aytshynwmya;Ichinomiya;JP
+aybaraky awsaka;Ibaraki;JP
+aywaky fwkwshyma;Iwaki;JP
+aychyhara chyba;Ichihara;JP
+aytshyhara;Ichihara;JP
+ayshykawa;Ichikawa;JP
+ayksan;Iksan;KR
+aynchywn;Incheon;KR
+ayt mellal;Beni Mellal;MA
+ayrabwatw;Irapuato;MX
+ayrapwatw;Irapuato;MX
+ayrpwatw gwankhwatw;Irapuato;MX
+aynsynada bakha kylyfwrnya;Ensenada;MX
+aybwh;Ipoh;MY
+aypw;Ipoh;MY
+aylwryn;Ilorin;NG
+aykyja;Ikeja;NG
+aybadan;Ibadan;NG
+ayndhwfn;Eindhoven;NL
+ayndhwwn;Eindhoven;NL
+aykytws;Iquitos;PE
+ayka;Ica;PE
+ayashy;Iaşi;RO
+ayjyfsk;Izhevsk;RU
+ayzhwsk;Izhevsk;RU
+ayfanwfw;Ivanovo;RU
+aywanwfw;Ivanovo;RU
+aywanww;Ivanovo;RU
+ayrktsk;Irkutsk;RU
+ayrkwtsk;Irkutsk;RU
+aynayn;Al Jubayl;SA
+ayintap;Gaziantep;TR
+ay ntap;Gaziantep;TR
+aylazgh;Elazığ;TR
+ayrnga;Iringa;TZ
+ayrynga;Iringa;TZ
+ayryngha;Iringa;TZ
+ayndyanapwlys;Indianapolis;US
+ayrfyngh;Irving;US
+ayrfynj;Irving;US
+ayrwyng tgzas;Irving;US
+ayrwynq tkzas;Irving;US
+ayl pasw;El Paso;US
+aynkrayj alaska;Anchorage;US
+ay by;Ibb;YE
+ayst lndn;East London;ZA

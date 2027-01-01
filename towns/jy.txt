@@ -1,0 +1,47 @@
+#DK;Zealand
+Jyllinge;55.753;12.103;109
+Jyderup;55.837;11.553;42
+Jyderup;55.664;11.420;42
+Jystrup;55.517;11.864;9
+
+jylang;Geelong;AU
+jylanq;Geelong;AU
+jywchwan;Jiuquan;CN
+jyaywgwan;Jiayuguan;CN
+jyangju shehiri;Zhangzhou;CN
+jy yang;Jieyang;CN
+jyyyang;Jieyang;CN
+jynjyang;Jinjiang;CN
+jynyng;Jining;CN
+jynhwa;Jinhua;CN
+jyangzhw;Jingzhou;CN
+jynchn;Jincheng;CN
+jynan;Jinan;CN
+jyyshyw;Jiexiu;CN
+jyashng;Jiaxing;CN
+jyshang;Jiaxing;CN
+jyawzww;Jiaozuo;CN
+jyangmn;Jiangmen;CN
+jyangmyn;Jiangmen;CN
+jyshy;Jixi;CN
+jynjw;Jinzhou;CN
+jyamwsy;Jiamusi;CN
+jybwty;Djibouti;DJ
+jybwwty;Djibouti;DJ
+jyzh;Giza;EG
+jyraz dy la frwntyra;Jerez de la Frontera;ES
+jyma;Jimma;ET
+jymma;Jimma;ET
+jyjyga;Jijiga;ET
+jybara;Jepara;ID
+jypwr;Jaipur;IN
+jywnjw;Jeonju;KR
+jyjw;Jeju City;KR
+jykb abad;Jacobabad;PK
+jyta;Geita;TZ
+jytomyr;Zhytomyr;UA
+jytwmyr;Zhytomyr;UA
+jyakasanabhila;Jacksonville;US
+jyaksanabhila;Jacksonville;US
+jyksn wyl;Jacksonville;US
+jyrsy syty;Jersey City;US

@@ -1,0 +1,1843 @@
+#AF;Badakhshan
+Kuran wa Munjan;36.029;70.773;0
+#AF;Balkh
+Āq Kupruk;36.084;66.840;0
+#AF;Farah
+Qal‘ah-ye Kuhnah;32.616;63.667;0
+Kushkak;32.290;61.522;0
+#AF;Herat
+Kuhsān;34.654;61.198;121
+Kushk-e Kuhnah;34.871;62.548;0
+#AL;Berat County
+Kutalli;40.784;19.787;96
+#AL;Elbasan County
+Kushovë;40.789;20.189;0
+Kukur;40.868;20.364;0
+#AL;Fier County
+Kutë;40.473;19.766;0
+Kurjan;40.718;19.746;0
+Kuman;40.727;19.687;0
+#AL;Lezhë County
+Kurbnesh;41.780;20.084;14
+#AL;Shkodër County
+Kuç;42.040;19.525;0
+#AM;Aragatsotn
+Kuchak;40.519;44.391;21
+#AM;Lori
+Kurtan;40.957;44.556;14
+#AO;Kwanza Sul
+Waku Kungo;-11.357;15.117;110
+#AT;Burgenland
+Kukmirn;47.075;16.210;7
+#AT;Carinthia
+Kühnsdorf;46.622;14.636;16
+#AT;Lower Austria
+Kürnberg;48.000;14.533;9
+#AT;Salzburg
+Kuchl;47.626;13.145;21
+#AT;Styria
+Kumberg;47.164;15.533;18
+Aflenz Kurort;47.542;15.239;11
+Kulm am Zirbitz;47.058;14.487;3
+#AT;Tyrol
+Kufstein;47.583;12.167;105
+Kundl;47.467;11.983;43
+#AU;New South Wales
+Kurri Kurri;-32.819;151.479;60
+Kurrajong;-33.555;150.670;31
+Kurnell;-34.011;151.205;22
+East Kurrajong;-33.505;150.794;22
+Mount Kuring-Gai;-33.642;151.129;17
+Kurraba Point;-33.842;151.223;15
+Kurrajong Heights;-33.528;150.629;13
+Kurmond;-33.553;150.695;8
+Kurrajong Hills;-33.533;150.652;6
+Kulnura;-33.205;151.176;6
+Kundabung;-31.209;152.832;6
+#AU;Queensland
+Kuraby;-27.607;153.094;80
+Kuranda;-16.820;145.638;30
+Kuluin;-26.658;153.056;24
+Kurwongbah;-27.233;152.976;14
+Kurrimine Beach;-17.775;146.106;10
+Kureelpa;-26.607;152.891;9
+Kuttabul;-21.033;148.900;7
+#AU;South Australia
+Kurralta Park;-34.951;138.567;28
+Kudla;-34.642;138.702;5
+#AU;Victoria
+Kurunjang;-37.676;144.597;107
+#AU;Western Australia
+Kununurra;-15.778;128.742;45
+#AX;Ålands skärgård
+Kumlinge;60.260;20.779;4
+#AZ;Shaki
+Aşağı Küngüt;41.065;47.255;13
+#AZ;Şǝmkir
+Kur;40.906;46.185;97
+#BA;Federation of B&H
+Kupres;43.993;17.276;0
+#BD;Barisal Division
+Kutubpur;22.930;90.381;18
+#BD;Mymensingh Division
+Kutubpur;24.681;91.206;21
+#BE;Flanders
+Kuurne;50.851;3.282;126
+Kuringen;50.944;5.299;114
+Kumtich;50.821;4.887;28
+#BG;Razgrad
+Kubrat;43.797;26.501;90
+#BG;Sofia-Capital
+Kubratovo;42.773;23.359;7
+#BG;Vidin
+Kula;43.888;22.522;37
+#BN;Brunei-Muara District
+Kulapis;4.850;114.823;20
+#BN;Tutong
+Kupang;4.843;114.794;18
+#BR;Minas Gerais
+Presidente Kubitschek;-18.615;-43.562;0
+#BW;
+Kurametsi;-23.400;27.067;14
+#BW;Ghanzi
+Kuli;-23.050;20.067;8
+#BW;Kweneng
+Kumakwane;-24.655;25.699;68
+#CA;Nunavut
+Kugluktuk;67.827;-115.096;14
+Kugaaruk;68.534;-89.825;10
+#CA;Quebec
+Kuujjuaq;58.107;-68.400;27
+Kuujjuarapik;55.276;-77.762;7
+#CH;Aargau
+Küttigen;47.415;8.050;52
+Künten;47.389;8.330;17
+#CH;Grisons
+Küblis;46.914;9.779;8
+#CH;Schwyz
+Küssnacht;47.086;8.442;131
+#CH;Zurich
+Küsnacht;47.318;8.584;115
+Küsnacht / Heslibach;47.313;8.588;32
+Küsnacht / Goldbach;47.327;8.581;26
+Küsnacht / Itschnach;47.327;8.601;24
+Küsnacht / Dorf;47.318;8.583;16
+Dübendorf / Kunklerstrasse;47.401;8.627;13
+Küsnacht / Schiedhalden;47.321;8.589;10
+Küsnacht / Allmend;47.315;8.597;7
+#CI;Lacs District
+Konan Kuikro;7.122;-5.330;13
+#CI;Vallée du Bandama District
+Kuindjanda;7.734;-5.391;11
+#CN;Anhui
+Kuihu;31.150;118.408;0
+#CN;Fujian
+Kuai’an;26.034;119.416;30
+Kuidou;25.134;118.155;0
+#CN;Guangdong
+Kuiyong;22.638;114.416;0
+Kuitan;23.063;115.992;0
+#CN;Guizhou
+Kuanping;28.025;108.017;0
+#CN;Hebei
+Kuancheng;40.607;118.485;0
+#CN;Heilongjiang
+Kuishan;45.228;130.397;0
+Kunheda Woerzu Manzu;49.885;127.503;0
+#CN;Henan
+Kuzhuang;33.903;113.559;0
+Kuangshan;33.379;113.496;0
+#CN;Hubei
+Kuanghe;30.705;115.555;0
+Kuzhu;30.133;115.890;0
+#CN;Hunan
+Kuixi;28.234;110.816;0
+Kuzhuping;29.647;110.084;0
+#CN;Inner Mongolia
+Kuruqi;48.963;123.820;0
+Kulun;42.731;121.776;0
+Kuleqi;49.668;124.553;0
+Kuilehe;49.545;124.456;0
+Kunmi Erdi;48.860;124.123;0
+Kudu’er;50.030;121.614;0
+Kulun;41.757;112.666;0
+#CN;Jiangxi
+Kuimeishan;24.669;114.888;0
+Kuantian;25.999;115.664;0
+Kuzhu;26.903;116.212;0
+#CN;Jilin
+Kuancheng;43.943;125.320;0
+#CN;Liaoning
+Kuangdonggou;40.174;122.704;0
+Kuanbang;40.507;120.121;0
+#CN;Qinghai
+Kugri;35.659;98.410;0
+#CN;Shaanxi
+Kuanchuan;32.994;106.259;0
+#CN;Shandong
+Kutao;36.145;120.488;28
+#CN;Sichuan
+Kuasha;32.615;101.523;0
+#CN;Xinjiang
+Kürti;47.200;89.305;101
+Kupu;45.827;83.310;0
+Kunlunlu;45.576;84.918;0
+#CN;Yunnan
+Kunyang;24.668;102.592;0
+Kuangyuan;24.914;103.148;0
+#CN;Zhejiang
+Kuocang;28.859;120.983;0
+Kuangyan;30.151;121.296;0
+Kuntong;30.761;119.788;0
+Kunyang;28.252;120.565;0
+#CZ;Central Bohemia
+Kunice;49.937;14.671;7
+Kublov;49.944;13.877;6
+#CZ;Hradec Králové Region
+Kunčice nad Labem;50.584;15.617;6
+#CZ;Liberec Region
+Kunratice u Cvikova;50.768;14.680;6
+#CZ;Moravian-Silesian Region
+Kunčice pod Ondřejníkem;49.551;18.261;25
+Kunín;49.634;17.990;18
+Kujavy;49.703;17.973;6
+#CZ;Olomouc Region
+Velké Kunětice;50.322;17.263;5
+#CZ;Pardubice Region
+Kunčina;49.795;16.628;14
+Kunvald;50.129;16.500;9
+#CZ;Plzeň Region
+Česká Kubice;49.369;12.859;6
+#CZ;Prague
+Kunratice;50.014;14.483;101
+#CZ;South Bohemian Region
+Kunžak;49.121;15.190;15
+#CZ;South Moravian
+Kuřim;49.299;16.531;119
+Kunštát;49.506;16.517;29
+Kuchařovice;48.876;16.077;9
+Rozseč nad Kunštátem;49.524;16.463;6
+#CZ;Zlín
+Kunovice;49.045;17.470;55
+Kudlovice;49.132;17.457;9
+Kunovice;49.444;17.810;7
+#DE;Baden-Wurttemberg
+Kusterdingen;48.523;9.120;83
+Kuppenheim;48.828;8.254;75
+Külsheim;49.669;9.524;59
+Kuchen;48.636;9.800;58
+Kupferzell;49.228;9.690;57
+Kürnbach;49.078;8.846;24
+#DE;Bavaria
+Kulmbach;50.101;11.450;276
+Kümmersbruck;49.419;11.888;104
+Küps;50.193;11.276;83
+Kumhausen;48.509;12.156;48
+Kürnach;49.850;10.033;43
+Kühbach;48.491;11.187;40
+Künzing;48.667;13.083;33
+Kutzenhausen;48.342;10.695;25
+Kulmain;49.900;11.900;25
+Kunreuth;50.233;11.531;14
+Neustadt am Kulm;49.826;11.839;11
+Kupferberg;50.140;11.578;11
+Kühlenthal;48.567;10.817;8
+Kunreuth;49.682;11.143;0
+#DE;Lower Saxony
+Kutenholz;53.482;9.321;50
+Küsten;52.978;11.062;14
+Kührstedt;53.577;8.801;11
+#DE;Mecklenburg-Vorpommern
+Ostseebad Kühlungsborn;54.148;11.743;75
+Kuchelmiß;53.682;12.362;9
+Kuhstorf;53.385;11.248;8
+Klein Kussewitz;54.134;12.243;8
+Kummerow;53.768;12.834;7
+Kuhlen;53.722;11.612;6
+Kummer;53.329;11.385;6
+#DE;North Rhine-Westphalia
+Kurl-Husen;51.556;7.595;72
+#DE;Rheinland-Pfalz
+Bernkastel-Kues;49.916;7.077;69
+Schönenberg-Kübelberg;49.407;7.372;60
+Kusel;49.538;7.405;51
+Kuhardt;49.146;8.314;19
+Kurtscheid;50.533;7.467;10
+Kümbdchen;49.983;7.517;5
+Kundert;50.719;7.792;3
+Kuhnhöfen;50.533;7.863;2
+#DE;Saxony
+Kubschütz;51.167;14.500;29
+Kurort Oberwiesenthal;50.419;12.968;26
+Panschwitz-Kuckau;51.234;14.198;22
+Kurort Gohrisch;50.912;14.107;22
+Kurort Jonsdorf;50.858;14.709;19
+Kurort Oybin;50.841;14.741;16
+#DE;Saxony-Anhalt
+Kusey;52.582;11.096;11
+Kunrau;52.567;11.018;9
+Kuhfelde;52.785;11.116;5
+#DE;Schleswig-Holstein
+Kummerfeld;53.693;9.791;20
+Groß Kummerfeld;54.049;10.076;20
+Kuddewörde;53.588;10.403;13
+Kuden;53.968;9.194;7
+Kühren;54.199;10.260;6
+Kükels;53.898;10.234;4
+Kühsen;53.682;10.615;4
+Kulpin;53.710;10.695;3
+Kudensee;53.930;9.212;2
+#DE;Thuringia
+Küllstedt;51.276;10.280;16
+Kühndorf;50.609;10.489;11
+Kühnhausen;51.035;10.971;11
+Kunitz;50.955;11.636;8
+Kutzleben;51.200;10.750;7
+Kühdorf;50.707;12.111;1
+#DK;Zealand
+Kundby;55.711;11.523;8
+#EE;Harjumaa
+Kuusalu;59.444;25.441;65
+#EE;Jõgevamaa
+Kuremaa;58.737;26.523;6
+#EE;Lääne-Virumaa
+Kunda;59.483;26.533;40
+Kunda;59.499;26.526;29
+#EE;Põlvamaa
+Vastse-Kuuste;58.168;26.929;5
+#EE;Saare
+Kuressaare;58.254;22.492;127
+#EE;Tartu
+Kurepalu;58.319;26.841;0
+#FI;Kainuu
+Kuhmo;64.133;29.517;74
+#FI;North Ostrobothnia
+Kuusamo;65.964;29.189;148
+Kuivasjärvi;65.070;25.497;45
+Kuivaniemi;65.578;25.188;20
+#FI;Pirkanmaa
+Kuru;61.876;23.719;27
+Kuhmoinen;61.567;25.183;20
+Kuhmalahden Kirkonkylä;61.505;24.560;11
+Kumpula;61.513;23.934;6
+#FI;Satakunta
+Kullaa;61.470;22.161;15
+#FI;South Karelia
+Kuusimäki;61.051;28.137;15
+#FI;South Ostrobothnia
+Kuortane;62.800;23.500;33
+#FI;Southwest Finland
+Kurala;60.461;22.328;30
+Kuusjoki;60.517;23.200;18
+Kukola;60.412;22.228;15
+Kustavi;60.545;21.359;10
+Kurjenmäki;60.442;22.281;7
+#FI;Uusimaa
+Kumpula;60.209;24.964;43
+Kulosaari;60.186;25.005;40
+Kurttila;60.178;24.603;39
+Kuninkaala;60.285;25.046;30
+Kuninkaantammi;60.261;24.889;29
+Kurkimäki;60.233;25.067;27
+Kuurinniitty;60.198;24.700;21
+Kuusisaari;60.185;24.862;6
+#FM;Chuuk
+Kuttu Village;5.457;153.460;9
+Kuttu;5.453;153.458;0
+#FO;Norðoyar
+Kunoy;62.304;-6.648;1
+#FR;Grand Est
+Kunheim;48.077;7.535;17
+Kuntzig;49.347;6.237;11
+Kurtzenhouse;48.740;7.804;9
+Kutzenhausen;48.933;7.854;8
+Kuttolsheim;48.644;7.525;7
+#GE;Abkhazia
+K’ult’ubani;43.405;40.032;9
+#GE;Imereti
+Kulashi;42.206;42.346;9
+#GE;Kakheti
+K’urdghelauri;41.929;45.488;40
+#GM;Banjul
+Bununka Kunda;13.427;-16.685;664
+Latri Kunda;13.449;-16.685;237
+#GM;Central River
+Kuntaur;13.671;-14.890;25
+Kunting;13.533;-14.667;12
+Cha Kunda;13.383;-14.533;7
+#GM;Lower River
+Baro Kunda;13.483;-15.267;20
+Si Kunda;13.433;-15.567;13
+Janneh Kunda;13.380;-16.138;8
+Kuli Kunda;13.333;-15.917;6
+#GM;North Bank
+No Kunda;13.567;-15.833;19
+Sara Kunda;13.533;-15.417;13
+Konti Kunda Niji;13.567;-15.783;8
+Kumbijae;13.533;-15.433;6
+Kinteh Kunda;13.507;-16.067;6
+#GM;Upper River
+Badja Kunda;13.467;-14.050;74
+Kulari;13.400;-14.083;72
+Demba Kunda;13.250;-14.267;48
+Kumbija;13.267;-14.183;18
+Gunjur Kuta;13.533;-14.117;16
+Sun Kunda;13.383;-13.850;13
+Daba Kunda;13.317;-14.300;13
+Walliba Kunda;13.367;-14.017;6
+Giroba Kunda;13.300;-14.200;5
+#HR;County of Osijek-Baranja
+Kuševac;45.348;18.429;9
+#HR;Dubrovnik-Neretva
+Kupari;42.620;18.191;10
+Kula Norinska;43.031;17.605;2
+#HR;Istria
+Kukci;45.261;13.626;5
+#HR;Koprivnica-Križevci
+Kunovec Breg;46.186;16.764;6
+#HR;Krapina-Zagorje
+Kumrovec;46.078;15.676;2
+#HR;Međimurje
+Kuršanec;46.330;16.402;17
+Gornji Kuršanec;46.330;16.363;8
+#HR;Požega-Slavonia
+Kutjevo;45.426;17.883;19
+#HR;Primorje-Gorski Kotar
+Kukuljanovo;45.330;14.520;9
+#HR;Sisak-Moslavina
+Kutina;45.475;16.782;120
+Kutinska Slatina;45.517;16.783;5
+Donji Kukuruzari;45.266;16.483;2
+#HR;Split-Dalmatia
+Kučine;43.532;16.531;11
+Kučiće;43.433;16.800;6
+#HR;Varaždin
+Kućan Marof;46.289;16.372;13
+Kućan Gornji;46.278;16.385;10
+Donji Kućan;46.280;16.394;7
+#HR;Zadar
+Kukljica;44.035;15.246;6
+#HR;Zagreb
+Kraljevec Kupinečki;45.683;15.850;20
+#HR;Zagreb County
+Kuče;45.676;16.143;14
+Donja Kupčina;45.541;15.805;9
+Kupinec;45.659;15.787;8
+Kupljenovo;45.929;15.806;7
+#HU;Bekes County
+Kunágota;46.433;21.050;30
+#HU;Borsod-Abaúj-Zemplén
+Kurityán;48.317;20.633;14
+#HU;Budapest
+Külső-Ferencváros;47.457;19.090;38
+#HU;Bács-Kiskun
+Kunszentmiklós;47.027;19.126;90
+Kunfehértó;46.361;19.415;23
+Kunbaja;46.084;19.421;18
+Kunszállás;46.763;19.754;17
+Kunadacs;46.956;19.289;15
+Kunpeszér;47.059;19.276;7
+Kunbaracs;46.989;19.403;6
+#HU;Jász-Nagykun-Szolnok
+Kunszentmárton;46.839;20.289;96
+Kunhegyes;47.367;20.633;85
+Kunmadaras;47.433;20.800;58
+#ID;Aceh
+Kuala Bhee;4.386;96.047;0
+Asan Kumbang;5.304;96.027;0
+Kuala Tuha;4.059;96.245;0
+Kuala Baru;2.247;97.787;0
+Kute Panang;4.651;96.734;0
+Kuala Bintang;4.575;96.963;0
+Kutapanjang;4.038;97.237;0
+Kuala Baru Sungai;2.408;97.740;0
+#ID;Bali
+Kubu;-8.252;115.567;0
+Kuwumkumambal;-8.488;115.170;0
+Banjar Kubu;-8.428;115.363;0
+Banjar Kubu;-8.254;115.571;0
+Kutampi;-8.674;115.552;0
+#ID;Banten
+Kubangkepuh;-5.899;106.028;0
+Kumpai;-6.476;106.013;0
+Kubang;-6.786;106.485;0
+Kujangsari;-6.786;106.428;0
+Bojen Kulon;-6.564;105.788;0
+Kukuluk;-6.562;105.992;0
+Kubangkampil;-6.491;105.840;0
+Kuluwut Tengah;-6.414;105.885;0
+Kubang;-6.419;105.883;0
+Kubangkondanglapangan;-6.415;105.912;0
+Kubangkondang;-6.422;105.909;0
+Kukulu;-6.332;106.048;0
+Kurungkambing;-6.310;106.010;0
+Kupahandap;-6.375;105.931;0
+Kurungkotok;-6.228;106.037;0
+#ID;Central Java
+Kutaagung;-7.181;108.573;0
+Dresi Kulon;-6.711;111.269;0
+Bantarsari Kulon;-7.602;109.091;0
+Jembul Kulon;-6.547;110.998;0
+Tayu Kulon;-6.535;111.043;0
+Pagak Kulon;-6.758;111.215;0
+Jetak Kulon;-6.674;111.091;0
+Kujang;-7.196;108.602;0
+Bakaran Kulon;-6.705;111.126;0
+Kudukeras;-6.713;111.149;0
+Kuniran;-6.744;111.232;0
+Kutoharjo;-6.706;111.345;0
+Kuangsan;-6.746;111.299;0
+Lambangan Kulon;-6.835;111.359;0
+Kulonkali;-6.990;111.375;0
+Balong Kulon;-6.735;111.378;0
+Pandangan Kulon;-6.667;111.589;0
+Kulutan;-6.800;111.465;0
+Kunden;-6.963;111.412;0
+Kubang;-7.274;108.638;0
+Krajan Lodan Kulon;-6.784;111.607;0
+Kutasari;-7.313;108.783;0
+Kubangwaru;-7.325;108.800;0
+#ID;Central Kalimantan
+Kumai;-2.740;111.726;0
+Kuala Pembuang;-3.392;112.550;0
+#ID;Central Papua
+Kumopa;-3.822;136.509;0
+#ID;East Java
+Sumbermanjing Kulon;-8.301;112.495;0
+Krajan Pangkah Kulon;-6.916;112.554;0
+Raci Kulon;-7.000;112.543;0
+Sumberingin Kulon;-8.127;111.990;0
+Kuncen;-7.157;111.621;0
+Wanglu Kulon;-7.020;111.731;0
+Karang Kulon;-7.051;112.424;0
+Deket Kulon;-7.118;112.439;0
+Puring Kulon;-8.149;113.690;0
+Tegalgede Kulon;-8.155;113.722;0
+Kumendung Satu;-8.383;114.333;0
+Tanggul Kulon;-8.165;113.448;0
+Gayasan Kulon;-8.266;113.663;0
+Kutoanyar;-8.068;111.890;0
+Kudusan;-8.079;111.927;0
+Sumberjo Kulon;-8.108;111.992;0
+Kalibaru Kulon;-8.288;113.979;0
+Suling Kulon;-7.790;114.037;0
+Ramban Kulon;-7.777;114.019;0
+Bawi Kulon;-6.932;111.873;0
+Tuwiri Kulon;-6.873;111.972;0
+Kuti;-6.879;112.016;0
+Kutorejo;-6.894;112.063;0
+Kuncen;-6.898;112.071;0
+Leran Kulon;-6.923;112.151;0
+Krajan Kulon Purworejo;-8.287;112.395;0
+Sidomulyo Kulon;-8.351;112.744;0
+Kudo;-8.006;111.453;0
+Krajan Lor Balung Kulon;-8.290;113.529;0
+Bedadung Kulon;-8.220;113.608;0
+Ngulung Kulon;-8.304;111.507;0
+Kujung;-6.987;112.199;0
+Kuluran;-6.998;112.412;0
+Krajantalun Kulon;-8.178;111.746;0
+Genengan Kulon;-8.130;111.836;0
+Bangus Kulon;-8.143;111.861;0
+Kundung;-8.193;111.777;0
+Krajan Kulon;-8.145;113.183;0
+#ID;East Kalimantan
+Kuaro;-1.820;116.080;0
+#ID;East Nusa Tenggara
+Kuekobo;-8.716;121.393;0
+Kuanino;-10.171;123.590;0
+Kuanheum;-10.240;123.511;0
+Kuanfeu;-10.227;123.527;0
+Kuanheum;-10.173;123.874;0
+Kusbese;-9.948;124.001;0
+Kuatnana;-9.894;124.224;0
+Kuafeu;-9.954;124.126;0
+Kusi;-9.864;124.362;0
+Kuaeno;-9.708;124.580;0
+Kuafeu;-10.002;124.425;0
+Kuanfatu;-10.024;124.448;0
+Kusi;-10.041;124.471;0
+Kualeu;-9.862;124.653;0
+Kuyalewun;-8.376;123.241;0
+#ID;Lampung
+Kuripan;-5.035;103.764;0
+#ID;North Sulawesi
+Kuma;3.573;125.574;0
+#ID;Riau
+Kuala Cenaku;-0.471;102.683;70
+Teluk Kuantan;-0.528;101.581;0
+#ID;South Kalimantan
+Kurau;-3.566;114.579;0
+#ID;South Sumatra
+Kurungannyawa;-4.238;104.465;0
+#ID;Southwest Papua
+Kumurkek;-1.257;132.500;0
+#ID;West Java
+Jampang Kulon;-7.258;106.626;0
+Cidatar Kulon;-7.328;107.794;0
+Kudang;-7.457;107.972;0
+Sadang Kulon;-7.187;107.974;0
+Cogreg Kulon;-7.219;107.931;0
+Kudang;-7.218;107.928;0
+Kudang;-7.033;107.984;0
+Batugede Kulon;-7.079;107.913;0
+Pasar Kulon;-7.111;107.897;0
+Kubangsari;-7.517;108.031;0
+Kubang;-7.458;108.111;0
+Kubang;-7.053;108.020;0
+Kujang;-7.744;108.137;0
+Kubangeceng;-7.297;108.126;0
+Kudang;-7.276;108.143;0
+Kudang;-7.164;108.152;0
+Kupel;-7.076;107.174;0
+Warung Kulon;-7.316;108.300;0
+Cigaleuh Kulon;-7.303;108.435;0
+Bayasari Kulon;-7.176;108.423;0
+Jatinagara Kulon;-7.172;108.419;0
+Kutamandarakan;-7.028;108.558;0
+Kutamangu;-7.120;108.505;0
+Cilimus Kulon;-7.099;108.587;0
+Kutaraja;-7.021;108.561;0
+Kurnia;-7.052;108.036;0
+#ID;West Kalimantan
+Kubu;-0.486;109.355;0
+#ID;West Nusa Tenggara
+Kute;-8.892;116.278;0
+Kumbe;-8.485;118.770;0
+Karang Kuripan;-8.635;116.154;0
+Kuta;-8.586;118.781;0
+#ID;West Papua
+Kucir;-1.979;133.407;0
+#ID;West Sumatra
+Sumpur Kudus;-0.442;100.909;0
+Kumanis;-0.550;100.831;0
+#IN;Assam
+Kahi Kuchi;26.101;91.599;99
+Kumar Kaibarta Gaon;26.751;94.236;81
+#IN;Bihar
+Tola Rāmpurwā Motalke Kurwa Mathiā;26.866;84.528;138
+Kurthaur;25.562;85.122;99
+Kurwa;25.397;85.347;22
+#IN;Chhattisgarh
+Kunkuri;22.742;83.951;138
+Kurud;20.831;81.722;138
+Kusmi;23.284;83.908;74
+#IN;Jammu and Kashmir
+Kupwāra;34.031;74.264;147
+Kunzar;34.095;74.500;19
+Kūd;33.072;75.287;16
+Kun Daroriān;32.981;74.942;7
+#IN;Jharkhand
+Kurpania;23.792;85.932;78
+Kumārpur;24.681;87.841;72
+#IN;Karnataka
+Kumbalgod;12.879;77.446;102
+Kurgunta;17.193;77.358;87
+Kurgahalli;12.355;76.577;71
+Kuvettu;12.981;75.254;70
+Kumsi;14.055;75.400;65
+Kudremukh;13.223;75.253;22
+#IN;Kerala
+Kumbalangy;9.880;76.284;424
+Kunnumma;9.357;76.413;149
+Kurumpilavu;10.411;76.168;143
+Kunjatturu;12.747;74.888;136
+Kureekkad;9.930;76.375;133
+Kuttyattur;11.970;75.488;132
+Kuttūr;10.559;76.200;122
+Kurattissery;9.319;76.528;118
+Kūttāli;11.585;75.767;114
+Kumaranellūr;10.670;76.248;76
+Kurichikara;10.572;76.256;41
+#IN;Madhya Pradesh
+Kukdeshwar;24.483;75.268;120
+Pīplya Kumar;22.768;75.912;107
+Kundam;23.219;80.350;49
+#IN;Maharashtra
+Kudwā;21.478;80.186;115
+Kurkhera;20.618;80.209;74
+Kudus;19.534;73.101;72
+Kuwarbav;16.994;73.356;65
+Kurul;18.642;72.895;49
+#IN;Manipur
+Kumbi;24.433;93.813;95
+#IN;Odisha
+Kumārmunda;22.300;84.783;90
+Kurmūr;18.755;82.938;85
+Kukkudākhandi;19.394;84.755;74
+Kullāda;19.969;84.633;56
+Kulad;20.843;85.167;43
+#IN;Rajasthan
+Kushālgarh;23.199;74.451;107
+Kumbhkot;24.618;76.001;66
+#IN;Tamil Nadu
+Kunjānpālaiyam;11.586;77.801;148
+Kumārapuram;8.292;77.321;147
+Kumaralingam;10.489;77.350;136
+Kumaragiri;8.745;78.052;133
+Kulattūr;11.849;77.751;127
+Kurumbalūr;11.236;78.801;124
+Kuhalur;11.434;77.496;118
+Kulattūr;10.705;78.551;111
+Kulattūr;9.003;78.193;106
+Kusavampatti;11.219;78.181;104
+Kunnattūr;11.273;77.411;88
+Kulappuram;8.322;77.149;77
+Kuruppanāyakkanpālaiyam;11.464;77.694;75
+Kunnattūr;12.348;78.510;73
+Kujjanūr;9.874;77.375;70
+Kullursandai;9.543;77.981;54
+Kūttankuli;8.217;77.781;51
+Kurukkuppatti;11.694;77.981;50
+Kuttālam;8.930;77.270;24
+#IN;Tripura
+Kumarghat;24.160;92.033;131
+#IN;Uttar Pradesh
+Kurāra;25.980;79.990;127
+Kurhātitra;26.083;83.931;17
+#IN;West Bengal
+Kumardubhi;23.742;86.779;48
+#IQ;Erbil
+Kuchka;37.036;43.850;27
+#IR;Alborz Province
+Qāsemābād-e Kūchak;35.912;50.672;19
+Kūshkdar;35.990;50.763;9
+#IR;Ardabil Province
+Kūjanaq;38.491;47.511;19
+Kūrā’īm;37.955;48.236;8
+#IR;East Azerbaijan
+Kujuvar;38.060;46.138;60
+Kūzeh Kanān;38.191;45.580;47
+Ravesht-e Kūchak;37.381;46.070;15
+Kūshk;38.137;45.588;9
+Jūqān-e Kūchak;37.779;46.777;5
+#IR;Fars
+Kūrūnī;29.533;52.505;57
+Do Kūhak;29.792;52.416;45
+Kūrdeh;27.782;54.423;36
+Kūhanjān;29.230;52.959;33
+Kūdīān;29.846;52.205;10
+Kūshk-e Sar Tang;28.751;52.850;8
+#IR;Gilan Province
+Kūcheşfahān;37.278;49.772;100
+Kūmeleh;37.155;50.174;65
+#IR;Golestan
+Tūtlī-ye Kūchak;37.289;55.229;13
+#IR;Hormozgan
+Kūshk-e Nār;27.251;52.867;33
+Kūhestak;26.802;57.027;31
+#IR;Isfahan
+Kūshk;32.642;51.500;132
+Kūhpāyeh;32.715;52.439;55
+#IR;Kerman
+Kūhbanān;31.410;56.283;108
+Kūh Sefīd;29.276;56.801;28
+#IR;Khuzestan
+Kūt-e Navāşer;31.223;48.660;56
+Shahrak-e Kūlūrī;32.353;48.471;19
+Kūy-e Montaz̧erī;31.242;48.670;19
+#IR;Lorestan Province
+Kūhnānī;33.403;47.327;78
+#IR;Māzandarān
+Kūhī Kheyl;36.689;52.913;22
+Kūk Deh;36.491;52.253;9
+Kūb Sarā;36.308;52.629;8
+Pā’īn Kūlā;36.490;53.127;6
+Kūhsār Kandeh;36.559;53.336;5
+#IR;Qazvin Province
+Kūrāneh;36.276;50.124;17
+Kūhīn;36.371;49.663;14
+#IR;Razavi Khorasan
+Kūshk-e Mehdī;36.390;59.565;48
+#IR;Tehran
+Kuhsar;35.965;50.791;109
+#IR;West Azerbaijan
+Kūchashmak;38.150;44.790;6
+#IT;Trentino-Alto Adige
+Caines - Kuens;46.700;11.170;3
+#JO;Ajloun
+Kufrinjah;32.298;35.702;0
+#JP;Ehime
+Kuma;33.657;132.902;74
+#JP;Fukui
+Kumagawa;35.444;135.901;140
+#JP;Fukushima
+Kusano;37.700;140.750;13
+Kumamachi;37.385;141.011;8
+#JP;Gunma
+Kusatsu;36.617;138.600;63
+#JP;Hokkaido
+Kuriyama;43.055;141.784;113
+Kuromatsunai;42.668;140.306;28
+#JP;Iwate
+Kuzumaki;40.041;141.440;56
+#JP;Kagoshima
+Kurino;31.950;130.717;91
+Kurio;30.271;130.424;18
+#JP;Nagano
+Kuryūgawa;36.031;138.555;10
+#JP;Okinawa
+Kumejima;26.341;126.805;72
+Kunigami;26.759;128.163;49
+#JP;Tokyo
+Kuramae;35.703;139.791;74
+#JP;Wakayama
+Kudoyama;34.289;135.560;39
+#JP;Yamagata
+Kuriyazawa;38.900;140.250;72
+#KE;Kirinyaga County
+Kutus;-0.575;37.327;91
+#KG;Batken
+Kulundu;40.106;69.641;82
+#KH;Banteay Meanchey
+Kuttasat;13.587;102.763;67
+#KH;Preah Vihear
+Kuleaen;13.821;104.698;0
+#KI;Gilbert Islands
+Kuma Village;3.173;172.960;6
+#KZ;Abai Region
+Kurchatov;50.756;78.542;107
+#KZ;East Kazakhstan
+Kurchum;48.566;83.661;88
+#KZ;Karaganda
+Kushoky;50.231;73.401;39
+#KZ;Mangystau
+Kuryk;43.180;51.681;118
+#KZ;Zhambyl
+Kulan;42.910;72.716;131
+#LK;North Western Province
+Kuliyapitiya;7.469;80.040;69
+#LT;Kaunas
+Kulautuva;54.942;23.642;14
+#LT;Marijampolė County
+Kudirkos Naumiestis;54.774;22.861;20
+#LT;Panevėžys
+Kupiskis;55.840;24.980;83
+#LT;Siauliai
+Kuršėnai;56.003;22.937;108
+#LV;Kuldīga Municipality
+Kuldīga;56.974;21.957;99
+#ME;Opština Nikšić
+Kuta;42.741;19.119;10
+#MK;Bitola
+Kukurečani;41.096;21.325;24
+#MK;Strumica
+Kuklis;41.405;22.665;44
+#MV;Dhaalu Atholhu
+Kudahuvadhoo;2.671;72.894;16
+#MV;Haa Dhaalu Atholhu
+Kulhudhuffushi;6.622;73.070;95
+#MX;Chiapas
+Kulaktik;16.874;-92.474;8
+#MX;Puebla
+Kuwik Chuchut;20.112;-97.611;8
+#MX;Yucatán
+Kuchel;20.850;-89.898;9
+Kunche;20.911;-88.303;8
+Kuxeb;20.858;-87.870;7
+#MY;Johor
+Kukup;1.323;103.443;14
+#MY;Kedah
+Kuala Nerang;6.258;100.613;78
+Pengkalan Kundor;6.078;100.360;53
+Kuala Teriang;6.364;99.715;30
+Kuala Pegang;5.636;100.809;25
+Kuala Sanglang;6.261;100.196;19
+Kampung Kuala Selama;5.238;100.683;16
+Kampung Haji Kudong;5.583;100.362;11
+#MY;Kelantan
+Kampung Kuala Balah;5.417;101.917;102
+Kuala Geris;5.383;102.067;20
+#MY;Melaka
+Kuala Sungai Baru;2.359;102.035;123
+Kampung Kuala Linggi;2.385;101.973;27
+#MY;Negeri Sembilan
+Kuala Klawang;2.939;102.070;33
+#MY;Pahang
+Kuala Pahang;3.532;103.462;125
+Kuala Rompin;2.817;103.483;104
+#MY;Penang
+Kampung Kuala Muda;5.574;100.340;46
+#MY;Perak
+Kampung Kuala Sepetang;4.543;100.660;13
+#MY;Perlis
+Kuala Perlis;6.400;100.133;139
+#MY;Sabah
+Kampung Kunak;4.686;118.249;138
+Kampung Kundassang;5.982;116.571;113
+#MY;Sarawak
+Kuala Baram;4.585;113.990;26
+Kampung Kuala Matu;2.717;111.467;24
+#MY;Terengganu
+Kuala Besut;5.833;102.555;24
+Kampung Kuala Besut;5.833;102.551;24
+#NG;Borno State
+Kwaya Kusar;10.503;11.843;0
+#NG;Kaduna State
+Kujama;10.458;7.638;130
+#NG;Kano State
+Kura;11.772;8.426;95
+Kunchi;12.503;8.271;0
+Kumbotso;11.890;8.503;0
+Dawakin Kudu;11.837;8.597;0
+#NG;Katsina State
+Kusada;12.466;7.978;0
+Kurfi;12.666;7.485;0
+#NG;Niger State
+Kuta;9.869;6.710;75
+Kusheriki;10.537;6.437;69
+Kutigi;9.201;5.595;0
+#NG;Yobe State
+Gwio Kura;12.675;11.067;71
+#NI;South Caribbean Coast
+Kukra Hill;12.241;-83.745;0
+#NL;Limburg
+Kunrade;50.878;5.931;34
+#NL;North Holland
+Kudelstaart;52.234;4.751;92
+#NL;Overijssel
+Kuinre;52.788;5.840;8
+#NP;Gandaki Pradesh
+Kusma;28.223;83.683;68
+#NZ;Auckland
+Kumeu;-36.767;174.567;85
+#NZ;Waikato Region
+Te Kuiti;-38.336;175.170;49
+#PA;Ngöbe-Buglé Comarca
+Kusapín;9.182;-81.888;14
+#PG;Chimbu Province
+Kundiawa;-6.020;144.969;94
+#PG;Gulf Province
+Kukipi;-8.209;146.144;9
+#PG;Jiwaka Province
+Kurumul;-5.855;144.631;0
+#PG;Milne Bay Province
+Kulumadau;-9.085;152.719;25
+#PH;Autonomous Region in Muslim Mindanao
+Kulase;5.905;120.957;71
+Kulay-Kulay;5.945;121.233;28
+Kungtad;5.557;120.847;25
+Kulempang;7.519;124.390;24
+#PH;Central Luzon
+Lawang Kupang;15.348;120.858;26
+#PH;Central Visayas
+Kuanos;10.283;123.780;22
+#PH;Soccsksargen
+Kudanding;6.588;124.633;37
+Kulaman;6.460;124.088;34
+#PH;Western Visayas
+Kumalisquis;10.507;123.203;28
+#PH;Zamboanga Peninsula
+Kumalarang;7.748;123.144;69
+#PL;Greater Poland
+Kuślin;52.364;16.315;6
+#PL;Kujawsko-Pomorskie
+Aleksandrów Kujawski;52.877;18.693;123
+Piotrków Kujawski;52.551;18.499;50
+Brześć Kujawski;52.605;18.902;45
+Izbica Kujawska;52.421;18.763;28
+Złotniki Kujawskie;52.899;18.146;24
+Lubień Kujawski;52.406;19.164;13
+#PL;Lesser Poland
+Kuków;49.733;19.485;13
+Kurów;49.722;19.435;6
+#PL;Lower Silesia
+Kudowa-Zdrój;50.443;16.244;102
+Kuźniki;51.125;16.951;56
+Kunice;51.222;16.248;11
+#PL;Lublin
+Kurów;51.389;22.186;28
+#PL;Lubusz
+Kunice Żarskie;51.599;15.165;30
+Stare Kurowo;52.857;15.677;21
+#PL;Mazovia
+Kuczbork-Wieś;53.083;20.043;6
+Kuczbork-Osada;53.086;20.048;3
+#PL;Opole Voivodeship
+Kup;50.807;17.884;12
+Kujawy;50.443;17.807;8
+#PL;Podlasie
+Kuźnica;53.511;23.650;17
+#PL;Silesia
+Kuźnia Raciborska;50.201;18.311;55
+#PL;Subcarpathia
+Kuryłówka;50.300;22.466;17
+#PL;Warmia-Masuria
+Kurzętnik;53.399;19.579;31
+#PL;Świętokrzyskie
+Kunów;50.962;21.281;31
+#PS;West Bank
+Kūbar;31.987;35.158;35
+Kufayrit;32.444;35.202;24
+Kurzah;31.441;35.000;8
+#QA;Baladiyat ad Dawhah
+Farīj Kulayb;25.313;51.493;333
+#RS;Central Serbia
+Kuršumlija;43.138;21.273;0
+Kučevo;44.477;21.670;0
+#RS;Vojvodina
+Kumane;45.539;20.229;43
+Kulpin;45.402;19.588;32
+Kupusina;45.738;19.011;27
+Kupinovo;44.707;20.050;20
+Kuštilj;45.035;21.380;12
+Kupinik;45.293;21.137;5
+Kula;45.609;19.526;0
+#RU;Adygeya Republic
+Kuzhorskaya;44.675;40.310;36
+#RU;Altai
+Kupchegen;50.620;86.425;6
+#RU;Altai Krai
+Kusak;53.224;78.934;17
+Kur’ya;51.601;82.289;0
+#RU;Arkhangelskaya
+Kuloy;61.030;42.493;66
+#RU;Bashkortostan Republic
+Kushnarënkovo;55.105;55.351;106
+Kudeyevskiy;54.876;56.757;29
+#RU;Buryatiya Republic
+Kurumkan;54.321;110.307;58
+Kudara-Somon;50.160;107.396;15
+Bol’shoy Kunaley;51.432;107.609;12
+#RU;Chechnya
+Kulary;43.240;45.504;47
+#RU;Chelyabinsk
+Kunashak;55.702;61.549;60
+#RU;Chuvash Republic
+Kugesi;56.029;47.293;115
+#RU;Dagestan
+Kafyr-Kumukh;42.838;47.154;43
+Kuli;42.018;47.243;39
+Kurakh;41.585;47.782;34
+Kurkent;41.712;48.115;32
+Kubachi;42.086;47.603;30
+Kumukh;42.170;47.116;27
+Kurush;41.284;47.835;8
+#RU;Irkutsk Oblast
+Kuytun;54.339;101.508;106
+Kutulik;53.353;102.786;54
+Kultuk;51.721;103.696;42
+#RU;Ivanovo Oblast
+Kuznechikha;57.216;42.335;32
+#RU;Jewish Autonomous Oblast
+Kul’dur;49.205;131.637;20
+#RU;Kabardino-Balkariya Republic
+Nizhniy Kurkuzhin;43.748;43.350;37
+Kuba-Taba;43.776;43.443;32
+Verkhniy Kurkuzhin;43.696;43.275;31
+#RU;Kaluga Oblast
+Kurovskoye;54.543;36.003;36
+Kudinovo;54.999;36.253;34
+#RU;Karachayevo-Cherkesiya Republic
+Kumysh;43.883;41.893;43
+Kurdzhinovo;43.988;40.955;42
+Krasnyy Kurgan;43.942;42.611;32
+#RU;Khanty-Mansia
+Kuminskiy;58.667;66.567;29
+#RU;Kirov Oblast
+Kumëny;58.108;49.913;51
+#RU;Komi
+Ust’-Kulom;61.688;53.689;52
+#RU;Krasnodar Krai
+Kurchanskaya;45.222;37.572;66
+Otrado-Kubanskoye;45.244;40.841;37
+Kubanskiy;45.929;40.581;32
+Kuban’;45.354;40.410;26
+Kuchugury;45.407;36.956;25
+#RU;Krasnoyarsk Krai
+Kuragino;53.888;92.682;141
+#RU;Kuzbass
+Kuzedeyevo;53.331;87.202;34
+#RU;Leningradskaya Oblast'
+Kurortnyy;60.166;29.908;706
+Kuz’molovskiy;60.109;30.491;128
+Kuznechnoye;61.115;29.875;47
+Kuyvozi;60.319;30.436;12
+#RU;Lipetsk Oblast
+Kuz’minskiye Otverzhki;52.696;39.470;15
+#RU;Mariy-El Republic
+Kuzhener;56.811;48.915;58
+Russkiy Kukmor;56.672;48.141;19
+#RU;Moscow
+Kuntsevo;55.742;37.402;1475
+Novyye Kuz’minki;55.700;37.750;1430
+Kuz’minki;55.700;37.800;1430
+Kur’yanovo;55.656;37.701;300
+#RU;Moscow Oblast
+Kuskovo;55.738;37.795;300
+Kupavna;55.746;38.131;110
+Kurilovo;55.373;37.377;17
+Kuznetsovo;55.505;38.343;10
+Novaya Kupavna;55.815;38.109;8
+Kur’yanovo;56.026;35.729;6
+#RU;Nizhny Novgorod Oblast
+Kuznechikha;56.275;44.037;7
+#RU;Novgorod Oblast
+Kulotino;58.450;33.383;34
+#RU;Novosibirsk Oblast
+Kudryashovskiy;55.097;82.774;39
+#RU;Orenburg Oblast
+Kurmanayevka;52.507;52.066;46
+#RU;Perm Krai
+Kuyeda;56.431;55.591;96
+Kukushtan;57.646;56.495;49
+Kultayevo;57.895;55.938;42
+#RU;Pskov Oblast
+Kun’ya;56.293;30.980;0
+#RU;Republic of Tyva
+Kungurtug;50.598;97.525;18
+#RU;Rostov
+Kuleshovka;47.079;39.555;147
+Matveyev Kurgan;47.567;38.869;143
+Sokolovo-Kundryuchenskiy;47.835;39.947;96
+Kuybyshevo;47.814;38.912;58
+#RU;Ryazan Oblast
+Kuz’minskoye;54.867;39.659;5
+#RU;Sakha
+Nizhniy Kuranakh;58.824;125.523;68
+Ust-Kuyga;70.002;135.549;15
+#RU;Sakhalin Oblast
+Yuzhno-Kurilsk;44.027;145.861;78
+Kuril’sk;45.227;147.878;16
+#RU;Samara Oblast
+Kurumoch;53.490;50.037;64
+#RU;St. Petersburg
+Kupchino;59.859;30.388;542
+Kushelevka;59.993;30.364;20
+#RU;Stavropol Kray
+Kurskaya;44.043;44.455;120
+Kursavka;44.462;42.504;110
+#RU;Sverdlovsk Oblast
+Kuzino;57.022;59.441;32
+#RU;Tatarstan Republic
+Kuybyshevskiy Zaton;55.159;49.170;29
+#RU;Tula Oblast
+Kurkino;53.426;38.656;59
+#RU;Tver Oblast
+Kuvshinovo;57.029;34.179;110
+Kuzhenkino;57.761;33.951;34
+#RU;Ulyanovsk
+Kuzovatovo;53.547;47.686;86
+Staraya Kulatka;52.729;47.621;60
+#RU;Vladimir Oblast
+Kurlovo;55.433;40.485;73
+#RU;Volgograd Oblast
+Kumylzhenskaya;49.882;42.586;81
+#RU;Vologda Oblast
+Kuzino;59.777;38.310;14
+#RU;Yamalo-Nenets
+Kutop’yugan;66.333;70.383;10
+#RU;Yaroslavl Oblast
+Kurba;57.561;39.498;15
+Kukoboy;58.701;39.914;11
+#RU;Zabaykalskiy (Transbaikal) Kray
+Kuanda;56.327;116.093;96
+Kurort-Darasun;51.202;113.714;33
+Kusocha;50.703;115.640;11
+#SB;Honiara
+Kukum;-9.435;159.982;25
+#SD;Blue Nile
+Kurmuk;10.557;34.287;104
+#SE;Gävleborg
+Kungsgården;60.600;16.617;8
+#SE;Skåne
+Kurland;55.375;13.083;6
+#SE;Stockholm
+Kungsholmen;59.332;18.041;694
+Kungsängen;59.479;17.748;102
+Kummelnäs;59.350;18.283;34
+Kungsberga;59.405;17.629;7
+#SE;Västernorrland
+Kungsgården;63.000;17.833;10
+#SE;Västmanland
+Kungsör;59.422;16.097;59
+#SE;Västra Götaland
+Kungshamn;58.363;11.259;37
+#SI;Municipality of Kungota
+Zgornja Kungota;46.639;15.615;5
+#SI;Municipality of Kuzma
+Kuzma;46.835;16.081;4
+#SK;Bratislava Region
+Kuchyňa;48.406;17.157;18
+#SK;Prešov Region
+Kurima;49.226;21.454;11
+Kurov;49.342;21.136;7
+#SK;Trnava Region
+Kúty;48.660;17.028;40
+Kútniky;47.967;17.667;15
+Kuklov;48.639;17.073;8
+#SL;Northern Province
+Kukuna;9.398;-12.665;77
+#SY;Aleppo
+Kuwayris Sharqī;36.167;37.538;0
+#SY;Hama
+Kurnāz;35.390;36.488;0
+#SZ;Shiselweni
+Kubuta;-26.880;31.481;20
+#TH;Kalasin
+Kuchinarai;16.541;104.050;205
+#TH;Maha Sarakham
+Kut Rang;16.094;103.010;0
+#TH;Sakon Nakhon
+Kut Bak;17.089;103.819;0
+Kusuman;17.333;104.331;0
+#TH;Ubon Ratchathani
+Kut Khaopun;15.793;104.998;0
+#TH;Udon Thani
+Kumphawapi;17.109;103.015;0
+Ku Kaeo;17.172;103.153;0
+#TH;Yasothon
+Kut Chum;16.033;104.339;0
+#TM;Balkan
+Kuruždeý;38.341;56.742;11
+#TM;Lebap
+Künjek;37.563;66.422;7
+#TR;Adana
+Kurttepe;37.055;35.276;70
+Kuzupınarlı;36.747;35.567;15
+Kuyumcular;37.033;35.154;6
+Kuytucak;37.594;35.710;6
+#TR;Adıyaman Province
+Kuyulu;37.506;38.225;15
+Kutluca;37.593;37.977;10
+Kurugöl;37.649;37.769;7
+Kuyucak;37.863;38.344;0
+#TR;Afyonkarahisar Province
+Kusura;38.365;30.228;9
+#TR;Antalya
+Kurşunlu;37.076;30.810;22
+Kumköy;36.883;30.952;11
+Kumluca;36.370;30.287;0
+#TR;Ardahan
+Küçük Altınbulak;40.801;42.805;8
+Kuytuca;40.775;42.744;7
+Kurtkale;41.265;43.126;2
+#TR;Artvin
+Küre;41.284;41.563;38
+#TR;Aydın
+Kuyucak;37.913;28.459;70
+Kuyulu;37.838;27.794;14
+Kurtuluş;37.943;28.617;14
+Kuruköy;37.561;28.071;7
+#TR;Ağrı
+Kurtuluş;39.710;43.047;26
+Abdulvehap Küfrevi;39.235;42.892;16
+Kumluca;39.595;43.439;15
+Yukarı Küpkıran;39.707;43.255;11
+Kümbet;39.601;43.005;9
+Kuşburnu;39.446;43.673;5
+#TR;Balıkesir
+Kucukkoy;39.290;26.687;120
+#TR;Bartın
+Kumluca;41.447;32.468;25
+Kurucaşile;41.838;32.716;21
+Kurt;41.553;32.415;7
+#TR;Bilecik
+Küre;40.089;30.153;10
+Küplü;40.098;30.000;7
+#TR;Bitlis
+Küçüksu;38.439;42.319;0
+#TR;Bolu
+Kürkçüler;40.733;32.213;25
+#TR;Burdur
+Kuşbaba;37.447;30.428;8
+#TR;Bursa Province
+Küçükkumla;40.470;29.102;46
+Kurşunlu;40.037;29.660;35
+Kumkadı;40.155;28.464;8
+Kurşunlu;40.360;29.023;8
+#TR;Canakkale
+Kumkale;39.981;26.237;10
+Küçükkuyu;39.549;26.605;0
+#TR;Denizli
+Kutlubey;38.279;29.354;6
+#TR;Diyarbakır Province
+Kuyular;38.431;40.275;30
+Kuşlukçayırı;37.904;39.568;10
+Kuyuköy;38.151;39.366;10
+Kumgölü;38.234;41.121;6
+#TR;Düzce
+Kültür;40.850;30.940;23
+Kumluca;40.776;31.329;11
+#TR;Edirne
+Küplü;41.107;26.352;28
+Kumdere;40.867;26.367;8
+#TR;Elazığ
+Kuşsarayı;38.451;38.679;2
+#TR;Erzincan
+Kuruçay;39.640;38.474;0
+#TR;Gaziantep
+Küllü;37.075;37.581;10
+Kumla;36.951;37.991;6
+Kuzuyatağı;37.284;37.776;6
+#TR;Gümüşhane Province
+Kürtün;40.695;39.095;38
+#TR;Hatay
+Kuzeytepe;36.265;36.154;49
+Kuşalanı;36.096;36.010;6
+Kumlu;36.364;36.455;0
+#TR;Isparta
+Kumdanlı;38.324;30.976;12
+Kuyucak;38.232;31.232;7
+#TR;Istanbul
+Kumburgaz;41.030;28.454;119
+Kuzguncuk;41.033;29.033;42
+Kumköy;41.245;29.040;39
+Kuruçeşme;41.057;29.033;28
+Kurna;40.959;29.336;12
+#TR;Iğdır
+Küllük;39.985;43.919;30
+#TR;Kahramanmaraş
+Kürecik;38.337;37.741;0
+#TR;Kars Province
+Aşağı Kümbet;40.148;43.137;14
+Kümbetli;40.541;43.003;13
+Kuloğlu;40.093;42.954;10
+Yukarı Kümbet;40.139;43.127;10
+#TR;Kastamonu
+Küre;41.806;33.712;39
+Kuzyaka;41.232;33.723;0
+#TR;Kocaeli
+Kullar;40.724;29.989;88
+Kurtyeri;41.126;30.233;8
+#TR;Konya
+Kuyulusebil;38.654;32.530;20
+Kurthasanlı;38.326;32.175;0
+#TR;Malatya
+Kuluncak;38.877;37.663;85
+Kurşunlu;38.653;37.851;0
+#TR;Mardin
+Kutlubey;37.307;41.177;17
+Kumlu;37.172;40.736;13
+Kuyulu;37.159;40.793;5
+#TR;Mersin
+Kuskan Yaylası;36.505;33.225;18
+Kurtuluş;36.633;33.551;11
+Kurtuluş;36.341;34.010;11
+Kulak;36.795;34.868;10
+Kustulu;36.681;34.100;8
+Kuzucubelen;36.840;34.438;5
+#TR;Nevşehir Province
+Kurugöl;38.433;34.516;9
+#TR;Samsun
+Kutlukent;41.219;36.414;9
+Kumral;41.261;35.136;6
+#TR;Sivas
+Kuşkayası;39.061;37.079;0
+#TR;Tekirdağ
+Kumbağ;40.882;27.459;21
+#TR;Trabzon
+Küçükdere;40.807;40.055;0
+#TR;Çankırı
+Kurşunlu;40.841;33.260;120
+#TR;Çorum
+Kuruçay;40.609;34.128;6
+#TR;İzmir Province
+Küçükçiğli;38.502;27.053;218
+Kuşçular;38.299;26.750;35
+Küçükbahçe;38.557;26.393;0
+#TR;Şanlıurfa
+Küçükkendirci;36.906;38.346;15
+Küplüce;36.812;39.022;8
+Küçük Ziyaret;36.943;38.462;5
+#TR;Şırnak
+Kumçatı;37.473;42.316;50
+Kurucu;37.234;42.069;8
+#TV;Niutao
+Kulia Village;-6.108;177.334;2
+#UA;Chernihiv Oblast
+Kulykivka;51.373;31.646;49
+Kudrivka;51.649;32.634;8
+Kunashëvka;51.041;32.014;6
+#UA;Chernivtsi
+Kupka;48.048;25.782;27
+Valya Kuzmyna;48.185;26.018;19
+Velykyy Kuchuriv;48.190;25.896;14
+Malyy Kuchuriv;48.465;25.907;13
+Kulishivka;48.550;27.204;11
+Kulykivka;48.094;26.169;7
+Kulivtsi;48.633;25.828;6
+Kut;48.200;26.033;5
+#UA;Crimea
+Kurman;45.503;34.301;111
+Yedy-Kuyu;45.299;35.777;74
+Kurskoye;45.029;34.936;12
+Kukushkino;45.719;33.390;10
+Nizhnyaya Kutuzovka;44.708;34.380;10
+Kumovo;45.838;33.619;9
+Verkhnyaya Kutuzovka;44.722;34.370;8
+Kurgannoye;45.069;33.939;7
+#UA;Dnipropetrovsk
+Kurylivka;48.576;34.605;26
+Kudashivka;48.272;34.042;11
+#UA;Donetsk
+Kurakhivka;48.031;37.372;26
+Kulykivske;48.109;38.543;10
+Kuznetsovo-Mykhailivka;47.458;38.212;10
+Kurdyumivka;48.470;37.957;8
+#UA;Ivano-Frankivsk
+Stari Kuty;48.279;25.163;51
+Kuty;48.262;25.179;40
+#UA;Kharkiv
+Kupyansk-Vuzlovyi;49.671;37.643;82
+Kurylivka;49.660;37.703;36
+Kulynychi;49.982;36.383;30
+Kunie;49.392;37.246;1
+#UA;Kherson
+Nova Kuban;47.114;33.346;5
+#UA;Khmelnytskyi
+Kutkivtsi;49.132;26.371;14
+Kupil;49.607;26.514;8
+Slobidka-Kulchiievetska;48.662;26.662;0
+#UA;Kirovohrad
+Kutsevolivka;48.872;33.819;13
+Kukolivka;48.642;33.289;6
+#UA;Kyiv City
+Kurenivka;50.494;30.471;238
+Kulykove;50.492;30.616;63
+Kuchmyn Yar;50.430;30.485;29
+#UA;Kyiv Oblast
+Kukhari;50.819;29.592;7
+#UA;Lviv
+Kulykiv;49.980;24.078;40
+Kulykiv;50.314;24.818;38
+Kulykiv;49.992;24.045;0
+#UA;Mykolaiv
+Kulbakyne;46.915;32.080;54
+Kutsurub;46.653;31.618;21
+Kuriachi Lozy;48.084;30.348;17
+Kumari;47.936;30.669;12
+Kuznetsove;47.753;30.966;7
+Kumari;47.913;30.653;6
+#UA;Odesa
+Kubey;45.791;28.745;65
+Kulevcha;46.033;29.940;40
+Kuchurhan;46.722;29.978;37
+Kurisove;46.969;30.959;37
+Kuyalnyk;47.730;29.562;15
+Stara Kulna;47.695;29.315;11
+Kurortne;45.939;30.299;8
+Kubanka;46.703;30.727;6
+Malyy Kuyalnyk;47.732;29.592;5
+#UA;Poltava
+Kustolovo-Sukhodilka;49.381;34.733;15
+Kumy;49.344;35.254;10
+Kustolovi Kushchi;49.241;34.300;8
+Kuntseve;49.382;34.376;6
+Kulazhyntsi;50.200;32.269;6
+#UA;Sumy
+Kuzemyn;50.144;34.652;20
+#UA;Ternopil
+Kupchyntsi;49.451;25.356;0
+#UA;Vinnytsia
+Murovani Kurylivtsi;48.718;27.531;59
+Kunka;48.822;29.273;0
+#UA;Volyn
+Kupychiv;50.994;24.716;9
+Velykyi Kurin;51.791;25.421;8
+Kukly;51.224;25.643;8
+#UA;Zakarpattia
+Kushnytsia;48.453;23.262;45
+Kushtanovytsia;48.449;22.785;8
+#UA;Zaporizhzhia
+Kushuhum;47.710;35.216;79
+#UA;Zhytomyr Oblast
+Kurne;50.453;28.092;0
+#US;Hawaii
+Royal Kunia;21.394;-158.027;145
+Kula;20.791;-156.327;65
+Kuli‘ou‘ou;21.288;-157.739;57
+Kuakini;21.321;-157.856;41
+Omao-Kukuiula;21.901;-159.486;35
+Kualapu‘u;21.153;-157.037;20
+Kurtistown;19.604;-155.057;13
+#US;Kentucky
+Kuttawa;37.059;-88.133;7
+#US;North Carolina
+Kure Beach;33.997;-77.907;21
+#US;Pennsylvania
+Kulpsville;40.243;-75.337;82
+Kutztown;40.517;-75.777;50
+Kulpmont;40.793;-76.472;29
+#UZ;Andijan Region
+Kuyganyor;40.854;72.307;0
+#YE;Raymah
+Kusmah;14.582;43.637;0
+#YE;Ta‘izz
+Qaryat Al kudshi al Ra'inah;13.691;43.872;8
+#YE;Ḩajjah
+Kuḩlān ‘Affār;15.733;43.719;0
+Ku‘aydinah;15.821;43.337;0
+Kushar;16.155;43.421;0
+#ZA;Mpumalanga
+Kumana;-24.750;31.221;52
+#ZA;Northern Cape
+Kuruman;-27.464;23.436;91
+#ZA;Western Cape
+Kurland;-33.945;23.493;48
+
+kubha;Kabul;AF
+kuito;Cuíto;AO
+ku ito;Cuíto;AO
+kuyito;Cuíto;AO
+ku ilamesa;Quilmes;AR
+kuorduoba;Córdoba;AR
+kumilla;Comilla;BD
+kumirra;Comilla;BD
+kulna;Khulna;BD
+kulno;Khulna;BD
+ku er na shi;Khulna;BD
+kuruna;Khulna;BD
+kutonu;Cotonou;BJ
+kuchawampa;Cochabamba;BO
+kuritib;Curitiba;BR
+kuritiwa;Curitiba;BR
+kuritiyba;Curitiba;BR
+kuriytyva;Curitiba;BR
+kuryciba;Curitiba;BR
+kurytyba;Curitiba;BR
+ku li qi ba;Curitiba;BR
+ku ri ti ba;Curitiba;BR
+kulichiba;Curitiba;BR
+kurichiba;Curitiba;BR
+kuritcibas;Curitiba;BR
+kuritipe;Curitiba;BR
+kujaba;Cuiabá;BR
+kuyaba;Cuiabá;BR
+ku ya ba;Cuiabá;BR
+ku i aba;Cuiabá;BR
+ku iyaba;Cuiabá;BR
+ku iaba;Cuiabá;BR
+kuiaba;Cuiabá;BR
+kuehbehk;Québec;CA
+kui bei ke shi;Québec;CA
+kumassi;Koumassi;CI
+kumboj;Kumba;CM
+kunes;Xinyuan;CN
+ku erle;Korla;CN
+kuerhlei;Korla;CN
+kuerhli;Korla;CN
+kuerle;Korla;CN
+kuriya;Korla;CN
+kurla;Korla;CN
+kurlya;Korla;CN
+ku er lei;Korla;CN
+kueolleo si;Korla;CN
+kumul;Hami;CN
+kumuru shi;Hami;CN
+kun shan;Kunshan;CN
+kunsan;Kunshan;CN
+kuilung kiang;Yunjinghong;CN
+kuanghsin;Shangrao;CN
+kuang chi;Wuxue;CN
+kukiang;Shaoguan;CN
+kukong;Shaoguan;CN
+kuei te;Shangqiu;CN
+ku chiu chhi;Quzhou;CN
+ku tsing fu;Qujing;CN
+kuoh ceng;Qujing;CN
+kutsing;Qujing;CN
+kuyintavo;Qingdao;CN
+kuang an;Guang’an;CN
+kuang hua;Laohekou;CN
+kuenming;Kunming;CN
+kun min;Kunming;CN
+kunmin;Kunming;CN
+kunamim;Kunming;CN
+kunaminga;Kunming;CN
+kuan yuan;Guangyuan;CN
+kuang juean;Guangyuan;CN
+kuang juan;Guangyuan;CN
+kuang yuan;Guangyuan;CN
+kuei shan;Huizhou;CN
+ku yuan;Guyuan;CN
+kuei chu;Guiyang;CN
+kuei yang;Guiyang;CN
+kuej jang;Guiyang;CN
+kui iong chhi;Guiyang;CN
+kuy hyang;Guiyang;CN
+kuei lin;Guilin;CN
+kuej lin;Guilin;CN
+kui lim su;Guilin;CN
+kuy hlin;Guilin;CN
+kuei;Guigang;CN
+kuej kang;Guigang;CN
+kui kang chhi;Guigang;CN
+kui kong su;Guigang;CN
+ku chia chen;Gucun;CN
+kuang chou;Guangzhou;CN
+kuvanco;Guangzhou;CN
+kuei ch ih;Chizhou;CN
+kuiju;Changyi;CN
+kui ju;Changyi;CN
+kuei hua;Hohhot;CN
+kuei sui;Hohhot;CN
+kuku khoto;Hohhot;CN
+kukuta;Cúcuta;CO
+ku ku ta;Cúcuta;CO
+kubos santjagas;Santiago de Cuba;CU
+kureferuto;Krefeld;DE
+kuito;Quito;EC
+kuehnka;Cuenca;EC
+kuenka;Cuenca;EC
+kuengka;Cuenca;EC
+kun ka;Cuenca;EC
+kum ombu;Kom Ombo;EG
+kurtupa;Córdoba;ES
+kuo zhan qu;Eixample;ES
+kumase;Kumasi;GH
+kumaso;Kumasi;GH
+kumassi;Kumasi;GH
+kumasy;Kumasi;GH
+ku ma xi;Kumasi;GH
+kumashi;Kumasi;GH
+kuichong;Kwai Chung;HK
+kui yong;Kwai Chung;HK
+kuta medan;Medan;ID
+kutha medan;Medan;ID
+kuta banda aceh;Banda Aceh;ID
+kuta raja;Banda Aceh;ID
+kutaradja;Banda Aceh;ID
+kutha banda aceh;Banda Aceh;ID
+kuta yogyakarta;Yogyakarta;ID
+kutha ngayogyakarta;Yogyakarta;ID
+kutha tegal;Tegal;ID
+kutha tarakan;Tarakan;ID
+kutha tanjungpinang;Tanjung Pinang;ID
+kutha tangerang;Tangerang;ID
+kutha surakarta;Surakarta;ID
+kutha surabaya;Surabaya;ID
+kutha sukabumi;Sukabumi;ID
+kutha semarang;Semarang;ID
+kuta samarinda;Samarinda;ID
+kutha samarinda;Samarinda;ID
+kuta pontianak;Pontianak;ID
+kutha pontianak;Pontianak;ID
+kun dian;Pontianak;ID
+kutha pekanbaru;Pekanbaru;ID
+kutha palembang;Palembang;ID
+kuta padang;Padang;ID
+kutha padang;Padang;ID
+kutha mataram;Mataram;ID
+kutha manado;Manado;ID
+kutha malang;Malang;ID
+kutha kendhari;Kendari;ID
+kutha kedhiri;Kediri;ID
+kutha denpasar;Denpasar;ID
+kutha cirebon;Cirebon;ID
+kutha bogor;Bogor;ID
+kutha bengkulu;Bengkulu;ID
+kutha bekasi;Bekasi;ID
+kuta bandung;Bandung;ID
+kutha bandhung;Bandung;ID
+kutha balikpapan;Balikpapan;ID
+kutha ambon;Ambon;ID
+kupanq;Kupang;ID
+kutha kupang;Kupang;ID
+kupan;Kupang;ID
+kutha batam;Batam;ID
+kudues;Jerusalem;IL
+kudus;Jerusalem;IL
+kullamalai;Kollam;IN
+kui long;Kollam;IN
+kudla;Mangaluru;IN
+kurmul;Kurnool;IN
+kurnul;Kurnool;IN
+kuleunuel;Kurnool;IN
+kuranula;Kurnool;IN
+kurnala;Kurnool;IN
+kukatpalle;Kukatpally;IN
+kukatpalli;Kukatpally;IN
+ku ka te pa er lai;Kukatpally;IN
+kukat palli;Kukatpally;IN
+kukatapalle;Kukatpally;IN
+kukatapalli;Kukatpally;IN
+kukkatapalli;Kukatpally;IN
+kukkatpalli;Kukatpally;IN
+kurkavun;Gurugram;IN
+kuntur;Guntur;IN
+kulbarga;Kalaburagi;IN
+kulparka;Kalaburagi;IN
+kuvahatti;Guwahati;IN
+kuvakatti;Guwahati;IN
+kutakeu;Cuttack;IN
+kuttaka;Cuttack;IN
+kurpah;Kadapa;IN
+kuchi bandar;Kochi;IN
+ku te bu er la pu er;Quthbullapur;IN
+kutaba ullapura;Quthbullapur;IN
+kutbullapura mandala;Quthbullapur;IN
+kut al amara;Al-Kut;IQ
+kut al imara;Al-Kut;IQ
+kum shaary;Qom;IR
+kumas;Qom;IR
+ku mu;Qom;IR
+kuvom;Qom;IR
+kuazvin;Qazvin;IR
+kurasiki;Kurashiki;JP
+kurasyiki;Kurashiki;JP
+kum ch on;Paju;KR
+kumch on ni;Paju;KR
+kuandzhu;Gwangju;KR
+kuangju;Gwangju;KR
+kunsan;Gunsan;KR
+kunzan;Gunsan;KR
+kunp o;Gunpo;KR
+kunpkho;Gunpo;KR
+kumi;Gumi;KR
+kumhae;Kimhae;KR
+kutha jeju;Jeju City;KR
+kuzulorda;Qyzylorda;KZ
+kuzuroruda;Qyzylorda;KZ
+kustanai;Kostanay;KZ
+kustanaj;Kostanay;KZ
+kustanay;Kostanay;KZ
+ku s ta ni;Kostanay;KZ
+ku si ta nai;Kostanay;KZ
+kums;Al Khums;LY
+kucala;Koutiala;ML
+kutiala;Koutiala;ML
+ku jia la;Koutiala;ML
+ku lun;Ulan Bator;MN
+kuautitlan iskal i;Cuautitlán Izcalli;MX
+kuehrnavaka;Cuernavaca;MX
+kuernavaka;Cuernavaca;MX
+ku ai na wa ka;Cuernavaca;MX
+ku eranavaka;Cuernavaca;MX
+kueleunabaka;Cuernavaca;MX
+kuerunabaka;Cuernavaca;MX
+kuwerinavaka;Cuernavaca;MX
+kuyernabhaka;Cuernavaca;MX
+kua cha kua er ke si;Coatzacoalcos;MX
+kuaukhtemok;Cuauhtémoc;MX
+kul jakan;Culiacán;MX
+kuliakan;Culiacán;MX
+kulijakan;Culiacán;MX
+kuljakanas;Culiacán;MX
+kulyakan;Culiacán;MX
+ku leiy kan;Culiacán;MX
+ku li ya kan;Culiacán;MX
+kuli akana;Culiacán;MX
+kuliyakana;Culiacán;MX
+kuliyakani;Culiacán;MX
+kuriakan;Culiacán;MX
+kuran;Klang;MY
+kuala terenganu;Kuala Terengganu;MY
+kuala trengganu;Kuala Terengganu;MY
+kuala trenganu;Kuala Terengganu;MY
+ku ala terengaganu;Kuala Terengganu;MY
+ku ala terenganu;Kuala Terengganu;MY
+kuallateuleng ganu;Kuala Terengganu;MY
+kuaratorenganu;Kuala Terengganu;MY
+kuwala tereniganu;Kuala Terengganu;MY
+kuyala terenganu;Kuala Terengganu;MY
+kuala lumpor;Kuala Lumpur;MY
+kualae lumpur;Kuala Lumpur;MY
+kualalumpura;Kuala Lumpur;MY
+ku a lalampura;Kuala Lumpur;MY
+ku ala lupura;Kuala Lumpur;MY
+ku alalampura;Kuala Lumpur;MY
+ku alalumpura;Kuala Lumpur;MY
+kuallalumpuleu;Kuala Lumpur;MY
+kuararunpuru;Kuala Lumpur;MY
+kuyalalamapura;Kuala Lumpur;MY
+kuala kuantan;Kuantan;MY
+kuala kuatan;Kuantan;MY
+ku antana;Kuantan;MY
+kuvantan;Kuantan;MY
+kuwanitani;Kuantan;MY
+kuyantana;Kuantan;MY
+kucingas;Kuching;MY
+ku ching;Kuching;MY
+kuchin;Kuching;MY
+kuciga;Kuching;MY
+kucim;Kuching;MY
+kucinga;Kuching;MY
+kuwilimane;Quelimane;MZ
+kuyelimena;Quelimane;MZ
+kuraisutochachi;Christchurch;NZ
+kuska;Cusco;PE
+kusko;Cusco;PE
+ku s ko;Cusco;PE
+ku si ke;Cusco;PE
+kucukko;Cusco;PE
+kusako;Cusco;PE
+kuseuko;Cusco;PE
+kusikwe;Cusco;PE
+kusuko;Cusco;PE
+kuzko;Cusco;PE
+kui song shi;Quezon City;PH
+kueta;Quetta;PK
+kuetta;Quetta;PK
+kui da;Quetta;PK
+kuvetta;Quetta;PK
+kuweta;Quetta;PK
+kurrachee;Karachi;PK
+kurrachi;Karachi;PK
+kujra;Gojra;PK
+kurakufu;Kraków;PL
+kurayovua;Craiova;RO
+kuestence;Constanţa;RO
+kustenja;Constanţa;RO
+kustenje;Constanţa;RO
+kustenji;Constanţa;RO
+kustence;Constanţa;RO
+kuruju napoka;Cluj-Napoca;RO
+kuibyschew;Samara;RU
+kuibyshev;Samara;RU
+kujbyshev;Samara;RU
+kuybyshev;Samara;RU
+kurs k;Kursk;RU
+ku er si ke;Kursk;RU
+kuleuseukeu;Kursk;RU
+kurasaka;Kursk;RU
+kurisiki;Kursk;RU
+kurusuku;Kursk;RU
+kurasunodaru;Krasnodar;RU
+kuazan;Kazan;RU
+kuzon;Kazan;RU
+kuvnetsk;Novokuznetsk;RU
+kuznetsk;Novokuznetsk;RU
+kurgon;Kurgan;RU
+kurqan;Kurgan;RU
+ku er gan;Kurgan;RU
+kuleugan;Kurgan;RU
+kuragana;Kurgan;RU
+kurigani;Kurgan;RU
+kurugan;Kurgan;RU
+kurasunoyarusuku;Krasnoyarsk;RU
+kusti;Kosti;SD
+kulab;Kŭlob;TJ
+kuljab;Kŭlob;TJ
+kulyab;Kŭlob;TJ
+kuniyah;Konya;TR
+kuon ja;Konya;TR
+kuag ramanmarash;Kahramanmaraş;TR
+kuchuk chekmejeh;Küçükçekmece;TR
+kuedzhuekdzhekmedzhe;Küçükçekmece;TR
+kustantiniyah;Istanbul;TR
+kueyiv;Kyiv;UA
+kuyiv;Kyiv;UA
+kuremenchuku;Kremenchuk;UA
+kulumbus;Columbus;US
+kulumbus;Columbus;US
+kutha oklahoma;Oklahoma City;US
+kuins;Queens;US
+kuriburando;Cleveland;US
+kumana;Cumaná;VE
+ku ma na;Cumaná;VE
+kui nkhon;Qui Nhon;VN
+kuinjon;Qui Nhon;VN
+ku nihoni;Qui Nhon;VN
+ku i nhana;Qui Nhon;VN
+ku i nhona;Qui Nhon;VN
+kuinyon;Qui Nhon;VN
+kuang ngaj;Quảng Ngãi;VN
+kuangngaj;Quảng Ngãi;VN
+ku anga naga i;Quảng Ngãi;VN
+kuangai;Quảng Ngãi;VN
+kuan sau;Quận Sáu;VN
+kuan muoi mot;Quận Mười Một;VN
+kuan muoi;Quận Mười;VN
+kuan ba;Quận Ba;VN
+kugompo city;East London;ZA

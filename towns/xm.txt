@@ -1,0 +1,7 @@
+#MX;Campeche
+Xmabén;19.235;-89.314;12
+#MX;Yucatán
+Xmuquel;20.896;-87.838;10
+Xmatkuil;20.864;-89.625;5
+
+xmvt sra;Amritsar;IN

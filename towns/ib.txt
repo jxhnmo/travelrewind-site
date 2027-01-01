@@ -1,0 +1,198 @@
+#AF;Parwan
+Ibrāhīm Khān;35.054;69.257;0
+#AL;Shkodër County
+Iballë;42.188;20.003;11
+#AR;Corrientes
+Itá Ibaté;-27.426;-57.338;41
+#AR;Entre Rios
+Puerto Ibicuy;-33.753;-59.178;45
+#AR;Formosa
+Ibarreta;-25.214;-59.858;87
+#AT;Upper Austria
+Ibm;48.067;12.967;5
+#BR;Alagoas
+Ibateguara;-8.973;-35.939;137
+#BR;Bahia
+Ibipitanga;-12.882;-42.486;149
+Ibirataia;-14.067;-39.641;149
+Ibiassucê;-14.259;-42.257;90
+Ibirapuã;-17.688;-40.109;89
+Nova Ibiá;-13.810;-39.626;65
+Ibiquera;-12.651;-40.934;37
+#BR;Ceará
+Ibaretama;-4.821;-38.823;134
+Ibicuitinga;-4.974;-38.639;126
+#BR;Espírito Santo
+Ibiraçu;-19.832;-40.370;117
+Ibitirama;-20.541;-41.667;95
+#BR;Minas Gerais
+Ibiraci;-20.462;-47.122;109
+Ibiaí;-16.861;-44.914;63
+Ibertioga;-21.430;-43.963;52
+Ibiracatu;-15.664;-44.164;51
+Ibitiúra de Minas;-22.062;-46.440;34
+Santa Rita de Ibitipoca;-21.563;-43.915;33
+Ibituruna;-21.152;-44.748;27
+#BR;Paraná
+Ibema;-25.119;-53.007;62
+#BR;Paraíba
+Ibiara;-7.501;-38.405;56
+#BR;Pernambuco
+Ibirajuba;-8.581;-36.179;73
+#BR;Rio Grande do Sul
+Ibiraiaras;-28.370;-51.636;68
+Ibiaçá;-28.057;-51.855;45
+Ibarama;-29.419;-53.135;37
+Ibirapuitã;-28.625;-52.511;37
+#BR;Santa Catarina
+Ibicaré;-27.092;-51.365;33
+Ibiam;-27.181;-51.237;20
+#BR;São Paulo
+Ibirá;-21.080;-49.241;117
+Ibirarema;-22.817;-50.072;64
+#CH;Schwyz
+Ibach;47.011;8.645;35
+#CH;Zurich
+Seen (Kreis 3) / Iberg;47.465;8.778;5
+#CI;Bas-Sassandra District
+Dapo-Iboké;4.730;-7.386;19
+#CI;Sassandra-Marahoue
+Iboguhé;6.548;-6.844;73
+#DE;Baden-Wurttemberg
+Ibach;47.733;8.067;4
+#DE;Lower Saxony
+Bad Iburg;52.155;8.042;116
+#ES;Andalusia
+Ibros;38.021;-3.503;30
+#ES;Aragon
+Ibdes;41.217;-1.833;6
+Ibieca;42.161;-0.209;1
+#ES;Basque Country
+Ibarrangelu;43.390;-2.634;5
+Ibarra;43.131;-2.065;0
+#ES;Castille and León
+Ibeas de Juarros;42.331;-3.535;13
+Ibrillos;42.454;-3.082;1
+#ES;Castille-La Mancha
+Casas Ibáñez;39.283;-1.467;44
+#ES;Extremadura
+Castañar de Ibor;39.628;-5.417;11
+Ibahernando;39.325;-5.918;6
+Bohonal de Ibor;39.785;-5.485;5
+Navalvillar de Ibor;39.584;-5.413;4
+Fresnedoso de Ibor;39.684;-5.509;3
+Mesas de Ibor;39.756;-5.546;2
+#ES;Madrid
+Ibiza;40.419;-3.674;215
+#FR;Hauts-de-France
+Saint-Crépin-Ibouvillers;49.263;2.078;11
+#FR;Occitanie
+Ibos;43.233;0.001;26
+#GA;Estuaire
+Iboundji;0.870;9.586;21
+#GB;England
+Ibstock;52.686;-1.400;56
+#GM;Banjul
+Ibo Town;13.435;-16.676;274
+#HU;Szabolcs-Szatmár-Bereg
+Ibrány;48.123;21.710;69
+#IL;Haifa
+Ibṭīn;32.761;35.114;28
+#IL;Northern District
+I‘billīn;32.822;35.193;136
+#IN;Delhi
+Ibrāhīmpur;28.776;77.178;106
+#IN;Telangana
+Ibrāhīmpatan;17.196;78.651;123
+#IQ;Duhok
+Ibrāhīm al Khalīl;37.140;42.570;0
+#ME;Rožaje Municipality
+Ibarac;42.836;20.162;31
+#MX;Guanajuato
+Ibarrilla;21.187;-101.646;21
+San Pedro de Ibarra;21.484;-101.542;12
+#MX;Jalisco
+San Nicolás de Ibarra;20.330;-103.130;14
+#MX;Michoacán
+Ibarra;20.230;-102.623;18
+La Ibérica (La Gotera);19.165;-101.916;13
+#MX;Nayarit
+Pozo de Ibarra;21.866;-105.280;32
+#MX;Oaxaca
+Francisco Ibarra Ramos;17.978;-97.917;11
+#MY;Pahang
+Bukit Ibam;3.164;102.978;26
+#MZ;Cabo Delgado Province
+Ibo;-12.343;40.586;57
+#NG;Akwa Ibom State
+Ikot Ibritam;4.812;7.614;0
+Ibiaku Ntok Okpo;5.309;7.711;0
+#NG;Ebonyi State
+Iboko;6.407;8.233;0
+#NG;Enugu State
+Ibagwa-Aka;6.919;7.399;0
+#NG;Osun State
+Ibokun;7.787;4.730;0
+#PE;Loreto
+Iberia;-5.667;-74.150;0
+#PE;Madre de Dios
+Iberia;-11.406;-69.493;44
+#PH;Cagayan Valley
+Ibung;16.609;121.186;45
+#PH;Calabarzon
+Ibaan;13.818;121.133;94
+Ibabang Tayuman;13.404;122.516;53
+Tagbacan Ibaba;13.603;122.369;48
+Tayabas Ibaba;13.622;122.281;22
+#PH;Central Luzon
+Iba;15.454;120.410;46
+#PH;Eastern Visayas
+Ibarra;10.125;124.884;31
+#PH;Western Visayas
+Ibajay;11.820;122.162;27
+#PS;West Bank
+‘Ibwayn;32.031;35.200;31
+Dayr Ibzī‘;31.917;35.121;20
+#RO;Botoșani County
+Ibăneşti;48.067;26.367;42
+#RO;Brăila County
+Ibrianu;45.248;27.382;8
+#RO;Dâmbovița County
+Ibrianu;44.775;25.844;10
+#RO;Mureș County
+Ibăneşti;46.767;24.933;44
+Ibănești-Pădure;46.759;24.987;5
+#RO;Vaslui County
+Ibănești;46.395;27.625;7
+#RU;Chuvash Republic
+Ibresi;55.301;47.038;91
+#TR;Antalya
+İbradı;37.097;31.599;89
+#TR;Burdur
+İbecik;36.987;29.413;7
+#TR;Edirne
+İbriktepe;41.010;26.503;0
+#TR;Iğdır
+Hoca İbrahim Güneş Mahallesi;39.910;43.981;10
+#US;Missouri
+Iberia;38.090;-92.293;7
+#UZ;Fergana
+Ibrat;40.554;71.147;0
+#ZA;KwaZulu-Natal
+Ibisikululwa;-30.411;29.892;36
+#ZM;Copperbelt
+Ibenga;-13.367;28.433;141
+
+ibin;Yibin;CN
+ibage;Ibagué;CO
+ibagu;Ibagué;CO
+ibagve;Ibagué;CO
+ibara;Ibarra;EC
+ibaragi;Ibaraki;JP
+ibalaki si;Ibaraki;JP
+ibanobo;Ivanovo;RU
+ibhanobho;Ivanovo;RU
+ibas;Ibb;YE
+ibeu;Ibb;YE
+ibhayi;Gqeberha;ZA
+ibloemfontein;Bloemfontein;ZA

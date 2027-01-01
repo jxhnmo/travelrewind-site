@@ -1,0 +1,316 @@
+#AL;Kukës County
+Bytyç;42.310;20.203;0
+#AM;Aragatsotn
+Byurakan;40.339;44.273;43
+#AM;Ararat
+Byuravan;40.016;44.519;12
+#AM;Kotayk
+Byureghavan;40.313;44.597;118
+#AM;Shirak
+Byurakn;40.868;43.717;7
+#AU;New South Wales
+Byron Bay;-28.650;153.612;63
+Bywong;-35.165;149.329;13
+#AU;Western Australia
+Byford;-32.221;116.009;189
+#BG;Varna
+Byala;42.874;27.889;23
+#BG;Veliko Tarnovo
+Byala Cherkva;43.200;25.300;30
+#BG;Vratsa
+Byala Slatina;43.467;23.933;103
+#BY;Brest
+Byelaazyorsk;52.473;25.178;110
+#BY;Grodnenskaya
+Byarozawka;53.724;25.497;118
+Vyalikaya Byerastavitsa;53.196;24.020;56
+Byelagruda;53.801;25.167;7
+#BY;Vitebsk
+Byahoml’;54.732;28.058;25
+#CA;Ontario
+ByWard Market;45.427;-75.692;31
+#CZ;Central Bohemia
+Bystřice;49.732;14.667;40
+Byšice;50.310;14.611;14
+Býchory;50.068;15.273;5
+#CZ;Hradec Králové Region
+Nový Bydžov;50.242;15.491;72
+Cerekvice nad Bystřicí;50.334;15.724;8
+#CZ;Moravian-Silesian Region
+Bystřice;49.637;18.720;53
+#CZ;Olomouc Region
+Velká Bystřice;49.595;17.365;37
+Bystrovany;49.596;17.324;7
+Bystročice;49.536;17.194;6
+#CZ;Pardubice Region
+Bystré;49.628;16.347;16
+Bystřec;50.012;16.619;11
+Býšť;50.132;15.911;11
+#CZ;South Bohemian Region
+Nová Bystřice;49.019;15.103;34
+#CZ;Vysocina
+Bystřice nad Pernštejnem;49.523;16.261;90
+#CZ;Zlín
+Bystřice pod Hostýnem;49.399;17.674;79
+Brumov-Bylnice;49.092;18.022;54
+Valašská Bystřice;49.415;18.110;22
+Bystřička;49.415;17.974;10
+Bystřice pod Lopeníkem;48.975;17.764;8
+#CZ;Ústí nad Labem Region
+Bystřany;50.629;13.864;18
+#DK;North Denmark
+Byrum;57.257;10.997;4
+#FR;Bourgogne-Franche-Comté
+Byans-sur-Doubs;47.115;5.855;7
+#GB;England
+West Byfleet;51.338;-0.506;51
+Byram;53.724;-1.261;14
+Byfield;52.175;-1.246;13
+Byers Green;54.700;-1.653;9
+Byfleet;51.340;-0.473;0
+#KR;Gyeongsangnam-do
+Byeonggok;35.531;127.682;0
+#KR;Jeollanam-do
+Byeollyang;34.875;127.452;0
+#MM;Yangon
+Byauk Yoe;16.783;96.053;17
+Ne Byaw;17.028;95.874;12
+#NO;Agder
+Bykle;59.354;7.357;10
+Bygland;58.828;7.796;0
+#PL;Kujawsko-Pomorskie
+Bytoń;52.558;18.595;4
+#PL;Lesser Poland
+Bystra;49.648;19.780;29
+Bystra;49.662;21.086;15
+#PL;Lower Silesia
+Bystrzyca Kłodzka;50.302;16.642;104
+Bystrzyca;50.960;17.397;22
+#PL;Lublin
+Bychawa;51.016;22.533;53
+Bystrzyca;50.989;22.408;9
+Bystrzyca;51.774;22.314;6
+Brzeźnica Bychawska;51.528;22.751;5
+#PL;Lubusz
+Bytom Odrzański;51.731;15.824;44
+Bytnica;52.151;15.169;12
+#PL;Opole Voivodeship
+Byczyna;51.114;18.214;37
+#PL;Silesia
+Bystra;49.760;19.060;39
+Bystra;49.620;19.188;9
+#PL;Subcarpathia
+Bystrzyca;49.978;21.729;9
+Bystre;50.379;22.396;6
+#RU;Altai Krai
+Bystryy Istok;52.373;84.386;45
+Bystryanka;52.286;85.828;18
+#RU;Bryansk Oblast
+Bytosh’;53.819;34.091;44
+#RU;Kabardino-Balkariya Republic
+Bylym;43.463;43.043;21
+#RU;Kirov Oblast
+Bystritsa;58.528;49.216;6
+#RU;Moscow Oblast
+Bykovo;55.636;38.080;107
+Bykovo;55.621;38.080;17
+#RU;Rostov
+Bystrogorskiy;48.208;41.141;39
+#RU;Sakhalin Oblast
+Bykov;47.318;142.566;47
+#RU;Volgograd Oblast
+Bykovo;49.765;45.387;83
+#SE;Västerbotten
+Byske;64.953;21.206;18
+Bygdeå;64.060;20.856;5
+#SK;Košice Region
+Bystrany;48.949;20.760;37
+#SK;Prešov Region
+Krajná Bystrá;49.386;21.675;5
+#SK;Trenčín Region
+Bystričany;48.660;18.515;17
+#SK;Žilina Region
+Bytča;49.224;18.559;115
+Stará Bystrica;49.347;18.949;27
+Nová Bystrica;49.345;19.014;26
+Zborov nad Bystricou;49.380;18.887;22
+#UA;Cherkasy
+Byrlivka;50.084;32.075;17
+#UA;Chernihiv Oblast
+Novyi Bykiv;50.601;31.672;20
+#UA;Donetsk
+Bylbasivka;48.839;37.502;58
+Byriuky;47.862;38.084;7
+Nyzhni Byriuky;47.867;38.068;7
+#UA;Ivano-Frankivsk
+Bytkiv;48.631;24.471;44
+Bystrytsia;48.460;24.246;10
+#UA;Kyiv City
+Bykivnia;50.473;30.671;28
+#UA;Kyiv Oblast
+Byshiv;50.266;29.883;0
+#UA;Volyn
+Bykhiv;51.754;25.282;12
+#UA;Zakarpattia
+Velykyy Bychkiv;47.968;24.011;93
+Velyka Byihan;48.248;22.576;19
+Turia-Bystra;48.657;22.812;15
+Mala Byihan;48.273;22.577;13
+Verkhnii Bystryi;48.629;23.520;12
+Nyzhnii Bystryi;48.360;23.529;12
+Bystrytsia;48.469;22.833;11
+Verkhovyna-Bystra;49.011;22.776;6
+#UA;Zhytomyr Oblast
+Bykivka;50.293;27.983;19
+Bystriivka;49.839;29.268;6
+#UG;Central Region
+Byakabanda;-0.743;31.406;76
+#US;Alabama
+Bynum;33.613;-85.961;18
+#US;Arizona
+Bylas;33.134;-110.120;20
+#US;California
+Bystrom;37.621;-120.986;40
+Byron;37.867;-121.638;13
+#US;Colorado
+Byers;39.711;-104.228;12
+#US;Connecticut
+Byram;41.004;-73.654;41
+#US;Georgia
+Byron;32.654;-83.760;51
+Byromville;32.202;-83.909;5
+#US;Illinois
+Byron;42.127;-89.256;36
+Port Byron;41.606;-90.335;16
+#US;Michigan
+Byron Center;42.812;-85.723;58
+Byron;42.823;-83.944;6
+#US;Minnesota
+Byron;44.033;-92.645;53
+#US;Mississippi
+Byram;32.179;-90.245;115
+Byhalia;34.872;-89.691;13
+#US;Missouri
+Byrnes Mill;38.438;-90.582;29
+#US;New York
+Byron;43.080;-78.064;24
+Port Byron;43.035;-76.624;12
+#US;Ohio
+Byesville;39.970;-81.537;24
+#US;Oklahoma
+Byng;34.861;-96.666;12
+#US;Tennessee
+Byrdstown;36.575;-85.129;8
+#US;Wyoming
+Byron;44.796;-108.507;6
+#VC;Charlotte Parish
+Byera Village;13.256;-61.120;14
+
+byu enosa erisa;Buenos Aires;AR
+byunas airis;Buenos Aires;AR
+byunas ayels;Buenos Aires;AR
+bywns ayrs;Buenos Aires;AR
+byrth;Perth;AU
+bylym;Belém;BR
+byrazylya;Brasília;BR
+bylw afq;Belo Horizonte;BR
+bylw hwryzwnty;Belo Horizonte;BR
+byeras tsye;Brest;BY
+bymbw;Bimbo;CF
+bynzhw;Binzhou;CN
+byjay;Bijie;CN
+byjyy;Bijie;CN
+byngbw;Bengbu;CN
+byjng;Beijing;CN
+bykyn;Beijing;CN
+byyg yng;Beijing;CN
+byyzsyng;Beijing;CN
+byhay;Beihai;CN
+bynshy;Benxi;CN
+byryra;Pereira;CO
+byyw;Bello;CO
+byarenkvila;Barranquilla;CO
+byen bremen;Bremen;DE
+bylefeldas;Bielefeld;DE
+bylyfyld;Bielefeld;DE
+byen djibouti;Djibouti;DJ
+bygw;Vigo;ES
+bylbaw;Bilbao;ES
+bylbayw;Bilbao;ES
+byrmngam;Birmingham;GB
+bykzly lndn;Bexley;GB
+bysaw;Bissau;GW
+bysayw;Bissau;GW
+bytwng;Bitung;ID
+bykasy;Bekasi;ID
+byt almqds;Jerusalem;IL
+byjapwr;Vijayapura;IN
+bydr;Bidar;IN
+bywandy;Bhiwandi;IN
+byandar;Bhayandar;IN
+bylary;Ballari;IN
+bylgawm;Belagavi;IN
+bylgwm;Belagavi;IN
+bynglwr;Bengaluru;IN
+byshkk;Bishkek;KG
+byshkyk;Bishkek;KG
+bysqq;Bishkek;KG
+bywnghyangh;Pyongyang;KP
+byrwt;Beirut;LB
+byyrwt;Beirut;LB
+byayrmwsa;Villahermosa;MX
+byen puebla;Puebla;MX
+byen oaxaca;Oaxaca;MX
+byen durango;Victoria de Durango;MX
+byen chihuahua;Chihuahua;MX
+byen aguascalientes;Aguascalientes;MX
+bytalyngh jaya;Petaling Jaya;MY
+bymba;Pemba;MZ
+byra;Beira;MZ
+byyra mwzmbyq;Beira;MZ
+byen kano;Kano;NG
+byrghwnj;Birgañj;NP
+byrat ngr;Biratnagar;NP
+byratnaghar;Biratnagar;NP
+byratnghr;Biratnagar;NP
+byratngr;Biratnagar;NP
+bywra;Piura;PE
+byshawr;Peshawar;PK
+byelostok;Białystok;PL
+byalystwk;Białystok;PL
+byauisutoku;Białystok;PL
+byawystwk;Białystok;PL
+bydgashch;Bydgoszcz;PL
+bydgoscius;Bydgoszcz;PL
+bydgoshch;Bydgoszcz;PL
+bydgoshh;Bydgoszcz;PL
+bydgostia;Bydgoszcz;PL
+bydhost;Bydgoszcz;PL
+bydghwshtsh;Bydgoszcz;PL
+bydgwshch;Bydgoszcz;PL
+bydgwsz;Bydgoszcz;PL
+bytrwzwfwdsk;Petrozavodsk;RU
+byrm;Perm;RU
+bynza;Penza;RU
+bylghwrwd;Belgorod;RU
+bylgwrd;Belgorod;RU
+byankak;Bangkok;TH
+byatamyana;Batman;TR
+byuzandion;Istanbul;TR
+byzance;Istanbul;TR
+byzantion;Istanbul;TR
+byzantium;Istanbul;TR
+byzanz;Istanbul;TR
+byuzantion;Istanbul;TR
+byzntywn;Istanbul;TR
+byla tsrkfa;Bila Tserkva;UA
+byla tsyrkfa;Bila Tserkva;UA
+bylh zrqwwh;Bila Tserkva;UA
+byatana ruja;Baton Rouge;US
+bytsbrgh;Pittsburgh;US
+bykrsfyld;Bakersfield;US
+bykrzfyld kalyfrnya;Bakersfield;US
+byyqrspyld;Bakersfield;US
+byan hwa;Biên Hòa;VN
+bytrmarytzbrgh;Pietermaritzburg;ZA
+bynwny;Benoni;ZA

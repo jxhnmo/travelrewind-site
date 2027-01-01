@@ -1,0 +1,17 @@
+#AL;Durrës County
+Xhafzotaj;41.344;19.547;124
+#BE;Wallonia
+Xhendelesse;50.605;5.778;17
+Xhendremael;50.705;5.480;17
+Xhoris;50.446;5.604;16
+#MX;Chiapas
+Carmen Xhán;16.044;-91.756;10
+#MX;Michoacán
+Chaniro (Xhaniro);19.706;-102.436;6
+#MX;México
+Xhimójay;19.905;-99.637;25
+Xhixhata;19.971;-99.546;22
+El Xhitey;19.982;-99.528;12
+Xhinte de Lagos;19.819;-99.699;10
+
+xhakarta;Jakarta;ID

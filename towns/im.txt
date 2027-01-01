@@ -1,0 +1,238 @@
+#AF;Kunduz
+Imām Şāḩib;37.189;68.936;97
+#AO;Huíla
+Impulo;-13.902;13.677;0
+#AT;Lower Austria
+Imbach;48.440;15.575;6
+#AT;Tyrol
+Imst;47.245;10.740;111
+Imsterberg;47.205;10.696;8
+Mils bei Imst;47.206;10.675;7
+#AU;Queensland
+Imbil;-26.460;152.678;10
+#BD;Dhaka Division
+Imandipur;23.839;90.268;147
+#BE;Flanders
+Impe;50.960;3.950;16
+#BR;Espírito Santo
+Venda Nova do Imigrante;-20.327;-41.134;0
+#BR;Minas Gerais
+Imbé de Minas;-19.598;-41.970;70
+#BR;Paraná
+Imbaú;-24.445;-50.761;142
+#BR;Paraíba
+Imaculada;-7.390;-37.509;118
+#BR;Rio Grande do Sul
+Imigrante;-29.354;-51.778;31
+Imbé;-29.933;-50.106;0
+#BR;Santa Catarina
+Imaruí;-28.341;-48.820;119
+Imbuia;-27.493;-49.424;60
+#CA;Nova Scotia
+Imperoyal;44.636;-63.527;51
+#CH;Bern
+Saint-Imier;47.153;6.997;52
+#CO;Nariño
+Imués;1.055;-77.497;17
+#CV;Sal
+Imobiliária Fundiária e Habitat;16.753;-22.944;13
+#DE;Baden-Wurttemberg
+Immenstaad am Bodensee;47.667;9.367;59
+Immendingen;47.933;8.733;59
+#DE;Bavaria
+Immenstadt im Allgäu;47.560;10.214;144
+Immenreuth;49.900;11.867;19
+#DE;Hesse
+Immenhausen;51.428;9.480;73
+#DE;Rheinland-Pfalz
+Imsbach;49.583;7.883;10
+Impflingen;49.162;8.113;8
+Imsweiler;49.600;7.800;6
+Immerath;50.133;6.950;3
+Immert;49.767;7.017;2
+Immesheim;49.636;8.105;2
+#DE;Saxony-Anhalt
+Immekath;52.626;11.080;6
+#DE;Schleswig-Holstein
+Immenstedt;54.540;9.160;6
+Immenstedt;54.178;9.300;1
+#DE;Thuringia
+Immelborn;50.792;10.278;19
+#DO;Puerto Plata
+Imbert;19.754;-70.829;80
+#EC;Imbabura
+Imantag;0.357;-78.249;0
+#EC;Zamora Chinchipe
+La Victoria de Imbana;-3.847;-79.120;0
+#ES;Madrid
+Imperial;40.406;-3.718;224
+#FR;Bourgogne-Franche-Comté
+Imphy;46.936;3.260;38
+Chantenay-Saint-Imbert;46.733;3.183;12
+#FR;Centre-Val de Loire
+La Ferté-Imbault;47.385;1.953;11
+#FR;Grand Est
+Imling;48.719;7.023;7
+#GB;England
+Immingham;53.614;-0.216;108
+#HR;Split-Dalmatia
+Imotski;43.447;17.217;40
+#HU;Budapest
+Szent Imre-kertváros;47.430;19.207;70
+#HU;Bács-Kiskun
+Imrehegy;46.477;19.312;8
+#ID;East Java
+Imaan;-6.985;112.474;0
+#ID;East Nusa Tenggara
+Imulolong;-8.545;123.408;0
+#IR;Isfahan
+Imanshahr;32.474;51.477;146
+#IT;Abruzzo
+Borgo Santa Maria Immacolata;42.612;14.046;25
+Santa Maria Imbaro;42.220;14.450;13
+Quadroni-Fontolfi-Impicciaturo-Maligni;42.109;14.376;7
+Imposte;42.686;13.528;1
+#IT;Apulia
+Poggio Imperiale;41.825;15.367;28
+Impalata;40.871;17.281;6
+#IT;Calabria
+Rocca Imperiale Marina;40.100;16.613;19
+Rocca Imperiale;40.110;16.578;8
+#IT;Emilia-Romagna
+Sesto Imolese;44.460;11.729;15
+#IT;Lombardy
+Imbersago;45.706;9.444;22
+Costa Valle Imagna;45.803;9.504;5
+Corna Imagna;45.831;9.545;3
+Fuipiano Valle Imagna;45.854;9.528;2
+#IT;Sicily
+Mirabella Imbaccari;37.327;14.446;51
+#IT;Trentino-Alto Adige
+Imer;46.149;11.789;11
+#IT;Tuscany
+Impruneta;43.685;11.254;46
+#JP;Aomori
+Imabetsu;41.175;140.484;26
+#JP;Hokkaido
+Imagane;42.423;140.009;51
+#JP;Nara
+Imai;34.513;136.124;13
+#JP;Saga
+Imari;33.290;129.890;0
+#KR;Jeollanam-do
+Imja;35.085;126.111;0
+#MA;Dakhla-Oued Ed-Dahab
+Imlili;23.234;-16.080;23
+#MA;Drâa-Tafilalet
+Imider;31.373;-5.794;0
+Imilchil;32.153;-5.625;0
+#MA;Fes-Meknes
+Imouzzer des Marmoucha;33.470;-4.296;46
+#MT;Eastern
+Imsida;35.892;14.483;137
+#MT;Northern
+Imġarr;35.921;14.365;38
+Imtarfa;35.892;14.398;26
+#MT;Western
+Imdina;35.886;14.403;2
+#MX;Guerrero
+Piedra Imán;17.077;-99.783;10
+#MX;Oaxaca
+Imperio;16.917;-97.597;6
+#MX;Sonora
+Imuris;30.790;-110.846;68
+#NG;Lagos
+Imota;6.664;3.669;52
+#NG;Ogun State
+Imeko;7.449;2.843;86
+#PH;Bicol Region
+Imelda;14.033;122.883;35
+#PH;Northern Mindanao
+Imelda;7.647;122.953;56
+Imbatug;8.054;125.284;25
+Impalutao;8.258;125.028;24
+#PH;Western Visayas
+Imbang;10.797;123.021;20
+#PK;Punjab
+Basti Imam Din Nagar;30.411;71.995;20
+#PL;Silesia
+Imielin;50.145;19.186;81
+#PL;Świętokrzyskie
+Imielno;50.586;20.448;3
+#PR;Barceloneta
+Imbery;18.437;-66.552;30
+#PS;West Bank
+‘Immanu‘el;32.161;35.136;37
+Bayt Imrīn;32.293;35.216;28
+Immātīn;32.192;35.158;24
+Imrīsh;31.469;35.008;16
+#PW;Ngeremlengui
+Imeong Hamlet;7.531;134.527;1
+#RO;Harghita County
+Imper;46.217;26.100;29
+#RU;Khabarovsk
+Imeni Poliny Osipenko;52.424;136.487;25
+#RU;Kursk Oblast
+Imeni Karla Libknekhta;51.620;35.476;78
+#RU;Leningradskaya Oblast'
+Imeni Morozova;59.976;31.038;106
+Imeni Sverdlova;59.796;30.666;92
+#RU;Moscow Oblast
+Imeni Vorovskogo;55.732;38.324;53
+Imeni Tsyurupy;55.496;38.651;39
+Im. Telmana Posyolok;55.564;38.039;37
+#RU;Nizhny Novgorod Oblast
+Imeni Stepana Razina;54.893;44.296;24
+Imeni M. I. Kalinina;56.179;44.331;20
+#RU;Rostov
+Imeni Chkalova;47.281;39.749;0
+#RU;Tambov Oblast
+Tsentral'noe otdelenie sovkhoza imeni Lenina;52.189;40.850;8
+#RU;Ulyanovsk
+Imeni Vladimira Il’icha Lenina;53.564;46.980;29
+#RU;Vladimir Oblast
+Imeni Vorovskogo;55.724;41.119;21
+#RU;Vologda Oblast
+Imeni Babushkina;59.757;43.128;40
+Imeni Zhelyabova;58.954;36.596;13
+#SK;Nitra Region
+Imeľ;47.904;18.142;20
+#TR;Antalya
+İmrahor;37.053;30.217;17
+İmecik;36.846;30.224;7
+İmamlı;36.350;32.263;6
+#TR;Denizli
+İmamlar;37.106;29.392;5
+#TR;Istanbul
+İmrahor;41.217;28.744;117
+#TR;Mersin
+İmamuşağı;36.307;33.763;6
+İmamlı;36.483;33.971;6
+#TR;Sivas
+İmranlı;39.875;38.114;72
+#UA;Donetsk
+Imeni Stepana Bandery;48.051;38.013;19
+#UA;Zakarpattia
+Imstychovo;48.296;23.195;27
+#US;Arkansas
+Imboden;36.203;-91.175;6
+#US;Michigan
+Imlay City;43.025;-83.078;36
+#US;Missouri
+Imperial;38.370;-90.378;47
+#US;Nebraska
+Imperial;40.517;-101.643;21
+#US;Pennsylvania
+Imperial;40.450;-80.245;25
+#VE;Delta Amacuro
+Sierra Imataca;8.394;-62.454;0
+#ZA;KwaZulu-Natal
+Impendle;-29.600;29.866;0
+
+imperatris;Imperatriz;BR
+imaperatrija;Imperatriz;BR
+imbu;Embu das Artes;BR
+impkhal;Imphal;IN
+impal;Imphal;IN
+impantan;Ibadan;NG
+imnizha ska;Saint Paul;US

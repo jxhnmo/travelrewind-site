@@ -1,0 +1,117 @@
+#AU;Australian Capital Territory
+Wright;-35.322;149.035;28
+#DE;Brandenburg
+Wriezen;52.721;14.134;82
+#DE;Lower Saxony
+Wrestedt;52.904;10.575;30
+Wriedel;53.031;10.298;26
+Wremen;53.650;8.517;20
+#DE;Mecklenburg-Vorpommern
+Wredenhagen;53.290;12.517;5
+#DE;Schleswig-Holstein
+Wrist;53.932;9.753;25
+Wrohm;54.213;9.382;7
+Wrixum;54.700;8.549;7
+#GB;England
+Wroughton;51.524;-1.796;65
+Writtle;51.729;0.429;48
+Wroxall;52.338;-1.669;19
+Wrotham;51.309;0.309;19
+Wrington;51.362;-2.763;19
+Wragby;53.283;-0.300;18
+Wroxall;50.616;-1.223;18
+Wrawby;53.567;-0.462;15
+Wrea Green;53.777;-2.916;14
+Wrangle;53.039;0.130;9
+Wrentham;52.384;1.667;8
+Wrestlingworth;52.110;-0.163;6
+West Wratting;52.143;0.347;5
+North Wraxall;51.473;-2.263;0
+#ID;East Java
+Wringinsari;-8.125;113.202;0
+Wringinputih;-8.476;114.334;0
+Wringinanom Satu;-8.489;114.288;0
+Wringinagung;-8.208;113.391;0
+Wringintelu;-8.287;113.478;0
+#PH;Eastern Visayas
+Wright;11.770;125.022;47
+#PL;Greater Poland
+Wronki;52.711;16.380;115
+#PL;Lesser Poland
+Wrząsowice;49.959;19.947;19
+Wróblowice;49.877;20.855;7
+Wróblówka;49.454;19.889;6
+#PL;Lower Silesia
+Kąty Wrocławskie;51.031;16.768;54
+Bielany Wrocławskie;51.036;16.968;32
+Kamieniec Wrocławski;51.072;17.182;20
+Żerniki Wrocławskie;51.033;17.057;14
+#PL;Opole Voivodeship
+Wrzoski;50.685;17.822;6
+#PL;Pomerania
+Wrzeszcz;54.376;18.608;650
+Wrzeszcz Dolny;54.385;18.613;216
+Wrzeszcz Górny;54.380;18.595;208
+#PL;Silesia
+Wręczyca Wielka;50.846;18.921;27
+#PL;Subcarpathia
+Wróblowa;49.790;21.399;6
+#PL;Łódź Voivodeship
+Wróblew;51.145;18.406;7
+Wróblew;51.612;18.615;3
+#US;Alaska
+Wrangell;56.471;-132.377;24
+#US;Arkansas
+Wrightsville;34.602;-92.217;23
+#US;California
+Wrightwood;34.361;-117.633;45
+#US;Colorado
+Wray;40.076;-102.223;24
+#US;Georgia
+Wrightsville;32.729;-82.720;36
+Wrens;33.208;-82.392;21
+#US;Hawaii
+Mayor Wright Housing;21.320;-157.864;15
+#US;Kentucky
+Fort Wright;39.052;-84.534;58
+#US;Massachusetts
+Wrentham;42.067;-71.328;113
+#US;Missouri
+Wright City;38.828;-91.020;34
+#US;New Jersey
+Wrightstown;40.036;-74.618;8
+#US;North Carolina
+Wrightsboro;34.288;-77.921;49
+Wrightsville Beach;34.209;-77.796;26
+#US;Ohio
+Wright-Patterson AFB;39.811;-84.057;18
+#US;Oklahoma
+Wright City;34.060;-95.003;7
+#US;Pennsylvania
+Wrightsville;40.026;-76.530;23
+#US;Wisconsin
+Wrightstown;44.326;-88.163;33
+#US;Wyoming
+Wright;43.751;-105.492;19
+
+wrshlym;Jerusalem;IL
+wrnjl;Warangal;IN
+wramyn;Varāmīn;IR
+wrwna;Verona;IT
+wrwnh;Verona;IT
+wrakrws;Veracruz;MX
+wrsh;Warsaw;PL
+wrsw;Warsaw;PL
+wroclaw;Wrocław;PL
+wroclow;Wrocław;PL
+wroc ow;Wrocław;PL
+wroklaw;Wrocław;PL
+wroslaw;Wrocław;PL
+wros aw;Wrocław;PL
+wrwslaf;Wrocław;PL
+wrwslaw;Wrocław;PL
+wrwtswaf;Wrocław;PL
+wrwzlb;Wrocław;PL
+wrjynya bych;Virginia Beach;US
+wrsstr;Worcester;US
+wrynygyng;Vereeniging;ZA

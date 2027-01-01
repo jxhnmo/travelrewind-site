@@ -1,0 +1,1328 @@
+#AE;Dubai
+Dubai Festival City;25.222;55.357;770
+#AM;Armavir
+Ferik;40.187;44.210;4
+#AO;Zaire
+Pedra do Feitiço;-5.919;12.963;0
+#AR;Corrientes
+Pedro R. Fernández;-28.751;-58.655;21
+Felipe Yofré;-29.103;-58.341;19
+#AR;Entre Rios
+Federación;-30.991;-57.918;138
+San José de Feliciano;-30.385;-58.750;111
+#AR;Rio Negro
+General Fernández Oro;-38.953;-67.925;147
+Ferri;-38.888;-68.008;19
+#AR;Santiago del Estero
+Fernández;-27.925;-63.895;0
+#AT;Carinthia
+Ferlach;46.527;14.302;46
+Untere Fellach;46.625;13.827;35
+Feldkirchen in Kärnten;46.724;14.096;30
+Feistritz an der Drau;46.702;13.665;16
+Neu-Feffernitz;46.688;13.679;11
+Feistritz im Rosental;46.523;14.168;10
+Obere Fellach;46.629;13.809;8
+Feistritz an der Gail;46.578;13.607;6
+Feld am See;46.776;13.748;6
+Ferndorf;46.737;13.627;6
+Feistritz ob Bleiburg;46.561;14.762;3
+#AT;Lower Austria
+Felixdorf;47.882;16.242;46
+Ferschnitz;48.094;14.985;19
+Fels am Wagram;48.433;15.817;17
+Feistritz am Wechsel;47.600;16.050;9
+Brunn im Felde;48.429;15.699;7
+Feuersbrunn;48.440;15.785;6
+#AT;Salzburg
+Am Feuersang;47.367;13.400;9
+Felben;47.283;12.483;8
+#AT;Styria
+Feldbach;46.953;15.888;50
+Fernitz;46.974;15.501;31
+Mühldorf bei Feldbach;46.939;15.908;20
+Fehring;46.936;16.012;18
+Feldkirchen bei Graz;47.017;15.450;17
+Oedt bei Feldbach;46.936;15.865;7
+Edelsbach bei Feldbach;46.989;15.837;7
+Feistritz bei Knittelfeld;47.268;14.893;7
+Gersdorf an der Feistritz;47.162;15.854;6
+Felgitsch;46.936;15.579;6
+#AT;Tyrol
+Fendels;47.054;10.678;3
+#AT;Upper Austria
+Feldkirchen an der Donau;48.345;14.051;11
+Feyregg;48.030;14.189;9
+#AU;New South Wales
+Fern Bay;-32.864;151.813;26
+Fennell Bay;-32.992;151.600;16
+Fern Hill;-34.383;150.886;10
+Federal;-28.648;153.451;7
+#AU;Queensland
+Ferny Hills;-27.396;152.937;86
+Ferny Grove;-27.401;152.935;57
+Fernvale;-27.455;152.653;32
+#AU;South Australia
+Ferryden Park;-34.866;138.562;41
+Felixstow;-34.889;138.647;23
+#AU;Tasmania
+Dodges Ferry;-42.853;147.623;24
+Austins Ferry;-42.767;147.250;22
+Fern Tree;-42.921;147.263;7
+#AU;Victoria
+Ferntree Gully;-37.885;145.295;274
+Ferny Creek;-37.883;145.333;15
+#AU;Western Australia
+Ferndale;-32.035;115.922;42
+#BE;Wallonia
+Ferrières;50.402;5.611;44
+Fexhe-le-Haut-Clocher;50.665;5.400;31
+Feluy;50.563;4.251;25
+Fexhe-Slins;50.720;5.570;24
+Feneur;50.704;5.715;5
+#BR;Alagoas
+Feliz Deserto;-10.292;-36.306;40
+#BR;Amapá
+Ferreira Gomes;0.858;-51.180;71
+#BR;Bahia
+São Félix;-12.605;-38.972;110
+São Felipe;-14.840;-41.395;96
+Muniz Ferreira;-13.003;-39.110;72
+Feira da Mata;-14.213;-44.281;56
+#BR;Ceará
+Pires Ferreira;-4.247;-40.645;110
+#BR;Federal District
+Fercal;-15.591;-47.883;103
+#BR;Maranhão
+Fernando Falcão;-6.151;-44.902;110
+Feira Nova do Maranhão;-6.960;-46.686;80
+São Félix de Balsas;-7.083;-44.813;44
+#BR;Mato Grosso
+São Félix do Araguaia;-11.617;-50.669;143
+Feliz Natal;-12.386;-54.920;106
+#BR;Minas Gerais
+Espera Feliz;-20.650;-41.907;241
+Felixlândia;-18.758;-44.899;140
+Fervedouro;-20.726;-42.279;104
+Ferros;-19.232;-43.023;96
+São Pedro dos Ferros;-20.170;-42.524;72
+Felisburgo;-16.639;-40.761;65
+Felício dos Santos;-18.077;-43.247;51
+Joaquim Felício;-17.758;-44.172;39
+São Félix de Minas;-18.591;-41.488;32
+Leandro Ferreira;-19.718;-45.025;32
+Fernandes Tourinho;-19.153;-42.080;28
+#BR;Paraná
+Barbosa Ferraz;-24.030;-52.012;108
+Fernandes Pinheiro;-25.413;-50.547;63
+Fênix;-23.916;-51.979;45
+Prado Ferreira;-23.039;-51.442;37
+#BR;Paraíba
+Salgado de São Félix;-7.357;-35.441;121
+#BR;Pernambuco
+Fernando de Noronha (Distrito Estadual);-3.840;-32.411;30
+#BR;Piauí
+Wall Ferraz;-7.233;-41.910;41
+São Félix do Piauí;-5.933;-42.114;28
+#BR;Rio Grande do Norte
+Felipe Guerra;-5.597;-37.698;59
+Rafael Fernandes;-6.195;-38.226;54
+Bento Fernandes;-5.694;-35.820;48
+Rodolfo Fernandes;-5.788;-38.060;42
+São Fernando;-6.376;-37.184;35
+Fernando Pedroza;-5.697;-36.531;29
+#BR;Rio Grande do Sul
+Feliz;-29.451;-51.306;138
+Amaral Ferrador;-30.878;-52.258;53
+Alto Feliz;-29.392;-51.312;31
+#BR;Rondônia
+São Felipe d'Oeste;-11.902;-61.502;53
+#BR;Sergipe
+Feira Nova;-10.264;-37.313;60
+#BR;São Paulo
+Fernando Prestes;-21.264;-48.685;59
+Fernão;-22.359;-49.521;17
+#BR;Tocantins
+São Félix do Tocantins;-10.168;-46.659;19
+#BZ;Corozal District
+San Fernando;18.321;-88.354;6
+#BZ;Orange Walk District
+San Felipe;17.873;-88.773;19
+#BZ;Toledo District
+San Felipe;16.133;-88.905;5
+#CA;British Columbia
+Fernwood;48.430;-123.344;102
+Fernie;49.500;-115.069;52
+#CA;Ontario
+Fenelon Falls;44.533;-78.750;19
+#CA;Quebec
+Saint-Félicien;48.650;-72.449;103
+Saint-Félix-de-Valois;46.170;-73.425;60
+Fermont;52.794;-67.084;30
+Ferme-Neuve;46.700;-75.449;21
+Ferland-et-Boilleau;48.182;-70.846;6
+#CH;Bern
+Ferenbalm;46.949;7.211;13
+#CH;Grisons
+Felsberg;46.846;9.476;21
+#CH;Neuchâtel
+La Côte-aux-Fées;46.867;6.490;5
+#CH;Schwyz
+Feusisberg;47.187;8.747;42
+#CH;Vaud
+Ferreyres;46.658;6.485;0
+#CH;Zurich
+Fehraltorf;47.388;8.751;38
+Feldmeilen;47.279;8.622;37
+Feuerthalen;47.691;8.644;22
+Regensdorf / Feldblumen-Riedthofstrasse;47.436;8.467;11
+#CI;Bas-Sassandra District
+Fété;4.903;-7.569;7
+#CI;Comoé District
+Yakassé-Feyassé;6.956;-3.413;99
+#CI;Denguélé District
+Fengolo;9.926;-6.905;32
+Férémandougou;8.958;-7.572;16
+Féréfougoula;9.285;-7.730;16
+Férédougou;9.842;-7.740;14
+Fembiasso;9.641;-6.926;5
+#CI;Montagnes
+Féapleu;7.136;-7.946;22
+Fényampleu;7.448;-7.401;22
+#CI;Savanes District
+Féni;10.537;-6.579;28
+Fébiasso;10.309;-6.538;12
+#CI;Vallée du Bandama District
+Fétékro;7.811;-4.691;7
+#CI;Woroba
+Féliapla;7.969;-5.766;12
+Férantéra;8.239;-7.799;11
+Féna;8.169;-7.248;6
+#CI;Zanzan District
+Féki;9.705;-3.556;8
+#CL;Valparaiso
+San Felipe;-32.750;-70.726;593
+#CN;Anhui
+Fengqiao;30.841;119.306;0
+Fengyang Fuchengzhen;32.880;117.545;0
+Fengtai Chengguanzhen;32.708;116.730;0
+Feili;31.071;119.092;0
+#CN;Beijing
+Fengtai;39.848;116.272;0
+#CN;Chongqing
+Fenghuang;31.402;109.514;146
+Fengsheng;29.531;106.933;136
+Fenglai;29.400;107.297;110
+Fengmu;30.247;108.483;96
+Fengyan;29.297;107.152;65
+Fengwu;30.870;108.748;0
+#CN;Fujian
+Fengzhou;24.958;118.534;65
+Fengpu;26.683;118.760;36
+Feiluan;26.562;119.597;31
+Fengyang;27.226;119.467;0
+Fengxi;26.511;116.851;0
+Fengting;25.245;118.850;0
+Fengshi;24.677;116.623;0
+Fengshan;26.486;119.549;0
+Fengshan;25.576;118.557;0
+Fengcheng;24.724;116.724;0
+Feizhu;26.459;119.340;0
+#CN;Gansu
+Fengdie;33.810;104.245;109
+Fengxiang;32.902;105.311;107
+Fengwang;34.638;105.989;85
+#CN;Guangdong
+Fenjie;21.772;110.963;0
+Fengyang;25.050;112.273;0
+Fengxi;23.664;116.603;0
+Fengliang;23.952;116.202;0
+Fenglang;24.261;116.802;0
+Fenghuang;23.908;116.700;0
+Fenggang;23.984;112.348;0
+Fengcheng;24.055;114.213;0
+Fengcun;23.233;112.093;0
+Fenjie;22.554;111.346;0
+Fenggang;22.757;114.149;0
+Feng’an;23.411;114.846;0
+Fengwan;24.800;113.809;0
+Fengren;24.174;115.327;0
+Fengtang;23.628;116.572;0
+Fengjiang;23.447;116.123;0
+Fenghuang;23.204;112.567;0
+Feilaixia;23.759;113.235;0
+Fengcheng;23.735;113.030;0
+Fengshan;22.754;115.351;0
+#CN;Guangxi
+Fengshan;24.550;107.038;0
+#CN;Guizhou
+Fengyi;28.554;107.439;0
+Fengle;28.350;107.853;0
+Fenshui;28.882;107.955;0
+Fengxiangxi;28.128;108.324;0
+#CN;Hainan
+Fengmu;19.209;110.008;0
+Fenghuang;18.301;109.448;0
+Fengpo;19.968;110.777;0
+#CN;Hebei
+Fengnan;39.573;118.081;0
+Fenghuang;37.616;114.916;0
+Feixiang;36.553;114.803;0
+Fengshan;38.047;114.048;0
+Fengning;41.211;116.640;0
+Fengfengkuang;36.419;114.213;0
+#CN;Heilongjiang
+Fendou;46.641;124.863;2263
+Fendou;47.410;129.428;0
+Fengshan;46.261;128.550;0
+Fengchan;47.629;125.845;0
+Fendou;49.112;127.508;0
+Feiketu;45.747;127.145;0
+Fengshan;47.172;126.576;0
+Fengle;46.242;127.138;0
+Fengle;46.815;130.864;0
+Fengshou;46.875;127.582;0
+#CN;Henan
+Fengqiu;35.040;114.416;0
+Fenchen;33.971;113.531;0
+Fengquan;35.384;113.912;0
+#CN;Hubei
+Fenyan;29.984;113.051;0
+Fenxiang;30.912;111.419;0
+Fenlu;29.789;115.902;0
+Fengxi;31.875;109.702;0
+Fengshan;31.112;114.163;0
+Fengshan;30.887;115.421;0
+Fenglin;29.761;115.396;0
+Fengle;31.466;112.473;0
+Fengjiang;31.974;113.338;0
+Fengshan;30.788;115.392;0
+Fenshui;30.584;113.649;0
+Fengdian;31.624;114.380;0
+#CN;Hunan
+Fengxizhai;29.007;109.446;0
+Fenghuo;29.459;111.748;0
+Fengshu;29.016;111.489;0
+Fengxianggang;29.110;110.394;0
+#CN;Inner Mongolia
+Fendou;49.197;119.769;0
+#CN;Jiangsu
+Fenghuanglu;32.442;119.960;0
+Fenjie;32.278;120.330;0
+Fengli;32.448;121.044;0
+Fengqiao;31.313;120.548;0
+Fenhu;31.014;120.837;0
+Fenghuang;31.791;120.624;0
+#CN;Jiangxi
+Fengyang;27.861;114.642;0
+Fengtian;27.371;114.696;0
+Fengshan;26.427;116.440;0
+Fengshan;25.053;115.380;0
+Fenglingtou;28.463;117.845;0
+Fengjiang;27.400;115.001;0
+Fenggang;28.594;116.587;0
+Fengchuan;28.700;115.383;0
+Fenghuangdong;25.727;115.741;0
+Fenkeng;26.129;115.666;0
+Fenglin;29.393;115.718;0
+Fengzhou;29.076;117.555;0
+Fengdingshan;28.011;114.284;0
+Feijiantan;27.896;114.115;0
+#CN;Jilin
+Fengman;43.823;126.558;0
+#CN;Shaanxi
+Fengzhou;33.977;106.652;0
+Fengyuan;34.446;109.564;0
+Fengming;34.441;107.618;0
+Fenghuo;34.553;108.628;0
+Fengcun;34.853;109.827;0
+Fengyang;34.683;108.277;0
+Fengyi;34.249;108.411;0
+Fengdong;34.325;108.758;0
+Fengxiang;34.523;107.391;0
+#CN;Shandong
+Fenglin;37.413;122.170;0
+Fengjia;37.035;121.672;0
+Fenghuangtai;37.539;121.327;0
+#CN;Shanghai
+Fengjing;30.890;121.012;0
+Fengcheng;30.916;121.640;0
+#CN;Shanxi
+Fengzhou;36.843;112.854;0
+Fengcheng;37.433;112.023;0
+Fenghuang;38.998;112.298;0
+Fengyu;39.925;113.605;0
+Fencheng;35.818;111.274;0
+Fengcheng;35.633;111.436;0
+Fenghuangcheng;39.757;112.176;0
+#CN;Sichuan
+Fengyi;31.684;103.854;0
+#CN;Tianjin
+Fengtai;39.558;117.749;72
+Fengniancun;39.082;117.328;0
+#CN;Yunnan
+Fengshan;24.583;99.900;0
+Fenghuangshan;24.080;102.207;0
+Fenglu;24.677;102.911;0
+#CN;Zhejiang
+Fenshui;29.930;119.431;0
+Fengqiao;30.661;120.854;0
+Fengqiao;29.790;120.415;0
+Fenglin;28.322;120.763;0
+Fenghui;29.949;120.977;0
+Fengjiang;28.540;121.374;0
+Feikeng;29.287;121.236;0
+Fengchuan;29.811;119.775;0
+Fengshuling;29.368;118.705;0
+Fenglin;28.523;118.499;0
+Fengmen;27.698;119.859;0
+Fengyang;27.515;119.980;0
+Fengjia;29.016;118.415;0
+#CO;Bolívar
+San Fernando;9.280;-74.534;16
+San Fernando;9.211;-74.318;0
+#CO;Guainía Department
+San Felipe;1.914;-67.070;10
+#CV;Praia
+Lem Ferreira;14.922;-23.502;12
+#CV;São Vicente
+Fernando Pau;16.874;-24.981;16
+#DE;Baden-Wurttemberg
+Stuttgart Feuerbach;48.809;9.157;280
+Müllheim-Feldberg;47.774;7.641;19
+#DE;Bavaria
+Feucht;49.376;11.214;135
+Feuchtwangen;49.163;10.338;123
+Feldkirchen-Westerham;47.907;11.843;104
+Bad Feilnbach;47.773;12.010;72
+Feldkirchen;48.148;11.731;56
+Feldafing;47.946;11.293;43
+Feilitzsch;50.367;11.933;29
+Fellheim;48.073;10.152;12
+Fellen;50.150;9.583;9
+Feldkirchen;48.838;12.528;0
+#DE;Brandenburg
+Fehrbellin;52.813;12.764;94
+#DE;Hesse
+Felsberg;51.138;9.421;112
+Fellerdilln;50.794;8.203;12
+#DE;Lower Saxony
+Fedderwarden;53.561;8.044;20
+#DE;Mecklenburg-Vorpommern
+Feldstadt;53.623;11.407;42
+Ferdinandshof;53.661;13.887;32
+#DE;North Rhine-Westphalia
+Feldhausen;51.612;6.970;20
+#DE;Rheinland-Pfalz
+Fell;49.767;6.783;23
+Feilbingert;49.767;7.800;17
+Fehl-Ritzhausen;50.645;8.003;9
+Ferschweiler;49.867;6.400;9
+Feusdorf;50.350;6.617;6
+Fensdorf;50.733;7.767;4
+Feuerscheid;50.100;6.450;3
+Feilsdorf;49.983;6.417;0
+#DE;Saarland
+Fenne;49.247;6.885;8
+#DE;Saxony
+Feldschlößchen;51.139;13.916;9
+#DE;Saxony-Anhalt
+Ferchland;52.440;11.999;6
+#DE;Schleswig-Holstein
+Fehmarn;54.438;11.194;132
+Burg auf Fehmarn;54.433;11.200;60
+Felde;54.301;9.936;22
+Felm;54.410;10.061;11
+Fedderingen;54.282;9.132;3
+Fehrenwohld;53.993;10.327;0
+#DE;State of Berlin
+Falkenhagener Feld;52.552;13.168;387
+Fennpfuhl;52.529;13.473;338
+#DE;Thuringia
+Ferna;51.450;10.300;6
+#DK;Zealand
+Fensmark;55.279;11.804;42
+#EC;Azuay
+San Felipe de Oña;-3.470;-79.154;0
+#EC;Carchi
+Fernández Salvador;0.600;-77.752;0
+#EC;Los Ríos
+Febres Cordero;-1.994;-79.355;0
+#ES;Andalusia
+Fernán-Núñez;37.670;-4.726;94
+Castell de Ferro;36.726;-3.355;30
+Félix;36.869;-2.658;6
+Ferreira;37.172;-3.035;3
+#ES;Aragon
+Ferreruela de Huerva;41.063;-1.234;1
+#ES;Balearic Islands
+Son Ferriol;39.567;2.717;79
+Son Ferrer;39.497;2.501;61
+Ferreries;39.983;4.012;44
+#ES;Castille and León
+Melgar de Fernamental;42.404;-4.245;19
+Fermoselle;41.317;-6.396;15
+Ferreras de Abajo;41.897;-6.079;6
+Ferreruela;41.767;-6.072;6
+San Felices de los Gallegos;40.850;-6.708;6
+Ferreras de Arriba;41.899;-6.195;5
+San Felices;41.937;-2.026;0
+#ES;Castille-La Mancha
+Casas de Fernando Alonso;39.351;-2.324;13
+Férez;38.350;-2.000;8
+#ES;Catalonia
+Sant Ferriol;42.200;2.667;1
+Sant Feliu Sasserra;41.950;2.033;0
+Sant Feliu de Pallerols;42.077;2.509;0
+Sant Feliu de Codines;41.700;2.167;0
+#ES;Extremadura
+Feria;38.512;-6.564;14
+#ES;Galicia
+Fene;43.450;-8.150;142
+Feáns;43.323;-8.431;13
+#ES;Madrid
+San Fermín;40.371;-3.689;236
+#ES;Valencia
+Llocnou d'En Fenollet;39.014;-0.467;8
+Sot de Ferrer;39.800;-0.400;5
+#FR;Auvergne-Rhône-Alpes
+Le Chambon-Feugerolles;45.391;4.321;134
+Feyzin;45.673;4.859;95
+Feurs;45.733;4.228;79
+Ferney-Voltaire;46.259;6.111;77
+Feillens;46.334;4.891;30
+Saint-Félix;45.803;5.977;18
+Feigères;46.112;6.079;14
+Féternes;46.356;6.548;13
+Saint-Félicien;45.086;4.627;13
+Félines;45.317;4.728;12
+Pouilly-lès-Feurs;45.798;4.233;10
+Saint-Ferréol;45.764;6.309;9
+Saint-Marcel-de-Félines;45.868;4.191;7
+Fessy;46.274;6.413;7
+Saint-Ferréol-des-Côtes;45.529;3.707;6
+Ferrières-sur-Sichon;46.025;3.649;6
+Feissons-sur-Isère;45.560;6.471;5
+#FR;Bourgogne-Franche-Comté
+Fesches-le-Châtel;47.524;6.905;22
+Fénay;47.232;5.062;13
+Noidans-le-Ferroux;47.570;5.955;6
+La Ferté-Loupière;47.898;3.234;6
+La Fermeté;46.967;3.333;5
+#FR;Brittany
+Martigné-Ferchaud;47.829;-1.318;26
+Férel;47.482;-2.344;22
+Feins;48.329;-1.640;8
+Le Ferré;48.492;-1.294;6
+La Feuillée;48.392;-3.855;6
+#FR;Centre-Val de Loire
+La Ferté-Saint-Aubin;47.717;1.939;72
+Férolles;47.835;2.111;12
+Saint-Maurice-sur-Fessard;47.992;2.622;11
+La Ferté-Imbault;47.385;1.953;11
+Azay-le-Ferron;46.851;1.071;10
+La Ferté-Saint-Cyr;47.656;1.673;9
+La Ferté-Vidame;48.612;0.901;8
+Ferrière-sur-Beaulieu;47.137;1.038;6
+Feings;47.438;1.354;6
+La Ferté-Beauharnais;47.542;1.850;5
+#FR;Grand Est
+Fegersheim;48.490;7.681;49
+Fère-Champenoise;48.754;3.991;23
+Fessenheim;47.916;7.535;22
+Bettancourt-la-Ferrée;48.649;4.970;20
+Fellering;47.897;6.986;16
+Ville-sous-la-Ferté;48.121;4.790;13
+Ferrette;47.494;7.314;10
+Fénétrange;48.847;7.023;10
+Feldkirch;47.865;7.274;9
+Fèves;49.195;6.117;9
+Ferdrupt;47.907;6.709;9
+Féy;49.030;6.099;6
+Vieux-Ferrette;47.503;7.301;6
+Sapogne-et-Feuchères;49.660;4.797;5
+#FR;Hauts-de-France
+Neuville-en-Ferrain;50.748;3.157;94
+Feignies;50.298;3.915;74
+Ferrière-la-Grande;50.255;3.993;58
+Fenain;50.367;3.300;53
+Fère-en-Tardenois;49.200;3.517;34
+La Fère;49.663;3.366;29
+Feuquières-en-Vimeu;50.060;1.605;24
+La Ferté-Milon;49.175;3.129;24
+Féchain;50.266;3.210;20
+Ferques;50.830;1.760;18
+Feuquières;49.647;1.848;16
+Felleries;50.147;4.033;15
+Férin;50.327;3.074;14
+Feuchy;50.294;2.843;12
+Festubert;50.542;2.736;11
+Ferfay;50.519;2.425;9
+La Ferté-Chevresis;49.737;3.558;6
+Festieux;49.523;3.756;5
+Febvin-Palfart;50.538;2.315;5
+Saint-Félix;49.358;2.283;5
+#FR;New Aquitaine
+Feytiat;45.810;1.331;54
+Felletin;45.884;2.173;23
+Sainte-Feyre;46.139;1.915;23
+Sainte-Féréole;45.229;1.582;16
+Saint-Sulpice-les-Feuilles;46.318;1.368;13
+Feugarolles;44.221;0.346;9
+La Ferrière-en-Parthenay;46.657;-0.077;8
+La Feuillade;45.567;2.167;7
+Saint-Priest-la-Feuille;46.201;1.536;6
+#FR;Normandy
+La Ferté-Macé;48.590;-0.358;74
+La Ferrière-aux-Étangs;48.662;-0.520;17
+Fermanville;49.687;-1.463;15
+La Feuillie;49.464;1.515;11
+Ferrières-Haut-Clocher;49.021;0.981;8
+La Ferté-Frênel;48.842;0.511;7
+Fervaques;49.041;0.254;7
+Senneville-sur-Fécamp;49.772;0.416;6
+La Ferrière-Bochard;48.413;-0.034;6
+Neuville-Ferrières;49.712;1.458;6
+Glos-la-Ferrière;48.857;0.601;6
+#FR;Occitanie
+Saint-Gély-du-Fesc;43.693;3.806;86
+Fenouillet;43.680;1.392;45
+Vic-Fezensac;43.759;0.303;38
+Saint-Féliu-d'Avall;42.682;2.738;24
+Saint-Paul-de-Fenouillet;42.811;2.504;20
+Saint-Félix-Lauragais;43.449;1.888;15
+Ferrals-les-Corbières;43.148;2.728;11
+Saint-Félix-de-Lodez;43.663;3.459;8
+Ferrières-sur-Ariège;42.943;1.616;7
+Saint-Féliu-d'Amont;42.686;2.722;7
+Caudiès-de-Fenouillèdes;42.812;2.376;7
+#FR;Pays de la Loire
+La Ferté-Bernard;48.187;0.652;102
+La Ferrière;46.714;-1.315;44
+Le Fenouiller;46.719;-1.900;34
+Fégréac;47.585;-2.045;22
+Feneu;47.572;-0.593;19
+Fercé;47.796;-1.416;6
+Fercé-sur-Sarthe;47.900;-0.032;5
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Pierre-de-Féric;43.715;7.238;79
+Saint-Jean-Cap-Ferrat;43.688;7.334;21
+#FR;Île-de-France
+La Ferté-sous-Jouarre;48.951;3.127;94
+Chêne Feuillu;48.950;2.068;51
+La Ferté-Gaucher;48.783;3.307;46
+La Ferté-Alais;48.483;2.348;41
+Feucherolles;48.870;1.974;30
+Ferrières-en-Brie;48.824;2.707;18
+Férolles-Attilly;48.732;2.631;11
+Thoury-Férottes;48.294;2.942;7
+Féricy;48.460;2.801;6
+#GB;England
+Featherstone;52.645;-2.093;142
+Featherstone;53.677;-1.356;111
+Ferryhill;54.683;-1.550;98
+Fetcham;51.289;-0.356;80
+North Ferriby;53.721;-0.505;74
+Higham Ferrers;52.306;-0.593;62
+New Ferry;53.360;-2.994;53
+Fernhill Heath;52.230;-2.197;33
+Fenstanton;52.299;-0.067;26
+Feltwell;52.486;0.519;26
+Fernhurst;51.049;-0.718;21
+Ferrybridge;53.711;-1.279;15
+Stoke Ferry;52.571;0.513;14
+Capel le Ferne;51.103;1.212;14
+Church Fenton;53.826;-1.219;14
+Newton Ferrers;50.315;-4.039;13
+Owston Ferry;53.494;-0.780;12
+Felton;55.298;-1.711;11
+Fenny Compton;52.167;-1.392;8
+Felton;51.389;-2.683;8
+West Felton;52.825;-2.974;7
+South Ferriby;53.676;-0.505;7
+Fenwick;53.639;-1.098;0
+Felbridge;51.139;-0.041;0
+#GB;Scotland
+Fenwick;55.658;-4.443;11
+Ferryden;56.701;-2.465;9
+Saint Fergus;57.560;-1.843;8
+#GB;Wales
+Ferndale;51.661;-3.447;73
+Y Felinheli;53.187;-4.205;23
+Ferryside;51.768;-4.369;8
+#GR;Crete
+Férma;35.019;25.854;5
+#GR;East Macedonia and Thrace
+Féres;40.893;26.172;65
+#GR;Thessaly
+Ágios Geórgios Ferón;39.370;22.777;7
+#HN;Ocotepeque Department
+San Fernando;14.683;-89.117;10
+#HR;County of Osijek-Baranja
+Feričanci;45.529;17.976;13
+#HR;Koprivnica-Križevci
+Ferdinandovac;46.061;17.192;14
+#HT;Nord-Est
+Ferrier;19.615;-71.778;38
+#HU;Borsod-Abaúj-Zemplén
+Felsőzsolca;48.100;20.867;70
+Felsőnyárád;48.333;20.600;11
+#HU;Budapest
+Ferencváros;47.478;19.091;591
+Középső-Ferencváros;47.473;19.080;340
+Belső-Ferencváros;47.485;19.065;96
+Felsőrákos;47.496;19.160;82
+Kossuth Ferenc-telep;47.406;19.176;45
+Külső-Ferencváros;47.457;19.090;38
+Ferihegy;47.442;19.236;8
+#HU;Bács-Kiskun
+Felsőszentiván;46.197;19.187;20
+Felsőlajos;47.067;19.497;9
+#HU;Fejér
+Fehérvárcsurgó;47.293;18.265;19
+#HU;Győr-Moson-Sopron
+Fertőszentmiklós;47.590;16.875;39
+Fertőd;47.622;16.871;34
+Fertőrákos;47.720;16.650;22
+#HU;Heves County
+Felsőtárkány;47.967;20.417;34
+Feldebrő;47.817;20.250;10
+#HU;Jász-Nagykun-Szolnok
+Fegyvernek;47.267;20.533;70
+#HU;Nógrád
+Felsőpetény;47.891;19.197;6
+#HU;Pest County
+Felsőpakony;47.343;19.237;37
+Felsőtag;47.389;19.093;24
+Felsőnyáregyháza;47.278;19.477;6
+#HU;Szabolcs-Szatmár-Bereg
+Fehérgyarmat;47.983;22.517;90
+Fényeslitke;48.271;22.100;24
+#ID;East Nusa Tenggara
+Feapopi;-10.678;123.112;0
+Feondari;-8.668;122.033;0
+Feuknoni;-9.850;124.516;0
+#ID;Southwest Papua
+Fef;-0.809;132.432;10
+#IE;Leinster
+Ferns;52.588;-6.500;14
+Ferbane;53.269;-7.827;12
+#IE;Munster
+Fermoy;52.136;-8.276;66
+Newmarket on Fergus;52.760;-8.896;18
+Fethard;52.467;-7.691;15
+Fenit;52.281;-9.867;5
+#IN;Odisha
+Fertilizer Corporation of India Township;20.907;85.172;14
+#IR;East Azerbaijan
+Qarājeh-ye Feyẕollāh;38.478;45.528;18
+#IR;Fars
+Fereshteh Jūn;28.218;53.937;5
+#IR;Isfahan
+Fereydūnshahr;32.942;50.120;136
+Dehaq-e Fereydan;32.908;50.289;6
+#IR;Razavi Khorasan
+Federd;35.268;59.261;15
+Feyẕābād;35.019;58.783;0
+#IR;West Azerbaijan
+Fesendūz;37.109;45.864;25
+#IT;Aosta Valley
+Fénis;45.735;7.495;17
+Plan Felinaz-Felinaz;45.727;7.334;9
+Petit Fenis;45.751;7.464;1
+#IT;Apulia
+San Ferdinando di Puglia;41.303;16.070;137
+Felline;39.937;18.118;15
+#IT;Basilicate
+Ferrandina;40.501;16.453;87
+San Fele;40.816;15.540;11
+#IT;Calabria
+San Ferdinando;38.484;15.919;39
+Feroleto della Chiesa;38.466;16.070;17
+Scalo Ferroviario;39.246;16.060;8
+Scalo Ferroviario;39.607;16.207;6
+Feroleto Antico;38.962;16.388;3
+Ferruzzano;38.037;16.089;3
+#IT;Campania
+San Ferdinando;40.833;14.248;184
+Ponte di Ferro;40.885;14.394;10
+Felitto;40.374;15.243;8
+Scalo Ferroviario;41.233;14.075;7
+Festinese;40.894;14.084;6
+Rocca San Felice;40.950;15.167;4
+#IT;Emilia-Romagna
+San Felice sul Panaro;44.837;11.138;72
+Felino;44.699;10.238;42
+Felegara;44.722;10.113;27
+Felina;44.455;10.461;15
+Fellegara;44.611;10.697;10
+Sant'Agata Feltria;43.863;12.207;9
+Ariano Ferrarese;44.942;12.115;9
+Ferriere;44.644;9.497;3
+#IT;Friuli Venezia Giulia
+Felettis;45.916;13.261;5
+Feletto Umberto;46.103;13.222;0
+#IT;Lazio
+Ferentino;41.691;13.256;125
+San Felice Circeo;41.237;13.094;65
+Ferruti;42.259;12.688;6
+Villa Felice;41.555;13.618;5
+#IT;Liguria
+San Fedele-Lusignano;44.046;8.181;16
+Fezzano;44.081;9.826;9
+Orco Feglino;44.220;8.325;8
+Ferrania;44.359;8.319;7
+Ferriera-Pontasso;44.512;8.877;7
+Ferrada;44.420;9.210;6
+Feglino;44.218;8.324;6
+Ferriere;44.443;9.137;1
+#IT;Lombardy
+Ferno;45.615;8.757;60
+Novegro-Tregarezzo-San Felice;45.468;9.281;46
+San Fermo della Battaglia;45.809;9.047;42
+San Bovio-San Felice;45.463;9.313;40
+Fenegrò;45.702;9.000;31
+San Felice del Benaco;45.583;10.554;31
+San Fedele Intelvi;45.968;9.081;17
+San Fedele Superiore;45.967;9.067;16
+San Felice;45.143;10.074;12
+Berzo San Fermo;45.719;9.903;12
+Ferrera Erbognone;45.115;8.865;10
+Felonica;44.979;11.354;10
+Ferrera di Varese;45.933;8.789;6
+Fengo;45.184;9.887;5
+#IT;Molise
+Ferrazzano;41.530;14.672;6
+San Felice del Molise;41.890;14.701;6
+#IT;Piedmont
+Livorno Ferraris;45.283;8.078;39
+Ferriera;45.084;7.430;29
+Felizzano;44.899;8.436;23
+Feletto;45.303;7.745;22
+Feriolo;45.930;8.479;9
+Ferrere;44.876;7.994;5
+Fenestrelle;45.036;7.049;3
+Feisoglio;44.544;8.105;2
+#IT;Sardinia
+Donigala Fenugheddu;39.935;8.573;13
+Fertilia;40.594;8.282;10
+#IT;Sicily
+Isola delle Femmine;38.191;13.247;71
+Ferla;37.120;14.939;25
+#IT;The Marches
+Fermignano;43.693;12.654;73
+Lido di Fermo;43.206;13.785;34
+Macerata Feltria;43.803;12.442;15
+Fenile;43.841;12.967;11
+Massa Fermana;43.147;13.476;5
+Ponzano di Fermo;43.104;13.660;4
+Monteleone di Fermo;43.048;13.529;2
+#IT;Trentino-Alto Adige
+San Felice;46.494;11.130;2
+Palù del Fersina;46.130;11.351;2
+#IT;Umbria
+Ponte Felcino;43.130;12.449;50
+Ferentillo;42.620;12.787;13
+San Feliciano;43.118;12.167;9
+#IT;Veneto
+Feltre;46.021;11.900;136
+San Pietro di Feletto;45.914;12.251;49
+Feriole;45.375;11.754;9
+San Felice;45.460;11.035;8
+Ferrara di Monte Baldo;45.674;10.859;1
+#LU;Luxembourg
+Fentange;49.563;6.154;27
+#MA;Drâa-Tafilalet
+Fezna;31.529;-4.456;0
+#MA;Fes-Meknes
+Fès al Bali;34.070;-4.955;1560
+Bou Fekrane;33.761;-5.487;141
+#MD;Gagauzia
+Ferapontievca;46.232;28.774;6
+#MV;Vaavu Atholhu
+Felidhoo;3.472;73.547;5
+#MX;Baja California
+Ejido Distrito Federal;32.494;-115.038;8
+#MX;Baja California Sur
+Ley Federal de Aguas Número Uno;25.336;-111.639;5
+#MX;Campeche
+Cinco de Febrero;18.856;-90.633;8
+#MX;Chiapas
+San Fernando;16.871;-93.207;97
+San Felipe Tizapa;15.277;-92.613;11
+Veinticuatro de Febrero;15.712;-92.184;9
+Cinco de Febrero;16.992;-91.728;8
+Distrito Federal;16.590;-93.027;7
+San Fernando;16.681;-92.294;6
+#MX;Chihuahua
+Colonia Felipe Ángeles;28.386;-105.513;13
+Fernández Leal;30.850;-108.285;9
+#MX;Coahuila
+San Felipe;25.675;-102.976;9
+#MX;Durango
+San Felipe;25.693;-103.382;46
+Felipe Carrillo Puerto;24.333;-104.011;20
+Cinco de Febrero;24.076;-104.504;11
+Veintidós de Febrero;25.841;-103.623;8
+#MX;Guanajuato
+San Felipe Quiriceo;20.443;-101.289;10
+San Felipe (El Chilarillo);20.516;-101.982;7
+#MX;Guerrero
+Fermín Rabadán Cervantes;18.315;-99.567;15
+Feliciano;18.017;-101.973;6
+#MX;Hidalgo
+San Felipe Orizatlán;21.171;-98.608;67
+General Felipe Ángeles (Los Ángeles);19.898;-98.926;38
+Colonia Felipe Ángeles;20.054;-98.419;20
+Colonia General Felipe Ángeles;20.498;-99.195;10
+Ferrería de Apulco;20.302;-98.345;7
+#MX;Jalisco
+San Antonio de Fernández;20.552;-102.618;13
+San Felipe de Híjar;20.901;-104.722;12
+Ferrería de Tula;20.065;-103.731;5
+#MX;Michoacán
+Felipe Carrillo Puerto;19.161;-102.707;102
+San Felipe los Alzati (Colonia Nueva);19.490;-100.374;27
+El Rincón de San Felipe (Tercera Manzana San Felipe);19.506;-100.373;19
+San Felipe de los Herreros;19.617;-102.181;19
+Felipe Carrillo Puerto;19.897;-101.038;10
+Mesa de los Alzati (Mesa de San Felipe);19.499;-100.389;9
+Puerto Azul (Quinta Manzana de San Felipe);19.479;-100.397;6
+#MX;Morelos
+Felipe Neri (Cuatepec);19.039;-98.944;13
+19 de Febrero de 1812;18.878;-98.964;9
+24 de Febrero;18.637;-99.328;5
+#MX;México
+Veintidós de Febrero;19.611;-99.347;130
+San Felipe Tlalmimilolpan;19.238;-99.644;95
+San Felipe Coamango;19.859;-99.607;46
+San Felipe del Progreso;19.713;-99.953;44
+San Felipe Teotitlán;19.803;-98.702;40
+San Felipe Santiago;19.389;-100.107;33
+San Felipe Pueblo Nuevo;19.768;-99.758;18
+Zacatones (San Felipe de Jesús);18.966;-99.785;9
+San Fernando;18.964;-99.759;9
+San Felipe Zacatepec;19.843;-98.784;9
+San Felipe de la Rosa;19.491;-100.053;8
+San Felipe;18.933;-99.654;7
+San Felipe de Jesús;19.628;-100.199;7
+Loma de San Felipe;19.587;-99.667;6
+#MX;Nayarit
+San Felipe Aztatán;22.384;-105.419;45
+Felipe Carrillo Puerto;21.132;-104.861;12
+San Fernando;21.578;-104.785;6
+#MX;Nuevo León
+Valle de San Felipe;25.814;-100.636;8
+#MX;Oaxaca
+San Felipe Jalapa de Díaz;18.071;-96.536;62
+San Felipe Usila;17.885;-96.527;48
+San Felipe Tejalápam;17.111;-96.854;23
+San Felipe Cihualtepec;17.478;-95.368;21
+San Felipe Tílpam;18.189;-96.586;11
+General Pascual Fentes;16.435;-94.263;11
+San Felipe Lachilló;16.010;-96.155;9
+San Felipe;17.840;-95.931;7
+#MX;Puebla
+San Felipe Otlaltepec;18.402;-97.908;19
+San Félix Hidalgo;18.899;-98.399;16
+San Felipe Hidalgo;19.468;-98.559;15
+San Félix Rijo;18.620;-98.550;11
+San Felipe Tenextepec;19.031;-97.875;8
+San Felipe Tepemaxalco;18.737;-98.631;8
+San Félix Almazán;18.884;-98.387;7
+San Felipe Cuapexco;18.821;-98.705;6
+San Felipe Toctla;18.761;-98.700;6
+#MX;Querétaro
+San Vicente Ferrer;20.727;-100.346;22
+#MX;Quintana Roo
+San Felipe Primero;19.813;-88.833;7
+#MX;San Luis Potosí
+San Felipe;21.979;-98.933;9
+El Abra (San Felipe);21.975;-98.922;7
+#MX;Sinaloa
+Colonia 24 de Febrero;25.647;-108.649;15
+Felipe Ángeles;25.868;-109.041;14
+Concentración 5 de Febrero;25.856;-108.629;11
+San Fernando;25.558;-108.610;9
+#MX;Sonora
+Poblado San Felipe;30.837;-112.820;8
+San Fernando de Guaymas;27.973;-110.712;7
+San Felipe de Jesús;29.863;-110.239;4
+#MX;Tabasco
+Aquiles Serdán (San Fernando);17.806;-92.490;46
+Capitán Felipe Castellanos Díaz (San Pedro);17.773;-91.147;17
+General Luis Felipe Domínguez Suárez;17.656;-91.537;10
+Felipe Carrillo Puerto;18.127;-93.246;10
+#MX;Tamaulipas
+Felipe Ángeles;23.391;-99.755;7
+#MX;Tlaxcala
+San Felipe Sultepec;19.591;-98.615;11
+Felipe Carrillo Puerto;19.399;-97.855;11
+#MX;Veracruz
+Felipe Carrillo Puerto;20.137;-96.952;39
+Juchique de Ferrer;19.840;-96.695;28
+San Fernando;18.270;-94.884;14
+Juan Felipe;21.155;-97.768;9
+Fernando López Arias;17.548;-94.290;8
+Felipe Ángeles;17.310;-93.839;8
+Fernando López Arias;18.347;-95.939;8
+San Fernando Coapechapa;20.367;-97.621;7
+San Fernando;20.899;-97.873;6
+#MX;Yucatán
+San Felipe;21.563;-88.233;18
+#MX;Zacatecas
+Cañitas de Felipe Pescador;23.607;-102.726;62
+Colonia Felipe Ángeles;22.546;-102.793;10
+San José de Félix;23.722;-103.746;10
+Fraccionamiento San Felipe;23.180;-102.808;10
+La Colorada [Estación de Ferrocarril];23.809;-102.472;8
+San Felipe;23.789;-103.107;8
+Felipe Carrillo Puerto;22.304;-102.103;8
+#MY;Johor
+Felda Gugusan Adela;1.479;104.177;67
+FELDA Maokil;2.296;102.968;56
+FELDA Taib Andak;1.734;103.645;31
+FELDA Semenchu;1.569;104.100;25
+#MY;Pahang
+FELDA Bukit Damar;3.540;102.119;19
+FELDA Kemansul;3.286;102.226;16
+#MY;Penang
+Kampung Batu Feringgi;5.469;100.244;40
+#MY;Perlis
+FELCRA Lubek Sireh;6.650;100.224;15
+#MY;Selangor
+FELDA Soeharto;3.680;101.393;61
+#NG;Lagos
+Festac Town;6.470;3.283;0
+#NI;Nueva Segovia Department
+San Fernando;13.678;-86.315;39
+#NL;Friesland
+Feanwâlden;53.236;5.988;36
+Ferwert;53.338;5.825;18
+#NL;North Holland
+Felix Meritisbuurt;52.371;4.886;21
+#NL;South Holland
+Feijenoord;51.912;4.506;73
+#NO;Agder
+Fevik;58.378;8.676;50
+#NO;Akershus
+Fetsund;59.925;11.157;64
+#NO;Vestland
+Fedje;60.779;4.715;5
+#NZ;Canterbury
+Fendalton;-43.517;172.600;49
+#NZ;Wellington Region
+Featherston;-41.108;175.320;28
+#PA;Chiriquí Province
+San Félix;8.293;-81.869;11
+#PA;Panamá
+San Felipe;8.951;-79.537;33
+#PE;Cajamarca Department
+San Felipe;-5.770;-79.314;4
+#PE;San Martín Department
+San Fernano;-5.901;-77.271;0
+#PH;Bicol Region
+San Fernando;13.566;123.145;63
+San Fernando;12.483;123.762;62
+San Felipe;14.018;122.930;31
+#PH;Cagayan Valley
+San Fernando;16.389;121.132;21
+#PH;Central Luzon
+Poblacion, San Felipe;15.062;120.070;150
+San Felipe Old;15.501;120.908;37
+San Felipe;15.826;120.598;26
+#PH;Mimaropa
+San Fernando;12.304;122.600;0
+Ferrol;12.338;121.941;0
+#PH;Western Visayas
+San Fernando;10.709;123.070;32
+Feliciano;11.579;122.358;25
+San Fernando;11.459;123.250;21
+#PR;Las Piedras
+La Fermina;18.176;-65.853;32
+#PT;Azores
+Fenais da Luz;37.825;-25.642;20
+Feteira;38.654;-27.150;12
+Fenais da Ajuda;37.851;-25.324;11
+#PT;Beja
+Ferreira do Alentejo;38.060;-8.114;47
+#PT;Braga
+Ferreiros;41.350;-8.550;79
+Ferreiros;41.631;-8.364;32
+#PT;Faro
+Ferreiras;37.129;-8.238;73
+Ferragudo;37.125;-8.519;20
+#PT;Leiria
+Ferrel;39.364;-9.315;26
+Reguengo do Fetal;39.641;-8.764;6
+#PT;Lisbon
+Moita dos Ferreiros;39.248;-9.224;17
+#PT;Porto
+São Félix da Marinha;41.036;-8.623;117
+Paços de Ferreira;41.277;-8.376;68
+Ferreira;41.267;-8.344;42
+#PT;Santarém
+Ferreira do Zêzere;39.694;-8.292;0
+#PY;Guairá
+Félix Pérez Cardozo;-25.742;-56.523;5
+#RO;Alba County
+Feneș;46.104;23.295;12
+Feisa;46.226;24.145;10
+#RO;Arad County
+Felnac;46.117;21.150;51
+#RO;Bacău County
+Ferestrău-Oituz;46.202;26.576;10
+#RO;Bihor County
+Ferice;46.637;22.526;6
+Feneriș;46.712;22.288;5
+#RO;Bistrița-Năsăud County
+Feldru;47.283;24.600;70
+#RO;Brașov County
+Feldioara;45.817;25.600;63
+#RO;Caraș-Severin County
+Feneș;45.191;22.347;9
+#RO;Cluj County
+Feleacu;46.717;23.617;38
+Feldioara;46.884;24.155;6
+#RO;Dâmbovița County
+Ferestre;45.182;25.396;6
+#RO;Harghita County
+Feliceni;46.267;25.267;30
+#RO;Ialomița County
+Fetești-Gară;44.420;27.825;238
+#RO;Iași County
+Fetești;47.409;26.909;12
+Feredeni;47.483;26.881;10
+#RO;Maramureş
+Fersig;47.540;23.384;8
+Ferești;47.831;23.952;5
+#RO;Prahova
+Fefelei;45.013;26.441;5
+#RO;Suceava
+Fetești;47.708;26.341;6
+#RO;Timiș County
+Ferendia;45.316;21.498;6
+#RO;Vaslui County
+Ferești;46.782;27.701;22
+Fedești;46.306;27.877;6
+#RO;Vrancea
+Fetești;46.040;26.756;6
+#RS;Central Serbia
+Kriva Feja;42.559;22.175;7
+#RS;Vojvodina
+Feketić;45.664;19.700;40
+#RU;Bashkortostan Republic
+Fëdorovka;53.179;55.186;0
+#RU;Chelyabinsk
+Fershampenuaz;53.524;59.818;44
+#RU;Kaluga Oblast
+Ferzikovo;54.519;36.757;43
+#RU;Leningradskaya Oblast'
+Fëdorovskoye;59.663;30.532;30
+#RU;Moscow Oblast
+Fedurnovo;55.755;38.047;18
+Fëdortsevo;56.683;38.150;8
+#RU;Perm Krai
+Ferma;57.902;56.306;34
+#RU;Vologda Oblast
+Ferapontovo;59.954;38.567;40
+#SE;Örebro
+Fellingsbro;59.433;15.583;15
+#ST;São Tomé Island
+Folha Fede;0.284;6.684;67
+#TN;Jendouba Governorate
+Fernana;36.655;8.696;47
+#TN;Monastir Governorate
+Menzel Fersi;35.551;10.870;36
+#TR;Adana
+Feke;37.814;35.912;46
+Ferhatlı;37.498;35.880;11
+#TR;Antalya
+Fettahlı;36.992;30.812;13
+Fersin;36.814;31.749;5
+#TR;Ağrı
+Fevzi Çakmak;39.714;43.042;22
+#TR;Gaziantep
+Fevzipaşa;37.094;36.637;12
+#TR;Istanbul
+Fenerköy;41.151;28.236;15
+#TR;Kars Province
+Fevziçakmak;40.604;43.087;15
+#TR;Kayseri
+Felahiye;39.091;35.567;57
+#TW;Taiwan
+Fengyuan;24.250;120.717;0
+#UA;Kyiv City
+Feofaniya;50.352;30.477;43
+#UA;Kyiv Oblast
+Fenevychi;50.853;30.071;14
+#UA;Poltava
+Fedorivka;49.388;35.121;16
+Fedorivka;49.482;33.720;6
+Chovno-Fedorivka;50.001;34.432;6
+Fediivka;49.679;34.203;5
+Fedunka;49.762;33.910;5
+#UA;Zakarpattia
+Fertesholmash;47.982;22.930;11
+#UA;Zaporizhzhia
+Fedorivka;47.547;36.548;22
+Fedorivka;46.787;35.793;5
+#US;Arkansas
+Greers Ferry;35.577;-92.177;9
+#US;California
+San Fernando;34.282;-118.439;249
+Fetters Hot Springs-Agua Caliente;38.321;-122.487;41
+Felton;37.051;-122.073;41
+Ferndale;40.576;-124.264;14
+#US;Colorado
+Federal Heights;39.851;-104.999;124
+#US;Connecticut
+Gales Ferry;41.430;-72.082;12
+#US;Delaware
+Felton;39.008;-75.578;14
+#US;Florida
+Fernandina Beach;30.670;-81.463;123
+Fern Park;28.649;-81.351;77
+Fellsmere;27.768;-80.601;55
+Feather Sound;27.901;-82.673;34
+#US;Hawaii
+Fern Acres;19.512;-155.080;15
+Fern Forest;19.466;-155.136;12
+#US;Idaho
+Bonners Ferry;48.691;-116.316;25
+Glenns Ferry;42.955;-115.301;12
+#US;Indiana
+Ferdinand;38.224;-86.862;22
+#US;Kentucky
+Ferguson;37.067;-84.600;9
+#US;Louisiana
+Ferriday;31.630;-91.555;34
+West Ferriday;31.640;-91.573;15
+#US;Maryland
+Fells Point;39.283;-76.593;51
+Upper Fells Point;39.288;-76.589;40
+Federal Hill;39.278;-76.612;27
+Federalsburg;38.694;-75.772;27
+#US;Massachusetts
+Fenway/Kenmore;42.345;-71.100;377
+West Fens;42.343;-71.098;65
+#US;Michigan
+Fenton;42.798;-83.705;114
+Lake Fenton;42.846;-83.708;56
+Ferrysburg;43.084;-86.220;30
+Fennville;42.594;-86.102;14
+#US;Minnesota
+Fergus Falls;46.283;-96.078;133
+Fertile;47.536;-96.280;8
+#US;Missouri
+Festus;38.221;-90.396;121
+Fenton;38.513;-90.436;41
+#US;New Jersey
+Little Ferry;40.853;-74.042;110
+Essex Fells;40.825;-74.285;22
+#US;New Mexico
+San Felipe Pueblo;35.434;-106.447;24
+#US;New York
+Dobbs Ferry;41.015;-73.873;111
+#US;North Carolina
+Sneads Ferry;34.553;-77.397;26
+Fearrington Village;35.804;-79.090;23
+Fearrington;35.807;-79.073;9
+#US;North Dakota
+Fessenden;47.649;-99.629;5
+#US;Ohio
+Martins Ferry;40.096;-80.725;68
+Felicity;38.839;-84.096;8
+#US;Pennsylvania
+Grays Ferry;39.935;-75.192;148
+Fernway;40.695;-80.131;124
+Feasterville;40.150;-74.997;31
+Fairview-Ferndale;40.780;-76.575;21
+Ferndale;40.289;-78.915;16
+Fellsburg;40.183;-79.824;12
+Fernville;41.004;-76.464;6
+Felton;39.855;-76.564;5
+#US;Texas
+La Feria;26.159;-97.824;73
+Ferris;32.534;-96.666;25
+San Felipe;29.793;-96.101;8
+#US;Utah
+Ferron;39.094;-111.133;16
+#US;Vermont
+Ferrisburgh;44.206;-73.246;28
+#US;Virginia
+Ferrum;36.923;-80.013;20
+#US;Washington
+Ferndale;48.846;-122.591;130
+Felida;45.710;-122.707;74
+Fern Prairie;45.637;-122.399;19
+#US;West Virginia
+Gallipolis Ferry;38.771;-82.199;8
+#US;Wisconsin
+Fennimore;42.984;-90.655;25
+#UY;Paysandú Department
+San Félix;-32.346;-58.101;17
+#VE;Amazonas
+San Fernando de Atabapo;4.046;-67.699;119
+#ZA;KwaZulu-Natal
+Trust Feed;-29.400;30.543;69
+Felixton;-28.830;31.891;12
+Tugela Ferry;-28.746;30.451;0
+
+fernambucum;Recife;BR
+feira;Feira de Santana;BR
+fejra di santana;Feira de Santana;BR
+fejra de santana;Feira de Santana;BR
+fei la di sheng an na;Feira de Santana;BR
+fehjchehn;Feicheng;CN
+fei ch eng hsien;Feicheng;CN
+feychen;Feicheng;CN
+feng hsien;Nanqiao;CN
+fengsien;Nanqiao;CN
+fengxian;Nanqiao;CN
+fen yong su;Hengyang;CN
+feng t ien;Shenyang;CN
+fen dou;Fendou;CN
+fenkhuan;Fenghuang;CN
+fehnsjan;Fengxiang;CN
+fengsien;Fengxiang;CN
+feng xian;Fengxiang;CN
+fen ling;Fanling;HK
+fei leng cui;Florence;IT
+feng tian shi;Toyota;JP
+feng qiao shi;Toyohashi;JP
+fedala;Mohammedia;MA
+fedhala;Mohammedia;MA
+fezu;Fes;MA
+fei ya na lan chu a;Fianarantsoa;MG
+federal territory of kuala lumpur;Kuala Lumpur;MY
+fernao veloso;Nacala;MZ
+feisalabadas;Faisalabad;PK
+fejsalabad;Faisalabad;PK
+felicitas julia;Lisbon;PT
+fehnshan;Fengshan;TW
+feng san;Fengshan;TW
+feng shan;Fengshan;TW
+fengsanas;Fengshan;TW
+federal capital;Washington;US
+federal city;Washington;US
+federal town;Washington;US
+feetvil;Fayetteville;US
+fejetvil;Fayetteville;US
+fei ye te wei er;Fayetteville;US
+fey xett will;Fayetteville;US
+fei cheng;Philadelphia;US
+feniks;Phoenix;US
+feng huang cheng;Phoenix;US
+fenikkusu;Phoenix;US
+fei li meng;Fremont;US
+fers no;Fresno;US
+fergan;Fergana;UZ
+ferghana;Fergana;UZ
+fergona;Fergana;UZ
+fernkana;Fergana;UZ
+fei er gan na;Fergana;UZ
+ferugana;Fergana;UZ
+feriniging;Vereeniging;ZA
+ferinikhing;Vereeniging;ZA
+ferinihingu;Vereeniging;ZA

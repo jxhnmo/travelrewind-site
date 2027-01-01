@@ -1,0 +1,731 @@
+#AM;Aragatsotn
+Nor Yerznka;40.300;44.389;19
+Nor Yedesia;40.222;44.133;14
+Yeghipatrush;40.534;44.473;8
+Yernjatap;40.456;44.467;5
+#AM;Ararat
+Yeghegnavan;39.839;44.620;16
+Yeraskh;39.739;44.828;10
+#AM;Armavir
+Yeghegnut;40.089;44.167;24
+Yeraskhahun;40.072;44.219;18
+Yervandashat;40.117;43.672;7
+#AM;Gegharkunik
+Yeranos;40.204;45.192;53
+#AM;Kotayk
+Yeghvard;40.323;44.484;132
+#AM;Lori
+Yeghegnut;40.903;44.632;9
+#AM;Shirak
+Yerazgavors;40.703;43.776;14
+#AM;Tavush
+Yenokavan;40.913;45.107;5
+#AM;Vayots Dzor
+Yeghegnadzor;39.764;45.333;73
+Yelpin;39.808;45.110;12
+#AR;Entre Rios
+Puerto Yeruá;-31.533;-58.015;15
+#AR;Formosa
+Laguna Yema;-24.256;-61.245;27
+#AU;New South Wales
+Yennora;-33.862;150.969;16
+Yenda;-34.245;146.203;15
+Yerrinbool;-34.369;150.538;11
+Yellow Rock;-33.699;150.635;10
+#AU;Queensland
+Yeppoon;-23.127;150.744;70
+Yeppoon city centre;-23.130;150.736;64
+Yeronga;-27.516;153.016;64
+Yeerongpilly;-27.531;153.009;19
+#AU;Victoria
+Yea;-37.211;145.428;18
+Yellingbo;-37.846;145.529;5
+#AZ;Yevlax City
+Yevlakh;40.618;47.150;1274
+#BE;Wallonia
+Yernée-Fraineux;50.528;5.382;8
+#BY;Homyel’ Voblasc’
+Yel’sk;51.814;29.154;86
+#CA;British Columbia
+Yennadon;49.233;-122.586;71
+North Oyster/Yellow Point;49.048;-123.834;13
+#CH;Vaud
+Yens;46.519;6.418;10
+#CI;Bas-Sassandra District
+Yéouli;4.523;-7.558;10
+#CI;Comoé District
+Yéré Yéré;6.238;-3.417;9
+Yéré-Yéré;6.234;-3.444;5
+#CI;Lacs District
+N'Gatta-Yébouékro;7.172;-4.577;16
+Yébouéblessou;7.457;-4.782;14
+Yébouébo;6.899;-5.006;8
+Bassa-Yébouessou;6.766;-4.758;7
+Ndolé-Yébouékro;7.163;-4.576;6
+#CI;Montagnes
+Yéleu;6.971;-8.051;44
+Yépleu;7.719;-7.821;32
+Yéalé;7.528;-8.422;14
+Yépleu;7.239;-8.268;12
+Yégolé;7.749;-7.705;12
+Yéipleu;6.669;-8.266;5
+#CI;Savanes District
+Yélé;9.960;-6.218;23
+#CI;Vallée du Bandama District
+Yékolo;8.179;-4.914;18
+Yeboué;7.509;-4.945;12
+Yédandiékaha;9.327;-4.942;10
+Yebouékro;7.851;-5.059;9
+Yéyaradougou;8.040;-4.211;8
+Yenguébo;7.604;-4.724;7
+#CI;Woroba
+Yérétiélé;9.123;-6.365;15
+#CI;Zanzan District
+Yérébaye;8.346;-2.813;43
+Yézimala;8.207;-2.948;35
+Yérékayekoko;8.143;-3.255;9
+Yébouakro;7.462;-3.393;8
+#CL;Maule Region
+Yerbas Buenas;-35.748;-71.585;32
+#CN;Anhui
+Yeshan;32.606;119.011;0
+Yejia;30.408;119.288;0
+#CN;Chongqing
+Yehe;30.537;108.125;0
+#CN;Fujian
+Yedun;26.910;118.142;0
+#CN;Gansu
+Yeliguan;34.964;103.660;101
+#CN;Guangdong
+Yetan;23.908;115.179;0
+Yetang;24.194;115.662;0
+Yenan;24.187;115.641;0
+#CN;Guizhou
+Yelang;28.402;106.779;3
+#CN;Hainan
+Yelin;18.508;110.028;0
+#CN;Henan
+Ye Xian;33.624;113.360;0
+#CN;Hubei
+Yesanguan;30.619;110.323;0
+Yeda;32.542;110.453;0
+#CN;Hunan
+Yezhuping;28.675;109.293;0
+Yezhu;28.553;110.051;0
+#CN;Jiangsu
+Yexu;32.394;119.929;0
+Yeshan;32.514;118.914;0
+#CN;Jiangxi
+Yeping;25.906;116.070;0
+Yeshi;28.309;114.934;0
+#CN;Qinghai
+Yeniugou;38.427;99.519;27
+Yege;34.575;95.342;0
+#CN;Shanghai
+Yexie;30.945;121.316;0
+#CN;Xinjiang
+Yengibag;36.966;81.678;91
+Yeyik;36.667;83.233;0
+Yengiawat;41.352;79.469;0
+Yengimahalla;41.346;82.651;0
+Yekexianbaibazha;39.274;76.584;0
+Yigezi Ye’er;38.643;76.195;0
+Yengiyar;43.966;81.155;0
+Yeken;38.388;77.229;0
+#CN;Yunnan
+Yezhi;27.702;99.126;0
+#DO;Azua Province
+Sabana Yegua;18.717;-71.017;106
+#EC;Esmeraldas
+Yerbero;0.585;-79.484;0
+#ES;Andalusia
+Sierra de Yeguas;37.124;-4.868;33
+#ES;Aragon
+Yebra de Basa;42.486;-0.282;2
+Yésero;42.619;-0.250;1
+#ES;Castille and León
+Villavieja de Yeltes;40.876;-6.468;10
+Martín de Yeltes;40.776;-6.292;5
+Yecla de Yeltes;40.959;-6.489;3
+Villar de la Yegua;40.726;-6.704;3
+Alba de Yeltes;40.672;-6.317;3
+Aldehuela de Yeltes;40.663;-6.243;2
+Puebla de Yeltes;40.625;-6.181;2
+Villares de Yeltes;40.866;-6.413;2
+Yelo;41.217;-2.517;1
+#ES;Castille-La Mancha
+Los Yébenes;39.582;-3.871;62
+Yepes;39.902;-3.625;48
+Yeste;38.369;-2.318;36
+Yeles;40.120;-3.805;30
+Villasequilla de Yepes;39.876;-3.731;25
+Yebra;40.357;-2.966;5
+Cabañas de Yepes;39.891;-3.535;3
+Yebes;40.532;-3.108;2
+Yélamos de Arriba;40.640;-2.843;1
+Yélamos de Abajo;40.631;-2.858;1
+Yémeda;39.767;-1.717;0
+#ES;La Rioja
+San Millán de Yécora;42.547;-3.097;1
+#ES;Navarre
+Yerri;42.702;-1.938;14
+Yesa;42.620;-1.204;3
+#ES;Valencia
+La Yesa;39.883;-0.950;2
+#FR;Auvergne-Rhône-Alpes
+Yenne;45.704;5.758;28
+#FR;Centre-Val de Loire
+Mehun-sur-Yèvre;47.138;2.211;73
+Yèvres;48.211;1.187;18
+Yèvre-la-Ville;48.145;2.326;8
+Yermenonville;48.557;1.620;5
+Saint-Hilaire-sur-Yerre;48.027;1.258;5
+#FR;Normandy
+Yerville;49.667;0.896;22
+Yébleron;49.633;0.537;14
+#FR;Île-de-France
+Yèbles;48.636;2.768;6
+#GB;England
+Yelverton;50.493;-4.084;36
+Great Yeldham;52.013;0.565;18
+Yealmpton;50.349;-3.999;17
+Yetminster;50.896;-2.580;11
+Yelvertoft;52.373;-1.122;8
+Yeldersley;52.989;-1.662;0
+#GB;Scotland
+Town Yetholm;55.545;-2.287;6
+#GR;Ionian Islands
+Áno Yerakaríon;37.821;20.802;7
+#HK;Tsuen Wan
+Luk Yeung;22.374;114.119;142
+#ID;Bali
+Banjar Yehsatang;-8.393;114.803;0
+Yehpanas;-8.146;114.654;0
+#IL;Central District
+Tirat Yehuda;32.014;34.934;13
+Bet Yehoshua‘;32.259;34.865;11
+#IL;Jerusalem
+Qiryat Ye‘arim;31.803;35.102;78
+Miẕpé Yeriẖo;31.817;35.394;25
+Giv‘at Ye‘arim;31.787;35.092;13
+Giv‘at Yesha‘yahu;31.671;34.945;8
+#IL;Northern District
+Yesud HaMa‘ala;33.059;35.608;17
+Yeẖi‘am;32.996;35.221;7
+#IL;Southern District
+Yeroẖam;30.988;34.932;120
+Talmé Yeẖi’él;31.752;34.763;10
+#IN;Andhra Pradesh
+Yenumalapalle;14.144;77.817;105
+Yerrabalem;13.705;80.019;78
+#IN;Bihar
+Yehiapur;26.149;85.396;49
+#IN;Jammu and Kashmir
+Yechagām;33.987;74.752;75
+#IN;Karnataka
+Yelbarga;15.615;76.012;148
+Yelur;15.782;74.518;118
+Yelandūr;12.046;77.030;89
+#IN;Tamil Nadu
+Yercaud;11.776;78.209;116
+Yelagiri;12.580;78.640;44
+#IN;Telangana
+Yellāreddi;18.194;78.018;149
+Yenugonda;16.757;78.036;106
+#IR;Alborz Province
+Yengī Emām;35.939;50.722;50
+#IR;East Azerbaijan
+Yengījeh;37.758;46.009;21
+Yengī Kand;37.289;46.154;11
+#IR;Golestan
+Yesāqī;36.829;54.242;41
+Gāmīshlī Yelqī;36.988;54.549;15
+#IR;Māzandarān
+Yekeh Tūt;36.826;53.302;16
+#IR;Zanjan
+Yengī Kand-e Seyyedlar;36.452;48.258;12
+#KH;Banteay Meanchey
+Yeang Dangkum;13.755;102.756;78
+#KH;Siem Reap
+Yeang;13.550;103.609;162
+#KR;Gyeonggi-do
+Yeoncheon;38.101;127.077;0
+#KR;Gyeongsangbuk-do
+Yeongdeok;36.414;129.370;0
+#KR;Jeollanam-do
+Yeomsan;35.218;126.372;0
+Yeosu;34.719;127.748;0
+#KZ;Aqmola
+Yereymentau;51.624;73.103;142
+#ML;Kayes
+Yélimané;15.119;-10.577;0
+#MM;Yangon
+Ye Su;17.056;96.129;85
+Ye Mun;17.143;96.283;50
+Ye Chaung;16.715;96.153;14
+Ye Chaung Wa;16.713;96.140;8
+#MR;Guidimaka
+Ould Yenjé;15.540;-11.715;51
+#MX;Chiapas
+Yerbabuena Isbontick;16.933;-92.866;9
+Yetzucum;16.884;-92.444;8
+Mariscal Yehuitz;17.349;-92.364;5
+#MX;Chihuahua
+Las Yerbitas [Aserradero];26.080;-106.780;12
+Yepachic;28.422;-108.377;8
+#MX;Durango
+Yerbanís;24.738;-103.841;5
+#MX;Guanajuato
+Yerbabuena;20.963;-101.274;84
+Loma de Yerbabuena;21.061;-101.449;11
+Las Yerbas;21.330;-100.919;7
+La Yerbabuena;21.033;-100.353;6
+#MX;Guerrero
+Yextla;17.605;-99.934;32
+Yetla;16.993;-100.003;14
+Yetlancingo;17.720;-99.116;12
+Yerba Santa;17.200;-98.883;6
+#MX;Jalisco
+Yelapa;20.488;-105.448;7
+#MX;Mexico City
+Santa Catarina Yecahuizotl;19.312;-98.965;96
+#MX;Michoacán
+José María Morelos (La Yegüería);19.864;-100.879;18
+Las Yeguas;18.906;-102.277;7
+La Yerbabuena;19.996;-102.015;6
+Cañada de la Yerbabuena;19.867;-101.208;6
+#MX;Morelos
+Yecapixteca;18.882;-98.903;11
+#MX;México
+Santiago Yeche;19.707;-99.708;21
+Palos Amarillos (Palos Amarillos Yebuciví);19.539;-99.917;20
+Casa Nueva (Casa Nueva Yebuciví);19.490;-99.916;8
+Río Frío (Río Frío Yebuciví);19.511;-99.929;8
+Yerbas Buenas;18.879;-99.718;6
+#MX;Nayarit
+La Yerba;21.522;-105.050;8
+La Yesca;21.319;-104.010;5
+#MX;Nuevo León
+La Yerba;23.927;-100.483;8
+#MX;Oaxaca
+Yetla de Juárez;17.666;-97.991;13
+Yerba Santa;16.351;-94.354;7
+#MX;Puebla
+Yehualtepec;18.795;-97.662;69
+San Pedro Yeloixtlahuacan;18.117;-98.077;8
+#MX;San Luis Potosí
+Yerbabuena;21.686;-100.767;11
+#MX;Sonora
+Yécora;28.372;-108.928;29
+#MX;Veracruz
+Yecuatla;19.866;-96.778;30
+#NG;Kebbi
+Yelwa;10.835;4.742;0
+#NG;Plateau State
+Yelwa;8.833;9.633;132
+#NL;Zeeland
+Yerseke;51.492;4.050;65
+#PA;Veraguas Province
+La Yeguada;8.432;-80.857;1
+#PH;Cagayan Valley
+Yeban Norte;17.022;121.942;36
+#PY;Caazapá
+Fulgencio Yegros;-26.456;-56.404;11
+#RU;Altai Krai
+Yel’tsovka;53.255;86.264;0
+#RU;Amur Oblast
+Yekaterinoslavka;50.374;129.111;102
+Yerofey Pavlovich;53.961;121.958;54
+#RU;Arkhangelskaya
+Yemetsk;63.472;41.780;120
+Yertsevo;60.797;40.086;39
+Yemtsa;63.073;40.333;14
+#RU;Astrakhan Oblast
+Yenotayevka;47.243;47.029;80
+#RU;Bashkortostan Republic
+Yermolayevo;52.704;55.821;64
+Yermekeyevo;54.073;53.675;42
+#RU;Chelyabinsk
+Yetkul’;54.823;61.584;62
+Yemanzhelinka;54.801;61.299;41
+#RU;Irkutsk Oblast
+Yelantsy;52.804;106.406;40
+Yerbogachen;61.280;108.015;20
+Yedogon;54.255;100.239;11
+Yevdokimova;54.268;100.660;7
+#RU;Kaluga Oblast
+Yermolino;55.195;36.595;101
+#RU;Komi
+Yeletskiy;67.046;64.214;7
+#RU;Krasnodar Krai
+Yeyskoye Ukrepleniye;46.707;38.613;20
+#RU;Krasnoyarsk Krai
+Yemel’yanovo;56.170;92.672;108
+Yermakovskoye;53.275;92.400;89
+Severo-Yeniseyskiy;60.376;93.030;66
+Yuzhno-Yeniseyskiy;58.784;94.629;8
+#RU;Leningradskaya Oblast'
+Yefimovskiy;59.496;34.672;36
+Yelizavetino;59.492;29.782;30
+#RU;Mariy-El Republic
+Yeleyevo;56.855;49.419;8
+#RU;Mordoviya Republic
+Yel’niki;54.621;43.882;0
+#RU;Moscow Oblast
+Yershovo;55.769;36.859;94
+Yel’digino;56.117;37.817;21
+Yermolino;56.149;37.491;13
+#RU;Novgorod Oblast
+Yedrovo;57.913;33.620;12
+#RU;Orenburg Oblast
+Yelizavetinka;51.767;59.742;16
+#RU;Penza Oblast
+Srednyaya Yelyuzan’;53.024;45.953;83
+#RU;Perm Krai
+Yelovo;57.052;54.920;56
+#RU;Primorye
+Yekaterinovka;42.923;133.049;36
+#RU;Rostov
+Novyy Yegorlyk;46.393;41.872;37
+#RU;Ryazan Oblast
+Yermish’;54.768;42.267;46
+Yelat’ma;54.968;41.751;37
+#RU;Samara Oblast
+Yelkhovka;53.867;50.284;31
+#RU;Saratov Oblast
+Yekaterinovka;52.049;44.346;64
+Yelshanka;51.814;46.400;24
+#RU;Smolensk Oblast
+Yel’nya;54.577;33.185;100
+Yershichi;53.673;32.755;32
+Yekimovichi;54.113;33.296;15
+#RU;Stavropol Kray
+Yelizavetinskoye;45.007;43.349;33
+#RU;Sverdlovsk Oblast
+Yelanskiy;56.842;62.501;87
+Yertarskiy;56.790;64.300;16
+Yëlkino;58.692;59.832;12
+#RU;Tula Oblast
+Yepifan’;53.825;38.552;23
+#RU;Tyumen Oblast
+Yembayevo;57.151;65.773;39
+#RU;Volgograd Oblast
+Yërzovka;48.937;44.646;62
+#RU;Voronezh Oblast
+Yelan’-Koleno;51.152;41.231;53
+Yelan’-Kolenovskiy;51.163;41.151;41
+#SL;Eastern Province
+Yengema;8.714;-11.171;134
+#SO;Bakool
+Yeed;4.550;43.033;84
+#TR;Adana
+Yeşilköy;36.674;35.493;15
+Yeniyayla;37.104;35.555;8
+#TR;Adıyaman Province
+Yelkovan;37.815;38.554;6
+#TR;Afyonkarahisar Province
+Yeşilhisar;38.674;29.941;15
+#TR;Aksaray
+Yenipınar;38.173;34.253;8
+Yeşilova;38.410;33.838;0
+#TR;Ankara
+Yenimehmetli;39.420;32.169;2
+Yenice;39.275;32.680;0
+#TR;Antalya
+Yelten;37.220;30.219;19
+Yeşilyayla;37.253;30.231;15
+Yeşilöz;36.389;32.211;13
+Yeniköy;36.845;31.386;8
+Yeşilkaraman;37.115;30.803;7
+Yeşilyurt;36.349;30.111;6
+Yeniköy;36.225;29.598;5
+Yeşilbarak;36.586;29.677;5
+#TR;Ardahan
+Yeniköy;41.475;42.820;7
+#TR;Aydın
+Yenipazar;37.823;28.196;65
+Yenidoğan;37.721;27.390;49
+Yeniköy;37.703;27.525;20
+Yeniköy;37.866;27.343;10
+Yenice;37.828;28.571;0
+#TR;Ağrı
+Yeni;39.561;44.076;66
+Yeni;39.236;42.860;43
+Yeşil Çimen;39.244;42.883;29
+Yeni;39.542;42.761;21
+Yeni;39.607;42.987;9
+Yeşilova;39.744;42.824;6
+Yeşil;39.868;42.434;6
+#TR;Balıkesir
+Yenice;40.388;28.115;7
+Yeniköy;39.779;28.003;0
+#TR;Bartın
+Yeğenli;41.521;32.374;7
+#TR;Batman
+Yeniköy;37.880;41.050;33
+Yeniçağlar;38.149;41.237;16
+Yenipınar;37.843;41.301;11
+#TR;Bilecik
+Yenipazar;40.178;30.520;13
+Yeniköy;40.115;30.057;5
+#TR;Bingöl
+Yedisu;39.433;40.534;18
+Yenibaşlar;38.997;40.686;14
+Yeniköy;38.857;40.620;6
+Yenibaşak;38.804;40.992;0
+Yenisu;38.752;40.876;0
+#TR;Bitlis
+Yeniköprü;38.729;42.417;9
+Yelkenli;38.489;42.535;6
+#TR;Bolu
+Yeniçağa;40.771;32.034;69
+#TR;Burdur
+Yeşilova;37.508;29.755;68
+Yeşildere;37.027;29.383;9
+#TR;Bursa Province
+Yeniköy;40.536;29.354;44
+Yenice;39.761;28.907;37
+Yenice;40.088;29.422;37
+#TR;Canakkale
+Yeniçiftlik;40.302;27.184;11
+Yenice;39.931;27.258;1
+#TR;Denizli
+Yeşilyuva;37.575;29.429;37
+Yenicekent;38.044;28.937;21
+#TR;Diyarbakır Province
+Yeşilbağ;37.709;40.013;11
+Yenişehir;37.941;40.138;0
+#TR;Düzce
+Yeni;40.842;30.923;27
+Yeni;40.877;30.960;9
+Yeşilçam;40.810;31.252;6
+#TR;Elazığ
+Yenice;38.579;39.271;7
+#TR;Gaziantep
+Yeşilyurt;36.893;36.563;39
+Yeşildere;36.982;37.498;27
+Yeserti;36.852;37.846;7
+#TR;Hatay
+Yeşilova;36.269;36.254;5
+Yeditepe;35.968;36.015;0
+#TR;Isparta
+Yenişarbademli;37.708;31.386;52
+Yeşilköy;37.992;30.997;11
+Yenice;38.142;30.946;8
+#TR;Istanbul
+Yeniköy;41.122;29.070;150
+Yeşilvadi;41.123;29.477;0
+#TR;Iğdır
+Yeni;40.036;43.664;26
+Yeni Mahallesi;39.909;44.111;12
+Yeni Mahallesi;39.912;43.965;9
+#TR;Kahramanmaraş
+Yenicekale;37.599;36.633;0
+#TR;Karabük Province
+Yenice;41.200;32.331;0
+#TR;Karaman
+Yeşildere;37.157;33.514;8
+#TR;Kars Province
+Yenişehir;40.583;43.095;209
+Yeni;40.601;43.101;40
+Yeni;40.333;42.595;12
+Yeni Mahallesi;40.849;43.325;8
+#TR;Kayseri
+Yeşilhisar;38.352;35.089;144
+#TR;Kilis
+Yedigöz;36.866;36.844;5
+#TR;Konya
+Yeniceoba;38.870;32.788;0
+#TR;Kütahya
+Yenikent;38.870;29.288;23
+#TR;Malatya
+Yeşilyurt;38.296;38.245;138
+#TR;Manisa
+Yeşilyurt;38.340;28.664;0
+#TR;Mardin
+Yeşilalan;37.463;40.787;38
+Yenilmez;37.509;40.991;6
+#TR;Mersin
+Yeşilovacık;36.188;33.662;39
+Yeşiltepe;36.844;34.894;21
+Yenice;36.977;35.052;0
+#TR;Muğla
+Yeşilyurt;37.193;28.275;0
+Yerkesik;37.136;28.284;0
+Yeşilüzümlü;36.734;29.233;0
+#TR;Niğde Province
+Yeniyıldız;37.469;34.386;7
+#TR;Ordu
+Yeşilce;40.536;37.796;0
+#TR;Siirt
+Yelkesen;37.658;41.981;6
+Yeniaydın;37.881;42.432;6
+#TR;Sinop
+Yenikonak;41.873;34.603;0
+#TR;Tokat Province
+Yeşilyurt;40.328;36.351;69
+Yeşilyurt;40.006;36.221;0
+#TR;Tunceli
+Yeşilyazı;39.335;39.081;0
+#TR;Yozgat
+Yenifakılı;39.211;35.000;115
+Yenipazar;39.464;35.083;0
+#TR;Zonguldak Province
+Yedigelli;41.125;31.425;6
+#TR;İzmir Province
+Yenibağarası;38.662;26.843;45
+Yenifoça;38.733;26.833;37
+Yenişakran;38.886;27.067;36
+Yeniköy;38.231;27.898;8
+#TR;Şanlıurfa
+Yeşiltepe;36.937;40.209;10
+Yeniköy;37.126;38.892;9
+Büyük Yenice;36.990;40.102;9
+Yediyol;36.991;38.931;7
+#TR;Şırnak
+Yemişli;37.369;43.078;20
+Yeniköy;37.271;42.423;11
+Yeşilyurt;37.308;42.139;6
+#UA;Cherkasy
+Yerky;48.986;30.996;39
+#UA;Crimea
+Yedy-Kuyu;45.299;35.777;74
+Yemelyanovka;45.533;34.896;14
+Yermakovo;45.854;34.486;9
+Yelizavetovo;45.449;33.358;7
+#UA;Dnipropetrovsk
+Yelyzavetivka;48.619;34.648;23
+#UA;Donetsk
+Yehorivka;47.706;37.225;10
+Yelyzaveto-Mykolaivka;47.829;38.344;8
+Yevhenivka;47.669;37.086;6
+#UA;Ivano-Frankivsk
+Yezupil;49.042;24.781;28
+#UA;Kirovohrad
+Yelyzavethradka;48.801;32.404;12
+#UA;Kyiv City
+Yevbaz;50.447;30.492;10
+#UA;Kyiv Oblast
+Yerevan Quarter;51.516;30.759;10
+#UA;Luhansk
+Yevsuh;49.206;39.314;17
+#UA;Mykolaiv
+Yelanets;47.695;31.852;48
+Yevhenivka;47.087;32.903;12
+Sukhyi Yelanets;47.370;31.987;10
+#UA;Odesa
+Yehorivka;46.721;30.403;10
+Yevhenivka;46.387;29.202;8
+Yeremiivka;46.796;30.370;7
+#UA;Zhytomyr Oblast
+Yemilchyne;50.872;27.802;62
+#US;Arkansas
+Yellville;36.226;-92.685;12
+#US;California
+Yermo;34.905;-116.820;6
+#US;Montana
+West Yellowstone;44.662;-111.104;13
+#US;Nevada
+Yerington;38.986;-119.163;31
+#US;Ohio
+Yellow Springs;39.806;-83.887;38
+#US;Pennsylvania
+Yeadon;39.939;-75.255;115
+Yeagertown;40.643;-77.581;10
+#US;South Carolina
+Yemassee;32.690;-80.851;10
+#US;Washington
+Yelm;46.942;-122.606;84
+North Yelm;46.963;-122.603;29
+#VN;Hanoi
+Yên Viên;21.083;105.917;145
+#VN;Hà Tĩnh Province
+Yên Lộc;18.465;105.709;39
+#VN;Hưng Yên Province
+Yên Mỹ;20.886;106.036;0
+#VN;Nghệ An Province
+Yên Thượng;18.883;105.283;13
+Yên Thành;18.999;105.471;0
+#VN;Ninh Binh
+Yên Ninh;20.184;106.061;0
+Yên Thịnh;20.162;106.007;0
+Yên Định;20.201;106.296;0
+#VN;Phu Tho
+Yên Lạc;21.236;105.573;0
+Yên Lập;21.347;105.057;0
+#VN;Sơn La Province
+Yên Châu;21.046;104.301;0
+#VN;Thai Nguyen
+Yến Lạc;22.237;106.181;0
+#VN;Thanh Hóa Province
+Yên Cát;19.663;105.429;0
+#VN;Tuyen Quang
+Yên Phú;22.732;105.371;0
+Yên Bình;22.410;104.579;0
+
+yervandavan;Yerevan;AM
+ye li wen;Yerevan;AM
+yeleban;Yerevan;AM
+yeravana pranta;Yerevan;AM
+yere wan;Yerevan;AM
+yerevhana;Yerevan;AM
+yelizavetpol;Ganja;AZ
+ye wen de;Yaoundé;CM
+yen chou;Yanzhou;CN
+yenchow;Yanzhou;CN
+yenzhou;Yanzhou;CN
+yen gjai;Yantai;CN
+yen t ai;Yantai;CN
+yen ai;Yantai;CN
+yentai si;Yantai;CN
+yeondae;Yantai;CN
+yeontae;Yantai;CN
+yen ch eng;Yancheng;CN
+yencheong si;Yancheng;CN
+yen an;Yan’an;CN
+yehsien;Sanya;CN
+yet duong;Jieyang;CN
+yenping;Nanping;CN
+yeungkong;Yangjiang;CN
+yen chi;Yanji;CN
+yenji si;Yanji;CN
+yeongil;Yanji;CN
+yedupaleu;Valledupar;CO
+ye jia da;Jakarta;ID
+yerusalem;Jerusalem;IL
+yerushalayim;Jerusalem;IL
+ye lu sa leng;Jerusalem;IL
+ye ru sa lem;Jerusalem;IL
+yebws;Jerusalem;IL
+yelusallem;Jerusalem;IL
+yerwsalami;Jerusalem;IL
+yerwsalayim;Jerusalem;IL
+yerwselem;Jerusalem;IL
+yeni delhi;New Delhi;IN
+yezd;Yazd;IR
+yeongi;Sejong;KR
+yenaqoa;Yenagoa;NG
+yenegoa;Yenagoa;NG
+yenago a;Yenagoa;NG
+yenagwa;Yenagoa;NG
+yem jilla;Kathmandu;NP
+yerusalem timur;East Jerusalem;PS
+yerusalem wetan;East Jerusalem;PS
+yerusalemu ya mashariki;East Jerusalem;PS
+yerushalayim oryentala;East Jerusalem;PS
+ye ru sa lem tawan xxk;East Jerusalem;PS
+yeni belgrad;Novi Beograd;RS
+yekaterinodar;Krasnodar;RU
+yekaterinburq;Yekaterinburg;RU
+ye ka jie lin bao;Yekaterinburg;RU
+yekatelinbuleukeu;Yekaterinburg;RU
+yekaterinabaraga;Yekaterinburg;RU
+yekaterinabarga;Yekaterinburg;RU
+yerkutsk;Yakutsk;RU
+yenbo;Yanbu;SA
+yeteboli;Gothenburg;SE
+ye yi;Yei;SS
+yeni taipei;New Taipei City;TW
+yelisavetgrad;Kropyvnytskyi;UA
+yengi orlean;New Orleans;US
+yerba buena;San Francisco;US

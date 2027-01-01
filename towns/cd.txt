@@ -1,0 +1,7 @@
+#IT;Sicily
+C.da Ponticello;37.972;13.713;8
+
+cd victoria;Ciudad Victoria;MX
+cd neza;Ciudad Nezahualcoyotl;MX
+cdmx;Mexico City;MX
+cd obregon;Ciudad Obregón;MX

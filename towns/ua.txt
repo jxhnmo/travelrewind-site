@@ -1,0 +1,31 @@
+#AO;Huíla
+Uaba;-13.874;14.890;0
+#AO;Uíge
+Uamba;-7.320;16.167;0
+Uando Mucaba;-7.048;14.997;0
+#BR;Amazonas
+São Sebastião do Uatumã;-2.565;-57.873;117
+#EH;
+Uad Damran;27.462;-12.992;11
+#MX;Yucatán
+Uayma;20.717;-88.317;31
+Uayalceh de Peón;20.693;-89.595;23
+#NR;Uaboe District
+Uaboe;-0.514;166.924;3
+#PA;Darién
+Ualá;8.986;-78.061;5
+#PG;Gulf Province
+Uamai Number 1;-8.050;145.883;9
+#PH;Central Luzon
+Uacon;15.679;119.940;34
+
+uambo;Huambo;AO
+uambu;Huambo;AO
+uanbo;Huambo;AO
+uagadougou;Ouagadougou;BF
+uagadugu;Ouagadougou;BF
+uaqaduqu;Ouagadougou;BF
+uardere;Warder;ET
+uankajo;Huancayo;PE
+uangkayo;Huancayo;PE
+uakh kantt;Wah Cantt;PK

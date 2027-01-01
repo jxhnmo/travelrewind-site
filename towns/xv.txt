@@ -1,0 +1,4 @@
+#HU;Budapest
+Budapest XVIII. kerület;47.444;19.176;932
+Budapest XVII. kerület;47.480;19.254;782
+

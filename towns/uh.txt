@@ -1,0 +1,67 @@
+#CH;Zurich
+Uhwiesen;47.671;8.635;11
+#CZ;Central Bohemia
+Uhlířské Janovice;49.880;15.065;31
+Úhonice;50.043;14.186;13
+Úholičky;50.161;14.335;6
+#CZ;Olomouc Region
+Uhřičice;49.372;17.290;6
+#CZ;Plzeň Region
+Janovice nad Úhlavou;49.345;13.218;25
+#CZ;Prague
+Uhříněves;50.029;14.599;110
+#CZ;South Moravian
+Uherčice;48.968;16.653;11
+Uhřice;49.050;16.948;7
+#CZ;Vysocina
+Uhelná Příbram;49.768;15.586;5
+#CZ;Zlín
+Uherský Ostroh;48.986;17.390;45
+#DE;Baden-Wurttemberg
+Uhingen;48.705;9.586;140
+Uhldingen-Mühlhofen;47.733;9.250;80
+Ühlingen-Birkendorf;47.717;8.317;53
+#DE;Rheinland-Pfalz
+Uhler;50.083;7.433;4
+#DE;Saxony
+Uhyst;51.365;14.506;12
+#DE;Thuringia
+Uhlstädt;50.742;11.469;8
+#FR;Grand Est
+Uhrwiller;48.878;7.578;7
+Uhlwiller;48.821;7.674;7
+#FR;New Aquitaine
+Uhart-Cize;43.165;-1.245;6
+#MN;Dzabkhan
+Bayan-Uhaa;48.719;98.792;0
+#PL;Lublin
+Wola Uhruska;51.321;23.626;16
+#PL;Subcarpathia
+Uherce Mineralne;49.465;22.398;14
+#SK;Košice Region
+Pavlovce nad Uhom;48.611;22.069;47
+Vysoká nad Uhom;48.626;22.091;8
+#UA;Ivano-Frankivsk
+Uhryniv;48.955;24.694;31
+Staryi Uhryniv;48.947;24.371;10
+#UA;Lviv
+Uhersko;49.301;23.906;17
+Uhniv;50.368;23.749;9
+#UA;Sumy
+Uhroidy;50.863;35.278;18
+#UA;Volyn
+Uhrynychi;51.677;25.401;6
+#UA;Zakarpattia
+Uhlia;48.151;23.628;31
+Velyka Uholka;48.197;23.655;21
+Mala Uholka;48.176;23.656;15
+#US;Ohio
+Uhrichsville;40.393;-81.347;54
+#US;Texas
+Uhland;29.958;-97.786;11
+
+uhu si;Wuhu;CN
+uhan;Wuhan;CN
+uhajus;Wuhai;CN
+uhai si;Wuhai;CN
+uhansk;Luhansk;UA

@@ -1,0 +1,71 @@
+#AT;Lower Austria
+Zwettl Stadt;48.607;15.167;39
+Zwölfaxing;48.110;16.463;16
+Zwentendorf;48.345;15.910;10
+#AT;Styria
+Takern Zwei;47.033;15.767;6
+#AT;Upper Austria
+Zwettl an der Rodl;48.466;14.271;9
+#BE;Flanders
+Zwijnaarde;51.001;3.707;74
+Zwevezele;51.037;3.212;59
+#CH;Basel-Landschaft
+Zwingen;47.438;7.530;22
+#CH;Bern
+Zweisimmen;46.555;7.373;28
+#CH;Zurich
+Dübendorf / Im Zwinggarten;47.405;8.616;9
+Zwillikon;47.288;8.431;6
+#DE;Baden-Wurttemberg
+Zwiefalten;48.234;9.462;21
+Zweiflingen;49.256;9.518;17
+Zwingenberg;49.419;9.041;8
+#DE;Bavaria
+Zwiesel;49.017;13.238;103
+#DE;Hesse
+Zwingenberg;49.724;8.611;73
+#DE;Rheinland-Pfalz
+Zweifelscheid;50.033;6.250;0
+#DE;Saxony
+Zwönitz;50.630;12.810;115
+Zwenkau;51.219;12.330;89
+Zwota;50.351;12.422;15
+Zwochau;51.465;12.268;12
+#DE;Schleswig-Holstein
+Wakendorf Zwei;53.785;10.084;0
+Krems Zwei;53.987;10.356;0
+#DE;Thuringia
+Zwötzen;50.849;12.086;45
+Zwätzen;50.959;11.617;36
+#MM;Yangon
+Zwe Bar Kone Tan;16.532;96.358;26
+#NL;Gelderland
+Zwartebroek;52.179;5.504;8
+#NL;North Brabant
+Hooge Zwaluwe;51.688;4.744;13
+#NL;North Holland
+Zwanenburg;52.380;4.746;81
+Zwaanshoek;52.312;4.617;23
+Zwaagdijk-Oost;52.708;5.140;14
+Zwaagdijk-West;52.675;5.054;6
+#NL;Overijssel
+Zwartsluis;52.641;6.069;49
+#NL;South Holland
+Zwartewaal;51.883;4.221;6
+#PL;Lublin
+Zwierzyniec;50.614;22.975;33
+#PL;Lubusz
+Zwierzyń;52.832;15.568;13
+#PL;Mazovia
+Zwoleń;51.355;21.588;80
+#PL;Silesia
+Zwardoń;49.504;18.976;10
+#US;Louisiana
+Zwolle;31.632;-93.644;20
+
+zwynwwyly;Joinville;BR
+zwrykh;Zürich;CH
+zwnyay;Zunyi;CN
+zwnyy;Zunyi;CN
+zwhay;Zhuhai;CN
+zwlh wysth;Chula Vista;US

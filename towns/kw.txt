@@ -1,0 +1,250 @@
+#BE;Flanders
+Erps-Kwerps;50.901;4.560;62
+Sint-Kwintens-Lennik;50.804;4.155;59
+Kwaadmechelen;51.101;5.145;56
+Kwaremont;50.777;3.524;7
+#CI;Vallée du Bandama District
+Ndri-Kwakoukro;8.000;-5.567;10
+#CI;Woroba
+Kwalé;8.286;-5.728;12
+#HK;Central and Western
+Kwun Lung Lau;22.280;114.128;62
+#HK;Sha Tin
+Kwong Yuen;22.380;114.214;117
+#HK;Southern District
+Wah Kwai;22.251;114.140;133
+Wah Kwai Estate;22.250;114.140;93
+Yue Kwong Chuen;22.252;114.158;27
+#HK;Tuen Mun
+So Kwun Wat;22.376;114.007;145
+So Kwun Wat Tsuen;22.385;114.004;52
+#ID;Central Papua
+Kwantisore;-3.265;134.906;0
+#ID;Gorontalo
+Kwandang;0.835;122.915;0
+#IN;Manipur
+Kwakta;24.448;93.730;86
+#KE;Kwale County
+Kwale;-4.174;39.452;101
+#KP;North Hamgyong
+Kwirak;42.493;130.321;0
+#KP;P'yŏngan-bukto
+Kwaksan;39.688;125.083;105
+#MM;Yangon
+Za Yat Kwin;17.152;96.313;104
+Kwet Thit;16.887;96.098;24
+Kwa Hnee;16.551;96.382;22
+Baw Lone Kwin;17.053;96.131;17
+#NG;Borno State
+Kwaya Kusar;10.503;11.843;0
+#NG;FCT
+Kwali;8.883;7.019;62
+#NG;Kaduna State
+Kwoi;9.457;8.007;0
+#NG;Plateau State
+Kwolla;8.904;9.291;82
+Kwal;9.371;9.619;0
+#NG;Sokoto
+Kware;13.220;5.266;0
+#NG;Zamfara State
+Kwatarkwashi;12.141;6.822;91
+#NL;North Holland
+De Kwakel;52.239;4.793;38
+Kwadijk;52.528;4.981;8
+#NL;South Holland
+Kwintsheul;52.013;4.256;36
+#PG;Central Province
+Kwikila;-9.818;147.660;0
+#PL;Greater Poland
+Kwilcz;52.555;16.086;27
+#PL;Lesser Poland
+Kwaczała;50.064;19.492;19
+Kwiatonowice;49.721;21.163;6
+#SZ;Manzini Region
+Kwaluseni;-26.477;31.333;34
+#TH;Phrae
+Rong Kwang;18.339;100.317;121
+#TZ;Kilimanjaro
+Kwakoa;-3.767;37.717;75
+#US;Alaska
+Kwethluk;60.810;-161.425;8
+#ZA;Gauteng
+Kwamhlanga;-25.430;28.712;85
+#ZA;KwaZulu-Natal
+KwaMbonambi;-28.598;32.089;34
+KwaGingindlovu;-29.027;31.582;13
+#ZA;Mpumalanga
+KwaThandeka;-26.654;30.678;73
+KwaDela;-26.464;29.666;45
+KwaNgema;-27.011;30.486;10
+
+kwytw;Cuíto;AO
+kwylms;Quilmes;AR
+kwylmys;Quilmes;AR
+kweriyenitesi;Corrientes;AR
+kwrynts;Corrientes;AR
+kwryynts;Corrientes;AR
+kweridoba;Córdoba;AR
+kwrdwba;Córdoba;AR
+kwmyla;Comilla;BD
+kwtwnw;Cotonou;BJ
+kwchabamba;Cochabamba;BO
+kwtshabamba;Cochabamba;BO
+kwrytyba;Curitiba;BR
+kwyaba;Cuiabá;BR
+kwyyaba;Cuiabá;BR
+kwebek;Québec;CA
+kwebeg;Québec;CA
+kwibeki;Québec;CA
+kwerihogo;Korhogo;CI
+kwrwghw;Korhogo;CI
+kwrwgw;Korhogo;CI
+kwnsbsywn tshyly;Concepción;CL
+kwnsypshywn;Concepción;CL
+kwnsypsywn;Concepción;CL
+kwnthbthywn tshyly;Concepción;CL
+kwrla;Korla;CN
+kwangchow;Zhanjiang;CN
+kwnshan;Kunshan;CN
+kwangsin;Shangrao;CN
+kweiteh;Shangqiu;CN
+kw zhw;Quzhou;CN
+kwjaw;Quzhou;CN
+kwanzhw;Quanzhou;CN
+kwang an hsien;Guang’an;CN
+kwangan;Guang’an;CN
+kwnmng;Kunming;CN
+kwnmyng;Kunming;CN
+kwangyuan;Guangyuan;CN
+kweichu;Guiyang;CN
+kweiyang;Guiyang;CN
+kweilin;Guilin;CN
+kweihsien;Guigang;CN
+kwang chowfu;Guangzhou;CN
+kwangchow;Guangzhou;CN
+kwangtsjou;Guangzhou;CN
+kwong chau;Guangzhou;CN
+kwang cow;Guangzhou;CN
+kweichih;Chizhou;CN
+kweighih;Chizhou;CN
+kwei hwa cheng;Hohhot;CN
+kwei hwa ting;Hohhot;CN
+kweihwa;Hohhot;CN
+kweisui;Hohhot;CN
+kwan cheng tze;Changchun;CN
+kwkwta;Cúcuta;CO
+kwln;Köln;DE
+kwlwn;Köln;DE
+kwbnhaghn;Copenhagen;DK
+kwpnhgn;Copenhagen;DK
+kwenisitanitini;Constantine;DZ
+kwytw;Quito;EC
+kwa yaki l;Guayaquil;EC
+kwanka;Cuenca;EC
+kwynka;Cuenca;EC
+kwrdwba;Córdoba;ES
+kwfntry;Coventry;GB
+kwmasy;Kumasi;GH
+kwadebouke;Croix-des-Bouquets;HT
+kwpang;Kupang;ID
+kwrk;Cork;IE
+kwlam;Kollam;IN
+kwlm;Kollam;IN
+kwrnwwl;Kurnool;IN
+kwkatpalh;Kukatpally;IN
+kwta;Kota;IN
+kwymbatwr;Coimbatore;IN
+kwymbtwr;Coimbatore;IN
+kwlkata;Kolkata;IN
+kwwt;Al-Kut;IQ
+kwrwmh fwkwywka;Kurume;JP
+kwrwmy;Kurume;JP
+kwrh hyrwshyma;Kure;JP
+kwrshy;Kure;JP
+kwrashyky awkayama;Kurashiki;JP
+kwshygaya saytama;Koshigaya;JP
+kwshygaya sayytama;Koshigaya;JP
+kwshyghaya;Koshigaya;JP
+kwbh;Kobe;JP
+kwryama;Kōriyama;JP
+kwryyama fwkwshyma;Kōriyama;JP
+kwang choo;Gwangju;KR
+kwang dschu;Gwangju;KR
+kwangdzu;Gwangju;KR
+kwangju;Gwangju;KR
+kwimi;Gumi;KR
+kwangmyong;Gwangmyeong;KR
+kwesitanayi;Kostanay;KZ
+kwstnay;Kostanay;KZ
+kwlmbw;Colombo;LK
+kwlwmbw;Colombo;LK
+kwrnawak;Cuernavaca;MX
+kwyrnafaka;Cuernavaca;MX
+kwyrnawaka;Cuernavaca;MX
+kwyrnawka;Cuernavaca;MX
+kwrdwba wrakrwz;Córdoba;MX
+kwrdwba wyrakrwz;Córdoba;MX
+kwatzakwalkws;Coatzacoalcos;MX
+kwartarw kwartarw;Santiago de Querétaro;MX
+kwa da la ha ra;Guadalajara;MX
+kwlyakan;Culiacán;MX
+kwlyakn;Culiacán;MX
+kwlytakan;Culiacán;MX
+kweta kinabalu;Kota Kinabalu;MY
+kwta kynabalw;Kota Kinabalu;MY
+kwala trnganw;Kuala Terengganu;MY
+kwala trnghanw;Kuala Terengganu;MY
+kwala trynjanw;Kuala Terengganu;MY
+kwala tyrnganw;Kuala Terengganu;MY
+kwala lambwr;Kuala Lumpur;MY
+kwala lmpwr;Kuala Lumpur;MY
+kwalalampwr;Kuala Lumpur;MY
+kwalalmbwr;Kuala Lumpur;MY
+kwalalmpwr;Kuala Lumpur;MY
+kwalalwmpwr;Kuala Lumpur;MY
+kwantan;Kuantan;MY
+kwn tan;Kuantan;MY
+kwchyng;Kuching;MY
+kwtshyngh;Kuching;MY
+kwtshynj;Kuching;MY
+kweta baru;Kota Bharu;MY
+kwta bharw;Kota Bharu;MY
+kwylyman;Quelimane;MZ
+kwzkw;Cusco;PE
+kwrwnadal;Koronadal;PH
+kwetabato;Cotabato;PH
+kwtabatw;Cotabato;PH
+kwtabaytw;Cotabato;PH
+kwatah;Quetta;PK
+kweta;Quetta;PK
+kwyth;Quetta;PK
+kwenisitanita;Constanţa;RO
+kwnstansa;Constanţa;RO
+kwnstantsa;Constanţa;RO
+kwrsk;Kursk;RU
+kwesitiroma;Kostroma;RU
+kwstrwma;Kostroma;RU
+kwrgan awblast kwrgan;Kurgan;RU
+kwrgan kwrgan awblast;Kurgan;RU
+kwrghan;Kurgan;RU
+kweshice;Košice;SK
+kwshychh;Košice;SK
+kwshytsh;Košice;SK
+kwlmbs jarjya;Columbus;US
+kwlwmbws;Columbus;US
+kwlmbs;Columbus;US
+kwlwmbws;Columbus;US
+kwrbws krysty;Corpus Christi;US
+kwrps krysty;Corpus Christi;US
+kwlwradw sbrynghs;Colorado Springs;US
+kwmana;Cumaná;VE
+kwero;Coro;VE
+kwrw;Coro;VE
+kwinhon;Qui Nhon;VN
+kwyh nhwn;Qui Nhon;VN
+kwyy nhwn;Qui Nhon;VN
+kwang ngai;Quảng Ngãi;VN
+kwang ngay;Quảng Ngãi;VN
+kwanj njay;Quảng Ngãi;VN
+kwang nam;Điện Bàn;VN
+kwadukathole;Germiston;ZA

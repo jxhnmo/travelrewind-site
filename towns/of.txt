@@ -1,0 +1,84 @@
+#AS;Manu'a
+Ofu;-14.171;-169.679;3
+#AT;Styria
+Sankt Kathrein am Offenegg;47.301;15.578;11
+Sankt Kathrein am Offenegg I Viertel;47.298;15.583;6
+Sankt Kathrein am Offenegg II Viertel;47.327;15.568;5
+#AT;Upper Austria
+Offenhausen;48.150;13.833;11
+#AU;Victoria
+Officer;-38.059;145.409;185
+#BE;Wallonia
+Ramillies-Offus;50.637;4.915;8
+Offagne;49.885;5.174;6
+#CH;Aargau
+Oftringen;47.314;7.925;104
+#CI;Lagunes District
+Offumpo;5.952;-4.457;108
+Offa;5.922;-4.347;56
+Offoriguié;5.881;-4.262;24
+#DE;Baden-Wurttemberg
+Oftersheim;49.365;8.583;101
+Ofterdingen;48.417;9.033;43
+Offenau;49.246;9.161;27
+#DE;Bavaria
+Offingen;48.483;10.362;41
+Offenberg;48.862;12.863;34
+Ofterschwang;47.500;10.233;20
+Offenhausen;49.450;11.413;16
+#DE;Hesse
+Offdilln;50.826;8.230;7
+#DE;Rheinland-Pfalz
+Offenbach an der Queich;49.195;8.198;61
+Offstein;49.606;8.238;19
+Offenbach-Hundheim;49.617;7.551;13
+Offenheim;49.726;8.030;6
+#DE;Schleswig-Holstein
+Klein Offenseth-Sparrieshoop;53.797;9.687;27
+Groß Offenseth-Aspern;53.817;9.733;4
+Offenbüttel;54.170;9.355;3
+#FR;Auvergne-Rhône-Alpes
+Saint-Offenge-dessous;45.734;6.003;5
+#FR;Bourgogne-Franche-Comté
+Offemont;47.663;6.878;42
+#FR;Grand Est
+Offenheim;48.632;7.617;15
+Offwiller;48.911;7.544;9
+#FR;Hauts-de-France
+Offekerque;50.942;2.020;10
+#FR;Normandy
+Offranville;49.872;1.048;38
+#GB;England
+Great Offley;51.928;-0.336;7
+#GR;East Macedonia and Thrace
+Ofrínion;40.797;23.911;20
+Paralía Ofryníou;40.767;23.900;11
+#HU;Budapest
+Csepel-Ófalu;47.439;19.066;9
+#HU;Szabolcs-Szatmár-Bereg
+Ófehértó;47.933;22.050;27
+#IT;Abruzzo
+Ofena;42.325;13.759;5
+#IT;Lombardy
+Offanengo;45.379;9.742;58
+Offlaga;45.385;10.117;35
+#IT;The Marches
+Offida;42.935;13.698;28
+Offagna;43.526;13.441;14
+#NG;Akwa Ibom State
+Afaha Offiong;4.862;7.906;0
+Urue Offong;4.753;8.168;0
+#NL;Limburg
+Offenbeek;51.282;6.095;47
+#PS;West Bank
+Ofra;31.956;35.260;30
+#UA;Kyiv Oblast
+Velyka Ofirna;50.129;29.955;8
+#US;Nebraska
+Offutt Air Force Base;41.120;-95.921;46
+#US;New Hampshire
+Lyme Town Offices;43.815;-72.149;0
+
+ofusu;Århus;DK
+ofen pest;Budapest;HU
+ofen;Buda;HU

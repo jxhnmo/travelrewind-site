@@ -1,0 +1,937 @@
+#AE;Dubai
+Dubai Sports City;25.039;55.217;150
+#AF;Kandahar
+Spīn Bōldak;31.006;66.400;0
+#AF;Khowst
+Spērah;33.202;69.515;0
+#AM;Lori
+Spitak;40.831;44.270;136
+#AM;Shirak
+Spandaryan;40.661;44.016;16
+#AR;La Pampa
+Speluzzi;-35.550;-63.821;7
+#AT;Carinthia
+Spittal an der Drau;46.800;13.500;127
+#AT;Lower Austria
+Spratzern;48.170;15.618;71
+Spillern;48.383;16.250;27
+Spitz;48.366;15.414;11
+Spannberg;48.464;16.736;10
+#AT;Styria
+Spielberg bei Knittelfeld;47.217;14.783;42
+Spatenhof;46.962;15.361;10
+Spital am Semmering;47.613;15.751;8
+Spielfeld;46.706;15.637;7
+#AT;Upper Austria
+Spital am Pyhrn;47.665;14.340;15
+#AU;Australian Capital Territory
+Spence;-35.199;149.064;25
+#AU;New South Wales
+Springwood;-33.700;150.550;84
+Jordan Springs;-33.721;150.729;51
+Spring Farm;-34.069;150.712;43
+Speers Point;-32.964;151.626;32
+Springdale Heights;-36.031;146.948;20
+Springvale;-35.167;147.331;17
+#AU;Northern Territory
+Howard Springs;-12.496;131.044;69
+Desert Springs;-23.716;133.888;20
+Berry Springs;-12.700;131.015;9
+Alice Springs city centre;-23.697;133.882;6
+#AU;Queensland
+Springfield Lakes;-27.668;152.925;151
+Springwood;-27.612;153.129;91
+Kearneys Spring;-27.605;151.941;85
+Spring Hill;-27.461;153.023;72
+Peregian Springs;-26.488;153.076;69
+Springfield;-27.654;152.917;67
+Springsure;-24.115;148.088;11
+Speewah;-16.889;145.613;8
+Springbrook;-28.192;153.263;7
+Spring Creek;-27.453;152.332;6
+#AU;South Australia
+Springton;-34.707;139.089;6
+Springfield;-34.978;138.632;5
+#AU;Tasmania
+Spreyton;-41.235;146.351;16
+South Spreyton;-41.257;146.350;5
+#AU;Victoria
+Caroline Springs;-37.741;144.736;245
+Springvale;-37.949;145.153;222
+Springvale South;-37.967;145.150;128
+Clifton Springs;-38.157;144.555;73
+Spotswood;-37.830;144.885;26
+Loch Sport;-38.040;147.592;8
+#AU;Western Australia
+Spearwood;-32.105;115.778;99
+Meadow Springs;-32.497;115.753;79
+Bennett Springs;-31.859;115.945;52
+Spencer Park;-35.005;117.900;34
+Spalding;-28.735;114.637;20
+#BB;Saint Peter
+Speightstown;13.251;-59.644;36
+#BE;Flanders
+Spalbeek;50.949;5.224;21
+Grote-Spouwen;50.833;5.554;14
+Spiere;50.719;3.356;11
+Kleine-Spouwen;50.838;5.550;10
+#BE;Wallonia
+Sprimont;50.509;5.660;129
+Spa;50.484;5.867;108
+Spy;50.481;4.709;42
+Spiennes;50.425;3.987;9
+Spontin;50.323;5.006;9
+#BG;Dobrich
+Spasovo;43.702;28.304;0
+#BS;Spanish Wells
+Spanish Wells;25.547;-76.764;15
+#BZ;Cayo District
+Spanish Lookout;17.263;-89.009;31
+#CA;Alberta
+West Springs;51.061;-114.198;116
+Springbank Hill;51.033;-114.195;98
+Silver Springs;51.104;-114.192;86
+Coral Springs;51.101;-113.931;56
+Spruce Cliff;51.050;-114.140;42
+Spruce Avenue;53.563;-113.500;21
+Springbrook;52.179;-113.880;15
+Spirit River;55.783;-118.836;12
+#CA;British Columbia
+Canyon Springs;49.291;-122.795;75
+Spallumcheen;50.401;-119.220;51
+Sparwood;49.733;-114.885;40
+River Springs;49.283;-122.767;23
+Harrison Hot Springs;49.300;-121.786;19
+Radium Hot Springs;50.617;-116.069;13
+#CA;New Brunswick
+Heron Springs;46.009;-66.642;6
+#CA;Newfoundland and Labrador
+Spaniard's Bay;47.617;-53.281;26
+Spruce Meadows;47.603;-52.724;23
+Springdale;49.500;-56.065;21
+#CA;Nova Scotia
+Spryfield;44.612;-63.618;101
+Spring Garden;44.642;-63.582;45
+Springhill;45.650;-64.049;27
+Springfield Lake;44.813;-63.745;15
+#CA;Ontario
+Oil Springs;42.783;-82.117;6
+Spanish;46.200;-82.350;6
+#CA;Prince Edward Island
+Spring Park;46.250;-63.144;43
+#CH;Aargau
+Spreitenbach;47.423;8.368;119
+#CH;Appenzell Ausserrhoden
+Speicher;47.411;9.443;40
+#CH;Bern
+Spiez;46.685;7.691;126
+Aeschi b. Spiez;46.658;7.697;20
+#CH;Uri
+Spiringen;46.873;8.730;10
+#CH;Zurich
+Schlieren / Spital;47.395;8.430;26
+Kloten / Spitz;47.445;8.587;12
+#CN;Guangdong
+Sports Square;22.724;113.831;50
+#CZ;Central Bohemia
+Spomyšl;50.335;14.361;6
+#CZ;Hradec Králové Region
+Špindlerův Mlýn;50.726;15.609;11
+#CZ;Moravian-Silesian Region
+Spálov;49.704;17.722;9
+#CZ;Pardubice Region
+Spojil;50.042;15.822;5
+#CZ;Plzeň Region
+Spálené Poříčí;49.614;13.606;30
+#CZ;South Moravian
+Spešov;49.395;16.629;6
+#CZ;Zlín
+Spytihněv;49.141;17.498;17
+#CZ;Ústí nad Labem Region
+Spořice;50.441;13.392;10
+#DE;Baden-Wurttemberg
+Spaichingen;48.075;8.735;125
+Spraitbach;48.881;9.762;36
+Spiegelberg;49.041;9.444;22
+Spechbach;49.346;8.883;17
+#DE;Bavaria
+Speichersdorf;49.871;11.781;63
+Spalt;49.176;10.925;52
+Spiegelau;48.915;13.362;41
+Spardorf;49.609;11.056;20
+Sparneck;50.162;11.843;18
+Speinshart;49.790;11.819;12
+Spatzenhausen;47.717;11.200;8
+#DE;Brandenburg
+Spreenhagen;52.343;13.877;35
+Sperenberg;52.141;13.365;22
+Spremberg;51.570;14.374;0
+#DE;Hamburg
+Spadenland;53.486;10.054;5
+#DE;Hesse
+Spangenberg;51.116;9.663;60
+#DE;Lower Saxony
+Spelle;52.364;7.474;83
+Sprakensehl;52.767;10.492;13
+Spiekeroog;53.770;7.695;8
+#DE;Mecklenburg-Vorpommern
+Spornitz;53.407;11.719;16
+Spantekow;53.778;13.517;9
+Splietsdorf;54.124;12.931;6
+Hohen Sprenz;53.911;12.195;5
+#DE;Rheinland-Pfalz
+Lachen-Speyerdorf;49.330;8.200;55
+Sprendlingen;49.867;7.983;40
+Speicher;49.933;6.633;30
+Spay;50.259;7.648;21
+Spabrücken;49.900;7.717;12
+Spiesheim;49.810;8.127;10
+Sponheim;49.845;7.727;9
+Spangdahlem;49.983;6.683;8
+Spessart;50.440;7.110;8
+Spirkelbach;49.200;7.883;7
+Spesenroth;50.050;7.450;2
+Spall;49.883;7.683;2
+#DE;Saarland
+Spiesen-Elversberg;49.317;7.133;146
+#DE;Saxony
+Neusalza-Spremberg;51.039;14.536;25
+#DE;Saxony-Anhalt
+Spergau;51.293;12.023;11
+Spören;51.602;12.123;7
+Spickendorf;51.550;12.133;6
+#DE;Schleswig-Holstein
+Klein Offenseth-Sparrieshoop;53.797;9.687;27
+Sprakebüll;54.783;9.083;2
+#DE;State of Berlin
+Spandau;52.551;13.199;397
+#DE;Thuringia
+Sprötau;51.125;11.197;9
+Springstille;50.687;10.528;6
+#DK;Central Jutland
+Spentrup;56.537;10.038;22
+#ES;Castille and León
+Sancti Spíritus;40.706;-6.400;10
+#FR;Brittany
+Spézet;48.192;-3.716;19
+#FR;Grand Est
+Spicheren;49.193;6.966;34
+Spechbach-le-Bas;47.670;7.227;8
+Spincourt;49.331;5.667;8
+Spechbach-le-Haut;47.682;7.216;6
+#FR;Hauts-de-France
+Spycker;50.969;2.322;14
+#FR;Pays de la Loire
+Spay;47.924;0.151;25
+#FR;Provence-Alpes-Côte d'Azur
+Spéracèdes;43.648;6.859;10
+#GB;England
+Spitalfields;51.520;-0.074;103
+Spixworth;52.685;1.320;36
+Spilsby;53.174;0.094;34
+Speldhurst;51.151;0.219;14
+Sproatley;53.794;-0.191;14
+Spofforth;53.954;-1.448;12
+Spratton;52.324;-0.954;12
+Sproughton;52.062;1.095;8
+Sporle;52.666;0.732;8
+Spaldwick;52.342;-0.344;6
+Spetisbury;50.821;-2.125;6
+Sprowston;52.650;1.333;0
+#GB;Scotland
+Grantown on Spey;57.331;-3.609;24
+Springside;55.615;-4.591;13
+Springfield;56.295;-3.061;10
+Spean Bridge;56.892;-4.920;6
+#GB;Wales
+Spittal;51.869;-4.942;5
+#GR;Attica
+Spáta;37.962;23.915;92
+Spétses;37.262;23.159;40
+Agia Kyriakií Spáton;37.993;23.978;9
+Neápoli Spáton;37.966;23.979;6
+#GR;Central Greece
+Spercheiáda;38.907;22.128;27
+#GR;Central Macedonia
+Ágios Spyrídon;40.208;22.443;13
+#GR;Crete
+Spílion;35.220;24.534;7
+#GR;Epirus
+Ágios Spyrídon;39.144;20.863;10
+#GR;Ionian Islands
+Spartýlas;39.721;19.841;5
+#GR;Peloponnese
+Sperchógeia;37.074;22.062;10
+#GR;West Greece
+Spoláïta;38.697;21.347;5
+#HR;Krapina-Zagorje
+Špičkovina;46.028;15.960;7
+#HR;Virovitica-Podravina
+Špišić-Bukovica;45.857;17.299;13
+#IT;Abruzzo
+Spoltore;42.455;14.140;37
+Cologna Spiaggia;42.722;13.983;30
+#IT;Apulia
+Spinazzola;40.964;16.091;66
+Specchia;39.939;18.298;43
+Spongano;40.018;18.366;33
+Santo Spirito;41.167;16.750;10
+Speziale;40.791;17.458;5
+#IT;Basilicate
+Spinoso;40.269;15.967;14
+#IT;Calabria
+Spezzano Albanese;39.669;16.309;65
+Spezzano della Sila;39.300;16.339;34
+Belvedere Spinello;39.207;16.892;22
+Spezzano Piccolo;39.290;16.342;20
+Spilinga;38.628;15.906;12
+Spadola;38.604;16.337;8
+Spina;38.418;15.988;7
+Roseto Capo Spulico;39.986;16.604;6
+#IT;Campania
+Quartieri Spagnoli;40.841;14.246;140
+Sparanise;41.188;14.096;72
+Sperone;40.953;14.605;36
+Spartimento;40.891;14.472;12
+Casaletto Spartano;40.151;15.621;7
+Spiano;40.762;14.750;7
+#IT;Emilia-Romagna
+Spilamberto;44.533;11.017;88
+San Martino Spino;44.933;11.233;7
+Lido di Spina;44.649;12.249;6
+#IT;Friuli Venezia Giulia
+Spilimbergo;46.113;12.892;118
+#IT;Lazio
+Sperlonga;41.259;13.433;30
+Colle Spina;41.782;12.847;10
+Spigno Saturnia Inferiore;41.311;13.737;10
+Pastenelle-Pacitti-Sprumaro;41.487;13.883;9
+Spadellata;41.525;12.612;9
+Spregamore;41.736;12.552;7
+Spigno Saturnia Superiore;41.314;13.709;2
+#IT;Liguria
+Borghetto Santo Spirito;44.112;8.241;49
+Spotorno;44.226;8.416;38
+#IT;Lombardy
+Spino d'Adda;45.401;9.487;66
+Spirano;45.581;9.669;55
+Foresto Sparso;45.691;9.920;28
+Noverasco-Sporting Mirasole;45.395;9.214;17
+Spinadesco;45.149;9.926;15
+Spinone al Lago;45.765;9.922;9
+Ambria-Spino;45.809;9.681;8
+Spineda;45.061;10.512;5
+Spessa;45.114;9.349;3
+Pino sulla Sponda del Lago Maggiore;46.101;8.739;2
+Spriana;46.220;9.864;1
+#IT;Molise
+Spinete;41.544;14.487;3
+#IT;Piedmont
+Spinetta Marengo;44.886;8.678;64
+Cassano Spinola;44.766;8.862;16
+Sparone;45.414;7.545;8
+Cavaglio-Spoccia;46.071;8.631;3
+Spigno Monferrato;44.543;8.334;3
+Spineto Scrivia;44.837;8.874;3
+#IT;Sardinia
+San Sperate;39.358;9.008;72
+Olia Speciosa;39.278;9.525;3
+#IT;Sicily
+Spadafora;38.223;15.382;45
+Torre Colonna-Sperone;38.030;13.574;15
+Sparta';38.294;15.535;13
+Sperlinga;37.767;14.351;6
+#IT;The Marches
+Spinetoli;42.890;13.765;8
+Maiolati Spontini;43.476;13.120;5
+#IT;Trentino-Alto Adige
+Spiazzo;46.104;10.739;12
+Spormaggiore;46.219;11.048;12
+Sporminore;46.237;11.029;6
+Spera;46.070;11.509;5
+#IT;Tuscany
+Spicchio-Sovigliana;43.730;10.939;82
+Le Casine-Perignano-Spinelli;43.600;10.583;33
+S.P. in Palazzi;43.328;10.509;31
+Spianate;43.811;10.715;11
+#IT;Umbria
+Spello;42.992;12.666;44
+Spina;42.985;12.281;6
+Cerreto di Spoleto;42.822;12.920;4
+Monteleone di Spoleto;42.650;12.952;3
+#IT;Veneto
+Spresiano;45.779;12.256;103
+Spinimbecco;45.144;11.372;12
+Spineda;45.750;11.878;9
+Pesina Spezie;45.602;10.771;7
+#JM;Saint Andrew Parish
+Constant Spring;18.051;-76.794;128
+#JM;Trelawny Parish
+Ulster Spring;18.315;-77.521;14
+#KH;Phnom Penh
+Spean Thma;11.467;104.891;36
+#KY;
+Spotts;19.274;-81.313;76
+Spot Bay;19.754;-79.746;9
+#LU;Capellen
+Sprinkange;49.580;5.965;6
+#ME;Danilovgrad
+Spuž;42.515;19.195;12
+#MY;Negeri Sembilan
+Bandar Springhill;2.601;101.864;110
+#MY;Sarawak
+Spaoh;1.500;111.500;111
+#NL;Gelderland
+Sprengenbos;52.219;5.942;43
+Sprenkelaar;52.225;5.999;38
+Spainkbos;52.222;5.947;12
+Sprengenweg-Noord;52.218;5.951;11
+Spankeren;52.058;6.112;8
+Spijk;51.849;6.154;5
+#NL;Groningen
+Spijk;53.390;6.838;12
+#NL;Limburg
+Spaubeek;50.940;5.843;34
+Spekholzerheide;50.856;6.025;32
+#NL;North Brabant
+Sprundel;51.538;4.597;36
+Speelheide;51.506;5.405;14
+Spijk;51.769;5.121;8
+Spoordonk;51.517;5.271;7
+#NL;North Holland
+Spanbroek;52.698;4.961;50
+Spaarndam;52.413;4.683;36
+Spierdijk;52.651;4.943;16
+Spiegelbuurt;52.365;4.888;8
+Spuistraat-Noord;52.376;4.892;8
+Spuistraat-Zuid;52.372;4.889;8
+Spaarndam gem. Haarlem;52.415;4.675;6
+#NL;South Holland
+Spangen;51.917;4.435;103
+Spoorwijk;52.053;4.313;43
+#NL;Utrecht
+Spakenburg;52.254;5.379;44
+Spechtenkamp;52.139;5.018;11
+#NO;Agder
+Spangereid;58.046;7.141;6
+#NO;Innlandet
+Spetalen;60.183;11.900;20
+#NO;Trøndelag
+Sparbu;63.919;11.433;6
+#NO;Østfold
+Spydeberg;59.617;11.086;32
+#NZ;Canterbury
+Spreydon;-43.557;172.617;100
+Hanmer Springs;-42.517;172.817;12
+Springston;-43.650;172.417;5
+#NZ;Marlborough
+Springlands;-41.509;173.937;62
+#NZ;Taranaki Region
+Spotswood;-39.072;174.034;41
+#PL;Lesser Poland
+Spytkowice;49.997;19.511;39
+Spytkowice;49.577;19.833;34
+Poręba Spytkowska;49.940;20.554;25
+#PL;Lublin
+Spiczyn;51.341;22.754;7
+#PL;Warmia-Masuria
+Spręcowo;53.880;20.438;5
+#RO;Alba County
+Şpring;45.967;23.783;25
+#RO;Bihor County
+Spinuş;47.200;22.200;12
+#RO;Bistrița-Năsăud County
+Spermezeu;47.300;24.150;26
+#RO;Brăila County
+Spiru Haret;44.867;27.745;16
+#RO;Buzău County
+Spătaru;45.085;26.779;9
+#RO;Călărași County
+Spanţov;44.117;26.783;46
+#RO;Dâmbovița County
+Speriețeni;44.766;25.452;20
+#RO;Giurgiu County
+Malu Spart;44.444;25.718;30
+#RO;Iași County
+Spineni;47.489;27.319;6
+#RO;Olt
+Sprâncenata;44.083;24.633;14
+#RO;Teleorman County
+Spătărei;43.888;25.137;13
+#RO;Vrancea
+Spinești;45.892;26.706;7
+Spulber;45.752;26.761;5
+#RO;Vâlcea County
+Spârleni;44.704;24.138;6
+Spinu;45.391;24.404;6
+#RS;Central Serbia
+Spančevac;42.363;21.856;6
+#RU;Kaluga Oblast
+Spas-Demensk;54.412;34.023;51
+#RU;Krasnodar Krai
+Spokoynaya;44.247;41.401;53
+#RU;Kuzbass
+Spassk;52.747;87.754;16
+#RU;Moscow Oblast
+Spas-Zaulok;56.483;36.567;16
+#RU;Nizhny Novgorod Oblast
+Spasskoye;55.858;45.696;40
+#RU;Oryol oblast
+Spasskoye-Lutovinovo;53.370;36.623;14
+#RU;Penza Oblast
+Spassk;53.926;43.184;72
+#RU;Primorye
+Spasskoye;44.612;132.799;60
+#RU;Ryazan Oblast
+Spassk-Ryazanskiy;54.408;40.377;87
+Spas-Klepiki;55.138;40.180;59
+#RU;Samara Oblast
+Spiridonovka;53.092;50.646;44
+#RU;Stavropol Kray
+Spitsevka;45.123;42.513;34
+#RU;Tver Oblast
+Spirovo;57.420;34.981;66
+#SE;Södermanland
+Sparreholm;59.067;16.817;7
+#SI;Gorje
+Spodnje Gorje;46.414;14.035;10
+#SI;Ljubljana
+Spodnje Gameljne;46.117;14.500;6
+#SI;Municipality of Domžale
+Spodnje Jarše;46.150;14.600;6
+#SI;Municipality of Duplek
+Spodnji Duplek;46.504;15.745;17
+#SI;Municipality of Grosuplje
+Spodnja Slivnica;45.924;14.658;5
+#SI;Municipality of Hoče–Slivnica
+Spodnje Hoče;46.500;15.649;26
+#SI;Municipality of Idrija
+Spodnja Idrija;46.032;14.027;15
+#SI;Municipality of Laško
+Spodnja Rečica;46.164;15.215;6
+#SI;Municipality of Lenart
+Spodnja Voličina;46.544;15.815;7
+#SI;Municipality of Medvode
+Spodnje Pirniče;46.135;14.439;8
+#SI;Municipality of Naklo
+Spodnja Besnica;46.257;14.306;9
+Spodnje Duplje;46.300;14.300;5
+#SI;Municipality of Poljčane
+Spodnje Poljčane;46.315;15.590;6
+#SI;Municipality of Selnica ob Dravi
+Spodnji Slemen;46.567;15.533;6
+#SI;Municipality of Slovenska Bistrica
+Spodnja Polskava;46.411;15.639;9
+#SI;Urban Municipality of Koper
+Spodnje Škofije;45.572;13.793;14
+#SI;Urban Municipality of Ptuj
+Spuhlja;46.413;15.915;9
+#SK;Košice Region
+Spišské Vlachy;48.947;20.796;33
+#SK;Prešov Region
+Spišská Belá;49.187;20.459;67
+Spišské Podhradie;49.001;20.753;38
+Spišský Štiavnik;48.994;20.359;29
+Spisska Sobota;49.065;20.318;29
+Spišská Stará Ves;49.383;20.360;22
+Spišské Hanušovce;49.331;20.345;8
+#SK;Trnava Region
+Špačince;48.440;17.607;34
+#UA;Chernivtsi
+Spaska;48.295;25.799;8
+#UA;Dnipropetrovsk
+Spaske;48.658;35.050;30
+#UA;Donetsk
+Spartak;48.081;37.769;20
+#UA;Ivano-Frankivsk
+Spas;48.887;24.063;30
+#UA;Kharkiv
+Spodobivka;49.559;37.432;5
+#UA;Odesa
+Spaske;45.763;29.440;8
+#UA;Zaporizhzhia
+Spaske;47.020;35.386;8
+#US;Alabama
+Spanish Fort;30.675;-87.915;81
+Springville;33.775;-86.472;42
+Union Springs;32.144;-85.715;39
+Indian Springs Village;33.355;-86.754;25
+Sylvan Springs;33.516;-87.015;15
+Double Springs;34.146;-87.402;11
+Magnolia Springs;30.400;-87.776;8
+#US;Arizona
+Dolan Springs;35.592;-114.273;20
+Springerville;34.134;-109.288;20
+Cienega Springs;34.189;-114.225;18
+Spring Valley;34.345;-112.159;11
+Peach Springs;35.529;-113.425;11
+#US;Arkansas
+Hot Springs Village;34.672;-92.999;128
+Heber Springs;35.491;-92.031;72
+Cave Springs;36.263;-94.232;31
+Elm Springs;36.206;-94.234;21
+Eureka Springs;36.401;-93.738;21
+Mineral Springs;33.875;-93.914;12
+Sulphur Springs;34.181;-92.123;11
+Mammoth Spring;36.496;-91.541;10
+Sulphur Springs;36.483;-94.459;5
+#US;California
+Diamond Springs;38.695;-120.815;110
+Spring Valley Lake;34.494;-117.268;82
+Boyes Hot Springs;38.314;-122.482;67
+Bear Valley Springs;35.159;-118.628;52
+Running Springs;34.208;-117.109;49
+Shingle Springs;38.666;-120.926;44
+Fetters Hot Springs-Agua Caliente;38.321;-122.487;41
+Murrieta Hot Springs;33.561;-117.158;36
+Valley Springs;38.192;-120.829;36
+Borrego Springs;33.256;-116.375;34
+Vandenberg Space Force Base;34.748;-120.518;33
+Stallion Springs;35.089;-118.643;25
+Springville;36.130;-118.818;9
+Spreckels;36.622;-121.647;7
+Jacumba Hot Springs;32.618;-116.190;6
+#US;Colorado
+Steamboat Springs;40.485;-106.832;124
+Glenwood Springs;39.551;-107.325;99
+Manitou Springs;38.860;-104.917;53
+Pagosa Springs;37.269;-107.010;18
+Idaho Springs;39.742;-105.514;17
+Springfield;37.408;-102.614;14
+Poncha Springs;38.513;-106.077;8
+Hot Sulphur Springs;40.073;-106.103;7
+Eldorado Springs;39.932;-105.277;6
+#US;Connecticut
+Stafford Springs;41.954;-72.302;50
+#US;Florida
+Miami Springs;25.822;-80.290;145
+Sarasota Springs;27.309;-82.480;144
+Homosassa Springs;28.804;-82.576;138
+Silver Springs;29.217;-82.058;103
+Springfield;30.153;-85.611;94
+Citrus Springs;28.997;-82.471;86
+Green Cove Springs;29.992;-81.678;73
+Silver Springs Shores;29.104;-82.021;65
+High Springs;29.827;-82.597;58
+DeFuniak Springs;30.721;-86.115;58
+Palm Springs North;25.935;-80.334;53
+Warm Mineral Springs;27.060;-82.260;51
+Samsula-Spruce Creek;29.049;-81.062;50
+De Leon Springs;29.120;-81.353;26
+Zolfo Springs;27.493;-81.796;18
+Crystal Springs;28.181;-82.158;13
+Fanning Springs;29.591;-82.929;10
+White Springs;30.330;-82.759;8
+#US;Georgia
+Powder Springs;33.860;-84.684;148
+Holly Springs;34.174;-84.501;107
+Springfield;32.372;-81.311;29
+Indian Springs;33.243;-83.921;24
+Indian Springs;34.958;-85.164;22
+Sparks;31.167;-83.437;20
+Sparks;33.088;-82.738;18
+Sparta;33.276;-82.976;13
+Cave Spring;34.108;-85.336;12
+Franklin Springs;34.285;-83.144;12
+#US;Hawaii
+Spreckelsville;20.897;-156.415;63
+#US;Idaho
+Soda Springs;42.654;-111.605;29
+Hidden Spring;43.722;-116.251;23
+Spirit Lake;47.966;-116.869;21
+Moyie Springs;48.726;-116.189;7
+#US;Illinois
+Western Springs;41.810;-87.901;134
+Spring Grove;42.444;-88.236;57
+Willow Springs;41.741;-87.860;57
+Spring Valley;41.328;-89.200;53
+Sparta;38.123;-89.702;44
+Spaulding;39.866;-89.540;9
+Taylor Springs;39.131;-89.492;7
+Creal Springs;37.619;-88.837;5
+#US;Indiana
+Speedway;39.802;-86.267;121
+Spencer;39.287;-86.763;23
+Spiceland;39.838;-85.439;9
+West Baden Springs;38.565;-86.611;6
+#US;Iowa
+Spencer;43.141;-95.144;112
+Spirit Lake;43.422;-95.102;50
+Nora Springs;43.143;-93.004;14
+Springville;42.059;-91.443;11
+#US;Kansas
+Bonner Springs;39.060;-94.884;76
+Spring Hill;38.743;-94.826;60
+Baxter Springs;37.024;-94.736;40
+Conway Springs;37.390;-97.642;12
+Spearville;37.850;-99.757;8
+Sharon Springs;38.898;-101.752;8
+#US;Kentucky
+Cold Spring;39.022;-84.440;62
+Crescent Springs;39.051;-84.582;40
+Springfield;37.685;-85.222;31
+Dawson Springs;37.167;-87.693;27
+Russell Springs;37.056;-85.089;25
+Green Spring;38.316;-85.614;7
+Spring Valley;38.297;-85.611;7
+#US;Louisiana
+Denham Springs;30.487;-90.958;101
+Springhill;33.006;-93.467;51
+Abita Springs;30.479;-90.040;25
+Krotz Springs;30.537;-91.753;12
+Banks Springs;32.082;-92.093;12
+#US;Maine
+Springvale;43.467;-70.794;33
+Stockton Springs;44.490;-68.857;15
+#US;Maryland
+Spring Ridge;39.401;-77.352;58
+Ashton-Sandy Spring;39.150;-77.005;56
+Springdale;38.938;-76.839;30
+Spencerville;39.114;-76.978;16
+Cold Spring;39.348;-76.658;11
+Richnor Springs;39.347;-76.607;7
+#US;Massachusetts
+Spring Hill;42.386;-71.109;79
+Spencer;42.244;-71.992;57
+#US;Michigan
+Springfield;42.326;-85.239;52
+Sparta;43.161;-85.710;43
+Cedar Springs;43.223;-85.551;36
+Spring Arbor;42.205;-84.553;29
+Spring Lake;43.077;-86.197;25
+Berrien Springs;41.946;-86.339;18
+Harbor Springs;45.432;-84.992;12
+Springport;42.378;-84.699;8
+#US;Minnesota
+Spring Lake Park;45.108;-93.238;65
+Cold Spring;45.456;-94.429;41
+Spring Valley;43.687;-92.389;24
+Springfield;44.239;-94.976;21
+Spring Park;44.935;-93.632;17
+Spring Grove;43.561;-91.636;13
+Spicer;45.233;-94.940;12
+#US;Mississippi
+Holly Springs;31.316;-89.978;79
+Holly Springs;34.768;-89.449;76
+Crystal Springs;31.987;-90.357;49
+Bay Springs;31.979;-89.287;17
+Rawls Springs;31.381;-89.371;13
+#US;Missouri
+Excelsior Springs;39.339;-94.226;115
+Weldon Spring;38.713;-90.689;56
+El Dorado Springs;37.877;-94.021;36
+Willow Springs;36.992;-91.970;22
+Sparta;37.001;-93.082;18
+Sweet Springs;38.964;-93.415;15
+Reeds Spring;36.750;-93.378;9
+#US;Montana
+Warm Springs;46.181;-112.785;30
+White Sulphur Springs;46.548;-110.902;9
+Hot Springs;47.609;-114.669;5
+#US;Nebraska
+Springfield;41.082;-96.134;16
+Hay Springs;42.684;-102.690;5
+Springview;42.824;-99.749;2
+#US;Nevada
+Spring Creek;40.727;-115.586;124
+Cold Springs;39.680;-119.977;85
+Silver Springs;39.415;-119.225;53
+Indian Springs;36.570;-115.671;10
+Fish Springs;38.954;-119.651;6
+Carter Springs;38.862;-119.641;6
+#US;New Hampshire
+Springfield;43.495;-72.033;10
+#US;New Jersey
+Springdale;39.881;-74.970;145
+Spotswood;40.392;-74.398;85
+Spring Lake Heights;40.152;-74.039;47
+Spring Lake;40.153;-74.028;30
+Laurel Springs;39.820;-75.006;19
+Springfield Downtown;40.705;-74.317;15
+#US;New Mexico
+Radium Springs;32.490;-106.911;17
+Spencerville;36.820;-108.058;13
+Springer;36.361;-104.595;9
+Rock Springs;35.609;-108.829;6
+#US;New York
+Springfield Gardens;40.663;-73.762;305
+New Springville;40.593;-74.163;208
+Spuyten Duyvil;40.881;-73.917;110
+Springs;41.016;-72.159;66
+Cold Spring Harbor;40.871;-73.457;51
+Springville;42.508;-78.667;43
+Spackenkill;41.656;-73.913;41
+Spencerport;43.186;-77.804;36
+Remsenburg-Speonk;40.826;-72.697;26
+Sparrow Bush;41.400;-74.723;21
+Clifton Springs;42.962;-77.140;21
+Cold Spring;41.420;-73.955;20
+Sparkill;41.029;-73.930;16
+Springfield;42.836;-74.853;13
+Richfield Springs;42.853;-74.985;12
+Union Springs;42.840;-76.693;12
+Silver Springs;42.661;-78.086;8
+Spencer;42.210;-76.493;7
+Springwater Hamlet;42.635;-77.596;5
+Sharon Springs;42.796;-74.617;5
+#US;North Carolina
+Spring Lake;35.168;-78.973;132
+Boiling Spring Lakes;34.030;-78.067;58
+Boiling Springs;35.254;-81.667;47
+Spindale;35.360;-81.929;43
+Red Springs;34.815;-79.183;34
+Spencer;35.692;-80.435;33
+Mineral Springs;34.938;-80.669;29
+Spruce Pine;35.915;-82.065;21
+Sparta;36.505;-81.121;17
+Connelly Springs;35.743;-81.513;16
+East Spencer;35.682;-80.432;15
+Spring Hope;35.945;-78.112;13
+Patterson Springs;35.235;-81.515;6
+Hot Springs;35.893;-82.831;6
+Spiveys Corner;35.195;-78.487;5
+#US;Ohio
+Springdale;39.287;-84.485;112
+Yellow Springs;39.806;-83.887;38
+Spencerville;40.709;-84.354;22
+Green Springs;41.256;-83.052;13
+East Sparta;40.667;-81.355;8
+Spencer;41.100;-82.123;8
+#US;Oklahoma
+Spencer;35.523;-97.377;40
+Spiro;35.241;-94.620;22
+Rush Springs;34.783;-97.957;13
+Sperry;36.297;-95.991;13
+West Siloam Springs;36.176;-94.575;8
+Springer;34.315;-97.143;7
+#US;Oregon
+Warm Springs;44.763;-121.266;29
+#US;Pennsylvania
+Spruce Hill;39.953;-75.210;99
+Chester Springs;40.095;-75.617;75
+Spry;39.918;-76.685;49
+Sinking Spring;40.327;-76.011;41
+Spring House;40.185;-75.228;38
+Springdale;40.541;-79.784;34
+Spring City;40.177;-75.548;33
+Boiling Springs;40.150;-77.128;32
+Cambridge Springs;41.804;-80.056;25
+Roaring Spring;40.336;-78.391;25
+Spring Mount;40.276;-75.457;23
+Spring Grove;39.875;-76.866;22
+Mount Holly Springs;40.118;-77.190;20
+Spangler;40.643;-78.773;19
+Spinnerstown;40.439;-75.437;18
+Speers;40.125;-79.880;11
+Spring Ridge;40.353;-75.990;10
+Pocono Springs;41.275;-75.411;9
+Spring Hill;40.376;-78.670;8
+York Springs;40.009;-77.116;8
+Springmont;40.326;-76.000;7
+Beaver Springs;40.746;-77.209;7
+#US;South Carolina
+Spartanburg;34.950;-81.932;379
+Boiling Springs;35.047;-81.982;82
+Boiling Springs;33.135;-81.431;51
+Springdale;33.959;-81.109;28
+Springdale;34.689;-80.786;26
+Heath Springs;34.593;-80.675;9
+Ridge Spring;33.845;-81.662;7
+Springfield;33.497;-81.279;5
+#US;South Dakota
+Spearfish;44.491;-103.859;113
+Hot Springs;43.432;-103.474;35
+North Spearfish;44.507;-103.892;23
+Springfield;42.854;-97.897;20
+Wessington Springs;44.079;-98.570;9
+Valley Springs;43.582;-96.468;8
+#US;Tennessee
+Sparta;35.926;-85.464;51
+Speedwell;36.459;-83.872;43
+Spurgeon;36.440;-82.456;40
+Oliver Springs;36.045;-84.344;32
+Kingston Springs;36.102;-87.115;28
+Estill Springs;35.271;-86.128;20
+Spring City;35.692;-84.861;20
+Spencer;35.747;-85.467;16
+Red Boiling Springs;36.533;-85.850;11
+Bethel Springs;35.234;-88.606;7
+Castalian Springs;36.394;-86.308;6
+#US;Texas
+Big Spring;32.250;-101.479;289
+Carrizo Springs;28.522;-99.861;59
+Sparks;31.673;-106.240;45
+Sparks;30.929;-97.360;42
+Spring Valley;29.790;-95.504;36
+Spearman;36.198;-101.192;34
+Springtown;32.966;-97.684;28
+Dripping Springs;30.190;-98.087;25
+Hughes Springs;32.998;-94.631;18
+Splendora;30.233;-95.161;17
+Fort Clark Springs;29.306;-100.422;12
+Spur;33.476;-100.856;12
+Sand Springs;32.283;-101.351;8
+Myrtle Springs;32.610;-95.930;8
+Walnut Springs;32.058;-97.749;8
+Indian Springs;30.696;-94.753;8
+Payne Springs;32.278;-96.067;8
+Spring Gardens;27.762;-97.741;6
+#US;Utah
+Spring Glen;39.659;-110.853;11
+Spring City;39.482;-111.496;10
+Springdale;37.189;-112.999;6
+#US;Vermont
+Springfield;43.298;-72.482;40
+North Springfield;43.333;-72.525;6
+#US;Virginia
+North Springfield;38.804;-77.205;73
+Massanetta Springs;38.400;-78.834;48
+Spotsylvania Courthouse;38.198;-77.588;42
+Patrick Springs;36.642;-80.195;18
+Glade Spring;36.791;-81.771;15
+Springville;37.197;-81.403;14
+Cluster Springs;36.621;-78.922;8
+Hot Springs;38.000;-79.832;7
+Warm Springs;38.046;-79.791;1
+Spotsylvania;38.201;-77.589;0
+#US;West Virginia
+Shady Spring;37.706;-81.098;30
+White Sulphur Springs;37.797;-80.298;24
+Spencer;38.802;-81.351;22
+Webster Springs;38.479;-80.413;10
+Berkeley Springs;39.625;-78.225;8
+#US;Wisconsin
+Sparta;43.944;-90.813;97
+Spooner;45.822;-91.889;26
+Spencer;44.758;-90.297;19
+Spring Green;43.175;-90.068;16
+Spring Valley;44.845;-92.239;13
+Solon Springs;46.353;-91.822;6
+#US;Wyoming
+North Rock Springs;41.644;-109.266;22
+#VG;
+Spanish Town;18.448;-64.435;38
+#ZA;Eastern Cape
+Teko Springs;-32.377;28.303;19
+#ZA;Free State
+Springfontein;-30.264;25.704;44
+#ZA;Gauteng
+Springs;-26.250;28.400;1864
+Springs;-26.258;28.472;30
+#ZA;Northern Cape
+Springbok;-29.664;17.887;104
+
+spng jyln;Siping;CN
+spyld;Sheffield;GB
+special region of yogyakarta;Yogyakarta;ID
+spahan;Isfahan;IR
+spaksi;Sfax;TN
+sphaksa;Sfax;TN
+spqs;Sfax;TN
+spakan;Spokane;US
+spocanum;Spokane;US
+spokan;Spokane;US
+spokein;Spokane;US
+spoken;Spokane;US
+spwkyn;Spokane;US
+spwqyyn;Spokane;US

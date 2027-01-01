@@ -1,0 +1,27 @@
+#PL;Lesser Poland
+Gdów;49.908;20.199;45
+#PL;Pomerania
+Orunia Górna-Gdańsk Południe;54.325;18.616;198
+Brzeźno Gdańskie;54.404;18.631;109
+Nowy Dwór Gdański;54.213;19.118;98
+Lublewo Gdańskie;54.285;18.504;11
+#RU;Pskov Oblast
+Gdov;58.744;27.820;55
+
+gdina;Gdynia;PL
+gdingen;Gdynia;PL
+gdinio;Gdynia;PL
+gdinja;Gdynia;PL
+gdinya;Gdynia;PL
+gdyna;Gdynia;PL
+gdyne;Gdynia;PL
+gdynja;Gdynia;PL
+gdinia;Gdynia;PL
+gdnya;Gdynia;PL
+gdynyh;Gdynia;PL
+gdan sk;Gdańsk;PL
+gdanjsk;Gdańsk;PL
+gdans k;Gdańsk;PL
+gdunsk;Gdańsk;PL
+gdansiki;Gdańsk;PL
+gdnsq;Gdańsk;PL

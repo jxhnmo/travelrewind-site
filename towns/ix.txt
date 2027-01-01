@@ -1,0 +1,153 @@
+#BO;La Paz Department
+Ixiamas;-13.768;-68.128;56
+#GB;England
+Ixworth;52.299;0.834;24
+#GT;Huehuetenango
+San Mateo Ixtatán;15.832;-91.478;132
+Ixtahuacán;15.417;-91.769;37
+San Juan Ixcoy;15.600;-91.446;25
+San Gaspar Ixchil;15.388;-91.726;6
+#GT;San Marcos
+San Miguel Ixtahuacán;15.272;-91.748;37
+Ixchiguán;15.164;-91.933;23
+#GT;Santa Rosa Department
+Santa María Ixhuatán;14.190;-90.275;36
+#GT;Sololá
+Santa Catarina Ixtahuacán;14.798;-91.359;147
+#MX;Chiapas
+Ixtapa;16.803;-92.905;61
+Ixtacomitán;17.431;-93.097;48
+Ixhuatán;17.293;-93.008;36
+Ixtapangajoya;17.498;-93.002;13
+Rosario Ixtal;15.008;-92.155;8
+El Ixcán;16.087;-91.093;6
+San José Ixtepec;15.352;-92.377;6
+Ixtapilla;16.364;-92.431;6
+#MX;Colima
+Ixtlahuacán;19.001;-103.737;27
+#MX;Guanajuato
+Ixtla;20.653;-100.589;10
+Obraje de Ixtla;20.670;-100.609;9
+Ojo de Agua de Ixtla;20.652;-100.625;7
+#MX;Guerrero
+Ixtapa;17.668;-101.642;90
+San José Ixtapa (Barrio Viejo);17.702;-101.619;87
+Ixcateopan de Cuauhtémoc;18.501;-99.791;25
+Ixcateopan;17.618;-98.516;14
+Ixcatla;17.422;-98.999;14
+Ixcapuzalco;18.512;-99.887;7
+#MX;Hidalgo
+Ixcuinquitlapilco;20.111;-98.939;22
+Ixcatlán;21.082;-98.534;19
+Ixtlahuaco;20.886;-98.704;12
+Ixtaczoquico;20.910;-98.264;9
+Santiago Ixtlahuaca;20.501;-99.325;9
+San Juan Ixtilmaco;19.666;-98.449;7
+Ixtlapala;21.019;-98.722;6
+Ixcotitlán;20.756;-98.530;5
+Ixcatépec;21.101;-98.519;5
+Ixcuicuila;20.962;-98.844;5
+#MX;Jalisco
+Ixtlahuacán del Río;20.864;-103.239;62
+Ixtlahuacán de los Membrillos;20.349;-103.192;61
+San Andrés Ixtlán;19.820;-103.470;52
+#MX;Michoacán
+Ixtlán de los Hervores;20.168;-102.394;46
+#MX;Morelos
+Ixtlilco el Chico;18.558;-98.847;13
+Ixcatepec;18.978;-99.076;8
+#MX;México
+Ixtlahuaca de Rayón;19.569;-99.767;71
+Santa Ana Ixtlahuatzingo (Santa Ana);18.971;-99.624;67
+San Mateo Ixtacalco;19.702;-99.173;53
+Santa Ana Ixtlahuaca (Santa Ana Ixtlahuacingo);19.585;-99.888;46
+Santa Isabel Ixtapan;19.587;-98.947;44
+Ixtlahuaca de Cuauhtémoc;19.881;-98.860;35
+San Jerónimo Ixtapantongo;19.540;-99.769;34
+San Pablo Ixayoc;19.473;-98.795;26
+San Mateo Ixtlahuaca;19.606;-99.801;23
+San Pablo Ixquitlán;19.709;-98.788;19
+San Gabriel Ixtla;19.259;-100.124;16
+San Miguel Ixtapan;18.807;-100.151;13
+Ixtapan del Oro;19.262;-100.264;10
+Ixpuichiapan;18.933;-99.587;8
+Ixtlahuaca;19.738;-98.877;8
+Ixtlahuaca de Villada;18.919;-99.808;7
+Ejido Ixpuchiapan;18.947;-99.573;6
+#MX;Nayarit
+Ixtapa de la Concepción;21.307;-105.157;15
+San Pedro Ixcatán;22.039;-104.935;6
+#MX;Oaxaca
+Asunción Ixtaltepec;16.503;-95.060;72
+San Francisco Ixhuatan;16.351;-94.484;54
+Nuevo Ixcatlán;17.641;-95.438;38
+San Pedro Ixcatlán;18.146;-96.510;35
+San Pedro Ixtlahuaca;17.064;-96.818;28
+Ixtlán de Juárez;17.332;-96.488;27
+Santiago Ixtayutla;16.566;-97.653;19
+Santiago Ixcuintepec;16.935;-95.622;14
+Ixcapa;16.545;-98.145;13
+Santiago Ixtaltepec;16.688;-94.906;12
+San Andrés Ixtlahuaca;17.071;-96.826;10
+Santiago Ixtaltepec;17.029;-96.566;9
+Camino de Ixcatlán;18.102;-96.522;9
+Trinidad Ixtlán;17.267;-96.417;8
+Santa Catarina Ixtepeji;17.267;-96.562;8
+Ixpantepec Nieves;17.506;-98.043;7
+San Francisco Ixpantepec;16.283;-97.247;6
+Ixcatlán;17.853;-97.193;5
+#MX;Puebla
+Santa María Ixtiyucán;19.187;-97.811;73
+San Juan Ixcaquixtla;18.461;-97.831;49
+San Rafael Ixtapalucan;19.292;-98.558;44
+Ixtapa;18.716;-97.459;38
+Ixtepec;20.025;-97.646;33
+Ixtlahuaca Barrio;19.839;-98.014;28
+Ixticpan;19.814;-97.345;16
+Ixcamilpa;18.028;-98.696;14
+Ixtahuiata (La Legua);19.844;-97.336;13
+Ixtlahuaca;19.823;-97.335;11
+Ixtolco de Morelos;19.906;-97.818;11
+San Pedro Ixhuatepec;18.795;-98.636;7
+Ixtololoya;20.524;-97.965;7
+San Miguel Ixitlán;18.001;-97.775;6
+Ixtahuata;20.023;-97.508;5
+Ixmatlaco;19.716;-97.549;5
+Ixtacamaxtitlán;19.624;-97.815;3
+#MX;San Luis Potosí
+Ixteamel;21.283;-98.797;9
+Ixtlapalaco;21.268;-98.768;9
+Ixtla (Ixtla Santiago);21.202;-98.855;6
+#MX;Tlaxcala
+Ixtenco;19.251;-97.894;67
+Santa María Ixtulco;19.325;-98.208;53
+Ixcotla;19.424;-98.317;7
+Ixtlahuaca;19.317;-98.142;6
+#MX;Veracruz
+Ixhuatlán del Sureste;18.021;-94.389;101
+Ixhuatlán del Café;19.051;-96.984;66
+Ixhuatlancillo;18.898;-97.149;50
+Ixcatepec;21.237;-98.006;40
+Ixhuacán de los Reyes;19.355;-97.118;26
+Ixhuapán;18.176;-94.799;22
+Ixpila;19.120;-96.964;14
+Ixtacapa el Chico;18.490;-96.743;14
+Ixhuapan;18.013;-94.877;14
+Ixhuatlán de Madero;20.689;-98.012;13
+Ixcatla;19.075;-96.919;11
+Ixcapantla;19.025;-96.970;10
+Ixcanelco;21.139;-98.195;10
+Ixtagapa;18.055;-94.940;8
+Ixtayuca (San Nicolás);19.061;-97.078;8
+Ixcacuatitla;20.908;-98.023;7
+Ixtacuaco;20.054;-97.091;6
+Palpoala Ixcán;20.070;-96.951;6
+#MX;Yucatán
+Ixil;21.154;-89.482;37
+#US;Wisconsin
+Ixonia;43.144;-88.597;16
+#ZA;KwaZulu-Natal
+Ixopo;-30.150;30.083;149
+
+ixtapalapa;Iztapalapa;MX
+ixtacalco;Iztacalco;MX

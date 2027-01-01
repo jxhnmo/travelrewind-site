@@ -1,0 +1,2748 @@
+#AF;Paktika
+Stêr Giyān;32.977;69.373;0
+#AI;Stoney Ground
+Stoney Ground;18.220;-63.046;0
+#AL;Berat County
+Starovë;40.717;19.918;10
+#AL;Elbasan County
+Stravaj;41.005;20.423;24
+Steblevë;41.337;20.470;0
+#AL;Fier County
+Strum;40.751;19.738;0
+#AM;Lori
+Stepanavan;41.010;44.385;120
+#AR;Buenos Aires
+Stroeder;-40.186;-62.620;21
+#AT;Burgenland
+Steinbrunn;47.833;16.417;30
+Stegersbach;47.167;16.167;27
+Stoob;47.528;16.478;14
+Stinatz;47.203;16.133;12
+Stotzing;47.907;16.546;8
+Steinberg an der Rabnitz;47.474;16.488;8
+Stadtschlaining;47.322;16.274;7
+Strem;47.045;16.414;7
+Stöttera;47.768;16.461;6
+#AT;Carinthia
+Villach-Innere Stadt;46.613;13.846;86
+Sankt Stefan;46.807;14.852;17
+Steinfeld;46.758;13.249;13
+Straßburg-Stadt;46.894;14.329;12
+Innere Stadt;46.624;14.308;5
+Steindorf am Ossiacher See;46.698;14.009;5
+Stall;46.891;13.037;5
+Stockenboi;46.724;13.492;2
+Steuerberg;46.788;14.113;2
+#AT;Lower Austria
+Strasshof an der Nordbahn;48.317;16.667;123
+Zwettl Stadt;48.607;15.167;39
+Steinabrückl;47.871;16.203;22
+Stein an der Donau;48.402;15.581;20
+Stattersdorf;48.183;15.633;19
+Strass;48.467;15.733;17
+Schwarzau am Steinfeld;47.732;16.171;16
+Stetten;48.367;16.383;14
+Weikersdorf am Steinfelde;47.806;16.144;11
+Stephanshart;48.150;14.817;11
+Stollhofen;48.352;15.760;11
+Ardagger Stift;48.150;14.833;10
+Steinakirchen am Forst;48.070;15.048;9
+Stratzing;48.450;15.600;9
+Willendorf am Steinfelde;47.789;16.057;7
+Stronsdorf;48.652;16.299;6
+Strengberg;48.143;14.652;6
+Stangental;48.010;15.581;6
+Stein;48.189;15.981;6
+Stixneusiedl;48.045;16.676;6
+Steinhäusl;48.157;15.952;5
+Stollhof;47.831;16.070;5
+Stetteldorf am Wagram;48.408;16.019;5
+Statzendorf;48.308;15.641;3
+Stössing;48.123;15.814;3
+Staatz;48.676;16.487;0
+#AT;Salzburg
+Saalfelden am Steinernen Meer;47.427;12.848;91
+Strasswalchen;47.979;13.255;43
+Strobl;47.717;13.483;31
+Stuhlfelden;47.288;12.528;11
+Maria Alm am Steinernen Meer;47.406;12.901;10
+Steindorf;47.960;13.240;7
+Steindorf;47.287;12.644;6
+#AT;Styria
+Straßgang;47.033;15.400;163
+Innere Stadt;47.066;15.441;38
+Sankt Stefan im Rosental;46.904;15.710;38
+Strassengel;47.116;15.333;27
+Stainz;46.894;15.267;19
+Stainach;47.533;14.109;18
+Pischelsdorf in der Steiermark;47.174;15.806;18
+Neumarkt in Steiermark;47.074;14.427;17
+Straß in Steiermark;46.727;15.624;17
+Stallhofen;47.050;15.217;13
+Weißkirchen in Steiermark;47.154;14.739;12
+Mautern in Steiermark;47.400;14.833;11
+Mitterndorf im Steirischen Salzkammergut;47.556;13.932;10
+Sankt Stefan ob Leoben;47.317;14.978;10
+Sankt Stefan ob Stainz;46.929;15.259;9
+Strallegg;47.412;15.725;9
+Kirchbach in Steiermark;46.932;15.662;9
+Pichling bei Stainz;46.905;15.279;9
+Steinberg bei Ligist;46.983;15.217;8
+Staudach;47.314;15.947;8
+Stubenberg;47.245;15.800;7
+Stiwoll;47.100;15.217;7
+Steinberg;47.069;15.323;7
+Sankt Georgen an der Stiefing;46.873;15.580;6
+Steinhaus am Semmering;47.617;15.800;6
+Stallhof;46.883;15.283;5
+Stein;46.998;16.087;5
+Studenzen;47.006;15.754;5
+Oberwölz Stadt;47.201;14.283;4
+Stadl an der Mur;47.083;13.967;4
+Hof bei Straden;46.800;15.933;3
+Stambach;47.333;15.933;3
+Straden;46.809;15.868;3
+Stainz bei Straden;46.824;15.892;2
+Dürnstein in der Steiermark;46.988;14.392;2
+Stenzengreith;47.200;15.517;2
+Stattegg;47.133;15.417;0
+Sticklberg;47.530;15.779;0
+#AT;Tyrol
+Neustift im Stubaital;47.117;11.317;50
+Steinach am Brenner;47.083;11.467;28
+Stans;47.367;11.717;21
+Stumm;47.291;11.888;19
+Telfes im Stubai;47.167;11.367;16
+Stams;47.276;10.983;16
+Strengen;47.126;10.462;12
+Schönberg im Stubaital;47.183;11.417;11
+Strass im Zillertal;47.396;11.820;8
+Strassen;46.754;12.484;8
+Stanz bei Landeck;47.148;10.553;6
+Statz;47.117;11.450;6
+Stummerberg;47.283;11.917;6
+Stanzach;47.383;10.567;5
+Steeg;47.244;10.294;2
+#AT;Upper Austria
+Stadl-Traun;48.080;13.861;40
+Steyregg;48.285;14.370;31
+Waldhausen im Strudengau;48.274;14.947;28
+Strassham;48.283;14.145;20
+Aschach an der Steyr;48.013;14.335;17
+Sankt Ulrich bei Steyr;48.021;14.437;16
+Steinhaus;48.116;14.019;15
+Stadl-Hausruck;48.083;13.852;12
+Steinfeld;47.713;13.633;11
+Steindorf;47.963;13.571;10
+Steinerkirchen an der Traun;48.079;13.958;9
+Steinbach am Ziehberg;47.893;14.030;9
+Steinbach an der Steyr;47.971;14.269;9
+Statzing;48.275;14.430;8
+Strienzing;47.979;14.103;6
+Schärding Innere Stadt;48.457;13.431;6
+Steyrling;47.806;14.131;6
+Steinbach am Attersee;47.831;13.546;2
+Stadl-Paura;48.083;13.867;0
+#AT;Vienna
+Innere Stadt;48.209;16.371;164
+#AT;Vorarlberg
+Stallehr;47.140;9.856;3
+#AU;Australian Capital Territory
+Stirling;-35.350;149.049;21
+#AU;New South Wales
+Strathfield;-33.881;151.080;258
+Stanhope Gardens;-33.722;150.926;91
+Stanmore;-33.894;151.164;76
+North Strathfield;-33.857;151.091;46
+Stockton;-32.909;151.784;42
+Strathfield South;-33.893;151.083;35
+Stanwell Park;-34.226;150.986;14
+Charles Sturt University;-35.061;147.354;10
+Stroud;-32.404;151.967;9
+Stuarts Point;-30.821;152.993;8
+Stokers Siding;-28.409;153.414;7
+Stanford Merthyr;-32.825;151.494;5
+Stanwell Tops;-34.219;150.976;5
+#AU;Northern Territory
+Stuart Park;-12.449;130.842;42
+#AU;Queensland
+Strathpine;-27.304;152.990;94
+Stafford Heights;-27.394;153.011;67
+Stafford;-27.410;153.011;64
+Stanthorpe;-28.654;151.934;54
+Stretton;-27.622;153.066;43
+Stuart;-19.347;146.844;14
+Strathdickie;-20.333;148.617;9
+Stockleigh;-27.767;153.067;8
+Steiglitz;-27.750;153.350;7
+West Stowe;-23.912;151.130;5
+#AU;South Australia
+Whyalla Stuart;-33.025;137.525;66
+Strathalbyn;-35.260;138.892;63
+Stirling;-35.002;138.720;29
+Stirling North;-32.480;137.838;26
+Sturt;-35.023;138.555;20
+Streaky Bay;-32.796;134.209;14
+Stonyfell;-34.934;138.677;12
+Upper Sturt;-35.017;138.683;9
+Stepney;-34.912;138.629;9
+Stansbury;-34.911;137.799;6
+#AU;Tasmania
+Mount Stuart;-42.872;147.302;23
+Strahan;-42.152;145.327;7
+West Strahan;-42.152;145.317;6
+Stony Rise;-41.196;146.330;6
+Stanley;-40.761;145.296;5
+Stieglitz;-41.322;148.306;5
+#AU;Victoria
+Strathmore;-37.736;144.921;82
+Stawell;-37.056;142.781;59
+Strathdale;-36.766;144.315;56
+Strathfieldsaye;-36.807;144.355;53
+Stratford;-37.963;147.083;25
+Strathmerton;-35.925;145.479;10
+Strathmore Heights;-37.713;144.897;10
+Stanhope;-36.447;144.983;8
+#AU;Western Australia
+Stirling;-31.883;115.810;96
+Stratton;-31.868;116.041;33
+Stoneville;-31.878;116.171;23
+Strathalbyn;-28.752;114.646;12
+Stratham;-33.463;115.586;7
+#BA;
+Stupari;44.314;18.684;44
+#BA;Federation of B&H
+Stijena;44.936;16.022;108
+Stolac;43.084;17.960;77
+Šturlić;45.064;15.778;50
+Stjepan-Polje;44.716;18.258;43
+#BA;Srpska
+Stanari;44.745;17.827;36
+Starcevica;44.757;17.212;23
+Stari Ugljevik;44.670;19.009;7
+#BE;Flanders
+Strombeek-Bever;50.910;4.356;137
+Herk-de-Stad;50.940;5.166;116
+Staden;50.975;3.015;108
+Steenokkerzeel;50.919;4.510;106
+Sint-Stevens-Woluwe;50.868;4.452;90
+Sterrebeek;50.862;4.494;84
+Stene;51.204;2.913;63
+Strijpen;50.868;3.788;43
+Stokkem;51.023;5.745;37
+Stevoort;50.919;5.253;37
+Steendorp;51.127;4.270;35
+Steenhuffel;50.995;4.268;29
+Stokrooie;50.966;5.281;20
+Steenhuize-Wijnhuize;50.840;3.888;18
+Stalhille;51.214;3.072;7
+Stavele;50.941;2.672;6
+Strijtem;50.842;4.117;5
+#BE;Wallonia
+Strépy-Bracquegnies;50.473;4.120;89
+Stembert;50.591;5.894;87
+Stavelot;50.395;5.931;66
+Stoumont;50.407;5.808;30
+Stambruges;50.509;3.716;25
+Strée;50.281;4.294;15
+Strée-lez-Huy;50.490;5.323;14
+Stave;50.280;4.659;8
+#BG;Blagoevgrad
+Stara Kresna;41.800;23.183;36
+Strumyani;41.633;23.200;11
+#BG;Haskovo
+Stambolovo;41.767;25.650;6
+#BG;Pazardzhik
+Strelcha;42.500;24.317;45
+#BG;Plovdiv
+Stamboliyski;42.133;24.533;121
+#BG;Veliko Tarnovo
+Strazhitsa;43.233;25.967;57
+#BG;Yambol
+Straldzha;42.600;26.683;58
+#BW;South-East
+Ramotswa Station/Taung;-24.978;25.678;63
+#BY;Brest
+Stolin;51.890;26.836;140
+Stolovichi;53.214;26.038;6
+#BY;Homyel’ Voblasc’
+Stodolichi;51.731;28.491;0
+#BY;Minsk
+Staryye Dorogi;53.040;28.267;107
+Starobin;52.727;27.461;60
+Stan’kava;53.629;27.229;18
+Korolëv Stan;53.986;27.798;10
+Bol’shoye Stiklevo;53.869;27.701;10
+#BZ;Stann Creek
+Steadfast;16.999;-88.424;7
+#CA;Alberta
+Strathmore;51.050;-113.385;136
+Strathcona;53.521;-113.483;90
+Boyle Street;53.550;-113.479;69
+Stettler;52.317;-112.719;55
+Strathearn;53.534;-113.463;26
+Strathcona Park;51.047;-114.175;20
+Steinhauer;53.462;-113.510;19
+Rural North East South Sturgeon;53.619;-113.327;6
+#CA;British Columbia
+Steveston;49.127;-123.181;252
+Strathcona;49.277;-123.091;126
+Stride Hill;49.210;-122.964;60
+Second Street;49.224;-122.922;57
+Stewart;55.936;-129.987;5
+#CA;Manitoba
+Stonewall;50.134;-97.327;42
+Pembina Strip;49.824;-97.152;38
+Sturgeon Creek;49.887;-97.292;30
+Stock Yards;49.878;-97.085;8
+#CA;New Brunswick
+St. Stephen;45.180;-67.295;44
+Strait Shores;46.090;-64.076;21
+#CA;Newfoundland and Labrador
+Stephenville;48.550;-58.582;65
+Stephenville Crossing;48.504;-58.437;16
+Colville Street;47.538;-52.740;9
+#CA;Nova Scotia
+Stellarton;45.559;-62.661;40
+Stillwater Lake;44.699;-63.835;34
+Stoneridge;44.634;-63.633;24
+Stewiacke;45.133;-63.349;16
+Milford Station;45.041;-63.436;11
+#CA;Ontario
+Stittsville;45.250;-75.916;409
+Stratford;43.367;-80.950;315
+Bay Street Corridor;43.658;-79.386;258
+Stonegate-Queensway;43.636;-79.501;251
+Steeles;43.812;-79.331;246
+North St.James Town;43.670;-79.375;186
+Bayview Woods-Steeles;43.797;-79.382;132
+Yonge-St.Clair;43.688;-79.398;125
+Cabbagetown-South St.James Town;43.668;-79.366;117
+Stanley Park;43.446;-80.444;72
+Sturgeon Falls;46.367;-79.916;69
+Strathcona Park;44.255;-76.524;31
+Port Stanley;42.667;-81.216;21
+Stirling;44.300;-77.549;20
+Stoney Point/Pointe-aux-Roches;42.305;-82.549;14
+Stoney Point;44.267;-79.533;11
+#CA;Prince Edward Island
+Stratford;46.218;-63.079;109
+Stonepark;46.269;-63.121;17
+#CA;Quebec
+Stanstead;45.015;-72.091;29
+Saint-Stanislas-de-Kostka;45.181;-74.131;19
+Hébertville-Station;48.447;-71.664;12
+Stratford;45.792;-71.336;10
+Notre-Dame-de-Stanbridge;45.170;-73.030;7
+Stanstead-Est;45.100;-72.049;6
+Saint-Ignace-de-Stanbridge;45.171;-72.947;6
+#CA;Saskatchewan
+Stonebridge;52.085;-106.623;164
+#CH;Aargau
+Strengelbach;47.279;7.929;43
+Stein;47.544;7.953;25
+Staufen;47.382;8.167;24
+Staffelbach;47.284;8.042;11
+#CH;Bern
+Stettlen;46.958;7.525;29
+Sankt Stephan;46.508;7.396;14
+#CH;Grisons
+Stampa;46.343;9.591;6
+#CH;Nidwalden
+Stans;46.958;8.366;84
+Stansstad;46.977;8.336;45
+#CH;Schaffhausen
+Stein am Rhein;47.659;8.860;32
+Stetten;47.740;8.663;11
+#CH;Schwyz
+Steinen;47.050;8.612;30
+Steinerberg;47.055;8.586;9
+#CH;Thurgau
+Steckborn;47.667;8.983;32
+Stettfurt;47.526;8.953;10
+#CH;Ticino
+Stabio;45.848;8.936;39
+#CH;Valais
+Stalden;46.233;7.873;12
+Staldenried;46.229;7.883;6
+#CH;Zug
+Steinhausen;47.195;8.486;85
+#CH;Zurich
+Stäfa;47.243;8.723;57
+Stadt Winterthur (Kreis 1) / Lind;47.506;8.734;46
+Stadt Winterthur (Kreis 1) / Neuwiesen;47.502;8.716;31
+Stadt Winterthur (Kreis 1) / Heiligberg;47.494;8.723;30
+Horgen / Scheller-Stockerstrasse;47.266;8.588;27
+Adliswil / Adliswil (Stadtkern);47.311;8.527;25
+Elgg / Städtchen und Umgebung;47.493;8.867;23
+Stadt Winterthur (Kreis 1) / Tössfeld;47.493;8.715;22
+Stadt Winterthur (Kreis 1) / Altstadt;47.500;8.729;17
+Stadt Winterthur (Kreis 1) / Brühlberg;47.498;8.713;15
+Steinmaur;47.497;8.452;14
+Kilchberg / Bächler-Stocken;47.327;8.540;11
+Stadel;47.529;8.464;9
+Dübendorf / Stägenbuck;47.402;8.623;8
+Töss (Kreis 4) / Steig;47.474;8.702;7
+Bubikon / Station;47.271;8.822;7
+Steinmaur / Nieder-Steinmaur;47.493;8.449;6
+Wiesendangen / Steinegg;47.528;8.782;6
+#CU;Guantánamo Province
+Naval Station Guantanamo Bay;19.916;-75.144;61
+#CY;Pafos
+Stroumpí;34.888;32.481;5
+#CZ;Carlsbad Region
+Staré Sedlo;50.182;12.720;8
+Stružná;50.183;13.006;6
+Stráž nad Ohří;50.338;13.051;6
+Štědrá;50.058;13.114;6
+#CZ;Central Bohemia
+Nové Strašecí;50.153;13.900;57
+Stochov;50.146;13.963;55
+Strančice;49.948;14.677;29
+Statenice;50.143;14.319;16
+Starý Kolín;50.010;15.294;16
+Štěchovice;49.851;14.405;14
+Středokluky;50.132;14.234;13
+Trhový Štěpánov;49.711;15.014;13
+Stará Huť;49.782;14.197;12
+Stehelčeves;50.172;14.191;11
+Stříbrná Skalice;49.898;14.846;9
+Struhařov;49.766;14.762;7
+Straky;50.234;14.959;5
+Studeněves;50.224;14.044;5
+#CZ;Hradec Králové Region
+Staré Nechanice;50.243;15.618;22
+Stará Paka;50.510;15.494;20
+Stěžery;50.216;15.748;16
+Studnice;50.421;16.090;10
+Stárkov;50.534;16.158;7
+#CZ;Liberec Region
+Stráž pod Ralskem;50.703;14.801;38
+Stráž nad Nisou;50.791;15.027;24
+Studenec;50.553;15.549;17
+Stružnice;50.697;14.450;9
+Stružinec;50.551;15.358;7
+#CZ;Moravian-Silesian Region
+Starý Bohumín;49.917;18.336;230
+Studénka;49.723;18.079;92
+Štramberk;49.592;18.117;35
+Štěpánkovice;49.957;18.037;32
+Stará Ves nad Ondřejnicí;49.728;18.189;30
+Starý Jičín;49.577;17.962;24
+Staříč;49.686;18.273;22
+Stonava;49.817;18.525;17
+Staré Město;49.670;18.363;15
+Stěbořice;49.937;17.805;14
+Štítina;49.915;18.012;13
+Střítež;49.679;18.569;10
+Staré Město;50.004;17.432;9
+Strahovice;50.002;18.087;9
+Štáblovice;49.880;17.819;6
+Staré Hamry;49.473;18.446;5
+Stará Ves;49.958;17.236;5
+#CZ;Olomouc Region
+Šternberk;49.730;17.299;132
+Štěpánov;49.684;17.220;36
+Štěpánov;50.162;16.917;33
+Štíty;49.961;16.766;19
+Staré Město;50.162;16.947;17
+Dolní Studénky;49.935;16.971;13
+Horní Štěpánov;49.549;16.791;9
+Štarnov;49.686;17.273;9
+Střítež nad Ludinou;49.609;17.739;9
+Střeň;49.692;17.154;6
+Stará Ves;49.381;17.492;6
+Stará Červená Voda;50.329;17.201;6
+Stařechovice;49.533;17.054;5
+#CZ;Pardubice Region
+Staré Hradiště;50.065;15.779;21
+Staré Město;49.794;16.675;10
+Staré Ždánice;50.124;15.721;6
+Strážná;49.911;16.711;1
+#CZ;Plzeň Region
+Stříbro;49.756;12.997;77
+Starý Plzenec;49.698;13.473;54
+Stod;49.639;13.165;35
+Staňkov;49.553;13.070;30
+Šťáhlavy;49.676;13.504;29
+Strašice;49.736;13.758;24
+Štěnovice;49.671;13.400;14
+Strážov;49.303;13.246;13
+Stráž;49.669;12.775;11
+Staré Sedliště;49.744;12.694;10
+Štěnovický Borek;49.650;13.427;6
+#CZ;Prague
+Střešovice;50.095;14.383;66
+Malá Strana;50.088;14.404;64
+Staré Město;50.087;14.420;63
+#CZ;South Bohemian Region
+Studená;49.185;15.287;25
+Horní Stropnice;48.761;14.735;16
+Strmilov;49.158;15.199;14
+Staré Hodějovice;48.946;14.521;14
+Strunkovice nad Blanicí;49.084;14.055;12
+Stachy;49.102;13.667;12
+Střelské Hoštice;49.298;13.756;9
+Štěkeň;49.267;14.006;8
+Stráž nad Nežárkou;49.070;14.906;8
+Štěpánovice;49.002;14.653;6
+Stádlec;49.380;14.495;6
+Střížovice;49.140;15.157;6
+Staré Hobzí;49.010;15.453;6
+#CZ;South Moravian
+Starý Lískovec;49.164;16.561;115
+Strážnice;48.901;17.317;53
+Střelice;49.152;16.504;33
+Starovice;48.952;16.707;10
+Strachotice;48.796;16.172;10
+Starý Poddvorov;48.875;16.988;9
+Strachotín;48.905;16.651;8
+Starovičky;48.907;16.775;7
+Štítary;48.935;15.844;7
+Strážovice;49.009;17.047;6
+Studnice;49.376;16.881;5
+#CZ;Vysocina
+Štoky;49.502;15.589;15
+Stařeč;49.198;15.828;15
+Strážek;49.441;16.193;9
+Stonařov;49.282;15.586;9
+Štěpánov nad Svratkou;49.505;16.339;7
+Stará Říše;49.180;15.595;7
+Stránecká Zhoř;49.380;15.927;6
+Studenec;49.200;16.065;6
+#CZ;Zlín
+Staré Město;49.075;17.433;66
+Strání;48.902;17.707;38
+Štítná nad Vláří-Popov;49.069;17.983;25
+Střítež nad Bečvou;49.459;18.051;9
+Starý Hrozenkov;48.966;17.863;9
+Střelná;49.177;18.098;6
+Střílky;49.140;17.215;6
+#CZ;Ústí nad Labem Region
+Štětí;50.453;14.374;92
+Staré Křečany;50.950;14.496;12
+Straškov-Vodochody;50.364;14.250;11
+Staňkovice;50.350;13.571;9
+Strupčice;50.471;13.531;6
+#DE;Baden-Wurttemberg
+Stuttgart-Ost;48.784;9.210;475
+Stuttgart Feuerbach;48.809;9.157;280
+Stuttgart Mühlhausen;48.842;9.230;261
+Weil der Stadt;48.750;8.872;193
+Steinheim an der Murr;48.968;9.277;114
+Stetten;47.602;7.665;110
+Steinen;47.644;7.739;101
+Königsbach-Stein;48.966;8.606;99
+Steinheim am Albuch;48.691;10.064;90
+Steinenbronn;48.667;9.117;61
+Stetten am Kalten Markt;48.124;9.078;55
+Stühlingen;47.746;8.448;53
+Stegen;47.983;7.967;45
+Steißlingen;47.800;8.933;45
+Steinach;48.300;8.050;39
+Staig;48.300;9.991;32
+Stimpfach;49.061;10.093;31
+Steinmauern;48.901;8.197;29
+Sternenfels;49.051;8.851;28
+Straßberg;48.178;9.091;28
+Stödtlen;49.000;10.300;20
+Staad;47.681;9.208;18
+Stetten;47.690;9.299;10
+Steinhausen an der Rottum;48.017;9.967;0
+#DE;Bavaria
+Stadtbergen;48.366;10.846;147
+Stein;49.416;11.016;139
+Murnau am Staffelsee;47.681;11.201;120
+Bad Staffelstein;50.102;11.001;106
+Stephanskirchen;47.854;12.186;96
+Strullendorf;49.844;10.972;79
+Stockstadt am Main;49.970;9.072;77
+Stegaurach;49.865;10.844;68
+Stockheim;50.306;11.282;53
+Stadtlauringen;50.187;10.362;45
+Steinwiesen;50.294;11.463;39
+Steinhöring;48.087;12.031;38
+Bad Steben;50.366;11.644;36
+Stadtsteinach;50.164;11.503;36
+Steinbach;50.153;11.651;35
+Stammham;48.296;11.870;35
+Straßkirchen;48.831;12.721;33
+Stephansposching;48.817;12.800;31
+Steinach;48.954;12.607;29
+Straßlach-Dingharting;48.005;11.514;29
+Steinheim;48.015;10.161;29
+Steingaden;47.700;10.867;28
+Stammbach;50.146;11.691;26
+Seehausen am Staffelsee;47.689;11.185;24
+Steinfeld;49.953;9.669;23
+Stamsried;49.268;12.531;23
+Stötten am Auerberg;47.739;10.689;19
+Stöttwang;47.883;10.717;18
+Stiefenhofen;47.593;10.004;17
+Stadtprozelten;49.785;9.412;17
+Stulln;49.417;12.133;17
+Stubenberg;48.317;13.083;15
+Störnstein;49.732;12.205;14
+Stallwang;48.558;12.231;14
+Stetten;48.024;10.445;14
+Steinsfeld;49.417;10.217;13
+Stettfeld;49.971;10.722;13
+Stadelhofen;50.003;11.198;13
+Steinkirchen;48.383;12.083;12
+Staudach-Egerndach;47.783;12.483;12
+Stockheim;50.460;10.273;11
+Stammham;48.250;12.883;10
+Steindorf;48.217;11.000;9
+Strahlungen;50.283;10.233;9
+Stadlern;49.507;12.612;6
+Stöckelsberg;49.384;11.438;6
+Steinberg;49.283;12.183;0
+Stammham;48.856;11.455;0
+Stallwang;49.051;12.655;0
+#DE;Brandenburg
+Stern;52.383;13.139;162
+Stahnsdorf;52.383;13.217;130
+Storkow;52.257;13.933;96
+Steinhöfel;52.400;14.167;47
+Straupitz;51.914;14.123;11
+#DE;Hamburg
+Stellingen;53.592;9.929;235
+Steilshoop;53.610;10.059;193
+Sternschanze;53.562;9.966;80
+#DE;Hesse
+Steinau an der Straße;50.314;9.463;113
+Steinbach am Taunus;50.168;8.573;102
+Staufenberg;50.662;8.732;83
+Stockstadt am Rhein;49.809;8.473;57
+Steeden;50.415;8.127;15
+Steinbach;50.780;8.186;8
+Steinheim;50.444;8.924;7
+#DE;Lower Saxony
+Stöcken;52.411;9.659;129
+Stelle;53.384;10.111;111
+Steinfeld;52.585;8.211;94
+Stöckheim;52.211;10.522;85
+Stolzenau;52.517;9.070;75
+Stadtoldendorf;51.882;9.627;61
+Steyerberg;52.568;9.023;54
+Stadtkern;52.263;10.521;49
+Steimbke;52.655;9.391;25
+Stedesdorf;53.625;7.666;17
+Steinkirchen;53.566;9.611;16
+Stöckse;52.641;9.340;14
+Steinhorst;52.688;10.404;14
+Stadensen;52.876;10.556;14
+Steinau;53.757;8.592;10
+Stemmen;53.224;9.553;9
+Stemshorn;52.453;8.360;7
+Stoetze;53.067;10.785;6
+Stinstedt;53.473;8.709;6
+Staffhorst;52.723;8.974;6
+Stinstedt;53.661;8.972;0
+Steinau;53.682;8.886;0
+#DE;Mecklenburg-Vorpommern
+Strasburg;53.507;13.744;63
+Sternberg;53.712;11.827;49
+Burg Stargard;53.495;13.310;48
+Steinhagen;54.226;12.989;27
+Stralendorf;53.575;11.304;15
+Stäbelow;54.041;12.023;12
+Raben Steinfeld;53.601;11.505;11
+Testorf-Steinfort;53.777;11.269;7
+Stoltenhagen;54.157;13.079;6
+Groß Stieten;53.813;11.449;6
+Staven;53.628;13.404;6
+Stubbendorf;53.950;12.814;5
+Steffenshagen;54.105;11.822;5
+Stolpe;53.869;13.989;0
+Stavenhagen;53.699;12.909;0
+#DE;North Rhine-Westphalia
+Steinfurt;52.150;7.337;346
+Steinheim;51.871;9.091;138
+Stockum;51.470;7.368;54
+Stift Quernheim;52.243;8.627;50
+Stoßdorf;50.782;7.251;17
+#DE;Rheinland-Pfalz
+Stadecken-Elsheim;49.912;8.125;44
+Bad Münster am Stein-Ebernburg;49.812;7.845;39
+Stromberg;49.944;7.773;35
+Stromberg;50.458;7.600;32
+Steinwenden;49.457;7.527;25
+Steinfeld;49.048;8.037;20
+Steinweiler;49.121;8.141;18
+Staudernheim;49.777;7.689;16
+Stadtkyll;50.350;6.533;16
+Reichenbach-Steegen;49.500;7.550;15
+Gossersweiler-Stein;49.150;7.933;14
+Steimel;50.617;7.633;13
+Stelzenberg;49.378;7.738;13
+Staudt;50.467;7.833;10
+Stipshausen;49.850;7.283;10
+Steinbach am Donnersberg;49.600;7.950;8
+Steinefrenz;50.459;7.933;8
+Steinebach;50.610;7.806;7
+Stockum-Püschen;50.605;7.904;7
+Stein-Bockenheim;49.767;7.967;7
+Steffeln;50.283;6.567;7
+Steineroth;50.760;7.854;7
+Stetten;49.669;8.092;6
+Streithausen;50.694;7.815;6
+Strohn;50.117;6.917;5
+Stein-Neukirch;50.676;8.055;5
+Stockhausen-Illfurth;50.647;7.987;5
+Steinalben;49.317;7.650;5
+Bayerfeld-Steckweiler;49.679;7.798;4
+Kastel-Staadt;49.565;6.559;4
+Strotzbüsch;50.110;6.967;4
+Stahlhofen;50.394;7.859;4
+Oberehe-Stroheich;50.283;6.767;4
+Stebach;50.517;7.650;3
+Strüth;50.133;7.883;3
+Steinsberg;50.333;7.950;3
+Steinen;50.583;7.800;3
+Stürzelbach;50.650;7.617;3
+Steineberg;50.183;6.917;3
+Starkenburg;49.955;7.140;3
+Steinborn;50.067;6.633;2
+Standenbühl;49.600;7.983;2
+Stein-Wingert;50.722;7.741;2
+Stahlberg;49.667;7.783;2
+Steiningen;50.183;6.917;2
+Steinbach;50.043;7.594;1
+Stockem;49.933;6.383;1
+Strickscheid;50.133;6.317;0
+#DE;Saxony
+Stollberg;50.710;12.780;111
+Stolpen;51.049;14.079;63
+Strehla;51.352;13.227;42
+Stützengrün;50.533;12.533;39
+Stauchitz;51.243;13.214;35
+Steinigtwolmsdorf;51.063;14.345;34
+Struppen;50.933;14.017;27
+Steina;51.200;14.050;18
+Stadt Wehlen;50.958;14.031;17
+Strahwalde;51.029;14.724;8
+Straßgräbchen;51.352;14.064;8
+#DE;Saxony-Anhalt
+Stolberg;51.574;10.956;14
+Stapelburg;51.901;10.662;14
+Stößen;51.114;11.924;12
+Ströbeck;51.914;10.944;12
+Stedten;51.443;11.693;11
+Steutz;51.877;12.078;10
+Steuden;51.419;11.766;10
+Straach;51.954;12.598;9
+Steigra;51.300;11.667;9
+Stiege;51.665;10.883;9
+Straßberg;51.616;11.049;8
+Starsiedel;51.217;12.139;7
+Stumsdorf;51.616;12.064;7
+Stecklenberg;51.733;11.088;6
+Storkau;51.228;11.924;6
+#DE;Schleswig-Holstein
+Timmendorfer Strand;53.995;10.777;91
+Bargfeld-Stegen;53.768;10.188;29
+Stapelfeld;53.606;10.215;16
+Strande;54.440;10.174;16
+Sterup;54.727;9.736;14
+Steinbergkirche;54.755;9.761;14
+Stolpe;54.127;10.221;13
+Struvenhütten;53.865;10.056;11
+Stadum;54.733;9.050;11
+Steinberg;54.755;9.782;10
+Struckum;54.583;9.000;10
+Sterley;53.620;10.818;9
+Stedesand;54.739;8.928;9
+Stuvenborn;53.852;10.126;9
+Stolk;54.600;9.550;9
+Stoltebüll;54.701;9.878;9
+Stein;54.416;10.271;9
+Steinfeld;53.832;10.427;7
+Struxdorf;54.631;9.639;7
+Kleve (Steinburg);53.965;9.407;6
+Steinhorst;53.721;10.485;5
+Stelle-Wittenwurth;54.267;9.050;5
+Stocksee;54.090;10.342;5
+Stakendorf;54.389;10.423;5
+Steenfeld;54.142;9.378;4
+Stubben;53.733;10.435;4
+Stafstedt;54.171;9.661;4
+Stoltenberg;54.343;10.347;4
+Stangheck;54.712;9.862;3
+Strukdorf;53.921;10.487;3
+Stipsdorf;53.942;10.335;2
+Stördorf;53.915;9.426;1
+Störkathen;53.983;9.750;1
+Strübbel;54.260;8.972;1
+Steinfeld;54.600;9.745;0
+Steinburg;53.844;9.575;0
+Niendorf/Stecknitz;53.588;10.604;0
+Stapel;54.355;9.230;0
+#DE;State of Berlin
+Steglitz;52.456;13.332;725
+Staaken;52.537;13.151;464
+Stadtrandsiedlung Malchow;52.583;13.478;11
+#DE;Thuringia
+Steinbach-Hallenberg;50.696;10.565;91
+Stadtroda;50.857;11.727;67
+Stadtilm;50.776;11.083;53
+Steinach;50.431;11.159;47
+Stotternheim;51.055;11.042;33
+Stadtlengsfeld;50.783;10.129;27
+Dorndorf-Steudnitz;51.008;11.681;26
+Straußfurt;51.167;10.983;20
+Stützerbach;50.633;10.867;17
+Starkenberg;50.984;12.310;17
+Bischleben-Stedten;50.930;10.979;16
+Steinbach;50.833;10.364;13
+Steinheid;50.465;11.083;13
+Steinsdorf;50.750;12.050;10
+Stepfershausen;50.600;10.300;7
+Stublach;50.917;12.044;6
+Steinbach;51.422;10.219;6
+Steinthaleben;51.395;11.025;5
+Steinrode;51.502;10.493;5
+Steinheuterode;51.383;10.067;3
+Stanau;50.783;11.733;2
+#DK;Capital Region
+Brøndby Strand;55.618;12.422;119
+Stavnsholt;55.815;12.405;57
+#DK;Central Jutland
+Struer;56.492;8.594;113
+Stilling;56.062;9.988;37
+Stavtrup;56.131;10.120;35
+Stoholm;56.485;9.146;25
+Studstrup;56.259;10.342;8
+Bønnerup Strand;56.528;10.723;7
+#DK;North Denmark
+Støvring;56.885;9.838;91
+Storvorde;57.004;10.101;35
+Strandby;57.492;10.496;25
+#DK;South Denmark
+Strib;55.540;9.767;53
+Tommerup Stationsby;55.345;10.176;25
+Stige;55.439;10.409;22
+Starup;55.241;9.535;21
+Store Darum;55.426;8.655;9
+Store Andst;55.483;9.232;8
+#DK;Zealand
+Solrød Strand;55.533;12.222;173
+Stege;54.987;12.285;38
+Store Heddinge;55.310;12.389;37
+Strøby Egede;55.414;12.245;27
+Stubbekøbing;54.889;12.041;22
+Stenlille;55.539;11.591;19
+Stensved;54.997;12.030;15
+Store Merløse;55.544;11.713;12
+Lundby Stationsby;55.109;11.875;8
+Store Damme;54.915;12.163;6
+#FO;Eysturoy
+Strendur;62.107;-6.757;10
+#FR;Grand Est
+Stiring-Wendel;49.202;6.932;131
+Staffelfelden;47.826;7.252;37
+Stenay;49.495;5.186;31
+Steinbourg;48.770;7.414;19
+Still;48.550;7.404;16
+Stosswihr;48.054;7.100;14
+Steinbach;47.821;7.153;13
+Stotzheim;48.379;7.492;10
+Stuckange;49.327;6.238;7
+Steinbrunn-le-Bas;47.675;7.367;7
+Steinsoultz;47.552;7.337;7
+Steinbrunn-le-Haut;47.660;7.348;6
+Steige;48.362;7.235;5
+#FR;Hauts-de-France
+Steenvoorde;50.810;2.582;42
+Steenwerck;50.702;2.778;33
+Steenbecque;50.674;2.484;17
+Steene;50.952;2.368;12
+Strazeele;50.726;2.631;7
+Staple;50.749;2.454;6
+#FR;Pays de la Loire
+Saint-Vincent-Sterlanges;46.741;-1.087;6
+#GB;England
+Stamford Hill;51.569;-0.073;680
+Strood;51.393;0.477;334
+Stone;52.906;-2.154;143
+Stoke Gifford;51.517;-2.541;136
+Streetly;52.583;-1.883;133
+Stocksbridge;53.482;-1.594;131
+Street;51.125;-2.740;129
+Stroud Green;51.575;-0.111;118
+Church Street;51.524;-0.170;117
+Stanwell;51.454;-0.478;113
+Stakeford;55.161;-1.575;96
+Steyning;50.887;-0.328;96
+Storrington;50.918;-0.455;86
+Stonehouse;51.750;-2.283;75
+Sturry;51.301;1.122;74
+Basford, Stoke-on-Trent;53.016;-2.212;73
+Stotfold;52.016;-0.232;68
+Stainforth;53.600;-1.033;65
+Stockton Heath;53.371;-2.574;64
+Studley;52.270;-1.892;62
+Stone;51.450;0.265;61
+Stone;51.000;0.767;61
+Strensall;54.040;-1.035;60
+Stansted Mountfitchet;51.900;0.200;54
+Staplehurst;51.161;0.552;51
+Shipston on Stour;52.061;-1.628;50
+Stokesley;54.470;-1.193;48
+Long Stratton;52.488;1.235;44
+Stoke Poges;51.544;-0.589;42
+Steeton;53.883;-1.950;42
+Stanmore;51.617;-0.317;42
+Stokenchurch;51.658;-0.897;41
+Stalham;52.771;1.518;40
+Stoney Stanton;52.548;-1.279;38
+Stratfield Mortimer;51.373;-1.035;37
+Church Stretton;52.538;-2.801;37
+Stamford Bridge;53.989;-0.915;35
+Sturminster Newton;50.927;-2.305;35
+Standon;52.917;-2.283;34
+Park Street;51.717;-0.333;29
+Stocksfield;54.940;-1.904;26
+Stratton;51.734;-1.980;26
+Stilton;52.488;-0.289;25
+Burton upon Stather;53.649;-0.685;24
+Stalbridge;50.958;-2.375;24
+Watton at Stone;51.858;-0.114;23
+Saint Stephen;50.345;-4.900;23
+Steeple Claydon;51.936;-0.983;21
+Stanford in the Vale;51.640;-1.507;21
+Stow on the Wold;51.930;-1.724;20
+Stone;51.802;-0.870;20
+Stoke-sub-Hamdon;50.954;-2.750;20
+Stanwick;52.332;-0.563;19
+Stewkley;51.927;-0.764;18
+Stretham;52.347;0.219;18
+Stoke Prior;52.300;-2.080;18
+Starcross;50.627;-3.448;17
+Stoke Golding;52.571;-1.411;17
+Stainburn;53.933;-1.617;17
+Wood Street Village;51.251;-0.637;16
+Stanhope;54.750;-2.017;16
+Stock;51.664;0.443;16
+Stonesfield;51.851;-1.430;15
+Kirkby Stephen;54.472;-2.349;15
+Sturminster Marshall;50.800;-2.076;15
+Steventon;51.625;-1.321;15
+Stithians;50.189;-5.178;15
+Steeple Bumpstead;52.043;0.448;14
+Stoke Ferry;52.571;0.513;14
+Staveley;54.377;-2.818;14
+Nether Stowey;51.151;-3.157;14
+Bodle Street;50.913;0.343;14
+Stockton;52.272;-1.361;13
+Staindrop;54.581;-1.807;13
+Stillington;54.605;-1.422;12
+Stewartby;52.070;-0.515;12
+Standlake;51.727;-1.424;11
+Stickney;53.089;0.005;11
+Stoke Gabriel;50.403;-3.621;11
+Limpley Stoke;51.345;-2.314;11
+Stradbroke;52.318;1.273;11
+Stallingborough;53.587;-0.185;11
+Streatley;51.523;-1.149;11
+Stanbridge;51.909;-0.598;10
+Stratton-on-the-Fosse;51.253;-2.492;10
+Sole Street;51.386;0.378;10
+Steeple Aston;51.927;-1.311;9
+Steeple Ashton;51.310;-2.135;9
+Stebbing;51.891;0.414;9
+Stoke Holy Cross;52.570;1.295;9
+Great Staughton;52.268;-0.341;9
+Stoke Hammond;51.957;-0.719;9
+Stockton on the Forest;53.996;-1.002;9
+Steeple Morden;52.066;-0.125;9
+Steep;51.023;-0.942;8
+Stanion;52.475;-0.655;8
+Stogursey;51.180;-3.142;8
+Staithes;54.559;-0.793;8
+Stoke Fleming;50.325;-3.599;8
+Stone;52.367;-2.200;8
+Barton Stacey;51.167;-1.378;8
+Chew Stoke;51.354;-2.633;8
+Stainton;54.645;-2.801;8
+Lower Stoke;51.453;0.635;8
+Staplecross;50.974;0.536;8
+Stockbridge;51.114;-1.488;8
+Styrrup;53.409;-1.089;7
+Stoke St Michael;51.221;-2.482;7
+Stathern;52.872;-0.855;7
+Great Stukeley;52.357;-0.211;7
+Stetchworth;52.200;0.400;7
+Stadhampton;51.681;-1.131;7
+Wexham Street;51.543;-0.573;7
+Stoke Canon;50.771;-3.508;7
+Winterborne Stickland;50.841;-2.236;7
+West Stockwith;53.443;-0.814;6
+Stanton Harcourt;51.749;-1.402;6
+Stourpaine;50.885;-2.198;6
+Stutton;51.970;1.132;6
+Stoke Goldington;52.131;-0.778;6
+East Stour;51.008;-2.285;6
+Streatley;51.946;-0.444;6
+Stevington;52.168;-0.555;6
+Stow cum Quy;52.223;0.225;5
+Stedham;50.994;-0.771;5
+Newbold on Stour;52.115;-1.641;5
+Stoke by Clare;52.062;0.538;5
+Trebarwith Strand;50.645;-4.758;5
+Stannington;55.109;-1.669;4
+Stagsden;52.130;-0.567;4
+Winterbourne Stoke;51.167;-1.898;0
+Stretton;53.333;-2.567;0
+Stony Stratford;52.057;-0.853;0
+Stondon;52.002;-0.319;0
+Stoke upon Tern;52.850;-2.533;0
+Stoke;53.250;-2.867;0
+Upper Stoke;51.447;0.618;0
+Steppingley;52.008;-0.529;0
+Startforth;54.539;-1.930;0
+Stapleford;51.117;-1.900;0
+Stainton;53.433;-1.167;0
+Stainborough;53.526;-1.518;0
+Stockton;51.145;-2.032;0
+Stanton Drew;51.367;-2.586;0
+#GB;Northern Ireland
+Strabane;54.824;-7.469;142
+#GB;Scotland
+Stonehaven;56.964;-2.212;112
+Stranraer;54.902;-5.027;105
+Stenhousemuir;56.027;-3.815;96
+Stevenston;55.640;-4.753;93
+Stornoway;58.209;-6.386;75
+Strathaven;55.677;-4.067;75
+Stewarton;55.680;-4.514;71
+Stepps;55.889;-4.152;67
+Stonehouse;55.694;-3.988;55
+New Stevenston;55.817;-3.974;54
+Newton Stewart;54.958;-4.483;40
+Stamperland;55.795;-4.273;36
+Stromness;58.965;-3.296;25
+Stoneyburn;55.844;-3.639;20
+Strathblane;55.986;-4.307;20
+Stanley;56.485;-3.452;14
+Ratho Station;55.937;-3.389;13
+Strathpeffer;57.585;-4.542;11
+Strichen;57.587;-2.091;9
+Strathmiglo;56.278;-3.271;9
+Stow;55.694;-2.864;7
+Stuartfield;57.503;-2.046;7
+Strathkinness;56.335;-2.876;6
+Strone;55.986;-4.906;5
+#GB;Wales
+Steynton;51.729;-5.017;30
+Bow Street;52.442;-4.028;16
+Stepaside;51.735;-4.694;6
+#GE;Mtskheta-Mtianeti
+Stepantsminda;42.657;44.643;16
+#GR;Attica
+Ágios Stéfanos;38.147;23.856;99
+Stamáta;38.125;23.880;29
+#GR;Central Greece
+Stylída;38.917;22.617;49
+Stavrós;38.896;22.371;25
+Steíri;38.408;22.712;11
+Néa Stíra;38.179;24.208;10
+#GR;Central Macedonia
+Stavrós;40.665;23.700;37
+Strymonikó;41.041;23.315;25
+Stavrós;40.589;22.309;15
+Stathmós Mourión;41.264;22.839;10
+Stratónion;40.514;23.825;10
+Stanós;40.545;23.590;9
+Stenímachos;40.604;22.126;8
+Áno Stavrós;40.655;23.699;8
+Stavrodrómi;40.712;22.217;6
+Stívos;40.650;23.303;6
+Stratoníki;40.528;23.763;6
+#GR;Crete
+Stalís;35.293;25.433;11
+Stavrochóri;35.078;25.942;9
+Stalós;35.508;23.942;9
+Stérnes;35.511;24.146;8
+Stavroménos Rethýmnis;35.383;24.591;7
+#GR;East Macedonia and Thrace
+Stérna;41.565;26.458;8
+#GR;Epirus
+Stavráki;39.656;20.818;16
+Stefáni;39.181;20.790;6
+#GR;North Aegean
+Stýpsi;39.311;26.221;10
+#GR;Peloponnese
+Stymfalía;37.872;22.469;19
+Stimánga;37.910;22.701;10
+Stoúpa;36.844;22.260;6
+#GR;Thessaly
+Stefanovíkeio;39.464;22.742;20
+Stavrós;39.362;21.972;10
+Stómio;39.868;22.732;6
+Stournaraíïka;39.453;21.490;5
+#GR;West Greece
+Strátos;38.667;21.315;44
+Stános;38.805;21.175;11
+Stamná;38.514;21.282;9
+#HR;Bjelovar-Bilogora
+Stare Plavnice;45.894;16.808;6
+Štefanje;45.805;16.720;3
+#HR;Brod-Posavina
+Brodski Stupnik;45.168;17.804;13
+Staro Petrovo Selo;45.231;17.520;13
+Stari Slatnik;45.179;17.847;10
+Stari Perkovci;45.218;18.349;9
+Staro Topolje;45.190;18.248;6
+Stara Gradiška;45.149;17.247;2
+#HR;County of Osijek-Baranja
+Strizivojna;45.226;18.424;20
+#HR;Dubrovnik-Neretva
+Staševica;43.139;17.426;8
+Ston;42.839;17.696;5
+#HR;Karlovac
+Generalski Stol;45.342;15.376;5
+#HR;Koprivnica-Križevci
+Starigrad;46.137;16.805;22
+#HR;Krapina-Zagorje
+Donja Stubica;45.983;15.967;21
+Stubičke Toplice;45.976;15.932;18
+Strmec Stubički;45.967;15.917;8
+Gornja Stubica;45.975;16.019;7
+Stubička Slatina;45.976;15.873;6
+#HR;Međimurje
+Strahoninec;46.369;16.415;26
+Štefanec;46.368;16.496;7
+Štrigova;46.502;16.288;4
+#HR;Sisak-Moslavina
+Staro Pračno;45.491;16.347;7
+Stružec;45.528;16.554;6
+#HR;Split-Dalmatia
+Kaštel Stari;43.550;16.350;70
+Stobreč;43.502;16.522;29
+Kaštel Štafilić;43.550;16.333;28
+Stari Grad;43.184;16.598;19
+Strožanac - Donji;43.499;16.537;17
+Stražica;43.346;17.106;8
+Podstrana - Strožanac Gornji;43.500;16.546;6
+#HR;Varaždin
+Strmec Podravski;46.363;16.183;6
+#HR;Virovitica-Podravina
+Stari Gradac;45.924;17.291;5
+#HR;Vukovar-Srijem
+Stari Mikanovci;45.287;18.559;19
+Štitar;45.096;18.640;16
+Stari Jankovci;45.262;18.914;11
+#HR;Zadar
+Stari Grad;44.430;15.062;19
+Starigrad;44.296;15.439;11
+Stankovci;43.910;15.700;6
+#HR;Zagreb
+Strmec;45.708;15.917;6
+#HR;Zagreb County
+Strmec;45.817;15.790;42
+Gornji Stupnik;45.753;15.843;21
+Donji Stupnik;45.740;15.860;14
+Staro Čiče;45.693;16.116;7
+Stančić;45.850;16.283;5
+#ID;East Java
+Stasiun;-8.041;113.279;0
+#ID;South Kalimantan
+Stagen;-3.305;116.178;0
+#IE;Connacht
+Strandhill;54.272;-8.593;18
+Strokestown;53.783;-8.100;8
+#IE;Leinster
+Stamullin;53.629;-6.268;34
+Stradbally;53.016;-7.153;14
+Straffan;53.314;-6.614;6
+#IS;West
+Stykkishólmur;65.075;-22.730;12
+#IT;Abruzzo
+Bellante Stazione;42.706;13.840;34
+Aielli Stazione;42.064;13.585;7
+Santo Stefano di Sessanio;42.343;13.645;1
+#IT;Apulia
+Statte;40.529;17.201;139
+Stornara;41.287;15.770;51
+Stornarella;41.256;15.730;50
+Sternatia;40.220;18.227;23
+Strudà;40.320;18.282;16
+Stazione di Fasano;40.847;17.382;6
+#IT;Basilicate
+Stigliano;40.402;16.230;45
+#IT;Calabria
+Strongoli;39.266;17.054;39
+Stefanaconi;38.678;16.124;25
+Stilo;38.476;16.467;19
+Santo Stefano;39.347;16.199;18
+Staletti;38.764;16.539;18
+Stazione Montalto-Coretto;39.407;16.243;17
+Santo Stefano di Rogliano;39.192;16.321;10
+Bosco-Strisce;38.463;15.939;9
+Santo Stefano in Aspromonte;38.169;15.790;8
+Stignano;38.417;16.470;7
+Staiti;38.000;16.033;3
+#IT;Campania
+Stella;40.860;14.252;305
+Striano;40.815;14.575;76
+Starza Vecchia;40.890;14.401;31
+Sturno;41.022;15.112;18
+Santo Stefano del Sole;40.894;14.867;5
+Stio;40.310;15.252;5
+Stella Cilento;40.232;15.093;4
+#IT;Emilia-Romagna
+Santo Stefano-Carraie;44.315;12.186;21
+Stiore;44.474;11.117;7
+Stiatico;44.619;11.361;6
+Stazione Valmozzola;44.579;9.943;1
+#IT;Friuli Venezia Giulia
+Staranzano;45.802;13.502;71
+Castions di Strada;45.912;13.182;36
+Palazzolo dello Stella;45.798;13.088;25
+Cinque Strade-Cimpello;45.917;12.700;8
+Strassoldo;45.857;13.322;7
+Stregna;46.127;13.578;1
+Santo Stefano;46.209;13.126;0
+#IT;Lazio
+Roccasecca Stazione;41.533;13.650;30
+Grotte Santo Stefano;42.517;12.172;28
+Cartiera-Stazione;41.656;13.241;11
+Stimigliano;42.301;12.563;11
+Stazione di Pavona-Palazzo Margana;41.719;12.590;10
+Rocca Santo Stefano;41.911;13.024;9
+Maccarese-Stazione;41.877;12.239;6
+Strangolagalli;41.600;13.492;6
+Quattro Strade;41.593;13.286;5
+Villa Santo Stefano;41.517;13.310;5
+#IT;Liguria
+Santo Stefano di Magra;44.149;9.922;82
+Stazione-Fornola;44.130;9.892;30
+Santo Stefano al Mare;43.839;7.897;18
+Stellanello;44.000;8.060;8
+Santo Stefano d'Aveto;44.547;9.453;5
+Osteria dei Cacciatori-Stella;44.430;8.471;1
+#IT;Lombardy
+Città Studi;45.476;9.228;364
+Stadera;45.429;9.179;297
+Stezzano;45.650;9.652;123
+Stradella;45.074;9.302;108
+Santo Stefano Ticino;45.486;8.916;47
+Oggiona con Santo Stefano;45.704;8.817;43
+San Martino in Strada;45.275;9.526;34
+Quattro Strade;45.696;9.377;19
+Santo Stefano Lodigiano;45.119;9.735;15
+Stradella;45.172;10.873;11
+Stravignino;45.775;10.238;10
+Stagno Lombardo;45.075;10.089;10
+Strozza;45.773;9.579;8
+Santo Stefano in Vairano;45.378;9.676;7
+Cascina Valle-Stazione di Carimate;45.695;9.111;7
+Stazzona;46.139;9.275;6
+Santa Margherita di Staffora;44.772;9.240;6
+Vallescuropasso-Località Stefano;45.052;9.245;6
+#IT;Molise
+Largo Zullo-Sterparo;41.519;14.591;5
+#IT;Piedmont
+Pozzo Strada;45.068;7.625;548
+Strambino;45.380;7.890;47
+Stresa;45.882;8.538;40
+Santo Stefano Belbo;44.710;8.233;29
+Stazzano;44.727;8.868;20
+Strevi;44.700;8.525;15
+Sant'Albano Stura;44.508;7.723;15
+Stroppiana;45.230;8.455;12
+Castelletto Stura;44.444;7.639;9
+Stazione;44.962;7.949;6
+Ala di Stura;45.315;7.303;3
+Staffa;45.969;7.967;3
+Strambinello;45.423;7.770;2
+Stroppo;44.507;7.127;1
+Santo Stefano Roero;44.788;7.941;1
+#IT;Sardinia
+Villagrande Strisaili;39.959;9.509;26
+Stintino;40.952;8.220;12
+Villanova Strisaili;39.960;9.464;8
+Buddittogliu Straulas;40.743;9.647;6
+#IT;Sicily
+Santa Maria la Stella;37.623;15.121;45
+Santo Stefano di Camastra;38.013;14.351;44
+Santo Stefano Quisquina;37.626;13.490;41
+Stromboli;38.803;15.238;6
+#IT;The Marches
+Borgo Stazione;43.285;13.644;42
+Stella;42.887;13.809;30
+Stazione;43.500;13.151;24
+Strada;43.403;13.221;15
+Loreto Stazione;43.448;13.620;13
+Staffolo;43.433;13.185;13
+Bivio Strada Vecchia;43.250;13.743;9
+Stazione Morrovalle;43.281;13.587;6
+Angeli Stazione;43.481;13.080;5
+#IT;Trentino-Alto Adige
+Caldaro sulla Strada del Vino;46.413;11.246;62
+Prato Allo Stelvio;46.619;10.591;26
+Storo;45.849;10.580;24
+Strigno;46.067;11.522;14
+Magrè sulla Strada del Vino;46.288;11.211;10
+Cortaccia sulla Strada del Vino;46.314;11.224;9
+Stazione;46.895;11.441;6
+Cortina sulla Strada del Vino;46.269;11.222;6
+Stenico;46.051;10.856;6
+Strembo;46.120;10.751;5
+Stelvio;46.598;10.546;4
+Stanghe;46.882;11.378;3
+#IT;Tuscany
+Porto Santo Stefano;42.438;11.115;89
+Stiava;43.897;10.318;31
+Strettoia;43.990;10.194;27
+Staggia;43.422;11.184;25
+Stia;43.799;11.709;24
+Pieve Santo Stefano;43.671;12.041;22
+Strada in Chianti;43.659;11.297;21
+Stazione;43.915;11.014;20
+Stabbia;43.783;10.835;18
+Montepulciano Stazione;43.135;11.855;16
+Istia D'Ombrone-Le Stiacciole;42.782;11.188;15
+Quattro Strade;43.709;10.658;13
+Quattro Strade;43.741;11.081;12
+Stazione Masotti;43.910;10.854;11
+Strada in Casentino;43.745;11.710;10
+Quattro Strade;43.605;10.570;7
+Sticciano Scalo;42.926;11.118;7
+Stallone-Talavorno;44.317;9.917;6
+#IT;Umbria
+Stroncone;42.512;12.648;23
+Stazione di Allerona;42.785;12.037;11
+Stazione di Padule;43.308;12.616;10
+Stazione di Parlesca e Solfagnano;43.219;12.413;8
+#IT;Veneto
+San Stino di Livenza;45.726;12.690;71
+Stra;45.411;12.014;62
+Strà-Montanara-Pieve;45.424;11.157;45
+Santo Stefano-Bonaldo;45.367;11.332;32
+Stallavena-Lugo;45.563;10.997;29
+Stanghella;45.135;11.757;27
+Stienta;44.940;11.544;19
+Stigliano;45.524;12.044;16
+Santo Stefano di Cadore;46.558;12.550;12
+Stretti;45.637;12.688;10
+Santa Maria In Stelle;45.493;11.035;9
+Albarè Stazione;45.572;10.756;8
+Stiago;45.776;12.889;6
+#JM;Saint Andrew Parish
+Stony Hill;18.077;-76.790;86
+#KH;Kampong Cham
+Stueng Trang;12.256;105.535;0
+#KH;Kampong Thom
+Stueng Saen;12.711;104.891;0
+Stoung;12.940;104.571;0
+#KH;Kandal
+Kandal Stueng;11.414;104.826;0
+#KH;Koh Kong
+Stueng Chhay;10.942;103.797;26
+#KY;
+Old Stores;19.393;-81.394;30
+#KZ;Aqmola
+Stepnyak;52.835;70.789;49
+#LU;Capellen
+Steinfort;49.661;5.919;22
+#LU;Echternach
+Steinheim;49.818;6.477;7
+#LU;Luxembourg
+Strassen;49.621;6.073;60
+Steinsel;49.677;6.124;19
+#LU;Remich
+Stadtbredimus;49.563;6.364;7
+#LV;Cēsis Municipality
+Stalbe;57.371;25.031;0
+#LV;Limbaži Municipality
+Staicele;57.836;24.747;8
+#LV;Talsu novads
+Stende;57.145;22.535;15
+#LV;Valmiera
+Strenči;57.626;25.685;10
+#MA;Fes-Meknes
+Al Machouar - Stinia;33.885;-5.556;51
+#MD;Chișinău Municipality
+Stăuceni;47.096;28.868;106
+Străisteni;46.906;28.858;7
+#MD;Orhei
+Step-Soci;47.453;28.791;14
+#MD;Stefan-Voda
+Ştefan Vodă;46.513;29.662;77
+#ME;Bar
+Stari Bar;42.097;19.136;15
+#ME;Podgorica
+Stijena;42.519;19.258;5
+#MK;Bogdanci
+Stojakovo;41.156;22.578;21
+#MK;Demir Hisar
+Strugovo;41.200;21.181;5
+#MK;Dojran
+Star Dojran;41.187;22.719;33
+#MK;Gostivar
+Strajane;41.722;21.002;5
+#MK;Kichevo
+Strelci;41.540;21.006;16
+Gorno Strogomište;41.606;20.966;9
+#MK;Novo Selo
+Staro Konjarevo;41.367;22.956;9
+#MK;Shtip
+Star Karaorman;41.782;22.204;6
+#MK;Zhelino
+Strimnica;41.967;21.036;18
+#MV;Baa Atholhu
+Open Stage;5.105;73.071;13
+#MX;Aguascalientes
+Montebello Della Stanza [Fraccionamiento];21.936;-102.272;8
+#MX;Chiapas
+Stenlejsotztetic;16.928;-92.826;6
+#MY;Kelantan
+Kampung Wakaf Stan;6.080;102.290;58
+#MY;Perak
+Behrang Stesen;3.744;101.451;18
+#NA;Hardap Region
+Stampriet;-24.345;18.405;23
+#NL;Drenthe
+Steenwijksmoer;52.669;6.699;6
+#NL;Friesland
+Stiens;53.262;5.758;78
+Stadsfenne;53.040;5.678;31
+Stavoren;52.885;5.359;9
+Steggerda;52.857;6.075;8
+#NL;Gelderland
+Stegeslag;51.942;6.062;31
+Staatsliedenkwartier;52.200;5.977;31
+Steenderen;52.064;6.188;20
+Sterrenberg;51.993;5.884;10
+De Steeg;52.020;6.061;10
+Stokkum;51.877;6.221;7
+Stroe;52.186;5.692;7
+#NL;Groningen
+Van Starkenborgh;53.239;6.575;9
+Stedum;53.322;6.696;9
+#NL;Limburg
+Stein;50.969;5.767;113
+Stramproy;51.194;5.719;45
+Steyl;51.332;6.119;37
+Stadbroek;51.002;5.877;25
+#NL;North Brabant
+Stepekolk;51.455;5.613;20
+Standdaarbuiten;51.613;4.514;19
+Steensel;51.377;5.353;13
+Stampersgat;51.613;4.444;12
+Sterksel;51.352;5.611;9
+Stoof;51.599;4.478;6
+#NL;North Holland
+Stompetoren;52.613;4.821;21
+#NL;Overijssel
+Steenwijkerwold;52.804;6.064;17
+Stokkum;52.212;6.507;7
+#NL;South Holland
+Strijen;51.745;4.551;94
+Statenkwartier;52.093;4.276;93
+Strijp;52.031;4.301;40
+Stolwijk;51.972;4.774;37
+Stein;52.003;4.782;11
+Stuifakker;51.884;4.062;6
+#NL;Utrecht
+Sterrenberg;52.114;5.282;8
+#NL;Zeeland
+Stavenisse;51.587;4.013;15
+#NO;Agder
+Strai;58.189;7.928;13
+#NO;Akershus
+Strømmen;59.951;11.010;114
+#NO;Innlandet
+Stange;60.718;11.194;24
+#NO;Møre og Romsdal
+Stranda;62.309;6.937;30
+Stordal;62.382;6.986;0
+#NO;Nordland
+Stokmarknes;68.565;14.911;34
+Stamsund;68.130;13.849;10
+Straumen;67.348;15.605;9
+Storforshei;66.405;14.529;7
+Strand;68.697;15.449;6
+Straume;68.689;14.472;3
+#NO;Rogaland
+Strand;59.050;5.933;135
+#NO;Troms
+Storslett;69.768;21.025;15
+Storsteinnes;69.241;19.234;11
+#NO;Trøndelag
+Steinkjer;64.015;11.495;131
+Stjørdal;63.468;10.918;130
+Straumen;63.872;11.296;17
+Steinsdalen;64.299;10.513;0
+Støren;63.039;10.285;0
+#NO;Vestfold
+Stokke;59.223;10.301;117
+Stavern;59.000;10.033;59
+#NO;Vestland
+Stryn;61.903;6.718;72
+Storebø;60.095;5.227;16
+Stanghelle;60.552;5.736;8
+Straume;60.361;5.122;0
+#NZ;Canterbury
+Strowan;-43.510;172.606;36
+#NZ;Southland
+Strathern;-46.428;168.360;42
+#NZ;Taranaki Region
+Stratford;-39.338;174.284;64
+#NZ;Wellington Region
+Stokes Valley;-41.178;174.980;108
+Strathmore Park;-41.329;174.820;39
+#PL;Greater Poland
+Stęszew;52.284;16.701;56
+Strzałkowo;52.307;17.818;51
+Bojanowo Stare;51.993;16.584;17
+Stawiszyn;51.918;18.112;16
+Stare Miasto;52.180;18.215;15
+Licheń Stary;52.312;18.355;11
+#PL;Kujawsko-Pomorskie
+Strzelno;52.628;18.172;60
+Stolno;53.322;18.505;6
+#PL;Lesser Poland
+Stary Sącz;49.564;20.635;90
+Stryszawa;49.713;19.522;53
+Stróża;49.796;19.924;29
+Stanisław Dolny;49.905;19.653;21
+Stryszów;49.826;19.618;21
+Stary Wiśnicz;49.925;20.486;17
+Rzepiennik Strzyżewski;49.805;21.036;13
+Stanisławice;49.986;20.351;13
+Stronie;49.831;19.675;12
+Stanisław Górny;49.912;19.629;10
+Sterkowiec;49.995;20.681;8
+Strzelce Wielkie;50.094;20.581;8
+#PL;Lower Silesia
+Stabłowice;51.154;16.900;141
+Strzelin;50.782;17.065;124
+Stare Miasto;51.110;17.037;89
+Stronie Śląskie;50.296;16.874;62
+Strachocin-Wojnów;51.105;17.151;49
+Złoty Stok;50.445;16.876;28
+Jerzmanowo-Jarnołtów-Strachowice-Osiniec;51.123;16.863;22
+Stare Bogaczowice;50.848;16.193;14
+Zalesie i Stadion;51.120;17.092;13
+Stara Kamienica;50.916;15.573;13
+Stanowice;50.931;16.374;12
+Stoszowice;50.600;16.739;11
+Strachowice-Osiniec;51.106;16.891;7
+#PL;Lublin
+Stoczek Łukowski;51.961;21.971;27
+Stężyca;51.582;21.771;19
+Stanin;51.870;22.202;8
+Stanisławów;50.509;23.139;7
+Strzyżowice;51.048;22.440;6
+Stary Zamość;50.820;23.172;6
+Uścimów Stary;51.470;22.955;3
+#PL;Lubusz
+Strzelce Krajeńskie;52.877;15.530;100
+Stare Kurowo;52.857;15.677;21
+Stare Polichno;52.719;15.430;7
+#PL;Mazovia
+Stanisławów;52.289;21.548;22
+Staroźreby;52.633;19.985;21
+Strzegowo;52.894;20.285;20
+Stare Babice;52.260;20.834;13
+Stanisławów Pierwszy;52.375;21.052;12
+Stara Kornica;52.182;22.938;11
+Stromiec;51.647;21.092;9
+Stoczek;52.543;21.900;9
+Sterdyń;52.580;22.294;8
+Stupsk;53.023;20.437;8
+Mirów Stary;51.186;21.043;8
+Stary Barcik;52.379;19.835;6
+Stanisławów;52.411;20.964;6
+Stare Grabie;52.370;21.319;5
+Strachówka;52.427;21.635;4
+Stara Błotnica;51.547;20.975;3
+#PL;Opole Voivodeship
+Strzeleczki;50.462;17.857;17
+Strzelce;51.066;17.861;9
+Stary Las;50.383;17.406;7
+#PL;Podlasie
+Stawiski;53.380;22.155;24
+Nurzec-Stacja;52.462;23.086;20
+#PL;Pomerania
+Strzyża;54.386;18.586;51
+Nowy Staw;54.136;19.009;44
+Straszyn;54.272;18.581;30
+Stężyca;54.206;17.956;22
+Stegna;54.327;19.113;20
+Stare Pole;54.057;19.209;18
+Stara Kiszewa;53.990;18.170;15
+Stary Targ;53.923;19.170;12
+Strzelno;54.786;18.325;11
+Studzienice;54.093;17.576;8
+#PL;Silesia
+Stare Bielsko;49.825;19.009;69
+Strzebiń;50.616;18.898;40
+Strumień;49.921;18.766;34
+Straconka;49.797;19.095;33
+Stanowice;50.130;18.671;23
+Studzionka;49.962;18.773;20
+Huta Stara B;50.738;19.133;19
+Strzyżowice;50.387;19.080;18
+Starokrzepice;50.949;18.653;13
+Starcza;50.664;19.042;12
+#PL;Subcarpathia
+Strzyżów;49.871;21.794;87
+Stara Wieś;49.715;22.004;31
+Grabownica Starzeńska;49.659;22.078;30
+Wysoka Strzyżowska;49.831;21.741;22
+Straszydle;49.900;21.981;21
+Stare Miasto;50.289;22.429;16
+Stubno;49.898;22.956;14
+Dzików Stary;50.247;22.930;13
+Brzóza Stadnicka;50.200;22.282;12
+Strachocina;49.608;22.088;11
+Strzegocice;49.951;21.322;6
+#PL;Warmia-Masuria
+Stare Juchy;53.922;22.174;18
+Stawiguda;53.657;20.400;15
+#PL;West Pomerania
+Stargard;53.337;15.050;712
+Stepnica;53.652;14.626;21
+Stare Bielice;54.177;16.116;10
+Stara Dąbrowa;53.422;15.144;6
+Stare Czarnowo;53.279;14.779;5
+#PL;Łódź Voivodeship
+Stryków;51.902;19.605;33
+Starowa Góra;51.691;19.484;13
+Strzelce Wielkie;51.139;19.145;11
+Strzelce;52.315;19.407;7
+#PL;Świętokrzyskie
+Stąporków;51.138;20.572;59
+Stopnica;50.440;20.938;15
+Strawczyn;50.942;20.421;10
+Stara Słupia;50.876;21.121;9
+Świniary Stare;50.537;21.531;6
+#PR;Rincón
+Stella;18.322;-67.247;13
+#PW;Angaur
+Angaur State;6.906;134.130;2
+#PY;Caaguazú Department
+Colonia General Alfredo Stroessner;-25.364;-55.707;116
+#RO;Alba County
+Stremţ;46.217;23.633;28
+#RO;Arges
+Ştefăneşti;44.865;24.950;128
+Stâlpeni;45.050;24.967;51
+Stoeneşti;45.250;25.167;45
+Stolnici;44.567;24.783;38
+Ştefan cel Mare;44.493;25.244;26
+Strâmbeni;44.469;24.973;13
+Stroești;45.130;24.794;12
+Valea Stânii;44.987;24.965;10
+Stănești;45.229;24.836;9
+#RO;Bacău County
+Stănişeşti;46.433;27.300;47
+Strugari;46.533;26.717;26
+Straja;46.440;26.363;13
+Ștefan Vodă;46.317;26.512;11
+Stănești;46.527;26.534;7
+Ştefan Cel Mare;46.205;26.855;0
+#RO;Bihor County
+Ștei;46.533;22.450;65
+#RO;Botoșani County
+Storeşti;47.550;26.867;118
+Ştefăneşti-Sat;47.795;27.195;56
+Stăuceni;47.717;26.750;33
+Ştiubieni;47.967;26.783;29
+Ștefănești;47.792;27.201;13
+Stâncești;47.750;26.600;11
+Străteni;47.937;26.297;10
+Stroiești;47.610;26.966;10
+Stânca;47.823;27.206;10
+#RO;Brăila County
+Stăncuţa;44.900;27.833;39
+#RO;Buzău County
+Stâlpu;45.083;26.717;32
+Stăncești;45.127;26.923;16
+Strezeni;45.150;26.483;6
+Știubei;45.378;27.143;6
+#RO;Caraș-Severin County
+Steierdorf;45.064;21.852;36
+Știnăpari;44.846;21.735;5
+#RO;Constanța County
+Stupina;44.564;28.182;8
+Ştefan cel Mare;44.301;28.077;5
+#RO;Călărași County
+Ștefan cel Mare;44.426;27.646;32
+Ştefan Vodă;44.329;27.326;25
+Stancea;44.137;26.812;24
+Valea Stânii;44.251;26.616;7
+Ștefănești;44.511;26.738;6
+#RO;Dolj
+Valea Stanciului;43.983;23.867;63
+#RO;Dâmbovița County
+Vadu Stanchii;44.528;25.486;5
+Ștubeie Tisa;45.067;25.519;5
+#RO;Galați County
+Stoicani;45.704;28.078;10
+#RO;Giurgiu County
+Stăneşti;43.917;25.833;32
+Stoeneşti;44.144;25.895;25
+Stoenești;44.486;25.712;19
+Stejaru;44.250;25.933;9
+Poiana lui Stângă;44.511;25.586;7
+#RO;Gorj County
+Stejari;44.767;23.683;30
+Stoina;44.683;23.633;28
+Stăneşti;45.117;23.250;26
+Sterpoaia;44.791;23.436;11
+Strâmtu;44.776;23.113;6
+Ștefănești;44.981;23.566;6
+#RO;Harghita County
+Valea Strâmbă;46.694;25.600;15
+#RO;Hunedoara County
+Streisângeorgiu;45.727;23.023;6
+Stănija;46.173;22.985;5
+#RO;Ialomița County
+Stelnica;44.417;27.883;18
+#RO;Iași County
+Stolniceni-Prăjescu;47.199;26.748;56
+Strunga;47.167;26.983;45
+Sticlăria;47.401;26.838;16
+Stornești;47.117;27.183;10
+Coada Stâncii;47.207;27.708;7
+#RO;Ilfov
+Ştefăneştii de Jos;44.533;26.200;42
+#RO;Maramureş
+Strâmtura;47.783;24.133;42
+Valea Stejarului;47.874;23.990;6
+#RO;Mehedinți County
+Strehaia;44.617;23.200;116
+Stignița;44.493;23.001;7
+Stângăceaua;44.609;23.313;5
+#RO;Mureș County
+Stânceni;46.983;25.233;7
+#RO;Neamț County
+Ştefan cel Mare;46.985;26.511;34
+Stăniţa;47.017;27.100;22
+Stânca;47.231;26.131;13
+Stejaru;46.919;26.180;11
+Stejaru;46.847;27.051;9
+Stejaru;47.159;25.824;8
+Straja;46.903;26.171;7
+#RO;Olt
+Studina;43.967;24.417;47
+Strejeşti;44.533;24.267;34
+Stoicăneşti;44.183;24.633;30
+Stoeneşti;44.117;24.500;24
+Ştefan cel Mare;43.811;24.220;21
+Strejeștii de Sus;44.544;24.228;19
+Studinița;43.977;24.427;14
+Stăvaru;43.864;24.259;10
+Stoborăști;44.341;24.786;7
+#RO;Prahova
+Starchiojd;45.317;26.183;66
+Strejnicu;44.917;25.951;50
+Ştefeşti;45.231;25.904;24
+Stoenești;44.924;25.859;14
+Valea Stâlpului;45.212;26.015;8
+Stăncești;44.855;25.916;7
+Ștubeiu;45.221;26.018;6
+Stejaru;44.838;25.961;6
+#RO;Satu Mare County
+Stâna;47.508;22.964;11
+#RO;Suceava
+Stulpicani;47.467;25.767;62
+Straja;47.917;25.550;53
+Stroiești;47.617;26.133;24
+Poiana Stampei;47.317;25.133;23
+Stamate;47.606;26.517;21
+Strâmtura;47.581;25.681;11
+Știrbăț;47.555;26.493;6
+Stânca;47.821;26.271;6
+#RO;Sălaj County
+Stârciu;47.087;22.920;11
+#RO;Teleorman County
+Storobăneasa;43.883;25.450;36
+Stejaru;44.183;24.883;22
+#RO;Timiș County
+Ştiuca;45.571;21.977;18
+Stamora Germană;45.281;21.251;9
+#RO;Tulcea County
+Stejaru;44.767;28.550;23
+#RO;Vaslui County
+Stănileşti;46.618;28.171;59
+Ştefan cel Mare;46.717;27.629;34
+Stoișești;46.342;27.854;8
+Știoborăni;46.746;27.858;5
+#RO;Vrancea
+Străoane;45.933;27.050;40
+#RO;Vâlcea County
+Stoileşti;44.900;24.383;43
+Stoeneşti;45.117;24.167;39
+Ştefăneşti;44.617;24.250;37
+Stroeşti;45.083;23.900;31
+Stolniceni;45.039;24.306;19
+Streminoasa;44.685;24.179;8
+Stănești-Lunca;44.568;24.208;7
+Stupărei;45.017;24.280;6
+Stoiculești;44.589;24.117;6
+Stănești;44.817;24.050;2
+#RS;Central Serbia
+Stubline;44.575;20.135;29
+Stepojevac;44.513;20.295;28
+Štitar;44.794;19.595;22
+Stari Grad;44.818;20.462;0
+#RS;Vojvodina
+Starčevo;44.807;20.705;67
+Stanišić;45.939;19.167;55
+Stari Banovci;44.984;20.284;34
+Vojvoda Stepa;45.685;20.655;20
+Stepanovićevo;45.414;19.700;20
+Stajićevo;45.295;20.458;20
+Stari Žednik;45.949;19.630;19
+Stari Lec;45.284;20.964;13
+Stari Slankamen;45.142;20.258;6
+#RU;Altai Krai
+Stepnoye Ozero;52.779;79.856;55
+Staroaleyskoye;51.008;81.995;50
+Staryy Togul;53.429;85.901;15
+Starobelokurikha;52.052;85.088;15
+Stukovo;53.213;83.338;13
+Stan-Bekhtemir;52.607;85.626;11
+#RU;Amur Oblast
+Stoyba;52.790;131.718;9
+#RU;Astrakhan Oblast
+Starokucherganovka;46.325;47.956;57
+#RU;Bashkortostan Republic
+Sterlibashevo;53.438;55.257;58
+Starobaltachevo;56.001;55.916;56
+Starosubkhangulovo;53.104;57.429;44
+#RU;Bryansk Oblast
+Star’;53.624;34.152;50
+Staryye Bobovichi;52.589;31.741;10
+#RU;Chechnya
+Staryye Atagi;43.120;45.741;102
+Staraya Sunzha;43.335;45.744;79
+#RU;Chelyabinsk
+Starokamyshinsk;55.039;61.588;112
+#RU;Ivanovo Oblast
+Staraya Vichuga;57.268;41.879;56
+#RU;Kabardino-Balkariya Republic
+Staryy Cherek;43.471;43.856;67
+Staryy Urukh;43.340;44.019;38
+#RU;Karachayevo-Cherkesiya Republic
+Storozhevaya;43.879;41.451;80
+#RU;Kirov Oblast
+Strizhi;58.465;49.261;39
+Stulovo;58.722;50.144;35
+#RU;Krasnodar Krai
+Starovelichkovskaya;45.429;38.733;131
+Staroderevyankovskaya;46.128;38.967;129
+Starotitarovskaya;45.219;37.155;124
+Starokorsunskaya;45.057;39.316;109
+Staromyshastovskaya;45.343;39.076;106
+Staronizhestebliyevskaya;45.383;38.443;105
+Staraya Stanitsa;45.010;41.151;71
+Staroleushkovskaya;45.987;39.760;57
+Strelka;45.206;37.286;54
+Starodzhereliyevskaya;45.476;38.297;31
+#RU;Krasnoyarsk Krai
+Strelka;58.073;93.034;57
+#RU;Kuzbass
+Starobachaty;54.242;86.207;46
+Staropesterevo;54.500;86.409;36
+#RU;Leningradskaya Oblast'
+Staraya;59.927;30.628;44
+Staraya Ladoga;59.999;32.294;20
+#RU;Lipetsk Oblast
+Stanovoye;52.761;38.344;52
+#RU;Mordoviya Republic
+Staraya Terizmorga;54.260;44.532;10
+Staroye Shaygovo;54.306;44.473;0
+#RU;Moscow
+Strogino;55.818;37.412;1520
+Tyoply Stan;55.620;37.493;1250
+Pokrovskoye-Streshnëvo;55.808;37.458;550
+#RU;Moscow Oblast
+Stromyn’;56.043;38.483;66
+Belyye Stolby;55.331;37.854;56
+Stolbovaya;55.250;37.492;51
+Stepanshchino;55.249;38.528;6
+#RU;Nizhny Novgorod Oblast
+Imeni Stepana Razina;54.893;44.296;24
+#RU;Novosibirsk Oblast
+Stantsionno-Oyashinskiy;55.466;83.825;47
+#RU;Orenburg Oblast
+Staraya Akkermanovka;51.247;58.239;13
+#RU;Perm Krai
+Staryy Biser;58.414;58.880;7
+#RU;Pskov Oblast
+Strugi-Krasnyye;58.271;29.112;85
+#RU;Rostov
+Staraya Stanitsa;48.346;40.294;83
+Starocherkasskaya;47.241;40.042;51
+#RU;Ryazan Oblast
+Starozhilovo;54.233;39.909;51
+#RU;Sakha
+Staraya Tabaga;61.821;129.634;7
+#RU;Saratov Oblast
+Stepnoye;51.380;46.849;140
+Staryye Ozinki;51.179;49.677;97
+#RU;Smolensk Oblast
+Stodolishche;54.186;32.649;32
+#RU;St. Petersburg
+Staraya Derevnya;59.988;30.243;350
+Strel'na;59.852;30.036;128
+#RU;Stavropol Kray
+Stepnoye;44.270;44.582;56
+Letnyaya Stavka;45.428;43.444;50
+Starodubskoye;44.563;44.015;41
+Staropavlovskaya;43.849;43.633;31
+#RU;Sverdlovsk Oblast
+Staroutkinsk;57.230;59.335;32
+Staropyshminsk;56.939;60.903;17
+#RU;Tambov Oblast
+Staroyur’yevo;53.319;40.702;69
+#RU;Tatarstan Republic
+Staroye Arakchino;55.804;48.971;66
+Stolbishchi;55.647;49.216;36
+Staroye Drozhzhanoye;54.724;47.557;33
+#RU;Tula Oblast
+Strakhovo;54.736;37.265;6
+#RU;Tver Oblast
+Staritsa;56.505;34.934;91
+Staraya Toropa;56.280;31.670;22
+Stantsia Staritsa;56.532;34.773;11
+#RU;Ulyanovsk
+Staraya Mayna;54.606;48.925;69
+Staraya Kulatka;52.729;47.621;60
+Starotimoshkino;53.719;47.531;41
+#RU;Vladimir Oblast
+Stavrovo;56.133;40.013;78
+Stepantsevo;56.131;41.703;27
+#RU;Volgograd Oblast
+Staraya Poltavka;50.477;46.483;41
+#RU;Voronezh Oblast
+Strelitsa;51.605;38.906;48
+#RU;Yamalo-Nenets
+Staryy Nadym;65.612;72.684;28
+#SE;Blekinge
+Sturkö;56.083;15.700;13
+#SE;Gävleborg
+Storvik;60.583;16.533;22
+#SE;Halland
+Steninge;56.769;12.630;11
+#SE;Jämtland
+Strömsund;63.852;15.556;37
+Stugun;63.167;15.600;6
+#SE;Jönköping
+Stockaryd;57.317;14.593;10
+#SE;Kalmar
+Storebro;57.583;15.850;10
+#SE;Kronoberg
+Strömsnäsbruk;56.550;13.717;22
+#SE;Skåne
+Stångby;55.750;13.198;19
+Strövelstorp;56.170;12.839;12
+Stehag;55.902;13.396;12
+Stidsvig;56.200;13.133;7
+Stoby;56.178;13.828;7
+#SE;Stockholm
+Stenhamra;59.334;17.688;36
+Gamla Stan;59.326;18.073;30
+Strömma;59.283;18.533;25
+Stavsnäs;59.283;18.683;18
+Steninge;59.602;17.805;8
+Stora Vika;58.956;17.786;7
+Strömma;59.708;19.000;5
+#SE;Södermanland
+Strängnäs;59.377;17.031;137
+Åkers Styckebruk;59.250;17.083;27
+Stigtomta;58.800;16.783;19
+Stallarholmen;59.367;17.200;17
+Stjärnhov;59.083;17.000;6
+#SE;Uppsala
+Storvreta;59.959;17.706;63
+#SE;Värmland
+Storfors;59.532;14.272;22
+#SE;Västerbotten
+Storvik;65.150;20.733;23
+Storuman;65.096;17.117;22
+Stensjön;64.983;21.100;7
+#SE;Västernorrland
+Stockvik;62.337;17.366;25
+Stöde;62.419;16.587;7
+#SE;Västmanland
+Strömsholm;59.527;16.243;7
+#SE;Västra Götaland
+Stenungsund;58.070;11.818;131
+Strömstad;58.939;11.171;72
+Stora Höga;58.017;11.833;28
+Stenkullen;57.795;12.317;20
+Stenstorp;58.273;13.715;18
+Stöpen;58.478;13.866;14
+Styrsö;57.616;11.786;13
+Stora Levene;58.325;12.925;8
+#SE;Örebro
+Storå;59.714;15.132;20
+Stora Mellösa;59.217;15.500;8
+#SE;Östergötland
+Sturefors;58.333;15.733;22
+Stenstorp;58.483;15.067;16
+Strömsfors;58.680;16.330;5
+#SI;Ljubljana
+Stanežiče;46.117;14.433;7
+#SI;Municipality of Bohinj
+Stara Fužina;46.288;13.893;6
+#SI;Municipality of Gornji Grad
+Nova Štifta;46.275;14.749;6
+#SI;Municipality of Ivančna Gorica
+Šentvid pri Stični;45.950;14.843;10
+Stična;45.961;14.810;8
+#SI;Municipality of Loška Dolina
+Stari Trg pri Ložu;45.715;14.471;9
+#SI;Municipality of Markovci
+Stojnci;46.381;15.983;9
+#SI;Municipality of Naklo
+Strahinj;46.283;14.317;8
+#SI;Municipality of Piran
+Strunjan;45.525;13.606;6
+#SI;Municipality of Starše
+Starše;46.466;15.767;8
+#SI;Municipality of Straža
+Straža;45.781;15.076;20
+#SI;Municipality of Vrhnika
+Stara Vrhnika;45.974;14.281;7
+#SI;Municipality of Štore
+Štore;46.221;15.314;23
+#SI;Municipality of Žalec
+Studence;46.309;15.163;6
+#SI;Urban Municipality of Slovenj Gradec
+Stari Trg;46.500;15.067;6
+#SI;Škofja Loka
+Stara Loka;46.173;14.300;8
+#SK;Banská Bystrica Region
+Banská Štiavnica;48.449;18.910;94
+Štiavnické Bane;48.439;18.856;8
+Strelníky;48.723;19.392;8
+Staré Hory;48.839;19.115;6
+#SK;Bratislava Region
+Staré Mesto;48.150;17.090;461
+Stupava;48.275;17.032;127
+Plavecký Štvrtok;48.375;16.999;26
+Studienka;48.526;17.137;18
+#SK;Košice Region
+Strážske;48.873;21.837;42
+#SK;Nitra Region
+Štúrovo;47.795;18.718;94
+Strekov;47.904;18.417;19
+Štitáre;48.350;18.160;10
+#SK;Prešov Region
+Stropkov;49.202;21.652;98
+Štrba;49.059;20.080;36
+Spišský Štiavnik;48.994;20.359;29
+Stakčín;49.002;22.230;23
+Spišská Stará Ves;49.383;20.360;22
+Starý Smokovec;49.139;20.220;10
+Stuľany;49.143;21.404;6
+#SK;Trenčín Region
+Stará Turá;48.777;17.694;84
+Trenčianske Stankovce;48.840;17.985;34
+Streženice;49.108;18.306;11
+Na Starom Majeri;49.133;18.183;9
+Stará Myjava;48.793;17.589;8
+#SK;Trnava Region
+Šaštín-Stráže;48.637;17.145;49
+Dolný Štál;47.933;17.717;19
+Štvrtok na Ostrove;48.099;17.354;18
+Štefanov;48.679;17.201;16
+Dolná Streda;48.269;17.750;14
+#SK;Žilina Region
+Štiavnik;49.238;18.467;40
+Staškov;49.421;18.687;27
+Stará Bystrica;49.347;18.949;27
+Stráža;49.226;18.908;7
+#UA;Cherkasy
+Stebliv;49.402;31.096;34
+Stepantsi;49.704;31.297;20
+Stepanivka;50.119;32.249;10
+Staryi Kovrai;49.543;32.449;9
+Stepove;49.539;32.558;6
+Stepanky;49.317;31.983;0
+#UA;Chernihiv Oblast
+Staryi Bilous;51.492;31.212;25
+#UA;Chernivtsi
+Storozhynets;48.159;25.721;142
+Stanivtsi;48.083;26.067;29
+Stari Broskivtsi;48.239;25.747;25
+Stara Zhadova;48.200;25.517;24
+Stavchany;48.511;25.679;22
+Stalnivtsi;48.304;26.553;21
+Striletskyy Kut;48.332;25.820;21
+Staryy Vovchynets;48.005;25.933;20
+Nyzhni Stanivtsi;48.321;25.569;20
+Verkhni Stanivtsi;48.288;25.590;18
+Stavchany;48.390;26.403;17
+Stroyntsi;48.246;26.256;15
+Sterche;48.032;26.035;12
+Stara Krasnoshora;48.038;25.530;7
+Stebni;48.086;25.020;5
+#UA;Crimea
+Stare misto;44.947;34.109;500
+Staryi Krym;45.029;35.092;94
+Strogonovka;44.950;34.179;33
+Heroyiv Stalinhradu;44.939;34.055;25
+Stepnoye;45.652;33.774;15
+Stal’noye;45.708;34.562;11
+Stolbovoye;45.363;33.496;11
+Stakhanovka;45.371;33.949;9
+#UA;Dnipropetrovsk
+Stari Kodaky;48.377;35.124;16
+#UA;Donetsk
+Stare Misto;48.726;37.547;103
+Starobesheve;47.751;38.030;60
+Staryi Krym;47.161;37.488;60
+Staromykhailivka;47.993;37.586;53
+Stizhkivske;48.119;38.467;45
+Staromlynivka;47.697;36.827;34
+Styla;47.696;37.846;22
+Imeni Stepana Bandery;48.051;38.013;19
+Stepano-Krynka;47.922;38.336;10
+Starolaspa;47.561;37.986;9
+Starovarvarivka;48.680;37.227;8
+Staromaiorske;47.753;36.793;8
+Stavky;49.047;37.832;8
+Starodubivka;47.104;37.040;8
+#UA;Ivano-Frankivsk
+Stari Kuty;48.279;25.163;51
+Stari Bohorodchany;48.829;24.526;34
+Stetseva;48.526;25.574;31
+Staryi Uhryniv;48.947;24.371;10
+#UA;Kharkiv
+Staryi Saltiv;50.072;36.785;38
+Starovirivka;49.555;35.748;35
+Strilecha;50.301;36.399;21
+Staryy Merchyk;49.981;35.759;17
+Studenok;49.089;37.490;14
+Stara Vodolaha;49.788;35.834;5
+#UA;Kherson
+Stanislav;46.573;32.148;47
+Stara Zburivka;46.472;32.424;26
+Strilkove;45.896;34.883;14
+Stiyke;47.066;33.206;7
+#UA;Khmelnytskyi
+Stara Synyava;49.597;27.615;53
+Stara Ushytsya;48.594;27.075;21
+#UA;Kirovohrad
+Novyi Starodub;48.515;33.171;48
+Stepanivka;48.047;32.465;5
+#UA;Kyiv City
+Stare Misto;50.448;30.526;418
+Stara Darnytsya;50.433;30.633;259
+#UA;Kyiv Oblast
+Stavyshche;49.392;30.191;61
+Stayky;50.078;30.904;22
+Strakholissya;51.074;30.396;7
+Vinnytski Stavy;50.010;30.122;6
+Stari Bezradychi;50.165;30.575;6
+Studenyky;50.202;31.616;0
+#UA;Luhansk
+Stanytsya-Luhanska;48.662;39.484;123
+#UA;Lviv
+Stari Zboyishcha;49.881;24.050;71
+Staryi Sambir;49.440;23.001;56
+Starychi;49.980;23.558;33
+Stare Selo;49.708;24.193;21
+Staryi Dobrotvir;50.232;24.377;12
+Stara Sil;49.489;22.966;11
+Novi Strilyscha;49.516;24.404;9
+Novi Strilyshcha;49.518;24.404;8
+Stare Selo;49.224;24.359;7
+Stare Selo;49.383;23.508;7
+Strilky;49.332;22.979;0
+#UA;Mykolaiv
+Stepove;47.189;31.517;19
+Stantsiyne;47.686;32.573;15
+Stepkivka;47.891;30.906;11
+Starohorozhene;47.497;32.342;11
+Stanislavchyk;48.138;30.792;6
+Stavky;47.262;31.320;6
+Stara Bohdanivka;46.838;31.909;6
+#UA;Odesa
+Starokozache;46.336;29.989;51
+Stara Nekrasivka;45.337;28.923;30
+Stari Troyany;45.673;29.179;22
+Striukove;47.374;30.576;21
+Strumok;45.724;29.441;19
+Stepanivka;46.795;29.987;18
+Stara Tsarychanka;46.289;29.867;18
+Starosillya;46.331;29.469;16
+Stepove;46.704;30.079;15
+Stanislavka;47.728;29.253;13
+Stavrove;47.616;29.556;12
+Stara Kulna;47.695;29.315;11
+Stavkove;47.180;30.635;10
+Stari Mayaky;47.351;30.309;8
+Stari Shompoly;46.844;30.777;7
+Starosillia;46.891;30.090;6
+#UA;Poltava
+Stasi;49.746;34.570;21
+Stepne;49.566;34.807;19
+Stari Sanzhary;49.425;34.453;13
+Staryi Irzhavets;49.745;32.611;7
+Staroavramivka;49.816;33.392;6
+Stavkove;49.967;34.333;5
+Stavkove;49.978;34.320;5
+Stepanivka;49.526;32.926;5
+Storozhove;49.663;34.953;5
+#UA;Rivne Oblast
+Stepan;51.133;26.306;41
+Stare Selo;51.613;27.131;29
+Stepanhorod;51.632;26.177;19
+Stara Mykolayivka;50.221;25.768;10
+#UA;Sevastopol City
+Korabelna Storona;44.609;33.543;667
+#UA;Sumy
+Stepanivka;50.948;34.613;50
+Stare Selo;50.826;34.809;21
+#UA;Ternopil
+Stara Yahilnytsia;48.978;25.710;6
+#UA;Vinnytsia
+Stryzhavka;49.310;28.472;92
+Stanislavchyk;48.969;28.105;28
+Mala Stratiyivka;48.427;29.193;8
+Studena;48.143;28.854;0
+#UA;Volyn
+Stara Vyzhivka;51.437;24.440;51
+Staryi Chortoryisk;51.225;25.879;18
+Stobykhivka;51.373;24.982;18
+#UA;Zakarpattia
+Strabychovo;48.390;22.549;33
+Stroine;48.524;23.038;27
+Storozhnytsia;48.604;22.233;26
+Steblivka;48.090;23.424;22
+Stavne;48.993;22.699;16
+Strymba;48.042;23.922;13
+Nyzhnii Studenyi;48.701;23.364;11
+Stanovo;48.422;22.858;9
+Stebnyi;48.309;24.389;8
+Stare Davydkovo;48.456;22.634;8
+Verkhniy Studenyi;48.725;23.359;8
+Stryhalnia;48.571;23.576;5
+#UA;Zaporizhzhia
+Stepnohirsk;47.590;35.364;44
+Stepanivka Persha;46.476;35.548;12
+Starobohdanivka;47.115;35.489;10
+Stepanivka Druha;46.765;35.942;8
+Strohanivka;46.677;35.864;6
+Stepne;47.797;35.306;0
+#UA;Zhytomyr Oblast
+Staryi Liubar;49.926;27.737;17
+Stavky;50.416;29.223;12
+Stepok;50.115;29.113;7
+Stavyshche;50.400;29.527;6
+Stryieva;50.527;27.625;0
+Starosiltsi;50.408;28.993;0
+Stanyshivka;50.220;28.729;0
+#US;Alabama
+Smiths Station;32.540;-85.099;53
+Stevenson;34.869;-85.839;20
+Stewartville;33.079;-86.244;18
+Steele;33.940;-86.202;11
+Sterrett;33.449;-86.480;7
+Washington Street Courthouse Annex;34.803;-86.973;0
+#US;Alaska
+Sterling;60.537;-150.765;56
+Kodiak Station;57.766;-152.600;13
+Pilot Station;61.939;-162.875;6
+Stebbins;63.520;-162.289;6
+New Stuyahok;59.453;-157.312;5
+#US;Arizona
+Star Valley;34.255;-111.258;23
+Strawberry;34.408;-111.493;10
+Stanfield;32.883;-111.962;7
+Parker Strip;34.219;-114.198;7
+#US;Arkansas
+Stuttgart;34.500;-91.553;91
+Star City;33.943;-91.843;22
+Stamps;33.365;-93.495;16
+Stephens;33.411;-93.070;8
+College Station;34.706;-92.227;6
+Strong;33.108;-92.335;6
+#US;California
+Studio City;34.149;-118.396;340
+Stonegate;33.705;-117.740;189
+Stanford;37.424;-122.166;138
+Lemoore Station;36.263;-119.905;74
+Strawberry;37.897;-122.509;54
+Strathmore;36.146;-119.061;28
+Stallion Springs;35.089;-118.643;25
+Stratford;36.189;-119.823;13
+Point Reyes Station;38.069;-122.807;8
+Stinson Beach;37.900;-122.644;6
+#US;Colorado
+Sterling;40.626;-103.208;141
+Steamboat Springs;40.485;-106.832;124
+Stonegate;39.531;-104.804;90
+Stratmoor;38.774;-104.780;69
+Strasburg;39.738;-104.323;24
+Stratton;39.303;-102.605;7
+Stratton;38.748;-105.150;6
+#US;Connecticut
+Stafford;41.985;-72.289;120
+Stafford Springs;41.954;-72.302;50
+Stonington;41.336;-71.906;9
+#US;Delaware
+North Star;39.761;-75.719;80
+#US;District of Columbia
+Central 14th Street / WMATA Northern Bus Barn;38.945;-77.033;111
+#US;Florida
+Starke;29.944;-82.110;54
+Stock Island;24.567;-81.738;39
+Burnt Store Marina;26.765;-82.051;18
+Steinhatchee;29.671;-83.388;10
+Stacey Street;26.698;-80.124;9
+Gulf Stream;26.494;-80.055;8
+#US;Georgia
+Stone Mountain;33.808;-84.170;61
+Fort Stewart;31.872;-81.610;49
+Statham;33.965;-83.597;26
+Sterling;31.272;-81.561;25
+Statenville;30.703;-83.028;10
+Stillmore;32.442;-82.215;5
+#US;Idaho
+Star;43.692;-116.493;78
+#US;Illinois
+Streator;41.121;-88.835;132
+Steger;41.470;-87.636;95
+Stickney;41.821;-87.783;68
+Staunton;39.012;-89.791;50
+Stone Park;41.906;-87.884;49
+Steeleville;38.007;-89.658;20
+Mount Sterling;39.987;-90.763;20
+Stockton;42.350;-90.007;18
+Stillman Valley;42.107;-89.179;11
+Stonington;39.640;-89.193;9
+Stronghurst;40.747;-90.904;8
+Stewardson;39.263;-88.630;7
+Stanford;40.435;-89.218;6
+#US;Indiana
+Lake Station;41.575;-87.239;121
+Stockwell;40.286;-86.771;5
+Staunton;39.488;-87.189;5
+#US;Iowa
+Storm Lake;42.641;-95.210;109
+Story City;42.187;-93.596;34
+Stuart;41.503;-94.319;16
+State Center;42.017;-93.164;15
+Strawberry Point;42.684;-91.534;12
+Stratford;42.271;-93.927;7
+Stanwood;41.893;-91.151;7
+Stanton;40.982;-95.104;6
+#US;Kansas
+Sterling;38.210;-98.207;23
+Stockton;39.438;-99.265;13
+Stafford;37.962;-98.601;10
+#US;Kentucky
+Mount Sterling;38.056;-83.943;72
+Stanford;37.531;-84.662;37
+Stanton;37.846;-83.858;27
+Sturgis;37.547;-87.984;19
+Stearns;36.699;-84.477;14
+Stamping Ground;38.272;-84.686;7
+Strathmoor Village;38.223;-85.678;7
+#US;Louisiana
+Sterlington;32.696;-92.086;25
+Stonewall;32.282;-93.824;21
+Start;32.487;-91.859;9
+Starks;30.315;-93.662;7
+#US;Maine
+Wells Beach Station;43.324;-70.591;102
+Stockton Springs;44.490;-68.857;15
+Strong;44.808;-70.221;13
+Stonington;44.156;-68.667;12
+Steuben;44.511;-67.967;12
+Steep Falls;43.794;-70.653;11
+Stetson;44.892;-69.143;10
+New Sweden Station;46.954;-68.101;6
+Starks;44.731;-69.966;6
+Brunswick Station;43.887;-69.933;6
+#US;Maryland
+Stevensville;38.981;-76.314;68
+Penrose/Fayette Street Outreach;39.291;-76.657;25
+Reisterstown Station;39.353;-76.703;18
+Gay Street;39.301;-76.597;17
+Morgan State University;39.346;-76.582;16
+Biddle Street;39.304;-76.579;9
+Stonewood-Pentwood-Winston;39.348;-76.589;8
+#US;Massachusetts
+Suffolk Downs Station;42.390;-70.998;150
+Sterling;42.438;-71.761;74
+Stow;42.437;-71.506;60
+Stockbridge;42.288;-73.320;23
+Sturbridge;42.108;-72.079;23
+West Stockbridge;42.346;-73.366;14
+#US;Michigan
+Sturgis;41.799;-85.419;109
+Stony Point;42.497;-85.427;18
+Stony Point;41.941;-83.265;17
+Standish;43.983;-83.959;15
+Stanton;43.293;-85.081;14
+Stockbridge;42.451;-84.181;12
+Stambaugh, Iron River;46.081;-88.627;12
+Stevensville;42.014;-86.519;11
+Stephenson;45.415;-87.608;9
+Sterling;44.033;-84.023;5
+#US;Minnesota
+Stewartville;43.856;-92.489;60
+Staples;46.356;-94.792;29
+Stacy;45.398;-92.987;15
+Starbuck;45.614;-95.531;13
+Saint Stephen;45.703;-94.274;9
+Stockton;44.027;-91.770;7
+Stephen;48.450;-96.873;7
+Stewart;44.725;-94.486;6
+#US;Mississippi
+Meridian Station;32.550;-88.618;11
+Stonewall;32.132;-88.793;10
+State Line;31.436;-88.474;6
+Standing Pine;32.680;-89.454;5
+#US;Missouri
+Strafford;37.268;-93.117;24
+Steele;36.084;-89.829;21
+Stockton;37.699;-93.796;19
+Steelville;37.968;-91.355;17
+Stanberry;40.218;-94.538;12
+Stover;38.441;-92.992;11
+Sturgeon;39.234;-92.281;9
+Stewartsville;39.751;-94.497;7
+#US;Montana
+Stevensville;46.510;-114.093;19
+Stanford;47.154;-110.218;4
+#US;Nebraska
+Stanton;41.950;-97.224;15
+Stromsburg;41.114;-97.599;11
+Stuart;42.599;-99.143;6
+Stapleton;41.480;-100.513;3
+Stockville;40.533;-100.383;0
+#US;Nevada
+Stagecoach;39.374;-119.374;19
+Stateline;38.962;-119.940;8
+Fallon Station;39.416;-118.717;7
+#US;New Hampshire
+Stratham Station;43.053;-70.895;69
+Strafford;43.327;-71.184;39
+Stratford;44.655;-71.556;10
+Stoddard;43.079;-72.115;10
+Stewartstown;45.006;-71.508;10
+Stark;44.601;-71.425;6
+#US;New Jersey
+Strathmore;40.396;-74.213;73
+Stratford;39.827;-75.015;70
+Stanhope;40.903;-74.709;34
+Whitehouse Station;40.615;-74.770;21
+Stone Harbor;39.051;-74.758;8
+Stockton;40.408;-74.978;5
+#US;New York
+Stony Brook;40.926;-73.141;137
+Stony Point;41.230;-73.987;121
+Port Jefferson Station;40.925;-73.047;78
+South Valley Stream;40.656;-73.718;60
+Stapleton;40.626;-74.078;54
+Stewart Manor;40.719;-73.688;19
+Stillwater;42.938;-73.653;17
+Steinway;40.775;-73.904;16
+Stottville;42.286;-73.739;14
+Stone Ridge;41.853;-74.139;12
+Stamford;42.407;-74.614;11
+Star Lake;44.160;-75.032;8
+Stannards;42.086;-77.922;8
+Strykersville;42.705;-78.448;6
+#US;North Carolina
+Saint Stephens;35.765;-81.273;88
+Stokesdale;36.237;-79.979;53
+Stanley;35.359;-81.097;37
+Stanfield;35.233;-80.427;15
+Stony Point;35.863;-81.047;13
+Stedman;35.014;-78.694;10
+Stoneville;36.467;-79.907;10
+Star;35.402;-79.784;9
+Stantonsburg;35.607;-77.823;8
+Iron Station;35.442;-81.156;8
+#US;North Dakota
+Stanley;48.317;-102.390;27
+Steele;46.855;-99.916;7
+Stanton;47.321;-101.382;4
+#US;Ohio
+Struthers;41.053;-80.608;104
+Sixteen Mile Stand;39.273;-84.327;29
+Strasburg;40.595;-81.527;27
+Mount Sterling;39.720;-83.265;17
+Stryker;41.504;-84.414;13
+Stony Prairie;41.345;-83.141;13
+New Straitsville;39.578;-82.238;7
+Stoutsville;39.605;-82.829;6
+#US;Oklahoma
+Stilwell;35.815;-94.629;40
+Stroud;35.749;-96.658;28
+Stigler;35.254;-95.123;28
+Stratford;34.797;-96.959;15
+Sterling;34.750;-98.172;8
+#US;Oregon
+Stayton;44.801;-122.795;80
+Stanfield;45.780;-119.217;21
+Stafford;45.381;-122.704;16
+#US;Pennsylvania
+Strawberry Mansion;39.983;-75.183;158
+East Stroudsburg;41.000;-75.181;101
+Willow Street;39.979;-76.276;76
+Steelton;40.235;-76.841;59
+Stroudsburg;40.987;-75.195;54
+Stowe;40.253;-75.677;37
+Strasburg;39.983;-76.184;29
+State Line;39.725;-77.724;27
+Stonybrook;39.985;-76.642;24
+Stormstown;40.793;-78.017;24
+Stewartstown;39.754;-76.591;23
+New Stanton;40.219;-79.609;21
+Sturgeon;40.385;-80.211;17
+Laurys Station;40.723;-75.530;12
+Stiles;40.665;-75.508;11
+Light Street;41.036;-76.424;11
+Stony Creek Mills;40.346;-75.870;10
+Stoneboro;41.339;-80.105;10
+Stockertown;40.754;-75.262;9
+Strodes Mills;40.551;-77.673;8
+Star Junction;40.063;-79.764;6
+Stevens;40.216;-76.155;6
+Stouchsburg;40.380;-76.232;6
+Strattanville;41.202;-79.328;5
+Starbrick;41.840;-79.205;5
+Stockdale;40.083;-79.848;5
+#US;South Carolina
+Saint Stephen;33.404;-79.922;17
+Stateburg;33.958;-80.535;14
+Startex;34.928;-82.099;9
+#US;South Dakota
+Sturgis;44.410;-103.509;67
+#US;Tennessee
+Thompson's Station;35.802;-86.911;38
+Bean Station;36.344;-83.284;31
+#US;Texas
+Fort Stockton;30.894;-102.879;86
+Stamford;32.945;-99.803;30
+Stanton;32.129;-101.788;29
+Fifth Street;29.598;-95.551;25
+Stratford;36.336;-102.072;21
+Stinnett;35.827;-101.443;19
+Stowell;29.790;-94.383;18
+Lone Star;33.786;-95.388;16
+Stockdale;29.237;-97.960;16
+Lone Star;32.944;-94.707;15
+Sterling City;31.836;-100.985;10
+Rising Star;32.096;-98.964;8
+Strawn;32.552;-98.498;6
+Stagecoach;30.145;-95.714;6
+Stonewall;30.236;-98.664;5
+#US;Utah
+Stansbury park;40.638;-112.296;51
+Stockton;40.453;-112.361;6
+#US;Vermont
+Stowe;44.465;-72.685;43
+Starksboro;44.227;-73.057;18
+#US;Virginia
+Fairfax Station;38.801;-77.326;120
+Stuarts Draft;38.030;-79.034;92
+Strasburg;38.989;-78.359;66
+Big Stone Gap;36.882;-82.747;56
+Stafford;38.422;-77.408;43
+Stephens City;39.083;-78.218;19
+Stanley;38.575;-78.503;17
+Stuart;36.641;-80.266;14
+Stanleytown;36.744;-79.963;14
+Stanardsville;38.297;-78.440;4
+#US;Washington
+Lake Stickney;47.877;-122.262;78
+Stanwood;48.241;-122.371;68
+Steilacoom;47.170;-122.603;62
+Stevenson;45.696;-121.885;15
+Lake Marcel-Stillwater;47.693;-121.915;13
+Stimson Crossing;48.123;-122.183;9
+Startup;47.868;-121.740;7
+#US;West Virginia
+Star City;39.658;-79.986;20
+Stonewood;39.251;-80.312;18
+Stanaford;37.816;-81.152;14
+#US;Wisconsin
+Stoughton;42.917;-89.218;131
+Sturgeon Bay;44.834;-87.377;90
+Sturtevant;42.698;-87.895;70
+Kenosha Streetcar;42.587;-87.810;56
+Stanley;44.960;-90.937;36
+Stratford;44.801;-90.079;16
+Strum;44.550;-91.393;11
+Stoddard;43.662;-91.218;8
+Stockbridge;44.072;-88.299;6
+Star Prairie;45.197;-92.531;6
+Stetsonville;45.077;-90.315;5
+#US;Wyoming
+Star Valley Ranch;42.971;-110.956;15
+Story;44.575;-106.887;8
+#XK;Ferizaj
+Štrpce;42.239;21.027;69
+#XK;Gjakova
+Strellc i Epërm;42.578;20.294;61
+Strellc i Ulët;42.581;20.316;28
+#ZA;Eastern Cape
+Steynsburg;-31.296;25.823;86
+Sterkstroom;-31.557;26.554;86
+Steytlerville;-33.333;24.345;48
+Stormsrivier;-33.970;23.882;20
+#ZA;Free State
+Steynsrus;-27.953;27.564;109
+Van Stadensrus;-29.987;27.016;21
+#ZA;Limpopo
+Merry Pebble Stream;-24.766;31.219;69
+#ZA;Mpumalanga
+Kriel Power Station;-26.275;29.172;19
+Steelpoort;-24.731;30.206;13
+#ZA;North West
+Stella;-26.553;24.867;56
+#ZA;Western Cape
+Stilbaai;-34.369;21.407;80
+Stanford;-34.439;19.456;57
+Struisbaai;-34.804;20.055;53
+
+styrsky hradec;Graz;AT
+stalin;Varna;BG
+stanleystad;Kisangani;CD
+stanleyville;Kisangani;CD
+stgo;Santiago;CL
+stocarda;Stuttgart;DE
+stoccarda;Stuttgart;DE
+stoutnkarde;Stuttgart;DE
+stucarda;Stuttgart;DE
+stuggart;Stuttgart;DE
+stutgardia;Stuttgart;DE
+stutgartas;Stuttgart;DE
+stutgarte;Stuttgart;DE
+stutgarto;Stuttgart;DE
+stutqart;Stuttgart;DE
+stutagarta;Stuttgart;DE
+stwtgrt;Stuttgart;DE
+stif;Sétif;DZ
+styf;Sétif;DZ
+styp;Sétif;DZ
+stadt des ramadan;Al ‘Āshir min Ramaḑān;EG
+stadi;Helsinki;FI
+straasburch;Strasbourg;FR
+straasbuurich;Strasbourg;FR
+straatsburg;Strasbourg;FR
+strasborg;Strasbourg;FR
+strasbur;Strasbourg;FR
+strasbwrg;Strasbourg;FR
+strassborg;Strasbourg;FR
+strassbourg;Strasbourg;FR
+strassburg;Strasbourg;FR
+straszburg;Strasbourg;FR
+strazbur;Strasbourg;FR
+stra borg;Strasbourg;FR
+stra burg;Strasbourg;FR
+stroatsburg;Strasbourg;FR
+stroosburi;Strasbourg;FR
+stroossbuerg;Strasbourg;FR
+strossburg;Strasbourg;FR
+str tburg;Strasbourg;FR
+stiraspurk;Strasbourg;FR
+strasabarga;Strasbourg;FR
+strasaborga;Strasbourg;FR
+strasaburga;Strasbourg;FR
+strsbwrg;Strasbourg;FR
+stok on trehnt;Stoke-on-Trent;GB
+stok on trent;Stoke-on-Trent;GB
+stoka pie trentas;Stoke-on-Trent;GB
+stokas prie trento;Stoke-on-Trent;GB
+stoke;Stoke-on-Trent;GB
+stoouk on trent;Stoke-on-Trent;GB
+stouk na trent;Stoke-on-Trent;GB
+stouk on trent;Stoke-on-Trent;GB
+stwk awn trynt;Stoke-on-Trent;GB
+stare deli;Delhi;IN
+stetin;Szczecin;PL
+stettin;Szczecin;PL
+stsetsin;Szczecin;PL
+stacecina;Szczecin;PL
+stecina;Szczecin;PL
+stalinogorod;Katowice;PL
+stalinograd;Katowice;PL
+stalinogrod;Katowice;PL
+stjerusalem;East Jerusalem;PS
+stalingrad;Volgograd;RU
+staljingrad;Volgograd;RU
+stavropol;Tolyatti;RU
+stawropol;Tolyatti;RU
+staerletamaq;Sterlitamak;RU
+stehrlitamak;Sterlitamak;RU
+starletamaq;Sterlitamak;RU
+strlytamak;Sterlitamak;RU
+stauropoli;Stavropol;RU
+stawropol;Stavropol;RU
+stabhropala;Stavropol;RU
+stafrwbwl;Stavropol;RU
+stavaropola;Stavropol;RU
+stari oskol;Staryy Oskol;RU
+starij oskol;Staryy Oskol;RU
+stary oskol;Staryy Oskol;RU
+staryi oskol;Staryy Oskol;RU
+staryj oskol;Staryy Oskol;RU
+stolica arktiki;Murmansk;RU
+stolica zapoljar ja;Murmansk;RU
+sterkhan;Astrakhan;RU
+stalinsk;Novokuznetsk;RU
+statul kassala;Kassala;SD
+stakgol m;Stockholm;SE
+stjokolna;Stockholm;SE
+stoccholm;Stockholm;SE
+stoccolma;Stockholm;SE
+stockholbma;Stockholm;SE
+stockolm;Stockholm;SE
+stocolm;Stockholm;SE
+stokcholme;Stockholm;SE
+stokgol m;Stockholm;SE
+stokgolm;Stockholm;SE
+stokhol m;Stockholm;SE
+stokholm;Stockholm;SE
+stokkholm;Stockholm;SE
+stokkolma;Stockholm;SE
+stokol ma;Stockholm;SE
+stokolm;Stockholm;SE
+stuculma;Stockholm;SE
+stuokhuolms;Stockholm;SE
+stak hom;Stockholm;SE
+stakahoma;Stockholm;SE
+stokahoma;Stockholm;SE
+stwkhwlm;Stockholm;SE
+stwqhwlm;Stockholm;SE
+stxkholm;Stockholm;SE
+stalinabad;Dushanbe;TJ
+stambol;Istanbul;TR
+stamboul;Istanbul;TR
+stambul;Istanbul;TR
+stambu;Istanbul;TR
+stolica jumora;Odesa;UA
+stanislaopoli;Ivano-Frankivsk;UA
+stanislau;Ivano-Frankivsk;UA
+stanislav;Ivano-Frankivsk;UA
+stanislaw;Ivano-Frankivsk;UA
+stanis aw;Ivano-Frankivsk;UA
+stnyslb;Ivano-Frankivsk;UA
+stalin;Donetsk;UA
+standing peachtree;Atlanta;US
+staten ajlend;Staten Island;US
+stoktn;Stockton;US
+stokton;Stockton;US
+stakatana;Stockton;US
+stwktwn;Stockton;US
+stwqtwn;Stockton;US
+stumptown;Portland;US
+staraya bukhara;Bukhara;UZ

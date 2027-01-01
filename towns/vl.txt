@@ -1,0 +1,205 @@
+#AL;Berat County
+Vlashuk;40.854;19.902;6
+#AL;Vlorë County
+Vllahinë;40.457;19.644;0
+#BA;Srpska
+Vlasenica;44.182;18.941;45
+#BE;Flanders
+Vlamertinge;50.855;2.820;36
+Vlezenbeek;50.808;4.232;34
+Vlimmeren;51.295;4.781;31
+Vlijtingen;50.832;5.584;26
+Vlierzele;50.932;3.896;22
+Vlissegem;51.255;3.056;21
+Vliermaal;50.841;5.429;20
+Vliermaalroot;50.865;5.426;13
+Vladslo;51.046;2.916;12
+Smeerebbe-Vloerzegem;50.817;3.928;7
+#BG;Burgas
+Sveti Vlas;42.714;27.759;39
+#CZ;Central Bohemia
+Vlašim;49.706;14.899;113
+Libčice nad Vltavou;50.198;14.364;36
+Vrané nad Vltavou;49.936;14.377;27
+Lužec nad Vltavou;50.321;14.400;15
+Krásná Hora nad Vltavou;49.605;14.277;11
+Kamýk nad Vltavou;49.639;14.253;8
+Vlkaneč;49.806;15.403;6
+Vlastějovice;49.731;15.175;5
+#CZ;Moravian-Silesian Region
+Vlčnov;49.579;17.955;7
+#CZ;Olomouc Region
+Vlkoš;49.396;17.419;7
+#CZ;South Bohemian Region
+Týn nad Vltavou;49.223;14.421;83
+Hluboká nad Vltavou;49.052;14.434;57
+Boršov nad Vltavou;48.924;14.435;21
+Vlachovo Březí;49.081;13.958;17
+Albrechtice nad Vltavou;49.253;14.303;10
+Lipno nad Vltavou;48.639;14.229;5
+#CZ;South Moravian
+Vlkoš;48.990;17.164;11
+Vlasatice;48.934;16.484;8
+#CZ;Vysocina
+Vladislav;49.210;15.988;12
+#CZ;Zlín
+Vlčnov;49.010;17.582;30
+Štítná nad Vláří-Popov;49.069;17.983;25
+Vlachovice;49.124;17.940;15
+#GE;Abkhazia
+Vladimirovka;42.889;41.230;17
+#GR;Attica
+Vlycháda;38.027;23.437;15
+#GR;Ionian Islands
+Vlacháta;38.123;20.626;5
+#GR;Peloponnese
+Vlachiótis;36.861;22.708;24
+Vlachokerasiá;37.368;22.377;8
+Vlachópoulo;37.032;21.792;7
+#GR;Thessaly
+Vlachogiánni;39.742;22.088;9
+#HR;County of Osijek-Baranja
+Vladislavci;45.459;18.574;9
+#HR;Dubrovnik-Neretva
+Vlaka;42.999;17.524;3
+#MK;Berovo
+Vladimirovo;41.710;22.793;13
+#NL;Drenthe
+Vledder;52.856;6.208;18
+#NL;Friesland
+Oost-Vlieland;53.297;5.074;12
+#NL;Groningen
+Vlagtwedde;53.028;7.108;20
+#NL;Limburg
+Vlodrop;51.133;6.076;19
+#NL;North Brabant
+Vliedberg;51.690;5.190;44
+Vlokhoven;51.472;5.483;36
+Vlierden;51.445;5.758;11
+#NL;South Holland
+Vlietwijk;52.124;4.457;37
+Vlist;51.980;4.819;5
+#NL;Utrecht
+Vleuten;52.106;5.015;69
+#RO;Arad County
+Vladimirescu;46.166;21.401;105
+#RO;Arges
+Vlădești;45.150;24.917;27
+#RO;Bacău County
+Vladnic;46.445;27.138;9
+#RO;Botoșani County
+Vlădeni;47.717;26.517;50
+Vlăsineşti;47.933;26.883;34
+Vlădeni-Deal;47.523;26.873;17
+Tudor Vladimirescu;47.686;27.172;14
+Tudor Vladimirescu;47.986;26.998;8
+Aurel Vlaicu;48.001;26.911;6
+Vlădeni;47.927;26.611;6
+#RO;Brașov County
+Vlădeni;45.767;25.372;9
+#RO;Brăila County
+Tudor Vladimirescu;45.217;27.800;53
+#RO;Cluj County
+Vlaha;46.697;23.455;9
+#RO;Constanța County
+Vlahii;44.203;27.867;6
+#RO;Călărași County
+Vlad Ţepeş;44.350;27.083;26
+Tudor Vladimirescu;44.436;27.464;8
+#RO;Dâmbovița County
+Vlădeni;44.876;25.773;30
+Vlăsceni;44.585;25.599;11
+#RO;Galați County
+Tudor Vladimirescu;45.567;27.650;55
+Vlădeşti;45.850;28.083;22
+#RO;Giurgiu County
+Dărăști-Vlașca;44.294;26.011;24
+Vlad Țepeș;44.133;26.134;20
+Vlașin;44.100;25.858;6
+#RO;Gorj County
+Vlăduleni;44.889;23.237;10
+Vladimir;44.832;23.567;7
+#RO;Harghita County
+Vlăhiţa;46.345;25.527;69
+#RO;Hunedoara County
+Aurel Vlaicu;45.910;23.278;9
+#RO;Ialomița County
+Vlădeni;44.617;27.883;22
+Vlașca;44.397;27.849;20
+#RO;Iași County
+Vlădeni;47.417;27.333;45
+Tudor Vladimirescu;47.133;26.786;8
+#RO;Ilfov
+Moara Vlăsiei;44.641;26.206;41
+#RO;Mehedinți County
+Vlădaia;44.350;23.033;22
+#RO;Olt
+Vlădila;44.000;24.400;22
+Tudor Vladimirescu;43.825;24.496;8
+Vlăduleni;44.257;24.327;5
+#RO;Teleorman County
+Drăgăneşti-Vlaşca;44.101;25.598;47
+Tudor Vladimirescu;43.948;24.906;11
+#RO;Timiș County
+Victor Vlad Delamarina;45.641;21.893;29
+#RO;Vaslui County
+Alexandru Vlăhuţă;46.417;27.633;31
+#RO;Vâlcea County
+Vlădeşti;45.117;24.300;24
+Vlăduceni;45.137;24.251;6
+#RS;Central Serbia
+Vladimirci;44.615;19.785;19
+Vlasotince;42.967;22.134;0
+Vladičin Han;42.708;22.063;0
+#RS;Vojvodina
+Vladimirovac;45.031;20.866;51
+Vlajkovac;45.072;21.199;14
+#RU;Altai Krai
+Vlasikha;53.297;83.574;47
+#RU;Amur Oblast
+Vladimirovka;50.300;127.633;13
+#RU;Irkutsk Oblast
+Vladimirovka;54.174;100.309;9
+#RU;Krasnodar Krai
+Vladimirskaya;44.545;40.793;73
+#RU;Moscow Oblast
+Vlasikha;55.684;37.197;0
+#RU;Nizhny Novgorod Oblast
+Vladimirskoye;56.820;45.118;17
+#RU;Primorye
+Vladimiro-Aleksandrovskoye;42.892;133.078;54
+#RU;Saratov Oblast
+Vladimirskiy;50.647;46.266;7
+#RU;Ulyanovsk
+Imeni Vladimira Il’icha Lenina;53.564;46.980;29
+#SK;Banská Bystrica Region
+Vlkanová;48.671;19.146;13
+#SK;Košice Region
+Spišské Vlachy;48.947;20.796;33
+#SK;Nitra Region
+Vlčany;48.031;17.952;32
+#UA;Chernivtsi
+Vladychna;48.427;26.340;17
+#UA;Crimea
+Vladyslavivka;45.167;35.373;33
+Vladimirovka;45.148;33.576;13
+Vladyslavivka;45.469;34.591;11
+#UA;Kirovohrad
+Vlasivka;49.118;33.280;76
+#UA;Odesa
+Vladychen;45.564;28.608;16
+#UA;Poltava
+Vlasivka;50.166;34.318;6
+#US;Texas
+Van Vleck;29.018;-95.889;18
+
+vl gogradu;Volgograd;RU
+vlagyimir;Vladimir;RU
+vladicaucaso;Vladikavkaz;RU
+vladikaukaza;Vladikavkaz;RU
+vladiqafqaz;Vladikavkaz;RU
+vlantikavkaz;Vladikavkaz;RU
+vladik;Vladivostok;RU
+vladyvostok;Vladivostok;RU
+vlagyivosztok;Vladivostok;RU
+vladivastak;Vladivostok;RU

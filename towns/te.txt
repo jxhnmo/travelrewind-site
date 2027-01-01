@@ -1,0 +1,2908 @@
+#AL;Fier County
+Tërbuf;41.040;19.614;0
+#AL;Gjirokastër County
+Tepelenë;40.296;20.019;120
+#AM;Kotayk
+Teghenik;40.425;44.578;5
+#AM;Lori
+Teghut;41.115;44.846;8
+#AM;Syunik
+Tegh;39.558;46.481;23
+#AM;Tavush
+Teghut;40.779;44.938;15
+#AO;Cuanza Norte
+Terreiro;-8.432;15.106;0
+#AR;Buenos Aires
+Carlos Tejedor;-35.392;-62.420;67
+#AR;Chaco
+Avia Terai;-26.687;-60.728;68
+#AR;Chubut
+Telsen;-42.436;-66.943;0
+Tecka;-43.493;-70.811;0
+#AR;Cordoba
+Santiago Temple;-31.386;-63.420;24
+#AR;La Pampa
+Telén;-36.264;-65.510;15
+#AR;Santa Fe
+María Teresa;-34.012;-61.914;38
+#AR;Santiago del Estero
+Los Telares;-28.985;-63.450;20
+#AT;Lower Austria
+Ternitz;47.716;16.036;74
+Teesdorf;47.950;16.283;19
+Teufelhof;48.185;15.607;5
+#AT;Salzburg
+Scheffau am Tennengebirge;47.588;13.220;12
+St. Martin of Tennengebirge;47.465;13.378;11
+#AT;Styria
+Teufenbach;47.129;14.359;7
+Fladnitz an der Teichalm;47.285;15.478;6
+#AT;Tyrol
+Telfes im Stubai;47.167;11.367;16
+Neu-Terfens;47.315;11.635;6
+Terfens;47.324;11.644;4
+#AT;Upper Austria
+Ternberg;47.945;14.359;34
+#AU;New South Wales
+Raymond Terrace;-32.760;151.750;126
+Terrigal;-33.448;151.447;113
+Hamlyn Terrace;-33.251;151.476;62
+Telopea;-33.793;151.039;54
+Temora;-34.448;147.536;46
+Tenterfield;-29.049;152.020;41
+Tempe;-33.923;151.160;35
+Terry Hills;-33.683;151.233;31
+Terranora;-28.238;153.501;29
+Tenambit;-32.740;151.613;28
+Tea Gardens;-32.664;152.154;28
+Telarah;-32.729;151.535;23
+Teralba;-32.967;151.600;16
+Tennyson Point;-33.832;151.117;12
+Telegraph Point;-31.325;152.801;6
+#AU;Northern Territory
+Tennant Creek;-19.650;134.191;31
+Santa Teresa;-24.131;134.373;6
+#AU;Queensland
+Tewantin;-26.391;153.034;112
+Teneriffe;-27.456;153.047;51
+Telina;-23.888;151.254;21
+Petrie Terrace;-27.463;153.013;11
+Tennyson;-27.526;152.999;6
+#AU;South Australia
+Tea Tree Gully;-34.817;138.733;32
+Tennyson;-34.886;138.486;11
+Teringie;-34.914;138.702;8
+#AU;Victoria
+Templestowe;-37.754;145.149;170
+Templestowe Lower;-37.767;145.117;141
+Terang;-38.241;142.921;22
+Tecoma;-37.903;145.345;20
+Teesdale;-38.033;144.050;17
+#AU;Western Australia
+Telfer;-21.212;123.262;7
+#BA;Federation of B&H
+Tešanj;44.612;17.986;76
+Tešanjka;44.672;18.011;57
+Teočak;44.603;18.980;0
+#BA;Srpska
+Teslić;44.606;17.860;64
+Tetima;44.948;17.916;12
+#BE;Flanders
+Ternat;50.867;4.167;146
+Teralfene;50.892;4.099;45
+Testelt;51.011;4.953;31
+Terhagen;51.080;4.399;27
+Terkoest;50.898;5.276;24
+#BE;Wallonia
+Tertre;50.469;3.812;48
+Templeuve;50.644;3.280;36
+Tenneville;50.095;5.529;25
+Tellin;50.080;5.216;24
+Temploux;50.486;4.755;21
+Villers-le-Temple;50.509;5.371;14
+#BG;Dobrich
+Tervel;43.748;27.409;68
+#BG;Lovech
+Teteven;42.917;24.267;108
+#BN;Belait
+Kampung Sungai Teraban;4.584;114.181;11
+#BN;Tutong
+Telisai;4.736;114.563;133
+Telamba;4.730;114.567;133
+#BQ;Bonaire
+Dorp Tera Kora;12.137;-68.260;12
+#BR;Bahia
+Terra Nova;-12.367;-40.667;112
+Terra Nova;-12.392;-38.625;108
+Santa Terezinha;-12.772;-39.523;104
+Teodoro Sampaio;-12.304;-38.641;71
+#BR;Espírito Santo
+Laranja da Terra;-19.899;-41.057;111
+#BR;Goiás
+Terezópolis de Goias;-16.481;-49.092;79
+Santa Tereza de Goiás;-13.718;-49.016;33
+Teresina de Goiás;-13.777;-47.263;27
+Santa Terezinha de Goiás;-14.438;-49.707;0
+#BR;Mato Grosso
+Terra Nova do Norte;-10.517;-55.231;106
+Santa Terezinha;-10.471;-50.514;77
+Tesouro;-16.079;-53.553;30
+Terra Nova do Norte;-10.597;-55.117;0
+#BR;Minas Gerais
+Teixeiras;-20.651;-42.857;123
+Passa Tempo;-20.651;-44.496;85
+Pedro Teixeira;-21.706;-43.746;18
+#BR;Paraná
+Santa Tereza do Oeste;-25.053;-53.617;132
+Terra Roxa;-23.856;-50.031;109
+Teixeira Soares;-25.368;-50.461;95
+Campo do Tenente;-25.978;-49.683;71
+Nova Tebas;-24.438;-51.945;68
+#BR;Paraíba
+Teixeira;-7.223;-37.254;146
+Santa Teresinha;-7.039;-37.445;44
+Tenório;-6.942;-36.629;30
+#BR;Pará
+Terra Alta;-1.041;-47.907;104
+#BR;Pernambuco
+Santa Terezinha;-7.378;-37.480;102
+Terra Nova;-8.230;-39.376;89
+Terezinha;-9.056;-36.623;65
+#BR;Piauí
+Cocal de Telha;-4.559;-41.972;49
+Morro Cabeça no Tempo;-9.726;-43.909;45
+#BR;Rio Grande do Norte
+Tenente Ananias;-6.468;-38.179;109
+Tenente Laurentino Cruz;-6.148;-36.719;59
+#BR;Rio Grande do Sul
+Tenente Portela;-27.371;-53.758;145
+Terra de Areia;-29.585;-50.071;113
+Santa Tereza;-29.169;-51.735;15
+#BR;Rondônia
+Governador Jorge Teixeira;-10.525;-62.644;80
+Teixeirópolis;-10.918;-62.249;43
+Governador Jorge Teixeira;-10.613;-62.735;0
+#BR;Santa Catarina
+Santa Terezinha;-26.779;-50.008;81
+Santa Terezinha do Progresso;-26.619;-53.202;26
+#BR;Sergipe
+Telha;-10.208;-36.884;33
+#BR;São Paulo
+Terra Roxa;-20.789;-48.330;79
+Tejupá;-23.343;-49.376;41
+#BR;Tocantins
+Santa Tereza do Tocantins;-10.282;-47.808;25
+Santa Terezinha do Tocantins;-6.435;-47.673;0
+#BZ;Cayo District
+Teakettle Village;17.230;-88.855;20
+#CA;Alberta
+Temple;51.088;-113.947;105
+South Terwillegar;53.440;-113.579;75
+Terwillegar Towne;53.450;-113.578;66
+Terrace Heights;53.540;-113.435;23
+Terra Losa;53.534;-113.623;22
+Rio Terrace;53.508;-113.588;13
+#CA;British Columbia
+Terra Nova;49.170;-123.189;54
+Telkwa;54.697;-127.053;15
+West Lynn Terrace;49.332;-123.026;11
+#CA;New Brunswick
+Hautes-Terres;47.629;-65.093;61
+North Tetagouche;47.635;-65.759;9
+#CA;Newfoundland and Labrador
+Kenmount Terrace;47.550;-52.791;35
+Donovan Terrace;47.535;-52.855;17
+#CA;Nova Scotia
+Terence Bay;44.470;-63.722;7
+#CA;Ontario
+Temiskaming Shores;47.494;-79.715;104
+Terrace Bay;48.783;-87.100;15
+Teeswater;43.996;-81.286;10
+#CA;Quebec
+Templeton-Est;45.494;-75.588;200
+Témiscouata-sur-le-Lac;47.678;-68.877;51
+Terrasse-des-Pins;45.864;-74.066;43
+Terrasse-Vaudreuil;45.400;-73.983;20
+Témiscaming;46.721;-79.097;19
+#CH;Aargau
+Teufenthal;47.329;8.118;17
+Tegerfelden;47.558;8.289;10
+#CH;Appenzell Ausserrhoden
+Teufen;47.391;9.386;57
+#CH;Basel-Landschaft
+Tecknau;47.449;7.885;9
+Tenniken;47.437;7.811;0
+#CH;Ticino
+Tesserete;46.068;8.965;15
+#CH;Valais
+Termen;46.327;8.021;8
+#CH;Zurich
+Rüti / Dorfzentrum, Südl. Teil;47.254;8.857;36
+Fahrweid (nördl. Teil);47.414;8.415;8
+Fahrweid (nördl. Teil) / Fahrweid;47.412;8.416;7
+Fahrweid (südl. Teil);47.408;8.414;6
+#CI;Bas-Sassandra District
+Tépo;4.640;-7.451;14
+#CI;Comoé District
+Temin;5.532;-3.272;50
+#CI;Goh-Djiboua
+Téiri;6.398;-5.985;121
+#CI;Lacs District
+Tétessi;7.582;-3.706;14
+#CI;Lagunes District
+Tébikoua;5.869;-3.741;12
+#CI;Montagnes
+Nénady-Tébao;7.306;-7.376;16
+Téson;7.398;-7.422;12
+Téapleu-Cavally;7.260;-8.071;11
+#CI;Sassandra-Marahoue
+Tézié;6.388;-6.303;78
+Ténéfero;7.760;-6.595;29
+Tétia;6.416;-6.538;9
+Téra;7.467;-6.217;7
+#CI;Savanes District
+Téhékaha;10.177;-5.972;8
+#CI;Vallée du Bandama District
+Télébopri;7.772;-5.157;16
+Télébokan;7.779;-5.153;13
+Ténindéri;8.768;-5.591;10
+Tétindougou;8.529;-4.306;7
+Téréniédougou;7.991;-4.251;5
+#CI;Woroba
+Téjépé;8.462;-5.936;37
+Téguéla;7.846;-6.626;20
+Ténémasa;8.344;-7.910;19
+Tété;8.584;-6.885;6
+#CI;Yamoussoukro
+Ténikro;6.949;-5.375;14
+#CI;Zanzan District
+Téhini;9.605;-3.658;35
+Téhui;7.774;-3.239;16
+Tessodouo;9.031;-3.116;13
+Téko;8.096;-3.759;10
+Téko;7.860;-3.130;6
+#CL;Maule Region
+Teno;-34.871;-71.162;69
+#CN;Guangdong
+Weisi Science & Technology Garden;22.685;113.782;50
+#CN;Guangxi
+Tengzhou;23.380;110.934;0
+#CN;Heilongjiang
+Ji’ergele Teguoleng;44.355;84.179;0
+#CN;Inner Mongolia
+Tengke;49.011;124.725;0
+Teshage;41.561;112.568;0
+#CN;Jiangxi
+Tengtian;27.079;115.659;0
+Tengqiao;27.761;116.510;0
+#CN;Qinghai
+Tehetu;33.895;99.131;0
+#CN;Shandong
+Tengjia;37.060;122.348;0
+#CN;Sichuan
+Temuli;27.708;102.808;0
+#CN;Xinjiang
+Temeke;47.222;89.743;46
+Tekes;43.217;81.840;0
+#CN;Zhejiang
+Tengqiao;28.070;120.500;0
+#CO;Boyacá
+Tenza;5.077;-73.421;13
+#CO;Cundinamarca
+Tenjo;4.873;-74.144;39
+San Antonio del Tequendama;4.616;-74.352;10
+Tena;4.660;-74.393;7
+#CO;Huila Department
+Tello;3.067;-75.138;103
+Tesalia;2.486;-75.729;40
+Teruel;2.742;-75.567;39
+#CO;Magdalena Department
+Tenerife;9.901;-74.860;0
+#CO;Norte de Santander Department
+Teorama;8.437;-73.287;0
+#CV;Praia
+Terra Branca;14.921;-23.523;70
+#CV;Sal
+Terra Boa;16.792;-22.952;6
+#CV;Santa Cruz
+Zona Tenda;15.136;-23.540;14
+Terra Branca;15.133;-23.554;6
+#CV;São Lourenço dos Órgãos
+João Teves;15.067;-23.589;6
+#CV;Tarrafal
+Achada Tenda;15.248;-23.660;12
+#CV;Tarrafal de São Nicolau
+Telha;16.565;-24.357;6
+#CW;
+Tera Kora;12.224;-69.029;44
+#CY;Larnaka
+Tersefánou;34.854;33.547;10
+#CZ;Carlsbad Region
+Teplá;49.980;12.864;30
+Bečov nad Teplou;50.083;12.838;10
+#CZ;Central Bohemia
+Tetín;49.949;14.102;7
+#CZ;Hradec Králové Region
+Teplice nad Metují;50.593;16.170;18
+#CZ;Moravian-Silesian Region
+Těrlicko;49.753;18.489;49
+Horní Těrlicko;49.752;18.483;41
+Těškovice;49.814;18.021;8
+#CZ;Olomouc Region
+Těšetice;49.593;17.126;14
+#CZ;Pardubice Region
+Těchonín;50.065;16.618;6
+#CZ;South Bohemian Region
+Temelín;49.193;14.349;8
+#CZ;South Moravian
+Telnice;49.102;16.718;17
+Těšany;49.040;16.770;13
+Tetčice;49.169;16.405;10
+Těmice;49.002;17.265;9
+#CZ;Vysocina
+Telč;49.184;15.453;51
+#CZ;Zlín
+Tečovice;49.221;17.587;13
+Počenice-Tetětice;49.273;17.236;7
+#CZ;Ústí nad Labem Region
+Terezín;50.511;14.151;29
+Telnice;50.728;13.963;6
+#DE;Baden-Wurttemberg
+Teningen;48.130;7.812;119
+Weilheim an der Teck;48.616;9.538;96
+Dettingen unter Teck;48.617;9.450;56
+Tengen;47.821;8.661;47
+Tennenbronn;48.190;8.352;37
+Bissingen an der Teck;48.599;9.491;37
+Bad Teinach-Zavelstein;48.691;8.693;31
+#DE;Bavaria
+Teisendorf;47.849;12.819;90
+Teublitz;49.223;12.087;74
+Gmund am Tegernsee;47.751;11.738;61
+Tegernheim;49.024;12.173;44
+Tegernsee;47.712;11.758;38
+Teisnach;49.041;12.988;30
+Tettau;50.470;11.259;25
+Teuschnitz;50.398;11.382;22
+Teunz;49.483;12.383;20
+Teising;48.227;12.611;20
+Tettenweis;48.443;13.270;17
+Teugn;48.893;12.012;15
+#DE;Brandenburg
+Teltower Vorstadt;52.389;13.077;39
+Teupitz;52.130;13.620;19
+Templiner Vorstadt;52.385;13.045;13
+Tettau;51.433;13.733;9
+#DE;Lower Saxony
+Tespe;53.396;10.411;40
+#DE;Mecklenburg-Vorpommern
+Teterow;53.774;12.576;95
+Tessin;54.028;12.465;42
+Groß Teetzleben;53.645;13.228;8
+Tessenow;53.710;12.590;7
+Testorf-Steinfort;53.777;11.269;7
+Techentin;53.587;11.988;6
+Teschendorf;53.457;13.358;6
+Alt Tellin;53.845;13.244;5
+#DE;North Rhine-Westphalia
+Tecklenburg;52.219;7.815;96
+#DE;Rheinland-Pfalz
+Temmels;49.689;6.465;6
+Tellig;50.033;7.250;3
+Teschenmoschel;49.633;7.733;1
+#DE;Saxony-Anhalt
+Teutschenthal;51.450;11.800;70
+Teuchern;51.121;12.024;32
+Teicha;51.559;11.955;15
+Teuchel;51.888;12.646;10
+#DE;Schleswig-Holstein
+Tellingstedt;54.220;9.283;26
+Tetenhusen;54.350;9.499;10
+Tensfeld;54.042;10.319;8
+Tensbüttel-Röst;54.100;9.233;7
+Tetenbüll;54.352;8.828;7
+Techelsdorf;54.214;10.047;2
+#DE;State of Berlin
+Tempelhof;52.467;13.400;618
+Tegel;52.576;13.294;368
+#DE;Thuringia
+Teichwolframsdorf;50.721;12.247;27
+Teistungen;51.467;10.267;26
+Bad Tennstedt;51.154;10.839;25
+Tegau;50.650;11.867;4
+Teichwitz;50.750;12.083;1
+#DK;Capital Region
+Tejn;55.247;14.841;8
+#DO;Hermanas Mirabal
+Tenares;19.374;-70.351;74
+#DO;Samaná
+Las Terrenas;19.311;-69.543;77
+#EC;El Oro
+Tendales;-3.122;-79.846;0
+#EC;Esmeraldas
+Telembí;0.808;-78.928;0
+#EC;Guayas
+Tenguel;-2.995;-79.792;0
+#EC;Loja
+San Pablo de Tenta;-3.598;-79.288;0
+#EC;Tungurahua Province
+Emilio María Terán;-1.223;-78.513;0
+#EE;Saare
+Tehumardi;58.180;22.246;0
+#ER;Gash-Barka
+Teseney;15.110;36.657;38
+#ES;Andalusia
+Teba;36.984;-4.919;43
+Terque;36.984;-2.597;4
+#ES;Aragon
+Terrer;41.328;-1.713;5
+Terriente;40.297;-1.504;2
+#ES;Canary Islands
+Teror;28.061;-15.549;124
+Santiago del Teide;28.294;-16.816;120
+Tegueste;28.522;-16.341;107
+Costa Teguise;28.998;-13.499;76
+Tejeda;27.995;-15.615;23
+#ES;Castille and León
+Terradillos;40.838;-5.542;32
+Camarzana de Tera;41.995;-6.027;10
+Cimanes del Tejar;42.618;-5.805;9
+Santibáñez de Tera;41.986;-5.923;6
+Micereces de Tera;41.989;-5.871;6
+Melgar de Tera;41.966;-6.014;5
+Calzadilla de Tera;41.979;-6.082;5
+Vega de Tera;41.998;-6.125;5
+Santa Croya de Tera;41.983;-5.977;4
+Castrillo-Tejeriego;41.703;-4.371;2
+Valdeavellano de Tera;41.942;-2.576;2
+Tenebrón;40.624;-6.354;2
+Tejado;41.589;-2.267;2
+Terradillos de Esgueva;41.819;-3.843;1
+Tejeda y Segoyuela;40.632;-6.023;1
+Villanueva de Teba;42.649;-3.163;1
+Tejada;41.952;-3.535;0
+#ES;Castille-La Mancha
+Tembleque;39.695;-3.504;22
+Terrinches;38.611;-2.842;10
+Tébar;39.500;-2.167;4
+Tendilla;40.544;-2.958;3
+Tejadillos;40.133;-1.633;2
+Terzaga;40.695;-1.904;0
+#ES;Catalonia
+la Teixonera;41.423;2.147;114
+Teià;41.498;2.322;58
+Térmens;41.717;0.767;15
+Terrades;42.310;2.839;0
+Cornellà del Terri;42.083;2.817;0
+#ES;Extremadura
+Tejeda de Tiétar;40.018;-5.870;10
+#ES;La Rioja
+Terroba;42.258;-2.444;0
+#ES;Madrid
+Tetuán de las Victorias;40.460;-3.697;1550
+#ES;Valencia
+Teulada;38.729;0.104;146
+Teresa de Cofrentes;39.106;-1.051;7
+Terrateig;38.895;-0.320;4
+#FI;Kanta-Häme
+Tervakoski;60.814;24.626;48
+#FI;Lapland
+Tervola;66.083;24.800;28
+#FI;North Savo
+Tervo;62.950;26.750;14
+#FI;Ostrobothnia
+Teeriniemi;63.097;21.696;15
+#FI;Pirkanmaa
+Tesomajärvi;61.507;23.618;14
+#FI;South Ostrobothnia
+Teuva;62.482;21.742;46
+#FI;Southwest Finland
+Teräsrautela;60.477;22.237;36
+#FR;Auvergne-Rhône-Alpes
+Le Teil;44.545;4.682;86
+Ternay;45.602;4.811;49
+Metz-Tessy;45.933;6.110;31
+Tence;45.114;4.291;30
+La Terrasse;45.321;5.928;22
+Tenay;45.919;5.508;12
+Tencin;45.311;5.958;12
+Ternand;45.944;4.529;7
+La Terrasse-sur-Dorlay;45.451;4.583;7
+Têche;45.182;5.377;5
+#FR;Bourgogne-Franche-Comté
+Saint-Martin-du-Tertre;48.217;3.262;15
+Ternuay-Melay-et-Saint-Hilaire;47.786;6.633;5
+#FR;Brittany
+Telgruc-sur-Mer;48.231;-4.357;19
+Belle-Isle-en-Terre;48.545;-3.396;11
+Teillay;47.808;-1.539;9
+Rochefort-en-Terre;47.699;-2.337;7
+#FR;Centre-Val de Loire
+Terminiers;48.083;1.741;10
+#FR;Grand Est
+Terville;49.347;6.133;67
+Saint-Parres-aux-Tertres;48.298;4.118;27
+Teting-sur-Nied;49.057;6.663;12
+Tenteling;49.125;6.938;10
+Poix-Terron;49.650;4.641;8
+Téterchen;49.231;6.562;6
+Tellancourt;49.508;5.633;5
+#FR;Hauts-de-France
+Téteghem;51.019;2.445;75
+Templeuve-en-Pévèle;50.523;3.178;59
+Saint-Pol-sur-Ternoise;50.381;2.334;56
+Templemars;50.574;3.054;35
+Conchil-le-Temple;50.369;1.664;8
+Blangy-sur-Ternoise;50.422;2.169;8
+Villers-au-Tertre;50.302;3.182;7
+Ivry-le-Temple;49.229;2.031;6
+Terdeghem;50.799;2.539;6
+#FR;New Aquitaine
+Terrasson-Lavilledieu;45.130;1.301;64
+Le Teich;44.634;-1.024;52
+Sainte-Terre;44.828;-0.113;18
+Tercis-les-Bains;43.671;-1.111;12
+Tercé;46.517;0.564;11
+Le Temple-sur-Lot;44.379;0.525;10
+Tesson;45.633;-0.653;9
+Teuillac;45.093;-0.548;7
+Beauregard-de-Terrasson;45.148;1.231;7
+Le Temple;44.879;-0.991;5
+#FR;Normandy
+Tessy-sur-Vire;48.974;-1.061;15
+Le Teilleul;48.538;-0.873;14
+Tessé-la-Madeleine;48.550;-0.425;13
+Grainville-la-Teinturière;49.748;0.640;11
+Teurthéville-Hague;49.583;-1.729;8
+Juvigny-le-Tertre;48.677;-1.022;7
+Saint-Laurent-de-Terregatte;48.572;-1.259;6
+Saint-Aubin-de-Terregatte;48.576;-1.300;6
+Teurthéville-Bocage;49.592;-1.397;6
+Ouilly-le-Tesson;48.987;-0.221;5
+#FR;Occitanie
+Teyran;43.685;3.929;48
+Terssac;43.928;2.072;10
+Saint-Germain-du-Teil;44.478;3.172;9
+Labastide-du-Temple;44.085;1.195;9
+Técou;43.844;1.950;7
+Terrats;42.609;2.772;6
+#FR;Pays de la Loire
+La Tessoualle;47.005;-0.851;31
+Teloché;47.888;0.271;28
+Le Temple-de-Bretagne;47.329;-1.791;17
+Teillé;47.462;-1.278;14
+Saint-Même-le-Tenu;47.021;-1.794;11
+Tennie;48.108;-0.077;10
+#FR;Provence-Alpes-Côte d'Azur
+Tende;44.088;7.594;20
+#FR;Île-de-France
+Saint-Martin-du-Tertre;49.107;2.345;25
+Tessancourt-sur-Aubette;49.023;1.922;10
+#GB;England
+Teignmouth;50.546;-3.497;149
+Teddington;51.422;-0.331;96
+Tenterden;51.068;0.688;71
+Tetbury;51.639;-2.162;55
+Tenbury Wells;52.311;-2.596;38
+Terrington St Clement;52.758;0.297;33
+Teynham;51.330;0.805;27
+Terrington Saint John;52.705;0.274;17
+Templecombe;50.999;-2.416;16
+Tetney;53.492;-0.021;15
+Middleton in Teesdale;54.625;-2.082;9
+Tewin;51.817;-0.156;9
+Clifton upon Teme;52.252;-2.422;7
+Tetsworth;51.710;-1.006;7
+Tempsford;52.171;-0.296;6
+Temple Sowerby;54.635;-2.602;5
+Stoke upon Tern;52.850;-2.533;0
+#GB;Northern Ireland
+Templepatrick;54.683;-6.083;16
+#GB;Wales
+Tenby;51.673;-4.704;47
+Templeton;51.772;-4.738;6
+#GE;Imereti
+Terjola;42.181;42.978;49
+#GE;Kvemo Kartli
+Tetritsqaro;41.544;44.462;50
+#GH;Greater Accra
+Teshi Old Town;5.584;-0.107;1440
+#GR;Central Macedonia
+Terpní;40.916;23.481;16
+#GR;Thessaly
+Terpsithéa;39.619;22.351;20
+#GR;West Greece
+Témeni;38.237;22.125;12
+#GT;Huehuetenango
+Tectitán;15.306;-92.061;7
+#GT;San Marcos
+Ciudad Tecún Umán;14.677;-92.140;114
+Tejutla;15.123;-91.806;27
+#GT;Santa Rosa Department
+San Juan Tecuaco;14.084;-90.266;22
+#GT;Zacapa
+Teculután;14.989;-89.719;64
+#HK;
+New Territories;22.424;114.111;39841
+#HK;Central and Western
+Queen's Terrace;22.287;114.147;26
+#HK;Eastern District
+Greenwood Terrace;22.267;114.235;61
+Lok Hin Terrace;22.264;114.241;44
+#HK;Wong Tai Sin District
+Kingsford Terrace;22.340;114.211;57
+#HN;El Paraíso Department
+Texíguat;13.650;-87.022;10
+#HN;Francisco Morazán Department
+El Terrero;14.064;-87.066;11
+El Escaño de Tepale;14.750;-87.067;10
+#HN;La Paz Department
+Tepanguare;14.333;-87.750;10
+#HN;Lempira Department
+Las Tejeras;14.804;-88.595;11
+#HN;Ocotepeque Department
+Santa Teresa;14.383;-89.000;9
+#HN;Yoro Department
+Tepusteca;15.417;-86.317;16
+Teguajinal;15.367;-86.600;11
+#HR;County of Osijek-Baranja
+Tenja;45.498;18.747;63
+#HT;Artibonite
+Terre Neuve;19.599;-72.781;9
+#HU;Budapest
+Gloriett-telep;47.432;19.193;67
+Kossuth Ferenc-telep;47.406;19.176;45
+Krepuska Géza-telep;47.412;19.200;31
+Téglagyárdűlő;47.482;19.168;16
+#HU;Győr-Moson-Sopron
+Tét;47.519;17.508;41
+#HU;Hajdú-Bihar
+Téglás;47.717;21.683;63
+#HU;Heves County
+Tenk;47.650;20.350;11
+#HU;Nógrád
+Tereske;47.949;19.201;7
+#HU;Pest County
+Telki;47.548;18.828;45
+#HU;Tolna County
+Tengelic;46.529;18.711;24
+#ID;Aceh
+Gosong Telaga;2.279;97.927;0
+Terangun;4.077;97.067;0
+Terbangan;3.215;97.272;0
+Buket Teukuh;4.809;97.659;0
+Tenggulun;3.991;98.007;0
+Simpang Teritit;4.697;96.857;0
+#ID;Bali
+Tegallinggah;-8.655;115.208;24
+Tembuku;-8.452;115.385;0
+Tegalalang;-8.437;115.279;0
+Payangan Tengah;-8.436;115.167;0
+Buruan Tengah;-8.458;115.139;0
+Tembau;-8.469;115.168;0
+Banjar Tengah;-8.498;115.194;0
+Buahan Tengah;-8.495;115.150;0
+Beaung Tengah;-8.421;115.161;0
+Tengah;-8.263;115.031;0
+Banjar Metra Tengah;-8.407;115.385;0
+Banjar Tengah;-8.461;115.396;0
+Banjar Tengah;-8.494;115.404;0
+Banjar Tengah;-8.538;115.445;0
+Banjar Tengah;-8.499;115.507;0
+Banjar Wates Tengah;-8.448;115.501;0
+Banjar Tengah;-8.446;115.537;0
+Banjar Tengah;-8.475;115.537;0
+Banjar Desa Tengah;-8.440;115.563;0
+Banjar Tegalmengkeb Kaja;-8.533;115.034;0
+Banjar Tegal Belodan;-8.541;115.119;0
+Banjar Belumbang Tengah;-8.549;115.063;0
+Banjar Badung Tengah;-8.507;115.199;0
+Banjar Teguan;-8.506;115.230;0
+Banjar Tengahbelayu;-8.514;115.167;0
+Banjar Tebongkang;-8.529;115.244;0
+Riang Tengah;-8.493;115.124;0
+Banjar Tegallinggah;-8.156;115.071;0
+Banjar Tegalsari;-8.126;115.093;0
+Telaga;-8.268;114.951;0
+Tegalasih;-8.316;114.945;0
+Banjar Tegakgede;-8.394;114.775;0
+Banjar Tengah;-8.451;115.290;0
+Banjar Tegal;-8.124;115.089;0
+Banjar Tengah;-8.366;114.667;0
+#ID;Bangka–Belitung Islands
+Teritip;-1.833;105.370;0
+#ID;Banten
+Tenjolahang Timur;-6.356;105.856;0
+Tegal;-6.405;105.897;0
+Teladan;-6.522;105.825;0
+Tegalpanjang;-6.412;105.829;0
+Tegalpapak;-6.440;105.825;0
+Kuluwut Tengah;-6.414;105.885;0
+Tembol;-6.322;105.843;0
+Sukacai Tengah;-6.352;105.865;0
+Teluk;-6.372;105.825;0
+#ID;Central Java
+Tembongraja;-7.150;108.760;0
+Temanggung;-7.319;110.193;0
+Sulang Tengah;-6.806;111.381;0
+Glempang Tengah;-7.580;109.166;0
+Bantar Tengah;-7.545;109.089;0
+Tengah;-7.555;109.113;0
+Temulus;-7.218;111.422;0
+Temanjang;-7.093;111.393;0
+Tegalarum;-6.610;111.011;0
+Tegalwero;-6.798;111.168;0
+Terteg;-6.821;111.218;0
+Tegalharjo;-6.641;111.026;0
+Geneng Tengah;-6.685;111.122;0
+Krajan Tegalombo;-6.437;111.003;0
+Krajan Tengah Sendangmulyo;-6.853;111.322;0
+Terjan;-6.694;111.564;0
+Tempaling;-6.776;111.447;0
+Tempel;-6.785;111.448;0
+Tegalsari;-6.810;111.380;0
+Telgawah;-6.813;111.454;0
+Tempuran;-6.912;111.461;0
+Tempelan;-6.966;111.416;0
+Tegalgunung;-6.961;111.419;0
+Tempel;-6.977;111.496;0
+Tengger;-6.837;111.544;0
+Tegaldowo;-6.856;111.503;0
+Temperak;-6.745;111.679;0
+Telagasari;-7.306;108.833;0
+Tengger;-6.986;111.297;0
+#ID;Central Sulawesi
+Tentena;-1.756;120.648;0
+#ID;East Java
+Tempeh Tengah;-8.206;113.176;0
+Tekung;-8.174;113.280;0
+Tembayangan Barat;-6.883;115.419;0
+Gumuk Tengah;-7.639;114.005;0
+Gersikputih Tengah;-7.035;113.956;0
+Dukuh Tengah;-7.416;112.754;0
+Tegalsari;-8.165;112.576;0
+Majang Tengah;-8.197;112.721;0
+Gununganyartambak Tengah;-7.338;112.802;0
+Tenggilis Lama;-7.317;112.763;0
+Tekik Wetan;-8.225;111.957;0
+Tekikbanyuurip;-8.222;111.951;0
+Tenggur;-8.132;112.046;0
+Tegalrejo;-8.133;112.066;0
+Tenggong;-8.157;112.026;0
+Tembalang;-8.070;112.335;0
+Tegalrejo;-8.113;112.321;0
+Tempursari Wetan;-8.052;112.489;0
+Tepas;-8.098;112.394;0
+Tebon;-7.188;111.567;0
+Telumbung;-7.138;111.708;0
+Tembeling;-7.164;111.651;0
+Mayong Tengah;-7.015;112.437;0
+Kebon Tengah;-7.094;112.467;0
+Baban Tengah;-8.336;113.851;0
+Tegalsari;-8.546;114.287;0
+Tegalharjo Krajan Tengah;-8.303;114.032;0
+Tenggong;-8.154;112.133;0
+Tegalgede Kulon;-8.155;113.722;0
+Telengsari;-8.181;113.692;0
+Krajan Tekung;-8.176;113.284;0
+Tegalsari;-8.186;113.287;0
+Krajan Tengah;-8.214;113.195;0
+Sumber Tengah;-8.260;113.725;0
+Tempurejo;-8.299;113.679;0
+Pontang Tengah;-8.346;113.638;0
+Curahkalak Tengah;-7.752;114.183;0
+Trigonco Tengah;-7.751;114.218;0
+Perante Tengah;-7.759;114.220;0
+Glugur Tengah;-7.649;114.046;0
+Tebokan;-8.006;111.914;0
+Temenggungan;-8.002;111.983;0
+Tertek;-8.070;111.892;0
+Tengger;-6.795;111.712;0
+Tengger;-6.918;111.849;0
+Temayang;-6.904;111.890;0
+Temuji;-6.792;111.916;0
+Temandangjero;-6.863;111.933;0
+Tegalagung;-6.914;112.050;0
+Tempursarikrajan;-8.302;112.440;0
+Tebluru;-6.926;112.321;0
+Tenggulun;-6.934;112.336;0
+Tebuwung;-6.981;112.440;0
+Sawur Tengah;-8.302;112.782;0
+Tempursari;-8.286;112.979;0
+Krajan Tempursari;-8.291;112.974;0
+Tegalrejo;-8.329;112.951;0
+Krajan Tengah;-8.016;111.380;0
+Nambak Tengah;-8.009;111.446;0
+Krajan Tenggaran;-8.089;111.550;0
+Tegarenkrajan;-8.024;111.644;0
+Telan;-8.132;111.796;0
+Temenggungan;-8.104;111.866;0
+Tertek;-8.122;111.815;0
+Alas Tengah Krajan;-7.749;113.495;0
+Tentenan;-7.130;113.533;0
+Polagan Tengah;-7.139;113.561;0
+Temorlorong;-7.134;113.520;0
+Lembung Tengah;-7.162;113.562;0
+Tegalpakis;-8.299;113.993;0
+Daleman Tengah;-7.105;113.591;0
+Kool Tengah;-6.920;112.845;0
+Tenggun Dajah;-6.897;112.918;0
+Bragang Tengah;-6.935;112.906;0
+Terbuh;-6.958;112.906;0
+Temana;-6.889;113.045;0
+Tebanah;-6.910;113.078;0
+Karang Tengah;-6.888;113.081;0
+Tebanah;-6.921;113.204;0
+Tenggina Daya;-6.960;113.197;0
+Tetean;-6.891;113.351;0
+Tengah;-6.947;113.302;0
+Tengah;-6.941;113.285;0
+Tengah;-6.920;113.536;0
+Tengah;-6.931;113.552;0
+Telangi Satu;-6.945;113.546;0
+Ares Tengah;-6.891;113.779;0
+Bata Tengah;-6.906;113.778;0
+Tengah;-6.928;113.792;0
+Teramu;-6.928;113.903;0
+Ares Tengah;-6.973;113.919;0
+Tekay;-6.908;114.031;0
+Ares Tengah;-6.927;114.051;0
+Tengah;-6.941;114.094;0
+Ares Tengah;-6.964;114.104;0
+Ares Tengah;-6.951;114.006;0
+Sumbernangka Tengah;-6.853;115.269;0
+Duko Tengah;-6.857;115.280;0
+Tembang;-6.991;115.266;0
+Sumber Tengah;-7.041;113.535;0
+Tenggina;-7.054;113.565;0
+Tengginan;-7.104;113.629;0
+Tenggina;-6.999;113.565;0
+Telukjati;-5.775;112.609;0
+Tengah;-7.139;113.509;0
+Tengah;-6.994;113.558;0
+#ID;East Nusa Tenggara
+Terong;-8.391;123.140;0
+Tetandara;-8.853;121.658;0
+Tendaleo;-8.648;121.701;0
+Teber;-8.656;120.594;0
+Tebuk;-8.684;122.171;0
+Tebara;-9.637;119.431;0
+Teongtoda;-8.643;120.004;0
+Terang;-8.456;120.079;0
+Tetaf;-9.836;124.433;0
+Taen Tengah;-9.641;123.683;0
+Tene;-9.840;124.631;0
+#ID;Jambi
+Muara Tembesi;-1.711;103.118;0
+Muara Tebo;-1.476;102.444;0
+Pulau Temiang;-1.225;102.242;0
+#ID;Maluku
+Tehoru;-3.443;129.543;0
+Kota Ternate;0.783;127.367;0
+#ID;North Sulawesi
+Tenga;1.161;124.439;0
+#ID;Riau
+Tembilahan;-0.323;103.160;0
+Teluk Dalam;0.533;103.266;0
+Teluk Kuantan;-0.528;101.581;0
+Kota Tengah;1.087;100.555;0
+Teluk Pinang;-0.182;103.359;0
+Teluk Binjai;1.672;101.450;0
+#ID;Riau Islands
+Tebing;1.032;103.421;0
+#ID;South Kalimantan
+Telagaselaba;-2.383;115.314;0
+Telagalangsat;-2.791;115.564;0
+#ID;South Sulawesi
+Teppo;-3.707;119.670;0
+#ID;South Sumatra
+Terawas;-3.053;102.815;0
+Tebing Tinggi;-3.584;103.077;0
+#ID;West Java
+Tembong;-7.004;108.513;0
+Tegalpanjang;-7.273;107.140;0
+Tegallega;-7.046;107.222;0
+Tegalbuleud;-7.426;106.745;0
+Jampang Tengah;-7.057;106.801;0
+Ciguha Tengah;-7.111;107.055;0
+Awipari Tengah;-7.351;108.272;0
+Tegalloa;-7.277;106.636;0
+Lembur Tengah;-7.648;107.728;0
+Tegallega;-7.471;107.561;0
+Tegalastana;-7.487;107.599;0
+Tegaljaya;-7.212;106.917;0
+Tegalgede;-7.492;107.654;0
+Tegalheras;-7.279;107.066;0
+Tegalsari;-7.295;107.831;0
+Nagara Tengah;-7.193;107.884;0
+Tegalpanjang;-7.193;107.984;0
+Tegaljati;-7.195;107.930;0
+Tegallame;-7.038;107.938;0
+Burujul Tengah;-7.629;108.073;0
+Tegalgede;-7.181;108.002;0
+Tenjosari;-7.603;108.157;0
+Tejakalapa;-7.232;108.125;0
+Dusun Tengah Cihaurbeuti;-7.225;108.203;0
+Pagerageung Tengah;-7.110;108.166;0
+Cibangun Tengah;-7.359;108.266;0
+Tenjolaya;-7.716;108.447;0
+Tenjolaya;-7.324;108.492;0
+Tegalgede;-7.107;108.480;0
+#ID;West Kalimantan
+Telukpakedai;-0.265;109.121;0
+Terentang;-0.382;109.621;0
+#ID;West Nusa Tenggara
+Teta Satu;-8.569;118.803;0
+Tepas;-8.717;116.917;0
+Tepal;-8.626;117.179;0
+Teluksantong;-8.722;117.888;0
+Teruwai;-8.812;116.338;0
+Seteluk Tengah;-8.626;116.864;0
+Tetebatu;-8.553;116.420;0
+Tengah Satu;-8.418;117.131;0
+Terara Utara;-8.639;116.413;0
+Terara;-8.641;116.411;0
+Sekotong Tengah;-8.778;116.049;0
+#ID;West Papua
+Tembuni;-1.952;133.419;0
+#IE;Leinster
+Templeogue;53.295;-6.309;181
+Terenure;53.310;-6.285;77
+Termonfeckin;53.763;-6.268;16
+#IE;Munster
+Templemore;52.795;-7.834;19
+#IL;Central District
+Tel Mond;32.253;34.918;148
+Tel Yitsẖaq;32.253;34.869;11
+#IL;Jerusalem
+Naẖal Teqoa‘;31.654;35.228;39
+#IL;Northern District
+Tel Qatsir;32.705;35.618;29
+Tel ‘Adashim;32.657;35.302;13
+Tel Yosef;32.556;35.399;6
+#IL;Southern District
+Telamim;31.565;34.672;9
+Tequma;31.450;34.578;7
+Telalim;30.993;34.770;5
+#IN;Assam
+Teok;26.832;94.417;88
+Tegheria;26.129;92.219;56
+#IN;Bihar
+Telwa;26.088;86.517;103
+Telkap;24.705;84.009;45
+#IN;Jharkhand
+Telo;23.818;86.121;143
+Termi;23.770;86.062;51
+Tenu;23.726;85.846;45
+Tetra;22.871;84.759;22
+#IN;Karnataka
+Tenkanidiyūr;13.369;74.710;62
+#IN;Kerala
+Tekkumbāgam;10.123;76.417;108
+#IN;Madhya Pradesh
+Tendūkheda;23.396;79.539;144
+Tekanpur;25.994;78.283;137
+Telīya;21.684;79.375;8
+#IN;Maharashtra
+Wadgaon Tejan;20.052;76.511;25
+#IN;Manipur
+Tengnoupal;24.386;94.147;0
+#IN;Odisha
+Tensa;21.873;85.171;45
+#IN;Tamil Nadu
+Tengampudūr;8.116;77.458;145
+Tenambākkam;12.810;79.734;140
+Temanūr;8.333;77.252;127
+Terūr;8.173;77.465;76
+Ayyānūr Teppakkuttai;11.596;77.984;70
+Terku Kallikulam;8.353;77.664;60
+Tentirupperai;8.604;77.988;49
+#IN;Telangana
+Teegalpahad;18.859;79.489;127
+#IN;West Bengal
+Telihati;22.697;88.114;22
+#IR;Chaharmahal and Bakhtiari
+Teshnīz;32.074;50.800;15
+#IR;Gilan Province
+Teseyeh;37.371;49.688;17
+#IR;Kerman
+Telkheh Chār;29.284;56.644;30
+Tez̄erj;29.323;56.864;6
+#IT;Abruzzo
+Paganica-Tempera;42.357;13.471;42
+Santa Teresa;42.428;14.158;41
+Ripa Teatina;42.366;14.244;19
+Caramanico Terme;42.156;14.005;10
+Giuliano Teatino;42.312;14.281;9
+#IT;Apulia
+Santa Cesarea Terme;40.036;18.455;3
+#IT;Basilicate
+Terranova di Pollino;39.978;16.296;11
+Teana;40.126;16.153;6
+#IT;Calabria
+Terranova da Sibari;39.655;16.340;49
+Nocera Terinese;39.035;16.167;14
+Terravecchia;39.466;16.946;10
+Terreti;38.121;15.711;9
+Terranova Sappo Minulio;38.322;16.007;4
+#IT;Campania
+Teverola;40.996;14.208;122
+Casamicciola Terme;40.747;13.912;80
+Teano;41.251;14.067;52
+Telese Terme;41.218;14.527;51
+Frasso Telesino;41.157;14.528;22
+San Salvatore Telesino;41.235;14.498;22
+Teggiano-Macchiaroli;40.379;15.540;21
+Contursi Terme;40.650;15.242;19
+Santa Tecla-Castelpagano;40.674;14.918;15
+Teora;40.853;15.253;11
+Termini;40.589;14.338;7
+Tempa la Mandra;40.293;15.667;6
+#IT;Emilia-Romagna
+Castel San Pietro Terme;44.399;11.585;111
+Castrocaro Terme e Terra del Sole;44.187;11.961;56
+Monticelli Terme;44.729;10.394;43
+Riolo Terme;44.276;11.727;43
+Porretta Terme;44.163;10.974;36
+Fratta Terme;44.142;12.102;15
+Terenzo;44.610;10.090;1
+Castrocaro Terme;44.176;11.950;0
+#IT;Friuli Venezia Giulia
+Zugliano-Terenzano-Cargnacco;46.008;13.217;37
+Terzo d'Aquileia;45.800;13.342;27
+Arta Terme;46.480;13.020;14
+Teor;45.854;13.056;13
+Poggio Terzarmata;45.888;13.519;6
+#IT;Lazio
+Tor Tre Teste;41.882;12.585;114
+Testaccio;41.868;12.482;76
+Tecchiena;41.688;13.345;50
+Castiglione in Teverina;42.651;12.203;20
+Girardi-Bellavista-Terrazze;42.103;12.580;16
+Bassano in Teverina;42.464;12.308;10
+Corese Terra;42.170;12.711;7
+Scalo Teverina;42.375;12.443;6
+Tessennano;42.478;11.791;3
+Terelle;41.552;13.778;3
+#IT;Liguria
+San Terenzo;44.085;9.897;12
+Pieve di Teco;44.047;7.916;9
+Testana;44.396;9.146;7
+Tellaro;44.062;9.928;6
+Terzorio;43.852;7.898;2
+Testico;44.006;8.026;1
+#IT;Lombardy
+Darfo Boario Terme;45.892;10.189;149
+Terno d'Isola;45.685;9.531;76
+Telgate;45.628;9.849;47
+San Pellegrino Terme;45.834;9.668;38
+Sant'Omobono Terme;45.808;9.536;32
+Miradolo Terme;45.171;9.444;27
+Ternate;45.787;8.699;23
+Angolo Terme;45.892;10.150;21
+Salice Terme;44.915;9.026;17
+Teglio;46.172;10.064;12
+Vallio Terme;45.610;10.397;11
+Borgo di Terzo;45.721;9.891;10
+Godiasco Salice Terme;44.896;9.057;10
+Terraverde-Corte Palasio;45.316;9.562;7
+Terranova dei Passerini;45.215;9.662;7
+Temù;46.250;10.466;5
+Gaverina Terme;45.756;9.887;4
+#IT;Piedmont
+Villa La Tesoriera;45.078;7.638;145
+Agliano Terme;44.790;8.250;17
+Tetti Neirotti;45.053;7.541;14
+Tettorosso;44.473;7.343;9
+Terruggia;45.082;8.444;7
+Terdobbiate;45.376;8.695;5
+Terzo;44.670;8.422;4
+Ternengo;45.589;8.114;3
+#IT;Sardinia
+Tempio Pausania;40.901;9.105;127
+Terralba;39.721;8.635;96
+Teulada;38.967;8.771;33
+Santa Teresa Gallura;41.239;9.189;33
+Tertenia;39.695;9.579;30
+San Teodoro;40.774;9.669;19
+Telti;40.876;9.353;15
+Teti;40.097;9.119;7
+Tergu;40.867;8.715;4
+#IT;Sicily
+Terrasini;38.146;13.083;100
+Santa Teresa di Riva;37.946;15.367;80
+Terme;38.136;15.157;50
+Alì Terme;38.005;15.423;24
+San Teodoro;37.848;14.699;14
+#IT;The Marches
+Molini di Tenna;43.167;13.671;9
+Acquasanta Terme;42.771;13.414;6
+Monte Grimano Terme;43.868;12.471;4
+Magliano di Tenna;43.138;13.587;3
+#IT;Trentino-Alto Adige
+Levico Terme;46.012;11.304;62
+Termeno;46.342;11.242;29
+Tesero;46.292;11.509;23
+Terlano;46.532;11.247;18
+Telve;46.070;11.480;17
+Terento;46.830;11.783;11
+Castello Tesino;46.063;11.632;11
+Tesido;46.769;12.114;9
+Sant'Orsola Terme;46.109;11.302;9
+Tenna;46.016;11.264;8
+Terlago;46.097;11.045;8
+Terragnolo;45.878;11.155;7
+Teodone;46.803;11.952;7
+Tezze;45.992;11.670;7
+Caderzone Terme;46.129;10.756;6
+Tesimo;46.565;11.169;6
+Terzolas;46.361;10.926;6
+Telve di Sopra;46.071;11.472;6
+Pieve Tesino;46.068;11.611;5
+Tenno;45.919;10.832;5
+Cinte Tesino;46.057;11.614;3
+Terres;46.310;11.023;3
+#IT;Tuscany
+Monsummano Terme;43.867;10.813;129
+Chianciano Terme;43.042;11.812;62
+Terranuova Bracciolini;43.551;11.581;60
+Rapolano Terme;43.295;11.603;30
+Casciana Terme;43.527;10.618;25
+San Giuliano Terme;43.764;10.439;24
+Gambassi Terme;43.536;10.952;21
+Terontola;43.210;12.011;16
+Tegoleto;43.395;11.785;14
+Uliveto Terme;43.696;10.517;13
+Terrarossa;44.234;9.961;13
+Terricciola;43.525;10.680;10
+Terrigoli;44.027;11.145;5
+Badia Tedalda;43.709;12.184;4
+#IT;Umbria
+San Terenziano;42.867;12.473;12
+Lugnano in Teverina;42.576;12.333;10
+Penna in Teverina;42.493;12.358;9
+Testaccio;42.497;12.522;6
+#IT;Veneto
+Montegrotto Terme;45.331;11.786;103
+Tencarola;45.395;11.809;63
+Tezze;45.690;11.707;40
+Battaglia Terme;45.285;11.784;38
+Recoaro Terme;45.704;11.222;33
+Tezze;45.534;11.370;17
+Teglio Veneto;45.816;12.884;17
+Terrassa Padovana;45.244;11.903;13
+Tessera;45.502;12.326;12
+Terrossa;45.463;11.319;12
+Terrazzo;45.173;11.395;12
+Terradura;45.323;11.824;11
+Terraglione;45.484;11.897;7
+#JP;Chiba
+Tennodai;35.872;140.040;74
+#JP;Hokkaido
+Teshikaga;43.480;144.496;76
+Teshio;44.879;141.742;32
+#JP;Tokyo
+Tennōzu;35.623;139.751;17
+#JP;Tottori
+Tenman;35.376;133.365;103
+#KG;Issyk-Kul
+Tegizchil;42.565;78.421;18
+#KG;Jalal-Abad Region
+Üch-Terek;41.762;73.200;0
+#KH;Ratanakiri
+Ten Ngol;13.672;107.421;5
+#KH;Svay Rieng
+Svay Teab;11.055;105.885;0
+#KI;Gilbert Islands
+Teaoraereke Village;1.333;173.012;39
+Temaiku Village;1.363;173.162;20
+#KZ;Aktobe
+Temir;49.143;57.127;26
+Selo Temirbeka Zhurgenova;50.433;60.500;0
+#KZ;Kyzylorda
+Terenozek;45.050;64.983;97
+#KZ;Pavlodar Region
+Terengköl;53.066;76.105;89
+#KZ;Turkistan
+Temirlanovka;42.600;69.258;122
+#KZ;West Kazakhstan
+Terekti;51.222;51.957;53
+#KZ;Zhetysu Region
+Tekeli;44.868;78.728;267
+Tekeli;44.861;78.773;0
+#LB;Nabatieh
+Tebnine;33.194;35.410;50
+#LU;Esch-sur-Alzette
+Tétange;49.476;6.042;40
+#LV;Dobele Municipality
+Tērvete;56.480;23.389;33
+#MA;Drâa-Tafilalet
+Telouet;31.289;-7.238;0
+#MA;Oriental
+Tendrara;33.050;-2.000;93
+#MA;Rabat-Salé-Kénitra
+Teroual;34.675;-5.273;0
+#MD;Briceni
+Teţcani;48.181;26.976;17
+#MD;Orhei
+Teleşeu;47.267;28.703;10
+#MD;Teleneşti
+Teleneşti;47.502;28.365;66
+#ML;Gao
+Tessit;15.217;-0.300;136
+#ML;Kidal
+Tessalit;20.201;1.012;0
+#ML;Mopti
+Ténenkou;14.457;-4.917;75
+#MM;Chin State
+Tedim;23.376;93.654;135
+#MM;Yangon
+Tet Thit;16.870;95.980;10
+Yae Tein;16.478;96.094;9
+#MN;Arkhangai Province
+Teel;48.046;100.509;0
+#MN;Bulgan
+Teshig;49.947;102.661;0
+#MN;Dzabkhan
+Tegsh;48.751;96.000;0
+#MR;Assaba
+Tenaha;15.124;-10.898;8
+#MU;Pamplemousses
+Terre Rouge;-20.128;57.531;112
+Rouge Terre;-20.043;57.568;108
+#MU;Rivière du Rempart
+Roche Terre;-20.019;57.645;32
+#MX;Aguascalientes
+Tepezalá;22.223;-102.168;45
+Villa Licenciado Jesús Terán (Calvillito);21.825;-102.188;45
+Tepetates;21.957;-102.322;17
+Licenciado Jesús Terán (El Muerto);21.978;-102.064;8
+El Tepozán;22.170;-102.141;5
+#MX;Baja California
+Tecolotes;32.567;-114.983;53
+Hacienda Tecate;32.565;-116.525;19
+Ejido Tehuantepec;32.550;-115.030;9
+#MX;Baja California Sur
+El Tezal;22.904;-109.892;9
+#MX;Campeche
+Tenabo;20.040;-90.226;75
+Tepakán;20.397;-90.041;19
+Maya Tecún I;19.153;-90.506;13
+Maya Tecún II;19.165;-90.506;10
+#MX;Chiapas
+Tenango;16.967;-92.417;46
+Tecpatán;17.135;-93.310;45
+Tenango;16.905;-92.261;44
+Presidente Echeverría (Laja Tendida);16.336;-92.669;31
+Tenejapa;16.819;-92.507;20
+Texcaltic;14.790;-92.188;17
+Nueva Tenochtitlán (Rizo de Oro);16.476;-94.081;16
+Maravilla Tenejapa;16.141;-91.295;15
+Tentic;16.863;-92.682;11
+Nueva Tenochtitlán;15.194;-92.415;9
+Tectuapan;17.447;-93.160;8
+San Pedro la Tejería;16.729;-92.510;7
+Tenochtitlán;16.456;-93.362;7
+Teziutlán;15.194;-92.651;6
+Santa Cruz Tepate Abajo;17.799;-93.037;6
+Tehuacán;16.595;-93.962;5
+#MX;Chihuahua
+El Terrero;29.181;-107.387;26
+Témoris;27.277;-108.279;21
+Temósachic;28.954;-107.830;18
+Colonia Terrazas;28.237;-105.466;16
+#MX;Coahuila
+Tejabán del Esfuerzo (El Esfuerzo);25.291;-103.237;7
+Tejabán de la Rosita;25.277;-103.203;6
+#MX;Colima
+Los Tepames;19.094;-103.623;17
+Tecolapa;19.019;-103.831;9
+#MX;Durango
+Santa Catarina de Tepehuanes;25.338;-105.723;48
+Sebastián Lerdo de Tejada;23.954;-104.636;17
+La Tehua;25.712;-103.426;6
+Santa Teresa de la Uña;25.263;-103.983;6
+Tejamen;24.805;-105.138;6
+#MX;Guanajuato
+Santa Teresa;20.960;-101.317;70
+San José Temascatío;20.692;-101.260;58
+Tenería del Santuario;20.599;-100.799;47
+San Pedro Tenango;20.507;-100.633;37
+San Pedro Tenango el Nuevo;20.531;-100.672;27
+Santa Teresa;20.638;-100.858;18
+San Antonio Texas;20.986;-101.490;17
+San Nicolás Temascatío;20.725;-101.249;17
+Tejocote de Calera;20.180;-101.397;15
+Santa Teresita de Don Diego;20.880;-100.779;15
+El Tecolote;20.884;-101.925;14
+Tequisquiapan;21.081;-100.823;14
+El Tejocote (El Domingo);21.676;-100.915;13
+Las Huertas Tercera Sección;20.653;-101.393;13
+Loma Tendida;20.376;-101.311;12
+San Antonio de los Tepetates;21.045;-101.676;11
+Calzada del Tepozán;20.738;-101.882;11
+El Tejabán;20.889;-101.231;9
+Tejamanil;20.776;-101.496;9
+El Terrero;20.138;-100.575;8
+San Martín de Terreros;20.912;-101.027;7
+El Tepozán;20.335;-100.498;6
+El Tecuán;20.827;-101.866;5
+Santa Rosa Temascatío (Santa Rosa de la Cruz);20.777;-101.254;5
+Santa Teresa (La Majada);20.184;-100.960;5
+#MX;Guerrero
+Tepecoacuilco de Trujano;18.287;-99.465;63
+Tecoanapa;16.988;-99.260;43
+Tepetixtla;17.215;-100.117;36
+Santa Teresa;18.230;-99.505;27
+Tehuilotepec;18.552;-99.581;24
+Texca;17.012;-99.825;21
+Tetipac;18.648;-99.648;20
+Los Tepetates;17.060;-99.247;19
+Tenexpa;17.184;-100.671;18
+San Miguel Tecuiciapan;17.962;-99.414;16
+Tetitlán;17.159;-100.640;16
+Santa Fe Tepetlapa;18.549;-99.423;15
+El Terrero;18.128;-100.320;15
+Santa Teresa;18.341;-100.819;15
+Tepechicotlán;17.483;-99.415;15
+Tecalpulco;18.488;-99.602;14
+Tepozcuautla;17.622;-99.228;13
+Tecuexcontitlán (Tecoescontitlán);18.143;-99.578;13
+Tehuixtla;18.317;-99.933;13
+Barra de Tecoanapa;16.509;-98.732;12
+Tecolcuautla;17.787;-98.949;11
+El Terrero;17.122;-99.348;11
+El Tejocote;17.329;-98.658;10
+Tequicuilco;18.104;-99.198;10
+San Miguel Tecomatlán;18.318;-100.400;10
+Tecozajca (Tepehuaje);17.816;-98.870;10
+Temalac;18.118;-98.952;9
+San Juan Tetelcingo;17.922;-99.518;9
+Los Llanos de Temalhuacán (Los Llanos);17.866;-101.736;9
+Tecuantepec;17.001;-99.248;8
+Tenamazapa;17.216;-98.825;8
+Terrero Venado;16.941;-98.338;8
+Tepozonalco;17.603;-99.741;8
+El Terrero;16.562;-98.439;8
+Tecoanapa;17.675;-99.043;8
+Tepochica;18.302;-99.523;7
+Temaxcalapa;18.428;-99.688;7
+Tepango;16.898;-99.085;7
+San Juan Teocalcingo;18.389;-99.125;7
+Tepehuixco;17.607;-99.252;7
+Nicolás Bravo (Zanja del Teniente);16.832;-99.748;7
+Tepetlacingo;17.921;-98.763;7
+Tecruz;17.061;-99.041;7
+Tenango;16.666;-98.534;7
+El Tecorral;16.903;-99.270;7
+Tepetlapa;18.056;-99.177;6
+Tenango Tepexi;17.607;-98.635;6
+Tepetlacingo;17.563;-99.146;6
+El Tejoruco;17.240;-99.123;6
+Tecoyame de Guadalupe;17.624;-98.452;6
+Tepozonalco;17.573;-99.031;6
+Tecomate Pesquería;16.696;-99.364;6
+Tepecocatlán;17.324;-98.617;6
+Tepantitlán;16.631;-98.830;6
+Colonia Miguel Terrazas Rivera;16.887;-99.812;6
+Texcaltitla;18.581;-99.487;5
+Tenexcontitlán (El Ranchito);18.674;-99.665;5
+El Tejocote;17.273;-98.806;5
+Tecomate Nanchal;16.814;-99.507;5
+Santiago Temixco;18.485;-99.642;5
+Tepetlatipa;17.806;-99.026;5
+Teozintla;17.271;-99.146;5
+#MX;Hidalgo
+Tepatepec;20.245;-99.091;111
+Tetepango;20.103;-99.156;87
+San Juan Tepa;20.216;-99.066;59
+Tecozautla;20.534;-99.635;58
+Tezontepec;19.881;-98.819;52
+Tepepa;20.126;-98.179;48
+Tezontepec de Aldama;20.193;-99.273;47
+Santiago Tezontlale;20.162;-99.099;42
+Teltipán de Juárez;20.115;-99.202;42
+Santa Teresa;20.889;-98.383;42
+Tepojaco;19.841;-98.948;41
+Jagüey de Téllez (Estación Téllez);19.981;-98.788;33
+Tezoquipa;20.056;-99.205;31
+Tehuetlán;21.053;-98.509;30
+Colonia Teñhe;20.193;-99.178;28
+El Tephé;20.449;-99.175;27
+Santiago Tepeyahualco;19.849;-98.671;26
+Tenango de Doria;20.339;-98.227;24
+San Nicolás Tecomatlán;20.179;-99.036;24
+San Sebastián Tenochtitlán;20.280;-99.688;22
+Texcapa;21.093;-98.854;19
+Texcaltepec;20.030;-98.324;18
+Texcatepec;20.275;-99.255;17
+El Tepeyac;20.051;-98.311;16
+Tepeitic;20.241;-99.293;16
+Tecacahuaco;20.942;-98.339;14
+Tenango;20.226;-99.292;13
+Texcaco;20.840;-98.615;12
+Tepetitla;20.961;-98.384;12
+Teofani;20.321;-99.043;12
+Tepexititla;21.133;-98.448;12
+Temango;21.132;-98.691;11
+Teocalco;20.089;-99.285;11
+Tepehuacán de Guerrero;21.014;-98.841;11
+Texas;20.026;-99.196;10
+Santa María Tecajete;19.938;-98.594;10
+Texoloc;20.918;-98.253;10
+San Bartolomé Tepetates;19.741;-98.559;9
+Tezoquipa;20.032;-98.336;9
+Tecolotitla;21.007;-98.363;9
+Tepalzingo;20.142;-98.279;9
+El Tejocotal;20.140;-98.127;9
+Tenango;21.057;-98.931;9
+Tezoncualpan;19.964;-98.275;8
+Tepetitlán;20.187;-99.381;8
+San Lucas Teacalco;19.981;-99.361;8
+Tenamaxtepec;20.883;-98.362;8
+Santiago Tetlapayac;19.690;-98.333;8
+San Francisco Tecajique;20.168;-98.946;7
+Tezoantla;20.126;-98.650;7
+Tetla;20.921;-98.358;7
+Teyahuala;21.050;-98.844;6
+Tecpaco;20.930;-98.591;6
+Tecocomulco de Juárez;19.905;-98.352;6
+La Cruz de Tenango;20.283;-98.274;6
+Tepepatlaxco;19.752;-98.372;6
+Tenzabhí;20.505;-99.638;6
+Barrio Techachalco;20.163;-98.214;6
+San Antonio Tezoquipan;20.473;-99.469;5
+Tenexco II;21.065;-98.351;5
+Santa Teresa Daboxtha;20.560;-99.068;5
+Santa María Temaxcalapa;20.380;-98.199;5
+#MX;Jalisco
+San Francisco Tesistán;20.797;-103.477;624
+Tecalitlán;19.472;-103.307;124
+Tecolotlán;20.201;-104.048;92
+Tenamaxtlán;20.217;-104.164;47
+Teocuitatlán de Corona;20.092;-103.378;39
+Teuchitlán;20.685;-103.849;38
+Lomas de Tejeda;20.464;-103.407;28
+Techaluta de Montenegro;20.072;-103.551;25
+El Tecuán;21.682;-102.022;24
+Tequesquitlán;19.387;-104.519;20
+San Juan Tecomatlán;20.328;-103.101;20
+Tenayuca;21.503;-102.658;19
+Tepec;19.990;-103.642;19
+La Cuchilla (Extramuros de Tesistán);20.780;-103.462;17
+Tecomates;19.550;-104.485;17
+Temastián (La Cantera);21.977;-103.525;14
+Tepusco;21.613;-102.602;14
+Santa Teresa;20.916;-103.892;14
+Santa Cruz de la Loma (Tepetates);20.488;-103.550;13
+Tecualtitán;20.425;-103.028;13
+Telcruz;19.476;-104.125;13
+San Pedro Tesistán;20.228;-103.414;12
+Tequesquite;20.066;-105.300;12
+Tecomatlán;20.616;-102.910;10
+Teponahuasco;20.908;-103.039;9
+Santa Teresa;20.325;-103.783;8
+Tenzompa;22.372;-103.926;8
+El Tepec;21.841;-103.774;7
+Teocaltitán de Guadalupe;21.142;-102.397;7
+Teutlán;19.576;-103.913;6
+Texcalame;20.455;-104.072;6
+Tebelchia;20.861;-105.132;5
+El Tepeguaje;20.171;-103.214;5
+Tepizuac;21.625;-103.638;5
+Tepantla;20.187;-104.330;5
+#MX;Mexico City
+San Francisco Tecoxpa;19.192;-99.006;115
+Tetelco;19.217;-98.973;42
+Lomas de Tepemecatl;19.239;-99.239;14
+Tezontitla;19.209;-99.150;7
+#MX;Michoacán
+Rincón de Nicolás Romero (Cedros Tercera Manzana);19.414;-100.297;62
+Tecario;19.233;-101.545;25
+El Rincón de San Felipe (Tercera Manzana San Felipe);19.506;-100.373;19
+Salto de Tepuxtepec;19.991;-100.225;18
+Tepetongo;19.909;-100.133;14
+Teremendo de los Reyes;19.785;-101.480;14
+El Tequesquite;20.301;-102.288;12
+Tecomatán;20.114;-102.496;11
+Puentecillas (Tercera Manzana de Zirahuato);19.505;-100.405;10
+Tengüecho;19.838;-102.343;10
+San Rafael Tecario;19.212;-101.506;10
+Telonzo;19.970;-102.449;9
+Tecacho;19.845;-101.473;8
+El Tepehuaje;20.070;-102.398;8
+El Tepamal;19.241;-101.617;8
+El Terrero;19.052;-102.650;8
+Testerazo;19.246;-101.459;7
+La Tepuza;20.185;-101.925;7
+Colonia del Triunfo (La Tepacua);19.818;-100.973;6
+El Terrero;19.230;-101.524;6
+El Tejero;19.875;-100.391;6
+Temascales (El Jacal);20.054;-100.170;6
+Tendeparacua;19.893;-101.432;6
+El Tepetate;19.373;-101.583;6
+Terranova;19.777;-101.132;6
+Las Tenerías (Las Tenerías de Tepetongo);19.905;-100.124;5
+#MX;Morelos
+Tepoztlán;18.986;-99.102;141
+Tepalcingo;18.595;-98.844;121
+Tetela del Volcán;18.893;-98.730;102
+Tenextepango;18.729;-98.958;81
+Tehuixtla;18.560;-99.270;63
+Temoac;18.772;-98.778;58
+Tetecala;18.730;-99.398;49
+Tezoyuca;18.805;-99.202;46
+Telixtac;18.560;-98.776;46
+Tequesquitengo;18.611;-99.260;35
+Tetelilla;18.613;-98.771;32
+Tetecalita;18.769;-99.179;31
+Tepetzingo;18.784;-99.178;21
+Tenango;18.619;-98.752;19
+Tecajec;18.798;-98.815;17
+Temimilcingo;18.729;-99.160;16
+Tetecolala;18.922;-99.163;14
+Texcala;18.934;-98.795;14
+San Juan Texcalpan;18.936;-98.929;12
+Temilpa Viejo;18.699;-99.105;10
+Santiago Tepetlapa;18.966;-99.076;8
+Teacalco;18.617;-99.452;8
+Colonia 3 de Mayo (El Tepiolol);18.634;-99.152;7
+Temilpa Nuevo;18.712;-99.107;6
+#MX;México
+Tenancingo de Degollado;18.961;-99.594;142
+Tepetlixpa;19.029;-98.820;132
+Temascalcingo de José María Velasco;19.916;-100.004;127
+San Juan Tezompa;19.207;-98.961;118
+Puerto Escondido (Tepeolulco Puerto Escondido);19.552;-99.098;107
+San Mateo Tezoquipan Miraflores;19.223;-98.812;99
+Ejido de Tequisistlán Primero;19.603;-98.963;96
+San Francisco Tepeolulco;19.833;-99.988;70
+Tecamachalco;19.360;-98.958;68
+San Juan Tehuixtitlán;19.055;-98.770;67
+Tequisistlán;19.596;-98.939;65
+Temascalapa;19.828;-98.901;63
+Tepetlaoxtoc de Hidalgo;19.573;-98.819;61
+Tenango del Aire;19.158;-98.857;59
+San Miguel Tenochtitlán;19.760;-99.922;58
+San Luis Tecuautitlán;19.765;-98.887;57
+Temamatla;19.203;-98.870;56
+San Pablo Tecalco;19.672;-98.958;53
+Tequexquináhuac;19.478;-98.824;53
+Techuchulco de Allende;19.113;-99.525;47
+San Mateo Texcalyacac;19.132;-99.503;46
+San Mateo Texcalyacac;19.167;-99.467;40
+San Felipe Teotitlán;19.803;-98.702;40
+Santiago Tepatlaxco;19.476;-99.344;39
+San Juan Tepecoculco;18.983;-98.787;38
+La Purificación Tepetitla;19.523;-98.815;38
+Manzana Tercera de Santa Cruz Tepexpan;19.569;-99.704;38
+San Francisco Tenopalco;19.713;-99.117;34
+Temoaya;19.470;-99.594;33
+Lomas de Tenopalco;19.703;-99.112;33
+San Miguel Tecomatlán;18.978;-99.529;32
+Tecaxic;19.323;-99.715;32
+San Francisco Tepexoxuca;19.060;-99.548;32
+Tecoac (Santa María Nativitas);19.789;-99.853;32
+San Juan Teacalco;19.804;-98.853;30
+San Mateo Tecalco;19.053;-98.796;29
+San Pedro Tepetitlán;19.628;-98.889;28
+Santa María Tecuanulco;19.503;-98.763;28
+Tejalpa;19.250;-99.764;27
+Texcaltitlán;18.930;-99.939;26
+Unidad Habitacional Santa Teresa;19.216;-99.552;26
+San José Tejamanil;19.431;-99.359;26
+Temascaltepec de González;19.043;-100.041;25
+Tepetzingo;18.938;-99.612;25
+Colonia Emiliano Zapata Ejido de Tenancingo;18.954;-99.559;25
+Santiago Tepopula;19.143;-98.857;24
+San José Tenería (Tenería);18.950;-99.543;24
+Tepetitlán;19.577;-98.870;24
+Santiago Tejocotillos;19.433;-99.455;24
+San Francisco Tetetla;19.116;-99.600;23
+Techachaltitla;19.365;-98.941;20
+Colonia Tulteca Teopan;19.561;-98.844;19
+San Pedro Tejalpa;19.256;-99.792;19
+Tecomatepec;18.839;-99.703;18
+San Pedro Tenayac;19.047;-100.177;18
+Tepalcatepec;18.936;-99.599;18
+San Pablo Tejalpa;18.867;-99.591;18
+San Andrés Tepetitlán;18.898;-99.920;18
+Sebastián Lerdo de Tejada;19.390;-99.725;17
+Santiago Tepetitlán;19.638;-98.818;16
+Tepoxtepec;18.963;-99.556;15
+Tercera Manzana de Zaragoza;19.896;-99.753;15
+Texcapilla;18.945;-99.895;15
+San Miguel Tecpan;19.532;-99.399;15
+Ejido del Tejocote;19.485;-99.278;15
+El Tepetatal;19.346;-99.771;15
+San Lucas Texcaltitlán;19.298;-100.170;14
+Tenería;18.973;-100.093;14
+La Magdalena Tenexpan;19.463;-99.589;13
+Barrio la Tenería;19.694;-99.792;13
+El Terrero;18.790;-99.645;13
+San Vicente (Calpulalpan Tercera Manzana);20.037;-99.642;12
+Tenjay;19.807;-99.553;11
+Ampliación Tezoyuca;19.583;-98.925;11
+Techichili;19.171;-99.422;11
+San Martín Tequesquipan (Tequesquipan);19.058;-99.947;10
+Barrio Tepetitlán Emilio Portes Gil;19.653;-99.887;10
+San Marcos Tecomaxusco;18.982;-98.760;10
+Ejido de Teyahualco;19.649;-99.147;10
+San Mateo Teopancala;19.806;-98.886;10
+San Juan Tetitlán;18.973;-99.570;9
+Tecolotepec;18.979;-99.792;9
+Teupan (Piedras Negras);19.939;-99.697;9
+Potrero de Tenayac;19.042;-100.212;9
+Ejido de Tenería (El Llano);18.957;-99.566;9
+Tecolapan;20.093;-99.614;9
+San Miguel (San Miguel Tenextepec);19.264;-100.030;9
+San Lucas Tepango;19.647;-98.861;8
+Barrio Tercero;19.784;-99.661;8
+Teocotitla;19.006;-99.788;8
+El Tesoro;20.251;-99.871;8
+Santa Teresa Tiloxtoc;19.229;-100.198;8
+Santa Teresa;19.384;-100.185;7
+Ampliación el Tejocote;19.485;-99.290;7
+El Huisache (Tercera Manzana de Dexcani Alto);19.947;-99.488;7
+Barrio Santa Teresa;18.966;-99.601;7
+Joya del Tejocote;19.641;-99.350;7
+Manzana Tercera (Bodo);19.571;-99.602;7
+Lomas de Teocaltzingo (Loma de Tecalzingo);19.005;-99.384;6
+Techmaninalli;19.140;-99.419;6
+Tepetzingo (Tepezingo);18.996;-99.411;6
+Santa Cruz del Tejocote;19.680;-100.168;6
+Texcalpa (Ex-Hacienda Texcalpa);19.261;-99.456;6
+Atla (Tecuautitlán Atla);19.749;-98.689;6
+El Telar;19.001;-99.827;6
+Barrio San José (Barrio Tecolote);19.024;-99.997;6
+Barrio la Tecla;19.762;-99.228;6
+San Juan Tetitlán;18.607;-100.198;6
+Paraje Trigo Tenco;19.675;-99.119;5
+Los Tejocotes;19.183;-99.399;5
+Terrenate;18.927;-99.594;5
+El Temblor;18.392;-100.310;5
+El Tejocote (La Loma);20.046;-100.146;5
+El Capulín Tercera Sección;19.284;-99.920;5
+Colonia Tezontla;19.671;-98.993;5
+Manzana Tercera Loma de Hidalgo;19.590;-99.655;5
+#MX;Nayarit
+Tecuala;22.398;-105.457;145
+Testerazo;21.402;-104.894;24
+Santa Teresa;22.497;-104.765;16
+Tequepexpan;21.215;-104.570;11
+Tetitlán;21.128;-104.616;10
+Tepuzhuacán;20.876;-104.519;10
+Teponahuaxtla;22.225;-105.189;6
+Tequilita;21.086;-104.799;6
+#MX;Nuevo León
+Ciudad General Terán;25.259;-99.683;63
+#MX;Oaxaca
+San Francisco Telixtlahuaca;17.296;-96.905;106
+Teotitlán de Flores Magón;18.131;-97.069;76
+Temascal;18.242;-96.403;66
+Teotitlán del Valle;17.030;-96.520;44
+Magdalena Teitipac;16.904;-96.558;43
+Magdalena Tequisistlán;16.399;-95.603;38
+Tetela;18.508;-96.458;32
+San Antonio Tepetlapa;16.543;-98.066;26
+Tepenixtlahuaca;16.292;-97.492;26
+San Juan Teitipac;16.930;-96.606;25
+Tecomaxtlahuaca;17.347;-98.032;24
+San Felipe Tejalápam;17.111;-96.854;23
+Santo Domingo Teojomulco;16.590;-97.226;21
+Santa Lucía Teotepec;16.143;-97.209;18
+Santo Domingo Tepuxtepec;16.956;-96.056;18
+San Miguel Tetepelcingo;16.398;-97.901;17
+Teposcolula;17.511;-97.488;17
+San Sebastián Teitipac;16.951;-96.614;17
+Tecomavaca;17.956;-97.023;16
+Temaxcaltepec;16.166;-97.197;15
+San Andrés Teotilalpam;17.954;-96.656;14
+Santiago Tetepec;16.322;-97.748;12
+Santos Reyes Tepejillo;17.438;-97.938;11
+Santa María Texcatitlán;17.713;-97.066;11
+San José Tenango;18.151;-96.717;11
+Santa María Tepantlali;16.998;-96.010;11
+Teutila;17.978;-96.706;10
+Villa Tejúpam de la Unión;17.663;-97.471;10
+Teococuilco de Marcos Pérez;17.352;-96.615;10
+Santa María Temaxcalapa;17.380;-96.161;10
+Cerro Tepexcuintle;18.146;-96.342;9
+Tembladera del Castillo;18.393;-96.499;9
+San Jerónimo Tecóatl;18.167;-96.913;9
+Santiago Textitlán;16.692;-97.259;8
+San Juan Teponaxtla;17.031;-97.857;8
+Tembladera de la Selva 1;18.450;-96.518;8
+Santa María Teopoxco;18.166;-96.955;8
+Tepantitlán;18.207;-96.984;7
+El Manzanito Tepantepec;16.969;-97.031;7
+San Juan Teponaxtla;17.718;-96.721;7
+San Miguel Tenango;16.267;-95.593;6
+Tejas de Morelos;16.760;-96.769;6
+Tercera Sección la Nopalera;17.022;-96.698;6
+San Juan Teita;17.097;-97.415;6
+Santa María Tepejipana;15.910;-96.528;5
+Tecuanapam;18.162;-96.961;5
+Teotongo;17.725;-97.535;5
+Santiago Tepitongo;17.302;-96.031;5
+Arroyo Venado (Sección Tercera);18.080;-96.529;5
+Santiago Teotlasco;17.446;-96.321;5
+San Andrés Tepetlapa;17.666;-98.392;5
+San Pedro y San Pablo Tequixtepec;18.061;-97.718;5
+Santiago Tenango;17.325;-97.005;4
+San Miguel Tecomatlán;17.394;-97.269;2
+Tezoatlán de Segura y Luna;17.654;-97.811;0
+Santiago Texcalcingo;18.209;-96.969;0
+San Lorenzo Texmelúcan;16.585;-97.199;0
+#MX;Puebla
+San Juan Tepulco;19.117;-97.988;82
+Tenango de las Flores;20.206;-97.988;73
+La Magdalena Tetela Morelos;19.049;-97.941;64
+Teotlaltzingo;19.231;-98.501;62
+San Gabriel Tetzoyocán;18.757;-97.703;61
+Teontepec;18.492;-97.530;56
+Tehuitzingo;18.332;-98.276;55
+Tecali;18.901;-97.971;52
+Tepexi;18.581;-97.926;49
+San Luis Tehuiloyocan;19.039;-98.337;49
+Santiago Tenango;19.003;-97.644;49
+Tepeojuma;18.725;-98.446;48
+Teteles de Avila Castillo;19.857;-97.457;45
+San Bernabé Temoxtitla;18.997;-98.331;43
+Tetela de Ocampo;19.818;-97.807;42
+San Miguel Tenextatiloyan;19.710;-97.598;42
+San Francisco Tepeyecac;19.249;-98.438;41
+San Buenaventura Tecaltzingo;19.248;-98.461;41
+Santa María Texmelucan;19.294;-98.538;38
+Tepetzitzintla;18.472;-97.119;35
+Tepango;20.003;-97.797;35
+San Juan Tetla;19.215;-98.505;34
+Teopantlán;18.712;-98.263;30
+Tepanco;18.557;-97.561;27
+Tecomatlán;18.110;-98.313;26
+Tejupa;18.855;-98.541;25
+Telpatlán;18.484;-97.152;25
+San Sebastián Teteles;19.032;-97.790;24
+Tezonteopan de Bonilla;18.748;-98.491;23
+Temalacayuca;18.604;-97.557;23
+Temextla;19.609;-97.667;22
+Los Ángeles Tetela;18.890;-98.167;22
+Santa Cecilia Tepetitlán;19.193;-97.434;22
+Tecuanipan;19.013;-98.398;22
+Tecpantzacoalco;18.477;-97.039;22
+San Antonio Tecolco;18.852;-97.778;20
+Tepetzingo;18.422;-97.338;20
+Tezhuatepec;19.812;-97.463;18
+Texcalapa de Juárez;18.065;-97.989;18
+Tepazolco;18.700;-97.696;16
+Tepexco;18.642;-98.691;16
+Teacalco de Dorantes (San José Teacalco);18.804;-98.507;15
+Teotlalco;18.469;-98.778;15
+Tepetzitzintla;18.687;-98.073;15
+San Miguel Tecuitlapa;19.121;-97.547;14
+Santa María Guadalupe Tecola;18.906;-98.196;14
+Tepeyehualco de Hidalgo;19.489;-97.493;14
+Tecuanipa;18.881;-98.619;14
+Álamos Tepetitlán;19.196;-97.439;14
+Tepeteno de Iturbide;19.796;-97.497;14
+Tepapayeca;18.670;-98.529;13
+Texcala;18.397;-97.445;13
+Tepetitán Reyeshogpan de Hidalgo;20.084;-97.494;13
+Teloxtoc;18.379;-97.580;13
+Tecoltepec;18.325;-97.079;13
+San Miguel Tenango;19.909;-97.935;13
+San Pedro Temamatla;18.926;-97.512;13
+Techachalco;18.954;-97.470;12
+San Pedro Tetitlán;18.260;-97.323;12
+Tepexco;20.029;-97.958;12
+Santa Cruz Texmalaquilla;18.943;-97.287;12
+Tepetlacolco;18.641;-97.693;12
+Buenavista Tetela;18.920;-98.176;12
+Tepetzintla;19.967;-97.841;12
+San Juan Tezongo;19.845;-97.364;11
+Tenampulco;20.170;-97.405;11
+Texocoyohuac;19.778;-97.590;10
+Tejaluca;18.637;-98.250;10
+Tetelcingo;18.239;-98.027;10
+San Juan Tejaluca;18.899;-98.405;10
+El Terrero;19.787;-97.948;9
+Tenantitla;19.936;-97.888;9
+Telolotla;20.213;-97.912;9
+Techachalco;19.381;-97.436;9
+San Pedro Teyuca;18.755;-98.450;9
+Los Reyes Teolco;18.739;-98.695;9
+San Juan Tepepa;18.974;-98.154;9
+Tentziantla (San Marcos);18.469;-96.821;9
+Tetipanapa;19.467;-97.536;9
+Tenepanigia (Santa Elena);19.966;-97.772;9
+Tepepan;19.833;-97.382;9
+Teopancingo;20.094;-98.070;9
+Tehuizotla;18.676;-97.858;9
+Tecalzingo;18.713;-97.672;8
+Tepetzintán;20.051;-97.517;8
+San Felipe Tenextepec;19.031;-97.875;8
+San Francisco Tepango;18.837;-98.702;8
+San Felipe Tepemaxalco;18.737;-98.631;8
+El Tecomate;20.771;-97.772;8
+San Nicolás Tenexcalco;18.481;-98.596;8
+Tezuapan (San Isidro);18.764;-97.405;8
+Tepoxcuautla;19.904;-98.004;8
+San José Texaluca;18.898;-98.132;8
+Tequimila;19.823;-97.381;8
+Texocuixpan;19.602;-97.839;8
+Tenextla;19.833;-98.011;8
+Tecoxtle;18.648;-97.630;7
+Tehuitzo;18.824;-97.438;7
+Tepetzintla de Galeana;20.280;-98.023;7
+Santiago Tetla;18.754;-98.537;7
+Tenexate;20.143;-97.358;7
+Tepetlampa;18.423;-97.058;7
+Tepejillo;18.052;-97.840;7
+Santa Catalina Tepanapa;18.892;-98.611;7
+San Diego Texmelucan;19.020;-97.453;7
+Santa Cruz Tejalpa;18.360;-98.360;7
+San Miguel Tecolacio;18.442;-98.668;7
+Tepepan;18.531;-96.906;7
+Texcal;19.590;-97.533;6
+Temaxcalapa de Gabino Barreda;18.554;-98.606;6
+Teutla;18.290;-98.948;6
+Tenangulto;20.326;-97.784;6
+Tecpantzingo;20.101;-97.467;6
+El Tepetate;20.427;-97.786;6
+Tecpatlán;20.239;-97.868;6
+Tepoxtla;18.242;-96.993;5
+San Francisco Terrerillos;19.910;-98.164;5
+Tepexoxuca;19.594;-97.752;5
+Nuevo Tenancingo;20.424;-97.925;5
+Temaxcalapa;18.759;-97.368;5
+Tezohuatepec (Tezotepec);19.810;-97.399;5
+Tehuatzingo;19.521;-97.678;5
+Tentzoncuahuigtic;19.684;-97.798;5
+Santa Ana Tecolapa;18.386;-98.651;5
+Tepeyahualco;18.814;-97.877;0
+#MX;Querétaro
+El Tejocote;20.619;-100.035;27
+San José Tepuzas;20.354;-100.375;10
+Santa Teresa;20.495;-100.302;8
+Guadalupe el Terrero;20.119;-100.148;7
+Tenasdá (Barrio de San Ildefonso);20.114;-99.968;6
+#MX;Quintana Roo
+Tepich;20.242;-88.257;28
+#MX;San Luis Potosí
+Axtla de Terrazas;21.439;-98.875;77
+Tezapotla;21.174;-98.812;29
+Temalacaco;21.414;-98.847;16
+El Tepetate;22.013;-101.242;14
+Tenexio;21.377;-98.879;12
+El Terrero Sur;22.040;-100.909;10
+El Tepetate;24.174;-101.000;9
+Tepetzintla;21.305;-98.821;9
+Temamatla;21.235;-98.762;9
+Tetitla;21.211;-98.832;8
+Texquitote Primero;21.298;-98.801;8
+Texas;21.944;-100.745;7
+Tepotzuapa Primera Sección;21.480;-98.925;7
+Santa Teresa;22.386;-101.303;6
+Tezontla;21.240;-98.697;6
+Tlacuapa (Temascal);21.420;-98.945;6
+El Tepetate;21.293;-98.748;5
+Tenextitla Dos;21.371;-98.707;5
+Santa Teresa;23.014;-100.544;5
+#MX;Sinaloa
+Teacapán;22.540;-105.738;43
+Tecualilla;22.767;-105.672;13
+Potrero de los Sánchez (Estación Techa);25.110;-107.901;12
+Terahuito;25.551;-108.321;10
+Tehueco;26.296;-108.746;9
+El Tepuche;24.943;-107.349;8
+Santa Teresita;25.770;-108.660;6
+El Tecomate de la Noria;23.667;-106.038;6
+Tepic;26.252;-108.935;5
+Tepuxta;23.412;-106.200;5
+#MX;Sonora
+Tepache;29.532;-109.531;13
+Ejido Tepeyac (Campo Dos);27.481;-110.017;5
+Tecoripa;28.624;-109.954;5
+Santa Teresa;27.548;-110.019;5
+#MX;Tabasco
+Tecolutilla;18.283;-93.334;106
+Tecominoacán;17.920;-93.563;25
+Tecoluta 2da. Sección;18.244;-93.020;17
+Tepetitán;17.820;-92.373;14
+Tequila 1ra. Sección (La Aurora);17.880;-92.723;12
+Manuel Buendía Téllez Girón;18.024;-92.972;7
+Lerdo de Tejada 2da. Sección;17.785;-92.650;6
+#MX;Tlaxcala
+Villa de El Carmen Tequexquitla;19.324;-97.653;142
+Tenancingo;19.147;-98.201;116
+San Francisco Tetlanohcan;19.260;-98.164;99
+Tetlanohcán;19.260;-98.164;98
+Tepetitla;19.265;-98.376;83
+Texcalac;19.423;-98.087;63
+San José Tetel;19.433;-98.159;59
+San José Teacalco;19.336;-98.065;54
+San Damián Texoloc;19.278;-98.285;50
+Terrenate;19.477;-97.920;50
+San Jorge Tezoquipan;19.321;-98.313;44
+Santa Apolonia Teacalco;19.242;-98.312;43
+Tetlatlahuca;19.232;-98.296;42
+Tepeyanco;19.246;-98.234;32
+Tecuexcomac;19.294;-98.347;30
+La Trinidad Tenexyecac;19.336;-98.315;29
+San Rafael Tenanyecac;19.248;-98.371;27
+Santa Cruz Tetela;19.293;-98.208;27
+San Lucas Tecopilco;19.486;-98.256;26
+San Matías Tepetomatitlán;19.354;-98.195;23
+San Francisco Temetzontla;19.350;-98.289;23
+San Rafael Tepatlaxco;19.298;-98.120;20
+San Bartolomé Tenango;19.253;-98.292;18
+La Candelaria Teotlalpan;19.333;-98.226;16
+Santiago Tepeticpac;19.335;-98.227;15
+Guadalupe Texcalac;19.438;-98.078;12
+San José Tepeyahualco;19.599;-98.269;11
+Jesús Tepactepec;19.229;-98.314;10
+San Antonio Tecoac;19.330;-98.326;9
+San Ambrosio Texantla;19.356;-98.257;9
+Tecolotla;19.339;-98.186;8
+San Francisco Tenexyecac;19.278;-98.315;8
+Ocotlán Tepatlaxco;19.301;-98.118;7
+San José Tepoxtla;19.382;-98.157;6
+Tecomaluca;19.602;-98.063;6
+#MX;Veracruz
+Tempoal de Sánchez;21.520;-98.388;125
+El Tejar;19.075;-96.161;112
+Teocelo;19.386;-96.974;100
+Texistepec;17.895;-94.817;97
+Tesechoacan;18.137;-95.658;68
+Tezonapa;18.607;-96.684;54
+Tepetzintla;21.164;-97.852;52
+Teteltzingo;19.051;-97.145;46
+Tecolutla;20.480;-97.013;46
+Castillo de Teayo;20.749;-97.630;43
+Tequila;18.730;-97.070;39
+Tetla;18.987;-97.061;28
+Tecolapan;18.571;-95.339;23
+Tecamalucan;18.761;-97.226;23
+Texcaltitán Xoteapan (Texcaltitán);18.447;-95.253;22
+Tenixtepec;19.019;-97.148;22
+Texalpan de Arriba;18.429;-95.244;21
+Tenenexpan;19.141;-96.395;21
+Camarón de Tejeda;19.022;-96.615;21
+Tepetlán;19.673;-96.797;21
+Texhuacán;18.622;-97.040;20
+San José Tenejapa;19.016;-96.843;20
+Texalpan de Abajo;18.424;-95.257;20
+Tenampa;19.249;-96.884;19
+Cecilio Terán;18.814;-97.225;19
+Tenochtitlán;19.809;-96.916;19
+Tehuipango;18.520;-97.054;19
+Temapache;21.065;-97.642;18
+Texmola;18.940;-97.244;16
+Rodríguez Tejeda;18.633;-96.415;16
+Mata Tenatito (Casco Hacienda);18.722;-96.663;15
+Tetlaxco;19.040;-97.063;15
+Teayo;20.744;-97.680;13
+Tepatlaxco;19.069;-96.845;13
+Tenantitla;20.770;-98.145;13
+San Isidro Xoteapan (San Isidro Texcaltitán);18.468;-95.238;13
+El Terrero;19.538;-96.800;12
+Santa Teresa;17.694;-95.673;11
+Texcatepec;20.585;-98.365;11
+Tecama;19.004;-96.985;11
+Tetzacual;20.773;-98.268;10
+Texin;19.366;-97.005;10
+San Lorenzo Tenochtitlán;17.755;-94.760;10
+Tetlatzinga;18.695;-97.184;10
+Cruz Tetela;18.689;-96.728;10
+Nuevo Teapa;18.075;-94.321;10
+Vicente Guerrero (Tepetates);19.611;-96.807;9
+Tecomate;21.149;-97.860;9
+Tepecuitlapa;18.489;-97.071;9
+Tecapa;20.733;-98.462;8
+Tepampa;19.141;-97.022;8
+Texacaxco;19.765;-97.262;8
+Barrio de Tetzmola;18.770;-97.153;8
+Tenejápam de Mata;18.772;-96.881;8
+Santa Teresa;18.618;-95.492;8
+Tecuanapa;18.004;-94.915;8
+Tecamilla;18.997;-96.986;8
+Tecama Calería (Sabana Larga);18.979;-96.978;8
+Nuevo Tejamanil;20.723;-97.392;8
+El Aguacate Terrero;21.418;-98.427;7
+Tepenacaxtla;18.587;-96.907;7
+Tepaxapa;18.661;-97.182;7
+Texmalaca;18.953;-97.181;7
+Tebanca;18.398;-95.013;7
+Temimilco;19.806;-97.095;7
+Tetax Sesecapan;18.444;-95.290;7
+Texcochapan de Abajo;18.417;-95.305;7
+Tepeica;18.527;-97.092;7
+Lerdo de Tejada;19.687;-97.242;7
+General A. Tejeda y su A. Graciano Sánchez;20.958;-97.706;7
+San Andrés Tenejapan;18.789;-97.094;7
+Teximalpa;20.413;-98.516;6
+Tepecoxtla;18.727;-96.833;6
+Adalberto Tejeda;17.580;-94.230;6
+Tenampa;19.612;-96.862;6
+La Palma (Tercera Manzana del Barreal);18.941;-96.984;6
+Tecomate;20.776;-97.554;6
+Tepetlampa;18.553;-96.936;6
+El Tepache;17.501;-94.821;6
+Tenixtepec;20.574;-97.191;6
+Terrero;21.457;-98.279;6
+Tepetlampa;18.520;-96.828;6
+Santa Teresita (Segunda Manzana del Barreal);18.927;-96.969;6
+Teotzacualco;18.729;-96.991;6
+San José Teacalco;19.112;-97.099;6
+Tepatlán;21.304;-98.274;6
+El Tesoro;18.209;-95.430;6
+Tecomate;20.971;-98.033;5
+Tenejapa;17.893;-94.869;5
+El Tepetate;20.581;-97.924;5
+Barrio Tercero;18.587;-96.996;5
+Tepetitlanapa;18.642;-97.013;5
+El Terrero;20.799;-97.546;5
+Mata Tejón;18.898;-96.397;5
+Tecuantepec;20.145;-97.500;5
+Tepiolulco;19.717;-97.243;5
+#MX;Yucatán
+Tekit;20.536;-89.334;98
+Tekoh;20.744;-89.474;91
+Temozon;20.804;-88.202;66
+Temax;21.151;-88.939;62
+Teabo;20.400;-89.283;61
+Tetiz;20.963;-89.934;39
+Telchac Pueblo;21.203;-89.269;35
+Texan de Palomeque;20.938;-89.833;33
+Tekanto;21.010;-89.107;31
+Tekal de Venegas;21.016;-88.947;26
+Tekom;20.602;-88.265;25
+Tepakan;21.049;-89.039;21
+Teya;21.051;-89.073;20
+Tekik de Regil;20.817;-89.561;19
+Telchac Puerto;21.341;-89.265;17
+Telchaquillo;20.646;-89.464;14
+Tesoco;20.722;-88.155;14
+San Antonio Tedzidz;20.835;-89.975;12
+Tepich Carrillo;20.878;-89.498;9
+Temozon Sur;20.687;-89.653;8
+San Antonio Tehuitz;20.900;-89.520;7
+Tekat;21.097;-89.474;6
+Teya;20.936;-89.520;6
+#MX;Zacatecas
+Tepechitlán;21.671;-103.327;46
+Teúl de González Ortega;21.464;-103.461;34
+Tetillas;23.718;-102.909;18
+Jiménez del Teul;23.254;-103.799;17
+Tepetongo;22.458;-103.152;16
+La Tesorera;22.697;-102.117;14
+Colonia Hidalgo (El Tecolote);22.330;-102.036;12
+Terminal de Providencia;24.691;-101.464;12
+El Tepozán;22.334;-101.868;9
+El Tepetate;22.393;-101.703;7
+#MY;Johor
+Kemajuan Tanah Ulu Tebrau;1.636;103.756;27
+#MY;Kedah
+Tebengau;6.046;100.331;54
+Kampung Sungai Terap;5.294;100.628;40
+Telaga Mas;6.167;100.467;34
+Kuala Teriang;6.364;99.715;30
+Kampong Wang Tepus;6.250;100.483;19
+#MY;Melaka
+Teluk Mas;2.165;102.322;100
+Kampung Tebong;2.438;102.327;27
+#MY;Pahang
+Teras;3.742;101.811;63
+Kemajuan Tanah Tembangau;3.032;102.523;46
+Kemajuan Tanah Tementi;3.271;102.608;45
+Padang Tengku;4.232;101.990;24
+Kampung Tekek;2.815;104.159;20
+#MY;Penang
+Telaga Batu;5.467;100.233;100
+Teluk Bahang;5.458;100.215;25
+#MY;Perak
+Terung;4.717;100.733;15
+#MY;Sabah
+Tenom;5.119;115.937;51
+#MY;Selangor
+Templer Bestari;3.291;101.638;63
+#MY;Terengganu
+Kampung Telaga Papan;5.763;102.639;14
+#NG;Oyo State
+Tede;8.553;3.447;0
+#NI;Boaco Department
+Teustepe;12.420;-85.798;43
+#NI;Carazo Department
+Santa Teresa;11.803;-86.163;0
+#NI;León Department
+Telica;12.522;-86.859;88
+#NI;Madriz Department
+Telpaneca;13.532;-86.287;20
+#NI;Matagalpa Department
+Terrabona;12.730;-85.965;19
+#NL;Friesland
+West-Terschelling;53.359;5.215;25
+Ternaard;53.382;5.965;13
+Terwispel;53.020;6.048;10
+Terherne;53.033;5.783;7
+#NL;Gelderland
+Terborg;51.920;6.354;44
+Terschuur;52.165;5.517;15
+Terwolde;52.283;6.100;11
+#NL;Groningen
+Ten Boer;53.276;6.694;44
+Ter Apel;52.877;7.060;39
+Ten Post;53.297;6.728;7
+Ter Apelkanaal;52.903;7.049;7
+#NL;Limburg
+Terwinselen;50.867;6.025;38
+Termaar;50.868;5.889;7
+#NL;North Brabant
+Teteringen;51.609;4.821;72
+Terheijden;51.643;4.754;59
+#NL;North Holland
+Den Texbuurt;52.360;4.891;11
+BG-terrein en omgeving;52.369;4.895;7
+#NL;South Holland
+Ter Aar;52.166;4.707;96
+Terbregge;51.953;4.515;35
+Ter Heijde;52.030;4.168;7
+#NO;Akershus
+Teigebyen;60.221;11.018;0
+#NO;Nordland
+Terråk;65.087;12.371;5
+#NO;Troms
+Tennevoll;68.747;17.806;0
+#NO;Vestland
+Tertnes;60.458;5.288;34
+#NZ;Auckland
+Te Atatu South;-36.865;174.648;172
+Te Atatu Peninsula;-36.841;174.652;152
+Te Papapa;-36.918;174.800;35
+Eden Terrace;-36.866;174.757;33
+#NZ;Bay of Plenty
+Te Puke;-37.778;176.330;105
+#NZ;Canterbury
+Temuka;-44.228;171.280;48
+Templeton;-43.550;172.467;19
+#NZ;Gisborne
+Te Hapara;-38.648;177.990;87
+Te Karaka;-38.467;177.867;5
+#NZ;Hawke's Bay Region
+Te Awanga;-39.633;176.983;8
+#NZ;Manawatu-Wanganui
+Terrace End;-40.348;175.630;67
+#NZ;Southland
+Te Anau;-45.417;167.717;29
+#NZ;Waikato Region
+Te Awamutu;-38.008;175.330;140
+Te Kuiti;-38.336;175.170;49
+Te Aroha;-37.528;175.710;47
+Te Kauwhata;-37.400;175.150;37
+Temple View;-37.821;175.226;14
+Te Puru;-37.047;175.520;8
+Te Poi;-37.883;175.833;8
+#NZ;Wellington Region
+Te Aro;-41.294;174.777;146
+Riverstone Terraces;-41.108;175.040;19
+Te Horo;-40.800;175.100;7
+#PA;Chiriquí Province
+San Juan del Tejal;8.487;-82.491;6
+El Tejar;8.432;-82.569;3
+#PA;Ngöbe-Buglé Comarca
+Tebujo;8.396;-81.726;6
+#PA;Veraguas Province
+Tebario;7.719;-80.975;2
+#PE;Cajamarca Department
+Tembladera;-7.253;-79.131;0
+#PE;Cuzco Department
+Santa Teresa;-13.132;-72.591;0
+#PF;Leeward Islands
+Tevaitoa;-16.791;-151.489;19
+#PF;Îles du Vent
+Teavaro;-17.500;-149.767;23
+Teahupoo;-17.846;-149.267;14
+#PH;Bicol Region
+Santa Teresita;13.479;123.419;23
+#PH;Cagayan Valley
+Santa Teresita;18.247;121.913;26
+#PH;Calabarzon
+Santa Teresita;13.866;120.981;28
+#PH;Central Luzon
+Santa Teresa First;14.927;120.558;49
+#PH;Ilocos
+Telbang;16.172;120.061;28
+Tebag East;15.981;120.467;28
+#PH;Mimaropa
+San Teodoro;13.438;121.020;48
+Santa Teresa;12.252;121.113;32
+#PH;Soccsksargen
+Teresita;6.414;124.708;26
+Telafas;6.630;124.973;23
+#PH;Western Visayas
+Santa Teresa;10.585;122.560;40
+#PL;Lesser Poland
+Tenczynek;50.120;19.613;34
+#PL;Lublin
+Terespol;52.075;23.616;60
+Tereszpol;50.584;22.880;12
+Telatyn;50.527;23.840;6
+#PL;Mazovia
+Teresin;52.199;20.417;25
+#PT;Beja
+São Teotónio;37.513;-8.707;49
+#PT;Braga
+Tebosa;41.483;-8.484;11
+Terras de Bouro;41.718;-8.309;0
+#PT;Castelo Branco
+Teixoso;40.314;-7.458;47
+#PT;Leiria
+Telheiro;39.711;-8.912;6
+#PT;Lisbon
+Terrugem;38.706;-9.287;47
+#PT;Porto
+Vila Nova da Telha;41.257;-8.666;60
+Vila Nova da Telha;41.072;-8.641;58
+Telões;41.311;-8.111;47
+#RO;Alba County
+Teiuş;46.200;23.683;71
+Țelna;46.159;23.501;12
+#RO;Arges
+Teiu;44.667;25.100;19
+#RO;Bacău County
+Tescani;46.512;26.656;7
+Temelia;46.290;26.875;6
+Țepoaia;46.312;27.362;6
+#RO;Bihor County
+Țețchea;47.046;22.325;8
+Telechiu;47.055;22.275;7
+#RO;Bistrița-Năsăud County
+Teaca;46.917;24.517;60
+Telciu;47.433;24.400;53
+Telcișor;47.460;24.452;13
+Viile Tecii;46.933;24.483;11
+#RO;Botoșani County
+Vorona Teodoru;47.550;26.600;80
+#RO;Brașov County
+Tunelu-Teliu;45.700;25.850;36
+Teliu;45.699;25.856;35
+#RO;Brăila County
+Țepeș Vodă;45.171;27.622;9
+#RO;Buzău County
+Gura Teghii;45.483;26.417;38
+Terca;45.525;26.538;7
+#RO;Caraș-Severin County
+Teregova;45.150;22.283;42
+Țerova;45.309;21.924;6
+#RO;Constanța County
+Techirghiol;44.050;28.600;71
+Tepeș Vodă;44.446;28.239;8
+#RO;Covasna County
+Telechia;45.860;26.046;6
+#RO;Călărași County
+Vlad Ţepeş;44.350;27.083;26
+#RO;Dolj
+Teasc;44.165;23.865;20
+Terpeziţa;44.292;23.506;20
+Tencănău;44.228;23.486;6
+Teslui;44.206;24.155;0
+#RO;Dâmbovița County
+Teiș;44.963;25.403;24
+Tețcoiu;44.682;25.438;10
+Telești;44.893;25.229;6
+#RO;Galați County
+Tecuci;45.850;27.434;412
+Ţepu;45.967;27.367;25
+Tecucelu Sec;45.982;27.329;5
+#RO;Giurgiu County
+Vlad Țepeș;44.133;26.134;20
+#RO;Gorj County
+Teleşti;45.000;23.083;28
+Tetila;45.123;23.386;9
+#RO;Hunedoara County
+Teliucu Inferior;45.717;22.883;25
+Țebea;46.161;22.721;8
+#RO;Ilfov
+Țegheș;44.382;25.874;5
+#RO;Neamț County
+Poiana Teiului;47.100;25.967;51
+Telec;46.880;25.878;21
+Tețcani;47.035;26.842;8
+#RO;Olt
+Teslui;44.517;24.367;28
+Teiș;44.350;24.133;8
+#RO;Prahova
+Telega;45.133;25.783;64
+Teșila;45.304;25.723;44
+Teişani;45.233;25.983;40
+#RO;Satu Mare County
+Terebeşti;47.683;22.717;16
+#RO;Teleorman County
+Teleormanu;43.963;25.459;12
+Tecuci;44.342;24.860;12
+#RO;Timiș County
+Teremia Mare;45.935;20.525;41
+Temerești;45.873;22.216;6
+Teremia Mică;45.958;20.498;5
+#RO;Tulcea County
+Valea Teilor;45.111;28.488;17
+Telița;45.153;28.568;7
+#RO;Vrancea
+Terchești;45.584;27.052;6
+#RO;Vâlcea County
+Tetoiu;44.750;23.917;30
+Teiușu;45.093;24.240;5
+Țepești;44.793;23.923;5
+#RS;Central Serbia
+Tekeriš;44.557;19.530;6
+Lagja e Ternovcalive;42.390;21.744;5
+#RS;Vojvodina
+Temerin;45.409;19.889;0
+#RU;Altai
+Tebeler;49.914;88.794;10
+#RU;Bashkortostan Republic
+Temyasovo;52.993;58.101;35
+Ulu-Telyak;54.916;56.983;33
+#RU;Dagestan
+Terekli-Mekteb;44.166;45.872;78
+Shamkhal-Termen;43.034;47.311;58
+Temiraul;43.253;46.825;33
+#RU;Irkutsk Oblast
+Tel’ma;52.698;103.714;46
+#RU;Kabardino-Balkariya Republic
+Terskol;43.257;42.515;18
+#RU;Karachayevo-Cherkesiya Republic
+Tereze;43.936;42.443;63
+#RU;Krasnodar Krai
+Temirgoyevskaya;45.114;40.280;86
+Ternevskaya;45.851;40.413;66
+Temizhbekskaya;45.446;40.845;61
+#RU;Krasnoyarsk Krai
+Teya;60.372;92.630;66
+#RU;Kursk Oblast
+Tëtkino;51.281;34.294;39
+#RU;Kuzbass
+Temirtau;53.138;87.454;47
+#RU;Lipetsk Oblast
+Terbuny;52.145;38.281;69
+#RU;Mordoviya Republic
+Temnikov;54.631;43.219;83
+Ten’gushevo;54.769;42.720;42
+Staraya Terizmorga;54.260;44.532;10
+#RU;Moscow
+Tekstil’shchiki;55.700;37.743;1000
+#RU;Moscow Oblast
+Im. Telmana Posyolok;55.564;38.039;37
+Teryayevo;56.170;36.125;14
+#RU;Murmansk
+Teribërka;69.161;35.145;13
+#RU;North Ossetia–Alania
+Terskaya;43.724;44.724;31
+#RU;Omsk Oblast
+Tevriz;57.512;72.398;73
+#RU;Perm Krai
+Tëplaya Gora;58.524;59.073;44
+#RU;Primorye
+Terney;45.050;136.612;39
+#RU;Republic of Tyva
+Teeli;51.014;90.201;37
+#RU;Saratov Oblast
+Tersa;52.087;47.539;20
+#RU;Smolensk Oblast
+Tëmkino;55.109;35.014;27
+Tëmkino;55.083;35.009;0
+#RU;Stavropol Kray
+Temizhbekskaya;45.451;41.039;38
+#RU;Tatarstan Republic
+Tetyushi;54.938;48.833;118
+Teplokontrol;55.746;49.142;32
+#RU;Tomsk Oblast
+Tegul’det;57.306;88.164;48
+#RU;Tula Oblast
+Tëploye;53.617;37.589;51
+#RU;Ulyanovsk
+Teren’ga;53.716;48.369;51
+#RU;Voronezh Oblast
+Ternovka;51.678;41.600;47
+#SE;Jönköping
+Tenhult;57.708;14.322;31
+#SE;Skåne
+Teckomatorp;55.867;13.083;17
+#SE;Stockholm
+Tensta;59.394;17.901;171
+#SG;
+Telok Blangah;1.275;103.812;193
+Kampong Java Teban;1.333;103.733;105
+#SI;Municipality of Slovenske Konjice
+Tepanje;46.348;15.476;5
+#SK;Banská Bystrica Region
+Telgárt;48.852;20.188;15
+#SK;Košice Region
+Zemplínska Teplica;48.647;21.572;18
+Teplička;48.909;20.590;12
+#SK;Nitra Region
+Tešedíkovo;48.106;17.852;37
+Tekovské Lužany;48.099;18.538;28
+Tesárske Mlyňany;48.334;18.354;18
+Tekovské Nemce;48.356;18.530;10
+#SK;Trenčín Region
+Trenčianske Teplice;48.911;18.167;39
+#SK;Žilina Region
+Turčianske Teplice;48.862;18.860;62
+Teplička nad Váhom;49.224;18.800;43
+Terchová;49.259;19.029;41
+Rajecké Teplice;49.127;18.687;30
+#SL;Eastern Province
+Tefeya;8.704;-11.213;35
+#SV;Cuscatlan
+Tecoluca;13.789;-89.005;28
+Tenancingo;13.833;-88.983;10
+#SV;Santa Ana Department
+Texistepeque;14.133;-89.500;24
+#TN;Béja Governorate
+Testour;36.551;9.443;134
+#TO;Tongatapu
+Te‘ekiu;-21.128;-175.319;6
+#TO;Vavau
+Tefisi;-18.630;-174.014;5
+#TR;Adana
+Tepecikören;37.361;35.626;11
+#TR;Amasya
+Tekke;40.716;36.192;0
+#TR;Ankara
+Temelli;39.727;32.355;0
+#TR;Antalya
+Tekirova;36.502;30.527;30
+Tekkeköy;36.617;29.870;10
+Tekkeköy;37.015;30.969;10
+#TR;Artvin
+Tekkale;40.784;41.511;6
+#TR;Aydın
+Tepecik;37.824;27.875;38
+Tekeler;37.540;27.786;19
+#TR;Ağrı
+Telçeker;39.466;44.246;13
+15 Temmuz Şehitler;39.642;43.375;12
+#TR;Bartın
+Terkehaliller;41.567;32.383;10
+Terkehatipler;41.556;32.351;9
+#TR;Burdur
+Tefenni;37.310;29.775;53
+#TR;Diyarbakır Province
+Tepecik;37.904;40.859;6
+Tepe;37.789;40.772;0
+#TR;Erzincan
+Tercan;39.777;40.378;122
+#TR;Erzurum
+Tekman;39.641;41.505;83
+#TR;Eskişehir
+Tepebaşı;39.811;30.526;0
+#TR;Gaziantep
+Terken;37.124;37.007;7
+#TR;Hatay
+Tepehan;36.159;36.229;25
+#TR;Istanbul
+Tepecik;41.029;28.550;217
+Tepetarla;41.144;29.147;41
+Teke;41.060;29.654;0
+#TR;Kahramanmaraş
+Tetirlik;37.536;37.275;10
+#TR;Karaman
+Tepebaşı;36.666;32.722;4
+#TR;Kars Province
+Tepe;40.335;42.592;18
+Tepe Mahallesi;40.742;43.630;8
+#TR;Malatya
+Tepehan;38.118;38.726;0
+#TR;Mardin
+Tepebağ;37.339;40.270;21
+Tepeüstü;37.111;41.383;14
+Tepealtı;37.096;41.370;13
+Temelli;37.575;41.845;9
+#TR;Mersin
+Tece;36.703;34.449;14
+Tekeliören;36.967;35.000;8
+#TR;Nevşehir Province
+Tepeköy;38.582;34.561;9
+#TR;Niğde Province
+Tepeköy;38.073;34.639;7
+#TR;Ordu
+Tekkiraz;40.986;37.160;0
+#TR;Osmaniye
+Tecirli;37.162;36.110;0
+#TR;Samsun
+Tepeören;41.145;35.477;10
+#TR;Yalova
+Termal;40.607;29.173;0
+#TR;İzmir Province
+Tepecik;38.133;26.836;32
+Tepeköy;39.088;27.107;12
+#TR;Şırnak
+Tepeköy;37.299;41.824;9
+#TV;Funafuti
+Teone Village;-8.499;179.195;5
+#UA;Cherkasy
+Ternivka;49.131;31.842;0
+#UA;Chernivtsi
+Ternavka;48.121;26.225;29
+Terebleche;48.016;26.053;14
+#UA;Crimea
+Islyam-Terek;45.230;35.200;71
+Teplovka;45.032;33.696;18
+Tenistoye;44.743;33.668;12
+#UA;Dnipropetrovsk
+Terny;48.145;33.558;280
+Veseli Terny;48.102;33.558;20
+#UA;Donetsk
+Tekstylnyk;47.946;37.698;750
+Temriuk;47.265;36.980;19
+Terny;49.092;37.961;8
+Tetyanivka;49.036;37.591;6
+#UA;Kharkiv
+Ternova;50.192;36.675;31
+#UA;Khmelnytskyi
+Teofipol;49.839;26.420;65
+#UA;Kyiv City
+Teremky;50.371;30.459;490
+Telychka;50.400;30.567;400
+Teremky-I;50.367;30.459;271
+Teremky-II;50.381;30.452;199
+Nyzhnya Telychka;50.388;30.575;170
+Verkhnya Telychka;50.404;30.573;150
+Teremky-III;50.374;30.441;20
+#UA;Kyiv Oblast
+Tetiiv;49.370;29.669;144
+#UA;Luhansk
+Teple;48.312;39.563;54
+Teplychne;48.584;39.228;16
+#UA;Mykolaiv
+Ternuvate;47.195;31.784;6
+#UA;Odesa
+Teplodar;46.502;30.323;100
+Teplytsia;45.986;29.338;17
+#UA;Poltava
+Tereshky;49.554;34.613;24
+Vilna Tereshkivka;49.181;33.401;16
+Teplivka;50.257;32.149;11
+Terentiivka;49.630;34.663;7
+#UA;Sevastopol City
+Ternivka;44.579;33.751;18
+#UA;Sumy
+Terny;50.989;33.971;37
+#UA;Ternopil
+Terebovlia;49.300;25.689;134
+#UA;Vinnytsia
+Teplyk;48.665;29.745;62
+#UA;Volyn
+Teklyne;51.628;24.793;5
+#UA;Zakarpattia
+Teresva;47.998;23.699;75
+Ternovo;48.076;23.739;43
+Tereblia;48.113;23.595;37
+Tekovo;48.125;23.097;15
+#UA;Zaporizhzhia
+Terpinnia;46.976;35.422;47
+Ternuvate;47.830;36.130;13
+Velyka Ternivka;46.676;35.003;7
+Temyrivka;47.825;36.571;6
+#UA;Zhytomyr Oblast
+Teterivka;50.236;28.567;25
+#US;Arizona
+Teec Nos Pos;36.921;-109.086;7
+#US;California
+Tehachapi;35.132;-118.449;130
+Grand Terrace;34.034;-117.314;125
+Templeton;35.550;-120.706;77
+Terra Bella;35.962;-119.044;33
+Rancho Tehama Reserve;40.016;-122.401;15
+Temelec;38.267;-122.493;14
+Teviston;35.929;-119.278;12
+#US;Colorado
+Telluride;37.937;-107.812;24
+#US;Connecticut
+Terryville;41.678;-73.011;54
+Terramuggus;41.635;-72.470;10
+#US;District of Columbia
+Tenleytown;38.947;-77.080;57
+#US;Florida
+Bellair-Meadowbrook Terrace;30.179;-81.743;133
+Tequesta;26.959;-80.088;56
+Terra Mar;26.216;-80.095;29
+Tedder;26.284;-80.122;23
+#US;Georgia
+Temple;33.737;-85.032;43
+Tennille;32.936;-82.812;18
+#US;Idaho
+Teton;43.887;-111.678;7
+#US;Illinois
+Oakbrook Terrace;41.850;-87.965;22
+Teutopolis;39.133;-88.472;16
+The Galena Territory;42.393;-90.326;11
+Sun River Terrace;41.127;-87.736;5
+#US;Indiana
+Tell City;37.951;-86.768;73
+North Terre Haute;39.528;-87.360;43
+West Terre Haute;39.465;-87.450;22
+Tecumseh;39.563;-87.422;7
+#US;Louisiana
+Metairie Terrace;29.979;-90.164;1425
+Grosse Tete;30.411;-91.434;6
+#US;Maine
+Temple;44.685;-70.226;6
+#US;Maryland
+Temple Hills;38.814;-76.946;79
+Ten Hills;39.284;-76.701;13
+Rosemont Homeowners/Tenants;39.294;-76.658;13
+#US;Massachusetts
+Ten Hills;42.397;-71.087;71
+Templeton;42.556;-72.068;69
+Teaticket;41.565;-70.596;17
+#US;Michigan
+Temperance;41.779;-83.569;85
+Tecumseh;42.004;-83.945;84
+Tekonsha;42.093;-84.986;7
+#US;Mississippi
+Terry;32.096;-90.294;11
+#US;Missouri
+Bonne Terre;37.923;-90.555;71
+Woodson Terrace;38.725;-90.358;41
+Terre du Lac;37.912;-90.625;23
+Terre Haute;40.439;-93.234;23
+#US;Montana
+Terry;46.793;-105.312;6
+#US;Nebraska
+Tekamah;41.778;-96.221;17
+Tecumseh;40.367;-96.196;16
+Terrytown;41.847;-103.662;12
+#US;New Hampshire
+Temple;42.818;-71.851;14
+#US;New Jersey
+Tenafly;40.925;-73.963;149
+Ten Mile Run;40.413;-74.602;20
+Lake Telemark;40.957;-74.498;13
+#US;New Mexico
+Santa Teresa;31.856;-106.639;43
+Santa Teresa;36.153;-106.679;27
+Texico;34.389;-103.051;11
+Tesuque;35.762;-105.933;9
+#US;New York
+Terrace Heights;40.721;-73.769;154
+Terryville;40.909;-73.065;118
+Islip Terrace;40.750;-73.194;54
+Bellerose Terrace;40.721;-73.726;22
+Belle Terre;40.960;-73.068;8
+#US;Ohio
+Terrace Park;39.159;-84.307;22
+#US;Oklahoma
+Tecumseh;35.258;-96.937;66
+Texanna;35.347;-95.437;23
+Temple;34.272;-98.236;10
+Texhoma;36.505;-101.783;10
+#US;Oregon
+Terrebonne;44.353;-121.178;13
+#US;Pennsylvania
+Telford;40.322;-75.328;49
+Temple;40.409;-75.922;19
+South Temple;40.400;-75.922;14
+Terre Hill;40.157;-76.050;14
+Juniata Terrace;40.586;-77.578;5
+#US;South Carolina
+Tega Cay;35.024;-81.028;96
+#US;South Dakota
+Tea;43.446;-96.836;48
+#US;Tennessee
+Tellico Village;35.683;-84.255;58
+Tennessee Ridge;36.312;-87.773;13
+Tellico Plains;35.363;-84.294;9
+Telford;36.249;-82.545;9
+#US;Texas
+University of Texas;30.286;-97.739;531
+Terrell Hills;29.475;-98.451;53
+Teague;31.627;-96.284;36
+Cienegas Terrace;29.367;-100.944;34
+Tenaha;31.944;-94.244;12
+Texline;36.378;-103.024;5
+#US;Utah
+Washington Terrace;41.173;-111.977;92
+#US;Washington
+Terrace Heights;46.606;-120.440;69
+Tenino;46.857;-122.853;17
+Tekoa;47.223;-117.072;8
+#US;West Virginia
+Teays Valley;38.450;-81.929;132
+Terra Alta;39.446;-79.546;15
+#UY;Colonia
+Santa Teresa;-34.433;-57.717;27
+#VE;Táchira
+La Tendida;8.507;-71.832;0
+#ZA;Eastern Cape
+Teko Springs;-32.377;28.303;19
+#ZA;Mpumalanga
+Teka Mahala;-24.963;31.214;23
+#ZA;Western Cape
+Tesselaarsdal;-34.333;19.533;15
+
+terana;Tirana;AL
+tehrehzina;Teresina;BR
+terezina;Teresina;BR
+te lei xi na;Teresina;BR
+te re si na;Teresina;BR
+telejina;Teresina;BR
+terejina;Teresina;BR
+tea ba te;Taubaté;BR
+teareantea;Toronto;CA
+temouko;Temuco;CL
+temukas;Temuco;CL
+temuko;Temuco;CL
+temuks;Temuco;CL
+te mu ke;Temuco;CL
+temu ko;Temuco;CL
+temukwe;Temuco;CL
+temyukea;Temuco;CL
+tehnd iin;Tianjin;CN
+tehnchzhou;Chengtangcun;CN
+teng xian;Chengtangcun;CN
+tengzhou;Chengtangcun;CN
+teng zhou;Chengtangcun;CN
+teyju shehiri;Taizhou;CN
+tekshi choqqiliq tagh shehiri;Pingdingshan;CN
+te hua;Jiujiang;CN
+te ninh;Jining;CN
+te nam;Jinan;CN
+te chou;Dezhou;CN
+te cou;Dezhou;CN
+te hsien;Dezhou;CN
+techow;Dezhou;CN
+teh hsien;Dezhou;CN
+tehchow;Dezhou;CN
+tehetsouen;Dezhou;CN
+tek chiu chhi;Dezhou;CN
+te jang;Deyang;CN
+te yang;Deyang;CN
+tehyang;Deyang;CN
+tek iong chhi;Deyang;CN
+teng;Dengzhou;CN
+telin;Tieling;CN
+te te cap nhi;Qiqihar;CN
+tenth of ramadan city;Al ‘Āshir min Ramaḑān;EG
+tentha ofa ramadana siti;Al ‘Āshir min Ramaḑān;EG
+tentha opha ramadana sahera;Al ‘Āshir min Ramaḑān;EG
+tenerife;Santa Cruz de Tenerife;ES
+teneriffa;Santa Cruz de Tenerife;ES
+terasa;Terrassa;ES
+telasa;Terrassa;ES
+terrasa;Terrassa;ES
+tes si;Dessie;ET
+te lun te he pan si tuo ke;Stoke-on-Trent;GB
+teubillisi;Tbilisi;GE
+tesalonica;Thessaloníki;GR
+tesaloniki;Thessaloníki;GR
+tessalonica;Thessaloníki;GR
+tessaroniki;Thessaloníki;GR
+tegousigalpa;Tegucigalpa;HN
+tegousigoualpa;Tegucigalpa;HN
+tegucigalpo;Tegucigalpa;HN
+tegucigucigalpa;Tegucigalpa;HN
+tegusigal pa;Tegucigalpa;HN
+tegusigalp;Tegucigalpa;HN
+teguzigalpa;Tegucigalpa;HN
+tehgusigal pa;Tegucigalpa;HN
+tenkousinkalpa;Tegucigalpa;HN
+tequsiqalpa;Tegucigalpa;HN
+teuctzincalpan;Tegucigalpa;HN
+te gu xi jia er ba;Tegucigalpa;HN
+tegushigarupa;Tegucigalpa;HN
+tegusigalapa;Tegucigalpa;HN
+tekucikalpa;Tegucigalpa;HN
+tekusikalpa;Tegucigalpa;HN
+teleunate seom;Ternate;ID
+terunate dao;Ternate;ID
+telukbetung;Bandar Lampung;ID
+telanaipura;Jambi City;ID
+tehl aviu;Tel Aviv;IL
+tel avevs;Tel Aviv;IL
+tel awiw;Tel Aviv;IL
+tel eviv;Tel Aviv;IL
+tel viv;Tel Aviv;IL
+telaviva;Tel Aviv;IL
+telavivum;Tel Aviv;IL
+tell abib;Tel Aviv;IL
+tell afif;Tel Aviv;IL
+te la wei fu;Tel Aviv;IL
+tel abibeu;Tel Aviv;IL
+tela abhibha;Tel Aviv;IL
+tela abhiva;Tel Aviv;IL
+tela aviva;Tel Aviv;IL
+tela abiba;Tel Aviv;IL
+teruabibu;Tel Aviv;IL
+te li fan de lang;Thiruvananthapuram;IN
+territoire de pondichery;Puducherry;IN
+teratun;Dehradun;IN
+temple city of india;Bhubaneswar;IN
+techerane;Tehran;IR
+teera;Tehran;IR
+tegeran;Tehran;IR
+teheran;Tehran;IR
+tekheran;Tehran;IR
+teharan;Tehran;IR
+tehelan;Tehran;IR
+teirani;Tehran;IR
+tebriz;Tabriz;IR
+tehbryz;Tabriz;IR
+tewrez;Tabriz;IR
+tergeste;Trieste;IT
+tergesti;Trieste;IT
+terst;Trieste;IT
+teulieseute;Trieste;IT
+teng ze;Fujisawa;JP
+tehdzhon;Daejeon;KR
+tetyan;Daejeon;KR
+tegu;Daegu;KR
+tehgu;Daegu;KR
+tenan;Cheonan;KR
+teulipolli;Tripoli;LB
+tehivalai kalkicai;Dehiwala-Mount Lavinia;LK
+tekivalai kalkicai;Dehiwala-Mount Lavinia;LK
+teulipolli;Tripoli;LY
+tehtuan;Tétouan;MA
+tetuan;Tétouan;MA
+tetuao;Tétouan;MA
+teto una;Tétouan;MA
+te la er nei pan te la;Tlalnepantla;MX
+tepujaco;Cuautitlán Izcalli;MX
+tehuahcan;Tehuacán;MX
+teuakan;Tehuacán;MX
+tevakan;Tehuacán;MX
+tempiko;Tampico;MX
+te la ke pa ke;Tlaquepaque;MX
+tepik;Tepic;MX
+te pi ke;Tepic;MX
+tepig;Tepic;MX
+telok anson;Teluk Intan;MY
+teluk anson;Teluk Intan;MY
+terokkuintan;Teluk Intan;MY
+teullug intan;Teluk Intan;MY
+teberau;Kampung Kangkar Teberau;MY
+tebrau;Kampung Kangkar Teberau;MY
+te long he mu;Trondheim;NO
+teulonheim;Trondheim;NO
+te whanga nui a tara;Wellington;NZ
+te lu xi e;Trujillo;PE
+teuluhiyo;Trujillo;PE
+teklobena;Tacloban;PH
+temeschburg;Timişoara;RO
+temeschwar;Timişoara;RO
+temesvar;Timişoara;RO
+temeswar;Timişoara;RO
+temishvar;Timişoara;RO
+temisoara;Timişoara;RO
+temisvar;Timişoara;RO
+tehrchkualeh;Vladikavkaz;RU
+te wei er;Tver;RU
+teubeli;Tver;RU
+temen;Tyumen;RU
+tebuek;Tabuk;SA
+tebuk;Tabuk;SA
+tendelti;El Fasher;SD
+temasek;Singapore;SG
+tengeej;Rufisque;SN
+teyurukumenabato;Türkmenabat;TM
+temenothyrae;Uşak;TR
+tersus;Tarsus;TR
+teopolis;Antakya;TR
+te la bu zong;Trabzon;TR
+teulabeujon;Trabzon;TR
+teynen shehiri;Tainan;TW
+teyjong shehiri;Taichung;TW
+ternopol;Ternopil;UA
+terunopiri;Ternopil;UA
+territory of columbia;Washington;US
+telahasi;Tallahassee;US
+terminus;Atlanta;US
+teollido;Toledo;US
+teuson;Tucson;US
+teeh hodilhil;Moreno Valley;US
+teeh hodi hi;Moreno Valley;US
+tenvar;Denver;US
+teokoma;Tacoma;US
+tembisa;Thembisa;ZA

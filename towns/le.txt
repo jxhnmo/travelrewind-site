@@ -1,0 +1,3038 @@
+#AD;Encamp
+Les Bons;42.539;1.586;12
+#AL;Berat County
+Leshnjë;40.537;20.313;5
+#AL;Elbasan County
+Lenias;40.767;20.391;0
+#AL;Fier County
+Levan;40.676;19.490;0
+#AL;Korçë County
+Leskovik;40.151;20.597;9
+Lekas;40.602;20.512;0
+#AL;Kukës County
+Lekbibaj;42.295;19.932;0
+#AL;Tirana
+Lekaj;41.114;19.610;0
+#AM;Aragatsotn
+Lernapar;40.744;44.162;6
+#AM;Armavir
+Lernagog;40.240;43.871;24
+Lenughi;40.125;43.964;18
+Lernamerdz;40.258;44.264;6
+#AM;Kotayk
+Lernanist;40.467;44.792;30
+#AM;Lori
+Lernapat;40.815;44.393;20
+Lernavan;40.788;44.160;16
+Lernantsk;40.795;44.274;14
+Lernahovit;41.162;44.370;10
+Lermontovo;40.758;44.634;9
+Lejan;41.027;44.445;7
+#AM;Shirak
+Lernakert;40.562;43.939;14
+#AO;Bengo
+Cabo Ledo;-9.656;13.239;0
+#AO;Huambo
+Lépi;-12.875;15.393;0
+#AO;Malanje
+Lemba;-8.775;17.244;0
+#AO;Moxico
+Léua;-11.658;20.448;52
+#AO;Uíge
+Lêmboa;-6.850;14.919;0
+#AR;Chaco
+La Leonesa;-27.038;-58.705;101
+#AR;Chubut
+Leleque;-42.413;-71.071;0
+#AR;Cordoba
+Leones;-32.658;-62.298;100
+General Levalle;-34.007;-63.923;55
+Alejo Ledesma;-33.605;-62.624;33
+#AR;Misiones
+Puerto Leoni;-26.988;-55.166;13
+#AR;Neuquen
+Picún Leufú;-39.516;-69.288;32
+#AR;Santa Fe
+Arroyo Leyes;-31.572;-60.531;43
+#AS;Eastern District
+Leloaloa;-14.267;-170.678;5
+#AS;Western District
+Leone;-14.344;-170.785;40
+#AT;Burgenland
+Neufeld an der Leitha;47.866;16.379;36
+Sankt Georgen am Leithagebirge;47.850;16.550;28
+Wimpassing an der Leitha;47.917;16.433;17
+Leithaprodersdorf;47.933;16.479;13
+#AT;Carinthia
+Sankt Leonhard;46.625;13.859;20
+Bad Sankt Leonhard im Lavanttal;46.963;14.792;19
+Ledenitzen;46.566;13.961;13
+Lendorf;46.835;13.430;10
+Leibsdorf;46.653;14.475;7
+#AT;Lower Austria
+Bruck an der Leitha;48.024;16.776;78
+Leopoldsdorf;48.116;16.391;56
+Leobersdorf;47.928;16.217;54
+Mannersdorf am Leithagebirge;47.967;16.600;36
+Leobendorf;48.383;16.317;31
+Leopoldsdorf im Marchfelde;48.223;16.689;26
+Lerchenfeld;48.412;15.632;20
+Klausen-Leopoldsdorf;48.088;16.017;17
+Hof am Leithaberge;47.950;16.583;17
+Götzendorf an der Leitha;48.017;16.583;17
+Sankt Leonhard am Forst;48.142;15.285;16
+Lengenfeld;48.472;15.599;14
+Au am Leithaberge;47.923;16.558;10
+Trautmannsdorf an der Leitha;48.024;16.633;9
+Leiben;48.246;15.275;8
+Leitzersdorf;48.419;16.245;6
+Sankt Georgen an der Leys;48.031;15.227;5
+Sankt Leonhard am Hornerwald;48.600;15.533;4
+#AT;Salzburg
+Lengfelden;47.850;13.050;14
+Sankt Leonhard;47.726;13.046;11
+Lehen;47.871;13.017;10
+Lenzing;47.447;12.816;6
+Lend;47.299;13.052;5
+Leogang;47.439;12.761;5
+#AT;Styria
+Lend;47.083;15.416;311
+Sankt Leonhard;47.069;15.458;159
+Leibnitz;46.782;15.538;96
+Leoben;47.379;15.094;83
+Leitring;46.780;15.559;37
+Leitendorf;47.367;15.083;28
+Lebern;47.000;15.450;10
+Lebring;46.852;15.538;10
+Sankt Stefan ob Leoben;47.317;14.978;10
+Lerchenreith;47.603;13.773;10
+Sankt Margarethen bei Lebring;46.864;15.528;8
+Leitersdorf im Raabtal;46.942;15.934;8
+Leitersdorf bei Hartberg;47.150;16.033;6
+Leutschach;46.667;15.469;5
+#AT;Tyrol
+Leutasch;47.369;11.144;26
+Lechaschau;47.488;10.707;21
+Weissenbach am Lech;47.442;10.641;12
+Lermoos;47.404;10.881;11
+Sankt Leonhard im Pitztal;47.067;10.850;7
+Leisach;46.812;12.749;5
+#AT;Upper Austria
+Leonding;48.280;14.253;47
+Lenzing;47.973;13.608;29
+Leonstein;47.897;14.231;21
+Lembach im Mühlkreis;48.495;13.895;14
+Lengau;48.006;13.217;8
+Alt Lenzing;47.969;13.625;8
+Bad Leonfelden;48.520;14.295;8
+Leombach;48.117;14.083;6
+Sankt Leonhard bei Freistadt;48.444;14.678;6
+#AT;Vorarlberg
+Lech;47.208;10.142;16
+#AU;New South Wales
+Leichhardt;-33.883;151.156;144
+Leumeah;-34.050;150.833;98
+Leeton;-34.551;146.405;86
+St Leonards;-33.823;151.198;63
+Lennox Head;-28.791;153.592;63
+Leura;-33.717;150.333;48
+Lethbridge Park;-33.737;150.800;48
+Leppington;-33.970;150.797;34
+Lewisham;-33.897;151.149;31
+Lemon Tree Passage;-32.730;152.039;26
+Leonay;-33.765;150.648;25
+Mount Lewis;-33.917;151.048;12
+#AU;Northern Territory
+Leanyer;-12.367;130.900;46
+#AU;Queensland
+Leichhardt;-27.623;152.734;39
+The Leap;-21.083;149.017;6
+#AU;South Australia
+Lewiston;-34.604;138.591;30
+Leabrook;-34.930;138.659;15
+Lenswood;-34.918;138.833;5
+#AU;Tasmania
+Lenah Valley;-42.871;147.275;59
+Legana;-41.366;147.046;39
+Saint Leonards;-41.457;147.200;20
+Lewisham;-42.833;147.617;7
+#AU;Victoria
+Leopold;-38.190;144.468;124
+Leongatha;-38.476;145.947;54
+Saint Leonards;-38.171;144.718;24
+Lethbridge;-37.966;144.136;10
+Leneva;-36.217;146.900;8
+Leitchville;-35.904;144.302;5
+#AU;Western Australia
+Leeming;-32.075;115.866;109
+Lesmurdie;-32.002;116.048;81
+West Leederville;-31.941;115.831;39
+Leederville;-31.936;115.842;37
+Leda;-32.268;115.799;32
+Leschenault;-33.245;115.725;28
+Leinster;-27.920;120.697;13
+Leonora;-28.885;121.331;13
+King Leopold Ranges;-17.110;125.481;8
+#AX;Ålands landsbygd
+Lemland;60.072;20.085;18
+#BE;Flanders
+Leopoldsburg;51.117;5.250;141
+Petegem-aan-de-Leie;50.967;3.533;103
+Sint-Martens-Lennik;50.812;4.170;88
+Ledeberg;51.039;3.745;85
+Lembeek;50.716;4.218;77
+Lemberge;50.976;3.771;67
+Sint-Lenaarts;51.349;4.680;67
+Sint-Kwintens-Lennik;50.804;4.155;59
+Lendelede;50.886;3.237;54
+Beveren-Leie;50.875;3.340;53
+Leefdaal;50.848;4.589;45
+Machelen-aan-de-Leie;50.960;3.490;42
+Lembeke;51.195;3.633;37
+Leest;51.033;4.415;28
+Leffinge;51.176;2.876;25
+Bachte-Maria-Leerne;51.011;3.581;20
+Leeuwergem;50.888;3.831;18
+Leut;50.991;5.736;16
+Ledegem;50.858;3.124;16
+Ledeberg;50.844;4.091;15
+Leerbeek;50.778;4.119;12
+Letterhoutem;50.928;3.880;12
+Leke;51.100;2.891;12
+Sint-Martens-Leerne;51.016;3.581;11
+Leisele;50.984;2.620;8
+Wannegem-Lede;50.890;3.551;7
+Lennik;50.809;4.162;0
+#BE;Wallonia
+Fontaine-l'Évêque;50.409;4.324;87
+Le Roeulx;50.504;4.112;80
+Leuze;50.600;3.600;71
+Lettelingen;50.683;4.083;66
+Leval-Trahegnies;50.421;4.226;65
+Somme-Leuze;50.337;5.367;45
+Lens;50.557;3.899;39
+Léglise;49.800;5.537;39
+Leernes;50.398;4.332;34
+Saint-Léger;49.612;5.657;31
+Lens-sur-Geer;50.722;5.351;25
+Leuze;50.546;4.906;25
+Lesve;50.377;4.778;24
+Grand-Leez;50.584;4.775;23
+Leignon;50.269;5.110;22
+Villers-l'Évêque;50.705;5.440;19
+Bois-de-Lessines;50.697;3.896;16
+Meslin-l'Évêque;50.649;3.847;16
+Leers-Nord;50.687;3.270;15
+Le Roux;50.389;4.624;15
+Houtain-l'Évêque;50.717;5.083;14
+Lens-Saint-Remy;50.651;5.132;12
+Han-sur-Lesse;50.127;5.186;11
+Waret-l'Évêque;50.557;5.068;11
+Les Waleffes;50.637;5.224;10
+Montignies-lez-Lens;50.564;3.943;8
+Saint-Léger;50.706;3.314;7
+Les Avins;50.416;5.300;6
+Les Bulles;49.705;5.424;5
+#BG;Lovech
+Letnitsa;43.312;25.073;35
+#BG;Pazardzhik
+Lesichovo;42.356;24.112;12
+#BG;Pleven
+Levski;43.367;25.133;115
+#BR;Bahia
+Lençóis;-12.563;-41.390;115
+Aurelino Leal;-14.317;-39.327;112
+#BR;Espírito Santo
+Santa Leopoldina;-20.101;-40.530;131
+#BR;Goiás
+Leopoldo de Bulhões;-16.619;-48.744;87
+#BR;Maranhão
+Benedito Leite;-7.223;-44.558;55
+#BR;Mato Grosso
+Santo Antônio do Leste;-14.802;-53.610;42
+Primavera do Leste;-15.552;-54.302;0
+#BR;Minas Gerais
+Santa Bárbara do Leste;-19.978;-42.143;85
+São Thomé das Letras;-21.722;-44.985;69
+Fruta de Leite;-16.117;-42.528;46
+Leme do Prado;-17.083;-42.693;43
+Leandro Ferreira;-19.718;-45.025;32
+Faria Lemos;-20.806;-42.012;32
+#BR;Paraná
+Capitão Leônidas Marques;-25.479;-53.614;146
+Leópolis;-23.080;-50.751;38
+#BR;Pernambuco
+Vertente do Lério;-7.771;-35.850;76
+#BR;Piauí
+Miguel Leão;-5.681;-42.739;13
+Sebastião Leal;-7.570;-44.065;0
+#BR;Rio Grande do Sul
+Minas do Leão;-30.140;-52.045;75
+Boqueirão do Leão;-29.304;-52.429;62
+Mato Leitão;-29.524;-52.129;49
+#BR;Rio de Janeiro
+Leme;-22.962;-43.168;125
+Comendador Levy Gasparian;-22.029;-43.205;90
+#BR;Santa Catarina
+Lebon Régis;-26.929;-50.695;115
+Leoberto Leal;-27.507;-49.287;33
+#BR;São Paulo
+Vila Leopoldina;-23.529;-46.734;469
+#BW;Central
+Lerala;-22.788;27.765;72
+Letsheng;-22.664;27.224;27
+#BW;Kgalagadi
+Lehututu;-23.915;21.830;19
+#BW;Kweneng
+Letlhakeng;-24.094;25.030;83
+Lentsweletau;-24.249;25.852;67
+Lenchwe Le Tau;-24.383;25.850;50
+#BY;Homyel’ Voblasc’
+Lenin;52.340;27.488;6
+Lel’chitsy;51.786;28.328;0
+#CA;Alberta
+Legacy;50.856;-114.005;80
+High Level;58.517;-117.136;32
+Lee Ridge;53.469;-113.446;27
+Leger;53.458;-113.576;26
+Lendrum Place;53.495;-113.522;19
+#CA;British Columbia
+Mount Lehman;49.117;-122.383;16
+#CA;New Brunswick
+Lewisville;46.104;-64.753;91
+Saint-Léonard;47.163;-67.925;27
+Lepreau;45.170;-66.467;8
+Le Goulet;47.706;-64.713;7
+Saint-Léolin;47.769;-65.173;6
+Leech;47.453;-64.982;6
+#CA;Newfoundland and Labrador
+Lewisporte;49.243;-55.062;33
+Lethbridge;48.367;-53.865;6
+Point Leamington;49.334;-55.400;6
+Lewin's Cove;47.083;-55.215;5
+#CA;Ontario
+Leamington;42.050;-82.600;357
+Leaside-Bennington;43.704;-79.366;168
+Maple Leaf;43.716;-79.481;101
+Lexington;43.497;-80.491;73
+Lemoine Point;44.232;-76.599;13
+Lebreton Flats;45.418;-75.712;6
+#CA;Prince Edward Island
+Lewis Point;46.252;-63.161;11
+#CA;Quebec
+Le Vieux-Longueuil;45.537;-73.508;1352
+Saint-Léonard;45.588;-73.595;795
+Les Rivières;46.818;-71.272;770
+Le Plateau;45.435;-75.780;150
+Le Moyne;45.500;-73.494;49
+L'Épiphanie;45.850;-73.482;46
+Lebel-sur-Quévillon;49.050;-76.983;33
+Saint-Anaclet-de-Lessard;48.466;-68.416;30
+Leblanc;48.267;-74.349;15
+Les Cèdres;45.310;-74.059;14
+Les Escoumins;48.352;-69.407;13
+Saint-Léonard-d'Aston;46.107;-72.374;13
+Le Bic;48.375;-68.694;11
+Saint-Léon-le-Grand;48.377;-67.508;10
+Lefebvre;45.717;-72.416;9
+Saint-Léon-le-Grand;46.314;-72.935;9
+Saint-Cyrille-de-Lessard;47.018;-70.247;8
+Saint-Camille-de-Lellis;46.462;-70.167;7
+Sainte-Sophie-de-Lévrard;46.429;-72.111;7
+Saint-Jacques-de-Leeds;46.282;-71.344;7
+Saint-Joseph-de-Lepage;48.573;-68.166;6
+#CG;Plateaux
+Lékana;-2.325;14.600;58
+#CH;Aargau
+Lenzburg;47.389;8.175;106
+Leibstadt;47.588;8.176;13
+Leutwil;47.310;8.173;7
+#CH;Bern
+Lengnau;47.182;7.368;73
+Lenk;46.458;7.443;23
+Leuzigen;47.175;7.458;12
+Leissigen;46.655;7.775;9
+#CH;Fribourg
+Léchelles;46.829;7.016;6
+#CH;Geneva
+Le Grand-Saconnex;46.232;6.121;98
+Les Avanchets;46.222;6.108;57
+#CH;Grisons
+Lenzerheide;46.722;9.559;26
+#CH;Jura
+Le Noirmont;47.225;6.958;16
+Les Breuleux;47.211;7.008;13
+Les Bois;47.177;6.905;11
+#CH;Neuchâtel
+Le Locle;47.056;6.749;102
+Le Landeron;47.057;7.071;43
+Les Geneveys-sur-Coffrane;47.015;6.851;15
+Les Ponts-de-Martel;46.997;6.731;13
+Les Brenets;47.068;6.705;12
+Les Verrières;46.904;6.480;7
+#CH;Valais
+Lens;46.283;7.450;35
+Leuk;46.317;7.634;34
+Leytron;46.187;7.208;22
+Saint-Léonard;46.252;7.417;19
+Leukerbad;46.379;7.627;14
+Le Bouveret;46.383;6.860;8
+#CH;Vaud
+Le Mont-sur-Lausanne;46.558;6.631;53
+Le Chenit;46.607;6.231;41
+Leysin;46.342;7.012;31
+Le Vaud;46.478;6.236;11
+St-Légier-La Chiésaz;46.472;6.874;0
+Les Clées;46.732;6.463;0
+#CH;Zurich
+Zürich (Kreis 2) / Unter-Leimbach;47.334;8.514;28
+Zürich (Kreis 2) / Mittel-Leimbach;47.325;8.514;19
+Wädenswil / Leihof-Mühlebach;47.224;8.671;18
+Adliswil / Lebern;47.316;8.534;7
+Ebmatingen / Lebern;47.349;8.642;6
+#CI;Bas-Sassandra District
+Lessiri;5.910;-6.489;120
+#CI;Denguélé District
+Lélé;10.373;-7.641;10
+#CI;Goh-Djiboua
+Lézoudoukou;5.494;-5.274;24
+Lebam;6.306;-6.210;11
+Lédou;5.908;-5.447;7
+#CI;Lacs District
+Lékikro;7.164;-4.109;33
+Lendékro;7.774;-4.017;30
+Lenguézan;7.700;-3.933;17
+Kouamé-Lékro;7.316;-4.073;16
+Lengbé Kouassiblékro;7.324;-4.638;12
+Lekissou Kaabo;7.424;-4.964;10
+Léngué Kouadjokro;7.291;-4.622;9
+Kouakou Lékikro;6.826;-4.599;9
+Konan Lékikro;6.901;-4.629;9
+#CI;Lagunes District
+Léléblé;6.233;-5.223;69
+#CI;Montagnes
+Ledjean;6.929;-7.105;75
+Paris Léona;6.351;-7.528;31
+Léma;7.698;-7.613;11
+Lékpépleu;7.233;-7.568;9
+#CI;Sassandra-Marahoue
+Lébré;6.328;-6.312;29
+#CI;Savanes District
+Lélouroukaha;9.614;-5.478;7
+Lémèhèkaha;9.273;-5.641;6
+Lèwolokaha;9.492;-5.524;6
+Légbrélakaha;9.553;-5.346;5
+#CI;Woroba
+Léasso;7.732;-5.921;34
+Lèsoumaso;8.716;-6.271;33
+Lenguédougou;8.988;-6.243;16
+Lengékro;7.850;-6.652;6
+#CI;Zanzan District
+Léomidouo;9.035;-2.904;55
+Lédi;8.250;-3.124;13
+Lénaré;8.105;-3.356;8
+Lénagnora;9.636;-4.147;8
+Lékparédouo;9.240;-2.881;7
+#CN;Anhui
+Leiyang;30.120;116.683;0
+Leiguan;32.346;118.616;0
+#CN;Chongqing
+Lengshuiguan;29.382;107.144;73
+Lengshui;30.130;108.546;62
+#CN;Fujian
+Leifeng;25.576;118.294;0
+#CN;Gansu
+Leiwang;34.051;105.144;111
+Leiba;33.791;105.038;92
+Lexiu;34.741;103.090;91
+#CN;Guangdong
+Lecheng;25.128;113.350;1243
+Lequn;22.578;113.874;393
+Lei Yue Mun;22.519;113.897;84
+Lezhu;22.695;112.115;0
+Leping;23.264;113.019;0
+Leliu;22.861;113.119;0
+Leizhou;20.919;110.079;0
+Lecheng;23.354;112.332;0
+Leigao;20.809;110.194;0
+Lemin;21.134;109.757;0
+Lecong;22.959;113.076;0
+Leyuan;24.756;113.582;0
+Leiling;23.085;116.367;0
+Lengkeng;24.034;112.039;0
+Leicheng;20.916;110.084;0
+#CN;Guangxi
+Leye;24.801;106.558;0
+Lengshui;24.326;111.178;0
+#CN;Guizhou
+Leidong;25.914;109.340;92
+Lengshuixi;28.142;108.868;0
+Lejian;28.405;107.357;0
+#CN;Hainan
+Leiming;19.557;110.320;0
+Leluo;18.448;108.882;0
+#CN;Hebei
+Leshou;38.190;116.120;0
+#CN;Heilongjiang
+Leye;47.292;126.947;0
+#CN;Hubei
+Letianxi;30.870;111.072;0
+Lengshui;31.112;112.435;0
+Lengji;32.367;111.593;0
+Leijiadian;30.887;115.752;0
+Leigong;31.294;113.511;0
+Leigu;32.369;109.924;0
+#CN;Hunan
+Le’anpu Miaozudongzuxiang;26.494;109.903;6
+Le’an;28.091;111.589;0
+Leigongta;29.793;111.769;0
+Leigongmiao;29.256;111.618;0
+Lengshui;25.553;112.031;0
+Lengshuijing;25.942;112.109;0
+Lefutang;25.648;111.503;0
+#CN;Jiangsu
+Leyu;31.929;120.698;0
+#CN;Jiangxi
+Leping;28.968;117.117;0
+Lehua;28.821;115.865;0
+Lengshui;27.909;117.185;0
+Lefengzhen;28.863;116.779;0
+Leyuan;29.514;115.219;0
+Leshan;29.593;115.474;0
+Leigongjian;28.886;115.340;0
+#CN;Qinghai
+Lenghu;38.737;93.332;0
+#CN;Shaanxi
+Lesuhe;33.203;106.036;0
+#CN;Shandong
+Leling;37.735;117.220;0
+#CN;Shanxi
+Leping;37.615;113.665;0
+Lechang;35.642;111.467;0
+#CN;Sichuan
+Leba;32.266;106.678;0
+#CN;Xinjiang
+Letuyi;44.199;86.458;0
+#CN;Zhejiang
+Leidian;30.522;120.141;0
+Lengshui;28.900;120.346;0
+Leping;30.010;119.397;0
+#CO;Boyacá
+Villa de Leyva;5.634;-73.524;51
+#CO;Cundinamarca
+Lenguazaque;5.307;-73.712;26
+#CO;Meta Department
+Lejanías;3.528;-74.023;106
+#CO;Nariño
+Leiva;1.935;-77.306;82
+#CO;Santander Department
+Lebrija;7.113;-73.218;89
+#CU;Havana
+Leader;23.033;-82.250;56
+#CV;Brava
+Lem Rural;14.882;-24.699;5
+#CV;Praia
+Lem Cachorro;14.932;-23.506;17
+Lem Ferreira;14.922;-23.502;12
+#CV;Ribeira Grande de Santiago
+Pico Leao;15.044;-23.652;5
+#CV;São Filipe
+Lem de Cima;14.896;-24.497;5
+#CV;São Salvador do Mundo
+Achada Leitão;15.097;-23.618;10
+Leitão Grande;15.083;-23.630;7
+#CY;Ammochostos
+Lefkónoiko;35.260;33.732;32
+Leonárisso;35.469;34.139;16
+#CY;Larnaka
+Páno Léfkara;34.817;33.283;10
+#CY;Nicosia
+Léfka;35.112;32.850;78
+#CY;Pafos
+Lempa;34.809;32.408;5
+#CZ;Central Bohemia
+Kostelec nad Černými lesy;49.994;14.859;42
+Lety;49.921;14.255;17
+Ledčice;50.341;14.294;7
+Lešany;49.844;14.525;6
+#CZ;Olomouc Region
+Leština;49.869;16.927;12
+Lesnice;49.884;16.941;6
+#CZ;Pardubice Region
+Letohrad;50.036;16.499;63
+#CZ;Plzeň Region
+Letkov;49.730;13.465;9
+Ledce;49.822;13.328;7
+Letiny;49.540;13.455;6
+#CZ;Prague
+Újezd nad Lesy;50.076;14.659;104
+#CZ;South Bohemian Region
+Ledenice;48.933;14.619;25
+Lenora;48.922;13.793;7
+#CZ;South Moravian
+Letovice;49.547;16.574;71
+Lednice;48.800;16.803;22
+Lelekovice;49.291;16.579;20
+Letonice;49.177;16.959;14
+#CZ;Vysocina
+Ledeč nad Sázavou;49.695;15.278;60
+Leština u Světlé;49.767;15.399;6
+#CZ;Zlín
+Lešná;49.521;17.930;22
+Leskovec;49.284;17.999;7
+#CZ;Ústí nad Labem Region
+Lenešice;50.375;13.766;13
+Ledvice;50.585;13.772;5
+#DE;Baden-Wurttemberg
+Sankt Leon-Rot;49.266;8.618;122
+Leutenbach;48.888;9.393;107
+Leingarten;49.146;9.117;106
+Lenningen;48.550;9.477;80
+Sankt Leon;49.267;8.600;72
+Lenzkirch;47.868;8.202;51
+Leibertingen;48.043;9.013;23
+Leinzell;48.849;9.877;22
+Lehrensteinsfeld;49.131;9.327;20
+#DE;Bavaria
+Lenggries;47.683;11.575;94
+Leipheim;48.450;10.223;68
+Leinburg;49.452;11.310;64
+Leutershausen;49.299;10.412;56
+Leidersbach;49.901;9.222;50
+Leiblfing;48.776;12.518;39
+Legau;47.856;10.130;32
+Lehrberg;49.346;10.511;31
+Lengdorf;48.257;12.050;26
+Lechbruck;47.702;10.795;24
+Leutenbach;49.709;11.172;18
+Sankt Leonhard am Wonneberg;47.915;12.719;14
+Leupoldsgrün;50.300;11.800;14
+Lengenwang;47.700;10.600;14
+Leuchtenberg;49.597;12.258;13
+Leonberg;49.947;12.285;11
+Lenting;48.810;11.459;0
+#DE;Brandenburg
+Leegebruch;52.723;13.193;65
+Letschin;52.644;14.360;50
+Lebus;52.427;14.532;34
+Lenzen;53.092;11.475;27
+Lebusa;51.796;13.421;9
+Legde;52.919;11.963;8
+#DE;Hamburg
+Lemsahl-Mellingstedt;53.690;10.096;66
+#DE;Hesse
+Leun;50.551;8.358;61
+Leeheim;49.857;8.439;44
+#DE;Lower Saxony
+Lengede;52.205;10.308;130
+Lehre;52.328;10.669;118
+Lemwerder;53.163;8.615;71
+Lehndorf;52.276;10.479;49
+Leinhausen;52.399;9.671;36
+Lemförde;52.466;8.376;29
+Lengerich;52.554;7.532;27
+Leezdorf;53.548;7.296;20
+Leiferde;52.204;10.508;19
+Leese;52.505;9.115;17
+Alt - Lehndorf;52.269;10.480;13
+Lembruch;52.525;8.369;10
+Lehe;53.003;7.344;9
+Lenne;51.894;9.683;8
+Leinde;52.135;10.447;7
+Lengenbostel;53.300;9.517;4
+Leiferde;52.439;10.435;0
+#DE;Mecklenburg-Vorpommern
+Leezen;53.663;11.499;22
+Lewenberg;53.646;11.408;21
+Leopoldshagen;53.774;13.893;8
+Lelkendorf;53.843;12.732;6
+Göhren-Lebbin;53.479;12.511;6
+Lewitzrland;53.464;11.677;0
+#DE;North Rhine-Westphalia
+Legden;52.033;7.100;67
+Lenhausen;51.200;7.968;11
+#DE;Rheinland-Pfalz
+Lemberg;49.173;7.651;43
+Leimersheim;49.124;8.345;26
+Leutesdorf;50.450;7.383;19
+Leubsdorf;50.550;7.300;17
+Lehmen;50.283;7.450;15
+Leiwen;49.817;6.883;15
+Leimen;49.274;7.769;10
+Leuterod;50.496;7.819;8
+Leiningen;50.133;7.567;8
+Leisel;49.717;7.200;6
+Leinsweiler;49.183;8.019;4
+Lettweiler;49.733;7.733;2
+Leidenborn;50.133;6.217;2
+Leitzweiler;49.583;7.217;1
+Leimbach;50.017;6.250;1
+Leimbach;50.404;6.928;0
+Leienkaul;50.217;7.083;0
+#DE;Saxony
+Leuben;51.011;13.820;384
+Lengenfeld;50.569;12.364;81
+Leisnig;51.157;12.928;70
+Lengefeld;50.719;13.193;48
+Leutersdorf;50.950;14.650;43
+Leubsdorf;50.800;13.167;40
+Leubnitz;50.723;12.357;15
+#DE;Saxony-Anhalt
+Leuna;51.318;12.016;69
+Letzlingen;52.447;11.486;16
+Leißling;51.183;11.910;15
+Leitzkau;52.058;11.952;11
+Neutz-Lettewitz;51.606;11.841;10
+Lengefeld;51.116;11.712;8
+#DE;Schleswig-Holstein
+Leck;54.767;8.983;76
+Lensahn;54.217;10.883;51
+Lentföhrden;53.873;9.886;23
+Leezen;53.865;10.254;17
+Lehmkuhlen;54.233;10.367;15
+Lehe;54.341;9.024;12
+Lebrade;54.217;10.422;6
+Lehmrade;53.594;10.750;5
+Lexgaard;54.833;8.933;1
+#DE;Thuringia
+Leinefelde-Worbis;51.388;10.326;137
+Leutenberg;50.564;11.456;25
+Lehesten;50.983;11.583;21
+Legefeld;50.933;11.294;20
+Leimbach;50.817;10.200;19
+Lehesten;50.474;11.452;15
+Leumnitz;50.880;12.107;12
+Lengfeld;50.533;10.650;5
+Lemnitz;50.722;11.833;4
+Lehnstedt;50.933;11.433;3
+Lenterode;51.333;10.067;3
+Leutersdorf;50.517;10.550;3
+Lederhose;50.800;11.917;3
+Leutenthal;51.050;11.367;3
+#DK;Central Jutland
+Lemvig;56.549;8.310;73
+#DK;Zealand
+Lejre;55.605;11.975;34
+#DZ;Aïn Defla
+Aïn Lechiakh;36.158;2.405;137
+#EC;Manabí
+Leonidas Plaza Gutiérrez;-0.628;-80.425;0
+#EC;Morona-Santiago Province
+General Leonidas Plaza Gutiérrez;-2.967;-78.432;0
+#EE;Harjumaa
+Lehtmetsa;59.320;25.357;8
+Leppneeme;59.546;24.859;6
+Lehola;59.292;24.311;5
+#EH;
+Lemsid;26.539;-13.839;12
+Bir Lehlou;26.350;-9.577;10
+#ES;Andalusia
+Lentegí;36.836;-3.674;3
+Cañaveral de León;38.017;-6.517;0
+Arroyomolinos de León;38.017;-6.417;0
+#ES;Aragon
+Leciñena;41.799;-0.612;13
+Lécera;41.205;-0.711;8
+Letux;41.255;-0.803;4
+Undués de Lerda;42.566;-1.169;1
+Lechón;41.086;-1.285;1
+#ES;Asturias
+Pola de Lena;43.161;-5.829;111
+L'Entregu/El Entrego;43.288;-5.638;74
+#ES;Basque Country
+Lekeitio;43.364;-2.505;73
+Lezo;43.321;-1.897;59
+Lezama;43.028;-2.973;23
+Legorreta;43.085;-2.150;14
+Leaburu;43.122;-2.054;4
+Leza;42.566;-2.633;2
+Leintz-Gatzaga;42.987;-2.569;0
+Legazpi;43.053;-2.337;0
+#ES;Castille and León
+Lerma;42.026;-3.760;26
+San Leonardo de Yagüe;41.830;-3.069;24
+Ledesma;41.088;-6.002;19
+Ledrada;40.469;-5.720;6
+Doñinos de Ledesma;41.013;-6.034;1
+Ledigos;42.355;-4.865;1
+#ES;Castille-La Mancha
+Ledaña;39.367;-1.700;19
+Lezuza;38.950;-2.354;17
+Letur;38.366;-2.102;12
+Leganiel;40.166;-2.950;2
+Ledanca;40.869;-2.843;1
+#ES;Catalonia
+Les Corts;41.387;2.130;823
+la Nova Esquerra de l'Eixample;41.383;2.149;577
+Dreta de l'Eixample;41.396;2.167;437
+l'Antiga Esquerra de l'Eixample;41.389;2.155;419
+les Roquetes;41.448;2.175;156
+l'Escala;42.126;3.133;104
+l'Estartit;42.053;3.198;30
+L'Esquirol;42.033;2.367;22
+les Borges del Camp;41.167;1.017;18
+les Planes d'Hostoles;42.057;2.541;18
+Les Cases d'Alcanar;40.554;0.530;15
+Les;42.811;0.711;8
+les Preses;42.145;2.460;6
+les Llosses;42.150;2.117;0
+Les Franqueses del Vallès;41.619;2.298;0
+#ES;Extremadura
+Valverde de Leganés;38.671;-6.980;39
+Fuentes de León;38.069;-6.539;27
+Segura de León;38.117;-6.517;22
+Calera de León;38.100;-6.333;11
+#ES;Galicia
+Quintela de Leirado;42.140;-8.101;8
+#ES;La Rioja
+Murillo de Río Leza;42.401;-2.325;12
+Leiva;42.503;-3.047;3
+Leza de Río Leza;42.330;-2.406;1
+Ledesma de la Cogolla;42.320;-2.719;0
+#ES;Madrid
+Legazpi;40.389;-3.687;195
+Media Legua;40.412;-3.657;173
+#ES;Navarre
+Lesaka;43.250;-1.700;27
+Lerín;42.483;-1.972;18
+Lezáun;42.777;-1.994;3
+Legarda;42.712;-1.768;1
+Legaria;42.649;-2.174;1
+Lerga;42.568;-1.501;1
+Leache;42.607;-1.407;0
+Leitza;43.083;-1.917;0
+Lekunberri;43.001;-1.893;0
+#ES;Valencia
+L'Ènova;39.050;-0.483;10
+#FI;Central Finland
+Leivonmäki;61.912;26.128;11
+#FI;Central Ostrobothnia
+Lestijärvi;63.533;24.650;7
+#FI;Lapland
+Levi;67.805;24.796;6
+#FI;North Ostrobothnia
+Leveri;65.004;25.465;27
+#FI;North Savo
+Leppävirta;62.490;27.783;90
+#FI;Ostrobothnia
+Lepplax;63.670;22.893;7
+#FI;Pirkanmaa
+Lentävänniemi;61.528;23.706;54
+Leinola;61.487;23.916;21
+#FI;South Karelia
+Lemi;61.062;27.806;29
+Leiri;61.056;28.178;23
+#FI;Southwest Finland
+Lemu;60.567;21.967;17
+#FI;Uusimaa
+Leppävaara;60.213;24.813;284
+Leppäkorpi;60.363;25.093;24
+Malmin lentokenttä;60.251;25.044;22
+Lehtisaari;60.180;24.852;12
+#FJ;Eastern
+Levuka;-18.067;179.317;84
+#FM;Kosrae
+Lelu;5.334;163.022;15
+#FO;Eysturoy
+Leirvík;62.210;-6.693;10
+#FR;Auvergne-Rhône-Alpes
+Le Chambon-Feugerolles;45.391;4.321;134
+Le Pont-de-Claix;45.123;5.698;120
+Le Teil;44.545;4.682;86
+Lempdes;45.771;3.194;83
+Le Coteau;46.019;4.092;76
+Le Péage-de-Roussillon;45.374;4.797;69
+Saint-Genest-Lerpt;45.443;4.340;58
+Saint-Alban-Leysse;45.583;5.950;55
+Lezoux;45.827;3.379;52
+Lentilly;45.819;4.663;51
+Le Cendre;45.722;3.187;51
+Les Avenières;45.636;5.561;47
+Le Bourget-du-Lac;45.654;5.855;43
+Le Versoud;45.220;5.865;41
+Le Cheylard;44.906;4.424;38
+Le Bourg-d'Oisans;45.055;6.034;34
+Les Houches;45.893;6.806;30
+Le Touvet;45.359;5.953;30
+Les Abrets;45.545;5.580;29
+Le Chambon-sur-Lignon;45.061;4.302;29
+Le Pouzin;44.752;4.748;28
+Le Pont-de-Beauvoisin;45.537;5.673;28
+Les Vans;44.405;4.132;27
+L'Étrat;45.486;4.376;26
+Le Grand-Lemps;45.396;5.420;26
+Le Grand-Bornand;45.942;6.431;23
+Les Marches;45.500;6.004;23
+Le Cheylas;45.371;5.993;23
+Le Bois-d'Oingt;45.917;4.583;22
+Lurcy-Lévis;46.730;2.938;21
+Les Allues;45.433;6.556;20
+Les Roches-de-Condrieu;45.453;4.767;20
+Les Martres-d'Artière;45.833;3.267;20
+Les Côtes-d'Arey;45.456;4.867;19
+Anthy-sur-Léman;46.355;6.427;19
+Le Gua;45.017;5.617;18
+Le Monastier-sur-Gazeille;44.933;4.000;18
+Les Ancizes;45.925;2.813;18
+Saint-Germain-Lembron;45.458;3.240;17
+Les Deux Alpes;45.012;6.125;15
+Le Mayet-de-Montagne;46.071;3.667;15
+Lempdes-sur-Allagnon;45.383;3.283;14
+Chens-sur-Léman;46.325;6.271;14
+Lentigny;45.994;3.979;14
+Les Échelles;45.441;5.749;13
+Les Gets;46.155;6.665;13
+Lent;46.120;5.194;12
+Le Champ-près-Froges;45.280;5.940;12
+Le Pin;45.456;5.505;12
+Le Donjon;46.351;3.793;12
+Le Crest;45.687;3.127;12
+Lézigneux;45.566;4.065;12
+Saint-Germain-Lespinasse;46.103;3.965;11
+Les Chères;45.890;4.743;11
+Maxilly-sur-Léman;46.398;6.631;11
+Les Contamines-Montjoie;45.822;6.729;11
+Le Perréon;46.063;4.600;11
+Le Breuil-sur-Couze;45.469;3.263;10
+Leyment;45.924;5.292;10
+Saint-Léger-sur-Roanne;46.042;3.996;10
+Le Sappey-en-Chartreuse;45.262;5.775;10
+Les Villards-sur-Thônes;45.914;6.375;10
+Le Petit-Bornand-les-Glières;46.001;6.396;10
+Les Éparres;45.536;5.295;9
+Le Rouget;44.855;2.232;9
+Le Vigean;45.227;2.354;9
+Le Poët-Laval;44.537;5.015;9
+Les Villettes;45.235;4.183;9
+Les Ollières-sur-Eyrieux;44.804;4.614;8
+Saint-Martin-Lestra;45.720;4.355;8
+Le Grand-Serre;45.269;5.104;8
+Les Ollières;45.978;6.181;8
+Létra;45.962;4.524;8
+Lens-Lestang;45.293;5.043;7
+Le Cergne;46.122;4.310;7
+Le Passage;45.534;5.512;7
+Leyrieu;45.760;5.256;7
+Les Adrets;45.271;5.966;7
+Les Olmes;45.883;4.516;7
+Saint-Léon;46.403;3.687;7
+Lescheroux;46.405;5.144;7
+Les Haies;45.504;4.747;6
+Le Châtelard;45.686;6.137;6
+Le Cheix;45.544;2.999;6
+Les Neyrolles;46.142;5.633;6
+Le Broc;45.501;3.244;6
+Le Veurdre;46.756;3.040;6
+Les Sauvages;45.925;4.376;6
+Lemps;45.109;4.765;6
+Saint-Barthélemy-Lestra;45.718;4.340;6
+Lescheraines;45.713;6.105;6
+Les Granges-Gontardes;44.417;4.764;6
+Les Mollettes;45.463;6.058;6
+Les Assions;44.421;4.174;6
+Saint-Romain-de-Lerps;44.979;4.797;6
+Le Brignon;44.935;3.880;6
+Saint-Marcel-l'Éclairé;45.875;4.434;5
+Le Crestet;45.014;4.655;5
+Les Ardillats;46.179;4.541;5
+Les Clefs;45.861;6.329;5
+Le Montet;46.409;3.055;5
+Léaz;46.098;5.883;5
+Le Bouchage;45.672;5.521;5
+Le Chambon;44.867;4.283;1
+#FR;Bourgogne-Franche-Comté
+Le Breuil;46.807;4.470;35
+Les Rousses;46.484;6.063;30
+Les Fins;47.078;6.630;28
+Saint-Léger-des-Vignes;46.841;3.455;21
+Levier;46.953;6.121;21
+Le Russey;47.161;6.729;19
+Saint-Léger-sur-Dheune;46.845;4.636;13
+Lepuix;47.761;6.814;12
+Les Fourgs;46.835;6.400;11
+Issy-l'Évêque;46.708;3.974;8
+Lézinnes;47.801;4.088;8
+Le Deschaux;46.953;5.502;8
+Les Maillys;47.136;5.339;8
+Les Combes;47.067;6.550;7
+Les Fontenelles;47.199;6.740;7
+Les Gras;46.995;6.545;7
+Lessard-le-National;46.866;4.838;6
+Le Fay;46.667;5.330;5
+Les Hôpitaux-Neufs;46.778;6.372;5
+Les Écorces;47.216;6.797;5
+Saint-Léger-sous-Beuvray;46.923;4.101;5
+Saint-Léger-du-Bois;47.014;4.447;5
+Leynes;46.270;4.729;5
+#FR;Brittany
+Le Relecq-Kerhuon;48.408;-4.397;119
+Saint-Pol-de-Léon;48.685;-3.988;76
+Lesneven;48.572;-4.317;71
+Le Rheu;48.102;-1.796;66
+Le Folgoët;48.564;-4.338;33
+Lécousse;48.367;-1.218;32
+Plobannalec-Lesconil;47.817;-4.217;32
+Le Faouët;48.033;-3.490;30
+Léhon;48.444;-2.046;27
+Le Palais;47.346;-3.156;26
+Le Conquet;48.361;-4.771;25
+Le Sourn;48.043;-2.989;20
+Lézardrieux;48.785;-3.108;17
+Le Faou;48.295;-4.179;17
+Le Drennec;48.534;-4.372;16
+Le Trévoux;47.895;-3.642;14
+Le Pertre;48.034;-1.037;14
+Le Minihic-sur-Rance;48.577;-2.012;13
+Le Theil-de-Bretagne;47.920;-1.430;12
+Le Fœil;48.428;-2.915;12
+Le Vieux-Marché;48.600;-3.450;11
+Le Vivier-sur-Mer;48.602;-1.775;11
+Les Champs-Géraux;48.416;-1.971;10
+Le Gouray;48.328;-2.488;10
+Le Tronchet;48.486;-1.839;9
+Le Tour-du-Parc;47.526;-2.646;9
+Le Roc-Saint-André;47.864;-2.450;9
+Les Fougerêts;47.741;-2.213;8
+Le Merzer;48.576;-3.068;8
+Leuhan;48.099;-3.785;8
+Le Juch;48.066;-4.256;8
+Le Saint;48.090;-3.562;7
+Le Haut-Corlay;48.321;-3.057;7
+Le Hinglé;48.393;-2.079;7
+Le Croisty;48.065;-3.364;7
+Lennon;48.193;-3.898;7
+Le Ferré;48.492;-1.294;6
+Le Guerno;47.583;-2.408;6
+Le Moustoir;48.266;-3.506;6
+Le Petit-Fougeray;47.928;-1.609;6
+Le Cloître-Saint-Thégonnec;48.480;-3.795;6
+Le Hézo;47.586;-2.702;6
+Le Quillio;48.241;-2.883;6
+Le Loroux;48.395;-1.066;6
+Le Cambout;48.059;-2.611;6
+Le Cloître-Pleyben;48.257;-3.890;6
+Le Sel-de-Bretagne;47.900;-1.617;6
+#FR;Centre-Val de Loire
+Le Blanc;46.634;1.063;70
+Le Poinçonnet;46.764;1.718;51
+Lèves;48.471;1.482;46
+Le Coudray;48.421;1.501;30
+Levroux;46.979;1.612;29
+Les Aix-d'Angillon;47.197;2.565;19
+Le Pêchereau;46.577;1.547;19
+Les Montils;47.495;1.298;15
+Léré;47.469;2.870;13
+Levet;46.926;2.407;13
+Le Châtelet;46.642;2.282;11
+Bailleau-l'Évêque;48.490;1.397;11
+Le Grand-Pressigny;46.920;0.804;11
+Les Bordes;46.981;1.974;10
+Le Bardon;47.845;1.652;9
+Le Magny;46.568;1.956;9
+Le Gué-de-Longroi;48.501;1.720;7
+Le Subdray;47.012;2.295;7
+Le Gault-Saint-Denis;48.233;1.483;6
+Les Hermites;47.665;0.754;6
+Saint-Léonard-en-Beauce;47.834;1.381;6
+Le Boulay;47.606;0.859;5
+Sury-près-Léré;47.485;2.867;5
+#FR;Corsica
+Levie;41.702;9.125;7
+#FR;Grand Est
+Raon-l'Étape;48.404;6.839;64
+Le Ban Saint-Martin;49.123;6.151;43
+Le Thillot;47.879;6.763;40
+Les Noës-près-Troyes;48.304;4.046;35
+Lexy;49.500;5.730;31
+Les Forges;48.177;6.388;21
+Les Hautes-Rivières;49.886;4.842;19
+Le Syndicat;48.017;6.684;18
+Lembach;49.004;7.790;18
+Le Tholy;48.082;6.744;16
+Lemberg;49.002;7.379;15
+Lérouville;48.793;5.541;14
+Les Riceys;47.994;4.370;14
+Saint-Léonard;48.216;6.944;12
+Le Ménil;47.905;6.782;11
+Leymen;47.496;7.485;11
+Le Mesnil-sur-Oger;48.947;4.023;11
+Le Chesne;49.513;4.764;10
+Lépanges-sur-Vologne;48.167;6.667;10
+Le Val-de-Guéblange;48.981;6.963;9
+Leyr;48.805;6.265;9
+Les Mesneux;49.219;3.961;9
+Lessy;49.119;6.096;9
+Les Islettes;49.109;5.003;8
+Leimbach;47.794;7.101;8
+Le Bonhomme;48.172;7.116;8
+Les Ayvelles;49.722;4.757;8
+Les Mazures;49.887;4.626;8
+Saint-Léger-près-Troyes;48.236;4.079;6
+L'Épine;48.978;4.471;6
+Le Clerjus;47.962;6.324;5
+Le Châtelet-sur-Retourne;49.416;4.279;5
+Le Plessis-Mériot;48.515;3.438;5
+#FR;Hauts-de-France
+Bruay-sur-l'Escaut;50.399;3.544;117
+Le Portel;50.706;1.576;111
+Condé-sur-l'Escaut;50.454;3.589;102
+Leers;50.682;3.244;98
+Noyelles-sous-Lens;50.431;2.872;75
+Fouquières-lès-Lens;50.428;2.913;70
+Leforest;50.439;3.065;68
+Lesquin;50.582;3.119;64
+Trith-Saint-Léger;50.317;3.483;64
+Courcelles-lès-Lens;50.417;3.017;62
+Le Touquet-Paris-Plage;50.524;1.586;57
+Loison-sous-Lens;50.438;2.853;57
+Leffrinckoucke;51.035;2.465;51
+Le Quesnoy;50.248;3.637;49
+Saint-Léonard;50.691;1.625;41
+Lestrem;50.620;2.686;39
+Lezennes;50.616;3.114;34
+Le Plessis-Belleville;49.095;2.756;31
+Éleu-dit-Leauwette;50.421;2.811;30
+Le Nouvion-en-Thiérache;50.016;3.785;30
+Lewarde;50.342;3.168;28
+Lecelles;50.468;3.401;28
+Le Crotoy;50.216;1.625;25
+Leval;50.181;3.831;24
+Le Mesnil-en-Thelle;49.178;2.286;22
+Le Meux;49.367;2.744;19
+Les Attaques;50.910;1.930;19
+Saint-Léger-lès-Domart;50.052;2.141;18
+Lécluse;50.277;3.040;16
+Le Plessis-Brion;49.464;2.891;16
+Le Doulieu;50.682;2.717;13
+Les Ageux;49.317;2.600;12
+Avilly-Saint-Léonard;49.194;2.541;10
+Le Coudray-Saint-Germer;49.412;1.839;9
+Saint-Léger-aux-Bois;49.483;2.956;9
+Lesquielles-Saint-Germain;49.932;3.618;8
+Lévignen;49.200;2.917;8
+Lesdins;49.897;3.331;8
+Le Parcq;50.379;2.098;7
+Le Mesnil-Théribus;49.301;1.987;7
+Les Moëres;51.014;2.549;7
+Les Rues-des-Vignes;50.096;3.239;7
+Le Quesnel;49.776;2.625;7
+Montigny-Lengrain;49.372;3.098;6
+Le Mont-Saint-Adrien;49.446;2.005;6
+Levergies;49.926;3.312;6
+Lederzeele;50.820;2.302;6
+Le Maisnil;50.615;2.885;6
+Le Plessier-Rozainvillers;49.751;2.554;6
+Ledringhem;50.856;2.442;5
+Le Vauroux;49.379;1.924;5
+Hem-Lenglet;50.258;3.229;5
+Le Coudray-sur-Thelle;49.306;2.124;5
+#FR;New Aquitaine
+Lescar;43.334;-0.435;97
+Le Passage;44.201;0.603;94
+Léognan;44.729;-0.601;89
+Le Haillan;44.872;-0.677;89
+Le Taillan-Médoc;44.904;-0.670;85
+Le Palais-sur-Vienne;45.864;1.323;59
+Le Pian-Médoc;44.955;-0.670;59
+Lesparre-Médoc;45.307;-0.938;54
+Le Teich;44.634;-1.024;52
+Saint-Léonard-de-Noblat;45.837;1.490;47
+Le Barp;44.608;-0.773;42
+Le Bugue;44.918;0.927;29
+Le Bois-Plage-en-Ré;46.186;-1.392;24
+Lencloître;46.814;0.328;24
+Mazères-Lezons;43.277;-0.352;23
+Lezay;46.265;-0.009;22
+Le Buisson-de-Cadouin;44.850;0.917;21
+Le Dorat;46.215;1.082;21
+Les Églisottes-et-Chalaures;45.098;-0.039;21
+Saint-Léon-sur-l'Isle;45.115;0.504;20
+Le Tallud;46.631;-0.298;19
+Le Gua;45.726;-0.944;19
+Le Lardin-Saint-Lazare;45.133;1.217;19
+Les Gonds;45.715;-0.617;18
+Le Vigen;45.752;1.289;17
+Le Porge;44.873;-1.093;16
+Poey-de-Lescar;43.351;-0.470;16
+Léon;43.878;-1.303;16
+Les Mathes;45.718;-1.148;16
+Les Ormes;46.972;0.606;15
+Le Fleix;44.875;0.251;15
+Le Mas-d'Agenais;44.411;0.217;14
+Le Verdon-sur-Mer;45.546;-1.062;13
+Le Grand-Bourg;46.160;1.645;13
+Lembras;44.885;0.524;13
+Les Peintures;45.069;-0.098;13
+Le Thou;46.084;-0.917;12
+Ledeuix;43.217;-0.620;12
+Le Pizou;45.025;0.062;12
+Saint-Léger-de-Montbrun;47.000;-0.133;12
+Celle-Lévescault;46.424;0.187;11
+Lestelle-Bétharram;43.130;-0.209;11
+Le Pin;46.863;-0.655;11
+Les Artigues-de-Lussac;44.972;-0.140;11
+Savigny-Lévescault;46.536;0.477;10
+Les Trois-Moutiers;47.063;0.020;10
+Le Temple-sur-Lot;44.379;0.525;10
+Le Grand-Village-Plage;45.861;-1.237;10
+Lédat;44.454;0.668;9
+Lesperon;43.970;-1.094;9
+Les Billaux;44.953;-0.237;9
+Les Eyzies-de-Tayac-Sireuil;44.936;1.013;9
+Saint-Dizier-Leyrenne;46.030;1.712;9
+Le Coux;44.834;0.973;9
+Le Lonzac;45.464;1.729;8
+Lée;43.288;-0.292;8
+Le Vigeant;46.225;0.650;8
+Le Busseau;46.580;-0.595;8
+Lembeye;43.450;-0.110;8
+Savignac-Lédrier;45.363;1.220;8
+Le Tourne;44.711;-0.401;8
+Lévignac-de-Guyenne;44.629;0.199;7
+Le Douhet;45.819;-0.569;7
+Le Fouilloux;45.190;-0.126;7
+Saint-Sornin-Leulac;46.199;1.297;7
+Le Pian-sur-Garonne;44.586;-0.212;7
+Les Nouillers;45.931;-0.664;7
+Lestiac-sur-Garonne;44.693;-0.374;6
+Le Rochereau;46.708;0.154;6
+Les Cars;45.681;1.072;6
+Les Portes-en-Ré;46.250;-1.500;6
+Le Chay;45.639;-0.895;6
+Léogeats;44.512;-0.367;6
+Saint-Front-sur-Lémance;44.576;0.971;6
+Sauveterre-la-Lémance;44.590;1.014;6
+Le Change;45.197;0.895;6
+Saint-Léger-Magnazeix;46.288;1.247;6
+Lésigny;46.849;0.766;6
+Lessac;46.069;0.675;5
+Le Temple;44.879;-0.991;5
+Les Touches-de-Périgny;45.908;-0.268;5
+Leignes-sur-Fontaine;46.506;0.776;5
+Les Essards;45.792;-0.759;5
+Saint-Léger;45.621;-0.584;5
+#FR;Normandy
+Les Andelys;49.246;1.412;97
+Le Mesnil-Esnard;49.413;1.145;64
+Le Tréport;50.060;1.376;61
+Le Trait;49.469;0.816;55
+Pont-l'Évêque;49.289;0.192;47
+Le Houlme;49.510;1.035;45
+Le Neubourg;49.150;0.910;39
+Le Vaudreuil;49.254;1.210;36
+Les Pieux;49.513;-1.807;34
+Saint-Léger-du-Bourg-Denis;49.433;1.158;32
+Le Bosc-Roger-en-Roumois;49.283;0.933;32
+Le Molay-Littry;49.243;-0.872;28
+Criquetot-l'Esneval;49.646;0.266;23
+Léry;49.286;1.208;22
+Le Theil-Bocage;48.883;-0.717;20
+Le Thuit-Signol;49.265;0.939;19
+Les Grandes-Ventes;49.785;1.229;19
+Lessay;49.217;-1.531;18
+Saint-Léonard;49.743;0.359;17
+Le Val-Saint-Père;48.662;-1.377;17
+Saint-Sauveur-Lendelin;49.130;-1.414;14
+Le Teilleul;48.538;-0.873;14
+Caumont-l'Éventé;49.090;-0.805;13
+Les Authieux-sur-le-Port-Saint-Ouen;49.341;1.135;12
+Les Loges;49.699;0.284;11
+Le Manoir;49.314;1.205;11
+Les Loges-Marchis;48.541;-1.088;10
+Les Damps;49.302;1.178;10
+Le Mesnil-Mauger;49.084;0.016;10
+Le Bény-Bocage;48.937;-0.839;10
+Le Merlerault;48.700;0.286;10
+La Croix-Saint-Leufroy;49.109;1.243;10
+Mesnil-sur-l'Estrée;48.770;1.301;10
+Le Sap;48.894;0.338;10
+Le Gros-Theil;49.226;0.842;9
+Le Breuil-en-Auge;49.229;0.225;9
+Saint-Clair-sur-l'Elle;49.193;-1.029;9
+Le Fresne-Camilly;49.260;-0.488;8
+Le Vieil-Évreux;49.005;1.238;8
+Le Fidelaire;48.950;0.815;8
+Le Mêle-sur-Sarthe;48.513;0.355;8
+Le Val-David;48.983;1.250;8
+Les Trois-Pierres;49.550;0.417;7
+Le Bocasse;49.600;1.083;7
+Le Plessis-Grohan;48.947;1.133;7
+Le Gué-de-la-Chaîne;48.374;0.520;7
+Le Pin;49.211;0.335;7
+Le Tronquay;49.226;-0.820;7
+Le Pin-la-Garenne;48.443;0.547;7
+Le Thuit-Anger;49.274;0.969;6
+Les Baux-de-Breteuil;48.879;0.811;6
+Le Tilleul;49.680;0.211;6
+Le Mesnil-sous-Jumièges;49.411;0.860;6
+Les Hogues;49.426;1.397;6
+Le Boulay-Morin;49.083;1.183;6
+Le Theil;49.610;-1.470;6
+Le Lorey;49.093;-1.307;6
+Le Mesnil-au-Val;49.606;-1.525;6
+Le Neufbourg;48.656;-0.949;6
+Le Vrétot;49.452;-1.710;5
+Le Mesnil-Guillaume;49.105;0.288;5
+Le Tourneur;48.964;-0.820;5
+Les Thilliers-en-Vexin;49.237;1.606;5
+Le Dézert;49.204;-1.165;5
+Le Grand-Celland;48.681;-1.185;5
+#FR;Occitanie
+Lézignan-Corbières;43.201;2.757;90
+Les Angles;43.955;4.766;83
+Le Crès;43.648;3.939;76
+Léguevin;43.600;1.232;70
+Le Soler;42.682;2.793;64
+Le Grau-du-Roi;43.539;4.136;64
+Labarthe-sur-Lèze;43.452;1.400;52
+Le Boulou;42.524;2.833;50
+Le Cap d'Agde;43.278;3.514;46
+Lectoure;43.934;0.621;45
+Le Barcarès;42.788;3.037;38
+Leucate;42.911;3.029;35
+Lespignan;43.274;3.172;29
+Les Salles-du-Gardon;44.207;4.035;28
+Le Cailar;43.676;4.236;25
+Lagardelle-sur-Lèze;43.412;1.388;24
+Lespinasse;43.712;1.385;24
+Lézat-sur-Lèze;43.276;1.347;22
+Puy-l'Évêque;44.505;1.138;22
+Le Monastère;44.342;2.580;19
+Saint-Sulpice-sur-Lèze;43.329;1.322;18
+Lévignac;43.666;1.194;18
+Les Mages;44.229;4.166;17
+Le Fousseret;43.282;1.066;16
+Les Matelles;43.730;3.809;16
+Le Bousquet-d'Orb;43.693;3.166;16
+Beaumont-sur-Lèze;43.381;1.357;16
+Le Pouget;43.592;3.525;15
+Castelnau-de-Lévis;43.940;2.085;15
+Le Fauga;43.397;1.294;15
+Le Sequestre;43.911;2.118;13
+Le Vigan-en-Quercy;44.741;1.439;13
+Lédenon;43.916;4.510;12
+Le Houga;43.775;-0.181;12
+Le Garric;44.010;2.162;12
+Lézignan-la-Cèbe;43.494;3.437;11
+Lédignan;43.989;4.107;11
+Lézan;44.013;4.051;11
+Le Malzieu-Ville;44.856;3.330;10
+Leyme;44.785;1.900;10
+Le Poujol-sur-Orb;43.580;3.060;10
+Le Montat;44.380;1.448;10
+Labastide-de-Lévis;43.928;2.010;9
+Léojac;44.017;1.450;9
+Saint-Léon;43.401;1.561;8
+Le Bosc;43.710;3.385;8
+Le Martinet;44.254;4.084;8
+Le Fossat;43.174;1.408;8
+Le Monastier-Pin-Moriès;44.517;3.250;8
+Le Bez;43.608;2.475;7
+Le Collet-de-Dèze;44.245;3.922;7
+Lédergues;44.089;2.441;7
+Les Quatre-Routes-du-Lot;45.000;1.650;7
+Le Castéra;43.673;1.141;7
+Vézins-de-Lévézou;44.279;2.953;7
+Les Angles;42.578;2.075;6
+Leuc;43.147;2.323;6
+Les Aires;43.582;3.104;6
+Lempaut;43.528;2.065;6
+Léran;42.989;1.910;6
+Le Nayrac;44.613;2.663;6
+Le Vernet;43.185;1.602;6
+Les Pujols;43.088;1.719;5
+Les Bordes-sur-Arize;43.105;1.370;5
+Le Vigan;43.991;3.606;0
+#FR;Pays de la Loire
+Les Ponts-de-Cé;47.423;-0.525;129
+Les Sorinières;47.147;-1.530;67
+Le Poiré-sur-Vie;46.769;-1.509;63
+Le Pouliguen;47.272;-2.433;54
+Le Loroux-Bottereau;47.238;-1.350;53
+Le Croisic;47.293;-2.518;46
+Les Essarts;46.774;-1.230;45
+Le Lude;47.646;0.157;45
+Le Pellerin;47.199;-1.755;41
+Le May-sur-Èvre;47.137;-0.893;41
+Legé;46.885;-1.599;39
+Le Cellier;47.320;-1.347;36
+Le Fenouiller;46.719;-1.900;34
+Le Boupère;46.796;-0.926;30
+Les Lucs-sur-Boulogne;46.844;-1.494;29
+Saint-Léger-sous-Cholet;47.093;-0.910;28
+Le Bignon;47.099;-1.491;28
+Le Landreau;47.204;-1.305;27
+Le Pallet;47.138;-1.336;26
+Les Rosiers-sur-Loire;47.352;-0.225;24
+Les Brouzils;46.887;-1.322;23
+Les Clouzeaux;46.630;-1.509;23
+Les Epesses;46.883;-0.900;23
+Le Louroux Béconnais;47.521;-0.886;22
+Les Landes-Genusson;46.964;-1.119;21
+Le Plessis-Grammoire;47.499;-0.430;21
+Les Touches;47.442;-1.431;21
+Le Grand-Lucé;47.865;0.469;20
+Le Longeron;47.018;-1.058;20
+Le Fuilet;47.283;-1.113;19
+Le Temple-de-Bretagne;47.329;-1.791;17
+Le Bourgneuf-la-Forêt;48.164;-0.971;16
+Le Perrier;46.820;-1.993;16
+Saint-Léger-des-Bois;47.461;-0.710;15
+Les Magnils-Reigniers;46.483;-1.217;14
+Le Fief-Sauvin;47.221;-1.042;14
+Le Champ-Saint-Père;46.508;-1.346;14
+Le Mesnil-en-Vallée;47.366;-0.935;14
+Le Vieil-Baugé;47.532;-0.119;13
+Le Puy-Notre-Dame;47.125;-0.235;13
+Saint-Léger-les-Vignes;47.136;-1.732;12
+Le Pin-en-Mauges;47.254;-0.899;12
+Le Breil-sur-Mérize;48.008;0.477;12
+Les Moutiers-en-Retz;47.064;-1.999;11
+Le Luart;48.070;0.587;11
+Le Langon;46.438;-0.950;11
+Saint-Clément-des-Levées;47.332;-0.184;11
+Le Gâvre;47.521;-1.748;10
+Le Plessis-Macé;47.543;-0.674;10
+Le Puiset-Doré;47.231;-1.115;10
+Le Coudray-Macouard;47.195;-0.119;9
+Les Rairies;47.651;-0.206;9
+Les Verchers-sur-Layon;47.155;-0.296;9
+Le Horps;48.396;-0.462;7
+Les Châtelliers-Châteaumur;46.855;-0.820;7
+Le Chevain;48.432;0.126;7
+Le Marillais;47.357;-1.077;7
+Le Fresne-sur-Loire;47.401;-0.928;7
+Saint-Lézin;47.250;-0.774;7
+Le Girouard;46.568;-1.600;7
+Le Poiré-sur-Velluire;46.411;-0.896;7
+Les Alleuds;47.319;-0.408;7
+Lézigné;47.636;-0.296;7
+Le Bernard;46.438;-1.471;7
+Le Pin;47.350;-2.167;6
+Le Pas;48.430;-0.701;5
+Le Gué-de-Velluire;46.373;-0.922;5
+Saint-Léonard-des-Bois;48.353;-0.078;5
+Les Ulmes;47.220;-0.179;5
+#FR;Provence-Alpes-Côte d'Azur
+Le Camas;43.295;5.394;166
+Les Moulins;43.675;7.205;155
+Les Olives;43.324;5.458;152
+Berre-l'Étang;43.478;5.170;141
+Le Pradet;43.105;6.024;123
+Le Cabot;43.259;5.417;109
+Les Caillols;43.302;5.448;97
+Les Chartreux;43.311;5.405;93
+Le Merlan;43.339;5.408;91
+Le Beausset;43.198;5.803;86
+Le Muy;43.473;6.566;85
+Le Luc;43.395;6.313;80
+Les Grands Carmes;43.300;5.373;76
+Le Canet;43.326;5.372;74
+Les Baumettes;43.226;5.416;73
+Le Chapitre;43.301;5.384;71
+Le Thor;43.929;4.995;71
+Les Aygalades;43.357;5.371;66
+L'Estaque;43.364;5.309;64
+Le Pharo;43.291;5.358;62
+Les Arcs;43.463;6.479;59
+Le Lavandou;43.137;6.366;59
+Les Arnavaux;43.335;5.380;54
+Les Trois-Lucs;43.314;5.462;51
+Le Puy-Sainte-Réparade;43.664;5.435;50
+Le Piol;43.705;7.253;50
+Le Redon;43.246;5.429;49
+Les Camoins;43.306;5.517;45
+Tourrette-Levens;43.786;7.276;43
+Les Crottes;43.323;5.368;42
+Le Castellet;43.203;5.777;41
+Le Rove;43.370;5.251;41
+Le Cannet-des-Maures;43.392;6.340;40
+Le Val;43.439;6.073;38
+Levens;43.859;7.226;38
+Le Revest-les-Eaux;43.176;5.927;37
+Le Rouret;43.679;7.015;36
+Les Mées;44.030;5.976;31
+Le Tignet;43.640;6.846;29
+Le Bar-sur-Loup;43.700;6.983;28
+Le Plan-de-la-Tour;43.333;6.550;26
+L'Escarène;43.835;7.355;24
+Le Tholonet;43.522;5.511;24
+Les Accates;43.300;5.497;18
+Le Thoronet;43.452;6.304;16
+L'Escale;44.082;6.024;13
+Les Médecins;43.354;5.455;11
+Le Monêtier-les-Bains;44.976;6.509;11
+Le Broc;43.809;7.169;11
+Le Brusquet;44.161;6.309;10
+Les Mayons;43.313;6.358;6
+Les Riaux;43.362;5.294;6
+Le Barroux;44.136;5.100;6
+Le Dévoluy;44.694;5.941;5
+#FR;Île-de-France
+Le Raincy;48.899;2.523;132
+Le Bourget;48.934;2.436;127
+Lésigny;48.744;2.615;84
+Le Plessis-Bouchard;49.000;2.233;74
+Le Mesnil-Saint-Denis;48.745;1.956;69
+Le Mesnil-le-Roi;48.938;2.126;65
+Les Essarts-le-Roi;48.717;1.901;62
+Le Perray-en-Yvelines;48.694;1.856;62
+Le Châtelet-en-Brie;48.507;2.792;50
+L'Étang-la-Ville;48.870;2.057;46
+Le Port-Marly;48.890;2.111;46
+Le Plessis-Pâté;48.611;2.323;40
+Leuville-sur-Orge;48.617;2.267;40
+Le Thillay;49.007;2.472;39
+Le Coudray-Montceaux;48.564;2.500;30
+Lévis-Saint-Nom;48.717;1.950;18
+Les Molières;48.673;2.070;18
+Les Loges-en-Josas;48.764;2.140;15
+Le Val-Saint-Germain;48.566;2.065;15
+Saint-Léger-en-Yvelines;48.722;1.766;14
+Montigny-Lencoup;48.452;3.065;14
+Les Alluets-le-Roi;48.914;1.918;13
+Leudeville;48.566;2.327;13
+Le Pin;48.915;2.628;11
+Le Tremblay-sur-Mauldre;48.778;1.878;10
+Les Bréviaires;48.708;1.814;10
+Le Mesnil-Aubry;49.052;2.399;10
+Les Granges-le-Roi;48.502;2.020;10
+Les Mesnuls;48.756;1.845;9
+Les Ormes-sur-Voulzie;48.464;3.230;9
+Le Vaudoué;48.357;2.518;8
+Le Mesnil-Amelot;49.018;2.594;8
+Les Écrennes;48.505;2.858;7
+Lesches;48.910;2.782;6
+Léchelle;48.578;3.388;6
+Le Perchay;49.111;1.933;5
+#GA;Haut-Ogooué
+Lékoni;-1.584;14.259;88
+#GA;Ngouni
+Lébamba;-2.212;11.470;93
+#GB;England
+Leytonstone;51.569;0.008;547
+Lee;51.456;0.005;146
+Leyton;51.560;-0.008;142
+Leicester Forest East;52.625;-1.218;138
+Lees;53.538;-2.073;126
+Leominster;52.226;-2.745;109
+Little Lever;53.563;-2.378;101
+Saint Leonards-on-Sea;50.856;0.545;100
+Leverstock Green;51.748;-0.433;97
+Ledbury;52.036;-2.426;89
+Leavesden Green;51.695;-0.407;86
+Lee-on-the-Solent;50.802;-1.202;72
+Leiston;52.206;1.578;65
+East Leake;52.830;-1.181;63
+St Leonards;50.831;-1.844;60
+Chapel Saint Leonards;53.217;0.317;35
+Leysdown-on-Sea;51.397;0.922;30
+Great Leighs;51.828;0.506;27
+Lechlade;51.694;-1.691;25
+Leven;53.890;-0.318;24
+Lenham;51.237;0.719;22
+Leyburn;54.310;-1.830;22
+Leconfield;53.877;-0.457;21
+Leasingham;53.026;-0.426;16
+North Leigh;51.814;-1.441;16
+Three Legged Cross;50.850;-1.883;15
+Old Leake;53.031;0.099;12
+High Legh;53.351;-2.454;11
+Uny Lelant;50.183;-5.440;11
+Leek Wootton;52.318;-1.579;10
+Lesbury;55.398;-1.628;10
+Leafield;51.835;-1.544;9
+Levens;54.269;-2.787;8
+Kingston near Lewes;50.858;-0.022;8
+Ley Hill;51.708;-0.569;7
+Lee;51.731;-0.700;7
+Burton Leonard;54.069;-1.501;7
+Legbourne;53.339;0.053;6
+Leintwardine;52.362;-2.876;6
+Letcombe Regis;51.577;-1.452;6
+Lea;51.575;-2.063;6
+Ledsham;53.763;-1.309;2
+Leigh-on-Sea;51.543;0.649;0
+Leigh;52.177;-2.316;0
+Leigh;51.617;-1.900;0
+Ledston;53.753;-1.344;0
+Ledsham;53.267;-2.967;0
+Lea;51.900;-2.500;0
+#GB;Scotland
+Leven;56.200;-3.000;90
+Lenzie;55.928;-4.154;86
+Lerwick;60.153;-1.144;68
+Lesmahagow;55.637;-3.887;44
+Lennoxtown;55.973;-4.200;41
+Leslie;56.200;-3.217;30
+Leuchars;56.382;-2.883;22
+Milton of Leys;57.451;-4.176;17
+Letham;56.627;-2.771;16
+#GB;Wales
+Leeswood;53.133;-3.095;23
+Letterston;51.928;-4.991;12
+#GE;Abkhazia
+Leselidze;43.391;40.013;10
+#GE;Racha-Lechkhumi and Kvemo Svaneti
+Lentekhi;42.789;42.722;10
+#GN;Labé Region
+Lélouma;11.424;-12.682;53
+#GR;Attica
+Leondárion;37.987;23.855;59
+#GR;Central Macedonia
+Leptokaryá;40.060;22.561;36
+Lefkónas;41.100;23.497;35
+Lefkádia;40.653;22.119;9
+#GR;East Macedonia and Thrace
+Lefkópetra;41.136;24.979;7
+#GR;Ionian Islands
+Lefkáda;38.830;20.704;87
+Lefkímmi;39.423;20.071;56
+#GR;Peloponnese
+Leonídio;37.167;22.858;30
+Lékhaio;37.933;22.850;27
+Levídion;37.683;22.296;10
+Lefkákia;37.560;22.861;9
+#GR;South Aegean
+Leipsoí;37.283;26.767;0
+#GR;Thessaly
+Káto Lekhónia;39.331;23.040;18
+Áno Lekhónia;39.328;23.054;12
+#GR;West Greece
+Lechainá;37.933;21.267;37
+Lepenoú;38.708;21.290;21
+Lesíni;38.452;21.232;8
+#GR;West Macedonia
+Léchovo;40.584;21.492;8
+Levaía;40.645;21.703;7
+Néa Léfki;40.507;21.241;6
+#GT;Huehuetenango
+Nuevo León;15.794;-91.092;100
+#GY;Upper Takutu-Upper Essequibo
+Lethem;3.373;-59.800;39
+#HK;Central and Western
+Mid Levels;22.284;114.150;155
+#HK;Eastern District
+Lei King Wan;22.284;114.223;64
+#HK;Sham Shui Po District
+Lei Cheng Uk Estate;22.339;114.159;113
+#HN;Comayagua Department
+Lejamaní;14.367;-87.707;58
+#HN;Francisco Morazán Department
+Lepaterique;14.067;-87.467;21
+#HN;Gracias a Dios Department
+Puerto Lempira;15.266;-83.774;50
+#HR;County of Osijek-Baranja
+Levanjska Varoš;45.316;18.184;2
+#HR;Koprivnica-Križevci
+Legrad;46.297;16.857;9
+#HR;Lika-Senj
+Ličko Lešće;44.805;15.325;6
+#HR;Sisak-Moslavina
+Lekenik;45.586;16.211;17
+#HR;Split-Dalmatia
+Lećevica;43.642;16.350;2
+#HR;Varaždin
+Lepoglava;46.211;16.036;34
+#HR;Zagreb
+Hrvatski Leskovac;45.743;15.890;27
+#HT;Grand'Anse
+Les Irois;18.405;-74.453;23
+Les Abricots;18.649;-74.308;12
+#HT;Sud
+Les Anglais;18.305;-74.220;82
+#HU;Fejér
+Lepsény;46.990;18.244;32
+#HU;Győr-Moson-Sopron
+Lébény;47.736;17.391;32
+Levél;47.894;17.204;26
+#HU;Hajdú-Bihar
+Létavértes;47.383;21.900;72
+#HU;Pest County
+Leányfalu;47.718;19.086;41
+Letkés;47.885;18.774;10
+#HU;Somogy County
+Lengyeltóti;46.670;17.644;34
+#HU;Szabolcs-Szatmár-Bereg
+Levelek;47.963;21.985;29
+#HU;Tolna County
+Lengyel;46.372;18.368;7
+#HU;Zala County
+Lenti;46.624;16.539;84
+Letenye;46.433;16.726;45
+#ID;Bali
+Legian;-8.704;115.170;100
+Lembongan Kawan;-8.690;115.440;0
+Banjar Lembean;-8.291;115.279;0
+Banjar Lebah;-8.533;115.406;0
+Lebahseri;-8.250;114.931;0
+Banjar Lebahsari;-8.545;115.175;0
+#ID;Banten
+Leuwidamar;-6.513;106.193;0
+Lebakkeusik;-6.601;105.952;0
+Leuwibuleud;-6.683;105.857;0
+Lebaktipar;-6.943;106.337;0
+Leuwibuaya;-6.811;105.697;0
+Lebak;-6.641;105.875;0
+Leuwigede;-6.497;105.834;0
+Leuweungkolot;-6.393;105.929;0
+Legokkopra;-6.397;105.959;0
+Lengor;-6.228;106.110;0
+Lebak;-6.237;106.012;0
+Lebakmasjid;-6.605;106.087;0
+Leuwisema;-6.528;106.374;0
+Lebakgempol;-6.468;106.091;0
+#ID;Central Java
+Leran;-6.644;111.471;0
+Lengkong;-6.709;111.215;0
+Ledok;-6.727;111.237;0
+Legok;-6.746;111.193;0
+Legok;-6.761;111.313;0
+Legoknyenang;-7.174;108.829;0
+Legok;-7.217;108.830;0
+#ID;East Java
+Lenteng;-7.028;113.784;0
+Ledokombo;-8.135;113.875;0
+Lebak;-6.886;113.785;0
+Leran;-7.022;111.719;0
+Ledok;-7.099;111.737;0
+Lembung Lor;-7.015;112.425;0
+Krajan Ledokombo;-8.120;113.861;0
+Leran Kulon;-6.923;112.151;0
+Leran Wetan;-6.923;112.154;0
+Lembor;-6.928;112.235;0
+Krajan Satu B Lebakharjo;-8.302;112.903;0
+Lembung Tengah;-7.162;113.562;0
+Lebak Timur;-6.940;112.838;0
+Lendan;-6.903;112.971;0
+Lekedalem;-6.979;113.326;0
+Lembanah;-7.104;113.636;0
+Lebak;-6.888;113.654;0
+Lenteng;-6.954;113.739;0
+#ID;East Nusa Tenggara
+Lewobelen;-8.273;123.394;0
+Lewotobi;-8.576;122.836;0
+Lewotolok;-8.265;123.469;0
+Lewoeleng;-8.336;123.626;0
+Lewolaga;-8.420;122.809;0
+Lewohala;-8.283;122.954;0
+Lelogama;-9.711;123.954;0
+Lela;-8.729;122.173;0
+Lekebai;-8.712;122.076;0
+Lewolere;-8.348;122.960;0
+Leramatang;-8.365;123.572;0
+Lengkoajang;-8.507;120.679;0
+Lena;-8.761;121.301;0
+Leteloko;-9.605;119.019;0
+Leof;-9.577;124.624;0
+Lewe;-8.744;120.645;0
+Lekosoro;-8.783;120.979;0
+Lete;-8.741;120.771;0
+Ledeunu;-10.606;121.611;0
+Lederaba;-10.574;121.722;0
+Lenakapa;-10.601;121.756;0
+Leteki;-10.900;122.902;0
+Lekik;-10.773;123.100;0
+Letkole;-9.685;123.804;0
+Leloboko;-9.701;123.929;0
+Leloboko;-9.684;124.188;0
+Lewolang;-8.265;124.428;0
+Leuwohung;-8.173;123.792;0
+Lewutung;-8.190;123.813;0
+Leuburi;-8.211;123.816;0
+Leudawan;-8.219;123.814;0
+Leutubung Satu;-8.228;123.809;0
+Leubatang;-8.248;123.758;0
+Leuweheq;-8.228;123.741;0
+Leuwayang;-8.197;123.748;0
+Lewodoli;-8.349;123.654;0
+Lerahinga;-8.369;123.555;0
+Lerek;-8.523;123.546;0
+Lewokukung;-8.447;123.447;0
+Lewuka;-8.498;123.448;0
+Lewopao;-8.382;123.266;0
+Lewokemie;-8.283;123.275;0
+Lewoblolong;-8.315;123.279;0
+Lewopenutung;-8.562;123.354;0
+Lewoduli;-8.354;123.226;0
+Lewobelek;-8.310;123.229;0
+Lewotukan;-8.320;123.230;0
+Lewolen;-8.347;123.210;0
+Lewonara;-8.357;123.172;0
+Leter;-8.321;123.120;0
+Lebao;-8.323;123.006;0
+Lewograran;-8.476;123.030;0
+Lemboleng;-8.488;123.076;0
+Lewohokeng;-8.586;122.891;0
+Lewotola;-8.292;122.919;0
+Lewoloba;-8.324;122.931;0
+Lewoluo;-8.317;122.791;0
+Leworook;-8.387;122.828;0
+Lewokluok;-8.395;122.851;0
+Lei;-8.310;121.705;0
+Lengkorandang;-8.347;120.784;0
+#ID;Gorontalo
+Lemito;0.542;121.571;0
+#ID;Maluku
+Leksula;-3.773;126.538;0
+#ID;Riau
+Muara Lembu;-0.381;101.340;0
+#ID;Riau Islands
+Pancur Biru Lestari II;1.031;104.055;10
+Letung;2.989;105.707;0
+#ID;South Sulawesi
+Lempokasi;-3.456;120.366;0
+#ID;West Java
+Lewo;-7.068;108.055;0
+Leuwipicung;-7.716;108.077;0
+Leuwihalang;-7.699;108.285;0
+Lengkong;-7.131;106.693;0
+Lemahputih;-7.010;108.170;0
+Leles;-7.370;106.982;0
+Leles;-7.110;107.899;0
+Lebakwangi;-7.017;108.602;0
+Sidoger Lebak;-6.593;106.513;0
+Lebakhuni;-6.518;106.463;0
+Leuwinanggung Satu;-7.300;106.638;0
+Lembur Tengah;-7.648;107.728;0
+Legokbuluh;-7.226;107.122;0
+Ciela Lebak;-7.267;107.837;0
+Lemahsari;-7.191;107.968;0
+Lengkongjaya;-7.200;107.929;0
+Lengkongsari;-7.412;108.016;0
+Cicapar Lebak;-7.184;108.032;0
+Lengkongjaya;-7.513;108.160;0
+Leuwibodas;-7.254;108.135;0
+Leuwidahu;-7.304;108.211;0
+Lengkong;-7.395;108.288;0
+Lemburwarung;-7.335;108.263;0
+Lebakwangi;-7.032;108.269;0
+Legok Satu;-7.110;108.360;0
+Lembursawah;-7.506;108.377;0
+Manis Legokherang;-7.160;108.573;0
+Legok;-7.019;106.955;0
+Lengkongbarang;-7.571;108.281;0
+#ID;West Nusa Tenggara
+Lembar;-8.726;116.074;100
+Lenangguar;-8.736;117.365;0
+Lekong;-8.535;116.966;0
+Lela;-8.441;118.751;0
+Lepak;-8.705;116.501;0
+Gubuk Leuk;-8.618;116.608;0
+Lendangtampel Daya;-8.613;116.287;0
+Lendangara Satu;-8.609;116.372;0
+Lekor Barat;-8.730;116.435;0
+Lelongken;-8.323;116.497;0
+Leu;-8.507;118.624;0
+#IE;Connacht
+Leitrim;53.991;-8.064;6
+#IE;Leinster
+Leighlinbridge;52.736;-6.973;8
+#IE;Munster
+Lehinch;52.933;-9.337;6
+#IE;Ulster
+Leifear;54.832;-7.484;16
+#IL;Central District
+H̱erev Le’Et;32.401;34.916;10
+#IL;Southern District
+Lehavim;31.373;34.816;64
+#IM;Lezayre
+Lezayre;54.317;-4.417;0
+#IN;Andhra Pradesh
+Lebur Bit ? I;14.504;80.083;31
+#IN;Arunachal Pradesh
+Lemmi;27.147;93.246;0
+#IN;Chhattisgarh
+Lelanga;22.392;83.581;82
+Nai-Ledri;23.177;82.199;53
+#IN;Mizoram
+Lengpui;23.832;92.626;33
+#IN;Tripura
+Lebachhara;23.396;91.734;53
+#IR;Bushehr
+Leylak;28.885;51.037;5
+#IR;East Azerbaijan
+Leylān;37.011;46.206;64
+#IR;Gilan Province
+Lemīr;38.230;48.886;6
+#IR;Hamadan Province
+Les̄gā’;34.990;48.544;20
+#IR;Māzandarān
+Ya‘qūb Lengeh;36.842;53.349;12
+Ledār;36.334;52.664;5
+#IT;Abruzzo
+Lettomanoppello;42.243;14.038;30
+Lecce Nei Marsi;41.934;13.684;17
+Villa Lempa;42.793;13.644;11
+Lentella;41.996;14.677;6
+Villa San Leonardo;42.311;14.400;5
+Lettopalena;42.003;14.157;4
+#IT;Aosta Valley
+San Leonardo;45.824;7.181;2
+#IT;Apulia
+Leverano;40.289;17.997;136
+Monteroni di Lecce;40.319;18.092;132
+Lequile;40.306;18.140;81
+San Cesario di Lecce;40.302;18.161;70
+Lesina;41.861;15.353;60
+Leporano Marina;40.379;17.310;49
+Muro Leccese;40.103;18.337;49
+San Donato di Lecce;40.267;18.183;45
+Castri di Lecce;40.274;18.262;29
+Leporano;40.382;17.334;26
+Caprarica di Lecce;40.261;18.244;26
+Morciano di Leuca;39.847;18.311;23
+Minervino di Lecce;40.090;18.421;23
+Leuca;39.799;18.358;13
+Santa Maria di Leuca;39.800;18.357;13
+#IT;Calabria
+Le Castella;38.910;17.022;11
+San Leonardo di Cutro;38.952;16.981;8
+Cavora-Lenticchia;38.952;16.557;7
+#IT;Campania
+Lettere;40.705;14.545;56
+San Leucio del Sannio-Cavuoti;41.074;14.757;16
+Lentiscosa;40.022;15.383;9
+Le Selve;40.774;14.781;6
+Letino;41.453;14.255;5
+#IT;Emilia-Romagna
+Lesignano de'Bagni;44.643;10.300;38
+Lentigione-Sorbolo a Mane;44.867;10.483;22
+Lesignana;44.685;10.893;8
+Levizzano Rangone;44.485;10.910;7
+Lemizzone;44.733;10.754;5
+#IT;Friuli Venezia Giulia
+Ronchi dei Legionari;45.827;13.504;119
+Lestans;46.158;12.889;11
+Lestizza;45.957;13.142;9
+San Leonardo;46.098;12.682;7
+San Leonardo;46.119;13.531;1
+#IT;Lazio
+Parco Leonardo;41.800;12.300;42
+Le Rughe;42.069;12.376;29
+Lenola;41.405;13.459;29
+Le Forna;40.925;12.969;13
+Leonessa;42.569;12.960;11
+Castel di Leva;41.777;12.546;6
+#IT;Liguria
+Lerici;44.076;9.911;88
+Levanto;44.174;9.617;41
+Leivi;44.353;9.311;22
+Le Grazie;44.067;9.834;16
+Lerca;44.404;8.650;6
+Casanova Lerrone;44.032;8.047;3
+#IT;Lombardy
+Lentate sul Seveso;45.676;9.118;110
+Leno;45.369;10.217;102
+Lesmo;45.649;9.307;80
+San Giorgio Su Legnano;45.574;8.914;67
+Leffe;45.798;9.884;45
+Levata;45.125;10.768;34
+Levate;45.625;9.624;33
+Leggiuno;45.876;8.621;30
+Lezzeno;45.944;9.185;20
+Lenno;45.973;9.191;18
+Ponte di Legno;46.259;10.510;13
+Lenna;45.943;9.679;5
+Lemna;45.858;9.160;3
+#IT;Piedmont
+Leini;45.183;7.714;136
+Borgata Lesna;45.064;7.621;100
+Lesa;45.821;8.560;20
+Villaggio Leumann;45.071;7.560;20
+Lesna;45.054;7.620;17
+Lessolo;45.478;7.816;14
+Lessona;45.587;8.194;14
+San Pietro Val Lemina;44.907;7.311;12
+Lenta;45.557;8.384;8
+Lerma;44.636;8.713;6
+Levaldigi;44.557;7.622;6
+Lesegno;44.401;7.969;4
+Lequio Tanaro;44.560;7.882;4
+Levone;45.317;7.606;4
+Lequio Berria;44.606;8.098;2
+Lemie;45.229;7.292;1
+Levice;44.538;8.155;0
+#IT;Sardinia
+Lei;40.306;8.919;5
+#IT;Sicily
+Leonforte;37.642;14.398;138
+San Leone Mosè;37.265;13.584;133
+Lercara Friddi;37.747;13.604;67
+Rocca di Capri Leone;38.107;14.710;42
+Letojanni;37.880;15.307;27
+Leni;38.555;14.825;4
+Capri Leone;38.087;14.730;3
+#IT;The Marches
+Le Grazie di Ancona;43.601;13.515;64
+Le Cozze;43.596;13.314;9
+#IT;Trentino-Alto Adige
+Levico Terme;46.012;11.304;62
+San Leonardo in Passiria;46.813;11.246;17
+Nova Levante;46.429;11.539;15
+Molina di Ledro;45.871;10.774;11
+Leone-Santa Elisabetta;46.732;11.649;10
+Pieve di Ledro;45.888;10.731;4
+#IT;Tuscany
+Le Casine-Perignano-Spinelli;43.600;10.583;33
+Leccio;43.699;11.467;8
+Le Botteghe;43.744;10.817;6
+#IT;Umbria
+Lerchi;43.476;12.199;6
+#IT;Veneto
+Lendinara;45.083;11.603;75
+Legnaro;45.342;11.965;68
+San Vito di Leguzzano;45.685;11.389;32
+Covolo-Levada;45.848;12.005;24
+Preara-Moraro-Levà Nord;45.680;11.543;20
+Lentiai;46.045;12.021;14
+Levada;45.734;12.471;14
+Levà;45.666;11.533;9
+Levada;45.624;12.057;9
+Levego;46.157;12.265;8
+Via Monti Lessini;45.435;11.042;0
+#JE;St Clement
+Le Hocq;49.168;-2.062;0
+#KH;Kampong Chhnang
+Lech;12.416;104.752;43
+Kampong Leaeng;12.274;104.727;0
+#KH;Kampong Thom
+Aachar Leak;12.726;104.894;58
+#KH;Kampot
+Sdach Kong Khang Lech;10.630;104.536;46
+Trapeang Sala Khang Lech;10.717;104.600;43
+#KH;Kandal
+Leuk Daek;11.175;105.229;0
+#KH;Prey Veng
+Kampong Leav;11.493;105.343;0
+#KZ;North Kazakhstan
+Leningradskoye;53.533;71.543;0
+#KZ;Pavlodar Region
+Leninskiy;52.253;76.782;86
+#KZ;Zhetysu Region
+Lepsi;46.234;78.940;9
+#LC;Dennery
+Au Leon;13.946;-60.908;14
+#LS;
+Lejone;-29.109;28.488;22
+#LT;Alytus
+Leipalingis;54.091;23.859;16
+#LT;Vilnius
+Lentvaris;54.644;25.052;100
+#LU;Esch-sur-Alzette
+Leudelange;49.568;6.065;19
+#LU;Remich
+Lenningen;49.600;6.367;3
+#MA;Fes-Meknes
+Lemhaya;33.977;-5.251;64
+Aïn Leuh;33.290;-5.339;54
+#MC;Municipality of Monaco
+Les Révoires;43.734;7.413;25
+#MD;Cahul
+Lebedenco;45.863;28.289;6
+#MD;Leova
+Leova;46.482;28.253;143
+#MK;Zhelino
+Dolna Lešnica;41.957;21.060;5
+#ML;Sikasso
+Leleni;12.389;-5.245;0
+#MM;Yangon
+Let Pan Gwa;16.762;96.067;33
+Man Ga leik;16.482;95.965;27
+Let Khaik;16.522;96.070;27
+Let Pan;17.062;96.250;9
+Let Khoke Kone;16.339;96.162;8
+#MQ;Martinique
+Le Gros-Morne;14.700;-61.000;110
+Le Lorrain;14.833;-61.056;83
+Le Marin;14.472;-60.870;79
+Le Vauclin;14.545;-60.838;78
+Les Trois-Îlets;14.539;-61.034;57
+Le Morne-Rouge;14.776;-61.136;55
+#MR;Gorgol
+Lexeiba Un;16.225;-13.141;114
+#MU;Grand Port
+L’Escalier;-20.470;57.612;79
+#MX;Aguascalientes
+San Luis de Letras;22.137;-102.296;10
+#MX;Baja California
+Nuevo León;32.410;-115.189;37
+Ejido General Leandro Valle;30.622;-115.966;12
+Colonia Militar Elpidio Berlanga de León;30.800;-116.026;7
+#MX;Baja California Sur
+Ley Federal de Aguas Número Uno;25.336;-111.639;5
+#MX;Campeche
+Lerma;19.804;-90.601;83
+El Lechugal;18.602;-90.424;7
+#MX;Chiapas
+Nuevo León;16.486;-92.571;28
+Tocob Leglemal;17.234;-92.378;21
+Nuevo Francisco León;17.030;-91.322;14
+Doctor Samuel León Brindis;17.435;-91.932;13
+González de León;16.506;-92.057;10
+Leoncillos;14.768;-92.406;9
+Lelenchij;16.840;-92.412;8
+Doctor Samuel León Brindis;15.507;-92.971;6
+San Antonio Nuevo León;17.159;-92.552;6
+#MX;Chihuahua
+Fernández Leal;30.850;-108.285;9
+#MX;Coahuila
+Lequeitio;25.846;-103.279;19
+Nuevo León;25.719;-103.295;15
+#MX;Durango
+León Guzmán;25.501;-103.659;33
+Sebastián Lerdo de Tejada;23.954;-104.636;17
+#MX;Guanajuato
+Los Dolores (Las Quince Letras);21.318;-100.566;18
+#MX;Guerrero
+Guadalupe Mano de León;16.892;-98.172;6
+#MX;Hidalgo
+Unidad Habitacional Antonio Osorio de León (Bojay);20.044;-99.245;21
+#MX;Jalisco
+Guadalupe de Lerma;20.341;-102.361;11
+#MX;Michoacán
+El Letrero;18.962;-102.109;19
+Las Letras;20.231;-101.434;12
+Casimiro Leco (El Cerecito);19.767;-101.970;5
+#MX;Morelos
+Jonacatepec de Leandro Valle;18.681;-98.804;81
+#MX;México
+Joquicingo de León Guzmán;19.049;-99.531;40
+Mayorazgo de León;19.469;-99.747;40
+Colonia Río Lerma (Tic Ti);19.806;-99.897;23
+Sebastián Lerdo de Tejada;19.390;-99.725;17
+Mesa de los Leones;19.613;-99.083;6
+#MX;Nayarit
+Valle Lerma;21.812;-105.103;9
+San Leonel;21.350;-104.702;7
+#MX;Oaxaca
+Zocoteaca de León;16.638;-98.003;12
+San Antonio de León;17.697;-97.735;6
+San Pedro Leapi;16.334;-96.128;5
+#MX;Puebla
+Barrio de Nuevo León;19.089;-98.290;21
+Leacaman;20.099;-97.643;19
+Ixtahuiata (La Legua);19.844;-97.336;13
+Cruz de León;19.582;-97.870;5
+#MX;Quintana Roo
+Leona Vicario;20.990;-87.202;57
+#MX;San Luis Potosí
+Lejem;21.609;-98.866;6
+#MX;Sinaloa
+Sinaloa de Leyva;25.822;-108.223;52
+Gabriel Leyva Velázquez;25.791;-108.563;25
+Gabriel Leyva Solano (Zapotillo Dos);25.883;-109.009;14
+Gabriel Leyva Velázquez (La Escalera);25.449;-108.197;8
+Jahuara Primero (Los Leyva);26.003;-108.913;5
+Ezequiel Leyva (Tacuache);24.714;-107.796;5
+#MX;Tabasco
+Álvaro Obregón 2da. Sección (El Lechugal);18.393;-92.791;11
+Lerdo de Tejada 2da. Sección;17.785;-92.650;6
+Leona Vicario;17.692;-91.542;5
+Pedregal Moctezuma 2da. Sección (Leyva);17.635;-93.627;5
+#MX;Veracruz
+Córdoba (Santa Leticia);18.909;-96.979;117
+San Marcos de León;19.423;-96.964;73
+Colonia Lealtad;17.963;-94.903;35
+Manuel León;18.852;-96.870;23
+El Lencero;19.489;-96.816;19
+San Leoncio Jamaya;20.313;-97.579;10
+Cerro de León;19.630;-97.209;9
+Lealtad de Muñoz;17.875;-95.699;8
+Leona Vicario;19.854;-96.801;8
+Lerdo de Tejada;19.687;-97.242;7
+San Leopoldo;18.382;-95.315;5
+#MX;Yucatán
+Leona Vicario;20.909;-89.601;28
+Lepan;20.713;-89.497;12
+#MY;Kedah
+Lepai;6.083;100.367;34
+Lengkuas;6.028;100.382;14
+#MY;Kelantan
+Kampung Lemal;6.030;102.141;0
+#MY;Negeri Sembilan
+Lenggeng;2.856;101.942;131
+#MY;Pahang
+Sungai Lembing;3.918;103.036;50
+Kampung Ladang Sawit Lepar;3.583;103.096;14
+#MY;Perak
+Lenggong;5.106;100.968;127
+#MY;Selangor
+Kampung Olak Lempit;2.836;101.595;60
+#NA;Omaheke Region
+Leonardville;-23.505;18.791;14
+#NG;Bauchi
+Lere;9.711;9.340;146
+#NG;Benue State
+Lessel;7.127;9.020;0
+#NG;Niger State
+Lemu;9.396;6.028;0
+#NL;Friesland
+Lemmer;52.846;5.709;100
+#NL;Gelderland
+Leesten;52.128;6.232;100
+Lent;51.862;5.867;92
+Beneden-Leeuwen;51.883;5.515;69
+Boven-Leeuwen;51.885;5.553;22
+Leuth;51.839;5.992;16
+#NL;Groningen
+Leens;53.360;6.379;17
+#NL;Limburg
+Leuken;51.253;5.735;38
+Leunen;51.510;5.979;23
+Leeuwen;51.210;5.999;11
+Leveroy;51.249;5.847;8
+Lemiers;50.786;5.993;7
+#NL;North Brabant
+Leende;51.351;5.554;35
+Leest;51.610;5.543;28
+Lepelstraat;51.548;4.276;14
+Lennisheuvel;51.572;5.315;9
+#NL;North Holland
+Leliegracht en omgeving;52.375;4.887;18
+Leidsebuurt-Noordoost;52.363;4.885;11
+Leidsegracht-Zuid;52.367;4.886;7
+Leidsegracht-Noord;52.368;4.885;7
+#NL;South Holland
+Nieuw-Lekkerland;51.889;4.687;95
+Leimuiden;52.224;4.669;10
+#NL;Utrecht
+Leidsche Rijn;52.095;5.046;493
+Leersum;52.012;5.428;64
+Leusden-Zuid;52.117;5.406;52
+#NO;Akershus
+Leirsund;59.997;11.087;12
+#NO;Innlandet
+Lena;60.674;10.813;12
+Leira;60.970;9.295;8
+Lesja;62.118;8.864;0
+#NO;Nordland
+Leknes;68.147;13.612;36
+Leland;66.064;12.943;7
+Leinesfjorden;67.775;15.015;0
+#NO;Troms
+Lenvik;69.443;18.156;117
+#NO;Trøndelag
+Leknes;65.100;11.700;0
+#NO;Vestland
+Leirvik;59.780;5.501;141
+#NO;Østfold
+Lervik;59.271;10.746;23
+#NZ;Auckland
+Leigh;-36.283;174.817;35
+#NZ;Canterbury
+Leeston;-43.767;172.300;25
+Leithfield;-43.200;172.733;10
+#PA;Herrera Province
+Leones Arriba;7.770;-80.851;1
+#PA;Panamá
+Parque Lefevre;9.023;-79.479;370
+#PA;Panamá Oeste Province
+Playa Leona;8.789;-79.772;6
+#PA;Veraguas Province
+Leones Arriba;7.754;-81.116;1
+#PE;Amazonas
+Levanto;-6.308;-77.899;5
+#PE;Junin
+Leticia;-11.377;-75.752;0
+#PE;Lambayeque
+José Leonardo Ortiz;-6.743;-79.851;0
+#PE;Piura
+La Legua - San Jacinto;-5.236;-80.659;75
+#PE;San Martín Department
+Ledoy;-7.129;-76.649;9
+Leoncio Prado;-6.984;-76.259;7
+#PG;Gulf Province
+Lelefiru;-8.084;146.062;12
+#PH;Calabarzon
+Lemery;13.881;120.914;0
+#PH;Central Luzon
+Lennec;15.684;120.734;31
+#PH;Central Visayas
+Lepanto;9.684;123.403;25
+#PH;Davao Region
+New Leyte;7.500;125.750;28
+#PH;Eastern Visayas
+Leyte;11.367;124.482;72
+#PH;Ilocos
+Lepa;15.884;120.451;89
+Leones East;16.363;120.392;27
+#PH;Mimaropa
+Leuteboro;13.061;121.375;38
+#PH;Soccsksargen
+Lebak;6.644;124.066;0
+#PH;Western Visayas
+Leon;10.781;122.389;52
+Lemery;11.226;122.927;32
+Leganes;10.787;122.589;25
+#PH;Zamboanga Peninsula
+Legrada;7.633;123.305;40
+Leon Postigo;8.155;122.931;38
+#PK;Punjab
+Chak One Hundred Thirty-eight Nine Left;30.560;72.967;131
+Chak Ninety-eight -Nine Left;30.595;73.113;95
+Chak One Hundred Twelve -Nine Left;30.536;73.139;95
+Chak One Hundred Ninety Nine A Left;30.626;72.925;83
+Chak Ninety-nine -Nine Left;30.617;73.122;81
+Chak One Hundred Eighty-six Nine Left;30.587;72.953;79
+Chak One Hundred Eighty-five A Nine Left;30.564;72.929;77
+Chak One Hundred Eighty-seven Nine Left;30.606;72.957;72
+Chak One Hundred Twenty-nine -Nine Left;30.568;73.013;72
+Chak One Hundred Eight -Nine Left;30.560;73.093;67
+Chak One Hundred Forty-two Nine Left;30.552;72.948;65
+Chak One Hundred Thirty-nine Nine Left;30.530;72.989;64
+Chak One Hundred Eighteen Nine Left;30.478;73.056;63
+Chak One Hundred Twenty -Fifteen Left;30.370;72.404;62
+Chak One Hundred -Nine Left;30.594;73.090;61
+Chak One Hundred Ten -Nine Left;30.564;73.139;57
+Chak One Hundred Forty Nine Left;30.498;72.985;56
+Chak Three Ten Left;30.582;72.881;56
+Chak One Hundred Four -Nine Left;30.595;73.030;54
+Chak One Hundred Twenty-one Nine Left;30.429;73.008;54
+Chak One Hundred Fifty-three -Nine Left;30.445;72.992;53
+Chak One Hundred Seventeen Nine Left;30.498;73.080;52
+Chak One Hundred Forty-three Nine Left;30.530;72.940;52
+Chak One Hundred Thirty-two -Nine Left;30.623;73.013;52
+Chak One Hundred Eighty-eight Nine A Left;30.622;72.960;52
+Chak One Hundred Forty-one Nine Left;30.516;72.964;51
+Chak One Hundred Six -Nine Left;30.569;73.051;50
+#PL;Greater Poland
+Łęczyca;52.308;16.875;8
+Łęka Opatowska;51.212;18.107;7
+Lędyczek;53.537;16.962;5
+#PL;Lesser Poland
+Łętownia;49.697;19.871;28
+Leńcze;49.899;19.735;14
+Leśnica;49.401;20.060;12
+Łęki;49.835;20.017;10
+#PL;Lower Silesia
+Leśnica-Ratyń-Pustki;51.142;16.848;87
+Leśna;51.024;15.264;46
+Legnickie Pole;51.144;16.242;13
+Lewin Kłodzki;50.406;16.291;12
+#PL;Lublin
+Leśna Podlaska;52.133;23.028;9
+#PL;Lubusz
+Łęknica;51.541;14.736;26
+Lemierzyce;52.567;14.915;6
+#PL;Mazovia
+Lesznowola;52.091;20.935;54
+Podkowa Leśna;52.122;20.727;38
+Jedlnia-Letnisko;51.431;21.335;37
+Garbatka-Letnisko;51.483;21.611;33
+Leszno;52.258;20.591;33
+Dziekanów Leśny;52.352;20.851;15
+Lelis;53.182;21.558;7
+#PL;Opole Voivodeship
+Lewin Brzeski;50.749;17.617;60
+Leśnica;50.431;18.187;29
+#PL;Pomerania
+Łeba;54.761;17.555;37
+Łęgowo;54.226;18.643;28
+Letnica;54.392;18.647;26
+Nowa Wieś Lęborska;54.559;17.728;22
+Łęczyce;54.594;17.859;15
+Maszewo Lęborskie;54.471;17.737;8
+#PL;Silesia
+Czerwionka-Leszczyny;50.150;18.678;287
+Leszczyny;49.799;19.063;54
+Żarki-Letnisko;50.623;19.275;23
+Łękawica;49.722;19.265;22
+Lelów;50.683;19.626;21
+Leśna;49.670;19.128;21
+Wysoka Lelowska;50.636;19.338;7
+#PL;Subcarpathia
+Leżajsk;50.263;22.419;140
+Lesko;49.470;22.330;57
+Łęki Górne;49.974;21.174;17
+Łęki Dukielskie;49.600;21.677;16
+Łęki Dolne;49.974;21.247;15
+Łętownia;50.325;22.234;14
+Łęki;49.810;21.660;11
+Lecka;49.879;22.014;10
+Wólka Łętowska;50.323;22.207;6
+Leżachów;50.145;22.619;5
+#PL;Warmia-Masuria
+Lelkowo;54.325;20.225;11
+#PL;Łódź Voivodeship
+Łękińsko;51.217;19.347;6
+Łęki Szlacheckie;51.188;19.798;4
+#PT;Leiria
+Vieira de Leiria;39.869;-8.932;58
+Cruz da Légua;39.601;-8.876;6
+#PT;Porto
+Lever;41.067;-8.476;28
+#PY;Alto Paraná Department
+Doctor Juan León Mallorquín;-25.431;-55.254;75
+#RE;Reunion
+L'Étang-Salé;-21.250;55.383;138
+Les Avirons;-21.241;55.337;114
+Les Trois-Bassins;-21.100;55.300;71
+#RO;Arges
+Leordeni;44.783;25.117;60
+Lereşti;45.333;25.067;50
+Leicești;45.096;24.861;10
+#RO;Bacău County
+Letea Veche;46.550;26.950;49
+Lespezi;46.665;26.769;21
+Leontinești;46.517;26.593;9
+#RO;Bihor County
+Leș;46.965;21.840;6
+Lelești;46.620;22.457;5
+Leheceni;46.447;22.516;5
+#RO;Bistrița-Năsăud County
+Lechinţa;47.017;24.350;59
+Leşu;47.317;24.750;30
+Lunca Leșului;47.309;24.776;13
+#RO;Botoșani County
+Leorda;47.817;26.450;27
+#RO;Buzău County
+Lera;45.334;26.236;5
+#RO;Cluj County
+Leghia;46.847;23.189;6
+#RO;Covasna County
+Lemnia;46.050;26.267;34
+#RO;Călărași County
+Lehliu-Gară;44.433;26.850;65
+Lehliu;44.467;26.817;30
+#RO;Dolj
+Leu;44.183;24.000;54
+#RO;Dâmbovița County
+Valea Leurzii;45.162;25.485;16
+#RO;Giurgiu County
+Letca Veche;44.199;25.687;14
+Letca Nouă;44.235;25.743;12
+#RO;Gorj County
+Leleşti;45.100;23.200;20
+#RO;Harghita County
+Leliceni;46.347;25.848;3
+#RO;Hunedoara County
+Lelese;45.733;22.700;5
+Leșnic;45.914;22.741;5
+#RO;Iași County
+Leţcani;47.183;27.417;66
+Lespezi;47.367;26.700;61
+#RO;Maramureş
+Leordina;47.783;24.250;25
+#RO;Mureș County
+Lechința;46.474;24.229;7
+#RO;Neamț County
+Leghin;47.225;26.198;7
+#RO;Olt
+Leleasca;44.783;24.433;18
+Leotești;44.367;24.152;7
+#RO;Satu Mare County
+Lechința;47.923;23.298;10
+Lelei;47.376;23.068;7
+#RO;Suceava
+Leucușești;47.428;26.373;9
+#RO;Sălaj County
+Letca;47.333;23.450;22
+Lemniu;47.353;23.487;5
+#RO;Timiș County
+Lenauheim;45.872;20.799;56
+Leucușești;45.836;22.004;5
+#RO;Vrancea
+Lespezi;46.160;27.241;12
+#RS;Central Serbia
+Lešnica;44.653;19.310;47
+Jadranska Lešnica;44.586;19.347;24
+Lebane;42.924;21.738;0
+#RS;Vojvodina
+Ledinci;45.187;19.806;19
+#RU;Altai Krai
+Lebyazh’ye;53.244;83.653;46
+Lesnoye;52.469;85.255;20
+Lesnoy;53.242;83.971;7
+#RU;Arkhangelskaya
+Leshukonskoye;64.900;45.762;48
+#RU;Chelyabinsk
+Leninsk;54.903;59.867;17
+#RU;Chukotka
+Leningradskiy;69.360;178.401;7
+#RU;Dagestan
+Leninkent;42.969;47.352;139
+Levashi;42.432;47.324;78
+Leninaul;43.091;46.574;75
+#RU;Irkutsk Oblast
+Lesogorsk;56.046;99.514;58
+Lesogorsk;56.050;99.441;49
+#RU;Ivanovo Oblast
+Lezhnevo;56.775;40.892;80
+Novoye Leushino;56.807;40.514;16
+#RU;Jewish Autonomous Oblast
+Leninskoye;47.943;132.619;68
+#RU;Kabardino-Balkariya Republic
+Lechinkay;43.565;43.433;43
+#RU;Kaliningrad Oblast
+Lesnoy;55.013;20.617;5
+#RU;Kaluga Oblast
+Nikola-Lenivets;54.749;35.601;12
+#RU;Karelia
+Ledmozero;64.254;32.028;25
+#RU;Khabarovsk
+Lermontovka;47.146;134.339;45
+#RU;Kirov Oblast
+Lesnoy;59.781;52.128;69
+Leninskoye;58.316;47.088;53
+Lesnyye Polyany;59.003;52.418;17
+Lebyazh’ye;57.410;49.531;0
+#RU;Komi
+Letka;59.601;49.423;30
+#RU;Krasnodar Krai
+Lenina;46.067;39.783;53
+Lermontovo;44.304;38.757;11
+#RU;Kurgan Oblast
+Lebyazh’ye;55.274;66.495;69
+Lesnikovo;55.282;65.317;59
+#RU;Kursk Oblast
+Popovo-Lezhachi;51.301;34.339;12
+#RU;Leningradskaya Oblast'
+Lebyazh’ye;59.962;29.415;57
+Leskolovo;60.263;30.455;40
+Lesogorskiy;61.045;28.929;32
+Leninskoye;60.220;29.847;16
+#RU;Lipetsk Oblast
+Lev Tolstoy;53.210;39.454;90
+#RU;Mordoviya Republic
+Lepley;54.309;42.860;31
+#RU;Moscow
+Lefortovo;55.767;37.700;910
+Levoberezhnyy;55.865;37.473;520
+Leonovo;55.850;37.650;300
+#RU;Moscow Oblast
+Leninskiye Gory;55.700;37.567;300
+Lesnoy;56.067;37.917;87
+Lesnoy Gorodok;55.639;37.208;51
+Lesnyye Polyany;55.967;37.867;37
+Gorki-Leninskiye;55.509;37.776;17
+Dolgoye Lëdovo;55.861;37.974;9
+#RU;Nizhny Novgorod Oblast
+Lesogorsk;55.098;43.936;9
+#RU;Penza Oblast
+Lermontovo;52.993;43.661;16
+#RU;Rostov
+Letnik;46.011;41.266;31
+#RU;Ryazan Oblast
+Lesnoy;54.212;40.471;73
+#RU;Sakha
+Leninskiy;58.571;125.439;20
+Lebedinyy;58.488;125.494;12
+#RU;Sakhalin Oblast
+Leonidovo;49.287;142.872;13
+#RU;St. Petersburg
+Levashovo;60.104;30.207;37
+#RU;Stavropol Kray
+Levokumskoye;44.822;44.661;114
+Levokumka;44.232;43.150;57
+Letnyaya Stavka;45.428;43.444;50
+#RU;Sverdlovsk Oblast
+Levikha;57.584;59.900;35
+#RU;Tambov Oblast
+Tsentral'noe otdelenie sovkhoza imeni Lenina;52.189;40.850;8
+#RU;Tula Oblast
+Leninskiy;54.287;37.457;98
+#RU;Tver Oblast
+Lesnoye;58.286;35.524;19
+Leont’yevskoye;57.249;38.013;6
+#RU;Ulyanovsk
+Imeni Vladimira Il’icha Lenina;53.564;46.980;29
+#RU;Yaroslavl Oblast
+Levashevo;57.645;40.524;12
+#SB;Honiara
+Rove - Lengakiki;-9.430;159.942;42
+#SC;Les Mamelles
+Les Mamelles;-4.646;55.468;27
+#SE;Dalarna
+Leksand;60.730;15.000;61
+#SE;Jönköping
+Lekeryd;57.767;14.400;8
+#SE;Kronoberg
+Lessebo;56.752;15.270;29
+Lenhovda;57.000;15.283;18
+#SE;Värmland
+Lesjöfors;59.976;14.183;9
+#SE;Västra Götaland
+Stora Levene;58.325;12.925;8
+Lerdala;58.478;13.713;6
+#SG;
+Paya Lebar;1.354;103.891;169
+Leedon Park;1.317;103.794;64
+Leonie Hill;1.298;103.832;38
+#SI;Municipality of Braslovče
+Letuš;46.316;15.025;8
+#SI;Municipality of Lenart
+Lenart v Slovenskih Goricah;46.577;15.832;33
+#SI;Municipality of Lendava
+Lendava;46.565;16.451;31
+Lendavske Gorice;46.562;16.467;6
+#SI;Municipality of Loška Dolina
+Leskova Dolina;45.621;14.461;5
+#SI;Municipality of Prevalje
+Leše;46.528;14.894;6
+#SI;Municipality of Slovenska Bistrica
+Leskovec;46.383;15.633;6
+#SI;Radovljica
+Lesce;46.361;14.158;28
+#SI;Urban Municipality of Krško
+Leskovec pri Krškem;45.936;15.472;10
+#SI;Urban Municipality of Slovenj Gradec
+Legen;46.507;15.144;10
+#SK;Banská Bystrica Region
+Lenartovce;48.298;20.310;6
+#SK;Bratislava Region
+Veľké Leváre;48.504;17.004;38
+Malé Leváre;48.500;16.983;19
+#SK;Košice Region
+Letanovce;48.976;20.465;22
+Lekárovce;48.603;22.156;9
+#SK;Nitra Region
+Lehota;48.312;17.989;22
+Horné Lefantovce;48.424;18.144;9
+Dolné Lefantovce;48.425;18.125;7
+#SK;Prešov Region
+Levoča;49.022;20.592;140
+Lendak;49.234;20.356;57
+Nová Lesná;49.123;20.267;15
+Lenartov;49.310;21.021;12
+#SK;Trenčín Region
+Lednické Rovne;49.066;18.285;38
+Lehota pod Vtáčnikom;48.691;18.599;38
+Mnichova Lehota;48.836;18.061;12
+Lednica;49.106;18.216;9
+Veľká Lehôtka;48.755;18.667;9
+#SK;Trnava Region
+Leopoldov;48.446;17.765;39
+Lehnice;48.056;17.463;31
+#SK;Žilina Region
+Oravská Lesná;49.368;19.184;35
+#SN;Dakar
+Le Plateau;14.662;-17.440;347
+#ST;São Tomé Island
+Lemos;0.299;6.698;11
+#TJ;Khatlon Province
+Levakant;37.871;68.922;0
+#TM;Lebap
+Lebap;41.049;61.882;31
+#TN;Monastir Governorate
+Lemta;35.667;10.883;58
+#TN;Siliana Governorate
+Le Krib;36.328;9.136;78
+#TO;Vavau
+Leimātu'a;-18.600;-173.981;14
+#TR;Ağrı
+Leylek Pınar;39.721;43.059;36
+#TR;Diyarbakır Province
+Leblebitaşı;37.627;39.980;16
+#TR;Istanbul
+Levent;41.081;29.018;29
+#TR;Malatya
+Levent;38.437;37.854;0
+#UA;Cherkasy
+Lebedyn;48.963;31.526;44
+Lesky;49.331;32.220;0
+#UA;Chernivtsi
+Lenkivtsi;48.507;26.759;22
+#UA;Crimea
+Lesnovka;45.154;33.619;25
+Zavet-Leninskiy;45.863;34.392;22
+Leninskoye;45.268;34.050;17
+Leninskoye;45.254;35.920;17
+Levadki;44.871;34.043;10
+Lesnoye;44.941;34.953;6
+Lechebnoye;45.052;34.748;6
+#UA;Donetsk
+Lebedynske;47.128;37.753;7
+Leontovychi;48.261;37.144;7
+#UA;Kharkiv
+Lebiazhe;49.804;36.903;15
+#UA;Kherson
+Velyka Lepetykha;47.171;33.931;80
+#UA;Khmelnytskyi
+Letychiv;49.380;27.619;103
+Lenkivtsi;50.013;27.065;0
+#UA;Mykolaiv
+Lepetykha;47.327;33.050;12
+#UA;Odesa
+Levadivka;47.550;30.417;8
+#UA;Poltava
+Levada;49.569;34.581;140
+Leliukhivka;49.352;34.297;14
+Levko-Romodan;49.883;33.217;5
+#UA;Zakarpattia
+Letsovytsia;48.472;22.881;8
+#US;Alabama
+Leeds;33.548;-86.544;119
+Pine Level;32.584;-86.466;42
+Level Plains;31.300;-85.778;20
+Leesburg;34.180;-85.761;10
+Leroy;31.505;-87.985;9
+Lexington;34.969;-87.371;7
+Leighton;34.701;-87.529;7
+#US;Arizona
+LeChee;35.032;-110.753;14
+LeChee;36.862;-111.441;14
+Leupp;35.298;-111.006;10
+#US;Arkansas
+Leachville;35.936;-90.258;19
+Lepanto;35.611;-90.330;18
+Lewisville;33.358;-93.578;12
+Leola;34.170;-92.591;5
+#US;California
+Tustin Legacy;33.700;-117.826;214
+Lemoore Station;36.263;-119.905;74
+Lenwood;34.877;-117.104;35
+Lexington Hills;37.165;-121.973;24
+Le Grand;37.229;-120.248;17
+Leona Valley;34.618;-118.288;16
+Lebec;34.842;-118.865;15
+Lewiston;40.707;-122.808;12
+#US;Colorado
+Leadville;39.251;-106.293;26
+Leadville North;39.258;-106.301;18
+#US;Delaware
+Rising Sun-Lebanon;39.100;-75.505;34
+Lewes;38.775;-75.139;30
+#US;Florida
+Lecanto;28.852;-82.488;59
+Lely Resort;26.081;-81.698;46
+Lely;26.101;-81.728;35
+De Leon Springs;29.120;-81.353;26
+Lemon Grove;27.558;-81.678;7
+Ponce de Leon;30.723;-85.937;5
+#US;Georgia
+Leesburg;31.732;-84.171;30
+Lenox;31.272;-83.465;9
+Leary;31.486;-84.514;6
+Lexington;33.870;-83.112;2
+#US;Hawaii
+Leilani Estates;19.470;-154.918;16
+#US;Illinois
+Lebanon;38.604;-89.807;45
+Le Roy;40.352;-88.764;36
+Lena;42.379;-89.822;28
+Lewistown;40.393;-90.155;23
+Lexington;40.641;-88.783;21
+Leland Grove;39.777;-89.679;15
+Leland;41.613;-88.800;9
+#US;Indiana
+Leo-Cedarville;41.213;-85.017;38
+West Lebanon;40.270;-87.387;7
+Saint Leon;39.292;-84.958;7
+Leesburg;41.332;-85.850;6
+#US;Iowa
+Le Mars;42.794;-96.166;98
+Le Claire;41.599;-90.343;40
+Leon;40.740;-93.748;19
+Lenox;40.882;-94.562;14
+Le Grand;42.007;-92.775;9
+#US;Kansas
+Leoti;38.480;-101.359;15
+Lebo;38.417;-95.853;9
+Leon;37.690;-96.782;7
+Lecompton;39.044;-95.395;6
+LeRoy;38.084;-95.634;5
+#US;Kentucky
+Leitchfield;37.480;-86.294;69
+Lebanon;37.570;-85.253;57
+Lebanon Junction;37.835;-85.732;19
+Lewisport;37.937;-86.902;17
+Ledbetter;37.048;-88.477;17
+Van Lear;37.771;-82.758;11
+Lewisburg;36.986;-86.947;8
+#US;Louisiana
+Leesville;31.144;-93.261;63
+Lecompte;31.095;-92.400;12
+Leonville;30.470;-91.978;11
+Lemannville;30.109;-90.920;9
+#US;Maine
+Lebanon;43.395;-70.851;54
+Levant;44.869;-68.935;23
+Leeds;44.303;-70.120;21
+Lee;45.360;-68.286;9
+#US;Maryland
+Lexington Park;38.267;-76.454;116
+Leisure World;39.102;-77.069;87
+Leonardtown;38.291;-76.636;36
+Sharp-Leadenhall;39.277;-76.618;13
+Levindale;39.353;-76.665;11
+Saint Leonard;38.474;-76.506;7
+Burleith-Leighton;39.319;-76.661;6
+Leitersburg;39.693;-77.623;6
+Mount Lena;39.559;-77.628;5
+#US;Massachusetts
+Leicester;42.246;-71.909;111
+Lee;42.304;-73.248;21
+Leverett;42.452;-72.501;17
+Lenox;42.356;-73.285;17
+Leyden;42.700;-72.630;8
+#US;Michigan
+Grand Ledge;42.753;-84.746;78
+Level Park-Oak Park;42.364;-85.266;34
+Leslie;42.451;-84.432;19
+Lewiston;44.884;-84.306;14
+Lexington;43.268;-82.531;11
+Lennon;42.984;-83.930;5
+Leland;45.023;-85.760;4
+#US;Minnesota
+Le Sueur;44.461;-93.915;40
+Le Center;44.389;-93.730;25
+Lexington;45.142;-93.163;20
+Lester Prairie;44.884;-94.042;17
+Lewiston;43.984;-91.869;16
+Le Roy;43.510;-92.504;9
+#US;Mississippi
+Leland;33.405;-90.898;42
+Lexington;33.113;-90.053;16
+Leakesville;31.156;-88.558;9
+#US;Missouri
+Lebanon;37.681;-92.664;147
+Lexington;39.185;-93.880;46
+Leadwood;37.867;-90.593;12
+Leawood;37.037;-94.497;7
+Leeton;38.583;-93.695;6
+Lewistown;40.086;-91.813;5
+#US;Montana
+Lewistown;47.062;-109.428;59
+#US;Nebraska
+Lexington;40.781;-99.742;101
+#US;Nevada
+Lemmon Valley;39.636;-119.843;50
+#US;New Hampshire
+Lebanon;43.642;-72.252;136
+Lee;43.123;-71.011;45
+Lempster;43.238;-72.211;10
+#US;New Jersey
+Moorestown-Lenola;39.966;-74.964;142
+Leonia;40.861;-73.988;92
+Leisure Village;40.043;-74.185;44
+Leisure Village East;40.030;-74.164;42
+Leisuretowne;39.892;-74.702;36
+Leisure Village West-Pine Lake Park;40.004;-74.266;35
+Leonardo;40.417;-74.062;28
+Leisure Knoll;40.019;-74.292;25
+Lebanon;40.642;-74.836;17
+#US;New Mexico
+Lee Acres;35.149;-106.647;59
+Lee Acres;36.699;-108.037;59
+#US;New York
+Le Roy;42.978;-77.984;43
+Lewiston;43.173;-79.036;26
+Port Leyden;43.583;-75.345;7
+#US;North Carolina
+Lewisville;36.097;-80.419;136
+Green Level;36.121;-79.344;22
+Green Level;35.782;-78.904;22
+Pine Level;35.513;-78.244;19
+Lewiston Woodville;36.123;-77.177;5
+#US;Ohio
+Lewis Center;40.198;-83.010;113
+Lexington;40.679;-82.582;47
+New Lexington;39.714;-82.208;47
+South Lebanon;39.371;-84.213;43
+New Lebanon;39.745;-84.385;40
+Leipsic;41.098;-83.985;20
+Leavittsburg;41.248;-80.877;20
+Leetonia;40.877;-80.755;19
+Lewisburg;39.846;-84.540;18
+North Lewisburg;40.223;-83.557;14
+Leesburg;39.345;-83.553;13
+#US;Oklahoma
+Lexington;35.015;-97.336;22
+#US;Oregon
+Lents;45.480;-122.567;202
+South Lebanon;44.506;-122.903;10
+#US;Pennsylvania
+Lewistown;40.599;-77.571;83
+Leola;40.088;-76.185;72
+Lewisburg;40.965;-76.884;58
+Lehighton;40.834;-75.714;53
+Lemoyne;40.241;-76.894;46
+Lexington Park;40.053;-75.046;42
+Level Green;40.393;-79.720;40
+Leith-Hatfield;39.877;-79.731;25
+Lemont;40.811;-77.818;23
+Lebanon South;40.328;-76.406;23
+Leechburg;40.627;-79.606;21
+Leesport;40.447;-75.966;19
+West Leechburg;40.622;-79.613;13
+Leetsdale;40.563;-80.208;12
+Lenape Heights;40.764;-79.521;12
+Lemont Furnace;39.914;-79.670;8
+Scalp Level;40.250;-78.849;7
+Lewis Run;41.871;-78.661;6
+Lenkerville;40.534;-76.959;6
+#US;South Carolina
+Batesburg-Leesville;33.910;-81.537;54
+Lesslie;34.891;-80.956;31
+Leesville;33.917;-81.513;22
+#US;South Dakota
+Lead;44.352;-103.765;30
+Lennox;43.354;-96.892;23
+Lemmon;45.941;-102.159;12
+Leola;45.723;-98.941;4
+#US;Tennessee
+Lewisburg;35.449;-86.789;115
+Lenoir City;35.797;-84.256;91
+Lexington;35.651;-88.393;78
+#US;Texas
+Levelland;33.587;-102.378;139
+Leon Valley;29.495;-98.619;112
+San Leon;29.483;-94.922;50
+De Leon;32.111;-98.536;22
+Leonard;33.380;-96.247;20
+Oak Leaf;32.520;-96.855;14
+Lexington;30.419;-97.012;12
+Leming;29.073;-98.484;9
+San Leanna;30.146;-97.818;5
+Lefors;35.436;-100.806;5
+Leakey;29.729;-99.761;4
+#US;Utah
+Lewiston;41.976;-111.856;18
+Levan;39.559;-111.862;9
+Leeds;37.239;-113.359;8
+#US;Vermont
+Leicester;43.867;-73.108;11
+#US;Virginia
+Lexington;37.784;-79.443;73
+Lebanon;36.901;-82.080;33
+East Lexington;37.793;-79.425;15
+Oak Level;36.815;-79.936;9
+#US;Washington
+Lea Hill;47.326;-122.182;132
+Joint Base Lewis McChord;47.108;-122.577;110
+North Fort Lewis;47.121;-122.595;27
+Leavenworth;47.596;-120.661;20
+Lewisville;45.810;-122.523;17
+#US;West Virginia
+Lewisburg;37.802;-80.446;39
+Lesage;38.506;-82.298;14
+#US;Wisconsin
+Legend Lake;44.891;-88.544;15
+Lena;44.951;-88.047;5
+#WF;Sigave
+Leava;-14.293;-178.158;5
+#WS;
+Le'auva'a;-13.800;-171.850;10
+Levī;-13.914;-172.011;10
+#WS;A'ana
+Leulumoega;-13.823;-171.961;15
+#WS;Tuamasaga
+Lepea;-13.836;-171.790;7
+Letogo;-13.853;-171.722;5
+#XK;Gjakova
+Lëbushë;42.563;20.291;12
+#XK;Prizren
+Leshan;42.328;20.781;16
+#ZA;Gauteng
+Leeudoorn Mine;-26.442;27.573;20
+#ZA;Limpopo
+Lenyenye;-23.971;30.270;145
+Leeupoort;-24.917;27.732;12
+#ZA;Mpumalanga
+Leeuwfontein-C;-25.170;28.904;98
+#ZA;North West
+Lehurutshe;-25.481;25.965;83
+#ZA;Northern Cape
+Leerkrans;-28.406;21.523;17
+#ZA;Western Cape
+Leeu-Gamka;-32.774;21.979;33
+#ZW;Manicaland
+Dorowa Mining Lease;-19.067;31.750;17
+
+lei xi si teng xi ya;Resistencia;AR
+lesiseutensia;Resistencia;AR
+lentia;Linz;AT
+lei xi fei;Recife;BR
+leondeon;London;CA
+leopoldstad;Kinshasa;CD
+leopoldville;Kinshasa;CD
+lei bao cheng;Kinshasa;CD
+leng pho chhi;Ningbo;CN
+le tu;Nianbo;CN
+ledu;Nianbo;CN
+leu di;Loudi;CN
+leng na chhi;Longyan;CN
+le thuy;Lishui;CN
+le chui chhi;Lishui;CN
+lei pei;Lianjiang;CN
+le san;Leshan;CN
+lehshan;Leshan;CN
+le shan;Leshan;CN
+leosan si;Leshan;CN
+leizbingz;Laibin;CN
+le giang;Lijiang;CN
+le kang chhi;Lijiang;CN
+leinshan;Lianshan;CN
+lek buang cui;Liupanshui;CN
+leujao si;Rizhao;CN
+lefkosa;Nicosia;CY
+lefkosha;Nicosia;CY
+lefkosia;Nicosia;CY
+leucosia;Nicosia;CY
+leipciga;Leipzig;DE
+leipsia;Leipzig;DE
+lejpcig;Leipzig;DE
+lejpcyg;Leipzig;DE
+leypsiq;Leipzig;DE
+leypzig;Leipzig;DE
+le retour de la chasse;Bab Ezzouar;DZ
+le shu;Luxor;EG
+le caire;Cairo;EG
+les palmes de gran canaria;Las Palmas de Gran Canaria;ES
+lei en;Rennes;FR
+leon do roine;Lyon;FR
+leondeon;London;GB
+learpholl;Liverpool;GB
+lerphoyll;Liverpool;GB
+lerpwl;Liverpool;GB
+lecestro;Leicester;GB
+leicestria;Leicester;GB
+leiscester;Leicester;GB
+lestehr;Leicester;GB
+lester;Leicester;GB
+lestur;Leicester;GB
+leysester;Leicester;GB
+les texr;Leicester;GB
+leseuteo;Leicester;GB
+ledesia;Leeds;GB
+le tsiyon;Rishon LeTsiyyon;IL
+lei wa;Rewa;IN
+lei ke nao;Lucknow;IN
+leokeunau;Lucknow;IN
+leredi;Karaj;IR
+lebda;Al Khums;LY
+lei nuo sa;Reynosa;MX
+leinosa;Reynosa;MX
+leon;León de los Aldama;MX
+legosa;Lagos;NG
+lek xs;Lagos;NG
+leningrad;Saint Petersburg;RU
+lenjingrad;Saint Petersburg;RU
+leningeuladeu;Saint Petersburg;RU
+lei bin si ke;Rybinsk;RU
+leninsk turkmenski;Türkmenabat;TM
+leninsk turmenski;Türkmenabat;TM
+lembaersch;Lviv;UA
+lemberg;Lviv;UA
+lemburg;Lviv;UA
+lembarsch;Lviv;UA
+lemperk;Lviv;UA
+leopoli;Lviv;UA
+leopolo;Lviv;UA
+leopo i;Lviv;UA
+leopul;Lviv;UA
+leksington;Lexington;US
+leksingtun;Lexington;US
+leksinqton;Lexington;US
+lexintonia;Lexington;US
+legsingteon;Lexington;US
+leksingtana;Lexington;US
+leksington;Lexington-Fayette;US
+lexington;Lexington-Fayette;US
+leoleido;Laredo;US
+leas anceles;Los Angeles;US
+lei nuo;Reno;US
+leobeog;Lubbock;US
+lei si teng bao;Rustenburg;ZA
+le cap;Cape Town;ZA

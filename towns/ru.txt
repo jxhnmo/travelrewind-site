@@ -1,0 +1,1236 @@
+#AE;Ajman
+Ar Rumaylah;25.403;55.433;860
+#AF;Bamyan
+Rū-ye Sang;35.320;67.634;0
+#AF;Nimroz
+Rūdbār;30.150;62.600;110
+#AL;Dibër County
+Rukaj;41.684;20.019;0
+#AL;Fier County
+Ruzhdie;40.671;19.698;0
+#AL;Lezhë County
+Rubik;41.774;19.786;23
+#AR;Cordoba
+Villa Rumipal;-32.189;-64.479;19
+#AR;Misiones
+Ruiz de Montoya;-26.971;-55.051;34
+#AT;Burgenland
+Rust;47.801;16.672;19
+Rudersdorf;47.051;16.120;18
+#AT;Carinthia
+Sankt Ruprecht;46.600;14.317;74
+Sankt Ruprecht;46.730;14.104;9
+Ruden;46.658;14.776;2
+#AT;Lower Austria
+Ruprechtshofen;48.136;15.277;11
+Rückersdorf;48.393;16.370;6
+Rudmanns;48.603;15.206;5
+#AT;Styria
+Sankt Ruprecht an der Raab;47.153;15.663;14
+Fünfing bei Sankt Ruprecht an der Raab;47.138;15.660;9
+St. Ruprecht-Falkendorf;47.101;14.018;0
+#AT;Tyrol
+Rum;47.283;11.450;96
+#AT;Upper Austria
+Rufling;48.278;14.217;14
+Rutzenmoos;47.974;13.708;8
+Rutzing;48.205;14.185;7
+Rüstorf;48.043;13.790;6
+Rudersbach;48.447;14.296;5
+Rutzenham;48.061;13.719;0
+#AU;New South Wales
+Rutherford;-32.717;151.533;118
+Ruse;-34.070;150.842;55
+Russell Lea;-33.859;151.141;49
+Rushcutters Bay;-33.875;151.228;25
+Russell Vale;-34.355;150.894;15
+#AU;Queensland
+Runcorn;-27.598;153.077;144
+Runaway Bay;-27.914;153.398;90
+Rural View;-21.064;149.165;45
+Russell Island;-27.649;153.381;27
+Rubyvale;-23.418;147.699;5
+#AU;Victoria
+Rutherglen;-36.054;146.462;23
+Rushworth;-36.587;145.018;13
+Rupanyup;-36.628;142.632;5
+#BA;Federation of B&H
+Rumboci;43.832;17.503;39
+#BA;Srpska
+Rudo;43.618;19.367;18
+#BE;Flanders
+Rumst;51.082;4.422;145
+Rumbeke;50.932;3.167;143
+Ruisbroek;50.790;4.298;70
+Ruddervoorde;51.096;3.207;58
+Ruiselede;51.040;3.394;51
+Ruisbroek;51.088;4.331;49
+Velzeke-Ruddershove;50.883;3.783;34
+Rupelmonde;51.129;4.294;32
+Ruien;50.769;3.486;28
+Rummen;50.889;5.165;22
+Rutten;50.748;5.444;9
+#BE;Wallonia
+Rumes;50.554;3.305;49
+Rumillies;50.621;3.443;28
+Rulles;49.718;5.560;21
+Ruette;49.537;5.596;9
+Russeignies;50.745;3.532;6
+#BG;Blagoevgrad
+Rupite;41.442;23.242;10
+#BG;Burgas
+Ruen;42.800;27.283;23
+#BG;Smolyan
+Rudozem;41.488;24.849;38
+#BG;Vidin
+Ruzhintsi;43.622;22.833;13
+#BI;Rutana
+Rutana;-3.928;29.992;91
+#BI;Ruyigi
+Ruyigi;-3.476;30.249;110
+#BO;Beni Department
+Rurrenabaque;-14.441;-67.528;117
+#BR;Minas Gerais
+Rubim;-16.375;-40.538;103
+Rubelita;-16.407;-42.263;57
+#BR;Rio Grande do Norte
+Ruy Barbosa;-5.881;-35.935;32
+#BR;Santa Catarina
+Rio Rufino;-27.861;-49.779;24
+#BR;São Paulo
+Rubinéia;-20.179;-51.002;38
+Rubiácea;-21.301;-50.727;27
+#BY;Brest
+Ruzhany;52.866;24.891;26
+#BY;Minsk
+Rudzyensk;53.598;27.862;29
+Rudavka;53.243;26.653;10
+#CA;Alberta
+Rundle;51.074;-113.971;105
+Rutherford;53.418;-113.530;84
+Rundle Heights;53.561;-113.394;34
+Rutland Park;51.020;-114.136;21
+Prince Rupert;53.563;-113.524;13
+Rural North East South Sturgeon;53.619;-113.327;6
+#CA;British Columbia
+Rutland;49.900;-119.386;348
+Prince Rupert;54.315;-130.321;147
+Rural Saanich;48.497;-123.429;50
+Ruskin;49.200;-122.433;8
+#CA;New Brunswick
+Rusagonis;45.803;-66.620;47
+#CA;Nova Scotia
+Russell Lake;44.663;-63.528;21
+#CA;Ontario
+Runnymede-Bloor West Village;43.659;-79.486;101
+Rustic;43.712;-79.498;99
+Russell;45.250;-75.366;61
+Rural East-Country Squire;43.521;-80.497;15
+#CA;Prince Edward Island
+North Rustico;46.450;-63.315;6
+#CH;Aargau
+Rupperswil;47.401;8.129;41
+Rudolfstetten;47.371;8.381;38
+Rütihof;47.440;8.271;24
+#CH;Basel-Landschaft
+Rünenberg;47.433;7.883;8
+#CH;Bern
+Rubigen;46.899;7.545;24
+Rüderswil;46.984;7.722;23
+Rüeggisberg;46.822;7.439;19
+Rüschegg;46.780;7.392;17
+Rüegsau;47.025;7.674;0
+Rümligen;46.830;7.495;0
+Rüti bei Lyssach;47.057;7.577;0
+#CH;Fribourg
+Rue;46.619;6.822;11
+#CH;Grisons
+Rueun;46.778;9.148;5
+#CH;Lucerne
+Ruswil;47.084;8.126;64
+#CH;Saint Gallen
+Rüthi;47.295;9.539;19
+#CH;Vaud
+Rueyres;46.693;6.692;0
+#CH;Zurich
+Rüti;47.256;8.856;96
+Rümlang;47.450;8.530;51
+Rüschlikon;47.307;8.551;47
+Rüti / Dorfzentrum, Südl. Teil;47.254;8.857;36
+Rümlang / Rümlang (Dorfkern);47.449;8.533;35
+Zürich (Kreis 10) / Rütihof;47.414;8.479;33
+Rüti / Westlicher Dorfteil;47.255;8.845;31
+Rüti / Oberdorf;47.259;8.865;29
+Kloten / Rütlen;47.447;8.588;25
+Russikon;47.397;8.775;24
+Rümlang / Säntisstrasse-Aegler;47.453;8.526;8
+Dietikon / Rütematt;47.394;8.401;8
+Rümlang / Huebacher;47.446;8.526;7
+Rümikon;47.502;8.787;7
+Rüschlikon / Alte Landstrasse;47.304;8.554;5
+Zimikon / Rütiwies;47.384;8.666;5
+#CN;Chongqing
+Runxi;29.080;107.918;94
+Ruxi;30.499;108.070;0
+#CN;Guangdong
+Ruhu;23.183;114.450;0
+Rudong;21.600;111.433;0
+Rucheng;24.779;113.270;0
+#CN;Guizhou
+Runsong;26.870;109.097;11
+Ruixi;28.571;107.352;0
+#CN;Hainan
+Ruixi;19.734;110.125;0
+#CN;Heilongjiang
+Ruiting;47.644;123.756;0
+Runjin;47.949;126.275;0
+#CN;Henan
+Ruyang;34.152;112.467;0
+Ruzhou;34.162;112.830;0
+#CN;Hubei
+Ruanyitu;29.927;115.189;0
+#CN;Hunan
+Ruoshui;27.002;109.967;12
+Rulin;26.347;110.266;0
+Ruishi;29.419;110.266;0
+Rudong;29.733;111.983;0
+Rucheng Chengguanzhen;25.536;113.715;0
+Ruchihe;29.296;109.714;0
+#CN;Jiangsu
+Rulin;31.588;119.618;0
+Rucheng;32.388;120.555;0
+#CN;Jiangxi
+Ruilin;26.168;115.842;0
+Ruihong;28.730;116.405;0
+#CN;Shaanxi
+Runzhen;34.870;108.507;0
+#CN;Shandong
+Rushanzhai;36.885;121.446;0
+Rushankou;36.865;121.507;0
+#CN;Sichuan
+Rulong;30.941;100.311;0
+#CN;Tibet
+Rutog;33.418;79.639;0
+#CN;Xinjiang
+Ruoqiang;39.020;88.166;99
+#CN;Zhejiang
+Ru’ao;29.359;120.917;0
+Ruanzhuang;29.780;121.028;0
+Ruanshi;29.877;120.378;0
+#CV;Brava
+Lem Rural;14.882;-24.699;5
+#CV;Praia
+Rui Vaz;15.035;-23.600;11
+#CZ;Central Bohemia
+Rudná;50.035;14.234;56
+Ruda;50.141;13.876;7
+#CZ;Hradec Králové Region
+Rudník;50.595;15.734;20
+#CZ;Moravian-Silesian Region
+Slezské Rudoltice;50.206;17.687;6
+#CZ;Olomouc Region
+Ruda nad Moravou;49.981;16.878;25
+#CZ;Pardubice Region
+Rudoltice;49.898;16.570;10
+#CZ;Plzeň Region
+Železná Ruda;49.137;13.235;16
+#CZ;Prague
+Ruzyně;50.090;14.313;82
+#CZ;South Bohemian Region
+Rudolfov;48.993;14.542;24
+Český Rudolec;49.068;15.324;10
+#CZ;South Moravian
+Rudice;49.337;16.726;10
+Ruprechtov;49.329;16.851;6
+#CZ;Vysocina
+Rudíkov;49.288;15.946;7
+#CZ;Zlín
+Růžďka;49.394;17.996;9
+Rusava;49.348;17.689;6
+#CZ;Ústí nad Labem Region
+Rumburk;50.952;14.557;108
+Růžová;50.842;14.294;6
+#DE;Baden-Wurttemberg
+Rudersberg;48.885;9.529;117
+Rutesheim;48.808;8.945;102
+Rust;48.267;7.733;36
+Ruppertshofen;48.883;9.815;19
+Rümmingen;47.641;7.642;15
+#DE;Bavaria
+Ruhstorf;48.540;12.683;71
+Ruhpolding;47.767;12.650;64
+Rückersdorf;49.498;11.248;45
+Rudelzhausen;48.600;11.767;31
+Ruderting;48.650;13.417;31
+Runding;49.215;12.762;23
+Ruhmannsfelden;48.983;12.983;22
+Ruderatshofen;47.817;10.583;17
+Rügland;49.400;10.583;13
+Rugendorf;50.200;11.467;11
+Rüdenau;49.711;9.179;9
+Rüdenhausen;49.765;10.340;9
+Rückholz;47.667;10.550;8
+#DE;Brandenburg
+Ruhland;51.458;13.866;41
+Rüdnitz;52.721;13.625;19
+Rückersdorf;51.570;13.572;18
+Rühstädt;52.919;11.870;6
+Rüthnick;52.881;12.996;5
+#DE;Hesse
+Rüdesheim am Rhein;49.979;7.924;99
+Runkel;50.406;8.155;99
+#DE;Lower Saxony
+Rühen;52.486;10.886;45
+Rüningen;52.221;10.504;29
+Rullstorf;53.286;10.530;18
+Rühme - Lincolnsdlg.;52.307;10.520;15
+Rühme - Vorwerksdlg.;52.296;10.523;13
+Rüdershausen;51.583;10.267;10
+Rüsfort;52.594;7.996;0
+#DE;Mecklenburg-Vorpommern
+Bergen auf Rügen;54.418;13.433;135
+Rubow;53.756;11.572;9
+Rubkow;53.935;13.723;8
+Rühn;53.821;11.940;7
+Rüting;53.794;11.221;6
+#DE;North Rhine-Westphalia
+Rüthen;51.491;8.436;113
+Ruppichteroth;50.844;7.484;107
+Rurberg;50.614;6.382;9
+#DE;Rheinland-Pfalz
+Rülzheim;49.153;8.293;79
+Rüdesheim;49.845;7.815;24
+Ruppertsweiler;49.197;7.690;14
+Rümmelsheim;49.933;7.860;14
+Ruppertsberg;49.400;8.196;14
+Ruppach-Goldhausen;50.467;7.883;12
+Rüber;50.300;7.367;9
+Ruschberg;49.620;7.289;9
+Rüscheid;50.523;7.565;8
+Ruthweiler;49.550;7.367;5
+Rumbach;49.097;7.788;5
+Rüssingen;49.616;8.088;5
+Rückeroth;50.562;7.745;5
+Rückweiler;49.583;7.233;4
+Ruppertsecken;49.650;7.883;4
+Ruppertshofen;50.201;7.806;4
+Rutsweiler an der Lauter;49.567;7.617;4
+#DE;Saxony-Anhalt
+Rübeland;51.756;10.847;12
+#DE;Schleswig-Holstein
+Brachenfeld-Ruthenberg;54.072;10.009;106
+Rümpel;53.785;10.350;13
+Ruhwinkel;54.093;10.221;11
+Rumohr;54.256;10.024;7
+Rügge;54.689;9.764;2
+#DE;State of Berlin
+Rudow;52.424;13.485;426
+Rummelsburg;52.501;13.493;257
+Ruhleben;52.524;13.238;13
+#DE;Thuringia
+Ruhla;50.893;10.366;68
+Rückersdorf;50.738;11.476;8
+Rückersdorf;50.822;12.220;7
+Rüdigershagen;51.348;10.444;6
+Rüdersdorf;50.897;11.958;6
+Rustenfelde;51.400;10.000;5
+Ruttersdorf-Lotschen;50.883;11.733;3
+#DK;South Denmark
+Rudkøbing;54.936;10.710;45
+#DK;Zealand
+Ruds-Vedby;55.541;11.380;17
+#DO;Santiago Province
+El Rubio;19.370;-71.070;8
+#EC;Orellana Province
+Rumipamba;-0.084;-76.986;0
+#EE;Harjumaa
+Rummu;59.535;24.800;35
+#EE;Saare
+Ruhnu;57.800;23.248;1
+#ES;Andalusia
+Rute;37.327;-4.368;106
+Velez Rubio;37.648;-2.077;66
+Rus;38.048;-3.463;37
+El Rubio;37.356;-4.989;36
+Cabezas Rubias;37.727;-7.087;9
+Rubite;36.809;-3.348;5
+#ES;Aragon
+Mora de Rubielos;40.250;-0.752;15
+Rubielos de Mora;40.189;-0.653;7
+Fuentes de Rubielos;40.167;-0.617;1
+Ruesca;41.283;-1.481;1
+Rubiales;40.276;-1.272;1
+Rubielos de la Cérida;40.771;-1.213;1
+#ES;Cantabria
+Ruente;43.258;-4.268;10
+#ES;Castille and León
+Rueda;41.412;-4.959;15
+Ruesga;42.864;-4.529;11
+Cubillas de Rueda;42.656;-5.175;6
+Parada de Rubiales;41.148;-5.436;3
+Rubí de Bracamonte;41.214;-4.925;3
+San Martín de Rubiales;41.642;-3.991;2
+Rubena;42.387;-3.575;2
+Vega de Ruiponce;42.188;-5.115;1
+Rucandio;42.751;-3.542;1
+Rublacedo de Abajo;42.553;-3.502;0
+#ES;Castille-La Mancha
+Ruidera;38.978;-2.883;6
+Corral-Rubio;38.835;-1.460;4
+Rueda de la Sierra;40.918;-1.854;1
+#ES;Catalonia
+Coma-ruga;41.180;1.525;41
+Rupià;42.017;3.017;2
+Font-Rubí;41.434;1.591;0
+#ES;Extremadura
+Torrejón el Rubio;39.771;-6.013;6
+Ruanes;39.328;-6.013;1
+#ES;Valencia
+Castelló de Rugat;38.883;-0.367;23
+Rugat;38.879;-0.361;2
+#FI;North Ostrobothnia
+Ruukki;64.667;25.100;44
+#FI;Pirkanmaa
+Ruovesi;61.986;24.057;40
+Ruotula;61.502;23.837;14
+#FI;South Karelia
+Ruokolahti;61.283;28.833;47
+#FI;Southwest Finland
+Runosmäki;60.489;22.252;103
+Rusko;60.533;22.217;64
+Ruohonpää;60.470;22.221;24
+#FI;Uusimaa
+Ruskeasuo;60.201;24.905;69
+Ruskeasanta;60.313;25.009;43
+Ruoholahti;60.163;24.916;29
+Ruotsinpyhtää;60.527;26.462;28
+Vanha Ruskeasuo;60.202;24.906;28
+#FM;Chuuk
+Ruo;8.609;152.245;0
+#FM;Yap State
+Rumung;9.622;138.154;0
+#FO;Eysturoy
+Runavík;62.109;-6.721;6
+#FR;Auvergne-Rhône-Alpes
+Rumilly;45.861;5.945;131
+Ruy;45.586;5.321;41
+Ruoms;44.453;4.342;22
+Ruffieux;45.849;5.843;8
+#FR;Bourgogne-Franche-Comté
+Le Russey;47.161;6.729;19
+Rully;46.875;4.743;15
+Ruffey-lès-Echirey;47.367;5.083;11
+Ruffey-lès-Beaune;47.019;4.914;8
+Ruffey-sur-Seille;46.744;5.495;8
+#FR;Brittany
+Ruffiac;47.819;-2.282;15
+Ruca;48.567;-2.339;5
+#FR;Centre-Val de Loire
+Pont-de-Ruan;47.262;0.575;6
+Ruffec;46.630;1.170;6
+#FR;Grand Est
+Rupt-sur-Moselle;47.923;6.663;37
+Ruelisheim;47.824;7.357;28
+Rurange-lès-Thionville;49.276;6.232;17
+Russ;48.496;7.259;13
+Russange;49.483;5.952;11
+Rumersheim-le-Haut;47.851;7.521;10
+Basse-sur-le-Rupt;47.986;6.757;8
+Rustenhart;47.941;7.461;8
+Rustroff;49.443;6.372;6
+#FR;Hauts-de-France
+Rue;50.272;1.672;32
+Ruitz;50.466;2.589;16
+Rumilly-en-Cambrésis;50.127;3.219;16
+Rumegies;50.489;3.351;14
+Maisnil-lès-Ruitz;50.453;2.590;12
+Ruminghem;50.859;2.158;12
+Rubrouck;50.839;2.357;8
+Rully;49.235;2.728;8
+Rumaucourt;50.243;3.060;7
+Rubempré;50.019;2.385;7
+Les Rues-des-Vignes;50.096;3.239;7
+Rumigny;49.808;2.280;6
+Ruesnes;50.259;3.584;5
+#FR;New Aquitaine
+Ruelle-sur-Touvre;45.680;0.229;76
+Ruffec;46.029;0.198;40
+Ruch;44.776;-0.040;5
+#FR;Normandy
+Rugles;48.822;0.710;27
+#FR;Pays de la Loire
+Ruaudin;47.945;0.266;30
+Ruillé-sur-Loir;47.751;0.621;14
+Ruillé-le-Gravelais;48.056;-0.955;8
+Ruffigné;47.757;-1.493;6
+#FR;Provence-Alpes-Côte d'Azur
+Rue de France;43.695;7.254;51
+Rustrel;43.924;5.485;7
+#FR;Île-de-France
+Rungis;48.746;2.353;56
+Rubelles;48.553;2.676;18
+Noisy-Rudignon;48.336;2.930;5
+#GB;England
+South Ruislip;51.555;-0.409;168
+Rustington;50.810;-0.507;132
+Ruislip Manor;51.570;-0.410;110
+Ruddington;52.893;-1.150;64
+Ruskington;53.045;-0.387;56
+Rusthall;51.136;0.229;50
+Rudgwick;51.087;-0.452;20
+Ruardean;51.855;-2.551;18
+Rufford;53.634;-2.817;14
+Ruyton-XI-Towns;52.796;-2.903;10
+Rushmoor;51.158;-0.752;9
+West Runton;52.938;1.244;8
+Runcton Holme;52.655;0.389;7
+Rusper;51.121;-0.279;6
+Rufforth;53.955;-1.193;6
+Rucklers Lane;51.726;-0.460;6
+Ruan Minor;49.993;-5.182;6
+East Rudham;52.821;0.711;5
+Rushall;51.283;-1.817;0
+East Ruston;52.795;1.476;0
+#GB;Scotland
+Rumford;55.976;-3.712;8
+#GB;Wales
+Ruthin;53.114;-3.318;55
+Ruabon;52.988;-3.039;31
+#HN;Copán Department
+Copán Ruinas;14.839;-89.156;63
+La Ruidosa;15.236;-88.751;8
+#HN;Olancho Department
+El Rusio;14.467;-86.367;10
+#HR;Brod-Posavina
+Ruščica;45.147;18.079;10
+#HR;Primorje-Gorski Kotar
+Rubeši;45.367;14.348;17
+Rukavac;45.362;14.294;8
+#HR;Split-Dalmatia
+Runović;43.387;17.239;17
+Ruda;43.673;16.784;8
+#HR;Zagreb County
+Rude;45.767;15.667;11
+Rugvica;45.744;16.233;7
+#HR;Šibenik-Knin
+Ružić;43.824;16.257;2
+#HU;Borsod-Abaúj-Zemplén
+Rudabánya;48.383;20.633;29
+Rudolftelep;48.309;20.670;7
+#HU;Csongrád
+Ruzsa;46.288;19.747;28
+#ID;Aceh
+Rusip;4.668;96.610;0
+#ID;Central Java
+Runting;-6.722;111.053;0
+Rukem;-6.803;111.415;0
+Rungkang;-7.436;108.853;0
+#ID;East Java
+Ruser;-8.204;112.023;0
+Rubaru;-6.958;113.753;0
+Rukem;-8.296;114.211;0
+Rumping;-8.471;114.275;0
+Rukgaruk;-6.954;113.002;0
+Rujing;-5.756;112.633;0
+#ID;East Nusa Tenggara
+Rukunlima Bawah;-8.851;121.644;0
+Rutojawa;-8.913;121.014;0
+Rungkam;-8.473;119.990;0
+Ruto;-8.925;120.925;0
+Ruis;-8.365;120.433;0
+Rutu;-9.744;120.487;0
+#ID;North Sumatra
+Rundeng;2.686;97.835;0
+#ID;Southeast Sulawesi
+Rumbia;-4.628;122.005;0
+#ID;West Nusa Tenggara
+Rupe;-8.695;118.838;0
+#IL;Northern District
+Rumat al-Hayb;32.777;35.305;20
+Rummāna;32.789;35.311;14
+Kfar Ruppin;32.458;35.556;5
+#IL;Southern District
+Ruẖama;31.497;34.706;7
+#IN;Arunachal Pradesh
+Rupa;27.205;92.401;38
+#IN;Assam
+Rupahi Town;26.420;92.746;81
+Rupiabathan;26.405;91.343;50
+#IN;Punjab
+Rurki;30.370;76.474;105
+Rurka Kalān;31.123;75.700;75
+Rūrka Khurd;31.121;75.795;32
+Rūpowāl;31.088;75.700;10
+#IN;Rajasthan
+Rūn;26.843;73.793;92
+#IN;Tamil Nadu
+Rudrāvati;10.874;77.410;68
+#IN;Uttarakhand
+Rudraprayāg;30.285;78.984;26
+#IQ;Duhok
+Ruye shen;37.065;43.882;7
+#IR;Bushehr
+Chahār Rūstā’ī;29.548;50.782;24
+#IR;Fars
+Rūnīz;29.192;53.769;58
+Rūnīz-e Soflá;29.205;53.671;19
+Rūdbāl;28.719;52.621;12
+Rūz Badān;28.816;52.615;7
+#IR;Gilan Province
+Rūdboneh;37.256;50.008;34
+Rūd Pīsh;37.233;49.388;21
+Rūd Bardeh;37.188;49.697;11
+Rūd Posht;37.374;49.806;7
+Pā’īn-e Bāzār-e Rūdbār;36.821;49.426;0
+#IR;Hamadan Province
+Rūd Āvar;34.550;48.411;7
+#IR;Ilam Province
+Cham Rūteh;33.456;46.956;5
+#IR;Kerman
+Rūḩābād;30.806;56.521;57
+Rūdbār;28.029;57.996;0
+#IR;Māzandarān
+Rūyān;36.569;51.963;77
+Khūsh Rūdpey;36.370;52.565;57
+Rūdbār;36.564;52.365;10
+Rūdbār Dasht;36.420;52.361;6
+#IR;Qazvin Province
+Rūdak;35.694;49.893;13
+#IR;Razavi Khorasan
+Rūshnāvand;34.467;58.912;33
+#IR;Semnan
+Rūyān;36.350;55.002;38
+#IT;Apulia
+Ruffano;39.982;18.250;91
+Ruggiano;39.870;18.316;5
+#IT;Basilicate
+Ruoti;40.717;15.684;16
+Ruvo del Monte;40.850;15.542;9
+#IT;Calabria
+Torre di Ruggiero;38.653;16.372;7
+#IT;Campania
+San Rufo;40.435;15.464;7
+Rutino;40.301;15.073;7
+Ruviano;41.211;14.410;3
+#IT;Emilia-Romagna
+Savignano sul Rubicone;44.090;12.399;147
+Rubiera;44.652;10.779;120
+Russi;44.376;12.033;67
+Sogliano al Rubicone;44.005;12.301;7
+#IT;Friuli Venezia Giulia
+Ruda;45.840;13.402;14
+#IT;Lazio
+Le Rughe;42.069;12.376;29
+Santa Rufina;42.409;12.918;28
+#IT;Lombardy
+Poggio Rusco;44.967;11.104;58
+Rudiano;45.490;9.886;54
+Consiglio di Rumo;46.143;9.293;12
+Ruino;44.911;9.276;0
+#IT;Piedmont
+Rubiana;45.136;7.384;18
+Rueglio;45.468;7.755;6
+Ruffia;44.706;7.604;3
+#IT;Sardinia
+Ruinas;39.906;8.897;7
+#IT;Sicily
+Case Nuove Russo;38.141;14.989;10
+Evangelisti-Rubino;37.984;15.173;5
+#IT;The Marches
+Rubbianello;43.060;13.714;6
+#IT;Trentino-Alto Adige
+Rumo;46.441;11.019;8
+Ruffrè;46.415;11.178;3
+#IT;Tuscany
+Rufina;43.824;11.487;48
+Battifolle-Ruscello-Poggiola;43.450;11.800;27
+#IT;Veneto
+Rubano;45.425;11.791;34
+Rustega;45.569;11.976;10
+#JM;Saint Ann Parish
+Runaway Bay;18.460;-77.336;124
+#JO;Amman
+Rujm ash Shāmī al Gharbī;31.837;36.005;0
+#JO;Mafraq
+Ruwaished;32.504;38.201;98
+Ar Ruwayshid;32.502;38.204;0
+#JO;Zarqa
+Ar Ruşayfah;32.017;36.033;0
+#JP;Hokkaido
+Rusutsu;42.734;140.873;19
+#KE;Embu County
+Runyenjes;-0.423;37.570;49
+#KE;Laikipia
+Rumuruti;0.273;36.538;131
+#KH;Battambang
+Moung Ruessei;12.775;103.449;0
+#KH;Kampong Cham
+Rumchek;12.092;105.511;32
+#KH;Kampong Chhnang
+Anhchanh Rung;12.352;104.426;53
+#KH;Kampong Speu Province
+Svay Rumpea;11.213;104.576;95
+#KH;Kratie
+Ou Ruessei;12.498;106.038;127
+#KH;Phnom Penh
+Ruessei Kaev;11.624;104.909;0
+#KH;Svay Rieng
+Rumduol;11.159;105.823;0
+#KH;Tboung Khmum
+Rung;11.735;106.214;100
+#KI;Gilbert Islands
+Rungata;-1.342;176.436;9
+#KW;Hawalli
+Ar Rumaythīyah;29.312;48.074;581
+#KY;
+Rum Point;19.364;-81.261;11
+#LI;Ruggell
+Ruggell;47.238;9.525;23
+#LT;Klaipėda County
+Rusnė;55.298;21.371;25
+#LT;Marijampolė County
+Kazlų Rūda;54.749;23.490;57
+#LT;Vilnius
+Rudamina;54.593;25.350;37
+Rūdiškės;54.516;24.831;23
+#LU;Esch-sur-Alzette
+Rumelange;49.460;6.031;0
+#LV;South Kurzeme Municipality
+Rucava;56.163;21.162;5
+#LV;Valmiera
+Rūjiena;57.898;25.332;26
+#LY;Jabal al Gharbi
+Ar Rujbān;31.950;12.167;64
+#MK;Berovo
+Rusinovo;41.687;22.808;22
+#MK;Krivogashtani
+Pašino Ruvci;41.274;21.370;10
+#MM;Yangon
+Yangon Rubber Chan;16.681;95.939;37
+Mar La Kar Rubber Chan;16.816;96.083;6
+#MX;Baja California
+La Rumorosa;32.526;-116.055;18
+#MX;Chiapas
+Nicolás Ruiz;16.439;-92.582;43
+Adolfo Ruiz Cortines;14.859;-92.494;8
+Adolfo Ruiz Cortines;17.295;-93.392;6
+Carmen Rusia;16.576;-91.838;6
+Adolfo Ruiz Cortínes;17.387;-91.983;5
+#MX;Guanajuato
+Rústico San Pedro;21.033;-101.706;6
+Concepción de Ruiz;20.387;-101.616;5
+#MX;Hidalgo
+Álamo Rustico;20.101;-98.716;6
+#MX;Jalisco
+Los Ruiseñores;20.711;-103.691;75
+San Pedro de Ruíz;20.287;-102.571;9
+#MX;Michoacán
+Tumbiscatío de Ruiz;18.525;-102.375;28
+Rincón de Rubios;19.732;-100.630;7
+#MX;México
+Villa de Acambay de Ruíz Castañeda;19.956;-99.844;58
+Barrio el Ruso;19.713;-99.828;8
+#MX;Nayarit
+Ruiz;21.951;-105.145;140
+#MX;Puebla
+Rubén Jaramillo;18.834;-97.754;7
+#MX;Querétaro
+El Nuevo Rumbo;20.744;-100.033;6
+#MX;Sinaloa
+Adolfo Ruiz Cortines;25.704;-108.719;130
+Adolfo Ruíz Cortínes;25.750;-108.750;129
+Ruiz Cortines Número Uno;25.746;-108.697;6
+Emigdio Ruiz;26.375;-109.010;5
+#MX;Tabasco
+Francisco Rueda;17.829;-93.934;15
+Rubén Jaramillo Lazo;18.091;-93.371;6
+Adolfo Ruiz Cortines (Morelitos);18.039;-93.173;5
+#MX;Tamaulipas
+Adolfo Ruiz Cortines;22.615;-98.462;5
+#MX;Veracruz
+Adolfo Ruíz Cortines;20.596;-97.306;18
+Colonia Adolfo Ruiz Cortines (Colonia Obrera);18.257;-96.161;17
+Adolfo Ruiz Cortines;20.222;-97.561;9
+Adolfo Ruiz Cortines (La Pastoría);19.145;-97.000;6
+#MX;Zacatecas
+Tapias de Santa Cruz (Pedro Ruiz González);23.189;-103.131;15
+El Rucio;23.407;-102.081;14
+#MY;Kelantan
+Cherang Ruku;5.871;102.495;147
+#MY;Penang
+Kampong Sungai Rusa;5.383;100.217;28
+Kampung Sungai Rusa;5.382;100.217;19
+#NA;Kunene Region
+Ruacana;-17.428;14.415;35
+#NG;Katsina State
+Runka;12.448;7.309;127
+Ruma;12.863;7.235;89
+#NG;Rivers State
+Rumuodomaya;4.893;7.002;0
+#NL;Drenthe
+Ruinen;52.763;6.354;26
+Ruinerwold;52.723;6.249;25
+#NL;Flevoland
+Rutten;52.805;5.698;17
+#NL;Gelderland
+Ruurlo;52.088;6.450;59
+Rumpt;51.884;5.176;6
+#NL;North Brabant
+Rucphen;51.532;4.558;37
+#NL;South Holland
+Rugge;51.899;4.152;25
+#NL;Utrecht
+Ruwiel;52.182;4.974;9
+#NO;Vestland
+Rubbestadneset;59.816;5.268;13
+#NZ;Canterbury
+Russley;-43.518;172.530;25
+#NZ;Gisborne
+Ruatoria;-37.883;178.333;9
+#NZ;Northland
+Ruakaka;-35.908;174.450;29
+Russell;-35.262;174.123;8
+#NZ;West Coast
+Runanga;-42.398;171.250;13
+#PE;Amazonas
+Pedro Ruiz Gallo;-5.945;-77.980;56
+#PE;San Martín Department
+Rumisapa;-6.449;-76.472;0
+#PK;Sindh
+Rustam;27.967;68.804;90
+#PL;Greater Poland
+Russocice;52.112;18.480;6
+#PL;Lesser Poland
+Rudnik;49.852;19.847;26
+Rudawa;50.122;19.712;17
+Rusocice;49.996;19.606;12
+Rudno;50.099;19.577;7
+Rudy-Rysie;50.061;20.638;7
+#PL;Lower Silesia
+Rudna;51.510;16.264;16
+#PL;Lublin
+Ruda-Huta;51.237;23.595;11
+Rudnik Pierwszy;50.962;22.439;8
+Rudnik;50.880;22.973;5
+#PL;Mazovia
+Rusinów;51.437;20.587;8
+#PL;Opole Voivodeship
+Rudniki;51.038;18.598;10
+#PL;Podlasie
+Rudka;52.724;22.727;14
+Rutki-Kossaki;53.089;22.440;13
+Rutki;53.091;22.435;0
+#PL;Pomerania
+Rusocin;54.229;18.627;10
+Rudniki;54.345;18.712;10
+#PL;Silesia
+Rudy;50.190;18.453;28
+Rudniki;50.879;19.246;17
+Rudziniec;50.353;18.409;16
+Rudniki;50.521;19.431;13
+Rudziczka;50.036;18.762;12
+Rudnik;50.127;18.186;9
+Rudnik Wielki;50.663;19.086;9
+#PL;Subcarpathia
+Rudnik nad Sanem;50.442;22.249;68
+Rudna Wielka;50.088;21.948;13
+Rudna Mała;50.099;21.960;10
+Ruszelczyce;49.811;22.520;6
+#PL;Warmia-Masuria
+Ruciane-Nida;53.642;21.540;47
+#PL;Łódź Voivodeship
+Rusiec;51.324;18.985;15
+#PL;Świętokrzyskie
+Ruda Maleniecka;51.146;20.224;6
+#PR;Humacao
+Antón Ruiz;18.185;-65.808;18
+#PS;West Bank
+Rūjayb;32.191;35.293;38
+Rummanah;32.525;35.205;33
+Bayt ar Rūsh al Fawqā;31.452;34.926;10
+#PT;Lisbon
+Cabo Ruivo;38.756;-9.097;53
+#PT;Porto
+Pedras Rubras;41.244;-8.667;63
+#PT;Viana do Castelo
+Rubiãis;41.896;-8.625;5
+#PT;Viseu
+Rua;40.947;-7.575;6
+#QA;Madinat ash Shamal
+Ar Ruways;26.140;51.215;33
+#RO;Arges
+Rucăr;45.400;25.167;61
+Rudeni;45.229;24.553;9
+Rudeni;45.123;25.006;6
+#RO;Bistrița-Năsăud County
+Runcu Salvei;47.344;24.325;17
+Rusu Bârgăului;47.198;24.639;10
+Ruștior;46.993;24.671;7
+#RO;Brașov County
+Rupea;46.033;25.217;56
+#RO;Buzău County
+Ruşeţu;44.950;27.217;43
+Rubla;45.353;27.075;12
+#RO;Caraș-Severin County
+Rusca Montană;45.567;22.458;18
+Turnu Ruieni;45.391;22.336;16
+Rusca;45.145;22.339;15
+Rușchița;45.633;22.415;8
+#RO;Cluj County
+Rugășești;47.231;23.873;11
+#RO;Dâmbovița County
+Runcu;45.183;25.383;44
+#RO;Gorj County
+Runcu;45.117;23.133;58
+Ruget;45.015;23.768;7
+Rugi;45.137;23.291;6
+Runcurel;44.859;23.020;5
+#RO;Harghita County
+Runc;46.890;25.441;7
+Rugănești;46.305;25.073;7
+#RO;Iași County
+Ruginoasa;47.250;26.850;62
+#RO;Ilfov
+Rudeni;44.472;25.973;12
+#RO;Maramureş
+Ruscova;47.793;24.285;52
+Rus;47.613;23.669;7
+#RO;Mehedinți County
+Rudina;44.880;22.796;6
+#RO;Mureș County
+Ruşii Munţi;46.917;24.850;22
+#RO;Neamț County
+Ruseni;46.798;26.539;34
+Ruginoasa;46.986;26.706;18
+#RO;Olt
+Rusăneşti;43.933;24.600;48
+Runcu Mare;44.556;24.270;7
+#RO;Prahova
+Parepa-Rușani;44.906;26.355;13
+#RO;Sibiu County
+Ruja;46.012;24.650;11
+Ruși;45.959;24.167;9
+Rusciori;45.814;24.031;6
+#RO;Sălaj County
+Rus;47.283;23.600;26
+#RO;Timiș County
+Rudna;45.498;21.009;7
+#RO;Tulcea County
+Slava Rusă;44.850;28.606;15
+#RO;Vaslui County
+Rusca;46.644;28.064;7
+#RO;Vrancea
+Rugineşti;46.067;27.117;44
+Rucăreni;45.994;26.655;13
+#RO;Vâlcea County
+Runcu;45.167;24.450;11
+Rugetu;45.141;23.873;7
+Ruda;45.031;24.333;6
+#RS;Central Serbia
+Rušanj;44.685;20.450;48
+Rumska;44.573;19.590;12
+Rudnik;44.140;20.494;12
+#RS;Vojvodina
+Ruski Krstur;45.564;19.420;46
+Rumenka;45.294;19.743;44
+Rusko Selo;45.763;20.571;37
+#RU;Dagestan
+Rutul;41.534;47.424;42
+#RU;Irkutsk Oblast
+Rudnogorsk;57.264;103.752;44
+#RU;Karelia
+Ruskeala;61.932;30.589;30
+#RU;Khanty-Mansia
+Russkinskiye;62.154;73.601;17
+#RU;Kirov Oblast
+Rudnichnyy;59.617;52.470;56
+#RU;Kuzbass
+Rudnichnyy;56.085;86.250;43
+#RU;Leningradskaya Oblast'
+Russko-Vysotskoye;59.700;29.944;47
+#RU;Mariy-El Republic
+Russkiy Kukmor;56.672;48.141;19
+#RU;Moscow
+Rublëvo;55.785;37.355;200
+#RU;Moscow Oblast
+Ruza;55.702;36.193;135
+Rumyantsevo;55.973;36.534;73
+#RU;Omsk Oblast
+Russkaya Polyana;53.780;73.884;65
+#RU;Penza Oblast
+Russkiy Kameshkir;52.860;46.089;53
+#RU;Perm Krai
+Rudnichnyy;59.006;57.631;9
+#RU;Primorye
+Russkiy;43.022;131.860;51
+Rudnyy;44.278;134.962;26
+Rudnaya Pristan’;44.358;135.811;23
+#RU;Smolensk Oblast
+Rudnya;54.947;31.092;96
+#RU;Sverdlovsk Oblast
+Rudnichnyy;59.701;60.288;42
+Neyvo-Rudyanka;57.344;60.134;29
+#RU;Tatarstan Republic
+Russkiy Aktash;55.038;52.121;42
+#RU;Volgograd Oblast
+Rudnya;50.806;44.556;81
+#RW;Eastern Province
+Ruhuha;-2.304;30.051;58
+#SE;Kalmar
+Ruda;57.109;16.114;7
+#SE;Norrbotten
+Rutvik;65.672;22.090;9
+#SE;Västerbotten
+Rundvik;63.533;19.433;8
+#SE;Östergötland
+Ruda;58.633;15.767;6
+#SI;Municipality of Ruše
+Ruše;46.540;15.518;45
+#SK;Bratislava Region
+Rusovce;48.055;17.145;44
+#SK;Košice Region
+Rudňany;48.882;20.680;48
+#SK;Nitra Region
+Pohronský Ruskov;47.974;18.656;12
+Rumanová;48.330;17.871;8
+#SK;Prešov Region
+Vyšné Ružbachy;49.304;20.566;14
+#SK;Trnava Region
+Ružindol;48.372;17.491;17
+#SK;Žilina Region
+Rudina;49.289;18.735;18
+Rudinská;49.315;18.718;10
+#SN;Dakar
+Rufisque est;14.716;-17.273;2211
+#SY;Rif-dimashq
+Ar Ruḩaybah;33.744;36.704;0
+#TH;Chiang Rai
+Wiang Chiang Rung;20.013;100.056;0
+#TH;Khon Kaen
+Nong Ruea;16.493;102.433;0
+#TH;Loei
+Phu Ruea;17.454;101.362;0
+#TH;Narathiwat
+Rueso;6.394;101.518;0
+#TH;Nong Bua Lamphu
+Si Bun Rueang;16.967;102.276;128
+#TJ;Gorno-Badakhshan
+Rŭshon;37.945;71.557;40
+#TR;Istanbul
+Rumelifeneri;41.233;29.111;43
+Rumelikavağı;41.182;29.072;37
+#UA;Cherkasy
+Ruska Poliana;49.417;31.920;78
+#UA;Chernivtsi
+Rukshyn;48.489;26.400;34
+#UA;Crimea
+Ruchyi;45.786;33.661;10
+Rusakovka;45.124;34.475;9
+#UA;Donetsk
+Rutchenkivskyi;47.976;37.697;1680
+#UA;Kharkiv
+Ruska Lozova;50.142;36.286;50
+Ruski Tyshky;50.138;36.403;8
+#UA;Kherson
+Rubanivka;46.998;34.170;39
+#UA;Khmelnytskyi
+Ruski Filvarky;48.665;26.572;19
+#UA;Kirovohrad
+Rubanyi Mist;48.777;31.492;6
+#UA;Kyiv City
+Rusanivka;50.440;30.597;274
+#UA;Lviv
+Rava-Ruska;50.232;23.622;85
+Rudne;49.833;23.900;74
+Rudky;49.653;23.487;53
+#UA;Odesa
+Ruskoivanivka;46.369;29.766;16
+Ruska Slobidka;46.838;30.601;8
+#UA;Poltava
+Rudenkivka;49.325;34.405;24
+Berezova Rudka;50.316;32.233;20
+Velyka Rublivka;49.896;34.801;15
+Kryva Ruda;49.513;32.984;13
+Krivaya Ruda;49.200;33.717;13
+Runivshchyna;49.699;34.757;8
+Rudka;50.007;32.526;7
+Velyka Rudka;49.749;34.462;6
+Ruchky;50.322;33.748;5
+#UA;Vinnytsia
+Rudnytsya;48.260;28.934;11
+#UA;Volyn
+Rudka-Chervynska;51.570;25.351;6
+#UA;Zakarpattia
+Ruske Pole;48.057;23.535;61
+Ruski Komarivtsi;48.521;22.438;16
+Ruska Mokra;48.351;23.899;15
+Ruske;48.471;22.619;9
+Runia;48.039;23.637;7
+#UA;Zhytomyr Oblast
+Ruzhyn;49.722;29.219;50
+#UG;Western Region
+Rubaare;-1.084;30.202;149
+Rubirizi;-0.299;30.134;91
+#US;Alabama
+Russellville;34.508;-87.729;98
+#US;California
+Running Springs;34.208;-117.109;49
+#US;Georgia
+Russell;33.979;-83.700;12
+Rutledge;33.626;-83.612;8
+#US;Idaho
+Rupert;42.619;-113.677;57
+#US;Illinois
+Rushville;40.121;-90.563;30
+#US;Indiana
+Rushville;39.609;-85.446;61
+Russiaville;40.418;-86.271;11
+#US;Iowa
+Ruthven;43.129;-94.899;7
+Russell;40.982;-93.199;5
+Runnells;41.511;-93.357;5
+#US;Kansas
+Russell;38.895;-98.861;45
+#US;Kentucky
+Russellville;36.845;-86.887;71
+Russell;38.517;-82.698;33
+Russell Springs;37.056;-85.089;25
+#US;Maine
+Rumford;44.554;-70.551;42
+#US;Massachusetts
+Rutland;42.370;-71.948;21
+Russell;42.190;-72.859;8
+#US;Minnesota
+Rush City;45.686;-92.965;31
+Rushford;43.808;-91.753;17
+Rushford Village;43.807;-91.792;8
+#US;Mississippi
+Ruleville;33.726;-90.551;28
+#US;Missouri
+Russellville;38.512;-92.440;8
+#US;Nebraska
+Rushville;42.718;-102.464;8
+#US;New Hampshire
+Rumney;43.805;-71.813;16
+#US;New Jersey
+East Rutherford;40.834;-74.097;92
+Runnemede;39.852;-75.068;84
+Rumson;40.372;-73.999;69
+#US;New Mexico
+Ruidoso;33.332;-105.673;77
+Ruidoso Downs;33.329;-105.604;26
+#US;New York
+Rush;42.996;-77.646;35
+Russell Gardens;40.781;-73.725;10
+Rushville;42.760;-77.226;7
+#US;North Carolina
+Rutherfordton;35.369;-81.957;42
+Rural Hall;36.240;-80.293;31
+Rutherford College;35.748;-81.523;13
+#US;North Dakota
+Rugby;48.369;-99.996;28
+#US;Ohio
+South Russell;41.431;-81.365;38
+Russells Point;40.471;-83.893;14
+Russia;40.234;-84.409;7
+Russellville;38.866;-83.787;5
+Rushsylvania;40.461;-83.670;5
+#US;Oklahoma
+Rush Springs;34.783;-97.957;13
+#US;Oregon
+Ruch;42.246;-123.035;8
+#US;Pennsylvania
+Rutherford;40.269;-76.768;43
+Russellton;40.611;-79.837;14
+Russell;41.941;-79.135;14
+Rural Valley;40.799;-79.314;8
+Rutledge;39.902;-75.329;8
+#US;Tennessee
+Rural Hill;36.114;-86.520;20
+Rutledge;36.281;-83.515;12
+Rutherford;36.128;-88.986;11
+#US;Texas
+Rusk;31.796;-95.150;56
+Runaway Bay;33.168;-97.878;14
+Runge;28.883;-97.713;11
+Rule;33.185;-99.894;6
+#US;Vermont
+West Rutland;43.593;-73.045;20
+Rupert;43.260;-73.223;7
+#US;Virginia
+Rural Retreat;36.894;-81.276;15
+Rustburg;37.277;-79.101;14
+Ruckersville;38.233;-78.369;11
+Rushmere;37.067;-76.676;10
+#US;Washington
+Ruston;47.299;-122.508;8
+#US;West Virginia
+Rupert;37.963;-80.690;9
+#US;Wisconsin
+Rutland;42.879;-89.350;21
+#VN;Thanh Hóa Province
+Rừng Thông;19.819;105.733;0
+#YE;Al Mahwit Governorate
+Ar Rujum;15.458;43.632;0
+#YE;Dhamār
+Sūq ar Rubū‘;14.512;44.015;0
+#YE;Muhafazat Hadramaout
+Rumāh;17.455;50.578;0
+#YE;Shabwah
+Ruḑūm;14.085;47.743;0
+#YE;Ta‘izz
+Ar Rubū‘;13.780;43.869;0
+#ZA;Mpumalanga
+Rulani;-24.884;31.378;25
+#ZA;Western Cape
+De Rust;-33.490;22.535;43
+
+ruanda;Luanda;AO
+ruena;Luena;AO
+rubango;Lubango;AO
+ruo ang pei suo a;João Pessoa;BR
+ru yi si di fu la;Juiz de Fora;BR
+ruo yin wei lai;Joinville;BR
+rubunbashi;Lubumbashi;CD
+ruyin;Fuyang;CN
+rukusoru;Luxor;EG
+ruton;Luton;GB
+rurkela;Rourkela;IN
+rurakela;Rourkela;IN
+rudiana;Ludhiana;IN
+rudiyana;Ludhiana;IN
+rumadiya;Ramadi;IQ
+rumadiyeh;Ramadi;IQ
+rusaifa;Russeifa;JO
+rusajfa;Russeifa;JO
+rusayfa;Russeifa;JO
+ruseifa;Russeifa;JO
+ruseyfa;Russeifa;JO
+russayfah;Russeifa;JO
+russiefa;Russeifa;JO
+ruseypha;Russeifa;JO
+ruburin;Lublin;PL
+ruibinsuku;Rybinsk;RU
+rufisko;Rufisque;SN
+ru fis khiw;Rufisque;SN
+ruphisakyu;Rufisque;SN
+ruphisk;Rufisque;SN
+rupiskyu;Rufisque;SN
+rufiske est;Rufisque est;SN
+ruvne;Rivne;UA
+rutsuiku;Lutsk;UA
+ruhanshiku;Luhansk;UA
+ruibiru;Louisville;US
+rubribaculum;Baton Rouge;US
+rustdorp;Jamaica;US
+rudehpurt;Roodepoort;ZA
+rudeporta;Roodepoort;ZA
+rudepurt;Roodepoort;ZA
+rud port;Roodepoort;ZA
+rudeport;Roodepoort;ZA
+rutipurt;Roodepoort;ZA
+rustemburg;Rustenburg;ZA
+rus then beirk;Rustenburg;ZA
+rustenabarga;Rustenburg;ZA
+rusutenburuku;Rustenburg;ZA
+rusaka;Lusaka;ZM

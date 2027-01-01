@@ -1,0 +1,2883 @@
+#AF;Balkh
+Qaranghū Tōghaī;37.215;67.640;0
+#AF;Ghazni
+Tōrmay;33.688;68.402;0
+#AG;Saint John Parish
+Tomlinson;17.113;-61.808;8
+#AG;Saint Paul Parish
+English Harbour Town;17.016;-61.767;8
+#AL;Berat County
+Tomor i Madh;40.697;20.102;8
+#AL;Dibër County
+Tomin;41.691;20.422;0
+#AL;Fier County
+Topojë;40.763;19.433;0
+#AL;Gjirokastër County
+Topojan;40.377;20.213;0
+#AR;Buenos Aires
+Tornquist;-38.101;-62.223;75
+Las Toninas;-36.488;-56.705;36
+#AR;Cordoba
+Villa del Totoral;-30.817;-63.717;71
+Toledo;-31.554;-64.007;30
+La Tordilla;-31.237;-63.061;11
+#AR;Salta
+Los Toldos;-22.280;-64.699;11
+#AR;San Luis
+La Toma;-33.054;-65.623;67
+#AR;Santa Fe
+Las Toscas;-28.354;-59.259;118
+Totoras;-32.585;-61.168;96
+#AR;Tierra del Fuego
+Tolhuin;-54.511;-67.195;30
+#AT;Burgenland
+Tobaj;47.083;16.300;3
+#AT;Salzburg
+Torren;47.600;13.150;10
+#AT;Tyrol
+Tösens;47.018;10.607;8
+Tobadill;47.125;10.514;5
+#AT;Upper Austria
+Tolleterau;48.233;13.783;6
+#AU;Australian Capital Territory
+Torrens;-35.372;149.088;21
+#AU;New South Wales
+Toongabbie;-33.783;150.950;142
+Toongabbie West;-33.783;150.933;116
+Toormina;-30.354;153.088;62
+Toronto;-33.014;151.594;57
+Toukley;-33.264;151.538;45
+Tolland;-35.145;147.352;33
+Old Toongabbie;-33.788;150.969;31
+Towradgi;-34.387;150.903;31
+Pitt Town;-33.587;150.859;30
+Tocumwal;-35.812;145.569;26
+Clarence Town;-32.584;151.778;19
+Tomakin;-35.823;150.188;11
+Tomerong;-35.052;150.587;10
+Townsend;-29.466;153.221;9
+Toowoon Bay;-33.358;151.497;5
+Stanwell Tops;-34.219;150.976;5
+#AU;Queensland
+Toowong;-27.483;152.983;108
+Charters Towers;-20.077;146.264;80
+Torquay;-25.285;152.879;74
+East Toowoomba;-27.571;151.974;60
+South Toowoomba;-27.571;151.946;56
+North Toowoomba;-27.544;151.961;30
+South Townsville;-19.266;146.833;29
+Tolga;-17.186;145.477;27
+Charters Towers City;-20.078;146.263;22
+Toogoom;-25.256;152.690;21
+Townview;-20.733;139.505;21
+Toogoolawah;-27.087;152.376;13
+Toorbul;-27.032;153.098;10
+Toolooa;-23.885;151.268;9
+Torrington;-27.542;151.888;9
+Toll;-20.050;146.252;8
+Top Camp;-27.636;151.939;8
+Torbanlea;-25.345;152.594;8
+#AU;South Australia
+Torrensville;-34.920;138.561;39
+Toorak Gardens;-34.935;138.636;26
+Torrens Park;-34.976;138.610;26
+Kent Town;-34.922;138.620;13
+Mount Torrens;-34.875;138.959;7
+Sutton Town;-37.800;140.783;6
+#AU;Tasmania
+New Town;-42.858;147.309;60
+George Town;-41.106;146.826;43
+Campbell Town;-41.926;147.494;10
+Tolmans Hill;-42.914;147.307;5
+#AU;Victoria
+Toorak;-37.842;145.014;128
+Tootgarook;-38.378;144.850;28
+Tongala;-36.255;144.956;19
+Tooradin;-38.215;145.383;17
+Toongabbie;-38.050;146.617;10
+Violet Town;-36.636;145.715;8
+Toolamba;-36.500;145.350;7
+Toolern Vale;-37.600;144.600;7
+Toora;-38.663;146.328;7
+#AU;Western Australia
+Tom Price;-22.694;117.793;33
+Toodyay;-31.550;116.467;14
+West Toodyay;-31.533;116.417;5
+#AZ;Tovuz District
+Tovuz;40.992;45.628;126
+#BA;Federation of B&H
+Todorovo;45.088;15.931;96
+Tomislavgrad;43.718;17.225;77
+Tojšići;44.482;18.788;66
+#BD;Dhaka Division
+Green Model Town;23.728;90.452;103
+Bank Town;23.821;90.260;69
+#BD;Khulna Division
+Tola Nurpur;23.201;89.184;58
+#BE;Flanders
+Tongerlo;51.106;4.916;74
+Tollembeek;50.741;4.007;32
+Tongerlo;51.128;5.661;12
+#BE;Wallonia
+Tourinnes-Saint-Lambert;50.640;4.724;21
+Tongrinne;50.516;4.624;18
+Faulx-Les Tombes;50.427;5.021;18
+Tohogne;50.380;5.479;15
+Tourinnes-la-Grosse;50.783;4.744;14
+Vaulx-lez-Tournai;50.594;3.430;13
+Toernich;49.652;5.777;10
+Tontelange;49.727;5.811;10
+Tourpes;50.573;3.651;9
+Tournay;49.855;5.398;9
+Villers-aux-Tours;50.498;5.516;8
+Tongre-Notre-Dame;50.582;3.776;6
+Villers-la-Tour;50.036;4.261;5
+#BF;Plateau-Central
+Toéghin;12.816;-1.728;0
+#BG;Dobrich
+General Toshevo;43.701;28.038;78
+#BG;Haskovo
+Topolovgrad;42.083;26.333;65
+#BG;Plovdiv
+Topolovo;41.900;25.000;26
+#BG;Razgrad
+Tochilari;43.850;26.467;0
+#BJ;Atlantique
+Tori-Bossito;6.503;2.144;148
+#BO;Chuquisaca Department
+Tomina;-19.183;-64.533;0
+#BO;Cochabamba
+Totora;-17.727;-65.193;16
+#BO;Oruro
+Totoral;-18.496;-66.874;16
+#BR;Mato Grosso
+Torixoreu;-16.199;-52.556;42
+#BR;Minas Gerais
+Tombos;-20.905;-42.023;86
+Toledo;-22.743;-46.372;72
+São Tomás de Aquino;-20.784;-47.098;67
+Tocos do Moji;-22.371;-46.096;38
+Fernandes Tourinho;-19.153;-42.080;28
+#BR;Paraná
+Tomazina;-23.778;-49.950;84
+São Tomé;-23.538;-52.591;52
+#BR;Rio Grande do Norte
+São Tomé;-5.973;-36.075;100
+#BR;Rio Grande do Sul
+Toropi;-29.478;-54.228;26
+#BR;Santa Catarina
+Passo de Torres;-29.321;-49.724;129
+Bela Vista do Toldo;-26.273;-50.464;59
+#BR;Sergipe
+Tomar do Geru;-11.373;-37.841;120
+#BR;São Paulo
+Pedro de Toledo;-24.275;-47.233;113
+Torrinha;-22.426;-48.169;93
+Torre de Pedra;-23.244;-48.195;20
+#BR;Tocantins
+São Miguel do Tocantins;-5.552;-47.578;123
+Sítio Novo do Tocantins;-5.600;-47.641;113
+Axixá do Tocantins;-5.616;-47.786;107
+Buriti do Tocantins;-5.315;-48.230;107
+Ponte Alta do Tocantins;-10.744;-47.536;78
+Tocantínia;-9.564;-48.377;78
+Divinópolis do Tocantins;-9.800;-49.214;73
+Dois Irmãos do Tocantins;-9.258;-49.064;64
+São Bento do Tocantins;-6.020;-47.902;59
+Aliança do Tocantins;-11.306;-48.936;52
+Palmeiras do Tocantins;-6.612;-47.546;49
+Santa Rosa do Tocantins;-11.449;-48.121;48
+Marianópolis do Tocantins;-9.796;-49.654;48
+Pindorama do Tocantins;-11.139;-47.579;46
+São Sebastião do Tocantins;-5.257;-48.200;42
+Bom Jesus do Tocantins;-8.965;-48.166;42
+Cariri do Tocantins;-11.891;-49.161;41
+Conceição do Tocantins;-12.219;-47.298;40
+Lagoa do Tocantins;-10.378;-47.551;36
+Bandeirantes do Tocantins;-7.756;-48.584;35
+Jaú do Tocantins;-12.655;-48.593;34
+Maurilândia do Tocantins;-5.953;-47.506;32
+Porto Alegre do Tocantins;-11.609;-47.049;30
+Santa Maria do Tocantins;-8.797;-47.795;27
+Itaporã do Tocantins;-8.571;-48.689;25
+Santa Tereza do Tocantins;-10.282;-47.808;25
+São Salvador do Tocantins;-12.744;-48.236;24
+Taipas do Tocantins;-12.188;-46.989;21
+Brasilândia do Tocantins;-8.387;-48.481;20
+São Félix do Tocantins;-10.168;-46.659;19
+Santa Terezinha do Tocantins;-6.435;-47.673;0
+Monte Santo do Tocantins;-10.006;-48.991;0
+Axixá do Tocantins;-5.614;-47.769;0
+Santa Maria do Tocantins;-8.775;-47.747;0
+Aurora do Tocantins;-12.712;-46.406;0
+Santa Rita do Tocantins;-10.865;-48.908;0
+Crixás do Tocantins;-11.104;-48.919;0
+#BS;Bimini
+Alice Town;25.728;-79.297;9
+#BS;Cat Island
+Arthur’s Town;24.622;-75.672;12
+#BS;Exuma
+George Town;23.516;-75.787;73
+#BS;Harbour Island
+Dunmore Town;25.502;-76.636;17
+#BS;Hope Town
+Hope Town;26.539;-76.957;5
+#BS;Inagua
+Matthew Town;20.950;-73.673;5
+#BS;Long Island
+Clarence Town;23.100;-74.983;18
+#BS;North Abaco
+Cooper’s Town;26.871;-77.511;84
+#BS;North Andros
+Andros Town;24.705;-77.769;25
+#BS;Ragged Island
+Duncan Town;22.191;-75.726;1
+#BS;San Salvador
+Cockburn Town;24.052;-74.531;8
+#BW;North-West
+Toteng;-20.383;22.950;6
+#BY;Vitebsk
+Tolochin;54.410;29.693;95
+#CA;Alberta
+McKenzie Towne;50.913;-113.967;175
+Terwillegar Towne;53.450;-113.578;66
+Clareview Town Centre;53.602;-113.407;32
+Tofield;53.367;-112.669;19
+Mill Woods Town Centre;53.456;-113.428;12
+#CA;British Columbia
+Coquitlam Town Centre;49.277;-122.797;243
+Townline;49.062;-122.360;211
+Tofino;49.153;-125.907;25
+#CA;New Brunswick
+Town Plat;45.961;-66.650;61
+Tobique Valley;46.935;-67.391;27
+Rabbit Town;45.955;-66.651;17
+#CA;Newfoundland and Labrador
+Torbay;47.667;-52.731;79
+Topsail;47.539;-52.933;15
+#CA;Ontario
+North St.James Town;43.670;-79.375;186
+Cabbagetown-South St.James Town;43.668;-79.366;117
+New Toronto;43.600;-79.505;115
+University of Toronto;43.663;-79.401;76
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde;45.200;-78.417;72
+Tottenham;44.024;-79.806;51
+Shuniah Township;48.524;-89.115;32
+Tobermory;45.250;-81.666;14
+#CA;Quebec
+Tourville;47.095;-69.985;6
+#CH;Bern
+Toffen;46.860;7.492;23
+#CH;Fribourg
+La Tour-de-Trême;46.611;7.065;37
+#CH;Valais
+Törbel;46.238;7.852;5
+#CH;Vaud
+La Tour-de-Peilz;46.453;6.859;105
+#CH;Zurich
+Töss (Kreis 4);47.479;8.702;87
+Töss (Kreis 4) / Eichliacker;47.487;8.707;36
+Töss (Kreis 4) / Schlosstal;47.493;8.702;28
+Stadt Winterthur (Kreis 1) / Tössfeld;47.493;8.715;22
+Töss (Kreis 4) / Vorder-Dättnau;47.481;8.699;15
+Obfelden / Toussen;47.266;8.430;11
+Hombrechtikon / Tobel;47.254;8.781;9
+Töss (Kreis 4) / Steig;47.474;8.702;7
+#CI;Bas-Sassandra District
+Touanié;5.518;-6.510;46
+Toulaké;4.531;-7.220;15
+#CI;Comoé District
+Tongouolan;7.165;-3.306;91
+Toumanguié;5.327;-3.324;70
+Toliesso;5.500;-2.900;37
+Tomidanou;6.522;-4.698;17
+#CI;Denguélé District
+Tokala;10.238;-6.635;20
+Tomozomo;9.875;-6.788;13
+Touroudio;10.230;-7.162;7
+Touroni;9.397;-7.778;6
+#CI;Goh-Djiboua
+Tonla;6.354;-5.644;95
+Toutoubré;6.084;-6.079;38
+Toutouko;5.676;-5.930;23
+#CI;Lacs District
+Tollakro;6.367;-5.174;17
+Totodougou;7.771;-4.253;15
+Toto Kouassikro;6.578;-5.060;14
+Brou Totokro;7.164;-4.863;12
+Tolabonou;7.242;-5.026;11
+Touré-Makari;7.747;-4.346;10
+Toumbo;7.827;-3.888;9
+Toumounou;6.961;-4.427;7
+Tontonou;6.550;-4.917;7
+Totokro;7.235;-5.125;7
+#CI;Lagunes District
+Toupah;5.319;-4.566;53
+Toukouzou;5.153;-4.792;19
+Tollakro;5.912;-4.944;7
+#CI;Montagnes
+Toulépleu Gueré;6.574;-8.426;141
+Tobly Bangolo;6.743;-7.189;106
+Toulépleu;6.580;-8.411;88
+Toazéo;6.799;-7.330;68
+Tokpapleu;7.633;-7.842;30
+Totrou;7.289;-7.387;27
+Touandrou;7.239;-7.321;24
+Toyébli;6.620;-8.481;14
+Touoba;7.865;-7.465;14
+Touopleu;7.095;-7.999;14
+Tobly;7.258;-7.193;13
+Touého;7.344;-7.270;11
+Touéleu;7.223;-8.021;10
+Touapleubli;6.622;-8.451;9
+#CI;Sassandra-Marahoue
+Toroguhé;6.948;-6.466;32
+Toutouman;7.792;-6.614;23
+Toafla;7.650;-5.851;8
+#CI;Savanes District
+Toumoukro;10.386;-5.751;112
+Tourvré;9.903;-6.502;54
+Tonho;9.902;-5.728;51
+Tora;9.995;-5.180;30
+Torkaha;9.392;-5.688;26
+Toufoundé;8.956;-5.812;26
+Toro-Kinkéné;8.864;-4.421;24
+Touala;9.304;-4.760;21
+Torgokaha;9.393;-5.634;15
+Tolma;9.672;-6.017;12
+Tombougou;9.582;-6.512;8
+Tomba;9.811;-6.144;7
+#CI;Vallée du Bandama District
+Toumodi Sakassou;7.399;-5.564;31
+Torro;8.555;-4.451;19
+Touro;7.995;-5.081;17
+Toumboho;8.100;-4.922;17
+Tolédougou;8.264;-4.582;10
+Totimbo;7.767;-4.976;5
+#CI;Woroba
+Tomono;8.326;-6.104;102
+Toubalo;7.716;-6.104;34
+Toféso;7.770;-6.060;21
+Tondolo;8.326;-6.006;13
+Toranou;8.828;-7.803;12
+Tomikro;8.772;-6.257;11
+Tonhoulé;8.041;-6.409;11
+Toutey;8.839;-6.272;10
+Toukro;7.774;-6.436;6
+Toulo;8.151;-7.399;6
+Toutié;8.210;-7.870;6
+Touloukoro;7.817;-6.199;5
+#CI;Yamoussoukro
+Tombokro;6.927;-5.500;90
+#CI;Zanzan District
+Bandakagni-Tomora;8.007;-3.303;38
+Tougbo;9.764;-4.141;36
+Talahini-Tomora;8.093;-3.574;34
+Toro-Sanguéi;8.301;-3.116;32
+Tougouloukaye;9.784;-3.825;30
+Toundiani;7.779;-3.205;16
+Tokanga;8.222;-3.919;11
+Touta;9.647;-3.951;8
+#CL;Araucania
+Nueva Toltén;-39.179;-73.164;25
+#CN;Anhui
+Tongtuan;30.825;118.342;0
+Tongshan;30.424;118.249;0
+Tongzha;31.485;118.133;0
+Tongcheng;32.898;118.932;0
+Tongcheng;31.039;116.974;0
+#CN;Chongqing
+Tongcheng;31.397;109.735;117
+Tonggu;29.606;105.467;112
+Tongqiao;29.522;105.767;103
+Tongzi;29.559;107.951;89
+Toudu;28.938;107.182;73
+Tonglou;29.290;108.552;36
+#CN;Fujian
+Tongxian;25.302;116.456;0
+Tongfang;25.804;116.551;0
+Tong’an;25.833;118.756;0
+Toubao;26.349;119.626;0
+#CN;Gansu
+Tongqian;33.069;105.764;41
+Toufang;33.250;105.100;0
+Tongchuan;36.016;107.518;0
+#CN;Guangdong
+Fangda Town;22.556;113.973;123
+Lingzhi Town;22.566;113.903;80
+Tongqing;21.592;110.692;0
+Tonghu;23.084;114.183;0
+Tongmen;23.000;111.469;0
+Tonghe;23.202;113.317;0
+Tongqu;24.049;115.376;0
+Tongyu;23.287;116.422;0
+Tongqiao;23.019;114.338;0
+Tongde;23.168;113.239;0
+#CN;Guizhou
+Tonggu;26.572;109.309;12
+Tongmin;28.185;105.996;0
+Tongjing;28.335;108.266;0
+#CN;Heilongjiang
+Touzhan;46.960;123.253;0
+Tongquan;47.301;125.929;0
+Tongle;47.056;127.394;0
+Tongjiang;46.652;126.450;0
+Tonghe;45.980;128.758;0
+Tongda;47.173;125.632;0
+Tongbei;47.770;126.763;0
+Hujil Tohom;46.448;124.133;0
+Toutai;44.726;84.634;0
+#CN;Henan
+Tongxu;34.487;114.463;0
+Tongbai;32.375;113.404;0
+Tongshan;32.773;113.557;0
+#CN;Hubei
+Tongyang;29.671;114.597;0
+Tonghaikou;30.197;113.150;0
+Tongzhong;29.476;114.106;0
+#CN;Hunan
+Tongwan;27.581;110.277;25
+Mobin Tongzumiaozuxiang;27.067;109.554;9
+Tongmuxi;27.817;110.610;6
+Tongxihe;27.748;110.557;6
+Tongjinpu;29.538;110.967;0
+Tongguan;28.456;112.808;0
+Tongche;29.506;109.567;0
+Tongmuluo;25.934;111.950;0
+#CN;Inner Mongolia
+Togrog Ul;40.787;113.205;0
+Touhao;41.306;112.314;0
+#CN;Jiangsu
+Touzao;32.889;120.549;0
+Tongxing;32.015;121.561;0
+Tongxing;34.417;119.400;0
+Tongjing;31.791;118.547;0
+Tong’an;31.375;120.451;0
+Tongli;31.161;120.712;0
+#CN;Jiangxi
+Tongyuan;28.078;116.222;0
+Tongping;27.250;114.925;0
+Tong’an;28.561;114.893;0
+Tonglin;27.512;115.419;0
+Tongfan;28.308;118.310;0
+Tongshanxiang;28.840;116.796;0
+Tongtianxiang;28.331;115.810;0
+Toupi;26.756;116.193;0
+#CN;Jilin
+Toudao;41.512;125.872;0
+Tongshanjie;41.840;125.850;0
+Tongfosi;42.887;129.243;0
+#CN;Liaoning
+Tongyuanpu;40.792;123.916;0
+#CN;Ningxia
+Touying;36.165;106.218;0
+#CN;Qinghai
+Xihai Town;36.955;100.900;71
+Tomorlog;38.256;90.312;0
+Tongpu;36.983;98.500;0
+#CN;Shaanxi
+Tongyuan;34.554;109.040;0
+Tonggousi;33.171;106.749;0
+#CN;Shanxi
+Tongcheng;35.355;111.216;0
+#CN;Sichuan
+Tongzilin;26.700;101.851;0
+Tongchuan;31.218;107.500;0
+#CN;Tianjin
+Touying;39.964;117.218;15
+#CN;Tibet
+Toding;31.481;79.798;0
+Towa;31.007;94.921;0
+#CN;Xinjiang
+Tost;47.274;86.128;0
+Toli;45.933;83.604;0
+Toqsun;42.792;88.654;0
+Todok;44.545;83.573;0
+Topterek;47.434;85.871;0
+Toqquzaq;39.374;75.862;0
+#CN;Yunnan
+Tongquan;25.400;103.567;0
+Tongchang;24.713;102.035;0
+Tonghong;24.338;103.070;0
+#CN;Zhejiang
+Tongxiang;30.633;120.561;0
+Toutuo;28.631;121.142;0
+Tongyuan;30.456;120.839;0
+Tongyu;28.592;121.331;0
+Tongziwu;29.556;118.845;0
+Tongfu;30.576;120.465;0
+Tongjia;29.414;119.144;0
+#CO;Antioquia
+Toledo;7.013;-75.695;0
+#CO;Boyacá
+Toca;5.564;-73.184;39
+Tópaga;5.760;-72.826;10
+Togüí;5.935;-73.513;8
+Tota;5.558;-72.988;8
+#CO;Cauca Department
+Toribío;2.955;-76.268;39
+Totoró;2.511;-76.402;19
+#CO;Cundinamarca
+Tocaima;4.458;-74.634;136
+Topaipí;5.335;-74.303;11
+#CO;Nariño
+La Tola;2.399;-78.189;58
+#CO;Norte de Santander Department
+Toledo;7.310;-72.483;59
+#CO;Santander Department
+Tona;7.202;-72.965;6
+#CO;Valle del Cauca Department
+Toro;4.610;-76.078;138
+#CR;Cartago Province
+Tobosi;9.838;-83.984;41
+#CU;Sancti Spíritus Province
+Topes de Collantes;21.914;-80.015;97
+#CV;Brava
+Tomé Barraz;14.857;-24.726;6
+#CV;Santa Catarina
+Achada Tossa;15.130;-23.696;9
+#CV;São Filipe
+Tongom;14.925;-24.475;8
+#CZ;Carlsbad Region
+Toužim;50.060;12.985;35
+#CZ;Central Bohemia
+Lázně Toušeň;50.169;14.717;15
+Tochovice;49.595;13.992;6
+#CZ;Olomouc Region
+Tovačov;49.431;17.288;26
+Tovéř;49.640;17.319;5
+#CZ;Plzeň Region
+Město Touškov;49.776;13.251;25
+#CZ;Prague
+Točná;49.973;14.432;7
+#CZ;Zlín
+Topolná;49.122;17.544;15
+#DE;Baden-Wurttemberg
+Todtnau;47.829;7.944;51
+Todtmoos;47.740;8.002;22
+#DE;Bavaria
+Töging am Inn;48.260;12.585;94
+Todtenweis;48.517;10.929;14
+Töpen;50.391;11.873;12
+#DE;Lower Saxony
+Tostedt;53.274;9.719;133
+Toppenstedt;53.264;10.115;21
+Tosterglope;53.210;10.819;6
+#DE;Mecklenburg-Vorpommern
+Torgelow;53.634;14.012;107
+Toddin;53.422;11.141;6
+Torgelow am See;53.558;12.775;5
+#DE;Rheinland-Pfalz
+Todenroth;49.967;7.350;1
+#DE;Saxony-Anhalt
+Tollwitz;51.286;12.097;13
+Tornitz;51.930;11.848;6
+Tornau;51.719;12.182;6
+Tornau;51.637;12.589;5
+#DE;Schleswig-Holstein
+Tornesch;53.699;9.717;131
+Tönning;54.317;8.941;50
+Todenbüttel;54.130;9.558;11
+Tolk;54.580;9.638;11
+Todendorf;53.695;10.348;11
+Todesfelde;53.894;10.179;10
+#DE;Thuringia
+Topfstedt;51.267;10.967;7
+Töppeln;50.890;12.006;7
+Tonndorf;50.889;11.204;7
+Töttelstädt;51.008;10.884;6
+Tömmelsdorf;50.717;11.867;1
+Tottleben;51.167;10.750;0
+#DK;Central Jutland
+Tørring;55.850;9.483;24
+#DK;South Denmark
+Toftlund;55.189;9.069;34
+Tommerup Stationsby;55.345;10.176;25
+Tommerup;55.320;10.207;15
+#DK;Zealand
+Tølløse;55.612;11.770;40
+Toreby;54.754;11.787;6
+#EC;Cotopaxi
+Toacaso;-0.757;-78.687;0
+#EC;El Oro
+Torata;-3.602;-79.887;0
+#EC;Esmeraldas
+Tonchigüe;0.828;-79.946;0
+Tonsupa;0.890;-79.810;0
+#EC;Manabí
+Tosagua;-0.786;-80.235;147
+#EC;Pichincha
+Tocachi;0.044;-78.289;0
+#EC;Santo Domingo de los Tsáchilas
+Santa María del Toachi;-0.640;-79.230;0
+#EE;Ida-Virumaa
+Toila;59.421;27.508;47
+#EE;Jõgevamaa
+Torma;58.813;26.738;5
+#EE;Pärnumaa
+Tori;58.479;24.824;119
+Tootsi;58.578;24.793;10
+Tõstamaa;58.333;24.000;6
+#EE;Valgamaa
+Tõrva;58.003;25.935;27
+#ES;Andalusia
+Torre del Campo;37.771;-3.897;146
+Torredonjimeno;37.767;-3.958;142
+Tocina;37.609;-5.734;91
+Torreperogil;38.035;-3.290;68
+Cañete de las Torres;37.867;-4.318;32
+San Bartolomé de la Torre;37.445;-7.106;30
+Torreblascopedro;37.998;-3.638;27
+Dos Torres;38.450;-4.900;26
+Torrenueva;36.704;-3.490;25
+Santo Tomé;38.029;-3.101;23
+Tolox;36.687;-4.905;23
+Torres;37.785;-3.509;17
+Torrecampo;38.467;-4.667;14
+Torre-Cardela;37.505;-3.356;11
+Torres de Albanchez;38.416;-2.678;9
+Torre Alháquime;36.916;-5.234;9
+Fuente-Tójar;37.511;-4.146;8
+Totalán;36.765;-4.297;8
+Villanueva de las Torres;37.557;-3.089;8
+Lucainena de las Torres;37.040;-2.201;6
+Solana de Torralba;37.988;-3.172;2
+#ES;Aragon
+el Torricó / Altorricon;41.803;0.414;15
+Torres de Berrellén;41.758;-1.065;14
+Torrent de Cinca / Torrente de Cinca;41.474;0.335;10
+Torrijo del Campo;40.826;-1.338;5
+Torrecilla de Alcañiz;40.961;-0.091;5
+Torrijo de la Cañada;41.473;-1.874;3
+Torres de Barbués;41.961;-0.433;3
+Torrellas;41.894;-1.771;3
+Tobed;41.339;-1.400;2
+Tornos;40.962;-1.434;2
+Tosos;41.315;-1.073;2
+Torralba de los Sisones;40.891;-1.459;2
+Torrevelilla;40.902;-0.110;2
+Torralba de Ribota;41.418;-1.684;2
+Torrecilla del Rebollar;40.910;-1.072;2
+Torre del Compte;40.936;0.109;2
+Torres de Albarracín;40.427;-1.532;1
+Torres de Alcanadre;41.967;-0.111;1
+Torralba de Aragón;41.935;-0.511;1
+Torrehermosa;41.238;-2.128;1
+Torre los Negros;40.853;-1.098;1
+Torre de Arcas;40.751;-0.069;1
+Castejón de Tornos;40.997;-1.428;1
+Torrijas;40.017;-0.950;1
+Torralba de los Frailes;41.036;-1.660;1
+Torralbilla;41.210;-1.338;1
+Torrelapaja;41.581;-1.952;0
+Tormón;40.203;-1.354;0
+Torre de las Arcas;40.842;-0.718;0
+#ES;Balearic Islands
+El Toro;39.485;2.482;23
+#ES;Cantabria
+Santiurde de Toranzo;43.238;-3.939;13
+#ES;Castille and León
+Santa Marta de Tormes;40.951;-5.627;146
+Toro;41.524;-5.395;96
+Tordesillas;41.502;-5.001;83
+Alba de Tormes;40.827;-5.512;49
+Toreno;42.700;-6.512;37
+Torre del Bierzo;42.608;-6.367;26
+Madrigal de las Altas Torres;41.090;-4.999;18
+Matallana de Torío;42.866;-5.520;15
+Garrafe de Torío;42.733;-5.524;11
+Morales de Toro;41.537;-5.306;11
+Torquemada;42.035;-4.318;11
+La Bóveda de Toro;41.344;-5.410;9
+Torrecaballeros;40.992;-4.025;8
+Torresandino;41.829;-3.910;8
+Horcajo de las Torres;41.065;-5.091;7
+Topas;41.158;-5.634;7
+Toral de los Guzmanes;42.243;-5.568;6
+Torrelobatón;41.649;-5.025;6
+Cevico de la Torre;41.851;-4.410;6
+Tórtoles del Esgueva;41.816;-4.024;5
+Tordillos;40.853;-5.353;5
+Torres del Carrizal;41.617;-5.672;5
+Tordehumos;41.815;-5.158;5
+Nueva Villa de las Torres;41.268;-5.057;4
+Torreiglesias;41.102;-4.033;4
+Tornadizos de Ávila;40.628;-4.614;4
+Basconcillos del Tozo;42.702;-3.989;4
+Tordómar;42.046;-3.865;3
+Pinilla de Toro;41.628;-5.364;3
+Torrecilla de la Orden;41.219;-5.224;3
+Torregamones;41.487;-6.183;3
+Torrecilla de la Abadesa;41.485;-5.088;3
+Torrecilla del Pinar;41.374;-4.038;3
+Almenara de Tormes;41.064;-5.824;3
+Villagonzalo de Tormes;40.892;-5.497;2
+Torresmenudas;41.102;-5.785;2
+Torre Val de San Pedro;41.075;-3.871;2
+Abia de las Torres;42.420;-4.421;2
+Villán de Tordesillas;41.593;-4.922;2
+Rebolledo de la Torre;42.689;-4.227;2
+Torrescárcela;41.485;-4.319;2
+Navalperal de Tormes;40.353;-5.301;1
+Aldeavieja de Tormes;40.583;-5.617;1
+Torregalindo;41.583;-3.752;1
+Torreadrada;41.445;-3.840;1
+Santo Tomé de Zabarcos;40.787;-4.910;1
+Tolbaños;40.752;-4.582;1
+Arauzo de Torre;41.798;-3.423;1
+Cedillo de la Torre;41.425;-3.606;1
+Añover de Tormes;41.137;-5.916;1
+Torre de Esgueva;41.768;-4.200;1
+Torlengua;41.455;-2.162;1
+Tórtoles;40.561;-5.261;1
+Torrecilla del Monte;42.095;-3.694;1
+Tormellas;40.304;-5.512;1
+Torremormojón;41.960;-4.778;1
+Torrubia de Soria;41.630;-2.092;1
+Salvatierra de Tormes;40.590;-5.598;1
+Tosantos;42.414;-3.243;1
+Tolocirio;41.134;-4.651;1
+San Lorenzo de Tormes;40.370;-5.488;1
+Torre de Peñafiel;41.536;-4.088;1
+Tobar;42.484;-3.940;0
+Tremedal de Tormes;41.074;-6.182;0
+Torreblacos;41.669;-2.879;0
+Torrecilla de la Torre;41.667;-5.050;0
+Torrelara;42.167;-3.517;0
+#ES;Castille-La Mancha
+Torrijos;39.982;-4.283;131
+Tobarra;38.592;-1.692;79
+Villanueva de la Torre;40.582;-3.298;49
+Torrenueva;38.640;-3.363;31
+Torralba de Calatrava;39.018;-3.751;30
+Torrejón del Rey;40.643;-3.334;29
+Portillo de Toledo;40.064;-4.228;22
+El Toboso;39.513;-2.997;22
+Burguillos de Toledo;39.796;-3.993;17
+La Torre de Esteban Hambrán;40.169;-4.215;17
+Torre de Juan Abad;38.584;-3.060;13
+Almonacid de Toledo;39.754;-3.852;8
+Torrico;39.829;-5.226;8
+Villamiel de Toledo;39.965;-4.126;7
+Torrejoncillo del Rey;40.008;-2.571;6
+Torija;40.743;-3.028;6
+Tórtola de Henares;40.704;-3.123;5
+Totanés;39.711;-4.227;4
+Torrubia del Campo;39.897;-2.961;3
+Torrecilla de la Jara;39.704;-4.772;3
+Torralba de Oropesa;39.934;-5.154;3
+Torremocha del Campo;40.978;-2.619;3
+Tortuera;40.972;-1.798;2
+Torralba;40.303;-2.285;2
+Tordesilos;40.671;-1.594;2
+Torre del Burgo;40.792;-3.077;1
+Cendejas de la Torre;40.979;-2.851;1
+Tordellego;40.722;-1.670;1
+Torremocha del Pinar;40.890;-2.045;1
+Torrecuadradilla;40.854;-2.532;1
+Torrubia del Castillo;39.659;-2.312;0
+Torrubia;40.966;-1.901;0
+Tortuero;40.934;-3.350;0
+Torrecuadrada de Molina;40.749;-1.807;0
+Torremocha de Jadraque;41.019;-2.899;0
+Torremochuela;40.765;-1.842;0
+Tordelrábano;41.218;-2.758;0
+#ES;Catalonia
+Vilapicina i la Torre Llobeta;41.429;2.174;255
+Las Tres Torres;41.400;2.129;165
+Torelló;42.046;2.267;142
+Torroella de Montgrí;42.043;3.127;116
+Tona;41.848;2.228;70
+Torrelles de Llobregat;41.350;1.983;59
+Tossa de Mar;41.717;2.933;50
+Torre Baró;41.455;2.174;27
+Sant Pere de Torelló;42.076;2.295;23
+Torrefarrera;41.673;0.607;23
+Torres de Segre;41.534;0.514;20
+Sant Vicenç de Torelló;42.063;2.273;15
+Torà de Riubregós;41.817;1.400;12
+Toloriu;42.362;1.628;10
+Tornabous;41.701;1.054;8
+Tortellà;42.233;2.633;7
+Torroella de Fluvià;42.175;3.040;4
+Torrent;41.952;3.127;2
+Toses;42.322;2.016;0
+Torrebesses;41.433;0.600;0
+Sant Martí de Tous;41.550;1.517;0
+#ES;Extremadura
+Torrejoncillo;39.897;-6.467;33
+Granja de Torrehermosa;38.317;-5.583;25
+Torremegía;38.790;-6.377;22
+Torreorgaz;39.383;-6.249;17
+Medina de las Torres;38.333;-6.400;14
+Tornavacas;40.255;-5.689;13
+Torre de Miguel Sesmero;38.619;-6.796;12
+Torrecillas de la Tiesa;39.568;-5.742;12
+Torremocha;39.346;-6.173;11
+Villagarcía de la Torre;38.300;-6.083;10
+Torremayor;38.901;-6.539;10
+El Torno;40.136;-5.944;9
+Valencia de las Torres;38.405;-6.004;7
+Torrecilla de los Ángeles;40.248;-6.416;7
+Torre de Santa María;39.254;-6.116;7
+Torremenga;40.047;-5.775;6
+Torrequemada;39.367;-6.221;6
+Torre de Don Miguel;40.223;-6.577;6
+Torrejón el Rubio;39.771;-6.013;6
+Toril;39.897;-5.779;2
+Segura de Toro;40.224;-5.948;2
+#ES;Galicia
+Tomiño;41.988;-8.755;133
+Touro;42.868;-8.308;46
+Toén;42.318;-7.954;26
+#ES;La Rioja
+Baños de Río Tobía;42.335;-2.761;17
+Torrecilla en Cameros;42.255;-2.631;6
+Villar de Torre;42.371;-2.864;3
+Tormantos;42.494;-3.074;2
+San Torcuato;42.482;-2.889;1
+Tobía;42.298;-2.814;1
+Torrecilla sobre Alesanco;42.408;-2.834;1
+Torremontalbo;42.500;-2.683;0
+Torre en Cameros;42.241;-2.518;0
+#ES;Madrid
+Torres de la Alameda;40.403;-3.358;77
+Torrejón de la Calzada;40.199;-3.797;53
+Torrelaguna;40.828;-3.537;40
+Torrejón de Velasco;40.187;-3.777;32
+Fresno de Torote;40.590;-3.410;17
+Torremocha de Jarama;40.841;-3.497;5
+Pezuela de las Torres;40.416;-3.174;5
+#ES;Murcia
+Puente Tocinos;37.993;-1.102;125
+La Torrecilla;37.624;-1.728;20
+Urbanización Todosol;37.427;-1.537;13
+#ES;Navarre
+Torres del Río;42.552;-2.273;2
+#ES;Valencia
+Torreblanca;40.220;0.197;56
+Torre de la Horadada;37.870;-0.758;27
+Tous;39.140;-0.588;11
+La Torre de les Maçanes;38.606;-0.419;7
+Puebla Tornesa;40.103;-0.001;7
+Tormos;38.801;-0.072;3
+Torás;39.917;-0.683;3
+Torrella;38.984;-0.567;2
+Todolella;40.647;-0.247;1
+Torrechiva;40.050;-0.400;1
+Toga;40.050;-0.367;1
+Torralba del Pinar;39.983;-0.433;1
+Tollos;38.756;-0.275;0
+#FI;Central Finland
+Toivakka;62.100;26.083;23
+#FI;Central Ostrobothnia
+Toholampi;63.767;24.250;28
+#FI;North Karelia
+Tohmajärvi;62.183;30.383;39
+#FI;North Ostrobothnia
+Toppila;65.038;25.443;77
+#FI;Pirkanmaa
+Toijala;61.168;23.838;83
+Tohloppi;61.511;23.628;22
+#FI;South Ostrobothnia
+Töysä;62.628;23.818;31
+#FI;Uusimaa
+Taka-Töölö;60.184;24.919;153
+Etu-Töölö;60.173;24.925;147
+Toukola;60.206;24.971;88
+Torpparinmäki;60.261;24.952;27
+#FM;Chuuk
+Tonoas Municipal Building;7.376;151.884;0
+#FM;Kosrae
+Tofol;5.325;163.008;97
+#FM;Pohnpei State
+Kolonia Town;6.964;158.206;57
+#FO;Eysturoy
+Toftir;62.093;-6.735;10
+#FR;Auvergne-Rhône-Alpes
+Tournon-sur-Rhône;45.067;4.833;106
+La Tour-du-Pin;45.566;5.445;72
+La Tour-de-Salvagny;45.814;4.717;36
+Le Touvet;45.359;5.953;30
+Saint-Clair-de-la-Tour;45.573;5.477;29
+Toussieu;45.654;4.985;21
+Toulaud;44.898;4.816;16
+La Chapelle-de-la-Tour;45.585;5.464;16
+Saint-Didier-de-la-Tour;45.558;5.480;15
+Tossiat;46.140;5.312;12
+La Tour;46.133;6.431;12
+Faverges-de-la-Tour;45.591;5.521;12
+La Tour-en-Jarez;45.483;4.391;12
+Toulon-sur-Allier;46.518;3.360;11
+Tours-en-Savoie;45.654;6.441;8
+La Tour-d'Auvergne;45.534;2.689;8
+Toussieux;45.958;4.832;8
+Saint-Jean-de-Touslas;45.577;4.660;7
+Sérézin-de-la-Tour;45.556;5.348;7
+Torcieu;45.924;5.394;6
+Saint-Baudille-de-la-Tour;45.788;5.340;6
+Gubby Town;44.367;4.156;6
+Tours-sur-Meymont;45.672;3.576;6
+Fontcouverte-la Toussuire;45.250;6.300;5
+#FR;Bourgogne-Franche-Comté
+Tournus;46.568;4.906;61
+Tonnerre;47.856;3.974;54
+Torcy;46.769;4.453;31
+Toucy;47.736;3.295;28
+Cercy-la-Tour;46.862;3.647;21
+Toulon-sur-Arroux;46.693;4.139;17
+Quarré-les-Tombes;47.369;3.997;8
+Torpes;47.167;5.888;7
+Suilly-la-Tour;47.337;3.064;6
+#FR;Brittany
+Yvignac-la-Tour;48.350;-2.183;11
+Tonquédec;48.669;-3.397;11
+Torcé;48.062;-1.267;10
+Le Tour-du-Parc;47.526;-2.646;9
+Tourch;48.025;-3.826;9
+#FR;Centre-Val de Loire
+Chambray-lès-Tours;47.335;0.703;109
+Sainte-Maure-de-Touraine;47.111;0.622;41
+Toury;48.194;1.935;28
+La Croix-en-Touraine;47.340;0.990;21
+Civray-de-Touraine;47.333;1.050;16
+Auzouer-en-Touraine;47.542;0.921;15
+Tournon-Saint-Martin;46.734;0.955;12
+Rouziers-de-Touraine;47.517;0.648;11
+Mazières-de-Touraine;47.383;0.425;11
+Chissay-en-Touraine;47.337;1.134;10
+Lignières-de-Touraine;47.297;0.417;10
+Tour-en-Sologne;47.540;1.505;9
+Noyant-de-Touraine;47.110;0.559;8
+Torteron;47.023;2.966;7
+Montreuil-en-Touraine;47.488;0.949;7
+La Tour-Saint-Gelin;47.049;0.403;6
+Tournon-Saint-Pierre;46.739;0.953;5
+Ingrandes-de-Touraine;47.283;0.267;5
+#FR;Grand Est
+Tomblaine;48.684;6.216;77
+Dommartin-lès-Toul;48.669;5.910;17
+Tours-sur-Marne;49.049;4.121;12
+Tournes;49.797;4.639;11
+Blénod-lès-Toul;48.599;5.837;10
+Mars-la-Tour;49.099;5.886;9
+Torvilliers;48.274;3.974;8
+Tonnoy;48.552;6.252;7
+Torcenay;47.815;5.467;5
+#FR;Hauts-de-France
+Le Touquet-Paris-Plage;50.524;1.586;57
+Toufflers;50.660;3.234;39
+Cauchy-à-la-Tour;50.504;2.446;29
+Tournehem-sur-la-Hem;50.800;2.050;12
+Tours-en-Vimeu;50.035;1.684;7
+Tortequesne;50.289;3.040;7
+Tourmignies;50.507;3.084;7
+#FR;New Aquitaine
+Tonneins;44.395;0.310;98
+Ruelle-sur-Touvre;45.680;0.229;76
+Tonnay-Charente;45.944;-0.892;72
+Magnac-sur-Touvre;45.666;0.237;29
+Toulenne;44.559;-0.263;22
+Tosse;43.689;-1.333;18
+Tocane-Saint-Apre;45.254;0.494;15
+Tonnay-Boutonne;45.968;-0.707;12
+Touvre;45.661;0.259;11
+Le Tourne;44.711;-0.401;8
+Torsac;45.563;0.214;7
+Salon-la-Tour;45.505;1.538;7
+Hautefage-la-Tour;44.323;0.784;7
+Tourtoirac;45.271;1.058;6
+Tourriers;45.798;0.192;6
+Touvérac;45.383;-0.200;6
+Les Touches-de-Périgny;45.908;-0.268;5
+#FR;Normandy
+Touques;49.344;0.102;37
+Torigni-sur-Vire;49.037;-0.982;26
+Tourville-la-Rivière;49.328;1.106;23
+Tourouvre;48.590;0.653;17
+Tollevast;49.574;-1.627;12
+Tôtes;49.681;1.046;12
+Tourville-sur-Arques;49.859;1.102;11
+Tourville-sur-Odon;49.142;-0.501;11
+Toutainville;49.365;0.465;11
+Tourny;49.182;1.545;10
+Tourgeville;49.321;0.070;9
+Touffreville-la-Corbeline;49.582;0.763;8
+Tourville-la-Campagne;49.226;0.903;8
+Tourville-sur-Pont-Audemer;49.328;0.514;7
+Torcy-le-Grand;49.799;1.175;7
+Toussaint;49.738;0.424;7
+Notre-Dame-du-Touchet;48.583;-0.957;7
+Tourville-sur-Sienne;49.046;-1.548;7
+Tonneville;49.643;-1.715;6
+Tosny;49.219;1.374;6
+Tourville-les-Ifs;49.714;0.400;6
+Tour-en-Bessin;49.298;-0.778;5
+Le Tourneur;48.964;-0.820;5
+#FR;Occitanie
+Castanet-Tolosan;43.516;1.499;116
+Villeneuve-Tolosane;43.523;1.341;93
+Toulouges;42.671;2.832;58
+Auzeville-Tolosane;43.528;1.483;29
+Torreilles;42.755;2.994;23
+La Tour-du-Crieu;43.104;1.654;22
+Martres-Tolosane;43.199;1.011;19
+Tourbes;43.446;3.378;16
+Rouffiac-Tolosan;43.666;1.525;16
+La Tour-sur-Orb;43.653;3.149;12
+Tournay;43.185;0.245;12
+Gaillac-Toulza;43.255;1.471;11
+Vieille-Toulouse;43.524;1.442;10
+Saint-Laurent-les-Tours;44.877;1.896;9
+Tornac;44.023;3.997;8
+Toulonjac;44.381;2.000;7
+Cuq-Toulza;43.550;1.883;6
+Touget;43.690;0.915;5
+#FR;Pays de la Loire
+Les Touches;47.442;-1.431;21
+Torfou;47.037;-1.116;20
+Saint-Ouën-des-Toits;48.138;-0.904;15
+Touvois;46.903;-1.684;14
+La Tourlandry;47.144;-0.697;13
+Toutlemonde;47.056;-0.768;10
+Torcé-en-Vallée;48.134;0.396;8
+Livré-la-Touche;47.883;-0.967;8
+Torcé-Viviers-en-Charnie;48.100;-0.267;8
+#FR;Provence-Alpes-Côte d'Azur
+Solliès-Toucas;43.206;6.025;48
+Tourrette-Levens;43.786;7.276;43
+Tourrettes-sur-Loup;43.716;7.059;41
+Tourves;43.408;5.924;37
+Le Plan-de-la-Tour;43.333;6.550;26
+Tourtour;43.589;6.302;5
+#FR;Île-de-France
+Tournan-en-Brie;48.741;2.772;83
+Touquin;48.735;3.012;11
+Toussus-le-Noble;48.749;2.113;7
+#GB;England
+Tooting;51.425;-0.164;162
+Tottenham Hale;51.594;-0.060;151
+Todmorden;53.714;-2.097;117
+Tolworth;51.380;-0.281;98
+Towcester;52.134;-0.991;91
+Totnes;50.431;-3.684;82
+Toton;52.908;-1.258;81
+Torpoint;50.375;-4.196;77
+Tottington;53.613;-2.341;77
+Great Torrington;50.953;-4.144;57
+Townsend;51.762;-0.337;57
+Toddington;51.949;-0.533;46
+Toxteth;53.391;-2.971;40
+Topsham;50.686;-3.467;36
+Totland;50.685;-1.537;29
+Tollesbury;51.759;0.835;26
+Tow Law;54.745;-1.814;21
+Town Row;51.053;0.232;18
+Todwick;53.354;-1.257;17
+Hugh Town;49.914;-6.311;11
+Ruyton-XI-Towns;52.796;-2.903;10
+Tolleshunt Knights;51.799;0.777;10
+Totternhoe;51.886;-0.573;10
+Great Totham;51.786;0.711;7
+Allendale Town;54.897;-2.257;7
+Toft;52.187;-0.012;5
+Tong;52.667;-2.300;0
+#GB;Scotland
+Torrance;55.940;-4.210;24
+Torphins;57.106;-2.624;14
+Townhill;56.089;-3.439;12
+Tobermory;56.622;-6.072;10
+Torphichen;55.934;-3.655;6
+Town Yetholm;55.545;-2.287;6
+#GB;Wales
+Tonyrefail;51.584;-3.430;93
+Price Town;51.618;-3.537;23
+#GF;Guyane
+Tonate;5.012;-52.472;0
+#GG;Torteval
+Torteval;49.433;-2.650;0
+#GH;Greater Accra
+Teshi Old Town;5.584;-0.107;1440
+#GI;
+Town Area;36.122;-5.349;32
+Upper Town;36.136;-5.351;25
+#GM;Banjul
+Bakau New Town;13.473;-16.685;303
+Ibo Town;13.435;-16.676;274
+#GM;Lower River
+Toniataba;13.433;-15.583;18
+#GM;Western
+Ghana Town;13.384;-16.766;15
+#GN;Boké Region
+Touba;11.600;-13.033;0
+#GN;Kankan Region
+Tokonou;9.650;-9.783;67
+#GN;Kindia
+Tondon;10.367;-13.350;122
+#GR;Central Macedonia
+Toúmpa;40.935;22.544;6
+Toúmpa;41.024;23.706;6
+#GR;Peloponnese
+Tolón;37.520;22.859;15
+#GR;South Aegean
+Toúrlos;37.463;25.330;7
+#GR;West Macedonia
+Toichío;40.583;21.305;7
+#GT;Huehuetenango
+Todos Santos Cuchumatán;15.508;-91.604;33
+#GT;Sololá
+San Lucas Tolimán;14.595;-91.147;145
+#GT;Suchitepeque
+Santo Tomás La Unión;14.632;-91.411;71
+#GT;Totonicapán
+San Cristóbal Totonicapán;14.917;-91.441;42
+#GU;Mongmong-Toto-Maite
+Mongmong-Toto-Maite Village;13.469;144.782;68
+#HK;Kowloon City
+Sky Tower;22.323;114.190;57
+#HN;Atlántida Department
+Tornabé;15.750;-87.550;15
+#HN;Lempira Department
+Tomalá;14.226;-88.784;65
+#HN;Yoro Department
+Toyós;15.550;-87.650;25
+#HR;Bjelovar-Bilogora
+Zrinski Topolovac;46.018;16.756;5
+#HR;Brod-Posavina
+Staro Topolje;45.190;18.248;6
+#HR;Karlovac
+Tounj;45.251;15.325;3
+#HR;Krapina-Zagorje
+Stubičke Toplice;45.976;15.932;18
+Krapinske Toplice;46.093;15.843;13
+#HR;Sisak-Moslavina
+Topusko;45.293;15.972;9
+Topolovac;45.461;16.436;7
+#HR;Varaždin
+Varaždinske Toplice;46.209;16.419;16
+#HR;Vukovar-Srijem
+Tovarnik;45.165;19.152;14
+Tordinci;45.370;18.795;6
+Tompojevci;45.233;19.092;2
+#HT;Sud
+Torbeck;18.163;-73.809;19
+#HU;Bekes County
+Tótkomlós;46.417;20.733;65
+#HU;Borsod-Abaúj-Zemplén
+Tokaj;48.117;21.409;42
+Tolcsva;48.283;21.450;19
+Tornyosnémeti;48.521;21.251;5
+#HU;Bács-Kiskun
+Tompa;46.206;19.539;48
+#HU;Csongrád
+Tömörkény;46.617;20.044;19
+#HU;Győr-Moson-Sopron
+Töltéstava;47.626;17.734;19
+#HU;Heves County
+Tófalu;47.774;20.238;5
+#HU;Jász-Nagykun-Szolnok
+Tószeg;47.100;20.150;46
+#HU;Komárom-Esztergom
+Tokod;47.723;18.659;43
+#HU;Nógrád
+Tolmács;47.929;19.109;7
+#HU;Pest County
+Törökbálint;47.429;18.914;149
+Tököl;47.322;18.962;113
+Törtel;47.122;19.937;42
+Tóalmás;47.508;19.667;41
+Tök;47.569;18.731;16
+#HU;Szabolcs-Szatmár-Bereg
+Tornyospálca;48.267;22.183;27
+#HU;Tolna County
+Tolna;46.427;18.782;120
+#HU;Vas County
+Torony;47.241;16.540;16
+#ID;Bali
+Toyapakeh;-8.682;115.488;0
+Banjar Tohjiwo;-8.327;115.198;0
+Banjar Tojan Kelod;-8.556;115.402;0
+Banjar Tonja;-8.552;115.104;0
+#ID;Banten
+Bantarnaga Tonggoh;-6.561;106.244;0
+#ID;Central Kalimantan
+Tongkiling;-2.136;113.876;0
+#ID;Central Papua
+Topo;-3.540;135.537;0
+#ID;East Java
+Tolbuk Laok;-6.926;112.838;0
+Torsobih;-7.000;113.055;0
+Tokelan Utara;-7.684;114.046;0
+Tobo;-6.838;111.933;0
+Toampar;-7.131;113.542;0
+Tonggakjati;-7.061;113.528;0
+Torserajah;-6.980;112.899;0
+Toroy;-6.918;113.609;0
+Togu;-6.957;113.971;0
+Toroh;-7.008;115.540;0
+#ID;East Nusa Tenggara
+Tokojaeng;-8.258;123.547;0
+Totok;-9.483;119.306;0
+Toupopu;-9.703;119.472;0
+Tondongraja;-8.583;120.058;0
+Toroloji;-8.358;120.169;0
+Tohong;-8.557;120.003;0
+Todekisar;-10.158;123.584;0
+Tobu;-9.658;124.288;0
+Toifae;-9.699;124.427;0
+Toifeu;-10.092;124.230;0
+Tongbang;-8.213;124.539;0
+Tobitambor;-8.246;124.220;0
+Tobilolong;-8.521;123.535;0
+#ID;North Maluku
+Tongutisungi;1.498;127.556;0
+#ID;North Sulawesi
+Tombatu;1.042;124.684;0
+Tompasobaru;0.920;124.469;0
+#ID;North Sumatra
+Tomok Bolon;2.652;98.861;100
+Pane Tongah;2.906;98.972;0
+#ID;Riau Islands
+Tobong;3.291;106.291;58
+#ID;South Sulawesi
+Totumbang;-3.078;119.921;0
+#ID;West Java
+Toblong;-7.561;107.919;0
+Nangoh Tonggoh;-7.267;107.848;0
+Tonjongsari;-7.738;108.183;0
+Luragung Tonggoh;-7.021;108.636;0
+Tonggoh;-7.269;108.314;0
+#ID;West Kalimantan
+Toho;0.418;109.220;0
+#ID;West Nusa Tenggara
+Tolotangga;-8.764;118.635;0
+Todo;-8.372;116.182;0
+Tolomango;-8.505;118.613;0
+#ID;West Papua
+Tomu;-2.217;132.971;0
+#ID;West Sulawesi
+Tobadak;-2.089;119.347;0
+#IE;Connacht
+Tobercurry;54.050;-8.733;20
+Toormakeady;53.650;-9.367;10
+#IE;Munster
+Tower;51.926;-8.607;34
+#IL;Southern District
+Be’er Toviyya;31.735;34.724;15
+#IN;Arunachal Pradesh
+Tawang Town;27.574;91.795;112
+#IN;Assam
+Digboi Oil Town;27.389;95.619;127
+Lido Town;27.294;95.742;117
+Kampur Town;26.160;92.659;104
+Chapakhowa Town;27.915;95.766;103
+Bhuragaon Rev. Town;26.404;92.239;98
+Badarpur Railway Town;24.871;92.570;89
+Moran Town;27.187;94.915;84
+Rupahi Town;26.420;92.746;81
+Mairabari Town;26.454;92.423;72
+Hindustan Paper Corporation Ltd. Township;24.861;92.601;27
+Numaligarh Refinery Township;26.589;93.744;23
+#IN;Bihar
+Tola Rāmpurwā Motalke Kurwa Mathiā;26.866;84.528;138
+Tola Mansārāut;26.801;84.539;65
+Tola Chain;24.741;86.407;61
+Tola Pairamatihana;24.676;86.347;59
+Tola Baliadih;24.737;86.433;54
+#IN;Jharkhand
+Torpa;22.936;85.089;86
+Topchānchi;23.904;86.198;61
+Toto;23.133;84.528;52
+Topa;23.736;85.473;50
+#IN;Karnataka
+Tonse East;13.396;74.722;79
+Tokūru;12.964;74.838;74
+Donimalai Township;15.060;76.592;67
+#IN;Madhya Pradesh
+Tonk Khurd;23.098;76.216;80
+#IN;Manipur
+Torban;24.768;93.947;55
+Hill Town;24.340;93.691;23
+#IN;Odisha
+O.C.L. Industrial Township;22.206;84.592;24
+Fertilizer Corporation of India Township;20.907;85.172;14
+#IN;Rajasthan
+Todi;25.112;74.261;68
+#IN;Tamil Nadu
+Tottakkurichchi;11.071;78.031;110
+Tolūr;13.131;79.958;57
+Toramangalam;11.693;77.903;53
+George Town;13.093;80.280;0
+#IN;Uttar Pradesh
+Tori-Fatehpur;25.455;79.114;102
+#IR;Ardabil Province
+Ţowlash;37.548;48.544;18
+#IR;Bushehr
+Tonbak;27.729;52.177;8
+Tol-e Ashkī;29.074;51.127;7
+#IR;East Azerbaijan
+Torkamān;37.585;47.390;74
+Torp;38.349;46.163;6
+#IR;Fars
+Jadval-e Torkī;29.270;51.908;15
+#IR;Golestan
+Toqor Tappeh;36.861;54.647;10
+#IR;Hormozgan
+Tombān;26.769;55.866;12
+Tombānū;27.140;57.036;8
+#IR;Isfahan
+Tonderān;32.781;51.047;11
+#IR;Khuzestan
+Torkālakī;32.244;48.847;57
+Shahrak-e Towḩīd;32.287;48.428;25
+#IR;Māzandarān
+Tork Kolā;36.429;52.356;13
+Ţowqdār;36.781;53.031;7
+Ţovīr;36.392;51.263;5
+#IR;Semnan
+Torūd;35.428;55.015;18
+#IR;Tehran
+Deh-e Torkaman;35.676;51.608;11
+Torpāq Tappeh;35.588;50.983;6
+#IR;Yazd Province
+Torkābād;32.341;53.968;37
+#IT;Abruzzo
+Tortoreto Lido;42.800;13.942;62
+San Nicolò a Tordino;42.696;13.797;51
+Torre de' Passeri;42.243;13.933;32
+Tollo;42.345;14.324;31
+Tornimparte;42.290;13.301;30
+Torino di Sangro;42.191;14.543;29
+Tocco da Casauria;42.212;13.915;23
+Tornareccio;42.038;14.415;13
+Torricella;42.659;13.657;10
+Tordinia-Villa Ripa;42.633;13.657;10
+Torricella Peligna;42.024;14.259;10
+Torrevecchia;42.383;14.213;9
+Tortoreto;42.804;13.913;8
+Torano Nuovo;42.823;13.777;8
+Torrebruna;41.867;14.541;7
+Tossicia;42.545;13.646;3
+#IT;Aosta Valley
+Torgnon;45.806;7.570;5
+#IT;Apulia
+Torre Santa Susanna;40.468;17.739;98
+Toritto;40.998;16.679;85
+Torchiarolo;40.483;18.051;51
+Torre a Mare;41.083;17.000;51
+Torricella;40.355;17.498;34
+Torre San Giovanni;39.890;18.112;13
+Torre Suda;39.956;18.034;7
+#IT;Basilicate
+Tolve;40.694;16.016;34
+#IT;Calabria
+Tortora Marina;39.923;15.769;49
+Torretta;39.454;17.036;24
+Torre Melissa;39.310;17.107;22
+Torano Castello;39.504;16.161;17
+Torre di Ruggiero;38.653;16.372;7
+Torremezzo di Falconara;39.269;16.058;5
+Tortora;39.941;15.805;5
+#IT;Campania
+San Valentino Torio;40.791;14.603;93
+Torretta-Scalzapecora;40.910;14.135;44
+Torelli-Torrette;40.908;14.752;44
+Torre Caracciolo;40.876;14.179;36
+Torchiati;40.818;14.802;28
+Licinella-Torre di Paestum;40.407;14.998;27
+Carifi-Torello-Priscoli;40.791;14.732;15
+Torre Orsaia;40.133;15.473;14
+Torrecuso;41.186;14.681;11
+Torella dei Lombardi;40.937;15.108;9
+Torraca;40.111;15.636;7
+Tocco Caudio;41.126;14.634;7
+Torchiara;40.322;15.054;5
+Torre le Nocelle;41.023;14.909;5
+Tortorella;40.142;15.606;4
+Torrioni;41.034;14.814;3
+Tora;41.340;14.024;3
+#IT;Emilia-Romagna
+Toscanella;44.382;11.640;42
+Borgo Tossignano;44.282;11.597;22
+Masi-Torello;44.795;11.802;13
+Torrile;44.925;10.324;8
+Toano;44.376;10.563;7
+Torre Maina;44.499;10.873;6
+Tolè;44.330;11.060;5
+Torriana;43.985;12.385;5
+Tornolo;44.485;9.627;2
+#IT;Friuli Venezia Giulia
+Tolmezzo;46.400;13.021;81
+Torviscosa;45.823;13.280;19
+San Vito al Torre;45.896;13.376;11
+Torreano;46.128;13.429;9
+Savorgnano del Torre;46.165;13.272;9
+Torsa;45.874;13.117;9
+Campolongo al Torre-Cavenzano;45.863;13.389;8
+Campolongo al Torre;45.864;13.397;7
+Mereto di Tomba;46.051;13.044;6
+Caneva di Tolmezzo;46.410;12.995;5
+#IT;Lazio
+Tor di Quinto;41.943;12.484;205
+Tor Tre Teste;41.882;12.585;114
+Tolfa;42.150;11.932;44
+Torvaianica Alta;41.632;12.498;27
+Tor Vergata;41.847;12.619;17
+Case Cibba-Sciascia-Crocifisso-Tondarella-Virano;41.708;13.427;10
+Torre Caietani;41.787;13.265;9
+Torrice;41.634;13.404;9
+Tofe;41.685;13.221;8
+Torano;42.153;13.260;7
+Toffia;42.213;12.755;7
+Torrita Tiberina;42.238;12.616;6
+Torricella in Sabina;42.263;12.872;5
+Torri in Sabina;42.351;12.642;5
+Colle di Tora;42.208;12.947;4
+Castel di Tora;42.214;12.971;3
+#IT;Liguria
+Toirano;44.127;8.207;24
+Tovo San Giacomo;44.176;8.270;14
+Torriglia;44.518;9.158;14
+#IT;Lombardy
+Tortona;45.453;9.162;152
+Torre Boldone;45.717;9.708;81
+Toscolano Maderno;45.640;10.608;70
+Torbole Casaglia;45.513;10.117;62
+Torre del Mangano;45.252;9.130;33
+Torchione-Moia;46.155;9.860;28
+Tre Torri;45.476;9.156;23
+Torre de' Roveri;45.697;9.763;21
+Torrevecchia Pia;45.282;9.296;15
+Torno;45.856;9.117;12
+Torre Pallavicina;45.446;9.877;11
+Torrazza dei Mandelli;45.566;9.399;10
+Torre de' Picenardi;45.143;10.288;10
+Torrazza Coste;44.978;9.076;10
+Torriano;45.262;9.120;9
+Torre d'Arese;45.243;9.317;9
+Celatica-Tolari;45.665;9.902;8
+Tovo di Sant'Agata;46.245;10.247;6
+Torricella del Pizzo;45.020;10.295;6
+Tornavento;45.583;8.715;6
+Torbiato;45.612;9.984;6
+Torre Beretti;45.060;8.671;5
+Torre di Santa Maria;46.234;9.852;4
+Torre de' Busi;45.774;9.480;4
+Torricella Verzate;45.020;9.174;3
+Torre de' Negri;45.150;9.335;3
+Torlino Vimercati;45.417;9.595;3
+Tornata;45.104;10.431;2
+Torre d'Isola;45.218;9.077;1
+#IT;Molise
+Toro;41.573;14.762;11
+Colle della Torre;42.006;14.950;7
+Torella del Sannio;41.639;14.520;6
+#IT;Piedmont
+Caselle Torinese;45.175;7.643;118
+Borgaro Torinese;45.151;7.655;113
+Rivalta di Torino;45.033;7.520;104
+Gassino Torinese;45.129;7.829;82
+Gravellona Toce;45.929;8.432;71
+Pino Torinese;45.040;7.777;69
+Castiglione Torinese;45.119;7.807;51
+Lanzo Torinese;45.277;7.482;49
+Sant'Ambrogio di Torino;45.096;7.366;47
+Torre Pellice;44.821;7.217;40
+Val della Torre;45.155;7.445;35
+Piobesi Torinese;44.767;7.617;35
+Piobesi Torinese;44.933;7.610;32
+Torrazza Piemonte;45.215;7.977;27
+Tollegno;45.591;8.051;25
+Tonengo-Casale;45.286;7.940;20
+Baldissero Torinese;45.068;7.813;19
+Torrion Quartara;45.418;8.615;18
+Coassolo Torinese;45.298;7.460;15
+Tornaco;45.357;8.717;8
+Tonco;45.023;8.189;8
+Vallo Torinese;45.224;7.496;7
+Toceno;46.145;8.469;7
+Cesana Torinese;44.953;6.792;6
+Molino dei Torti;45.024;8.894;6
+Torreratti-Persi;44.733;8.967;6
+Torre San Giorgio;44.736;7.528;6
+Torre Mondovì;44.353;7.900;5
+Torre Canavese;45.392;7.760;5
+Moriondo Torinese;45.039;7.941;5
+Montaldo Torinese;45.065;7.850;4
+Mombello di Torino;45.046;7.921;3
+Moncucco Torinese;45.067;7.932;3
+Torrazzo;45.499;7.954;2
+Albaretto della Torre;44.596;8.065;1
+Tonengo;45.118;8.002;1
+Torre Bormida;44.563;8.154;1
+Torresina;44.434;8.037;1
+Berzano di Tortona;44.877;8.951;0
+#IT;Sardinia
+Tortolì;39.926;9.656;78
+Torpè;40.628;9.679;20
+Tonara;40.025;9.172;20
+Torralba;40.513;8.765;10
+#IT;Sicily
+Torregrotta;38.203;15.350;73
+Torrenova;38.092;14.679;39
+Tortorici;38.030;14.822;33
+Torretta;38.130;13.235;23
+Torre Colonna-Sperone;38.030;13.574;15
+Tonnarella;38.125;15.113;12
+Fulgatore-Torretta;37.950;12.693;11
+Tonnara di Bonagia;38.063;12.594;10
+#IT;The Marches
+San Tommaso Tre Archi;43.228;13.775;20
+Torre San Patrizio;43.183;13.611;15
+Pieve Torina;43.043;13.048;10
+Tombaccia;43.822;13.053;9
+#IT;Trentino-Alto Adige
+Nago-Torbole;45.876;10.891;27
+Tonadico;46.181;11.839;12
+Torcegno;46.074;11.450;4
+Torbole sul Garda;45.870;10.876;0
+#IT;Tuscany
+Torre del Lago Puccini;43.829;10.289;112
+Torrita di Siena;43.172;11.784;53
+Pieve al Toppo;43.408;11.797;16
+Torrenieri;43.086;11.548;13
+Tosi;43.749;11.532;10
+Tobbiana;43.964;11.043;9
+Magliano in Toscana;42.598;11.292;8
+Torre;43.479;11.564;8
+Fornace-Torribina;43.760;10.860;7
+Torano;44.092;10.104;7
+San Vincenzo a Torri;43.701;11.096;6
+#IT;Umbria
+Torgiano;43.028;12.440;28
+Tordandrea;43.036;12.556;9
+Casanova di Torre;43.293;12.660;8
+Fratta Todina;42.857;12.364;7
+Torchiagina;43.120;12.535;7
+#IT;Veneto
+Porto Tolle;44.950;12.325;107
+Torri di Quartesolo;45.519;11.625;85
+Tombolo;45.639;11.824;78
+Torreglia;45.336;11.736;52
+Torrebelvicino;45.716;11.319;50
+Torre di Mosto;45.686;12.700;31
+Cavaso del Tomba;45.861;11.898;27
+Arcugnano-Torri;45.496;11.548;25
+Torri del Benaco;45.610;10.687;25
+Tombelle;45.398;11.982;12
+Torreselle;45.630;12.023;11
+Torre di Fine;45.566;12.750;9
+Tovena;45.977;12.176;6
+Tombazosana;45.315;11.257;6
+Tormeno;45.504;11.552;5
+Tonezza del Cimone;45.859;11.346;2
+Celat-San Tomaso Agordino;46.381;11.974;1
+#JM;Clarendon
+Lionel Town;17.810;-77.241;54
+#JM;Portland Parish
+Moore Town;18.078;-76.426;11
+#JM;Saint Andrew Parish
+Tower Hill;18.013;-76.651;122
+Torrington Park;17.989;-76.794;119
+Gordon Town;18.036;-76.718;11
+#JM;Saint James Parish
+Maroon Town;18.345;-77.795;31
+#JM;Trelawny Parish
+Albert Town;18.294;-77.542;34
+Clarks Town;18.418;-77.546;26
+#JM;Westmoreland
+Bethel Town;18.295;-77.951;24
+#JP;Aichi
+Toyoyama;35.250;136.912;156
+Tobishima;35.079;136.791;46
+Tokugawa;35.187;136.928;39
+Toyone;35.171;137.740;10
+#JP;Chiba
+Tomisato;35.745;140.404;0
+#JP;Fukuoka
+Toi;33.585;130.676;129
+#JP;Fukushima
+Tomioka;37.333;141.017;21
+#JP;Gifu
+Tomika;35.485;136.980;56
+#JP;Hiroshima
+Togōchi;34.567;132.233;57
+#JP;Hokkaido
+Tōyako-onsemmachi;42.567;140.817;84
+Kamiyūbetsu Tonden Shigaichi;44.136;143.567;83
+Tōma;43.821;142.518;63
+Toppushi;44.089;143.807;49
+Niseko Town;42.779;140.669;47
+Toyoura;42.573;140.708;42
+Toyotomi;45.102;141.775;41
+Toyokoro;42.826;143.552;33
+Tomamae;44.305;141.654;33
+Rishiri Town;45.159;141.196;27
+Tomari;43.067;140.500;18
+#JP;Ibaraki
+Tokai;36.474;140.564;379
+#JP;Kagawa
+Tonoshō;34.480;134.170;129
+#JP;Kagoshima
+Tokuwase;27.756;129.030;101
+#JP;Kochi
+Tosashimizu;32.784;132.963;124
+#JP;Kumamoto
+Tomioka;32.519;130.036;71
+Tōji;32.400;130.833;9
+#JP;Nagano
+Toyosato;36.921;138.446;33
+#JP;Nara
+Tomondo;34.573;135.771;64
+#JP;Okinawa
+Tokashiki;26.198;127.363;7
+#JP;Saitama
+Toda;35.814;139.660;0
+#JP;Shiga
+Toyosato;35.200;136.230;71
+#JP;Shizuoka
+Toi;34.902;138.800;52
+#JP;Tokushima
+Tomoura;33.590;134.360;84
+#JP;Tokyo
+Toshima;35.761;139.745;3016
+Toyosu;35.651;139.792;404
+Togoshi;35.611;139.717;167
+Toneri;35.811;139.771;155
+Tokiwadai;35.762;139.687;124
+Toranomon;35.668;139.744;33
+Toyoda;35.650;139.383;31
+#JP;Wakayama
+Tōkōji;33.933;135.133;77
+#KG;Batken
+Toguz-Bulak;39.843;69.714;0
+#KG;Issyk-Kul
+Tossor;42.169;77.441;9
+#KH;Kampong Cham
+Kaoh Tontuem;11.932;105.398;26
+#KH;Kratie
+Phumĭ Yoŭl Toŭng;12.883;105.861;14
+#KH;Phnom Penh
+Tœ̆k L’ák;11.567;104.905;93
+#KH;Ratanakiri
+Srae Pok Touch;13.474;106.871;6
+#KI;Gilbert Islands
+Toboiaki Village;-0.738;174.454;7
+#KN;Christ Church Nichola Town
+Nicola Town;17.380;-62.753;21
+#KN;Middle Island
+Old Road Town;17.322;-62.803;16
+#KN;Saint Anne Sandy Point
+Sandy Point Town;17.359;-62.849;31
+#KN;Saint John Capesterre
+Dieppe Bay Town;17.415;-62.814;6
+#KP;North Hamgyong
+Komusan Il-tong;42.110;129.699;122
+#KR;Gangwon-do
+Toseong;38.257;128.560;0
+#KR;Gyeonggi-do
+Tongjin;37.692;126.599;0
+#KR;Gyeongsangnam-do
+Tongyeong;34.850;128.428;706
+#KY;
+Town Hall Crescent;19.375;-81.407;35
+#KY;Bodden Town
+Bodden Town;19.276;-81.254;148
+#KZ;Karaganda
+Tokarevka;50.116;73.160;41
+#KZ;Kostanay
+Tobol;52.694;62.591;72
+Torghay;49.631;63.490;53
+Tobyl;53.207;63.700;0
+#LK;Uva Province
+Ella Town;6.876;81.046;50
+#LR;River Gee County
+Fish Town;5.197;-7.876;54
+#LU;Luxembourg
+Weiler-la-Tour;49.541;6.201;5
+#MA;Drâa-Tafilalet
+Tounfit;32.469;-5.245;89
+#MA;Marrakesh-Safi
+Touama;31.535;-7.493;0
+#MA;Oriental
+Touissite;34.479;-1.768;34
+#MA;Rabat-Salé-Kénitra
+Touarga;34.010;-6.832;43
+#MD;Anenii Noi
+Todireşti;46.909;29.083;14
+#MD;Chișinău Municipality
+Tohatin;47.062;28.945;31
+#MD;Gagauzia
+Tomai;46.185;28.766;30
+#MK;Prilep
+Topolčani;41.228;21.431;28
+#ML;Bamako
+Figuira-Toma;11.917;-8.367;0
+#ML;Ségou
+Tominian;13.287;-4.593;0
+#MM;Tanintharyi Region
+To;12.867;98.660;39
+#MM;Yangon
+Tone Tin Gan South;16.662;96.194;29
+#MN;Bayan-Ölgii Province
+Tolbo;48.417;90.283;0
+#MN;Dzabkhan
+Tosontsengel;48.757;98.284;95
+#MN;East Gobi Aymag
+Töhöm;44.400;108.250;0
+#MN;Govi-Altai Province
+Tögrög;45.830;94.815;0
+#MN;Hovd
+Tögrög;47.424;92.224;0
+#MN;Khövsgöl Province
+Tögöl;50.683;99.233;0
+#MN;Uvs Province
+Tooromt;50.467;93.583;0
+#MP;Saipan
+China Town Village;15.203;145.722;10
+#MX;Aguascalientes
+Loretito (Charco del Toro);22.002;-102.243;9
+La Tomatina;21.902;-102.415;9
+#MX;Baja California
+Ejido Toluca;32.430;-115.083;11
+#MX;Baja California Sur
+Todos Santos;23.447;-110.223;51
+Bahía Tortugas;27.691;-114.895;27
+#MX;Chiapas
+Totolapa;16.544;-92.681;46
+Cabeza de Toro;15.937;-93.783;34
+Tocob Leglemal;17.234;-92.378;21
+Nuevo Carmen Tonapac;16.697;-92.956;10
+Toluca;15.029;-92.245;9
+Sección la Toma;14.963;-92.164;8
+Toquián Grande;15.530;-92.354;7
+Santo Tomás;16.725;-91.552;7
+Plan de Santo Tomás;16.413;-91.583;6
+Nuevo Santo Tomás;16.203;-91.410;5
+Tojtic;16.888;-92.554;5
+#MX;Chihuahua
+Tomochi;28.354;-107.845;28
+Santo Tomás;28.683;-107.573;7
+El Torreón;28.323;-105.415;6
+Puerto del Toro;27.963;-105.229;6
+#MX;Durango
+Topia;25.211;-106.572;21
+Torreón de Cañas;26.374;-105.273;9
+Tomás Urbina;23.847;-104.479;7
+#MX;Guanajuato
+Tomelopitos;20.595;-101.368;30
+Santo Tomás Huatzindeo;20.222;-100.921;20
+Fraccionamiento Paseo de las Torres;21.168;-101.758;19
+San Roque de Torres;20.971;-101.853;14
+San Salvador Torrecillas;20.559;-100.958;14
+San José del Torreón;21.474;-101.471;11
+El Toro;20.829;-101.907;10
+El Toreador de Abajo;21.324;-100.549;8
+Tortugas (Las Conchas);20.928;-101.813;7
+Toreador de en Medio;21.326;-100.536;6
+Torrecitas;21.085;-100.199;6
+#MX;Guerrero
+San Miguel Totolapan;18.160;-100.390;43
+Tototepec;17.433;-98.585;28
+Topiltepec;17.652;-99.227;25
+San Juan Totolcintla;17.907;-99.327;23
+Tonalá;16.862;-99.054;22
+Jicayán de Tovar;17.127;-98.236;14
+Tonalapa del Sur;18.097;-99.560;10
+Tonalapa;17.491;-99.242;10
+Totomixtlahuaca;17.158;-98.802;10
+Tomactilicán;17.459;-98.998;10
+Agua Tordillo;17.227;-98.987;7
+Tonalapa;17.313;-98.951;6
+Tonalapa del Río;18.342;-99.692;6
+Santa María Tonaya;17.369;-98.517;6
+Totoltepec;18.275;-100.042;6
+#MX;Hidalgo
+Tolcayuca;19.958;-98.922;68
+Santo Tomás;19.904;-98.568;22
+Santo Tomás Allende;20.232;-98.621;10
+Toctitlán;21.011;-98.581;10
+Santo Tomás;20.987;-98.452;8
+Tolago;20.978;-98.728;8
+Totonicapa;21.156;-98.595;7
+Corral Blanco (Todos por Hidalgo);21.153;-98.388;5
+#MX;Jalisco
+Tototlán;20.542;-102.791;125
+Tomatlán;19.937;-105.250;90
+Tonaya;19.786;-103.971;35
+Tonila;19.434;-103.517;33
+Tolimán;19.601;-103.915;14
+Totatiche;21.928;-103.444;13
+Santo Tomás;20.996;-104.115;9
+Torrecillas (El Lindero);21.379;-101.965;9
+Boca de Tomatlán;20.512;-105.314;7
+San Pedro Toxín;19.590;-103.968;6
+#MX;Michoacán
+Buenavista Tomatlán;19.211;-102.588;104
+Toreo Bajo (El Toreo Bajo);19.445;-102.004;36
+Tocumbo;19.703;-102.521;18
+San Martín Totolán;19.986;-102.680;17
+Santo Tomás;19.845;-102.086;14
+Tomendán;19.311;-101.861;13
+Romero de Torres;20.025;-102.253;12
+Toma de Agua;19.431;-100.291;8
+San José de las Torres;19.657;-101.119;7
+Tocuaro;19.539;-101.695;7
+Las Tortugas (Emiliano Zapata);20.140;-101.414;6
+#MX;Morelos
+Totolapan;18.985;-98.921;62
+Popotlán (Barrio Santo Tomás);18.765;-98.766;9
+#MX;México
+Santa María Totoltepec;19.302;-99.586;188
+San Miguel Totocuitlapilco;19.229;-99.594;82
+Santo Tomás Chiconautla;19.639;-99.008;78
+San Gaspar Tonatico;18.807;-99.669;76
+San Nicolás Tolentino;19.359;-99.572;68
+Santa María Tonanitla;19.688;-99.054;68
+La Constitución Toltepec;19.349;-99.549;64
+San Miguel Totoltepec;19.326;-99.579;55
+Santiago Tolman;19.728;-98.790;44
+San Lucas Totolmaloya;20.163;-99.897;38
+San Lorenzo Toxico;19.509;-99.763;33
+San Martín Toltepec;19.352;-99.706;28
+Santo Tomás Atzingo;19.172;-98.779;22
+Totolmajac;18.926;-99.685;19
+Guadalupe Totoltepec;19.348;-99.564;18
+San José Toxi;19.868;-99.934;17
+Galaxias Toluca;19.398;-99.650;17
+San Luis Anáhuac (Toriles);19.797;-99.400;16
+San Juan Totolapan;19.530;-98.727;15
+San Nicolás Tolentino;19.185;-100.241;14
+San Jerónimo Totoltepec;19.315;-100.203;14
+San Juan Tomasquillo Herradura;19.172;-99.404;13
+San Francisco Totoltepec;19.329;-99.555;8
+Santo Tomás de los Plátanos;19.183;-100.260;8
+Colonia Villas de Tolimpa;19.475;-98.884;5
+#MX;Nayarit
+Tondoroque;20.745;-105.294;7
+#MX;Nuevo León
+Las Torres;25.952;-100.318;49
+Las Torres de Guadalupe;25.806;-100.623;10
+#MX;Oaxaca
+Santo Domingo Tonalá;17.675;-97.964;27
+Santo Domingo Tomaltepec;17.061;-96.623;25
+Santa María Tonameca;15.747;-96.546;18
+San Martín Toxpalan;18.101;-97.058;18
+Totontepec Villa de Morelos;17.257;-96.028;17
+San Pedro Totolápam;16.667;-96.302;16
+Santo Tomás Tamazulapam;16.271;-96.582;16
+Santo Tomás;18.042;-96.514;15
+Santo Tomás Jalieza;16.844;-96.671;11
+Santa María Totolapilla;16.602;-95.625;9
+Agua del Toro;16.992;-97.716;8
+Tolosita;17.202;-95.051;7
+Santo Tomás Quieri;16.348;-96.181;7
+Tomellín;17.759;-96.961;7
+El Tomatal;15.786;-96.921;6
+Santo Tomás de Arriba;16.777;-96.236;6
+Monte del Toro;16.677;-96.739;5
+San Juan Toavela;17.527;-96.065;5
+San Pablo Topiltepec;16.179;-96.023;5
+Toltepec;15.883;-96.454;5
+San Pedro Topiltepec;17.437;-97.343;2
+#MX;Puebla
+Tochtepec;18.839;-97.823;66
+Xochitlan Todos Santos;18.704;-97.776;51
+Tochimilco;18.891;-98.572;33
+San Nicolás Tolentino;18.551;-98.504;29
+Tomatlán;19.894;-97.973;20
+Toxtla;20.066;-97.947;15
+Tonalixco;19.981;-97.839;13
+Tonalixco;20.232;-98.255;12
+Tomaquilapa;19.756;-97.322;12
+Tozihuic;19.251;-97.097;10
+Totoltepec de Guerrero;18.226;-97.855;9
+San Miguel la Toma;18.525;-98.576;9
+Santo Domingo Tonahuíxtla;18.203;-97.890;8
+Santiago Tochimizolco;18.867;-98.611;7
+Toltecamila;17.962;-98.618;7
+Tochimpa;19.829;-97.506;7
+Totomoxtla;19.935;-97.810;7
+Totoltepec;18.653;-98.347;6
+San Felipe Toctla;18.761;-98.700;6
+Tonalapa;19.814;-97.881;6
+Tonalapa;19.547;-97.787;5
+Tonalapa (Santa Bárbara);20.040;-97.848;5
+#MX;Querétaro
+San Pablo Tolimán;20.857;-99.900;37
+Tolimán;20.908;-99.930;28
+La Tortuga;20.566;-99.922;20
+San Nicolás de la Torre;20.078;-100.101;11
+Tonatiú;20.612;-100.451;7
+#MX;San Luis Potosí
+Alberto Carrera Torres;21.772;-101.012;11
+Tocoy;21.639;-98.871;11
+Tonatico;21.491;-98.813;7
+San Nicolás Tolentino;22.249;-100.552;7
+Coromohom (Tocoymohom);21.678;-98.890;6
+Totomoxtla (La Ceiba);21.377;-98.764;5
+#MX;Sinaloa
+Topolobampo;25.601;-109.050;64
+Ejido Tosalibampo;25.981;-109.113;13
+Bolsa de Tosalibampo Dos;26.103;-109.190;8
+Tobobampo;25.816;-108.650;8
+Toboloto;24.750;-107.726;7
+Bolsa de Tosalibampo Uno;26.111;-109.173;5
+#MX;Sonora
+Tobarito;27.371;-109.896;91
+Marte R. Gómez (Tobarito);27.368;-109.886;87
+Tórim;27.577;-110.225;10
+#MX;Tabasco
+Nuevo Torno Largo;18.432;-93.164;15
+Torno Largo 2da. Sección;17.918;-92.023;5
+#MX;Tamaulipas
+Barra del Tordo;23.050;-97.774;9
+#MX;Tlaxcala
+Totolac;19.326;-98.258;70
+Tocatlán;19.389;-98.027;56
+Toluca de Guadalupe;19.469;-97.956;31
+Santo Tomás la Concordia;19.229;-98.319;28
+Topilco de Juárez;19.421;-98.200;23
+#MX;Veracruz
+Totolapa;20.556;-97.476;81
+Paso del Toro;19.031;-96.136;52
+Los Torrentes;19.202;-96.211;47
+Tomatlán;19.031;-97.010;43
+Totutla;19.212;-96.961;38
+Tolome;19.267;-96.395;27
+Tonalá;18.207;-94.143;20
+María de la Torre;20.129;-96.995;18
+Juan Jacobo Torres [Bodega de Totontepec];18.336;-95.260;17
+Tonayán;19.683;-96.921;14
+Tozongo;19.100;-97.061;14
+Tonalapan;18.468;-95.220;13
+Tonalaco;19.429;-97.132;12
+Tonalixco;18.782;-97.060;11
+La Toma;19.453;-97.194;11
+Totozinapa;19.127;-97.167;7
+Totolapa (Cruz Verde);19.202;-96.964;7
+Tonalapa;18.149;-94.793;6
+Totomoxtle;20.467;-97.256;6
+La Tortuga;20.912;-97.692;6
+Toluquilla Buena Vista;18.746;-96.744;6
+Toxtlacuaya;19.619;-97.062;6
+Totoloche;17.908;-95.530;6
+Totutla;18.511;-97.057;6
+Tomate Río Manso;17.733;-95.872;6
+San Antonio Paso del Toro;19.583;-96.838;5
+Tomatillo;17.701;-95.776;5
+Tomatlancillo;19.178;-96.932;5
+Tolapa;18.740;-97.084;5
+#MX;Yucatán
+Tohopkú;20.654;-88.463;5
+#MX;Zacatecas
+Santo Tomás Venaditos (Venaditos);22.521;-102.106;9
+Tolosa;22.521;-101.357;7
+#MY;Johor
+Tongkang Pechah;1.920;102.956;130
+#MY;Penang
+Tanjung Tokong;5.461;100.307;126
+#MY;Sarawak
+Metro City New Township;1.568;110.306;15
+#NC;North Province
+Touho;-20.791;165.250;23
+#NG;Adamawa
+Toungo;8.117;12.046;118
+#NG;Bauchi
+Toro;10.059;9.069;0
+#NG;Borno State
+Tokombere;11.221;13.488;71
+#NG;Kano State
+Tofa;12.058;8.273;0
+Dawakin Tofa;12.105;8.330;0
+#NG;Lagos
+Festac Town;6.470;3.283;0
+#NG;Nasarawa State
+Toto;8.388;7.078;0
+#NI;Chinandega Department
+Santo Tomás del Norte;13.186;-86.923;6
+Tonalá;12.767;-87.133;0
+#NI;Chontales Department
+Santo Tomás;12.069;-85.091;148
+#NI;Madriz Department
+Totogalpa;13.563;-86.493;23
+#NI;Rivas Department
+Tola;11.439;-85.939;26
+#NI;Río San Juan Department
+Grey Town;10.947;-83.735;6
+#NI;South Caribbean Coast
+El Tortuguero;12.822;-84.196;13
+#NL;Flevoland
+Tollebeek;52.678;5.675;25
+#NL;Gelderland
+Tolkamer;51.855;6.103;24
+#NL;North Brabant
+Tongelre;51.449;5.520;197
+#NO;Agder
+Tonstad;58.663;6.717;9
+#NO;Akershus
+Tofte;59.543;10.561;31
+Tomteråsen;60.107;11.369;7
+#NO;Innlandet
+Tolga;62.409;10.999;6
+#NO;Møre og Romsdal
+Tomra;62.581;6.931;12
+#NO;Østfold
+Tomter;59.659;10.995;22
+#NZ;Gisborne
+Tokomaru;-38.133;178.300;10
+Tolaga Bay;-38.367;178.300;9
+#NZ;Manawatu-Wanganui
+Tokomaru;-40.473;175.509;6
+#NZ;Waikato Region
+Tokoroa;-38.233;175.867;145
+#NZ;Wellington Region
+Totara Park;-41.108;175.070;29
+#PA;Bocas del Toro Province
+Bocas del Toro;9.340;-82.242;54
+#PA;Chiriquí Province
+Tolé;8.243;-81.670;28
+Santo Tomás;8.397;-82.648;7
+Lajas de Tolé;8.170;-81.697;2
+#PA;Coclé
+Toabré;8.651;-80.321;6
+Toza;8.345;-80.641;3
+#PA;Colón
+Nuevo Tonosí;9.556;-79.613;6
+#PA;Herrera Province
+El Toro;7.753;-80.869;2
+#PA;Los Santos Province
+Tonosí;7.407;-80.439;15
+#PA;Ngöbe-Buglé Comarca
+Tobobe;9.121;-81.828;6
+#PA;Panamá
+Tortí;8.922;-78.398;16
+#PA;Veraguas Province
+La Tollosa;7.990;-81.326;6
+#PE;Amazonas
+Totora;-6.492;-77.473;1
+#PE;Ancash
+Toma;-9.273;-77.668;5
+Santo Toribio;-8.865;-77.914;0
+#PE;Apurímac Department
+Totorabamba;-13.543;-73.664;7
+Toraya;-14.053;-73.295;6
+#PE;Arequipa
+Toro;-15.264;-72.929;4
+Tomepampa;-15.173;-72.831;4
+Tocota;-15.659;-74.091;1
+#PE;Ayacucho
+San José de Tomate;-14.338;-74.777;5
+Totos;-13.567;-74.524;0
+#PE;Cajamarca Department
+Tolón;-7.297;-79.303;7
+Tocmoche;-6.412;-79.362;2
+Santo Tomás;-6.151;-78.682;0
+Tongod;-6.757;-78.825;0
+#PE;Cuzco Department
+Santo Tomas;-14.446;-72.084;41
+#PE;Huancavelica
+Tongos;-12.283;-74.983;6
+Santo Tomás de Pata;-13.113;-74.419;6
+Tororumi;-12.783;-74.590;6
+#PE;Huánuco Department
+Tournavista;-8.929;-74.705;9
+Tomay Kichwa;-10.077;-76.212;0
+#PE;Lima region
+Tomas;-12.239;-75.745;4
+#PE;Moquegua Department
+Torata;-17.077;-70.843;71
+#PE;Puno
+Totoroma;-16.755;-69.363;8
+#PE;Tacna
+Totorales;-17.406;-70.366;20
+#PF;Îles du Vent
+Tohautu;-17.761;-149.317;28
+#PH;Autonomous Region in Muslim Mindanao
+Tongouson;5.021;120.133;63
+Ebcor Town;7.441;124.397;25
+#PH;Cagayan Valley
+Santo Tomas;17.400;121.765;28
+#PH;Calabarzon
+Toong;14.071;120.763;27
+Santo Tomas;14.183;121.500;24
+#PH;Caraga
+Santo Tomas;8.186;125.804;31
+#PH;Central Luzon
+Santo Tomas;15.750;120.962;51
+Tondod;15.718;120.968;32
+Santo Tomas;15.033;120.800;0
+#PH;Central Visayas
+Totolan;9.633;123.847;40
+Tominhao;11.236;124.035;36
+#PH;Cordillera
+Topdac;16.555;120.712;23
+#PH;Davao Region
+Tombongon;7.079;125.949;32
+Santo Tomas;7.534;125.623;0
+#PH;Eastern Visayas
+Tomas Oppus;10.251;124.983;24
+Tolosa;11.100;125.017;0
+#PH;Ilocos
+Toboy;16.027;120.637;31
+Tocok;15.750;120.300;31
+Tobuan;16.056;120.110;28
+Tondol;16.310;120.013;27
+Tococ East;15.825;120.426;23
+Toritori;16.238;119.996;21
+Tombod;15.932;120.567;21
+Santo Tomas;16.280;120.379;0
+#PH;Mimaropa
+Torrijos;13.317;122.082;30
+Tomingad;12.443;122.021;24
+#PH;Soccsksargen
+Tomado;7.192;124.608;26
+#PH;Western Visayas
+Toboso;10.714;123.516;130
+Tortosa;10.933;123.090;70
+To-oy;10.069;122.862;47
+Tobias Fornier;10.515;121.946;29
+#PH;Zamboanga Peninsula
+Tolosa;7.032;122.161;27
+#PK;Gilgit-Baltistan
+Tolti;35.028;76.092;0
+#PK;Punjab
+Nazir Town;33.306;73.483;68
+#PL;Greater Poland
+Tomice;52.067;17.738;6
+#PL;Kujawsko-Pomorskie
+Toporzysko;53.100;18.292;6
+Topólka;52.503;18.712;4
+#PL;Lesser Poland
+Tokarnia;49.727;19.872;31
+Tomice;49.898;19.484;22
+Toporzysko;49.625;19.802;18
+Tomaszowice;50.136;19.847;7
+Tomaszkowice;49.979;20.100;6
+#PL;Lubusz
+Torzym;52.313;15.082;25
+#PL;Silesia
+Toszek;50.454;18.522;36
+#PL;Warmia-Masuria
+Tolkmicko;54.320;19.527;27
+#PR;Juana Díaz
+Luis Llorens Torres;18.057;-66.527;33
+#PR;Sabana Grande
+Liborio Negron Torres;18.043;-66.942;13
+#PR;Toa Alta
+Toa Alta;18.388;-66.248;45
+#PR;Toa Baja
+Toa Baja;18.444;-66.260;19
+#PT;Bragança
+Torre de Moncorvo;41.175;-7.054;86
+#PT;Coimbra
+Tocha;40.313;-8.753;40
+#PT;Lisbon
+Santo Antão do Tojal;38.852;-9.140;42
+São Julião do Tojal;38.860;-9.128;38
+Cabanas de Torres;39.156;-9.066;10
+#PT;Santarém
+São Miguel de Rio Torto;39.433;-8.217;49
+#PT;Viseu
+Tondela;40.517;-8.081;88
+#PW;Hatohobei
+Tobi Village;3.005;131.122;0
+#PW;Koror
+Koror Town;7.343;134.479;127
+#PY;Cordillera Department
+Tobatí;-25.261;-57.083;100
+#PY;Itapúa
+Tomás Romero Pereira;-26.531;-55.260;55
+#RO;Alba County
+Totoi;46.115;23.658;6
+#RO;Arad County
+Toc;46.013;22.319;5
+#RO;Arges
+Topoloveni;44.817;25.083;110
+Toplița;45.090;24.732;11
+#RO;Bihor County
+Topa de Sus;46.865;22.251;8
+Topa de Criș;47.002;22.533;5
+Toboliu;47.042;21.719;0
+#RO;Botoșani County
+Todireni;47.617;27.117;36
+Tocileni;47.711;26.787;11
+#RO;Brașov County
+Tohanu Nou;45.552;25.386;14
+#RO;Buzău County
+Topliceni;45.417;27.000;44
+Toropălești;45.493;26.919;5
+#RO;Caraș-Severin County
+Topleţ;44.797;22.394;28
+#RO;Constanța County
+Topraisar;44.017;28.450;53
+Topalu;44.544;28.046;19
+Tortoman;44.350;28.217;18
+#RO;Dolj
+Toceni;43.965;23.947;7
+#RO;Dâmbovița County
+Toculești;45.030;25.396;10
+Tomșani;44.642;25.502;6
+#RO;Galați County
+Toflea;46.064;27.334;37
+Torcești;45.697;27.486;7
+#RO;Giurgiu County
+Toporu;44.011;25.653;25
+Tomulești;43.977;25.637;10
+#RO;Gorj County
+Totea;44.853;23.610;9
+#RO;Harghita County
+Topliţa;46.924;25.352;126
+Tomești;46.556;25.779;28
+#RO;Hunedoara County
+Toteşti;45.567;22.883;20
+Tomeşti;46.217;22.650;13
+Topliţa;45.683;22.783;9
+#RO;Iași County
+Tomeşti;47.117;27.683;118
+Todireşti;47.317;26.833;70
+Topile;47.263;26.669;22
+Totoești;47.251;27.289;15
+#RO;Mureș County
+Toaca;46.800;24.964;19
+Tonciu;46.780;24.552;7
+#RO;Neamț County
+Topolița;47.168;26.383;16
+Țolici;47.118;26.448;12
+#RO;Olt
+Topana;44.817;24.517;12
+#RO;Prahova
+Tomşani;44.950;26.283;46
+#RO;Suceava
+Todireşti;47.700;26.033;58
+#RO;Timiș County
+Topolovăţu Mare;45.774;21.619;29
+Tomnatic;45.989;20.662;29
+Tormac;45.521;21.494;27
+Tomeşti;45.783;22.300;22
+#RO;Tulcea County
+Topolog;44.883;28.367;50
+#RO;Vaslui County
+Todireşti;46.850;27.367;54
+Tomești;46.356;27.584;7
+Toporăști;46.693;27.412;7
+#RO;Vrancea
+Topești;45.906;26.753;6
+#RO;Vâlcea County
+Tomşani;45.117;24.050;41
+#RS;Central Serbia
+Topola;44.254;20.683;0
+#RS;Vojvodina
+Torak;45.509;20.609;43
+Jaša Tomić;45.447;20.855;36
+Torda;45.584;20.459;27
+Tomaševac;45.269;20.623;21
+Ravni Topolovac;45.461;20.569;17
+Banatska Topola;45.672;20.465;15
+Toba;45.689;20.557;11
+#RU;Altai Krai
+Topchikha;52.822;83.121;93
+Togul;53.467;85.913;49
+Staryy Togul;53.429;85.901;15
+Topol’noye;51.511;84.481;11
+#RU;Amur Oblast
+Tokur;53.138;132.891;11
+#RU;Arkhangelskaya
+Verkhnyaya Toyma;62.237;45.004;38
+#RU;Bashkortostan Republic
+Tolbazy;54.011;55.887;102
+#RU;Belgorod Oblast
+Tomarovka;50.683;36.234;79
+#RU;Chechnya
+Tolstoy-Yurt;43.444;45.779;78
+#RU;Kaluga Oblast
+Tovarkovo;54.676;35.939;137
+#RU;Khabarovsk
+Topolevo;48.507;135.176;41
+#RU;Kirov Oblast
+Torfyanoy;58.492;49.198;18
+#RU;Leningradskaya Oblast'
+Toksovo;60.153;30.516;59
+Tolmachevo;58.856;29.909;34
+#RU;Lipetsk Oblast
+Lev Tolstoy;53.210;39.454;90
+#RU;Mariy-El Republic
+Novyy Toryal;57.004;48.734;56
+#RU;Mordoviya Republic
+Torbeyevo;54.077;43.250;91
+#RU;Moscow
+Tolstopal’tsevo;55.610;37.218;13
+#RU;Nizhny Novgorod Oblast
+Tonkino;57.371;46.458;54
+Tonshayevo;57.736;47.012;46
+#RU;Novosibirsk Oblast
+Tolmachëvo;54.982;82.736;39
+#RU;Orenburg Oblast
+Totskoye;52.528;52.746;72
+#RU;Pskov Oblast
+Tomsino;56.452;28.539;0
+#RU;Republic of Tyva
+Toora-Khem;52.469;96.120;22
+#RU;Sakha
+Tommot;58.957;126.292;90
+#RU;Sakhalin Oblast
+Tomari;47.766;142.066;49
+#RU;Tambov Oblast
+Tokaryovka;52.000;41.150;65
+#RU;Tomsk Oblast
+Togur;58.363;82.826;84
+#RU;Tula Oblast
+Tovarkovskiy;53.682;38.209;80
+#RU;Tver Oblast
+Toropets;56.500;31.639;142
+Staraya Toropa;56.280;31.670;22
+#RU;Vologda Oblast
+Tot’ma;59.974;42.765;105
+Tonshalovo;59.195;37.947;45
+#SE;Blekinge
+Torhamn;56.100;15.833;6
+#SE;Dalarna
+Torsång;60.467;15.567;7
+Tomtebo;60.417;15.717;6
+#SE;Gotland
+Tofta;57.490;18.134;6
+#SE;Gävleborg
+Torsåker;60.511;16.471;8
+#SE;Halland
+Torup;56.957;13.077;12
+#SE;Kalmar
+Torsås;56.413;15.998;20
+#SE;Norrbotten
+Töre;65.912;22.651;11
+#SE;Skåne
+Tomelilla;55.543;13.955;68
+Tollarp;55.933;13.983;34
+Tollarp1;56.167;14.283;32
+Torekov;56.425;12.633;11
+Tormestorp;56.114;13.745;10
+#SE;Södermanland
+Torshälla;59.417;16.467;89
+#SE;Uppsala
+Tobo;60.258;17.656;6
+#SE;Värmland
+Torsby;60.135;13.008;44
+Töcksfors;59.508;11.844;12
+#SE;Västerbotten
+Tomtebo;63.804;20.370;7
+#SE;Västernorrland
+Torsåker;63.067;17.750;9
+#SE;Västra Götaland
+Torslanda;57.724;11.770;101
+Töreboda;58.707;14.126;46
+Tollered;57.817;12.417;9
+Tollered;57.950;12.100;9
+#SG;
+Tampines New Town;1.349;103.950;2599
+Hougang New Town;1.357;103.891;2276
+Choa Chu Kang New Town;1.383;103.750;1876
+Bukit Batok New Town;1.359;103.764;1580
+Toa Payoh New Town;1.336;103.850;1206
+Serangoon New Town;1.351;103.871;1169
+Bishan New Town;1.350;103.849;873
+Pasir Ris New Town;1.372;103.948;544
+Simei New Town;1.341;103.956;394
+#SI;Dolenjske Toplice
+Dolenjske Toplice;45.757;15.059;9
+#SI;Municipality of Laško
+Rimske Toplice;46.123;15.192;8
+#SI;Municipality of Moravske Toplice
+Moravske Toplice;46.683;16.221;7
+#SI;Municipality of Sveti Tomaž
+Sveti Tomaž;46.484;16.079;3
+#SI;Municipality of Tolmin
+Tolmin;46.183;13.733;35
+#SI;Municipality of Šmarješke Toplice
+Šmarješke Toplice;45.862;15.222;6
+#SI;Municipality of Šoštanj
+Topolšica;46.400;15.022;13
+#SK;Banská Bystrica Region
+Tornaľa;48.419;20.326;68
+#SK;Bratislava Region
+Tomášov;48.142;17.336;29
+#SK;Nitra Region
+Topoľčianky;48.416;18.413;26
+#SK;Prešov Region
+Hanušovce nad Topľou;49.027;21.504;38
+Topoľovka;48.925;21.810;8
+#SK;Trnava Region
+Topoľníky;47.967;17.790;31
+Tomášikovo;48.084;17.691;18
+#SL;Eastern Province
+Tombodu;8.135;-10.620;60
+Tombu;8.540;-10.731;40
+#SL;Southern Province
+Tongole;7.451;-11.901;35
+#SN;Fatick
+Keur Babakar Toumbou;14.109;-16.719;9
+Baboucar Toumbou;14.109;-16.719;9
+#SN;Matam
+Tilogne Tokossel;15.967;-13.600;104
+#SN;Saint-Louis
+Galoya Toucouleur;16.074;-13.859;53
+#SR;Coronie District
+Totness;5.876;-56.326;22
+#ST;São Tomé Island
+Torres Dias;0.307;6.696;6
+#SV;San Salvador Department
+Santo Tomás;13.641;-89.133;146
+Tonacatepeque;13.781;-89.119;62
+#TG;Plateaux
+Tohoun;7.033;1.617;68
+#TH;Prachin Buri
+Prachin Buri Town;14.055;101.373;252
+#TH;Sakon Nakhon
+Ban I Toeng;17.000;103.917;80
+#TJ;Khatlon Province
+20-solagii Istiḳlolijati Toçikiston;37.547;68.461;80
+#TM;Ahal
+Tozanly;38.053;58.453;8
+Toraňňyly;38.140;58.398;7
+#TN;Kef Governorate
+Touiref;36.341;8.587;19
+#TN;Monastir Governorate
+Touza;35.635;10.827;72
+Amiret Touazra;35.486;10.763;63
+#TN;Nabeul Governorate
+Tourki;36.577;10.516;37
+#TO;Tongatapu
+Tofoa-Koloua;-21.156;-175.229;35
+Tokomololo;-21.177;-175.245;13
+#TR;Adana
+Torunsolaklı;37.301;35.226;7
+#TR;Afyonkarahisar Province
+Tokuşlar;38.755;30.167;11
+#TR;Amasya
+Toklucak;40.533;35.571;6
+#TR;Antalya
+Tosmur;36.532;32.053;117
+Toslak;36.629;31.911;36
+Topallı;37.035;30.810;18
+Toptaş;36.414;30.324;8
+#TR;Aydın
+Topçam;37.550;28.250;7
+#TR;Ağrı
+Toprakkale;39.848;42.820;10
+#TR;Bartın
+Topluca;41.654;32.296;6
+#TR;Batman
+Tosunpınar;38.250;41.467;6
+#TR;Diyarbakır Province
+Toplu;38.119;39.542;7
+Topçular;38.461;40.401;7
+#TR;Erzurum
+Tortum;40.289;41.541;94
+Toptepe;39.584;41.295;12
+#TR;Gaziantep
+Tokaçlı;37.260;37.665;7
+#TR;Gümüşhane Province
+Torul;40.551;39.283;48
+#TR;Hatay
+Tomruksuyu;36.154;36.042;37
+Toygarlı;36.213;36.073;29
+#TR;Istanbul
+Tokatköy;41.162;29.101;137
+#TR;Iğdır
+Topçular Mahallesi;39.925;44.035;120
+#TR;Kars Province
+Topkaya Mahallesi;40.740;43.620;6
+Toprakkale;40.166;43.148;5
+Tomarlı;40.851;43.400;5
+#TR;Kayseri
+Tomarza;38.447;35.799;118
+Toklar;38.418;36.015;0
+#TR;Mardin
+Toptepe;37.261;41.249;15
+Tokluca;37.584;41.037;6
+#TR;Mersin
+Tosmurlu;36.384;33.901;12
+#TR;Nevşehir Province
+Topaç;38.477;34.560;11
+Topaklı;39.006;34.826;10
+#TR;Ordu
+Topçam;40.617;37.771;0
+#TR;Osmaniye
+Toprakkale;37.069;36.147;86
+#TR;Trabzon
+Tonya;40.884;39.285;145
+Tosköy;40.939;39.676;5
+#TR;Şanlıurfa
+Büyük Tokaç;36.753;39.496;8
+#TT;Princes Town
+Princes Town;10.272;-61.371;100
+#TV;Nanumanga
+Toga Village;-6.288;176.315;3
+#UA;Chernivtsi
+Toporivtsi;48.386;26.091;44
+Tovtry;48.567;25.867;18
+#UA;Crimea
+Tokarevo;45.284;35.152;8
+Topoli;44.842;33.996;6
+#UA;Dnipropetrovsk
+Tomakivka;47.811;34.743;68
+#UA;Donetsk
+Torske;49.017;37.961;17
+Topolyne;47.236;37.390;10
+#UA;Kharkiv
+Topoli;50.015;37.915;6
+#UA;Kherson
+Tomyna Balka;46.624;32.308;11
+#UA;Kyiv Oblast
+Tomashivka;50.198;29.827;5
+#UA;Luhansk
+Toshkivka;48.783;38.563;49
+Topoli;49.813;38.157;6
+#UA;Mykolaiv
+Tokarivka;47.306;31.015;20
+#UA;Odesa
+Topaly;47.602;29.298;12
+Tochylove;47.771;29.749;12
+Torosove;47.231;29.970;9
+#UA;Poltava
+Tokari;50.413;33.423;15
+#UA;Rivne Oblast
+Tomashhorod;51.370;27.068;24
+#UA;Sumy
+Tokari;50.918;34.897;18
+#UA;Ternopil
+Tovste;48.846;25.726;32
+#UA;Vinnytsia
+Tomashpil;48.537;28.513;55
+Torkanivka;48.321;29.156;11
+#UA;Volyn
+Torchyn;50.766;25.001;46
+Toboly;51.599;25.344;12
+#UA;Zakarpattia
+Topchyno;48.041;23.825;22
+Torun;48.673;23.602;13
+#UA;Zaporizhzhia
+Mala Tokmachka;47.534;35.901;29
+Verkhnii Tokmak;47.201;36.374;10
+Topolyne;47.276;35.010;7
+#UA;Zhytomyr Oblast
+Topory;49.650;29.317;11
+#UG;Eastern Region
+Luuka Town;0.701;33.300;0
+#US;Alabama
+West End-Cobb Town;33.653;-85.874;35
+Town Creek;34.681;-87.406;11
+Our Town;32.828;-85.962;6
+#US;Alaska
+Tok;63.337;-142.986;13
+Togiak;59.062;-160.376;8
+Toksook Bay;60.534;-165.104;6
+#US;Arizona
+Tolleson;33.450;-112.259;70
+Tortolita;32.410;-111.017;43
+Tonto Basin;33.832;-111.295;14
+Tombstone;31.713;-110.068;13
+Tonalea;36.322;-110.963;5
+#US;Arkansas
+Tontitown;36.178;-94.234;28
+#US;California
+Topanga;34.094;-118.601;83
+University Town Center;33.652;-117.834;65
+Toro Canyon;34.420;-119.567;15
+#US;Colorado
+Todd Creek;39.978;-104.873;38
+Towaoc;37.204;-108.730;11
+#US;Connecticut
+Tolland;41.871;-72.369;149
+Conning Towers-Nautilus Park;41.385;-72.069;88
+#US;Delaware
+Townsend;39.395;-75.692;22
+#US;Georgia
+Toccoa;34.577;-83.332;83
+#US;Hawaii
+Mililani Town;21.450;-158.015;276
+Kailua Town;21.393;-157.735;37
+#US;Illinois
+West Town;41.894;-87.675;864
+Tolono;39.986;-88.259;35
+Toluca;41.002;-89.133;13
+Tower Lake;42.232;-88.152;13
+Toulon;41.094;-89.865;12
+Toledo;39.274;-88.244;12
+Tonica;41.216;-89.067;7
+Tower Hill;39.388;-88.961;6
+Grand Tower;37.626;-89.498;6
+#US;Indiana
+Topeka;41.539;-85.540;12
+Town of Pines;41.682;-86.960;7
+#US;Iowa
+Toledo;41.996;-92.577;22
+#US;Kansas
+Tonganoxie;39.110;-95.088;52
+Towanda;37.798;-97.000;14
+#US;Kentucky
+Tompkinsville;36.702;-85.692;23
+#US;Maine
+Old Town;44.934;-68.645;76
+Topsham;43.928;-69.976;59
+#US;Maryland
+Mid-Town Belvedere;39.304;-76.617;47
+Huntingtown Town Center;38.621;-76.616;33
+Dunkirk Town Center;38.720;-76.659;25
+Old Town;39.294;-76.607;24
+Towanda-Grantley;39.336;-76.669;10
+#US;Massachusetts
+Topsfield;42.638;-70.950;27
+Townsend;42.667;-71.705;11
+#US;Michigan
+Shorewood-Tower Hills-Harbert;41.882;-86.614;13
+#US;Minnesota
+Tonka Bay;44.909;-93.593;15
+#US;Mississippi
+Toomsuba;32.418;-88.507;8
+#US;Missouri
+Town and Country;38.612;-90.463;111
+#US;Montana
+Townsend;46.319;-111.521;20
+#US;Nevada
+Tonopah;38.067;-117.230;25
+Topaz Ranch Estates;38.736;-119.501;15
+Moapa Town;36.682;-114.594;10
+#US;New Hampshire
+Lyme Town Offices;43.815;-72.149;0
+#US;New Jersey
+Totowa;40.905;-74.210;110
+South Toms River;39.942;-74.204;37
+#US;New Mexico
+Tome;34.741;-106.728;19
+Tohatchi;35.859;-108.761;8
+#US;New York
+Tonawanda;43.020;-78.880;149
+Tompkinsville;40.638;-74.078;83
+Town Line;42.891;-78.578;24
+#US;North Carolina
+Tobaccoville;36.238;-80.371;26
+Toast;36.500;-80.626;14
+North Topsail Beach;34.490;-77.432;7
+#US;North Dakota
+New Town;47.981;-102.490;25
+Fort Totten;47.980;-98.993;12
+Towner;48.346;-100.405;6
+#US;Ohio
+Toronto;40.464;-80.601;49
+#US;Oklahoma
+Tonkawa;36.678;-97.310;31
+#US;Oregon
+Toledo;44.622;-123.938;35
+#US;Pennsylvania
+South Park Township;40.299;-79.994;134
+Torresdale;40.055;-75.004;108
+Kennedy Township;40.478;-80.103;87
+Towanda;41.768;-76.443;28
+Towamensing Trails;41.008;-75.585;23
+Topton;40.503;-75.701;21
+Toftrees;40.826;-77.881;21
+Toughkenamon;39.831;-75.757;15
+Tower City;40.589;-76.552;13
+#US;Texas
+Tomball;30.097;-95.616;115
+Tool;32.268;-96.170;23
+Tornillo;31.445;-106.088;16
+Tom Bean;33.520;-96.484;11
+Tolar;32.389;-97.921;8
+South Toledo Bend;31.153;-93.605;5
+#US;Utah
+Toquerville;37.253;-113.285;15
+#US;Vermont
+Townshend;43.047;-72.668;12
+#US;Virginia
+Dulles Town Center;39.032;-77.416;46
+#US;Washington
+Port Townsend;48.117;-122.761;93
+Toppenish;46.377;-120.309;90
+Town and Country;47.727;-117.422;49
+Tonasket;48.705;-119.439;10
+Toledo;46.440;-122.847;7
+#US;West Virginia
+Charles Town;39.289;-77.860;59
+Tornado;38.343;-81.844;11
+Grant Town;39.558;-80.182;6
+#US;Wisconsin
+Tomah;43.979;-90.504;94
+Tomahawk;45.471;-89.730;32
+#US;Wyoming
+Torrington;42.062;-104.184;67
+James Town;41.555;-109.517;5
+#UY;Artigas
+Tomás Gomensoro;-30.429;-57.436;29
+#UY;Canelones
+Toledo;-34.738;-56.095;44
+Las Toscas;-34.733;-55.717;31
+#UY;Tacuarembó Department
+Paso de los Toros;-32.817;-56.517;130
+#UZ;Karakalpakstan
+To‘rtko‘l Shahri;41.561;61.002;0
+#UZ;Navoiy Region
+Tomdibuloq;41.751;64.617;0
+#UZ;Samarqand Region
+Toyloq Qishlog’i;39.601;67.091;0
+#VE;Barinas
+Torunos;8.500;-70.081;0
+#VE;Carabobo
+Tocuyito;10.113;-68.068;0
+#VE;Falcón
+Tocuyo de La Costa;11.036;-68.374;95
+Tocópero;11.499;-69.259;0
+#VE;Mérida
+Torondoy;9.035;-71.014;0
+#VE;Zulia
+El Toro;10.954;-71.648;0
+#VG;
+Spanish Town;18.448;-64.435;38
+#VN;Khanh Hoa
+Tô Hạp;12.006;108.949;0
+#WS;
+Toamua;-13.808;-171.812;8
+#ZA;KwaZulu-Natal
+Tongaat Beach;-29.614;31.153;40
+#ZA;Western Cape
+Touwsrivier;-33.338;20.031;97
+Simon's Town;-34.193;18.436;66
+
+tongi;Tungi;BD
+town of berlin;Kitchener;CA
+torontas;Toronto;CA
+torontu;Toronto;CA
+tolonto;Toronto;CA
+toramto;Toronto;CA
+toranto;Toronto;CA
+toronito;Toronto;CA
+tourfan;Turpan;CN
+torufan shi;Turpan;CN
+tongnan xian;Zitong;CN
+tong nan xian;Zitong;CN
+tong ling;Tongling;CN
+tongshan;Tangshan;CN
+toai ninh;Suining;CN
+tongchuan;Tongchuanshi;CN
+tong chuan;Tongchuanshi;CN
+tong koan chhi;Dongguan;CN
+tonkuvan;Dongguan;CN
+tongliang xian;Bachuan;CN
+tong liang xian;Bachuan;CN
+to chau;Suzhou;CN
+tonljao khot;Tongliao;CN
+tong liao;Tongliao;CN
+tong hua;Tonghua;CN
+tong chuan;Tongchuan;CN
+tong guan;Tongchuan;CN
+toledo;Mantilla;CU
+tourkou;Turku;FI
+touruku;Turku;FI
+tolosa;Toulouse;FR
+toloxa;Toulouse;FR
+toloza;Toulouse;FR
+toulouz;Toulouse;FR
+to oxa;Toulouse;FR
+touruzu;Toulouse;FR
+tobirishi;Tbilisi;GE
+tolitoli;Toli-Toli;ID
+tompivali;Dombivali;IN
+touttoukkudi;Thoothukudi;IN
+toewriz;Tabriz;IR
+towriz;Tabriz;IR
+toriesute;Trieste;IT
+tori;Turin;IT
+tolino;Turin;IT
+tojoota khot;Toyota;JP
+tojota;Toyota;JP
+toyoda;Toyota;JP
+tojonaka;Toyonaka;JP
+toekhasi;Toyohashi;JP
+tojohashi;Toyohashi;JP
+tojokhashi;Toyohashi;JP
+tojokhasi;Toyohashi;JP
+toyohasi;Toyohashi;JP
+toyohasyi;Toyohashi;JP
+tojama;Toyama;JP
+tochiu;Tokyo;JP
+tocio;Tokyo;JP
+tokija;Tokyo;JP
+tokio;Tokyo;JP
+toquio;Tokyo;JP
+tokeiyw;Tokyo;JP
+toki o;Tokyo;JP
+tokkiyo;Tokyo;JP
+tokusima;Tokushima;JP
+tokorodzava;Tokorozawa;JP
+tokorosawa;Tokorozawa;JP
+tokorozaua;Tokorozawa;JP
+tokorozava;Tokorozawa;JP
+tokchon;Tŏkch’ŏn;KP
+tokusen;Tŏkch’ŏn;KP
+toraz;Taraz;KZ
+torukesutan;Turkistan;KZ
+toripori;Tripoli;LB
+toripori;Tripoli;LY
+to amasina;Toamasina;MG
+touamashina;Toamasina;MG
+tochtlan gutierrez;Tuxtla;MX
+touxtla nkoutierres;Tuxtla;MX
+tollohcan;Toluca;MX
+tolouka;Toluca;MX
+toluka;Toluca;MX
+to luk a;Toluca;MX
+tolluka;Toluca;MX
+toruka;Toluca;MX
+torarunepantora;Tlalnepantla;MX
+toreon;Torreón;MX
+tonallan;Tonalá;MX
+torakepake;Tlaquepaque;MX
+toronhaimu;Trondheim;NO
+toronheimu;Trondheim;NO
+toruhiryo;Trujillo;PE
+tocloban;Tacloban;PH
+toka;Doha;QA
+tomis;Constanţa;RO
+tovueri;Tver;RU
+toela;Tula;RU
+toula;Tula;RU
+toura;Tula;RU
+togliatti;Tolyatti;RU
+tol jatti;Tolyatti;RU
+tol yatti;Tolyatti;RU
+tolati;Tolyatti;RU
+toliati;Tolyatti;RU
+toliatti;Tolyatti;RU
+toljati;Tolyatti;RU
+toljatti;Tolyatti;RU
+tolyati;Tolyatti;RU
+tolliyati;Tolyatti;RU
+toriyatchi;Tolyatti;RU
+tombu;Tambov;RU
+tom sku;Tomsk;RU
+tomck;Tomsk;RU
+tomium;Tomsk;RU
+toms k;Tomsk;RU
+tomszk;Tomsk;RU
+tomasaka;Tomsk;RU
+tomseukeu;Tomsk;RU
+tomusuku;Tomsk;RU
+toif;Ta’if;SA
+tortosa;Ţarţūs;SY
+toshhovuz;Daşoguz;TM
+torabuzon;Trabzon;TR
+totoma;Dodoma;TZ
+tonetsk;Donetsk;UA
+tonabys town;Tallahassee;US
+town of kansas;Kansas City;US
+totant;Boston;US
+tolido;Toledo;US
+toredo;Toledo;US
+toison;Tucson;US
+touson;Tucson;US
+torishitizu;Tri-Cities;US
+tochkent;Tashkent;UZ
+toshkand;Tashkent;UZ
+toshkent;Tashkent;UZ
+tou dun shi;Vũng Tàu;VN
+touzaumotto;Thủ Dầu Một;VN
+tourane;Da Nang;VN

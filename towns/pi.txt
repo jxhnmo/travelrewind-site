@@ -1,0 +1,2953 @@
+#AG;Saint George Parish
+Piggotts;17.117;-61.800;19
+#AL;Elbasan County
+Pishaj;40.881;20.183;49
+#AL;Gjirokastër County
+Picar;40.167;20.048;0
+Piskovë;40.279;20.273;0
+#AL;Korçë County
+Pirg;40.785;20.706;0
+#AR;Buenos Aires
+Pila;-36.004;-58.141;36
+General Pinto;-34.764;-61.892;0
+#AR;Catamarca
+Villa Las Pirquitas;-28.280;-65.732;12
+#AR;Chubut
+Río Pico;-44.179;-71.368;14
+Puerto Pirámides;-42.572;-64.284;6
+#AR;Cordoba
+Piquillín;-31.301;-63.758;12
+#AR;Entre Rios
+Piedras Blancas;-31.186;-59.952;17
+El Pingo;-31.582;-59.894;8
+#AR;Jujuy
+Fraile Pintado;-23.941;-64.801;137
+#AR;Misiones
+Puerto Piray;-26.469;-54.707;86
+Santo Pipó;-27.141;-55.409;54
+Puerto Pinares;-26.427;-54.683;27
+Piray Kilómetro 18;-26.519;-54.595;6
+#AR;Neuquen
+Piedra del Águila;-40.048;-70.075;34
+Picún Leufú;-39.516;-69.288;32
+#AR;Rio Negro
+Pilcaniyeu;-41.123;-70.722;15
+Pilcaniyeu Viejo;-41.022;-70.615;7
+#AR;Salta
+General Pizarro;-24.228;-63.989;39
+Río Piedras;-25.314;-64.910;19
+#AR;Santa Cruz
+Comandante Luis Piedrabuena;-49.985;-68.915;93
+#AT;Burgenland
+Pinkafeld;47.371;16.124;55
+Rotenturm an der Pinka;47.250;16.250;10
+Piringsdorf;47.448;16.415;8
+Pilgersdorf;47.441;16.349;6
+#AT;Carinthia
+Pischeldorf;46.683;14.450;6
+#AT;Lower Austria
+Markt Piesting;47.874;16.125;24
+Pitten;47.717;16.183;22
+Pixendorf;48.288;15.977;16
+Markersdorf an der Pielach;48.183;15.500;14
+Bad Pirawarth;48.452;16.598;13
+Kirchberg an der Pielach;48.027;15.429;13
+Pillichsdorf;48.350;16.533;12
+Rabenstein an der Pielach;48.065;15.468;8
+Pischelsdorf;48.000;16.567;6
+Wimpassing an der Pielach;48.215;15.479;5
+Schwarzenbach an der Pielach;47.933;15.383;3
+#AT;Salzburg
+Piesendorf;47.291;12.718;21
+Pichl;47.283;12.850;12
+Hollersbach im Pinzgau;47.277;12.423;5
+Wald im Pinzgau;47.246;12.227;4
+#AT;Styria
+Pichling bei Köflach;47.048;15.071;36
+Pirka;46.996;15.390;25
+Pischelsdorf in der Steiermark;47.174;15.806;18
+Pinggau;47.442;16.067;14
+Pichling bei Stainz;46.905;15.279;9
+Pittermann;47.417;15.783;6
+Pirching am Traubenberg;46.950;15.600;6
+Pichling bei Mooskirchen;47.009;15.265;6
+Pichl;47.388;13.611;6
+Pistorf;46.767;15.367;6
+Piberegg;47.094;15.117;2
+Pitschgau;46.703;15.285;2
+#AT;Tyrol
+Sankt Ulrich am Pillersee;47.527;12.572;19
+Arzl im Pitztal;47.207;10.763;19
+Pill;47.324;11.680;13
+Sankt Leonhard im Pitztal;47.067;10.850;7
+Pians;47.135;10.512;6
+#AT;Upper Austria
+Pinsdorf;47.930;13.771;17
+Piberbach;48.115;14.226;10
+Pichl bei Wels;48.185;13.899;7
+Pierbach;48.348;14.756;3
+Pitzenberg;48.074;13.725;1
+#AU;New South Wales
+Picnic Point;-33.981;150.997;61
+Picton;-34.170;150.612;47
+Pitt Town;-33.587;150.859;30
+Point Piper;-33.867;151.250;14
+Lilli Pilli;-34.068;151.116;14
+Lilli Pilli;-35.776;150.228;6
+#AU;Queensland
+Pacific Pines;-27.940;153.314;166
+Pimpama;-27.817;153.300;94
+Pialba;-25.287;152.844;40
+Pittsworth;-27.716;151.634;32
+Pimlico;-19.282;146.788;26
+Pioneer;-20.720;139.508;21
+Pine Mountain;-27.550;152.700;16
+Pie Creek;-26.230;152.608;10
+Pinjarra Hills;-27.538;152.907;6
+#AU;South Australia
+Port Pirie;-33.192;138.017;139
+Port Pirie South;-33.198;138.014;38
+Port Pirie West;-33.178;137.999;26
+Pinnaroo;-35.262;140.912;7
+#AU;Western Australia
+Piara Waters;-32.133;115.916;89
+Pinjarra;-32.630;115.874;47
+Piccadilly;-30.743;121.464;23
+Pink Lake;-33.852;121.859;9
+Pingelly;-32.533;117.082;8
+Pickering Brook;-32.048;116.198;6
+#AZ;Baki
+Pirallahı;40.470;50.325;134
+#BA;Srpska
+Han Pijesak;44.082;18.953;42
+Piskavica;44.867;16.975;38
+#BE;Flanders
+De Pinte;50.993;3.647;100
+Pittem;50.993;3.263;66
+Sint-Pieters-Voeren;50.739;5.822;42
+Sint-Pieters-Kapelle;50.708;3.990;14
+Sint-Pieters-Rode;50.932;4.822;11
+Piringen;50.787;5.418;9
+#BE;Wallonia
+Hollogne-aux-Pierres;50.641;5.472;149
+Haine-Saint-Pierre;50.457;4.207;77
+Gouy-lez-Piéton;50.491;4.329;34
+Piéton;50.440;4.298;24
+Pironchamps;50.432;4.520;20
+Saint-Pierre;49.904;5.388;18
+Piétrain;50.725;4.920;16
+Pipaix;50.583;3.580;16
+Piétrebais;50.728;4.765;12
+#BF;Centre-Ouest
+Pitmoaga;12.246;-1.881;80
+#BG;Sofia
+Pirdop;42.700;24.183;81
+#BN;Brunei-Muara District
+Kampong Burong Pingai Berakas;4.929;114.929;6
+#BO;Chuquisaca Department
+Piocera;-18.750;-65.400;0
+Pilaya;-20.950;-64.750;0
+#BR;Alagoas
+Pindoba;-9.475;-36.290;28
+#BR;Amazonas
+Pirapetinga;-7.033;-62.867;111
+#BR;Bahia
+Rio do Pires;-13.128;-42.292;117
+Pintadas;-11.812;-39.909;104
+Piraí do Norte;-13.762;-39.379;100
+Piripá;-14.940;-41.720;92
+#BR;Ceará
+Pires Ferreira;-4.247;-40.645;110
+Deputado Irapuan Pinheiro;-5.917;-39.268;89
+#BR;Federal District
+Vicente Pires;-15.810;-48.031;969
+#BR;Goiás
+Piranhas;-16.427;-51.822;117
+Pilar de Goiás;-14.764;-49.578;23
+#BR;Minas Gerais
+Rio Piracicaba;-19.929;-43.174;146
+Piraúba;-21.276;-43.026;116
+Piranguinho;-22.401;-45.532;91
+Pimenta;-20.484;-45.799;86
+Piedade de Caratinga;-19.761;-42.076;85
+Pintópolis;-16.059;-45.156;71
+Santana de Pirapama;-19.006;-44.043;70
+Piracema;-20.508;-44.483;67
+Piranguçu;-22.528;-45.495;60
+Mendes Pimentel;-18.661;-41.405;56
+Pirajuba;-19.907;-48.701;55
+Piedade dos Gerais;-20.471;-44.227;50
+Pingo-d’Água;-19.728;-42.411;47
+Piedade do Rio Grande;-21.469;-44.196;46
+Brás Pires;-20.921;-43.242;43
+Piedade de Ponte Nova;-20.245;-42.734;40
+São Geraldo da Piedade;-18.836;-42.288;33
+Morro do Pilar;-19.216;-43.376;31
+Onça de Pitangui;-19.730;-44.807;30
+Piau;-21.509;-43.323;28
+#BR;Paraná
+Ribeirão do Pinhal;-23.407;-50.357;129
+Piên;-26.098;-49.429;129
+Alto Piquiri;-24.028;-53.441;97
+Pinhalão;-23.793;-50.056;66
+Fernandes Pinheiro;-25.413;-50.547;63
+Pitangueiras;-23.231;-51.586;30
+Pinhal de São Bento;-26.030;-53.483;28
+#BR;Paraíba
+Pilar;-7.267;-35.260;123
+Pirpirituba;-6.780;-35.499;93
+Pilões;-6.872;-35.612;68
+Pilõezinhos;-6.843;-35.530;53
+#BR;Pará
+Piçarra;-6.438;-48.872;128
+#BR;Piauí
+São Pedro do Piauí;-5.929;-42.719;143
+Joaquim Pires;-3.508;-42.198;139
+Pimenteiras;-6.245;-41.419;121
+Monte Alegre do Piauí;-9.754;-45.304;107
+Cabeceiras do Piauí;-4.476;-42.309;102
+Ipiranga do Piauí;-6.828;-41.741;94
+Assunção do Piauí;-5.863;-41.049;75
+Campo Largo do Piauí;-3.811;-42.629;74
+Cristalândia do Piauí;-10.651;-45.186;74
+Angical do Piauí;-6.086;-42.739;68
+Alagoinha do Piauí;-7.010;-40.938;68
+Nazaré do Piauí;-6.973;-42.672;67
+São José do Piauí;-6.872;-41.475;66
+Boqueirão do Piauí;-4.487;-42.118;65
+Betânia do Piauí;-8.148;-40.796;62
+Novo Oriente do Piauí;-6.450;-41.929;61
+Campo Grande do Piauí;-7.134;-41.038;60
+Bonfim do Piauí;-9.169;-42.875;59
+Santa Cruz do Piauí;-7.185;-41.767;58
+Rio Grande do Piauí;-7.776;-43.135;58
+Bom Princípio do Piauí;-3.192;-41.644;56
+Caraúbas do Piauí;-3.476;-41.843;56
+São Francisco de Assis do Piauí;-8.238;-41.686;56
+Caldeirão Grande do Piauí;-7.332;-40.639;55
+Patos do Piauí;-7.679;-41.245;54
+São Francisco do Piauí;-7.251;-42.543;54
+Fartura do Piauí;-9.482;-42.790;53
+Massapê do Piauí;-7.462;-41.126;52
+Juazeiro do Piauí;-5.174;-41.708;52
+Lagoa do Barro do Piauí;-8.485;-41.533;51
+Palmeira do Piauí;-8.726;-44.237;50
+Campinas do Piauí;-7.660;-41.882;49
+São Gonçalo do Piauí;-5.993;-42.703;48
+Lagoa do Piauí;-5.415;-42.643;48
+Santa Rosa do Piauí;-6.797;-42.279;46
+Alegrete do Piauí;-7.243;-40.860;46
+Jatobá do Piauí;-4.771;-41.818;45
+Flores do Piauí;-7.791;-42.927;44
+São Lourenço do Piauí;-9.172;-42.542;44
+São Braz do Piauí;-9.064;-42.999;44
+Socorro do Piauí;-7.863;-42.503;41
+Passagem Franca do Piauí;-5.858;-42.440;41
+Santana do Piauí;-6.948;-41.519;41
+Bela Vista do Piauí;-7.973;-41.872;41
+Ribeira do Piauí;-7.692;-42.713;41
+Brejo do Piauí;-8.207;-42.835;39
+Pau d’Arco do Piauí;-5.254;-42.388;39
+Santo Inácio do Piauí;-7.424;-41.914;36
+Belém do Piauí;-7.376;-40.972;34
+Barreiras do Piauí;-9.923;-45.477;33
+Cajazeiras do Piauí;-6.793;-42.394;31
+Prata do Piauí;-5.667;-42.207;30
+Tamboril do Piauí;-8.400;-42.914;29
+Lagoinha do Piauí;-5.832;-42.634;29
+Vila Nova do Piauí;-7.136;-40.940;29
+São Félix do Piauí;-5.933;-42.114;28
+Olho d'Água do Piauí;-5.841;-42.575;26
+Porto Alegre do Piauí;-6.971;-44.198;24
+Floresta do Piauí;-7.467;-41.800;23
+Tanque do Piauí;-6.600;-42.282;23
+São Luis do Piauí;-6.826;-41.323;0
+Pajeú do Piauí;-7.856;-42.821;0
+Morro do Chapéu do Piauí;-3.743;-42.311;0
+Jacobina do Piauí;-7.936;-41.211;0
+Curral Novo do Piauí;-7.833;-40.901;0
+Colônia do Piauí;-7.229;-42.178;0
+Caridade do Piauí;-7.732;-40.988;0
+#BR;Rio Grande do Norte
+Jardim de Piranhas;-6.379;-37.352;140
+Lajes Pintadas;-6.150;-36.117;48
+Serrinha dos Pintos;-6.110;-37.956;47
+#BR;Rio Grande do Sul
+Balneário Pinhal;-30.259;-50.239;150
+Pinheiro Machado;-31.578;-53.381;112
+Picada Café;-29.452;-51.133;54
+Pinheirinho do Vale;-27.210;-53.612;45
+Mariana Pimentel;-30.352;-51.583;39
+Pinhal Grande;-29.346;-53.307;38
+Pinhal;-27.511;-53.215;30
+Pinto Bandeira;-29.097;-51.451;27
+Pirapó;-28.045;-55.199;23
+Pinhal da Serra;-27.875;-51.172;22
+Coronel Pilar;-29.272;-51.686;16
+Pinheiro;-29.792;-52.741;15
+#BR;Rondônia
+Pimenteiras do Oeste;-13.481;-61.047;0
+#BR;Santa Catarina
+Costeira do Pirajubae;-27.636;-48.521;93
+Piratuba;-27.420;-51.772;58
+Pinheiro Preto;-27.051;-51.231;35
+#BR;Sergipe
+Pirambu;-10.738;-36.856;79
+Pinhão;-10.567;-37.723;57
+#BR;São Paulo
+Pirituba;-23.490;-46.732;1797
+Pinheiros;-23.567;-46.692;651
+Alto De Pinheiros;-23.548;-46.712;374
+Pindorama;-21.186;-48.907;145
+Piquete;-22.614;-45.176;125
+Pirangi;-21.091;-48.658;109
+Santo Antônio do Pinhal;-22.827;-45.663;71
+Piacatu;-21.592;-50.599;55
+Piquerobi;-21.889;-51.731;33
+#BR;Tocantins
+Pium;-10.443;-49.182;74
+Pindorama do Tocantins;-11.139;-47.579;46
+Piraquê;-6.774;-48.297;23
+#BW;Central
+Pilikwe;-22.799;27.194;14
+#BW;Kgatleng
+Pilane;-24.405;26.085;13
+#BW;Ngwaketsi
+Pitseng;-24.689;25.045;15
+#BZ;Orange Walk District
+August Pine Ridge;17.973;-88.725;22
+Chan Pine Ridge;18.037;-88.583;6
+#CA;Alberta
+Pineridge;51.074;-113.946;98
+Pincher Creek;49.483;-113.952;39
+Picture Butte;49.883;-112.785;17
+#CA;Manitoba
+St-Pierre-Jolys;49.440;-96.985;13
+Pilot Mound;49.201;-98.895;7
+Pine Falls;50.566;-96.218;6
+#CA;Newfoundland and Labrador
+Sand Pits;47.567;-52.731;13
+#CA;Nova Scotia
+Whitney Pier;46.159;-60.187;46
+Pictou;45.679;-62.709;31
+Pictou Landing;45.672;-62.678;7
+#CA;Ontario
+Pioneer Park;43.393;-80.441;91
+Picton;44.002;-77.146;47
+#CA;Quebec
+Pincourt;45.383;-73.983;112
+Terrasse-des-Pins;45.864;-74.066;43
+Havre-Saint-Pierre;50.243;-63.603;35
+Trois Pistoles;48.117;-69.167;31
+Piedmont;45.900;-74.133;27
+Notre-Dame-des-Pins;46.188;-70.709;18
+Pierreville;46.070;-72.811;11
+Saint-Pierre-de-la-Rivière-du-Sud;46.920;-70.630;8
+Saint-Pierre-de-Véronne-à-Pike-River;45.117;-73.066;5
+Saint-Pierre-les-Becquets;46.500;-72.199;0
+#CA;Saskatchewan
+Pilot Butte;50.480;-104.419;21
+#CH;Bern
+Pieterlen;47.175;7.338;33
+#CH;Fribourg
+Villaz-Saint-Pierre;46.721;6.956;11
+#CH;Ticino
+Castel San Pietro;45.862;9.008;22
+Pianezzo;46.170;9.025;5
+#CH;Zurich
+Pilgerhof;47.266;8.867;6
+#CI;Goh-Djiboua
+Pissékou;6.287;-5.820;60
+#CI;Montagnes
+Pinhou;6.921;-7.758;121
+#CI;Sassandra-Marahoue
+Piébly Un;7.251;-7.083;64
+#CI;Savanes District
+Pivonhon;9.454;-6.034;33
+Pinvoro;9.853;-6.250;22
+Pinyon;9.446;-5.776;18
+#CI;Vallée du Bandama District
+Pinsolodougou;8.439;-4.577;18
+Pietipssi;7.639;-5.148;11
+#CI;Zanzan District
+Pinda;7.899;-2.835;32
+#CL;O'Higgins Region
+Pichilemu;-34.383;-72.000;139
+Pichidegua;-34.355;-71.288;52
+#CL;Santiago Metropolitan
+Pirque;-33.636;-70.574;22
+María Pinto;-33.517;-71.122;19
+#CL;Tarapacá
+Pica;-20.491;-69.331;93
+#CL;Ñuble
+Pinto;-36.704;-71.892;107
+#CN;Anhui
+Pinghu;30.328;118.005;0
+Pingli;29.737;117.609;0
+Pingpu;31.010;118.322;0
+#CN;Chongqing
+Pingqiao;29.374;107.338;149
+Ping’an;31.350;109.156;132
+Pianbai;29.031;109.092;105
+Pingba;31.998;108.517;103
+Pinghe;31.260;109.948;100
+Ping’an;29.467;108.144;90
+Ping’an;31.036;108.503;0
+Piaocao;30.791;108.953;0
+Pingma;28.525;109.180;0
+#CN;Fujian
+Pingxi;27.342;119.324;0
+Pingshan;25.593;117.893;0
+Pinghu;26.737;118.792;0
+Pinghai;25.185;119.269;0
+#CN;Gansu
+Pipa;33.166;105.313;141
+Pingluo;33.549;105.410;97
+Ping'an;35.021;106.325;71
+Pingding;33.825;104.311;51
+Pingya;33.509;104.669;48
+Pingxiang;35.208;105.251;0
+Pingshanhu;39.164;100.829;0
+#CN;Guangdong
+Pingzhou;22.566;113.847;60
+Pingtang;22.483;111.351;0
+Pingtan;23.050;114.583;0
+Pingshi;25.285;113.060;0
+Pingshan;22.694;114.335;0
+Pingsha;22.106;113.193;0
+Pingling;23.651;114.343;0
+Pinghu;22.691;114.117;0
+Pinghai;22.618;114.872;0
+Pinggang;21.755;111.878;0
+Pingding;22.014;110.401;0
+Pingshan;22.095;111.088;0
+Pimian;22.344;111.847;0
+Pingtang;22.757;111.754;0
+Pingdi;22.771;114.302;0
+Pingtian;25.192;114.624;0
+Pingyang;24.326;115.670;0
+Pingyuan;24.212;116.713;0
+Pingshang;23.402;115.890;0
+Pingdong;23.099;115.488;0
+Pingtai;23.250;111.416;0
+Pingfeng;23.303;111.469;0
+Pingshi;22.202;112.324;0
+#CN;Guangxi
+Pingle;24.636;110.638;0
+Pingguo;23.333;107.586;0
+Pinggui;24.456;111.474;0
+#CN;Guizhou
+Pingzhai;26.417;108.817;82
+Pingjiang;25.971;108.395;11
+Pingjiang;25.811;108.662;11
+Pingtou;28.035;109.068;0
+Pingle;28.212;107.462;0
+Pingmu;28.826;107.443;0
+Pingyuan;28.154;107.849;0
+#CN;Hebei
+Pingxiang;37.067;115.028;0
+Pingyang;38.817;114.470;0
+Pingshan;38.257;114.194;0
+Pingshu;38.697;116.639;0
+Pingquan;41.011;118.691;0
+Pingdingbu;41.665;115.698;0
+#CN;Heilongjiang
+Pingshan;46.389;126.104;0
+Pingyang;48.272;124.348;0
+Pingyang;46.602;123.539;0
+Pingshan;45.323;127.398;0
+Pingfang;45.596;126.632;0
+Pingfang;45.554;127.464;0
+Ping’an;46.877;130.319;0
+Ping’an;46.940;127.640;0
+Ping’an;44.208;129.294;0
+#CN;Henan
+Pingyu;32.955;114.620;0
+Pingqiao;32.096;114.120;0
+#CN;Hubei
+Pinglin;31.825;112.709;0
+Pinglin;31.415;113.605;0
+Pinghu;30.909;115.358;0
+Pingba;31.315;113.317;0
+#CN;Hunan
+Pingtang;28.085;112.915;0
+Pingshui;26.843;113.401;0
+Pingba;28.409;109.941;0
+Piduhe;29.237;109.316;0
+#CN;Jiangsu
+Pingwang;30.977;120.636;0
+Pingchao;32.101;120.741;0
+Picheng;32.119;119.704;0
+Pingdong;32.123;120.779;0
+Pingshan;32.428;119.404;0
+Pingjianglu;31.315;120.630;0
+#CN;Jiangxi
+Pingxi;27.116;115.931;0
+Pingshan;26.218;116.283;0
+Pingdu;27.386;114.610;0
+Pingdingxiang;28.293;116.881;0
+#CN;Jilin
+Pingtai;45.717;122.650;0
+Ping’an;45.750;122.533;0
+#CN;Liaoning
+Pingdingshan;41.413;124.762;0
+Ping’an;40.882;122.159;0
+Pianling;40.478;123.159;0
+Piaojia;40.191;120.190;0
+#CN;Ningxia
+Pingluo Chengguanzhen;38.904;106.541;0
+Pingfeng;35.742;105.562;0
+Piancheng;35.966;105.969;0
+#CN;Shaanxi
+Pingmu;33.981;107.033;0
+Pinglumiao;34.910;109.734;0
+Pingkan;33.864;106.998;0
+Pingyao;34.828;107.975;0
+#CN;Shandong
+Pingyuan;37.175;116.438;0
+Pinglidian;37.289;120.021;0
+#CN;Shanghai
+Pingan;30.900;121.726;0
+#CN;Sichuan
+Pitong;30.810;103.883;0
+Pisha;27.071;102.758;0
+Pingxi;32.651;106.084;0
+Pinggang;32.094;106.888;0
+#CN;Yunnan
+Pingshan;25.520;102.476;0
+Pingpo;25.428;103.755;0
+#CN;Zhejiang
+Pingyao;30.401;119.963;0
+Pingshui;29.894;120.619;0
+Pingnan;27.843;119.083;0
+Pingdu;27.613;118.967;0
+Pingqiao;29.153;120.881;0
+Pingtian;28.543;121.072;0
+#CO;Antioquia
+La Pintada;5.749;-75.606;53
+#CO;Atlántico
+Piojó;10.748;-75.108;34
+#CO;Boyacá
+Pisba;5.724;-72.486;3
+#CO;Cauca Department
+Piamonte;1.120;-76.321;0
+#CO;Chocó
+Pie de Pató;5.516;-76.974;32
+#CO;Huila Department
+Pital;2.267;-75.804;122
+#CO;La Guajira Department
+La Jagua del Pilar;10.510;-73.072;9
+#CO;Magdalena Department
+Pijiño del Carmen;9.329;-74.453;111
+El Piñón;10.403;-74.824;75
+Punta de Piedras;10.169;-74.717;0
+Santa Bárbara de Pinto;9.433;-74.704;0
+#CO;Nariño
+Piedrancha;1.141;-77.865;18
+#CO;Quindío Department
+Pijao;4.334;-75.704;57
+#CO;Santander Department
+Pinchote;6.532;-73.173;7
+#CO;Tolima Department
+Piedras;4.543;-74.878;57
+#CR;Alajuela Province
+Pital;10.451;-84.274;20
+#CV;Praia
+Achadinha Pires;14.929;-23.505;10
+#CV;Ribeira Grande
+Pinhão;17.165;-25.057;6
+#CV;Ribeira Grande de Santiago
+Pico Leao;15.044;-23.652;5
+#CV;Santa Catarina
+Pinha de Engenho;15.079;-23.664;6
+#CV;São Miguel
+Pilão Cão;15.197;-23.632;9
+#CV;São Salvador do Mundo
+Picos;15.084;-23.632;20
+Picos Acima;15.075;-23.646;14
+#CV;Tarrafal de São Nicolau
+Amarelo Pintado;16.569;-24.354;6
+#CY;Limassol
+Pissoúri;34.669;32.701;11
+#CZ;Carlsbad Region
+Pila;50.180;12.926;6
+#CZ;Central Bohemia
+Pičín;49.745;14.058;7
+Písková Lhota;50.367;14.872;6
+#CZ;Hradec Králové Region
+Pilníkov;50.532;15.820;12
+#CZ;Moravian-Silesian Region
+Píšť;49.979;18.193;21
+Písek;49.559;18.802;19
+Písečná;49.575;18.787;11
+#CZ;Olomouc Region
+Písečná;50.273;17.254;11
+Pivín;49.385;17.185;8
+Písařov;50.005;16.802;7
+#CZ;Pardubice Region
+Písečná;50.045;16.448;6
+#CZ;South Bohemian Region
+Písečné;48.965;15.462;6
+#CZ;South Moravian
+Moravský Písek;48.990;17.333;22
+Račice-Pístovice;49.276;16.881;14
+#CZ;Zlín
+Pitín;49.038;17.851;9
+#DE;Bavaria
+Pilsting;48.701;12.651;62
+Piding;47.767;12.917;53
+Pilsach;49.321;11.503;27
+Pirk;49.633;12.167;20
+Pinzberg;49.690;11.102;19
+Pittenhart;47.977;12.390;16
+Pielenhofen;49.072;11.957;13
+#DE;Brandenburg
+Pirow;53.219;11.899;5
+Pinnow;53.062;14.086;0
+#DE;Mecklenburg-Vorpommern
+Pinnow;53.602;11.546;17
+Picher;53.348;11.347;8
+Pingelshagen;53.683;11.335;6
+#DE;Rheinland-Pfalz
+Piesport;49.886;6.916;20
+Pillig;50.239;7.312;5
+Pittenbach;50.183;6.350;1
+Pintesfeld;50.117;6.367;0
+#DE;Saxony
+Pillnitz;51.007;13.876;34
+#DE;Saxony-Anhalt
+Piesteritz;51.870;12.598;40
+#DE;Thuringia
+Piesau;50.517;11.217;9
+#DO;Dajabón
+El Pino;19.435;-71.475;15
+#DO;Duarte Province
+Pimentel;19.184;-70.109;96
+#DO;Monseñor Nouel
+Piedra Blanca;18.844;-70.317;85
+#DO;Peravia
+Pizarrete;18.299;-70.226;27
+#EC;Carchi
+Piartal;0.566;-77.772;0
+#EC;El Oro
+Piñas Grande;-3.668;-79.696;0
+Piedras;-3.637;-79.915;0
+#EC;Imbabura
+Pimampiro;0.391;-77.941;74
+#EC;Los Ríos
+Pimocha;-1.833;-79.608;0
+#EC;Manabí
+Picoazá;-1.036;-80.493;0
+#EC;Sucumbíos
+Gonzalo Pizarro;0.017;-77.379;0
+#EC;Tungurahua Province
+Píllaro;-1.174;-78.551;75
+San Bartolomé de Pinllo;-1.298;-78.727;0
+#EE;Harjumaa
+Pirita;59.469;24.838;183
+#ES;Andalusia
+Pinos Puente;37.251;-3.750;135
+Pilas;37.303;-6.301;134
+Pizarra;36.765;-4.708;73
+Fuente de Piedra;37.135;-4.730;21
+Pinos Genil;37.163;-3.502;12
+Piñar;37.445;-3.439;11
+#ES;Aragon
+Pina de Ebro;41.488;-0.531;24
+Pinseque;41.737;-1.100;24
+Villarroya de los Pinares;40.529;-0.669;2
+Piedratajada;42.121;-0.804;2
+Pitarque;40.648;-0.593;1
+Piracés;42.004;-0.318;1
+#ES;Asturias
+Piedras Blancas;43.559;-5.976;95
+Piloña;43.350;-5.367;0
+#ES;Balearic Islands
+Can Picafort;39.766;3.155;73
+#ES;Castille and León
+Cervera de Pisuerga;42.867;-4.498;27
+Santovenia de Pisuerga;41.695;-4.690;27
+Herrera de Pisuerga;42.595;-4.330;24
+El Hoyo de Pinares;40.501;-4.424;24
+Piedralaves;40.317;-4.700;21
+Navalperal de Pinares;40.594;-4.411;12
+Montemayor de Pililla;41.509;-4.457;10
+Hontoria del Pinar;41.848;-3.162;8
+Vilviestre del Pinar;41.950;-3.078;7
+San Bartolomé de Pinares;40.543;-4.540;7
+Zarzuela del Pinar;41.260;-4.185;6
+Cabrejas del Pinar;41.796;-2.849;5
+Salinas de Pisuerga;42.850;-4.378;4
+Piña de Esgueva;41.728;-4.428;3
+Pinilla de Toro;41.628;-5.364;3
+Gordaliza del Pino;42.344;-5.157;3
+Torrecilla del Pinar;41.374;-4.038;3
+Piña de Campos;42.213;-4.437;3
+San Martín del Pimpollar;40.368;-5.054;3
+Pino del Río;42.645;-4.808;3
+Autilla del Pino;41.992;-4.634;2
+Pitiegua;41.062;-5.466;2
+San Miguel del Pino;41.509;-4.911;2
+Santa Cruz de Pinares;40.543;-4.580;2
+Piñel de Abajo;41.675;-4.147;2
+Quintana del Pidio;41.759;-3.751;2
+Pinedas;40.445;-5.960;2
+Pinarejos;41.260;-4.294;2
+Pinarnegrillo;41.191;-4.210;2
+Rabanera del Pinar;41.894;-3.197;1
+Piñel de Arriba;41.699;-4.128;1
+Pinilla de los Barruecos;41.918;-3.304;1
+Piedrahita de Castro;41.681;-5.729;1
+Pineda de la Sierra;42.216;-3.297;1
+Pizarral;40.614;-5.652;1
+Valbuena de Pisuerga;42.146;-4.240;1
+Santo Domingo de Pirón;41.041;-3.989;1
+Adrada de Pirón;41.053;-4.051;0
+Pinilla de los Moros;42.068;-3.327;0
+Piérnigas;42.590;-3.413;0
+Pinilla del Campo;41.717;-2.083;0
+Pías;42.083;-7.000;0
+#ES;Castille-La Mancha
+Piedrabuena;39.035;-4.175;49
+Pioz;40.462;-3.172;10
+El Picazo;39.450;-2.083;7
+Picón;39.051;-4.061;7
+Casas de los Pinos;39.334;-2.370;5
+Almodóvar del Pinar;39.717;-1.883;5
+Alcolea del Pinar;41.036;-2.466;4
+Pinarejo;39.616;-2.426;4
+Pineda de Gigüela;40.085;-2.544;1
+Piqueras del Castillo;39.717;-2.067;1
+Pinilla de Jadraque;41.020;-2.943;1
+Piqueras;40.664;-1.722;1
+Torremocha del Pinar;40.890;-2.045;1
+Pinilla de Molina;40.680;-1.880;0
+#ES;Catalonia
+Fort Pienc;41.395;2.179;317
+#ES;Extremadura
+Pinofranqueado;40.304;-6.332;17
+Piornal;40.117;-5.848;15
+Piedras Albas;39.784;-6.926;2
+#ES;Galicia
+Piquín;43.156;-7.203;8
+Piñor;42.501;-8.002;0
+#ES;La Rioja
+Pinillos;42.200;-2.597;0
+#ES;Madrid
+Pinar del Rey;40.472;-3.647;520
+Pilar;40.477;-3.710;456
+Pinar de Chamartín;40.479;-3.668;300
+Piovera;40.456;-3.635;150
+Pinilla del Valle;40.924;-3.817;2
+#ES;Navarre
+Pitillas;42.422;-1.620;6
+Piedramillera;42.632;-2.204;1
+#ES;Valencia
+Picanya;39.433;-0.433;111
+Pinoso;38.402;-1.042;78
+Piles;38.941;-0.133;23
+Pinet;38.982;-0.339;2
+Pina de Montalgrao;40.017;-0.650;1
+Torralba del Pinar;39.983;-0.433;1
+#FI;Central Finland
+Pihtipudas;63.383;25.567;37
+#FI;North Ostrobothnia
+Piippola;64.167;25.967;6
+#FI;North Savo
+Pielavesi;63.233;26.750;39
+#FI;Pirkanmaa
+Pispala;61.504;23.708;28
+Ylä-Pispala;61.502;23.718;17
+Ala-Pispala;61.505;23.703;11
+#FI;Southwest Finland
+Piikkiö;60.425;22.516;66
+Pitkämäki;60.459;22.227;29
+Pihlajaniemi;60.428;22.245;11
+#FI;Uusimaa
+Pitäjänmäki;60.223;24.861;180
+Pihlajamäki;60.236;25.011;74
+Pikku-Huopalahti;60.205;24.895;67
+Pitäjänmäen yritysalue;60.222;24.872;39
+Pihlajisto;60.231;25.001;24
+#FM;Chuuk
+Pisaras;8.569;150.419;0
+Piis;6.834;152.701;0
+#FM;Pohnpei State
+Pingelap;6.206;160.703;0
+#FR;Auvergne-Rhône-Alpes
+Pierrelatte;44.375;4.703;127
+Pierre-Bénite;45.704;4.824;100
+Saint-Pierre-de-Chandieu;45.646;5.015;44
+Saint-Pierre-la-Palud;45.791;4.612;21
+Eyzin-Pinet;45.474;4.998;21
+Saint-Pierre-de-Bœuf;45.384;4.746;13
+Pierre-Châtel;44.957;5.775;13
+Pionsat;46.110;2.693;10
+Bournoncle-Saint-Pierre;45.344;3.318;10
+Pierrefort;44.922;2.838;10
+Saint-Pierre-Eynac;45.047;4.034;9
+Saint-Pierre-de-Chartreuse;45.343;5.815;9
+Piégros-la-Clastre;44.681;5.099;8
+Saint-Pierre-de-Mésage;45.046;5.791;7
+Pizay;45.887;5.090;7
+Saint-Pierre-de-Bressieux;45.317;5.287;7
+Pierrefitte-sur-Loire;46.506;3.816;5
+Saint-Pierreville;44.816;4.487;5
+Pisieu;45.387;5.061;5
+#FR;Bourgogne-Franche-Comté
+Saint-Pierre-le-Moûtier;46.793;3.117;20
+Pierre-de-Bresse;46.883;5.250;20
+Pirey;47.261;5.965;15
+Pierrefontaine-les-Varans;47.216;6.540;14
+Saint-Pierre-de-Varennes;46.842;4.499;9
+Pierreclos;46.335;4.686;8
+Beaujeu-Saint-Vallier-Pierrejux-et-Quitteur;47.500;5.683;8
+Pin;47.322;5.864;6
+Piffonds;48.055;3.149;6
+#FR;Brittany
+Pipriac;47.808;-1.948;32
+Saint-Pierre-Quiberon;47.521;-3.133;23
+Saint-Pierre-de-Plesguen;48.447;-1.914;22
+Piré-sur-Seiche;48.010;-1.431;21
+Saint-Jacut-les-Pins;47.685;-2.215;17
+Baguer-Pican;48.553;-1.699;11
+Saint-Germain-du-Pinel;48.013;-1.167;7
+#FR;Centre-Val de Loire
+Pithiviers;48.172;2.252;97
+Cinq-Mars-la-Pile;47.346;0.459;29
+Pierres;48.592;1.564;28
+Pithiviers-le-Vieil;48.163;2.209;20
+Neuillé-Pont-Pierre;47.548;0.550;18
+Cléré-les-Pins;47.425;0.390;12
+Saint-Piat;48.547;1.584;11
+Pouligny-Saint-Pierre;46.681;1.039;10
+Berchères-les-Pierres;48.385;1.554;10
+Pierrefitte-sur-Sauldre;47.512;2.150;9
+Saint-Pierre-les-Étieux;46.734;2.623;8
+Pigny;47.176;2.440;7
+Tournon-Saint-Pierre;46.739;0.953;5
+#FR;Corsica
+Pietranera;42.723;9.456;27
+Pietrosella;41.836;8.846;11
+Pianottoli-Caldarello;41.494;9.056;9
+Marine de Pietracorbara;42.836;9.480;5
+#FR;Grand Est
+Piennes;49.310;5.780;25
+Pierry;49.020;3.941;14
+Pierrevillers;49.225;6.103;14
+Piney;48.364;4.333;13
+Pierrepont;49.416;5.709;10
+Piblange;49.252;6.416;8
+Saint-Pierre-Bois;48.329;7.363;7
+La Petite-Pierre;48.859;7.321;6
+Pierre-la-Treiche;48.643;5.934;6
+Saint-Pierre;48.385;7.473;6
+#FR;Hauts-de-France
+Béthisy-Saint-Pierre;49.305;2.796;33
+Poix-de-Picardie;49.783;1.983;23
+Pierrefonds;49.349;2.978;22
+Pinon;49.489;3.447;17
+Picquigny;49.944;2.144;14
+Fontaine-au-Pire;50.133;3.377;11
+Lachapelle-Saint-Pierre;49.269;2.235;10
+Pitgam;50.927;2.330;10
+Pihem;50.683;2.214;9
+Saint-Pierre-Brouck;50.896;2.187;8
+La Rue-Saint-Pierre;49.410;2.296;8
+Saint-Pierre;49.301;2.656;7
+Pimprez;49.515;2.952;7
+Liancourt-Saint-Pierre;49.236;1.909;6
+#FR;New Aquitaine
+Saint-Pierre-du-Mont;43.885;-0.522;77
+Saint-Pierre-d'Oléron;45.944;-1.306;68
+Saint-Pierre-d'Irube;43.474;-1.453;59
+Le Pian-Médoc;44.955;-0.670;59
+Saint-Denis-de-Pile;44.992;-0.206;45
+Saint-Jean-Pied-de-Port;43.165;-1.237;18
+Piégut-Pluviers;45.623;0.690;14
+Cours-de-Pile;44.841;0.545;14
+Saint-Pierre-d'Aurillac;44.572;-0.192;13
+Saint-Pierre-des-Échaubrognes;46.989;-0.744;13
+Pissos;44.309;-0.779;12
+Le Pizou;45.025;0.062;12
+Pierre-Buffière;45.695;1.359;11
+Saint-Pierre-de-Maillé;46.679;0.843;10
+Lourdoueix-Saint-Pierre;46.410;1.822;9
+Saint-Pierre-de-Chignac;45.124;0.856;8
+Saint-Pierre-de-Fursac;46.147;1.513;8
+Pionnat;46.171;2.025;8
+Saint-Pierre-de-Clairac;44.180;0.761;8
+Pisany;45.702;-0.782;7
+Le Pian-sur-Garonne;44.586;-0.212;7
+Port-de-Piles;47.003;0.600;5
+#FR;Normandy
+Saint-Pierre-lès-Elbeuf;49.279;1.043;86
+Saint-Pierre-sur-Dives;49.017;-0.033;37
+Les Pieux;49.513;-1.807;34
+Pîtres;49.317;1.233;23
+Saint-Pierre-de-Varengeville;49.502;0.931;23
+Picauville;49.378;-1.400;20
+Saint-Pierre-Église;49.668;-1.404;18
+Saint-Pierre-du-Vauvray;49.232;1.221;14
+Pirou;49.181;-1.574;14
+Saint-Pierre-des-Fleurs;49.250;0.967;13
+Pissy-Pôville;49.530;0.993;13
+Saint-Pierre-du-Regard;48.843;-0.546;13
+Pont-Saint-Pierre;49.336;1.276;11
+Saint-Pierre-en-Val;50.022;1.447;11
+Saint-Pierre-de-Bailleul;49.123;1.392;10
+Saint-Pierre-la-Garenne;49.147;1.396;9
+Saint-Pierre-du-Bosguérard;49.263;0.883;9
+Saint-Pierre-en-Port;49.806;0.497;8
+Pinterville;49.192;1.175;8
+Saint-Pierre-de-Manneville;49.393;0.934;8
+Les Trois-Pierres;49.550;0.417;7
+Piseux;48.773;0.974;6
+Pierreville;49.474;-1.780;6
+Saint-Pierre-du-Val;49.396;0.366;5
+#FR;Occitanie
+Pibrac;43.620;1.285;84
+Pignan;43.584;3.759;63
+Pia;42.745;2.920;56
+Labastide-Saint-Pierre;43.919;1.367;33
+Pinsaguel;43.510;1.388;26
+Pierrefitte-Nestalas;42.961;-0.074;13
+Pinet;43.406;3.510;11
+Pieusse;43.080;2.232;10
+Lacourt-Saint-Pierre;43.986;1.263;9
+Pinsac;44.856;1.514;8
+Pin-Balma;43.628;1.534;7
+Saint-Pierre-de-Trivisy;43.761;2.434;6
+Saint-Pierre-de-Rivière;42.963;1.556;6
+Pierrerue;43.428;2.977;3
+#FR;Pays de la Loire
+Saint-Brevin-les-Pins;47.247;-2.166;104
+Saint-Pierre-Montlimart;47.270;-1.027;32
+Piriac-sur-Mer;47.379;-2.547;20
+Saint-Pierre-des-Nids;48.399;-0.100;18
+Saint-Pierre-la-Cour;48.115;-1.026;17
+Brette-les-Pins;47.912;0.336;16
+Saint-Pierre-du-Chemin;46.695;-0.702;15
+Pissotte;46.497;-0.808;12
+Parçay-les-Pins;47.437;0.163;11
+Saint-Pierre-des-Landes;48.274;-1.028;10
+Saint-Pierre-le-Vieux;46.387;-0.750;9
+Pierric;47.687;-1.736;8
+Thorée-les-Pins;47.687;0.042;7
+Saint-Pierre-sur-Orthe;48.211;-0.207;6
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Pierre;43.293;5.407;88
+Saint-Pierre-de-Féric;43.715;7.238;79
+Sausset-les-Pins;43.331;5.104;76
+Le Piol;43.705;7.253;50
+Pierrefeu-du-Var;43.224;6.145;48
+Piolenc;44.178;4.762;46
+Cuges-les-Pins;43.276;5.700;39
+Pierrevert;43.811;5.750;36
+Nans-les-Pins;43.371;5.782;34
+Pignans;43.301;6.226;30
+Pierrerue;43.956;5.833;5
+#FR;Île-de-France
+Picpus;48.843;2.400;619
+Pierrelaye;49.021;2.155;73
+Saint-Pierre-lès-Nemours;48.267;2.680;64
+Saint-Pierre-du-Perray;48.611;2.494;61
+Piscop;49.012;2.345;7
+#GB;England
+Pimlico;51.489;-0.137;207
+Pinxton;53.091;-1.318;144
+Pinkneys Green;51.533;-0.761;75
+Pickering;54.250;-0.767;69
+Pinchbeck;52.813;-0.163;39
+Pirbright;51.291;-0.647;37
+Pitstone;51.828;-0.640;37
+Pilsley;53.150;-1.367;32
+Pilning;51.563;-2.643;15
+Pirton;51.971;-0.334;13
+Pimperne;50.884;-2.136;11
+Burton Pidsea;53.763;-0.107;9
+Pitsford;52.303;-0.898;7
+Pilton;51.165;-2.587;6
+Pitton;51.082;-1.699;5
+Pittington;54.800;-1.483;0
+Pillaton;50.450;-4.300;0
+Pickworth;52.713;-0.533;0
+#GB;Scotland
+Pitlochry;56.705;-3.734;29
+Pittenweem;56.214;-2.728;15
+Pitmedden;57.337;-2.180;14
+New Pitsligo;57.590;-2.195;12
+Pierowall;59.319;-2.991;6
+#GE;Abkhazia
+P’irveli Ot’obaia;42.486;41.623;28
+#GG;St Pierre du Bois
+Saint Pierre du Bois Parish;49.454;-2.638;20
+#GR;Attica
+Pikérmi;38.002;23.941;77
+#GR;Central Greece
+Néos Pírgos;38.936;23.072;9
+#GR;Central Macedonia
+Piperiés;40.970;22.017;6
+#GR;Crete
+Pithári;35.517;24.087;13
+Pigí;35.360;24.572;10
+Pitsídia;35.016;24.781;7
+#GR;East Macedonia and Thrace
+Méga Pistó;41.147;25.301;10
+Pigés;40.906;24.672;8
+#GR;Peloponnese
+Pírgos;37.074;21.693;7
+Káto Pitsá;38.109;22.535;7
+#GR;Thessaly
+Piáleia;39.506;21.595;29
+Pigí;39.511;21.701;12
+#GT;Jalapa
+San Pedro Pinula;14.663;-89.846;33
+#GU;Piti
+Piti Village;13.463;144.693;17
+#GW;Gabú
+Pitche;12.323;-13.953;57
+Pirada;12.663;-14.154;30
+#HK;Islands
+Ngong Ping;22.256;113.904;50
+#HN;Atlántida Department
+El Pino;15.700;-86.933;30
+Piedras Amarillas;15.683;-86.567;10
+#HN;Colón Department
+Punta Piedra;15.900;-85.283;12
+#HN;Comayagua Department
+Palo Pintado;14.517;-87.683;9
+#HN;Cortés Department
+Pimienta Vieja;15.233;-87.967;88
+#HN;Lempira Department
+Piraera;14.067;-88.467;141
+#HN;Santa Bárbara Department
+Pinalejo;15.387;-88.392;38
+#HR;Bjelovar-Bilogora
+Velika Pisanica;45.802;17.066;8
+#HR;County of Osijek-Baranja
+Piškorevci;45.255;18.404;14
+#HR;Istria
+Pićan;45.206;14.043;3
+#HR;Međimurje
+Piškorovec;46.419;16.576;8
+#HR;Virovitica-Podravina
+Pitomača;45.951;17.229;48
+#HR;Zagreb County
+Pisarovina;45.586;15.859;4
+#HR;Šibenik-Knin
+Pirovac;43.819;15.673;14
+#HT;Nord
+Pignon;19.336;-72.117;67
+Pilate;19.667;-72.552;42
+#HT;Sud
+Port-à-Piment;18.250;-74.097;38
+#HT;Sud-Est
+Anse-à-Pitre;18.050;-71.750;17
+#HU;Bács-Kiskun
+Pirtó;46.514;19.432;10
+#HU;Komárom-Esztergom
+Piliscsév;47.679;18.819;23
+Pilismarót;47.785;18.875;20
+#HU;Nógrád
+Piliny;48.141;19.599;6
+#HU;Pest County
+Pilisvörösvár;47.614;18.909;146
+Pilis;47.289;19.548;120
+Piliscsaba;47.634;18.829;86
+Pilisborosjenő;47.607;18.993;44
+Pilisszentiván;47.610;18.899;42
+Pilisszántó;47.669;18.888;27
+Pilisjászfalu;47.655;18.789;22
+Pilisszentkereszt;47.691;18.905;22
+#HU;Tolna County
+Pincehely;46.681;18.439;25
+#ID;Aceh
+Pining;4.106;97.589;0
+Pidie;5.363;95.940;0
+#ID;Banten
+Picungbera;-6.354;105.844;0
+#ID;Central Java
+Pilang;-7.201;111.393;0
+Pipes;-7.065;111.285;0
+Pinggan;-6.849;111.344;0
+#ID;Central Kalimantan
+Pulang Pisau;-2.767;114.241;0
+#ID;East Java
+Pinggirsari;-8.024;111.941;0
+Pilang;-6.988;112.342;0
+#ID;East Nusa Tenggara
+Pitai;-10.011;123.644;0
+Piga;-8.714;121.047;0
+Piaklain;-10.212;123.384;0
+Pisan;-9.736;124.597;0
+Pili;-9.777;124.506;0
+#ID;Maluku
+Piru;-3.062;128.195;0
+#ID;North Sulawesi
+Pineleng;1.424;124.839;0
+Pimpi;0.882;123.550;0
+#ID;North Sumatra
+Pintupadang;1.240;99.345;0
+Kota Pinang;1.891;100.092;0
+#ID;Riau
+Teluk Pinang;-0.182;103.359;0
+#ID;South Sulawesi
+Pinrang;-3.786;119.652;0
+#ID;West Java
+Pinara;-7.087;108.514;0
+Pidayeuheun;-7.195;107.960;0
+Pinggirsari;-7.317;108.085;0
+#ID;West Kalimantan
+Sungai Pinyuh;0.283;109.079;0
+Nangah Pinoh;-0.333;111.733;0
+#ID;West Nusa Tenggara
+Pisang;-8.470;118.757;0
+Pisangkemeng;-8.803;117.777;0
+Piong;-8.357;118.254;0
+#IE;Leinster
+Piltown;52.353;-7.340;12
+Piercetown;52.284;-6.490;6
+#IL;Haifa
+Kfar Pines;32.483;35.003;10
+#IL;Northern District
+Rosh Pinna;32.969;35.542;33
+#IL;Tel Aviv
+Herzliya Pituah;32.174;34.803;100
+#IN;Andhra Pradesh
+Pippara;16.717;81.550;86
+#IN;Assam
+Pipalibari;26.377;91.336;45
+#IN;Chhattisgarh
+Pithora;21.250;82.517;84
+Piriāpāra;22.971;82.700;50
+Piparia;22.002;81.326;49
+#IN;Delhi
+Pitampura;28.690;77.131;20
+#IN;Goa
+Pilerne;15.534;73.795;58
+#IN;Gujarat
+Pipodara;21.361;72.960;78
+Pipāvāv Bandar;20.973;71.558;19
+#IN;Haryana
+Pingawān;27.896;77.102;126
+HMT Pinjore;30.785;76.909;39
+#IN;Kerala
+Pilikōdu;12.192;75.164;97
+#IN;Ladakh
+Pituk;34.139;77.536;40
+#IN;Madhya Pradesh
+Pīplya Kumar;22.768;75.912;107
+Pipalrawān;23.163;76.470;97
+Pīpla;21.591;78.735;86
+Piploda;23.607;74.942;83
+Piploda;23.350;75.433;77
+Pipri;22.063;75.401;68
+Pindrai;22.521;80.038;48
+Pīparwāni;21.660;79.570;27
+#IN;Maharashtra
+Pirangut;18.508;73.689;142
+Gond Pīpri;19.715;79.686;85
+Pimpalgaon;20.413;78.128;83
+Pimpalgaon;20.145;74.241;57
+Shivani Pisa;20.096;76.453;20
+Pimpalkhuta;20.015;76.500;11
+#IN;Odisha
+Pittal;19.532;84.730;45
+#IN;Rajasthan
+Pirāwa;24.155;76.027;128
+#IN;Tamil Nadu
+Mukāsi Pidāriyūr;11.196;77.603;141
+Pillānallūr;11.432;78.133;112
+#IN;Uttarakhand
+Pīpalkoti;30.426;79.431;20
+#IR;Chaharmahal and Bakhtiari
+Pīr Balūţ;32.412;50.708;19
+#IR;Gilan Province
+Pīr Bāzār;37.343;49.548;54
+Rūd Pīsh;37.233;49.388;21
+Pīshkenār;37.139;49.713;9
+Pīsheh Var;37.323;49.689;7
+#IR;Golestan
+Pīshkamar;37.530;55.593;58
+Kesr Pīshkamar;37.520;55.622;8
+#IR;Hamadan Province
+Pīrūz;34.135;49.046;8
+#IR;Isfahan
+Pīr Bakrān;32.468;51.560;135
+Kham Pīch;33.302;50.445;14
+#IR;Kerman
+Deh Pīsh-e Soflá;28.558;57.764;17
+#IR;Khuzestan
+Posht-e Pīān;31.966;49.776;23
+#IR;Qazvin Province
+Pīr Yūsefīān;36.159;50.025;41
+#IR;Sistan and Baluchestan
+Pīr Sohrāb;25.734;60.877;11
+#IR;West Azerbaijan
+Pīr Kandī;38.715;45.104;12
+#IR;Zanjan
+Pīr Saqqā;36.332;49.015;19
+Mollā Pīrī;36.392;48.040;9
+#IT;Abruzzo
+Pineto;42.609;14.066;51
+Pizzoli;42.436;13.299;34
+Pianella;42.399;14.048;29
+Pianura Vomano;42.630;13.915;15
+Pianola;42.323;13.404;12
+Poggio Picenze;42.321;13.540;10
+Pianacce;42.556;14.088;8
+Piazzano-Piana la Fara;42.128;14.411;7
+Piane d'Archi-Quadroni;42.103;14.370;7
+Roio Piano;42.328;13.357;7
+Picciano;42.475;13.990;6
+Piano d'Accio;42.684;13.758;6
+Pizzoferrato;41.922;14.236;4
+Pietranico;42.276;13.911;3
+Pietracamela;42.523;13.554;2
+Pietraferrazzana;41.969;14.375;2
+#IT;Aosta Valley
+Saint-Pierre;45.712;7.227;28
+#IT;Apulia
+San Pietro Vernotico;40.489;17.998;137
+San Pietro in Lama;40.307;18.128;36
+Pietramontecorvino;41.542;15.129;26
+Pisignano;40.305;18.272;10
+San Pietro In Bevagna;40.309;17.678;7
+San Pietro Piturno;40.867;17.085;7
+San Pietro;41.060;16.919;6
+#IT;Basilicate
+Pisticci;40.390;16.559;60
+Pignola;40.574;15.783;36
+Picerno;40.640;15.642;33
+Pietragalla;40.746;15.874;24
+Pietrapertosa;40.517;16.062;10
+Pisticci Scalo;40.421;16.549;5
+#IT;Calabria
+Pizzo;38.753;16.187;79
+San Pietro a Maida;38.847;16.341;40
+Pianopoli;38.952;16.389;22
+Piscopio;38.664;16.111;21
+Spezzano Piccolo;39.290;16.342;20
+San Pietro Apostolo;39.004;16.468;15
+Pietrafitta;39.261;16.339;14
+San Pietro in Guarano;39.342;16.313;14
+Piane Crati;39.235;16.323;12
+Pizzoni;38.623;16.249;12
+Piragineti;39.610;16.574;10
+Piano D'Agazio;38.915;16.755;8
+San Pietro di Caridà;38.524;16.135;6
+Pianetti;39.430;16.193;6
+Arzona-Pizzinni;38.625;16.047;6
+Calalunga-Pietragrande;38.739;16.549;5
+Guardia Piemontese;39.466;16.000;4
+Pietrapaola;39.487;16.816;3
+San Pietro in Amantea;39.137;16.112;2
+#IT;Campania
+San Pietro a Patierno;40.886;14.290;173
+Piano di Sorrento;40.628;14.417;123
+Piedimonte Matese;41.351;14.368;112
+Giffoni Valle Piana;40.718;14.942;110
+Pimonte;40.674;14.510;59
+Pignataro Maggiore;41.190;14.170;58
+Piazza del Galdo-Sant'Angelo;40.774;14.717;57
+Piazzola;40.873;14.500;48
+Piano;40.821;14.760;47
+Piazza-Tralia-Pendolo;40.674;14.505;44
+Piazza Roma;40.704;14.543;42
+Pietramelara;41.271;14.187;39
+Sant'Andrea-Pizzone-Ciamprisco;41.150;14.033;38
+San Pietro;40.824;14.785;29
+San Cipriano Picentino;40.720;14.872;25
+Passo di Mirabella-Pianopantano;41.055;15.016;23
+Pietravairano;41.325;14.166;22
+San Mango Piemonte;40.700;14.839;20
+San Giovanni A Piro;40.051;15.446;19
+Piedimonte;41.189;13.899;16
+Caselle in Pittari;40.173;15.543;16
+Pietrelcina;41.199;14.844;16
+Piegolelle-San Bartolomeo;40.686;14.823;15
+Piazza di Pandola;40.807;14.772;15
+Piana di Monte Verna;41.167;14.334;14
+Piaggine;40.345;15.378;13
+Pietre;40.700;14.620;12
+Piazzolla;40.890;14.516;12
+San Pietro al Tanagro;40.455;15.487;11
+Pietradefusi;41.043;14.884;11
+San Pietro Infine;41.446;13.960;8
+Pietrastornina;40.995;14.718;8
+Pisciotta;40.109;15.235;8
+Piani;40.819;15.229;6
+San Pietro;40.910;14.165;6
+Pizzolano;40.783;14.782;6
+Pietraroja;41.348;14.550;3
+#IT;Emilia-Romagna
+Castel San Pietro Terme;44.399;11.585;111
+Pianoro;44.389;11.343;83
+San Pietro in Casale;44.701;11.405;80
+Bagnolo in Piano;44.764;10.674;77
+Pieve di Cento;44.713;11.309;63
+San Giorgio di Piano;44.647;11.374;58
+Carpaneto Piacentino;44.914;9.787;48
+Pinarella;44.242;12.371;48
+San Giorgio Piacentino;44.952;9.738;44
+Castelvetro Piacentino;45.102;9.990;43
+Piumazzo;44.546;11.067;39
+San Piero in Bagno;43.858;11.977;32
+Piangipane;44.422;12.091;24
+Pizzano;44.355;11.415;22
+Vigarano Pieve;44.861;11.509;20
+Pianello Val Tidone;44.947;9.405;19
+San Pietro Capofiume;44.650;11.648;17
+San Pietro In Vincoli;44.301;12.146;16
+Pisignano;44.238;12.268;12
+Pilastro;44.683;10.289;11
+Pietracuta;43.954;12.371;10
+Santa Maria del Piano;44.655;10.316;10
+Pian di Venola;44.333;11.188;10
+Pievepelago;44.205;10.617;9
+San Pietro;44.773;11.045;9
+Pittolo;45.014;9.664;8
+Pioppe di Salvaro;44.310;11.162;8
+Pilastri;44.947;11.288;7
+Pieve Saliceto;44.897;10.602;7
+Pieveottoville;45.013;10.155;7
+Pilastrello;44.732;10.374;7
+Martiri di Pizzocalvo;44.450;11.398;6
+Ziano Piacentino;45.000;9.395;6
+Santa Maria in Pietrafitta;43.928;12.721;6
+San Pietro in Trento;44.317;12.082;5
+Piano del Voglio;44.168;11.215;5
+Piozzano;44.925;9.496;3
+San Pietro in Cerro;45.021;9.950;3
+#IT;Friuli Venezia Giulia
+Roveredo in Piano;46.008;12.619;53
+Pieris;45.812;13.449;31
+San Pier d'Isonzo;45.845;13.468;16
+San Pietro al Natisone;46.114;13.483;14
+Grado-Pineta;45.681;13.430;7
+Pinzano al Tagliamento;46.182;12.944;4
+Pieria-Prato Carnico;46.520;12.803;3
+#IT;Lazio
+Pinciano;41.912;12.479;194
+Ponte Galeria-La Pisana;41.846;12.339;43
+Piglio;41.830;13.133;34
+Lido dei Pini;41.537;12.590;31
+Pigna;41.896;12.485;26
+Piedimonte San Germano;41.498;13.750;25
+Piansano;42.524;11.830;18
+Piedimonte San Germano Alta;41.504;13.749;17
+Cerquotti-Madonna del Piano;41.642;13.213;11
+Colle del Pino;41.742;12.496;10
+Piani Poggio Fidoni;42.393;12.795;9
+Borgo Piave;41.482;12.863;9
+Pichini;42.002;12.683;8
+Pisoniano;41.908;12.958;8
+Antica Colle Piscioso;41.662;13.482;7
+Sedici Pini-La Macchiozza;41.650;12.486;7
+Madonna del Piano;41.517;13.404;7
+Pico;41.450;13.559;7
+Borgo San Pietro;42.495;12.882;6
+Pignataro Interamna;41.439;13.786;6
+Pitocco;41.775;13.317;5
+Castel San Pietro Romano;41.846;12.895;4
+Picinisco;41.646;13.868;3
+#IT;Liguria
+Pietra Ligure;44.149;8.282;85
+Piano di Follo;44.164;9.862;28
+Pieve Ligure;44.375;9.094;25
+Piana Battolla;44.193;9.853;13
+Borgo Fornari-Pieve;44.589;8.937;12
+Pitelli;44.095;9.885;10
+Piano di Valeriano-Bottagna;44.152;9.874;9
+Pieve di Teco;44.047;7.916;9
+Piana Crixia;44.485;8.308;8
+Pigna;43.932;7.661;8
+Pian Rosso-Costa;43.992;8.120;7
+Diano San Pietro;43.930;8.072;6
+Pieve di Zignago;44.278;9.746;5
+Piano;44.317;8.166;4
+Pietrabruna;43.889;7.903;4
+Piccarello;44.484;8.966;3
+Pignone;44.178;9.723;3
+San Pietro d'Olba;44.488;8.590;2
+Montegrosso Pian Latte;44.066;7.816;1
+#IT;Lombardy
+Piazza;45.587;10.155;135
+Pieve Emanuele;45.351;9.203;117
+Ponte San Pietro;45.706;9.591;113
+Piazza;45.509;10.424;84
+Colico Piano;46.132;9.377;72
+Cadorago-Caslino al Piano;45.727;9.038;61
+Pisogne;45.808;10.110;52
+Cividate al Piano;45.555;9.830;50
+Piamborno;45.920;10.225;47
+Pizzighettone;45.187;9.788;42
+Pian Camuno;45.842;10.142;35
+Piazza Caduti;45.705;9.503;35
+Piadena;45.129;10.371;34
+Pianengo;45.402;9.695;25
+Pieve Porto Morone;45.110;9.440;22
+Piuro;46.330;9.421;19
+Pieve del Cairo;45.049;8.803;18
+Gironico al Piano;45.801;9.003;18
+Cuasso al Piano;45.895;8.880;17
+Gadesco-Pieve Delmona;45.158;10.116;16
+Piangaiano;45.789;9.995;16
+Pianico;45.810;10.043;14
+Pieve San Giacomo;45.132;10.188;14
+Pinarolo Po;45.070;9.167;14
+Pievedizio;45.461;10.088;12
+Piantedo;46.137;9.428;12
+Piazza Brembana;45.948;9.673;12
+Palazzo Pignano;45.390;9.570;12
+Poggiridenti Piano;46.170;9.927;11
+Pieve Fissiraga;45.263;9.458;11
+Piario;45.896;9.927;11
+Pieranica;45.426;9.610;11
+Pianello del Lario;46.103;9.277;10
+Piateda Centro;46.160;9.935;10
+Torre de' Picenardi;45.143;10.288;10
+Ono San Pietro;46.017;10.328;10
+Cascine San Pietro;45.506;9.532;9
+Corticelle Pieve;45.424;10.120;9
+Pieve d'Olmi;45.090;10.124;9
+San Pietro;46.258;9.385;9
+Pieve di Coriano;45.034;11.108;9
+Pieve Albignola;45.113;8.960;8
+Piubega;45.227;10.532;8
+Pilzone;45.674;10.081;8
+Pietole;45.114;10.818;7
+San Pietro;45.381;9.098;7
+Silvano Pietra;45.039;8.946;6
+San Martino Pizzolano;45.164;9.621;6
+Torricella del Pizzo;45.020;10.295;6
+Pizzale;45.039;9.050;6
+Piussogno;46.152;9.507;5
+Pieve Vecchia;45.566;10.547;5
+Piano;45.964;8.753;5
+Piazzatorre;45.993;9.689;4
+Pieve;45.773;10.759;3
+Pietra de' Giorgi;45.021;9.230;3
+Cappella de' Picenardi;45.159;10.230;3
+Pigra;45.957;9.126;3
+Pino sulla Sponda del Lago Maggiore;46.101;8.739;2
+Piazzolo;45.980;9.671;1
+Pianazzo;46.428;9.344;1
+#IT;Molise
+Sant'Elia a Pianisi;41.620;14.875;16
+Pietracatella;41.581;14.873;13
+San Pietro in Valle;41.604;14.482;7
+Pietrabbondante;41.745;14.385;5
+San Pietro Avellana;41.789;14.183;5
+Pizzone;41.673;14.037;3
+Pietracupa;41.683;14.519;2
+#IT;Piedmont
+Pianezza;45.104;7.550;132
+Pino Torinese;45.040;7.777;69
+Pista;44.905;8.619;43
+Pietra Alta;45.115;7.706;36
+Piobesi Torinese;44.767;7.617;35
+Villafranca Piemonte;44.788;7.508;32
+Piobesi Torinese;44.933;7.610;32
+Torrazza Piemonte;45.215;7.977;27
+Piscina;44.919;7.425;27
+Bagnolo Piemonte;44.760;7.314;27
+Borgo Pilonetto;45.040;7.680;27
+Piasco;44.561;7.444;25
+Caramagna Piemonte;44.782;7.739;25
+Pinasca-Dubbione;44.943;7.229;21
+Madonna del Pilone;45.070;7.738;21
+Piana San Raffaele;45.153;7.850;20
+Pieve Vergonte;46.013;8.261;19
+Castagnole Piemonte;44.898;7.566;18
+Piazza;44.386;7.832;15
+San Secondo di Pinerolo;44.866;7.298;14
+San Pietro Val Lemina;44.907;7.311;12
+Piedimulera;46.024;8.259;12
+Pianfei;44.372;7.711;12
+Piano-Molini d'Isola;44.832;8.181;11
+Virle Piemonte;44.864;7.570;11
+Piobesi d'Alba;44.734;7.979;11
+Limone Piemonte;44.201;7.579;11
+Piverone;45.446;8.007;9
+San Pietro;45.005;7.765;9
+Pietra Marazzi;44.943;8.669;8
+San Pietro Mosezzo;45.455;8.544;8
+Piovera;44.958;8.736;8
+Inverso Pinasca;44.946;7.218;7
+Pisano;45.796;8.515;7
+Piozzo;44.514;7.893;5
+Piovà Massaia;45.055;8.050;4
+Piatto;45.590;8.135;4
+Piea;45.027;8.071;3
+Odalengo Piccolo;45.072;8.206;3
+Berzano di San Pietro;45.094;7.954;3
+Pino d'Asti;45.057;7.986;2
+Piedicavallo;45.690;7.955;1
+Piode;45.771;8.053;1
+Pietraporzio;44.344;7.034;1
+Salza di Pinerolo;44.940;7.052;1
+Pila;45.770;8.081;1
+#IT;Sardinia
+Settimo San Pietro;39.291;9.186;64
+Poggio dei Pini;39.147;8.971;24
+Villa San Pietro;39.036;8.997;18
+Baratili San Pietro;39.992;8.556;13
+Pimentel;39.487;9.065;11
+Piscinas;39.074;8.666;8
+Pittulongu;40.948;9.570;7
+#IT;Sicily
+San Pietro Clarenza;37.569;15.023;69
+Pietraperzia;37.419;14.137;68
+Piana degli Albanesi;37.994;13.285;57
+Piedimonte Etneo;37.807;15.175;34
+Pioppo;38.050;13.233;27
+Piano dei Geli;38.099;13.275;24
+Piano Maglio-Blandino;38.058;13.309;21
+San Piero Patti;38.052;14.968;21
+Villaggio del Pino-Le Ginestre;37.583;15.004;20
+San Pier Niceto;38.160;15.350;17
+Belvedere-Piano Tavola;37.530;14.988;16
+Pianoconte;38.474;14.929;11
+Fasanò-Ss.Trinità-Pianello;37.776;14.098;10
+Pizzolungo;38.061;12.565;8
+Piano Pantaleo;38.043;13.435;7
+San Pier Marina;38.200;15.326;6
+Mili San Pietro;38.126;15.489;6
+Piana Calzata;38.004;13.902;5
+Piraino;38.161;14.861;3
+#IT;The Marches
+Piattoni-Villa Sant'Antonio;42.866;13.711;77
+Porto Potenza Picena;43.358;13.697;76
+Villa Pigna;42.833;13.634;51
+Potenza Picena;43.366;13.622;43
+Pietra la Croce;43.602;13.539;38
+Pinocchio di Ancona;43.590;13.494;34
+Acquaviva Picena;42.940;13.822;25
+Piediripa;43.278;13.487;24
+Pianello Vallesina;43.488;13.162;22
+Monte San Pietrangeli;43.190;13.577;18
+Piobbico;43.588;12.510;17
+Piandimeleto;43.723;12.409;16
+Piane di Montegiorgio;43.116;13.567;16
+Piane;43.097;13.495;15
+Piane di Morro;42.823;13.653;13
+Loro Piceno;43.164;13.412;13
+Camerata Picena;43.578;13.352;10
+Pianello;43.626;13.131;10
+Pieve Torina;43.043;13.048;10
+Pioraco;43.181;12.977;9
+Piano di Frassineta;43.451;12.847;8
+Piane;43.581;13.341;7
+Pianello;43.490;13.157;7
+Pintura;43.305;13.581;7
+Piagge;43.734;12.969;6
+Piagge;42.838;13.576;6
+Pievebovigliana;43.063;13.084;6
+Isola del Piano;43.738;12.784;4
+Belmonte Piceno;43.092;13.539;3
+Pie' del Sasso;42.994;12.999;1
+Pie' del Colle;43.030;13.175;0
+#IT;Trentino-Alto Adige
+Baselga di Pinè;46.133;11.246;30
+Pinzolo;46.160;10.764;19
+Pineta;46.440;11.347;17
+Pieve di Bono;45.942;10.640;14
+Miola di Pinè;46.127;11.248;10
+Pietramurata;46.020;10.943;10
+Pilcante;45.771;11.001;6
+San Pietro;46.641;11.683;6
+Pieve Tesino;46.068;11.611;5
+Pieve di Ledro;45.888;10.731;4
+Piazza;45.877;11.158;3
+#IT;Tuscany
+Pieve a Nievole;43.881;10.800;87
+Pitigliano;43.450;11.933;41
+Marina di Pisa;43.673;10.273;40
+Castel del Piano;42.892;11.539;35
+Piano di Coreglia-Ghivizzano;44.033;10.517;34
+Piancastagnaio;42.851;11.690;32
+Pitigliano;42.636;11.675;30
+San Piero a Sieve;43.963;11.324;30
+Piano di Mommio;43.910;10.274;25
+Pian di Scò;43.642;11.545;24
+Pieve Santo Stefano;43.671;12.041;22
+Piano di Conca;43.894;10.295;20
+San Pierino;43.714;10.814;19
+Pieve Fosciana;44.131;10.410;18
+Pieve al Toppo;43.408;11.797;16
+San Marcello Pistoiese;44.056;10.794;16
+Sambuca Pistoiese;44.104;11.000;16
+San Pietro Belvedere;43.570;10.666;15
+Molino del Piano;43.811;11.400;14
+Pienza;43.079;11.677;12
+Pian di Mugnone;43.818;11.296;12
+Badia al Pino;43.404;11.772;11
+Piazza al Serchio-San Michele;44.185;10.297;11
+Pietrapiana;43.696;11.530;8
+Arpiola-Pianfurcano;44.323;9.908;8
+Piazze;42.908;11.917;7
+Pian di San Bartolo-Trespiano;43.834;11.289;6
+San Piero in Campo;42.752;10.212;6
+Pianella;43.354;11.416;6
+Orciano Pisano;43.494;10.512;4
+Serravalle Pistoiese;43.906;10.833;3
+Piteglio;44.028;10.766;2
+La Pieve-Molino;43.737;11.620;2
+#IT;Umbria
+Città della Pieve;42.959;12.007;34
+Pila;43.053;12.329;18
+Pistrino;43.510;12.152;16
+Ponterio-Pian di Porto;42.808;12.410;15
+Pietralunga;43.436;12.429;13
+Pierantonio;43.264;12.389;9
+Piccione;43.181;12.510;9
+Pianlungo;42.782;12.036;8
+Pianello;43.142;12.539;8
+Pietrafitta;42.991;12.213;8
+San Pietro;43.119;12.279;8
+Piegaro;42.966;12.084;8
+Piosina;43.489;12.200;6
+Corciano-Pigge;42.850;12.750;5
+#IT;Veneto
+Piove di Sacco-Piovega;45.297;12.037;133
+Pieve di Soligo;45.898;12.171;95
+Santa Lucia di Piave;45.862;12.294;86
+Piovene Rocchette;45.756;11.433;81
+Musile di Piave;45.621;12.542;77
+Mareno di Piave;45.846;12.337;74
+Pianiga;45.457;12.008;62
+Sant'Angelo di Piove di Sacco;45.317;12.009;61
+San Pietro in Cariano;45.518;10.886;61
+Noventa di Piave;45.660;12.533;52
+San Pietro di Feletto;45.914;12.251;49
+Piombino Dese;45.610;11.994;49
+Strà-Montanara-Pieve;45.424;11.157;45
+Piazzola sul Brenta;45.538;11.784;44
+Maserada sul Piave;45.752;12.318;42
+Fossalta di Piave;45.645;12.509;38
+Ponte di Piave;45.719;12.462;35
+Pieve di Cadore;46.425;12.364;33
+Pieve;45.539;11.829;33
+San Polo di Piave;45.790;12.393;29
+San Pietro in Gu;45.609;11.674;29
+San Pietro;45.442;11.130;27
+Pionca;45.466;11.962;25
+Falzè di Piave;45.868;12.179;22
+Alano di Piave;45.907;11.908;15
+Boara Pisani;45.108;11.783;14
+Piavon;45.764;12.527;13
+San Pietro di Morubio;45.242;11.227;13
+Abbazia Pisani;45.613;11.854;12
+San Pietro Viminario;45.245;11.820;12
+Pie' Falcade;46.357;11.872;11
+San Pietro in Volta;45.315;12.315;11
+San Michele di Piave;45.797;12.346;11
+Zenson di Piave;45.680;12.489;11
+San Pietro Mussolino;45.584;11.259;10
+Piacenza d'Adige;45.127;11.543;10
+Pizzoletta;45.328;10.833;9
+Pincara;45.001;11.621;9
+San Pietro di Cadore;46.572;12.587;9
+Campo di Pietra;45.704;12.537;7
+Pisana;45.171;11.754;6
+Pianezze;45.741;11.627;6
+Prisco-Sandrin Piccolo;45.487;11.859;6
+Pianezze del Lago;45.492;11.472;5
+San Pietro Valdastico;45.887;11.362;5
+Pieve d'Alpago;46.167;12.353;3
+Piazza;45.216;11.142;2
+Rocca Pietore;46.434;11.977;2
+#JP;Hokkaido
+Pippu;43.869;142.474;38
+#LC;Vieux-Fort
+Pierrot;13.771;-60.944;15
+#LS;Leribe
+Pitseng;-29.007;28.213;65
+#LT;Vilnius
+Pilaitė;54.700;25.184;203
+#LV;Bauska Municipality
+Pilsrundāle;56.425;23.987;9
+#LV;Mārupe
+Piņķi;56.942;23.914;30
+#LV;Ventspils Municipality
+Piltene;57.224;21.674;8
+#MD;Orhei
+Piatra;47.363;28.896;14
+#MK;Tetovo
+Pirok;41.911;20.911;38
+#MK;Valandovo
+Pirava;41.320;22.530;16
+#MM;Sagaing Region
+Pi Naung Sut;27.109;96.409;10
+#MM;Yangon
+Pi La Khat;16.462;96.265;41
+Pi La Khat;16.642;96.378;14
+#MP;Saipan
+Chalan Piao village;15.141;145.700;13
+#MQ;Martinique
+Rivière-Pilote;14.487;-60.903;134
+Saint-Pierre;14.743;-61.175;41
+#MT;Eastern
+Pietà;35.893;14.494;49
+#MU;Pamplemousses
+Pointe aux Piments;-20.065;57.523;76
+Belle Vue Pilot;-20.055;57.584;45
+#MU;Rivière du Rempart
+Piton;-20.090;57.630;59
+#MX;Aguascalientes
+Pilotos;22.037;-101.959;13
+Crucero las Pilas;21.828;-102.760;10
+Pino Suárez;22.166;-102.103;6
+#MX;Campeche
+Pich;19.486;-90.118;18
+San Pablo Pixtún;19.134;-90.732;15
+Pital Nuevo;18.599;-91.032;7
+Pixoyal;18.934;-90.599;6
+#MX;Chiapas
+Pichucalco;17.510;-93.116;142
+Tres Picos;15.882;-93.529;44
+José María Pino Suárez;16.506;-93.739;21
+La Pimienta;17.141;-92.762;18
+Zamora Pico de Oro;16.332;-90.766;17
+La Independencia (Las Pilas);16.677;-93.249;12
+Piedra Labrada;15.682;-92.306;11
+Los Pinos;16.921;-92.109;11
+Santiago el Pinar;16.941;-92.715;11
+El Pinar;16.758;-92.606;9
+San Antonio Tres Picos;17.324;-92.861;9
+Nuevo San Miguel Mitontic (Punta de Piedad);16.800;-92.947;9
+Las Pimientas;16.950;-93.458;7
+Pilalchén;16.841;-92.685;7
+San Antonio la Pinada;15.616;-92.322;7
+La Piedad;16.502;-92.146;7
+El Pinabeto;17.207;-92.959;7
+Insurgente Picoté;17.060;-92.383;7
+El Porvenir Tres Picos;17.340;-92.868;6
+El Pinal;15.219;-92.187;6
+Palenque de los Pinos;16.484;-93.104;5
+El Pino;15.455;-92.165;5
+Las Pilas;15.456;-92.258;5
+Cruz Pilar;16.908;-92.449;5
+Piedra Parada;16.828;-93.437;5
+#MX;Chihuahua
+La Pinta;29.231;-107.671;7
+#MX;Coahuila
+Santa Ana del Pilar;25.709;-103.309;13
+La Pinta;25.903;-103.264;12
+Centro de Readaptación Social Piedras Negras;28.773;-100.603;8
+#MX;Colima
+Piscila;19.159;-103.702;14
+#MX;Durango
+José María Pino Suárez;23.877;-104.491;20
+Picardías;25.324;-103.486;12
+Pilar de Zaragoza;23.924;-104.605;8
+El Pilar;25.727;-103.363;7
+Las Piedras;25.502;-103.580;6
+José María Pino Suárez (Providencia);24.389;-104.071;6
+#MX;Guanajuato
+Corral de Piedras de Arriba;20.977;-100.594;20
+Picacho;20.711;-100.636;13
+Paso de Pirules;20.950;-101.300;12
+Piedras Negras;20.430;-101.391;12
+Estación la Piedad;20.367;-101.998;11
+Piedras de Lumbre;20.251;-100.600;11
+Piñícuaro;20.047;-101.241;10
+San José de las Pilas;20.652;-101.045;10
+Piedra Larga;20.260;-100.334;8
+El Picacho;21.073;-100.189;7
+Las Pilas de Puruagua;20.036;-100.432;5
+El Pinito;20.999;-100.397;5
+#MX;Guerrero
+Pilcaya;18.747;-99.675;53
+Cutzamala de Pinzón;18.466;-100.579;49
+El Pitahayo;16.532;-98.527;16
+Cerro de Piedra;16.775;-99.629;15
+Piedra Imán;17.077;-99.783;10
+Plan de Pierna;16.774;-98.201;9
+Pineda;18.289;-100.856;9
+Corral de Piedra;17.662;-99.945;8
+Pie de la Cuesta;17.474;-100.370;8
+Piedra Blanca;16.908;-99.501;6
+La Pintada;17.347;-100.167;6
+Pico del Monte;16.610;-99.121;6
+Piedra Ancha;16.587;-98.361;6
+#MX;Hidalgo
+Pisaflores;21.195;-99.006;21
+El Pintor;21.159;-98.413;15
+Pino Suárez;20.247;-99.421;11
+José María Pino Suárez;20.247;-99.421;11
+Las Piedras;21.359;-98.501;10
+Piedra Hincada;21.273;-98.557;9
+San José Piedra Gorda;19.804;-99.361;8
+El Pinalito;21.023;-99.164;7
+Pilchiatipa;21.034;-98.470;7
+Pilcuatla;20.951;-98.550;6
+#MX;Jalisco
+Las Pintas de Arriba;20.576;-103.324;228
+Pihuamo;19.250;-103.383;68
+José María Pino Suárez (Nuevo Nahuapa);19.949;-105.328;26
+Piedra Pesada;19.550;-104.477;13
+Pinar de la Venta;20.719;-103.524;8
+Colonia Pinal Villa;19.238;-104.694;7
+Corral de Piedra;21.483;-102.118;6
+Santiago de Pinos;20.806;-104.832;6
+Paso de Piedra;19.977;-102.954;5
+#MX;Michoacán
+San Francisco Pichátaro;19.573;-101.807;50
+Pizándaro;19.109;-102.542;20
+Los Pilares;20.326;-102.373;12
+El Pilar;20.241;-101.402;11
+La Mintzita (Piedra Dura);19.652;-101.278;10
+Pinal Grande;19.101;-101.575;8
+Mata de Pinos;19.573;-100.614;7
+Magallanes (Los Pinos);19.690;-100.509;5
+#MX;Morelos
+Colonia la Pintora;18.721;-99.257;6
+#MX;México
+San Martín de las Pirámides;19.705;-98.835;128
+El Pino;19.351;-98.948;83
+La Puerta del Pilar;19.456;-100.014;29
+Acatzingo (Acatzingo de la Piedra);18.924;-99.589;19
+Santa María Pipioltepec (Pipioltepec);19.241;-100.097;18
+Cerritos del Pilar;19.445;-100.019;12
+Colonia el Pirame;19.241;-99.472;11
+Rincón de los Pirules;19.736;-100.033;10
+Las Pintas;19.897;-98.887;10
+Piedras Anchas (Primera del Monte);18.980;-99.782;10
+Los Pilares;20.005;-99.720;10
+Teupan (Piedras Negras);19.939;-99.697;9
+Colonia Luis Donaldo Colosio (Piedra de Alesna);19.431;-99.365;8
+El Picacho (San Antonio el Picacho);19.018;-99.470;8
+Piedras Blancas (Piedras Blancas Centro);19.526;-99.935;8
+Puente de Piedra;19.496;-99.306;7
+Piedra Grande;19.351;-99.388;7
+Ampliación los Potros (Tres Piedras);19.734;-99.238;6
+La Piedra;19.453;-100.170;6
+Piedra Parada;18.779;-99.735;6
+Colonia el Pixquay (Colonia el Carmen);19.964;-99.189;5
+Cruz de Piedra;18.940;-99.814;5
+#MX;Nayarit
+Las Pilas;22.034;-105.163;7
+Las Piedras;21.202;-105.092;6
+#MX;Oaxaca
+Pinotepa de Don Luis;16.428;-97.977;57
+Reforma de Pineda;16.401;-94.458;27
+Piedra de Amolar;18.120;-96.451;20
+Piedra Blanca;16.989;-95.013;12
+San José Piedras Negras;15.836;-96.591;11
+Corral de Piedra;18.245;-96.306;11
+San Vicente Piñas;16.785;-98.060;10
+Piedra Grande;16.565;-97.536;10
+San Juan Piñas;17.224;-98.144;9
+Piedra del Sol;15.872;-96.630;9
+Piedra Blanca;16.261;-97.997;8
+Piedra del Tambor;16.659;-97.522;8
+Arroyo de Pita;18.393;-96.362;8
+Pie de la Cuesta;16.621;-98.126;7
+Corral de Piedra;17.752;-97.736;7
+Loma de Piedra;18.097;-96.440;7
+Piedra Virgen;15.948;-96.663;6
+Fortino J. Pinacho;17.990;-96.174;6
+La Soledad Piedra Ancha;18.045;-96.704;6
+Las Pilas;15.796;-96.678;6
+Arroyo de Piedra;17.573;-95.848;6
+Soledad Piedra Larga;16.135;-97.027;5
+San Mateo Piñas;16.000;-96.335;3
+#MX;Puebla
+Piaxtla;18.199;-98.254;13
+Pilcaya (San Juan Pilcaya);18.237;-98.707;10
+Piedras Negras;20.441;-97.762;8
+José María Pino Suárez;18.862;-97.735;6
+Amozoquillo Piletas;18.835;-97.397;6
+Los Pinos;20.225;-97.933;6
+Guadalupe Piletas;18.818;-97.416;5
+#MX;Querétaro
+La Piedad;20.579;-100.255;44
+Pie de Gallo;20.785;-100.494;41
+Pinal de Amoles;21.135;-99.627;20
+Pinto;20.802;-100.412;16
+Pintillo;20.797;-100.417;10
+El Picacho;20.117;-100.112;9
+San Bartolomé del Pino;20.182;-100.074;7
+Valle de los Pinos;20.518;-100.462;6
+Pinalito de la Cruz;21.320;-99.174;5
+#MX;Quintana Roo
+X-pichil;19.695;-88.377;13
+#MX;San Luis Potosí
+La Pila;22.034;-100.868;67
+Suspiro Picacho;22.211;-101.086;15
+Picholco;21.388;-98.853;14
+Ejido la Pitahaya (Santo Domingo);21.606;-100.761;12
+Santa María Picula;21.202;-98.744;10
+El Piñal;21.251;-98.749;8
+La Pimienta;21.528;-99.007;6
+Pinihuan;21.712;-99.569;6
+La Pila;21.869;-99.082;6
+Pilateno;21.332;-98.969;6
+#MX;Sinaloa
+Piaxtla de Abajo;23.833;-106.660;19
+El Pitahayal;25.470;-108.367;12
+Las Piedritas;24.412;-107.367;7
+La Pichihuila;25.540;-108.303;6
+#MX;Sonora
+Pitiquito;30.677;-112.055;54
+Cruz de Piedra;27.953;-110.680;9
+#MX;Tabasco
+Morelos Piedra 3ra. Sección;18.144;-93.220;21
+José María Pino Suárez;18.304;-92.218;10
+Missicab (La Pita);17.833;-91.379;9
+El Pichi;17.917;-91.018;7
+La Pimienta;18.428;-92.889;7
+José María Pino Suárez 1ra. Sección;17.748;-93.651;6
+Medellín y Pigua 1ra. Sección;18.029;-92.913;5
+El Pípila;17.962;-91.599;5
+#MX;Tamaulipas
+Punta de Piedra;24.495;-97.744;7
+#MX;Tlaxcala
+Los Pilares;19.272;-97.947;13
+#MX;Veracruz
+Fraccionamiento Geovillas los Pinos;19.217;-96.226;128
+Piedras Negras;18.769;-96.173;88
+El Pital;20.157;-96.898;23
+Pisaflores;20.609;-97.928;23
+Piedra Pinta;19.994;-97.191;18
+Piedra Parada;19.347;-96.960;15
+Piletas;19.588;-96.979;15
+Los Pinos;18.444;-95.243;13
+Cementeras del Pital;20.177;-96.896;12
+Puente de Piedra;20.607;-97.197;12
+Ejido la Piña (Maromilla);19.029;-96.784;11
+Colonia Piloto;22.339;-98.364;10
+Paso del Pital;20.629;-97.418;9
+Corazón de Jesús (Piña);19.066;-96.824;9
+Pie de la Cuesta;20.609;-98.362;9
+La Piedad;20.673;-97.352;9
+José María Pino Suárez;20.739;-98.393;9
+Rincón Pintor;18.996;-97.059;8
+Corral de Piedra;18.854;-96.760;8
+Pinillo;19.294;-96.938;8
+Piedra de Agua;19.604;-96.963;8
+Poblado Tierra y Libertad (Paso Piedra);21.855;-98.061;8
+Próspero Pineda;18.745;-97.252;7
+Pinoltepec;19.440;-96.754;7
+Piedra Grande;20.780;-98.043;7
+Las Pilas;21.158;-98.404;7
+La Piedrilla;20.098;-97.011;7
+La Pimienta;21.359;-97.615;6
+Pánuco (La Pitahaya) [Nuevo Centro de Población];21.946;-98.137;6
+Pitalillo;18.084;-94.918;6
+Piedra Labrada;21.192;-97.793;6
+Piedras Grandes;19.701;-96.916;6
+Paso Pimienta;19.124;-96.699;6
+Pilpuerta;20.781;-98.119;6
+Piedra Labrada;18.401;-94.773;5
+La Piedra;18.936;-96.015;5
+#MX;Yucatán
+Piste;20.700;-88.589;55
+Pixoy;20.716;-88.263;11
+#MX;Zacatecas
+San Pedro Piedra Gorda;22.450;-102.346;83
+Pinos;22.299;-101.575;56
+Las Pilas;22.840;-102.613;11
+Piedra Gorda;22.509;-102.332;10
+Las Piedras;23.802;-103.063;9
+La Pimienta;22.791;-102.632;8
+Picones;22.754;-102.634;6
+#MY;Kedah
+Bukit Pinang;5.933;100.450;50
+#MY;Perak
+Tanjung Piandang;5.072;100.381;84
+#NA;Karas Region
+Rosh Pinah;-27.966;16.761;65
+#NI;Chinandega Department
+Cinco Pinos;13.230;-86.868;8
+#NL;Friesland
+Pingjum;53.115;5.440;6
+#NL;Overijssel
+Pierik;52.501;6.112;22
+#NL;South Holland
+Piershil;51.793;4.314;14
+#NP;Gandaki Pradesh
+Pisang;28.615;84.147;0
+#NZ;Auckland
+Piha;-36.950;174.467;11
+#NZ;Marlborough
+Picton;-41.291;174.008;48
+#NZ;Otago
+Pine Hill;-45.838;170.520;25
+#NZ;Waikato Region
+Pirongia;-38.000;175.200;14
+Piopio;-38.467;175.017;5
+#NZ;Wellington Region
+Pinehaven;-41.158;175.000;20
+#PA;Chiriquí Province
+Piedra Candela;8.876;-82.778;6
+Quebrada de Piedra;8.095;-81.683;5
+#PA;Coclé
+La Pintada;8.596;-80.447;19
+Piedras Gordas;8.639;-80.511;5
+#PA;Colón
+Puerto Pilón;9.363;-79.793;88
+#PA;Darién
+Puerto Piña;7.583;-78.178;9
+Pinogana;8.117;-77.683;0
+#PA;Herrera Province
+Pitaloza Arriba;7.642;-80.669;2
+#PA;Los Santos Province
+Llano de Piedra;7.666;-80.563;11
+#PA;Ngöbe-Buglé Comarca
+Piedra Roja;8.570;-81.747;0
+Hato Pilón;8.402;-81.868;0
+El Piro;8.212;-81.531;0
+#PA;Panamá Oeste Province
+La Pita;8.815;-79.846;6
+#PA;Veraguas Province
+El Picador;8.380;-81.255;2
+Piedras Gordas;8.526;-80.910;1
+Pilón;7.957;-81.072;0
+#PE;Ancash
+Pilcomayo;-9.047;-77.811;133
+Pira;-9.582;-77.708;5
+#PE;Apurímac Department
+Pichiupata;-13.677;-73.076;6
+Pichirhua;-13.861;-73.074;1
+Pichihua;-14.148;-73.174;0
+#PE;Arequipa
+Pinchollo;-15.615;-71.839;6
+#PE;Cajamarca Department
+Las Pirias;-5.627;-78.853;8
+Pión;-6.162;-78.483;5
+Pimpingos;-6.062;-78.758;0
+#PE;Cuzco Department
+Pichari;-12.500;-73.817;107
+Pisac;-13.422;-71.847;20
+Pillpinto;-13.953;-71.762;6
+Pichigua;-14.681;-71.417;3
+Pitumarca;-13.980;-71.417;0
+Pillcopata;-13.067;-71.167;0
+#PE;Huancavelica
+Pilpichaca;-13.330;-74.977;7
+Pilchaca;-12.401;-75.084;4
+Pichos;-12.236;-74.939;0
+#PE;Huánuco Department
+San Pablo de Pillao;-9.787;-75.999;12
+Pinra;-8.925;-77.015;0
+#PE;Junin
+Pilcomayo;-12.047;-75.249;82
+Picoy;-11.326;-75.689;6
+Bajo Pichanaqui;-10.928;-74.874;0
+#PE;La Libertad
+Pías;-7.872;-77.547;5
+#PE;Lima region
+Asentamiento Humano Nicolas de Pierola;-11.936;-76.706;58
+Pirca;-11.234;-76.656;5
+#PE;Pasco
+San Pedro de Pillao;-10.437;-76.497;0
+#PE;Piura
+Piura La Vieja;-5.152;-80.074;5
+#PE;Puno
+Pilcuyo;-16.110;-69.554;8
+Pizacoma;-16.909;-69.370;0
+#PE;San Martín Department
+Picota;-6.920;-76.331;67
+Pinto Recodo;-6.379;-76.604;11
+Pilluana;-6.777;-76.291;5
+Piscoyacu;-6.980;-76.768;0
+#PE;Tacna
+Piedra Blanca;-17.971;-70.181;6
+#PF;Îles du Vent
+Pirae;-17.530;-149.551;145
+#PH;Autonomous Region in Muslim Mindanao
+Datu Piang;7.028;124.502;82
+Pitogo;5.888;121.312;35
+Pidsandawan;6.932;124.591;25
+Pinaring;7.229;124.311;22
+#PH;Bicol Region
+Pio Duran;13.029;123.445;132
+Pilar;12.923;123.672;86
+Pinit;13.569;123.414;33
+Pili;12.981;123.864;22
+Pili;13.550;123.278;0
+#PH;Cagayan Valley
+Piat;17.791;121.478;60
+Pinoma;16.874;121.707;33
+Pilig;17.343;121.774;23
+#PH;Calabarzon
+Pitogo;13.784;122.090;78
+Pinugay;14.597;121.262;57
+Pinagsibaan;13.835;121.321;27
+#PH;Caraga
+Del Pilar;9.152;125.585;25
+Pilar;9.865;126.099;24
+#PH;Central Luzon
+Pias;15.345;121.075;38
+Del Pilar;15.696;121.086;35
+Pinambaran;15.202;120.978;34
+Piñahan;15.627;121.062;30
+Pias;15.017;120.562;29
+#PH;Central Visayas
+Pinayagan Norte;9.933;123.950;45
+Pinokawan;10.341;123.294;45
+Pilar;9.829;124.327;28
+Pitogo;10.121;124.553;24
+Pilar;10.806;124.566;0
+#PH;Cordillera
+Pidigan;17.570;120.590;27
+Pinukpuk;17.617;121.400;0
+Pilar;17.416;120.595;0
+#PH;Davao Region
+Del Pilar;7.563;125.827;41
+#PH;Eastern Visayas
+Piña;12.191;124.401;31
+Pinamopoan;11.315;124.574;28
+Pintuyan;9.944;125.249;0
+#PH;Ilocos
+Pindangan Centro;15.861;120.551;41
+Puro Pinget;17.680;120.359;40
+Piddig;18.166;120.718;35
+Pinili;17.952;120.528;23
+Gregorio del Pilar;17.130;120.612;0
+#PH;Mimaropa
+Pinagsabangan;13.266;121.268;46
+Pili;13.066;121.520;34
+Pitogo;12.507;121.090;26
+#PH;Northern Mindanao
+Pines;8.452;123.808;30
+Poona-Piagapo;8.083;124.117;0
+#PH;Soccsksargen
+Pikit;7.054;124.672;150
+Pigcawayan;7.277;124.426;114
+Pimbalayan;6.869;124.672;21
+#PH;Western Visayas
+Pilar;11.487;122.996;100
+Pili;11.120;123.015;27
+Piape I;10.729;121.972;25
+Piña;10.640;122.638;21
+#PH;Zamboanga Peninsula
+Pitogo;7.455;123.311;60
+#PK;Punjab
+Chak Pindi;32.597;73.973;50
+#PK;Sindh
+Pithoro;25.511;69.378;64
+#PL;Greater Poland
+Piaski;51.885;17.073;32
+Rzgów Pierwszy;52.151;18.050;6
+#PL;Kujawsko-Pomorskie
+Piotrków Kujawski;52.551;18.499;50
+#PL;Lesser Poland
+Piwniczna-Zdrój;49.441;20.714;58
+Piekielnik;49.477;19.768;23
+Piekary;50.025;19.796;12
+Pieniążkowice;49.498;19.880;9
+Piła Kościelecka;50.132;19.463;6
+Pierzchów;49.935;20.281;6
+#PL;Lower Silesia
+Pieszyce;50.713;16.582;94
+Piława Górna;50.684;16.744;67
+Piechowice;50.850;15.599;65
+Pieńsk;51.249;15.047;58
+Pilczyce;51.137;16.958;56
+Lipa Piotrowska;51.174;16.994;42
+Widawa-Lipa Piotrowska-Polanowice;51.171;17.022;40
+Pisarzowice;51.145;15.231;16
+Pielgrzymka;51.116;15.814;9
+Pilchowice;50.979;15.638;7
+Pietrzykowice;51.055;16.880;5
+#PL;Lublin
+Piszczac;51.981;23.377;31
+Piaski;51.139;22.849;26
+Godziszów Pierwszy;50.758;22.484;11
+Rudnik Pierwszy;50.962;22.439;8
+#PL;Mazovia
+Pilawa;51.959;21.531;43
+Nowe Miasto nad Pilicą;51.618;20.576;39
+Boguty-Pianki;52.717;22.415;17
+Stanisławów Pierwszy;52.375;21.052;12
+#PL;Opole Voivodeship
+Pilszcz;49.999;17.918;8
+#PL;Podlasie
+Piątnica;53.197;22.096;18
+#PL;Pomerania
+Piecki-Migowo;54.357;18.582;272
+Pierwoszyno;54.597;18.500;7
+#PL;Silesia
+Pisarzowice;49.884;19.146;47
+Pietrzykowice;49.696;19.160;43
+Piasek;50.011;18.948;33
+Pilchowice;50.217;18.561;29
+Pielgrzymowice;49.905;18.649;24
+Pietrowice Wielkie;50.085;18.091;22
+Pierściec;49.833;18.814;21
+Pilica;50.468;19.657;20
+Piastowskie;49.823;19.024;18
+Pińczyce;50.537;19.228;10
+#PL;Subcarpathia
+Pilzno;49.979;21.292;45
+Miejsce Piastowe;49.634;21.787;20
+Piskorowice;50.236;22.529;11
+Pielnia;49.538;22.053;10
+Pisarowce;49.559;22.096;8
+Zdziechowice Pierwsze;50.793;22.106;7
+Pielgrzymka;49.616;21.440;7
+#PL;Warmia-Masuria
+Biała Piska;53.612;22.063;40
+Piecki;53.758;21.339;33
+Pieniężno;54.236;20.128;28
+#PL;West Pomerania
+Pilchowo;53.496;14.480;13
+Pieszcz;54.459;16.778;5
+#PL;Łódź Voivodeship
+Piątek;52.069;19.480;21
+Radziechowice Pierwsze;51.069;19.326;6
+#PL;Świętokrzyskie
+Pińczów;50.521;20.526;118
+Piekoszów;50.880;20.464;27
+Kostomłoty Pierwsze;50.923;20.595;16
+Pierzchnica;50.698;20.755;10
+Rzepin Pierwszy;50.983;21.076;6
+#PR;Camuy
+Piedra Gorda;18.430;-66.888;19
+#PR;Las Piedras
+Las Piedras;18.183;-65.866;67
+#PT;Azores
+São Roque do Pico;38.516;-28.308;37
+Cais do Pico;38.525;-28.321;34
+#PT;Beja
+Boavista dos Pinheiros;37.581;-8.664;16
+#PT;Guarda
+Pinhel;40.774;-7.067;0
+#PT;Lisbon
+Venda do Pinheiro;38.924;-9.232;100
+Pero Pinheiro;38.858;-9.324;48
+#PT;Porto
+Pinheiro Manso;41.162;-8.652;69
+#PT;Santarém
+Pinheiro Grande;39.392;-8.434;11
+#PT;Setúbal
+Aldeia de Paio Pires;38.617;-9.083;122
+#PT;Vila Real
+Pinhão;41.191;-7.545;6
+#PY;Cordillera Department
+Piribebuy;-25.465;-57.042;103
+#PY;Itapúa
+Pirapó;-26.858;-55.544;18
+#PY;Paraguarí
+Pirayú;-25.484;-57.236;40
+#RO;Alba County
+Pianu de Sus;45.900;23.483;33
+Pianu de Jos;45.935;23.489;11
+#RO;Arad County
+Pilu;46.567;21.350;19
+#RO;Arges
+Pietroşani;45.183;24.850;59
+Capu Piscului;45.180;24.977;11
+Piatra;45.277;25.154;6
+Pitoi;44.883;25.083;5
+#RO;Bihor County
+Pietroasa;46.583;22.550;34
+Picleu;47.145;22.261;9
+#RO;Bistrița-Năsăud County
+Pinticu;46.940;24.542;9
+Piatra;47.249;24.266;6
+#RO;Brăila County
+Pietroiu;45.321;27.882;6
+#RO;Buzău County
+Pietroasele;45.100;26.567;37
+Pietrosu;45.059;26.758;13
+Pitulicea;44.892;26.662;9
+Colțu Pietrii;45.468;26.281;7
+#RO;Cluj County
+Pintic;47.078;23.795;5
+#RO;Constanța County
+Piatra;44.405;28.561;13
+Pietreni;44.096;28.068;11
+#RO;Călărași County
+Podu Pitarului;44.340;26.379;5
+#RO;Dolj
+Piscu Vechi;43.900;23.167;54
+Pieleştí;44.333;23.950;36
+Piscu Sadovei;43.877;23.937;13
+Piscu Nou;43.924;23.179;12
+#RO;Dâmbovița County
+Pietroşiţa;45.183;25.433;33
+Picior de Munte;44.782;25.390;30
+Pietrari;45.094;25.293;12
+Pitaru;44.591;25.584;11
+Piatra;45.167;25.396;5
+#RO;Galați County
+Piscu;45.500;27.733;50
+#RO;Giurgiu County
+Pietrele;44.063;26.120;15
+Pietrișu;43.725;25.675;11
+#RO;Gorj County
+Piscoiu;44.852;23.754;10
+Bumbești-Pițic;45.129;23.687;10
+Piscuri;44.776;23.393;10
+Pișteștii din Deal;45.032;23.399;9
+Pinoasa;44.908;23.098;6
+#RO;Iași County
+Pietrosu;47.341;26.608;13
+Pietriș;46.885;27.920;8
+Picioru Lupului;47.038;27.578;6
+#RO;Ilfov
+Piteasca;44.493;26.330;14
+Piscu;44.734;26.072;8
+#RO;Neamț County
+Pipirig;47.250;26.067;86
+Piatra Şoimului;46.833;26.433;78
+Pildești;46.997;26.826;38
+#RO;Olt
+Piatra Olt;44.367;24.267;63
+Piatra;44.361;24.296;21
+Pietrișu;44.485;24.347;6
+#RO;Prahova
+Pietroșani;44.840;26.104;25
+Pietriceaua;45.219;25.809;14
+Pisculești;44.829;26.017;7
+Valea Pietrei;45.010;26.220;5
+#RO;Satu Mare County
+Pişcolt;47.583;22.300;32
+Pir;47.467;22.367;17
+Pișcari;47.654;22.732;6
+#RO;Teleorman County
+Piatra;43.817;25.167;37
+Pietroşani;43.714;25.644;34
+#RO;Timiș County
+Pişchia;45.903;21.337;30
+Pietroasa;45.833;22.400;12
+#RO;Vrancea
+Pitulușa;45.768;27.014;7
+Pietroasa;45.865;27.041;6
+Piscu Radului;45.962;26.807;5
+#RO;Vâlcea County
+Pietrari;45.100;24.133;33
+Pietrarii de Sus;45.117;24.093;16
+Pietreni;45.187;24.065;7
+#RS;Central Serbia
+Pirot Centralni Trg;43.156;22.585;0
+#RU;Arkhangelskaya
+Pinega;64.700;43.390;36
+#RU;Irkutsk Oblast
+Pivovarikha;52.271;104.446;26
+#RU;Ivanovo Oblast
+Pistsovo;57.179;40.530;28
+#RU;Kaliningrad Oblast
+Pionerskiy;54.951;20.227;119
+#RU;Karelia
+Pitkyaranta;61.574;31.479;131
+Pindushi;62.915;34.580;51
+#RU;Khanty-Mansia
+Pionerskiy;61.195;62.869;53
+#RU;Kirov Oblast
+Pizhanka;57.461;48.541;39
+Pinyug;60.251;47.784;29
+#RU;Krasnoyarsk Krai
+Pirovskoye;57.630;92.264;32
+#RU;Kuzbass
+Pioner;55.317;85.951;60
+#RU;Mordoviya Republic
+Tatarskaya Pishlya;54.061;44.900;32
+#RU;Moscow Oblast
+Pirogovskiy;55.978;37.734;62
+Pirogovo;55.983;37.733;6
+#RU;Nizhny Novgorod Oblast
+Pil’na;55.554;45.918;68
+Pizhma;57.864;47.117;40
+Malaya Pitsa;55.761;44.189;5
+#RU;Ryazan Oblast
+Pitelino;54.578;41.810;24
+#RU;Saratov Oblast
+Piterka;50.679;47.444;54
+Pinerovka;51.562;43.069;36
+#RU;Tambov Oblast
+Pichayevo;53.234;42.203;35
+#RU;Udmurtiya Republic
+Pirogovo;56.780;53.150;34
+#SC;Anse-aux-Pins
+Anse aux Pins;-4.686;55.522;47
+#SE;Kalmar
+Piperskärr;57.783;16.633;6
+#SI;Municipality of Hoče–Slivnica
+Pivola;46.502;15.621;7
+#SI;Municipality of Medvode
+Zgornje Pirniče;46.143;14.432;13
+Spodnje Pirniče;46.135;14.439;8
+#SI;Municipality of Piran
+Piran;45.528;13.571;42
+#SI;Municipality of Škofljica
+Pijava Gorica;45.951;14.572;8
+#SI;Pivka
+Pivka;45.683;14.196;21
+#ST;São Tomé Island
+Piedade;0.296;6.664;14
+#SZ;Hhohho Region
+Piggs Peak;-25.961;31.247;58
+#TR;Adıyaman Province
+Pınaryayla;37.897;38.459;7
+#TR;Antalya
+Pınarcık;37.003;31.036;7
+#TR;Aydın
+Pirlibey;37.864;28.433;10
+Pınardere;37.865;27.917;6
+#TR;Ağrı
+Leylek Pınar;39.721;43.059;36
+Sütlü Pınar;39.243;42.866;34
+Pınar;39.546;42.763;11
+#TR;Bitlis
+Pınarbaşı;38.491;42.277;31
+Taşlı Pınar Mahallesi;38.410;41.920;12
+#TR;Denizli
+Pınarkent;37.797;29.222;68
+Pınarlar;37.508;29.081;11
+Pınaryazı;37.398;29.363;7
+#TR;Giresun
+Piraziz;40.922;38.125;100
+Piraziz;40.952;38.124;0
+#TR;Iğdır
+Pir Sultan Abdal Mahallesi;39.940;44.055;47
+#TR;Kastamonu
+Pınarbaşı;41.604;33.111;25
+#TR;Kayseri
+Pınarbaşı;38.723;36.393;123
+#TR;Kırklareli
+Pınarhisar;41.627;27.515;112
+#TR;Mardin
+Pınardere;37.472;40.833;40
+Pirinçli;37.464;39.983;24
+#TR;Mersin
+Pınarbaşı;36.703;34.363;110
+#TR;Tunceli
+Pınarlar;38.874;39.473;0
+#TR;Zonguldak Province
+Pınarönü;41.191;31.957;5
+#TR;Şırnak
+Pınarbaşı;37.214;41.889;18
+Pınarönü;37.280;42.335;11
+Pirinçli;37.522;43.036;6
+#TW;Taipei
+Pinglin;24.935;121.710;65
+#TW;Taiwan
+Pizitou;23.486;120.445;50
+Pingtung;22.671;120.488;0
+#UA;Cherkasy
+Pishchane;49.746;31.843;38
+#UA;Chernivtsi
+Pivdennyi Masyv;48.269;25.928;941
+Banyliv-Pidhirnyi;48.083;25.483;40
+Pidvalne;48.133;26.150;7
+#UA;Crimea
+Pionerskoye;44.881;34.202;55
+#UA;Dnipropetrovsk
+Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat;47.840;33.343;68
+Pishchanka;48.612;35.330;42
+#UA;Donetsk
+Pivnichne;48.398;37.909;117
+Pivdenne;48.356;37.926;14
+Pikuzy;47.177;37.818;9
+Piddubne;48.011;36.694;5
+Pikuzy;47.175;37.812;5
+#UA;Ivano-Frankivsk
+Piylo;49.003;24.310;22
+Piadyky;48.562;25.067;0
+Pidhaichyky;48.564;25.175;0
+#UA;Kharkiv
+Pivnichna Saltivka;50.045;36.359;450
+Pivdenne;49.881;36.068;73
+Pisky-Radkivski;49.267;37.607;25
+Pidlyman;49.337;37.605;15
+#UA;Kherson
+Pishchanivka;46.649;32.843;6
+#UA;Kirovohrad
+Pivdennyi;48.658;33.132;54
+Pidhaytsi;48.588;32.251;11
+Pidlisne;48.784;32.252;10
+Pishchanyi Brid;48.285;31.311;0
+#UA;Kyiv City
+Pivdenna Borshchahivka;50.411;30.404;505
+Pivnichni Osokorky;50.393;30.613;395
+Pivnichno-Brovarskyi Masyv;50.463;30.617;376
+#UA;Kyiv Oblast
+Piskivka;50.694;29.622;69
+Piyi;49.875;31.126;10
+#UA;Lviv
+Pidbuzh;49.332;23.251;27
+Pidkamin;49.945;25.318;19
+Pidhirtsi;49.946;24.980;11
+Pidberiztsi;49.807;24.215;0
+#UA;Mykolaiv
+Pidhorodna;48.108;30.889;22
+Pidlisne;47.469;31.739;10
+Pisky;47.348;32.254;10
+Pisky;47.136;31.852;7
+Pischchanyy Brid;47.213;31.408;6
+#UA;Odesa
+Pischchana;48.129;29.731;32
+Pidhirne;46.247;29.042;18
+Pidhirne;46.261;30.021;6
+#UA;Poltava
+Pishchane;49.123;33.397;49
+Pisky;50.373;33.455;22
+Pishchane;49.741;34.153;10
+Pirky;50.266;34.423;7
+Pisky;50.017;33.088;6
+Pidhora;49.135;34.165;5
+#UA;Rivne Oblast
+Pidhaytsi;50.493;25.697;8
+Pidloztsi;50.581;25.363;0
+#UA;Sumy
+Pidlypne;51.198;33.212;40
+Pishchane;50.952;34.070;17
+#UA;Ternopil
+Pidvolochysk;49.531;26.144;78
+Pidhaytsi;49.268;25.128;27
+Pidhorodnye;49.536;25.524;13
+Pidhaytsi;49.975;25.873;5
+#UA;Vinnytsia
+Pishchanka;48.212;28.881;53
+#UA;Volyn
+Pidhaytsi;50.713;25.404;31
+Pishchane;51.508;25.167;14
+Pishcha;51.609;23.822;12
+Pidkormillia;51.804;25.515;8
+Pidtsyria;51.594;24.956;8
+Pidrichchia;51.584;24.798;7
+Pidborochchia;51.763;24.937;6
+#UA;Zakarpattia
+Pidvynohradiv;48.138;22.973;42
+Pidplesha;48.131;23.800;12
+Pidhirne;48.398;23.029;11
+Pidpolozzia;48.745;23.020;8
+Pistrialovo;48.367;22.802;8
+#UA;Zaporizhzhia
+Pisky;46.745;36.797;18
+Pidhirne;47.441;35.354;9
+Piskoshyne;47.138;34.786;5
+#UA;Zhytomyr Oblast
+Pishchiv;50.609;27.316;0
+#US;Alabama
+Pike Road;32.284;-86.103;83
+Pinson;33.689;-86.683;74
+Piedmont;33.925;-85.611;47
+Pine Level;32.584;-86.466;42
+Pine Hill;31.980;-87.588;9
+Pisgah;34.681;-85.848;7
+Pisgah;31.997;-86.118;7
+Pinckard;31.312;-85.553;6
+Pickensville;33.227;-88.266;6
+#US;Alaska
+Pilot Station;61.939;-162.875;6
+#US;Arizona
+Picture Rocks;32.346;-111.246;96
+Pinetop-Lakeside;34.143;-109.960;43
+Pima;32.897;-109.828;25
+Pine;34.384;-111.455;20
+Pirtleville;31.357;-109.564;17
+Pinon;36.101;-110.226;9
+Pimaco Two;31.951;-110.453;7
+#US;Arkansas
+Piney;34.503;-93.126;47
+Piggott;36.383;-90.191;37
+Mountain Pine;34.572;-93.173;8
+#US;California
+Piedmont;37.824;-122.232;114
+Pismo Beach;35.143;-120.641;82
+Piñon Hills;34.433;-117.647;73
+Pollock Pines;38.762;-120.586;69
+Lake of the Pines;39.040;-121.057;39
+Idyllwild-Pine Cove;33.744;-116.726;39
+Pixley;35.969;-119.292;33
+Pine Hills;40.733;-124.152;31
+Pine Mountain Club;34.846;-119.150;23
+Pine Grove;38.413;-120.659;22
+Piru;34.415;-118.794;21
+Lone Pine;36.606;-118.065;20
+Big Pine;37.165;-118.290;18
+Pine Valley;32.821;-116.529;15
+Pioneer;38.432;-120.572;11
+California Pines;41.410;-120.679;5
+#US;Colorado
+The Pinery;39.455;-104.734;105
+Castle Pines North;39.472;-104.895;104
+Castle Pines;39.458;-104.896;36
+Pine Brook Hill;40.050;-105.315;10
+Pierce;40.636;-104.755;9
+#US;Delaware
+Pike Creek Valley;39.736;-75.698;112
+Pike Creek;39.731;-75.704;79
+#US;Florida
+Pine Castle;28.466;-81.369;108
+Pine Ridge;28.938;-82.473;96
+Fort Pierce North;27.474;-80.359;65
+Timber Pines;28.470;-82.603;54
+Pine Island Ridge;26.095;-80.274;52
+Fort Pierce South;27.410;-80.355;51
+Big Pine Key;24.670;-81.354;43
+Pine Manor;26.573;-81.878;34
+Bay Pines;27.814;-82.778;29
+Heritage Pines;28.425;-82.621;21
+Pine Ridge;26.231;-81.796;19
+Pine Island Center;26.614;-82.118;19
+Pierson;29.239;-81.466;18
+Pine Lakes;28.941;-81.430;9
+#US;Georgia
+Pine Mountain;32.865;-84.854;14
+Pine Mountain;33.676;-84.115;12
+Pine Lake;33.794;-84.206;8
+Pineview;32.110;-83.501;5
+#US;Idaho
+Pinehurst;47.539;-116.237;16
+#US;Illinois
+Pingree Grove;42.069;-88.413;66
+Pinckneyville;38.080;-89.382;54
+Pittsfield;39.608;-90.805;45
+Pistakee Highlands;42.409;-88.206;35
+Piper City;40.757;-88.191;8
+Pierron;38.780;-89.598;6
+Pittsburg;37.777;-88.850;6
+#US;Indiana
+Pittsboro;39.864;-86.467;32
+Pierceton;41.200;-85.706;10
+Town of Pines;41.682;-86.960;7
+#US;Kentucky
+Pikeville;37.479;-82.519;70
+Pioneer Village;38.061;-85.678;28
+Pineville;36.762;-83.695;18
+Pine Knot;36.651;-84.439;16
+Pippa Passes;37.335;-82.874;6
+#US;Louisiana
+Pineville;31.322;-92.434;144
+Pierre Part;29.965;-91.203;32
+Pine Prairie;30.784;-92.425;16
+Pitkin;30.936;-92.936;6
+#US;Maine
+Pittsfield;44.783;-69.383;32
+Pittston;44.222;-69.756;26
+#US;Maryland
+Ocean Pines;38.395;-75.156;117
+Washington Village/Pigtown;39.282;-76.632;48
+Pittsville;38.395;-75.413;14
+Piney Point;38.142;-76.507;9
+Pimlico Good Neighbors;39.353;-76.675;9
+#US;Massachusetts
+Pinehurst;42.529;-71.228;72
+The Pinehills;41.888;-70.600;10
+#US;Michigan
+Pinckney;42.457;-83.948;24
+White Pigeon;41.798;-85.643;15
+Luna Pier;41.807;-83.442;14
+Pinconning;43.854;-83.965;13
+Pigeon;43.830;-83.270;12
+#US;Minnesota
+Circle Pines;45.149;-93.152;50
+Pipestone;44.001;-96.318;41
+Pine Island;44.201;-92.646;33
+Pine City;45.826;-92.969;31
+Pierz;45.982;-94.105;14
+Pine River;46.718;-94.404;9
+#US;Mississippi
+Picayune;30.526;-89.678;107
+Pickens;32.884;-89.971;11
+Standing Pine;32.680;-89.454;5
+Pittsboro;33.940;-89.338;2
+#US;Missouri
+Pine Lawn;38.696;-90.275;34
+Piedmont;37.154;-90.696;20
+Pierce City;36.946;-94.000;13
+Pineville;36.595;-94.384;8
+Pilot Grove;38.875;-92.912;8
+Pilot Knob;37.621;-90.640;7
+#US;Montana
+Pioneer Junction;48.336;-115.519;10
+Pinesdale;46.329;-114.217;10
+#US;Nebraska
+Pierce;42.199;-97.527;17
+#US;Nevada
+Pioche;37.930;-114.452;10
+#US;New Hampshire
+Pinardville;42.994;-71.507;48
+Pittsfield;43.306;-71.324;16
+Pittsburg;45.051;-71.391;9
+Piermont;43.970;-72.081;8
+#US;New Jersey
+Pine Hill;39.784;-74.992;105
+Pitman;39.733;-75.132;89
+Pine Lake Park;40.003;-74.257;87
+Leisure Village West-Pine Lake Park;40.004;-74.266;35
+Pine Ridge at Crestwood;39.955;-74.315;24
+Pine Beach;39.936;-74.171;22
+#US;New Mexico
+Ponderosa Pine;34.977;-106.324;12
+#US;New York
+Piermont;41.042;-73.918;26
+Pine Bush;41.608;-74.299;18
+Pine Plains;41.980;-73.656;14
+Pittsford;43.091;-77.515;14
+Pine Valley;42.225;-76.846;8
+#US;North Carolina
+Southern Pines;35.174;-79.392;135
+Piney Green;34.718;-77.313;133
+Pineville;35.083;-80.892;84
+Royal Pines;35.470;-82.502;43
+Pittsboro;35.720;-79.177;42
+Whispering Pines;35.256;-79.372;31
+Spruce Pine;35.915;-82.065;21
+Pine Level;35.513;-78.244;19
+Pilot Mountain;36.387;-80.469;15
+Pinebluff;35.110;-79.472;14
+Pine Knoll Shores;34.697;-76.813;14
+Pinetops;35.788;-77.638;13
+Pinnacle;36.329;-80.433;9
+Pikeville;35.497;-77.982;7
+Pink Hill;35.055;-77.746;5
+#US;Ohio
+Pepper Pike;41.478;-81.464;62
+Piketon;39.068;-83.014;21
+Pioneer;41.680;-84.553;14
+Pigeon Creek;41.111;-81.673;9
+#US;Oklahoma
+Piedmont;35.642;-97.746;71
+Pink;35.261;-97.120;21
+#US;Oregon
+La Pine;43.670;-121.504;18
+Pilot Rock;45.483;-118.830;15
+#US;Pennsylvania
+Pittston;41.326;-75.789;77
+Pittville;40.057;-75.145;62
+West Pittston;41.328;-75.793;48
+Pitcairn;40.403;-79.778;32
+Pine Ridge;41.146;-74.991;27
+Pine Grove;40.548;-76.385;21
+East Pittsburgh;40.396;-79.839;18
+Pine Grove Mills;40.734;-77.886;15
+Pocono Pines;41.107;-75.454;14
+West Pittsburg;40.933;-80.363;8
+Picture Rocks;41.280;-76.713;7
+#US;Rhode Island
+Narragansett Pier;41.432;-71.456;34
+#US;South Carolina
+Piedmont;34.702;-82.465;51
+Pickens;34.883;-82.707;32
+Pineridge;33.910;-81.105;21
+Pinopolis;33.227;-80.038;9
+Pinewood;33.740;-80.463;5
+#US;South Dakota
+Pierre;44.368;-100.351;141
+Pine Ridge;43.026;-102.556;33
+Colonial Pine Hills;44.008;-103.315;25
+Fort Pierre;44.354;-100.374;21
+Piedmont;44.232;-103.389;8
+#US;Tennessee
+Pigeon Forge;35.788;-83.554;62
+South Pittsburg;35.012;-85.704;31
+Pine Crest;36.276;-84.129;26
+Pine Crest;36.302;-82.313;24
+White Pine;36.108;-83.287;22
+Pikeville;35.606;-85.189;16
+Piperton;35.045;-89.622;16
+Pittman Center;35.759;-83.396;6
+#US;Texas
+Pinehurst;30.171;-95.682;46
+Pittsburg;32.995;-94.966;46
+Pilot Point;33.397;-96.961;41
+Piney Point Village;29.760;-95.517;34
+Pinehurst;30.107;-93.775;21
+Pinewood Estates;30.164;-94.322;17
+Pine Island;30.058;-96.037;11
+Pineland;31.248;-93.974;8
+Pine Forest;33.113;-95.385;6
+Pine Forest;30.181;-94.034;5
+Palo Pinto;32.767;-98.299;3
+#US;Vermont
+Pittsford;43.707;-73.028;7
+Pittsfield;43.772;-72.813;5
+#US;Virginia
+Pimmit Hills;38.913;-77.201;61
+#US;Washington
+Picnic Point;47.881;-122.328;88
+#US;West Virginia
+Pinch;38.409;-81.482;33
+Piney View;37.836;-81.135;10
+Piedmont;37.451;-81.264;9
+Piedmont;39.480;-79.048;8
+Pineville;37.583;-81.537;6
+Pine Grove;39.566;-80.679;5
+#US;Wisconsin
+Pittsfield;44.599;-88.245;27
+Pittsville;44.439;-90.125;8
+#US;Wyoming
+Pinedale;42.867;-109.861;19
+Pine Bluffs;41.182;-104.069;11
+Big Piney;42.538;-110.114;5
+Pine Haven;44.358;-104.811;5
+#UY;Artigas
+Las Piedras;-30.262;-57.582;22
+#UY;Maldonado
+Piriápolis;-34.863;-55.275;80
+#UY;Paysandú Department
+Piedras Coloradas;-32.372;-57.609;11
+#VE;Anzoátegui
+Píritu;10.040;-65.030;0
+#VE;Barinas
+Punta de Piedra;7.618;-71.492;0
+#VE;Falcón
+Píritu;11.366;-69.138;0
+#VE;Sucre
+El Pilar;10.548;-63.154;0
+#VE;Táchira
+San Rafael del Piñal;7.530;-71.959;0
+#ZA;Limpopo
+Pienaarsrivier;-25.204;28.301;23
+#ZA;Mpumalanga
+Pilgrim’s Rest;-24.905;30.753;21
+#ZA;North West
+Piet Plessis;-26.164;24.412;20
+#ZA;Western Cape
+Piketberg;-32.903;18.757;149
+Pinelands;-33.942;18.507;142
+
+pirth;Perth;AU
+pirispen;Brisbane;AU
+pinople;Plovdiv;BG
+pirasikaba;Piracicaba;BR
+pirasykava;Piracicaba;BR
+pi la xi ka ba;Piracicaba;BR
+piraciliya;Brasília;BR
+piramptan;Brampton;CA
+pichzhou;Pizhou;CN
+pi yuan;Tanghe;CN
+pinuin;Pingyin;CN
+pingsiang;Pingxiang;CN
+pingsjang;Pingxiang;CN
+pinsjan;Pingxiang;CN
+ping xiang;Pingxiang;CN
+pingsyang si;Pingxiang;CN
+pilian;Pingliang;CN
+pinljan;Pingliang;CN
+pinlyan;Pingliang;CN
+ping liang;Pingliang;CN
+pinglyang si;Pingliang;CN
+pindu;Pingdu;CN
+ping du;Pingdu;CN
+pindinshan;Pingdingshan;CN
+pingdingsano;Pingdingshan;CN
+pingdingsjan;Pingdingshan;CN
+ping ding shan;Pingdingshan;CN
+pingdingsan si;Pingdingshan;CN
+pingyang;Linfen;CN
+ping yang;Linfen;CN
+pi shan;Bishan;CN
+pin chiu chhi;Binzhou;CN
+pin cou;Binzhou;CN
+pin hsien;Binzhou;CN
+pi tie;Bijie;CN
+pit chiat chhi;Bijie;CN
+pikkin;Beijing;CN
+ping de quan zhen;Jining;CN
+pin chiang;Harbin;CN
+pinkiang;Harbin;CN
+pincia;Valladolid;ES
+picavu;Bissau;GW
+pietu dublinas;South Dublin;IE
+pivdennij dublin;South Dublin;IE
+pimpari;Pimpri;IN
+pimpiri;Pimpri;IN
+pijappur;Vijayapura;IN
+pi wen di;Bhiwandi;IN
+pilay;Bhilai;IN
+pimpri chinchvad;Pimpri-Chinchwad;IN
+pimpri cincvad;Pimpri-Chinchwad;IN
+pimpri csincsvad;Pimpri-Chinchwad;IN
+pimpris cincvadas;Pimpri-Chinchwad;IN
+pimpry chynchvad;Pimpri-Chinchwad;IN
+pimpari cinacaraada;Pimpri-Chinchwad;IN
+pimpari cinca oyara;Pimpri-Chinchwad;IN
+pimpari cincavada;Pimpri-Chinchwad;IN
+pimpeulichinchiwadeu;Pimpri-Chinchwad;IN
+pimpiri cincvatu;Pimpri-Chinchwad;IN
+pilenche;Florence;IT
+pin chuan qu;Shinagawa;JP
+ping zhong;Hiratsuka;JP
+pishkek;Bishkek;KG
+pishpek;Bishkek;KG
+picukkek;Bishkek;KG
+pienyang;Pyongyang;KP
+pingyang;Pyongyang;KP
+pion gian nk;Pyongyang;KP
+pion nkgian nk;Pyongyang;KP
+piongiang;Pyongyang;KP
+pionguiangue;Pyongyang;KP
+pionyang;Pyongyang;KP
+pi ongayanga;Pyongyang;KP
+ping rang;Pyongyang;KP
+piyam iyam;Pyongyang;KP
+piyonyan;Pyongyang;KP
+pietropawlowsk;Petropavl;KZ
+pietropaw owsk;Petropavl;KZ
+pianalanchoa;Fianarantsoa;MG
+pianarantsua;Fianarantsoa;MG
+pitic;Hermosillo;MX
+piwra;Piura;PE
+pi wu la;Piura;PE
+pi ura;Piura;PE
+piula;Piura;PE
+piw ra;Piura;PE
+pindi battian;Pindi Bhattian;PK
+pindi bhatian;Pindi Bhattian;PK
+pindi bkhattian;Pindi Bhattian;PK
+pidi bhati am;Pindi Bhattian;PK
+pietari;Saint Petersburg;RU
+piiteri;Saint Petersburg;RU
+piter;Saint Petersburg;RU
+pihkova;Pskov;RU
+pihkva;Pskov;RU
+pietrozawodsk;Petrozavodsk;RU
+pivnichnij khartum;Khartoum North;SD
+pitok;Bedok New Town;SG
+pirattislava;Bratislava;SK
+piritavun;Freetown;SL
+pikin;Pikine;SN
+pi jin;Pikine;SN
+pivdenna pal mira;Odesa;UA
+pivdenna stolicja;Odesa;UA
+piladelpia;Philadelphia;US
+pilatelpiya;Philadelphia;US
+pilladelpia;Philadelphia;US
+pitsbrg;Pittsburgh;US
+pitsburg;Pittsburgh;US
+pitsmpernk;Pittsburgh;US
+pitts bourg;Pittsburgh;US
+pittsbarig;Pittsburgh;US
+pittsburg;Pittsburgh;US
+pittsburq;Pittsburgh;US
+pi ci bao;Pittsburgh;US
+pi zi bao;Pittsburgh;US
+picheubeogeu;Pittsburgh;US
+pitasabaraga;Pittsburgh;US
+pitsabarga;Pittsburgh;US
+pitspark;Pittsburgh;US
+pittsubagu;Pittsburgh;US
+pinigseu;Phoenix;US
+piniks;Phoenix;US
+piremant;Fremont;US
+pittman;Henderson;US
+piigisi;Las Vegas;US
+piristina;Pristina;XK
+piritoria;Pretoria;ZA
+pitori;Pretoria;ZA
+pirittoriya;Pretoria;ZA
+pietersburg;Polokwane;ZA
+pietrsburg;Polokwane;ZA
+pietermaricburg;Pietermaritzburg;ZA
+pietermaritsburg;Pietermaritzburg;ZA
+pitehrmarycburg;Pietermaritzburg;ZA
+pitermaricburg;Pietermaritzburg;ZA
+piturmaricburg;Pietermaritzburg;ZA
+pi texr ma rits beirk;Pietermaritzburg;ZA
+pitamarittsubagu;Pietermaritzburg;ZA
+pitaramairitsabarga;Pietermaritzburg;ZA
+pitaramaritazabaraga;Pietermaritzburg;ZA
+pitaramaritjhabarga;Pietermaritzburg;ZA
+pitarameritajabarga;Pietermaritzburg;ZA
+piteomalicheubeogeu;Pietermaritzburg;ZA

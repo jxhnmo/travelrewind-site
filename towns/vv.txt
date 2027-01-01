@@ -1,0 +1,9 @@
+#RU;Irkutsk Oblast
+Vvedenshchina;52.207;103.946;9
+#RU;Kurgan Oblast
+Vvedenskoye;55.474;65.084;39
+#UA;Kharkiv
+Vvedenka;49.824;36.503;26
+#UA;Odesa
+Vvedenka;46.170;29.533;10
+

@@ -1,0 +1,14 @@
+#CZ;Central Bohemia
+Pchery;50.194;14.118;17
+#PL;Lesser Poland
+Pcim;49.752;19.971;49
+#UA;Crimea
+Pchel’niki;45.295;34.784;5
+
+pchu tchien;Putian;CN
+pching siang;Pingxiang;CN
+pching liang;Pingliang;CN
+pching ting san;Pingdingshan;CN
+pchu jang;Puyang;CN
+pchenjanas;Pyongyang;KP
+pchjongjang;Pyongyang;KP

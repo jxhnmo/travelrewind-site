@@ -1,0 +1,25 @@
+#BR;Rio Grande do Norte
+Equador;-6.945;-36.718;54
+#CN;Anhui
+Eqiao;31.176;118.283;0
+#FR;Bourgogne-Franche-Comté
+Équevillon;46.760;5.940;6
+#FR;Hauts-de-France
+Équihen-Plage;50.676;1.572;30
+Izel-lès-Équerchin;50.361;2.950;8
+#FR;Normandy
+Équemauville;49.394;0.208;13
+Fiquefleur-Équainville;49.398;0.320;6
+#IL;Central District
+Qiryat ‘Eqron;31.861;34.823;113
+#IR;Alborz Province
+Eqbālīyeh;35.823;50.626;6
+#IR;Fars
+Eqbālābād;29.560;52.674;5
+#IT;Campania
+Vico Equense;40.660;14.434;128
+#IT;Lazio
+Marano Equo;41.995;13.015;8
+#US;Illinois
+Equality;37.734;-88.343;6
+

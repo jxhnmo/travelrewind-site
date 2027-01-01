@@ -1,0 +1,1269 @@
+#AE;Dubai
+As Saţwah;25.222;55.275;410
+As Saţwah Sharq;25.238;55.287;116
+#AE;Ras Al Khaimah
+Ash Sha‘m;26.028;56.084;16
+#AF;Badakhshan
+Ashkāsham;36.683;71.533;121
+#AM;Aragatsotn
+Ashnak;40.331;43.917;13
+#AM;Gegharkunik
+Astghadzor;40.122;45.356;43
+#AM;Shirak
+Ashotsk;41.038;43.858;33
+#AO;Kwanza Sul
+Assango;-10.982;14.411;0
+#AR;Buenos Aires
+Hilario Ascasubi;-39.376;-62.647;42
+#AR;Cordoba
+Villa Ascasubi;-32.163;-63.892;21
+#AR;Corrientes
+Berón de Astrada;-27.551;-57.530;0
+#AT;Lower Austria
+Aspang Markt;47.550;16.083;18
+Aschbach Markt;48.072;14.754;17
+Asparn an der Zaya;48.583;16.500;11
+Asperhofen;48.246;15.926;7
+#AT;Tyrol
+Aschau im Zillertal;47.266;11.895;18
+Aschau;47.267;11.900;16
+Assling;46.787;12.640;0
+#AT;Upper Austria
+Asten;48.219;14.418;42
+Aschach an der Donau;48.365;14.020;19
+Aschach an der Steyr;48.013;14.335;17
+Aspach;48.186;13.304;9
+#AT;Vienna
+Aspern;48.218;16.483;507
+#AU;New South Wales
+Ashfield;-33.888;151.123;237
+Ashtonfield;-32.773;151.606;46
+Ashmont;-35.125;147.332;38
+Ashcroft;-33.916;150.900;36
+Asquith;-33.687;151.116;33
+Ashbury;-33.898;151.120;33
+Ashford;-29.322;151.093;6
+#AU;Queensland
+Ashgrove;-27.446;152.992;127
+Aspley;-27.367;153.017;120
+Ashmore;-27.989;153.376;119
+Ascot;-27.432;153.058;58
+Ashfield;-24.873;152.395;8
+#AU;South Australia
+Ascot Park;-34.992;138.558;32
+Ashford;-34.949;138.575;11
+#AU;Victoria
+Ascot Vale;-37.780;144.923;152
+Ashburton;-37.867;145.083;80
+Aspendale;-38.029;145.103;73
+Ashwood;-37.867;145.106;72
+Aspendale Gardens;-38.023;145.118;64
+Ascot;-36.700;144.333;19
+#AU;Western Australia
+Ascot;-31.938;115.923;27
+Ashby;-31.733;115.798;25
+Ashfield;-31.917;115.938;13
+#AZ;Abşeron
+Ashaghi Guzdak;40.481;49.666;79
+#AZ;Beyləqan
+Birinci Aşıqlı;39.819;47.679;20
+#AZ;Goranboy District
+Ashaghi Aghjakand;40.418;46.565;11
+#AZ;Khojaly
+Askyaran;39.939;46.832;16
+#AZ;Nakhchivan
+Ashagy Aylis;38.931;45.990;10
+#AZ;Shaki
+Aşağı Küngüt;41.065;47.255;13
+#BD;Khulna Division
+Āsānnagar;23.744;89.038;28
+#BE;Flanders
+Assenede;51.226;3.751;135
+As;51.008;5.585;72
+Astene;50.985;3.567;49
+Asper;50.914;3.651;45
+Aspelare;50.842;3.957;16
+Assent;50.952;5.015;15
+#BE;Wallonia
+Assesse;50.369;5.022;63
+Assenois;49.802;5.464;15
+#BG;Varna
+Asparuhovo;43.181;27.888;270
+#BO;Santa Cruz Department
+Ascensión;-15.700;-63.083;144
+#BR;Acre
+Assis Brasil;-10.941;-69.567;81
+#BR;Minas Gerais
+Astolfo Dutra;-21.315;-42.862;141
+#BR;Paraná
+Assaí;-23.373;-50.841;138
+#BR;Paraíba
+Assunção;-7.074;-36.731;42
+#BR;Piauí
+Assunção do Piauí;-5.863;-41.049;75
+São Francisco de Assis do Piauí;-8.238;-41.686;56
+#BR;Rio Grande do Norte
+Vila Assis;-5.238;-35.586;25
+Assentamento Aracati;-5.312;-35.664;8
+#BR;Santa Catarina
+Ascurra;-26.955;-49.376;83
+#BR;São Paulo
+Aspásia;-20.159;-50.727;19
+#BY;Brest
+Asnyezhytsy;52.189;26.130;12
+#BY;Minsk
+Astrashytski Haradok;54.065;27.695;24
+#BY;Vitebsk
+Asvieja;56.015;28.110;13
+#CA;Alberta
+Aspen Woods;51.043;-114.193;94
+Aspen Gardens;53.475;-113.544;16
+#CA;British Columbia
+Ashcroft;50.724;-121.282;16
+#CA;Manitoba
+Assiniboine South;49.859;-97.267;358
+St. James-Assiniboia East;49.890;-97.227;278
+Assiniboia Downs;49.881;-97.332;5
+#CA;Saskatchewan
+Assiniboia;49.633;-105.984;24
+Aspen Ridge;52.178;-106.552;23
+#CH;Ticino
+Ascona;46.155;8.773;51
+Ronco sopra Ascona;46.146;8.728;7
+#CH;Vaud
+Assens;46.613;6.622;9
+#CI;Comoé District
+Assié koumassi;6.770;-4.290;109
+Assaie-kouassikro;6.965;-3.903;92
+Assaoufoué;6.577;-4.224;76
+Assouba;5.460;-3.257;75
+Assinie-Mafia;5.134;-3.291;73
+Assié Akpessé;6.465;-4.336;65
+Assoumoukro;6.464;-4.373;62
+Assué Un;5.131;-3.003;34
+Assouakro;6.967;-4.010;32
+Assé-Assasso;6.747;-4.258;32
+Assié-Kokore;6.775;-4.316;28
+Assarékro;6.558;-4.416;28
+Assikasso;7.086;-3.217;20
+Assahara;6.666;-4.498;16
+Assuamé;7.166;-3.208;14
+Assomlan;5.200;-3.296;14
+Assuankokro;5.224;-3.284;6
+#CI;Lacs District
+Ania-Assikasso;7.110;-4.066;36
+Assakra;6.395;-4.894;35
+Assémanou;6.789;-3.757;22
+Assuikro;7.086;-5.388;18
+Assounvouè;6.484;-4.980;18
+Assuéti;7.179;-3.929;18
+Assé Ngatakro;7.058;-5.095;17
+Assika-Kpolessou;6.894;-4.368;17
+Assinzé;6.535;-5.142;16
+Assika-Kayabo;6.870;-4.400;15
+Assabonou;7.263;-5.105;15
+Assembo;7.169;-5.004;14
+Assikro;6.648;-3.893;13
+Assabli-Komenankro;7.293;-4.208;12
+Assoumou-Kouassikro;7.586;-3.787;12
+Assékouamékro;6.389;-5.166;11
+Assafou;6.734;-5.048;11
+Assadué;7.981;-4.029;9
+Assokro;7.253;-4.352;9
+Assadeinkro;6.847;-4.355;8
+Assoko Yao;7.084;-4.992;8
+Assé Blédoukro;7.389;-4.985;7
+Assengou;7.211;-5.032;7
+Assekro;7.370;-4.602;7
+Assankro;7.332;-5.016;6
+Assamoikro;6.945;-4.993;6
+Assouakro;6.514;-5.143;6
+#CI;Lagunes District
+Assangbadji;6.408;-3.877;82
+Assikoun;6.418;-3.883;50
+Assikoa;5.993;-3.809;45
+Asseolié;6.188;-3.637;35
+Asseudji;6.329;-3.936;34
+Nigui Assoko;5.267;-4.591;24
+Assinzé;5.781;-4.796;12
+#CI;Vallée du Bandama District
+Assengou;7.669;-5.525;26
+Assakra;7.694;-5.461;17
+Assakro;7.885;-5.562;15
+Assenzé;7.692;-5.548;15
+Tchimou-Assékro;7.841;-5.062;15
+Dibri-Assirikro;7.589;-5.168;14
+Assouakro;7.426;-5.097;13
+Assengoukpri;7.758;-4.887;12
+Assékro;7.670;-5.405;9
+Assouman Diékro;7.842;-5.043;9
+Assiéblénou;7.679;-5.202;8
+Assenzé;7.675;-5.258;7
+#CI;Woroba
+Massala-Assolo;8.150;-6.655;23
+Asséyokro;7.670;-5.740;10
+#CI;Yamoussoukro
+Assanou;6.994;-5.158;46
+#CI;Zanzan District
+Assuéfri;7.700;-2.978;126
+Assindi;7.466;-3.337;38
+Assuako;7.414;-2.997;20
+Assoum;9.190;-3.093;19
+Assuétya;7.600;-3.000;17
+Assiasso;7.913;-3.238;12
+Assuamakro;7.189;-3.031;12
+Assuétifi;7.398;-3.033;8
+Assempanayé;7.339;-3.285;7
+#CN;Heilongjiang
+Ashihe;45.536;126.974;0
+#CR;Heredia Province
+La Asunción;9.980;-84.172;44
+#CW;
+Cher Asile;12.107;-68.915;7
+#CY;Nicosia
+Astromerítis;35.141;33.038;25
+#CZ;Carlsbad Region
+Aš;50.224;12.195;127
+#DE;Baden-Wurttemberg
+Asperg;48.905;9.135;129
+Aspach;48.967;9.400;81
+Assamstadt;49.428;9.686;21
+Asselfingen;48.530;10.192;11
+#DE;Bavaria
+Aschheim;48.171;11.717;65
+Aschau im Chiemgau;47.777;12.323;54
+Asbach-Bäumenheim;48.683;10.817;43
+Aßling;47.993;12.006;43
+Aschau am Inn;48.198;12.350;29
+Ascha;49.000;12.633;15
+#DE;Hesse
+Aßlar;50.592;8.463;138
+Astheim;49.936;8.382;28
+Assmannshausen;49.990;7.867;10
+#DE;Lower Saxony
+Asendorf;52.772;9.005;31
+Asendorf;53.293;9.979;18
+#DE;North Rhine-Westphalia
+Asseln;51.528;7.589;88
+#DE;Rheinland-Pfalz
+Asbach;50.667;7.417;71
+Hochdorf-Assenheim;49.419;8.282;30
+Aspisheim;49.900;7.983;10
+Astert;50.695;7.778;3
+Asbach;49.817;7.283;2
+Aschbach;49.600;7.583;0
+#DE;Saxony-Anhalt
+Aspenstedt;51.936;10.950;6
+#DE;Schleswig-Holstein
+Ascheberg;54.150;10.346;32
+Ascheffel;54.430;9.700;10
+Groß Offenseth-Aspern;53.817;9.733;4
+#DJ;Ali Sabieh
+Assa Hougoud;11.385;42.828;7
+#DJ;Dikhil
+‘As ‘Êla;11.004;42.102;52
+#DK;Central Jutland
+Assentoft;56.442;10.152;40
+#DK;North Denmark
+Assens;56.676;10.062;14
+Astrup;57.479;10.098;6
+#DK;South Denmark
+Assens;55.270;9.901;60
+#DK;Zealand
+Asnæs;55.812;11.501;30
+#EC;Bolívar
+Asunción;-1.665;-79.039;0
+#EC;Pichincha
+Ascázubi;-0.083;-78.293;0
+#EE;Lääne-Virumaa
+Aseri;59.453;26.872;14
+#EE;Saare
+Aste;58.344;22.459;5
+#ES;Aragon
+Asin;42.283;-1.047;0
+#ES;Basque Country
+Astigarraga;43.282;-1.946;43
+Asteasu;43.194;-2.098;14
+#ES;Castille and León
+Astorga;42.459;-6.056;121
+Nava de la Asunción;41.156;-4.488;27
+Astudillo;42.193;-4.294;12
+Asturianos;42.052;-6.489;3
+Aspariegos;41.675;-5.600;3
+#ES;Catalonia
+Ascó;41.183;0.567;16
+Aspa;41.495;0.673;3
+#ES;Galicia
+As Pontes de García Rodríguez;43.453;-7.852;114
+As Xubias;43.344;-8.386;8
+#ES;La Rioja
+San Asensio;42.497;-2.751;13
+#FI;Paijat-Hame
+Asikkala;61.217;25.500;79
+#FI;Southwest Finland
+Askainen;60.567;21.867;10
+#FI;Uusimaa
+Asola;60.330;25.051;55
+Askola;60.533;25.600;45
+Askisto;60.281;24.784;18
+#FR;Auvergne-Rhône-Alpes
+Assieu;45.405;4.860;10
+Les Assions;44.421;4.174;6
+#FR;Bourgogne-Franche-Comté
+Asnières-lès-Dijon;47.383;5.033;8
+Asnans-Beauvoisin;46.950;5.417;6
+#FR;Centre-Val de Loire
+Aschères-le-Marché;48.110;2.007;12
+Ascoux;48.129;2.254;8
+#FR;Grand Est
+Aspach-le-Haut;47.777;7.131;12
+Aspach-le-Bas;47.761;7.151;11
+Aspach;47.642;7.234;10
+Asfeld;49.470;4.117;10
+#FR;New Aquitaine
+Saint-Astier;45.145;0.527;49
+Ascain;43.346;-1.621;34
+Astaffort;44.063;0.651;20
+Asson;43.141;-0.256;18
+Assat;43.249;-0.300;16
+Asnières-sur-Nouère;45.711;0.047;11
+Asnières-la-Giraud;45.890;-0.522;9
+Aslonnes;46.400;0.333;9
+Assais-les-Jumeaux;46.783;-0.050;8
+Asasp-Arros;43.117;-0.617;5
+Asques;44.952;-0.412;5
+#FR;Normandy
+Asnelles;49.340;-0.583;6
+#FR;Occitanie
+Assas;43.703;3.900;15
+Aspiran;43.566;3.450;13
+Aspet;43.015;0.801;12
+Banyuls-dels-Aspres;42.566;2.866;11
+Assier;44.675;1.877;6
+Asté;43.041;0.168;5
+#FR;Pays de la Loire
+Assérac;47.429;-2.391;15
+Assé-le-Boisne;48.323;-0.008;9
+Astillé;47.963;-0.852;6
+#FR;Provence-Alpes-Côte d'Azur
+Aspremont;43.783;7.244;21
+Aspres-sur-Buëch;44.522;5.753;7
+#FR;Île-de-France
+Asnières-sur-Oise;49.134;2.356;26
+#GB;England
+Aston;52.500;-1.883;323
+Ashtead;51.309;-0.300;135
+Ashby-de-la-Zouch;52.746;-1.473;124
+Broughton Astley;52.528;-1.218;89
+Ashbourne;53.017;-1.733;84
+Ash Vale;51.264;-0.723;57
+Askern;53.616;-1.152;56
+Long Ashton;51.430;-2.661;53
+Aston Clinton;51.800;-0.725;42
+Ashburton;50.516;-3.756;33
+Askam in Furness;54.187;-3.205;33
+Ashurst;50.932;-0.324;32
+Ash;51.279;1.280;28
+Astwood Bank;52.260;-1.938;27
+Aspatria;54.766;-3.328;25
+Asfordby;52.763;-0.959;24
+Ashington;50.933;-0.391;24
+Aston-on-Trent;52.862;-1.386;22
+Ash;52.950;-2.650;21
+Wheaton Aston;52.711;-2.221;20
+Ashwell;52.039;-0.154;19
+Aslockton;52.953;-0.897;16
+Ashton Keynes;51.645;-1.932;14
+Aston;51.725;-1.508;14
+Ashill;52.604;0.786;12
+Steeple Aston;51.927;-1.311;9
+Steeple Ashton;51.310;-2.135;9
+Ashcott;51.129;-2.810;9
+Ashton under Hill;52.041;-2.005;8
+Ashley;52.226;0.484;7
+Ashley Green;51.737;-0.587;7
+Ashover;53.166;-1.479;7
+Askham Bryan;53.929;-1.161;6
+Ascott under Wychwood;51.867;-1.565;6
+Ashdon;52.055;0.313;6
+Ashleworth;51.929;-2.275;5
+Ashbury;51.564;-1.619;5
+Cold Ashton;51.451;-2.361;0
+Astwood;52.100;-0.600;0
+Astwick;52.032;-0.231;0
+Astley;52.767;-2.700;0
+Aspley Guise;52.012;-0.633;0
+Askham Richard;53.925;-1.185;0
+Ashwell;52.713;-0.720;0
+Ashley;53.350;-2.333;0
+#GB;Scotland
+Ashgill;55.731;-3.930;15
+#GB;Wales
+Saint Asaph;53.258;-3.445;34
+#GE;Samtskhe-Javakheti
+Aspindza;41.573;43.248;24
+#GR;Central Greece
+Asopía;38.299;23.502;14
+#GR;Central Macedonia
+Asvestochóri;40.641;23.025;66
+Ássiros;40.821;23.031;33
+Asproválta;40.730;23.712;24
+Askós;40.749;23.388;10
+Áspro;40.736;22.215;9
+Áspros;40.901;22.630;8
+#GR;Crete
+Káto Asítai;35.203;24.998;13
+Asímion;35.043;25.093;13
+#GR;Epirus
+Asprángeloi;39.823;20.729;2
+#GR;Peloponnese
+Asíni;37.544;22.864;51
+Asopós;36.730;22.855;42
+Ástros;37.404;22.721;25
+Ássos;37.940;22.822;19
+Asprókhoma;37.048;22.075;12
+Parálio Ástros;37.417;22.766;11
+Káto Ássos;37.947;22.830;7
+#GR;South Aegean
+Astypálaia;36.550;26.350;11
+#GR;Thessaly
+Asprokklisiá;39.850;21.663;6
+#GR;West Greece
+Astakós;38.536;21.081;57
+#GU;Asan
+Asan-Maina Village;13.472;144.717;21
+Asan;13.472;144.716;9
+#HU;Borsod-Abaúj-Zemplén
+Aszaló;48.217;20.967;20
+#HU;Csongrád
+Ásotthalom;46.199;19.783;41
+#HU;Győr-Moson-Sopron
+Ásványráró;47.827;17.494;20
+#HU;Komárom-Esztergom
+Ászár;47.512;18.002;16
+#HU;Pest County
+Aszód;47.652;19.479;61
+#ID;Aceh
+Asan Kumbang;5.304;96.027;0
+#ID;Bali
+Asahbadung;-8.328;114.906;0
+Banjar Asahduren;-8.398;114.853;0
+#ID;Central Java
+Asempapan;-6.668;111.103;0
+#ID;East Java
+Asembagus;-7.751;114.210;0
+Asempapak;-6.995;112.564;0
+Asemanis;-6.999;112.576;0
+#ID;East Nusa Tenggara
+Asamboka;-10.773;123.033;0
+#ID;Jambi
+Kenali Asam;-1.665;103.620;0
+#ID;South Kalimantan
+Astambul;-3.370;114.914;0
+#ID;Southeast Sulawesi
+Asera;-3.475;122.067;0
+#ID;West Java
+Astana Hilir;-7.210;107.889;0
+Asem;-7.157;108.143;0
+#IE;Leinster
+Ashbourne;53.512;-6.398;127
+Ashford;53.008;-6.111;14
+#IE;Munster
+Askeaton;52.600;-8.976;11
+#IL;Central District
+‘Aseret;31.825;34.747;10
+#IL;Northern District
+Deir el Asad;32.936;35.264;126
+Ashdot Ya‘aqov Iẖud;32.658;35.581;10
+‘Ein el Asad;32.940;35.400;10
+Ashdot Ya‘aqov Me’uẖad;32.663;35.584;5
+#IL;Southern District
+H̱atsor Ashdod;31.772;34.721;7
+Ashalim;30.964;34.699;6
+#IN;Assam
+Asudubi;26.023;90.666;74
+#IN;Bihar
+Asarganj;25.150;86.686;63
+Singhesar Asthan;25.982;86.794;53
+#IN;Delhi
+Asola;28.457;77.184;133
+#IN;Haryana
+Āsan Khurd;29.404;76.873;69
+#IN;Jammu and Kashmir
+Ashmuji Khalsa;33.671;75.073;56
+Asham;34.252;74.626;48
+#IN;Maharashtra
+Asangaon;19.439;73.306;131
+Ashti;19.377;76.225;131
+Āshti;18.805;75.176;120
+Āsara;20.059;78.013;34
+#IN;Punjab
+Ashaur;31.026;75.867;13
+#IN;Tamil Nadu
+Ashokapuram;11.102;76.954;130
+#IQ;Muthanna
+As Salmān;30.505;44.539;25
+#IQ;Nineveh
+Ash Shaykhān;36.696;43.352;0
+#IR;Alborz Province
+Āsārā;36.037;51.195;13
+#IR;Ardabil Province
+Aşlān Dūz;39.444;47.406;63
+#IR;Bushehr
+Bandar-e ‘Asalūyah;27.474;52.608;136
+‘Askarī;27.418;52.752;9
+Tol-e Ashkī;29.074;51.127;7
+#IR;Chaharmahal and Bakhtiari
+Asadābād;32.376;50.598;6
+#IR;East Azerbaijan
+Asenjān;37.953;46.231;17
+Āshān;37.501;46.297;13
+Asfestān;37.934;47.600;11
+‘Āsheqlū;38.987;46.700;5
+#IR;Fars
+Asīr;27.724;52.665;30
+Āsopās;30.643;52.400;20
+Asfal;28.723;52.938;5
+#IR;Gilan Province
+Asālem;37.733;48.953;107
+#IR;Ilam Province
+Āsmānābād;33.853;46.461;63
+#IR;Isfahan
+Aşgharābād;32.652;51.480;69
+‘Asgarān;32.865;50.853;49
+#IR;Kerman
+Sar Āsīab-e Shesh;30.534;56.960;20
+#IR;Kurdistan Province
+Āsāvleh;35.295;47.043;80
+#IR;Markazi
+Āshtīān;34.523;50.006;88
+Āstāneh;33.883;49.352;72
+#IR;Māzandarān
+Asram;36.606;53.239;47
+#IR;Qazvin Province
+Asfarvarīn;35.935;49.749;124
+Āshnestān;36.285;50.184;11
+#IR;Sistan and Baluchestan
+Āshār;26.679;61.670;38
+Āspīch;27.316;62.397;28
+#IR;South Khorasan Province
+Asadīyeh;32.943;59.720;0
+#IR;Tehran
+Aşgharābād;35.502;51.083;10
+#IT;Apulia
+Ascoli Satriano;41.204;15.566;55
+#IT;Calabria
+Santo Stefano in Aspromonte;38.169;15.790;8
+Sant'Alessio in Aspromonte;38.172;15.757;3
+#IT;Campania
+Ascea;40.141;15.186;12
+#IT;Lazio
+Ascrea;42.198;12.995;1
+#IT;Lombardy
+Assago;45.409;9.126;79
+Asola;45.220;10.412;70
+Asso;45.861;9.267;33
+Cantù Asnago;45.717;9.099;9
+#IT;Piedmont
+Asigliano Vercellese;45.261;8.409;14
+#IT;Sardinia
+Assolo;39.809;8.919;4
+Asuni;39.871;8.946;4
+#IT;Sicily
+Assoro;37.622;14.418;40
+#IT;The Marches
+Aspio;43.534;13.500;5
+#IT;Tuscany
+Asciano;43.232;11.567;41
+Asciano;43.752;10.465;24
+#IT;Umbria
+Assisi;43.067;12.621;37
+#IT;Veneto
+Asolo;45.789;11.917;39
+Asiago;45.876;11.512;37
+Asparetto;45.220;11.183;17
+Asigliano Veneto;45.305;11.446;4
+#JO;Balqa
+Ash Shūnah al Janūbīyah;31.892;35.618;0
+Aş Şubayḩī;32.148;35.705;0
+#JO;Irbid
+Ash Shajarah;32.644;35.942;112
+Kafr Asad;32.598;35.713;82
+Ash Shūnah ash Shamālīyah;32.620;35.615;0
+#JO;Ma’an
+Ash-Shūbak;30.519;35.558;43
+Ash Shawbak;30.521;35.571;0
+#JP;Fukui
+Asahi;35.973;136.125;98
+#JP;Fukuoka
+Ashiya;33.873;130.654;142
+#JP;Fukushima
+Asakawa;37.083;140.414;63
+#JP;Hokkaido
+Ashoro;43.237;143.543;72
+Asahimachi;44.100;142.357;33
+#JP;Hyōgo
+Asago;35.259;134.814;0
+#JP;Mie
+Asahi;35.034;136.664;110
+#JP;Nagano
+Ashida;36.270;138.318;66
+#JP;Nara
+Asuka;34.481;135.820;57
+#JP;Saitama
+Ashigakubo;35.977;139.136;14
+#JP;Tokyo
+Asakusa;35.717;139.796;621
+Asagayakita;35.711;139.637;243
+Asakusabashi;35.700;139.784;77
+Asahigaoka;35.735;139.677;73
+#JP;Toyama
+Asahi;36.946;137.560;94
+#KG;Chuy Region
+Kyzyl-Asker;42.742;75.332;5
+#KM;Anjouan
+Assimpao;-12.233;44.320;11
+#KW;Al Asimah
+Ash Shāmīyah;29.347;47.962;138
+#KW;Hawalli
+As Sālimīyah;29.334;48.076;1476
+#KZ;Aqmola
+Astrakhanka;51.531;69.797;65
+#KZ;East Kazakhstan
+Asubulak;49.540;82.995;56
+#KZ;Turkistan
+Asyqata;40.895;68.364;114
+Ashchysay;43.554;68.898;56
+#KZ;Zhambyl
+Asa;43.037;71.147;0
+#LU;Esch-sur-Alzette
+Aspelt;49.523;6.225;17
+#MA;Drâa-Tafilalet
+Assoul;31.953;-5.208;0
+#MA;Souss-Massa
+Assads;30.230;-8.860;0
+#MM;Sagaing Region
+Kauktaung-ashe;25.726;95.453;12
+#MN;Central Aimak
+Ar-Asgat;48.262;105.412;0
+#MN;Dzabkhan
+Asgat;49.511;96.799;0
+#MX;Aguascalientes
+Asientos;22.238;-102.089;45
+#MX;Baja California Sur
+Bahía Asunción;27.142;-114.296;15
+#MX;Chiapas
+San Francisco de Asís;16.001;-92.017;7
+Asunción Huitiupan;17.228;-92.573;6
+#MX;Chihuahua
+Ascensión;31.092;-107.996;135
+Ascención;31.100;-107.983;118
+Las Yerbitas [Aserradero];26.080;-106.780;12
+#MX;Colima
+Los Asmoles;19.120;-103.773;6
+#MX;Guerrero
+El Aserradero;17.007;-98.668;6
+#MX;Hidalgo
+Santa María Asunción;20.155;-98.269;30
+El Aserradero;19.955;-98.327;7
+#MX;Jalisco
+La Venta del Astillero;20.727;-103.546;56
+San Francisco de Asís;20.597;-102.564;53
+Santa Cruz del Astillero;20.747;-103.643;25
+#MX;Michoacán
+Colonia Ecológica Asociación de Lucha Social (Lucha Social);19.688;-100.609;13
+Cuartel la Mesa (El Asoleadero);19.570;-100.287;10
+#MX;Morelos
+Ahuatlán (Asunción Ahuatlán);18.995;-98.930;6
+#MX;México
+Santa María la Asunción;19.267;-99.552;42
+Sultepec de Pedro Ascencio de Alquisiras;18.859;-99.966;36
+Colonia la Asunción;19.691;-99.064;29
+Colonia San Francisco de Asís;19.579;-99.754;18
+La Ascensión;18.839;-99.575;9
+San Francisco de Asís;18.627;-100.280;8
+Barrio de la Asunción;19.228;-99.583;7
+Loma del Astillero;19.586;-99.673;7
+San Francisco de Asís;19.413;-100.123;5
+#MX;Nayarit
+Campamento Aserradero;21.681;-106.604;7
+#MX;Nuevo León
+La Ascención;24.324;-99.914;28
+#MX;Oaxaca
+Asunción Nochixtlán;17.459;-97.226;133
+Asunción Ixtaltepec;16.503;-95.060;72
+Asunción Ocotlán;16.761;-96.721;26
+Santiago Astata;15.987;-95.676;22
+Santa María la Asunción;18.107;-96.819;17
+Asunción Atoyaquillo;16.805;-97.783;10
+Asunción Cuyotepeji;17.932;-97.676;9
+Asunción Cacalotepec;17.035;-95.956;8
+Ampliación Barrio Grande y la Asunción;16.234;-97.295;7
+Santa María Asunción;17.242;-97.998;6
+Asunción Etla;17.213;-96.796;6
+Asunción Tlacolulita;16.300;-95.727;5
+Asunción Lachixila;17.562;-96.181;5
+Asunción Acatlán;16.895;-95.949;5
+#MX;Puebla
+San Francisco Independencia (Santa María Aserradero);19.069;-97.430;26
+San Francisco de Asís;18.436;-98.280;6
+Santa María el Aserradero (Peones Acasillados);19.071;-97.384;6
+#MX;Tabasco
+Astapa;17.781;-92.849;12
+#MX;Veracruz
+Astacinga;18.569;-97.104;7
+#MY;Kedah
+Kampung Asun;6.333;100.333;49
+#MY;Selangor
+Assam Jawa;3.301;101.288;34
+#NG;Borno State
+Askira;10.651;12.909;0
+#NL;Limburg
+Asenray;51.193;6.049;8
+#NL;North Brabant
+Asten;51.404;5.749;95
+#NO;Akershus
+Ås;59.665;10.795;80
+Ask;60.071;11.036;69
+#NO;Vestfold
+Åsgårdstrand;59.349;10.469;30
+#NO;Vestland
+Askvoll;61.347;5.062;0
+#NO;Østfold
+Askim;59.583;11.163;125
+#NZ;Manawatu-Wanganui
+Ashhurst;-40.291;175.755;34
+#NZ;Wellington Region
+Ascot Park;-41.118;174.870;30
+#PA;Chiriquí Province
+Aserrío de Gariché;8.486;-82.789;18
+#PA;Los Santos Province
+Los Asientos;7.518;-80.133;4
+#PE;Ayacucho
+Asquipata;-14.055;-73.910;2
+#PE;Cajamarca Department
+Asunción;-7.323;-78.519;9
+#PE;Huancavelica
+Ascencion;-12.784;-74.981;91
+#PE;La Libertad
+Ascope;-7.714;-79.108;140
+#PE;Lima region
+Asentamiento Humano Nicolas de Pierola;-11.936;-76.706;58
+Asia;-12.779;-76.557;9
+#PE;Puno
+Asillo;-14.787;-70.354;0
+#PH;Caraga
+Aras-asan;8.888;126.311;51
+#PH;Central Visayas
+Asturias;10.567;123.716;78
+Can-asujan;10.130;123.657;70
+#PH;Davao Region
+Astorga;6.907;125.456;107
+#PH;Ilocos
+Asingan;16.005;120.669;89
+#PH;Western Visayas
+Asturga;11.254;122.802;27
+#PK;Khyber Pakhtunkhwa
+Ashanagro Koto;34.108;72.245;13
+#PS;West Bank
+Ash Shuyūkh;31.570;35.156;82
+‘Aşīrah ash Shamālīyah;32.251;35.267;75
+‘Aşīrah al Qiblīyah;32.178;35.216;23
+As Sāwiyah;32.085;35.258;22
+Ash Shaykh Sa‘d;31.737;35.257;19
+Aş Şūrrah;31.471;34.999;19
+Dayr al ‘Asal al Fawqā;31.468;34.938;19
+Ash Shuhadā’;32.429;35.271;17
+‘Aslah;32.173;35.036;8
+Dayr al ‘Asal at Taḩtā;31.473;34.945;5
+#PT;Coimbra
+Assafarge;40.159;-8.432;53
+#QA;Al-Shahaniya
+Ash Shīḩānīyah;25.371;51.223;84
+#QA;Baladiyat ad Dawhah
+As Sadd;25.286;51.501;361
+As Sulţah al Jadīdah;25.260;51.514;274
+#RO;Bacău County
+Asău;46.443;26.400;74
+Apa Asău;46.497;26.374;16
+Lunca Asău;46.435;26.412;8
+#RO;Bihor County
+Aştileu;47.033;22.383;37
+#RO;Cluj County
+Aşchileu Dorna;46.983;23.483;18
+Ășchileu Mare;46.983;23.493;7
+#RO;Maramureş
+Asuaju de Sus;47.567;23.183;16
+#RU;Astrakhan Oblast
+Astrakhan;46.350;48.041;5339
+#RU;Bashkortostan Republic
+Askarovo;53.333;58.517;92
+Askino;56.088;56.578;69
+Asanovo;54.894;55.491;18
+#RU;Chechnya
+Assinovskaya;43.242;45.182;103
+#RU;Dagestan
+Ashil’ta;42.770;46.730;17
+#RU;Khakasiya Republic
+Askiz;53.131;90.528;69
+Askiz;53.137;90.428;50
+#RU;Krasnodar Krai
+Ashe;43.957;39.279;10
+#RU;Moscow Oblast
+Ashukino;56.167;37.950;63
+Ashitkovo;55.452;38.595;33
+#RU;Orenburg Oblast
+Asekeyevo;53.578;52.822;53
+#RU;Sverdlovsk Oblast
+Asbestovskiy;57.756;61.397;12
+#SA;Eastern Province
+As Saffānīyah;27.971;48.730;70
+#SA;Ha'il Region
+Ash Shamli;26.858;40.329;48
+#SA;Jazan Region
+Ash Shuqayrī;17.131;42.827;61
+Ash-Shaqīq;17.722;42.026;43
+#SD;Blue Nile
+Ash Shallāl;11.800;34.400;136
+#SE;Gävleborg
+Åshammar;60.637;16.560;5
+#SE;Halland
+Åsa;57.350;12.117;61
+#SE;Jämtland
+Ås;63.250;14.567;16
+#SE;Kronoberg
+Åseda;57.170;15.344;26
+#SE;Skåne
+Åstorp;56.136;12.944;92
+Asmundtorp;55.883;12.933;16
+Norra Åsum;55.983;14.150;12
+Åsljunga;56.317;13.367;7
+#SE;Västerbotten
+Åsele;64.160;17.348;17
+#SE;Västernorrland
+Ås;63.367;16.583;11
+#SE;Västra Götaland
+Åsensbruk;58.799;12.422;7
+Åsarp;58.024;13.565;6
+#SE;Örebro
+Askersund;58.880;14.902;40
+Åsbro;59.000;15.050;13
+#SE;Östergötland
+Askeby;58.408;15.849;5
+#SY;Al-Hasakah
+Ash Shaddādah;36.058;40.735;0
+#SY;Daraa
+Ash Shajarah;32.774;35.882;0
+#SY;Deir ez-Zor
+As Sūsah;34.534;40.958;88
+Al ‘Ashārah;34.921;40.560;0
+#SY;Hama
+As Suqaylibīyah;35.367;36.394;139
+As Si‘in;35.264;37.374;0
+#SY;Homs
+As Sukhnah;34.885;38.871;0
+#SY;Raqqa
+As Sabkhah;35.812;39.263;0
+#SY;Rif-dimashq
+Dayr al ‘Aşāfīr;33.466;36.420;62
+As Sab‘ Biyār;33.780;37.684;0
+‘Assāl al Ward;33.865;36.414;0
+Al Ḩajar al Aswad;33.458;36.304;0
+#SY;Suwayda
+Aş Şūrah aş Şaghīrah;33.032;36.574;0
+#SY;Tartus
+As Sīsnīyah;34.781;36.143;0
+As Sawdā;34.982;35.944;0
+Aş Şafşāfah;34.735;36.053;0
+Ash Shaykh Badr;34.992;36.084;0
+#TH;Yala
+Ban Asin Mittraphap;6.489;101.103;6
+#TM;Ahal
+Altyn asyr;37.282;60.704;137
+#TM;Dasoguz
+Aşyr Kakabaýew;42.282;58.719;96
+#TM;Lebap
+Astanababa;37.902;65.125;115
+#TN;Gafsa
+As Sanad;34.463;9.264;95
+#TN;Kef Governorate
+As Sars;36.076;9.021;121
+#TR;Adana
+Asmalı;36.757;35.533;10
+Aşçıbekirli;37.626;34.971;9
+#TR;Afyonkarahisar Province
+Aşağıdandırı;38.955;30.438;6
+#TR;Antalya
+Aşağı Hisar;36.782;31.448;88
+Aşağı Karaman;36.912;30.573;16
+Aşağı Kocayatak;36.910;30.959;15
+Aspendos;36.944;31.167;10
+Aşağıoba;37.114;30.640;7
+#TR;Aydın
+Aşağıyakacık;38.086;28.491;14
+#TR;Ağrı
+Aşağıküpkıran;39.704;43.056;17
+Aşağıdumanlı;39.596;43.336;10
+Aşağıköşkköy;39.420;42.761;10
+Aşkale;39.796;43.034;9
+#TR;Balıkesir
+Aslıhantepeciği;39.579;28.025;10
+#TR;Batman
+Asmadere;37.910;41.368;5
+#TR;Burdur
+Askeriye;37.751;30.357;15
+#TR;Denizli
+Aşağışamlı;37.911;29.030;10
+#TR;Hatay
+Aşağıokçular;36.178;36.140;20
+Aşağı Karafakılı;36.779;36.558;11
+#TR;Iğdır
+Aşağıerhacı;39.886;44.084;44
+Aşağı;40.055;43.662;12
+Aşağıçamurlu;39.923;44.420;7
+Aşağıaratan;39.828;44.553;7
+#TR;Kahramanmaraş
+Aşağımülk;37.444;37.476;6
+#TR;Kars Province
+Aşağı Kümbet;40.148;43.137;14
+Aşağıdere;40.176;43.144;10
+#TR;Kilis
+Aşağıbeylerbeyi;36.695;37.521;6
+#TR;Konya
+Aşağıpınarbaşı;38.038;32.601;0
+Aşağıçiğil;38.051;31.864;0
+#TR;Kütahya
+Aslanapa;39.216;29.870;24
+#TR;Mardin
+Aşağı Azıklı;37.245;40.682;6
+#TR;Samsun
+Asarcık;41.036;36.236;22
+#TR;Van
+Aşağıışıklı;39.053;43.347;22
+#TR;Şanlıurfa
+Aşağı Beğdeş;36.815;38.919;11
+Aşağı Oylum;36.864;38.545;8
+Aşağıdoruklu;36.901;40.131;5
+#TR;Şırnak
+Aşağıdereköy;37.507;43.119;7
+#TV;Vaitupu
+Asau Village;-7.490;178.680;2
+#UA;Kherson
+Askaniya-Nova;46.454;33.871;27
+#UA;Zakarpattia
+Astei;48.168;22.594;7
+#UA;Zaporizhzhia
+Astrakhanka;46.950;35.654;12
+#US;Alabama
+Ashville;33.837;-86.254;23
+Ashford;31.183;-85.236;22
+Ashland;33.274;-85.836;20
+#US;Arkansas
+Ashdown;33.674;-94.131;45
+Ash Flat;36.224;-91.608;11
+#US;Colorado
+Aspen;39.191;-106.818;69
+Aspen Park;39.539;-105.295;9
+#US;Florida
+Asbury Lake;30.049;-81.821;87
+Astatula;28.710;-81.733;19
+Astor;29.162;-81.525;16
+#US;Georgia
+Ashburn;31.706;-83.653;38
+#US;Idaho
+Ashton;44.072;-111.448;11
+#US;Illinois
+Ashburn;41.748;-87.711;428
+Ashland;39.888;-90.008;13
+Assumption;39.520;-89.049;11
+Astoria;40.228;-90.360;11
+Ashton;41.866;-89.221;9
+Ashmore;39.533;-88.022;8
+Ashkum;40.880;-87.955;7
+Ashley;38.329;-89.191;5
+#US;Indiana
+Ashley;41.526;-85.067;10
+#US;Iowa
+Asbury;42.514;-90.752;53
+#US;Kansas
+Ashland;37.189;-99.766;8
+#US;Maine
+Ashland;46.631;-68.406;7
+#US;Maryland
+Ashton-Sandy Spring;39.150;-77.005;56
+Ashburton;39.328;-76.672;22
+#US;Massachusetts
+Ashburnham;42.636;-71.908;56
+Assonet;41.796;-71.068;41
+Ashby;42.678;-71.820;29
+Ashfield;42.526;-72.788;18
+South Ashburnham;42.610;-71.939;11
+#US;Michigan
+Ashley;43.187;-84.474;6
+#US;Mississippi
+Ashland;34.833;-89.176;5
+#US;Missouri
+Ashland;38.774;-92.257;39
+Ash Grove;37.315;-93.585;15
+#US;Montana
+Ashland;45.594;-106.271;8
+#US;Nebraska
+Ashland;41.039;-96.368;26
+#US;New Hampshire
+Ashland;43.695;-71.631;12
+#US;New Jersey
+Ashland;39.863;-75.006;83
+#US;New York
+Astoria;40.772;-73.930;1502
+Asharoken;40.928;-73.360;7
+#US;North Dakota
+Ashley;46.034;-99.371;7
+#US;Ohio
+Ashville;39.716;-82.953;42
+Ashley;40.409;-82.955;14
+#US;Oregon
+Astoria;46.188;-123.831;96
+#US;Pennsylvania
+Aspinwall;40.491;-79.905;28
+Ashland;40.782;-76.346;27
+Ashley;41.210;-75.897;27
+#US;Rhode Island
+Ashaway;41.423;-71.786;15
+#US;South Dakota
+Ashland Heights;44.130;-103.125;8
+#US;Tennessee
+Ashland City;36.274;-87.064;46
+#US;Texas
+Asherton;28.442;-99.760;11
+Aspermont;33.133;-100.227;9
+#US;Vermont
+Ascutney;43.407;-72.407;5
+#US;Virginia
+Ashland;37.759;-77.480;75
+#US;Washington
+Asotin;46.339;-117.048;13
+#US;West Virginia
+Fort Ashby;39.503;-78.769;14
+#US;Wisconsin
+Ashland;46.592;-90.884;80
+Ashford;43.587;-88.371;17
+#WS;Vaisigano
+Asau;-13.520;-172.638;66
+#YE;Aden
+Ash Shaykh ‘Uthmān;12.877;44.993;0
+#YE;Al Bayda
+Ash Sharyah;14.357;45.022;0
+Aş Şawma‘ah;14.085;45.801;0
+As Sawādīyah;14.301;45.221;0
+#YE;Al Hudaydah
+Aş Şalīf;15.308;42.671;0
+As Sukhnah;14.794;43.436;0
+#YE;Al Mahwit Governorate
+Aş Şafaqayn;15.379;43.420;0
+#YE;Ibb Governorate
+As Sayyānī;13.843;44.174;0
+As Saddah;14.122;44.421;0
+#YE;Laḩij
+As Suwaydā;13.787;45.230;0
+Ash Shaţţ;12.894;44.036;0
+#YE;Ma’rib
+Asdās;15.766;45.082;0
+#YE;Muhafazat Hadramaout
+Ash Shiḩr;14.760;49.605;0
+As Salāsil;16.480;48.832;0
+#YE;Omran
+As Sūq al Jadīd;15.825;44.062;0
+As Sūdah;15.959;43.781;0
+Aş Şarārah;15.794;43.870;0
+Al ‘Ashshah;16.257;43.855;0
+#YE;Shabwah
+Aş Şa‘īd;14.330;46.873;0
+#YE;Ta‘izz
+Ash Shuqayrah;13.135;43.786;0
+Aş Şalw;13.329;44.217;0
+#YE;Şa‘dah
+Ash Shawātī;16.783;43.813;0
+#YE;Ḩajjah
+Ash Shāhil;15.867;43.405;0
+Ash Shaghādirah;15.620;43.521;0
+Aslam;16.060;43.327;0
+#ZA;KwaZulu-Natal
+Ashburton;-29.667;30.455;27
+
+ash mariqah;Sharjah;AE
+ash shariqa;Sharjah;AE
+ashugandzh;Ashuganj City;BD
+ashuganj;Ashuganj City;BD
+astan bandwnw;Bandundu Province;CD
+astrafa;Ostrava;CZ
+ashtwtgart;Stuttgart;DE
+asnithi;Essen;DE
+assindia;Essen;DE
+astan qna;Qina;EG
+asis ramadanas;Al ‘Āshir min Ramaḑān;EG
+asna;Esna;EG
+as zaqaziq;Zagazig;EG
+as jut;Assiut;EG
+assiout;Assiut;EG
+assuit;Assiut;EG
+asyout;Assiut;EG
+asyut;Assiut;EG
+asywt;Assiut;EG
+assouan;Aswān;EG
+assuan;Aswān;EG
+assuao;Aswān;EG
+asszuan;Aswān;EG
+asuan;Aswān;EG
+asvan;Aswān;EG
+aseuwan;Aswān;EG
+asuwan;Aswān;EG
+as suways;Suez;EG
+askndryh;Alexandria;EG
+astan fywm;Al Fayyum;EG
+asmar;Asmara;ER
+asmehra;Asmara;ER
+asmera;Asmara;ER
+aszmara;Asmara;ER
+asamara;Asmara;ER
+aseumala;Asmara;ER
+asmrh;Asmara;ER
+asmrt;Asmara;ER
+asumara;Asmara;ER
+ashbylyt;Sevilla;ES
+ashjampla;Eixample;ES
+ashanpura;Eixample;ES
+astrasbwrg;Strasbourg;FR
+astwk an trnt;Stoke-on-Trent;GB
+ashaiman;Atsiaman;GH
+aschdod;Ashdod;IL
+asdod;Ashdod;IL
+asjdod;Ashdod;IL
+asntont;Ashdod;IL
+asot;Ashdod;IL
+aszdod;Ashdod;IL
+asdead;Ashdod;IL
+ashdwd;Ashdod;IL
+ashudoddo;Ashdod;IL
+astotu;Ashdod;IL
+asyudodeu;Ashdod;IL
+asumumbay;Mumbai;IN
+asanol;Āsansol;IN
+asanasola;Āsansol;IN
+asansoru;Āsansol;IN
+as sulajmanijja;Sulaymaniyah;IQ
+as sulaimaniya;Sulaymaniyah;IQ
+as sulaymaniyyah;Sulaymaniyah;IQ
+astan krmanshah;Kermanshah;IR
+asterabad;Gorgān;IR
+aspadana;Isfahan;IR
+asfhan;Isfahan;IR
+aslamshhr;Eslamshahr;IR
+astajankw;Trieste;IT
+asseugi si;Atsugi;JP
+asysaky;Isesaki;JP
+asahikava;Asahikawa;JP
+asakhikava;Asahikawa;JP
+asahykawa;Asahikawa;JP
+astano;Astana;KZ
+asztana;Astana;KZ
+aseutana;Astana;KZ
+astanh;Astana;KZ
+astant;Astana;KZ
+asutana;Astana;KZ
+asafi;Safi;MA
+asfi;Safi;MA
+asfy;Safi;MA
+askwbyt;Skopje;MK
+askwpyh;Skopje;MK
+aswgbw;Osogbo;NG
+asloa;Oslo;NO
+asalo;Oslo;NO
+aslw;Oslo;NO
+as seeb al jadidah;Seeb;OM
+as sib;Seeb;OM
+aslam abad;Islamabad;PK
+asounsion;Asunción;PY
+asounsyon;Asunción;PY
+asounthion;Asunción;PY
+assumptio;Asunción;PY
+assuncao;Asunción;PY
+assuncion;Asunción;PY
+asuns jon;Asunción;PY
+asuns on;Asunción;PY
+asunsaun;Asunción;PY
+asunsion;Asunción;PY
+asunsjon;Asunción;PY
+asunson;Asunción;PY
+asunsyon;Asunción;PY
+asunsyun;Asunción;PY
+asnshn;Asunción;PY
+asunshion;Asunción;PY
+asunsiyona;Asunción;PY
+asusi ona;Asunción;PY
+aswnsywn;Asunción;PY
+astrlytamak;Sterlitamak;RU
+astawrwpwl;Stavropol;RU
+asmwlnsk;Smolensk;RU
+ashhtehrkhuan;Astrakhan;RU
+ashttarkhan;Astrakhan;RU
+astarkhaan;Astrakhan;RU
+astiraxan;Astrakhan;RU
+astraca;Astrakhan;RU
+astrachan;Astrakhan;RU
+astrahan;Astrakhan;RU
+astrakan;Astrakhan;RU
+astraxan;Astrakhan;RU
+astraxon;Astrakhan;RU
+asztrahan;Astrakhan;RU
+asatrakhana;Astrakhan;RU
+aseuteulahan;Astrakhan;RU
+astrkhan;Astrakhan;RU
+asutorahan;Astrakhan;RU
+as sabya;Şabyā;SA
+astkhlm;Stockholm;SE
+astrwshn;Istaravshan;TJ
+asfrh;Isfara;TJ
+asfrt;Isfara;TJ
+aschabad;Ashgabat;TM
+aschchabad;Ashgabat;TM
+aschgabat;Ashgabat;TM
+asgabat;Ashgabat;TM
+ashabad;Ashgabat;TM
+ashabat;Ashgabat;TM
+ashgabad;Ashgabat;TM
+ashkabad;Ashgabat;TM
+ashkhabad;Ashgabat;TM
+ashqabad;Ashgabat;TM
+ashxabad;Ashgabat;TM
+ashxobod;Ashgabat;TM
+asjabad;Ashgabat;TM
+asjchabad;Ashgabat;TM
+asjchabat;Ashgabat;TM
+asjkhabad;Ashgabat;TM
+askabad;Ashgabat;TM
+askabat;Ashgabat;TM
+askhabad;Ashgabat;TM
+asnkampat;Ashgabat;TM
+asqabad;Ashgabat;TM
+asxabad;Ashgabat;TM
+aszchabad;Ashgabat;TM
+asagabata;Ashgabat;TM
+asakhabada;Ashgabat;TM
+asgabad;Ashgabat;TM
+ashigabato;Ashgabat;TM
+ashk abad;Ashgabat;TM
+asigabateu;Ashgabat;TM
+asyuhabateu;Ashgabat;TM
+asmanie;Osmaniye;TR
+askndrwn;İskenderun;TR
+asky shhr;Eskişehir;TR
+askdar;Üsküdar;TR
+astanbwl;Istanbul;TR
+astnbwl;Istanbul;TR
+astiki periochi kasoulou;Kasulu;TZ
+asatina;Austin;US
+astin;Austin;US
+astyn tgzas;Austin;US
+astwktwn;Stockton;US
+aspwkn;Spokane;US
+aslone;Athlone;ZA

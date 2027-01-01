@@ -1,0 +1,3046 @@
+#AE;Dubai
+Nāyf;25.271;55.303;531
+Nadd al Ḩumr;25.201;55.384;136
+#AF;Bamyan
+Nayak;34.734;66.953;0
+#AF;Kabul
+Qal‘ah-ye Na‘īm;34.400;69.167;0
+#AF;Kandahar
+Kishk-e Nakhūd;31.625;65.055;0
+Dê Nārkhēl Kêlay;32.432;65.635;0
+#AF;Kunar
+Nāṟay;35.220;71.523;0
+Narang;34.760;71.047;0
+#AF;Zabul
+Nāyak;32.572;66.774;0
+#AM;Ararat
+Narek;40.000;44.665;12
+#AM;Armavir
+Nalbandyan;40.064;43.989;44
+#AM;Shirak
+Nahapetavan;40.608;44.016;7
+#AM;Tavush
+Navur;40.867;45.342;11
+#AO;Cubango
+Nancova;-16.390;18.987;0
+#AO;Cunene
+Naulila;-17.202;14.681;0
+Namacunde;-17.306;15.845;0
+#AO;Moxico
+Nana Candundo;-11.516;23.016;0
+#AR;Chaco
+Napenay;-26.730;-60.617;31
+#AR;Formosa
+Laguna Naick-Neck;-25.222;-58.121;21
+#AR;Salta
+Nazareno;-22.510;-65.103;11
+#AR;San Luis
+Naschel;-32.917;-65.375;32
+#AT;Lower Austria
+Natschbach;47.711;16.098;9
+#AT;Styria
+Naas;47.254;15.601;2
+#AT;Tyrol
+Nassereith;47.317;10.833;23
+Natters;47.234;11.373;22
+Nauders;46.889;10.501;16
+Namlos;47.350;10.667;0
+Navis;47.131;11.540;0
+#AT;Upper Austria
+Naarn im Machlande;48.226;14.608;16
+Natternbach;48.397;13.750;11
+Nachdemsee;47.872;13.765;5
+#AU;Australian Capital Territory
+Narrabundah;-35.336;149.149;62
+#AU;New South Wales
+Narrabeen;-33.713;151.297;80
+Kosciuszko National Park;-36.264;148.482;79
+Narrabri;-30.325;149.783;79
+Narara;-33.396;151.335;78
+Narellan Vale;-34.050;150.744;72
+Nambucca Heads;-30.643;153.009;65
+Narraweena;-33.755;151.277;65
+Nambucca;-30.633;152.983;61
+North Narrabeen;-33.709;151.296;59
+Naremburn;-33.817;151.201;58
+Narwee;-33.947;151.069;56
+Narromine;-32.231;148.241;46
+Narrandera;-34.748;146.551;44
+Narellan;-34.043;150.732;36
+Narooma;-36.218;150.132;26
+Narrawallee;-35.312;150.464;12
+Nabiac;-32.098;152.376;12
+Nana Glen;-30.133;153.017;10
+North Narooma;-36.204;150.115;6
+#AU;Northern Territory
+Nakara;-12.371;130.877;20
+The Narrows;-12.426;130.860;6
+#AU;Queensland
+Nambour;-26.626;152.959;115
+Nanango;-26.672;152.002;36
+Nathan;-27.559;153.062;12
+Mount Nathan;-27.964;153.272;12
+Nanum;-12.645;141.862;11
+South Nanango;-26.750;151.967;8
+#AU;South Australia
+Naracoorte;-36.958;140.738;59
+Nairne;-35.035;138.912;49
+Nailsworth;-34.884;138.606;21
+Napperby;-33.157;138.116;6
+Nangwarry;-37.546;140.815;5
+#AU;Victoria
+Narre Warren South;-38.044;145.292;309
+Narre Warren;-38.033;145.300;277
+Narre Warren North;-37.983;145.317;76
+Nagambie;-36.785;145.154;19
+Nathalia;-36.058;145.204;18
+Nar Nar Goon;-38.082;145.570;10
+Nar Nar Goon North;-38.017;145.567;7
+Napoleons;-37.667;143.833;5
+#AU;Western Australia
+Narrogin;-32.933;117.178;42
+Mount Nasura;-32.138;116.025;31
+Nannup;-33.979;115.765;9
+#AZ;Baki
+Nardaran;40.556;50.006;77
+#AZ;Goygol Rayon
+Nadil;40.739;46.291;10
+#AZ;Naftalan
+Naftalan;40.508;46.820;86
+#BD;Chittagong
+Natun Pallānpāra;20.865;92.292;71
+Nāzirpāra;20.849;92.304;39
+Narayanpur;23.650;91.158;11
+#BD;Dhaka Division
+Nawāb Char;23.715;90.367;116
+Surjya Narayanpur;24.118;90.521;45
+Dasyu Nārāyanpur;24.135;90.544;25
+#BD;Khulna Division
+Nachnapāra;22.172;89.969;125
+Nalua;22.493;90.412;93
+Nātna;23.755;89.015;6
+#BD;Mymensingh Division
+Nazirpur;24.661;91.216;10
+#BE;Flanders
+Nazareth;50.957;3.594;109
+#BE;Wallonia
+Nalinnes;50.324;4.446;58
+Nassogne;50.128;5.343;51
+Naast;50.554;4.101;28
+Natoye;50.343;5.058;18
+Naninne;50.419;4.926;16
+Namêche;50.472;4.998;13
+Nadrin;50.164;5.678;6
+Nandrin;50.507;5.419;6
+#BF;Centre-Ouest
+Nanoro;12.687;-2.194;108
+#BF;Plateau-Central
+Nanom;12.100;-0.717;5
+Nagréongo;12.478;-1.201;0
+#BN;Brunei-Muara District
+Kampung Tanjong Nangka;4.876;114.828;38
+#BR;Amapá
+Serra do Navio;0.896;-52.002;50
+#BR;Goiás
+Nazário;-16.582;-49.882;82
+#BR;Mato Grosso
+Feliz Natal;-12.386;-54.920;106
+Nova Nazaré;-13.990;-51.799;45
+#BR;Minas Gerais
+Nazareno;-21.216;-44.611;82
+Engenheiro Navarro;-17.280;-43.950;64
+Naque;-19.230;-42.328;63
+Natércia;-22.120;-45.512;47
+Natalândia;-16.504;-46.493;35
+Nacip Raydan;-18.457;-42.249;25
+#BR;Paraíba
+Natuba;-7.641;-35.550;89
+Nazarezinho;-6.916;-38.325;72
+Frei Vital - Porto do Capim - Quinze de Nov - Nassau e Nova II;-7.115;-34.892;9
+#BR;Pernambuco
+Joaquim Nabuco;-8.624;-35.533;134
+#BR;Piauí
+Nazária;-5.349;-42.820;103
+Nazaré do Piauí;-6.973;-42.672;67
+Nossa Senhora de Nazaré;-4.633;-42.172;52
+Hugo Napoleão;-5.989;-42.556;35
+#BR;São Paulo
+Natividade da Serra;-23.376;-45.442;70
+Narandiba;-22.407;-51.524;57
+Nantes;-22.621;-51.237;27
+#BR;Tocantins
+Brejinho de Nazaré;-11.000;-48.566;48
+Nazaré;-6.372;-47.664;47
+Chapada da Natividade;-11.613;-47.750;32
+Natividade;-11.709;-47.728;0
+#BW;Central
+Nata;-20.217;26.183;78
+#BY;Homyel’ Voblasc’
+Narovlya;51.797;29.498;84
+#BY;Minsk
+Narach;54.910;26.708;34
+Narach;54.565;26.731;34
+Nasilava;54.304;26.782;13
+Natal’yewsk;53.727;28.433;7
+#BZ;Corozal District
+San Narciso;18.304;-88.521;28
+#CA;Alberta
+Nanton;50.350;-113.769;22
+#CA;British Columbia
+Nanoose Bay;49.272;-124.193;65
+Nakusp;50.250;-117.802;17
+Naramata;49.595;-119.594;16
+#CA;New Brunswick
+Nashwaaksis;45.980;-66.658;98
+Nackawic-Millville;46.078;-67.233;38
+Elsipogtog First Nation;46.585;-64.986;27
+Nauwigewauk;45.467;-65.899;15
+Nackawic;45.997;-67.240;10
+Cambridge-Narrows;45.812;-65.964;7
+#CA;Newfoundland and Labrador
+Nain;56.542;-61.695;12
+Natuashish;55.916;-61.124;9
+#CA;Northwest Territories
+Nahanni Butte;61.033;-123.386;0
+#CA;Nova Scotia
+Nantucket;44.675;-63.514;14
+#CA;Nunavut
+Naujaat;66.529;-86.244;12
+#CA;Ontario
+Greater Napanee;44.250;-76.949;159
+Napanee;44.250;-76.949;74
+Napanee Downtown;44.248;-76.951;15
+#CA;Quebec
+Napierville;45.186;-73.405;31
+Saint-Narcisse;46.564;-72.471;18
+Saint-Narcisse-de-Beaurivage;46.483;-71.233;12
+Saint-Nazaire-d'Acton;45.737;-72.619;8
+Namur;45.900;-74.933;6
+Saint-Nazaire;48.589;-71.552;0
+#CA;Saskatchewan
+Pelican Narrows;55.167;-102.934;19
+Buffalo Narrows;55.861;-108.479;10
+#CH;Glarus
+Näfels;47.098;9.064;40
+#CH;Ticino
+San Nazzaro;46.132;8.803;7
+#CH;Valais
+Naters;46.325;7.989;76
+#CH;Zurich
+Nänikon;47.370;8.689;16
+Nänikon / Nänikon (Dorfkern);47.371;8.693;12
+#CI;Bas-Sassandra District
+Naboville;5.099;-6.615;18
+Petit-Nado;4.762;-6.808;13
+Nane;4.659;-7.044;9
+#CI;Denguélé District
+Nafadougou;9.942;-7.563;23
+Nabagala;10.169;-7.660;17
+Nafanasienso;9.260;-7.436;12
+Naouna;10.328;-7.603;10
+#CI;Goh-Djiboua
+Nagadoukou;6.426;-5.781;88
+Nambézaria;5.650;-5.750;76
+Nasalilié;5.944;-5.694;11
+Nanéko;5.547;-5.240;11
+Nazia;6.244;-6.021;10
+#CI;Lacs District
+Nangokro;7.126;-4.725;23
+Nafana;7.606;-3.731;21
+Nandékro;7.311;-4.594;11
+Nandé Klokro;7.449;-4.576;7
+#CI;Lagunes District
+Nandibo Un;5.284;-4.921;57
+Nigui Nanon;5.281;-4.613;21
+Nanan;5.975;-4.796;9
+#CI;Montagnes
+Nanandy;6.742;-7.170;95
+Nané;7.688;-7.187;51
+Natta-Nord;6.936;-8.105;18
+Nata Dosseupleu;6.910;-8.294;10
+Napodiagouiné;7.253;-7.684;9
+Nata;7.293;-8.297;8
+#CI;Sassandra-Marahoue
+Brouafla-nattis;7.596;-6.518;95
+Namane;6.422;-6.682;81
+Nangrékro;6.929;-5.861;45
+Nahio;6.384;-6.227;42
+Nadiéta;6.572;-5.821;11
+Nadigbeu;6.756;-6.907;10
+#CI;Savanes District
+Napié;9.289;-5.583;76
+Nafoungolo;10.314;-5.448;67
+Nanbonkaha;9.741;-5.159;50
+Naniékaha;9.784;-5.143;30
+Nafoun;9.335;-6.212;30
+Nafana;9.191;-4.785;29
+Nankouroubélékaha;9.607;-5.456;24
+Nanlourougokaha;9.526;-5.612;21
+Natengboro;8.849;-5.617;21
+Nalého;10.298;-5.723;19
+Nagounanvogo;9.681;-5.518;19
+Nangakaha;9.567;-5.522;17
+Nalogo;10.150;-5.692;17
+Navokaha;9.268;-5.539;16
+Nassian;9.398;-4.480;15
+Nawalakaha;9.330;-5.645;14
+Nambira;10.130;-5.903;13
+Nanbékaha;9.290;-5.687;12
+Natoro;10.180;-5.520;12
+Namasélékaha;8.885;-5.750;10
+Naniasso;10.421;-6.479;10
+Nanakri;9.561;-5.831;10
+Nanakaha;9.368;-5.471;9
+Nanbatyouroukaha;9.309;-5.522;9
+Nazewekaha;8.958;-6.032;7
+Navonongokaha;9.331;-5.557;6
+Nagbélékaha;9.228;-6.102;6
+Nanbirgèkaha;9.532;-5.187;6
+#CI;Vallée du Bandama District
+Nangoniékaha;8.775;-5.230;40
+Naplékaha;8.179;-5.340;36
+Namahounondougou;8.127;-4.133;17
+Nassoulo;8.715;-4.739;14
+Naolo-Sobara;8.500;-4.617;13
+Natéré;8.100;-4.283;12
+Nanbanakaha;8.910;-5.162;11
+Natéré-Dioulasso;8.297;-4.324;11
+Namayondougou;8.103;-4.117;10
+Nabédjakaha;8.766;-5.528;9
+Nakala;8.462;-4.269;7
+#CI;Woroba
+Nakara;8.258;-5.637;91
+Nandala;8.095;-6.417;8
+#CI;Yamoussoukro
+Mahounou-Nanafoué;6.811;-5.138;24
+Nanan;6.763;-5.236;23
+#CI;Zanzan District
+Nassian;8.453;-3.472;62
+Namassi;7.947;-3.443;29
+Kouassi-Nawa;8.118;-2.911;21
+Nabodongo;7.888;-3.588;16
+Nagafou;7.892;-3.076;14
+Nagabaré;8.089;-3.197;12
+Nennguéré-Nagaré;8.178;-3.186;10
+Nafambéni;8.249;-2.709;8
+Nagabaré;8.136;-2.941;7
+#CL;O'Higgins Region
+Nancagua;-34.652;-71.197;90
+Peor Es Nada;-34.782;-71.040;14
+#CN;
+Nanyou, Shenzhen;22.500;113.923;93
+#CN;Anhui
+Nanfeng;31.069;119.215;0
+Nanyuankou;29.854;118.490;0
+#CN;Beijing
+Nanyuan;39.803;116.390;0
+Nanjiao;39.765;115.840;0
+Nanshao;40.206;116.280;0
+Nankou;40.236;116.125;0
+Nanfaxin;40.121;116.603;0
+Nandulehe;40.171;117.213;0
+Nancai;40.136;116.696;0
+#CN;Chongqing
+Nanyaojie;28.400;108.645;122
+Nantianhu;29.701;107.921;115
+Nanzhushan;29.238;107.183;77
+Nanmu;28.603;108.764;46
+Nanxi;31.113;108.837;0
+Nanping;29.541;106.588;0
+Nancheng;29.835;106.052;0
+#CN;Fujian
+Nanzhao;23.720;117.171;0
+Nanyu;25.978;119.216;0
+Nanyang;27.393;119.589;0
+Nanyang;26.357;117.967;0
+Nanyang;25.403;117.346;0
+Nanya;26.876;118.307;0
+Nantong;25.938;119.253;0
+Nanshan;25.599;116.496;0
+Nanshan;26.620;118.325;0
+Nanri;25.217;119.478;0
+Nanpu;24.255;117.546;0
+Nankou;26.626;117.418;0
+Nancheng;25.637;118.384;0
+Nanyang;25.027;116.953;0
+Nanling;25.771;119.496;0
+Nanhai;25.376;119.718;0
+Nanxia;26.281;117.874;0
+Nanjie;26.087;119.290;0
+#CN;Gansu
+Nanyang;33.957;104.643;123
+Nalang;34.515;103.701;73
+Nawu;34.954;102.913;69
+Nanhe;34.095;104.247;66
+Nanyu;33.718;104.413;41
+Nanhua;39.317;99.783;0
+Nanjie;35.736;107.635;0
+Nanqiu;36.900;106.723;0
+Nanhu;35.338;105.960;0
+Nangu;38.539;100.460;0
+Nankang;33.658;105.885;0
+Nanzhuang;36.069;107.982;0
+Nancha;40.410;95.663;0
+Nanjie;38.955;100.472;0
+Nanfeng;38.314;100.884;0
+#CN;Guangdong
+Nanhai;23.022;113.143;36672
+Nanshan;22.538;113.939;114
+Nanyuan Residential;22.541;114.095;94
+Nandong;22.718;113.834;82
+Nanshan Residential;22.533;113.930;73
+Nanchang, Shenzhen;22.598;113.842;51
+Nawu;22.004;110.587;0
+Nanxing;20.804;110.094;0
+Nantang;22.911;115.914;0
+Nantang;22.062;110.789;0
+Nanshui;22.033;113.240;0
+Nansheng;21.733;110.708;0
+Nanping;22.226;113.497;0
+Nanling;23.322;115.406;0
+Nanlang;22.492;113.537;0
+Nankou;24.274;115.988;0
+Nanjie;23.634;112.435;0
+Nanjiangkou;23.126;111.810;0
+Nangang;23.101;113.542;0
+Nancun;23.014;113.389;0
+Naji;22.121;112.160;0
+Nahuo;21.891;111.239;0
+Nanhai;21.473;111.027;0
+Nansheng;22.828;112.062;0
+Nansan;21.152;110.551;0
+Nan’ao;22.541;114.490;0
+Nanzhuang;22.988;113.003;0
+Nanmu;25.162;114.556;0
+Nanshan;23.490;115.967;0
+Nanxi;23.506;116.240;0
+Nanwan;23.350;115.510;0
+Nanjing;23.340;116.297;0
+Nancheng;23.025;113.744;0
+Nanshan;20.313;110.164;0
+Nanqiao;21.268;110.359;0
+Nandiao;21.252;110.446;0
+Nanwan;22.599;114.130;0
+Nanqi;24.725;116.314;0
+Nansha;22.804;113.568;0
+Nan’an;23.031;112.451;0
+#CN;Guangxi
+Napo Chengxiangzhen;23.479;105.792;0
+Nandan;24.982;107.542;0
+#CN;Guizhou
+Nangan;28.277;107.883;0
+#CN;Hainan
+Nanfeng;19.410;109.550;237
+Nanqiao;18.674;110.142;0
+Nanlü;19.250;110.075;0
+Nankun;19.321;109.942;0
+Nanbao;19.682;109.596;0
+Nankai;19.080;109.409;0
+Nansheng;18.728;109.597;0
+Nanlin;18.413;109.609;0
+#CN;Hebei
+Nanpi;38.041;116.695;0
+Nanniu;38.197;114.641;0
+Nanmeng;38.206;114.776;0
+Nandong;38.103;114.758;0
+Nandian;38.386;114.127;0
+Nancun;38.062;114.637;0
+Nandiantou;38.721;114.897;0
+Nandayue;38.475;114.791;0
+Nanqiao;38.515;114.562;0
+Nanyanchuan;38.475;114.230;0
+Nanxing;38.182;114.053;0
+Nanlou;38.268;114.547;0
+#CN;Heilongjiang
+Nanshan;47.313;130.280;0
+#CN;Henan
+Naodian;33.854;113.211;0
+Nanzhao;33.487;112.434;0
+Nanle;36.073;115.199;0
+Nanguzhuang;33.900;112.877;0
+Nanzhai;38.370;114.392;0
+#CN;Hubei
+Nanping;30.431;108.794;0
+Nanping;29.909;112.074;0
+Nanlinqiao;29.572;114.348;0
+Nanhuatang;33.116;110.910;0
+Nanhe;32.173;111.509;0
+Nanzhen;29.872;110.548;0
+Nancheng;31.208;113.697;0
+Nanjiao;31.713;113.350;0
+Nanhai;30.128;111.778;0
+Nankou;29.751;112.331;0
+Nanhe;30.493;113.774;0
+Nanyang;31.315;110.669;0
+Nanying;31.734;112.291;0
+Nanhe;30.593;115.630;0
+Nanhu;31.169;114.998;0
+#CN;Hunan
+Nanmuping;27.311;109.679;13
+Nandashan;29.012;112.714;0
+Nanshanping;29.317;110.894;0
+Nanmu;28.881;110.910;0
+Nanyuemiao;27.127;110.852;0
+Nanqiao;28.738;114.072;0
+Nanpinggang;29.065;111.685;0
+Nanping;29.067;111.686;0
+#CN;Inner Mongolia
+Naran Bulag;44.633;114.117;0
+Naketa;48.402;123.209;0
+Nalinggou;40.998;111.162;0
+#CN;Jiangsu
+Nansha;32.173;120.220;0
+Nanzha;31.855;120.241;0
+Nanyang;31.874;121.709;0
+Nanxiashu;31.630;119.939;0
+Nanshenzao;32.783;120.533;0
+Nanmo;32.595;120.277;0
+Nanhe;34.250;119.767;0
+Nangang;34.244;119.144;0
+Nanfeng;31.880;120.665;0
+Nandu;31.442;119.329;0
+Nancheng;34.562;119.224;0
+Nandu;31.428;119.373;0
+Nanchansi;31.562;120.300;0
+Nanyang;33.127;120.586;0
+#CN;Jiangxi
+Nanyuan;27.488;116.408;0
+Nanmiao;27.688;114.413;0
+Nankeng;26.604;115.668;0
+Nankang;29.447;116.041;0
+Nanjing;24.686;114.401;0
+Nanheng;24.702;114.798;0
+Nanfeng;29.263;116.561;0
+Nancun;27.310;115.920;0
+Nan’an;25.404;114.357;0
+Nanqiao;24.794;115.715;0
+Nantai;28.492;116.404;0
+Nanyan;28.399;117.448;0
+Nanshan;28.803;118.085;0
+Nanxinxiang;28.801;116.063;0
+Nanyang;29.735;115.516;0
+Nanmu;27.988;114.166;0
+Nan’an;27.813;115.229;0
+Nangang;28.090;114.842;0
+Nanyi;29.448;115.326;0
+#CN;Jilin
+Na’erhong;42.691;126.992;0
+Naozhi;41.926;127.024;0
+Nanping;42.263;129.204;0
+Nanguan;43.862;125.343;0
+#CN;Liaoning
+Nanzamu;41.969;124.411;0
+Nankouqian;41.987;124.601;0
+Nandianzi;41.282;124.370;0
+Nanjie;41.018;119.052;0
+#CN;Ningxia
+Nanliang Nongchang;38.667;106.200;78
+#CN;Qinghai
+Namsai;32.786;95.615;0
+Nanmenxia;36.991;101.907;0
+#CN;Shaanxi
+Nanxing;33.768;106.671;0
+Nanshe;34.773;109.111;0
+Nanfang;34.709;108.333;0
+Nanshi;34.360;108.462;0
+Nanwei;34.358;108.542;0
+Nanshi;34.651;109.628;0
+Nanzhihui;34.471;107.356;0
+Nanyang;34.488;107.930;0
+Nanzhai;34.657;107.174;0
+Nanping;33.015;106.390;0
+Nanzheng Chengguanzhen;33.005;106.935;0
+#CN;Shandong
+Nanhuang;36.978;121.792;0
+Nanchangshan;37.915;120.732;0
+Nanwang;37.763;120.793;0
+Nanchangshan;37.930;120.729;0
+#CN;Shanghai
+Nanxiang;31.300;121.312;0
+#CN;Shanxi
+Nanyulinxi;39.209;112.681;0
+Nanxindian;35.970;111.359;0
+Nanquan;39.420;113.177;0
+Nanjia;35.811;111.367;0
+Nanhezhong;39.485;113.257;0
+Nancun;35.464;112.796;0
+Nanjie;35.427;111.308;0
+Nanyulin;39.741;113.566;0
+#CN;Sichuan
+Nanjiang;32.354;106.832;0
+Nan’an;29.783;103.494;0
+#CN;Tianjin
+Nancang;39.204;117.136;35
+Nanrenfu;39.646;117.192;34
+Nancaicun;39.475;117.016;24
+Nanmaizhu;39.502;117.745;23
+Nanshi;39.127;117.182;0
+Nanyingmen;39.117;117.179;0
+#CN;Tibet
+Nangxian;29.047;93.088;0
+Namling;29.685;89.096;0
+Nailung;29.114;93.869;0
+Namaqie;31.534;91.417;0
+Nagqu;31.403;92.003;0
+Nanni;28.824;89.651;0
+Nam;29.468;90.930;0
+Narong;29.143;89.617;0
+Nanyi;29.183;94.190;0
+#CN;Yunnan
+Nansan;23.796;98.804;0
+Nansha;23.180;102.833;0
+Nanzhao;25.222;100.303;0
+Nayun;22.332;99.561;0
+Najiaying;24.183;102.739;0
+Nanyang;24.848;103.134;0
+Nahaping;28.432;103.858;0
+#CN;Zhejiang
+Nanyuan;27.477;119.778;0
+Nanxun;30.869;120.420;0
+Nantian;27.921;119.957;0
+Nanlu;30.641;119.872;0
+Nangaoqiao;30.921;120.098;0
+Nanxi;28.496;120.309;0
+Nanyue;28.186;121.080;0
+Nanshi;29.149;120.230;0
+Nanyang;30.263;120.443;0
+Nanfeng;28.859;120.737;0
+Nancheng;28.612;121.263;0
+#CO;Amazonas Department
+Puerto Nariño;-3.789;-70.356;21
+#CO;Antioquia
+Nariño;5.609;-75.177;32
+#CO;Cundinamarca
+Nariño;4.398;-74.827;12
+#CO;Huila Department
+Nátaga;2.544;-75.809;22
+#CO;Nariño
+Nariño;1.290;-77.357;29
+#CO;Santander Department
+Puente Nacional;5.877;-73.678;126
+#CR;Alajuela Province
+Naranjo;10.099;-84.378;119
+#CR;Guanacaste Province
+Nandayure;10.033;-85.200;16
+#CU;Camagüey
+Najasa;21.072;-77.744;0
+#CU;Guantánamo Province
+Naval Station Guantanamo Bay;19.916;-75.144;61
+#CU;Havana
+Naranjito;23.079;-82.377;272
+#CV;Santa Catarina
+Figueira das Naus;15.182;-23.732;12
+#CY;Ammochostos
+Ayia Napa;34.982;34.002;47
+#CZ;Central Bohemia
+Načeradec;49.610;14.906;10
+Nalžovice;49.699;14.371;5
+#CZ;Moravian-Silesian Region
+Návsí;49.587;18.759;39
+#CZ;Olomouc Region
+Náměšť na Hané;49.602;17.065;23
+Náklo;49.655;17.130;15
+#CZ;Pardubice Region
+Nasavrky;49.844;15.805;17
+Načešice;49.941;15.629;5
+#CZ;Plzeň Region
+Nalžovské Hory;49.331;13.545;12
+#CZ;South Bohemian Region
+Nadějkov;49.503;14.479;8
+#CZ;South Moravian
+Násedlovice;49.012;16.960;8
+#CZ;Vysocina
+Náměšť nad Oslavou;49.207;16.158;47
+#CZ;Zlín
+Napajedla;49.172;17.512;70
+Návojná;49.108;18.053;7
+#DE;Baden-Wurttemberg
+Nattheim;48.700;10.242;65
+#DE;Bavaria
+Naila;50.330;11.705;84
+Nabburg;49.453;12.180;60
+Nandlstadt;48.536;11.807;50
+Nagel;49.983;11.917;19
+#DE;Brandenburg
+Nauener Vorstadt;52.415;13.066;45
+#DE;Hesse
+Nauheim;49.951;8.463;105
+Naumburg;51.248;9.166;56
+#DE;Lower Saxony
+Nahrendorf;53.174;10.814;14
+Natendorf;53.080;10.470;9
+#DE;North Rhine-Westphalia
+Nachrodt-Wiblingwerde;51.317;7.617;69
+#DE;Rheinland-Pfalz
+Nackenheim;49.915;8.339;51
+Nassau;50.315;7.800;50
+Nastätten;50.199;7.859;43
+Nauort;50.467;7.633;23
+Nanzdietschweiler;49.450;7.450;13
+Nauroth;50.699;7.875;12
+Nack;49.746;8.003;6
+Nachtsheim;50.317;7.067;6
+Nannhausen;49.967;7.483;5
+Nattenheim;50.017;6.517;5
+Naunheim;50.250;7.317;4
+Nasingen;49.967;6.250;0
+#DE;Saarland
+Nalbach;49.383;6.783;97
+Namborn;49.522;7.141;76
+#DE;Saxony
+Naunhof;51.278;12.588;88
+Naundorf;51.257;13.108;27
+Narsdorf;51.017;12.717;19
+Nauwalde;51.418;13.410;11
+#DE;Saxony-Anhalt
+Nachterstedt;51.801;11.335;22
+Nauendorf;51.602;11.885;18
+#DE;Schleswig-Holstein
+Nahe;53.794;10.136;24
+#DE;Thuringia
+Nazza;51.115;10.335;7
+Naundorf;50.710;11.410;5
+Nauendorf;50.895;11.181;3
+Nausitz;51.317;11.333;2
+Nausnitz;50.950;11.733;1
+#DK;Zealand
+Nakskov;54.830;11.136;120
+Nagelsti;54.748;11.845;5
+#DZ;Naama
+Naama;33.267;-0.317;146
+#EC;Azuay
+Nabón;-3.339;-79.066;0
+#EC;Bolívar
+Las Naves;-1.286;-79.315;0
+#EC;Canar
+Nazón;-2.702;-78.910;0
+#EC;Imbabura
+San Francisco de Natabuela;0.338;-78.194;0
+#EC;Loja
+Nambacola;-4.141;-79.431;0
+#EC;Napo
+Puerto Napo;-1.042;-77.794;0
+#EC;Pichincha
+Nayón;-0.158;-78.439;0
+#EE;Ida-Virumaa
+Narva-Jõesuu;59.459;28.041;27
+#EG;Cairo
+Madīnat an Naşr;30.067;31.300;6684
+#ES;Andalusia
+Navas de San Juan;38.184;-3.316;51
+#ES;Aragon
+Herrera de los Navarros;41.210;-1.083;6
+Naval;42.195;0.152;3
+Villar de los Navarros;41.159;-1.042;1
+Navardún;42.513;-1.148;1
+#ES;Asturias
+Cangas del Narcea;43.183;-6.550;146
+Navia;43.535;-6.719;90
+Muros de Nalón;43.543;-6.103;18
+Nava;43.358;-5.511;0
+#ES;Basque Country
+Navaridas;42.546;-2.627;2
+#ES;Canary Islands
+Nazaret;29.038;-13.564;100
+Puerto Naos;28.586;-17.910;10
+#ES;Castille and León
+Las Navas del Marqués;40.602;-4.334;50
+Nava de la Asunción;41.156;-4.488;27
+Paredes de Nava;42.154;-4.692;23
+Navaluenga;40.411;-4.709;21
+Nava del Rey;41.330;-5.081;21
+Navas de Oro;41.196;-4.438;14
+Navalmanzano;41.216;-4.256;12
+Navalperal de Pinares;40.594;-4.411;12
+Navaleno;41.838;-3.004;10
+Nava de Arévalo;40.978;-4.776;9
+Fuentes de Nava;42.083;-4.783;8
+San Juan de la Nava;40.479;-4.682;6
+Navasfrías;40.297;-6.820;6
+Navalmoral;40.460;-4.769;5
+Navarrevisca;40.364;-4.894;4
+Navalosa;40.402;-4.930;4
+Navales;40.789;-5.479;4
+Navafría;41.055;-3.825;3
+Navatalgordo;40.415;-4.872;3
+Navalacruz;40.440;-4.931;3
+Navarredonda de la Rinconada;40.607;-6.012;3
+Narros de Matalayegua;40.699;-5.927;3
+Navianos de Valverde;41.953;-5.818;3
+Cevico Navero;41.861;-4.185;3
+Nava de Roa;41.613;-3.964;2
+Navahondilla;40.325;-4.497;2
+Narros del Castillo;40.859;-5.060;2
+Nava de Sotrobal;40.890;-5.286;2
+Navacepedilla de Corneja;40.486;-5.184;2
+Nava de Francia;40.536;-6.116;1
+Navacarros;40.398;-5.714;1
+Narros de Saldueña;40.873;-4.869;1
+Navalilla;41.341;-3.932;1
+Nava del Barco;40.293;-5.540;1
+Narrillos del Álamo;40.567;-5.466;1
+Navalperal de Tormes;40.353;-5.301;1
+Navares de Enmedio;41.381;-3.723;1
+Navamorales;40.476;-5.479;1
+Nava de Béjar;40.475;-5.679;1
+Navatejares;40.336;-5.532;1
+Nafría de Ucero;41.723;-3.095;1
+Navaescurial;40.472;-5.278;1
+Navares de Ayuso;41.374;-3.707;1
+Narrillos del Rebollar;40.665;-4.966;1
+Navalmoral de Béjar;40.423;-5.783;1
+Navadijos;40.425;-5.083;1
+Narros;41.849;-2.295;1
+Navaquesera;40.426;-4.911;0
+Navas de Bureba;42.681;-3.327;0
+Narros del Puerto;40.541;-4.993;0
+Navares de las Cuevas;41.414;-3.751;0
+Navarredondilla;40.454;-4.822;0
+Navarredonda de Gredos;40.361;-5.133;0
+#ES;Castille-La Mancha
+Navahermosa;39.635;-4.470;41
+Nambroca;39.798;-3.944;29
+Los Navalmorales;39.725;-4.642;28
+Los Navalucillos;39.667;-4.642;27
+Navalcán;40.067;-5.083;22
+Fuente de Pedro Naharro;39.924;-3.009;13
+Navamorcuende;40.157;-4.786;7
+La Nava de Ricomalillo;39.650;-4.991;6
+Navas de Jorquera;39.283;-1.717;5
+Navas de Estena;39.495;-4.522;4
+Navalpino;39.226;-4.591;3
+Narboneta;39.750;-1.467;1
+Navalmoralejo;39.739;-5.144;1
+#ES;Catalonia
+Navas;41.418;2.186;221
+Navàs;41.900;1.878;57
+Navarcles;41.752;1.904;55
+Navata;42.224;2.861;9
+Coll de Nargó;42.175;1.317;6
+Nalec;41.550;1.117;0
+#ES;Extremadura
+Navalvillar de Pela;39.094;-5.468;47
+Navaconcejo;40.177;-5.831;21
+Navas del Madroño;39.623;-6.653;15
+La Nava de Santiago;39.063;-6.505;9
+Navezuelas;39.509;-5.438;7
+Navalvillar de Ibor;39.584;-5.413;4
+#ES;Galicia
+Navia de Suarna;42.967;-7.000;17
+#ES;La Rioja
+Nájera;42.418;-2.729;78
+Nalda;42.335;-2.487;10
+Navajún;41.967;-2.100;0
+Navarrete;42.431;-2.565;0
+#ES;Madrid
+Navalquejigo;40.607;-4.050;30
+Navacerrada;40.729;-4.017;24
+Navas del Rey;40.386;-4.251;23
+Navalagamella;40.469;-4.123;17
+Navalafuente;40.821;-3.673;8
+#ES;Navarre
+Navascués;42.718;-1.117;2
+Nazar;42.637;-2.280;1
+#ES;Valencia
+Náquera;39.650;-0.417;38
+Navarrés;39.102;-0.695;29
+Navajas;39.883;-0.500;6
+#FI;Ostrobothnia
+Närpes;62.473;21.337;96
+#FI;Paijat-Hame
+Nastola;60.948;25.929;149
+#FI;Pirkanmaa
+Nalkala;61.495;23.758;35
+#FI;Satakunta
+Nakkila;61.367;22.000;49
+#FI;Southwest Finland
+Nagu;60.194;21.910;14
+#FJ;Central
+Navua;-18.223;178.170;58
+#FM;Chuuk
+Namoluk;5.924;153.152;0
+#FR;Auvergne-Rhône-Alpes
+Nantua;46.153;5.606;43
+Saint-Nazaire-les-Eymes;45.249;5.853;25
+Naucelles;44.959;2.419;18
+Nâves-Parmelan;45.935;6.192;10
+Nangy;46.155;6.306;9
+Peisey-Nancroix;45.546;6.756;7
+Nandax;46.098;4.166;6
+Saint-Nazaire-en-Royans;45.060;5.250;5
+Nattages;45.731;5.764;5
+#FR;Bourgogne-Franche-Comté
+Navenne;47.609;6.162;18
+Nancray;47.245;6.183;11
+Saint-Gengoux-le-National;46.615;4.663;11
+Varennes-lès-Narcy;47.232;3.063;8
+Granges-Narboz;46.882;6.319;7
+Naisey-les-Granges;47.217;6.250;6
+Nanton;46.620;4.817;6
+Lessard-le-National;46.866;4.838;6
+Nantilly;47.458;5.527;5
+Narcy;47.237;3.069;5
+#FR;Brittany
+Naizin;47.990;-2.833;16
+#FR;Centre-Val de Loire
+Nazelles-Négron;47.433;0.950;38
+Naveil;47.796;1.032;19
+Nargis;48.111;2.756;12
+Saint-Christophe-sur-le-Nais;47.617;0.478;10
+Nançay;47.350;2.193;8
+Vicq-sur-Nahon;47.106;1.539;8
+La Chapelle-aux-Naux;47.318;0.427;5
+#FR;Grand Est
+Essey-lès-Nancy;48.705;6.227;81
+Laneuveville-devant-Nancy;48.657;6.227;52
+Saulxures-lès-Nancy;48.689;6.244;40
+Saint-Nabord;48.052;6.582;40
+Fléville-devant-Nancy;48.625;6.203;27
+Nousseviller-Saint-Nabor;49.121;6.969;10
+Naives-Rosières;48.783;5.217;9
+Nayemont-les-Fosses;48.297;7.007;8
+Beine-Nauroy;49.249;4.216;8
+Natzwiller;48.438;7.257;7
+Saint-Nabor;48.447;7.423;5
+#FR;Hauts-de-France
+Nanteuil-le-Haudouin;49.141;2.811;34
+Ablain-Saint-Nazaire;50.393;2.709;19
+Naours;50.037;2.277;11
+Nauroy;49.953;3.255;7
+Naves;50.203;3.317;6
+#FR;New Aquitaine
+Naintré;46.763;0.483;56
+Nay;43.180;-0.262;35
+Narrosse;43.703;-1.008;28
+Naves;45.314;1.767;24
+Nantiat;46.009;1.173;17
+Nanteuil;46.412;-0.174;16
+Nanteuil-en-Vallée;46.001;0.322;14
+Navailles-Angos;43.414;-0.342;13
+Navarrenx;43.322;-0.760;13
+Nantheuil;45.414;0.944;10
+Saint-Nazaire-sur-Charente;45.937;-1.052;9
+Sault-de-Navailles;43.548;-0.674;8
+Jugeals-Nazareth;45.081;1.559;7
+Naujac-sur-Mer;45.255;-1.025;7
+Naillat;46.264;1.637;6
+Narcastet;43.251;-0.320;6
+Saint-Martial-de-Nabirat;44.745;1.258;5
+Naujan-et-Postiac;44.789;-0.182;5
+#FR;Normandy
+Urville-Nacqueville;49.674;-1.737;23
+Nassandres;49.126;0.736;15
+#FR;Occitanie
+Saint-Nazaire;42.667;2.991;26
+Naucelle;44.198;2.342;21
+Saint-Nazaire-d'Aude;43.245;2.894;18
+Nages-et-Solorgues;43.791;4.230;14
+Nailloux;43.356;1.623;14
+Saint-Nauphary;43.965;1.428;13
+Saint-Nazaire;44.198;4.624;12
+Nant;44.022;3.301;9
+Najac;44.220;1.979;8
+Navès;43.566;2.223;7
+Saint-Nazaire-de-Pézan;43.644;4.120;6
+Le Nayrac;44.613;2.663;6
+Nasbinals;44.662;3.046;5
+#FR;Pays de la Loire
+Nalliers;46.471;-1.030;20
+#FR;Provence-Alpes-Côte d'Azur
+Nans-les-Pins;43.371;5.782;34
+#FR;Île-de-France
+Nangis;48.555;3.013;83
+Nandy;48.583;2.563;67
+Nanteuil-lès-Meaux;48.929;2.896;55
+Saint-Loup-de-Naud;48.533;3.200;9
+Nanteau-sur-Lunain;48.257;2.811;7
+Nainville-les-Roches;48.506;2.495;5
+Nanteuil-sur-Marne;48.978;3.220;5
+#GB;England
+Narborough;52.578;-1.210;63
+Nailsworth;51.694;-2.220;54
+Nash Mills;51.724;-0.447;38
+Navenby;53.107;-0.525;29
+Nanpean;50.369;-4.869;26
+Nafferton;54.020;-0.392;24
+Napsbury Park;51.722;-0.313;15
+Narborough;52.683;0.583;11
+Nayland;51.972;0.871;9
+Napton on the Hill;52.249;-1.318;9
+Nappa Scar;54.314;-2.057;9
+Nassington;52.553;-0.434;8
+Nawton;54.255;-0.992;8
+Naseby;52.394;-0.989;7
+#GB;Scotland
+Nairn;57.581;-3.880;102
+#GB;Wales
+Narberth;51.798;-4.743;23
+Nantgaredig;51.871;-4.189;5
+Nash;51.549;-2.946;0
+#GE;Guria
+Nasakirali;41.973;42.065;26
+Naruja;41.907;41.954;21
+#GE;Samegrelo and Zemo Svaneti
+Narazeni;42.372;41.911;23
+#GE;Tbilisi
+Nasaguri;41.713;44.994;15
+#GL;Kujalleq
+Narsaq;60.913;-46.051;13
+Nanortalik;60.142;-45.241;12
+#GN;Kankan Region
+Bate Nafadji;10.667;-9.267;0
+Nabou;11.983;-9.533;0
+#GR;Peloponnese
+Náfplio;37.569;22.807;146
+#GR;South Aegean
+Náxos;37.106;25.376;71
+Náousa;37.122;25.240;31
+#GR;Thessaly
+Nartháki;39.243;22.487;10
+#GR;West Greece
+Náfpaktos;38.392;21.828;134
+#GT;Santa Rosa Department
+Santa Cruz Naranjo;14.388;-90.370;63
+#HK;Eastern District
+Nam Fung Sun Chuen;22.282;114.215;69
+#HK;Sha Tin
+Nai Chung;22.431;114.258;50
+#HK;Sham Shui Po District
+Nam Shan Estate;22.335;114.172;62
+Nam Cheong Estate;22.326;114.157;47
+#HN;Choluteca Department
+Namasigüe;13.205;-87.139;18
+#HN;Cortés Department
+Naco;15.391;-88.183;40
+Los Naranjos;14.944;-88.037;17
+#HN;Santa Bárbara Department
+Naranjito;14.953;-88.683;38
+#HN;Valle Department
+Nacaome;13.539;-87.489;139
+#HR;Bjelovar-Bilogora
+Narta;45.833;16.786;6
+#HR;County of Osijek-Baranja
+Našice;45.489;18.088;73
+Markovac Našički;45.500;18.120;14
+Breznica Našička;45.537;18.206;5
+#HR;Primorje-Gorski Kotar
+Naglići;45.512;14.923;0
+#HU;Baranya
+Nagydobsza;46.033;17.667;7
+#HU;Bekes County
+Nagyszénás;46.683;20.667;56
+#HU;Borsod-Abaúj-Zemplén
+Nagybarca;48.250;20.533;9
+#HU;Budapest
+Nagyhangács;47.455;19.222;8
+#HU;Bács-Kiskun
+Nagybaracska;46.042;18.906;24
+#HU;Fejér
+Nagyvenyim;46.958;18.864;40
+Nádasdladány;47.138;18.240;19
+Nagykarácsony;46.871;18.772;14
+#HU;Győr-Moson-Sopron
+Nagycenk;47.604;16.697;19
+#HU;Hajdú-Bihar
+Nádudvar;47.417;21.167;91
+Nagyrábé;47.200;21.333;24
+#HU;Heves County
+Nagyréde;47.765;19.848;33
+Nagyfüged;47.687;20.106;18
+Nagytálya;47.817;20.417;9
+Nagyvisnyó;48.133;20.433;8
+Nagyút;47.717;20.167;7
+#HU;Komárom-Esztergom
+Nagyigmánd;47.641;18.081;31
+Naszály;47.703;18.258;22
+#HU;Nógrád
+Nagyoroszi;48.005;19.090;18
+Nagylóc;48.034;19.578;14
+Nagybárkány;47.997;19.701;6
+#HU;Pest County
+Naphegy;47.488;19.025;247
+Nagytétény;47.395;18.986;120
+Nagykáta;47.415;19.744;118
+Nagykovácsi;47.581;18.885;88
+Nagytarcsa;47.531;19.283;67
+Nagymaros;47.793;18.960;50
+Nagybörzsöny;47.935;18.824;6
+#HU;Somogy County
+Nagyatád;46.230;17.358;103
+Nagybajom;46.392;17.511;35
+#HU;Szabolcs-Szatmár-Bereg
+Nagykálló;47.875;21.841;108
+Nagyecsed;47.865;22.392;69
+Nagyhalász;48.133;21.761;59
+Napkor;47.938;21.868;38
+Nagydobos;48.058;22.304;23
+Nagycserkesz;47.967;21.533;19
+#HU;Tolna County
+Nagydorog;46.627;18.656;28
+Nagymányok;46.279;18.455;25
+#HU;Vas County
+Nádasd;46.968;16.611;13
+#HU;Zala County
+Nagyrécse;46.490;17.052;11
+#ID;Banten
+Nambo;-6.492;105.951;0
+Nagreg;-6.256;106.006;0
+Nagrog;-6.318;106.034;0
+Nagreg;-6.219;106.089;0
+#ID;Central Java
+Narukan;-6.694;111.583;0
+#ID;Central Kalimantan
+Nanga Bulik;-2.162;111.489;0
+#ID;East Java
+Napel;-8.109;112.710;0
+Nambak Tengah;-8.009;111.446;0
+Nampera;-7.158;113.555;0
+Naga;-7.044;113.693;0
+Nakajah;-6.946;112.911;0
+Nanger;-6.984;113.307;0
+Naekan;-6.926;113.741;0
+Naikan;-6.917;113.753;0
+Nangger;-7.033;113.633;0
+#ID;East Nusa Tenggara
+Naisano Dua;-9.598;123.770;23
+Napu;-9.396;119.926;0
+Nangaroro;-8.787;121.392;0
+Nangalimang;-8.647;122.206;0
+Nangalili;-8.777;120.131;0
+Nangahale;-8.559;122.507;0
+Namosain;-10.173;123.558;0
+Nangapanda;-8.793;121.469;0
+Nanganumba;-8.470;121.223;0
+Nangahurebukitpermai;-8.563;122.159;0
+Nangahure;-8.570;122.166;0
+Narang;-8.777;120.369;0
+Naiola;-9.548;124.505;0
+Natarleba;-8.514;122.541;0
+Natarmage;-8.603;122.567;0
+Nasawewe;-8.883;121.280;0
+Naru;-8.764;120.986;0
+Nangahaledoi;-8.633;122.319;0
+Nangakeo;-8.795;121.568;0
+Nahura;-10.461;121.870;0
+Naikoten Dua;-10.173;123.598;0
+Naimata;-10.184;123.641;0
+Naibonat;-10.103;123.826;0
+Naifalo;-9.976;123.873;0
+Naikolan;-10.052;123.921;0
+Naensaet;-9.986;124.332;0
+Naukae;-9.825;124.431;0
+Naip;-10.038;124.343;0
+Narawayong;-8.291;123.239;0
+Natargran;-8.614;122.420;0
+Natakoli;-8.713;122.427;0
+Natu;-8.340;121.741;0
+Nangabere;-8.817;119.965;0
+Nao;-8.494;120.734;0
+#ID;Lampung
+Natar;-5.309;105.193;0
+#ID;North Sumatra
+Nainggolan;2.436;98.885;118
+Natal;0.563;99.110;0
+#ID;West Java
+Naringgul;-7.334;107.328;0
+Nangtang;-7.348;107.987;0
+Nangkaruka;-7.433;107.646;0
+Nangela;-7.206;108.536;0
+Nagrak;-6.895;106.465;0
+Nagraksari;-7.279;106.623;0
+Nagrak;-7.336;106.553;0
+Nangoh;-7.644;107.723;0
+Nagasari;-7.372;106.959;0
+Nagrak;-7.446;107.596;0
+Najeng;-7.236;106.950;0
+Nangerang;-7.110;106.799;0
+Nagaracinta;-7.293;107.814;0
+Nangoh Tonggoh;-7.267;107.848;0
+Nagrog;-7.660;107.984;0
+Nangkapayung;-7.460;107.922;0
+Nagara Tengah;-7.193;107.884;0
+Nagrog Wetan;-7.207;107.947;0
+Nangerang;-7.236;107.921;0
+Nangkasari;-7.098;107.883;0
+Nagrog;-7.390;108.030;0
+Nanggorak;-7.316;108.100;0
+Nangewer;-7.314;108.070;0
+Nangerang;-7.756;108.225;0
+Nangkasari;-7.527;108.177;0
+Nagrok;-7.375;108.165;0
+Nagarasari;-7.300;108.221;0
+Nanggela;-7.133;108.132;0
+Nanggela;-7.242;108.196;0
+Nanggewer;-7.102;108.163;0
+Nagrog;-7.035;107.230;0
+Desa Nasol;-7.282;108.290;0
+Nagarakembang;-7.040;108.334;0
+Nangka;-7.007;108.471;0
+Nagrak;-7.563;108.695;0
+Nangewer;-7.249;108.407;0
+#ID;West Kalimantan
+Nangah Pinoh;-0.333;111.733;0
+#ID;West Nusa Tenggara
+Narmada;-8.591;116.202;0
+Nangaraba;-8.315;118.768;0
+Nae;-8.565;118.982;0
+Naru;-8.572;118.993;0
+Naebugis;-8.577;119.007;0
+#IL;
+Na'ale;31.962;35.066;29
+Kfar NaOranim;31.920;35.037;23
+Nahliel;31.974;35.140;7
+#IL;Central District
+Na‘an;31.883;34.858;17
+#IL;Haifa
+Naẖsholim;32.614;34.920;7
+#IL;Jerusalem
+Naẖal Teqoa‘;31.654;35.228;39
+‘Ein Naqūbā;31.794;35.121;38
+Naẖshon;31.831;34.955;6
+Naẖam;31.767;35.004;6
+#IL;Northern District
+Naḥf;32.933;35.318;140
+Nā‘ūra;32.614;35.392;25
+Nayn;32.630;35.349;20
+Nahalal;32.690;35.196;9
+Sde Naẖum;32.527;35.482;8
+#IL;Southern District
+Naẖala;31.659;34.794;7
+#IN;Andhra Pradesh
+Nārāyanapuram;14.704;77.578;142
+Nāgireddipalli;14.270;79.101;123
+Nārāyanavanam;13.426;79.589;114
+Narasingāpuram;13.608;79.317;109
+Nallamadu;16.880;81.355;82
+Nakkāpalle;17.408;82.717;76
+pedda nakkalapalem;15.867;80.162;25
+#IN;Arunachal Pradesh
+Namsai;27.669;95.864;142
+#IN;Assam
+Nāzirā;26.916;94.736;143
+Nahira;26.109;91.470;118
+Durga Nagar Part-V;24.881;92.882;91
+Naryanpur;26.950;93.858;60
+Naubaisa Goan;26.796;94.216;50
+Nakhula Grant;26.122;92.210;38
+Laharijan Natun Bosti;25.912;93.691;25
+Anand Nagar;26.224;90.227;20
+#IN;Bihar
+Nautan;26.720;84.475;0
+#IN;Chhattisgarh
+Nagri;20.346;81.960;133
+Nawagarh;21.901;81.613;105
+Naya Baradwar;22.010;82.818;88
+Narharpur;20.449;81.620;65
+Nai-Ledri;23.177;82.199;53
+#IN;Delhi
+Nangli Sakrawat;28.622;76.992;377
+#IN;Goa
+Navelim;15.533;73.983;125
+Navelim;15.259;73.966;123
+#IN;Gujarat
+Nandelav;21.720;72.996;136
+Naliya;23.261;68.827;106
+Nanakwada;20.603;72.922;102
+Nari;21.773;72.073;95
+Nandej;22.896;72.679;92
+Nandesari INA;22.406;73.095;83
+Nasvadi;22.045;73.732;81
+Mota Natava;23.174;74.045;60
+Naroda;23.070;72.657;54
+Nava Bhildi;24.191;72.006;50
+Harsiddhi Society, Ram Talavadi, Mission Road, Nadiad;22.705;72.843;0
+#IN;Haryana
+Nagīna;27.917;76.982;114
+Nāngal Chaudhri;27.893;76.112;85
+Nanhera;30.319;76.848;60
+#IN;Himachal Pradesh
+Nālāgarh;31.042;76.723;107
+Nagrota;32.057;76.091;61
+Nagrota Bagwān;32.107;76.377;59
+Nādaun;31.783;76.343;48
+Nagar;32.138;77.174;20
+Naina Devi;31.306;76.536;12
+Nārkanda;31.257;77.461;9
+#IN;Jammu and Kashmir
+Nawānshahr;32.765;74.528;149
+Nagrota;32.801;74.913;138
+Nāushahra;33.157;74.240;104
+Nagam;33.926;74.792;74
+#IN;Jharkhand
+Nagri Kalan;23.816;86.344;94
+Narra;23.782;86.101;54
+Nandkharki;23.782;86.192;44
+#IN;Karnataka
+Nadisāl;13.133;74.778;116
+Tirumakūdal Narsipur;12.212;76.902;100
+Nandgad;15.577;74.569;88
+Narikombu;12.885;75.054;78
+Narasimharājapura;13.611;75.512;78
+Navoor;12.891;75.085;54
+#IN;Kerala
+Narath;11.960;75.389;131
+Natathara;10.509;76.259;120
+#IN;Madhya Pradesh
+Naīgarhi;24.787;81.779;104
+Nārāyangarh;24.271;75.050;102
+Namli;23.461;75.060;98
+Swroop Nagar;23.827;77.942;73
+Nagri;23.848;75.144;70
+Naurhiya;24.207;82.565;65
+Nānpur;22.270;74.527;56
+Naubasta;24.564;81.185;44
+#IN;Maharashtra
+Navi Mumbai;19.037;73.016;26000
+Shivaji Nagar;18.530;73.853;10000
+Shivaji Nagar;20.126;79.034;139
+Nāgothana;18.542;73.135;125
+Nālvādi;20.757;78.622;121
+Nagapur;19.159;74.701;118
+Nachane;16.984;73.339;117
+Nānda;19.772;79.131;94
+Naoghar;18.892;72.986;66
+Navkawada;19.920;79.108;56
+Nadgaon Tarf Birwadi;18.101;73.456;49
+Nandgaon;19.901;79.306;38
+Nāgalwāri;21.121;78.960;26
+Naigaon Dattapur;20.244;76.575;25
+Nashirabad;20.586;77.153;5
+#IN;Nagaland
+Naginimora;26.815;94.811;81
+#IN;Punjab
+Nāg;31.730;74.942;94
+Narot Mehra;32.267;75.565;89
+Fateh Nangal;31.945;75.319;77
+Derā Nānak;32.037;75.028;75
+Khambra on Nakodar Road;31.274;75.557;55
+Nagar;31.042;75.837;32
+Nathewāl;31.163;75.692;11
+Nat;31.085;75.553;10
+Bila Nawāb;31.148;75.432;7
+#IN;Sikkim
+Namchi;27.165;88.364;122
+Nayabazar;27.147;88.280;12
+Naya Bāzār;27.131;88.240;10
+#IN;Tamil Nadu
+Nannilam;10.879;79.611;126
+Naduvattam;11.481;76.544;117
+Naranapuram;9.451;77.835;117
+Nasiyanūr;11.338;77.641;110
+Nangavalli;11.762;77.891;108
+Nāttarampalli;12.592;78.512;104
+Nāgojanahalli;12.357;78.289;100
+Gāndhī Nagar;13.006;80.254;98
+Nathampannai;10.409;78.792;89
+Nadaikavu;8.291;77.148;87
+Nazarathpettai;13.047;80.080;87
+Nandambakkam;12.978;80.068;85
+Nambutalai;9.728;79.007;79
+Nallūr;8.870;77.517;78
+Nallakavundanpālaiyam;11.592;78.014;78
+Nattalam;8.280;77.235;77
+Nāvalūr;12.845;80.226;76
+Nachiyar Koil;10.920;79.446;75
+Nanguneri;8.493;77.658;70
+Narasingam;9.966;78.183;60
+Nāttarasankottai;9.869;78.553;59
+Nāgamangalam;10.706;78.619;58
+Nallippālaiyam;11.239;78.149;51
+Nallampatti;11.343;77.537;39
+Nangilickondan;12.255;79.475;30
+#IN;Telangana
+Nārsingi;17.390;78.357;94
+Narsāpuram;18.100;78.880;66
+Nārsingi;18.045;78.425;64
+#IN;Tripura
+Narsingarh;23.910;91.251;74
+#IN;Uttar Pradesh
+Nawābganj;26.497;80.309;108
+Nandgaon;27.711;77.387;104
+Nagrām;26.619;81.140;99
+Nadīgaon;26.108;79.023;76
+Nadrālā;27.418;79.152;21
+Nagla Panchi;27.113;79.121;10
+#IN;Uttarakhand
+Narendranagar;30.162;78.287;47
+#IN;West Bengal
+Narendrapur;22.648;88.072;74
+Naikuli;22.668;88.100;16
+#IQ;Basra
+Nāḩiyat Baḩār;30.176;48.398;0
+Nāḩiyat ‘Atbah;30.481;48.014;0
+#IQ;Erbil
+Nāḩiyat Hīrān;36.279;44.488;0
+#IQ;Maysan
+Nāḩiyat Alī ash Sharqī;32.117;46.736;233
+Nāḩiyat Alī ash Sharqī;32.123;46.749;0
+#IR;Alborz Province
+Shahrak-e Nahāl Va Baz̄r;35.790;50.950;20
+#IR;Ardabil Province
+Namīn;38.427;48.484;137
+Nah Neh Karān;38.371;48.522;9
+#IR;Bushehr
+Naz̧ar Āqā;29.377;51.182;26
+#IR;Chaharmahal and Bakhtiari
+Naqneh;31.932;51.329;99
+Nāghān;31.936;50.732;61
+Nāfech;32.424;50.787;41
+Nāghān-e Soflá;31.524;50.757;18
+#IR;East Azerbaijan
+Naz̧arlū;38.180;45.913;38
+Narjābād;37.324;46.179;16
+Namrūr;38.295;46.932;14
+Nahand;38.253;46.469;11
+Nānesā’;37.431;45.925;8
+#IR;Fars
+Naşrābād;29.583;52.643;43
+Narmān;27.502;53.011;9
+Naşīrābād;28.282;55.212;8
+#IR;Gilan Province
+Navīdeh;37.265;49.735;10
+#IR;Golestan
+Khājeh Nafas;36.994;54.095;51
+Narāb;37.015;55.591;22
+#IR;Hamadan Province
+Nāmīleh;34.273;48.821;30
+Navār;35.349;49.056;16
+Nanaj;34.420;48.754;8
+#IR;Hormozgan
+Nakhl-e Ebrāhīmī;27.131;56.915;21
+Shahrak-e Nāmjū;27.339;56.334;14
+#IR;Isfahan
+Naşrābād;32.279;52.063;64
+Qal‘eh-ye Nāz̧er;32.884;50.817;12
+Nasīmābād;32.809;50.947;8
+#IR;Kerman
+Narmāshīr;28.952;58.698;52
+#IR;Khuzestan
+Kūt-e Navāşer;31.223;48.660;56
+Naddāfīyeh;31.605;48.883;24
+#IR;Kohgiluyeh and Boyer-Ahmad
+Maḩalleh-ye Najafābād;30.632;51.598;107
+Tūt-e Nadeh;30.888;51.338;15
+#IR;Kurdistan Province
+Nārenjak;35.129;48.095;10
+Nāv;35.180;46.344;7
+Nasanār;35.174;46.567;6
+#IR;Lorestan Province
+Nāşer od Dīn;33.502;49.084;91
+Nām Kūl;33.383;47.209;6
+#IR;Markazi
+Narāq;34.011;50.838;26
+Deh-e Namak;34.242;49.870;18
+Nahr-e Mīān;33.999;49.208;16
+#IR;Māzandarān
+Nashtārūd;36.751;51.024;58
+Namak Chal;36.833;53.367;7
+Najjār Deh;36.611;51.571;7
+Nafar Kheyl;36.467;52.450;6
+#IR;North Khorasan
+Najaf;37.572;56.896;13
+#IR;Qazvin Province
+Narjeh;35.991;49.625;56
+#IR;Razavi Khorasan
+Naşrābād;35.418;60.316;75
+Kārīzak-e Nāgahānī;35.307;59.393;29
+Nāz̧erīyeh;36.475;59.390;28
+Naşrābād;35.250;58.266;22
+Naşrābād;34.817;59.825;17
+Nānvā;36.666;57.500;10
+Kalāt-e Nāderī;36.995;59.765;0
+#IR;Tehran
+Nasīm Shahr;35.565;51.163;2004
+Najmābād;35.500;51.459;22
+#IR;West Azerbaijan
+Nālūs;36.983;45.144;30
+Nalīvān;37.063;45.121;12
+#IT;Abruzzo
+Sant'Amato-Nasuti;42.239;14.356;8
+Navelli;42.237;13.730;4
+#IT;Aosta Valley
+Villa-Nabian;45.690;7.705;3
+#IT;Calabria
+Natile Nuovo;38.186;16.085;12
+Nardodipace;38.474;16.343;5
+#IT;Campania
+Casola di Napoli;40.698;14.530;37
+San Nazzaro;41.052;14.857;8
+#IT;Emilia-Romagna
+Lido delle Nazioni;44.741;12.238;9
+San Nazzaro;45.076;9.899;8
+#IT;Friuli Venezia Giulia
+San Giovanni al Natisone;45.971;13.402;41
+San Pietro al Natisone;46.114;13.483;14
+Nave;45.979;12.503;8
+#IT;Lazio
+Nazzano;42.230;12.594;12
+Poggio Nativo;42.218;12.797;8
+#IT;Liguria
+Nasino-Borgo;44.114;8.032;2
+#IT;Lombardy
+Navigli;45.448;9.170;170
+Ronchetto Sul Naviglio;45.438;9.138;146
+Nave;45.585;10.279;108
+San Zeno Naviglio;45.493;10.218;45
+Robecco sul Naviglio;45.437;8.886;42
+Navedano;45.755;9.095;10
+Nava;45.762;9.363;9
+Cumignano sul Naviglio;45.355;9.836;4
+San Nazzaro Val Cavargna;46.089;9.127;3
+#IT;Piedmont
+Narzole;44.594;7.868;15
+San Nazzaro Sesia;45.438;8.425;7
+Alfiano Natta;45.049;8.207;2
+#IT;Sardinia
+Narbolia;40.048;8.576;18
+Narcao;39.167;8.675;17
+Santa Maria Navarrese;39.990;9.684;16
+#IT;Sicily
+Naro;37.292;13.793;78
+Giardini-Naxos;37.828;15.267;68
+Naso;38.122;14.787;11
+Napola;37.991;12.632;9
+#IT;Trentino-Alto Adige
+Naturno;46.648;11.001;40
+Nago-Torbole;45.876;10.891;27
+Naz-Sciaves - Natz-Schabs;46.769;11.666;24
+Nalles;46.543;11.206;16
+Nave San Rocco;46.168;11.105;11
+Nanno;46.315;11.047;5
+#IT;Tuscany
+Licciana Nardi;44.265;10.037;7
+#IT;Umbria
+Narni;42.520;12.528;53
+Narni Scalo;42.536;12.517;50
+Sant'Anatolia di Narco;42.733;12.836;3
+#IT;Veneto
+Ponte di Nanto;45.424;11.594;14
+San Nazario;45.840;11.689;7
+#JM;St. Elizabeth
+Nain;17.965;-77.605;24
+#JO;Amman
+Nā‘ūr;31.874;35.825;0
+#JP;Aomori
+Nakasato;40.969;140.439;97
+#JP;Chiba
+Nagadomi;35.429;140.231;67
+#JP;Fukushima
+Akasaka-nakano;37.047;140.502;30
+Nakagawa;37.472;139.529;19
+#JP;Gifu
+Naka-kawabe;35.483;137.067;99
+#JP;Gunma
+Naganohara;36.550;138.633;55
+Nakayama;36.633;138.967;35
+#JP;Hokkaido
+Naganuma;43.006;141.690;103
+Naie;43.418;141.888;57
+Naka-furano;43.403;142.423;47
+Naka-satsunai;42.700;143.133;39
+Nakatonbetsu;44.974;142.293;18
+Nakagawa;44.814;142.078;16
+Nagatoyomachi;42.700;140.062;14
+#JP;Ibaraki
+Nagasao;35.883;140.283;82
+#JP;Ishikawa
+Nakajima;36.464;136.587;61
+#JP;Kagoshima
+Nakanokami;30.415;130.906;54
+Nagata;30.395;130.425;12
+Nakanoshima;29.867;129.867;7
+#JP;Kanagawa
+Nagase;35.230;139.716;27
+#JP;Kochi
+Nahari;33.417;134.017;30
+#JP;Kumamoto
+Nakamatsu;32.835;131.045;98
+Nagaoda;33.000;130.603;93
+#JP;Kyoto
+Nagaoka;34.931;135.692;0
+#JP;Miyagi
+Nagano;38.091;140.655;114
+#JP;Nagano
+Nakazawa;35.983;138.217;77
+Nakayama;36.687;138.368;66
+Nagawa;36.271;138.261;61
+Nagiso;35.609;137.611;41
+Nakao;36.060;138.559;8
+#JP;Oita
+Nakatsu;33.462;131.142;0
+#JP;Okayama
+Nagi;35.123;134.177;56
+#JP;Okinawa
+Nakijin;26.676;127.972;89
+Nakano;25.946;131.311;6
+#JP;Osaka
+Nagata;34.682;135.557;66
+#JP;Saitama
+Nagatoro;36.103;139.110;68
+#JP;Tochigi
+Nasushiobara;36.980;139.995;0
+#JP;Tokyo
+Nagasaki;35.730;139.689;183
+Nakanobu;35.605;139.710;159
+Nakameguro;35.639;139.701;149
+Nakazato;35.742;139.752;71
+Jūjō-nakahara;35.768;139.719;60
+Monzen-nakachō;35.674;139.794;24
+Nagatachō;35.679;139.740;5
+#JP;Yamagata
+Nagasaki;38.326;140.276;107
+Nakami;38.797;140.510;81
+#JP;Yamanashi
+Nambu;35.283;138.450;72
+Narusawa;35.483;138.701;28
+#KE;Busia County
+Nambare;0.458;34.254;40
+#KE;Nakuru County
+Mau Narok;-0.607;36.008;118
+#KE;Nandi
+Nandi Hills;0.104;35.184;80
+#KE;Narok County
+Nairagi Enkare;-1.044;36.163;50
+#KE;Nyeri County
+Naro Moru;-0.164;37.018;90
+#KH;Mondolkiri
+Nang Khi Lik;13.304;107.154;26
+#KI;Gilbert Islands
+Nawerewere Village;1.364;173.139;18
+Nanikai Village;1.330;172.998;8
+#KI;Line Islands
+Napari Village;3.908;-159.388;2
+#KP;North Hamgyong
+Namsan;42.228;129.254;0
+#KR;Gyeongsangnam-do
+Nammyeon;34.772;127.887;0
+#KR;Jeollanam-do
+Nammyeon;35.008;127.096;0
+Nasan;35.114;126.609;0
+Nagwol;35.202;126.138;0
+#KZ;Almaty Region
+Narynkol;42.726;80.175;77
+#KZ;East Kazakhstan
+Ulken Naryn;49.212;84.508;52
+#LA;Bolikhamsai
+Ban Nahin;18.243;104.213;35
+Ban Napè;18.305;105.072;11
+Ban Namuang;18.233;105.171;6
+#LA;Khammouane Province
+Ban Nakay-Tai;17.751;105.127;15
+#LA;Loungnamtha
+Luang Namtha;20.949;101.402;32
+Muang Nalè;20.532;101.447;0
+#LA;Luang Prabang Province
+Ban Nambak;20.627;102.453;36
+#LA;Phôngsali
+Ban Namnga;21.172;102.726;0
+#LA;Savannakhet Province
+Ban Nalaotay;16.573;104.767;34
+Ban Nasang;16.904;104.767;11
+#LS;Maseru District
+Nako;-29.617;27.767;131
+Nazareth;-29.400;27.804;21
+#LT;Klaipėda County
+Žemaičių Naumiestis;55.359;21.704;13
+#LT;Marijampolė County
+Kudirkos Naumiestis;54.774;22.861;20
+#LT;Panevėžys
+Naujamiestis;55.687;24.154;8
+#LT;Siauliai
+Naujoji Akmene;56.317;22.900;119
+#LT;Vilnius
+Naujoji Vilnia;54.695;25.420;368
+Naujininkai;54.664;25.284;335
+Naujamiestis;54.680;25.269;282
+#LV;Valmiera
+Naukšēni;57.883;25.456;0
+#MA;Oriental
+Naima;34.603;-2.218;12
+#MG;Analamanga
+Nandihizana;-18.900;47.717;50
+#MH;Namdrik Atoll
+Namdrik;5.599;168.103;8
+#MK;Resen
+Nakolec;40.893;21.107;6
+#MM;Bago Region
+Nattalin;18.430;95.553;39
+#MM;Sagaing Region
+Nant Hpar;26.068;95.804;27
+Nanyun;26.980;96.169;24
+Pi Naung Sut;27.109;96.409;10
+#MM;Shan State
+Namtu;23.077;97.403;133
+Wein Nawng;21.836;98.587;27
+Nangtaw;21.772;98.876;7
+#MM;Yangon
+Nant Thar Kone;16.893;96.111;123
+Nat Sin Kone;16.597;96.051;63
+Nan Ti;17.235;96.194;46
+Taw Kha Yan Ah Nauk;16.408;96.041;42
+Kha Naung Ywar Ma;16.703;96.183;30
+Taw Ku Ah Nauk;16.432;96.108;22
+Na Ywe Chaung;16.573;96.509;18
+Nat Yae Twin;16.608;95.969;15
+Kha Naung Upper;16.697;96.173;8
+Kha Naung;16.707;96.189;6
+#MN;East Aimak
+Naranbulag;49.244;113.374;0
+#MN;Selenge Province
+Nart;49.145;105.388;0
+#MN;Uvs Province
+Naranbulag;49.367;92.567;0
+Namir;49.106;91.718;0
+#MR;Trarza
+Ouad Naga;17.966;-15.518;52
+Ouâd Nâga;17.953;-15.695;42
+#MT;Gozo
+Nadur;36.038;14.294;39
+#MT;Northern
+Naxxar;35.914;14.444;149
+#MV;Faadhippolhu Atoll
+Naifaru;5.444;73.366;50
+#MX;Aguascalientes
+San Juan de la Natura;22.363;-102.221;7
+#MX;Baja California
+Ejido Plan Nacional Agrario;31.078;-114.886;7
+Batalla Nacional;32.476;-116.821;6
+#MX;Campeche
+El Naranjo;18.022;-91.128;11
+#MX;Chiapas
+Navenchauc;16.735;-92.779;46
+Nachig;16.731;-92.725;33
+Los Naranjos;17.264;-92.620;23
+Galecio Narcia;16.588;-93.021;16
+Narciso Mendoza;16.580;-92.989;12
+Nuevo Naranjo;17.154;-93.433;11
+Ribera de Monte Rico (Nacamucuyi);16.679;-92.991;10
+Nazaret;16.979;-91.913;10
+Napana;17.512;-93.101;10
+Nailchén;16.872;-92.434;10
+Nueva Palestina (Nandayacuti);16.663;-92.973;9
+El Naranjo;17.461;-92.069;8
+La Selva Natividad;16.758;-92.689;7
+Nachauc;16.856;-92.797;7
+Natividad Pechuag;17.108;-92.618;7
+Pamal Navil;17.084;-91.802;6
+Nazareth;17.372;-91.949;6
+Naranjo;17.288;-93.221;5
+#MX;Chihuahua
+Naica;27.857;-105.492;49
+Namiquipa;29.251;-107.413;18
+#MX;Coahuila
+Nadadores;27.028;-101.594;43
+#MX;Colima
+El Naranjo;19.129;-104.416;15
+#MX;Durango
+Nazareno;25.399;-103.420;75
+Nazas;25.225;-104.113;36
+El Nayar;23.963;-104.696;33
+Paso Nacional;25.264;-104.019;14
+Banco Nacional;25.871;-103.357;11
+Narciso Mendoza;24.013;-103.966;11
+Nazas (Las Lagartijas);25.630;-103.459;8
+Navacoyán;24.051;-104.548;6
+Héroe de Nacozari;24.019;-104.383;5
+#MX;Guanajuato
+San Pedro de los Naranjos;20.226;-100.938;45
+El Nacimiento;20.536;-100.610;16
+El Naranjillo;20.714;-101.001;16
+Providencia de Nápoles;21.023;-101.458;14
+El Nacimiento;20.839;-101.815;9
+Los Naranjos;21.169;-101.626;8
+El Nacimiento;20.477;-101.070;7
+#MX;Guerrero
+San Juan de Dios (Naranjas de Dios);18.550;-99.556;15
+El Naranjito;17.988;-102.157;12
+El Naranjo;18.358;-100.885;9
+El Naranjo;18.401;-99.535;9
+El Naranjo;17.702;-99.746;8
+Nacaxtlán;17.200;-99.299;7
+Nanzintla;17.335;-99.098;6
+Tecomate Nanchal;16.814;-99.507;5
+#MX;Hidalgo
+Parque Urbano Napateco;20.143;-98.341;62
+Santa María Nativitas;20.039;-98.297;29
+Nantzha;20.053;-99.369;17
+Nanayatla;20.824;-98.262;5
+#MX;Jalisco
+Barra de Navidad;19.208;-104.681;43
+José María Pino Suárez (Nuevo Nahuapa);19.949;-105.328;26
+Las Navajas;20.532;-103.680;20
+El Nacimiento;20.540;-102.549;19
+#MX;Mexico City
+Colonia Nativitas;19.381;-99.137;600
+#MX;Michoacán
+Nahuatzen;19.654;-101.917;103
+Naranja de Tapia;19.777;-101.760;32
+La Calera (Nacimientos);20.275;-101.576;13
+Jesús de Nazareno (La Hacienda);19.624;-100.328;7
+San Pedro Naranjestil;18.299;-103.133;6
+Naranjo de Chila;18.921;-102.621;5
+Napízaro;19.597;-101.693;5
+#MX;Morelos
+Narciso Mendoza;18.874;-98.970;16
+Colonia el Naranjo;18.865;-99.162;9
+Nacatongo;18.945;-98.980;8
+#MX;México
+Santa María Nativitas;19.211;-99.629;63
+Tecoac (Santa María Nativitas);19.789;-99.853;32
+Santa María Nativitas;19.579;-99.609;19
+Santa María Nativitas;20.092;-99.798;15
+Colonia la Navidad;19.361;-99.761;10
+El Naranjo;18.384;-100.292;8
+Ñado Buenavista;20.059;-99.859;8
+Cañadas de Nanchititla;18.864;-100.451;6
+Ejido de Santa María Nativitas;19.572;-99.637;5
+#MX;Nayarit
+Mesa del Nayar;22.214;-104.652;17
+Navarrete;21.649;-105.115;16
+Estación Nanchi (Peñasquillo);21.799;-105.064;7
+Naranjito de Copal;21.622;-104.567;5
+#MX;Nuevo León
+Lampazos de Naranjo;27.025;-100.504;50
+Navidad;25.071;-100.603;8
+#MX;Oaxaca
+San Juan Bautista Valle Nacional;17.775;-96.304;55
+Nuevo Paso Nazareno (Chichicazapa);18.297;-96.347;22
+Los Naranjos Esquipulas;15.982;-96.459;11
+Santiago Naranjos;17.268;-98.011;8
+Barra de Navidad;15.822;-97.022;7
+Nuevo Paso Nacional;18.243;-96.397;6
+Los Naranjos [Fraccionamiento];17.786;-97.777;6
+San Isidro Naranjal;17.889;-96.127;6
+Natividad;17.298;-96.432;6
+Santa María Nativitas Coatlán;16.859;-95.530;6
+Loma Naranja;18.040;-96.594;6
+Santiago Nacaltepec;17.508;-96.919;5
+Santa María Nativitas;17.662;-97.335;2
+San Antonio Nanahuatípam;18.134;-97.124;0
+#MX;Puebla
+Jesús Nazareno;18.877;-97.623;28
+San Salvador (Naranjillo);19.831;-97.315;24
+Naupan;20.231;-98.109;17
+San Cristóbal los Nava;18.995;-97.832;12
+Nauzontla;19.960;-97.603;12
+Paso Nacional;19.144;-97.358;12
+Nanacatlán;20.004;-97.676;12
+Jesús Nazareno (Rancho Nuevo);18.906;-97.458;7
+Nanacamila;20.010;-98.118;7
+#MX;Querétaro
+El Nabo;20.694;-100.480;24
+Nahui Ollin [Fraccionamiento];20.505;-99.889;7
+#MX;Quintana Roo
+Jose Narciso Rovirosa;18.106;-88.726;11
+Nachi Cocom;18.483;-88.751;8
+Naranjal Poniente;19.362;-88.460;8
+El Naranjal;19.642;-88.784;7
+#MX;San Luis Potosí
+El Naranjo;22.526;-99.330;106
+El Naranjito;21.850;-99.177;5
+#MX;Sinaloa
+Estación Naranjo;25.806;-108.481;63
+Cofradía de Navolato (Cofradía de los Rocha);24.768;-107.648;15
+Las Higueras de los Natoches;25.956;-108.977;14
+Nacaveba;25.762;-108.044;9
+La Cruz de Eldorado (Cruz de Navito);24.349;-107.328;5
+#MX;Sonora
+Nacozari Viejo;30.400;-109.650;119
+Nacozari de García;30.375;-109.688;115
+Naco;31.326;-109.946;61
+Nácori Chico;29.687;-108.980;10
+Navobaxia;26.834;-109.672;7
+Navolato;27.034;-109.568;6
+#MX;Tabasco
+Nacajuca;18.170;-93.018;113
+Miguel Hidalgo 2da. Sección B (La Natividad);18.079;-93.351;13
+El Naranjito;17.835;-91.148;7
+Los Naranjos 1ra. Sección (Campechito);17.930;-93.365;6
+Los Naranjos 2da. Sección;17.876;-93.383;6
+#MX;Tamaulipas
+Santa Ana de Nahola;22.992;-99.871;9
+#MX;Tlaxcala
+Ciudad de Nanacamilpa;19.493;-98.537;122
+Natívitas;19.233;-98.315;14
+#MX;Veracruz
+Naolinco de Victoria;19.655;-96.873;92
+El Naranjito;18.002;-94.608;76
+Los Naranjos;18.354;-96.165;36
+Nautla;20.208;-96.773;30
+Naranjal;18.811;-96.963;23
+Paso Nacional;18.766;-95.749;19
+Los Naranjos;18.331;-95.242;11
+Mata Naranjo;18.778;-96.714;11
+San Francisco Nacaxtle;19.111;-96.596;11
+Agua Nacida;20.914;-97.707;10
+Confederación Nacional Campesina;22.162;-98.153;9
+Nacaxtle;18.155;-95.059;8
+Loma del Nanche;19.201;-96.386;8
+Napoala;19.904;-97.224;7
+Cruz Naranjos;20.974;-97.441;7
+El Naranjo;18.137;-94.771;6
+Manuel Gutiérrez Nájera;19.793;-96.861;6
+Naranjillos;19.546;-96.977;6
+El Naranjal;21.333;-97.891;6
+El Naranjal;20.730;-98.164;5
+Ejido los Naranjos;18.967;-96.858;5
+Sentimientos de la Nación;19.136;-96.232;5
+Mata Naranjo;19.005;-96.764;5
+#MX;Yucatán
+Nacuche;20.925;-88.296;12
+#MX;Zacatecas
+General Pánfilo Natera;22.665;-102.110;46
+#MY;Kedah
+Kampung Naga Lilit;5.476;100.551;55
+#MY;Kuala Lumpur
+Taman Naga Emas;3.078;101.698;24
+#MY;Perak
+Malim Nawar;4.351;101.119;15
+#MY;Sarawak
+Nanga Medamit;4.467;114.917;70
+Nanga Merit;2.283;113.133;30
+#MZ;Maputo Province
+Namaacha;-25.975;32.019;148
+#NG;Benue State
+Naka;7.583;8.204;0
+#NG;Cross River State
+Ikot Nakanda;4.884;8.484;0
+#NG;Nasarawa State
+Nasarawa Egon;8.712;8.541;0
+#NG;Niger State
+Nasko;10.495;4.899;0
+#NG;Yobe State
+Sabon Garin Nangere;11.849;11.073;0
+#NI;Masaya Department
+Nandasmo;11.924;-86.121;69
+#NL;Flevoland
+Nagele;52.644;5.725;19
+#NL;North Brabant
+Baarle-Nassau;51.447;4.929;68
+Naastenbest;51.505;5.386;40
+#NL;Zeeland
+Nieuw-Namen;51.292;4.161;11
+#NO;Nordland
+Narvik;68.438;17.427;141
+#NO;Rogaland
+Nærbø;58.665;5.638;73
+#NO;Trøndelag
+Namsos;64.466;11.496;84
+Namsskogan;64.929;13.160;0
+#NO;Vestland
+Naustdal;61.511;5.717;11
+#NP;Bagmati Province
+Nagarkot;27.715;85.521;40
+#NP;Gandaki Pradesh
+Nawal;28.648;84.103;0
+#NP;Koshi
+Namche Bazaar;27.805;86.711;23
+#NZ;Auckland
+Narrow Neck;-36.815;174.799;44
+#NZ;Wellington Region
+Naenae;-41.198;174.940;97
+#OM;Southeastern Governorate
+An Najdah;20.850;58.718;17
+#PA;Chiriquí Province
+Mata del Nance;8.452;-82.400;11
+Los Naranjos;8.794;-82.446;5
+El Nancito;8.241;-81.732;3
+#PA;Coclé
+Natá;8.336;-80.521;55
+#PA;Guna Yala
+Narganá;9.444;-78.587;11
+#PA;Panamá
+Naranjal;9.133;-79.229;6
+#PA;Panamá Oeste Province
+El Nance;8.471;-79.966;7
+#PE;Amazonas
+Naranjitos;-5.818;-78.276;7
+#PE;Ayacucho
+Las Nazarenas;-13.155;-74.216;143
+#PE;Cajamarca Department
+Nanchoc;-6.960;-79.242;3
+Namora;-7.202;-78.325;0
+Namballe;-5.004;-79.089;0
+#PE;Huancavelica
+Ñahuimpuquio;-12.329;-75.069;0
+#PE;Huánuco Department
+Naranjillo;-9.249;-75.994;0
+#PE;Lima region
+Naván;-10.839;-77.011;4
+#PE;Loreto
+Nauta;-4.506;-73.580;146
+#PE;San Martín Department
+Nauta;-6.655;-76.731;7
+Navarro;-6.333;-75.750;5
+Naranjos;-5.743;-77.497;0
+Bajo Naranjillo;-5.815;-77.383;0
+#PG;New Ireland
+Namatanai;-3.664;152.441;15
+#PH;Bicol Region
+Nato;13.611;123.536;56
+Naro;11.897;123.674;30
+Nabangig;12.099;123.950;30
+Naagas;13.436;123.678;28
+#PH;Cagayan Valley
+Nattapian;17.675;121.703;119
+Naguilian;17.023;121.837;86
+Nagtipunan;16.217;121.600;57
+Nabannagan West;18.072;121.536;36
+Nagrumbuan;16.900;121.710;35
+Namuac;18.611;121.166;30
+#PH;Calabarzon
+San Narciso;13.568;122.567;111
+General Nakar;14.764;121.636;35
+Navotas;14.417;121.227;32
+#PH;Caraga
+Nasipit;8.969;125.295;94
+#PH;Central Luzon
+Nampicuan;15.731;120.625;61
+Nancamarinan;15.675;120.536;36
+Nagpandayan;15.601;120.769;31
+Nambalan;15.599;120.460;23
+#PH;Central Visayas
+Nangka;9.402;122.824;97
+Nalundan;9.750;123.067;97
+Nangka;10.550;123.967;66
+Nailong;11.054;124.038;54
+Nagbalaye;9.249;122.876;51
+Nangka;10.532;123.719;43
+Nahawan;9.971;124.048;22
+#PH;Cordillera
+Nangalisan;16.434;120.478;23
+Natubleng;16.696;120.781;21
+Natonin;17.109;121.276;0
+#PH;Davao Region
+Nangan;6.473;126.124;34
+Nanyo;7.342;125.637;32
+#PH;Eastern Visayas
+Naval;11.561;124.397;122
+Las Navas;12.339;125.031;34
+Naghalin;11.146;124.567;30
+Napuro;12.027;124.708;25
+#PH;Ilocos
+Nagsaing;15.981;120.338;75
+Natividad;16.044;120.799;58
+Nagbukel;17.447;120.525;55
+Naguilayan;16.003;120.291;38
+Nalsian Norte;15.845;120.451;32
+Naguelguel;16.006;120.264;31
+Narvacan;17.418;120.475;30
+Nagbacalan;18.116;120.523;28
+Navatat;15.850;120.391;25
+Nama;16.141;120.543;24
+Namboongan;16.303;120.376;23
+Nancalobasaan;15.934;120.843;21
+Naguilian;16.534;120.397;0
+#PH;Mimaropa
+Naujan;13.323;121.303;28
+Nagiba;13.330;121.274;24
+#PH;National Capital Region
+Namayan;14.578;121.023;77
+#PH;Northern Mindanao
+Sultan Naga Dimaporo;7.796;123.715;60
+Naawan;8.434;124.289;36
+Natalungan;7.532;125.024;32
+Nañgka;8.167;124.183;29
+Napalitan;8.775;124.802;23
+#PH;Soccsksargen
+Nalus;6.012;124.585;39
+#PH;Western Visayas
+Nabulao;9.662;122.458;71
+Napoles;10.504;122.898;54
+Nabali-an;10.168;122.880;36
+Nato;10.149;122.862;35
+Napnapan;10.708;122.393;33
+Nangka;10.856;123.036;27
+Naisud;11.806;122.194;25
+Naili;11.767;122.177;22
+Brgy. Nalook, kalibo;11.686;122.369;20
+Nabas;11.831;122.087;0
+#PH;Zamboanga Peninsula
+Naga;7.770;122.751;85
+#PK;Gilgit-Baltistan
+Nagir;36.275;74.720;0
+#PK;Punjab
+Nankana Sahib;31.450;73.707;1300
+Nazir Town;33.306;73.483;68
+Narwanwala;31.392;73.579;60
+Basti Imam Din Nagar;30.411;71.995;20
+#PK;Sindh
+Nabisar;25.067;69.643;63
+Nao Mian Sahib;28.154;68.637;50
+#PL;Lesser Poland
+Nawojowa;49.567;20.739;27
+Naprawa;49.647;19.879;21
+Naszacowice;49.564;20.556;7
+Przeginia Narodowa;50.010;19.659;5
+#PL;Lublin
+Nałęczów;51.286;22.215;42
+#PL;Mazovia
+Nadarzyn;52.094;20.808;99
+Nasielsk;52.589;20.806;74
+Naruszewo;52.527;20.352;2
+#PL;Opole Voivodeship
+Nakło;50.580;18.118;14
+#PL;Podlasie
+Narew;52.914;23.520;14
+Narewka;52.833;23.763;8
+#PL;Silesia
+Nakło;50.437;18.911;38
+Nakło;50.656;19.726;6
+#PL;Subcarpathia
+Padew Narodowa;50.439;21.501;23
+Narol;50.349;23.327;21
+Tuszów Narodowy;50.373;21.459;9
+Nakło;49.878;22.961;5
+#PL;Świętokrzyskie
+Nagłowice;50.678;20.107;10
+#PR;Naguabo
+Naguabo;18.212;-65.735;46
+#PR;Naranjito
+Naranjito;18.301;-66.245;20
+#PS;Gaza Strip
+An Naşr;31.281;34.303;62
+Umm an Naşr;31.561;34.519;28
+An Nazlah;31.533;34.483;23
+#PS;West Bank
+Naḩḩālīn;31.686;35.121;62
+Bīr Nabālā;31.851;35.204;48
+Nazlat ‘Īsá;32.416;35.059;23
+Nayot;31.796;35.245;22
+An Naşşārīyah;32.236;35.387;16
+An Nāqūrah;32.265;35.201;15
+An Nazlah ash Sharqīyah;32.411;35.109;15
+An Nabī Ilyās;32.185;35.018;12
+An Nazlah al Gharbīyah;32.403;35.085;9
+Marj Na‘jah;32.185;35.539;7
+Nazlat ash Shaykh Zayd;32.462;35.175;7
+An Nabī Şāliḩ;32.016;35.124;5
+#PT;Aveiro
+Nariz;40.539;-8.591;14
+#PT;Leiria
+Nazaré;39.603;-9.068;90
+Nadadouro;39.419;-9.191;19
+#PT;Lisbon
+Nadrupe;39.238;-9.282;8
+#PY;Alto Paraná Department
+Naranjal;-25.974;-55.187;22
+Ñacunday;-26.017;-54.767;9
+#PY;Guairá
+Natalicio Talavera;-25.654;-56.309;18
+#PY;Itapúa
+Natalio;-26.757;-55.138;23
+#PY;Presidente Hayes
+Nanawa;-25.279;-57.703;56
+#QA;Baladiyat ad Dawhah
+An Najmah;25.267;51.543;437
+#RO;Arad County
+Nădlac;46.167;20.750;81
+Nadab;46.482;21.512;19
+Nadăș;46.225;21.950;10
+#RO;Arges
+Valea Nandrii;45.018;24.882;9
+Nămăești;45.305;25.113;8
+#RO;Bacău County
+Nănești;46.455;27.114;8
+#RO;Bistrița-Năsăud County
+Năsăud;47.283;24.400;104
+#RO;Buzău County
+Năeni;45.100;26.483;20
+#RO;Caraș-Severin County
+Naidăș;44.881;21.591;10
+#RO;Cluj County
+Năoiu;46.764;24.102;6
+Năsal;46.944;24.112;5
+#RO;Constanța County
+Nazarcea;44.228;28.438;8
+#RO;Călărași County
+Nana;44.267;26.583;26
+#RO;Galați County
+Nămoloasa-Sat;45.540;27.578;24
+Nămoloasa;45.536;27.552;12
+Nărtești;46.013;27.408;9
+#RO;Giurgiu County
+Naipu;44.152;25.762;19
+#RO;Harghita County
+Nădejdea;46.496;25.840;7
+#RO;Maramureş
+Nănești;47.838;24.011;8
+#RO;Mureș County
+Nadeş;46.317;24.733;24
+Nazna;46.536;24.502;20
+#RO;Satu Mare County
+Nadișu Hododului;47.400;22.999;8
+#RO;Sălaj County
+Năpradea;47.367;23.317;30
+#RO;Teleorman County
+Nanov;44.000;25.300;35
+Năsturelu;43.667;25.467;28
+Năvodari;43.742;25.094;12
+#RO;Timiș County
+Nădrag;45.650;22.183;29
+#RO;Tulcea County
+Nalbant;45.050;28.617;28
+#RO;Vrancea
+Năneşti;45.550;27.500;24
+Năruja;45.833;26.783;19
+#RS;Central Serbia
+Dolac naselje;43.295;22.206;9
+Nakučani;44.601;19.667;7
+#RS;Vojvodina
+Nakovo;45.875;20.567;26
+#RU;Adygeya Republic
+Natyrbovo;44.730;40.626;34
+#RU;Altai Krai
+Nagornyy;52.796;83.550;63
+Nalobikha;53.201;84.600;45
+Nauchnyy Gorodok;53.420;83.521;27
+#RU;Astrakhan Oblast
+Narimanov;46.693;47.851;119
+Nachalovo;46.338;48.198;48
+#RU;Bryansk Oblast
+Navlya;52.825;34.500;137
+#RU;Buryatiya Republic
+Naushki;50.383;106.106;35
+#RU;Chechnya
+Naurskaya;43.650;45.311;86
+Nadterechnoje;43.623;45.340;79
+#RU;Ivanovo Oblast
+Navoloki;57.466;41.963;110
+#RU;Kabardino-Balkariya Republic
+Nartan;43.511;43.699;127
+#RU;Karelia
+Nadvoitsy;63.889;34.258;108
+#RU;Kirov Oblast
+Nagorsk;59.319;50.806;50
+#RU;Krasnodar Krai
+Natukhayevskaya;44.911;37.571;69
+#RU;Moscow
+Nagornyy;55.650;37.617;760
+#RU;Moscow Oblast
+Nazar'yevo;55.674;37.040;25
+#RU;Nizhny Novgorod Oblast
+Navashino;55.543;42.193;148
+#RU;Omsk Oblast
+Nazyvayevsk;55.569;71.357;123
+#RU;Oryol oblast
+Naryshkino;52.968;35.727;96
+#RU;Penza Oblast
+Narovchat;53.877;43.695;43
+#RU;Perm Krai
+Nagornskiy;58.769;57.546;6
+#RU;Primorye
+Vol’no-Nadezhdinskoye;43.375;131.995;66
+#RU;Rostov
+Nagibin;49.567;40.553;7
+#RU;Sakha
+Namtsy;62.724;129.666;80
+#RU;Stavropol Kray
+Nadezhda;44.100;44.600;84
+Nagutskoye;44.441;42.876;31
+#RU;Ulyanovsk
+Bol’shoye Nagatkino;54.519;47.971;0
+#RU;Yamalo-Nenets
+Staryy Nadym;65.612;72.684;28
+#RU;Yaroslavl Oblast
+Nagornyy;57.561;39.838;7
+#SD;Al Jazirah
+Najaru;14.472;33.248;12
+Nagaro;14.474;33.249;11
+#SD;Khartoum
+Nasir Extension;15.594;32.565;0
+#SE;Blekinge
+Nättraby;56.200;15.517;33
+#SE;Gävleborg
+Näsviken;61.767;16.867;9
+#SE;Jämtland
+Nälden;63.350;14.250;10
+#SE;Skåne
+Näsum;56.177;14.497;13
+#SE;Södermanland
+Nävekvarn;58.633;16.800;8
+#SE;Uppsala
+Nåntuna;59.817;17.683;15
+#SE;Västernorrland
+Näsåker;63.444;16.902;5
+#SG;
+Nature Reserve;1.373;103.776;40
+#SI;Municipality of Naklo
+Naklo;46.273;14.317;17
+#SI;Municipality of Nazarje
+Nazarje;46.319;14.950;9
+#SK;Košice Region
+Nálepkovo;48.842;20.620;36
+#SK;Nitra Region
+Nána;47.814;18.696;12
+#SK;Trenčín Region
+Na Starom Majeri;49.133;18.183;9
+#SK;Trnava Region
+Ňárad;47.834;17.612;7
+Ňárad;47.833;17.617;6
+#SK;Žilina Region
+Námestovo;49.408;19.480;75
+#SR;Paramaribo District
+Weg naar Zee;5.871;-55.215;160
+#SV;Sonsonate Department
+Nahuizalco;13.777;-89.737;74
+#SY;Daraa
+Kafr Nāsij;33.151;36.039;24
+#SY;Homs
+An Nāşirah;34.788;36.286;0
+‘Ayn an Nasr;34.841;36.928;0
+#SY;Rif-dimashq
+An Nashābīyah;33.511;36.486;0
+Nāḩiyat as Sab‘ Biyār;33.532;38.008;0
+#TH;Buriram
+Na Pho;15.641;102.955;0
+#TH;Chaiyaphum
+Bamnet Narong;15.502;101.690;149
+#TH;Chanthaburi
+Na Yai Am;12.782;101.822;0
+#TH;Chon Buri
+Na Kluea;12.962;100.897;0
+#TH;Kalasin
+Na Mon;16.577;103.787;0
+Na Khu;16.764;104.026;0
+#TH;Kamphaeng Phet
+Kosamphi Nakhon;16.631;99.350;0
+#TH;Kanchanaburi
+Ban Khao Nang Sang Hua;14.543;99.768;93
+#TH;Khon Kaen
+Nam Phong;16.702;102.856;0
+#TH;Krabi
+Ban Ao Nang;8.046;98.810;80
+#TH;Loei
+Na Haeo;17.485;101.068;0
+#TH;Maha Sarakham
+Na Dun;15.717;103.228;0
+Na Chueak;15.793;103.032;0
+#TH;Nakhon Pathom
+Nakhon Chai Si;13.801;100.185;0
+#TH;Nakhon Phanom
+Na Wa;17.490;104.101;130
+Renu Nakhon;17.052;104.677;0
+Na Kae;16.946;104.501;0
+Na Thom;17.785;104.091;0
+Nathom;17.785;104.091;0
+#TH;Nakhon Ratchasima
+Kaeng Sanam Nang;15.750;102.255;0
+#TH;Nakhon Si Thammarat
+Na Bon;8.262;99.595;0
+#TH;Nan
+Na Noi;18.326;100.714;0
+Na Muen;18.189;100.660;0
+#TH;Nong Bua Lamphu
+Na Wang;17.324;102.078;0
+#TH;Phetchabun
+Nam Nao;16.768;101.669;0
+#TH;Phitsanulok
+Nakhon Thai;17.101;100.837;123
+#TH;Phuket
+Nai Harn;7.779;98.307;48
+#TH;Sa Kaeo
+Watthana Nakhon;13.743;102.318;0
+#TH;Si Sa Ket
+Nam Kliang;14.927;104.513;0
+#TH;Songkhla
+Na Mom;6.959;100.557;75
+Na Thawi;6.742;100.691;0
+#TH;Sukhothai
+Si Nakhon;17.349;99.986;0
+#TH;Suphan Buri
+Doembang Nangbuat;14.833;100.100;147
+Doem Bang Nang Buat;14.854;100.098;0
+#TH;Surin
+Si Narong;14.767;103.874;0
+Non Narai;15.238;103.913;0
+#TH;Trang
+Na Yong;7.562;99.695;0
+#TH;Ubon Ratchathani
+Na Tan;15.897;105.293;0
+Na Chaluai;14.520;105.245;0
+Na Yia;15.064;105.060;0
+Nam Khun;14.584;104.925;0
+#TH;Udon Thani
+Na Yung;17.897;102.150;0
+#TH;Uttaradit
+Nam Pat;17.728;100.684;0
+#TH;Yala
+Krong Pi Nang;6.411;101.274;0
+Ban Nang Sata;6.266;101.265;0
+#TJ;Sughd
+Navgarzan;40.998;70.427;9
+#TM;Ahal
+Nazarly;38.161;58.386;8
+#TM;Balkan
+Näre;38.449;56.359;6
+#TN;Kairouan
+Nasrallah;35.356;9.831;50
+#TO;Tongatapu
+Navutoka;-21.117;-175.100;7
+#TR;Adıyaman Province
+Narince;37.859;38.445;14
+Narince;37.883;38.759;0
+#TR;Bitlis
+Narlıdere;38.227;41.890;6
+#TR;Bursa Province
+Narlıca;40.386;29.481;20
+#TR;Düzce
+Nasırlı;40.923;31.224;5
+#TR;Erzurum
+Narman;40.344;41.861;101
+#TR;Istanbul
+Nakkaş;41.187;28.556;8
+#TR;Iğdır
+Namık Kemal Mahallesi;39.942;44.090;9
+#TR;Kahramanmaraş
+Narlı;37.391;37.136;68
+#TR;Mersin
+Narlıkuyu;36.443;34.113;25
+#TR;Nevşehir Province
+Nar;38.653;34.720;58
+#TR;Siirt
+Narlı;37.884;42.976;0
+#TR;Tunceli
+Nazimiye;39.180;39.828;34
+#TW;Fujian
+Nangan;26.150;119.933;78
+#TZ;Arusha
+Namanga;-2.551;36.784;149
+#TZ;Manyara
+Naberera;-4.200;36.933;135
+#TZ;Mara
+Nakatunguru;-2.117;33.067;61
+#TZ;Mtwara
+Nanhyanga;-10.800;39.550;135
+Namikupa;-10.833;39.600;117
+Namalenga;-10.950;39.100;112
+#UA;Cherkasy
+Nahirna;49.211;30.289;7
+#UA;Chernivtsi
+Nahoryany;48.543;26.799;5
+#UA;Crimea
+Nasypne;45.053;35.294;16
+Naydenovka;45.271;34.449;13
+Natashino;45.408;33.273;10
+Nauchnyi;44.726;34.012;7
+#UA;Dnipropetrovsk
+Nadiyivka;48.229;34.754;11
+Dobra Nadiya;47.594;34.700;6
+#UA;Donetsk
+Karpovo-Nadezhdynka;47.827;38.582;6
+#UA;Kharkiv
+Natalyne;49.347;35.477;36
+Nadtochiyi;49.968;36.071;8
+#UA;Kherson
+Naddnipryanske;46.736;32.705;11
+#UA;Khmelnytskyi
+Narkevychi;49.517;26.638;15
+#UA;Kirovohrad
+Nadlak;48.732;31.130;13
+Nalyvayka;48.397;30.560;7
+#UA;Luhansk
+Naholno-Tarasivka;48.001;39.477;20
+#UA;Lviv
+Navariia;49.750;23.927;15
+#UA;Mykolaiv
+Nadbuzke;46.996;31.860;9
+#UA;Odesa
+Nahirne;45.430;28.449;26
+Nadlymanske;46.374;30.333;18
+Nadrichne;46.370;29.106;15
+Naberezhne;46.577;30.695;9
+Nadezhdivka;45.799;29.435;7
+Nastasiyivka;47.546;30.405;7
+Nadiya;46.226;29.650;6
+#UA;Ternopil
+Nadrichne;49.534;24.960;8
+Naraiv;49.529;24.775;0
+Nahirianka;48.938;25.739;0
+#UA;Zakarpattia
+Nankovo;48.198;23.434;26
+#UA;Zaporizhzhia
+Natalivka;47.836;35.343;10
+#UA;Zhytomyr Oblast
+Narodychi;51.203;29.083;29
+Natalivka;50.614;27.585;13
+#UG;Central Region
+Nakasongola;1.309;32.456;69
+Nakaseke;0.752;32.385;0
+#UG;Eastern Region
+Nagongera;0.762;34.026;143
+Namayingo;0.240;33.885;0
+#UG;Northern Region
+Nakapiripirit;1.917;34.783;0
+Napak;2.251;34.250;0
+#US;Alaska
+Naknek;58.728;-157.014;5
+#US;Arizona
+Naco;31.335;-109.948;10
+#US;Arkansas
+Nashville;33.946;-93.847;45
+#US;California
+Lake Nacimiento;35.728;-120.880;24
+#US;Colorado
+Naturita;38.218;-108.569;5
+#US;Connecticut
+Conning Towers-Nautilus Park;41.385;-72.069;88
+#US;Delaware
+Nassau;38.752;-75.188;37
+#US;Florida
+Naranja;25.518;-80.423;135
+Naples Park;26.262;-81.809;60
+Naples Manor;26.089;-81.726;56
+Nassau Village-Ratliff;30.511;-81.809;53
+#US;Georgia
+Nashville;31.207;-83.250;49
+Nahunta;31.204;-81.981;11
+#US;Hawaii
+Nānākuli;21.394;-158.154;127
+Napili-Honokowai;20.975;-156.678;73
+Honaunau-Napoopoo;19.456;-155.865;26
+Nanawale Estates;19.506;-154.912;14
+Naalehu;19.068;-155.580;9
+#US;Illinois
+Nashville;38.344;-89.381;31
+Nauvoo;40.550;-91.385;11
+Lost Nation;41.911;-89.367;7
+#US;Indiana
+Nappanee;41.443;-86.001;68
+Nashville;39.207;-86.251;11
+#US;Iowa
+Nashua;42.953;-92.536;16
+#US;Louisiana
+Natalbany;30.546;-90.486;30
+Napoleonville;29.940;-91.025;6
+Natchez;31.675;-93.045;6
+#US;Maryland
+Naval Academy;38.986;-76.488;48
+National Harbor;38.783;-77.015;38
+Kent Narrows;38.969;-76.239;6
+#US;Massachusetts
+Nantucket;41.283;-70.099;74
+Nahant;42.426;-70.919;34
+#US;Michigan
+Nashville;42.603;-85.093;16
+Napoleon;42.161;-84.246;13
+#US;Minnesota
+Nashwauk;47.380;-93.168;10
+Naytahwaush;47.263;-95.626;6
+#US;Missouri
+Naylor;36.575;-90.604;6
+#US;New Jersey
+National Park;39.866;-75.179;30
+Navesink;40.400;-74.035;20
+#US;New Mexico
+Navajo;36.946;-107.063;21
+Nambe;35.893;-105.983;18
+Navajo;35.900;-109.034;16
+Napi Headquarters;36.652;-108.218;7
+#US;New York
+Napanoch;41.744;-74.372;12
+Nassau;42.516;-73.610;11
+Naples;42.615;-77.402;10
+East Nassau;42.508;-73.507;6
+#US;North Carolina
+Nashville;35.975;-77.966;55
+Nags Head;35.957;-75.624;29
+Navassa;34.255;-78.007;16
+#US;North Dakota
+Napoleon;46.508;-99.771;8
+#US;Ohio
+Napoleon;41.392;-84.125;86
+Navarre;40.724;-81.522;19
+#US;Pennsylvania
+Natrona Heights;40.623;-79.730;109
+Nanticoke;41.205;-76.005;103
+Nazareth;40.740;-75.310;57
+Narberth;40.008;-75.260;43
+Nanty Glo;40.472;-78.833;29
+West Nanticoke;41.222;-76.015;7
+#US;Rhode Island
+Narragansett;41.450;-71.450;159
+Narragansett Pier;41.432;-71.456;34
+#US;Texas
+Navasota;30.388;-96.088;75
+Nassau Bay;29.545;-95.091;41
+Nash;33.442;-94.131;31
+Nash;32.266;-96.813;22
+Natalia;29.190;-98.863;15
+Naples;33.203;-94.680;13
+#US;Utah
+Naples;40.427;-109.499;22
+#US;Virginia
+Narrows;37.205;-79.959;22
+Narrows;37.332;-80.811;20
+#US;Washington
+Navy Yard City;47.553;-122.665;25
+Napavine;46.575;-122.908;18
+Naches;46.731;-120.700;8
+#US;Wisconsin
+Nashotah;43.098;-88.402;14
+Nashville;45.523;-89.025;10
+Saint Nazianz;44.008;-87.922;8
+#UZ;Fergana
+Navbahor;40.481;70.771;45
+#VE;Carabobo
+Naguanagua;10.256;-68.016;0
+#VE;Vargas
+Naiguatá;10.620;-66.738;0
+#VN;Can Tho City
+Nàng Mau;9.751;105.534;0
+#VN;Dak Lak
+Krông Năng;12.952;108.344;0
+#VN;Hai Phong
+Nam Sách;20.992;106.336;0
+#VN;Nghệ An Province
+Nam Đàn;18.728;105.498;0
+#VN;Ninh Binh
+Nam Giang;20.333;106.178;0
+#VN;Thanh Hóa Province
+Na Mèo;20.292;104.647;42
+Cành Nàng;20.348;105.229;0
+#VN;Điện Biên Province
+Na Lay;22.035;103.153;66
+Nà Tấu;21.506;103.118;63
+Nằm Vi;22.217;102.517;42
+#YE;Al Bayda
+Dhī Nā‘im;14.106;45.448;0
+An Najd;14.422;45.296;0
+#YE;Ibb Governorate
+Najd al Jamā‘ī;13.916;44.324;0
+An Nādirah;14.096;44.476;0
+#YE;Laḩij
+Najd Al Tha'ub;13.222;44.412;10
+#YE;Omran
+An Nāşirah;15.773;43.809;0
+#YE;Ta‘izz
+Dār an Nāşir;13.557;44.015;0
+Al Nashmah;13.390;43.968;0
+#YE;Şa‘dah
+An Naz̧īr;16.909;43.262;0
+#YE;Ḩajjah
+Banī an Nahārī;15.640;43.556;0
+#ZA;Limpopo
+Namakgale;-23.934;31.031;146
+#ZA;Northern Cape
+Nababeep;-29.592;17.786;54
+#ZA;Western Cape
+Napier;-34.475;19.898;50
+#ZM;Southern Province
+Nakambala;-15.832;27.780;104
+
+namibe;Mossamedes;AO
+na mi bei;Mossamedes;AO
+namybh angwla;Mossamedes;AO
+nayuku ena;Neuquén;AR
+narsinghdi;Narsingdi;BD
+narajangandzh;Narayanganj;BD
+narajanganj;Narayanganj;BD
+nagurpoor;Nāgarpur;BD
+nasirabad;Mymensingh;BD
+nagara naluyakota;Nagar Naluākot;BD
+navabgandzh;Nawābganj;BD
+nator;Natore;BD
+nataru;Natal;BR
+nan ka xi ya si;Caxias do Sul;BR
+naer ourouler;Cascavel;BR
+nasau;Nassau;BS
+naso;Nassau;BS
+nassaou;Nassau;BS
+na sao;Nassau;BS
+nasa u;Nassau;BS
+nasaw;Nassau;BS
+nasayw;Nassau;BS
+nasea;Nassau;BS
+nasso;Nassau;BS
+naga undere;Ngaoundéré;CM
+nangandao;Xinxiang;CN
+nan gan dao;Xinxiang;CN
+nan ning;Qujing;CN
+nangbw;Ningbo;CN
+nayjyang;Neijiang;CN
+nam duong;Nanyang;CN
+nan jan;Nanyang;CN
+nan yang shih;Nanyang;CN
+nang iong;Nanyang;CN
+nanjang;Nanyang;CN
+nanyan;Nanyang;CN
+nan yang;Nanyang;CN
+nam thong;Nantong;CN
+nan tun;Nantong;CN
+nan t ung;Nantong;CN
+nan tchung;Nantong;CN
+nang tung;Nantong;CN
+nantun;Nantong;CN
+nan tong;Nantong;CN
+nantang;Nantong;CN
+nantwng;Nantong;CN
+nan ch iao;Nanqiao;CN
+nanciao;Nanqiao;CN
+nankiao;Nanqiao;CN
+nam binh;Nanping;CN
+nam phin su;Nanping;CN
+nan pin;Nanping;CN
+nan p ing hsien;Nanping;CN
+nan p ing shih;Nanping;CN
+nan pching;Nanping;CN
+nang bing;Nanping;CN
+nanpng;Nanping;CN
+nanpyng;Nanping;CN
+nam ninh;Nanning;CN
+nam nen su;Nanning;CN
+namzningz;Nanning;CN
+nan nin;Nanning;CN
+nang ning;Nanning;CN
+nanin;Nanning;CN
+nannin;Nanning;CN
+nananinga;Nanning;CN
+naniga;Nanning;CN
+nanim;Nanning;CN
+nannyng;Nanning;CN
+nanyng;Nanning;CN
+nam kinh;Nanjing;CN
+nam kin su;Nanjing;CN
+namkin;Nanjing;CN
+nan czin;Nanjing;CN
+nan zhin;Nanjing;CN
+nan ching;Nanjing;CN
+nanchino;Nanjing;CN
+nanchinum;Nanjing;CN
+nandzing;Nanjing;CN
+nandzjina;Nanjing;CN
+nang ging;Nanjing;CN
+nankijn;Nanjing;CN
+nankin;Nanjing;CN
+nanquim;Nanjing;CN
+nanquin;Nanjing;CN
+nantsin nk;Nanjing;CN
+nanzging;Nanjing;CN
+namgyeong;Nanjing;CN
+nan jing;Nanjing;CN
+nanajiga;Nanjing;CN
+nanajim;Nanjing;CN
+nanajinga;Nanjing;CN
+nancin;Nanjing;CN
+nanjina;Nanjing;CN
+nanjng;Nanjing;CN
+nanjyng;Nanjing;CN
+nam sung;Nanchong;CN
+nan chun;Nanchong;CN
+nan cchung;Nanchong;CN
+nan ch ung;Nanchong;CN
+nanchung;Nanchong;CN
+nang chung;Nanchong;CN
+nan chong;Nanchong;CN
+nanchwng;Nanchong;CN
+nam xuong;Nanchang;CN
+nam chhong su;Nanchang;CN
+nan chan;Nanchang;CN
+nan cchang;Nanchang;CN
+nan ch ang hsien;Nanchang;CN
+nan ch ang shih;Nanchang;CN
+nancan;Nanchang;CN
+nanchan;Nanchang;CN
+nancianga;Nanchang;CN
+nancsang;Nanchang;CN
+nang chiong;Nanchang;CN
+nanzcangh;Nanchang;CN
+nanacanga;Nanchang;CN
+nanacham;Nanchang;CN
+nanachanna;Nanchang;CN
+nantshangh;Nanchang;CN
+na ta;Nada;CN
+na da;Nada;CN
+nan chzhen;Hanzhong;CN
+nan cheng;Hanzhong;CN
+nan ch ung;Gaoping;CN
+nanchong;Gaoping;CN
+namhoi;Foshan;CN
+nan hai;Foshan;CN
+nanhai hsien;Foshan;CN
+nanhoi;Foshan;CN
+nan khaj;Nanhai;CN
+nan hai;Nanhai;CN
+nan chuan qu;Nanchuan;CN
+nasr city;Madīnat an Naşr;EG
+nasser city;Madīnat an Naşr;EG
+nazareth;Nazrēt;ET
+nant;Nantes;FR
+naoned;Nantes;FR
+nan te;Nantes;FR
+nan an pu dui;Southampton;GB
+nan dou bai lin jun;South Dublin;IE
+natanya;Netanya;IL
+nathanya;Netanya;IL
+na ta neiy;Netanya;IL
+natan ya;Netanya;IL
+natania;Netanya;IL
+nattaniya;Netanya;IL
+nabarangapur;Nowrangapur;IN
+nabarangpur;Nowrangapur;IN
+na i dilli;New Delhi;IN
+naya dilli;New Delhi;IN
+nasik;Nashik;IN
+naszik;Nashik;IN
+na xi ke;Nashik;IN
+nacik;Nashik;IN
+nashk;Nashik;IN
+nask;Nashik;IN
+nasyk;Nashik;IN
+nangloi;Nāngloi Jāt;IN
+nand jal;Nandyāl;IN
+nandial;Nandyāl;IN
+nandair;Nanded;IN
+nander;Nanded;IN
+nadera;Nanded;IN
+nan dai de;Nanded;IN
+nan ded;Nanded;IN
+nan theth;Nanded;IN
+nandd;Nanded;IN
+nandyd;Nanded;IN
+nantet;Nanded;IN
+nadzhafgarkh;Najafgarh;IN
+najafgarli;Najafgarh;IN
+najfargharh;Najafgarh;IN
+na jia fu ga er;Najafgarh;IN
+najafugaru;Najafgarh;IN
+najaphagara;Najafgarh;IN
+najaphagarha;Najafgarh;IN
+najapkar;Najafgarh;IN
+naikhati;Naihāti;IN
+nagpore;Nagpur;IN
+nankpour;Nagpur;IN
+na ge pu er;Nagpur;IN
+nagapur;Nagpur;IN
+nageupuleu;Nagpur;IN
+naghbwr;Nagpur;IN
+nagpwr;Nagpur;IN
+nagupuru;Nagpur;IN
+nakpur;Nagpur;IN
+nagarkoil;Nāgercoil;IN
+nagarkovil;Nāgercoil;IN
+nagerkojl;Nāgercoil;IN
+nakarkovil;Nāgercoil;IN
+nadiyad;Nadiād;IN
+naidad;Nadiād;IN
+navanagar;Jamnagar;IN
+navangar;Jamnagar;IN
+nawanagar;Jamnagar;IN
+na i dilli;Delhi;IN
+navi moembaai;Navi Mumbai;IN
+navi mumbaj;Navi Mumbai;IN
+na oyi mumba i;Navi Mumbai;IN
+nabi mumba i;Navi Mumbai;IN
+nabimumbai;Navi Mumbai;IN
+nabimunbai;Navi Mumbai;IN
+narai mumba i;Navi Mumbai;IN
+navamumba i;Navi Mumbai;IN
+navi mumba i;Navi Mumbai;IN
+navi mumbayi;Navi Mumbai;IN
+navi mumpai;Navi Mumbai;IN
+nawy mwmbay;Navi Mumbai;IN
+naveen;Noida;IN
+nainawa;Karbala;IQ
+nasirija;Nasiriyah;IQ
+nasirijja;Nasiriyah;IQ
+nasiriya;Nasiriyah;IQ
+nasiriyeh;Nasiriyah;IQ
+nasrie;Nasiriyah;IQ
+nasriye;Nasiriyah;IQ
+nashiriya;Nasiriyah;IQ
+nachaf;Najaf;IQ
+nadjaf;Najaf;IQ
+nadschaf;Najaf;IQ
+nadzaf;Najaf;IQ
+nadzhaf;Najaf;IQ
+nagafo;Najaf;IQ
+natzaf;Najaf;IQ
+nayaf;Najaf;IQ
+na jie fu;Najaf;IQ
+najap;Najaf;IQ
+naseri;Ahvaz;IR
+nasiri;Ahvaz;IR
+nadzhafabad;Najafābād;IR
+nasimshakhr;Nasīm Shahr;IR
+nasimshakhr;Nasimshahr;IR
+napels;Naples;IT
+napoles;Naples;IT
+napoli;Naples;IT
+napolo;Naples;IT
+napols;Naples;IT
+napoly;Naples;IT
+nappoli;Naples;IT
+napul;Naples;IT
+napu i;Naples;IT
+na bu lei si;Naples;IT
+nabwly;Naples;IT
+napl;Naples;IT
+napolli;Naples;IT
+napori;Naples;IT
+napwly;Naples;IT
+nara;Nara-shi;JP
+nai liang;Nara-shi;JP
+nala si;Nara-shi;JP
+nafa;Naha;JP
+nakha;Naha;JP
+nawa;Naha;JP
+na ba;Naha;JP
+nagoia;Nagoya;JP
+nagoja;Nagoya;JP
+nagojo;Nagoya;JP
+naqoya;Nagoya;JP
+na ngoa ya;Nagoya;JP
+naghwya;Nagoya;JP
+nagwya aychy;Nagoya;JP
+nagasacium;Nagasaki;JP
+nagasako;Nagasaki;JP
+nagaszaki;Nagasaki;JP
+nangasaque;Nagasaki;JP
+nagazaky;Nagasaki;JP
+naghasaky;Nagasaki;JP
+najazaky;Nagasaki;JP
+nagarejama;Nagareyama;JP
+na ngarea ya ma;Nagareyama;JP
+nagaleyama si;Nagareyama;JP
+nagaryama chyba;Nagareyama;JP
+nagaryyama chyba;Nagareyama;JP
+nagharh yama;Nagareyama;JP
+na nga xoa ka;Nagaoka;JP
+nagawka nygata;Nagaoka;JP
+nagaywka nygata;Nagaoka;JP
+naghawka;Nagaoka;JP
+nan lin jian;Minamirinkan;JP
+nakanas;Nakano;JP
+na ka noa;Nakano;JP
+nakanw;Nakano;JP
+na ku lu;Nakuru;KE
+nakulu;Nakuru;KE
+nakwrw;Nakuru;KE
+nai lok pi;Nairobi;KE
+nairoba;Nairobi;KE
+nairoby;Nairobi;KE
+nairompi;Nairobi;KE
+nairovi;Nairobi;KE
+najrobi;Nairobi;KE
+najrobo;Nairobi;KE
+nayiiroobii;Nairobi;KE
+nayrobi;Nairobi;KE
+nayroobi;Nairobi;KE
+nayropi;Nairobi;KE
+nayrubi;Nairobi;KE
+na irobi;Nairobi;KE
+nai luo bi;Nairobi;KE
+nailobi;Nairobi;KE
+nairopi;Nairobi;KE
+nayreabi;Nairobi;KE
+nayrwby;Nairobi;KE
+nam van;Phnom Penh;KH
+namapenha;Phnom Penh;KH
+nambo;Namp’o;KP
+nampkho;Namp’o;KP
+nampo;Namp’o;KP
+nam pw;Namp’o;KP
+namapo;Namp’o;KP
+nambw;Namp’o;KP
+nan pu;Namp’o;KP
+nakhon viangchan;Vientiane;LA
+naipidau;Nay Pyi Taw;MM
+najp ido;Nay Pyi Taw;MM
+naypyidaw;Nay Pyi Taw;MM
+naypyitaw;Nay Pyi Taw;MM
+naepido;Nay Pyi Taw;MM
+naevakjut;Nouakchott;MR
+nawakshot;Nouakchott;MR
+nawakszut;Nouakchott;MR
+navakjut;Nouakchott;MR
+navakasuta;Nouakchott;MR
+naoukalpan;Naucalpan de Juárez;MX
+naucalpan;Naucalpan de Juárez;MX
+nauhcalpan juarez;Naucalpan de Juárez;MX
+naukal pan;Naucalpan de Juárez;MX
+naukalpan;Naucalpan de Juárez;MX
+nao ka er pan;Naucalpan de Juárez;MX
+naukarupan;Naucalpan de Juárez;MX
+nawkalban dy khwaryz;Naucalpan de Juárez;MX
+nawkalpan d khwarz astadw d mkhykw;Naucalpan de Juárez;MX
+nayarit;Tepic;MX
+nampoula;Nampula;MZ
+namapula;Nampula;MZ
+nambwla;Nampula;MZ
+nampulla;Nampula;MZ
+nampwla;Nampula;MZ
+nan pu la;Nampula;MZ
+nanpura;Nampula;MZ
+navabshakh;Nawabshah;PK
+nai muark;Târgu Mureş;RO
+napoca;Cluj-Napoca;RO
+nandorfehervar;Belgrade;RS
+naugard;Velikiy Novgorod;RU
+nal chik;Nalchik;RU
+nalcik;Nalchik;RU
+naljcik;Nalchik;RU
+nalshyk;Nalchik;RU
+naltschik;Nalchik;RU
+naltsik;Nalchik;RU
+nalc k;Nalchik;RU
+nalacika;Nalchik;RU
+nalchk;Nalchik;RU
+nalchyk;Nalchik;RU
+naltshyk;Nalchik;RU
+naruchiku;Nalchik;RU
+naberejnije celni;Naberezhnyye Chelny;RU
+naberejnye chelny;Naberezhnyye Chelny;RU
+nabereschnyje tschelny;Naberezhnyye Chelny;RU
+naberezhnye chelny;Naberezhnyye Chelny;RU
+naberezjnye tsjelny;Naberezhnyye Chelny;RU
+nabereznije celni;Naberezhnyye Chelny;RU
+nabereznoje tselno;Naberezhnyye Chelny;RU
+nabereznye celny;Naberezhnyye Chelny;RU
+nabereznyje celny;Naberezhnyye Chelny;RU
+nabereznyje tselny;Naberezhnyye Chelny;RU
+nabelejeuniyechelni;Naberezhnyye Chelny;RU
+nabelejuniyechelni;Naberezhnyye Chelny;RU
+nasongi;Grozny;RU
+navakuzneck;Novokuznetsk;RU
+nacran;Najrān;SA
+nadzhran;Najrān;SA
+najraan;Najrān;SA
+najarana;Najrān;SA
+najirani;Najrān;SA
+najuran;Najrān;SA
+naujasis orleanas;New Orleans;US
+nawlins;New Orleans;US
+nachville;Nashville;US
+nasburgum;Nashville;US
+nashboro;Nashville;US
+nashfile;Nashville;US
+nashvil;Nashville;US
+nashwil;Nashville;US
+nasvelis;Nashville;US
+nasvil;Nashville;US
+na shen wei er;Nashville;US
+na shu wei er;Nashville;US
+naesyubil;Nashville;US
+naisavila;Nashville;US
+nashfyl;Nashville;US
+nashwyl;Nashville;US
+nasshubiru;Nashville;US
+narfwk wrjynya;Norfolk;US
+namanga;Namangan;UZ
+na ma ngkan;Namangan;UZ
+na man gan;Namangan;UZ
+namagana;Namangan;UZ
+namang gan;Namangan;UZ
+namanigani;Namangan;UZ
+nacana;Nha Trang;VN
+naha tranga;Nha Trang;VN
+nateulang;Nha Trang;VN
+nam din;Nam Định;VN
+nam gjinh;Nam Định;VN
+namdin;Nam Định;VN
+nam dyh;Nam Định;VN
+nam dynh;Nam Định;VN
+nama dina;Nam Định;VN
+nama dinha;Nam Định;VN
+namudin;Nam Định;VN

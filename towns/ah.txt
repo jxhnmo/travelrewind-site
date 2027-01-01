@@ -1,0 +1,374 @@
+#AT;Upper Austria
+Ahorn;47.712;13.603;6
+Ahorn;48.524;14.174;1
+#BE;Wallonia
+Ben-Ahin;50.504;5.187;37
+#BG;Burgas
+Aheloy;42.650;27.648;21
+Ahtopol;42.100;27.944;11
+#CA;Quebec
+Ahuntsic-Cartierville;45.567;-73.667;1353
+#CI;Abidjan Autonomous District
+Ahoué;5.497;-3.946;39
+#CI;Bas-Sassandra District
+Ahoutouagui;5.337;-6.471;44
+#CI;Comoé District
+Ahounan;6.495;-4.355;36
+Ahorosso;6.682;-4.203;25
+Ahouanou;6.515;-4.630;15
+Ahinikro;6.526;-3.605;12
+#CI;Goh-Djiboua
+Ahizabré;6.049;-6.100;65
+#CI;Lacs District
+Ahua;6.665;-4.672;29
+Ahoussoukro;6.825;-4.526;25
+Ahouékro;6.497;-5.219;14
+Ahougnassou-Allahou;7.162;-5.062;14
+Ahougnassou-N'Gbanou;7.162;-5.076;13
+Ahitou-Kongonou;7.319;-5.126;12
+N'Gangoro-Ahitou;7.031;-5.076;11
+Aka-Ahoussikro;6.890;-4.243;9
+Ahoutoukro;6.983;-4.333;9
+Ahouniassou;6.650;-4.746;8
+Ahoungnanou;7.200;-4.928;6
+Koffi Ahoussoukro;6.732;-4.628;5
+#CI;Lagunes District
+Ahéoua;6.361;-3.861;57
+Ahouakro;6.120;-4.872;54
+Ahiroa;6.175;-4.634;46
+Ahiérémou;6.218;-4.930;38
+Ahondo;6.307;-5.151;36
+Ahoutoué;5.474;-3.804;34
+Ahouati;6.110;-4.973;24
+Ahougnanfoutou;5.569;-4.880;17
+Ahouaya;5.477;-4.509;15
+Ahokoi;6.159;-3.738;13
+Ahuikoi;6.166;-3.721;13
+Ahouakoi;5.703;-3.870;10
+Ahuakré;5.607;-4.855;6
+Ahua;5.200;-4.433;5
+#CI;Vallée du Bandama District
+Allomanou Ahagnino;7.968;-4.838;12
+Broukro Ahoué;7.371;-5.219;11
+Ahoundjo;7.473;-5.373;7
+Diédou Ahounzé;7.874;-5.333;6
+#CI;Zanzan District
+Priti-Ahingro;7.545;-3.075;16
+Marahui-Ahinifié;8.053;-3.219;13
+Ahi Bango;7.834;-3.254;5
+#CN;Xinjiang
+Ahonglukumu;39.194;77.326;0
+#DE;Baden-Wurttemberg
+Buch am Ahorn;49.539;9.556;24
+#DE;Bavaria
+Ahorn;50.238;10.954;46
+Aholming;48.735;12.910;22
+Aham;48.348;12.162;20
+Aholfing;48.943;12.469;17
+Aham;48.527;12.461;0
+#DE;Brandenburg
+Ahrensfelde;52.577;13.580;145
+#DE;Hesse
+Ahl;50.294;9.395;6
+#DE;Lower Saxony
+Ahlem;52.378;9.664;112
+Ahlerstedt;53.407;9.454;51
+Ahausen;53.063;9.313;18
+Ahnsbeck;52.611;10.285;17
+Ahlden;52.759;9.551;16
+Ahnsen;52.255;9.101;12
+#DE;Mecklenburg-Vorpommern
+Ahlbeck;53.670;14.186;34
+Ostseebad Ahrenshoop;54.383;12.424;8
+#DE;Rheinland-Pfalz
+Ahrbrück;50.482;6.988;12
+#DE;Saxony-Anhalt
+Ahlsdorf;51.545;11.467;19
+#DE;Schleswig-Holstein
+Ahrensbök;54.009;10.574;86
+Ahrenviöl;54.531;9.207;5
+Ahrenshöft;54.564;9.069;5
+Ahrenviölfeld;54.533;9.275;3
+Ahneby;54.704;9.745;2
+#DE;Thuringia
+Ahlstädt;50.533;10.683;1
+#DZ;Adrar
+Ouled Ahmed Timmi;27.842;-0.289;36
+#EC;Napo
+Ahuano;-1.059;-77.546;0
+#EE;Põlvamaa
+Ahja;58.204;27.073;6
+#ES;Castille and León
+Ahigal de los Aceiteros;40.872;-6.747;2
+Ahigal de Villarino;41.158;-6.380;0
+#ES;Extremadura
+Ahigal;40.190;-6.188;16
+Ahillones;38.267;-5.850;11
+#FI;South Ostrobothnia
+Ähtäri;62.554;24.062;52
+#FJ;Rotuma
+Ahau;-12.500;177.050;0
+#FR;Bourgogne-Franche-Comté
+Ahuy;47.369;5.021;14
+#FR;New Aquitaine
+Ahun;46.086;2.045;16
+Ahetze;43.406;-1.571;14
+#FR;Pays de la Loire
+Ahuillé;48.021;-0.871;15
+#GB;Northern Ireland
+Ahoghill;54.867;-6.367;36
+#ID;East Java
+Ahadan;-6.997;113.943;0
+#IE;Munster
+Aherla;51.854;-8.732;6
+#IL;Central District
+Aẖi‘ezer;31.982;34.871;23
+Aẖituv;32.387;34.991;18
+Aẖisamakh;31.935;34.908;14
+#IL;Northern District
+Aẖuzzat Baraq;32.643;35.338;23
+Aẖihud;32.908;35.171;9
+#IL;Southern District
+Kfar Ahim;31.745;34.757;8
+Aẖuzzam;31.554;34.770;6
+#IN;Gujarat
+Ahmadabad Cantonment;23.048;72.610;76
+#IN;Madhya Pradesh
+Ahīrkheri;22.680;75.805;102
+#IN;Maharashtra
+Ahiri;19.414;80.004;146
+#IN;Uttar Pradesh
+Ahmadpurjat;27.266;80.838;23
+#IN;West Bengal
+Ahmadpur;23.830;87.687;89
+#IR;East Azerbaijan
+Abīsh Aḩmad;39.043;47.316;27
+Āhaq;37.437;46.156;11
+#IR;Gilan Province
+Aḩmad Sar Gūrāb;37.131;49.365;21
+#IR;Isfahan
+Aḩmadābād;32.431;51.587;13
+#IR;Māzandarān
+Āhī Dasht;36.524;53.069;41
+Āhū Dasht;36.501;52.151;16
+Bālā Aḩmad Kolā;36.649;52.668;13
+Āhī Maḩalleh;36.611;52.328;12
+#IR;Razavi Khorasan
+Aḩmadābād;35.143;59.307;29
+Aḩmadābād;34.771;59.904;19
+#IR;Sistan and Baluchestan
+Aḩmadābād;27.250;60.871;11
+#IR;Tehran
+Aḥmad Ābād Mostūfī;35.640;51.213;141
+Ahrān;35.609;52.148;6
+#IR;West Azerbaijan
+Aḩmadābād;36.780;46.439;16
+Solţān Aḩmad;38.209;44.930;12
+#IT;Trentino-Alto Adige
+Valle Aurina - Ahrntal;46.996;11.980;55
+#KE;Kisumu County
+Ahero;-0.174;34.919;118
+#LB;Baalbek-Hermel Governorate
+Deïr el Ahmar;34.125;36.131;59
+#MA;Marrakesh-Safi
+Sidi Ahmed;32.208;-8.491;78
+#MM;Yangon
+Ahlone;16.789;96.126;412
+Ah Twin Pa Dan;16.872;96.029;130
+Ah Pyin Pa Dan;16.861;96.028;107
+Ah Lan Ga Po;17.123;96.344;43
+Ah Shey Ah Yoe Taung;16.631;95.969;38
+Ah Twin Yae Kyaw;16.597;95.890;36
+Ah Hpyauk;16.616;96.047;35
+Ah Se;16.597;96.463;28
+Ah Ka La;16.894;95.866;18
+Ah Lat Chaung;16.798;96.107;17
+Ah Waing West;17.006;96.253;16
+#MX;Chiapas
+Ahuacatlán;15.040;-92.181;16
+#MX;Chihuahua
+Miguel Ahumada;30.619;-106.512;86
+#MX;Guerrero
+Ahuacuotzingo;17.714;-98.935;35
+Ahuatepec Pueblo;17.606;-98.591;13
+Ahuihuiyuco;17.630;-99.227;13
+Ahuacachahue (Ndog'yo Itún Tichi);16.829;-98.986;13
+Ahuajutla;17.430;-98.290;12
+Ahuehuepan;18.006;-99.500;11
+Ahuexotitlán;17.528;-99.244;11
+Ahuacatlán;17.912;-98.720;8
+Ahuatepec Ejido;17.544;-98.598;7
+Ahuixotitla;17.392;-98.804;6
+Ahuehuepan;18.341;-99.650;6
+Ahualulco;18.662;-99.649;6
+Ahuixtla;17.531;-99.035;6
+Ahuelicán;18.025;-99.475;6
+Ahuaxotitla;18.146;-99.782;5
+#MX;Hidalgo
+Ahuatitla;21.165;-98.665;37
+Santa Ana Ahuehuepan;20.123;-99.346;29
+Ahuehuetitla;20.084;-98.417;19
+San Juan Ahuehueco;21.042;-98.907;15
+Ahuacatlán;20.890;-98.645;10
+Ahuatempa;21.099;-98.383;9
+Ahuatetla;21.043;-98.914;6
+Ahuehuetl;21.047;-98.284;5
+Ahuatitla;20.963;-98.221;5
+#MX;Jalisco
+Ahuisculco;20.568;-103.702;24
+Ahuatlán;20.418;-102.888;21
+Ahuacapán;19.673;-104.323;10
+#MX;Michoacán
+Ahuirán;19.666;-102.073;19
+#MX;Morelos
+Fraccionamiento Lomas de Ahuatlán;18.954;-99.257;90
+San Juan Ahuehueyo;18.715;-98.933;23
+Ahuehuetzingo;18.680;-99.308;14
+Lomas de Ahuatepec;18.971;-99.190;10
+Ahuatlán (Asunción Ahuatlán);18.995;-98.930;6
+#MX;México
+San Martín Ahuatepec;19.681;-98.728;17
+Ahuacatitlán;18.900;-99.708;14
+Ahuacatitlán Cuarto y Quinto Cuartel;19.962;-99.987;13
+Ahuatenco;18.948;-99.333;10
+Ahuatenco;19.136;-99.457;7
+Ahuacatitlan Centro;19.954;-99.990;7
+#MX;Nayarit
+Ahuacatlán;21.051;-104.485;68
+El Ahuacate;21.514;-104.944;11
+#MX;Oaxaca
+San Miguel Ahuehuetitlán;17.671;-98.320;20
+#MX;Puebla
+Ahuatepec;18.858;-97.918;44
+Ahuatempan;18.413;-98.019;41
+Ahuazotepec;20.045;-98.163;24
+San Pablo Ahuatempa;18.981;-98.359;21
+Ahuacatlán;20.137;-98.007;19
+Ahuacatlán;19.883;-97.545;15
+Ahuatepec de Camino;19.041;-97.435;14
+Ahuehuetitla;18.213;-98.219;12
+Ahuacatlán;20.006;-97.859;11
+Ahuaxintitla;20.253;-97.896;11
+Ahuatlán;18.573;-98.257;10
+Ahuatepec;19.871;-97.432;10
+Ahuehuetzingo;18.487;-98.636;10
+San Agustín Ahuahuetla;18.798;-98.168;9
+La Estación de Ahuazotepec;20.050;-98.151;7
+Ahuacapan;19.280;-97.137;6
+Ahuacatlaya;20.178;-97.828;6
+Ahuatlán;19.918;-97.810;5
+#MX;Querétaro
+Ahuacatlán de Guadalupe;21.215;-99.541;18
+#MX;San Luis Potosí
+Ahualulco del Sonido Trece;22.400;-101.166;45
+Ahuehueyo Primero Centro;21.345;-98.837;11
+Nuevo Ahuacatitla;21.926;-98.650;9
+Ahuacatitla;21.422;-98.859;6
+Ahuehueyo;21.286;-98.811;5
+#MX;Sinaloa
+Ahome;25.920;-109.173;113
+#MX;Tlaxcala
+San Andrés Ahuashuatepec;19.378;-98.107;101
+#MX;Veracruz
+Ahueyahualco;19.720;-97.262;26
+Ahuacatán;19.784;-97.298;16
+Ahuateno;21.002;-98.150;10
+Ahuica;20.930;-98.177;8
+Ahuateno;19.902;-97.133;7
+#MX;Zacatecas
+El Ahijadero;23.319;-103.142;7
+Ahijaderos;22.370;-101.472;7
+#NG;Rivers State
+Ahoada;5.083;6.650;128
+#NZ;Northland
+Ahipara;-35.166;173.156;11
+#NZ;West Coast
+Ahaura;-42.349;171.539;7
+#PA;Panamá Oeste Province
+Mata Ahogado;8.628;-80.097;6
+#PE;Huancavelica
+Ahuaycha;-12.407;-74.891;8
+#PE;Junin
+Ahuac;-12.086;-75.321;0
+#PK;Punjab
+Bakhri Ahmad Khan;30.736;70.838;20
+#SE;Skåne
+Åhus;55.917;14.283;98
+#TN;Kairouan
+Dar Haj Ahmed Ben Ameur;35.666;9.967;29
+#TR;Ağrı
+Ahmedihani;39.549;44.084;132
+Ahmed-i Hani;39.219;42.825;19
+#TR;Bursa Province
+Ahmetbey;40.295;28.997;5
+#TR;Diyarbakır Province
+Ahmetli;37.752;40.948;21
+Ahmetli;38.178;39.856;0
+#TR;Düzce
+Ahmetçiler;40.962;31.442;7
+#TR;Istanbul
+Ahmetli;41.146;29.578;29
+#TR;Konya
+Ahırlı;37.239;32.119;0
+#TR;Manisa
+Ahmetli;38.520;27.939;114
+#TR;Çorum
+Ahacık;40.804;34.127;10
+#TR;İzmir Province
+Ahmet Taner Kışlalı;38.498;27.084;64
+Ahmet Efendi;38.521;27.039;20
+#UA;Crimea
+Ahrarne;45.016;34.057;38
+#UA;Donetsk
+Ahrobaza;47.093;37.448;6
+#UA;Kherson
+Ahaymany;46.669;34.244;17
+#UA;Mykolaiv
+Ahronomiya;47.770;31.312;10
+#UA;Vinnytsia
+Ahronomichne;49.190;28.372;46
+#US;Arizona
+Ahwatukee Foothills;33.342;-111.984;835
+#US;California
+Ahwahnee;37.365;-119.726;22
+#US;Hawaii
+‘Āhuimanu;21.445;-157.838;88
+#US;North Carolina
+Ahoskie;36.287;-76.985;49
+#US;Washington
+Ahtanum;46.560;-120.622;36
+#YE;Abyan Governorate
+Ahl Mohammed bin Ahmed;13.277;45.390;18
+Aḩwar;13.520;46.714;0
+#YE;Dhamār
+Al Aḩad;14.258;43.642;0
+
+ahn yang;Anyang;CN
+aho chia chuan;Baiyin;CN
+ahene;Aachen;DE
+ahen;Aachen;DE
+ahkan;Aachen;DE
+ahmednagar;Ahilyanagar;IN
+ahamedanagara;Ahilyanagar;IN
+ahmd nghr;Ahilyanagar;IN
+ahmd ngr;Ahilyanagar;IN
+ahmd njr;Ahilyanagar;IN
+ahmdnajar;Ahilyanagar;IN
+ahmdngr;Ahilyanagar;IN
+ahmdnqr;Ahilyanagar;IN
+ahmadabad;Ahmedabad;IN
+ahmadobod;Ahmedabad;IN
+aham madabad;Ahmedabad;IN
+ahamadabad;Ahmedabad;IN
+ahamedabada;Ahmedabad;IN
+ahimadabada;Ahmedabad;IN
+ahmd abad;Ahmedabad;IN
+ahmdabad;Ahmedabad;IN
+ahvoz;Ahvaz;IR
+ahwas;Ahvaz;IR
+ahwaz;Ahvaz;IR
+ahabaja;Ahvaz;IR
+ahavaza;Ahvaz;IR
+ahmad;Al Aḩmadī;KW
+ahmedi;Al Aḩmadī;KW
+ahmdy;Al Aḩmadī;KW

@@ -1,0 +1,8 @@
+#PL;Kujawsko-Pomorskie
+Kcynia;52.992;17.488;47
+
+kchnr;Kitchener;CA
+kchun san;Kunshan;CN
+kchun ming;Kunming;CN
+kchaj feng;Kaifeng;CN
+kcmo;Kansas City;US

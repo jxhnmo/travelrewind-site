@@ -1,0 +1,14 @@
+#BR;Bahia
+Iuiu;-14.414;-43.554;110
+#ES;Basque Country
+Iurreta;43.183;-2.633;0
+#RO;Botoșani County
+Iurești;47.633;27.083;5
+#RO;Iași County
+Iugani;47.044;26.829;21
+#US;Mississippi
+Iuka;34.812;-88.190;30
+
+iuaki;Iwaki;JP
+iuziv;Donetsk;UA
+iuzov;Donetsk;UA

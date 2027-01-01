@@ -1,0 +1,399 @@
+#AM;Armavir
+Myasnikyan;40.180;43.919;46
+#AU;New South Wales
+Myocum;-28.596;153.506;10
+#AU;Queensland
+Mysterton;-19.285;146.796;8
+#AU;South Australia
+Myrtle Bank;-34.961;138.634;28
+Mylor;-35.043;138.759;11
+Myponga;-35.404;138.471;7
+#AU;Victoria
+Myrtleford;-36.561;146.724;33
+#AU;Western Australia
+Myaree;-32.040;115.818;19
+#BY;Minsk
+Myadzyel;54.879;26.936;68
+#BY;Mogilev
+Myshkavichy;53.217;29.512;20
+Myazhysyatki;53.778;30.177;18
+#BY;Vitebsk
+Myezhava;54.626;30.309;9
+#CA;British Columbia
+Myrtle Point;49.798;-124.482;5
+#CI;Vallée du Bandama District
+Myan-Gokro;8.009;-5.419;23
+#CZ;Olomouc Region
+Myslejovice;49.406;17.028;7
+#CZ;Pardubice Region
+Vysoké Mýto;49.953;16.162;128
+#CZ;Plzeň Region
+Mýto;49.789;13.735;16
+#CZ;Vysocina
+Myslibořice;49.103;15.985;7
+#CZ;Zlín
+Mysločovice;49.256;17.566;6
+#DE;Saxony
+Mylau;50.619;12.265;30
+#FI;North Ostrobothnia
+Myllytulli;65.016;25.483;31
+Myllyoja;65.019;25.553;23
+#FI;South Karelia
+Myllymäki;60.962;28.030;13
+#FI;Southwest Finland
+Mynämäki;60.679;21.993;63
+#FI;Uusimaa
+Myllypuro;60.222;25.067;128
+Myrskylä;60.670;25.848;17
+#FR;Auvergne-Rhône-Alpes
+Myans;45.513;5.994;10
+#FR;Bourgogne-Franche-Comté
+Myennes;47.446;2.934;6
+#GB;England
+Mytchett;51.288;-0.726;46
+Mytholmroyd;53.731;-1.983;39
+Mylor Bridge;50.185;-5.080;14
+#GB;Wales
+Mynytho;52.851;-4.517;5
+Ystrad Mynach;51.643;-3.236;0
+#GR;Central Greece
+Mytikas;38.444;23.654;18
+#GR;Central Macedonia
+Néos Mylótopos;40.819;22.355;28
+Palaiós Mylótopos;40.803;22.326;8
+Myriófyto;41.223;22.827;7
+#GR;East Macedonia and Thrace
+Mýki;41.244;24.921;11
+#GR;Epirus
+Mýtikas;38.997;20.706;9
+#GR;North Aegean
+Mýrina;39.875;25.064;54
+Mytilinioí;37.727;26.907;20
+#GR;Peloponnese
+Mystrás;37.069;22.372;42
+Mýloi;37.553;22.717;6
+#GR;South Aegean
+Mykonos;37.445;25.329;107
+#GR;Thessaly
+Mýrina;39.408;21.963;10
+#GR;West Greece
+Myrsíni;37.921;21.237;12
+Myrtiá;37.714;21.349;9
+Mýtikas;38.669;20.945;8
+#IS;South
+Vík í Mýrdal;63.419;-19.010;8
+#JP;Chiba
+Myōden;35.694;139.929;146
+#KR;Jeollanam-do
+Myoryang;35.258;126.543;0
+#KZ;Turkistan
+Myrzakent;40.663;68.545;98
+#KZ;Zhambyl
+Mynaral;45.443;73.655;13
+#MM;Sagaing Region
+Aung Myay;25.964;95.723;14
+#MM;Yangon
+Myo Thit Ka;16.874;96.097;185
+Myo Thit Ga;16.865;96.099;79
+Mya Kaing;16.586;96.528;30
+Myauk Chaung;16.547;96.039;28
+#NO;Agder
+Myra;58.749;8.863;8
+#NO;Nordland
+Myre;68.914;15.078;21
+Myre;69.106;15.963;20
+#NO;Østfold
+Mysen;59.554;11.326;55
+#PL;Lesser Poland
+Myślachowice;50.185;19.481;21
+#PL;Lower Silesia
+Mysłakowice;50.841;15.779;51
+#PL;Mazovia
+Mysiadło;52.102;21.019;30
+Myszyniec;53.381;21.350;30
+#PL;Silesia
+Mykanów;50.924;19.201;10
+#PL;Subcarpathia
+Myczkowce;49.438;22.410;5
+#PL;West Pomerania
+Myślibórz;52.924;14.868;121
+Mysłowice;53.894;15.634;6
+#RU;Dagestan
+Myurego;42.411;47.693;45
+#RU;Kaluga Oblast
+Myatlevo;54.897;35.676;20
+#RU;Krasnodar Krai
+Myskhako;44.661;37.764;80
+#RU;Magadan Oblast
+Myaundzha;63.044;147.182;20
+#RU;Vologda Oblast
+Myaksa;58.889;38.194;11
+#RU;Yamalo-Nenets
+Mys-Kamennyy;68.460;73.590;17
+#RU;Yaroslavl Oblast
+Myshkin;57.790;38.454;59
+#SE;Jönköping
+Myresjö;57.385;14.963;7
+#SE;Västra Götaland
+Myggenäs;58.062;11.749;15
+#SK;Banská Bystrica Region
+Mýto pod Ďumbierom;48.852;19.632;5
+#SK;Prešov Region
+Myslina;48.948;21.855;6
+#SK;Trenčín Region
+Myjava;48.759;17.569;106
+Stará Myjava;48.793;17.589;8
+#UA;Cherkasy
+Mytlashivka;49.973;32.310;10
+Myrovychi;50.087;32.135;9
+Mykhailivka;49.935;32.173;9
+#UA;Chernihiv Oblast
+Mykhailo-Kotsiubynske;51.451;31.078;28
+#UA;Chernivtsi
+Myhove;48.156;25.376;37
+Mykhalcha;48.248;25.852;15
+Mykhaylivka;48.117;25.967;7
+Mykhaylivka;48.384;26.611;6
+#UA;Crimea
+Myrnyi;45.308;33.035;42
+Mykhaylivka;45.113;33.611;33
+Mysovoe;45.448;35.835;4
+#UA;Dnipropetrovsk
+Myrnyi;48.389;35.003;115
+Sursko-Mykhaylivka;48.274;34.727;26
+Myshuryn Rih;48.827;33.951;19
+Myrove;47.773;34.730;10
+Mykolaivka;48.766;33.621;5
+Mykolaivka;48.361;34.685;0
+#UA;Donetsk
+Mykytivskyi;48.314;38.004;705
+Mykolaivka;48.862;37.768;142
+Mykilske;47.205;37.321;78
+Myrne;47.426;37.734;16
+Myrne;48.863;37.542;16
+Kuznetsovo-Mykhailivka;47.458;38.212;10
+Horbachevo-Mykhailivka;47.852;38.010;8
+Yelyzaveto-Mykolaivka;47.829;38.344;8
+Mykolayivka;48.576;37.798;6
+Mykhailivka;47.835;38.138;6
+Myrne;47.989;36.707;6
+#UA;Ivano-Frankivsk
+Mykulychyn;48.409;24.609;52
+#UA;Kharkiv
+Myrove;49.729;37.564;5
+#UA;Kherson
+Mykhailivka;46.281;32.653;22
+Myrne;46.250;33.466;19
+Mylove;47.066;33.630;11
+#UA;Khmelnytskyi
+Mynkivtsi;48.854;27.109;15
+Mykhailiuchka;50.288;27.309;0
+Myroliubne;49.657;27.201;0
+#UA;Kirovohrad
+Mykilske;48.967;33.050;10
+Myronivka;48.905;33.116;7
+#UA;Kyiv City
+Mykilska Borshchahivka;50.426;30.374;1274
+Mysholovka;50.374;30.531;26
+Mykhaylivska Borshchahivka;50.408;30.416;20
+Mykilska Slobidka;50.454;30.591;6
+#UA;Kyiv Oblast
+Myronivka;49.660;30.982;111
+Myrivka;49.930;30.622;13
+#UA;Luhansk
+Mykhailivka;48.498;38.900;24
+Mykolaivka;48.590;39.522;21
+Aidar-Mykolaivka;48.975;38.969;11
+#UA;Lviv
+Mykolayiv;49.526;23.978;145
+#UA;Mykolaiv
+Myhiia;48.035;30.954;21
+Mykhaylo-Laryne;47.108;32.204;19
+Mykhaylivka;47.137;31.625;16
+Mykolaivka;47.753;32.847;13
+Mykolayivske;46.929;32.126;10
+Myrne;46.949;32.606;8
+Mykolo-Hulak;47.936;32.894;8
+Myrne;46.811;32.313;7
+Mykolayivka;47.371;31.261;7
+Mykhaylivka;47.859;33.007;6
+Kashpero-Mykolayivka;47.377;32.190;5
+#UA;Odesa
+Velyka Mykhaylivka;47.078;29.853;53
+Mykolayivka;47.539;30.760;36
+Mykhaylivka;45.950;29.697;26
+Myrne;46.468;30.371;24
+Myrnopillia;46.058;29.393;20
+Mykolayivka;46.373;29.405;17
+Myrne;45.580;29.461;15
+Mykolayivka;45.907;30.222;15
+Mykolaivka;46.305;30.332;14
+Mykolayivka;47.537;30.246;14
+Mykolayivka-Novorosiyska;46.134;29.904;12
+Myrony;47.947;29.575;7
+Myhai;47.009;30.005;6
+Mykhailo-Oleksandrivka;47.273;30.715;6
+#UA;Poltava
+Mykhailivka;49.299;34.865;13
+Myloradove;49.822;34.753;11
+Mykhnivtsi;49.930;32.869;9
+Mykhailyky;49.968;34.146;9
+Myltsi;49.558;34.447;7
+Mykhailivka;49.906;33.760;6
+Mykilske;49.545;34.658;6
+#UA;Rivne Oblast
+Stara Mykolayivka;50.221;25.768;10
+Myliach;51.675;26.744;0
+Myrohoshcha Druha;50.423;25.855;0
+#UA;Sumy
+Khutir-Mykhaylivskyi;52.048;33.945;52
+Mykolaivka;50.941;34.374;45
+Myropillia;51.024;35.245;29
+Myrne;50.607;33.915;8
+Mykolaivka;51.056;34.664;0
+#UA;Ternopil
+Mykulyntsi;49.392;25.607;36
+#UA;Zakarpattia
+Mynai;48.589;22.275;30
+Myrcha;48.826;22.465;7
+#UA;Zaporizhzhia
+Mykhaylivka;47.269;35.222;119
+Myrne;46.950;35.441;29
+Myrne;46.718;35.264;29
+Mykolaivka;46.871;36.054;6
+Mala Mykhailivka;46.899;34.856;6
+Petro-Mykhailivka;48.059;35.231;0
+Mykhailivka;47.954;35.257;0
+Mykhailo-Lukasheve;47.955;35.591;0
+#UA;Zhytomyr Oblast
+Myropil;50.110;27.697;0
+#US;California
+Myrtletown;40.789;-124.130;47
+#US;Connecticut
+Mystic;41.354;-71.966;42
+Old Mystic;41.391;-71.962;36
+#US;Florida
+Fort Myers Beach;26.453;-81.950;70
+Fort Myers Shores;26.709;-81.746;55
+#US;Maryland
+Myersville;39.505;-77.566;17
+#US;Mississippi
+Myrtle;34.558;-89.119;5
+#US;New Jersey
+Mystic Island;39.544;-74.382;85
+#US;New York
+Myers Corner;41.606;-73.873;68
+#US;North Carolina
+Myrtle Grove;34.135;-77.882;89
+#US;Oregon
+Myrtle Creek;43.020;-123.293;35
+Myrtle Point;43.065;-124.139;25
+#US;Pennsylvania
+Myerstown;40.375;-76.303;31
+#US;Texas
+Myrtle Springs;32.610;-95.930;8
+#US;Utah
+Myton;40.194;-110.062;6
+#VN;Can Tho City
+Mỹ Xuyên;9.560;105.990;0
+#VN;Dong Thap
+Mỹ Thọ;10.443;105.695;0
+Mỹ Phước;10.477;106.193;0
+#VN;Hà Tĩnh Province
+Mỹ Lộc;18.365;105.753;71
+#VN;Ninh Binh
+Mỹ Lộc;20.441;106.102;0
+
+mynwngw;Menongue;AO
+mynwnjy;Menongue;AO
+myrlw;Merlo;AR
+mylbrn;Melbourne;AU
+mymensing;Mymensingh;BD
+myamanasinha;Mymensingh;BD
+mymnsyng;Mymensingh;BD
+myasi o;Maceió;BR
+myakapa;Macapá;BR
+myensk;Minsk;BY
+myenyesk;Minsk;BY
+mynsk;Minsk;BY
+mynsq;Minsk;BY
+mynysky;Minsk;BY
+mysysaga;Mississauga;CA
+mysysagha;Mississauga;CA
+mysyswgh;Mississauga;CA
+mysyswja;Mississauga;CA
+myana;Man;CI
+myan yan;Mianyang;CN
+myanyang;Mianyang;CN
+myen yang si;Mianyang;CN
+myyyzhww;Meizhou;CN
+myyzhw;Meizhou;CN
+myyshan;Meishan;CN
+mydyllyn;Medellín;CO
+mydylyn;Medellín;CO
+mynster;Münster;DE
+mynstr;Münster;DE
+myunsuta;Münster;DE
+mynihu;Munich;DE
+myunxen;Munich;DE
+mynkn;Munich;DE
+myunhen;Munich;DE
+myunik;Munich;DE
+myunsena;Munich;DE
+mywnkh;Munich;DE
+mywnykh;Munich;DE
+myonsanagladabakha;Mönchengladbach;DE
+mynz;Mainz;DE
+myynz;Mainz;DE
+myagadebarga;Magdeburg;DE
+mygdybrg;Magdeburg;DE
+mywrqt;Palma;ES
+myadrida;Madrid;ES
+mydrd;Madrid;ES
+myltwn kynz;Milton Keynes;GB
+myanacestara;Manchester;GB
+myancestar;Manchester;GB
+mydan;Medan;ID
+mysooru;Mysuru;IN
+mysore;Mysuru;IN
+myswr;Mysuru;IN
+myrwt;Meerut;IN
+myangalora;Mangaluru;IN
+mymbais;Mumbai;IN
+mysyna;Messina;IT
+mylan;Milan;IT
+myswrth;Misratah;LY
+myryda;Mérida;MX
+mys svaeteho lukasa;Cabo San Lucas;MX
+mys svateho lukasa;Cabo San Lucas;MX
+myksykaly;Mexicali;MX
+myalakka;Malacca;MY
+myry;Miri;MY
+myna;Minna;NG
+mydghry;Maiduguri;NG
+mydwgwry;Maiduguri;NG
+myykawayan;Meycauayan;PH
+myanila;Manila;PH
+myandalum;Mandaluyong City;PH
+myr pwr khas;Mirpur Khas;PK
+myrpwr khas;Mirpur Khas;PK
+myngwra;Mingora;PK
+myngwrh;Mingora;PK
+mynjwra;Mingora;PK
+myalamo;Malmö;SE
+myrte;Mersin;TR
+myriandrus;İskenderun;TR
+mykolaiv;Mykolayiv;UA
+myamy;Miami;US
+mydz;Meads;US
+mynyabwls;Minneapolis;US
+mynyapwlys;Minneapolis;US
+myadisana;Madison;US
+mydyswn;Madison;US
+mylwaky;Milwaukee;US
+mylwwqy;Milwaukee;US
+mysa;Mesa;US
+myza;Mesa;US
+myryda;Mérida;VE
+myaturina;Maturín;VE
+my thw;Mỹ Tho;VN

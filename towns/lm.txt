@@ -1,0 +1,5 @@
+#MA;Marrakesh-Safi
+Sidi Lmokhtar;31.577;-9.016;148
+#RU;Moscow
+LMS;55.314;37.185;52
+

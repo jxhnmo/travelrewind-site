@@ -1,0 +1,9 @@
+#RU;Buryatiya Republic
+Novyy Uoyan;56.157;111.706;42
+
+uong sang;Huangshan;CN
+uong sioh;Huangshi;CN
+uong gong;Huanggang;CN
+uorder;Warder;ET
+uoruvuahanputon;Wolverhampton;GB
+uorsestehr;Worcester;US

@@ -1,0 +1,5 @@
+#CA;Ontario
+CFB Kingston;44.244;-76.447;16
+#CI;Goh-Djiboua
+Cfi-Baroko;5.721;-5.172;76
+

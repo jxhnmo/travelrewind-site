@@ -1,0 +1,38 @@
+#BE;Wallonia
+Yvoir;50.328;4.881;82
+Yves-Gomezée;50.239;4.493;17
+#CH;Vaud
+Yvonand;46.800;6.742;24
+Yvorne;46.331;6.959;9
+#FR;Auvergne-Rhône-Alpes
+Yvoire;46.367;6.330;7
+#FR;Brittany
+Yvignac-la-Tour;48.350;-2.183;11
+Néant-sur-Yvel;48.013;-2.329;9
+Yvias;48.715;-3.052;7
+#FR;Centre-Val de Loire
+Yvoy-le-Marron;47.632;1.853;6
+#FR;New Aquitaine
+Yvrac;44.881;-0.462;24
+Yves;46.019;-1.048;11
+#FR;Normandy
+Yvetot;49.617;0.758;112
+Yvecrique;49.689;0.810;7
+La Chapelle-Yvon;49.064;0.339;5
+#FR;Pays de la Loire
+Yvré-le-Pôlin;47.820;0.153;17
+#FR;Île-de-France
+Bures-sur-Yvette;48.700;2.171;104
+Villebon-sur-Yvette;48.706;2.240;100
+Meulan-en-Yvelines;49.008;1.906;88
+Le Perray-en-Yvelines;48.694;1.856;62
+Saint-Arnoult-en-Yvelines;48.571;1.940;57
+La Queue-les-Yvelines;48.800;1.767;19
+Saint-Léger-en-Yvelines;48.722;1.766;14
+Dampierre-en-Yvelines;48.700;1.983;11
+Clairefontaine - en - Yvelines;48.617;1.917;9
+Rochefort-en-Yvelines;48.585;1.988;8
+Vieille-Église-en-Yvelines;48.667;1.877;8
+
+yvauru;Bauru;BR
+yvy akua tava;Cape Town;ZA

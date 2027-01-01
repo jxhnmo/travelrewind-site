@@ -1,0 +1,40 @@
+#IL;
+Kfar NaOranim;31.920;35.037;23
+#IL;Central District
+Kfar H̱abad;31.990;34.850;66
+Kfar Hess;32.247;34.936;16
+Kfar HaRo’e;32.392;34.912;15
+Kfar Sirkin;32.077;34.925;14
+Kfar Bilu;31.877;34.821;13
+Kfar Netter;32.273;34.874;12
+Kfar Shmu’el;31.890;34.932;10
+Kfar Monash;32.347;34.916;9
+Kfar Bin Nun;31.862;34.948;7
+Kfar Mordekhay;31.830;34.757;6
+#IL;Haifa
+Kfar Pines;32.483;35.003;10
+Kfar Bialik;32.821;35.088;9
+#IL;Northern District
+Kfar Yasif;32.955;35.162;105
+Kfar Vradim;32.994;35.278;55
+Kfar Tavor;32.688;35.420;43
+Kfar Rosh HaNiqra;33.086;35.116;14
+Kfar H̱ittim;32.800;35.503;12
+Kfar H̱oshen;33.012;35.438;9
+Kfar Masaryk;32.890;35.099;9
+Kfar Blum;33.172;35.610;8
+Kfar Szold;33.195;35.658;8
+Kfar Gil‘adi;33.242;35.575;7
+Kfar Kisch;32.667;35.449;6
+Kfar Ruppin;32.458;35.556;5
+#IL;Southern District
+Kfar Menaẖem;31.731;34.835;14
+Kfar Warburg;31.719;34.724;12
+Kfar Ahim;31.745;34.757;8
+Kfar ‘Azza;31.484;34.533;7
+#IL;Tel Aviv
+Kfar Shmaryahu;32.185;34.821;19
+#LB;Nabatieh
+Kfar Kila;33.277;35.552;59
+Kfar Shouba;33.328;35.693;10
+

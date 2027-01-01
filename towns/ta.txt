@@ -1,0 +1,4335 @@
+#AD;Canillo
+El Tarter;42.580;1.654;10
+#AF;Badakhshan
+Bāzār-e Tashkān;36.882;70.277;0
+#AF;Baghlan
+Bāzār-e Tālah;35.392;68.223;0
+#AF;Daykundi
+Sar-e Tayghān;33.510;65.676;0
+#AF;Ghowr
+Taywarah;33.521;64.421;0
+#AF;Kapisa
+Tagāb;34.855;69.649;64
+#AF;Oruzgan
+Tarinkot;32.630;65.878;100
+#AF;Sar-e Pol Province
+Tagāw-Bāy;35.699;66.062;91
+#AF;Takhar
+Ţāqchah Khānah;36.619;69.628;0
+#AL;Berat County
+Tapi;40.794;19.880;18
+Rreth Tapi;40.800;19.876;8
+#AM;Aragatsotn
+Talin;40.392;43.878;45
+Tatul;40.394;43.817;9
+#AM;Ararat
+Taperakan;39.925;44.597;41
+#AM;Armavir
+Tairov;40.161;44.434;30
+Taronik;40.134;44.200;25
+Tandzut;40.070;44.078;21
+#AM;Lori
+Tashir;41.119;44.286;78
+#AM;Syunik
+Tatev;39.386;46.245;8
+#AM;Tavush
+Tavush;40.918;45.405;15
+#AO;Bengo
+Tabi;-8.180;13.357;130
+#AO;Cabinda
+Tando Zinze;-5.367;12.500;0
+#AO;Cuanza Norte
+Tango;-8.094;15.635;0
+#AR;Buenos Aires
+Tapalqué;-36.356;-60.025;94
+#AR;Chaco
+Taco Pozo;-25.616;-63.267;85
+#AR;Cordoba
+Tancacha;-32.238;-63.980;52
+#AR;Corrientes
+Tapebicuá;-29.506;-56.975;7
+#AR;Entre Rios
+Rosario del Tala;-32.301;-59.139;138
+Tabossi;-31.802;-59.936;13
+#AR;La Rioja
+Tama;-30.507;-66.530;0
+#AR;Salta
+Santa Rosa de Tastil;-24.451;-65.952;20
+Nuestra Señora de Talavera;-25.460;-63.779;14
+#AR;San Juan
+Tamberías;-31.459;-69.422;0
+#AR;Santa Fe
+Tacuarendí;-28.413;-59.260;31
+#AR;Tucuman
+Tafí del Valle;-26.852;-65.711;40
+#AS;Manu'a
+Ta`ū;-14.234;-169.514;9
+#AS;Swains Island
+Taulaga;-11.055;-171.088;0
+#AS;Western District
+Tāfuna;-14.336;-170.720;80
+Taputimu;-14.360;-170.773;7
+#AT;Burgenland
+Tadten;47.764;16.986;11
+Bad Tatzmannsdorf;47.331;16.231;8
+#AT;Carinthia
+Tainach;46.633;14.533;6
+#AT;Lower Austria
+Tattendorf;47.956;16.302;15
+Tausendblum;48.189;15.868;14
+Maria Taferl;48.227;15.160;3
+#AT;Salzburg
+Taxach;47.726;13.072;39
+Tamsweg;47.128;13.811;36
+Taugl;47.647;13.203;13
+Taxenbach;47.291;12.962;9
+#AT;Styria
+Takern Zwei;47.033;15.767;6
+Tauplitz;47.560;14.013;6
+Breitenfeld am Tannenriegel;46.850;15.633;2
+Sankt Johann am Tauern;47.350;14.467;0
+#AT;Tyrol
+Tarrenz;47.267;10.767;28
+Tannheim;47.499;10.516;12
+#AT;Upper Austria
+Taiskirchen im Innkreis;48.265;13.573;8
+Taufkirchen an der Pram;48.411;13.540;8
+Tarsdorf;48.080;12.825;5
+Taufkirchen an der Trattnach;48.247;13.748;4
+#AT;Vorarlberg
+Tal;47.267;9.700;7
+#AU;New South Wales
+South Tamworth;-31.110;150.923;66
+North Tamworth;-31.079;150.922;53
+East Tamworth;-31.085;150.937;53
+West Tamworth;-31.102;150.914;53
+Tahmoor;-34.222;150.595;50
+Tanilba Bay;-32.747;151.997;31
+Tatton;-35.160;147.359;25
+Tarrawanna;-34.382;150.888;20
+Taren Point;-34.019;151.118;17
+Tathra;-36.731;149.983;17
+Tamarama;-33.898;151.271;17
+Tarro;-32.800;151.667;16
+Tascott;-33.450;151.314;16
+Table Top;-35.967;147.000;14
+Tallong;-34.717;150.083;8
+Tallwoods Village;-32.055;152.510;7
+Lake Tabourie;-35.439;150.398;6
+Tacoma;-33.288;151.462;6
+Tapitallee;-34.830;150.540;6
+#AU;Northern Territory
+Tanami;-19.983;129.717;5
+#AU;Queensland
+Tarragindi;-27.527;153.046;110
+Taringa;-27.491;152.979;81
+Tamborine Mountain;-27.970;153.199;77
+Taigum;-27.343;153.044;65
+Tannum Sands;-23.947;151.367;52
+Tanah Merah;-27.672;153.170;47
+Tallai;-28.064;153.326;41
+Tamborine;-27.883;153.133;39
+Tallebudgera;-28.150;153.433;36
+Tara;-27.276;150.457;23
+Taranganba;-23.144;150.751;22
+Tallebudgera Valley;-28.193;153.355;16
+Tanawha;-26.720;153.030;13
+Taroom;-25.639;149.800;9
+Tamaree;-26.135;152.664;9
+Taroomball;-23.173;150.744;8
+Taabinga;-26.583;151.833;5
+Tanby;-23.233;150.750;5
+Takura;-25.318;152.696;5
+#AU;South Australia
+Tanunda;-34.523;138.960;45
+Taperoo;-34.804;138.496;30
+Tailem Bend;-35.252;139.455;17
+#AU;Tasmania
+Taroona;-42.945;147.348;30
+#AU;Victoria
+Tarneit;-37.836;144.660;564
+Taylors Hill;-37.710;144.755;154
+Taylors Lakes;-37.699;144.786;152
+Tatura;-36.440;145.230;45
+Tallangatta;-36.218;147.177;10
+Tallarook;-37.094;145.100;7
+Tallygaroopna;-36.250;145.433;6
+Tawonga;-36.690;147.142;5
+Tangambalanga;-36.252;147.029;5
+Tanjil South;-38.117;146.250;5
+#AU;Western Australia
+Tapping;-31.719;115.796;92
+Mount Tarcoola;-28.799;114.625;31
+Tarcoola Beach;-28.810;114.622;13
+#BA;Federation of B&H
+Tasovčići;43.113;17.720;20
+#BD;Dhaka Division
+Tājpur;23.954;90.323;60
+#BE;Wallonia
+Tamines;50.434;4.607;75
+Taintignies;50.553;3.342;26
+Tarcienne;50.312;4.497;22
+Tavier;50.496;5.471;12
+Tavigny;50.108;5.838;9
+Taviers;50.617;4.931;8
+#BF;Centre
+Tanghin-Dassouri;12.273;-1.717;0
+#BG;Burgas
+Malko Tarnovo;41.980;27.525;33
+#BN;Brunei-Muara District
+Kampung Tanah Jambu;4.992;114.998;117
+Kampung Tanjong Nangka;4.876;114.828;38
+#BO;Chuquisaca Department
+Tarabuco;-19.182;-64.915;24
+#BO;Cochabamba
+Tarata;-17.609;-66.021;80
+#BR;Alagoas
+Tanque d'Arca;-9.532;-36.433;59
+#BR;Bahia
+Tabocas do Brejo Velho;-12.704;-44.010;120
+Tanquinho;-11.979;-39.104;77
+Lajedo do Tabocal;-13.475;-40.223;75
+#BR;Ceará
+Tarrafas;-6.684;-39.761;75
+#BR;Federal District
+Taguatinga;-15.833;-48.055;1934
+#BR;Goiás
+Taquaral de Goiás;-16.054;-49.603;40
+#BR;Maranhão
+Tasso Fragoso;-8.475;-45.743;89
+#BR;Mato Grosso
+Alto Taquari;-17.836;-53.282;116
+Tabaporã;-11.308;-56.819;99
+#BR;Mato Grosso do Sul
+Tacuru;-23.633;-55.016;108
+Taquarussu;-22.488;-53.351;36
+#BR;Minas Gerais
+Tarumirim;-19.281;-42.007;147
+Taquaraçu de Minas;-19.670;-43.689;42
+Tapira;-19.922;-46.823;41
+Tabuleiro;-21.359;-43.248;40
+Taparuba;-19.759;-41.616;34
+Tapiraí;-19.888;-46.020;17
+#BR;Paraná
+Joaquim Távora;-23.499;-49.926;120
+Tapira;-23.323;-53.068;57
+Tamboara;-23.200;-52.500;49
+#BR;Paraíba
+Tavares;-7.636;-37.878;141
+Taperoá;-7.207;-36.827;141
+Tacima;-6.488;-35.637;80
+Juarez Távora;-7.172;-35.583;78
+São José da Lagoa Tapada;-6.941;-38.162;71
+São Miguel de Taipu;-7.250;-35.210;71
+#BR;Pernambuco
+Tacaimbó;-8.316;-36.293;143
+#BR;Piauí
+Tamboril do Piauí;-8.400;-42.914;29
+Tanque do Piauí;-6.600;-42.282;23
+#BR;Rio Grande do Norte
+Tangará;-6.199;-35.802;133
+Taipu;-5.622;-35.597;114
+Messias Targino;-6.079;-37.514;43
+Taboleiro Grande;-5.930;-38.045;23
+#BR;Rio Grande do Sul
+Tapes;-30.673;-51.396;147
+Tapera;-28.626;-52.870;106
+Tavares;-31.287;-51.094;52
+Tabaí;-29.643;-51.682;45
+Taquaruçu do Sul;-27.400;-53.467;31
+Almirante Tamandaré do Sul;-28.114;-52.912;20
+#BR;Santa Catarina
+Tangará;-27.105;-51.247;81
+Rio Tavares;-27.645;-48.475;26
+Tapera;-27.685;-48.551;15
+#BR;São Paulo
+Raposo Tavares;-23.592;-46.786;1177
+Tatuapé;-23.537;-46.567;986
+Tarumã;-22.747;-50.577;149
+Tabatinga;-21.737;-48.686;148
+Taguaí;-23.452;-49.409;127
+Tapiratiba;-21.468;-46.749;118
+Tabapuã;-20.964;-49.032;113
+Tapiraí;-23.964;-47.507;80
+Taquarivaí;-23.924;-48.693;69
+Taiúva;-21.124;-48.452;65
+Tarabai;-22.302;-51.559;65
+Taciba;-22.390;-51.285;63
+Taiaçu;-21.144;-48.513;57
+Taquaral;-21.072;-48.410;26
+#BR;Tocantins
+Taguatinga;-12.404;-46.436;137
+Fortaleza do Tabocão;-9.057;-48.519;37
+Talismã;-12.795;-49.093;25
+Taipas do Tocantins;-12.188;-46.989;21
+#BT;
+Tashi Chho Dzong;27.483;89.617;6
+#BW;Central
+Tamasane;-22.418;27.401;11
+#BW;North-East
+Tati Siding;-21.273;27.490;124
+#BW;South-East
+Ramotswa Station/Taung;-24.978;25.678;63
+#BY;Minsk
+Tarasovo;53.925;27.381;10
+#BY;Mogilev
+Tatarka;53.253;28.819;8
+#BZ;Cayo District
+Los Tambos;17.324;-89.012;7
+#CA;Alberta
+Taradale;51.118;-113.937;176
+Taber;49.787;-112.146;82
+Tamarack;53.464;-113.362;23
+Tawa;53.461;-113.424;20
+#CA;British Columbia
+Taylor;56.153;-120.681;13
+Tappen;50.783;-119.336;10
+#CA;New Brunswick
+Tantramar;45.934;-64.400;145
+Tabusintac;47.328;-65.011;9
+#CA;Nova Scotia
+Tam O'Shanter Ridge;44.689;-63.527;25
+Tatamagouche;45.717;-63.299;7
+#CA;Ontario
+Tam O'Shanter-Sullivan;43.780;-79.295;274
+Taylor-Massey;43.695;-79.296;157
+Tavistock;43.317;-80.833;30
+#CA;Quebec
+Tadoussac;48.150;-69.717;9
+#CH;Bern
+Tavannes;47.221;7.198;34
+Täuffelen;47.066;7.199;25
+Tägertschi;46.875;7.585;0
+#CH;Fribourg
+Tafers;46.815;7.219;28
+#CH;Grisons
+Tamins;46.830;9.406;12
+#CH;Thurgau
+Tägerwilen;47.657;9.140;34
+#CH;Valais
+Tanay;46.345;6.830;11
+Täsch;46.068;7.778;8
+#CH;Zurich
+Oberwinterthur (Kreis 2) / Talacker;47.506;8.752;54
+Tann;47.269;8.850;30
+Tann / Tann (Dorfkern);47.265;8.850;21
+Tagelswangen;47.431;8.673;16
+#CI;Bas-Sassandra District
+Takoréagui;5.757;-6.791;93
+Tayo;5.667;-6.350;73
+Tagbayo;5.688;-6.084;24
+Taki;4.696;-6.708;19
+Tagboagui;5.499;-6.498;10
+Tapéyo;5.915;-6.592;10
+Takoro;4.680;-6.843;8
+Grand Tabu;4.451;-7.308;6
+#CI;Comoé District
+Tanosso;6.672;-4.267;40
+Tahakro;6.993;-3.737;25
+Ehanian-Tanoé;5.242;-2.766;13
+#CI;Denguélé District
+Tahara;10.154;-7.123;47
+Tanhasso;9.597;-7.303;14
+#CI;Goh-Djiboua
+Tabléguikou Gopli;5.746;-5.304;17
+Takoa;6.268;-6.145;17
+Takobéri;5.622;-5.775;12
+Ony-Tabré;6.180;-5.959;10
+Tagrouparéhouin;5.946;-5.765;6
+#CI;Lacs District
+Tafissou;6.433;-5.107;29
+Tangoumassou;6.736;-4.672;19
+Tagnakro;6.950;-4.514;16
+Taki-Salékro;7.222;-5.268;15
+Takikro;6.270;-4.440;15
+Takikro;7.002;-4.618;12
+Bendé Tanoukro;7.401;-4.812;10
+Tano Akakro;6.791;-4.588;9
+#CI;Lagunes District
+Tabo;6.236;-5.137;83
+Palmindustrie Tamabo;5.441;-4.795;52
+Tamabo;5.414;-4.818;43
+Taboitien;5.938;-4.842;40
+Tagbanasso;5.659;-4.936;12
+Taboth;5.258;-4.329;10
+Tabouttou;5.191;-4.740;8
+Taabo;6.200;-5.109;0
+#CI;Montagnes
+Guézon-Tahouaké;7.076;-7.187;114
+Tacourably;7.255;-7.179;102
+Taobly;7.414;-7.186;99
+Gonié-Tahouaké;7.132;-7.300;83
+Taï;5.874;-7.455;77
+Tahably Glodé;6.744;-7.242;57
+Tahibli;6.592;-8.266;19
+Oulaï-Taibli;6.360;-8.124;13
+Tahapleu;7.180;-8.055;13
+Tapleu;6.685;-8.320;13
+Takouabli;7.379;-7.359;11
+#CI;Sassandra-Marahoue
+Tahiraguhé;6.792;-6.400;46
+Tapéguhé;6.526;-6.789;37
+Tapéguia;6.387;-6.510;32
+Takouahio;6.374;-6.203;30
+Tagoura;6.927;-6.458;18
+Tasourouboua;6.564;-6.595;7
+#CI;Savanes District
+Talléré;9.201;-6.148;74
+Tawara;9.657;-5.653;62
+Tabakoroni;10.104;-6.424;25
+Tarato;9.540;-5.995;22
+Tapéré;9.084;-5.862;13
+Tamania;10.534;-6.367;12
+Talyan;9.583;-5.833;8
+Tangafla;9.556;-5.940;6
+#CI;Vallée du Bandama District
+Tafolo;8.267;-4.994;31
+Takpalakaha;9.160;-5.129;16
+Tanou;7.688;-4.926;11
+Tano Sakassou;7.466;-5.091;10
+Takala;8.278;-5.052;9
+Takassou;7.716;-4.776;8
+Takana-Dioulasso;8.433;-4.683;7
+Kpoti-Takikro;7.754;-5.096;7
+Takra Adiekro;7.878;-5.383;7
+Tagouanon;8.417;-4.417;7
+Takra Mangouakro;7.867;-5.382;7
+Kouadio-Tanoukro;7.527;-5.075;7
+#CI;Woroba
+Tala;7.887;-7.011;40
+Tamafrou;8.752;-6.194;34
+Tabakoro-Dierré;8.219;-5.628;15
+Tabakoro;8.496;-6.119;12
+Takanazo;8.350;-5.800;8
+Tabakoroni;8.417;-6.573;7
+Tangoa;8.273;-5.776;7
+#CI;Zanzan District
+Tankéssi;7.349;-3.203;70
+Tagadi;8.632;-2.625;70
+Tanbi;8.233;-2.574;67
+Tabagné;7.991;-3.069;64
+Taoudi;8.137;-3.435;56
+Talahini-Tomora;8.093;-3.574;34
+Talahini;8.395;-3.565;34
+Tangamourou;7.833;-3.217;22
+Takikroum;7.237;-2.960;19
+#CL;Antofagasta
+Taltal;-25.407;-70.486;111
+#CL;Maule Region
+Talca;-35.423;-71.650;1975
+#CL;Santiago Metropolitan
+Calera de Tango;-33.622;-70.799;74
+#CL;Valparaiso
+El Tabo;-33.455;-71.667;91
+#CN;Anhui
+Taiyuan;30.711;118.400;0
+Taifeng;31.048;118.463;0
+Taibai;31.498;118.510;0
+Taoxin;31.161;118.485;0
+Taochang;31.598;118.122;0
+Taocheng;31.098;119.250;0
+Tanjiaqiao;30.174;118.268;0
+Taihe Chengguanzhen;33.166;115.649;0
+Tafang;29.781;117.664;0
+Tangnan;31.414;118.658;0
+Taipinghu;30.367;118.040;0
+Taohuatan;30.489;118.145;0
+Tangkou;30.081;118.185;0
+#CN;Beijing
+Tanzhesi;39.872;116.028;0
+Taihu;39.831;116.640;0
+Tanghekou;40.735;116.637;0
+Taishitun;40.538;117.119;0
+#CN;Chongqing
+Tailong;30.898;108.524;141
+Tanghe;28.957;106.051;138
+Taipingchang;29.449;106.974;102
+Taihe;30.642;109.262;98
+Taiji;29.329;108.662;82
+Taiyuan;29.694;108.280;77
+Taipingba;29.730;108.152;33
+Taojia;29.373;106.322;0
+Taiyang;31.163;109.010;0
+Tang’ao;28.393;108.813;0
+Taihe;29.524;107.314;0
+#CN;Fujian
+Tatou;24.617;118.527;46
+Tangkou;26.954;119.013;40
+Tazhuang;26.054;118.770;0
+Taoyuan;25.788;117.576;0
+Taoxi;25.363;116.186;0
+Tangqian;25.866;119.149;0
+Tangchuan;26.115;118.426;0
+Tancheng;25.508;119.807;0
+Taixi;26.102;118.247;0
+Taiping;26.446;118.419;0
+Taiping;23.901;117.015;0
+Taihua;25.815;117.718;0
+Taiba;24.985;116.635;0
+Tadou;26.372;118.230;0
+Taining;26.903;117.170;0
+Tangbao;24.874;116.812;0
+Taozhou;25.354;117.770;0
+Tangtou;25.806;118.132;0
+Tantou;27.205;119.661;0
+Tailu;26.360;119.935;0
+#CN;Gansu
+Taopingxiang;34.161;104.953;126
+Tanping;33.811;104.975;112
+Taobin;34.552;103.690;91
+Taishihe;33.706;105.181;54
+Taoyan;34.770;103.790;53
+Taishi;33.617;105.452;35
+Tangga’an;35.143;102.850;28
+Tashi;40.263;95.980;0
+Taoyang;35.401;103.853;0
+Taijing;34.563;105.549;0
+Taibai;34.058;106.162;0
+Taiyu;33.789;104.532;0
+Taishan;33.773;106.458;0
+Taiyang;34.079;106.295;0
+#CN;Guangdong
+Taoyuan;22.580;113.961;97
+Taoyuan Ju;22.619;113.860;60
+Tangwei;22.704;113.804;60
+Taohuayuan;22.611;113.882;58
+Tangbian;22.616;113.840;49
+Tanglang;22.591;113.984;30
+Tang'ao;22.600;113.933;8
+Taoyuan;22.722;112.912;0
+Tanxi;22.936;115.562;0
+Tanshui;22.047;111.601;0
+Tanjiang;24.098;116.522;0
+Tangxia;22.682;113.032;0
+Tangxia;22.808;114.096;0
+Tangtang;23.743;113.467;0
+Tangpeng;21.794;110.112;0
+Tangkou;21.832;111.573;0
+Tangkeng;23.759;116.171;0
+Tangjia;20.843;109.847;0
+Tanbu;23.337;113.101;0
+Tanbin;22.818;111.396;0
+Taiping;23.447;113.473;0
+Taiping;24.949;114.062;0
+Taiping;24.253;112.554;0
+Taiping;23.669;112.889;0
+Taiping;21.044;110.157;0
+Taimei;23.323;114.470;0
+Taihe;23.292;113.350;0
+Taibao;24.685;112.177;0
+Tangkou;22.368;112.617;0
+Taiping;22.520;111.498;0
+Taiping;22.642;112.238;0
+Tanbu;23.623;112.560;0
+Tandou;20.527;109.896;0
+Tangwei;21.395;110.728;0
+Tanba;21.446;110.855;0
+Tantou;22.184;110.857;0
+Taohe;22.895;115.411;0
+Taoyao;24.636;116.437;0
+Taoyuan;24.086;116.643;0
+Tanshan;24.031;116.588;0
+Tangxi;23.901;116.863;0
+Tangnan;23.724;116.201;0
+Tatou;23.498;116.062;0
+Tanxia;23.945;115.535;0
+Taihe;23.735;112.978;0
+Tangxi;23.758;116.153;0
+Tangjiawan;22.361;113.596;0
+Tangtuzhui;21.474;110.538;0
+#CN;Guizhou
+Tanxi;26.314;109.203;7
+Taoyuan;28.884;107.756;0
+Tangba;29.005;108.233;0
+Taibai;28.409;107.087;0
+Taipingying;28.098;109.164;0
+#CN;Hainan
+Tanniu;19.712;110.731;0
+Tayang;19.291;110.505;0
+#CN;Hebei
+Taiyu;38.921;114.467;0
+Taohua;40.060;115.015;0
+Taocheng;37.734;115.673;0
+#CN;Heilongjiang
+Tazicheng;46.608;123.058;0
+Tayuan;51.451;124.265;0
+Targen;52.241;124.708;0
+Taoshan;46.923;128.165;0
+Tangyuan;46.728;129.898;0
+Tangchi;46.981;123.764;0
+Talin Hiag;46.159;124.142;0
+Taipingzhuang;46.838;125.392;0
+Taiping;46.761;130.698;0
+Taidong;47.900;125.465;0
+Taha Man Zu;47.557;124.216;0
+Tangfang;45.909;127.057;0
+Taipingchuan;46.627;126.738;0
+Tangwang;46.608;129.742;0
+Taipingchuan;46.872;129.992;0
+Taipinggou;48.127;130.645;0
+Takeshiken;46.189;90.806;0
+Tabulehete;44.219;84.267;0
+Taoshan;45.763;131.012;0
+#CN;Henan
+Tanjiahe;31.902;113.964;0
+Tangyin;35.921;114.358;0
+Tangjie;33.898;113.315;0
+Taikang;34.065;114.846;0
+Tandian;33.376;113.926;0
+Taiwei;33.630;113.758;0
+Taichen;33.769;113.922;0
+Taishanmiao;33.396;112.643;0
+Taishanmiao;32.869;113.208;0
+Tangzhuang;33.103;112.948;0
+Taoyuan;38.082;114.517;0
+Tashang;38.395;114.202;0
+#CN;Hubei
+Taojiahe;30.913;115.935;0
+Taodian;30.540;114.965;0
+Tanqiao;30.165;112.296;0
+Tangxian;31.979;113.114;0
+Tangdi;31.239;113.587;0
+Taizi;30.033;115.183;0
+Taiyanghe;30.598;109.514;0
+Taiping;29.832;109.923;0
+Taipingxi;30.876;110.964;0
+Taipingdian;32.136;111.803;0
+Taiping;32.287;112.757;0
+Taiping;31.455;113.921;0
+Tanghu;29.214;113.983;0
+Taohuashan;29.655;112.688;0
+Tangchi;30.910;113.343;0
+Taoyuan;31.737;109.819;0
+Tanshan;33.028;111.122;0
+Tanlin;30.521;115.849;0
+Taipingqiao;30.963;114.641;0
+#CN;Hunan
+Tanwan;27.966;110.150;16
+Tangjiafang;26.840;110.365;14
+Tangdong;26.002;113.254;0
+Tawo;29.195;109.958;0
+Taokeng;26.668;113.750;0
+Taohuajiang;28.526;112.129;0
+Taohuayuan;28.775;111.444;0
+Taohong;27.101;110.995;0
+Tanxi;28.267;109.950;0
+Tantou;27.264;111.144;0
+Tanghua;29.370;111.865;0
+Tangdukou;26.966;111.241;0
+Taipingqiao;29.062;111.337;0
+Taiping;29.976;111.079;0
+Taipingxu;25.474;112.328;0
+Tafeng;25.354;112.190;0
+Taifu;29.289;111.586;0
+Taozixi;29.308;110.054;0
+Tasha;29.058;109.567;0
+Taiping;25.661;112.123;0
+Taoling;25.741;112.321;0
+Taiqing;29.875;111.313;0
+Taiping;28.319;109.841;0
+#CN;Inner Mongolia
+Taipingzhuang;48.446;123.612;0
+Bayin Tala Dahan’er Minzu;49.016;119.726;0
+Tawen Aobao;49.057;124.113;0
+Ta’erqi;47.978;121.198;0
+Saihan Tala;48.354;116.165;0
+Jigun Tala;41.797;112.948;0
+#CN;Jiangsu
+Taihua;31.182;119.583;0
+Taoyuan;32.296;120.607;0
+Tainan;32.762;120.269;0
+Taozhuang;32.867;120.139;0
+Tangwang;32.370;119.460;0
+Tai’an;32.458;119.511;0
+Taishan;32.151;118.705;0
+Tangjian;34.133;119.004;0
+Taowu;31.777;118.771;0
+Tangzha;32.064;120.804;0
+Tangyang;32.637;120.691;0
+Tangquan;32.092;118.507;0
+Taji;32.949;119.158;0
+Tangzi;32.936;120.082;0
+Taiping;31.435;120.698;0
+Taoyuan;30.818;120.495;0
+Tangzhuang;32.769;119.738;0
+Taihu;31.473;120.283;0
+#CN;Jiangxi
+Taqian;29.062;117.083;0
+Taosha;28.051;116.067;0
+Tanxi;28.984;115.635;0
+Tantou;26.837;115.490;0
+Tanshan;28.544;114.752;0
+Tanqiu;27.631;115.597;0
+Tangyin;27.494;116.304;0
+Tangwan;28.076;117.222;0
+Tangpu;28.444;114.985;0
+Tangcun;25.541;115.342;0
+Tancheng;27.438;115.498;0
+Tanbu;28.116;114.216;0
+Taiyang;28.197;115.268;0
+Taiyang;28.062;116.478;0
+Taipingguan;29.752;116.430;0
+Taihe;27.053;116.611;0
+Taibai;29.087;117.689;0
+Taojiang;24.917;114.780;0
+Tangfang;26.622;116.483;0
+Taiyuan;28.009;117.508;0
+Tanbuqiao;29.007;117.630;0
+Tacheng;28.507;116.094;0
+Tangang;27.417;115.753;0
+Taobei;27.632;116.270;0
+Taohua;28.653;115.873;0
+Taoxi;27.782;115.582;0
+Taoyuan;27.638;116.041;0
+Taiping;28.805;115.714;0
+Tangnanzhen;28.658;116.136;0
+Tailing;27.069;114.111;0
+Taishan;27.444;114.270;0
+Taotang;27.068;115.692;0
+Taxia;28.220;114.951;0
+Tanxi;27.289;116.937;0
+Tangshan;29.496;115.497;0
+#CN;Jilin
+Taodong;45.567;122.550;0
+Tantu;46.185;123.342;0
+Taishang;41.299;125.842;0
+Taobei;45.619;122.829;0
+Tai’an;42.930;125.141;0
+#CN;Liaoning
+Tashantun;40.255;120.395;0
+Tangtu;41.827;124.337;0
+Tangchi;40.530;122.623;0
+Taipingzhuang;40.169;122.808;0
+Taijiying;42.170;120.973;0
+Taijitun;41.057;120.872;0
+Taiyangsheng;40.370;122.360;0
+Taling;40.052;123.109;0
+Tanggou;40.600;123.610;0
+#CN;Ningxia
+Tanshan;36.377;106.305;0
+#CN;Qinghai
+Tanglag;33.997;99.446;0
+Hoit Taria;37.352;96.750;0
+Tangnaihai;35.514;100.131;0
+Tanggan;35.204;100.412;0
+Taxiu;35.598;100.441;0
+Tawa;35.494;102.281;0
+Tawan;36.689;101.111;0
+#CN;Shaanxi
+Taoxia;34.543;109.978;0
+Taochuan;34.057;107.547;0
+Tangzang;34.091;106.584;0
+Taiyu;34.933;108.060;0
+Taiyigong;34.026;109.002;0
+Tangfang;34.237;108.362;0
+Tangyu;34.018;109.214;0
+Tanjia;34.332;108.968;0
+Taiping;34.506;108.736;0
+Tangyu;34.149;107.873;0
+Taibai;34.361;107.963;0
+Tangcun;34.525;107.308;0
+Taiyangling;33.036;106.003;0
+Taiping;32.954;105.697;0
+#CN;Shandong
+Tangjiapo;37.224;120.986;0
+Tancheng;34.615;118.338;0
+Taoyuan;36.933;122.444;0
+Tangezhuang;37.119;120.592;0
+#CN;Shanxi
+Tangxing;35.745;111.699;0
+Taicheng;38.731;113.228;0
+Taosi;35.897;111.499;0
+Taocun;39.448;112.452;0
+Tanshang;38.958;113.171;0
+Taipingzhuang;39.048;112.136;0
+#CN;Sichuan
+Taiping;28.141;106.038;30
+Taihe;30.871;105.385;0
+Taoyuan;32.669;106.800;0
+#CN;Tianjin
+Tangjiakou;39.127;117.237;0
+Taoyuan;39.096;117.223;0
+#CN;Tibet
+Tarma;30.682;89.110;0
+#CN;Xinjiang
+Tashqorghan;37.778;75.225;89
+Tatrang;38.467;85.633;0
+A’yi Take;38.953;75.428;0
+Taldi;43.414;83.054;0
+Tajike’abati;39.076;77.118;0
+Tamutuo Gelake;41.340;82.430;0
+#CN;Yunnan
+Tantou;28.283;104.267;0
+Tangchijie;24.962;103.034;0
+Taipingdian;28.559;104.222;0
+Tadianjie;24.248;102.159;0
+Taiping;24.953;102.588;0
+Taipingguan;24.830;102.791;0
+Tantouchang;28.309;104.285;0
+#CN;Zhejiang
+Tashi;29.140;119.156;0
+Taozhuang;30.969;120.807;0
+Taoyan;30.021;120.728;0
+Tantou;29.112;121.119;0
+Tanshi;28.715;118.493;0
+Tangxi;29.052;119.398;0
+Tangqi;30.478;120.181;0
+Tangpu;29.861;120.784;0
+Tanghui;30.795;120.772;0
+Tangcun;29.806;118.849;0
+Tangcun;29.287;119.299;0
+Taiyang;30.185;119.296;0
+Tanxi;29.628;119.943;0
+Tangban;29.684;118.914;0
+Tangwu;29.346;118.480;0
+Tangtou;29.670;121.713;0
+Taiping;28.369;121.362;0
+#CO;Amazonas Department
+Tarapacá;-2.892;-69.742;31
+#CO;Antioquia
+Támesis;5.665;-75.713;64
+Tarso;5.865;-75.822;27
+Tarazá;7.584;-75.401;0
+#CO;Bolívar
+Talaigua Viejo;9.312;-74.585;62
+Talaigua Nuevo;9.303;-74.565;0
+#CO;Boyacá
+Tasco;5.910;-72.780;18
+#CO;Casanare Department
+Támara;5.830;-72.163;20
+#CO;Cauca Department
+El Tambo;2.452;-76.810;64
+#CO;Cesar Department
+Tamalameque;8.852;-73.812;50
+#CO;Cundinamarca
+Tabio;4.917;-74.094;42
+Tausa;5.199;-73.891;9
+#CO;Nariño
+El Tambo;1.408;-77.392;125
+Tangua;1.095;-77.395;33
+Taminango;1.570;-77.280;29
+El Tablón;1.427;-77.097;24
+#CO;Norte de Santander Department
+El Tarra;8.575;-73.096;33
+#CR;Guanacaste Province
+Tamarindo;10.299;-85.841;64
+#CU;Havana
+Tarará;23.175;-82.207;45
+#CU;Sancti Spíritus Province
+Taguasco;22.003;-79.264;0
+#CV;Porto Novo
+Tarrafal de Monte Trigo;16.959;-25.310;7
+#CV;Santa Catarina
+Cha de Tanque;15.092;-23.702;12
+#CV;São Miguel
+Tagarra;15.163;-23.619;6
+#CV;São Vicente
+Vila Nova/Lombo Tanque;16.888;-24.983;39
+#CV;Tarrafal
+Tarrafal;15.279;-23.752;135
+#CV;Tarrafal de São Nicolau
+Tarrafal de São Nicolau;16.566;-24.358;44
+#CY;Pafos
+Tála;34.836;32.431;17
+Tsada - Tremithousa - Tala (Borders);34.834;32.454;0
+#CZ;Central Bohemia
+Tachlovice;50.014;14.241;10
+Tatce;50.091;14.977;6
+#CZ;Liberec Region
+Tanvald;50.737;15.306;59
+Tatobity;50.571;15.273;5
+#CZ;Olomouc Region
+Kožušany-Tážaly;49.536;17.254;9
+#CZ;Pardubice Region
+Tatenice;49.871;16.697;9
+#CZ;Plzeň Region
+Tachov;49.795;12.634;143
+Lom u Tachova;49.818;12.693;5
+#CZ;South Moravian
+Tasovice;48.836;16.156;12
+Tavíkovice;49.034;16.103;6
+Tasov;48.907;17.430;5
+#CZ;Vysocina
+Tasov;49.288;16.095;6
+#DE;Baden-Wurttemberg
+Tauberbischofsheim;49.625;9.663;133
+Tamm;48.920;9.116;121
+Talheim;49.083;9.193;48
+Tannheim;48.000;10.083;23
+Tannhausen;48.979;10.361;19
+Talheim;48.017;8.667;12
+Täferrot;48.850;9.838;10
+Hausen am Tann;48.198;8.836;0
+#DE;Bavaria
+Rothenburg ob der Tauber;49.379;10.187;111
+Taufkirchen;48.350;12.132;87
+Tacherting;48.078;12.570;57
+Tapfheim;48.673;10.684;41
+Tann;48.315;12.893;40
+Hilgertshausen-Tandern;48.430;11.354;33
+Taching am See;47.959;12.729;19
+Tännesberg;49.532;12.328;15
+Taufkirchen;48.150;12.450;13
+Tagmersheim;48.817;10.967;11
+Markt Taschendorf;49.701;10.556;11
+Tauberrettersheim;49.494;9.937;8
+#DE;Brandenburg
+Tauche;52.150;14.167;41
+Tantow;53.272;14.351;8
+Tauer;51.900;14.450;8
+#DE;Hesse
+Schwalbach am Taunus;50.150;8.533;142
+Steinbach am Taunus;50.168;8.573;102
+Tann;50.643;10.024;47
+#DE;Lower Saxony
+Tarmstedt;53.225;9.078;36
+Tappenbeck;52.471;10.741;13
+#DE;Mecklenburg-Vorpommern
+Tarnow;53.779;12.018;13
+#DE;Rheinland-Pfalz
+Tawern;49.667;6.517;23
+Tarforst;49.742;6.692;15
+Taben-Rodt;49.550;6.583;9
+Talling;49.767;6.950;2
+#DE;Saxony
+Taucha;51.383;12.483;146
+Taura;50.917;12.850;26
+Tauscha;51.267;13.800;16
+Tannenbergsthal;50.437;12.458;15
+Tannenberg;50.607;12.938;13
+#DE;Saxony-Anhalt
+Tangermünde;52.545;11.976;99
+Tangerhütte;52.434;11.809;60
+Tarthun;51.932;11.473;8
+Tagewerben;51.238;11.951;8
+Tanne;51.698;10.722;7
+Taucha;51.193;12.080;7
+Taugwitz;51.125;11.635;6
+#DE;Schleswig-Holstein
+Tangstedt;53.733;10.087;59
+Tarp;54.667;9.400;57
+Tangstedt;53.677;9.849;18
+Tating;54.326;8.708;10
+Taarstedt;54.569;9.688;9
+Talkau;53.575;10.571;5
+Tastrup;54.767;9.483;5
+Tasdorf;54.095;10.031;4
+Tappendorf;54.104;9.694;3
+Tarbek;54.056;10.267;2
+Tackesdorf;54.183;9.483;1
+#DE;Thuringia
+Tambach-Dietharz;50.792;10.616;45
+Tanna;50.495;11.857;42
+Tabarz;50.875;10.516;42
+Tautenhain;50.925;11.919;13
+Taubach;50.951;11.382;10
+Tannroda;50.860;11.246;10
+Tautenhain;50.913;12.508;9
+Tautenburg;50.991;11.716;3
+Tastungen;51.469;10.310;3
+Tautendorf;50.817;11.900;2
+#DK;Capital Region
+Taastrup;55.650;12.302;352
+Tårnby;55.630;12.600;100
+#DK;Central Jutland
+Tarm;55.909;8.530;41
+#DK;North Denmark
+Tårs;57.383;10.117;18
+#DK;South Denmark
+Taulov;55.546;9.616;36
+Tarp;55.525;8.464;17
+#DO;Azua Province
+Tábara Arriba;18.570;-70.880;37
+#DO;Baoruco Province
+Tamayo;18.395;-71.203;64
+#DO;Hermanas Mirabal
+Villa Tapia;19.301;-70.422;31
+#DZ;Adrar
+Tamentit;27.761;-0.260;48
+Tamest;27.426;-0.243;11
+#DZ;Batna
+Tarhit Ouled Hellal;35.081;6.334;31
+#DZ;El Tarf
+El Tarf;36.767;8.314;133
+#DZ;Timimoun
+Talmine;29.329;-0.497;11
+#EC;Bolívar
+San José del Tambo;-1.956;-79.236;0
+#EC;Canar
+Tambo;-2.510;-78.927;0
+#EC;Cotopaxi
+Tanicuchí;-0.781;-78.638;0
+#EC;Guayas
+Tarifa;-1.979;-79.755;0
+#EC;Loja
+Taquil;-3.890;-79.289;0
+#EC;Morona-Santiago Province
+Tayuza;-2.698;-78.239;0
+Taisha;-2.340;-77.460;0
+Nueva Tarqui;-3.459;-78.664;0
+#EC;Pichincha
+Tababela;-0.186;-78.344;0
+Tabacundo;0.048;-78.220;0
+#EC;Sucumbíos
+Tarapoa;-0.124;-76.346;0
+#EE;Harjumaa
+Põhja-Tallinn;59.449;24.698;632
+Tabasalu;59.426;24.553;39
+Tammneeme;59.530;24.886;5
+#EE;Lääne
+Taebla;58.954;23.752;9
+#EE;Lääne-Virumaa
+Tapa;59.261;25.959;52
+Tamsalu;59.159;26.115;21
+#EG;South Sinai
+Taba;29.492;34.896;7
+#ES;Andalusia
+Huétor-Tájar;37.198;-4.047;91
+Tabernas;37.050;-2.391;32
+Villanueva de Tapia;37.183;-4.334;17
+Tahal;37.228;-2.285;4
+Taberno;37.469;-2.077;0
+#ES;Aragon
+Tarazona;41.905;-1.727;112
+Tauste;41.918;-1.253;73
+Tamarit de Llitera / Tamarite de Litera;41.869;0.422;37
+Tardienta;41.978;-0.537;11
+Peñarroya de Tastavíns;40.756;0.040;5
+Tabuenca;41.695;-1.543;4
+Talamantes;41.731;-1.679;1
+#ES;Asturias
+Tapia de Casariego;43.570;-6.944;38
+Taramundi;43.360;-7.108;8
+#ES;Balearic Islands
+Sant Josep de sa Talaia;38.922;1.294;23
+#ES;Canary Islands
+Tamaraceite;28.099;-15.472;135
+Tazacorte;28.642;-17.934;57
+Tanque;28.356;-16.780;31
+#ES;Castille and León
+Tamames;40.657;-6.105;10
+Tábara;41.825;-5.964;9
+Tardajos;42.349;-3.817;6
+Tardelcuende;41.594;-2.644;6
+Tariego;41.905;-4.481;5
+Faramontanos de Tábara;41.835;-5.889;5
+Moreruela de Tábara;41.796;-5.868;5
+Tarazona de Guareña;41.172;-5.250;4
+Tardáguila;41.115;-5.574;2
+Pozuelo de Tábara;41.785;-5.895;2
+Tapioles;41.857;-5.496;2
+Valle de Tabladillo;41.363;-3.840;1
+Tabanera de Cerrato;42.025;-4.124;1
+Tajueco;41.536;-2.848;1
+Tabera de Abajo;40.910;-6.002;1
+Tamariz de Campos;41.977;-5.023;1
+Tabanera la Luenga;41.096;-4.239;1
+Taroda;41.348;-2.433;1
+Tabanera de Valdavia;42.647;-4.694;0
+Tamarón;42.274;-3.992;0
+Tajahuerce;41.740;-2.151;0
+#ES;Castille-La Mancha
+Tarazona de la Mancha;39.250;-1.917;65
+Añover de Tajo;39.989;-3.766;51
+El Carpio de Tajo;39.888;-4.454;22
+Alcolea de Tajo;39.810;-5.147;8
+Loranca de Tajuña;40.444;-3.111;7
+Albarreal de Tajo;39.897;-4.229;7
+Zarza de Tajo;40.016;-3.129;3
+Tamajón;40.999;-3.247;2
+Tartanedo;40.993;-1.925;2
+Armuña de Tajuña;40.529;-3.028;1
+Masegoso de Tajuña;40.826;-2.695;1
+Valfermoso de Tajuña;40.619;-2.954;1
+Taravilla;40.697;-1.968;1
+Taragudo;40.821;-3.077;0
+Baños de Tajo;40.717;-1.967;0
+Talayuelas;39.850;-1.283;0
+#ES;Catalonia
+Taradell;41.875;2.287;56
+Tagamanent;41.737;2.267;3
+Tavertet;41.996;2.419;2
+Talamanca;41.737;1.978;1
+la Tallada d'Empordà;42.080;3.056;0
+#ES;Extremadura
+Talayuela;39.987;-5.610;73
+Talavera La Real;38.878;-6.769;54
+Talarrubias;39.037;-5.234;36
+Talaván;39.717;-6.281;9
+Táliga;38.529;-7.017;7
+Valdelacasa de Tajo;39.726;-5.283;5
+Tamurejo;38.983;-4.933;3
+Valdecañas de Tajo;39.759;-5.620;2
+#ES;Galicia
+Taboada;42.699;-7.823;38
+Taboadela;42.242;-7.827;17
+#ES;Madrid
+Morata de Tajuña;40.227;-3.433;62
+Las Tablas;40.506;-3.672;30
+Perales de Tajuña;40.231;-3.350;25
+Talamanca de Jarama;40.743;-3.509;20
+Fuentidueña de Tajo;40.116;-3.157;17
+Belmonte de Tajo;40.132;-3.336;12
+Villamanrique de Tajo;40.066;-3.237;7
+Brea de Tajo;40.233;-3.100;5
+#ES;Navarre
+Tafalla;42.527;-1.674;114
+#ES;Valencia
+Tavernes Blanques;39.500;-0.367;90
+Albalat dels Tarongers;39.700;-0.333;8
+Tales;39.948;-0.307;8
+Tárbena;38.694;-0.101;7
+#FI;Kanta-Häme
+Tammela;60.810;23.768;58
+#FI;North Ostrobothnia
+Talvikangas;65.042;25.597;39
+Taivalkoski;65.567;28.250;36
+Taskila;65.053;25.431;12
+#FI;Pirkanmaa
+Tammela;61.502;23.780;60
+Tampella;61.504;23.766;56
+Tammela A;61.504;23.780;34
+Tammela B;61.500;23.780;26
+Takahuhti;61.497;23.854;23
+Tammerkoski;61.499;23.757;20
+Tasanne;61.518;23.927;14
+Taatala;61.470;23.780;10
+Tahmela;61.498;23.711;9
+#FI;South Karelia
+Taipalsaari;61.150;28.050;46
+Taavetti;60.917;27.567;0
+#FI;Southwest Finland
+Tarvasjoki;60.583;22.733;20
+Taivassalo;60.561;21.616;17
+#FI;Uusimaa
+Taka-Töölö;60.184;24.919;153
+Tapaninkylä;60.264;24.996;143
+Tapiola;60.176;24.808;136
+Tapulikaupunki;60.275;25.022;87
+Tapaninvainio;60.260;24.982;79
+Pohjois-Tapiola;60.187;24.797;70
+Tapanila;60.265;25.022;62
+Tammisto;60.274;24.959;35
+Tammisalo;60.192;25.067;22
+Talinranta;60.207;24.857;11
+Tali;60.212;24.860;10
+#FJ;Western
+Tavua;-17.442;177.862;88
+#FM;Chuuk
+Tamatam;7.539;149.414;0
+Ta;5.284;153.648;0
+#FM;Kosrae
+Tafunsak;5.367;162.985;0
+#FR;Auvergne-Rhône-Alpes
+Tarare;45.896;4.433;108
+La Talaudière;45.476;4.426;68
+Tain-l'Hermitage;45.067;4.856;59
+Taninges;46.109;6.592;35
+Saint-Bon-Tarentaise;45.434;6.637;20
+Taluyers;45.640;4.722;20
+Saint-Amant-Tallende;45.669;3.108;18
+Taulignan;44.444;4.971;17
+Talloires;45.841;6.214;16
+Tallende;45.670;3.125;12
+Champs-sur-Tarentaine-Marchal;45.400;2.567;11
+Talencieux;45.221;4.778;8
+Tauves;45.560;2.623;8
+Sainte-Foy-Tarentaise;45.589;6.885;7
+Tartaras;45.549;4.667;7
+Taponas;46.122;4.767;6
+Talizat;45.114;3.047;6
+#FR;Bourgogne-Franche-Comté
+Talant;47.337;5.009;121
+Tavaux;47.034;5.405;41
+Tanlay;47.845;4.085;11
+Taillecourt;47.495;6.854;10
+Tart-le-Haut;47.204;5.205;8
+Tarcenay;47.158;6.113;7
+Tannay;47.368;3.591;6
+Tavernay;47.014;4.234;5
+#FR;Brittany
+Taulé;48.604;-3.900;29
+Talensac;48.109;-1.927;22
+Taupont;47.959;-2.439;21
+Taden;48.475;-2.020;19
+Taillis;48.189;-1.239;8
+#FR;Centre-Val de Loire
+Tavers;47.759;1.613;13
+Tauxigny;47.213;0.835;11
+#FR;Corsica
+Taglio;42.435;9.470;6
+Talasani;42.409;9.480;6
+#FR;Grand Est
+Talange;49.236;6.172;82
+Taissy;49.215;4.094;22
+Taintrux;48.249;6.900;14
+Tagnon;49.440;4.289;7
+Tantonville;48.470;6.138;6
+Tagolsheim;47.657;7.271;6
+Sommepy-Tahure;49.251;4.558;6
+Ville-en-Tardenois;49.181;3.800;5
+#FR;Hauts-de-France
+Fère-en-Tardenois;49.200;3.517;34
+Tatinghem;50.743;2.207;18
+Talmas;50.030;2.326;11
+Taisnières-sur-Hon;50.320;3.835;9
+Talmontiers;49.385;1.743;7
+Tavaux-et-Pontséricourt;49.730;3.906;6
+Taisnières-en-Thiérache;50.148;3.815;5
+#FR;New Aquitaine
+Tarnos;43.542;-1.463;116
+Le Taillan-Médoc;44.904;-0.670;85
+Tartas;43.832;-0.809;31
+Saint-Priest-Taurion;45.887;1.400;27
+Le Tallud;46.631;-0.298;19
+Targon;44.735;-0.264;18
+Tauriac;45.049;-0.500;14
+Taponnat;45.779;0.409;13
+Tabanac;44.721;-0.406;11
+Les Eyzies-de-Tayac-Sireuil;44.936;1.013;9
+Taizé;46.925;-0.115;8
+Tardets;43.117;-0.864;7
+Taillebourg;45.836;-0.645;6
+Taugon;46.309;-0.835;6
+Taizé-Aizie;46.063;0.240;6
+Saint-Ciers-du-Taillon;45.423;-0.640;6
+#FR;Normandy
+Tancarville;49.486;0.458;13
+Saint-Nicolas-de-la-Taille;49.511;0.474;11
+Tamerville;49.532;-1.453;6
+#FR;Occitanie
+Villemur-sur-Tarn;43.867;1.503;56
+Lisle-sur-Tarn;43.853;1.810;39
+Tarascon-sur-Ariège;42.847;1.606;36
+Marssac-sur-Tarn;43.918;2.029;25
+Buzet-sur-Tarn;43.780;1.633;18
+Tavel;44.012;4.700;17
+Branoux-les-Taillades;44.221;3.990;14
+Ribaute-les-Tavernes;44.037;4.080;14
+Rivière-sur-Tarn;44.188;3.130;10
+Tautavel;42.814;2.746;9
+Saint-Rome-de-Tarn;44.048;2.896;7
+La Magdelaine-sur-Tarn;43.811;1.544;7
+Mirepoix-sur-Tarn;43.814;1.571;6
+Taussac;44.829;2.642;6
+Viala-du-Tarn;44.072;2.877;5
+Ponlat-Taillebourg;43.111;0.600;5
+Tanus;44.101;2.316;5
+#FR;Pays de la Loire
+Saint-Hilaire de Talmont;46.470;-1.603;57
+La Tardière;46.661;-0.733;12
+#FR;Provence-Alpes-Côte d'Azur
+Tarascon;43.806;4.660;147
+Taillades;43.838;5.090;19
+Tallard;44.462;6.052;18
+Taradeau;43.454;6.427;18
+Tanneron;43.591;6.875;14
+Tavernes;43.594;6.017;10
+#FR;Île-de-France
+Tacoignières;48.836;1.675;10
+#GB;England
+Tavistock;50.549;-4.144;127
+Tarleton;53.680;-2.830;86
+Tadworth;51.292;-0.236;70
+Tadcaster;53.883;-1.263;65
+Tankerton;51.364;1.049;49
+Takeley;51.871;0.266;34
+Tangmere;50.851;-0.716;33
+Tarporley;53.159;-2.669;26
+Taplow;51.533;-0.687;24
+Tarvin;53.197;-2.765;23
+Tattenhall;53.122;-2.767;20
+Tanfield;54.893;-1.713;17
+North Tawton;50.800;-3.898;16
+Tansley;53.132;-1.519;12
+Tackley;51.881;-1.307;9
+Mary Tavy;50.594;-4.116;8
+Hurstbourne Tarrant;51.276;-1.453;7
+Tadmarton;52.038;-1.431;5
+#GB;Northern Ireland
+Tandragee;54.355;-6.414;31
+#GB;Scotland
+Tayport;56.447;-2.880;39
+Tain;57.812;-4.055;37
+Tarbolton;55.513;-4.486;19
+Tarbert;55.863;-5.416;11
+Tarves;57.371;-2.222;10
+Tarland;57.128;-2.860;7
+#GB;Wales
+Taibach;51.583;-3.767;46
+Tal-y-bont;52.775;-4.092;15
+Talgarth;51.996;-3.232;13
+Talysarn;53.054;-4.258;11
+Port Talbot;51.592;-3.780;0
+#GD;Saint Patrick Parish
+Upper La Taste;12.193;-61.618;13
+#GE;Kvemo Kartli
+Tamarisi;41.438;44.744;8
+#GE;Tbilisi
+T’abakhmela;41.652;44.757;21
+#GL;Sermersooq
+Tasiilaq;65.615;-37.637;20
+#GM;Lower River
+Tankular;13.418;-16.037;9
+#GM;North Bank
+Tambana;13.505;-16.174;8
+#GR;Attica
+Távros;37.971;23.690;150
+#GR;Central Macedonia
+Tagarádes;40.489;23.022;21
+Taxiárchis;40.425;23.522;7
+#GR;Crete
+Tavronítis;35.530;23.820;9
+#GR;Thessaly
+Taxiárches;39.576;21.892;12
+#GT;Alta Verapaz
+Tactic;15.322;-90.354;90
+Tamahú;15.309;-90.236;10
+#GT;San Marcos
+Tacaná;15.241;-92.067;64
+Tajumulco;15.083;-91.922;43
+#GT;Santa Rosa Department
+Taxisco;14.067;-90.468;65
+#GU;Talofofo
+Talofofo Village;13.355;144.758;32
+#GU;Tamuning
+Tamuning;13.488;144.781;197
+#HK;Eastern District
+Tai Hang;22.279;114.192;114
+Tai On Lau;22.283;114.222;46
+#HK;Islands
+Tai O;22.255;113.863;33
+#HK;Sai Kung District
+Tai Mong Tsai;22.400;114.302;115
+#HK;Sham Shui Po District
+Tai Hang Estate (East & West);22.332;114.171;73
+#HK;Tai Po
+Tai Po;22.450;114.169;2741
+Tai Yuen Estate;22.456;114.170;136
+Tai Wo;22.452;114.161;128
+#HN;Colón Department
+Taujica;15.700;-85.917;13
+#HN;Comayagua Department
+Taulabé;14.693;-87.965;47
+#HN;Copán Department
+Los Tangos;15.146;-88.679;14
+#HN;Francisco Morazán Department
+Talanga;14.400;-87.083;135
+Támara;14.169;-87.341;27
+El Tablón;14.033;-87.167;11
+Las Tapias;14.067;-87.282;8
+#HN;Lempira Department
+Talgua;14.700;-88.700;107
+Taragual;14.750;-88.483;10
+#HN;Santa Bárbara Department
+San José de Tarros;15.300;-88.700;16
+#HR;Istria
+Tar;45.301;13.625;11
+#HU;Borsod-Abaúj-Zemplén
+Taktaharkány;48.083;21.133;41
+Tarcal;48.133;21.350;33
+Tállya;48.233;21.233;22
+Taktaszada;48.117;21.183;21
+Tard;47.883;20.617;10
+Tardona;48.167;20.533;10
+#HU;Bács-Kiskun
+Tass;47.021;19.030;30
+Tázlár;46.548;19.514;20
+Tabdi;46.682;19.326;12
+Tataháza;46.174;19.300;12
+#HU;Heves County
+Tarnaörs;47.595;20.053;18
+Tarnalelesz;48.050;20.183;15
+Tarnaméra;47.650;20.167;15
+Tarnabod;47.683;20.233;7
+#HU;Komárom-Esztergom
+Tát;47.741;18.648;56
+Tarján;47.610;18.511;28
+Tardos;47.662;18.444;16
+#HU;Nógrád
+Tar;47.954;19.746;17
+#HU;Pest County
+Tárnok;47.373;18.846;108
+Taksony;47.330;19.067;69
+Tahitótfalu;47.752;19.079;63
+Tápiószecső;47.450;19.609;61
+Tápiószele;47.336;19.877;58
+Tápiószentmárton;47.340;19.746;57
+Tápióbicske;47.361;19.686;37
+Tápiógyörgye;47.335;19.953;36
+Táborfalva;47.099;19.478;34
+Tápiószőlős;47.302;19.851;29
+Tápióság;47.402;19.630;27
+Tatárszentgyörgy;47.079;19.375;18
+Tabán;47.492;19.043;8
+#HU;Somogy County
+Tab;46.731;18.032;48
+Taszár;46.375;17.906;20
+#HU;Szabolcs-Szatmár-Bereg
+Tarpa;48.105;22.537;23
+#HU;Tolna County
+Tamási;46.633;18.283;97
+#HU;Vas County
+Táplánszentkereszt;47.195;16.696;23
+#ID;Aceh
+Tangse;5.014;95.915;0
+Takengon;4.621;96.847;0
+Tangantangancut;3.688;96.890;0
+Tanah Merah;3.632;97.702;0
+#ID;Bali
+Tanglad;-8.774;115.583;0
+Taman;-8.259;115.035;0
+Banjar Tandangbuanasari;-8.251;115.330;0
+Banjar Tangkup Anyar;-8.497;115.416;0
+Tamansari;-8.196;114.945;0
+Tangguwisia;-8.198;114.947;0
+Tampekan;-8.202;114.973;0
+Banjar Taman;-8.682;115.256;0
+Banjar Tamansari;-8.246;115.002;0
+Banjar Taro Kelod;-8.385;115.279;0
+Banjar Tambaksari;-8.102;115.094;0
+Dajan Tangluk;-8.646;115.239;0
+Tanjung;-8.757;115.534;0
+#ID;Banten
+Talagasari;-6.495;106.200;0
+Tanjungan;-6.824;105.827;0
+Tarogong;-6.393;105.839;0
+Tangkil;-6.315;105.850;0
+Tanagara;-6.265;106.095;0
+Tawingmuara;-6.164;105.855;0
+Talaga;-6.321;106.000;0
+Talagabakti;-6.208;106.009;0
+Tajur;-6.529;106.078;0
+Tambakan;-6.203;105.938;0
+Tarikolot;-6.363;106.017;0
+#ID;Bengkulu
+Tais;-4.075;102.577;0
+#ID;Central Java
+Tanjung Timur;-7.187;111.499;0
+Tambakkromo;-7.157;111.570;0
+Talok;-7.029;111.305;0
+Tambaksari;-7.501;108.751;0
+Tayu Kulon;-6.535;111.043;0
+Tanggung;-6.567;111.041;0
+Taunan;-6.775;111.216;0
+Krajan Tanjungrejo;-6.634;111.044;0
+Tapen;-6.639;111.082;0
+Tambakromo;-6.726;111.068;0
+Tanjung Utara;-6.817;111.370;0
+Tawangsari;-6.974;111.343;0
+Tanjungsari;-6.708;111.554;0
+Tambaksari Satu;-6.934;111.431;0
+Tanggulangin;-6.763;111.613;0
+Tahunan;-6.885;111.553;0
+Tawangsari;-7.396;108.804;0
+Tambangan;-7.486;108.822;0
+Tanjungan;-6.708;111.636;0
+Tawangrejo;-6.793;111.652;0
+Tanjungsari;-7.301;108.768;0
+Taman;-6.914;109.410;0
+#ID;Central Kalimantan
+Tamiang Layang;-2.124;115.196;0
+#ID;Central Sulawesi
+Tambu;-0.048;119.879;0
+Tagolu;-1.439;120.773;0
+#ID;East Java
+Tanggul;-8.165;113.453;0
+Tarebung;-7.094;114.272;0
+Tawun;-6.915;111.738;0
+Tanjungbumi;-6.891;113.080;0
+Tamberu;-6.898;113.484;0
+Krajan Tambakrejo;-8.403;112.715;0
+Tambak;-5.732;112.650;0
+Talun;-8.091;112.285;0
+Talok;-8.187;112.701;0
+Tajinan;-8.050;112.682;0
+Tambakoso;-7.346;112.804;0
+Tambaksumur;-7.348;112.773;0
+Taman;-7.075;114.042;0
+Tambaksari;-8.055;112.590;0
+Tangkilsari;-8.060;112.653;0
+Tamiajeng;-8.007;112.720;0
+Talangagung;-8.125;112.554;0
+Talang Suko;-8.141;112.687;0
+Tanggung;-8.171;112.677;0
+Tawangrejeni;-8.223;112.688;0
+Talok;-7.125;111.747;0
+Tanggung;-8.132;111.889;0
+Tanggunggunung;-8.219;111.876;0
+Tambakan;-8.057;112.298;0
+Tapakrejo;-8.109;112.402;0
+Tapelan;-7.228;111.534;0
+Tambakmerak;-7.115;111.664;0
+Tanjung;-7.115;112.387;0
+Tanjung;-8.098;113.156;0
+Taman;-8.020;113.217;0
+Tambakbayan;-8.266;114.236;0
+Tangkup;-7.933;114.372;0
+Tamansari Krajan;-8.380;114.111;0
+Taman Suruh Krajan;-8.196;114.299;0
+Tambahrejo Krajan;-8.149;113.067;0
+Tanggul Wetan;-8.172;113.471;0
+Tanggul Kulon;-8.165;113.448;0
+Tamansari;-8.281;113.723;0
+Tanahwulan;-8.029;113.759;0
+Tanjungpecinan Utara;-7.633;114.034;0
+Tanjungsari Barat;-7.661;114.049;0
+Tambakrejo;-8.011;111.964;0
+Tamanan;-8.023;111.893;0
+Tapan;-8.033;111.930;0
+Tawangrejo;-8.036;111.994;0
+Tamanan;-8.072;111.903;0
+Tanggulangin;-8.085;111.926;0
+Tambaksumber;-8.104;111.952;0
+Tawaran;-6.910;111.611;0
+Tanggung;-6.936;111.693;0
+Talok;-6.978;111.711;0
+Tanjang;-6.808;111.821;0
+Tawangrejo;-6.802;111.843;0
+Tanggungrejo;-6.994;111.852;0
+Tawangsari;-6.996;111.775;0
+Talangkembar;-6.957;111.859;0
+Tanggir Timur;-6.981;111.759;0
+Talun;-6.954;111.918;0
+Taraan;-6.905;112.003;0
+Tambakrejo;-8.311;112.143;0
+Tambakrejo;-6.900;112.175;0
+Taman;-6.978;112.315;0
+Takerharjo;-6.941;112.412;0
+Tanjungrejo Lor;-8.266;113.307;0
+Krajan Wetan Tanjungrejo;-8.344;113.568;0
+Tawing;-8.307;111.596;0
+Tanjung;-8.200;111.640;0
+Tawang;-8.115;111.603;0
+Tamanan;-8.059;111.702;0
+Tanjung Kidul;-7.721;113.498;0
+Tanahmerah;-7.134;113.571;0
+Tandes;-7.158;113.541;0
+Taraban Timur;-7.115;113.577;0
+Talambung Laok;-7.038;113.702;0
+Taman;-7.051;113.745;0
+Taman;-7.225;113.797;0
+Talbantal;-7.008;113.879;0
+Talango;-7.063;113.951;0
+Ta’anyar;-6.950;112.844;0
+Tambeggan Satu;-6.954;112.854;0
+Talon;-6.900;113.001;0
+Tanahmerah;-6.912;113.106;0
+Tapaan Timur;-6.952;113.164;0
+Taposan;-6.958;113.174;0
+Taman;-6.910;113.279;0
+Tajan;-6.898;113.791;0
+Talondang;-6.879;113.903;0
+Talaga;-7.104;114.041;0
+Talaga;-7.062;114.326;0
+Tanamera;-7.077;114.337;0
+Tampakdandang;-6.860;115.263;0
+Tambakrejo;-7.247;112.756;0
+#ID;East Kalimantan
+Tana Paser;-1.905;116.191;0
+#ID;East Nusa Tenggara
+Taramana;-8.168;124.851;0
+Tamalabang;-8.353;124.257;0
+Tawui;-10.143;120.073;0
+Tado;-8.702;120.596;0
+Tadabliro;-8.685;122.216;0
+Tarimbang;-9.970;119.954;0
+Tanarara;-9.634;119.545;0
+Tamanaimahu;-9.638;119.601;0
+Talibura;-8.525;122.525;0
+Tanatoku;-9.521;119.539;0
+Tamaau;-9.590;119.556;0
+Tambulatana;-9.513;120.198;0
+Tanalodu;-8.791;120.974;0
+Taka;-8.841;121.114;0
+Taranggatar;-8.738;122.271;0
+Tanabara;-9.691;120.292;0
+Tanahwurung;-9.694;120.276;0
+Tanahputih;-8.310;120.483;0
+Tasikona;-10.357;123.621;0
+Tabun;-10.217;123.575;0
+Tanenofunan;-10.270;123.675;0
+Tarus;-10.133;123.688;0
+Taklale;-10.107;123.799;0
+Takari;-9.973;124.047;0
+Taekas;-9.934;124.172;0
+Taubneno;-9.861;124.285;0
+Talmanu;-9.742;124.260;0
+Taen Tengah;-9.641;123.683;0
+Taimaman;-9.808;123.902;0
+Tanbira;-10.208;123.885;0
+Tabu;-10.035;124.266;0
+Tapolangu;-8.307;123.618;0
+Tanakereket;-8.361;123.502;0
+Tanjungbatu;-8.269;123.466;0
+Tanjungbahagia;-8.299;123.358;0
+Tanuwore;-8.280;123.199;0
+Tanahpukang;-8.316;123.150;0
+Tabali;-8.318;123.014;0
+Tanahedang;-8.553;122.903;0
+Tao;-8.688;119.824;0
+Tanamiting;-9.702;120.492;0
+Tatunggu;-10.103;120.329;0
+Tangguhang;-10.153;120.628;0
+Tanarara Timur;-10.011;120.295;0
+#ID;Lampung
+Gedong Tataan;-5.383;105.096;0
+#ID;Maluku
+Taniwel;-2.852;128.477;0
+#ID;North Kalimantan
+Tanjung Palas;2.830;117.343;0
+#ID;North Sulawesi
+Tatelu;1.531;124.948;0
+Tanahwangko;1.394;124.682;0
+Tamako;3.456;125.506;0
+Talise;1.833;125.069;0
+#ID;Riau
+Tanjung Palas;1.679;101.470;0
+Labuhan Tangga Besar;2.033;100.888;0
+Tanjung Lumba-lumba;2.088;100.650;0
+#ID;Riau Islands
+Tarempa;3.216;106.217;0
+Tanjungbatu;0.659;103.462;0
+Tanjung;4.015;108.343;0
+#ID;South Kalimantan
+Tanjungbatu;-3.000;116.223;0
+Tanjungsamalantakan;-2.582;116.410;0
+Tabunganen;-3.410;114.483;0
+Tanta;-2.228;115.452;0
+Tambarangan;-3.004;115.132;0
+Tapintengah;-2.956;115.037;0
+#ID;South Papua
+Tanah Merah;-6.098;140.306;0
+#ID;South Sulawesi
+Takalar;-5.426;119.438;0
+Taccipi;-4.507;120.184;0
+Tancung;-4.053;120.029;0
+Tangratte;-3.050;119.764;0
+#ID;South Sumatra
+Tanjungsakti;-4.168;103.069;0
+Tanjungraja;-3.337;104.775;0
+Tanjung Lubuk;-3.527;104.759;0
+Talang Ubi;-3.266;103.825;0
+Talangbetutu;-2.882;104.694;0
+Tanjung Lubuk;-3.360;104.843;0
+#ID;West Java
+Tarogong;-7.190;107.887;0
+Taraju;-7.458;107.981;0
+Tanjungkerta;-7.070;108.677;0
+Tanggeung;-7.268;107.124;0
+Tambaksari;-7.249;108.535;0
+Takokak;-7.051;107.004;0
+Tamanjaya Satu;-7.226;106.528;0
+Tanahbeureum;-7.107;106.964;0
+Talegong Dua;-7.300;107.512;0
+Talagajaya;-7.416;107.873;0
+Talagasari;-7.420;107.923;0
+Taluncemara;-7.220;107.908;0
+Talun;-7.055;107.935;0
+Tangulun;-7.069;107.920;0
+Tagog;-7.121;107.993;0
+Tanjungjaya;-7.388;108.121;0
+Tambakan;-7.373;108.120;0
+Tajurdesa;-7.205;108.008;0
+Tambir;-7.377;108.177;0
+Talun;-7.385;108.127;0
+Tambakbaya;-7.403;108.179;0
+Tamansari;-7.423;108.193;0
+Tawangsari;-7.323;108.221;0
+Tabrik;-7.361;108.137;0
+Tanjunghurip;-7.143;108.164;0
+Tagog;-7.121;108.140;0
+Tanggeung Kolot;-7.276;107.133;0
+Tangsi;-7.348;108.308;0
+Taringgul;-7.151;108.253;0
+Tanjungjaya;-7.169;108.349;0
+Tangkolo;-7.159;108.511;0
+Tanjungjaya;-7.177;108.452;0
+Tambakbaya;-7.005;108.558;0
+Tambakreja;-7.383;108.656;0
+Talangbanteng;-7.445;108.704;0
+Tarikolot;-7.022;108.508;0
+#ID;West Kalimantan
+Tayan;-0.034;110.102;0
+#ID;West Nusa Tenggara
+Tangga;-8.656;118.694;0
+Tanjungluar;-8.775;116.518;0
+Tanjung;-8.356;116.156;0
+Taloko;-8.401;118.317;0
+Tamanbumigora;-8.775;116.307;0
+Tanakawu Dua;-8.774;116.268;0
+Tanaktepong;-8.596;116.211;0
+Tanakbeak Daye;-8.607;116.203;0
+Ta’a;-8.518;118.841;0
+Tawali;-8.341;118.915;0
+Tanahsong Daya;-8.351;116.168;0
+Tawun;-8.753;116.008;0
+Tambe;-8.510;118.605;0
+Tampes;-8.235;116.301;0
+Tangkanpulit;-8.660;117.174;0
+Tatebal;-8.754;117.354;0
+#ID;West Papua
+Tanusan;-3.134;133.647;0
+#ID;West Sulawesi
+Tapalang;-2.864;118.867;0
+#ID;West Sumatra
+Talu;0.230;99.981;0
+Tanjungpati;-0.160;100.680;0
+Tanjunggadang;-0.778;101.198;0
+Tanjunggadang;-0.301;100.738;0
+Tanjungampalu;-0.622;100.825;0
+Talawi;-0.597;100.740;0
+Tabing;-0.872;100.343;0
+Gunung Talang;-0.906;100.627;0
+Tanjungampalu;-0.639;100.828;0
+Tanjung Mas;-0.497;100.773;0
+#IE;Leinster
+Tallanstown;53.919;-6.550;7
+Taghmon;52.322;-6.647;6
+#IE;Munster
+Tallow;52.093;-8.008;9
+Tarbert;52.573;-9.375;5
+Tarmon;52.538;-9.379;5
+#IL;Haifa
+Talme El‘azar;32.446;34.977;9
+#IL;Jerusalem
+Tal Shaẖar;31.805;34.903;13
+Tarum;31.783;34.981;9
+#IL;Judea and Samaria Area
+Talmon;31.939;35.135;60
+#IL;Northern District
+Basmat Ṭab‘ūn;32.739;35.157;83
+Ka‘abiyya-Tabbash-H̱ajajra;32.750;35.184;55
+Kfar Tavor;32.688;35.420;43
+Taiyiba;32.604;35.444;18
+Tal El;32.928;35.181;12
+#IL;Southern District
+Talmé Yeẖi’él;31.752;34.763;10
+Talmé Yafe;31.617;34.613;8
+Pa‘amé Tashaz;31.439;34.695;6
+Talmé Bilu;31.438;34.645;5
+#IN;Andhra Pradesh
+Tangellamūdi;16.721;81.105;82
+Tada Khandrika;13.589;80.034;61
+#IN;Arunachal Pradesh
+Tawang Town;27.574;91.795;112
+Taipi Duidam;27.291;96.044;72
+Tato;28.528;94.372;0
+#IN;Assam
+Tarapur Pt VI;24.852;92.767;88
+Tarapur VII;24.813;92.782;70
+Takhlibilar Pathar;26.500;90.935;66
+#IN;Bihar
+Talkhapur Dumra;26.561;85.507;80
+Tārāpur;25.091;86.662;74
+Tār;25.396;84.343;61
+#IN;Gujarat
+Talod;23.351;72.950;183
+Tankāra;22.656;70.749;102
+Tarsali;22.256;73.217;49
+Harsiddhi Society, Ram Talavadi, Mission Road, Nadiad;22.705;72.843;0
+#IN;Haryana
+Tāoru;28.212;76.950;226
+#IN;Himachal Pradesh
+Changar Talai;31.453;76.523;24
+#IN;Jammu and Kashmir
+Tangdhār;34.398;73.860;99
+Talwara;33.105;74.793;51
+Takan Wari Pora;34.159;74.711;19
+#IN;Jharkhand
+Tāti;23.377;85.438;129
+Tanr Balidih;23.669;86.050;80
+Karma Tanr;23.919;86.718;59
+Taping;23.837;85.495;51
+#IN;Karnataka
+Talpādi;12.766;74.889;95
+Tālipādi;13.066;74.854;72
+#IN;Kerala
+Tayikkād;10.592;76.061;66
+#IN;Madhya Pradesh
+Tāl;23.720;75.385;149
+Talen;23.569;76.728;106
+Tarīchar Kalān;25.412;78.890;77
+#IN;Maharashtra
+Taloje;19.086;73.098;143
+Tākalghāt;20.915;78.947;114
+Tākli;20.471;75.024;106
+Tārāpur;19.865;72.684;75
+Borivali Tarf Rahur;19.375;73.179;58
+Talni;19.882;76.473;57
+Tamgaon;16.648;74.299;52
+Tādāli;20.031;79.194;49
+Nadgaon Tarf Birwadi;18.101;73.456;49
+#IN;Odisha
+Tarabha;20.733;83.674;83
+Tāngi;19.933;85.400;45
+#IN;Punjab
+Takhar;31.158;75.765;8
+#IN;Rajasthan
+Tapukrāh;28.111;76.833;95
+Tālera;25.316;75.733;72
+Newa Talai;24.352;73.748;25
+#IN;Tamil Nadu
+Tanakkangulam;9.888;78.040;143
+Takkolam;13.016;79.733;140
+Tāttayyangārpettai;11.124;78.449;130
+Talaināyar Agrahāram;10.561;79.772;128
+Tāmaraikkulam;10.109;77.555;124
+Tamarakutamkudiyiruppu;8.101;77.494;119
+Talaiyūr;11.010;76.849;115
+Tāzhakudi;8.235;77.453;90
+Tajpura;12.893;79.319;81
+Tadikārakonam;8.330;77.415;62
+Tālakkudi;10.874;78.718;57
+#IN;Telangana
+Tarlapalli;18.834;79.491;97
+Tangapur;16.396;78.627;77
+#IN;Uttar Pradesh
+Tāndā;26.550;82.658;881
+Tālbahat;25.044;78.434;138
+Tālgrām;27.048;79.648;106
+#IN;West Bengal
+Tasti Tea Garden;26.648;89.147;56
+#IQ;Baghdad
+Aţ Ţārmīyah;33.674;44.396;0
+#IQ;Duhok
+Taxa Cheya;37.035;43.761;28
+Taxe Cheya Azadiye;37.048;43.360;26
+Taxe Nerwa Doskiya;37.025;43.794;6
+#IQ;Karbala
+‘Ayn Tamr;32.567;43.488;0
+#IQ;Nineveh
+Khaznah Tabah;36.363;43.358;141
+Tall ‘Afar;36.379;42.448;0
+#IR;Alborz Province
+Tankamān;35.891;50.615;47
+Ţāleqān;36.174;50.769;32
+Morād Tappeh;35.734;50.292;9
+Ṭāvūsīeh;35.897;50.828;8
+#IR;Ardabil Province
+Gūk Tappeh;39.335;48.229;13
+Qarah Tappeh-ye Sabalān;38.293;48.063;8
+#IR;Bushehr
+Āb Ţavīl;29.101;51.121;15
+Chāh Talkh-e Shomālī;28.853;51.046;8
+Chāh Talkh-e Jonūbī;28.837;51.048;6
+#IR;Chaharmahal and Bakhtiari
+Ţāqānak;32.224;50.839;62
+Tall-e Mārūn;31.481;50.789;8
+#IR;East Azerbaijan
+Tasūj;38.316;45.360;75
+Tāzeh Qal‘eh;37.136;46.068;41
+Ţāleb Khān;37.393;46.206;28
+Tāzeh Kand;37.980;46.001;20
+Tappeh-ye Esmā‘īlābād;37.091;46.118;17
+Tāzeh Kand-e Khūsheh Mehr;37.294;46.098;14
+Qom Tappeh;38.217;46.014;8
+Tajaraq;37.522;46.104;6
+Tāzeh Kand-e Khān Kandī;37.159;46.072;5
+#IR;Fars
+Ābādeh Ţashk;29.811;53.727;74
+Tafīhān;29.421;52.664;62
+Ţasūj;29.267;52.699;46
+Tarbor-e Lāy Bīsheh;29.610;52.900;15
+Khalaf Ţāḩūneh;30.005;52.951;13
+Tall-e Rīgī;28.554;54.392;9
+Kūshk-e Sar Tang;28.751;52.850;8
+Ţāhūneh;28.294;55.192;7
+Tall-e Gāv;29.273;51.941;6
+#IR;Gilan Province
+Ţālem Seh Shanbeh;37.170;49.690;27
+Ţālebābād;37.457;49.569;24
+Ţāher Gūrāb;37.383;49.227;12
+Tālesh Maḩalleh;37.185;50.103;11
+Tamchāl;37.310;49.958;9
+Eshmenān Ţālem;37.320;49.708;7
+Tāzehābād-e Chāf;37.293;50.208;5
+#IR;Golestan
+Tamer-e Qarah Qūzī;37.498;55.500;45
+Ney Tappeh;37.031;54.958;13
+Talūr;36.731;53.889;11
+Toqor Tappeh;36.861;54.647;10
+Ţāleqān Tappeh;37.343;55.344;8
+Tūrang Tappeh;36.937;54.588;6
+Marāveh Tappeh;37.904;55.956;0
+#IR;Hamadan Province
+Gol Tappeh;35.219;48.206;22
+Ūch Tappeh;34.600;48.987;11
+Ţavīlān-e Soflá;34.800;47.870;9
+#IR;Hormozgan
+Tāzīān;27.317;56.175;43
+Ţabl;26.757;55.726;41
+Takht;27.499;56.640;31
+#IR;Isfahan
+Ţād;32.453;51.523;37
+Ţāherābād;34.045;51.350;27
+#IR;Kerman
+Ţāherābād;29.952;56.577;10
+#IR;Kermanshah Province
+Tāzehābād;34.739;46.150;0
+#IR;Khuzestan
+Takht-e Qeyşar;32.059;48.868;13
+Tall Būmeh;31.526;48.925;12
+Seh Talvan;31.200;49.896;12
+#IR;Kohgiluyeh and Boyer-Ahmad
+Sarāb-e Tāveh;30.598;51.577;112
+Tall Khosrow;30.607;51.585;45
+#IR;Lorestan Province
+Tang Kabūd;33.511;47.152;6
+#IR;Markazi
+Tabarteh;34.520;49.513;11
+Taḩt-e Maḩal;34.029;49.354;7
+#IR;Māzandarān
+Bāqer Tangeh;36.704;52.703;62
+Tāzehābād;36.632;51.485;50
+Tīr Tāsh;36.711;53.741;26
+Sang-e Tajan;36.625;51.494;21
+Ţabaqdeh;36.761;53.204;20
+Tāzehābād Kolā;36.773;53.272;18
+Tarsīāb;36.594;52.281;18
+Sang Tarāshān;36.487;53.075;17
+Tāzehābād;36.711;51.172;14
+Tāshkūh-e Soflá;36.556;51.957;11
+Tang-e Lateh;36.501;53.096;9
+Lahrom-e Talūk;36.465;52.920;7
+Sefīd Tameshk;36.960;50.590;6
+Tāshkūh-e Vosţá;36.550;51.955;6
+Ţalājū;36.622;51.383;6
+Chamāz Tappeh;36.755;53.204;5
+Tajnīk;36.513;52.294;5
+#IR;Qazvin Province
+Ţarvīzak;35.865;49.606;10
+#IR;Razavi Khorasan
+Tabādakān;36.479;59.908;16
+Talābād;35.173;58.425;6
+#IR;Tehran
+Gol Tappeh Kabīr;35.487;51.565;108
+Ţāleb ābād;35.501;51.531;48
+Tabāzīn;35.527;51.346;12
+Chāl Ţarkhān;35.499;51.477;6
+Torpāq Tappeh;35.588;50.983;6
+#IR;West Azerbaijan
+Tāzeh Shahr;38.176;44.692;86
+Keshmesh Tappeh;39.339;44.395;40
+Gūg Tappeh;37.002;46.004;25
+Ūch Tappeh-ye Kord;37.035;46.050;14
+Qareh Tappeh;37.016;46.117;10
+Ţalā Tappeh;37.720;45.180;5
+#IR;Zanjan
+Ūch Tappeh;36.523;48.298;7
+Taleh Gerd;36.472;48.233;7
+#IT;Abruzzo
+Tagliacozzo;42.069;13.255;46
+Cappelle sul Tavo;42.477;14.107;34
+Taranta Peligna;42.021;14.171;4
+#IT;Apulia
+Taviano;39.982;18.082;116
+Taurisano;39.957;18.215;108
+#IT;Calabria
+Taurianova;38.355;16.013;117
+Taverna;39.430;16.231;33
+Taverna;39.022;16.581;24
+Tarsia;39.623;16.273;14
+Santa Domenica Talao;39.819;15.854;10
+#IT;Campania
+San Tammaro;41.076;14.231;49
+Taurasi;41.011;14.960;19
+Taurano;40.884;14.634;16
+San Pietro al Tanagro;40.455;15.487;11
+Campoli del Monte Taburno;41.131;14.646;9
+Tardiano;40.254;15.748;6
+#IT;Emilia-Romagna
+Borgo Val di Taro;44.489;9.769;55
+Fornovo di Taro;44.695;10.102;30
+Ponte Taro;44.829;10.210;24
+La Saletta-Tamara;44.882;11.772;15
+Taneto;44.772;10.456;14
+Ozzano Taro;44.710;10.141;11
+Talamello;43.906;12.285;11
+Bagni di Tabiano;44.808;10.021;6
+Taverna;43.912;12.558;6
+#IT;Friuli Venezia Giulia
+San Vito al Tagliamento;45.917;12.859;126
+Tavagnacco;46.110;13.223;116
+Tarcento;46.213;13.215;65
+Talmassons;45.928;13.122;41
+Tarvisio;46.506;13.587;25
+Tamai;45.924;12.572;18
+San Martino al Tagliamento;46.017;12.870;13
+Tauriano;46.107;12.866;11
+Camino al Tagliamento;45.928;12.945;7
+Pinzano al Tagliamento;46.182;12.944;4
+Taipana;46.249;13.341;2
+#IT;Lazio
+Tarquinia;42.254;11.757;119
+Talocci;42.190;12.696;8
+Lido di Tarquinia;42.223;11.707;6
+Tarano;42.356;12.595;2
+#IT;Liguria
+Taggia;43.846;7.852;128
+#IT;Lombardy
+Tavernerio;45.801;9.141;56
+Tavazzano;45.328;9.405;52
+Talamona;46.138;9.613;48
+Taino;45.762;8.617;37
+Tavernola Bergamasca;45.708;10.045;20
+Tabiago-Cibrone;45.756;9.267;17
+Tavernole;45.746;10.240;8
+Tabellano;45.017;10.721;7
+Taleggio;45.893;9.565;6
+Taceno;46.023;9.364;5
+Tartano;46.106;9.679;0
+Tagliuno;45.643;9.909;0
+#IT;Molise
+Taverna Ravindola;41.523;14.126;11
+Tavenna;41.909;14.762;7
+#IT;Piedmont
+Tagliaferro;44.978;7.664;21
+Niella Tanaro;44.406;7.928;10
+Rocchetta Tanaro;44.859;8.346;10
+Tagliolo Monferrato;44.638;8.666;9
+Tarantasca;44.493;7.545;8
+Tavigliano;45.622;8.052;8
+Tavagnasco;45.544;7.823;8
+Cerro Tanaro;44.873;8.359;6
+Tassarolo;44.728;8.772;5
+Lequio Tanaro;44.560;7.882;4
+Castellino Tanaro;44.428;7.981;0
+#IT;Sardinia
+Talana;40.042;9.496;10
+Tanaunella;40.684;9.725;8
+Tanca Marchese;39.740;8.607;6
+Tadasuni;40.110;8.884;2
+#IT;Sicily
+Taormina;37.854;15.289;58
+Belvedere-Piano Tavola;37.530;14.988;16
+#IT;The Marches
+Tavullia;43.898;12.751;23
+Tavernelle;43.732;12.883;18
+Villaggio Taunus;43.501;13.611;7
+Tavoleto;43.844;12.594;7
+#IT;Trentino-Alto Adige
+Tassullo;46.343;11.045;16
+Mühlen in Taufers;46.899;11.943;14
+Taio;46.321;11.066;13
+Tavernaro;46.083;11.156;7
+Tarres;46.607;10.876;7
+#IT;Tuscany
+Tavarnelle Val di Pesa;43.562;11.172;72
+Tavarnuzze;43.710;11.217;42
+Taverne D'Arbia;43.295;11.395;24
+Stallone-Talavorno;44.317;9.917;6
+Talla;43.602;11.787;4
+#IT;Umbria
+Gualdo Tadino;43.229;12.779;97
+Tavernelle;43.003;12.145;32
+#IT;Veneto
+Taglio;45.022;12.211;144
+Taglio di Po;45.002;12.214;68
+San Michele al Tagliamento;45.764;12.995;37
+Taggì;45.461;11.819;27
+Talponada;45.704;12.491;26
+San Giorgio al Tagliamento-Pozzi;45.796;12.964;18
+Taibon Agordino;46.298;12.013;18
+Tarzo;45.977;12.229;15
+Tavernelle;45.515;11.449;14
+Tavo;45.501;11.861;11
+Tarmassia;45.271;11.056;7
+Tambre;46.126;12.419;4
+#JO;Aqaba
+Tala Bay;29.408;34.979;20
+#JO;Irbid
+Aţ Ţayyibah;32.543;35.718;126
+Ţabaqat Faḩl;32.451;35.609;10
+#JO;Ma’an
+At-Taybeh;30.251;35.466;43
+#JP;Akita
+Tagonai;39.183;140.650;27
+#JP;Aomori
+Tashiro;40.390;141.536;135
+Takko;40.334;141.150;50
+#JP;Chiba
+Tako;35.733;140.467;144
+#JP;Fukui
+Takahama;35.490;135.550;105
+#JP;Fukushima
+Tanagura;37.030;140.383;138
+Tamanoi;37.533;140.367;89
+Takanuki;37.098;140.544;48
+Tadami;37.350;139.317;40
+#JP;Gifu
+Taira;35.633;137.333;20
+#JP;Gunma
+Tatsuiwa;36.683;139.100;35
+#JP;Hokkaido
+Takasu;43.843;142.354;66
+Taiki;42.502;143.272;54
+Takinoue;44.189;143.075;28
+#JP;Iwate
+Tateishi;38.983;141.117;73
+Tanohata;39.934;141.933;31
+#JP;Kagoshima
+Takanosu;32.200;130.183;97
+Tatsugō;28.450;129.600;60
+#JP;Kochi
+Tano;33.417;134.017;26
+#JP;Kumamoto
+Taragi;32.267;130.933;91
+Takamori;32.820;131.127;62
+#JP;Kyoto
+Tachikawa;34.851;135.878;89
+#JP;Miyazaki
+Takaharu;31.917;131.017;86
+Takajō;32.167;131.483;49
+#JP;Nagano
+Takanomachi;36.165;138.483;102
+#JP;Nara
+Takahara;34.323;135.950;12
+#JP;Niigata
+Tagami;37.711;139.072;115
+#JP;Oita
+Takedamachi;32.967;131.400;203
+Taketa;32.959;131.367;0
+#JP;Okinawa
+Taira;26.631;128.151;17
+Tarama;24.669;124.703;12
+#JP;Osaka
+Taishi;34.520;135.636;136
+Tajiri;34.427;135.246;89
+#JP;Saga
+Tara;33.024;130.178;91
+#JP;Saitama
+Takasaka;36.000;139.400;150
+#JP;Shiga
+Taga;35.226;136.286;73
+#JP;Shizuoka
+Tanokuchi;35.055;138.097;62
+#JP;Tokyo
+Taito;35.707;139.779;2114
+Tanashichō;35.729;139.538;821
+Takashimadaira;35.786;139.661;496
+Takanawa;35.632;139.734;227
+Takanodai;35.746;139.614;147
+Tabata;35.736;139.758;145
+Tamagawa;35.616;139.624;122
+Tatsumi;35.647;139.813;102
+#JP;Toyama
+Takenouchi;36.707;137.306;21
+#JP;Wakayama
+Taiji;33.583;135.950;28
+Takaike;33.533;135.817;25
+#JP;Yamaguchi
+Tabuse;33.950;132.067;145
+#JP;Yamanashi
+Tabayama;35.790;138.922;5
+#KE;Kilifi County
+Takaungu;-3.683;39.857;108
+#KE;Kisii County
+Tabaka;-0.747;34.667;29
+#KE;Machakos County
+Tala;-1.268;37.322;114
+#KE;Tana River County
+Bura Tana;-1.193;39.840;136
+#KE;Wajir County
+Tarbaj;2.208;40.118;31
+#KG;
+Talas;42.355;72.657;0
+#KG;Batken
+Tayan;39.903;71.108;17
+Ak-Tatyr;39.960;70.485;0
+#KH;Battambang
+Ta Loas;12.808;103.460;0
+#KH;Kampong Thom
+Tăng Krâsăng;12.567;105.046;129
+#KH;Kandal
+Ta Khmau;11.446;104.946;0
+#KH;Ratanakiri
+Pa Tang;13.535;106.977;9
+Tang Se;13.876;107.353;5
+#KI;Gilbert Islands
+Taborio Village;1.356;173.054;10
+Taborio Village;1.520;173.003;8
+Tabiang Village;0.486;173.829;6
+Tanaeang Village;-1.138;174.677;5
+#KI;Line Islands
+Tabwakea Village;2.016;-157.488;19
+#KR;Gyeonggi-do
+Tanhyeon;37.802;126.716;0
+#KZ;Aqmola
+Tasty-Taldy;50.728;66.620;7
+#KZ;East Kazakhstan
+Ūst’-Talovka;50.551;81.848;61
+#KZ;Kostanay
+Tasty;50.464;65.973;12
+#KZ;Mangystau
+Taūshyq;44.347;51.349;26
+#KZ;North Kazakhstan
+Taiynsha;53.848;69.768;131
+Talshik;53.637;71.874;31
+Tayynsha;53.847;69.760;0
+#KZ;West Kazakhstan
+Tasqala;51.111;50.295;70
+#LK;Central Province
+Talawakele;6.937;80.658;35
+#LK;Southern Province
+Tangalle;6.023;80.797;105
+Talpe;6.000;80.279;30
+#LU;Vianden
+Tandel;49.898;6.183;1
+#LV;Talsu novads
+Talsi;57.246;22.581;87
+#LY;Al Kufrah
+Tāzirbū;25.673;21.073;81
+#LY;Murzuq District
+Tarāghin;25.923;14.421;82
+#LY;Wadi ash Shati'
+Tamzāwah;27.572;14.202;74
+#MA;
+Tah;27.673;-12.958;15
+#MA;Beni Mellal-Khenifra
+Taounza;32.094;-6.606;0
+Tabia;32.030;-6.800;0
+Tabant;31.653;-6.410;0
+#MA;Drâa-Tafilalet
+Taznakht;30.578;-7.203;80
+#MA;Fes-Meknes
+Taïneste;34.554;-4.136;18
+Tazouta;33.670;-4.634;0
+Tazarine;33.883;-4.186;0
+Talzemt;33.590;-4.190;0
+Tabouda;34.719;-5.140;0
+#MA;Guelmim-Oued Noun
+Tarhjicht;29.058;-9.429;73
+#MA;Laayoune-Sakia El Hamra
+Tarfaya;27.939;-12.926;56
+#MA;Marrakesh-Safi
+Tahannout;31.352;-7.950;132
+Tamanar;31.001;-9.678;116
+Tameslouht;31.495;-8.098;99
+Talat-n-Ya’qoub;30.989;-8.189;77
+Talmest;31.812;-9.338;47
+Lake Lalla Takerkoust;31.362;-8.134;45
+Tafetachte;31.583;-9.256;14
+Taouloukoult;31.222;-9.079;0
+#MA;Oriental
+Talsint;32.536;-3.441;99
+Bni Tajjit;32.289;-3.466;93
+Tafersit;35.009;-3.541;34
+Taouima;35.130;-2.928;0
+#MA;Rabat-Salé-Kénitra
+Sidi Allal Tazi;34.523;-6.322;53
+#MA;Souss-Massa
+Tassila;29.971;-9.642;114
+Taliouine;30.529;-7.913;73
+Tafraout;29.724;-8.975;69
+Taghazout;30.544;-9.707;52
+Tazemmourt;30.409;-8.829;0
+Tarsouat;29.582;-9.027;0
+Tanalt;29.775;-9.168;0
+Tadrart;30.775;-9.460;0
+Tabia;30.035;-8.877;0
+Tamri;30.696;-9.830;0
+#MA;Tanger-Tetouan-Al Hoceima
+Targuist;34.938;-4.319;146
+Bab Taza;35.062;-5.198;64
+Tamassint;35.072;-3.961;20
+Tamorot;34.936;-4.779;0
+#MD;Briceni
+Tabani;48.311;27.100;31
+#MD;Cahul
+Tătăreşti;46.025;28.347;22
+Taraclia de Salcie;46.013;28.420;10
+Tartaul de Salcie;45.970;28.411;6
+#MD;Cantemir
+Tartaul;46.207;28.320;10
+#MD;Călăraşi
+Tabăra;47.331;28.565;7
+#MD;Drochia
+Ţarigrad;48.046;27.765;47
+#MD;Taraclia
+Taraclia;45.903;28.666;135
+#MH;Maloelap Atoll
+Taroa;8.706;171.227;0
+#ML;Taoudénit
+Taoudenni;22.677;-3.979;30
+#MM;Kayin State
+Tagondaing;16.067;97.907;50
+Tamoowoug;16.034;97.915;20
+#MM;Mandalay Region
+Ta Dar U;21.420;95.876;15
+#MM;Sagaing Region
+Taik Tee;26.271;96.070;12
+#MM;Tanintharyi Region
+Taw Pyar;12.216;98.454;88
+Tanintharyi;12.090;99.012;55
+#MM;Yangon
+Taung Thu Kone;16.898;96.110;194
+Sar Bu Taung;17.213;96.230;136
+Taukkyan;17.044;96.136;115
+Inn Taing;17.115;96.323;107
+Ta Dar Chaung;16.739;96.173;72
+Taw Taik;16.958;96.115;55
+Pya Tha Taik;16.643;95.918;50
+Gway Tauk Aing;17.294;96.191;48
+Taw Kha Yan Lay;16.423;95.921;43
+Taw Kha Yan Ah Nauk;16.408;96.041;42
+Ta Hlaing Hmi;17.127;95.798;40
+Ah Shey Ah Yoe Taung;16.631;95.969;38
+Ta Ge Hle;16.746;95.988;36
+Ta Gun Daing;16.745;95.880;31
+Ta Man Gyi Ta Khun Taing;16.805;96.024;29
+Ta Loke Htaw;16.709;95.961;28
+Ta Lok Taw;16.582;95.917;27
+Taw Kha Yan Ah Shey;16.410;96.052;27
+Taungtalok;16.968;96.262;27
+Taung Kone;16.457;96.315;22
+Taw Ku Ah Shey;16.439;96.116;22
+Taw Ku Ah Nauk;16.432;96.108;22
+Taw Lan;16.453;96.239;22
+Taik Gyi;16.454;95.905;20
+Taw Kha Lu;16.486;96.278;19
+Koe Taung;16.600;96.142;19
+Ta Mar Ta Kaw Ah Htet;16.821;96.047;16
+Taung Chaung;16.553;96.036;14
+Ta Gu Pon;16.571;95.967;14
+Sar Taing Hmut;16.537;96.250;12
+Tar Taik;16.503;96.245;8
+Taw Pyar;16.486;96.221;8
+Tat Ma Daw San Pya;16.945;96.133;7
+#MN;Arkhangai Province
+Tavanbulag;47.382;101.908;0
+#MN;Govi-Altai Province
+Taygan;46.354;97.366;0
+Talshand;45.333;97.983;0
+Tahilt;45.347;96.646;0
+#MN;Middle Govĭ
+Tavin;46.392;105.735;0
+#MR;Guidimaka
+Tachott Brana;15.433;-12.268;37
+#MR;Hodh El Gharbi
+Tamchekett;17.245;-10.670;31
+#MR;Trarza
+Taguilalett;17.040;-15.520;27
+#MT;Eastern
+Tarxien;35.866;14.515;86
+#MT;Port
+Ta’ Xbiex;35.899;14.495;20
+#MU;Black River
+Tamarin;-20.326;57.371;44
+#MX;Aguascalientes
+San Tadeo;21.919;-102.701;15
+Tapias Viejas;21.848;-102.535;9
+El Tanque de los Jiménez;21.709;-102.373;6
+#MX;Baja California
+Primo Tapia;32.221;-116.916;49
+Ejido Tabasco;32.562;-114.926;10
+Ejido Tamaulipas;32.550;-115.232;6
+#MX;Campeche
+Tankuché;20.508;-90.243;10
+#MX;Chiapas
+Tapilula;17.249;-93.017;74
+Taniperla;16.822;-91.523;21
+Tapalapa;17.191;-93.104;19
+Tamaulipas;15.772;-93.407;16
+Las Tazas;16.757;-91.615;14
+Talismán;14.963;-92.147;13
+Tacuba Nueva;17.090;-92.370;12
+El Tarral;15.215;-92.385;9
+Granados Talcanaque;15.280;-92.210;7
+Talquián;15.087;-92.084;5
+#MX;Chihuahua
+Tacuba;28.351;-107.475;6
+Talamantes;26.912;-105.437;5
+#MX;Coahuila
+Tacubaya;25.684;-103.069;14
+Gregorio García (El Taconazo);25.299;-103.252;5
+#MX;Colima
+Tapeixtles;19.069;-104.283;0
+#MX;Durango
+Tayoltita;24.103;-105.931;51
+Tamazula de Victoria;24.969;-106.966;23
+#MX;Guanajuato
+Tarimoro;20.287;-100.756;122
+Rincón de Tamayo;20.423;-100.756;103
+Tarandacuao;20.001;-100.518;61
+Franco Tavera;20.605;-100.927;16
+Tamazula;20.440;-101.550;13
+Taretán;20.778;-101.336;11
+Guadalupe de Támbula;20.866;-100.576;11
+Tasajillo;21.214;-100.205;9
+Tacubaya;20.301;-101.794;9
+El Talayote;20.427;-100.633;6
+El Tambor;20.498;-101.302;5
+#MX;Guerrero
+Tanganhuato;18.286;-100.611;32
+Taxco el Viejo;18.484;-99.584;32
+Zapotitlán Tablas;17.424;-98.781;17
+Tamácuaro;18.495;-100.652;9
+Tamaloya;17.381;-98.824;8
+El Tamarindo;16.849;-99.515;8
+Tasajeras;16.810;-99.617;7
+Tamacuas (El Ranchito);18.033;-102.179;6
+Valle Galeana (El Tamarindo);18.130;-100.239;6
+El Tabacal;17.114;-99.343;6
+Tapayoltepec;17.186;-98.703;5
+#MX;Hidalgo
+Tasquillo;20.548;-99.312;37
+Taxadho;20.433;-99.150;14
+Talol;21.116;-98.624;12
+Tamoyón I;21.024;-98.247;9
+Tamala;20.998;-98.800;7
+El Tablón;20.419;-99.188;6
+San Isidro el Tanque;20.175;-99.287;6
+El Tablón;20.210;-98.988;5
+Taxhido;19.886;-99.352;5
+Taguí;20.445;-99.640;5
+#MX;Jalisco
+Talpa de Allende;20.381;-104.822;88
+Tapalpa;19.946;-103.759;58
+San Esteban (San Miguel Tateposco);20.799;-103.374;37
+Tamazulita;20.203;-103.970;15
+Tazumbos;19.294;-102.645;12
+Tacubaya;21.778;-101.961;8
+Tasinaxtla (La Cañada);19.580;-103.299;7
+Tacotlán;20.818;-103.189;6
+#MX;Michoacán
+Santiago Tangamandapio;19.956;-102.435;105
+Tanhuato de Guerrero;20.285;-102.328;95
+Tarecuato;19.844;-102.465;89
+Tancítaro;19.337;-102.363;67
+Taretan;19.334;-101.918;64
+Tarímbaro;19.796;-101.178;60
+Fraccionamiento Galaxia Tarímbaro;19.762;-101.194;60
+Naranja de Tapia;19.777;-101.760;32
+Tanaco;19.739;-102.080;29
+Campestre Tarímbaro;19.775;-101.129;28
+San Juan Benito Juárez (San Juan Tararameo);19.917;-101.129;26
+Tacátzcuaro;19.731;-102.547;24
+Tacuro (Santa María Tacuro);19.857;-102.051;20
+Tafetán;19.419;-100.908;18
+Tarejero;19.821;-101.715;16
+Tamándaro;19.949;-102.285;15
+Tacícuaro;19.670;-101.359;14
+Tanaquillo;19.846;-102.098;14
+San Pedro Tarímbaro;19.805;-100.223;14
+San Antonio Tariácuri;19.880;-101.749;11
+Tavera;19.061;-101.558;10
+San Miguel Taimeo;19.843;-100.797;9
+San Miguel Tamácuaro;19.244;-101.438;8
+Taixtan;19.045;-102.918;8
+Tafolla (José María Tafolla);20.250;-101.552;7
+Unión de Tabiqueros del Río Grande de Morelia;19.679;-101.246;7
+Tahuejo;19.319;-101.959;6
+Tacupa;18.408;-100.682;6
+Las Tablas;19.501;-101.443;6
+Tarimoro;20.239;-102.335;6
+Las Juntas del Tanque;19.173;-100.660;5
+#MX;México
+San Luis Taxhimay;19.840;-99.399;21
+Loma Alta Taxhimay;19.842;-99.408;18
+Laguna de Tabernillas (El Resbaloso);19.461;-99.878;16
+Sabana de Taborda 1ra. Sección;19.331;-100.003;8
+San Francisco de las Tablas;19.766;-99.529;8
+Colonia el Tarimoro;19.211;-99.639;7
+San Juan de las Tablas;19.673;-99.422;7
+San Agustín las Tablas;19.454;-99.828;6
+#MX;Nayarit
+Cañada del Tabaco;21.710;-105.354;16
+El Tamarindo;21.958;-105.232;15
+El Tambor;21.747;-105.035;7
+#MX;Nuevo León
+General Tapia (Mariano Escobedo);25.826;-99.040;6
+Tapona Moreña;23.366;-100.320;5
+#MX;Oaxaca
+San Pedro Tapanatepec;16.371;-94.193;74
+Tamazulapam Villa del Progreso;17.677;-97.573;50
+Tamazulápam del Espíritu Santo;17.055;-96.065;28
+Tataltepec de Valdés;16.306;-97.546;23
+Santa Cruz Tacache de Mina;17.829;-98.153;21
+Santiago Tamazola;17.670;-98.220;20
+San Jerónimo Taviche;16.714;-96.594;17
+Villa Talea de Castro;17.360;-96.250;17
+Santo Tomás Tamazulapam;16.271;-96.582;16
+Tapanalá;15.966;-95.726;15
+Tatahuicapá;17.551;-95.641;14
+Santiago Tapextla;16.341;-98.447;14
+San Juan Tabaá;17.305;-96.207;13
+La Tabaquera;18.336;-96.451;12
+Tanetze de Zaragoza;17.376;-96.301;11
+San Pedro Taviche;16.638;-96.537;11
+Mártires de Tacubaya;16.538;-98.253;10
+Santa Ana Tavela;16.655;-95.911;9
+Piedra del Tambor;16.659;-97.522;8
+Taniche;16.567;-96.753;7
+Santa Cruz Tacahua;16.919;-97.492;6
+El Tapanco;16.815;-97.995;5
+Santa Catarina Tayata;17.347;-97.558;3
+Santa Cruz Tayata;17.358;-97.569;1
+#MX;Puebla
+Chiautla de Tapia;18.301;-98.603;115
+Ciudad de Chiautla de Tapia;18.300;-98.604;103
+Tatoxcac;19.869;-97.573;43
+Tacopan;19.837;-97.431;42
+San Juan Tahitic;19.936;-97.551;26
+Tatauzoquico;19.828;-97.527;20
+Tanamacoyan;19.891;-97.430;17
+Los Cristales (Talican);19.872;-97.594;16
+Tanhuixco;19.821;-97.467;13
+Talzintán;19.798;-97.416;8
+Tatzecuala;19.869;-97.537;8
+San Antonio Taltzintán;19.909;-97.732;7
+Tateno;19.607;-97.721;7
+Tapayula;20.018;-97.744;6
+Tamalayo;19.931;-97.485;5
+Tacuapan;20.083;-97.477;5
+#MX;Querétaro
+Las Taponas;20.418;-100.383;20
+#MX;San Luis Potosí
+Tanquián de Escobedo;21.606;-98.663;101
+San Vicente Tancuayalab;21.719;-98.588;64
+Tamasopo;21.924;-99.394;43
+Tambaca;21.961;-99.301;36
+Tampate;21.636;-99.026;34
+Nuevo Tampaón;22.062;-98.565;33
+Tampamolón Corona;21.559;-98.819;31
+Tancanhuitz;21.598;-98.968;29
+Tamcuime;21.601;-99.011;21
+Tampemoche;21.689;-99.082;19
+Tampacán;21.402;-98.728;18
+San José del Tapanco;21.771;-99.908;17
+Tanute;21.652;-99.038;14
+Tandzumadz;21.565;-98.980;14
+Tanlajás;21.665;-98.886;13
+Tamán;21.232;-98.879;12
+Estación Tamuín;22.078;-98.811;11
+Tazaquil;21.491;-98.940;11
+Tamápatz;21.567;-99.078;10
+Tanchanaco;21.667;-99.046;10
+Tampochocho;21.489;-98.870;10
+Tantocoy Uno;21.531;-98.991;9
+Antiguo Tamuín;21.991;-98.766;9
+Tanchachín;21.830;-99.148;9
+Tampuchón;21.510;-98.951;9
+Tampajal;21.521;-99.053;9
+Tanque de los Ángeles;22.394;-99.923;8
+La Tapona;22.226;-101.225;8
+Amatitla Tamán;21.226;-98.858;8
+Tacial;21.256;-98.810;7
+Tanque Colorado;23.535;-100.731;7
+Tantóbal;21.784;-98.941;7
+Jilim Tantocoy Tres;21.518;-98.990;7
+Tamacol;21.235;-98.825;7
+La Tapona;22.788;-100.644;6
+Tanque el Jagüey;22.115;-100.856;6
+Tanleab Uno;21.543;-98.957;6
+San Rafael Tamápatz;21.614;-99.117;6
+Tan Jajnec;21.635;-98.894;6
+La Tapona;21.995;-100.178;5
+Tanlacut (Labor Zapata);21.673;-99.328;5
+Pedrera del Tanquito;22.391;-100.757;5
+Tamcuem;21.538;-99.078;5
+#MX;Sinaloa
+Adolfo López Mateos (El Tamarindo);24.896;-107.633;55
+Tamazula;25.446;-108.455;32
+Los Taxtes;25.916;-108.935;18
+Tanques;24.062;-107.015;17
+Empaque Tarriba;23.900;-106.931;13
+San Francisco de Tacuichamona;24.361;-107.077;11
+Tayoltita;23.862;-106.865;8
+Tabalá;24.442;-107.096;7
+Tameapa;25.637;-107.377;6
+El Taballal;25.413;-108.043;6
+El Ejido Tablón Número Uno (Las Cruces Cuatas);23.076;-105.987;5
+Ezequiel Leyva (Tacuache);24.714;-107.796;5
+Rodolfo Sánchez Taboada (Las Lagunitas);25.436;-108.272;5
+#MX;Sonora
+Los Tanques;27.210;-108.895;6
+El Tasicuri;30.665;-110.932;5
+#MX;Tabasco
+Tamulté de las Sabanas;18.160;-92.784;88
+Tacotalpa;17.596;-92.826;81
+Tapijulapa;17.460;-92.779;29
+Tapotzingo;18.204;-93.016;29
+Taxco;18.139;-93.005;20
+#MX;Tamaulipas
+Nuevo Tantoán;22.427;-98.571;18
+Vamos Tamaulipas;25.987;-98.222;18
+Tampiquito;23.834;-98.195;11
+Tantoyuquita;22.542;-98.555;10
+Tanque Blanco;22.954;-99.768;6
+Higinio Tanguma;22.854;-98.254;5
+#MX;Veracruz
+Tatahuicapan;18.246;-94.761;82
+Tamiahua;21.279;-97.446;51
+Tamalín;21.339;-97.812;50
+Tamos;22.220;-97.997;39
+Tampico Alto;22.112;-97.802;26
+Tapalapan;18.532;-95.306;24
+Santa María Tatetla;19.273;-96.713;18
+San José de Tapia;18.847;-96.954;17
+Tancoco;21.286;-97.791;15
+Taza de Agua Ojo Zarco;18.783;-97.202;15
+Congregación el Tajín;20.430;-97.382;14
+Tancazahuela;21.183;-98.435;13
+Residencial Tajín;20.598;-97.417;13
+Tantima;21.332;-97.833;12
+Las Lomas de Tacamichapan;17.866;-94.708;10
+Tatatila;19.693;-97.112;10
+Tampamachoco;20.970;-97.326;9
+Tamarindo;19.340;-96.491;8
+Tahuaxni Norte;20.159;-97.580;7
+Nueva Tabasqueña;17.523;-93.999;7
+Tametate;21.318;-98.233;6
+El Tamarindo;18.810;-96.738;6
+Jorge L. Tamayo (Poblado Dos);17.246;-94.651;6
+Tampuche;22.071;-98.152;6
+#MX;Yucatán
+Tahdziu;20.205;-88.946;37
+Tahmek;20.875;-89.256;35
+Tahdzibichen;20.449;-88.831;17
+Tahmuy;20.759;-88.142;10
+Tanya;21.111;-89.248;9
+Tahdzibichén;20.885;-89.598;7
+Tabi;20.599;-88.898;7
+Tamanché;21.139;-89.641;6
+#MX;Zacatecas
+Tacoaleche;22.820;-102.403;86
+Tabasco;21.863;-102.911;73
+Tayahua;22.095;-102.871;22
+Tapias de Santa Cruz (Pedro Ruiz González);23.189;-103.131;15
+Tanque Nuevo;24.382;-100.967;9
+San Rafael de las Tablas;22.795;-104.095;6
+Talesteipa;21.702;-103.312;5
+#MY;Johor
+Kemajuan Tanah Lok Heng Barat;1.722;104.091;63
+Taman Mount Austin;1.561;103.782;41
+Kemajuan Tanah Chemplak;2.380;102.944;32
+FELDA Taib Andak;1.734;103.645;31
+Kemajuan Tanah Ulu Tebrau;1.636;103.756;27
+Kemajuan Tanah Bukit Aping Timur;1.835;104.021;23
+Kemajuan Tanah Bukit Besar;1.770;103.706;20
+Kemajuan Tanah Bukit Easter;1.749;104.078;19
+Kemajuan Tanah Simpang Waha;1.762;104.074;16
+Kemajuan Tanah Chemplak Barat;2.388;102.934;16
+Kemajuan Tanah Pasir Raja;1.758;103.674;15
+Kemajuan Tanah Bukit Aping Barat;1.829;103.990;14
+Kemajuan Tanah Inas Utara dan Selatan;1.773;103.610;12
+Kampung Parit Belahan Tampok;1.661;103.194;11
+Kemajuan Tanah Bukit Ramon;1.753;103.726;11
+Tampoi;1.498;103.704;10
+#MY;Kedah
+Kampong Tajar;6.100;100.417;94
+Kampung Tawar Besar;5.557;100.812;86
+Taman Kota Sarang Semut;5.979;100.400;45
+Tanjung Rhu;6.452;99.820;10
+#MY;Kelantan
+Kampong Tanjong Chat;6.150;102.250;55
+#MY;Kuala Lumpur
+Taman Petaling;3.199;101.650;4231
+Taman Ikan Emas;3.116;101.720;100
+Taman Naga Emas;3.078;101.698;24
+#MY;Melaka
+Kampung Tanjung Keling;2.227;102.172;106
+#MY;Negeri Sembilan
+Taman Dusun Setia;2.714;101.964;22
+#MY;Pahang
+Tanah Rata;4.464;101.376;70
+Kemajuan Tanah Bukit Goh;3.913;103.257;61
+Kemajuan Tanah Rentam;3.268;102.623;51
+Kemajuan Tanah Tembangau;3.032;102.523;46
+Kemajuan Tanah Tementi;3.271;102.608;45
+Kemajuan Tanah Sebertak;3.256;102.597;30
+Kemajuan Tanah Sungai Pancing Utara;3.838;103.160;22
+Kemajuan Tanah Sungai Pancing Timur;3.818;103.199;20
+Kemajuan Tanah Bukit Kepayang;3.323;102.579;20
+Kemajuan Tanah Sungai Pancing Selatan;3.787;103.168;18
+#MY;Penang
+Tanjung Bungah;5.465;100.282;143
+Tanjung Tokong;5.461;100.307;126
+#MY;Perak
+Tanjung Piandang;5.072;100.381;84
+Ayer Tawar;4.306;100.762;30
+Tanjung Rambutan;4.671;101.155;13
+#MY;Sabah
+Taman Rajawali;5.895;118.046;100
+#MY;Selangor
+Taman Sepang Putra;2.623;101.703;39
+Taman Desa Kemandol;2.940;101.566;9
+#NC;Loyalty Islands
+Tadine;-21.548;167.880;75
+#NE;Tahoua Region
+Tassara;16.805;5.644;27
+#NE;Zinder Region
+Takiéta;13.681;8.529;116
+Damagaram Takèr;14.138;9.484;46
+Tasker;15.117;10.697;16
+#NG;Bauchi
+Tafawa Balewa;9.760;9.552;0
+#NG;Gombe State
+Talasse;9.968;11.679;0
+#NG;Jigawa State
+Taura;12.227;9.283;0
+Sule Tankarkar;12.667;9.228;0
+#NG;Kano State
+Takai;11.576;9.109;107
+#NO;Agder
+Tangvall;58.098;7.815;0
+#NO;Finnmark
+Tana Bru;70.199;28.192;0
+#NO;Rogaland
+Tananger;58.936;5.574;64
+Tau;59.065;5.923;32
+#NO;Trøndelag
+Tanem;63.317;10.450;10
+#NZ;Auckland
+Takapuna;-36.792;174.776;119
+Tamaki;-36.888;174.860;52
+#NZ;Bay of Plenty
+Taneatua;-38.067;177.017;15
+#NZ;Gisborne
+Tamarau;-38.678;178.050;27
+#NZ;Hawke's Bay Region
+Taradale;-39.533;176.850;129
+Takapau;-40.033;176.350;5
+#NZ;Manawatu-Wanganui
+Takaro;-40.358;175.590;61
+Taumarunui;-38.878;175.260;50
+Taihape;-39.678;175.798;18
+#NZ;Nelson Region
+Tahunanui;-41.287;173.246;30
+#NZ;Northland
+Tangiteroria;-35.817;174.050;18
+Taipa;-34.996;173.467;17
+#NZ;Otago
+East Taieri;-45.900;170.333;26
+Tainui;-45.901;170.523;21
+#NZ;Tasman District
+Takaka;-40.850;172.800;14
+#NZ;Waikato Region
+Taupiri;-37.612;175.191;22
+Tairua;-37.017;175.850;16
+#NZ;Wellington Region
+Tawa;-41.170;174.826;97
+Taita;-41.178;174.950;70
+#PA;Coclé
+Tavidal Arriba;8.674;-80.174;6
+Tambo;8.662;-80.294;6
+#PA;Los Santos Province
+Las Tablas;7.766;-80.278;89
+Las Tablas Abajo;7.794;-80.253;5
+#PE;Ancash
+Tapacocha;-10.010;-77.568;3
+Tauca;-8.470;-78.038;0
+Tarica;-9.394;-77.575;0
+#PE;Apurímac Department
+Talavera;-13.653;-73.429;74
+Tapairihua;-14.141;-73.141;3
+Tamburco;-13.617;-72.871;0
+Tambobamba;-13.945;-72.171;0
+#PE;Arequipa
+Tarucani;-16.183;-71.062;3
+Taurisma;-15.175;-72.850;2
+Tauria;-15.354;-73.232;2
+Tapay;-15.578;-71.939;1
+#PE;Ayacucho
+Tambo;-14.798;-73.924;50
+Tambo Quemado;-14.728;-74.670;3
+Tambillo;-13.195;-74.111;2
+Tambo;-12.948;-74.020;0
+#PE;Cajamarca Department
+Tabaconas;-5.315;-79.283;4
+Tacabamba;-6.393;-78.611;0
+#PE;Cuzco Department
+Tambo Real;-13.477;-72.239;5
+Tarucuyo;-14.890;-71.548;5
+Taray;-13.428;-71.868;5
+#PE;Huancavelica
+Tauribamba;-12.040;-74.583;6
+Tantara;-13.074;-75.645;4
+Santa Rosa de Tambo;-13.689;-75.276;0
+#PE;Huánuco Department
+Tantamayo;-9.392;-76.720;3
+Tambillo;-9.867;-76.040;0
+#PE;Ica
+Pampa de Tate;-14.145;-75.692;52
+Tate de La Capilla;-14.153;-75.718;4
+#PE;Junin
+Tapo;-11.391;-75.564;0
+El Tambo;-12.067;-75.217;0
+#PE;La Libertad
+Tanguche;-8.747;-78.522;6
+Tamarindo;-7.307;-79.443;6
+Tayabamba;-8.277;-77.296;0
+Taurija;-8.309;-77.422;0
+#PE;Lima region
+Tanta;-12.122;-76.014;4
+San Juan de Tantaranche;-12.113;-76.183;3
+Tauripampa;-12.583;-76.117;0
+#PE;Loreto
+Tamanco;-5.850;-74.317;0
+#PE;Pasco
+Tápuc;-10.455;-76.462;0
+#PE;Piura
+Tablazo Norte;-5.384;-80.764;43
+El Tambo;-4.887;-81.004;9
+Tamboya;-5.166;-79.777;6
+Balcones de Talandracas;-5.088;-80.075;6
+Talandracas;-5.109;-80.063;5
+Talanquera;-5.171;-80.066;5
+Tacarpo;-5.397;-79.397;5
+Tamarindo;-4.877;-80.973;0
+#PE;Puno
+Taquile;-15.767;-69.683;20
+Taraco;-15.298;-69.978;19
+#PE;San Martín Department
+Tabalosos;-6.350;-76.683;147
+Tabaloslos;-6.386;-76.633;73
+Tarapoto;-6.501;-76.366;0
+#PE;Tacna
+Tarata;-17.474;-70.033;31
+Tarucachi;-17.526;-70.032;4
+#PF;Marquesas Islands
+Taiohae;-8.911;-140.100;12
+#PF;Tuamotu-Gambier Islands
+Tapuarava;-18.466;-136.463;0
+#PF;Îles du Vent
+Taunoa;-17.751;-149.356;41
+Tautira;-17.747;-149.161;23
+#PG;Hela Province
+Tari;-5.845;142.947;82
+#PG;Western Province
+Tabubil;-5.274;141.229;103
+#PH;Autonomous Region in Muslim Mindanao
+Tampakan;4.923;119.794;83
+Talipaw;5.910;121.094;60
+Tapayan;7.294;124.266;32
+Taviran;7.123;124.320;29
+Tairan Camp;6.640;121.840;28
+Taganak;6.073;118.312;26
+Tamparan;7.879;124.333;24
+Taungoh;4.707;119.493;24
+Tablas;6.629;122.175;23
+Tabiauan;6.028;121.894;23
+Tapikan;6.852;124.323;22
+Talipao;5.976;121.116;0
+Talayan;6.981;124.382;0
+#PH;Bicol Region
+Talisay;14.134;122.923;75
+Talubatib;14.182;122.785;35
+Tambo;13.547;123.036;33
+Tambo;13.255;123.291;30
+Tariric;13.572;123.224;25
+Tagoytoy;13.416;123.678;21
+Tara;13.817;122.983;21
+#PH;Cagayan Valley
+Tapel;18.289;122.029;25
+Bagong Tanza;16.983;121.611;24
+Taguing;17.946;121.755;21
+#PH;Calabarzon
+Tanauan;14.086;121.150;685
+Tagkawayan Sabang;13.991;122.530;77
+Taysan;13.870;121.097;53
+Ibabang Tayuman;13.404;122.516;53
+Talisay;13.181;122.624;51
+Tagbacan Ibaba;13.603;122.369;48
+Talisay;13.971;121.205;47
+Talipan;13.933;121.683;45
+Tala;13.274;122.586;43
+Talahiban I;13.806;121.381;34
+Talaga;13.736;120.936;32
+Talahib Payap;13.661;121.136;31
+Tangob;13.887;121.253;31
+Taywanak Ilaya;14.158;120.847;31
+Talaibon;13.838;121.140;28
+Taytay;14.126;121.404;27
+Talisay;13.915;120.623;24
+Tayabas Ibaba;13.622;122.281;22
+Taysan;13.798;121.190;0
+Tanza;14.398;120.855;0
+#PH;Caraga
+Taligaman;8.904;125.656;74
+Tago;9.021;126.232;63
+Tagana-an;9.697;125.586;44
+Tagcatong;9.002;125.257;29
+Talisay;9.819;125.616;22
+#PH;Central Luzon
+Talugtug;15.778;120.811;63
+Taltal;15.588;119.945;54
+Tartaro;15.167;121.017;52
+Talaga;15.384;120.589;47
+Tayabo;15.835;121.031;44
+Tabuating;15.392;120.941;41
+Tal I Mun Doc;15.212;120.685;39
+Tabacao;15.650;120.941;35
+Tabon;15.271;120.913;25
+Talang;15.025;120.838;25
+Tariji;15.521;120.614;23
+#PH;Central Visayas
+Talibon;10.149;124.325;112
+Tayud;10.380;124.005;78
+Tapilon;11.277;124.031;78
+Tajao;10.315;123.584;54
+Tabuan;9.516;122.851;54
+Tapon;10.063;123.445;52
+Talisay;11.245;124.055;41
+Tabuelan;10.821;123.869;40
+Tampocon;9.850;123.133;38
+Taytayan;10.879;123.977;37
+Tangke;10.255;123.865;35
+Tandayag;9.455;123.230;35
+Talangnan;9.634;123.334;33
+Tabon;9.804;123.456;33
+Tambo;9.895;123.056;32
+Tabunok;10.777;124.016;31
+Tamiso;9.631;123.087;29
+Tabon;10.302;123.326;29
+Tangnan;9.607;123.774;29
+Tabonok;10.851;123.877;28
+Tawala;9.554;123.770;27
+Tambongon;10.968;123.924;26
+Tagum Norte;10.075;124.389;26
+Tabalong;9.622;123.812;23
+Tapon;9.771;123.527;22
+Tambalan;9.909;123.090;22
+Taytay;10.144;124.164;15
+Tayasan;9.924;123.170;0
+Tabogon;10.941;124.028;0
+#PH;Cordillera
+Tabio;16.850;120.800;35
+Taloy;16.333;120.500;35
+Tadian;16.996;120.820;28
+Tabaan;16.300;120.517;27
+Tayum;17.617;120.654;25
+Tacadang;16.726;120.641;24
+Tablac;17.541;120.606;13
+Tabiog;17.564;120.745;11
+Tanudan;17.296;121.238;0
+#PH;Davao Region
+Tamugan;7.231;125.376;83
+Talagutong;6.264;125.668;80
+Taytayan;7.734;126.502;69
+Tamayong;7.133;125.380;57
+Tagnanan;7.284;125.842;42
+Tagdanua;7.204;125.884;41
+Tagakpan;7.113;125.429;40
+Talomo;7.529;125.723;39
+Tarragona;7.049;126.447;38
+Tawan tawan;7.169;125.373;36
+Tamisan;6.844;126.298;29
+Tapia;7.754;126.012;27
+Talisay;6.720;126.100;26
+Takub;6.856;125.422;24
+Tambo;7.157;125.699;24
+Tanlad;6.602;125.445;22
+#PH;Eastern Visayas
+Tabango;11.308;124.373;58
+Taft;11.901;125.419;44
+Tarangnan;11.901;124.746;28
+Tabonoc;10.350;124.800;27
+Tabontabon;11.041;124.961;26
+Tagbubungang Diot;11.126;124.403;25
+Tabing;11.400;124.350;23
+Talisayan;10.950;124.700;23
+Talalora;11.529;124.836;22
+Tagapul-an;12.050;124.150;0
+#PH;Ilocos
+Tayug;16.027;120.743;116
+Tamayo;15.877;120.285;58
+Tabug;18.034;120.549;33
+Tandoc;15.959;120.329;32
+Talospatang;15.917;120.441;31
+Tagudin;16.081;119.954;31
+Tablac;17.216;120.454;29
+Tanolong;15.804;120.414;28
+Tamorong;17.333;120.433;24
+Taloy;15.924;120.396;24
+#PH;Mimaropa
+Taytay;10.818;119.499;77
+Tayaman;13.229;120.573;50
+Taclobo;12.307;122.586;48
+Tagburos;9.829;118.732;41
+Tagbak;13.842;120.089;41
+Tabon;9.239;117.995;38
+Tangal;13.845;120.101;33
+Tarusan;8.655;117.510;31
+Tagusao;9.192;117.814;30
+Tampayan;12.494;122.533;28
+Tacligan;13.398;121.063;26
+Tabinay;13.487;120.957;25
+Tambong;12.964;121.485;25
+Tagbita;8.713;117.350;25
+#PH;Northern Mindanao
+Talakag;8.234;124.600;79
+Talisayan;9.000;124.881;46
+Tabid;8.108;123.780;32
+Tacub;8.188;124.108;31
+Taypano;8.371;124.559;30
+Taytay;8.541;124.540;28
+Taboc;8.878;124.797;21
+#PH;Soccsksargen
+Tantangan;6.615;124.749;103
+Tampakan;6.490;125.083;90
+Tamnag;6.573;124.880;63
+Tamontaka;7.181;124.226;52
+Taluya;5.812;125.173;49
+Tambilil;5.962;124.670;47
+Taguisa;6.698;124.036;31
+Tambak;6.725;124.623;23
+Tañgo;5.881;125.222;21
+#PH;Western Visayas
+Talaban;10.125;122.867;84
+Tabu;9.892;122.710;61
+Tabuc Pontevedra;11.483;122.817;53
+Tanza;10.835;123.011;38
+Tambalisa;11.270;123.165;30
+Tambac;11.671;122.411;27
+Tanza;11.582;122.784;26
+Tarong;11.531;123.132;24
+Talokgañgan;11.008;122.845;23
+Tapas;11.261;122.536;23
+Talon;11.560;122.681;23
+Tamlang;10.825;123.454;23
+Tangalan;11.779;122.263;0
+#PH;Zamboanga Peninsula
+Tambulig;8.070;123.535;75
+Taluksangay;6.954;122.184;73
+Talusan;7.427;122.810;58
+Talisayan;6.987;121.927;54
+Tabina;7.467;123.408;51
+Tampilisan;8.017;122.683;36
+Talabaan;6.941;122.172;36
+Taguitic;7.939;123.631;35
+Tagasilay;7.303;122.259;32
+Tawagan;7.843;123.473;28
+#PK;Sindh
+Tangwani;28.279;68.998;93
+Tando Mitha Khan;25.996;69.203;27
+#PL;Greater Poland
+Tarnowo Podgórne;52.466;16.663;42
+Tarnówka;53.342;16.853;13
+Tarnowa;52.095;18.372;7
+#PL;Lesser Poland
+Dąbrowa Tarnowska;50.175;20.986;113
+Targanice;49.806;19.324;39
+Bukowina Tatrzańska;49.343;20.108;27
+Białka Tatrzańska;49.390;20.105;22
+Targowisko;49.985;20.293;17
+Tarnawa Dolna;49.780;19.565;15
+Tarnowiec;49.982;20.987;15
+#PL;Lower Silesia
+Tarnogaj;51.082;17.063;91
+Tarnów;50.578;16.790;6
+#PL;Lublin
+Tarnogród;50.361;22.742;34
+Tarnawatka;50.532;23.396;10
+#PL;Mazovia
+Tarczyn;51.982;20.834;39
+#PL;Opole Voivodeship
+Tarnów Opolski;50.576;18.084;38
+#PL;Pomerania
+Stary Targ;53.923;19.170;12
+#PL;Subcarpathia
+Wólka Tanewska;50.500;22.261;15
+Tarnowiec;49.731;21.577;12
+Tarnawa Dolna;49.477;22.258;9
+Tarnogóra;50.369;22.318;9
+Tarnawa Górna;49.457;22.256;9
+#PL;West Pomerania
+Tanowo;53.539;14.466;8
+#PL;Świętokrzyskie
+Tarłów;51.002;21.715;8
+#PR;Peñuelas
+Tallaboa Alta;18.051;-66.700;22
+Tallaboa;17.995;-66.716;12
+#PS;West Bank
+Tarqūmyā;31.576;35.012;142
+Ţammūn;32.283;35.384;101
+Taffūḩ;31.539;35.050;95
+Bayt ‘Ūr at Taḩtā;31.896;35.082;43
+Talfīt;32.087;35.291;29
+Ţallūzah;32.271;35.295;26
+Tayāsīr;32.340;35.396;23
+Aţ Ţaybah;32.515;35.186;21
+Aţ Ţaybah;31.954;35.300;14
+Bayt Ta‘mar;31.679;35.240;12
+Al Ka‘ābinah (Tajammu‘ Badawī);31.807;35.328;7
+Ţarrāmah;31.481;35.033;6
+Dayr al ‘Asal at Taḩtā;31.473;34.945;5
+#PT;Azores
+Ribeira das Tainhas;37.718;-25.406;7
+#PT;Braga
+Taipas;41.485;-8.348;57
+Tadim;41.507;-8.490;13
+#PT;Coimbra
+Tábua;40.362;-8.029;121
+Tavarede;40.167;-8.846;86
+#PT;Faro
+Cabanas de Tavira;37.135;-7.600;12
+#PT;Viseu
+Tabuaço;41.116;-7.568;64
+Tarouca;41.018;-7.775;34
+#PY;Guairá
+Natalicio Talavera;-25.654;-56.309;18
+#PY;San Pedro Department
+Tacuatí;-23.458;-56.737;24
+#QA;Baladiyat ad Dawhah
+Aţ Ţarfah;25.373;51.490;89
+#RO;Alba County
+Tătârlaua;46.203;24.167;8
+Tărtăria;45.934;23.413;7
+Tăuți;46.096;23.468;6
+Tău;46.071;23.842;6
+#RO;Arad County
+Târnova;46.317;21.800;61
+Tauţ;46.283;21.917;21
+Tălagiu;46.277;22.474;6
+Tăgădău;46.507;22.000;5
+#RO;Bacău County
+Târgu Ocna;46.279;26.613;131
+Tamaşi;46.483;26.983;63
+Bereşti-Tazlău;46.467;26.667;57
+Târgu Trotuş;46.267;26.667;53
+Tărhăuși;46.591;26.088;8
+Tarnița;46.521;27.253;6
+Tătărăști;46.217;27.200;4
+#RO;Bihor County
+Tăuteu;47.267;22.333;44
+Tarcea;47.450;22.183;27
+Tărcaia;46.633;22.367;21
+Talpoș;46.691;21.803;17
+Tășad;46.938;22.125;13
+Tămașda;46.645;21.557;12
+Tăut;46.720;21.838;10
+Tămășeu;47.221;21.928;10
+Târgușor;47.383;22.167;6
+#RO;Bistrița-Năsăud County
+Tărpiu;47.193;24.405;9
+Țagu;46.820;24.235;7
+Tăure;47.206;24.322;6
+Târlişua;47.383;24.183;0
+#RO;Botoșani County
+Tătărășeni;48.064;26.684;10
+Talpa;47.902;26.236;5
+#RO;Brașov County
+Tărlungeni;45.633;25.750;72
+#RO;Brăila County
+Tătaru;44.845;27.434;22
+Țăcău;44.928;27.947;9
+Târlele Filiu;45.046;27.500;8
+#RO;Buzău County
+Tăbărăști;45.079;26.919;18
+#RO;Caraș-Severin County
+Târnova;45.343;22.006;18
+#RO;Cluj County
+Ţaga;46.950;24.050;21
+#RO;Constanța County
+Târguşor;44.450;28.417;29
+Tariverde;44.563;28.602;12
+Tătaru;43.881;28.361;6
+#RO;Covasna County
+Tălișoara;46.105;25.589;8
+Tamașfalău;45.884;26.116;6
+#RO;Călărași County
+Tămădău Mare;44.467;26.570;26
+#RO;Dolj
+Tatomirești;44.517;23.597;8
+Tălpaș;44.682;23.746;3
+#RO;Dâmbovița County
+Tătărani;45.000;25.267;54
+Tărtăşeşti;44.577;25.813;51
+#RO;Galați County
+Târgu Bujor;45.867;27.900;41
+Tălpigi;46.008;27.472;19
+Tămăoani;45.679;28.075;10
+Tătarca;45.599;28.052;8
+#RO;Giurgiu County
+Tântava;44.415;25.825;13
+#RO;Gorj County
+Târgu Cărbuneşti;44.950;23.517;86
+Ţânţăreni;44.600;23.483;22
+Tămășești;44.995;23.188;7
+Tălpășești;45.025;23.161;6
+#RO;Harghita County
+Tăureni;46.269;25.260;10
+#RO;Hunedoara County
+Tâmpa;45.826;23.015;7
+Țărățel;46.123;22.820;6
+#RO;Ialomița County
+Ţăndărei;44.641;27.656;128
+Fierbinţi-Târg;44.682;26.401;0
+#RO;Iași County
+Târgu Frumos;47.200;27.000;138
+Tătăruşi;47.350;26.600;57
+Tansa;46.917;27.233;31
+Tansa;47.301;27.077;11
+Tabăra;47.574;27.412;10
+Tăutești;47.233;27.465;10
+#RO;Ilfov
+Tânganu;44.406;26.313;25
+Tamași;44.584;26.007;14
+#RO;Maramureş
+Tăuții-Măgherăuș;47.650;23.483;28
+Tăuții de Sus;47.657;23.658;26
+Tămaia;47.593;23.366;10
+Târgu Lăpuş;47.453;23.865;0
+#RO;Mehedinți County
+Tâmna;44.567;23.017;37
+#RO;Mureș County
+Tăureni;46.580;24.081;9
+#RO;Neamț County
+Tămăşeni;46.983;26.933;83
+Tarcău;46.867;26.133;35
+Tazlău;46.717;26.467;30
+Taşca;46.900;26.017;27
+Târzia;47.313;26.360;7
+#RO;Olt
+Tătuleşti;44.633;24.633;13
+#RO;Prahova
+Târgşoru Vechi;44.867;25.917;85
+Filipeştii de Târg;44.983;25.783;78
+Tătărani;44.898;26.035;30
+Poiana Țapului;45.393;25.541;28
+Tăriceni;44.796;25.970;23
+Valea Târsei;45.177;25.633;13
+Tătaru;45.100;26.333;13
+Talea;45.226;25.564;12
+Tătărăi;44.737;25.930;8
+Țărculești;45.072;26.252;6
+Târlești;45.250;26.217;6
+#RO;Satu Mare County
+Tăşnad;47.483;22.583;95
+Târşolţel;47.950;23.350;30
+Tarna Mare;48.092;23.194;20
+Tătărești;47.683;23.008;6
+Tămășeni;48.015;23.135;5
+Târşolţ;47.950;23.350;0
+#RO;Sibiu County
+Tălmaciu;45.667;24.265;58
+Șaroș pe Târnave;46.200;24.550;16
+Tălmăcel;45.647;24.243;14
+Târnava;46.140;24.289;14
+Țapu;46.071;24.089;8
+Colonia Târnava;46.133;24.283;6
+#RO;Suceava
+Țarna Mare;47.473;26.328;6
+#RO;Teleorman County
+Talpa-Trivalea;44.283;25.283;23
+Tătărăștii de Jos;44.375;25.177;20
+Târnava;44.144;25.563;20
+Tătărăștii de Sus;44.408;25.122;14
+Talpa-Ogrăzile;44.287;25.293;13
+Talpa-Bâscoveni;44.271;25.324;6
+#RO;Vaslui County
+Tanacu;46.683;27.817;60
+Tăcuta;46.917;27.683;34
+Târzii;46.569;27.863;10
+Tătărăni;46.694;27.964;7
+#RO;Vrancea
+Tătăranu;45.517;27.317;49
+Tănăsoaia;46.100;27.367;23
+Domnești-Târg;46.017;27.183;12
+Tătaru;45.501;27.472;9
+Tâmboeşti;45.517;27.050;0
+#RS;Central Serbia
+Tabanović;44.820;19.641;13
+#RS;Vojvodina
+Taraš;45.467;20.199;13
+#RU;Adygeya Republic
+Takhtamukay;44.922;38.995;51
+#RU;Altai
+Tashanta;49.716;89.194;20
+#RU;Altai Krai
+Tabuny;52.775;78.791;40
+#RU;Amur Oblast
+Tambovka;50.099;128.058;78
+Talakan;50.264;130.268;63
+Taldan;53.691;124.817;34
+Takhtamygda;54.110;123.610;11
+#RU;Astrakhan Oblast
+Tambovka;47.315;47.378;35
+#RU;Bashkortostan Republic
+Verkhniye Tatyshly;56.289;55.860;63
+#RU;Belgorod Oblast
+Novaya Tavolzhanka;50.351;36.830;51
+#RU;Buryatiya Republic
+Taksimo;56.345;114.894;104
+Tarbagatay;51.481;107.364;42
+Tataurovo;52.142;107.441;24
+Tankhoy;51.557;105.126;10
+#RU;Chelyabinsk
+Tayginka;55.624;60.508;14
+Tarutino;53.798;61.026;8
+#RU;Dagestan
+Tarki;42.944;47.495;106
+Tarumovka;44.076;46.536;52
+Tagirkent-Kazmalyar;41.815;48.508;30
+#RU;Irkutsk Oblast
+Tayturka;52.869;103.461;51
+#RU;Ivanovo Oblast
+Novo-Talitsy;57.004;40.859;86
+Talitsy;56.528;42.332;60
+#RU;Kabardino-Balkariya Republic
+Kuba-Taba;43.776;43.443;32
+#RU;Kaluga Oblast
+Tarusa;54.725;37.172;102
+#RU;Khakasiya Republic
+Tashtyp;52.799;89.894;64
+#RU;Khanty-Mansia
+Talinka;61.551;66.442;33
+#RU;Krasnodar Krai
+Taman;45.212;36.716;94
+#RU;Krasnoyarsk Krai
+Taseyevo;57.217;94.894;85
+Tanzybey;53.133;92.943;17
+Taskino;56.319;92.952;9
+#RU;Kuzbass
+Tayzhina;53.668;87.436;51
+#RU;Leningradskaya Oblast'
+Taytsy;59.664;30.115;26
+#RU;Mordoviya Republic
+Tatarskaya Pishlya;54.061;44.900;32
+#RU;Moscow
+Taganskiy;55.733;37.667;1160
+#RU;Moscow Oblast
+Taldom;56.731;37.528;131
+Tarasovka;55.957;37.843;28
+#RU;Nizhny Novgorod Oblast
+Taremskoye;55.929;43.044;31
+#RU;North Ossetia–Alania
+Tarskoye;42.966;44.775;44
+#RU;Novosibirsk Oblast
+Ust’-Tarka;55.567;75.706;43
+Tashara;55.520;83.509;34
+Tagan;54.951;77.287;9
+#RU;Omsk Oblast
+Tavricheskoye;54.587;73.637;131
+#RU;Orenburg Oblast
+Tashla;51.772;52.741;67
+Tatarskaya Kargala;51.950;55.173;35
+#RU;Penza Oblast
+Tamala;52.541;43.251;80
+#RU;Primorye
+Tavrichanka;43.326;131.863;84
+#RU;Rostov
+Tatsinskaya;48.194;41.280;113
+Tarasovskiy;48.730;40.364;89
+Talovyy;47.808;40.109;59
+Tanais;47.268;39.334;19
+#RU;Sakha
+Tabaga;61.855;129.600;34
+Staraya Tabaga;61.821;129.634;7
+#RU;Saratov Oblast
+Tatishchevo;51.673;45.592;74
+#RU;Smolensk Oblast
+Talashkino;54.655;32.183;16
+#RU;St. Petersburg
+Tarkhovka;60.067;29.974;70
+#RU;Stavropol Kray
+Tatarka;44.959;41.952;61
+#RU;Sverdlovsk Oblast
+Talitsa;56.880;60.021;191
+Verkhniy Tagil;57.374;59.954;124
+Tabory;58.520;64.548;21
+Tavatuy;57.152;60.209;6
+#RU;Tyumen Oblast
+Nizhnyaya Tavda;57.669;66.178;67
+#RU;Vologda Oblast
+Tarnogskiy Gorodok;60.500;43.576;54
+#RU;Voronezh Oblast
+Talovaya;51.120;40.725;134
+#RU;Yamalo-Nenets
+Tazovsky;67.472;78.716;60
+#RU;Zabaykalskiy (Transbaikal) Kray
+Tarbagatay;51.176;109.097;24
+#RW;Northern Province
+Tare;-1.715;29.903;34
+#SA;'Asir Region
+Tabālah;19.950;42.400;52
+Tathlīth;19.532;43.520;0
+#SA;Al-Qassim Region
+Tanūmah;27.100;44.133;136
+#SB;Choiseul Province
+Taro;-6.711;156.397;11
+#SC;Takamaka
+Takamaka;-4.767;55.500;26
+#SD;Khartoum
+ِAl Taif;15.566;32.571;0
+#SD;Southern Kordofan
+Talodi;10.632;30.380;132
+#SE;Dalarna
+Tällberg;60.817;15.000;9
+#SE;Gävleborg
+Tallåsen;61.867;16.017;6
+#SE;Halland
+Tångaberg;57.174;12.228;10
+#SE;Jönköping
+Taberg;57.677;14.089;45
+#SE;Uppsala
+Tärnsjö;60.150;16.933;12
+#SE;Västerbotten
+Täfteå;63.840;20.479;13
+Tällberg;64.983;20.800;6
+Tallåsen;64.300;18.833;6
+#SE;Västra Götaland
+Tanumshede;58.724;11.326;18
+#SE;Östergötland
+Tallboda;58.425;15.682;33
+#SG;
+Tampines Estate;1.358;103.940;2653
+Tampines New Town;1.349;103.950;2599
+Tanglin;1.317;103.817;218
+Tai Seng;1.336;103.904;138
+Tanglin Halt;1.301;103.797;106
+Tanjong Pagar;1.283;103.833;7
+#SI;Municipality of Tabor
+Tabor;46.235;15.017;4
+#SK;Banská Bystrica Region
+Tajov;48.746;19.070;7
+#SK;Prešov Region
+Vysoké Tatry;49.136;20.244;38
+Tatranská Lomnica;49.166;20.281;8
+#SN;Sédhiou
+Tanaf;12.650;-15.426;48
+#SO;Bakool
+Tayeeglow;4.019;44.511;21
+#SR;Commewijne District
+Tamanredjo;5.786;-55.025;66
+#SR;Paramaribo District
+Tammenga;5.829;-55.202;158
+#SS;Western Equatoria
+Tambura;5.600;27.467;95
+#SV;Ahuachapan
+Tacuba;13.901;-89.930;51
+#SV;La Libertad Department
+San Pablo Tacachico;13.976;-89.340;30
+#SY;Al-Hasakah
+Tall Tamr;36.656;40.371;0
+Tall Ḩamīs;36.757;41.399;0
+#SY;Aleppo
+Tall aḑ Ḑamān;35.808;37.254;0
+Shuyūkh Taḩtānī;36.751;38.077;0
+#SY;Daraa
+Tasīl;32.834;35.970;0
+#SY;Hama
+Tall Salḩab;35.259;36.385;0
+#SY;Homs
+Talldaww;34.876;36.524;0
+#SY;Idlib
+Taftanāz;35.998;36.786;0
+At Tamāni‘ah;35.458;36.748;0
+#SY;Raqqa
+Tall Abyaḑ;36.696;38.954;0
+#SY;Tartus
+Tālīn;35.148;36.033;0
+Aţ Ţawāḩīn;35.128;36.214;0
+#TG;Savanes
+Tandjouaré;10.656;0.195;17
+#TH;Amnat Charoen
+Hua Taphan;15.697;104.492;0
+#TH;Chachoengsao
+Tha Takiap;13.445;101.610;0
+#TH;Chiang Mai
+Mae Taeng;19.117;98.942;0
+#TH;Chumphon
+Thung Tako;10.110;99.083;0
+#TH;Kalasin
+Yang Talat;16.400;103.368;134
+#TH;Nakhon Sawan
+Tak Fa;15.349;100.495;0
+Tha Tako;15.642;100.478;0
+Takhli;15.263;100.344;0
+#TH;Phang Nga
+Takua Thung;8.384;98.451;0
+#TH;Phatthalung
+Tamot;7.339;100.112;0
+#TH;Sa Kaeo
+Ta Phraya;14.005;102.805;0
+#TH;Sakon Nakhon
+Tao Ngoi;16.997;104.167;0
+#TH;Satun
+Ta Lo Wow;6.702;99.665;8
+#TH;Surat Thani
+Ban Takhun;8.904;98.885;0
+Takuk Nuea;9.239;98.979;0
+#TH;Ubon Ratchathani
+Tan Sum;15.316;105.155;0
+#TJ;Khatlon Province
+Tartiki;37.582;68.133;23
+#TJ;Republican Subordination
+Tavildara;38.695;70.484;61
+Tagob;38.838;68.898;26
+Tajikobod;39.124;70.840;0
+#TM;Ahal
+Täzedurmuş;37.933;58.585;69
+Täze eýýam;38.172;58.047;52
+Talhanly;38.108;58.202;15
+Täzeoba;37.982;58.863;10
+#TM;Lebap
+Tallymerjen;38.157;65.503;34
+#TM;Mary
+Tagtabazar;35.955;62.917;133
+#TN;Ariana Governorate
+Sidi Tabet;36.910;10.042;114
+#TN;Nabeul Governorate
+Tazarka;36.554;10.839;94
+#TN;Tozeur Governorate
+Tamaghzah;34.388;7.943;28
+#TO;Tongatapu
+Tatakamotonga;-21.186;-175.125;18
+#TO;Vavau
+Ta'anea;-18.608;-173.937;6
+#TR;Adana
+Tabaklar;36.749;35.001;6
+#TR;Adıyaman Province
+Taşkuyu;37.617;38.500;6
+Taraksu;38.154;39.148;0
+Taraksu;38.017;39.083;0
+#TR;Aksaray
+Taşpınar;38.180;34.025;0
+#TR;Antalya
+Taşağıl;36.921;31.236;46
+Tatköy;37.045;30.241;8
+Taşlıca;36.902;31.786;5
+Taşkesiği;36.760;31.636;5
+#TR;Ağrı
+Taşlıçay;39.630;43.369;62
+Tahir;39.863;42.438;15
+Taşkesen;39.457;43.706;7
+Tazekent;39.468;43.628;5
+Taşbasamak;39.487;43.621;5
+Taşkın;39.045;42.839;5
+#TR;Bartın
+Tabanözü;41.591;32.407;7
+#TR;Batman
+Taşlıdere;38.221;41.261;9
+#TR;Bitlis
+Taşlı Pınar Mahallesi;38.410;41.920;12
+Taşharman;38.702;42.334;10
+#TR;Burdur
+Taşkapı;37.641;30.420;8
+Taşyayla;37.523;30.675;6
+#TR;Bursa Province
+Tatkavaklı;40.033;28.367;34
+Tacir;40.526;29.740;19
+Tahtaköprü;39.950;29.650;16
+#TR;Denizli
+Tavas;37.574;29.071;116
+#TR;Düzce
+Taşköprü;40.858;31.109;7
+#TR;Erzincan
+Tanyeri;39.611;39.832;0
+Tanyeri;39.602;39.897;0
+#TR;Erzurum
+Taşkesen;39.711;41.473;6
+#TR;Gaziantep
+Taşdeğirmen;37.420;37.806;9
+#TR;Hakkâri
+Taşbaşı;37.407;43.458;10
+#TR;Istanbul
+Tarabya;41.134;29.046;179
+#TR;Iğdır
+Tacirli;39.991;44.108;9
+Taşburun;39.979;44.249;9
+#TR;Kahramanmaraş
+Tanır;38.419;36.912;0
+#TR;Kilis
+Tahtalıkaradut;36.941;36.918;13
+#TR;Kocaeli
+Tavşancıl;40.771;29.572;36
+Tavşanlı;40.819;29.511;21
+#TR;Konya
+Taşkent;36.924;32.491;118
+#TR;Malatya
+Taşdelen;38.838;38.505;0
+#TR;Mardin
+Taşlıca;37.337;40.977;9
+#TR;Mersin
+Taşobası;37.090;34.930;11
+Tabureli;36.654;34.069;11
+Takbaş;36.945;34.836;8
+#TR;Nevşehir Province
+Tatların;38.636;34.480;20
+#TR;Sakarya
+Taraklı;40.397;30.493;39
+#TR;Samsun
+Tahtaköprü;41.101;35.001;18
+Taflan;41.409;36.129;0
+#TR;Siirt
+Taşlı;37.988;42.136;10
+Taşdibek;37.950;42.296;6
+#TR;Yalova
+Taşköprü;40.674;29.391;31
+#TR;İzmir Province
+Ahmet Taner Kışlalı;38.498;27.084;64
+#TR;Şanlıurfa
+Yukarı Taşyalak;36.963;40.132;13
+Tahılalan;36.854;38.973;7
+#TR;Şırnak
+Taşdelen;37.376;42.869;7
+#TT;Couva-Tabaquite-Talparo
+Tabaquite;10.388;-61.297;33
+Talparo;10.500;-61.267;17
+#TV;Nui
+Tanrake Village;-7.246;177.145;4
+#UA;Cherkasy
+Talne;48.889;30.697;133
+Tashlyk;49.073;31.734;19
+Tanske;48.793;30.391;10
+#UA;Chernihiv Oblast
+Talalaivka;50.843;33.142;52
+Talalaivka;50.958;31.921;51
+#UA;Chernivtsi
+Tarasivtsi;48.206;26.364;53
+Tarashany;48.111;26.014;10
+#UA;Crimea
+Tarkhankut;45.545;33.078;21
+Tankovoye;44.658;33.809;16
+Tabachnoye;44.902;33.676;16
+Tabachnoye;45.613;34.615;13
+Tavricheskoye;45.977;33.749;9
+#UA;Dnipropetrovsk
+Taromske;48.443;34.789;133
+#UA;Donetsk
+Talakivka;47.185;37.721;42
+#UA;Ivano-Frankivsk
+Tatariv;48.341;24.577;15
+#UA;Kharkiv
+Tavilzhanka;49.844;37.779;19
+#UA;Kherson
+Tavriysk;46.754;33.417;101
+Tavriiske;46.373;32.562;21
+Tavrychanka;46.551;33.821;17
+Tavriia;46.329;33.028;13
+Tarasivka;46.145;33.117;11
+#UA;Kirovohrad
+Sukhyi Tashlyk;48.230;30.684;10
+#UA;Kyiv City
+Tatarka;50.469;30.486;258
+#UA;Kyiv Oblast
+Tarashcha;49.557;30.496;130
+Klavdiievo-Tarasove;50.584;30.011;47
+Tallinn Quarter;51.525;30.750;15
+Tashan;50.047;31.841;0
+#UA;Luhansk
+Naholno-Tarasivka;48.001;39.477;20
+Talove;48.312;39.667;15
+Vesela Tarasivka;48.514;39.079;14
+Vesela Tarasivka;48.528;39.093;14
+Krasna Talivka;48.863;39.847;11
+Tarasivka;49.664;38.389;8
+#UA;Mykolaiv
+Taborivka;47.609;31.384;19
+Tamaryne;47.019;33.002;11
+#UA;Odesa
+Tatarbunary;45.839;29.611;108
+Tayirove;46.359;30.648;38
+Tabaky;45.727;28.607;25
+Nove Tarutyne;46.469;29.123;6
+#UA;Poltava
+Takhtaulove;49.661;34.534;22
+Tarasivka;50.246;34.349;13
+Tarasivka;50.195;32.486;10
+Tarandyntsi;50.079;32.843;8
+Tarasenkove;49.907;32.682;6
+Taverivka;49.685;35.230;6
+#UA;Rivne Oblast
+Tarakaniv;50.380;25.708;16
+#UA;Zakarpattia
+Tarasivka;48.209;23.809;31
+Tarnivtsi;48.586;22.218;9
+#UA;Zaporizhzhia
+Tavryiske;47.653;35.695;33
+Tavriiske;46.692;35.609;12
+Tavriia;46.941;35.077;7
+#US;Alabama
+Tarrant;33.583;-86.773;62
+Tallassee;32.536;-85.893;48
+Taylor;31.165;-85.468;24
+Taylor;31.975;-86.233;19
+#US;Alaska
+Tanaina;61.627;-149.428;82
+Talkeetna;62.324;-150.109;9
+#US;Arizona
+Taylor;34.465;-110.091;42
+Tacna;32.698;-113.954;6
+#US;Arkansas
+Taylor;33.100;-93.461;5
+#US;California
+Tamalpais-Homestead Valley;37.878;-122.536;107
+Taft;35.142;-119.457;95
+Tamalpais Valley;37.880;-122.546;70
+Tara Hills;37.994;-122.316;51
+Tarpey Village;36.793;-119.701;39
+South Taft;35.135;-119.456;22
+Taft Heights;35.135;-119.473;19
+Sunnyside-Tahoe City;39.150;-120.161;16
+Taft Mosswood;37.914;-121.283;15
+Tahoe Vista;39.240;-120.051;14
+Tahoma;39.067;-120.128;12
+Talmage;39.133;-123.168;11
+#US;Connecticut
+Tariffville;41.909;-72.760;13
+#US;Florida
+Taylor Creek;27.217;-80.790;43
+Tangerine;28.765;-81.631;29
+Tangelo Park;28.456;-81.446;22
+Taft;28.430;-81.365;22
+Tavernier;25.012;-80.515;21
+#US;Georgia
+Tallapoosa;33.745;-85.288;32
+Talbotton;32.678;-84.539;9
+Talmo;31.313;-82.569;6
+#US;Hawaii
+Tantalus;21.309;-157.828;20
+#US;Illinois
+Taylorville;39.549;-89.295;109
+Tampico;41.630;-89.786;8
+Taylor Springs;39.131;-89.492;7
+Tamaroa;38.138;-89.230;6
+#US;Indiana
+Taylorsville;39.296;-85.951;9
+#US;Iowa
+Tama;41.967;-92.577;28
+Tabor;40.898;-95.671;10
+#US;Kentucky
+Taylor Mill;38.998;-84.496;68
+Taylorsville;38.032;-85.342;10
+#US;Louisiana
+Tallulah;32.408;-91.187;70
+Tangipahoa;30.876;-90.512;8
+#US;Maryland
+Taneytown;39.658;-77.174;67
+#US;Michigan
+East Tawas;44.279;-83.490;27
+Tawas City;44.269;-83.515;18
+#US;Minnesota
+Taylors Falls;45.402;-92.652;10
+Taconite;47.313;-93.382;6
+#US;Mississippi
+Taylorsville;31.830;-89.428;13
+#US;Missouri
+Tarkio;40.440;-95.378;15
+Taos;38.506;-92.071;11
+Lake Tapawingo;39.021;-94.312;7
+#US;Nebraska
+Taylor;41.770;-99.379;2
+#US;New Hampshire
+Tamworth;43.860;-71.263;27
+#US;New Jersey
+Old Tappan;41.011;-73.991;60
+#US;New Mexico
+Taos;36.407;-105.573;57
+Ranchos de Taos;36.359;-105.609;25
+Taos Pueblo;36.439;-105.544;11
+Tatum;33.257;-103.318;9
+Talpa;36.341;-105.597;8
+#US;New York
+Tarrytown;41.076;-73.859;116
+Tappan;41.022;-73.947;66
+Tannersville;42.196;-74.134;5
+#US;North Carolina
+Tarboro;35.897;-77.536;112
+Tabor City;34.149;-78.877;39
+Taylorsville;35.922;-81.176;21
+Taylortown;35.208;-79.486;8
+#US;Oklahoma
+Talihina;34.751;-95.048;11
+Taloga;36.039;-98.964;3
+#US;Oregon
+Talent;42.246;-122.789;64
+Tangent;44.541;-123.108;12
+#US;Pennsylvania
+Tacony;40.031;-75.044;178
+Tamaqua;40.797;-75.969;68
+Taylor;41.395;-75.707;60
+Tarentum;40.601;-79.760;45
+Tannersville;41.040;-75.306;28
+Tatamy;40.741;-75.257;11
+Dry Tavern;39.939;-80.012;7
+#US;Tennessee
+Lake Tansi;35.873;-85.054;38
+New Tazewell;36.443;-83.600;30
+Tazewell;36.454;-83.569;23
+#US;Texas
+Taylor Lake Village;29.575;-95.050;37
+Taft;27.979;-97.399;31
+Tahoka;33.167;-101.794;26
+Talty;32.683;-96.386;19
+West Tawakoni;32.894;-96.029;16
+Taft Southwest (historical);27.974;-97.403;15
+Tatum;32.316;-94.517;14
+East Tawakoni;32.884;-95.929;9
+Lake Tanglewood;35.068;-101.787;9
+Talco;33.363;-95.105;5
+#US;Virginia
+Tazewell;37.115;-81.520;44
+Tappahannock;37.925;-76.859;24
+Tangier;37.826;-75.992;7
+#US;Washington
+Tanglewilde-Thompson Place;47.051;-122.781;59
+Tanglewilde;47.051;-122.782;59
+Tanner;47.475;-121.746;10
+Taholah;47.347;-124.293;8
+#US;Wisconsin
+Tainter Lake;44.989;-91.848;22
+Taycheedah;43.809;-88.395;7
+#UY;Canelones
+Tala;-34.343;-55.764;49
+#UY;Colonia
+Tarariras;-34.266;-57.619;66
+#UY;Tacuarembó Department
+Tambores;-31.877;-56.244;16
+#UZ;Karakalpakstan
+Taxtako‘pir;43.012;60.301;0
+#VE;Falcón
+La Cruz de Taratara;11.063;-69.713;0
+#VN;
+Tân Hiệp;15.950;108.500;21
+#VN;An Giang
+Tân Hiệp;10.117;105.286;0
+#VN;Cao Bằng Province
+Tân Việt;22.864;105.459;0
+#VN;Da Nang City
+Tà Lu;15.967;107.688;9
+#VN;Dong Nai
+Tân Phú;11.272;107.437;0
+Tân Phú;11.451;106.868;0
+#VN;Dong Thap
+Tân Ninh;10.334;106.445;80
+Tân Hiệp;10.449;106.344;0
+Tân Hòa;10.319;106.711;0
+#VN;Hanoi
+Tây Đằng;21.198;105.422;129
+#VN;Ho Chi Minh City (HCMC)
+Tân Bình;10.803;106.660;894
+Tân Túc;10.695;106.591;0
+#VN;Hà Tĩnh Province
+Tân Tiến;18.431;105.796;8
+#VN;Khanh Hoa
+Tân Sơn;11.775;108.785;0
+#VN;Lai Châu Province
+Tam Đường;22.318;103.626;0
+#VN;Lam Dong
+Tánh Linh;11.084;107.681;0
+#VN;Nghệ An Province
+Tân Kỳ;19.048;105.268;0
+#VN;Ninh Binh
+Tam Điệp;20.156;105.917;0
+#VN;Phu Tho
+Thổ Tăng;21.255;105.489;140
+Tam Đảo;21.393;105.614;7
+#VN;Quang Ngai
+Tây Trà;15.169;108.360;0
+#VN;Tay Ninh
+Tân Trụ;10.513;106.508;0
+Tầm Vu;10.441;106.468;0
+Tân Châu;11.552;106.172;0
+Tân Biên;11.544;106.012;0
+Tân Hưng;10.835;105.661;0
+Tân Thạnh;10.607;106.047;0
+#VN;Vinh Long
+Tam Bình;10.048;106.000;0
+#WS;Palauli
+Taga;-13.794;-172.511;7
+#WS;Tuamasaga
+Tanugamanono;-13.851;-171.759;8
+#YE;Aden
+At Tawāhī;12.785;44.980;0
+#YE;Al Mahwit Governorate
+Aţ Ţawīlah;15.494;43.748;0
+#YE;Laḩij
+Ţawr al Bāḩah;13.182;44.300;0
+#YE;Muhafazat Hadramaout
+At Taḩāluf;15.938;48.786;13
+Tarim;16.057;48.999;0
+#YE;Raymah
+Markaz Bilād aţ Ţa‘ām;14.834;43.536;0
+#YE;Shabwah
+Aţ Ţalḩ;15.156;47.399;0
+#ZA;Eastern Cape
+Tarkastad;-32.009;26.259;73
+#ZA;North West
+Taung;-27.531;24.787;0
+
+tarun city;Jalālābād;AF
+taragui;Corrientes;AR
+tarndanya;Adelaide;AU
+tarndarnya;Adelaide;AU
+taunsvil;Townsville;AU
+ta unsavhila;Townsville;AU
+ta unsavila;Townsville;AU
+tang shi wei lu;Townsville;AU
+tang si wei er;Townsville;AU
+taunjeubil;Townsville;AU
+taunzubiru;Townsville;AU
+tawnsfyl;Townsville;AU
+tawnzvyl;Townsville;AU
+tawnzwyl;Townsville;AU
+tangi;Tungi;BD
+takka;Dhaka;BD
+tava yvate;Taubaté;BR
+ta ubate;Taubaté;BR
+tao ba te;Taubaté;BR
+tabuao da serra;Taboão da Serra;BR
+tambore;Barueri;BR
+taronta;Toronto;CA
+taronto;Toronto;CA
+tan t a;Zhenjiang;CN
+tan t u;Zhenjiang;CN
+tantuhsien;Zhenjiang;CN
+tao trang;Zaozhuang;CN
+tan du;Xinyu;CN
+tay ninh;Xining;CN
+tay an;Xi’an;CN
+tan nksan;Tangshan;CN
+tangsan;Tangshan;CN
+tanshan;Tangshan;CN
+tang shan;Tangshan;CN
+tangasana;Tangshan;CN
+tankhe;Tanghe;CN
+tang he;Tanghe;CN
+taku;Tanggu;CN
+tango;Tanggu;CN
+tang gu;Tanggu;CN
+tai ciu;Taizhou;CN
+taichow;Taizhou;CN
+taitsjou;Taizhou;CN
+tajchzhou;Taizhou;CN
+tajdzhou;Taizhou;CN
+tajdzou;Taizhou;CN
+tajgou;Taizhou;CN
+tai zhou;Taizhou;CN
+taijeou si;Taizhou;CN
+tayyzhw jyangsw;Taizhou;CN
+tayzhw;Taizhou;CN
+tai nguong;Taiyuan;CN
+taigiouan;Taiyuan;CN
+taijuan;Taiyuan;CN
+taiyuenum;Taiyuan;CN
+tajjuan;Taiyuan;CN
+tajjuean;Taiyuan;CN
+tajjuen;Taiyuan;CN
+tajuanas;Taiyuan;CN
+tajuano;Taiyuan;CN
+tayyuan;Taiyuan;CN
+ta iyu ana;Taiyuan;CN
+ta iyuyana;Taiyuan;CN
+tai yuan;Taiyuan;CN
+taiwian si;Taiyuan;CN
+tay ywan;Taiyuan;CN
+tayiwani;Taiyuan;CN
+tayy ywan;Taiyuan;CN
+tayywan;Taiyuan;CN
+tajcan;Taicang;CN
+tai cang;Taicang;CN
+taianfu;Tai’an;CN
+tajan;Tai’an;CN
+tang chhoan chhi;Tongchuanshi;CN
+tam a;Sanya;CN
+tam minh;Sanming;CN
+tam mon hiep;Sanmenxia;CN
+tan hoang gjao;Qinhuangdao;CN
+tan giang;Jinjiang;CN
+tan hsien;Nada;CN
+tak o;Luohe;CN
+tan thanh;Jincheng;CN
+ta yung;Zhangjiajie;CN
+ta ye li;Daye;CN
+ta yeh;Daye;CN
+ta yen chen;Lijiang;CN
+ta cou;Dazhou;CN
+ta hsien;Dazhou;CN
+tat chiu chhi;Dazhou;CN
+ta liang;Daliang;CN
+ta lien;Dalian;CN
+ta heliyn;Dalian;CN
+ta ho;Dali;CN
+ta li;Dali;CN
+talifu;Dali;CN
+ta ch ang;Dachang;CN
+tan chau;Binzhou;CN
+tat tiet;Bijie;CN
+tan zhou;Tanzhou;CN
+tanghwa;Tonghua;CN
+taihe;Qitaihe;CN
+tai he;Qitaihe;CN
+ta ko tan;Longshan;CN
+ta hei ho;Heihe;CN
+ta jen;Datong;CN
+ta ku;Datong;CN
+ta t ung;Datong;CN
+ta tchung;Datong;CN
+ta cching;Daqing;CN
+taching;Daqing;CN
+tai kheng chhi;Daqing;CN
+tan tong chhi;Dandong;CN
+tan tung;Dandong;CN
+tan tng;Dandong;CN
+tan tou;Tantou;CN
+tai chiu chhi;Taizhou;CN
+taitsjou;Taizhou;CN
+tajchzhou;Taizhou;CN
+tai zhou;Taizhou;CN
+taijeou si;Taizhou;CN
+taillinn;Tallinn;EE
+talin;Tallinn;EE
+tallidn;Tallinn;EE
+tallin;Tallinn;EE
+ta lin;Tallinn;EE
+tallyn;Tallinn;EE
+talyn;Tallinn;EE
+tarin;Tallinn;EE
+tanda;Tanta;EG
+tamiathis;Damietta;EG
+taskendrit;Alexandria;EG
+taragota;Zaragoza;ES
+tammerfors;Tampere;FI
+tambyry;Tampere;FI
+tampele;Tampere;FI
+tamprh;Tampere;FI
+tan pei lei;Tampere;FI
+tanpere;Tampere;FI
+tai en he pan niu ka si er;Newcastle upon Tyne;GB
+takoradze;Takoradi;GH
+tai wo shi;Tai Po;HK
+taipo nt;Tai Po;HK
+taj po;Tai Po;HK
+tai zi gang;Port-au-Prince;HT
+tasikmalaja;Tasikmalaya;ID
+ta la ka en;Tarakan;ID
+tandjoengpinang;Tanjung Pinang;ID
+tandjungpinang;Tanjung Pinang;ID
+tandzhungpinang;Tanjung Pinang;ID
+tanjungpinang;Tanjung Pinang;ID
+tanjwng pynang;Tanjung Pinang;ID
+tanjwngh;Tanjung Pinang;ID
+tanjungkarang;Bandar Lampung;ID
+tangarang;Tangerang;ID
+tanqeranq;Tangerang;ID
+tan ge lang;Tangerang;ID
+tang elang;Tangerang;ID
+tangeran;Tangerang;ID
+tangrang;Tangerang;ID
+tangerang selatan;South Tangerang;ID
+taplin;Dublin;IE
+tancavur;Thanjavur;IN
+tandzavur;Thanjavur;IN
+tandzawur;Thanjavur;IN
+tandzsavur;Thanjavur;IN
+tangavur;Thanjavur;IN
+tanjavur;Thanjavur;IN
+tanjor;Thanjavur;IN
+tantzavour;Thanjavur;IN
+tajavura;Thanjavur;IN
+tan gu wu er;Thanjavur;IN
+tanjabuleu;Thanjavur;IN
+tanjabura;Thanjavur;IN
+tanjawwr;Thanjavur;IN
+tane;Thāne;IN
+tanna;Thāne;IN
+ta na;Thāne;IN
+tanh;Thāne;IN
+tany;Thāne;IN
+tamizhagam;Chennai;IN
+tamulinadu;Chennai;IN
+tatanagar;Jamshedpur;IN
+tarpanka;Darbhanga;IN
+taekhran;Tehran;IR
+tahran;Tehran;IR
+tabrez;Tabriz;IR
+tabris;Tabriz;IR
+taebris;Tabriz;IR
+taebriz;Tabriz;IR
+tampriz;Tabriz;IR
+tauris;Tabriz;IR
+tawrez;Tabriz;IR
+ta bris;Tabriz;IR
+tabareza;Tabriz;IR
+tabariza;Tabriz;IR
+tabeulijeu;Tabriz;IR
+taburizu;Tabriz;IR
+tavrizi;Tabriz;IR
+tanashi;Nishi-Tokyo-shi;JP
+takacuki;Takatsuki;JP
+takatuki;Takatsuki;JP
+takasaky;Takasaki;JP
+takaradzuka;Takarazuka;JP
+takarazwka;Takarazuka;JP
+takamacu;Takamatsu;JP
+takamatu;Takamatsu;JP
+takamastu;Takamatsu;JP
+takamatsw;Takamatsu;JP
+tai tian;Ōta;JP
+tabashi city;Itabashi;JP
+tai dong;Taito;JP
+takev;Takeo;KH
+take o;Takeo;KH
+takeyo;Takeo;KH
+takyw;Takeo;KH
+taejon;Daejeon;KR
+taiden;Daejeon;KR
+taegu;Daegu;KR
+taikando;Daegu;KR
+taiku;Daegu;KR
+taikyu;Daegu;KR
+tagu;Daegu;KR
+tang ni;Gunpo;KR
+talas;Taraz;KZ
+taras;Taraz;KZ
+ta la ci;Taraz;KZ
+talajeu;Taraz;KZ
+taraja;Taraz;KZ
+tarabulus;Tripoli;LB
+tarables;Tripoli;LY
+tarabulus;Tripoli;LY
+tarabalasa;Tripoli;LY
+tarabulasa;Tripoli;LY
+tanca;Tangier;MA
+tanger;Tangier;MA
+tanjer;Tangier;MA
+tanzha;Tangier;MA
+tanzher;Tangier;MA
+tan ji ya;Tangier;MA
+tanijeri;Tangier;MA
+tanje;Tangier;MA
+tanji ara;Tangier;MA
+tanji e;Tangier;MA
+tanjiyara;Tangier;MA
+tamatave;Toamasina;MG
+tana;Antananarivo;MG
+ta na na li fu;Antananarivo;MG
+takasatala;Tuxtla;MX
+taksatala;Tuxtla;MX
+tapachula;Tapachula de Córdova y Ordóñez;MX
+tapachule;Tapachula de Córdova y Ordóñez;MX
+tapacula;Tapachula de Córdova y Ordóñez;MX
+ta pa qiu la;Tapachula de Córdova y Ordóñez;MX
+tapachwla;Tapachula de Córdova y Ordóñez;MX
+tampika;Tampico;MX
+tampiko;Tampico;MX
+tambykw;Tampico;MX
+tampykw;Tampico;MX
+tan pi ke;Tampico;MX
+tanpiko;Tampico;MX
+tavau;Tawau;MY
+tawao;Tawau;MY
+tavav;Tawau;MY
+tawaw;Tawau;MY
+taipeng;Taiping;MY
+tajpin;Taiping;MY
+tai ping;Taiping;MY
+taipin;Taiping;MY
+taippin;Taiping;MY
+tai te;Tete;MZ
+tamaki makau rau;Auckland;NZ
+takna;Tacna;PE
+takno;Tacna;PE
+taqna;Tacna;PE
+ta ke na;Tacna;PE
+tak na;Tacna;PE
+takana;Tacna;PE
+takeuna;Tacna;PE
+takina;Tacna;PE
+takuna;Tacna;PE
+tajtaj;Taytay;PH
+tarlac;Tarlac City;PH
+tarlak;Tarlac City;PH
+tagum;Magugpo Poblacion;PH
+tankoum;Magugpo Poblacion;PH
+ta gu mu;Magugpo Poblacion;PH
+tagam;Magugpo Poblacion;PH
+tagwm;Magugpo Poblacion;PH
+tajwm;Magugpo Poblacion;PH
+takum;Magugpo Poblacion;PH
+tagig;Taguig;PH
+taclaban;Tacloban;PH
+takloban;Tacloban;PH
+taklompan;Tacloban;PH
+taklopan;Tacloban;PH
+tak lo ban;Tacloban;PH
+takeulloban;Tacloban;PH
+taklwban;Tacloban;PH
+takuroban;Tacloban;PH
+tanong;Malabon;PH
+tando alahyar;Tando Allahyar;PK
+tando allakhujar;Tando Allahyar;PK
+talkhar;Talhar;PK
+targul mures;Târgu Mureş;RO
+taragu muresa;Târgu Mureş;RO
+targhw mwrys;Târgu Mureş;RO
+targw mwrs;Târgu Mureş;RO
+targw mwrysh;Târgu Mureş;RO
+tarigu muresi;Târgu Mureş;RO
+tal jaci;Tolyatti;RU
+tao li ya di;Tolyatti;RU
+tambof;Tambov;RU
+tambou;Tambov;RU
+tambow;Tambov;RU
+tamabova;Tambov;RU
+tambabha;Tambov;RU
+tambopeu;Tambov;RU
+tambwf;Tambov;RU
+tan bo fu;Tambov;RU
+tanbofu;Tambov;RU
+taganrig;Taganrog;RU
+tankanronk;Taganrog;RU
+taqanroq;Taganrog;RU
+ta gan luo ge;Taganrog;RU
+taganlokeu;Taganrog;RU
+taganrwg;Taganrog;RU
+taghanrwgh;Taganrog;RU
+tamaska;Tomsk;RU
+tabouk;Tabuk;SA
+tabuuk;Tabuk;SA
+taebuk;Tabuk;SA
+ta bu ke;Tabuk;SA
+taef;Ta’if;SA
+taif;Ta’if;SA
+tayif;Ta’if;SA
+ta yi fu;Ta’if;SA
+ta iph;Ta’if;SA
+taip;Ta’if;SA
+tayf;Ta’if;SA
+tayiph;Ta’if;SA
+tayyf;Ta’if;SA
+tampines;Tampines Estate;SG
+tampines;Tampines New Town;SG
+takkar;Dakar;SN
+tartous;Ţarţūs;SY
+taratusa;Ţarţūs;SY
+taritusi;Ţarţūs;SY
+tarutousu;Ţarţūs;SY
+tashauz;Daşoguz;TM
+tasjauz;Daşoguz;TM
+taparura;Sfax;TN
+tars;Tarsus;TR
+taleususeu;Tarsus;TR
+tarususu;Tarsus;TR
+tarabazandah;Trabzon;TR
+tarabazona;Trabzon;TR
+tarsia;Adapazarı;TR
+taibei shi;Taipei;TW
+taibejus;Taipei;TW
+taipe;Taipei;TW
+tajbehj;Taipei;TW
+tajbej;Taipei;TW
+tajpej;Taipei;TW
+tajpeo;Taipei;TW
+tayipeh;Taipei;TW
+taypey;Taipei;TW
+ta ipe;Taipei;TW
+tai bei;Taipei;TW
+taibei;Taipei;TW
+taippei;Taipei;TW
+taybyh;Taipei;TW
+tai lam chhi;Tainan;TW
+tai wan foo;Tainan;TW
+tajnan;Tainan;TW
+taynam;Tainan;TW
+tai nan;Tainan;TW
+taynan;Tainan;TW
+tai tiong chhi;Taichung;TW
+taicungas;Taichung;TW
+taizhong;Taichung;TW
+tajchzhun;Taichung;TW
+tajcungo;Taichung;TW
+tajzhun;Taichung;TW
+taychun;Taichung;TW
+tai zhong;Taichung;TW
+taijung si;Taichung;TW
+tay shangh;Taichung;TW
+takao;Kaohsiung;TW
+tan truc;Hsinchu;TW
+taojuan;Taoyuan;TW
+tao yuan qu;Taoyuan;TW
+tao yuan shi;Taoyuan;TW
+taowiansi;Taoyuan;TW
+tan nka;Tanga;TZ
+tan ga;Tanga;TZ
+tang ga;Tanga;TZ
+taniga;Tanga;TZ
+tampora;Tabora;TZ
+ta bo la;Tabora;TZ
+tabola;Tabora;TZ
+tabwra;Tabora;TZ
+tarus salam;Dar es Salaam;TZ
+tarnopol;Ternopil;UA
+talachasi;Tallahassee;US
+talahasi;Tallahassee;US
+talajasy;Tallahassee;US
+talakhasi;Tallahassee;US
+talakhassi;Tallahassee;US
+tallahassa;Tallahassee;US
+tallahassi;Tallahassee;US
+tallakhassi;Tallahassee;US
+ta la he xi;Tallahassee;US
+taelleohaesi;Tallahassee;US
+talahaci;Tallahassee;US
+talahase;Tallahassee;US
+talahasy;Tallahassee;US
+tallahasai;Tallahassee;US
+tarahashi;Tallahassee;US
+tampo;Tampa;US
+taempa;Tampa;US
+taimpa;Tampa;US
+tamba;Tampa;US
+tamppa;Tampa;US
+tan pa;Tampa;US
+tanpa;Tampa;US
+talsa;Tulsa;US
+tarusa;Tulsa;US
+talas;Dallas;US
+talida;Toledo;US
+takson;Tucson;US
+taksana;Tucson;US
+takoma;Tacoma;US
+takouma;Tacoma;US
+ta ke ma;Tacoma;US
+takwma;Tacoma;US
+tan xiang shan;Honolulu;US
+tachkent;Tashkent;UZ
+taixkent;Tashkent;UZ
+taschkent;Tashkent;UZ
+tashken;Tashkent;UZ
+tasjkent;Tashkent;UZ
+taskende;Tashkent;UZ
+taskent;Tashkent;UZ
+taszkent;Tashkent;UZ
+taxkent;Tashkent;UZ
+ta shen gan;Tashkent;UZ
+tasakada;Tashkent;UZ
+tasakanda;Tashkent;UZ
+tasakhanda;Tashkent;UZ
+tashknd;Tashkent;UZ
+tashqnd;Tashkent;UZ
+tashukento;Tashkent;UZ
+taskanda;Tashkent;UZ
+taskanr;Tashkent;UZ
+taskantu;Tashkent;UZ
+tasyukenteu;Tashkent;UZ
+tan khoa;Thanh Hóa;VN
+tainhoa;Thanh Hóa;VN
+tan hwa;Thanh Hóa;VN
+tana ho a;Thanh Hóa;VN
+tanh hwa;Thanh Hóa;VN
+tanhoa;Thanh Hóa;VN
+tanhuaia;Thanh Hóa;VN
+tani howa;Thanh Hóa;VN
+taj nguen;Thái Nguyên;VN
+ta i nagu ena;Thái Nguyên;VN
+taiguen;Thái Nguyên;VN
+tay njwyn;Thái Nguyên;VN
+tayi niguyeni;Thái Nguyên;VN
+tayy ngwyyn;Thái Nguyên;VN
+tan am;Tân An;VN
+tana ana;Tân An;VN
+tanh fo ba ria;Thành Phố Bà Rịa;VN
+tainfobaria;Thành Phố Bà Rịa;VN
+tankh ksuan;Thanh Xuân;VN
+tankh khe;Thanh Khê;VN
+ta izz;Taiz;YE
+taaciz;Taiz;YE
+taez;Taiz;YE
+ta ija;Taiz;YE
+ta iza;Taiz;YE
+tarpan;Durban;ZA

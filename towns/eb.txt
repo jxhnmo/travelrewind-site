@@ -1,0 +1,207 @@
+#AO;Kwanza Sul
+Ebo;-11.050;14.717;100
+Ebo;-11.045;14.695;0
+#AT;Burgenland
+Eberau;47.108;16.460;4
+#AT;Carinthia
+Ebenthal;46.608;14.364;15
+Eberndorf;46.591;14.644;12
+Eberstein;46.808;14.560;7
+Ebersdorf;46.583;14.783;6
+#AT;Lower Austria
+Ebreichsdorf;47.956;16.407;56
+Ebergassing;48.046;16.517;36
+Ebenfurth;47.877;16.367;26
+Oberndorf in der Ebene;48.270;15.690;20
+Ebenthal;48.433;16.783;9
+Ebersberg;48.197;15.891;7
+Ebendorf;48.559;16.596;6
+#AT;Salzburg
+Eben im Pongau;47.400;13.400;24
+Ebenau;47.791;13.175;2
+#AT;Styria
+Ebersdorf;47.199;15.962;9
+#AT;Tyrol
+Ebbs;47.633;12.217;33
+Eben am Achensee;47.414;11.761;0
+#AT;Upper Austria
+Ebensee;47.807;13.779;40
+Eberschwang;48.155;13.562;17
+Eberstalzell;48.044;13.983;13
+#AU;New South Wales
+Ebenezer;-33.520;150.886;10
+#BE;Wallonia
+Eben-Emael;50.794;5.667;17
+Ebly;49.853;5.541;8
+#CA;Manitoba
+Ebby-Wentworth;49.861;-97.151;7
+#CH;Lucerne
+Ebikon;47.079;8.340;115
+#CH;Saint Gallen
+Ebnat-Kappel;47.262;9.125;49
+#CH;Zurich
+Ebmatingen;47.350;8.640;23
+Ebmatingen / Bachtobel;47.352;8.641;8
+Ebmatingen / Lebern;47.349;8.642;6
+Embrach / Ebnet;47.516;8.587;6
+#CI;Abidjan Autonomous District
+Ebimpe;5.499;-4.082;51
+#CI;Comoé District
+Ebikro-Ndakro;5.725;-3.111;70
+Eboué;5.344;-3.126;53
+Eboko;5.149;-3.087;27
+Eboissué;6.827;-3.509;21
+Ebouado-Un;5.170;-3.260;8
+Ebotiam;5.153;-3.430;6
+Ebokoffi;5.554;-3.207;5
+#CI;Lacs District
+Ebimlossou;6.612;-4.638;26
+Ebini-Koidiokro;7.290;-4.168;9
+Kouakou Ebinikro;7.004;-4.748;5
+#CI;Lagunes District
+Ebounou;5.124;-5.347;37
+Ebra;5.278;-3.740;10
+#CN;Guangdong
+Ebu;22.832;114.994;0
+#CN;Qinghai
+Ebao;37.968;100.933;0
+#CO;Antioquia
+Ebéjico;6.326;-75.768;103
+#DE;Baden-Wurttemberg
+Eberdingen;48.879;8.965;65
+Ebhausen;48.583;8.683;47
+Eberhardzell;48.000;9.817;40
+Eberstadt;49.180;9.321;33
+Ebringen;47.958;7.777;27
+Ebersbach-Musbach;47.967;9.583;18
+Ebenweiler;47.900;9.517;11
+#DE;Bavaria
+Ebersberg;48.077;11.971;110
+Ebermannstadt;49.782;11.182;69
+Ebersdorf;50.329;11.153;64
+Ebensfeld;50.066;10.958;57
+Baar-Ebenhausen;48.671;11.470;49
+Ebelsbach;49.986;10.674;39
+Ebermannsdorf;49.394;11.936;25
+Ebnath;49.950;11.933;14
+Ebershausen;48.205;10.316;6
+#DE;Hesse
+Ebsdorfergrund;50.726;8.857;0
+#DE;Lower Saxony
+Ebstorf;53.028;10.418;55
+Ebergötzen;51.571;10.106;19
+Ebersdorf;53.525;9.049;12
+Eberholzen;52.050;9.850;6
+#DE;Rheinland-Pfalz
+Bad Münster am Stein-Ebernburg;49.812;7.845;39
+Ebertsheim;49.568;8.109;14
+Ebernhahn;50.473;7.770;13
+Ebertshausen;50.283;7.983;1
+#DE;Saxony
+Ebersbach;51.008;14.586;90
+Ebersbach;51.233;13.650;51
+Ebersbach;51.099;13.114;12
+#DE;Saxony-Anhalt
+Ebendorf;52.186;11.575;21
+#DE;Thuringia
+Ebeleben;51.283;10.730;32
+Ebersdorf;50.485;11.668;9
+Ebenshausen;51.083;10.300;3
+Eberstedt;51.074;11.579;2
+#DK;Central Jutland
+Ebeltoft;56.194;10.682;74
+#ES;Aragon
+Fuentes de Ebro;41.513;-0.632;42
+El Burgo de Ebro;41.572;-0.741;24
+Pina de Ebro;41.488;-0.531;24
+Villafranca de Ebro;41.575;-0.650;7
+Pradilla de Ebro;41.861;-1.263;6
+Nuez de Ebro;41.590;-0.668;6
+Cabañas de Ebro;41.800;-1.200;5
+Alcalá de Ebro;41.815;-1.194;3
+Velilla de Ebro;41.374;-0.435;3
+#ES;La Rioja
+Aldeanueva de Ebro;42.229;-1.887;26
+#FR;Auvergne-Rhône-Alpes
+Ébreuil;46.115;3.087;12
+#FR;Grand Est
+Ebersheim;48.304;7.499;20
+Ébersviller;49.275;6.401;7
+Blies-Ébersing;49.124;7.145;5
+Ebersmunster;48.311;7.525;5
+Vahl-Ebersing;49.050;6.753;5
+#FR;Hauts-de-France
+Ebblinghem;50.732;2.410;5
+#FR;Normandy
+Saint-Ébremond-de-Bonfossé;49.068;-1.150;7
+#GB;England
+Ebchester;54.893;-1.842;9
+#HU;Hajdú-Bihar
+Ebes;47.467;21.500;45
+#ID;East Nusa Tenggara
+Eban;-9.554;124.324;0
+Ebak;-8.238;123.520;0
+Ebak;-8.170;122.851;0
+#IR;East Azerbaijan
+Ebrāhīm Samī‘;38.956;46.668;27
+#IR;Gilan Province
+Ebrāhīm Sarā;37.266;49.895;9
+#IR;Hormozgan
+Nakhl-e Ebrāhīmī;27.131;56.915;21
+#IR;Kurdistan Province
+Ebrāhīmābād;35.972;46.833;27
+#IR;Markazi
+Ebrāhīmābād;34.203;50.046;16
+#IR;Qazvin Province
+Ebrāhīmābād;35.821;49.872;9
+#IR;Semnan
+Ebrāhīmābād-e ‘Olyā;36.415;55.724;13
+Ebrāhīmābād-e Soflá;36.423;55.712;6
+#IR;Yazd Province
+Ebrāhīmābād;32.102;54.095;15
+#JP;Osaka
+Ebie;34.697;135.471;117
+#JP;Tokyo
+Ebisu;35.646;139.715;151
+#JP;Tottori
+Ebi;35.282;133.487;27
+#LB;Nabatieh
+Ain Ebel;33.110;35.403;20
+#MH;Ebon Atoll
+Ebon;4.582;168.696;7
+#MH;Kwajalein Atoll
+Ebaye;8.775;167.739;150
+#MU;Plaines Wilhems
+Ebene;-20.245;57.492;10
+#MX;Sinaloa
+El Ébano;25.324;-108.184;10
+#MX;Yucatán
+Ebtun;20.664;-88.260;10
+#MY;Sabah
+Eburu;4.600;115.717;12
+#NG;Abia State
+Ebem Ohafia;5.631;7.830;0
+#NG;Akwa Ibom State
+Afaha Ikot Ebak;5.125;7.657;0
+#NG;Lagos
+Ebute-Metta;6.488;3.382;0
+#NG;Rivers State
+Eberi;5.091;7.234;0
+#PH;Autonomous Region in Muslim Mindanao
+Ebcor Town;7.441;124.397;25
+#TR;Afyonkarahisar Province
+Eber;38.599;31.127;6
+#US;Pennsylvania
+Ebensburg;40.485;-78.725;32
+#ZA;Western Cape
+Ebenhaeser;-31.582;18.225;16
+
+ebu dabi;Abu Dhabi;AE
+ebu dhabi;Abu Dhabi;AE
+ebhelaneda;Avellaneda;AR
+ebytown;Kitchener;CA
+ebora;Edinburgh;GB
+eblana;Dublin;IE
+ebute egga;Ebute Ikorodu;NG
+ebha;Abha;SA
+ebloemfontein;Bloemfontein;ZA

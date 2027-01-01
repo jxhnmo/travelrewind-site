@@ -1,0 +1,7 @@
+#MT;Eastern
+Gżira;35.906;14.488;117
+#PL;Mazovia
+Gzy;52.740;20.944;2
+#RU;Moscow Oblast
+Gzhel’;55.610;38.394;70
+

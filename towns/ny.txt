@@ -1,0 +1,314 @@
+#AU;New South Wales
+Nyngan;-31.564;147.194;22
+#AU;Victoria
+Nyora;-38.334;145.672;16
+Nyah West;-35.185;143.351;7
+Nyah;-35.175;143.377;5
+#BY;Brest
+Nyakhachava;52.644;25.203;12
+#BY;Minsk
+Nyehorelaye;53.610;27.073;10
+#CG;Niari
+Nyanga;-2.914;11.888;0
+#CI;Denguélé District
+Nyamantougoula;9.283;-7.737;8
+Nyanzongo;9.261;-7.080;6
+#CI;Goh-Djiboua
+Nyakouoboué;5.908;-5.779;18
+#CI;Lagunes District
+Nyan;6.010;-3.726;35
+#CI;Montagnes
+Nyampleu;7.140;-8.137;28
+#CI;Savanes District
+Nyoroningé;9.982;-5.221;32
+#CI;Vallée du Bandama District
+Nyangbo;8.806;-5.164;15
+#CI;Woroba
+Nyatibo;8.212;-5.738;21
+Nyangourala;8.137;-5.726;19
+Nyangbagala;8.267;-5.817;7
+Nyondjyé;8.846;-6.484;5
+#CN;Qinghai
+Nyagla;32.041;96.841;0
+Nyinqug;35.209;100.853;0
+#CN;Tibet
+Nyima;31.759;92.254;0
+Nyima;31.544;92.732;0
+Nyima;31.077;91.058;0
+Nyinmo;31.249;94.338;0
+#CZ;Moravian-Silesian Region
+Nýdek;49.656;18.757;20
+#CZ;Plzeň Region
+Nýřany;49.711;13.212;70
+Nýrsko;49.294;13.144;50
+#DK;Capital Region
+Nyker;55.139;14.761;7
+#DK;North Denmark
+Nykøbing Mors;56.793;8.853;90
+#DK;Zealand
+Nykøbing Sjælland;55.925;11.671;50
+Nyråd;55.005;11.961;22
+Nysted;54.665;11.734;12
+#FI;Ostrobothnia
+Nykarleby;63.523;22.531;75
+#FR;Auvergne-Rhône-Alpes
+Nyons;44.361;5.141;73
+#FR;Pays de la Loire
+Nyoiseau;47.717;-0.917;16
+#GH;Upper West
+Nyimbale;10.161;-2.605;9
+#GM;Upper River
+Nyamanari;13.333;-13.867;21
+#GN;Kankan Region
+Nyagassola;12.317;-9.117;0
+#GR;Central Macedonia
+Nymfópetra;40.694;23.331;6
+#GR;Ionian Islands
+Nýmfes;39.756;19.785;10
+#HU;Borsod-Abaúj-Zemplén
+Nyékládháza;47.983;20.833;49
+#HU;Bács-Kiskun
+Nyárlőrinc;46.860;19.878;24
+#HU;Győr-Moson-Sopron
+Nyúl;47.590;17.689;38
+#HU;Hajdú-Bihar
+Nyíradony;47.697;21.919;78
+Nyíracsád;47.603;21.972;40
+Nyírábrány;47.553;22.024;39
+Nyírmártonfalva;47.583;21.900;21
+#HU;Komárom-Esztergom
+Nyergesújfalu;47.760;18.557;77
+#HU;Pest County
+Nyáregyháza;47.262;19.501;39
+Nyársapát;47.094;19.806;21
+#HU;Szabolcs-Szatmár-Bereg
+Nyírbátor;47.833;22.133;134
+Nyírtelek;48.017;21.633;71
+Nyírmada;48.067;22.200;47
+Nyírbogát;47.803;22.066;33
+Nyírpazony;47.983;21.800;32
+Nyírbogdány;48.057;21.882;30
+Nyírbéltek;47.700;22.133;30
+Nyírlugos;47.693;22.045;30
+Nyírmeggyes;47.917;22.267;28
+Nyírkarász;48.095;22.105;24
+Nyírcsaholy;47.904;22.336;23
+Nyírtass;48.117;22.033;22
+Nyírgyulaj;47.886;22.098;21
+Nyírmihálydi;47.740;21.964;20
+Nyírvasvári;47.817;22.187;20
+#ID;Bali
+Banjar Nyamping;-8.543;115.423;0
+#ID;Banten
+Nyungcung;-6.715;106.141;0
+#ID;East Java
+Nyapar;-6.905;113.832;0
+Nyangkleng;-6.855;115.293;0
+#ID;East Kalimantan
+Sungai Nyamuk;4.144;117.911;0
+#ID;West Java
+Nyalindung;-7.043;106.944;0
+Babakan Nyampay;-7.046;108.087;0
+Nyemplong;-7.418;108.247;0
+Nyalindung;-7.191;108.176;0
+#ID;West Nusa Tenggara
+Nyiurtebel;-8.636;116.499;0
+#IN;Karnataka
+Nyāmti;14.149;75.576;103
+#KE;Homa Bay County
+Nyandiwa;-0.723;34.059;40
+#KE;Kisii County
+Nyambunwa;-0.678;34.707;134
+Nyangusu;-0.933;34.844;36
+#KE;Nyamira county
+Nyansiongo;-0.760;35.015;60
+#MM;Mandalay Region
+Nyaungshwe;20.661;96.934;13
+#MM;Yangon
+Da Nyin Kone;16.933;96.093;227
+Nyaung Waing;16.667;96.323;80
+Ka Nyin Kone;16.337;96.125;38
+Nyaung Pin Thar;16.487;96.124;27
+Nyaung Gon;16.542;95.904;23
+Moke Soe Nyaung Pin;17.058;96.250;22
+Nyaung Pin;16.922;96.327;20
+Nyaung Chaung;16.633;96.222;15
+Nyaung Ngoke To;16.728;96.140;13
+Nyaung Pin;16.625;96.151;11
+Nyaung Ngu;16.468;96.044;10
+Nyaung Ta Chan;17.112;96.274;9
+#MY;Melaka
+Nyalas;2.434;102.471;20
+#NO;Vestfold
+Nykirke;59.423;10.384;7
+#NO;Vestland
+Nyborg;60.468;5.336;23
+#RU;Chelyabinsk
+Nyazepetrovsk;56.037;59.599;127
+#RU;Perm Krai
+Nyrob;60.733;56.720;73
+#RU;Sakha
+Nyurba;63.284;118.350;100
+#RU;Vologda Oblast
+Nyuksenitsa;60.412;44.233;43
+#RU;Yamalo-Nenets
+Nyda;66.625;72.923;21
+#SE;Dalarna
+Nyhammar;60.283;14.967;11
+#SE;Kalmar
+Nybro;56.745;15.907;130
+#SE;Norrbotten
+Nyborg;65.783;23.200;8
+#SE;Stockholm
+Nynäshamn;58.903;17.948;145
+Nykvarn;59.177;17.432;73
+Nykvarn;59.800;18.300;60
+#SE;Värmland
+Nykroppa;59.623;14.303;8
+#SE;Västerbotten
+Nyland;64.817;20.767;9
+#SE;Västernorrland
+Nyland;63.006;17.759;9
+#TZ;Kagera
+Nyakahanga;-1.603;31.141;146
+#TZ;Mwanza
+Nyanguge;-2.550;33.200;107
+#UA;Chernivtsi
+Nyzhni Petrivtsi;48.031;25.725;30
+Nyzhni Stanivtsi;48.321;25.569;20
+Nyzhni Synivtsi;48.007;26.132;10
+#UA;Dnipropetrovsk
+Nyzhnodniprovsk;48.475;35.117;1601
+Nyva Trudova;47.731;33.622;40
+#UA;Donetsk
+Nyzhnya Krynka;48.114;38.160;143
+Nyu-York;48.330;37.841;97
+Nyzhni Byriuky;47.867;38.068;7
+Nykyforivka;48.770;37.898;6
+Nyzhnokrynske;47.785;38.627;6
+#UA;Ivano-Frankivsk
+Nyzhnii Verbizh;48.507;25.001;28
+#UA;Kherson
+Nyzhni Sirohozy;46.846;34.375;47
+#UA;Kyiv City
+Nyvky;50.465;30.406;717
+Nyzhnya Telychka;50.388;30.575;170
+#UA;Luhansk
+Nyzhnia Duvanka;49.586;38.172;24
+Nyzhnye;48.776;38.622;23
+Nyzhnoteple;48.798;39.351;0
+#UA;Lviv
+Nyzhankovychi;49.680;22.812;17
+Nyzhnii Turiv;49.088;22.937;5
+#UA;Poltava
+Nyzhnia Lanna;49.376;35.209;10
+Nyzhnii Bulatets;50.018;32.941;8
+Nyzhni Mlyny;49.546;34.579;7
+Nyzy;49.050;33.583;6
+#UA;Sumy
+Nyzhnya Syrovatka;50.775;34.829;35
+Nyzy;50.783;34.784;28
+#UA;Ternopil
+Nyrkiv;48.814;25.599;10
+#UA;Zakarpattia
+Nyzhnia Apsha;48.004;23.833;72
+Nyzhnye Selyshche;48.199;23.448;30
+Nyzhni Vorota;48.771;23.098;22
+Nyzhnie Bolotne;48.267;23.099;15
+Nyzhnia Viznytsia;48.516;22.762;15
+Nyzhnii Bystryi;48.360;23.529;12
+Nyzhnii Studenyi;48.701;23.364;11
+Nyzhnii Dubovets;48.158;23.900;11
+Nyzhni Remety;48.257;22.827;9
+Nyzhnie Solotvyno;48.547;22.444;8
+Nyzhnii Koropets;48.362;22.666;8
+#UA;Zhytomyr Oblast
+Velyki Nyzghirtsi;49.890;28.694;9
+#US;New York
+Nyack;41.091;-73.918;70
+South Nyack;41.083;-73.920;35
+West Nyack;41.096;-73.973;34
+Upper Nyack;41.107;-73.920;22
+#US;Oregon
+Nyssa;43.877;-116.995;32
+#YT;Bandrele
+Nyambadao;-12.893;45.202;17
+#ZW;Manicaland
+Nyanga;-18.217;32.750;49
+Nyazura;-18.706;32.168;21
+
+nywkn;Neuquén;AR
+nywkwyn;Neuquén;AR
+nyukasl;Newcastle;AU
+nyukaeseul;Newcastle;AU
+nyukassuru;Newcastle;AU
+nyw kasl;Newcastle;AU
+nywkasl;Newcastle;AU
+nyunyoa;Ñuñoa;CL
+nynghbw;Ningbo;CN
+nyan bo;Nianbo;CN
+nying khri;Nyingchi;CN
+nyingcsi;Nyingchi;CN
+nyingtri;Nyingchi;CN
+nyfa;Neiva;CO
+nywa;Neiva;CO
+nykwsya;Nicosia;CY
+nykwzya;Nicosia;CY
+nyqwsya;Nicosia;CY
+nyqwsyh;Nicosia;CY
+nyremberg;Nuremberg;DE
+nyremvergi;Nuremberg;DE
+nyurnberg;Nuremberg;DE
+nyrnbrg;Nuremberg;DE
+nyurunberuku;Nuremberg;DE
+nywrmbrg;Nuremberg;DE
+nyukasl apon tayn;Newcastle upon Tyne;GB
+nyukaeseul eopontain;Newcastle upon Tyne;GB
+nywkasl;Newcastle upon Tyne;GB
+nyja deli;New Delhi;IN
+nyu deli;New Delhi;IN
+nyudelli;New Delhi;IN
+nyuderi;New Delhi;IN
+nyw dlhy;New Delhi;IN
+nywdlhy;New Delhi;IN
+nylwr;Nellore;IN
+nyrla;Narela;IN
+nysabwr;Neyshābūr;IR
+nyshabwr;Neyshābūr;IR
+nyshapwr;Neyshābūr;IR
+nyplz;Naples;IT
+nyrwby;Nairobi;KE
+nyyrwby;Nairobi;KE
+nykwlas rwmrw mkzykw;Villa Nicolás Romero;MX
+nyamy;Niamey;NE
+nyizsnyij novgorod;Nizhniy Novgorod;RU
+nyjny nwfghwrwd;Nizhniy Novgorod;RU
+nyzhny nwwgwrd;Nizhniy Novgorod;RU
+nyjnkamsk;Nizhnekamsk;RU
+nyzhnkamsk;Nizhnekamsk;RU
+nyzhnykamsk;Nizhnekamsk;RU
+nyjnfartwfsk;Nizhnevartovsk;RU
+nyzhnwartwfsk;Nizhnevartovsk;RU
+nyzhnywartwwsk;Nizhnevartovsk;RU
+nyalh;Nyala;SD
+nyara;Nyala;SD
+nyqwolyyb;Mykolayiv;UA
+nyu orlean;New Orleans;US
+nyuollieonseu;New Orleans;US
+nyuorinzu;New Orleans;US
+nyw awrlynz;New Orleans;US
+nywawrlyan lwyyzyana;New Orleans;US
+nyuark;Newark;US
+nyuaku;Newark;US
+nyueokeu;Newark;US
+nywark;Newark;US
+nyja jorvik;New York City;US
+nyu york shehiri;New York City;US
+nyuyog;New York City;US
+nyuyoku;New York City;US
+nyw ywrq;New York City;US
+nywywrk;New York City;US
+nynh bynh;Hoa Lư;VN
+nyachan;Nha Trang;VN
+nyajjang;Nha Trang;VN
+nyautare;Mutare;ZW

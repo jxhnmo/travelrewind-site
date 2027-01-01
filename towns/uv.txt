@@ -1,0 +1,42 @@
+#CO;Boyacá
+La Uvita;6.321;-72.563;17
+#CR;Puntarenas Province
+Uvita;9.170;-83.740;30
+#CZ;Central Bohemia
+Úvaly;50.074;14.731;75
+#CZ;Moravian-Silesian Region
+Úvalno;50.047;17.745;9
+#DO;Baoruco Province
+La Uvilla;18.362;-71.210;22
+#HR;Istria
+Pjescana uvala;44.837;13.848;6
+#MX;Puebla
+Juan Uvera;18.864;-98.422;6
+#PA;Coclé
+Los Uveros;8.534;-80.394;10
+#PA;Panamá Oeste Province
+Las Uvas;8.461;-79.996;5
+#PA;Veraguas Province
+El Uvito;8.120;-80.984;10
+#RU;Amur Oblast
+Novokiyevskiy Uval;51.660;128.919;0
+#RU;Astrakhan Oblast
+Uvary;46.046;48.036;10
+#RU;Chelyabinsk
+Uvel’skiy;54.443;61.355;113
+Uvil’dy;55.529;60.578;6
+#RU;Moscow Oblast
+Uvarovka;55.529;35.607;31
+#RU;Tyumen Oblast
+Uvat;59.142;68.889;46
+#UA;Crimea
+Uvarovka;45.451;34.788;11
+Uvarovo;45.263;35.665;9
+#US;Georgia
+Uvalda;32.036;-82.508;6
+#US;Texas
+Uvalde Estates;29.165;-99.832;22
+
+uvinza;Uvira;CD
+uvehj;Wuwei;CN
+uvieu;Oviedo;ES

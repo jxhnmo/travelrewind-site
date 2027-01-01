@@ -1,0 +1,1443 @@
+#AL;Berat County
+Cukalat;40.730;19.791;30
+#AL;Durrës County
+Cudhi Zall;41.509;19.846;0
+#AL;Kukës County
+Bajram Curri;42.357;20.077;41
+#AO;
+Jamba Cueio;-15.425;17.976;0
+#AO;Bíe
+Cunhinga;-12.233;16.783;118
+Soma Cuanza;-13.505;17.364;0
+Cutato;-12.385;16.437;0
+Cuanza;-11.994;17.660;0
+Cunje;-12.342;16.954;0
+#AO;Cuando Province
+Cutuile;-15.119;20.999;0
+Cunjamba;-15.372;20.139;0
+Cuíto Cuanavale;-15.165;19.174;0
+#AO;Cubango
+Cuchi;-14.650;16.899;150
+Cutato;-14.373;16.493;0
+Cuangar;-17.611;18.622;0
+#AO;Cunene
+Cuvelai;-15.664;15.803;0
+#AO;Huambo
+Cumbira;-12.179;15.144;0
+Cuima;-13.246;15.637;0
+#AO;Huíla
+Cuvango;-14.466;16.292;0
+Cutenda;-14.371;15.073;0
+Cusse;-13.510;15.185;0
+#AO;Kwanza Sul
+Cunjo;-11.158;14.564;0
+#AO;Luanda
+Barra do Cuanza;-9.309;13.137;0
+#AO;Lunda Sul
+Cucumbi;-10.280;19.050;0
+#AO;Malanje
+Culamagia;-9.804;16.897;0
+Cuale;-8.354;16.160;0
+Cunga Palanga;-10.367;17.042;0
+#AO;Moxico
+Alto Cuito;-13.433;18.867;0
+#AO;Uíge
+Cuango Calumbo;-7.677;15.107;100
+Cünga diá Samba;-8.096;14.952;0
+Cuilo Pombo;-7.203;15.723;0
+Cuilo Futa;-6.425;15.729;0
+Cuilo Camboso;-5.916;16.513;0
+#AR;Cordoba
+La Cumbre;-30.982;-64.491;72
+Villa Cura Brochero;-31.706;-65.019;47
+Cuesta Blanca;-31.487;-64.572;32
+La Cumbrecita;-31.899;-64.773;9
+#AR;La Pampa
+Cuchillo Có;-38.334;-64.642;0
+#AU;Australian Capital Territory
+Curtin;-35.325;149.078;52
+#AU;New South Wales
+Currans Hill;-34.043;150.773;53
+North Curl Curl;-33.764;151.297;41
+Culburra Beach;-34.928;150.758;28
+Curl Curl;-33.769;151.289;24
+Cundletown;-31.894;152.521;21
+Cumbalum;-28.823;153.528;15
+Culcairn;-35.667;147.038;14
+Cudgen;-28.267;153.550;9
+Curlewis;-31.117;150.267;8
+Cudal;-33.286;148.741;5
+#AU;Queensland
+Currumbin Waters;-28.154;153.473;90
+Currimundi;-26.769;153.122;66
+Currumbin;-28.136;153.482;30
+Currajong;-19.276;146.779;26
+Curra;-26.067;152.583;19
+Currumbin Valley;-28.208;153.394;19
+Cunnamulla;-28.068;145.684;12
+Cullinane;-17.511;146.024;5
+#AU;South Australia
+Cumberland Park;-34.972;138.587;24
+Cummins;-34.264;135.726;9
+#AU;Tasmania
+Currie;-39.930;143.854;7
+#AU;Western Australia
+Currambine;-31.733;115.748;68
+Cunderdin;-31.654;117.234;9
+#BA;
+Careva Ćuprija;44.266;18.430;40
+#BE;Wallonia
+Cuesmes;50.436;3.923;100
+Cul-des-Sarts;49.962;4.454;11
+#BO;Chuquisaca Department
+La Cueva;-20.933;-64.900;0
+Culpina;-20.824;-64.945;0
+#BO;Oruro
+Curahuara de Carangas;-17.843;-68.409;16
+#BR;Amapá
+Cutias;0.986;-50.802;45
+#BR;Ceará
+São Luís do Curu;-3.670;-39.243;130
+#BR;Goiás
+Cumari;-18.263;-48.151;29
+#BR;Maranhão
+Afonso Cunha;-4.133;-43.324;61
+#BR;Mato Grosso
+Curvelândia;-15.602;-57.923;50
+#BR;Minas Gerais
+Curral de Dentro;-15.938;-41.844;74
+Cuparaque;-18.969;-41.099;40
+#BR;Paraná
+Curiúva;-24.032;-50.458;136
+#BR;Paraíba
+Cubati;-6.866;-36.351;76
+Cuitegi;-6.893;-35.523;67
+Cuité de Mamanguape;-6.915;-35.252;63
+Curral de Cima;-6.717;-35.269;53
+Curral Velho;-7.581;-38.198;23
+#BR;Pará
+Curuá;-1.888;-55.117;141
+#BR;Piauí
+Curimatá;-10.036;-44.306;113
+Currais;-9.014;-44.399;49
+Curralinhos;-5.619;-42.828;44
+Curral Novo do Piauí;-7.833;-40.901;0
+#BR;Rondônia
+Cujubim;-9.363;-62.585;149
+#BR;Santa Catarina
+Cunha Porã;-26.894;-53.168;110
+Cunhataí;-26.969;-53.093;20
+#BR;Sergipe
+Cumbe;-10.355;-37.183;38
+#BR;São Paulo
+Vila Curuca;-23.510;-46.416;1407
+Cursino;-23.631;-46.621;1032
+Euclides da Cunha Paulista;-22.557;-52.590;79
+#CA;Alberta
+Cumberland;53.611;-113.553;64
+Currie Barracks;51.018;-114.122;13
+#CA;British Columbia
+Cumberland;49.616;-125.036;38
+Mount Currie;50.317;-122.717;12
+Cultus Lake;49.067;-121.967;12
+Mount Currie 6;50.329;-122.664;10
+#CA;Newfoundland and Labrador
+Cupids;47.550;-53.215;7
+Cumberland;47.565;-52.761;5
+#CA;Ontario
+Current River;48.469;-89.187;47
+Little Current;45.979;-81.925;22
+#CH;Fribourg
+Cugy;46.815;6.889;15
+#CH;Ticino
+Cugnasco;46.175;8.917;12
+#CH;Vaud
+Cully;46.489;6.729;18
+Cudrefin;46.956;7.019;10
+Cuarnens;46.625;6.437;0
+#CL;Araucania
+Curacautín;-38.441;-71.889;128
+Curarrehue;-39.360;-71.587;66
+#CL;Arica y Parinacota Region
+Cuya;-19.161;-70.180;2
+#CN;Beijing
+Cuicun;40.219;116.352;0
+#CN;Chongqing
+Cuntan;29.602;106.571;0
+#CN;Guangdong
+Cunzai;22.526;114.025;27
+#CN;Hebei
+Cuozheqiangma;33.310;87.755;0
+#CN;Heilongjiang
+Cuigang;52.041;124.695;0
+#CN;Henan
+Cuizhuang;33.531;112.393;0
+#CN;Hubei
+Cuijiaba;30.507;109.849;0
+#CN;Hunan
+Cuijiaqiao;28.700;112.000;0
+Cuiping;28.241;112.100;0
+#CN;Inner Mongolia
+Cuogang;49.258;118.102;0
+#CN;Jiangxi
+Cunqian;28.470;115.132;0
+#CN;Qinghai
+Cuozhou;35.954;101.911;0
+#CN;Shaanxi
+Cuimu;34.811;107.860;0
+Cuijiatou;34.636;107.232;0
+Cuo’e;34.739;108.879;0
+#CN;Shandong
+Cunliji;37.538;120.777;0
+#CN;Shanxi
+Cuifeng;36.845;111.782;0
+#CN;Tianjin
+Cuihuangkou;39.526;117.181;43
+Cuijiamatou;39.075;117.301;20
+#CN;Tibet
+Cuijiu;29.447;92.712;0
+#CN;Yunnan
+Cuihua;27.738;103.857;0
+Cuiping;27.119;103.353;0
+#CN;Zhejiang
+Cuntou;29.265;118.468;0
+#CO;Boyacá
+Cubará;7.006;-72.106;15
+Cucaita;5.544;-73.454;14
+Cuítiva;5.580;-72.967;2
+#CO;Caquetá
+Curillo;1.033;-75.919;95
+#CO;Chocó
+Curbaradó;7.158;-76.971;0
+#CO;Cundinamarca
+Cucunubá;5.250;-73.766;17
+#CO;Meta Department
+Cumaral;4.271;-73.487;113
+Cubarral;3.795;-73.841;23
+#CO;Nariño
+Cumbal;0.909;-77.791;75
+Cumbitara;1.648;-77.578;51
+#CO;Norte de Santander Department
+Cucutilla;7.539;-72.772;20
+#CO;Santander Department
+Curití;6.605;-73.068;117
+#CO;Tolima Department
+Cunday;4.060;-74.692;95
+#CO;Valle del Cauca Department
+La Cumbre;3.723;-76.021;24
+La Cumbre;3.651;-76.570;0
+#CV;Santa Catarina
+Cumbem;15.091;-23.669;10
+Cutelo;15.109;-23.675;6
+#CV;São Miguel
+Cutelinho;15.138;-23.529;12
+Cutelo Gomes;15.163;-23.647;5
+#DE;Brandenburg
+Cumlosen;53.032;11.658;9
+#DE;Saxony
+Cunewalde;51.100;14.517;56
+#DE;Thuringia
+Cursdorf;50.567;11.133;8
+Culmitzsch;50.767;12.200;6
+#EC;Chimborazo Province
+Cumandá;-2.205;-79.136;0
+Cubijíes;-1.645;-78.588;0
+#EC;El Oro
+Curtincapa;-3.731;-79.549;0
+#EC;Esmeraldas
+Cube;0.574;-79.644;0
+#EC;Imbabura
+Cuellaje;0.398;-78.527;0
+#EC;Manabí
+Cuatro de Diciembre;-0.250;-79.488;0
+#EC;Napo
+Cuyuja;-0.415;-78.026;0
+#EC;Pichincha
+Cumbayá;-0.199;-78.430;0
+#EC;Sucumbíos
+Cuyabeno;-0.265;-75.892;0
+#EC;Zamora Chinchipe
+Cumbaratza;-3.994;-78.867;0
+#ES;Andalusia
+Cuevas del Almanzora;37.297;-1.882;130
+El Cuervo;36.853;-6.038;77
+Cúllar-Vega;37.154;-3.671;55
+Cuevas de San Marcos;37.267;-4.414;40
+Cuevas del Campo;37.608;-2.929;20
+Cuevas del Becerro;36.875;-5.045;19
+Cuevas Bajas;37.235;-4.487;15
+Cútar;36.831;-4.227;6
+Cumbres Mayores;38.062;-6.646;0
+#ES;Aragon
+Cuarte de Huerva;41.595;-0.933;29
+Almonacid de la Cuba;41.281;-0.793;3
+Cubel;41.096;-1.637;2
+Cuevas Labradas;40.453;-1.050;2
+Cuevas de Almudén;40.713;-0.830;1
+Cucalón;41.086;-1.215;1
+Cubla;40.210;-1.079;0
+#ES;Asturias
+Cudillero;43.562;-6.146;51
+#ES;Balearic Islands
+Es Cubells;38.881;1.272;9
+#ES;Castille and León
+Cuéllar;41.402;-4.315;96
+La Cuesta;41.083;-3.960;50
+Cuadros;42.712;-5.638;18
+Cubillos del Sil;42.625;-6.564;14
+Santa Colomba de Curueño;42.751;-5.412;6
+Cubillas de Rueda;42.656;-5.175;6
+Cuevas del Valle;40.294;-5.009;6
+San Cristóbal de la Cuesta;41.029;-5.618;6
+El Cubo de Don Sancho;40.891;-6.305;5
+Lastras de Cuéllar;41.298;-4.107;5
+Cubillos;41.574;-5.739;4
+Cervatos de la Cueza;42.291;-4.769;3
+Mata de Cuéllar;41.397;-4.472;3
+Cubillas de Santa Marta;41.834;-4.615;3
+Cuenca de Campos;42.059;-5.055;3
+Cubo de la Solana;41.602;-2.422;2
+Fresneda de Cuéllar;41.319;-4.449;2
+San Cristóbal de Cuéllar;41.406;-4.404;2
+Cubillas de los Oteros;42.372;-5.509;2
+Cuevas de Provanco;41.542;-3.962;2
+Cubo de Benavente;42.125;-6.163;2
+Cuelgamures;41.307;-5.658;1
+Ventosa de la Cuesta;41.411;-4.829;1
+Honrubia de la Cuesta;41.510;-3.705;1
+Cubo de Bureba;42.640;-3.206;1
+San Román de la Cuba;42.263;-4.857;1
+Cueva de Ágreda;41.763;-1.888;1
+Curiel de Duero;41.643;-4.101;1
+Riberos de la Cueza;42.279;-4.725;1
+Cubillas de Cerrato;41.798;-4.467;1
+Cubillo del Campo;42.169;-3.610;1
+Villamuera de la Cueza;42.258;-4.689;1
+Cubillo;41.121;-3.909;1
+Cubilla;41.749;-2.937;1
+Cuevas de San Clemente;42.130;-3.568;1
+Navares de las Cuevas;41.414;-3.751;0
+#ES;Castille-La Mancha
+Mota del Cuervo;39.502;-2.870;60
+Cuerva;39.664;-4.211;13
+Chillarón de Cuenca;40.105;-2.222;5
+Albaladejo del Cuende;39.807;-2.229;4
+Cueva del Hierro;40.583;-2.036;0
+Olmeda de la Cuesta;40.311;-2.476;0
+#ES;Catalonia
+Cubelles;41.208;1.673;137
+Cunit;41.198;1.636;123
+Cubells;41.851;0.959;4
+#ES;Extremadura
+Cuacos;40.105;-5.724;10
+La Cumbre;39.405;-5.976;9
+#ES;Galicia
+Cuntis;42.634;-8.563;54
+Cualedro;41.989;-7.595;23
+Curtis;43.124;-8.148;0
+#ES;La Rioja
+Cuzcurrita de Río Tirón;42.542;-2.964;0
+#ES;Madrid
+Cuatro Caminos;40.447;-3.703;348
+Cubas;40.189;-3.835;68
+Cuatro Vientos;40.371;-3.774;61
+#ES;Navarre
+Murillo el Cuende;42.396;-1.630;7
+#ES;Valencia
+Cuevas de Vinromá;40.310;0.121;18
+Culla;40.337;-0.166;7
+#FR;Auvergne-Rhône-Alpes
+Cusset;46.135;3.456;146
+Culoz;45.849;5.785;29
+Treffort-Cuisiat;46.267;5.367;23
+Cuisiat;46.300;5.388;21
+Curtin;45.644;5.490;16
+Cussac-sur-Loire;44.988;3.884;15
+Cunlhat;45.632;3.559;14
+Cuzieu;45.608;4.258;14
+Cusy;45.766;6.028;14
+Saint-Etienne-de-Cuines;45.350;6.283;13
+Cublize;46.018;4.377;11
+Culhat;45.863;3.337;10
+Chanos-Curson;45.061;4.924;10
+Cuvat;45.976;6.118;9
+Curienne;45.567;6.008;7
+Curtafond;46.273;5.088;6
+Sainte-Marie-de-Cuines;45.338;6.304;6
+Culin;45.524;5.252;6
+Cuinzier;46.127;4.268;6
+#FR;Bourgogne-Franche-Comté
+Cuiseaux;46.495;5.389;18
+Cuisery;46.557;4.998;16
+Curgy;46.987;4.385;11
+Dommartin-lès-Cuiseaux;46.499;5.299;7
+Cuy;48.258;3.266;7
+#FR;Centre-Val de Loire
+Cuffy;46.963;3.052;11
+Culan;46.549;2.350;8
+Cussay;47.024;0.789;6
+Cuzion;46.479;1.607;5
+#FR;Corsica
+Cuttoli-Corticchiato;41.983;8.917;15
+#FR;Grand Est
+Custines;48.791;6.145;31
+Cutry;49.484;5.743;9
+Cumières;49.072;3.927;9
+Coin-lès-Cuvry;49.034;6.156;7
+Cuvry;49.043;6.159;6
+Culmont;47.823;5.442;6
+#FR;Hauts-de-France
+Cuincy;50.379;3.053;70
+Cucq;50.477;1.620;50
+Cuise-la-Motte;49.386;3.006;25
+Cuinchy;50.517;2.749;17
+Cuffies;49.404;3.321;16
+Curgies;50.330;3.603;12
+Cuigy-en-Bray;49.426;1.827;9
+Cuts;49.532;3.098;9
+Cuvilly;49.554;2.695;6
+Cugny;49.708;3.153;5
+#FR;New Aquitaine
+Cubzac-les-Ponts;44.971;-0.454;19
+Cublac;45.145;1.306;15
+Cussac-Fort-Médoc;45.117;-0.733;15
+Cussac;45.707;0.850;12
+Cuzorn;44.545;0.948;9
+Saint-Seurin-de-Cursac;45.161;-0.628;8
+Cudos;44.389;-0.220;7
+Cubjac;45.223;0.938;7
+Cherveix-Cubas;45.289;1.116;6
+#FR;Normandy
+Cuverville;49.190;-0.265;19
+#FR;Occitanie
+Cunac;43.928;2.221;12
+Salles-Curan;44.183;2.787;12
+Cuxac-Cabardès;43.371;2.283;10
+Cuq-Toulza;43.550;1.883;6
+Curvalle;43.927;2.545;5
+#FR;Pays de la Loire
+Cugand;47.064;-1.255;32
+Chênehutte-Trèves-Cunault;47.311;-0.160;12
+Cuillé;47.971;-1.119;9
+#FR;Provence-Alpes-Côte d'Azur
+Plan-de-Cuques;43.348;5.464;111
+Cuers;43.238;6.072;89
+Cuges-les-Pins;43.276;5.700;39
+Cucuron;43.773;5.439;19
+#FR;Île-de-France
+Boissy-le-Cutté;48.470;2.283;13
+#GB;England
+Cudworth;53.571;-1.416;119
+Cunningham;51.743;-0.313;80
+Cullompton;50.855;-3.393;78
+Culcheth;53.451;-2.521;67
+Cuxton;51.374;0.457;44
+Cuffley;51.708;-0.112;43
+Culverstone Green;51.341;0.347;40
+Cuckfield;51.011;-0.141;35
+Cullingworth;53.824;-1.897;26
+Curry Rivel;51.023;-2.868;18
+Upper Cumberworth;53.575;-1.693;11
+Curdworth;52.534;-1.737;11
+Curdridge;50.924;-1.246;10
+North Curry;51.023;-2.972;9
+Cuddington;53.245;-2.619;8
+Cubert;50.379;-5.118;8
+Cuddington;51.794;-0.931;6
+Culmstock;50.914;-3.278;6
+Cuddesdon;51.723;-1.133;5
+#GB;Northern Ireland
+Culmore;55.050;-7.267;36
+Cullybackey;54.888;-6.358;25
+Cushendall;55.080;-6.063;12
+#GB;Scotland
+Cupar;56.319;-3.012;93
+Cumnock;55.454;-4.266;89
+Currie;55.896;-3.308;65
+Culloden;57.487;-4.141;42
+Cults;57.117;-2.167;35
+New Cumnock;55.396;-4.185;28
+Cullen;57.690;-2.818;14
+Isle of Cumbrae;55.769;-4.919;14
+Cuminestown;57.542;-2.335;5
+#GT;Baja Verapaz
+Cubulco;15.105;-90.629;107
+#GT;Huehuetenango
+Todos Santos Cuchumatán;15.508;-91.604;33
+Cuilco;15.407;-91.947;17
+#GT;Quetzaltenango
+Flores Costa Cuca;14.632;-91.863;120
+#GT;Quiché
+Cunén;15.336;-91.028;84
+#GT;San Marcos
+San Cristóbal Cucho;14.905;-91.781;92
+San Rafael Pie de la Cuesta;14.931;-91.914;43
+#GT;Suchitepeque
+Cuyotenango;14.540;-91.572;108
+#GW;
+Cumeré;11.900;-15.533;7
+#HK;Sham Shui Po District
+Cullinan West;22.327;114.154;53
+#HN;Colón Department
+Cusuna;15.850;-85.233;14
+La Curva;15.800;-85.767;10
+#HN;Comayagua Department
+San Antonio de la Cuesta;14.643;-87.602;10
+#HN;Cortés Department
+Cuyamel;15.665;-88.195;50
+#HN;El Paraíso Department
+Cuyalí;13.883;-86.550;16
+#HN;Valle Department
+El Cubolero;13.467;-87.667;13
+#ID;Banten
+Curug;-5.981;106.019;0
+Curug;-6.762;105.764;0
+Curuglanglang;-6.630;105.920;0
+Curuggaru;-6.344;106.067;0
+Cukangpanjang;-6.334;105.910;0
+Curuggoong;-6.216;106.004;0
+#ID;Central Java
+Culeng;-6.649;111.547;0
+#ID;East Java
+Curahtakir;-8.359;113.752;0
+Curahnongko;-8.401;113.735;0
+Cungkal;-8.207;112.487;0
+Cumedak;-8.100;113.893;0
+Cungkup;-8.094;112.426;0
+Curahjati;-8.546;114.242;0
+Cungking;-8.217;114.354;0
+Curahklapa;-8.098;113.319;0
+Curahpacul Satu;-8.457;114.290;0
+Cungapmimbo;-7.779;114.288;0
+Curahkalak Tengah;-7.752;114.183;0
+Curahlele Wetan;-8.245;113.546;0
+Curahkalong;-8.173;113.513;0
+Curah Cotok Krajan;-7.717;114.064;0
+#ID;East Nusa Tenggara
+Cua;-8.323;121.688;0
+#ID;West Java
+Curugkembar Satu;-7.214;106.936;0
+Cukangawi;-7.409;108.174;0
+Cukanguncal;-7.256;108.316;0
+Curug;-7.136;108.501;0
+#IE;Ulster
+Newtown Cunningham;54.996;-7.519;11
+#IN;Goa
+Curtorim;15.276;74.022;129
+Cumbarjua;15.516;73.947;49
+#IT;Abruzzo
+Cupello;42.069;14.671;37
+Cugnoli;42.307;13.935;4
+#IT;Apulia
+Cutrofiano;40.126;18.203;81
+Cursi;40.148;18.316;40
+#IT;Calabria
+Cutro;39.035;16.987;80
+Cava-Cuculera Nobile;38.894;16.622;32
+Curinga;38.828;16.313;26
+San Leonardo di Cutro;38.952;16.981;8
+Cucco-Riviere;39.701;15.816;7
+#IT;Campania
+Curti;41.076;14.280;71
+Cusano Mutri;41.336;14.510;10
+Sant'Angelo A Cupolo;41.069;14.804;6
+Cuccaro Vetere;40.164;15.307;5
+Curti;40.751;14.921;5
+#IT;Emilia-Romagna
+Cusercoli;44.045;12.007;11
+#IT;Lombardy
+Cuggiono;45.507;8.816;80
+Curno;45.689;9.609;76
+Cucciago;45.739;9.093;34
+Cuveglio;45.906;8.733;30
+Cura Carpignano;45.212;9.256;29
+Cugliate-Fabiasco;45.946;8.819;29
+Cunardo;45.934;8.808;27
+Cusago;45.450;9.037;24
+Cuasso al Piano;45.895;8.880;17
+Cuvio;45.896;8.734;15
+Cunettone-Villa;45.588;10.518;14
+Cuasso al Monte;45.915;8.879;5
+Cumignano sul Naviglio;45.355;9.836;4
+Cusio;45.991;9.602;3
+Cusino;46.075;9.153;2
+Curiglia;46.061;8.805;2
+#IT;Piedmont
+Cuorgnè;45.393;7.650;86
+Cumiana;44.976;7.378;55
+Ceresane-Curanuova;45.524;8.007;30
+Cureggio;45.675;8.460;16
+Cuceglio;45.359;7.816;10
+Curino;45.627;8.236;5
+San Sebastiano Curone;44.786;9.064;5
+Cunico;45.041;8.096;4
+Cuccaro Monferrato;44.994;8.458;3
+Cursolo;46.099;8.568;0
+Montemale di Cuneo;44.437;7.375;0
+#IT;Sardinia
+Cuglieri;40.188;8.568;21
+Curcuris;39.746;8.832;3
+#IT;Sicily
+Custonaci;38.079;12.686;39
+Curcuraci;38.260;15.569;9
+#IT;The Marches
+Cupra Marittima;43.019;13.862;41
+Cupramontana;43.450;13.113;36
+Cuccurano;43.793;12.959;35
+#IT;Trentino-Alto Adige
+Cunevo;46.286;11.035;6
+Curon Venosta;46.808;10.543;3
+#IT;Tuscany
+Cutigliano;44.101;10.756;4
+#IT;Veneto
+Curtarolo;45.524;11.837;12
+Custoza;45.377;10.797;8
+Sacro Cuore;45.750;11.796;6
+#MD;Cahul
+Cucoara;46.053;28.172;7
+#MD;Floreşti
+Cuzmin;48.096;28.630;10
+#MD;Gagauzia
+Alexandru Ioan Cuza;45.597;28.450;17
+#MD;Orhei
+Cucuruzeni;47.488;28.726;11
+#ME;Danilovgrad
+Ćurilac;42.535;19.117;6
+#MX;Aguascalientes
+El Cuervero (Cuerveros);21.861;-102.684;24
+Cumbres III;21.922;-102.237;13
+#MX;Campeche
+Cumpich;20.186;-89.971;16
+#MX;Chiapas
+Cuauhtémoc;16.314;-93.210;31
+Ciudad Cuauhtémoc;15.666;-92.005;23
+Cuauhtémoc;16.550;-93.716;13
+Cuchulumtic;16.777;-92.704;13
+Sacún Cubwitz;17.129;-91.941;10
+Cuarto Cantón;15.091;-92.442;9
+Cuyamiapa;15.037;-92.419;9
+Cuauhtémoc;14.599;-92.227;9
+Ribera Cupía (La Mesa);16.669;-93.017;9
+Cuauhtémoc;16.110;-91.617;8
+Cuctiepa;17.307;-92.177;8
+Cumbre Ventanas;15.551;-92.300;8
+Ramos Cubilete;17.259;-92.682;7
+Cuauhtémoc;17.699;-92.097;7
+Cuxuljá;16.812;-92.171;7
+Cuchumtón;16.872;-92.585;7
+Cuauhtémoc;16.774;-92.929;7
+Rancho del Cura;16.726;-92.249;7
+Cupasmí;16.674;-93.007;7
+Cuatro Caminos;14.864;-92.410;6
+Cuauhtémoc;16.930;-93.221;5
+Cuntalapa;15.027;-92.397;5
+#MX;Chihuahua
+Salón de Actos (Ampliación Cuarenta y Siete);28.497;-105.549;7
+Cusihuiriachi;28.238;-106.833;1
+#MX;Coahuila
+Cuatro Ciénegas de Carranza;26.985;-102.064;103
+El Cuije;25.696;-103.341;10
+Cuatro de Octubre;25.446;-100.893;5
+#MX;Colima
+Cuauhtémoc;19.329;-103.602;86
+Cuyutlán;18.919;-104.070;10
+Nuevo Cuyutlán;19.020;-104.118;9
+#MX;Durango
+Cuencamé de Ceniceros;24.871;-103.697;98
+Cuauhtémoc;24.291;-103.809;30
+Las Cuevas;25.497;-103.549;11
+Los Cuatillos;25.095;-103.771;6
+#MX;Guanajuato
+Cuerámaro;20.626;-101.672;139
+Santiago de Cuenda;20.599;-100.996;65
+Cuarta Brigada;20.622;-101.280;30
+Cuchicuato;20.661;-101.462;29
+Cupareo;20.229;-101.018;21
+La Cuevita;20.339;-100.581;20
+La Cuesta de Peñones;21.083;-100.235;12
+La Estancia del Cubo;21.389;-101.110;9
+San Isidro Culiacán;20.365;-100.997;9
+San José Cuaracurio;20.101;-101.159;9
+Santa Catarina de Cuevas (El Tinaco);20.938;-101.298;8
+Cuevas de Morales;20.293;-101.843;7
+Cuevas;20.927;-101.293;7
+San Andrés del Cubo;21.448;-101.125;7
+Miguel Hidalgo (Cueritos);21.700;-101.280;7
+Rancho Nuevo de Dolores (El Cuero);20.627;-101.415;6
+#MX;Guerrero
+Cuajinicuilapa;16.471;-98.414;103
+Buenavista de Cuéllar;18.459;-99.408;71
+Cutzamala de Pinzón;18.466;-100.579;49
+Cuautepec;16.749;-99.003;36
+Cuanacaxtitlán;16.800;-98.640;31
+Ixcateopan de Cuauhtémoc;18.501;-99.791;25
+Cuetzala del Progreso;18.134;-99.832;23
+Cuatzoquitengo;17.288;-98.615;19
+Cualác;17.743;-98.660;18
+Cuonetzingo;17.527;-99.266;16
+Cuyuxtlahuac;17.481;-98.344;15
+Villa Hidalgo (El Cubo);18.162;-100.315;13
+San Pedro Cuitlapan;16.973;-98.252;12
+Cumbre de Barranca Honda;16.732;-98.337;12
+Cuauhtenango;17.547;-99.206;11
+Cuauhlotitlán;18.345;-100.328;9
+Arroyo Cumiapa;16.875;-98.616;8
+Rincón de Cucharatepec;18.046;-101.867;8
+Cuadrilla Nueva;17.577;-99.215;8
+Pie de la Cuesta;17.474;-100.370;8
+Cuatro Bancos;16.676;-99.177;7
+Cuba Libre;17.480;-98.498;7
+Colonia Rancho del Cura (El Cura);18.294;-99.511;7
+Cuexcontlán;18.305;-99.429;7
+Cuadrilla Nueva;18.432;-100.571;6
+Colonia Cuauhtémoc;17.103;-100.336;6
+Cuixinipa;17.263;-98.941;6
+Cuaxilotla;18.172;-99.853;5
+Colonia Emperador Cuauhtémoc;18.294;-100.294;5
+Cerro Cuate;17.067;-98.683;5
+Ojo de Agua de Cuauhtémoc;17.202;-98.656;5
+#MX;Hidalgo
+Cuatolol;21.120;-98.826;17
+Cuapaxtitla;21.133;-98.552;11
+Cuazáhuatl;21.016;-98.886;10
+Barrio Cuaunepantla;20.157;-98.228;7
+Cuesta Colorada;21.026;-99.117;7
+Cuatlimax;21.097;-98.662;7
+La Cuarta Manzana;20.184;-99.389;6
+Cuxhuacan;20.972;-98.819;6
+La Curva Tlaltzintla;21.129;-98.453;5
+#MX;Jalisco
+San Miguel Cuyutlán;20.417;-103.389;75
+Cuitzeo (La Estancia);20.343;-102.784;56
+Cuquío;20.928;-103.024;47
+La Unión del Cuatro;20.530;-103.370;38
+Paso de Cuarenta;21.504;-101.752;37
+Cuisillos;20.609;-103.776;37
+Cuautitlán;19.452;-104.358;26
+Cuexcomatitlán;20.428;-103.362;21
+La Cuchilla (Extramuros de Tesistán);20.780;-103.462;17
+Cuxpala;20.560;-103.644;14
+Cuautla;20.201;-104.407;13
+La Cumbre;19.875;-105.333;10
+Cuyacapan;19.968;-103.524;9
+Cuzalapa;19.497;-104.316;9
+Cuautitlán;21.736;-101.969;5
+Colonia Cuisillos (Huaxtla de Orendain);20.724;-103.655;5
+Cucarachas;20.482;-102.559;5
+#MX;Mexico City
+San Salvador Cuauhtenco;19.193;-99.090;139
+San Isidro Cuatepec;19.219;-99.008;7
+#MX;Michoacán
+Cuitzeo del Porvenir;19.969;-101.141;102
+San Bartolo Cuitareo;19.651;-100.601;50
+Cuanajo;19.485;-101.509;48
+Cuto del Porvenir;19.871;-101.144;41
+Cumuatillo;20.149;-102.622;29
+San Francisco Curungueo;19.464;-100.344;27
+Cuamio;20.033;-101.150;22
+Cuaracurio;20.061;-101.148;16
+Copándaro (Copándaro del Cuatro);19.901;-101.659;15
+San José Cuaro;19.988;-101.252;15
+Rincón de Curungueo;19.487;-100.349;13
+Cucuchucho;19.583;-101.631;13
+Cumuato;20.257;-102.590;13
+Cuatro Caminos;18.988;-102.103;12
+El Cuenqueño;20.327;-102.457;12
+Cupuán del Río;18.778;-102.188;12
+Curimeo;20.021;-101.695;11
+El Cuitzillo Grande;19.780;-101.117;11
+Cuparátaro;19.851;-101.088;10
+Cuartel la Mesa (El Asoleadero);19.570;-100.287;10
+Cuto de la Esperanza;19.731;-101.340;10
+Pablo Cuin;19.221;-101.661;9
+Cutzato (Cuisato);19.366;-102.135;9
+La Cuestita;20.064;-102.490;8
+San Miguel Curinhuato;19.984;-100.581;8
+Chimusdá (Cuarta Manzana de Donaciano Ojeda);19.473;-100.299;8
+Cutzaro;19.455;-101.330;7
+Cuartel las Palmas;19.579;-100.275;6
+La Rondanilla (Primer Cuartel);19.633;-100.343;6
+Cuitzitán;19.362;-101.649;6
+Colonia Cuauhtémoc;20.017;-102.722;5
+#MX;Morelos
+Cuentepec;18.861;-99.325;34
+Cuauchichinola;18.664;-99.376;24
+Felipe Neri (Cuatepec);19.039;-98.944;13
+Cuauhtempan (San Andrés Cuauhtempan);18.975;-98.946;13
+Fraccionamiento Huertas de Cuautla;18.764;-98.912;9
+Rancho Cuachixolotera;18.891;-98.954;7
+Miahuatlán (El Cuiji);18.590;-99.353;6
+Colonia Cuauhtémoc;18.752;-99.445;5
+#MX;México
+San Gregorio Cuautzingo;19.257;-98.858;131
+Villa Santiago Cuautlalpan;19.432;-98.903;123
+Villa Cuauhtémoc;19.417;-99.559;112
+San Bartolo Cuautlalpan;19.815;-99.010;110
+Santiago Cuautlalpan;19.685;-99.286;98
+Ejido San Lorenzo Cuauhtenco;19.301;-99.750;80
+Santa Cruz Cuauhtenco;19.248;-99.729;75
+San Matías Cuijingo;19.085;-98.853;63
+San José el Cuartel;18.960;-99.577;49
+Jicaltepec Cuexcontitlán;19.373;-99.627;43
+Barrio Cuarto (La Loma);19.769;-99.677;36
+Ixtlahuaca de Cuauhtémoc;19.881;-98.860;35
+Cuautlacingo;19.693;-98.785;34
+Santa María Cuevas;19.867;-99.098;34
+San Diego los Padres Cuexcontitlán Sección 5 B;19.376;-99.612;32
+San Lorenzo Cuauhtenco;19.195;-99.631;32
+El Curtidor;19.292;-99.835;23
+San Esteban Cuecuecuautitla;19.014;-98.844;19
+Colonia Cuauhtémoc;19.251;-99.797;17
+Santiago Cuauhtenco;19.148;-98.747;15
+Cuendo;19.800;-99.948;15
+Ahuacatitlán Cuarto y Quinto Cuartel;19.962;-99.987;13
+Cuadrilla de Dolores;19.140;-100.069;12
+La Loma Cuexcontitlán;19.380;-99.649;11
+La Presita Segundo Cuartel;20.163;-99.873;11
+Colonia Cuauhtémoc;19.784;-100.134;11
+Cuadrilla Vieja;19.512;-99.987;10
+Cuixapa (Coexapa);19.159;-99.400;10
+El Durazno de Cuauhtémoc;19.915;-99.606;10
+Barrio la Cuesta;19.495;-99.336;9
+Barrio la Cuesta;19.429;-99.467;8
+San Diego Cuentla (Llano Grande);18.966;-100.068;8
+Colonia Cuauhtémoc;19.160;-99.561;8
+Cuauhtenco;18.856;-99.884;7
+San Pedro Denxhi Segundo Cuartel;20.226;-99.960;7
+Ejidos de Beltrán Cuautlalpan;19.455;-98.920;6
+San Gabriel Cuentla;18.968;-100.057;6
+Ejido la Venta Cuautlalpan;19.419;-98.874;5
+Santa Rita de la Cuesta;19.748;-100.071;5
+#MX;Nayarit
+Palmar de Cuautla;22.220;-105.647;14
+Cofradía de Cuyutlán;22.056;-105.115;10
+La Curva;21.360;-104.836;8
+Cuastecomate;21.043;-104.753;8
+El Cuarenteño;21.457;-105.030;7
+#MX;Oaxaca
+Cuilápam de Guerrero;16.996;-96.780;124
+Cuicatlan;17.803;-96.959;39
+Cuauhtémoc;17.101;-94.885;23
+Santa Catarina Cuixtla;16.304;-96.644;15
+San Juan de los Cués;18.047;-97.060;15
+Cuapinolito (Azulillo);15.822;-96.318;13
+Santiago Cuixtla;16.062;-97.186;13
+Rojas de Cuauhtémoc;17.006;-96.619;11
+Cuyamecalco Villa de Zaragoza;17.965;-96.831;10
+Asunción Cuyotepeji;17.932;-97.676;9
+San Lorenzo Cuaunecuiltitla;18.207;-96.913;8
+Colonia Cuauhtémoc;16.190;-95.120;7
+Pie de la Cuesta;16.621;-98.126;7
+San Antonio Cuajimoloyas;17.119;-96.452;7
+Santa Catarina Cuanana;16.814;-97.471;7
+San Pedro Cuyaltepec;17.770;-96.790;7
+Cuajinicuil;16.496;-97.380;6
+Cubitán de Dolores;16.360;-97.891;6
+Yutecoso Cuauhtémoc;16.923;-97.701;6
+Las Cuevas;15.805;-96.609;6
+Laguna Seca (Sección Cuarta);15.737;-96.464;6
+Cuarta Sección;16.940;-96.703;5
+San Miguel Cuevas;17.245;-98.050;5
+Cuatode;15.733;-96.519;5
+Santa Ana Cuauhtémoc;17.985;-96.794;5
+Colonia de Jesús (La Cucaracha);16.642;-97.481;5
+San Pablo Cuatro Venados;16.982;-96.891;3
+#MX;Puebla
+Magdalena Cuayucatepec;18.550;-97.485;92
+Cuacnopalan;18.818;-97.511;85
+Cuapiaxtla de Madero;18.915;-97.824;71
+Ciudad de Cuetzalan;20.019;-97.521;60
+Cuetzalan;20.018;-97.523;58
+Cuanalá;19.109;-98.328;57
+Cuesta Blanca;18.845;-97.468;39
+Atzingo (La Cumbre);19.980;-97.969;33
+Cuacuila;20.172;-98.031;30
+San Francisco Cuautlancingo;18.997;-97.415;27
+San Francisco Cuapa;19.068;-98.366;26
+Cuautinchán;18.955;-98.016;25
+San Juan Cuauhtémoc;19.388;-98.598;20
+Cuyoaco;19.602;-97.620;19
+Cuaxuxpa;18.462;-97.036;18
+Cuautotolapan (San José);18.433;-97.121;17
+Concepción Cuautla;18.867;-97.985;17
+Cuaxoxpan;19.808;-97.346;14
+Santa Cruz Cuautomatitla;18.889;-98.659;14
+Cuauhtémoc;19.223;-97.338;14
+San Pedro Cuayuca;18.482;-98.183;13
+San Juan Cuautla;18.244;-96.957;12
+Cuatro Caminos;18.491;-97.129;12
+Villa Cuauhtémoc;19.778;-98.097;12
+Cuexpala;18.627;-98.558;12
+San José Cuyachapa;18.855;-97.314;11
+Cuauhtamazaco;20.025;-97.487;11
+Cuautempan;19.914;-97.795;11
+Cuautotola;20.068;-97.798;10
+Cutzontipa;20.111;-97.904;10
+Cuatexmola (Xonacatitla);19.503;-97.828;10
+Cuautepec;20.339;-98.042;10
+Casa Blanca (Cuyotliapa);18.585;-98.513;9
+Cuautlita;20.197;-98.022;8
+Cuapancingo;19.825;-97.853;8
+Cuabcapula;18.414;-97.020;8
+Cuaxicala;20.239;-98.027;8
+Cuauneutla de la Paz;20.315;-98.103;7
+Mártir Cuauhtémoc (San José Cuauhtémoc);18.800;-98.461;7
+Cuautieco;19.782;-97.923;7
+Cuarta Sección;19.974;-97.692;7
+Cuautlamingo;19.764;-97.537;6
+Cuetzalingo;20.070;-97.923;6
+Cuautelolulco;19.894;-98.137;6
+San Felipe Cuapexco;18.821;-98.705;6
+Cuahuichotla;18.465;-97.065;6
+Cueyatla;20.292;-98.083;6
+Cuaxtla;20.373;-98.073;6
+La Cumbre del Manzano;20.252;-98.215;6
+Cuacuilco;19.851;-97.544;6
+La Magdalena Cuaxixtla;18.879;-97.958;6
+Cuauhtapanaloyan;20.073;-97.457;6
+Cuahuihuitzotitla;20.200;-98.118;5
+Buena Vista de Cuauhtémoc;18.314;-96.836;5
+La Cumbre;20.120;-97.854;5
+Santa Cruz Cuyachapa;18.889;-97.340;5
+Cuauhtzolco;19.486;-97.680;5
+#MX;Querétaro
+Santa Bárbara de la Cueva;20.296;-99.966;21
+La Cueva;20.484;-100.439;19
+Dolores Cuadrilla de Enmedio;20.352;-100.079;16
+Los Cues;20.502;-100.264;16
+Purísima de Cubos (La Purísima);20.600;-100.118;15
+Vista Hermosa (Cuasinada);20.369;-100.013;14
+Cumbres del Cimatario;20.547;-100.350;9
+#MX;San Luis Potosí
+San Francisco Cuayalab;21.733;-98.718;17
+Las Cuevas;21.364;-98.875;8
+Cuixcuatitla;21.299;-98.768;7
+Nuevo Cueytzén;21.696;-98.873;7
+Cuixcoatitla (Chalco);21.364;-98.809;6
+El Custodio;22.652;-99.970;6
+Cuesta Blanca;21.821;-99.440;5
+Cuartillo Nuevo;21.354;-98.942;5
+#MX;Sinaloa
+Culiacancito;24.825;-107.534;43
+Cubiri de Portelas;25.787;-108.260;21
+Cubiri de la Cuesta;25.753;-108.283;9
+Cuatro Milpas;25.890;-108.891;8
+Ejido Mezquitillo (La Curva);24.475;-107.386;8
+Cubiri de la Capilla;25.786;-108.302;7
+Ejido Culiacán (Culiacancito);24.003;-107.029;7
+La Curva (La Curva de San Pedro);24.726;-107.596;7
+Cubiri de la Máquina;25.816;-108.284;6
+El Cuitabón;25.619;-108.434;6
+Cuchilla de Cachoana;25.878;-109.111;6
+El Ejido Tablón Número Uno (Las Cruces Cuatas);23.076;-105.987;5
+Cubiri del Amole;25.398;-108.437;5
+Cubiri de la Loma;25.763;-108.272;5
+#MX;Sonora
+Cumpas;29.995;-109.780;30
+Cuauhtémoc (Campo Cinco);27.433;-110.017;26
+San Pedro de la Cueva;29.288;-109.742;11
+Cucurpe;30.331;-110.705;6
+#MX;Tabasco
+La Curva;17.868;-92.488;57
+Cucuyulapa;17.991;-93.256;41
+Cupilco;18.238;-93.127;21
+Cumuapa 1ra. Sección;17.985;-93.138;21
+Cúlico 2da. Sección;18.141;-93.132;14
+Cuauhtémoc Barreal;17.427;-92.723;9
+Plutarco Elías Calles (Cura Hueso);17.965;-92.920;9
+Cuitláhuac;17.357;-92.731;8
+Cuauhtemoczín;18.205;-94.127;8
+Quetzalcóatl (Cuatro Poblados);17.829;-91.056;7
+Cuauhtémoc;17.833;-91.055;5
+#MX;Tamaulipas
+Cuauhtémoc;22.545;-98.151;56
+#MX;Tlaxcala
+Cuapiaxtla;19.296;-97.769;84
+San Bartolomé Cuahuixmatlac;19.293;-98.148;38
+Cuaxomulco;19.353;-98.097;28
+Santiago Cuaula;19.601;-98.649;26
+San José Cuamantzingo;19.516;-98.254;12
+San Francisco Cuexcontzi;19.320;-97.711;10
+Colonia Cuauhtémoc;19.332;-97.965;10
+La Magdalena Cuextotitla;19.469;-98.447;9
+Barrio de Cuatla;19.444;-98.215;9
+Santa María las Cuevas;19.386;-97.739;9
+Guadalupe Cuauhtémoc;19.518;-98.239;6
+Cuaxinca;19.244;-98.163;5
+#MX;Veracruz
+Cuitláhuac;18.814;-96.723;137
+Ciudad Cuauhtémoc;22.184;-97.835;97
+Cuichapa;17.939;-94.280;77
+Cuautlapán;18.877;-97.023;75
+Huiloapan de Cuauhtémoc;18.817;-97.154;41
+Cuichapa;18.771;-96.869;32
+Lomas de Río Medio Cuatro;19.193;-96.211;29
+Cuiyachapa;19.045;-97.174;22
+La Cuesta;18.790;-97.168;21
+Cucharas;21.617;-97.662;16
+Cuauhtamingo;19.765;-97.314;14
+Cuesta de Laja;18.293;-95.221;12
+Cuesta Amarilla;18.347;-95.234;12
+Pie de la Cuesta;20.609;-98.362;9
+Curazao;18.102;-95.686;9
+Palma Cuata;18.692;-96.018;9
+Ojital Cuayo;20.710;-97.959;8
+Cujuliapan;18.202;-95.654;8
+Cuauhtémoc;18.874;-96.897;8
+Cuesta del Mexicano;18.805;-96.990;7
+Cuauhtémoc;19.492;-96.978;7
+Cuatotolapan Viejo;18.146;-95.267;7
+Cumbre del Español;18.972;-97.148;6
+Cuyuxquihui;20.284;-97.247;6
+Colonia Pastoría Cuatro;19.150;-96.984;6
+Cuchilla Chica;21.425;-98.298;6
+Cuve de Badeas;21.732;-98.407;6
+Aguapinole (Cuapinole);17.972;-95.113;6
+Cuautitlán del Parral;19.844;-96.732;6
+Cuyucuenda;18.781;-96.274;5
+Cuilonia Nuevo;18.155;-94.914;5
+Cuauyolotitla;18.520;-97.064;5
+Cuauzapotitán;19.901;-97.184;5
+Cumbre de Metlac;18.926;-97.026;5
+Barrio Cuarto;18.597;-96.999;5
+#MX;Yucatán
+Cuzama;20.742;-89.317;37
+Cuch Holoch;20.436;-90.098;20
+El Cuyo;21.516;-87.679;16
+Cuncunul;20.640;-88.296;13
+Cuauhtémoc;20.888;-88.999;6
+#MX;Zacatecas
+San Luis de Custique;21.978;-102.870;9
+Cuxpala;21.289;-103.227;6
+La Curva;24.619;-101.387;5
+#NI;Chontales Department
+San Francisco de Cuapa;12.269;-85.382;24
+#NI;Madriz Department
+San José de Cusmapa;13.288;-86.655;14
+#NL;North Brabant
+Cuijk;51.731;5.879;36
+#PA;Chiriquí Province
+Cuervito Abajo;8.464;-82.841;8
+Llano Culebra;8.304;-81.615;0
+#PA;Colón
+Cuipo;9.080;-80.054;0
+Cuango;9.569;-79.311;0
+#PA;Darién
+Boca de Cupe;8.035;-77.586;9
+Cucunatí;8.579;-78.256;5
+#PA;Ngöbe-Buglé Comarca
+Hato Culantro;8.472;-81.862;0
+#PA;Panamá
+Las Cumbres;9.092;-79.539;691
+#PE;Amazonas
+Cuispes;-5.917;-77.933;4
+Cumba;-5.933;-78.663;0
+#PE;Ancash
+Cullashpampa;-9.014;-77.810;7
+Cusca;-8.513;-77.865;5
+La Caleta Culebras;-9.949;-78.225;0
+#PE;Apurímac Department
+Cupisa;-13.682;-73.282;7
+Curpahuasi;-14.064;-72.670;4
+Curasco;-14.062;-72.567;0
+Curahuasi;-13.550;-72.700;0
+#PE;Arequipa
+La Curva;-17.144;-71.821;0
+#PE;Cajamarca Department
+San Andrés de Cutervo;-6.238;-78.713;0
+Cutervo;-6.367;-78.850;0
+Cujillo;-6.117;-78.533;0
+San Juan de Cutervo;-6.163;-78.598;0
+#PE;Cuzco Department
+Cullcuyre;-14.093;-71.331;36
+Cusipata;-13.907;-71.503;0
+#PE;Huancavelica
+Cuenca;-12.433;-75.039;4
+San Antonio de Cusicancha;-13.503;-75.294;0
+#PE;Huánuco Department
+Cucho;-9.895;-76.019;8
+#PE;Junin
+Curimarca;-11.576;-75.333;6
+Cullhuas;-12.223;-75.172;6
+#PE;La Libertad
+Cultambo;-7.333;-79.429;10
+Cuyuchugo;-7.833;-78.393;5
+La Cuesta;-7.919;-78.705;1
+Curgos;-7.860;-77.943;0
+#PE;Moquegua Department
+Cuchumbaya;-16.751;-70.686;7
+#PE;Piura
+Cumbibirá;-5.295;-80.733;8
+Culqui;-4.632;-80.005;6
+#PE;Puno
+Cupi;-14.906;-70.867;3
+Cuyocuyo;-14.471;-69.537;0
+San Juan de Cuturapi;-16.270;-69.178;0
+#PE;San Martín Department
+San Roque de Cumbaza;-6.386;-76.436;7
+Cusco;-7.256;-76.476;0
+Cuñumbuqui;-6.511;-76.480;0
+#PE;Tacna
+Curibaya;-17.381;-70.335;1
+#PE;Ucayali
+Curimaná;-8.434;-75.153;0
+#PH;Bicol Region
+Cumadcad;12.981;123.789;52
+Culacling;13.781;122.877;30
+Curry;13.600;123.300;24
+#PH;Cagayan Valley
+Cullalabo del Sur;17.103;121.704;49
+#PH;Caraga
+Culit;8.947;125.357;29
+Cuevas;8.019;126.094;22
+#PH;Central Luzon
+Cuyapo;15.782;120.665;86
+Culianin;14.915;120.898;76
+Cut-cut Primero;15.483;120.586;71
+Culubasa;15.144;120.652;23
+#PH;Davao Region
+Cuambog;7.309;125.848;64
+Culaman;5.960;125.659;35
+#PH;Eastern Visayas
+Culaba;11.658;124.543;62
+Culasian;11.307;124.611;25
+#PH;Ilocos
+Currimao;18.018;120.488;0
+#PH;Mimaropa
+Cuyo;10.852;121.009;75
+La Curva;12.405;121.046;34
+#PH;National Capital Region
+Cupang;14.434;121.036;575
+#PH;Western Visayas
+Culasi;11.427;122.056;44
+Culasi;11.079;122.982;41
+Cuartero;11.341;122.669;35
+#PH;Zamboanga Peninsula
+Curuan;7.205;122.233;68
+Culianan;6.980;122.147;59
+#PR;Culebra
+Culebra;18.303;-65.301;15
+#PT;Aveiro
+Cucujães;40.874;-8.507;111
+#PT;Beja
+Cuba;38.165;-7.892;49
+#PT;Braga
+Cunha;41.491;-8.511;6
+#PT;Lisbon
+A dos Cunhados;39.152;-9.297;66
+#PT;Madeira
+Curral das Freiras;32.720;-16.970;17
+#PY;Canindeyú
+San Isidro de Curuguaty;-24.472;-55.692;111
+#RO;Alba County
+Cut;45.940;23.667;14
+Cunța;45.925;23.723;6
+#RO;Arad County
+Curtici;46.350;21.300;96
+Cuvin;46.170;21.594;16
+Cuied;46.338;22.022;9
+#RO;Arges
+Cuca;44.950;24.517;23
+#RO;Bacău County
+Cucuieți;46.327;26.555;23
+Cucuieți;46.590;26.529;14
+Curița;46.191;26.712;9
+Cucova;46.254;27.045;7
+#RO;Bihor County
+Curtuișeni;47.546;22.203;28
+Curăţele;46.700;22.417;27
+Cuzap;47.203;22.415;13
+Cubulcut;47.323;22.186;11
+Cuieșd;47.111;22.295;5
+#RO;Bistrița-Năsăud County
+Cușma;47.130;24.705;7
+#RO;Botoșani County
+Curteşti;47.717;26.650;43
+Cucuteni;47.779;27.138;9
+Cucorăni;47.783;26.517;8
+Cuza Vodă;48.187;26.696;6
+#RO;Brașov County
+Cuciulata;45.944;25.275;12
+Cutuș;45.826;25.468;5
+#RO;Brăila County
+Cuza Vodă;44.925;27.733;16
+Cuza Vodă;45.390;27.448;11
+#RO;Caraș-Severin County
+Cuptoare;45.011;22.308;8
+#RO;Cluj County
+Cuzdrioara;47.167;23.917;21
+Cutca;47.032;24.079;6
+Cubleşu Someşan;47.050;23.633;5
+#RO;Constanța County
+Cumpăna;44.117;28.567;97
+Cuza Vodă;44.288;28.310;27
+Culmea;44.258;28.466;11
+#RO;Călărași County
+Curcani;44.200;26.583;52
+Cuza Vodă;44.267;27.267;43
+Cunești;44.222;27.177;10
+Cucuieți;44.331;26.394;7
+#RO;Dolj
+Curmătura;44.003;23.639;7
+#RO;Dâmbovița County
+Cucuteni;45.116;25.401;7
+Cuparu;44.723;25.401;6
+#RO;Galați County
+Cudalbi;45.783;27.700;81
+Cuza Vodă;45.596;27.793;29
+Cuca;45.733;27.883;26
+#RO;Giurgiu County
+Cucuruzu;44.080;25.732;14
+#RO;Gorj County
+Curpen;45.157;23.259;8
+Curtișoara;45.104;23.361;8
+#RO;Iași County
+Cucuteni;47.283;26.933;15
+Alexandru I. Cuza;47.133;26.850;8
+#RO;Maramureş
+Cupşeni;47.550;23.933;37
+Culcea;47.566;23.555;6
+Valea Cufundoasă;47.937;23.944;5
+#RO;Mehedinți County
+Cujmir;44.207;22.927;37
+Cujmiru Mic;44.190;22.926;6
+#RO;Mureș County
+Cuci;46.467;24.150;22
+Cucerdea;46.400;24.267;17
+Curteni;46.594;24.575;9
+Cuștelnic;46.339;24.312;5
+#RO;Neamț County
+Cut;46.883;26.419;23
+Cuejdiu;46.990;26.295;13
+Cuci;46.828;27.198;8
+Curechiștea;47.134;26.414;7
+#RO;Olt
+Curtişoara;44.500;24.333;46
+Cungrea;44.667;24.383;25
+#RO;Prahova
+Valea Cucului;45.065;26.228;10
+Curcubeu;44.763;26.144;6
+#RO;Satu Mare County
+Culciu Mic;47.761;23.034;39
+Culciu Mare;47.755;23.060;8
+Cuța;47.539;23.007;5
+#RO;Sibiu County
+Curciu;46.244;24.407;8
+#RO;Sălaj County
+Cuzăplac;46.967;23.200;20
+Cuceu;47.266;23.197;5
+#RO;Teleorman County
+Cucueți;44.184;24.948;10
+#RO;Timiș County
+Curtea;45.817;22.300;13
+#RO;Vâlcea County
+Cueni;44.893;24.082;7
+#RS;Central Serbia
+Culjković;44.666;19.546;8
+Čukarica;44.782;20.420;0
+#RS;Vojvodina
+Čurug;45.472;20.069;92
+#SV;La Libertad Department
+Nuevo Cuscatlán;13.649;-89.265;65
+#SX;
+Cul de Sac;18.049;-63.065;85
+#TM;Balkan
+Çukurýurt;38.231;56.894;5
+#TR;Antalya
+Cumalı;36.912;31.068;21
+Çukurbağ;36.562;29.632;6
+#TR;Artvin
+Cumhuriyet;41.481;41.530;37
+#TR;Aydın
+Cumayanı;37.985;28.103;5
+#TR;Ağrı
+Cumhuriyet;39.717;43.058;45
+Cumhuriyet;39.241;42.860;37
+Cumhuriyet;39.634;43.379;15
+Çukurbağ;39.114;43.016;12
+Cumhuriyet;39.827;42.304;6
+Cumaçay;39.915;43.187;3
+#TR;Batman
+Çukuryurt;37.589;41.484;7
+#TR;Denizli
+Cumaalanı;37.163;29.390;6
+#TR;Diyarbakır Province
+Çüngüş;38.208;39.286;51
+Çukurköy;38.453;40.340;12
+#TR;Düzce
+Cumayeri;40.874;30.951;107
+#TR;Erzurum
+Çukuryayla;39.498;41.296;8
+#TR;Hakkâri
+Çukurca;37.248;43.614;88
+#TR;Iğdır
+Cumhuriyet Mahallesi;39.918;44.049;80
+Cumhuriyet;40.041;43.668;20
+#TR;Kars Province
+Cumhuriyet;40.600;43.096;54
+Cumhuriyet Mahallesi;40.465;42.783;25
+Cumhuriyet;40.333;42.584;22
+Cumhuriyet;40.550;43.042;7
+#TR;Kilis
+Çukuroba;36.764;37.142;16
+#TR;Mersin
+Çukurasma;36.377;33.411;6
+#TR;Samsun
+Cumhuriyet;41.203;36.688;33
+#TR;Yalova
+Çukurköy;40.605;29.410;9
+#TR;Zonguldak Province
+Çukurören;41.359;31.987;5
+#TR;Çorum
+Çukuröz;40.792;34.104;7
+#TR;İzmir Province
+Cumhuriyet;38.479;27.099;68
+Cumhuriyet;38.072;26.921;14
+#US;California
+Culver City;34.021;-118.396;397
+Cutler;36.523;-119.287;50
+Cutten;40.770;-124.143;31
+New Cuyama;34.947;-119.685;5
+#US;Florida
+Cudjoe Key;24.672;-81.498;18
+#US;Georgia
+Cusseta;32.305;-84.773;113
+Cumming;34.207;-84.140;57
+Cuthbert;31.771;-84.789;37
+#US;Illinois
+Cuba;42.184;-88.191;14
+Cuba;40.493;-90.191;12
+Cullom;40.878;-88.269;5
+#US;Indiana
+Cumberland;39.776;-85.957;55
+Culver;41.219;-86.423;14
+#US;Kentucky
+Cumberland;36.978;-82.989;21
+#US;Louisiana
+Cut Off;29.543;-90.338;60
+Cullen;32.969;-93.451;11
+#US;Maine
+Cumberland Center;43.796;-70.259;25
+Cushing;44.019;-69.240;14
+Cutler;44.658;-67.204;6
+#US;Maryland
+Curtis Bay;39.227;-76.588;38
+#US;Massachusetts
+Cummington;42.462;-72.894;10
+#US;Michigan
+Cutlerville;42.841;-85.664;144
+#US;Missouri
+Cuba;38.063;-91.403;34
+#US;Montana
+Cut Bank;48.633;-112.326;30
+Culbertson;48.144;-104.517;8
+#US;Nebraska
+Curtis;40.630;-100.516;9
+Culbertson;40.230;-100.838;6
+#US;New Mexico
+Cuba;36.022;-106.958;7
+#US;New York
+Cutchogue;41.011;-72.485;33
+Cumberland Head;44.716;-73.403;16
+Cuba;42.218;-78.275;15
+#US;North Carolina
+Cullowhee;35.314;-83.177;62
+Currituck;36.450;-76.015;0
+#US;Ohio
+Curtice;41.618;-83.368;15
+Cuyahoga Heights;41.435;-81.657;6
+#US;Oklahoma
+Cushing;35.985;-96.767;79
+#US;Oregon
+Culp Creek;43.703;-122.848;20
+Culver;44.526;-121.213;14
+#US;Pennsylvania
+New Cumberland;40.232;-76.885;73
+Curwensville;40.976;-78.525;25
+Curtisville;40.642;-79.851;11
+#US;Rhode Island
+Cumberland Hill;41.975;-71.467;79
+#US;South Dakota
+Custer;43.767;-103.599;20
+#US;Texas
+Cuero;29.094;-97.289;71
+Cut and Shoot;30.333;-95.358;11
+Cumings;29.578;-95.794;10
+Cumby;33.137;-95.839;8
+Cushing;31.815;-94.840;6
+#US;Virginia
+Cumberland;37.496;-78.245;4
+#US;West Virginia
+Culloden;38.420;-82.055;31
+New Cumberland;40.497;-80.607;11
+#US;Wisconsin
+Cumberland;45.532;-92.019;21
+Cuba City;42.606;-90.430;21
+#UY;Artigas
+Cuareim;-30.225;-57.568;10
+#UY;Tacuarembó Department
+Curtina;-32.150;-56.117;10
+#VE;Barinas
+Curbatí;8.454;-70.554;0
+#VE;Delta Amacuro
+Curiapo;8.581;-60.998;0
+#VE;Miranda
+Cúpira;10.161;-65.700;0
+#VN;Can Tho City
+Cù Lao Dung;9.593;106.206;0
+#VN;Da Nang City
+Đại Cường;15.850;108.083;84
+#VN;Dak Lak
+Củng Sơn;13.050;108.979;0
+#VN;Nghệ An Province
+Cửa Lô;18.817;105.717;119
+Con Cuông;19.050;104.881;0
+
+curityba;Curitiba;BR
+curytiba;Curitiba;BR
+culaba;Cuiabá;BR
+cuyaba;Cuiabá;BR
+cutia;Cotia;BR
+cuerih;Zürich;CH
+curych;Zürich;CH
+curih;Zürich;CH
+curikku;Zürich;CH
+cuenji;Zunyi;CN
+cun i;Zunyi;CN
+cunji;Zunyi;CN
+cu cou;Zhuzhou;CN
+cung wej;Zhongwei;CN
+cu bauk;Zibo;CN
+cu chaj;Zhuhai;CN
+cu chau;Quzhou;CN
+cuu giang;Jiujiang;CN
+cuncjina;Chongqing;CN
+cunkinq;Chongqing;CN
+cuco;Suzhou;CN
+cung san;Zhongshan;CN
+culonia;Köln;DE
+cuen van;Tsuen Wan;HK
+curat;Surat;IN
+cuddapah;Kadapa;IN
+cukuba;Tsukuba;JP
+cungcu;Chungju;KR
+cungdzu;Chungju;KR
+cunju;Chungju;KR
+cunceon;Chuncheon;KR
+cuncon;Chuncheon;KR
+cunaci ona;Chuncheon;KR
+cunciyona;Chuncheon;KR
+cuniconi;Chuncheon;KR
+cualnezcaltepec;Villahermosa;MX
+cuetlaxcoapan;Puebla;MX
+cuauhnahuac;Cuernavaca;MX
+cuilacan;Culiacán;MX
+cuschum;Cusco;PE
+cuscu;Cusco;PE
+cuzco;Cusco;PE
+cusnezia;Novokuznetsk;RU
+cu pej;Zhubei;TW
+cula vista;Chula Vista;US
+cula bhista;Chula Vista;US
+cuidad de los angelos;Los Angeles;US
+cu mau;Cà Mau;VN

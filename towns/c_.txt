@@ -1,0 +1,8 @@
+#MX;Tabasco
+C-32 (Licenciado Francisco Trujillo Gurría);17.968;-93.501;39
+C-41 (Licenciado Carlos A. Madrazo);17.923;-93.448;37
+
+c kung;Zigong;CN
+c po;Zibo;CN
+c f tburgaz;Bağcılar;TR
+c nugeard;Kyiv;UA

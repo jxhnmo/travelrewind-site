@@ -1,0 +1,203 @@
+#AL;Lezhë County
+Kthella e Epërme;41.812;20.059;0
+#AT;Styria
+Eppenstein;47.128;14.738;3
+#AU;New South Wales
+Epping;-33.773;151.082;234
+North Epping;-33.759;151.092;45
+#AU;Victoria
+Epping;-37.650;145.033;335
+Epsom;-36.717;144.317;43
+Eppalock;-36.852;144.461;6
+#BE;Flanders
+Eppegem;50.962;4.455;46
+#BE;Wallonia
+Épinois;50.406;4.207;17
+#CA;Quebec
+Saint-Éphrem-de-Beauce;46.067;-70.949;14
+#CG;Likouala
+Epéna;1.353;17.453;33
+#CH;Fribourg
+Ependes;46.754;7.146;10
+#CH;Neuchâtel
+Marin-Epagnier;47.010;6.999;41
+#CH;Vaud
+Epalinges;46.549;6.668;77
+#CI;Comoé District
+Eplemlan;5.298;-3.265;13
+Epiénou;5.388;-3.171;11
+Epononkro;7.218;-3.359;5
+#CN;Hubei
+Eping;32.198;109.672;0
+#CY;Nicosia
+Episkopeió;35.043;33.246;5
+#DE;Baden-Wurttemberg
+Eppelheim;49.402;8.636;142
+Epfendorf;48.250;8.600;36
+Epfenbach;49.339;8.908;25
+#DE;Bavaria
+Eppishausen;48.167;10.517;18
+Eppenschlag;48.889;13.300;10
+#DE;Hamburg
+Eppendorf;53.592;9.988;248
+#DE;Hesse
+Eppstein;50.143;8.392;134
+Eppertshausen;49.951;8.854;58
+#DE;Rheinland-Pfalz
+Eppenbrunn;49.117;7.567;15
+Eppelsheim;49.706;8.165;13
+Eppenrod;50.405;7.930;7
+Eppenberg;50.250;7.067;2
+#DE;Saxony
+Eppendorf;50.800;13.233;49
+#DE;Schleswig-Holstein
+Epenwöhrden;54.110;9.053;8
+#ES;Aragon
+Épila;41.600;-1.280;41
+#FI;Pirkanmaa
+Epilä;61.508;23.668;14
+Epilänharju;61.511;23.661;9
+#FR;Auvergne-Rhône-Alpes
+Épagny;45.936;6.083;36
+Épinouze;45.310;4.929;12
+Les Éparres;45.536;5.295;9
+Épierre;45.453;6.295;6
+Épercieux-Saint-Paul;45.790;4.210;6
+#FR;Bourgogne-Franche-Comté
+Épinac;46.983;4.517;25
+Épervans;46.752;4.899;15
+Époisses;47.507;4.174;8
+Épineau-les-Voves;47.951;3.482;7
+Épineuil;47.872;3.979;6
+#FR;Brittany
+Epiniac;48.510;-1.698;11
+#FR;Centre-Val de Loire
+Épernon;48.610;1.672;53
+Saint-Épain;47.145;0.537;15
+Épieds-en-Beauce;47.951;1.617;11
+Épuisay;47.901;0.931;5
+#FR;Grand Est
+Epfig;48.359;7.464;20
+Epping;49.112;7.317;5
+#FR;Hauts-de-France
+Éperlecques;50.806;2.152;30
+Eppeville;49.741;3.051;21
+Épehy;50.000;3.133;11
+Bayenghem-lès-Éperlecques;50.808;2.121;9
+Chaussoy-Epagny;49.733;2.333;6
+Coucy-lès-Eppes;49.554;3.773;6
+Épagne-Épagnette;50.072;1.873;6
+Éragny-sur-Epte;49.315;1.775;6
+Épaux-Bézu;49.108;3.348;5
+Bertaucourt-Epourdon;49.617;3.383;5
+Épinoy;50.483;2.945;5
+#FR;New Aquitaine
+Épargnes;45.542;-0.803;8
+Épannes;46.230;-0.584;7
+#FR;Normandy
+Épouville;49.563;0.224;30
+Épron;49.222;-0.371;19
+Épaignes;49.279;0.440;12
+Saint-Aubin-Épinay;49.417;1.167;10
+Épreville;49.706;0.366;8
+Château-sur-Epte;49.198;1.662;7
+Épretot;49.539;0.317;7
+Martainville-Épreville;49.460;1.293;6
+Bazincourt-sur-Epte;49.313;1.766;6
+Épinay-sur-Odon;49.076;-0.621;6
+#FR;Pays de la Loire
+Les Epesses;46.883;-0.900;23
+Cantenay-Épinard;47.533;-0.569;20
+Épieds;47.143;-0.046;6
+#FR;Île-de-France
+Épinay-sous-Sénart;48.690;2.512;128
+Épinay-sur-Orge;48.673;2.311;95
+Épône;48.955;1.822;68
+Saint-Clair-sur-Epte;49.208;1.681;8
+Épiais-Rhus;49.122;2.062;7
+Épisy;48.334;2.786;5
+#GB;England
+Epping;51.698;0.111;107
+Epworth;53.526;-0.824;43
+Kingsbury Episcopi;50.989;-2.807;6
+#GR;Central Greece
+Epinianá;39.142;21.614;7
+#GR;Central Macedonia
+Epanomí;40.426;22.928;99
+Néoi Epivátes;40.499;22.912;59
+Episkopí;40.687;22.136;20
+Eptámyloi;41.101;23.591;7
+Episkopí;40.591;22.365;7
+#GR;Crete
+Episkopí;35.257;25.238;10
+Episkopí;35.328;24.335;6
+#GR;Peloponnese
+Palaiá Epídavros;37.638;23.156;17
+Néa Epídavros;37.677;23.127;9
+#GR;West Greece
+Epitálio;37.627;21.495;13
+#ID;East Nusa Tenggara
+Eputobi;-8.409;122.832;0
+#IN;Andhra Pradesh
+Epuru Bit - I - B;14.269;80.058;25
+#IT;Basilicate
+Episcopia;40.075;16.098;10
+#IT;Trentino-Alto Adige
+Eppan;46.459;11.257;151
+#MX;Chiapas
+Epalchén;16.891;-92.696;10
+#MX;Guerrero
+El Epazote;17.367;-99.055;10
+#MX;Hidalgo
+Epazoyucan;20.018;-98.636;32
+#MX;Jalisco
+Epeche Chico (Penche Chico);19.939;-103.020;7
+#MX;Michoacán
+San Miguel Epejan;20.066;-101.816;14
+Epitacio Huerta;20.135;-100.293;12
+San Francisco Epunguio;19.700;-100.438;7
+#MX;México
+San José la Epifania;19.717;-99.642;8
+#MX;Puebla
+San Juan Epatlán;18.643;-98.373;21
+#MX;Querétaro
+Epigmenio González;20.551;-100.165;32
+#MX;Veracruz
+Epapa;19.907;-97.279;6
+#NL;Gelderland
+Epse;52.225;6.200;15
+#NL;Limburg
+Epen;50.776;5.911;7
+#NZ;Auckland
+Epsom;-36.887;174.771;202
+#NZ;Wellington Region
+Epuni;-41.203;174.930;69
+#RO;Vaslui County
+Epureni;46.708;28.038;17
+Epureni;46.247;27.911;10
+#US;Iowa
+Epworth;42.445;-90.932;20
+#US;Louisiana
+Epps;32.604;-91.478;8
+#US;New Hampshire
+Epsom;43.223;-71.332;46
+Epping;43.033;-71.074;17
+#US;New Jersey
+Mount Ephraim;39.878;-75.093;46
+#US;Pennsylvania
+Ephrata;40.180;-76.179;139
+#US;Utah
+Ephraim;39.360;-111.586;69
+#US;Washington
+Ephrata;47.318;-119.554;80
+#XK;Gjakova
+Strellc i Epërm;42.578;20.294;61
+Lluka e Eperme;42.545;20.308;15
+#XK;Mitrovica
+Zhabari i Epërm;42.864;20.832;9
+#ZW;Harare
+Epworth;-17.890;31.148;2064
+
+ephu;Ufa;RU
+epiphaneia;Ḩamāh;SY
+epiphania;Ḩamāh;SY

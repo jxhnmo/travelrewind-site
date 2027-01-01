@@ -1,0 +1,42 @@
+#PE;Apurímac Department
+Ccarancalla;-13.648;-73.403;5
+#PE;Arequipa
+Ccolo;-15.506;-71.492;39
+#PE;Cuzco Department
+Ccaquiracunca;-14.277;-71.450;41
+Ccuntuma;-14.125;-71.412;35
+Ccapi;-13.853;-72.082;9
+Ccatca;-13.605;-71.564;5
+Ccorca;-13.585;-72.060;0
+Ccarhuayo;-13.595;-71.400;0
+#PE;Huancavelica
+Ccochaccasa;-12.926;-74.770;0
+
+cchang te;Changde;CN
+cchue cou;Quzhou;CN
+cchu cou;Quzhou;CN
+cchue ting;Qujing;CN
+cchu ting;Qujing;CN
+cchuean cou;Quanzhou;CN
+cchuan cou;Quanzhou;CN
+cchin cou;Qinzhou;CN
+cchin chuang tao;Qinhuangdao;CN
+cching tao;Qingdao;CN
+cching juean;Qingyuan;CN
+cching juan;Qingyuan;CN
+cchang c;Changzhi;CN
+cchu cou;Chuzhou;CN
+cchung cching;Chongqing;CN
+ccheng tu;Chengdu;CN
+cchao cou;Chaozhou;CN
+cchang cou;Changzhou;CN
+cchang sa;Changsha;CN
+cchang cou;Cangzhou;CN
+cch feng;Chifeng;CN
+ccheng te;Chengde;CN
+cchang cchun;Changchun;CN
+cchongdzin;Chongjin;KP
+cchungdzu;Chungju;KR
+cchuncchon;Chuncheon;KR
+cchonan;Cheonan;KR
+cchangwon;Changwon;KR

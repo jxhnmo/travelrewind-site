@@ -1,0 +1,9 @@
+#CY;Larnaka
+Xylofágou;34.977;33.849;60
+Xylotymbou;35.016;33.743;36
+#GR;East Macedonia and Thrace
+Xylaganí;40.974;25.420;14
+#GR;Peloponnese
+Xylókastro;38.078;22.632;55
+
+xymkent;Shymkent;KZ

@@ -1,0 +1,1637 @@
+#AE;Dubai
+Dubai Investments Park;25.008;55.157;1600
+Dubai Marina;25.085;55.146;1200
+Dubai Silicon Oasis;25.120;55.387;900
+Dubai Festival City;25.222;55.357;770
+Dubai International Financial Centre;25.211;55.278;360
+Dubai Internet City;25.095;55.162;240
+Dubai Sports City;25.039;55.217;150
+Downtown Dubai;25.194;55.278;132
+Dubai Motor City;25.046;55.241;86
+#AF;Farah
+Dū Qal‘ah;32.142;61.447;0
+#AF;Ghowr
+Dū Laīnah;34.156;64.786;0
+#AF;Samangan
+Dūāb;35.563;67.822;0
+#AL;Berat County
+Dushnik;40.732;19.953;13
+Duhanas;40.721;19.993;13
+#AL;Fier County
+Dushk;40.727;19.757;0
+#AO;Kwanza Sul
+Dumbi;-11.688;14.853;0
+#AO;Malanje
+Dumba Cambango;-10.348;17.426;0
+#AT;Lower Austria
+Dürnkrut;48.473;16.851;17
+Dürnstein;48.396;15.520;3
+#AT;Salzburg
+Bad Dürrnberg;47.665;13.090;9
+#AT;Styria
+Dürnstein in der Steiermark;46.988;14.392;2
+#AT;Tyrol
+Durchholzen;47.633;12.283;6
+#AT;Upper Austria
+Dürnau;47.997;13.645;27
+Dürndorf;47.956;14.017;8
+Duttendorf;48.150;12.850;8
+Dürnberg;48.336;14.205;7
+#AT;Vorarlberg
+Düns;47.224;9.717;4
+Dünserberg;47.228;9.724;1
+#AU;Australian Capital Territory
+Dunlop;-35.194;149.020;70
+Duffy;-35.335;149.032;31
+#AU;New South Wales
+Dulwich Hill;-33.904;151.139;135
+Dural;-33.683;151.017;75
+Dundas Valley;-33.788;151.053;54
+Dudley;-32.994;151.722;23
+Dungog;-32.404;151.752;20
+Dunedoo;-32.016;149.387;12
+Middle Dural;-33.640;151.017;10
+Dunbogan;-31.650;152.817;10
+Dunoon;-28.685;153.318;7
+Duns Creek;-32.633;151.633;5
+Duri;-31.214;150.822;5
+#AU;Northern Territory
+Durack;-12.473;130.972;35
+#AU;Queensland
+Durack;-27.589;152.986;74
+Dundowran Beach;-25.269;152.762;20
+Dutton Park;-27.497;153.028;20
+Dundowran;-25.295;152.774;9
+Dunwich;-27.498;153.402;8
+Dugandan;-28.021;152.671;6
+Dulong;-26.634;152.906;5
+#AU;South Australia
+Dulwich;-34.937;138.627;16
+Dudley Park;-34.876;138.577;7
+#AU;Victoria
+Mount Duneed;-38.241;144.337;16
+Dunolly;-36.860;143.734;9
+Dunkeld;-37.650;142.344;7
+#AU;Western Australia
+Duncraig;-31.833;115.776;160
+Dudley Park;-32.552;115.731;60
+Dunsborough;-33.615;115.104;50
+#AZ;Beyləqan
+Dünyamalılar;39.773;47.759;60
+#BA;Federation of B&H
+Dubrave Gornje;44.472;18.727;48
+Dubravica;44.441;18.119;39
+Dubrave Donje;44.481;18.697;38
+Donja Dubica;45.076;18.410;35
+#BA;Srpska
+Kozarska Dubica;45.177;16.809;100
+Donji Dubovik;44.890;16.325;0
+#BE;Flanders
+Duisburg;50.816;4.555;35
+Dudzele;51.274;3.225;24
+Kortrijk-Dutsel;50.927;4.808;17
+#BE;Wallonia
+Durbuy;50.353;5.456;103
+Durnal;50.337;4.986;11
+#BG;Silistra
+Dulovo;43.817;27.150;68
+#BG;Stara Zagora
+Dunavtsi;42.650;25.300;5
+#BG;Vidin
+Dunavtsi;43.921;22.821;34
+#BN;Tutong
+Kampong Luagan Dudok;4.817;114.730;8
+#BR;Maranhão
+Duque Bacelar;-4.156;-42.944;102
+#BR;Minas Gerais
+Astolfo Dutra;-21.315;-42.862;141
+Durandé;-20.203;-41.798;78
+Francisco Dumont;-17.315;-44.234;45
+#BR;Paraíba
+Duas Estradas;-6.689;-35.417;33
+#BR;Piauí
+Barro Duro;-5.817;-42.513;66
+#BR;Rio Grande do Sul
+Vicente Dutra;-27.162;-53.405;47
+#BR;Rio de Janeiro
+Duas Barras;-22.051;-42.522;114
+#BR;São Paulo
+Cidade Dutra;-23.726;-46.702;1825
+Duartina;-22.414;-49.404;123
+Dumont;-21.236;-47.973;95
+São João das Duas Pontes;-20.389;-50.378;26
+#BR;Tocantins
+Dueré;-11.344;-49.271;43
+#BS;Harbour Island
+Dunmore Town;25.502;-76.636;17
+#BS;Ragged Island
+Duncan Town;22.191;-75.726;1
+#BW;Kweneng
+Dutlwe;-23.983;23.900;11
+Dumadumana;-24.587;25.874;9
+#BW;North-East
+Dukwe;-20.583;26.417;20
+#BY;Minsk
+Dukora;53.679;27.940;13
+#BY;Vitebsk
+Dubrowna;54.572;30.691;69
+#BZ;Cayo District
+Duck Run 3;17.259;-89.040;8
+Duck Run;17.219;-89.016;8
+Duck Run 2;17.242;-89.027;6
+#CA;Alberta
+Dunluce;53.623;-113.527;63
+Duggan;53.472;-113.506;45
+Dunmore;49.967;-110.602;11
+#CA;British Columbia
+Dunbar-Southlands;49.242;-123.188;212
+Dundarave;49.336;-123.188;54
+Dufferin;50.667;-120.383;28
+#CA;Manitoba
+Dugald;49.886;-96.839;6
+#CA;New Brunswick
+Dunlop;47.687;-65.734;9
+#CA;Ontario
+Dufferin Grove;43.656;-79.430;118
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde;45.200;-78.417;72
+Dunnville;42.900;-79.616;59
+Dundalk;44.168;-80.394;28
+New Dundee;43.351;-80.537;12
+Dubreuilville;48.372;-84.526;6
+#CA;Quebec
+Duvernay;45.583;-73.667;375
+Duvernay-Est;45.655;-73.605;140
+Baie-D'Urfé;45.414;-73.916;39
+Dunham;45.133;-72.799;35
+Duhamel-Ouest;47.367;-79.433;9
+#CA;Saskatchewan
+Dundonald;52.148;-106.728;60
+#CH;Aargau
+Dürrenäsch;47.321;8.159;12
+#CH;Bern
+Dürrenroth;47.090;7.792;10
+#CH;Fribourg
+Düdingen;46.849;7.191;72
+#CH;Zurich
+Dübendorf / Vogelquartier;47.395;8.612;14
+Dübendorf / Kunklerstrasse;47.401;8.627;13
+Dübendorf / Wasserfurren;47.394;8.608;11
+Dürnten;47.279;8.842;10
+Dübendorf / Sonnenberg;47.395;8.632;10
+Dübendorf / Im Zwinggarten;47.405;8.616;9
+Dübendorf / Eglishölzli;47.407;8.628;9
+Dübendorf / Birchlen;47.399;8.610;9
+Dübendorf / Stägenbuck;47.402;8.623;8
+Dübendorf / Heugatterstrasse;47.397;8.610;8
+Dübendorf / Zelgli;47.393;8.615;8
+Dübendorf / Frickenbuck;47.391;8.632;8
+Dübendorf / Aesch;47.395;8.626;7
+Dübendorf / Gfenn;47.393;8.647;7
+Dübendorf / Meiershofstrasse;47.398;8.615;6
+Dübendorf / Neuhausstrasse;47.395;8.620;6
+Dübendorf / Grüzenstrasse;47.393;8.620;5
+#CI;Comoé District
+Duférébo;7.090;-3.446;84
+#CI;Goh-Djiboua
+Duagbo;6.465;-5.725;10
+#CI;Lacs District
+Duibo;7.110;-5.290;9
+#CI;Lagunes District
+Duquesnes-Crémone;6.176;-3.907;17
+#CI;Sassandra-Marahoue
+Dubaso;7.600;-6.304;12
+Duonéfla;7.515;-6.197;9
+Duanoufla;7.559;-6.082;8
+#CI;Woroba
+Dualla;8.124;-6.541;25
+#CI;Yamoussoukro
+Duonfla;6.843;-5.499;58
+Duokro;6.659;-5.235;48
+#CN;Anhui
+Dushan;32.408;118.648;0
+Duji;33.998;116.828;0
+#CN;Chongqing
+Dushi;29.150;106.533;269
+Duping;30.931;110.104;150
+Dudu;29.633;108.114;35
+#CN;Fujian
+Duwei;25.416;118.577;0
+Dushang;26.689;116.755;0
+#CN;Gansu
+Duo'er;33.803;103.886;38
+#CN;Guangdong
+Duruan;22.606;113.010;0
+Duozhu;23.030;114.947;0
+Duhu;22.069;112.941;0
+Dubu;24.333;112.667;0
+Duanfen;22.059;112.754;0
+Duyang;23.017;112.150;0
+Duheng;24.769;114.275;0
+Dungang;24.918;114.130;0
+Duping;23.639;111.688;0
+#CN;Guangxi
+Du’an;23.934;108.101;0
+#CN;Guizhou
+Dundong;26.012;109.141;17
+Duping;27.286;108.427;9
+Dunzhai;26.502;109.267;9
+Duru;28.526;107.887;0
+#CN;Hainan
+Duowen;19.776;109.766;0
+#CN;Hebei
+Duancun;38.259;116.002;0
+Dubei;38.133;114.433;0
+Dugu;38.397;114.863;0
+#CN;Heilongjiang
+Duibao;47.280;123.058;0
+Du’ermenqin;47.139;123.542;0
+Duobaoshan;50.133;125.776;0
+Duobagou;39.752;93.482;0
+#CN;Henan
+Dushu;33.325;113.160;0
+Duqu;33.813;113.863;0
+Duyanggang;38.453;114.588;0
+Duting;38.731;114.936;0
+#CN;Hubei
+Dushan;30.075;116.040;0
+Duodaoshi;30.962;112.185;0
+Dupi;30.796;115.051;0
+Ducheng;30.545;114.896;0
+Dujiajing;30.662;114.456;0
+Duoxiang;30.428;113.360;0
+Duzhenwan;30.415;110.958;0
+#CN;Hunan
+Dukou;29.329;111.935;0
+Duanlongshan;28.683;109.811;0
+Duishan;28.911;109.658;0
+#CN;Inner Mongolia
+Duolun;42.187;116.489;0
+Dula’er Ewenke Minzu;48.850;123.802;0
+#CN;Jiangsu
+Duotian;32.928;119.858;0
+Duigougang;34.417;119.775;0
+Duntou;32.647;120.348;0
+Dunshang;34.709;119.039;0
+#CN;Jiangxi
+Dushi;28.052;115.980;0
+Dujiang;24.867;114.700;0
+Duchang;29.267;116.184;0
+Duifang;26.213;115.979;0
+Duantan;28.268;115.952;0
+Ducheng;28.233;115.492;0
+Duobao;29.404;116.123;0
+Duanshen;29.506;117.971;0
+#CN;Jilin
+Dujia;42.651;126.893;0
+#CN;Qinghai
+Duocai;33.810;95.421;0
+Duowa;35.196;102.249;0
+Duogongma;33.096;100.595;0
+Duofudu;35.200;101.785;0
+Duosong;34.330;101.321;0
+Duolin;37.072;101.455;0
+#CN;Shaanxi
+Duqu;34.110;109.002;0
+Duanjia;34.873;109.818;0
+Duli;34.634;109.080;0
+Duma;34.765;108.135;0
+Duanjia;34.310;107.906;0
+#CN;Shanxi
+Duzhuang;39.935;113.467;0
+#CN;Tianjin
+Duli;39.317;117.689;9
+Duliu;39.029;116.907;0
+#CN;Tibet
+Duqiong;29.034;89.248;0
+#CN;Xinjiang
+Dulayti;47.766;87.083;81
+#CN;Zhejiang
+Duze;29.124;118.946;0
+Duqiao;28.769;121.492;0
+Duntou;29.350;119.754;0
+Dujing;29.601;118.755;0
+Duohu;29.094;119.685;0
+Duantang;29.851;121.525;0
+#CO;Norte de Santander Department
+Durania;7.713;-72.658;35
+#CR;San José
+Dulce Nombre de Jesus;10.151;-83.977;0
+#CZ;Central Bohemia
+Dublovice;49.672;14.361;10
+#CZ;Hradec Králové Region
+Dubenec;50.378;15.795;7
+#CZ;Liberec Region
+Dubá;50.540;14.540;18
+Dubnice;50.726;14.809;5
+#CZ;Olomouc Region
+Dub nad Moravou;49.482;17.277;15
+Dubicko;49.828;16.963;11
+#CZ;South Bohemian Region
+Dubné;48.976;14.360;11
+#CZ;South Moravian
+Dubňany;48.917;17.090;62
+Dolní Dunajovice;48.854;16.593;17
+Horní Dunajovice;48.950;16.162;7
+#CZ;Vysocina
+Dukovany;49.081;16.192;9
+Horní Dubenky;49.260;15.317;6
+#CZ;Ústí nad Labem Region
+Duchcov;50.604;13.746;87
+Dubí;50.686;13.786;81
+Háj u Duchcova;50.631;13.713;14
+#DE;Baden-Wurttemberg
+Bad Dürrheim;48.021;8.531;128
+Durmersheim;48.933;8.267;117
+Dunningen;48.212;8.506;60
+Dusslingen;48.454;9.056;53
+Dürrlewang;48.718;9.118;39
+Durbach;48.494;8.017;39
+Ölbronn-Dürrn;48.967;8.750;36
+Durlangen;48.856;9.797;30
+Dürmentingen;48.117;9.533;26
+Dürnau;48.641;9.635;21
+Dürbheim;48.056;8.793;17
+Duttenberg;49.251;9.194;11
+Durchhausen;48.040;8.675;9
+Dürrenbüchig;49.021;8.648;6
+Dürnau;48.060;9.555;5
+#DE;Bavaria
+Durach;47.694;10.344;67
+Dürrwangen;49.108;10.385;27
+Dürrlauingen;48.467;10.429;17
+Duggendorf;49.117;11.917;16
+#DE;Hamburg
+Dulsberg;53.584;10.064;170
+Duvenstedt;53.708;10.104;60
+#DE;Lower Saxony
+Duingen;52.004;9.696;31
+Bergen an der Dumme;52.891;10.956;16
+Dünsen;52.927;8.642;12
+Dunum;53.597;7.647;11
+Duhnen;53.884;8.644;10
+Düdenbüttel;53.590;9.350;9
+#DE;Mecklenburg-Vorpommern
+Dummerstorf;54.015;12.228;27
+Ducherow;53.764;13.784;22
+Dümmer;53.576;11.205;14
+Düvier;54.015;13.069;6
+#DE;North Rhine-Westphalia
+Düsseldorf-Pempelfort;51.238;6.787;289
+Hilgen - Dünweg;51.102;7.152;50
+Dürboslar;50.905;6.255;7
+#DE;Rheinland-Pfalz
+Dudenhofen;49.319;8.389;57
+Düngenheim;50.261;7.165;14
+Dudeldorf;49.975;6.637;11
+Dunzweiler;49.416;7.305;9
+Dorn-Dürkheim;49.769;8.270;9
+Dümpelfeld;50.433;6.950;7
+Duchroth;49.783;7.733;6
+Duppach;50.267;6.567;3
+Dünfus;50.217;7.233;3
+#DE;Saxony
+Bad Düben;51.592;12.585;90
+Dürrröhrsdorf;51.034;13.997;48
+Groß Düben;51.567;14.567;13
+Dürrhennersdorf;51.049;14.604;12
+#DE;Saxony-Anhalt
+Bad Dürrenberg;51.295;12.066;115
+#DE;Schleswig-Holstein
+Alt Duvenstedt;54.359;9.644;19
+Duvensee;53.700;10.567;5
+Neu Duvenstedt;54.358;9.705;2
+Düchelsdorf;53.737;10.583;1
+Dunsum;54.731;8.425;1
+#DE;State of Berlin
+Düppel;52.429;13.239;51
+#DO;Hato Mayor Province
+Guayabo Dulce;18.650;-69.283;39
+#DO;Independencia
+Duvergé;18.378;-71.525;134
+#EG;
+Jam‘īyat Iskān aḑ Ḑubbāţ bi Akādīmīyat ash Shurţah;30.056;31.423;12
+#ES;Andalusia
+Hinojosa del Duque;38.501;-5.147;76
+Dúrcal;36.988;-3.566;69
+Villanueva del Duque;38.383;-5.000;17
+Dúdar;37.186;-3.483;3
+#ES;Castille and León
+Tudela de Duero;41.584;-4.581;63
+Dueñas;41.877;-4.547;31
+Duruelo de la Sierra;41.954;-2.931;14
+Villanueva de Duero;41.519;-4.867;11
+Berlanga de Duero;41.466;-2.861;11
+Langa de Duero;41.610;-3.401;9
+Hinojosa de Duero;40.987;-6.795;8
+Sardón de Duero;41.608;-4.434;7
+Villalba de Duero;41.682;-3.744;6
+Peñaranda de Duero;41.688;-3.479;6
+Pesquera de Duero;41.642;-4.156;5
+Pedrosa de Duero;41.713;-3.988;5
+Valbuena de Duero;41.643;-4.293;5
+Almaraz de Duero;41.475;-5.917;4
+Villafranca de Duero;41.433;-5.302;4
+Fresnillo de las Dueñas;41.647;-3.646;4
+Olivares de Duero;41.638;-4.365;3
+Higuera de las Dueñas;40.239;-4.604;3
+Molinos de Duero;41.886;-2.787;2
+Castrillo de Duero;41.575;-4.015;2
+Duruelo;41.236;-3.649;1
+Corrales de Duero;41.672;-4.048;1
+Curiel de Duero;41.643;-4.101;1
+Viana de Duero;41.534;-2.461;1
+Bocos de Duero;41.623;-4.070;1
+#ES;Castille-La Mancha
+Durón;40.625;-2.727;2
+Campillo de Dueñas;40.884;-1.685;1
+Anquela del Ducado;40.971;-2.131;1
+#ES;Catalonia
+La Seu d'Urgell;42.359;1.461;120
+Bellcaire d'Urgell;41.750;0.917;12
+Ivars d'Urgell;41.680;0.987;0
+Duesaigües;41.150;0.933;0
+#ES;Extremadura
+Herrera del Duque;39.168;-5.050;36
+#ES;Galicia
+Dumbría;43.008;-9.113;41
+#ET;Somali
+Duuban;6.680;46.066;150
+#FR;Auvergne-Rhône-Alpes
+Dunières;45.216;4.345;30
+Durtol;45.796;3.052;21
+Celles-sur-Durolle;45.858;3.635;20
+Saint-Rémy-sur-Durolle;45.888;3.593;18
+Durette;46.135;4.657;10
+Duingt;45.825;6.201;9
+Duerne;45.685;4.527;7
+#FR;Bourgogne-Franche-Comté
+Dung;47.503;6.752;6
+#FR;Centre-Val de Loire
+Dun-sur-Auron;46.885;2.573;38
+Châtillon-en-Dunois;48.116;1.186;7
+#FR;Grand Est
+Duttlenheim;48.526;7.566;25
+Duppigheim;48.529;7.594;16
+Dugny-sur-Meuse;49.110;5.386;13
+Durrenbach;48.897;7.768;11
+Durmenach;47.529;7.339;9
+Durrenentzen;48.093;7.502;9
+Dun-sur-Meuse;49.383;5.186;8
+Durningen;48.683;7.569;6
+Duntzenheim;48.712;7.536;6
+Durlinsdorf;47.486;7.240;5
+#FR;Hauts-de-France
+Bray-Dunes;51.078;2.517;47
+Duisans;50.306;2.687;14
+Dury;49.847;2.271;13
+Agnez-lès-Duisans;50.308;2.658;7
+#FR;New Aquitaine
+Duras;44.676;0.182;12
+Dun-le-Palestel;46.306;1.665;11
+Bussière-Dunoise;46.258;1.762;11
+Duhort-Bachen;43.724;-0.324;7
+Saint-Sulpice-le-Dunois;46.300;1.729;6
+Chenac-Saint-Seurin-d'Uzet;45.517;-0.817;6
+La Celle-Dunoise;46.309;1.771;6
+#FR;Normandy
+Duclair;49.484;0.876;42
+Ducey;48.618;-1.291;23
+Sainte-Marguerite-sur-Duclair;49.509;0.844;16
+#FR;Occitanie
+Dunes;44.088;0.770;9
+Duravel;44.516;1.079;9
+Durfort-Lacapelette;44.183;1.133;8
+Duran;43.668;0.566;7
+Durban-Corbières;42.996;2.817;7
+Durfort-et-Saint-Martin-de-Sossenac;43.990;3.955;7
+Durenque;44.110;2.617;6
+Dun;43.028;1.798;5
+#FR;Pays de la Loire
+Durtal;47.672;-0.234;34
+Duneau;48.069;0.519;9
+#FR;Provence-Alpes-Côte d'Azur
+Caumont-sur-Durance;43.894;4.947;45
+Saint-Paul-lès-Durance;43.685;5.708;8
+#FR;Île-de-France
+Dugny;48.954;2.417;107
+#GB;England
+Dursley;51.681;-2.353;150
+East Dulwich;51.454;-0.072;123
+Great Dunmow;51.872;0.363;77
+Dunholme;53.301;-0.465;56
+Duffield;52.986;-1.489;47
+Dunnington;53.950;-0.250;30
+Dunchurch;52.338;-1.291;24
+Little Dunmow;51.861;0.415;22
+Duxford;52.094;0.159;21
+Ryton on Dunsmore;52.367;-1.433;18
+Dunswell;53.801;-0.371;17
+Ducklington;51.768;-1.484;16
+Dunkeswell;50.863;-3.223;14
+North Duffield;53.826;-0.964;13
+Dulverton;51.040;-3.550;11
+Collingbourne Ducis;51.285;-1.653;10
+Dunston;53.153;-0.412;8
+Duddon;53.177;-2.731;7
+Dunford Bridge;53.518;-1.764;6
+Dudswell;51.777;-0.601;6
+Dumbleton;52.022;-1.976;6
+Dunham on the Hill;53.250;-2.793;5
+Dundry;51.399;-2.640;3
+Durrington;51.199;-1.772;0
+Durnford;51.133;-1.817;0
+Duloe;50.383;-4.483;0
+#GB;Northern Ireland
+Dundonald;54.592;-5.798;140
+Dungannon;54.503;-6.767;119
+Dungiven;54.933;-6.917;33
+Dunloy;55.011;-6.411;11
+Dundrum;54.258;-5.845;11
+#GB;Scotland
+Dunbar;56.001;-2.514;103
+Dunblane;56.188;-3.964;93
+Dunoon;55.950;-4.927;82
+Duntocher;55.924;-4.415;70
+Duns;55.777;-2.346;27
+Dundonald;55.579;-4.595;27
+Dunipace;56.027;-3.915;26
+Dufftown;57.446;-3.127;17
+Dunkeld;56.566;-3.586;13
+Dunlop;55.712;-4.536;12
+Dubford;57.206;-2.101;10
+Dunning;56.312;-3.586;9
+Dullatur;55.968;-4.011;7
+Dunbeg;56.445;-5.441;6
+#GB;Wales
+Dunvant;51.625;-4.035;44
+#GE;Mtskheta-Mtianeti
+Dusheti;42.086;44.695;74
+#GM;Lower River
+Dumbutu;13.350;-15.833;8
+#GT;Sacatepéquez
+San Miguel Dueñas;14.522;-90.799;84
+#HN;Choluteca Department
+Duyure;13.633;-86.817;35
+#HN;Comayagua Department
+El Agua Dulcita;14.700;-87.750;10
+#HN;Copán Department
+Dulce Nombre;14.848;-88.832;36
+#HN;Francisco Morazán Department
+El Durazno;14.137;-87.264;9
+#HR;Karlovac
+Duga Resa;45.446;15.499;54
+#HR;Koprivnica-Križevci
+Đurđevac;46.041;17.070;58
+#HR;Krapina-Zagorje
+Dubrovčan;46.052;15.800;7
+Dubrava Zabočka;46.023;15.948;6
+#HR;Lika-Senj
+Dubac-Varsan;44.615;14.816;0
+#HR;Međimurje
+Donja Dubrava;46.315;16.812;17
+Dunjkovec;46.390;16.374;9
+#HR;Sisak-Moslavina
+Hrvatska Dubica;45.191;16.800;8
+#HR;Split-Dalmatia
+Dugi Rat;43.446;16.640;33
+Dugopolje;43.581;16.603;32
+Duće;43.443;16.668;16
+#HR;Zagreb
+Dumovec;45.803;16.157;8
+#HR;Zagreb County
+Dugo Selo;45.806;16.244;111
+Dubrava;45.834;16.064;13
+Dubrava;45.838;16.538;12
+Dubravica;45.957;15.732;1
+#HR;Šibenik-Knin
+Dubrava;43.735;15.948;11
+Dubravice;43.853;15.939;5
+#HU;Baranya
+Dunaszekcső;46.087;18.759;22
+#HU;Bács-Kiskun
+Dunavecse;46.915;18.971;42
+Dunapataj;46.644;18.996;37
+Dusnok;46.391;18.963;33
+Dunaegyháza;46.838;18.954;14
+Dunaszentbenedek;46.593;18.894;10
+Dunatetétlen;46.757;19.095;5
+#HU;Győr-Moson-Sopron
+Dunakiliti;47.965;17.287;19
+Dunasziget;47.940;17.353;15
+#HU;Komárom-Esztergom
+Dunaalmás;47.729;18.322;15
+#HU;Pest County
+Dunavarsány;47.279;19.066;91
+Dunabogdány;47.791;19.041;32
+#HU;Tolna County
+Dunaföldvár;46.807;18.928;91
+Dunaszentgyörgy;46.529;18.818;26
+#ID;Bali
+Duda;-8.442;115.487;0
+Banjar Dukuh;-8.573;115.062;0
+Banjar Dujung Kaja;-8.401;115.289;0
+Banjar Dukuh;-8.282;115.552;0
+#ID;Central Java
+Dukuhtengah;-7.517;108.801;0
+Dukuhseti;-6.471;111.036;0
+Krajan Dukuhseti;-6.457;111.031;0
+Dukutalit;-6.709;111.137;0
+Dukoh;-6.649;111.474;0
+Dukuan;-6.692;111.544;0
+Dukuhsawah;-7.442;108.782;0
+Dukuhkopi;-7.014;108.838;0
+#ID;East Java
+Dungkek;-6.978;114.095;0
+Durenan;-8.120;111.799;0
+Dukuhgisikcemandi;-7.390;112.807;0
+Dukuh Tengah;-7.416;112.754;0
+Duren;-8.121;112.283;0
+Dukuh Lor;-7.163;111.660;0
+Duni;-7.070;112.468;0
+Dukuhmencek Lor;-8.169;113.649;0
+Durenan;-8.244;113.654;0
+Duklengkong;-8.075;113.799;0
+Dukuh;-8.109;111.976;0
+Duwe;-7.874;114.001;0
+Dukuhdukuhan;-6.868;111.716;0
+Dukoh;-6.821;111.824;0
+Dukuhsia;-8.195;113.618;0
+Dukuh Dua;-8.165;113.561;0
+Duwet;-8.095;111.734;0
+Dungkul;-8.127;111.843;0
+Dukuh;-8.093;111.850;0
+Duko;-7.036;113.547;0
+Duwaktenggi;-7.111;113.526;0
+Duko;-7.049;113.689;0
+Duk Timur;-6.893;113.287;0
+Duwakkandung;-6.992;113.386;0
+Duko;-6.919;113.622;0
+Duwakbuter;-6.909;113.685;0
+Durbugan;-6.904;113.706;0
+Dungkek Laok;-6.977;114.085;0
+Duko Tengah;-6.857;115.280;0
+#ID;East Nusa Tenggara
+Dulolong;-8.255;124.448;0
+Duang;-8.558;122.728;0
+Duku;-10.597;121.862;0
+Dualein;-8.271;123.461;0
+#ID;North Maluku
+Dufa-Dufa;-0.462;127.150;0
+#ID;North Sulawesi
+Dumoga;0.610;124.083;0
+#ID;Riau
+Duri;1.276;101.195;0
+Dumai Kota;1.678;101.444;0
+#ID;West Java
+Dukuhbadag;-7.026;108.756;0
+Dungusiku;-7.108;107.932;0
+Dusun Tengah Cihaurbeuti;-7.225;108.203;0
+Dusundesa;-7.405;108.285;0
+Dusun Desa Handapherang;-7.343;108.380;0
+Dusun Desa Sukadana;-7.262;108.432;0
+Dusun Desa Bunter;-7.290;108.466;0
+Dukuh Kaler;-7.027;108.578;0
+Dukuhmaja;-7.008;108.648;0
+Dukuhpicung;-7.044;108.628;0
+#ID;West Nusa Tenggara
+Dumandesa;-8.564;116.149;0
+#ID;West Papua
+Dulanpokpok;-2.927;132.272;0
+#IE;Connacht
+Dunmore;53.617;-8.733;6
+#IE;Leinster
+South Dublin;53.290;-6.342;3011
+Dundrum;53.291;-6.257;122
+Dunboyne;53.419;-6.474;73
+Duleek;53.657;-6.419;42
+Dunshaughlin;53.513;-6.540;40
+Dunleer;53.835;-6.396;18
+Dunlavin;53.056;-6.704;8
+Durrow;52.844;-7.393;8
+#IE;Munster
+Dungarvan;52.088;-7.625;76
+Dunmore East;52.151;-6.999;18
+Dunmanway;51.717;-9.117;17
+#IE;Ulster
+Dunlewy;55.017;-8.100;34
+Dungloe;54.951;-8.359;12
+#IL;Northern District
+Ed Dumeidā;32.815;35.227;5
+#IN;Arunachal Pradesh
+Taipi Duidam;27.291;96.044;72
+#IN;Assam
+Durga Nagar Part-V;24.881;92.882;91
+Dudpatil I;24.911;92.790;51
+#IN;Bihar
+Talkhapur Dumra;26.561;85.507;80
+Dumari urf Damodarpur Shahjahan;26.105;85.358;63
+#IN;Chhattisgarh
+Durena;22.382;82.586;59
+#IN;Dadra and Nagar Haveli and Daman and Diu
+Dunetha;20.429;72.851;125
+#IN;Gujarat
+Dungarpur;21.288;71.756;61
+Dungarpur;21.445;70.494;50
+#IN;Jharkhand
+Dumarkunda;23.715;86.794;114
+Dumra;23.796;86.214;68
+#IN;Madhya Pradesh
+Dumar Kachhar;23.169;82.111;95
+#IN;Maharashtra
+Dudhani;17.358;76.367;127
+#IN;Odisha
+Dungamal;19.680;85.182;63
+#IN;Punjab
+Dug;31.786;74.574;13
+#IN;Tamil Nadu
+Dūsi;12.776;79.679;56
+#IN;Telangana
+Dundigal;17.608;78.415;135
+#IN;Uttar Pradesh
+Dūdhi;24.214;83.241;127
+Dubai;27.084;82.932;21
+Dunāi;27.892;77.952;20
+Dubai;26.312;80.752;20
+Dubai;27.084;81.751;11
+#IN;Uttarakhand
+Dugadda;29.807;78.611;28
+#IQ;Sulaymaniyah
+Dukan;35.929;44.963;0
+#IR;Chaharmahal and Bakhtiari
+Shahrak-e Dūrak;31.790;50.729;7
+#IR;East Azerbaijan
+Dūzdūzān;37.950;47.120;36
+Dūsh;37.388;46.137;10
+Dūzāl;38.860;46.229;5
+#IR;Fars
+Dūdej;29.743;52.694;28
+Dūst-e Īrān;29.785;51.784;24
+Dūzeh;28.701;52.961;13
+#IR;Hormozgan
+Dūlāb;26.678;55.461;15
+Dūrbīnī;26.739;55.661;6
+#IR;Lorestan Province
+Sarāb-e Dūreh;33.564;48.022;17
+Dūzān;33.341;49.811;10
+#IR;Māzandarān
+Dūnchāl;36.684;52.862;14
+Dūlmarz;36.746;53.191;8
+#IR;Sistan and Baluchestan
+Dūst Moḩammad Khān;31.145;61.792;66
+#IT;Campania
+Durazzano;41.063;14.449;18
+Dugenta;41.135;14.454;12
+#IT;Emilia-Romagna
+Santa Maria in Duno;44.629;11.398;7
+#IT;Friuli Venezia Giulia
+Duino;45.773;13.604;14
+#IT;Lombardy
+Duomo;45.463;9.187;168
+Dubino;46.167;9.430;34
+Duomo;45.532;10.021;11
+Fabbrica Durini;45.751;9.196;9
+Dumenza;46.021;8.787;9
+Duno;45.914;8.738;1
+#IT;Molise
+Duronia;41.658;14.460;3
+#IT;Piedmont
+Pinasca-Dubbione;44.943;7.229;21
+Dusino;44.926;7.972;4
+#IT;Sardinia
+Dualchi;40.229;8.897;7
+#IT;Veneto
+Dueville;45.636;11.551;126
+Due Carrare;45.292;11.824;28
+#JM;Trelawny Parish
+Duncans;18.468;-77.536;52
+#KE;Nakuru County
+Dundori;-0.252;36.236;54
+#KY;
+Dusty Place;19.379;-81.395;39
+#LT;Utena
+Dūkštas;55.522;26.321;9
+Dusetos;55.746;25.846;8
+#LV;South Kurzeme Municipality
+Durbe;56.589;21.370;5
+#LV;Talsu novads
+Dundaga;57.505;22.350;17
+#MD;Strășeni
+Dumbrava;47.045;28.741;33
+#ME;Opština Nikšić
+Dučice;42.715;19.123;6
+#MK;Resen
+Dolno Dupeni;40.876;21.120;6
+#MM;Yangon
+Du-San Pya;17.038;96.140;22
+#MN;Central Aimak
+Dund-Urt;48.038;105.922;0
+#MN;Hentiy
+Dundbürd;47.946;111.498;0
+#MN;Hovd
+Duut;47.517;91.633;0
+#MU;Moka
+Dubreuil;-20.301;57.599;27
+#MX;Baja California
+Ejido Durango;32.248;-115.252;16
+#MX;Chiapas
+San Andrés Duraznal;17.132;-92.804;30
+Manuel Ávila Camacho (Ponte Duro);15.810;-93.589;18
+Durango;16.138;-93.873;7
+#MX;Durango
+El Durazno;25.469;-106.929;10
+#MX;Guanajuato
+Duarte;21.087;-101.524;63
+San Francisco de Durán;21.004;-101.621;23
+Los Dulces Nombres;20.648;-100.965;13
+San José de Durán (Los Troncoso);21.063;-101.674;12
+#MX;Guerrero
+El Durazno;17.528;-99.291;12
+Durazno del Rosario;17.756;-100.124;5
+#MX;Hidalgo
+El Durazno;20.532;-99.220;8
+El Durazno;20.134;-98.859;7
+Durango Daboxtha;20.544;-99.068;6
+Los Duraznos;21.072;-99.135;5
+Durango;20.895;-99.231;5
+#MX;Jalisco
+Cofradía de Duendes;20.233;-104.005;5
+#MX;Michoacán
+El Durazno;19.653;-101.171;15
+La Mintzita (Piedra Dura);19.652;-101.278;10
+#MX;México
+El Durazno de Cuauhtémoc;19.915;-99.606;10
+El Durazno;19.194;-100.204;8
+#MX;Nuevo León
+Dulces Nombres;25.728;-100.086;6
+#MX;Oaxaca
+El Duraznillo;18.112;-96.984;5
+Duraznal;17.067;-96.966;5
+El Duraznal;17.031;-96.168;5
+#MX;Puebla
+Agua Dulce;18.619;-98.511;9
+Duraznotla;20.262;-97.977;6
+#MX;San Luis Potosí
+Dulce Grande;23.002;-102.174;60
+La Dulcita;22.877;-101.975;9
+#MX;Sonora
+Pozo Dulce;26.845;-109.753;13
+#MX;Veracruz
+Agua Dulce;20.363;-97.293;59
+Cerro Dulce;20.846;-97.613;8
+Duraznal;19.658;-96.992;5
+Palo Dulce;17.436;-95.080;5
+#MY;Negeri Sembilan
+Taman Dusun Setia;2.714;101.964;22
+Kampung Simpang Durian;3.101;102.222;13
+#MY;Perak
+Sungai Durian;4.317;101.050;23
+#NC;South Province
+Ducos;-22.241;166.423;21
+Zone industriel Ducos;-22.239;166.447;12
+#NE;Zinder Region
+Dungas;13.062;9.343;134
+#NG;Kaduna State
+Dutsen Wai;10.850;8.199;221
+#NG;Katsina State
+Dutsin-Ma;12.454;7.497;126
+Dutsi;12.829;8.140;0
+#NG;Niger State
+Duku;11.236;4.907;80
+#NL;Flevoland
+Almere Duin;52.342;5.141;29
+#NL;North Brabant
+Den Dungen;51.665;5.372;34
+Dussen;51.731;4.963;25
+Duizel;51.368;5.297;15
+#NL;North Holland
+Duivendrecht;52.329;4.940;57
+Duin en Bosch;52.559;4.648;12
+#NL;South Holland
+Duindorp;52.091;4.260;59
+Duinzigt;52.105;4.325;25
+#NL;Utrecht
+Bosch en Duin;52.117;5.242;17
+#NZ;Otago
+South Dunedin;-45.888;170.490;25
+#PA;Colón
+Río Duque;9.261;-79.679;14
+#PA;Ngöbe-Buglé Comarca
+Salto Dupí;8.350;-81.888;0
+#PE;Amazonas
+Duraznopampa;-6.593;-77.808;2
+#PH;Bicol Region
+Pio Duran;13.029;123.445;132
+Dugcal;13.624;123.161;40
+Dugongan;14.102;122.907;21
+#PH;Cagayan Valley
+Dumabato;16.317;121.700;26
+#PH;Central Luzon
+Dumarais;15.435;120.692;36
+#PH;Central Visayas
+Dumanjog;10.057;123.436;36
+Tubod-dugoan;10.044;123.499;31
+Duero;9.709;124.406;0
+#PH;Cordillera
+Ducligan;16.911;121.117;8
+Ducligan;17.439;120.803;5
+#PH;Davao Region
+Dumlan;7.428;125.882;27
+#PH;Eastern Visayas
+Dulag;10.953;125.032;102
+#PH;Ilocos
+Dumpay;15.883;120.389;54
+Dulig;16.002;120.169;26
+Dumalneg;18.525;120.809;0
+#PH;Mimaropa
+Dulangan;13.305;121.113;40
+Dulangan;13.469;120.980;27
+Dumaran;10.525;119.767;0
+#PH;Northern Mindanao
+Dumalaguing;8.347;125.055;24
+#PH;Soccsksargen
+Dunguan;6.950;124.861;48
+Dukay;6.667;124.557;25
+Dualing;7.152;124.568;23
+Dumaguil;6.620;124.653;22
+#PH;Western Visayas
+Dumangas;10.825;122.713;90
+Dulao;10.542;122.938;74
+Dulangan;11.456;122.956;53
+Dueñas;11.067;122.615;37
+Dumarao;11.265;122.689;32
+Dungon;11.720;122.316;32
+Duran;11.262;122.592;31
+Dumalag;11.308;122.624;30
+#PH;Zamboanga Peninsula
+Dumingag;8.169;123.351;65
+Dumalinao;7.819;123.369;40
+Dulian;7.121;122.179;27
+#PK;Azad Kashmir
+Garhi Dupatta;34.226;73.615;79
+#PK;Balochistan
+Duki;30.153;68.573;64
+#PK;Punjab
+Dunga Bunga;29.750;73.243;259
+#PL;Greater Poland
+Duszniki;52.447;16.406;21
+#PL;Lesser Poland
+Biały Dunajec;49.374;20.009;42
+Czarny Dunajec;49.437;19.852;36
+Krościenko nad Dunajcem;49.441;20.426;35
+Przeginia Duchowna;50.021;19.654;10
+Gródek Nad Dunajcem;49.747;20.732;9
+#PL;Lower Silesia
+Duszniki-Zdrój;50.403;16.391;49
+#PL;Lublin
+Niedrzwica Duża;51.115;22.389;39
+Dubienka;51.049;23.893;10
+Trzydnik Duży;50.849;22.134;4
+#PL;Mazovia
+Duczki;52.363;21.290;25
+Maszewo Duże;52.580;19.629;13
+Brudzeń Duży;52.669;19.504;9
+Nowy Duninów;52.583;19.480;9
+Duchnice;52.202;20.799;9
+Podlesie Duże;51.629;21.154;7
+Belsk Duży;51.826;20.808;0
+#PL;Podlasie
+Dobrzyniewo Duże;53.200;23.011;12
+#PL;Silesia
+Siedlec Duży;50.630;19.132;9
+#PL;Subcarpathia
+Dukla;49.556;21.683;21
+Łęki Dukielskie;49.600;21.677;16
+Dubiecko;49.826;22.391;12
+Przedmieście Dubieckie;49.837;22.372;11
+#PL;Warmia-Masuria
+Dubeninki;54.289;22.559;10
+#PL;Łódź Voivodeship
+Gałków Duży;51.736;19.725;9
+#PR;Naguabo
+Duque;18.237;-65.742;15
+#PS;West Bank
+Dūrā al Qar‘;31.959;35.227;29
+Dūmā;32.056;35.367;22
+Bayt Duqqū;31.859;35.131;16
+‘Ayn ad Duyūk al Fawqā;31.887;35.427;8
+#QA;Al-Shahaniya
+Dukhān;25.425;50.782;72
+#RO;Arad County
+Dud;46.299;21.858;5
+#RO;Arges
+Dumbrăvești;44.962;24.691;5
+#RO;Bacău County
+Dumbrava;46.310;26.891;13
+Dumbrava;46.418;27.352;6
+#RO;Bihor County
+Dușești;46.837;22.179;6
+Dumbrava;46.786;22.070;6
+#RO;Bistrița-Năsăud County
+Dumitra;47.217;24.483;45
+Dumbrăveni;47.284;23.989;9
+Dumbrăvița;47.258;24.185;8
+Dumitrița;47.071;24.626;7
+#RO;Botoșani County
+Durneşti;47.767;27.100;41
+Dumeni;48.007;26.543;18
+Dumbrăvița;48.019;26.427;16
+#RO;Brașov County
+Dumbrăviţa;45.767;25.433;44
+#RO;Brăila County
+Dudeşti;44.887;27.435;41
+Dudescu;44.951;27.433;9
+#RO;Buzău County
+Izvoru Dulce;45.342;26.777;11
+Izvoru Dulce;45.112;26.632;9
+Dulbanu;44.906;26.597;5
+#RO;Constanța County
+Dunăreni;44.205;27.791;16
+Dulcești;43.905;28.548;13
+Dunărea;44.438;28.118;8
+Dumbrăveni;43.933;27.983;6
+#RO;Gorj County
+Dumbrăveni;45.150;23.514;7
+#RO;Iași County
+Dumeşti;47.183;27.350;47
+Schitu-Duca;47.033;27.767;43
+Dumbrăvița;47.255;26.842;23
+Dumbrava;47.076;27.552;12
+Dumbrava;47.354;26.716;7
+Dumitreștii Gălății;47.012;27.776;6
+#RO;Ilfov
+Dudu;44.456;25.991;8
+Dumitrana;44.323;25.999;7
+#RO;Maramureş
+Dumbrăviţa;47.600;23.650;44
+#RO;Mehedinți County
+Dumbrava de Sus;44.517;23.117;19
+Dubova;44.617;22.267;11
+Dudașu;44.653;22.697;10
+Dudașu Schelei;44.641;22.597;6
+#RO;Mureș County
+Dumbrava;46.942;24.805;8
+Dumitreni;46.401;24.759;6
+#RO;Neamț County
+Dumbrava Roşie;46.883;26.433;71
+Dulceşti;46.967;26.767;49
+Dumbrava;47.216;26.463;11
+#RO;Olt
+Dumitrești;44.684;24.316;10
+#RO;Prahova
+Dumbrava;44.883;26.183;44
+Dumbrăveşti;45.083;26.000;37
+Valea Dulce;45.114;26.208;11
+#RO;Satu Mare County
+Dumbrava;47.844;23.081;10
+#RO;Sibiu County
+Dumbrăveni;46.233;24.567;82
+#RO;Suceava
+Dumbrăveni;47.650;26.417;81
+Dumbrăvița;47.398;26.346;10
+#RO;Teleorman County
+Dudu;43.979;24.678;11
+Dulceanca;44.090;25.108;7
+#RO;Timiș County
+Dudeştii Vechi;46.050;20.483;57
+Dumbrava;45.817;22.117;28
+Dumbrăviţa;45.797;21.242;26
+Dudeștii Noi;45.840;21.102;23
+#RO;Tulcea County
+Dunavățu de Jos;44.991;29.220;7
+#RO;Vaslui County
+Duda;46.749;28.042;50
+Dumeşti;46.850;27.283;36
+#RO;Vrancea
+Dumbrăveni;45.533;27.117;42
+Dumitrești;45.552;26.927;8
+Dumbrava;45.910;27.113;5
+#RS;Central Serbia
+Dublje;44.801;19.509;36
+Duboka;44.523;21.760;18
+Donja Dubona;44.521;20.727;10
+#RS;Vojvodina
+Banatska Dubica;45.271;20.828;6
+#RU;Bashkortostan Republic
+Duvan;55.695;57.902;37
+#RU;Bryansk Oblast
+Dubrovka;53.692;33.505;84
+#RU;Chechnya
+Duba-Yurt;43.035;45.730;58
+#RU;Dagestan
+Dubki;43.021;46.837;56
+#RU;Ivanovo Oblast
+Dulyapino;57.258;40.815;15
+#RU;Kaluga Oblast
+Duminichi;53.934;35.110;78
+Dugna;54.408;36.852;8
+#RU;Kirov Oblast
+Dubrovka;59.229;51.156;19
+#RU;Krasnoyarsk Krai
+Dubinino;55.619;89.091;118
+#RU;Leningradskaya Oblast'
+Dubrovka;59.845;30.934;78
+#RU;Magadan Oblast
+Dukat;62.569;155.352;12
+#RU;Mordoviya Republic
+Dubënki;54.447;46.306;0
+#RU;Moscow Oblast
+Dubrovitsy;55.440;37.487;50
+Malaya Dubna;55.878;38.954;20
+#RU;Novosibirsk Oblast
+Dubrovino;55.472;83.291;14
+#RU;Orenburg Oblast
+Dubenskiy;51.455;56.634;6
+#RU;Penza Oblast
+Dubrovki;53.827;43.317;6
+#RU;Primorye
+Dunay;42.879;132.335;70
+#RU;Pskov Oblast
+Dubrovka;56.391;28.639;0
+#RU;Rostov
+Dubovskoye;47.410;42.766;80
+#RU;Samara Oblast
+Petrova Dubrava;53.300;50.367;67
+Petra-Dubrava;53.296;50.366;67
+Dubovyy Umyot;52.976;50.286;31
+#RU;Saratov Oblast
+Dukhovnitskoye;52.479;48.209;59
+#RU;Smolensk Oblast
+Dukhovshchina;55.192;32.411;45
+#RU;Sverdlovsk Oblast
+Verkhneye Dubrovo;56.757;61.053;46
+#RU;Tula Oblast
+Dubovka;53.952;38.063;89
+Dubna;54.154;36.961;60
+#RU;Yaroslavl Oblast
+Dubki;57.528;39.738;34
+#RU;Zabaykalskiy (Transbaikal) Kray
+Dul’durga;50.674;113.589;64
+#SA;Al-Qassim Region
+Dukhnah;25.356;43.623;64
+#SE;Jämtland
+Duved;63.400;12.867;6
+#SI;Municipality of Duplek
+Zgornji Duplek;46.514;15.721;18
+Spodnji Duplek;46.504;15.745;17
+#SI;Municipality of Naklo
+Zgornje Duplje;46.307;14.291;5
+Spodnje Duplje;46.300;14.300;5
+#SI;Municipality of Sežana
+Dutovlje;45.758;13.832;7
+#SK;Banská Bystrica Region
+Dudince;48.171;18.888;14
+Mýto pod Ďumbierom;48.852;19.632;5
+#SK;Bratislava Region
+Dunajská Lužná;48.083;17.261;80
+Ivanka pri Dunaji;48.187;17.255;72
+Dedinka pri Dunaji;48.182;17.352;33
+Dubová;48.367;17.340;12
+Kostolná pri Dunaji;48.185;17.436;9
+#SK;Nitra Region
+Dulovce;47.869;18.273;16
+Kravany nad Dunajom;47.763;18.483;7
+#SK;Trenčín Region
+Nová Dubnica;48.935;18.146;104
+Dubodiel;48.761;18.111;10
+Dulov;49.039;18.257;9
+#SK;Trnava Region
+Krížovany nad Dudváhom;48.333;17.667;18
+Dubovany;48.528;17.733;11
+Horné Dubové;48.519;17.564;8
+Dunajský Klátov;48.033;17.696;7
+Dubovce;48.774;17.245;6
+#SK;Žilina Region
+Dunajov;49.362;18.821;9
+#SL;Western Area
+Dublin;8.137;-13.193;8
+#SO;Middle Juba
+Dujuuma;1.253;42.574;24
+#SY;Rif-dimashq
+Aḑ Ḑumayr;33.644;36.694;0
+#SY;Tartus
+Ad Duraykīsh;34.895;36.143;119
+Duwayr Raslān;34.949;36.182;0
+#TJ;Khatlon Province
+Dŭstí;37.348;68.664;87
+#TM;Ahal
+Duşak;37.195;60.025;84
+#TM;Balkan
+Duzlydepe;38.302;56.745;8
+Durdyhan;38.383;56.738;6
+#TR;Adıyaman Province
+Durak;37.524;38.200;7
+#TR;Ankara
+Dumlupınar;40.123;32.943;45
+#TR;Antalya
+Duacı;36.974;30.652;28
+Dumanlar;37.008;30.903;9
+Düdenköy;36.678;29.912;6
+#TR;Artvin
+Düzköy;41.377;41.611;7
+#TR;Balıkesir
+Durabeyler;39.669;28.609;8
+Durak;39.707;28.272;0
+Düvertepe;39.237;28.440;0
+#TR;Burdur
+Düğer;37.581;30.027;5
+#TR;Diyarbakır Province
+Düzlük;38.200;40.238;6
+#TR;Düzce
+Düzköy;40.923;31.151;8
+Duraklar;40.789;31.122;6
+#TR;Erzincan
+Dutluca;39.136;38.607;0
+#TR;Erzurum
+Düzyurt;39.670;41.380;11
+Dumlu;40.059;41.357;0
+#TR;Gaziantep
+Duraklı;37.253;37.746;9
+#TR;Hatay
+Dursunlu;36.167;36.158;51
+#TR;Istanbul
+Durusu;41.301;28.677;28
+#TR;Kilis
+Duruca;36.756;37.030;6
+#TR;Kütahya
+Dumlupınar;38.854;29.977;32
+#TR;Mardin
+Duruca;37.093;41.310;38
+Düztaş;37.480;40.006;9
+Düzoba;37.392;41.272;8
+Dugurk;37.226;40.431;5
+Dumanlı;37.330;40.157;5
+#TR;Muğla
+Düğrek;37.206;28.410;60
+#TR;Osmaniye
+Düziçi;37.242;36.455;0
+#TR;Siirt
+Durankaya;37.985;42.180;5
+#TR;Sinop
+Durağan;41.416;35.054;116
+#TR;Trabzon
+Düzköy;40.875;39.415;81
+#TR;Zonguldak Province
+Dursunlar;41.387;32.211;8
+#TR;İzmir Province
+Düzce;38.242;26.816;13
+#TR;Şırnak
+Düzova;37.354;42.088;16
+Duruköy;37.222;41.917;10
+Dumanlı;37.369;41.690;8
+#TZ;Mbeya
+Dunda;-8.117;34.250;141
+#UA;Chernivtsi
+Dubivtsi;48.354;25.714;12
+Dumeny;48.222;26.501;12
+Dubove;48.270;25.825;8
+#UA;Crimea
+Dubky;44.936;34.024;23
+Dubrovskoye;45.391;34.124;7
+#UA;Dnipropetrovsk
+Dubovyky;48.243;36.218;0
+#UA;Donetsk
+Durna Balka;48.000;37.749;104
+#UA;Ivano-Frankivsk
+Duba;48.847;24.156;12
+Dubivtsi;49.084;24.777;0
+#UA;Kherson
+Dudchany;47.186;33.764;21
+#UA;Khmelnytskyi
+Dunayivtsi;49.021;26.841;24
+#UA;Kyiv Oblast
+Dudarkiv;50.445;30.949;31
+#UA;Luhansk
+Nyzhnia Duvanka;49.586;38.172;24
+#UA;Lviv
+Dubliany;49.904;24.086;98
+Duliby;49.232;23.819;35
+Dubliany;49.503;23.399;21
+Dunaiv;49.618;24.824;7
+#UA;Odesa
+Dubynove;48.134;30.287;12
+#UA;Poltava
+Dublyanshchyna;49.604;34.611;18
+Dubyna;49.349;34.389;7
+#UA;Rivne Oblast
+Dubrovytsya;51.571;26.564;93
+#UA;Sumy
+Duboviazivka;51.138;33.369;0
+#UA;Volyn
+Dubove;51.264;24.685;0
+Dubechne;51.556;24.378;0
+#UA;Zakarpattia
+Dubove;48.175;23.887;99
+Dulovo;48.144;23.587;24
+Dubrynychi;48.802;22.493;22
+Dusyno;48.511;23.104;17
+Dubrivka;48.303;23.087;11
+Nyzhnii Dubovets;48.158;23.900;11
+Dunkovytsia;48.320;22.913;8
+Dubrivka;48.497;22.503;8
+Vyshnii Dubovets;48.178;23.898;7
+Dubyno;48.536;22.791;7
+#UA;Zaporizhzhia
+Dunaivka;46.573;35.422;6
+#UA;Zhytomyr Oblast
+Dubrivka;50.344;27.409;0
+#US;Alabama
+Dunnavant;33.493;-86.544;10
+#US;Alaska
+Dutch Harbor;53.890;-166.542;44
+#US;Arizona
+Dudleyville;32.919;-110.729;10
+Duncan;32.721;-109.105;8
+#US;Arkansas
+Dumas;33.887;-91.492;43
+#US;California
+Bermuda Dunes;33.743;-116.289;73
+Durham;39.646;-121.800;55
+Agua Dulce;34.496;-118.326;33
+Dunsmuir;41.208;-122.272;16
+Dunnigan;38.885;-121.970;14
+Dustin Acres;35.219;-119.391;7
+Ducor;35.892;-119.047;6
+#US;Colorado
+Downieville-Lawson-Dumont;39.765;-105.618;6
+#US;Connecticut
+Durham;41.482;-72.681;29
+#US;District of Columbia
+Dupont Circle;38.911;-77.043;232
+#US;Florida
+Dundee;28.023;-81.619;41
+Dunnellon;29.049;-82.461;18
+Duck Key;24.771;-80.912;6
+#US;Georgia
+East Dublin;32.548;-82.872;24
+Dudley;32.542;-83.070;6
+#US;Idaho
+Dubois;44.176;-112.231;6
+#US;Illinois
+West Dundee;42.098;-88.283;74
+Du Quoin;38.011;-89.236;59
+Dupo;38.516;-90.210;39
+East Dundee;42.099;-88.271;32
+East Dubuque;42.492;-90.643;17
+Dunlap;40.862;-89.679;14
+Durand;42.436;-89.332;14
+#US;Indiana
+Dunlap;41.638;-85.922;62
+Dunkirk;40.756;-86.394;26
+Dunkirk;40.375;-85.209;23
+Ogden Dunes;41.623;-87.192;11
+Dugger;39.070;-87.261;9
+Dublin;39.812;-85.209;8
+#US;Iowa
+Durant;41.600;-90.911;18
+Dunlap;41.854;-95.601;10
+Dunkerton;42.570;-92.160;8
+Dumont;42.752;-92.975;6
+#US;Louisiana
+Duson;30.236;-92.185;18
+Dulac;29.389;-90.714;15
+Dubach;32.699;-92.657;10
+#US;Maryland
+Dunkirk Town Center;38.720;-76.659;25
+Dunkirk;38.722;-76.661;25
+Dunbar-Broadway;39.296;-76.595;7
+#US;Massachusetts
+Dudley;42.045;-71.930;112
+South Duxbury;42.023;-70.683;34
+Dunstable;42.675;-71.483;29
+#US;Michigan
+Dundee;41.957;-83.660;40
+Durand;42.912;-83.985;33
+#US;Minnesota
+Dundas;44.429;-93.202;15
+#US;Mississippi
+Durant;33.075;-89.855;25
+Duck Hill;33.633;-89.711;12
+#US;Missouri
+Duquesne;37.077;-94.459;17
+Duenweg;37.084;-94.414;13
+#US;New Hampshire
+Durham;43.134;-70.926;103
+New Durham;43.437;-71.172;24
+Dublin;42.908;-72.063;16
+#US;New Jersey
+Dunellen;40.589;-74.472;74
+#US;New Mexico
+Dulce;36.934;-106.999;27
+El Duende;36.074;-106.120;7
+#US;New York
+Dunkirk;42.480;-79.334;121
+Spuyten Duyvil;40.881;-73.917;110
+Durham;42.400;-74.172;27
+Dundee;42.523;-76.977;17
+Durhamville;43.121;-75.671;6
+#US;North Carolina
+Dunn;35.306;-78.609;97
+#US;North Dakota
+Dunseith;48.813;-100.061;8
+#US;Ohio
+Dunlap;39.292;-84.618;17
+Duncan Falls;39.872;-81.909;9
+Dunkirk;40.789;-83.643;9
+#US;Oregon
+Dundee;45.278;-123.011;32
+Durham;45.402;-122.753;19
+Dunes City;43.883;-124.115;13
+Dufur;45.453;-121.131;6
+#US;Pennsylvania
+Dunmore;41.420;-75.632;134
+DuBois;41.119;-78.760;76
+Duquesne;40.381;-79.860;55
+Duryea;41.344;-75.739;49
+Dupont;41.325;-75.745;27
+Dublin;40.372;-75.202;22
+Duncannon;40.398;-77.023;15
+Dunnstown;41.146;-77.421;14
+Duboistown;41.223;-77.037;12
+Duncansville;40.423;-78.434;12
+Dunbar;39.978;-79.614;10
+Dushore;41.524;-76.401;6
+#US;South Carolina
+Dunean;34.825;-82.419;37
+Duncan;34.938;-82.145;33
+Due West;34.333;-82.388;12
+#US;South Dakota
+Dakota Dunes;42.487;-96.486;25
+Dupree;45.047;-101.601;5
+#US;Tennessee
+Dunlap;35.371;-85.391;51
+#US;Texas
+Dublin;32.085;-98.342;37
+Agua Dulce;31.655;-106.139;30
+Lake Dunlap;29.676;-98.072;19
+Agua Dulce;27.782;-97.909;8
+#US;Utah
+Duchesne;40.163;-110.403;19
+Dugway;40.221;-112.744;8
+Fort Duchesne;40.288;-109.855;7
+#US;Virginia
+Dunn Loring;38.893;-77.222;88
+Dumbarton;37.604;-77.491;79
+Dumfries;38.568;-77.328;52
+Dulles Town Center;39.032;-77.416;46
+Dublin;37.106;-80.685;27
+#US;Washington
+DuPont;47.097;-122.631;94
+Duvall;47.742;-121.986;77
+#US;West Virginia
+Dunbar;38.361;-81.737;77
+#US;Wisconsin
+Durand;44.626;-91.966;18
+#US;Wyoming
+Dubois;43.534;-109.630;10
+#VN;An Giang
+Dương Đông;10.217;103.959;150
+#VN;Can Tho City
+Cù Lao Dung;9.593;106.206;0
+#VN;Da Nang City
+Duy Xuyên;15.829;108.260;0
+#VN;Dong Nai
+Đức Phong;11.813;107.244;0
+#VN;Hai Phong
+An Dương;20.864;106.613;0
+#VN;Hanoi
+Đường Lâm;21.153;105.471;83
+#VN;Hà Tĩnh Province
+Đức Thọ;18.540;105.583;117
+#VN;Lai Châu Province
+Tam Đường;22.318;103.626;0
+#VN;Lam Dong
+Lạc Dương;12.004;108.419;0
+#VN;Thai Nguyen
+Đu;21.738;105.704;0
+#VN;Tuyen Quang
+Sơn Dương;21.697;105.399;0
+#XK;Pec
+Dubova (Driloni);42.712;20.370;10
+#YE;Al Hudaydah
+Ad Durayhimī;14.637;43.055;0
+#ZA;Eastern Cape
+Dutywa;-32.096;28.305;133
+Ducats;-32.928;27.904;42
+#ZA;Mpumalanga
+Dullstroom;-25.417;30.106;63
+Dundonald;-26.247;30.818;48
+Dumfries A;-24.771;31.322;20
+Dumfries B;-24.766;31.295;18
+Dumfries C;-24.747;31.308;8
+
+dubae;Dubai;AE
+dubaj;Dubai;AE
+dubay;Dubai;AE
+du bai;Dubai;AE
+duba i;Dubai;AE
+dube;Dubai;AE
+dubi;Dubai;AE
+dunaj;Vienna;AT
+duke de kashijas;Duque de Caxias;BR
+duke de kasijasas;Duque de Caxias;BR
+duki di kashias;Duque de Caxias;BR
+duki di kasias;Duque de Caxias;BR
+duki ci ka cheiy s;Duque de Caxias;BR
+dukijikasiaseu;Duque de Caxias;BR
+dukuye de kaksa iyasa;Duque de Caxias;BR
+duo la du si;Dourados;BR
+duo lun duo;Toronto;CA
+dual;Douala;CM
+du a la;Douala;CM
+du xa la;Douala;CM
+du ala;Douala;CM
+duwala;Douala;CM
+duyala;Douala;CM
+dung oi;Zhongwei;CN
+duong chau;Yangzhou;CN
+duong tuyen;Yangquan;CN
+duy phuong;Weifang;CN
+duong giang;Yangjiang;CN
+dun in;Dongying;CN
+dungjing;Dongying;CN
+dunuin;Dongying;CN
+dung ing si;Dongying;CN
+duntai;Dongtai;CN
+dunshehn;Dongsheng;CN
+dunshen;Dongsheng;CN
+dunkhai;Donghai;CN
+dunguan;Dongguan;CN
+dung gwan si;Dongguan;CN
+du ciu;Chuzhou;CN
+dunfan;Basuo;CN
+dunkheh;Donghe;CN
+duesseldoerp;Düsseldorf;DE
+duesseldorf;Düsseldorf;DE
+duessldorf;Düsseldorf;DE
+duseldorfo;Düsseldorf;DE
+dusseldoerp;Düsseldorf;DE
+dusseldorpium;Düsseldorf;DE
+dusseldorp;Düsseldorf;DE
+dussldorf;Düsseldorf;DE
+du sai er duo fu;Düsseldorf;DE
+dus se ld xrf;Düsseldorf;DE
+duseladarapha;Düsseldorf;DE
+duisboerj;Duisburg;DE
+duisborg;Duisburg;DE
+duisbourg;Duisburg;DE
+duisburch;Duisburg;DE
+duisborj;Duisburg;DE
+duizburg;Duisburg;DE
+dujsburg;Duisburg;DE
+duusboerg;Duisburg;DE
+duusborg;Duisburg;DE
+duysburg;Duisburg;DE
+du sburk;Duisburg;DE
+du yi si bao;Duisburg;DE
+du isaburga;Duisburg;DE
+dueoerpm;Dortmund;DE
+duorpm;Dortmund;DE
+duo te meng de;Dortmund;DE
+duran;Eloy Alfaro;EC
+dumiat;Damietta;EG
+dumjat;Damietta;EG
+dumqat;Damietta;EG
+dumujat;Damietta;EG
+dumyat;Damietta;EG
+du mu ya te;Damietta;EG
+dun eideann;Edinburgh;GB
+dumaj;Dumai;ID
+dueblin;Dublin;IE
+dulenn;Dublin;IE
+dulyn;Dublin;IE
+dublin poludniowy;South Dublin;IE
+dublin po udniowy;South Dublin;IE
+dublin south;South Dublin;IE
+dublin sud;South Dublin;IE
+du er jia bu er;Durgapur;IN
+duleugapuleu;Durgapur;IN
+du er ge;Durg;IN
+durkh;Durg;IN
+dundigal;Dindigul;IN
+dule;Dhule;IN
+du di ge lin;Thoothukudi;IN
+duhok;Dihok;IQ
+duhuk;Dihok;IQ
+duzdab;Zahedan;IR
+duzdap;Zahedan;IR
+durangas;Victoria de Durango;MX
+durango;Victoria de Durango;MX
+du lan ge;Victoria de Durango;MX
+dulang go;Victoria de Durango;MX
+du lu wan shi;Tacloban;PH
+duoha;Doha;QA
+duo ha;Doha;QA
+dun he pan luo si tuo fu;Rostov-on-Don;RU
+dusanbe;Dushanbe;TJ
+duschanbe;Dushanbe;TJ
+dushambe;Dushanbe;TJ
+dusjanbe;Dushanbe;TJ
+duszanbe;Dushanbe;TJ
+du shang bie;Dushanbe;TJ
+dusyanbe;Dushanbe;TJ
+du du ma;Dodoma;TZ
+duo duo ma;Dodoma;TZ
+dun nie ci ke;Donetsk;UA
+duram;Durham;US
+duck creek;Garland;US
+duke city;Albuquerque;US

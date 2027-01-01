@@ -1,0 +1,131 @@
+#AL;Berat County
+Mbrakull;40.629;20.067;7
+#AL;Fier County
+Mbrostar-Urë;40.754;19.579;0
+#AL;Korçë County
+Mborje;40.603;20.803;38
+#AO;Huambo
+Mbave;-12.445;15.892;0
+#AO;Malanje
+Mbanji ya Ngola;-8.438;16.670;0
+#AR;Corrientes
+Mburucuyá;-28.045;-58.228;90
+#CF;Nana-Grébizi
+Mbrés;6.668;19.803;103
+#CG;Niari
+Mbinda;-2.108;12.871;63
+#CI;Abidjan Autonomous District
+Mbonouan;5.552;-4.229;32
+M’Brago I;5.533;-4.219;25
+#CI;Comoé District
+Mbaoussiéssou;6.581;-4.271;59
+M’basso agni;6.301;-3.471;28
+Andou Mbatto;5.405;-3.657;26
+Mbrati;5.156;-3.145;15
+#CI;Goh-Djiboua
+Mbazo;6.023;-5.360;8
+#CI;Lacs District
+Agba-Mbayassou;7.115;-4.268;54
+Mbabrasso;7.685;-4.013;14
+Mbéboussou;6.853;-4.502;12
+Mbouédio;7.217;-5.149;11
+Mbéri;6.957;-4.624;8
+Mbam;7.408;-5.058;8
+M'Brakro;6.628;-3.827;6
+#CI;Lagunes District
+Mborou;5.595;-4.363;74
+Mbrimbo;6.026;-4.874;47
+M’bérié;6.027;-4.132;44
+Mbasso-Atié;6.295;-3.483;26
+Mbohouin;5.567;-3.642;25
+Mbattra;5.965;-4.132;19
+#CI;Savanes District
+Mbala;9.357;-6.073;35
+Mbia;9.516;-6.046;13
+#CI;Vallée du Bandama District
+Mborla-Dioulasso;8.469;-4.481;53
+Fari-M'Babo;7.599;-5.521;10
+Mbala;8.661;-4.695;9
+Mborono;8.252;-4.030;9
+Mborola-Banbarasso;8.474;-4.486;8
+#CI;Yamoussoukro
+Mbékro;6.897;-5.152;21
+#CM;Centre
+Mbankomo;3.783;11.383;24
+#CM;East
+Mbang;4.583;13.333;12
+#CM;North-West
+Mbengwi;6.017;10.000;97
+#GA;Ngouni
+Mbigou;-1.900;11.906;71
+#GQ;Litoral
+Mbini;1.583;9.615;41
+#ID;East Java
+Mboto;-8.091;112.569;0
+#ID;East Nusa Tenggara
+Mbueaian;-10.807;122.829;0
+Mbeku;-8.867;121.286;0
+Mbarungkeli;-8.405;120.996;0
+Mbomba;-8.828;121.620;0
+Mbongawani;-8.847;121.645;0
+Mbani;-8.685;121.655;0
+Mburukullu;-10.078;120.757;0
+Mberheleng;-8.512;120.066;0
+Mbulung;-10.224;120.540;0
+Mbay;-8.561;121.272;0
+#KE;Homa Bay County
+Mbita;-0.425;34.207;149
+#KM;Grande Comore
+Mbéni;-11.501;43.377;51
+Mbambani;-11.852;43.342;5
+#MR;Brakna
+Mbagne;16.145;-13.793;40
+#MR;Gorgol
+Mboutt;16.023;-12.579;67
+#NG;Abia State
+Mbalano;5.734;7.502;0
+#NG;Enugu State
+Mberubu;6.173;7.630;89
+#PY;Caaguazú Department
+Mbutuý;-24.975;-56.309;15
+#PY;Guairá
+Mbocayaty;-25.719;-56.422;23
+#PY;Paraguarí
+Mbuyapey;-26.219;-56.758;22
+#SB;Honiara
+Mbumburu;-9.433;159.933;58
+#SN;Fatick
+Mbos Ndiamb;14.468;-16.067;43
+#SN;Kaolack
+Mbos;14.365;-15.746;43
+#SN;Louga
+Mbeuleukhé;15.649;-15.349;15
+#SN;Saint-Louis
+Soubalo Mbouba;16.201;-14.011;49
+Mbouba;16.190;-14.016;49
+Mboyo;16.636;-14.803;23
+#TZ;Lindi
+Mbekenyera;-10.000;38.983;118
+#TZ;Pwani
+Mbumi;-7.906;39.210;43
+#TZ;Ruvuma
+Mbamba Bay;-11.283;34.767;90
+#YT;Kani-Kéli
+Mbouini;-12.990;45.137;5
+#ZA;Limpopo
+Thabo Mbeki;-23.341;28.014;27
+
+mbudzi maji;Mbuji-Mayi;CD
+mbuzhi mai;Mbuji-Mayi;CD
+mbuzhi maji;Mbuji-Mayi;CD
+mbuzhy mai;Mbuji-Mayi;CD
+mbwjy may;Mbuji-Mayi;CD
+mbwjy myy;Mbuji-Mayi;CD
+mbandka;Mbandaka;CD
+mboma;Boma;CD
+mbanza ya djibuti;Djibouti;DJ
+mbur;Mbour;SN
+mbnda;Mpanda;TZ
+mbee;Mbeya;TZ
+mbeja;Mbeya;TZ
+mbya;Mbeya;TZ

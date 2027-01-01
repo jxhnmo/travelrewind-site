@@ -1,0 +1,750 @@
+#AF;Herat
+Adraskan;33.646;62.270;0
+#AR;Buenos Aires
+Adolfo Gonzáles Chaves;-38.032;-60.099;0
+#AR;Cordoba
+Adelia María;-33.632;-64.021;64
+#AR;La Pampa
+La Adela;-38.983;-64.083;24
+#AT;Lower Austria
+Aderklaa;48.283;16.533;2
+#AT;Salzburg
+Adnet;47.697;13.131;16
+#AT;Styria
+Admont;47.575;14.461;21
+Hall bei Admont;47.587;14.464;17
+#AT;Upper Austria
+Adlwang;47.992;14.217;22
+#AU;New South Wales
+Adamstown;-32.938;151.725;59
+Adamstown Heights;-32.949;151.710;52
+Adelong;-35.305;148.069;9
+#AU;Queensland
+Adare;-27.513;152.295;9
+Advancetown;-28.067;153.267;6
+#AU;South Australia
+Adelaide city centre;-34.929;138.603;198
+North Adelaide;-34.907;138.591;78
+Port Adelaide;-34.846;138.503;12
+#BD;Mymensingh Division
+Ādampur;24.650;91.136;6
+#BE;Flanders
+Adegem;51.205;3.495;65
+Adinkerke;51.074;2.599;31
+#BJ;Ouémé
+Adjohon;6.719;2.478;0
+#BR;Goiás
+Adelândia;-16.415;-50.166;23
+#BR;Paraná
+Adrianópolis;-24.657;-48.991;63
+#BR;São Paulo
+Cidade Ademar;-23.674;-46.657;2492
+Santa Adélia;-21.243;-48.804;140
+Adolfo;-21.235;-49.644;45
+#CA;Manitoba
+St. Adolphe;49.674;-97.111;14
+#CA;Nova Scotia
+Advocate Harbour;45.333;-64.778;8
+#CA;Quebec
+Sainte-Adèle;45.950;-74.133;106
+Saint-Adolphe-d'Howard;45.967;-74.333;37
+Adstock;46.050;-71.082;26
+Saint-Adelphe;46.730;-72.430;9
+#CA;Saskatchewan
+Adelaide/Churchill;52.100;-106.645;37
+#CH;Bern
+Adelboden;46.491;7.560;35
+#CH;Lucerne
+Adligenswil;47.065;8.361;56
+#CH;Zurich
+Adliswil / Adliswil (Stadtkern);47.311;8.527;25
+Adliswil / Hündli-Zopf;47.316;8.519;16
+Adliswil / Sood;47.319;8.524;15
+Adliswil / Oberleimbach;47.320;8.515;14
+Adliswil / Sonnenberg;47.310;8.521;13
+Adliswil / Tal;47.311;8.534;11
+Adlikon;47.447;8.466;10
+Adliswil / Wacht;47.308;8.532;9
+Adliswil / Wanneten;47.304;8.521;9
+Adliswil / Büchel;47.300;8.522;9
+Adliswil / Buttenau;47.300;8.526;8
+Adliswil / Lebern;47.316;8.534;7
+Adetswil;47.340;8.840;7
+Adliswil / Sihlhof;47.322;8.522;6
+Weid (bei Adetswil);47.340;8.849;6
+Adliswil / Sihlau;47.303;8.527;5
+#CI;Abidjan Autonomous District
+Adiapoté Té;5.309;-4.176;39
+Adiapoto-I;5.314;-4.195;35
+Adaromé;5.580;-4.190;27
+Adakié;5.546;-4.167;22
+Adonkoua;5.414;-4.210;12
+Adjin;5.396;-3.854;10
+#CI;Bas-Sassandra District
+Adjaméné;4.766;-6.843;136
+Adébem;5.473;-5.837;67
+Adamagui;5.858;-6.822;41
+ADK (Complexe;6.195;-7.096;36
+#CI;Comoé District
+Adaou;5.428;-3.264;79
+Adikokoi;6.633;-3.712;59
+Adjouan;5.310;-3.152;43
+Adamakro;6.301;-3.257;40
+Adouakouakro;6.606;-4.429;29
+Adihao;5.286;-3.615;16
+Adosso;5.355;-3.525;14
+Adahama;7.271;-3.543;14
+Adjoumani-Kouassikro;6.652;-3.329;13
+Adibrébo;6.513;-4.609;12
+Adounikro;6.722;-3.564;10
+Adanekro;7.176;-3.359;5
+#CI;Goh-Djiboua
+Adahidoukou;5.311;-5.225;118
+Adjélilié;6.067;-5.486;31
+#CI;Lacs District
+Adiékro;7.067;-3.693;54
+Adaou;6.276;-4.883;37
+Kofi Adoukro;7.111;-4.332;28
+Adi-Yaprikro;7.559;-4.310;18
+Adikankourou;7.525;-3.913;11
+Adroukro;7.523;-3.938;10
+Adiaou;7.221;-4.045;10
+Adahou;6.813;-4.837;9
+Adjiebo;7.304;-4.812;8
+Adi Koffikro;7.220;-4.635;7
+Adioumanikro;6.858;-4.663;7
+#CI;Lagunes District
+Adiadon;5.130;-5.177;29
+Addah;5.175;-4.651;26
+Adjamé;6.275;-3.517;24
+Adomokro;6.074;-4.387;24
+Adjékonankro;5.704;-4.868;21
+Adokoi;6.010;-3.782;20
+Adomkro;6.049;-4.674;18
+Adikouassikro;6.118;-4.775;15
+Adessé;5.168;-4.699;12
+Adoumangan;5.205;-4.389;11
+Adamaho;6.034;-4.498;10
+Adangba-Eby;5.450;-4.591;9
+Adjué;5.188;-4.548;7
+Adjacouti;5.186;-4.562;5
+#CI;Vallée du Bandama District
+Adiékro;7.800;-5.196;21
+Adohosou;8.020;-5.390;19
+Adiokro;7.971;-5.421;9
+Adikro;7.757;-4.852;7
+Adjuassou;7.477;-5.100;7
+Takra Adiekro;7.878;-5.383;7
+Adioblessou;7.491;-5.342;7
+Adiogouansou;7.553;-5.280;6
+#CI;Yamoussoukro
+Adaou;6.801;-5.049;22
+#CI;Zanzan District
+Adèndia;7.760;-3.010;22
+Adoukro;7.439;-3.420;18
+Krébio-Adoumkrom;7.803;-2.864;10
+Adjiéibango;7.947;-3.171;9
+Adiamara;7.717;-2.901;7
+Adjoumanibango;7.770;-3.321;6
+#CN;Inner Mongolia
+Adun Chulu;48.443;116.184;0
+#CN;Qinghai
+Aduo;32.940;95.049;0
+#CZ;Hradec Králové Region
+Adršpach;50.619;16.109;5
+#CZ;South Bohemian Region
+Adamov;49.001;14.540;5
+#CZ;South Moravian
+Adamov;49.302;16.653;46
+#DE;Baden-Wurttemberg
+Adelsheim;49.401;9.393;55
+Adelberg;48.762;9.600;21
+Adelmannsfelden;48.955;10.005;19
+#DE;Bavaria
+Adelsdorf;49.470;10.685;72
+Adlkofen;48.550;12.267;39
+Adelsried;48.425;10.718;22
+Adelshofen;48.183;11.117;16
+Adelzhausen;48.357;11.139;15
+Adelshofen;49.433;10.167;10
+Adelsdorf;49.712;10.895;0
+Adelschlag;48.840;11.219;0
+#DE;Lower Saxony
+Adendorf;53.282;10.438;99
+Adelebsen;51.583;9.755;65
+Adelheidsdorf;52.564;10.060;25
+Adenbüttel;52.380;10.451;18
+Adenstedt;51.999;9.935;10
+#DE;Mecklenburg-Vorpommern
+Admannshagen-Bargeshagen;54.130;11.999;29
+#DE;Rheinland-Pfalz
+Adenau;50.382;6.933;30
+Adenbach;49.667;7.650;2
+#DE;Saxony
+Adorf;50.320;12.260;58
+#DE;State of Berlin
+Adlershof;52.435;13.548;202
+#DJ;Ali Sabieh
+‘Ali ‘Addé;11.133;42.886;37
+#DJ;Tadjourah
+Adailou;11.952;42.905;9
+#DO;Monseñor Nouel
+Juan Adrián;18.764;-70.337;14
+#DZ;Aïn Témouchent
+Sidi Ben Adda;35.306;-1.181;117
+#EE;Jõgevamaa
+Adavere;58.706;25.899;6
+#ER;Debub
+Adi Keyh;14.844;39.377;131
+#ES;Andalusia
+Adamuz;38.027;-4.522;44
+#ES;Aragon
+Adahuesca;42.146;-0.008;2
+#ES;Basque Country
+Aduna;43.204;-2.050;0
+#ES;Castille and León
+Sotillo de la Adrada;40.291;-4.584;42
+La Adrada;40.300;-4.636;23
+Adanero;40.945;-4.606;3
+Adrada de Haza;41.595;-3.823;3
+Pajares de Adaja;40.924;-4.640;2
+Adrados;41.368;-4.112;2
+San Adrián del Valle;42.130;-5.729;1
+Adradas;41.351;-2.474;1
+Adalia;41.649;-5.121;1
+San Adrián de Juarros;42.274;-3.476;1
+Adrada de Pirón;41.053;-4.051;0
+Almenara de Adaja;41.214;-4.678;0
+#ES;Castille-La Mancha
+Adobes;40.676;-1.679;1
+#ES;Madrid
+Adelfas;40.401;-3.671;188
+#ES;Navarre
+San Adrián;42.334;-1.935;61
+Adiós;42.686;-1.735;2
+#ES;Valencia
+Adzaneta;40.216;-0.170;15
+Ador;38.918;-0.222;13
+Ademuz;40.061;-1.287;11
+Adsubia;38.848;-0.153;7
+#FR;Auvergne-Rhône-Alpes
+La Garde-Adhémar;44.397;4.758;12
+Les Adrets;45.271;5.966;7
+#FR;Hauts-de-France
+Le Mont-Saint-Adrien;49.446;2.005;6
+#FR;New Aquitaine
+Adriers;46.257;0.799;9
+Saint-Maurice-sur-Adour;43.785;-0.468;6
+#FR;Normandy
+Sainte-Adresse;49.509;0.084;70
+Bosc-Guérard-Saint-Adrien;49.541;1.117;8
+#FR;Occitanie
+Adissan;43.535;3.428;8
+Adé;43.134;-0.028;7
+#FR;Île-de-France
+L'Isle-Adam;49.107;2.228;112
+Villiers-Adam;49.064;2.234;8
+Adainville;48.723;1.653;8
+#GB;England
+Addlestone;51.371;-0.494;150
+Adlington;53.613;-2.607;80
+Addingham;53.945;-1.884;37
+Adderbury;52.017;-1.312;28
+Adlington;53.320;-2.137;11
+Addington;51.307;0.374;9
+#GB;Scotland
+Addiebrownhill;55.843;-3.617;15
+#GE;Abkhazia
+Adzyubzha;42.841;41.179;11
+#GE;Samtskhe-Javakheti
+Adigeni;41.676;42.703;11
+#GR;Central Macedonia
+Ádendro;40.671;22.605;19
+#GR;Crete
+Adelianós Kámpos;35.372;24.541;7
+#GR;Peloponnese
+Áyios Adhrianós;37.600;22.846;11
+#GR;South Aegean
+Adámas;36.725;24.447;13
+#GT;Jutiapa
+El Adelanto;14.171;-89.827;23
+#GU;Mangilao
+Adacao;13.492;144.845;36
+#HK;Central and Western
+Admiralty;22.280;114.163;50
+#HR;Zagreb
+Adamovec;45.905;16.164;9
+#HU;Fejér
+Adony;47.119;18.865;38
+#HU;Heves County
+Adács;47.692;19.977;25
+#HU;Pest County
+Adyliget;47.545;18.933;9
+#HU;Somogy County
+Ádánd;46.859;18.164;23
+#HU;Veszprém
+Adásztevel;47.303;17.541;9
+#ID;Aceh
+Adil Makmur;5.198;96.870;0
+#ID;Central Java
+Adipala;-7.660;109.150;0
+#ID;East Java
+Adirejo;-8.212;112.639;0
+#ID;East Nusa Tenggara
+Aduoen;-10.796;122.857;0
+#IE;Munster
+Adare;52.562;-8.796;11
+#IL;Central District
+‘Adanim;32.139;34.908;5
+#IL;Jerusalem
+Har Adar;31.828;35.131;33
+Adderet;31.661;34.996;9
+#IL;Northern District
+‘Adi;32.785;35.173;19
+Tel ‘Adashim;32.657;35.302;13
+#IN;Chhattisgarh
+Adbhār;21.953;83.025;73
+#IN;Gujarat
+Adalaj;23.165;72.581;120
+Ādri;20.966;70.289;70
+#IN;Karnataka
+Adyār;12.870;74.923;70
+Addūru;12.920;74.957;54
+Adityapatna;13.269;76.715;26
+Adde Vishwanathapura;13.206;77.547;18
+#IN;Kerala
+Adātt;10.544;76.142;57
+#IN;Punjab
+Adarmān;31.021;75.465;23
+Addi;31.237;75.391;15
+#IN;Tamil Nadu
+Adigaratti;11.334;76.697;142
+Aduthurai;11.015;79.481;117
+Adaikkakuzhi;8.308;77.141;89
+#IN;Uttar Pradesh
+Ādh;28.867;77.792;32
+Adha Chat;27.907;80.763;15
+#IQ;Salah ad Din
+Ad Dawr;34.456;43.793;0
+#IR;Sistan and Baluchestan
+Adīmī;31.111;61.412;0
+#IT;Abruzzo
+Alba Adriatica;42.832;13.926;112
+Fano Adriano;42.552;13.538;2
+#IT;Emilia-Romagna
+Lido Adriano;44.417;12.306;57
+Misano Adriatico;43.977;12.698;43
+#IT;Lazio
+Villa Adriana;41.955;12.772;120
+#IT;Lombardy
+Adriano;45.513;9.249;175
+Adro;45.621;9.962;55
+Adrara San Martino;45.702;9.949;16
+Adrara San Rocco;45.716;9.959;8
+#IT;Sicily
+Palazzo Adriano;37.681;13.379;21
+#IT;Veneto
+Adria;45.054;12.056;130
+#JO;Aqaba
+Ad Dīsah;29.653;35.511;0
+#JO;Karak
+Adir;31.202;35.762;44
+#JO;Ma’an
+Adhruḩ;30.331;35.597;0
+#JP;Tokyo
+Adachi;35.763;139.808;6950
+#KG;Batken
+Boz-Adyr;39.999;71.073;0
+#KG;Talas Region
+Kyzyl-Adyr;42.620;71.589;136
+#KM;Anjouan
+Adda-Douéni;-12.293;44.497;109
+#LA;Xékong
+Ban Adon;15.914;106.952;6
+#LV;Ādaži
+Ādaži;57.071;24.337;67
+#MA;Fes-Meknes
+Sidi ’Addi;33.396;-5.333;46
+#MA;Marrakesh-Safi
+Adassil;31.108;-8.491;0
+#MA;Souss-Massa
+Adar;30.141;-8.372;0
+#MX;Baja California Sur
+Puerto Adolfo López Mateos;25.192;-112.110;22
+#MX;Chiapas
+Adolfo López Mateos;17.216;-93.479;13
+Adolfo Ruiz Cortines;14.859;-92.494;8
+Adolfo López Mateos;16.879;-93.713;7
+Adolfo López Mateos;16.751;-92.414;6
+Adolfo Ruiz Cortines;17.295;-93.392;6
+Adolfo Ruiz Cortínes;17.387;-91.983;5
+Adolfo López Mateos;15.466;-93.009;5
+Adolfo López Mateos;16.608;-92.894;5
+#MX;Chihuahua
+Adolfo López Mateos;28.467;-107.300;88
+#MX;Durango
+Arturo Martínez Adame;25.832;-103.385;13
+Adolfo López Mateos (Aguinaldo);24.544;-104.489;7
+#MX;Guanajuato
+Adjuntas del Río;21.117;-100.868;11
+Adjuntas del Monte;21.307;-100.796;10
+Las Adjuntas;21.061;-100.414;8
+#MX;Morelos
+Colonia Ángel Bocanegra (Adolfo López Mateos);18.926;-99.030;12
+#MX;México
+Colonia Adolfo López Mateos;19.401;-99.459;18
+Adolfo López Mateos;19.802;-100.000;13
+Colonia Adolfo López Mateos;19.413;-99.528;7
+#MX;Nayarit
+Mojocuautla (Adjuntas);22.084;-105.040;6
+#MX;Nuevo León
+Los Adobes;24.954;-100.526;5
+#MX;Oaxaca
+Colonia Adolfo López Mateos;17.297;-97.671;5
+#MX;Puebla
+Palma Real de Adentro;20.798;-97.729;6
+#MX;San Luis Potosí
+Las Adjuntas;21.960;-100.056;5
+#MX;Sinaloa
+Adolfo Ruiz Cortines;25.704;-108.719;130
+Adolfo Ruíz Cortínes;25.750;-108.750;129
+Adolfo López Mateos (El Tamarindo);24.896;-107.633;55
+#MX;Sonora
+Adolfo Oribe de Alva;30.936;-113.007;7
+#MX;Tabasco
+Adolfo López Mateos;18.416;-92.953;7
+San Miguel Adentro 1ra. Sección;17.723;-92.713;6
+Adolfo Ruiz Cortines (Morelitos);18.039;-93.173;5
+#MX;Tamaulipas
+Santa Adelaida;25.853;-97.660;18
+Adolfo López Mateos;22.844;-99.193;9
+Adolfo Ruiz Cortines;22.615;-98.462;5
+#MX;Veracruz
+Adolfo Ruíz Cortines;20.596;-97.306;18
+Colonia Adolfo Ruiz Cortines (Colonia Obrera);18.257;-96.161;17
+Adolfo Moreno;19.725;-97.238;14
+Adolfo Ruiz Cortines;20.222;-97.561;9
+Adolfo López Mateos (San José de Enmedio);18.812;-96.792;9
+Adalberto Tejeda;17.580;-94.230;6
+Adolfo Ruiz Cortines (La Pastoría);19.145;-97.000;6
+#MX;Zacatecas
+Adjuntas del Peñasco (El Peñasco);22.991;-102.841;5
+#MY;Johor
+Felda Gugusan Adela;1.479;104.177;67
+#NE;Agadez
+Adérbissinat;15.627;7.894;63
+#NG;Benue State
+Adikpo;6.890;9.234;0
+#NG;Enugu State
+Adani;6.740;7.011;62
+#NG;Kogi State
+Adoru;6.977;7.163;82
+Adogo;7.510;6.480;0
+#NL;Groningen
+Aduard;53.257;6.460;20
+Adorp;53.275;6.533;5
+#NL;South Holland
+Adegeest;52.136;4.452;26
+#NO;Innlandet
+Ådalsbruk;60.797;11.309;6
+#NZ;Canterbury
+Addington;-43.550;172.617;53
+#PA;Bocas del Toro Province
+Barranco Adentro;9.532;-82.729;13
+#PA;Chiriquí Province
+Lajas Adentro;8.249;-81.880;3
+#PA;Colón
+Quebrada Bonita Adentro;9.296;-79.706;22
+#PH;Caraga
+Adlay;9.410;125.897;25
+#PH;Central Visayas
+Adlaon;10.300;123.900;36
+#PH;Ilocos
+Adams;18.467;120.900;22
+#PH;Mimaropa
+Adela;12.442;120.973;39
+#PH;Northern Mindanao
+Adtugan;7.812;124.854;34
+#PK;Punjab
+Adam Sohaba;28.364;70.194;43
+#PK;Sindh
+Adilpur;27.937;69.319;82
+#PL;Lublin
+Adamów;51.743;22.264;21
+#PL;Mazovia
+Adamowizna;52.076;20.623;14
+#PL;Silesia
+Adamowice;50.132;18.333;9
+#PL;Subcarpathia
+Adamówka;50.259;22.696;12
+#PL;Świętokrzyskie
+Adamów;51.019;21.149;9
+#PR;Adjuntas
+Adjuntas;18.163;-66.722;51
+#PS;West Bank
+Ad Dawḩah;31.699;35.180;96
+Kefar Adummim;31.826;35.336;45
+Ad Dayrāt;31.444;35.164;8
+#PT;Braga
+Adaúfe;41.587;-8.398;38
+#PT;Lisbon
+Póvoa de Santo Adrião;38.800;-9.167;149
+#QA;Baladiyat ad Dawhah
+Ad Dawḩah al Jadīdah;25.277;51.533;150
+#RO;Arad County
+Adea;46.555;21.584;10
+#RO;Bihor County
+Adoni;47.432;22.176;9
+#RO;Botoșani County
+Adășeni;48.069;26.938;12
+#RO;Constanța County
+Adamclisi;44.083;27.950;22
+#RO;Dâmbovița County
+Adânca;44.922;25.610;21
+#RO;Galați County
+Adam;46.029;27.733;8
+#RO;Giurgiu County
+Adunații-Copăceni;44.254;26.049;34
+#RO;Ialomița County
+Adâncata;44.767;26.433;31
+#RO;Mureș County
+Adămuş;46.300;24.233;59
+#RO;Neamț County
+Adjudeni;47.014;26.949;45
+#RO;Prahova
+Adunaţi;45.133;25.617;22
+#RO;Satu Mare County
+Adrian;47.904;23.127;5
+#RO;Suceava
+Adâncata;47.733;26.300;78
+#RO;Vrancea
+Adjudu Vechi;46.135;27.189;15
+#RS;Vojvodina
+Adorjan;46.003;20.040;12
+Ada;45.803;20.126;0
+#RU;Adygeya Republic
+Adygeysk;44.885;39.191;122
+#RU;Dagestan
+Adil’-Yangiyurt;43.563;46.585;40
+#RU;Karachayevo-Cherkesiya Republic
+Adyge-Khabl;44.334;41.939;37
+#RU;Krasnodar Krai
+Adagum;45.100;37.725;28
+#RU;Orenburg Oblast
+Adamovka;51.520;59.937;80
+#RU;St. Petersburg
+Admiralteisky;59.923;30.300;1579
+#SA;Al-Qassim Region
+Adh Dhibiyah;26.027;43.157;51
+#SA;Jazan Region
+Ad Darb;17.723;42.253;54
+#SD;Northern State
+Ad Dabbah;18.050;30.950;116
+#SE;Skåne
+Gustav Adolf;56.017;14.250;12
+#SG;
+Admiralty;1.441;103.801;139
+#SK;Trenčín Region
+Adamovské Kochanovce;48.853;17.926;9
+#SN;Ziguinchor
+Adéane;12.630;-16.017;21
+#SO;Galguduud
+Adado;6.136;46.628;0
+#SY;Latakia
+Ad Dālīyah;35.236;36.144;0
+#SY;Rif-dimashq
+Aḑ Ḑumayr;33.644;36.694;0
+Ad Dīmās;33.587;36.093;0
+#SY;Tartus
+Ad Duraykīsh;34.895;36.143;119
+#TG;Plateaux
+Adéta;7.133;0.733;85
+#TJ;Sughd
+Adrasmon;40.649;69.985;134
+#TR;Afyonkarahisar Province
+Adayazı;39.062;31.268;9
+#TR;Ağrı
+Adnan Menderes;39.631;43.378;16
+Adımova;39.636;43.040;5
+#TR;Bingöl
+Adaklı;39.226;40.483;0
+#TR;Istanbul
+Adalar;40.868;29.133;73
+#TR;Manisa
+Adala;38.578;28.268;0
+#TR;Samsun
+Adatepe;41.179;35.455;12
+#UA;Dnipropetrovsk
+Adamivka;48.324;34.211;14
+#UA;Kirovohrad
+Adzhamka;48.542;32.537;39
+#UA;Mykolaiv
+Adamivka;47.828;30.665;6
+#US;Alabama
+Adamsville;33.601;-86.956;44
+Addison;34.202;-87.181;7
+#US;Georgia
+Adel;31.137;-83.424;53
+Adairsville;34.369;-84.934;48
+Adrian;32.531;-82.589;7
+#US;Indiana
+Advance;39.996;-86.620;5
+#US;Iowa
+Adel;41.614;-94.017;42
+Adair;41.501;-94.644;7
+#US;Kentucky
+Adairville;36.668;-86.852;9
+#US;Louisiana
+Addis;30.354;-91.265;46
+#US;Maine
+Addison;44.618;-67.744;13
+#US;Maryland
+Adamstown;39.311;-77.475;24
+Martins Additions;38.979;-77.069;9
+Bowmans Addition;39.692;-78.748;6
+#US;Massachusetts
+North Adams;42.701;-73.109;133
+Adams;42.624;-73.118;55
+#US;Michigan
+Addison;41.986;-84.347;6
+#US;Minnesota
+Ada;47.300;-96.515;17
+Adrian;43.635;-95.933;12
+Adams;43.565;-92.719;8
+#US;Missouri
+Adrian;38.398;-94.352;16
+Advance;37.105;-89.910;14
+#US;Nebraska
+Adams;40.459;-96.510;6
+#US;New Mexico
+Adelino;34.716;-106.731;8
+#US;New York
+Adams;43.809;-76.024;18
+Addison;42.103;-77.234;17
+Adams Center;43.860;-76.005;16
+#US;North Carolina
+Advance;35.941;-80.409;11
+#US;Ohio
+Ada;40.770;-83.823;58
+Addyston;39.137;-84.709;9
+Adena;40.219;-80.873;7
+#US;Oklahoma
+Adair;36.437;-95.271;8
+#US;Oregon
+Adair Village;44.671;-123.218;8
+#US;Pennsylvania
+Adamstown;40.241;-76.056;18
+#US;South Dakota
+Meadow View Addition;43.620;-96.711;5
+#US;Tennessee
+Adamsville;35.236;-88.391;22
+Adams;36.582;-87.066;7
+#US;Vermont
+Addison;44.089;-73.303;14
+#US;Virginia
+Adwolf;36.789;-81.582;15
+#US;Wisconsin
+Addison;43.423;-88.375;34
+Adams;43.956;-89.818;19
+Adell;43.619;-87.952;5
+#YE;Al Hudaydah
+Ad Durayhimī;14.637;43.055;0
+Aḑ Ḑaḩī;15.215;43.070;0
+#YE;Aḑ Ḑāli‘
+Aḑ Ḑāli‘;13.696;44.731;148
+#YE;Dhamār
+Ad Dann;14.352;43.853;0
+#YE;Muhafazat Hadramaout
+Ad Dīs ash Sharqīyah;14.908;49.948;0
+#YE;Omran
+Bayt ‘Adhāqah;15.616;43.702;0
+#YE;Raymah
+Aḑ Ḑil‘;14.672;43.818;0
+#YE;Ta‘izz
+Ad Dimnah;13.454;44.182;0
+#ZA;Eastern Cape
+Adelaide;-32.707;26.296;146
+Addo;-33.548;25.690;75
+
+adschman;Ajman;AE
+adzhman;Ajman;AE
+adzman;Ajman;AE
+administracao municipal dos navegantes;Navegantes;AO
+adalet;Adelaide;AU
+adehlaida;Adelaide;AU
+adelaida;Adelaide;AU
+adelaidis;Adelaide;AU
+adelajda;Adelaide;AU
+adelajdo;Adelaide;AU
+adelejd;Adelaide;AU
+aderedo;Adelaide;AU
+adilaid;Adelaide;AU
+adiled;Adelaide;AU
+adlayd;Adelaide;AU
+adylyd;Adelaide;AU
+admwntn;Edmonton;CA
+admwntwn;Edmonton;CA
+adama;Nazrēt;ET
+addis abaeba;Addis Ababa;ET
+addis abbaba;Addis Ababa;ET
+addis abeba;Addis Ababa;ET
+addisaaba;Addis Ababa;ET
+addisz abeba;Addis Ababa;ET
+adis ababa;Addis Ababa;ET
+adis abeba;Addis Ababa;ET
+adis abebo;Addis Ababa;ET
+adisabeba;Addis Ababa;ET
+adys abeba;Addis Ababa;ET
+addisa ababa;Addis Ababa;ET
+adisa ababa;Addis Ababa;ET
+adiseuababa;Addis Ababa;ET
+adisuabeba;Addis Ababa;ET
+adys ababa;Addis Ababa;ET
+adnbrt;Edinburgh;GB
+adynbrw;Edinburgh;GB
+adzhmer;Ajmer;IN
+adzmer;Ajmer;IN
+adzsmir;Ajmer;IN
+ad diwaniyah;Al Diwaniyah;IQ
+adurbadagan;Ardabīl;IR
+ad dar al bayda;Casablanca;MA
+adolfo lopez mateos;Ciudad López Mateos;MX
+ado ehkiti;Ado-Ekiti;NG
+adw akyty;Ado-Ekiti;NG
+adw aykty;Ado-Ekiti;NG
+ad dawha;Doha;QA
+ad doha;Doha;QA
+ad dowhah;Doha;QA
+ad dauha;Doha;QA
+ad dammam;Dammam;SA
+ad damman;Dammam;SA
+ad du ayn;El Daein;SD
+ad duajn;El Daein;SD
+ad du ain;El Daein;SD
+adrianoutherai;Balıkesir;TR
+adalia;Antalya;TR
+adiaman;Adıyaman;TR
+adijaman;Adıyaman;TR
+adityman;Adıyaman;TR
+adiyaman;Adıyaman;TR
+adujaman;Adıyaman;TR
+adyaman;Adıyaman;TR
+adyjaman;Adıyaman;TR
+adi amana;Adıyaman;TR
+adouyaman;Adıyaman;TR
+adyyamyn;Adıyaman;TR
+adane;Adana;TR
+adano;Adana;TR
+adhanah;Adana;TR
+adnt;Adana;TR
+ada bazar;Adapazarı;TR
+ada pzary;Adapazarı;TR
+adabazary;Adapazarı;TR
+adapajali;Adapazarı;TR
+adapajari;Adapazarı;TR
+adehsa;Odesa;UA
+ades;Odesa;UA
+adijana;Andijon;UZ
+adan;Aden;YE
+adehn;Aden;YE
+adem;Aden;YE

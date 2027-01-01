@@ -1,0 +1,197 @@
+#BE;Wallonia
+Awans;50.668;5.463;86
+Awirs;50.600;5.406;13
+#CI;Goh-Djiboua
+Awalézo;5.546;-5.207;38
+#CI;Zanzan District
+Awahikro;8.300;-3.952;26
+#CN;Gansu
+Awu;34.287;104.149;97
+Awancang;33.771;101.697;66
+#CN;Xinjiang
+Awiytan;47.725;88.051;0
+Awat;40.641;80.392;0
+#FR;Hauts-de-France
+Awoingt;50.155;3.282;6
+#GB;England
+Awsworth;52.989;-1.284;26
+#GF;Guyane
+Awala-Yalimapo;5.736;-53.909;15
+#ID;Banten
+Awilega;-6.567;105.848;0
+#ID;East Java
+Awar-Awar;-7.760;114.225;0
+Awarawar;-6.772;111.936;0
+#ID;South Kalimantan
+Awayan;-2.462;115.654;0
+#ID;West Java
+Awipari Tengah;-7.351;108.272;0
+Awiluar;-7.155;108.338;0
+Awilega;-7.349;106.934;0
+Awilega;-7.539;107.984;0
+Awilega;-7.392;108.209;0
+#IN;Jammu and Kashmir
+Awantipur;33.920;75.015;126
+#IQ;Salah ad Din
+Al ‘Awjah;34.533;43.733;0
+#JP;Nagano
+Awano;35.350;137.800;43
+#JP;Tokyo
+Kanda-awajichō;35.697;139.767;12
+#KE;Kisumu County
+Awasi;-0.168;35.082;51
+#KZ;Atyrau Oblisi
+Xamït Erğalïyev awılı;47.353;51.201;35
+#LY;Al Wahat
+Awjilah;29.108;21.287;51
+#LY;Ghat
+Al ‘Awinat;25.781;10.561;39
+#MY;Perak
+Mambang Di Awan;4.267;101.150;133
+#NG;Imo State
+Awo-Idemili;5.826;6.934;0
+#NG;Nasarawa State
+Awe;8.104;9.140;0
+#NG;Osun State
+Awo;7.768;4.395;0
+#NZ;Bay of Plenty
+Awakeri;-38.000;176.900;23
+#NZ;Gisborne
+Awapuni;-38.658;177.990;10
+#NZ;Hawke's Bay Region
+Te Awanga;-39.633;176.983;8
+#NZ;Manawatu-Wanganui
+Awapuni;-40.376;175.584;90
+#NZ;Southland
+Awarua Plains;-46.483;168.383;10
+#NZ;Waikato Region
+Te Awamutu;-38.008;175.330;140
+#OM;Al Batinah South
+Bayt al ‘Awābī;23.303;57.525;107
+#PH;Autonomous Region in Muslim Mindanao
+Awang;7.153;124.221;84
+#PH;Cagayan Valley
+Awallan;17.924;121.913;21
+#PK;Balochistan
+Awaran;26.457;65.231;0
+#PK;Punjab
+Dhok Awan;32.845;72.524;7
+#PS;West Bank
+Bayt ‘Awwā;31.509;34.949;79
+‘Awartā;32.161;35.284;56
+Al ‘Awjā;31.951;35.468;41
+Bi’r ‘Awnah;31.720;35.178;7
+#SA;Eastern Province
+Al Awjām;26.563;49.943;115
+#SA;Jazan Region
+Al Awdīyah;17.537;42.998;0
+#SY;Hama
+‘Awaj;34.907;36.404;0
+#SY;Rif-dimashq
+Ḩarrān al ‘Awāmīd;33.449;36.560;0
+#US;South Carolina
+Awendaw;33.038;-79.613;14
+#YE;Aḑ Ḑāli‘
+Al ‘Awābil;13.838;44.864;0
+#YE;Ḩajjah
+Banī al ‘Awwām;15.581;43.587;0
+
+awyanda;Avellaneda;AR
+awylanyda;Avellaneda;AR
+awagadwgw;Ouagadougou;BF
+awrwrw;Oruro;BO
+awkfyl;Oakville;CA
+awtawa;Ottawa;CA
+awrwmchy;Ürümqi;CN
+awrwmtshy;Ürümqi;CN
+awlan hwt;Ulanhot;CN
+awstrafa;Ostrava;CZ
+awstrava;Ostrava;CZ
+awbrhawzn;Oberhausen;DE
+awghsbwrgh;Augsburg;DE
+awgsbwrg;Augsburg;DE
+awfyydw;Oviedo;ES
+awwydw;Oviedo;ES
+awassa;Awasa;ET
+awlu;Oulu;FI
+awlw;Oulu;FI
+awwlw;Oulu;FI
+awldham;Oldham;GB
+awly alqbltyn;Jerusalem;IL
+awrsalm;Jerusalem;IL
+awrshlym;Jerusalem;IL
+awrslyman;Jerusalem;IL
+awlasnagr;Ulhasnagar;IN
+awlasnaqr;Ulhasnagar;IN
+awlhasnghr;Ulhasnagar;IN
+awlhasnjr;Ulhasnagar;IN
+awlhsngr;Ulhasnagar;IN
+awjayn;Ujjain;IN
+awjayyn;Ujjain;IN
+awjyn;Ujjain;IN
+awdy pwr;Udaipur;IN
+awngl;Ongole;IN
+awngwl;Ongole;IN
+awrng abad;Aurangabad;IN
+awrnk abad;Aurangabad;IN
+awtsw;Ōtsu;JP
+awta;Ōta;JP
+awsaka;Osaka;JP
+awzaka;Osaka;JP
+awkazaky;Okazaki;JP
+awmwry;Aomori;JP
+awsh;Osh;KG
+awlsan;Ulsan;KR
+awsan;Osan;KR
+awral;Oral;KZ
+awst kamnwgwrsk;Öskemen;KZ
+awst kamynwghwrsk;Öskemen;KZ
+awlan batwr;Ulan Bator;MN
+awakhaka d khwarz;Oaxaca;MX
+awkhaka;Oaxaca;MX
+awrwapan;Uruapan;MX
+awyw;Uyo;NG
+awmwahya;Umuahia;NG
+awry;Owerri;NG
+awwyry;Owerri;NG
+awyry;Owerri;NG
+awswgbw;Osogbo;NG
+awswjbw;Osogbo;NG
+awja ikoradu;Ebute Ikorodu;NG
+awtrkht;Utrecht;NL
+awslw;Oslo;NO
+awklanda;Auckland;NZ
+awkland;Auckland;NZ
+awklnd;Auckland;NZ
+awankayw;Huancayo;PE
+awrmwk;Ormoc;PH
+awlwngapw;Olongapo;PH
+awlyanwfsk;Ulyanovsk;RU
+awlyanwwsk;Ulyanovsk;RU
+awfa;Ufa;RU
+awrsk;Orsk;RU
+awrnbrg;Orenburg;RU
+awrnbwrg;Orenburg;RU
+awrynbwrgh;Orenburg;RU
+awryl;Orël;RU
+awrywl;Orël;RU
+awanww;Ivanovo;RU
+awmsk;Omsk;RU
+awlan awda;Ulan-Ude;RU
+awlan awdh;Ulan-Ude;RU
+awshak;Uşak;TR
+awrdw;Ordu;TR
+awdsa;Odesa;UA
+awdysa;Odesa;UA
+awrlandw;Orlando;US
+awrlndw flwryda;Orlando;US
+awrlynz parsh;New Orleans;US
+awklahwma syty;Oklahoma City;US
+awstn;Austin;US
+awmaha;Omaha;US
+awkland;Oakland;US
+awklnd;Oakland;US
+awks nard kalyfrnya;Oxnard;US
+awksnard;Oxnard;US
+awrwra;Aurora;US
+awytnhag;Kariega;ZA

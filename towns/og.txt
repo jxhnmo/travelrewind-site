@@ -1,0 +1,172 @@
+#AT;Burgenland
+Oggau;47.833;16.667;17
+#AZ;Oğuz
+Oğuz;41.071;47.465;66
+#BE;Wallonia
+Ogy;50.721;3.780;7
+#CA;Alberta
+Ogden;50.993;-114.014;83
+Ogilvie Ridge;53.464;-113.564;10
+#CI;Lagunes District
+Oghlwapo;5.403;-3.744;34
+Oguédoumé;5.378;-3.775;10
+#CI;Savanes District
+Ogari;9.537;-5.925;16
+#DE;Baden-Wurttemberg
+Oggelshausen;48.067;9.650;10
+#ES;Andalusia
+Ogíjares;37.119;-3.608;131
+#FR;Grand Est
+Le Mesnil-sur-Oger;48.947;4.023;11
+Oger;48.958;4.015;6
+#FR;Hauts-de-France
+Ognes;49.612;3.193;11
+#FR;New Aquitaine
+Ogeu-les-Bains;43.147;-0.505;11
+#GB;Wales
+Ogmore Vale;51.602;-3.542;24
+Ogmore-by-Sea;51.461;-3.630;9
+#HR;Karlovac
+Ogulin;45.266;15.229;74
+#ID;Central Sulawesi
+Ogotua;0.959;120.264;0
+#ID;Lampung
+Oganlima;-4.867;104.703;0
+#IR;East Azerbaijan
+Oghlū;38.177;46.223;27
+#IT;Campania
+Ogliastro Cilento;40.351;15.046;17
+#IT;Lombardy
+Quarto Oggiaro;45.513;9.143;1821
+Oggiono;45.791;9.348;82
+Oggiona con Santo Stefano;45.704;8.817;43
+#IT;Piedmont
+Oglianico;45.342;7.692;10
+Oggebbio;45.991;8.647;8
+#JP;Nara
+Ogawa;34.405;135.970;15
+#JP;Okinawa
+Ōgimi;26.701;128.117;31
+#JP;Saitama
+Ogose;35.959;139.290;114
+Ogano;36.022;139.003;112
+#JP;Tokyo
+Ogikubo;35.698;139.624;256
+Ogasawara;27.097;142.204;29
+#JP;Yamagata
+Ogunimachi;38.062;139.748;74
+#KE;Siaya County
+Ogunja;0.190;34.299;71
+#KZ;East Kazakhstan
+Ognyovka;49.684;83.017;17
+#MK;
+Ognjaci;41.922;21.583;11
+#MN;Ömnögovĭ
+Ögöömör;43.783;104.481;0
+#NA;Omusati Region
+Ogongo;-17.679;15.296;6
+#NG;Anambra
+Ogidi;6.152;6.863;0
+#NG;Delta
+Oghara;5.936;5.666;0
+#NG;Enugu State
+Ogbede;6.673;7.374;0
+#NG;Kogi State
+Ogurugu;6.786;6.950;91
+Oguma;7.896;7.062;0
+#NG;Ogun State
+Ogbere;6.739;4.161;0
+#NG;Ondo State
+Ita-Ogbolu;7.368;5.247;0
+#NG;Osun State
+Ile-Ogbo;7.621;4.245;0
+#NG;Rivers State
+Ogu;4.722;7.199;0
+#PH;Bicol Region
+Ogod;12.901;123.617;29
+#PH;Western Visayas
+Ogtongon;10.773;123.520;22
+#PL;Silesia
+Ogrodzieniec;50.452;19.520;45
+Ogrodzona;49.768;18.729;9
+#RO;Buzău County
+Ogrăzile;45.117;26.680;8
+#RO;Dolj
+Rasnicu Oghian;44.443;23.531;6
+#RO;Dâmbovița County
+Valea Lungă Ogrea;45.060;25.590;14
+#RO;Giurgiu County
+Ogrezeni;44.420;25.768;49
+#RO;Ialomița County
+Ograda;44.615;27.570;26
+#RO;Mureș County
+Ogra;46.433;24.317;24
+#RO;Neamț County
+Oglinzi;47.251;26.350;34
+#RO;Prahova
+Ogretin;45.265;26.092;10
+#RO;Teleorman County
+Talpa-Ogrăzile;44.287;25.293;13
+#TM;Balkan
+Oglanly;39.848;54.494;17
+#TM;Mary
+Oguzhan;37.318;61.086;64
+#TR;Ankara
+Oğulbey;39.687;32.826;11
+#TR;Artvin
+Öğdem;40.917;41.636;1
+#TR;Ağrı
+Oğlaksuyu;39.455;42.771;9
+#TR;Batman
+Oğuz;37.815;41.374;0
+#TR;Bilecik
+Oğulpaşa;40.463;29.883;6
+#TR;Denizli
+Oğuzköy;37.456;29.342;8
+#TR;Diyarbakır Province
+Oğlaklı;37.877;39.942;17
+#TR;Erzincan
+Oğuzköy;39.523;38.836;1
+#TR;Gaziantep
+Oğuzeli;36.966;37.513;115
+#TR;Mardin
+Oğuz;37.179;40.955;10
+#TR;Samsun
+Ogurlu;41.104;35.175;20
+#TR;Çorum
+Oğuzlar;40.754;34.703;0
+#UA;Crimea
+Ogni;45.767;33.388;5
+#US;Georgia
+Fort Oglethorpe;34.949;-85.257;98
+Oglethorpe;32.294;-84.061;12
+#US;Illinois
+Oglesby;41.295;-89.060;36
+Ogden;40.114;-87.956;8
+#US;Indiana
+Ogden Dunes;41.623;-87.192;11
+#US;Iowa
+Ogden;42.039;-94.028;20
+#US;Kansas
+Ogden;39.111;-96.706;21
+#US;Maine
+Ogunquit;43.249;-70.599;13
+#US;Nebraska
+Ogallala;41.128;-101.720;46
+#US;New Jersey
+Ogdensburg;41.082;-74.592;23
+#US;New York
+Ogdensburg;44.694;-75.486;109
+#US;North Carolina
+Ogden;34.272;-77.819;68
+#US;Pennsylvania
+Ogontz;40.052;-75.151;147
+#US;South Dakota
+Oglala;43.189;-102.740;13
+#ZA;Mpumalanga
+Ogies;-26.049;29.064;43
+
+ogwa;Cape Coast;GH
+ogbomocho;Ogbomoso;NG
+ogbomosho;Ogbomoso;NG
+ogseunadeu;Oxnard;US

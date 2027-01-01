@@ -1,0 +1,85 @@
+#MM;Shan State
+Hsenwi;23.303;97.966;94
+Hsupwo;21.836;98.829;23
+#MM;Yangon
+Hsu Ka Lat;16.454;95.959;10
+
+hsin yuan;Xinyuan;CN
+hsin chuang;Zhumadian;CN
+hsi ying;Zhanjiang;CN
+hsu chou;Yibin;CN
+hsu chou;Tongshan;CN
+hsu chia hui;Xuhui;CN
+hsu chia t ang;Xuhui;CN
+hsu hui;Xuhui;CN
+hsu ch ang;Xuchang;CN
+hsu chou;Xuchang;CN
+hsuchow;Xuchang;CN
+hsuan ch eng;Xuancheng;CN
+hsiu ying;Xiuying;CN
+hsin;Xinzhou;CN
+hsin yu;Xinyu;CN
+hsin yang;Xinyang;CN
+hsin hsiang;Xinxiang;CN
+hsinghsiang;Xinxiang;CN
+hsin t ai;Xintai;CN
+hsing t ai;Xintai;CN
+hsi ning;Xining;CN
+hszining;Xining;CN
+hsing t ai;Xingtai;CN
+hsing tai shih;Xingtai;CN
+hsing an;Ankang;CN
+hsin an;Xinyi;CN
+hsin i;Xinyi;CN
+hsi ch ang;Xichang;CN
+hsiao kan;Xiaogan;CN
+hsien yang;Xianyang;CN
+hszienjang;Xianyang;CN
+hsien t ao chen;Xiantao;CN
+hsien ning;Xianning;CN
+hsiang chou;Zhuhai;CN
+hsan shan;Xiangxiang;CN
+hsiang hsiang;Xiangxiang;CN
+hsiang t an ch eng;Xiangtan;CN
+hsiang t an hsien;Xiangtan;CN
+hsiang t an shih;Xiangtan;CN
+hsiang tan;Xiangtan;CN
+hsiang fan;Xiangyang;CN
+hsiang yang;Xiangyang;CN
+hsziangjang;Xiangyang;CN
+hsi gnan fu;Xi’an;CN
+hsi an;Xi’an;CN
+hsi ching;Xi’an;CN
+hsingan;Xi’an;CN
+hsia men;Xiamen;CN
+hsziamen;Xiamen;CN
+hsui ch ien;Suqian;CN
+hsiang shan;Shiqi;CN
+hsing hua;Putian;CN
+hsin p o;Maoming;CN
+hsin hui;Jiangmen;CN
+hsing i;Xingyi;CN
+hsu kou;Huaibei;CN
+hsin i;Xinyi;CN
+hsuan hua;Xuanhua;CN
+hsin min;Xinmin;CN
+hsi lin hao t e;Xilin Hot;CN
+hsi lin kuo ch in;Xilin Hot;CN
+hsi an;Longshan;CN
+hsian yuan t un;Hegang;CN
+hsiangyuantun;Hegang;CN
+hsing shan;Hegang;CN
+hsinganchen;Hegang;CN
+hsin chin;Changchun;CN
+hsinking;Changchun;CN
+hsar;Hisar;IN
+hsymh;Al Hoceïma;MA
+hskh;Al Ḩasakah;SY
+hsni mansur;Adıyaman;TR
+hsin chuan city;Hsinchu;TW
+hsin chung;Hsinchu;TW
+hsin chu;Hsinchu;TW
+hsi tzu;Xizhi;TW
+hsi chih;Xizhi;TW
+hsichih;Xizhi;TW
+hszicse;Xizhi;TW

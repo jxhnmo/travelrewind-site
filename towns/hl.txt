@@ -1,0 +1,114 @@
+#BY;Mogilev
+Hlusha;53.087;28.857;14
+#CZ;Carlsbad Region
+Velká Hleďsebe;49.962;12.668;22
+#CZ;Central Bohemia
+Hluboš;49.746;14.020;5
+Hlásná Třebaň;49.922;14.199;5
+Kostelní Hlavno;50.257;14.699;5
+#CZ;Hradec Králové Region
+Hlušice;50.265;15.403;8
+#CZ;Moravian-Silesian Region
+Hlučín;49.898;18.192;132
+Hladké Životice;49.683;17.957;9
+Hlavnice;49.924;17.728;6
+Hlubočec;49.841;17.970;5
+#CZ;Olomouc Region
+Hlubočky;49.618;17.394;42
+Hlušovice;49.638;17.277;11
+#CZ;Pardubice Region
+Hlinsko;49.762;15.908;95
+#CZ;Prague
+Hlubočepy;50.044;14.402;235
+Hloubětín;50.106;14.537;141
+#CZ;South Bohemian Region
+Hluboká nad Vltavou;49.052;14.434;57
+#CZ;South Moravian
+Hlohovec;48.774;16.762;13
+Hluboké Mašůvky;48.924;16.026;7
+Hlubočany;49.230;17.000;6
+#CZ;Zlín
+Hluk;48.988;17.527;42
+#HR;Koprivnica-Križevci
+Hlebine;46.157;16.963;11
+#HR;Međimurje
+Hlapičina;46.521;16.401;6
+#MD;Briceni
+Hlina;48.293;26.873;11
+#MM;Yangon
+Hlaw Kar;17.000;96.070;142
+Hledan;16.826;96.130;86
+Ta Hlaing Hmi;17.127;95.798;40
+Hle Seik;17.244;95.882;21
+Shwe Hlay Chaung Pa;16.667;96.146;14
+#RO;Botoșani County
+Hlipiceni;47.600;27.150;38
+#RO;Neamț County
+Hlăpești;47.038;26.598;11
+#SZ;Shiselweni
+Hluti;-27.221;31.587;68
+Hlathikhulu;-26.980;31.326;27
+#UA;Cherkasy
+Hladkivshchyna;49.768;31.742;11
+Hlybochok;48.867;30.799;0
+#UA;Chernivtsi
+Hlyboka;48.088;25.928;94
+Hlynytsya;48.334;25.705;16
+#UA;Crimea
+Hlybokyi Yar;44.791;33.916;6
+#UA;Dnipropetrovsk
+Hleiuvatka;48.047;33.433;0
+#UA;Donetsk
+Hladkivka;48.036;37.810;415
+Hlynka;47.554;38.247;6
+#UA;Kherson
+Hladkivka;46.411;32.641;29
+#UA;Kirovohrad
+Hlodosy;48.459;31.321;27
+Hlynsk;48.955;32.901;17
+#UA;Kyiv Oblast
+Hlevakha;50.274;30.325;87
+#UA;Lviv
+Hlynyany;49.824;24.514;34
+Hlyns'k;50.060;23.900;17
+#UA;Odesa
+Hlavani;45.845;29.195;25
+Hlyboke;45.730;29.609;12
+Hlybochok;47.728;29.493;5
+#UA;Poltava
+Hlobyne;49.379;33.276;93
+#UA;Rivne Oblast
+Hlynne;51.526;27.413;32
+#UA;Vinnytsia
+Hlukhivtsi;49.771;28.730;33
+#UA;Volyn
+Velyka Hlusha;51.816;25.052;16
+Mala Hlusha;51.795;24.987;15
+#UA;Zakarpattia
+Hlybokyi Potik;48.058;23.896;55
+Hlyboke;48.545;22.422;6
+#UA;Zhytomyr Oblast
+Hlybochytsya;50.280;28.778;27
+Hladkovychi;51.335;28.894;0
+#VN;Dak Lak
+Ea H'Leo;13.199;108.194;109
+#ZA;KwaZulu-Natal
+Hluhluwe;-28.019;32.268;46
+Hlobane;-27.717;31.001;45
+Hlabisa;-28.145;31.877;30
+Hlalanathi;-27.491;32.183;13
+#ZA;Limpopo
+Hluvukani;-24.645;31.341;96
+#ZA;Mpumalanga
+Hlengesha;-25.749;31.540;40
+Hlavekisa;-24.629;31.380;26
+Hlalakahle;-24.622;31.432;10
+
+hlan cow;Lanzhou;CN
+hlwan;Ḩalwān;EG
+hlsnky;Helsinki;FI
+hlsnqy;Helsinki;FI
+hlsynky;Helsinki;FI
+hlsynqy;Helsinki;FI
+hlaing thar yar;Hlaingthaya;MM
+hlaing tharyar;Hlaingthaya;MM

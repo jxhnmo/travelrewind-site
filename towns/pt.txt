@@ -1,0 +1,30 @@
+#AM;Armavir
+Ptghunk;40.164;44.364;20
+#AM;Kotayk
+Ptghni;40.257;44.582;19
+Verin Ptghni;40.244;44.574;11
+#AM;Tavush
+Ptghavan;41.230;44.853;8
+#CZ;Olomouc Region
+Ptení;49.512;16.961;11
+#GR;Thessaly
+Pteleós;39.053;22.953;20
+#IN;Assam
+Jhagra Pt.III;26.040;89.959;88
+#SI;Municipality of Videm
+Videm pri Ptuju;46.369;15.906;5
+#SK;Prešov Region
+Ptičie;48.905;21.959;7
+
+ptrwpwlys;Petrópolis;BR
+pth tqwh;Petaẖ Tiqva;IL
+pth tqwwh;Petaẖ Tiqva;IL
+pth tyqwh;Petaẖ Tiqva;IL
+pth tyqwwh;Petaẖ Tiqva;IL
+ptkh tykwa;Petaẖ Tiqva;IL
+ptnh;Patna;IN
+ptrwpawl qzaqstan;Petropavl;KZ
+pto vallarta;Puerto Vallarta;MX
+ptalyng jaya;Petaling Jaya;MY
+ptrwzawdsk;Petrozavodsk;RU
+ptrwzbwdsq;Petrozavodsk;RU

@@ -1,0 +1,773 @@
+#AF;Herat
+Ōbêh;34.370;63.176;0
+#AR;Cordoba
+Obispo Trejo;-30.781;-63.410;19
+#AT;Burgenland
+Oberwart;47.290;16.206;78
+Oberpullendorf;47.504;16.504;21
+Oberschützen;47.351;16.207;12
+Oberdorf im Burgenland;47.217;16.217;10
+Oberloisdorf;47.447;16.508;8
+Oberpetersdorf;47.615;16.377;6
+#AT;Carinthia
+Obere Fellach;46.629;13.809;8
+Obervellach;46.937;13.204;6
+Obermillstatt;46.814;13.602;6
+Latschach ober dem Faakersee;46.556;13.929;5
+Oberdrauburg;46.743;12.970;3
+#AT;Lower Austria
+Oberwaltersdorf;47.976;16.322;54
+Oberwagram;48.202;15.649;47
+Ober-Grafendorf;48.150;15.545;37
+Oberndorf an der Melk;48.063;15.219;30
+Oberhausen;48.177;16.585;24
+Oberndorf in der Ebene;48.270;15.690;20
+Obersiebenbrunn;48.265;16.711;18
+Obersdorf;48.367;16.517;16
+Langenlebarn-Oberaigen;48.330;16.111;15
+Oberwölbling;48.317;15.592;11
+Oberrohrbach;48.400;16.300;9
+Obergänserndorf;48.417;16.367;7
+Oberpiesting;47.876;16.099;6
+Gries bei Oberndorf;48.065;15.212;6
+Obersulz;48.500;16.667;6
+Obritz;48.700;16.150;6
+Obernalb;48.747;15.939;5
+Oberradlberg;48.241;15.668;5
+#AT;Salzburg
+Oberndorf bei Salzburg;47.939;12.951;61
+Obertrum am See;47.937;13.077;42
+Oberalm;47.700;13.100;41
+Obergäu;47.590;13.176;14
+Oberlangenberg;47.636;13.189;5
+Oberkrimml;47.217;12.167;5
+#AT;Styria
+Obdach;47.069;14.694;16
+Oberpremstätten;46.974;15.404;15
+Öblarn;47.459;13.990;10
+Obere Klaus;47.392;13.650;10
+Sankt Michael in Obersteiermark;47.338;15.018;9
+Obervogau;46.745;15.585;9
+Obersaifen;47.323;15.800;8
+Oberschöckl;47.150;15.483;8
+Oberfeistritz;47.258;15.703;8
+Oberneuberg;47.317;15.867;7
+Oberhaag;46.687;15.332;6
+Obertressen;47.617;13.783;6
+Oberzeiring;47.250;14.483;6
+Oberaich;47.400;15.217;6
+Oberweg;47.150;14.633;5
+Oberdorf am Hochegg;46.979;15.722;4
+Oberwölz Stadt;47.201;14.283;4
+Winklern bei Oberwölz;47.200;14.233;3
+Oberrettenbach;47.150;15.800;3
+Oberstorcha;46.967;15.800;2
+Oberkurzheim;47.233;14.583;1
+#AT;Tyrol
+Oberperfuss;47.245;11.248;32
+Oberndorf in Tirol;47.500;12.383;24
+Oberau;47.443;12.049;22
+Oberhofen im Inntal;47.298;11.086;20
+Obermieming;47.309;10.974;16
+Obsteig;47.300;10.933;15
+Ried im Oberinntal;47.050;10.650;14
+Oberlangkampfen;47.521;12.089;10
+Oberlienz;46.847;12.731;9
+Oberndorf;47.617;12.217;8
+Oberweg;47.133;11.517;7
+Oberletzen;47.517;10.700;6
+Obertilliach;46.711;12.614;5
+Obernberg am Brenner;47.017;11.417;4
+#AT;Upper Austria
+Micheldorf in Oberösterreich;47.878;14.134;59
+Oberhaid;48.176;14.015;50
+Rohrbach in Oberösterreich;48.573;13.988;24
+Obernberg am Inn;48.321;13.334;17
+Oberneukirchen;48.464;14.223;12
+Oberhart;48.185;14.055;10
+Oberstraß;48.004;13.710;10
+Oberhehenfeld;47.929;13.625;9
+Obergrünburg;47.951;14.255;7
+Oberndorf bei Schwanenstadt;48.056;13.757;7
+Oberwang;47.867;13.433;6
+Obertraun;47.557;13.687;6
+Oberschauersberg;48.127;14.010;6
+Oberndorf;47.951;13.854;5
+Oberpuchenau;48.322;14.225;5
+Oberbairing;48.367;14.300;5
+Oberhofen am Irrsee;47.950;13.300;2
+Sankt Georgen bei Obernberg am Inn;48.292;13.333;1
+#AU;New South Wales
+Oberon;-33.704;149.859;32
+#BA;Federation of B&H
+Obodnica Donja;44.612;18.640;10
+#BA;Srpska
+Mejdan - Obilićevo;44.763;17.190;54
+Velika Obarska;44.805;19.162;35
+Obudovac;44.952;18.599;22
+Ugljevička Obrijež;44.694;19.040;9
+#BE;Wallonia
+Obourg;50.474;4.009;44
+Obaix;50.530;4.361;17
+Obigies;50.662;3.364;6
+#BG;Burgas
+Obzor;42.820;27.880;20
+#CF;Haut-Mbomou
+Obo;5.396;26.492;144
+#CH;Aargau
+Obersiggenthal;47.487;8.297;80
+Oberentfelden;47.356;8.046;76
+Oberrohrdorf;47.418;8.320;40
+Gipf-Oberfrick;47.499;8.005;31
+Oberlunkhofen;47.312;8.392;19
+Oberrüti;47.167;8.394;13
+Oberhof;47.449;8.003;0
+Oberkulm;47.299;8.122;0
+#CH;Appenzell Innerrhoden
+Oberegg;47.425;9.551;18
+#CH;Basel-Landschaft
+Oberwil;47.514;7.558;102
+Oberdorf;47.394;7.752;22
+#CH;Bern
+Oberburg;47.037;7.627;29
+Oberdiessbach;46.841;7.617;29
+Oberbipp;47.261;7.664;14
+Oberönz;47.178;7.695;9
+Oberbalm;46.874;7.403;8
+Oberhünigen;46.880;7.657;0
+#CH;Fribourg
+Oberschrot;46.741;7.281;11
+#CH;Glarus
+Oberurnen;47.114;9.059;19
+#CH;Grisons
+Obersaxen;46.750;9.100;8
+#CH;Lucerne
+Oberkirch;47.156;8.116;32
+#CH;Saint Gallen
+Oberriet;47.321;9.568;77
+Oberuzwil;47.431;9.127;56
+Oberhelfenschwil;47.357;9.111;13
+#CH;Schwyz
+Oberiberg;47.038;8.779;8
+#CH;Solothurn
+Obergösgen;47.365;7.952;21
+Oberbuchsiten;47.313;7.768;18
+#CH;Zurich
+Oberwinterthur (Kreis 2);47.517;8.769;164
+Zürich (Kreis 6) / Oberstrass;47.389;8.550;99
+Oberengstringen;47.408;8.465;58
+Oberwinterthur (Kreis 2) / Guggenbühl;47.513;8.760;54
+Oberwinterthur (Kreis 2) / Talacker;47.506;8.752;54
+Uster / Ober-Uster;47.349;8.733;51
+Oberrieden;47.274;8.578;44
+Wülflingen (Kreis 6) / Oberfeld;47.499;8.699;43
+Dietikon / Oberdorf;47.401;8.394;41
+Obfelden;47.264;8.421;40
+Wetzikon / Ober-Wetzikon;47.325;8.800;39
+Oberglatt;47.476;8.519;36
+Rüti / Oberdorf;47.259;8.865;29
+Obermeilen;47.266;8.656;29
+Horgen / Oberdorf;47.258;8.590;25
+Seen (Kreis 3) / Oberseen;47.482;8.773;21
+Oberrieden / Berg;47.276;8.573;20
+Oberwinterthur (Kreis 2) / Zinzikon;47.520;8.756;18
+Oberrieden / Mitte;47.272;8.580;18
+Affoltern / Oberdorf;47.279;8.457;18
+Erlenbach / links des Dorfbachs oberhalb Bahnlinie;47.300;8.602;17
+Oberwinterthur (Kreis 2) / Hegi;47.507;8.771;15
+Oberengstringen / Sonnenberg;47.412;8.461;15
+Erlenbach / rechts des Dorfbachs oberhalb Bahnlinie;47.307;8.603;15
+Adliswil / Oberleimbach;47.320;8.515;14
+Oberglatt / Oberglatt (Dorfkern);47.476;8.519;14
+Oberglatt / Bahnhofquartier;47.471;8.513;13
+Oberengstringen / Zentrum;47.407;8.463;13
+Obfelden / Toussen;47.266;8.430;11
+Oberengstringen / Rauchacher;47.409;8.456;11
+Obfelden / Oberlunnern;47.262;8.416;11
+Regensdorf / Obstgarten;47.428;8.466;11
+Urdorf / Oberurdorf;47.381;8.423;10
+Au / Ober-Ort/Gwad;47.239;8.657;10
+Illnau / Ober-Illnau;47.415;8.716;10
+Oberengstringen / Kirchweg;47.405;8.473;9
+Oberweningen;47.502;8.407;9
+Oberkempten;47.329;8.820;9
+Oberstammheim;47.632;8.800;9
+Oberhasli / Birch;47.469;8.501;9
+Oberengstringen / Eggbühl;47.407;8.473;8
+Oberglatt / Bellen-Grafschaft;47.480;8.525;8
+Oberwinterthur (Kreis 2) / Hegmatten;47.510;8.763;8
+Obfelden / Bickwil;47.269;8.424;7
+Ober-Ohringen;47.527;8.714;7
+Oberembrach;47.488;8.618;7
+Oberrieden / See;47.275;8.582;6
+Oberwinterthur (Kreis 2) / Grüze;47.498;8.757;6
+Oberhittnau;47.359;8.824;6
+Oberdürnten;47.279;8.862;5
+Ober-Höri;47.504;8.497;5
+Seglingen / Ober-Seglingen;47.572;8.527;5
+#CI;Goh-Djiboua
+Obié;5.917;-5.217;50
+Obodroupa;6.044;-5.796;27
+#CI;Lagunes District
+Soukou-Obou;5.730;-4.621;29
+Dey-Oboguié;6.004;-4.255;12
+#CN;Qinghai
+Obo;37.965;100.933;0
+#CO;Valle del Cauca Department
+Obando;4.575;-75.974;110
+#CZ;Central Bohemia
+Obecnice;49.716;13.947;12
+Obříství;50.296;14.478;10
+Obořiště;49.742;14.152;6
+#CZ;Vysocina
+Obrataň;49.425;14.943;8
+#CZ;Ústí nad Labem Region
+Obrnice;50.505;13.695;20
+#DE;Baden-Wurttemberg
+Oberndorf;48.291;8.572;147
+Oberderdingen;49.066;8.803;105
+Oberhausen-Rheinhausen;49.274;8.472;94
+Oberkochen;48.784;10.105;84
+Oberstenfeld;49.026;9.321;80
+Oberboihingen;48.650;9.367;54
+Obrigheim;49.352;9.091;53
+Obersontheim;49.057;9.899;48
+Oberteuringen;47.724;9.470;43
+Oberrot;49.014;9.667;37
+Oberjettingen;48.575;8.776;36
+Oberriexingen;48.927;9.027;30
+Oberreichenbach;48.733;8.667;29
+Oberried;47.933;7.950;29
+Oberwolfach;48.317;8.217;28
+Oberharmersbach;48.374;8.125;26
+Seitingen-Oberflacht;48.017;8.717;23
+Oberdischingen;48.300;9.833;20
+Oberrotweil;48.090;7.636;16
+Oberstadion;48.186;9.692;16
+Obernheim;48.163;8.861;16
+Oberschefflenz;49.416;9.282;15
+Obermarchtal;48.233;9.572;13
+Obergröningen;48.894;9.909;5
+#DE;Bavaria
+Oberhaching;48.025;11.597;125
+Oberschleißheim;48.250;11.567;113
+Oberstdorf;47.407;10.279;93
+Obernburg am Main;49.836;9.131;89
+Oberstaufen;47.556;10.022;72
+Obertraubling;48.967;12.167;70
+Obergünzburg;47.845;10.418;64
+Haag in Oberbayern;48.162;12.179;62
+Oberkotzau;50.262;11.935;59
+Oberammergau;47.598;11.067;53
+Oberthulba;50.199;9.959;52
+Oberding;48.317;11.850;51
+Oberviechtach;49.458;12.417;50
+Oberaudorf;47.648;12.172;48
+Oberhaid;50.126;11.805;47
+Obing;48.000;12.405;39
+Obernzell;48.555;13.637;38
+Obermichelbach;49.531;10.909;30
+Oberelsbach;50.441;10.117;30
+Oberschneiding;48.796;12.642;27
+Obernzenn;49.452;10.467;27
+Oberhausen;48.722;11.112;26
+Obertaufkirchen;48.260;12.279;24
+Oberndorf;48.669;10.867;24
+Oberpframmern;48.022;11.813;22
+Obertrubach;49.700;11.350;22
+Oberhausen;47.783;11.133;21
+Oberleichtersbach;50.283;9.800;21
+Obergriesbach;48.423;11.069;20
+Obernbreit;49.659;10.164;18
+Oberdachstetten;49.417;10.433;17
+Oberstreu;50.403;10.288;17
+Obersüßbach;48.617;11.950;17
+Oberottmarshausen;48.237;10.858;16
+Oberbergkirchen;48.300;12.383;16
+Obermeitingen;48.147;10.806;16
+Oberreute;47.563;9.944;16
+Oberschweinbach;48.238;11.156;15
+Obersöchering;47.733;11.217;15
+Oberschwarzach;49.861;10.410;14
+Oberscheinfeld;49.708;10.434;13
+Oberostendorf;47.944;10.743;13
+Oberrieden;48.089;10.426;12
+Oberreichenbach;49.589;10.769;12
+Oberpöring;48.702;12.825;11
+Oberpleichfeld;49.877;10.087;11
+Obersinn;50.209;9.615;10
+Oberschönegg;48.108;10.298;10
+Obermaiselstein;47.450;10.233;10
+Oberroth;48.176;10.189;8
+Oberneukirchen;48.183;12.517;8
+Oberickelsheim;49.600;10.133;7
+Oberhaid;49.932;10.815;0
+Oberdolling;48.829;11.593;0
+Oberau;47.560;11.139;0
+Berg bei Neumarkt in der Oberpfalz;49.332;11.438;0
+#DE;Hesse
+Oberzent;49.568;8.974;102
+Ober-Mörlen;50.373;8.691;60
+Oberaula;50.850;9.467;35
+Oberbiel;50.553;8.428;27
+Oberems;50.237;8.404;7
+Oberurff-Schiffelborn;51.036;9.162;6
+Oberroßbach;50.794;8.242;6
+Oberrieden;51.309;9.926;5
+#DE;Lower Saxony
+Oberricklingen;52.339;9.709;106
+Obernkirchen;52.272;9.129;101
+Oberndorf;53.752;9.144;16
+Obernfeld;51.550;10.233;10
+Obernholz;52.766;10.597;9
+Oberdorf Andervenne;52.514;7.582;9
+Oberlangen;52.849;7.276;9
+Schulenberg im Oberharz;51.833;10.433;0
+#DE;Mecklenburg-Vorpommern
+Obere Warnow;53.524;11.888;0
+#DE;North Rhine-Westphalia
+Oberkassel;50.714;7.166;70
+Obernbeck;52.202;8.704;65
+Oberpleis;50.707;7.274;43
+Oberdresselndorf;50.712;8.137;8
+#DE;Rheinland-Pfalz
+Ober-Saulheim;49.864;8.135;73
+Ober-Olm;49.937;8.189;41
+Oberwesel;50.108;7.725;31
+Obrigheim;49.592;8.205;28
+Obernheim-Kirchenarnbach;49.350;7.583;18
+Oberotterbach;49.070;7.970;13
+Ober-Flörsheim;49.683;8.155;12
+Obermoschel;49.728;7.773;12
+Oberfell;50.260;7.445;12
+Oberelbert;50.392;7.817;11
+Oberzissen;50.450;7.200;11
+Oberhonnefeld-Gierend;50.556;7.522;10
+Ober-Hilbersheim;49.900;8.029;10
+Oberdiebach;50.033;7.783;9
+Oberdreis;50.626;7.666;9
+Oberbillig;49.709;6.507;9
+Pleisweiler-Oberhofen;49.118;8.008;8
+Oberirsen;50.717;7.583;8
+Oberlahr;50.623;7.517;7
+Oberrod;50.585;8.127;7
+Oberbettingen;50.283;6.633;7
+Oberheimbach;50.017;7.783;7
+Obersimten;49.167;7.583;7
+Oberstadtfeld;50.176;6.769;6
+Oberraden;50.550;7.533;6
+Oberreidenbach;49.707;7.461;6
+Oberdürenbach;50.467;7.167;6
+Oberkail;50.033;6.683;6
+Oberahr;50.500;7.867;6
+Obererbach;50.725;7.658;6
+Oberweis;49.967;6.417;6
+Obererbach;50.450;7.967;6
+Oberbrombach;49.700;7.267;5
+Obersülzen;49.568;8.211;5
+Oberwiesen;49.700;7.967;5
+Oberwambach;50.667;7.650;4
+Oberarnbach;49.383;7.583;4
+Obernhof;50.317;7.850;4
+Oberpierscheid;50.067;6.367;4
+Obertiefenbach;50.242;7.890;4
+Oberroßbach;50.654;8.040;4
+Oberkirn;49.883;7.367;4
+Oberehe-Stroheich;50.283;6.767;4
+Oberöfflingen;50.067;6.867;3
+Oberhambach;49.683;7.167;3
+Oberweiler-Tiefenbach;49.600;7.617;3
+Ober Kostenz;49.950;7.350;3
+Oberstaufenbach;49.516;7.510;3
+Oberalben;49.583;7.400;3
+Obersteinebach;50.591;7.498;3
+Oberstreit;49.800;7.700;3
+Oberndorf;49.717;7.817;3
+Oberbachheim;50.246;7.748;2
+Oberwallmenach;50.167;7.833;2
+Oberscheidweiler;50.083;6.933;2
+Oberwies;50.289;7.781;2
+Oberfischbach;50.249;7.955;2
+Oberelz;50.267;7.050;2
+Oberhausen an der Appel;49.717;7.867;2
+Obergeckler;49.973;6.292;2
+Oberwörresbach;49.783;7.317;2
+Oberweiler;50.050;6.450;1
+Obernau;50.667;7.567;1
+Oberhosenbach;49.817;7.333;1
+Oberlascheid;50.250;6.300;1
+Oberschlettenbach;49.146;7.872;1
+Oberstedem;49.933;6.517;1
+Oberlauch;50.167;6.417;1
+Fischbach-Oberraden;50.000;6.333;1
+Oberweiler im Tal;49.583;7.550;0
+Oberneisen;50.326;8.077;0
+Oberhausen;49.097;8.058;0
+#DE;Saarland
+Oberthal;49.513;7.084;66
+Oberleuken;49.506;6.467;7
+#DE;Saxony
+Oberlungwitz;50.782;12.708;68
+Oberschöna;50.898;13.254;38
+Kurort Oberwiesenthal;50.419;12.968;26
+Obergurig;51.133;14.405;24
+Obercunnersdorf;50.917;13.560;22
+Oberlichtenau;51.219;13.990;15
+Oberwiera;50.889;12.544;12
+Oberseifersdorf;50.943;14.804;11
+#DE;Saxony-Anhalt
+Obhausen;51.392;11.653;20
+Oberröblingen;51.437;11.307;17
+Obersdorf;51.521;11.326;5
+#DE;State of Berlin
+Oberschöneweide;52.461;13.521;236
+#DE;Thuringia
+Oberweimar;50.965;11.348;59
+Oberdorla;51.166;10.422;23
+Oberweißbach;50.582;11.144;17
+Oberhof;50.704;10.727;16
+Obermaßfeld-Grimmenthal;50.529;10.440;13
+Obermehler;51.270;10.598;10
+Oberheldrungen;51.283;11.250;10
+Oberschönau;50.717;10.617;9
+Oberellen;50.949;10.185;9
+Obergebra;51.414;10.580;9
+Oberhain;50.633;11.133;8
+Oberroßla;51.022;11.479;8
+Obergrochlitz;50.641;12.179;7
+Oberlödla;50.995;12.388;6
+Oberröppisch;50.833;12.067;6
+Oberweid;50.590;10.064;6
+Oberpöllnitz;50.745;11.880;5
+Oberstadt;50.555;10.598;4
+Oberbösa;51.289;11.017;4
+Oberbodnitz;50.800;11.667;3
+Oberoppurg;50.700;11.683;2
+Oberreißen;51.087;11.413;2
+#ES;Andalusia
+Fuente Obejuna;38.267;-5.417;55
+Obejo;38.133;-4.800;15
+#ES;Aragon
+Alcalá del Obispo;42.077;-0.291;4
+Obón;40.904;-0.723;1
+#ES;Castille and León
+Aldea del Obispo;40.707;-6.793;4
+Carrascal del Obispo;40.764;-5.999;2
+#ES;Castille-La Mancha
+Huerta de la Obispalía;39.989;-2.479;2
+#ES;Extremadura
+Puebla de Obando;39.176;-6.628;20
+#ES;Murcia
+Barrio de San José Obrero;38.028;-1.049;2
+#ES;Navarre
+Obanos;42.681;-1.785;9
+#ES;Valencia
+Losa del Obispo;39.700;-0.867;5
+#FR;Auvergne-Rhône-Alpes
+Oytier-Saint-Oblas;45.558;5.031;15
+#FR;Grand Est
+Obernai;48.463;7.481;121
+Oberhausbergen;48.606;7.688;48
+Oberhoffen-sur-Moder;48.784;7.863;31
+Oberschaeffolsheim;48.586;7.650;20
+Oberhaslach;48.550;7.332;16
+Obermodern-Zutzendorf;48.850;7.533;15
+Oberbronn;48.940;7.607;15
+Obenheim;48.360;7.692;13
+Oberhergheim;47.967;7.395;11
+Obersaasheim;47.990;7.558;8
+Oberdorf;47.560;7.306;6
+Oberentzen;47.943;7.376;5
+#FR;Hauts-de-France
+Obies;50.268;3.785;6
+#FR;New Aquitaine
+Objat;45.263;1.408;35
+#GB;England
+Oborne;50.966;-2.493;0
+#GB;Scotland
+Oban;56.415;-5.472;81
+#HN;Choluteca Department
+El Obraje;13.154;-87.131;12
+#HN;El Paraíso Department
+El Obraje;14.000;-86.433;17
+#HR;Split-Dalmatia
+Obrovac Sinjski;43.736;16.693;8
+#HR;Zadar
+Obrovac;44.201;15.682;8
+#HR;Zagreb
+Odranski Obrež;45.717;15.933;15
+#HR;Zagreb County
+Oborovo;45.913;15.882;9
+Oborovo;45.683;16.257;6
+Obedišće;45.634;16.548;5
+#HU;Budapest
+Óbuda;47.538;19.039;338
+#ID;Central Papua
+Obano;-3.926;136.226;0
+#ID;East Nusa Tenggara
+Obesi;-9.727;124.276;0
+#ID;West Nusa Tenggara
+Obelobel;-8.265;116.549;0
+#IN;Bihar
+Obra;24.891;84.374;148
+#JP;Aomori
+Obuchi;40.967;141.373;104
+#JP;Gunma
+Obata;36.233;138.917;125
+#JP;Hokkaido
+Obirachō;44.018;141.668;30
+#JP;Nagano
+Obuse;36.696;138.314;107
+#JP;Shimane
+Obara;35.083;132.583;44
+#KZ;Kostanay
+Obaghan;53.080;64.295;0
+#LT;Panevėžys
+Obeliai;55.969;25.156;12
+#LU;Esch-sur-Alzette
+Obercorn;49.514;5.896;47
+#LU;Luxembourg
+Oberanven;49.657;6.243;8
+#MK;Krivogashtani
+Obršani;41.282;21.361;11
+#MK;Češinovo-Obleševo
+Oblesevo;41.883;22.334;50
+#MX;Chiapas
+Álvaro Obregón;14.923;-92.378;57
+Cristóbal Obregón;16.432;-93.457;47
+Álvaro Obregón;16.095;-91.843;18
+Colonia Obrera;15.098;-92.498;14
+Álvaro Obregón;16.844;-93.193;11
+Álvaro Obregón;17.446;-92.547;10
+Álvaro Obregón;17.029;-92.807;9
+Álvaro Obregón;17.391;-92.991;6
+#MX;Durango
+Álvaro Obregón;25.514;-103.505;14
+#MX;Guanajuato
+Obrajuelo;20.595;-100.558;29
+Obrajuelo;20.108;-100.850;10
+Obraje de Ixtla;20.670;-100.609;9
+Caleras de Obrajuelo;20.568;-100.557;6
+#MX;Hidalgo
+Álvaro Obregón;20.707;-99.373;10
+Unidad Obrera Habitacional CTM;19.924;-99.320;9
+#MX;Jalisco
+Cañadas de Obregón;21.149;-102.687;26
+#MX;Mexico City
+Álvaro Obregón;19.359;-99.203;7267
+#MX;Michoacán
+Álvaro Obregón;19.825;-101.039;88
+San Nicolás Obispo;19.652;-101.316;26
+Colonia Puerto del Obispo;19.536;-100.466;7
+#MX;Morelos
+Colonia Obrera;18.932;-99.039;13
+#MX;México
+Colonia Álvaro Obregón Tlalmimilolpan;19.377;-99.494;38
+Colonia Agrícola Álvaro Obregón;19.228;-99.556;19
+San Martín Obispo (San Martín San Pedro);19.319;-100.075;15
+El Obraje;19.723;-99.963;12
+Ranchería de San Martín Obispo;19.325;-100.090;9
+#MX;Oaxaca
+Álvaro Obregón;16.298;-95.084;36
+Santa María Obispo;17.998;-96.032;10
+#MX;Puebla
+Álvaro Obregón;19.028;-97.902;16
+Colonia Obrera;19.229;-97.797;13
+Libertad Álvaro Obregón;19.135;-97.767;11
+Álvaro Obregón (San Francisco);19.444;-97.679;7
+Álvaro Obregón;18.904;-97.425;5
+#MX;Quintana Roo
+Álvaro Obregón;18.299;-88.651;29
+#MX;San Luis Potosí
+Monte Obscuro;22.220;-101.029;18
+Colonia Álvaro Obregón;22.252;-99.674;12
+Álvaro Obregón (Estación los Charcos);23.098;-101.034;6
+#MX;Sinaloa
+Estación Obispo;24.293;-107.159;16
+Obispo;24.307;-107.102;8
+#MX;Sonora
+Álvaro Obregón;30.793;-112.994;7
+#MX;Tabasco
+Álvaro Obregón (Santa Cruz);18.394;-92.800;13
+Álvaro Obregón 2da. Sección (El Lechugal);18.393;-92.791;11
+Álvaro Obregón;17.290;-91.229;6
+#MX;Tamaulipas
+Álvaro Obregón;23.173;-99.693;5
+#MX;Tlaxcala
+NCP Álvaro Obregón;19.584;-98.431;5
+#MX;Veracruz
+Colonia Adolfo Ruiz Cortines (Colonia Obrera);18.257;-96.161;17
+Mata Obscura;19.218;-96.854;15
+Álvaro Obregón;19.007;-96.869;9
+Arroyo del Soldado (Arroyo del Obispo);18.316;-95.779;8
+Colonia Obrera (Las Puentes);19.429;-96.964;7
+#MX;Zacatecas
+El Obraje;22.179;-101.590;20
+Colonia Unión Obrera;21.655;-102.992;6
+#NG;Abia State
+Isiala Oboro;5.406;7.568;0
+#NG;Benue State
+Obarike-Ito;7.024;8.324;0
+Obagaji;7.892;7.909;0
+#NG;Cross River State
+Obubra;6.077;8.332;129
+#NG;Delta
+Obiaruku;5.847;6.153;119
+#NG;Ebonyi State
+Obiozara;6.046;7.773;0
+#NG;Enugu State
+Obolo-Eke (1);6.883;7.633;58
+Obollo-Afor;6.916;7.518;0
+#NG;Kogi State
+Obangede;7.621;6.199;0
+#NG;Nasarawa State
+Obi;8.369;8.774;0
+#NL;Groningen
+Obergum;53.333;6.517;17
+#NL;Limburg
+Obbicht;51.028;5.781;19
+#NL;North Holland
+Obdam;52.676;4.907;61
+#PA;Guna Yala
+Puerto Obaldía;8.666;-77.419;5
+#PE;Huánuco Department
+Obas;-9.795;-76.666;0
+#PH;Central Visayas
+Obong;9.741;123.510;56
+#PL;Greater Poland
+Obrzycko;52.703;16.528;22
+Objezierze;52.605;16.763;8
+#PL;Kujawsko-Pomorskie
+Obrowo;52.971;18.879;14
+#PL;Lower Silesia
+Oborniki Śląskie;51.301;16.915;84
+Obora;51.418;16.137;19
+#PL;Lublin
+Obsza;50.315;22.957;9
+#PL;Mazovia
+Obryte;52.716;21.249;9
+#PL;Pomerania
+Objazda;54.607;17.044;9
+#PL;West Pomerania
+Oborzany;52.738;14.665;5
+#PL;Świętokrzyskie
+Oblęgórek;50.954;20.484;10
+Obrazów;50.693;21.650;5
+#PT;Leiria
+Óbidos;39.361;-9.157;112
+#PY;Itapúa
+Obligado;-27.055;-55.627;64
+#RO;Alba County
+Obreja;46.175;23.765;8
+#RO;Caraș-Severin County
+Obreja;45.483;22.250;31
+#RO;Gorj County
+Obârșia;44.817;23.767;6
+#RO;Iași County
+Oboroceni;47.177;26.878;9
+#RO;Mehedinți County
+Obârșia de Câmp;44.172;22.980;8
+Obârşia-Cloşani;45.017;22.683;0
+#RO;Olt
+Oboga;44.417;24.100;36
+Obârşia;43.883;24.333;0
+#RO;Timiș County
+Obad;45.541;21.157;5
+#RO;Vaslui County
+Obârșeni;46.183;27.833;9
+#RO;Vrancea
+Obrejița;45.501;27.090;14
+#RS;Vojvodina
+Obrovac;45.321;19.350;32
+#RU;Altai Krai
+Verkh-Obskiy;52.417;85.018;10
+#RU;Jewish Autonomous Oblast
+Obluch’ye;49.016;131.054;78
+#RU;Kursk Oblast
+Oboyan’;51.212;36.279;140
+#RU;Moscow Oblast
+Obukhovo;55.833;38.273;106
+Obolensk;54.977;37.224;53
+#RU;Rostov
+Oblivskaya;48.536;42.501;95
+#RU;Samara Oblast
+Obsharovka;53.125;48.853;57
+#RU;St. Petersburg
+Obukhovo;59.844;30.451;457
+#RU;Sverdlovsk Oblast
+Obukhovskoye;56.834;62.612;21
+#SE;Västerbotten
+Obbola;63.700;20.317;22
+#SE;Östergötland
+Öbonäs;58.543;16.191;6
+#SI;Municipality of Središče ob Dravi
+Obrež;46.400;16.232;5
+#SK;Nitra Region
+Obyce;48.427;18.456;15
+Dolné Obdokovce;48.313;18.210;12
+Obid;47.778;18.647;11
+#ST;São Tomé Island
+Obolongo;0.290;6.693;8
+Obo Izaquente;0.320;6.689;8
+#TJ;Khatlon Province
+Obikiik;38.160;68.666;0
+#TJ;Republican Subordination
+Obigarm;38.717;69.709;74
+#TM;Ahal
+Gökdepe obasy;38.235;57.970;92
+#TR;Antalya
+Oba;36.550;32.060;289
+#TR;Iğdır
+Obaköy;39.954;43.995;5
+#TR;Konya
+Obruk;38.184;33.181;0
+#UA;Dnipropetrovsk
+Obukhivka;48.549;34.854;92
+#UA;Ivano-Frankivsk
+Obertyn;48.700;25.169;30
+#UA;Kyiv City
+Obolon;50.513;30.506;2395
+#UA;Lviv
+Obroshyne;49.784;23.872;42
+#UA;Odesa
+Obzhyle;47.991;29.374;9
+#UA;Poltava
+Obolon;49.604;32.874;51
+Velyka Obukhivka;50.144;33.943;7
+#UA;Vinnytsia
+Obodivka;48.405;29.247;34
+#UA;Volyn
+Velykyi Obzyr;51.454;25.217;7
+#UA;Zakarpattia
+Obava;48.520;22.807;10
+#UA;Zaporizhzhia
+Obytichne;46.735;36.393;52
+#US;Illinois
+Oblong;39.002;-87.909;14
+#US;Kansas
+Oberlin;39.818;-100.528;18
+#US;Louisiana
+Oberlin;30.620;-92.763;18
+#US;Ohio
+Oberlin;41.294;-82.217;84
+Obetz;39.879;-82.951;48
+#US;Oregon
+O'Brien;42.067;-123.703;5
+#US;Pennsylvania
+Oberlin;40.241;-76.815;6
+#US;Tennessee
+Obion;36.259;-89.192;11
+#XK;Pristina
+Obiliq;42.687;21.070;116
+
+obergauzen;Oberhausen;DE
+oberhauzen;Oberhausen;DE
+oberkhauzen;Oberhausen;DE
+obahauzen;Oberhausen;DE
+obeohaujen;Oberhausen;DE
+obiedo;Oviedo;ES
+obodon;Abadan;IR
+obergen villa;Álvaro Obregón;MX
+obrogen villa;Álvaro Obregón;MX
+obregon;Ciudad Obregón;MX
+oboron de qu;Obolon;UA

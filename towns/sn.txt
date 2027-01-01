@@ -1,0 +1,145 @@
+#AU;Tasmania
+Snug;-43.067;147.255;12
+#AU;Victoria
+Snake Valley;-37.612;143.585;7
+#BE;Flanders
+Snellegem;51.168;3.119;17
+Snaaskerke;51.177;2.939;13
+#BY;Minsk
+Snow;53.221;26.401;26
+#CA;Manitoba
+Snow Lake;54.879;-100.037;11
+#CA;Quebec
+Snowdon;45.486;-73.631;322
+#CZ;Hradec Králové Region
+Pec pod Sněžkou;50.693;15.733;7
+#CZ;Vysocina
+Sněžné;49.646;16.122;8
+#CZ;Ústí nad Labem Region
+Snědovice;50.504;14.388;7
+#DK;Capital Region
+Snogebæk;55.026;15.117;7
+#DK;Central Jutland
+Snejbjerg;56.133;8.904;35
+#DK;South Denmark
+Snoghøj;55.523;9.721;30
+#GB;England
+Snaresbrook;51.584;0.019;119
+Snodland;51.330;0.443;102
+Snaith;53.691;-1.029;33
+Snettisham;52.879;0.501;26
+Latchingdon and Snoreham;51.672;0.726;12
+Snitterfield;52.237;-1.691;10
+Snainton;54.228;-0.587;8
+Snetterton;52.476;0.929;0
+#IL;Northern District
+Snir;33.242;35.678;6
+#IT;Piedmont
+Villaggio Snia;45.120;7.710;37
+#KH;Kampong Chhnang
+Phumĭ Ândong Snay;12.167;104.669;64
+#KH;Siem Reap
+Srei Snam;13.834;103.513;0
+#NL;Utrecht
+Snelrewaard;52.028;4.908;8
+#NO;Trøndelag
+Snåase;64.246;12.378;7
+#NZ;Auckland
+Snells Beach;-36.408;174.720;38
+#PL;Podlasie
+Śniadowo;53.039;21.991;15
+#RO;Ialomița County
+Drăgoeşti-Snagov;44.567;26.533;11
+Dridu-Snagov;44.713;26.453;5
+#RO;Ilfov
+Snagov;44.700;26.183;61
+Siliștea Snagovului;44.739;26.179;23
+#RU;Bryansk Oblast
+Snovskoye;52.487;32.062;6
+#RU;Krasnoyarsk Krai
+Snezhnogorsk;68.091;87.795;13
+#RU;Moscow Oblast
+Snegiri;55.889;37.024;35
+Snopok Noviy;55.770;39.160;10
+#RU;Murmansk
+Snezhnogorsk;69.193;33.253;120
+#SK;Prešov Region
+Snakov;49.325;21.054;7
+#SK;Žilina Region
+Snežnica;49.265;18.787;11
+#UA;Chernihiv Oblast
+Snovsk;51.817;31.942;106
+#UA;Chernivtsi
+Snyachiv;48.191;25.845;19
+#UA;Ivano-Frankivsk
+Sniatyn;48.449;25.560;99
+#UA;Mykolaiv
+Snihurivka;47.077;32.820;120
+#UA;Poltava
+Snityn;50.105;33.246;9
+#US;Alabama
+Snead;34.120;-86.396;8
+#US;Arizona
+Snowflake;34.513;-110.078;57
+#US;Colorado
+Snowmass Village;39.213;-106.938;29
+#US;Florida
+Sneads;30.708;-84.926;18
+#US;Maryland
+Snow Hill;38.177;-75.393;21
+#US;North Carolina
+Sneads Ferry;34.553;-77.397;26
+Snow Hill;35.452;-77.681;16
+#US;Oklahoma
+Snyder;34.659;-98.952;13
+#US;Pennsylvania
+Snow Shoe;41.031;-77.949;8
+#US;Tennessee
+Sneedville;36.530;-83.217;13
+#US;Texas
+Snyder;32.718;-100.918;118
+Snook;30.489;-96.465;5
+#US;Utah
+Snyderville;40.694;-111.544;56
+#US;Washington
+Snoqualmie;47.529;-121.825;132
+Snohomish;47.913;-122.098;97
+
+sn slbdwr dh hwhwy;San Salvador de Jujuy;AR
+sn shayn sahl;Sunshine Coast;AU
+snth qrws dh lh syyrh;Santa Cruz de la Sierra;BO
+sntrm;Santarém;BR
+sntws;Santos;BR
+snth mryh;Santa Maria;BR
+sng n;Shenzhen;CN
+snsylkhw;Sincelejo;CO
+snsylyjw;Sincelejo;CO
+snsylyw;Sincelejo;CO
+snth mrth;Santa Marta;CO
+sn hwsh;San José;CR
+snth qlrh;Santa Clara;CU
+sntw dwmyngw;Santo Domingo;DO
+snth qrws dh tnryph;Santa Cruz de Tenerife;ES
+sngrawly;Singrauli;IN
+snndj;Sanandaj;IR
+snabad;Mashhad;IR
+sn nykwlas d lws garza;San Nicolás de los Garza;MX
+sndakan;Sandakan;MY
+sn pablw;San Pablo;PH
+sn lwrnzw paragwyh;San Lorenzo;PY
+sn ptrzbwrg;Saint Petersburg;RU
+snqt ptrbwrg;Saint Petersburg;RU
+sngh;Singa;SD
+snjt;Singa;SD
+sngapwr;Singapore;SG
+snghafwrt;Singapore;SG
+sn slwwdwr;San Salvador;SV
+snt lwyys;St. Louis;US
+snt pwl;Saint Paul;US
+sn brnardynw kalyfrnya;San Bernardino;US
+sn brnrdynw;San Bernardino;US
+sn dygw;San Diego;US
+sn dyygw;San Diego;US
+sn prnsysqw;San Francisco;US
+sn hwzh;San Jose;US
+snchryan;Centurion;ZA

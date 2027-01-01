@@ -1,0 +1,17 @@
+#CG;Kouilou
+Mvouti;-4.246;12.489;21
+#CM;South
+Mvangué;2.967;11.517;19
+#KM;Grande Comore
+Mvouni;-11.720;43.275;48
+#TZ;Morogoro
+Mvomero;-6.301;37.444;0
+#ZA;Limpopo
+Mvelaphanda;-23.070;30.403;19
+#ZW;Midlands Province
+Mvuma;-19.279;30.528;43
+
+mvene;Mwene;CD
+mvita;Mombasa;KE
+mvanza;Mwanza;TZ
+mvanja;Mwanza;TZ

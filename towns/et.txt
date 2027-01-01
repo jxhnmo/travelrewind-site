@@ -1,0 +1,297 @@
+#AR;Cordoba
+Etruria;-32.939;-63.247;38
+#AT;Lower Austria
+Etsdorf am Kamp;48.445;15.741;11
+#AU;New South Wales
+Ettalong Beach;-33.511;151.330;48
+Ettalong;-33.513;151.338;42
+#AU;Queensland
+Etna Creek;-23.217;150.467;8
+Eton;-21.265;148.972;6
+#AU;South Australia
+Ethelton;-34.849;138.491;14
+#BE;Flanders
+Etikhove;50.812;3.625;19
+Ettelgem;51.180;3.029;12
+#BE;Wallonia
+Court-Saint-Étienne;50.634;4.569;94
+Étalle;49.674;5.600;52
+Éthe;49.580;5.582;19
+#BG;Sofia
+Etropole;42.833;23.996;110
+#CA;Ontario
+Etobicoke West Mall;43.646;-79.570;118
+#CA;Quebec
+Saint-Étienne-des-Grès;46.442;-72.776;45
+#CG;Cuvette
+Etoumbi;0.029;14.906;111
+#CH;Basel-Landschaft
+Ettingen;47.482;7.547;50
+#CH;Lucerne
+Ettiswil;47.150;8.018;18
+#CI;Comoé District
+Etuéboué;5.211;-3.215;24
+#CI;Lacs District
+Etroukro;7.259;-3.764;41
+Ettienkro;6.867;-4.421;14
+Kouadio-Etienkro;6.795;-4.749;11
+Faafoué Etienkro;6.776;-4.826;9
+Etilékro;6.612;-3.812;8
+#DE;Baden-Wurttemberg
+Ettenheim;48.257;7.812;120
+#DE;Bavaria
+Ettringen;48.100;10.650;34
+Etzenricht;49.633;12.100;17
+Etzelwang;49.528;11.586;16
+Ettenstatt;49.078;11.055;8
+Ettal;47.567;11.100;8
+#DE;Rheinland-Pfalz
+Ettringen;50.350;7.217;29
+Etzbach;50.778;7.688;13
+Ettinghausen;50.516;7.873;3
+Etgert;49.779;7.021;1
+Etteldorf;50.033;6.567;0
+Etschberg;49.517;7.433;0
+#DE;Saxony-Anhalt
+Etgersleben;51.979;11.413;8
+Etingen;52.394;11.170;5
+#DE;Thuringia
+Ettersburg;51.034;11.280;6
+Ettenhausen;50.880;10.232;5
+Etzleben;51.267;11.167;3
+#ES;Basque Country
+Etxebarria;43.254;-2.478;0
+#ES;Navarre
+Etxalar;43.234;-1.637;8
+Etayo;42.617;-2.154;1
+#ET;Somali
+Gashamo Hawd Somali Ethiopia;8.120;45.346;29
+#FI;Pirkanmaa
+Etelä-Hervanta;61.444;23.857;92
+Etelä-Kyttälä;61.497;23.769;17
+#FI;Uusimaa
+Etu-Töölö;60.173;24.925;147
+Etelä-Haaga;60.213;24.895;126
+#FM;Chuuk
+Ettal;5.584;153.586;0
+#FR;Auvergne-Rhône-Alpes
+Étoile-sur-Rhône;44.839;4.891;43
+Saint-Étienne-de-Crossey;45.380;5.644;27
+Saint-Étienne-de-Fontbellon;44.601;4.386;25
+Saint-Étienne-de-Saint-Geoirs;45.339;5.346;24
+Saint-Étienne-du-Bois;46.290;5.295;23
+Saint-Étienne-des-Oullières;46.067;4.649;18
+Étrembières;46.179;6.227;16
+Saint-Etienne-de-Cuines;45.350;6.283;13
+Saint-Étienne-sur-Chalaronne;46.148;4.871;13
+Etaux;46.068;6.295;12
+Meyrieu-les-Étangs;45.517;5.200;8
+Saint-Étienne-le-Molard;45.734;4.089;8
+Saint-Étienne-de-Maurs;44.716;2.207;7
+Étercy;45.893;6.006;7
+Étrez;46.334;5.186;7
+Étroussat;46.219;3.221;7
+Saint-Étienne-Lardeyrol;45.071;4.001;7
+Saint-Étienne-la-Varenne;46.077;4.631;6
+Étables;45.101;4.725;6
+#FR;Bourgogne-Franche-Comté
+Étupes;47.505;6.871;35
+Étang-sur-Arroux;46.866;4.190;19
+Étalans;47.151;6.273;10
+Étouvans;47.465;6.720;8
+Étigny;48.140;3.292;7
+Saint-Étienne-en-Bresse;46.706;5.051;7
+Étais-la-Sauvin;47.503;3.345;7
+Athesans-Étroitefontaine;47.600;6.517;6
+Étuz;47.350;5.940;6
+#FR;Brittany
+Étables-sur-Mer;48.633;-2.833;26
+Étrelles;48.061;-1.194;24
+Étel;47.658;-3.201;21
+Saint-Étienne-en-Coglès;48.402;-1.328;16
+#FR;Centre-Val de Loire
+Saint-Étienne-de-Chigny;47.383;0.533;14
+Étrechet;46.779;1.784;8
+Saint-Pierre-les-Étieux;46.734;2.623;8
+#FR;Grand Est
+Saint-Étienne-lès-Remiremont;48.023;6.609;42
+Étain;49.213;5.640;37
+Étival-Clairefontaine;48.365;6.861;24
+Etzling;49.179;6.959;12
+Villey-Saint-Étienne;48.733;5.979;11
+Etting;49.031;7.178;8
+Ettendorf;48.813;7.582;7
+#FR;Hauts-de-France
+Étaples;50.522;1.633;114
+Saint-Étienne-au-Mont;50.678;1.631;51
+Étreux;49.983;3.650;16
+Étampes-sur-Marne;49.035;3.419;13
+Étreillers;49.831;3.160;10
+Étréaupont;49.904;3.913;9
+Étouy;49.419;2.363;8
+Étaves-et-Bocquiaux;49.939;3.456;6
+Chivy-lès-Étouvelles;49.529;3.578;6
+#FR;New Aquitaine
+Étaules;45.732;-1.099;20
+Saint-Étienne-de-Baïgorry;43.175;-1.347;16
+Étauliers;45.224;-0.574;15
+Étagnac;45.895;0.779;10
+Saint-Étienne-de-Fursac;46.144;1.514;8
+Saint-Étienne-de-Fougères;44.419;0.556;8
+#FR;Normandy
+Étrépagny;49.306;1.611;38
+Fontaine-Étoupefour;49.146;-0.455;18
+La Ferrière-aux-Étangs;48.662;-0.520;17
+Étretat;49.707;0.205;17
+Éterville;49.144;-0.425;11
+Étainhus;49.566;0.313;10
+Saint-Étienne-du-Vauvray;49.242;1.219;7
+Étaimpuis;49.645;1.141;5
+Étréville;49.372;0.649;5
+#FR;Occitanie
+Saint-Etienne-de-Tulmont;44.050;1.467;27
+Saint-Étienne-Vallée-Française;44.167;3.841;5
+Saint-Étienne-du-Valdonnez;44.456;3.562;5
+Saint-Étienne-des-Sorts;44.188;4.706;5
+#FR;Pays de la Loire
+Saint-Étienne-de-Montluc;47.276;-1.780;68
+Étival-lès-le-Mans;47.957;0.088;20
+Saint-Étienne-du-Bois;46.831;-1.595;15
+Étriché;47.651;-0.444;13
+Saint-Étienne-de-Mer-Morte;46.929;-1.743;11
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Étienne-du-Grès;43.780;4.725;22
+Saint-Étienne-de-Tinée;44.256;6.925;13
+Saint-Étienne-les-Orgues;44.045;5.780;9
+#FR;Île-de-France
+Étréchy;48.495;2.195;65
+Étiolles;48.632;2.482;28
+Étrépilly;49.035;2.931;9
+#GB;England
+Eton;51.488;-0.609;30
+Etwall;52.884;-1.600;26
+High Etherley;54.654;-1.744;21
+Eton Wick;51.497;-0.634;20
+Low Etherley;54.653;-1.743;19
+Ettington;52.138;-1.607;10
+Etton;53.878;-0.513;3
+#HU;Fejér
+Etyek;47.448;18.753;36
+#HU;Komárom-Esztergom
+Ete;47.531;18.075;6
+#HU;Nógrád
+Etes;48.111;19.719;13
+#IL;Haifa
+Nir ‘Etsyon;32.699;34.991;10
+#IN;Andhra Pradesh
+Etikoppāka;17.500;82.733;120
+#IN;Tamil Nadu
+Ettaiyapuram;9.144;77.991;130
+Ettāpur;11.662;78.476;110
+Ettimadai;10.891;76.909;94
+#IT;Aosta Valley
+Neyran-Etabloz;45.732;7.414;7
+Etroubles;45.821;7.231;4
+#IT;Sicily
+Tremestieri Etneo;37.565;15.079;137
+Zafferana Etnea;37.679;15.104;92
+Piedimonte Etneo;37.807;15.175;34
+Camporotondo Etneo;37.566;15.003;28
+#JP;Tokyo
+Etchūjima;35.667;139.794;70
+#LU;Diekirch
+Ettelbruck;49.847;6.104;64
+#MD;Gagauzia
+Etulia;45.539;28.442;15
+#MX;Baja California Sur
+Fraccionamiento la Ballena Segunda Etapa;23.134;-109.728;6
+#MX;Jalisco
+Etzatlán;20.767;-104.079;135
+#MX;Michoacán
+Etúcuaro;19.892;-102.131;13
+Etúcuaro;19.419;-101.215;11
+#MX;Morelos
+Eterna Primavera;18.844;-99.258;5
+#MX;Oaxaca
+Villa de Etla;17.206;-96.799;73
+Santiago Etla;17.152;-96.790;44
+San Agustín Etla;17.187;-96.767;37
+San Pablo Etla;17.144;-96.748;37
+San Sebastián Etla;17.164;-96.783;20
+Reyes Etla;17.202;-96.818;20
+Guadalupe Etla;17.173;-96.810;19
+San Lázaro Etla;17.216;-96.825;9
+Santa Martha Etla;17.251;-96.807;8
+Asunción Etla;17.213;-96.796;6
+San Mateo Etlatongo;17.415;-97.273;4
+#MX;Sonora
+Etchojoa;26.911;-109.625;97
+Etchoropo;26.770;-109.683;12
+Etchohuaquila;27.319;-109.757;7
+#MX;Veracruz
+Etlantepec;19.686;-96.986;7
+#NG;Akwa Ibom State
+Etinan;4.843;7.853;103
+Utu Etim Ekpo;5.005;7.610;0
+#NG;Enugu State
+Ete;7.090;7.453;98
+#NG;Lagos
+Eti-Osa;6.531;3.326;0
+#NL;Gelderland
+Etten;51.917;6.336;15
+#NO;Vestland
+Etne;59.665;5.937;13
+#PE;Lambayeque
+Eten;-6.908;-79.864;137
+#RU;Khabarovsk
+Etyrken;51.522;131.526;6
+#RU;Stavropol Kray
+Etoka;43.913;43.037;32
+#TM;Balkan
+Etrek;37.662;54.764;125
+#TR;Adana
+Etekli;37.423;35.238;6
+#TR;Ankara
+Etlik;39.982;32.825;322
+Etimesgut;39.953;32.633;0
+#TR;Antalya
+Etler;37.143;31.060;7
+#TR;Canakkale
+Etili;39.986;26.897;0
+#TR;Istanbul
+Etiler;41.084;29.036;113
+#US;California
+Etna;41.457;-122.895;7
+#US;Georgia
+Eton;34.825;-84.763;9
+#US;Indiana
+Etna Green;41.279;-86.046;6
+#US;Maine
+Etna;44.821;-69.111;11
+#US;New York
+Van Etten;42.199;-76.552;5
+#US;North Carolina
+Etowah;35.318;-82.594;69
+#US;Ohio
+Etna;39.957;-82.682;12
+#US;Pennsylvania
+Etna;40.504;-79.949;34
+#US;Tennessee
+Etowah;35.323;-84.525;35
+#US;Virginia
+Ettrick;37.240;-77.430;67
+#US;Wisconsin
+Ettrick;44.168;-91.269;5
+#US;Wyoming
+Ethete;43.025;-108.773;16
+#VU;Shefa
+Eton;-17.750;168.550;40
+
+etmantan;Edmonton;CA
+etobikoke;Etobicoke;CA
+etinpurk;Edinburgh;GB
+etinparo;Edinburgh;GB
+etens;Athens;GR
+etalanta;Atlanta;US
+etlanta;Atlanta;US
+ethekwini;Durban;ZA

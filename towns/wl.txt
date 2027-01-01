@@ -1,0 +1,51 @@
+#ID;East Java
+Wlingi;-8.078;112.331;0
+#PL;Greater Poland
+Włoszakowice;51.928;16.365;32
+Władysławów;52.103;18.476;16
+#PL;Lesser Poland
+Włosienica;50.018;19.317;15
+#PL;Lower Silesia
+Wleń;51.016;15.675;19
+Włodowice;50.575;16.476;8
+#PL;Lublin
+Włodawa;51.550;23.550;131
+#PL;Pomerania
+Władysławowo;54.791;18.401;149
+#PL;Silesia
+Włodowice;50.556;19.452;12
+Góra Włodowska;50.577;19.448;6
+#PL;Świętokrzyskie
+Włoszczowa;50.853;19.966;107
+
+wlwnghwngh;Wollongong;AU
+wlwngwng;Wollongong;AU
+wlawyknsyw;Villavicencio;CO
+wlayt styf;Sétif;DZ
+wlayt whran;Oran;DZ
+wlayt aljlft;Djelfa;DZ
+wlayt bskrt;Biskra;DZ
+wlayt batnt;Batna;DZ
+wlnsyh;Valencia;ES
+wlwrhmptwn;Wolverhampton;GB
+wlnys;Vilnius;LT
+wlyngtwn;Wellington;NZ
+wlwgda;Vologda;RU
+wlgwgrad;Volgograd;RU
+wladimir;Vladimir;RU
+wladymir;Vladimir;RU
+wlodzimierz;Vladimir;RU
+wladymyr;Vladimir;RU
+wldymyr;Vladimir;RU
+wladikafkaz;Vladikavkaz;RU
+wladikawkas;Vladikavkaz;RU
+wladikawkaz;Vladikavkaz;RU
+wladykaukaz;Vladikavkaz;RU
+wladyqfqaz;Vladikavkaz;RU
+wldyqwwqz;Vladikavkaz;RU
+wlykya nwwgwrd;Velikiy Novgorod;RU
+wladiwostok;Vladivostok;RU
+wladywostok;Vladivostok;RU
+wladywstwk;Vladivostok;RU
+wldywwstwq;Vladivostok;RU
+wlnsyh;Valencia;VE

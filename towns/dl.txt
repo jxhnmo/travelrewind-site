@@ -1,0 +1,34 @@
+#CZ;Liberec Region
+Dlouhý Most;50.712;15.076;6
+#CZ;Olomouc Region
+Dlouhá Loučka;49.818;17.188;20
+#CZ;Pardubice Region
+Dlouhá Třebová;49.940;16.423;13
+Dlouhoňovice;50.070;16.442;8
+Dlouhá Loučka;49.701;16.641;6
+#CZ;Plzeň Region
+Dlouhá Ves;49.196;13.509;9
+#ID;East Java
+Dlemmer;-7.153;112.861;0
+Dlemer;-6.963;112.847;0
+#MK;Kichevo
+Gorni Dlapkin Dol;41.559;20.935;6
+#PL;Lower Silesia
+Długołęka;51.179;17.191;26
+#PL;Mazovia
+Długosiodło;52.760;21.592;20
+#PL;Opole Voivodeship
+Długomiłowice;50.283;18.149;16
+#PL;Subcarpathia
+Długie;49.579;22.043;26
+#PL;Łódź Voivodeship
+Dłutów;51.559;19.392;10
+#SK;Bratislava Region
+Dlhé diely;48.155;17.046;300
+#SK;Nitra Region
+Dlhá nad Váhom;48.172;17.864;9
+#SK;Prešov Region
+Zbudské Dlhé;49.077;21.960;8
+
+dlhy aljdydt;New Delhi;IN
+dlhy;Delhi;IN

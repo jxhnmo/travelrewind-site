@@ -1,0 +1,1271 @@
+#AD;Ordino
+Ordino;42.556;1.533;31
+#AL;Elbasan County
+Orenjë;41.285;20.212;0
+#AL;Lezhë County
+Orosh;41.833;20.083;0
+#AL;Vlorë County
+Orikum;40.325;19.471;26
+#AM;Aragatsotn
+Orgov;40.347;44.256;5
+#AR;Buenos Aires F.D.
+Villa Ortúzar;-34.580;-58.468;225
+#AR;Cordoba
+Ordoñez;-32.841;-62.866;23
+#AR;Entre Rios
+Oro Verde;-31.825;-60.516;25
+#AT;Lower Austria
+Orth an der Donau;48.145;16.701;23
+#AT;Styria
+Ortgraben;47.450;16.050;13
+#AT;Upper Austria
+Ort im Innkreis;48.317;13.434;9
+#AU;New South Wales
+Oran Park;-34.006;150.740;47
+Orchard Hills;-33.782;150.711;19
+Orangeville;-34.031;150.602;12
+Upper Orara;-30.283;153.000;8
+Orient Point;-34.909;150.750;6
+#AU;Queensland
+Ormeau;-27.768;153.243;142
+Ormiston;-27.517;153.250;57
+Ormeau Hills;-27.797;153.257;31
+#AU;South Australia
+Orroroo;-32.734;138.614;6
+#AU;Tasmania
+Orford;-42.560;147.872;6
+#AU;Victoria
+Ormond;-37.904;145.039;83
+Park Orchards;-37.777;145.215;37
+Orbost;-37.696;148.457;22
+#AU;Western Australia
+Orelia;-32.233;115.822;45
+Orana;-34.996;117.859;20
+Orange Grove;-32.033;116.022;5
+#AZ;Beyləqan
+Orjonikidze;39.636;47.712;16
+#AZ;Nakhchivan
+Ordubad;38.910;46.023;108
+#BA;Federation of B&H
+Orahovica Donja;44.653;18.370;56
+Orguz;43.774;16.863;44
+Orašac;44.630;16.074;39
+Orašje;45.034;18.693;36
+#BE;Flanders
+Ordingen;50.813;5.235;9
+Orsmaal-Gussenhoven;50.805;5.062;9
+#BE;Wallonia
+Oreye;50.732;5.358;34
+Orp-le-Grand;50.703;4.989;25
+Orcq;50.603;3.349;24
+Orgeo;49.834;5.306;13
+Orbais;50.638;4.764;12
+Ormeignies;50.595;3.752;11
+Ortho;50.125;5.613;9
+Orroir;50.750;3.481;9
+Villers-devant-Orval;49.619;5.330;6
+#BG;Vratsa
+Oryahovo;43.738;23.959;50
+#BQ;Sint Eustatius
+Oranjestad;17.483;-62.986;11
+#BR;Minas Gerais
+Novo Oriente de Minas;-17.415;-41.215;103
+Orizânia;-20.506;-42.210;84
+São João do Oriente;-19.339;-42.158;71
+Oratórios;-20.431;-42.806;49
+#BR;Pernambuco
+Orocó;-8.616;-39.600;136
+#BR;Piauí
+Novo Oriente do Piauí;-6.450;-41.929;61
+#BR;São Paulo
+Oriente;-22.153;-50.091;61
+Orindiúva;-20.182;-49.351;60
+#BW;Central
+Orapa;-21.311;25.376;86
+#CA;Alberta
+Ormsby Place;53.499;-113.642;53
+#CA;New Brunswick
+Oromocto;45.835;-66.479;88
+#CA;Quebec
+Orford;45.383;-72.201;50
+Ormstown;45.133;-73.999;17
+#CH;Basel-Landschaft
+Ormalingen;47.469;7.872;18
+#CH;Bern
+Orpund;47.139;7.308;25
+Orvin;47.161;7.214;12
+#CH;Valais
+Orsières;46.029;7.144;27
+#CH;Vaud
+Orbe;46.725;6.531;51
+Oron-la-Ville;46.571;6.826;12
+Orny;46.668;6.526;0
+#CI;Lagunes District
+Oress-Krobou;5.732;-4.395;75
+Orbaff;5.402;-4.414;41
+#CI;Woroba
+Orosaniso;8.816;-7.729;9
+#CN;Heilongjiang
+Oroin Xibe;46.323;124.253;0
+#CN;Tibet
+Orong;29.121;93.715;0
+#CO;Casanare Department
+Orocué;4.790;-71.339;28
+#CO;Tolima Department
+Ortega;3.934;-75.220;69
+#CR;Alajuela Province
+Orotina;9.912;-84.523;61
+#CR;Cartago Province
+Orosi;9.796;-83.854;44
+#CY;Larnaka
+Ormidhia;34.992;33.777;42
+#CY;Nicosia
+Oroúnta;35.101;33.094;7
+#CZ;Central Bohemia
+Ořech;50.020;14.297;10
+#CZ;Hradec Králové Region
+Týniště nad Orlicí;50.151;16.078;63
+Kostelec nad Orlicí;50.123;16.213;62
+Třebechovice pod Orebem;50.201;15.992;56
+Rokytnice v Orlických Horách;50.165;16.466;21
+Doudleby nad Orlicí;50.107;16.261;18
+Čermná nad Orlicí;50.075;16.132;11
+Albrechtice nad Orlicí;50.140;16.064;11
+Lípa nad Orlicí;50.133;16.104;6
+Deštné v Orlických horách;50.305;16.350;6
+#CZ;Pardubice Region
+Ústí nad Orlicí;49.974;16.394;140
+Jablonné nad Orlicí;50.030;16.601;31
+Brandýs nad Orlicí;50.002;16.285;14
+Klášterec nad Orlicí;50.112;16.554;9
+Jamné nad Orlicí;50.040;16.633;7
+Orlické Podhůří;50.003;16.351;7
+Orel;49.919;15.839;7
+#CZ;South Moravian
+Ořechov;49.111;16.523;24
+Ořešín;49.278;16.606;6
+#CZ;Zlín
+Velký Ořechov;49.109;17.668;7
+Ořechov;49.031;17.301;7
+#DE;Baden-Wurttemberg
+Ortenberg;48.452;7.972;33
+Orsingen-Nenzingen;47.843;8.959;31
+#DE;Bavaria
+Ortenburg;48.546;13.223;73
+Ornbau;49.176;10.658;17
+#DE;Brandenburg
+Ortrand;51.375;13.760;25
+#DE;Hesse
+Ortenberg;50.356;9.056;92
+#DE;Rheinland-Pfalz
+Orenhofen;49.900;6.650;13
+Orbis;49.700;8.000;7
+Ormont;50.326;6.442;4
+Orfgen;50.667;7.533;3
+Orlenbach;50.167;6.383;2
+Orsfeld;50.033;6.617;2
+#DE;Saarland
+Orscholz;49.506;6.525;36
+#DE;Saxony-Anhalt
+Oranienbaum;51.799;12.406;35
+#DE;Schleswig-Holstein
+Sankt Peter-Ording;54.304;8.641;41
+#DE;Thuringia
+Neustadt an der Orla;50.736;11.746;73
+Orlamünde;50.775;11.519;13
+#DK;Central Jutland
+Ørum;56.481;9.625;15
+#DK;South Denmark
+Ørbæk;55.258;10.671;17
+#DK;Zealand
+Ørslev;55.044;11.968;18
+#EC;Orellana Province
+Puerto Francisco de Orellana;-0.450;-76.997;481
+#EE;Raplamaa
+Orgita;58.929;24.429;5
+#EE;Saare
+Orissaare;58.559;23.083;11
+#ES;Andalusia
+Órgiva;36.903;-3.424;56
+Oria;37.485;-2.293;24
+Orcera;38.317;-2.665;21
+Orce;37.721;-2.478;13
+Alicún de Ortega;37.609;-3.136;6
+#ES;Aragon
+Orihuela del Tremedal;40.550;-1.650;6
+Orrios;40.589;-0.986;2
+Orera;41.298;-1.478;1
+Orés;42.278;-1.002;1
+Orcajo;41.110;-1.489;0
+#ES;Basque Country
+Ortuella;43.311;-3.056;84
+Orio;43.279;-2.125;46
+Urduña / Orduña;42.994;-3.010;41
+Orendain;43.079;-2.112;2
+Ordizia;43.054;-2.176;0
+Ormaiztegi;43.043;-2.257;0
+Orexa;43.094;-2.011;0
+#ES;Castille and León
+Villarejo de Órbigo;42.446;-5.905;33
+Hospital de Órbigo;42.464;-5.886;11
+Villares de Órbigo;42.470;-5.910;8
+Ortigosa del Monte;40.842;-4.177;5
+Santa María de Ordás;42.727;-5.823;4
+Torrecilla de la Orden;41.219;-5.224;3
+Espino de la Orbada;41.107;-5.425;3
+Ortigosa de Pestaño;41.087;-4.395;1
+Orbita;40.998;-4.648;1
+Pozuelo de la Orden;41.821;-5.259;1
+#ES;Castille-La Mancha
+Quintanar de la Orden;39.594;-3.042;127
+Oropesa;39.917;-5.174;28
+Orgaz;39.648;-3.876;28
+La Calzada de Oropesa;39.898;-5.278;6
+Herreruela de Oropesa;39.889;-5.243;5
+Torralba de Oropesa;39.934;-5.154;3
+Orea;40.557;-1.727;3
+#ES;Catalonia
+Oristà;41.933;2.067;6
+Ordis;42.218;2.907;3
+Òrrius;41.550;2.350;3
+Orpí;41.519;1.575;2
+Orís;42.060;2.221;0
+#ES;Extremadura
+Orellana la Vieja;39.006;-5.534;32
+#ES;Galicia
+Ordes;43.077;-8.409;126
+Santa Marta de Ortigueira;43.683;-7.850;77
+Oroso;42.983;-8.433;64
+#ES;La Rioja
+Ortigosa;42.176;-2.705;0
+#ES;Madrid
+Orcasitas;40.369;-3.712;231
+Orcasur;40.372;-3.698;144
+Colmenar de Oreja;40.107;-3.385;70
+Orusco;40.283;-3.205;7
+#ES;Navarre
+Orkoien;42.824;-1.705;40
+Ororbia;42.816;-1.748;8
+Orísoain;42.601;-1.604;1
+Orbara;42.967;-1.242;1
+Oronz;42.869;-1.097;1
+#ES;Valencia
+Oropesa del Mar;40.091;0.141;88
+Orba;38.780;-0.063;21
+Orcheta;38.564;-0.263;13
+#FI;Ostrobothnia
+Oravais;63.301;22.378;21
+#FI;Pirkanmaa
+Orivesi;61.678;24.357;88
+#FI;Southwest Finland
+Oripää;60.850;22.683;13
+#FR;Auvergne-Rhône-Alpes
+Orcines;45.782;3.012;33
+Ornex;46.273;6.100;29
+Orcet;45.704;3.169;28
+Orliénas;45.659;4.718;21
+Orléat;45.861;3.421;18
+Orcier;46.313;6.489;8
+Orbeil;45.562;3.277;7
+#FR;Bourgogne-Franche-Comté
+Ornans;47.107;6.143;42
+Orgelet;46.521;5.610;18
+Orchamps-Vennes;47.130;6.525;17
+Thorigny-sur-Oreuse;48.293;3.401;13
+Orchamps;47.148;5.659;10
+Dompierre-les-Ormes;46.360;4.483;8
+Ormoy;47.953;3.574;7
+#FR;Brittany
+Orgères;47.998;-1.668;31
+#FR;Centre-Val de Loire
+Ormes;47.942;1.818;32
+Orval;46.726;2.471;20
+Orgères-en-Beauce;48.146;1.684;11
+Orchaise;47.591;1.199;9
+Orsennes;46.476;1.683;8
+Orbigny;47.210;1.235;8
+#FR;Grand Est
+Orbey;48.127;7.165;37
+Revigny-sur-Ornain;48.830;4.986;37
+Vitry-sur-Orne;49.266;6.111;24
+Orschwihr;47.935;7.233;10
+Charly-Oradour;49.174;6.238;6
+Origny-le-Sec;48.466;3.774;6
+Orschwiller;48.242;7.385;6
+#FR;Hauts-de-France
+Orchies;50.467;3.233;77
+Orry-la-Ville;49.133;2.511;35
+Origny-Sainte-Benoite;49.833;3.500;18
+Origny-en-Thiérache;49.893;4.016;15
+Ors;50.101;3.634;8
+Oresmaux;49.768;2.270;8
+Orrouy;49.291;2.858;6
+Orvillers-Sorel;49.578;2.708;6
+Oroër;49.496;2.162;6
+#FR;New Aquitaine
+Orthez;43.488;-0.773;119
+Bort-les-Orgues;45.400;2.496;37
+Oradour-sur-Glane;45.933;1.031;21
+Oradour-sur-Vayres;45.732;0.867;17
+Les Ormes;46.972;0.606;15
+Orthevielle;43.553;-1.148;8
+Orignolles;45.231;-0.234;6
+Orist;43.642;-1.176;6
+Orègue;43.394;-1.135;6
+Ordiarp;43.186;-0.944;6
+#FR;Normandy
+Blainville-sur-Orne;49.229;-0.301;46
+Fleury-sur-Orne;49.149;-0.375;45
+Orbec;49.017;0.417;27
+May-sur-Orne;49.101;-0.375;18
+Saint-André-sur-Orne;49.117;-0.382;17
+Orival;49.724;1.205;11
+Clinchamps-sur-Orne;49.079;-0.402;10
+Orval;49.014;-1.471;8
+Amayé-sur-Orne;49.085;-0.439;7
+#FR;Occitanie
+Saint-Orens-de-Gameville;43.552;1.534;126
+Conques-sur-Orbiel;43.267;2.417;22
+Orleix;43.279;0.120;18
+Ortaffa;42.580;2.925;12
+Ornaisons;43.181;2.837;11
+Orsan;44.132;4.666;11
+Orgueil;43.906;1.411;10
+Luc-sur-Orbieu;43.177;2.786;8
+Ordan-Larroque;43.687;0.461;8
+#FR;Pays de la Loire
+Saint-Aubin-des-Ormeaux;46.992;-1.043;12
+Lignières-Orgères;48.542;-0.207;8
+Saint-Pierre-sur-Orthe;48.211;-0.207;6
+#FR;Provence-Alpes-Côte d'Azur
+Oraison;43.917;5.918;44
+Orgon;43.791;5.039;30
+Saint-Étienne-les-Orgues;44.045;5.780;9
+Orcières;44.685;6.325;9
+#FR;Île-de-France
+Juvisy-sur-Orge;48.683;2.383;124
+Ormesson-sur-Marne;48.786;2.545;99
+Épinay-sur-Orge;48.673;2.311;95
+Villemoisson-sur-Orge;48.666;2.337;72
+Longpont-sur-Orge;48.642;2.293;61
+Orgeval;48.922;1.978;51
+Villiers-sur-Orge;48.660;2.300;40
+Leuville-sur-Orge;48.617;2.267;40
+Orgerus;48.839;1.701;24
+Lumigny-Nesles-Ormeaux;48.733;2.950;14
+Ormoy;48.575;2.452;13
+Orphin;48.578;1.781;10
+Ormoy-la-Rivière;48.405;2.150;9
+Orcemont;48.588;1.810;9
+Les Ormes-sur-Voulzie;48.464;3.230;9
+Orly-sur-Morin;48.904;3.231;6
+#GB;England
+Water Orton;52.516;-1.740;34
+Ormesby St Margaret;52.675;1.688;28
+Orsett;51.512;0.368;13
+Orwell;52.136;-0.011;10
+Orford;52.096;1.534;7
+Orleton;52.300;-2.750;6
+Orgreave;53.383;-1.367;0
+#GB;Scotland
+Ormiston;55.913;-2.940;20
+#GE;Kvemo Kartli
+Zemo Orozmani;41.298;44.181;6
+#GE;Samegrelo and Zemo Svaneti
+Orsant’ia;42.468;41.674;12
+#GE;Samtskhe-Javakheti
+Orojalari;41.300;43.620;8
+#GR;Attica
+Markópoulo Oropoú;38.290;23.825;23
+Skála Oropoú;38.320;23.788;14
+Oropós;38.303;23.755;11
+#GR;Central Greece
+Orchomenós;38.493;22.980;94
+Oreoí;38.950;23.092;28
+#GR;Central Macedonia
+Ormýlia;40.295;23.543;42
+Órma;40.951;21.926;6
+Oreiní;41.195;23.592;6
+#GR;East Macedonia and Thrace
+Orménio;41.720;26.215;8
+Orfánio;40.776;23.951;7
+#GR;Epirus
+Néos Oropós;39.151;20.736;14
+Oropós;39.164;20.718;8
+#GR;Peloponnese
+Loutrá Oraías Elénis;37.865;22.996;10
+#GR;South Aegean
+Ornós;37.424;25.322;10
+Órmos Korthíou;37.774;24.950;9
+#GR;West Macedonia
+Argos Orestiko;40.454;21.259;75
+#GT;Santa Rosa Department
+Oratorio;14.228;-90.176;102
+#GU;Chalan Pago-Ordot
+Chalan Pago-Ordot Village;13.447;144.759;68
+#HN;Choluteca Department
+Orocuina;13.482;-87.105;17
+#HN;Colón Department
+Bonito Oriental;15.748;-85.736;37
+#HN;Cortés Department
+Oropéndolas;15.017;-87.933;13
+#HN;El Paraíso Department
+Oropolí;13.817;-86.817;60
+#HN;Francisco Morazán Department
+Orica;14.700;-86.950;23
+#HN;La Paz Department
+Mercedes de Oriente;13.910;-87.776;11
+#HN;Santa Bárbara Department
+San José de Oriente;15.033;-88.117;9
+#HN;Yoro Department
+Bálsamo Oriental;15.483;-86.333;15
+#HR;Brod-Posavina
+Oriovac;45.166;17.760;15
+Orubica;45.148;17.459;5
+#HR;Dubrovnik-Neretva
+Orebić;42.977;17.186;18
+Orašac;42.702;18.008;7
+#HR;Karlovac
+Orišje;45.405;15.291;0
+#HR;Koprivnica-Križevci
+Sveti Petar Orehovec;46.079;16.454;2
+#HR;Krapina-Zagorje
+Oroslavje;45.997;15.915;33
+#HR;Međimurje
+Orehovica;46.332;16.507;18
+#HR;Virovitica-Podravina
+Orahovica;45.530;17.880;34
+#HR;Zagreb County
+Orešje;45.816;15.802;11
+Orle;45.683;16.233;1
+#HU;Borsod-Abaúj-Zemplén
+Ormosbánya;48.350;20.650;15
+#HU;Budapest
+Országút;47.511;19.027;117
+Orczynegyed;47.485;19.088;92
+Orbánhegy;47.495;19.006;61
+#HU;Bács-Kiskun
+Orgovány;46.751;19.473;35
+Öregcsertő;46.518;19.115;8
+Ordas;46.636;18.946;5
+#HU;Nógrád
+Őrhalom;48.078;19.411;11
+#HU;Pest County
+Őrbottyán;47.687;19.282;84
+Örkény;47.130;19.433;49
+#HU;Szabolcs-Szatmár-Bereg
+Őr;47.972;22.187;14
+#ID;East Java
+Oro Timur;-6.895;113.571;0
+Oro;-6.975;113.837;0
+#ID;East Nusa Tenggara
+Orolaleng;-8.245;123.766;0
+#ID;West Nusa Tenggara
+Orong;-8.413;117.130;0
+#ID;West Papua
+Oransbari;-1.344;134.259;0
+#IE;Connacht
+Oranmore;53.268;-8.920;50
+#IE;Leinster
+Cherry Orchard;53.336;-6.378;79
+#IL;Jerusalem
+Ora;31.755;35.156;14
+#IL;Northern District
+Or HaGanuz;33.005;35.447;6
+#IL;Southern District
+Or HaNer;31.557;34.602;8
+#IN;Goa
+Orgao;15.514;73.959;46
+#IN;Gujarat
+Orvad;20.453;72.920;54
+#IN;Jharkhand
+Orla;23.723;85.489;58
+#IN;Kerala
+Orumanayūr;10.570;76.029;141
+#IN;Madhya Pradesh
+Orchha;25.352;78.640;115
+Ordnance Factory Itarsi;22.573;77.865;79
+#IN;Tamil Nadu
+Orīkkai;12.802;79.711;126
+Orathanadu;10.623;79.255;102
+#IN;Uttar Pradesh
+Oran;25.369;80.742;65
+#IR;East Azerbaijan
+Ordaklū;38.425;45.808;60
+#IR;Kerman
+Orzū’īyeh;28.453;56.360;69
+#IT;Abruzzo
+Ortona;42.351;14.403;133
+Orsogna;42.223;14.281;35
+Ortucchio;41.955;13.647;18
+Oricola;42.049;13.039;4
+Ortona dei Marsi;41.998;13.729;2
+#IT;Apulia
+Oria;40.500;17.643;147
+Ordona;41.315;15.628;27
+Orsara di Puglia;41.282;15.268;25
+Ortelle;40.034;18.391;10
+#IT;Calabria
+Oriolo;40.053;16.447;22
+Ortomatera;39.325;16.214;9
+Orsomarso;39.799;15.907;9
+#IT;Campania
+Torre Orsaia;40.133;15.473;14
+Orria;40.300;15.171;6
+#IT;Friuli Venezia Giulia
+Orcenico Inferiore;45.950;12.765;21
+Orsaria;46.039;13.382;10
+Orzano;46.067;13.345;6
+#IT;Lazio
+Orte;42.461;12.386;39
+Orte Scalo;42.435;12.408;33
+Oriolo Romano;42.163;12.139;31
+Orvinio;42.130;12.938;4
+#IT;Liguria
+Ortovero;44.054;8.100;10
+Orco Feglino;44.220;8.325;8
+Orero;44.408;9.267;1
+#IT;Lombardy
+Orzinuovi;45.402;9.923;100
+Origgio;45.597;9.016;74
+Jerago Con Orago;45.705;8.796;49
+Ornago;45.600;9.421;45
+Ortomercato;45.453;9.231;42
+Orzivecchi;45.421;9.963;24
+Orsenigo;45.778;9.180;21
+Orio Litta;45.162;9.554;20
+Orio al Serio;45.675;9.691;17
+Orino;45.881;8.716;7
+Orezzo;45.805;9.822;5
+Ornica;45.989;9.578;2
+#IT;Molise
+Oratino;41.586;14.595;9
+#IT;Piedmont
+Barriera di Orbassano;45.049;7.635;250
+Orti;44.928;8.624;41
+Ornavasso;45.968;8.416;31
+Ormea;44.149;7.912;13
+Orio Canavese;45.329;7.860;8
+Orta San Giulio;45.797;8.414;7
+Orsara Bormida;44.690;8.563;2
+#IT;Sardinia
+Orosei;40.378;9.692;58
+Orgosolo;40.205;9.354;43
+Orani;40.252;9.181;29
+Orroli;39.692;9.250;24
+Orune;40.408;9.370;23
+Orotelli;40.307;9.121;21
+Ortueri;40.035;8.986;13
+Ortacesus;39.539;9.087;9
+#IT;The Marches
+Orciano di Pesaro;43.689;12.972;14
+Ortezzano;43.030;13.605;3
+#IT;Trentino-Alto Adige
+Ortisei;46.576;11.672;43
+Ora;46.347;11.297;32
+Oris;46.630;10.646;8
+#IT;Tuscany
+Orbetello;42.442;11.221;58
+Orentano;43.779;10.659;17
+Orbetello Scalo;42.448;11.248;15
+Orzignano;43.774;10.424;10
+Ortignano Raggiolo;43.680;11.749;9
+Orciano Pisano;43.494;10.512;4
+#IT;Umbria
+Orvieto;42.719;12.112;54
+Orvieto Scalo;42.721;12.134;23
+#IT;Veneto
+Orsago;45.930;12.427;35
+Ormelle;45.778;12.424;22
+Orgiano;45.334;11.460;19
+#JM;Hanover
+Orange Bay;18.367;-78.308;25
+#JM;Saint Mary Parish
+Oracabessa;18.403;-76.946;41
+#KE;Nyandarua County
+Ol Joro Orok;-0.075;36.363;21
+#KE;West Pokot County
+Ortum;1.437;35.356;34
+#KG;Batken
+Orozbekovo;40.057;71.669;35
+Ormosh;39.946;71.261;0
+#MK;
+Orashac;42.062;21.800;12
+#MK;Bitola
+Gorno Orizari;41.052;21.345;21
+Dolno Orizari;41.050;21.379;12
+#MK;Chashka
+Oreše;41.619;21.419;6
+#MK;Grad Skopje
+Orizari;41.923;22.446;43
+#MK;Radovish
+Oraovica;41.626;22.513;38
+#MK;Veles
+Gorno Orizari;41.686;21.735;20
+#MN;Bayankhongor
+Örgön;44.736;100.391;0
+#MN;Central Aimak
+Orgil;48.454;105.318;0
+#MN;Darhan Uul
+Orhon;49.833;106.136;32
+#MN;Khövsgöl Province
+Orgil;48.587;99.351;0
+#MN;Selenge Province
+Orhontuul;48.950;104.976;0
+#MX;Baja California
+Licenciado Gustavo Díaz Ordaz;30.975;-116.156;14
+#MX;Baja California Sur
+Díaz Ordaz;27.647;-113.450;10
+#MX;Campeche
+Licenciado Gustavo Díaz Ordaz (18 de Marzo);18.632;-91.003;12
+General Ortiz Ávila;18.968;-90.726;5
+#MX;Chiapas
+Nuevo Orizaba;16.082;-90.633;10
+Josefa Ortiz de Domínguez (La Esmeralda);15.994;-93.723;7
+Monte Ordóñez;15.564;-92.175;5
+#MX;Chihuahua
+Congregación Ortíz;28.254;-105.519;26
+Orranteño;28.183;-105.339;16
+#MX;Colima
+Cerro de Ortega;18.750;-103.719;76
+#MX;Durango
+Orizaba;23.957;-104.074;15
+Oriente Aguanaval;24.900;-103.236;9
+#MX;Guanajuato
+Orduña de Abajo;20.758;-100.783;15
+La Ordeña;20.690;-101.118;12
+La Ortiga;19.962;-101.001;12
+Orduña de Arriba;20.765;-100.793;12
+Ordeñita de Barajas;20.348;-101.675;10
+Ex-Hacienda de Ortega (Ejido Ortega);21.275;-100.404;8
+Purísima de Ramírez (Los Oriones);20.433;-101.640;7
+La Ordeña;20.099;-101.279;6
+#MX;Guerrero
+Los Órganos de San Agustín;16.935;-99.824;15
+El Potrero Oriental;17.162;-99.497;6
+#MX;Hidalgo
+San Felipe Orizatlán;21.171;-98.608;67
+Orizabita;20.583;-99.208;10
+Oriental de Zapata;19.985;-99.032;10
+González Ortega;20.369;-98.986;6
+Real de Oriente;20.106;-98.725;5
+#MX;Jalisco
+La Paz de Ordaz;20.345;-102.531;12
+La Orilla del Agua;21.384;-101.953;9
+Colonia Cuisillos (Huaxtla de Orendain);20.724;-103.655;5
+#MX;Michoacán
+Pastor Ortiz;20.303;-101.597;66
+El Cerrito de Catipuato (Cerrito de Ortiz);20.031;-102.282;5
+Razo del Órgano (Veintiuno de Mayo);19.041;-102.514;5
+#MX;Morelos
+Colonia Josefa Ortiz de Domínguez;18.906;-99.150;7
+#MX;México
+Gunyo Oriente;20.117;-99.815;6
+#MX;Oaxaca
+Villa Díaz Ordaz;16.996;-96.433;27
+#MX;Puebla
+Oriental;19.376;-97.621;100
+González Ortega;19.343;-97.270;20
+San Diego el Organal;18.731;-98.517;20
+Gómez Oriente;19.778;-97.481;8
+San Isidro el Organal;18.537;-98.623;6
+#MX;Querétaro
+El Organal;20.477;-100.054;25
+#MX;Quintana Roo
+Jesús González Ortega;18.487;-88.669;6
+#MX;Sinaloa
+Orba (Infiernito);25.689;-108.363;14
+Gustavo Díaz Ordaz;25.267;-108.096;12
+#MX;Sonora
+Ortiz;28.289;-110.714;11
+Adolfo Oribe de Alva;30.936;-113.007;7
+#MX;Tabasco
+Oriente 1ra. Sección;18.339;-93.201;20
+Oriente 6ta. Sección (Los Mulatos);18.167;-93.236;14
+Oriente 1ra. Sección (Santo Domingo);18.264;-93.203;12
+Oriente 2da. Sección (Palma Huaca);18.329;-93.185;12
+Oriente 2da. Sección (San Cayetano);18.187;-93.229;12
+Oriente 5ta. Sección (La Candelaria);18.219;-93.217;10
+#MX;Tamaulipas
+Ciudad Gustavo Díaz Ordaz;26.232;-98.596;115
+El Campanario y Oradel;27.473;-99.620;70
+#MX;Tlaxcala
+Alpotzonga de Lira y Ortega;19.372;-98.433;10
+#MX;Veracruz
+Orilla del Monte;19.658;-97.293;25
+La Orduña;19.452;-96.936;16
+Gustavo Díaz Ordaz;17.684;-94.330;10
+Infonavit Orquideas;19.211;-96.214;6
+Oriente Meridiano;20.288;-97.486;5
+Oriente Medio Día;20.275;-97.484;5
+El Oriente;20.747;-97.504;5
+#MX;Yucatán
+San José Oriente;20.861;-89.103;10
+#MX;Zacatecas
+Villa González Ortega;22.513;-101.914;62
+Gonzales Ortega;23.181;-102.476;41
+Teúl de González Ortega;21.464;-103.461;34
+J. Jesús González Ortega (San Mateo);22.887;-103.485;11
+González Ortega (Machines);22.668;-102.719;9
+Oran;23.972;-102.905;5
+#MY;Perlis
+Kampung Oran;6.465;100.246;52
+#NA;Karas Region
+Oranjemund;-28.552;16.427;85
+#NC;South Province
+Orphelinat;-22.282;166.444;14
+#NG;Akwa Ibom State
+Oron;4.822;8.235;0
+#NG;Delta
+Orerokpe;5.637;5.890;59
+#NG;Imo State
+Orlu;5.796;7.035;94
+Orodo;5.617;7.033;85
+#NG;Ondo State
+Ore;6.747;4.876;139
+#NI;Masaya Department
+San Juan de Oriente;11.906;-86.073;21
+#NL;Friesland
+Oranjewoud;52.946;5.950;16
+#NL;Gelderland
+Orden;52.201;5.934;64
+#NL;North Brabant
+Orthen;51.706;5.305;15
+#NL;South Holland
+Oranjewijk;52.049;4.654;26
+#NO;Møre og Romsdal
+Ørsta;62.200;6.129;63
+#NO;Nordland
+Ørnes;66.869;13.706;16
+#NO;Rogaland
+Orstad;58.785;5.704;74
+#NO;Trøndelag
+Orkanger;63.307;9.850;82
+#NO;Østfold
+Ørje;59.480;11.660;17
+#NZ;Auckland
+Orewa;-36.581;174.679;126
+Oranga;-36.908;174.790;35
+Oratia;-36.917;174.617;22
+#NZ;Bay of Plenty
+Oropi;-37.839;176.161;25
+#NZ;Wellington Region
+Oriental Bay;-41.292;174.794;14
+#PA;Chiriquí Province
+Orillas del Río;8.361;-82.508;8
+#PA;Los Santos Province
+Oria Arriba;7.507;-80.206;1
+#PE;Apurímac Department
+Oropesa;-14.256;-72.555;0
+#PE;Arequipa
+Orcopampa;-15.266;-72.342;56
+Jatun Orcochiri;-15.750;-71.346;44
+#PE;Ayacucho
+Oronccoy;-13.380;-73.435;0
+#PE;Cuzco Department
+Oropesa;-13.595;-71.764;40
+#PE;Junin
+Orcotuna;-11.969;-75.308;42
+#PE;Lambayeque
+José Leonardo Ortiz;-6.743;-79.851;0
+#PE;Loreto
+Francisco de Orellana;-3.414;-72.769;9
+Orellana;-6.900;-75.167;0
+#PE;Piura
+Los Organos;-4.178;-81.125;0
+#PE;Puno
+Orurillo;-14.728;-70.512;0
+#PH;Eastern Visayas
+Oras;12.141;125.440;90
+#PH;Mimaropa
+Centro1, Santa. Rosa 1, Baco, Oriental Mindoro;13.374;121.063;21
+#PH;Western Visayas
+Orong;9.937;122.829;68
+Oracon;10.478;122.584;20
+#PK;Balochistan
+Ormara;25.210;64.636;130
+#PL;Greater Poland
+Orchowo;52.509;18.016;12
+#PL;Lesser Poland
+Orawka;49.514;19.724;10
+#PL;Mazovia
+Orońsko;51.313;20.991;12
+#PL;Podlasie
+Orla;52.705;23.332;11
+#PL;Pomerania
+Orunia Górna-Gdańsk Południe;54.325;18.616;198
+Orunia-Św. Wojciech-Lipce;54.315;18.637;141
+Orle;54.640;18.171;14
+#PL;Silesia
+Ornontowice;50.194;18.754;53
+Orzech;50.427;18.923;19
+#PL;Subcarpathia
+Orzechówka;49.731;21.945;16
+Orły;49.871;22.803;10
+#PL;Warmia-Masuria
+Orneta;54.115;20.133;94
+Orzysz;53.810;21.948;60
+#PR;Orocovis
+Orocovis;18.227;-66.391;9
+#PS;West Bank
+Oranit;32.132;34.991;90
+#RO;Bacău County
+Orbeni;46.283;27.017;41
+Orășa;46.422;26.744;10
+#RO;Bihor County
+Orvișele;47.132;22.230;7
+#RO;Bistrița-Năsăud County
+Orheiu Bistriței;47.096;24.595;6
+Orosfaia;46.851;24.422;5
+#RO;Botoșani County
+Oroftiana;48.178;26.349;12
+Orășeni-Deal;47.676;26.677;10
+Orășeni-Vale;47.665;26.666;8
+Schit-Orășeni;47.639;26.690;6
+#RO;Brașov County
+Ormeniş;46.017;25.550;33
+#RO;Buzău County
+Oreavu;45.368;27.023;22
+Oratia;45.439;27.018;7
+#RO;Caraș-Severin County
+Oraviţa;45.032;21.689;123
+#RO;Cluj County
+Orman;47.047;23.821;8
+#RO;Dolj
+Orodel;44.233;23.233;12
+#RO;Hunedoara County
+Bucium-Orlea;45.583;22.967;35
+Orăştioara de Sus;45.733;23.167;24
+Sântămăria-Orlea;45.589;22.970;10
+Ormindea;46.054;22.861;7
+#RO;Ialomița County
+Orezu;44.585;26.994;7
+#RO;Iași County
+Orzeni;47.182;27.694;6
+#RO;Mehedinți County
+Orşova;44.723;22.396;124
+Orevița Mare;44.457;22.913;12
+#RO;Mureș County
+Orșova;46.750;24.914;8
+#RO;Olt
+Orlea;43.750;24.383;46
+Orlea Nouă;43.755;24.358;10
+#RO;Prahova
+Orzoaia de Jos;45.004;26.229;6
+#RO;Satu Mare County
+Oraşu Nou;47.833;23.283;67
+#RO;Sibiu County
+Orlat;45.750;23.967;32
+#RO;Suceava
+Ortoaia;47.350;25.433;5
+#RO;Teleorman County
+Orbeasca de Sus;44.150;25.317;82
+Orbeasca de Jos;44.122;25.330;28
+#RO;Timiș County
+Orţişoara;45.964;21.198;40
+#RO;Vrancea
+Oreavu;45.590;27.151;6
+#RO;Vâlcea County
+Orleşti;44.800;24.217;34
+#RS;Vojvodina
+Orlovat;45.242;20.581;22
+#RU;Astrakhan Oblast
+Oranzherei;45.848;47.566;44
+#RU;Buryatiya Republic
+Orlik;52.515;99.826;20
+#RU;Dagestan
+Orota;42.659;46.538;17
+Ortakolo;42.671;46.389;6
+#RU;Irkutsk Oblast
+Ust’-Ordynskiy;52.809;104.747;145
+#RU;Karachayevo-Cherkesiya Republic
+Ordzhonikidzevskiy;43.842;41.896;32
+#RU;Kirov Oblast
+Orlov;58.539;48.892;84
+Orichi;58.401;49.060;78
+#RU;Krasnodar Krai
+Orël-Izumrud;43.460;39.924;46
+#RU;Krasnoyarsk Krai
+Ordzhonikidze;58.458;95.459;14
+#RU;Magadan Oblast
+Orotukan;62.264;151.670;26
+#RU;Mariy-El Republic
+Orshanka;56.917;47.896;68
+#RU;Moscow
+Orekhovo-Borisovo;55.613;37.726;1440
+Orekhovo-Borisovo Severnoye;55.617;37.683;1280
+Orekhovo-Borisovo Yuzhnoye;55.633;37.733;0
+#RU;Moscow Oblast
+Orud’yevo;56.433;37.533;13
+Orevo;56.430;37.466;10
+#RU;Novosibirsk Oblast
+Ordynskoye;54.362;81.887;103
+#RU;Perm Krai
+Orda;57.192;56.905;53
+#RU;Stavropol Kray
+Orlovka;44.691;44.174;32
+#RU;Tomsk Oblast
+Orekhovo;57.222;86.686;6
+#RU;Tver Oblast
+Orsha;56.912;36.229;23
+#RU;Vladimir Oblast
+Orgtrud;56.183;40.615;44
+#RU;Voronezh Oblast
+Orlovo;51.759;39.588;40
+#RU;Zabaykalskiy (Transbaikal) Kray
+Orlovskiy;51.042;114.848;20
+#SE;Dalarna
+Orsa;61.120;14.616;53
+Ornäs;60.509;15.541;11
+#SE;Kalmar
+Orrefors;56.841;15.746;8
+#SE;Skåne
+Örkelljunga;56.283;13.278;52
+#SE;Stockholm
+Or;59.375;17.977;66
+#SE;Uppsala
+Örbyhus;60.224;17.701;20
+Öregrund;60.333;18.433;16
+Örsundsbro;59.733;17.300;13
+#SG;
+Orchard;1.303;103.835;9
+#SI;Municipality of Ormož
+Ormož;46.412;16.152;22
+#SK;Trnava Region
+Horné Orešany;48.467;17.441;19
+Orechová Potôň;48.017;17.538;17
+Dolné Orešany;48.440;17.429;14
+Veľké Orvište;48.619;17.788;11
+#SK;Žilina Region
+Oravská Polhora;49.527;19.441;40
+Oravská Lesná;49.368;19.184;35
+Oravské Veselé;49.466;19.383;30
+Oravský Podzámok;49.259;19.357;14
+#TJ;Khatlon Province
+Orzu;37.558;68.820;60
+#TM;Ahal
+Orazow;38.119;58.349;38
+#TR;Adana
+Oruçlu;37.923;35.683;6
+#TR;Afyonkarahisar Province
+Örenkaya;38.370;30.159;13
+Ortapınar;38.526;30.496;8
+#TR;Amasya
+Ortaova;40.814;35.519;7
+#TR;Ankara
+Örencik;39.780;32.833;11
+#TR;Antalya
+Örenşehir;36.697;31.661;10
+Ortaköy;36.448;30.284;5
+#TR;Artvin
+Ortacalar;41.279;41.379;1
+Ortaköy;41.251;41.984;0
+#TR;Aydın
+Örentaht;37.531;28.359;7
+Ortaklar;37.888;27.502;0
+#TR;Ağrı
+Ortadamla;39.203;43.042;9
+Ortadirek;39.503;43.988;9
+#TR;Bursa Province
+Orhaneli;39.903;28.991;90
+Ormankadı;40.148;28.452;10
+Orhaniye;40.506;29.660;10
+#TR;Canakkale
+Örtülüce;40.382;27.206;12
+#TR;Diyarbakır Province
+Ortaşar;37.744;40.289;10
+Örenkuyu;37.967;39.426;7
+#TR;Düzce
+Orhangazi;40.952;31.383;9
+#TR;Elazığ
+Örençay;38.631;39.053;7
+#TR;Istanbul
+Ortaköy;41.102;28.376;38
+Ormanlı;41.394;28.453;10
+Örencik;41.329;28.481;9
+#TR;Iğdır
+Orta;40.049;43.661;8
+#TR;Kars Province
+Örnek;40.590;43.091;46
+Ortakapı;40.603;43.093;34
+Orta Mahallesi;40.850;43.329;7
+#TR;Kastamonu
+Örencik;41.689;33.643;8
+#TR;Kayseri
+Örenşehir;38.998;36.649;0
+#TR;Kütahya
+Örencik;39.263;29.544;0
+#TR;Mardin
+Ortaköy;37.223;40.784;75
+Ortaca;37.474;41.556;26
+#TR;Muğla
+Ortaköy;37.182;28.423;25
+Ortyakent Yahşi;37.049;27.348;0
+Ören;37.036;27.967;0
+#TR;Sakarya
+Ortaköy;40.973;30.677;0
+#TR;Siirt
+Ormandalı;37.942;42.486;5
+#TR;Sivas
+Ortaköy;39.422;36.234;0
+Ortakent;40.394;38.010;0
+#TR;Zonguldak Province
+Ormanlı;41.165;31.614;0
+#TR;Çankırı
+Orta;40.624;33.109;61
+#TR;Çorum
+Ortaköy;40.274;35.252;0
+#TR;İzmir Province
+Orhanlı;38.168;26.952;13
+#TR;Şanlıurfa
+Örencik;37.213;38.898;19
+Örenlı;36.977;39.278;6
+#TR;Şırnak
+Ortabağ;37.397;42.910;20
+Ortaköy;37.328;43.281;10
+Ortaköy;37.197;42.448;9
+Ortasu;37.370;42.962;8
+Ortaköy;37.221;41.942;6
+#UA;Chernivtsi
+Orshivtsi;48.420;25.631;24
+Orestivka;48.512;26.384;6
+#UA;Crimea
+Orikhove;45.129;33.632;30
+Orlovskoye;45.811;33.973;10
+Oreanda;44.456;34.138;8
+Orlovka;45.669;33.374;8
+Nizhniye Oreshniki;45.044;34.302;6
+Orlianka;45.237;33.565;5
+#UA;Dnipropetrovsk
+Orilske;48.586;34.814;26
+Orestopil;47.957;36.465;6
+#UA;Donetsk
+Velyke Orikhove;48.086;38.133;8
+#UA;Khmelnytskyi
+Orynyn;48.761;26.395;0
+#UA;Kyiv Oblast
+Orane;51.046;30.134;6
+#UA;Luhansk
+Orikhivka;48.291;39.203;17
+#UA;Odesa
+Orlivka;45.317;28.440;30
+Orikhivka;45.807;28.903;24
+#UA;Poltava
+Orzhytsya;49.789;32.698;35
+Orlyk;48.860;34.233;18
+Orikhivka;49.970;33.273;16
+Ordanivka;49.897;34.342;7
+#UA;Rivne Oblast
+Orzhiv;50.752;26.119;38
+#UA;Sevastopol City
+Orlyne;44.447;33.776;21
+Orlivka;44.729;33.582;8
+#UA;Vinnytsia
+Orativ;49.186;29.529;28
+#UA;Volyn
+Samary-Orikhovi;51.845;24.675;11
+#UA;Zakarpattia
+Orosiievo;48.161;22.820;9
+Orikhovytsia;48.651;22.398;6
+#UA;Zaporizhzhia
+Orikhiv;47.576;35.783;145
+Orlianske;47.334;35.099;30
+Orlove;47.068;35.584;11
+#US;Alabama
+Orange Beach;30.294;-87.574;58
+#US;Arizona
+Oracle;32.611;-110.771;37
+Orange Grove Mobile Manor;32.598;-114.661;6
+#US;California
+Orange Cove;36.624;-119.314;96
+Orosi;36.545;-119.287;88
+Oroville East;39.511;-121.475;83
+Orland;39.747;-122.196;76
+South Oroville;39.481;-121.536;57
+#US;Colorado
+Orchard Mesa;39.048;-108.529;68
+Orchard City;38.828;-107.971;30
+Ordway;38.218;-103.756;10
+#US;Connecticut
+Orange;41.278;-73.026;140
+#US;Florida
+Orange City;28.949;-81.299;112
+Orange Park;30.166;-81.706;87
+Ormond-by-the-Sea;29.349;-81.066;74
+Orlovista;28.538;-81.460;61
+Villages of Oriole;26.462;-80.153;48
+Orangetree;26.293;-81.588;44
+Oriole Beach;30.374;-87.091;14
+#US;Hawaii
+Orchidlands Estates;19.561;-155.015;28
+#US;Idaho
+Orofino;46.479;-116.255;31
+#US;Illinois
+Orland Hills;41.585;-87.843;72
+Oregon;42.015;-89.332;36
+Orion;41.355;-90.382;18
+Oreana;39.939;-88.866;8
+Orangeville;42.468;-89.644;8
+#US;Indiana
+Orleans;38.662;-86.452;21
+#US;Iowa
+Orange City;43.007;-96.058;62
+Orleans;43.447;-95.092;6
+#US;Kentucky
+Orchard Grass Hills;38.324;-85.521;17
+Crab Orchard;37.465;-84.507;8
+#US;Maine
+Orono;44.883;-68.672;95
+Old Orchard Beach;43.517;-70.378;86
+Orrington;44.731;-68.826;37
+Orland;44.570;-68.736;22
+#US;Maryland
+Fountainhead-Orchard Hills;39.686;-77.719;57
+Original Northwood;39.340;-76.597;12
+Orchard Ridge;39.313;-76.558;10
+The Orchards;39.368;-76.629;6
+#US;Massachusetts
+Orange;42.590;-72.310;40
+Orleans;41.790;-69.990;16
+#US;Michigan
+Lake Orion;42.784;-83.240;31
+Orchard Lake;42.583;-83.359;22
+Ortonville;42.852;-83.443;15
+#US;Minnesota
+Orono;44.971;-93.604;80
+Ortonville;45.305;-96.445;18
+Oronoco;44.166;-92.535;14
+#US;Missouri
+Oronogo;37.188;-94.470;24
+Oran;37.085;-89.655;13
+Orrick;39.213;-94.123;8
+Oregon;39.987;-95.145;8
+#US;Montana
+Orchard Homes;46.863;-114.048;52
+#US;Nebraska
+Ord;41.603;-98.926;21
+#US;New Hampshire
+Orford;43.905;-72.140;12
+#US;New Jersey
+Oradell;40.959;-74.037;82
+#US;New York
+Orange Lake;41.540;-74.098;70
+Orangeburg;41.046;-73.950;46
+Orchard Park;42.768;-78.744;32
+Oriskany;43.157;-75.333;14
+Orient;41.139;-72.303;7
+Oriskany Falls;42.939;-75.461;7
+#US;North Carolina
+Oriental;35.031;-76.693;9
+#US;Ohio
+Orrville;40.844;-81.764;85
+Mount Orab;39.028;-83.920;37
+Orange;41.450;-81.481;33
+Orwell;41.535;-80.868;16
+#US;Oregon
+Port Orford;42.746;-124.497;11
+#US;Pennsylvania
+Oreland;40.118;-75.178;57
+Orwigsburg;40.655;-76.101;30
+Old Orchard;40.658;-75.262;24
+Orchard Hills;40.586;-79.531;20
+Orangeville;41.078;-76.414;5
+#US;South Carolina
+Orangeburg;33.492;-80.856;135
+#US;Tennessee
+Orlinda;36.601;-86.717;9
+Crab Orchard;35.909;-84.878;8
+#US;Texas
+West Orange;30.082;-93.758;35
+Orange Grove;27.957;-97.937;13
+Ore City;32.800;-94.721;12
+Von Ormy;29.289;-98.644;12
+#US;Utah
+Orangeville;39.227;-111.053;14
+Orderville;37.276;-112.638;6
+#US;Vermont
+Orleans;44.817;-72.233;8
+#US;Virginia
+Orange;38.245;-78.111;49
+#US;Washington
+Port Orchard;47.540;-122.636;136
+Orting;47.098;-122.204;74
+Otis Orchards-East Farms;47.710;-117.080;62
+East Port Orchard;47.523;-122.624;59
+Oroville;48.939;-119.436;17
+#US;West Virginia
+Crab Orchard;37.741;-81.231;27
+#US;Wisconsin
+Oregon;42.926;-89.385;100
+Orfordville;42.628;-89.253;15
+#UY;Lavalleja
+José Batlle y Ordóñez;-33.474;-55.146;22
+#VE;Guárico
+Ortiz;9.622;-67.290;0
+#ZA;Free State
+Oranjeville;-26.994;28.210;62
+#ZA;Gauteng
+Orange Farm;-26.483;27.867;100
+Orient Hills;-26.031;27.603;20
+#ZA;Mpumalanga
+Orinoco A;-24.763;31.065;59
+Orinoco C;-24.740;31.101;29
+Orinoco B;-24.731;31.065;21
+#ZA;Northern Cape
+Orania;-29.814;24.412;21
+
+oruras;Oruro;BO
+orinda;Olinda;BR
+ortolandija;Hortolândia;BR
+oremce;Ürümqi;CN
+orudosu shi;Ordos;CN
+orugin;Holguín;CU
+orhusa;Århus;DK
+orkhus;Århus;DK
+orudamu;Oldham;GB
+orcalim;Jerusalem;IL
+orselim;Jerusalem;IL
+orugallu;Warangal;IN
+orumieh;Orūmīyeh;IR
+oraru;Oral;KZ
+orgoo;Ulan Bator;MN
+ormco;Ormoc;PH
+ormok;Ormoc;PH
+oromoc;Ormoc;PH
+orumokku;Ormoc;PH
+orienta jerusalemo;East Jerusalem;PS
+orasu stalin;Braşov;RO
+orasul stalin;Braşov;RO
+ordshonikidse;Vladikavkaz;RU
+ordzhonikidve;Vladikavkaz;RU
+ordzhonikidze;Vladikavkaz;RU
+orjonikidze;Vladikavkaz;RU
+ors k;Orsk;RU
+orusuku;Orsk;RU
+oremburgo;Orenburg;RU
+orenbourg;Orenburg;RU
+orenburq;Orenburg;RU
+orunbor;Orenburg;RU
+orynbor;Orenburg;RU
+orenabaraga;Orenburg;RU
+orenabarga;Orenburg;RU
+orenburuku;Orenburg;RU
+oriol;Orël;RU
+orjol;Orël;RU
+oryol;Orël;RU
+orzel;Orël;RU
+orze;Orël;RU
+orala;Orël;RU
+oryoru;Orël;RU
+orfa;Şanlıurfa;TR
+orntou;Ordu;TR
+oradu;Ordu;TR
+orudou;Ordu;TR
+orlandas;Orlando;US
+orlanto;Orlando;US
+oralamdo;Orlando;US
+orando;Orlando;US
+orleans parish;New Orleans;US
+oralensa parisa;New Orleans;US
+orora;Aurora;US
+orient londono;East London;ZA

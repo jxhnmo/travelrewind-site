@@ -1,0 +1,36 @@
+#FI;Southwest Finland
+I kaupunginosa;60.452;22.283;81
+#IT;Tuscany
+I filipponi;43.865;11.559;9
+#MP;Saipan
+I Liyang;15.193;145.717;9
+#NE;Agadez
+I-n-Gall;16.788;6.934;106
+#NE;Tahoua Region
+I-n-Ouagar;14.926;5.976;40
+#RO;Dâmbovița County
+I. L. Caragiale;44.910;25.703;36
+#RO;Tulcea County
+I. C. Brătianu;45.406;28.054;12
+
+i li ti ch u;Ghulja;CN
+i hsien;Zaozhuang;CN
+i shui;Yishui;CN
+i tu;Qingzhou;CN
+i cchun;Yichun;CN
+i ch un;Yichun;CN
+i ch eng chen;Yixing;CN
+i hsing;Yixing;CN
+i cchang;Yichang;CN
+i ch ang hsien;Yichang;CN
+i ch ang shih;Yichang;CN
+i chang;Yichang;CN
+i pin;Yibin;CN
+i hng chhi;Weifang;CN
+i fang shi;Weifang;CN
+i chou;Linyi;CN
+i yang;Heshan;CN
+i yeng;Heshan;CN
+i wu;Yiwu;CN
+i protevoussa ton prosfigon;Thessaloníki;GR
+i amsterdami;Amsterdam;NL

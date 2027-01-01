@@ -1,0 +1,27 @@
+
+
+rwsaryw;Rosario;AR
+rwhtak;Rohtak;IN
+rwtk;Rohtak;IN
+rwrkla;Rourkela;IN
+rwma;Rome;IT
+rwseiffa;Russeifa;JO
+rwsyfa;Russeifa;JO
+rwsyyph;Russeifa;JO
+rwyrw;Ruiru;KE
+rwtrdam;Rotterdam;NL
+rwtrdm;Rotterdam;NL
+rwstwf na dwnw;Rostov-on-Don;RU
+rwstww na danw;Rostov-on-Don;RU
+rwfsk;Rufisque;SN
+rwfysqwy;Rufisque;SN
+rwpysqh;Rufisque;SN
+rwbnw;Rivne;UA
+rwfnw;Rivne;UA
+rwchstr nywywrk;Rochester;US
+rwtshstr;Rochester;US
+rwzstr;Rochester;US
+rwdpwrt;Roodepoort;ZA
+rwdybwrt;Roodepoort;ZA
+rwdypwrt;Roodepoort;ZA
+rwstnbrgh;Rustenburg;ZA

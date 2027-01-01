@@ -1,0 +1,232 @@
+#AE;Dubai
+Umm Suqaym;25.155;55.210;165
+Umm Al Sheif;25.132;55.206;63
+#AO;Bíe
+Umpulo;-12.704;17.691;0
+#AR;Santa Fe
+Umberto I;-30.868;-61.348;54
+#AT;Styria
+Baierdorf-Umgebung;47.285;15.710;8
+Sankt Marein bei Graz-Umgebung;47.022;15.699;8
+#AT;Tyrol
+Umhausen;47.135;10.928;20
+#AU;New South Wales
+Umina Beach;-33.523;151.313;164
+#BR;Ceará
+Umari;-6.648;-38.700;69
+Umburanas;-7.447;-38.723;40
+#BR;Minas Gerais
+Umburatiba;-17.256;-40.573;27
+#BR;Paraíba
+Umbuzeiro;-7.696;-35.664;91
+São Sebastião do Umbuzeiro;-8.152;-37.010;33
+#BR;Rio Grande do Norte
+Umarizal;-5.991;-37.814;101
+#CA;Quebec
+Umiujaq;56.553;-76.549;5
+#CH;Zurich
+Elgg / Städtchen und Umgebung;47.493;8.867;23
+#CO;Boyacá
+Úmbita;5.220;-73.457;13
+#DE;Baden-Wurttemberg
+Umkirch;48.033;7.767;52
+Ummendorf;48.067;9.833;43
+#DE;Lower Saxony
+Ummern;52.591;10.432;16
+#DE;Mecklenburg-Vorpommern
+Ummanz;54.443;13.212;7
+#DE;Saxony-Anhalt
+Ummendorf;52.156;11.182;11
+#DE;Thuringia
+Umpferstedt;50.983;11.417;6
+Ummerstadt;50.259;10.812;5
+#ES;Andalusia
+Punta Umbría;37.182;-6.966;147
+Umbrete;37.369;-6.158;55
+#ES;Castille and León
+Umbrías;40.315;-5.580;1
+#GT;San Marcos
+Ciudad Tecún Umán;14.677;-92.140;114
+#GU;Umatac
+Umatac Village;13.298;144.663;9
+#HR;Istria
+Umag;45.431;13.524;68
+#ID;Bali
+Umasari Kauh;-8.435;115.463;0
+Banjar Umesalakan;-8.554;115.385;0
+Umbanyar;-8.195;114.918;0
+#ID;Banten
+Umbulan;-6.765;105.856;0
+Umbultanjung;-6.234;105.832;0
+Umbul;-6.445;106.093;0
+#ID;East Java
+Umbulsari;-8.259;113.445;0
+Umpak;-8.078;113.210;0
+Umbuldamar;-8.180;112.356;0
+Umbulsari;-8.307;112.950;0
+#ID;East Nusa Tenggara
+Umanggudang;-10.053;120.484;0
+Umakadambung;-10.214;120.560;0
+Umburarameha;-9.664;120.245;0
+#ID;Lampung
+Blambangan Umpu;-4.503;104.519;0
+Umbulan Kapiak;-4.834;104.529;0
+#IL;Haifa
+Umm el Quṭūf;32.467;35.058;13
+#IL;Southern District
+Umm Batin;31.277;34.882;41
+#IN;Assam
+Umrangso;25.512;92.738;104
+#IN;Gujarat
+Umrāla;21.844;71.803;119
+Umbergaon INA;20.169;72.775;70
+#IN;Madhya Pradesh
+Umri;26.511;78.937;94
+#IN;Maharashtra
+Umri;19.039;77.645;135
+#IN;Meghalaya
+Umsning;25.736;91.888;82
+#IN;Telangana
+Umarkhāngūda;17.265;78.673;53
+#IR;Razavi Khorasan
+Umī;35.236;59.214;7
+#IT;Abruzzo
+Fonte Umano-San Martino Alta;42.521;14.108;17
+#IT;Calabria
+Umbriatico;39.353;16.918;5
+#IT;Friuli Venezia Giulia
+Feletto Umberto;46.103;13.222;0
+#IT;Lombardy
+Umbria - Molise;45.452;9.219;230
+#IT;Umbria
+Umbertide;43.303;12.337;110
+Nocera Umbra;43.114;12.789;17
+Avigliano Umbro;42.653;12.426;15
+#IT;Veneto
+Fiesso Umbertiano;44.961;11.606;36
+Colle Umberto;45.942;12.342;12
+Villabruna-Umin;46.057;11.927;10
+#JO;Amman
+Umm ar Raşāş;31.512;35.918;0
+Umm al Basātīn;31.825;35.878;0
+#JO;Irbid
+Umm Qays;32.653;35.685;43
+#JO;Mafraq
+Umm al Qiţţayn;32.314;36.628;42
+Umm al Jimāl;32.329;36.368;0
+#JP;Nagano
+Uminokuchi;36.000;138.500;32
+#JP;Osaka
+Umeda;34.703;135.498;13
+#JP;Tokyo
+Umejima;35.776;139.798;124
+Umegaoka;35.655;139.654;90
+#KZ;Mangystau
+Umirzak;43.598;51.241;19
+#LY;Al Butnan
+Umm Sā'ad;31.610;25.050;86
+#LY;Al Jabal al Akhdar
+Qaryat ‘Umar al Mukhtār;32.630;21.677;80
+#LY;Darnah
+Umm ar Rizam;32.533;23.009;87
+#LY;Murzuq District
+Umm al Arānib;26.134;14.737;105
+#MY;Melaka
+Kampung Umbai;2.159;102.347;90
+#NG;Anambra
+Umunze;5.967;7.237;0
+#NG;Delta
+Umunede;6.265;6.310;83
+#NG;Enugu State
+Umulona;6.508;7.097;0
+#NG;Imo State
+Umuneke-Ngor;5.336;7.152;0
+Umuelemai;5.688;7.243;0
+Umundugba;5.676;7.072;0
+Umumma;5.757;6.946;0
+Umuguma;5.468;6.966;0
+#PE;Ancash
+Umbe;-8.623;-77.535;3
+#PE;Apurímac Department
+Umamarca;-14.053;-73.566;7
+#PE;Puno
+Umachiri;-14.853;-70.754;8
+#PH;Bicol Region
+Umabay;12.310;123.680;35
+#PH;Central Luzon
+Umiray;15.221;121.411;51
+#PH;Eastern Visayas
+Umaganhan;11.329;124.377;20
+#PH;Ilocos
+Umingan;15.900;120.798;48
+Umanday Centro;15.938;120.215;47
+#PS;Gaza Strip
+Umm an Naşr;31.561;34.519;28
+#PS;West Bank
+Bayt Ūmmar;31.623;35.104;122
+Umm at Tūt;32.432;35.344;10
+Umm Salmūnah;31.645;35.167;9
+Umm Laşafā;31.436;35.156;8
+Umm ad Daraj;31.445;35.201;8
+Umm Şafā;32.009;35.165;6
+Umm Dār;32.457;35.137;6
+Umm al Khayr;31.425;35.196;5
+#QA;Baladiyat ad Dawhah
+Umm Lakhbā;25.342;51.471;170
+#QA;Baladiyat ar Rayyan
+Umm Bāb;25.214;50.807;25
+#QA;Umm Salal
+Umm Şalāl ‘Alī;25.470;51.398;0
+#RO;Galați County
+Umbrăreşti;45.717;27.467;71
+Umbrărești-Deal;45.700;27.467;24
+Umbrărești;45.848;27.918;12
+#RS;Central Serbia
+Umka;44.678;20.305;56
+#RU;Krasnodar Krai
+Umanskiy;46.236;39.267;13
+#RU;Mordoviya Republic
+Umet;54.116;42.697;30
+#RU;Murmansk
+Umba;66.687;34.343;61
+#RU;Samara Oblast
+Dubovyy Umyot;52.976;50.286;31
+#RU;Tambov Oblast
+Umët;52.563;42.972;0
+#SA;Eastern Province
+Umm as Sāhik;26.654;49.916;118
+#SD;Northern Darfur
+Umm Kaddadah;13.602;26.688;110
+#SD;Southern Darfur
+Umm Dafog;10.463;23.317;67
+#SD;White Nile
+Um Jar Al Gharbiyya;13.801;32.408;90
+#TH;Tak
+Umphang;16.016;98.863;0
+#TR;Afyonkarahisar Province
+Umraniye;39.175;31.234;1
+#TR;Aydın
+Umurlu;37.850;27.963;120
+Umur;37.543;28.029;6
+#TR;Bursa Province
+Umurbey;40.415;29.183;35
+#TR;Canakkale
+Umurbey;40.234;26.606;0
+#US;Florida
+Umatilla;28.929;-81.666;37
+#US;Oregon
+Umatilla;45.917;-119.343;70
+#VE;Táchira
+Umuquena;8.266;-72.064;0
+#YE;Muhafazat Hadramaout
+Al ‘Ummāl;15.947;48.803;10
+#ZA;North West
+Umzimhle;-26.935;26.731;74
+
+umuakhia;Umuahia;NG
+umuakhija;Umuahia;NG
+umu ahi a;Umuahia;NG
+umu ahiya;Umuahia;NG
+umm durman;Omdurman;SD
+umranie;Ümraniye;TR
+umtali;Mutare;ZW

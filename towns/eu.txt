@@ -1,0 +1,203 @@
+#AR;Cordoba
+Santa Eufemia;-33.176;-63.283;22
+#AT;Lower Austria
+Euratsfeld;48.082;14.932;28
+#AT;Salzburg
+Eugendorf;47.868;13.126;72
+Eugenbach;47.868;13.133;9
+#AU;New South Wales
+Eulomogo;-32.267;148.683;14
+Euston;-34.574;142.745;9
+Eugowra;-33.427;148.371;7
+#AU;Queensland
+Eumundi;-26.477;152.951;22
+Eudlo;-26.730;152.954;11
+#AU;South Australia
+Eudunda;-34.177;139.084;8
+#AU;Victoria
+Euroa;-36.756;145.571;32
+Eumemmerring;-37.998;145.248;21
+Eureka;-37.565;143.883;6
+#BE;Wallonia
+Eugies;50.389;3.885;32
+Sart-Eustache;50.375;4.605;8
+#BO;La Paz Department
+Eucaliptus;-17.583;-67.517;24
+#BR;Maranhão
+Governador Eugênio Barros;-5.323;-44.247;139
+#BR;Minas Gerais
+Eugenópolis;-21.099;-42.187;108
+Dona Euzébia;-21.316;-42.811;61
+#BR;Rio Grande do Sul
+Eugênio de Castro;-28.526;-54.149;26
+#BR;São Paulo
+Nova Europa;-21.778;-48.561;93
+Euclides da Cunha Paulista;-22.557;-52.590;79
+#CA;Quebec
+Saint-Eusèbe;47.543;-68.919;6
+#CL;Los Ríos Region
+Villa Europa;-39.839;-73.235;10
+#CV;Praia
+Achada Eugénio Lima;14.929;-23.521;69
+#DE;Baden-Wurttemberg
+Eutingen an der Enz;48.912;8.749;56
+#DE;Bavaria
+Eurasburg;47.854;11.406;44
+Eußenheim;49.986;9.809;33
+Euerbach;50.062;10.137;32
+Eurasburg;48.333;11.083;17
+Euerdorf;50.149;10.023;16
+#DE;Rheinland-Pfalz
+Eußerthal;49.250;7.967;9
+Eulenbis;49.500;7.633;5
+Eulgem;50.233;7.167;2
+Euscheid;50.133;6.300;2
+Eulenberg;50.606;7.476;1
+#DE;Saxony-Anhalt
+Eutzsch;51.820;12.637;7
+#ES;Andalusia
+Santa Eufemia;38.600;-4.900;10
+#ES;Aragon
+Santa Eulalia;40.567;-1.314;12
+Santa Eulalia de Gállego;42.287;-0.761;1
+#ES;Asturias
+Santa Eulalia;43.416;-5.411;11
+Santa Eulalia de Oscos;43.260;-7.019;6
+#ES;Balearic Islands
+Santa Eugènia;39.624;2.839;14
+#ES;Castille and León
+Santa Eufemia del Barco;41.678;-5.898;3
+Santa Eufemia del Arroyo;41.895;-5.266;1
+#ES;Catalonia
+Santa Eulàlia de Ronçana;41.650;2.233;58
+Santa Eugènia de Berga;41.900;2.283;20
+Santa Eulàlia de Riuprimer;41.911;2.189;9
+#ES;La Rioja
+Santa Eulalia Bajera;42.210;-2.192;1
+#ES;Madrid
+Santa Eugenia;40.383;-3.611;239
+#ES;Navarre
+Eulate;42.776;-2.206;3
+#FI;Satakunta
+Eura;61.133;22.133;111
+Eurajoki;61.200;21.733;90
+#FR;Auvergne-Rhône-Alpes
+Mours-Saint-Eusèbe;45.065;5.058;24
+Sainte-Euphémie;45.971;4.799;12
+Eurre;44.758;4.988;11
+Sainte-Eulalie-en-Royans;45.050;5.350;5
+#FR;Bourgogne-Franche-Comté
+Saint-Eusèbe;46.713;4.462;11
+#FR;Centre-Val de Loire
+Courville-sur-Eure;48.449;1.241;28
+Saint-Georges-sur-Eure;48.419;1.355;26
+Villemeux-sur-Eure;48.673;1.465;16
+Fontenay-sur-Eure;48.396;1.412;7
+#FR;Grand Est
+Eurville-Bienville;48.583;5.033;20
+Euville;48.750;5.626;14
+Eulmont;48.750;6.227;10
+#FR;New Aquitaine
+Sainte-Eulalie;44.908;-0.473;45
+Sainte-Eulalie-en-Born;44.274;-1.183;9
+Saint-Eutrope-de-Born;44.579;0.691;6
+Eugénie-les-Bains;43.696;-0.378;6
+#FR;Normandy
+Eu;50.046;1.421;84
+Pacy-sur-Eure;49.017;1.383;52
+Ézy-sur-Eure;48.867;1.417;32
+Garennes-sur-Eure;48.911;1.438;18
+Marcilly-sur-Eure;48.826;1.347;13
+Saint-Eustache-la-Forêt;49.551;0.456;12
+Heudreville-sur-Eure;49.141;1.188;10
+Jouy-sur-Eure;49.052;1.302;6
+Écardenville-sur-Eure;49.102;1.270;6
+Neuilly-sur-Eure;48.542;0.904;5
+#FR;Occitanie
+Garrigues-Sainte-Eulalie;43.983;4.317;6
+#GB;England
+Euxton;53.670;-2.676;79
+#GT;Huehuetenango
+Santa Eulalia;15.731;-91.458;49
+#IE;Leinster
+Ballymore Eustace;53.133;-6.615;9
+#IT;Calabria
+Santa Eufemia Lamezia;38.920;16.252;34
+#IT;Piedmont
+Europa;44.900;8.622;62
+#IT;Sicily
+Licodia Eubea;37.157;14.706;29
+Borgo Europa;36.927;14.467;6
+#IT;Veneto
+Ospedaletto Euganeo;45.218;11.603;55
+#MX;Chihuahua
+Santa Eulalia;28.595;-105.888;71
+#MX;Durango
+Eureka de Media Luna (Eureka);25.799;-103.374;12
+Valle de Eureka;25.818;-103.397;7
+#MX;Tabasco
+Eureka y Belén;17.560;-92.929;15
+#MX;Yucatán
+Euán;20.997;-89.341;12
+#PE;Lima region
+Santa Eulalia;-11.901;-76.663;0
+#PH;Ilocos
+San Eugenio;16.360;120.357;37
+#PH;Western Visayas
+Eustaquio Lopez;10.819;123.041;144
+#PY;Boquerón Department
+General Eugenio A. Garay;-20.517;-62.133;24
+#PY;Cordillera Department
+Eusebio Ayala;-25.383;-56.961;83
+#ST;São Tomé Island
+Dona Eugénia;0.140;6.611;36
+#US;Alabama
+Eufaula;31.891;-85.145;126
+Eutaw;32.841;-87.888;28
+#US;Arkansas
+Eudora;33.110;-91.262;21
+Eureka Springs;36.401;-93.738;21
+#US;California
+Eucalyptus Hills;32.880;-116.947;53
+#US;Georgia
+Euharlee;34.145;-84.933;43
+#US;Illinois
+Eureka;40.721;-89.273;54
+#US;Kansas
+Eudora;38.943;-95.099;64
+Eureka;37.824;-96.289;24
+#US;Louisiana
+Eunice;30.494;-92.418;103
+#US;Maine
+Eustis;45.217;-70.478;7
+#US;Mississippi
+Eupora;33.541;-89.267;21
+#US;Missouri
+Eureka;38.503;-90.628;106
+#US;Montana
+Eureka;48.880;-115.053;11
+#US;Nevada
+Eureka;39.513;-115.961;6
+#US;New Mexico
+Eunice;32.437;-103.159;31
+#US;Oklahoma
+Eufaula;35.287;-95.582;29
+#US;South Carolina
+Eureka Mill;34.718;-81.194;15
+#US;South Dakota
+Eureka;45.769;-99.620;8
+#US;Texas
+Eustace;32.307;-96.007;10
+#US;Utah
+Eureka;39.954;-112.120;7
+
+eumolpias;Plovdiv;BG
+eumbandaka;Mbandaka;CD
+eung gaundele;Ngaoundéré;CM
+eunjelekole;Nzérékoré;GN
+eumjuju;Mzuzu;MW
+eunjamena;N'Djamena;TD
+eusebeia;Kayseri;TR
+euchaita;Çorum;TR
+eumbalala;Mbarara;UG
+eundolla;Ndola;ZM

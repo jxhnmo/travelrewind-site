@@ -1,0 +1,312 @@
+#AU;New South Wales
+Whalan;-33.757;150.804;59
+Wheeler Heights;-33.731;151.280;30
+Whitebridge;-32.974;151.716;26
+Nords Wharf;-33.131;151.607;9
+#AU;Queensland
+White Rock;-16.974;145.763;48
+Whitsundays;-20.119;148.913;45
+Whitfield;-16.895;145.733;42
+Whiteside;-27.257;152.912;7
+#AU;South Australia
+Whyalla Norrie;-33.029;137.539;68
+Whyalla Stuart;-33.025;137.525;66
+Whyalla Playford;-33.028;137.562;25
+Whyalla Jenkins;-33.022;137.513;18
+#AU;Victoria
+Wheelers Hill;-37.900;145.183;207
+Whittlesea;-37.512;145.118;61
+Whittington;-38.181;144.393;38
+White Hills;-36.729;144.305;32
+South Wharf;-37.825;144.952;6
+#AU;Western Australia
+White Gum Valley;-32.060;115.771;29
+#BB;Saint Andrew
+White Hill;13.214;-59.581;51
+#BZ;Cayo District
+Billy White;17.211;-89.050;11
+#CA;Alberta
+Whitehorn;51.083;-113.967;111
+Whitecourt;54.150;-115.685;88
+#CA;British Columbia
+Whalley;49.179;-122.867;1026
+Whatcom;49.041;-122.240;103
+Whistler;50.118;-122.954;87
+Whonnock;49.183;-122.467;34
+Whisky Creek;49.308;-124.506;9
+White Lake;50.883;-119.302;7
+#CA;Manitoba
+Whyte Ridge;49.811;-97.208;73
+#CA;Newfoundland and Labrador
+White Hills;47.592;-52.693;68
+Whitbourne;47.417;-53.531;11
+#CA;Nova Scotia
+Whitney Pier;46.159;-60.187;46
+Whycocomagh;45.983;-61.115;9
+#CA;Ontario
+White River;48.592;-85.278;6
+#CA;Saskatchewan
+Whitmore Park;50.404;-104.607;66
+White City;50.433;-104.368;31
+#CN;
+Shekou Wharf;22.463;113.892;10
+#GB;England
+Canary Wharf;51.505;-0.021;734
+Whitechapel;51.514;-0.066;149
+Whalebone;51.568;0.142;137
+Whiston;53.420;-2.789;136
+Whitby;54.488;-0.615;132
+Whittlesey;52.558;-0.130;127
+Whitchurch;52.967;-2.683;101
+Whetstone;52.567;-1.183;66
+Burley in Wharfedale;53.910;-1.758;60
+Whitworth;53.656;-2.177;58
+Wheatley;51.747;-1.139;56
+Whitburn;54.953;-1.369;54
+Whaley Bridge;53.330;-1.983;51
+Whalley;53.822;-2.407;48
+Wheathampstead;51.811;-0.294;43
+Whitwell;53.283;-1.217;38
+Whyteleafe;51.308;-0.084;33
+Whitley;51.395;-2.164;24
+Whittington;52.674;-1.761;21
+Wheldrake;53.896;-0.963;20
+Wheaton Aston;52.711;-2.221;20
+Whaplode;52.799;-0.036;17
+Whittlesford;52.113;0.150;15
+Whittington;52.873;-3.003;15
+Whimple;50.766;-3.357;12
+Whiteparish;51.010;-1.649;11
+Long Whatton;52.806;-1.285;11
+Whitchurch;51.882;-0.838;9
+Whitwell;50.598;-1.264;6
+Whittlebury;52.090;-0.992;6
+Whaddon;52.000;-0.828;5
+North Wheatley;53.362;-0.856;5
+White Waltham;51.492;-0.772;3
+Whittingham;55.401;-1.893;3
+Whitton;53.700;-0.633;0
+Whitchurch;51.850;-2.650;0
+Whitchurch;51.406;-2.563;0
+Whiston;53.409;-1.315;0
+Whaddon;52.101;-0.034;0
+#GB;Northern Ireland
+Whitehead;54.754;-5.709;37
+#GB;Scotland
+Whitburn;55.867;-3.683;115
+East Whitburn;55.869;-3.663;12
+Whitecraig;55.919;-3.042;12
+Whitehills;57.677;-2.579;11
+Whithorn;54.732;-4.416;8
+Whitecross;55.973;-3.659;8
+Whiting Bay;55.492;-5.097;6
+#GB;Wales
+Whitchurch;51.512;-3.221;140
+Whitland;51.819;-4.615;15
+Whitton;52.300;-3.067;0
+Whitford;53.283;-3.283;0
+#HK;Kowloon City
+Whampoa Estate;22.306;114.188;66
+#IE;Munster
+Whitegate;51.831;-8.230;12
+Whitechurch;51.981;-8.514;6
+#JM;Westmoreland
+Whithorn;18.264;-78.033;43
+Whitehouse;18.093;-77.967;32
+#KY;
+Whitehall Estates;19.313;-81.382;108
+#NZ;Auckland
+Whangaparaoa;-36.633;174.767;38
+Whitford;-36.933;174.967;30
+#NZ;Gisborne
+Whataupoko;-38.648;178.020;43
+#NZ;Hawke's Bay Region
+Whakatu;-39.600;176.883;6
+#NZ;Manawatu-Wanganui
+Whakarongo;-40.333;175.667;18
+#NZ;Northland
+Whangarei Heads;-35.817;174.500;10
+#NZ;Waikato Region
+Whitianga;-36.833;175.700;62
+Whangamata;-37.200;175.867;43
+Wharewaka;-38.731;176.073;9
+#NZ;Wellington Region
+Whitby;-41.108;174.890;122
+#TC;
+Wheeland;21.814;-72.282;32
+Whitby;21.954;-71.966;6
+#US;Alabama
+Whitesboro;34.163;-86.069;21
+White Hall;32.327;-86.712;8
+White Plains;33.747;-85.689;8
+#US;Arizona
+Whiteriver;33.837;-109.964;41
+Whetstone;31.693;-110.350;26
+White Mountain Lake;34.349;-109.998;22
+White Cone;35.605;-110.068;8
+#US;Arkansas
+White Hall;34.274;-92.091;52
+#US;California
+Wheatland;39.010;-121.423;37
+#US;District of Columbia
+The Wharf;38.879;-77.025;113
+#US;Florida
+Whiskey Creek;26.573;-81.890;47
+White City;27.374;-80.334;37
+Whitfield;27.412;-82.566;29
+White Springs;30.330;-82.759;8
+Fort White;29.923;-82.714;6
+#US;Georgia
+Whitemarsh Island;32.029;-81.017;68
+White;34.283;-84.745;7
+Whitesburg;33.494;-84.914;6
+#US;Hawaii
+Whitmore Village;21.514;-158.025;45
+Wheeler Army Airfield;21.475;-158.034;24
+#US;Illinois
+White Hall;39.437;-90.403;24
+#US;Indiana
+Whitestown;39.997;-86.346;60
+New Whiteland;39.558;-86.095;59
+Whiting;41.680;-87.494;49
+Whiteland;39.550;-86.080;43
+South Whitley;41.085;-85.628;17
+Wheatfield;41.193;-87.056;8
+#US;Iowa
+Whiting;42.127;-96.149;8
+Wheatland;41.832;-90.838;7
+What Cheer;41.401;-92.355;6
+#US;Kansas
+Whitewater;37.965;-97.148;7
+White City;38.796;-96.736;6
+#US;Kentucky
+Whitesburg;37.118;-82.827;20
+Whitley City;36.723;-84.470;12
+White Plains;37.184;-87.384;9
+Wheelwright;37.333;-82.721;6
+Whitesville;37.683;-86.871;5
+#US;Louisiana
+White Castle;30.170;-91.147;18
+#US;Maine
+Whitefield;44.170;-69.625;24
+#US;Maryland
+White Marsh;39.384;-76.432;95
+#US;Massachusetts
+Whitman;42.081;-70.936;145
+Whitinsville;42.111;-71.666;67
+White Island Shores;41.800;-70.635;21
+Whately;42.440;-72.635;16
+#US;Michigan
+Whitmore Lake;42.440;-83.745;64
+Whitehall;43.410;-86.349;27
+White Pigeon;41.798;-85.643;15
+White Cloud;43.550;-85.772;14
+#US;Minnesota
+Wheaton;45.804;-96.499;14
+White Earth;47.097;-95.843;6
+#US;Mississippi
+White Oak;34.646;-90.354;7
+#US;Missouri
+Whiteman Air Force Base;38.730;-93.559;26
+Wheaton;36.763;-94.056;7
+#US;Montana
+Whitefish;48.411;-114.338;71
+Whitehall;45.871;-112.097;11
+White Sulphur Springs;46.548;-110.902;9
+White Haven;48.345;-115.517;6
+#US;New Hampshire
+Whitefield;44.373;-71.610;11
+#US;New Jersey
+White Horse;40.191;-74.702;95
+White Meadow Lake;40.924;-74.511;88
+Whippany;40.825;-74.417;88
+Wharton;40.893;-74.582;66
+Whittingham;40.330;-74.445;25
+Whitesboro;39.039;-74.857;22
+Whitesboro-Burleigh;39.043;-74.865;22
+Whitehouse Station;40.615;-74.770;21
+#US;New Mexico
+White Rock;35.828;-106.204;57
+White Sands;32.381;-106.479;17
+Livingston Wheeler;32.391;-104.203;6
+#US;New York
+Whitestone;40.795;-73.818;370
+Wheatley Heights;40.764;-73.370;51
+Whitesboro;43.122;-75.292;37
+Whitehall;43.556;-73.404;26
+Whitney Point;42.329;-75.968;9
+#US;North Carolina
+Whiteville;34.339;-78.703;56
+Whispering Pines;35.256;-79.372;31
+White Plains;36.446;-80.633;11
+White Plains;35.234;-81.398;10
+White Lake;34.640;-78.484;8
+Whitakers;36.105;-77.713;7
+Whitsett;36.071;-79.564;6
+#US;Ohio
+Wheelersburg;38.730;-82.855;64
+Whitehouse;41.519;-83.804;45
+#US;Oregon
+White City;42.437;-122.832;80
+Garden Home-Whitford;45.464;-122.759;67
+#US;Pennsylvania
+Wharton;39.927;-75.157;497
+Whitman;39.917;-75.155;497
+Whitehall;40.361;-79.991;138
+White Oak;40.338;-79.809;78
+Whitfield;40.336;-76.006;47
+Hummels Wharf;40.832;-76.836;14
+Whitaker;40.398;-79.890;13
+White Haven;41.061;-75.774;11
+Wheatland;40.040;-76.351;7
+White Mills;41.526;-75.204;7
+Wheatland;41.201;-80.498;6
+#US;South Carolina
+Whitmire;34.503;-81.611;15
+#US;South Dakota
+Whitewood;44.461;-103.639;9
+Manderson-White Horse Creek;43.235;-102.491;6
+White River;43.568;-100.745;6
+#US;Tennessee
+White House;36.470;-86.651;112
+Whiteville;35.326;-89.150;45
+White Bluff;36.108;-87.221;34
+White Pine;36.108;-83.287;22
+Whitwell;35.201;-85.519;17
+#US;Texas
+Wharton;29.312;-96.103;87
+Whitehouse;32.227;-95.225;82
+White Oak;32.528;-94.861;63
+Whitesboro;33.656;-96.907;39
+Whitney;31.952;-97.321;21
+Wheeler;35.445;-100.271;17
+Whitewright;33.513;-96.392;16
+White Deer;35.435;-101.173;10
+#US;Utah
+White City;40.566;-111.864;54
+#US;Vermont
+White River Junction;43.649;-72.319;23
+White River Junction VA Medical Center;42.830;-72.568;23
+#US;Washington
+White Center;47.517;-122.355;135
+White Salmon;45.728;-121.486;23
+White Swan;46.383;-120.731;8
+#US;West Virginia
+White Sulphur Springs;37.797;-80.298;24
+White Hall;39.421;-80.183;7
+#US;Wisconsin
+Whitewater;42.834;-88.732;147
+Whitefish Bay;43.113;-87.900;141
+Whiting;44.494;-89.559;17
+Whitehall;44.367;-91.317;16
+Whitelaw;44.145;-87.821;7
+#US;Wyoming
+Wheatland;42.054;-104.953;37
+
+whan;Wuhan;CN
+whenzou;Wenzhou;CN
+whran;Oran;DZ
+white house;Casablanca;MA
+whanga nui a tara;Wellington;NZ
+white hall;Atlanta;US
+whitehall;Atlanta;US

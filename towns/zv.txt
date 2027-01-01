@@ -1,0 +1,54 @@
+#BA;Srpska
+Zvornik;44.386;19.102;80
+#CZ;Central Bohemia
+Zvole;49.935;14.418;20
+Zvoleněves;50.231;14.182;9
+#CZ;Olomouc Region
+Zvole;49.840;16.914;8
+#CZ;South Moravian
+Roštěnice-Zvonovice;49.238;16.966;6
+#CZ;Vysocina
+Zvole;49.494;16.175;6
+#GE;Adjara
+Zvare;41.630;41.976;2
+#HR;Dubrovnik-Neretva
+Zvekovica;42.577;18.239;7
+#MK;Demir Hisar
+Žvan;41.290;21.119;7
+#RO;Dolj
+Zvorsca;43.992;24.177;7
+#RO;Suceava
+Zvoriştea;47.833;26.283;63
+#RS;Central Serbia
+Zvečka;44.640;20.164;53
+Mali Zvornik;44.373;19.107;0
+Zvezdara;44.775;20.532;0
+#RU;Irkutsk Oblast
+Zvëzdnyy;56.749;106.480;12
+#RU;Kurgan Oblast
+Zverinogolovskoye;54.454;64.852;44
+#RU;Mariy-El Republic
+Zvenigovo;55.975;48.018;125
+#RU;Moscow Oblast
+Zvëzdnyy Gorodok;55.878;38.113;56
+#RU;Perm Krai
+Zvëzdnyy;57.733;56.315;98
+#RU;Pskov Oblast
+Zvony;56.624;28.816;0
+#SK;Trnava Region
+Zvončín;48.401;17.506;10
+#UA;Chernivtsi
+Zvenyachyn;48.627;25.727;10
+#UA;Donetsk
+Zvanivka;48.812;38.078;13
+Zvirove;48.251;37.129;10
+#UA;Kirovohrad
+Zvenyhorodka;48.619;33.136;11
+#UA;Kyiv City
+Zvirynets;50.416;30.549;45
+#UA;Lviv
+Zvenyhorod;49.736;24.249;12
+Zvyzhen;49.860;25.237;5
+#UA;Volyn
+Zviriv;50.783;25.567;7
+

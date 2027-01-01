@@ -1,0 +1,11 @@
+#PL;Pomerania
+Kmiecin;54.189;19.148;10
+#VN;Dak Lak
+Krông Kmar;12.505;108.333;0
+
+kmpynas;Campinas;BR
+kmnytz;Chemnitz;DE
+kmpychh;Campeche;MX
+kmrwf;Kemerovo;RU
+kmbala;Kampala;UG
+kmpala;Kampala;UG

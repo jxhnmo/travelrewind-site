@@ -1,0 +1,107 @@
+#AU;New South Wales
+Gwandalan;-33.135;151.583;32
+Gwynneville;-34.417;150.887;31
+#AU;Western Australia
+Gwelup;-31.872;115.795;46
+#BW;Central
+Gweta;-20.183;25.233;55
+#CH;Zurich
+Au / Ober-Ort/Gwad;47.239;8.657;10
+#CI;Denguélé District
+Gwarini;9.668;-7.814;9
+#CI;Woroba
+Gwékoro;8.254;-8.025;17
+Gwana;8.217;-7.250;16
+#GB;England
+Gweek;50.096;-5.207;7
+#GB;Wales
+Gwalchmai;53.259;-4.417;7
+#IE;Ulster
+Gweedore;55.050;-8.232;42
+#KR;Gyeonggi-do
+Gwangtan;37.781;126.850;0
+Gwangjeok;37.826;126.983;0
+Gwanin;38.159;127.249;0
+#KR;Jeollabuk-do
+Gwanchon;35.675;127.271;0
+#MM;Yangon
+Gway Tauk Aing;17.294;96.191;48
+#MT;Northern
+San Ġwann;35.906;14.476;147
+#NG;Bauchi
+Gwaram;10.233;10.286;67
+#NG;Jigawa State
+Gwiwa;12.782;8.337;0
+#NG;Kaduna State
+Gwantu;9.229;8.458;0
+Birnin Gwari;10.664;6.540;0
+#NG;Kebbi
+Gwandu;12.502;4.643;100
+#NG;Kwara State
+Gwasoro;9.487;3.508;73
+#NG;Yobe State
+Gwio Kura;12.675;11.067;71
+#PL;Lesser Poland
+Gwoździec;49.892;20.759;10
+#PL;Silesia
+Gwoździany;50.722;18.530;7
+#PL;Subcarpathia
+Gwoźnica Górna;49.828;21.998;15
+Gwoździec;50.376;21.991;6
+#US;Maryland
+Gwynns Falls;39.278;-76.667;10
+#US;Michigan
+Gwinn;46.281;-87.441;19
+#US;North Dakota
+Gwinner;46.226;-97.663;8
+#US;Virginia
+Gwynn;37.504;-76.289;6
+#ZM;Southern Province
+Gwembe;-16.498;27.607;21
+
+gwyanya;Goiânia;BR
+gwyyanya;Goiânia;BR
+gwml;Homyel';BY
+gwmyl;Homyel';BY
+gwang wian si;Guangyuan;CN
+gwangywan;Guangyuan;CN
+gwy yang;Guiyang;CN
+gwyyang;Guiyang;CN
+gwygang;Guigang;CN
+gwyygang;Guigang;CN
+gwong zau;Guangzhou;CN
+gwang jw;Guangzhou;CN
+gwangjeou;Guangzhou;CN
+gwangzhw;Guangzhou;CN
+gwantanamw;Guantánamo;CU
+gwayakil;Guayaquil;EC
+gwayakl;Guayaquil;EC
+gwayakwyl;Guayaquil;EC
+gwayakywl;Guayaquil;EC
+gwender;Gonder;ET
+gwonder;Gonder;ET
+gwndr;Gonder;ET
+gwatemala;Guatemala City;GT
+gwatemalla si;Guatemala City;GT
+gwatemallasiti;Guatemala City;GT
+gwdpwr;Jodhpur;IN
+gwrgan;Gurugram;IN
+gwrgaw;Gurugram;IN
+gwntwr;Guntur;IN
+gwrkpwr;Gorakhpur;IN
+gwahty;Guwahati;IN
+gwaty;Guwahati;IN
+gwrgan;Gorgān;IR
+gwang jw;Gwangju;KR
+gwangjw;Gwangju;KR
+gwanjw;Gwangju;KR
+gwadalahara;Guadalajara;MX
+gwadalakhara khalyskw;Guadalajara;MX
+gwadallahala;Guadalajara;MX
+gwwdlhrh;Guadalajara;MX
+gwagwaldda;Gwagwalada;NG
+gwsayw;Gusau;NG
+gwmbh;Gombe;NG
+gwjra;Gojra;PK
+gwjrh;Gojra;PK
+gwatile;Guatire;VE

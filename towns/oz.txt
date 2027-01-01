@@ -1,0 +1,190 @@
+#CA;Alberta
+Ozerna;53.623;-113.449;45
+#FR;Auvergne-Rhône-Alpes
+Ozan;46.391;4.915;5
+#FR;New Aquitaine
+Ozillac;45.394;-0.394;7
+#FR;Île-de-France
+Ozouer-le-Voulgis;48.660;2.774;16
+Aubepierre-Ozouer-le-Repos;48.633;2.883;9
+#GE;Guria
+Ozurgeti;41.923;42.005;139
+#HR;Karlovac
+Ozalj;45.613;15.478;11
+#HU;Tolna County
+Ozora;46.751;18.400;17
+#IR;Hamadan Province
+Ozūndarreh;35.540;48.345;22
+#IR;Isfahan
+Ozvār;32.523;51.919;16
+#IR;Kermanshah Province
+Ozgoleh;34.832;45.843;15
+#IT;Emilia-Romagna
+Ozzano dell'Emilia;44.444;11.476;88
+Ozzano Taro;44.710;10.141;11
+#IT;Lombardy
+Ozzero;45.368;8.924;12
+#IT;Piedmont
+Ozzano Monferrato;45.106;8.372;11
+Ozegna;45.348;7.745;11
+Fontanella-Ozino;45.620;8.169;4
+#IT;Sardinia
+Ozieri;40.586;9.003;78
+#JP;Hokkaido
+Ozora;43.913;144.169;74
+#JP;Osaka
+Ōzato;34.969;135.411;91
+#KZ;Karaganda
+Ozernyy;46.807;75.036;36
+#LV;Jelgava Municipality
+Ozolnieki;56.690;23.776;34
+#MX;Guerrero
+San Francisco Ozomatlán;17.925;-99.339;14
+San Francisco Oztutla;17.961;-98.985;14
+Oztocingo;17.490;-98.678;10
+#MX;Hidalgo
+San Bartolo Ozocalpan;20.223;-99.489;15
+#MX;Oaxaca
+San Pedro Ozumacín;17.679;-96.226;18
+Santa Cruz Ozolotepec;16.070;-96.302;11
+San Marcial Ozolotepec;16.089;-96.406;11
+Ozolotepec;16.133;-96.371;9
+San Francisco Ozolotepec;16.100;-96.221;9
+Santo Domingo Ozolotepec;16.150;-96.310;8
+San Juan Ozolotepec;16.133;-96.259;6
+San Gregorio Ozolotepec;16.131;-96.330;6
+#MX;Puebla
+San Mateo Ozolco;19.100;-98.516;27
+San José Ozumba;19.233;-97.728;15
+Ozelonacaxtla;20.047;-97.614;13
+Ozomatlán;20.280;-98.037;7
+#MX;Veracruz
+Ozuluama de Mascareñas;21.660;-97.850;42
+#NG;Delta
+Ozoro;5.547;6.226;0
+#PL;Lublin
+Ożarów;51.294;22.300;6
+#PL;Mazovia
+Ożarów Mazowiecki;52.210;20.797;82
+#PL;Opole Voivodeship
+Ozimek;50.679;18.214;100
+#PL;Silesia
+Ożarowice;50.462;19.043;15
+#PL;Łódź Voivodeship
+Ożarów;51.145;18.511;10
+#PL;Świętokrzyskie
+Ożarów;50.888;21.667;47
+#RO;Covasna County
+Ozun;45.800;25.850;45
+#RU;Altai Krai
+Stepnoye Ozero;52.779;79.856;55
+Malinovoye Ozero;51.675;79.782;41
+#RU;Buryatiya Republic
+Sosnovo-Ozërskoye;52.523;111.538;58
+Gusinoye Ozero;51.114;106.261;32
+#RU;Chelyabinsk
+Ozërsk;55.760;60.714;0
+#RU;Kaliningrad Oblast
+Ozërsk;54.411;22.012;57
+#RU;Kamchatka
+Ozernovskiy;51.496;156.501;26
+#RU;Moscow Oblast
+Ozherel’ye;54.792;38.266;106
+Medvezh’i Ozëra;55.869;37.986;23
+#RU;Saratov Oblast
+Staryye Ozinki;51.179;49.677;97
+Ozinki;51.199;49.726;0
+#RU;Smolensk Oblast
+Ozërnyy;55.580;32.413;59
+#RU;St. Petersburg
+Ozerki;60.039;30.311;950
+#RU;Tver Oblast
+Ozerniy;57.867;33.664;100
+#SI;Urban Municipality of Nova Gorica
+Ozeljan;45.944;13.730;8
+#SV;Usulutan
+Ozatlán;13.383;-88.500;42
+#TR;Adıyaman Province
+Ozan;37.822;37.680;10
+#TR;Aksaray
+Ozancık;38.668;34.201;8
+#TR;Ağrı
+Turgut Özal;39.221;42.836;10
+Özdemir;39.060;42.772;9
+Özdirek;39.482;43.102;6
+#TR;Bartın
+Özbaşı;41.367;32.428;8
+#TR;Diyarbakır Province
+Özekli;38.228;40.395;25
+Özbek;38.465;40.944;7
+Özbilek;38.251;39.854;6
+#TR;Düzce
+Ozanlar;40.821;31.107;6
+#TR;Hatay
+Özerli;36.819;36.225;125
+#TR;Isparta
+Özbayat;38.259;31.224;8
+#TR;Iğdır
+Özgür Mahallesi;39.906;44.049;112
+Özvatan Mahallesi;39.889;43.983;15
+Turgut Özal Mahallesi;39.893;43.994;11
+#TR;Kayseri
+Özvatan;39.107;35.700;0
+#TR;Mersin
+Özbek;36.968;34.944;11
+#TR;Nevşehir Province
+Özonak;38.812;34.841;32
+Özyayla;38.495;34.636;11
+#TR;Siirt
+Özpınar;38.005;42.244;0
+#TR;Van
+Özalp;38.655;43.989;82
+#TR;İzmir Province
+Özdere;38.016;27.128;135
+Özbek;38.365;26.705;16
+#TR;Şanlıurfa
+Ozanlar;36.945;38.899;6
+#TR;Şırnak
+Özbek;37.178;41.693;10
+Özen;37.264;41.979;9
+#UA;Chernihiv Oblast
+Khoroshe Ozero;51.098;32.242;11
+#UA;Chernivtsi
+Ozheve;48.558;27.464;11
+#UA;Crimea
+Solyonoye Ozero;45.882;34.448;8
+#UA;Donetsk
+Ozeryanivka;48.274;37.973;12
+#UA;Kirovohrad
+Ozera;48.883;33.183;6
+#UA;Lviv
+Ozhydiv;49.961;24.814;21
+#UA;Mykolaiv
+Kryve Ozero;47.948;30.347;76
+Kryve Ozero Druhe;47.930;30.349;28
+Ozerne;47.510;31.937;6
+#UA;Odesa
+Ozerne;45.406;28.669;54
+#UA;Poltava
+Ozera;48.992;33.951;13
+#UA;Rivne Oblast
+Velyki Ozera;51.564;26.906;9
+#UA;Ternopil
+Ozerna;49.628;25.331;35
+#UA;Zhytomyr Oblast
+Ozerne;50.178;28.734;58
+#US;Alabama
+Ozark;31.459;-85.640;147
+#US;Arkansas
+Ozark;35.487;-93.828;36
+#US;Kansas
+Ozawkie;39.233;-95.467;6
+#US;Missouri
+Lake Ozark;38.199;-92.639;18
+#US;New York
+South Ozone Park;40.670;-73.819;759
+Ozone Park;40.677;-73.844;540
+#US;Texas
+Ozona;30.710;-101.201;32
+
+ozhukarai;Gundupālaiyam;IN

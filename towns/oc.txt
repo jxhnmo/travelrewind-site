@@ -1,0 +1,425 @@
+#AU;Australian Capital Territory
+O'Connor;-35.256;149.112;54
+#AU;New South Wales
+Ocean Shores;-28.509;153.538;51
+#AU;Queensland
+Ocean View;-27.127;152.805;9
+#AU;Victoria
+Ocean Grove;-38.258;144.519;142
+#AU;Western Australia
+Ocean Reef;-31.759;115.736;77
+Ocean Beach;-35.014;117.290;9
+#BE;Wallonia
+Ochamps;49.925;5.277;12
+Ocquier;50.396;5.394;7
+#BR;Federal District
+Sudoeste/Octagonal;-15.802;-47.927;444
+#BR;São Paulo
+Ocauçu;-22.439;-49.923;43
+#CA;Ontario
+O'Connor-Parkview;43.707;-79.312;187
+#CH;Bern
+Ochlenberg;47.150;7.736;6
+#CH;Zurich
+Greifensee / Ocht;47.373;8.677;10
+#CO;Santander Department
+Ocamonte;6.340;-73.122;9
+#CU;Havana
+Diez de Octubre;23.088;-82.360;2273
+#CZ;South Moravian
+Ochoz u Brna;49.254;16.737;16
+#DE;Baden-Wurttemberg
+Ochsenhausen;48.070;9.950;90
+#DE;Bavaria
+Ochsenfurt;49.664;10.062;115
+#DE;Hamburg
+Ochsenwerder;53.476;10.101;30
+#DE;Lower Saxony
+Ochtersum;53.608;7.517;0
+#DE;Rheinland-Pfalz
+Ochtendung;50.350;7.383;52
+Ockenheim;49.944;7.971;23
+Ockenfels;50.576;7.275;11
+Ockfen;49.617;6.583;7
+#DE;Saxony-Anhalt
+Ochtmersleben;52.158;11.409;6
+#DE;Schleswig-Holstein
+Ockholm;54.667;8.833;4
+#DO;Azua Province
+Palmar de Ocoa;18.297;-70.586;20
+#ES;Castille-La Mancha
+Ocaña;39.958;-3.498;69
+Ocentejo;40.772;-2.398;0
+#ES;La Rioja
+Ocón;42.299;-2.240;4
+Ochánduri;42.525;-3.004;1
+#ES;Navarre
+Ochagavía;42.905;-1.091;6
+Oco;42.638;-2.165;1
+#FR;Centre-Val de Loire
+Saint-Martin-sur-Ocre;47.659;2.658;12
+#FR;Corsica
+Sorbo-Ocagnano;42.476;9.456;8
+#FR;Normandy
+Octeville-sur-Mer;49.555;0.117;49
+Occagnes;48.780;-0.072;5
+#GB;England
+Ockley;51.147;-0.364;6
+Occold;52.293;1.159;5
+Ocle Pychard;52.117;-2.600;0
+#GB;Scotland
+Ochiltree;55.460;-4.368;11
+#GE;Abkhazia
+Ochamchire;42.712;41.469;52
+#GE;Adjara
+Ochkhamuri;41.857;41.832;30
+#GT;San Marcos
+Ocós;14.510;-92.193;44
+#HN;Copán Department
+El Ocotón;15.033;-88.883;10
+#HN;Ocotepeque Department
+Nueva Ocotepeque;14.434;-89.183;88
+Antigua Ocotepeque;14.401;-89.200;19
+#HN;Yoro Department
+El Ocote;15.417;-86.567;19
+Ocote Paulino;15.417;-87.600;17
+Punta Ocote;15.200;-87.283;14
+#HU;Jász-Nagykun-Szolnok
+Öcsöd;46.900;20.400;37
+#HU;Pest County
+Ócsa;47.300;19.231;100
+#HU;Tolna County
+Őcsény;46.314;18.757;25
+#IN;Odisha
+O.C.L. Industrial Township;22.206;84.592;24
+#IT;Lombardy
+Occagno;45.929;9.099;9
+#IT;Piedmont
+Occhieppo Inferiore;45.550;8.021;39
+Occhieppo Superiore;45.564;8.006;24
+Occimiano;45.060;8.507;12
+#IT;Veneto
+Occhiobello;44.922;11.581;20
+#JP;Kochi
+Ochi;33.533;133.250;52
+#KR;Gyeongsangbuk-do
+Ocheon;35.970;129.412;0
+#MD;Raionul Ocniţa
+Ocniţa;48.382;27.439;93
+#MD;Transnistria
+Ocniţa;48.133;28.636;8
+Octombrie Roșu;48.013;28.549;5
+#MX;Baja California
+Michoacán de Ocampo;32.466;-115.308;31
+#MX;Campeche
+Melchor Ocampo;19.374;-90.227;10
+#MX;Chiapas
+Ocotepec;17.226;-93.164;47
+Libertad Melchor Ocampo;16.374;-93.475;13
+Ochusjob;16.225;-92.252;13
+Ococh;16.838;-92.475;12
+Octavio Paz;14.858;-92.264;11
+26 de Octubre;15.085;-92.252;10
+El Ocotal;17.201;-92.752;8
+El Ocotal;17.282;-92.504;8
+La Reforma de Ocampo;17.313;-91.695;6
+San Francisco Ocotal;17.216;-93.150;6
+Bejucal de Ocampo;15.455;-92.159;3
+#MX;Chihuahua
+Octaviano López;27.003;-105.033;21
+Melchor Ocampo;28.194;-108.368;5
+#MX;Coahuila
+Ocampo;27.315;-102.397;37
+Seis de Octubre (Santo Niño);25.764;-103.239;21
+Ocho de Enero;26.997;-101.496;17
+Cuatro de Octubre;25.446;-100.893;5
+#MX;Colima
+Ocotillo;19.333;-103.649;6
+#MX;Durango
+Seis de Octubre;25.814;-103.575;15
+Diez de Octubre;24.729;-104.637;15
+Villa Ocampo;26.441;-105.506;11
+La Ochoa;24.022;-103.916;7
+Santa María de Ocotán;22.917;-104.599;5
+#MX;Guanajuato
+San Miguel Octopan;20.574;-100.748;133
+Ocampo;21.648;-101.479;65
+Los Ocotes;20.415;-101.961;20
+Ochomitas;20.224;-101.207;5
+#MX;Guerrero
+Ocotito;17.247;-99.514;69
+Ocotitlán;16.939;-99.369;13
+Ocotequila;17.449;-98.677;11
+Ocotillo;17.036;-99.878;11
+Melchor Ocampo;17.359;-98.448;10
+Almolonga de Ocampo (Almolonga);17.420;-98.354;9
+Ocoapa;17.384;-98.677;9
+Ocuituco (Acuituco);17.563;-99.187;7
+#MX;Hidalgo
+Melchor Ocampo;19.944;-99.285;47
+Ocampo;20.009;-99.239;11
+San José Ocotillos;20.208;-98.614;10
+Ocotepec;19.696;-98.434;8
+Amola de Ocampo;21.071;-98.896;7
+El Ocotal;20.398;-98.094;6
+Ocotepec de Morelos;19.673;-98.380;6
+Huasca de Ocampo;20.204;-98.576;5
+Ex-Hacienda de Ocotza;20.425;-99.096;5
+#MX;Jalisco
+Oconahua;20.742;-104.165;23
+El Loreto Occidental;20.343;-102.470;13
+Los Ocotes;20.423;-104.851;6
+#MX;Michoacán
+Ocampo;19.583;-100.339;38
+Ocumicho;19.797;-102.222;34
+Ocurio;19.484;-100.419;12
+San José de Gracia (San José Ocumicho);19.822;-102.227;7
+Melchor Ocampo;19.035;-101.258;7
+#MX;Morelos
+Ocuituco;18.878;-98.775;48
+Santo Domingo Ocotitlán;19.014;-99.061;15
+Ocoxaltepec;18.935;-98.752;13
+#MX;México
+Apaxco de Ocampo;19.975;-99.174;138
+Santa María Magdalena Ocotitlán;19.236;-99.623;65
+San Andrés Ocotlán;19.193;-99.586;54
+Ocopulco;19.590;-98.897;33
+San Lucas Ocotepec;19.678;-99.972;30
+Ocuilan de Arteaga;18.979;-99.417;20
+San Andrés Ocotepec;18.904;-100.047;17
+Venta de Ocotillos;19.471;-99.959;13
+El Carmen Ocotepec;19.687;-99.974;12
+El Ocotal;19.680;-99.470;12
+Octeyuco Dos Mil;19.963;-99.588;12
+Barrio el Ocote;19.468;-99.943;8
+Ocoyotepec (Ocoyotepec Centro);19.495;-99.842;7
+San Lorenzo Octeyuco;19.961;-99.601;7
+San Miguel de Ocampo;19.099;-99.530;7
+San Martín Ocoxochitepec (San Martín);19.270;-100.261;6
+Los Ocotes;19.082;-99.930;6
+Barrio de Ocampo;19.876;-99.754;5
+#MX;Nuevo León
+Fraccionamiento Cosmópolis Octavo Sector;25.825;-100.246;30
+Melchor Ocampo;26.056;-99.543;6
+#MX;Oaxaca
+San Dionisio Ocotepec;16.797;-96.396;55
+Santa Lucía Ocotlán;16.738;-96.679;35
+Asunción Ocotlán;16.761;-96.721;26
+San Pedro Ocotepec;16.956;-95.847;12
+San Antonio Ocotlán;16.649;-98.166;11
+Magdalena Ocotlán;16.709;-96.710;11
+San Dionisio Ocotlán;16.747;-96.680;10
+San Pedro Ocopetatillo;18.185;-96.913;9
+Santa María Ocotlán;16.963;-97.730;8
+Santa Cruz Ocotal;16.981;-95.823;8
+Los Ocotes;16.615;-96.720;6
+#MX;Puebla
+San Francisco Ocotlán;19.134;-98.283;116
+San Jerónimo Ocotitla;19.031;-97.964;48
+Santa Clara Ocoyucan;18.976;-98.301;47
+Tetela de Ocampo;19.818;-97.807;42
+Ocotlán de Betancourt;19.798;-97.537;28
+Ocotepec;19.807;-97.274;25
+Colonia Agrícola de Ocotepec (Colonia San José);18.930;-98.544;19
+San Miguel Ocotenco;19.067;-97.452;18
+Ocotlán de Venustiano Carranza;18.791;-97.669;16
+Ocotepec;19.555;-97.651;13
+Ocotlamanic;18.324;-97.097;11
+San Antonio Ocopetlatlán;20.247;-97.946;11
+Ocota;19.819;-97.497;9
+Ocpaco;20.146;-98.035;9
+San Juan Ocotepec;18.935;-98.547;8
+Cinco de Octubre;20.245;-97.850;7
+Los Reyes de Ocampo;19.051;-97.839;6
+Ocomantla;20.244;-97.894;5
+#MX;San Luis Potosí
+Ocuiltzapoyo;21.324;-98.729;11
+Octujub o Campeche;21.559;-99.097;6
+#MX;Sinaloa
+Melchor Ocampo;25.047;-107.894;19
+Ladrilleras de Ocoro;25.598;-108.449;12
+#MX;Sonora
+31 de Octubre;27.296;-110.037;14
+Melchor Ocampo;26.532;-109.176;7
+17 de Octubre;26.798;-109.702;6
+#MX;Tabasco
+Fraccionamiento Ocuiltzapotlán Dos;18.109;-92.868;47
+Melchor Ocampo;18.037;-93.362;38
+Ocuapan;17.854;-93.489;28
+Occidente (San Francisco);18.331;-93.252;12
+Occidente 4ta. Sección;18.303;-93.234;12
+#MX;Tamaulipas
+Ocampo;22.846;-99.336;51
+#MX;Tlaxcala
+Ocotlán Tepatlaxco;19.301;-98.118;7
+#MX;Veracruz
+Hueyapan de Ocampo;18.145;-95.149;36
+Ocozotepec;18.258;-94.908;33
+Ocotitlán;19.043;-96.908;23
+Ocelota;18.398;-95.284;13
+Melchor Ocampo;20.343;-97.535;11
+Melchor Ocampo;19.840;-97.307;11
+Ocotal Chico;18.257;-94.860;10
+Ocotempa (Barrio Primero);18.603;-96.996;8
+Melchor Ocampo;20.198;-96.824;5
+#MX;Yucatán
+San Isidro Ochil;20.637;-89.342;10
+#MX;Zacatecas
+San Pedro Ocotlán;21.533;-103.308;8
+Melchor Ocampo (San Jerónimo);23.145;-103.156;8
+Melchor Ocampo;24.831;-101.642;6
+#NG;Benue State
+Ochobo;7.180;7.982;86
+#NL;Gelderland
+Ochten;51.910;5.569;42
+#PA;Herrera Province
+Ocú;7.945;-80.777;39
+#PE;Ancash
+Ocros;-10.403;-77.397;8
+#PE;Apurímac Department
+Ocobamba;-13.483;-73.560;8
+#PE;Arequipa
+Ocoña;-16.433;-73.108;0
+#PE;Ayacucho
+Ocros;-13.391;-73.915;6
+Ocaña;-14.399;-74.823;6
+#PE;Cuzco Department
+Ocobamba;-12.872;-72.447;2
+Ocoruro;-15.053;-71.129;2
+Ocongate;-13.627;-71.385;0
+#PE;Huancavelica
+Ocoyo;-14.008;-75.022;2
+Nuevo Occoro;-12.595;-75.020;0
+#PE;Ica
+Ocucaje;-14.349;-75.669;0
+#PE;Junin
+Puerto Ocopa;-11.145;-74.308;9
+Ochonga;-11.317;-75.756;7
+San Antonio de Ocopa;-11.836;-75.291;2
+Santa Rosa de Ocopa;-11.877;-75.295;0
+#PE;Piura
+Ocoto Alto;-4.953;-80.393;9
+Ocoto Bajo;-4.928;-80.408;5
+#PE;Puno
+Ocuviri;-15.114;-70.909;8
+#PH;Bicol Region
+Ocampo;13.559;123.376;28
+#PH;Central Visayas
+Ocaña;10.066;123.624;139
+Ocoy;11.172;123.795;31
+#PH;Western Visayas
+Ochanado;11.614;122.483;26
+#PL;Lesser Poland
+Ochotnica Górna;49.509;20.243;21
+Ochotnica Dolna;49.527;20.343;21
+Ochojno;49.953;19.975;15
+Ochodza;49.966;19.743;7
+#PL;Lubusz
+Ochla;51.879;15.471;15
+#PL;Silesia
+Ochaby;49.843;18.769;20
+#PL;Subcarpathia
+Wielkie Oczy;50.024;23.164;9
+#PR;Salinas
+Las Ochenta;17.985;-66.318;12
+#RO;Alba County
+Ocoliş;46.483;23.467;8
+#RO;Bacău County
+Târgu Ocna;46.279;26.613;131
+#RO;Bistrița-Năsăud County
+Ocnița;46.863;24.487;13
+#RO;Caraș-Severin County
+Ocna de Fier;45.342;21.776;8
+#RO;Cluj County
+Ocna Dejului;47.116;23.859;22
+#RO;Dolj
+Ocolna;43.879;24.134;13
+#RO;Dâmbovița County
+Ocniţa;44.983;25.550;43
+Gura Ocniței;44.942;25.568;31
+Ochiuri;44.963;25.546;5
+#RO;Harghita County
+Ocna de Jos;46.526;25.129;17
+Ocna de Sus;46.527;25.151;14
+Ocland;46.167;25.417;14
+#RO;Maramureş
+Ocna Şugatag;47.783;23.933;41
+#RO;Mehedinți County
+Brezniţa Ocol;44.667;22.618;40
+#RO;Olt
+Ociogi;44.320;24.350;8
+#RO;Prahova
+Ocina de Sus;45.201;25.599;13
+#RO;Sibiu County
+Ocna Sibiului;45.883;24.050;40
+#RO;Vâlcea County
+Ocracu;44.968;23.818;6
+Ocnița;45.088;24.277;6
+#RU;Moscow
+Ochakovo-Matveyevskoye;55.684;37.447;1140
+#SE;Gävleborg
+Ockelbo;60.891;16.718;29
+#SE;Västra Götaland
+Öckerö;57.708;11.656;36
+#SK;Žilina Region
+Ochodnica;49.349;18.790;19
+#TR;Aydın
+Ocaklı;37.934;28.283;12
+#UA;Donetsk
+Ocheretyne;48.244;37.616;41
+#UA;Mykolaiv
+Ochakiv;46.615;31.545;137
+Ocheretnya;48.071;30.267;8
+#UA;Poltava
+Ocheretuvate;49.565;33.147;8
+#US;California
+Oceano;35.099;-120.612;73
+Bertsch-Oceanview;41.752;-124.159;24
+Occidental;38.407;-122.948;11
+#US;Delaware
+Ocean View;38.545;-75.089;20
+#US;Florida
+Ocean City;30.441;-86.614;56
+Ocean Ridge;26.527;-80.048;19
+#US;Georgia
+Ocilla;31.594;-83.251;34
+Ochlocknee;30.974;-84.055;7
+#US;Hawaii
+Ocean Pointe;21.311;-158.036;84
+Hawaiian Ocean View;19.069;-155.765;44
+#US;Maryland
+Ocean Pines;38.395;-75.156;117
+Ocean City;38.337;-75.085;71
+West Ocean City;38.331;-75.107;44
+#US;Massachusetts
+Ocean Bluff-Brant Rock;42.102;-70.657;50
+Ocean Grove;41.729;-71.209;28
+#US;New Jersey
+Ocean City;39.278;-74.575;114
+Oceanport;40.318;-74.015;57
+Ocean Grove;40.212;-74.007;33
+Ocean Gate;39.927;-74.134;20
+#US;North Carolina
+Ocracoke;35.115;-75.981;9
+Ocean Isle Beach;33.894;-78.427;6
+#US;Texas
+Port O'Connor;28.448;-96.406;13
+#US;Virginia
+Occoquan;38.684;-77.260;10
+#US;Washington
+Ocean Shores;46.974;-124.156;57
+Ocean Park;46.492;-124.052;16
+#US;West Virginia
+Oceana;37.692;-81.624;13
+#US;Wisconsin
+Oconto;44.887;-87.865;45
+Oconto Falls;44.874;-88.143;28
+Oconomowoc Lake;43.104;-88.459;6
+#VE;Aragua
+Ocumare de la Costa;10.461;-67.769;0
+#ZA;KwaZulu-Natal
+Ocean Drive-In;-29.590;31.147;13
+
+oche;Aachen;DE
+october city;6th of October City;EG
+october;6th of October City;EG

@@ -1,0 +1,1012 @@
+#AE;
+Abū Mūsá;25.867;55.024;42
+#AE;Dubai
+Abū Hayl;25.284;55.332;180
+#AF;Badghis
+Āb-e Kamarī;35.088;63.068;0
+#AM;Ararat
+Abovyan;40.049;44.547;13
+#AR;Jujuy
+Abra Pampa;-22.723;-65.697;94
+#AR;San Juan
+Villa Aberastain;-31.658;-68.580;0
+#AT;Lower Austria
+Absdorf;48.400;15.979;26
+Absdorf;48.306;15.619;5
+#AT;Salzburg
+Abtenau;47.564;13.346;13
+#AT;Styria
+Abtissendorf;46.996;15.456;20
+#AT;Tyrol
+Absam;47.296;11.506;74
+Abfaltersbach;46.757;12.528;6
+#AT;Upper Austria
+Abwinden;48.259;14.426;12
+#AU;New South Wales
+Abbotsford;-33.849;151.128;53
+Aberglasslyn;-32.700;151.533;53
+Abbotsbury;-33.870;150.861;43
+Aberdare;-32.841;151.382;24
+Abermain;-32.807;151.428;23
+Aberdeen;-32.166;150.890;20
+Abercrombie;-33.389;149.546;11
+#AU;South Australia
+Aberfoyle Park;-35.077;138.592;108
+#AU;Victoria
+Abbotsford;-37.800;145.000;81
+Aberfeldie;-37.760;144.897;39
+#AU;Western Australia
+Abbey;-33.664;115.256;12
+#AZ;Nakhchivan
+Abrakunis;39.136;45.637;19
+#BE;Wallonia
+Abée;50.473;5.356;6
+#BF;Plateau-Central
+Absouya;12.641;-1.054;0
+#BO;Santa Cruz Department
+Abapó Viejo;-18.886;-63.383;24
+#BR;Bahia
+Abaíra;-13.250;-41.664;73
+#BR;Ceará
+Abaiara;-7.360;-39.049;100
+#BR;Federal District
+Setor de Indústria e Abastecimiento;-15.807;-47.958;51
+#BR;Goiás
+Abadiânia;-16.204;-48.707;71
+#BR;Minas Gerais
+Abre Campo;-20.301;-42.477;139
+São Gonçalo do Rio Abaixo;-19.826;-43.362;118
+São Gonçalo do Abaeté;-18.338;-45.833;74
+Abadia dos Dourados;-18.486;-47.403;63
+São Bento Abade;-21.584;-45.072;47
+Santo Antônio do Rio Abaixo;-19.228;-43.254;18
+Cedro do Abaeté;-19.148;-45.711;11
+#BR;Paraná
+Cândido de Abreu;-24.567;-51.333;148
+Abatiá;-23.304;-50.312;72
+#BR;Pará
+Abel Figueiredo;-4.954;-48.393;61
+#BR;Piauí
+Anísio de Abreu;-9.189;-43.046;94
+#BR;Santa Catarina
+Abdon Batista;-27.611;-51.023;26
+#BR;São Paulo
+Bento de Abreu;-21.271;-50.812;26
+#BR;Tocantins
+Abreulândia;-9.621;-49.151;27
+#BS;Mayaguana
+Abraham’s Bay;22.367;-72.967;2
+#CA;Alberta
+Abbeydale;51.059;-113.929;59
+Abbottsfield;53.573;-113.392;18
+#CA;British Columbia
+Aberdeen;50.650;-120.367;124
+#CA;New Brunswick
+Haute-Aboujagane;46.148;-64.399;10
+#CG;Pool
+Abala;-3.360;15.476;26
+#CH;Saint Gallen
+Abtwil;47.424;9.321;7
+#CI;Abidjan Autonomous District
+Abadjin-Kouté;5.330;-4.152;46
+Abata;5.323;-3.914;21
+Abadjin-Doumé;5.310;-4.147;19
+#CI;Comoé District
+Abongoua;6.653;-4.102;135
+Abronambué;6.756;-3.341;68
+Aby;5.305;-3.169;43
+Abradinou;6.196;-3.455;33
+Abiati;5.290;-3.171;25
+Aboutou;5.218;-3.341;22
+Aboulié;5.455;-2.923;21
+Abrobakro;5.277;-3.513;16
+#CI;Goh-Djiboua
+Abatoulilié;5.995;-5.606;12
+Aboyo;5.971;-5.806;5
+#CI;Lacs District
+Abéanou;6.973;-4.233;51
+Yaffo-Abongoua;6.587;-4.031;37
+Abigui;6.695;-4.834;28
+Abouakro;6.413;-5.155;20
+Abédéni;7.684;-4.065;17
+Abouakakro;6.473;-5.104;17
+Aboindoukpinkro;7.203;-4.066;14
+Abongnikro;7.191;-4.442;12
+Abli Aloukro;6.594;-4.995;10
+Abé;7.206;-5.330;10
+Abokro;7.465;-4.287;9
+Abo Kouassikro;7.169;-4.704;9
+Abli Bonikro;6.597;-4.994;8
+Abo Blakro;7.093;-4.983;8
+Abbo-Kénégny;7.161;-4.163;7
+Aboua-Comoékro;7.554;-3.991;6
+#CI;Lagunes District
+Aboudé;5.896;-4.563;148
+Abongoua;6.247;-3.543;109
+Abradine;6.200;-3.611;71
+Abié;5.866;-3.926;63
+Abé;5.660;-3.988;34
+Abévé;5.911;-4.744;27
+Abiéhou;5.554;-4.531;25
+Abrotchi;5.543;-3.635;14
+Abraco;5.269;-4.463;7
+Abou-Sékakoi;6.159;-3.829;7
+#CI;Vallée du Bandama District
+Abolikro;7.685;-5.333;35
+Abikro;7.810;-5.442;9
+Abayansi;7.591;-5.568;5
+#CI;Yamoussoukro
+Aboukro;6.759;-5.326;15
+Abouakouassikro;6.825;-5.330;13
+Abokouamikro;6.829;-5.055;11
+Abakro;6.691;-5.249;9
+#CI;Zanzan District
+Abokouma;7.714;-3.128;15
+Abokro-Damé;7.519;-3.359;13
+Petit-Abidjan;7.428;-3.188;8
+Abokosso;7.601;-3.597;8
+Abéma;8.103;-2.771;7
+Dadiassé-Abrikokro;7.435;-2.963;6
+Abokro;7.648;-2.982;5
+#CM;East
+Abong Doum;3.983;13.150;6
+#CN;Heilongjiang
+Abudula;46.846;83.276;0
+#CN;Sichuan
+Aba;32.906;101.706;0
+#CO;Antioquia
+Abriaquí;6.631;-76.064;13
+#CO;Norte de Santander Department
+Abrego;8.082;-73.221;108
+#CV;Porto Novo
+Abafadouro;17.019;-25.072;9
+#CV;Santa Cruz
+Achada Abaixo;15.152;-23.562;7
+#CV;São Salvador do Mundo
+Aboboreiro;15.084;-23.648;5
+#CZ;Carlsbad Region
+Abertamy;50.369;12.818;8
+#DE;Baden-Wurttemberg
+Abtsgmünd;48.895;10.002;74
+Abstatt;49.068;9.291;45
+#DE;Bavaria
+Abensberg;48.817;11.850;126
+Bad Abbach;48.938;12.045;125
+Abenberg;49.243;10.964;55
+Absberg;49.144;10.881;13
+Abtswind;49.770;10.373;8
+#DE;Hesse
+Unter-Abtsteinach;49.527;8.787;24
+#DE;Lower Saxony
+Abbesbüttel;52.352;10.556;12
+#DE;Rheinland-Pfalz
+Abentheuer;49.650;7.100;5
+Abtweiler;49.750;7.650;3
+#DE;Saxony-Anhalt
+Abtsdorf;51.890;12.725;15
+Abbenrode;51.929;10.626;10
+#DE;Thuringia
+Abtsbessingen;51.261;10.763;6
+#DK;North Denmark
+Åbybro;57.162;9.730;63
+#DK;South Denmark
+Abild;54.980;8.863;5
+#DO;Espaillat Province
+Juan López Abajo;19.433;-70.500;15
+#DO;La Vega
+Jima Abajo;19.133;-70.376;63
+#DO;San Juan Province
+Cercado Abajo;18.727;-71.517;53
+#DO;Santiago Province
+Juncalito Abajo;19.220;-70.819;12
+#DZ;Beni Abbes
+Béni Abbès;30.133;-2.166;114
+#DZ;Béchar
+Abadla;31.019;-2.724;135
+#EC;Manabí
+Abdón Calderón;-1.030;-80.343;0
+#EE;Viljandimaa
+Abja-Paluoja;58.125;25.350;11
+#EG;Aswan
+Abu Simbel;22.346;31.616;50
+#ES;Andalusia
+Pedro Abad;37.967;-4.456;29
+Abla;37.142;-2.778;15
+Abrucena;37.132;-2.797;14
+Valle de Abdalagís;36.932;-4.683;0
+#ES;Aragon
+Abiego;42.121;-0.069;3
+Abanto;41.138;-1.698;2
+Abizanda;42.242;0.197;1
+Ababuj;40.549;-0.808;1
+#ES;Asturias
+San Tirso de Abres;43.409;-7.143;0
+#ES;Basque Country
+Abaltzisketa;43.047;-2.105;0
+Abadiño;43.151;-2.609;0
+#ES;Castille and León
+Chozas de Abajo;42.507;-5.687;20
+Calvarrasa de Abajo;40.946;-5.553;10
+Abades;40.916;-4.269;9
+Encinas de Abajo;40.935;-5.470;6
+Ferreras de Abajo;41.897;-6.079;6
+Abejar;41.808;-2.784;4
+Torrecilla de la Abadesa;41.485;-5.088;3
+Mancera de Abajo;40.840;-5.199;3
+Cilleruelo de Abajo;41.884;-3.797;3
+Peleas de Abajo;41.393;-5.690;3
+Abusejo;40.709;-6.141;2
+Bayubas de Abajo;41.527;-2.896;2
+Cerezo de Abajo;41.218;-3.591;2
+Piñel de Abajo;41.675;-4.147;2
+Peralejos de Abajo;41.005;-6.362;2
+Abia de las Torres;42.420;-4.421;2
+Melgar de Abajo;42.243;-5.142;2
+Tabera de Abajo;40.910;-6.002;1
+Padilla de Abajo;42.408;-4.177;1
+Canillas de Abajo;40.923;-5.929;1
+Abezames;41.626;-5.426;1
+Castroserna de Abajo;41.208;-3.734;0
+Rublacedo de Abajo;42.553;-3.502;0
+Abajas;42.623;-3.581;0
+Carrascosa de Abajo;41.423;-3.090;0
+#ES;Castille-La Mancha
+Abenójar;38.880;-4.357;17
+Torre de Juan Abad;38.584;-3.060;13
+Abengibre;39.217;-1.533;10
+San Bartolomé de las Abiertas;39.830;-4.719;5
+Ablanque;40.898;-2.225;1
+Abánades;40.893;-2.485;1
+Yélamos de Abajo;40.631;-2.858;1
+Condemios de Abajo;41.217;-3.100;0
+#ES;Catalonia
+Abrera;41.517;1.901;118
+Sant Joan de les Abadesses;42.233;2.285;36
+Abella de la Conca;42.162;1.092;2
+#ES;Extremadura
+Abertura;39.244;-5.814;5
+Abadía;40.259;-5.978;3
+#ES;Galicia
+Abegondo;43.217;-8.283;55
+Abadín;43.367;-7.483;32
+#ES;La Rioja
+Ábalos;42.572;-2.710;3
+Arenzana de Abajo;42.386;-2.719;3
+Viniegra de Abajo;42.151;-2.889;1
+#ES;Madrid
+Abrantes;40.379;-3.726;317
+#ES;Murcia
+San Antonio Abad;37.618;-0.997;134
+Abarán;38.206;-1.399;130
+Abanilla;38.205;-1.042;65
+#ES;Navarre
+Abárzuza;42.727;-2.023;6
+Abáigar;42.648;-2.142;1
+Ablitas;41.974;-1.641;0
+#FR;Auvergne-Rhône-Alpes
+Les Abrets;45.545;5.580;29
+Abrest;46.099;3.445;25
+Abondance;46.279;6.721;15
+#FR;Bourgogne-Franche-Comté
+Abbévillers;47.432;6.917;10
+Abergement-la-Ronce;47.069;5.371;8
+#FR;Centre-Val de Loire
+Abondant;48.786;1.440;18
+Abilly;46.933;0.733;12
+#FR;Grand Est
+Abreschviller;48.637;7.096;13
+#FR;Hauts-de-France
+Abscon;50.333;3.300;42
+Ablain-Saint-Nazaire;50.393;2.709;19
+Abancourt;49.696;1.765;6
+Abbeville-Saint-Lucien;49.516;2.169;6
+#FR;New Aquitaine
+Abzac;45.016;-0.129;17
+Abjat-sur-Bandiat;45.585;0.758;7
+Abos;43.358;-0.563;5
+#FR;Normandy
+Ablon;49.392;0.296;11
+#FR;Occitanie
+Abeilhan;43.450;3.295;12
+#FR;Pays de la Loire
+Abbaretz;47.553;-1.533;16
+#FR;Île-de-France
+Ablon-sur-Seine;48.727;2.427;59
+Ablis;48.517;1.836;28
+Ableiges;49.089;1.982;10
+#GA;Haut-Ogooué
+Aboumi;-0.655;14.138;10
+#GB;England
+Abbey Road;51.535;-0.178;130
+Abbots Langley;51.706;-0.418;105
+Abram;53.509;-2.593;101
+Abbey;51.540;0.078;40
+Abbotts Ann;51.190;-1.532;21
+Abridge;51.650;0.120;16
+Aberford;53.826;-1.342;15
+Abbots Bromley;52.817;-1.877;14
+Abbotskerswell;50.508;-3.613;13
+Bradford Abbas;50.926;-2.588;10
+Abberton;51.834;0.911;8
+Cerne Abbas;50.809;-2.476;8
+Winterbourne Abbas;50.714;-2.544;7
+Hemingford Abbots;52.323;-0.119;6
+Abbey Dore;51.967;-2.900;0
+#GB;Scotland
+Aboyne;57.075;-2.780;26
+Aberfeldy;56.622;-3.867;20
+Aberdour;56.054;-3.301;16
+Abernethy;56.332;-3.312;15
+Aberchirder;57.560;-2.629;12
+Aberlady;56.009;-2.859;12
+Charlestown of Aberlour;57.471;-3.225;10
+Aberfoyle;56.179;-4.384;8
+#GB;Wales
+Abergavenny;51.821;-3.017;137
+Abergele;53.284;-3.582;113
+Abertillery;51.730;-3.134;109
+Abercarn;51.647;-3.135;101
+Aberkenfig;51.540;-3.596;101
+Abertridwr;51.596;-3.268;65
+Abercynon;51.645;-3.327;60
+Abercanaid;51.724;-3.366;51
+Aberfan;51.689;-3.342;35
+Aberporth;52.132;-4.542;16
+Aberaeron;52.242;-4.259;14
+Abermule;52.543;-3.237;9
+Abersoch;52.824;-4.506;8
+Aberdyfi;52.544;-4.046;7
+Aberffraw;53.192;-4.465;6
+Abergwili;51.866;-4.270;6
+Abernant;51.881;-4.416;0
+Aber;53.233;-4.017;0
+#GE;Abkhazia
+Abgharkhuki;43.116;40.705;10
+#GE;Samegrelo and Zemo Svaneti
+Abasha;42.205;42.204;41
+#GE;Samtskhe-Javakheti
+Abastumani;41.753;42.832;6
+#GH;Western
+Aboso;5.361;-1.949;88
+#GQ;Wele-Nzas
+Abaamang;1.676;10.631;77
+#HK;Southern District
+Aberdeen Centre;22.248;114.154;84
+#HN;Francisco Morazán Department
+Río Abajo;14.169;-87.205;21
+#HN;Olancho Department
+Sabana Abajo;14.600;-86.583;9
+#HT;Grand'Anse
+Les Abricots;18.649;-74.308;12
+#HU;Baranya
+Abaliget;46.143;18.117;6
+#HU;Borsod-Abaúj-Zemplén
+Abaújszántó;48.283;21.200;31
+Abaújkér;48.300;21.200;7
+#HU;Fejér
+Aba;47.029;18.522;46
+#HU;Győr-Moson-Sopron
+Abda;47.695;17.545;30
+#HU;Heves County
+Abasár;47.797;20.003;32
+#HU;Jász-Nagykun-Szolnok
+Abádszalók;47.467;20.600;42
+#HU;Pest County
+Abony;47.190;20.005;146
+#HU;Veszprém
+Ábrahámhegy;46.810;17.556;5
+#ID;Bali
+Banjar Abuan;-8.321;115.313;0
+Banjar Ababi;-8.406;115.585;0
+Abang;-8.387;115.601;0
+Banjar Abiantuwung;-8.558;115.149;0
+Banjar Abuan;-8.463;115.335;0
+#IE;Leinster
+Abbeyleix;52.913;-7.345;18
+#IE;Munster
+Abbeyfeale;52.381;-9.303;20
+#IL;Jerusalem
+Abū Ghaush;31.806;35.109;88
+#IL;Northern District
+Abū Sinān;32.959;35.172;145
+Allone Abba;32.729;35.171;9
+#IN;Bihar
+Chak Abdul Ghani;25.856;85.737;26
+#IN;Chhattisgarh
+Abhanpur;21.053;81.741;144
+#IN;Jammu and Kashmir
+Abbaspur;33.817;73.976;102
+#IN;Rajasthan
+Abhaneri;27.007;76.608;14
+#IN;Tamil Nadu
+Abirāmam;9.442;78.440;81
+#IQ;Basra
+Abī al Khaşīb;30.446;47.978;0
+#IQ;Kirkuk
+Al ‘Abbāsī;35.275;43.596;0
+#IR;Alborz Province
+‘Abbāsābād-e Bozorg;35.864;50.727;7
+#IR;Ardabil Province
+Ābī Beyglū;38.281;48.551;65
+#IR;Bushehr
+Ābdān;28.080;51.768;68
+Āb Ţavīl;29.101;51.121;15
+Āb Garmak;27.902;52.227;10
+#IR;East Azerbaijan
+Abīsh Aḩmad;39.043;47.316;27
+Ābrīz;37.892;46.880;15
+Ḩājjī ‘Abdāl;37.983;46.457;9
+‘Abbāsābād;37.164;46.105;9
+#IR;Fars
+Ābādeh Ţashk;29.811;53.727;74
+Abū ol Verdī;30.216;53.158;26
+Ābādeh Ābgarm;29.136;52.857;16
+Āb Bārīk;30.706;52.483;15
+Ābsard;28.975;52.933;12
+Abūz̄arābād;28.703;53.863;8
+#IR;Gilan Province
+Ābkenār;37.460;49.332;19
+#IR;Hamadan Province
+Ābshīneh;34.780;48.613;14
+‘Abd ol Mow’men;35.432;48.349;10
+#IR;Ilam Province
+‘Abbāsābād;33.115;47.359;17
+#IR;Isfahan
+Āb Shīrīn;34.297;51.291;10
+Darcheh ‘Ābed;32.503;51.503;10
+Ābgarm;32.799;50.852;7
+#IR;Kerman
+‘Abbāsābād-e Sardār;28.683;59.079;51
+Bāgh-e Abar;29.537;56.746;23
+#IR;Khuzestan
+Abū Ḩomeyz̧eh;31.529;48.220;55
+‘Abdol Khān-e Pā'īn;31.874;48.342;31
+Abū Dabos;31.249;48.628;14
+#IR;Lorestan Province
+Āb Bārīkī;33.524;47.651;16
+#IR;Māzandarān
+'Abās Ābād;36.728;51.106;135
+Emāmzādeh ‘Abdollāh;36.406;52.309;58
+‘Abbāsā;36.546;51.992;27
+Āb Bandān Sar;36.553;53.110;20
+Ābelū;36.642;53.319;14
+‘Abdollāhābād;36.502;52.127;14
+Ābāndānak;36.619;51.525;9
+#IR;Qazvin Province
+Saggez Ābād;35.773;49.937;55
+#IR;Razavi Khorasan
+‘Abdolābād;35.068;58.796;56
+‘Abbāsābād-e Farāmūshān;35.056;59.470;30
+‘Abbāsābād-e ‘Arab;36.673;57.486;19
+#IR;Semnan
+Abarsenj;36.582;54.920;10
+#IR;Sistan and Baluchestan
+Abtar;27.233;60.882;31
+Ābādān;27.328;60.750;28
+#IR;Tehran
+Aḥmad Ābād Mostūfī;35.640;51.213;141
+Āb Sard;35.623;52.153;106
+Ţāleb ābād;35.501;51.531;48
+Āb‘alī;35.763;51.965;28
+Gol ‘Abbās;35.365;51.661;14
+Deh ‘Abbās;35.561;51.280;10
+‘Abdolābād;35.493;51.324;7
+‘Abdolābād;35.381;51.644;6
+Ābnīk;35.989;51.618;5
+#IR;Zanjan
+Ābbar;36.926;48.958;81
+Ābī-ye Soflá;36.030;48.605;19
+#IT;Abruzzo
+San Valentino in Abruzzo Citeriore;42.233;13.986;10
+Anversa degli Abruzzi;41.995;13.804;3
+Schiavi di Abruzzo;41.813;14.487;3
+Abbateggio;42.224;14.010;2
+Villa Santa Lucia degli Abruzzi;42.333;13.778;2
+Tione degli Abruzzi;42.204;13.636;1
+#IT;Basilicate
+Abriola;40.507;15.813;12
+#IT;Lombardy
+Abbadia Lariana;45.899;9.335;26
+Abbazia;45.748;9.842;16
+Abbadia Cerreto;45.312;9.594;2
+#IT;Piedmont
+Abbadia Alpina;44.886;7.315;40
+#IT;Sardinia
+Abbasanta;40.128;8.818;27
+Bacu Abis;39.243;8.465;17
+#IT;The Marches
+Abbadia;43.488;13.536;6
+#IT;Tuscany
+Abbadia San Salvatore;42.881;11.672;64
+Abetone;44.146;10.664;2
+#IT;Veneto
+Grumolo delle Abbadesse;45.517;11.672;22
+Abbazia Pisani;45.613;11.854;12
+#JM;Saint Catherine Parish
+Above Rocks;18.107;-76.876;53
+#JO;Amman
+Al ‘Abdallī;31.965;35.908;0
+#JO;Irbid
+Kafr Abīl;32.418;35.663;63
+#JP;Hokkaido
+Abira;42.817;141.833;83
+#JP;Yamaguchi
+Abu;34.500;131.467;34
+#KI;Gilbert Islands
+Abarao Village;1.363;173.110;9
+#KW;Al Jahra Governorate
+Mazāri‘ al ‘Abdalī;30.042;47.722;68
+#KW;Mubārak al Kabīr
+Abu Al Hasaniya;29.191;48.114;14
+Abu Fatira;29.197;48.103;12
+#LY;Al Jabal al Akhdar
+Al Abraq;32.790;22.000;83
+#LY;Al Marj
+Jardas al ‘Abīd;32.303;20.986;67
+#LY;Jabal al Gharbi
+Abū Zayyān;32.100;12.979;143
+#MA;Casablanca-Settat
+Moulay Abdallah;33.197;-8.588;136
+Jem’at Oulad ’Abbou;33.115;-7.934;123
+#MA;Marrakesh-Safi
+Had Abdallah Rhiat;31.519;-7.837;19
+Sidi Abdallah;32.535;-7.832;0
+Abadou;31.579;-7.313;0
+Sidi Abdallah Ghiat;31.523;-7.833;0
+#MD;Basarabeasca
+Abaclia;46.360;28.942;29
+#ML;Bamako
+Abdel Begrou;15.498;-6.951;106
+#ML;Kidal
+Abeïbara;19.117;1.750;0
+#MX;Aguascalientes
+Soledad de Abajo;22.409;-102.286;8
+#MX;Baja California
+Lomas de Abasolo;32.621;-115.365;6
+#MX;Baja California Sur
+Punta Abreojos;26.715;-113.575;8
+#MX;Campeche
+Abelardo L. Rodríguez;18.727;-90.905;11
+#MX;Chiapas
+Abasolo;16.821;-92.216;29
+Once de Abril;15.053;-92.142;12
+Platanar Abajo 1ra. Sección (La Crimea);17.593;-93.325;9
+Abelardo L. Rodríguez;16.381;-92.239;9
+Abelardo L. Rodríguez;16.668;-93.801;8
+Abraham González;15.366;-92.900;7
+Santa Cruz Tepate Abajo;17.799;-93.037;6
+Veinte de Abril;15.854;-91.975;6
+Veinte de Abril;15.277;-92.794;5
+#MX;Chihuahua
+Abdenago C. García;29.992;-107.552;21
+Colonia Abraham González (La Quemada);28.207;-105.407;14
+Abraham González;28.977;-107.429;6
+#MX;Coahuila
+San Esteban de Abajo;25.708;-103.000;12
+Abasolo;27.182;-101.428;7
+San Rafael de Abajo;25.660;-103.009;6
+#MX;Durango
+Abasolo;25.311;-104.655;12
+Abraham González;24.212;-104.531;9
+Diez de Abril;24.556;-103.480;6
+Dos de Abril;24.265;-103.932;5
+#MX;Guanajuato
+Abasolo;20.450;-101.530;274
+San Juan de Abajo;21.056;-101.634;45
+Orduña de Abajo;20.758;-100.783;15
+Delgado de Abajo;20.718;-100.893;12
+Tulillo de Abajo;21.086;-100.484;11
+Palo Alto de Abajo;20.367;-101.807;10
+El Toreador de Abajo;21.324;-100.549;8
+La Grulla de Abajo;21.104;-100.725;6
+Los Miranda (El Xoconoxtle de Abajo);20.639;-101.138;6
+Estación Abasolo;20.504;-101.574;5
+El Arenal de Abajo;20.974;-100.450;5
+Don Juan Xido de Abajo (Cabras de Begoña);20.851;-100.779;5
+San Marcos de Abajo;21.022;-101.017;5
+#MX;Guerrero
+10 de Abril;16.829;-99.741;11
+San Antonio Abad;16.891;-99.080;7
+#MX;Jalisco
+Trapiche de Abra;20.540;-103.820;13
+#MX;Michoacán
+El Sauz de Abajo;20.075;-102.268;15
+Abadiano (Los Bajos);19.998;-102.861;9
+Colonia 13 de Abril;19.754;-101.222;7
+San Nicolás Tumbastatiro (Cañada de Abajo);19.996;-101.343;7
+Silva de Abajo;19.388;-100.344;6
+#MX;Morelos
+Abelardo L. Rodríguez;18.738;-98.985;19
+Unidad Habitacional 10 de Abril;18.754;-98.916;15
+#MX;México
+San Pedro Abajo;19.485;-99.581;56
+Molino Abajo;19.450;-99.602;43
+Ciendabajo (Hacienda de Abajo);19.275;-99.782;8
+#MX;Nayarit
+San Juan de Abajo;20.815;-105.193;104
+Lima de Abajo;21.100;-105.196;9
+#MX;Nuevo León
+Abasolo;25.947;-100.398;20
+Atongo de Abajo;25.359;-99.986;8
+#MX;Oaxaca
+San Sebastián Abasolo;16.994;-96.587;15
+Abejones;17.437;-96.609;10
+Nuevo Pescadito de Abajo;18.238;-96.354;9
+Nuevo Pescadito de Abajo Dos;18.147;-96.401;9
+Diecinueve de Abril;17.134;-97.782;6
+#MX;Puebla
+San Antonio de Abajo;18.887;-97.362;6
+#MX;San Luis Potosí
+El Abra (San Felipe);21.975;-98.922;7
+Abras del Corozo;21.927;-99.274;5
+Abrego;22.639;-100.375;5
+#MX;Sinaloa
+Piaxtla de Abajo;23.833;-106.660;19
+Dos de Abril;25.912;-108.940;17
+Higueras de Abuya;24.260;-107.071;16
+Abuya y Ceuta Segunda (Ejido Echeverría);24.246;-107.144;6
+Ejido Abelardo L. Rodríguez;25.723;-108.526;5
+#MX;Tabasco
+Arroyo Hondo Abejonal;17.977;-93.410;16
+Mariano Abasolo;17.547;-92.969;5
+#MX;Tamaulipas
+Abasolo;24.059;-98.374;60
+El Abra;22.620;-99.020;23
+#MX;Veracruz
+Abasolo del Valle;17.783;-95.546;37
+Texalpan de Abajo;18.424;-95.257;20
+Abrevadero;18.282;-95.214;14
+San José de Abajo;18.776;-96.777;14
+San José de Abajo [Unidad Habitacional];18.920;-96.964;12
+Santa Rosa Abata;18.462;-95.168;11
+Palmas de Abajo;19.590;-96.436;10
+Chuniapan de Abajo;18.357;-95.222;10
+Coxolitla de Abajo;18.744;-97.246;9
+Texcochapan de Abajo;18.417;-95.305;7
+Cerro Amarillo de Abajo;18.418;-95.252;6
+Serenilla de Abajo;18.569;-96.394;5
+Coatepec de Abajo (Rincón Lobo);18.707;-97.257;5
+#MX;Yucatán
+Abalá;20.648;-89.681;19
+#MX;Zacatecas
+Jaula de Abajo;22.029;-101.589;13
+Boquilla de Abajo;23.556;-102.864;10
+#NE;Tillabéri Region
+Abala;14.937;3.434;150
+#NG;Akwa Ibom State
+Abak;4.982;7.789;126
+Ikot Abasi;4.569;7.553;0
+Abat;4.617;7.866;0
+#NG;Anambra
+Abagana;6.190;6.994;0
+#NG;Cross River State
+Abuochiche;6.691;8.943;0
+#NG;Delta
+Abraka;5.790;6.105;69
+Aboh;5.548;6.526;0
+#NG;Edo State
+Abudu;6.295;6.030;0
+#NG;FCT
+Abaji;8.476;6.943;0
+#NG;Imo State
+Aboh;5.476;7.272;0
+#NG;Kogi State
+Abocho;7.568;6.986;68
+Abejukolo;7.868;7.509;0
+#NG;Ogun State
+Abigi;6.487;4.395;0
+#NG;Rivers State
+Abua;4.858;6.645;0
+Abonnema;4.732;6.772;0
+#NL;Limburg
+Abdissenbosch;50.917;6.033;14
+#NL;North Brabant
+Abcoven;51.528;5.083;13
+#NL;North Holland
+Abbekerk;52.732;5.018;21
+Abbenes;52.235;4.592;10
+#NL;Utrecht
+Abcoude;52.273;4.969;69
+#PA;Chiriquí Province
+San Pablo Viejo Abajo;8.455;-82.505;60
+Sioguí Abajo;8.481;-82.663;27
+Potrerillos Abajo;8.645;-82.486;12
+Cuervito Abajo;8.464;-82.841;8
+Cochea Abajo;8.507;-82.360;4
+#PA;Coclé
+Marica Abajo;8.543;-80.407;8
+Churubé Abajo;8.399;-80.542;8
+Pajonal Abajo;8.585;-80.264;7
+#PA;Los Santos Province
+Las Tablas Abajo;7.794;-80.253;5
+Llano Abajo;7.794;-80.408;3
+#PA;Panamá
+Río Abajo;9.024;-79.494;266
+#PA;Panamá Oeste Province
+Las Ollas Abajo;8.842;-79.905;6
+Ciricito Abajo;8.820;-80.069;0
+#PA;Veraguas Province
+Cañazas Abajo;8.147;-80.719;9
+Las Guías Abajo;8.198;-80.757;4
+#PH;Bicol Region
+Abuyog;12.946;124.052;34
+Abucay;12.982;123.649;29
+#PH;Cagayan Valley
+Abulug;18.445;121.453;24
+Abut;17.354;121.601;24
+#PH;Calabarzon
+Abuyon;13.623;122.519;43
+#PH;Central Visayas
+Abis;9.717;122.944;26
+Abaca;9.920;124.505;25
+Abucayan;9.929;123.915;22
+#PH;Cordillera
+Abang;17.519;120.721;7
+#PH;Mimaropa
+Aborlan;9.434;118.549;48
+Abra de Ilog;13.444;120.729;30
+#PH;Northern Mindanao
+Abaga;7.938;123.772;45
+#PH;Western Visayas
+Abiera;11.575;122.090;24
+Abangay;10.967;122.650;22
+Abilay;10.733;122.500;22
+Abaca;11.134;122.716;21
+#PK;Balochistan
+Qila Abdullah;30.728;66.661;0
+#PK;Khyber Pakhtunkhwa
+Abdul Khel;32.400;70.913;120
+#PK;Punjab
+Allah Abad;28.933;70.967;105
+#PK;Sindh
+Abdullah Khaskheli;25.281;69.325;10
+#PL;Lublin
+Abramów;51.456;22.315;7
+#PR;Juana Díaz
+Río Cañas Abajo;18.038;-66.468;12
+#PS;Gaza Strip
+‘Abasān al Jadīdah;31.342;34.346;60
+#PS;West Bank
+Abū Dīs;31.762;35.262;118
+‘Ābūd;32.016;35.068;21
+Kafr ‘Abbūsh;32.224;35.085;14
+Abū Qashsh;31.949;35.184;14
+#PT;Braga
+Aboim da Nóbrega;41.749;-8.392;10
+#PT;Lisbon
+Abrigada;39.144;-9.019;34
+#PT;Santarém
+Abrantes;39.467;-8.200;136
+#PT;Viseu
+Abraveses;40.681;-7.921;93
+#PY;Caazapá
+Abaí;-26.038;-55.947;30
+#QA;Baladiyat ar Rayyan
+Abū Samrah;24.744;50.832;9
+#RO;Alba County
+Abrud;46.274;23.063;61
+Abrud-Sat;46.282;23.061;14
+#RO;Bihor County
+Abram;47.317;22.383;33
+Abrămuţ;47.317;22.250;30
+#RU;Adygeya Republic
+Abadzekhskaya;44.394;40.221;40
+#RU;Bashkortostan Republic
+Abzakovo;53.829;58.593;36
+#RU;Khakasiya Republic
+Ust’-Abakan;53.836;91.390;147
+#RU;Krasnodar Krai
+Abrau-Dyurso;44.700;37.601;30
+#RU;Krasnoyarsk Krai
+Aban;56.677;96.065;97
+#RU;Kuzbass
+Abagur;53.731;87.253;65
+#RU;Murmansk
+Abram Mys;68.978;33.019;20
+#RU;Sakha
+Abaga;60.324;120.025;6
+#RU;Tyumen Oblast
+Abalak;58.129;68.594;136
+Abatskoye;56.288;70.454;82
+#RU;Voronezh Oblast
+Abramovka;51.189;41.020;34
+#RU;Zabaykalskiy (Transbaikal) Kray
+Abagaytuy;49.583;117.833;6
+#SA;Mecca Region
+King Abdullah City;22.446;39.125;100
+#SE;Dalarna
+Abborrberget;60.150;14.800;18
+#SE;Gävleborg
+Åbyggeby;60.733;17.117;10
+Åbyggeby;60.917;16.650;8
+#SE;Skåne
+Abbekås;55.400;13.600;8
+#SE;Örebro
+Åbytorp;59.126;15.074;8
+#SE;Östergötland
+Åby;58.667;16.183;69
+#SK;Banská Bystrica Region
+Abraham;48.515;18.619;11
+Abovce;48.319;20.336;6
+#SK;Prešov Region
+Abranovce;48.932;21.345;7
+#SK;Trnava Region
+Abrahám;48.248;17.619;11
+#SY;Aleppo
+Abū Qalqal;36.438;38.120;0
+#SY;Hama
+‘Abr Bayt Sayf;35.378;36.317;28
+#SY;Idlib
+Abū az̧ Z̧uhūr;35.741;37.045;0
+#SY;Raqqa
+Tall Abyaḑ;36.696;38.954;0
+#TD;Ouadaï
+Abdi;12.800;21.300;92
+#TD;Salamat
+Abou Déïa;11.448;19.279;107
+#TJ;Khatlon Province
+Abdurahmoni Jomí;37.946;68.809;99
+#TL;Baucau
+Abo;-8.633;126.567;11
+#TN;Béja Governorate
+Djebel Abiod;36.976;9.078;73
+#TN;Kasserine Governorate
+Borj Mejen Bel Abbès;34.750;8.520;65
+#TN;Sidi Bouzid Governorate
+El Abadlia;35.140;9.853;25
+#TR;Adana
+Abdioğlu;36.909;35.569;14
+#TR;Ankara
+Abazlı;39.547;33.024;7
+#TR;Ağrı
+Abide;39.720;43.046;150
+Abdulvehap Küfrevi;39.235;42.892;16
+Abdigör;39.539;44.080;12
+#TR;Bartın
+Abdipaşa;41.517;32.561;26
+#TR;Diyarbakır Province
+Abacılar;38.435;40.304;8
+#TR;Edirne
+Abalar;41.546;26.742;10
+#TR;Iğdır
+Pir Sultan Abdal Mahallesi;39.940;44.055;47
+Abbasgöl;39.831;43.613;5
+#TR;Kastamonu
+Abana;41.979;34.011;40
+#UA;Crimea
+Abissinka;45.375;36.475;16
+Abrykosivka;45.108;35.101;11
+Abrikosovo;45.692;34.102;8
+Abrykosivka;45.271;33.191;5
+#UA;Donetsk
+Abakumova;48.002;37.597;150
+#UA;Poltava
+Abazivka;49.605;34.349;17
+#UA;Zakarpattia
+Abranka;48.735;23.098;6
+#US;Alabama
+Abbeville;31.572;-85.250;26
+#US;Florida
+Aberdeen;26.551;-80.149;27
+#US;Georgia
+Abbeville;31.992;-83.307;28
+#US;Idaho
+Aberdeen;42.944;-112.838;19
+#US;Illinois
+Abingdon;40.804;-90.402;32
+#US;Indiana
+Aberdeen;41.439;-87.111;19
+#US;Kansas
+Abilene;38.917;-97.214;66
+#US;Louisiana
+Abbeville;29.975;-92.134;124
+Abita Springs;30.479;-90.040;25
+#US;Maryland
+Abingdon;39.462;-76.279;48
+Aberdeen Proving Ground;39.467;-76.131;21
+Abell;39.326;-76.611;10
+#US;Massachusetts
+Aberdeen;42.345;-71.150;36
+#US;Mississippi
+Aberdeen;33.825;-88.544;54
+#US;Montana
+Absarokee;45.520;-109.443;12
+#US;New Jersey
+Absecon;39.428;-74.496;83
+#US;North Carolina
+Aberdeen;35.132;-79.429;73
+#US;Ohio
+Aberdeen;38.656;-83.761;16
+#US;Pennsylvania
+Abbottstown;39.886;-76.985;10
+#US;South Carolina
+Abbeville;34.178;-82.379;52
+#US;Texas
+Abernathy;33.832;-101.843;27
+Abram;26.200;-98.411;21
+#US;Virginia
+Abingdon;36.710;-81.977;81
+#US;Wisconsin
+Abbotsford;44.946;-90.316;23
+#UY;Montevideo Department
+Abayuba;-34.764;-56.214;9
+#VE;Táchira
+Abejales;7.623;-71.510;0
+#YE;Ḩajjah
+Abs;16.003;43.197;0
+#ZA;Eastern Cape
+Aberdeen;-32.476;24.065;86
+#ZA;Western Cape
+Abbotsdale;-33.487;18.676;45
+
+aboe dhabi;Abu Dhabi;AE
+abou dabi;Abu Dhabi;AE
+abu dabi;Abu Dhabi;AE
+abu daby;Abu Dhabi;AE
+abu daibi;Abu Dhabi;AE
+abu zabi;Abu Dhabi;AE
+abu zaby;Abu Dhabi;AE
+abu dzabi;Abu Dhabi;AE
+abudabi;Abu Dhabi;AE
+abudhabi;Abu Dhabi;AE
+abw zby;Abu Dhabi;AE
+abwzby;Abu Dhabi;AE
+abu saby;Abu Dhabi;AE
+abejaneda;Avellaneda;AR
+abeyaneda;Avellaneda;AR
+abbasabad;Ganja;AZ
+abbasapat;Ganja;AZ
+abome calavi;Abomey-Calavi;BJ
+abomei kalavi;Abomey-Calavi;BJ
+abomej kalavi;Abomey-Calavi;BJ
+abican;Abidjan;CI
+abidzan;Abidjan;CI
+abidzhan;Abidjan;CI
+abigano;Abidjan;CI
+abijan;Abidjan;CI
+abiyan;Abidjan;CI
+abizhan khot;Abidjan;CI
+abdjan;Abidjan;CI
+abidajana;Abidjan;CI
+abydjan;Abidjan;CI
+abyjan;Abidjan;CI
+abaga pei tzu fu;Xilin Hot;CN
+abagnar qi;Xilin Hot;CN
+abajy;Ibagué;CO
+abana;Havana;CU
+abara;Ibarra;EC
+abydw;Oviedo;ES
+aboa;Turku;FI
+abertawe;Swansea;GB
+aberplymm;Plymouth;GB
+abdullahpur;Yamuna Nagar;IN
+abdullapur;Yamuna Nagar;IN
+abou ghraib;Abū Ghurayb;IQ
+abu ghraib;Abū Ghurayb;IQ
+abu ghuraib;Abū Ghurayb;IQ
+abu grejb;Abū Ghurayb;IQ
+abw ghryb;Abū Ghurayb;IQ
+abu al kakhsib;Abū al-Kahṣīb;IQ
+abajeu;Ahvaz;IR
+abaraky;Ibaraki;JP
+abadan;Ibadan;NG
+abodza;Abuja;NG
+abouja;Abuja;NG
+abuca;Abuja;NG
+abudz;Abuja;NG
+abugia;Abuja;NG
+abugo;Abuja;NG
+abuya;Abuja;NG
+abuzha;Abuja;NG
+abwja;Abuja;NG
+abe okuta;Abeokuta;NG
+abwkata;Abeokuta;NG
+abywkwta;Abeokuta;NG
+abbotabad;Abbottabad;PK
+abga;Abha;SA
+abkha;Abha;SA
+abaha;Abha;SA
+abeuha;Abha;SA
+abuha;Abha;SA
+abingu;Irving;US
+abain;Irvine;US

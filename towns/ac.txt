@@ -1,0 +1,711 @@
+#AM;Tavush
+Achajur;40.988;45.150;43
+#AR;Cordoba
+Achiras;-33.177;-64.994;22
+Las Acequias;-33.281;-63.976;21
+#AT;Lower Austria
+Achau;48.080;16.386;17
+#AT;Tyrol
+Achenkirch;47.527;11.706;23
+Eben am Achensee;47.414;11.761;0
+#AU;Australian Capital Territory
+Acton;-35.278;149.118;23
+#AU;New South Wales
+Acacia Gardens;-33.732;150.916;38
+#AU;Northern Territory
+Acacia Hills;-12.794;131.125;7
+#AU;Queensland
+Acacia Ridge;-27.583;153.033;74
+Sunshine Acres;-25.358;152.788;9
+#AU;Tasmania
+Acton Park;-42.879;147.485;20
+#BD;Chittagong
+Acharbania;20.823;92.312;17
+#BE;Flanders
+Achel;51.253;5.480;54
+#BE;Wallonia
+Deux-Acren;50.730;3.853;39
+Acoz;50.359;4.533;21
+Achêne;50.267;5.045;11
+Achet;50.333;5.175;8
+#BO;La Paz Department
+Achacachi;-16.047;-68.685;84
+#BR;Acre
+Acrelândia;-9.828;-66.883;140
+Acrelândia;-10.074;-67.055;0
+#BR;Ceará
+Acarape;-4.224;-38.708;140
+#BR;Mato Grosso
+Acorizal;-15.205;-56.366;50
+#BR;Minas Gerais
+Rio Acima;-20.087;-43.789;103
+Açucena;-19.073;-42.546;89
+Acaiaca;-20.363;-43.145;39
+#BR;Piauí
+Acauã;-8.215;-41.082;64
+#BR;Rio Grande do Norte
+Acari;-6.436;-36.639;106
+#BR;Rio Grande do Sul
+Aceguá;-31.865;-54.167;42
+#BR;Santa Catarina
+Acores;-27.781;-48.527;10
+#BR;Tocantins
+Novo Acordo;-9.963;-47.677;41
+#CA;Alberta
+Acadia;50.972;-114.057;99
+Scenic Acres;51.118;-114.222;78
+Bon Accord;53.833;-113.419;15
+#CA;British Columbia
+Bell Acres;49.078;-121.868;6
+#CA;New Brunswick
+Cap-Acadie;46.201;-64.324;92
+Skyline Acres;45.934;-66.638;33
+Sunset Acres;45.978;-66.679;22
+#CA;Newfoundland and Labrador
+Fairview Acres;47.540;-52.744;42
+#CA;Nova Scotia
+Sunset Acres;44.694;-63.487;28
+Green Acres;44.595;-63.599;11
+#CA;Ontario
+Acton;43.630;-80.041;94
+Colonial Acres;43.501;-80.518;82
+Academy Heights;48.422;-89.244;29
+Markers Acres;44.270;-76.485;28
+Elmvale Acres;45.397;-75.632;26
+#CA;Quebec
+Acton Vale;45.650;-72.566;77
+#CA;Saskatchewan
+Walsh Acres-Lakeridge-Garden Ridge;50.497;-104.657;131
+#CH;Ticino
+Acquarossa;46.455;8.943;18
+#CI;Lagunes District
+Achokoa;5.374;-3.838;8
+Achi-Brou;6.015;-4.452;5
+#CO;Bolívar
+Achí;8.569;-74.557;84
+#CO;Chocó
+Acandí;8.512;-77.277;48
+#CO;Huila Department
+Acevedo;1.805;-75.890;45
+#CV;Praia
+Achada Santo Antonio;14.910;-23.517;108
+Achadinha;14.928;-23.512;74
+Achada Eugénio Lima;14.929;-23.521;69
+Achada Grande Trás;14.921;-23.487;41
+Achada Grande Frente;14.918;-23.501;40
+Achada Mato/Covão Mendes;14.928;-23.499;30
+Achada da Água Funda;14.948;-23.490;25
+Achada Limpo;14.943;-23.503;24
+Achadinha Pires;14.929;-23.505;10
+#CV;Santa Catarina
+Achada Riba;15.092;-23.666;20
+Achada Lem;15.139;-23.678;18
+Achada Galego;15.093;-23.683;10
+Achada Tossa;15.130;-23.696;9
+Achada Gomes;15.102;-23.680;6
+#CV;Santa Cruz
+Achada Fazenda;15.119;-23.519;25
+Achada Fatima;15.139;-23.535;10
+Ponta da Achada;15.133;-23.540;8
+Achada Abaixo;15.152;-23.562;7
+Achada Laje;15.166;-23.576;6
+#CV;São Miguel
+Achada Monte;15.235;-23.644;14
+#CV;São Salvador do Mundo
+Picos Acima;15.075;-23.646;14
+Achada Leitão;15.097;-23.618;10
+Achada Igreja;15.080;-23.629;8
+#CV;Tarrafal
+Achada Tenda;15.248;-23.660;12
+#CY;Ammochostos
+Áchna;35.055;33.784;20
+Acherítou;35.100;33.862;17
+#DE;Baden-Wurttemberg
+Eningen unter Achalm;48.487;9.259;107
+Achstetten;48.259;9.897;40
+#DE;Bavaria
+Achslach;48.972;12.935;11
+#DE;Lower Saxony
+Achim;52.059;10.611;8
+#DE;Rheinland-Pfalz
+Achtelsbach;49.625;7.090;5
+Acht;50.367;7.067;1
+#DE;Schleswig-Holstein
+Achtrup;54.791;9.028;16
+Achterwehr;54.313;9.966;9
+#EC;Chimborazo Province
+Achupallas;-2.283;-78.769;0
+#EC;Imbabura
+Mariano Acosta;0.297;-77.983;0
+#ES;Andalusia
+Canillas de Aceituno;36.873;-4.083;22
+#ES;Aragon
+Acered;41.171;-1.604;0
+#ES;Canary Islands
+La Victoria de Acentejo;28.432;-16.462;90
+La Matanza de Acentejo;28.452;-16.447;77
+#ES;Castille and León
+Villanueva del Aceral;41.041;-4.854;2
+Ahigal de los Aceiteros;40.872;-6.747;2
+Acebedo;43.040;-5.116;0
+#ES;Extremadura
+Aceuchal;38.646;-6.486;54
+Acehuche;39.803;-6.634;9
+Acedera;39.077;-5.574;8
+Acebo;40.201;-6.717;7
+Aceituna;40.150;-6.333;6
+Pedroso de Acim;39.825;-6.413;1
+#ES;Madrid
+Acacias;40.401;-3.707;361
+#FR;Auvergne-Rhône-Alpes
+Thiel-sur-Acolin;46.523;3.582;9
+#FR;Brittany
+Acigné;48.135;-1.534;57
+#FR;Grand Est
+Achenheim;48.581;7.628;23
+Achen;49.045;7.182;10
+Acy-Romance;49.501;4.342;5
+#FR;Hauts-de-France
+Achicourt;50.274;2.758;77
+Achiet-le-Grand;50.131;2.781;10
+Acy;49.345;3.412;10
+Acy-en-Multien;49.104;2.955;8
+Acquin-Westbécourt;50.728;2.090;6
+Acheville;50.384;2.883;6
+Achery;49.694;3.390;5
+Acheux-en-Amiénois;50.073;2.532;5
+Acq;50.347;2.657;5
+Acheux-en-Vimeu;50.065;1.676;5
+#FR;Normandy
+Bourg-Achard;49.353;0.816;27
+Acquigny;49.173;1.177;15
+Acqueville;49.609;-1.750;7
+#FR;Pays de la Loire
+La Mothe-Achard;46.618;-1.659;23
+La Chapelle-Achard;46.589;-1.647;11
+#FR;Provence-Alpes-Côte d'Azur
+Les Accates;43.300;5.497;18
+#FR;Île-de-France
+Achères-la-Forêt;48.355;2.570;11
+#GB;England
+Acocks Green;52.450;-1.817;266
+Acle;52.637;1.548;23
+Low Ackworth;53.650;-1.323;15
+Acton;52.450;-3.017;15
+Acomb;54.992;-2.112;11
+Castle Acre;52.705;0.689;8
+Acton Trussell;52.761;-2.097;8
+Acton Burnell;52.614;-2.695;5
+Iron Acton;51.549;-2.461;5
+Acklington;55.300;-1.633;0
+Acklam;54.047;-0.804;0
+#GE;Abkhazia
+Ach’andara;43.189;40.719;12
+Achigvara;42.684;41.637;10
+#GH;Greater Accra
+New Achimota;5.627;-0.258;371
+#GQ;Centro Sur
+Acurenam;1.032;10.649;27
+#GR;Central Macedonia
+Achinós;40.921;23.656;18
+Achladochóri;41.320;23.540;6
+Achladochóri;40.837;22.342;5
+#GR;Crete
+Achláda;35.395;24.992;9
+#GR;Ionian Islands
+Acharávi;39.794;19.817;11
+#GR;West Greece
+Káto Achaḯa;38.150;21.550;58
+#GT;Chimaltenango
+Acatenango;14.555;-90.944;121
+#GT;El Progreso
+San Agustín Acasaguastlán;14.945;-89.970;103
+San Cristóbal Acasaguastlán;14.925;-89.874;22
+#GT;Huehuetenango
+San Miguel Acatán;15.704;-91.598;28
+#GT;Jutiapa
+San José Acatempa;14.265;-90.127;64
+#HN;Lempira Department
+El Achiotal;14.083;-88.750;12
+#HT;Nord
+Acul du Nord;19.681;-72.320;35
+#HT;Nord-Est
+Acul Samedi;19.519;-71.882;8
+#HU;Komárom-Esztergom
+Ács;47.712;18.011;72
+Ácsteszér;47.405;18.006;8
+#HU;Pest County
+Acsa;47.794;19.388;13
+#HU;Vas County
+Acsád;47.325;16.733;7
+#ID;Riau
+Bangsal Aceh;1.732;101.376;0
+#IN;Tamil Nadu
+Achanputtūr;9.041;77.297;136
+Acharapākkam;12.403;79.817;104
+Achchippatti;10.700;77.012;98
+#IT;Abruzzo
+Acciano;42.177;13.718;1
+#IT;Apulia
+Acquarica del Capo;39.910;18.247;48
+Accadia;41.158;15.331;23
+Acquarica;40.306;18.316;8
+#IT;Basilicate
+Acerenza;40.794;15.938;22
+Accettura;40.491;16.158;19
+#IT;Calabria
+Acri;39.496;16.386;99
+Acconia;38.836;16.265;19
+Acquaro;38.557;16.188;16
+Acquaformosa;39.723;16.091;11
+Acquappesa;39.496;15.954;4
+#IT;Campania
+Acerno;40.738;15.057;29
+Bivio Acquavella-Ponte;40.202;15.145;9
+Acquavena;40.084;15.446;7
+Acquarola;40.769;14.725;7
+Acciaroli;40.181;15.027;7
+Acquavella;40.209;15.118;6
+#IT;Emilia-Romagna
+Ca' Acquabuona;44.025;12.585;5
+#IT;Lazio
+Acquapendente;42.743;11.868;42
+Acuto;41.791;13.174;16
+Acquaviva;42.164;12.743;8
+Acquafondata;41.543;13.953;2
+Accumoli;42.695;13.248;2
+#IT;Lombardy
+Acquanegra sul Chiese;45.164;10.433;23
+Acquafredda;45.307;10.413;15
+Acquanegra Cremonese;45.169;9.891;7
+#IT;Molise
+Acquaviva Collecroce;41.866;14.747;6
+Acquaviva d'Isernia;41.671;14.148;5
+#IT;Piedmont
+Acceglio;44.475;6.991;1
+#IT;Sicily
+Aci Sant'Antonio;37.605;15.123;104
+Palazzolo Acreide;37.063;14.906;84
+Acate;37.023;14.493;79
+Aci Trezza;37.564;15.161;50
+Acitrezza;37.560;15.160;50
+Acquedolci;38.057;14.585;47
+Aci Bonaccorsi;37.596;15.107;31
+Acquaviva Platani;37.572;13.702;8
+Acquaficara;38.129;15.207;6
+#IT;The Marches
+Acqualagna;43.626;12.676;25
+Acquaviva Picena;42.940;13.822;25
+Acquasanta Terme;42.771;13.414;6
+#IT;Tuscany
+Acquaviva;43.116;11.862;13
+#IT;Umbria
+Acquasparta;42.689;12.543;32
+#JM;St. Elizabeth
+Accompong;18.226;-77.754;8
+#KH;Kratie
+Phumĭ Achén;12.877;105.938;15
+#KY;
+Midland Acres;19.299;-81.221;124
+Savannah Acres;19.280;-81.300;94
+#LA;Phôngsali
+Ban Acholaosa;21.319;102.161;13
+#LA;Salavan Province
+Ban Achung;16.283;106.893;20
+Achiang (1);16.283;106.917;20
+#MA;Marrakesh-Safi
+Aç-çahrij;31.805;-7.146;22
+#MU;Flacq
+Bon Accueil;-20.175;57.672;66
+#MX;Chiapas
+Acala;16.556;-92.808;139
+Acacoyagua;15.342;-92.675;75
+Acapetahua;15.282;-92.689;62
+Perla de Acapulco;16.796;-91.478;15
+Ach Lum Monte Líbano;16.900;-91.627;6
+Ach'Lum Tierra Nueva;17.009;-93.523;5
+San Pedro el Achiote (San Pedro Mártir);17.000;-92.931;5
+#MX;Chihuahua
+Salón de Actos (Ampliación Cuarenta y Siete);28.497;-105.549;7
+#MX;Guanajuato
+El Acebuche;20.223;-100.744;15
+Nuevo Santa Elena de Aceves (El Capricho);20.474;-101.978;8
+Mesas de Acosta;20.749;-101.077;7
+Cerritos de Aceves;20.328;-101.618;6
+San Antonio de Aceves;20.903;-101.919;6
+#MX;Guerrero
+San Luis Acatlán;16.809;-98.734;83
+Acamixtla;18.565;-99.565;53
+Acuitlapán;18.602;-99.543;40
+Acatlán;17.657;-99.169;35
+Acatepec;16.738;-98.427;33
+Acatepec;17.325;-98.909;22
+Acatempa;17.643;-99.366;20
+Acapetlahuaya;18.418;-100.072;16
+Acatempan;18.318;-99.883;14
+Los Achotes;17.601;-101.418;12
+Acahuizotla;17.361;-99.468;11
+Acalco;17.505;-99.166;11
+Acalmani;17.088;-99.116;9
+Acayahualco;18.225;-99.481;9
+Achigca;17.474;-99.234;8
+Acalmani;16.816;-98.506;7
+Ocuituco (Acuituco);17.563;-99.187;7
+Acatlán de la Cruz;18.395;-99.935;7
+Acuentla;17.519;-99.249;6
+Acatlán del Río;17.930;-99.901;5
+#MX;Hidalgo
+Acayuca;20.028;-98.841;85
+Acaxochitlán;20.159;-98.201;40
+San Juan Achichilco;20.179;-99.313;21
+Acoyotla;21.125;-98.777;20
+San Lorenzo Achiotepec;20.598;-98.069;17
+Santiago Acayutlán;20.196;-99.292;16
+Acahuasco;20.962;-98.596;13
+Acuapa;21.121;-98.487;13
+Acoxcatlán;20.974;-98.778;11
+Acatepec;20.953;-98.274;10
+Acuatempa;21.071;-98.471;10
+San Miguel Acambay;20.276;-99.055;9
+Achiquihuixtla;20.982;-98.367;9
+Acopinalco;19.709;-98.533;8
+Acuautla;20.490;-98.034;8
+Acanoa;20.798;-98.270;7
+Acayuca;20.965;-98.780;7
+Acuimantla;21.036;-98.797;7
+San José Acoculco;19.969;-99.301;7
+Acatipa;20.917;-98.264;7
+Acatipa;21.050;-98.575;5
+El Acocul;20.222;-98.371;5
+Acatlán;20.146;-98.439;4
+#MX;Jalisco
+Acatic;20.781;-102.911;119
+Acatlán de Juárez;20.422;-103.591;105
+Campo Acosta;19.770;-105.248;26
+Acueducto [Fraccionamiento];19.479;-103.318;8
+#MX;Mexico City
+San Lorenzo Acopilco;19.330;-99.327;230
+#MX;Michoacán
+Acuitzio del Canje;19.496;-101.333;67
+Acachuén;19.848;-102.092;25
+Acalpican de Morelos;18.019;-102.340;18
+Acuitzeramo;19.994;-101.970;6
+#MX;Morelos
+Unidad Habitacional Rinconada Acolapa;18.897;-99.131;32
+Achichipico;18.949;-98.826;23
+Acamilpa;18.716;-99.157;19
+#MX;México
+Santiago Acutzilapan;19.789;-99.767;59
+Villa de Acambay de Ruíz Castañeda;19.956;-99.844;58
+Acolman de Netzahualcóyotl;19.640;-98.908;56
+San Jerónimo Acazulco;19.265;-99.415;48
+Unidad Acaquilpan;19.367;-98.939;48
+Santa María Actipac;19.856;-98.746;36
+Acatzingo (Acatzingo de la Piedra);18.924;-99.589;19
+Aculco de Espinoza;20.100;-99.827;18
+Acuitlapilco;18.907;-99.785;17
+Los Reyes Acatlixhuayan;19.209;-98.883;11
+San Juan Acatitlán;19.010;-100.290;10
+Acatitlán;18.922;-99.949;8
+San Agustín Actipac;19.733;-98.897;7
+Loma de Acuitlapilco;18.942;-99.786;5
+#MX;Nayarit
+Cofradía de Acuitapilco;21.345;-104.525;5
+#MX;Oaxaca
+Acatlán de Pérez Figueroa;18.539;-96.605;60
+Santa María Acatepec;16.148;-97.513;12
+Santa Cruz Acatepec;18.164;-96.875;11
+Acatilma;17.827;-97.810;8
+San Pedro Acatlán Grande;17.050;-95.520;6
+Asunción Acatlán;16.895;-95.949;5
+San Miguel Achiutla;17.306;-97.489;3
+San Juan Achiutla;17.344;-97.509;1
+#MX;Puebla
+Santiago Acatlán;18.993;-97.934;76
+Actipan de Morelos;18.960;-97.799;71
+San Acateno;19.875;-97.367;45
+Acuexcomac;19.037;-98.385;44
+Actipan;18.937;-97.903;36
+San José Acateno;20.131;-97.210;34
+Acatepec;18.372;-97.037;31
+Santiago Acozac;18.957;-97.812;28
+Acteopan;18.764;-98.714;21
+Santa Cruz Acapa;18.406;-97.326;19
+Santa Ana Acozautla;18.956;-98.383;18
+Acaxtlahuacán de Albino Zertuche;18.017;-98.540;17
+Acuaco;19.762;-97.564;11
+Acocomotla;19.277;-97.217;8
+Acalmán;20.422;-98.059;8
+Jesús María Acatla;19.190;-97.133;7
+Acalapa;20.315;-98.093;6
+San José Acatla;19.191;-97.120;6
+Acalocotla;19.177;-97.111;6
+Santa María el Aserradero (Peones Acasillados);19.071;-97.384;6
+Acocogta;19.873;-97.476;6
+Achichinalco;18.486;-96.991;5
+Acolihuia;19.784;-98.125;5
+#MX;Querétaro
+Acequia Blanca;20.719;-100.467;6
+#MX;San Luis Potosí
+San Ciro de Acosta;21.651;-99.819;70
+Santa María Acapulco;21.472;-99.442;7
+#MX;Sinaloa
+Estación Acatita;25.306;-108.034;6
+#MX;Sonora
+Aconchi;29.826;-110.225;17
+#MX;Tabasco
+Acachapan y Colmena 3ra. Sección;18.049;-92.778;14
+Acachapan y Colmena 2da. Sección (La Arena);18.047;-92.825;10
+#MX;Tlaxcala
+Acuitlapilco;19.273;-98.235;134
+Acxotla del Río;19.324;-98.237;25
+Acopinalco del Peñón;19.659;-98.163;24
+Acxotla del Monte;19.252;-98.168;21
+Acuamanala;19.224;-98.201;18
+Santa Bárbara Acuicultzcatepec;19.446;-98.224;8
+#MX;Veracruz
+Acultzingo;18.719;-97.304;70
+Actopan;19.504;-96.617;41
+Acatlán;19.697;-96.842;29
+Acula;18.506;-95.774;26
+Acontitla;20.682;-97.385;17
+Acajete;19.586;-97.010;16
+Achotal de Moreno;17.737;-95.134;15
+Acatla;18.749;-97.218;13
+Acazónica;19.213;-96.591;11
+Acatitla;20.956;-98.195;8
+Achichipico;18.543;-97.001;8
+Acultzinapa;18.686;-97.188;7
+Acatzácatl;20.111;-97.585;7
+Huizache Achichipic;20.961;-98.139;7
+Acatitla;18.554;-97.122;6
+Acuayucan;18.549;-97.112;6
+Barrio Acosta Lagunes;20.695;-97.314;6
+#MX;Yucatán
+Acanceh;20.813;-89.453;110
+#MY;Penang
+Kampung Pantai Aceh;5.416;100.196;43
+Kampung Sungai Acheh;5.152;100.425;13
+#NG;Anambra
+Achalla;6.335;6.989;0
+#NI;Chontales Department
+Acoyapa;11.970;-85.171;106
+#NI;León Department
+Achuapa;13.054;-86.590;33
+#NL;Friesland
+Achlum;53.149;5.483;6
+#NL;Gelderland
+Acquoy;51.879;5.136;6
+#NL;North Brabant
+Achtmaal;51.454;4.585;6
+#NL;Utrecht
+Achterveld;52.136;5.497;27
+Achterberg;51.972;5.588;8
+#NP;Sudurpashchim Pradesh
+Achhām;29.050;81.300;0
+#NZ;Waikato Region
+Acacia Bay;-38.703;176.031;19
+#PA;Colón
+Achiote;9.222;-80.019;0
+#PA;Guna Yala
+Achutupo;9.198;-77.987;18
+#PE;Ancash
+Acopampa;-9.294;-77.626;9
+Acobamba;-9.144;-77.741;7
+Aczo;-9.152;-76.989;5
+Acas;-10.458;-77.327;4
+Aco;-10.497;-77.241;4
+Aco;-9.368;-77.565;3
+Aco;-8.523;-77.878;3
+Acobamba;-8.326;-77.582;0
+Acochaca;-9.115;-77.368;0
+#PE;Apurímac Department
+Acpitán;-13.843;-72.416;6
+#PE;Arequipa
+Acarí;-15.424;-74.614;44
+Achanizo;-15.805;-73.967;4
+Achoma;-15.661;-71.701;0
+#PE;Ayacucho
+Acco;-12.929;-74.027;7
+Accomarca;-13.801;-73.904;6
+Acocro;-13.219;-74.042;5
+Acosvinchos;-13.113;-74.100;0
+#PE;Cuzco Department
+Acos;-13.951;-71.739;8
+Accocunca;-14.778;-71.251;2
+Acopía;-14.058;-71.493;0
+Acomayo;-13.917;-71.681;0
+Accha;-13.971;-71.832;0
+#PE;Huancavelica
+Acostambo;-12.365;-75.055;9
+Acoria;-12.643;-74.862;0
+Acobambilla;-12.664;-75.324;0
+Acobamba;-12.867;-74.567;0
+Acraquia;-12.407;-74.901;0
+#PE;Huánuco Department
+Acomayo;-9.801;-76.072;0
+#PE;Junin
+Acolla;-11.732;-75.546;68
+Acopalca;-11.988;-75.102;6
+Acobamba;-11.353;-75.662;0
+Aco;-11.957;-75.370;0
+#PE;Lima region
+Acos;-11.274;-76.821;5
+#PE;Puno
+Achaya;-15.285;-70.161;1
+Acora;-15.974;-69.797;0
+#PH;Cagayan Valley
+Accusilian;17.748;121.463;24
+#PH;Central Luzon
+Acli;15.123;120.645;26
+#PH;Cordillera
+Actangao;17.571;120.629;25
+#PH;Ilocos
+Acao;16.526;120.376;43
+#PR;Moca
+Aceitunas;18.443;-67.065;17
+#PT;Azores
+Achadinha;37.850;-25.283;5
+#PY;Paraguarí
+Acahay;-25.914;-57.113;32
+#PY;Presidente Hayes
+Benjamín Aceval;-24.997;-57.552;78
+#RO;Alba County
+Acmariu;45.966;23.363;5
+#RO;Brașov County
+Acriș;45.637;25.992;11
+#RO;Mureș County
+Acăţari;46.480;24.633;47
+#RO;Satu Mare County
+Acâş;47.533;22.783;0
+#RU;Dagestan
+Achisu;42.652;47.683;17
+#RU;Ingushetiya Republic
+Verkhniye Achaluki;43.347;44.697;94
+Nizhniye Achaluki;43.403;44.759;52
+#RU;Stavropol Kray
+Achikulak;44.552;44.838;70
+#RU;Sverdlovsk Oblast
+Achit;56.800;57.902;50
+#SM;Acquaviva
+Acquaviva;43.946;12.418;15
+#TR;Adana
+Acarmantaş;37.472;35.918;9
+#TR;Aksaray
+Acıpınar;38.527;33.852;8
+#TR;Aydın
+Acarlar;37.824;27.747;123
+#TR;Denizli
+Acıpayam;37.424;29.349;109
+#TR;Hatay
+Açıkdere;36.219;36.260;14
+#TR;Mardin
+Acırlı;37.456;41.295;76
+#TR;Nevşehir Province
+Acıgöl;38.550;34.509;65
+#US;California
+Garden Acres;37.964;-121.229;106
+Madera Acres;37.019;-120.067;92
+Acton;34.470;-118.197;76
+Mountain View Acres;34.497;-117.349;31
+China Lake Acres;35.641;-117.764;19
+Green Acres;33.738;-117.076;18
+Acalanes Ridge;37.905;-122.079;11
+Fuller Acres;35.300;-118.912;10
+Dustin Acres;35.219;-119.391;7
+Valley Acres;35.206;-119.407;5
+#US;Colorado
+Air Force Academy;38.994;-104.864;67
+Acres Green;39.557;-104.896;30
+Lazy Acres;40.093;-105.333;9
+#US;Connecticut
+Southwood Acres;41.963;-72.571;77
+#US;Delaware
+Highland Acres;39.121;-75.522;35
+Kent Acres;39.132;-75.525;19
+#US;Hawaii
+Waipi‘o Acres;21.465;-158.013;55
+Hawaiian Acres;19.538;-155.052;27
+Fern Acres;19.512;-155.080;15
+#US;Iowa
+Ackley;42.554;-93.053;16
+#US;Kentucky
+Hurstbourne Acres;38.221;-85.589;19
+Houston Acres;38.214;-85.614;5
+#US;Maine
+Acton;43.534;-70.910;22
+#US;Maryland
+Accokeek;38.668;-77.028;106
+Naval Academy;38.986;-76.488;48
+Northwest Community Action;39.306;-76.665;14
+#US;Massachusetts
+Acushnet;41.681;-70.908;108
+Acushnet Center;41.685;-70.906;31
+#US;Mississippi
+Ackerman;33.310;-89.173;15
+#US;Missouri
+Moline Acres;38.747;-90.240;24
+#US;New Hampshire
+Acworth;43.218;-72.292;9
+#US;New Mexico
+Lee Acres;35.149;-106.647;59
+Lee Acres;36.699;-108.037;59
+Boles Acres;32.807;-105.986;16
+#US;New York
+Accord;41.786;-74.229;6
+#US;North Dakota
+Green Acres;48.838;-99.690;6
+Reiles Acres;46.923;-96.865;5
+#US;Ohio
+Skyline Acres;39.229;-84.567;17
+#US;Oklahoma
+Warr Acres;35.523;-97.619;104
+Bethel Acres;35.309;-97.026;31
+Achille;33.833;-96.387;5
+#US;Pennsylvania
+Academy Garden;40.062;-74.996;54
+Acme;40.127;-79.429;38
+Bell Acres;40.590;-80.166;14
+Ackermanville;40.839;-75.219;6
+#US;South Carolina
+Forest Acres;34.019;-80.990;106
+Briarcliffe Acres;33.785;-78.743;5
+#US;Texas
+Pecan Acres;32.970;-97.475;41
+Little River-Academy;30.986;-97.359;20
+Siesta Acres;28.758;-100.490;19
+McKinney Acres;32.302;-102.529;8
+Coyote Acres;27.713;-98.134;5
+Lakeshore Gardens-Hidden Acres;28.124;-97.861;5
+#US;Virginia
+Accomac;37.720;-75.665;5
+#US;West Virginia
+Accoville;37.769;-81.837;6
+#US;Wyoming
+Clearview Acres;41.581;-109.277;8
+#UY;Cerro Largo
+Aceguá;-31.872;-54.164;15
+#YT;Acoua
+Acoua;-12.724;45.058;46
+
+acman;Ajman;AE
+achen;Aachen;DE
+achn;Aachen;DE
+achiaman;Atsiaman;GH
+acra;Accra;GH
+acmer;Ajmer;IN
+achmentampant;Ahmedabad;IN
+acugi;Atsugi;JP
+achynwmya aychy;Ichinomiya;JP
+acapolco juarez;Acapulco de Juárez;MX
+acapulco;Acapulco de Juárez;MX
+acapulcum;Acapulco de Juárez;MX
+acuna;Ciudad Acuña;MX
+acunciyon;Asunción;PY
+actarkhan;Astrakhan;RU
+achgabat;Ashgabat;TM
+achkhabad;Ashgabat;TM
+acukapat;Ashgabat;TM
+achyraus;Balıkesir;TR
+acroenus;Afyonkarahisar;TR
+acropolis;Little Rock;US

@@ -1,0 +1,11 @@
+#ID;East Java
+Jlodro;-6.927;111.584;0
+
+jlal abad;Jalālābād;AF
+jlabbach;Mönchengladbach;DE
+jlfh;Djelfa;DZ
+jlasjw;Glasgow;GB
+jlndr;Jalandhar;IN
+jlna;Jālna;IN
+jlgawn;Jalgaon;IN
+jlalpwr pyrwala;Jalalpur Pirwala;PK

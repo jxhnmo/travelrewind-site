@@ -1,0 +1,207 @@
+#AR;Catamarca
+Bañado de Ovanta;-28.106;-65.318;13
+#AR;Neuquen
+Las Ovejas;-36.989;-70.750;13
+#AU;South Australia
+Ovingham;-34.899;138.585;7
+#BE;Flanders
+Overpelt;51.210;5.416;133
+Overmere;51.047;3.947;46
+Overboelare;50.764;3.864;41
+Overrepen;50.808;5.431;7
+Overhespen;50.796;5.036;6
+Overwinden;50.755;5.048;6
+#CA;Alberta
+Overlanders;53.578;-113.383;29
+#CA;Ontario
+Overbrook;45.427;-75.652;96
+#CO;Sucre Department
+Ovejas;9.527;-75.229;133
+#CZ;Central Bohemia
+Ovčáry;50.063;15.239;7
+Ovčáry;50.253;14.614;5
+#DE;Lower Saxony
+Ovelgönne;53.342;8.422;58
+#DE;North Rhine-Westphalia
+Ovenstädt;52.415;8.974;12
+#DK;South Denmark
+Over Holluf;55.358;10.470;15
+#DO;Pedernales Province
+Oviedo;17.801;-71.401;27
+#GA;Ogooué-Ivindo
+Ovan;0.311;12.182;41
+#GB;England
+Overcombe;50.635;-2.432;50
+Grange-over-Sands;54.185;-2.925;48
+Overton;51.244;-1.262;34
+Over;52.317;0.017;29
+Over;53.183;-2.550;28
+Overton;54.015;-2.861;11
+Overstrand;52.916;1.339;10
+Over Wallop;51.146;-1.595;10
+Market Overton;52.738;-0.686;6
+Over Kellet;54.123;-2.732;6
+Ovington;54.528;-1.798;0
+#GB;Scotland
+Overtown;55.757;-3.916;21
+#GB;Wales
+Overton;52.967;-2.933;10
+#GR;West Greece
+Ovriá;38.189;21.729;64
+#IN;Tamil Nadu
+Ovari Paravarnattam;8.277;77.891;57
+#IT;Abruzzo
+Ovindoli;42.138;13.516;9
+#IT;Campania
+Masseria Vecchia Ovest;40.890;14.066;12
+#IT;Friuli Venezia Giulia
+Ovaro;46.484;12.867;8
+#IT;Piedmont
+Ovada;44.637;8.642;95
+Oviglio;44.861;8.488;9
+#IT;Sardinia
+Ovodda;40.095;9.161;16
+#KH;Phnom Penh
+Ovlaok;11.568;104.753;49
+#MN;Arkhangai Province
+Altan-Ovoo;47.447;101.755;0
+#MN;Dzabkhan
+Övögdiy;48.643;97.619;0
+#MN;Govi-Altai Province
+Bayan-Ovoo;44.617;94.917;0
+#MN;Hentiy
+Bayan-Ovoo;49.017;111.633;0
+#MN;Middle Govĭ
+Tsagaan-Ovoo;45.507;105.756;0
+#MN;Sühbaatar
+Ovoot;45.304;113.850;0
+#MN;Övörhangay
+Tsagaan-Ovoo;45.964;101.460;0
+Övt;46.817;102.250;0
+#MX;Baja California
+Doctor Alberto Oviedo Mota;32.228;-115.168;81
+Ejido Doctor Alberto Oviedo Mota (El Indiviso);32.024;-114.984;10
+#MX;Veracruz
+Paso de Ovejas;19.285;-96.440;75
+Oviedo;22.045;-98.401;17
+#NL;Gelderland
+Overasselt;51.760;5.789;17
+#NL;Limburg
+Overhoven;51.009;5.866;34
+#NL;North Brabant
+Overloon;51.572;5.947;36
+#NL;North Holland
+Overveen;52.392;4.614;45
+#NL;South Holland
+Overschie;51.939;4.428;67
+#NL;Utrecht
+Overberg;52.040;5.494;14
+#PE;Ucayali
+Oventeni;-10.751;-74.220;9
+#PT;Coimbra
+Santa Ovaia;40.314;-7.885;10
+#PT;Madeira
+Fajã da Ovelha;32.775;-17.234;10
+#RO;Constanța County
+Ovidiu;44.258;28.561;133
+#RO;Vâlcea County
+Oveselu;44.750;24.017;22
+#RS;Central Serbia
+Ovča;44.883;20.533;26
+#RU;Amur Oblast
+Ovsyanka;53.580;126.901;36
+#RU;Bryansk Oblast
+Ovstug;53.368;33.875;7
+#RU;Krasnoyarsk Krai
+Ovsyanka;55.958;92.572;37
+#RU;Perm Krai
+Overyata;58.084;55.867;45
+#RU;Stavropol Kray
+Ovoshchi;45.366;43.323;24
+#RU;Yamalo-Nenets
+Ovgort;64.817;63.983;9
+#SE;Gävleborg
+Överhärde;60.617;16.967;6
+#SE;Kalmar
+Överum;57.989;16.314;12
+#SE;Norrbotten
+Övertorneå;66.388;23.654;19
+Överkalix;66.328;22.844;10
+#SE;Västernorrland
+Överhörnäs;63.288;18.581;6
+#SE;Västra Götaland
+Överlida;57.350;12.897;5
+#TR;Aydın
+Ovaköy;37.852;28.022;9
+Ovacık;38.038;28.430;7
+Ovacık;38.067;28.544;5
+#TR;Bitlis
+Ovakışla;38.817;42.316;0
+#TR;Diyarbakır Province
+Övündüler;37.882;39.918;9
+Ovabağ;37.708;39.987;0
+#TR;Erzurum
+Ovakozlu;39.408;41.858;9
+Ovacık;40.200;40.997;0
+#TR;Istanbul
+Ovayenice;41.100;28.419;11
+#TR;Karabük Province
+Ovacuma;41.449;32.754;0
+Ovacık;41.077;32.920;0
+#TR;Konya
+Ovakavağı;37.711;32.935;23
+#TR;Mersin
+Ovacık;36.185;33.670;10
+Ovacık;36.170;33.557;0
+#TR;Tunceli
+Ovacık;39.353;39.209;64
+#TR;Van
+Övecek;37.904;42.884;7
+#TR;İzmir Province
+Ovacık;38.287;26.315;29
+Ovakent;38.107;28.021;0
+#TR;Şanlıurfa
+Ovacık;37.513;38.779;0
+#UA;Crimea
+Ovoshchnoye;45.755;34.338;8
+#UA;Odesa
+Ovidiopol;46.247;30.437;116
+#UA;Poltava
+Ovsiuky;50.018;32.492;8
+#UA;Volyn
+Ovadne;50.928;24.390;0
+#US;Arizona
+Heber-Overgaard;34.414;-110.570;28
+#US;Kansas
+Overbrook;38.781;-95.557;10
+#US;Maryland
+Overlea;39.363;-76.521;123
+Overlea;39.362;-76.534;8
+#US;Michigan
+Ovid;43.006;-84.372;16
+#US;Nebraska
+Overton;40.739;-99.538;6
+#US;New Jersey
+Lopatcong Overlook;40.697;-75.145;7
+#US;New York
+Ovid;42.676;-76.823;6
+#US;Pennsylvania
+Overbrook;39.989;-75.243;322
+#US;Texas
+Ovilla;32.527;-96.886;39
+Overton;32.275;-94.979;25
+
+overhus;Oberhausen;DE
+ov edo;Oviedo;ES
+ovedo;Oviedo;ES
+ovetum;Oviedo;ES
+oviedu;Oviedo;ES
+ovieu;Oviedo;ES
+ovjedas;Oviedo;ES
+ovjedo;Oviedo;ES
+ovhiyedo;Oviedo;ES
+oviyeto;Oviedo;ES
+ovlu;Oulu;FI
+overi;Owerri;NG
+overri;Owerri;NG
+ovhar gala;Grozny;RU

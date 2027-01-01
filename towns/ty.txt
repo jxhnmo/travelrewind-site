@@ -1,0 +1,270 @@
+#AU;New South Wales
+Tyalgum;-28.357;153.206;5
+#AU;Victoria
+Tyabb;-38.250;145.183;33
+Tyers;-38.149;146.480;8
+Lake Tyers Beach;-37.862;148.069;7
+Tylden;-37.326;144.406;5
+#CA;Manitoba
+Tyndall;50.083;-96.659;9
+#CI;Denguélé District
+Tyésérila;9.943;-7.645;20
+#CI;Montagnes
+Tyonlé;7.056;-7.666;70
+Tyésan;7.359;-7.380;15
+#CI;Savanes District
+Tyongofolokaha;9.633;-5.430;25
+Tyégana;9.202;-5.709;23
+Tyolohokaha;9.217;-5.500;17
+Tyélivogo;9.522;-5.733;14
+#CI;Vallée du Bandama District
+Tyengala;8.340;-5.126;26
+Tyémorokaha;8.499;-5.203;12
+Tyédyarékaha;8.033;-5.100;9
+#CI;Woroba
+Tyénigoué;7.848;-6.104;27
+Tyéfindougou;8.154;-5.732;14
+Tyémasoba;7.815;-6.453;10
+Tyémoudougou;8.378;-5.795;10
+Tyéso;8.441;-6.589;6
+Tyasédougou;8.330;-5.850;6
+Tyenko;8.229;-7.571;5
+#CY;Larnaka
+Ágios Týchon;34.726;33.139;22
+#CZ;Central Bohemia
+Týnec nad Sázavou;49.833;14.590;57
+Týnec nad Labem;50.042;15.358;22
+#CZ;Hradec Králové Region
+Týniště nad Orlicí;50.151;16.078;63
+#CZ;Olomouc Region
+Velký Týnec;49.550;17.334;32
+Týn nad Bečvou;49.517;17.618;9
+#CZ;Pardubice Region
+Hrochův Týnec;49.959;15.911;19
+#CZ;Plzeň Region
+Tymákov;49.719;13.510;11
+#CZ;South Bohemian Region
+Týn nad Vltavou;49.223;14.421;83
+#CZ;South Moravian
+Týnec;48.779;17.013;11
+#DE;Bavaria
+Tyrlaching;48.067;12.667;10
+#DK;North Denmark
+Tylstrup;57.195;9.953;13
+#FI;North Ostrobothnia
+Tyrnävä;64.765;25.652;65
+#FI;South Karelia
+Tykki;61.049;28.187;28
+#FR;New Aquitaine
+Saint-Vincent-de-Tyrosse;43.661;-1.304;59
+#GB;England
+Tytherington;51.593;-2.480;7
+Middleton Tyas;54.447;-1.650;6
+Tyberton;52.045;-2.904;0
+#GB;Wales
+Tywyn;52.586;-4.093;31
+Tycroes;51.778;-4.020;22
+#GR;Crete
+Tympáki;35.073;24.769;53
+#GR;East Macedonia and Thrace
+Tycheró;41.029;26.295;20
+#GR;Peloponnese
+Paralía Tyroú;37.248;22.858;8
+#GR;Thessaly
+Týrnavos;39.738;22.289;108
+#HU;Szabolcs-Szatmár-Bereg
+Tyukod;47.854;22.563;22
+#KG;Issyk-Kul
+Tyup;42.728;78.365;124
+#KZ;Baikonur
+Tyuratam;45.650;63.312;95
+#KZ;Turkistan
+Tyul’kubas;42.486;70.296;108
+#LT;Siauliai
+Tytuvėnėliai;55.623;23.172;28
+Tytuvėnai;55.598;23.202;18
+#NL;Drenthe
+Tynaarlo;53.078;6.617;15
+#NL;Friesland
+Tytsjerk;53.213;5.910;16
+#NO;Buskerud
+Tyristrand;60.086;10.097;8
+#NO;Innlandet
+Tynset;62.276;10.782;28
+#NO;Rogaland
+Tysvær;59.332;5.490;11
+#NO;Vestland
+Tyssedal;60.116;6.559;7
+Tysse;60.374;5.760;0
+#PL;Lesser Poland
+Tymbark;49.729;20.325;27
+Tylicz;49.396;21.024;20
+#PL;Lower Silesia
+Tyniec Mały;51.019;16.920;16
+#PL;Lublin
+Tyszowce;50.617;23.699;21
+#PL;Podlasie
+Tykocin;53.206;22.775;19
+#PL;Pomerania
+Żabianka-Wejhera-Jelitkowo-Tysiąclecia;54.423;18.574;145
+#PL;Subcarpathia
+Tyczyn;49.964;22.034;34
+Tyrawa Wołoska;49.577;22.370;9
+#PL;West Pomerania
+Tychowo;53.928;16.258;25
+Tymień;54.202;15.853;10
+#RU;Altai Krai
+Tyumentsevo;53.324;81.502;58
+#RU;Amur Oblast
+Tygda;53.113;126.330;35
+#RU;Chelyabinsk
+Tyubuk;56.055;60.941;36
+#RU;Dagestan
+Tyube;43.049;47.307;65
+#RU;Irkutsk Oblast
+Tyret’ Pervaya;53.670;102.311;41
+#RU;Karachayevo-Cherkesiya Republic
+Sary-Tyuz;43.902;41.895;32
+#RU;Khabarovsk
+Tyrma;50.046;132.171;24
+#RU;Krasnoyarsk Krai
+Tyukhtet;56.542;89.316;51
+#RU;Kuzbass
+Tyazhinskiy;56.110;88.519;137
+#RU;Moscow
+Tyoply Stan;55.620;37.493;1250
+#RU;Omsk Oblast
+Tyukalinsk;55.872;72.198;119
+#RU;Orenburg Oblast
+Tyul’gan;52.341;56.162;102
+#RU;Sakha
+Tyungyulyu;62.191;130.713;22
+#RU;Sakhalin Oblast
+Tymovskoye;50.848;142.663;80
+#RU;St. Petersburg
+Tyarlevo;59.708;30.445;15
+#RU;Stavropol Kray
+Kara-Tyube;44.634;45.437;34
+#RU;Tatarstan Republic
+Tyulyachi;55.889;50.234;29
+#SE;Skåne
+Tyringe;56.160;13.598;47
+Tygelsjö;55.517;13.000;34
+#SE;Södermanland
+Tystberga;58.850;17.233;9
+#SG;
+Tyersall Park;1.311;103.814;5
+#UA;Cherkasy
+Tymchenky;49.459;32.569;9
+#UA;Chernivtsi
+Tysovets;48.173;25.899;36
+#UA;Ivano-Frankivsk
+Tysmenytsia;48.904;24.847;93
+Tysmenychany;48.771;24.664;29
+#UA;Kharkiv
+Tymchenky;49.223;36.142;9
+Ruski Tyshky;50.138;36.403;8
+Cherkaski Tyshky;50.122;36.401;6
+#UA;Kirovohrad
+Tyshkivka;48.496;30.942;34
+#UA;Luhansk
+Tytarenkove;48.432;39.198;11
+Tymonove;49.744;38.446;7
+#UA;Odesa
+Tymkove;47.875;29.282;8
+#UA;Rivne Oblast
+Tynne;50.601;26.185;41
+#UA;Sevastopol City
+Tylove;44.441;33.732;6
+#UA;Vinnytsia
+Tyvriv;49.012;28.500;40
+Tymanivka;48.573;28.840;19
+#UA;Zakarpattia
+Tyachiv;48.011;23.572;90
+Chorna Tysa;48.307;24.334;27
+Tysalovo;48.183;23.750;13
+Tybava;48.542;23.089;9
+Tysaashvan;48.420;22.249;9
+Tysaahtelek;48.445;22.329;7
+Tykhyi;48.920;22.826;6
+Tyihlash;48.488;22.232;6
+Tyshiv;48.810;23.067;5
+#UA;Zaporizhzhia
+Tymoshivka;47.183;35.108;30
+#US;Arkansas
+Tyronza;35.490;-90.359;7
+#US;Florida
+Tyndall Air Force Base;30.085;-85.607;30
+#US;Georgia
+Tyrone;33.471;-84.597;72
+Tybee Island;32.000;-80.846;31
+Ty Ty;31.472;-83.647;7
+#US;Idaho
+Tyhee;42.952;-112.466;11
+#US;Massachusetts
+Tyngsboro;42.677;-71.425;114
+#US;Minnesota
+Tyler;44.278;-96.135;11
+#US;Mississippi
+Tylertown;31.116;-90.142;15
+#US;New Mexico
+Tyrone;32.710;-108.302;6
+#US;North Carolina
+Tyro;35.809;-80.373;39
+#US;Oklahoma
+Tyrone;36.954;-101.065;8
+#US;Pennsylvania
+Tyrone;40.671;-78.239;54
+#US;South Dakota
+Tyndall;42.993;-97.863;10
+#US;Texas
+Tye;32.458;-99.871;13
+#ZA;Eastern Cape
+Tyusha;-32.765;27.318;15
+
+tyrana;Tirana;AL
+tyranna;Tirana;AL
+tyrnh;Tirana;AL
+tyrysyna;Teresina;BR
+tymwkw;Temuco;CL
+tyan czin;Tianjin;CN
+tyantszin;Tianjin;CN
+tyanjina;Tianjin;CN
+tyanjn;Tianjin;CN
+tyanjyn;Tianjin;CN
+tyenjin si;Tianjin;CN
+tyyng yn;Tianjin;CN
+tyeling si;Tieling;CN
+tyn shwy way;Tin Shui Wai;HK
+tyghwsyghalba;Tegucigalpa;HN
+tygal wsty jawa;Tegal;ID
+tyghal;Tegal;ID
+tyrwpwr;Tiruppur;IN
+tyrwpaty;Tirupati;IN
+tyrwpty;Tirupati;IN
+tyrwnlfly;Tirunelveli;IN
+tyrwnlwly;Tirunelveli;IN
+tyrwnlwyly;Tirunelveli;IN
+tyrwnylwyly;Tirunelveli;IN
+tyrwchyrapaly;Tiruchirappalli;IN
+tyrwchyraply;Tiruchirappalli;IN
+tyusyu;Chungju;KR
+tyondyu;Jeonju;KR
+tykhuana;Tijuana;MX
+tykhwana;Tijuana;MX
+tybyk;Tepic;MX
+tyth;Tete;MZ
+tyty;Tete;MZ
+tylbwrkh;Tilburg;NL
+tyakana;Tacna;PE
+tyagam;Magugpo Poblacion;PH
+tyrgu murehsh;Târgu Mureş;RO
+tyrgu muresh;Târgu Mureş;RO
+tymyshwara;Timişoara;RO
+tyndagy rostov;Rostov-on-Don;RU
+tyoumen;Tyumen;RU
+tyumana;Tyumen;RU
+tywmn;Tyumen;RU
+tywmyn;Tyumen;RU
+tynida;Tunis;TN
+tyunisa;Tunis;TN

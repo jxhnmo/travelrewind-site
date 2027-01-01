@@ -1,0 +1,17 @@
+#EE;Ida-Virumaa
+Iisaku;59.101;27.308;14
+#FI;North Ostrobothnia
+Ii;65.317;25.373;98
+#FI;Paijat-Hame
+Iitti;60.895;26.339;64
+#FI;Southwest Finland
+III kaupunginosa;60.444;22.266;35
+#JP;Fukushima
+Iizakamachi;37.833;140.450;60
+#JP;Nagano
+Iijima;35.667;137.933;94
+#JP;Tokyo
+Iidabashi;35.700;139.749;31
+#JP;Yamanashi
+Iitomi;35.433;138.433;107
+

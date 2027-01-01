@@ -1,0 +1,8 @@
+#RU;Dagestan
+Tpig;41.781;47.589;28
+
+tpilisi;Tbilisi;GE
+tpyk;Tepic;MX
+tpyq;Tepic;MX
+tp ho chi minh;Ho Chi Minh City;VN
+tphcm;Ho Chi Minh City;VN

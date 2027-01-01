@@ -1,0 +1,13 @@
+#BW;Kweneng
+Kgaphamadi;-24.538;25.927;5
+#BW;Ngwaketsi
+Kgomokasitwa;-25.091;25.621;17
+#MY;Sabah
+Kg Ramayah;5.884;116.093;6
+#ZA;KwaZulu-Natal
+Kgwaripe;-28.370;32.349;115
+#ZA;Limpopo
+Ga-Kgapane;-23.644;30.223;130
+#ZA;Mpumalanga
+Kgapamadi;-24.609;31.018;50
+

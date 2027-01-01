@@ -1,0 +1,22 @@
+#AM;Ararat
+Nshavan;40.028;44.526;16
+#AO;Uíge
+Nsosso;-6.898;15.317;0
+#CI;Lagunes District
+N'Sankoi;5.646;-3.925;14
+#GH;Eastern
+Nsawam;5.809;-0.350;489
+#GQ;Kié-Ntem
+Nsang;2.025;10.946;21
+#GQ;Wele-Nzas
+Nsok;1.130;11.266;38
+#MA;Beni Mellal-Khenifra
+Kahf Nssar;32.914;-5.959;78
+#SZ;Lubombo Region
+Nsoko;-27.029;31.942;12
+#UG;Western Region
+Nsika;-0.358;30.431;0
+
+nsaw;Nassau;BS
+nsym shhr;Nasīm Shahr;IR
+nshwyl;Nashville;US

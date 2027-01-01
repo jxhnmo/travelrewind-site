@@ -1,0 +1,22 @@
+#MM;Tanintharyi Region
+Hta Min Ma Sar;13.117;98.637;19
+#MM;Yangon
+Pyan Lel Nay Yar Cha Htar Ye;16.972;96.127;262
+Htantabin;17.133;95.917;110
+Htauk Kyant Toe Cheit;17.032;96.140;90
+Htein Hnit Pin;16.967;95.991;54
+Htaw Tho;16.700;95.978;45
+Kyaik Htaw North;16.518;95.860;39
+Ka Li Htaw;16.779;95.993;34
+Ta Loke Htaw;16.709;95.961;28
+Ka Li Htaw East;17.146;96.225;27
+Ka Li Htaw West;17.137;96.220;25
+Kyaik Htaw South;16.515;95.855;24
+Htaw Lower;16.719;96.120;24
+Htu Gyi;16.697;96.101;23
+Hti Pha;16.512;95.954;17
+Ta Mar Ta Kaw Ah Htet;16.821;96.047;16
+Htan Ta Pin;16.492;96.206;13
+Htein Ta Pin;16.861;95.964;7
+Htan Pin Chaung;16.517;96.027;7
+

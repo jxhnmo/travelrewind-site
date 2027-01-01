@@ -1,0 +1,2719 @@
+#AL;Elbasan County
+Hotolisht;41.157;20.397;57
+#AL;Korçë County
+Hoçisht;40.608;20.914;45
+#AL;Shkodër County
+Hot;42.362;19.444;15
+#AM;Ararat
+Hovtashat;40.097;44.344;42
+Hovtashen;40.025;44.450;11
+#AM;Armavir
+Hovtamej;40.182;44.254;10
+#AM;Lori
+Hobardzi;40.960;44.495;5
+#AM;Shirak
+Horom;40.660;43.890;22
+Hovuni;40.871;43.798;6
+Hovit;40.769;43.995;6
+#AO;Bíe
+Belo Horizonte;-11.914;16.900;0
+#AO;Huíla
+Hoque;-14.663;13.898;0
+#AR;Chubut
+El Hoyo;-42.064;-71.519;25
+#AR;Santiago del Estero
+El Hoyo;-27.015;-63.234;22
+Pozo Hondo;-27.167;-64.491;0
+#AT;Burgenland
+Hornstein;47.880;16.444;33
+Horitschon;47.587;16.547;13
+#AT;Carinthia
+Hörtendorf;46.633;14.400;24
+Hohenthurn;46.558;13.660;2
+#AT;Lower Austria
+Hollabrunn;48.550;16.083;76
+Horn;48.663;15.657;55
+Hohenau an der March;48.604;16.905;27
+Hof am Leithaberge;47.950;16.583;17
+Höflein;48.067;16.783;12
+Hofstetten;48.097;15.511;12
+Hoheneich;48.772;15.029;10
+Hohenruppersdorf;48.464;16.652;9
+Hochwolkersdorf;47.661;16.281;9
+Hohenberg;47.907;15.620;8
+Höflein an der Donau;48.350;16.275;8
+Wolfpassing an der Hochleithen;48.452;16.532;6
+Hollenstein an der Ybbs;47.803;14.773;6
+Hollenthon;47.589;16.261;5
+Hofamt Priel;48.196;15.077;5
+Sankt Leonhard am Hornerwald;48.600;15.533;4
+Raach am Hochgebirge;47.642;15.930;2
+Höfling;48.054;15.037;0
+Hochleithen;48.453;16.531;0
+#AT;Salzburg
+Hof bei Salzburg;47.819;13.215;37
+Bad Hofgastein;47.173;13.099;29
+Hof;47.350;13.317;13
+Mühlbach am Hochkönig;47.377;13.129;13
+Hofmarkt;47.312;13.303;8
+Dienten am Hochkönig;47.383;13.004;7
+Höch;47.367;13.383;6
+Hollersbach im Pinzgau;47.277;12.423;5
+#AT;Styria
+Hönigsberg;47.581;15.636;15
+Höf;47.134;15.491;12
+Hochtregist;47.100;15.133;11
+Hörgas;47.150;15.300;9
+Hönigthal;47.083;15.567;8
+Hörmsdorf;46.693;15.263;8
+Hofkirchen;47.232;15.878;7
+Hofstätten an der Raab;47.075;15.745;6
+Hohenbrugg an der Raab;46.949;16.071;5
+Hohenau an der Raab;47.300;15.550;4
+Oberdorf am Hochegg;46.979;15.722;4
+Hof bei Straden;46.800;15.933;3
+Hohentauern;47.433;14.483;3
+Hollenegg;46.791;15.213;2
+#AT;Tyrol
+Hötting;47.268;11.369;349
+Hopfgarten im Brixental;47.450;12.157;56
+Hochfilzen;47.467;12.617;13
+Höfen;47.467;10.683;13
+Holzgau;47.260;10.344;4
+Hopfgarten in Defereggen;46.919;12.536;2
+#AT;Upper Austria
+Hörsching;48.226;14.178;24
+Hochpoint;48.161;14.038;16
+Hof;47.867;13.317;13
+Hofkirchen im Traunkreis;48.143;14.378;13
+Hofkirchen an der Trattnach;48.220;13.739;8
+Hofkirchen im Mühlkreis;48.483;13.810;8
+Holzhausen;48.223;14.097;7
+Höfen;48.151;13.128;6
+Hohenzell;48.194;13.542;5
+Aurach am Hongar;47.952;13.673;4
+Klaffer am Hochficht;48.695;13.881;4
+Hochburg-Ach;48.130;12.877;0
+#AT;Vorarlberg
+Höchst;47.459;9.640;86
+Hörbranz;47.550;9.750;67
+Hohenweiler;47.584;9.780;14
+#AU;Australian Capital Territory
+Holt;-35.224;149.012;45
+Holder;-35.334;149.046;25
+#AU;New South Wales
+West Hoxton;-33.934;150.832;100
+Homebush West;-33.863;151.067;85
+Horsley;-34.488;150.778;81
+Homebush;-33.867;151.083;68
+Hornsby Heights;-33.671;151.094;62
+Holsworthy;-33.983;150.967;58
+Hoxton Park;-33.931;150.854;43
+Horningsea Park;-33.943;150.845;37
+Hobartville;-33.604;150.743;27
+Howlong;-35.982;146.632;27
+Horsley Park;-33.843;150.849;18
+Holbrook;-35.721;147.316;17
+Holmesville;-32.917;151.583;13
+Holroyd;-33.831;150.997;13
+Holgate;-33.400;151.417;9
+Horsfield Bay;-33.492;151.301;5
+#AU;Northern Territory
+Howard Springs;-12.496;131.044;69
+Holtze;-12.448;131.006;23
+#AU;Queensland
+Hope Island;-27.870;153.352;112
+Holland Park;-27.517;153.067;80
+Holland Park West;-27.526;153.060;63
+Glass House Mountains;-26.898;152.953;50
+Home Hill;-19.659;147.412;30
+Hollywell;-27.901;153.396;28
+Holloways Beach;-16.842;145.739;24
+Holmview;-27.716;153.170;23
+Hodgson Vale;-27.665;151.933;13
+Howard;-25.319;152.560;13
+Hope Vale;-15.296;145.111;10
+Horseshoe Bay;-19.118;146.860;7
+Horn;-10.606;142.282;6
+#AU;South Australia
+Hope Valley;-34.833;138.700;82
+Holden Hill;-34.852;138.672;32
+Hove;-35.008;138.521;30
+Park Holme;-34.994;138.553;28
+Houghton;-34.829;138.762;5
+#AU;Tasmania
+Howrah;-42.887;147.406;83
+West Hobart;-42.877;147.307;58
+South Hobart;-42.895;147.309;52
+Hobart city centre;-42.883;147.326;40
+North Hobart;-42.874;147.316;25
+Howden;-43.025;147.294;7
+Honeywood;-42.726;147.280;5
+#AU;Victoria
+Hoppers Crossing;-37.883;144.700;372
+Hotham Heights;-36.993;147.152;22
+Hopetoun Park;-37.693;144.501;8
+Hopetoun;-35.727;142.366;7
+Hoddles Creek;-37.833;145.583;6
+#AU;Western Australia
+Hocking;-31.770;115.818;58
+Hopetoun;-33.951;120.126;8
+Hovea;-31.883;116.100;6
+#AZ;Fuzuli District
+Horadiz;39.450;47.335;77
+#BA;Federation of B&H
+Hotonj;43.893;18.378;40
+#BB;Saint James
+Holetown;13.187;-59.638;14
+#BE;Flanders
+Hoeilaart;50.767;4.468;103
+Hooglede;50.983;3.083;99
+Hoeselt;50.847;5.488;93
+Sint-Lievens-Houtem;50.920;3.862;91
+Holsbeek;50.921;4.757;91
+Houthulst;50.978;2.950;90
+Hoevenen;51.306;4.402;85
+Hove;51.154;4.471;80
+Hofstade;50.961;4.027;59
+Hofstade;50.991;4.492;49
+Hombeek;51.018;4.439;42
+Hoegaarden;50.776;4.890;32
+Hoepertingen;50.812;5.284;23
+Houtvenne;51.042;4.809;21
+Hoeleden;50.867;4.985;18
+Houwaart;50.934;4.860;16
+Sint-Maria-Horebeke;50.839;3.688;15
+Sint-Margriete-Houtem;50.829;4.958;7
+Hollebeke;50.805;2.937;7
+Houtem;51.011;2.609;6
+Sint-Kornelis-Horebeke;50.834;3.698;5
+Horpmaal;50.760;5.335;5
+Hoelbeek;50.872;5.559;5
+#BE;Wallonia
+Hollogne-aux-Pierres;50.641;5.472;149
+Houdeng-Goegnies;50.490;4.175;143
+Hornu;50.433;3.827;88
+Houdeng-Aimeries;50.481;4.145;75
+Hotton;50.267;5.446;50
+Houffalize;50.132;5.790;46
+Houyet;50.186;5.008;45
+Horrues;50.608;4.043;24
+Houtain-Saint-Siméon;50.740;5.612;20
+Horion-Hozémont;50.626;5.388;19
+Hombourg;50.723;5.921;17
+Hoves;50.671;4.037;15
+Housse;50.678;5.691;14
+Houtain-l'Évêque;50.717;5.083;14
+Hognoul;50.682;5.454;13
+Hollain;50.542;3.426;13
+Houthem;50.787;2.964;13
+Hodeige;50.696;5.342;11
+Hondelange;49.633;5.833;10
+Houtain-le-Val;50.582;4.413;10
+Hompré;49.944;5.687;10
+Hollange;49.906;5.688;9
+Hollogne-sur-Geer;50.677;5.204;8
+Hogne;50.249;5.280;8
+Grand-Rosière-Hottomont;50.632;4.866;7
+Houtaing;50.638;3.682;6
+Houdemont;49.719;5.584;6
+Hour;50.161;5.039;5
+Hodister;50.201;5.495;5
+#BJ;Ouémé
+Houinvigue;6.886;2.481;0
+#BO;Cochabamba
+Cañada Hornillos;-17.686;-65.139;5
+#BR;Alagoas
+Jacaré dos Homens;-9.636;-37.205;52
+#BR;Bahia
+Novo Horizonte;-12.808;-42.168;125
+#BR;Goiás
+Alto Horizonte;-14.196;-49.339;61
+#BR;Mato Grosso
+Novo Horizonte do Norte;-11.413;-57.352;33
+Novo Horizonte do Norte;-11.390;-57.317;0
+#BR;Mato Grosso do Sul
+Novo Horizonte do Sul;-22.672;-53.861;47
+#BR;Paraná
+Honório Serpa;-26.141;-52.387;49
+#BR;Paraíba
+Monte Horebe;-7.204;-38.587;43
+#BR;Piauí
+Boa Hora;-4.405;-42.123;69
+#BR;Rio Grande do Sul
+São José do Hortêncio;-29.531;-51.248;44
+#BR;Rondônia
+Novo Horizonte do Oeste;-11.710;-62.000;77
+#BR;Santa Catarina
+Novo Horizonte;-26.444;-52.834;26
+#BS;Hope Town
+Hope Town;26.539;-76.957;5
+#BW;Ngwaketsi
+Good Hope;-25.467;25.439;57
+#BY;Minsk
+Hotsk;52.522;27.139;11
+#BY;Minsk City
+Kamiennaja Horka;53.922;27.429;700
+#BY;Mogilev
+Horad Krychaw;53.699;31.714;0
+#BZ;Stann Creek
+Hopkins;16.863;-88.284;18
+Hope Creek;17.003;-88.313;12
+#BZ;Toledo District
+Forest Home;16.139;-88.833;5
+#CA;Alberta
+Rocky Mountain House;52.367;-114.919;65
+Hollick-Kenyon;53.622;-113.425;52
+Holyrood;53.530;-113.451;33
+Homesteader;53.583;-113.404;33
+Hodgson;53.458;-113.560;26
+Hounsfield Heights/Briar Hill;51.064;-114.105;25
+#CA;British Columbia
+Cape Horn;49.227;-122.837;127
+Hockaday;49.297;-122.770;104
+New Horizons;49.281;-122.779;85
+Hope;49.383;-121.441;67
+Houston;54.400;-126.670;30
+100 Mile House;51.650;-121.286;20
+Horseshoe Bay;49.374;-123.275;19
+Hornby Island;49.534;-124.669;11
+Hudson's Hope;56.032;-121.910;8
+Honeymoon Bay;48.817;-124.167;6
+#CA;Manitoba
+Norway House;53.982;-97.833;58
+Oxford House;54.949;-95.266;20
+#CA;New Brunswick
+Hopewell Cape;45.848;-64.576;6
+#CA;Newfoundland and Labrador
+Holyrood;47.383;-53.131;25
+Hopedale;55.467;-60.203;6
+#CA;Northwest Territories
+Fort Good Hope;66.257;-128.637;5
+#CA;Nova Scotia
+Port Hood;46.017;-61.532;13
+Howie Centre;46.075;-60.268;11
+#CA;Ontario
+Port Hope;44.017;-78.400;126
+Popcorn House;43.420;-80.299;79
+Mount Hope Huron Park;43.459;-80.496;50
+Hornepayne;49.215;-84.776;10
+#CA;Quebec
+Saint-Honoré;48.533;-71.082;64
+Sainte-Clotilde-de-Horton;45.983;-72.232;16
+Honfleur;46.654;-70.884;9
+Hope;48.042;-65.187;6
+#CA;Saskatchewan
+Holmwood;52.123;-106.539;85
+Holliston;52.110;-106.630;40
+Holiday Park;52.108;-106.698;17
+#CH;Aargau
+Hornussen;47.500;8.063;8
+#CH;Basel-Landschaft
+Hölstein;47.423;7.770;22
+#CH;Lucerne
+Horw;47.017;8.310;123
+Hochdorf;47.168;8.292;82
+Hohenrain;47.181;8.318;21
+#CH;Solothurn
+Hochwald;47.454;7.645;13
+Holderbank;47.333;7.753;7
+#CH;Thurgau
+Horn;47.494;9.462;23
+Homburg;47.635;9.008;14
+Hohentannen;47.509;9.225;0
+#CH;Zurich
+Zürich (Kreis 10) / Höngg;47.403;8.497;171
+Zürich (Kreis 7) / Hottingen;47.370;8.563;99
+Hombrechtikon;47.253;8.772;92
+Horgen / Horgen (Dorfkern);47.256;8.602;61
+Horgen / Allmend;47.247;8.607;38
+Dietikon / Hofacker;47.397;8.416;28
+Horgen / Scheller-Stockerstrasse;47.266;8.588;27
+Horgen / Oberdorf;47.258;8.590;25
+Kloten / Holberg;47.446;8.577;22
+Hochfelden;47.523;8.516;14
+Kloten / Horainli;47.454;8.583;14
+Hofstetten;47.478;8.506;11
+Höri;47.508;8.512;10
+Regensdorf / Hofacher-Geeren;47.435;8.462;10
+Kloten / Hostrass;47.453;8.595;10
+Seuzach Dorf / Hochgrüt-Scheidweg;47.530;8.731;10
+Hombrechtikon / Tobel;47.254;8.781;9
+Horgen / Käpfnach;47.254;8.613;8
+Kilchberg / Hornhalden;47.331;8.542;7
+Zürich (Kreis 1) / Hochschulen;47.366;8.546;7
+Hombrechtikon / Bochslen;47.254;8.776;7
+Hombrechtikon / Grossacher;47.251;8.777;7
+Hombrechtikon / Eichberg;47.250;8.772;6
+Mönchaltorf / Hohfurren;47.315;8.718;5
+Ober-Höri;47.504;8.497;5
+#CI;Lagunes District
+Lobo-Hopé;5.896;-3.865;29
+#CI;Montagnes
+Bin-Houyé;6.782;-8.313;99
+Kouan Houlé;7.393;-8.261;64
+Guin Houyé;7.246;-8.240;32
+Bouan Houyé;7.546;-8.332;24
+Kpanpleu-Sin-Houyé;7.329;-8.312;22
+Gban Houyé;7.332;-8.355;20
+Gan-Houyé;6.749;-8.337;16
+Zan Hounien;7.116;-8.124;14
+Gbon Houyé;7.424;-8.340;12
+Kpan Houyé;7.454;-8.349;10
+Guian Houyé;7.438;-8.371;9
+Tron Hounien;7.113;-8.156;8
+#CI;Zanzan District
+Houmakpin;8.375;-3.166;11
+#CN;Anhui
+Hou’an;30.549;118.052;0
+Honglong;30.499;119.004;0
+Honglin;30.980;118.982;0
+#CN;Chongqing
+Hongtu;31.125;109.097;145
+Houxi;28.893;109.127;111
+Houping;28.696;108.398;92
+Hongchun;30.852;109.712;50
+Houping;29.602;108.030;49
+Houping;31.740;108.937;46
+Hongshi;30.988;109.024;0
+Houye;31.289;108.677;0
+#CN;Fujian
+Houyu;26.060;119.535;52
+Hongyang;26.529;119.463;18
+Hongtang;26.071;119.231;11
+Houxixi;23.768;117.123;0
+Hongwei;26.169;118.996;0
+Hongtian;25.857;117.249;0
+Honglu;25.706;119.314;0
+Honglai;25.079;118.516;0
+Hongshan;26.078;119.271;0
+Houjia;26.037;118.549;0
+Hongxing;25.994;118.837;0
+Hongshan;25.278;118.591;0
+Houxi;24.631;118.033;0
+Hongtang;24.714;118.195;0
+Hongshan;25.495;116.103;0
+Hongdun;26.978;117.666;0
+Hongshan;24.746;116.515;0
+#CN;Gansu
+Honghe;34.410;105.390;119
+Hongchuan;33.751;105.891;104
+Hongyazi;39.154;99.302;0
+Hongwansi;38.835;99.599;0
+Hongshui;38.425;100.793;0
+Hongsihu;38.897;101.169;0
+Hongshanyao;38.300;101.600;0
+Hongde;36.741;107.184;0
+Houjiachuan;35.493;105.220;0
+Hongliuwan;39.632;94.337;0
+#CN;Guangdong
+Hongfa Centre;22.555;113.889;103
+Hongtianxin;22.708;113.849;50
+Hongshulin;22.530;113.901;40
+Houzhai;23.425;117.021;0
+Houmen;22.814;115.154;0
+Houjie;22.945;113.656;0
+Hongling;24.471;113.957;0
+Hongguan;22.452;111.145;0
+Hongcao;22.827;115.379;0
+Hongmei;22.994;113.604;0
+Hongshan;25.255;113.593;0
+Hongchang;23.119;116.311;0
+Hongqi;22.148;113.343;0
+Hongyang;23.431;116.214;0
+Hongshan;23.103;113.466;0
+#CN;Guizhou
+Hongsi;28.722;108.114;0
+Hongdu;28.963;108.313;0
+#CN;Hainan
+Hou’an;18.867;110.447;0
+Hongqi;19.820;110.506;0
+Hongmao;19.026;109.665;0
+#CN;Heilongjiang
+Hongshan;47.976;129.022;0
+Hongkeli;46.575;129.843;0
+Hongwei;51.977;123.652;0
+Hongtu;51.624;124.147;0
+Hongxing;45.566;127.111;0
+Hongqi;47.032;124.673;0
+Hongwei;47.219;124.912;0
+Hongsheng;46.333;123.312;0
+Hongxing;47.951;125.225;0
+Hongguang;46.344;126.287;0
+Hongxing;46.294;126.204;0
+Houtou;47.175;127.138;0
+Housan;46.925;126.352;0
+Hongqi;46.501;126.571;0
+Hongguang;46.424;126.968;0
+Hongqi;47.237;130.191;0
+Hongqi;45.810;130.869;0
+Hongqi;45.212;130.925;0
+Hongxing;45.274;130.960;0
+Hongguang;48.808;130.511;0
+Hongqi;49.066;127.158;0
+#CN;Henan
+Houji;33.670;113.705;0
+Hongzhuangyang;33.731;113.517;0
+Hongqi;35.297;113.906;0
+#CN;Hubei
+Hong’an Chengguanzhen;31.362;114.637;0
+Houping;31.744;111.222;0
+Hougang;30.517;112.384;0
+Hongyansi;30.550;109.903;0
+Hongshan;30.770;115.650;0
+Honghuatao;30.515;111.403;0
+Honggangshan;29.519;114.869;0
+Houhu;30.660;114.326;0
+Hongqi;30.606;114.432;0
+Hongping;31.669;110.424;0
+Hongshanzui;32.455;111.660;0
+Hongcheng;29.843;112.889;0
+Houkou;30.625;113.140;0
+Hongtu;30.264;109.907;0
+#CN;Hunan
+Houping;29.067;110.321;0
+Hongyanxi;29.286;109.633;0
+Hongjiaguan;29.477;110.167;0
+#CN;Inner Mongolia
+Hondlon;40.648;109.794;7877
+Xar Holoi;42.560;120.754;0
+Hongyan;49.510;124.974;0
+Honggor;44.692;112.206;0
+Holt;44.433;119.200;0
+Hoh Ereg;41.096;111.441;0
+Hobor;41.272;112.627;0
+Hongpan;41.405;112.776;0
+Honghualiangzi;48.113;123.246;0
+Honghua’erji;48.271;119.980;0
+Hongge’ertu;41.695;113.152;0
+#CN;Jiangsu
+Hongguang;32.063;120.106;0
+Houxiang;32.103;119.762;0
+Hougang;32.687;120.254;0
+Houbai;31.808;119.179;0
+Honglan;31.607;118.980;0
+Hongmiao;32.225;118.920;0
+Hongshan;31.485;120.492;0
+#CN;Jiangxi
+Houjiagang;29.523;116.847;0
+Hongyuan;29.322;117.150;0
+Hongtang;27.905;114.289;0
+Hongmen;27.492;116.711;0
+Hongjiang;27.620;114.393;0
+Hongqiao;28.249;117.684;0
+Hongtang;28.358;117.017;0
+Hongjiazui;28.699;116.658;0
+Houtian;28.465;115.791;0
+Honghuxiang;28.220;116.918;0
+Hongyan;29.040;117.463;0
+Hongyi;29.624;115.199;0
+#CN;Jilin
+Hongshi;42.956;127.101;0
+#CN;Liaoning
+Hongtoushan;41.995;124.505;0
+Hongqi Yingzi;40.334;123.437;0
+Hongqi;40.141;123.876;0
+Hou’an;41.704;124.214;0
+Honghai;40.241;122.112;0
+#CN;Ningxia
+Hongsipu;37.399;106.060;0
+Honghe;35.767;106.700;0
+#CN;Qinghai
+Hoit Taria;37.352;96.750;0
+Hor;35.232;100.987;0
+Hongshuiquan;36.464;101.882;0
+#CN;Shaanxi
+Houzhen;34.260;109.508;0
+Hongmiao;32.864;106.914;0
+Houjia;34.165;108.181;0
+#CN;Shandong
+Houjia;37.020;122.090;0
+#CN;Shanxi
+Housuo;39.311;112.844;0
+Hougong;35.358;111.398;0
+Houcun;35.417;111.351;0
+Hougaoshizhuang;39.827;112.080;0
+#CN;Tianjin
+Houxiang;39.513;117.116;18
+Hongshunli;39.158;117.188;0
+#CN;Xinjiang
+Hom;48.565;87.421;21
+Hongdun;47.724;88.218;0
+Hoboksar;46.795;85.727;0
+Hongqi;41.442;82.861;0
+Hongnijing;41.388;109.808;0
+Hongqiao;44.432;84.672;0
+#CN;Yunnan
+Hongxi;24.145;103.320;0
+#CN;Zhejiang
+Hongxingqiao;30.923;119.869;0
+Hongxi;30.911;120.838;0
+Hongtang;29.952;121.506;0
+Hongqiao;30.989;119.985;0
+Hongqiao;28.221;121.029;0
+Hongjia;28.614;121.413;0
+Houren;29.269;119.392;0
+#CO;Huila Department
+Hobo;2.583;-75.450;44
+#CO;Putumayo Department
+La Hormiga;0.426;-76.906;0
+#CR;Guanacaste Province
+Hojancha;10.058;-85.418;18
+#CV;Sal
+Hortelã de Cima;16.754;-22.940;26
+Hortelã de Baixo;16.758;-22.939;16
+#CV;São Vicente
+Horta Seca;16.870;-24.979;13
+#CZ;Carlsbad Region
+Horní Slavkov;50.139;12.808;58
+Horní Blatná;50.390;12.771;7
+#CZ;Central Bohemia
+Hostivice;50.082;14.259;93
+Hořovice;49.836;13.903;82
+Horoměřice;50.132;14.339;56
+Hovorčovice;50.179;14.518;26
+Holubice;50.203;14.293;22
+Horoušany;50.106;14.741;22
+Hostouň;50.114;14.201;16
+Hostomice;49.825;14.046;15
+Zlatníky-Hodkovice;49.967;14.476;14
+Kosova Hora;49.654;14.472;14
+Horní Počaply;50.424;14.390;11
+Krásná Hora nad Vltavou;49.605;14.277;11
+Horní Bezděkov;50.082;14.067;7
+Hořín;50.345;14.464;7
+Hořátev;50.150;15.040;7
+Hospozín;50.307;14.172;5
+Horní Kruty;49.919;14.960;5
+#CZ;Hradec Králové Region
+Hořice;50.366;15.632;84
+Hostinné;50.541;15.723;42
+Rokytnice v Orlických Horách;50.165;16.466;21
+Horní Maršov;50.661;15.819;9
+Holohlavy;50.308;15.860;8
+Hořiněves;50.310;15.767;7
+Dobrá Voda u Hořic;50.348;15.603;6
+Deštné v Orlických horách;50.305;16.350;6
+Holín;50.452;15.321;5
+#CZ;Liberec Region
+Hodkovice nad Mohelkou;50.666;15.090;27
+Horní Branná;50.608;15.571;18
+Horní Police;50.704;14.404;7
+Čistá u Horek;50.531;15.607;6
+#CZ;Moravian-Silesian Region
+Horní Suchá;49.798;18.482;43
+Horní Těrlicko;49.752;18.483;41
+Horní Bludovice;49.750;18.437;26
+Horní Benešov;49.967;17.603;22
+Velké Hoštice;49.936;17.974;18
+Hodslavice;49.539;18.024;17
+Holasovice;50.001;17.803;14
+Světlá Hora;50.046;17.399;13
+Horní Město;49.908;17.211;10
+Holčovice;50.156;17.493;7
+Hostašovice;49.534;17.997;7
+Hošťálkovy;50.112;17.600;7
+Horní Lhota;49.853;18.068;6
+Horní Domaslavice;49.696;18.459;6
+#CZ;Olomouc Region
+Zlaté Hory;50.264;17.396;39
+Horka nad Moravou;49.640;17.211;27
+Horní Moštěnice;49.412;17.459;17
+Horní Štěpánov;49.549;16.791;9
+#CZ;Pardubice Region
+Holice;50.066;15.986;62
+Horní Jelení;50.049;16.084;18
+Horní Sloupnice;49.921;16.339;17
+Horní Čermná;49.971;16.608;10
+Horní Ředice;50.077;15.959;8
+Dolní Holetín;49.802;15.927;7
+Horní Třešňovec;49.939;16.603;6
+#CZ;Plzeň Region
+Horažďovice;49.321;13.701;57
+Horšovský Týn;49.530;12.944;49
+Holýšov;49.594;13.101;47
+Horní Bříza;49.840;13.356;45
+Holoubkov;49.776;13.692;15
+Kašperské Hory;49.143;13.556;14
+Hostouň;49.560;12.771;13
+Nalžovské Hory;49.331;13.545;12
+Horní Bělá;49.889;13.264;5
+#CZ;Prague
+Hostivař;50.049;14.524;192
+Horní Měcholupy;50.050;14.567;153
+Horní Počernice;50.112;14.610;143
+Hodkovičky;50.023;14.414;36
+Hostavice;50.093;14.558;17
+#CZ;South Bohemian Region
+Horní Planá;48.767;14.033;19
+Horní Stropnice;48.761;14.735;16
+Staré Hodějovice;48.946;14.521;14
+Holubov;48.890;14.321;10
+Homole;48.939;14.429;9
+Střelské Hoštice;49.298;13.756;9
+Dolní Hořice;49.435;14.851;8
+Hořice na Šumavě;48.766;14.178;8
+Ratibořské Hory;49.463;14.770;7
+Hosín;49.037;14.476;7
+Staré Hobzí;49.010;15.453;6
+Horní Dvořiště;48.604;14.406;5
+#CZ;South Moravian
+Mokrá-Horákov;49.226;16.750;29
+Mokrá Hora;49.262;16.591;26
+Hovorany;48.955;16.993;22
+Černá Hora;49.414;16.581;21
+Holubice;49.177;16.812;19
+Hodonice;48.837;16.163;16
+Hostěradice;48.950;16.259;15
+Holasice;49.076;16.608;14
+Hodějice;49.141;16.914;11
+Hostěnice;49.237;16.777;8
+Hostěrádky-Rešov;49.118;16.784;8
+Horní Dunajovice;48.950;16.162;7
+Hoštice-Heroltice;49.287;17.061;6
+Horní Bojanovice;48.950;16.800;6
+Horní Věstonice;48.875;16.626;5
+#CZ;Vysocina
+Horní Cerekev;49.320;15.328;19
+Hodice;49.270;15.480;8
+Horní Dubenky;49.260;15.317;6
+Hořepník;49.513;15.106;6
+Krásná Hora;49.603;15.470;5
+#CZ;Zlín
+Holešov;49.333;17.578;115
+Bystřice pod Hostýnem;49.399;17.674;79
+Horní Bečva;49.432;18.289;24
+Hovězí;49.304;18.061;23
+Hošťálková;49.355;17.869;23
+Horní Lideč;49.181;18.061;13
+Kostelec u Holešova;49.375;17.512;10
+Horní Němčí;48.933;17.624;8
+Slavkov pod Hostýnem;49.377;17.670;7
+Horní Lhota;49.154;17.804;5
+#CZ;Ústí nad Labem Region
+Horní Jiřetín;50.573;13.547;20
+Hošťka;50.489;14.335;15
+Hostomice;50.588;13.808;12
+Horní Beřkovice;50.359;14.346;10
+Horní Podluží;50.881;14.546;7
+#DE;Baden-Wurttemberg
+Holzgerlingen;48.640;9.011;116
+Linkenheim-Hochstetten;49.132;8.412;116
+Hohberg;48.323;7.900;78
+Hochdorf;48.693;9.465;47
+Horgenzell;47.805;9.497;47
+Hornberg;48.211;8.233;45
+Hohentengen;48.029;9.377;45
+Hohentengen;47.570;8.432;36
+Höpfingen;49.602;9.429;33
+Hoffenheim;49.272;8.841;33
+Höchenschwand;47.733;8.167;25
+Höhenrand;48.732;9.125;22
+Holzmaden;48.633;9.517;22
+Hochdorf;48.026;9.788;21
+Horrenberg;49.280;8.781;18
+Höfen an der Enz;48.800;8.583;17
+Hofstetten;48.258;8.066;17
+Horben;47.933;7.867;11
+Holzbronn;48.660;8.744;8
+Hohenstadt;48.544;9.664;7
+Hoßkirch;47.950;9.450;7
+Holzkirch;48.531;9.995;3
+#DE;Bavaria
+Höchstadt an der Aisch;49.706;10.813;139
+Hösbach;50.006;9.208;132
+Höhenkirchen-Siegertsbrunn;48.019;11.719;95
+Höchberg;49.784;9.882;94
+Hohenbrunn;48.048;11.702;86
+Höchstädt an der Donau;48.611;10.568;68
+Hollfeld;49.938;11.292;52
+Hofheim in Unterfranken;50.137;10.523;52
+Hohenpeißenberg;47.800;11.000;39
+Holzheim;48.514;10.531;38
+Hohenthann;48.661;12.093;37
+Hofkirchen;48.678;13.119;37
+Hohenau;48.850;13.488;35
+Hohenlinden;48.156;11.995;28
+Horgau;48.395;10.683;25
+Hollenbach;48.483;11.067;24
+Hohenkammer;48.424;11.525;23
+Hohenfels;49.204;11.848;22
+Hohenwarth;49.200;12.933;21
+Hörgertshausen;48.550;11.867;19
+Hofstetten;48.008;10.971;18
+Holzheim;48.383;10.100;17
+Hochstadt am Main;50.150;11.171;17
+Hollstadt;50.350;10.300;17
+Hohenberg an der Eger;50.095;12.220;16
+Hohenburg;49.295;11.799;15
+Hohenfurch;47.850;10.900;15
+Inning am Holz;48.347;12.075;14
+Hohenpolding;48.383;12.133;14
+Höchheim;50.367;10.450;13
+Höttingen;49.063;11.005;13
+Höslwang;47.954;12.329;12
+Höchstädt im Fichtelgebirge;50.102;12.087;12
+Holzgünz;48.025;10.259;12
+Hopferau;47.617;10.633;10
+Hohenschwangau;47.556;10.741;10
+Holzheim bei Oder;49.267;12.167;10
+Holzkirchen;49.781;9.680;9
+Hohenthann;47.978;11.957;9
+Hohenaltheim;48.784;10.535;6
+Holzheim;48.611;10.948;0
+Hohenroth;50.317;10.183;0
+#DE;Brandenburg
+Hohenleipisch;51.500;13.550;26
+Hohenbocka;51.431;14.010;12
+Hohensaaten;52.874;14.142;8
+Hohenbucko;51.767;13.467;7
+Hohenfinow;52.813;13.925;5
+Hoppegarten;52.517;13.667;0
+#DE;Hamburg
+Horn;53.554;10.090;379
+Hoheluft-Ost;53.584;9.976;231
+Hoheluft-West;53.581;9.967;134
+#DE;Hesse
+Homberg;51.030;9.403;149
+Rosbach vor der Höhe;50.303;8.690;117
+Höchst im Odenwald;49.800;8.999;102
+Homberg;50.731;8.996;79
+Hofbieber;50.586;9.835;64
+Hosenfeld;50.505;9.480;48
+Hörnsheim;50.518;8.630;30
+Höingen;50.719;8.920;20
+Burg Hohenstein;50.192;8.057;6
+#DE;Lower Saxony
+Hohenhameln;52.258;10.064;98
+Holle;52.087;10.160;73
+Auf der Horst;52.419;9.602;70
+Holm-Seppensen;53.287;9.870;69
+Holdorf;52.581;8.127;66
+Horneburg;53.507;9.575;55
+Altes Hochschulviertel;52.274;10.527;44
+Hoya;52.809;9.140;40
+Hondelage;52.314;10.606;37
+Hodenhagen;52.765;9.595;32
+Hollenstedt;53.367;9.717;31
+Hoogstede;52.579;6.949;28
+Hornburg;52.031;10.605;27
+Hohnhorst;52.369;9.372;23
+Holtland;53.281;7.576;22
+Hohetor;52.263;10.513;18
+Bei der Höhne;53.514;9.112;18
+Holtgast;53.630;7.575;18
+Neues Hochschulviertel;52.281;10.543;16
+Horstedt;53.178;9.232;14
+Hörden;51.668;10.284;11
+Hoyerhagen;52.827;9.082;10
+Höfer;52.682;10.252;10
+Ölper - Holz;52.282;10.475;10
+Hollnseth;53.583;9.100;9
+Hollen;53.425;8.705;9
+Holzen;51.933;9.667;7
+Hoyershausen;52.019;9.753;5
+Holenberg;51.917;9.583;0
+Hohnstorf;53.359;10.560;0
+Hohne;52.587;10.376;0
+#DE;Mecklenburg-Vorpommern
+Hornstorf;53.910;11.532;13
+Hohendorf;54.029;13.731;10
+Holldorf;53.465;13.271;9
+Holthusen;53.541;11.354;9
+Hoppenrade;53.728;12.273;8
+Hohen Wangelin;53.611;12.423;7
+Hohen Viecheln;53.785;11.511;7
+Hoort;53.482;11.360;6
+Hohenzieritz;53.442;13.098;6
+Hohen Sprenz;53.911;12.195;5
+Horst;53.882;11.992;5
+Hohen Pritz;53.629;11.892;5
+#DE;North Rhine-Westphalia
+Hörde;51.484;7.500;277
+Hochfeld;51.419;6.755;163
+Höhenberg;50.941;7.027;121
+Hombruch;51.473;7.441;118
+Holzen;51.445;7.526;88
+Überruhr-Holthausen;51.418;7.085;82
+Horn;51.872;8.945;70
+Horstmar;52.081;7.305;68
+Bad Holzhausen;52.290;8.540;34
+Hordel;51.498;7.176;33
+Hostedde;51.565;7.535;23
+Holzhausen;50.736;8.138;23
+Holthausen;51.566;7.440;15
+Houverath;50.542;6.902;7
+Holthausen;51.594;6.904;6
+Horn-Bad Meinberg;51.886;8.962;0
+Hopsten;52.382;7.602;0
+#DE;Rheinland-Pfalz
+Höhr-Grenzhausen;50.435;7.669;98
+Bad Hönningen;50.517;7.312;58
+Hochspeyer;49.442;7.895;49
+Höhn;50.617;7.983;32
+Hochdorf-Assenheim;49.419;8.282;30
+Hoppstädten-Weiersbach;49.617;7.200;27
+Birken-Honigsessen;50.817;7.733;27
+Hochstadt;49.248;8.209;25
+Hördt;49.166;8.326;24
+Horhausen;50.587;7.530;19
+Hornbach;49.188;7.369;17
+Hochstetten-Dhaun;49.800;7.500;16
+Holzhausen an der Haide;50.219;7.910;13
+Hof;50.667;8.017;13
+Höheinöd;49.290;7.607;13
+Holler;50.417;7.833;12
+Holzappel;50.350;7.900;11
+Höheischweiler;49.233;7.550;10
+Höhfröschen;49.250;7.567;10
+Holzheim;50.354;8.048;9
+Hontheim;50.067;6.983;8
+Horrweiler;49.900;7.967;8
+Höringen;49.556;7.796;8
+Horbach;50.373;7.853;7
+Höchstenbach;50.634;7.745;7
+Hochstätten;49.767;7.833;7
+Hottenbach;49.825;7.298;7
+Hohen-Sülzen;49.619;8.226;6
+Horbach;49.333;7.650;6
+Holsthum;49.894;6.413;5
+Holzbach;49.950;7.533;5
+Horath;49.811;6.986;5
+Hochborn;49.724;8.201;4
+Höchstberg;50.250;7.000;4
+Hohenfels-Essingen;50.250;6.733;4
+Horn;50.045;7.543;4
+Hohenöllen;49.617;7.633;4
+Hohenleimbach;50.417;7.067;4
+Horbruch;49.883;7.233;4
+Hoppstädten;49.700;7.533;3
+Hoffeld;50.367;6.817;3
+Hömberg;50.333;7.783;3
+Horhausen;50.367;7.900;3
+Hollnich;50.067;7.483;3
+Horschbach;49.589;7.526;3
+Hochscheid;49.883;7.217;3
+Hockweiler;49.703;6.692;2
+Honerath;50.383;6.900;2
+Hosten;49.900;6.617;2
+Hörschhausen;50.250;6.933;2
+Hörscheid;50.217;6.867;1
+Horperath;50.250;6.950;1
+Hommerdingen;49.917;6.317;1
+Horbach;49.817;7.517;0
+Hönningen;50.467;6.950;0
+Homberg;50.642;8.106;0
+Homberg;49.650;7.517;0
+Holzerath;49.680;6.761;0
+#DE;Saarland
+Röchling-Höhe;49.271;6.835;46
+Hostenbach;49.264;6.814;0
+#DE;Saxony
+Hohndorf;50.740;12.681;40
+Hohnstein;50.980;14.114;38
+Höckendorf;51.224;13.909;32
+Hohburg;51.412;12.805;31
+Bertsdorf-Hörnitz;50.886;14.737;26
+Hochkirch;51.149;14.571;25
+Horka;51.263;14.255;21
+Hormersdorf;50.674;12.882;16
+Horka;51.300;14.900;0
+#DE;Saxony-Anhalt
+Hohenmölsen;51.158;12.100;98
+Holzweißig;51.598;12.308;32
+Hoym;51.783;11.312;27
+Hötensleben;52.120;11.022;24
+Hohenthurm;51.518;12.097;23
+Hohendodeleben;52.104;11.505;18
+Holleben;51.440;11.899;17
+Hornhausen;52.045;11.171;17
+Höhnstedt;51.503;11.738;16
+Hohenwarsleben;52.179;11.500;16
+Hohenwarthe;52.230;11.715;15
+Holzdorf;51.779;13.128;13
+Hohenweiden;51.419;11.939;8
+Holdenstedt;51.476;11.446;8
+Horstdorf;51.820;12.429;7
+Hohenberg-Krusemark;52.725;11.947;7
+Hörsingen;52.279;11.155;6
+Hohenziatz;52.181;12.050;6
+#DE;Schleswig-Holstein
+Oldenburg in Holstein;54.295;10.890;99
+Hohenlockstedt;53.968;9.620;62
+Horst;53.810;9.625;52
+Hohenwestedt;54.089;9.654;51
+Hoisdorf;53.659;10.321;35
+Holm;53.620;9.674;31
+Hohn;54.300;9.505;23
+Hohenaspe;53.989;9.528;21
+Borstel-Hohenraden;53.683;9.817;21
+Brande-Hörnerkirchen;53.850;9.717;16
+Holtsee;54.401;9.856;13
+Hochdonn;54.027;9.276;12
+Hohenfelde;54.370;10.497;11
+Emmelsbüll-Horsbüll;54.817;8.700;10
+Hollingstedt;54.459;9.337;10
+Holzdorf;54.554;9.897;10
+Hohenfelde;53.843;9.623;9
+Hörnum;54.757;8.288;9
+Hohwacht;54.321;10.670;9
+Horstedt;54.525;9.067;7
+Hörup;54.743;9.102;6
+Honigsee;54.228;10.188;5
+Högel;54.650;9.067;5
+Högsdorf;54.252;10.616;5
+Hohenhorn;53.476;10.365;4
+Holstenniendorf;54.042;9.348;4
+Högersdorf;53.921;10.282;4
+Holzbunge;54.380;9.706;4
+Hollingstedt;54.290;9.225;4
+Höhndorf;54.370;10.372;3
+Hodorf;53.901;9.430;2
+Hornbek;53.559;10.648;2
+Holt;54.817;9.150;2
+Hoffeld;54.190;9.991;2
+Hörsten;54.226;9.580;1
+Hooge;54.570;8.548;1
+Holm;54.833;8.867;1
+Hövede;54.245;9.294;1
+Hohenfelde;53.630;10.479;1
+Rade bei Hohenwestedt;54.101;9.718;0
+Hollenbek;53.591;10.820;0
+#DE;State of Berlin
+Neu-Hohenschönhausen;52.567;13.513;569
+Alt-Hohenschönhausen;52.546;13.501;501
+#DE;Thuringia
+Holzdorf;50.942;11.279;20
+Hohenleuben;50.711;12.054;18
+Hörselgau;50.920;10.584;13
+Holungen;51.492;10.394;10
+Hohenkirchen;50.850;10.700;8
+Hopfgarten;50.986;11.223;7
+Hohenölsen;50.742;12.086;7
+Hohengandern;51.373;9.948;6
+Hochheim;50.959;10.999;5
+Hohenfelden;50.879;11.161;4
+Holzsußra;51.283;10.683;3
+Hohenwarte;50.600;11.483;2
+Hornsömmern;51.217;10.817;2
+Hochheim;51.017;10.667;0
+#DJ;Ali Sabieh
+Holhol;11.310;42.929;39
+Assa Hougoud;11.385;42.828;7
+#DK;Capital Region
+Hornbæk;56.090;12.457;36
+Holte;55.817;12.467;0
+#DK;Central Jutland
+Horsens;55.861;9.850;611
+Hørning;56.087;10.037;86
+Hørning;56.412;10.200;84
+Hornslet;56.316;10.320;64
+Hornsyld;55.756;9.856;16
+#DK;North Denmark
+Hobro;56.643;9.790;121
+Vester Hornum;56.832;9.360;5
+#DK;South Denmark
+Neder Holluf;55.365;10.448;56
+Højby;55.332;10.437;44
+Holsted;55.511;8.919;30
+Høruphav;54.910;9.899;27
+Over Holluf;55.358;10.470;15
+Højer;54.963;8.699;10
+#DK;Zealand
+Høng;55.507;11.289;44
+Hørve;55.753;11.453;24
+Højby;55.911;11.598;14
+Holeby;54.711;11.464;14
+Horslunde;54.912;11.216;6
+Horbelev;54.823;12.058;5
+#DO;Duarte Province
+Hostos;19.180;-70.020;18
+#DO;Elías Piña
+Hondo Valle;18.716;-71.695;37
+#DO;Puerto Plata
+Estero Hondo;19.827;-71.174;16
+#EC;Cotopaxi
+Antonio José de Holguín;-1.098;-78.604;0
+#ES;Andalusia
+Hornachuelos;37.833;-5.233;47
+Hornos;37.887;-3.189;6
+#ES;Aragon
+Hoz de Jaca;42.690;-0.306;1
+#ES;Castille and León
+El Hoyo de Pinares;40.501;-4.424;24
+Hospital de Órbigo;42.464;-5.886;11
+Hontoria del Pinar;41.848;-3.162;8
+Horcajo de las Torres;41.065;-5.091;7
+La Horcajada;40.437;-5.466;7
+Poyales del Hoyo;40.173;-5.166;6
+Hoyos del Espino;40.356;-5.175;5
+San Román de Hornija;41.481;-5.285;4
+Peñaflor de Hornija;41.712;-4.983;4
+Hontalbilla;41.346;-4.121;4
+Hoyocasero;40.399;-4.975;4
+Hontanares de Eresma;40.983;-4.204;3
+Hoyales de Roa;41.659;-3.862;3
+Hontoria de Valdearados;41.745;-3.520;3
+Horcajo de Montemayor;40.423;-5.894;2
+Santa María de las Hoyas;41.771;-3.142;2
+Gallegos de Hornija;41.610;-5.098;2
+Hontoria de la Cantera;42.189;-3.643;1
+Hontangas;41.582;-3.796;1
+Hortigüela;42.068;-3.426;1
+Honrubia de la Cuesta;41.510;-3.705;1
+Hornillos de Cerrato;41.988;-4.272;1
+Hontoria de Cerrato;41.911;-4.442;1
+Hoyorredondo;40.463;-5.411;1
+Hontanas;42.313;-4.045;1
+Hornillos del Camino;42.339;-3.926;1
+Hoyos de Miguel Muñoz;40.392;-5.067;0
+Hoyos del Collado;40.359;-5.200;0
+#ES;Castille-La Mancha
+Horcajo de Santiago;39.842;-2.997;38
+Horche;40.564;-3.061;19
+Honrubia;39.614;-2.281;17
+Hoya-Gonzalo;38.958;-1.557;9
+Horcajo de los Montes;39.327;-4.652;8
+Hormigos;40.098;-4.445;5
+Hontanaya;39.716;-2.835;4
+Cañada del Hoyo;39.967;-1.900;3
+Hontoba;40.454;-3.039;2
+Hontanar;39.613;-4.497;1
+Barchín del Hoyo;39.667;-2.067;1
+Hontecillas;39.700;-2.183;1
+Hombrados;40.801;-1.686;0
+#ES;Catalonia
+Horta-Guinardó;41.418;2.168;1681
+Horta;41.436;2.157;266
+Hostafrancs;41.377;2.143;160
+Hostalric;41.750;2.633;34
+Horta de Sant Joan;40.950;0.317;0
+#ES;Extremadura
+Hornachos;38.554;-6.068;38
+Hoyos;40.172;-6.721;10
+Holguera;39.899;-6.350;8
+#ES;La Rioja
+Hormilla;42.438;-2.774;4
+Hormilleja;42.456;-2.732;2
+Hornos de Moncalvillo;42.392;-2.586;1
+Hornillos de Cameros;42.210;-2.420;0
+#ES;Madrid
+Hortaleza;40.474;-3.641;1617
+Hoyo de Manzanares;40.623;-3.907;71
+Horcajo;40.409;-3.627;63
+Horcajuelo de la Sierra;41.060;-3.546;0
+Horcajo de la Sierra;41.067;-3.585;0
+#ES;Murcia
+Playa Honda;37.628;-0.730;15
+#ES;Valencia
+Torre de la Horadada;37.870;-0.758;27
+Hondón de las Nieves;38.308;-0.853;25
+Hondón de los Frailes;38.274;-0.929;11
+#ET;South Ethiopia Regional State
+Hobicha Bada;6.765;37.875;0
+#FI;North Ostrobothnia
+Hollihaka;65.008;25.455;27
+Höyhtyä;64.996;25.496;24
+#FI;Pirkanmaa
+Holvasti;61.483;23.928;23
+#FI;Satakunta
+Honkajoki;61.983;22.267;16
+#FI;Southwest Finland
+Houtskär;60.223;21.372;6
+#FM;Chuuk
+Houk;6.689;149.299;0
+#FO;Streymoy
+Hoyvík;62.034;-6.781;47
+#FO;Suðuroy
+Hov;61.507;-6.760;1
+#FR;Auvergne-Rhône-Alpes
+Les Houches;45.893;6.806;30
+Saint-Honoré;44.943;5.816;8
+Hostun;45.033;5.200;8
+Saint-Hostien;45.073;4.047;6
+#FR;Bourgogne-Franche-Comté
+Saint-Honoré-les-Bains;46.900;3.833;8
+Houtaud;46.916;6.311;8
+Les Hôpitaux-Neufs;46.778;6.372;5
+#FR;Brittany
+Hôpital-Camfrout;48.329;-4.242;18
+#FR;Centre-Val de Loire
+Hommes;47.426;0.296;7
+Houx;48.567;1.618;7
+#FR;Grand Est
+Hœnheim;48.622;7.755;109
+Hombourg-Haut;49.128;6.771;97
+Homécourt;49.221;5.992;70
+Horbourg-Wihr;48.081;7.394;54
+Hœrdt;48.698;7.783;43
+Hochfelden;48.757;7.568;31
+Holtzheim;48.558;7.644;29
+Houdemont;48.644;6.176;24
+Hochstatt;47.704;7.277;20
+Houssen;48.126;7.377;16
+Holtzwihr;48.113;7.421;11
+Holving;49.012;6.966;11
+Hombourg;47.759;7.507;9
+Hommarting;48.739;7.144;7
+Hottviller;49.077;7.361;7
+La Houssière;48.195;6.853;6
+Ville-Houdlémont;49.546;5.648;6
+Hombourg;49.297;6.343;5
+Hohengœft;48.661;7.474;5
+#FR;Hauts-de-France
+Houplines;50.695;2.915;81
+Houdain;50.450;2.538;76
+Hondschoote;50.978;2.584;37
+Houplin-Ancoisne;50.563;3.003;37
+Hoymille;50.972;2.447;33
+Hornaing;50.368;3.337;30
+Homblières;49.850;3.365;15
+Hornoy-le-Bourg;49.850;1.900;15
+Holnon;49.861;3.215;13
+Hordain;50.263;3.314;12
+Hombleux;49.739;2.986;10
+Hondeghem;50.756;2.521;10
+Houlle;50.795;2.173;9
+Houdain-lez-Bavay;50.314;3.785;9
+Holque;50.855;2.203;9
+Hon-Hergies;50.327;3.818;8
+Houtkerque;50.877;2.596;8
+Honnecourt-sur-Escaut;50.033;3.200;8
+Houchin;50.482;2.620;7
+La Houssoye;49.355;1.943;7
+Hondainville;49.341;2.302;6
+Houdancourt;49.344;2.640;6
+Belle-et-Houllefort;50.744;1.759;5
+Honnechy;50.069;3.471;5
+#FR;New Aquitaine
+Hourtin;45.186;-1.058;35
+Saint-Laurent-des-Hommes;45.037;0.254;9
+Hostens;44.493;-0.640;8
+Horsarrieu;43.683;-0.597;7
+Houeillès;44.196;0.034;7
+Hontanx;43.825;-0.273;6
+#FR;Normandy
+Honfleur;49.420;0.233;81
+Le Houlme;49.510;1.035;45
+Houppeville;49.513;1.080;25
+Saint-Vaast-la-Hougue;49.586;-1.264;21
+Houlgate;49.299;-0.082;19
+Houlbec-Cocherel;49.074;1.366;14
+Sainte-Honorine-du-Fay;49.078;-0.493;11
+Saint-Quentin-sur-le-Homme;48.648;-1.318;11
+Bellou-en-Houlme;48.690;-0.442;10
+Bazoches-sur-Hoëne;48.552;0.475;9
+Gonneville-sur-Honfleur;49.384;0.245;8
+Hondouville;49.138;1.120;8
+Sainte-Honorine-la-Chardonne;48.824;-0.486;7
+Honguemare-Guenouville;49.370;0.811;6
+La Hoguette;48.876;-0.162;6
+Les Hogues;49.426;1.397;6
+La Houssaye-Béranger;49.633;1.083;5
+#FR;Occitanie
+Le Houga;43.775;-0.181;12
+Horgues;43.188;0.088;10
+Homps;43.268;2.720;6
+#FR;Pays de la Loire
+Le Horps;48.396;-0.462;7
+#FR;Île-de-France
+Hôpital Saint-Louis;48.877;2.367;269
+Magny-le-Hongre;48.863;2.815;41
+Houdan;48.790;1.600;32
+La Houssaye-en-Brie;48.754;2.866;16
+#GB;England
+Holloway;51.552;-0.125;413
+Hornchurch;51.557;0.217;255
+Hetton-Le-Hole;54.817;-1.450;144
+Hockley;52.500;-1.917;139
+Holborn;51.518;-0.120;130
+Hornsey;51.588;-0.122;127
+Hollinwood;53.517;-2.133;123
+Honiton;50.800;-3.189;122
+Horbury;53.661;-1.560;102
+Holywell;51.647;-0.425;99
+Hornsea;53.910;-0.168;84
+Holbeach;52.804;0.014;79
+Hook;51.284;-0.960;73
+Horncastle;53.208;-0.117;68
+Denton Holme;54.885;-2.941;65
+East Horsley;51.274;-0.432;59
+Hoylake;53.390;-3.181;57
+Holmes Chapel;53.201;-2.357;56
+Holbeck;53.784;-1.568;55
+Hoo;51.420;0.563;54
+Horsford;52.702;1.240;42
+Howden;53.746;-0.870;41
+Holt;52.906;1.089;38
+Horrabridge;50.508;-4.100;37
+Holton le Clay;53.505;-0.063;37
+How Wood;51.719;-0.351;33
+Holywell Green;53.674;-1.867;32
+Hoveton;52.715;1.411;31
+Holsworthy;50.812;-4.354;26
+Hopton;52.533;1.733;26
+Great Horkesley;51.938;0.876;25
+Great Houghton;53.554;-1.350;25
+Hollingworth;53.463;-1.991;24
+Bay Horse;53.969;-2.776;22
+Horam;50.935;0.244;22
+Holmfirth;53.570;-1.788;20
+Hook Norton;51.996;-1.483;19
+Holt;51.356;-2.197;18
+West Horndon;51.570;0.340;16
+Horsmonden;51.139;0.429;16
+Hockley Heath;52.353;-1.778;16
+Horndon on the Hill;51.524;0.405;16
+Houghton on the Hill;52.627;-0.995;15
+Houghton;52.333;-0.121;14
+Honeybourne;52.095;-1.831;14
+Houghton Conquest;52.062;-0.478;13
+West Horsley;51.260;-0.456;13
+Horton Kirby;51.395;0.245;12
+Hockwold cum Wilton;52.464;0.546;12
+Horsted Keynes;51.037;-0.028;12
+Hoole;53.200;-2.877;12
+Dove Holes;53.298;-1.888;11
+Horning;52.705;1.463;11
+Holmwood;51.180;-0.322;11
+Holbrook;51.983;1.159;11
+Great Horwood;51.974;-0.881;10
+Horton;51.473;-0.542;10
+Hope Valley;53.348;-1.745;10
+Hopwood;52.371;-1.958;10
+Holbeach Clough;52.825;-0.011;10
+New Holland;53.700;-0.361;10
+Holcombe;51.247;-2.472;9
+Stoke Holy Cross;52.570;1.295;9
+Hogsthorpe;53.226;0.299;9
+Hope;53.350;-1.750;9
+East Hoathly;50.925;0.163;9
+Hockliffe;51.931;-0.587;8
+Horringer;52.224;0.673;8
+Holmesfield;53.295;-1.518;8
+Runcton Holme;52.655;0.389;7
+Hopton;52.373;0.927;7
+Hopwas;52.642;-1.742;6
+Holme;52.476;-0.245;6
+Hollesley;52.050;1.431;6
+Hose;52.857;-0.904;6
+Holmbury St Mary;51.187;-0.410;6
+Hoghton;53.735;-2.588;5
+Horton;51.558;-2.353;4
+Hollym;53.704;0.040;3
+Hotham;53.796;-0.643;2
+Holtby;53.979;-0.973;2
+Little Houghton;53.546;-1.360;0
+Houghton Regis;51.904;-0.521;0
+Horsley;54.983;-1.850;0
+Hope under Dinmore;52.183;-2.717;0
+Hook;53.721;-0.849;0
+Holwick;54.636;-2.144;0
+Holmpton;53.688;0.066;0
+#GB;Northern Ireland
+Holywood;54.639;-5.825;131
+#GB;Scotland
+Houston;55.869;-4.552;64
+Holytown;55.820;-3.973;51
+Hopeman;57.707;-3.434;17
+Howwood;55.811;-4.557;16
+Saint Margaret's Hope;58.825;-2.958;6
+#GB;Wales
+Holyhead;53.306;-4.632;114
+Holywell;53.275;-3.229;70
+Hope;53.117;-3.033;47
+Hook;51.765;-4.932;8
+Holt;53.067;-2.883;0
+#GT;Zacapa
+Río Hondo;15.045;-89.585;60
+#GY;Essequibo Islands-West Demerara
+Vreed-en-Hoop;6.811;-58.194;31
+#HK;
+Hong Kong Island;22.263;114.184;11955
+#HK;Kowloon City
+Ho Man Tin Estate;22.315;114.183;123
+#HK;Sham Shui Po District
+Hoi Lok Court;22.328;114.149;72
+Hoi Ying Estate;22.329;114.148;34
+Hoi Tat Estate;22.330;114.149;34
+#HK;Wong Tai Sin District
+Tsz Hong Estate;22.347;114.203;71
+#HK;Yau Tsim Mong District
+Hoi Fu Court;22.316;114.165;95
+#HN;Bay Islands
+Coxen Hole;16.316;-86.540;75
+#HR;Međimurje
+Hodošan;46.395;16.644;11
+#HR;Zagreb
+Horvati;45.700;15.817;15
+Horvati;45.718;15.820;14
+#HU;Baranya
+Hosszúhetény;46.164;18.351;33
+#HU;Bács-Kiskun
+Homokmégy;46.490;19.073;15
+#HU;Hajdú-Bihar
+Hosszúpályi;47.393;21.733;55
+Hortobágy;47.583;21.151;17
+#HU;Heves County
+Hort;47.691;19.789;38
+#HU;Szabolcs-Szatmár-Bereg
+Hodász;47.918;22.202;35
+#HU;Tolna County
+Hőgyész;46.497;18.418;30
+#ID;Central Papua
+Homeyo;-3.663;136.469;0
+#ID;East Nusa Tenggara
+Hombakaripit;-9.521;119.033;0
+Hohawungo;-9.532;119.024;0
+Hodi;-9.713;119.255;0
+Hokor;-8.735;122.244;0
+Hobonio;-8.787;121.126;0
+Hoi;-9.815;124.434;0
+Hoelea;-8.216;123.741;0
+Holoriang;-8.273;123.399;0
+Horowura;-8.316;123.220;0
+#IE;Leinster
+Howth;53.388;-6.065;83
+#IE;Munster
+Holycross;52.640;-7.863;7
+Hospital;52.473;-8.431;6
+#IL;
+Beit Horon;31.876;35.130;11
+#IL;Central District
+H̱ogla;32.388;34.928;9
+H̱ofit;32.386;34.874;8
+#IL;Northern District
+Hosha‘ya;32.759;35.294;21
+H̱osen;32.999;35.298;11
+Kfar H̱oshen;33.012;35.438;9
+#IN;Assam
+Howraghat;26.109;93.033;54
+#IN;Bihar
+Pataliputra Housing Colony;25.627;85.107;35
+#IN;Delhi
+Chandan Hola;28.469;77.183;68
+#IN;Gujarat
+Hoda;24.135;72.331;21
+#IN;Karnataka
+Hosakote;14.276;77.168;117
+Hosanagara;13.914;75.065;58
+Hosangadi;13.698;74.954;26
+#IR;East Azerbaijan
+Dīzaj Ḩoseyn Beyg;38.467;45.618;41
+Ḩoseynābād;37.072;46.150;23
+#IR;Hamadan Province
+Ḩoseynābād-e Latkā;35.023;48.585;8
+#IR;Hormozgan
+Hormoz;27.095;56.453;59
+Bandar-e Ḩoseynīyeh;26.654;54.365;8
+#IR;Isfahan
+Ḩoseynābād;33.778;51.499;17
+Ḩojjatābād;32.716;50.797;9
+#IR;Khuzestan
+Ḩorr;32.145;48.391;92
+Abū Ḩomeyz̧eh;31.529;48.220;55
+Ḩoseyn Mashlūsh;31.891;48.377;6
+#IR;Māzandarān
+Ḩowẕ Kotī;36.589;51.687;8
+#IR;North Khorasan
+Ḩoseynābād;37.402;57.827;29
+#IR;Razavi Khorasan
+Ḩoseynābād-e Qorqī;36.400;59.677;136
+Chehel Ḩojreh;36.414;59.512;44
+Ḩokmābād;36.631;57.601;38
+Sar Ḩowẕak;35.264;58.377;14
+#IR;Sistan and Baluchestan
+Ḩoseynābād;27.174;60.460;12
+#IR;Zanjan
+Qal‘eh-ye Ḩoseynīyeh;36.247;49.170;25
+#IS;East
+Höfn;64.254;-15.212;17
+#IT;Aosta Valley
+Hone;45.614;7.739;11
+#JE;St Clement
+Le Hocq;49.168;-2.062;0
+#JM;Portland Parish
+Hope Bay;18.199;-76.565;17
+#JP;Aichi
+Hongō;35.067;137.700;29
+#JP;Chiba
+Honchō;35.701;139.986;6447
+Hongō;35.418;140.353;138
+#JP;Fukui
+Hongō;35.482;135.619;79
+#JP;Hokkaido
+Honmachi;43.911;144.667;119
+Monbetsu-honchō;42.479;142.071;113
+Horomui;43.067;141.650;73
+Honchō;42.811;143.653;50
+Honchō;43.704;144.021;50
+Honchō;42.128;142.918;45
+Horonobe;45.017;141.851;24
+Hokuryū;43.783;141.917;20
+Horokanai;44.012;142.152;14
+#JP;Ishikawa
+Hōdatsushimizu;36.863;136.798;121
+#JP;Kagawa
+Horikoshi;34.458;134.301;139
+Honmura;34.461;133.997;31
+#JP;Saitama
+Furuya-hongō;35.905;139.540;24
+#JP;Tokushima
+Hōji;33.917;134.417;14
+#JP;Tokyo
+Horikiri;35.746;139.827;285
+Kichijōji-honchō;35.706;139.577;116
+Ichigaya-honmurachō;35.694;139.729;27
+#JP;Wakayama
+Hongū;33.833;135.767;38
+#KE;Marsabit County
+North Horr;3.322;37.070;52
+#KM;Mohéli
+Hoani;-12.251;43.675;11
+#KP;North Hamgyong
+Hoemul-li;41.434;129.670;117
+#KR;Jeollanam-do
+Hongnong;35.396;126.445;0
+#KR;North Chungcheong
+Hoenam;36.444;127.580;0
+#KY;
+Rock Hole;19.300;-81.378;68
+#LA;Bokeo
+Ban Houayxay;20.270;100.418;125
+Homyen;20.253;100.138;12
+#LA;Phôngsali
+Houay Nga Na Song;21.150;102.717;12
+#LA;Vientiane
+Muang Phôn-Hông;18.495;102.415;101
+#LA;Xiagnabouli
+Muang Hôngsa;19.703;101.340;60
+#LK;Western Province
+Horana South;6.716;80.063;90
+Horawala Junction;6.481;80.127;75
+#LU;Capellen
+Hobscheid;49.689;5.915;11
+Holzem;49.616;5.990;7
+#LU;Clervaux
+Hosingen;50.012;6.091;8
+#LU;Luxembourg
+Hollerich;49.603;6.114;78
+Howald;49.584;6.143;58
+Hostert;49.657;6.233;6
+#LU;Mersch
+Hollenfels;49.713;6.051;5
+#MM;Sagaing Region
+Homalin;24.867;94.909;15
+#MM;Shan State
+Hopang;23.425;98.752;7
+#MN;Arkhangai Province
+Horgo;48.160;99.876;0
+Hotont;47.363;102.468;0
+Höshööt;48.101;102.557;0
+#MN;Bayan-Ölgii Province
+Höshööt;48.948;89.144;0
+#MN;Bayankhongor
+Horiult;45.200;100.767;29
+Höviyn Am;47.231;98.571;0
+Höhbürd;46.286;100.448;0
+#MN;Central Aimak
+Höshigiyn-Ar;47.557;106.963;0
+#MN;Darhan Uul
+Hongor;49.230;105.897;59
+#MN;Dzabkhan
+Holboo;48.589;95.433;0
+Hödrögö;48.873;96.963;0
+#MN;East Gobi Aymag
+Hongor;45.800;111.200;18
+Hövsgöl;43.606;109.638;0
+#MN;Sühbaatar
+Hongor;45.135;113.684;0
+#MN;Uvs Province
+Höhtolgoy;49.280;90.910;0
+#MN;Övörhangay
+Hovd;44.667;102.383;0
+Hoolt;45.533;102.983;0
+#MX;Aguascalientes
+Norias del Paso Hondo;21.862;-102.207;25
+San Antonio de los Horcones;21.996;-102.328;13
+Cañada Honda;22.007;-102.197;5
+#MX;Baja California
+Cereso del Hongo;32.484;-116.251;43
+#MX;Campeche
+Hopelchén;19.747;-89.844;73
+Hool;19.514;-90.445;12
+#MX;Chiapas
+Paso Hondo;15.684;-92.019;37
+El Horizonte;16.881;-92.959;10
+Monte Horeb;17.344;-93.004;6
+Honduras de la Sierra;15.589;-92.476;5
+#MX;Chihuahua
+San Isidro (Los Hoyos);28.878;-106.234;10
+#MX;Coahuila
+Hormiguero;25.683;-103.342;21
+#MX;Durango
+San Francisco de Horizonte (Horizonte);25.937;-103.417;17
+#MX;Guanajuato
+Hoya de Cintora (La Hoya de Arriba);20.364;-101.208;10
+Monte de Hoyos;20.813;-101.661;8
+Pozo Hondo;21.406;-100.608;8
+Horta (San Antonio de Horta);20.627;-101.510;7
+San Rafael de Horta;20.626;-101.543;6
+San Francisco de Horta (El Alacrán);20.576;-101.554;6
+San Francisco de Horta (El Gato);20.622;-101.530;6
+#MX;Guerrero
+Horcasitas;16.889;-98.746;18
+Cumbre de Barranca Honda;16.732;-98.337;12
+Los Hoyos;17.684;-100.135;8
+#MX;Jalisco
+Hostotipaquillo;21.058;-104.050;38
+Matamoros los Hoyos;21.835;-102.023;6
+#MX;Michoacán
+Las Hoyas Altas;19.233;-101.421;6
+Los Hornos;19.094;-102.427;6
+San Nicolás Arroyo Hondo;18.535;-100.862;5
+#MX;Morelos
+Ex-Hacienda el Hospital;18.831;-98.997;21
+Barranca Honda;18.817;-99.107;9
+#MX;México
+Colonia Lázaro Cárdenas (Los Hornos);19.632;-99.153;33
+San Pedro de la Hortaliza (Ejido Almoloyán);19.388;-99.818;25
+San Miguel Hojas Anchas;19.294;-99.841;8
+Río Hondito;19.289;-99.438;7
+Hospital Propiedad (Dos Estrellas);19.423;-99.948;6
+Colonia los Hornos;19.808;-99.052;6
+Los Hornos;19.358;-98.859;5
+#MX;Nayarit
+Paso Hondo;22.396;-105.561;6
+#MX;Nuevo León
+Paso Hondo;25.282;-99.968;8
+#MX;Oaxaca
+San Cristóbal Honduras;16.325;-97.041;11
+San Sebastián Río Hondo;16.184;-96.465;10
+San Mateo Río Hondo;16.145;-96.446;8
+Los Horcones;15.836;-96.577;7
+#MX;Puebla
+Honey;20.239;-98.212;11
+#MX;Querétaro
+Horno de Cal;20.901;-99.920;6
+#MX;Quintana Roo
+Isla Holbox;21.523;-87.378;15
+#MX;Sinaloa
+Estación Hoyancos (Estación el Fuerte);26.367;-108.594;6
+#MX;Sonora
+Los Hoyos;30.124;-109.782;11
+San Miguel de Horcasitas;29.487;-110.725;5
+#MX;Tabasco
+Arroyo Hondo Abejonal;17.977;-93.410;16
+#MX;Veracruz
+Arroyo Hondo;20.023;-96.875;22
+La Horqueta (Poblado Doce);17.210;-94.202;15
+Hornitos;19.461;-96.421;12
+Horcones;21.070;-97.745;8
+El Hoxton;21.716;-98.511;8
+Potrero Horcón;21.606;-98.289;7
+#MX;Yucatán
+Homun;20.739;-89.285;61
+Hoctun;20.865;-89.201;47
+Hocaba;20.816;-89.246;41
+Cuch Holoch;20.436;-90.098;20
+Holcá;20.757;-88.928;20
+Holactun;20.877;-89.329;6
+Holcá;21.091;-88.269;6
+#MX;Zacatecas
+El Saucito (El Horno);22.731;-102.095;32
+Manantial de la Honda (Carboneras);24.117;-103.577;5
+#MZ;Inhambane Province
+Homoíne;-23.884;35.151;84
+#NA;Hardap Region
+Hoachanas;-23.921;18.053;30
+#NC;North Province
+Houaïlou;-21.283;165.617;46
+#NG;Adamawa
+Holma;9.899;13.055;92
+Hong;10.233;12.928;0
+#NL;Drenthe
+Hollandscheveld;52.706;6.539;46
+Hooghalen;52.921;6.539;8
+#NL;Friesland
+Holwert;53.368;5.901;16
+Hollum;53.439;5.638;13
+Hoek;53.205;5.802;11
+Houtigehage;53.152;6.145;9
+Hoornsterzwaag;52.999;6.173;8
+Hommerts;52.980;5.650;6
+#NL;Gelderland
+Hoevelaken;52.175;5.458;98
+Hoogkamp;51.996;5.880;19
+Horssen;51.856;5.610;11
+Hoge Enk;52.430;5.842;9
+Hommelbrink;52.239;5.964;8
+De Horst;51.774;5.968;8
+Hoenderloo;52.117;5.879;7
+#NL;Groningen
+Hoogkerk;53.211;6.501;114
+Holwierde;53.358;6.874;10
+#NL;Limburg
+Horst;51.454;6.051;134
+Hout-Blerick;51.358;6.131;29
+Holz;50.864;6.074;24
+Hopel;50.892;6.050;22
+Houthem;50.873;5.793;15
+Holtum;51.047;5.822;12
+Hommert;50.936;5.915;9
+#NL;North Brabant
+Hoge Vucht;51.608;4.792;160
+Hoogerheide;51.424;4.325;58
+Hoeven;51.579;4.583;49
+'t Hofke;51.449;5.519;35
+Hoeven;51.672;5.634;20
+Hoogeloon;51.398;5.268;18
+Hooge Mierde;51.388;5.129;13
+Hooge Zwaluwe;51.688;4.744;13
+Zevenbergschen Hoek;51.672;4.679;12
+Hoogbraak;51.448;4.919;10
+Den Hout;51.657;4.812;10
+Biest-Houtakker;51.507;5.158;8
+#NL;North Holland
+Hoogkarspel;52.695;5.181;87
+Hoogwoud;52.716;4.939;37
+Egmond aan den Hoef;52.623;4.653;34
+Hofgeest;52.443;4.658;14
+Den Hoorn;53.025;4.751;9
+Horstermeer;52.250;5.078;8
+#NL;Overijssel
+De Hoven;52.249;6.144;24
+#NL;South Holland
+Hoek van Holland;51.977;4.133;94
+Honselersdijk;52.007;4.224;74
+Noord-Hofland;52.141;4.459;54
+Hoge Mors;52.156;4.460;50
+Hoogmade;52.169;4.582;15
+Hoogblokland;51.875;4.976;11
+#NL;Utrecht
+Hoogland;52.182;5.374;106
+Houten;52.028;5.168;13
+Hollandsche Rading;52.175;5.178;13
+#NL;Zeeland
+Hoofdplaat;51.369;3.663;5
+#NO;Agder
+Homborsund;58.268;8.511;7
+Hovden;59.560;7.357;4
+#NO;Buskerud
+Hønefoss;60.168;10.256;137
+Hokksund;59.771;9.910;0
+Hol;60.615;8.294;0
+#NO;Finnmark
+Honningsvåg;70.982;25.970;25
+#NO;Innlandet
+Hov;60.699;10.352;21
+Hof;60.553;12.022;8
+#NO;Møre og Romsdal
+Hopen;63.465;8.014;0
+Hornindal;61.969;6.524;0
+#NO;Rogaland
+Hommersåk;58.926;5.851;57
+#NO;Trøndelag
+Hommelvik;63.411;10.794;54
+Hovin;63.106;10.224;6
+Høylandet;64.629;12.302;0
+#NO;Vestfold
+Holmestrand;59.488;10.318;61
+#NO;Vestland
+Høyanger;61.223;6.085;21
+Holme;59.651;5.161;6
+#NZ;Auckland
+Homai;-37.017;174.883;144
+Howick;-36.894;174.932;126
+#NZ;Canterbury
+Hoon Hay;-43.564;172.608;95
+Hornby;-43.550;172.533;88
+#NZ;Manawatu-Wanganui
+Hokowhitu;-40.363;175.634;117
+#NZ;Tasman District
+Hope;-41.367;173.150;10
+#NZ;Wellington Region
+Homedale;-41.268;174.950;63
+Houghton Bay;-41.341;174.785;18
+Te Horo;-40.800;175.100;7
+#NZ;West Coast
+Hokitika;-42.717;170.967;34
+#PA;Chiriquí Province
+Horconcitos;8.315;-82.153;9
+#PA;Darién
+Quebrada Honda;8.636;-78.112;5
+#PA;Herrera Province
+Rincón Hondo;7.842;-80.603;4
+#PA;Los Santos Province
+Bahía Honda;7.709;-80.451;1
+Río Hondo;7.714;-80.357;1
+#PA;Panamá
+Howard;8.939;-79.591;12
+#PE;Amazonas
+Nuevo Horizonte;-5.836;-78.526;6
+#PE;Arequipa
+Horacio Zeballos Gamez;-16.492;-71.507;84
+#PE;Cuzco Department
+Quebrada Honda;-12.682;-72.278;0
+#PE;Huánuco Department
+Honoria;-8.769;-74.709;8
+#PE;La Libertad
+El Hornito;-7.419;-79.547;6
+#PE;Lima region
+Hongos;-12.811;-75.765;4
+#PE;Piura
+La Horca;-4.779;-80.593;8
+#PE;San Martín Department
+Bello Horizonte;-6.529;-76.301;6
+#PH;Bicol Region
+Hobo;13.510;123.179;34
+#PH;Calabarzon
+Pamayanang University of Philippines Employment Housing Cooperative Subdivision;14.346;120.976;72
+Hondagua;13.945;122.242;46
+#PH;National Capital Region
+Banco Filipino Homes;14.434;121.022;928
+#PK;Sindh
+Karachi University Employees Co-operative Housing Society;24.963;67.119;410
+Pakistan Employees Cooperative Housing Society;24.874;67.064;195
+#PL;Lublin
+Horodło;50.895;24.037;11
+#PL;Mazovia
+Hornówek;52.286;20.808;11
+#PL;Subcarpathia
+Horyniec-Zdrój;50.192;23.363;27
+#PR;Arecibo
+Sabana Hoyos;18.434;-66.614;18
+#PR;Hormigueros
+Hormigueros;18.140;-67.127;119
+#PS;West Bank
+Mevo H̱oron;31.849;35.036;27
+#PT;Azores
+Horta;38.537;-28.626;66
+#PT;Coimbra
+Oliveira do Hospital;40.362;-7.860;47
+#PY;Concepción
+Horqueta;-23.343;-57.052;105
+#PY;Itapúa
+Hohenau;-27.073;-55.642;53
+#RO;Alba County
+Hopârta;46.321;23.872;4
+Horea;46.502;22.950;3
+#RO;Arad County
+Horia;46.208;21.463;22
+#RO;Bacău County
+Horgeşti;46.433;27.067;47
+Holt;46.579;26.975;12
+#RO;Bihor County
+Holod;46.783;22.133;35
+Hotar;47.020;22.285;11
+Homorog;46.831;21.746;8
+Hodoș;47.225;21.985;7
+#RO;Botoșani County
+Hilişeu-Horia;48.033;26.250;37
+Horodiștea;48.238;26.721;10
+Horia;48.122;26.975;6
+#RO;Brașov County
+Hoghiz;45.983;25.300;49
+Homorod;46.050;25.267;23
+Holbav;45.659;25.387;15
+#RO;Buzău County
+Homești;45.398;26.959;9
+#RO;Cluj County
+Hodișu;46.909;22.913;6
+#RO;Constanța County
+Horia;44.633;28.117;12
+#RO;Giurgiu County
+Hotarele;44.172;26.370;88
+Hobaia;44.390;25.776;10
+Hodivoaia;43.903;25.794;5
+#RO;Gorj County
+Hotăroasa;44.823;23.283;6
+Horăști;44.786;23.014;6
+#RO;Harghita County
+Hodoșa;46.866;25.446;16
+#RO;Hunedoara County
+Hondol;45.987;22.986;6
+#RO;Ialomița County
+Horia;44.537;26.803;8
+#RO;Iași County
+Holboca;47.150;27.700;120
+Horleşti;47.117;27.367;31
+Hodora;47.337;27.020;14
+Hoisești;47.196;27.326;9
+Horpaz;47.108;27.548;7
+Horodiștea;47.353;26.910;5
+#RO;Mureș County
+Hodac;46.780;24.937;49
+Hodoşa;46.633;24.817;14
+#RO;Neamț County
+Horia;46.907;26.919;33
+Hociungi;46.813;26.776;12
+Hoisești;46.878;26.663;10
+#RO;Olt
+Hotărani;44.165;24.409;10
+Hotaru;43.754;24.251;8
+Horezu;44.470;23.960;6
+#RO;Prahova
+Homorâciu;45.269;26.016;20
+#RO;Satu Mare County
+Hodod;47.400;23.033;31
+Homorodu de Jos;47.666;23.083;20
+Giurtelecu Hododului;47.417;23.093;9
+Nadișu Hododului;47.400;22.999;8
+#RO;Sibiu County
+Hoghilag;46.233;24.617;21
+Hosman;45.833;24.430;7
+#RO;Suceava
+Horodnic de Sus;47.840;25.824;51
+Horodniceni;47.533;26.167;37
+Horodnic de Jos;47.865;25.819;20
+Holda;47.262;25.679;9
+Holdița;47.255;25.699;5
+#RO;Sălaj County
+Horoatu Crasnei;47.133;22.883;28
+#RO;Timiș County
+Hodoni;45.906;21.089;11
+#RO;Tulcea County
+Horia;45.017;28.450;16
+#RO;Vaslui County
+Hoceni;46.539;28.007;32
+#RO;Vrancea
+Homocea;46.133;27.233;99
+#RO;Vâlcea County
+Horezu;45.150;24.017;67
+#SE;Blekinge
+Bräkne-Hoby;56.233;15.117;17
+Hörvik;56.042;14.762;8
+#SE;Dalarna
+Horndal;60.300;16.417;11
+#SE;Gävleborg
+Hofors;60.546;16.287;61
+#SE;Halland
+Holm;56.739;12.855;8
+#SE;Jämtland
+Hoting;64.114;16.206;6
+Hoverberg;62.814;14.447;2
+#SE;Jönköping
+Hovslätt;57.730;14.119;30
+Holsbybrunn;57.433;15.200;8
+Hok;57.515;14.277;7
+#SE;Kalmar
+Högsby;57.166;16.026;19
+#SE;Kronoberg
+Hovmantorp;56.787;15.140;31
+#SE;Norrbotten
+Hortlax;65.282;21.405;11
+#SE;Skåne
+Höllviken;55.410;12.956;149
+Höganäs;56.200;12.558;148
+Höör;55.934;13.539;122
+Hörby;55.852;13.661;75
+Hofterup;55.805;12.980;38
+Hököpinge;55.494;13.008;12
+#SE;Stockholm
+Hölö;59.017;17.533;15
+Hölö;59.283;18.667;12
+#SE;Södermanland
+Högsjö;59.027;15.669;7
+#SE;Värmland
+Högsäter;59.900;11.983;7
+#SE;Västerbotten
+Holmsund;63.706;20.364;60
+Hörnefors;63.623;19.909;25
+#SE;Västernorrland
+Högsjö;62.522;17.091;8
+#SE;Västmanland
+Hökåsen;59.667;16.583;30
+Horn;59.500;16.283;5
+#SE;Västra Götaland
+Hönö;57.690;11.650;53
+Stora Höga;58.017;11.833;28
+Höviksnäs;58.033;11.767;18
+Hova;58.854;14.219;13
+Horred;57.355;12.478;12
+Hökerum;57.841;13.284;6
+#SE;Örebro
+Hovsta;59.350;15.217;28
+#SE;Östergötland
+Horn;57.900;15.833;5
+#SG;
+Hougang New Town;1.357;103.891;2276
+Clementi Housing Estate;1.316;103.765;924
+Hong Kah;1.359;103.723;262
+Holland Drive;1.310;103.793;120
+Holland Village;1.312;103.793;108
+#SH;Saint Helena
+Half Tree Hollow;-15.937;-5.720;10
+#SI;Logatec
+Hotedršica;45.930;14.142;6
+#SI;Municipality of Domžale
+Homec;46.183;14.600;8
+#SI;Municipality of Hodoš
+Hodoš;46.822;16.326;2
+#SI;Municipality of Horjul
+Horjul;46.023;14.297;13
+#SI;Municipality of Hoče–Slivnica
+Spodnje Hoče;46.500;15.649;26
+Hotinja Vas;46.467;15.667;13
+Zgornje Hoče;46.492;15.623;7
+#SI;Municipality of Lendava
+Hotiza;46.549;16.360;8
+#SI;Municipality of Šenčur
+Hotemaže;46.281;14.421;5
+#SK;Banská Bystrica Region
+Horná Mičiná;48.699;19.214;6
+Staré Hory;48.839;19.115;6
+#SK;Košice Region
+Družstevná pri Hornáde;48.792;21.241;29
+Gemerská Hôrka;48.535;20.378;13
+Chrasť nad Hornádom;48.927;20.695;9
+#SK;Nitra Region
+Horná Kráľová;48.245;17.913;19
+Hostie;48.453;18.438;12
+Horné Lefantovce;48.424;18.144;9
+Hosťovce;48.418;18.358;8
+#SK;Trenčín Region
+Horná Poruba;48.941;18.305;34
+Horná Súča;48.973;17.977;33
+Horné Srnie;48.992;18.100;26
+Horovce;49.047;18.258;9
+Horný Lieskov;49.065;18.436;5
+#SK;Trnava Region
+Holíč;48.811;17.162;110
+Horné Saliby;48.123;17.759;33
+Holice;47.993;17.482;22
+Horná Potôň;48.039;17.490;21
+Horné Orešany;48.467;17.441;19
+Horný Bar;47.948;17.463;13
+Horné Dubové;48.519;17.564;8
+#SK;Žilina Region
+Horný Vadičov;49.275;18.894;17
+#SN;Kaffrine
+Malèm Hodar;14.089;-15.292;79
+#SO;Mudug
+Hobyo;5.351;48.527;126
+#TH;Buriram
+Nong Hong;14.848;102.684;0
+#TH;Chiang Mai
+Hot;18.193;98.610;0
+#TH;Lamphun
+Ban Hong;18.331;98.819;0
+#TH;Mae Hong Son
+Mae Hong Son;19.300;97.969;91
+#TM;Balkan
+Hojagala;38.711;56.340;19
+Hojagala;38.252;56.810;7
+#TM;Lebap
+Hojambaz;38.116;65.003;135
+Hojeýpil;37.947;66.643;10
+#TO;Tongatapu
+Houma;-21.170;-175.302;19
+Hōfoa;-21.131;-175.227;14
+Holonga;-21.193;-175.143;5
+#TR;Afyonkarahisar Province
+Hocalar;38.578;29.968;26
+#TR;Aydın
+Horsunlu;37.914;28.592;22
+#TR;Denizli
+Honaz;37.757;29.270;80
+#TR;Iğdır
+Hoşhaber;39.909;43.966;27
+Hoca İbrahim Güneş Mahallesi;39.910;43.981;10
+#TR;Konya
+Hotamış;37.640;33.319;0
+#TR;Tunceli
+Hozat;39.100;39.208;81
+#UA;Cherkasy
+Horodyshche;49.291;31.440;136
+#UA;Chernihiv Oblast
+Horodnia;51.891;31.596;115
+Honcharivske;51.299;30.920;33
+Vokzal-Horodnia;51.905;31.642;7
+#UA;Chernivtsi
+Horbova;48.200;26.167;30
+Horishni Sherivtsi;48.398;25.948;28
+Hodynivka;48.183;26.133;13
+Hodyliv;48.246;25.926;13
+Horoshivtsi;48.478;25.980;11
+Horbivtsi;47.994;26.098;8
+#UA;Donetsk
+Holmivskyi;48.404;38.082;68
+Horbachevo-Mykhailivka;47.852;38.010;8
+Vesela Hora;48.621;37.119;7
+Krasna Hora;48.663;38.022;6
+Hostre;47.992;37.403;6
+Horodeshchyne;48.699;37.469;5
+#UA;Ivano-Frankivsk
+Horodenka;48.669;25.503;95
+Hody-Dobrovidka;48.603;25.077;10
+#UA;Kharkiv
+Kholodna Hora;50.004;36.176;446
+Hoptivka;50.284;36.268;10
+Horodnye;50.114;35.237;10
+Hontiv Yar;49.818;35.578;5
+#UA;Kherson
+Hola Prystan;46.530;32.524;135
+Hornostayivka;47.012;33.730;65
+#UA;Kirovohrad
+Holovanivsk;48.387;30.459;59
+Holovkivka;48.576;33.071;22
+Holovanivsk;48.361;30.395;8
+#UA;Kyiv City
+Holosiyiv;50.344;30.552;622
+Vitryani Hory;50.511;30.437;182
+Chorna Hora;50.411;30.545;13
+Batyieva Hora;50.431;30.498;8
+Bahrynova Hora;50.386;30.537;6
+#UA;Kyiv Oblast
+Horenka;50.557;30.332;54
+Hoholiv;50.519;31.022;44
+Hora;50.371;30.860;35
+Hornostaypil;51.069;30.251;10
+#UA;Luhansk
+Horodyshche;48.322;38.639;24
+Horodyshche;49.055;39.649;18
+Holubivka;48.388;38.524;16
+Vesela Hora;48.710;39.255;12
+#UA;Lviv
+Hostyntseve;49.798;23.199;11
+Hodovytsya;49.767;23.917;9
+Horbachi;49.594;23.908;8
+#UA;Mykolaiv
+Lysa Hora;48.171;31.110;45
+Horokhivske;46.957;32.704;10
+Hoyday;47.979;30.451;6
+#UA;Odesa
+Horodnye;45.892;28.849;51
+Holma;47.929;29.849;16
+Holytsya;45.749;28.986;15
+Honorata;47.817;29.434;7
+#UA;Poltava
+Hozhuly;49.609;34.452;40
+Hoholeve;49.921;33.822;25
+Holovach;49.469;34.597;8
+Horoshyne;49.656;32.753;8
+Horbanivka;49.554;34.489;8
+Hora;49.540;34.572;8
+Holoborodka;50.254;32.576;7
+Holoborodkivske;49.489;35.095;7
+Horby;49.434;33.061;6
+Horyslavtsi;49.201;33.335;6
+Hoholeve;49.818;34.177;5
+#UA;Rivne Oblast
+Hoshcha;50.602;26.681;51
+Horodyshche;50.640;26.366;38
+Horodok;50.688;26.171;27
+Holovyn;50.894;26.291;0
+#UA;Sevastopol City
+Mekenziyevi Hory;44.653;33.591;55
+Sakharna Holovka;44.584;33.644;41
+Honcharne;44.466;33.700;6
+#UA;Ternopil
+Horoshova;48.546;26.104;19
+#UA;Vinnytsia
+Horodkivka;48.379;28.693;51
+#UA;Volyn
+Horokhiv;50.502;24.757;84
+Holoby;51.088;25.009;42
+Holovne;51.337;24.079;32
+Horodok;51.371;25.474;11
+Horodyshche;50.582;25.082;0
+#UA;Zakarpattia
+Horonda;48.381;22.565;45
+Horinchovo;48.270;23.434;30
+Holubyne;48.569;22.972;28
+Horb;48.445;23.697;14
+Holiatyn;48.640;23.427;13
+Horonhlab;48.311;22.362;8
+Horbok;48.309;22.875;8
+Horbky;48.152;23.185;6
+#UA;Zhytomyr Oblast
+Horodnytsia;50.807;27.314;52
+Horodok;50.595;29.461;28
+Horshchyk;50.900;28.303;24
+Holovyne;50.471;28.825;18
+#US;Alabama
+Horton;34.201;-86.297;44
+Hokes Bluff;33.998;-85.866;43
+Holtville;32.636;-86.327;41
+Holt;33.234;-87.484;36
+New Hope;34.537;-86.394;28
+Good Hope;34.116;-86.864;23
+Hollywood;34.724;-85.972;10
+Hollywood;33.473;-86.783;9
+Holly Pond;34.174;-86.616;8
+Hobson City;33.621;-85.844;8
+Hollis Crossroads;33.524;-85.637;6
+Hollins;33.118;-86.144;5
+#US;Alaska
+Homer;59.642;-151.549;55
+Houston;61.630;-149.818;22
+Hooper Bay;61.531;-166.097;12
+Hoonah;58.110;-135.444;8
+Point Hope;68.349;-166.735;7
+South Van Horn;64.810;-147.788;6
+#US;Arizona
+Holbrook;34.902;-110.158;50
+Houck;35.283;-109.207;10
+Hotevilla-Bacavi;35.928;-110.673;10
+Hondah;34.094;-109.934;8
+#US;Arkansas
+Hot Springs Village;34.672;-92.999;128
+Mountain Home;36.335;-92.385;123
+Hope;33.667;-93.592;99
+Hoxie;36.050;-90.975;27
+Holiday Island;36.485;-93.732;24
+Horseshoe Bend;36.229;-91.764;21
+Horatio;33.938;-94.357;11
+Sweet Home;34.686;-92.242;8
+Holland;35.171;-92.274;5
+Holly Grove;34.596;-91.200;5
+#US;California
+Hollywood;34.098;-118.327;1677
+North Hollywood;34.172;-118.379;646
+West Hollywood;34.090;-118.362;362
+Home Gardens;33.878;-117.521;116
+Tamalpais-Homestead Valley;37.878;-122.536;107
+Mountain House;37.783;-121.543;97
+Good Hope;33.765;-117.267;92
+Holtville;32.811;-115.380;64
+Homeland;33.743;-117.109;60
+Sleepy Hollow;38.010;-122.584;24
+Home Garden;36.303;-119.636;18
+La Honda;37.319;-122.274;9
+Hopland;38.973;-123.116;8
+#US;Colorado
+Holly Hills;39.668;-104.918;25
+Holyoke;40.584;-102.302;23
+Hotchkiss;38.800;-107.719;9
+Holly;38.052;-102.123;8
+Howard;38.449;-105.835;7
+Hot Sulphur Springs;40.073;-106.103;7
+#US;Delaware
+Hockessin;39.788;-75.697;135
+Dover Base Housing;39.118;-75.484;34
+#US;Florida
+West Hollywood;26.021;-80.184;608
+Horizon West;28.434;-81.623;140
+Homosassa Springs;28.804;-82.576;138
+Holly Hill;29.244;-81.038;119
+Hobe Sound;27.059;-80.136;115
+Holmes Beach;27.495;-82.711;42
+Holden Heights;28.497;-81.388;37
+Homosassa;28.781;-82.615;26
+Holley;30.447;-86.907;16
+Plantation Mobile Home Park;26.703;-80.132;13
+Howey-in-the-Hills;28.717;-81.773;11
+Homestead Base;25.494;-80.391;10
+Hosford;30.387;-84.799;6
+#US;Georgia
+Holly Springs;34.174;-84.501;107
+Hogansville;33.173;-84.915;31
+Homerville;31.037;-82.747;25
+Isle of Hope;31.982;-81.061;24
+Hoschton;34.096;-83.761;14
+Homer;34.334;-83.499;11
+Homeland;30.856;-82.023;9
+Hoboken;31.181;-82.135;5
+#US;Hawaii
+Hōlualoa;19.620;-155.948;85
+Napili-Honokowai;20.975;-156.678;73
+ʻEwa Villages-Honouliuli;21.345;-158.051;67
+Wailua Homesteads;22.072;-159.377;52
+Ko ʻOlina-Honokai Hale;21.337;-158.117;29
+Honaunau-Napoopoo;19.456;-155.865;26
+Honalo;19.546;-155.932;24
+Barbers Point Housing;21.321;-158.081;24
+Honoka‘a;20.079;-155.467;23
+Manana Housing;21.402;-157.981;17
+Mayor Wright Housing;21.320;-157.864;15
+Ho‘olehua;21.168;-157.070;14
+Honomu;19.873;-155.111;5
+#US;Idaho
+Mountain Home;43.133;-115.691;137
+Homedale;43.618;-116.934;26
+Horseshoe Bend;43.915;-116.198;7
+#US;Illinois
+Hoopeston;40.467;-87.668;52
+Lake Holiday;41.613;-88.672;48
+Hometown;41.734;-87.731;43
+Sleepy Hollow;42.094;-88.303;33
+Holiday Shores;38.922;-89.941;29
+Parkway Garden Homes;41.778;-87.617;20
+Hodgkins;41.769;-87.858;19
+Homer;40.035;-87.958;12
+Hopedale;40.421;-89.415;8
+Hopkins Park;41.063;-87.625;6
+Holiday Hills;42.290;-88.225;6
+Hoyleton;38.442;-89.274;5
+#US;Indiana
+Hope;39.304;-85.771;22
+Lake Holiday;39.967;-86.967;9
+Hoagland;40.948;-84.992;8
+Howe;41.721;-85.421;8
+Homecroft;39.670;-86.131;7
+Holland;38.246;-87.036;6
+#US;Iowa
+Holstein;42.489;-95.545;14
+Hospers;43.072;-95.904;7
+Van Horne;42.009;-92.091;7
+Elk Horn;41.592;-95.060;6
+Hopkinton;42.344;-91.248;6
+#US;Kansas
+Holton;39.465;-95.736;33
+Hoisington;38.518;-98.778;26
+Holcomb;37.986;-100.989;22
+Horton;39.661;-95.526;17
+Hoxie;39.358;-100.442;12
+Mount Hope;37.869;-97.665;8
+Hoyt;39.248;-95.706;7
+Howard;37.470;-96.264;6
+#US;Kentucky
+Hodgenville;37.574;-85.740;33
+Horse Cave;37.179;-85.907;23
+Hollow Creek;38.153;-85.624;8
+Sandy Hook;38.086;-83.126;6
+Hollyvilla;38.094;-85.746;6
+Houston Acres;38.214;-85.614;5
+#US;Louisiana
+Grand Bayou Mobile Home Park;29.908;-90.777;142
+Homer;32.792;-93.055;30
+#US;Maine
+Houlton;46.126;-67.840;50
+Hollis Center;43.605;-70.593;46
+Holden;44.753;-68.679;29
+Hope;44.265;-69.159;14
+Hodgdon;46.054;-67.867;13
+Howland;45.239;-68.664;11
+#US;Maryland
+Coldstream Homestead Montebello;39.323;-76.595;56
+Howard Park;39.331;-76.695;51
+Homeland;39.358;-76.624;32
+Hollins Market;39.287;-76.633;17
+Mount Holly;39.312;-76.679;13
+Rosemont Homeowners/Tenants;39.294;-76.658;13
+Hoes Heights;39.340;-76.637;9
+Perkins Homes;39.288;-76.597;9
+Johns Hopkins Homewood;39.329;-76.621;7
+#US;Massachusetts
+Holliston;42.200;-71.424;140
+Holbrook;42.155;-71.009;108
+Hopedale;42.131;-71.541;38
+Hopkinton;42.229;-71.523;26
+Holland;42.064;-72.157;15
+Housatonic;42.254;-73.366;11
+Woods Hole;41.527;-70.673;8
+#US;Michigan
+Howell;42.607;-83.929;95
+Houghton;47.122;-88.569;80
+Holly;42.792;-83.628;62
+Houghton Lake;44.315;-84.765;34
+Howard City;43.396;-85.468;18
+Homer;42.146;-84.809;16
+Hopkins;42.624;-85.760;6
+Horton Bay;45.284;-85.079;5
+#US;Minnesota
+Howard Lake;45.061;-94.073;20
+Hoyt Lakes;47.520;-92.139;20
+Houston;43.763;-91.568;10
+Holdingford;45.731;-94.470;7
+Hoffman;45.829;-95.792;7
+Hokah;43.759;-91.347;6
+#US;Mississippi
+Holly Springs;31.316;-89.978;79
+Holly Springs;34.768;-89.449;76
+Houston;33.898;-88.999;35
+New Hope;33.468;-88.327;32
+Hollandale;33.169;-90.854;25
+Holcomb;33.761;-89.976;6
+Houlka;34.038;-89.022;6
+#US;Missouri
+Hollister;36.621;-93.215;45
+Holts Summit;38.640;-92.122;36
+Holden;38.714;-93.991;23
+Houston;37.326;-91.956;21
+Horine;38.267;-90.425;8
+Hornersville;36.042;-90.114;6
+Pleasant Hope;37.463;-93.273;6
+Holcomb;36.399;-90.024;6
+#US;Montana
+Orchard Homes;46.863;-114.048;52
+Hungry Horse;48.386;-114.061;8
+Hot Springs;47.609;-114.669;5
+#US;Nebraska
+Holdrege;40.440;-99.370;56
+Hooper;41.611;-96.548;8
+Howells;41.725;-97.003;6
+Homer;42.322;-96.489;5
+#US;New Hampshire
+Hollis;42.743;-71.592;77
+Hopkinton;43.191;-71.675;57
+South Hooksett;43.026;-71.435;54
+Hooksett;43.097;-71.465;41
+Holderness;43.732;-71.588;21
+#US;New Jersey
+Hopatcong;40.933;-74.659;145
+Holiday City-Berkeley;39.964;-74.278;128
+Mount Holly;39.993;-74.788;108
+White Horse;40.191;-74.702;95
+Lake Hopatcong;40.948;-74.617;91
+Cape May Court House;39.083;-74.824;53
+Ho-Ho-Kus;40.996;-74.101;42
+Holiday City South;39.953;-74.238;37
+Holiday Heights;39.946;-74.254;21
+Hopewell;40.389;-74.762;19
+#US;New Mexico
+Holloman Air Force Base;32.848;-106.100;31
+#US;New York
+Howard Beach;40.658;-73.836;261
+Hollis;40.713;-73.767;203
+Sleepy Hollow;41.086;-73.858;102
+Hornell;42.328;-77.661;83
+Horseheads;42.167;-76.821;66
+Hoosick Falls;42.901;-73.352;34
+Homer;42.637;-76.179;32
+Horseheads North;42.193;-76.808;28
+Honeoye Falls;42.952;-77.590;27
+Laurel Hollow;40.857;-73.470;20
+Red Hook;41.995;-73.875;20
+Holley;43.226;-78.027;17
+Houghton;42.423;-78.157;17
+Baiting Hollow;40.956;-72.744;16
+Holcomb;42.902;-77.420;14
+Holland;42.641;-78.542;12
+North Hornell;42.346;-77.661;7
+Honeoye;42.790;-77.517;6
+Forest Home;42.454;-76.468;6
+#US;North Carolina
+Mount Holly;35.298;-81.016;142
+Mountain Home;35.370;-82.493;36
+Horse Shoe;35.343;-82.557;24
+Holly Ridge;34.495;-77.555;21
+Spring Hope;35.945;-78.112;13
+Hoopers Creek;35.439;-82.467;11
+Hollister;36.256;-77.936;7
+Holden Beach;33.914;-78.304;6
+Hoffman;35.032;-79.548;6
+Hot Springs;35.893;-82.831;6
+#US;North Dakota
+Horace;46.759;-96.904;25
+#US;Ohio
+Washington Court House;39.536;-83.439;140
+Howland Center;41.251;-80.745;64
+Holland;41.622;-83.712;17
+Holiday Valley;39.856;-83.969;15
+Holgate;41.249;-84.133;11
+Hopedale;40.325;-80.901;9
+New Holland;39.554;-83.257;8
+Highland Holiday;39.198;-83.469;6
+Hooven;39.178;-84.759;5
+#US;Oklahoma
+Holdenville;35.080;-96.399;58
+Hobart;35.029;-99.093;36
+Hominy;36.414;-96.395;35
+Hooker;36.860;-101.213;20
+Hollis;34.688;-99.912;20
+Howe;34.951;-94.637;8
+#US;Oregon
+Sweet Home;44.398;-122.736;93
+Hood River;45.705;-121.521;76
+Garden Home-Whitford;45.464;-122.759;67
+Mount Hood Village;45.355;-121.981;49
+New Hope;42.362;-123.368;15
+#US;Pennsylvania
+Holmesburg;40.041;-75.028;280
+Horsham;40.178;-75.129;148
+Homeacre-Lyndora;40.872;-79.921;69
+Hollidaysburg;40.427;-78.389;58
+New Holland;40.102;-76.085;54
+Honesdale;41.577;-75.259;42
+Spring House;40.185;-75.228;38
+Hokendauqua;40.662;-75.491;34
+Homestead;40.406;-79.912;31
+Halfway House;40.282;-75.643;29
+New Hope;40.364;-74.951;25
+Marcus Hook;39.819;-75.419;24
+Hopwood;39.877;-79.702;21
+Mount Holly Springs;40.118;-77.190;20
+West Homestead;40.394;-79.912;19
+Houserville;40.824;-77.829;18
+Honey Brook;40.094;-75.911;18
+Homer City;40.543;-79.162;17
+Hometown;40.824;-75.980;13
+Houston;40.246;-80.211;13
+Houtzdale;40.825;-78.351;8
+Hostetter;40.266;-79.398;7
+Hopeland;40.234;-76.262;7
+Howard;41.014;-77.658;7
+Hooversville;40.147;-78.912;6
+#US;Rhode Island
+Hopkinton;41.461;-71.778;83
+Hope Valley;41.508;-71.716;16
+#US;South Carolina
+Homeland Park;34.471;-82.671;63
+Hollywood;32.734;-80.242;50
+Honea Path;34.447;-82.392;37
+India Hook;35.007;-81.022;33
+Hopkins;33.904;-80.877;29
+Holly Hill;33.323;-80.414;12
+#US;South Dakota
+Hot Springs;43.432;-103.474;35
+Howard;44.011;-97.527;8
+Manderson-White Horse Creek;43.235;-102.491;6
+#US;Tennessee
+White House;36.470;-86.651;112
+Hohenwald;35.548;-87.552;37
+Hopewell;35.235;-84.888;19
+New Hope;35.005;-85.658;11
+Hollow Rock;36.038;-88.274;7
+#US;Texas
+La Homa;26.250;-98.364;120
+Hondo;29.347;-99.141;91
+Homestead Meadows South;31.811;-106.164;72
+Hornsby Bend;30.247;-97.583;68
+Homestead Meadows North;31.850;-106.173;51
+Shady Hollow;30.165;-97.862;50
+Horseshoe Bay;30.544;-98.374;36
+Hollywood Park;29.601;-98.487;33
+Howe;33.509;-96.612;28
+Holly Lake Ranch;32.713;-95.198;28
+Hooks;33.466;-94.289;27
+Rio Hondo;26.235;-97.582;24
+Van Horn;31.040;-104.831;19
+Holliday;33.816;-98.695;17
+Honey Grove;33.583;-95.910;17
+Holiday Lakes;29.210;-95.517;12
+Holland;30.878;-97.402;11
+Reid Hope King;25.922;-97.414;8
+Reid Hope King Colonia;25.919;-97.414;8
+New Hope;33.210;-96.565;6
+Holiday Beach;28.169;-97.010;5
+#US;Utah
+Hooper;41.164;-112.122;82
+Honeyville;41.639;-112.079;15
+Hoytsville;40.874;-111.380;6
+#US;Vermont
+Mount Holly;43.452;-72.825;12
+Holland;44.969;-72.003;6
+#US;Virginia
+Hollins;37.341;-79.943;147
+Hollymead;38.117;-78.442;77
+Chesterfield Court House;37.377;-77.505;38
+Horse Pasture;36.628;-79.951;22
+Honaker;37.016;-81.974;14
+Amelia Court House;37.343;-77.981;11
+New Hope;38.198;-78.906;8
+Hot Springs;38.000;-79.832;7
+Horntown;37.970;-75.464;6
+Charlotte Court House;37.057;-78.638;5
+King and Queen Court House;37.670;-76.877;1
+#US;Washington
+Hoquiam;46.981;-123.889;84
+Hobart;47.422;-121.973;62
+Country Homes;47.748;-117.404;58
+Hockinson;45.738;-122.487;48
+Home;47.275;-122.764;14
+#US;West Virginia
+Hooverson Heights;40.325;-80.578;26
+Mount Hope;37.895;-81.164;14
+Holden;37.824;-82.060;9
+Hometown;38.533;-81.861;7
+#US;Wisconsin
+Holmen;43.963;-91.256;97
+Hobart;44.499;-88.150;83
+Mount Horeb;43.009;-89.738;74
+Horicon;43.451;-88.631;37
+Howards Grove;43.834;-87.820;33
+New Holstein;43.950;-88.084;32
+Hortonville;44.335;-88.638;27
+#US;Wyoming
+Sleepy Hollow;44.233;-105.427;13
+Hoback;43.282;-110.784;12
+#VN;An Giang
+Hòn Đất;10.185;104.930;0
+#VN;Bac Ninh
+Hồ;21.063;106.086;0
+#VN;Da Nang City
+Hoàng Sa;16.667;112.725;14
+Hòa Vang;15.988;108.139;0
+Hoàng Sa;16.835;112.339;0
+#VN;Gia Lai
+Hoài Ân;14.364;108.965;0
+#VN;Ho Chi Minh City (HCMC)
+Hóc Môn;10.889;106.595;0
+#VN;Hà Tĩnh Province
+Hòa Hợp;18.311;105.910;36
+#VN;Lam Dong
+Xã Hoài Đức;11.745;108.147;0
+#VN;Nghệ An Province
+Hòa Bình;19.264;104.472;0
+#VN;Ninh Binh
+Hòa Mạc;20.642;105.989;0
+#VN;Phu Tho
+Hợp Hòa;21.375;105.543;0
+#VN;Quang Tri
+Hồ Xá;17.068;107.005;130
+#VN;Thừa Thiên Huế Province
+Hồng Vân;16.365;107.122;21
+Hồng Thượng;16.186;107.261;17
+Hồng Bắc;16.277;107.183;15
+Hồng Kim;16.335;107.237;15
+Hồng Hạ;16.301;107.313;12
+Hồng Thái;16.184;107.207;11
+#VN;Điện Biên Province
+Pú Hồng;21.070;103.237;34
+#VU;Sanma
+Hog Harbour;-15.133;167.100;10
+#ZA;Eastern Cape
+Hofmeyr;-31.653;25.804;44
+Hogsback;-32.595;26.940;12
+#ZA;Free State
+Hobhouse;-29.527;27.145;48
+#ZA;KwaZulu-Natal
+Hopewell;-29.792;30.396;133
+Waay Hoek;-28.533;30.100;19
+#ZA;Limpopo
+Hoedspruit;-24.351;30.953;38
+#ZA;Mpumalanga
+Pullens Hope;-26.020;29.595;41
+#ZA;Northern Cape
+Hopetown;-29.625;24.085;0
+#ZA;Western Cape
+Hopefield;-33.063;18.349;75
+
+hobat;Hobart;AU
+hobarata;Hobart;AU
+hobariti;Hobart;AU
+hopart;Hobart;AU
+ho ava peso a;João Pessoa;BR
+hortolandiya;Hortolândia;BR
+homel;Homyel';BY
+homiel;Homyel';BY
+homeri;Homyel';BY
+ho t ien;Gujangbagh;CN
+ho tien hsien;Gujangbagh;CN
+hotan;Gujangbagh;CN
+hoten;Gujangbagh;CN
+ho goan chhi;Heyuan;CN
+ho ngien su;Heyuan;CN
+ho yuan;Heyuan;CN
+hoyun;Heyuan;CN
+ho lan;Yinchuan;CN
+hoang son;Huangshan;CN
+ho tian;Putian;CN
+honan;Luoyang;CN
+ho chou;Linxia Chengguanzhen;CN
+ho k ou chen;Laohekou;CN
+hoang thach;Huangshi;CN
+hoai hoa;Huaihua;CN
+hoai bac;Huaibei;CN
+hoai pak chhi;Huaibei;CN
+hongkew;Hongkou;CN
+hong kou;Hongkou;CN
+ho dek;Heze;CN
+ho tse;Heze;CN
+hotseh;Heze;CN
+ho ch uan;Hechuan;CN
+ho chou;Hechuan;CN
+hochow;Hechuan;CN
+hochwan;Hechuan;CN
+ho fei;Hefei;CN
+hofej;Hefei;CN
+hop phi;Hefei;CN
+hozfeiz;Hefei;CN
+ho ts un;Hecun;CN
+ho pi;Hebi;CN
+hok biah;Hebi;CN
+hok piah chhi;Hebi;CN
+hopitsi;Hebi;CN
+hong chu su;Hangzhou;CN
+hong ciu;Hangzhou;CN
+hoi hao;Haikou;CN
+hoihau;Haikou;CN
+hoihow;Haikou;CN
+hok chiu chhi;Fuzhou;CN
+hok ciu;Fuzhou;CN
+hotokeyama;Foshan;CN
+ho chia ch uan;Baiyin;CN
+horqin youyi qianqi;Ulanhot;CN
+horqin qu;Tongliao;CN
+hohotas;Hohhot;CN
+hohoto;Hohhot;CN
+hou ho;Hohhot;CN
+hoxhot;Hohhot;CN
+hohahata;Hohhot;CN
+hohihoti;Hohhot;CN
+hohota;Hohhot;CN
+ho kang;Hegang;CN
+hok gong;Hegang;CN
+hok kong chhi;Hegang;CN
+hongshan qu;Chifeng;CN
+hong shan qu;Chifeng;CN
+ho chiu chhi;Hezhou;CN
+ho ciu;Hezhou;CN
+hohcouh;Hezhou;CN
+hoang cuong;Huanggang;CN
+holginas;Holguín;CU
+holgun;Holguín;CU
+holquin;Holguín;CU
+holagu ina;Holguín;CU
+honovere;Hannover;DE
+hong jia da;Hurghada;EG
+hospitalet de llobregat;L'Hospitalet de Llobregat;ES
+hongkong;Hong Kong;HK
+honkong;Hong Kong;HK
+hon ga kon ga;Hong Kong;HK
+hongakonga;Hong Kong;HK
+hong kong;Hong Kong Island;HK
+hollandia;Jayapura;ID
+hospet;Hosapete;IN
+hoszpet;Hosapete;IN
+hosapeta;Hosapete;IN
+homo;Qom;IR
+horamsaher;Khorramshahr;IR
+horramushafuru;Khorramshahr;IR
+homayoon shahr;Khomeynī Shahr;IR
+homayunshahr;Khomeynī Shahr;IR
+hou mu;Atsugi;JP
+hoya;Nishi-Tokyo-shi;JP
+hokodate;Hakodate;JP
+hozan;Sariwŏn-si;KP
+hoko;Pohang;KR
+homs;Al Khums;LY
+holmgardur;Velikiy Novgorod;RU
+holmgar ur;Velikiy Novgorod;RU
+hofuf;Al Hufūf;SA
+holmia;Stockholm;SE
+hougang;Hougang New Town;SG
+houmousse;Homs;SY
+homasa;Homs;SY
+homusu;Homs;SY
+horliwka;Horlivka;UA
+holeulliuka;Horlivka;UA
+hou si dun;Houston;US
+hoozdoh;Phoenix;US
+honoloulou;Honolulu;US
+honolulo;Honolulu;US
+honoruru;Honolulu;US
+honalulu;Honolulu;US
+honollullu;Honolulu;US
+ho chi minh;Ho Chi Minh City;VN
+ho ci minovo mesto;Ho Chi Minh City;VN
+ho si min;Ho Chi Minh City;VN
+ho ci min urbo;Ho Chi Minh City;VN
+hociminovo mesto;Ho Chi Minh City;VN
+hosimin;Ho Chi Minh City;VN
+hochimin;Ho Chi Minh City;VN
+hojjimin;Ho Chi Minh City;VN
+hon cay;Hạ Long;VN
+hon gai;Hạ Long;VN
+hon gay;Hạ Long;VN
+hon goi;Hạ Long;VN
+hong gai;Hạ Long;VN
+honggay;Hạ Long;VN
+ho tshin su;Hà Tĩnh;VN
+ho nui su;Hanoi;VN
+hodaidah;Al Ḩudaydah;YE
+hodeida;Al Ḩudaydah;YE
+hoefdaborg;Cape Town;ZA
+hovdastadur;Cape Town;ZA
+hof aborg;Cape Town;ZA

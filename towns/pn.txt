@@ -1,0 +1,32 @@
+#CZ;Central Bohemia
+Pňov-Předhradí;50.087;15.147;6
+#CZ;Olomouc Region
+Pňovice;49.721;17.160;8
+#GR;Central Macedonia
+Ágio Pnévma;41.101;23.680;14
+#PL;Greater Poland
+Pniewy;52.509;16.257;77
+#PL;Mazovia
+Pniewy;51.915;20.746;0
+#UA;Ivano-Frankivsk
+Pniv;48.615;24.528;44
+#UA;Lviv
+Pnikut;49.710;23.133;11
+#UA;Volyn
+Pnivne;51.681;25.272;5
+#ZA;Western Cape
+Pniel;-33.893;18.959;24
+
+pngshyang;Pingxiang;CN
+pnglyang;Pingliang;CN
+pn ti xa nak;Pontianak;ID
+pnampen;Phnom Penh;KH
+pnom pehn;Phnom Penh;KH
+pnom pen;Phnom Penh;KH
+pnompen;Phnom Penh;KH
+pnwm pn;Phnom Penh;KH
+pnmh syty;Panama City;PA
+pndy bhtyan;Pindi Bhattian;PK
+pnza;Penza;RU
+pnzh;Penza;RU
+pnyqs;Phoenix;US

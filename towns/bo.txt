@@ -1,0 +1,4368 @@
+#AD;Encamp
+Les Bons;42.539;1.586;12
+#AF;Kandahar
+Spīn Bōldak;31.006;66.400;0
+#AG;Saint Mary Parish
+Bolands;17.066;-61.875;17
+#AL;Berat County
+Bogovë;40.571;20.150;11
+#AO;Bengo
+Bom Jesus;-9.167;13.567;0
+#AO;Benguela
+Bolonguera;-13.545;13.577;0
+#AO;Cuanza Norte
+Bolongongo;-8.464;15.248;0
+#AO;Cubango
+Bondo Caíla;-17.317;18.350;0
+#AO;Kwanza Sul
+Botera;-11.616;14.263;0
+Boa Entrada;-10.865;14.330;0
+#AR;Buenos Aires F.D.
+Boedo;-34.633;-58.417;482
+#AR;Cordoba
+Hipólito Bouchard;-34.724;-63.507;18
+#AR;Corrientes
+Bonpland;-29.817;-57.430;11
+#AR;Entre Rios
+Bovril;-31.344;-59.447;80
+#AR;Mendoza
+Bowen;-35.000;-67.510;60
+#AR;Misiones
+Bonpland;-27.483;-55.478;22
+#AR;Salta
+El Bordo;-24.660;-65.105;72
+#AR;San Juan
+Villa Borjas;-31.812;-68.328;68
+Villa Don Bosco;-31.553;-68.339;36
+#AT;Burgenland
+Bocksdorf;47.143;16.178;8
+#AT;Carinthia
+Bodensdorf;46.691;13.971;12
+#AT;Lower Austria
+Böheimkirchen;48.198;15.762;29
+Bockfließ;48.360;16.604;13
+Böhlerwerk;47.985;14.748;10
+Kasten bei Böheimkirchen;48.153;15.779;5
+#AT;Styria
+Boder;47.527;14.375;6
+#AU;Australian Capital Territory
+Bonner;-35.162;149.139;67
+Bonython;-35.433;149.078;38
+#AU;New South Wales
+Bossley Park;-33.862;150.884;145
+Bondi Beach;-33.891;151.279;117
+Bowral;-34.477;150.420;108
+Botany;-33.946;151.196;107
+Bondi;-33.894;151.264;99
+Bondi Junction;-33.893;151.247;96
+North Bondi;-33.888;151.281;89
+Bonnyrigg;-33.894;150.889;87
+Bonnyrigg Heights;-33.891;150.870;73
+Bomaderry;-34.850;150.611;65
+Boambee East;-30.347;153.073;51
+Bonnells Bay;-33.110;151.532;35
+Bogangar;-28.329;153.569;32
+Bonny Hills;-31.591;152.839;30
+Bolwarra Heights;-32.701;151.585;29
+Bourkelands;-35.156;147.347;28
+Bonville;-30.383;153.060;25
+Bonnet Bay;-34.010;151.053;22
+Bowenfels;-33.483;150.134;21
+Bolton Point;-33.002;151.610;21
+North Boambee Valley;-30.313;153.069;20
+Bourke;-30.090;145.936;20
+South Bowenfels;-33.517;150.117;20
+Boambee;-30.340;153.068;16
+Boorowa;-34.437;148.716;16
+Bow Bowing;-34.017;150.840;16
+Bowen Mountain;-33.572;150.626;16
+Bombala;-36.912;149.237;14
+Booker Bay;-33.513;151.346;13
+Boggabri;-30.710;150.041;13
+Booragul;-32.975;151.610;13
+Bowraville;-30.650;152.851;11
+Boolaroo;-32.947;151.628;10
+Boggabilla;-28.605;150.359;10
+Bolwarra;-32.717;151.567;9
+Boat Harbour;-32.790;152.109;9
+Boorooma;-35.074;147.365;8
+Bodalla;-36.091;150.051;7
+Bowning;-34.745;148.809;6
+North Bourke;-30.052;145.949;5
+#AU;Northern Territory
+Borroloola;-16.070;136.308;10
+#AU;Queensland
+Bowen;-20.014;148.248;114
+Boondall;-27.353;153.061;92
+Boronia Heights;-27.689;153.020;78
+Bongaree;-27.084;153.159;70
+Boyne Island;-23.948;151.353;47
+Bonogin;-28.139;153.353;44
+Bowen Hills;-27.444;153.037;40
+Bohle Plains;-19.314;146.692;32
+North Booval;-27.604;152.795;31
+Booval;-27.613;152.789;26
+Boonah;-27.997;152.681;25
+Booral;-25.360;152.908;15
+Bokarina;-26.738;153.130;13
+Bouldercombe;-23.571;150.470;11
+Booie;-26.537;151.942;10
+Boyland;-27.950;153.133;8
+Bondoola;-23.167;150.683;5
+#AU;South Australia
+Bordertown;-36.308;140.772;29
+Bowden;-34.903;138.579;9
+#AU;Victoria
+Boronia;-37.867;145.283;236
+Box Hill;-37.819;145.125;144
+Box Hill North;-37.803;145.127;123
+Box Hill South;-37.832;145.121;83
+Bonbeach;-38.065;145.123;69
+Botanic Ridge;-38.144;145.268;67
+Lake Boga;-35.463;143.633;10
+Boolarra;-38.379;146.275;9
+Boort;-36.116;143.720;8
+Bonegilla;-36.140;147.006;7
+Bolwarra;-38.283;141.617;6
+Bonnie Doon;-37.017;145.867;5
+#AU;Western Australia
+Booragoon;-32.039;115.834;54
+Boulder;-30.782;121.491;49
+Boyanup;-33.483;115.728;12
+Boddington;-32.801;116.475;12
+Boyup Brook;-33.834;116.388;9
+Bouvard;-32.682;115.623;8
+Boya;-31.919;116.058;6
+#AX;Ålands landsbygd
+Bomarsund;60.212;20.240;10
+#AZ;Gadabay District
+Böyük Qaramurad;40.576;45.637;27
+#AZ;Masally
+Boradigah;38.930;48.709;59
+#BA;Federation of B&H
+Bosansko Grahovo;44.179;16.364;56
+Bosanski Petrovac;44.555;16.369;0
+#BA;Srpska
+Bosanski Kobaš;45.096;17.726;9
+Lužani Bosanski;45.018;17.986;8
+Bogutovo Selo;44.662;18.977;7
+#BE;Flanders
+Bocholt;51.173;5.580;123
+Boechout;51.160;4.492;121
+Boortmeerbeek;50.979;4.574;116
+Borsbeek;51.197;4.485;103
+Borgloon;50.805;5.344;100
+Boutersem;50.841;4.834;77
+Booischot;51.052;4.775;70
+Zichen-Zussen-Bolder;50.794;5.625;32
+Bouwel;51.169;4.740;30
+Sint-Martens-Bodegem;50.862;4.213;27
+Borchtlombeek;50.848;4.139;24
+Borsbeke;50.906;3.890;24
+Boorsem;50.942;5.719;23
+Boekhoute;51.259;3.718;21
+Boezinge;50.897;2.854;21
+Halle-Booienhoven;50.805;5.112;20
+Bottelare;50.964;3.755;19
+Bonheiden;51.023;4.547;18
+Bost;50.789;4.941;16
+Mechelen-Bovelingen;50.741;5.263;15
+Mielen-boven-Aalst;50.756;5.214;10
+Bovekerke;51.054;2.963;10
+Bommershoven;50.787;5.379;9
+Sint-Denijs-Boekel;50.865;3.712;9
+Sint-Blasius-Boekel;50.852;3.722;8
+Borlo;50.742;5.181;7
+Bossuit;50.749;3.408;5
+#BE;Wallonia
+La Bouverie;50.405;3.874;72
+Villers-le-Bouillet;50.577;5.259;61
+Boncelles;50.571;5.536;56
+Bouillon;49.793;5.067;53
+Bouffioulx;50.391;4.516;49
+Bonnert;49.711;5.819;47
+Bouge;50.472;4.892;45
+Bois-d'Haine;50.502;4.216;45
+Ophain-Bois-Seigneur-Isaac;50.666;4.349;43
+Bousval;50.617;4.508;37
+Bois-de-Villers;50.390;4.824;33
+Queue-du-Bois;50.638;5.680;25
+Bossut-Gottechain;50.758;4.695;24
+Bois-de-Lessines;50.697;3.896;16
+Bon-Secours;50.498;3.608;16
+Bomal;50.376;5.524;14
+Noville-les-Bois;50.557;4.985;14
+Bonneville;50.473;5.039;13
+Bovigny;50.224;5.917;12
+Boussoit;50.459;4.082;11
+Bonlez;50.702;4.689;11
+Bossière;50.519;4.696;10
+Vaux-et-Borset;50.614;5.234;10
+Bolland;50.662;5.760;10
+Bovesse;50.519;4.781;9
+Boirs;50.753;5.579;9
+Bois-et-Borsu;50.398;5.336;9
+Bombaye;50.730;5.745;8
+Bolinne;50.601;4.929;8
+Boussu-lez-Walcourt;50.228;4.378;8
+Bouvignies;50.646;3.766;7
+Bourlers;50.027;4.341;7
+Bouvignes-sur-Meuse;50.274;4.898;7
+Boninne;50.494;4.932;6
+Boignée;50.501;4.609;6
+Bovenistier;50.668;5.284;5
+Bonsin;50.373;5.381;5
+#BF;Centre-Nord
+Boussouma;12.911;-1.082;0
+#BF;Sahel
+Boundoré;13.441;0.907;0
+#BG;Kyustendil
+Bobov Dol;42.364;22.998;62
+Boboshevo;42.153;23.000;18
+Borovets;42.106;23.020;8
+#BG;Montana
+Boychinovtsi;43.471;23.335;22
+#BG;Ruse
+Borovo;43.498;25.808;22
+#BG;Smolyan
+Borino;41.685;24.290;31
+#BG;Sofia
+Bozhurishte;42.763;23.197;44
+Bov;43.033;23.378;0
+#BG;Vidin
+Boynitsa;43.957;22.532;9
+#BG;Vratsa
+Borovan;43.430;23.753;29
+#BG;Yambol
+Bolyarovo;42.149;26.810;14
+#BJ;Atlantique
+Tori-Bossito;6.503;2.144;148
+#BO;Beni Department
+San Borja;-14.852;-66.750;246
+#BO;Santa Cruz Department
+Boyuibe;-20.433;-63.282;31
+#BQ;Saba
+The Bottom;17.627;-63.250;5
+#BR;Amazonas
+Boa Vista do Ramos;-2.970;-57.587;0
+#BR;Bahia
+Boninal;-12.702;-41.828;144
+Boa Nova;-14.363;-40.208;137
+Botuporã;-13.382;-42.523;101
+Bom Jesus da Serra;-14.374;-40.505;97
+#BR;Espírito Santo
+Boa Esperança;-18.540;-40.296;136
+Bom Jesus do Norte;-21.132;-41.677;103
+#BR;Goiás
+Bonfinópolis;-16.618;-48.963;99
+Bom Jardim de Goiás;-16.210;-52.172;78
+Bonópolis;-13.636;-49.810;33
+Bonópolis;-13.651;-49.833;0
+#BR;Maranhão
+Bom Lugar;-4.372;-45.034;124
+Bom Jardim;-7.017;-46.483;123
+Boa Vista do Gurupi;-1.788;-46.303;76
+#BR;Mato Grosso
+Bom Jesus do Araguaia;-12.174;-51.508;77
+Boa Esperança do Norte;-13.508;-55.152;58
+#BR;Mato Grosso do Sul
+Bodoquena;-20.539;-56.715;86
+Bodoquena;-20.551;-56.676;0
+#BR;Minas Gerais
+Botelhos;-21.633;-46.395;148
+Bom Jesus do Galho;-19.829;-42.316;145
+Bom Repouso;-22.471;-46.145;126
+Bonito de Minas;-15.323;-44.757;102
+Bonfim;-20.327;-44.239;74
+Pedra Bonita;-20.521;-42.330;73
+Bom Jardim de Minas;-21.947;-44.191;68
+Botumirim;-16.861;-43.010;58
+Bom Jesus do Amparo;-19.704;-43.474;56
+Bonfinópolis de Minas;-16.566;-45.987;55
+Bocaina de Minas;-22.168;-44.395;53
+Bom Jesus da Penha;-21.017;-46.523;45
+Dom Bosco;-16.652;-46.271;37
+Vargem Bonita;-20.327;-46.366;22
+#BR;Paraná
+Rio Bonito do Iguaçu;-25.491;-52.526;139
+Bocaiúva do Sul;-25.206;-49.115;131
+Boa Vista da Aparecida;-25.436;-53.408;79
+Borrazópolis;-23.941;-51.587;77
+Bom Sucesso;-23.710;-51.764;66
+Boa Ventura de São Roque;-24.881;-51.545;64
+Boa Esperança;-24.242;-52.789;46
+Campo Bonito;-25.031;-52.992;40
+Bom Jesus do Sul;-26.193;-53.600;40
+Bom Sucesso do Sul;-26.075;-52.834;32
+Boa Esperança do Iguaçu;-25.636;-53.212;25
+#BR;Paraíba
+Bonito de Santa Fé;-7.313;-38.515;120
+Boa Vista;-7.259;-36.240;64
+Boa Ventura;-7.414;-38.216;52
+Bom Sucesso;-6.445;-37.929;47
+Borborema;-6.803;-35.580;42
+São José do Bonfim;-7.162;-37.309;32
+Bom Jesus;-6.816;-38.654;23
+#BR;Piauí
+Boa Hora;-4.405;-42.123;69
+Boqueirão do Piauí;-4.487;-42.118;65
+Bonfim do Piauí;-9.169;-42.875;59
+Bom Princípio do Piauí;-3.192;-41.644;56
+Júlio Borges;-10.327;-44.239;54
+Bocaina;-6.942;-41.322;41
+#BR;Rio Grande do Norte
+Bom Jesus;-5.984;-35.581;100
+Boa Saúde;-6.158;-35.601;91
+Olho d'Água do Borges;-5.956;-37.706;39
+Boa Cica;-5.281;-35.567;30
+Boqueirão;-5.227;-35.541;25
+Bodó;-5.988;-36.413;23
+#BR;Rio Grande do Sul
+Bom Princípio;-29.489;-51.353;131
+Bom Retiro do Sul;-29.609;-51.943;123
+Bom Jesus;-28.668;-50.417;112
+Boa Vista do Buricá;-27.669;-54.110;70
+Rodeio Bonito;-27.471;-53.169;67
+Boqueirão do Leão;-29.304;-52.429;62
+Bossoroca;-28.730;-54.900;59
+Campos Borges;-28.886;-52.999;36
+Boa Vista do Sul;-29.351;-51.676;28
+Boa Vista do Incra;-28.818;-53.388;23
+Lagoa Bonita do Sul;-29.490;-53.013;23
+Boa Vista do Cadeado;-28.577;-53.814;22
+Bozano;-28.366;-53.772;22
+Bom Progresso;-27.544;-53.866;21
+Boa Vista das Missões;-27.663;-53.314;19
+Capão Bonito do Sul;-28.127;-51.394;17
+#BR;Roraima
+Bonfim;3.360;-59.833;139
+#BR;Santa Catarina
+Bom Retiro;-27.799;-49.489;84
+José Boiteux;-26.958;-49.628;60
+Botuverá;-27.199;-49.075;54
+Vargem Bonita;-27.007;-51.740;46
+Bom Jardim da Serra;-28.337;-49.625;40
+Bocaina do Sul;-27.744;-49.944;35
+São Bonifácio;-27.901;-48.929;29
+Bom Jesus;-26.734;-52.394;28
+Bom Jesus do Oeste;-26.690;-53.098;22
+Barra Bonita;-26.654;-53.440;17
+#BR;Sergipe
+Moita Bonita;-10.578;-37.343;110
+Malhada dos Bois;-10.349;-36.924;36
+#BR;São Paulo
+Bosque Saúde;-23.609;-46.623;1285
+Jose Bonifacio;-23.567;-46.433;1282
+Bom Retiro;-23.525;-46.639;335
+Borborema;-21.620;-49.074;142
+Boa Esperança do Sul;-21.992;-48.391;130
+Bocaina;-22.136;-48.518;113
+Ribeirão Bonito;-22.067;-48.176;110
+Bofete;-23.102;-48.258;105
+Boracéia;-22.193;-48.779;47
+Bom Sucesso de Itararé;-24.319;-49.144;36
+Borebi;-22.569;-48.971;27
+Borá;-22.270;-50.534;9
+#BR;Tocantins
+Bom Jesus do Tocantins;-8.965;-48.166;42
+Carrasco Bonito;-5.322;-48.035;34
+Rio dos Bois;-9.345;-48.535;28
+#BS;North Eleuthera
+Upper Bogue;25.450;-76.667;2
+#BW;
+Boatlaname;-23.600;25.833;9
+Bokspits;-26.895;20.692;5
+#BW;Central
+Borolong;-21.104;27.336;89
+Bonwapitse;-23.039;26.638;6
+#BW;Kgatleng
+Bokaa;-24.450;26.017;91
+#BW;Kweneng
+Botlhapatlou;-24.026;25.490;10
+#BY;Minsk
+Borovlyany;54.002;27.675;50
+Bobr;54.340;29.273;11
+Bol’shoye Stiklevo;53.869;27.701;10
+#BY;Vitebsk
+Bolbasovo;54.417;30.288;36
+#BZ;Belize District
+Burrell Boom;17.569;-88.405;26
+#CA;Alberta
+Bowness;51.083;-114.169;108
+Lake Bonavista;50.942;-114.054;101
+Boyle Street;53.550;-113.479;69
+Bonnyville;54.267;-110.735;60
+Bonnie Doon;53.524;-113.466;44
+Bow Island;49.867;-111.368;20
+Bon Accord;53.833;-113.419;15
+Bowden;51.929;-114.035;13
+Bonavista Downs;50.942;-114.031;8
+#CA;British Columbia
+Bowen Island;49.385;-123.336;43
+Bowser;49.445;-124.689;17
+Boundary;49.333;-123.047;16
+#CA;Manitoba
+St. Boniface;49.861;-97.062;638
+Central St. Boniface;49.887;-97.117;61
+Booth;49.885;-97.270;57
+North St. Boniface;49.896;-97.120;22
+Boissevain;49.231;-100.056;17
+Lac du Bonnet;50.254;-96.061;11
+#CA;New Brunswick
+Bois-Joli;47.991;-66.512;39
+Grand-Bouctouche;46.489;-64.710;25
+Bouctouche;46.468;-64.739;24
+#CA;Newfoundland and Labrador
+Bonavista;48.650;-53.115;34
+Botwood;49.150;-55.348;28
+#CA;Nova Scotia
+Boulderwood;44.624;-63.595;14
+Boutiliers Point;44.666;-63.951;8
+#CA;Ontario
+Bobcaygeon;44.546;-78.542;36
+Bourget;45.435;-75.160;12
+Bothwell;42.633;-81.866;9
+#CA;Prince Edward Island
+Borden-Carleton;46.262;-63.673;8
+#CA;Quebec
+Saint-Charles-Borromée;46.050;-73.466;153
+Petite-Bourgogne;45.489;-73.568;100
+Bois-des-Filion;45.667;-73.749;84
+Boischatel;46.894;-71.145;82
+Bonaventure;48.046;-65.493;27
+Parc-Boutin;45.292;-73.262;11
+Saint-Boniface;46.500;-75.983;10
+Bouchette;46.217;-75.966;7
+Saint-Charles-de-Bourget;48.567;-71.366;7
+Ferland-et-Boilleau;48.182;-70.846;6
+Saint-Denis-De La Bouteillerie;47.503;-69.938;5
+#CA;Saskatchewan
+Boothill;50.434;-104.572;29
+#CD;Mongala
+Bongandanga;1.507;21.073;41
+#CD;Nord-Ubangi
+Bosobolo;4.190;19.883;146
+#CF;Lobaye
+Boda;4.319;17.470;117
+#CF;Ouham-Pendé
+Bossemtele I;5.797;16.518;111
+#CG;Brazzaville
+Boukiéro;-4.199;15.285;5
+#CG;Cuvette
+Boundji;-1.026;15.359;102
+Boko;-0.423;15.748;19
+#CH;Aargau
+Boniswil;47.317;8.190;14
+Bottenwil;47.285;8.006;8
+Bözen;47.496;8.085;6
+#CH;Basel-Landschaft
+Bottmingen;47.523;7.572;59
+#CH;Bern
+Bolligen;46.975;7.497;61
+Bönigen;46.687;7.894;22
+Boltigen;46.628;7.391;14
+Bowil;46.893;7.698;14
+#CH;Fribourg
+Bösingen;46.892;7.228;31
+#CH;Geneva
+Chêne-Bougeries;46.198;6.186;105
+Chêne-Bourg;46.195;6.194;80
+#CH;Grisons
+Bonaduz;46.811;9.398;27
+#CH;Jura
+Boncourt;47.495;7.013;13
+Les Bois;47.177;6.905;11
+Bonfol;47.477;7.152;6
+#CH;Neuchâtel
+Boudry;46.950;6.838;49
+Boudevilliers;47.027;6.889;8
+#CH;Thurgau
+Bottighofen;47.636;9.209;19
+#CH;Ticino
+Bodio;46.378;8.910;10
+#CH;Valais
+Le Bouveret;46.383;6.860;8
+#CH;Vaud
+Bottens;46.616;6.661;10
+Borex;46.379;6.176;8
+Bogis-Bossey;46.354;6.166;7
+#CH;Zurich
+Bonstetten;47.315;8.468;23
+Urdorf / Bodenfeld;47.389;8.423;18
+Wädenswil / Boller-Giessen;47.221;8.684;15
+Schlieren / Boden;47.397;8.457;12
+Boppelsen;47.469;8.406;9
+Hombrechtikon / Bochslen;47.254;8.776;7
+#CI;
+Bokopla;7.775;-5.844;9
+Bokassou;7.005;-5.581;6
+#CI;Bas-Sassandra District
+Boua;5.020;-7.054;53
+Petit-Bondoukou;5.604;-6.648;49
+Bobuo II;5.591;-6.030;47
+Bolorouko;5.154;-5.660;39
+Boignikro;5.062;-6.463;36
+Boké;4.405;-7.376;26
+Boubélé;4.489;-7.243;18
+#CI;Comoé District
+Bouoissué;6.963;-3.232;80
+Bokakokoré;6.458;-3.389;39
+Bokassi;6.615;-4.201;33
+Boadikro;6.704;-4.345;24
+Bouafoukro;6.672;-4.475;14
+Bossematié;6.608;-3.442;11
+#CI;Denguélé District
+Bougousso;9.257;-7.824;18
+Bouroumasso;9.681;-7.155;10
+#CI;Goh-Djiboua
+Booda;6.361;-5.688;74
+Bokéda;6.362;-5.712;55
+Dioulabougou-Boléko;5.354;-5.170;51
+Bogouayo;6.079;-6.306;36
+Boboloua;6.429;-6.007;32
+Bogoboua;6.027;-5.693;30
+Boé Sowada;6.355;-5.673;30
+Bodiba;6.445;-5.714;28
+Gnandi-Boménéda;6.239;-5.586;26
+Bonyoa;6.066;-5.820;17
+Bogrényoa;6.090;-6.013;17
+Boua Kako;6.149;-5.300;16
+Bobéadougou;5.619;-5.240;16
+Bobia;6.074;-5.836;15
+Bouzoupalégnoa;5.901;-5.907;13
+Bodossipa;6.337;-5.953;12
+#CI;Lacs District
+Bocanda;7.063;-4.499;138
+Boli;7.226;-4.807;94
+Bonguéra;7.667;-4.243;41
+Bonikro;6.387;-5.226;35
+Bondié Kouamanakro;7.204;-3.968;25
+Bombokro;6.992;-4.514;21
+Bomizambo;7.102;-5.234;18
+Bouniakro;7.861;-4.012;16
+Bofia;7.217;-5.237;16
+Bongobo;7.021;-5.039;15
+Bognankro;7.010;-4.901;15
+Bouyabo;7.444;-4.212;14
+Bofia;6.720;-5.006;13
+Bocabo;6.690;-4.591;13
+Bonikouassikro;6.863;-4.549;11
+Bofoué-Ngatakro;7.398;-3.991;11
+Anouanze Bokaha;7.008;-4.842;11
+Bonti;6.598;-5.219;10
+Booré Akpokro;6.806;-4.564;10
+Boungué;7.373;-4.935;9
+Abli Bonikro;6.597;-4.994;8
+Bofrébo;6.609;-4.816;7
+Kouamé-Boussikro;7.484;-4.015;6
+Bopri;7.337;-5.101;6
+Boni Andokro;6.733;-4.906;5
+Kouamé-Bonou;6.676;-5.122;5
+#CI;Lagunes District
+Bonaouin;6.565;-3.761;111
+Boudépé;5.984;-3.987;77
+Boka;5.943;-4.398;57
+Bodo;5.910;-4.685;56
+Bouapé;6.262;-3.815;50
+Botindé;5.778;-4.755;48
+Bouboury;5.339;-4.460;42
+Boussoukro;5.884;-4.695;22
+Botindin;5.643;-4.909;20
+Bonikro;6.243;-4.479;20
+Bohn;5.316;-4.495;11
+#CI;Montagnes
+Bounta;7.647;-7.959;89
+Bohoubli;6.471;-8.366;33
+Bogouiné;7.258;-7.596;32
+Bouénneu;6.925;-8.227;31
+Bounta;7.253;-8.358;27
+Bouobly;7.132;-7.270;25
+Bouan Houyé;7.546;-8.332;24
+Boutouo II;6.946;-8.086;17
+Bohibli;6.594;-8.244;15
+Bouleu;7.185;-8.144;15
+Bouébly;7.213;-7.211;15
+Bofésso Douma;7.555;-7.532;15
+Botongouiné;7.307;-7.571;15
+Bogouiné II;7.358;-7.642;13
+Boho;7.086;-7.353;12
+Bopleu;7.098;-8.137;12
+Bouagleu I;7.199;-8.124;11
+Boupleu;6.947;-8.268;7
+Bouempleu;7.179;-8.171;6
+Bontro;7.401;-8.323;6
+Bohioué;7.755;-7.485;5
+#CI;Sassandra-Marahoue
+Bogbam;6.381;-6.193;147
+Bohinou;7.173;-6.831;79
+Boguédia;6.634;-6.519;67
+Bouafla;7.252;-5.850;58
+Boboua;7.019;-6.470;57
+Bounafla;6.722;-5.518;54
+Bounantinfla;6.754;-5.916;52
+Bonzi;6.917;-5.534;52
+Boduaso;7.706;-6.396;44
+Bogopenfla;7.294;-5.997;35
+Bolia;6.771;-6.397;34
+Bokaréguhé;6.598;-6.857;31
+Bouedianfla;7.511;-5.845;30
+Bongofla;7.539;-5.787;30
+Bouitafla;7.376;-6.462;23
+Bouafla;7.451;-6.734;22
+Botifla;7.715;-6.472;21
+Bohizra;7.488;-6.024;20
+Bougouloboua;6.547;-6.333;18
+Borotapia;6.497;-6.546;16
+Bobréguhé;6.539;-6.567;15
+Bonéfla;7.257;-6.257;10
+Bouata;7.500;-6.200;10
+Ziduho-Bouénou;7.383;-6.169;9
+Bohfla;7.637;-5.945;7
+#CI;Savanes District
+Boron;8.694;-5.969;80
+Bolona;10.297;-6.438;72
+Boyo;9.955;-6.378;49
+Bougou;10.223;-5.866;46
+Bongana;9.605;-6.269;12
+Bodou;9.035;-6.043;8
+Bogomougou;9.905;-6.098;6
+#CI;Vallée du Bandama District
+Botro;7.852;-5.311;134
+Bodokro;7.861;-5.477;54
+Boniérédougou;8.377;-4.721;39
+Sran-Bondossou;7.379;-5.596;32
+Boukébo;7.755;-5.325;30
+Bokala;8.407;-4.606;22
+Bounadougou;8.387;-4.703;15
+Bobosso;8.514;-4.123;11
+Bobokro;7.727;-4.773;11
+Sola-Boni-Broukro;7.585;-5.224;10
+Boroyaradougou;7.953;-4.500;10
+Zèdè-Bossi;7.517;-5.461;9
+Bouakro;7.597;-4.725;8
+Bondoukou Pri;7.588;-5.269;7
+Boblénou;7.756;-4.998;7
+Bopri;7.631;-4.772;7
+Bongrabo;7.696;-4.855;7
+Boka Kouamikro;7.706;-4.720;6
+#CI;Woroba
+Bouandougou;8.216;-5.670;137
+Bobosso-Tiénigbé;8.452;-5.787;113
+Bobi;8.161;-6.550;73
+Bouaka;7.671;-6.097;48
+Bouko;8.875;-7.790;47
+Boyakro;7.647;-5.707;43
+Bourounon;7.748;-6.094;30
+Borotou;8.735;-7.492;29
+Bonzo;8.160;-7.265;24
+Bountou;8.493;-7.183;23
+Borokodala;8.406;-5.865;17
+Bogolo;7.794;-6.445;15
+Bougouma;8.390;-6.142;13
+Geso Bondoso;8.277;-5.659;11
+Bourébo;7.715;-5.722;11
+Bohouléma;8.072;-6.143;11
+Boningbé;8.962;-7.846;10
+Bomassapla;7.775;-5.808;8
+Bona;7.890;-6.602;8
+Bounda;8.082;-7.949;7
+Bolo;7.982;-6.709;7
+Booro-Kessienko;8.942;-7.878;6
+Borobadougou;8.689;-6.961;6
+Bogoba;8.227;-6.911;6
+Borozonba;8.394;-5.837;6
+Boutisso;7.953;-7.745;5
+#CI;Yamoussoukro
+Bonzi;6.824;-5.329;25
+Bokabo;7.030;-5.442;14
+#CI;Zanzan District
+Bondo-Dioula;8.219;-3.200;61
+Boahia;7.572;-3.515;51
+Boroumba;8.047;-2.621;40
+Bouroukponko;8.216;-2.634;38
+Bouko;9.479;-3.173;25
+Bokoré;7.803;-3.152;21
+Bodi;8.580;-3.171;20
+Bolè;9.667;-4.247;19
+Bondoyo;8.443;-3.402;18
+Bourgodon;8.400;-3.115;17
+Bouroukrou;7.668;-3.214;14
+Bossignamienkro;7.287;-3.037;14
+Bohi;7.925;-2.862;11
+Kouakro-Bovouanso;7.843;-3.455;9
+Borohila;8.386;-3.733;8
+Bodo;8.445;-3.852;7
+Boudi;7.952;-2.901;7
+#CM;Littoral
+Bonabéri;4.071;9.682;81
+#CM;North
+Rey Bouba;8.672;14.179;115
+#CN;Anhui
+Bolinzi;33.764;117.483;8
+Bowang;31.563;118.838;0
+#CN;Beijing
+Bohai;40.412;116.468;0
+#CN;Gansu
+Bola;34.826;102.842;57
+Boyu;33.432;104.392;46
+#CN;Guangdong
+Botuofeinuochunshuian;22.546;113.974;105
+Bozhi;23.275;112.160;0
+Boyang;22.109;110.596;0
+Bomei;22.949;115.787;0
+Bohe;21.490;111.219;0
+Boluo;24.454;113.013;0
+Bopu;21.449;110.794;0
+#CN;Guangxi
+Bobai;22.276;109.972;0
+#CN;Hainan
+Bolian;19.869;109.643;0
+Bo'ao;19.160;110.581;0
+Bohou;19.881;109.741;0
+#CN;Hebei
+Boye;38.456;115.454;0
+#CN;Heilongjiang
+Bohai;44.117;129.150;0
+#CN;Henan
+Bowang;33.174;112.745;0
+#CN;Hunan
+Boyang;26.212;109.521;19
+Bozhou;27.379;109.278;12
+Boji;28.614;109.402;0
+#CN;Inner Mongolia
+Borong;48.395;124.494;0
+Boketu;48.757;121.910;0
+Baga Borihe;42.926;120.560;0
+#CN;Jilin
+Bor Ondor;44.267;122.400;0
+#CN;Liaoning
+Boluopu;40.529;122.459;0
+#CN;Qinghai
+Xia Boingor;32.800;99.700;0
+Shang Boingor;32.900;99.583;0
+#CN;Shaanxi
+Boshi;34.770;110.051;0
+Bojia;34.927;108.513;0
+#CN;Shandong
+Boyu;37.378;122.349;0
+#CN;Xinjiang
+Darya Boyi;38.383;82.000;13
+Bögdör;44.973;81.023;0
+Bofeng;44.156;87.983;0
+Bor Tungge;44.053;85.377;0
+Qong Bora;43.545;80.999;0
+Bozidun;41.715;80.770;0
+Wusitang Boyi;39.471;75.983;0
+#CO;Boyacá
+San Pablo de Borbur;5.651;-74.070;58
+Boavita;6.330;-72.585;37
+Boyacá;5.454;-73.362;7
+#CO;Cauca Department
+El Bordo;2.117;-76.982;121
+Bolívar;1.840;-76.969;0
+#CO;Cundinamarca
+Bojacá;4.732;-74.341;44
+Puerto Bogotá;5.200;-74.727;12
+#CO;Nariño
+Bocas de Satinga;2.348;-78.326;0
+#CO;Norte de Santander Department
+Bochalema;7.611;-72.648;25
+#CO;Santander Department
+Bolívar;5.989;-73.771;96
+#CO;Valle del Cauca Department
+Bolívar;4.338;-76.184;42
+#CU;Ciego de Ávila Province
+Bolivia;22.084;-78.341;0
+#CU;Havana
+Boyeros;23.007;-82.402;1886
+#CU;Matanzas Province
+Bolondrón;22.763;-81.448;68
+#CV;Boa Vista
+Bom Sossego;16.177;-22.918;17
+#CV;Santa Catarina
+Boa Entrada;15.115;-23.668;11
+Bombardeiro;15.085;-23.678;9
+Bolanha;15.097;-23.661;7
+#CV;São Vicente
+Ribeira Bote;16.884;-24.984;33
+#CY;Pafos
+Tsada - Tremithousa - Tala (Borders);34.834;32.454;0
+#CZ;Carlsbad Region
+Bochov;50.149;13.052;19
+Božičany;50.258;12.769;6
+#CZ;Central Bohemia
+Dolní Bousov;50.438;15.128;23
+Bohutín;49.656;13.944;15
+Bořanovice;50.178;14.479;10
+Velký Borek;50.345;14.515;8
+Bobnice;50.220;15.054;7
+#CZ;Hradec Králové Region
+Borohrádek;50.098;16.093;22
+Bohuslavice;50.313;16.089;10
+Bolehošť;50.214;16.077;5
+Boharyně;50.204;15.631;5
+#CZ;Liberec Region
+Bozkov;50.640;15.337;6
+#CZ;Moravian-Silesian Region
+Starý Bohumín;49.917;18.336;230
+Bolatice;49.952;18.084;42
+Bohuslavice;49.942;18.129;18
+Bordovice;49.547;18.153;6
+#CZ;Olomouc Region
+Bohuňovice;49.663;17.287;25
+Bouzov;49.704;16.893;15
+Bohdíkov;50.010;16.904;13
+Bochoř;49.421;17.428;10
+Bohutín;49.954;16.882;9
+#CZ;Pardubice Region
+Lázně Bohdaneč;50.076;15.680;33
+Borová;49.742;16.162;9
+Bojanov;49.841;15.705;7
+#CZ;Plzeň Region
+Bor;49.712;12.775;48
+Bolešiny;49.410;13.362;7
+Štěnovický Borek;49.650;13.427;6
+#CZ;South Bohemian Region
+Borovany;48.899;14.642;42
+Boršov nad Vltavou;48.924;14.435;21
+Borek;49.023;14.501;12
+Borotín;49.505;14.613;5
+Borová Lada;48.990;13.660;3
+#CZ;South Moravian
+Bohunice;49.167;16.578;137
+Boskovice;49.488;16.660;125
+Dolní Bojanovice;48.859;17.029;31
+Bosonohy;49.175;16.527;24
+Božice;48.837;16.289;14
+Bořetice;48.913;16.853;13
+Bořitov;49.425;16.591;13
+Bošovice;49.054;16.837;11
+Bohdalice-Pavlovice;49.220;17.035;10
+Boleradice;48.967;16.814;9
+Borkovany;49.028;16.810;8
+Prusy-Boškůvky;49.258;17.064;7
+Bohutice;48.991;16.358;6
+Horní Bojanovice;48.950;16.800;6
+#CZ;Vysocina
+Bohdalov;49.479;15.876;11
+Havlíčkova Borová;49.636;15.782;10
+Bobrová;49.474;16.121;9
+Bory;49.426;16.028;8
+Božejov;49.362;15.156;6
+#CZ;Zlín
+Bojkovice;49.039;17.815;47
+Boršice;49.063;17.351;22
+Boršice u Blatnice;48.933;17.574;8
+Bohuslavice u Zlína;49.166;17.638;7
+#CZ;Ústí nad Labem Region
+Bohušovice nad Ohří;50.493;14.150;25
+#DE;Baden-Wurttemberg
+Bopfingen;48.858;10.354;126
+Kressbronn am Bodensee;47.598;9.597;78
+Bönnigheim;49.040;9.094;75
+Boxberg;49.480;9.640;72
+Bonndorf;47.819;8.341;69
+Immenstaad am Bodensee;47.667;9.367;59
+Bodelshausen;48.389;8.977;59
+Böhmenkirch;48.683;9.933;58
+Bondorf;48.521;8.837;57
+Boll;48.644;9.613;53
+Bötzingen;48.076;7.725;52
+Böbingen an der Rems;48.820;9.921;47
+Bodman-Ludwigshafen;47.818;9.055;43
+Bösingen;48.233;8.550;35
+Bolheim;48.631;10.150;32
+Bodnegg;47.710;9.688;31
+Bollschweil;47.921;7.790;22
+Börtlingen;48.754;9.632;18
+Böttingen;48.100;8.800;15
+Boms;47.976;9.516;6
+Börslingen;48.539;10.063;2
+Böllen;47.800;7.841;1
+#DE;Bavaria
+Bogenhausen;48.152;11.616;775
+Bogen;48.911;12.690;103
+Bodenkirchen;48.383;12.383;54
+Bad Bocklet;50.266;10.079;46
+Bodenwöhr;49.271;12.301;40
+Bockhorn;48.315;11.987;34
+Bodenmais;49.067;13.100;34
+Bodolz;47.567;9.667;31
+Boos;48.075;10.195;19
+Böbing;47.756;10.989;17
+Böbrach;48.933;12.883;16
+Bonstetten;48.440;10.705;12
+Bolsterlang;47.467;10.233;10
+Böhen;47.883;10.300;7
+Böhmfeld;48.861;11.368;0
+Böbrach;49.056;13.035;0
+#DE;Brandenburg
+Bornstedt;52.416;13.024;104
+Bornim;52.425;13.000;29
+Borkheide;52.217;12.850;18
+Borkwalde;52.250;12.833;14
+#DE;Hamburg
+Groß Borstel;53.614;9.983;96
+Borgfelde;53.555;10.034;71
+#DE;Hesse
+Borken;51.045;9.284;123
+#DE;Lower Saxony
+Bovenden;51.588;9.922;140
+Bohmte;52.367;8.317;132
+Bockenem;52.010;10.132;112
+Bockhorn;53.395;8.020;89
+Bösel;53.004;7.954;75
+Bomlitz;52.903;9.661;73
+Bodenwerder;51.972;9.519;62
+Borkum;53.581;6.692;52
+Bodenfelde;51.640;9.556;36
+Boffzen;51.751;9.398;29
+Börger;52.912;7.536;28
+Bokel;53.393;8.768;27
+Bothel;53.072;9.502;25
+Börßum;52.069;10.584;23
+Borstel;52.670;8.969;14
+Bötersen;53.137;9.316;11
+Bockhorst;53.033;7.576;10
+Bokensdorf;52.499;10.722;10
+Böhme;52.791;9.477;9
+Bodensee;51.606;10.133;8
+Boitze;53.149;10.747;4
+Bodenteich;52.831;10.682;0
+#DE;Mecklenburg-Vorpommern
+Boizenburg;53.381;10.738;110
+Ostseebad Boltenhagen;53.988;11.202;26
+Börgerende-Rethwisch;54.142;11.925;17
+Bobitz;53.804;11.359;13
+Born;54.385;12.531;11
+Borrentin;53.810;12.967;11
+Börzow;53.858;11.122;8
+Neu Boltenhagen;54.066;13.610;7
+Boock;53.491;14.245;7
+Boldekow;53.725;13.594;6
+Borkow;53.664;11.950;5
+Boiensdorf;54.017;11.561;5
+#DE;North Rhine-Westphalia
+Bonn Hardtberg;50.704;7.054;350
+Bockum;51.347;6.616;206
+Bochum-Werne;51.488;7.312;153
+Borgentreich;51.569;9.241;97
+Borgholzhausen;52.103;8.302;88
+Bövinghausen;51.517;7.317;58
+Bödefeld;51.248;8.392;11
+Bödexen;51.838;9.336;8
+Boseroth;50.702;7.277;6
+#DE;Rheinland-Pfalz
+Böhl-Iggelheim;49.381;8.304;108
+Bobenheim-Roxheim;49.587;8.358;101
+Bodenheim;49.935;8.320;69
+Bolanden;49.639;8.012;24
+Bockenheim;49.607;8.185;23
+Kamp-Bornhofen;50.223;7.624;16
+Bollendorf;49.853;6.358;16
+Bornheim;49.222;8.163;13
+Bockenau;49.833;7.683;12
+Bornich;50.127;7.766;11
+Bonefeld;50.524;7.489;11
+Börrstadt;49.578;7.942;10
+Bobenheim am Berg;49.524;8.151;8
+Bosenbach;49.540;7.530;8
+Bogel;50.189;7.800;8
+Böchingen;49.237;8.093;8
+Bottenbach;49.183;7.500;7
+Bornheim;49.783;8.060;7
+Stein-Bockenheim;49.767;7.967;7
+Böbingen;49.284;8.237;7
+Boos;50.317;7.017;6
+Borod;50.667;7.710;6
+Boden;50.474;7.857;6
+Boos;49.793;7.717;4
+Börsborn;49.433;7.400;4
+Bobenthal;49.067;7.867;3
+Bölsberg;50.667;7.917;3
+Böllenborn;49.100;7.933;3
+Bongard;50.292;6.838;3
+Bodenbach;50.317;6.850;2
+Börfink;49.683;7.083;2
+Boxberg;50.267;6.883;2
+Bollenbach;49.833;7.350;2
+Borler;50.317;6.833;1
+#DE;Saarland
+Bous;49.277;6.801;76
+#DE;Saxony
+Borsdorf;51.350;12.533;85
+Böhlen;51.201;12.386;70
+Boxberg;51.404;14.576;31
+Bockelwitz;51.199;12.956;28
+Bockau;50.542;12.686;26
+Bösenbrunn;50.397;12.100;15
+Borstendorf;50.773;13.179;14
+Börnichen;50.750;13.141;11
+#DE;Saxony-Anhalt
+Groß Börnecke;51.885;11.470;18
+Bobbau;51.687;12.273;17
+Borne;51.949;11.559;14
+Bornstedt;51.483;11.483;10
+Bottmersdorf;52.030;11.429;8
+Boßdorf;51.989;12.685;6
+Bornum;51.980;12.204;6
+#DE;Schleswig-Holstein
+Bordesholm;54.176;10.031;77
+Böcklersiedlung-Bugenhagen;54.074;9.955;66
+Boostedt;54.011;10.024;46
+Bönningstedt;53.663;9.906;39
+Börnsen;53.476;10.282;38
+Bosau;54.098;10.436;36
+Bornhöved;54.068;10.228;35
+Borstel-Hohenraden;53.683;9.817;21
+Bordelum;54.633;8.933;21
+Bönebüttel;54.079;10.059;20
+Bösdorf;54.140;10.491;16
+Borgstedt;54.333;9.710;14
+Bollingstedt;54.592;9.417;14
+Bokholt-Hanredder;53.788;9.736;12
+Neudorf-Bornstein;54.433;9.950;10
+Bovenau;54.330;9.825;10
+Borsfleth;53.826;9.431;8
+Boren;54.615;9.821;8
+Bohmstedt;54.582;9.047;8
+Böel;54.650;9.718;8
+Börm;54.406;9.376;8
+Borgwedel;54.501;9.665;7
+Bokel;54.214;9.795;7
+Bokel;53.867;9.733;7
+Boksee;54.243;10.127;5
+Borgdorf-Seedorf;54.173;9.880;4
+Böhnhusen;54.222;10.064;4
+Borgsum;54.701;8.457;3
+Bothkamp;54.200;10.133;3
+Borstorf;53.613;10.564;3
+Bornholt;54.100;9.333;2
+Groß Boden;53.751;10.450;2
+Bosbüll;54.817;8.867;2
+Bondelum;54.560;9.269;2
+Bokelrehm;54.038;9.386;2
+Böxlund;54.850;9.183;0
+Borstel;53.968;9.800;0
+Böklund;54.600;9.583;0
+Bokhorst;54.059;9.401;0
+#DE;State of Berlin
+Bohnsdorf;52.394;13.573;119
+Borsigwalde;52.585;13.308;71
+#DE;Thuringia
+Böhlen;50.588;11.043;7
+Bösleben-Wüllersleben;50.833;11.067;7
+Bodelwitz;50.688;11.622;6
+Bocka;50.817;11.967;6
+Borxleben;51.400;11.233;4
+Bornhagen;51.333;9.950;4
+Bobeck;50.903;11.793;3
+Bockstadt;50.400;10.883;3
+Bollberg;50.883;11.800;3
+#DJ;Dikhil
+Koûta Boûyya;11.016;41.962;12
+#DK;Central Jutland
+Bording Kirkeby;56.169;9.244;21
+Bønnerup Strand;56.528;10.723;7
+#DK;South Denmark
+Bogense;55.567;10.089;41
+Børkop;55.642;9.650;36
+#DK;Zealand
+Borup;55.694;11.634;51
+Borup;55.495;11.976;51
+Boeslunde;55.301;11.271;8
+#DO;La Altagracia Province
+Boca de Yuma;18.378;-68.609;20
+#DO;Monte Plata Province
+Los Botados;18.732;-69.995;41
+#DO;San Juan Province
+Bohechío;18.775;-70.989;23
+#DZ;Adrar
+Bouda;28.003;-0.424;23
+#DZ;Batna
+Boumagueur;35.505;5.553;85
+#DZ;Medea
+Bougzoul;35.706;2.846;141
+’Aïn Boucif;35.891;3.159;120
+#EC;Bolívar
+San Miguel de Bolívar;-1.709;-79.042;126
+#EC;Carchi
+Bolívar;0.502;-77.905;0
+#EC;El Oro
+Puerto Bolívar;-3.266;-79.997;83
+La Bocana;-3.689;-79.903;0
+#EC;Esmeraldas
+Pampanal de Bolívar;1.353;-78.894;11
+Bolívar;0.446;-80.044;0
+La Bocana;0.860;-79.875;0
+Borbón;1.088;-78.990;0
+#EC;Guayas
+Simón Bolívar;-2.185;-80.359;0
+Simón Bolívar;-2.002;-79.485;0
+#EC;Manabí
+Boyacá;-0.570;-80.178;0
+#EC;Morona-Santiago Province
+Sevilla Don Bosco;-2.316;-78.101;0
+San Juan Bosco;-3.119;-78.531;0
+#ES;Andalusia
+Bollullos par del Condado;37.341;-6.540;141
+Bornos;36.817;-5.744;78
+Bonares;37.324;-6.681;53
+Setenil de las Bodegas;36.864;-5.182;30
+El Bosque;36.758;-5.505;20
+Borge;36.815;-4.235;9
+#ES;Aragon
+Borja;41.834;-1.533;44
+Boquiñeni;41.848;-1.252;10
+Boltaña;42.446;0.068;9
+Botorrita;41.507;-1.031;5
+Bordón;40.687;-0.322;1
+Bonansa;42.427;0.667;1
+Bordalba;41.417;-2.067;1
+Borau;42.659;-0.588;1
+#ES;Asturias
+Boal;43.432;-6.815;16
+#ES;Balearic Islands
+Vilafranca de Bonany;39.569;3.088;25
+#ES;Cantabria
+Boo;43.431;-3.946;36
+#ES;Castille and León
+Boecillo;41.541;-4.699;26
+Boñar;42.867;-5.324;23
+La Bóveda de Toro;41.344;-5.410;9
+Boceguillas;41.336;-3.638;7
+Boca de Huérgano;42.973;-4.924;6
+Borrenes;42.490;-6.723;5
+Bolaños de Campos;42.007;-5.284;4
+Bohoyo;40.316;-5.443;4
+Bobadilla del Campo;41.204;-5.023;4
+Boada;40.816;-6.306;4
+Borobia;41.665;-1.896;3
+Aldehuela de la Bóveda;40.851;-6.053;3
+Bóveda del Río Almar;40.857;-5.210;3
+Otero de Bodas;41.939;-6.150;2
+Bogajo;40.907;-6.531;2
+Bonilla de la Sierra;40.531;-5.265;2
+Boadilla del Camino;42.259;-4.345;2
+Collazos de Boedo;42.620;-4.483;2
+Bocigas;41.231;-4.681;1
+Calahorra de Boedo;42.574;-4.385;1
+Páramo de Boedo;42.578;-4.400;1
+Bocos de Duero;41.623;-4.070;1
+La Bouza;40.836;-6.796;1
+Borjabad;41.552;-2.366;1
+Santa Cruz de Boedo;42.525;-4.374;0
+Olea de Boedo;42.610;-4.450;0
+San Cristóbal de Boedo;42.542;-4.353;0
+Boada de Campos;41.990;-4.877;0
+#ES;Castille-La Mancha
+Bolaños de Calatrava;38.907;-3.663;125
+El Bonillo;38.950;-2.540;32
+Borox;40.068;-3.738;26
+Bonete;38.871;-1.349;13
+Bogarra;38.581;-2.213;11
+Villanueva de Bogas;39.723;-3.657;8
+Boniches;39.983;-1.617;2
+San Martín de Boniches;39.900;-1.567;1
+Gascueña de Bornova;41.142;-3.019;1
+#ES;Catalonia
+La Bonanova;41.406;2.132;258
+La Bordeta;41.369;2.137;185
+les Borges del Camp;41.167;1.017;18
+Bordils;42.043;2.911;14
+Olesa de Bonesvalls;41.354;1.849;14
+Botarell;41.136;0.989;9
+Bot;41.009;0.384;8
+Borrassà;42.223;2.926;6
+Bonastre;41.220;1.439;5
+Castellfollit del Boix;41.667;1.700;0
+Borredà;42.136;1.994;0
+Bolvir;42.418;1.880;0
+Bovera;41.317;0.650;0
+#ES;Extremadura
+Bodonal de la Sierra;38.148;-6.559;11
+Bohonal de Ibor;39.785;-5.485;5
+Botija;39.345;-6.073;2
+#ES;Galicia
+Boimorto;43.000;-8.133;25
+Boborás;42.433;-8.144;23
+Bóveda;42.624;-7.485;0
+#ES;La Rioja
+Bobadilla;42.319;-2.760;1
+#ES;Madrid
+Puerta Bonita;40.380;-3.739;368
+Boalo;40.716;-3.917;51
+#ES;Valencia
+Bocairent;38.767;-0.617;45
+Borriol;40.042;-0.070;43
+Bolbaite;39.060;-0.675;13
+Bolulla;38.675;-0.112;4
+Bonrepòs i Mirambell;39.517;-0.367;0
+#ET;South Ethiopia Regional State
+Bombe;7.138;37.582;120
+#FI;Uusimaa
+Box;60.310;25.400;10
+#FR;Auvergne-Rhône-Alpes
+Bonneville;46.080;6.407;117
+Bourg-de-Péage;45.032;5.050;101
+Andrézieux-Bouthéon;45.526;4.260;95
+Bourg-Saint-Andéol;44.373;4.644;83
+Bourg-Saint-Maurice;45.615;6.768;81
+Villard-Bonnot;45.235;5.883;74
+Saint-Jean-Bonnefonds;45.456;4.442;61
+Saint-Bonnet-de-Mure;45.690;5.029;59
+Saint-Denis-lès-Bourg;46.202;5.189;49
+Bons-en-Chablais;46.265;6.371;44
+Le Bourget-du-Lac;45.654;5.855;43
+Saint-Jean-de-Bournay;45.501;5.138;42
+Bonson;45.523;4.213;39
+Le Bourg-d'Oisans;45.055;6.034;34
+Boën-sur-Lignon;45.751;4.007;32
+La Boisse;45.843;5.036;30
+Bourg-de-Thizy;46.034;4.299;29
+Bourg-Argental;45.299;4.568;28
+Thizy-les-Bourgs;46.030;4.313;27
+Bourbon-l'Archambault;46.583;3.057;26
+Bonne;46.172;6.324;25
+Le Grand-Bornand;45.942;6.431;23
+Saint-Étienne-du-Bois;46.290;5.295;23
+Boulieu-lès-Annonay;45.271;4.666;22
+La Bourboule;45.588;2.739;22
+Le Bois-d'Oingt;45.917;4.583;22
+Bozel;45.443;6.649;20
+Satolas-et-Bonce;45.694;5.130;18
+Saint-Bonnet-près-Riom;45.930;3.113;17
+Saint-Bonnet-le-Château;45.424;4.067;16
+Boëge;46.207;6.404;16
+Saint-Pierre-de-Bœuf;45.384;4.746;13
+Saint-Bonnet-les-Oules;45.549;4.325;13
+Bouvesse-Quirieu;45.793;5.415;11
+Bonnefamille;45.600;5.125;11
+Bournoncle-Saint-Pierre;45.344;3.318;10
+Bougé-Chambalud;45.331;4.900;10
+Boisset-Saint-Priest;45.513;4.104;10
+Le Petit-Bornand-les-Glières;46.001;6.396;10
+Bourg-Lastic;45.647;2.558;9
+Bogève;46.193;6.421;9
+Saint-Vincent-de-Boisset;46.008;4.122;9
+Bourg-Saint-Christophe;45.887;5.150;9
+Sainte-Agathe-la-Bouteresse;45.738;4.038;9
+Boisset-lès-Montrond;45.627;4.213;8
+Bohas-Meyriat-Rignat;46.160;5.389;8
+Saint-Bonnet-Tronçais;46.660;2.693;8
+Saint-Bonnet-le-Courreau;45.661;3.945;8
+Bouchet;44.299;4.874;7
+Chazey-Bons;45.804;5.682;7
+Saint-Bonnet-de-Rochefort;46.146;3.138;7
+Menthonnex-en-Bornes;46.052;6.173;7
+Boisset;44.783;2.254;7
+Bossey;46.150;6.158;6
+Bourdeaux;44.586;5.136;6
+Saint-Nizier-le-Bouchoux;46.461;5.150;6
+Saint-Bonnet-de-Chavagne;45.126;5.232;6
+Saint-André-de-Boëge;46.189;6.393;6
+Bouzel;45.777;3.317;5
+Boffres;44.921;4.703;5
+Notre-Dame-de-Boisset;46.001;4.133;5
+Le Bouchage;45.672;5.521;5
+#FR;Bourgogne-Franche-Comté
+Bourbon-Lancy;46.622;3.770;55
+Bourogne;47.563;6.917;21
+Saint-Germain-du-Bois;46.753;5.245;18
+Saint-Sernin-du-Bois;46.841;4.433;17
+Bois-d'Amont;46.533;6.138;17
+Sauvigny-les-Bois;46.967;3.272;15
+Dampierre-les-Bois;47.506;6.913;15
+Boussières;47.159;5.903;11
+Égriselles-le-Bocage;48.121;3.182;10
+Bourguignon;47.414;6.780;9
+Bouclans;47.246;6.238;9
+Saint-Bonnet-de-Joux;46.482;4.438;9
+Bonnard;47.924;3.527;8
+Bonnétage;47.200;6.700;7
+Sauvigny-le-Bois;47.514;3.941;7
+Marsannay-le-Bois;47.440;5.096;7
+Bonnay;47.333;6.050;7
+Boyer;46.592;4.884;7
+Boult;47.381;6.001;5
+Saint-Léger-du-Bois;47.014;4.447;5
+#FR;Brittany
+Pleumeur-Bodou;48.773;-3.517;40
+La Bouëxière;48.184;-1.438;40
+Bohars;48.429;-4.514;34
+Bourg-Blanc;48.499;-4.506;32
+Bourgbarré;47.995;-1.615;25
+Bourbriac;48.475;-3.187;23
+Bourg-des-Comptes;47.930;-1.743;22
+Bono;47.640;-2.950;20
+Bodilis;48.530;-4.117;14
+Boisgervilly;48.167;-2.064;14
+Bonnemain;48.467;-1.767;12
+Pocé-les-Bois;48.116;-1.250;11
+La Boussac;48.513;-1.661;11
+Bourseul;48.487;-2.259;10
+Bobital;48.414;-2.104;9
+Boqueho;48.483;-2.961;9
+La Chapelle-Bouëxic;47.929;-1.941;9
+La Bouillie;48.573;-2.437;7
+Boistrudan;47.970;-1.401;5
+Bohal;47.781;-2.439;5
+Saint-Christophe-des-Bois;48.227;-1.247;5
+Botsorhel;48.527;-3.641;5
+#FR;Centre-Val de Loire
+Bourgueil;47.283;0.166;44
+Bonneval;48.183;1.385;42
+Neuville-aux-Bois;48.068;2.054;41
+Boigny-sur-Bionne;47.933;2.017;21
+Bonny-sur-Loire;47.562;2.839;20
+Chilleurs-aux-Bois;48.072;2.135;18
+L'Île-Bouchard;47.117;0.417;18
+Changy-les-Bois;47.858;2.685;14
+Boulleret;47.424;2.873;14
+Saint-Nicolas-de-Bourgueil;47.285;0.127;12
+Boiscommun;48.036;2.383;11
+Boynes;48.118;2.360;11
+Sainte-Geneviève-des-Bois;47.818;2.817;11
+Bouzy-la-Forêt;47.851;2.378;11
+Saint-Aubin-des-Bois;48.465;1.358;10
+Les Bordes;46.981;1.974;10
+Berry-Bouy;47.110;2.289;10
+Bou;47.874;2.047;9
+Bossay-sur-Claise;46.832;0.962;8
+Bouglainval;48.563;1.511;8
+Boisville-la-Saint-Père;48.329;1.693;7
+Bonnée;47.796;2.384;7
+Bourré;47.348;1.227;7
+Saint-Arnoult-des-Bois;48.492;1.263;7
+Ourouer-les-Bourdelins;46.917;2.817;7
+Villiers-au-Bouin;47.575;0.313;6
+Boismorand;47.786;2.719;6
+Méry-ès-Bois;47.315;2.363;6
+Saint-Martin-des-Bois;47.724;0.826;6
+Boulay-les-Barres;47.984;1.782;6
+Neuillay-les-Bois;46.766;1.476;6
+Boissy-lès-Perche;48.685;0.889;6
+Saint-Germain-des-Bois;46.912;2.445;6
+Sury-aux-Bois;47.967;2.341;5
+Le Boulay;47.606;0.859;5
+Mareau-aux-Bois;48.104;2.188;5
+#FR;Corsica
+Borgo;42.555;9.426;55
+Bonifacio;41.387;9.157;28
+#FR;Grand Est
+Boulay-Moselle;49.183;6.500;46
+Bouzonville;49.292;6.534;43
+Bouxières-aux-Dames;48.754;6.163;42
+Bouxwiller;48.825;7.481;40
+Vrigne-aux-Bois;49.737;4.856;36
+Bollwiller;47.858;7.262;36
+Bouligny;49.292;5.742;28
+Bousse;49.278;6.197;23
+Bœrsch;48.477;7.440;23
+Bourbonne-les-Bains;47.953;5.748;22
+Bologne;48.200;5.142;19
+Boulange;49.382;5.950;18
+Boult-sur-Suippe;49.371;4.146;14
+Bouxières-aux-Chênes;48.772;6.262;13
+Bouilly;48.197;4.000;11
+Boofzheim;48.332;7.681;11
+Raon-aux-Bois;48.057;6.521;10
+Bourgogne;49.350;4.071;10
+Boulzicourt;49.696;4.696;10
+Bousbach;49.149;6.950;10
+Bouzy;49.080;4.148;10
+Mont-Bonvillers;49.327;5.835;10
+Le Bonhomme;48.172;7.116;8
+Bourg-Fidèle;49.892;4.541;8
+Boust;49.436;6.192;7
+Bosselshausen;48.805;7.509;7
+La Bourgonce;48.312;6.827;7
+La Chapelle-aux-Bois;48.037;6.334;7
+Saint-Pierre-Bois;48.329;7.363;7
+Saint-Remy-en-Bouzemont-Saint-Genest-et-Isson;48.633;4.650;6
+Bourmont;48.193;5.590;6
+Bourbach-le-Bas;47.775;7.059;6
+Boucheporn;49.141;6.608;6
+Heining-lès-Bouzonville;49.310;6.590;5
+Boursault;49.061;3.845;5
+#FR;Hauts-de-France
+Saint-Martin-Boulogne;50.727;1.619;124
+Bondues;50.702;3.095;113
+Bourbourg;50.948;2.196;71
+Bohain-en-Vermandois;49.987;3.453;63
+Bouchain;50.285;3.315;44
+Bousbecque;50.771;3.085;42
+Boussois;50.289;4.041;36
+Bornel;49.198;2.209;34
+Boves;49.846;2.396;28
+Bouvigny-Boyeffles;50.421;2.672;26
+Boran-sur-Oise;49.167;2.358;22
+Boeschepe;50.800;2.700;21
+Bousies;50.151;3.618;17
+Bourghelles;50.565;3.244;17
+La Capelle-lès-Boulogne;50.733;1.701;16
+Bouvignies;50.436;3.244;16
+Bois-Grenier;50.650;2.874;15
+Hornoy-le-Bourg;49.850;1.900;15
+Villers-Bocage;49.998;2.317;15
+Bollezeele;50.867;2.348;14
+Boué;50.011;3.696;13
+Bourlon;50.177;3.114;13
+Hames-Boucres;50.882;1.843;12
+Bouttencourt;49.937;1.634;10
+Bonneuil-en-Valois;49.285;2.992;10
+Bois-Bernard;50.381;2.911;9
+Saint-Léger-aux-Bois;49.483;2.956;9
+Boissy-Fresnoy;49.164;2.870;8
+Preux-au-Bois;50.165;3.658;8
+Bouvines;50.579;3.189;8
+Bonneuil-les-Eaux;49.679;2.237;8
+Bourseville;50.106;1.526;7
+Bouvaincourt-sur-Bresle;50.030;1.492;7
+Bourg-et-Comin;49.397;3.654;7
+Fontaine-au-Bois;50.142;3.647;7
+Hesdigneul-lès-Boulogne;50.661;1.662;6
+Bouquehault;50.826;1.903;6
+Bonnières;50.243;2.261;6
+Boubers-sur-Canche;50.290;2.236;6
+Bomy;50.574;2.235;6
+Étaves-et-Bocquiaux;49.939;3.456;6
+Bonningues-lès-Ardres;50.793;2.015;6
+Bonningues-lès-Calais;50.890;1.774;6
+Campagne-lès-Boulonnais;50.613;1.995;6
+Borre;50.731;2.585;6
+Bourthes;50.606;1.934;6
+Bourecq;50.572;2.432;5
+Bouin-Plumoison;50.383;1.983;5
+La Bouteille;49.860;3.975;5
+Bours;50.454;2.409;5
+Boismont;50.152;1.685;5
+Bouzincourt;50.026;2.610;5
+Boutavent;49.593;1.799;1
+#FR;New Aquitaine
+Boucau;43.528;-1.466;75
+Artigues-près-Bordeaux;44.859;-0.497;66
+Bon-Encontre;44.186;0.671;61
+Parentis-en-Born;44.352;-1.072;50
+Boé;44.160;0.628;47
+Bort-les-Orgues;45.400;2.496;37
+Bouliac;44.819;-0.503;36
+Bourganeuf;45.954;1.756;34
+Carignan-de-Bordeaux;44.800;-0.483;33
+Bourcefranc-le-Chapus;45.850;-1.150;33
+Chasseneuil-sur-Bonnieure;45.817;0.450;32
+Boyard-Ville;45.967;-1.243;30
+Saint-Caprais-de-Bordeaux;44.751;-0.436;27
+Chef-Boutonne;46.109;-0.070;24
+Le Bois-Plage-en-Ré;46.186;-1.392;24
+Mouthiers-sur-Boëme;45.560;0.124;23
+Bourg;45.041;-0.559;23
+Bosmie-l'Aiguille;45.750;1.200;23
+Bordes;43.236;-0.282;21
+Boisseuil;45.770;1.331;21
+Bonneuil-Matours;46.682;0.570;19
+Bonnes;46.605;0.595;16
+Saint-Georges-du-Bois;46.142;-0.735;16
+Vieux-Boucau-les-Bains;43.786;-1.404;15
+Brioux-sur-Boutonne;46.142;-0.223;15
+Saint-Julien-en-Born;44.063;-1.226;14
+Boutiers-Saint-Trojan;45.713;-0.299;14
+Coussac-Bonneval;45.511;1.324;14
+Boussac;46.348;2.220;14
+Bonnac-la-Côte;45.941;1.285;14
+Le Grand-Bourg;46.160;1.645;13
+Bonnat;46.328;1.904;13
+Tonnay-Boutonne;45.968;-0.707;12
+Bords;45.897;-0.795;12
+Saint-Amant-de-Boixe;45.798;0.134;12
+Boismé;46.775;-0.436;11
+Bourgneuf;46.167;-1.024;11
+Bouillé-Loretz;47.079;-0.272;11
+Bosdarros;43.210;-0.362;10
+Boeil-Bezing;43.222;-0.267;10
+Saint-Bonnet-sur-Gironde;45.355;-0.660;9
+Sainte-Eulalie-en-Born;44.274;-1.183;9
+Coussay-les-Bois;46.808;0.743;9
+Bouëx;45.616;0.319;8
+Magnac-Bourg;45.618;1.431;8
+Saint-Saturnin-du-Bois;46.140;-0.671;8
+Boussac-Bourg;46.361;2.234;8
+Bonnetan;44.821;-0.412;8
+Bourdeilles;45.322;0.586;8
+Bourg-Charente;45.673;-0.221;8
+Bonnut;43.548;-0.764;7
+Saint-Hilaire-Bonneval;45.720;1.374;7
+Lignan-de-Bordeaux;44.796;-0.428;7
+Bougarber;43.398;-0.473;7
+Montreuil-Bonnin;46.552;0.142;7
+Bonzac;45.008;-0.223;7
+Bordères;43.203;-0.221;7
+Saint-Simon-de-Bordes;45.395;-0.454;7
+Saint-Eutrope-de-Born;44.579;0.691;6
+Boisredon;45.314;-0.539;6
+La Petite-Boissière;46.884;-0.742;6
+Bourran;44.343;0.394;6
+Bouresse;46.363;0.607;6
+Bougue;43.890;-0.393;6
+Bouglon;44.393;0.097;6
+Bommes;44.547;-0.357;6
+Boësse;46.976;-0.473;5
+Neuvy-Bouin;46.676;-0.460;5
+Saint-Bonnet-de-Bellac;46.169;0.954;5
+Saint-Julien-aux-Bois;45.130;2.139;5
+Bouniagues;44.759;0.526;5
+Saint-Bonnet-Briance;45.708;1.476;5
+#FR;Normandy
+Bois-Guillaume;49.460;1.122;137
+Bolbec;49.573;0.473;131
+Notre-Dame-de-Bondeville;49.483;1.050;78
+Saint-Léger-du-Bourg-Denis;49.433;1.158;32
+Le Bosc-Roger-en-Roumois;49.283;0.933;32
+Boos;49.388;1.203;30
+Villers-Bocage;49.080;-0.654;30
+Bourgtheroulde-Infreville;49.300;0.883;30
+Bourg-Achard;49.353;0.816;27
+La Bonneville-sur-Iton;49.000;1.033;23
+La Couture-Boussey;48.896;1.405;21
+Le Theil-Bocage;48.883;-0.717;20
+Rouxmesnil-Bouteilles;49.906;1.080;18
+Saint-Martin-de-Boscherville;49.444;0.963;15
+Fontaine-le-Bourg;49.565;1.164;15
+Bosc-le-Hard;49.627;1.175;14
+Saint-Gatien-des-Bois;49.350;0.183;12
+Bourth;48.768;0.809;12
+Bourguébus;49.122;-0.298;11
+Bouville;49.562;0.895;10
+Le Bény-Bocage;48.937;-0.839;10
+Saint-Bômer-les-Forges;48.644;-0.633;10
+Saint-Pierre-du-Bosguérard;49.263;0.883;9
+Bouquetot;49.363;0.783;9
+Bois-le-Roi;48.862;1.343;9
+Noyers-Bocage;49.122;-0.567;9
+Boulleville;49.372;0.391;8
+La Bouille;49.350;0.933;8
+Bosc-Guérard-Saint-Adrien;49.541;1.117;8
+Saint-Didier-des-Bois;49.238;1.032;8
+Bourneville;49.391;0.617;8
+Le Bocasse;49.600;1.083;7
+Saint-Samson-de-Bonfossé;49.049;-1.129;7
+Boissey-le-Châtel;49.271;0.784;7
+Bois-Jérôme-Saint-Ouen;49.104;1.535;7
+Boisemont;49.288;1.500;7
+Bourg-Beaudouin;49.387;1.309;7
+Sainte-Hélène-Bondeville;49.775;0.461;7
+Bonneville-la-Louvet;49.272;0.332;7
+Villy-Bocage;49.096;-0.643;7
+Bonnebosq;49.204;0.078;7
+Saint-Ébremond-de-Bonfossé;49.068;-1.150;7
+Bois-Arnault;48.815;0.731;7
+Cesny-Bois-Halbout;48.989;-0.395;7
+Bouafles;49.213;1.388;7
+Boucé;48.647;-0.090;6
+La Ferrière-Bochard;48.413;-0.034;6
+Le Boulay-Morin;49.083;1.183;6
+Bordeaux-Saint-Clair;49.701;0.254;6
+Bosgouet;49.354;0.856;6
+Boulon;49.047;-0.393;6
+Teurthéville-Bocage;49.592;-1.397;6
+Coulouvray-Boisbenâtre;48.787;-1.110;5
+Saint-Manvieu-Bocage;48.826;-0.978;5
+Bosville;49.755;0.688;5
+Saint-Martin-de-Bonfossé;49.053;-1.170;5
+Bolleville;49.600;0.565;5
+Bosguérard-de-Marcouville;49.271;0.835;5
+#FR;Occitanie
+Bompas;42.731;2.933;76
+Bouillargues;43.800;4.428;57
+Le Boulou;42.524;2.833;50
+Bouloc;43.782;1.405;33
+Boujan-sur-Libron;43.371;3.247;30
+Bozouls;44.472;2.725;24
+Boisset;44.048;4.009;22
+Boisseron;43.758;4.080;22
+Boulogne-sur-Gesse;43.288;0.648;17
+Le Bousquet-d'Orb;43.693;3.166;16
+Bouzigues;43.448;3.658;14
+Bout-du-Pont-de-Larn;43.501;2.404;11
+Villeneuve-lès-Bouloc;43.769;1.426;11
+Mirandol-Bourgnounac;44.142;2.167;11
+Boussens;43.176;0.972;10
+Bourg-Saint-Bernard;43.602;1.713;9
+Prat-Bonrepaux;43.033;1.017;9
+Le Bosc;43.710;3.385;8
+Bolquère;42.503;2.076;8
+Bours;43.277;0.093;7
+Bouleternère;42.650;2.587;7
+Bonnac;43.166;1.592;7
+Boucoiran;43.995;4.186;7
+Bonrepos-sur-Aussonnelle;43.546;1.149;7
+Boutenac;43.148;2.791;6
+Saint-Bonnet-du-Gard;43.927;4.544;6
+Boudou;44.096;1.014;6
+Bordes;43.201;0.225;6
+Bourret;43.944;1.168;6
+Les Bordes-sur-Arize;43.105;1.370;5
+Boisse-Penchot;44.592;2.207;5
+Boissières;43.775;4.234;5
+#FR;Pays de la Loire
+Bouchemaine;47.422;-0.609;65
+Bouaye;47.143;-1.689;57
+Le Loroux-Bottereau;47.238;-1.350;53
+Bonchamp-lès-Laval;48.074;-0.702;51
+Saint-Jean-de-Boiseau;47.194;-1.725;49
+Bonnétable;48.179;0.426;42
+Saint-Gildas-des-Bois;47.516;-2.037;32
+Le Boupère;46.796;-0.926;30
+Les Lucs-sur-Boulogne;46.844;-1.494;29
+Bournezeau;46.636;-1.172;28
+Saint-Florent-des-Bois;46.594;-1.316;27
+Saint-Christophe-du-Bois;47.029;-0.945;27
+Bouvron;47.418;-1.849;26
+Bourgneuf-en-Retz;47.043;-1.953;26
+Boussay;47.044;-1.187;26
+Saint-Philbert-de-Bouaine;46.987;-1.520;24
+Bouin;46.974;-1.998;24
+Bouloire;47.974;0.548;20
+Boufféré;46.962;-1.340;19
+Saint-Georges-du-Bois;47.973;0.100;18
+Bourg de Joué-sur-Erdre;47.496;-1.420;18
+La Boissière-de-Montaigu;46.951;-1.192;17
+Le Bourgneuf-la-Forêt;48.164;-0.971;16
+Saint-Étienne-du-Bois;46.831;-1.595;15
+Saint-Léger-des-Bois;47.461;-0.710;15
+Bois-de-Céné;46.938;-1.886;14
+Bouzillé;47.337;-1.111;14
+La Bohalle;47.421;-0.397;13
+Saint-Malô-du-Bois;46.929;-0.900;13
+La Boissière-des-Landes;46.564;-1.459;12
+Saint-Cyr-en-Bourg;47.195;-0.061;11
+Grez-en-Bouère;47.874;-0.522;10
+Bouère;47.864;-0.479;9
+Saint-Augustin-des-Bois;47.459;-0.796;9
+Assé-le-Boisne;48.323;-0.008;9
+La Chapelle-du-Bois;48.221;0.593;8
+Bourgneuf-en-Mauges;47.312;-0.835;7
+Saint-Martin-du-Bois;47.707;-0.742;7
+Bouée;47.320;-1.910;7
+Botz-en-Mauges;47.307;-1.001;7
+Bouillé-Ménard;47.742;-0.968;7
+Thouarsais-Bouildroux;46.620;-0.880;7
+Bourneau;46.540;-0.817;7
+Chanteloup-les-Bois;47.095;-0.685;7
+Boëssé-le-Sec;48.135;0.564;6
+Bourgon;48.167;-1.067;6
+Saint-Paul-du-Bois;47.081;-0.545;6
+Bouessay;47.875;-0.393;6
+Boulogne;46.793;-1.319;6
+Bonnœuvre;47.533;-1.233;5
+Bouchamps-lès-Craon;47.815;-0.993;5
+Bocé;47.507;-0.082;5
+Saint-Léonard-des-Bois;48.353;-0.078;5
+Saint-Jean-du-Bois;47.873;-0.039;5
+#FR;Provence-Alpes-Côte d'Azur
+Bollène;44.281;4.749;147
+Bouc-Bel-Air;43.452;5.413;132
+Bon-Secours;43.319;5.384;113
+Don Bosco;43.708;7.280;69
+Bormes-les-Mimosas;43.152;6.342;69
+Bonneveine;43.250;5.383;51
+La Bouilladisse;43.396;5.593;51
+Borel;43.365;5.367;44
+Marseille Bompard;43.281;5.361;42
+Quartier de Mont-Boron;43.694;7.303;19
+Saint-Bonnet-en-Champsaur;44.683;6.083;16
+Boulbon;43.862;4.694;16
+Bonnieux;43.824;5.308;14
+Bonson;43.863;7.190;6
+#FR;Île-de-France
+Bois-d'Arcy;48.800;2.023;135
+Le Bourget;48.934;2.436;127
+Bondoufle;48.613;2.378;96
+Bougival;48.862;2.141;89
+Le Plessis-Bouchard;49.000;2.233;74
+Boussy-Saint-Antoine;48.691;2.531;68
+La Ville-du-Bois;48.655;2.268;62
+Bois-le-Roi;48.473;2.705;59
+Bouffémont;49.044;2.298;57
+Bonnières-sur-Seine;49.035;1.578;42
+Boissise-le-Roi;48.525;2.570;40
+Boissy-sous-Saint-Yon;48.554;2.212;38
+Boutigny-sur-Essonne;48.433;2.383;32
+Bourron-Marlotte;48.341;2.700;31
+Boissy-le-Châtel;48.821;3.137;29
+Bouafle;48.965;1.901;21
+Bonnelles;48.618;2.029;21
+Bouray-sur-Juine;48.520;2.300;20
+Lorrez-le-Bocage-Préaux;48.233;2.900;14
+Bouleurs;48.882;2.907;14
+Boissy-le-Cutté;48.470;2.283;13
+Bombon;48.572;2.861;10
+Boissise-la-Bertrand;48.528;2.589;10
+Boutigny;48.920;2.930;9
+La Celle-les-Bordes;48.636;1.953;9
+Bonneuil-en-France;48.974;2.432;8
+Soisy-Bouy;48.512;3.295;8
+La Boissière-École;48.680;1.651;8
+Boisemont;49.025;2.006;7
+Bougligny;48.197;2.658;7
+Breuil-Bois-Robert;48.946;1.717;7
+Boissy-le-Sec;48.479;2.090;7
+Bouville;48.566;2.071;7
+Villaines-sous-Bois;49.076;2.358;6
+Boullay-les-Troux;48.679;2.049;6
+Boissy-Mauvoisin;48.963;1.578;6
+Villeneuve-les-Bordes;48.483;3.049;6
+Buno-Bonnevaux;48.356;2.387;5
+Boissy-sans-Avoir;48.817;1.800;5
+#GA;Haut-Ogooué
+Bongoville;-1.647;13.863;32
+Boumango;-2.227;13.614;13
+#GA;Ogooué-Ivindo
+Booué;-0.092;11.938;73
+#GB;England
+Bow;51.526;-0.017;277
+Bourne;52.767;-0.383;140
+The Boldons;54.943;-1.453;136
+Bolton upon Dearne;53.517;-1.317;132
+Bolsover;53.228;-1.292;118
+Great Bookham;51.279;-0.374;114
+Boughton;53.200;-0.983;101
+Little Bookham;51.281;-0.391;80
+Bollington;53.294;-2.110;70
+Bolton le Sands;54.096;-2.800;70
+Bowdon;53.376;-2.365;62
+Boston Spa;53.904;-1.345;61
+Borrowash;52.907;-1.384;57
+Bourne End;51.576;-0.713;53
+Bovingdon;51.723;-0.537;53
+East Boldon;54.945;-1.428;50
+Bovey Tracey;50.593;-3.675;47
+Borough Green;51.292;0.305;43
+Boroughbridge;54.090;-1.401;42
+Bowburn;54.739;-1.525;39
+Theydon Bois;51.674;0.098;38
+Bottesford;52.941;-0.801;33
+Bourton on the Water;51.886;-1.755;33
+Boreham;51.199;-2.166;33
+Boreham;51.760;0.541;32
+Boxgrove;50.859;-0.714;31
+Chesham Bois;51.708;-0.614;30
+Bosham;50.831;-0.854;26
+Bovington Camp;50.698;-2.235;26
+Botley;50.914;-1.270;26
+Bottisham;52.223;0.259;22
+Market Bosworth;52.624;-1.402;21
+Bozeat;52.223;-0.673;21
+Botesdale;52.342;1.004;17
+Bourton;51.074;-2.328;15
+Bodle Street;50.913;0.343;14
+Sutton Bonington;52.821;-1.250;12
+Boosbeck;54.543;-0.981;12
+Bow;50.800;-3.817;11
+Husbands Bosworth;52.452;-1.056;10
+Boxted;51.949;0.910;10
+Boxford;52.029;0.859;10
+Bonsall;53.121;-1.585;8
+Borden;51.334;0.700;7
+Flax Bourton;51.421;-2.705;7
+St Mary Bourne;51.254;-1.403;7
+Bourn;52.192;-0.064;7
+Boscastle;50.684;-4.693;6
+Bolney;50.995;-0.203;6
+Bow Brickhill;52.003;-0.681;6
+Boars Hill;51.716;-1.293;6
+Bonby;53.625;-0.485;5
+Boyton;50.700;-4.383;0
+Boynton;54.097;-0.265;0
+Boxley;51.302;0.542;0
+Box;51.415;-2.246;0
+Bowes;54.516;-2.016;0
+Bower Chalke;51.000;-1.967;0
+Bottesford;53.550;-0.650;0
+Bodenham;52.150;-2.683;0
+Boyton;51.155;-2.071;0
+#GB;Northern Ireland
+Londonderry County Borough;54.997;-7.309;872
+#GB;Scotland
+Bo’ness;56.017;-3.617;148
+Bonhill;55.979;-4.564;92
+Bothwell;55.803;-4.068;64
+Bonnybridge;56.002;-3.889;53
+Saint Boswells;55.573;-2.644;14
+Newtown St Boswells;55.579;-2.669;13
+Boddam;57.471;-1.780;13
+Bowmore;55.756;-6.284;8
+Bowertower;58.533;-3.317;6
+High Bonnybridge;55.993;-3.876;6
+Bowling;55.932;-4.490;5
+Boat of Garten;57.250;-3.756;5
+#GB;Wales
+Bodelwyddan;53.268;-3.501;18
+Bow Street;52.442;-4.028;16
+Tal-y-bont;52.775;-4.092;15
+Borth;52.489;-4.050;13
+Bodedern;53.292;-4.503;11
+Bontnewydd;53.116;-4.268;10
+#GE;Kvemo Kartli
+Bolnisi;41.451;44.538;85
+#GE;Samtskhe-Javakheti
+Borjomi;41.847;43.397;112
+#GG;St Pierre du Bois
+Saint Pierre du Bois Parish;49.454;-2.638;20
+#GN;Boké Region
+Boffa;10.167;-14.033;100
+#GP;Guadeloupe
+Grand-Bourg;15.884;-61.315;59
+#GR;Ionian Islands
+Bókhali;37.792;20.892;9
+#GR;Peloponnese
+Boláti;37.956;22.791;8
+#GR;West Greece
+Boúka;38.927;21.142;6
+#GW;Bolama
+Bolama;11.577;-15.476;108
+#HN;Colón Department
+Bonito Oriental;15.748;-85.736;37
+#HN;Comayagua Department
+Río Bonito;14.767;-87.883;11
+#HN;Cortés Department
+San José del Boquerón;15.519;-87.898;14
+#HR;Brod-Posavina
+Gornji Bogičevci;45.259;17.236;5
+#HR;Karlovac
+Bosiljevo;45.413;15.288;0
+Krč Bosiljevski;45.406;15.276;0
+#HR;Split-Dalmatia
+Bol;43.262;16.655;17
+#HR;Virovitica-Podravina
+Borova;45.786;17.462;6
+#HR;Vukovar-Srijem
+Borovo;45.405;18.976;36
+Bošnjaci;45.050;18.756;29
+Bobota;45.421;18.854;12
+Bogdanovci;45.341;18.931;6
+#HT;Nord
+Borgne;19.845;-72.523;43
+#HT;Nord-Ouest
+Bombardopolis;19.691;-73.338;20
+#HU;Baranya
+Bóly;45.967;18.518;36
+#HU;Borsod-Abaúj-Zemplén
+Borsodnádasd;48.117;20.250;28
+Bőcs;48.050;20.967;27
+Boldva;48.217;20.800;25
+Bogács;47.900;20.533;21
+Borsodszentgyörgy;48.183;20.200;10
+Borsodbóta;48.217;20.400;8
+#HU;Budapest
+Bókaytelep;47.438;19.181;51
+#HU;Bács-Kiskun
+Bócsa;46.610;19.484;18
+Borota;46.266;19.223;13
+#HU;Csongrád
+Bordány;46.318;19.923;31
+#HU;Fejér
+Bodajk;47.324;18.233;41
+#HU;Győr-Moson-Sopron
+Bőny;47.650;17.870;22
+Bősárkány;47.688;17.250;22
+#HU;Heves County
+Boldog;47.603;19.688;31
+#HU;Komárom-Esztergom
+Bokod;47.492;18.247;22
+#HU;Nógrád
+Borsosberény;47.974;19.117;8
+#HU;Somogy County
+Böhönye;46.413;17.380;24
+Bolhó;46.039;17.297;7
+#HU;Szabolcs-Szatmár-Bereg
+Bököny;47.733;21.750;33
+#HU;Tolna County
+Bonyhád;46.299;18.530;142
+Bölcske;46.741;18.967;29
+Bogyiszló;46.386;18.830;23
+#HU;Veszprém
+Bő;47.368;16.815;7
+#ID;Bali
+Banjar Bonyoh;-8.310;115.323;0
+Banjar Bongangede;-8.558;115.120;0
+Bongancina Kaja;-8.334;114.949;0
+#ID;Banten
+Bolang;-6.766;105.993;0
+Bojongmanik Girang;-6.584;106.166;0
+Bojong;-6.162;106.090;0
+Bojonegara;-5.970;106.096;0
+Bojen Kulon;-6.564;105.788;0
+Bongbong;-6.394;105.950;0
+Bogor;-6.331;105.868;0
+Bojongpinang;-6.361;105.946;0
+Bojongseler;-6.143;106.034;0
+Bojongsarung;-6.622;106.387;0
+#ID;Central Java
+Bonang;-6.662;111.467;0
+Bogorejo;-6.940;111.519;0
+Boto;-7.004;111.389;0
+Botoh;-7.092;111.472;0
+Boto;-6.810;111.195;0
+Bodeh;-6.836;111.132;0
+Bonagung;-6.661;111.089;0
+Bongsri;-6.728;111.049;0
+Bogorame;-6.766;111.357;0
+Bogorejo;-6.938;111.328;0
+Bocowanti;-6.971;111.320;0
+Bogorejo;-6.728;111.560;0
+Bojongsari;-7.311;108.763;0
+#ID;Central Papua
+Bomomani;-4.066;135.818;0
+#ID;Central Sulawesi
+Bokat;1.088;121.502;0
+#ID;East Java
+Boro Utara;-8.102;112.609;0
+Bokor;-8.005;112.742;0
+Bonorejo;-7.183;111.679;0
+Boreng;-8.129;113.260;0
+Boncong;-6.772;111.736;0
+Borehbangle;-6.867;111.971;0
+Bonggol Satu;-6.901;112.010;0
+Boto;-6.916;112.002;0
+Bogorejo;-6.908;112.148;0
+Boho;-6.907;112.209;0
+Bolo;-6.962;112.523;0
+Boncis;-8.264;112.870;0
+Bonsari;-8.373;113.604;0
+Bogoran;-8.182;111.661;0
+Boro;-8.017;111.777;0
+Bolorejo;-8.053;111.862;0
+Boneng;-8.049;111.868;0
+Bong;-7.226;113.500;0
+#ID;East Kalimantan
+Bontang Baru;0.119;117.487;0
+#ID;East Nusa Tenggara
+Borong;-8.812;120.610;0
+Bondokodi;-9.594;118.993;0
+Boleng;-8.383;123.295;0
+Bola;-8.742;122.296;0
+Bokong Timur;-9.973;124.061;0
+Boawae;-8.764;121.169;0
+Boafeo;-8.690;121.626;0
+Boanio;-8.637;121.323;0
+Borik;-8.844;120.250;0
+Boujawa;-8.734;121.633;0
+Bogorawatu;-9.749;119.327;0
+Bombu;-8.691;120.516;0
+Boganatar;-8.504;122.641;0
+Boru;-8.525;122.711;0
+Bondoboghila;-9.412;119.353;0
+Bolubewa;-9.533;119.714;0
+Bolengpulau;-8.438;119.994;0
+Bongewu;-8.778;120.954;0
+Bogenga;-8.777;120.961;0
+Bojawa;-8.834;120.959;0
+Bosiko;-8.810;120.991;0
+Bogi;-10.616;121.574;0
+Bolou;-10.498;121.973;0
+Bonipoi;-10.162;123.580;0
+Bonik;-10.202;123.606;0
+Bolok;-10.225;123.519;0
+Bonak;-9.895;123.896;0
+Bone;-9.814;124.464;0
+Bosen;-9.719;124.288;0
+Boitimu;-10.226;124.002;0
+Bonefatu;-9.678;124.709;0
+Boto;-8.508;123.376;0
+Bonggor;-9.559;118.940;0
+#ID;North Maluku
+Bobong;-1.946;124.384;0
+#ID;North Sulawesi
+Boroko;0.908;123.268;0
+Bolaang;0.941;124.156;0
+Bolangitang;0.907;123.307;0
+#ID;North Sumatra
+Tomok Bolon;2.652;98.861;100
+Siborong-Borong;2.213;98.973;0
+#ID;Papua
+Bosnik;-1.157;136.228;0
+Botawa;-2.210;136.447;0
+#ID;South Sulawesi
+Bonebone;-2.600;120.519;0
+#ID;West Java
+Bojongjengkol;-7.093;106.766;0
+Bojonghaur;-7.127;106.742;0
+Bojonggenteng;-7.288;106.622;0
+Bojong;-7.596;107.735;0
+Bojong;-7.547;108.494;0
+Bojong;-7.347;108.432;0
+Bojonggaling;-6.997;106.641;0
+Bokor;-7.525;107.613;0
+Bojongjengkol;-7.008;106.691;0
+Bojongduren;-7.061;106.819;0
+Bojonglarang;-7.261;107.003;0
+Bojongloa;-7.320;107.933;0
+Bojongkalapa;-7.186;107.956;0
+Bojongnangka;-7.332;108.250;0
+Bojongbenteng;-7.128;108.210;0
+Desa Borogojol;-7.044;108.182;0
+Bojongsari;-7.680;108.272;0
+Bojongsari;-7.391;108.309;0
+Bojong;-7.386;108.494;0
+Bojongmalang;-7.398;108.463;0
+Bojongsari;-7.070;108.385;0
+Bojong;-7.116;108.437;0
+Bobojong;-7.407;108.586;0
+Bojongaren;-7.644;108.645;0
+#ID;West Nusa Tenggara
+Bodak;-8.654;116.310;0
+Bongkemalik;-8.631;116.528;0
+Boal Atas;-8.791;117.963;0
+Bombo;-8.613;119.013;0
+Boro;-8.369;118.277;0
+#ID;West Papua
+Bofuer;-3.011;133.763;0
+#ID;West Sumatra
+Bonjol;-0.018;100.227;0
+#IE;Connacht
+Boyle;53.967;-8.300;26
+#IE;Leinster
+Booterstown;53.304;-6.200;71
+Bonnybrook;53.398;-6.207;46
+Borris;52.600;-6.918;7
+Borris in Ossory;52.936;-7.636;5
+#IE;Munster
+Borrisokane;52.995;-8.128;9
+Borrisoleigh;52.752;-7.953;7
+Boston;53.031;-8.932;6
+#IL;Southern District
+‘En Boqeq;31.199;35.363;14
+#IN;Andhra Pradesh
+Bowluvada;17.745;82.989;50
+Bommidi;16.801;81.470;24
+#IN;Arunachal Pradesh
+Bomdila;27.265;92.425;84
+Boleng;28.334;94.962;30
+#IN;Assam
+New Bongaigaon Railway Colony;26.477;90.536;149
+Bokākhāt;26.640;93.601;101
+Borpukhuri;26.016;92.845;83
+Bohari;26.254;91.139;83
+Borgolai Grant No.11;27.287;95.715;52
+Laharijan Natun Bosti;25.912;93.691;25
+#IN;Chhattisgarh
+Borigumma;19.047;82.553;98
+Borla;22.164;81.219;57
+#IN;Goa
+Borim;15.367;74.000;83
+#IN;Gujarat
+Bodeli;22.273;73.716;122
+#IN;Jharkhand
+Borio;25.034;87.593;70
+Bongabār;23.701;85.524;52
+#IN;Karnataka
+Bogādi;12.303;76.598;90
+Bondantila;12.904;74.925;59
+Bobruwada;14.653;74.294;54
+#IN;Madhya Pradesh
+Bodri;23.165;81.433;145
+Bora;23.659;76.811;99
+Borgaon;21.561;78.813;75
+#IN;Maharashtra
+Borkherī;20.948;79.015;133
+Borī;20.912;79.004;121
+Borlai Panchaitan;18.170;73.004;70
+Borivali Tarf Rahur;19.375;73.179;58
+#IN;Mizoram
+Bondukbangsora;22.030;92.630;6
+#IN;Odisha
+Bolānīkhodān;22.113;85.336;119
+Bonaigarh;21.822;84.952;71
+Borigam;19.359;84.806;49
+#IN;Punjab
+Boh;30.381;76.880;85
+Boparai;31.169;75.515;35
+#IN;Rajasthan
+Borāj;26.454;74.610;88
+Borkhera;25.521;75.640;34
+#IN;Tamil Nadu
+Bommināyakkanpatti;11.682;78.055;124
+#IN;Telangana
+Boyāpalli;16.781;77.991;92
+Bontapalli;17.662;78.364;66
+#IR;
+Tunb-e Bozorg;26.263;55.319;7
+#IR;Alborz Province
+‘Abbāsābād-e Bozorg;35.864;50.727;7
+#IR;Bushehr
+Bondārūz;29.226;51.213;37
+Boneh Gaz;28.946;51.114;33
+Bozbāz;27.467;52.721;23
+Bonyād;28.318;51.546;8
+#IR;Chaharmahal and Bakhtiari
+Boldājī;31.938;51.051;120
+#IR;East Azerbaijan
+Ravesht-e Bozorg;37.373;46.111;22
+#IR;Fars
+Do Borjī;28.307;55.193;29
+Shamsābād-e Borzū;29.966;52.853;13
+#IR;Gilan Province
+Kenār Sar-e Bozorg;37.309;49.791;14
+#IR;Hamadan Province
+Āq Bolāgh-e Āqdāgh;35.612;48.442;14
+Bohrāz;34.692;48.085;9
+Farrokh Bolāgh;35.234;48.479;5
+#IR;Hormozgan
+Bostānū;27.081;56.000;18
+Bondārān;26.615;57.091;6
+#IR;Isfahan
+Bolţāq;33.155;49.996;15
+Bolemīr;32.883;50.440;6
+#IR;Kerman
+Do Boneh;28.574;57.792;32
+#IR;Kermanshah Province
+Boncheleh;34.801;46.588;6
+#IR;Khuzestan
+Bostān;31.719;47.991;85
+Boneh-ye ‘Alvān;32.112;48.459;69
+Koreyt-e Borūmī;31.281;48.820;16
+Dasht-e Bozorg;32.118;48.925;9
+Boneh-ye Ākhūnd;31.264;49.627;7
+#IR;Lorestan Province
+Bolūrān;33.557;47.300;7
+Borjeleh;33.418;49.439;6
+#IR;Māzandarān
+Boneh Kenār;36.653;52.505;13
+#IR;North Khorasan
+Borj;37.442;57.353;7
+#IR;Razavi Khorasan
+Chahār Borj;36.462;59.482;45
+Borzeshābād;36.372;59.768;13
+#IR;Sistan and Baluchestan
+Bonjār;31.043;61.568;38
+#IR;South Khorasan Province
+Bosţāq;33.753;58.542;9
+#IR;Tehran
+Lavāsān-e Bozorg;35.824;51.781;9
+Qal‘eh Boland;35.211;51.786;7
+#IR;West Azerbaijan
+Chahār Borj;37.125;45.978;94
+Deh Shams-e Bozorg;36.987;45.208;8
+Bozveh;37.509;45.029;6
+#IS;West
+Borgarnes;64.538;-21.921;19
+Borgarnes;64.562;-21.901;19
+#IS;Westfjords
+Bolungarvík;66.159;-23.249;10
+#IT;Abruzzo
+Borgo Santa Maria Immacolata;42.612;14.046;25
+Rocca di Botte;42.031;13.072;7
+Bomba;42.033;14.367;7
+Borrello;41.917;14.305;4
+Bolognano;42.218;13.960;2
+#IT;Aosta Valley
+Pont-Bozet;45.607;7.686;1
+#IT;Apulia
+Bovino;41.249;15.339;33
+Botrugno;40.064;18.323;27
+Borgagne;40.241;18.377;21
+Monti d'Arena-Bosco Caggione;40.355;17.364;14
+Borgo Celano;41.704;15.657;5
+Borgo Fra' Diavolo;40.886;16.725;5
+#IT;Calabria
+Bovalino Superiore;38.169;16.158;84
+Bovalino;38.154;16.172;75
+Laureana di Borrello;38.492;16.084;49
+Botricello;38.930;16.858;48
+Borgia;38.826;16.508;41
+Bova Marina;37.935;15.917;39
+Bocchigliero;39.419;16.751;15
+Borgata Marina;39.971;16.621;10
+Bosco-Belloro;38.142;16.126;10
+Laino Borgo;39.954;15.973;10
+Bosco Sant'Ippolito;38.135;16.141;10
+Bosco-Strisce;38.463;15.939;9
+Bonifati;39.586;15.902;7
+Bova;37.995;15.932;2
+#IT;Campania
+Boscotrecase;40.773;14.462;103
+Lancusi-Penta-Bolano;40.761;14.785;58
+Borgo;40.840;14.784;14
+Bonito;41.099;15.001;12
+Bonea;41.073;14.617;11
+Cafasso-Borgo Nuovo;40.438;15.011;9
+Iannassi-Bosco Perrotta;41.091;14.834;9
+Borgo Carillia;40.533;15.062;8
+#IT;Emilia-Romagna
+Castel Bolognese;44.320;11.799;75
+Bondeno;44.889;11.415;75
+Borgonovo Valtidone;45.014;9.443;58
+Sant'Agata Bolognese;44.660;11.133;56
+Borgo Val di Taro;44.489;9.769;55
+Boretto;44.902;10.551;51
+Borgonuovo;44.436;11.271;42
+Bomporto;44.734;11.037;35
+Castel Guelfo di Bologna;44.432;11.676;25
+Bobbio;44.768;9.384;23
+Borgo Tossignano;44.282;11.597;22
+San Bartolomeo In Bosco;44.731;11.636;20
+Bosco Mesola;44.876;12.231;20
+Borello;44.058;12.180;19
+Sala Bolognese;44.614;11.257;17
+Borzano;44.604;10.637;13
+Bora Bassa;44.046;12.181;11
+Boara;44.864;11.685;9
+Botteghino;44.744;10.364;9
+Bosco;44.623;10.671;7
+Boschi;44.692;11.557;5
+Borghi;44.032;12.356;4
+Bore;44.719;9.792;3
+#IT;Friuli Venezia Giulia
+Bordano;46.315;13.105;6
+#IT;Lazio
+Bolsena;42.643;11.985;35
+Borgo Hermada;41.306;13.172;30
+Borgo;41.902;12.462;27
+Borgo San Michele;41.438;12.974;21
+Borgo Sabotino-Foce Verde;41.417;12.833;20
+Borgo Podgora;41.515;12.854;16
+Bomarzo;42.483;12.250;16
+La Botte;41.982;12.768;16
+Borgo Grappa;41.402;12.961;11
+Borgo Lotti;41.764;12.555;10
+Borgo Quinzio;42.163;12.713;9
+Borgo Carso;41.535;12.889;9
+Boville Ernica;41.643;13.473;9
+Borgo Montello;41.511;12.775;9
+Borgo Piave;41.482;12.863;9
+Borgo Velino;42.405;13.056;9
+Borgorose;42.191;13.233;8
+Borgo Bainsizza;41.484;12.793;7
+Borgo Faiti;41.467;13.000;7
+Borgo Santa Maria;41.462;12.798;6
+Borgo San Pietro;42.495;12.882;6
+Borgo Santa Maria;42.154;12.680;6
+Borgo Vodice;41.339;13.103;6
+Borgo Flora;41.550;12.830;5
+Borbona;42.509;13.132;5
+#IT;Liguria
+Bordighera;43.781;7.665;90
+Borghetto Santo Spirito;44.112;8.241;49
+Bogliasco;44.381;9.069;37
+Bormida-Genepro;44.391;8.200;34
+Boissano;44.136;8.222;22
+Borgio;44.159;8.308;22
+Borgo Fornari-Pieve;44.589;8.937;12
+Piano di Valeriano-Bottagna;44.152;9.874;9
+Borzonasca;44.420;9.389;8
+Bolano;44.188;9.895;7
+Borgo Sant'Agata;43.904;8.010;6
+Borghetto di Vara;44.224;9.721;6
+Bonassola;44.183;9.584;6
+Bormida;44.278;8.232;5
+Borgomaro;43.975;7.944;4
+Bocco;44.351;9.303;3
+Borgo di Ranzo;44.060;8.015;2
+Nasino-Borgo;44.114;8.032;2
+Borghetto d'Arroscia;44.057;7.981;1
+#IT;Lombardy
+Darfo Boario Terme;45.892;10.189;149
+Bovisa;45.506;9.165;140
+Botticino;45.530;10.311;98
+Pessano Con Bornago;45.549;9.381;85
+Borgosatollo;45.477;10.240;85
+Torre Boldone;45.717;9.708;81
+Bovezzo;45.590;10.242;75
+Bovisasca;45.517;9.157;73
+Bonate Sopra;45.682;9.560;71
+Bonate Sotto;45.668;9.559;62
+Boltiere;45.601;9.578;56
+Bolgare;45.632;9.814;54
+Bottanuco;45.639;9.509;51
+Bozzolo;45.103;10.480;40
+Boffalora Sopra Ticino;45.467;8.831;40
+San Bovio-San Felice;45.463;9.313;40
+Bormio;46.467;10.370;39
+Bolladello-Peveranza;45.686;8.845;39
+Borgo San Giacomo;45.348;9.968;37
+Borghetto Lodigiano;45.213;9.499;33
+Bosisio Parini;45.801;9.290;32
+Bornato;45.594;10.041;30
+Borgarello;45.241;9.141;25
+Borno;45.947;10.202;25
+Varano Borghi;45.774;8.704;24
+Bodio;45.790;8.751;21
+Borgo San Giovanni;45.278;9.435;21
+Bodio Lomnago;45.789;8.751;20
+Boschetto;45.166;10.027;18
+Boffalora d'Adda;45.359;9.496;17
+Camnago-Boscone;45.805;8.979;15
+Castelnuovo Bocca d'Adda;45.111;9.864;14
+Nigoline-Bonomelli;45.629;9.987;14
+Bornasco;45.267;9.218;14
+Bovegno;45.791;10.270;13
+Bonemerse;45.114;10.077;13
+Bosco Ex Parmigiano;45.107;10.039;12
+Bondeno;44.936;10.860;12
+Borgoforte;45.052;10.750;10
+Borgo di Terzo;45.721;9.891;10
+Bossico;45.828;10.045;10
+Castelnuovo Bozzente;45.765;8.944;9
+Cingia de' Botti;45.085;10.275;8
+Boffetto;46.160;9.956;8
+Botta;45.768;9.614;8
+Botta;45.832;9.533;8
+Bondanello;44.959;10.946;7
+Borgo San Siro;45.235;8.913;7
+Borgonuovo;46.329;9.438;7
+Parco Bosco in Citta;45.484;9.086;6
+Bordolano;45.292;9.987;6
+Bondione;46.035;10.008;6
+Turago Bordone;45.293;9.168;6
+Bolzone;45.334;9.662;6
+Bottaiano;45.416;9.742;6
+San Michele in Bosco;45.112;10.571;5
+Borgonato;45.621;10.018;5
+Borgofranco sul Po;45.047;11.209;4
+Borgo Priolo;44.966;9.148;2
+Borgoratto Mormorolo;44.929;9.194;1
+Bosnasco;45.064;9.357;1
+#IT;Molise
+Bojano;41.485;14.471;60
+Bonefro;41.705;14.934;14
+#IT;Piedmont
+Borgo San Paolo;45.060;7.645;334
+Borgo Vittoria;45.102;7.679;148
+Borgata Paradiso;45.076;7.602;120
+Borgaro Torinese;45.151;7.655;113
+Borgo San Dalmazzo;44.338;7.493;111
+Borgosesia;45.720;8.275;110
+Borgata Lesna;45.064;7.621;100
+Borgata Monginevro;45.064;7.628;91
+Boves;44.330;7.547;71
+Borgo Po;45.050;7.700;58
+Sommariva del Bosco;44.773;7.782;57
+Castellazzo Bormida;44.844;8.579;41
+Borgo Ticino;45.689;8.604;40
+Borgofranco d'Ivrea;45.516;7.859;29
+Bosconero;45.266;7.766;28
+Borgo Pilonetto;45.040;7.680;27
+Borgo d'Ale;45.350;8.052;23
+Borgo Vercelli;45.357;8.465;21
+Borgo Crimea;45.056;7.694;20
+Borgolavezzaro;45.319;8.699;20
+Castelnuovo Don Bosco;45.041;7.964;20
+Vignole Borbera;44.708;8.890;20
+Borgone Susa;45.123;7.236;19
+Neive-Borgonovo;44.724;8.118;18
+Borgo Melano;45.016;7.577;18
+Bosco Marengo;44.824;8.680;16
+Borgo San Martino;45.093;8.524;14
+Borgo Cittadella;44.922;8.611;13
+Bollengo;45.472;7.941;13
+Borgo;44.709;7.962;12
+Rivalta Bormida;44.710;8.552;12
+Bogogno;45.663;8.535;10
+Bosio;44.650;8.793;9
+Boglietto;44.761;8.200;9
+Bolzano Novarese;45.763;8.442;9
+Borghetto di Borbera;44.729;8.943;9
+Boca;45.679;8.409;8
+Borriana;45.508;8.039;8
+Villa-Borgo;44.699;7.935;7
+Borgomasino;45.362;7.988;7
+Borgo Revel;45.193;8.022;7
+Borgo San Martino;44.700;7.887;7
+Monastero Bormida;44.649;8.327;6
+Giardino-Botto;45.654;8.161;6
+Borgoratto Alessandrino;44.836;8.539;6
+Castelnuovo Bormida;44.742;8.551;6
+Borgo;44.405;7.938;5
+Boschetto;45.234;7.905;5
+Bossolasco;44.528;8.050;5
+Montaldo Bormida;44.683;8.588;4
+Bobbio Pellice;44.809;7.117;4
+Monchiero Borgonuovo;44.571;7.920;4
+Bozzole;45.069;8.606;3
+Villa del Bosco;45.617;8.278;3
+Borgiallo;45.418;7.670;2
+Orsara Bormida;44.690;8.563;2
+Borgo;45.639;8.115;2
+Castel Boglione;44.722;8.380;2
+Casaleggio Boiro;44.634;8.730;1
+Boccioleto;45.830;8.113;1
+Torre Bormida;44.563;8.154;1
+Bonvicino;44.504;8.018;0
+Bosia;44.602;8.147;0
+Borgomale;44.620;8.132;0
+#IT;Sardinia
+Bosa;40.299;8.498;79
+Bonorva;40.418;8.768;36
+Bono;40.414;9.032;36
+Bolotana;40.324;8.961;28
+Borore;40.216;8.804;22
+Bonarcado;40.098;8.655;16
+Bortigali;40.283;8.839;13
+Bonnanaro;40.533;8.764;10
+Bottidda;40.392;9.010;7
+Bortigiadas;40.892;9.044;4
+Borutta;40.522;8.744;3
+Boroneddu;40.113;8.870;2
+#IT;Sicily
+Borgetto;38.047;13.141;63
+Aci Bonaccorsi;37.596;15.107;31
+Bolognetta;37.971;13.456;28
+Bompietro;37.744;14.095;14
+Tonnara di Bonagia;38.063;12.594;10
+Sant'Andrea Bonagia;38.065;12.616;8
+Borgo Europa;36.927;14.467;6
+Bompensiere;37.472;13.781;6
+#IT;The Marches
+Borgo Stazione;43.285;13.644;42
+Borgo Santa Maria;43.876;12.802;32
+Borghetto;43.598;13.292;32
+Macine-Borgo Loreto;43.486;13.087;19
+Bottega;43.845;12.750;19
+Borgo Massano;43.825;12.680;13
+Borgaccio;43.743;12.908;5
+Borgo Pace;43.658;12.293;3
+Bolognola;42.993;13.227;1
+#IT;Trentino-Alto Adige
+Borgo Valsugana;46.051;11.458;66
+Bolognano-Vignole;45.912;10.905;28
+Pieve di Bono;45.942;10.640;14
+Bosentino-Migazzone;46.002;11.223;7
+Bondo;46.000;10.692;7
+Canal San Bovo;46.157;11.730;4
+Bocenago;46.119;10.759;4
+Bolbeno;46.033;10.738;3
+Bondone;45.806;10.550;2
+#IT;Tuscany
+Borgo San Lorenzo;43.955;11.386;97
+Borgo a Buggiano;43.875;10.735;73
+Borghetto-Melara;44.099;9.991;19
+Borgo a Mozzano;43.979;10.545;15
+Castel del Bosco;43.667;10.700;9
+Ponte A Bozzone;43.349;11.373;9
+La Borra;43.643;10.629;8
+Le Botteghe;43.744;10.817;6
+Filare-Boschetto-Miniera;42.926;10.899;5
+#IT;Veneto
+Bovolone;45.261;11.118;140
+Borgoricco-San Michele delle Badesse-Sant'Eufemia;45.535;11.941;60
+Borso del Grappa;45.810;11.774;44
+Bojon-Lova;45.340;12.083;39
+Bolzano Vicentino;45.602;11.622;37
+Santo Stefano-Bonaldo;45.367;11.332;32
+San Giorgio in Bosco;45.589;11.807;22
+Bottrighe;45.026;12.082;21
+Marchesino-Bovo;45.367;11.000;18
+Bosco;45.443;11.795;17
+Bovolenta;45.269;11.936;15
+Bonavicina;45.244;11.184;14
+Boara Pisani;45.108;11.783;14
+Bonferraro;45.184;11.012;13
+Boscochiaro;45.137;12.122;13
+Bosco Chiesanuova;45.621;11.032;13
+Bosaro;44.999;11.765;11
+Bonavigo;45.258;11.279;7
+Bonisiolo;45.582;12.318;7
+Borgo Verde;45.600;12.260;6
+Cavin-Botti;45.499;12.063;6
+Borca;46.435;12.222;6
+Boschi Sant'Anna;45.218;11.356;6
+Villa del Bosco;45.216;12.031;6
+Bocca Callalta;45.705;12.443;6
+Bolzano Bellunese;46.163;12.187;5
+Bortolot;46.386;12.174;3
+#JM;Saint Catherine Parish
+Bog Walk;18.102;-77.005;129
+#JP;Saga
+Bōjo;33.320;130.422;93
+#KE;Bomet County
+Bomet;-0.781;35.342;118
+#KE;Siaya County
+Bondo;0.235;34.281;87
+#KG;Batken
+Boz-Adyr;39.999;71.073;0
+#KG;Issyk-Kul
+Bokombayevskoye;42.118;76.993;143
+Boz-Beshik;42.432;77.952;52
+Bozbulun;42.578;78.370;12
+#KH;Banteay Meanchey
+Boeung Trakoun;13.987;102.857;79
+Mongkol Borei;13.541;103.027;0
+#KH;Koh Kong
+Botum Sakor;11.187;103.471;0
+#KH;Phnom Penh
+Boeng Kak Muoy;11.579;104.898;139
+#KH;Siem Reap
+Boeng Mealea;13.471;104.229;27
+#KH;Takeo
+Phumĭ Ângkôr Borei;10.995;104.975;111
+Bourei Cholsar;10.834;105.019;0
+#KI;Gilbert Islands
+Bonriki Village;1.381;173.139;21
+#KM;Anjouan
+Boungouéni;-12.206;44.299;25
+#KM;Grande Comore
+Bouni;-11.487;43.388;11
+#KN;Trinity Palmetto Point
+Boyd’s;17.298;-62.770;6
+#KR;Jeollanam-do
+Bonggang;35.012;127.581;0
+Bongnae;34.893;127.131;0
+#KY;
+Botabano;19.377;-81.385;40
+#KY;Bodden Town
+Bodden Town;19.276;-81.254;148
+#KZ;Abai Region
+Borodulikha;50.718;80.930;59
+Boko;49.056;81.637;11
+#KZ;Karaganda
+Botaqara;50.059;73.715;0
+#KZ;Kostanay
+Borovskoy;53.793;64.183;97
+#LA;Loungnamtha
+Ban Botèn;21.176;101.666;15
+#LA;Phôngsali
+Ban Boun-Nua;21.636;101.903;39
+#LA;Savannakhet Province
+Ban Bouakhai;16.923;104.755;9
+#LB;Baalbek-Hermel Governorate
+Boudaï;34.061;36.061;80
+#LC;Castries
+Bocage;13.989;-60.972;14
+#LK;Uva Province
+Bogahakumbura;7.087;81.022;15
+#LR;Gbarpolu County
+Bopolu;7.067;-10.488;44
+#LU;Diekirch
+Bourscheid;49.909;6.067;3
+#LU;Grevenmacher
+Bourglinster;49.703;6.217;8
+#LU;Luxembourg
+Bonnevoie-Sud;49.597;6.147;134
+Bonnevoie-Nord-Verlorenkost;49.604;6.142;46
+#LU;Mersch
+Bofferdange;49.691;6.140;12
+Boevange-sur-Attert;49.773;6.015;6
+#LU;Remich
+Bous;49.554;6.329;6
+#LU;Wiltz
+Boulaide;49.888;5.816;4
+#LV;Riga
+Bolderaja;57.031;24.056;148
+#MA;Beni Mellal-Khenifra
+Had Bouhssoussen;33.149;-6.080;33
+#MA;Casablanca-Settat
+Bouskoura;33.450;-7.652;1125
+Sidi Bouzid;33.232;-8.551;67
+Boulaouane;32.860;-8.056;0
+#MA;Drâa-Tafilalet
+Boumalne Dades;31.380;-5.988;135
+Boudenib;31.952;-3.606;124
+#MA;Fes-Meknes
+Bou Fekrane;33.761;-5.487;141
+Bouderbala;33.817;-5.276;86
+Boulemane;33.364;-4.729;78
+Za Bougrine;33.855;-4.488;45
+Moulay Bouchta;34.489;-5.130;0
+Bouarouss;34.360;-4.810;0
+#MA;Marrakesh-Safi
+Tlet Sidi Bouguedra;32.255;-8.981;21
+Bouabout;31.266;-9.179;0
+#MA;Oriental
+Bouizazarene Ihaddadene;35.158;-2.974;143
+Bou’nane;32.037;-3.050;36
+Boubker;34.474;-1.730;21
+Boudinar;35.156;-3.624;0
+#MA;Rabat-Salé-Kénitra
+Moulay Bousselham;34.882;-6.295;80
+Sidi Bousber;34.563;-5.362;0
+#MA;Souss-Massa
+Zawit Al Bour;30.675;-8.174;0
+#MA;Tanger-Tetouan-Al Hoceima
+Boureït;34.998;-4.893;54
+Douar Sidi Bouafif;35.172;-3.867;37
+Boukhalef;35.733;-5.900;0
+#MD;Anenii Noi
+Botnăreşti;46.930;29.160;8
+#MD;Chișinău Municipality
+Sectorul Botanica;46.987;28.859;2200
+#MD;Orhei
+Bolohan;47.431;28.875;10
+#MD;Taraclia
+Borceag;46.052;28.523;10
+#ME;Podgorica
+Botun;42.385;19.200;6
+#MK;Bogdanci
+Bogdanci;41.204;22.576;86
+#MK;Bosilovo
+Bosilovo;41.441;22.728;124
+#MK;Chashka
+Bogomila;41.593;21.472;12
+#MK;Grad Skopje
+Bojane;42.000;21.193;16
+#MM;Tanintharyi Region
+Bokpyin;11.266;98.761;53
+#MM;Yangon
+Boe Yin Ka Lay;17.036;96.259;30
+Boe Ba;16.576;96.516;18
+Boet Din;16.470;96.150;12
+Boe Hpyu Chaung;16.627;96.173;12
+#MN;Bayankhongor
+Bodĭ;45.412;100.574;0
+#MN;Central Aimak
+Bornuur;48.467;106.267;0
+#MN;Hentiy
+Bor-Öndör;46.267;109.438;89
+#MN;Hovd
+Bor-Üdzüür;45.800;92.283;0
+#MN;Middle Govĭ
+Böhöt;45.232;108.282;0
+#MQ;Martinique
+L'Ajoupa-Bouillon;14.821;-61.117;18
+#MR;Brakna
+Bouhdida;16.928;-13.999;83
+#MR;Dakhlet Nouadhibou
+Boulenouar;21.290;-16.524;19
+#MR;Guidimaka
+Bouly;15.318;-11.801;149
+Bouanzé;15.819;-12.232;70
+#MR;Hodh Ech Chargi
+Bousteila;15.575;-8.086;75
+#MU;Flacq
+Bon Accueil;-20.175;57.672;66
+#MU;Grand Port
+Bois des Amourettes;-20.363;57.731;20
+#MU;Savanne
+Grand Bois;-20.419;57.544;78
+#MX;Aguascalientes
+Noria del Borrego (Norias);22.287;-102.042;12
+La Boquilla;22.261;-102.370;9
+#MX;Baja California
+Valle Bonito;32.426;-116.883;6
+Poblado Alfredo V. Bonfil;32.342;-115.069;6
+#MX;Campeche
+Bolonchén de Rejón;20.004;-89.748;40
+Alfredo V. Bonfil;19.529;-90.182;21
+#MX;Chiapas
+Bochil;16.996;-92.895;124
+El Bosque;17.062;-92.721;52
+Jiquilpan (Estación Bonanza);15.342;-92.748;11
+Bochojbo Alto;16.736;-92.717;11
+Loma Bonita;17.787;-92.077;11
+Francisco I. Madero (La Bolsa de la Botella);14.854;-92.380;7
+Loma Bonita;16.206;-92.971;6
+#MX;Chihuahua
+Boquilla de Babisas (La Boquilla de Conchos);27.549;-105.404;12
+San Francisco de Borja;27.901;-106.683;12
+Bocoyna;27.841;-107.589;8
+Borjas;28.531;-107.420;5
+#MX;Coahuila
+Boquilla de las Perlas;25.328;-103.289;17
+Bolívar;25.776;-103.013;6
+#MX;Colima
+Las Guásimas (Las Borregas);19.116;-103.725;5
+#MX;Durango
+General Simón Bolívar;24.688;-103.226;13
+Dolores (La Borrega);25.593;-103.549;6
+#MX;Guanajuato
+Boquillas;20.417;-101.433;17
+Hacienda de la Bolsa;20.375;-101.105;13
+Rinconadas del Bosque;20.085;-101.198;10
+La Borunda;20.730;-100.670;7
+#MX;Guerrero
+El Bordonal;16.973;-100.018;7
+La Bolsa;18.397;-100.595;6
+#MX;Hidalgo
+Bomintzha;20.012;-99.270;36
+El Boxtha;20.260;-98.974;27
+Unidad Habitacional Antonio Osorio de León (Bojay);20.044;-99.245;21
+Bomanxotha;20.517;-99.666;20
+Bondojito;20.444;-99.698;16
+La Bóveda;20.125;-98.128;11
+San José Boxay;20.262;-99.101;10
+El Bocja;20.211;-98.917;10
+Bocamiño;20.242;-99.071;10
+Bominthza;20.308;-99.009;7
+Bothi Baji;20.242;-98.946;7
+Boxaxni;20.347;-99.057;7
+El Bondho;20.286;-99.005;7
+Boxthó;20.394;-99.369;7
+Loma Bonita;20.057;-98.306;7
+Bosques del Mineral;20.058;-98.775;6
+Bocaja;20.270;-99.009;6
+Bondhí;20.532;-99.296;5
+Privada Quinta Bonita;20.064;-98.771;5
+El Botho;20.139;-98.887;5
+#MX;Jalisco
+Galaxia Bonito Jalisco;20.505;-103.205;91
+San Martín de Bolaños;21.683;-103.814;23
+Altus Bosques;20.568;-103.373;21
+Tuxpan de Bolaños;21.875;-104.013;13
+Bolaños;21.832;-103.781;9
+Boca Mismaloya;20.529;-105.287;7
+Boca de Tomatlán;20.512;-105.314;7
+#MX;Mexico City
+Col. Bosques de las Lomas;19.379;-99.266;150
+#MX;Michoacán
+Bonifacio Moreno (El Aguaje);18.992;-102.711;22
+Bocaneo (San Pedro);19.839;-100.817;21
+Cañadas del Bosque;19.727;-101.095;8
+Bordonal;18.006;-102.312;6
+#MX;Morelos
+Loma Bonita;18.931;-99.176;23
+Bonifacio García;18.718;-99.120;22
+Alfredo V. Bonfil (Chacampalco);18.655;-99.154;21
+Colonia Ángel Bocanegra (Adolfo López Mateos);18.926;-99.030;12
+Loma Bonita;18.814;-98.916;5
+#MX;México
+Santa Cruz Bombatevi;19.805;-99.887;28
+Bosques de la Magdalena;19.358;-98.948;28
+San Antonio Bonixi;19.492;-99.725;28
+San Jerónimo Bonchete;19.631;-99.949;26
+San Isidro Boxipe;19.601;-99.891;26
+Loma Bonita;19.187;-100.215;22
+Fraccionamiento Hacienda del Bosque;19.727;-98.969;20
+Bobashi de Guadalupe;19.876;-99.912;17
+Barrio Bordo Nuevo;19.379;-99.673;17
+San Luis Boro;19.813;-99.856;14
+San José Boqui;19.702;-99.729;12
+Boshindó;19.919;-99.842;12
+Loma Bonita;19.263;-99.447;11
+Barrio de Boyecha;19.708;-99.684;11
+Barrio el Boncho;19.426;-100.106;11
+San Miguel Bocanegra;19.844;-99.112;9
+San Isidro del Bosque;19.654;-99.495;7
+El Bonxhí;20.075;-99.739;7
+Manzana Tercera (Bodo);19.571;-99.602;7
+Nuevo Bosque;19.496;-100.035;7
+Colonia Loma Bonita;19.233;-99.659;6
+Botidi;19.966;-99.843;6
+#MX;Nayarit
+El Botadero;21.754;-105.286;14
+Juan Escutia (Borbollón);21.167;-104.867;10
+Francisco I. Madero (La Bolsa);21.093;-104.327;8
+La Boquita;22.000;-105.343;8
+#MX;Nuevo León
+Bosques de San Pedro;25.601;-100.180;18
+#MX;Oaxaca
+Boca del Río;16.207;-95.161;8
+San Juanito o la Botija;15.791;-96.786;8
+Loma Bonita (Paraje Jagüey);17.064;-96.789;7
+San José Río Verde (La Boquilla);16.137;-97.753;7
+Boca del Monte;17.062;-95.016;6
+#MX;Puebla
+San Vicente Boquerón;18.280;-98.055;27
+Tezonteopan de Bonilla;18.748;-98.491;23
+Loma Bonita;18.513;-96.868;10
+Santa Cuz del Bosque;19.134;-97.833;9
+Boca Nopal;18.756;-97.352;7
+San José las Bocas;18.606;-98.416;7
+Boca del Monte;18.390;-97.079;6
+Loma Bonita;18.409;-97.032;6
+#MX;Querétaro
+Amealco de Bonfil;20.187;-100.144;77
+Bordo Blanco;20.496;-99.928;27
+Boyé;20.682;-99.741;20
+Boxasní;20.671;-99.849;15
+Bosques de la Hacienda;20.652;-100.417;9
+Alfredo V. Bonfil (Los Pérez);20.693;-99.878;9
+Bomintzá;20.942;-99.998;6
+Boyecito;20.587;-99.684;5
+#MX;Quintana Roo
+Alfredo V. Bonfil;21.088;-86.847;149
+San Francisco Botes;18.114;-88.718;6
+#MX;San Luis Potosí
+Paso Bonito;22.325;-101.262;13
+Bocas;22.518;-101.022;10
+Bosques la Florida;22.149;-100.856;7
+Ildefonso Turrubiartes (La Boquilla);21.926;-99.869;5
+#MX;Sinaloa
+Isla del Bosque;22.733;-105.846;58
+Alfredo V. Bonfil (Siete Ejidos);25.643;-108.233;13
+Bolsa de Tosalibampo Dos;26.103;-109.190;8
+Boscoso;24.028;-106.990;6
+El Bolillo;24.019;-106.820;6
+Boca del Río;25.287;-108.497;5
+Bolsa de Tosalibampo Uno;26.111;-109.173;5
+#MX;Sonora
+La Bocana;26.886;-109.669;13
+Las Bocas;26.590;-109.333;10
+#MX;Tabasco
+Bosque de Saloya;18.016;-92.958;86
+Arena 6ta. Sección (La Bolsa);18.162;-93.395;12
+Boquiapa;18.161;-93.138;12
+Tres Bocas 1ra. Sección;17.932;-93.874;11
+Boca de San Jerónimo;17.904;-91.913;6
+#MX;Tamaulipas
+Alfredo V. Bonfil;25.562;-98.240;22
+Alfredo V. Bonfil;25.206;-97.945;13
+#MX;Veracruz
+Boca del Rio;19.105;-96.104;99
+Boca del Monte;19.154;-96.835;48
+Juan Jacobo Torres [Bodega de Totontepec];18.336;-95.260;17
+Tierra Blanca Booxter;20.994;-97.718;16
+Boca del Monte;17.614;-95.731;11
+Dos Bocas;18.411;-95.708;11
+Boca de Lima;20.557;-97.136;7
+Loma Bonita;20.939;-97.677;6
+Loma Bonita;18.489;-97.086;6
+Cerro Botica;21.411;-98.266;6
+Zalayeta (Alchichica y el Bordo);19.411;-97.392;6
+Potrero del Bordo (Santa María);19.538;-96.974;6
+Loma Bonita;17.609;-95.083;6
+Boca del Monte;18.386;-95.376;5
+#MX;Yucatán
+Bokoba;21.008;-89.179;21
+Bolón;20.850;-89.832;14
+#MX;Zacatecas
+Sauceda de La Borda;22.830;-102.503;32
+Boquilla de Abajo;23.556;-102.864;10
+Boquilla de Arriba;23.565;-102.893;9
+Bonifacio Falcón;21.411;-103.127;6
+#MY;Kedah
+Kampung Bongor;5.704;100.914;46
+#MY;Sabah
+Bongawan;5.533;115.850;56
+#MY;Selangor
+Bandar Botanic;2.988;101.440;87
+#NC;South Province
+Bourail;-21.567;165.497;55
+Bouloupari;-21.862;166.051;21
+#NE;Diffa
+Bosso;13.699;13.310;65
+#NE;Tahoua Region
+Bouza;14.423;6.043;140
+#NG;Bauchi
+Boi;9.561;9.502;60
+Bogoro;9.669;9.605;0
+#NG;Benue State
+Boju;7.356;7.893;128
+#NG;Borno State
+Bornu Yassu;12.275;12.569;58
+#NG;Cross River State
+Boje;6.284;8.921;0
+#NG;Delta
+Bomadi;5.161;5.924;84
+#NG;Gombe State
+Boh;9.782;11.279;0
+#NG;Niger State
+Bokani;9.433;5.200;86
+#NG;Ondo State
+Bolorunduro;7.166;4.964;0
+#NG;Osun State
+Bode Osi;7.749;4.228;0
+#NG;Plateau State
+Bokkos;9.299;8.995;125
+#NG;Rivers State
+Bori;4.676;7.365;117
+#NG;Sokoto
+Bodinga;12.844;5.150;0
+#NI;Jinotega Department
+San José de Bocay;13.542;-85.539;24
+#NI;North Caribbean Coast
+Bonanza;14.030;-84.597;63
+#NI;Río San Juan Department
+Boca de Sábalos;11.050;-84.467;0
+#NI;South Caribbean Coast
+Bocana de Paiwas;12.786;-85.123;79
+#NL;Drenthe
+Borger;52.923;6.793;46
+#NL;Friesland
+Bolsward;53.066;5.532;100
+Boornbergum;53.083;6.046;18
+Boelenslaan;53.162;6.145;12
+Boijl;52.909;6.200;5
+#NL;Gelderland
+Borculo;52.116;6.522;104
+De Bouwhof;52.185;5.947;24
+Boven-Leeuwen;51.885;5.553;22
+Gulden Bodem;51.994;5.891;12
+#NL;Groningen
+Ten Boer;53.276;6.694;44
+#NL;Limburg
+Bocholtz;50.818;6.006;43
+Born;51.032;5.810;24
+Borgharen;50.877;5.688;17
+Boukoul;51.216;6.047;9
+Boekend;51.378;6.117;9
+Bong;51.333;6.081;6
+Bocholtzerheide;50.816;5.990;5
+#NL;North Brabant
+Boxmeer;51.647;5.947;124
+Boekel;51.603;5.675;55
+Bosschenhoofd;51.561;4.540;19
+Boskant;51.550;5.421;8
+Borkel;51.297;5.440;6
+Boerdonk;51.559;5.625;5
+#NL;North Holland
+Bovenkarspel;52.697;5.240;101
+Bovenkerk;52.292;4.833;32
+Duin en Bosch;52.559;4.648;12
+#NL;Overijssel
+Borgele;52.276;6.149;36
+Boskamp;52.331;6.128;12
+Bornerbroek;52.309;6.654;10
+#NL;South Holland
+Bolnes;51.895;4.579;76
+Boven-Hardinxveld;51.823;4.882;45
+#NL;Utrecht
+Bosch en Duin;52.117;5.242;17
+Hei- en Boeicop;51.945;5.082;10
+#NO;Akershus
+Børgen;60.094;11.213;6
+#NO;Nordland
+Bogen;68.526;16.993;4
+#NO;Rogaland
+Bokn;59.231;5.435;0
+#NO;Telemark
+Bø;59.413;9.069;25
+#NO;Troms
+Borkenes;68.773;16.171;15
+#NO;Trøndelag
+Botngård;63.765;9.809;11
+Børsa;63.327;10.069;0
+#NO;Vestfold
+Borgheim;59.226;10.407;0
+#NR;Boe District
+Boe;-0.541;166.913;10
+#NZ;Auckland
+Botany Downs;-36.906;174.918;58
+Bombay;-37.167;174.983;7
+#NZ;Wellington Region
+Boulcott;-41.198;174.910;28
+#PA;Bocas del Toro Province
+Bocas del Toro;9.340;-82.242;54
+#PA;Chiriquí Province
+Boquete;8.780;-82.441;61
+Alto Boquete;8.736;-82.433;47
+Bajo Boquete;8.771;-82.433;23
+Boquerón;8.508;-82.571;17
+La Bonita;8.619;-82.764;6
+Boca del Monte;8.356;-82.117;4
+Boca Chica;8.220;-82.219;2
+#PA;Colón
+Quebrada Bonita Adentro;9.296;-79.706;22
+Miguel de La Borda;9.154;-80.306;0
+La Boca del Guásimo;9.058;-80.331;0
+Boca de Río Indio;9.193;-80.191;0
+#PA;Darién
+Boca de Cupe;8.035;-77.586;9
+#PA;Herrera Province
+Llano Bonito;7.974;-80.421;97
+Boca de Parita;8.011;-80.451;14
+#PA;Ngöbe-Buglé Comarca
+Boca de Balsa;8.530;-82.031;3
+Boca de Río Chiriquí;8.841;-81.565;0
+#PA;Veraguas Province
+Los Boquerones;8.082;-80.853;10
+El Bongo;7.949;-81.048;7
+Boró;8.172;-81.301;3
+Boquerón;8.244;-80.858;0
+#PE;Ancash
+Bolognesi;-8.351;-78.050;5
+#PE;Arequipa
+Punta de Bombón;-17.172;-71.792;63
+#PE;Cajamarca Department
+Bolívar;-6.977;-79.178;6
+#PE;La Libertad
+Bolívar;-7.154;-77.703;0
+#PE;Lima region
+Boza;-11.585;-77.204;7
+#PE;Loreto
+Borja;-4.468;-77.544;5
+#PE;Ucayali
+Bolognesi;-10.064;-74.005;0
+Boquerón;-9.059;-75.636;0
+#PH;Autonomous Region in Muslim Mindanao
+Bongued;7.117;124.400;27
+#PH;Bicol Region
+Bonga;13.280;123.759;66
+Bombon;13.689;123.208;49
+Bolo;13.753;122.966;25
+Bonga;13.217;123.550;25
+Boton;12.929;124.048;23
+#PH;Cagayan Valley
+Bone South;16.245;120.996;66
+#PH;Calabarzon
+Bolo;13.790;120.982;83
+Boot;14.046;121.077;49
+Bosdak;13.400;122.500;25
+Bolboc;14.021;120.756;24
+#PH;Caraga
+Borbon;8.484;125.893;21
+#PH;Central Luzon
+Bobon Second;15.657;120.381;42
+Bolitoc;15.739;119.877;31
+Bodega;14.923;120.480;25
+#PH;Central Visayas
+Bonawon;9.134;122.919;92
+Bogo;9.857;123.564;90
+Bonbon;10.225;123.557;61
+Borbon;10.838;124.030;47
+Boljoon;9.628;123.478;33
+Botigues;11.100;123.668;30
+Bolisong;9.691;123.152;28
+Bood;9.745;123.828;23
+#PH;Cordillera
+Bocos;16.926;121.057;26
+Boliney;17.408;120.781;9
+Bokod;16.489;120.831;0
+#PH;Davao Region
+Bobon;6.868;126.328;45
+New Bohol;7.523;125.836;37
+Boston;7.871;126.364;29
+Bolila;6.372;125.571;21
+#PH;Eastern Visayas
+Bobon;12.525;124.564;48
+Bontoc;10.356;124.970;0
+#PH;Ilocos
+Bogtong;15.755;120.329;40
+Bolo;15.995;120.165;28
+Botao;15.917;120.417;27
+Bolingit;15.959;120.350;26
+Bobonan;16.135;120.527;25
+Bolaoit;15.932;120.431;24
+Boñgalon;16.000;120.159;22
+Bolinao;16.388;119.892;0
+#PH;Mimaropa
+Boac;13.446;121.840;66
+#PH;Northern Mindanao
+Bolo Bolo;8.558;124.530;30
+Bonbon;9.105;124.734;22
+Bonifacio;8.053;123.614;0
+#PH;Western Visayas
+Bolanon;10.917;123.473;81
+Andres Bonifacio;10.917;123.250;65
+Bolo;11.540;122.757;47
+Bocana;10.012;122.722;45
+Bolong;10.817;122.517;29
+Bolilao;10.883;122.733;27
+#PH;Zamboanga Peninsula
+Bolong;7.098;122.239;52
+#PK;Sindh
+Bozdar Wada;27.183;68.636;92
+#PL;Greater Poland
+Bojanowo;51.707;16.748;30
+Borek Wielkopolski;51.917;17.241;25
+Bojanowo Stare;51.993;16.584;17
+#PL;Kujawsko-Pomorskie
+Bobrowniki;52.781;18.960;10
+Boniewo;52.465;18.891;7
+Bobrowo;53.285;19.271;4
+#PL;Lesser Poland
+Borzęcin;50.065;20.711;39
+Bobowa;49.709;20.948;30
+Bolesław;50.297;19.481;25
+Bolęcin;50.117;19.481;18
+Zabierzów Bocheński;50.068;20.319;17
+Bolechowice;50.148;19.793;15
+Borzęta;49.862;19.979;13
+Borek;50.018;20.531;12
+Borek Szlachecki;49.965;19.776;10
+Bogumiłowice;50.007;20.867;9
+Bolesław;50.273;20.901;5
+#PL;Lower Silesia
+Borek;51.084;17.009;119
+Bolków;50.922;16.101;53
+Rejon ulicy Borowskiej-Południe;51.077;17.026;27
+Bozkow;50.513;16.575;16
+Stare Bogaczowice;50.848;16.193;14
+Borów;50.883;16.991;9
+Warta Bolesławiecka;51.232;15.668;8
+Bobolice;50.623;16.858;7
+#PL;Lublin
+Borki;51.722;22.521;7
+Bobrowniki;51.549;21.933;6
+Borzechów;51.093;22.284;4
+#PL;Lubusz
+Nowogród Bobrzański;51.799;15.235;51
+Bojadła;51.953;15.810;12
+Bogdaniec;52.689;15.071;11
+Bobrowice;51.949;15.091;9
+Boczów;52.322;14.947;7
+Bobrowniki;51.865;15.732;6
+#PL;Mazovia
+Boguty-Pianki;52.717;22.415;17
+Bodzanów;52.500;20.029;13
+Olszewo Borki;53.068;21.536;8
+Boża Wola;52.186;20.524;7
+Borkowice;51.320;20.683;7
+Czernice Borowe;53.032;20.719;5
+Borowie;51.949;21.766;4
+#PL;Opole Voivodeship
+Borkowice;50.941;18.158;9
+Borkowice;50.741;17.716;6
+#PL;Podlasie
+Boćki;52.652;23.045;15
+#PL;Pomerania
+Bolszewo;54.618;18.176;71
+Bojano;54.471;18.384;21
+Bobowo;53.884;18.557;13
+Borzytuchom;54.200;17.368;9
+Bobrowniki;54.526;17.336;9
+Borkowo Łostowickie;54.299;18.595;5
+#PL;Silesia
+Bojszowy;50.058;19.101;32
+Bobrowniki;50.380;18.987;29
+Boronów;50.675;18.907;28
+Borowno;50.932;19.274;14
+Borucin;50.008;18.157;12
+Bojszowy Nowe;50.053;19.050;12
+Bojanów;50.029;18.165;8
+Bogunice;50.138;18.369;8
+Bogusławice;50.956;19.259;5
+#PL;Subcarpathia
+Boguchwała;49.985;21.945;58
+Borowa;50.385;21.352;15
+Bojanów;50.425;21.951;12
+#PL;West Pomerania
+Bobolice;53.955;16.589;44
+Borne Sulinowo;53.577;16.534;43
+Boleszkowice;52.725;14.569;13
+#PL;Łódź Voivodeship
+Bolesławiec;51.199;18.191;15
+Bobrowniki;52.064;20.019;12
+Bolimów;52.077;20.164;9
+Borysławice;51.653;18.427;5
+#PL;Świętokrzyskie
+Bodzentyn;50.941;20.957;22
+Bogoria;50.652;21.260;9
+Bodzechów;50.907;21.437;0
+#PR;Cabo Rojo
+Boquerón;18.027;-67.169;20
+#PR;Las Piedras
+Boqueron;18.207;-65.849;12
+#PT;Beja
+Boavista dos Pinheiros;37.581;-8.664;16
+#PT;Braga
+Terras de Bouro;41.718;-8.309;0
+#PT;Faro
+Boliqueime;37.137;-8.158;45
+#PT;Leiria
+Bombarral;39.267;-9.158;59
+Boa Vista;39.784;-8.752;12
+Serra do Bouro;39.455;-9.178;7
+#PT;Lisbon
+Bobadela;38.808;-9.099;84
+Bairro do Alto da Boavista;38.735;-9.206;34
+#PT;Madeira
+Boaventura;32.818;-16.973;12
+#PT;Porto
+Bomfim;41.154;-8.587;230
+Bonjoia;41.150;-8.583;75
+#PT;Vila Real
+Boticas;41.689;-7.669;58
+#PT;Évora
+Borba;38.806;-7.455;46
+#RO;Arad County
+Bocsig;46.417;21.950;35
+Bonțești;46.275;22.306;7
+#RO;Arges
+Bogaţi;44.867;25.133;49
+Boteni;45.183;25.117;27
+Boţeşti;45.017;25.133;13
+Borlești;44.948;24.764;6
+#RO;Bacău County
+Bogdăneşti;46.217;26.683;27
+Bolovăniș;46.616;26.053;11
+Bolătău;46.633;26.401;10
+Bogata;46.300;26.559;8
+Borșani;46.150;26.979;7
+Borzești;46.242;26.821;7
+Bogdana;46.188;26.844;6
+Bogdănești;46.666;27.016;5
+Botești;46.567;27.086;5
+#RO;Bihor County
+Borod;46.983;22.633;41
+Borş;47.117;21.817;33
+Boianu Mare;47.383;22.533;14
+Bogei;47.266;22.361;13
+Borumlaca;47.216;22.479;10
+Boiu;46.686;21.611;9
+Botean;47.101;22.144;7
+Borozel;47.006;22.562;7
+#RO;Bistrița-Năsăud County
+Valea Borcutului;47.375;24.653;13
+Bozieș;47.034;24.191;8
+Borleasa;47.346;24.177;6
+#RO;Botoșani County
+Bobulești;47.751;27.227;13
+Boscoteni;47.508;26.870;7
+Borzești;47.911;26.755;6
+#RO;Brașov County
+Bod;45.767;25.650;38
+#RO;Brăila County
+Bordei Verde;45.083;27.567;30
+#RO;Buzău County
+Boldu;45.333;27.233;25
+Boboc;45.196;26.981;17
+Bozioru;45.383;26.483;13
+#RO;Caraș-Severin County
+Bozovici;44.939;22.002;32
+Borlova;45.367;22.352;15
+Valea Bolvașnița;44.946;22.390;10
+Borlovenii Vechi;44.955;22.109;6
+Bolvașnița;45.346;22.310;6
+Borlovenii Noi;44.969;22.143;6
+#RO;Cluj County
+Bonțida;46.916;23.815;30
+Bogdăneşti;46.633;23.133;24
+Borşa;46.933;23.667;18
+Bogata;46.515;23.813;9
+Bolduț;46.622;23.952;8
+Boian;46.637;23.991;8
+Boju;46.710;23.782;6
+Bobâlna;47.144;23.645;6
+#RO;Covasna County
+Boroşneu Mare;45.817;26.000;31
+Bodoc;45.950;25.850;25
+#RO;Călărași County
+Borcea;44.333;27.750;95
+Bogata;44.207;27.114;7
+Boșneagu;44.238;26.934;5
+#RO;Dolj
+Boureni;44.016;23.434;14
+Botoşeşti-Paia;44.400;23.267;10
+Bogea;44.434;23.706;7
+#RO;Dâmbovița County
+Boboci;44.799;25.396;10
+Boteni;44.665;25.629;9
+Bolovani;44.725;25.636;9
+#RO;Giurgiu County
+Bolintin Vale;44.449;25.758;117
+Bolintin Deal;44.459;25.821;61
+#RO;Gorj County
+Borăscu;44.700;23.283;36
+Bolboşi;44.750;23.217;33
+Bobu;45.035;23.509;8
+Boroșteni;45.097;23.028;6
+Bolbocești;45.006;23.595;5
+#RO;Harghita County
+Borsec;46.950;25.567;28
+Borzont;46.695;25.452;8
+Bodogaia;46.275;24.997;8
+#RO;Hunedoara County
+Boşorod;45.683;23.083;22
+Boz;45.948;22.753;5
+Bobâlna;45.876;23.130;5
+#RO;Ialomița County
+Borduşani;44.483;27.900;53
+Borănești;44.661;26.605;20
+Bordușelu;44.556;27.043;9
+#RO;Iași County
+Bosia;47.217;27.767;18
+Borosoaia;47.463;27.099;16
+Boureni;47.265;26.977;14
+Bohotin;46.939;27.978;14
+Boureni;47.213;26.631;14
+Borșa;47.416;27.365;9
+Boroșești;46.943;27.595;9
+Bogonos;47.208;27.434;9
+Bogdănești;47.116;27.436;8
+#RO;Maramureş
+Bocicoiu Mare;47.963;24.011;44
+Bogdan Vodă;47.692;24.266;34
+Botiza;47.667;24.150;29
+Boiu Mare;47.400;23.583;13
+Băile Borșa;47.684;24.714;12
+Borcut;47.482;23.841;10
+Bocicoel;47.697;24.319;8
+Bozânta Mare;47.639;23.442;6
+#RO;Mehedinți County
+Bobaița;44.760;22.721;5
+#RO;Mureș County
+Bogata;46.456;24.118;19
+Boiu;46.266;24.873;15
+Bobohalma;46.352;24.232;15
+#RO;Neamț County
+Borleşti;46.767;26.483;90
+Borca;47.183;25.767;66
+Bodeşti;47.033;26.417;51
+Bozieni;46.833;27.150;31
+Bodeștii de Jos;47.028;26.445;18
+Boboiești;47.254;26.037;16
+Boghicea;47.054;27.069;12
+Boiștea;47.177;26.429;9
+Boțești;46.936;26.502;5
+Botești;47.052;26.749;5
+#RO;Olt
+Bobiceşti;44.383;24.150;35
+#RO;Prahova
+Boldeşti-Scăeni;45.033;26.033;115
+Boldeşti;44.866;26.549;20
+Bordenii Mari;45.090;25.870;16
+Bobolia;45.094;25.743;11
+Valea Borului;45.306;26.038;6
+Bordenii Mici;45.078;25.867;6
+#RO;Satu Mare County
+Botiz;47.833;22.950;48
+Bogdand;47.417;22.933;32
+Boinești;47.916;23.351;17
+Borlești;47.678;23.336;9
+Boghiș;47.760;22.674;8
+Bocicău;48.097;23.156;6
+#RO;Sibiu County
+Boița;45.635;24.260;16
+Boian;46.202;24.229;16
+Boarta;46.009;24.199;6
+#RO;Suceava
+Bosanci;47.583;26.317;63
+Botoşana;47.683;25.950;49
+Boroaia;47.350;26.333;47
+Bogdăneşti;47.367;26.283;40
+Bogata;47.408;26.187;14
+Valea Bourei;47.425;26.506;8
+Botuș;47.560;25.342;7
+Boura;47.406;26.480;6
+Bobeica;47.727;25.134;6
+Botești;47.516;26.134;5
+#RO;Sălaj County
+Bobota;47.383;22.767;40
+Bocşa;47.294;22.914;34
+Boghiș;47.155;22.739;15
+#RO;Teleorman County
+Botoroaga;44.148;25.545;65
+Bogdana;43.933;25.083;30
+#RO;Timiș County
+Boldur;45.694;21.777;25
+Bobda;45.737;20.947;9
+Bodo;45.816;21.884;5
+Bogda;45.978;21.573;5
+#RO;Vaslui County
+Boţeşti;46.800;27.883;23
+Bogdăniţa;46.450;27.683;16
+Bogdănești;46.450;27.727;10
+Bogești;46.343;27.551;7
+Bogdănești;46.262;28.115;7
+Bogdana;46.527;27.633;6
+Bozia;46.340;28.122;6
+#RO;Vrancea
+Boloteşti;45.833;27.067;46
+Bordeasca Veche;45.544;27.317;20
+Bogheşti;46.167;27.400;18
+Bordeşti;45.550;27.050;18
+Bogza;45.508;27.198;11
+Slobozia Botești;45.518;27.424;7
+Bordeștii de Jos;45.539;27.039;6
+#RO;Vâlcea County
+Boişoara;45.433;24.383;17
+Bodești;45.142;24.115;12
+Boroșești;44.659;24.214;9
+Bogdănești;45.138;24.035;8
+Botorani;44.746;24.040;6
+Bogdănești;45.176;24.343;5
+#RS;Central Serbia
+Bogatić;44.837;19.481;72
+Boljevci;44.724;20.223;40
+Borča;44.870;20.454;12
+Bogosavac;44.718;19.595;12
+Bosilegrad;42.501;22.472;0
+Boljevac;43.830;21.953;0
+Bojnik;43.012;21.721;0
+#RS;Vojvodina
+Botoš;45.308;20.635;26
+Bogojevo;45.530;19.130;23
+Boka;45.355;20.830;22
+Bočar;45.770;20.284;21
+Bosut;44.930;19.361;13
+#RU;Altai Krai
+Borovikha;53.507;83.838;67
+Bobrovka;53.184;83.876;30
+#RU;Bashkortostan Republic
+Bol’sheust’ikinskoye;55.945;58.263;64
+#RU;Belgorod Oblast
+Borisovka;50.599;36.017;141
+#RU;Bryansk Oblast
+Bol’shoye Polpino;53.244;34.505;58
+Staryye Bobovichi;52.589;31.741;10
+Novyye Bobovichi;52.624;31.734;6
+#RU;Buryatiya Republic
+Bol’shoy Kunaley;51.432;107.609;12
+#RU;Chechnya
+Borzoy;42.841;45.627;42
+#RU;Chelyabinsk
+Bobrovka;54.047;61.745;36
+#RU;Dagestan
+Botayurt;43.319;46.684;41
+Botashyurt;43.308;46.510;38
+Botlikh;42.665;46.220;0
+#RU;Irkutsk Oblast
+Bokhan;53.153;103.770;54
+Bol’shaya Rechka;51.954;104.734;26
+Bol’shoye Goloustnoye;52.042;105.410;6
+#RU;Ivanovo Oblast
+Bogorodskoye;57.047;41.014;30
+#RU;Kaliningrad Oblast
+Bol'shoe Isakovo;54.718;20.603;32
+Bol’shakovo;54.880;21.649;24
+#RU;Kalmykiya Republic
+Bol’shoy Tsaryn;47.850;45.427;0
+#RU;Kaluga Oblast
+Borovsk;55.203;36.491;116
+#RU;Kamchatka
+Ust’-Bol’sheretsk;52.826;156.283;0
+#RU;Karelia
+Borovoy;64.612;32.250;26
+#RU;Khabarovsk
+Bogorodskoye;52.374;140.436;41
+#RU;Khakasiya Republic
+Bograd;54.225;90.849;46
+#RU;Kirov Oblast
+Bogorodskoye;57.829;50.752;31
+Bor;59.191;53.083;6
+#RU;Komi
+Borovoy;63.230;52.890;18
+#RU;Kostroma Oblast
+Chistyye Bory;58.369;41.650;51
+Bogovarovo;58.976;47.021;23
+#RU;Krasnodar Krai
+Boykoponura;45.349;38.771;20
+#RU;Krasnoyarsk Krai
+Boguchany;58.383;97.449;112
+Bol’shaya Murta;56.904;93.152;70
+Bor;56.053;90.326;25
+Bor;61.601;90.018;23
+Bol’shoy Uluy;56.659;90.584;0
+#RU;Kursk Oblast
+Bol’shoye Soldatskoye;51.336;35.510;27
+#RU;Kuzbass
+Borovoy;55.433;86.083;59
+#RU;Leningradskaya Oblast'
+Bol’shaya Izhora;59.938;29.569;37
+Borisova Griva;60.089;30.977;10
+#RU;Lipetsk Oblast
+Borinskoye;52.457;39.371;60
+Bol’shoy Khomutets;52.783;39.872;12
+Borisovka;52.844;39.967;9
+#RU;Mordoviya Republic
+Bol’shoye Ignatovo;55.017;45.575;0
+Bol’shiye Berezniki;54.175;45.967;0
+#RU;Moscow
+Orekhovo-Borisovo;55.613;37.726;1440
+Orekhovo-Borisovo Severnoye;55.617;37.683;1280
+Bogorodskoye;55.814;37.721;1030
+Orekhovo-Borisovo Yuzhnoye;55.633;37.733;0
+#RU;Moscow Oblast
+Bol’shaya Setun’;55.717;37.417;200
+Bobrovo;55.528;37.615;150
+Bolshevo;55.935;37.830;101
+Bogorodskoye;56.550;37.883;93
+Bogorodskoye;56.500;38.183;92
+Bol’shiye Dvory;55.820;38.645;58
+Bol'shiye Vyazëmy;55.621;36.976;49
+Bol’shoye Gryzlovo;54.800;37.639;13
+Borisovo;55.420;36.046;9
+Bogoslovo;56.017;38.067;7
+#RU;Nizhny Novgorod Oblast
+Bol’shoye Murashkino;55.783;44.775;70
+Bol’shoye Kozino;56.404;43.714;67
+Bol’shoye Boldino;55.006;45.313;51
+Bol’sheorlovskiy;56.423;44.603;8
+#RU;Novosibirsk Oblast
+Bol’shoy Oyësh;55.286;82.707;7
+#RU;Omsk Oblast
+Bol’sherech’ye;56.097;74.631;121
+Bol’shiye Uki;56.947;72.629;0
+#RU;Oryol oblast
+Bolkhov;53.443;36.005;119
+#RU;Penza Oblast
+Bogoslovka;53.208;44.801;46
+Bol’shaya Izhmora;53.555;42.833;9
+#RU;Perm Krai
+Bol’shaya Sosnova;57.670;54.600;0
+#RU;Primorye
+Bol'šoj Kamen';43.111;132.350;404
+#RU;Pskov Oblast
+Bolgatovo;56.803;28.949;0
+#RU;Rostov
+Bokovskaya;49.227;41.830;50
+Bol’shaya Martynovka;47.274;41.667;0
+#RU;Ryazan Oblast
+Morozovy-Borki;53.959;40.919;6
+#RU;Sakha
+Borogontsy;62.670;131.173;53
+#RU;Sakhalin Oblast
+Boshnyakovo;49.651;142.176;15
+#RU;Samara Oblast
+Borskoye;53.025;51.699;91
+Bogatoye;53.061;51.329;64
+Bogatyr’;53.429;49.960;11
+Bol’shaya Ryazan’;53.258;49.303;9
+Bol’shaya Glushitsa;52.393;50.471;0
+Bol’shaya Chernigovka;52.093;50.868;0
+#RU;Saratov Oblast
+Bol’shoy Karay;51.605;42.690;22
+#RU;Stavropol Kray
+Borgustanskaya;44.055;42.529;42
+#RU;Sverdlovsk Oblast
+Bobrovskiy;56.673;60.981;52
+#RU;Tambov Oblast
+Bokino;52.637;41.460;40
+Bondari;52.950;42.060;0
+#RU;Tatarstan Republic
+Bolgar;54.974;49.031;86
+Bogatyye Saby;56.009;50.447;72
+Bol’shiye Kaybitsy;55.403;48.186;0
+Bol’shaya Atnya;56.251;49.452;0
+#RU;Tomsk Oblast
+Bogashevo;56.368;85.144;38
+#RU;Tula Oblast
+Bolokhovo;54.084;37.829;101
+Borodinskiy;53.999;37.818;64
+Bol’shoye Skuratovo;53.439;36.841;12
+#RU;Tver Oblast
+Bologoye-4;57.900;33.650;107
+#RU;Tyumen Oblast
+Bogandinskiy;56.894;65.894;96
+Bol’shoye Sorokino;56.636;69.818;0
+#RU;Udmurtiya Republic
+Yakshur-Bod’ya;57.184;53.161;0
+#RU;Ulyanovsk
+Bol’shoye Nagatkino;54.519;47.971;0
+#RU;Vladimir Oblast
+Bogolyubovo;56.191;40.523;41
+Krasnyy Bogatyr’;56.015;41.130;10
+#RU;Yaroslavl Oblast
+Borisoglebskiy;57.262;39.154;58
+Bol’shoye Selo;57.718;38.933;39
+Borok;58.065;38.236;18
+Bol’shaya Brembola;56.747;38.916;7
+#RU;Zabaykalskiy (Transbaikal) Kray
+Bol’shaya Tura;51.616;114.112;11
+#SC;Anse Boileau
+Anse Boileau;-4.717;55.483;42
+#SE;Dalarna
+Boda;61.017;15.217;5
+#SE;Gävleborg
+Bollnäs;61.348;16.395;137
+Bönan;60.740;17.312;9
+#SE;Jönköping
+Bodafors;57.500;14.700;20
+Bor;57.117;14.167;13
+Bottnaryd;57.772;13.826;7
+#SE;Kalmar
+Borgholm;56.879;16.656;43
+#SE;Skåne
+Borrby;55.457;14.180;10
+#SE;Stockholm
+Boo;59.333;18.283;241
+Bollmora;59.242;18.228;0
+#SE;Uppsala
+Boda;60.250;18.383;6
+#SE;Västerbotten
+Boliden;64.867;20.383;17
+#SE;Västernorrland
+Bollstabruk;62.998;17.673;19
+#SE;Västra Götaland
+Bollebygd;57.669;12.573;39
+#SE;Östergötland
+Boxholm;58.197;15.054;33
+Borensberg;58.567;15.283;29
+#SI;Municipality of Bled
+Bohinjska Bela;46.349;14.064;5
+#SI;Municipality of Bohinj
+Bohinjska Bistrica;46.272;13.954;18
+#SI;Municipality of Borovnica
+Borovnica;45.918;14.364;22
+#SI;Municipality of Bovec
+Bovec;46.338;13.552;16
+#SI;Municipality of Gornji Grad
+Bočna;46.289;14.855;6
+#SI;Municipality of Moravske Toplice
+Bogojina;46.676;16.284;5
+#SI;Municipality of Sevnica
+Dolenji Boštanj;46.009;15.291;7
+#SI;Radovljica
+Srednja Vas v Bohinju;46.295;13.924;5
+#SI;Urban Municipality of Koper
+Bošamarin;45.520;13.736;5
+Bonini;45.529;13.782;5
+#SK;Bratislava Region
+Hrubá Borša;48.181;17.483;18
+Borinka;48.262;17.086;9
+Boldog;48.238;17.429;5
+#SK;Košice Region
+Moldava nad Bodvou;48.614;21.000;103
+Turňa nad Bodvou;48.600;20.881;37
+#SK;Trenčín Region
+Bojnice;48.785;18.586;50
+Bošany;48.579;18.249;41
+Bolešov;48.987;18.155;16
+Bošáca;48.829;17.840;13
+Nová Bošáca;48.878;17.795;10
+Bohunice;49.019;18.196;8
+Borčice;48.978;18.141;8
+Bobot;48.806;18.191;8
+#SK;Trnava Region
+Borský Mikuláš;48.631;17.214;39
+Jaslovské Bohunice;48.476;17.647;25
+Boleráz;48.468;17.495;24
+Borský Svätý Jur;48.614;17.047;16
+Bohdanovce nad Trnavou;48.430;17.545;15
+Borovce;48.572;17.746;12
+#SL;Eastern Province
+Boajibu;8.188;-11.340;74
+#SL;Southern Province
+Bonthe;7.526;-12.505;102
+Bomi;7.246;-11.526;55
+#SM;Borgo Maggiore
+Borgo Maggiore;43.942;12.447;64
+#SN;Dakar
+Mermoz Boabab;14.706;-17.476;150
+#SN;Saint-Louis
+Bodé;16.444;-14.352;25
+#SN;Sédhiou
+Bounkiling;13.050;-15.700;64
+#ST;Príncipe
+Bombom;0.311;6.728;18
+#ST;São Tomé Island
+Boa Entrada;0.352;6.663;7
+#TC;
+Bottle Creek Settlements;21.884;-71.922;6
+#TD;Chari-Baguirmi
+Bodo;11.787;15.715;96
+#TH;Chon Buri
+Bo Thong;13.279;101.442;0
+#TH;Maha Sarakham
+Borabue;16.042;103.115;0
+#TH;Nakhon Sawan
+Chum Ta Bong;15.632;99.552;0
+#TH;Nan
+Bo Kluea;19.150;101.156;0
+#TH;Prachin Buri
+Ban Bang Boribun;14.031;101.428;13
+#TH;Trat
+Bo Rai;12.573;102.537;136
+#TJ;Khatlon Province
+Bokhtariyon;37.882;68.730;79
+Boshchorbogh;37.520;68.128;42
+#TL;Bobonaro
+Bobonaro;-9.032;125.325;61
+#TM;Ahal
+Bokurdak;38.763;58.493;77
+Bowga;38.124;57.999;41
+#TN;Ben Arous Governorate
+Boumhel El Bassatine;36.725;10.235;401
+#TN;Gabès Governorate
+Bou Chemma;33.902;10.060;122
+Bou Attouche;33.899;9.785;27
+#TN;Jendouba Governorate
+Bou Salem;36.607;8.970;146
+#TN;Kasserine Governorate
+Borj Mejen Bel Abbès;34.750;8.520;65
+#TN;Mahdia Governorate
+Bou Merdès;35.457;10.728;43
+#TN;Manouba
+Borj el Amri;36.713;9.882;65
+#TN;Monastir Governorate
+Bennane Bodheur;35.675;10.836;143
+Bou Hadjar;35.683;10.867;61
+#TN;Nabeul Governorate
+Bou Arkoub;36.539;10.551;123
+#TN;Sidi Bouzid Governorate
+Menzel Bouzaiane;34.573;9.426;71
+#TN;Siliana Governorate
+Bou Arada;36.353;9.622;132
+#TN;Sousse Governorate
+Bou Ficha;36.300;10.455;99
+#TN;Tataouine
+El Borma;31.692;9.206;32
+#TR;Adana
+Boynuyoğun;37.068;35.411;17
+Boztepe;37.220;35.488;6
+Boztahta;37.369;35.460;6
+#TR;Adıyaman Province
+Bölükyayla;37.880;38.478;20
+Boyundere;37.769;37.938;7
+Börgenek;37.685;38.098;6
+#TR;Afyonkarahisar Province
+Bozhüyük;38.957;30.580;17
+#TR;Aksaray
+Boğazköy;38.958;33.886;7
+Bozkır;38.792;34.123;7
+#TR;Amasya
+Boraboy;40.812;36.184;7
+Boğaköy;40.637;35.711;7
+#TR;Antalya
+Boğazkent;36.853;31.164;50
+Bozova;37.216;30.286;9
+Boztepe;36.673;31.674;5
+#TR;Artvin
+Borçka;41.358;41.666;99
+#TR;Aydın
+Bozdoğan;37.671;28.314;84
+Bozyurt;37.940;28.345;19
+Bozköy;37.942;27.632;11
+#TR;Ağrı
+Bozoğlak;39.241;42.980;12
+#TR;Balıkesir
+Börezli;39.498;27.027;27
+#TR;Bitlis
+Bölükyazı;38.327;42.174;7
+#TR;Bursa Province
+Boyalıca;40.482;29.561;22
+#TR;Canakkale
+Boğazkent;40.104;26.400;94
+Bozcaada;39.835;26.070;26
+Bolayır;40.515;26.757;11
+#TR;Denizli
+Bozkurt;37.824;29.610;41
+#TR;Diyarbakır Province
+Boyunlu;38.228;40.985;12
+Bozyer;38.183;39.758;6
+#TR;Erzincan
+Bozoğlak;39.623;38.802;0
+#TR;Eskişehir
+Bozan;39.788;31.102;19
+#TR;Hatay
+Boynuyoğun;36.169;36.342;15
+#TR;Istanbul
+Boyalık;41.263;28.631;118
+Bolluca;41.199;28.768;83
+#TR;Karabük Province
+Bostanbükü;41.215;32.688;56
+#TR;Kars Province
+Boyuntaş;40.855;43.647;5
+#TR;Kastamonu
+Bozkurt;41.958;34.011;60
+Boyalı;41.027;33.304;0
+#TR;Konya
+Bozkır;37.190;32.247;110
+#TR;Kırşehir
+Boztepe;39.270;34.261;0
+#TR;Manisa
+Borlu;38.753;28.467;0
+#TR;Mardin
+Boyaklı;37.226;40.306;18
+Bozok;37.286;40.361;9
+Boztepe;37.184;40.717;5
+#TR;Mersin
+Bolatlı;36.948;34.899;18
+Bozdoğan;36.695;33.223;18
+Bozön;36.803;34.496;11
+Bolacalıkoyuncu;36.339;33.905;10
+#TR;Muğla
+Bozarmut;37.309;28.170;22
+Bozburun;36.695;28.043;0
+#TR;Nevşehir Province
+Boğazköy;38.547;34.636;11
+Bozca;38.761;35.002;6
+#TR;Ordu
+Bolaman;41.034;37.594;0
+#TR;Samsun
+Boruk;41.087;35.348;8
+Boğazkaya;41.450;35.867;0
+#TR;Siirt
+Bozhüyük;37.981;41.413;11
+#TR;Tokat Province
+Boztepe;40.188;35.888;0
+#TR;Uşak
+Bölme;38.621;29.374;30
+#TR;Yozgat
+Boğazlıyan;39.189;35.245;0
+#TR;Zonguldak Province
+Bölücek;41.240;31.451;5
+#TR;Çorum
+Boğazkale;40.022;34.609;0
+#TR;İzmir Province
+Bostanlı;38.459;27.097;298
+Bölcek;39.183;27.425;10
+Bozdağ;38.338;28.075;5
+Boğaziçi;38.035;27.559;0
+#TR;Şanlıurfa
+Boydere;37.114;38.880;9
+Bolatlar;36.765;38.952;9
+Boybeyi;36.897;38.712;8
+Boğalı;36.919;40.157;7
+Böğürtlen;37.166;38.081;0
+#TR;Şırnak
+Bostancı;37.177;42.329;25
+Bozalan;37.328;42.264;20
+Boğazören;37.527;43.009;13
+Bolağaç;37.504;43.053;7
+Boyuncuk;37.427;41.908;6
+#UA;Cherkasy
+Bohodukhivka;49.747;32.360;25
+Boikivshchyna;49.910;32.250;16
+Bohuslavets;49.708;32.152;9
+Bohdany;49.930;31.875;6
+Bobrytsia;49.802;31.415;0
+#UA;Chernihiv Oblast
+Bobrovytsia;50.746;31.382;105
+Borzna;51.253;32.427;95
+Novi Borovychi;51.935;31.865;10
+#UA;Chernivtsi
+Boiany;48.265;26.126;47
+Bochkivtsi;48.430;26.173;20
+Bobivtsi;48.264;25.690;19
+Borivtsi;48.585;25.640;16
+Boianchuk;48.490;25.954;10
+#UA;Crimea
+Botanicheskoye;45.787;33.549;17
+Bogatoye;45.029;34.767;10
+Bogatovka;44.869;35.060;9
+Bondarenkovo;45.400;36.488;6
+Borodino;45.645;34.685;6
+#UA;Dnipropetrovsk
+Bohdanivka;48.502;36.122;50
+Bozhedarivka;48.357;34.112;27
+Bohynivka;48.489;36.354;11
+Borodaivka;48.755;34.124;9
+Borovkivka;48.546;34.211;6
+Bohodarivka;48.615;34.259;5
+#UA;Donetsk
+Bohodukhivskyi;47.967;37.863;906
+Bosse;47.955;37.800;500
+Boykivske;47.410;38.025;44
+Bohoyavlenka;47.858;37.215;15
+Bohorodychne;49.016;37.507;8
+Bondarevske;47.846;38.291;5
+#UA;Ivano-Frankivsk
+Bolekhiv;49.065;23.860;103
+Bohorodchany;48.808;24.537;82
+Stari Bohorodchany;48.829;24.526;34
+#UA;Kharkiv
+Borova;49.380;37.619;52
+Borshchivka;49.503;36.971;31
+Bohuslavka;49.474;37.684;13
+#UA;Kherson
+Borozenske;47.177;33.420;0
+#UA;Kirovohrad
+Bobrynets;48.057;32.166;108
+Bohdanove;48.212;30.255;6
+#UA;Kyiv City
+Borshchahivka;50.432;30.390;1799
+Mykilska Borshchahivka;50.426;30.374;1274
+Pivdenna Borshchahivka;50.411;30.404;505
+Mykhaylivska Borshchahivka;50.408;30.416;20
+#UA;Kyiv Oblast
+Borodianka;50.643;29.923;138
+Borova;50.176;30.104;72
+Sofiyivska Borschagivka;50.410;30.367;66
+Petropavlivska Borshchahivka;50.434;30.329;65
+Bohdanivka;50.627;30.914;26
+Bogdanivka;50.218;32.015;8
+Bobrytsia;50.350;30.189;6
+#UA;Luhansk
+Bokovo-Khrustalne;48.151;38.780;114
+Borivske;48.869;38.567;57
+#UA;Lviv
+Borynia;49.066;23.015;14
+#UA;Mykolaiv
+Bohoyavlenskyi;46.875;32.027;422
+Bouzke;47.603;31.208;20
+Bohdanivka;47.817;31.132;18
+Boleslavchyk;48.086;30.787;6
+Stara Bohdanivka;46.838;31.909;6
+#UA;Odesa
+Bobryk Pershyy;47.917;30.179;30
+Borysivka;45.790;29.638;18
+Borshchi;47.868;29.487;17
+Bobryk Druhyy;47.898;30.153;10
+Bochmanivka;47.656;29.566;9
+Bolharka;46.691;30.461;9
+Bohunove;47.028;30.461;8
+Bokove;47.735;30.189;7
+Borsuky;48.040;29.421;6
+Borshchi;47.834;29.488;5
+#UA;Poltava
+Bozhkivske;49.670;34.759;12
+Bobrivnyk;50.235;34.306;11
+Bodakva;50.300;33.418;8
+Bobryk;50.412;34.241;8
+Bohdanivka;49.669;33.082;5
+#UA;Rivne Oblast
+Borove;51.117;27.300;18
+Bokiima;50.484;25.469;0
+Boremel;50.471;25.193;0
+#UA;Sumy
+Boromlia;50.620;34.967;41
+Bochechky;51.299;33.414;0
+#UA;Ternopil
+Borshchiv;48.803;26.032;106
+Borsuky;49.886;25.984;0
+#UA;Vinnytsia
+Bolhan;48.144;28.731;11
+#UA;Volyn
+Huta-Borovenska;51.576;25.218;8
+Boratyn;50.704;25.355;0
+#UA;Zakarpattia
+Boroniava;48.157;23.390;35
+Bohdan;48.042;24.340;32
+Borzhavske;48.256;23.032;29
+Bobovyshche;48.529;22.673;22
+Bobovo;48.072;22.896;22
+Borzhava;48.157;22.722;15
+Nyzhnie Bolotne;48.267;23.099;15
+Botar;48.026;22.975;9
+Botfalva;48.581;22.202;6
+Boharevytsia;48.293;22.924;5
+#UA;Zaporizhzhia
+Botiieve;46.682;35.838;16
+Bohdanivka;46.742;35.917;10
+#UA;Zhytomyr Oblast
+Bohuniya;50.277;28.610;1473
+Nova Borova;50.691;28.632;55
+#US;Alabama
+Boaz;34.201;-86.166;97
+#US;Arizona
+Bouse;33.933;-114.006;10
+#US;Arkansas
+Booneville;35.140;-93.922;39
+Bono;35.909;-90.803;22
+Bonanza;35.239;-94.426;6
+#US;California
+Boyle Heights;34.034;-118.205;928
+Bonita;32.658;-117.030;125
+Bonadelle Ranchos-Madera Ranchos;36.985;-119.875;86
+Boyes Hot Springs;38.314;-122.482;67
+Boulder Creek;37.126;-122.122;49
+Bonsall;33.289;-117.226;40
+Borrego Springs;33.256;-116.375;34
+Bonny Doon;37.042;-122.151;27
+Boron;34.999;-117.650;23
+Bodfish;35.588;-118.492;20
+Boronda;36.699;-121.675;17
+Bolinas;37.909;-122.686;16
+Bodega Bay;38.333;-123.048;11
+Boonville;39.009;-123.366;10
+Bootjack;37.465;-119.887;10
+#US;Colorado
+Bow Mar;39.628;-105.050;9
+#US;Florida
+Boyette;27.818;-82.223;65
+Boca Pointe;26.333;-80.159;41
+Bowling Green;27.638;-81.824;29
+Bonifay;30.792;-85.680;27
+Bokeelia;26.706;-82.159;18
+Boulevard Gardens;26.123;-80.180;13
+#US;Georgia
+Bonanza;33.466;-84.337;31
+Bowdon;33.538;-85.253;21
+Boston;30.792;-83.790;13
+Bogart;33.949;-83.535;10
+Bowman;34.205;-83.031;8
+#US;Idaho
+Bonners Ferry;48.691;-116.316;25
+#US;Illinois
+Grand Boulevard;41.814;-87.617;224
+Boulder Hill;41.713;-88.336;81
+New Boston;41.170;-90.997;7
+#US;Indiana
+Boonville;38.049;-87.274;62
+Bourbon;41.296;-86.116;18
+Borden;38.467;-85.946;9
+Boswell;40.521;-87.378;8
+#US;Iowa
+Boone;42.060;-93.880;127
+Bondurant;41.701;-93.462;50
+Boyden;43.191;-96.006;7
+#US;Kansas
+Bonner Springs;39.060;-94.884;76
+#US;Kentucky
+Booneville;37.476;-83.675;1
+#US;Louisiana
+Bayou Boeuf;29.869;-90.597;142
+Bogalusa;30.791;-89.849;119
+Boutte;29.902;-90.388;31
+Bourg;29.554;-90.602;26
+Boyce;31.390;-92.669;10
+Boothville;29.344;-89.420;9
+Bordelonville;31.105;-91.907;5
+#US;Maine
+Boothbay;43.876;-69.634;31
+Boothbay Harbor;43.852;-69.628;11
+Bowdoinham;44.010;-69.898;7
+#US;Maryland
+Bowleys Quarters;39.328;-76.394;68
+Bolton Hill;39.308;-76.626;50
+Boonsboro;39.506;-77.652;35
+Bowling Green;39.624;-78.804;11
+Bowmans Addition;39.692;-78.748;6
+Boyd-Booth;39.287;-76.650;5
+#US;Massachusetts
+South Boston;42.333;-71.049;5713
+West Boylston;42.367;-71.786;76
+VA Boston Healthcare System, Brockton Campus;42.366;-71.059;55
+Boxborough;42.491;-71.529;50
+Bolton;42.433;-71.608;42
+Boylston;42.392;-71.704;41
+Boston Seaport;42.347;-71.043;37
+Boxford;42.661;-70.997;23
+Bondsville;42.213;-72.345;18
+Bourne;41.741;-70.599;14
+#US;Michigan
+Boyne City;45.217;-85.014;38
+South Boardman;44.641;-85.280;5
+#US;Minnesota
+Saint Bonifacius;44.906;-93.747;23
+Bovey;47.295;-93.419;8
+#US;Mississippi
+Booneville;34.658;-88.567;88
+Bogue Chitto;32.831;-88.932;9
+Boyle;33.704;-90.726;6
+Bolton;32.349;-90.460;5
+Bogue Chitto;31.439;-90.452;5
+#US;Missouri
+Bolivar;37.614;-93.410;107
+Boonville;38.974;-92.743;84
+Bonne Terre;37.923;-90.555;71
+Bowling Green;39.342;-91.195;54
+Bourbon;38.155;-91.244;16
+#US;Montana
+Bonner-West Riverside;46.877;-113.887;17
+Boulder;46.237;-112.121;12
+#US;New Hampshire
+Bow Bog;43.121;-71.511;84
+New Boston;42.976;-71.694;49
+Boscawen;43.315;-71.621;39
+#US;New Jersey
+Bound Brook;40.568;-74.538;105
+Boonton;40.903;-74.407;84
+Bogota;40.876;-74.030;84
+South Bound Brook;40.553;-74.532;49
+Bordentown;40.146;-74.712;39
+Ship Bottom;39.643;-74.180;11
+Borough of Far Hills;40.690;-74.622;9
+#US;New Mexico
+Bosque Farms;34.855;-106.705;38
+Boles Acres;32.807;-105.986;16
+#US;New York
+Borough Park;40.634;-73.997;1492
+Bohemia;40.769;-73.115;102
+Boston;42.629;-78.738;80
+North Boston;42.686;-78.777;25
+Saint Bonaventure;42.080;-78.475;20
+Boonville;43.484;-75.337;20
+Bolivar;43.071;-75.889;11
+Bolivar;42.067;-78.168;10
+Bowmansville;42.938;-78.685;6
+Bolton Landing;43.557;-73.655;5
+#US;North Carolina
+Boiling Spring Lakes;34.030;-78.067;58
+Boiling Springs;35.254;-81.667;47
+Boonville;36.233;-80.708;12
+Bogue;34.699;-77.037;7
+Bolton;34.321;-78.402;7
+Boger City;35.481;-81.213;6
+Bolivia;34.068;-78.148;2
+#US;North Dakota
+Bottineau;48.827;-100.446;23
+Bowman;46.183;-103.395;17
+Bowbells;48.803;-102.246;4
+#US;Ohio
+New Boston;38.752;-82.937;22
+Bolindale;41.207;-80.778;21
+Boston Heights;41.265;-81.513;13
+Botkins;40.468;-84.180;12
+Bolivar;40.650;-81.452;10
+#US;Oklahoma
+Boley;35.493;-96.484;12
+Boise City;36.729;-102.513;11
+Boswell;34.027;-95.869;7
+Bokchito;34.017;-96.143;7
+#US;Oregon
+Boardman;45.840;-119.701;34
+#US;Pennsylvania
+Boothwyn;39.830;-75.442;49
+Boyertown;40.334;-75.637;40
+Boalsburg;40.776;-77.793;37
+Boiling Springs;40.150;-77.128;32
+Bowmansville;40.197;-76.017;21
+Bonneauville;39.812;-77.137;18
+Boswell;40.161;-79.029;12
+Bowmanstown;40.800;-75.662;9
+Bobtown;39.761;-79.981;8
+Washington Boro;39.993;-76.467;7
+Boston;40.312;-79.823;5
+#US;South Carolina
+Boiling Springs;35.047;-81.982;82
+Boiling Springs;33.135;-81.431;51
+Bonneau Beach;33.320;-80.000;19
+Bowman;33.349;-80.683;9
+Bonneau;33.305;-79.958;5
+#US;South Dakota
+Box Elder;44.112;-103.068;93
+Bowdle;45.453;-99.654;5
+#US;Tennessee
+Bolivar;35.256;-88.988;51
+Bon Aqua Junction;35.928;-87.311;12
+Red Boiling Springs;36.533;-85.850;11
+#US;Texas
+Boerne;29.795;-98.732;137
+Borger;35.668;-101.397;130
+Bonham;33.577;-96.178;101
+Bowie;33.559;-97.849;51
+New Boston;33.460;-94.415;47
+Bolivar Peninsula;29.478;-94.580;24
+Bovina;34.514;-102.883;18
+Booker;36.453;-100.537;16
+Boyd;33.079;-97.565;13
+Boling;29.264;-95.944;11
+Bogata;33.471;-95.214;11
+West Alto Bonito Colonia;26.314;-98.663;7
+Alto Bonito Colonia;26.304;-98.640;6
+Alto Bonito;26.308;-98.640;6
+#US;Utah
+West Bountiful;40.894;-111.902;55
+#US;Virginia
+South Boston;36.699;-78.901;80
+Boswell's Corner;38.505;-77.373;14
+Bowling Green;38.050;-77.347;12
+Boyce;39.093;-78.059;6
+Boykins;36.583;-77.200;5
+Boston;37.609;-75.843;5
+Boydton;36.668;-78.388;4
+#US;Washington
+Bothell East;47.806;-122.184;80
+Boulevard Park;47.513;-122.317;53
+North Bonneville;45.637;-121.971;10
+Lake Bosworth;48.045;-121.968;7
+#US;West Virginia
+Boaz;39.361;-81.502;13
+Bolivar;39.323;-77.753;11
+Boomer;38.151;-81.287;6
+Bolt;37.762;-81.412;5
+#US;Wisconsin
+Boscobel;43.134;-90.705;32
+Bohners Lake;42.623;-88.280;24
+Bonduel;44.740;-88.445;15
+Boyceville;45.044;-92.041;11
+Boyd;44.952;-91.035;5
+#UY;Tacuarembó Department
+Paso Bonilla;-31.808;-55.979;5
+#UZ;Jizzakh Region
+Bog'don;40.415;67.179;0
+#UZ;Karakalpakstan
+Bo‘ston Shahri;41.846;60.947;0
+#UZ;Xorazm Region
+Bog’ot;41.354;60.818;0
+#VC;Saint David Parish
+Petit Bordel;13.287;-61.245;11
+#VC;Saint Patrick Parish
+Bottle and Glass;13.240;-61.274;17
+#VE;Anzoátegui
+Boca de Uchire;10.132;-65.422;109
+#VE;Falcón
+Boca de Aroa;10.682;-68.298;100
+#VE;Nueva Esparta
+Boca de Río;10.967;-64.180;0
+#VE;Táchira
+San José de Bolívar;7.912;-71.973;0
+#VE;Zulia
+Bobures;9.242;-71.175;80
+#VN;Gia Lai
+Bồng Sơn;14.429;109.016;0
+#VN;Hanoi
+Bồ Đề;21.056;105.867;1200
+#VN;Quang Ngai
+Trà Bồng;15.256;108.517;0
+#VN;Thai Nguyen
+Bộc Bố;22.612;105.667;37
+#YT;Bandraboua
+Bouyouni;-12.735;45.139;19
+#YT;Bouéni
+Bouéni;-12.902;45.076;53
+#ZA;Eastern Cape
+Bontrug;-33.398;25.483;101
+#ZA;Free State
+Boshof;-28.539;25.240;102
+#ZA;KwaZulu-Natal
+Botha’s Hill;-29.718;30.733;26
+#ZA;Limpopo
+Bochum;-23.286;29.140;120
+#ZA;Mpumalanga
+Bolla-Tau;-24.633;31.131;127
+Bosfontein;-25.742;31.618;78
+Ga-Boelang;-24.599;30.968;37
+Bosbokrand;-24.836;31.067;21
+Bosoord;-25.232;30.331;14
+#ZA;North West
+Boipelo;-27.565;24.185;50
+#ZA;Western Cape
+Bonnievale;-33.932;20.099;109
+Botrivier;-34.226;19.203;66
+
+bo sa da si;Posadas;AR
+bonaero;Buenos Aires;AR
+bos aires;Buenos Aires;AR
+bouenos aires;Buenos Aires;AR
+bouonezar;Buenos Aires;AR
+boku;Baku;AZ
+bosna sarai;Sarajevo;BA
+bogora;Bogura;BD
+bogra;Bogura;BD
+bobo diulasas;Bobo-Dioulasso;BF
+bobo diulaco shaary;Bobo-Dioulasso;BF
+bobo diulaso;Bobo-Dioulasso;BF
+bobo diulasso;Bobo-Dioulasso;BF
+bobodjulaso;Bobo-Dioulasso;BF
+bo bo di wu la suo;Bobo-Dioulasso;BF
+bobo di ulaso;Bobo-Dioulasso;BF
+bobo diyolaso;Bobo-Dioulasso;BF
+bobodiullaso;Bobo-Dioulasso;BF
+boergas;Burgas;BG
+bourgas;Burgas;BG
+bournkas;Burgas;BG
+boujoumboura;Bujumbura;BI
+borto novo;Porto-Novo;BJ
+bo duo nuo fu;Porto-Novo;BJ
+bo tu nu bu;Porto-Novo;BJ
+boavishta;Boa Vista;BR
+bo a visata;Boa Vista;BR
+bo a vista;Boa Vista;BR
+boabisuta;Boa Vista;BR
+boya bhista;Boa Vista;BR
+bobruisk;Bobruysk;BY
+bobrujsk;Bobruysk;BY
+boutzi magi;Mbuji-Mayi;CD
+bo ma;Boma;CD
+bolobo;Boma;CD
+bo sang;Baoshan;CN
+bo beng chhi;Maoming;CN
+bochzhou;Bozhou;CN
+bok ciu;Bozhou;CN
+boxian;Bozhou;CN
+bo zhou;Bozhou;CN
+bojeou si;Bozhou;CN
+bose;Baise;CN
+boze;Baise;CN
+bo deng;Baoding;CN
+bo tan kang chhi;Mudanjiang;CN
+boro tala;Bole;CN
+bortala;Bole;CN
+bo le;Bole;CN
+boc duong;Puyang;CN
+bo pa yang;Popayán;CO
+bogot;Bogotá;CO
+boqota;Bogotá;CO
+bo ge da;Bogotá;CO
+bokota;Bogotá;CO
+boupertal;Wuppertal;DE
+bona;Bonn;DE
+boni;Bonn;DE
+bono;Bonn;DE
+bo en;Bonn;DE
+bochoum;Bochum;DE
+bohuma;Bochum;DE
+bokhem;Bochum;DE
+bokhum;Bochum;DE
+bo hong;Bochum;DE
+bo khum;Bochum;DE
+bofumu;Bochum;DE
+bohum;Bochum;DE
+bo li da;Blida;DZ
+bona;Annaba;DZ
+bone;Annaba;DZ
+bo tuo wei ye huo;Portoviejo;EC
+bolbitine;Rosetta;EG
+bor sa id;Port Said;EG
+bor sayit;Port Said;EG
+bordele;Bordeaux;FR
+bordeos;Bordeaux;FR
+bordeu;Bordeaux;FR
+bordo;Bordeaux;FR
+bornto;Bordeaux;FR
+bourdel;Bordeaux;FR
+bo er duo;Bordeaux;FR
+boleudo;Bordeaux;FR
+borado;Bordeaux;FR
+bordu;Bordeaux;FR
+borudo;Bordeaux;FR
+bo ming han;Birmingham;GB
+boedapes;Budapest;HU
+boudapes;Budapest;HU
+boeda;Buda;HU
+bogoleu;Bogor;ID
+bombay dharavi;Dhārāvi;IN
+borivali;Borivli;IN
+boribali;Borivli;IN
+bombai;Mumbai;IN
+bombaj;Mumbai;IN
+bombay;Mumbai;IN
+bombej;Mumbai;IN
+bopal;Bhopal;IN
+bo pa er;Bhopal;IN
+boparu;Bhopal;IN
+bordhoman;Barddhamān;IN
+bol shaja nojda;Greater Noida;IN
+borudzherd;Borūjerd;IR
+bologne;Bologna;IT
+bolon ja;Bologna;IT
+bolona;Bologna;IT
+bolonha;Bologna;IT
+bolonia;Bologna;IT
+bolonija;Bologna;IT
+bolonja;Bologna;IT
+bolonjo;Bologna;IT
+bolonya;Bologna;IT
+bononia;Bologna;IT
+bo luo ni ya;Bologna;IT
+bollonya;Bologna;IT
+boronya;Bologna;IT
+bousan;Busan;KR
+bozok;Astana;KZ
+botanika;Sectorul Botanica;MD
+bo de ge li cha;Podgorica;ME
+bo gu;Bago;MM
+bo sheng;Pathein;MM
+boukit mertatzam;Bukit Mertajam;MY
+bo ke la;Pokhara;NP
+boreia akte;North Shore;NZ
+boroszlo;Wrocław;PL
+bo zi nan;Poznań;PL
+bo tu;Porto;PT
+boekarest;Bucharest;RO
+boukouresti;Bucharest;RO
+bolonesi;Voronezh;RU
+bologda;Vologda;RU
+bollogeuda;Vologda;RU
+bolgogeuladeu;Volgograd;RU
+bo li;Khabarovsk;RU
+boorama;Borama;SO
+boramo;Borama;SO
+borime;Borama;SO
+bo la ma;Borama;SO
+bolama;Borama;SO
+bosnaklar;Çiğli;TR
+bournovas;Bornova;TR
+boursa;Bursa;TR
+bo er ta wa;Poltava;UA
+boltimo eo;Baltimore;US
+boruchimoa;Baltimore;US
+bostan;Boston;US
+bostun;Boston;US
+bo shi dun;Boston;US
+boseuteon;Boston;US
+bosuton;Boston;US
+borough of bronx;The Bronx;US
+borough of brooklyn;Brooklyn;US
+borough of manhattan;Manhattan;US
+borough of queens;Queens;US
+borough of staten island;Staten Island;US
+boisisitija;Boise;US
+boizi;Boise;US
+boizo;Boise;US
+bojse;Boise;US
+bojsi;Boise;US
+bojzi;Boise;US
+boyse;Boise;US
+bo yi xi;Boise;US
+bo ija;Boise;US
+bo ijhi;Boise;US
+bo isi;Boise;US
+bo iza;Boise;US
+boishi;Boise;US
+boisi;Boise;US
+boyasi;Boise;US
+boyise;Boise;US
+bo te lan;Portland;US
+bochara;Bukhara;UZ
+bokhara;Bukhara;UZ
+bouchara;Bukhara;UZ
+boukhara;Bukhara;UZ
+bo la ma er;Porlamar;VE
+bolivar;Ciudad Bolívar;VE
+bo li wa er cheng;Ciudad Bolívar;VE
+bo luo ke wa ni;Polokwane;ZA
+bo nuo ni;Benoni;ZA

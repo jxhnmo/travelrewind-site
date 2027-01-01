@@ -1,0 +1,1546 @@
+#AR;Buenos Aires
+Fortín Olavarría;-35.703;-63.024;14
+#AR;Formosa
+Comandante Fontana;-25.335;-59.682;57
+#AT;Burgenland
+Forchtenstein;47.712;16.345;28
+#AT;Carinthia
+Föderlach I;46.600;13.961;10
+#AT;Lower Austria
+Sankt Leonhard am Forst;48.142;15.285;16
+Steinakirchen am Forst;48.070;15.048;9
+Föhrenau;47.741;16.202;5
+#AT;Salzburg
+Forstau;47.378;13.556;6
+#AT;Styria
+Fohnsdorf;47.208;14.676;27
+Forst;46.983;15.450;8
+Forstviertel;47.150;15.350;7
+Fölz;47.533;15.233;6
+Fötschach;46.668;15.494;6
+#AT;Tyrol
+Forchach;47.417;10.583;3
+#AT;Upper Austria
+Forchtenau;48.265;13.452;9
+Fornach;48.023;13.429;2
+#AU;Australian Capital Territory
+Forde;-35.168;149.146;42
+Forrest;-35.315;149.129;18
+#AU;New South Wales
+Forster;-32.181;152.517;137
+Frenchs Forest;-33.748;151.223;133
+Forbes;-33.384;148.008;85
+Forestville;-33.767;151.208;82
+Forest Lodge;-33.881;151.180;50
+Forresters Beach;-33.407;151.476;28
+Forest Hill;-35.148;147.467;25
+Fountaindale;-33.348;151.401;7
+Forest Reefs;-33.464;149.079;5
+#AU;Queensland
+Forest Lake;-27.626;152.969;226
+Fortitude Valley;-27.457;153.032;97
+Forestdale;-27.663;153.004;25
+Forest Glen;-26.689;153.005;14
+Forest Hill;-27.593;152.356;10
+#AU;South Australia
+Black Forest;-34.960;138.577;19
+Forestville;-34.949;138.578;13
+#AU;Tasmania
+Forcett;-42.800;147.633;9
+Forth;-41.211;146.227;7
+#AU;Victoria
+Footscray;-37.800;144.900;171
+West Footscray;-37.797;144.877;117
+Forest Hill;-37.833;145.183;108
+Foster;-38.653;146.201;17
+#AU;Western Australia
+Forrestfield;-31.983;116.007;132
+Glen Forrest;-31.919;116.107;27
+Forrestdale;-32.155;115.934;10
+#AX;Ålands skärgård
+Föglö;60.014;20.414;6
+#BA;Federation of B&H
+Fojnica;43.960;17.903;82
+#BA;Srpska
+Foča;43.506;18.779;146
+#BB;Saint John
+Four Cross Roads;13.170;-59.522;0
+#BE;Wallonia
+Fosses-la-Ville;50.395;4.696;91
+Fontaine-l'Évêque;50.409;4.324;87
+Forchies-la-Marche;50.437;4.321;56
+Forêt;50.584;5.700;52
+Forville;50.574;4.999;14
+Fosse;50.340;5.841;14
+Forrières;50.131;5.283;13
+Forges;50.026;4.328;11
+Fontaine-Valmont;50.320;4.215;11
+Fize-Fontaine;50.585;5.284;8
+Folx-les-Caves;50.661;4.938;8
+Fontenoy;50.568;3.474;7
+Fooz;50.675;5.436;7
+#BR;Amapá
+Portuário do Igarapé da Fortaleza;0.051;-51.126;55
+#BR;Goiás
+Formoso;-13.654;-48.882;47
+#BR;Maranhão
+Fortaleza dos Nogueiras;-6.964;-46.177;126
+#BR;Minas Gerais
+Formoso;-14.947;-46.232;79
+Entre Folhas;-19.625;-42.231;52
+Monte Formoso;-16.867;-41.255;44
+Cruzeiro da Fortaleza;-18.946;-46.674;35
+Fortaleza de Minas;-20.849;-46.718;35
+Bias Fortes;-21.606;-43.757;34
+Fortuna de Minas;-19.561;-44.447;31
+Oliveira Fortes;-21.339;-43.456;20
+#BR;Paraná
+Formosa do Oeste;-24.293;-53.312;76
+Foz do Jordão;-25.737;-52.118;49
+#BR;Pará
+Fordlândia;-3.830;-55.497;30
+#BR;Rio Grande do Norte
+Rio do Fogo;-5.273;-35.383;107
+Baía Formosa;-6.369;-35.008;88
+#BR;Rio Grande do Sul
+Fontoura Xavier;-28.983;-52.346;96
+Formigueiro;-30.000;-53.499;64
+Fortaleza dos Valos;-28.797;-53.223;45
+Três Forquilhas;-29.537;-50.064;28
+Forquetinha;-29.381;-52.094;24
+#BR;Santa Catarina
+Rio Fortuna;-28.131;-49.105;48
+Formosa do Sul;-26.647;-52.794;27
+#BR;São Paulo
+Vila Formosa;-23.568;-46.546;922
+#BR;Tocantins
+Fortaleza do Tabocão;-9.057;-48.519;37
+#BZ;Toledo District
+Forest Home;16.139;-88.833;5
+#CA;Alberta
+Fort Saskatchewan;53.698;-113.214;150
+Forest Lawn;51.038;-113.972;72
+Forest Heights;51.049;-113.970;60
+Forest Heights;53.546;-113.450;39
+Fort Macleod;49.717;-113.419;31
+Fox Creek;54.400;-116.802;25
+Fort Chipewyan;58.722;-111.121;8
+Fort Vermilion;58.392;-116.007;8
+#CA;British Columbia
+Grand Forks;49.033;-118.436;40
+Fort Langley;49.168;-122.580;38
+Fort Nelson;58.805;-122.700;26
+Fort St. James;54.456;-124.263;14
+Forest Knolls;49.150;-122.583;10
+Fox Mountain;52.144;-122.112;6
+#CA;Manitoba
+Fort Garry;49.813;-97.176;997
+Fort Richmond;49.792;-97.144;123
+Bridgwater Forest;49.805;-97.183;53
+#CA;New Brunswick
+Forest Hills;45.312;-66.012;31
+#CA;Newfoundland and Labrador
+Foxtrap;47.509;-52.983;31
+Fogo Island;49.716;-54.170;21
+Fort William;47.573;-52.699;16
+Fortune;47.067;-55.832;13
+#CA;Northwest Territories
+Fort Smith;60.004;-111.889;25
+Fort Simpson;61.863;-121.352;11
+Fort McPherson;67.439;-134.885;7
+Fort Providence;61.350;-117.653;6
+Fort Liard;60.239;-123.474;5
+Fort Good Hope;66.257;-128.637;5
+#CA;Nova Scotia
+Forest Hills;44.680;-63.488;88
+Sydney Forks;46.060;-60.304;11
+#CA;Ontario
+Forest Heights;43.419;-80.523;156
+Forest Hill North;43.704;-79.428;128
+Forest Hill South;43.695;-79.414;107
+Fort Frances;48.617;-93.400;77
+Forest Hills;43.428;-80.509;62
+Mount Forest;43.979;-80.722;50
+Forest;43.100;-82.000;24
+Patrick Fogarty Catholic Secondary School;44.626;-79.431;10
+Fort Albany;52.210;-81.678;9
+#CA;Quebec
+Rock Forest;45.357;-71.997;355
+Fort-Coulonge;45.842;-76.739;29
+Forestville;48.738;-69.085;23
+Fossambault-sur-le-Lac;46.877;-71.615;20
+#CA;Saskatchewan
+Forest Grove;52.142;-106.591;60
+Fort Qu'Appelle;50.767;-103.801;20
+Foam Lake;51.650;-103.534;11
+#CH;Jura
+Fontenais;47.403;7.081;13
+#CH;Neuchâtel
+Fontainemelon;47.055;6.887;16
+#CH;Vaud
+Founex;46.333;6.192;23
+#CH;Zurich
+Dietikon / Fondli;47.408;8.388;10
+#CI;Denguélé District
+Foula;9.339;-7.790;15
+#CI;Lacs District
+Nzué Foufoué;7.723;-3.852;6
+#CI;Savanes District
+Fonondara;9.471;-6.271;28
+Fodonition;9.498;-5.641;16
+Fodio;9.515;-6.222;16
+Foro;9.411;-5.714;13
+Fodonzologo;9.355;-5.677;9
+Fonanvogo;9.361;-5.780;8
+Foundo;9.965;-5.917;8
+Fononvogo;9.668;-5.537;6
+#CI;Vallée du Bandama District
+Foumbolo;8.642;-4.645;41
+Folonfokaha;8.577;-5.208;26
+Foro Foro;7.984;-5.059;14
+Foto-Kouamékro;7.568;-5.131;12
+Fonvouanou;7.479;-5.287;9
+Fononkaha;8.782;-5.186;7
+#CI;Woroba
+Fouanga;7.763;-6.088;35
+Foungouésso;7.949;-7.677;25
+Fourouna;8.134;-6.624;14
+Fouénan;8.116;-7.656;10
+Fourougbankoro;8.325;-5.755;9
+#CI;Yamoussoukro
+Fondi;6.715;-5.186;8
+#CN;Gansu
+Foya;33.438;105.273;122
+#CN;Guangdong
+Fozi'ao;22.649;113.832;10
+#CN;Hainan
+Foluo;18.581;108.729;0
+#CN;Hubei
+Fozishan;30.756;113.001;0
+#CN;Yunnan
+Foshan;28.734;98.806;0
+#CO;Arauca Department
+Fortul;6.793;-71.776;46
+#CO;Cundinamarca
+Fómeque;4.488;-73.897;54
+Fosca;4.339;-73.939;15
+#CR;Alajuela Province
+La Fortuna;10.471;-84.645;30
+#CR;Guanacaste Province
+La Fortuna;10.674;-85.200;18
+#CV;Maio
+Fontona;15.144;-23.213;5
+#CV;Santa Catarina
+Fonteana;15.115;-23.677;10
+Fonte Lima;15.089;-23.659;8
+#CV;São Domingos
+Praia Formosa;15.039;-23.514;8
+Fontes Almeida;15.001;-23.552;7
+#CV;São Vicente
+Fonte Inês;16.891;-24.978;56
+Fonte Francês;16.879;-24.981;33
+Fonte Filipe;16.888;-24.982;25
+#CV;Tarrafal de São Nicolau
+Alto Fontainhas;16.561;-24.356;6
+#DE;Baden-Wurttemberg
+Forst;49.159;8.581;75
+Forbach;48.683;8.350;55
+Forchtenberg;49.289;9.560;51
+Forchheim;48.167;7.700;13
+#DE;Bavaria
+Forstinning;48.169;11.912;35
+Dentlein am Forst;49.148;10.423;25
+Forheim;48.767;10.450;6
+Forstern;48.183;11.977;0
+#DE;Lower Saxony
+Querumer Forst;52.305;10.564;23
+#DE;Rheinland-Pfalz
+Föhren;49.859;6.765;26
+Forst;49.426;8.190;8
+Forst;50.800;7.683;6
+Föckelberg;49.524;7.491;4
+Fohren-Linden;49.583;7.283;3
+Forstmehren;50.700;7.533;2
+#DE;Saxony-Anhalt
+Förderstedt;51.897;11.633;20
+#DE;Schleswig-Holstein
+Fockbek;54.305;9.599;64
+Wyk auf Föhr;54.691;8.567;44
+Lohe-Föhrden;54.333;9.533;6
+Föhrden-Barl;53.928;9.787;3
+#DE;Thuringia
+Föritz;50.342;11.232;37
+Fockendorf;51.050;12.467;9
+#DK;Zealand
+Forlev;55.374;11.260;21
+#EH;
+Foum el Oued;27.174;-13.399;18
+#ES;Andalusia
+Fonelas;37.410;-3.172;12
+Fondón;36.980;-2.860;9
+#ES;Aragon
+Fonz;42.010;0.259;10
+Foz-Calanda;40.922;-0.265;3
+Fortanete;40.505;-0.523;2
+Formiche Alto;40.324;-0.892;2
+Fórnoles;40.894;-0.004;1
+Fonfría;40.996;-1.085;0
+Fombuena;41.144;-1.193;0
+#ES;Balearic Islands
+Sant Francesc de Formentera;38.706;1.429;27
+Fornalutx;39.782;2.741;7
+#ES;Basque Country
+Forua;43.333;-2.675;10
+#ES;Castille and León
+Folgoso de la Ribera;42.647;-6.320;13
+Fonfría;41.635;-6.141;10
+Fontiveros;40.930;-4.964;9
+Fombellida;41.767;-4.184;2
+Forfoleda;41.098;-5.750;2
+Fompedraza;41.535;-4.145;1
+Fontioso;41.943;-3.739;1
+Fontihoyuelo;42.162;-5.058;0
+#ES;Castille-La Mancha
+Fontanar;40.725;-3.173;14
+Fontanarejo;39.220;-4.518;3
+#ES;Catalonia
+Fort Pienc;41.395;2.179;317
+la Font de la Guatlla;41.370;2.145;105
+la Font d'en Fargues;41.425;2.165;95
+Sant Cristòfol de les Fonts;42.170;2.499;88
+Sant Joan les Fonts;42.212;2.513;26
+Fornells de la Selva;41.932;2.809;18
+Fonollosa;41.763;1.669;12
+Fondarella;41.635;0.873;8
+Fortià;42.243;3.039;6
+Foixà;42.036;3.000;3
+Forès;41.483;1.233;0
+Fontcoberta;42.133;2.800;0
+Fontanilles;42.011;3.108;0
+Fogars de Montclús;41.733;2.450;0
+Font-Rubí;41.434;1.591;0
+Fontscaldes;41.332;1.232;0
+#ES;Galicia
+Foz;43.569;-7.254;96
+Fonsagrada;43.124;-7.068;50
+Fornelos de Montes;42.341;-8.453;21
+Forcarei;42.592;-8.351;0
+#ES;La Rioja
+Fonzaleche;42.581;-3.012;2
+Foncea;42.615;-3.039;1
+#ES;Madrid
+Fontarrón;40.401;-3.647;173
+#ES;Murcia
+Fortuna;38.181;-1.126;79
+#ES;Navarre
+Fontellas;42.027;-1.576;8
+#ES;Valencia
+Foios;39.533;-0.350;60
+Formentera de Segura;38.085;-0.746;28
+La Font de la Figuera;38.800;-0.883;20
+Fortaleny;39.183;-0.300;10
+Fontanars dels Alforins;38.784;-0.787;10
+Forcall;40.645;-0.200;5
+#FR;Auvergne-Rhône-Alpes
+La Roche-sur-Foron;46.071;6.304;100
+Fontaines-sur-Saône;45.836;4.845;71
+La Fouillouse;45.505;4.315;43
+Saint-Germain-des-Fossés;46.207;3.434;38
+Saint-Marcellin-en-Forez;45.497;4.172;34
+Fontaines-Saint-Martin;45.844;4.853;29
+Fontanil-Cornillon;45.253;5.663;26
+Saint-Étienne-de-Fontbellon;44.601;4.386;25
+Cailloux-sur-Fontaines;45.853;4.875;23
+Foissiat;46.371;5.175;17
+Saint-Didier-de-Formans;45.960;4.784;17
+Bellegarde-en-Forez;45.645;4.297;15
+Saint-Forgeux;45.859;4.475;14
+Fontannes;45.301;3.764;13
+Usson-en-Forez;45.392;3.941;13
+Ars-sur-Formans;45.995;4.820;12
+Four;45.587;5.194;10
+Fourneaux;45.190;6.649;10
+Saint-Médard-en-Forez;45.600;4.361;9
+Verrières-en-Forez;45.572;3.996;7
+Saint-Nizier-de-Fornas;45.404;4.082;6
+Fontanès;45.548;4.440;6
+Saint-Fortunat-sur-Eyrieux;44.830;4.676;6
+Fourneaux;45.939;4.271;6
+Fontcouverte-la Toussuire;45.250;6.300;5
+Fournols;45.517;3.588;5
+#FR;Bourgogne-Franche-Comté
+Fontaine-lès-Dijon;47.342;5.020;92
+Fourchambault;47.017;3.083;49
+Fougerolles;47.885;6.405;42
+Châtenois-les-Forges;47.559;6.849;28
+Fontaines;46.849;4.770;22
+Foucherans;47.081;5.455;18
+Perrecy-les-Forges;46.615;4.214;17
+Colombier-Fontaine;47.452;6.690;15
+Fontaine-lès-Luxeuil;47.856;6.335;15
+Dracy-le-Fort;46.797;4.762;13
+Les Fourgs;46.835;6.400;11
+Foncine-le-Haut;46.658;6.070;10
+Fontaine-Française;47.516;5.373;9
+Fontain;47.199;6.025;8
+Fours;46.817;3.721;8
+Les Fontenelles;47.199;6.740;7
+Foussemagne;47.636;7.005;6
+Fontaine;47.661;7.000;5
+Saint-Forgeot;47.004;4.300;5
+Fontaine-la-Gaillarde;48.220;3.379;5
+Fontenailles;47.550;3.462;1
+#FR;Brittany
+Fouesnant;47.893;-4.012;87
+Fouillard;48.158;-1.579;67
+La Chapelle-des-Fougeretz;48.177;-1.732;36
+Le Folgoët;48.564;-4.338;33
+La Forêt-Fouesnant;47.909;-3.979;30
+Grand-Fougeray;47.724;-1.733;22
+Clohars-Fouesnant;47.898;-4.068;20
+Pleine-Fougères;48.534;-1.564;18
+La Forest-Landerneau;48.428;-4.316;17
+Saint-Sulpice-la-Forêt;48.218;-1.580;14
+Le Fœil;48.428;-2.915;12
+Les Fougerêts;47.741;-2.213;8
+Trans-la-Forêt;48.500;-1.600;6
+Le Petit-Fougeray;47.928;-1.609;6
+La Fontenelle;48.467;-1.503;6
+Saint-Malo-des-Trois-Fontaines;48.014;-2.472;5
+#FR;Centre-Val de Loire
+Fondettes;47.404;0.597;97
+Saint-Gervais-la-Forêt;47.567;1.355;35
+Foëcy;47.176;2.163;21
+Fontenay-sur-Loing;48.104;2.775;15
+Fontaine-la-Guyon;48.473;1.314;11
+Bouzy-la-Forêt;47.851;2.378;11
+Saint-Lyé-la-Forêt;48.041;1.983;10
+Fossé;47.633;1.284;9
+Fontaine-Simon;48.504;1.019;9
+Nouans-les-Fontaines;47.136;1.299;8
+Saint-Benoît-la-Forêt;47.223;0.323;8
+Fontenay-sur-Eure;48.396;1.412;7
+Fougères-sur-Bièvre;47.449;1.342;7
+Varennes-sur-Fouzon;47.213;1.606;7
+Chambon-la-Forêt;48.057;2.295;7
+Fontaines-en-Sologne;47.509;1.550;6
+#FR;Grand Est
+Behren-lès-Forbach;49.169;6.939;102
+Folschviller;49.077;6.684;48
+Fontoy;49.356;5.992;32
+Foug;48.684;5.787;28
+Soultz-sous-Forêts;48.937;7.881;27
+Les Forges;48.177;6.388;21
+Folkling;49.148;6.895;14
+Fortschwihr;48.088;7.450;10
+Maubert-Fontaine;49.867;4.430;10
+Fontaine-les-Grès;48.417;3.900;9
+Nayemont-les-Fosses;48.297;7.007;8
+Auvillers-les-Forges;49.864;4.359;8
+Foulain;48.039;5.212;7
+Fontenoy-le-Château;47.974;6.200;7
+Folgensbourg;47.550;7.446;7
+Sexey-aux-Forges;48.622;6.048;6
+Fouchy;48.328;7.271;6
+La Forge;48.065;6.724;6
+Fontvannes;48.280;3.873;5
+Forstheim;48.895;7.715;5
+#FR;Hauts-de-France
+Fourmies;50.015;4.048;142
+Fouquières-lès-Lens;50.428;2.913;70
+Grand-Fort-Philippe;51.000;2.108;62
+Petite-Forêt;50.367;3.483;50
+Coye-la-Forêt;49.142;2.470;39
+Fort-Mardyck;51.029;2.307;38
+Formerie;49.649;1.731;23
+Saint-Folquin;50.945;2.124;21
+Fournes-en-Weppes;50.585;2.888;20
+Fontaine-Notre-Dame;50.167;3.158;17
+Forest-sur-Marque;50.633;3.189;16
+Folembray;49.543;3.291;15
+Norrent-Fontes;50.583;2.400;15
+Fouquières-lès-Béthune;50.515;2.610;12
+Fort-Mahon-Plage;50.340;1.560;12
+Fontaine-au-Pire;50.133;3.377;11
+Fouquereuil;50.519;2.600;10
+Fontaine-lès-Vervins;49.853;3.900;9
+Condé-Folie;50.009;2.012;8
+Fosseuse;49.213;2.187;8
+Fontaine-au-Bois;50.142;3.647;7
+Fossoy;49.049;3.484;6
+Beaulieu-les-Fontaines;49.660;2.912;6
+Fonsomme;49.900;3.400;6
+Fontenoy;49.407;3.201;5
+Fournival;49.467;2.383;5
+Forest-en-Cambrésis;50.140;3.573;5
+#FR;New Aquitaine
+Foulayronnes;44.240;0.645;51
+Fouras;45.988;-1.093;41
+Fontaine-le-Comte;46.531;0.262;33
+La Force;44.869;0.375;25
+La Forêt-sur-Sèvre;46.770;-0.649;23
+Fontcouverte;45.772;-0.591;21
+Sainte-Fortunade;45.207;1.771;18
+Châteauneuf-la-Forêt;45.713;1.605;17
+Cussac-Fort-Médoc;45.117;-0.733;15
+Fors;46.236;-0.410;14
+Fourques-sur-Garonne;44.449;0.158;13
+Pontenx-les-Forges;44.241;-1.121;12
+Cognac-la-Forêt;45.833;1.010;11
+Forges;46.106;-0.896;10
+Bussac-Forêt;45.213;-0.370;9
+Saint-Fort-sur-Gironde;45.461;-0.721;9
+Fontet;44.560;-0.031;8
+Saint-Étienne-de-Fougères;44.419;0.556;8
+La Foye-Monjault;46.186;-0.538;7
+Le Fouilloux;45.190;-0.126;7
+Fouquebrune;45.528;0.211;7
+Fongrave;44.533;0.400;6
+Fontenille-Saint-Martin-d'Entraigues;46.117;-0.133;6
+Foussignac;45.714;-0.124;6
+Fossemagne;45.127;0.985;6
+Leignes-sur-Fontaine;46.506;0.776;5
+Folles;46.115;1.460;5
+#FR;Normandy
+Forges-les-Eaux;49.614;1.544;38
+Fontaine-la-Mallet;49.536;0.146;26
+Saint-Martin-de-Fontenay;49.115;-0.374;20
+Fontaine-Étoupefour;49.146;-0.455;18
+Fontenay-le-Marmion;49.093;-0.353;15
+Fontaine-le-Bourg;49.565;1.164;15
+La Selle-la-Forge;48.733;-0.541;13
+Saint-Eustache-la-Forêt;49.551;0.456;12
+Foucarmont;49.847;1.569;11
+Fontenay;49.560;0.184;11
+Fontaine-le-Dun;49.812;0.851;10
+Fontenay-le-Pesnel;49.171;-0.579;10
+Saint-Bômer-les-Forges;48.644;-0.633;10
+Saint-Antoine-la-Forêt;49.536;0.474;10
+Fontaine-Bellenger;49.186;1.262;9
+Cerisy-la-Forêt;49.195;-0.937;9
+Fontaine-sous-Jouy;49.067;1.292;8
+Lyons-la-Forêt;49.399;1.477;8
+Saint-Georges-sur-Fontaine;49.544;1.180;8
+Fourges;49.121;1.640;8
+Folligny;48.824;-1.411;8
+Saint-Jean-de-Folleville;49.522;0.506;8
+Fresnoy-Folny;49.888;1.428;7
+Fontaine-Heudebourg;49.131;1.214;6
+Fourmetot;49.381;0.572;6
+Fontaine-Henry;49.276;-0.452;5
+Saint-Maclou-de-Folleville;49.682;1.106;5
+#FR;Occitanie
+Foix;42.965;1.607;99
+Fonsorbes;43.539;1.229;77
+Saint-Hippolyte-du-Fort;43.966;3.856;37
+Fontenilles;43.553;1.191;33
+Fonbeauzard;43.678;1.434;29
+Fourques;43.694;4.609;28
+Saint-Génis-des-Fontaines;42.543;2.921;26
+Lapeyrouse-Fossat;43.700;1.510;23
+Font-Romeu-Odeillo-Via;42.506;2.040;19
+Le Fousseret;43.282;1.066;16
+Saint-Geniès-de-Fontedit;43.469;3.179;14
+La Fouillade;44.231;2.042;11
+Viols-le-Fort;43.743;3.704;10
+Fourques;42.582;2.779;10
+Fontès;43.540;3.379;9
+Le Fossat;43.174;1.408;8
+Fourquevaux;43.507;1.617;8
+Fournès;43.929;4.601;8
+Saint-Paul-les-Fonts;44.082;4.614;7
+Clermont-le-Fort;43.458;1.433;5
+Fougax-et-Barrineuf;42.880;1.894;5
+#FR;Pays de la Loire
+Doué-la-Fontaine;47.193;-0.276;81
+La Haie-Fouassière;47.155;-1.399;40
+Cérans-Foulletourte;47.827;0.075;26
+Saint-Fort;47.799;-0.721;17
+Le Bourgneuf-la-Forêt;48.164;-0.971;16
+Fougerolles-du-Plessis;48.475;-0.974;16
+Fontevraud-l'Abbaye;47.183;0.049;15
+Saint-Martin-du-Fouilloux;47.431;-0.705;15
+Vernoil-le-Fourrier;47.387;0.079;13
+Foussais-Payré;46.533;-0.683;13
+Fontaines;46.424;-0.821;9
+Forcé;48.034;-0.700;9
+Fougeré;46.659;-1.233;9
+Fontaine-Guérin;47.487;-0.189;8
+Fougeré;47.628;-0.148;8
+Saint-Germain-le-Fouilloux;48.137;-0.790;7
+Châtres-la-Forêt;48.133;-0.431;7
+#FR;Provence-Alpes-Côte d'Azur
+Pernes-les-Fontaines;43.998;5.059;109
+La Fourragère;43.304;5.431;75
+Forcalquier;43.959;5.779;47
+Fontvieille;43.728;4.710;33
+Bagnols-en-Forêt;43.538;6.698;18
+Forcalqueiret;43.336;6.083;18
+Saint-Paul-en-Forêt;43.567;6.692;12
+Fontaine-de-Vaucluse;43.922;5.127;6
+#FR;Île-de-France
+Folie Méricourt;48.866;2.371;313
+Saint-Brice-sous-Forêt;49.001;2.354;136
+Fontenay-le-Fleury;48.813;2.049;126
+Fosses;49.098;2.510;105
+Fontenay-Trésigny;48.706;2.870;50
+Milly-la-Forêt;48.404;2.470;49
+Fourqueux;48.887;2.064;44
+Forges-les-Bains;48.629;2.103;37
+Meudon-la-Forêt;48.784;2.225;35
+Briis-sous-Forges;48.624;2.121;34
+Follainville-Dennemont;49.022;1.713;20
+Fontenay-en-Parisis;49.054;2.452;18
+Fontenay-lès-Briis;48.620;2.153;18
+Achères-la-Forêt;48.355;2.570;11
+Arbonne-la-Forêt;48.414;2.567;10
+Fontenay-Saint-Père;49.025;1.758;10
+Fontenailles;48.552;2.952;10
+Fontenay-le-Vicomte;48.548;2.399;9
+Poigny-la-Forêt;48.680;1.756;9
+Fontaine-le-Port;48.486;2.765;9
+Nerville-la-Forêt;49.091;2.282;8
+Fontaine-Fourches;48.414;3.390;6
+Fouju;48.586;2.778;6
+Saint-Forget;48.700;2.000;5
+#GA;Ngouni
+Fougamou;-1.215;10.584;86
+#GB;England
+Forest Hill;51.446;-0.042;149
+Leicester Forest East;52.625;-1.218;138
+Blandford Forum;50.861;-2.162;117
+Fordingbridge;50.927;-1.790;61
+Four Marks;51.107;-1.049;57
+Forest Row;51.096;0.033;37
+Fortuneswell;50.560;-2.442;34
+Fordham;52.311;0.391;27
+Luddenden Foot;53.719;-1.946;22
+Fowey;50.336;-4.639;21
+Fontwell;50.855;-0.648;19
+Four Lanes;50.202;-5.240;14
+Fowlmere;52.093;0.074;12
+Foulridge;53.876;-2.169;12
+Foulsham;52.782;1.010;10
+Stratton-on-the-Fosse;51.253;-2.492;10
+Folksworth;52.495;-0.313;9
+Stockton on the Forest;53.996;-1.002;9
+Folkingham;52.889;-0.407;8
+Fownhope;52.008;-2.615;8
+Ford;52.717;-2.869;7
+Ford End;51.825;0.431;7
+Fovant;51.056;-1.992;7
+Far Forest;52.371;-2.401;6
+Sutton on the Forest;54.075;-1.103;5
+Chilton Foliat;51.432;-1.539;4
+Ford;55.633;-2.083;0
+#GB;Scotland
+Forfar;56.644;-2.890;140
+Forres;57.610;-3.621;99
+Forth;55.765;-3.689;22
+Fochabers;57.614;-3.099;17
+Fortrose;57.581;-4.133;14
+Fort Augustus;57.143;-4.682;7
+Forgandenny;56.346;-3.478;6
+#GB;Wales
+Four Crosses;52.759;-3.081;14
+Fochriw;51.740;-3.299;12
+Forden;52.615;-3.123;7
+#GG;Forest
+Forest Parish;49.430;-2.602;16
+#GN;Boké Region
+Foula Mori;12.167;-13.850;0
+#GR;Attica
+Palaiá Fókaia;37.720;23.948;13
+#GR;Central Greece
+Fourná;39.060;21.875;7
+#GR;Central Macedonia
+Néa Fókaia;40.133;23.398;19
+Foúrka;40.006;23.415;5
+Skála Foúrkas;39.999;23.383;5
+#GR;Crete
+Agía Foteiní;35.255;24.635;0
+#GR;East Macedonia and Thrace
+Fotolívos;41.060;24.047;18
+Foliá;40.809;24.157;6
+#GR;North Aegean
+Foúrnoi;37.578;26.481;0
+#GR;Peloponnese
+Foinikoúnta;36.808;21.807;6
+Foinikounta;36.808;21.807;6
+#GR;South Aegean
+Folégandros;36.628;24.920;7
+#GR;West Greece
+Folói;37.790;21.720;23
+#GY;Essequibo Islands-West Demerara
+Windsor Forest;6.846;-58.235;16
+#GY;Mahaica-Berbice
+Fort Wellington;6.392;-57.596;1
+#HK;Eastern District
+Fortress Garden;22.287;114.194;39
+#HK;Sham Shui Po District
+Fortune Estate;22.336;114.154;46
+#HT;Nord-Est
+Fort Liberté;19.663;-71.835;115
+#HT;Nord-Ouest
+Fond Bassin Bleu;19.794;-72.799;12
+#HT;Ouest
+Fonds Verrettes;18.396;-71.856;28
+#HT;Sud
+Fond des Blancs;18.278;-73.127;27
+#HU;Bács-Kiskun
+Foktő;46.528;18.919;16
+#HU;Csongrád
+Földeák;46.317;20.500;33
+Forráskút;46.365;19.910;23
+#HU;Hajdú-Bihar
+Földes;47.300;21.367;43
+#HU;Pest County
+Forrópuszta;47.455;19.660;25
+#HU;Somogy County
+Fonyód;46.743;17.558;52
+#ID;East Nusa Tenggara
+Folaoen Satu;-10.797;123.225;0
+Fontein;-10.166;123.582;0
+Fotilo;-9.737;124.694;0
+#IE;Connacht
+Foxford;53.981;-9.116;13
+#IE;Leinster
+Foxrock;53.267;-6.174;129
+Ford;52.512;-6.280;7
+#IE;Munster
+Fountainstown;51.784;-8.301;10
+Foynes;52.611;-9.110;5
+#IN;Assam
+Forest Village Lakhipathar;27.453;95.581;61
+#IR;Fars
+Forūd;29.229;52.736;20
+#IR;Gilan Province
+Forshom;37.345;49.760;5
+#IR;Qom Province
+Fordū;34.262;50.903;8
+#IR;Razavi Khorasan
+Forūtaqeh;35.214;58.510;15
+#IT;Abruzzo
+Fossacesia;42.242;14.483;36
+Fonte Umano-San Martino Alta;42.521;14.108;17
+Fontanelle;42.618;13.926;8
+Quadroni-Fontolfi-Impicciaturo-Maligni;42.109;14.376;7
+Fossa;42.293;13.488;5
+Fontecchio;42.230;13.606;3
+Sant'Eusanio Forconese;42.290;13.524;2
+#IT;Aosta Valley
+Fontainemore;45.647;7.860;1
+#IT;Basilicate
+Forenza;40.860;15.855;18
+San Mauro Forte;40.483;16.252;16
+#IT;Calabria
+Foresta;39.099;16.813;12
+Fossato Ionico-Fossatello-San Luca Marcelluzzo;38.011;15.763;11
+Fontanesi-Santa Lucia;39.301;16.191;7
+Foresta;39.564;16.497;7
+Fossato Serralta;38.996;16.580;5
+#IT;Campania
+Forino;40.858;14.733;34
+Sant'Angelo in Formis;41.117;14.250;26
+Foglianise;41.161;14.671;26
+Santa Maria la Fossa;41.092;14.128;24
+Fontanarosa;41.018;15.021;20
+Serrara Fontana;40.715;13.896;17
+Montefalcone di Val Fortore;41.324;15.009;16
+Formicola;41.211;14.235;11
+Foiano di Val Fortore;41.353;14.976;10
+Castelvetere in Val Fortore;41.443;14.941;9
+Fornillo;40.799;14.524;9
+Fontegreca;41.457;14.184;7
+Forchia;41.031;14.536;6
+Fontana Vaglio;40.416;15.489;5
+Foria;40.093;15.323;5
+#IT;Emilia-Romagna
+Forlimpopoli;44.191;12.129;94
+Fontanellato;44.882;10.176;39
+Fossoli;44.822;10.890;36
+Fornovo di Taro;44.695;10.102;30
+Fogliano;44.648;10.645;26
+Formica;44.468;11.013;22
+Formignana;44.842;11.859;20
+Villa Fontana;44.495;11.609;15
+Fognano;44.205;11.738;14
+Fossa;44.923;11.024;13
+Forche;44.636;10.573;13
+Fosso Ghiaia;44.355;12.254;13
+Fontevivo;44.859;10.173;13
+Fontanelice;44.259;11.559;12
+Fornace Zarattini;44.417;12.133;11
+Fossanova San Marco;44.790;11.630;8
+Fosdondo;44.774;10.735;8
+Fontana;44.384;11.238;6
+Fontanelle;44.970;10.215;6
+Fontana Pradosa;45.062;9.463;6
+Olza-Fogarole;45.106;9.963;5
+Fontana;44.678;10.802;5
+Castelnuovo Fogliani;44.876;9.973;5
+#IT;Friuli Venezia Giulia
+Fontanafredda;45.976;12.568;130
+Vigonovo-Fontanafredda;45.989;12.547;83
+Fogliano;45.866;13.482;17
+Forni di Sopra;46.420;12.583;10
+Forgaria nel Friuli;46.220;12.975;8
+Forni di Sotto;46.394;12.672;6
+San Foca;46.059;12.695;5
+Forni Avoltri;46.586;12.775;4
+#IT;Lazio
+Formello;42.062;12.394;51
+Fossignano;41.592;12.563;37
+Focene;41.814;12.214;31
+Collefontana-Fontana Liri Inferiore;41.612;13.549;25
+Borgo Sabotino-Foce Verde;41.417;12.833;20
+Forano;42.298;12.595;15
+La Forma;41.834;13.091;15
+Le Forna;40.925;12.969;13
+Forme di Suio-San Cataldo;41.295;13.857;10
+Fosso di San Giuliano;41.908;12.709;10
+Fontana Scurano;41.735;13.366;8
+Forno Casale;41.946;12.638;7
+Osteria della Fontana;41.729;13.143;5
+Fontechiari;41.668;13.675;2
+#IT;Liguria
+Stazione-Fornola;44.130;9.892;30
+Piano di Follo;44.164;9.862;28
+Borgo Fornari-Pieve;44.589;8.937;12
+Fontanigorda;44.545;9.305;2
+#IT;Lombardy
+Forze Armate;45.462;9.114;249
+Fontane-Zurane-Gresine;45.633;10.047;48
+Fontanella;45.469;9.802;40
+Sant'Eufemia della Fonte;45.521;10.283;35
+Fornovo San Giovanni;45.497;9.677;30
+Foresto Sparso;45.691;9.920;28
+Folzano;45.496;10.207;15
+Fombio;45.141;9.680;12
+Forcola;46.159;9.660;9
+Fontana;45.623;10.103;8
+Formigara;45.223;9.771;8
+Fonteno;45.759;10.019;7
+Formigosa;45.125;10.865;6
+Fornaci;45.199;9.678;6
+Fornaci;45.726;9.241;6
+Fossarmato;45.194;9.220;5
+Foppolo;46.043;9.758;2
+Isola di Fondra;45.979;9.747;2
+Fortunago;44.922;9.185;1
+Villa Fornace;44.972;9.252;0
+#IT;Molise
+Fornelli;41.607;14.140;7
+Forlì del Sannio;41.696;14.180;5
+Fossalto;41.673;14.546;4
+#IT;Piedmont
+Pozzolo Formigaro;44.799;8.784;41
+Forno Canavese;45.343;7.590;34
+Fornaci;45.028;7.599;25
+Foglizzo;45.274;7.821;23
+Villar Focchiardo;45.112;7.238;20
+Fontaneto D'Agogna;45.643;8.479;12
+Fontanetto Po;45.194;8.192;12
+Fondotoce;45.946;8.492;6
+Fornaci;45.595;8.609;6
+Formazza;46.377;8.426;4
+Fontanella-Ozino;45.620;8.169;4
+Formigliana;45.429;8.292;4
+Fontanile;44.753;8.421;4
+Sant'Agata Fossili;44.785;8.921;3
+Fobello;45.890;8.158;1
+#IT;Sardinia
+Fonni;40.119;9.253;40
+Fordongianus;39.994;8.810;9
+#IT;Sicily
+Tre Fontane;37.570;12.724;13
+Fondachelli-Fantina;37.985;15.175;12
+Fondaco-Margherito;37.864;14.807;10
+Fontane Bianche;36.966;15.209;9
+Fondachello;38.216;15.356;8
+Santa Maria del Focallo;36.714;14.946;5
+Forza d'Agrò;37.915;15.334;5
+#IT;The Marches
+Fossombrone;43.690;12.812;68
+Folignano;42.821;13.633;22
+Force;42.961;13.488;7
+Montecalvo in Foglia;43.811;12.632;2
+#IT;Trentino-Alto Adige
+Folgaria;45.915;11.168;16
+Rabbi Fonti;46.399;10.850;15
+Fondo;46.439;11.137;11
+Fornace;46.118;11.208;11
+Fortezza;46.790;11.610;7
+Foiana;46.592;11.147;6
+Fontana Nuova-Bevia;46.412;10.968;2
+Dimaro-Folgarida;46.332;10.872;0
+#IT;Tuscany
+Forte dei Marmi;43.964;10.175;77
+Foiano della Chiana;43.253;11.816;62
+Fornacette;43.670;10.585;59
+Fornaci di Barga;44.049;10.471;24
+Pieve Fosciana;44.131;10.410;18
+Forcoli;43.604;10.705;18
+Fonteblanda;42.565;11.173;11
+Fognano;43.952;11.036;9
+Forone;43.865;10.719;8
+Fornace-Torribina;43.760;10.860;7
+Forno;44.083;10.177;7
+Fosdinovo;44.133;10.018;4
+Fontana delle Monache;44.114;10.279;3
+Fosciandora;44.115;10.459;2
+#IT;Umbria
+Fornole;42.542;12.456;13
+Fontignano;43.024;12.192;10
+Fornaci;43.018;12.419;8
+Fossato di Vico;43.296;12.761;4
+#IT;Veneto
+Fontaniva;45.635;11.754;61
+San Vendemiano-Fossamerlo;45.892;12.330;60
+Fossò;45.386;12.046;50
+Fossalta di Piave;45.645;12.509;38
+Fornaci;45.652;12.437;29
+Fossalta di Portogruaro;45.793;12.910;28
+Fornase;45.476;12.163;20
+Follina;45.954;12.120;20
+Fonzaso;46.016;11.799;19
+Fontanelle;45.833;12.466;18
+Fossalunga;45.692;12.053;15
+Forno di Zoldo;46.350;12.179;15
+Monticelli-Fontana;45.430;11.137;13
+Forette;45.342;10.945;11
+Fonte Alto;45.802;11.862;9
+Foen;46.041;11.910;9
+Fossalta Maggiore;45.734;12.549;8
+Zona Artigianale Foroni;45.340;10.735;7
+Fossalta;45.576;12.003;6
+Fossa;45.494;12.136;6
+Fortogna;46.230;12.290;5
+Foza;45.897;11.631;3
+Fontanafredda;45.292;11.662;2
+#KE;Uasin Gishu County
+Burnt Forest;0.217;35.432;47
+#KM;Grande Comore
+Foumbouni;-11.865;43.495;34
+#KY;
+Foster Land;19.744;-79.736;8
+#KY;Sister Island
+Frenchman’s Fort;19.694;-79.879;5
+#KZ;Mangystau
+Fort-Shevchenko;44.507;50.264;52
+#LC;Castries
+Forestière;13.959;-60.963;10
+#LC;Vieux-Fort
+Vieux Fort;13.717;-60.950;46
+#MA;Beni Mellal-Khenifra
+Foum Jam’a;31.962;-6.984;64
+#MA;Souss-Massa
+Foum Zguid;30.088;-6.871;98
+#MC;Municipality of Monaco
+Fontvieille;43.727;7.418;36
+#MK;Gostivar
+Forino;41.823;20.962;36
+#MR;Brakna
+Fondé Elimane;16.317;-13.919;85
+#MT;Gozo
+Fontana;36.038;14.236;9
+#MU;Pamplemousses
+Fond du Sac;-20.047;57.584;58
+#MV;Laamu
+Fonadhoo;1.832;73.503;18
+#MX;Hidalgo
+Forjadores de Pachuca;20.055;-98.763;37
+Fontezuelas;20.489;-98.874;12
+#MX;Jalisco
+La Fortuna [Fraccionamiento];20.485;-103.396;6
+#MX;Michoacán
+El Fortín;20.179;-102.599;11
+Fontezuelas;19.584;-101.453;6
+#MX;México
+Fondó;20.057;-99.760;8
+#MX;Nayarit
+La Fortuna;21.553;-104.951;10
+#MX;Oaxaca
+El Fortín Alto;17.609;-97.198;7
+Fortino J. Pinacho;17.990;-96.174;6
+#MX;Querétaro
+Villas Fontana [Fraccionamiento];20.659;-100.407;6
+#MX;San Luis Potosí
+La Fortaleza;21.968;-98.797;8
+El Fortín May;21.701;-98.839;5
+#MX;Zacatecas
+Colonia Fovissste;24.611;-101.374;8
+#MY;Johor
+Forest City;1.339;103.589;40
+#NL;Groningen
+Foxhol;53.167;6.722;8
+#NO;Akershus
+Fosser;59.820;11.487;6
+#NO;Innlandet
+Fossbergom;61.838;8.568;22
+Follebu;61.216;10.285;10
+Forset;61.202;10.144;6
+Folldal;62.132;9.997;5
+#NO;Møre og Romsdal
+Fosnavåg;62.342;5.634;0
+#NO;Vestland
+Førde;61.452;5.857;103
+#NO;Østfold
+Fossby;59.222;11.699;3
+#NZ;Auckland
+Forrest Hill;-36.764;174.748;108
+#NZ;Manawatu-Wanganui
+Foxton;-40.473;175.286;48
+Foxton Beach;-40.464;175.227;22
+#PE;Ica
+Fonavi;-14.033;-75.737;67
+#PH;Calabarzon
+Guinayangan, Fourth District of Quezon;13.900;122.448;27
+#PH;Northern Mindanao
+La Fortuna;8.280;125.001;25
+#PH;Western Visayas
+Tobias Fornier;10.515;121.946;29
+#PK;Punjab
+Chak One Hundred Forty-two Nine Left;30.552;72.948;65
+Chak One Hundred Forty Nine Left;30.498;72.985;56
+Chak Sixty-eight-Four Right;30.752;73.203;56
+Chak Fifty-six -Four Right;30.740;73.093;55
+Chak One Hundred Four -Nine Left;30.595;73.030;54
+Chak One Hundred Forty-three Nine Left;30.530;72.940;52
+Chak One Hundred Forty-one Nine Left;30.516;72.964;51
+Chak One Hundred Four Seven Right;30.619;72.824;48
+#PR;Luquillo
+Playa Fortuna;18.380;-65.745;20
+#PT;Azores
+Fonte Bastardo;38.692;-27.079;13
+#PT;Braga
+Fornelos;41.518;-8.677;8
+#PT;Guarda
+Fornos de Algodres;40.628;-7.541;0
+#PT;Leiria
+Foz do Arelho;39.437;-9.214;13
+#PT;Lisbon
+Fontanelas;38.848;-9.439;60
+#PT;Portalegre
+Fortios;39.325;-7.501;0
+#PT;Porto
+Foz do Douro;41.151;-8.671;110
+Foz do Sousa;41.097;-8.502;63
+#PT;Santarém
+Fontes;39.607;-8.231;6
+Fontainhas;39.664;-8.513;5
+#PT;Viseu
+Fontelo;41.120;-7.730;6
+#RO;Bihor County
+Foglaş;47.250;22.533;45
+Forău;46.711;22.201;11
+#RO;Buzău County
+Focșănei;45.179;26.861;7
+#RO;Caraș-Severin County
+Forotic;45.230;21.587;19
+#RO;Dâmbovița County
+Gura Foii;44.750;25.283;23
+#RO;Galați County
+Folteşti;45.750;28.050;33
+#RO;Iași County
+Focuri;47.350;27.217;60
+Forăști;47.354;27.284;5
+#RO;Satu Mare County
+Foieni;47.698;22.381;18
+#RO;Suceava
+Forăşti;47.350;26.467;49
+#RO;Timiș County
+Foeni;45.499;20.876;17
+Ohaba-Forgaci;45.719;21.741;8
+#RO;Vaslui County
+Focșeașca;46.933;27.633;6
+#RO;Vâlcea County
+Foleştii de Jos;45.061;24.080;8
+Foleștii de Sus;45.095;24.060;8
+#RU;Bryansk Oblast
+Fokino;53.455;34.413;0
+#RU;Leningradskaya Oblast'
+Fornosovo;59.569;30.554;48
+#RU;Moscow Oblast
+Fosforitnyy;55.329;38.895;42
+#RU;Perm Krai
+Foki;56.693;54.350;38
+#SE;Dalarna
+Fors;60.208;16.308;8
+#SE;Gävleborg
+Forsbacka;60.617;16.883;18
+Forsby;60.717;17.133;6
+#SE;Jämtland
+Föllinge;63.667;14.617;5
+#SE;Jönköping
+Forserum;57.700;14.467;21
+Forsheda;57.164;13.830;15
+#SE;Skåne
+Förslöv;56.350;12.817;24
+#SE;Södermanland
+Forssjö;58.954;16.295;5
+#SE;Värmland
+Forshaga;59.525;13.481;64
+#SE;Västerbotten
+Forsbacka;64.767;20.500;17
+#SE;Västernorrland
+Fors;63.417;18.583;8
+#SE;Västra Götaland
+Fotö;57.667;11.658;6
+#SL;Northern Province
+Gberia Fotombu;9.879;-11.165;30
+#SL;Southern Province
+Foindu;7.409;-11.543;59
+#SN;Fatick
+Foundiougne;14.123;-16.469;68
+#ST;São Tomé Island
+Folha Fede;0.284;6.684;67
+#TL;Cova Lima
+Fohorem;-9.284;125.089;41
+#TO;Tongatapu
+Folaha;-21.169;-175.180;9
+Fo‘ui;-21.113;-175.338;6
+#UA;Chernivtsi
+Forosna;48.319;26.436;10
+#UA;Crimea
+Fontany;44.897;34.073;27
+Foros;44.393;33.788;18
+#UA;Kirovohrad
+Fortechnyi;48.499;32.254;1675
+#UA;Odesa
+Fontanka;46.569;30.859;63
+Malyi Fontan;47.799;29.521;9
+#UA;Zakarpattia
+Fornosh;48.361;22.741;15
+Forholan;48.053;22.961;8
+Fontyniasy;48.239;23.754;7
+#US;Alabama
+Fort Payne;34.444;-85.720;142
+Forestdale;33.570;-86.896;102
+Spanish Fort;30.675;-87.915;81
+Fort Novosel;31.343;-85.715;46
+Fort Deposit;31.985;-86.579;12
+Locust Fork;33.908;-86.615;12
+Forkland;32.648;-87.883;6
+#US;Alaska
+Elmendorf Air Force Base;61.257;-149.631;66
+Eielson Air Force Base;64.663;-147.054;26
+Fox River;59.858;-150.958;7
+Fort Yukon;66.565;-145.274;6
+Fort Greely;63.970;-145.735;5
+#US;Arizona
+Ahwatukee Foothills;33.342;-111.984;835
+Fort Defiance;35.744;-109.076;36
+North Fork;34.002;-109.964;14
+East Fork;33.798;-109.930;7
+Cactus Forest;32.960;-111.320;6
+#US;Arkansas
+Forrest City;35.008;-90.790;147
+Fordyce;33.814;-92.413;40
+Green Forest;36.335;-93.436;28
+West Fork;35.924;-94.189;25
+Little Rock Air Force Base;34.891;-92.160;13
+Foreman;33.722;-94.397;10
+Fouke;33.261;-93.885;9
+Fountain Lake;34.573;-92.988;5
+#US;California
+Fortuna;40.598;-124.157;120
+Foothill Ranch;33.686;-117.661;117
+Fort Irwin;35.263;-116.685;88
+East Foothills;37.381;-121.817;83
+Fort Bragg;39.446;-123.805;73
+Fowler;36.631;-119.678;63
+Del Monte Forest;36.586;-121.947;45
+Ford City;35.154;-119.456;43
+Vandenberg Space Force Base;34.748;-120.518;33
+Forestville;38.474;-122.890;33
+Edwards Air Force Base;34.916;-117.935;21
+Lagunitas-Forest Knolls;38.018;-122.691;18
+Foresthill;39.020;-120.818;15
+Fort Dick;41.868;-124.149;14
+Beale Air Force Base;39.109;-121.354;13
+Forest Meadows;38.169;-120.407;12
+Forest Ranch;39.882;-121.673;12
+March Air Force Base;33.892;-117.263;12
+Fort Jones;41.608;-122.840;7
+Fort Jones;38.257;-120.420;6
+#US;Colorado
+Fort Carson;38.737;-104.789;138
+Black Forest;39.013;-104.701;131
+Fort Morgan;40.250;-103.800;113
+Fort Lupton;40.085;-104.813;78
+Air Force Academy;38.994;-104.864;67
+Rocky Ford;38.053;-103.720;38
+Fowler;38.129;-104.023;11
+Foxfield;39.592;-104.792;8
+#US;District of Columbia
+Fort Lincoln;38.922;-76.956;64
+#US;Florida
+Forest City;28.667;-81.443;139
+Fort Myers Beach;26.453;-81.950;70
+Fort Pierce North;27.474;-80.359;65
+Fort Meade;27.752;-81.802;60
+Lake Forest;25.978;-80.183;55
+Fort Myers Shores;26.709;-81.746;55
+Fort Pierce South;27.410;-80.355;51
+Tyndall Air Force Base;30.085;-85.607;30
+Eglin Air Force Base;30.459;-86.550;23
+Estates of Fort Lauderdale (historical);26.052;-80.179;18
+Lake Mack-Forest Hills;29.001;-81.424;10
+Fort White;29.923;-82.714;6
+#US;Georgia
+Fort Oglethorpe;34.949;-85.257;98
+Fort Valley;32.554;-83.887;86
+Folkston;30.831;-82.011;52
+Fort Stewart;31.872;-81.610;49
+Forsyth;33.034;-83.938;40
+Robins Air Force Base;32.609;-83.584;12
+Fort Gaines;31.609;-85.049;11
+#US;Hawaii
+Ford Island;21.350;-157.959;77
+Fern Forest;19.466;-155.136;12
+Fort Shafter;21.344;-157.886;11
+#US;Idaho
+Fort Hall;43.033;-112.438;32
+Clark Fork;48.145;-116.176;5
+#US;Illinois
+Forest Park;41.879;-87.814;141
+River Forest;41.898;-87.814;112
+Fox Lake;42.397;-88.184;105
+Fox River Grove;42.201;-88.215;47
+Scott Air Force Base;38.543;-89.850;36
+Forsyth;39.933;-88.951;36
+Ford Heights;41.506;-87.592;28
+Fox Lake Hills;42.408;-88.132;26
+Forest Lake;42.208;-88.056;17
+Forreston;42.126;-89.579;14
+Forrest;40.752;-88.411;12
+Forest View;41.809;-87.793;7
+#US;Indiana
+Lakes of the Four Seasons;41.410;-87.213;70
+Grissom Air Force Base;40.658;-86.148;55
+Fortville;39.932;-85.848;40
+Fort Branch;38.251;-87.581;28
+Shorewood Forest;41.463;-87.145;27
+Fowler;40.617;-87.321;23
+La Fontaine;40.674;-85.721;9
+Fountain City;39.956;-84.917;8
+#US;Iowa
+Fort Madison;40.630;-91.315;107
+Forest City;43.262;-93.637;40
+Fontanelle;41.290;-94.562;6
+Fonda;42.581;-94.846;6
+#US;Kansas
+Fort Scott;37.840;-94.708;78
+Fort Riley North;39.111;-96.814;78
+Fowler;37.386;-100.196;6
+#US;Kentucky
+Fort Campbell North;36.654;-87.461;137
+Fort Knox;37.891;-85.964;101
+Fort Mitchell;39.059;-84.547;83
+Fort Wright;39.052;-84.534;58
+Fordsville;37.636;-86.717;5
+#US;Louisiana
+Fort Polk South;31.051;-93.216;90
+Fort Polk North;31.103;-93.179;29
+Fordoche;30.596;-91.617;9
+Forest Hill;31.042;-92.531;8
+Folsom;30.630;-90.187;8
+Fort Jesup;31.613;-93.403;5
+#US;Maine
+Dover-Foxcroft;45.183;-69.227;25
+Fort Kent;47.259;-68.589;25
+Fort Fairfield;46.772;-67.834;18
+Falmouth Foreside;43.735;-70.208;15
+#US;Maryland
+Forestville;38.845;-76.875;124
+Fort George G Mead Junction;39.126;-76.789;95
+Fort Meade;39.108;-76.743;93
+Four Corners;39.020;-77.013;79
+Forest Glen;39.015;-77.055;66
+Fountainhead-Orchard Hills;39.686;-77.719;57
+Andrews Air Force Base;38.805;-76.875;30
+Forest Heights;38.810;-76.998;26
+West Forest Park;39.320;-76.692;22
+Forest Park;39.326;-76.682;13
+Concerned Citizens Of Forest Park;39.323;-76.684;11
+Central Forest Park;39.327;-76.688;11
+#US;Massachusetts
+Foxborough;42.065;-71.248;56
+Forestdale;41.692;-70.499;41
+#US;Michigan
+Fowlerville;42.661;-84.073;29
+K. I. Sawyer Air Force Base;46.332;-87.366;26
+Fowler;43.002;-84.740;12
+Fostoria;43.253;-83.372;7
+#US;Minnesota
+East Grand Forks;47.930;-97.025;86
+Foley;45.665;-93.910;27
+Fosston;47.576;-95.751;15
+Foreston;45.734;-93.711;5
+#US;Mississippi
+Forest;32.365;-89.474;57
+Rolling Fork;32.907;-90.878;20
+Columbus Air Force Base;33.632;-88.452;14
+Foxworth;31.238;-89.869;6
+#US;Missouri
+Whiteman Air Force Base;38.730;-93.559;26
+Forsyth;36.685;-93.120;24
+Four Seasons;38.198;-92.711;22
+Fordland;37.158;-92.941;8
+Foristell;38.815;-90.956;5
+#US;Montana
+Malmstrom Air Force Base;47.505;-111.183;35
+Four Corners;45.660;-111.185;31
+Three Forks;45.892;-111.552;19
+Forsyth;46.266;-106.678;19
+Fort Benton;47.818;-110.667;15
+Fort Belknap Agency;48.483;-108.765;13
+#US;Nebraska
+Offutt Air Force Base;41.120;-95.921;46
+Fort Calhoun;41.456;-96.026;9
+#US;Nevada
+Nellis Air Force Base;36.246;-115.057;32
+#US;New Jersey
+Fort Dix;40.030;-74.618;77
+Forked River;39.840;-74.190;52
+Folsom;39.602;-74.843;19
+#US;New Mexico
+Holloman Air Force Base;32.848;-106.100;31
+Cannon Air Force Base;34.397;-103.324;22
+Fort Sumner;34.472;-104.246;9
+#US;New York
+Fordham;40.859;-73.898;947
+Forest Hills;40.716;-73.850;677
+Fort Hamilton;40.619;-74.033;290
+Fort Drum;44.058;-75.762;130
+Fort Salonga;40.913;-73.301;100
+Fort Edward;43.267;-73.585;33
+Fort Plain;42.931;-74.623;22
+Fort Wadsworth;40.601;-74.057;17
+Fort Montgomery;41.331;-73.987;16
+Fort Covington Hamlet;44.972;-74.508;13
+Fonda;42.955;-74.377;8
+Old Forge;43.710;-74.974;8
+Forestville;42.468;-79.177;7
+Forest Home;42.454;-76.468;6
+Au Sable Forks;44.442;-73.675;6
+#US;North Carolina
+Pope Air Force Base (historical);35.171;-79.010;77
+Forest City;35.334;-81.865;73
+Forest Oaks;35.988;-79.706;39
+Four Oaks;35.445;-78.427;20
+Neuse Forest;34.964;-76.945;20
+Biltmore Forest;35.534;-82.528;14
+Foscoe;36.162;-81.766;14
+Sherrills Ford;35.620;-80.986;10
+Foxfire;35.175;-79.571;10
+Old Fort;35.629;-82.181;9
+#US;North Dakota
+Minot Air Force Base;48.421;-101.339;55
+Grand Forks Air Force Base;47.955;-97.387;24
+Fort Totten;47.980;-98.993;12
+Four Bears Village;47.983;-102.579;5
+Forman;46.108;-97.636;5
+Fort Yates;46.087;-100.630;2
+#US;Ohio
+Fostoria;41.157;-83.417;132
+Forestville;39.075;-84.345;105
+Fort McKinley;39.798;-84.254;40
+Fort Shawnee;40.687;-84.138;37
+North Fork Village;39.336;-83.029;20
+Fort Loramie;40.351;-84.374;15
+Forest;40.802;-83.510;14
+Fort Recovery;40.413;-84.776;14
+Rocky Fork Point;39.191;-83.491;6
+#US;Oklahoma
+Fort Gibson;35.798;-95.251;41
+Forest Park;35.504;-97.446;11
+Fort Cobb;35.098;-98.436;6
+Forgan;36.907;-100.539;5
+#US;Oregon
+Foots Creek;42.405;-123.139;8
+Fossil;44.998;-120.216;4
+#US;Pennsylvania
+Fox Chase;40.081;-75.080;197
+Park Forest Village;40.807;-77.917;97
+Folsom;39.890;-75.325;83
+Old Forge;41.371;-75.735;80
+Folcroft;39.891;-75.284;66
+Forest Hills;40.420;-79.850;64
+Fort Washington;40.142;-75.209;54
+Fox Chapel;40.513;-79.880;54
+Fountain Hill;40.601;-75.395;46
+Forty Fort;41.279;-75.878;41
+Fox Run;40.702;-80.083;33
+Ford City;40.772;-79.530;29
+Forest City;41.651;-75.467;18
+Fox Chase;40.396;-75.962;16
+Foster Brook;41.975;-78.617;13
+Fort Loudon;39.915;-77.905;9
+South Fork;40.367;-78.791;9
+Fawn Lake Forest;41.508;-75.064;8
+Foot of Ten;40.416;-78.455;7
+Eighty Four;40.182;-80.133;7
+#US;Rhode Island
+Foster;41.854;-71.758;46
+#US;South Carolina
+Five Forks;34.805;-82.230;141
+Fort Mill;35.007;-80.945;137
+Forest Acres;34.019;-80.990;106
+Fountain Inn;34.689;-82.196;83
+Forestbrook;33.722;-78.958;46
+Folly Beach;32.655;-79.940;28
+Fort Lawn;34.702;-80.895;9
+#US;South Dakota
+Ellsworth Air Force Base;44.144;-103.075;80
+Belle Fourche;44.671;-103.852;57
+Fort Pierre;44.354;-100.374;21
+Fort Thompson;44.069;-99.438;13
+#US;Tennessee
+Pigeon Forge;35.788;-83.554;62
+Forest Hills;36.068;-86.844;50
+#US;Texas
+Forest Hill;32.672;-97.269;129
+Four Corners;29.669;-95.658;124
+Lackland Air Force Base;29.387;-98.618;99
+Fort Stockton;30.894;-102.879;86
+Fort Bliss;31.814;-106.412;86
+Roman Forest;30.179;-95.162;18
+Fort Hancock;31.298;-105.845;18
+Laughlin Air Force Base;29.357;-100.784;16
+Fort Clark Springs;29.306;-100.422;12
+Fort Davis;30.588;-103.895;12
+Fort Gates;31.400;-97.708;9
+Pine Forest;33.113;-95.385;6
+Grey Forest;29.616;-98.681;5
+Pine Forest;30.181;-94.034;5
+#US;Utah
+Hill Air Force Base;41.111;-111.977;35
+Fountain Green;39.630;-111.635;11
+Fort Duchesne;40.288;-109.855;7
+#US;Virginia
+Fort Lee;37.247;-77.334;99
+Forest;37.364;-79.290;91
+Fort Lee;37.496;-77.335;75
+Fort Belvoir;38.712;-77.146;71
+Clifton Forge;37.816;-79.824;37
+Pannill Fork;36.709;-80.013;30
+Henry Fork;36.966;-79.870;12
+Prices Fork;37.210;-80.490;11
+Fort Chiswell;36.947;-80.941;9
+Seven Mile Ford;36.810;-81.630;8
+#US;Washington
+Lake Forest Park;47.757;-122.281;132
+Forks;47.950;-124.385;37
+Fox Island;47.251;-122.629;36
+Bunk Foss;47.962;-122.094;36
+Fairchild Air Force Base;47.619;-117.648;28
+North Fort Lewis;47.121;-122.595;27
+McChord Air Force Base;47.134;-122.492;25
+Fobes Hill;47.949;-122.120;24
+Fords Prairie;46.741;-122.995;20
+Four Lakes;47.561;-117.594;5
+#US;West Virginia
+Follansbee;40.328;-80.596;29
+Nutter Fort;39.263;-80.320;16
+Fort Ashby;39.503;-78.769;14
+Coal Fork;38.318;-81.521;12
+Brush Fork;37.281;-81.256;12
+Wiley Ford;39.615;-78.775;10
+Fort Gay;38.116;-82.596;7
+#US;Wisconsin
+Fort Atkinson;42.929;-88.837;124
+Fox Point;43.158;-87.902;68
+North Fond du Lac;43.811;-88.483;50
+Fontana;42.551;-88.575;17
+Fox Lake;43.566;-88.906;15
+Fountain City;44.132;-91.719;8
+Footville;42.671;-89.209;8
+Forest Junction;44.212;-88.144;6
+#US;Wyoming
+Fox Farm-College;41.112;-104.785;36
+Fort Washakie;43.006;-108.882;18
+#UZ;Jizzakh Region
+Eski Forish;40.554;66.901;10
+#ZA;KwaZulu-Natal
+Folweni;-29.996;30.807;364
+#ZA;Limpopo
+New Forest A;-24.745;31.119;17
+#ZA;Mpumalanga
+New Forest B;-24.725;31.154;44
+
+fort dabei;Dubai;AE
+formoza;Formosa;AR
+forumosa;Formosa;AR
+fortalaetia;Fortaleza;BR
+fortalezo;Fortaleza;BR
+forutareza;Fortaleza;BR
+fos do iguasu;Foz do Iguaçu;BR
+fos du iguasu;Foz do Iguaçu;BR
+foz de iguassu;Foz do Iguaçu;BR
+foz de iguazu;Foz do Iguaçu;BR
+foz do iguassu;Foz do Iguaçu;BR
+foz do iguasu;Foz do Iguaçu;BR
+fol reiyn x polis;Florianópolis;BR
+fort bayard;Zhanjiang;CN
+fou liang;Jingdezhen;CN
+fowliang;Jingdezhen;CN
+focheum;Fuzhou;CN
+foochow;Fuzhou;CN
+foutsoou;Fuzhou;CN
+fouzhou;Fuzhou;CN
+fou yang;Fuyang;CN
+fowyang;Fuyang;CN
+fou chou;Fuling;CN
+fou ling;Fuling;CN
+fowchou;Fuling;CN
+fowchow;Fuling;CN
+fowling;Fuling;CN
+fo shan;Foshan;CN
+fo san;Foshan;CN
+fosan;Foshan;CN
+fosjan;Foshan;CN
+fou hsin;Fuxin;CN
+fo chu su;Hezhou;CN
+fort cochin;Kochi;IN
+foutzi;Fuji;JP
+fousan;Busan;KR
+fort perovskij;Qyzylorda;KZ
+fort perovsky;Qyzylorda;KZ
+fort lamy;N'Djamena;TD
+fongshan;Fengshan;TW
+fornaces;Donetsk;UA
+fort washington;Cincinnati;US
+fort gouorth;Fort Worth;US
+fort uehrt;Fort Worth;US
+fort uert;Fort Worth;US
+fort uurt;Fort Worth;US
+fort vort;Fort Worth;US
+fort owert;Fort Worth;US
+fortverta;Fort Worth;US
+fortvortas;Fort Worth;US
+fortvorto;Fort Worth;US
+ft worth;Fort Worth;US
+forata varatha;Fort Worth;US
+fotowasu;Fort Worth;US
+fort gouein;Fort Wayne;US
+fort miami;Fort Wayne;US
+fort uejn;Fort Wayne;US
+fort veinas;Fort Wayne;US
+fort vejn;Fort Wayne;US
+fort veyn;Fort Wayne;US
+fort uehjn;Fort Wayne;US
+fortveina;Fort Wayne;US
+fotouein;Fort Wayne;US
+forest city;Cleveland;US
+fort industry;Toledo;US
+fort dunmore;Pittsburgh;US
+fort duquesne;Pittsburgh;US
+fort pitt;Pittsburgh;US
+fort trent;Pittsburgh;US
+foinix;Phoenix;US
+fontes coloratenses;Colorado Springs;US
+fo en;Phổ Yên;VN
+fokvaros;Cape Town;ZA
+fort jameson;Chipata;ZM

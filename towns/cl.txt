@@ -1,0 +1,944 @@
+#AG;Saint John Parish
+Saint Clare;17.085;-61.823;9
+#AL;Berat County
+Çlirim;40.810;19.784;11
+#AL;Korçë County
+Çlirim;40.417;20.550;0
+#AR;Buenos Aires
+San Clemente del Tuyú;-36.354;-56.726;112
+Claromecó;-38.857;-60.073;24
+#AR;Chaco
+La Clotilde;-27.178;-60.630;36
+#AR;Cordoba
+Mina Clavero;-31.729;-65.005;69
+#AR;Formosa
+Clorinda;-25.286;-57.722;150
+#AR;Jujuy
+Santa Clara;-24.310;-64.661;49
+#AR;Santiago del Estero
+Clodomira;-27.577;-64.132;90
+#AU;New South Wales
+St Clair;-33.797;150.785;199
+Claremont Meadows;-33.776;150.752;47
+Clovelly;-33.912;151.259;46
+Point Clare;-33.444;151.327;37
+Claymore;-34.046;150.811;26
+Clarence Town;-32.584;151.778;19
+Clontarf;-33.806;151.254;17
+Clemton Park;-33.926;151.104;17
+Cliftleigh;-32.791;151.515;9
+Clunes;-28.731;153.407;9
+Clifton Grove;-33.255;149.156;8
+Clareville;-33.636;151.310;7
+Clarenza;-29.704;153.001;5
+#AU;Queensland
+Cleveland;-27.527;153.265;145
+Clayfield;-27.419;153.058;103
+Clontarf;-27.253;153.078;82
+Clinton;-23.875;151.218;58
+Clear Island Waters;-28.053;153.398;41
+Clermont;-22.824;147.636;34
+Clifton Beach;-16.763;145.672;32
+Cloncurry;-20.707;140.513;32
+Clifton;-27.934;151.907;14
+Clear Mountain;-27.305;152.883;7
+Clagiraba;-27.994;153.242;6
+Closeburn;-27.327;152.864;6
+Cluden;-19.317;146.825;5
+#AU;South Australia
+Clearview;-34.857;138.613;37
+Clare;-33.833;138.611;32
+Clovelly Park;-35.000;138.571;32
+Clarence Park;-34.964;138.581;25
+Clarence Gardens;-34.975;138.580;23
+St Clair;-34.871;138.535;17
+Clapham;-34.990;138.602;16
+Cleve;-33.700;136.500;11
+Clarendon;-35.117;138.633;6
+#AU;Tasmania
+Claremont;-42.783;147.250;76
+Clarendon Vale;-42.890;147.444;13
+Clifton Beach;-42.985;147.521;6
+#AU;Victoria
+Clayton;-37.917;145.117;190
+Clayton South;-37.933;145.117;134
+Clyde;-38.133;145.333;112
+Clyde North;-38.117;145.333;81
+Clarinda;-37.941;145.102;74
+Clifton Springs;-38.157;144.555;73
+Clifton Hill;-37.792;144.995;66
+Red Cliffs;-34.309;142.190;53
+Mount Clear;-37.600;143.883;33
+Clunes;-37.295;143.786;17
+#AU;Western Australia
+Clarkson;-31.683;115.725;139
+Claremont;-31.980;115.782;80
+Cloverdale;-31.963;115.944;79
+Mount Claremont;-31.962;115.783;45
+Mount Clarence;-35.024;117.893;7
+Lake Clifton;-32.813;115.686;7
+#BE;Wallonia
+Clabecq;50.692;4.221;48
+Clavier;50.410;5.358;41
+Fexhe-le-Haut-Clocher;50.665;5.400;31
+Clermont;50.659;5.885;24
+Clermont-sous-Huy;50.570;5.392;11
+Clermont;50.261;4.317;8
+#BO;Cochabamba
+Cliza;-17.588;-65.933;87
+#BR;Goiás
+Montes Claros de Goiás;-16.008;-51.397;88
+#BR;Mato Grosso
+São José do Rio Claro;-13.447;-56.721;147
+Cláudia;-11.515;-54.891;94
+#BR;Minas Gerais
+Claro dos Poções;-17.080;-44.209;72
+Claraval;-20.401;-47.285;47
+#BR;Paraná
+Ribeirão Claro;-23.194;-49.758;106
+#BR;Rio Grande do Sul
+Santa Clara do Sul;-29.469;-52.087;69
+#BR;São Paulo
+Clementina;-21.560;-50.449;70
+Santa Clara d'Oeste;-20.094;-50.926;26
+#BS;Long Island
+Clarence Town;23.100;-74.983;18
+#BZ;Corozal District
+Santa Clara;18.294;-88.512;10
+#CA;Alberta
+Spruce Cliff;51.050;-114.140;42
+Claresholm;50.033;-113.585;38
+Clareview Town Centre;53.602;-113.407;32
+Eaux Claires;53.621;-113.487;31
+Clairmont;55.267;-118.786;28
+Eau Claire;51.053;-114.073;19
+Cliff Bungalow;51.034;-114.075;18
+Cloverdale;53.536;-113.472;9
+#CA;British Columbia
+Cloverdale;49.108;-122.728;734
+East Clayton;49.125;-122.702;150
+West Clayton;49.129;-122.716;131
+Clayburn;49.069;-122.262;118
+South Clearbrook;49.041;-122.328;101
+Clinton-Glenwood;49.212;-122.980;84
+Cleveland;49.357;-123.087;29
+Clearwater;51.641;-120.028;24
+Cove Cliff;49.323;-122.949;18
+Clinton;51.083;-121.586;0
+#CA;Manitoba
+St. Claude;49.659;-98.342;6
+#CA;New Brunswick
+Clair;47.254;-68.606;8
+#CA;Newfoundland and Labrador
+Clarenville;48.167;-53.965;67
+Clarenville-Shoal Harbour;48.181;-53.970;35
+Clovelly Trails;47.616;-52.710;20
+Clarke's Beach;47.542;-53.284;14
+#CA;Nova Scotia
+Clayton Park West;44.658;-63.669;166
+Clayton Park;44.660;-63.647;52
+Clyde River;43.633;-65.482;6
+#CA;Nunavut
+Clyde River;70.472;-68.590;12
+#CA;Ontario
+West Humber-Clairville;43.716;-79.596;333
+Clairlea-Birchmount;43.714;-79.281;270
+Birchcliffe-Cliffside;43.695;-79.265;223
+Clarence-Rockland;45.550;-75.291;208
+Clanton Park;43.742;-79.446;165
+Cliffcrest;43.722;-79.231;159
+United Townships of Dysart, Dudley, Harcourt, Guilford, Harburn, Bruton, Havelock, Eyre and Clyde;45.200;-78.417;72
+Clair Hills;43.456;-80.582;61
+Clinton;43.617;-81.533;31
+St. Clements;43.517;-80.650;12
+Clifford;43.969;-80.979;9
+#CA;Prince Edward Island
+Clyde River;46.217;-63.265;6
+#CA;Quebec
+Sainte-Claire;46.601;-70.863;35
+Sainte-Clotilde;45.150;-73.682;26
+Cleveland;45.667;-72.082;16
+Sainte-Clotilde-de-Horton;45.983;-72.232;16
+Clarendon;45.650;-76.516;14
+Ayer's Cliff;45.168;-72.040;12
+Clarenceville;45.067;-73.249;12
+Sainte-Clotilde-de-Beauce;46.126;-71.030;6
+Sainte-Edwidge-de-Clifton;45.204;-71.681;5
+#CH;Ticino
+Claro;46.258;9.023;23
+#CH;Vaud
+Les Clées;46.732;6.463;0
+#CO;Bolívar
+Clemencia;10.566;-75.325;138
+#DE;Baden-Wurttemberg
+Cleebronn;49.045;9.037;28
+#DE;Lower Saxony
+Clenze;52.937;10.956;24
+#DE;Rheinland-Pfalz
+Clausen;49.261;7.677;16
+#DE;Saxony
+Claußnitz;50.933;12.883;35
+#DE;Thuringia
+Clingen;51.232;10.933;11
+#EC;Pastaza Province
+Santa Clara;-1.264;-77.887;0
+#ES;Aragon
+Fuentes Claras;40.864;-1.323;6
+Clarés de Ribota;41.530;-1.838;1
+#ES;Asturias
+San Claudio;43.350;-5.917;5
+#ES;Castille and León
+Santa Clara de Avedillo;41.339;-5.677;2
+Cuevas de San Clemente;42.130;-3.568;1
+#ES;Castille-La Mancha
+San Clemente;39.404;-2.428;68
+#ES;Catalonia
+el Camp de l'Arpa del Clot;41.412;2.182;383
+el Clot;41.410;2.191;269
+La Pobla de Claramunt;41.554;1.677;22
+la Clota;41.429;2.153;5
+#ES;La Rioja
+Clavijo;42.349;-2.427;3
+#FR;Auvergne-Rhône-Alpes
+Le Pont-de-Claix;45.123;5.698;120
+Claix;45.120;5.673;81
+Montréal-la-Cluse;46.183;5.583;40
+Saint-Clair-du-Rhône;45.442;4.771;39
+Saint-Clair-de-la-Tour;45.573;5.477;29
+La Clusaz;45.907;6.434;22
+Clérieux;45.076;4.960;20
+Clonas-sur-Varèze;45.414;4.791;14
+Saint-Just-de-Claix;45.076;5.283;11
+Châtillon-sur-Cluses;46.088;6.580;11
+Dingy-Saint-Clair;45.907;6.226;10
+Monestier-de-Clermont;44.919;5.635;10
+Saint-Clair;45.278;4.681;10
+Cléon-d'Andran;44.611;4.935;9
+Piégros-la-Clastre;44.681;5.099;8
+Claveyson;45.179;4.931;8
+Cliousclat;44.717;4.832;7
+Claveisolles;46.100;4.494;6
+Saint-Clément-sur-Valsonne;45.924;4.454;6
+Saint-Clément-les-Places;45.753;4.423;6
+Menthonnex-sous-Clermont;45.964;5.934;6
+Les Clefs;45.861;6.329;5
+#FR;Bourgogne-Franche-Comté
+Valfin-lès-Saint-Claude;46.438;5.855;130
+Saint-Claude;46.387;5.865;124
+Cluny;46.433;4.658;46
+Clamecy;47.460;3.519;45
+Saint-Clément;48.217;3.296;30
+La Clayette;46.290;4.304;22
+Lavans-lès-Saint-Claude;46.385;5.782;20
+Clairvaux-les-Lacs;46.575;5.748;15
+La Cluse-et-Mijoux;46.883;6.383;12
+Clerval;47.392;6.499;11
+Polaincourt-et-Clairefontaine;47.882;6.070;9
+Clessé;46.416;4.816;7
+Vaux-lès-Saint-Claude;46.358;5.737;7
+Clénay;47.404;5.122;6
+#FR;Brittany
+Clohars-Carnoët;47.796;-3.586;41
+Cléder;48.663;-4.102;38
+Cléguer;47.854;-3.384;33
+Cléguérec;48.125;-3.071;28
+Clohars-Fouesnant;47.898;-4.068;20
+Cléden-Poher;48.236;-3.669;11
+Cléden-Cap-Sizun;48.048;-4.647;10
+Saint-Clet;48.664;-3.133;8
+Le Cloître-Saint-Thégonnec;48.480;-3.795;6
+Le Cloître-Pleyben;48.257;-3.890;6
+Clayes;48.176;-1.853;5
+#FR;Centre-Val de Loire
+Cléry-Saint-André;47.822;1.751;30
+Cloyes-sur-le-Loir;47.997;1.237;27
+Saint-Claude-de-Diray;47.617;1.418;16
+La Ville-aux-Clercs;47.918;1.085;12
+Cléré-les-Pins;47.425;0.390;12
+Clion;46.941;1.232;12
+Preuilly-sur-Claise;46.854;0.930;11
+Cluis;46.545;1.749;10
+Bossay-sur-Claise;46.832;0.962;8
+Clévilliers;48.544;1.386;7
+Mézières-lez-Cléry;47.816;1.804;6
+Clémont;47.568;2.306;6
+La Roche-Clermault;47.137;0.206;5
+#FR;Grand Est
+Clouange;49.262;6.097;37
+Étival-Clairefontaine;48.365;6.861;24
+Clermont-en-Argonne;49.107;5.070;16
+Clérey;48.210;4.192;9
+Saint-Clément;48.531;6.603;8
+Clesles;48.534;3.833;6
+Climbach;49.018;7.851;5
+Le Clerjus;47.962;6.324;5
+#FR;Hauts-de-France
+Clermont;49.379;2.413;110
+Clairoix;49.443;2.846;21
+Neuilly-sous-Clermont;49.344;2.410;18
+Clary;50.078;3.399;11
+Cambronne-lès-Clermont;49.330;2.399;10
+Ailly-le-Haut-Clocher;50.079;1.994;9
+Clairmarais;50.774;2.300;7
+Thury-sous-Clermont;49.358;2.329;6
+Clairfontaine;49.983;3.990;5
+Cléty;50.653;2.186;5
+Cléry-sur-Somme;49.957;2.887;5
+Clastres;49.746;3.233;5
+#FR;New Aquitaine
+Jaunay-Clan;46.685;0.372;61
+Clairac;44.360;0.378;25
+Scorbé-Clairvaux;46.813;0.413;23
+Saint-Aubin-le-Cloud;46.652;-0.354;20
+La Villedieu-du-Clain;46.455;0.370;14
+Saint-Gervais-les-Trois-Clochers;46.901;0.408;13
+Saint-Claud;45.895;0.465;11
+Saint-Maurice-la-Clouère;46.380;0.412;11
+Saint-Clément;45.342;1.685;10
+Clérac;45.182;-0.227;10
+Clessé;46.716;-0.406;9
+Clion;45.480;-0.501;8
+Claix;45.555;0.043;8
+Clavette;46.140;-1.028;8
+Saint-Pierre-de-Clairac;44.180;0.761;8
+Sommières-du-Clain;46.280;0.359;8
+Clermont-Dessous;44.247;0.420;8
+Saint-Clément-des-Baleines;46.226;-1.543;7
+Clermont;43.652;-0.917;7
+Clugnat;46.309;2.117;7
+Clussais;46.196;0.048;7
+La Clotte;45.118;-0.148;5
+#FR;Normandy
+Cléon;49.312;1.030;62
+Clécy;48.917;-0.480;13
+Clères;49.600;1.117;13
+Claville;49.048;1.020;10
+Clinchamps-sur-Orne;49.079;-0.402;10
+Saint-Clair-sur-l'Elle;49.193;-1.029;9
+Mesnil-Clinchamps;48.853;-0.989;9
+Saint-Clair-de-Halouze;48.679;-0.627;9
+Ferrières-Haut-Clocher;49.021;0.981;8
+Saint-Clément-Rancoudray;48.667;-0.883;6
+Bordeaux-Saint-Clair;49.701;0.254;6
+Saint-Clair-sur-les-Monts;49.608;0.789;6
+#FR;Occitanie
+Clapiers;43.658;3.889;52
+Saint-Clément-de-Rivière;43.683;3.833;52
+Clarensac;43.825;4.220;34
+Claira;42.760;2.956;29
+Claret;43.862;3.905;13
+Saint-Clar;43.891;0.770;10
+Saint-Clar-de-Rivière;43.466;1.215;10
+Clarac;43.096;0.626;5
+Clermont-le-Fort;43.458;1.433;5
+#FR;Pays de la Loire
+Clisson;47.087;-1.283;65
+Les Clouzeaux;46.630;-1.509;23
+Saint-Hilaire-de-Clisson;47.062;-1.309;18
+Saint-Clément-de-la-Place;47.526;-0.747;15
+Saint-Lumine-de-Clisson;47.083;-1.337;15
+Saint-Michel-le-Cloucq;46.485;-0.753;13
+Clermont-Créans;47.718;-0.015;11
+Saint-Clément-des-Levées;47.332;-0.184;11
+Clefs-Val d'Anjou;47.625;-0.070;9
+#FR;Provence-Alpes-Côte d'Azur
+Claviers;43.602;6.564;7
+Clans;43.996;7.148;6
+#FR;Île-de-France
+Claye-Souilly;48.945;2.686;111
+Clairefontaine - en - Yvelines;48.617;1.917;9
+Saint-Clair-sur-Epte;49.208;1.681;8
+#GB;England
+Cleveleys;53.877;-3.040;150
+Clitheroe;53.867;-2.400;148
+Clayton-le-Woods;53.697;-2.668;145
+Bishops Cleeve;51.947;-2.063;142
+Clapham Junction;51.464;-0.168;89
+Clayton le Moors;53.767;-2.383;85
+Clayton West;53.595;-1.611;81
+Clowne;53.274;-1.264;76
+Cleator Moor;54.521;-3.516;69
+West Clandon;51.261;-0.503;54
+Barton-le-Clay;51.966;-0.427;50
+Clerkenwell;51.524;-0.110;49
+Little Clacton;51.826;1.142;46
+Clapham;52.161;-0.495;46
+Claydon;52.107;1.111;45
+Aston Clinton;51.800;-0.725;42
+Claydon;52.148;-1.333;40
+Holton le Clay;53.505;-0.063;37
+King's Clipstone;53.177;-1.101;35
+Terrington St Clement;52.758;0.297;33
+Clutton;51.329;-2.543;27
+Cleobury Mortimer;52.379;-2.482;27
+Cliffe;51.462;0.498;24
+Clophill;52.027;-0.424;24
+Steeple Claydon;51.936;-0.983;21
+Clare;52.079;0.582;20
+Clenchwarton;52.756;0.358;17
+Claypole;53.031;-0.734;14
+Clarborough;53.345;-0.904;13
+Long Clawson;52.837;-0.929;11
+Holbeach Clough;52.825;-0.011;10
+Clavering;51.965;0.143;9
+Clanfield;51.716;-1.589;9
+Clyst St Mary;50.708;-3.450;8
+Claverdon;52.279;-1.713;8
+Clifton upon Teme;52.252;-2.422;7
+Cloughton;54.338;-0.449;7
+Clun;52.421;-3.028;7
+Clipston;52.428;-0.954;6
+Clifton Campville;52.695;-1.628;6
+Claybrooke Magna;52.493;-1.277;6
+Goodworth Clatford;51.178;-1.484;6
+Cleeve Prior;52.143;-1.876;6
+Claverley;52.538;-2.306;5
+Clive;52.813;-2.723;5
+Stoke by Clare;52.062;0.538;5
+Clipsham;52.736;-0.565;0
+Clifton;52.040;-0.301;0
+Clifford;52.100;-3.100;0
+Clayton;53.767;-1.817;0
+Clifford;53.895;-1.346;0
+#GB;Scotland
+Clarkston;55.786;-4.277;95
+Clackmannan;56.107;-3.751;34
+Cleland;55.802;-3.914;30
+Clovenfords;55.618;-2.877;6
+#GB;Wales
+Pen-clawdd;51.640;-4.099;19
+Saint Clears;51.820;-4.498;16
+Clyro;52.085;-3.149;8
+Clydach;51.810;-3.121;7
+Clunderwen;51.841;-4.732;7
+Clydach Vale;51.627;-3.480;0
+#GP;Guadeloupe
+Saint-Claude;16.025;-61.700;101
+#GT;Sololá
+Santa Clara La Laguna;14.715;-91.304;53
+#IE;Connacht
+Claremorris;53.717;-9.000;37
+Clifden;53.489;-10.019;16
+Claregalway;53.339;-8.945;12
+#IE;Leinster
+Clondalkin;53.324;-6.397;145
+Clane;53.291;-6.689;73
+Clonskeagh;53.315;-6.231;45
+Clara;53.343;-7.614;32
+Clogherhead;53.794;-6.237;21
+Clonee;53.412;-6.444;8
+Clonmellon;53.664;-7.018;7
+Cloghan;53.222;-7.884;6
+Clonaslee;53.148;-7.524;6
+#IE;Munster
+Clonakilty;51.623;-8.871;46
+Cloyne;51.863;-8.124;18
+Clonlara;52.724;-8.553;7
+Cloughjordan;52.940;-8.036;6
+#IE;Ulster
+Clones;54.183;-7.233;19
+#IT;Calabria
+Cleto;39.090;16.158;3
+#IT;Campania
+San Clemente;41.340;13.956;9
+#IT;Emilia-Romagna
+Classe;44.380;12.237;20
+San Clemente;43.933;12.627;6
+Lido di Classe;44.329;12.335;5
+#IT;Friuli Venezia Giulia
+Claut;46.269;12.514;8
+Clauzetto;46.229;12.917;2
+Clodig;46.156;13.594;1
+#IT;Lombardy
+Clusone;45.887;9.946;80
+Villanuova sul Clisi;45.599;10.453;51
+Clusane;45.662;10.000;22
+Clivio;45.863;8.931;16
+Ubiale Clanezzo;45.784;9.619;13
+Osteno-Claino;46.004;9.087;5
+#IT;Piedmont
+Claviere;44.939;6.752;2
+Clavesana;44.483;7.911;0
+#IT;Sicily
+San Pietro Clarenza;37.569;15.023;69
+#IT;The Marches
+San Claudio;43.275;13.502;10
+#IT;Trentino-Alto Adige
+Cles;46.363;11.033;59
+Cloz;46.416;11.086;7
+#IT;Tuscany
+San Clemente;43.719;11.458;7
+#IT;Umbria
+Campello sul Clitunno;42.827;12.769;21
+#JM;Trelawny Parish
+Clarks Town;18.418;-77.546;26
+#LC;Castries
+La Clery;14.017;-60.979;12
+#LU;Capellen
+Clemency;49.597;5.876;18
+#LU;Clervaux
+Clervaux;50.055;6.031;11
+#LU;Luxembourg
+Clausen;49.613;6.143;11
+#MD;Teleneşti
+Clişova;47.472;28.578;7
+#MU;Flacq
+Clémencia;-20.264;57.706;18
+#MU;Grand Port
+Cluny;-20.367;57.604;16
+#MX;Aguascalientes
+Clavellinas;22.140;-102.138;6
+#MX;Chiapas
+El Clavo;17.385;-91.631;8
+Manga de Clavo;14.955;-92.267;6
+#MX;Coahuila
+Cloete;27.923;-101.176;39
+#MX;Durango
+Santa Clara;24.475;-103.357;41
+Santa Clara;25.809;-103.594;5
+#MX;Guanajuato
+San Clemente;20.813;-101.541;9
+Santa Clara;21.133;-100.864;8
+#MX;Guerrero
+Tlaxinga (Clatzinga);17.521;-99.193;19
+#MX;Hidalgo
+Santa Clara;19.699;-98.578;16
+San Clemente;20.405;-98.147;6
+#MX;Jalisco
+San Clemente;20.084;-104.251;12
+Barranca de Santa Clara;20.255;-103.656;10
+Santa Clara de Zula;20.407;-102.719;5
+#MX;Michoacán
+Santa Clara del Cobre;19.407;-101.640;144
+Santa Clara de Valladares;19.639;-102.491;69
+Santa Clara;20.179;-101.433;26
+Santa Clara del Tule;19.824;-100.827;13
+Campestre Erandeni [Club];19.754;-101.188;5
+#MX;Morelos
+Cliserio Alanís (San Gaspar);18.861;-99.160;21
+#MX;México
+Santa Clara de Juárez;19.722;-99.609;39
+Fraccionamiento y Club de Golf los Encinos;19.289;-99.480;18
+#MX;Nayarit
+San Clemente de Lima;20.737;-105.271;10
+#MX;Oaxaca
+Cerro Clarín;18.275;-96.675;8
+#MX;Puebla
+Santa Clara Ocoyucan;18.976;-98.301;47
+Santa Clara Huitziltepec;18.769;-97.881;27
+#MX;Querétaro
+San Clemente;20.515;-100.086;49
+Vista Real y Country Club;20.522;-100.403;8
+#MX;Sonora
+Golfo de Santa Clara;31.689;-114.495;40
+El Claro;30.453;-111.202;9
+#MX;Veracruz
+Juan Rodríguez Clara;17.993;-95.401;146
+San Francisco (Mata Clara);18.814;-96.746;21
+Callejón Santa Clara;21.276;-98.130;7
+Santa Clara (Camino al Lienzo Charro);18.916;-96.964;6
+Rodríguez Clara;20.888;-97.731;5
+#NG;Cross River State
+Ijiegwu maa clan;6.824;8.870;70
+#NZ;Auckland
+Clarks Beach;-37.142;174.715;16
+Clevedon;-37.000;175.050;15
+#NZ;Canterbury
+Clifton;-43.564;172.749;19
+Clarkville;-43.417;172.617;16
+#NZ;Hawke's Bay Region
+Clive;-39.583;176.917;21
+#NZ;Manawatu-Wanganui
+Cloverlea;-40.346;175.590;19
+#NZ;Otago
+Saint Clair;-45.917;170.483;24
+Clyde;-45.187;169.315;9
+#NZ;Southland
+Clifton;-46.448;168.360;20
+#NZ;Waikato Region
+Claudelands;-37.783;175.283;72
+#PA;Chiriquí Province
+Santa Clara;8.835;-82.782;14
+#PA;Coclé
+Santa Clara;8.382;-80.109;6
+#PA;Panamá Oeste Province
+Santa Clara;9.034;-79.753;14
+Monte Claro;8.929;-79.668;6
+#PE;Ancash
+Santa Clemencia;-8.997;-78.539;5
+#PE;Huancavelica
+Santa Clara de Cosme;-12.573;-74.659;0
+#PH;Autonomous Region in Muslim Mindanao
+Santa Clara;6.678;122.060;43
+#PH;Bicol Region
+Claveria;12.903;123.246;62
+#PH;Cagayan Valley
+Claveria;18.607;121.083;106
+#PH;Calabarzon
+Santa Clara;13.754;121.061;44
+#PH;Caraga
+Claver;9.572;125.733;59
+#PH;Central Luzon
+San Clemente;15.712;120.359;30
+#PH;Central Visayas
+Clarin;9.962;124.025;32
+#PH;Northern Mindanao
+Claveria;8.610;124.895;78
+Clarin;8.202;123.858;71
+#PR;Aguas Buenas
+Santa Clara;18.215;-66.132;11
+#PR;Ceiba
+Aguas Claras;18.253;-65.653;35
+#PT;Beja
+Santa Clara de Louredo;37.971;-7.872;9
+#PT;Coimbra
+Santa Clara;40.200;-8.440;96
+#RO;Bacău County
+Cleja;46.417;26.900;68
+#RO;Botoșani County
+Hilișeu-Cloșca;48.015;26.335;7
+#RO;Buzău County
+Clondiru;45.054;26.616;8
+#RO;Caraș-Severin County
+Clocotici;45.245;21.835;10
+#RO;Călărași County
+Clătești;44.143;26.600;8
+#RO;Dolj
+Cleanov;44.353;23.210;18
+#RO;Giurgiu County
+Clejani;44.320;25.699;34
+#RO;Gorj County
+Cloșani;45.069;22.802;11
+#RO;Hunedoara County
+Clopotiva;45.498;22.822;9
+#RO;Ilfov
+Clinceni;44.373;25.955;50
+#RO;Mehedinți County
+Obârşia-Cloşani;45.017;22.683;0
+#RO;Suceava
+Clit;47.754;25.857;13
+#RO;Teleorman County
+Uda-Clocociov;43.888;24.714;11
+Clănița;44.196;25.374;9
+#RO;Timiș County
+Clopodia;45.282;21.466;8
+Cladova;45.864;21.972;5
+#SG;
+Clementi Housing Estate;1.316;103.765;924
+#TT;Couva-Tabaquite-Talparo
+Claxton Bay;10.366;-61.460;57
+#US;Alabama
+Clay;33.703;-86.600;97
+Clanton;32.839;-86.629;88
+Clayton;31.878;-85.450;29
+Point Clear;30.474;-87.919;21
+Clio;31.709;-85.611;15
+Cleveland;33.991;-86.577;13
+Clayhatchee;31.236;-85.723;6
+#US;Arizona
+Clarkdale;34.771;-112.058;42
+Clifton;33.051;-109.296;37
+Claypool;33.411;-110.843;15
+#US;Arkansas
+Clarksville;35.471;-93.467;94
+Clinton;35.591;-92.460;25
+Clarendon;34.693;-91.314;15
+#US;California
+Clayton;37.941;-121.936;119
+Country Club;37.969;-121.341;94
+Cloverdale;38.805;-123.017;88
+Clear Lake Riviera;38.954;-122.721;31
+Clearlake Oaks;39.026;-122.672;24
+Pine Mountain Club;34.846;-119.150;23
+Clay;38.336;-121.159;12
+Clyde;38.025;-122.029;7
+Cleone;39.490;-123.786;6
+#US;Colorado
+Carriage Club;39.532;-104.901;11
+Silver Cliff;38.135;-105.446;6
+#US;Connecticut
+Clinton;41.279;-72.528;34
+#US;Delaware
+Claymont;39.801;-75.460;83
+Clayton;39.291;-75.634;31
+#US;District of Columbia
+Cleveland Park;38.936;-77.066;98
+#US;Florida
+Clewiston;26.754;-80.934;75
+Lake Clarke Shores;26.645;-80.076;36
+Clarcona;28.613;-81.499;30
+Cleveland;26.962;-81.984;30
+Gun Club Estates;26.675;-80.107;8
+#US;Georgia
+Clarkston;33.810;-84.240;122
+Country Club Estates;31.213;-81.464;85
+Country Club Estates;33.989;-83.410;76
+Cleveland;34.597;-83.763;38
+Claxton;32.162;-81.904;23
+Clayton;34.878;-83.401;22
+Clarkesville;34.613;-83.525;17
+Clermont;34.478;-83.774;9
+#US;Hawaii
+Waiʻalae Nui-Country Club;21.273;-157.780;34
+#US;Idaho
+Clark Fork;48.145;-116.176;5
+#US;Illinois
+Clarendon Hills;41.798;-87.955;87
+Clinton;40.154;-88.965;70
+Carbon Cliff;41.495;-90.391;20
+Clifton;40.935;-87.934;14
+Clay City;38.689;-88.354;9
+Clayton;40.031;-90.961;7
+#US;Indiana
+Clinton;39.657;-87.398;48
+Santa Claus;38.120;-86.914;25
+Cloverdale;39.515;-86.794;21
+Clermont;39.810;-86.322;14
+Clayton;39.689;-86.522;10
+Clay City;39.277;-87.113;8
+Clarks Hill;40.247;-86.725;7
+#US;Iowa
+Clear Lake;43.138;-93.379;76
+Clarinda;40.740;-95.038;54
+Le Claire;41.599;-90.343;40
+Clarion;42.732;-93.733;28
+Clarksville;42.785;-92.668;14
+Clarence;41.889;-91.057;10
+Clermont;43.004;-91.652;6
+#US;Kansas
+Clay Center;37.519;-96.771;43
+Clay Center;39.377;-97.125;42
+Clearwater;37.503;-97.504;25
+Clyde;39.591;-97.399;7
+Claflin;38.525;-98.534;6
+Clifton;39.567;-97.279;5
+#US;Kentucky
+Claryville;38.919;-84.395;24
+Clinton;36.667;-88.993;13
+Cloverport;37.833;-86.633;12
+Clay;37.477;-87.820;11
+Clay City;37.859;-83.919;11
+Clarkson;37.495;-86.221;9
+#US;Louisiana
+Claiborne;32.516;-92.192;115
+Clinton;30.866;-91.016;16
+Clarks;32.027;-92.139;10
+Clayton;31.723;-91.543;7
+#US;Maine
+Clinton;44.638;-69.503;14
+Clifton;44.817;-68.511;8
+#US;Maryland
+Clarksburg;39.239;-77.279;138
+Cape Saint Claire;39.043;-76.445;87
+Clover Hill;39.456;-77.429;35
+New Southwest/Mount Clare;39.283;-76.642;18
+South Clifton Park;39.313;-76.590;6
+#US;Massachusetts
+Clarendon Hills;42.275;-71.124;90
+Clinton;42.417;-71.683;74
+Millis-Clicquot;42.165;-71.354;44
+#US;Michigan
+Clawson;42.533;-83.146;120
+Saint Clair;42.821;-82.486;55
+Clare;43.819;-84.769;31
+Clio;43.178;-83.734;25
+Clinton;42.072;-83.972;23
+White Cloud;43.550;-85.772;14
+Lakewood Club;43.371;-86.260;13
+Clarkston;42.736;-83.419;10
+Climax;42.238;-85.335;8
+Eau Claire;41.985;-86.300;6
+#US;Minnesota
+Cloquet;46.722;-92.459;121
+Clearwater;45.419;-94.049;18
+Clara City;44.955;-95.366;13
+Saint Clair;44.082;-93.858;9
+Clarkfield;44.789;-95.804;8
+Cleveland;44.326;-93.838;7
+Clarks Grove;43.764;-93.329;7
+Clarissa;46.130;-94.949;7
+Clear Lake;45.445;-93.999;6
+Claremont;44.044;-92.998;5
+Clearbrook;47.692;-95.431;5
+#US;Mississippi
+Cleveland;33.744;-90.725;123
+Cleary;32.165;-90.181;15
+Cloverdale;31.498;-91.421;6
+#US;Missouri
+Clinton;38.369;-93.778;89
+Saint Clair;38.345;-90.981;47
+Clarkson Valley;38.618;-90.589;27
+Clever;37.030;-93.473;25
+Country Club Village;39.832;-94.822;24
+Claycomo;39.203;-94.492;15
+Country Club Hills;38.721;-90.275;13
+Clarkton;36.452;-89.967;12
+Clarence;39.742;-92.259;8
+Cleveland;38.679;-94.594;7
+#US;Montana
+Clancy;46.465;-111.986;17
+Clinton;46.769;-113.713;11
+#US;Nebraska
+Red Cloud;40.089;-98.519;10
+Clay Center;40.522;-98.055;7
+Clarkson;41.727;-97.122;6
+#US;New Hampshire
+Claremont;43.377;-72.347;130
+#US;New Jersey
+Clark;40.630;-74.310;146
+Closter;40.973;-73.962;87
+Clayton;39.660;-75.092;85
+Englewood Cliffs;40.885;-73.952;54
+Clementon;39.812;-74.983;49
+Cliffwood Beach;40.442;-74.217;32
+Clearbrook Park;40.310;-74.465;27
+Clinton;40.637;-74.910;27
+#US;New Mexico
+Clayton;36.452;-103.184;28
+Santa Clara;32.780;-108.150;16
+Santa Clara Pueblo;35.966;-106.089;10
+Cloudcroft;32.957;-105.742;7
+#US;New York
+Clifton;40.620;-74.077;95
+Sea Cliff;40.849;-73.645;50
+Clarkson;43.233;-77.928;44
+Clinton Corners;41.830;-73.762;32
+Clarence;42.977;-78.592;26
+Clarence Center;43.011;-78.638;23
+Clifton Springs;42.962;-77.140;21
+Clyde;43.084;-76.869;20
+Clayton;44.239;-76.086;20
+Clark Mills;43.092;-75.380;19
+Clinton;43.048;-75.379;19
+Clymer;42.021;-79.630;17
+Clintondale;41.695;-74.051;15
+Claverack-Red Mills;42.226;-73.727;9
+Cleveland;43.240;-75.884;7
+#US;North Carolina
+Clinton;34.998;-78.323;88
+Claremont;35.715;-81.146;14
+Clyde;35.533;-82.911;12
+Cleveland;35.733;-80.677;9
+Clarkton;34.487;-78.656;8
+Cliffside;35.238;-81.770;6
+#US;Ohio
+Clayton;39.863;-84.361;131
+Clyde;41.304;-82.975;63
+Port Clinton;41.512;-82.938;60
+Saint Clairsville;40.081;-80.900;52
+Cleves;39.162;-84.749;34
+Clinton;40.927;-81.630;12
+Clarktown;38.851;-82.911;10
+Marble Cliff;39.987;-83.062;6
+Clarksville;39.401;-83.981;5
+#US;Oklahoma
+Clinton;35.516;-98.967;96
+Cleveland;36.310;-96.466;32
+Cleora;36.579;-94.971;15
+Clayton;34.590;-95.353;8
+#US;Oregon
+Clackamas;45.408;-122.570;68
+Clatskanie;46.101;-123.207;18
+#US;Pennsylvania
+Clifton Heights;39.929;-75.296;67
+Clairton;40.292;-79.882;67
+Clarion;41.215;-79.385;61
+Clearfield;41.027;-78.439;60
+Clarks Summit;41.489;-75.709;50
+Saint Clair;40.721;-76.191;30
+Cleona;40.337;-76.476;21
+Claysburg;40.297;-78.450;16
+Clay;40.218;-76.256;16
+Clarks Green;41.499;-75.696;15
+Clymer;40.668;-79.012;13
+Claysville;40.118;-80.410;8
+Clark;41.286;-80.428;6
+Clarence;41.048;-77.940;6
+#US;South Carolina
+Clinton;34.473;-81.881;86
+Clover;35.111;-81.226;57
+Clearwater;33.497;-81.892;44
+Clio;34.580;-79.546;7
+Clifton;34.980;-81.818;5
+#US;South Dakota
+Clear Lake;44.746;-96.683;13
+Clark;44.878;-97.733;10
+#US;Tennessee
+Clinton;36.103;-84.132;100
+South Cleveland;35.106;-84.890;69
+Clifton;35.387;-87.995;27
+East Cleveland;35.161;-84.858;16
+Clarkrange;36.183;-85.017;6
+#US;Texas
+Cloverleaf;29.778;-95.172;229
+Trophy Club;32.998;-97.184;118
+Clute;29.025;-95.399;114
+Cleveland;30.341;-95.085;79
+Clyde;32.406;-99.494;38
+Clifton;31.782;-97.577;34
+Clarksville;33.611;-95.053;32
+Clarendon;34.938;-100.888;19
+Oak Cliff Place;29.927;-95.627;18
+Fort Clark Springs;29.306;-100.422;12
+Claude;35.112;-101.363;12
+Clear Lake Shores;29.547;-95.032;12
+Clint;31.592;-106.224;11
+Clarksville City;32.530;-94.903;9
+Santa Clara;29.512;-98.121;7
+#US;Utah
+Clinton;41.140;-112.050;214
+Santa Clara;37.133;-113.654;68
+Clarkston;41.920;-112.050;7
+#US;Vermont
+Clarendon;43.516;-72.970;25
+#US;Virginia
+Clifton Forge;37.816;-79.824;37
+Cloverdale;37.357;-79.908;31
+Claypool Hill;37.063;-81.752;18
+Clintwood;37.150;-82.456;13
+Clarksville;36.624;-78.557;12
+Cluster Springs;36.621;-78.922;8
+#US;Washington
+Clarkston;46.416;-117.046;73
+Clarkston Heights-Vineland;46.387;-117.083;63
+West Clarkston-Highland;46.403;-117.064;53
+Clearview;47.834;-122.131;33
+Clyde Hill;47.632;-122.218;32
+Cle Elum;47.195;-120.939;19
+Clear Lake;48.464;-122.234;10
+Clinton;47.978;-122.356;9
+#US;West Virginia
+Clendenin;38.489;-81.348;12
+Clearview;40.141;-80.688;6
+Clay;38.460;-81.085;5
+#US;Wisconsin
+Clintonville;44.621;-88.762;45
+Clinton;42.558;-88.865;21
+Cleveland;43.915;-87.747;15
+Clear Lake;45.252;-92.271;10
+Clam Falls;45.689;-92.294;6
+Clayton;45.331;-92.171;6
+#US;Wyoming
+Clearview Acres;41.581;-109.277;8
+#UY;Treinta y Tres Department
+Santa Clara de Olimar;-32.923;-54.944;23
+#ZA;Eastern Cape
+Clarendon Marine;-34.012;25.366;27
+Clarkson;-34.015;24.343;22
+#ZA;Free State
+Clarens;-28.515;28.420;76
+#ZA;Mpumalanga
+Clare A;-24.633;31.300;25
+Clare C;-24.649;31.327;8
+#ZA;Western Cape
+Claremont;-33.981;18.465;145
+Clanwilliam;-32.182;18.892;92
+
+clysma;Suez;EG
+claudiopolis;Cluj-Napoca;RO
+clausemburgo;Cluj-Napoca;RO
+clausenburg;Cluj-Napoca;RO
+cloizanburg;Cluj-Napoca;RO
+cluj;Cluj-Napoca;RO
+clus;Cluj-Napoca;RO
+cleaveland;Cleveland;US

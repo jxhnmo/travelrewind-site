@@ -1,0 +1,348 @@
+#BW;Ngwaketsi
+Tlhareselele;-25.506;25.636;8
+#CZ;Central Bohemia
+Tlustice;49.850;13.886;8
+#CZ;Plzeň Region
+Tlučná;49.724;13.235;34
+#CZ;Zlín
+Tlumačov;49.254;17.496;25
+#ID;Central Java
+Tlogorejo;-6.710;111.017;0
+Tlogocilik;-6.756;111.105;0
+Tlogo;-6.509;111.023;0
+Tlutup;-6.649;111.089;0
+Tlogoharum;-6.670;111.106;0
+Tluwuk;-6.679;111.116;0
+Tluwah;-6.731;111.144;0
+Tlogomojo;-6.742;111.173;0
+Tlogotunggal;-6.757;111.297;0
+Tlogowungu;-6.932;111.278;0
+Tlogowungu;-6.707;111.014;0
+#ID;East Java
+Tlogosari;-7.999;113.935;0
+Tlatah;-7.212;111.701;0
+Tlogowetan;-8.146;113.755;0
+Tlogoagung;-6.778;111.670;0
+Tlogowaru;-6.853;111.924;0
+Tlogosari;-8.281;112.473;0
+Tlogosadang;-6.887;112.443;0
+Tlagah Timur;-6.915;113.213;0
+#IN;Mizoram
+Tlabung;22.912;92.498;46
+#MA;Casablanca-Settat
+Souq at Tlata des Loulad;32.995;-7.120;66
+#MA;Marrakesh-Safi
+Tlet El Hanchane;31.522;-9.436;54
+Tlet Sidi Bouguedra;32.255;-8.981;21
+Tlet Ighoud;31.860;-8.882;20
+#MX;Baja California
+Lomas de Tlatelolco;32.483;-116.802;11
+Ejido Tlaxcala;32.446;-115.113;9
+#MX;Durango
+Tlahualilo de Zaragoza;26.107;-103.443;95
+#MX;Guanajuato
+El Tlacuache;20.331;-101.737;6
+#MX;Guerrero
+Tlapehuala;18.240;-100.539;93
+Tlacotepec;17.789;-99.978;68
+Tlamacazapa;18.497;-99.501;62
+Tlacoachistlahuaca;16.811;-98.300;44
+Tlalchapa;18.409;-100.476;41
+Tlamixtlahuacan;17.503;-99.226;30
+Tlalixtaquilla;17.575;-98.369;22
+Tlaxmalac;18.361;-99.414;22
+Tlatlauquitepec;17.548;-98.826;22
+Tlaxinga (Clatzinga);17.521;-99.193;19
+Tlaltempanapa;17.736;-99.177;15
+Tlacoapa;17.264;-98.749;15
+Tlaxcalixtlahuaca;16.981;-98.778;14
+Tlatzala;17.615;-98.550;14
+Tlacoaxtla;17.555;-99.201;14
+Tlaquiltepec;17.732;-98.547;13
+Tlahuapa;17.375;-98.338;13
+Tlanipatla;17.808;-99.451;13
+Tlalcozotitlán;17.883;-99.130;10
+Tlanicuilulco;17.390;-99.105;9
+Tlacuitlapa;18.327;-99.705;9
+Tlalquetzala;17.706;-98.537;9
+Tlaquilzingo;17.507;-98.627;9
+Tlayolapa;17.136;-99.374;8
+Tlalchichiltipán Nuevo;17.398;-98.999;8
+Tlalquetzalapa;17.499;-98.720;8
+Tlanipatlán;18.159;-99.748;8
+Tlacaquipa;18.226;-99.872;8
+Tlanipatla;17.534;-99.146;7
+Tlalcomulco;17.709;-99.041;6
+Tlamamacan;17.923;-99.526;6
+Tlachimaltepec;17.485;-99.013;6
+Tlahuizapa;17.303;-99.602;6
+Tlalixtlahuacán;17.486;-99.119;6
+Tlapala;18.235;-99.348;6
+Tlacotenco;17.780;-99.930;6
+#MX;Hidalgo
+Tlaxcoapan;20.092;-99.222;142
+San Agustín Tlaxiaca;20.117;-98.885;105
+Tlahuelilpan;20.131;-99.230;85
+Tlanalapa;19.818;-98.603;75
+Tlanchinol;20.989;-98.659;52
+Santiago Tlapacoya;20.102;-98.834;34
+Tlamaco (San Gerónimo Tlamaco);20.035;-99.229;33
+Tlaxcalilla;20.379;-99.812;33
+Tlalminulpa;20.076;-99.222;25
+Chimalpa Tlalayote;19.665;-98.512;24
+Santiago Tlaltepoxco;19.882;-99.261;24
+Santiago Tlautla;19.964;-99.372;23
+San Pedro Tlaquilpan;19.944;-98.753;21
+Tlalchiyahualica;20.972;-98.399;21
+Tlacomulco;20.153;-98.120;19
+San Pedro Tlachichilco;20.161;-98.263;19
+Santiago Tlapanaloya;19.871;-99.351;18
+Tlaxocoyucan;20.229;-98.490;12
+Tlahuelompa (San Francisco Tlahuelompa);20.651;-98.575;10
+Tlacpac;20.149;-98.217;10
+Santiago Tlajomulco;19.986;-98.914;9
+Colonia Nueva Tlaxiaca;20.028;-98.853;9
+Tlacotlapilco;20.375;-99.219;8
+Tlamamala;20.970;-98.542;7
+Tlaltegco (Venta Quemada);20.145;-98.192;7
+Tlaltecatla;20.865;-98.285;7
+Tlaxco;20.706;-98.810;6
+Tlatzintla;20.156;-98.190;6
+Tlatepexe;20.603;-98.785;6
+Tlacuapan;21.045;-98.308;6
+Tlalpan;20.718;-99.361;5
+La Curva Tlaltzintla;21.129;-98.453;5
+Tlahuiltepa;20.924;-98.950;0
+#MX;Jalisco
+Tlacuitapan;21.198;-102.124;14
+Tlalcosahua;22.273;-103.169;7
+#MX;Mexico City
+Santa Ana Tlacotenco;19.176;-98.998;106
+San Lorenzo Tlacoyucan;19.176;-99.032;37
+#MX;Michoacán
+Tlalpujahua de Rayón;19.805;-100.175;35
+Tlazazalca;19.972;-102.056;32
+San Juan Tlalpujahuilla (Tlalpujahuilla);19.790;-100.164;9
+#MX;Morelos
+Tlaltizapán;18.684;-99.120;106
+Tlayacapan;18.956;-98.981;80
+Tlatenchi;18.596;-99.186;56
+Tlacotepec;18.814;-98.751;51
+Tlalnepantla;19.008;-98.998;39
+Tlaltetelco (San Miguel Tlaltetelco);18.952;-98.888;14
+Ignacio Bastida (Santa Catarina Tlayca);18.940;-99.014;12
+Tlalayo;18.504;-98.706;7
+#MX;México
+Tlalmanalco de Velázquez;19.205;-98.802;148
+San Pedro Tlaltizapan;19.199;-99.499;115
+San Bartolomé Tlaltelulco;19.227;-99.631;111
+San Felipe Tlalmimilolpan;19.238;-99.644;95
+Santiaguito Tlalcilalcalli;19.340;-99.729;88
+San Gaspar Tlahuelilpan;19.243;-99.547;85
+San Lorenzo Tlacotepec;19.812;-99.912;76
+San Miguel Tlaixpan;19.508;-98.813;71
+Tlapanaloya;19.934;-99.097;65
+San Bartolo Tlaxihuicalco;19.731;-99.160;64
+Santa Ana Tlachihualpa;19.767;-98.911;58
+La Candelaria Tlapala;19.240;-98.847;55
+San Lorenzo Tlalmimilolpan;19.668;-98.873;54
+San Pedro Tlanixco;19.063;-99.652;53
+San Nicolás Tlazala;19.225;-99.461;46
+San Mateo Tlalchichilpan;19.345;-99.756;45
+Colonia Álvaro Obregón Tlalmimilolpan;19.377;-99.494;38
+Tlachaloya;19.449;-99.662;36
+San Andrés Tlalamac;18.967;-98.808;35
+Barrio Tlatenco;19.739;-99.192;33
+San Lorenzo Tlalmimilolpan;19.220;-98.805;27
+Santa María Tlalmimilolpan;19.392;-99.471;26
+San Bernardo Tlalmimilolpan;19.561;-98.792;25
+San Marcos Tlazalpan;19.806;-99.718;24
+Tlacuitlapa;19.122;-99.417;22
+San Francisco Tlaltica;19.658;-98.775;21
+Tlazala de Fabela;19.557;-99.416;20
+Pueblo Nuevo Tlalmimilolpan;19.392;-99.502;18
+Tlacomulco;19.121;-99.448;18
+Zacamulpa Tlalmimilolpan;19.389;-99.446;18
+San Antonio Tlaltecahuacán;19.158;-98.769;18
+San Bartolito Tlaltelolco;19.191;-99.562;15
+San José Tlacotitlán;18.986;-98.806;15
+Tlaltecahuacán;19.579;-98.881;14
+Colonia Reforma Tlalmimilolpan;19.388;-99.489;14
+San Juan Tlacotompa (Tlacotompa);18.941;-98.791;12
+Tlaltenanguito;19.499;-99.583;12
+Tlaminca;19.136;-99.440;10
+Guadalupe Tlapizalco;18.879;-99.611;10
+Tlahuico;19.671;-98.757;9
+Tlacocuspan;18.619;-100.318;9
+Tlaltenango Arriba;19.473;-99.595;9
+Colonia Ampliación (San Miguel Tláhuac);19.294;-98.963;7
+Barrio Santa Cruz de San Pablo Tlalchichilpa;19.709;-99.982;7
+Tlalpujahuilla;19.654;-99.633;7
+Tlatlaya;18.618;-100.208;6
+Barrio San Francisco Ejido de San Pablo Tlalchichilpa;19.736;-100.010;6
+Tlalmimilolpa;19.681;-98.756;5
+Tlamapa;19.742;-98.757;5
+Tlamapa;19.142;-98.836;5
+#MX;Oaxaca
+Tlacolula de Matamoros;16.955;-96.478;138
+Tlalixtac de Cabrera;17.071;-96.647;89
+Santa María Tlahuitoltepec;17.098;-96.063;35
+San Jerónimo Tlacochahuaya;17.008;-96.582;23
+San Miguel Tlacamama;16.415;-98.063;20
+San Miguel Tlacotepec;17.456;-98.005;16
+Magdalena Tlacotepec;16.504;-95.202;12
+San Juan Bautista Tlacoatzintepec;17.860;-96.586;11
+Santa Ana Tlapacoyan;16.743;-96.837;10
+San Marcos Tlapazola;16.912;-96.524;10
+Santa María Tlalixtac;17.949;-96.737;9
+Tlaltinango;17.240;-96.847;8
+San Juan Bautista Tlachichilco;17.622;-98.343;7
+San Francisco Tlapancingo;17.483;-98.268;7
+San Jacinto Tlacotepec;16.521;-97.386;6
+San Miguel Tlanichico;16.935;-96.783;6
+Santiago Tlatepusco;17.825;-96.510;6
+Asunción Tlacolulita;16.300;-95.727;5
+San Lucas Tlanichico;16.972;-96.808;5
+Santo Domingo Tlatayápam;17.408;-97.347;1
+#MX;Puebla
+San Matias Tlalancaleca;19.325;-98.499;111
+Tlaixpan;18.912;-97.738;105
+San Marcos Tlacoyalco;18.674;-97.604;99
+Tlatlauquitepec;19.848;-97.497;97
+Ciudad de Tlatlauquitepec;19.853;-97.495;90
+Tlacotepec;18.682;-97.656;89
+Santa Rita Tlahuapan;19.332;-98.577;84
+Tlachichuca;19.115;-97.419;76
+San Agustín Tlaxco;19.056;-97.992;62
+Tlaltenango;19.172;-98.341;60
+Tlanepantla;18.863;-97.887;47
+Tlancualpican;18.433;-98.700;40
+San Antonio Tlatenco;19.173;-98.500;31
+Tlacamilco;19.076;-97.916;28
+Tlapanalá;18.696;-98.536;27
+Tlacotepec (San Mateo);20.060;-97.849;26
+Tlacotepec de José Manzo;19.272;-98.485;24
+Tlatempa;19.945;-97.935;22
+San Lorenzo Tlaxipehuala;20.130;-97.974;20
+Tlaxcalantongo;20.314;-97.872;19
+Tlamanca de Hernández;19.956;-97.815;19
+San Antonio Tlacamilco;19.063;-97.930;18
+Tlaltepango;20.145;-97.877;18
+Los Reyes Tlanechicolpan;19.032;-98.353;17
+Tlaxco (Santiago Tlaxco);20.058;-97.962;17
+Tlacuilotepec;20.326;-98.069;17
+Tlacotepec;18.404;-96.851;17
+San Martín Tlamapa;18.977;-98.397;16
+San Francisco Tláloc;19.370;-98.477;14
+Tlaxpanaloya;20.226;-98.120;14
+San Martín Tlapala;18.967;-98.459;14
+Tlaola;20.139;-97.923;14
+Tlixco;18.274;-97.000;13
+Tlayehualancingo;20.033;-97.827;13
+Tlanepantla;19.217;-97.134;13
+Tlaxco;20.423;-98.029;13
+Tlamanca;19.675;-97.696;12
+Tlanalapan;19.251;-97.276;10
+San José Tlacuitlapan;18.708;-97.625;10
+Tlamaya Grande;20.147;-97.803;10
+San Pedro Tlaolantongo;20.231;-97.802;10
+Tlalcruz de Libres;20.304;-98.112;9
+Santa Catarina Tlaltempan;18.615;-98.081;9
+San Miguel Tlaltepexi;17.915;-98.423;9
+Nuevo Centro de Población Tlachichuca;19.282;-97.569;8
+Tlamaya Chico;20.135;-97.829;8
+Tlaltenango;20.117;-97.961;8
+Tlacomulco;18.737;-97.655;8
+Tlatlapanala;20.173;-97.929;8
+San Mateo Tlacoxcalco;18.286;-97.327;8
+La Paz Tlaxcolpan;18.902;-98.222;7
+Tlaquimpa;19.963;-97.881;7
+Tlalmaya;20.158;-97.985;7
+Tlapehuala;20.313;-98.029;7
+Tlapacoya;20.123;-97.851;7
+Tlapetlahuaya;18.755;-98.571;6
+Tlamanca;19.294;-97.113;6
+Tlapacholoya;19.942;-97.788;5
+Tlamoloaxtla;19.288;-97.083;5
+#MX;Querétaro
+Tlacote el Bajo;20.663;-100.507;44
+Tlacote el Alto;20.692;-100.526;5
+#MX;San Luis Potosí
+Tlalnepantla;21.180;-98.846;25
+Tlacuilola;21.238;-98.868;10
+Tlacohuaque;21.336;-98.908;6
+Tlacuapa (Temascal);21.420;-98.945;6
+Tlachiquilillacapa;21.173;-98.840;5
+#MX;Tlaxcala
+Tlaxco;19.614;-98.120;148
+Santa Cruz Tlaxcala;19.355;-98.151;48
+San Pedro Tlacotepec;19.396;-98.046;35
+Guadalupe Tlachco;19.329;-98.110;34
+Tlatempan;19.332;-98.203;28
+San Simón Tlatlahuquitepec;19.398;-98.224;28
+San Lucas Tlacochcalco;19.343;-98.146;23
+San Francisco Tlacuilohcan;19.402;-98.193;20
+Santiago Tlacochcalco;19.269;-98.223;11
+San Miguel Tlamahuco;19.324;-98.240;10
+Santiago Tlalpan;19.477;-98.309;7
+#MX;Veracruz
+Tlacotalpan;18.613;-95.659;76
+Tlaltetela;19.314;-96.901;45
+Tlacojalpan;18.231;-95.947;40
+Tlilapan;18.806;-97.099;35
+Tlalixcoyan;18.802;-96.061;33
+Tlapacoyan;18.457;-95.401;26
+Tlacotepec de Mejía;19.189;-96.838;24
+Tlacolula;21.091;-97.960;23
+San Miguel Tlalpoalán;19.740;-97.227;22
+Tlamatoca;19.093;-96.937;15
+Tlacolulan;19.667;-97.002;15
+Tlalconteno;19.448;-97.247;14
+Tlachichilco;20.621;-98.199;14
+Tlapala;19.262;-96.918;13
+Tlacuilolapan;17.978;-94.263;12
+Tlatilpa;18.734;-97.144;11
+Tlatzala;18.729;-97.141;11
+San Pedro Tlapacoyan;20.058;-97.098;10
+San Miguel Tlapéxcatl;19.304;-96.992;10
+Tlalnelhuayocan;19.567;-96.975;10
+Tlaltengo;19.082;-97.004;9
+Tlaquilpa;18.610;-97.119;8
+Tlahuanapa;20.413;-97.363;7
+Tlalca;18.622;-97.045;6
+Tlecuaxco;18.758;-96.993;6
+Tlalchy;19.382;-97.079;6
+Tlalpan;18.744;-97.160;6
+Tlilcalco;18.639;-97.141;5
+Tlatlazoquico;20.821;-98.356;5
+Tlalixtlahuac;18.543;-97.086;5
+#MX;Zacatecas
+Tlachichila;21.557;-102.786;15
+Tlacotes;22.574;-102.334;6
+#PL;Kujawsko-Pomorskie
+Tłuchowo;52.747;19.466;12
+#PL;Mazovia
+Tłuszcz;52.431;21.436;75
+#RU;Adygeya Republic
+Tlyustenkhabl’;44.982;39.098;50
+#RU;Dagestan
+Tlokh;42.672;46.468;27
+Tlyarata;42.106;46.354;19
+#SK;Nitra Region
+Tlmače;48.289;18.532;35
+#UA;Ivano-Frankivsk
+Tlumach;48.865;25.004;89
+
+tlilegon;Cilegon;ID
+tl abyb;Tel Aviv;IL
+tl avyv;Tel Aviv;IL
+tl awyw;Tel Aviv;IL
+tlawyw;Tel Aviv;IL
+tlalpam;Tlalpan;MX
+tlanepantla de baz;Tlalnepantla;MX
+tlal ni ph n tla;Tlalnepantla;MX
+tlakhuak;Tláhuac;MX
+tlakepake;Tlaquepaque;MX
+tlakwpakw;Tlaquepaque;MX
+tlahtoantepec;Monterrey;MX
+tlsa;Tulsa;US

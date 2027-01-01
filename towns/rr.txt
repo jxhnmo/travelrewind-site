@@ -1,0 +1,11 @@
+#AL;Berat County
+Rreth Tapi;40.800;19.876;8
+#AL;Elbasan County
+Rrasa e Sipërme;40.968;19.821;0
+#AL;Lezhë County
+Rrëshen;41.767;19.876;68
+#AL;Shkodër County
+Rrapë;42.044;19.971;0
+#AL;Tirana
+Rrogozhinë;41.076;19.665;70
+

@@ -1,0 +1,19 @@
+#AU;Victoria
+Hmas Cerberus;-38.365;145.200;13
+#IN;Haryana
+HMT Pinjore;30.785;76.909;39
+#MM;Sagaing Region
+Hman Pin;26.022;95.756;26
+#MM;Yangon
+Hmaw Daw;16.485;95.893;22
+Sar Taing Hmut;16.537;96.250;12
+Pyar Hmut;16.490;96.158;8
+Hmawbi;17.103;96.036;0
+
+hmyltwn;Hamilton;CA
+hmbwrg;Hamburg;DE
+hmdan;Hamadān;IR
+hmhwng;Hamhŭng;KP
+hmah;Ḩamāh;SY
+hmat;Ḩamāh;SY
+hmeljnicki;Khmelnytskyi;UA

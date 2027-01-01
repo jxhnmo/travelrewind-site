@@ -1,0 +1,19 @@
+#ID;East Nusa Tenggara
+Sbo’o;-9.839;124.655;0
+#IT;Tuscany
+San Cipriano-S.Barbara-Centinale;43.569;11.485;20
+#KH;Phnom Penh
+Veal Sbov;11.535;104.976;145
+#RO;Arges
+Sboghițești;45.331;24.808;5
+#TN;Kairouan
+Sbikha;35.933;10.021;80
+#TN;Kasserine Governorate
+Sbiba;35.543;9.074;65
+
+sbcampo;São Bernardo do Campo;BR
+sbylyh;Sevilla;ES
+sbzwar;Sabzevar;IR
+sbya;Şabyā;SA
+sbstwpwl;Sevastopol;UA
+sbwkyn;Spokane;US

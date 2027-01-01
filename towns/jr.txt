@@ -1,0 +1,25 @@
+#AM;Ararat
+Jrashen;40.053;44.513;17
+Jrahovit;40.047;44.475;11
+#AM;Armavir
+Jrarat;40.072;44.271;31
+Jrarbi;40.087;44.240;17
+Jrashen;40.086;44.019;9
+#AM;Kotayk
+Jrvezh;40.189;44.624;70
+Jrarat;40.545;44.758;6
+#AM;Lori
+Jrashen;40.790;44.187;37
+#AM;Shirak
+Jrarat;40.738;44.028;10
+Jrapi;40.555;43.679;8
+#EH;
+Jraifia;24.912;-14.821;14
+#ID;East Java
+Jrebeng;-7.005;112.466;0
+#TN;Kairouan
+Ailet Jridani;35.101;10.034;17
+
+jranada;Granada;ES
+jrynada;Granada;ES
+jrzy syty;Jersey City;US

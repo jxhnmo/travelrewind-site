@@ -1,0 +1,11 @@
+
+
+txengdu;Chengdu;CN
+txerepovets;Cherepovets;RU
+txeboksari;Cheboksary;RU
+txeboksary;Cheboksary;RU
+txeliabinsk;Chelyabinsk;RU
+txernivtsi;Chernivtsi;UA
+txernihiv;Chernihiv;UA
+txerkassi;Cherkasy;UA
+txerkasy;Cherkasy;UA

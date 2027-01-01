@@ -1,0 +1,203 @@
+#AF;Paktika
+Ōmnah;32.900;68.796;0
+#AO;Cunene
+Ombala yo Mungu;-17.083;15.127;0
+#AU;Australian Capital Territory
+O'Malley;-35.353;149.113;10
+#AU;Queensland
+Mount Ommaney;-27.546;152.932;24
+#BA;Federation of B&H
+Omanjska;44.698;17.958;0
+#BA;Srpska
+Omarska;44.892;16.898;65
+#BE;Wallonia
+Ombret;50.542;5.334;9
+Omal;50.656;5.200;6
+#BG;Targovishte
+Omurtag;43.100;26.417;91
+#CA;Ontario
+Omemee;44.299;-78.560;13
+#CM;Centre
+Ombésa;4.600;11.250;18
+#CZ;South Moravian
+Omice;49.170;16.452;7
+#FR;Corsica
+Omessa;42.370;9.199;6
+#FR;Hauts-de-France
+Saint-Omer-en-Chaussée;49.531;2.003;12
+Omissy;49.878;3.312;11
+Saint-Omer-Capelle;50.939;2.102;9
+#FR;Normandy
+Omonville-la-Rogue;49.704;-1.844;5
+#GA;Ogooué-Maritime
+Omboué;-1.575;9.262;24
+#GB;England
+Ombersley;52.271;-2.229;6
+#GR;Central Greece
+Omvriakí;39.101;22.271;12
+#HR;Primorje-Gorski Kotar
+Omišalj;45.211;14.555;19
+#HR;Split-Dalmatia
+Omiš;43.445;16.689;60
+#ID;East Java
+Ombul;-7.151;113.498;0
+Ombul Barat;-6.988;112.835;0
+#ID;East Nusa Tenggara
+Ombakamia;-9.522;119.304;0
+Ombarade;-9.563;119.302;0
+#ID;West Nusa Tenggara
+Ompuboi;-8.628;118.710;0
+#IE;Leinster
+Omeath;54.088;-6.258;8
+#IL;Southern District
+‘Omer;31.265;34.848;75
+#IN;Madhya Pradesh
+Omkareshwar;22.242;76.150;101
+#IR;Ardabil Province
+Omīdcheh;38.287;48.141;17
+#IR;Hamadan Province
+‘Ommān;35.334;49.110;23
+Ommatlar;35.437;48.967;21
+#IT;Campania
+Omignano Scalo;40.250;15.133;5
+Omignano;40.249;15.084;4
+#IT;Lombardy
+Ome;45.627;10.121;28
+#IT;Piedmont
+Omegna;45.880;8.407;149
+#JP;Aomori
+Ōma;41.527;140.911;52
+#JP;Hokkaido
+Ōmu;44.578;142.961;46
+#JP;Nagano
+Omi;36.450;138.050;27
+#JP;Saga
+Ōmachi;33.219;130.120;63
+#JP;Tochigi
+Ōmiya;36.733;139.867;104
+#JP;Tokyo
+Ōmorinaka;35.567;139.733;106
+#KY;
+Omega Gardens;19.292;-81.327;86
+#KZ;West Kazakhstan
+Zhana-Omir;51.060;51.567;30
+#MU;Savanne
+Bel Ombre;-20.502;57.406;24
+#MX;Chiapas
+Omoha;14.838;-92.227;11
+#MX;Guerrero
+Omitlán;17.117;-99.507;5
+#MX;Hidalgo
+Omitlán de Juárez;20.169;-98.649;10
+#MX;Puebla
+Ometepec;18.854;-97.853;37
+#MX;Veracruz
+Omealca;18.747;-96.785;38
+#NA;Erongo Region
+Omaruru;-21.424;15.946;115
+#NA;Ohangwena Region
+Omungwelume;-17.507;15.634;9
+#NA;Omaheke Region
+Omitara;-22.290;18.008;8
+Omawewozonyanda;-21.601;19.418;7
+#NA;Oshikoto Region
+Omuthiya;-18.365;16.581;50
+#NG;Abia State
+Omoba;5.243;7.406;0
+#NG;Ekiti State
+Omuo-Ekiti;7.758;5.722;63
+#NG;Kwara State
+Omu-Aran;8.134;5.100;145
+#NG;Rivers State
+Omoku;5.344;6.657;116
+#NL;Groningen
+Ommelanderwijk;53.089;6.906;11
+#NL;North Brabant
+Ommel;51.424;5.749;6
+#NL;North Holland
+Langestraat en omgeving;52.378;4.890;19
+Leliegracht en omgeving;52.375;4.887;18
+Rembrantplein en omgeving;52.366;4.896;9
+Nieuwe Kerk en omgeving;52.375;4.894;8
+Oude Kerk en omgeving;52.373;4.896;8
+BG-terrein en omgeving;52.369;4.895;7
+#NL;Overijssel
+Ommen;52.521;6.421;118
+#NL;South Holland
+Ommoord;51.960;4.545;252
+#NZ;Bay of Plenty
+Omokoroa;-37.648;176.035;60
+#PA;Ngöbe-Buglé Comarca
+Oma;8.346;-81.798;5
+#PE;Amazonas
+Omia;-6.468;-77.396;6
+#PE;Cuzco Department
+Omacha;-14.071;-71.740;4
+#PE;Lima region
+Omas;-12.517;-76.283;2
+#PE;Loreto
+San Joaquín de Omaguas;-4.271;-73.412;6
+#PE;Moquegua Department
+Omate;-16.683;-70.983;0
+#RU;Magadan Oblast
+Ust’-Omchug;61.137;149.633;45
+Omsukchan;62.515;155.794;42
+#RU;Omsk Oblast
+Nizhnyaya Omka;55.434;74.940;52
+#RU;Tyumen Oblast
+Omutinskoye;56.468;67.642;96
+#SC;Bel Ombre
+Bel Ombre;-4.617;55.417;42
+#SK;Trenčín Region
+Omšenie;48.901;18.226;19
+#TH;Chiang Mai
+Om Koi;17.801;98.359;19
+#TR;Aydın
+Ömerbeyli;37.883;27.662;6
+#TR;Balıkesir
+Ömerli;40.312;28.048;51
+Ömerköy;39.831;28.067;0
+#TR;Mardin
+Ömerli;37.399;40.954;72
+#UA;Kirovohrad
+Omelnyk;48.859;33.338;8
+#UA;Poltava
+Omelnyk;49.208;33.547;18
+#US;Georgia
+Omega;31.341;-83.594;12
+#US;Hawaii
+Omao-Kukuiula;21.901;-159.486;35
+‘Ōma‘o;21.926;-159.488;13
+#US;Texas
+Omaha;33.181;-94.744;10
+#US;Washington
+Omak;48.411;-119.528;49
+North Omak;48.445;-119.444;7
+#US;West Virginia
+Omar;37.756;-82.000;6
+#US;Wisconsin
+Omro;44.039;-88.744;36
+#UY;Colonia
+Ombúes de Lavalle;-33.938;-57.810;34
+
+omperchaouzen;Oberhausen;DE
+omboi;Kom Ombo;EG
+ombos;Kom Ombo;EG
+om sku;Omsk;RU
+omby;Omsk;RU
+omium;Omsk;RU
+oms k;Omsk;RU
+omsc;Omsk;RU
+omszk;Omsk;RU
+omva;Omsk;RU
+omasaka;Omsk;RU
+omaska;Omsk;RU
+omseukeu;Omsk;RU
+omusuku;Omsk;RU
+omdoerman;Omdurman;SD
+omdourman;Omdurman;SD
+omduleuman;Omdurman;SD
+omudouruman;Omdurman;SD
+omee town;Fort Wayne;US
+omacha;Omaha;US
+omakha;Omaha;US

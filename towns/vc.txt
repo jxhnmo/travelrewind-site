@@ -1,0 +1,6 @@
+#CZ;Pardubice Region
+Včelákov;49.818;15.884;6
+#CZ;South Bohemian Region
+Nová Včelnice;49.239;15.073;24
+Včelná;48.924;14.454;22
+

@@ -1,0 +1,220 @@
+#AU;New South Wales
+Upper Orara;-30.283;153.000;8
+Upper Lansdowne;-31.711;152.466;6
+#AU;Queensland
+Upper Coomera;-27.877;153.286;250
+Upper Mount Gravatt;-27.561;153.085;91
+Upper Caboolture;-27.117;152.883;42
+Upper Kedron;-27.419;152.918;41
+Upper Brookfield;-27.467;152.867;8
+#AU;South Australia
+Upper Sturt;-35.017;138.683;9
+#AU;Tasmania
+Upper Burnie;-41.071;145.900;18
+#AU;Victoria
+Upwey;-37.900;145.333;65
+Beaconsfield Upper;-37.994;145.414;28
+Pakenham Upper;-38.017;145.517;11
+#AU;Western Australia
+Upper Swan;-31.770;116.027;6
+#BQ;Saba
+Upper Hell's Gate;17.643;-63.226;28
+#BR;Rio Grande do Norte
+Upanema;-5.642;-37.258;136
+#BS;North Eleuthera
+Upper Bogue;25.450;-76.667;2
+#CA;Alberta
+Upper Mount Royal;51.031;-114.085;27
+North Haven Upper;51.103;-114.083;6
+#CA;British Columbia
+Uptown;49.212;-122.919;93
+Upper Lynn;49.350;-123.025;34
+Upper West Lynn;49.330;-123.036;14
+Upper Delbrook;49.353;-123.077;12
+Upper Lonsdale;49.338;-123.072;6
+#CA;New Brunswick
+Uptown Saint John;45.273;-66.059;82
+Uptown Fredericton;45.943;-66.670;41
+Upper Miramichi;46.466;-66.411;22
+#CA;Newfoundland and Labrador
+Upper Gullies;47.484;-53.045;35
+Upper Island Cove;47.650;-53.215;11
+#CA;Nova Scotia
+Upper Hammonds Plains;44.754;-63.842;18
+Upper Sackville;44.819;-63.760;10
+#CA;Saskatchewan
+Uplands;50.493;-104.606;53
+#CA;Yukon
+Upper Liard;60.050;-128.906;6
+#CO;Meta Department
+Barranca de Upía;4.570;-72.967;12
+#CR;Alajuela Province
+Upala;10.899;-85.014;42
+#CZ;Hradec Králové Region
+Úpice;50.512;16.016;54
+Svoboda nad Úpou;50.626;15.816;20
+#DE;Lower Saxony
+Upgant-Schott;53.514;7.265;38
+#DE;Mecklenburg-Vorpommern
+Upahl;53.820;11.216;8
+#DE;Rheinland-Pfalz
+Uppershausen;50.033;6.317;1
+#DE;Schleswig-Holstein
+Uphusum;54.850;8.850;4
+#FR;Auvergne-Rhône-Alpes
+Upie;44.803;4.977;12
+#GB;England
+Upper Norwood;51.415;-0.093;161
+Bolton upon Dearne;53.517;-1.317;132
+Berwick-Upon-Tweed;55.769;-2.005;120
+Uppermill;53.549;-2.005;112
+Barton upon Humber;53.689;-0.444;111
+Kingston upon Thames;51.413;-0.297;100
+Upminster;51.556;0.256;100
+Upton Lea;51.518;-0.577;80
+Upton;53.615;-1.287;59
+Barrow upon Soar;52.752;-1.146;52
+Uppingham;52.588;-0.723;47
+Upwell;52.602;0.222;43
+Upper Poppleton;53.979;-1.152;35
+Upper Langwith;53.229;-1.207;30
+Barrow upon Humber;53.675;-0.381;28
+Burton upon Stather;53.649;-0.685;24
+Upton upon Severn;52.063;-2.218;19
+Upper Basildon;51.482;-1.141;14
+Upchurch;51.376;0.648;13
+Upper Cumberworth;53.575;-1.693;11
+Linton upon Ouse;54.046;-1.249;10
+Hawkesbury Upton;51.580;-2.319;10
+Upper Hartfield;51.093;0.091;10
+Upper Heyford;51.936;-1.255;10
+Walton upon Trent;52.759;-1.675;9
+Weston upon Trent;52.848;-1.401;8
+Upton;52.658;1.545;7
+Clifton upon Teme;52.252;-2.422;7
+Upper Denby;53.561;-1.658;7
+Upham;50.983;-1.235;7
+Upstreet;51.325;1.194;6
+Upper Gravenhurst;52.011;-0.379;6
+Sutton upon Derwent;53.913;-0.925;6
+Upton Scudamore;51.230;-2.193;3
+Upton;52.591;-0.369;0
+Stoke upon Tern;52.850;-2.533;0
+Upper Stoke;51.447;0.618;0
+Eyton upon the Weald Moors;52.733;-2.517;0
+#GB;Scotland
+Uplawmoor;55.765;-4.496;6
+#GB;Wales
+Henfynyw Upper;52.224;-4.272;5
+#GD;Saint Patrick Parish
+Upper La Taste;12.193;-61.618;13
+#GE;Shida Kartli
+Uplistsikhe;41.966;44.171;7
+#GI;
+Upper Town;36.136;-5.351;25
+#GL;Avannaata
+Upernavik;72.784;-56.149;11
+#HK;Wong Tai Sin District
+Upper Wong Tai Sin Estate;22.343;114.192;122
+#IN;Andhra Pradesh
+Upper Sileru Project Site Camp;18.058;82.033;46
+#IN;Assam
+Upar Hali;26.103;91.509;71
+#IN;Karnataka
+Uppinangadi;12.836;75.246;78
+#IN;Kerala
+Uppala;12.684;74.901;115
+#IN;Tamil Nadu
+Uppidamangalam;10.903;78.158;113
+Uppiliyapuram;11.264;78.514;77
+Uppalavādi;11.765;79.776;73
+#KY;
+Upper Land;19.363;-81.387;52
+#MM;Yangon
+Shan Te Gyi Upper;17.037;96.303;36
+Bar Lar Upper;16.989;96.180;32
+Kha Naung Upper;16.697;96.173;8
+#MY;Penang
+Kampung Pondok Upih;5.337;100.232;77
+#NG;Akwa Ibom State
+Upenekang;4.571;7.980;0
+#NZ;Canterbury
+Upper Riccarton;-43.528;172.570;80
+#PE;Ayacucho
+Upahuacho;-14.907;-73.398;2
+#PE;Lima region
+Upaca;-10.671;-77.736;5
+#PH;Autonomous Region in Muslim Mindanao
+Upi;7.026;124.167;94
+#PH;Cagayan Valley
+Upi;17.083;121.835;56
+#PH;Central Luzon
+Upig;15.026;120.992;23
+#PH;Soccsksargen
+Upper San Mateo;7.173;124.582;38
+Upper Klinan;6.227;125.121;38
+#PK;Khyber Pakhtunkhwa
+Kakad Wari Dir Upper;34.998;72.073;30
+#RU;Krasnodar Krai
+Upornaya;44.391;41.020;34
+#RU;Magadan Oblast
+Uptar;59.900;150.873;21
+#RU;Tyumen Oblast
+Uporovo;56.312;66.270;53
+#SE;Uppsala
+Gamla Uppsala;59.898;17.634;180
+#SE;Västra Götaland
+Upphärad;58.158;12.305;6
+#SX;
+Upper Prince’s Quarter;18.033;-63.031;40
+#US;California
+Upper Lake;39.165;-122.911;11
+#US;Colorado
+Upper Bear Creek;39.624;-105.418;11
+#US;Florida
+Upper Grand Lagoon;30.163;-85.741;140
+#US;Hawaii
+Upper Kalihi Valley;21.355;-157.856;47
+Upper Manoa;21.323;-157.806;33
+Upper Palolo;21.312;-157.787;31
+Upper Pauoa;21.317;-157.839;26
+#US;Illinois
+Uptown;41.966;-87.653;551
+#US;Indiana
+Upland;40.476;-85.494;38
+#US;Kentucky
+Upton;37.465;-85.893;7
+#US;Maryland
+Upton;39.301;-76.632;48
+Upper Fells Point;39.288;-76.589;40
+Uplands;39.290;-76.693;13
+Upper Marlboro;38.816;-76.750;7
+#US;Massachusetts
+Newton Upper Falls;42.314;-71.219;76
+Milton Upper Mills;42.261;-71.095;67
+Uphams Corner;42.317;-71.061;45
+Upton;42.175;-71.602;30
+#US;New Jersey
+Upper Montclair;40.846;-74.201;116
+Upper Saddle River;41.058;-74.098;84
+Upper Pohatcong;40.677;-75.156;18
+#US;New Mexico
+Upper Fruitland;36.716;-108.314;17
+#US;New York
+Upper West Side;40.787;-73.975;2270
+Upper Nyack;41.107;-73.920;22
+Upper Brookville;40.839;-73.565;18
+#US;Ohio
+Upper Sandusky;40.827;-83.281;65
+#US;Pennsylvania
+Upper Roxborough;40.060;-75.239;107
+Upland;39.853;-75.383;33
+Upland;39.886;-75.774;29
+Upper Exeter;41.407;-75.838;7
+#US;Wyoming
+Upton;44.100;-104.628;11
+#YE;Shabwah
+AL-khashā upper;14.340;46.714;11
+
+upper campbellton;Fayetteville;US
+upper toledo;Toledo;US

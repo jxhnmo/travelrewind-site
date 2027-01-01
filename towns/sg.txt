@@ -1,0 +1,5 @@
+#IT;Friuli Venezia Giulia
+Sgonico;45.736;13.747;2
+#IT;Lazio
+Sgurgola;41.669;13.150;15
+

@@ -1,0 +1,252 @@
+#AL;Gjirokastër County
+Odrie;40.133;20.167;0
+#AM;Lori
+Odzun;41.053;44.613;42
+#BA;Federation of B&H
+Odžak;45.025;18.321;116
+#BE;Wallonia
+Odeur;50.706;5.416;10
+#CI;Lagunes District
+Odogui;5.627;-4.203;22
+Odogué;5.649;-4.259;14
+#CI;Savanes District
+Odia;9.374;-6.169;56
+#CI;Vallée du Bandama District
+Odiahé;7.470;-5.376;8
+#CZ;Central Bohemia
+Odolena Voda;50.233;14.411;66
+#CZ;Moravian-Silesian Region
+Odry;49.663;17.831;74
+Suchdol nad Odrou;49.657;17.927;29
+Jeseník nad Odrou;49.612;17.905;19
+Bernartice nad Odrou;49.610;17.948;8
+Jakubčovice nad Odrou;49.695;17.788;7
+#DE;Bavaria
+Odelzhausen;48.309;11.199;43
+Holzheim bei Oder;49.267;12.167;10
+#DE;Brandenburg
+Oderberg;52.866;14.045;25
+#DE;Hesse
+Höchst im Odenwald;49.800;8.999;102
+#DE;Lower Saxony
+Odisheim;53.696;8.943;6
+#DE;Rheinland-Pfalz
+Gau-Odernheim;49.785;8.194;37
+Odernheim;49.765;7.704;18
+Odenbach;49.683;7.650;9
+#DE;Schleswig-Holstein
+Odderade;54.139;9.194;3
+#DK;Central Jutland
+Odder;55.973;10.153;125
+#ES;Aragon
+Odón;40.884;-1.568;3
+#ES;Catalonia
+Òdena;41.600;1.650;29
+#FR;Auvergne-Rhône-Alpes
+Odenas;46.088;4.647;7
+#FR;Grand Est
+Oderen;47.910;6.975;14
+#FR;Hauts-de-France
+Odomez;50.453;3.523;9
+#FR;Normandy
+Bretteville-sur-Odon;49.166;-0.417;43
+Aunay-sur-Odon;49.020;-0.632;30
+Tourville-sur-Odon;49.142;-0.501;11
+Grainville-sur-Odon;49.139;-0.530;10
+Baron-sur-Odon;49.132;-0.478;7
+Épinay-sur-Odon;49.076;-0.621;6
+#FR;Occitanie
+Odos;43.196;0.057;35
+Font-Romeu-Odeillo-Via;42.506;2.040;19
+Odars;43.523;1.589;7
+#GB;England
+Odiham;51.254;-0.939;32
+Odcombe;50.934;-2.702;8
+Odell;52.209;-0.589;0
+#GH;Eastern
+Odumase Krobo;6.533;-0.817;0
+#HR;Sisak-Moslavina
+Odra Sisačka;45.501;16.341;7
+#HR;Zagreb
+Odra;45.730;15.992;26
+Odranski Obrež;45.717;15.933;15
+#IN;Odisha
+Odagaon;20.016;84.987;54
+#IN;Tamil Nadu
+Oddanchathiram;10.480;77.750;301
+Odaipatti;9.832;77.443;139
+Odaiyakulam;10.568;76.910;134
+Odugattūr;12.768;78.883;90
+#IN;West Bengal
+Odlābāri;26.836;88.629;123
+#IT;Lombardy
+Odolo;45.645;10.383;20
+#IT;Piedmont
+Odalengo Piccolo;45.072;8.206;3
+Odalengo Grande;45.109;8.167;0
+#JP;Mie
+Ōdai;34.396;136.407;88
+#JP;Shimane
+Oda;35.201;132.500;0
+#KH;Kampong Speu Province
+Odongk;11.683;104.699;0
+#KH;Kampong Thom
+Ŏdŏngk;11.823;104.744;80
+#NG;Akwa Ibom State
+Odot;4.831;8.038;0
+Odoro Ikpe;5.358;7.752;0
+#NG;Cross River State
+Odukpani;5.134;8.338;0
+#NG;Ekiti State
+Ode-Ekiti;7.648;5.549;0
+#NG;Kogi State
+Odo-Ere;8.251;5.551;0
+#NG;Ogun State
+Odogbolu;6.840;3.763;0
+Odeda;7.231;3.525;0
+#NG;Ondo State
+Ode-Irele;6.494;4.870;0
+#NL;Drenthe
+Odoorn;52.849;6.851;18
+#NL;Limburg
+Sint Odiliënberg;51.143;6.000;28
+#NL;North Brabant
+Odiliapeel;51.643;5.706;14
+#NL;Utrecht
+Odijk;52.053;5.236;55
+#NO;Vestland
+Odda;60.069;6.546;49
+#PH;Bicol Region
+Odicon;13.530;123.059;24
+#PH;Mimaropa
+Odiongan;12.402;121.992;61
+Odiong;12.593;121.503;33
+Odala;13.478;120.822;30
+#PH;Northern Mindanao
+Odiongan;8.846;125.166;42
+#PH;Western Visayas
+Odiong;10.286;123.053;47
+Odiong;11.536;122.467;29
+#PL;Greater Poland
+Odolanów;51.574;17.674;50
+#PL;Lesser Poland
+Odrowąż;49.497;19.853;9
+Odporyszów;50.152;20.912;9
+#PL;Lower Silesia
+Pracze Odrzańskie-Janówek;51.188;16.908;12
+#PL;Lubusz
+Kostrzyn nad Odrą;52.587;14.650;178
+Krosno Odrzańskie;52.055;15.099;122
+Bytom Odrzański;51.731;15.824;44
+#PL;Mazovia
+Odrzywół;51.520;20.556;20
+#PL;Subcarpathia
+Odrzykoń;49.741;21.741;30
+Odrzechowa;49.545;21.976;14
+#PT;Beja
+Odemira;37.598;-8.640;58
+#PT;Faro
+Odeceixe;37.433;-8.771;10
+#RO;Bacău County
+Odobești;46.676;27.150;5
+#RO;Bistrița-Năsăud County
+Şieu-Odorhei;47.152;24.292;25
+#RO;Bucharest
+Odăi;44.393;26.035;50
+#RO;Buzău County
+Odăile;45.383;26.550;11
+Alexandru Odobescu;45.516;26.913;6
+#RO;Călărași County
+Alexandru Odobescu;44.267;27.083;31
+#RO;Dâmbovița County
+Odobeşti;44.617;25.567;52
+Odaia Turcului;44.698;25.451;13
+#RO;Galați County
+Odaia Manolache;45.549;27.991;15
+#RO;Maramureş
+Odești;47.516;23.096;6
+#RO;Mureș County
+Odrihei;46.405;24.568;5
+#RO;Prahova
+Odăile;44.824;26.059;6
+#RO;Satu Mare County
+Odoreu;47.800;23.000;48
+#RO;Sălaj County
+Someş-Odorhei;47.317;23.267;30
+#RO;Vaslui County
+Odaia Bursucani;46.153;27.711;6
+#RO;Vrancea
+Odobeşti;45.760;27.063;80
+#RS;Vojvodina
+Odžaci;45.507;19.261;0
+#RU;Komi
+Nizhniy Odes;63.645;54.856;112
+#RU;Omsk Oblast
+Odesskoye;54.215;72.965;60
+#RU;Tula Oblast
+Odoyev;53.936;36.688;64
+#SE;Jönköping
+Odensjö;57.717;14.167;26
+#SE;Skåne
+Ödåkra;56.104;12.748;52
+#SE;Västra Götaland
+Ödsmål;58.100;11.850;14
+Ödeborg;58.545;11.975;6
+Ödsmål;58.717;11.483;6
+#SE;Örebro
+Odensbacken;59.167;15.533;14
+#SE;Östergötland
+Ödeshög;58.229;14.653;26
+#SI;Municipality of Odranci
+Odranci;46.586;16.280;16
+#SK;Košice Region
+Odorín;48.934;20.635;9
+#SN;Matam
+Odobéré;15.561;-13.099;60
+#TR;Antalya
+Odabaşı;37.026;30.681;11
+#TR;Eskişehir
+Odunpazarı;39.768;30.535;0
+#TR;Mardin
+Odabaşı;37.105;41.463;8
+#UA;Kherson
+Odradokamyanka;46.786;33.302;23
+Odradivka;46.378;34.446;13
+#UA;Mykolaiv
+Nova Odesa;47.313;31.770;135
+#US;Alabama
+Odenville;33.677;-86.397;37
+#US;Florida
+Odessa;28.194;-82.592;73
+#US;Georgia
+Odum;31.666;-82.028;5
+#US;Illinois
+Odin;38.617;-89.052;10
+Odell;41.004;-88.525;10
+#US;Indiana
+Odon;38.843;-86.991;14
+#US;Iowa
+Odebolt;42.312;-95.251;10
+#US;Maryland
+O'Donnell Heights;39.276;-76.542;10
+#US;Michigan
+Lake Odessa;42.785;-85.138;20
+#US;Missouri
+Odessa;38.999;-93.954;52
+#US;New York
+Odessa;42.337;-76.789;6
+#US;Oregon
+Odell;45.627;-121.543;23
+#US;Texas
+Odem;27.951;-97.582;25
+O'Donnell;32.964;-101.833;8
+#US;Washington
+Odessa;47.333;-118.691;9
+#ZW;Manicaland
+Odzi;-18.962;32.406;34
+
+odessos;Varna;BG
+odessus;Varna;BG
+odsibiren osh;Novosibirsk;RU
+odess;Odesa;UA
+odissos;Odesa;UA

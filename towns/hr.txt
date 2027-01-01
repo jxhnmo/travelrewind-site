@@ -1,0 +1,232 @@
+#BA;Srpska
+Hreša;43.878;18.497;0
+#CZ;Carlsbad Region
+Hroznětín;50.309;12.872;22
+Hranice;50.305;12.176;21
+Hradiště;50.255;13.198;6
+#CZ;Central Bohemia
+Mnichovo Hradiště;50.527;14.971;91
+Hřebeč;50.136;14.164;22
+Hradištko;49.868;14.409;13
+Malá Hraštice;49.807;14.280;7
+Klášter Hradiště nad Jizerou;50.523;14.945;7
+Hradešín;50.039;14.757;6
+Hředle;50.188;13.749;6
+Hrdlořezy;50.451;14.875;5
+Hrubý Jeseník;50.251;15.094;5
+#CZ;Hradec Králové Region
+Hronov;50.480;16.182;65
+Nový Hrádek;50.357;16.244;7
+Choustníkovo Hradiště;50.426;15.879;6
+#CZ;Liberec Region
+Hrádek nad Nisou;50.853;14.845;80
+Hrubá Skála;50.546;15.209;5
+#CZ;Moravian-Silesian Region
+Hradec nad Moravicí;49.870;17.878;54
+Hrádek;49.617;18.737;19
+Hrabyně;49.882;18.055;12
+#CZ;Olomouc Region
+Hrubčice;49.450;17.193;9
+Hrabišín;49.914;17.036;8
+Nová Hradečná;49.835;17.077;8
+Hrabová;49.845;16.954;5
+#CZ;Pardubice Region
+Staré Hradiště;50.065;15.779;21
+Hrochův Týnec;49.959;15.911;19
+Hradec nad Svitavou;49.711;16.481;16
+#CZ;Plzeň Region
+Hrádek;49.713;13.653;27
+Hromnice;49.849;13.441;13
+Hrádek;49.261;13.498;13
+#CZ;South Bohemian Region
+Nové Hrady;48.790;14.778;26
+Hrdějovice;49.019;14.479;16
+#CZ;South Moravian
+Hrušovany u Brna;49.039;16.594;35
+Hrušovany nad Jevišovkou;48.830;16.403;33
+Hrušky;48.793;16.974;17
+Hroznová Lhota;48.908;17.417;12
+Hrabětice;48.798;16.393;9
+Hrádek;48.773;16.268;9
+Hrušky;49.129;16.833;7
+Hrubá Vrbka;48.872;17.477;6
+#CZ;Vysocina
+Hrotovice;49.108;16.061;18
+#CZ;Zlín
+Nový Hrozenkov;49.337;18.198;27
+Hradčovice;49.050;17.582;10
+Starý Hrozenkov;48.966;17.863;9
+Hřivínův Újezd;49.124;17.692;6
+#CZ;Ústí nad Labem Region
+Hrob;50.659;13.727;20
+Hrobčice;50.517;13.786;8
+Hřivice;50.288;13.730;6
+Hrobce;50.462;14.231;5
+#HR;Krapina-Zagorje
+Hrašćina;46.111;16.227;1
+#HR;Međimurje
+Gornji Hrašćan;46.378;16.349;8
+#HR;Primorje-Gorski Kotar
+Hreljin;45.282;14.599;21
+#HR;Sisak-Moslavina
+Hrvatska Kostajnica;45.232;16.539;14
+Hrvatska Dubica;45.191;16.800;8
+Hrastelnica;45.502;16.418;7
+#HR;Split-Dalmatia
+Hrvace;43.763;16.615;15
+#HR;Varaždin
+Hrašćica;46.325;16.294;13
+Hrženica;46.299;16.574;8
+Hrastovsko;46.249;16.584;7
+#HR;Zagreb
+Hrvatski Leskovac;45.743;15.890;27
+Hrašće Turopoljsko;45.730;16.005;12
+#HR;Zagreb County
+Hrastina Samoborska;45.807;15.743;9
+#LB;Mount Lebanon
+Hrajel;34.017;35.792;80
+#MA;Marrakesh-Safi
+Had Hrara;32.441;-9.133;14
+#MD;Transnistria
+Hryhoriopol;47.154;29.300;95
+Hrustoveni;48.097;28.728;25
+Hrușca;48.112;28.571;13
+#PL;Lublin
+Hrebenne;50.873;24.014;5
+#RO;Satu Mare County
+Hrip;47.721;22.985;6
+#RS;Vojvodina
+Hrtkovci;44.882;19.764;29
+#SI;Municipality of Hrastnik
+Hrastnik;46.147;15.085;56
+Dol pri Hrastniku;46.142;15.113;15
+#SI;Municipality of Hrpelje–Kozina
+Hrpelje;45.607;13.943;8
+#SI;Municipality of Jesenice
+Hrušica;46.445;14.018;17
+#SI;Municipality of Lenart
+Hrastovec v Slovenskih Goricah;46.565;15.789;5
+#SI;Municipality of Loški Potok
+Hrib-Loški Potok;45.707;14.617;4
+#SI;Municipality of Šenčur
+Hrastje;46.217;14.400;11
+#SI;Urban Municipality of Koper
+Hrvatini;45.583;13.757;12
+#SI;Urban Municipality of Maribor
+Hrastje;46.532;15.574;6
+#SK;Banská Bystrica Region
+Žiar nad Hronom;48.592;18.850;170
+Hriňová;48.578;19.526;70
+Hrochoť;48.656;19.313;14
+Hronsek;48.652;19.157;7
+#SK;Bratislava Region
+Hrubá Borša;48.181;17.483;18
+Hrubý Šúr;48.170;17.421;11
+#SK;Košice Region
+Hrabušice;48.976;20.409;24
+#SK;Nitra Region
+Nitrianske Hrnčiarovce;48.333;18.128;24
+Hruboňovo;48.443;18.026;5
+#SK;Prešov Region
+Hranovnica;48.989;20.309;32
+Hrabskě;49.340;21.073;6
+Hrabovec;49.272;21.379;5
+Hrabovec nad Laborcom;49.097;21.938;5
+Vyšný Hrušov;48.994;22.013;5
+#SK;Trenčín Region
+Veľká Hradná;48.768;18.142;8
+Hradec;48.763;18.685;7
+#SK;Trnava Region
+Trhová Hradská;47.990;17.761;22
+Hrnčiarovce nad Parnou;48.343;17.568;22
+Hradište pod Vrátnom;48.627;17.488;7
+#SK;Žilina Region
+Liptovský Hrádok;49.040;19.723;70
+Hruštín;49.324;19.347;31
+Súľov-Hradná;49.148;18.590;10
+#UA;Cherkasy
+Hromy;48.664;30.186;12
+#UA;Chernihiv Oblast
+Hremiach;52.340;33.285;14
+#UA;Chernivtsi
+Hrozyntsi;48.425;26.149;21
+Hrubna;48.456;27.073;19
+Hrushivka;48.180;25.967;12
+#UA;Crimea
+Hresivskyi;45.008;34.027;98
+Hrushivka;45.022;34.972;23
+#UA;Dnipropetrovsk
+Hrushivka;47.584;34.015;40
+Hrechane;48.737;34.507;10
+Hrushuvatka;48.361;33.779;10
+Hrechani Pody;47.785;33.462;6
+#UA;Donetsk
+Hruzkyi;48.065;37.936;523
+Hrodivka;48.261;37.383;23
+Hryshyne;48.328;37.081;21
+Hruzko-Zorianske;47.944;38.087;13
+Hrabove;48.147;38.649;10
+Hruzko-Lomivka;47.905;38.109;6
+Hrabske;47.902;38.156;6
+#UA;Kherson
+Hromivka;46.312;34.096;20
+Hryhorivka;46.290;33.734;18
+#UA;Khmelnytskyi
+Hrytsiv;49.972;27.217;35
+Lisovi Hrynivtsi;49.481;27.021;21
+#UA;Kirovohrad
+Hryhorivka;48.963;32.976;10
+Hryhorivka;48.546;32.981;10
+#UA;Kyiv City
+Hrushky;50.453;30.427;65
+#UA;Kyiv Oblast
+Hrebinky;49.953;30.179;0
+#UA;Lviv
+Hrebeniv;48.963;23.482;6
+#UA;Mykolaiv
+Hreyhove;47.114;32.300;14
+Hrushivka;48.025;30.935;12
+Hradivka;47.391;31.079;5
+#UA;Odesa
+Hradenytsi;46.597;30.002;47
+Hrabove;48.023;29.036;13
+Hrebenyky;46.890;29.809;10
+#UA;Poltava
+Hrebinka;50.120;32.430;105
+Hradyzk;49.239;33.139;62
+Dryzhyna Hreblia;49.288;34.143;7
+Hrynky;49.455;33.028;7
+Hriakove;49.624;35.388;7
+Hrabarivka;50.381;32.346;6
+Hryhoro-Bryhadyrivka;48.967;33.893;6
+#UA;Sumy
+Hrun;50.236;34.609;22
+#UA;Ternopil
+Hrymailiv;49.330;26.014;18
+#UA;Vinnytsia
+Hraniv;48.871;29.563;23
+#UA;Volyn
+Hrudky;51.683;24.941;18
+Hraddia;51.175;25.565;6
+#UA;Zakarpattia
+Hrushovo;48.007;23.774;85
+Hrunyky;48.144;23.657;14
+Hreblia;48.284;23.054;13
+Hrybivtsi;48.539;22.694;5
+#UA;Zaporizhzhia
+Hryhorivka;47.329;36.276;12
+Hryhorivka;47.694;35.357;12
+#UA;Zhytomyr Oblast
+Hryshkivtsi;49.934;28.608;42
+
+hrat;Herāt;AF
+hrbyn;Harbin;CN
+hrs dh lh prwntrh;Jerez de la Frontera;ES
+hrom;Rome;IT
+hrwnyngn;Groningen;NL
+hrtwm;Khartoum;SD
+hrjysh;Hargeysa;SO
+hrjyst;Hargeysa;SO
+hrqwb;Kharkiv;UA
+hrarh;Harare;ZW
+hrary;Harare;ZW

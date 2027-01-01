@@ -1,0 +1,7 @@
+
+
+pkanbarw;Pekanbaru;ID
+pkhen jan;Pyongyang;KP
+pkhenjan;Pyongyang;KP
+pkheniani;Pyongyang;KP
+pkhokhan;Pohang;KR

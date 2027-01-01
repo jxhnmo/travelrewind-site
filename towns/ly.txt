@@ -1,0 +1,436 @@
+#AU;Australian Capital Territory
+Lyneham;-35.240;149.131;51
+Lyons;-35.341;149.074;30
+#AU;Northern Territory
+Lyons;-12.359;130.889;22
+#AU;South Australia
+Lyndoch;-34.601;138.891;20
+#AU;Victoria
+Lynbrook;-38.056;145.256;85
+Lysterfield;-37.933;145.300;66
+Lysterfield South;-37.958;145.273;9
+#AU;Western Australia
+Lynwood;-32.040;115.929;34
+#BG;Haskovo
+Lyubimets;41.844;26.081;81
+#BG;Veliko Tarnovo
+Lyaskovets;43.111;25.728;85
+#BY;Brest
+Lyakhovichi;53.039;26.263;105
+#BY;Grodnenskaya
+Lyubcha;53.752;26.060;10
+#BY;Minsk
+Lyasny;54.007;27.696;150
+Lyuban’;52.798;28.005;112
+Lyeskawka;54.002;27.711;14
+#BY;Vitebsk
+Lyntupy;55.052;26.310;16
+#CA;Alberta
+Lymburn;53.508;-113.642;59
+Lynnwood;53.517;-113.583;33
+#CA;British Columbia
+Lyndhurst;49.265;-122.899;54
+Central Lynn;49.339;-123.038;48
+Upper Lynn;49.350;-123.025;34
+Keith-Lynn;49.317;-123.067;26
+Lynnmour;49.317;-123.033;23
+Lynn Canyon;49.340;-123.022;22
+South Lynnmour;49.307;-123.043;14
+Upper West Lynn;49.330;-123.036;14
+Lower West Lynn;49.320;-123.050;13
+West Lynn Terrace;49.332;-123.026;11
+#CA;Nova Scotia
+Lyons Brook;45.668;-62.787;8
+#CH;Bern
+Lyss;47.074;7.307;109
+Lyssach;47.064;7.582;14
+Rüti bei Lyssach;47.057;7.577;0
+#CY;Nicosia
+Lythrodóntas;34.951;33.298;27
+Lýmpia;34.999;33.462;23
+#CZ;Central Bohemia
+Lysá nad Labem;50.201;14.833;82
+#CZ;South Moravian
+Lysice;49.452;16.537;20
+#DE;Brandenburg
+Lychen;53.211;13.316;39
+#DE;Rheinland-Pfalz
+Lykershausen;50.200;7.667;2
+#DK;Capital Region
+Kongens Lyngby;55.770;12.504;106
+Lynge;55.839;12.277;44
+#DK;Central Jutland
+Lystrup;56.498;10.469;101
+Lystrup;56.237;10.238;101
+#FR;Auvergne-Rhône-Alpes
+Lyon 03;45.761;4.852;1027
+Lyon 08;45.736;4.869;862
+Lyon 07;45.745;4.842;826
+Lyon 06;45.768;4.851;529
+Lyon 09;45.773;4.803;520
+Lyon 05;45.761;4.827;497
+Lyon 04;45.775;4.827;361
+Lyon 02;45.754;4.831;313
+Lyon 01;45.768;4.835;296
+Chazelles-sur-Lyon;45.638;4.389;49
+Lyaud;46.340;6.526;12
+Cognat-Lyonne;46.108;3.310;6
+Lyas;44.757;4.599;5
+#FR;Bourgogne-Franche-Comté
+Aillevillers-et-Lyaumont;47.920;6.338;17
+#FR;Centre-Val de Loire
+Lye;47.228;1.474;8
+#FR;Hauts-de-France
+Lys-lez-Lannoy;50.667;3.217;138
+Lynde;50.713;2.421;6
+#FR;Normandy
+Lyons-la-Forêt;49.399;1.477;8
+La Vieille-Lyre;48.917;0.750;6
+La Neuve-Lyre;48.908;0.746;6
+#FR;Pays de la Loire
+Saint-Lyphard;47.398;-2.309;35
+#GB;England
+Lymington;50.759;-1.538;149
+Lymm;53.381;-2.478;116
+Lydney;51.726;-2.526;88
+Lyneham;51.517;-1.967;54
+Lyme Regis;50.727;-2.935;47
+Lydd;50.951;0.907;39
+Lytchett Matravers;50.758;-2.078;33
+Lyndhurst;50.873;-1.577;23
+Bishops Lydeard;51.059;-3.188;20
+Lyminge;51.130;1.089;19
+Lydbrook;51.838;-2.578;19
+Lynemouth;55.213;-1.542;19
+Lympstone;50.648;-3.432;18
+Lympne;51.078;1.028;17
+Lynton;51.230;-3.841;12
+Lydiard Millicent;51.571;-1.863;10
+Lyng;52.717;1.067;8
+Lydden;51.163;1.235;7
+Lynsted;51.312;0.786;6
+Lympsham;51.284;-2.954;6
+Lyonshall;52.198;-2.975;5
+Lydiard Tregoze;51.550;-1.850;0
+Lydham;52.515;-2.980;0
+#GR;Attica
+Lykóvrysi;38.069;23.782;97
+#GR;Central Macedonia
+Néa Lykógianni;40.573;22.238;6
+#GR;East Macedonia and Thrace
+Lýkeio;41.064;25.686;11
+Lydía;41.031;24.282;8
+#GR;Peloponnese
+Lyrkeía;37.705;22.552;14
+#GR;Thessaly
+Lygariá;39.495;21.684;6
+#GR;West Greece
+Lygiá;37.860;21.155;7
+#MA;Tanger-Tetouan-Al Hoceima
+Tnine Sidi Lyamani;35.369;-5.972;12
+#NO;Agder
+Lyngdal;58.138;7.070;37
+#NO;Akershus
+Lysaker;59.910;10.635;34
+#NO;Rogaland
+Lyefjell;58.735;5.736;22
+#NO;Troms
+Lyngseidet;69.576;20.219;8
+#NZ;Auckland
+Grey Lynn;-36.865;174.737;119
+Lynfield;-36.928;174.720;91
+#NZ;Canterbury
+Lyttelton;-43.603;172.718;32
+#NZ;Taranaki Region
+Lynmouth;-39.064;174.054;28
+#NZ;Wellington Region
+Lyall Bay;-41.327;174.794;27
+#PL;Kujawsko-Pomorskie
+Łysomice;53.086;18.620;11
+#PL;Mazovia
+Łyse;53.364;21.565;24
+#PL;Silesia
+Lyski;50.120;18.391;19
+#PL;Łódź Voivodeship
+Łyszkowice;51.986;19.907;11
+#RU;Bryansk Oblast
+Lyubokhna;53.503;34.388;52
+Lyubovsho;52.985;31.542;14
+#RU;Karelia
+Lyaskelya;61.763;31.006;36
+#RU;Kirov Oblast
+Lyangasovo;58.518;49.447;126
+#RU;Leningradskaya Oblast'
+Lyuban’;59.350;31.217;45
+#RU;Mordoviya Republic
+Lyambir’;54.280;45.122;83
+#RU;Moscow
+Lyublino;55.677;37.760;1720
+#RU;Moscow Oblast
+Lyubuchany;55.251;37.550;35
+#RU;Nizhny Novgorod Oblast
+Lyakhovo;56.234;43.983;9
+#RU;Novgorod Oblast
+Lyubytino;58.814;33.392;32
+#RU;Omsk Oblast
+Lyubinskiy;55.158;72.693;105
+#RU;Perm Krai
+Novyye Lyady;58.055;56.610;90
+Lyamino;58.284;57.725;50
+#RU;Primorye
+Lyalichi;44.073;132.387;13
+#RU;Saratov Oblast
+Lysyye Gory;51.551;44.840;75
+#RU;Stavropol Kray
+Lysogorskaya;44.106;43.276;102
+#RU;Sverdlovsk Oblast
+Novaya Lyalya;59.052;60.593;142
+#RU;Tambov Oblast
+Novaya Lyada;52.713;41.639;49
+#RU;Tver Oblast
+Lykoshino;58.105;33.713;6
+#RU;Yaroslavl Oblast
+Lyubim;58.362;40.687;61
+#SE;Västerbotten
+Lycksele;64.595;18.674;85
+#SE;Västra Götaland
+Lysekil;58.274;11.436;77
+#SK;Trenčín Region
+Lysá pod Makytou;49.197;18.196;29
+#UA;Cherkasy
+Lysyanka;49.250;30.828;77
+Lyashchivka;49.544;32.678;13
+Lykholity;49.557;32.391;7
+#UA;Chernihiv Oblast
+Lynovytsia;50.468;32.390;0
+#UA;Crimea
+Lytvynenkove;45.087;34.311;14
+#UA;Dnipropetrovsk
+Sursko-Lytovske;48.338;34.937;43
+Lykhivka;48.677;33.932;20
+Lychkove;49.092;35.205;0
+#UA;Donetsk
+Lysyche;47.731;38.595;14
+Lymanchuk;48.016;38.824;10
+Lyps'ke;48.082;38.146;9
+Krasnyi Lyman;48.341;37.240;6
+#UA;Ivano-Frankivsk
+Lysets;48.869;24.609;29
+#UA;Kharkiv
+Lymanivka;48.938;36.277;70
+Lyptsi;50.209;36.421;42
+Lyman;49.594;36.465;40
+#UA;Kherson
+Lyubymivka;46.810;33.568;56
+#UA;Kirovohrad
+Lypnyazhka;48.446;31.081;43
+Lypovenke;48.230;30.580;7
+#UA;Kyiv City
+Lypky;50.443;30.530;102
+Vita-Lytovska;50.326;30.551;23
+#UA;Luhansk
+Lyubymivka;48.046;39.439;86
+Lyubomyrivka;48.789;39.308;7
+Lysychanskyi;48.891;38.407;7
+Lyzyne;49.532;38.844;5
+#UA;Lviv
+Lysovychi;49.123;23.889;12
+#UA;Mykolaiv
+Lysa Hora;48.171;31.110;45
+Lymany;46.732;31.968;22
+Lymany;46.696;31.470;8
+Lyubomyrivka;46.885;32.376;6
+Lyudmylivka;48.036;31.449;6
+#UA;Odesa
+Lymanka;46.386;30.677;131
+Lyubashivka;47.834;30.252;91
+Lymanske;46.680;29.972;71
+Lypetske;47.736;29.715;37
+Lymans’ke;45.430;28.413;33
+Lyman;45.673;29.744;16
+Sukhyi Lyman;46.392;30.646;13
+Lysohirka;48.066;29.146;9
+Lyubopil;46.724;31.101;8
+#UA;Poltava
+Lypianka;49.384;35.006;8
+Lytviaky;50.076;33.251;8
+Lysivka;50.187;33.931;6
+Lypove;49.483;32.724;6
+Lyman Druhyi;49.691;33.981;6
+#UA;Sumy
+Lypova Dolyna;50.563;33.792;52
+Lytvynovychi;51.413;33.679;7
+#UA;Vinnytsia
+Lypovets;49.228;29.057;83
+#UA;Volyn
+Lyuboml;51.225;24.032;103
+Lypyny;50.764;25.408;46
+Lyubokhyny;51.479;24.207;20
+Lytovezh;50.643;24.187;15
+Lychyny;51.451;24.784;7
+#UA;Zakarpattia
+Lypcha;48.262;23.384;36
+Lysychovo;48.495;23.282;31
+Lypetska Poliana;48.331;23.359;30
+Lypovets;48.281;23.297;15
+#UA;Zhytomyr Oblast
+Lysivka;50.151;29.529;7
+#US;Alabama
+Lynn;34.047;-87.550;6
+#US;California
+Lytle Creek;34.259;-117.500;7
+#US;Colorado
+Lyons;40.225;-105.271;21
+#US;Georgia
+Lyons;32.204;-82.322;44
+Lyerly;34.404;-85.403;5
+#US;Illinois
+Lyons;41.813;-87.818;107
+Lynwood;41.526;-87.539;93
+Lynwood;41.684;-88.394;77
+Lyndon;41.718;-89.926;6
+#US;Indiana
+Lynn;40.050;-84.940;11
+Lynnville;38.196;-87.297;9
+Lyons;38.989;-87.082;7
+#US;Kansas
+Lyons;38.345;-98.202;37
+Lyndon;38.610;-95.684;10
+#US;Kentucky
+Lyndon;38.257;-85.602;114
+Lynnview;38.178;-85.710;9
+Lynch;36.966;-82.922;7
+#US;Louisiana
+Lydia;29.924;-91.783;10
+#US;Maryland
+Loch Lynn Heights;39.393;-79.373;5
+#US;Massachusetts
+Lynnfield;42.539;-71.048;116
+#US;Michigan
+South Lyon;42.461;-83.652;117
+Lyons;42.982;-84.947;8
+#US;Minnesota
+Lyle;43.505;-92.944;5
+#US;Mississippi
+Lynchburg;32.440;-90.549;34
+Lynchburg;34.962;-90.103;24
+Lyman;30.495;-89.126;13
+#US;Nebraska
+Lyons;41.937;-96.477;8
+#US;New Hampshire
+Lyme;43.810;-72.156;18
+Lyndeborough;42.908;-71.766;17
+Lyme Town Offices;43.815;-72.149;0
+#US;New Jersey
+Wood-Lynne;39.917;-75.096;30
+#US;New York
+Lyncourt;43.081;-76.126;42
+Lyons;43.064;-76.990;36
+Lyndonville;43.327;-78.389;8
+North Lynbrook;40.667;-73.674;8
+Lyndon;42.305;-78.354;7
+Lyons Falls;43.625;-75.367;6
+#US;Ohio
+Lyndhurst;41.520;-81.489;137
+Lynchburg;39.242;-83.791;15
+Lyons;41.700;-84.070;6
+#US;Oregon
+Lyons;44.775;-122.615;12
+#US;Pennsylvania
+Homeacre-Lyndora;40.872;-79.921;69
+Lynnwood-Pricedale;40.131;-79.851;20
+Glen Lyon;41.175;-76.075;19
+Lykens;40.567;-76.701;18
+#US;South Carolina
+Lyman;34.948;-82.127;34
+Lydia;34.289;-80.112;6
+#US;Tennessee
+Lynchburg;35.283;-86.374;61
+Lyles;35.920;-87.345;7
+#US;Texas
+Lytle;29.233;-98.796;29
+Lyford;26.412;-97.790;26
+#US;Vermont
+Lyndon;44.514;-72.011;55
+Lyndonville;44.534;-72.003;12
+#US;Virginia
+Lyndhurst;38.029;-78.945;15
+#US;Washington
+Lynden;48.947;-122.452;135
+#US;Wyoming
+Lyman;41.327;-110.293;21
+#XK;Pec
+Lybeniq;42.598;20.291;10
+
+lynts;Linz;AT
+lyntz;Linz;AT
+lynz;Linz;AT
+lykasy;Likasi;CD
+lyshay;Lishui;CN
+lyshwy;Lishui;CN
+lyujeousi;Liuzhou;CN
+lywshw;Liuzhou;CN
+lynyay;Linyi;CN
+lynfn;Linfen;CN
+lynfyn;Linfen;CN
+lyaocheong si;Liaocheng;CN
+lyawchyng;Liaocheng;CN
+lyshan;Leshan;CN
+lyjyang;Lijiang;CN
+lyjyanj;Lijiang;CN
+lyaochzhun;Liaozhong;CN
+lyaowian si;Longshan;CN
+lyawywan;Longshan;CN
+lyaoyang si;Liaoyang;CN
+lyawyang;Liaoyang;CN
+lyupansu i si;Liupanshui;CN
+lywbanshyw;Liupanshui;CN
+lywpanshay;Liupanshui;CN
+lywpanshwyy;Liupanshui;CN
+lyen wingang si;Lianyungang;CN
+lybeku;Lübeck;DE
+lyypekki;Lübeck;DE
+lybq;Lübeck;DE
+lyubeka;Lübeck;DE
+lypzsh;Leipzig;DE
+lyypzyg;Leipzig;DE
+lycopolis;Assiut;EG
+lyom;Lyon;FR
+lywn;Lyon;FR
+lybrfyl;Libreville;GA
+lybrwwyl;Libreville;GA
+lybrwyl;Libreville;GA
+lybrpwl;Liverpool;GB
+lyfrbwl;Liverpool;GB
+lywr pwl;Liverpool;GB
+lywrpwl;Liverpool;GB
+lyds;Leeds;GB
+lydz;Leeds;GB
+lyautey;Kenitra;MA
+lylwnghwy;Lilongwe;MW
+lylwngwh;Lilongwe;MW
+lylwngwwh;Lilongwe;MW
+lychynga;Lichinga;MZ
+lytshynja;Lichinga;MZ
+lyma;Lima;PE
+lymh;Lima;PE
+lyallpur;Faisalabad;PK
+lyublin;Lublin;PL
+lysabwn;Lisbon;PT
+lysbwn;Lisbon;PT
+lyajan;Ryazan’;RU
+lybytsk;Lipetsk;RU
+lyptsk;Lipetsk;RU
+lyoubyana;Ljubljana;SI
+lyublyana;Ljubljana;SI
+lyubeullyana;Ljubljana;SI
+lywblyana;Ljubljana;SI
+lywyw;Lviv;UA
+lytl rak;Little Rock;US
+lytl rwk;Little Rock;US
+lytl rwq;Little Rock;US
+lyksynghtwn;Lexington;US
+lynkln nbraska;Lincoln;US
+lynqwln;Lincoln;US
+lyam sana;Lạng Sơn;VN
+lyttelton;Centurion;ZA

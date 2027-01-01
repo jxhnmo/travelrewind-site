@@ -1,0 +1,10 @@
+#GB;Wales
+Blaenau-Ffestiniog;52.995;-3.937;40
+Llan Ffestiniog;52.958;-3.930;9
+Ffestiniog;52.960;-3.932;0
+#MX;Chiapas
+Huehuetán Estación FFCC;15.011;-92.407;63
+#MX;Tamaulipas
+Brecha 124 con Vía de FFCC;25.991;-97.969;6
+
+fflorens;Florence;IT

@@ -1,17 +1,17 @@
-import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=f27e8343";
-import { Tiles, Globe } from "./globe.js?v=f27e8343";
-import { build, cityFinder } from "./story.js?v=f27e8343";
-import { placeSearch } from "./search.js?v=f27e8343";
-import { painter } from "./draw.js?v=f27e8343";
-import { make, codec } from "./export.js?v=f27e8343";
-import { gcd } from "./parse.js?v=f27e8343";
-import { count, start } from "./count.js?v=f27e8343";
+import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=b7363d01";
+import { Tiles, Globe } from "./globe.js?v=b7363d01";
+import { build, cityFinder } from "./story.js?v=b7363d01";
+import { placeSearch, part } from "./search.js?v=b7363d01";
+import { painter } from "./draw.js?v=b7363d01";
+import { make, codec } from "./export.js?v=b7363d01";
+import { gcd } from "./parse.js?v=b7363d01";
+import { count, start } from "./count.js?v=b7363d01";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=f27e8343", { type: "module" });
+const worker = new Worker("worker.js?v=b7363d01", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
@@ -68,7 +68,8 @@ function oops(e) {
 }
 const clear = () => ($("error").hidden = true);
 
-let names = null, turn = 0, search = null, towns = null;
+let names = null, turn = 0, search = null;
+const towns = new Map();
 async function places() {
   for (let n = 0; ; n++) {
     try {
@@ -460,10 +461,12 @@ function combo(input, box, none, take) {
     sel = 0;
     draw();
     none.hidden = hits.length > 0 || q.length < 3;
-    none.textContent = towns === "ready" ? "No match. Check the spelling or try a bigger place nearby." : towns === "failed" ? "No match. Smaller towns couldn't load, so check your connection and type again." : "Loading smaller towns...";
+    const got = towns.get(part(q));
+    none.textContent = got === "ready" ? "No match. Check the spelling or try a bigger place nearby." : got === "failed" ? "No match. Smaller towns couldn't load, so check your connection and type again." : "Looking for smaller towns...";
   };
   input.oninput = () => {
-    if (towns === "failed") moreTowns();
+    const k = part(input.value);
+    if (k[1] !== "_" || input.value.trim().length > 1) moreTowns(k);
     look();
   };
   input.onblur = shut;
@@ -540,23 +543,22 @@ $("addSpot").onclick = async () => {
 $("addOne").addEventListener("toggle", () => {
   if (!$("addOne").open) return;
   pickDays();
-  moreTowns();
 });
-async function moreTowns() {
-  if (towns && towns !== "failed") return;
-  towns = "loading";
-  try {
-    await load();
-    const r = await fetch("towns.txt");
-    if (!r.ok) throw new Error(r.status);
-    search.more(await r.text());
-    towns = "ready";
-  } catch {
-    towns = "failed";
-  }
-  for (const c of [city, spot]) if (document.activeElement === c.input) c.look();
+async function moreTowns(k) {
+  if (towns.has(k) && towns.get(k) !== "failed") return;
+  towns.set(k, "loading");
+  for (let n = 0; towns.get(k) === "loading"; n++)
+    try {
+      await load();
+      const r = await fetch(`towns/${k}.txt`, { signal: AbortSignal.timeout(20000) });
+      if (!r.ok && r.status !== 404) throw new Error(r.status);
+      if (r.ok) search.more(await r.text());
+      towns.set(k, "ready");
+    } catch {
+      if (n) towns.set(k, "failed");
+    }
+  for (const c of [city, spot]) if (document.activeElement === c.input && part(c.input.value) === k) c.look();
 }
-$("typed").addEventListener("toggle", () => $("typed").open && moreTowns());
 $("useCities").onclick = async () => {
   source = { cities: chosen.map((c) => ({ ...c })) };
   $("title").value = `My ${YEAR}`;

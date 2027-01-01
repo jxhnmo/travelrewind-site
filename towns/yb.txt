@@ -1,0 +1,23 @@
+#AT;Lower Austria
+Ybbs an der Donau;48.167;15.083;44
+Waidhofen an der Ybbs;47.960;14.774;36
+Kematen an der Ybbs;48.025;14.765;26
+Ybbsitz;47.947;14.892;16
+Neumarkt an der Ybbs;48.141;15.058;14
+Sankt Georgen am Ybbsfelde;48.129;14.954;13
+Neuhofen an der Ybbs;48.058;14.855;12
+Sankt Martin am Ybbsfelde;48.164;15.021;10
+Göstling an der Ybbs;47.807;14.938;6
+Hollenstein an der Ybbs;47.803;14.773;6
+#FR;New Aquitaine
+Saint-Ybard;45.448;1.522;6
+#FR;Occitanie
+Saint-Ybars;43.238;1.386;6
+#PY;Paraguarí
+Ybycuí;-26.021;-57.017;46
+Ybytymí;-25.759;-56.803;5
+#RU;Komi
+Yb;61.272;50.580;6
+
+ybyn;Yibin;CN
+ybws;Jerusalem;IL

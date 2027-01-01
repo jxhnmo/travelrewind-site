@@ -1,0 +1,330 @@
+#AE;Dubai
+Al Murar al Qadīm;25.276;55.307;198
+#AF;Badakhshan
+Qal‘ah-ye Kūf;38.041;70.473;0
+#AF;Badghis
+Qala i Naw;34.987;63.129;90
+Qādis;34.809;63.430;0
+#AF;Balkh
+Qarchī Gak;37.040;66.789;89
+Qaranghū Tōghaī;37.215;67.640;0
+#AF;Farah
+Qal‘ah-ye Kuhnah;32.616;63.667;0
+Dū Qal‘ah;32.142;61.447;0
+Dasht-e Qal‘ah;33.030;63.840;0
+#AF;Faryab
+Qaīşār;35.687;64.293;0
+Qaram Qōl;36.830;65.043;0
+#AF;Ghazni
+Qarah Bāgh;33.198;68.108;0
+Chahār Qal‘ah;33.553;68.298;0
+#AF;Helmand
+Mūsá Qal‘ah;32.446;64.745;0
+#AF;Herat
+Qarah Bāgh;34.940;61.776;124
+Qal‘ah-ye Fārsī;33.785;63.247;0
+#AF;Kabul
+Qarah Bāgh Bāzār;34.853;69.171;0
+Qal‘ah-ye Na‘īm;34.400;69.167;0
+#AF;Laghman
+Qarghah’ī;34.554;70.243;0
+#AF;Nangarhar
+Qal‘ah-ye Shāhī;34.649;70.591;0
+#AF;Parwan
+Qāshqāl;35.040;69.007;0
+#AF;Sar-e Pol Province
+Qal‘ah-ye Shahr;35.547;65.568;78
+Sōzmah Qal‘ah;36.099;66.208;0
+#AF;Takhar
+Yangī Qal‘ah;37.466;69.611;111
+#AF;Zabul
+Qalāt;32.106;66.908;122
+#AL;Shkodër County
+Qafëmal;42.093;20.091;15
+#AZ;Baki
+Qala;40.443;50.168;27
+#AZ;Balakan District
+Qabaqçöl;41.701;46.262;13
+#AZ;Gadabay District
+Böyük Qaramurad;40.576;45.637;27
+#AZ;Oğuz
+Qarabaldır;40.980;47.440;5
+#AZ;Qabala District
+Qabala;40.981;47.846;119
+#AZ;Qax
+Qax;41.418;46.920;120
+Qaxbaş;41.433;46.965;30
+Qax İngiloy;41.424;46.939;27
+#AZ;Sabirabad District
+Qalaqayın;39.984;48.484;76
+#AZ;Salyan District
+Qaraçala;39.816;48.938;42
+#AZ;Tovuz District
+Qaraxanlı;41.044;45.655;32
+#AZ;Xaçmaz
+Qaraçı;41.444;48.836;8
+#AZ;Yevlax
+Qaramanlı;40.481;46.993;22
+#AZ;Zaqatala District
+Qandax;41.475;46.541;17
+#CN;Heilongjiang
+Bayan Qagan;46.339;124.045;0
+#CN;Inner Mongolia
+Qabqir;39.616;106.874;0
+Qasq;40.712;111.129;0
+Qagan Obo;44.248;111.739;0
+#CN;Qinghai
+Qagan Us;36.397;98.012;0
+Da Qaidam;37.833;95.300;0
+#CN;Xinjiang
+Qahurt;46.334;89.592;26
+Qaghiliq;37.883;77.413;0
+Qarqi;41.584;81.366;0
+Qagan Gol;46.480;90.746;0
+Qaxa;46.689;83.405;0
+Qagan Hol;46.817;85.955;0
+Qarabura;46.205;82.985;0
+#EG;
+Al Qāhirah al Jadīdah;30.042;31.444;3131
+#EG;New Valley
+Qaşr al Farāfirah;27.057;27.970;50
+#GL;Avannaata
+Qaanaaq;77.467;-69.232;6
+#GL;Kujalleq
+Qaqortoq;60.718;-46.036;32
+#GL;Qeqertalik
+Qasigiannguit;68.819;-51.192;11
+#IL;Northern District
+Tel Qatsir;32.705;35.618;29
+#IL;Southern District
+Bet Qama;31.447;34.762;10
+#IN;Jammu and Kashmir
+Qāzigund;33.638;75.143;99
+#IQ;Nineveh
+Kays Qal‘ah;36.630;43.304;100
+Qaryat Manārat Shabak;36.317;43.331;77
+Qaryat al Lakk;36.302;43.263;19
+Al Qayyārah;35.799;43.294;0
+#IR;Alborz Province
+Qāsemābād-e Gorjī;35.831;50.742;19
+Qāsemābād-e Kūchak;35.912;50.672;19
+#IR;Ardabil Province
+Qarah Tappeh-ye Sabalān;38.293;48.063;8
+#IR;Bushehr
+Deh Qā’ed;29.298;51.194;75
+#IR;East Azerbaijan
+Qarah Chopoq;37.315;46.021;55
+Tāzeh Qal‘eh;37.136;46.068;41
+Qāẕī Jahān;37.776;45.941;34
+Qarah Bābā;37.756;46.857;31
+Qareh Chāl;37.120;46.126;24
+Qal‘eh Jīq;37.173;46.161;19
+Qarājeh-ye Feyẕollāh;38.478;45.528;18
+Qareh Kheẕer;37.026;46.164;18
+Qayah Bāshī;39.110;47.218;15
+Qandhār;37.034;46.189;14
+Qarātlū;37.483;46.425;12
+Qal‘eh Khāleşeh;37.336;46.188;8
+Javān Qal‘eh;37.497;45.973;7
+Qarah Āghāj;37.219;47.217;0
+#IR;Fars
+Qāderābād;30.278;53.266;150
+Qalāt;28.369;53.155;40
+Qalāt;29.817;52.325;40
+Qal‘eh Now;28.294;55.207;15
+Pā Qalāt;27.276;53.721;10
+#IR;Gilan Province
+Qāsemābād-e Soflá;36.999;50.489;28
+Qāẕīān Bālā Maḩalleh;37.085;49.684;28
+Qal‘eh Bīn;37.941;48.913;14
+Qāsemābād-e Bālā;37.012;50.461;8
+Qarābā;37.462;49.271;6
+#IR;Golestan
+Āq Qāyeh;37.275;55.159;81
+Tamer-e Qarah Qūzī;37.498;55.500;45
+Qarah Qāshlī;36.897;54.174;27
+Qānqarmeh;37.013;54.506;22
+Qarnābād;36.822;54.592;20
+#IR;Hamadan Province
+Qaţār Qū’ī;35.332;48.098;10
+Cheshmeh Qaşşābān;34.858;48.419;6
+#IR;Hormozgan
+Pūlād-e Qāsemī;27.131;57.057;14
+#IR;Isfahan
+Qahjāvarestān;32.702;51.839;97
+Qamşar;33.750;51.432;39
+Qahrīzjān;32.815;50.901;18
+Qal‘eh-ye Nāz̧er;32.884;50.817;12
+Qanāt-e Kīfteh Gīvsīn;31.059;51.642;6
+#IR;Kerman
+Qal‘eh Ganj;27.524;57.881;0
+#IR;Kermanshah Province
+Qazānchī;34.442;47.024;28
+Qal‘eh-ye Shīān;34.066;46.698;19
+#IR;Khuzestan
+Qal‘eh-ye Khvājeh;32.206;49.445;0
+#IR;Māzandarān
+Qaşşāb Kotī;36.549;52.301;7
+#IR;North Khorasan
+Qarah Moşallá;37.559;56.878;13
+#IR;Qazvin Province
+Qadīmābād;36.181;49.974;15
+#IR;Qom Province
+Qanavāt;34.613;51.026;117
+#IR;Sistan and Baluchestan
+Qaşr-e Qand;26.232;60.739;0
+#IR;Tehran
+Shahrak-e Qamşar;35.508;51.402;57
+Qal‘eh Now Khāleseh;35.513;51.515;54
+Yūsefābād-e Qavām;35.679;50.903;49
+Qal‘eh Sheykh;35.503;51.366;31
+Qal‘eh Boland;35.211;51.786;7
+#IR;West Azerbaijan
+Qareh Tappeh;37.016;46.117;10
+Qārnā;36.925;45.309;8
+Āq Kand-e Qareh Kheẕer;37.040;46.145;6
+#IR;Zanjan
+Şā’īn Qal‘eh;36.304;49.075;130
+Qal‘eh-ye Ḩoseynīyeh;36.247;49.170;25
+#JO;Irbid
+Umm Qays;32.653;35.685;43
+#JO;Jerash
+Qafqafā;32.349;35.939;44
+#JO;Karak
+Al Qaţrānah;31.251;36.049;71
+Al Qaşr;31.314;35.744;38
+#JO;Zarqa
+Qaşr al Ḩallābāt;32.096;36.332;10
+#KZ;East Kazakhstan
+Qasym Qaysenov;49.874;82.495;0
+#KZ;Karaganda
+Qarqaraly;49.412;75.472;82
+#KZ;Kostanay
+Qashar;53.368;62.868;103
+Qarabalyq;53.750;62.058;98
+Qamysty;51.964;61.786;0
+Qaramengdi;51.657;64.225;0
+#KZ;Turkistan
+Qabilanbek;41.494;69.276;64
+#KZ;Ulytau Region
+Qarazhal;48.011;70.801;138
+Qarsaqbay;47.837;66.726;17
+#LB;South Governorate
+Qâna;33.209;35.299;100
+#LY;Al Jabal al Akhdar
+Qaryat ‘Umar al Mukhtār;32.630;21.677;80
+Qandūlah;32.538;21.575;78
+Qaşr Lībiyā;32.633;21.417;60
+#LY;Al Marj
+Qaryat al Bayyāḑah;32.565;21.254;55
+#LY;Banghazi
+Qamīnis;31.658;20.017;87
+#LY;Murzuq District
+Al Qaţrūn;24.951;14.649;72
+#LY;Nalut
+Qaryat al Qī‘ān;32.056;11.543;38
+#LY;Surt
+Qasr Abu Hadi;31.059;16.659;49
+#MA;Tanger-Tetouan-Al Hoceima
+Ben Qarrich;35.511;-5.420;70
+#MT;Gozo
+Qala;36.036;14.309;19
+#OM;Northeastern Governorate
+Al Qābil;22.571;58.695;140
+#PS;West Bank
+Qaffīn;32.433;35.083;85
+Qarne Shomeron;32.167;35.083;77
+Qaţanah;31.834;35.119;73
+Qabalān;32.102;35.289;70
+Qarāwat Banī Ḩasan;32.126;35.101;38
+Kafr Qaddūm;32.222;35.145;34
+Qarāwat Banī Zayd;32.055;35.129;27
+Kafr Qallīl;32.194;35.283;24
+Qaryūt;32.070;35.294;24
+Abū Qashsh;31.949;35.184;14
+Qalandiyā;31.863;35.208;12
+Qalqas;31.492;35.095;11
+#SA;Eastern Province
+Al Qārah;25.417;49.667;91
+#SY;Al-Hasakah
+Al Qaḩţānīyah;37.029;41.546;0
+#SY;Aleppo
+Qabbāsīn;36.308;38.156;120
+Abū Qalqal;36.438;38.120;0
+#SY;Hama
+Qal‘at al Maḑīq;35.415;36.391;0
+#SY;Homs
+Al Qabw;34.843;36.455;0
+#SY;Latakia
+Qasţal Ma‘āf;35.824;35.952;0
+Al Qardāḩah;35.456;36.059;0
+#SY;Rif-dimashq
+Qadsayyā;33.548;36.216;0
+#SY;Suwayda
+Qanawāt;32.754;36.614;83
+#SY;Tartus
+Al Qamşīyah;35.034;36.015;0
+Al Qadmūs;35.099;36.160;0
+#TJ;Gorno-Badakhshan
+Qalaikhumb;38.454;70.789;16
+#UZ;Karakalpakstan
+Qanliko‘l;42.840;59.001;0
+#UZ;Qashqadaryo
+Qamashi Shahri;38.820;66.464;0
+#YE;Al Hudaydah
+Al Qanāwiş;15.493;43.134;0
+#YE;Amanat Alasimah
+Qaryat al Qābil;15.450;44.128;0
+#YE;Aḑ Ḑāli‘
+Qa‘ţabah;13.855;44.706;0
+#YE;Ibb Governorate
+Qaryat ad Da‘īs;13.988;44.275;0
+#YE;Laḩij
+Al Qabyal;13.237;44.406;20
+#YE;Muhafazat Hadramaout
+Al Qaţan;15.841;48.456;0
+#YE;Omran
+Al Qaflah;16.319;43.768;0
+#YE;Soqatra
+Qalansīyah;12.690;53.487;35
+#YE;Ta‘izz
+Qaryat Al kudshi al Ra'inah;13.691;43.872;8
+
+qandahar;Kandahār;AF
+qandahor;Kandahār;AF
+qanidahari;Kandahār;AF
+qaborone;Gaborone;BW
+qashqar;Kashgar;CN
+qasqar;Kashgar;CN
+qana;Qina;EG
+qahrh;Cairo;EG
+qazwen;Qazvin;IR
+qal eh hasan;Qods;IR
+qal eh ye hasan khan;Qods;IR
+qaym shhr;Qā’em Shahr;IR
+qahremanshahr;Kermanshah;IR
+qashan;Kashan;IR
+qasabeh e karaj;Karaj;IR
+qasabihi karaj;Karaj;IR
+qantara al rum;Dezful;IR
+qantarat andamis;Dezful;IR
+qaravol;Ardabīl;IR
+qal at az zarqa;Zarqa;JO
+qaraganda;Karagandy;KZ
+qaragandi;Karagandy;KZ
+qaraghandy;Karagandy;KZ
+qaragand;Karagandy;KZ
+qaraotkel;Astana;KZ
+qabilat al khums;Al Khums;LY
+qajamarka;Cajamarca;PE
+qashamarka;Cajamarca;PE
+qazan;Kazan;RU
+qaisariye;Kayseri;TR
+qayseri;Kayseri;TR
+qazianteb;Gaziantep;TR
+qaziantep;Gaziantep;TR
+qarlnd tkzas;Garland;US
+qatuk e usht;Anchorage;US
+qarsi;Qarshi;UZ
+qars;Qarshi;UZ
+qarishi;Qarshi;UZ

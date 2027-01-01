@@ -1,0 +1,69 @@
+#BJ;Atlantique
+Kpomassè;6.462;1.994;0
+#CI;Bas-Sassandra District
+Kpotè;4.871;-6.534;91
+Kpada;5.780;-6.485;86
+Kpangban;5.582;-6.754;54
+#CI;Goh-Djiboua
+Broudoukou-Kpenda;5.523;-5.514;104
+Kpadagnoa;5.576;-5.906;47
+Kpapekou;6.251;-5.951;40
+Kparognoua;5.674;-5.983;33
+Kpogrobouo;6.253;-6.125;26
+Kpatasso;5.702;-5.059;18
+#CI;Lacs District
+Kpouébo;6.334;-4.856;67
+Assika-Kpolessou;6.894;-4.368;17
+Kplessou;6.554;-5.205;16
+Kpolessou;7.310;-4.950;14
+Koffié-Kpri;7.579;-3.862;14
+Kpakpanou;7.782;-4.460;12
+Kprako;6.795;-4.648;11
+Kpobikro;7.399;-4.536;6
+Kpato-Djamalabo;7.108;-5.289;6
+Yakpabo-Kpangbassou;6.987;-4.911;5
+#CI;Lagunes District
+Lahou-Kpanda;5.136;-5.017;28
+#CI;Montagnes
+Kpangouen;7.429;-7.519;31
+Nionlé Kpampleu;7.155;-7.778;23
+Kpanzaopleu;7.415;-7.854;23
+Kpanpleu-Sin-Houyé;7.329;-8.312;22
+Kpata;7.719;-7.546;20
+Kpogouin;7.599;-7.941;20
+Kpoleu;7.524;-8.326;19
+Kpantouopleu;6.886;-8.314;16
+Kpangouiné;7.186;-7.878;12
+Kpobli;6.547;-8.281;12
+Kpan Houyé;7.454;-8.349;10
+Kprogouélé;7.532;-7.338;10
+Kpakièpleu;7.307;-8.135;9
+Kpabli;6.604;-8.494;9
+Kpanleu;6.713;-8.353;7
+Kpanzégbeupleu;7.121;-8.171;6
+Kpéapleu;7.103;-8.230;6
+Kpanguidouopleu;7.309;-8.233;6
+Kpampleu;7.435;-7.801;6
+#CI;Savanes District
+Kpafonon;9.689;-6.499;22
+Kpeungarikaha;9.375;-5.498;20
+#CI;Vallée du Bandama District
+Goli-Kpangbassou;7.961;-5.507;19
+Kpana-Ouélasso;8.203;-4.337;15
+Kpéfélé;8.143;-5.036;13
+Kpékekro;7.742;-4.784;12
+Kplonou;7.572;-4.706;8
+Kpoti-Takikro;7.754;-5.096;7
+#CI;Woroba
+Kpéso;8.409;-5.888;38
+#CI;Yamoussoukro
+Kpoussoussou;6.751;-5.237;25
+#CI;Zanzan District
+Kpokpokouédouo;9.004;-2.767;9
+#GH;Northern
+Kpandae;8.469;-0.011;87
+#NG;Rivers State
+Kpor;4.653;7.284;0
+#UA;Donetsk
+KPD;48.693;37.579;5
+

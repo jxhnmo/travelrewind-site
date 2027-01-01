@@ -1,0 +1,16 @@
+#ID;East Nusa Tenggara
+Tnaomat;-9.697;124.703;0
+#KH;Kampong Cham
+Areaks Tnaot;12.367;105.638;74
+#KH;Kampong Thom
+Phumĭ Tnaôt Chŭm;12.523;105.063;77
+#MA;Tanger-Tetouan-Al Hoceima
+Tnine Sidi Lyamani;35.369;-5.972;12
+
+tng soa chhi;Changsha;CN
+tnta;Tanta;EG
+tnth;Tanta;EG
+tnjawr;Thanjavur;IN
+tnjh;Tangier;MA
+tnjt;Tangier;MA
+tnja;Tanga;TZ

@@ -1,0 +1,29 @@
+
+
+jwaw byswa;João Pessoa;BR
+jwaw pswa;João Pessoa;BR
+jwaw pyswa;João Pessoa;BR
+jwndyay;Jundiaí;BR
+jwyanya;Goiânia;BR
+jwhay;Zhuhai;CN
+jwrj tawn;Georgetown;GY
+jwrj twghn;Georgetown;GY
+jwdapwr;Jodhpur;IN
+jwdbwr;Jodhpur;IN
+jwdpwr;Jodhpur;IN
+jwrjawn;Gurugram;IN
+jwntwr;Guntur;IN
+jwrakhbwr;Gorakhpur;IN
+jwahaty;Guwahati;IN
+jwnjw;Jeonju;KR
+jwhr bhrw;Johor Bahru;MY
+jwhwr bhrw;Johor Bahru;MY
+jws nayjyrya;Jos;NG
+jwsaw;Gusau;NG
+jwmby;Gombe;NG
+jwjra;Gojra;PK
+jwtnbrj;Gothenburg;SE
+jwba;Juba;SS
+jwrwm;Çorum;TR
+jwhansbrgh;Johannesburg;ZA
+jwhansbrj;Johannesburg;ZA

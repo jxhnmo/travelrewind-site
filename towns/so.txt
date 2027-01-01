@@ -1,0 +1,3182 @@
+#AD;Canillo
+Soldeu;42.577;1.668;6
+#AF;Sar-e Pol Province
+Sōzmah Qal‘ah;36.099;66.208;0
+#AI;South Hill
+South Hill Village;18.192;-63.088;0
+#AM;Gegharkunik
+Sotk;40.200;45.870;9
+#AM;Kotayk
+Solak;40.463;44.707;20
+#AO;Bíe
+Soma Cuanza;-13.505;17.364;0
+#AO;Lunda Sul
+Sombo;-8.745;20.983;0
+#AO;Malanje
+Soqueco;-9.262;15.810;0
+#AR;Chaco
+Capitán Solari;-26.802;-59.557;21
+#AR;Cordoba
+Villa de Soto;-30.855;-64.985;73
+#AR;Jujuy
+Palma Sola;-23.978;-64.303;53
+#AR;Salta
+Coronel Juan Solá;-23.467;-62.883;59
+#AT;Lower Austria
+Sollenau;47.898;16.248;55
+Sommerein;47.983;16.650;23
+Rosenau am Sonntagberg;48.008;14.739;12
+Sooss;47.985;16.217;11
+Sonnberg;48.541;16.057;6
+Sonntagberg;47.996;14.761;5
+#AT;Salzburg
+Sonnberg;47.417;13.317;7
+Sonnberg;47.450;12.733;7
+#AT;Styria
+Sommer;47.567;15.533;10
+Söchau;47.033;16.017;8
+Södingberg;47.107;15.172;8
+Sankt Nikolai im Sölktal;47.317;14.050;5
+Soboth;46.681;15.078;3
+#AT;Tyrol
+Mils bei Solbad Hall;47.283;11.533;44
+Söll;47.504;12.192;38
+Sölden;46.967;11.000;23
+#AT;Upper Austria
+Sonnberg im Mühlkreis;48.461;14.312;0
+#AT;Vorarlberg
+Sonntag;47.239;9.898;0
+#AU;New South Wales
+Caringbah South;-34.057;151.121;120
+South Penrith;-33.773;150.695;117
+Sans Souci;-33.990;151.133;102
+Tweed Heads South;-28.195;153.540;82
+South Tamworth;-31.110;150.923;66
+South Wentworthville;-33.819;150.963;63
+South Grafton;-29.708;152.926;62
+South Windsor;-33.618;150.804;59
+South Granville;-33.859;151.011;55
+South Coogee;-33.931;151.256;54
+South Hurstville;-33.978;151.106;51
+South West Rocks;-30.886;153.041;48
+Camden South;-34.083;150.695;44
+Strathfield South;-33.893;151.083;35
+South Turramurra;-33.749;151.113;30
+Cardiff South;-32.955;151.664;28
+South Kempsey;-31.123;152.833;23
+South Bowenfels;-33.517;150.117;20
+South Nowra;-34.903;150.598;18
+South Lismore;-28.816;153.256;18
+South Bathurst;-33.438;149.572;15
+South Albury;-36.087;146.909;15
+Soldiers Point;-32.711;152.070;14
+South Murwillumbah;-28.339;153.400;11
+Kotara South;-32.953;151.691;11
+Belmont South;-33.049;151.657;11
+Somersby;-33.367;151.283;10
+South Gundagai;-35.082;148.099;8
+South Golden Beach;-28.498;153.547;8
+Kincumber South;-33.487;151.377;7
+South Maroota;-33.504;150.957;5
+#AU;Northern Territory
+Katherine South;-14.468;132.258;18
+#AU;Queensland
+Southport;-27.967;153.398;330
+Rochedale South;-27.595;153.123;151
+South Brisbane;-27.480;153.020;87
+South Mackay;-21.163;149.178;65
+Southside;-26.210;152.647;56
+South Toowoomba;-27.571;151.946;56
+Caboolture South;-27.094;152.949;53
+Bundaberg South;-24.873;152.360;32
+South Gladstone;-23.862;151.268;32
+South Townsville;-19.266;146.833;29
+Soldiers Hill;-20.705;139.490;19
+Park Ridge South;-27.727;153.033;17
+South Maclean;-27.792;153.016;13
+South Kolan;-24.932;152.168;11
+South Mission Beach;-17.950;146.083;10
+South Nanango;-26.750;151.967;8
+South Ripley;-27.717;152.816;7
+South Bingera;-24.967;152.223;6
+Southbrook;-27.683;151.717;6
+Southern Cross;-20.026;146.181;5
+#AU;South Australia
+Somerton Park;-34.997;138.522;54
+South Plympton;-34.977;138.556;41
+Port Pirie South;-33.198;138.014;38
+Woodville South;-34.882;138.535;33
+Elizabeth South;-34.732;138.662;28
+Port Noarlunga South;-35.174;138.469;27
+Henley Beach South;-34.926;138.496;26
+Gawler South;-34.607;138.744;24
+South Brighton;-35.028;138.528;24
+Glenelg South;-34.990;138.514;22
+Risdon Park South;-33.211;137.995;21
+Payneham South;-34.905;138.644;16
+Solomontown;-33.185;138.024;15
+Kingston South East;-36.831;139.852;13
+Semaphore South;-34.850;138.479;10
+Goolwa South;-35.515;138.781;10
+#AU;Tasmania
+South Hobart;-42.895;147.309;52
+South Launceston;-41.455;147.146;45
+Somerset;-41.041;145.831;38
+Sorell;-42.782;147.563;28
+Port Sorell;-41.167;146.553;19
+South Arm;-43.026;147.422;8
+South Spreyton;-41.257;146.350;5
+#AU;Victoria
+Narre Warren South;-38.044;145.292;309
+South Yarra;-37.838;144.991;252
+South Morang;-37.650;145.100;250
+Southbank;-37.823;144.964;226
+Hawthorn South;-37.833;145.037;212
+Wantirna South;-37.883;145.217;208
+Frankston South;-38.166;145.136;188
+Clayton South;-37.933;145.117;134
+Springvale South;-37.967;145.150;128
+Caulfield South;-37.896;145.026;123
+Vermont South;-37.857;145.183;120
+Somerville;-38.217;145.167;118
+South Melbourne;-37.833;144.967;115
+Melton South;-37.708;144.575;114
+Blackburn South;-37.840;145.155;109
+Pascoe Vale South;-37.740;144.946;99
+Oakleigh South;-37.924;145.091;99
+Box Hill South;-37.832;145.121;83
+Capel Sound;-38.367;144.879;52
+Croydon South;-37.816;145.278;48
+Kilsyth South;-37.820;145.316;29
+Soldiers Hill;-37.550;143.859;28
+South Kingsville;-37.830;144.871;19
+Somers;-38.381;145.159;19
+Werribee South;-37.947;144.717;18
+Cranbourne South;-38.135;145.240;16
+Belgrave South;-37.933;145.333;16
+Neerim South;-38.017;145.954;16
+Sorrento;-38.340;144.741;15
+Langwarrin South;-38.189;145.194;12
+South Geelong;-38.162;144.356;10
+Lockwood South;-36.844;144.158;10
+Lysterfield South;-37.958;145.273;9
+Gisborne South;-37.541;144.605;8
+Yinnar South;-38.383;146.383;7
+Warrandyte South;-37.759;145.245;6
+Red Hill South;-38.383;145.033;6
+South Wharf;-37.825;144.952;6
+Traralgon South;-38.290;146.546;5
+Tanjil South;-38.117;146.250;5
+Moe South;-38.213;146.252;5
+#AU;Western Australia
+Southern River;-32.107;115.959;129
+South Perth;-31.983;115.867;126
+South Hedland;-20.407;118.601;110
+South Bunbury;-33.349;115.634;81
+Sorrento;-31.825;115.752;71
+South Lake;-32.111;115.839;58
+South Kalgoorlie;-30.765;121.473;48
+Somerville;-30.770;121.454;44
+South Guildford;-31.912;115.968;32
+South Fremantle;-32.069;115.755;30
+South Yunderup;-32.585;115.780;29
+South Carnarvon;-24.893;113.658;10
+Southern Cross;-31.227;119.324;7
+#AX;Ålands skärgård
+Sottunga;60.130;20.667;1
+#AZ;Ağstafa
+Soyugbulag;41.323;45.270;11
+#AZ;Neftçala
+Sovetabad;39.337;49.214;43
+#BA;Federation of B&H
+Solina;44.562;18.693;48
+#BA;Srpska
+Sokolac;43.938;18.801;88
+Velika Sočanica;44.885;17.923;15
+#BD;Barisal Division
+South Galāibhānga;22.949;90.408;7
+#BE;Wallonia
+Sombreffe;50.529;4.601;75
+Vaux-sous-Chèvremont;50.603;5.633;65
+Somme-Leuze;50.337;5.367;45
+Sougné-Remouchamps;50.482;5.708;44
+Souvret;50.449;4.346;42
+Solre-sur-Sambre;50.308;4.154;26
+Hermalle-sous-Argenteau;50.712;5.678;26
+Somzée;50.295;4.482;17
+Hermalle-sous-Huy;50.559;5.364;15
+Soy;50.286;5.512;14
+Soye;50.450;4.730;12
+Clermont-sous-Huy;50.570;5.392;11
+Sorinnes;50.259;4.981;9
+Soiron;50.591;5.791;9
+Jodoigne-Souveraine;50.709;4.838;8
+Solre-Saint-Géry;50.216;4.248;7
+Sovet;50.297;5.035;7
+Soheit-Tinlot;50.484;5.389;6
+Sorée;50.399;5.124;6
+Biesme-sous-Thuin;50.322;4.309;6
+Sommière;50.275;4.849;5
+#BF;Plateau-Central
+Sourgoubila;12.415;-1.806;0
+#BG;Burgas
+Sozopol;42.418;27.696;45
+#BJ;Atlantique
+So-Ava;6.492;2.402;0
+#BM;Sandys
+Somerset;32.298;-64.868;10
+#BM;Southampton
+Southampton Parish;32.252;-64.855;66
+#BO;Chuquisaca Department
+Sotomayor;-19.340;-64.999;0
+#BO;La Paz Department
+Sorata;-15.773;-68.650;22
+#BR;Bahia
+Sobrado;-9.296;-40.819;122
+Marcionílio Souza;-13.003;-40.531;93
+#BR;Ceará
+Sobral;-3.686;-40.350;2165
+#BR;Mato Grosso do Sul
+Sonora;-17.577;-54.758;145
+#BR;Minas Gerais
+Martins Soares;-20.257;-41.877;84
+Soledade de Minas;-22.060;-45.045;56
+Sobrália;-19.235;-42.098;51
+#BR;Paraná
+Teixeira Soares;-25.368;-50.461;95
+Coronel Domingos Soares;-26.228;-52.032;56
+#BR;Paraíba
+Sobrado;-7.145;-35.236;82
+Sossêgo;-6.769;-36.253;33
+#BR;Pará
+Castelo dos Sonhos;-8.317;-55.100;120
+#BR;Pernambuco
+Solidão;-7.600;-37.652;52
+#BR;Piauí
+Socorro do Piauí;-7.863;-42.503;41
+#BR;Rio Grande do Norte
+Senador Elói de Souza;-6.036;-35.693;60
+#BR;Rio Grande do Sul
+Sobradinho;-29.421;-53.029;142
+Faxinal do Soturno;-29.575;-53.445;67
+Passo do Sobrado;-29.748;-52.275;60
+Marques de Souza;-29.328;-52.093;40
+#BR;Santa Catarina
+Palma Sola;-26.348;-53.278;76
+#BR;São Paulo
+Socorro;-23.685;-46.714;381
+#BR;Tocantins
+Rio Sono;-9.344;-47.902;48
+#BS;South Eleuthera
+Rock Sound;24.866;-76.160;10
+#BW;Sowa Town
+Sowa;-20.564;26.224;29
+#BY;Grodnenskaya
+Soly;54.513;26.194;18
+Sopotskin;53.832;23.656;9
+#BY;Minsk
+Sonechny;53.970;27.621;12
+#BZ;Cayo District
+San Jose Soccoths;17.085;-89.130;24
+#CA;Alberta
+Somerset;50.896;-114.086;83
+South Terwillegar;53.440;-113.579;75
+Southwood;50.956;-114.085;61
+Callingwood South;53.500;-113.625;56
+South Calgary;51.028;-114.104;45
+Southview;51.033;-113.983;16
+Rural North East South Sturgeon;53.619;-113.327;6
+#CA;British Columbia
+South Surrey;49.050;-122.792;772
+South Granville;49.260;-123.139;248
+Dunbar-Southlands;49.242;-123.188;212
+South Slope;49.217;-123.000;128
+South Clearbrook;49.041;-122.328;101
+South Cambie;49.250;-123.117;80
+East Newton South;49.129;-122.809;79
+South Arm;49.140;-123.125;75
+Marpole South;49.206;-123.132;72
+South End;49.152;-123.934;25
+East Sooke;48.366;-123.684;15
+South Lynnmour;49.307;-123.043;14
+Sorrento;50.878;-119.471;13
+South Pender Harbour;49.622;-124.025;12
+Englishman River South;49.282;-124.282;7
+Sointula;50.631;-127.018;5
+#CA;Manitoba
+Assiniboine South;49.859;-97.267;358
+River Park South;49.811;-97.106;135
+South Pointe;49.779;-97.180;75
+Southdale;49.848;-97.070;64
+South Tuxedo;49.852;-97.220;34
+South River Heights;49.853;-97.187;26
+Souris;49.617;-100.261;19
+St. Vital Perimeter South;49.782;-97.094;18
+Ridgewood South;49.845;-97.303;17
+Southboine;49.862;-97.300;14
+Southland Park;49.850;-97.042;11
+Wilkes South;49.828;-97.280;8
+Transcona South;49.879;-97.004;6
+#CA;New Brunswick
+Sunbury-York South;45.838;-66.610;75
+Southwood Park;45.925;-66.626;27
+Southern Victoria;46.774;-67.721;26
+South End;45.267;-66.055;24
+South Bay;45.255;-66.145;10
+#CA;Newfoundland and Labrador
+Southlands;47.493;-52.824;53
+Humber Arm South;49.009;-58.135;15
+Bay St. George South;48.228;-58.842;11
+South River;47.523;-53.279;7
+#CA;Nova Scotia
+Halifax South End;44.629;-63.577;199
+Southdale;44.665;-63.549;29
+South Bar;46.202;-60.201;7
+#CA;Ontario
+South Riverdale;43.649;-79.336;279
+Agincourt South-Malvern West;43.789;-79.266;238
+South Parkdale;43.637;-79.439;218
+Lawrence Park South;43.717;-79.406;152
+Cabbagetown-South St.James Town;43.668;-79.366;117
+Doon South;43.378;-80.431;115
+Forest Hill South;43.695;-79.414;107
+South Huron;43.317;-81.516;100
+Grand River South;43.450;-80.404;96
+Kingsway South;43.654;-79.511;93
+Greenwood/St. Lawrence South;44.267;-76.445;65
+Parry Sound;45.347;-80.035;63
+Southdale;43.434;-80.491;53
+Southwood;43.344;-80.331;48
+South River;45.833;-79.383;11
+#CA;Prince Edward Island
+Southport;46.227;-63.104;34
+Souris;46.350;-62.249;11
+#CA;Quebec
+Ile-des-Soeurs;45.460;-73.548;205
+Val-des-Sources;45.767;-71.932;71
+Sainte-Anne-de-Sorel;46.052;-73.070;27
+Sainte-Sophie;45.817;-73.899;16
+Saint-Joseph-de-Sorel;46.033;-73.116;16
+Sainte-Sophie-de-Lévrard;46.429;-72.111;7
+Sainte-Sophie-d'Halifax;46.136;-71.729;6
+#CA;Saskatchewan
+U of S Lands South Management Area;52.127;-106.620;11
+Southey;50.933;-104.501;8
+#CG;Sangha
+Souanké;2.060;14.132;57
+#CH;Fribourg
+Sorens;46.669;7.052;8
+#CH;Geneva
+Soral;46.144;6.043;7
+#CH;Ticino
+Sorengo;45.998;8.938;16
+Ronco sopra Ascona;46.146;8.728;7
+#CH;Vaud
+Sottens;46.655;6.742;2
+Valeyres-sous-Montagny;46.799;6.611;0
+#CH;Zurich
+Sonnhalde;47.453;8.461;20
+Adliswil / Sood;47.319;8.524;15
+Oberengstringen / Sonnenberg;47.412;8.461;15
+Bülach / Soligänter;47.526;8.541;14
+Adliswil / Sonnenberg;47.310;8.521;13
+Affoltern / Sonnenberg;47.281;8.460;13
+Dübendorf / Sonnenberg;47.395;8.632;10
+Seen (Kreis 3) / Sonnenberg;47.490;8.770;7
+#CI;Abidjan Autonomous District
+Songon;5.320;-4.254;150
+#CI;Bas-Sassandra District
+Soumahorodougou;5.209;-6.547;40
+Sokozoa;6.243;-6.617;29
+Soublaké;4.369;-7.455;9
+Soklodogba;4.868;-7.576;6
+#CI;Comoé District
+Songan;6.109;-3.208;129
+Soukoussoukou;6.475;-3.341;25
+#CI;Denguélé District
+Mahandiana-Soukourani;10.245;-6.677;39
+Sokoro;10.204;-7.832;29
+Sokouraba;10.114;-7.060;16
+Sokorodougou;9.028;-7.584;15
+#CI;Goh-Djiboua
+Grobia Souané;5.851;-5.489;40
+Boé Sowada;6.355;-5.673;30
+Soubrélilié;6.005;-5.432;8
+Solokou;6.439;-5.962;8
+#CI;Lacs District
+Songassou;6.632;-4.618;24
+Sokokro;7.069;-4.599;18
+Soh Nguessankro;7.050;-4.519;9
+Soungassi;6.628;-4.568;7
+Soungra;6.913;-4.563;5
+Somlakro;7.397;-4.997;5
+#CI;Lagunes District
+Soribadougou;6.549;-3.777;48
+Soukou-Obou;5.730;-4.621;29
+Sokrogbo;6.044;-4.965;25
+#CI;Montagnes
+Sandougou Soba;7.601;-7.479;25
+Soba;7.806;-7.317;25
+Souampleu;7.012;-8.038;23
+Souébli;7.377;-7.407;20
+Soapleu;7.186;-7.550;19
+Souapleu;6.744;-8.363;19
+Sopleu;7.156;-8.243;17
+Sokourala;7.850;-7.758;16
+Souakpé;7.359;-7.310;14
+Sogalé;7.275;-8.117;10
+Somba;7.808;-7.469;8
+Sohouba;7.762;-7.394;6
+#CI;Sassandra-Marahoue
+Sobédoufla;7.735;-6.402;30
+Sofibouafla;7.463;-5.979;12
+#CI;Savanes District
+Sodesucre Village;9.507;-5.278;99
+Village Sodesucre;9.606;-5.279;32
+Soloni;10.112;-5.567;28
+Sokourani;9.298;-6.665;26
+Sokoro;9.532;-5.222;25
+Sowo;9.604;-5.658;22
+Sorodi;10.069;-5.434;20
+Village-Sodefel;9.622;-5.315;17
+Souwaha;9.979;-5.884;15
+Sonzoriso;9.023;-5.886;14
+Solokaha;8.977;-5.641;14
+Solognougou;10.135;-6.072;13
+Sogo;9.653;-6.293;13
+Sokolo;8.943;-4.248;12
+Soliyaga;9.950;-5.999;12
+Sorobono;10.524;-6.326;11
+Sologo;9.348;-5.665;9
+Sokpokaha;9.173;-5.680;7
+Souhouo;10.109;-6.104;7
+Soungoukaha;9.631;-5.460;5
+#CI;Vallée du Bandama District
+Ayaou-Sokpa;7.421;-5.614;119
+Satama-Sokoura;7.900;-4.364;47
+Satama-Sokoro;7.898;-4.530;43
+Sokala-Sobara;8.442;-4.514;32
+Soungbonon-Bambarasso;8.533;-4.550;17
+Karankono-Sobara;8.222;-4.086;16
+Diendana-Sokoura;8.152;-4.383;15
+Sokorogo;8.312;-4.596;15
+Bakoro-Sobara;8.390;-4.727;15
+Sokala-Djélisso;8.352;-4.545;13
+Sindéré-Sokoro;8.730;-4.762;13
+Kadiéoulé-Sourdian;8.410;-4.544;13
+Naolo-Sobara;8.500;-4.617;13
+Sourkoudougou;8.409;-4.697;12
+Kawolo-Sobara;8.300;-4.517;11
+Broubrou-Sokoura;8.524;-4.311;11
+Souafé Kan;7.673;-5.555;11
+Sola-Boni-Broukro;7.585;-5.224;10
+Sobolo;8.388;-4.298;10
+Souafouè-Djahan;7.589;-5.372;10
+Sokolo;8.389;-4.101;10
+Bidiala-Sobara;8.404;-4.138;9
+Sokobo;7.592;-5.310;9
+Souafoué-Djéhou;7.599;-5.378;8
+Souleymanekaha;8.251;-4.825;8
+Soro;7.708;-5.547;8
+Soh Kouamikro;7.665;-4.761;7
+Priké Somolo;7.935;-5.215;7
+Sokoro;7.845;-4.948;7
+Souafoué-Djacohou;7.587;-5.356;7
+Sougbono;8.567;-4.683;7
+Lomo-Soukpèbo;7.521;-5.220;7
+Souafouè-Kouékro;7.586;-5.385;7
+Somalassou;7.736;-4.838;6
+Kadiéoulé-Sobara;8.426;-4.553;6
+Fangoli-Sokoro;8.260;-4.374;6
+Fangoli-Sokoura;8.199;-4.387;6
+Soussoubo;7.741;-5.214;5
+Souayeri;8.489;-4.604;5
+#CI;Woroba
+Sononzo;8.626;-6.130;86
+Soukourougban;7.849;-5.935;57
+Soko;8.337;-6.983;36
+Soungasa;8.019;-6.156;35
+Somokoro;8.480;-6.000;32
+Soba;8.565;-6.615;31
+Sorotona;8.093;-7.128;19
+Soula;8.361;-7.998;16
+Sokourala;8.328;-7.509;14
+Sounoukana;8.311;-5.918;13
+Kan-sokoura;8.822;-6.271;11
+Souatiesso;7.951;-7.533;11
+Sorifuro;9.035;-6.284;11
+Soukourala;8.073;-6.164;11
+Soundougoutou;8.078;-5.714;9
+Somana;8.101;-6.496;8
+Souloumana;8.021;-6.391;7
+Silakoro-Sokourala;8.901;-7.612;7
+Somina;7.907;-6.712;6
+Sokoura;8.101;-6.592;5
+#CI;Zanzan District
+Soko;7.992;-2.744;84
+Bandakanyi-Sokoura;8.111;-3.628;46
+Sorobango;8.172;-2.708;44
+Souleman;7.494;-3.123;26
+Songori;8.111;-2.879;19
+Soménassé;8.374;-3.758;13
+Soyakrou;7.249;-3.048;11
+N'Détiesso-Sokoura;7.474;-2.944;10
+Siengui-Sogo;7.921;-3.205;10
+Sokola;8.232;-2.831;9
+Sorobo;8.083;-2.979;8
+Sotité;9.333;-3.167;6
+Sogovagné;8.036;-3.168;6
+Saota-Sokoro;9.677;-4.143;6
+#CM;Adamaoua
+Somié;6.458;11.433;20
+#CN;
+Songzhanzai;22.495;113.913;21
+#CN;Beijing
+Songzhuang;39.947;116.726;0
+#CN;Chongqing
+Songgai;29.058;105.892;143
+Songnong;28.676;109.105;53
+#CN;Fujian
+Songyuan;27.527;118.777;0
+Songxi;26.265;116.945;0
+Songkou;26.144;116.887;0
+Songkou;25.804;118.585;0
+Songqi;26.639;119.669;0
+Songxia;25.764;119.594;0
+Songji;26.577;118.740;0
+#CN;Gansu
+Songshu;34.933;106.057;116
+Songping;33.603;105.911;53
+#CN;Guangdong
+Southeast Gate;22.585;113.883;72
+Haihua Park (Southwest gate);22.564;113.887;10
+Songyuan;24.736;116.380;0
+Songkou;24.502;116.408;0
+Songbai;22.481;111.881;0
+Songgui;22.903;111.764;0
+Songzhu;20.856;110.058;0
+Songdong;24.530;116.460;0
+Songnan;24.498;116.416;0
+Songkeng;23.183;114.914;0
+#CN;Guizhou
+Songkan;28.550;106.860;44
+#CN;Hebei
+Songying;38.026;114.626;0
+#CN;Heilongjiang
+Songzhan;46.221;125.626;0
+Songshugou;49.341;128.630;0
+Songhuajiang;46.037;127.326;0
+Songfengshan;45.402;127.431;0
+Songjiang;46.834;130.432;0
+Songnan;45.877;128.800;0
+Songbei;45.808;126.547;0
+#CN;Henan
+Song Xian;34.132;112.080;0
+Songji;33.464;113.973;0
+#CN;Hubei
+Songmuping;30.133;111.479;0
+Songhe;31.196;113.284;0
+Songbu;31.063;114.793;0
+#CN;Hunan
+Souziqiu;29.543;110.363;0
+Songmutang;28.319;112.082;0
+Songbo;25.109;111.455;0
+#CN;Jiangsu
+Songzhuang;34.783;119.140;0
+Songqiao;32.643;119.304;0
+Songlong;31.162;120.638;0
+#CN;Jiangxi
+Songshi;27.774;116.915;0
+Songshan;27.632;114.659;0
+Songhu;28.379;115.650;0
+Songbu;28.733;115.493;0
+Songhu;27.908;116.474;0
+Songfeng;28.360;118.394;0
+Songxi;29.307;115.107;0
+#CN;Jilin
+Songshu;42.044;127.107;0
+Songjiang;42.578;128.334;0
+Songjiang;42.226;127.356;0
+Songjiao;42.304;127.278;0
+#CN;Qinghai
+Zhiqing Songduo;33.433;101.433;0
+#CN;Shandong
+Songshan;37.410;120.861;0
+Songcun;37.074;122.010;0
+#CN;Sichuan
+Songmai;28.715;99.286;0
+#CN;Tibet
+Sozhug;29.423;91.873;0
+#CN;Yunnan
+Songyang;25.325;103.030;0
+#CN;Zhejiang
+Songyuan;27.622;119.059;0
+Songxia;30.098;120.841;0
+Songcun;29.725;118.901;0
+Song’ao;29.612;121.686;0
+#CO;Antioquia
+Sopetrán;6.502;-75.743;0
+#CO;Bolívar
+Soplaviento;10.393;-75.141;81
+#CO;Boyacá
+Soatá;6.334;-72.683;109
+Socha Viejo;5.982;-72.715;34
+Socotá;6.040;-72.635;22
+Sotaquirá;5.765;-73.248;14
+Santa Sofía;5.709;-73.604;11
+Somondoco;4.985;-73.432;10
+Soracá;5.501;-73.333;8
+Sora;5.565;-73.450;5
+Socha;5.997;-72.691;0
+#CO;Caquetá
+Solano;0.699;-75.254;103
+Solita;0.875;-75.619;0
+#CO;Chocó
+Bahía Solano;6.226;-77.404;94
+#CO;Cundinamarca
+Sopó;4.907;-73.938;84
+#CO;Córdoba
+San Andrés de Sotavento;9.145;-75.509;0
+#CO;Nariño
+Sotomayor;1.495;-77.521;87
+#CO;Santander Department
+Palmas del Socorro;6.408;-73.288;7
+#CU;Artemisa
+Soroa;22.798;-83.013;72
+#CV;Boa Vista
+Bom Sossego;16.177;-22.918;17
+#CV;São Vicente
+Monte Sossego;16.878;-24.988;42
+Chã de Monte Sossego;16.875;-24.988;16
+Alto Solarine;16.889;-24.983;7
+#CW;
+Dorp Soto;12.277;-69.112;22
+#CY;Limassol
+Sotíra;34.712;32.863;44
+#CZ;Central Bohemia
+Sokoleč;50.098;15.107;8
+#CZ;Hradec Králové Region
+Sobotka;50.467;15.176;23
+Solnice;50.204;16.238;21
+Provodov-Šonov;50.387;16.108;12
+#CZ;Liberec Region
+Sosnová;50.655;14.532;7
+#CZ;Moravian-Silesian Region
+Soběšovice;49.727;18.463;10
+#CZ;Olomouc Region
+Sobotín;50.010;17.091;12
+Soběchleby;49.479;17.652;6
+#CZ;Pardubice Region
+Sopotnice;50.059;16.345;9
+Sobětuchy;49.931;15.763;6
+#CZ;Plzeň Region
+Soběkury;49.576;13.239;6
+#CZ;South Bohemian Region
+Soběslav;49.260;14.719;73
+#CZ;South Moravian
+Sokolnice;49.114;16.722;18
+Sobůlky;49.020;17.079;9
+Šošůvka;49.411;16.752;7
+Sobotovice;49.060;16.557;7
+#CZ;Zlín
+Hutisko-Solanec;49.429;18.218;20
+Soláň;49.396;18.246;10
+#DE;Baden-Wurttemberg
+Sontheim an der Brenz;48.552;10.291;57
+Sölden;47.933;7.817;12
+#DE;Bavaria
+Sonnefeld;50.217;11.133;53
+Soyen;48.108;12.210;27
+Söchtenau;47.931;12.230;26
+Sontheim;48.007;10.355;25
+Solnhofen;48.896;10.996;18
+Sommerhausen;49.704;10.026;17
+Sonnen;48.683;13.717;15
+Sommerach;49.829;10.208;14
+Sommerkahl;50.070;9.257;12
+Sondheim vor der Rhön;50.465;10.157;10
+Sonderhofen;49.593;10.002;8
+#DE;Brandenburg
+Sonnewalde;51.692;13.647;37
+Sonnenberg;53.019;13.088;9
+#DE;Hesse
+Bad Soden-Salmünster;50.276;9.367;140
+Solms;50.536;8.407;132
+Bad Sooden-Allendorf;51.271;9.975;89
+Sontra;51.072;9.936;86
+Sonnenberg;50.098;8.262;80
+Södel;50.394;8.805;24
+#DE;Lower Saxony
+Söhlde;52.189;10.232;84
+Sögel;52.841;7.519;68
+Sottrum;53.114;9.232;61
+Soderstorf;53.143;10.148;15
+Soltendieck;52.874;10.762;11
+Söllingen;52.090;10.925;7
+#DE;North Rhine-Westphalia
+Sölderholz;51.482;7.593;59
+Sölde;51.497;7.588;56
+Sonsbeck;51.607;6.379;54
+#DE;Rheinland-Pfalz
+Bad Sobernheim;49.786;7.651;65
+Sohren;49.933;7.317;36
+Sörgenloch;49.883;8.201;12
+Sonnenberg-Winnenberg;49.667;7.283;5
+Sommerloch;49.877;7.760;4
+Sörth;50.700;7.683;2
+Sosberg;50.083;7.333;2
+Sonnschied;49.817;7.383;1
+Sohrschied;49.900;7.350;1
+Sommerau;49.717;6.733;1
+#DE;Saxony
+Sohland;51.041;14.419;77
+Sosa;50.499;12.651;22
+Sohland am Rotstein;51.116;14.784;14
+#DE;Saxony-Anhalt
+Sommersdorf;52.167;11.083;11
+Söllichau;51.635;12.647;9
+Solpke;52.506;11.286;6
+#DE;Schleswig-Holstein
+Sörup;54.717;9.667;41
+Sommerland;53.804;9.537;8
+Sollerup;54.573;9.320;5
+Sophienhamm;54.274;9.462;4
+Sollwitt;54.600;9.217;3
+Sönnebüll;54.633;9.000;2
+Sören;54.203;9.998;2
+Elisabeth-Sophien-Koog;54.517;8.883;0
+#DE;Thuringia
+Sollstedt;51.310;10.488;32
+Sonneborn;50.993;10.592;13
+Solkwitz;50.700;11.667;1
+Sollstedt;51.417;10.533;0
+#DK;Capital Region
+Søvang;55.569;12.616;18
+#DK;Central Jutland
+Solbjerg;56.043;10.086;48
+Søften;56.238;10.085;32
+#DK;South Denmark
+Søndersø;55.485;10.255;34
+Sønder Bjert;55.453;9.567;23
+#DK;Zealand
+Solrød Strand;55.533;12.222;173
+Sorø;55.432;11.555;80
+Solrød;55.536;12.183;20
+Søllested;54.810;11.271;13
+#DM;Saint Mark Parish
+Soufrière;15.234;-61.359;14
+#DO;Puerto Plata
+Sosúa;19.752;-70.520;77
+#EC;Los Ríos
+Antonio Sotomayor;-1.642;-79.802;0
+#EE;Ida-Virumaa
+Sonda;59.344;26.836;6
+#EE;Lääne-Virumaa
+Sõmeru;59.361;26.438;14
+#EE;Tartu
+Soinaste;58.339;26.690;14
+#ES;Andalusia
+Sorbas;37.098;-2.123;27
+Sorihuela del Guadalimar;38.241;-3.054;12
+Sorvilán;36.795;-3.268;7
+Somontín;37.392;-2.388;6
+Soportújar;36.929;-3.405;3
+Solana de Torralba;37.988;-3.172;2
+#ES;Aragon
+Sobradiel;41.739;-1.038;8
+Sos del Rey Católico;42.497;-1.215;7
+Sopeira;42.316;0.746;0
+#ES;Asturias
+Soto del Barco;43.533;-6.070;41
+Pola de Somiedo;43.093;-6.256;15
+#ES;Balearic Islands
+Sóller;39.766;2.715;140
+Son Servera;39.621;3.360;122
+Son Ferriol;39.567;2.717;79
+Son Ferrer;39.497;2.501;61
+Son Roca;39.604;2.607;50
+Port de Sóller;39.797;2.696;29
+Son Sardina;39.620;2.657;17
+Son Espanyol;39.630;2.639;7
+Son Anglada;39.600;2.617;6
+#ES;Basque Country
+Sopela;43.379;-2.983;124
+Sopuerta;43.262;-3.155;24
+Sondika;43.300;-2.924;0
+#ES;Canary Islands
+Soo;29.099;-13.622;6
+#ES;Cantabria
+Solórzano;43.382;-3.588;11
+#ES;Castille and León
+Sotillo de la Adrada;40.291;-4.584;42
+Soto de la Vega;42.332;-5.882;19
+Solosancho;40.553;-4.905;10
+Soto y Amío;42.775;-5.887;10
+Sotoserrano;40.435;-6.033;7
+Sotresgudo;42.579;-4.177;6
+Sotillo de la Ribera;41.777;-3.825;6
+Santa Colomba de Somoza;42.445;-6.245;5
+Sorihuela;40.444;-5.678;4
+Almenar de Soria;41.682;-2.201;3
+Sobradillo;40.918;-6.797;3
+Sotalbo;40.542;-4.845;3
+Retortillo de Soria;41.311;-2.982;2
+Sotillo del Rincón;41.932;-2.603;2
+Cubo de la Solana;41.602;-2.422;2
+Soto de Cerrato;41.953;-4.430;2
+Sotragero;42.410;-3.713;2
+Nava de Sotrobal;40.890;-5.286;2
+Sotobañado y Priorato;42.590;-4.442;2
+Sotosalbos;41.035;-3.941;1
+Solarana;41.972;-3.659;1
+Gallegos de Sobrinos;40.717;-5.112;1
+Torrubia de Soria;41.630;-2.092;1
+Villaescusa la Sombría;42.415;-3.418;1
+Fuentelsaz de Soria;41.866;-2.415;0
+Sotillo;41.258;-3.637;0
+Soliedra;41.469;-2.382;0
+Sordillos;42.462;-4.107;0
+Herrera de Soria;41.763;-3.012;0
+Portillo de Soria;41.635;-2.121;0
+Sobrado;42.517;-6.850;0
+#ES;Castille-La Mancha
+Socuéllamos;39.286;-2.792;132
+Sonseca;39.677;-3.974;113
+Socovos;38.332;-1.985;19
+Sotillo de las Palomas;40.104;-4.827;2
+Galve de Sorbe;41.217;-3.183;1
+Solanillos del Extremo;40.751;-2.698;1
+Sotodosos;40.921;-2.392;1
+Somolinos;41.246;-3.060;0
+#ES;Catalonia
+Solsona;41.994;1.517;83
+Sort;42.413;1.130;22
+Soses;41.533;0.483;16
+Sora;42.112;2.161;0
+#ES;Extremadura
+Solana de los Barros;38.725;-6.539;26
+#ES;Galicia
+Sober;42.461;-7.586;30
+Sobrado;43.039;-8.028;23
+Sobradelo;42.583;-8.783;19
+Somozas;43.533;-7.933;14
+#ES;La Rioja
+Rincón de Soto;42.235;-1.852;35
+San Vicente de la Sonsierra;42.563;-2.761;12
+Sorzano;42.343;-2.529;3
+Soto en Cameros;42.286;-2.426;2
+Sojuela;42.370;-2.545;1
+Torrecilla sobre Alesanco;42.408;-2.834;1
+#ES;Madrid
+Soto del Real;40.753;-3.780;87
+Sol;40.417;-3.703;82
+Soto de Viñuelas;40.610;-3.689;20
+Somosierra;41.133;-3.582;0
+#ES;Navarre
+Sorlada;42.615;-2.215;0
+#ES;Valencia
+Sollana;39.278;-0.382;45
+Albalat dels Sorells;39.544;-0.346;35
+Soneja;39.817;-0.417;13
+Sot de Ferrer;39.800;-0.400;5
+Sot de Chera;39.633;-0.900;4
+#ET;Somali
+Gashamo Hawd Somali Ethiopia;8.120;45.346;29
+#FI;Kainuu
+Sotkamo;64.133;28.417;102
+#FI;Lapland
+Sodankylä;67.417;26.600;81
+#FI;North Savo
+Sonkajärvi;63.667;27.517;36
+#FI;South Ostrobothnia
+Soini;62.867;24.217;18
+#FI;Southwest Finland
+Somero;60.617;23.533;84
+#FI;Uusimaa
+Sörnäinen;60.186;24.965;150
+Soukka;60.142;24.671;81
+#FM;Yap State
+Sorol;8.143;140.394;0
+#FO;Vágar
+Sørvágur;62.072;-7.307;11
+#FR;Auvergne-Rhône-Alpes
+Sorbiers;45.491;4.442;75
+Collonges-sous-Salève;46.142;6.154;35
+Soucieu-en-Jarrest;45.678;4.704;34
+Pouilly-sous-Charlieu;46.146;4.113;28
+Solaize;45.640;4.840;24
+Souvigny;46.535;3.192;20
+Sourcieux-les-Mines;45.806;4.623;19
+Soyons;44.889;4.850;18
+Saint-Sorlin-en-Valloire;45.288;4.949;17
+Saint-Nizier-sous-Charlieu;46.153;4.124;16
+Lachapelle-sous-Aubenas;44.564;4.364;14
+Sonnaz;45.618;5.915;13
+Saint-Didier-sous-Riverie;45.596;4.606;12
+Solignac-sur-Loire;44.968;3.886;11
+Ville-sous-Anjou;45.373;4.851;11
+Saint-Jean-de-Soudain;45.568;5.429;11
+Saint-Sorlin-en-Bugey;45.886;5.367;11
+Sonnay;45.358;4.905;10
+Sail-sous-Couzan;45.735;3.969;10
+Saint-Sorlin-de-Vienne;45.467;4.933;8
+Saint-Jean-Soleymieux;45.501;4.039;7
+Saint-Symphorien-sous-Chomérac;44.719;4.704;7
+Saint-Sorlin;45.620;4.639;7
+Saint-Didier-sous-Aubenas;44.607;4.415;7
+Montpezat-sous-Bauzon;44.712;4.207;7
+La Sône;45.111;5.278;6
+Soleymieu;45.709;5.350;6
+Souzy;45.705;4.449;6
+Menthonnex-sous-Clermont;45.964;5.934;6
+Saint-Sorlin-de-Morestel;45.637;5.480;6
+Paray-sous-Briailles;46.290;3.365;5
+#FR;Bourgogne-Franche-Comté
+Sochaux;47.508;6.827;45
+Sornay;46.630;5.180;17
+Soucy;48.250;3.324;14
+Mont-sous-Vaudrey;46.979;5.603;12
+Saint-Berain-sous-Sanvignes;46.707;4.294;10
+Messia-sur-Sorne;46.662;5.512;8
+Sombernon;47.310;4.710;8
+Précy-sous-Thil;47.390;4.308;7
+Noiron-sous-Gevrey;47.194;5.079;7
+Lachapelle-sous-Chaux;47.705;6.821;7
+Varennes-sous-Dun;46.290;4.333;6
+Chassigny-sous-Dun;46.240;4.294;6
+Arc-sous-Cicon;47.051;6.380;6
+Sombacour;46.952;6.258;6
+Sougy-sur-Loire;46.856;3.391;5
+Saint-Léger-sous-Beuvray;46.923;4.101;5
+#FR;Brittany
+Bréal-sous-Montfort;48.048;-1.867;42
+Le Sourn;48.043;-2.989;20
+Montreuil-sous-Pérouse;48.152;-1.237;10
+Sougéal;48.510;-1.523;6
+Miniac-sous-Bécherel;48.285;-1.931;6
+Bréal-sous-Vitré;48.104;-1.061;6
+#FR;Centre-Val de Loire
+Pruniers-en-Sologne;47.317;1.667;23
+Sorigny;47.243;0.695;21
+Sours;48.410;1.599;21
+Sorel-Moussel;48.834;1.367;15
+Aunay-sous-Auneau;48.441;1.811;14
+Soings-en-Sologne;47.413;1.525;14
+Sainte-Solange;47.136;2.550;13
+Mur-de-Sologne;47.412;1.608;12
+Sonzay;47.527;0.462;12
+Souesmes;47.456;2.175;12
+Tour-en-Sologne;47.540;1.505;9
+Sougy;48.053;1.787;8
+Vignoux-sous-les-Aix;47.188;2.465;7
+Aunay-sous-Crécy;48.670;1.303;7
+Souvigné;47.522;0.397;6
+Soye-en-Septaine;47.027;2.489;6
+Fontaines-en-Sologne;47.509;1.550;6
+Souday;48.037;0.867;6
+Vernou-en-Sologne;47.501;1.680;5
+Montrieux-en-Sologne;47.554;1.726;5
+Souancé-au-Perche;48.267;0.855;5
+Gy-en-Sologne;47.344;1.582;5
+#FR;Corsica
+Sari-Solenzara;41.835;9.375;12
+Sotta;41.545;9.196;8
+Sorbo-Ocagnano;42.476;9.456;8
+Solaro;41.904;9.327;6
+#FR;Grand Est
+Soultz-Haut-Rhin;47.888;7.229;70
+Souffelweyersheim;48.635;7.741;63
+Soufflenheim;48.830;7.963;46
+Ham-sous-Varsberg;49.180;6.647;28
+Soultz-sous-Forêts;48.937;7.881;27
+Soultzmatt;47.962;7.238;22
+Ville-sous-la-Ferté;48.121;4.790;13
+Soucht;48.959;7.334;12
+Soultzeren;48.064;7.102;11
+Griesheim-sur-Souffel;48.636;7.669;11
+Solgne;48.965;6.294;11
+Sommedieue;49.084;5.464;10
+Sommerviller;48.632;6.376;10
+Sorcy-Saint-Martin;48.714;5.634;10
+Soultz-les-Bains;48.572;7.487;8
+Sommevoire;48.411;4.842;8
+Soppe-le-Bas;47.718;7.088;7
+Charmont-sous-Barbuise;48.408;4.173;7
+Vaux-sous-Aubigny;47.655;5.287;7
+Somme-Suippe;49.116;4.580;7
+Virey-sous-Bar;48.140;4.311;7
+Sondernach;47.998;7.074;6
+Soultzbach-les-Bains;48.038;7.204;6
+Soppe-le-Haut;47.732;7.061;6
+Soulosse-sous-Saint-Élophe;48.400;5.733;6
+Sommepy-Tahure;49.251;4.558;6
+Sormonne;49.811;4.566;5
+Hannonville-sous-les-Côtes;49.042;5.661;5
+Sommelonne;48.672;5.036;5
+#FR;Hauts-de-France
+Somain;50.360;3.281;123
+Noyelles-sous-Lens;50.431;2.872;75
+Loison-sous-Lens;50.438;2.853;57
+Solesmes;50.185;3.498;50
+Ailly-sur-Somme;49.929;2.196;34
+Saint-Valery-sur-Somme;50.183;1.633;28
+Souchez;50.393;2.740;22
+Athies-sous-Laon;49.574;3.684;22
+Villers-sous-Saint-Leu;49.212;2.395;20
+Solre-le-Château;50.174;4.089;18
+Wavrechain-sous-Denain;50.332;3.413;18
+Neuilly-sous-Clermont;49.344;2.410;18
+Bray-sur-Somme;49.941;2.718;14
+Saint-Souplet;50.056;3.532;13
+Aulnois-sous-Laon;49.614;3.605;13
+Gouy-sous-Bellonne;50.311;3.057;13
+Songeons;49.549;1.854;13
+Socx;50.936;2.424;10
+Jouy-sous-Thelle;49.334;1.976;9
+Neuville-sous-Montreuil;50.475;1.777;8
+Hangest-sur-Somme;49.981;2.064;7
+Thury-sous-Clermont;49.358;2.329;6
+Noyelles-sous-Bellonne;50.308;3.027;6
+Orvillers-Sorel;49.578;2.708;6
+Cléry-sur-Somme;49.957;2.887;5
+#FR;New Aquitaine
+Soyaux;45.641;0.198;112
+Soustons;43.752;-1.330;67
+La Souterraine;46.238;1.486;53
+Vouneuil-sous-Biard;46.573;0.270;44
+Soorts;43.665;-1.396;36
+Soubise;45.924;-1.009;31
+Soulac-sur-Mer;45.511;-1.125;30
+Sainte-Soulle;46.189;-1.016;28
+Saint-Yzan-de-Soudiac;45.141;-0.411;17
+Saint-Priest-sous-Aixe;45.817;1.100;15
+Soussans;45.056;-0.700;15
+Solignac;45.755;1.275;14
+Sorges;45.307;0.874;12
+Souraïde;43.342;-1.475;12
+Souprosse;43.789;-0.709;12
+Soumoulou;43.267;-0.190;11
+Sourzac;45.050;0.396;11
+Saint-Maurice-la-Souterraine;46.214;1.430;11
+Saint-Sornin-Lavolps;45.378;1.383;10
+Sore;44.324;-0.581;10
+Sornac;45.667;2.193;9
+Sort-en-Chalosse;43.683;-0.931;8
+Sommières-du-Clain;46.280;0.359;8
+Saint-Sornin;45.694;0.436;7
+Sos;44.043;0.141;7
+Moutiers-sous-Chantemerle;46.695;-0.618;7
+Saint-Sornin-Leulac;46.199;1.297;7
+Beaulieu-sous-Parthenay;46.576;-0.235;7
+Moutiers-sous-Argenton;46.954;-0.392;6
+Lignières-Sonneville;45.559;-0.183;6
+Soulignonne;45.777;-0.787;6
+Sonnac;45.839;-0.272;6
+Soumans;46.301;2.307;5
+Soursac;45.275;2.201;5
+#FR;Normandy
+Sourdeval;48.723;-0.922;31
+Soliers;49.134;-0.296;18
+Sottevast;49.524;-1.592;12
+Juvigny-sous-Andaine;48.552;-0.509;11
+Saint-Senier-sous-Avranches;48.684;-1.331;11
+Fontaine-sous-Jouy;49.067;1.292;8
+Sommervieu;49.293;-0.646;8
+Soligny-la-Trappe;48.614;0.536;7
+Monchaux-Soreng;49.949;1.594;7
+Sotteville-sous-le-Val;49.319;1.124;7
+Sommery;49.635;1.441;7
+Le Mesnil-sous-Jumièges;49.411;0.860;6
+Vattetot-sous-Beaumont;49.625;0.447;5
+Soumont-Saint-Quentin;48.978;-0.234;5
+#FR;Occitanie
+Le Soler;42.682;2.793;64
+Sommières;43.785;4.090;40
+Souillac;44.898;1.474;39
+Soues;43.207;0.099;32
+Sorède;42.531;2.957;29
+Sorèze;43.453;2.067;24
+Soual;43.556;2.117;21
+Salles-la-Source;44.436;2.515;19
+Saint-Amans-Soult;43.477;2.487;18
+Nages-et-Solorgues;43.791;4.230;14
+Saint-Lary-Soulan;42.817;0.322;11
+Sousceyrac;44.874;2.034;9
+Soubès;43.768;3.347;8
+Soturac;44.489;1.016;7
+Roquefort-sur-Soulzon;43.976;2.991;7
+Durfort-et-Saint-Martin-de-Sossenac;43.990;3.955;7
+Souvignargues;43.813;4.123;6
+Soueich;43.047;0.779;6
+Saint-Étienne-des-Sorts;44.188;4.706;5
+#FR;Pays de la Loire
+Les Sorinières;47.147;-1.530;67
+Soullans;46.796;-1.901;37
+Saint-Léger-sous-Cholet;47.093;-0.910;28
+Soucelles;47.569;-0.421;23
+Soudan;47.738;-1.306;22
+Beaulieu-sous-la-Roche;46.677;-1.611;18
+Solesmes;47.851;-0.302;13
+Soulaire;47.579;-0.553;13
+Soulaines-sur-Aubance;47.364;-0.523;12
+Saint-Martin sous Mouzeuil;46.460;-0.988;12
+Souligné-sous-Ballon;48.140;0.236;11
+Soulgé-sur-Ouette;48.061;-0.571;10
+Dissay-sous-Courcillon;47.665;0.471;10
+Sougé-le-Ganelon;48.318;-0.030;8
+Somloire;47.032;-0.608;8
+Villaines-sous-Malicorne;47.764;-0.099;8
+Souzay;47.236;-0.009;7
+Souligné-Flacé;47.974;0.013;7
+Saint-Mars-sous-Ballon;48.173;0.246;6
+Villaines-sous-Lucé;47.866;0.482;6
+Soulitré;48.011;0.456;6
+Dissé-sous-le-Lude;47.610;0.155;6
+Souvigné-sur-Sarthe;47.827;-0.389;6
+#FR;Provence-Alpes-Côte d'Azur
+Solliès-Pont;43.190;6.041;121
+Sophia Antipolis;43.622;7.047;91
+Entraigues-sur-la-Sorgue;44.003;4.927;72
+Sormiou;43.210;5.419;68
+Solliès-Toucas;43.206;6.025;48
+Sospel;43.878;7.448;30
+Solliès-Ville;43.183;6.038;22
+Camps-la-Source;43.386;6.096;14
+#FR;Île-de-France
+Carrières-sous-Poissy;48.950;2.041;155
+Saint-Brice-sous-Forêt;49.001;2.354;136
+Épinay-sous-Sénart;48.690;2.512;128
+Claye-Souilly;48.945;2.686;111
+La Ferté-sous-Jouarre;48.951;3.127;94
+Quincy-sous-Sénart;48.673;2.534;78
+Soisy-sur-Seine;48.649;2.452;76
+Souppes-sur-Loing;48.183;2.735;60
+Boissy-sous-Saint-Yon;48.554;2.212;38
+Briis-sous-Forges;48.624;2.121;34
+Saint-Soupplets;49.039;2.807;33
+Soignolles-en-Brie;48.654;2.700;21
+Sonchamp;48.576;1.878;16
+Sourdun;48.537;3.352;15
+Soisy-sur-École;48.476;2.493;14
+Solers;48.659;2.716;14
+Saint-Cyr-sous-Dourdan;48.567;2.033;10
+Villiers-sous-Grez;48.319;2.648;8
+Soisy-Bouy;48.512;3.295;8
+Villaines-sous-Bois;49.076;2.358;6
+Soindres;48.958;1.675;6
+Villeneuve-sous-Dammartin;49.035;2.641;6
+#GB;England
+Soho;51.514;-0.135;196
+Southsea;50.784;-1.091;185
+South Ruislip;51.555;-0.409;168
+South Norwood;51.399;-0.075;165
+Southgate;51.617;-0.100;145
+Sowerby Bridge;53.709;-1.909;99
+Soham;52.335;0.337;98
+Southwater;51.024;-0.352;87
+Sopwell;51.739;-0.330;77
+Lee-on-the-Solent;50.802;-1.202;72
+Southwell;53.078;-0.955;68
+Southam;52.253;-1.388;66
+Eaton Socon;52.218;-0.289;57
+Chipping Sodbury;51.538;-2.394;55
+Barrow upon Soar;52.752;-1.146;52
+South Molton;51.017;-3.833;51
+Sonning Common;51.519;-0.978;48
+Somerton;51.954;-1.276;42
+Southminster;51.662;0.830;40
+South Cave;53.770;-0.601;39
+Southwold;52.327;1.680;37
+Somersham;52.383;0.000;35
+South Petherton;50.948;-2.807;31
+South Collingham;53.133;-0.767;26
+South Cerney;51.673;-1.931;26
+South Hetton;54.799;-1.407;26
+South Brent;50.427;-3.834;26
+Southowram;53.710;-1.832;20
+Southchurch Village;51.540;0.729;20
+South Milford;53.777;-1.246;20
+South Nutfield;51.017;-0.133;19
+South Harefield;51.590;-0.480;19
+Southwick;51.297;-2.232;18
+North Somercotes;53.446;0.141;17
+Sonning;51.474;-0.912;16
+South Littleton;52.114;-1.890;16
+South Witham;52.765;-0.628;15
+Thorpe le Soken;51.856;1.166;14
+Southery;52.527;0.388;12
+South Wingfield;53.096;-1.440;11
+South Harting;50.969;-0.884;11
+South Chailey;50.938;-0.021;10
+Sole Street;51.386;0.378;10
+Southfleet;51.416;0.320;9
+South Zeal;50.726;-3.913;9
+South Mimms;51.696;-0.233;9
+Newton Solney;52.829;-1.583;7
+South Ferriby;53.676;-0.505;7
+South Kelsey;53.470;-0.431;6
+Great Somerford;51.544;-2.052;6
+Somerby;52.687;-0.850;5
+Temple Sowerby;54.635;-2.602;5
+South Creake;52.885;0.765;5
+South Luffenham;52.609;-0.612;5
+Southorpe;52.611;-0.405;0
+Southill;52.064;-0.324;0
+South Hill;50.533;-4.350;0
+South Bank;54.567;-1.150;0
+Bridge Sollers;52.077;-2.861;0
+#GB;Scotland
+Isle of South Uist;57.246;-7.333;18
+#GB;Wales
+Southgate;51.569;-4.090;20
+Solva;51.874;-5.197;7
+#GI;
+South District;36.114;-5.347;54
+#GM;Western
+Sinchu Sorry;13.388;-16.686;77
+Somita;13.206;-16.306;25
+#GR;Attica
+Káto Soúlion;38.168;24.016;21
+#GR;Central Macedonia
+Sochós;40.818;23.355;40
+Néo Soúli;41.094;23.644;21
+Sourotí;40.473;23.092;16
+Sosándra;40.999;22.033;10
+Sozópoli;40.277;23.147;5
+#GR;Crete
+Soúda;35.487;24.073;67
+#GR;East Macedonia and Thrace
+Souflí;41.192;26.299;41
+#GR;Peloponnese
+Sofikón;37.794;23.052;17
+Solomós;37.877;22.889;7
+#GR;South Aegean
+Soroní;36.362;28.003;13
+#GR;Thessaly
+Soúrpi;39.103;22.898;25
+Sofádes;39.333;22.100;0
+#GW;Gabú
+Sonaco;12.400;-14.483;28
+#HK;Islands
+Sok Kwu Wan;22.205;114.132;51
+#HK;Southern District
+South Wave Court;22.245;114.166;29
+#HK;Tuen Mun
+So Kwun Wat;22.376;114.007;145
+So Kwun Wat Tsuen;22.385;114.004;52
+#HK;Wong Tai Sin District
+Chuk Yuen South Estate;22.345;114.193;141
+#HK;Yau Tsim Mong District
+Sorrento;22.306;114.162;58
+#HN;Comayagua Department
+El Socorro;14.627;-87.905;11
+#HR;County of Osijek-Baranja
+Šodolovci;45.400;18.620;3
+#HR;Koprivnica-Križevci
+Sokolovac;46.111;16.706;4
+#HR;Virovitica-Podravina
+Sopje;45.801;17.742;4
+#HR;Vukovar-Srijem
+Soljani;44.950;18.970;9
+Sotin;45.298;19.095;6
+#HR;Zagreb
+Soblinec;45.864;16.154;10
+#HT;Centre
+Cerca la Source;19.167;-71.790;28
+#HT;Grand'Anse
+Sources Chaudes;18.484;-74.287;55
+#HU;Budapest
+Soroksár;47.405;19.124;140
+Soroksár-Ujtelep;47.416;19.132;60
+#HU;Bács-Kiskun
+Soltvadkert;46.579;19.394;77
+Solt;46.801;19.001;70
+Soltszentimre;46.771;19.287;12
+#HU;Fejér
+Soponya;47.015;18.453;20
+#HU;Nógrád
+Somoskőújfalu;48.164;19.823;20
+Sóshartyán;48.073;19.679;9
+#HU;Pest County
+Solymár;47.592;18.932;111
+Sóskút;47.407;18.822;38
+#HU;Somogy County
+Somogyvár;46.581;17.663;20
+Somogyudvarhely;46.174;17.189;10
+Somogyszil;46.519;17.998;7
+#HU;Szabolcs-Szatmár-Bereg
+Sóstóhegy;48.017;21.750;41
+Sóstófürdő;48.017;21.733;18
+#ID;Bali
+Banjar Soka Kaja;-8.524;115.009;0
+#ID;Banten
+Songgom;-6.563;105.743;0
+Sorongan;-6.758;105.748;0
+Sobang;-6.562;105.757;0
+Sorodot;-6.362;105.913;0
+Sobong;-6.381;106.010;0
+#ID;Central Java
+Sobo;-6.768;111.215;0
+Sogati;-7.328;108.683;0
+#ID;East Java
+Sokobanah;-6.890;113.435;0
+Sokarame;-7.084;114.286;0
+Sonogunting;-8.084;112.260;0
+Sonorejo;-7.181;111.623;0
+Songgon;-8.235;114.204;0
+Songgon Krajan;-8.237;114.206;0
+Sobo Krajan;-8.232;114.361;0
+Sobontoro;-6.801;111.864;0
+Solokuro;-6.933;112.356;0
+Sokobanteng;-8.081;111.708;0
+Soho;-8.114;111.653;0
+Soko;-8.142;111.770;0
+Sodo;-8.166;111.825;0
+Solok;-7.069;113.745;0
+Sokadan;-6.917;113.091;0
+Sorren Daya;-6.924;113.261;0
+Somorpenang;-6.995;114.061;0
+Sobo;-8.282;111.511;0
+#ID;East Nusa Tenggara
+Sokonaja;-8.592;121.952;0
+Sobo;-8.824;121.022;0
+Soa;-8.698;121.036;0
+Souktuanan;-10.816;123.083;0
+Sowau;-10.569;123.375;0
+Solor;-10.161;123.582;0
+Soba;-10.284;123.722;0
+Sonaf;-10.320;123.713;0
+Sonraen;-10.286;123.846;0
+Sopo;-9.774;124.475;0
+Sonlit;-9.680;124.740;0
+Solangbali;-8.277;124.349;0
+#ID;North Sulawesi
+Sonder;1.255;124.779;0
+#ID;North Sumatra
+Tuktuk Sonak;2.669;98.858;50
+Sondi;2.974;98.862;0
+Muara Soma;0.688;99.362;0
+#ID;Papua
+Sorendiweri;-0.734;135.736;0
+#ID;West Java
+Sodong Hilir;-7.489;108.051;0
+Solokpandan;-7.336;107.201;0
+Sopla;-7.521;108.675;0
+#ID;West Nusa Tenggara
+Sowa;-8.375;118.690;0
+Sondo;-8.745;118.665;0
+Soro;-8.557;118.238;0
+Soriutu;-8.519;118.323;0
+Sorinomo;-8.263;117.796;0
+Songkar B;-8.485;117.497;0
+Sobeok;-8.758;117.186;0
+#ID;West Sulawesi
+Somba;-3.377;118.847;0
+#IE;Leinster
+South Dublin;53.290;-6.342;3011
+#IL;Southern District
+Kokhav Michael Sobell;31.628;34.669;11
+#IN;Assam
+Soalkuchi;26.168;91.571;139
+Sorbhog;26.486;90.886;76
+Sonari;27.073;95.028;0
+#IN;Bihar
+Sukhpur Solhani;26.064;86.544;103
+Sonāwān;25.544;85.239;23
+#IN;Chhattisgarh
+Sonapal;19.658;81.406;6
+#IN;Goa
+Solim;15.615;73.767;109
+#IN;Gujarat
+Pardi Sondhpur;20.620;72.940;78
+Harsiddhi Society, Ram Talavadi, Mission Road, Nadiad;22.705;72.843;0
+#IN;Jammu and Kashmir
+Sogām;34.501;74.382;102
+Solakut;34.539;74.255;40
+#IN;Karnataka
+Sorab;14.381;75.092;113
+Somvārpet;12.597;75.850;72
+#IN;Madhya Pradesh
+Soyatkalan;24.189;76.178;148
+Sohāgi;24.982;81.696;90
+#IN;Maharashtra
+Sonegaon;20.629;78.692;126
+Sonegaon;21.137;78.997;94
+#IN;Mizoram
+Devasora South;22.132;92.642;8
+#IN;Odisha
+Sorala;19.131;84.751;83
+Sohela;21.302;83.398;69
+#IN;Punjab
+Sohāna;30.689;76.707;93
+#IN;Tamil Nadu
+Somāmpālaiyam;11.048;76.897;148
+South Kannanur;10.919;78.740;131
+Soolakkarai;9.536;77.951;50
+#IN;Telangana
+Soanpeta;18.970;78.356;68
+#IN;Tripura
+Sonāmura;23.475;91.266;113
+#IN;West Bengal
+Solap;22.128;88.159;138
+#IR;Alborz Province
+Sorkhāb;35.881;50.714;26
+Sonqorābād;35.859;50.786;18
+Solţānābād;35.857;50.687;8
+#IR;Chaharmahal and Bakhtiari
+Deh-e Nowmīlās-e Soflá;31.477;50.799;41
+Nāghān-e Soflá;31.524;50.757;18
+#IR;East Azerbaijan
+Chavān-e Soflá;37.489;46.171;14
+Mehmāndār-e Soflá;37.058;46.123;10
+#IR;Fars
+Şoghād;31.193;52.518;126
+Solţānābād;29.529;52.544;87
+Rūnīz-e Soflá;29.205;53.671;19
+Mādar Soleymān;30.191;53.175;15
+#IR;Gilan Province
+Qāsemābād-e Soflá;36.999;50.489;28
+#IR;Hamadan Province
+Chenār-e Soflá;34.771;47.976;36
+Rasūlābād-e Soflá;34.879;48.219;19
+Ţavīlān-e Soflá;34.800;47.870;9
+Sohran;34.035;48.481;9
+#IR;Isfahan
+Deh-e Sorkh;32.410;51.665;37
+Kord-e Soflá;32.896;50.787;8
+Bārand-e Soflá;30.951;51.633;5
+#IR;Kerman
+Deh Pīsh-e Soflá;28.558;57.764;17
+#IR;Khuzestan
+Hashcheh-ye Soflá;30.713;49.127;10
+Soveyseh-ye Chahār;31.142;48.606;8
+Seyyed Şobhān;32.200;48.200;6
+Khobeyneh-ye Soflá;31.176;48.515;5
+#IR;Kurdistan Province
+Sorkheh Tūt;35.119;46.557;6
+#IR;Markazi
+Mast-e Soflá;34.278;49.288;21
+#IR;Māzandarān
+Sorkhrūd-e Gharbī;36.679;52.452;67
+Māzūbon-e Soflá;36.734;50.945;11
+Tāshkūh-e Soflá;36.556;51.957;11
+Polak-e Soflá;36.448;52.378;7
+Ḩamzeh Deh-e Soflá;36.577;51.704;5
+#IR;Razavi Khorasan
+Qorqī-ye Soflá;36.393;59.673;120
+Tūs-e Soflá;36.484;59.519;31
+Solţānābād;35.639;59.194;21
+Solţānābād;36.404;58.039;0
+#IR;Semnan
+Sorkheh;35.463;53.214;100
+Ebrāhīmābād-e Soflá;36.423;55.712;6
+#IR;Sistan and Baluchestan
+Pīr Sohrāb;25.734;60.877;11
+Kambel-e Soleymān;25.379;60.875;9
+#IR;Tehran
+Soleh Bon;35.768;52.561;15
+#IR;West Azerbaijan
+Gol Soleymānābād;36.950;46.253;34
+Pasak-e Soflá;38.561;44.802;21
+Shabīlū-ye Soflá;37.006;46.145;15
+Solţān Aḩmad;38.209;44.930;12
+Kānī Sorkh;37.019;45.051;6
+#IR;Zanjan
+Solţānīyeh;36.433;48.795;76
+Sojās;36.239;48.549;70
+Ābī-ye Soflá;36.030;48.605;19
+Sahandābād-e Soflá;36.777;47.543;7
+#IT;Apulia
+Soleto;40.188;18.206;51
+Sogliano Cavour;40.148;18.197;38
+#IT;Calabria
+Soverato Marina;38.685;16.550;70
+Soriano Calabro;38.600;16.222;24
+Soveria Mannelli;39.078;16.377;23
+Soverato Superiore;38.690;16.534;16
+Soveria Simeri;38.950;16.679;15
+San Sosti;39.659;16.030;13
+Santa Sofia d'Epiro;39.546;16.328;13
+Morelli Catena Sottana;39.281;16.284;7
+Sorianello;38.594;16.232;6
+San Sostene Marina;38.650;16.553;6
+Solano Superiore;38.252;15.799;6
+Solano Inferiore;38.257;15.800;5
+Sorbo San Basile;39.019;16.569;5
+San Sostene;38.637;16.488;5
+#IT;Campania
+Sorrento;40.627;14.378;147
+Piano di Sorrento;40.628;14.417;123
+Solofra;40.833;14.837;119
+Massa di Somma;40.846;14.375;56
+Solopaca;41.195;14.548;30
+San Sossio Baronia;41.071;15.201;9
+Soccorso;40.797;14.774;8
+Avezzano-Sorbello;41.217;13.933;6
+Santo Stefano del Sole;40.894;14.867;5
+Sorbo Serpico;40.917;14.887;4
+#IT;Emilia-Romagna
+Soliera;44.734;10.922;83
+Castelnovo di Sotto;44.813;10.567;74
+Sorbolo;44.846;10.444;71
+Cadelbosco di Sopra;44.766;10.599;62
+Castrocaro Terme e Terra del Sole;44.187;11.961;56
+Sorbara;44.748;11.007;35
+Soragna;44.927;10.120;33
+Solarolo;44.359;11.847;30
+Santa Sofia;43.947;11.909;30
+Lentigione-Sorbolo a Mane;44.867;10.483;22
+Solignano Nuovo;44.527;10.926;16
+Cadelbosco di Sotto;44.801;10.616;15
+Solara;44.772;11.093;12
+Ca' di Sola;44.530;10.954;11
+Sozzigalli;44.749;10.974;9
+Solignano;44.613;9.975;7
+Sogliano al Rubicone;44.005;12.301;7
+#IT;Friuli Venezia Giulia
+Moggio di Sotto;46.407;13.195;11
+Sottoselva;45.911;13.324;10
+Forni di Sopra;46.420;12.583;10
+Forni di Sotto;46.394;12.672;6
+Merso di Sopra;46.124;13.528;4
+Tramonti di Sopra;46.310;12.790;2
+Tramonti di Sotto;46.285;12.796;2
+Sauris di Sotto;46.466;12.709;2
+Prata di Sotto;45.891;12.596;0
+#IT;Lazio
+Soriano nel Cimino;42.418;12.234;56
+Sonnino;41.417;13.246;34
+#IT;Liguria
+Sori;44.373;9.105;29
+Soldano;43.830;7.656;7
+#IT;Lombardy
+Somma Lombardo;45.682;8.708;149
+Solaro;44.880;9.173;134
+Solaro;45.614;9.083;121
+Osio Sotto;45.616;9.589;112
+Soresina;45.288;9.859;87
+Sorisole;45.731;9.637;86
+Gavardo-Sopraponte;45.589;10.443;83
+Brembate di Sopra;45.717;9.579;76
+Sovico;45.646;9.263;76
+Bonate Sopra;45.682;9.560;71
+Bonate Sotto;45.668;9.559;62
+Soncino;45.400;9.868;54
+Solbiate Olona;45.650;8.882;54
+Osio Sopra;45.629;9.585;49
+Sovere;45.812;10.034;48
+Boffalora Sopra Ticino;45.467;8.831;40
+Solarolo;45.550;10.555;36
+Sotto il Monte Giovanni XXIII;45.706;9.503;33
+Sordio;45.342;9.364;31
+Sospiro;45.108;10.159;31
+Solbiate Arno;45.720;8.814;30
+Somaglia;45.149;9.633;28
+Cenate di Sotto;45.699;9.826;27
+Sondalo;46.330;10.327;26
+Poasco-Sorigherio;45.403;9.231;25
+Remedello di Sopra;45.279;10.371;23
+Cenate Sopra;45.713;9.822;21
+Solza;45.679;9.491;20
+Solferino;45.372;10.566;18
+Solbiate;45.790;8.933;17
+Soiano;45.528;10.513;16
+Villaggio del Sole;45.614;9.107;15
+Soave;45.195;10.724;14
+Solto Collina;45.782;10.026;10
+Sommo;45.133;9.087;9
+Sottocastello;45.667;10.394;9
+Sonico;46.166;10.351;9
+Solarolo Rainerio;45.081;10.357;8
+Riva di Solto;45.774;10.039;7
+Remedello di Sotto;45.260;10.380;7
+Songavazzo;45.879;9.990;7
+Somaggia;46.254;9.421;7
+Sormano;45.878;9.246;6
+Sorico;46.173;9.384;6
+Cortenuova di Sopra;45.544;9.781;5
+Casaletto di Sopra;45.419;9.783;4
+#IT;Piedmont
+Castelletto Sopra Ticino;45.720;8.634;92
+Sommariva del Bosco;44.773;7.782;57
+Sommariva Perno;44.746;7.901;26
+Solero;44.918;8.508;14
+Sordevolo;45.573;7.973;12
+Sozzago;45.398;8.723;9
+Soprana;45.639;8.199;8
+San Paolo Solbrito;44.951;7.971;8
+Soriso;45.740;8.410;7
+Sologno;45.537;8.573;7
+Sostegno;45.653;8.270;6
+Villanova Solaro;44.730;7.574;6
+Quarna Sotto;45.869;8.363;4
+Frabosa Soprana;44.291;7.804;4
+Quarna Sopra;45.873;8.374;3
+Frabosa Sottana;44.302;7.798;3
+Somano;44.535;8.008;2
+Soglio;44.996;8.078;1
+Solonghello;45.129;8.283;1
+Valprato Soana;45.522;7.549;0
+#IT;Sardinia
+Sorso;40.799;8.576;114
+Solarussa;39.955;8.674;23
+Soleminis;39.348;9.181;17
+Sorgono;40.026;9.102;17
+Solanas;39.930;8.553;11
+Sorradile;40.106;8.932;4
+Soddì;40.130;8.878;1
+#IT;Sicily
+Sortino;37.159;15.030;85
+Solarino;37.101;15.120;72
+Sommatino;37.335;13.997;69
+Petralia Sottana;37.809;14.093;27
+Petralia Soprana;37.801;14.108;11
+Solicchiata;37.864;15.065;6
+#IT;The Marches
+Solfanuccio;43.755;13.059;5
+#IT;Trentino-Alto Adige
+Soprabolzano;46.529;11.404;10
+Tiarno di Sopra;45.891;10.672;10
+Vandoies di Sotto;46.816;11.722;8
+Valdaora di Sotto;46.768;12.018;8
+Soraga;46.395;11.666;7
+Tiarno di Sotto;45.894;10.684;7
+Rasun di Sopra;46.790;12.057;6
+Auna di Sotto;46.512;11.441;6
+Telve di Sopra;46.071;11.472;6
+Vandoies di Sopra;46.815;11.745;5
+Sover;46.222;11.316;3
+#IT;Tuscany
+Castelfranco di Sotto;43.704;10.746;83
+Spicchio-Sovigliana;43.730;10.939;82
+Soci;43.728;11.811;37
+Castelfranco di Sopra;43.622;11.559;21
+Sovicille;43.280;11.228;11
+Sorano;42.681;11.719;8
+#IT;Umbria
+Soccorso;43.139;12.238;9
+Stazione di Parlesca e Solfagnano;43.219;12.413;8
+#IT;Veneto
+Pieve di Soligo;45.898;12.171;95
+Farra di Soligo;45.905;12.124;79
+Sommacampagna;45.405;10.844;73
+Solesino;45.179;11.746;68
+Soave;45.420;11.246;50
+Sona;45.433;10.840;47
+Sovizzo;45.527;11.446;37
+Sossano;45.358;11.508;29
+San Fior di Sopra;45.922;12.361;29
+Bagnoli di Sopra;45.187;11.884;17
+Sovramonte;46.059;11.787;17
+Solagna;45.820;11.718;17
+Soccher-Paiane-Casan-Arsie;46.181;12.310;14
+Mezzane di Sotto;45.482;11.127;10
+Vigonovo di Sopra;45.716;12.472;10
+San Fior di Sotto;45.903;12.375;9
+Sospirolo;46.141;12.074;7
+Sorgà;45.213;10.980;6
+Caleipo-Sossai;46.124;12.254;5
+Soverzene;46.203;12.303;3
+#JM;St. Elizabeth
+Southfield;17.888;-77.667;27
+#JP;Fukuoka
+Soeda;33.572;130.854;98
+#JP;Hokkaido
+Sōbetsu;42.556;140.886;27
+#JP;Kanagawa
+Matsuda-sōryō;35.351;139.139;108
+#JP;Nagasaki
+Sonogishukugō;33.037;129.920;77
+#KE;
+Sololo;3.564;38.643;77
+#KE;Bomet County
+Sotik;-0.691;35.111;42
+#KE;Kericho County
+Sondu;-0.391;35.013;69
+#KE;Migori County
+Sori;-0.841;34.160;70
+#KE;Nyandarua County
+Ol Kalau South Settlement;-0.274;36.340;132
+South Kinangop;-0.726;36.653;39
+#KG;Chuy Region
+Sosnovka;42.637;73.896;59
+Sokuluk;42.854;74.303;0
+#KG;Jalal-Abad Region
+Sovetskoye;41.052;72.740;132
+#KH;Kampong Cham
+Kaoh Soutin;11.885;105.428;0
+#KH;Kampot
+Damnak Sokram;10.742;104.451;38
+#KH;Siem Reap
+Soutr Nikom;13.239;104.138;0
+#KH;Takeo
+Otdam Souriya;11.064;104.706;113
+#KP;North Hamgyong
+Sŏngnae-ri;42.812;130.154;126
+#KR;Daejeon
+Songgangdong;36.434;127.376;100
+#KR;Incheon
+Songhae;37.764;126.466;0
+#KR;Jeollanam-do
+Sora;34.793;127.632;0
+Songgwang;34.975;127.264;0
+#KY;
+North Sound Estates;19.293;-81.302;112
+Frank Sound;19.302;-81.182;110
+#LA;Phôngsali
+Houay Nga Na Song;21.150;102.717;12
+#LC;Soufrière
+Soufrière;13.856;-61.057;29
+#LK;Western Province
+Horana South;6.716;80.063;90
+#LU;Esch-sur-Alzette
+Soleuvre;49.521;5.938;64
+#MA;Beni Mellal-Khenifra
+Souq Al Had Bradya;32.449;-6.537;91
+#MA;Casablanca-Settat
+Souq at Tlata des Loulad;32.995;-7.120;66
+#MA;Fes-Meknes
+Dhar Souk;34.652;-4.279;57
+Souq al Had;33.292;-5.491;30
+#MA;Rabat-Salé-Kénitra
+Souq Khmis Aït Yadine;33.972;-6.017;79
+#MA;Souss-Massa
+Souk El Arba Des Aït Baha;30.070;-9.155;62
+#MD;Orhei
+Step-Soci;47.453;28.791;14
+#MD;Şoldăneşti
+Şoldăneşti;47.816;28.798;62
+#MK;Demir Hisar
+Sopotnica;41.296;21.154;21
+#MK;Sopište
+Sopište;41.956;21.429;95
+Dolno Sonje;41.941;21.379;6
+#ML;Ségou
+Sokolo;14.733;-6.122;44
+#MM;Yangon
+Dar Pein South;17.030;96.366;114
+Tone Tin Gan South;16.662;96.194;29
+Kyaik Htaw South;16.515;95.855;24
+Rakhine Chaung South;16.657;96.179;17
+Hpa Yar Ngoke To South;16.714;96.031;5
+#MN;Bulgan
+Sört;49.318;104.382;47
+#MP;Rota
+Songsong;14.140;145.141;6
+#MU;Flacq
+Quatre Soeurs;-20.299;57.771;35
+#MU;Savanne
+Souillac;-20.517;57.517;44
+#MX;Aguascalientes
+Soledad de Arriba;22.433;-102.307;8
+Soledad de Abajo;22.409;-102.286;8
+Solidaridad [Fraccionamiento];21.887;-102.706;5
+#MX;Baja California
+Ejido Sonora;32.287;-115.232;15
+#MX;Campeche
+Justicia Social;18.622;-90.386;8
+#MX;Chiapas
+Socoltenango;16.245;-92.350;49
+Soyaló;16.890;-92.924;40
+Soyatitán;16.294;-92.424;39
+Soconusco;15.316;-92.726;25
+Solosuchiapa;17.429;-93.032;20
+La Soledad;16.509;-91.448;10
+La Soledad;15.578;-92.486;10
+Sombra Carrizal;17.297;-92.747;9
+Sonora;17.173;-92.836;8
+Santa Rita Sonora;16.519;-92.018;8
+Nuevo Sonora;17.423;-91.887;6
+La Soledad;16.676;-92.519;5
+#MX;Coahuila
+Solima;25.663;-103.275;16
+Centro de Readaptación Social Piedras Negras;28.773;-100.603;8
+Sofía de Arriba;25.940;-103.152;6
+#MX;Durango
+La Soledad;24.761;-104.926;9
+12 de Diciembre (Sombreretillo);24.708;-103.574;9
+#MX;Guanajuato
+Centro Familiar la Soledad;21.135;-101.750;322
+Sotelo;20.457;-101.074;14
+Mezquite de Sotelo;21.008;-101.503;13
+La Soledad;20.609;-101.415;13
+Soledad Nueva;21.280;-100.922;12
+Cañada de Soto;21.061;-101.816;7
+Solís;20.051;-100.679;6
+La Soledad;20.547;-101.322;6
+Puerto de Sosa;21.000;-100.653;6
+Soledad de Reynoso;20.907;-101.412;5
+#MX;Guerrero
+La Soledad;16.920;-98.167;13
+La Soledad;16.731;-98.402;9
+La Soledad;17.548;-98.614;6
+#MX;Hidalgo
+Parque de Poblamiento Solidaridad;21.152;-98.386;17
+San Juan Solís;20.157;-98.931;17
+Rio de la Soledad;20.115;-98.712;14
+Soyatla;20.695;-98.615;6
+#MX;Jalisco
+Centro de Readaptación Social;20.554;-103.194;131
+San Luis Soyatlán;20.197;-103.306;35
+Soyatlán del Oro;20.302;-104.281;22
+Santa Cruz de la Soledad;20.317;-103.159;17
+Soyatlán de Afuera;19.691;-103.283;15
+Labor de Solís;20.568;-103.986;9
+Solidaridad [Fraccionamiento];21.173;-102.475;8
+#MX;Michoacán
+Colonia Ecológica Asociación de Lucha Social (Lucha Social);19.688;-100.609;13
+La Soledad;19.521;-100.483;11
+La Soledad de Santa Ana;20.271;-101.482;9
+El Sobrado;19.514;-101.463;9
+San José Soto;19.782;-100.335;8
+La Soledad;19.421;-100.490;8
+La Soledad;20.226;-102.210;8
+El Soldado Anónimo;19.600;-100.345;6
+#MX;Morelos
+Ninguno [Centro de Readaptación Social de Atlacholoaya];18.758;-99.229;25
+Colonia Sonora;18.735;-99.412;8
+Campo Sotelo;18.833;-99.214;8
+Solidaridad;18.853;-99.266;7
+#MX;México
+San Francisco Soyaniquilpan;20.013;-99.527;43
+Ejido la Soledad;19.645;-100.106;24
+La Soledad Barrio;20.092;-99.823;18
+Solalpan 1ra. Sección;19.493;-99.574;17
+San Antonio Solís;20.000;-100.086;14
+San José Solís;20.000;-100.054;12
+San Francisco Solís;19.929;-100.046;11
+San Nicolás Solís;19.992;-100.025;11
+La Soledad Ejido;20.087;-99.854;9
+San Francisco Solo;19.719;-100.092;8
+La Soledad;19.923;-99.906;6
+#MX;Oaxaca
+Isla Soyaltepec;18.201;-96.483;81
+La Soledad Salinas;16.662;-96.000;31
+El Barrio de la Soledad;16.803;-95.112;24
+San Juan Bautista Lo de Soto;16.512;-98.348;19
+Villa Sola de Vega;16.518;-96.978;18
+San Pedro Sochiápam;17.825;-96.664;18
+San Francisco Sola;16.516;-96.974;11
+Santiago Sochiltepec;16.666;-97.256;9
+La Soledad;17.867;-95.876;8
+Soledad Macín Chico;18.059;-96.220;7
+San Andrés Solaga;17.271;-96.237;7
+Playa de Soyaltepec;18.110;-96.417;6
+Sosola;17.400;-97.118;6
+Palma Sola;18.620;-96.625;6
+La Soledad Piedra Ancha;18.045;-96.704;6
+Soledad Peras;16.964;-96.941;6
+Santa María Sola;16.566;-97.013;5
+Soledad Piedra Larga;16.135;-97.027;5
+La Soledad;16.423;-96.622;5
+San Jerónimo Sosola;17.367;-97.033;1
+San Bartolo Soyaltepec;17.590;-97.307;1
+#MX;Puebla
+Soltepec;19.121;-97.709;65
+Sosa;19.801;-97.396;35
+San Antonio Soledad;18.784;-97.407;20
+Soledad Morelos;18.828;-98.490;19
+San Mateo Soltepec;19.099;-97.761;15
+La Soledad;18.810;-97.764;11
+Barrio la Soledad;18.796;-97.414;8
+San Pablo Soyatitlanapan;18.655;-98.149;6
+Soto y Gama;18.762;-98.484;5
+#MX;Querétaro
+La Solana;20.745;-100.394;39
+La Soledad;20.169;-100.191;12
+Sombrerete;20.790;-99.668;6
+Encino Solo;21.254;-99.266;5
+#MX;Quintana Roo
+Solferino;21.352;-87.429;8
+#MX;San Luis Potosí
+Ahualulco del Sonido Trece;22.400;-101.166;45
+Socavón (El Carmen);21.851;-100.872;16
+Ojo de Agua de Solano;21.985;-100.079;14
+Zaragoza de Solís;23.249;-100.829;6
+La Soledad;21.392;-98.724;6
+#MX;Sinaloa
+Gabriel Leyva Solano (Zapotillo Dos);25.883;-109.009;14
+#MX;Sonora
+Sonoyta;31.863;-112.850;128
+Moctezuma (Sonora);29.806;-109.679;43
+Centro de Readaptación Social Nuevo;31.184;-110.968;22
+Soyopa;28.763;-109.635;1
+#MX;Tabasco
+Soyataco;18.210;-93.074;40
+#MX;Tamaulipas
+Soto la Marina;23.769;-98.205;106
+La Soledad;24.083;-99.079;6
+#MX;Tlaxcala
+La Soledad;19.538;-98.618;11
+San Lorenzo Sóltepec;19.604;-98.314;10
+La Magdalena Soltepec;19.581;-98.313;6
+La Soledad;19.359;-97.690;5
+#MX;Veracruz
+Soledad de Doblado;19.046;-96.421;124
+Soconusco;17.963;-94.881;58
+Soteapan;18.234;-94.873;51
+Soledad Atzompa;18.726;-97.184;40
+Palma Sola;19.772;-96.432;31
+Centro de Readaptación Social;19.625;-97.220;24
+Sontecomapan;18.503;-95.036;24
+Calichar Palma Sola;20.442;-97.551;17
+Centro de Readaptación Social;18.137;-94.519;17
+Hacienda Sotavento;19.134;-96.181;16
+Sonora;19.112;-96.635;13
+Vegas de la Soledad y Soledad Dos;20.945;-97.833;13
+Loma de Sogotegoyo;18.219;-94.974;12
+Soyata;18.369;-95.282;12
+Sochiapa;19.193;-96.940;11
+La Sombra;19.750;-96.713;10
+Centro de Readaptación Social;18.838;-96.939;10
+Sombrerete;20.601;-97.335;10
+Arroyo del Soldado (Arroyo del Obispo);18.316;-95.779;8
+Soledad Atzompa;18.755;-97.150;8
+Insurgente Socialista;20.188;-97.263;7
+Metlac Solano (Metlac Segundo);18.990;-97.119;7
+Paloma Sola;18.865;-96.070;6
+Palma Sola;18.417;-96.337;6
+Sombrerete Grande;20.891;-97.810;5
+#MX;Yucatán
+Sotuta;20.597;-89.008;55
+#MX;Zacatecas
+Rafael Yáñez Sosa (El Mezquite);23.328;-102.610;21
+#MY;Sarawak
+Song;2.017;112.550;100
+#MY;Selangor
+FELDA Soeharto;3.680;101.393;61
+#NG;Adamawa
+Song;9.827;12.624;0
+#NI;South Caribbean Coast
+South End;12.170;-83.041;80
+#NL;Gelderland
+Laag-Soeren;52.081;6.078;10
+#NL;North Brabant
+Someren;51.385;5.711;107
+Son;51.511;5.493;49
+Someren-Eind;51.358;5.733;27
+Soerendonk;51.301;5.575;17
+Son en Breugel;51.517;5.496;0
+#NL;South Holland
+Sommelsdijk;51.757;4.149;9
+#NL;Utrecht
+Soesterberg;52.118;5.286;75
+Soestdijk;52.191;5.285;48
+#NL;Zeeland
+Oost-Souburg;51.463;3.604;104
+West-Souburg;51.464;3.592;18
+#NO;Agder
+Søgne;58.093;7.783;90
+#NO;Akershus
+Sørumsand;59.986;11.242;59
+#NO;Buskerud
+Sokna;60.239;9.928;5
+#NO;Nordland
+Sortland;68.696;15.405;105
+Sørland;67.666;12.698;6
+Solfjellsjøen;66.117;12.483;3
+#NO;Troms
+Sørreisa;69.145;18.153;0
+#NO;Vestland
+Sogndal;61.229;7.097;40
+Søvik;60.216;5.387;7
+Sollsvika;60.436;4.966;5
+Sogndalsfjøra;61.226;7.102;0
+#NZ;Auckland
+Te Atatu South;-36.865;174.648;172
+#NZ;Canterbury
+Somerfield;-43.559;172.631;71
+Sockburn;-43.533;172.557;46
+South New Brighton;-43.518;172.730;32
+Southshore;-43.551;172.748;10
+Southbridge;-43.817;172.250;10
+Southbrook;-43.333;172.600;8
+#NZ;Nelson Region
+Nelson South;-41.285;173.275;27
+#NZ;Otago
+South Dunedin;-45.888;170.490;25
+#NZ;Wellington Region
+Solway;-40.958;175.610;74
+#PA;Chiriquí Province
+Sortová;8.551;-82.651;17
+Paja de Sombrero;8.686;-82.322;2
+Bajo Solís;8.327;-81.533;0
+#PA;Coclé
+Sófre;8.619;-80.219;6
+La Sonadora;8.553;-80.329;5
+#PA;Ngöbe-Buglé Comarca
+Soloy;8.497;-82.072;0
+#PA;Panamá Oeste Province
+Sorá;8.635;-80.009;6
+Ciricito de Los Sotos;8.976;-80.093;2
+#PA;Veraguas Province
+Soná;8.009;-81.317;77
+La Soledad;8.136;-80.990;7
+La Soledad;7.879;-81.268;0
+#PE;Amazonas
+Soloco;-6.262;-77.744;3
+#PE;Apurímac Department
+Socospata;-13.781;-73.463;5
+Soraya;-14.165;-73.315;1
+#PE;Arequipa
+Socabaya;-16.470;-71.528;0
+#PE;Ayacucho
+Socos;-13.215;-74.289;8
+Sondondo;-14.298;-73.939;6
+Soras;-14.115;-73.604;0
+#PE;Cajamarca Department
+Sorochuco;-6.912;-78.255;7
+Socota;-6.315;-78.700;0
+#PE;La Libertad
+La Soledad;-8.028;-77.474;10
+#PE;Lambayeque
+Solecape;-6.593;-79.935;7
+#PE;Loreto
+Soledad;-5.661;-76.575;6
+Soplín Vargas;-0.373;-74.676;5
+#PE;Piura
+Sondor;-5.315;-79.411;10
+Sondorillo;-5.339;-79.429;3
+Sojo;-4.901;-80.816;0
+#PE;San Martín Department
+Soritor;-6.139;-77.104;109
+#PE;Tacna
+Sobraya;-17.995;-70.195;7
+#PH;Autonomous Region in Muslim Mindanao
+South Upi;6.833;124.150;125
+#PH;Bicol Region
+Sogod;13.833;123.317;30
+#PH;Cagayan Valley
+Bone South;16.245;120.996;66
+Soyung;16.700;121.665;54
+Benito Soliven;16.982;121.960;49
+#PH;Calabarzon
+Solo;13.747;120.901;31
+#PH;Caraga
+Socorro;9.618;125.966;97
+#PH;Central Luzon
+Soledad;15.428;120.984;47
+#PH;Central Visayas
+Songculan;9.630;123.829;33
+Sogod;10.751;123.995;30
+#PH;Eastern Visayas
+Sogod;10.385;124.981;83
+#PH;Ilocos
+Solsona;18.093;120.770;37
+Sonquil;15.988;120.391;23
+#PH;Mimaropa
+Socorro;13.067;121.399;55
+Sogod;12.376;122.664;22
+#PH;Northern Mindanao
+Solana;8.623;124.771;30
+#PK;Balochistan
+Sohbatpur;28.520;68.543;89
+#PK;Punjab
+Adam Sohaba;28.364;70.194;43
+#PK;Sindh
+Karachi University Employees Co-operative Housing Society;24.963;67.119;410
+Pakistan Employees Cooperative Housing Society;24.874;67.064;195
+Sobhodero;27.305;68.397;146
+#PL;Greater Poland
+Sompolno;52.388;18.503;36
+Sośnie;51.473;17.634;13
+Sobótka;51.780;17.859;10
+Solec;52.107;17.329;6
+Sośnica;51.861;17.681;6
+Sokolniki;52.252;17.707;6
+#PL;Kujawsko-Pomorskie
+Sośno;53.389;17.687;10
+#PL;Lesser Poland
+Sosnowice;49.940;19.715;11
+Uście Solne;50.119;20.514;9
+#PL;Lower Silesia
+Sobótka;50.900;16.744;69
+Sołtysowice;51.153;17.071;49
+Sosnówka;50.818;15.723;12
+Solniki Wielkie;51.164;17.473;5
+#PL;Lublin
+Sosnowica;51.521;23.092;7
+Sosnówka;51.751;23.338;5
+#PL;Mazovia
+Sobolew;51.737;21.663;22
+Sochocin;52.687;20.473;19
+Solec Nad Wisłą;51.136;21.766;16
+Sońsk;52.782;20.699;9
+Sobienie Jeziory;51.933;21.303;7
+Somianka;52.561;21.293;5
+#PL;Podlasie
+Sokoły;52.993;22.701;14
+#PL;Pomerania
+Wyspa Sobieszewska;54.333;18.891;33
+Somonino;54.276;18.199;22
+#PL;Silesia
+Sośnicowice;50.272;18.530;17
+Sopotnia Wielka;49.569;19.283;17
+Sól;49.488;19.042;13
+Sokolniki;50.639;19.598;8
+Soborzyce;50.860;19.615;8
+Soblówka;49.436;19.143;7
+#PL;Subcarpathia
+Sokołów Małopolski;50.229;22.120;40
+Sonina;50.061;22.266;28
+Sokolniki;50.638;21.806;20
+Sośnica;49.901;22.875;14
+#PL;Warmia-Masuria
+Sorkwity;53.846;21.140;8
+#PL;Łódź Voivodeship
+Sokolniki;51.307;18.333;12
+#PL;Świętokrzyskie
+Solec-Zdrój;50.366;20.890;9
+Sobków;50.700;20.451;9
+Sosnówka;50.902;21.088;7
+Sobótka;50.796;21.676;6
+#PT;Aveiro
+Sol Posto;40.633;-8.618;80
+Souto;40.985;-8.622;49
+#PT;Braga
+Sobreposta;41.553;-8.336;13
+#PT;Coimbra
+Soure;40.060;-8.626;84
+#PT;Leiria
+Souto da Carpalhosa;39.849;-8.835;41
+Soutocico;39.700;-8.740;6
+#PT;Lisbon
+Sobralinho;38.917;-9.027;45
+Sobral de Monte Agraço;39.020;-9.151;34
+#PT;Porto
+Sobrado;41.210;-8.455;67
+Foz do Sousa;41.097;-8.502;63
+#PT;Setúbal
+Sobreda;38.650;-9.190;111
+#PT;Vila Real
+Sobreira;41.524;-7.802;42
+#PW;Sonsorol
+Sonsorol Village;5.326;132.219;0
+#RO;Alba County
+Şona;46.217;24.017;44
+Sohodol;46.356;23.029;20
+#RO;Arad County
+Şofronea;46.267;21.300;25
+Socodor;46.517;21.433;22
+Șomoșcheș;46.574;21.849;10
+Șoimoș;46.107;21.720;8
+#RO;Bacău County
+Solonţ;46.550;26.517;39
+Somușca;46.401;26.912;17
+Valea Șoșii;46.462;26.550;12
+Sohodor;46.408;27.063;6
+Soci;46.408;27.134;6
+#RO;Bihor County
+Şoimi;46.683;22.117;30
+#RO;Bistrița-Năsăud County
+Șopteriu;46.798;24.348;5
+#RO;Botoșani County
+Socrujeni;47.783;26.912;8
+Șoldănești;47.735;26.925;5
+#RO;Brașov County
+Şoarş;45.929;24.929;19
+Sohodol;45.528;25.402;18
+#RO;Buzău County
+Vadu Sorești;45.315;26.877;15
+#RO;Caraș-Severin County
+Socol;44.861;21.370;22
+Şopotu Nou;44.815;21.858;14
+Șoșdea;45.456;21.522;9
+Șopotu Vechi;44.858;21.995;9
+Soceni;45.373;21.948;7
+#RO;Cluj County
+Soporu de Câmpie;46.696;24.007;14
+Șomcutu Mic;47.162;23.763;7
+Someșu Cald;46.733;23.330;6
+Cubleşu Someşan;47.050;23.633;5
+#RO;Călărași County
+Sohatu;44.317;26.500;35
+Şoldanu;44.217;26.517;35
+#RO;Dolj
+Soreni;44.052;24.127;8
+Sopot;44.417;23.500;5
+#RO;Dâmbovița County
+Suseni Socetu;44.756;25.798;11
+Şotânga;44.983;25.367;0
+#RO;Gorj County
+Sohodol;45.055;22.882;13
+Șomănești;44.961;23.114;7
+#RO;Harghita County
+Șoimușu Mic;46.336;24.962;5
+Șoimeni;46.394;25.856;5
+#RO;Hunedoara County
+Şoimuş;45.917;22.900;35
+#RO;Iași County
+Soci;47.186;26.644;14
+Sodomeni;47.222;26.688;13
+#RO;Maramureş
+Şomcuta Mare;47.517;23.467;76
+Vălenii Șomcutei;47.473;23.451;10
+Someș-Uileac;47.459;23.228;10
+Remeți pe Someș;47.482;23.340;7
+#RO;Mehedinți County
+Şovarna;44.854;22.793;14
+#RO;Mureș County
+Sovata;46.583;25.067;115
+Solovăstru;46.767;24.767;28
+Șoard;46.263;24.926;6
+#RO;Neamț County
+Piatra Şoimului;46.833;26.433;78
+Soci;47.170;25.792;8
+Socea;46.739;26.565;8
+Solca;46.760;27.156;5
+#RO;Olt
+Şopârliţa;44.283;24.283;0
+#RO;Prahova
+Şotrile;45.217;25.717;35
+Şoimari;45.183;26.200;31
+Șoimești;45.050;26.301;9
+#RO;Satu Mare County
+Socond;47.567;22.950;25
+Soconzel;47.517;23.000;5
+#RO;Sibiu County
+Soroștin;46.029;24.061;7
+#RO;Suceava
+Solca;47.700;25.850;44
+Poieni-Solca;47.686;25.894;20
+Soloneț;47.687;26.032;17
+Șoldănești;47.452;26.324;8
+Solonețu Nou;47.656;25.851;7
+Gura Solcii;47.741;26.050;5
+#RO;Sălaj County
+Someş-Odorhei;47.317;23.267;30
+Solomon;47.174;23.418;5
+Someș Guruslău;47.311;23.297;5
+#RO;Teleorman County
+Socetu;44.195;24.854;11
+Șoimu;43.833;25.445;6
+#RO;Timiș County
+Soca;45.371;21.164;5
+#RO;Tulcea County
+Somova;45.183;28.667;45
+#RO;Vaslui County
+Soleşti;46.767;27.783;39
+#RS;Central Serbia
+Sokolovo Brdo;43.137;19.806;13
+Sokolovica;43.215;20.316;10
+Sopot;44.520;20.574;0
+Soko Banja;43.643;21.871;0
+#RS;Vojvodina
+Sonta;45.594;19.097;60
+Sot;45.161;19.318;7
+#RU;Altai
+Souzga;51.887;85.849;12
+#RU;Altai Krai
+Sorokino;53.750;84.917;62
+Sovetskoye;52.288;85.412;54
+Soloneshnoye;51.656;84.320;47
+Sokolovo;52.532;84.790;33
+Solton;52.843;86.480;31
+Souskanikha;52.567;85.964;7
+#RU;Amur Oblast
+Solovjevsk;54.233;124.433;31
+#RU;Arkhangelskaya
+Sol’vychegodsk;61.330;46.916;25
+Solginskiy;61.050;41.343;18
+Solovetsky;65.025;35.710;9
+#RU;Astrakhan Oblast
+Solyanka;46.389;48.018;32
+#RU;Buryatiya Republic
+Sokol;51.800;107.444;59
+Sosnovo-Ozërskoye;52.523;111.538;58
+Sotnikovo;51.884;107.483;44
+Kudara-Somon;50.160;107.396;15
+#RU;Dagestan
+Sovetskoye;41.730;48.327;42
+Solnechnoye;43.276;46.507;40
+Sovetskoye;43.410;46.344;14
+#RU;Irkutsk Oblast
+Sogdiondon;57.694;112.160;6
+#RU;Kabardino-Balkariya Republic
+Soldatskaya;43.818;43.816;47
+#RU;Kaluga Oblast
+Sosenskiy;54.059;35.962;125
+#RU;Kamchatka
+Sobolevo;54.301;155.948;0
+#RU;Khabarovsk
+Solnechnyy;50.725;136.636;142
+Solnechnyy;50.583;137.033;140
+Sofiysk;52.256;133.993;6
+#RU;Khakasiya Republic
+Sorsk;54.001;90.252;130
+#RU;Khanty-Mansia
+Solnechniy;61.279;73.181;101
+#RU;Kirov Oblast
+Sosnovka;56.255;51.284;124
+Sozimskiy;59.742;52.248;20
+#RU;Komi
+Sovetskiy;67.483;64.417;24
+#RU;Kostroma Oblast
+Soligalich;59.078;42.287;69
+#RU;Krasnodar Krai
+Sovetskaya;44.777;41.172;102
+Sovkhoznyy;45.295;38.114;39
+Sokolovskoye;45.258;40.680;31
+#RU;Krasnoyarsk Krai
+Solnechnyy;56.116;92.925;106
+Solnechnyy;55.285;89.828;0
+#RU;Kursk Oblast
+Solntsevo;51.416;36.757;44
+Bol’shoye Soldatskoye;51.336;35.510;27
+#RU;Kuzbass
+Sosnovka;53.668;87.153;24
+#RU;Leningradskaya Oblast'
+Sovetskiy;60.539;28.678;66
+Sosnovo;60.551;30.214;59
+#RU;Magadan Oblast
+Sokol;59.922;150.744;44
+#RU;Mariy-El Republic
+Sovetskiy;56.762;48.476;107
+#RU;Mordoviya Republic
+Sosnovka;54.712;43.298;36
+#RU;Moscow
+Solntsevo;55.637;37.381;1200
+Sokol’niki;55.802;37.672;570
+Sokol;55.800;37.517;570
+#RU;Nizhny Novgorod Oblast
+Sosnovskoye;55.806;43.172;82
+Sokol’skoye;57.139;43.163;65
+#RU;Novgorod Oblast
+Sol’tsy;58.122;30.318;106
+#RU;Novosibirsk Oblast
+Sokur;55.209;83.319;58
+#RU;Orenburg Oblast
+Sorochinsk;52.429;53.150;307
+#RU;Oryol oblast
+Soskovo;52.748;35.383;21
+#RU;Penza Oblast
+Sosnovoborsk;53.291;46.248;73
+#RU;Perm Krai
+Sokol;57.915;56.046;15
+Bol’shaya Sosnova;57.670;54.600;0
+#RU;Rostov
+Sokolovo-Kundryuchenskiy;47.835;39.947;96
+Sovetskaya;49.009;42.122;23
+#RU;Ryazan Oblast
+Solotcha;54.790;39.833;25
+#RU;Sakha
+Solnechnyy;60.302;137.556;12
+#RU;Sakhalin Oblast
+Sokol;47.244;142.754;32
+#RU;Saratov Oblast
+Sokolovyy;51.569;45.833;62
+Sovetskoye;51.443;46.743;35
+#RU;St. Petersburg
+Sosnovka;60.017;30.350;662
+Sosnovaya Polyana;59.839;30.122;483
+Solnechnoye;60.156;29.948;14
+#RU;Stavropol Kray
+Solnechnodol’sk;45.318;41.541;131
+Soldato-Aleksandrovskoye;44.266;43.753;111
+Sovetskaya;44.027;44.050;79
+Sotnikovskoye;45.004;43.777;51
+Soluno-Dmitriyevskoye;44.407;42.724;33
+Solomenskoye;44.217;44.353;31
+#RU;Sverdlovsk Oblast
+Sos’va;59.177;61.856;96
+Sovkhoznyy;56.560;61.426;35
+Sovkhoznyy;56.764;60.549;30
+#RU;Tambov Oblast
+Sosnovka;53.231;41.366;105
+Tsentral'noe otdelenie sovkhoza imeni Lenina;52.189;40.850;8
+#RU;Tula Oblast
+Sovetsk;53.936;37.628;76
+#RU;Tver Oblast
+Sonkovo;57.782;37.165;44
+#RU;Tyumen Oblast
+Bol’shoye Sorokino;56.636;69.818;0
+#RU;Voronezh Oblast
+Somovo;51.742;39.366;137
+#SE;Blekinge
+Sölvesborg;56.052;14.575;90
+#SE;Dalarna
+Söderbärke;60.070;15.560;10
+Sollerön;60.917;14.617;9
+Sörvik;60.184;15.156;7
+#SE;Gävleborg
+Söderhamn;61.304;17.059;123
+Sörforsa;61.733;16.983;16
+Söderala;61.283;16.967;10
+#SE;Jämtland
+Sörvik;64.133;15.717;7
+#SE;Jönköping
+Sommen;58.133;14.967;8
+#SE;Kalmar
+Södra Sandby;56.567;16.617;59
+Södra Vi;57.740;15.794;11
+Söderåkra;56.450;16.067;9
+#SE;Norrbotten
+Södra Sunderbyn;65.660;21.940;32
+#SE;Skåne
+Södra Sandby;55.717;13.347;63
+Sösdala;56.040;13.678;18
+#SE;Stockholm
+Södermalm;59.313;18.076;1273
+#SE;Uppsala
+Söderfors;60.383;17.233;17
+#SE;Västerbotten
+Söderfors;64.817;18.050;16
+Sorsele;65.535;17.537;12
+#SE;Västernorrland
+Sollefteå;63.167;17.267;74
+Söråker;62.506;17.510;24
+#SE;Västra Götaland
+Sollebrunn;58.117;12.533;15
+#SE;Östergötland
+Söderköping;58.481;16.322;74
+#SG;
+Somapah;1.342;103.964;18
+#SI;Municipality of Bistrica ob Sotli
+Bistrica ob Sotli;46.058;15.663;2
+#SI;Municipality of Sodražica
+Sodražica;45.761;14.636;8
+#SI;Municipality of Solčava
+Solčava;46.420;14.694;2
+#SI;Municipality of Šoštanj
+Šoštanj;46.380;15.049;29
+#SI;Urban Municipality of Murska Sobota
+Murska Sobota;46.663;16.166;111
+#SI;Urban Municipality of Nova Gorica
+Solkan;45.971;13.649;32
+#SK;Bratislava Region
+Sološnica;48.465;17.231;17
+#SK;Košice Region
+Sobrance;48.745;22.181;58
+#SK;Nitra Region
+Sokolce;47.852;17.828;12
+Sokolníky;48.383;18.109;11
+#SK;Prešov Region
+Spisska Sobota;49.065;20.318;29
+#SK;Trenčín Region
+Soblahov;48.864;18.073;24
+#SK;Trnava Region
+Šoporňa;48.254;17.817;41
+Sobotište;48.735;17.407;15
+#SN;Fatick
+Sokone;13.878;-16.368;147
+Soum;14.082;-16.481;50
+#SN;Saint-Louis
+Soubalo Mbouba;16.201;-14.011;49
+#SN;Thies
+Somone;14.486;-17.075;54
+#SV;Morazan
+Sociedad;13.700;-88.017;18
+#TH;Bueng Kan
+So Phisai;18.077;103.443;0
+#TH;Chanthaburi
+Soi Dao;13.129;102.214;0
+#TH;Kalasin
+Somdet;16.705;103.749;0
+#TH;Lampang
+Sop Prap;17.881;99.337;0
+Soem Ngam;18.065;99.245;0
+#TH;Lopburi
+Lam Sonthi;15.302;101.364;0
+#TH;Mae Hong Son
+Sop Pong;19.519;98.260;0
+Sop Moei;17.962;97.933;0
+#TH;Nakhon Phanom
+Si Songkhram;17.627;104.251;0
+#TH;Nakhon Ratchasima
+Soeng Sang;14.426;102.461;141
+#TH;Nan
+Song Khwae;19.360;100.700;0
+#TH;Phrae
+Song;18.472;100.183;0
+#TH;Roi Et
+Si Somdet;15.998;103.488;0
+#TH;Sa Kaeo
+Wang Sombun;13.362;102.191;0
+#TH;Sakon Nakhon
+Song Dao;17.336;103.475;0
+#TH;Satun
+Son;6.627;99.617;9
+#TH;Suphan Buri
+Song Phi Nong;14.224;100.021;0
+#TH;Tak
+Tha Song Yang;17.227;98.226;0
+#TJ;Khatlon Province
+Sovet;38.047;69.588;87
+20-solagii Istiḳlolijati Toçikiston;37.547;68.461;80
+Ismoili Somoní;37.766;68.801;0
+#TJ;Republican Subordination
+Somoniyon;38.442;68.775;0
+#TM;Ahal
+Şorgala;38.108;58.031;44
+#TN;Kebili Governorate
+Souk Lahad;33.776;8.860;132
+#TN;Mahdia Governorate
+Souassi;35.343;10.547;54
+#TN;Nabeul Governorate
+Es Somaa;36.544;10.781;70
+#TN;Sidi Bouzid Governorate
+Es Souda;35.101;9.534;7
+#TR;Adana
+Solaklı;36.812;35.336;32
+#TR;Afyonkarahisar Province
+Sorkun;38.445;30.054;8
+#TR;Ankara
+Sofular;39.301;33.093;6
+#TR;Antalya
+Solakköy;36.965;30.902;6
+#TR;Aydın
+Soğucak;37.782;27.297;40
+#TR;Ağrı
+Somkaya;39.397;43.998;6
+#TR;Bilecik
+Söğüt;40.014;30.185;0
+#TR;Bingöl
+Söğütlü;38.800;40.670;0
+#TR;Bursa Province
+Sölöz;40.395;29.416;18
+Soğukpınar;40.055;29.123;7
+Söğütpınar;40.338;28.649;0
+Söğütalan;40.061;28.572;0
+#TR;Canakkale
+Söğütalan;39.900;26.916;5
+#TR;Diyarbakır Province
+Şölen;38.284;39.896;16
+#TR;Erzurum
+Soğukpınar;39.554;41.003;7
+Söylemez;39.760;41.802;0
+#TR;Iğdır
+Söğütlü Mahallesi;39.921;44.052;86
+Sogutlu;39.933;43.717;5
+#TR;Mardin
+Soylu;37.650;40.817;6
+#TR;Mersin
+Sorgun;36.870;34.136;8
+Sömek;36.592;34.081;8
+Sökün;36.336;34.010;5
+#TR;Sakarya
+Söğütlü;40.906;30.474;81
+#TR;Samsun
+Sofular;41.159;35.100;5
+#TR;Van
+Sözveren;37.990;43.080;6
+#TR;Yalova
+Soğuksu;40.671;29.508;8
+#TZ;Tanga
+Soni;-4.850;38.367;124
+#UA;Cherkasy
+Sofiyivka;49.815;31.783;7
+Sosnove;49.579;31.653;6
+#UA;Chernihiv Oblast
+Sosnytsia;51.524;32.500;78
+Lisovi Sorochyntsi;50.689;32.329;5
+#UA;Chernivtsi
+Sokyryany;48.449;27.411;89
+#UA;Crimea
+Sofiyivka;45.095;34.001;35
+Sonyachna Dolyna;44.872;35.106;15
+Sovkhoznoye;45.960;33.772;13
+Sokolyne;44.550;33.959;13
+Sonyachnohirske;44.747;34.540;12
+Sovkhoznoye;45.031;34.011;11
+Solnechnoye;45.048;34.084;10
+Sonyachne;45.047;35.345;9
+Solyonoye Ozero;45.882;34.448;8
+#UA;Dnipropetrovsk
+Solone;48.209;34.876;76
+Sofiyivka;48.047;33.872;66
+Sofiyivka;48.741;37.514;8
+#UA;Donetsk
+Sotsmisto;48.737;37.591;534
+Sonyachnyi;48.723;37.598;406
+Sofiyivka;48.264;38.159;115
+Soledar;48.692;38.071;105
+Sotsmistechko;48.007;37.808;56
+Sonyachnyi;48.508;37.680;50
+Sofiyivka;48.492;37.379;9
+Sofiyivka;48.007;33.113;9
+Sonyachne;47.407;37.441;8
+Sontsivka;48.049;37.189;6
+Solodke;47.791;37.494;5
+#UA;Ivano-Frankivsk
+Solotvyn;48.706;24.422;37
+Sokolivka;48.294;25.003;22
+#UA;Kharkiv
+Solonytsivka;49.997;36.035;124
+#UA;Kherson
+Solontsi;46.577;32.675;11
+#UA;Khmelnytskyi
+Solobkivtsi;49.085;26.917;0
+#UA;Kirovohrad
+Sofiyivka;48.781;31.633;16
+#UA;Kyiv City
+Solomyanka;50.428;30.452;325
+Sovky;50.406;30.481;34
+#UA;Kyiv Oblast
+Sofiyivska Borschagivka;50.410;30.367;66
+#UA;Lviv
+Sosnivka;50.290;24.251;108
+Sokilnyky;49.782;23.982;90
+Solonka;49.756;24.010;34
+#UA;Mykolaiv
+Sofiivka;48.081;31.066;13
+Sofiyivka;47.683;32.362;13
+Velyka Solona;47.636;31.710;10
+Petrovo-Solonykha;47.072;31.860;7
+Solonchaky;46.644;31.818;6
+#UA;Odesa
+Soborne;46.225;29.200;34
+Soltanivka;47.861;30.115;13
+Sobolivka;47.694;29.566;7
+Soshe-Ostrivske;47.190;29.755;6
+Sofiivka;46.050;30.292;5
+#UA;Poltava
+Velyki Sorochyntsi;50.024;33.943;40
+Sosnivka;50.292;34.010;11
+Sokolova Balka;49.200;34.615;11
+Solonytsia;49.974;33.039;10
+Soloshyne;48.952;33.949;8
+Solonytsia;49.152;33.743;8
+Mali Sorochyntsi;50.032;33.674;5
+#UA;Rivne Oblast
+Sosnove;50.824;26.998;19
+Sopachiv;51.418;25.890;10
+Sobishchytsi;51.404;25.851;8
+#UA;Sevastopol City
+Sonyachnyi;44.787;33.618;17
+#UA;Vinnytsia
+Sobolivka;48.615;29.488;38
+#UA;Volyn
+Soshychne;51.471;24.879;19
+#UA;Zakarpattia
+Solotvyno;47.947;23.874;86
+Sokyrnytsia;48.122;23.400;42
+Solomonovo;48.430;22.161;15
+Solone;48.128;23.876;13
+Solochyn;48.599;22.958;11
+Soymy;48.568;23.471;11
+Sobatyn;48.324;22.997;10
+Nyzhnie Solotvyno;48.547;22.444;8
+Solovka;48.372;22.272;8
+#UA;Zaporizhzhia
+Sofiyivka;46.906;36.326;11
+#US;Alabama
+Southside;33.925;-86.022;86
+South Vinemont;34.239;-86.864;8
+Somerville;34.473;-86.799;7
+#US;Alaska
+Soldotna;60.488;-151.058;45
+Buffalo Soapstone;61.716;-149.100;9
+South Van Horn;64.810;-147.788;6
+#US;Arizona
+Sierra Vista Southeast;31.454;-110.216;148
+South Tucson;32.200;-110.968;57
+Sonoita;31.680;-110.657;8
+#US;Arkansas
+Southside;35.698;-91.623;22
+#US;California
+Solana Beach;32.991;-117.271;134
+El Sobrante;37.977;-122.295;127
+Sonoma;38.292;-122.458;110
+Camp Pendleton South;33.228;-117.379;106
+Soquel;36.988;-121.957;96
+South San Gabriel;34.049;-118.095;81
+South Oroville;39.481;-121.536;57
+Solvang;34.596;-120.138;57
+Sorrento Valley;32.900;-117.195;50
+Sonora;37.984;-120.382;48
+Somerset;38.648;-120.686;36
+East Sonora;37.978;-120.361;23
+Soulsbyville;37.985;-120.264;22
+South Taft;35.135;-119.456;22
+South Dos Palos;36.964;-120.653;16
+Soda Bay;39.001;-122.789;10
+#US;Colorado
+Southglenn;39.587;-104.953;423
+#US;Connecticut
+Southwood Acres;41.963;-72.571;77
+Somers;41.985;-72.446;18
+Southport;41.136;-73.283;16
+South Coventry;41.770;-72.305;15
+South Windham;41.680;-72.170;14
+South Woodstock;41.939;-71.960;13
+#US;Florida
+South Venice;27.053;-82.424;139
+South Daytona;29.166;-81.004;126
+South Miami;25.708;-80.293;122
+Hobe Sound;27.059;-80.136;115
+Southwest Ranches;26.059;-80.337;79
+Southgate;27.308;-82.510;72
+Southeast Arcadia;27.186;-81.852;66
+Inverness Highlands South;28.801;-82.337;65
+South Patrick Shores;28.202;-80.609;59
+South Apopka;28.662;-81.510;57
+South Gate Ridge;27.286;-82.497;57
+Zephyrhills South;28.215;-82.189;53
+Hutchinson Island South;27.299;-80.220;52
+South Highpoint;27.912;-82.713;52
+South Bay;26.664;-80.716;51
+South Pasadena;27.755;-82.738;51
+Fort Pierce South;27.410;-80.355;51
+Saint Augustine South;29.842;-81.314;50
+South Sarasota;27.286;-82.533;50
+South Brooksville;28.536;-82.384;40
+South Beach;27.591;-80.344;35
+Feather Sound;27.901;-82.673;34
+South Palm Beach;26.589;-80.039;14
+De Land Southwest;29.008;-81.311;11
+Sorrento;28.808;-81.564;9
+Solana;26.947;-82.026;7
+#US;Georgia
+Social Circle;33.656;-83.718;44
+Soperton;32.377;-82.592;31
+#US;Idaho
+Soda Springs;42.654;-111.605;29
+#US;Illinois
+South Lawndale;41.844;-87.713;738
+South Shore;41.762;-87.578;515
+South Chicago;41.740;-87.554;281
+Near South Side;41.857;-87.625;224
+South Beloit;42.493;-89.037;77
+South Barrington;42.091;-88.122;46
+South Chicago Heights;41.481;-87.638;41
+South Jacksonville;39.709;-90.228;33
+South Roxana;38.829;-90.063;20
+Somonauk;41.634;-88.681;19
+Southern View;39.757;-89.654;16
+De Soto;37.818;-89.228;16
+South Pekin;40.494;-89.652;11
+South Wilmington;41.173;-88.277;7
+#US;Indiana
+South Bend;41.683;-86.250;1015
+South Haven;41.542;-87.137;53
+South Whitley;41.085;-85.628;17
+Southport;39.665;-86.128;17
+#US;Iowa
+Solon;41.807;-91.494;25
+De Soto;41.532;-94.010;11
+#US;Kansas
+De Soto;38.979;-94.969;61
+South Hutchinson;38.028;-97.940;26
+Solomon;38.919;-97.371;11
+#US;Kentucky
+Somerset;37.092;-84.604;114
+Southgate;39.072;-84.473;39
+South Shore;38.721;-82.958;11
+South Wallins;36.815;-83.411;9
+South Williamson;37.672;-82.284;6
+#US;Louisiana
+Fort Polk South;31.051;-93.216;90
+South Vacherie;29.943;-90.693;36
+Sorrento;30.184;-90.859;16
+Sorrel;29.889;-91.617;8
+#US;Maine
+South Berwick;43.235;-70.809;75
+South Sanford;43.411;-70.743;45
+South Eliot;43.108;-70.778;36
+South Paris;44.224;-70.513;23
+South Thomaston;44.051;-69.128;15
+South Windham;43.736;-70.424;14
+Solon;44.950;-69.858;10
+South Bristol;43.864;-69.561;9
+Southwest Harbor;44.280;-68.325;7
+Southport;43.841;-69.659;7
+Somerville;44.309;-69.489;5
+#US;Maryland
+South Bel Air;39.533;-76.337;488
+South Laurel;39.070;-76.850;261
+South Kensington;39.013;-77.071;85
+South Baltimore;39.270;-76.615;39
+Solomons;38.318;-76.454;24
+New Southwest/Mount Clare;39.283;-76.642;18
+Somerset;38.966;-77.096;13
+Carroll-South Hilton;39.286;-76.667;12
+South Clifton Park;39.313;-76.590;6
+#US;Massachusetts
+South Boston;42.333;-71.049;5713
+South Yarmouth;41.667;-70.185;111
+Southborough;42.306;-71.525;97
+Southwick;42.055;-72.770;94
+East Somerville;42.387;-71.084;82
+West Somerville/Davis Square;42.396;-71.123;64
+Southampton;42.229;-72.730;55
+South Amherst;42.340;-72.505;50
+South Dennis;41.690;-70.156;36
+South Duxbury;42.023;-70.683;34
+South Lancaster;42.445;-71.687;19
+South Deerfield;42.477;-72.608;19
+South Ashburnham;42.610;-71.939;11
+#US;Michigan
+South Lyon;42.461;-83.652;117
+South Monroe;41.896;-83.418;64
+South Haven;42.403;-86.274;44
+South Rockwood;42.064;-83.261;16
+South Gull Lake;42.388;-85.397;12
+South Range;47.070;-88.643;7
+South Boardman;44.641;-85.280;5
+#US;Missouri
+De Soto;38.139;-90.555;65
+South West City;36.513;-94.611;10
+South Van Buren;36.988;-91.014;8
+#US;Montana
+Helena Valley Southeast;46.615;-111.922;82
+South Browning;48.546;-113.014;18
+Somers;48.080;-114.222;11
+South Hills;46.557;-111.998;5
+#US;Nebraska
+South Sioux City;42.474;-96.414;133
+#US;New Hampshire
+Somersworth;43.262;-70.865;118
+South Hooksett;43.026;-71.435;54
+South Hampton;42.881;-70.963;9
+#US;New Jersey
+Somerville;40.574;-74.610;122
+Somers Point;39.318;-74.595;107
+South Amboy;40.478;-74.291;88
+Somerdale;39.844;-75.023;55
+South Bound Brook;40.553;-74.532;49
+Society Hill;40.534;-74.458;38
+South Toms River;39.942;-74.204;37
+Holiday City South;39.953;-74.238;37
+South Hackensack;40.863;-74.048;28
+South Belmar;40.171;-74.027;18
+Dover Beaches South;39.956;-74.074;12
+#US;New Mexico
+Socorro;34.058;-106.891;87
+#US;New York
+South Ozone Park;40.670;-73.819;759
+South Farmingdale;40.721;-73.440;145
+South Huntington;40.824;-73.399;94
+South Lockport;43.150;-78.697;83
+South Beach;40.583;-74.076;80
+Sound Beach;40.956;-72.968;76
+Southport;42.055;-76.819;72
+South Hill;42.406;-76.485;67
+Solvay;43.058;-76.207;64
+South Valley Stream;40.656;-73.718;60
+Southold;41.065;-72.426;57
+Garden City South;40.712;-73.661;40
+South Glens Falls;43.299;-73.635;36
+South Nyack;41.083;-73.920;35
+Southampton;40.884;-72.390;33
+South Hempstead;40.681;-73.615;32
+South Blooming Grove;41.373;-74.178;32
+South Fallsburg;41.708;-74.632;29
+Saugerties South;42.061;-73.951;22
+South Floral Park;40.714;-73.700;18
+Sodus;43.238;-77.061;18
+South Corning;42.122;-77.037;11
+Sodus Point;43.272;-76.989;9
+South Dayton;42.364;-79.056;6
+#US;North Carolina
+Southern Pines;35.174;-79.392;135
+South Gastonia;35.219;-81.206;53
+Southport;33.918;-78.019;35
+Southern Shores;36.139;-75.732;29
+South Rosemary;36.452;-77.697;28
+Southmont;35.668;-80.267;15
+South Henderson;36.308;-78.407;12
+South Weldon;36.416;-77.603;7
+#US;Ohio
+South Lebanon;39.371;-84.213;43
+South Point;38.418;-82.586;39
+South Russell;41.431;-81.365;38
+South Zanesville;39.899;-82.006;20
+South Bloomfield;39.718;-82.987;19
+South Amherst;41.356;-82.254;17
+South Charleston;39.825;-83.634;17
+Somerset;39.807;-82.297;15
+Granville South;40.052;-82.542;14
+South Canal;41.177;-80.987;11
+South Webster;38.813;-82.727;8
+#US;Oklahoma
+South Coffeyville;36.995;-95.620;8
+#US;Oregon
+South Lebanon;44.506;-122.903;10
+#US;Pennsylvania
+Somerton;40.123;-75.015;332
+South Park Township;40.299;-79.994;134
+Southwest Center City Philadelphia;39.943;-75.181;112
+Southwest Schuylkill;39.945;-75.204;87
+Souderton;40.312;-75.325;67
+South Williamsport;41.232;-76.999;63
+Somerset;40.008;-79.078;60
+Lebanon South;40.328;-76.406;23
+Southmont;40.311;-78.939;22
+Southwest Greensburg;40.291;-79.547;21
+South Pottstown;40.240;-75.651;21
+South Greensburg;40.278;-79.545;21
+South Connellsville;39.997;-79.586;19
+South Coatesville;39.974;-75.820;14
+South Temple;40.400;-75.922;14
+South Uniontown;39.893;-79.747;14
+South Waverly;41.998;-76.537;10
+South Fork;40.367;-78.791;9
+South New Castle;40.978;-80.345;7
+Soudersburg;40.015;-76.155;5
+#US;South Carolina
+Sans Souci;34.878;-82.424;79
+Southern Shops;34.986;-81.995;38
+South Sumter;33.881;-80.345;24
+South Congaree;33.911;-81.136;24
+Society Hill;34.513;-79.851;5
+#US;Tennessee
+New South Memphis;35.087;-90.057;6416
+Soddy-Daisy;35.236;-85.191;132
+South Cleveland;35.106;-84.890;69
+South Pittsburg;35.012;-85.704;31
+Somerville;35.244;-89.350;31
+South Fulton;36.501;-88.875;23
+South Carthage;36.242;-85.952;13
+#US;Texas
+Homestead Meadows South;31.811;-106.164;72
+Palmview South;26.212;-98.379;56
+South Alamo;26.157;-98.109;34
+South Padre Island;26.104;-97.165;29
+Sonora;30.567;-100.643;29
+Paloma Creek South;33.211;-96.936;28
+Rosita South;28.624;-100.428;27
+Midway South;26.157;-98.020;22
+Southside Place;29.706;-95.437;18
+Somerset;29.226;-98.658;18
+Sour Lake;30.140;-94.411;18
+Taft Southwest (historical);27.974;-97.403;15
+Somerville;30.346;-96.528;14
+South Point;25.869;-97.384;14
+Southmayd;33.630;-96.769;10
+Annetta South;32.668;-97.661;6
+South Toledo Bend;31.153;-93.605;5
+Solis;26.160;-97.840;5
+#US;Utah
+South Jordan Heights;40.564;-111.949;371
+South Weber;41.132;-111.930;70
+South Willard;41.363;-112.036;16
+#US;Vermont
+South Barre;44.177;-72.506;12
+South Royalton;43.821;-72.521;7
+South Shaftsbury;42.946;-73.211;7
+#US;Virginia
+South Boston;36.699;-78.901;80
+South Hill;36.727;-78.129;45
+Southern Gateway;38.345;-77.504;28
+#US;Washington
+Lakeland South;47.278;-122.283;116
+Southworth;47.512;-122.502;22
+South Bend;46.663;-123.805;16
+Soap Lake;47.389;-119.491;16
+South Wenatchee;47.390;-120.290;16
+South Cle Elum;47.186;-120.949;5
+#US;West Virginia
+South Charleston;38.368;-81.700;130
+Sophia;37.708;-81.251;13
+#US;Wisconsin
+Somers;42.640;-87.910;95
+Somerset;45.124;-92.674;27
+Solon Springs;46.353;-91.822;6
+Soldiers Grove;43.395;-90.774;6
+#US;Wyoming
+South Greeley;41.097;-104.806;42
+South Park;43.422;-110.793;17
+#UY;Canelones
+Soca;-34.684;-55.702;17
+#UY;Lavalleja
+Solís de Mataojo;-34.600;-55.468;28
+#UY;Soriano
+Villa Soriano;-33.398;-58.322;11
+#VE;Guárico
+El Socorro;8.994;-65.742;0
+#VN;Da Nang City
+Sông Kôn;15.994;107.767;22
+#VN;Hà Tĩnh Province
+Kim Song Trường;18.463;105.687;89
+Sơn Lộc;18.372;105.780;63
+Song Lộc;18.480;105.679;37
+#VN;Lam Dong
+Đắk Song;12.255;107.609;0
+#VN;Lao Cai
+Sơn Thịnh;21.563;104.595;0
+#VN;Phu Tho
+Sông Thao;21.421;105.134;0
+#VN;Quang Ngai
+Sơn Tịnh;15.159;108.796;0
+Sơn Hà;15.042;108.470;0
+#VN;Sơn La Province
+Sông Mã;21.051;103.750;0
+#VN;Thừa Thiên Huế Province
+Sơn Thủy;16.253;107.273;24
+#VN;Tuyen Quang
+Sơn Dương;21.697;105.399;0
+#VU;Torba
+Sola;-13.876;167.552;12
+#WS;Atua
+Solosolo;-13.875;-171.642;19
+#YT;Chiconi
+Sohoa;-12.822;45.106;15
+#ZA;KwaZulu-Natal
+Solomon Linda;-28.554;30.426;19
+Southbroom;-30.914;30.327;19
+#ZA;Mpumalanga
+Moloto South;-25.463;28.650;221
+
+soio;Soyo;AO
+sojo;Soyo;AO
+sokhili oftob;Sunshine Coast;AU
+sofi;Sofia;BG
+sofja;Sofia;BG
+sofya;Sofia;BG
+soifia;Sofia;BG
+sophia;Sofia;BG
+sofeiy;Sofia;BG
+sophiya;Sofia;BG
+sopia;Sofia;BG
+soukre;Sucre;BO
+soukre la paz;La Paz;BO
+sobrat;Sobral;BR
+soure;Caucaia;BR
+sorokaba;Sorocaba;BR
+solokaba;Sorocaba;BR
+soteropolis;Salvador;BR
+soccorro;Nossa Senhora do Socorro;BR
+socorro;Nossa Senhora do Socorro;BR
+song ngieu su;Shangrao;CN
+song tet su;Changde;CN
+soi ning;Suining;CN
+song jiang;Songjiang;CN
+soheung;Shaoxing;CN
+soon duc;Daliang;CN
+so chiu chhi;Suzhou;CN
+soochow;Suzhou;CN
+soutsoou;Suzhou;CN
+song ap son;Shuangyashan;CN
+soachu;Soacha;CO
+sogag;Sohag;EG
+sokhag;Sohag;EG
+souhag;Sohag;EG
+souez;Suez;EG
+souonsi;Swansea;GB
+southend;Southend-on-Sea;GB
+solun;Thessaloníki;GR
+soerakarta;Surakarta;ID
+solo;Surakarta;ID
+sourakarta;Surakarta;ID
+soerabaja;Surabaya;ID
+soerabaya;Surabaya;ID
+sourabaya;Surabaya;ID
+sourampagia;Surabaya;ID
+soemadang;Sumedang;ID
+soemedang;Sumedang;ID
+soekaboemi;Sukabumi;ID
+solyma;Jerusalem;IL
+sonepat;Sonīpat;IN
+sonarpur;Rajpur Sonarpur;IN
+solapur;Sholapur;IN
+sollapura;Sholapur;IN
+sorapuru;Sholapur;IN
+solimania;Sulaymaniyah;IQ
+souleimaniye;Sulaymaniyah;IQ
+sori;Sari;IR
+soltanabad;Arāk;IR
+song ben;Matsumoto;JP
+song jiang;Matsue;JP
+song hu;Matsudo;JP
+song shan;Matsuyama;JP
+songdo;Kaesŏng;KP
+songjin;Changam-ch’on;KP
+sououon;Suwon;KR
+soeul;Seoul;KR
+soul;Seoul;KR
+sola;Seoul;KR
+souru;Seoul;KR
+somkent;Shymkent;KZ
+sochimil ko;Xochimilco;MX
+soledad de grakiano sanchez;Soledad de Graciano Sánchez;MX
+soledad diaz gutierrez;Soledad de Graciano Sánchez;MX
+soledad diez gutierrez;Soledad de Graciano Sánchez;MX
+soledad de diez gutierrez;Soledad de Graciano Sánchez;MX
+soghomban;Seremban;MY
+socoto;Sokoto;NG
+sokotas;Sokoto;NG
+sokweto;Sokoto;NG
+sosnovec;Sosnowiec;PL
+sosnovice;Sosnowiec;PL
+sosnovjec;Sosnowiec;PL
+sosnowez;Sosnowiec;PL
+sossnowitz;Sosnowiec;PL
+socol;Iaşi;RO
+soktovkar;Syktyvkar;RU
+soci;Sochi;RU
+soczi;Sochi;RU
+sotchi;Sochi;RU
+sotji;Sochi;RU
+sotschi;Sochi;RU
+sotsi;Sochi;RU
+sotsji;Sochi;RU
+so lzh giala;Grozny;RU
+so lzha giala;Grozny;RU
+soelz ghala;Grozny;RU
+soel gala;Grozny;RU
+soel a gala;Grozny;RU
+solz ghala;Grozny;RU
+sol gala;Grozny;RU
+sol a gala;Grozny;RU
+soergoet;Surgut;RU
+sorgyt;Surgut;RU
+sourgout;Surgut;RU
+sojapangas;Soyapango;SV
+sojapango;Soyapango;SV
+soyopango;Soyapango;SV
+sousa;Sousse;TN
+souse;Sousse;TN
+soussa;Sousse;TN
+song ba wan jia;Sumbawanga;TZ
+songeja;Songea;TZ
+song gai a;Songea;TZ
+song gea;Songea;TZ
+songeya;Songea;TZ
+songiya;Songea;TZ
+sonigiya;Songea;TZ
+soemi;Sumy;UA
+soemy;Sumy;UA
+soumy;Sumy;UA
+solov ianenkove;Donetsk;UA
+solov janenkove;Donetsk;UA
+solov yanenkove;Donetsk;UA
+solovianenkove;Donetsk;UA
+solovyanenkove;Donetsk;UA
+south norfolk;Chesapeake;US
+sol lek siti;Salt Lake City;US
+solt leik sites;Salt Lake City;US
+solt leik siti;Salt Lake City;US
+solt lejk siti;Salt Lake City;US
+solt leyk siti;Salt Lake City;US
+solt lehjk sici;Salt Lake City;US
+soltleiksitija;Salt Lake City;US
+solta leka siti;Salt Lake City;US
+solteuleikeusiti;Salt Lake City;US
+sorutoreikushiti;Salt Lake City;US
+son taj;Sơn Tây;VN
+sontai;Sơn Tây;VN
+sok chang;Sóc Trăng;VN
+sok trang;Sóc Trăng;VN
+soka tram;Sóc Trăng;VN
+soka tranga;Sóc Trăng;VN
+sokkuchan;Sóc Trăng;VN
+song kualon;Cà Mau;VN
+souehto;Soweto;ZA
+soueto;Soweto;ZA
+sovetas;Soweto;ZA
+soveto;Soweto;ZA
+so we to;Soweto;ZA
+sovhito;Soweto;ZA
+soyeto;Soweto;ZA
+somerset uehst;Somerset West;ZA
+somerset vest;Somerset West;ZA
+somerset wes;Somerset West;ZA
+solouezi;Solwezi;ZM
+soluezi;Solwezi;ZM
+solvezi;Solwezi;ZM
+solwesi;Solwezi;ZM
+sol weji;Solwezi;ZM
+sola oyeji;Solwezi;ZM
+solaveji;Solwezi;ZM
+solavezi;Solwezi;ZM
+soruueji;Solwezi;ZM

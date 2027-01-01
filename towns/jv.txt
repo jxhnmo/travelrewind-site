@@ -1,0 +1,5 @@
+#GE;Kvemo Kartli
+Jvara;41.525;44.347;30
+#GE;Samegrelo and Zemo Svaneti
+Jvari;42.717;42.052;11
+

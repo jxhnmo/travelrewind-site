@@ -1,0 +1,541 @@
+#AE;Dubai
+Oud Metha;25.237;55.314;83
+#AU;New South Wales
+Ourimbah;-33.314;151.330;39
+Mount Ousley;-34.402;150.888;16
+#AU;Victoria
+Ouyen;-35.071;142.320;12
+#BE;Flanders
+Oud-Turnhout;51.320;4.984;124
+Oud-Heverlee;50.835;4.664;105
+Oudenburg;51.185;3.000;88
+Oudegem;51.010;4.062;41
+Outer;50.842;3.999;32
+Sint-Maria-Oudenhove;50.834;3.796;25
+Ouwegem;50.912;3.600;16
+Outrijve;50.758;3.430;12
+Sint-Goriks-Oudenhove;50.853;3.786;9
+Outgaarden;50.767;4.919;8
+#BE;Wallonia
+Ougrée;50.601;5.544;120
+Ouffet;50.439;5.466;25
+#BF;Centre-Est
+Ouargaye;11.502;0.059;134
+#BF;Plateau-Central
+Ourgou-Manéga;12.780;-1.508;0
+#BF;Sahel
+Oursi;14.676;-0.460;0
+#BR;Alagoas
+Ouro Branco;-9.167;-37.357;115
+#BR;Bahia
+Gentio do Ouro;-11.429;-42.503;113
+Ouriçangas;-12.012;-38.628;77
+#BR;Goiás
+Ouvidor;-18.234;-47.839;72
+Ouro Verde de Goiás;-16.220;-49.193;41
+Córrego do Ouro;-16.294;-50.548;25
+#BR;Minas Gerais
+Conceição dos Ouros;-22.413;-45.798;109
+Ouro Verde de Minas;-18.071;-41.270;58
+#BR;Paraná
+Ouro Verde do Oeste;-24.773;-53.904;68
+Ourizona;-23.405;-52.199;32
+#BR;Paraíba
+Ouro Velho;-7.623;-37.149;29
+#BR;Pernambuco
+Lagoa do Ouro;-9.127;-36.458;119
+#BR;Rio Grande do Norte
+Ouro Branco;-6.701;-36.946;49
+#BR;Rio Grande do Sul
+São José do Ouro;-27.769;-51.594;68
+#BR;Santa Catarina
+Ouro;-27.341;-51.618;70
+Ouro Verde;-26.694;-52.312;22
+#BR;São Paulo
+Ouroeste;-20.001;-50.372;103
+Ouro Verde;-21.489;-51.700;78
+#BR;Tocantins
+Barra do Ouro;-7.689;-47.683;46
+Barra do Ouro;-7.713;-47.675;0
+#CA;Newfoundland and Labrador
+Logy Bay-Middle Cove-Outer Cove;47.633;-52.681;24
+#CA;Quebec
+Outremont;45.516;-73.609;240
+Montréal-Ouest;45.453;-73.649;52
+Chute-aux-Outardes;49.117;-68.399;20
+Rivière-Ouelle;47.433;-70.017;10
+Duhamel-Ouest;47.367;-79.433;9
+#CA;Saskatchewan
+Outlook;51.488;-107.056;23
+#CF;Haute-Kotto
+Ouadda;8.078;22.401;54
+#CF;Mbomou
+Ouango;4.313;22.555;44
+#CF;Vakaga
+Ouanda Djallé;8.900;22.803;28
+#CH;Geneva
+Plan-les-Ouates;46.168;6.117;105
+#CI;Bas-Sassandra District
+Ouréyo;6.020;-6.598;58
+Ourégbabré;5.959;-6.551;39
+Ouédjiré;4.562;-7.315;11
+#CI;Denguélé District
+Ouellé;10.356;-6.809;64
+Ouayéré;10.119;-6.917;25
+Ouassangalasso;10.174;-6.628;17
+Ouandégué;9.142;-6.769;14
+#CI;Goh-Djiboua
+Ouragahio;6.311;-5.935;146
+Oundjibipa;6.326;-5.970;13
+Oupohio;5.840;-5.976;12
+Ouagalilié;6.031;-5.778;6
+#CI;Lacs District
+Ouellé;7.296;-4.014;85
+Ouassadougou;7.705;-4.232;35
+Prikro-Ouellé;7.303;-4.097;25
+Ouaouakro;6.517;-5.067;14
+Ouati;7.620;-3.925;8
+Ouffouékro;7.490;-4.798;6
+Ouokoukro;7.509;-4.376;5
+#CI;Lagunes District
+Nouvel-Ousrou;5.411;-4.513;70
+Oulenzoué;6.144;-4.269;24
+Ouéguié;5.823;-4.225;19
+Oussou;6.261;-4.933;11
+Ouanguié;5.864;-4.230;10
+Vieux Ousrou;5.416;-4.536;9
+#CI;Montagnes
+Ouattaradougou;6.592;-7.196;129
+Ouyabli;7.327;-7.208;90
+Tién Oula;6.742;-7.041;37
+Siéblo Oula;5.667;-7.383;35
+Pona-Ouinlo;6.741;-7.060;28
+Ouyatouo;6.890;-8.125;24
+Ouroné;7.580;-7.430;16
+Ouéleu;7.063;-8.080;15
+Oulaï-Taibli;6.360;-8.124;13
+Oulaï;7.210;-7.786;12
+Oulayably;7.283;-7.459;12
+Oua;7.447;-8.165;12
+Oulaikpabli;6.585;-8.105;12
+Ouompleupleu;7.275;-8.284;9
+#CI;Sassandra-Marahoue
+Ourouta;7.142;-6.314;55
+Ouatigbeu;6.668;-6.898;42
+Ouarébota;6.933;-6.012;25
+Oueproye;7.503;-5.847;23
+Oussou;6.965;-5.797;21
+Ourouta;7.215;-6.180;16
+Ouréitafla;7.512;-5.828;14
+Ouénéfla;7.466;-6.251;11
+Ouandia;6.528;-6.571;10
+Ouanzanou;6.996;-5.651;9
+Ouinéfla;7.593;-5.877;7
+#CI;Savanes District
+Ouamélhoro;10.332;-5.621;107
+Ouolo;9.548;-5.425;52
+Ouazomon;9.408;-6.502;25
+Ouayéri-Djélisso;9.408;-5.979;12
+Ouonsorikaha;9.436;-5.427;6
+#CI;Vallée du Bandama District
+Ouandérama-Dioulasso;8.650;-4.400;70
+Ouanadiékaha;8.363;-5.172;49
+Ouréguékaha;8.449;-5.194;41
+Kpana-Ouélasso;8.203;-4.337;15
+Ouaouassi;7.713;-5.552;13
+Oualéguara;8.313;-4.680;9
+Ouossézué;7.651;-5.220;7
+Ouéréniagbéré;7.921;-4.426;7
+Kouakou Oussoukro;7.516;-5.095;7
+Ouassou;7.564;-5.152;5
+#CI;Woroba
+Ouaninou;8.238;-7.866;89
+Ouédallah;8.176;-5.788;33
+Oussougoula;8.027;-6.182;32
+Ouahieré;8.971;-6.456;24
+Ouarhama;7.833;-6.700;16
+Oualou-Gouékan;8.007;-7.791;7
+Ouahi;7.823;-6.650;6
+#CI;Yamoussoukro
+Oufouédiékro;6.941;-5.123;30
+#CI;Zanzan District
+Ouaté;7.634;-3.372;32
+Ouroutara;7.835;-3.520;22
+Ouélékéi;8.083;-2.746;15
+Ouangui;7.375;-3.294;11
+#CN;Fujian
+Ouning;27.032;118.311;0
+#CN;Gansu
+Oula;34.077;101.722;51
+Oula Xiuma;34.243;101.120;32
+#CN;Guangdong
+Ouzhou chengshi;22.556;113.965;71
+Outing;23.416;116.713;0
+#CN;Guizhou
+Ouyang;26.419;109.216;12
+#CN;Heilongjiang
+Oupu;52.783;126.057;0
+#CN;Hubei
+Oumiao;31.861;112.168;0
+Ouchi;29.752;112.316;0
+#CN;Hunan
+Oujiangcha;28.469;112.596;0
+#CN;Inner Mongolia
+Oukenhe;49.791;124.801;0
+#CN;Jiangxi
+Ouli;27.927;114.834;0
+#CN;Zhejiang
+Oubei;28.047;120.653;0
+#DJ;Ali Sabieh
+Ali Oune;11.392;43.142;5
+#DJ;Djibouti
+Ouê‘a;11.503;42.855;39
+#DK;South Denmark
+Outrup;55.719;8.345;10
+#DZ;Adrar
+Ouled Ahmed Timmi;27.842;-0.289;36
+#DZ;Batna
+Tarhit Ouled Hellal;35.081;6.334;31
+#DZ;Biskra
+Oumache;34.693;5.681;104
+#DZ;El Oued
+Oued el Alennda;33.229;6.757;68
+#DZ;Medea
+Ouzera;36.254;2.847;126
+#DZ;Timimoun
+Oulad Saïd;29.421;0.239;34
+Oulad Aïssa;29.418;-0.088;14
+#EH;
+Oum Dreyga;24.101;-13.296;31
+Foum el Oued;27.174;-13.399;18
+#ES;Galicia
+Outes;42.851;-8.926;79
+Outeiro de Rei;43.102;-7.615;50
+Outeiro;43.145;-7.292;46
+Ourol;42.870;-7.614;13
+#FI;North Karelia
+Outokumpu;62.727;29.016;64
+#FI;North Ostrobothnia
+Oulunsalo;64.935;25.411;96
+Oulainen;64.267;24.800;69
+Oulunsuu;65.008;25.532;43
+#FI;Uusimaa
+Oulunkylä;60.229;24.964;239
+#FR;Auvergne-Rhône-Alpes
+Saint-Étienne-des-Oullières;46.067;4.649;18
+Saint-Ours;45.850;2.892;14
+Saint-Bonnet-les-Oules;45.549;4.325;13
+Ouches;46.016;3.988;11
+Mollans-sur-Ouvèze;44.237;5.190;10
+Saint-Ours;45.757;5.989;5
+#FR;Bourgogne-Franche-Comté
+Ouroux-sur-Saône;46.721;4.953;25
+Velars-sur-Ouche;47.320;4.906;16
+Ouges;47.262;5.074;14
+Fleurey-sur-Ouche;47.312;4.859;13
+Bligny-sur-Ouche;47.106;4.669;8
+Ouanne;47.660;3.418;7
+Ouroux-en-Morvan;47.183;3.950;7
+Sainte-Marie-sur-Ouche;47.287;4.797;6
+#FR;Brittany
+Bains-sur-Oust;47.703;-2.072;33
+Saint-Martin-sur-Oust;47.746;-2.254;14
+Saint-Vincent-sur-Oust;47.700;-2.147;12
+Saint-Ouen-des-Alleux;48.328;-1.426;10
+Ouessant;48.460;-5.086;9
+#FR;Centre-Val de Loire
+Saint-Ouen;47.814;1.081;32
+Ouzouer-sur-Loire;47.766;2.480;27
+Ouzouer-le-Marché;47.911;1.526;16
+Outarville;48.214;2.022;15
+Oucques;47.823;1.294;14
+Ouzouer-sur-Trézée;47.673;2.808;13
+Oulins;48.865;1.470;10
+Saint-Ouen-les-Vignes;47.467;0.995;10
+Ouchamps;47.473;1.308;8
+Ousson-sur-Loire;47.590;2.787;8
+Ourouer-les-Bourdelins;46.917;2.817;7
+Ouerre;48.701;1.466;6
+Ouarville;48.355;1.774;6
+#FR;Grand Est
+Oudrenne;49.379;6.327;7
+#FR;Hauts-de-France
+Lacroix-Saint-Ouen;49.357;2.788;46
+Villers-Outréaux;50.036;3.299;23
+Saint-Ouen;50.038;2.121;22
+Saint-Erme-Outre-et-Ramecourt;49.515;3.841;19
+Mareuil-sur-Ourcq;49.138;3.078;15
+Chiry-Ourscamp;49.544;2.947;13
+Oulchy-le-Château;49.206;3.370;9
+Ourton;50.457;2.481;7
+Oudezeele;50.838;2.510;5
+Ouve-Wirquin;50.648;2.137;5
+#FR;New Aquitaine
+Ousse;43.283;-0.267;13
+Sainte-Ouenne;46.444;-0.445;7
+#FR;Normandy
+Ouistreham;49.276;-0.259;91
+Conches-en-Ouche;48.958;0.941;45
+Saint-Ouen-de-Thouberville;49.357;0.888;18
+Saint-Ouen-du-Tilleul;49.297;0.948;15
+Les Authieux-sur-le-Port-Saint-Ouen;49.341;1.135;12
+Ourville-en-Caux;49.729;0.605;11
+La Barre-en-Ouche;48.946;0.665;9
+Saint-Ouen-sur-Iton;48.735;0.696;9
+Ouilly-le-Vicomte;49.183;0.223;8
+Bois-Jérôme-Saint-Ouen;49.104;1.535;7
+Saint-Ouen-du-Breuil;49.639;1.010;7
+Criquetot-sur-Ouville;49.674;0.851;6
+Ouville-la-Rivière;49.874;0.960;6
+Ouilly-le-Tesson;48.987;-0.221;5
+#FR;Occitanie
+Ouveillan;43.289;2.970;20
+Oursbelille;43.287;0.037;13
+Oust;42.875;1.215;5
+#FR;Pays de la Loire
+Oudon;47.347;-1.287;28
+Saint-Ouën-des-Toits;48.138;-0.904;15
+Saint-Ouen-en-Belin;47.833;0.210;13
+Soulgé-sur-Ouette;48.061;-0.571;10
+Saint-Ouen-de-Mimbré;48.293;0.048;8
+Oulmes;46.400;-0.667;7
+La Chapelle-sur-Oudon;47.677;-0.827;5
+#FR;Île-de-France
+Lizy-sur-Ourcq;49.025;3.022;38
+Crouy-sur-Ourcq;49.090;3.075;17
+Saint-Ouen-en-Brie;48.558;2.919;8
+Saint-Ouen-sur-Morin;48.902;3.202;6
+#GB;England
+Oundle;52.481;-0.467;57
+Oughtibridge;53.436;-1.539;49
+Outwell;52.609;0.233;33
+Linton upon Ouse;54.046;-1.249;10
+Great Ouseburn;54.050;-1.317;6
+#GR;Central Macedonia
+Ouranoupolis;40.333;23.983;8
+#HT;Nord-Est
+Ouanaminthe;19.549;-71.725;101
+#IE;Connacht
+Oughterard;53.417;-9.333;13
+#IE;Leinster
+Oughterard;53.278;-6.564;13
+#IN;Delhi
+Outabgarh;28.801;76.962;76
+#IT;Piedmont
+Oulx;45.036;6.834;23
+#JP;Miyagi
+Ōuchi;37.878;140.823;61
+#JP;Nara
+Ōuda;34.467;135.933;0
+#KH;Banteay Meanchey
+Ou Chrov;13.639;102.584;0
+#KH;Battambang
+Ou Char;13.107;103.187;142
+#KH;Kampong Thom
+Ou Kanthor;12.697;104.842;30
+#KH;Kep
+Ou Krasar;10.555;104.288;74
+#KH;Koh Kong
+Ou Bak Roteh;11.150;103.983;29
+#KH;Kratie
+Ou Ruessei;12.498;106.038;127
+#KH;Mondolkiri
+Ou Reang;12.333;107.170;10
+#KH;Pailin
+Ou Andoung;12.937;102.562;41
+#KH;Ratanakiri
+Ou Chum;13.798;106.994;7
+Ou Plong;13.585;106.777;6
+Ou Ya Dav;13.671;107.347;0
+#KH;Stung Treng
+Ou Svay;13.880;106.002;30
+#KH;Ŏtâr Méanchey
+Ou Smach;14.425;103.696;99
+Ou Svay;14.326;104.320;88
+#KM;Anjouan
+Ouani;-12.136;44.425;101
+Ouzini;-12.267;44.480;19
+#KM;Grande Comore
+Ouellah;-11.390;43.332;55
+Ouhozi;-11.405;43.282;19
+Oussivo;-11.585;43.267;17
+Ourovéni;-11.914;43.498;14
+Oungoni;-11.754;43.436;8
+#KM;Mohéli
+Ouanani;-12.338;43.797;19
+#LA;Khammouane Province
+Oudomsouk;17.714;105.150;28
+#LB;Bekaa
+Râchaïya el Ouadi;33.501;35.844;0
+#MA;Beni Mellal-Khenifra
+Dar Ould Zidouh;32.312;-6.905;125
+Oulad Embarek;32.272;-6.450;118
+Oulad Yaïch;32.435;-6.324;106
+Ouaouizeght;32.159;-6.354;103
+Aït Ouaoumana;32.710;-5.806;60
+Ouaoula;31.870;-6.750;0
+#MA;Casablanca-Settat
+Oulad Frej;32.960;-8.227;145
+Jem’at Oulad ’Abbou;33.115;-7.934;123
+Oulad M'Rah;32.913;-7.264;95
+Oualidia;32.734;-9.031;85
+Oulad El Rhadabne;33.175;-8.606;67
+Oulad Saïd;32.968;-7.813;24
+Oulad Amrane;32.393;-8.520;20
+#MA;Fes-Meknes
+Oued Amlil;34.200;-4.280;114
+Had Oulad Zbair;34.289;-4.320;61
+Tizi Ouzli;34.762;-3.796;18
+Ourtzagh;34.535;-4.969;0
+Oulad Daoud;34.404;-4.693;0
+#MA;Guelmim-Oued Noun
+El Ouatia;28.496;-11.333;101
+#MA;Marrakesh-Safi
+Oukaïmedene;31.206;-7.861;44
+Ounagha;31.532;-9.549;13
+#MA;Oriental
+Melqa el Ouidane;34.560;-3.023;80
+Oued el Himer;34.449;-1.901;14
+#MA;Rabat-Salé-Kénitra
+Khenichet-sur Ouerrha;34.440;-5.679;112
+#MA;Souss-Massa
+Ouijjane;29.628;-9.540;0
+#MA;Tanger-Tetouan-Al Hoceima
+Oued Laou;35.448;-5.096;106
+#MR;Adrar
+Oujeft;19.962;-13.059;31
+Ouadane;20.928;-11.621;16
+#MR;Guidimaka
+Ould Yenjé;15.540;-11.715;51
+#MR;Hodh Ech Chargi
+Oualata;17.298;-7.023;118
+#MR;Trarza
+Ouad Naga;17.966;-15.518;52
+Ouâd Nâga;17.953;-15.695;42
+#NA;Kunene Region
+Outjo;-20.107;16.154;100
+#NA;Omusati Region
+Outapi;-17.504;14.984;76
+#NC;Loyalty Islands
+Ouvéa;-20.653;166.536;34
+#NC;North Province
+Ouégoa;-20.350;164.433;21
+#NC;South Province
+Ouémo;-22.274;166.477;16
+#NE;Tahoua Region
+I-n-Ouagar;14.926;5.976;40
+#NE;Tillabéri Region
+Ouallam;14.316;2.086;143
+#NL;Friesland
+Oudehaske;52.957;5.871;19
+Oudega;53.125;5.999;17
+Oudeschoot;52.933;5.956;15
+Oudemirdum;52.850;5.535;14
+Oude Bildtzijl;53.300;5.718;10
+Oudehorne;52.963;6.084;8
+Oudega;52.992;5.549;7
+#NL;Groningen
+Oude Pekela;53.104;7.010;76
+#NL;Limburg
+Oud-Caberg;50.865;5.664;19
+#NL;North Brabant
+Oudenbosch;51.588;4.535;134
+Oud Gastel;51.587;4.460;53
+#NL;North Holland
+Oudorp;52.633;4.774;140
+Ouderkerk aan de Amstel;52.295;4.907;89
+Burgwallen-Oude Zijde;52.373;4.897;47
+Oudkarspel;52.714;4.804;38
+Oud-Loosdrecht;52.207;5.081;20
+Oudeschild;53.039;4.847;12
+Oude Kerk en omgeving;52.373;4.896;8
+Oudesluis;52.834;4.808;7
+#NL;South Holland
+Ouddorp;51.812;3.935;59
+Ouderkerk aan den IJssel;51.934;4.636;40
+Oude Wetering;52.214;4.644;31
+#NL;Utrecht
+Oudewater;52.025;4.868;98
+Oud-Maarsseveen;52.158;5.090;7
+Oud-Zuilen;52.127;5.068;6
+#NL;Zeeland
+Oud-Vossemeer;51.571;4.199;24
+#NZ;Otago
+Outram;-45.867;170.233;8
+#PT;Beja
+Ourique;37.654;-8.226;0
+#PT;Lisbon
+Campo De Ourique;38.721;-9.167;221
+#PT;Santarém
+Ourém;39.642;-8.592;127
+Vila Chã de Ourique;39.172;-8.767;28
+#RU;Sverdlovsk Oblast
+Ous;60.906;61.519;16
+#SG;
+Outram Park;1.282;103.838;183
+#SN;Matam
+Amady Ounaré;15.347;-13.016;102
+#SN;Saint-Louis
+Oualaldé;16.506;-14.204;32
+#SN;Ziguinchor
+Oussouye;12.485;-16.547;48
+#TD;Ennedi-Ouest
+Ounianga Kébir;19.053;20.489;100
+#TN;Kairouan
+Ousseltia;35.848;9.589;90
+#TN;Kasserine Governorate
+Dar Ouled Khalifa;35.350;8.617;77
+#TN;Siliana Governorate
+Robâa Ouled Yahia;36.094;9.567;49
+#US;Alabama
+Our Town;32.828;-85.962;6
+#US;Colorado
+Ouray;38.023;-107.671;10
+#US;Maryland
+Penrose/Fayette Street Outreach;39.291;-76.657;25
+#YT;Ouangani
+Ouangani;-12.846;45.136;73
+
+ouagadouga;Ouagadougou;BF
+ouankantounkou;Ouagadougou;BF
+ougadougou;Ouagadougou;BF
+ouroumtchi;Ürümqi;CN
+ouroumtsi;Ürümqi;CN
+ouhu;Wuhu;CN
+ouahran;Oran;DZ
+oulo;Oulu;FI
+oullu;Oulu;FI
+ouru;Oulu;FI
+oulasnankar;Ulhasnagar;IN
+outzen;Ujjain;IN
+ourmia;Orūmīyeh;IR
+oural;Oral;KZ
+oudja;Oujda;MA
+oudjda;Oujda;MA
+ouja;Oujda;MA
+oulan mpator;Ulan Bator;MN
+oulan bator;Ulan Bator;MN
+ourga;Ulan Bator;MN
+ourouapan;Uruapan;MX
+oueri;Owerri;NG
+outrechte;Utrecht;NL
+ouellin nkton;Wellington;NZ
+ouellinkton;Wellington;NZ
+oulianofsk;Ulyanovsk;RU
+oulianovsk;Ulyanovsk;RU
+oulyanovsk;Ulyanovsk;RU
+oufa;Ufa;RU
+ouffa;Ufa;RU
+oulan ounte;Ulan-Ude;RU
+oulan oude;Ulan-Ude;RU
+ouchak;Uşak;TR
+ousak;Uşak;TR
+ourfa;Şanlıurfa;TR
+ouasinkton;Washington;US
+ouitsita;Wichita;US
+ou lin;Irving;US
+ou wen;Irving;US
+ouorster;Worcester;US
+ou wen;Irvine;US
+oukland;Oakland;US
+ouklend;Oakland;US

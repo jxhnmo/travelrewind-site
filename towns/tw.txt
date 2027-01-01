@@ -1,0 +1,166 @@
+#AE;Dubai
+Al Twar First;25.271;55.362;121
+Al Twar 3;25.252;55.394;112
+AL Twar Second;25.263;55.380;51
+#AT;Salzburg
+Tweng;47.183;13.600;1
+#AU;New South Wales
+Tweed Heads;-28.177;153.545;90
+Tweed Heads South;-28.195;153.540;82
+Tweed Heads West;-28.187;153.523;63
+#AU;Queensland
+Twin Waters;-26.634;153.081;28
+#AU;South Australia
+Two Wells;-34.593;138.514;25
+#AU;Western Australia
+Two Rocks;-31.500;115.587;29
+#CA;Alberta
+Twin Brooks;53.443;-113.530;64
+Tweddle Place;53.475;-113.460;31
+Two Hills;53.710;-111.746;14
+#CA;British Columbia
+Twin Creeks;49.302;-122.832;26
+#CA;Newfoundland and Labrador
+Twillingate;49.650;-54.765;21
+#CA;Ontario
+Tweed;44.475;-77.316;17
+#CA;Saskatchewan
+Twin Lakes;50.501;-104.675;73
+#CH;Bern
+Twann;47.094;7.157;8
+#DE;Lower Saxony
+Twistringen;52.800;8.639;126
+Twist;52.638;7.066;96
+Groß Twülpstedt;52.374;10.919;27
+Twieflingen;52.125;10.917;8
+#DE;Schleswig-Holstein
+Twedt;54.600;9.683;5
+#GB;England
+Berwick-Upon-Tweed;55.769;-2.005;120
+Twyford;51.475;-0.860;75
+Twigworth;51.901;-2.223;7
+Twickenham;51.445;-0.338;0
+#GB;Scotland
+Tweedbank;55.604;-2.767;21
+Twechar;55.954;-4.082;12
+#IE;Munster
+Twomileborris;52.672;-7.720;6
+#KP;Pyongyang
+Twimoraet’ŏ;38.996;125.690;130
+#MM;Yangon
+Ah Twin Pa Dan;16.872;96.029;130
+Twen Te Wa;16.666;95.859;50
+Ah Twin Yae Kyaw;16.597;95.890;36
+Yae Twin Kone;16.818;95.960;26
+Yae Twin Kone;17.117;95.913;17
+Nat Yae Twin;16.608;95.969;15
+Yae Hpyu Twin;16.621;96.090;15
+#NG;Bayelsa State
+Twon-Brass;4.312;6.241;111
+#NL;Drenthe
+Tweede Exloërmond;52.909;6.933;24
+#NL;Friesland
+Twijzelerheide;53.240;6.046;18
+Twijzel;53.232;6.090;11
+#NL;Gelderland
+Twello;52.237;6.103;135
+#NL;North Holland
+Twisk;52.741;5.053;10
+#NL;Overijssel
+Twekkelerveld;52.231;6.860;44
+#NZ;Canterbury
+Twizel;-44.258;170.101;18
+#PK;Punjab
+Chak One Hundred Twelve -Nine Left;30.536;73.139;95
+Chak One Hundred Twenty-nine -Nine Left;30.568;73.013;72
+Chak One Hundred Twenty -Fifteen Left;30.370;72.404;62
+Chak One Hundred Twenty-one Nine Left;30.429;73.008;54
+Chak Eighty Three Twelve L;30.281;72.502;22
+#PL;Lower Silesia
+Twardogóra;51.365;17.469;68
+#PL;Opole Voivodeship
+Twardawa;50.343;17.991;10
+#PL;Silesia
+Tworóg;50.531;18.716;36
+Tworków;50.006;18.236;28
+#US;Alaska
+Two Rivers;64.872;-147.038;7
+#US;California
+Twin Lakes;36.967;-121.998;49
+Twain Harte;38.040;-120.233;22
+#US;Colorado
+Twin Lakes;39.825;-105.005;61
+#US;Florida
+Twin Lakes;26.181;-80.160;21
+#US;Georgia
+Twin City;32.583;-82.155;17
+#US;Illinois
+Twin Grove;40.493;-89.080;16
+#US;Michigan
+Twin Lake;43.363;-86.165;17
+#US;Minnesota
+Two Harbors;47.023;-91.671;36
+Twin Valley;47.260;-96.259;8
+#US;New Jersey
+Twin Rivers;40.264;-74.491;74
+#US;New Mexico
+Twin Lakes;35.709;-108.775;11
+#US;Ohio
+Twinsburg Heights;41.306;-81.460;9
+#US;Virginia
+Twin Lakes;38.249;-78.444;16
+#US;Washington
+Twisp;48.363;-120.122;9
+#US;Wisconsin
+Two Rivers;44.154;-87.569;113
+Twin Lakes;42.531;-88.248;61
+#ZA;Free State
+Tweeling;-27.555;28.516;77
+Tweespruit;-29.185;27.032;69
+
+twrntw;Toronto;CA
+twrwntw;Toronto;CA
+twngchwan;Tongchuanshi;CN
+twnglyaw;Tongliao;CN
+twrbw;Valledupar;CO
+twlwa;Tuluá;CO
+twrkw;Turku;FI
+twrqw;Turku;FI
+twlwz;Toulouse;FR
+twtwkwdy;Thoothukudi;IN
+twryn;Turin;IT
+twywta;Toyota;JP
+twywhashy aychy;Toyohashi;JP
+twywhashy aytshy;Toyohashi;JP
+twkyw;Tokyo;JP
+twqyw;Tokyo;JP
+twkwrwzawa;Tokorozawa;JP
+twamasyna;Toamasina;MG
+twamsyna;Toamasina;MG
+twmasyna;Toamasina;MG
+twksla gwtyrs chyapas;Tuxtla;MX
+twkstla;Tuxtla;MX
+twstla gywtyrs;Tuxtla;MX
+twstlh gwtyyrs;Tuxtla;MX
+twlwka;Toluca;MX
+twrywn kwawyla;Torreón;MX
+twnala khalyskw;Tonalá;MX
+twer;Tver;RU
+twwr;Tver;RU
+twla;Tula;RU
+twlh;Tula;RU
+twlyaty;Tolyatti;RU
+twmsk;Tomsk;RU
+twmsq;Tomsk;RU
+twiniseu;Tunis;TN
+twns;Tunis;TN
+twnys;Tunis;TN
+twwns;Tunis;TN
+twickenham;Huntsville;US
+twightwee village;Fort Wayne;US
+twldw;Toledo;US
+twlydw;Toledo;US
+twsan;Tucson;US
+twswn;Tucson;US
+tw daw mwt;Thủ Dầu Một;VN
+tw dayw mwt;Thủ Dầu Một;VN

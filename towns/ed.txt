@@ -1,0 +1,372 @@
+#AR;Chaco
+La Eduvigis;-26.836;-59.062;38
+#AR;La Pampa
+Eduardo Castex;-35.916;-64.296;101
+#AT;Burgenland
+Edelstal;48.100;16.988;8
+#AT;Lower Austria
+Edlitz;47.598;16.141;9
+Edelhof;48.118;14.560;6
+#AT;Styria
+Edelschrott;47.022;15.053;10
+Edelsbach bei Feldbach;46.989;15.837;7
+Edelsgrub;47.033;15.600;7
+Edelstauden;46.983;15.617;4
+#AT;Upper Austria
+Edramsberg;48.312;14.173;7
+Edlbach;47.715;14.345;5
+Edt bei Lambach;48.117;13.883;0
+#AU;New South Wales
+Edensor Park;-33.880;150.878;97
+Edgeworth;-32.925;151.616;61
+Eden;-37.067;149.900;31
+Edgecliff;-33.880;151.237;27
+Edmondson Park;-33.957;150.861;23
+#AU;Queensland
+Edmonton;-17.019;145.744;107
+Edens Landing;-27.703;153.169;50
+Edge Hill;-16.900;145.750;39
+Glen Eden;-23.897;151.271;29
+#AU;South Australia
+Edwardstown;-34.980;138.569;42
+Eden Hills;-35.021;138.596;29
+#AU;Victoria
+Edithvale;-38.037;145.110;57
+Eden Park;-37.483;145.083;12
+Edenhope;-37.037;141.297;9
+#AU;Western Australia
+Edgewater;-31.765;115.782;44
+Eden Hill;-31.889;115.947;34
+#BR;Goiás
+Edéia;-17.338;-49.931;117
+Edealina;-17.424;-49.663;40
+#BZ;Cayo District
+Blackman Eddy;17.217;-88.917;7
+Franks Eddy;17.261;-88.637;7
+#CA;Alberta
+Edmonton;53.550;-113.469;10109
+Edgemont;51.126;-114.149;152
+Edson;53.583;-116.436;80
+King Edward Park;53.516;-113.458;42
+#CA;British Columbia
+Edmonds;49.214;-122.940;223
+Big Eddy;51.000;-118.217;20
+Edgemont Village;49.338;-123.101;12
+#CA;Manitoba
+King Edward;49.885;-97.213;62
+Edgeland;49.867;-97.210;13
+#CA;Ontario
+Edenbridge-Humber Valley;43.671;-79.522;155
+New Edinburgh;45.441;-75.688;35
+#CA;Prince Edward Island
+Mt. Edward;46.260;-63.128;23
+#CA;Quebec
+Saint-Édouard;45.233;-73.516;17
+Saint-Édouard-de-Lotbinière;46.569;-71.836;12
+Saint-Edmond-de-Grantham;45.881;-72.675;8
+Saint-Édouard-de-Fabre;47.200;-79.366;7
+Sainte-Edwidge-de-Clifton;45.204;-71.681;5
+#CI;Comoé District
+Edjambo;5.198;-2.962;45
+#CO;Boyacá
+San Eduardo;5.224;-73.077;5
+#DE;Baden-Wurttemberg
+Edingen-Neckarhausen;49.457;8.606;140
+#DE;Bavaria
+Edelsfeld;49.576;11.696;20
+Ederheim;48.808;10.466;11
+Edling;48.056;12.165;0
+#DE;Hesse
+Edertal;51.167;9.078;62
+Hemfurth-Edersee;51.176;9.055;9
+#DE;Lower Saxony
+Edemissen;52.387;10.261;36
+#DE;Rheinland-Pfalz
+Edenkoben;49.284;8.127;67
+Edesheim;49.263;8.135;23
+Ediger-Eller;50.117;7.150;11
+#DE;Saxony-Anhalt
+Edderitz;51.699;11.937;12
+Edersleben;51.417;11.283;12
+Edlau;51.667;11.817;5
+#DE;Schleswig-Holstein
+Eddelak;53.950;9.147;15
+#ER;Southern Red Sea
+Edd;13.931;41.694;113
+#FI;Ostrobothnia
+Edsevö;63.635;22.857;5
+#FR;Brittany
+Edern;48.104;-3.978;19
+#GB;England
+Nether Edge;53.359;-1.488;189
+Edgwarebury;51.625;-0.273;121
+Edgware;51.613;-0.275;98
+Edenbridge;51.192;0.067;82
+Wotton-under-Edge;51.632;-2.345;56
+Edwinstowe;53.195;-1.064;52
+Alderley Edge;53.304;-2.238;44
+Edgworth;53.646;-2.394;23
+Edenfield;53.667;-2.305;21
+Edgmond;52.774;-2.410;11
+Edgcott;51.892;-1.010;10
+Edith Weston;52.638;-0.632;8
+Edington;51.276;-2.106;7
+Edmondthorpe;52.750;-0.726;6
+Edingale;52.707;-1.689;6
+Edingworth;51.275;-2.923;6
+Edworth;52.056;-0.217;0
+#GB;Scotland
+Edzell;56.809;-2.656;9
+#HN;Cortés Department
+El Edén;14.950;-88.017;10
+#HU;Borsod-Abaúj-Zemplén
+Edelény;48.300;20.733;110
+#ID;East Nusa Tenggara
+Edo;-8.310;121.728;0
+#IE;Leinster
+Edenderry;53.339;-7.048;74
+Edgeworthstown;53.700;-7.617;21
+#IL;Northern District
+Ed Dahī;32.621;35.344;7
+Ed Dumeidā;32.815;35.227;5
+#IN;Kerala
+Edakkode;8.681;76.852;130
+Edattirutti;10.364;76.174;129
+Edakkalathur;10.593;76.123;80
+Edakkulam;10.610;76.184;20
+#IR;Māzandarān
+Edmolā;36.311;52.594;12
+#IT;Lombardy
+Edolo;46.178;10.333;39
+#JP;Tokyo
+Edogawe;35.692;139.873;6979
+#LV;Kuldīga Municipality
+Ēdole;57.021;21.691;10
+#MK;Demir Hisar
+Edinakovci;41.260;21.249;6
+#MX;Campeche
+Quetzal Edzná;19.458;-90.105;8
+#MX;Chiapas
+El Edén;16.292;-91.638;13
+El Edén;15.060;-92.300;8
+El Edén;17.274;-91.558;8
+Jardín del Nuevo Edén;16.592;-92.514;6
+#MX;Guerrero
+El Edén;17.378;-100.139;9
+#MX;Jalisco
+Jardines del Edén;20.532;-103.363;18
+#MX;Puebla
+Manuel Edgardo Ávalos (San Isidro);19.068;-97.392;11
+#MZ;Gaza Province
+Vila Eduardo Mondlane;-22.079;31.679;97
+#NG;Akwa Ibom State
+Nto Edino;5.257;7.576;0
+Ikot Edibon;4.770;7.931;0
+#NG;Ebonyi State
+Nguzu Edda;5.755;7.817;0
+#NL;Gelderland
+Ederveen;52.063;5.578;31
+#NL;North Holland
+Edam;52.512;5.048;74
+#NZ;Auckland
+Eden Terrace;-36.866;174.757;33
+#NZ;Bay of Plenty
+Edgecumbe;-37.983;176.833;19
+#NZ;Southland
+Edendale;-46.317;168.783;6
+#PH;Cagayan Valley
+Eden;17.038;121.598;21
+#PH;Eastern Visayas
+San Eduardo;12.168;125.450;22
+#PY;Itapúa
+Edelira;-26.767;-55.279;17
+#PY;Ñeembucú Department
+General José Eduvigis Díaz;-27.202;-58.369;13
+#RU;Stavropol Kray
+Edissiya;44.051;44.541;58
+#SE;Gävleborg
+Edsbyn;61.377;15.817;42
+#SE;Stockholm
+Edsbro;59.893;18.492;6
+#SE;Värmland
+Edsvalla;59.435;13.209;7
+Edane;59.629;12.826;7
+#SE;Västra Götaland
+Lilla Edet;58.133;12.133;38
+Ed;58.912;11.933;30
+#SH;Tristan da Cunha
+Edinburgh of the Seven Seas;-37.068;-12.312;29
+#TR;Balıkesir
+Edincik;40.342;27.861;0
+#TR;Van
+Edremit;38.421;43.259;75
+#US;Alabama
+Edgewater;33.527;-86.958;9
+#US;California
+Desert Edge;33.924;-116.441;38
+Edwards Air Force Base;34.916;-117.935;21
+North Edwards;35.017;-117.833;11
+#US;Colorado
+Edwards;39.645;-106.594;103
+Edgewater;39.753;-105.064;53
+#US;Delaware
+Edgemoor;39.750;-75.500;57
+#US;Florida
+Edgewood;28.486;-81.372;28
+#US;Georgia
+Edison;31.558;-84.738;15
+#US;Hawaii
+Eden Roc;19.490;-155.103;14
+#US;Illinois
+Edgewater;41.983;-87.664;549
+Edinburg;39.657;-89.390;11
+Edgewood;42.241;-88.921;5
+#US;Indiana
+Edinburgh;39.354;-85.967;45
+Edgewood;40.103;-85.734;19
+#US;Iowa
+Eddyville;41.157;-92.637;10
+Edgewood;42.644;-91.401;9
+#US;Kansas
+Edwardsville;39.061;-94.820;44
+Edgerton;38.765;-95.008;17
+#US;Kentucky
+Edgewood;39.019;-84.582;88
+Eddyville;37.094;-88.080;26
+Edmonton;36.980;-85.612;16
+#US;Louisiana
+Eden Isle;30.229;-89.799;70
+Edgard;30.043;-90.560;24
+#US;Maine
+Eddington;44.826;-68.693;21
+Edgecomb;43.958;-69.631;11
+#US;Maryland
+Edgewater;38.938;-76.557;90
+Edgemere;39.242;-76.448;87
+Ednor Gardens-Lakeside;39.333;-76.597;49
+Edmondson Village;39.295;-76.682;36
+Edmonston;38.947;-76.931;15
+Midtown-Edmondson;39.296;-76.650;11
+Eden;38.281;-75.651;8
+#US;Massachusetts
+Edgartown;41.389;-70.513;43
+#US;Michigan
+Edgemont Park;42.747;-84.594;24
+Edwardsburg;41.796;-86.081;12
+Edmore;43.408;-85.039;12
+#US;Minnesota
+Edgerton;43.872;-96.129;11
+Eden Valley;45.326;-94.546;10
+#US;Mississippi
+Edwards;32.330;-90.606;10
+#US;Missouri
+Edina;40.168;-92.173;11
+Edmundson;38.736;-90.364;8
+Edgerton;39.505;-94.633;6
+#US;Nebraska
+Saint Edward;41.570;-97.866;7
+#US;New Jersey
+Edgewater;40.827;-73.976;120
+River Edge;40.929;-74.040;117
+Edgewater Park;40.068;-74.901;74
+#US;New Mexico
+Edgewood;35.061;-106.191;38
+#US;New York
+Edgemere;40.596;-73.768;96
+Eden;41.289;-74.494;38
+Eden;42.652;-78.897;35
+Fort Edward;43.267;-73.585;33
+Edinburg;43.222;-74.104;12
+Edmeston;42.698;-75.244;7
+#US;North Carolina
+Edenton;36.058;-76.608;48
+Edneyville;35.394;-82.341;24
+#US;North Dakota
+Edgeley;46.359;-98.716;6
+#US;Ohio
+Edgewood;41.873;-80.773;44
+Edgerton;41.449;-84.748;20
+Edon;41.556;-84.769;8
+#US;Pennsylvania
+Edinboro;41.874;-80.132;63
+Edwardsville;41.270;-75.916;47
+Edgewood;40.432;-79.881;31
+Eddystone;39.860;-75.344;24
+Edgewood;40.788;-76.572;24
+Eddington;40.085;-74.945;19
+Edgeworth;40.551;-80.193;17
+Edenburg;40.566;-75.960;7
+#US;South Carolina
+Edgefield;33.790;-81.930;48
+Edisto;33.477;-80.899;26
+#US;South Dakota
+Edgemont;43.301;-103.827;7
+#US;Texas
+Edna;28.979;-96.646;58
+Edcouch;26.294;-97.961;33
+Edgecliff Village;32.658;-97.343;30
+Eden;31.216;-99.846;28
+Bruceville-Eddy;31.305;-97.252;15
+Edgewood;32.698;-95.885;14
+#US;Utah
+Eden;41.300;-111.812;6
+#US;Virginia
+Edinburg;38.821;-78.566;11
+#US;Washington
+Edgewood;47.250;-122.294;98
+#US;Wisconsin
+Edgerton;42.835;-89.068;55
+Port Edwards;44.351;-89.865;17
+Edgar;44.927;-89.963;15
+Eden;43.694;-88.361;9
+#VC;Saint Andrew Parish
+Edinboro;13.160;-61.236;7
+#ZA;Free State
+Edenburg;-29.737;25.936;77
+Edenville;-27.552;27.676;75
+#ZA;Gauteng
+Eden Glen;-26.132;28.169;73
+Eden Glen Ext 60;-26.126;28.165;55
+#ZA;KwaZulu-Natal
+Port Edward;-31.051;30.228;69
+#ZA;Mpumalanga
+Edinburgh A;-24.690;31.180;73
+Edinburgh B;-24.681;31.228;30
+
+edelaid;Adelaide;AU
+edile ida;Adelaide;AU
+edileda;Adelaide;AU
+eduardo gomes;Parnamirim;BR
+edmundopolis;Edmonton;CA
+edmuntun;Edmonton;CA
+edamantana;Edmonton;CA
+edamontana;Edmonton;CA
+edeumeonteon;Edmonton;CA
+edomonton;Edmonton;CA
+edimborg;Edinburgh;GB
+edimbourg;Edinburgh;GB
+edimburg;Edinburgh;GB
+edinbo;Edinburgh;GB
+edinburc;Edinburgh;GB
+edinburg;Edinburgh;GB
+edinburq;Edinburgh;GB
+edinburrie;Edinburgh;GB
+edynburg;Edinburgh;GB
+edeunbeoleo;Edinburgh;GB
+edinabara;Edinburgh;GB
+edinbara;Edinburgh;GB
+ed divanija;Al Diwaniyah;IQ
+ed divaniye;Al Diwaniyah;IQ
+edogave;Edogawe;JP
+edogawa;Edogawe;JP
+ed dar el baida;Casablanca;MA
+ed dammam;Dammam;SA
+ed daein;El Daein;SD
+edesa;Şanlıurfa;TR
+edesia;Şanlıurfa;TR
+edesija;Şanlıurfa;TR
+edessa;Şanlıurfa;TR
+edesse;Şanlıurfa;TR
+edessza;Şanlıurfa;TR
+edene;Adana;TR
+edana;Aden;YE

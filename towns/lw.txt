@@ -1,0 +1,81 @@
+#PL;Greater Poland
+Lwówek;52.448;16.181;29
+#PL;Lower Silesia
+Lwówek Śląski;51.111;15.586;97
+#UG;Central Region
+Lweeza;0.210;32.585;10
+#ZA;Limpopo
+Lwamondo;-23.038;30.405;16
+
+lwanda;Luanda;AO
+lwna angwla;Luena;AO
+lwyna;Luena;AO
+lwbanghw;Lubango;AO
+lwbangw;Lubango;AO
+lwbngw angwla;Lubango;AO
+lwbytw;Lobito;AO
+lwghan syty;Logan City;AU
+lwndryna;Londrina;BR
+lwndwn;London;CA
+lwnghwy;Longueuil;CA
+lwngwl;Longueuil;CA
+lwngwy;Longueuil;CA
+lwbmbashy;Lubumbashi;CD
+lwbwmbashy;Lubumbashi;CD
+lwjw;Luzhou;CN
+lwzhww;Luzhou;CN
+lwoyang si;Luoyang;CN
+lwwyang;Luoyang;CN
+lwyangh;Luoyang;CN
+lwywyang;Luoyang;CN
+lwhy;Luohe;CN
+lwoheo si;Luohe;CN
+lwanchenghsien;Luancheng;CN
+lwady;Loudi;CN
+lwdy;Loudi;CN
+lwodi si;Loudi;CN
+lwnghyan;Longyan;CN
+lwngyan;Longyan;CN
+lwbk;Lübeck;DE
+lwbyk;Lübeck;DE
+lwibekeu;Lübeck;DE
+lwja;Loja;EC
+lwkha;Loja;EC
+lwqswr;Luxor;EG
+lwtn;Luton;GB
+lwtwn;Luton;GB
+lwndwn;London;GB
+lwaky;Iwaki;JP
+lws mwchys;Los Mochis;MX
+lws mwzys;Los Mochis;MX
+lwsyna flpayn;Lucena;PH
+lwblyn;Lublin;PL
+lwdz;Łódź;PL
+lwipiseukeu;Rufisque;SN
+lwmh;Lomé;TG
+lwmy;Lomé;TG
+lwif;Lviv;UA
+lwiw;Lviv;UA
+lwow;Lviv;UA
+lwuw;Lviv;UA
+lwhamywann;Lviv;UA
+lwwf;Lviv;UA
+lwyw;Lviv;UA
+lwtsk;Lutsk;UA
+lwzq;Lutsk;UA
+lwhansk;Luhansk;UA
+lwhnsq;Luhansk;UA
+lwyfyl;Louisville;US
+lwyywyl kntaky;Louisville;US
+lwng byz;Long Beach;US
+lwngh bytsh;Long Beach;US
+lws anjls;Los Angeles;US
+lws anjlws;Los Angeles;US
+lws anjlys;Los Angeles;US
+lwbwk;Lubbock;US
+lws tks;Los Teques;VE
+lws tykys;Los Teques;VE
+lwnj swyn;Long Xuyên;VN
+lwsaka;Lusaka;ZM
+lwsqh;Lusaka;ZM
+lwwsaka;Lusaka;ZM

@@ -1,0 +1,68 @@
+#AM;Armavir
+Pshatavan;40.039;44.067;23
+#CY;Larnaka
+Psevdás;34.945;33.461;11
+#CY;Nicosia
+Psimolofou;35.062;33.263;17
+#CZ;Carlsbad Region
+Pšov;50.052;13.171;6
+#CZ;Central Bohemia
+Psáry;49.936;14.513;43
+#CZ;Moravian-Silesian Region
+Pstruží;49.565;18.348;11
+#GE;Abkhazia
+Pskhu;43.393;40.815;17
+Zemo P’shap’i;42.886;41.146;9
+#GR;Attica
+Néo Psychikó;38.006;23.784;107
+Psychikó;38.013;23.772;95
+#GR;Central Greece
+Psachná;38.579;23.643;58
+#GR;Central Macedonia
+Psychikó;41.004;23.630;9
+#GR;North Aegean
+Psará;38.541;25.563;5
+#GR;West Greece
+Psathópyrgos;38.328;21.874;7
+#PL;Greater Poland
+Psary;51.657;18.012;9
+#PL;Lesser Poland
+Psary;50.172;19.530;14
+#PL;Lower Silesia
+Psie Pole;51.146;17.035;956
+Psie Pole Południe-Kiełczów;51.148;17.127;53
+Psary;51.187;17.032;10
+Psie Pole Północ;51.153;17.109;6
+#PL;Lubusz
+Pszczew;52.477;15.782;18
+#PL;Mazovia
+Psary;52.714;21.191;5
+#PL;Pomerania
+Pszczółki;54.173;18.698;41
+#PL;Silesia
+Pszów;50.040;18.395;140
+Psary;50.380;19.115;27
+Psary;50.615;18.970;13
+#PL;Świętokrzyskie
+Psary;50.730;19.824;5
+#RU;Ingushetiya Republic
+Psedakh;43.467;44.569;70
+#RU;Kabardino-Balkariya Republic
+Psygansu;43.413;43.791;69
+#RU;Karachayevo-Cherkesiya Republic
+Psyzh;44.233;42.018;68
+#RU;Krasnodar Krai
+Psebay;44.123;40.811;107
+Pshekhskaya;44.696;39.797;50
+Pshada;44.471;38.403;29
+#UA;Crimea
+Pshenichnoye;45.646;34.838;9
+
+pshawr;Peshawar;PK
+pscovia;Pskov;RU
+pskof;Pskov;RU
+pskou;Pskov;RU
+pskow;Pskov;RU
+pszkov;Pskov;RU
+pskwf;Pskov;RU
+psqwb;Pskov;RU

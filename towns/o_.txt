@@ -1,0 +1,18 @@
+#ES;Galicia
+O Carballiño;42.432;-8.079;139
+O Barco de Valdeorras;42.416;-6.990;135
+O Grove;42.494;-8.865;107
+O Rosal;41.935;-8.837;60
+O Incio;42.633;-7.350;23
+O Páramo;42.947;-7.296;19
+#JP;Gunma
+Ō-zanuki;36.200;139.517;109
+
+o rumchi;Ürümqi;CN
+o nguong;Heyuan;CN
+o hai;Wuhai;CN
+o cairo;Cairo;EG
+o sh;Osh;KG
+o ral;Oral;KZ
+o muong;Macau;MO
+o petervaradja;Novi Sad;RS

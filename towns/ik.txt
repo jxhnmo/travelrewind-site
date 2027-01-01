@@ -1,0 +1,127 @@
+#AZ;Fuzuli District
+Ikinji Zobujug;39.556;47.398;19
+#CI;Vallée du Bandama District
+Iki;7.630;-5.140;7
+#DK;Central Jutland
+Ikast;56.139;9.158;147
+#ES;Basque Country
+Ikaztegieta;43.094;-2.124;0
+#FI;Pirkanmaa
+Ikaalinen;61.770;23.066;67
+Ikuri;61.511;23.594;43
+#GR;West Greece
+Íkaros;37.920;21.176;6
+#HU;Pest County
+Iklad;47.665;19.436;20
+#ID;West Java
+Ikar;-7.020;107.974;0
+#IL;Northern District
+Iksāl;32.682;35.324;148
+#IN;Madhya Pradesh
+Iklehra;23.147;76.390;90
+#IN;Uttar Pradesh
+Ikauna;27.531;81.969;142
+#JP;Ehime
+Ikatagoshi;33.502;132.342;84
+Ikata-chō;33.488;132.354;0
+#JP;Fukui
+Ikeda;35.892;136.342;26
+#JP;Hokkaido
+Ikeda;42.921;143.452;69
+Ikutora;43.156;142.571;24
+#JP;Kochi
+Ikegawa;33.600;133.183;48
+#JP;Nagano
+Ikeda;36.417;137.883;98
+#JP;Shizuoka
+Kawazu-ikadaba;34.772;138.966;69
+#JP;Tokyo
+Ikegami;35.577;139.705;310
+Ikebukuro;35.737;139.707;199
+#KE;Kiambu County
+Ikinu;-1.108;36.792;25
+#KM;Grande Comore
+Ikoni;-11.745;43.237;55
+#LV;Ogre
+Ikšķile;56.834;24.497;74
+#MT;Eastern
+L-Iklin;35.904;14.454;34
+#MY;Kuala Lumpur
+Taman Ikan Emas;3.116;101.720;100
+#NG;Abia State
+Oke-Ikpe;4.913;7.319;0
+#NG;Akwa Ibom State
+Ikot Abasi;4.569;7.553;0
+Odoro Ikpe;5.358;7.752;0
+Ikot Ibritam;4.812;7.614;0
+Afaha Ikot Ebak;5.125;7.657;0
+Ikot Edibon;4.770;7.931;0
+Ikot Akpa Nkuk;4.872;7.565;0
+#NG;Cross River State
+Ikang;4.790;8.532;133
+Ikot Nakanda;4.884;8.484;0
+#NG;Ekiti State
+Ikole-Ekiti;7.791;5.509;0
+#NG;Enugu State
+Ikem;6.780;7.715;73
+#NG;Kaduna State
+Ikara;11.175;8.225;0
+#NG;Lagos
+Ikoyi;6.453;3.436;0
+Ikotun;6.544;3.264;0
+Ikorodu;6.615;3.507;0
+#NG;Ogun State
+Ikenne;6.866;3.715;0
+#NG;Oyo State
+Ikoyi-Ile;8.244;4.172;0
+#NO;Møre og Romsdal
+Ikornnes;62.386;6.551;7
+#PS;West Bank
+Iktābah;32.327;35.053;19
+Bayt Iksā;31.817;35.179;17
+#PW;Koror
+Ikelau Hamlet;7.341;134.482;5
+#RU;Astrakhan Oblast
+Ikryanoye;46.093;47.730;99
+#RU;Irkutsk Oblast
+Ikey;54.192;100.081;15
+#RU;Kalmykiya Republic
+Iki Burul;45.823;44.646;37
+#RU;Karachayevo-Cherkesiya Republic
+Ikon-Khalk;44.305;41.914;42
+#RU;Kurgan Oblast
+Ikovka;55.609;64.938;52
+#RU;Moscow Oblast
+Iksha;56.173;37.503;37
+#RU;Voronezh Oblast
+Sredniy Ikorets;51.067;39.758;33
+#TR;Adıyaman Province
+İkizce;37.793;38.839;6
+#TR;Ankara
+İkizce;39.595;32.661;0
+#TR;Batman
+İkiköprü;37.965;41.331;41
+İkiztepe;37.893;41.085;10
+#TR;Gaziantep
+İkizce;36.863;37.774;12
+#TR;Ordu
+İkizce;41.058;37.080;107
+#TR;Rize Province
+İkizdere;40.775;40.552;0
+#TR;Siirt
+İkizbağlar;37.978;41.974;7
+#TR;Çankırı
+İkizören;40.688;33.883;0
+#TR;Şırnak
+İkizce;37.466;42.340;8
+#ZA;Free State
+Ikgomotseng;-28.735;26.108;39
+
+ikedzha;Ikeja;NG
+ikorodu;Ebute Ikorodu;NG
+ikitas;Iquitos;PE
+ikitos;Iquitos;PE
+ikitus;Iquitos;PE
+ikonio;Konya;TR
+ikampala;Kampala;UG
+ikapa;Cape Town;ZA

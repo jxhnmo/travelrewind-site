@@ -1,0 +1,249 @@
+#AU;New South Wales
+Ryde;-33.819;151.106;264
+West Ryde;-33.805;151.074;133
+North Ryde;-33.797;151.124;108
+Rydalmere;-33.815;151.038;66
+East Ryde;-33.810;151.132;24
+Rylstone;-32.800;149.969;9
+#AU;Victoria
+Rye;-38.385;144.812;94
+#BY;Mogilev
+Ryasno, Рясно, Расна;53.712;30.618;8
+#CA;Alberta
+Rycroft;55.750;-118.719;6
+#CA;British Columbia
+Ryder Lake;49.100;-121.883;13
+#CZ;Carlsbad Region
+Dolní Rychnov;50.165;12.645;13
+#CZ;Central Bohemia
+Rynholec;50.138;13.922;7
+#CZ;Hradec Králové Region
+Rychnov nad Kněžnou;50.163;16.275;117
+Rychnovek;50.357;15.970;6
+#CZ;Liberec Region
+Rychnov u Jablonce nad Nisou;50.683;15.151;29
+Rynoltice;50.789;14.819;7
+#CZ;Moravian-Silesian Region
+Rychvald;49.866;18.376;78
+Rýmařov;49.932;17.272;77
+Rybí;49.601;18.076;13
+Ryžoviště;49.876;17.358;6
+#CZ;Pardubice Region
+Rybitví;50.060;15.705;15
+Rybník;49.889;16.474;9
+Rychnov na Moravě;49.834;16.640;6
+#CZ;Vysocina
+Nový Rychnov;49.384;15.366;10
+Rynárec;49.390;15.235;7
+#CZ;Zlín
+Rymice;49.342;17.526;6
+#CZ;Ústí nad Labem Region
+Rybniště;50.880;14.515;7
+#DE;Lower Saxony
+Rysum;53.379;7.035;7
+#DK;Central Jutland
+Ry;56.090;9.765;72
+Ryomgård;56.384;10.503;28
+#DK;South Denmark
+Ryslinge;55.242;10.537;20
+#FI;Pirkanmaa
+Ryydynpohja;61.527;23.658;14
+#FI;Southwest Finland
+Rymättylä;60.377;21.942;20
+#FR;Normandy
+Ry;49.471;1.342;6
+#GB;England
+Ryhope;54.871;-1.370;140
+Rye;50.951;0.734;90
+Ryhill;53.622;-1.411;52
+Ryton on Dunsmore;52.367;-1.433;18
+Ryhall;52.686;-0.468;15
+Great Ryburgh;52.808;0.901;7
+#GR;Central Macedonia
+Néo Rýsi;40.496;22.988;28
+Ryákia;40.401;22.393;6
+#JP;Gunma
+Ryūmaichō;36.283;139.417;87
+#JP;Shiga
+Ryūō;35.061;136.125;118
+#KP;Nampo
+Ryonggang-ŭp;38.856;125.424;134
+#NL;Friesland
+Ryptsjerk;53.222;5.917;8
+#NO;Agder
+Rykene;58.410;8.638;6
+#NO;Finnmark
+Rypefjord;70.641;23.672;17
+#NO;Østfold
+Rygge;59.378;10.750;26
+Ryggebyen;59.375;10.750;24
+#PL;Greater Poland
+Rydzyna;51.787;16.668;27
+Rychwał;52.071;18.165;24
+Ryczywół;52.813;16.831;20
+Rychtal;51.145;17.851;13
+Rybno;52.610;17.288;9
+#PL;Lesser Poland
+Rytro;49.489;20.666;37
+Ryglice;49.879;21.137;28
+Ryczów;49.981;19.550;26
+Rudy-Rysie;50.061;20.638;7
+Rychwałd;49.907;20.938;7
+#PL;Lower Silesia
+Rybnica;50.918;15.622;7
+#PL;Lublin
+Ryki;51.626;21.933;96
+Rybczewice;51.029;22.851;8
+#PL;Mazovia
+Rybie;52.152;20.937;41
+Ryczywół;51.691;21.422;13
+Rybno;52.243;20.103;6
+Rybno;52.569;21.408;5
+#PL;Pomerania
+Ryjewo;53.845;18.961;29
+Kąty Rybackie;54.340;19.230;7
+Rybno;54.684;18.086;5
+#PL;Silesia
+Jankowice Rybnickie;50.045;18.547;39
+Rybarzowice;49.730;19.102;34
+Rycerka Górna;49.444;19.016;16
+Rycerka Dolna;49.478;19.062;15
+#PL;Subcarpathia
+Rymanów;49.576;21.868;36
+#PL;Warmia-Masuria
+Ryn;53.938;21.546;30
+Rybno;53.383;19.932;26
+Rychliki;53.985;19.528;8
+#PL;West Pomerania
+Rymań;53.944;15.529;11
+#PL;Świętokrzyskie
+Rytwiany;50.529;21.206;18
+#RU;Kaliningrad Oblast
+Rybachiy;55.155;20.852;10
+#RU;Krasnodar Krai
+Ryazanskaya;44.955;39.589;52
+#RU;Leningradskaya Oblast'
+Rybatskoye;59.839;30.499;551
+Ryabovo;59.400;31.133;33
+#RU;Moscow
+Ryazanskiy;55.733;37.767;1010
+#RU;Moscow Oblast
+Rybnoye;56.413;37.622;18
+Rybkhoz;55.789;38.134;9
+#RU;Primorye
+Kamen’-Rybolov;44.740;132.042;115
+#RU;Ryazan Oblast
+Spassk-Ryazanskiy;54.408;40.377;87
+#RU;Samara Oblast
+Bol’shaya Ryazan’;53.258;49.303;9
+#RU;Stavropol Kray
+Ryzdvyanyy;45.266;41.839;76
+#RU;Tatarstan Republic
+Rybnaya Sloboda;55.462;50.144;72
+#RU;Tver Oblast
+Berëzovskiy Ryadok;57.307;32.798;6
+#RU;Yaroslavl Oblast
+Porech’ye-Rybnoye;57.098;39.384;19
+#SE;Jönköping
+Rydaholm;56.984;14.308;16
+Ryssby;57.717;14.650;7
+#SE;Kronoberg
+Ryd;56.467;14.683;15
+Ryssby;56.867;14.167;7
+#SE;Skåne
+Rydebäck;55.967;12.767;59
+Rydsgård;55.473;13.588;14
+#SE;Stockholm
+Rydbo;59.462;18.185;6
+#SE;Västra Götaland
+Rydboholm;57.650;12.883;10
+#SE;Östergötland
+Ryd;58.667;15.083;14
+#UA;Chernihiv Oblast
+Rybotyn;51.562;32.907;10
+#UA;Chernivtsi
+Rynhach;48.310;26.244;12
+Ryzha;47.975;25.049;7
+#UA;Crimea
+Rybach'e;44.773;34.596;14
+Rysakovo;45.652;34.327;7
+#UA;Ivano-Frankivsk
+Rybne;48.353;25.281;12
+#UA;Kherson
+Rykove;46.331;34.749;35
+Rybalche;46.475;32.237;10
+Rybachyi;46.136;33.314;10
+#UA;Kyiv City
+Rybalskyi Ostriv;50.479;30.533;48
+#UA;Lviv
+Rykhtychi;49.387;23.563;32
+#UA;Mykolaiv
+Rybakivka;46.623;31.365;16
+#UA;Odesa
+Ryasnopil;47.070;31.189;9
+Rybalske;45.777;29.830;6
+#UA;Poltava
+Rymarivka;50.450;33.978;9
+#US;Georgia
+Rydal;34.335;-84.715;41
+#US;Kentucky
+Ryland Heights;38.958;-84.463;10
+#US;Montana
+Ryegate;46.297;-109.259;2
+#US;New Hampshire
+Rye;43.013;-70.771;53
+#US;New York
+Rye Brook;41.019;-73.683;96
+#US;Oklahoma
+Ryan;34.020;-97.958;8
+#US;Pennsylvania
+Ryers;40.064;-75.087;80
+
+rysystyna;Resistencia;AR
+rysystynsya;Resistencia;AR
+rysyf;Recife;BR
+ryw wardh gwyyas;Rio Verde;BR
+rya deh zhanehjra;Rio de Janeiro;BR
+ryw dh znyyrw;Rio de Janeiro;BR
+ryw dw zhanyrw;Rio de Janeiro;BR
+ryw dwzhanyrw;Rio de Janeiro;BR
+ryw dy janyrw;Rio de Janeiro;BR
+ryw brankw;Rio Branco;BR
+ryw brnqw;Rio Branco;BR
+ryjayna;Regina;CA
+ryjyna;Regina;CA
+rytshmwnd;Richmond;CA
+rychmwnd hyl antaryw;Richmond Hill;CA
+rytshmwnd hyl;Richmond Hill;CA
+ryzhaw;Rizhao;CN
+ryubekku;Lübeck;DE
+rywbamba;Riobamba;EC
+rywbmbh;Riobamba;EC
+rysel;Lille;FR
+rywa;Rewa;IN
+ryosan;Yangsan;KR
+ryozan;Yangsan;KR
+ryga;Riga;LV
+rygh;Riga;LV
+ryja;Riga;LV
+rynwsa tamaywlypas;Reynosa;MX
+ryynwsa;Reynosa;MX
+ryynwsh;Reynosa;MX
+rybnsk;Rybinsk;RU
+rybynsk;Rybinsk;RU
+rybnaja stolica;Murmansk;RU
+ryad;Riyadh;SA
+ryyad;Riyadh;SA
+ryuburyana;Ljubljana;SI
+ryufisuku;Rufisque;SN
+rywn;Rivne;UA
+ryale i;Raleigh;US
+rychmand;Richmond;US
+rychmwnd;Richmond;US
+rytshmwnd;Richmond;US
+ryzmwnd;Richmond;US
+rybrsyyd;Riverside;US
+ryfrsayd;Riverside;US
+rywrsayd kalyfrnya;Riverside;US
+rynas;Reno;US
+rynw;Reno;US

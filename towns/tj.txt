@@ -1,0 +1,49 @@
+#AX;Ålands landsbygd
+Tjudö;60.333;19.950;26
+#CI;Woroba
+Tjokoronidougou;8.670;-7.375;6
+#DK;South Denmark
+Tjæreborg;55.465;8.580;30
+#NL;Friesland
+Tjalleberd;52.997;5.944;8
+#NO;Vestfold
+Tjøme;59.111;10.393;49
+#SE;Halland
+Lilla Tjärby;56.527;13.057;9
+#SE;Skåne
+Tjörnarp;55.995;13.628;8
+#SE;Västra Götaland
+Tjuvkil;57.900;11.733;10
+#SE;Östergötland
+Tjällmo;58.717;15.350;5
+#ZA;Mpumalanga
+Tjakastad;-25.989;30.823;127
+
+tjan shuj;Tianshui;CN
+tjan czin;Tianjin;CN
+tjandzin;Tianjin;CN
+tjangino;Tianjin;CN
+tjencin;Tianjin;CN
+tjiteureup;Citeureup;ID
+tjerebon;Cirebon;ID
+tjeribon;Cirebon;ID
+tjirebon;Cirebon;ID
+tjipoetat;Ciputat;ID
+tjiputat;Ciputat;ID
+tjimahi;Cimahi;ID
+tjimaki;Cimahi;ID
+tjileungsir;Cileungsi;ID
+tjilegon;Cilegon;ID
+tjilatjap;Cilacap;ID
+tjibinong;Cibinong;ID
+tjampea;Ciampea;ID
+tjyen tjyou;Jeonju;KR
+tjerepovets;Cherepovets;RU
+tjeboksary;Cheboksary;RU
+tjoemen;Tyumen;RU
+tjumen;Tyumen;RU
+tjeljabinsk;Chelyabinsk;RU
+tjernivtsi;Chernivtsi;UA
+tjernihiv;Chernihiv;UA
+tjerkasy;Cherkasy;UA
+tjolon;Chợ Lớn;VN

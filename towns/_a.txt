@@ -1,0 +1,8 @@
+#HR;County of Osijek-Baranja
+Selci Ðakovački;45.309;18.350;14
+Satnica Ðakovačka;45.356;18.378;12
+#IN;Rajasthan
+1A;30.188;73.968;9
+#MT;Southern
+Ħamrun;35.885;14.485;97
+

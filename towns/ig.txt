@@ -1,0 +1,379 @@
+#AR;Misiones
+San Ignacio;-27.259;-55.539;114
+#AR;San Juan
+Iglesia;-30.411;-69.224;15
+#AT;Tyrol
+Igls;47.231;11.410;27
+#BO;Beni Department
+San Ignacio de Moxo;-14.995;-65.641;101
+#BR;Amapá
+Portuário do Igarapé da Fortaleza;0.051;-51.126;55
+#BR;Bahia
+Igrapiúna;-13.826;-39.142;131
+Iguaba;-10.285;-37.927;0
+#BR;Goiás
+Nova Iguaçu de Goiás;-14.288;-49.388;30
+#BR;Maranhão
+Igarapé do Meio;-3.639;-45.189;140
+Igarapé Grande;-4.663;-44.856;102
+#BR;Mato Grosso do Sul
+Iguatemi;-23.680;-54.561;138
+#BR;Minas Gerais
+Igaratinga;-19.955;-44.709;108
+Iguatama;-20.174;-45.711;68
+#BR;Paraná
+Rio Bonito do Iguaçu;-25.491;-52.526;139
+Nova Prata do Iguaçu;-25.633;-53.347;127
+Reserva do Iguaçu;-25.837;-52.027;66
+Saudade do Iguaçu;-25.694;-52.619;61
+São Pedro do Iguaçu;-24.936;-53.855;58
+Iguaraçu;-23.197;-51.828;53
+Serranópolis do Iguaçu;-25.380;-54.052;50
+Espigão Alto do Iguaçu;-25.425;-52.840;48
+Cruzeiro do Iguaçu;-25.616;-53.128;41
+Boa Esperança do Iguaçu;-25.636;-53.212;25
+Iguatu;-24.717;-53.084;21
+#BR;Paraíba
+Igaracy;-7.181;-38.149;56
+#BR;Pernambuco
+Iguaraci;-7.835;-37.515;111
+#BR;São Paulo
+Iguatemi;-23.613;-46.427;1497
+Igaratá;-23.204;-46.156;106
+#CA;New Brunswick
+Saint-Ignace;46.700;-65.082;6
+#CA;Nunavut
+Igloolik;69.378;-81.800;20
+#CA;Ontario
+Ignace;49.416;-91.659;12
+#CA;Quebec
+Saint-Ignace-de-Loyola;46.063;-73.130;20
+Saint-Ignace-de-Stanbridge;45.171;-72.947;6
+#CH;Grisons
+Igis;46.945;9.572;68
+#CI;Zanzan District
+Iguila;7.725;-3.226;12
+#CL;Ñuble
+San Ignacio;-36.800;-72.032;30
+#CR;San José
+San Ignacio;9.799;-84.162;31
+#CV;Mosteiros
+Igreja;15.033;-24.333;41
+#CV;Ribeira Grande
+Chã da Igreja;17.158;-25.164;6
+#CV;São Salvador do Mundo
+Achada Igreja;15.080;-23.629;8
+#DE;Baden-Wurttemberg
+Igersheim;49.494;9.817;57
+Iggingen;48.832;9.879;25
+#DE;Bavaria
+Igensdorf;49.623;11.231;46
+Iggensbach;48.730;13.142;21
+#DE;Hesse
+Igstadt;50.082;8.329;22
+#DE;Rheinland-Pfalz
+Böhl-Iggelheim;49.381;8.304;108
+Igel;49.710;6.555;20
+#DO;Santiago Province
+Sabana Iglesia;19.321;-70.760;51
+#ES;Andalusia
+Igualeja;36.632;-5.122;11
+#ES;Aragon
+La Iglesuela del Cid;40.483;-0.319;5
+Igriés;42.214;-0.432;4
+#ES;Cantabria
+Arenas de Iguña;43.183;-4.047;19
+Barrio de la Iglesia;43.381;-4.251;8
+#ES;Castille and León
+Igüeña;42.729;-6.277;16
+Siete Iglesias de Trabancos;41.352;-5.185;5
+Iglesias;42.298;-3.989;2
+Iglesiarrubia;41.974;-3.847;1
+#ES;La Rioja
+Igea;42.068;-2.011;7
+#ES;Navarre
+Igúzquiza;42.645;-2.086;4
+Igantzi;43.225;-1.700;0
+#FR;Auvergne-Rhône-Alpes
+Saint-Ignat;45.923;3.274;7
+Saint-Igny-de-Vers;46.241;4.436;6
+#FR;Bourgogne-Franche-Comté
+Iguerande;46.203;4.082;9
+Igé;46.398;4.741;8
+Saint-Igny-de-Roche;46.194;4.293;6
+Igornay;47.046;4.378;5
+#FR;Grand Est
+Igney;48.274;6.397;11
+#FR;New Aquitaine
+Igon;43.160;-0.232;10
+#FR;Normandy
+Igoville;49.320;1.148;15
+Igé;48.325;0.522;7
+#FR;Île-de-France
+Igny;48.744;2.224;100
+#GR;Epirus
+Igoumenítsa;39.503;20.267;95
+#HN;Francisco Morazán Department
+San Ignacio;14.650;-87.033;23
+#HR;Zagreb County
+Igrišće;45.962;15.877;6
+#HU;Somogy County
+Igal;46.532;17.939;13
+#ID;East Java
+Igir-Igir;-8.283;113.336;0
+#IN;Uttar Pradesh
+Iglās;27.711;77.940;137
+#IR;Golestan
+Īgder-e Pā’īn;37.272;55.285;28
+#IT;Piedmont
+Igliano;44.443;8.013;0
+#IT;Veneto
+Igne;46.265;12.277;5
+#JP;Tokyo
+Igusa;35.727;139.618;173
+#LT;Utena
+Ignalina;55.341;26.160;51
+#MA;Beni Mellal-Khenifra
+Ighram Laalam;32.524;-6.150;95
+#MA;Marrakesh-Safi
+Tlet Ighoud;31.860;-8.882;20
+#MA;Souss-Massa
+Ighram;30.089;-8.460;45
+Iguidi;30.838;-7.903;0
+#ME;Herceg Novi
+Igalo;42.460;18.506;38
+#MX;Aguascalientes
+General Ignacio Zaragoza;21.882;-102.465;16
+San Ignacio;21.892;-102.340;14
+#MX;Baja California Sur
+San Ignacio;27.282;-112.896;7
+#MX;Campeche
+Ignacio Gutiérrez;18.899;-90.943;6
+#MX;Chiapas
+Ignacio Zaragoza;14.741;-92.171;25
+Ignacio Ramírez;16.111;-93.873;17
+Ignacio Zaragoza (El Morro);16.599;-93.351;17
+Ignacio López Rayón;14.622;-92.187;16
+Ignacio Allende;16.526;-92.992;14
+Ignacio Zaragoza;17.411;-92.032;13
+Ignacio Zaragoza;17.290;-92.938;12
+Ignacio Zaragoza;16.028;-92.588;11
+Ignacio Zaragoza;16.372;-93.134;11
+Ignacio Zaragoza;17.787;-91.991;10
+Ignacio Allende;17.250;-92.149;9
+Victórico R. Grajales (Iglesia Vieja);16.899;-92.886;8
+Ignacio Zaragoza;17.058;-93.351;8
+Ignacio Zaragoza;16.353;-91.919;7
+Plan de Iguala;14.960;-92.504;6
+Ignacio Allende;16.317;-91.883;6
+#MX;Chihuahua
+Valle de Ignacio Allende;26.935;-105.394;42
+Ignacio Zaragoza;29.643;-107.764;35
+Ignacio Allende;29.591;-107.723;9
+San Ignacio;27.747;-105.187;6
+#MX;Coahuila
+San Ignacio;25.736;-103.090;21
+Ignacio Zaragoza;25.702;-102.976;7
+Ignacio Zaragoza;25.361;-103.143;6
+#MX;Durango
+Ignacio Allende;24.475;-103.998;26
+Ignacio Ramírez;24.507;-104.087;24
+Ignacio Zaragoza;25.136;-103.384;10
+Ignacio López Rayón;24.217;-103.719;8
+General Ignacio Zaragoza;24.486;-104.331;7
+Ignacio López Rayón;23.926;-104.498;5
+#MX;Guanajuato
+San Ignacio de Hidalgo;20.912;-101.861;22
+San Ignacio de San José Parangueo;20.414;-101.298;12
+San Ignacio;21.282;-100.537;12
+San Gabriel y San Ignacio;20.440;-101.608;11
+San Ignacio de Rivera (Ojo de Agua);20.559;-101.461;10
+San Ignacio;20.915;-101.359;6
+San Ignacio de Álvarez;20.269;-101.828;5
+#MX;Guerrero
+Igualapa;16.745;-98.477;29
+Igualita;17.460;-98.516;9
+Río Iguapa;16.972;-98.557;8
+#MX;Hidalgo
+Ignacio Zaragoza;20.015;-99.320;23
+San Ignacio Nopala;19.835;-99.346;15
+Iglesia Vieja;21.108;-98.967;8
+Ignacio Zaragoza;20.130;-99.000;5
+Ignacio López Rayón;20.485;-99.270;5
+#MX;Jalisco
+San Ignacio Cerro Gordo;20.743;-102.537;98
+Cañada de San Ignacio;20.552;-102.353;7
+#MX;Mexico City
+San Ignacio de Loyola;19.216;-98.957;7
+#MX;Michoacán
+Ignacio López Rayón (Coyota Primera Manzana);19.383;-100.434;9
+#MX;Morelos
+Marcelino Rodríguez (San Ignacio);18.579;-98.744;19
+Ignacio Bastida (Santa Catarina Tlayca);18.940;-99.014;12
+#MX;México
+Ignacio Allende;19.345;-99.361;25
+San Ignacio del Pedregal;19.607;-99.853;10
+San Ignacio de Loyola;19.812;-99.841;7
+#MX;Nayarit
+San Ignacio;20.846;-105.421;6
+#MX;Oaxaca
+Ignacio Zaragoza;17.536;-95.894;14
+Ignacio Mejía;18.098;-97.115;6
+Ignacio Zaragoza;17.036;-97.603;5
+#MX;Puebla
+Francisco Ignacio Madero;18.493;-97.464;19
+Ignacio Manuel Altamirano;19.367;-98.583;14
+Ignacio Allende (Concepción);20.011;-97.634;12
+Ignacio Zaragoza;19.279;-97.199;10
+Ignacio López Rayón (El Gavillero);19.350;-98.579;8
+Ignacio Zaragoza;19.052;-98.059;7
+Ignacio Zaragoza;18.631;-97.693;6
+Ignacio Ramírez;20.112;-97.731;6
+#MX;Querétaro
+Ignacio Pérez;20.520;-100.112;18
+#MX;Quintana Roo
+Ignacio Zaragoza;20.882;-87.525;22
+Ignacio Manuel Altamirano;19.289;-88.575;6
+#MX;San Luis Potosí
+Plan de Iguala;22.036;-98.465;16
+San Ignacio;23.191;-100.178;8
+#MX;Sinaloa
+San Ignacio;23.940;-106.425;45
+#MX;Sonora
+San Ignacio Río Muerto;27.416;-110.245;77
+San Ignacio;30.697;-110.922;11
+#MX;Tabasco
+Ignacio Allende;18.383;-92.844;34
+Ignacio Zaragoza;18.401;-92.959;23
+Ignacio Gutiérrez Gómez;18.247;-93.398;13
+Ignacio Zaragoza 1ra. Sección;18.332;-93.335;11
+Ignacio Allende 2da. Sección;17.552;-92.988;8
+Ignacio Zaragoza (Los Ateos);17.779;-92.585;7
+Ignacio Allende;17.303;-91.219;7
+#MX;Tamaulipas
+Ignacio Manuel Altamirano;25.887;-97.817;9
+Ignacio Zaragoza;23.189;-98.786;9
+#MX;Tlaxcala
+Ignacio Zaragoza;19.292;-97.921;69
+Colonia Ignacio Allende;19.357;-97.784;17
+Ignacio Zaragoza;19.569;-98.378;15
+#MX;Veracruz
+Ignacio de la Llave;18.726;-95.987;46
+Ignacio Zaragoza;19.712;-97.225;23
+Cerro las Iguanas;18.411;-95.200;18
+Ignacio Allende;20.314;-97.196;9
+Ignacio Zaragoza;19.985;-96.946;8
+Ignacio Zaragoza;18.918;-96.835;7
+Ignacio M. Altamirano (Plan de Altamirano);20.387;-97.132;7
+Ignacio López Rayón;17.500;-93.857;6
+#MX;Yucatán
+San Ignacio;21.160;-89.655;8
+#MX;Zacatecas
+Ignacio Zaragoza;23.944;-103.417;14
+Ignacio Zaragoza;22.339;-101.825;12
+San Ignacio;23.335;-102.994;8
+Ignacio López Rayón (Los Delgado);23.818;-103.071;6
+#MY;Sarawak
+Igan;2.823;111.708;30
+#NG;Benue State
+Igumale;6.798;7.968;0
+#NG;Delta
+Akwukwu-Igbo;6.358;6.591;0
+#NG;Edo State
+Igarra;7.294;6.104;146
+Iguobazuwa;6.566;5.355;0
+Igueben;6.602;6.243;0
+#NG;Kaduna State
+Igabi;10.806;7.714;88
+#NG;Ogun State
+Igbessa;6.527;3.134;56
+#NG;Ondo State
+Igbokoda;6.348;4.811;0
+Igbekebo;6.359;4.865;0
+Igbara-Oke;7.412;5.058;0
+#PA;Chiriquí Province
+Cerro Iglesia;8.290;-81.566;0
+#PA;Guna Yala
+San Ignacio de Tupile;9.295;-78.155;14
+#PA;Ngöbe-Buglé Comarca
+Cerro Iglesia;8.291;-81.797;0
+#PE;Cajamarca Department
+San Ignacio;-5.146;-79.001;79
+#PE;Puno
+Iguara;-14.371;-69.499;9
+#PH;Cagayan Valley
+Iguig;17.751;121.736;33
+#PH;Central Luzon
+Santa Ignacia;15.617;120.436;115
+#PH;Davao Region
+San Ignacio;7.119;126.488;63
+Ignit;6.701;125.292;32
+#PH;Northern Mindanao
+Igpit;8.511;124.587;58
+#PH;Western Visayas
+Igang;10.916;122.639;35
+Igmaya-an;10.550;123.221;32
+Igbon;11.214;123.165;24
+Igcocolo;10.690;122.319;23
+Igbaras;10.716;122.266;0
+#RO;Alba County
+Ighiu;46.150;23.517;63
+Ighiel;46.147;23.480;11
+#RO;Arad County
+Igneşti;46.400;22.167;8
+#RO;Sibiu County
+Ighișu Nou;46.111;24.349;13
+#RO;Timiș County
+Igriș;46.113;20.785;13
+#RO;Vrancea
+Igești;45.820;27.183;11
+#RO;Vâlcea County
+Igoiu;45.048;23.808;11
+#RU;Amur Oblast
+Ignat’yevo;50.445;127.396;8
+#RU;Bashkortostan Republic
+Iglino;54.827;56.412;140
+#RU;Irkutsk Oblast
+Novaya Igirma;57.133;103.911;107
+#RU;Khanty-Mansia
+Igrim;63.191;64.416;95
+#RU;Krasnoyarsk Krai
+Igarka;67.466;86.603;75
+#RU;Mordoviya Republic
+Bol’shoye Ignatovo;55.017;45.575;0
+#RU;Moscow Oblast
+Igumnovo;55.619;38.303;9
+Ignatovo;56.171;37.539;7
+#RU;Ulyanovsk
+Ignatovka;53.948;47.654;29
+#SE;Gävleborg
+Iggesund;61.642;17.075;34
+#SE;Västra Götaland
+Igelstorp;58.400;13.967;6
+#SI;Municipality of Ig
+Ig;45.959;14.528;23
+#SK;Bratislava Region
+Igram;48.285;17.462;6
+#TR;Kastamonu
+İğdir;41.838;33.617;14
+İğdir;41.226;33.137;0
+#TR;Kırklareli
+İğneada;41.874;27.984;0
+#TR;Mersin
+İğdir;36.907;34.643;12
+#TR;Tokat Province
+İğdir;40.266;35.626;0
+#TZ;Tabora
+Igurubi;-4.000;33.700;101
+#US;Colorado
+Ignacio;37.115;-107.633;7
+#US;Michigan
+Saint Ignace;45.866;-84.728;25
+#US;Montana
+Saint Ignatius;47.320;-114.094;8
+
+iguassu;Foz do Iguaçu;BR
+igaborone;Gaborone;BW
+igua ogwa;Cape Coast;GH
+igsansi;Iksan;KR
+igoli;Johannesburg;ZA

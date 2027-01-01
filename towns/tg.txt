@@ -1,0 +1,5 @@
+
+
+tgwsygalpa;Tegucigalpa;HN
+tgwsyglph;Tegucigalpa;HN
+tgal;Tegal;ID

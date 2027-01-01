@@ -1,0 +1,12 @@
+#MX;Quintana Roo
+X-Hazil Sur;19.392;-88.074;14
+X-pichil;19.695;-88.377;13
+X Cabil;20.165;-88.464;11
+X-yatil;19.662;-88.444;9
+#MX;Yucatán
+X-Cán;20.857;-87.669;52
+
+x lcha di da;El Jadida;MA
+x wng kiy xo;Huancayo;PE
+x tl nta;Atlanta;US
+x lung;Ba Vì;VN

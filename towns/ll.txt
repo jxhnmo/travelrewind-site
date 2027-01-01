@@ -1,0 +1,403 @@
+#AL;Kukës County
+Llugaj;42.341;20.109;0
+#AU;New South Wales
+Llanarth;-33.397;149.551;21
+Llandilo;-33.713;150.746;16
+Lloyd;-35.151;147.337;8
+#CO;Chocó
+Lloró;5.498;-76.548;27
+#CO;Meta Department
+Puerto Lleras;3.022;-73.404;51
+Puerto Lleras;3.269;-73.375;0
+#CO;Nariño
+La Llanada;1.473;-77.580;27
+#CR;Heredia Province
+Llorente;9.998;-84.158;66
+#DO;Elías Piña
+El Llano;18.817;-71.633;24
+#DO;San Pedro de Macorís
+Los Llanos;18.620;-69.496;55
+#EC;Azuay
+Llacao;-2.867;-78.883;45
+#EC;Pichincha
+Llano Chico;-0.127;-78.444;0
+#ES;Aragon
+Tamarit de Llitera / Tamarite de Litera;41.869;0.422;37
+San Esteban de Litera (Sant Esteve de Llitera);41.905;0.327;6
+Arenys de Lledó / Arens de Lledó;40.992;0.271;2
+Lledó;40.955;0.277;2
+#ES;Asturias
+Llanera;43.440;-5.851;139
+Llanes;43.420;-4.755;136
+#ES;Balearic Islands
+Sant Lluís;39.849;4.258;69
+Lloseta;39.718;2.867;53
+Llubí;39.699;3.007;20
+Lloret de Vistalegre;39.618;2.975;11
+Sant Llorenç des Cardassar;39.610;3.284;0
+#ES;Castille and León
+Llamas de la Ribera;42.635;-5.825;11
+Serradilla del Llano;40.500;-6.357;2
+Villalba de los Llanos;40.800;-5.976;2
+San Llorente;41.686;-4.066;2
+Llano de Bureba;42.624;-3.459;1
+Llano de Olmedo;41.267;-4.614;1
+#ES;Castille-La Mancha
+Villagarcía del Llano;39.317;-1.833;9
+Santa María de los Llanos;39.483;-2.867;8
+Llanos del Caudillo;39.118;-3.352;6
+Cervera del Llano;39.783;-2.420;3
+Monreal del Llano;39.569;-2.760;1
+#ES;Catalonia
+Vilapicina i la Torre Llobeta;41.429;2.174;255
+el Parc i la Llacuna del Poblenou;41.399;2.190;150
+Lliçà d'Amunt;41.617;2.233;141
+Corbera de Llobregat;41.417;1.920;138
+La Llagosta;41.514;2.193;138
+Sant Andreu de Llavaneres;41.567;2.483;109
+Llagostera;41.827;2.894;67
+Torrelles de Llobregat;41.350;1.983;59
+Llançà;42.362;3.152;49
+Llívia;42.465;1.981;16
+Llers;42.296;2.912;11
+La Llacuna;41.471;1.532;9
+Sant Jaume de Llierca;42.217;2.617;7
+Vall-Llobrega;41.881;3.126;7
+Lladó;42.248;2.814;6
+Llardecáns;41.374;0.550;6
+Lles de Cerdanya;42.390;1.687;2
+Llimiana;42.075;0.916;2
+Sales de Llierca;42.233;2.650;1
+Sant Llorenç de la Muga;42.320;2.789;0
+Sant Llorenç d'Hortons;41.467;1.833;0
+Sant Boi de Lluçanès;42.050;2.150;0
+Prats de Lluçanès;42.017;2.033;0
+Lliçà de Vall;41.591;2.241;0
+Llinars del Vallès;41.633;2.400;0
+Llambilles;41.921;2.851;0
+les Llosses;42.150;2.117;0
+#ES;Extremadura
+Llerena;38.233;-6.017;57
+Campillo de Llerena;38.502;-5.831;16
+Llera;38.450;-6.050;9
+Valverde de Llerena;38.217;-5.817;8
+#ES;Murcia
+Llano del Beal;37.624;-0.836;13
+#ES;Valencia
+La Pobla Llarga;39.083;-0.467;45
+Llosa de Ranes;39.022;-0.538;37
+Llombai;39.283;-0.567;27
+Llutxent;38.933;-0.350;25
+Llaurí;39.147;-0.329;13
+Llanera de Ranes;38.995;-0.575;11
+La Llosa;39.767;-0.200;9
+Llocnou d'En Fenollet;39.014;-0.467;8
+Llocnou de Sant Jeroni;38.917;-0.283;6
+#FR;Occitanie
+Llupia;42.621;2.769;19
+Sant Llorenç de Cerdans;42.385;2.613;13
+#GB;England
+Llanveynoe;51.967;-3.000;0
+Llanrothal;51.867;-2.767;0
+Llancillo;51.917;-2.933;0
+#GB;Wales
+Llantrisant;51.540;-3.374;144
+Llantwit Major;51.411;-3.486;144
+Llandaff;51.493;-3.220;88
+Llanharan;51.538;-3.439;58
+Llandrindod Wells;52.242;-3.379;53
+Llangefni;53.256;-4.311;49
+Llantwit Fardre;51.555;-3.332;40
+Llanbradach;51.606;-3.230;37
+Llanfairfechan;53.258;-3.974;36
+Llangollen;52.968;-3.171;35
+Llangeler;52.028;-4.372;34
+Llanrwst;53.140;-3.795;33
+Llanharry;51.514;-3.432;30
+Llanidloes;52.450;-3.540;29
+Llanfairpwllgwyngyll;53.221;-4.203;29
+Llandybie;51.820;-4.007;28
+Llwynypia;51.633;-3.450;23
+Llandovery;51.994;-3.796;20
+Llanrug;53.148;-4.196;19
+Llansantffraid Glan Conwy;53.267;-3.800;19
+Llanberis;53.118;-4.129;18
+Llandeilo;51.885;-3.992;18
+Llandysul;52.042;-4.309;15
+Llanerchymedd;53.331;-4.377;11
+Llanfyllin;52.766;-3.272;11
+Llanilar;52.357;-4.026;11
+Llanfair Caereinion;52.648;-3.327;11
+Llangynidr;51.867;-3.228;10
+Llangeinor;51.576;-3.569;10
+Llanymynech;52.781;-3.089;9
+Llechryd;52.068;-4.608;9
+Llangwm;51.748;-4.914;9
+Llannon;51.755;-4.118;9
+Llan Ffestiniog;52.958;-3.930;9
+Llangoed;53.294;-4.088;8
+Llandyrnog;53.175;-3.336;7
+Llanddona;53.293;-4.137;7
+Llangattock;51.852;-3.148;7
+Llangadog;51.938;-3.883;6
+Llanrhystud;52.306;-4.145;6
+Llanwrtyd Wells;52.107;-3.639;6
+Llanbedrog;52.858;-4.487;6
+Llan-non;52.282;-4.177;6
+Llanfechell;53.392;-4.456;6
+Llandinam;52.485;-3.437;6
+Llandogo;51.734;-2.689;5
+Llwyngwril;52.668;-4.084;5
+Llandissilio;51.858;-4.729;5
+Llanrhidian;51.606;-4.170;5
+Llanellen;51.793;-3.012;5
+Llanarth;52.194;-4.308;5
+Llangybi;51.666;-2.908;4
+Llansteffan;51.772;-4.391;4
+Llanrhaeadr-ym-Mochnant;52.825;-3.302;4
+Llanbedr;52.817;-4.100;4
+Llysfaen;53.283;-3.667;0
+Lledrod;52.300;-3.983;0
+Llanwnda;53.101;-4.278;0
+Llanwinio;51.909;-4.531;0
+Llanwern;51.589;-2.914;0
+Llanvaches;51.621;-2.818;0
+Llansawel;52.000;-4.017;0
+Llansadwrn;51.950;-3.900;0
+Llanrhian;51.938;-5.174;0
+Llanllwchaiarn;52.183;-4.367;0
+Llangynog;52.833;-3.400;0
+Llangybi;52.150;-4.050;0
+Llangwm;51.696;-2.830;0
+Llangwm;52.983;-3.533;0
+Llangathen;51.880;-4.056;0
+Llangan;51.487;-3.501;0
+Llangain;51.818;-4.348;0
+Llanfynydd;51.928;-4.099;0
+Llanfechain;52.775;-3.203;0
+Llanfair;52.844;-4.115;0
+Llanfaethlu;53.352;-4.534;0
+Llanfachraeth;53.312;-4.533;0
+Llandrillo;52.923;-3.438;0
+Llanddowror;51.802;-4.531;0
+Llandegla;53.059;-3.199;0
+Llanddeusant;51.906;-3.779;0
+Llanddarog;51.827;-4.174;0
+Llanboidy;51.879;-4.593;0
+Llanbadoc;51.695;-2.904;0
+Llanarth;51.783;-2.900;0
+Llangynog;51.821;-4.410;0
+#HN;Choluteca Department
+Los Llanitos;13.287;-87.334;10
+#HN;Cortés Department
+El Llano;15.179;-87.880;19
+#HN;Ocotepeque Department
+Llano Largo;14.467;-89.017;9
+#JM;Saint Catherine Parish
+Lluidas Vale;18.128;-77.149;32
+#MX;Aguascalientes
+El Llano;21.944;-102.323;26
+#MX;Chiapas
+Llano de la Lima;14.866;-92.297;16
+Nuevo Llano Grande;15.822;-91.921;8
+San José de los Llanos;14.886;-92.454;8
+Llano Grande;15.263;-92.315;7
+Llano Grande;17.103;-93.125;7
+Llano Grande;17.033;-92.981;6
+Llano Largo;16.021;-93.796;5
+#MX;Durango
+Llano Grande;23.864;-105.206;19
+Llano Grande;22.864;-104.525;7
+Llano Grande de Milpillas Chico;23.410;-105.043;6
+#MX;Guanajuato
+San José de Llanos;20.855;-101.310;37
+San Juan del Llanito;20.513;-100.541;37
+Estancia del Llano;20.511;-100.727;19
+El Llanito;21.123;-100.951;12
+Rancho Nuevo del Llanito;20.824;-101.369;10
+Los Llanitos (El Ranchito);20.378;-101.094;8
+San Diego del Llanito;21.142;-100.944;7
+San Juan de Llanos;21.278;-101.315;6
+Xoconoxtlito del Llanito;21.133;-100.960;5
+#MX;Guerrero
+Llano Grande;16.939;-99.433;13
+Llano de la Puerta;16.743;-99.527;13
+Rancho Alegre del Llano (El Llano);17.271;-100.954;10
+San Juan de los Llanos;16.656;-98.500;10
+Los Llanos de Temalhuacán (Los Llanos);17.866;-101.736;9
+Llano Grande de los Hilarios;16.760;-98.439;8
+Llano Grande;17.394;-99.100;7
+Llano Grande;16.737;-99.174;7
+Llano Grande de Juárez;16.898;-98.476;7
+El Llano;16.696;-98.954;6
+Llano Silleta;16.938;-98.612;5
+Llano Grande;17.162;-98.883;5
+#MX;Hidalgo
+El Llano;20.057;-99.318;146
+Llano Largo;20.301;-99.766;22
+Llano Blanco;20.710;-99.353;6
+#MX;Jalisco
+Puerta del Llano;20.785;-103.461;12
+Llano Grande;20.036;-104.874;9
+El Llano de los Vela;21.000;-103.915;5
+Llano de los Laureles;20.309;-105.313;5
+#MX;Michoacán
+Colonia el Mirador (Llano del Ejido);19.676;-100.554;10
+El Llano;20.031;-102.378;10
+Llano Grande;19.848;-100.342;6
+El Llano;19.152;-100.901;6
+Los Llanos;19.829;-101.974;6
+Llano Largo (Santa Rosa de Lima);20.024;-100.189;5
+#MX;Morelos
+Fraccionamiento las Llaves;18.761;-98.850;10
+#MX;México
+San Bartolo del Llano;19.591;-99.741;122
+Santa María del Llano;19.634;-99.725;41
+Llano de la Y;19.403;-99.616;26
+San Bartolo del Llano (San Isidro);19.305;-99.828;23
+Llano de Zacapexco;19.704;-99.485;19
+El Llano Santa María;19.784;-99.086;17
+San José el Llanito;19.302;-99.479;13
+Llano Grande;18.828;-99.767;13
+El Llano del Compromiso;19.255;-99.479;12
+San Antonio el Llanito;19.277;-99.495;11
+Llano de las Flores (Barrio del Hueso);19.436;-99.323;10
+Ejido de Tenería (El Llano);18.957;-99.566;9
+Colonia Llano Grande (El Salitre);19.245;-99.564;8
+San Diego Cuentla (Llano Grande);18.966;-100.068;8
+Cerro Llorón;19.765;-100.121;7
+Colonia Llano Grande (Nuevo Ejido);19.601;-99.361;7
+Llano Grande;18.833;-100.102;6
+#MX;Nayarit
+El Llano;21.418;-105.179;12
+Llano del Tigre;22.128;-105.305;10
+Llano de la Cruz;22.434;-105.376;7
+#MX;Oaxaca
+Llano Suchiapa;16.866;-95.054;25
+Santiago Llano Grande;16.488;-98.290;19
+Llano de Agua;18.106;-96.811;11
+San José Llano Cieneguilla;16.029;-96.908;10
+Llano Grande;16.303;-98.443;10
+Llano Nuevo;16.601;-97.508;9
+Llano Crucero;16.910;-96.077;8
+Llano de la Canoa;17.094;-97.218;7
+Rancho el Llano;16.415;-95.155;7
+Llano de Guadalupe;17.168;-97.623;6
+Llano Verde;16.549;-97.681;5
+#MX;Puebla
+San José Llano Grande;19.052;-97.354;8
+San Juan Llano Grande;18.066;-98.087;8
+Llano Verde;19.759;-98.122;5
+#MX;Querétaro
+La Llave;20.466;-99.994;55
+#MX;Sinaloa
+Llano Grande;25.752;-108.085;15
+San José del Llano;25.787;-107.338;7
+#MX;Sonora
+Estación Llano;30.362;-111.103;13
+#MX;Tamaulipas
+Llera de Canales;23.318;-99.025;41
+San José del Llano;23.535;-99.935;6
+#MX;Veracruz
+Ignacio de la Llave;18.726;-95.987;46
+Potrero del Llano;21.073;-97.733;45
+Llano Grande;19.370;-96.884;14
+Llano de Enmedio;20.783;-98.014;14
+Fraccionamiento Villas de la Llave;18.916;-96.991;13
+Llanos de San Lorenzo;20.274;-97.130;6
+#MX;Zacatecas
+Los Llamas;21.503;-103.090;8
+#NI;Jinotega Department
+LLano de La Cruz;13.125;-86.009;16
+#PA;Chiriquí Province
+Llano Limón;8.249;-81.655;5
+Llano Culebra;8.304;-81.615;0
+#PA;Coclé
+Llano Marín;8.488;-80.329;18
+Llano Sánchez;8.201;-80.705;7
+Llano Grande;8.635;-80.440;4
+Llano Grande;8.455;-80.230;0
+#PA;Herrera Province
+Llano Bonito;7.974;-80.421;97
+Llano Grande;7.974;-80.709;2
+Llano de La Cruz;7.956;-80.641;2
+#PA;Los Santos Province
+Llano de Piedra;7.666;-80.563;11
+Llano Largo;7.909;-80.424;10
+Llano Abajo;7.794;-80.408;3
+#PA;Ngöbe-Buglé Comarca
+Llano Junco;8.353;-81.754;5
+Llano Ñopo;8.424;-81.616;3
+Llano Tugrí;8.479;-81.712;0
+#PA;Panamá
+Llano Grande;8.628;-79.931;6
+#PA;Panamá Oeste Province
+Llano Largo;8.843;-79.801;13
+Llano de Santa Rosa;8.761;-79.863;9
+Los Llanitos;8.599;-80.093;1
+#PA;Veraguas Province
+Canto del Llano;8.123;-80.964;79
+Llano Grande;8.076;-81.135;3
+#PE;Ancash
+Llacllin;-10.069;-77.621;7
+Llapo;-8.514;-78.042;7
+Llipa;-10.381;-77.207;6
+Llacta;-9.030;-77.828;6
+Llaclla;-10.299;-77.146;5
+Llama;-8.915;-77.301;2
+#PE;Arequipa
+Lluta;-16.015;-72.014;60
+Llongasora;-15.640;-71.299;48
+#PE;Ayacucho
+Llauta;-14.244;-74.920;3
+Llochegua;-12.414;-73.910;0
+#PE;Cajamarca Department
+Llama;-6.515;-79.120;10
+Llapa;-6.980;-78.807;7
+Llacanora;-7.194;-78.427;6
+Lluchubamba;-7.522;-77.971;0
+#PE;Cuzco Department
+Mosoc Llacta;-14.120;-71.473;38
+Llusco;-14.339;-72.115;10
+Llique;-14.534;-72.135;5
+#PE;Huánuco Department
+Llata;-9.417;-76.783;46
+Llata;-9.550;-76.816;0
+#PE;Ica
+Llipata;-14.563;-75.207;3
+#PE;Junin
+Llocllapampa;-11.817;-75.624;6
+#PE;Moquegua Department
+Lloque;-16.333;-70.733;5
+#PE;Puno
+Llalli;-14.933;-70.881;0
+#PH;Central Luzon
+Llanera;15.664;121.018;51
+#PH;Eastern Visayas
+Llorente;11.412;125.546;79
+#PH;Ilocos
+Lloren;16.333;120.433;58
+#PR;Coamo
+Los Llanos;18.055;-66.406;23
+#PR;Juana Díaz
+Luis Llorens Torres;18.057;-66.527;33
+#PR;Sabana Grande
+Lluveras;18.038;-66.905;20
+#US;Louisiana
+New Llano;31.115;-93.272;25
+#US;Missouri
+Loch Lloyd;38.831;-94.598;7
+#US;New York
+Lloyd Harbor;40.903;-73.460;37
+#US;Texas
+Llano;30.759;-98.675;33
+Llano Grande;26.130;-97.968;30
+#VE;Mérida
+Pueblo Llano;8.915;-70.659;0
+#XK;Gjakova
+Lluka e Eperme;42.545;20.308;15
+Lloqan;42.524;20.281;10
+Lluka e Poshtme;42.546;20.336;7
+
+llobin;Lobito;AO
+llundain;London;GB

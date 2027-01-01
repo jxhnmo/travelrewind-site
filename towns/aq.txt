@@ -1,0 +1,166 @@
+#AF;Balkh
+Āq Kupruk;36.084;66.840;0
+#AF;Jowzjan
+Aqcha;36.905;66.183;0
+#BR;Mato Grosso
+Dom Aquino;-15.810;-54.921;79
+#BR;Minas Gerais
+São Tomás de Aquino;-20.784;-47.098;67
+#CN;Xinjiang
+Aqqan;36.467;81.967;85
+Aqqik;39.126;76.573;0
+Aqal;40.431;79.336;0
+Aqchi;40.935;78.400;0
+#CO;Boyacá
+Aquitania;5.519;-72.884;57
+#EG;Cairo
+Masākin Shirkat Abū al Wafā lil Muqāwalāt wa al Istithmār al ‘Aqārī;30.033;31.296;26
+#FR;Normandy
+Saint-Aquilin-de-Pacy;49.012;1.361;6
+#HK;Sham Shui Po District
+Aqua Marine;22.333;114.149;44
+#HT;Sud
+Aquin;18.280;-73.394;52
+#HU;Budapest
+Aquincum;47.559;19.049;8
+#IL;Southern District
+Nir ‘Aqiva;31.470;34.646;7
+#IN;Goa
+Aquem;15.258;73.986;65
+#IR;East Azerbaijan
+Āqkand;37.258;48.065;29
+Āq Gonbad;37.816;45.423;6
+#IR;Golestan
+Āq Qāyeh;37.275;55.159;81
+Āqābād;37.300;55.242;55
+#IR;Hamadan Province
+Āq Bolāgh-e Āqdāgh;35.612;48.442;14
+#IR;Markazi
+Āqdāsh;34.250;49.171;28
+#IR;Qazvin Province
+Āqā Bābā;36.339;49.766;23
+#IR;Razavi Khorasan
+Āq Kahrīzak;37.147;58.587;11
+Āqdāsh;36.919;59.970;5
+#IR;West Azerbaijan
+Āq Kand-e Qareh Kheẕer;37.040;46.145;6
+#IR;Yazd Province
+Aqda;32.441;53.630;18
+#IT;Campania
+Aquilonia;40.987;15.475;17
+Aquara;40.444;15.254;8
+#IT;Friuli Venezia Giulia
+Aquileia;45.768;13.368;29
+#IT;Lazio
+Aquino;41.494;13.705;37
+#IT;Liguria
+Aquila di Arroscia;44.086;8.005;1
+#KZ;Abai Region
+Aqtoghay;46.951;79.676;50
+#KZ;Aqmola
+Aqmol;51.066;70.978;0
+#KZ;Karaganda
+Aqadyr;48.260;72.859;97
+Aqshataū;47.989;74.058;49
+#KZ;Pavlodar Region
+Aqtoghay;53.009;75.985;0
+#LY;Wadi ash Shati'
+Āqār;27.539;14.163;48
+#MX;Campeche
+Aquiles Serdán (Chuiná);18.964;-90.714;9
+#MX;Chiapas
+Aquiles Serdán;14.940;-92.514;11
+Aquiles Serdán;15.158;-92.475;10
+#MX;Durango
+Aquiles Serdán;23.943;-104.582;7
+#MX;Guerrero
+Aquilpa;17.544;-98.709;9
+#MX;Hidalgo
+Aquilastec;21.018;-98.759;6
+Aquixcuatitla;21.109;-98.472;6
+#MX;Michoacán
+Aquila;18.599;-103.504;17
+Aquiles Serdán;20.004;-102.216;15
+Colonia Aquiles Córdoba Morán;19.707;-100.535;13
+Aquiles Córdova Morán;19.707;-100.536;13
+#MX;Nayarit
+Aquiles Serdán;21.382;-104.889;10
+#MX;Nuevo León
+Aquiles Serdán (La Hediondilla);24.961;-100.716;5
+#MX;Oaxaca
+Aquiles Serdán;16.846;-97.987;5
+#MX;Puebla
+Matlahuacales Aquiles Serdán;19.762;-98.054;10
+Aquixtla;19.796;-97.936;9
+#MX;San Luis Potosí
+Aquismón;21.622;-99.020;21
+Nuevo Aquismón;22.326;-98.819;7
+#MX;Sonora
+Aquichopo;27.077;-109.560;6
+#MX;Tabasco
+Aquiles Serdán (San Fernando);17.806;-92.490;46
+Aquiles Serdán;17.783;-92.283;43
+Aquiles Serdán 1ra. Sección;17.825;-92.740;15
+Aquiles Serdán;18.413;-93.013;10
+Aquiles Serdán 2da. Sección;17.846;-92.738;6
+#MX;Tamaulipas
+Aquiles Serdán;22.565;-97.905;9
+Aquiles Serdán;23.820;-99.132;6
+#MX;Tlaxcala
+Santa Cruz Aquiahuac;19.239;-98.282;39
+Santa María Aquiáhuac;19.322;-98.129;5
+#MX;Veracruz
+Aquiles Serdán;21.871;-98.151;14
+Ciruelar Aquiche;21.405;-98.313;8
+Aquila;18.796;-97.308;8
+El Jobo Aquiche;21.390;-98.301;6
+Aquiles Serdán;20.840;-97.686;6
+Palmar Aquiche Primero;21.398;-98.290;5
+#PE;Ancash
+Aquia;-10.075;-77.145;8
+#PE;Ica
+Los Aquijes;-14.097;-75.691;78
+#PH;Mimaropa
+San Aquilino;12.597;121.487;32
+#PH;Western Visayas
+Aquino;11.822;122.109;26
+#PS;West Bank
+‘Aqrabā;32.125;35.345;77
+Al ‘Aqrabānīyah;32.252;35.378;10
+#PY;San Pedro Department
+General Elizardo Aquino;-24.445;-56.899;30
+#SY;Daraa
+‘Aqrabā;33.109;36.007;44
+#US;Maryland
+Aquasco;38.585;-76.725;10
+#US;New York
+Aquebogue;40.945;-72.627;24
+#US;Tennessee
+Bon Aqua Junction;35.928;-87.311;12
+#US;Virginia
+Aquia Harbour;38.463;-77.389;67
+#YE;Al Bayda
+Al ‘Aqabah;14.272;44.787;0
+#YE;Ma’rib
+Al Aqţa‘;14.662;45.351;0
+#YE;Shabwah
+Al ‘Āqir;14.568;45.912;0
+
+aqsw;Aqsu;CN
+aquae mattiacae;Wiesbaden;DE
+aquae mattiacorum;Wiesbaden;DE
+aquae matticae;Wiesbaden;DE
+aquae grani;Aachen;DE
+aquisgra;Aachen;DE
+aqsr;Luxor;EG
+aqra;Agra;IN
+aqartala;Agartala;IN
+aqtobe;Aktobe;KZ
+aqtoebe;Aktobe;KZ
+aqmola;Astana;KZ
+aqserayiye;Aksaray;TR
+aq sray;Aksaray;TR
+aq mecit;Simferopol;UA
+aqmescit;Simferopol;UA
+aqjar;Sevastopol;UA
+aqyar;Sevastopol;UA

@@ -1,0 +1,523 @@
+#AM;Aragatsotn
+Avan;40.335;44.167;6
+#AM;Ararat
+Avshar;39.854;44.680;49
+#AM;Yerevan
+Avan;40.214;44.578;588
+#AR;Chaco
+Avia Terai;-26.687;-60.728;68
+#AU;New South Wales
+Avoca Beach;-33.468;151.434;45
+North Avoca;-33.456;151.435;21
+Avondale;-34.517;150.750;16
+#AU;Queensland
+Park Avenue;-23.353;150.519;50
+Avoca;-24.878;152.308;50
+Avenell Heights;-24.890;152.368;48
+Avondale;-24.738;152.158;6
+#AU;Victoria
+Avondale Heights;-37.762;144.863;124
+Avoca;-37.090;143.474;12
+Avenel;-36.901;145.234;10
+Avonsleigh;-37.912;145.484;8
+#AU;Western Australia
+Aveley;-31.781;115.990;100
+#AZ;Ağcabǝdi
+Avşar;39.974;47.424;56
+#BE;Flanders
+Avelgem;50.776;3.445;91
+Averbode;51.029;4.981;34
+#BE;Wallonia
+Sart-Dames-Avelines;50.569;4.492;30
+Avin;50.622;5.069;8
+Avernas-le-Bauduin;50.694;5.079;7
+Avennes;50.629;5.117;7
+Les Avins;50.416;5.300;6
+Cras-Avernas;50.697;5.124;6
+#BG;Varna
+Avren;43.117;27.667;9
+#BJ;Atlantique
+Avakpa;6.662;2.042;0
+#BR;Goiás
+Avelinópolis;-16.466;-49.758;29
+#BR;Minas Gerais
+Santo Antônio do Aventureiro;-21.759;-42.815;0
+#BR;Piauí
+Avelino Lopes;-10.137;-43.949;109
+#BR;Rio Grande do Norte
+Pedro Avelino;-5.522;-36.388;62
+Senador Georgino Avelino;-6.163;-35.123;41
+#BR;São Paulo
+Avanhandava;-21.461;-49.950;114
+Avaí;-22.147;-49.333;45
+#CA;Alberta
+Alberta Avenue;53.567;-113.483;66
+Spruce Avenue;53.563;-113.500;21
+Avonmore;53.509;-113.452;21
+#CA;Newfoundland and Labrador
+Avondale;47.417;-53.198;6
+#CA;Nova Scotia
+Avondale;45.023;-64.124;6
+#CA;Quebec
+Saint-André-Avellin;45.717;-75.066;36
+#CA;Saskatchewan
+Avalon;52.097;-106.656;34
+#CH;Fribourg
+Avry-sur-Matran;46.788;7.067;13
+#CH;Geneva
+Les Avanchets;46.222;6.108;57
+Avully;46.170;6.005;18
+#CH;Ticino
+Avegno;46.205;8.745;5
+#CH;Vaud
+Avenches;46.880;7.041;28
+#CI;Lagunes District
+Avagou;5.211;-4.326;22
+#CY;Ammochostos
+Avgórou;35.036;33.839;49
+#CY;Limassol
+Avdímou;34.694;32.763;6
+#DE;Schleswig-Holstein
+Averlak;53.940;9.184;7
+Aventoft;54.900;8.817;5
+#DK;Central Jutland
+Avlum;56.265;8.793;32
+#EC;El Oro
+La Avanzada;-3.538;-79.959;0
+#EE;Jõgevamaa
+Avinurme;58.982;26.864;8
+#ES;Basque Country
+Avellaneda;43.229;-3.162;23
+#ES;Castille and León
+El Barco de Ávila;40.357;-5.524;24
+Flores de Ávila;40.934;-5.079;4
+Tornadizos de Ávila;40.628;-4.614;4
+Santa Clara de Avedillo;41.339;-5.677;2
+Alcubilla de Avellaneda;41.726;-3.305;2
+Avellanosa de Muñó;41.983;-3.826;1
+Peñalba de Ávila;40.773;-4.746;1
+Guijo de Ávila;40.531;-5.640;1
+Aveinte;40.782;-4.836;1
+Avellaneda;40.389;-5.388;0
+#ES;Catalonia
+Avinyó;41.864;1.971;21
+Avinyonet del Penedès;41.350;1.783;0
+Avinyonet de Puigventós;42.250;2.915;0
+Avià;42.067;1.850;0
+#ES;Galicia
+Avión;42.375;-8.251;28
+Carballeda de Avia;42.321;-8.165;13
+#FR;Auvergne-Rhône-Alpes
+Les Avenières;45.636;5.561;47
+Avermes;46.588;3.307;38
+Aveizieux;45.565;4.371;13
+Aveize;45.682;4.478;10
+Aviernoz;45.978;6.228;8
+Saint-Avre;45.355;6.306;7
+#FR;Bourgogne-Franche-Comté
+Avallon;47.490;3.908;87
+Avanne-Aveney;47.200;5.967;20
+Avoudrey;47.137;6.434;7
+#FR;Brittany
+Pont-Aven;47.855;-3.748;31
+Availles-sur-Seiche;47.961;-1.197;6
+#FR;Centre-Val de Loire
+Saint-Rémy-sur-Avre;48.761;1.245;37
+Avord;47.035;2.653;30
+Avoine;47.205;0.183;19
+La Celle-Saint-Avant;47.022;0.605;11
+Saint-Maurice-sur-Aveyron;47.851;2.927;8
+Averdon;47.684;1.295;7
+Dampierre-sur-Avre;48.763;1.149;6
+Avaray;47.723;1.564;6
+Avon-les-Roches;47.157;0.449;6
+#FR;Grand Est
+Longeville-lès-Saint-Avold;49.117;6.643;39
+Avize;48.974;4.014;18
+Béning-lès-Saint-Avold;49.135;6.839;12
+Avenay-Val-d'Or;49.070;4.048;9
+Lixing-lès-Saint-Avold;49.036;6.752;7
+Avolsheim;48.562;7.500;7
+Avricourt;48.650;6.800;7
+Avril;49.288;5.965;6
+Avrecourt;47.963;5.537;0
+#FR;Hauts-de-France
+Avesnes-les-Aubert;50.200;3.383;37
+Avesnelles;50.118;3.947;26
+Avelin;50.540;3.082;23
+Avesnes-le-Comte;50.278;2.530;20
+Avesnes-le-Sec;50.251;3.378;13
+Avrechy;49.448;2.427;11
+Avilly-Saint-Léonard;49.194;2.541;10
+Avroult;50.633;2.147;5
+Avesnes-sur-Helpe;50.124;3.926;0
+#FR;New Aquitaine
+Avensan;45.036;-0.758;19
+Avanton;46.663;0.303;15
+Availles-Limouzine;46.121;0.655;14
+Saint-Avit;43.941;-0.447;6
+Avy;45.553;-0.509;5
+#FR;Normandy
+Avranches;48.684;-1.357;93
+Verneuil-sur-Avre;48.739;0.927;72
+Aviron;49.050;1.117;13
+Tillières-sur-Avre;48.756;1.054;13
+Saint-Germain-sur-Avre;48.765;1.268;12
+Saint-Senier-sous-Avranches;48.684;-1.331;11
+Avremesnil;49.850;0.929;9
+#FR;Occitanie
+Villeneuve-lès-Avignon;43.968;4.793;135
+Avignonet-Lauragais;43.367;1.786;12
+Avèze;43.972;3.600;11
+Saint-Jean-de-Maruéjols-et-Avéjan;44.257;4.293;8
+Avezac-Prat-Lahitte;43.067;0.333;6
+#FR;Pays de la Loire
+Avrillé;47.507;-0.590;137
+Avessac;47.653;-1.990;23
+Avrillé;46.469;-1.493;11
+Saint-Avaugourd-des-Landes;46.514;-1.485;8
+Avezé;48.227;0.679;8
+Averton;48.332;-0.226;7
+Avoise;47.866;-0.207;5
+#FR;Provence-Alpes-Côte d'Azur
+Cinq Avenues;43.304;5.398;138
+Morières-lès-Avignon;43.940;4.901;70
+Saint-Saturnin-lès-Avignon;43.955;4.925;41
+#FR;Île-de-France
+Avernes;49.086;1.873;8
+Avrainville;48.563;2.246;7
+Boissy-sans-Avoir;48.817;1.800;5
+#GB;England
+Bradford on Avon;51.348;-2.251;93
+Aveley;51.500;0.252;80
+Bidford-on-Avon;52.170;-1.860;50
+Avening;51.680;-2.169;10
+Avebury;51.417;-1.867;0
+#GB;Scotland
+Aviemore;57.196;-3.826;32
+Avoch;57.569;-4.177;10
+Avonbridge;55.934;-3.745;7
+#GR;Attica
+Avlónas;38.251;23.696;32
+#GR;Central Greece
+Paralía Avlídhos;38.380;23.628;31
+Avlonárion;38.503;24.125;13
+#GR;East Macedonia and Thrace
+Ávato;40.963;24.804;10
+Avlí;40.873;24.179;5
+#GR;Ionian Islands
+Avliótes;39.778;19.664;8
+#GR;Peloponnese
+Avía;36.966;22.143;19
+Avlón;37.365;21.802;13
+#GR;Thessaly
+Ávra;39.711;21.691;6
+#GR;West Greece
+Néa Avórani;38.608;21.448;8
+#HK;Yau Tsim Mong District
+Park Avenue;22.316;114.163;47
+#IE;Leinster
+Avoca;52.853;-6.217;8
+#IL;Haifa
+Avi’el;32.533;34.994;8
+#IL;Jerusalem
+Avi‘ezer;31.682;35.018;9
+#IL;Northern District
+Giv‘at Avni;32.775;35.438;20
+Mitspe Aviv;32.839;35.199;11
+‘Avdon;33.048;35.180;7
+#IL;Southern District
+Avigdor;31.711;34.744;9
+#IN;Karnataka
+Aversa;14.733;74.300;43
+#IN;Kerala
+Avinissery;10.470;76.230;140
+Āvānūr;10.602;76.175;79
+Avanoor;10.608;76.176;50
+#IN;Maharashtra
+Āvārpuri;19.793;79.129;49
+#IN;Tamil Nadu
+Avalpūndurai;11.231;77.718;118
+Āvadattūr;11.701;77.864;99
+#IR;Hamadan Province
+Āvarzamān;34.266;48.512;16
+Sīr Āvand;34.795;47.997;9
+Rūd Āvar;34.550;48.411;7
+#IR;Isfahan
+Dastgerd-e Mehr Āvarān;32.408;51.585;10
+#IR;Markazi
+Āveh;34.792;50.423;39
+#IR;Qazvin Province
+Āvaj;35.580;49.223;0
+#IR;West Azerbaijan
+Āvājīq;39.332;44.154;17
+#IT;Aosta Valley
+Avise;45.709;7.140;1
+#IT;Apulia
+Avetrana;40.351;17.733;68
+#IT;Basilicate
+Avigliano;40.733;15.720;58
+#IT;Campania
+Avvocata;40.854;14.243;330
+Gricignano di Aversa;40.980;14.231;106
+Avella;40.960;14.601;74
+Avezzano-Sorbello;41.217;13.933;6
+#IT;Friuli Venezia Giulia
+Aviano;46.071;12.595;82
+Aviano-Castello;46.068;12.583;55
+Forni Avoltri;46.586;12.775;4
+#IT;Liguria
+Avegno;44.383;9.158;22
+Avegno Chiesa;44.388;9.164;6
+#IT;Lombardy
+Aviatico;45.798;9.771;3
+Averara;45.988;9.632;2
+#IT;Molise
+San Pietro Avellana;41.789;14.183;5
+#IT;Piedmont
+Avigliana;45.080;7.396;91
+Favari-Avatanei;44.912;7.800;11
+Sant'Anna Avagnina;44.405;7.793;10
+Avolasca;44.803;8.965;1
+#IT;Trentino-Alto Adige
+Avio;45.734;10.939;19
+Avelengo;46.646;11.224;1
+#IT;Tuscany
+Avane;43.790;10.410;12
+#IT;Umbria
+Avigliano Umbro;42.653;12.426;15
+#MD;Gagauzia
+Avdarma;46.252;28.838;24
+#MN;Bulgan
+Avdzaga;47.633;103.517;0
+#MN;Hentiy
+Avraga;47.179;109.190;0
+#MX;Baja California
+Maclovio Herrera (Colonia Aviación);32.542;-116.636;12
+#MX;Campeche
+General Ortiz Ávila;18.968;-90.726;5
+#MX;Chiapas
+Manuel Ávila Camacho (Ponte Duro);15.810;-93.589;18
+Manuel Ávila Camacho;16.146;-93.017;14
+General Manuel Ávila Camacho;14.643;-92.236;5
+#MX;Durango
+San José de Avino;24.524;-104.297;8
+#MX;Guerrero
+Aviación;17.053;-98.684;6
+Campo de Aviación;17.656;-99.820;5
+#MX;Hidalgo
+Manuel Ávila Camacho;20.112;-98.707;27
+#MX;México
+Colonia Aviación Autopan;19.379;-99.693;14
+El Aventurero;19.308;-100.219;6
+#MX;Puebla
+Villa Avila Camacho;20.386;-97.880;88
+Teteles de Avila Castillo;19.857;-97.457;45
+Xiloxochico de Rafael Ávila Camacho;20.046;-97.491;11
+Manuel Edgardo Ávalos (San Isidro);19.068;-97.392;11
+Rafael Avila Camacho;19.126;-97.413;9
+Manuel Ávila Camacho (La Cima);19.128;-97.811;7
+#MX;Quintana Roo
+Puerto Aventuras;20.501;-87.226;60
+#MX;Tamaulipas
+Unidos Avanzamos;22.434;-97.972;10
+Manuel Ávila Camacho;23.672;-98.997;5
+#MX;Veracruz
+Manuel Ávila Camacho;20.212;-97.013;7
+#NL;North Holland
+Avenhorn;52.617;4.951;34
+#NO;Finnmark
+Ávanuorri;70.996;24.662;11
+#NZ;Canterbury
+Avonhead;-43.508;172.550;102
+Avondale;-43.498;172.690;25
+Avonside;-43.518;172.660;18
+#NZ;Southland
+Avenal;-46.398;168.340;14
+#NZ;Wellington Region
+Avalon;-41.198;174.920;56
+#PA;Los Santos Province
+Ave María;7.325;-80.454;1
+#PF;Austral Islands
+Avera;-22.478;-151.351;7
+#PF;Tuamotu-Gambier Islands
+Avatoru;-14.942;-147.702;7
+#PH;Eastern Visayas
+Can-Avid;11.995;125.447;59
+#PH;Western Visayas
+Avila;10.692;122.709;23
+#PT;Aveiro
+Avanca;40.808;-8.572;65
+#PT;Braga
+Aveleda;41.521;-8.467;67
+#PT;Coimbra
+Avô;40.293;-7.903;6
+#PT;Leiria
+Avelar;39.924;-8.358;15
+#PT;Lisbon
+Aveiras de Cima;39.138;-8.899;46
+#PT;Portalegre
+Avis;39.054;-7.892;46
+#PT;Porto
+Avintes;41.107;-8.551;116
+Aver-o-Mar;41.406;-8.780;105
+Aves;41.370;-8.410;85
+Santa Maria de Avioso;41.268;-8.606;55
+#RE;Reunion
+Les Avirons;-21.241;55.337;114
+#RO;Alba County
+Avram Iancu;46.383;22.783;18
+#RO;Arad County
+Avram Iancu;46.352;22.454;6
+#RO;Bihor County
+Avram Iancu;46.669;21.524;0
+#RO;Botoșani County
+Avrămeni;48.017;26.950;55
+#RO;Harghita County
+Avrămeşti;46.333;25.017;25
+#RO;Iași County
+Avântu;47.257;27.369;6
+#RO;Neamț County
+Averești;46.873;27.040;10
+#RO;Sibiu County
+Avrig;45.717;24.383;140
+#RO;Vaslui County
+Avrămești;46.551;27.364;7
+#RO;Vâlcea County
+Avrămești;44.856;24.167;6
+#RU;Bashkortostan Republic
+Avdon;54.667;55.717;50
+Verkhniy Avzyan;53.529;57.537;26
+#RU;Kaluga Oblast
+Avchurino;54.457;36.429;9
+#RU;Moscow Oblast
+Avsyunino;55.565;39.123;51
+Avtopoligon;56.350;37.323;12
+#RU;St. Petersburg
+Avtovo;59.872;30.266;447
+#SE;Dalarna
+Avesta;60.143;16.163;119
+#TJ;Khatlon Province
+Avzikent;37.803;69.277;104
+#TR;Adana
+Avcılar;37.938;35.701;6
+#TR;Antalya
+Avsallar;36.624;31.769;128
+#TR;Denizli
+Avdan;37.893;29.656;6
+#TR;Diyarbakır Province
+Avdalı;37.590;40.224;6
+#TR;Düzce
+Avlıyan;40.887;30.981;6
+#TR;Hatay
+Avsuyu;36.194;36.313;51
+Avuttepe;36.051;36.276;8
+#TR;Mardin
+Avine;37.574;40.733;41
+#TR;Nevşehir Province
+Avanos;38.715;34.847;128
+#TR;Samsun
+Avdan;41.194;35.417;5
+#TR;Şanlıurfa
+Avcılı;36.931;40.167;7
+#UA;Chernihiv Oblast
+Avdiyivka;51.777;32.800;20
+Avdiyivka;51.480;31.674;5
+#UA;Dnipropetrovsk
+Aviatorske;48.368;35.080;26
+#UA;Donetsk
+Avdotyine;47.916;37.850;108
+Avdiyivske;48.100;37.595;22
+#UA;Kharkiv
+Aviator;49.849;36.666;39
+#UA;Kyiv City
+Aviamistechko;50.464;30.381;53
+#UA;Odesa
+Avanhard;46.469;30.616;56
+Avhustivka;46.640;30.649;14
+#UA;Zaporizhzhia
+Avhustynivka;48.037;35.032;10
+Aviatsiyne;46.917;35.317;5
+#US;Alabama
+Avon;31.189;-85.286;5
+#US;Arizona
+Avra Valley;32.438;-111.315;60
+Avenue B and C;32.719;-114.660;42
+#US;Arkansas
+Avilla;34.688;-92.585;9
+Avoca;36.402;-94.071;5
+#US;California
+Avenal;36.004;-120.129;133
+Avalon;33.343;-118.328;38
+Avila Beach;35.180;-120.732;16
+Avery;38.204;-120.370;6
+#US;Colorado
+Avon;39.631;-106.522;65
+Avondale;38.237;-104.351;7
+#US;District of Columbia
+Georgia Avenue / Walter Reed;38.983;-77.026;80
+Pennsylvania Avenue SE;38.868;-76.958;52
+#US;Florida
+Avon Park;27.596;-81.506;101
+Ave Maria;26.337;-81.438;62
+#US;Georgia
+Avondale Estates;33.771;-84.267;31
+#US;Illinois
+Avondale;41.939;-87.711;397
+Aviston;38.607;-89.608;21
+Avon;40.664;-90.435;8
+Ava;37.888;-89.495;6
+#US;Indiana
+Avilla;41.366;-85.239;24
+Avoca;38.912;-86.548;6
+#US;Iowa
+Avoca;41.477;-95.338;15
+#US;Louisiana
+Avondale;29.913;-90.204;50
+#US;Maine
+Avon;44.806;-70.271;5
+#US;Maryland
+Panway/Braddish Avenue;39.313;-76.663;13
+#US;Massachusetts
+Avon;42.131;-71.041;45
+#US;Michigan
+Avoca;43.062;-82.691;12
+#US;Minnesota
+Avon;45.609;-94.452;15
+#US;Missouri
+Ava;36.952;-92.660;29
+#US;New Jersey
+Avon-by-the-Sea;40.192;-74.016;18
+Avalon;39.101;-74.718;13
+#US;New York
+Avon;42.912;-77.746;33
+Averill Park;42.634;-73.554;17
+Avoca;42.410;-77.421;9
+East Avon;42.909;-77.706;6
+#US;North Carolina
+Avery Creek;35.463;-82.583;20
+Avon;35.352;-75.510;8
+#US;Pennsylvania
+Avalon;40.501;-80.068;46
+Avoca;41.340;-75.736;27
+Ben Avon;40.508;-80.083;18
+Avon;40.346;-76.390;17
+Avis;41.185;-77.314;15
+Avondale;39.823;-75.783;14
+Avonia;42.046;-80.270;12
+Avonmore;40.529;-79.461;10
+Avella;40.275;-80.461;8
+#US;South Dakota
+Avon;43.005;-98.060;6
+#US;Wisconsin
+Avoca;43.182;-90.325;6
+
+avel janeda;Avellaneda;AR
+avelaneda;Avellaneda;AR
+aveljaneda;Avellaneda;AR
+avelianeda;Avellaneda;AR
+avstralyn n jukasl;Newcastle;AU
+avana;Havana;CU
+avase;Awasa;ET
+avrora;Aurora;US
+avrora;Aurora;US

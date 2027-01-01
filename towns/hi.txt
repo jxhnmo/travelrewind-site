@@ -1,0 +1,1934 @@
+#AE;Abu Dhabi
+Sha'biyyat Al Hiyar;24.582;55.747;76
+#AE;Dubai
+DAMAC Hills;25.029;55.253;80
+#AF;Baghlan
+Pul-e Ḩişār;35.618;69.471;0
+#AG;Saint George Parish
+Barnes Hill;17.142;-61.808;5
+#AG;Saint John Parish
+Jacks Hill;17.109;-61.863;12
+Grays Hill;17.106;-61.847;5
+#AI;George Hill
+George Hill;18.199;-63.066;0
+#AI;North Hill
+North Hill Village;18.205;-63.078;0
+#AI;Sandy Hill
+Sandy Hill;18.221;-63.013;6
+#AI;South Hill
+South Hill Village;18.192;-63.088;0
+#AL;Berat County
+Hingë;40.840;19.782;8
+#AL;Vlorë County
+Himarë;40.102;19.745;46
+#AR;Buenos Aires
+Hilario Ascasubi;-39.376;-62.647;42
+#AR;Cordoba
+Las Higueras;-33.094;-64.288;53
+Hipólito Bouchard;-34.724;-63.507;18
+#AR;Mendoza
+Puente de Hierro;-32.866;-68.674;117
+#AR;Misiones
+Hipólito Yrigoyen;-27.092;-55.286;16
+#AR;Salta
+Hipólito Yrigoyen;-23.246;-64.276;121
+Hickmann;-23.212;-63.567;11
+#AT;Burgenland
+Hirm;47.787;16.455;11
+#AT;Carinthia
+Himmelberg;46.757;14.031;6
+#AT;Lower Austria
+Himberg;48.083;16.433;59
+Hinterbrühl;48.086;16.248;33
+Hirtenberg;47.931;16.179;26
+Hinterleiten;48.165;15.967;14
+Hintersdorf;48.300;16.217;7
+Hirschbach;48.743;15.125;5
+#AT;Salzburg
+Himmelreich;47.790;12.987;14
+Hinterglemm;47.377;12.596;10
+Hirnreit;47.433;12.783;6
+Hintersee;47.700;13.283;3
+#AT;Styria
+Hitzendorf;47.033;15.300;11
+Hinterberg;47.361;15.070;10
+Hirnsdorf;47.192;15.829;6
+Hirschegg;47.021;14.956;6
+Hieflau;47.606;14.745;5
+Gams bei Hieflau;47.667;14.783;5
+#AT;Tyrol
+Hippach;47.204;11.865;14
+Hippach-Schwendberg;47.203;11.851;7
+Hinterthiersee;47.583;12.067;5
+#AT;Upper Austria
+Hiesendorf;48.187;14.478;7
+Hitzing;48.274;14.199;5
+#AT;Vienna
+Hietzing;48.186;16.297;543
+#AT;Vorarlberg
+Hittisau;47.458;9.960;16
+Hirschegg;47.348;10.171;14
+#AU;Australian Capital Territory
+Red Hill;-35.326;149.119;31
+Higgins;-35.232;149.027;30
+#AU;New South Wales
+Castle Hill;-33.733;151.000;393
+Baulkham Hills;-33.759;150.993;368
+Quakers Hill;-33.733;150.883;269
+Seven Hills;-33.783;150.933;192
+West Pennant Hills;-33.746;151.048;162
+Surry Hills;-33.884;151.213;158
+Rooty Hill;-33.767;150.833;148
+Dulwich Hill;-33.904;151.139;135
+Chester Hill;-33.879;150.999;128
+Winston Hills;-33.776;150.981;116
+Hinchinbrook;-33.919;150.863;112
+Bellevue Hill;-33.879;151.251;106
+Beverly Hills;-33.948;151.080;101
+Hunters Hill;-33.834;151.146;94
+Bass Hill;-33.899;150.995;92
+Beaumont Hills;-33.700;150.941;89
+Rouse Hill;-33.682;150.915;79
+Beacon Hill;-33.753;151.259;73
+Summer Hill;-33.891;151.138;73
+Pennant Hills;-33.738;151.072;72
+Pendle Hill;-33.804;150.955;72
+Cecil Hills;-33.889;150.851;69
+Hillvue;-31.128;150.907;62
+Hillsdale;-33.952;151.228;54
+Currans Hill;-34.043;150.773;53
+Gregory Hills;-34.027;150.771;50
+Constitution Hill;-33.793;150.976;39
+Cooks Hill;-32.932;151.771;35
+Macquarie Hills;-32.951;151.645;32
+East Hills;-33.961;150.988;31
+Terry Hills;-33.683;151.233;31
+Bonny Hills;-31.591;152.839;30
+Hill Top;-34.348;150.495;26
+Elizabeth Hills;-33.899;150.848;25
+McGraths Hill;-33.616;150.834;25
+Forest Hill;-35.148;147.467;25
+Nowra Hill;-34.928;150.572;21
+Carnes Hill;-33.938;150.849;20
+Orchard Hills;-33.782;150.711;19
+The Hill;-32.931;151.778;18
+Tighes Hill;-32.907;151.751;16
+Hillston;-33.483;145.535;14
+Junction Hill;-29.641;152.925;13
+Girards Hill;-28.817;153.278;13
+Fern Hill;-34.383;150.886;10
+Potts Hill;-33.893;151.034;9
+Robin Hill;-33.423;149.533;9
+Highfields;-32.953;151.712;8
+Gormans Hill;-33.467;149.595;8
+Mays Hill;-33.821;150.989;8
+Peak Hill;-32.724;148.191;8
+Green Hill;-31.059;152.802;8
+Brandy Hill;-32.689;151.696;6
+Kurrajong Hills;-33.533;150.652;6
+Hillsborough;-32.966;151.672;6
+Black Hill;-32.838;151.619;5
+#AU;Northern Territory
+Acacia Hills;-12.794;131.125;7
+#AU;Queensland
+Sunnybank Hills;-27.610;153.054;178
+Alexandra Hills;-27.532;153.229;160
+Camp Hill;-27.494;153.076;109
+Chapel Hill;-27.503;152.950;99
+Ferny Hills;-27.396;152.937;86
+Mango Hill;-27.243;153.024;83
+Highfields;-27.463;151.954;79
+Eatons Hill;-27.339;152.960;78
+Spring Hill;-27.461;153.023;72
+Arana Hills;-27.398;152.958;67
+Daisy Hill;-27.630;153.158;66
+Bald Hills;-27.321;153.009;65
+Highland Park;-28.014;153.333;64
+Highgate Hill;-27.489;153.019;61
+Everton Hills;-27.389;152.971;58
+Hillcrest;-27.669;153.026;56
+Cannon Hill;-27.472;153.095;55
+Red Hill;-20.317;148.500;54
+Red Hill;-27.452;153.002;54
+Bowen Hills;-27.444;153.037;40
+Edge Hill;-16.900;145.750;39
+Ormeau Hills;-27.797;153.257;31
+Home Hill;-19.659;147.412;30
+Battery Hill;-26.779;153.129;25
+Kenmore Hills;-27.504;152.932;24
+Seven Hills;-27.483;153.075;21
+Soldiers Hill;-20.705;139.490;19
+Highvale;-27.372;152.802;17
+Cotswold Hills;-27.522;151.895;13
+Depot Hill;-23.390;150.521;10
+Forest Hill;-27.593;152.356;10
+Castle Hill;-19.258;146.801;9
+Jones Hill;-26.229;152.669;9
+Placid Hills;-27.561;152.232;8
+Barlows Hill;-23.108;150.745;7
+Pinjarra Hills;-27.538;152.907;6
+Goondi Hill;-17.528;146.017;5
+#AU;South Australia
+Flagstaff Hill;-35.049;138.583;96
+Para Hills;-34.812;138.658;65
+Highbury;-34.853;138.697;64
+Hillbank;-34.736;138.687;46
+Hillcrest;-34.863;138.643;33
+Holden Hill;-34.852;138.672;32
+Para Hills West;-34.805;138.643;31
+Eden Hills;-35.021;138.596;29
+O’Halloran Hill;-35.067;138.550;26
+Onkaparinga Hills;-35.135;138.567;25
+Highgate;-34.962;138.622;16
+West Hindmarsh;-34.908;138.564;15
+Hindmarsh Island;-35.510;138.868;13
+One Tree Hill;-34.700;138.767;11
+Hilton;-34.932;138.564;8
+Chandlers Hill;-35.087;138.617;7
+Hillier;-34.623;138.681;7
+#AU;Tasmania
+Hillcrest;-41.063;145.894;10
+Hillwood;-41.244;146.984;6
+Tolmans Hill;-42.914;147.307;5
+#AU;Victoria
+Endeavour Hills;-37.977;145.259;245
+Wheelers Hill;-37.900;145.183;207
+Highton;-38.171;144.311;184
+Hillside;-37.690;144.742;173
+Taylors Hill;-37.710;144.755;154
+Box Hill;-37.819;145.125;144
+Surrey Hills;-37.817;145.100;137
+Box Hill North;-37.803;145.127;123
+Highett;-37.950;145.050;120
+Swan Hill;-35.338;143.554;115
+Forest Hill;-37.833;145.183;108
+Box Hill South;-37.832;145.121;83
+Clifton Hill;-37.792;144.995;66
+Croydon Hills;-37.774;145.266;48
+Bell Post Hill;-38.096;144.320;48
+Flora Hill;-36.781;144.296;41
+Herne Hill;-38.134;144.324;34
+Briar Hill;-37.706;145.121;32
+White Hills;-36.729;144.305;32
+Brown Hill;-37.547;143.916;31
+Notting Hill;-37.905;145.143;31
+Soldiers Hill;-37.550;143.859;28
+Quarry Hill;-36.776;144.280;23
+Black Hill;-37.550;143.867;21
+Princes Hill;-37.782;144.967;21
+Panton Hill;-37.641;145.240;10
+Red Hill;-38.350;145.017;9
+Red Hill South;-38.383;145.033;6
+Pyramid Hill;-36.056;144.115;6
+#AU;Western Australia
+High Wycombe;-31.944;116.003;120
+Hamilton Hill;-32.085;115.779;113
+Hillarys;-31.807;115.740;112
+Tuart Hill;-31.898;115.835;69
+Hilton;-32.062;115.780;39
+Eden Hill;-31.889;115.947;34
+Gooseberry Hill;-31.954;116.049;32
+Highgate;-31.940;115.870;22
+Hillman;-32.283;115.764;18
+Hilbert;-32.178;115.985;15
+Herne Hill;-31.826;116.023;15
+Bakers Hill;-31.747;116.459;11
+Wongan Hills;-30.893;116.719;9
+#AZ;Ağcabǝdi
+Hindarkh;40.068;47.206;98
+#BA;Srpska
+Hiseti;44.761;17.179;50
+#BB;Saint Andrew
+White Hill;13.214;-59.581;51
+#BB;Saint Lucy
+Crab Hill;13.320;-59.638;7
+#BE;Flanders
+Hingene;51.103;4.269;50
+Hillegem;50.896;3.853;33
+#BE;Wallonia
+Hingeon;50.526;5.007;8
+#BG;Plovdiv
+Hisarya;42.500;24.700;79
+#BG;Shumen
+Gara Hitrino;43.433;26.917;13
+#BJ;Atlantique
+Hinvi;6.767;2.167;36
+#BR;Goiás
+Hidrolina;-14.724;-49.465;35
+#BR;Minas Gerais
+Santo Hipólito;-18.297;-44.223;27
+#BR;Piauí
+Monsenhor Hipólito;-6.996;-41.030;76
+#BS;Crooked Island and Long Cay
+Colonel Hill;22.755;-74.204;2
+#BS;East Grand Bahama
+High Rock;26.627;-78.282;37
+#BW;Ghanzi
+Charles Hill;-22.276;20.093;52
+#BZ;Belize District
+Sand Hill;17.640;-88.368;22
+#BZ;Toledo District
+Hicattee;16.283;-88.877;5
+#CA;Alberta
+Panorama Hills;51.153;-114.081;255
+Coventry Hills;51.169;-114.059;174
+High River;50.583;-113.869;143
+Huntington Hills;51.117;-114.067;131
+Signal Hill;51.024;-114.174;130
+Hidden Valley;51.149;-114.114;115
+Hinton;53.400;-117.586;99
+Springbank Hill;51.033;-114.195;98
+Sage Hill;51.176;-114.141;93
+Nolan Hill;51.176;-114.166;88
+Harvest Hills;51.148;-114.051;78
+West Hillhurst;51.054;-114.121;66
+Hillhurst;51.054;-114.094;55
+Capitol Hill;51.070;-114.096;47
+Highland Park;51.083;-114.067;41
+Country Hills;51.164;-114.055;37
+Hillview;53.469;-113.426;34
+Coach Hill;51.056;-114.180;33
+High Level;58.517;-117.136;32
+Three Hills;51.700;-113.269;31
+High Prairie;55.433;-116.486;29
+Highlands;53.567;-113.429;26
+Country Hills Village;51.158;-114.065;25
+Hounsfield Heights/Briar Hill;51.064;-114.105;25
+Highwood;51.091;-114.081;22
+Swan Hills;54.717;-115.402;19
+Pump Hill;50.967;-114.100;15
+High Park;53.554;-113.585;14
+Two Hills;53.710;-111.746;14
+#CA;British Columbia
+Brow of the Hill;49.202;-122.920;106
+Historic Downtown;49.051;-122.293;99
+Sunshine Hills;49.117;-122.900;99
+Hillside-Quadra;48.445;-123.356;79
+Capitol Hill;49.283;-122.983;63
+Stride Hill;49.210;-122.964;60
+Highway 11;49.036;-122.284;55
+Mary Hill;49.233;-122.783;40
+Batchelor Hills;50.717;-120.367;37
+Eastern Hillsides;49.143;-121.829;34
+Highlands;49.343;-123.095;29
+Highlands;48.516;-123.503;22
+Sentinel Hill;49.337;-123.146;11
+Rose Hill;50.635;-120.258;7
+#CA;New Brunswick
+Maple Hills;46.213;-64.869;95
+Hildegarde;46.123;-64.854;53
+Magnetic Hill;46.135;-64.889;33
+Forest Hills;45.312;-66.012;31
+College Hill;45.947;-66.645;14
+Hillsborough;45.920;-64.655;13
+#CA;Newfoundland and Labrador
+White Hills;47.592;-52.693;68
+Signal Hill;47.572;-52.687;16
+#CA;Nova Scotia
+Forest Hills;44.680;-63.488;88
+Bible Hill;45.375;-63.238;51
+Portland Hills;44.664;-63.505;34
+Cowie Hill;44.632;-63.620;27
+Highfield Park;44.686;-63.589;27
+#CA;Ontario
+West Hill;43.767;-79.180;274
+High Park-Swansea;43.645;-79.468;239
+High Park North;43.656;-79.475;222
+Hillcrest Village;43.805;-79.354;169
+Briar Hill-Belgravia;43.699;-79.453;143
+Highland West;43.432;-80.544;131
+Forest Hill North;43.704;-79.428;128
+Highland Creek;43.791;-79.176;125
+Sandy Hill;45.425;-75.679;125
+Forest Hill South;43.695;-79.414;107
+Laurentian Hills;43.420;-80.495;106
+Victoria Hills;43.441;-80.521;105
+Hintonburg;45.404;-75.728;78
+Columbia Hills;43.470;-80.601;71
+Country Hills West;43.411;-80.487;66
+Forest Hills;43.428;-80.509;62
+Clair Hills;43.456;-80.582;61
+Country Hills;43.415;-80.474;48
+Cherry Hill;43.445;-80.508;30
+Cedar Hill;43.445;-80.485;26
+Country Hills East;43.418;-80.467;25
+#CA;Prince Edward Island
+Hillsborough Park;46.267;-63.106;12
+#CA;Quebec
+Saint-Hippolyte;45.933;-74.016;81
+#CA;Saskatchewan
+Hillsdale;50.420;-104.609;67
+Pleasant Hill;52.126;-106.700;52
+Caswell Hill;52.140;-106.676;36
+#CG;Kouilou
+Hinda;-4.613;12.044;38
+#CH;Bern
+Hilterfingen;46.735;7.662;38
+Hindelbank;47.043;7.541;20
+#CH;Grisons
+Hinterrhein;46.533;9.200;1
+#CH;Lucerne
+Hitzkirch;47.224;8.264;22
+Hildisrieden;47.151;8.226;19
+#CH;Solothurn
+Himmelried;47.421;7.600;10
+#CH;Zurich
+Zürich (Kreis 12) / Hirzenbach;47.402;8.586;113
+Hinwil;47.294;8.844;111
+Zürich (Kreis 7) / Hirslanden;47.362;8.568;68
+Hittnau / Hittnau (Dorf);47.363;8.824;15
+Hinteregg;47.307;8.683;11
+#CL;Coquimbo Region
+La Higuera;-29.512;-71.202;43
+#CL;Valparaiso
+Hijuelas;-32.798;-71.146;100
+#CN;Heilongjiang
+Talin Hiag;46.159;124.142;0
+#CO;Antioquia
+Hispania;5.799;-75.907;25
+#CV;São Filipe
+Centro Histórico;14.895;-24.499;15
+#DE;Baden-Wurttemberg
+Hirschberg an der Bergstraße;49.507;8.657;93
+Hilzingen;47.767;8.783;83
+Hildrizhausen;48.624;8.966;35
+Hirrlingen;48.412;8.887;30
+Hinterzarten;47.903;8.107;26
+#DE;Bavaria
+Hilpoltstein;49.190;11.191;131
+Hirschaid;49.818;10.989;115
+Hirschau;49.544;11.946;63
+Himmelkron;50.067;11.600;35
+Hilgertshausen-Tandern;48.430;11.354;33
+Hinterschmiding;48.823;13.604;26
+Himmelstadt;49.924;9.802;18
+Hiltpoltstein;49.661;11.323;16
+Hiltenfingen;48.161;10.717;15
+Hirschbach;49.550;11.533;13
+Hitzhofen;48.850;11.317;0
+#DE;Brandenburg
+Hirschfeld;51.383;13.617;14
+#DE;Hesse
+Hilders;50.572;10.003;50
+Hirschhorn;49.446;8.896;37
+Hirzenhain;50.391;9.134;30
+#DE;Lower Saxony
+Hilter;52.136;8.147;102
+Hinte;53.407;7.199;73
+Hitzacker;53.153;11.044;52
+Himmelpforten;53.614;9.305;48
+Hillerse;51.686;9.950;27
+Hilgermissen;52.845;9.153;22
+Himbergen;53.094;10.729;19
+Hipstedt;53.481;8.970;13
+Hittbergen;53.344;10.589;9
+Hilkenbrook;52.985;7.707;8
+Hillerse;52.414;10.406;0
+#DE;Mecklenburg-Vorpommern
+Hiddensee;54.567;13.104;11
+Hinrichshagen Hof Eins;54.071;13.339;8
+#DE;North Rhine-Westphalia
+Hilgen - Dünweg;51.102;7.152;50
+#DE;Rheinland-Pfalz
+Hillesheim;50.292;6.670;32
+Hillscheid;50.406;7.699;27
+Hinterweidenthal;49.200;7.750;17
+Hilgert;50.456;7.687;14
+Ober-Hilbersheim;49.900;8.029;10
+Hirschhorn;49.520;7.679;8
+Nieder-Hilbersheim;49.913;8.042;6
+Hillesheim;49.776;8.256;6
+Hintertiefenbach;49.733;7.350;4
+Hinzweiler;49.583;7.550;4
+Hirschberg;50.379;7.925;4
+Hilst;49.133;7.533;4
+Himmighofen;50.212;7.766;3
+Hirten;50.333;7.100;3
+Hilgenroth;50.733;7.650;3
+Hirz-Maulsbach;50.683;7.483;3
+Hilscheid;49.733;7.000;3
+Hinzert-Pölert;49.700;6.900;3
+Hinterweiler;50.236;6.756;2
+Hinzenburg;49.667;6.733;1
+Hirschthal;49.033;7.750;1
+Hisel;49.963;6.374;0
+#DE;Saxony
+Hirschfelde;50.944;14.885;40
+Hilbersdorf;50.854;12.948;15
+Hirschfeld;50.625;12.457;13
+#DE;Saxony-Anhalt
+Hillersleben;52.282;11.478;8
+Hinsdorf;51.722;12.152;5
+#DE;Schleswig-Holstein
+Hitzhusen;53.924;9.853;12
+Hingstheide;53.906;9.751;1
+Hillgroven;54.217;8.883;1
+#DE;Thuringia
+Hildburghausen;50.426;10.732;116
+Hirschberg;50.405;11.818;21
+Hilbersdorf;50.817;12.150;2
+Hirschfeld;50.942;12.188;1
+#DK;Central Jutland
+Hinnerup;56.735;9.059;86
+Hinnerup;56.266;10.063;82
+#DK;North Denmark
+Hirtshals;57.588;9.959;53
+#DM;Saint Andrew Parish
+Woodford Hill;15.581;-61.331;11
+#DO;Puerto Plata
+Los Hidalgos;19.733;-71.033;28
+#EE;Põlvamaa
+Himmaste;58.077;27.074;5
+#ES;Andalusia
+Hinojosa del Duque;38.501;-5.147;76
+Hinojos;37.292;-6.379;39
+Higuera de Arjona;37.971;-3.991;19
+Higuera de Calatrava;37.798;-4.157;7
+Hinojares;37.716;-2.998;5
+Hinojales;38.000;-6.583;0
+Higuera de la Sierra;37.833;-6.450;0
+#ES;Aragon
+Híjar;41.174;-0.451;19
+La Puebla de Híjar;41.222;-0.441;10
+Hinojosa de Jarque;40.690;-0.785;2
+#ES;Castille and León
+Hinojosa de Duero;40.987;-6.795;8
+Higuera de las Dueñas;40.239;-4.604;3
+Pozos de Hinojo;40.913;-6.411;1
+Hinojosa del Campo;41.738;-2.099;0
+#ES;Castille-La Mancha
+Higueruela;38.964;-1.444;14
+Los Hinojosos;39.604;-2.826;11
+Hinojosas de Calatrava;38.614;-4.140;7
+Hinojosa de San Vicente;40.105;-4.723;5
+Hita;40.821;-3.045;3
+Hiendelaencina;41.084;-3.003;1
+Cueva del Hierro;40.583;-2.036;0
+Hijes;41.251;-3.000;0
+#ES;Catalonia
+Sant Hilari Sacalm;41.883;2.517;0
+#ES;Extremadura
+Higuera la Real;38.141;-6.689;25
+Higuera de Vargas;38.447;-6.975;22
+Higuera de la Serena;38.646;-5.741;11
+Hinojosa del Valle;38.483;-6.183;6
+Hinojal;39.709;-6.356;5
+Higuera;39.726;-5.667;1
+#ES;Madrid
+Casco Histórico de Vallecas;40.349;-3.616;404
+Casco Histórico de Vicálvaro;40.392;-3.570;355
+Hispanoamérica;40.455;-3.677;315
+Casco Histórico de Barajas;40.475;-3.579;74
+#ES;Valencia
+Higueruelas;39.783;-0.850;5
+Higueras;39.983;-0.500;1
+#FI;North Ostrobothnia
+Himanka;64.062;23.654;31
+Hiukkavaara;65.012;25.595;31
+Hiironen;64.984;25.522;21
+#FI;Ostrobothnia
+Hietalahti;63.085;21.617;47
+#FI;South Savo
+Hirvensalmi;61.633;26.800;20
+#FI;Uusimaa
+Hiekkaharju;60.304;25.044;53
+#FR;Auvergne-Rhône-Alpes
+Saint-Hilaire-du-Rosier;45.099;5.249;19
+Saint-Hilaire;45.300;5.883;18
+Saint-Hilaire-de-la-Côte;45.392;5.316;12
+Hières-sur-Amby;45.797;5.293;11
+Saint-Hilaire;46.495;3.020;5
+#FR;Bourgogne-Franche-Comté
+Saint-Hippolyte;47.319;6.816;11
+Ternuay-Melay-et-Saint-Hilaire;47.786;6.633;5
+#FR;Brittany
+Hillion;48.514;-2.668;39
+Hirel;48.606;-1.802;13
+Saint-Hilaire-des-Landes;48.352;-1.358;10
+Le Hinglé;48.393;-2.079;7
+#FR;Centre-Val de Loire
+Saint-Hilaire-Saint-Mesmin;47.866;1.834;26
+Saint-Hilaire-les-Andrésis;48.053;3.013;9
+Saint-Hilaire-de-Court;47.206;2.020;7
+Saint-Hilaire-la-Gravelle;47.921;1.199;7
+Saint-Hippolyte;47.059;1.100;6
+Saint-Hilaire-en-Lignières;46.726;2.173;5
+Saint-Hilaire-sur-Yerre;48.027;1.258;5
+#FR;Grand Est
+Hilsenheim;48.288;7.563;22
+Hirsingue;47.588;7.253;22
+Hindisheim;48.468;7.639;14
+Hirtzbach;47.598;7.222;12
+Saint-Hippolyte;48.232;7.371;11
+Hirtzfelden;47.911;7.446;10
+Hilsprich;49.014;6.915;9
+Hipsheim;48.467;7.676;8
+Hilbesheim;48.777;7.098;5
+#FR;Hauts-de-France
+Hirson;49.923;4.083;111
+Hinges;50.567;2.622;22
+Saint-Hilaire-lez-Cambrai;50.184;3.413;17
+Saint-Hilaire-sur-Helpe;50.132;3.903;8
+Saint-Hilaire-Cottes;50.571;2.413;8
+#FR;New Aquitaine
+Barbezieux-Saint-Hilaire;45.473;-0.152;52
+Saint-Hilaire-la-Palud;46.264;-0.713;14
+Saint-Hilaire;44.533;0.717;14
+Fargues-Saint-Hilaire;44.824;-0.445;14
+Saint-Hippolyte;45.919;-0.893;12
+Hinx;43.702;-0.927;12
+Saint-Hilaire-de-Villefranche;45.851;-0.530;11
+Saint-Martin-de-Hinx;43.582;-1.271;11
+Hiersac;45.669;0.004;10
+Champagné-Saint-Hilaire;46.319;0.325;9
+Saint-Hilaire-Peyroux;45.214;1.649;8
+Saint-Hilaire-les-Places;45.645;1.159;8
+Saint-Hilaire-Bonneval;45.720;1.374;7
+Hiers;45.850;-1.075;6
+Saint-Hippolyte;45.355;2.011;6
+#FR;Normandy
+Saint-Hilaire-du-Harcouët;48.577;-1.090;48
+Saint-Hilaire-Petitville;49.303;-1.220;14
+Saint-Hilaire-le-Châtel;48.563;0.528;6
+Saint-Hilaire-sur-Erre;48.312;0.739;5
+#FR;Occitanie
+Saint-Hilaire-de-Brethmas;44.081;4.125;40
+Saint-Hippolyte-du-Fort;43.966;3.856;37
+Saint-Hippolyte;42.785;2.967;20
+Saint-Hilaire;43.422;1.278;8
+Saint-Hilaire;43.094;2.309;8
+#FR;Pays de la Loire
+Saint-Hilaire-de-Riez;46.721;-1.946;94
+Saint-Hilaire de Talmont;46.470;-1.603;57
+Saint-Hilaire-de-Loulay;47.002;-1.331;38
+Saint-Hilaire-des-Loges;46.471;-0.664;18
+Saint-Hilaire-de-Chaléons;47.103;-1.866;18
+Saint-Hilaire-de-Clisson;47.062;-1.309;18
+Saint-Hilaire-le-Vouhis;46.688;-1.131;9
+Saint-Hilaire-du-Maine;48.226;-0.930;7
+Saint-Hilaire-de-Voust;46.591;-0.649;7
+#FR;Île-de-France
+Saint-Hilarion;48.620;1.734;8
+#GB;England
+Stamford Hill;51.569;-0.073;680
+Notting Hill;51.511;-0.206;210
+Forest Hill;51.446;-0.042;149
+Gipsy Hill;51.427;-0.092;137
+Cheetham Hill;53.499;-2.238;128
+Brixton Hill;51.452;-0.123;125
+Hillingdon;51.533;-0.453;124
+Mossley Hill;53.377;-2.913;120
+Northwood Hills;51.599;-0.410;118
+Buckhurst Hill;51.624;0.033;118
+Cross Hills;53.906;-1.985;117
+Maida Hill;51.527;-0.190;117
+Highams Park;51.608;-0.006;114
+Highgate;51.566;-0.159;110
+Biggin Hill;51.313;0.034;108
+Harrow on the Hill;51.571;-0.334;106
+Highworth;51.631;-1.711;79
+Grange Hill;51.612;0.086;76
+Histon;52.252;0.106;76
+High Barnet;51.656;-0.208;71
+Higham Ferrers;52.306;-0.593;62
+Hindhead;51.114;-0.734;62
+Bayston Hill;52.675;-2.762;51
+Highbridge;51.217;-2.983;46
+Bar Hill;52.249;0.029;40
+Hinchley Wood;51.375;-0.338;37
+Hinton;51.490;-2.385;35
+Hinton;52.168;-1.218;35
+Highley;52.449;-2.383;31
+Ditton Hill;51.379;-0.313;30
+Kings Hill;51.274;0.402;26
+Highcoems;51.339;-1.376;25
+Lark Hill;51.200;-1.817;24
+Hingham;52.580;0.984;22
+High Etherley;54.654;-1.744;21
+Hightown;53.525;-3.062;21
+Hibaldstow;53.511;-0.521;20
+High Bentham;54.118;-2.512;17
+High Halstow;51.448;0.556;17
+Horndon on the Hill;51.524;0.405;16
+Houghton on the Hill;52.627;-0.995;15
+Hameldon Hill;53.756;-2.292;15
+Sherburn Hill;54.773;-1.480;12
+High Ongar;51.710;0.262;12
+High Halden;51.103;0.714;12
+High Legh;53.351;-2.454;11
+Gedney Hill;52.684;-0.020;11
+Hilton;52.279;-0.112;11
+Easton on the Hill;52.627;-0.506;10
+Callow Hill;52.359;-2.373;10
+Knowl Hill;51.507;-0.818;9
+Napton on the Hill;52.249;-1.318;9
+Turners Hill;51.103;-0.085;9
+Hilgay;52.560;0.390;9
+Hinstock;52.837;-2.458;9
+Higham on the Hill;52.556;-1.436;8
+High Bickington;50.967;-3.994;8
+Hitcham;52.124;0.894;8
+Raymond's Hill;50.762;-2.968;8
+High Easter;51.808;0.349;8
+Ashton under Hill;52.041;-2.005;8
+Ley Hill;51.708;-0.569;7
+Gringley on the Hill;53.408;-0.893;7
+High Ercall;52.754;-2.602;7
+Breedon on the Hill;52.802;-1.403;7
+Broad Hinton;51.489;-1.848;6
+Hinderwell;54.538;-0.774;6
+Crow Hill;51.940;-2.523;6
+Hindolveston;52.823;1.020;6
+Hildenborough;51.229;0.244;6
+Boars Hill;51.716;-1.293;6
+Hindon;51.092;-2.126;6
+Dunham on the Hill;53.250;-2.793;5
+South Hill;50.533;-4.350;0
+North Hill;50.550;-4.433;0
+Hinton Charterhouse;51.324;-2.328;0
+Hill;51.651;-2.516;0
+High Coniscliffe;54.533;-1.650;0
+#GB;Northern Ireland
+Hillsborough;54.463;-6.077;39
+#GB;Scotland
+High Valleyfield;56.064;-3.599;23
+Hillside;56.745;-2.474;12
+Hillhead;55.447;-4.494;6
+High Bonnybridge;55.993;-3.876;6
+#GB;Wales
+Hirwaun;51.739;-3.510;72
+Hill Mountain;51.737;-4.931;7
+#GD;Carriacou and Petite Martinique
+Hillsborough;12.483;-61.456;10
+#GH;Volta
+Hikpo / Xikpo;6.049;0.730;50
+#HK;Eastern District
+Hing Wah Estate (I & II);22.263;114.235;143
+Hing Tung Estate;22.282;114.219;61
+Hing Man Estate;22.267;114.233;60
+Braemar Hill Mansions;22.285;114.201;30
+#HK;Sham Shui Po District
+Manhattan Hill;22.335;114.142;31
+#HK;Southern District
+Shouson Hill;22.248;114.180;17
+#HN;Atlántida Department
+Hicaque;15.717;-87.367;9
+#HU;Baranya
+Hidas;46.257;18.495;23
+Himesháza;46.088;18.570;10
+#HU;Borsod-Abaúj-Zemplén
+Hidasnémeti;48.503;21.228;10
+#ID;Banten
+Barengkok Hilir;-6.766;105.923;0
+Tugu Hilir;-6.809;105.629;0
+Langkapcaang Hilir;-6.548;105.924;0
+Kadusirung Hilir;-6.430;105.935;0
+#ID;Central Java
+Windusakti Hilir;-7.155;108.723;0
+#ID;East Nusa Tenggara
+Hinga;-8.309;123.229;0
+Hila;-8.563;122.613;0
+Higetegera;-8.646;122.274;0
+Jembayan Hitam;-8.221;124.543;0
+#ID;Maluku
+Hila;-3.587;128.088;0
+#ID;Riau
+Bagan Hilir;2.180;100.811;0
+#ID;South Kalimantan
+Kotabaru Hilir;-3.243;116.225;0
+#ID;West Java
+VILLA PERMATA HIJAU;-6.042;106.085;10
+Sodong Hilir;-7.489;108.051;0
+Cigadog Hilir;-7.214;108.002;0
+Astana Hilir;-7.210;107.889;0
+Cikole Hilir;-7.168;107.979;0
+Cigantang Hilir;-7.361;108.190;0
+Urug Hilir;-7.236;108.364;0
+Cimanggu Hilir;-7.004;108.259;0
+#ID;West Nusa Tenggara
+Hidirasa;-8.325;118.922;0
+#IL;Central District
+Bet H̱ilqiyya;31.793;34.810;14
+H̱ibbat Tsiyon;32.397;34.913;7
+#IL;Northern District
+Kaukab Abū el Hījā;32.832;35.248;40
+H̱ispin;32.845;35.793;21
+Kfar H̱ittim;32.800;35.503;12
+Bet Hillel;33.209;35.607;8
+#IN;Andhra Pradesh
+Hiramandalam;18.671;83.951;66
+#IN;Assam
+Hindustan Paper Corporation Ltd. Township;24.861;92.601;27
+#IN;Chhattisgarh
+Hirmi;21.539;81.940;51
+#IN;Jammu and Kashmir
+Hirānagar;32.455;75.272;94
+#IN;Karnataka
+Hindalgi;15.875;74.472;137
+#IN;Madhya Pradesh
+Hirdepur;23.827;79.424;81
+Hirāpur;21.842;80.240;63
+#IN;Maharashtra
+Hinjawadi;18.593;73.730;115
+Hīrāpur Hamesha;21.555;79.786;61
+#IN;Manipur
+Hill Town;24.340;93.691;23
+#IN;Punjab
+Bhandal Himmat;31.123;75.578;9
+#IN;Tamil Nadu
+Highways;9.647;77.360;49
+#IQ;Duhok
+Hilora;36.999;43.847;8
+#IQ;Erbil
+Hīrān;36.276;44.494;0
+Nāḩiyat Hīrān;36.279;44.488;0
+#IR;Alborz Province
+Hīv;36.032;50.647;87
+#IR;Ardabil Province
+Ḩīq;38.383;47.581;12
+#IR;Sistan and Baluchestan
+Hīchān;26.351;60.075;29
+Hīdūj;27.000;62.118;17
+Hīdūch-e Pā’īn;27.009;62.124;9
+#IR;Zanjan
+Hīdaj;36.256;49.133;138
+#JM;Saint Andrew Parish
+Tower Hill;18.013;-76.651;122
+Stony Hill;18.077;-76.790;86
+#JM;Saint Catherine Parish
+Point Hill;18.090;-77.108;53
+#JM;Saint Mary Parish
+Lucky Hill;18.310;-77.015;8
+#JM;Westmoreland
+Grange Hill;18.311;-78.184;104
+#JO;Amman
+Ḩisbān;31.798;35.810;0
+#JO;Irbid
+Al Ḩişn;32.485;35.884;0
+#JP;Aomori
+Hiranai;40.920;140.956;108
+#JP;Chiba
+Higashiemi;35.064;140.062;68
+#JP;Fukushima
+Higashidate;36.867;140.433;54
+Hinoemata;37.022;139.387;6
+#JP;Gunma
+Hirobaba;36.423;138.970;142
+Higashiagatsuma;36.573;138.826;133
+#JP;Hokkaido
+Higashimorichō;42.110;140.599;143
+Higashikagura;43.697;142.451;101
+Higashikawa;43.699;142.510;83
+Hiroo;42.282;143.298;72
+#JP;Kagoshima
+Hioki;31.583;130.350;0
+#JP;Kanagawa
+Higashikanagawa;35.479;139.637;34
+#JP;Kochi
+Hidaka;33.535;133.373;48
+Hiromi;32.833;132.717;44
+#JP;Mie
+Hisai-motomachi;34.667;136.467;416
+#JP;Miyazaki
+Hinokage;32.650;131.400;37
+#JP;Nagano
+Hirao;36.747;138.419;114
+#JP;Nara
+Higashiando;34.609;135.757;72
+#JP;Oita
+Hikiji;33.229;131.180;85
+#JP;Okinawa
+Higashi;26.583;127.229;7
+#JP;Saitama
+Higashichichibu;36.058;139.195;27
+#JP;Shiga
+Higashiōmi;35.104;136.263;0
+#JP;Tokushima
+Hiwasaura;33.733;134.537;62
+#JP;Tokyo
+Hirai;35.708;139.843;404
+Hikarigaoka;35.757;139.627;261
+Higashigotanda;35.625;139.728;156
+Hikawadai;35.755;139.668;134
+Hibarigaoka;35.745;139.536;90
+Ōyama-higashichō;35.750;139.706;58
+Higashi-nihombashi;35.693;139.786;56
+HIgashifushimi;35.725;139.560;52
+Sekimachi-higashi;35.726;139.584;51
+Hikawa;35.800;139.100;48
+#JP;Tottori
+Hiezu;35.440;133.381;35
+#JP;Wakayama
+Higashinaka;34.019;135.185;68
+#JP;Yamaguchi
+Hirao;33.938;132.072;119
+#KE;Nandi
+Nandi Hills;0.104;35.184;80
+#KN;Saint Peter Basseterre
+Monkey Hill;17.323;-62.729;6
+#KY;
+High Rock Estates;19.299;-81.147;55
+High Rock;19.295;-81.132;55
+Birch Tree Hill;19.385;-81.400;39
+#LA;Khammouane Province
+Muang Hinboun;17.591;104.604;0
+#LK;Southern Province
+Hikkaduwa;6.141;80.101;13
+#MA;Oriental
+Oued el Himer;34.449;-1.901;14
+#MA;Souss-Massa
+Fam El Hisn;29.019;-8.891;69
+#MK;Demir Hisar
+Demir Hisar;41.220;21.204;23
+#MP;Saipan
+Capitol Hill Village;15.208;145.753;10
+#MV;Laamu
+Hithadhoo;1.797;73.388;7
+#MV;Seenu
+Hithadhoo;-0.600;73.083;99
+#MX;Aguascalientes
+Pabellón de Hidalgo;22.177;-102.340;43
+#MX;Campeche
+Miguel Hidalgo y Costilla;17.887;-90.846;9
+#MX;Chiapas
+Ciudad Hidalgo;14.680;-92.151;146
+Frontera Hidalgo;14.778;-92.177;35
+Villa Hidalgo;16.305;-93.155;25
+Hidalgo Joshil;17.227;-92.347;25
+Miguel Hidalgo;16.104;-91.778;24
+Hidalgo;15.163;-92.630;16
+Hidalgo;15.349;-92.742;12
+Miguel Hidalgo;16.351;-92.629;12
+Villa Hidalgo;15.107;-92.375;11
+Miguel Hidalgo;17.906;-93.118;11
+Miguel Hidalgo;16.866;-93.237;10
+Miguel Hidalgo (Zacalapa);17.132;-93.211;10
+Unión Hidalgo (El Chorro);17.361;-92.602;9
+Jol Hic'Batil;17.135;-92.011;8
+Miguel Hidalgo y Costilla;17.268;-93.448;8
+Miguel Hidalgo;15.514;-92.097;8
+Hidalgo;14.884;-92.360;7
+Miguel Hidalgo;16.842;-92.970;7
+Miguel Hidalgo;17.031;-91.712;7
+Miguel Hidalgo Número Dos (Veinte de Noviembre);15.951;-93.810;7
+Corral Hierba;16.347;-92.423;7
+Miguel Hidalgo;16.561;-93.657;7
+Miguel Hidalgo;17.532;-91.820;6
+Miguel Hidalgo;14.937;-92.210;6
+#MX;Chihuahua
+Miguel Hidalgo;28.154;-105.394;28
+#MX;Coahuila
+Hidalgo;25.490;-103.140;41
+Hidalgo;25.817;-103.284;27
+Hidalgo;27.790;-99.877;16
+#MX;Durango
+Colonia Hidalgo;24.158;-104.584;20
+Dolores Hidalgo;24.001;-104.573;7
+Villa Hidalgo;26.251;-104.914;6
+#MX;Guanajuato
+San Ignacio de Hidalgo;20.912;-101.861;22
+Colonia Padre Hidalgo;21.171;-100.936;11
+Miguel Hidalgo (Cueritos);21.700;-101.280;7
+Corralejo de Hidalgo;20.507;-101.630;7
+#MX;Guerrero
+Pueblo Hidalgo;16.952;-98.656;37
+Villa Hidalgo (El Cubo);18.162;-100.315;13
+Llano Grande de los Hilarios;16.760;-98.439;8
+Villa Hidalgo;16.726;-98.397;5
+#MX;Hidalgo
+Pueblo Hidalgo;21.114;-98.678;12
+Piedra Hincada;21.273;-98.557;9
+Corral Blanco (Todos por Hidalgo);21.153;-98.388;5
+Juárez Hidalgo;20.786;-98.829;0
+#MX;Jalisco
+San Martín Hidalgo;20.435;-103.929;81
+Zapotitán de Hidalgo;20.325;-103.479;34
+La Higuera;19.423;-103.409;12
+San Felipe de Híjar;20.901;-104.722;12
+Hierba de Matancillas;21.865;-101.673;8
+Apazulco (Miguel Hidalgo Viejo);19.370;-104.879;8
+#MX;Michoacán
+Coahuayana de Hidalgo;18.704;-103.663;73
+Paso de Hidalgo (Paso de Álamos);20.273;-102.545;33
+La Higuerita (Colonia San Rafael);19.619;-102.484;14
+Colonia Miguel Hidalgo;19.786;-101.101;12
+La Higuerilla (Los Lirios);19.922;-100.276;11
+#MX;Morelos
+Higuerón;18.578;-99.181;46
+San Pablo Hidalgo;18.582;-99.044;5
+#MX;México
+Ecatzingo de Hidalgo;18.955;-98.752;71
+Tepetlaoxtoc de Hidalgo;19.573;-98.819;61
+El Oro de Hidalgo;19.802;-100.131;58
+El Pedregal de Guadalupe Hidalgo;19.253;-99.465;45
+San Miguel Hila;19.594;-99.325;44
+Dolores Hidalgo;19.655;-99.926;34
+El Hielo;19.426;-99.356;30
+La Concepción de Hidalgo;19.450;-99.530;23
+Chiltepec de Hidalgo;18.912;-99.834;12
+El Progreso Hidalgo;18.846;-99.614;10
+Miahuatlán de Hidalgo (Santa Cruz Miahuatlán);19.302;-100.293;10
+Colonia Guadalupe Hidalgo;18.969;-98.815;8
+Loma Hidalgo Colonia Benito Juárez;19.595;-99.643;8
+San Antonio Hidalgo (Ranchería de San Antonio);19.316;-100.102;7
+La Hiedra;19.482;-99.332;5
+Manzana Tercera Loma de Hidalgo;19.590;-99.655;5
+#MX;Nayarit
+Villa Hidalgo;21.741;-105.231;99
+Higuera Blanca;20.797;-105.469;14
+La Higuerita;21.899;-105.543;9
+Las Higueras;21.819;-104.521;5
+#MX;Nuevo León
+Higueras;25.961;-100.017;15
+#MX;Oaxaca
+Unión Hidalgo;16.472;-94.830;137
+Villa Chalcatongo de Hidalgo;17.032;-97.571;24
+San Andrés Hidalgo;18.137;-96.806;20
+Villa Hidalgo Yalálag;17.185;-96.179;18
+Guadalupe Hidalgo;17.149;-96.811;12
+Nicolás Hidalgo;17.783;-98.144;8
+Hidalgo Norte;16.880;-95.052;7
+Hidalgo;16.821;-97.714;6
+Pluma Hidalgo;15.926;-96.419;6
+Dolores Hidalgo;17.486;-95.485;6
+Hidalgo;15.959;-97.253;6
+#MX;Puebla
+San Hipólito;18.941;-97.873;90
+Las Colonias de Hidalgo;20.196;-97.977;32
+Oyameles de Hidalgo;19.697;-97.534;29
+Santa Martha Hidalgo;18.985;-98.324;16
+San Félix Hidalgo;18.899;-98.399;16
+San Felipe Hidalgo;19.468;-98.559;15
+Tepeyehualco de Hidalgo;19.489;-97.493;14
+Tepetitán Reyeshogpan de Hidalgo;20.084;-97.494;13
+San Cristóbal Hidalgo;19.022;-97.810;13
+Miguel Hidalgo;19.758;-97.282;12
+Dolores Hidalgo;18.757;-97.861;11
+Viborillas de Hidalgo;18.492;-98.575;10
+La Noria Hidalgo;18.319;-98.194;9
+Miguel Hidalgo;19.206;-97.519;5
+#MX;Querétaro
+Higuerillas;20.917;-99.767;15
+#MX;Quintana Roo
+Miguel Hidalgo y Costilla;18.833;-88.344;7
+#MX;San Luis Potosí
+Villa Hidalgo;22.450;-100.678;28
+Ampliación la Hincada;22.215;-99.236;18
+Higinio Olivo;21.980;-99.579;12
+La Hincada;22.659;-100.107;8
+Miguel Hidalgo;21.890;-99.903;8
+Ejido la Hincada;22.106;-99.208;7
+#MX;Sinaloa
+Higuera de Zaragoza;25.969;-109.302;96
+El Higueral;24.310;-107.348;19
+Higueras de Abuya;24.260;-107.071;16
+Las Higueras de los Natoches;25.956;-108.977;14
+Higuera de los Vega;25.655;-107.958;13
+Las Higueras;23.053;-105.956;6
+La Higuera;24.591;-107.182;5
+#MX;Sonora
+Benjamín Hill;30.169;-111.114;51
+Villa Hidalgo;30.162;-109.321;14
+Miguel Hidalgo;31.146;-110.645;6
+#MX;Tabasco
+Miguel Hidalgo;18.255;-93.306;54
+Miguel Hidalgo 2da. Sección B (La Natividad);18.079;-93.351;13
+Arena de Hidalgo;17.457;-91.588;13
+San Hipólito;18.119;-93.122;8
+#MX;Tamaulipas
+Hidalgo;26.050;-98.200;48
+Hidalgo;24.248;-99.438;46
+Las Higuerillas;25.262;-97.436;21
+Higinio Tanguma;22.854;-98.254;5
+#MX;Tlaxcala
+San Hipólito Chimalpa;19.320;-98.250;25
+Concepción Hidalgo;19.398;-97.820;24
+Guadalupe Hidalgo;19.226;-98.188;13
+#MX;Veracruz
+El Higo;21.767;-98.452;85
+Hidalgotitlán;17.771;-94.647;40
+Zozocolco de Hidalgo;20.140;-97.576;32
+Congregación Hidalgo;17.938;-94.971;14
+Las Higueras;20.037;-96.622;13
+Hidalgo Amajac;20.905;-97.629;12
+Miguel Hidalgo;20.553;-97.502;11
+Plan de Hidalgo;20.400;-97.441;10
+Cristóbal Hidalgo;19.850;-96.758;9
+San Antonio Hidalgo;19.542;-96.972;9
+Higueral;20.955;-97.499;9
+Loma de Hidalgo;19.747;-97.296;8
+Hato de la Higuera;19.243;-96.670;8
+Santa Cruz Hidalgo;19.967;-96.879;8
+General Hilario C. Salas;18.273;-94.991;8
+Congregación Hidalgo;19.961;-97.252;6
+Hipólito Landeros (Zacatal);17.960;-94.814;6
+#MX;Yucatán
+Suma de Hidalgo;21.086;-89.148;19
+#MX;Zacatecas
+Villa Hidalgo;22.354;-101.713;46
+Hidalgo;23.978;-103.660;24
+Ejido Hidalgo;22.301;-102.039;13
+Colonia Hidalgo (El Tecolote);22.330;-102.036;12
+Colonia Hidalgo;22.507;-102.239;9
+Caballerías (Caballería Villa Hidalgo);22.386;-101.653;7
+#MY;Johor
+Ayer Hitam;1.915;103.181;67
+#MY;Kedah
+Bukit Kayu Hitam;6.517;100.419;50
+#MY;Penang
+Batu Hitam;5.390;100.233;36
+#NC;North Province
+Hienghène;-20.683;164.933;27
+#NG;Gombe State
+Hinna;10.304;11.499;78
+#NI;South Caribbean Coast
+Kukra Hill;12.241;-83.745;0
+#NL;Drenthe
+Hijken;52.895;6.497;6
+#NL;Friesland
+Hindeloopen;52.942;5.401;9
+#NL;Gelderland
+Hierden;52.358;5.678;32
+#NL;Limburg
+Hingen;51.105;5.899;6
+#NL;North Brabant
+Hilvarenbeek;51.486;5.138;79
+#NL;North Holland
+Hippolytushoef;52.907;4.963;51
+Hilversumse Meent;52.271;5.137;41
+#NZ;Auckland
+Hillsborough;-36.918;174.750;133
+Hillcrest;-36.788;174.730;115
+Forrest Hill;-36.764;174.748;108
+Highland Park;-36.898;174.900;40
+Red Hill;-37.058;174.970;26
+#NZ;Canterbury
+Hillsborough;-43.563;172.674;26
+#NZ;Gisborne
+Hicks Bay;-37.600;178.300;14
+#NZ;Manawatu-Wanganui
+Himatangi;-40.391;175.315;5
+#NZ;Northland
+Hikurangi;-35.600;174.300;18
+#NZ;Otago
+Maori Hill;-45.858;170.490;26
+Pine Hill;-45.838;170.520;25
+Shiel Hill;-45.888;170.530;18
+#OM;Southeastern Governorate
+Ḩilf;20.662;58.874;15
+#PA;Panamá Oeste Province
+El Higo;8.450;-80.037;6
+#PA;Veraguas Province
+Hicaco;7.655;-81.203;5
+Los Higos;8.206;-80.860;1
+#PF;
+Hitiaa;-17.600;-149.300;18
+#PH;Bicol Region
+Himaao;13.545;123.300;39
+#PH;Central Visayas
+Hibaiyo;10.273;123.321;52
+Hilantagaan;11.194;123.813;34
+Hilotongan;11.144;123.643;29
+Hinlayagan Ilaud;10.031;124.335;28
+Himensulan;10.597;124.282;23
+#PH;Davao Region
+Hiju, Maco;7.385;125.828;30
+#PH;Eastern Visayas
+Hilongos;10.374;124.750;73
+Hindang;10.434;124.729;41
+Hipadpad;12.286;125.236;38
+Hinundayan;10.352;125.251;27
+Hipasngo;10.662;124.808;23
+Hingatungan;10.584;125.185;20
+Hinunangan;10.394;125.198;0
+#PH;Northern Mindanao
+Hinapalanan;8.640;124.873;27
+#PH;Soccsksargen
+Carpenter Hill;6.444;124.881;53
+#PH;Western Visayas
+Himaya;10.452;122.832;33
+Hipona;11.417;122.882;24
+#PS;West Bank
+Ḩizmā;31.833;35.263;59
+H̱innanit;32.480;35.174;13
+Al Ḩīlah;31.475;35.107;13
+#PY;Caazapá
+General Higinio Morínigo;-25.950;-55.917;14
+#QA;Baladiyat ad Dawhah
+Al Hilāl al Gharbīyah;25.259;51.531;155
+Al Hilāl ash Sharqīyah;25.260;51.546;155
+Al Hitmī;25.285;51.546;84
+Farīq al Hitmī;25.286;51.533;84
+#RO;Arges
+Hințești;44.814;24.845;6
+#RO;Bihor County
+Hidişelu de Sus;46.950;22.050;33
+Hidișel;46.834;22.258;8
+Hidiș;46.778;22.261;5
+#RO;Botoșani County
+Hilişeu-Horia;48.033;26.250;37
+Hilișeu-Crișan;48.036;26.237;10
+Hilișeu-Cloșca;48.015;26.335;7
+#RO;Gorj County
+Hirișești;45.176;23.644;6
+#RO;Iași County
+Hilița;47.007;27.825;8
+#RO;Maramureş
+Hideaga;47.591;23.421;5
+#RO;Mehedinți County
+Hinova;44.541;22.777;28
+#RO;Sălaj County
+Hida;47.067;23.283;31
+#RO;Timiș County
+Hitiaș;45.711;21.599;9
+#SA;Jazan Region
+Ḩijin;17.405;42.986;0
+#SE;Jönköping
+Hillerstorp;57.313;13.884;17
+#SE;Skåne
+Hittarp;56.100;12.633;45
+Hittarp;56.283;14.117;38
+#SE;Västra Götaland
+Hindås;57.703;12.447;29
+Hillared;57.633;13.150;6
+#SG;
+Hillcrest Park;1.335;103.809;95
+Lucky Hills;1.326;103.953;72
+Sembawang Hills Estate;1.373;103.830;68
+Faber Hills;1.321;103.760;54
+Leonie Hill;1.298;103.832;38
+Institution Hill;1.300;103.833;38
+One Tree Hill;1.302;103.827;23
+#SK;Banská Bystrica Region
+Hiadeľ;48.811;19.316;5
+#SY;Homs
+Ḩisyā’;34.412;36.759;0
+#SY;Idlib
+Ḩīsh;35.548;36.644;0
+#SY;Latakia
+Al Hinādī;35.513;35.874;0
+#SY;Tartus
+Ḩimmīn;34.900;36.040;0
+#TC;
+Blue Hills Settlements;21.807;-72.277;12
+#TO;Niuas
+Hihifo;-15.954;-173.796;3
+#TR;Adana
+Hıdırlı;36.932;35.318;47
+Himmetli;37.867;36.064;10
+#TR;Aksaray
+Hırkatolu;38.406;33.931;12
+#TR;Antalya
+Aşağı Hisar;36.782;31.448;88
+Hızırkâhya;36.350;30.250;7
+Hisarçandır;36.755;30.446;7
+#TR;Aydın
+Hıdırbeyli;37.892;27.588;17
+Hisarcık;38.039;28.371;5
+#TR;Bartın
+Hıdırlar;41.467;32.317;7
+#TR;Batman
+Hisar;37.601;41.228;22
+#TR;Bilecik
+Hisarcık;40.464;29.921;6
+#TR;Bolu
+Himmetoğlu;40.236;30.783;5
+#TR;Elazığ
+Hıdırbaba;38.767;38.977;0
+#TR;Gaziantep
+Hisarköy;37.150;36.904;10
+#TR;Kayseri
+Himmetdede;38.910;35.096;0
+#TR;Kütahya
+Hisarcık;39.251;29.231;0
+#TR;Mardin
+Hisaraltı;37.400;40.188;8
+#TR;Zonguldak Province
+Himmetoğlu;41.386;31.915;7
+#TR;Şırnak
+Hilal;37.473;42.789;26
+#UA;Chernihiv Oblast
+Hirsk;52.024;31.854;6
+#UA;Dnipropetrovsk
+Pivdennyi Hirnycho-Zbahachuvalnyi Kombinat;47.840;33.343;68
+#UA;Donetsk
+Hirnytskyi;48.021;37.969;1072
+Hirnyk;48.057;37.372;104
+Hirne;48.060;38.199;14
+Hirnytske;48.006;38.831;13
+#UA;Luhansk
+Hirske;48.740;38.496;93
+Hirnyk;48.070;39.194;9
+#UA;Lviv
+Hirnyk;50.331;24.195;28
+#UA;Poltava
+Hiltsi;50.329;32.949;9
+#UA;Volyn
+Hirka Polonka;50.683;25.267;30
+Hirky;51.894;25.282;8
+#UA;Zaporizhzhia
+Hirsivka;46.640;35.395;13
+Hiunivka;47.217;34.546;7
+#UG;Western Region
+Hima;0.349;30.162;147
+#US;Alabama
+Brook Highland;33.436;-86.674;67
+Highland Lakes;33.398;-86.651;39
+Carbon Hill;33.892;-87.526;20
+Grove Hill;31.709;-87.777;15
+Camp Hill;32.800;-85.654;10
+Pine Hill;31.980;-87.588;9
+Hissop;32.892;-86.153;7
+Hillsboro;34.639;-87.192;5
+#US;Arizona
+Desert Hills;34.554;-114.372;22
+#US;Arkansas
+Shannon Hills;34.620;-92.395;38
+Highland;36.276;-91.524;11
+Coal Hill;35.437;-93.673;10
+Higginson;35.195;-91.713;7
+Highfill;36.261;-94.358;6
+#US;California
+Woodland Hills;34.168;-118.606;700
+North Hills;34.236;-118.485;569
+West Hills;34.197;-118.644;414
+Beverly Hills;34.074;-118.400;349
+Shadow Hills;34.262;-118.352;130
+Signal Hill;33.804;-118.168;116
+Hillsborough;37.574;-122.379;115
+Communications Hill;37.289;-121.855;113
+View Park-Windsor Hills;33.996;-118.348;111
+Quartz Hill;34.645;-118.218;109
+Portola Hills;33.679;-117.631;91
+Oak Hills;34.383;-117.381;89
+Golden Hills;35.142;-118.490;87
+Los Altos Hills;37.380;-122.137;84
+Rolling Hills Estates;33.788;-118.358;83
+Quail Hill;33.651;-117.776;77
+Piñon Hills;34.433;-117.647;73
+Hidden Valley Lake;38.808;-122.558;56
+Eucalyptus Hills;32.880;-116.947;53
+Hilmar-Irwin;37.405;-120.850;52
+Tara Hills;37.994;-122.316;51
+Emerald Lake Hills;37.465;-122.268;43
+Highlands-Baywood Park;37.523;-122.345;40
+Highgrove;34.016;-117.333;40
+Vine Hill;38.009;-122.096;38
+Mission Hills;34.686;-120.437;36
+Hidden Meadows;33.225;-117.113;35
+Humboldt Hill;40.726;-124.190;34
+San Joaquin Hills;33.612;-117.837;32
+Sedco Hills;33.642;-117.291;32
+Pine Hills;40.733;-124.152;31
+Granite Hills;32.803;-116.905;30
+Lexington Hills;37.165;-121.973;24
+Lost Hills;35.616;-119.694;24
+Aptos Hills-Larkin Valley;36.961;-121.834;24
+Desert View Highlands;34.591;-118.153;24
+Hidden Hills;34.160;-118.652;19
+Rolling Hills;33.757;-118.358;19
+Monument Hills;38.664;-121.876;15
+Indio Hills;33.831;-116.231;10
+Greeley Hill;37.745;-120.130;9
+Hidden Trails;33.139;-117.023;8
+Rolling Hills;36.903;-119.798;7
+Mokelumne Hill;38.300;-120.706;6
+Hickman;37.624;-120.754;6
+#US;Colorado
+Cimarron Hills;38.859;-104.699;162
+Cherry Hills Village;39.642;-104.959;65
+Holly Hills;39.668;-104.918;25
+Indian Hills;39.617;-105.237;13
+Pine Brook Hill;40.050;-105.315;10
+Heritage Hills;39.543;-104.879;7
+#US;Connecticut
+Long Hill;41.354;-72.052;42
+Blue Hills;41.813;-72.698;29
+Higganum;41.497;-72.557;17
+#US;Delaware
+Highland Acres;39.121;-75.522;35
+#US;District of Columbia
+Capitol Hill;38.889;-77.000;151
+Hillcrest;38.862;-76.958;102
+#US;Florida
+Holly Hill;29.244;-81.038;119
+Shady Hills;28.410;-82.543;115
+Lakeland Highlands;27.960;-81.950;111
+Highland City;27.965;-81.878;108
+Beverly Hills;28.917;-82.458;84
+Pasadena Hills;28.280;-82.224;76
+Citrus Hills;28.888;-82.433;75
+Pompano Beach Highlands;26.283;-80.107;72
+Inverness Highlands South;28.801;-82.337;65
+High Springs;29.827;-82.597;58
+South Highpoint;27.912;-82.713;52
+Bay Hill;28.468;-81.516;49
+Highland Beach;26.400;-80.066;37
+High Point;28.547;-82.525;37
+Hilliard;30.691;-81.917;32
+Inverness Highlands North;28.864;-82.377;24
+Williston Highlands;29.341;-82.541;23
+Hillsboro Beach;26.294;-80.079;20
+Hill 'n Dale;28.520;-82.299;19
+Oak Hill;28.864;-80.855;18
+Estates of Fort Lauderdale (historical);26.052;-80.179;18
+Center Hill;28.650;-81.993;12
+Hiland Park;30.201;-85.627;11
+Howey-in-the-Hills;28.717;-81.773;11
+Lake Mack-Forest Hills;29.001;-81.424;10
+Laurel Hill;30.966;-86.460;6
+#US;Georgia
+Druid Hills;33.780;-84.336;146
+Richmond Hill;31.938;-81.303;119
+Hiram;33.876;-84.762;38
+Chattahoochee Hills;33.551;-84.760;27
+Hiawassee;34.949;-83.757;9
+Tunnel Hill;34.841;-85.043;9
+North High Shoals;33.820;-83.506;7
+#US;Hawaii
+Hickam Field;21.340;-157.960;69
+Keolu Hills;21.376;-157.725;61
+Dowsett Highlands;21.337;-157.834;54
+Kalaheo Hillside;21.416;-157.753;33
+#US;Idaho
+Hidden Spring;43.722;-116.251;23
+#US;Illinois
+Hickory Hills;41.726;-87.825;141
+Village of Campton Hills;41.937;-88.397;135
+Highland;38.739;-89.671;98
+Clarendon Hills;41.798;-87.955;87
+Hillside;41.878;-87.903;82
+Boulder Hill;41.713;-88.336;81
+Orland Hills;41.585;-87.843;72
+Hillsboro;39.161;-89.495;57
+Highwood;42.200;-87.809;54
+Barrington Hills;42.145;-88.156;43
+Germantown Hills;40.766;-89.468;35
+Pistakee Highlands;42.409;-88.206;35
+Fox Lake Hills;42.408;-88.132;26
+Oakwood Hills;42.246;-88.243;21
+Hinckley;41.769;-88.641;21
+Bunker Hill;39.043;-89.952;17
+Hillcrest;41.951;-89.065;13
+Pleasant Hill;40.613;-88.747;10
+Pleasant Hill;39.443;-90.872;9
+Holiday Hills;42.290;-88.225;6
+Tower Hill;39.388;-88.961;6
+Hillsdale;41.614;-90.173;5
+#US;Indiana
+Hidden Valley;39.162;-84.843;54
+Highland;38.048;-87.562;45
+Melody Hill;38.026;-87.516;36
+Meridian Hills;39.890;-86.157;17
+Bunker Hill;40.660;-86.103;9
+Clarks Hill;40.247;-86.725;7
+Painted Hills;39.396;-86.346;7
+Moores Hill;39.113;-85.088;6
+Hillsboro;40.109;-87.186;5
+#US;Iowa
+Pleasant Hill;41.584;-93.520;93
+Hiawatha;42.036;-91.682;72
+Hinton;42.628;-96.292;9
+Hills;41.554;-91.535;8
+#US;Kansas
+Spring Hill;38.743;-94.826;60
+Rose Hill;37.558;-97.135;40
+Mission Hills;39.018;-94.617;36
+Hiawatha;39.852;-95.536;31
+Hillsboro;38.352;-97.204;29
+Hill City;39.365;-99.842;15
+Highland;39.860;-95.270;10
+Highland;39.214;-94.831;10
+Maple Hill;39.085;-96.028;6
+#US;Kentucky
+Hillview;38.070;-85.686;81
+Villa Hills;39.063;-84.593;75
+Highland Heights;39.033;-84.452;72
+Douglass Hills;38.238;-85.553;57
+Crestview Hills;39.027;-84.585;33
+Park Hills;39.071;-84.532;30
+Indian Hills;38.273;-85.663;30
+Windy Hills;38.274;-85.634;24
+Hickman;36.571;-89.186;22
+Orchard Grass Hills;38.324;-85.521;17
+Olive Hill;38.300;-83.174;16
+Worthington Hills;38.309;-85.527;15
+Indian Hills Cherokee Section;38.280;-85.650;10
+Rolling Hills;38.283;-85.574;10
+Hindman;37.336;-82.980;7
+Science Hill;37.177;-84.636;7
+Woodland Hills;38.240;-85.524;7
+Murray Hill;38.290;-85.588;6
+#US;Louisiana
+Oak Hills Place;30.360;-91.088;82
+Forest Hill;31.042;-92.531;8
+Pleasant Hill;31.820;-93.514;7
+#US;Maine
+Hiram;43.879;-70.803;15
+Mars Hill;46.516;-67.866;10
+Blue Hill;44.414;-68.587;9
+#US;Maryland
+Coral Hills;38.870;-76.921;99
+Hamilton Hills;39.363;-76.565;96
+Temple Hills;38.814;-76.946;79
+Cherry Hill;39.255;-76.634;76
+Baltimore Highlands;39.233;-76.637;70
+Hillandale;39.026;-76.974;60
+Silver Hill;38.842;-76.946;60
+Fountainhead-Orchard Hills;39.686;-77.719;57
+Reservoir Hill;39.314;-76.633;53
+Bolton Hill;39.308;-76.626;50
+Clover Hill;39.456;-77.429;35
+Pleasant Hills;39.480;-76.394;34
+Baltimore Highlands;39.293;-76.566;31
+Highlandtown;39.286;-76.569;29
+Hillsmere Shores;38.940;-76.495;29
+Federal Hill;39.278;-76.612;27
+Washington Hill;39.292;-76.595;24
+Hillen;39.342;-76.590;21
+Snow Hill;38.177;-75.393;21
+Butcher's Hill;39.290;-76.588;20
+West Hills;39.297;-76.707;19
+Landover Hills;38.943;-76.892;18
+Brewers Hill;39.284;-76.565;15
+Shipley Hill;39.286;-76.657;14
+North Roland Park/Poplar Hill;39.367;-76.640;14
+Ten Hills;39.284;-76.701;13
+Carroll-South Hilton;39.286;-76.667;12
+Seton Hill;39.297;-76.624;11
+Highfield-Cascade;39.716;-77.483;11
+Highland;39.179;-76.957;10
+Church Hill;39.141;-75.986;7
+Beverly Hills;39.339;-76.570;6
+#US;Massachusetts
+Winter Hill;42.396;-71.099;126
+Newton Highlands;42.321;-71.200;100
+Beacon Hill;42.359;-71.068;93
+Clarendon Hills;42.275;-71.124;90
+Spring Hill;42.386;-71.109;79
+Ten Hills;42.397;-71.087;71
+Oak Hill Park;42.295;-71.186;70
+Back of the Hill;42.329;-71.111;63
+Hingham;42.242;-70.890;56
+Savin Hill;42.313;-71.058;53
+Highland;42.285;-71.157;50
+Marshfield Hills;42.146;-70.740;24
+Hinsdale;42.439;-73.125;19
+#US;Michigan
+Rochester Hills;42.658;-83.150;734
+Highland Park;42.406;-83.097;109
+Beverly Hills;42.524;-83.223;103
+Hillsdale;41.920;-84.631;82
+Bloomfield Hills;42.584;-83.245;40
+Shorewood-Tower Hills-Harbert;41.882;-86.614;13
+Hillman;45.059;-83.901;7
+Oak Hill;44.224;-86.304;6
+#US;Minnesota
+Arden Hills;45.050;-93.157;100
+Hinckley;46.011;-92.944;18
+Hilltop;45.053;-93.247;7
+Hills;43.528;-96.359;7
+Hill City;46.993;-93.599;6
+#US;Mississippi
+Gulf Hills;30.430;-88.842;71
+Hickory Hills;30.457;-88.639;31
+Hide-A-Way Lake;30.565;-89.640;19
+Duck Hill;33.633;-89.711;12
+Hillsboro;32.459;-89.511;11
+Hickory Flat;34.616;-89.188;6
+Hickory;32.318;-89.026;5
+#US;Missouri
+Park Hills;37.854;-90.518;87
+Sunset Hills;38.539;-90.407;85
+Pleasant Hill;38.788;-94.269;83
+Breckenridge Hills;38.715;-90.367;47
+Higginsville;39.073;-93.717;47
+Rock Hill;38.608;-90.378;46
+High Ridge;38.459;-90.537;43
+Hillsboro;38.232;-90.563;31
+Hanley Hills;38.686;-90.324;21
+Cedar Hill;38.353;-90.641;17
+Hillsdale;38.683;-90.284;15
+Marble Hill;37.306;-89.970;15
+Rich Hill;38.096;-94.361;13
+Country Club Hills;38.721;-90.275;13
+Velda Village Hills;38.691;-90.287;11
+Highlandville;36.933;-93.280;10
+Pasadena Hills;38.708;-90.293;9
+Fremont Hills;37.065;-93.249;9
+Flordell Hills;38.718;-90.266;8
+Sycamore Hills;38.701;-90.350;7
+Beverly Hills;38.700;-90.292;6
+Higbee;39.305;-92.513;6
+Flint Hill;38.855;-90.861;5
+#US;Montana
+South Hills;46.557;-111.998;5
+#US;Nebraska
+Hillsborough;41.300;-96.129;73
+Hickman;40.620;-96.629;21
+Blue Hill;40.333;-98.449;9
+#US;Nevada
+Indian Hills;39.086;-119.784;56
+#US;New Hampshire
+Hillsborough;43.114;-71.899;20
+Hinsdale;42.786;-72.486;15
+Hill;43.524;-71.701;11
+Sugar Hill;44.215;-71.800;6
+#US;New Jersey
+Highland Park;40.496;-74.424;143
+Cherry Hill Mall;39.936;-75.009;142
+Short Hills;40.748;-74.325;132
+Hillsdale;41.003;-74.040;106
+Pine Hill;39.784;-74.992;105
+Lake Hiawatha;40.883;-74.382;94
+Hightstown;40.270;-74.523;55
+Highland Lake;41.177;-74.457;49
+Highlands;40.404;-73.992;49
+Atlantic Highlands;40.408;-74.034;43
+Mullica Hill;39.739;-75.224;40
+Society Hill;40.534;-74.458;38
+Shark River Hills;40.194;-74.049;37
+High Bridge;40.667;-74.896;36
+Far Hills;40.684;-74.636;9
+Borough of Far Hills;40.690;-74.622;9
+Hi-Nella;39.836;-75.024;9
+Rocky Hill;40.400;-74.634;7
+#US;New Mexico
+Paradise Hills;35.201;-106.701;43
+Indian Hills;34.983;-106.140;9
+Cedar Hill;36.937;-107.890;8
+High Rolls;32.951;-105.836;8
+Highland Meadows;34.941;-107.167;6
+#US;New York
+Richmond Hill;40.700;-73.831;990
+Forest Hills;40.716;-73.850;677
+Cypress Hills;40.677;-73.891;549
+Kew Gardens Hills;40.730;-73.823;375
+Hillside;40.708;-73.787;248
+Emerson Hill;40.609;-74.096;154
+Dongan Hills;40.588;-74.096;95
+Hillcrest;41.128;-74.041;76
+East Hills;40.794;-73.627;72
+South Hill;42.406;-76.485;67
+Wesley Hills;41.159;-74.070;59
+Hilton;43.288;-77.793;59
+Highland;41.721;-73.960;56
+West Hills;40.816;-73.432;56
+Harris Hill;42.965;-78.678;55
+North Hills;40.781;-73.677;54
+Grymes Hill;40.619;-74.093;50
+Flower Hill;40.807;-73.681;48
+Heritage Hills;41.340;-73.697;40
+Highland Mills;41.347;-74.126;40
+Highland Falls;41.369;-73.966;38
+Manhasset Hills;40.759;-73.680;36
+Bedford Hills;41.237;-73.695;30
+Shinnecock Hills;40.891;-72.464;22
+Brewster Hill;41.424;-73.604;21
+Rock Hill;41.626;-74.598;17
+Hillside Lake;41.615;-73.798;11
+Tribes Hill;42.955;-74.285;10
+Hillburn;41.124;-74.169;10
+Hillside;41.918;-74.035;9
+High Falls;41.827;-74.126;6
+Harbor Hills;40.791;-73.747;6
+#US;North Carolina
+Pope Air Force Base (historical);35.171;-79.010;77
+Kill Devil Hills;36.031;-75.676;71
+Hillsborough;36.075;-79.100;64
+Mars Hill;35.827;-82.549;23
+Valley Hill;35.298;-82.483;21
+Hildebran;35.714;-81.422;20
+Rose Hill;34.828;-78.023;17
+Snow Hill;35.452;-77.681;16
+Laurel Hill;34.809;-79.548;13
+Pleasant Hill;35.873;-79.482;11
+Hillsdale;36.005;-80.439;10
+Highlands;35.053;-83.199;9
+Pleasant Hill;36.257;-80.883;9
+Hightsville;34.270;-77.932;7
+High Shoals;35.403;-81.202;7
+Pink Hill;35.055;-77.746;5
+Hiddenite;35.904;-81.091;5
+#US;North Dakota
+Hillsboro;47.404;-97.062;16
+#US;Ohio
+Seven Hills;41.395;-81.676;117
+Willoughby Hills;41.598;-81.418;94
+North College Hill;39.218;-84.551;93
+Highland Heights;41.552;-81.478;84
+Hillsboro;39.202;-83.612;66
+Walnut Hills;39.127;-84.484;63
+The Village of Indian Hill;39.179;-84.335;58
+Delhi Hills;39.093;-84.613;53
+Turpin Hills;39.110;-84.380;51
+Ottawa Hills;41.664;-83.643;44
+Fruit Hill;39.076;-84.364;38
+Hicksville;41.293;-84.762;35
+Moreland Hills;41.448;-81.428;33
+West Hill;41.233;-80.519;23
+Walton Hills;41.366;-81.561;22
+Shawnee Hills;39.653;-83.787;22
+Oak Hill;40.414;-82.241;16
+Harbor Hills;39.937;-82.435;15
+Highpoint;39.288;-84.350;15
+Oak Hill;38.894;-82.573;15
+Hiram;41.313;-81.144;13
+Pleasant Hill;40.052;-84.344;12
+Highland Hills;41.448;-81.519;10
+Hide-A-Way Hills;39.655;-82.477;8
+Shawnee Hills;40.158;-83.134;7
+Concorde Hills;39.211;-84.357;7
+Kirtland Hills;41.624;-81.307;6
+Pleasant Hills;39.236;-84.525;6
+Highland Holiday;39.198;-83.469;6
+Hilltop;41.164;-80.737;5
+#US;Oklahoma
+Park Hill;35.861;-94.959;39
+Nichols Hills;35.551;-97.549;39
+Hinton;35.471;-98.356;32
+Central High;34.623;-98.090;12
+#US;Oregon
+Oak Hills;45.541;-122.841;113
+Cedar Hills;45.505;-122.798;83
+Raleigh Hills;45.481;-122.762;59
+Hines;43.564;-119.081;15
+Bunker Hill;43.356;-124.205;14
+Gold Hill;42.432;-123.051;13
+#US;Pennsylvania
+Penn Hills;40.501;-79.839;446
+Jefferson Hills;40.291;-79.932;114
+Spruce Hill;39.953;-75.210;99
+Chestnut Hill;40.077;-75.207;97
+Fairless Hills;40.180;-74.855;85
+Pleasant Hills;40.336;-79.961;83
+Camp Hill;40.240;-76.920;79
+Forest Hills;40.420;-79.850;64
+Sharon Hill;39.907;-75.272;57
+Fountain Hill;40.601;-75.395;46
+Brittany Farms-Highlands;40.269;-75.214;37
+The Hideout;41.427;-75.353;30
+Summit Hill;40.825;-75.871;30
+Pleasant Hill;40.336;-76.442;26
+Wyomissing Hills;40.338;-75.980;26
+Flying Hills;40.277;-75.914;26
+Sand Hill;40.360;-76.432;25
+Red Hill;40.373;-75.481;24
+Highspire;40.211;-76.791;24
+Oak Hills;40.825;-79.913;23
+Lafayette Hill;40.092;-75.253;22
+Orchard Hills;40.586;-79.531;20
+Braddock Hills;40.417;-79.865;19
+Church Hill;40.682;-77.599;16
+Terre Hill;40.157;-76.050;14
+Highland Park;40.621;-77.568;14
+West Hills;40.824;-79.543;13
+Hilldale;41.289;-75.836;12
+Hiller;40.010;-79.901;12
+Chester Hill;40.890;-78.228;9
+Spring Hill;40.376;-78.670;8
+Hickory;40.299;-80.309;7
+Sewickley Hills;40.582;-80.137;7
+Hickory Hills;41.038;-75.820;6
+#US;Rhode Island
+Cumberland Hill;41.975;-71.467;79
+#US;South Carolina
+Red Hill;34.000;-79.258;132
+Red Hill;33.821;-79.019;132
+Holly Hill;33.323;-80.414;12
+Society Hill;34.513;-79.851;5
+#US;South Dakota
+Colonial Pine Hills;44.008;-103.315;25
+Hill City;43.932;-103.575;10
+Highmore;44.521;-99.442;8
+#US;Tennessee
+Church Hill;36.522;-82.713;67
+Green Hill;36.223;-86.549;66
+Forest Hills;36.068;-86.844;50
+Oak Hill;36.088;-86.783;47
+Hickory Withe;35.244;-89.589;30
+Walnut Hill;36.570;-82.257;24
+Rural Hill;36.114;-86.520;20
+Banner Hill;36.126;-82.415;15
+Chapel Hill;35.626;-86.693;15
+Scotts Hill;35.515;-88.245;10
+Pleasant Hill;36.133;-88.167;6
+Pleasant Hill;35.976;-85.194;6
+Berry Hill;36.117;-86.766;5
+Minor Hill;35.055;-87.158;5
+#US;Texas
+Hidalgo;26.100;-98.263;137
+Forest Hill;32.672;-97.269;129
+Highland Park;32.833;-96.792;92
+Hillsboro;32.011;-97.130;83
+Richland Hills;32.816;-97.228;81
+Hitchcock;29.348;-95.016;76
+Highlands;29.819;-95.056;75
+Alton North (historical);26.295;-98.304;55
+Terrell Hills;29.475;-98.451;53
+Castle Hills;29.523;-98.516;44
+Cockrell Hill;32.736;-96.887;43
+Hickory Creek;33.122;-97.043;41
+Bunker Hill Village;29.767;-95.530;40
+West Lake Hills;30.298;-97.802;33
+Hideaway;32.490;-95.457;31
+Hickory Creek;31.379;-95.321;31
+Indian Hills;26.213;-97.916;26
+The Hills;30.348;-97.985;26
+Beverly Hills;31.522;-97.154;20
+Taft Southwest (historical);27.974;-97.403;15
+Liberty Hill;30.665;-97.923;14
+Hico;31.983;-98.034;13
+Hilltop Lakes;31.079;-96.204;11
+Hill Country Village;29.582;-98.491;11
+Blue Berry Hill;28.389;-97.782;9
+Hilshire Village;29.791;-95.489;8
+Hillcrest;29.393;-95.259;7
+Westover Hills;32.745;-97.414;7
+Nocona Hills;33.852;-97.650;7
+Pecan Hill;32.487;-96.786;6
+New Chapel Hill;32.305;-95.173;6
+Carrizo Hill;28.504;-99.829;6
+Pleasant Hill;31.009;-94.798;5
+Lakeshore Gardens-Hidden Acres;28.124;-97.861;5
+#US;Utah
+Sandy Hills;40.581;-111.851;896
+Cedar Hills;40.414;-111.759;103
+Hill Air Force Base;41.111;-111.977;35
+Hildale;37.004;-112.967;29
+Woodland Hills;40.015;-111.649;15
+Hideout;40.638;-111.411;7
+Hinckley;39.325;-112.671;7
+#US;Vermont
+Hinesburg;44.329;-73.111;44
+#US;Virginia
+East Highland Park;37.581;-77.407;148
+Independent Hill;38.636;-77.438;74
+Laurel Hill;38.717;-77.237;69
+Pimmit Hills;38.913;-77.201;61
+South Hill;36.727;-78.129;45
+Hillsville;36.763;-80.735;27
+Claypool Hill;37.063;-81.752;18
+Rose Hill;36.672;-83.367;8
+Round Hill;39.133;-77.769;6
+Round Hill;38.560;-78.158;6
+#US;Washington
+Lea Hill;47.326;-122.182;132
+East Renton Highlands;47.485;-122.112;111
+West Side Highway;46.184;-122.917;55
+West Clarkston-Highland;46.403;-117.064;53
+Clyde Hill;47.632;-122.218;32
+Highland;46.132;-119.114;32
+Fobes Hill;47.949;-122.120;24
+Bell Hill;48.056;-123.085;8
+#US;West Virginia
+Oak Hill;37.972;-81.149;81
+Hinton;37.674;-80.889;25
+North Hills;39.316;-81.513;8
+Hilltop;37.943;-81.151;6
+#US;Wisconsin
+Shorewood Hills;43.078;-89.446;20
+River Hills;43.174;-87.924;16
+Hillsboro;43.652;-90.344;14
+Hilbert;44.140;-88.164;11
+Hingham;43.639;-87.914;9
+Highland;43.047;-90.380;8
+#VC;Saint George Parish
+Sion Hill;13.152;-61.219;14
+#VN;
+Tân Hiệp;15.950;108.500;21
+#VN;An Giang
+Tân Hiệp;10.117;105.286;0
+#VN;Ca Mau
+Ngọc Hiển;8.657;105.060;0
+#VN;Can Tho City
+Phụng Hiệp;9.780;105.734;0
+#VN;Da Nang City
+Hiệp Đức;15.582;108.114;149
+#VN;Dak Lak
+Ea Hiao;13.207;108.316;123
+#VN;Dong Thap
+Tân Hiệp;10.449;106.344;0
+#VN;Thai Nguyen
+Hạ Hiệu;22.433;105.850;27
+#YE;Al Jawf
+Ḩişn Banī Sa‘d;16.273;44.477;0
+#YE;Şa‘dah
+Al Hijrah;17.298;43.387;0
+#ZA;Gauteng
+Hillshaven;-26.364;27.658;31
+Orient Hills;-26.031;27.603;20
+#ZA;KwaZulu-Natal
+Botha’s Hill;-29.718;30.733;26
+Hibberdene;-30.572;30.574;23
+Himeville;-29.747;29.514;20
+Hilton;-29.555;30.301;18
+
+hibeilangpeuletu;Ribeirão Preto;BR
+hiubeulangku;Rio Branco;BR
+hian chiu chhi;Xinzhou;CN
+hing dai;Xingtai;CN
+hinh gjai;Xingtai;CN
+hinh ai;Xingtai;CN
+hingan;Ankang;CN
+hieu cam;Xiaogan;CN
+hiyamin;Xiamen;CN
+hinghwa;Putian;CN
+hie ciu;Huizhou;CN
+hing i hsien;Xingyi;CN
+hing yi;Xingyi;CN
+hingi;Xingyi;CN
+hingyin;Xingyi;CN
+hiroshu;Guangzhou;CN
+hingshanchen;Hegang;CN
+hinshanchen;Hegang;CN
+hieronymusstadt;Neue Neustadt;DE
+hippo;Annaba;DZ
+hilwan;Ḩalwān;EG
+hispalis;Sevilla;ES
+hihono;Gijón;ES
+hihon;Gijón;ES
+hiong geng;Hong Kong;HK
+hierosolyma;Jerusalem;IL
+hierousalem;Jerusalem;IL
+hierusalem;Jerusalem;IL
+hiruharama;Jerusalem;IL
+hifa;Haifa;IL
+hissar;Hisar;IN
+hila;Al Hillah;IQ
+hilla;Al Hillah;IQ
+hille;Al Hillah;IQ
+hirra;Al Hillah;IQ
+hiska;Al Diwaniyah;IQ
+hirkanio;Gorgān;IR
+hirosima;Hiroshima;JP
+hirosimo;Hiroshima;JP
+hiroszima;Hiroshima;JP
+hiroxima;Hiroshima;JP
+hi ro chi ma;Hiroshima;JP
+hilosima si;Hiroshima;JP
+hiracuka;Hiratsuka;JP
+hiratuka;Hiratsuka;JP
+hi ra suk a;Hiratsuka;JP
+hilasseuka si;Hiratsuka;JP
+hilakata si;Hirakata;JP
+hime;Himeji;JP
+hi mea ci;Himeji;JP
+higashi osaka;Higashiosaka;JP
+higasiosaka;Higashiosaka;JP
+hienhing;Hamhŭng;KP
+hie ling dong;Wellington;NZ
+hiderabad;Hyderabad;PK
+himki;Khimki;RU
+himuki;Khimki;RU
+hims;Homs;SY
+himasa;Homs;SY
+hisnumansur;Adıyaman;TR
+hindi;Mariupol;UA
+hiu su tun;Houston;US
+hiustonas;Houston;US
+hi ustana;Houston;US
+hiws tan;Houston;US
+hiyustan;Houston;US
+hi u;Huế;VN
+hi fxng;Haiphong;VN

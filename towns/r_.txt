@@ -1,0 +1,5 @@
+
+
+r binsk;Rybinsk;RU
+r riyad;Riyadh;SA
+r ha;Şanlıurfa;TR

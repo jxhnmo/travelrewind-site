@@ -1,0 +1,1683 @@
+#AF;Helmand
+‘Alāqahdārī Dīshū;30.432;63.298;92
+#AL;Fier County
+Divjakë;40.997;19.529;67
+#AL;Korçë County
+Dishnicë;40.651;20.814;0
+#AM;Ararat
+Dimitrov;40.008;44.492;12
+Ditak;40.045;44.519;5
+#AO;Cabinda
+Dinge;-5.000;12.333;0
+#AO;Cuando Province
+Dirico;-17.984;20.778;0
+#AO;Huíla
+Dinde;-14.270;13.693;0
+#AO;Moxico
+Lago Dilolo;-11.504;22.015;0
+#AO;Uíge
+Dimuca;-7.887;15.507;0
+#AR;Buenos Aires
+Santa Catalina - Dique Lujan;-34.384;-58.707;16
+#AR;Cordoba
+Villa del Dique;-32.176;-64.457;28
+#AR;Rio Negro
+Dina Huapi;-41.073;-71.165;55
+#AT;Carinthia
+Diex;46.744;14.617;4
+#AT;Lower Austria
+Dietmanns;48.748;14.945;7
+Alt-Dietmanns;48.792;15.384;6
+#AT;Salzburg
+Dienten am Hochkönig;47.383;13.004;7
+#AT;Styria
+Dietersdorf;47.208;14.663;24
+Diemlach;47.434;15.279;21
+Dienersdorf;47.240;15.901;8
+Dietenberg;46.997;15.221;8
+Dietersdorf bei Fürstenfeld;47.022;16.099;5
+Dietersdorf am Gnasbach;46.809;15.812;4
+#AT;Upper Austria
+Sankt Dionysen;48.224;14.255;32
+Dietach;48.090;14.416;15
+Dietachdorf;48.084;14.429;14
+Diesseits;48.292;13.435;14
+Dickerldorf;48.177;14.057;11
+#AU;Australian Capital Territory
+Dickson;-35.251;149.139;26
+#AU;New South Wales
+Sydney Central Business District;-33.865;151.208;257
+Diamond Beach;-32.044;152.535;9
+#AU;Queensland
+Brisbane central business district;-27.471;153.027;95
+Dicky Beach;-26.784;153.138;21
+Diddillibah;-26.642;153.050;15
+Dimbulah;-17.148;145.110;10
+Dinmore;-27.600;152.833;9
+Dirranbandi;-28.585;148.226;6
+#AU;South Australia
+Direk;-34.722;138.601;7
+#AU;Tasmania
+Dilston;-41.330;147.065;5
+#AU;Victoria
+Diamond Creek;-37.667;145.150;125
+Dingley Village;-37.983;145.134;105
+Diggers Rest;-37.626;144.719;28
+Dimboola;-36.456;142.033;17
+Dinner Plain;-37.024;147.241;11
+#AU;Western Australia
+Dianella;-31.888;115.872;242
+#AZ;Abşeron
+Digah;40.493;49.875;98
+#AZ;Nakhchivan
+Sumbatan-diza;38.948;45.826;10
+#BA;Federation of B&H
+Divičani;44.367;17.327;73
+#BD;Dhaka Division
+Diakhāli;23.945;90.324;28
+#BD;Khulna Division
+Dihi Kanejpur;23.216;89.199;11
+#BE;Flanders
+Dilsen;51.037;5.721;61
+Diegem;50.897;4.434;50
+Dikkelvenne;50.919;3.695;23
+Dikkebus;50.821;2.829;15
+Korbeek-Dijle;50.838;4.638;8
+#BE;Wallonia
+Dison;50.610;5.853;136
+Dinant;50.258;4.912;129
+Dion-le-Mont;50.697;4.667;33
+Dion-le-Val;50.716;4.662;6
+#BG;Vidin
+Dimovo;43.742;22.727;15
+#BR;Espírito Santo
+Divino de São Lourenço;-20.620;-41.683;51
+#BR;Goiás
+Diorama;-16.234;-51.256;21
+Divinópolis de Goiás;-13.290;-46.397;0
+#BR;Maranhão
+Gonçalves Dias;-5.153;-44.300;0
+#BR;Minas Gerais
+Divisópolis;-15.726;-41.000;102
+Antônio Dias;-19.653;-42.872;91
+Dionísio;-19.841;-42.778;68
+Divinolândia de Minas;-18.802;-42.615;65
+Divisa Alegre;-15.722;-41.344;63
+Salto da Divisa;-16.003;-39.947;61
+Divisa Nova;-21.511;-46.196;59
+Divinésia;-20.990;-43.004;42
+Divino das Laranjeiras;-18.778;-41.480;42
+Diogo de Vasconcelos;-20.488;-43.198;35
+São José do Divino;-18.479;-41.389;35
+#BR;Paraná
+Diamante do Norte;-22.656;-52.860;51
+Diamante d’Oeste;-24.945;-54.104;46
+Diamante do Sul;-25.043;-52.680;32
+#BR;Paraíba
+Diamante;-7.428;-38.264;63
+#BR;Pernambuco
+Fernando de Noronha (Distrito Estadual);-3.840;-32.411;30
+#BR;Piauí
+Dirceu Arcoverde;-9.343;-42.434;71
+Coronel José Dias;-8.826;-42.479;42
+São José do Divino;-3.810;-41.833;0
+#BR;Rio Grande do Norte
+João Dias;-6.274;-37.796;21
+#BR;Rio Grande do Sul
+Dilermano de Aguiar;-29.706;-54.208;28
+#BR;Sergipe
+Divina Pastora;-10.689;-37.148;43
+#BR;São Paulo
+Divinolândia;-21.661;-46.739;112
+Dirce Reis;-20.466;-50.606;16
+#BR;Tocantins
+Divinópolis do Tocantins;-9.800;-49.214;73
+#CA;Alberta
+Discovery Ridge;51.016;-114.213;43
+Didsbury;51.667;-114.135;41
+Black Diamond;50.688;-114.232;37
+Diamond Cove;50.948;-114.024;6
+#CA;New Brunswick
+Downtown Dieppe;46.095;-64.744;67
+Grande-Digue;46.300;-64.565;23
+#CA;Newfoundland and Labrador
+Ecclesiastical District;47.568;-52.712;10
+Dildo;47.567;-53.548;8
+#CA;Nova Scotia
+Quinpool District;44.643;-63.598;72
+Digby;44.622;-65.759;20
+Dingwall;46.900;-60.465;6
+#CA;Ontario
+Centre District;43.451;-80.492;17
+#CA;Quebec
+Disraeli;45.900;-71.349;22
+Notre-Dame-du-Sacré-Coeur-d'Issoudun;46.588;-71.612;9
+Saint-Didace;46.331;-73.280;7
+Saint-Onésime-d'Ixworth;47.327;-69.982;5
+#CA;Saskatchewan
+Central Business District;52.130;-106.662;121
+Dieppe-Westerra;50.457;-104.682;27
+#CG;Niari
+Divenié;-2.677;12.086;57
+#CH;Aargau
+Dietwil;47.147;8.394;10
+#CH;Basel-Landschaft
+Diegten;47.414;7.811;16
+#CH;Bern
+Diemtigen;46.649;7.565;20
+#CH;Grisons
+Disentis;46.703;8.851;22
+#CH;Saint Gallen
+Diepoldsau;47.386;9.656;54
+#CH;Thurgau
+Diessenhofen;47.689;8.750;0
+#CH;Zurich
+Dietlikon / Dietlikon (Dorf);47.418;8.619;61
+Dielsdorf;47.481;8.459;47
+Dietikon / Oberdorf;47.401;8.394;41
+Dietikon / Hofacker;47.397;8.416;28
+Dietikon / Vorstadt;47.408;8.397;26
+Dietikon / Almend;47.405;8.392;21
+Dietikon / Kreuzacker;47.399;8.401;20
+Dietlikon / Eichwiesen;47.419;8.621;14
+Dietikon / Guggenbühl;47.400;8.408;13
+Dietikon / Schönenwerd;47.397;8.426;12
+Dietikon / Fondli;47.408;8.388;10
+Dietikon / Rütematt;47.394;8.401;8
+Dietikon / Unterdorf;47.406;8.407;7
+Dinhard;47.555;8.767;5
+#CI;Bas-Sassandra District
+Dimoulé;4.759;-6.717;14
+#CI;Comoé District
+Diby;5.658;-2.978;85
+Diamarakro;6.237;-3.320;71
+Diangobo;6.566;-3.337;66
+Diatokro;5.395;-3.344;43
+Diékadiokro;6.496;-4.414;21
+Diangobo;6.520;-4.537;18
+Diékabo;6.508;-4.521;12
+Diamalabo;6.576;-4.680;7
+#CI;Denguélé District
+Dioulatiédougou;8.972;-7.232;18
+Diolala;10.198;-7.343;11
+#CI;Goh-Djiboua
+Didoko;6.021;-5.312;92
+Didizo;5.651;-5.460;57
+Dioulabougou-Boléko;5.354;-5.170;51
+Didia;6.435;-5.852;33
+Digbohouo;6.476;-5.700;28
+Digbeugnoa;6.141;-6.064;16
+Dikouéhipalényoa;6.053;-5.872;11
+Divripo;5.707;-5.025;7
+Digo;6.014;-5.472;6
+Diatényoa;6.046;-5.930;5
+#CI;Lacs District
+Didiévi;7.129;-4.898;103
+Didablé;6.430;-4.820;23
+Dida;6.902;-4.468;22
+Didakouadiokro;6.400;-4.821;21
+Dingbé;7.071;-3.957;20
+Didiassa;7.079;-4.357;19
+Dionkro;7.786;-3.986;18
+Didayaokro;6.415;-4.818;18
+Diangokro;6.760;-4.585;12
+Diangokokokro;6.954;-4.697;11
+Dida-N'Glossou;6.442;-4.749;11
+Diangoménou;6.752;-5.034;10
+Didiébou;7.124;-4.878;10
+Diangokro;7.233;-5.008;8
+Diakpo;6.954;-4.420;8
+Dienzoukro;7.386;-4.061;7
+Diékékro;6.538;-5.021;6
+#CI;Lagunes District
+Diangobo;6.146;-3.642;132
+Diapé;6.014;-3.927;80
+Diasson;5.972;-3.728;60
+Dibykro;5.912;-4.904;9
+#CI;Montagnes
+Diédrou;6.991;-7.778;105
+Dibobli;6.740;-7.022;103
+Blédi Diéya;6.586;-8.067;66
+Diéouzon;7.156;-7.322;65
+Diboké;6.444;-8.112;60
+Diébly;7.104;-7.220;45
+Diai;6.517;-8.340;37
+Diempleu;7.682;-8.068;37
+Diahouin;6.844;-7.408;31
+Diaraoula;5.774;-7.391;29
+Ditroudra Béoué;6.365;-7.528;27
+Dingouin;7.663;-7.606;26
+Dio;7.781;-7.577;22
+Diapleu;7.207;-7.617;18
+Diotouo;7.194;-8.130;17
+Diané;7.557;-7.436;13
+Diéta;7.281;-8.328;13
+Gouléako Dioula;5.840;-7.412;12
+Digoualé;7.723;-7.517;11
+Dioulé;7.109;-7.553;10
+Diépleu;6.782;-8.274;9
+Diahibly;6.606;-8.230;9
+Diollé;6.604;-8.378;8
+Dieya;6.625;-8.171;8
+Dinégouiné;7.154;-7.535;7
+Diokagouiné;7.201;-7.789;7
+Dioziamba;7.117;-7.585;6
+#CI;Sassandra-Marahoue
+Diafla;7.421;-6.868;99
+Diassa;6.416;-6.697;95
+Dianoufla;6.799;-6.014;70
+Diacohou-Sud;6.788;-5.871;69
+Dianambroufla;6.658;-5.623;61
+Zokoguhé-Didéguhé;7.068;-6.459;51
+Digbam;6.414;-6.243;46
+Digbeuguhé;6.321;-6.731;44
+Digbapia I;6.841;-6.597;36
+Diléya;6.744;-6.946;36
+Diénédoufla;6.652;-5.806;22
+Diloboua;6.533;-6.317;19
+Dianfla;7.135;-5.858;14
+Digba;6.759;-6.410;14
+Diale;7.049;-5.616;12
+Dimata;7.531;-6.363;11
+Diafouéfla;7.508;-5.843;8
+Didibobli;6.880;-6.984;7
+Diéigalafla;7.553;-5.890;6
+#CI;Savanes District
+Diangbanasso;9.082;-4.641;71
+Diamankani;10.563;-6.530;45
+Diogo;9.430;-6.681;27
+Diélé;10.188;-5.703;23
+Dindéresso;10.035;-6.600;15
+Diarratiédougou;10.007;-5.252;14
+Diérissonkaha;9.470;-5.536;12
+Dih;9.497;-5.743;10
+Diembékaha;8.920;-5.572;8
+Diangala;9.175;-4.819;7
+#CI;Vallée du Bandama District
+Diabo;7.790;-5.171;110
+Ouandérama-Dioulasso;8.650;-4.400;70
+Mborla-Dioulasso;8.469;-4.481;53
+Dieviessou;7.565;-5.616;42
+Diembisédougou;7.934;-4.267;26
+Tindikan-Dioulasso;8.338;-4.384;24
+Diaradougou;8.055;-4.513;20
+Dienguesso;8.517;-4.674;19
+Diakohou;7.636;-5.545;19
+Kouroukono-Dioulasso;8.054;-4.446;18
+Diendana-Sokoura;8.152;-4.383;15
+Dibri-Assirikro;7.589;-5.168;14
+Aloukro Diékro;7.347;-5.258;11
+Natéré-Dioulasso;8.297;-4.324;11
+Kawolo-Dioulasso;8.268;-4.480;10
+Assouman Diékro;7.842;-5.043;9
+Dioungonou;7.781;-4.909;8
+Takana-Dioulasso;8.433;-4.683;7
+Dibinou;7.852;-5.443;7
+Diégokro Akété;7.504;-5.233;7
+Diongonoua;7.553;-5.253;6
+Diakoro;7.909;-4.500;6
+Diédou Ahounzé;7.874;-5.333;6
+Dila-Kouakoukro;7.877;-5.367;5
+Diamélanzué;7.551;-5.528;5
+#CI;Woroba
+Dianra-Village;8.764;-6.244;140
+Diarabana;8.187;-6.609;108
+Dialakoro;8.192;-5.843;90
+Béréni-Dialla;8.004;-6.861;51
+Diorholé;7.798;-6.368;48
+Diénédian;8.078;-6.119;35
+Dienfé;7.937;-6.969;28
+Diomandougou;8.838;-6.859;26
+Diétiguisso;8.380;-5.770;19
+Digila;7.833;-6.500;16
+Tabakoro-Dierré;8.219;-5.628;15
+Dikodougou;8.500;-5.867;13
+Dioman;8.133;-7.545;10
+Dienguéré;8.842;-7.750;6
+Diaradougou;9.033;-6.350;6
+#CI;Yamoussoukro
+Diamalabo;6.922;-5.339;28
+#CI;Zanzan District
+Bondo-Dioula;8.219;-3.200;61
+Dimandougou;8.012;-3.773;37
+Dinaodi;8.127;-3.230;34
+Dihinébo;7.355;-3.364;25
+Diezué;7.979;-3.882;22
+Dingbi;8.104;-3.037;14
+Dihintédouo;8.755;-3.039;14
+Diamba;7.810;-3.313;13
+Diédou;7.620;-3.137;10
+#CL;Atacama
+Diego de Almagro;-26.390;-70.046;139
+#CL;Biobio
+Dichato;-36.548;-72.935;45
+#CM;East
+Dimako;4.383;13.567;85
+#CM;Littoral
+Dibombari;4.179;9.656;48
+Diang;4.250;10.017;21
+#CN;Anhui
+Dingdian;30.984;118.862;0
+Dingjiaqiao;30.645;118.308;0
+Dingcheng;32.516;117.660;0
+Dingbu;31.294;119.161;0
+Digang;31.129;118.006;0
+Dianbu;31.873;117.458;0
+#CN;Chongqing
+Ditang;29.605;108.217;79
+Dibao;30.658;108.895;55
+#CN;Fujian
+Dinghaicun;26.280;119.790;76
+Dingtoucun;26.840;119.661;24
+Dikou;26.750;118.465;0
+#CN;Gansu
+Diancun;33.771;105.818;149
+Dianzi;34.631;103.665;47
+Dianzi;33.220;105.501;43
+Dijiahe;36.137;107.632;0
+#CN;Guangdong
+Luohu District;22.547;114.131;11438
+Shajing Residential District;22.732;113.812;171
+Futian Residential District;22.525;114.065;79
+Didou;23.565;112.706;0
+Diancheng;21.517;111.300;0
+Dingbao;22.302;110.974;0
+Diaofang;24.098;115.750;0
+Dipa;23.847;114.080;0
+Didou;23.461;116.566;0
+#CN;Guangxi
+Diecai;25.316;110.298;0
+#CN;Guizhou
+Diping;25.762;109.243;127
+Dingshan;28.709;106.588;84
+Dingdan;25.855;108.268;6
+#CN;Hainan
+Dingcheng;19.679;110.362;0
+Diaoluoshan;18.795;109.874;0
+#CN;Hebei
+Dingxing;39.264;115.791;0
+#CN;Heilongjiang
+Diaoling;45.778;129.992;0
+Didaohe;45.350;130.842;0
+#CN;Henan
+Dingying;33.755;113.603;0
+Diying;38.435;114.440;0
+Dicun;38.509;114.753;0
+Dizhuang;33.565;114.070;0
+#CN;Hubei
+Dingzhai;29.600;109.050;0
+Dianya;31.399;111.334;0
+Dianjun;30.702;111.260;0
+Diaoguan;29.691;112.627;0
+#CN;Hunan
+Diyangping;26.272;109.604;6
+Diaojingyan;29.067;109.928;0
+Dianfang;28.977;109.569;0
+Dingjiagang;28.881;111.560;0
+Dingcheng;29.017;111.676;0
+#CN;Jiangsu
+Dinggang;32.144;119.685;0
+Dinghuo;32.523;119.607;0
+Dingyan;32.364;120.710;0
+Dingyan;31.746;120.011;0
+Dingshu;31.257;119.849;0
+Dinggou;32.564;119.663;0
+Diduo;32.856;120.077;0
+Diaoyumiao;33.086;119.973;0
+Diaopu;32.347;119.876;0
+Dianshanhu;31.184;121.025;0
+Dingshan;32.116;118.681;0
+#CN;Jiangxi
+Dingjiang;27.170;115.302;0
+Diaofeng;26.723;115.927;0
+Dinglong;26.415;115.455;0
+Dinghu;28.838;115.545;0
+Dieshan;28.214;117.509;0
+Dingbei;26.259;115.853;0
+Dingshan;29.824;116.410;0
+Dianxia;27.936;115.600;0
+#CN;Qinghai
+Dimda;32.687;100.934;0
+#CN;Shaanxi
+Dizhang;34.426;108.774;0
+Dizhai;34.210;109.115;0
+Dingbian;37.593;107.594;0
+Didian;34.985;109.218;0
+Didian;34.927;107.954;0
+Diaotai;34.286;108.686;0
+Dianzicheng;34.192;108.904;0
+Diaowei;34.291;107.516;0
+Dingjunshan;33.139;106.659;0
+#CN;Shanxi
+Dingchang;36.763;112.687;0
+Dingjiayao;39.993;112.210;0
+Dietaisi;38.806;112.203;0
+Dianwan;39.987;112.865;0
+#CN;Sichuan
+Dazhou District;31.209;107.469;0
+#CN;Tianjin
+Dingzigu;39.174;117.157;0
+#CN;Tibet
+Diyag;31.725;79.249;4
+Dingqing;31.412;95.584;0
+#CN;Xinjiang
+Diwopu;43.883;87.483;0
+Dianba;44.124;87.330;0
+#CN;Yunnan
+Dianyang;24.703;99.159;0
+Dianzhong;24.405;102.225;0
+Dianweijie;25.907;102.854;0
+#CN;Zhejiang
+Dingtang;29.230;121.842;0
+Dingqiao;30.423;120.639;0
+Diji;29.299;120.631;0
+Dianqian;29.339;120.781;0
+Diankou;29.940;120.351;0
+Dingzha;30.995;120.944;0
+Dingqiao;30.352;120.223;0
+#CO;Cundinamarca
+Agua de Dios;4.376;-74.670;107
+#CO;La Guajira Department
+Distracción;10.898;-72.887;119
+Dibulla;11.273;-73.309;44
+#CO;Magdalena Department
+El Difícil;9.850;-74.236;0
+#CU;Havana
+Diez de Octubre;23.088;-82.360;2273
+#CU;Pinar del Río
+San Diego de Los Baños;22.647;-83.368;16
+#CV;Santa Catarina
+João Dias;15.151;-23.668;6
+#CZ;Central Bohemia
+Divišov;49.788;14.876;14
+#CZ;South Bohemian Region
+Dívčice;49.109;14.309;5
+#DE;Baden-Wurttemberg
+Dielheim;49.284;8.738;90
+Dietenheim;48.211;10.072;66
+Dischingen;48.700;10.367;46
+Dietingen;48.205;8.649;40
+Bad Ditzenbach;48.588;9.704;37
+Dingelsdorf;47.739;9.156;21
+#DE;Bavaria
+Dinkelsbühl;49.069;10.320;123
+Dießen am Ammersee;47.951;11.103;100
+Diedorf;48.353;10.782;100
+Dietmannsried;47.808;10.289;80
+Dittelbrunn;50.072;10.220;76
+Dinkelscherben;48.348;10.589;67
+Dietfurt;49.036;11.586;62
+Dietenhofen;49.400;10.690;57
+Dietramszell;47.849;11.595;53
+Diespeck;49.600;10.633;37
+Dietersburg;48.492;12.925;31
+Straßlach-Dingharting;48.005;11.514;29
+Dirlewang;48.002;10.503;21
+Dietersheim;49.556;10.541;21
+Dittenheim;49.055;10.792;18
+Dingolshausen;49.907;10.390;13
+Diebach;49.309;10.192;12
+Dieterskirchen;49.417;12.417;11
+Dickenreishausen;47.953;10.170;9
+#DE;Brandenburg
+Diensdorf-Radlow;52.241;14.064;6
+#DE;Hesse
+Dipperz;50.543;9.796;34
+Dillbrecht;50.810;8.201;7
+#DE;Lower Saxony
+Dinklage;52.662;8.126;126
+Dissen;52.116;8.200;93
+Diekholzen;52.096;9.919;69
+Dibbesdorf;52.301;10.602;14
+Didderse;52.380;10.403;14
+Dielmissen;51.971;9.607;9
+Dickel;52.645;8.472;5
+Diepenau;52.422;8.733;0
+#DE;Mecklenburg-Vorpommern
+Dierkow-Neu;54.106;12.168;106
+Ostseebad Dierhagen;54.292;12.358;17
+Dierkow-West;54.106;12.150;12
+Diekhof;53.867;12.363;8
+Diestelow;53.550;12.067;5
+#DE;North Rhine-Westphalia
+Dingden;51.770;6.613;52
+#DE;Rheinland-Pfalz
+Diez;50.374;8.007;108
+Dierdorf;50.546;7.653;60
+Dirmstein;49.563;8.245;31
+Dieblich;50.314;7.472;25
+Dittelsheim-Heßloch;49.744;8.237;22
+Dienheim;49.837;8.350;20
+Dittweiler;49.430;7.336;9
+Dichtelbach;50.009;7.696;7
+Dickenschied;49.900;7.417;7
+Dillendorf;49.917;7.383;6
+Dielkirchen;49.667;7.817;6
+Dierbach;49.081;8.067;6
+Dickesbach;49.717;7.417;5
+Dickendorf;50.733;7.850;4
+Dietrichingen;49.183;7.417;4
+Dienstweiler;49.633;7.183;3
+Diethardt;50.167;7.867;3
+Dienethal;50.304;7.777;3
+Ditscheid;50.300;7.067;3
+Dill;49.917;7.350;2
+Dimbach;49.167;7.900;2
+Dierscheid;49.898;6.759;2
+Dintesheim;49.708;8.143;2
+Dingdorf;50.150;6.433;1
+Diefenbach;50.033;6.950;1
+Dierfeld;50.083;6.883;0
+#DE;Saxony
+Dippoldiswalde;50.896;13.669;110
+#DE;Saxony-Anhalt
+Dieskau;51.436;12.040;31
+Diesdorf;52.131;11.565;21
+Ditfurt;51.833;11.200;18
+Diesdorf;52.751;10.876;0
+#DE;Schleswig-Holstein
+Diekhusen-Fahrstedt;53.933;9.017;7
+Dingen;53.956;9.128;7
+Groß Disnack;53.743;10.692;1
+Kleve (Dithmarschen);54.295;9.124;0
+#DE;Thuringia
+Dingelstädt;51.315;10.317;49
+Tambach-Dietharz;50.792;10.616;45
+Dippach;50.920;10.042;11
+Dietzhausen;50.601;10.595;10
+Dillstädt;50.583;10.533;9
+Dittelstedt;50.964;11.075;8
+Dingsleben;50.433;10.600;3
+Dittersdorf;50.650;11.817;2
+Dieterode;51.300;10.100;1
+#DK;Zealand
+Dianalund;55.531;11.492;36
+#EC;Manabí
+Cuatro de Diciembre;-0.250;-79.488;0
+#EC;Pastaza Province
+Diez de Agosto;-1.458;-77.906;0
+#ES;Andalusia
+Dílar;37.073;-3.601;17
+Diezma;37.320;-3.333;8
+#ES;Castille and León
+Calzada de Don Diego;40.905;-5.903;2
+Dios le Guarde;40.643;-6.315;2
+#ES;Catalonia
+Diagonal Mar;41.409;2.216;134
+#ES;Madrid
+San Diego;40.390;-3.668;451
+#ES;Navarre
+Dicastillo;42.596;-2.027;7
+#FR;Auvergne-Rhône-Alpes
+Divonne-les-Bains;46.357;6.135;68
+Die;44.754;5.370;49
+Dieulefit;44.526;5.062;32
+Saint-Didier-en-Velay;45.303;4.275;31
+Saint-Didier-sur-Chalaronne;46.177;4.816;25
+Diémoz;45.591;5.089;24
+Saint-Didier-de-Formans;45.960;4.784;17
+Val-d'Isère;45.451;6.975;16
+Diou;46.534;3.745;16
+Saint-Didier-de-la-Tour;45.558;5.480;15
+Saint-Didier-sous-Riverie;45.596;4.606;12
+Dingy-Saint-Clair;45.907;6.226;10
+La Bâtie-Divisin;45.510;5.598;9
+La Chaise-Dieu;45.321;3.697;8
+Saint-Didier-sous-Aubenas;44.607;4.415;7
+Haut Divajeu;44.704;5.017;7
+Châtillon-en-Diois;44.692;5.475;6
+Dizimieu;45.719;5.296;6
+Saint-Dier-d'Auvergne;45.676;3.483;6
+Luc-en-Diois;44.615;5.452;5
+#FR;Bourgogne-Franche-Comté
+Fontaine-lès-Dijon;47.342;5.020;92
+Digoin;46.481;3.979;89
+Plombières-lès-Dijon;47.333;4.967;27
+Sennecey-lès-Dijon;47.290;5.105;24
+Neuilly-lès-Dijon;47.279;5.106;22
+Perrigny-lès-Dijon;47.266;5.006;17
+Hauteville-lès-Dijon;47.366;4.994;11
+Diges;47.729;3.398;11
+Dixmont;48.082;3.414;8
+Asnières-lès-Dijon;47.383;5.033;8
+Arces-Dilo;48.083;3.600;6
+#FR;Brittany
+Dinan;48.456;-2.050;122
+Dinard;48.633;-2.063;120
+Dirinon;48.398;-4.271;25
+Dinéault;48.219;-4.165;20
+Dingé;48.357;-1.716;15
+Saint-Didier;48.095;-1.372;14
+Châteauneuf-d'Ille-et-Vilaine;48.561;-1.930;12
+#FR;Centre-Val de Loire
+Saint-Claude-de-Diray;47.617;1.418;16
+Digny;48.536;1.154;9
+Diors;46.828;1.828;7
+Dierre;47.345;0.957;5
+#FR;Grand Est
+Dieulouard;48.841;6.068;49
+Dieuze;48.813;6.718;41
+Dizy;49.067;3.967;19
+Didenheim;47.719;7.302;18
+Diemeringen;48.940;7.188;18
+Diebling;49.110;6.940;17
+Dieue-sur-Meuse;49.072;5.422;14
+Distroff;49.333;6.267;14
+Dinsheim-sur-Bruche;48.543;7.427;14
+Dietwiller;47.693;7.403;12
+Diesen;49.178;6.678;12
+Dingsheim;48.631;7.669;11
+Dienville;48.350;4.533;8
+Dieffenbach-au-Val;48.315;7.326;6
+Diebolsheim;48.291;7.665;5
+#FR;Hauts-de-France
+Divion;50.472;2.505;73
+Dizy-le-Gros;49.629;4.023;8
+Diéval;50.435;2.450;7
+#FR;New Aquitaine
+Saint-Jean-d'Illac;44.810;-0.784;68
+Saint-Pierre-d'Irube;43.474;-1.453;59
+Saint-Georges-de-Didonne;45.605;-1.000;54
+Dissay;46.701;0.432;28
+Dirac;45.604;0.248;14
+Dignac;45.556;0.279;13
+Saint-Dizier-Leyrenne;46.030;1.712;9
+Saint-Dizant-du-Gua;45.433;-0.703;6
+#FR;Normandy
+Dives-sur-Mer;49.282;-0.101;59
+Saint-Pierre-sur-Dives;49.017;-0.033;37
+Digosville;49.631;-1.526;15
+Saint-Didier-des-Bois;49.238;1.032;8
+#FR;Occitanie
+Dieupentale;43.863;1.269;8
+Saint-Dionisy;43.805;4.228;7
+Dions;43.931;4.297;5
+#FR;Pays de la Loire
+Mareuil-sur-Lay-Dissais;46.533;-1.233;26
+Distré;47.223;-0.111;14
+Dissay-sous-Courcillon;47.665;0.471;10
+Dissé-sous-le-Lude;47.610;0.155;6
+#FR;Provence-Alpes-Côte d'Azur
+Saint-Didier;44.004;5.111;20
+#GB;England
+Didsbury;53.417;-2.231;143
+Dingle;53.379;-2.960;132
+Diss;52.377;1.109;107
+Long Ditton;51.384;-0.320;63
+Thames Ditton;51.390;-0.339;63
+Dickens Heath;52.386;-1.839;40
+Disley;53.359;-2.038;32
+Ditton Hill;51.379;-0.313;30
+Ditchingham;52.467;1.444;19
+Diggle;53.567;-1.997;17
+Dinnington;55.054;-1.675;15
+Ditchling;50.921;-0.115;15
+Distington;54.597;-3.539;14
+Dickleburgh;52.397;1.185;11
+Ditton Priors;52.499;-2.578;8
+Dinton;51.083;-1.983;7
+Diseworth;52.816;-1.331;7
+Digby;53.080;-0.392;6
+Hope under Dinmore;52.183;-2.717;0
+Dinmore;52.150;-2.750;0
+#GB;Scotland
+Dingwall;57.595;-4.427;54
+#GB;Wales
+Dinas Powys;51.435;-3.214;77
+#GE;Adjara
+Diok’nisi;41.629;42.392;77
+#GE;Kvemo Kartli
+Didi Lilo;41.736;44.965;33
+#GE;Samtskhe-Javakheti
+Dilisk’a;41.429;43.462;24
+Didi Arakali;41.305;43.661;6
+#GE;Tbilisi
+Dighomi;41.773;44.732;75
+#GH;Western
+Dixcove;4.795;-1.947;70
+#GI;
+South District;36.114;-5.347;54
+#GM;Central River
+Dingirie;13.767;-14.917;5
+#GM;Lower River
+Diganteh;13.367;-15.433;7
+#GM;Upper River
+Diabugu;13.383;-14.400;37
+Diabugu Basilla;13.333;-13.950;12
+#GN;Kankan Region
+Dialakoro;11.441;-8.888;0
+Diomabana;11.262;-9.132;0
+#GR;Attica
+Diónysos;38.105;23.879;57
+Dióni;38.023;23.933;21
+Agios Dimítrios Kropiás;37.806;23.858;10
+#GR;Central Greece
+Pláka Dílesi;38.349;23.651;27
+Dílesi;38.338;23.671;20
+Dístomo;38.429;22.667;0
+#GR;Central Macedonia
+Diavatá;40.687;22.858;119
+Díon;40.172;22.485;91
+Diavatós;40.546;22.267;13
+Dimitrítsi;40.985;23.413;10
+Ágios Dimítrios;40.156;22.230;9
+Paralía Dionysíou;40.250;23.250;7
+#GR;East Macedonia and Thrace
+Didymóteicho;41.349;26.494;83
+Díkaia;41.705;26.295;7
+#GR;Ionian Islands
+Dilináta;38.224;20.516;7
+#GR;Peloponnese
+Dídyma;37.462;23.172;10
+Dimitsána;37.595;22.040;7
+#GR;Thessaly
+Dialektó;39.595;21.652;8
+Diáva;39.693;21.581;8
+#GR;West Greece
+Diakoptó;38.195;22.200;56
+#GR;West Macedonia
+Dispilió;40.481;21.288;9
+Dímitra;39.947;21.662;5
+#GT;Zacapa
+San Diego;14.790;-89.776;6
+#HN;El Paraíso Department
+San Diego;14.050;-86.467;13
+#HR;Split-Dalmatia
+Dicmo Kraj;43.638;16.582;7
+Dicmo Prisoje;43.627;16.613;6
+#HU;Borsod-Abaúj-Zemplén
+Diósgyőr;48.100;20.683;181
+#HU;Nógrád
+Diósjenő;47.940;19.043;28
+#HU;Pest County
+Diósd;47.410;18.949;118
+#ID;East Java
+Dingil;-6.905;111.709;0
+Dikir;-6.869;111.778;0
+Dibee;-7.000;112.390;0
+Dikkodik;-6.986;113.976;0
+#ID;East Nusa Tenggara
+Dinjo;-9.594;119.014;0
+Diller;-8.694;122.191;0
+Dinititi;-10.512;121.851;0
+#ID;North Kalimantan
+Data Dian;2.017;115.259;0
+#ID;North Sulawesi
+Laikit, Laikit II (Dimembe);1.488;124.974;80
+#IE;Munster
+Dingle;52.141;-10.269;20
+#IN;Andhra Pradesh
+Diguvametta;15.395;78.829;52
+#IN;Arunachal Pradesh
+Dirāng;27.333;92.267;38
+#IN;Assam
+Digboi Oil Town;27.389;95.619;127
+Dispur;26.136;91.801;108
+Dimaruguri;26.345;92.715;102
+Digaru Gaon;26.156;91.987;58
+Digheli;26.440;91.456;53
+#IN;Bihar
+Shitāb Diāra;25.756;84.613;118
+#IN;Delhi
+Dīndārpur;28.598;76.992;359
+#IN;Gujarat
+Diyodar;24.109;71.774;149
+Digvijaygram;22.432;69.833;62
+#IN;Madhya Pradesh
+Dighāwāni;22.206;78.813;60
+#IN;Nagaland
+Diphupar 'A';25.858;93.769;102
+#IN;Odisha
+Digapahandi;19.373;84.572;132
+#IN;Rajasthan
+Diwākari;27.555;76.659;112
+#IN;Uttar Pradesh
+Dih;26.143;81.409;73
+Dīkshitpur;25.157;82.966;23
+#IN;West Bengal
+Digha;21.628;87.520;37
+#IQ;Kirkuk
+Dibis;35.675;44.071;0
+#IR;Ardabil Province
+Şāḩeb Dīvān;38.510;47.528;6
+#IR;East Azerbaijan
+Dīzaj Ḩoseyn Beyg;38.467;45.618;41
+Dīzaj Khalīl;38.152;45.727;31
+Dīzaj-e ‘Olyā;38.400;45.779;29
+Dīzaj-e Parvāneh;37.320;46.131;9
+#IR;Hamadan Province
+Dīnārābād;34.957;48.463;23
+#IR;Hormozgan
+Dīvān;26.581;54.585;19
+#IR;Kerman
+Dīkhū’īyeh;28.815;56.257;6
+#IR;Kohgiluyeh and Boyer-Ahmad
+Dīshmūk;31.298;50.401;58
+#IR;Māzandarān
+Dīv Kotī;36.600;53.054;7
+#IR;Semnan
+Dībāj;36.427;54.224;56
+#IR;West Azerbaijan
+Dīzaj Dīz;38.462;45.024;83
+Dīzaj;37.214;44.928;49
+Dīzaj-e Jamshīd Khān;38.648;44.950;4
+#IR;Zanjan
+Dīzajābād;36.629;48.595;42
+#IT;Abruzzo
+Isola del Gran Sasso d'Italia;42.503;13.657;22
+#IT;Aosta Valley
+Plan d'Introd;45.692;7.183;4
+Prè Saint Didier;45.764;6.986;3
+#IT;Apulia
+Diso;40.009;18.391;11
+Borgo Fra' Diavolo;40.886;16.725;5
+#IT;Calabria
+Diamante;39.681;15.822;31
+San Gregorio d'Ippona;38.645;16.104;23
+Dipignano;39.239;16.252;13
+Dinami;38.531;16.145;8
+Contrada Difesa II;38.797;16.218;7
+#IT;Campania
+Barano d'Ischia;40.715;13.925;90
+#IT;Friuli Venezia Giulia
+Gradisca d'Isonzo;45.892;13.502;64
+Romans d'Isonzo;45.888;13.442;31
+San Canzian d'Isonzo;45.797;13.466;17
+San Pier d'Isonzo;45.845;13.468;16
+Farra d'Isonzo;45.908;13.517;14
+Savogna d'Isonzo;45.909;13.579;8
+Dignano;46.084;12.940;8
+#IT;Lazio
+Colle Diana;42.260;12.214;6
+#IT;Liguria
+Diano Marina;43.911;8.080;51
+Diano Castello;43.924;8.066;16
+Diano San Pietro;43.930;8.072;6
+Diano Arentino;43.950;8.042;2
+#IT;Lombardy
+Terno d'Isola;45.685;9.531;76
+Provaglio d'Iseo;45.635;10.045;59
+Chignolo d'Isola;45.668;9.528;29
+Lanzo d'Intelvi;45.979;9.022;13
+Castiglione d'Intelvi;45.958;9.090;9
+Rota d'Imagna;45.831;9.512;9
+Cerano d'Intelvi;45.944;9.088;4
+Dizzasco-Biazzeno;45.944;9.100;4
+Torre d'Isola;45.218;9.077;1
+#IT;Molise
+Macchia d'Isernia;41.561;14.170;8
+Acquaviva d'Isernia;41.671;14.148;5
+#IT;Piedmont
+Borgofranco d'Ivrea;45.516;7.859;29
+Albiano d'Ivrea;45.434;7.948;16
+Cascinette d'Ivrea;45.480;7.906;15
+Divignano;45.662;8.600;14
+Piano-Molini d'Isola;44.832;8.181;11
+Diano d'Alba;44.653;8.027;7
+San Didero;45.135;7.213;5
+#IT;Sicily
+Cefalà Diana;37.916;13.463;6
+#IT;Trentino-Alto Adige
+Dimaro;46.326;10.873;12
+Dimaro-Folgarida;46.332;10.872;0
+#IT;Tuscany
+Dicomano;43.893;11.522;35
+Diecimo;43.964;10.508;8
+Diacceto;43.784;11.503;7
+#IT;Umbria
+Casa del Diavolo;43.188;12.449;13
+#JM;Saint Ann Parish
+Discovery Bay;18.459;-77.400;83
+#JO;Aqaba
+Ad Dīsah;29.653;35.511;0
+#KM;Grande Comore
+Dima;-11.886;43.411;7
+#KN;Saint John Capesterre
+Dieppe Bay Town;17.415;-62.814;6
+#LB;Mount Lebanon
+Beït ed Dîne;33.694;35.581;0
+#LK;
+Padaviya Divisional Secretariat;8.845;80.763;0
+#LU;Capellen
+Dippach;49.587;5.983;8
+#LU;Diekirch
+Diekirch;49.867;6.155;73
+#LU;Esch-sur-Alzette
+Differdange;49.524;5.891;53
+#ME;Podgorica
+Dinoša;42.419;19.339;5
+#MK;Bitola
+Dihovo;41.030;21.264;6
+#MM;Kayah State
+Dimawso;19.550;97.156;56
+#MR;Guidimaka
+Diaguily;14.848;-12.393;63
+Diogountourou;14.770;-12.251;62
+#MT;Western
+Dingli;35.861;14.382;37
+#MU;Savanne
+Camp Diable;-20.463;57.579;51
+#MV;Thaa Atholhu
+Diyamigili;2.340;73.339;8
+#MX;Aguascalientes
+La Dichosa;22.041;-102.111;10
+#MX;Baja California
+Licenciado Gustavo Díaz Ordaz;30.975;-116.156;14
+Ejido Distrito Federal;32.494;-115.038;8
+#MX;Baja California Sur
+Díaz Ordaz;27.647;-113.450;10
+#MX;Campeche
+División del Norte;18.530;-90.766;33
+Licenciado Gustavo Díaz Ordaz (18 de Marzo);18.632;-91.003;12
+#MX;Chiapas
+El Diamante de Echeverría;16.112;-92.879;22
+Dieciséis de Septiembre;16.297;-93.175;12
+Veintinueve de Diciembre;15.144;-92.451;8
+Distrito Federal;16.590;-93.027;7
+San Diego;16.113;-91.962;7
+El Diamante;17.133;-91.723;6
+Ángel Díaz;15.550;-92.404;6
+#MX;Coahuila
+Colonia Diana Laura Riojas de Colosio;26.977;-101.481;19
+#MX;Durango
+Nombre de Dios;23.849;-104.247;53
+Diez de Octubre;24.729;-104.637;15
+Dinamita;25.723;-103.659;10
+12 de Diciembre (Sombreretillo);24.708;-103.574;9
+El Mil Diez;23.800;-105.388;9
+Nuevo San Diego (El Caballo);24.954;-105.974;6
+Diez de Abril;24.556;-103.480;6
+#MX;Guanajuato
+San Diego de la Unión;21.468;-100.873;71
+El Divisador;20.577;-101.158;24
+Santa Teresita de Don Diego;20.880;-100.779;15
+San Diego el Grande;20.888;-101.410;14
+San Diego de Alcalá;20.030;-100.864;11
+Don Diego;20.698;-100.902;10
+San Diego de los Dolores;20.726;-101.029;9
+San Diego de las Trasquilas;20.936;-100.394;8
+San Diego del Llanito;21.142;-100.944;7
+Rivera del Carmen (Divina Infantita);21.183;-101.639;7
+El Diezmo;20.429;-101.016;7
+Los Díaz;21.478;-101.184;7
+San Diego Quiriceo;20.452;-101.294;6
+#MX;Guerrero
+San Juan de Dios (Naranjas de Dios);18.550;-99.556;15
+La Dicha;16.768;-99.010;12
+Colonia 2 de Diciembre de 1974;17.173;-100.426;5
+#MX;Hidalgo
+Magisterio Digno;20.057;-98.769;22
+Dios Padre;20.464;-99.200;20
+Unidad Habitacional Dina-Sidena Chacón;20.084;-98.739;9
+#MX;Jalisco
+San Diego de Alejandría;20.993;-101.993;53
+San Diego;19.889;-102.833;14
+Dieciocho de Marzo;21.482;-101.799;11
+#MX;Michoacán
+Dieciocho de Marzo;19.231;-102.706;15
+División del Norte;19.081;-102.612;12
+#MX;Morelos
+San Diego Linares;19.386;-99.637;29
+San Diego;19.008;-99.654;15
+#MX;México
+Calimaya de Díaz González;19.163;-99.618;112
+Ex-Rancho San Dimas;19.174;-99.565;84
+San Dieguito Xochimanca;19.491;-98.825;52
+San Diego Alcalá;19.451;-99.621;38
+San Diego los Padres Cuexcontitlán Sección 5 B;19.376;-99.612;32
+San Diego la Huerta;19.145;-99.633;25
+San Diego del Cerrito;19.509;-100.007;24
+San Diego Huehuecalco;19.092;-98.764;18
+Porfirio Díaz;18.928;-99.727;14
+Dios Padre;19.615;-100.065;11
+Ejido San Diego;19.413;-99.825;11
+San Diego;18.975;-99.585;11
+Potrero de San Diego;19.486;-100.082;10
+Colonia Pozos y Vías (Fracción Diecisiete A);19.703;-99.077;8
+San Diego Cuentla (Llano Grande);18.966;-100.068;8
+Lumbrera Número Diez;19.731;-99.225;7
+San Diego Chalcatepehuacán;19.125;-98.779;6
+Diego Sánchez;18.829;-99.951;5
+#MX;Nuevo León
+Dieciséis de Septiembre;25.591;-100.150;7
+#MX;Oaxaca
+San Felipe Jalapa de Díaz;18.071;-96.536;62
+San Dionisio Ocotepec;16.797;-96.396;55
+San Pedro Mixtepec Distrito Veintiséis;16.272;-96.284;38
+San Dionisio del Mar;16.324;-94.758;31
+Villa Díaz Ordaz;16.996;-96.433;27
+Santa María Chilapa de Díaz;17.517;-97.683;17
+Barrio San Diego;17.279;-97.674;13
+San Juan Diuxi;17.282;-97.373;12
+San Andrés Dinicuiti;17.688;-97.727;10
+San Dionisio Ocotlán;16.747;-96.680;10
+Magdalena Yodocono de Porfirio Díaz;17.385;-97.355;9
+San Juan Diquiyu;17.575;-97.842;6
+Diecinueve de Abril;17.134;-97.782;6
+Juan Diego;15.819;-96.910;5
+San José Guelatová de Díaz;16.789;-96.785;5
+San Pedro Mixtepec Distrito Veintidós;15.983;-97.083;0
+San Juan Mixtepec Distrito Veintiséis;16.277;-96.300;0
+#MX;Puebla
+San Diego;19.857;-97.361;20
+San Diego el Organal;18.731;-98.517;20
+Dimas López;20.161;-97.637;8
+Pueblo Nuevo de Porfirio Díaz;18.512;-98.556;8
+San Diego Texmelucan;19.020;-97.453;7
+San Diego Buenavista;19.131;-98.480;7
+San Diego los Sauces;19.080;-98.294;6
+#MX;Querétaro
+Diezmeros;20.875;-99.952;6
+#MX;Quintana Roo
+Los Divorciados;19.077;-88.456;11
+San Juan de Dios;20.417;-87.726;8
+San Diego;19.845;-88.729;6
+#MX;San Luis Potosí
+San Diego;21.917;-100.101;11
+San Diego (Pueblo Viejo);21.497;-99.487;8
+Estacion San Dieguito;22.009;-99.223;7
+#MX;Sinaloa
+El Diez;24.724;-107.452;69
+San Diego;24.382;-107.331;12
+Gustavo Díaz Ordaz;25.267;-108.096;12
+Dieciocho de Marzo;25.860;-109.085;9
+#MX;Sonora
+El Diamante (La Retranca);30.846;-112.640;14
+Divisaderos;29.615;-109.470;8
+#MX;Tabasco
+Capitán Felipe Castellanos Díaz (San Pedro);17.773;-91.147;17
+Nueva División del Bayo (Guatemala);17.840;-92.489;16
+#MX;Tamaulipas
+Ciudad Gustavo Díaz Ordaz;26.232;-98.596;115
+División del Norte;22.393;-98.871;9
+División del Norte;24.801;-98.041;7
+#MX;Veracruz
+Juan Díaz Covarrubias;18.160;-95.187;61
+Salvador Díaz Mirón;19.787;-96.873;10
+Gustavo Díaz Ordaz;17.684;-94.330;10
+Cerrillos de Diaz;19.629;-96.725;10
+Salvador Díaz Mirón;20.175;-97.046;9
+San Diego;21.147;-98.192;7
+División del Norte (Santa Rosa);18.831;-96.728;6
+Chijol Diecisiete;22.252;-98.275;6
+#MX;Zacatecas
+Colonia Diez de Noviembre (El Campamento);22.615;-101.933;8
+#NA;Kavango East
+Divundu;-18.097;21.548;9
+#NE;Dosso Region
+Dioundiou;12.617;3.544;82
+#NG;Bauchi
+Dindima;10.226;10.151;134
+Disina;11.481;9.919;58
+#NG;Imo State
+Dikenafai;5.770;7.155;0
+#NI;Granada Department
+Diriomo;11.876;-86.052;101
+Diriá;11.884;-86.055;39
+#NI;Matagalpa Department
+San Dionisio;12.760;-85.850;39
+#NI;Nueva Segovia Department
+Dipilto;13.721;-86.506;5
+#NL;Drenthe
+Diever;52.854;6.318;22
+#NL;Gelderland
+Dieren;52.051;6.103;148
+Dinxperlo;51.864;6.487;82
+Nieuw-Dijk;51.933;6.156;8
+#NL;Groningen
+Diepswal;53.150;6.369;7
+#NL;Limburg
+Dieteren;51.077;5.846;7
+#NL;North Brabant
+Heeswijk-Dinther;51.651;5.475;80
+Dinteloord;51.635;4.369;51
+Diessen;51.476;5.175;28
+#NL;North Holland
+Dirkshorn;52.750;4.775;17
+#NL;Overijssel
+Diepenheim;52.200;6.556;19
+#NL;South Holland
+Dirksland;51.749;4.100;45
+#NP;Gandaki Pradesh
+Dihi;27.876;83.928;22
+#NP;Karnali Pradesh
+Kalikot District;29.102;81.680;0
+#NZ;Canterbury
+Diamond Harbour;-43.629;172.725;17
+#OM;Musandam Governorate
+Dib Dibba;26.198;56.258;50
+#PA;Chiriquí Province
+Divalá;8.413;-82.714;25
+Dolega District;8.567;-82.414;17
+#PA;Coclé
+Juan Díaz;8.461;-80.285;19
+San Juan de Dios;8.551;-80.226;4
+#PA;Colón
+Nombre de Dios;9.582;-79.468;9
+#PE;Amazonas
+El Parco District;-5.624;-78.476;0
+#PE;Junin
+Tres de Diciembre;-12.110;-75.246;0
+#PE;La Libertad
+Ciudad De Dios;-7.304;-79.477;7
+#PH;Autonomous Region in Muslim Mindanao
+Digal;6.753;124.796;68
+Dinganen;7.328;124.378;46
+Ditsaan;7.979;124.351;0
+#PH;Bicol Region
+Dimasalang;12.192;123.859;30
+Prieto Diaz;13.042;124.194;0
+#PH;Cagayan Valley
+Dicabisagan;17.082;122.416;35
+Dibuluan;16.519;121.765;24
+Dicamay;16.756;122.004;24
+Diamantina;16.918;121.627;24
+Divisoria;17.523;121.774;21
+Diffun;16.590;121.506;0
+#PH;Calabarzon
+Dinahican;14.717;121.717;71
+San Diego;14.042;120.626;35
+Guinayangan, Fourth District of Quezon;13.900;122.448;27
+San Diego;14.187;121.487;25
+#PH;Caraga
+Dinagat;9.956;125.593;26
+#PH;Central Luzon
+Dingalan;15.390;121.393;73
+Diliman Primero;15.025;120.952;38
+Digdig;15.949;120.978;35
+Dinalongan;16.140;121.957;0
+#PH;Central Visayas
+Canmaya Diot;9.938;124.094;26
+Dimiao;9.606;124.163;0
+#PH;Davao Region
+Digos;6.750;125.357;1161
+#PH;Eastern Visayas
+Tagbubungang Diot;11.126;124.403;25
+#PH;Ilocos
+Dingras;18.103;120.697;69
+Dilan;16.088;120.521;40
+Diaz;15.846;120.835;40
+#PH;Northern Mindanao
+Sultan Naga Dimaporo;7.796;123.715;60
+Dimaluna;8.122;123.799;32
+Dimayon;8.067;124.150;26
+#PH;Soccsksargen
+Digkilaan;8.251;124.317;43
+#PH;Western Visayas
+Dingle;10.999;122.671;62
+Dian-ay;10.833;123.550;32
+San Dionisio;11.271;123.096;31
+#PH;Zamboanga Peninsula
+Dimataling;7.534;123.374;43
+Diplahan;7.717;123.017;33
+La Dicha;7.676;123.002;27
+Dipolo;7.783;123.116;27
+Disod;8.261;123.017;21
+Dicayong;8.221;123.034;21
+#PK;Punjab
+Chak Sixty-five A Gugera Distributary;30.819;73.227;94
+Dinan Bashnoian Wala;29.766;73.266;75
+Dittewal;32.597;73.990;25
+#PK;Sindh
+Diplo;24.467;69.581;116
+Dil Sher Brohi;28.045;68.071;14
+#PR;Juana Díaz
+Juana Díaz;18.052;-66.507;94
+#PS;West Bank
+Dayr Dibwān;31.911;35.267;67
+#PY;San Pedro Department
+Veinticinco de Diciembre;-24.700;-56.550;8
+#PY;Ñeembucú Department
+General José Eduvigis Díaz;-27.202;-58.369;13
+#RO;Arad County
+Dieci;46.317;22.250;17
+#RO;Bacău County
+Dieneț;46.317;27.067;7
+#RO;Bihor County
+Diosig;47.300;22.000;65
+#RO;Bistrița-Năsăud County
+Dipșa;46.962;24.439;8
+#RO;Botoșani County
+Dimăcheni;47.911;26.546;12
+#RO;Buzău County
+Gura Dimienii;45.404;26.759;8
+#RO;Călărași County
+Dichiseni;44.233;27.533;18
+#RO;Dolj
+Dioşti;44.117;24.183;34
+#RO;Dâmbovița County
+Diaconești;45.093;25.453;5
+#RO;Harghita County
+Ditrău;46.817;25.517;59
+#RO;Olt
+Dienci;44.757;24.360;8
+#RO;Prahova
+Dițești;44.980;25.727;38
+#RO;Satu Mare County
+Dindești;47.534;22.382;8
+#RO;Sălaj County
+Dioșod;47.292;23.021;11
+#RO;Teleorman County
+Didești;44.217;24.883;5
+#RO;Timiș County
+Diniaș;45.651;21.006;10
+#RO;Vrancea
+Diocheți-Rediu;45.931;27.139;7
+#RO;Vâlcea County
+Diculești;44.594;23.990;7
+Dianu;45.086;23.943;6
+#RS;Central Serbia
+Dimitrovgrad;43.014;22.776;0
+#RU;Krasnodar Krai
+Divnomorskoye;44.502;38.134;59
+#RU;Krasnoyarsk Krai
+Dikson;73.508;80.529;11
+#RU;Nizhny Novgorod Oblast
+Diveyevo;55.041;43.248;64
+#RU;North Ossetia–Alania
+Digora;43.157;44.156;120
+#SC;La Digue and Inner Islands
+La Digue;-4.355;55.835;39
+#SE;Kronoberg
+Diö;56.633;14.217;9
+#SE;Västernorrland
+Dingersjö;62.275;17.380;9
+#SE;Västmanland
+Dingtuna;59.573;16.387;10
+#SE;Västra Götaland
+Diseröd;57.926;12.026;13
+Dingle;58.528;11.578;9
+#SI;Municipality of Divača
+Divača;45.685;13.970;14
+#SK;Banská Bystrica Region
+Divín;48.450;19.535;20
+#SK;Bratislava Region
+Dlhé diely;48.155;17.046;300
+#SK;Nitra Region
+Diakovce;48.135;17.842;24
+#SN;Fatick
+Diofior;14.190;-16.661;113
+Diakhao;14.463;-16.289;44
+#SN;Kolda
+Saré Yoba Diéga;12.766;-15.107;36
+#SN;Matam
+Diawara;15.022;-12.544;75
+#SN;Saint-Louis
+Polel Diaoubé;15.267;-13.000;30
+Diatar;16.634;-14.917;24
+Diambo;16.570;-14.846;6
+#SN;Sédhiou
+Diattakounda;12.570;-15.684;44
+Diana Malari;12.848;-15.250;31
+#SN;Ziguinchor
+Diouloulou;13.050;-16.600;59
+#SO;Mudug
+Diga gaw;5.699;48.466;23
+#ST;São Tomé Island
+Diogo Simão;0.315;6.694;7
+Diogo Vaz;0.317;6.498;6
+Torres Dias;0.307;6.696;6
+#SY;Rif-dimashq
+Ad Dīmās;33.587;36.093;0
+#TR;Adıyaman Province
+Dilektepe;38.029;38.515;7
+#TR;Afyonkarahisar Province
+Dikici;38.025;30.185;9
+Dipevler;38.732;31.099;6
+#TR;Aksaray
+Dikmen;38.165;34.110;7
+#TR;Antalya
+Dikmen;36.909;31.003;11
+Dirgenler;36.358;29.794;10
+Dikmen;36.971;31.783;8
+#TR;Bartın
+Dırazlar;41.487;32.303;7
+#TR;Bingöl
+Dikköy;38.840;40.646;8
+#TR;Bursa Province
+Dırazali;40.396;29.708;5
+#TR;Diyarbakır Province
+Dicle;38.366;40.065;130
+Dişlibaşak;37.671;39.986;8
+Diktepe;37.920;41.061;7
+Dibektaş;38.167;39.617;6
+#TR;Kars Province
+Digor;40.369;43.410;23
+Dikme;40.503;42.978;7
+#TR;Kocaeli
+Diliskelesi;40.776;29.527;109
+#TR;Konya
+Dinek;37.325;32.616;0
+#TR;Malatya
+Dilek;38.442;38.251;73
+#TR;Mardin
+Dikmen;37.090;40.415;7
+#TR;Niğde Province
+Dikilitaş;38.110;35.086;7
+#TR;Samsun
+Dikbıyık;41.221;36.615;13
+#TR;Siirt
+Dih;37.752;42.183;28
+Dikboğaz;37.695;42.108;9
+Dilektepe;38.075;41.827;2
+#TR;Sinop
+Dikmen;41.650;35.267;0
+#TR;Sivas
+Divriği;39.371;38.114;131
+Direkli;39.712;36.652;0
+#TR;İzmir Province
+Dikili;39.071;26.890;141
+#TR;Şırnak
+Dicle;37.289;42.067;17
+#UA;Chernihiv Oblast
+Dihtiari;50.583;32.770;13
+Mala Divytsia;50.686;32.182;0
+#UA;Chernivtsi
+Dibrivka;48.250;25.564;8
+Chervona Dibrova;48.133;25.933;7
+#UA;Dnipropetrovsk
+Didenkove;48.568;34.111;5
+#UA;Donetsk
+Nova Dilnytsya;48.001;37.796;35
+Dianivka;47.422;37.398;9
+#UA;Kyiv Oblast
+Didivshchyna;50.151;29.764;7
+Divychky;50.075;31.276;0
+#UA;Mykolaiv
+Dilnyche;47.421;31.873;6
+#UA;Poltava
+Dibrivka;50.038;33.515;10
+Dibrivka;50.471;33.589;10
+Dibrova;49.802;34.265;6
+#UA;Rivne Oblast
+Dibrivsk;51.690;26.146;17
+#UA;Zakarpattia
+Dilove;47.936;24.171;34
+Diula;48.034;23.080;14
+#UA;Zaporizhzhia
+Divnynske;46.655;35.564;7
+#UG;Central Region
+Kampala Central Division;0.325;32.575;0
+#US;Alaska
+Dillingham;59.040;-158.458;24
+Diamond Ridge;59.676;-151.558;12
+#US;Arizona
+Dilkon;35.385;-110.321;12
+#US;Arkansas
+Diaz;35.638;-91.265;12
+Dierks;34.119;-94.017;11
+Diamond City;36.465;-92.920;8
+#US;California
+Mission District;37.760;-122.419;472
+Discovery Bay;37.909;-121.600;134
+Diamond Springs;38.695;-120.815;110
+San Diego Country Estates;33.007;-116.784;101
+Dixon Lane-Meadow Creek;37.386;-118.415;26
+Fort Dick;41.868;-124.149;14
+Diablo;37.835;-121.958;12
+Diablo Grande;37.400;-121.263;8
+#US;Colorado
+Dillon;39.630;-106.043;10
+#US;Florida
+Black Diamond;28.912;-82.486;11
+#US;Hawaii
+Financial District;21.309;-157.861;16
+Diamond Head;21.263;-157.796;13
+Discovery Harbor;19.044;-155.632;12
+#US;Illinois
+Dixmoor;41.632;-87.661;36
+Diamond;41.289;-88.252;25
+Divernon;39.566;-89.657;12
+Dieterich;39.062;-88.380;6
+#US;Indiana
+Dillsboro;39.018;-85.059;13
+#US;Iowa
+Dike;42.464;-92.628;13
+#US;Kansas
+Dighton;38.482;-100.467;10
+#US;Kentucky
+Dixon;37.518;-87.690;9
+#US;Maine
+Dixmont;44.680;-69.163;11
+Dixfield;44.534;-70.456;11
+#US;Maryland
+District Heights;38.858;-76.889;61
+Dickeyville;39.319;-76.704;7
+#US;Massachusetts
+Dighton;41.814;-71.120;63
+#US;Michigan
+Dimondale;42.646;-84.649;12
+#US;Minnesota
+Dilworth;46.877;-96.703;44
+#US;Mississippi
+D'Iberville;30.426;-88.891;114
+Diamondhead;30.395;-89.364;81
+#US;Missouri
+Dixon;37.992;-92.094;15
+Diamond;36.995;-94.316;9
+#US;Montana
+Dillon;45.216;-112.638;42
+#US;New Mexico
+Dixon;36.199;-105.889;9
+#US;New York
+Financial District;40.708;-74.009;610
+Port Dickinson;42.133;-75.896;16
+#US;Ohio
+Dillonvale;39.218;-84.402;35
+Dillonvale;40.196;-80.775;6
+#US;Oklahoma
+Dickson;34.187;-96.984;13
+Dibble;35.033;-97.630;8
+Dill City;35.277;-99.135;6
+#US;Pennsylvania
+Dickson City;41.471;-75.608;59
+Dillsburg;40.111;-77.035;26
+#US;South Carolina
+Dillon;34.417;-79.371;67
+#US;Texas
+Diboll;31.187;-94.781;54
+San Diego;27.764;-98.239;44
+Dilley;28.667;-99.171;42
+Dimmitt;34.551;-102.312;42
+Dickens;33.622;-100.837;3
+#US;Virginia
+Dinwiddie;37.078;-77.587;0
+#US;Washington
+Dishman;47.660;-117.276;100
+Black Diamond;47.309;-122.003;44
+#US;Wisconsin
+Dickeyville;42.627;-90.592;10
+#US;Wyoming
+Diamondville;41.779;-110.538;7
+#UY;Rocha Department
+Dieciocho de Julio;-33.682;-53.553;10
+#VC;Saint George Parish
+Diamond;13.141;-61.168;20
+#VE;Carabobo
+San Diego;10.261;-67.954;0
+#VN;Hanoi
+Vân Đình;20.735;105.772;0
+Văn Điển;20.946;105.845;0
+#VN;Ho Chi Minh City (HCMC)
+Thị Trấn Long Điền;10.486;107.212;0
+#VN;Hưng Yên Province
+Diêm Điền;20.558;106.569;0
+#VN;Khanh Hoa
+Diên Khánh;12.255;109.093;0
+#VN;Lam Dong
+Di Linh;11.582;108.076;0
+#VN;Lạng Sơn Province
+Đình Lập;21.546;107.098;0
+#VN;Ninh Binh
+Phát Diệm;20.091;106.083;0
+Tam Điệp;20.156;105.917;0
+Yên Định;20.201;106.296;0
+#VN;Thai Nguyen
+Thị Trấn Đình Cả;21.752;106.075;38
+#VN;Điện Biên Province
+Điện Biên Đông;21.297;103.220;0
+Thị Trấn Điện Biên;21.260;103.034;0
+#YE;Ta‘izz
+Ad Dimnah;13.454;44.182;0
+#ZA;Gauteng
+Diepsloot;-25.933;28.012;3500
+#ZA;Mpumalanga
+Dingleydale A;-24.701;31.117;34
+Dirkiesdorp;-27.174;30.405;29
+Dingleydale B;-24.677;31.136;14
+
+dibai;Dubai;AE
+dibay;Dubai;AE
+di bai;Dubai;AE
+dirah;Dayrah;AE
+dinadzhpur;Dinajpur;BD
+dinajapura;Dinajpur;BD
+di wei nuo bo li si;Divinópolis;BR
+dibhinopolisa;Divinópolis;BR
+dihua;Ürümqi;CN
+dikhua;Ürümqi;CN
+di hua;Ürümqi;CN
+dieu keng;Zhaoqing;CN
+diong ik;Zhangye;CN
+diem thanh;Yancheng;CN
+dingsiang;Pingxiang;CN
+district de longgang;Longgang;CN
+diong de;Changzhi;CN
+dinsi;Dingxi;CN
+ding xi;Dingxi;CN
+diong ga gai;Zhangjiajie;CN
+dieu ciu;Chaozhou;CN
+diong sa;Changsha;CN
+dinghai qu;Zhoushan;CN
+ding hai;Zhoushan;CN
+diong ga kau;Zhangjiakou;CN
+dien cat;Yanji;CN
+diong chung;Changchun;CN
+diez de oktubre;Diez de Octubre;CU
+distretto di hamburg mitte;Hamburg-Mitte;DE
+distretto di eimsbuettel;Eimsbüttel;DE
+distretto di eimsbuttel;Eimsbüttel;DE
+distretto di altona;Altona;DE
+districte daltona;Altona;DE
+diseldorf;Düsseldorf;DE
+disseldorf;Düsseldorf;DE
+diuseldorfas;Düsseldorf;DE
+diao su duo er fu;Düsseldorf;DE
+diuseldorpi;Düsseldorf;DE
+disburga;Duisburg;DE
+diresideni;Dresden;DE
+distretto di hamburg nord;Hamburg-Nord;DE
+dinas jibwti;Djibouti;DJ
+diobuiti;Djibouti;DJ
+dilida;Blida;DZ
+dimyat;Damietta;EG
+dimuyato;Damietta;EG
+districte de leixample;Eixample;ES
+distrikt ensanche;Eixample;ES
+distrito eixample;Eixample;ES
+distrito del ensanche;Eixample;ES
+distrito latina;Latina;ES
+distrito carabanchel;Carabanchel;ES
+dirdabo;Dire Dawa;ET
+dire daba;Dire Dawa;ET
+dire daua;Dire Dawa;ET
+dire dewa;Dire Dawa;ET
+dire daoua;Dire Dawa;ET
+direaoua;Dire Dawa;ET
+diredavy;Dire Dawa;ET
+dirediua;Dire Dawa;ET
+dile dawa;Dire Dawa;ET
+district londonien d islington;Islington;GB
+dinedin;Edinburgh;GB
+di bi li si;Tbilisi;GE
+di yogyakarta;Yogyakarta;ID
+diblin;Dublin;IE
+difelin;Dublin;IE
+divlyn;Dublin;IE
+divlyn yiass;South Dublin;IE
+di lu pu;Tiruppur;IN
+di lu pa di;Tirupati;IN
+di lu nei er wei li;Tirunelveli;IN
+di lu ji la pa li;Tiruchirappalli;IN
+dilli;New Delhi;IN
+dindukkal;Dindigul;IN
+ding di gu er;Dindigul;IN
+dilhi;Delhi;IN
+dilli;Delhi;IN
+dil hi;Delhi;IN
+dili;Delhi;IN
+districte de bijapur;Vijayapura;IN
+didzioji noida;Greater Noida;IN
+dihuk;Dihok;IQ
+divanija;Al Diwaniyah;IQ
+diwaniya;Al Diwaniyah;IQ
+diwaniye;Al Diwaniyah;IQ
+diwaniyya;Al Diwaniyah;IQ
+dizful;Dezful;IR
+di zi fu lei;Dezful;IR
+di li ya si te;Trieste;IT
+ding tian;Machida;JP
+diao buke qiu;Chōfu;JP
+di hua na;Tijuana;MX
+diaz gutierrez;Soledad de Graciano Sánchez;MX
+diez gutierrez;Soledad de Graciano Sánchez;MX
+di er bao;Tilburg;NL
+didi novgorodi;Velikiy Novgorod;RU
+dimaejk;Damascus;SY
+dimaesq;Damascus;SY
+dimashk;Damascus;SY
+dimashq;Damascus;SY
+dimeshki esh sham;Damascus;SY
+dimishiq;Damascus;SY
+dimishku;Damascus;SY
+dimishq;Damascus;SY
+dimajk;Damascus;SY
+dimasq;Damascus;SY
+dimisqu;Damascus;SY
+dilok;Gaziantep;TR
+diarbekir;Diyarbakır;TR
+diarbekr;Diyarbakır;TR
+diari bekir;Diyarbakır;TR
+dijarbakir;Diyarbakır;TR
+dijarbakyr;Diyarbakır;TR
+dijarbekir;Diyarbakır;TR
+dikranakerd;Diyarbakır;TR
+diyarbakir;Diyarbakır;TR
+diyarbekir;Diyarbakır;TR
+diyarbekr;Diyarbakır;TR
+diyarbek r;Diyarbakır;TR
+diyaribakir;Diyarbakır;TR
+diyaribekir;Diyarbakır;TR
+diyar bak r;Diyarbakır;TR
+diyar bekir;Diyarbakır;TR
+di ya ba ke er;Diyarbakır;TR
+di arabakira;Diyarbakır;TR
+diarbakiri;Diyarbakır;TR
+diyaleubakileu;Diyarbakır;TR
+diyarabakira;Diyarbakır;TR
+diyarubakuru;Diyarbakır;TR
+distretto di neihu;Neihu;TW
+district de neihu;Neihu;TW
+distrik neihu;Neihu;TW
+dinec k;Donetsk;UA
+dinetsk;Donetsk;UA
+di nie bo luo jie er ren si ke;Kamyanske;UA
+district of columbia;Washington;US
+dironbourg;Baton Rouge;US
+dinas kansas;Kansas City;US
+dinas oklahoma;Oklahoma City;US
+di mo ina;Des Moines;US
+di mxyn;Des Moines;US
+dimoin;Des Moines;US
+di te lu;Detroit;US
+di thrx yt;Detroit;US
+ditara ita;Detroit;US
+diteuloiteu;Detroit;US
+dinas jersey;Jersey City;US
+didacopolis;San Diego;US
+distretto di viet yen;Việt Yên;VN
+di shi shi;Rạch Giá;VN
+dien ban;Điện Bàn;VN
+die baai;Gqeberha;ZA
+die bin;Durban;ZA
+diepslut;Diepsloot;ZA

@@ -1,0 +1,53 @@
+#KR;Gyeongsangbuk-do
+Hwanam;36.449;127.906;0
+#KR;Jeollanam-do
+Hwayang;34.708;127.613;0
+#KR;North Chungcheong
+Hwanggan;36.232;127.908;0
+
+hwambw;Huambo;AO
+hwbart;Hobart;AU
+hwrdnh;Hrodna;BY
+hwml;Homyel';BY
+hwangsan si;Huangshan;CN
+hwangshan;Huangshan;CN
+hwaiyin;Huai'an;CN
+hwaiansi;Huai'an;CN
+hwyzhw;Huizhou;CN
+hwayinhsien;Huayin;CN
+hwangshih;Huangshi;CN
+hwangseu si;Huangshi;CN
+hwangshy;Huangshi;CN
+hwangtsaopa;Xingyi;CN
+hwantsaopa;Xingyi;CN
+hwaihwa si;Huaihua;CN
+hwaibei si;Huaibei;CN
+hwayby;Huaibei;CN
+hwaining;Anqing;CN
+hwachwan;Jiamusi;CN
+hwanjen;Huanren;CN
+hwhhwt;Hohhot;CN
+hwhwt;Hohhot;CN
+hwang chau;Huanggang;CN
+hwang chow;Huanggang;CN
+hwangchow;Huanggang;CN
+hwang gang si;Huanggang;CN
+hwangang;Huanggang;CN
+hwlghwyn;Holguín;CU
+hwlgwyn;Holguín;CU
+hwlgwyyn;Holguín;CU
+hwng kwng;Hong Kong;HK
+hwng qwng;Hong Kong;HK
+hwngh kwngh;Hong Kong;HK
+hwnj kwnj;Hong Kong;HK
+hwspt;Hosapete;IN
+hwaseong;Hwaseong-si;KR
+hwankayw;Huancayo;PE
+hwpwp;Al Hufūf;SA
+hwms;Homs;SY
+hwrlybqh;Horlivka;UA
+hwrlyfka;Horlivka;UA
+hwntynghtwn bytsh;Huntington Beach;US
+hwnwlwlw;Honolulu;US
+hw z y myn syty;Ho Chi Minh City;VN
+hwyh;Huế;VN

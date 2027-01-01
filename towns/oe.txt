@@ -1,0 +1,213 @@
+#AR;Rio Negro
+Barrio Costa Oeste;-39.028;-67.841;11
+#AT;Lower Austria
+Oehling;48.100;14.800;12
+Oeynhausen;47.985;16.292;12
+Oed;48.183;14.883;8
+#AT;Styria
+Oedt bei Feldbach;46.936;15.865;7
+#AT;Tyrol
+Oetz;47.200;10.900;24
+#AT;Upper Austria
+Oedt;48.213;14.210;30
+Oepping;48.603;13.946;4
+#BE;Flanders
+Oedelem;51.170;3.338;64
+Oelegem;51.213;4.598;49
+Oevel;51.138;4.905;36
+Oetingen;50.773;4.064;22
+Oeselgem;50.938;3.432;19
+Oekene;50.918;3.157;17
+#BE;Wallonia
+Oeudeghien;50.678;3.712;8
+#BR;Minas Gerais
+São Sebastião do Oeste;-20.276;-45.005;88
+Limeira do Oeste;-19.551;-50.581;87
+#BR;Paraná
+Santa Izabel do Oeste;-25.821;-53.484;141
+Santa Tereza do Oeste;-25.053;-53.617;132
+Santa Maria do Oeste;-24.939;-51.871;99
+Vera Cruz do Oeste;-25.058;-53.877;82
+Tuneiras do Oeste;-23.871;-52.876;81
+Formosa do Oeste;-24.293;-53.312;76
+Ouro Verde do Oeste;-24.773;-53.904;68
+Entre Rios do Oeste;-24.706;-54.245;46
+Iracema do Oeste;-24.428;-53.355;23
+#BR;Rio Grande do Norte
+São Francisco do Oeste;-5.975;-38.152;42
+São Francisco do Oeste;-5.999;-38.171;0
+#BR;Rondônia
+Itapuã do Oeste;-9.186;-63.185;85
+Novo Horizonte do Oeste;-11.710;-62.000;77
+Pimenteiras do Oeste;-13.481;-61.047;0
+#BR;Santa Catarina
+Rio do Oeste;-27.192;-49.797;77
+São João do Oeste;-27.099;-53.592;63
+União do Oeste;-26.761;-52.855;28
+Bom Jesus do Oeste;-26.690;-53.098;22
+Iporã do Oeste;-26.988;-53.535;0
+#CH;Solothurn
+Oensingen;47.288;7.716;46
+#CH;Zurich
+Zürich (Kreis 11) / Oerlikon;47.408;8.543;179
+Oetwil;47.270;8.720;49
+Oetwil / Zelgliacker;47.274;8.721;7
+Oetwil / Vogelsang;47.266;8.727;6
+Oetwil / Oetwil an der Limmat;47.428;8.395;5
+#DE;Baden-Wurttemberg
+Oedheim;49.240;9.253;59
+#DE;Bavaria
+Oerlenbach;50.150;10.133;54
+Oettingen in Bayern;48.953;10.605;53
+#DE;Lower Saxony
+Groß Oesingen;52.648;10.464;20
+Oerel;53.483;9.061;19
+Oetzen;52.959;9.081;14
+Oederquart;53.803;9.237;13
+Oetzen;53.019;10.676;0
+#DE;North Rhine-Westphalia
+Oestrich;51.564;7.371;62
+Oespel;51.486;7.383;43
+#DE;Rheinland-Pfalz
+Oelsberg;50.199;7.837;5
+#DE;Saxony
+Oelsnitz;50.415;12.169;127
+Oelsnitz;50.726;12.701;123
+Oederan;50.861;13.172;71
+#DE;Saxony-Anhalt
+Oebisfelde;52.434;10.989;73
+Oechlitz;51.323;11.762;6
+#DE;Schleswig-Holstein
+Oeversee;54.700;9.433;20
+Oelixdorf;53.927;9.564;17
+Oersdorf;53.839;9.991;9
+Oevenum;54.710;8.532;5
+Oersberg;54.675;9.844;3
+Oesterdeichstrich;54.160;8.895;3
+Oesterwurth;54.217;8.983;3
+Oeschebüttel;53.989;9.721;2
+Oering;53.825;10.150;0
+#DE;Thuringia
+Oettersdorf;50.600;11.817;9
+Oechsen;50.745;10.063;7
+Oepfershausen;50.641;10.241;5
+Oettern;50.923;11.358;2
+#ES;Castille and León
+Oencia;42.548;-6.969;6
+#FR;Grand Est
+Œting;49.173;6.915;19
+Oermingen;49.000;7.129;13
+Œuilly;49.067;3.800;6
+#FR;New Aquitaine
+Oeyreluy;43.672;-1.080;16
+#ID;East Nusa Tenggara
+Oetuke;-9.991;124.554;0
+Oesao;-10.120;123.811;0
+Oesapa;-10.149;123.647;0
+Oelamasi;-10.064;123.879;0
+Oekabiti;-10.215;123.825;0
+Oebelo;-10.110;123.753;0
+Oekiu;-10.069;124.302;0
+Oenak;-9.561;124.502;0
+Oemau;-10.934;122.848;0
+Oebou;-10.899;122.943;0
+Oelaba;-10.754;122.912;0
+Oetutulul;-10.773;122.987;0
+Oebaffok Satu;-10.814;122.983;0
+Oehandi Utara;-10.852;122.954;0
+Oemaulain;-10.752;123.033;0
+Oebatu;-10.814;123.013;0
+Oelunggu Satu;-10.730;123.066;0
+Oele;-10.785;123.159;0
+Oesuti Dua;-10.616;123.309;0
+Oenesu;-10.262;123.568;0
+Oematnunu;-10.293;123.538;0
+Oetete;-10.165;123.587;0
+Oeba;-10.159;123.592;0
+Oebufu;-10.179;123.621;0
+Oebobo;-10.168;123.599;0
+Oepura;-10.189;123.608;0
+Oeri’u;-10.310;123.700;0
+Oesain;-10.353;123.741;0
+Oeltua;-10.214;123.676;0
+Oehani;-10.231;123.710;0
+Oekuu;-10.327;123.788;0
+Oeteta;-10.013;123.756;0
+Oelbiteno;-9.925;123.843;0
+Oenaek;-10.035;123.923;0
+Oenuntono;-10.092;124.069;0
+Oemofa;-10.088;124.115;0
+Oehumusu;-9.940;124.198;0
+Oebai;-9.983;124.185;0
+Oemanu;-9.925;124.284;0
+Oenunu;-9.854;124.253;0
+Oekamusa;-9.875;124.306;0
+Oeana;-9.868;124.258;0
+Oefau;-9.849;124.296;0
+Oekefan;-9.861;124.290;0
+Oepuah;-9.871;124.302;0
+Oepula;-9.873;124.337;0
+Oebesa;-9.867;124.290;0
+Oefatu;-9.854;124.415;0
+Oemollo;-9.709;124.256;0
+Oeoh;-9.737;124.485;0
+Oelet;-9.707;124.533;0
+Oetua;-9.684;124.605;0
+Oeekam;-9.709;124.589;0
+Oesapi;-9.718;124.610;0
+Oesena;-9.555;124.291;0
+Oenaek;-9.551;124.295;0
+Oenaik;-9.570;124.356;0
+Oenam;-9.595;124.332;0
+Oebaki;-9.554;124.385;0
+Oelbanu;-9.706;123.899;0
+Oepula;-9.799;124.016;0
+Oenenas;-9.676;124.012;0
+Oehala;-9.682;124.248;0
+Oekero;-10.156;124.050;0
+Oehaunu;-10.057;124.129;0
+Oetaman;-10.046;124.181;0
+Oelui;-9.954;124.463;0
+Oefau;-9.906;124.531;0
+Oeekam;-9.948;124.514;0
+Oeleon;-9.791;124.577;0
+Oenpeotnai;-9.852;124.571;0
+Oebubun;-9.859;124.601;0
+Oefenu;-9.757;124.674;0
+Oenopu;-9.872;124.705;0
+Oetotom;-9.843;124.721;0
+Oesoot;-9.726;124.722;0
+Oeleu;-9.746;124.741;0
+Oeleno;-9.621;124.738;0
+#KR;Gyeongsangnam-do
+Oepo;34.940;128.717;0
+#KR;Jeollanam-do
+Oeseo;34.914;127.277;0
+#LU;Luxembourg
+Oetrange;49.596;6.260;10
+#MX;Jalisco
+San Sebastián del Oeste;20.762;-104.853;7
+#NL;Friesland
+Oentsjerk;53.250;5.900;21
+#NL;Gelderland
+Oene;52.344;6.049;6
+#NL;North Brabant
+Oerle;51.423;5.372;20
+#NL;North Holland
+Den Oever;52.934;5.031;21
+#PH;Western Visayas
+Balibagan Oeste;10.800;122.517;23
+#RO;Arges
+Oeștii Pământeni;45.252;24.657;14
+Oeștii Ungureni;45.253;24.649;10
+#US;Iowa
+Oelwein;42.673;-91.913;62
+
+oeremce;Ürümqi;CN
+oeskemen;Öskemen;KZ
+oeseukemen;Öskemen;KZ
+oestra jerusalem;East Jerusalem;PS
+oeljanofsk;Ulyanovsk;RU
+oeljanovsk;Ulyanovsk;RU
+oefa;Ufa;RU
+oelan oede;Ulan-Ude;RU

@@ -1,0 +1,11 @@
+#AT;Salzburg
+Bsuch;47.401;12.838;9
+
+bskrh;Biskra;DZ
+bskrt;Biskra;DZ
+bsaw;Bissau;GW
+bsht;Pest;HU
+bsrh;Basrah;IQ
+bsrt;Basrah;IQ
+bshkyk;Bishkek;KG
+bskwf;Pskov;RU

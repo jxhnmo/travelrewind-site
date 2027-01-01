@@ -1,0 +1,28 @@
+#BG;Sliven
+Tvarditsa;42.700;25.900;65
+#CZ;South Moravian
+Tvrdonice;48.760;16.994;21
+Tvarožná;49.192;16.771;12
+Tvarožná Lhota;48.877;17.359;9
+#FO;Suðuroy
+Tvøroyri;61.556;-6.811;9
+#HR;County of Osijek-Baranja
+Tvrđavica;45.571;18.676;6
+#MD;Taraclia
+Tvardița;46.148;28.965;58
+#NO;Agder
+Tvedestrand;58.622;8.931;61
+Tveit;58.234;8.122;14
+#SE;Blekinge
+Tving;56.305;15.471;5
+#SE;Halland
+Tvååker;57.041;12.399;26
+#SK;Nitra Region
+Tvrdošovce;48.094;18.067;51
+#SK;Prešov Region
+Nižný Tvarožec;49.361;21.186;5
+#SK;Žilina Region
+Tvrdošín;49.337;19.556;88
+#UA;Lviv
+Tvirzha;49.803;23.236;6
+
