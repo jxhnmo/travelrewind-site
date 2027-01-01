@@ -1,17 +1,17 @@
-import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=22efefe3";
-import { Tiles, Globe } from "./globe.js?v=22efefe3";
-import { build, cityFinder } from "./story.js?v=22efefe3";
-import { placeSearch } from "./search.js?v=22efefe3";
-import { painter } from "./draw.js?v=22efefe3";
-import { make, codec } from "./export.js?v=22efefe3";
-import { gcd } from "./parse.js?v=22efefe3";
-import { count, start } from "./count.js?v=22efefe3";
+import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=f27e8343";
+import { Tiles, Globe } from "./globe.js?v=f27e8343";
+import { build, cityFinder } from "./story.js?v=f27e8343";
+import { placeSearch } from "./search.js?v=f27e8343";
+import { painter } from "./draw.js?v=f27e8343";
+import { make, codec } from "./export.js?v=f27e8343";
+import { gcd } from "./parse.js?v=f27e8343";
+import { count, start } from "./count.js?v=f27e8343";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=22efefe3", { type: "module" });
+const worker = new Worker("worker.js?v=f27e8343", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
@@ -92,7 +92,7 @@ async function rebuild() {
   if (!finder) await load();
   const mine = ++turn;
   const [w, h] = size(), k = 540 / Math.min(w, h), cv = $("view");
-  let mv, from, to, places = false, all = [], named = finder, area;
+  let mv, from, to, places = false, rows = [], named = finder, area;
   if (!source) {
     from = +new Date(YEAR, 0, 1);
     to = +new Date(YEAR + 1, 0, 1);
@@ -103,10 +103,10 @@ async function rebuild() {
     const d = new Date(+$("to").value);
     to = Math.min(+new Date(d.getFullYear(), d.getMonth() + 1, 1), Date.now());
     if (to <= from) throw new Error("The end month is before the start month.");
-    ({ mv, places, all = [] } = await ask({ from, to, privacy: $("hide").checked, ...picks() }));
+    ({ mv, places, rows = [] } = await ask({ from, to, privacy: $("hide").checked, ...picks() }));
     if (mine !== turn) return;
   }
-  drawSpots(all, from, to);
+  drawSpots(rows, from, to);
   if (places) named = { near: (p) => extra.find((q) => q.on && gcd(q.p, p) < 0.01) || finder.near(p) };
   const s = build({ mv, title: $("title").value.trim() || `My ${new Date(from).getFullYear()}`, seconds: +pick("len"), vertical: h > w, names: named, from, to, km: pick("unit") === "km", places, area });
   story = s;
@@ -131,58 +131,104 @@ async function rebuild() {
   window.story = story;
 }
 
-const flips = new Map();
-let extra = [];
-const picks = () => {
-  const f = [...flips.values()], pts = (on) => f.filter((x) => x.on === on).flatMap((x) => x.pts);
-  return { skip: pts(false), keep: pts(true), extra: extra.filter((q) => q.on).map(({ p, t }) => ({ p, t })) };
+let change = {}, extra = [], filter = "all", kept = new Set(), editing = null, latest = null;
+const picks = () => ({ change, extra: extra.filter((q) => q.on).map(({ p, a, b }) => ({ p, a, b })) });
+const noon = (v) => {
+  const [y, m, d] = v.split("-");
+  return Math.min(+new Date(y, m - 1, d, 12), Date.now() - 1);
 };
-const dated = (t) => new Date(t).toLocaleDateString("en-US", { month: "short", day: "numeric" });
-function drawSpots(all, from, to) {
-  const rows = new Map();
-  for (const q of all) {
-    const n = finder.near(q.p) || { name: "Unnamed place", region: q.p.map((v) => v.toFixed(1)).reverse().join(", ") }, key = `${n.name}, ${n.region}`, had = rows.get(key);
-    if (!had) rows.set(key, { key, name: n.name, region: n.region, n: q.n, t: q.t, on: q.on, auto: q.auto, pts: [q.p] });
-    else Object.assign(had, { n: had.n + q.n, on: had.on || q.on, auto: had.auto && q.auto, t: Math.min(had.t, q.t) }).pts.push(q.p);
-  }
-  const mine = extra.filter((q) => q.t >= from && q.t < to).map((q) => ({ key: `added ${q.id}`, name: q.name, region: q.region, t: q.t, on: q.on, own: q }));
-  const list = [...rows.values(), ...mine].sort((a, b) => !!b.auto - !!a.auto || a.t - b.t), held = document.activeElement?.dataset?.key;
+const el = (tag, props = {}, ...kids) => {
+  const e = Object.assign(document.createElement(tag), props);
+  e.append(...kids);
+  return e;
+};
+async function alter(apply, undo) {
+  apply();
+  await refresh();
+  if (!$("make").disabled) return true;
+  undo();
+  await refresh();
+  oops(new Error("A video needs at least two places that aren't next to each other."));
+}
+function datePair(a, b) {
+  const [from, to] = [latest.from, latest.to].map((t, i) => day(t - i)), one = el("input", { type: "date", value: a, min: from, max: to, required: true }), two = el("input", { type: "date", value: b, min: a || from, max: to, required: true }), note = el("p", { className: "note", hidden: true });
+  note.setAttribute("role", "status");
+  const say = (v) => new Date(v + "T12:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+  const check = () => {
+    const wrong = [one, two].some((x) => x.value && (x.value < from || x.value > to)), back = one.value && two.value && two.value < one.value;
+    note.hidden = !wrong && !back;
+    note.textContent = wrong ? `Pick dates from ${say(from)} to ${say(to)}.` : back ? "The last day is before the first day." : "";
+    return !!one.value && !!two.value && !wrong && !back;
+  };
+  one.addEventListener("change", () => {
+    if (one.value && (!two.value || two.value < one.value)) two.value = one.value;
+    two.min = one.value || from;
+    one.dispatchEvent(new Event("input", { bubbles: true }));
+  });
+  return { one, two, check, box: el("div", {}, el("div", { className: "pair" }, el("label", { className: "field" }, "First day", one), el("label", { className: "field" }, "Last day", two)), note) };
+}
+function drawSpots(rows, from, to) {
+  latest = { rows, from, to };
+  const many = new Date(from).getFullYear() !== new Date(to - 1).getFullYear(), F = { month: "short", day: "numeric", ...(many && { year: "numeric" }) }, show = (t) => new Date(t).toLocaleDateString("en-US", F);
+  const list = [
+    ...rows.map((q) => ({ ...q, ...(finder.near(q.p) || { name: "Unnamed place", region: q.p.map((v) => v.toFixed(1)).reverse().join(", ") }), p: q.p, key: `photo ${q.id}` })),
+    ...extra.filter((q) => q.b >= from && q.a < to).map((q) => ({ ...q, key: `added ${q.id}`, own: q })),
+  ].sort((x, y) => x.a - y.a);
+  const box = $("spotList"), top = box.scrollTop, held = document.activeElement?.dataset?.key, ons = list.filter((q) => q.on).length;
   $("spots").hidden = !list.length;
-  $("spotCount").textContent = `${list.filter((q) => q.on).length} of ${list.length}`;
-  $("when").min = day(from);
-  $("when").max = day(to - 1);
-  $("spotList").replaceChildren(...list.map((q) => {
-    const li = document.createElement("li"), l = document.createElement("label"), name = document.createElement("span"), small = document.createElement("small"), c = document.createElement("input");
-    name.textContent = q.name;
-    small.textContent = `${q.region} · ${q.own ? `added for ${dated(q.t)}` : `${q.n} photo${s(q.n)}`}${q.auto && !q.on ? ". Off because it may be someone else's photo or a wrong location." : ""}`;
-    name.append(small);
-    c.type = "checkbox";
-    c.setAttribute("role", "switch");
-    c.setAttribute("aria-label", q.name);
-    c.setAttribute("aria-description", small.textContent);
-    c.dataset.key = q.key;
-    c.checked = q.on;
-    c.onchange = async (e) => {
-      e.stopPropagation();
-      const set = (on) => {
-        if (q.own) return (q.own.on = on);
-        for (const [k, f] of flips) if (f.pts.some((a) => q.pts.some((b) => gcd(a, b) < 12))) flips.delete(k);
-        flips.set(q.key, { on, pts: q.pts });
-      };
-      const on = c.checked;
-      set(on);
-      await refresh();
-      if (on || !$("make").disabled) return;
-      set(true);
-      await refresh();
-      oops(new Error("A video needs at least two places that aren't next to each other."));
+  for (const [id, n] of [["seeAll", list.length], ["seeOn", ons], ["seeOff", list.length - ons]]) $(id).textContent = n;
+  const visible = list.filter((q) => filter === "all" || q.on === (filter === "on") || kept.has(q.key));
+  kept = new Set(filter === "all" ? [] : visible.map((q) => q.key));
+  box.replaceChildren(...visible.map((q) => {
+    const dates = show(q.a) === show(q.b) ? show(q.a) : `${show(q.a)} to ${show(q.b)}`, why = q.auto && !q.on ? "Off because it may be someone else's photo or a wrong location." : "";
+    const small = el("small", {}, `${q.region} · ${q.own ? "added by you" : `${q.n} photo${s(q.n)}`}`), flip = el("input", { type: "checkbox", checked: q.on });
+    const when = el("button", { type: "button", className: "link", textContent: dates });
+    flip.setAttribute("role", "switch");
+    flip.setAttribute("aria-label", `${q.name}, ${dates}`);
+    flip.dataset.key = q.key;
+    when.dataset.key = `${q.key} dates`;
+    when.setAttribute("aria-label", `Change dates for ${q.name}, ${dates}`);
+    when.setAttribute("aria-expanded", editing === q.key);
+    const set = (v) => {
+      if (q.own) Object.assign(q.own, v);
+      else change = { ...change, [q.id]: { ...change[q.id], ...v } };
     };
-    l.append(name, c);
-    li.append(l);
+    flip.onchange = () => alter(() => set({ on: flip.checked }), () => set({ on: q.on }));
+    when.onclick = () => {
+      editing = editing === q.key ? null : q.key;
+      redraw();
+    };
+    const li = el("li", {}, el("div", { className: "row" }, el("label", {}, el("span", {}, q.name, small, ...(why ? [el("small", {}, why)] : [])), flip), when));
+    if (editing === q.key) {
+      const d = datePair(day(Math.max(q.a, from)), day(Math.min(q.b, to - 1))), save = el("button", { type: "button", className: "main", textContent: "Save dates" }), old = { on: q.on, a: q.own || q.moved ? q.a : null, b: q.own || q.moved ? q.b : null };
+      const go = (v) => {
+        editing = null;
+        alter(() => set(v), () => set(old));
+      };
+      d.box.addEventListener("input", () => (save.disabled = !d.check()));
+      save.onclick = () => d.check() && go({ on: true, a: noon(d.one.value), b: noon(d.two.value) });
+      const other = q.own ? el("button", { type: "button", className: "plain", textContent: "Delete this place" }) : q.moved ? el("button", { type: "button", className: "plain", textContent: "Use the photo dates" }) : null;
+      if (other) other.onclick = () => {
+        if (!q.own) return go({ a: null, b: null });
+        const before = extra;
+        editing = null;
+        alter(() => (extra = extra.filter((x) => x !== q.own)), () => (extra = before));
+      };
+      li.append(el("div", { className: "edit" }, d.box, save, ...(other ? [other] : [])));
+    }
     return li;
   }));
-  if (held) [...$("spotList").querySelectorAll("input")].find((c) => c.dataset.key === held)?.focus({ preventScroll: true });
+  if (!visible.length) box.append(el("li", { className: "note none", textContent: filter === "off" ? "Nothing is switched off." : "Nothing is switched on." }));
+  box.scrollTop = top;
+  if (held) [...box.querySelectorAll("[data-key]")].find((x) => x.dataset.key === held)?.focus({ preventScroll: true });
 }
+const redraw = () => latest && drawSpots(latest.rows, latest.from, latest.to);
+for (const x of document.querySelectorAll("input[name=see]")) x.onchange = () => {
+  filter = x.value;
+  kept = new Set();
+  redraw();
+  $("spotList").scrollTop = 0;
+};
 const day = (t) => {
   const d = new Date(t), two = (v) => String(v).padStart(2, "0");
   return `${d.getFullYear()}-${two(d.getMonth() + 1)}-${two(d.getDate())}`;
@@ -445,43 +491,57 @@ const spot = combo($("spot"), $("spotHits"), $("spotNone"), (h) => {
   $("spot").value = h.name;
   canAdd();
 });
+let days = null;
 const canAdd = () => {
-  const w = $("when"), say = (v) => new Date(v + "T12:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }), out = w.value && !w.validity.valid;
-  $("addSpot").disabled = !found || !w.value || !!out;
-  $("whenNote").hidden = !out;
-  $("whenNote").textContent = out ? `Pick a date from ${say(w.min)} to ${say(w.max)}.` : "";
+  const ok = days?.check();
+  $("addSpot").disabled = !found || !ok;
+};
+const pickDays = () => {
+  days = latest && datePair(days?.one.value || "", days?.two.value || "");
+  $("addDates").replaceChildren(...(days ? [days.box] : []));
+  canAdd();
+};
+const blank = () => {
+  found = days = null;
+  spot.clear();
+  pickDays();
 };
 const forget = () => {
-  flips.clear();
+  change = {};
   extra = [];
-  found = null;
-  spot.clear();
-  $("when").value = "";
-  canAdd();
+  filter = "all";
+  kept = new Set();
+  editing = latest = null;
+  document.querySelector("input[name=see][value=all]").checked = true;
   $("spots").open = $("addOne").open = false;
+  blank();
 };
+$("spots").addEventListener("change", (e) => e.stopPropagation());
 $("spots").addEventListener("keydown", (e) => {
   if (e.key !== "Enter" || e.target.tagName !== "INPUT") return;
   e.preventDefault();
-  if (e.target === $("when")) $("addSpot").click();
+  if (e.target.type === "date") e.target.closest(".edit, #addOne").querySelector(".main").click();
 });
 $("spot").addEventListener("input", () => {
   found = null;
   canAdd();
 });
-$("when").oninput = canAdd;
-for (const n of ["spot", "when"]) $(n).addEventListener("change", (e) => e.stopPropagation());
+$("addDates").addEventListener("input", canAdd);
 $("addSpot").onclick = async () => {
-  const [y, m, d] = $("when").value.split("-");
-  extra.push({ ...found, id: ++made, on: true, t: Math.min(+new Date(y, m - 1, d, 12), Date.now() - 1) });
-  found = null;
-  spot.clear();
-  $("when").value = "";
-  canAdd();
+  const id = ++made;
+  extra.push({ ...found, id, on: true, a: noon(days.one.value), b: noon(days.two.value) });
   $("addOne").open = false;
+  blank();
+  if (filter === "off") (filter = "all"), (document.querySelector("input[name=see][value=all]").checked = true);
   await refresh();
+  const row = $("spotList").querySelector(`[data-key="added ${id}"]`)?.closest("li");
+  if (row) $("spotList").scrollTop += row.getBoundingClientRect().top - $("spotList").getBoundingClientRect().top - 60;
 };
-$("addOne").addEventListener("toggle", () => $("addOne").open && moreTowns());
+$("addOne").addEventListener("toggle", () => {
+  if (!$("addOne").open) return;
+  pickDays();
+  moreTowns();
+});
 async function moreTowns() {
   if (towns && towns !== "failed") return;
   towns = "loading";

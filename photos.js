@@ -1,4 +1,4 @@
-import { gcd } from "./parse.js?v=22efefe3";
+import { gcd } from "./parse.js?v=f27e8343";
 
 const text = (v, a, n) => {
   let s = "";
@@ -206,31 +206,34 @@ const blur = (p) => {
   return [Math.max(-180, Math.min(180, Math.round(p[0] / w) * w)), lat];
 };
 
-export function photoMoves(list, from, to, privacy, { skip = [], keep = [], extra = [] } = {}) {
-  const mine = list.filter((x) => x.t >= from && x.t < to), mv = [], found = new Map();
-  areas(list);
-  const at = (a) => (privacy && !a.own ? blur(a.p) : a.p), near = (l, a) => l.some((p) => gcd(p, a.p) < 12);
-  const sure = new Set(steady(visits(mine), mine.length >= 500).flatMap((v) => v.items));
-  for (const q of mine) {
-    const a = q.area;
-    if (!found.has(a)) found.set(a, { p: at(a), n: 0, auto: true, on: false, t: q.t, off: near(skip, a), keep: near(keep, a) });
-    const f = found.get(a);
-    f.n++;
-    if (sure.has(q)) f.auto = false;
+const plans = new WeakMap();
+function plan(list) {
+  if (!plans.has(list)) {
+    areas(list);
+    const raw = visits(list), good = steady([...raw], list.length >= 500), sure = new Set(good.flatMap((v) => v.items));
+    plans.set(list, [...good.map((v) => ({ v, auto: false })), ...raw.filter((v) => !sure.has(v.items[0])).map((v) => ({ v, auto: true }))].sort((a, b) => a.v.a - b.v.a));
   }
-  const use = mine.filter((q) => {
-    const f = found.get(q.area), on = !f.off && (sure.has(q) || (f.auto && f.keep));
-    if (on) f.on = true;
-    return on;
+  return plans.get(list);
+}
+
+export function photoMoves(list, from, to, privacy, { change = {}, extra = [] } = {}) {
+  const at = (a) => (privacy && !a.own ? blur(a.p) : a.p), mv = [], fixed = [];
+  const fix = (area, a, b, n) => (a = Math.max(a, from)) <= (b = Math.min(b, to - 1)) && fixed.push({ area, a, b, t: b, n, items: [], p: area.p, hi: a + 12 * HOUR, lo: b - 12 * HOUR });
+  const rows = plan(list).map(({ v, auto }, id) => {
+    const c = change[id] || {}, moved = c.a != null;
+    return { id, v, auto, moved, on: c.on ?? !auto, a: moved ? c.a : v.a, b: moved ? c.b : v.b };
   });
-  for (const { p, t } of extra) if (t >= from && t < to) use.push({ p, t, area: { p, own: true }, lo: t - 12 * HOUR, hi: t + 12 * HOUR });
-  const stops = visits(use.sort((a, b) => a.t - b.t));
+  for (const r of rows) if (r.on && r.moved) fix(r.v.area, r.a, r.b, r.v.n);
+  for (const { p, a, b } of extra) fix({ p, own: true }, a, b, 1);
+  const use = rows.filter((r) => r.on && !r.moved).flatMap((r) => r.v.items).filter((q) => q.t >= from && q.t < to && !fixed.some((f) => q.t > f.a && q.t < f.b));
+  const stops = visits([...use, ...fixed].sort((x, y) => (x.a ?? x.t) - (y.a ?? y.t)));
+  stops.forEach((v, i) => stops[i + 1] && (v.b = Math.min(v.b, stops[i + 1].a)));
   for (let i = 1; i < stops.length; i++) {
     const a = stops[i - 1], b = stops[i], D = gcd(a.area.p, b.area.p), gap = Math.max(b.hi - a.lo, 6e4);
     const type = D > 3000 || (D > 1000 && (D * HOUR) / gap > 250) ? "fly" : "move";
     mv.push({ a: Math.max(a.b, b.a - (type === "fly" ? D / 800 + 1 : D / 80) * HOUR), b: b.a, type, km: D, pts: [at(a.area), at(b.area)] });
   }
-  return { mv, places: true, all: [...found.values()].map(({ p, n, auto, on, t }) => ({ p, n, auto, on, t })) };
+  return { mv, places: true, rows: rows.filter((r) => r.b >= from && r.a < to).map(({ id, v, auto, moved, on, a, b }) => ({ id, p: at(v.area), n: v.n, auto, moved, on, a, b })) };
 }
 
 export function photoMonths(list) {
