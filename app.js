@@ -1,17 +1,18 @@
-import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=69760737";
-import { Tiles, Globe } from "./globe.js?v=69760737";
-import { build, cityFinder } from "./story.js?v=69760737";
-import { placeSearch, part } from "./search.js?v=69760737";
-import { painter } from "./draw.js?v=69760737";
-import { make, codec } from "./export.js?v=69760737";
-import { gcd } from "./parse.js?v=69760737";
-import { count, start } from "./count.js?v=69760737";
+import { MAP, MARK, CREDIT, SHORTCUT } from "./config.js?v=b72bc7f9";
+import { Tiles, Globe } from "./globe.js?v=b72bc7f9";
+import { build, cityFinder } from "./story.js?v=b72bc7f9";
+import { placeSearch, part } from "./search.js?v=b72bc7f9";
+import { painter } from "./draw.js?v=b72bc7f9";
+import { make, codec } from "./export.js?v=b72bc7f9";
+import { gcd } from "./parse.js?v=b72bc7f9";
+import { count, start } from "./count.js?v=b72bc7f9";
+import { grab } from "./net.js?v=b72bc7f9";
 
 const $ = (id) => document.getElementById(id);
 const phone = matchMedia("(pointer:coarse)").matches;
 const tiles = new Tiles(MAP);
 const opt = { mark: MARK, credit: CREDIT, small: phone };
-const worker = new Worker("worker.js?v=69760737", { type: "module" });
+const worker = new Worker("worker.js?v=b72bc7f9", { type: "module" });
 const calls = new Map();
 worker.onmessage = ({ data }) => {
   const c = calls.get(data.id);
@@ -29,7 +30,7 @@ const ask = (m, tell) => new Promise((a, b) => {
   worker.postMessage({ ...m, id: seq });
 });
 
-let finder, story, art, globe, source = null, playing = !matchMedia("(prefers-reduced-motion:reduce)").matches, T = 0, last = 0, busy = false, links = [], video = null, redo = 0, halt = false;
+let finder, story, art, globe, source = null, playing = !matchMedia("(prefers-reduced-motion:reduce)").matches, T = 0, last = 0, busy = false, links = [], video = null, redo = 0, halt = false, cancel = () => {};
 
 const DAY = 864e5;
 function trip(stops, from, to) {
@@ -73,9 +74,9 @@ const towns = new Map();
 async function places() {
   for (let n = 0; ; n++) {
     try {
-      const r = await fetch("cities.json");
+      const r = await grab("cities.json");
       if (!r.ok) throw new Error(r.status);
-      const db = await r.json();
+      const db = JSON.parse(await r.body.text());
       search = placeSearch(db);
       return cityFinder(db);
     } catch {
@@ -384,7 +385,9 @@ $("other").onclick = () => {
   ready(false);
 };
 const arrive = () => {
-  if (location.hash !== "#places" || $("start").hidden) return;
+  if (location.hash !== "#places") return;
+  if (!$("edit").hidden) $("again").click();
+  if ($("start").hidden) return;
   ready(true);
 };
 addEventListener("hashchange", arrive);
@@ -550,9 +553,9 @@ async function moreTowns(k) {
   for (let n = 0; towns.get(k) === "loading"; n++)
     try {
       await load();
-      const r = await fetch(`towns/${k}.txt`, { signal: AbortSignal.timeout(20000) });
+      const r = await grab(`towns/${k}.txt`);
       if (!r.ok && r.status !== 404) throw new Error(r.status);
-      if (r.ok) search.more(await r.text());
+      if (r.ok) search.more(await r.body.text());
       towns.set(k, "ready");
     } catch {
       if (n) towns.set(k, "failed");
@@ -571,6 +574,11 @@ $("useCities").onclick = async () => {
 
 $("edit").onchange = () => refresh();
 $("title").oninput = () => refresh();
+$("title").onkeydown = (e) => {
+  if (e.key !== "Enter" || e.isComposing) return;
+  e.preventDefault();
+  $("title").blur();
+};
 $("again").onclick = () => {
   source = null;
   forget();
@@ -607,6 +615,7 @@ $("edit").onsubmit = async (e) => {
     const r = await make({
       story, tiles, width: w, height: h, fps, opt,
       stop: () => halt,
+      cancelled: new Promise((r) => (cancel = r)),
       progress: (k, p, e) => {
         if (k === "again") {
           v0 = drawn = 0;
@@ -651,7 +660,10 @@ $("edit").onsubmit = async (e) => {
     lock?.release?.();
   }
 };
-$("stop").onclick = () => (halt = true);
+$("stop").onclick = () => {
+  halt = true;
+  cancel();
+};
 $("back").onclick = () => show("edit");
 $("share").onclick = () => {
   clear();

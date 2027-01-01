@@ -1,5 +1,6 @@
-import { R } from "./parse.js?v=69760737";
-import { unit } from "./story.js?v=69760737";
+import { R } from "./parse.js?v=b72bc7f9";
+import { unit } from "./story.js?v=b72bc7f9";
+import { grab } from "./net.js?v=b72bc7f9";
 
 const rad = Math.PI / 180;
 const VS = `#version 300 es
@@ -53,11 +54,11 @@ export class Tiles {
   async ask(url, range) {
     for (let n = 0; ; n++) {
       try {
-        const r = await fetch(url, range ? { headers: { range: `bytes=${range[0]}-${range[1]}` } } : undefined);
+        const r = await grab(url, range ? { headers: { range: `bytes=${range[0]}-${range[1]}` } } : undefined);
         if (!range && (r.status === 404 || r.status === 204)) return null;
         if (!r.ok || (range && r.status !== 206)) throw new Error(r.status);
         this.calls++;
-        const b = await r.arrayBuffer();
+        const b = await r.body.arrayBuffer();
         this.bytes += b.byteLength;
         return b;
       } catch {

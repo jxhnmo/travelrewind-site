@@ -1,6 +1,6 @@
-import { Muxer, ArrayBufferTarget } from "./lib/mp4-muxer.mjs?v=69760737";
-import { Globe } from "./globe.js?v=69760737";
-import { painter } from "./draw.js?v=69760737";
+import { Muxer, ArrayBufferTarget } from "./lib/mp4-muxer.mjs?v=b72bc7f9";
+import { Globe } from "./globe.js?v=b72bc7f9";
+import { painter } from "./draw.js?v=b72bc7f9";
 
 const CODECS = ["avc1.640033", "avc1.64002a", "avc1.640028", "avc1.4d0028", "avc1.42002a", "avc1.420028"];
 
@@ -76,6 +76,7 @@ const awake = () => new Promise((r) => {
 });
 
 export async function make(job) {
+  job.cancelled ??= new Promise(() => {});
   const cfg = await codec(job.width, job.height, job.fps);
   if (!cfg) throw new Error("This browser can't make videos. On iPhone, update to iOS 16.4 or later; on a computer, use Chrome, Edge or Safari.");
   let last = null;
@@ -94,7 +95,7 @@ export async function make(job) {
   throw Object.assign(new Error("This device stopped making the video partway. Close other apps, keep this page open and try again, or pick 720p or a shorter length."), { name: last?.name || "Error", cause: last });
 }
 
-async function attempt({ story, tiles, width, height, fps, opt, progress, stop }, cfg) {
+async function attempt({ story, tiles, width, height, fps, opt, progress, stop, cancelled }, cfg) {
   const gc = document.createElement("canvas"), cv = document.createElement("canvas");
   gc.width = cv.width = width;
   gc.height = cv.height = height;
@@ -137,15 +138,17 @@ async function attempt({ story, tiles, width, height, fps, opt, progress, stop }
       }
       if (fail) throw fail;
       const T = (i + 0.5) / fps;
-      await globe.ready(art.view(T), size).catch((e) => {
+      await Promise.race([cancelled, globe.ready(art.view(T), size).catch((e) => {
         throw fail || e;
-      });
+      })]);
+      if (stop()) return null;
       art.paint(T, size);
       if (globe.gl.isContextLost()) throw broken("ContextLost");
       const f = new VideoFrame(cv, { timestamp: Math.round((i * 1e6) / fps), duration: Math.round(1e6 / fps) });
       enc.encode(f, { keyFrame: i % (fps * 2) === 0 });
       f.close();
       while (enc.encodeQueueSize > 6) {
+        if (stop()) return null;
         if (fail) throw fail;
         if (document.hidden) beat = performance.now();
         if (performance.now() - beat > 15000) throw broken("EncoderStalled");
@@ -156,8 +159,10 @@ async function attempt({ story, tiles, width, height, fps, opt, progress, stop }
         await nap();
       }
     }
-    const count = await map;
-    await enc.flush();
+    const count = await Promise.race([cancelled, map]);
+    if (stop()) return null;
+    await Promise.race([cancelled, enc.flush()]);
+    if (stop()) return null;
     if (fail) throw fail;
     if (!told || out < N * 0.98) throw broken("FramesMissing");
     muxer.finalize();

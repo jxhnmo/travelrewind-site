@@ -1,4 +1,4 @@
-import { gcd } from "./parse.js?v=69760737";
+import { gcd } from "./parse.js?v=b72bc7f9";
 
 const text = (v, a, n) => {
   let s = "";
